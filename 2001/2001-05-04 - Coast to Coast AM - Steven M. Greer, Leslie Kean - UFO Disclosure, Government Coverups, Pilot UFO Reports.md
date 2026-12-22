@@ -464,7 +464,7 @@ What kind of information has this master sergeant got?
 Oh, God, it's just explosive. Not only up-close events that he was involved with while he was in the Air Force, but the confirmation of the retrieval of extraterrestrial vehicles and life forms. He was personally involved in a team that went around and intimidated civilians and military people who saw things to convince them, quote, that they did not see it and to be quiet. He also confirms that if he and his team didn't convince them to shut up, that there was a National Security Agency bunch that came in who really, quite frankly, kicked ass and took names. But it's extensive. It's not just one event that this man knows about. It's a great deal of information, and he has said, you know, "We have got to stop firing at these UFOs, that they're not the problem. We are." We have another man who was on a retrieval team who says that, you know, in the scheme of things, they're not the enemy. We've become the enemy to the whole universe by our reckless behavior. And I want to say one other thing. We have Wernher von Braun's right-hand person and personal spokesperson for the last four years of his life. Wernher von Braun was the father of modern space exploration and rocketry, and this spokesperson is testifying openly that Wernher von Braun told her that we would hoax an alien threat so that we could justify weaponizing space. This was in 1974, and let me tell you, that prediction has come to play. Wernher von Braun was dying of cancer, and on his deathbed begged this woman to do everything she could, and she will be there. This is one of the highest-ranking people in aerospace history. She has testified before Congress on other issues. She's a very credible person, and she's going to be there, standing up, saying we have got to look at this picture in a broader way and make some serious changes in some of the things that we're trying to do right now.
 
 [01:18:54] Art Bell:  
-And none of these people are going to be behind screens with voice alterers or anything like that. They're all going to stand up, and their names are going to be right out.
+And none of these people are going to be behind screens with voice alterers or anything like that. They're all going to stand up, and their names are going to be right out there.
 
 [01:19:02] Steven M. Greer:  
 Yes, sir. Name- and in fact, on May 9th, if you get on our website, their names will all be revealed. Right now, that document has their names sanitized out of them, but on May 9th, those names will be up there. They will be at the National Press Club, name, rank, and serial number. And I will tell you, out of the over 100 witnesses that I have interviewed in the book that's coming out that people can already order, it won't come out for another month or so or a couple weeks. But we have 70 transcripts in this book, and only two of the 70 are not named. Every- in other words, more than 95% of them are named. So, yeah, this is where everyone's stepping forward. And what we're encouraging is that, as this happens, if there are people listening who are also military and government people who have been involved with these kind of projects, they should contact me because there is going to be wave two, and then wave three, and then wave four of this. And we will persist on this disclosure until it is known, and some of the excesses are corrected, and the beneficial aspects of this whole phenomenon can begin to lift humanity to a new chapter. We're stating on May 9th that the game is up, the game is over. It's time for a new chapter to open.
@@ -686,7 +686,7 @@ And keep up the good work. I love listening to you.
 Take care. Wildcard line, you're on the air. Hello.
 
 [01:55:31] Caller 3 (Bobi):  
-Is this me?
+This is me?
 
 [01:55:33] Art Bell:  
 Yes, only you know that for certain. But it sounds-
@@ -1064,10 +1064,10 @@ Hey, in honor of Dr. Greer, maybe this is a great night for you to give us suppo
 Yes. I well, that's you know why I've got a lot real because I think that it is as true today as it was then. I know that a lot of people have argument with that, but I'm not one of them.
 
 [02:12:01] Caller 8 (David):  
-I know where you're coming from, and I've thought about it a lot, also. But all my super right-wing anti-Christian friends, they've already moved around it. You know, they've already sandbagged it: "These are the evil ones," so it won't be a problem for religious communities to move around it. They've always moved around everything.
+I know where you're coming from, and I've thought about it a lot, also. But all my super right-wing anti-Christian friends, they've already moved around it. You know, they've already sandbagged it: "These are the evil ones," so it won't be a problem for religious communities to move around it. They've always moved around everything else.
 
 [02:12:23] Art Bell:  
-Well, yeah, but how do you think the people you just talked about would react if they actually saw, let's say, a 3- or 4-foot alien where they could get to them? You know, I've said it before, and I'll say it again. A lot of these people, sir, as the alien came down the ramp, like one of the old sci-fi movies, the little guy'd be full of so much lead, he'd die of lead poisoning before he hit the ramp, bottom of the ramp.
+Well, yeah, but how do you think the people you just talked about would react if they actually saw, let's say, a 3- or 4-foot alien where they could get to him? You know, I've said it before, and I'll say it again. A lot of these people, sir, as the alien came down the ramp, like one of the old sci-fi movies, the little guy'd be full of so much lead, he'd die of lead poisoning before he hit the ramp, bottom of the ramp.
 
 [02:12:53] Caller 8 (David):  
 That's true. That will be the reaction of a lot of people.
