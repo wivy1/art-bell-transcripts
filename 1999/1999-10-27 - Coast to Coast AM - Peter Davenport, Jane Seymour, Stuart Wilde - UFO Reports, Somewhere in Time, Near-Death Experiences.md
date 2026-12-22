@@ -659,7 +659,7 @@ No, you didn't, Art. You know, and if I borrowed somebody else's title, well, I'
 You know, maybe we're going to talk a little bit about The Quickening. Yeah, I have not read your version.
 
 [01:13:45] Stuart Wilde:  
-Yeah, and I haven't read yours. I tried to figure out how to get it, but I didn't know where to actually go for it, you know?
+Yeah, and I haven't read yours. I've tried to figure out how to get it, but I didn't know where to actually go for it, you know?
 
 [01:13:50] Art Bell:  
 `Amazon.com`.
@@ -1610,7 +1610,7 @@ Well, I think you'd have a massive following, you know, because there's a starva
 Really?
 
 [02:29:36] Stuart Wilde:  
-Yeah, they don't really. They have to put it down because maybe they're instructed to, or because they feel too uncomfortable. So they're not as open. But I have a feeling that you know it's ready. In fact, I went to the biggest talk station in England and suggested that I did a late night sort of UFO type show, and they actually said to be great ideas. You got the job. And then they said, well, who would you interview? And I said, well, I don't know. I just interview some of the experts. And they say, "Well, would you interview David Icke?" And I said, "Yeah, of course." You know, and the guy started screaming up and down. He got really, really angry, the president of the radio show, and he said, "You would interview David Icke?" And I said, "Yeah, because he's controversial and he's interesting, and some people agree with him, some people don't, but that's the sort of people you want to interview." And I got fired, so I got the job for about two minutes.
+Yeah, they don't really. They have to put it down because maybe they're instructed to, or because they feel too uncomfortable. So they're not as open. But I have a feeling that you know it's ready. In fact, I went to the biggest talk station in England and suggested that I did a late night sort of UFO type show, and they actually said to be great ideas. You got the job. And then they said, well, who would you interview? And I said, well, I don't know. I just interviewed some of the experts. And they say, "Well, would you interview David Icke?" And I said, "Yeah, of course." You know, and the guy started screaming up and down. He got really, really angry, the president of the radio show, and he said, "You would interview David Icke?" And I said, "Yeah, because he's controversial and he's interesting, and some people agree with him, some people don't, but that's the sort of people you want to interview." And I got fired, so I got the job for about two minutes.
 
 [02:30:19] Art Bell:  
 That was it, huh?
