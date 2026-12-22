@@ -454,7 +454,7 @@ What that the El Niño and the La Niña?
 Yes, uh huh.
 
 [01:04:14] Warren Faidley:  
-Well, the El Niño is the warming of the eastern Pacific Ocean in areas, and it happens when the trade winds relax and the trade winds circulate. To make this as simple as I can, the trade winds circulate the ocean. The ocean has a lot of heat. As a matter of fact, the western portion of the Pacific, the West Pacific, I believe is called the West Western Pacific. I can't think of the name off the top of my head. It's called the warm pool. That is an area that is generally circulated. It circulates around, and the water upwells and it cools off. You think of it like a kind of like a radiator.
+Well, the El Niño is the warming of the eastern Pacific Ocean in areas, and it happens when the trade winds relax and the trade winds circulate. To make this as simple as I can, the trade winds circulate the ocean. The ocean has a lot of heat. As a matter of fact, the western portion of the Pacific, the West Pacific, I believe it's called the West Western Pacific. I can't think of the name off the top of my head. It's called the warm pool. That is an area that is generally circulated. It circulates around, and the water upwells and it cools off. You think of it like a kind of like a radiator.
 
 [01:04:52] Art Bell:  
 Sure.
@@ -644,7 +644,7 @@ Well, you know, I do understand the psychology, though.
 They do get hit a lot.
 
 [01:29:17] Art Bell:  
-And I guess when you're sitting watching on TV, you said to yourself, "Why in the world do they stay there?" Especially in those areas near Oklahoma City that seem to get hit again and again. And what is it about Oklahoma City? Any thoughts on that?
+And I guess when you're sitting watching on TV, you say to yourself, "Well, do they stay there?" Especially in those areas near Oklahoma City that seem to get hit again and again. And what is it about Oklahoma City? Any thoughts on that?
 
 [01:29:33] Warren Faidley:  
 Well, again, it's what we discussed earlier. You know, Oklahoma City went many, many, many years without a tornado strike. I forget how long. I wrote it in one of my books about how long it had gone. It was a crazy amount of time until it started getting hit, and then getting hit again and again and again. You know, most recently, Moore and the El Reno tornadoes. But again, I think a lot of it is just dependent upon where that. A lot of it's just fate. A lot of it's just you know bad luck of just having a very strong thunderstorm that produces a very you know violent tornado go through your area. You know, why couldn't it been you know a hundred miles south or a hundred miles north, where the populations are a lot lower?
@@ -767,7 +767,7 @@ I was gonna. I was just gonna say we were about 25 years ago in Big Bend, Texas,
 Yes,
 
 [01:41:14] Caller 6:  
-And it was just spectacular. We took a lot of photos and could see the tornado in the distance. And there's so few, you have to drive miles on a road and no way to take an angle. So we, I got that adrenaline rush and wanted to stay out there all evening and watch it. But it got to where you know we had our daughter with us and we said we got to go back. So we went to Marathon to the hotel. But it was spectacular. I think it's one of the prettiest sights I've ever seen. Is that orange mountain- The mountains.
+And it was just spectacular. We took a lot of photos and could see the tornado in the distance. And there's so few, you have to drive miles on a road and no way to take an angle. So we, I got that adrenaline rush and wanted to stay out there all evening and watch it. But it got to where you know we had our daughter with us and we said we've got to go back. So we went to Marathon to the hotel. But it was spectacular. I think it's one of the prettiest sights I've ever seen. Is that orange mountain- The mountains.
 
 [01:41:45] Art Bell:  
 Well, it's pretty until something awful happens.
