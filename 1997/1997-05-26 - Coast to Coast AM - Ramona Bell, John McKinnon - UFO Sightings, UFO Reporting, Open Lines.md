@@ -845,7 +845,7 @@ They didn't just can me. I had just got done doing a public service thing for th
 So somebody handed this handed it to you, and I'm sure you must have said, "Why?"
 
 [00:58:38] John McKinnon:  
-Why I said, "Why?" Yes, I just I couldn't believe it. I my jaw dropped down to the ground. I mean, given the success of a channel that had little or no chance of surviving without some sort of entertainment formula, and so it wasn't just some people. It was the city manager and two of the members of board of directors.
+Well, I said, "Why?" Yes, I just I couldn't believe it. I my jaw dropped down to the ground. I mean, given the success of a channel that had little or no chance of surviving without some sort of entertainment formula, and so it wasn't just some people. It was the city manager and two of the members of board of directors.
 
 [00:59:00] Art Bell:  
 The city manager came to fire you.
@@ -3367,7 +3367,7 @@ No, I understand. I appreciate your report. That's what you want to do is try an
 Listen to this from Reuters, Dateline Miami, Memorial Day, the unofficial start of summer. This year heralds for coastal residents a quote bleaker than normal Atlantic hurricane season, six months of torrential rains, deadly winds, and pounding waves. Forecasters expect more tropical storms and hurricanes than average during the '97 season, prompting Colorado State University professor and weather forecaster Bill Gray to exclaim, "This does not bode very well for the U.S. Southeast and Caribbean." Should the storm forecast for 1997 prove accurate, the three-year period would be the busiest ever, ushering in what could be decades of increased storm activity. That is from UPI, and then there's several stats in the middle of the story. Are you surprised? Not me. First time caller line. You're on the air. Hi.
 
 [03:09:08] Caller 50 (Dave):  
-Yeah. Hi, Art. How you doing?
+Yeah. Hi, Art. How are you doing?
 
 [03:09:09] Art Bell:  
 Okay.
@@ -3460,7 +3460,7 @@ And it was not too awful far above the ground. I mean, it was right about the le
 Yes.
 
 [03:16:16] Caller 51:  
-And they and it took off, and they said, "You could hear them all over the whole valley." But this thing had lit up the whole area out there, and it wasn't very well populated at the time. Well, the next morning, I went back in the bedroom and woke my husband up. And by the time I got him woke up to see what was going on, was like a star out there, so he didn't see a thing.
+And they and it took off, and they said, "You could hear them all over the whole valley." But this thing had lit up the whole area out there, and it wasn't very well populated at the time. Well, the next morning, I went back in the bedroom and woke my husband up. And by the time I got him woke up to see what was going on, it was like a star out there, so he didn't see a thing.
 
 [03:16:36] Art Bell:  
 Yeah, well, I think Ralph was poorly advised to be shooting at that thing. Please, folks, whatever it is you see in the skies, God, don't shoot at it. Don't shoot at them. Now there's a there are many ways of looking at this. Now if they shoot at you, that's self defense. But to begin shooting at objects that you don't know about in the sky strikes me as just plain damn foolish. And in behalf of the rest of the human race, I beseech you, please do not shoot at these things. See, there's another definite problem. Whatever in the hell they are, and either way you look at it, whether they are advanced military aircraft, ours, or they're from somewhere else, they've got to be pretty advanced to get here and be doing what they're doing. Shooting at them is ill advised, indeed. West of the Rockies, you're on the air. Hello.
