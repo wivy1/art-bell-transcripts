@@ -1225,7 +1225,7 @@ Was extraterrestrial contact with that, with either real beings, with real ruins
 And Brookings concluded. Can you summarize what they concluded?
 
 [01:13:34] Richard C. Hoagland:  
-Yeah, don't go there. I mean, I work with Margaret Mead at the American Museum of Natural History at the Hayden Planetarium in New York. We had some wonderful spirited conversations before she passed from this mortal coil, and her biggest fear was that if we were confronted with implacable evidence of an advanced extraterrestrial society, even in the form of ruins nearby with libraries that we could read someday,
+Yeah, don't go there. I mean, I worked with Margaret Mead at the American Museum of Natural History at the Hayden Planetarium in New York. We had some wonderful spirited conversations before she passed from this mortal coil, and her biggest fear was that if we were confronted with implacable evidence of an advanced extraterrestrial society, even in the form of ruins nearby with libraries that we could read someday,
 
 [01:14:03] Art Bell:  
 Yes,
