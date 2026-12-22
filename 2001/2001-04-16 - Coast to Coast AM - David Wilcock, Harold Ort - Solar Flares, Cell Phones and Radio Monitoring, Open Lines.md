@@ -143,7 +143,7 @@ Such as the Christian, everybody's familiar with that one, etc., etc., that we'r
 Ah.
 
 [00:16:03] David Wilcock:  
-And they did this. You know, this was a-
+And they did this. You know, this was a hard-
 
 [00:16:05] Art Bell:  
 No. That's really interesting. Very interesting.
@@ -3314,7 +3314,7 @@ Probably about 40 feet long or so. It was an incredible, incredible- If people w
 Well, you know, all right, I've said this a million times, and I'll say it to you. Once you've, of course, seen something like that, man, you'll never be the same. Number one, number two, most people don't see these things because they're not looking up. It's actually no more complicated than that. In- I mean, think about yourself. Now you may be a little bit different, and you may, because you listen to this program, keep your eye on the sky a little bit. But most people, I mean, honestly, take it from me, never look up. They're so busy with the work of the day and the humdrum stuff that's going on during the day, and getting to where they're going and watching the car in front of them, which, by the way, they ought to be, that they never look up, and so probably 97% of UFOs go unseen, just because people can't look up in modern America. They're busy. If you're in your car, unless there's a gigantic nuclear-like flash that causes you to, you know, suddenly look up or around, you're gonna miss it. Simple as that. You're gonna miss it. About 97% go unseen. Wildcard line. You're on the air.
 
 [03:09:11] Caller 16 (Jim):  
-Hello, Art. This is Jim, California.
+Hello, Art. This is Jim from California.
 
 [03:09:13] Art Bell:  
 Hi, Jim.
