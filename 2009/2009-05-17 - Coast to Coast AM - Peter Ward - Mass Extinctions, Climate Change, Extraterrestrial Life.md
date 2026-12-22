@@ -943,7 +943,7 @@ If you don't mind, I have a half a legal pad of topics I'd like to bring up with
 No, that's too many. Pick your favorite and let her rip.
 
 [02:09:55] Caller 9 (Jason):  
-I was just looking to the challenge of an intelligent designer, about whether there may be an intelligent design behind all this. And I know your guest doesn't agree, but I like to point out the phyllotaxis, which was reported by John Conway and Ian Stewart, that the number.
+I was just looking to the challenge of an intelligent designer, about whether there may be an intelligent design behind all this. And I know your guest doesn't agree, but I'd like to point out the phyllotaxis, which was reported by John Conway and Ian Stewart, that the number.
 
 [02:10:23] Art Bell:  
 No, wait a minute. Wait a minute. Are you sure that the guest? Yeah, let's cover intelligent design. I don't know that he completely disagrees with that. It's an interesting question, Professor. What about intelligent design?
