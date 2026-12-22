@@ -360,7 +360,7 @@ I would not. I would ask that the Canadian and the American government work toge
 But what if that wouldn't? You know, I'm all for that. This biodiesel thing, I'm all for that for what little it can do, or maybe it can do a lot. We should immediately start on that. But what if that's not enough? Well, why? What if what if our country was headed for Tin Pan Alley and you know on our knees, and some country was preventing us from getting Middle East oil?
 
 [00:42:18] Caller 5:  
-And great, that's great. I just feel that you know how many more innocent people do we have to kill for a liquid in the ground?
+Right. That's great. I just feel that you know how many more innocent people do we have to kill for a liquid in the ground?
 
 [00:42:28] Art Bell:  
 Some people would say as many as it takes.
@@ -2049,7 +2049,7 @@ I don't know what happened to him.
 The equivalent of that
 
 [02:08:38] Caller 23:  
-Ceased to come home, and they sold his house. Somebody sold his house. We never saw him.
+Ceased to come home, and he sold his house. Somebody sold his house. We never saw him.
 
 [02:08:47] Art Bell:  
 I don't know, sir. I, you know, I have to be skeptical about these kinds of claims.

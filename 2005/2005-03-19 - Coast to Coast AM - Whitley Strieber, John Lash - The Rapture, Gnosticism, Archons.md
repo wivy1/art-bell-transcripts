@@ -389,7 +389,7 @@ Things like this, if methane starts outgassing from the seafloor, well, we're in
 Wow!
 
 [00:40:55] Whitley Strieber:  
-So this is absolutely it would be an inexhaustible energy supply if we can figure out how to use it before it gets to us. So you know it's always a mixed bag in nature. And nature in nature is a funny way of always adding up perfectly. In other words, two and two always equal four in nature. We're always trying for three point nine or four point one or something.
+So this is absolutely it would be an inexhaustible energy supply if we could figure out how to use it before it gets to us. So you know it's always a mixed bag in nature. And nature in nature is a funny way of always adding up perfectly. In other words, two and two always equal four in nature. We're always trying for three point nine or four point one or something.
 
 [00:41:15] Art Bell:  
 Whitley, basically, what happens if it were to suddenly release? If something caused it to relatively suddenly release, what would the results be?

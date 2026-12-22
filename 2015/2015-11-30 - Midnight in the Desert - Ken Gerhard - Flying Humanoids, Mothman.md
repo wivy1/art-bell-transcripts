@@ -1179,7 +1179,7 @@ And I was hoping maybe he could tell me what he think it could be. I called one 
 Oh yes.
 
 [02:14:16] Caller 13:  
-It was. Yeah, it was in Pennsylvania at a place called Otter Lake, and at the closest, it was about a foot and a half from where I was. Yeah, and it had a very human kind of features to its face, with elongated ears, very large human hands, very long thin arms, like a white kind of wool or something like that all over it. That it had its legs almost appeared to be like what you would see in like a satanic like goat god kind of thing, you know?
+It was. Yeah, it was in Pennsylvania at a place called Otter Lake, and at the closest, it was about a foot and a half from where I was. Yeah, and it had a very human kind of features to its face, with elongated ears, very large human hands, very long thin arms, like a white kind of wool or something like that all over it. And it had its legs almost appeared to be like what you would see in like a satanic like goat god kind of thing, you know?
 
 [02:14:56] Art Bell:  
 Yeah, yeah, yes.

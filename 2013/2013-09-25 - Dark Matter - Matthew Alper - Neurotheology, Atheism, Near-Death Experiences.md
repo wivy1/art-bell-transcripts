@@ -951,10 +951,10 @@ Why not?
 So in other words, you reject. So in other words, you reject anything of the sort.
 
 [01:40:56] Matthew Alper:  
-No, no, I do not. Alien life to me does not fall within the guidelines of spiritual reality. As we know, organic forms do appear, such as us. So it's within the realm of the possible. Can't deny.
+No, no, I do not. Alien life to me does not fall within the guidelines of spiritual reality. As we know, organic forms do appear, such as us. So it's within the realm of the possible. Can't deny that.
 
 [01:41:13] Art Bell:  
-Well, I go beyond that. We're finding exoplanets everywhere now. In other words, planets like Earth, and the odds of life evolving elsewhere, scientifically, Matthew, are pretty damn high.
+Well, I'd go beyond that. We're finding exoplanets everywhere now. In other words, planets like Earth, and the odds of life evolving elsewhere, scientifically, Matthew, are pretty damn high.
 
 [01:41:27] Matthew Alper:  
 Well, we've yet to find one. So as much as it might be speculated, at least within our own solar system, we've yet to find definitive life. So okay, here's my take on alien life. Do I believe that somewhere in the universe, organic forms have emerged besides man? I would probably say yes. Do I think intelligent life has formed comparable to man? Even possible. Do I think we will ever meet any of them that I do not believe, and here's my reasoning, just based in the physics. Now, of course, you can negate all of this with time travel and space machines and magic wands that make you move from galaxy to galaxy in a second. But based on physics, as I understand it, based on the principles of thermodynamics, this is the problem that I see.
@@ -1247,7 +1247,7 @@ Yeah. Okay. That I've talked about before. I think on the show years, years ago 
 So the question is, what started it?
 
 [02:10:03] Matthew Alper:  
-Right. Okay. Now here's where we go back to the brain. I believe that it's a matter of the way humans are hardwired to perceive reality. That part of our, part of the functioning of our cognitive capacities are to seek cause and effect. It's again, we're projecting onto the universe things that are beyond the universe. It's just our personalized way of trying to make sense of the universe, so we look for where froms and where twos. So we project onto this universe that we will never understand. I won't even understand it.
+Right. Okay. Now here's where we go back to the brain. I believe that it's a matter of the way humans are hardwired to perceive reality. That part of our, part of the functioning of our cognitive capacities are to seek cause and effect. It's again, we're projecting onto the universe things that are beyond the universe. It's just our personalized way of trying to make sense of the universe, so we look for where froms and where tos. So we project onto this universe that we will never understand. I won't even understand it.
 
 [02:10:41] Art Bell:  
 Well, you've got to admit. I mean, the Big Bang that really is an event that seems to stump and stop science, and they cannot explain it. But they know that it occurred, Matthew.
@@ -1905,7 +1905,7 @@ No, no. It isn't-
 Like a cat meowing.
 
 [02:52:22] Matthew Alper:  
-No, music. Look, learning how to play the guitar is a learned skill. Having the capacity to learn the guitar is innate. Half of our talents, and pretty much this is standardized in genetic science. Half of what we are is what was in our genes. The other half is what was nurtured into us. So no nobody, for instance, can be taught to be a musical genius. That has to be partly innate. Just like if you took someone who's tone deaf and you spent your whole life, if you if Mozart and Beethoven got together and said, "God damn it, we're going to teach this guy how to play the violin," if it takes the life out of us, they'll both be dead before that guy will be playing violin because he's innately incapable. Now, would you call him brain damaged? No, he might be a mechanical genius or a brilliant writer, any number of things. Just musically, he's disinclined. So someone who is religiously disinclined isn't brain damaged. They just represent one set of the standard deviation in religiosity.
+No, music. Look, learning how to play the guitar is a learned skill. Having the capacity to learn the guitar is innate. Half of our talents, and pretty much this is standardized in genetic science. Half of what we are is what was in our genes. The other half is what was nurtured into us. So no nobody, for instance, can be taught to be a musical genius. That has to be partly innate. Just like if you took someone who's tone deaf and you spent your whole life, if you if Mozart and Beethoven got together and said, "God damn it, we're going to teach this guy how to play the violin," if it takes the life out of us, they'll both be dead before that guy will be playing violin because he's innately incapable. Now, would you call him brain damaged? No, he might be a mechanical genius or a brilliant writer, or any number of things. Just musically, he's disinclined. So someone who is religiously disinclined isn't brain damaged. They just represent one set of the standard deviation in religiosity.
 
 [02:53:30] Art Bell:  
 I must say, I was terribly shocked to hear you use God's name in that way.

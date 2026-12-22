@@ -378,7 +378,7 @@ A lot of times.
 All right. How about this, David?
 
 [00:53:04] David Weatherly:  
-Another factor that comes in, Art, and let me interrupt and throw this in is that places that have heavy amounts of a heavy history of negative things, you know, like old asylums, prisons, things like that. It's very common to find shadow people reports around those types of locations.
+Another factor that comes in, Art, and let me interrupt you and throw this in is that places that have heavy amounts of a heavy history of negative things, you know, like old asylums, prisons, things like that. It's very common to find shadow people reports around those types of locations.
 
 [00:53:26] Art Bell:  
 Okay, I guess
@@ -1162,7 +1162,7 @@ And I was going to tell a story and ask a question.
 Okay.
 
 [02:07:43] Caller 12 (Akaya):  
-Okay, y'all talking about the night hag syndrome?
+Okay, y'all were talking about the night hag syndrome?
 
 [02:07:47] Art Bell:  
 You're a little broken up on us. The hag syndrome, yeah.
@@ -1285,7 +1285,7 @@ How's that?
 A little better.
 
 [02:13:23] Caller 14 (Robert):  
-Because I can't get it closer to the mic. So
+Because I can't get any closer to the mic. So
 
 [02:13:25] Art Bell:  
 Okay, it's good. Go.

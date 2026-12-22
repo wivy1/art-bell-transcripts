@@ -536,7 +536,7 @@ That would imply some sort of electromagnetic effect. You agree?
 Electromagnetic, or electrical, or quantum, something like that. Yeah.
 
 [00:53:28] Art Bell:  
-A digital camera certainly could be affected by an electromagnetic field. Now, maybe that's it, maybe not. But that was not it. As strange as that was, and two cameras - that's really weird. But apparently, you also took electrostatic readings in the circle. Is that correct?
+A digital camera certainly could be affected by an electromagnetic field. Now, maybe that's it, maybe not. But that was not it. As strange as that was in two cameras - that's really weird. But apparently, you also took electrostatic readings in the circle. Is that correct?
 
 [00:53:45] Simeon Hein:  
 Yes, we did. We had our electrostatic meter, and I've talked about this on Coast in the past. You know, we like to measure the electrostatic fields in and around the crop circles. And often, you know, as our theory a long time ago was that the man-made ones wouldn't create any electrostatic charges, and the kind of original, authentic phenomena might. But then we found in the year 2000 that even the man-made ones were creating a lot of electrostatic differences between the inside of the circle and the outside. In this particular circle, you can see in the nine circles surrounding the math matrix.
@@ -557,7 +557,7 @@ It's a great question. You know, it's something that we've all been thinking abo
 Yikes! All right, Scott, when you started doing the numbers for this, I can't even begin to know what your mind is like. I mean, even when you're doing a what for you is a simple demonstration with numbers, and I guess we should do that soon so people have some understanding of the amazing savant, I think you are. Did it impart any particular feeling to you as you ran through the math of this thing?
 
 [00:57:09] Scott Flansburg:  
-It really did, and first for me on a personal level, it blew my mind that nobody had ever noticed these patterns and numbers before. And as I kept getting deeper and deeper into the patterns and seeing more and more, and then the simplest patterns being the last ones that revealed themselves to me, it really made me question why we do what we do, and we do it all over the world the same. And I took a couple of years and just researched this and went around the world talking to mathematicians. I went to the World Mental Math Championships and met the top human calculators from around the world. I really just tried to understand why we don't approach it this way, and I haven't found a good answer yet. And so,
+It really did, and first for me on a personal level, it blew my mind that nobody had ever noticed these patterns and numbers before. And as I kept going deeper and deeper into the patterns and seeing more and more, and then the simplest patterns being the last ones that revealed themselves to me, it really made me question why we do what we do, and we do it all over the world the same. And I took a couple of years and just researched this and went around the world talking to mathematicians. I went to the World Mental Math Championships and met the top human calculators from around the world. I really just tried to understand why we don't approach it this way, and I haven't found a good answer yet. And so,
 
 [00:57:56] Art Bell:  
 When you say do the things we do, what do you mean?
@@ -749,7 +749,7 @@ Yes.
 I see. All right, I was trying to figure out how they would help you rewire your brain to do something that the rest of us cannot do. Okay, I see what you're saying.
 
 [01:08:40] Scott Flansburg:  
-Yeah, and it was just a discovery moment, and it really didn't mean much. And then my mom started taking me to the grocery store, and I would add everything up as she put it in the cart. My you know dad would write out the check while I was - before we got to the register, just for fun. So that's how that got started.
+Yeah, and it was just a discovery moment, and it really didn't mean much. And then my mom started taking me to the grocery store, and I would add everything up as she put it in the cart. And my dad would write out the check while I was - before we got to the register, just for fun. So that's how that got started.
 
 [01:08:56] Art Bell:  
 All right, all right, stop for a second. Now let's come back to the crop circle for a second. A man-made crop circle that we're looking at, and this series of numbers. Now, how do these numbers relate to this circle? In what? In - is there any way, in layman's terms, you can describe how the numbers relate to what we're seeing?

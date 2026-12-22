@@ -233,7 +233,7 @@ Hi.
 My name is Sherry, calling... I'm calling from Winnipeg, Canada.
 
 [00:19:59] Art Bell:  
-Okay. Well, I'm just using you to take up time between now and the break that's coming up when I get my guest back.
+Okay. Well, I'm just using you to take up time between now and the break that's coming up when I can get my guest back.
 
 [00:20:07] Caller 1 (Sharon):  
 Well, interesting, very interesting guest. And and by the way, I just wanted to thank you very much.
@@ -440,7 +440,7 @@ Nine one one.
 But but not to think that I alone. What makes me think that I alone would be able to do something extraordinary?
 
 [00:31:54] Art Bell:  
-I understand. No, Sharon, I get it. But but my guest does. Thank you, Sharon. Was actually a good call. I thought she was headed down the road of either telling me she was a witch or that she had you know lethal weapons. So, but but with witchcraft, you actually can accomplish these things, and that is what I call a serious witch. And I, I've got to say, you are a serious witch. You're, you said twenty four years at it.
+I understand. No, Sharon, I get it. But but my guest does. Thank you, Sharon. It was actually a good call. I thought she was headed down the road of either telling me she was a witch or that she had you know lethal weapons. So, but but with witchcraft, you actually can accomplish these things, and that is what I call a serious witch. And I, I've got to say, you are a serious witch. You're, you said twenty four years at it.
 
 [00:32:22] Debbie Anderson:  
 Yes.
@@ -1690,7 +1690,7 @@ Hi. Is that me?
 That's you.
 
 [01:46:00] Caller 12 (Scott):  
-Yeah, I'm sorry, Art. I was she caught me napping. Debbie, it's so nice to hear from someone from my old stomping grounds, Disneyland on the Potomac.
+Yeah, I'm sorry, Art. I was- you caught me napping. Debbie, it's so nice to hear from someone from my old stomping grounds, Disneyland on the Potomac.
 
 [01:46:10] Debbie Anderson:  
 Oh, well, thank you, Scott. Yes, it still is Disneyland.

@@ -121,7 +121,7 @@ But do you remember the what call I was talking about?
 Yes. Yeah, he was flying an airplane into Area 51. Very foolish. He was talking about rail guns and stuff like that pointed at him. Sure, I remember.
 
 [00:19:25] Caller 2 (Corey):  
-I'm just curious what happened to him. That's all I had a call about.
+I'm just curious what happened to him. That's all I had to call about.
 
 [00:19:28] Art Bell:  
 Okay, well, deader than a doorknob is what I'd say.
@@ -394,7 +394,7 @@ Yeah. Yeah. Can I give a shout out first to the chat room before my topic?
 You may.
 
 [00:35:45] Caller 8 (Jeff):  
-I like to say hello to everyone in the SorceryNet IRC #artbell chat.
+I'd like to say hello to everyone in the SorceryNet IRC #artbell chat.
 
 [00:35:51] Art Bell:  
 I didn't even know there was such a thing.
