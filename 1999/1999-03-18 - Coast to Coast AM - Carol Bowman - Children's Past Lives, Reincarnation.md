@@ -128,7 +128,7 @@ Well, would you-
 Where it came from, no one knows.
 
 [00:30:50] Art Bell:  
-No one knows. All right. Well, I appreciate it. Thank you. You know, what do you say about that? Well, that's a little, as Stan would say, that's in the gray basket. Maybe she got it somewhere. But when children begin naming names and people, then, as I keep saying, it gives one a bit of chicken skin. I've got a lot of stories here, and yes, when we get into tonight's topic with tonight's guest, I'm going to restrict all of my phone lines. Ask you all just sit back. You don't need to call once we begin, unless you have a story to tell of this exact kind regarding children, very, very, very young children, who obviously have memories of prior lives. I mean, if you think about it a little bit, there really can't be any stronger proof than this, can there? And who would be most likely to have some sort of recollection of a prior life? Answer: A child who had not yet developed or been conditioned to not believe or think about such things, and that's exactly what we have: children who have not been conditioned to think about anything like this, innocently say things that add up to proof of prior lives. It's really an awesome topic, and Carol Bowman should do a good job. All right, wildcard line, you're on the air.
+No one knows. All right. Well, I appreciate it. Thank you. You know, what do you say about that? Well, that's a little, as Stan would say, that's in the gray basket. Maybe she got it somewhere. But when children begin naming names and people, then, as I keep saying, it gives one a bit of chicken skin. I've got a lot of stories here, and yes, when we get into tonight's topic with tonight's guest, I'm going to restrict all of my phone lines. I ask you all just sit back. You don't need to call once we begin, unless you have a story to tell of this exact kind regarding children, very, very, very young children, who obviously have memories of prior lives. I mean, if you think about it a little bit, there really can't be any stronger proof than this, can there? And who would be most likely to have some sort of recollection of a prior life? Answer: A child who had not yet developed or been conditioned to not believe or think about such things, and that's exactly what we have: children who have not been conditioned to think about anything like this, innocently say things that add up to proof of prior lives. It's really an awesome topic, and Carol Bowman should do a good job. All right, wildcard line, you're on the air.
 
 [00:32:28] Caller 2 (Jesse):  
 Hi.
@@ -800,7 +800,7 @@ Who's been researching this since the early '60s. And-
 And what kind of results did you get? Did you get a lot of answers to those ads?
 
 [01:21:30] Carol Bowman:  
-Yes, and in talking to people, just casually bringing it up in conversation, people have their own stories, and I was convinced that this phenomenon is widespread and just hadn't been exploited in this culture. Exploited meaning even explained, so I have a feeling that it's far bigger than we know too. Because if it's real in 5,000 cases,
+Yes, and in talking to people, just casually bringing it up in conversation, people had their own stories, and I was convinced that this phenomenon is widespread and just hadn't been exploited in this culture. Exploited meaning even explained, so I have a feeling that it's far bigger than we know too. Because if it's real in 5,000 cases,
 
 [01:22:02] Art Bell:  
 Then it's real.
