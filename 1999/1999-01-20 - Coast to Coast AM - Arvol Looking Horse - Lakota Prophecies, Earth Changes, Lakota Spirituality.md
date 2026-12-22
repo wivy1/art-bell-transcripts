@@ -379,7 +379,7 @@ Yeah.
 No, I get that. Okay. We talked about the current generation of young people, and I don't know about the Native American nations. You can tell me about the Lakota, but I can tell you about our cities and about the problem we are having now with young people. It seems like older people are perhaps the crime rate is going down a little bit. Things look perhaps a little bit better in some ways. Unfortunately, though, one area where there's no progress and where we're having terrible trouble is with our young people. Many of them, who seem Christians would say, to have no soul or almost have no spirit, and they don't care about life. They don't care about their life, and they don't care about anybody else's life. Is this the generation that we should be worried about? That we're talking about is this part of the problem? What's going on?
 
 [00:46:14] Arvol Looking Horse:  
-See, that's what we talks about. On the time that we are in, there's a lot upon our shoulders. That means we're going to because that we're we have lost boundaries. We have lost our ways of communicating, and therefore that we, as a spirit, no, we have allowed no some things to no we let use excuses or blame people or it's a lot of it is our own fault here and so our children we pushed them out and according to the teachings of the buffalo, according to the way that we nourish our children through love and compassion, is that we, the mother, have to like nurse that child and show that love and compassion, and then the respect is shown through the parents.
+See, that's what we talks about. On the time that we are in, there's a lot upon our shoulders. That means we're going to because that we're we have lost our boundaries. We have lost our ways of communicating, and therefore that we, as a spirit, no, we have allowed no some things to no we let use excuses or blame people or it's a lot of it is our own fault here and so our children we pushed them out and according to the teachings of the buffalo, according to the way that we nourish our children through love and compassion, is that we, the mother, have to like nurse that child and show that love and compassion, and then the respect is shown through the parents.
 
 [00:47:37] Art Bell:  
 Well, then maybe I should ask you about just the Lakota, because somebody writes to me now by email, and they say the following about child suicide: the highest suicide rate among young people, and I don't recall for sure, possibly for all ages, is actually among Lakota youth, and there and it has been so now for about two decades. Lakota children 12 and under often commit suicide. Once while working with Lakota kids, one told me by writing that he was seriously considering suicide. He was nine years old. What's going on?
@@ -442,7 +442,7 @@ Twenty-first.
 Yeah, on June twenty-first, we're asking people all over the world to pray on that day because we can create that energy shift. Because when you pray and you create that energy, and that's what a lot of people don't understand is that we have that power.
 
 [00:57:42] Art Bell:  
-I oh, I believe we have that power, Chief. I talk on my radio program many times about things that most people don't understand and wonder about the powers that we might have as spiritual beings. And we tried some experiments because I have many millions of people listening to me in New York City, in Los Angeles, in San Francisco, in Chicago, in all the big cities across America. And I asked people to try to bring rain, rain, to an area, an area that had no rain. And we did this, Chief, four times, and four times, four times, rain came to these areas. And I will tell you the truth when I tell you, it scared me, and I stopped doing it, and I said I have to stop doing this for a while and think about what it means.
+I oh, I believe we have that power, Chief. I talk on my radio program many times about things that most people don't understand and wonder about the powers that we might have as spiritual beings. And we tried some experiments because I have many millions of people listening to me in New York City, and Los Angeles, and San Francisco, and Chicago, and all the big cities across America. And I asked people to try to bring rain, rain, to an area, an area that had no rain. And we did this, Chief, four times, and four times, four times, rain came to these areas. And I will tell you the truth when I tell you, it scared me, and I stopped doing it, and I said I have to stop doing this for a while and think about what it means.
 
 [00:58:45] Arvol Looking Horse:  
 Yeah we yeah that's right because no we have that ability to create and to believe in ourselves.
@@ -1171,7 +1171,7 @@ Yeah, but you said it yourself. If you want it to come to pass, you will find a 
 Yeah, yeah, and that's something that I'm holding my faith out for. You know, I figure if I'm supposed to go, then I'll find a way to get there. It's just that I just feel like I'm just so stuck, you know, spiritually speaking, right now that it's it drives me up a wall, drives me crazy, you know.
 
 [01:51:55] Arvol Looking Horse:  
-Okay, that's what World Peace and Prayer Day's about. It's about June 21st, and we have a lot about like on a website. There's a place where you know people are having these gatherings from East Coast to West Coast and all over the world that people can go to, and that's what they're calling in to get connected.
+Okay, that's what World Peace and Prayer Day's about. It's about June 21st, and we have a lot about like on our website. There's a place where you know people are having these gatherings from East Coast to West Coast and all over the world that people can go to, and that's what they're calling in to get connected.
 
 [01:52:16] Art Bell:  
 Somebody sent me some email, Chief, and asked if this black cloud could possibly be a nuclear war.
@@ -1558,7 +1558,7 @@ I can't take your call, Michael, on this line. We're on an international line. I
 Well, I guess I just lucked out. I couldn't get through on the other ones.
 
 [02:16:25] Art Bell:  
-Yeah, but you shouldn't be able to get through on this line.
+Yeah, but you shouldn't even be able to get through on this line.
 
 [02:16:29] Caller 19 (Michael):  
 All right, it went right through my cellular.

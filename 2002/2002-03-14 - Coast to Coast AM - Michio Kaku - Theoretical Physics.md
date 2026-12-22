@@ -422,7 +422,7 @@ So we know this for sure. We're going to run into this wall.
 That's right.
 
 [00:27:50] Art Bell:  
-That's that's really interesting. All right. So there's always there's got to be something beyond the wall.
+That's really interesting. All right. So there's always there's got to be something beyond the wall.
 
 [00:27:56] Michio Kaku:  
 That's right, and that's why we physicists are desperately. And I mentioned this in my book Visions. I have a whole chapter about the the Rust Belt called Silicon Valley. We are desperately looking at laser computers, that is, computers that compute on light beams, as well as DNA computers, computers that actually compute on DNA molecules.
