@@ -256,7 +256,7 @@ My first name is Larry.
 Larry, okay. Welcome to the program. Your prediction, if made, will be number 61.
 
 [00:19:52] Caller 4 (Larry):  
-61\. Want to tell you, first-time caller, long-time listener.
+61\. I want to tell you, first-time caller, long-time listener.
 
 [00:19:56] Art Bell:  
 Thank you.
@@ -1241,7 +1241,7 @@ Okay, but you said this particular one you said you've been having for many year
 No, not this particular one. I've always had visions.
 
 [01:11:34] Art Bell:  
-Oh, oh, oh.
+Oh, oh, oh, oh.
 
 [01:11:36] Caller 17 (Peggy):  
 Yeah.
@@ -3258,7 +3258,7 @@ Hi, this is Cindy in Houston.
 Hello, Cindy.
 
 [02:47:00] Caller 51 (Cindy):  
-How you doing?
+How are you doing?
 
 [02:47:01] Art Bell:  
 Okay.
@@ -3390,7 +3390,7 @@ Right. We're going to be like, oh, wait a minute, is that him? Yep, it's him. We
 All right. All right. Very good. As good a prediction as you could expect. That's a good one, actually. That in some city or some little border town on the border of Pakistan, somewhere, we stumble into Bin Laden. As likely as not. First-time caller line. You're on the air. Hi.
 
 [02:51:01] Caller 53 (Mike):  
-Hi, Art. How you doing?
+Hi, Art. How are you doing?
 
 [02:51:02] Art Bell:  
 Okay. What's your first name?

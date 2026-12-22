@@ -70,7 +70,7 @@ Right.
 Not faith unless you've established it to be true. But neither is it faith if you don't act on it, and those are the same principles that Western science operates on. You know, we make experiments, we establish what's true, and we act accordingly.
 
 [00:06:15] Art Bell:  
-I guess I would like to begin, since I've got somebody of your caliber on the phone, by challenging you with something that's occurred on this radio program over the last several months. We've had a young man who wrote a book called Matthew Alper is his name, and he wrote a book, Doctor, called The God Part of the Brain, and I'm sure you're familiar, if not with that book, then certainly similar research that has been going on recently. which a certain area of the brain is stimulated, and those people engaging in the experiments inevitably report either near-death type experiences, out-of-body experiences, or some sort of religious revelation. And this young man contends that mankind's greatest fear is our own mortality; that our greatest fear is death, and that through the process of evolution, he contends, our brain has constructed in its own self-defense an area called the god part of the brain that virtually wires everybody on the planet to believe in something beyond the physical life that we have now. And if indeed, if you go into the Amazon and you find, unlikely as it is, some untouched group of natives, they believe in something-the sun, or the weather, or the you know the wind, or something-that mankind, in essence, is wired to believe. How would you comment?
+I guess I would like to begin, since I've got somebody of your caliber on the phone, by challenging you with something that's occurred on this radio program over the last several months. We've had a young man who wrote a book called Matthew Alper is his name, and he wrote a book, Doctor, called The God Part of the Brain, and I'm sure you're familiar, if not with that book, then certainly similar research that has been going on recently, in which a certain area of the brain is stimulated, and those people engaging in the experiments inevitably report either near-death type experiences, out-of-body experiences, or some sort of religious revelation. And this young man contends that mankind's greatest fear is our own mortality; that our greatest fear is death, and that through the process of evolution, he contends, our brain has constructed in its own self-defense an area called the god part of the brain that virtually wires everybody on the planet to believe in something beyond the physical life that we have now. And if indeed, if you go into the Amazon and you find, unlikely as it is, some untouched group of natives, they believe in something-the sun, or the weather, or the you know the wind, or something-that mankind, in essence, is wired to believe. How would you comment?
 
 [00:08:01] Hugh Ross:  
 Well, I mean, the Bible tells us that we are body, soul, and spirit, and so it makes sense that the spirit part of us would operate through the physical part of our body to express itself, so in that sense, there's got to be part of the brain that's tied in with spiritual expression.
@@ -111,7 +111,7 @@ But as I recall from the paper, it was not definitive enough to actually break i
 Right.
 
 [00:11:24] Art Bell:  
-He was he was giving us very late results, and
+He was he was giving us some very late results, and
 
 [00:11:27] Hugh Ross:  
 I haven't seen anything published that actually breaks it down into different groups or tries to attribute the fervor with which people pray. The study I saw just simply said that they would ask people to pray. It was here in America asking people to pray, so presumably most of them would be coming from a Christian persuasion.
@@ -1126,7 +1126,7 @@ Hi, this is Mark. I'm in Raleigh, North Carolina.
 Hi, Mark.
 
 [02:04:58] Caller 6 (Mark):  
-It's really a blessing to speak to everybody tonight. It's really I have to echo that this is a great program. There is a question that I believe Art mentioned. Matthew Alper, he wrote the God part of the brain.
+It's really a blessing to speak to everybody tonight. It's really I have to echo this. It's been a great program. There is a question that I believe Art mentioned. Matthew Alper, he wrote the God part of the brain.
 
 [02:05:13] Art Bell:  
 Yes,
