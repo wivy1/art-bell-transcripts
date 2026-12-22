@@ -331,7 +331,7 @@ Well, at first I was just kind of floating above my body, and it was really weir
 Oh.
 
 [00:18:56] Caller 2 (Eric):  
-And I saw it was a small dog, probably like a black poodle. Is about the closest I could make out what it was.
+And I saw it was a small dog, probably like a black poodle. It was about the closest I could make out what it was.
 
 [00:19:04] Art Bell:  
 Yes.
@@ -928,7 +928,7 @@ Yes.
 So I jumped up to go see what was wrong with them, but as I was getting out of the bed, I felt a cold, cold feeling just start from one side of me on my right side, and it must have taken maybe ten seconds to go half all the way through my body. It was the coldest that I've ever been in my life. It's just really hard to describe.
 
 [00:55:46] Art Bell:  
-And you could actually feel it moving across your.
+And you could actually feel it moving across your body?
 
 [00:55:49] Caller 8 (Pat):  
 Oh yeah. It was like you were just. I don't know how to even explain it. You were just frozen. You just couldn't do anything except experience that really terrific coldness.
@@ -1771,7 +1771,7 @@ And at that point, she went poof and she disappeared. And simultaneously, when t
 Yeah.
 
 [01:45:19] Caller 17 (Rob):  
-So I went back to sleep and try to you know retain whatever I could of my composure. The age of three.
+So I went back to sleep and tried to, you know, retain whatever I could of my composure at the age of three.
 
 [01:45:31] Art Bell:  
 Indeed. Listen, can you hold? We've got to do a.
@@ -2275,7 +2275,7 @@ Yeah. I had an experience about oh 14 years ago, and I sent you an email about i
 Okay.
 
 [02:19:18] Caller 24 (Michael):  
-Took place because I remembered a few things about the situation afterwards that make it still kind of scary. What happened was there was a period. I'm very nervous right now.
+It took place because I remembered a few things about the situation afterwards that make it still kind of scary. What happened was there was a period. I'm very nervous right now.
 
 [02:19:33] Art Bell:  
 Oh, well, just take a deep breath.

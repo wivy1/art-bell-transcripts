@@ -1175,7 +1175,13 @@ Wow!
 So I have a specific date for you. That's September 15.
 
 [01:21:37] Art Bell:  
-Yeah, that's awfully specific. Yes, sir. Do you have any? Can you tell us anything about the nature of the pandemic? You know, with anything else you know, would be good.
+Yeah, that's awfully specific.
+
+[01:21:39] Caller 22 (David):  
+Yes, sir.
+
+[01:21:40] Art Bell:  
+Do you have any? Can you tell us anything about the nature of the pandemic? You know, with anything else you know, would be good.
 
 [01:21:48] Caller 22 (David):  
 What I do know, and it's really frightening, and it disturbs me to the core, is that it's going to be unleashed by our own government as a form of population control, because they may already have the cure.
