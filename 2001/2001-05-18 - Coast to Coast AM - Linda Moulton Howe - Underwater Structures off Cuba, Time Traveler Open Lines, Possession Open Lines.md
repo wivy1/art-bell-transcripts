@@ -8,7 +8,7 @@
 From the high desert and the Great American Southwest. I bid you all good evening, and good morning, and good afternoon, all around the globe. It's a great one indeed, though a little windy here in the high deserts. From the island of Guam in the Pacific, the Rock, eastward to the Caribbean and the U.S. Virgin Islands, various rocks, south into South America, north all the way to the pole and worldwide on the internet. And now on C-band. That's right, ladies and gentlemen. Now on C-band. In case you didn't hear me say it last night, corporations, big ones, sometimes are okay, and my company has been okay about this. We know there are a lot of people out there in the middle of absolutely nowhere that just cannot get reception, and so at my request, they bought a C-band transponder, and it's wonderful, actually. They sort of borrowed it from Fox News, which is nice too. But anyway, you can hear the show now on W3 or G, depending on how you look at it. Transponder 18, that's the Fox Movie Channel. Tune your audio to 6.8 wideband audio, and that's us, folks. That's us. So we're there from seven at night Pacific time until six a.m. the next morning. So we run a lot there, and anybody who wants to send reception reports may listen in and then email me `artbell@mindspring.com`. But you know, a lot of people did backflips to get this done, and I've been a big dish owner since the very beginning of it all, and so I favor it in terms of a medium. And even though I've got the little ones too, but the old faithful big dish C band, I still love. Now, one other item before we turn to something really important, we're going to have open lines tonight. And by the way, I don't know what we're going to do. Maybe a time traveler line, maybe a possessed person line, maybe both. I haven't made up my mind yet. But Friday night, Saturday morning is going to be open lines, with one exception, and that comes right now. I really want you to listen very closely to my words. The story is lost city off western Cuba, and you've got to grasp the implications of this. Most intriguingly, researchers using sonar equipment have discovered at a depth of about twenty-two hundred feet. We'll talk about the importance of that. It's almost a half a mile down. I've been reading this to you for three days. They've discovered a huge land plateau with clear images of what appears to be urban development, partly covered by sand. From above, the shapes they say resemble pyramids, roads, and buildings. ADC, the company, is excited but reluctant to speculate until a joint investigation with the Cuban Academy of Sciences and the U.S. National Geographic Society takes place early this summer. It is, according to Ms. Zelitsky of ADC, quote, "It is stunning. What we see in our high-resolution sonar images are limitless rolling white sand plains, and right in the middle of this beautiful white sand, there are clear, man-made, large-size architectural designs. It looks like when you fly over an urban development in a plane and you see highways, tunnels, and buildings. We don't know what it is, and we don't have the videotaped evidence of this yet. But we do not believe that nature is capable of producing planned symmetrical architecture, unless it's a miracle." She added that from an interview done at her office at Tarará, along the eastern coast of Havana. Now, I saw the story and I went, oh my God! It was Reuters, and I then I had Keith go and look for the story. I said, Keith, go see if this is a real Reuters story for me, would you please? And he did, and we've got it up there. Let's see, where is it? Was up there. Oh, gee, where has it gone? Let me roll down a little bit, see if it's still there. Keith, if you're listening, please put it back up there and under what's new, because of the significant, real importance of this, a really important. Do you understand? If you don't understand what this means, well, I guess the first job was to verify it was a real story, and that hadn't been so easy. So I've called upon my environmental reporter, my science reporter, really. She's done work in so many areas environmental documentaries. She's done just work in every area of science you can imagine for us, and I would never have the time to do the kind of follow up she does. It's the only way you can get to the truth, Linda Moulton Howe, and so she began looking into this story herself. And in a moment, she'll be here to tell you what she went through and what we found. Believe me, I tell you, sit right where you are, don't move a muscle.
 
 [00:06:59] Art Bell:  
-All right, now I want to do a little setup on this, a further setup on this, so that you understand what's going on. Investigator of crop circles, animal mutilations, things like the animal monkey man that's attacked yet again in Delhi. Wild story. Maybe it's Chuba. The latest, by the way, on that is that- Well, Linda, hi. Yeah, I always get so carried away with everything.
+All right, now I want to do a little setup on this, a further setup on this, so that you understand what's going on. Investigator of crop circles, animal mutilations, things like the animal monkey man that's attacked yet again in Delhi. Wild story. Maybe it's Chuba. The latest, by the way, on that is that- Well, Linda, hi. Yeah, I just get so carried away with everything.
 
 [00:07:27] Linda Moulton Howe:  
 Well, and also for Coast listeners, I'm the reporter and editor of `earthfiles.com`, and what I'm going to be playing and talking about is at my website under science. And this is, I think, who knows, Art, how big this story may ultimately be. But what started on this underwater city, reported off western Cuba, you and I were talking about Tuesday, Wednesday, Thursday, and today's Friday.
@@ -1112,7 +1112,7 @@ I don't have any tones right now. I had some earlier.
 How strong?
 
 [01:20:03] Caller 6 (David):  
-Last week.
+Past week.
 
 [01:20:04] Art Bell:  
 Right. How strong?
@@ -1160,7 +1160,7 @@ And I've been listening to your show, I would say, for many, many years. I used 
 Talk radio's good company.
 
 [01:21:38] Caller 7 (John):  
-Oh, yes, you were the best company a person could ever have while alone traveling to the bush.
+Oh, yes, you were the best company a person could ever have all alone traveling through the bush.
 
 [01:21:43] Art Bell:  
 Thank you.
@@ -2834,7 +2834,7 @@ Mm-hmm.
 Yes, sir.
 
 [02:25:04] Caller 18 (D):  
-Just turn off my CCRadio. Thank you. Won't interfere.
+Just turned off my CCRadio. Thank you. Won't interfere.
 
 [02:25:07] Art Bell:  
 Is that a superior radio or what?
