@@ -647,10 +647,16 @@ Oh, my dog, my little brown-eyed little love. I looked in her eyes about four di
 M.S. in electrical engineering, and a Ph.D. - so it's Doctor Radin - in psychology, both from the University of Illinois. For ten years, he conducted research on advanced telecommunication systems at AT&T Bell Labs, and GTE Laboratories. Then, for the majority of the last twenty years, he has investigated psychic phenomena, in academic and industrial positions. Dean served as a member of a classified research project investigating psychic phenomena, for the U.S. government, at SRI International, headed psi research programs in Silicon Valley for two scientific and industrial think tanks, has been senior scientist at the Institute of Noetic Sciences since 2001, and is also adjunct faculty at Sonoma State University in California. Dean's research has been featured in numerous magazines, and he's appeared on several radio and television programs. In addition, he is author of the book *The Conscious Universe*. Now, for those of you who would like something really creepy to do tonight as you listen to the program, I'll probably get in trouble for this, but go to Google and put in Princeton eggs. Like Princeton University, that's what it is, and then eggs. Princeton eggs. And if you can get to the actual website of the eggs themselves, and you don't think it's creepy? We're going to explain to you in a few moments exactly what it is you're seeing and hearing when you view the Princeton eggs on your computer. But it is a totally creepy, creepy experience. It creeps me out every time I do it, but I love it. So go ahead, go to Google and put in Princeton eggs, and then it'll kind of set the mood because you're going to hear it all explained here in a very few moments with Dean Radin. In all the years that I've been doing talk radio and this kind of talk radio, I've never found anything that I've been more interested, fascinated with, and in fact, sure of, than I have this whole consciousness thing. Dean Radin, welcome to the program.
 
 [00:41:36] Dean Radin:  
-Thanks, Art. It's good to hear you.
+Thanks, Art.
 
-[00:41:38] Art Bell:  
-And you as well. Now, I just finished sending a whole bunch of people up to the eggs. They're kind of fun, kind of interesting. I mean, it's I don't know, perhaps somewhat meaningless to just sit and watch them, but there's some sort of intriguing creepiness to it all. And they're going to be sitting there watching those and listening to that heartbeat-like sound with the dings and gongs every now and then, and they're going to be wondering what it is they're seeing because they're new to all this and have no idea what we're talking about.
+[00:41:37] Art Bell:  
+It's good to hear you.
+
+[00:41:38] Dean Radin:  
+And you as well.
+
+[00:41:40] Art Bell:  
+Now, I just finished sending a whole bunch of people up to the eggs. They're kind of fun, kind of interesting. I mean, it's I don't know, perhaps somewhat meaningless to just sit and watch them, but there's some sort of intriguing creepiness to it all. And they're going to be sitting there watching those and listening to that heartbeat-like sound with the dings and gongs every now and then, and they're going to be wondering what it is they're seeing because they're new to all this and have no idea what we're talking about.
 
 [00:42:10] Dean Radin:  
 Actually, I'm interested in why you're referring to them as creepy.

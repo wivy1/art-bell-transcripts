@@ -162,7 +162,7 @@ Okay, the radio's off.
 Okay, that's mandatory. First thing you do when you get on the air is turn it off.
 
 [00:25:02] Caller 3:  
-Yeah. Okay. Well, I just visited about some UFOs, and I'm kind of wondering which way to go with them. You know.
+Yeah. Okay. Well, I just visited by some UFOs, and I'm kind of wondering which way to go with them. You know.
 
 [00:25:15] Art Bell:  
 Meaning what?
@@ -390,7 +390,7 @@ It was spinning like it was rotating at a looked like a really like a good angle
 Well, number one, you if you see the space station, it's kind of like a star moving in a predictable course across the sky.
 
 [00:33:29] Caller 8 (Jeff):  
-And this exactly, and this thing was hovering more than it was. It was like hovering and rotating. And I blinked. I'm. I had a flashlight. I had a very kind of high powered magnum flashlight. We were here for a convention, and I took it, and I hit the light three times up in the sky, and it blinked back three times.
+And this exactly, and this thing was, it was, it was hovering more than it was. It was like hovering and rotating. And I blinked. I'm. I had a flashlight. I had a very kind of high powered magnum flashlight. We were here for a convention, and I took it, and I hit the light three times up in the sky, and it blinked back three times.
 
 [00:33:53] Art Bell:  
 All right, I appreciate the call. There you go. That's the kind of thing that I got thousands of emails about now. Coincidence? I think not. Our intent produced something, and I would look for it tonight as well. You might want to take a very careful look at your skies tonight, with the amount of intent flashing out there. I'm going to try it one more time here at the top of the hour. All we're trying to do is send a blast outward, asking whoever it is to go ahead and show themselves. Nothing more than dramatic. Nothing more dramatic than that. Just a showing, and if it's like last night, then I have got to begin to declare this a success. This is amazing. What intent and what mass minds can do together is absolutely amazing. I'm still very hesitant to explore other areas, but damn it, every time I've tried it, every time I've tried this with all of you, it has worked. Simple as that. Wildcard line, you're on the air. Good morning.
@@ -461,7 +461,7 @@ Coming up in a moment, Ralph Sawyer is an independent historical scholar, lectur
 Thank you, sir. And gongxi facai, which in Chinese means may you be prosperous.
 
 [00:41:17] Art Bell:  
-Why? Thank you. And it is my understanding. Now, my wife and I are expecting a baby girl.
+Oh, I thank you. And it is my understanding. Now, my wife and I are expecting a baby girl.
 
 [00:41:24] Ralph Sawyer:  
 Oh, fantastic! This is the year.
