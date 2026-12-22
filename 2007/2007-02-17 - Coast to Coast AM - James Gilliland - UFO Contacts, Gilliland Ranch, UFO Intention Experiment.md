@@ -44,7 +44,7 @@ Am I on the air right now?
 Yes, that's when I say you're on the air. That asks me.
 
 [00:18:47] Caller 2:  
-Okay, I'm leaving the room right now. I turn my radio off because I know I are.
+Okay, I'm leaving the room right now. I turned my radio off because I know I are.
 
 [00:18:52] Art Bell:  
 All right, go ahead.
@@ -56,7 +56,7 @@ But I know you talk about shadow people and stuff all the time.
 Yes.
 
 [00:19:00] Caller 2:  
-And I clean doctors' office, and they always have this deceased like a whiteboard, and they have deceased persons on there. But then they have their records room, and I saw a shadow like that went up from. I mean, it's probably an eight foot ceiling, but then went over it, and it looked like the Grim Reaper or something. And I wonder what you think about that.
+And I clean the doctor's office, and they always have this deceased like a whiteboard, and they have deceased persons on there. But then they have their records room, and I saw a shadow like that went up from. I mean, it's probably an eight foot ceiling, but then went over it, and it looked like the Grim Reaper or something. And I wonder what you think about that.
 
 [00:19:32] Art Bell:  
 I don't know what you think about that. It is logical, I suppose, that in a place where a number of people have died, whether that would be a hospital or a doctor's office, I don't think that many die in a doctor's office, but certainly in a hospital, where surgical operations are going on and where you have critical care units in place, and people are you know they die all the time. It happens. If in fact we go on and we don't quite go all the way on right away, and I do believe that I have good reason to believe that, then yes, you might have seen somebody who has passed away, and they might appear to you as a shadow person. That is to say, somebody now in another dimension, sort of. I'm Art Bell, mysterious and disconcerting. David in Oregon City, Oregon, adds: Ed Dames said the bees would die off. Do you remember Art? Said they'd go blind. Something about a change in the sun. And to be fair, Ed Dames did say that about the bees. And what's the latest news about the bees? Well, we're not sure, but they are mysteriously disappearing. We'll be right back.
@@ -281,7 +281,7 @@ I was driving home from work, and I was on the B shift. It was about. I'd say ab
 A yellow star.
 
 [00:36:44] Caller 8:  
-A yellow star. I kid you not. This sounds crazy, but I seen it on a movie. Actually, I started blinking my headlights on and off, on and off, to see if I would attract it. And sure enough, I kid you not, this thing started coming my way. Started coming towards my car. This thing got so close to my car. Don't get me wrong, it was about three, four hundred feet up in the air, but it got so close to my car that I started going home because this was in my old neighborhood. I started going home. I'm looking out my windows, and this thing is hovering over my car. Follow me home. So what I did is, it's crazy. I go home. My parents are like, you know, what's wrong with you? Looks like you just seen a ghost. I told him what happened. They laughed it off. My brother laughed it off. So my brother really started bugging me about it, laughing it off. And I said, "Hey, listen, get in the car. Let's go see if it's there." He gets in the car. We go to the same spot. Sure enough, that same yellow star is in the sky. Okay.
+A yellow star. I kid you not. This sounds crazy, but I seen it on a movie. Actually, I started blinking my headlights on and off, on and off, to see if I would attract it. And sure enough, I kid you not, this thing started coming my way. Started coming towards my car. This thing got so close to my car. Don't get me wrong, it was about three, four hundred feet up in the air, but it got so close to my car that I started going home because this was in my old neighborhood. I started going home. I'm looking out my windows, and this thing is hovering over my car. Follow me home. So what I did is, it's crazy. I go home. My parents are like, you know, what's wrong with you? Looks like you've just seen a ghost. I told him what happened. They laughed it off. My brother laughed it off. So my brother really started bugging me about it, laughing it off. And I said, "Hey, listen, get in the car. Let's go see if it's there." He gets in the car. We go to the same spot. Sure enough, that same yellow star is in the sky. Okay.
 
 [00:37:51] Art Bell:  
 And he this time he sees it.
@@ -841,7 +841,7 @@ Well, let's ask you this: if we had an original deal with them, in other words, 
 Well, from my understanding, I'm not an expert in the abduction end of it, and you know the Black Project and all the hidden bases and everything that's going on. But I'm aware of them, and they do exist. But obviously, there was some kind of a skirmish. I've heard quite a few stories about it from very high officials, and I guess there was they took a lot more than was expected, and the experiments weren't were going you know a little beyond what they expected, and so I guess there was some kind of a disagreement and a major breaking away of that deal, like you know, with me, I don't, you know, I always say, just because you're dead doesn't mean you're enlightened, or just because you're an alien doesn't mean you're enlightened. It's important to realize this that you know not all aliens really came here with our highest and best good in mind, and but that whole arena is being phased out right now, and the ones that are coming in now are the ones that have pretty much put a stop to that. So it's time now to start, you know, keep your discernment, but let's start greeting these beings in peace, and you know, see what they have to offer.
 
 [01:23:09] Art Bell:  
-So you're convinced. You began the program by saying so that disclosure is going to come from the sky. That suddenly the sightings, even though they're increasing right now, will what go exponentially higher?
+So you're convinced. You began the program by saying so that disclosure is going to come from the sky. That suddenly these sightings, even though they're increasing right now, will what go exponentially higher?
 
 [01:23:27] James Gilliland:  
 Yes, you know it's our destiny to join the rest of the universe in peace. And some of these beings I'm talking to are intensely spiritual. They're very very spiritual, and they talk about God, but they don't talk about the God that most of us believe in. They talk about more of a frequency, a force, a divine intelligence. It's nameless, and they said that those energies are pressing hard on the Earth right now, and this evolutionary process or this quantum leap in evolution that we're going through, they're a part of that. They're part of the beings that are orchestrating, helping to orchestrate this event and get us through these times.
@@ -1585,7 +1585,7 @@ Oh hi, thank you. Yeah, first hi Art James, and thank you for another great show
 Thank you.
 
 [02:32:42] Caller 19 (Mary):  
-Yeah, I got a quick kind of I guess UFO sighting, and then two questions if I can.
+But yeah, I got a quick kind of I guess UFO sighting, and then two questions if I can.
 
 [02:32:47] Art Bell:  
 Okay.
