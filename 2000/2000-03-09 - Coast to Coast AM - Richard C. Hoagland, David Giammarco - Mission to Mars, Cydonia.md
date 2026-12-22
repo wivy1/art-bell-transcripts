@@ -29,7 +29,7 @@ City on the Edge of Forever. Yeah. A few years ago, like four or five years ago,
 Yeah.
 
 [00:02:25] Richard C. Hoagland:  
-At some point, Brian De Palma got involved, and we need to find out exactly when and how. That's part of this mystery. And to Tom Jacobson, who was the producer of the film under Disney under Touchstone, it was De Palma who entered the idea into the script consultations and discussions. Well, let's have them, the mission to Mars, find the face on Mars. And it was De Palma whose idea was to design and put in all these extraordinary special effects. Which, by the way, I now know more about, and we'll get to some of the specifics later on without giving away the plot. And it turns out that something comes directly from the Enterprise. That's new news. Anyway, a few weeks ago, we got a heads up from some people in the industry. You know, Paul Davids is a friend of mine, and Hollace, his wife, is a senior VP now at Universal Studios.
+At some point, Brian De Palma got involved, and we need to find out exactly when and how. That's part of this mystery. And to Tom Jacobson, who is the producer of the film under Disney under Touchstone, it was De Palma who entered the idea into the script consultations and discussions. Well, let's have them, the mission to Mars, find the face on Mars. And it was De Palma whose idea was to design and put in all these extraordinary special effects. Which, by the way, I now know more about, and we'll get to some of the specifics later on without giving away the plot. And it turns out that something comes directly from the Enterprise. That's new news. Anyway, a few weeks ago, we got a heads up from some people in the industry. You know, Paul Davids is a friend of mine, and Hollace, his wife, is a senior VP now at Universal Studios.
 
 [00:03:11] Art Bell:  
 Right.
@@ -131,7 +131,7 @@ And yet he showed up to talk at that junket. So I don't believe that it could be
 All right, let's look at another aspect of this. Thank God for you, David. We kept hearing, and I kept getting faxes from people who have been saying I saw a trailer where they said, I mean, NASA did consult very heavily in this movie, right?
 
 [00:08:12] David Giammarco:  
-Oh, they had script approval.
+Even script approval.
 
 [00:08:13] Art Bell:  
 Script approval. All right, so we're getting these words that there's this trailer out there saying “Twenty-five years of cover-up will end.” Twenty-five years of cover-up? My God, there's no way that NASA would approve any such thing as that.
@@ -322,7 +322,7 @@ Well, that's just a phrase. I mean, you know. No,
 No. I mean, you know. Bob Jones called the Catholic Church a cult, so we're kind of in good company here.
 
 [00:19:36] Art Bell:  
-Yeah, no. Well, I didn't mean it in that sense. I meant it in good sense. A movie that 20 years from now, people are going to be still watching religiously.
+Yeah, no. Well, I didn't mean it in that sense. I meant it in a good sense. A movie that 20 years from now, people are going to be still watching religiously.
 
 [00:19:45] Richard C. Hoagland:  
 Yeah, but is Gone with the Wind a cult film?

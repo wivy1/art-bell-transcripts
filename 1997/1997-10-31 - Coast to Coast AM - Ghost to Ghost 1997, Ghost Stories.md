@@ -19,10 +19,10 @@ Cave Junction, Oregon.
 Right. Yeah. My mother was a faith healer, and I've seen a lot of things over the years. I'm years old. That they don't scare me anymore, but I've had several of them happen. One of them that really sticks out in my mind several years ago when my would-be wife and I were together. We were at my mother's house sleeping on the floor, and I woke up about three o'clock in the morning, and I seen this mist at the end of the bed, and it was a great mist. And so I lit up a cigarette, and I'm watching it, and it's moving back and forth, and it looked like the Grim Reapers would look like. And my wife woke up, seen it, hollered, and it went away. A week later, she come become very ill, and we took her to the doctor. They said it was an inflamed ovary. I took her home. We took her back again in another week, and they said it was stomach flu. And finally, something just told me to take her to another doctor, and her appendix broke had been broke for two weeks, and she almost died.
 
 [00:16:39] Art Bell:  
-Oh, that's much too long. Two weeks is
+Oh, that's much too long. Two weeks is much too long.
 
 [00:16:41] Caller 1:  
-Much too. Well, the doctor told her it was an inflamed ovary or stomach flu, but I got worried. She was looking really bad.
+Well, the doctor told her it was an inflamed ovary or stomach flu, but I got worried. She was looking really bad.
 
 [00:16:48] Art Bell:  
 Well, she was lucky to be alive at all.
@@ -928,7 +928,7 @@ It was all rearranged. Tell me something. This is just sort of a what if, but if
 Oh boy!
 
 [01:41:51] Art Bell:  
-You're on Earth. You're a spirit. You're among the living, but you're not. What would you-
+You're on Earth. You're a spirit. You're among the living, but you're not. What would you do?
 
 [01:42:01] Caller 11:  
 That's really hard. First of all, I don't think I'd want to be there.
@@ -1042,7 +1042,7 @@ Ha!
 And I, you know, got my nest made and I'm laying there, you know, just going off into dreamland, and something reached down and grabbed my ankle and shook it like, okay, you know, I'm up, but you know, I've had the last say. But these were things that not only I experienced, but the lady that I was dating experienced. My roommate, as a matter of fact, he still lives in the house which I've moved out of. I have since gotten married, and my wife was sitting at the computer one night playing solitaire, and our
 
 [01:49:12] Art Bell:  
-And it's still going on. My big guess,
+And it's still going on. Let me guess.
 
 [01:49:14] Caller 12:  
 Yeah, our daughter was laying on the bed and laying on the floor. They had she had an overnight friend come over. My wife was sitting there on the computer playing on the computer, and she kept hearing my daughter say, "We can leave my foot alone." Ha ha! And she thought this.
@@ -1138,7 +1138,7 @@ Like a human or what? What is the face?
 Yes, it was. Yes, it was a an old man. An old man, and his neck was stretched out. Yes, and I mean, I like looked at him and I said, you know, I don't mind hanging around or with you or whatever, but you know what? It's your pad. Just leave me alone, and you can hang around all you want.
 
 [01:52:17] Art Bell:  
-All right. Well, I find that as hard to believe. There's a guy who went to sleep with the something or another in his water bed, grabbing his ankle. I saw a man's head stretched out, old man's head stretched out in front of me, hanging in midair. I'm out of there. From the high desert, this is Ghost to Ghost AM.
+All right. Well, I find that as hard to believe. There's a guy who went to sleep with the something or another in his water bed, grabbing his ankle. If I saw a man's head stretched out, old man's head stretched out in front of me, hanging in midair. I'm out of there. From the high desert, this is Ghost to Ghost AM.
 
 [01:55:00] Heather Fraley:  
 Radio Network News. This is Heather Fraley. A teenage British au pair was sentenced to life in prison Friday in Massachusetts. 19-year-old Louise Woodward was convicted of murdering eight-month-old Matthew Eappen in February. Attorney F. Lee Bailey told CNN's Larry King Live he thinks the verdict should be thrown out by the judge after a defense motion is presented Tuesday.
@@ -2359,7 +2359,13 @@ You know I have.
 Yeah. Well, I have a copy of that. So if you want me to tell that.
 
 [03:48:17] Art Bell:  
-That's the Alaskan story. Yes. Do you know that story was told to us when we were in Alaska about two or three months ago?
+That's the Alaskan story, right?
+
+[03:48:20] Caller 28 (Anita):  
+Yes.
+
+[03:48:22] Art Bell:  
+Do you know that story was told to us when we were in Alaska about two or three months ago?
 
 [03:48:29] Caller 28 (Anita):  
 Oh, are you serious?
@@ -2842,7 +2848,7 @@ Okay. I'm going to explain a little bit of motivation for some of my actions, le
 I take it you were going in to test all this.
 
 [04:44:56] Caller 36 (John):  
-We were going in to test it all, right? And my friend had said that he had been in there and sent some things before, but he was in a stage at the time where he was, you know, just writing it all off. Ah, you know, got myself worked up and, you know, giving myself the spooks and such. So he wanted to try it again, sort of. And we both ended in during the day. It's fine. It's like everything sort of goes into hiding. Well, when you first walk in, there's a sort of hostile atmosphere. There's a it seems like there's a bunch of spirits, and some of the stories that have been circulating were such that musicians and such that practice there for the day to come have experienced such things as hearing the seats move around and looking out and seeing all the eyes, like our eyes in the audience, and all the seats, and that sort of thing. We sat there and I didn't see anything for a while, but there was a feeling that we weren't wanted. But after a while, it kind of settled down. It's like they ignored us. Maybe it's because it's an auditorium and they're, you know, used to people coming and going, but not at night so much. I don't know. But we started watching. There was a feeling that we should whisper and be very quiet. And we did notice a couple of I don't know what you call them motions in the balcony. There would be where there was some like emergency light, yeah, things or security light or something. And there would be like a black figure of a person would go towards the light and then disappear.
+I was going in to test it all, right? And my friend had said that he had been in there and sent some things before, but he was in a stage at the time where he was, you know, just writing it all off. Ah, you know, got myself worked up and, you know, giving myself the spooks and such. So he wanted to try it again, sort of. And we both ended in during the day. It's fine. It's like everything sort of goes into hiding. Well, when you first walk in, there's a sort of hostile atmosphere. There's a it seems like there's a bunch of spirits, and some of the stories that have been circulating were such that musicians and such that practice there for the day to come have experienced such things as hearing the seats move around and looking out and seeing all the eyes, like our eyes in the audience, and all the seats, and that sort of thing. We sat there and I didn't see anything for a while, but there was a feeling that we weren't wanted. But after a while, it kind of settled down. It's like they ignored us. Maybe it's because it's an auditorium and they're, you know, used to people coming and going, but not at night so much. I don't know. But we started watching. There was a feeling that we should whisper and be very quiet. And we did notice a couple of I don't know what you call them motions in the balcony. There would be where there was some like emergency light, yeah, things or security light or something. And there would be like a black figure of a person would go towards the light and then disappear.
 
 [04:46:32] Art Bell:  
 Feel like you'd catch it out of the corner of your eye.
