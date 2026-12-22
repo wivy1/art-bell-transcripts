@@ -92,10 +92,10 @@ And you were right. It is an ancient impact site. At least they think it's ancie
 All right, this is a bit long.
 
 [00:07:33] Art Bell:  
-It's a cute robot with wheels. It has wheels.
+It's a cute robot with wheels.
 
 [00:07:37] Richard C. Hoagland:  
-In a few days, they're going to be very cautious. Now, this whole thing has to you know unlimber itself. The petals of the protective lander, which is a tetrahedron, by the way, hint hint.
+It has wheels. In a few days, they're going to be very cautious. Now, this whole thing has to you know unlimber itself. The petals of the protective lander, which is a tetrahedron, by the way, hint hint.
 
 [00:07:49] Art Bell:  
 I knew you'd say that.
