@@ -750,7 +750,13 @@ Good evening, Art.
 Good evening, sir.
 
 [01:21:09] Caller 13:  
-Tonight. Okay. Listen, Art. I know you're quite an avid fan of amateur - well, not amateur radio, but yeah,
+Tonight.
+
+[01:21:10] Art Bell:  
+Okay.
+
+[01:21:11] Caller 13:  
+Listen, Art. I know you're quite an avid fan of amateur - well, not amateur radio, but yeah,
 
 [01:21:18] Art Bell:  
 Amateur radio. That's correct. Ham radio.
@@ -921,7 +927,13 @@ At the least.
 At least, right? Anyway, but Art, I want to tell you. So, after this, I thought, you know, I was just tripping. It was something that I saw, and my friend invites me to go to Washington State with him, and I'm in the back of a big rig truck. And George had somebody on - I'd never really thought about Coast to Coast before. George had somebody on the radio that said that he saw somebody turn into a reptilian, and when he described it, he said it started by the eyebrow. And I'm sitting in the back of this big rig, going up the 5 Freeway, and it occurred to me I didn't hallucinate. That doesn't happen. There are no pink elephants out there. He really did, you know. And Art, my life has been so strange since that occurrence.
 
 [01:36:44] Art Bell:  
-I see. I'm sure it has. All right. Well, listen. Thank you very much. That was interesting. I've often wondered about truck drivers out there. I think he said on the I-5 driving one of those big rigs. And do you have to wonder? Hopefully, he wasn't under any sort of influence like the one he described. And who needs friends like that? My God, they invite you in for a trip to another dimension, sit you down to a dinner plate, a dinner plate, mind you, full of hallucinogenic mushrooms. You apparently munch down, clean off the dinner plate, and then he tells you you're going to hell and calls the cops on you, and claims that it was some sort of homosexual encounter. I don't see how it gets any worse than that? Let's go to the first-time caller line. Maybe it does. You're on the air. Hello.
+I see. I'm sure it has.
+
+[01:36:46] Caller 16 (Paul):  
+All right.
+
+[01:36:46] Art Bell:  
+Well, listen. Thank you very much. That was interesting. I've often wondered about truck drivers out there. I think he said on the I-5 driving one of those big rigs. And do you have to wonder? Hopefully, he wasn't under any sort of influence like the one he described. And who needs friends like that? My God, they invite you in for a trip to another dimension, sit you down to a dinner plate, a dinner plate, mind you, full of hallucinogenic mushrooms. You apparently munch down, clean off the dinner plate, and then he tells you you're going to hell and calls the cops on you, and claims that it was some sort of homosexual encounter. I don't see how it gets any worse than that? Let's go to the first-time caller line. Maybe it does. You're on the air. Hello.
 
 [01:37:35] Caller 17 (Jason):  
 Hey, George, this is Jason in Kings Mountain.
@@ -1373,10 +1385,10 @@ Well, it actually kind of relates to what we're talking about tonight.
 Uh huh. And I've Googled her a million times and can't. She's like she fell off the face of the earth, but anyway, just wondered whether you might know where it happened to her.
 
 [02:19:34] Art Bell:  
-No, I'm sorry, I don't. And that's you're right. I mean, that's happened to a number of my guests. They have just virtually fallen off the face of the Earth. Certainly, that relates to the time travel guests that I've had. Of the people that I considered to have legitimately been working on time travel, they're all gone. They're literally all gone. Doctor, I've mentioned them before. Doctor David Anderson is a very good example of that. And then, of course, well, you all remember the man who stole some transformers. He's gone too. Wildcard line, you're on the air. Hello,
+No, I'm sorry, I don't. And that's you're right. I mean, that's happened to a number of my guests. They have just virtually fallen off the face of the Earth. Certainly, that relates to the time travel guests that I've had. Of the people that I considered to have legitimately been working on time travel, they're all gone. They're literally all gone. Doctor, I've mentioned them before. Doctor David Anderson is a very good example of that. And then, of course, well, you all remember the man who stole some transformers. He's gone too. Wildcard line, you're on the air.
 
 [02:20:11] Caller 29 (Bruce):  
-Hi, Bruce here from California, KFI Country. How you doing?
+Hello. Hi, Bruce here from California, KFI Country. How you doing?
 
 [02:20:14] Art Bell:  
 Hey, Bruce.

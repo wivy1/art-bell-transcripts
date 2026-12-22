@@ -511,7 +511,7 @@ Right, fairly obvious.
 I went and I looked and I found the most remarkable thing from the Scripps Institution of Oceanography at the University of California, San Diego this afternoon. Scientist named Benjamin Volcani, V-O-L-C-A-N-I, died in 1999. He was 84. In 1969, Volcani established the biological role of silicon in the most fundamental life processes through his work with diatoms, which are little single-cell aquatic plants that are the base of the marine food chain in the oceans of the whole world.
 
 [00:28:23] Art Bell:  
-Right, Richard, but I think Seth would probably say that's an obvious draw from science fiction. Seth,
+All right, Richard, but I think Seth would probably say that's an obvious draw from science fiction. Seth,
 
 [00:28:29] Seth Shostak:  
 Yes, I would say that. I think that it would pay instead of you know looking at these differences, and we ought to do that because, but I think that all the differences can be ascribed to either a good imagination or a fair familiarity with science fiction.

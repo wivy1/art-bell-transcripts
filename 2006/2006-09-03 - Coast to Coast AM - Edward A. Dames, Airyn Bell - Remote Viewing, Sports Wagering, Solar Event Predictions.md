@@ -169,16 +169,22 @@ Well, why don't you try?
 Yeah, that'd be a good idea.
 
 [00:32:26] Art Bell:  
-And if you do, I want pictures. No, all right, I'll take your suggestion to heart. Why not?
+And if you do, I want pictures.
+
+[00:32:30] Caller 4:  
+No, all right.
+
+[00:32:31] Art Bell:  
+I'll take your suggestion to heart. Why not?
 
 [00:32:32] Caller 4:  
 All right, I ask George, maybe get somebody on.
 
 [00:32:35] Art Bell:  
-All right, take care. Sure. I think though that you've got it wrong. You seem to be sort of saying that dinosaurs became birds, and I don't think that's the way it happened. I think birds are just said to be the last remaining dinosaurs. Not that a T Rex suddenly sprouted wings and began to fly. That certainly is more than just a little unlikely. Let us go to well. Let's see. So many choices. Let's go here and say I think from Los Angeles somewhere. You're on the air. Hello.
+All right, take care. Sure. I think though that you've got it wrong. You seem to be sort of saying that dinosaurs became birds, and I don't think that's the way it happened. I think birds are just said to be the last remaining dinosaurs. Not that a T Rex suddenly sprouted wings and began to fly. That certainly is more than just a little unlikely. Let us go to well. Let's see. So many choices. Let's go here and say I think from Los Angeles somewhere. You're on the air.
 
 [00:33:08] Caller 5 (Jim):  
-Yes, that's correct. Jim in Los Angeles.
+Hello. Yes, that's correct. Jim in Los Angeles.
 
 [00:33:11] Art Bell:  
 Hello, Jim.
@@ -277,10 +283,10 @@ All right. Well, I'm always willing to try something once, and so if it's Filipi
 Yeah, yeah. In the ingredients, it really says cheddar cheese.
 
 [00:36:14] Art Bell:  
-All right, you're on. I'll give it a try. Thank you very much. But I am a big, big fan of ice cream. In fact, right now I would say I've probably got about one and a half gallons of ice cream in the fridge awaiting me. First time call? No, no, no, no. Wildcard line. You're on the air. Hi.
+All right, you're on. I'll give it a try. Thank you very much. But I am a big, big fan of ice cream. In fact, right now I would say I've probably got about one and a half gallons of ice cream in the fridge awaiting me. First time call? No, no, no, no. Wildcard line. You're on the air.
 
-[00:36:32] Caller 6 (Tiff):  
-Hi, Art. Tiff from L.A.
+[00:36:31] Caller 6 (Tiff):  
+Hi. Hi, Art. Tiff from L.A.
 
 [00:36:33] Art Bell:  
 Hey, buddy.
