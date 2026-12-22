@@ -618,10 +618,10 @@ But I mean, who sits in a paneled room somewhere saying, "All right, here go the
 So, but after 9/11, you know, MIT were all howling at the fact that the brightest minds of the world were not coming to America because their visas were not being approved. Because you know the Homeland Security got overcautious and denied permission. At our university, quite a few of our Chinese PhD students could not come to the United States because Homeland Security got too antsy, as if these Chinese young students are going to be future terrorists in America, right?
 
 [01:23:41] Art Bell:  
-But we got smart, right?
+But we got smart.
 
 [01:23:44] Michio Kaku:  
-We got smart. And the other advantage that our educational system has is that it does allow the so-called genius to thrive. See, Bill Gates as a kid probably would not have done very well in China at all. While in this country, the Maverick, the Iconoclast, the Richard Feynman, the Bill Gates, they are allowed to flourish.
+Right. We got smart. And the other advantage that our educational system has is that it does allow the so-called genius to thrive. See, Bill Gates as a kid probably would not have done very well in China at all. While in this country, the Maverick, the Iconoclast, the Richard Feynman, the Bill Gates, they are allowed to flourish.
 
 [01:24:01] Art Bell:  
 So you assign a really big a quotient of importance to our individual entrepreneur.
