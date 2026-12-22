@@ -5,7 +5,7 @@
 **Topics:** Seattle Earthquake, Ghost to Ghost  
 
 [00:00:00] Art Bell:  
-This is Coast to Coast AM, and I'm Art Bell. Back from the flu, sort of. And I say sort of because I've still got a temperature running around a hundred. But we've got a lot to do, so let's get down to it. A powerful earthquake, as you know by now, rocked the Northwest today, shattering windows, showering bricks into sidewalks, sending terrified crowds running into the streets of Seattle and Portland, Oregon. Despite the 6.8 magnitude, damage and injuries were relatively minor, which experts attribute to the quake's depth. About 75 people treated in hospitals in Seattle and Olympia. There was one fatality, they're attributing to a heart attack. Still, the quake temporarily shut down the Seattle airport, knocked out power for hundreds of thousands of people. Cracked the dome atop the state Capitol in Olympia and briefly trapped about 30 people atop the swaying Space Needle, 605 feet above the city. That must have been quite a ride for those folks. Let's get straight to it. We've got a number of people lined up to talk to you. First is Jim Berkland. You know Jim very well, indeed. He was the county geologist for Santa Clara County for twenty years, as far as I know. Back then, the only official county geologist. And I want to get a word or two from Jim about what happened today. Jim Berkland. Hey, how you doing?
+This is Coast to Coast AM, and I'm Art Bell. Back from the flu, sort of. And I say sort of because I've still got a temperature running around a hundred. But we've got a lot to do, so let's get down to it. A powerful earthquake, as you know by now, rocked the Northwest today, shattering windows, showering bricks into sidewalks, sending terrified crowds running into the streets of Seattle and Portland, Oregon. Despite the 6.8 magnitude, damage and injuries were relatively minor, which experts attribute to the quake's depth. About 75 people treated in hospitals in Seattle and Olympia. There was one fatality, they're attributing to a heart attack. Still, the quake temporarily shut down the Seattle airport, knocked out power for hundreds of thousands of people. Cracked the dome atop the state Capitol in Olympia and briefly trapped about 30 people atop the swaying Space Needle, 605 feet above the city. That must have been quite a ride for those folks. Let's get straight to it. We've got a number of people lined up to talk to you. First is Jim Berkland. You know Jim very well, indeed. He was the county geologist for Santa Clara County for twenty years, as far as I know. Back then, the only official county geologist. And I want to get a word or two from Jim about what happened today. Jim Berkland. Hey, how are you doing?
 
 [00:01:24] Jim Berkland:  
 Howdy, Art. Well, this is pretty big news, and those that watch the website know that it was predicted by my site master, Will Fletcher.
@@ -158,7 +158,7 @@ Take care, Peter. And I'll tell you what, if you'll hold on just a moment, Jim, 
 Okay.
 
 [00:10:07] Art Bell:  
-All right. Stay right there. Jim Berkland, who was a county geologist for Santa Clara County for 20 years, will remain with us through the half hour. Ghost to Ghost will happen tonight. Bear with us. Yeah, that kind of a night. Good morning. This is Art Bell once again, and here is Jim Berkland again. Jim, the interesting thing that I thought Peter hit on was the emotional aspect of this. Oh yeah, you know the what it actually does to your psyche. The earth moving under your feet is the most out of control feeling I've ever felt. We had a 7.3 here in the desert that really rocked and rolled us. So I know exactly what it feels like.
+All right. Stay right there. Jim Berkland, who was a county geologist for Santa Clara County for 20 years, will remain with us through the half hour. Ghost to Ghost will happen tonight. Bear with us. Yeah, that kind of a night, huh? Good morning. This is Art Bell once again, and here is Jim Berkland again. Jim, the interesting thing that I thought Peter hit on was the emotional aspect of this. Oh yeah, you know the what it actually does to your psyche. The earth moving under your feet is the most out of control feeling I've ever felt. We had a 7.3 here in the desert that really rocked and rolled us. So I know exactly what it feels like.
 
 [00:10:46] Jim Berkland:  
 Oh, the World Series quake of 7.1 is the only quake that ever frightened me. I wasn't too sure the county building was going to withstand it, and I had those same what do you call them Vietnam flash as what do you call those things flashbacks?
@@ -2328,7 +2328,7 @@ And I turned around and it had nice, glowing red eyes.
 And.
 
 [02:34:49] Caller 18:  
-I left the house. Stayed outside all night.
+I left the house. Sat outside all night.
 
 [02:34:54] Art Bell:  
 No, I take it the Lord did not immediately intervene. Otherwise, red eyes would have been gone, right?
