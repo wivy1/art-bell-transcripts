@@ -76,7 +76,7 @@ I'm hanging in there. I'm checking my credit card daily to see if I've been char
 [00:11:30] Art Bell:  
 Thank you very much. I would say about eighty percent of the books have been delivered. You don't have yours yet. Not to worry. It is on the way. They go book rate, and so you know to some. It's really odd. Post office. Some things go, and others take forever. I don't get it.
 
-Art, when are you going to run for president? Answer: Never. You would make a great dictator. Well, I would that. Yes, your book is awesome. Thanks for the autograph copy. Keep up the great work. Good luck on your new radio station in Pahrump. Enjoy your days off. Tim in Irvine, California. Thank you. And yeah, I would. I think I would make a good dictator. I've got dictator blood in me. I know it. So do so. So do a lot of you. I've been told by so many of you that I am a dictator. That I've begun to think. Well, maybe I am. What would I do if I was dictator? Oh, I'd make a lot of changes. Yes, sir, sir. There would be changes. I'll tell you. The Bell regime would be a far different place, but fortunately, you see, that's why we have the Constitution, and we have this great country. So people like me cannot contemplate realistically, anyway, such things. East of the Rockies, you're on the air.
+Art, when are you going to run for president? Answer: Never. You would make a great dictator. Well, I would that. Yes, your book is awesome. Thanks for the autographed copy. Keep up the great work. Good luck on your new radio station in Pahrump. Enjoy your days off. Tim in Irvine, California. Thank you. And yeah, I would. I think I would make a good dictator. I've got dictator blood in me. I know it. So do so. So do a lot of you. I've been told by so many of you that I am a dictator. That I've begun to think. Well, maybe I am. What would I do if I was dictator? Oh, I'd make a lot of changes. Yes, sir, sir. There would be changes. I'll tell you. The Bell regime would be a far different place, but fortunately, you see, that's why we have the Constitution, and we have this great country. So people like me cannot contemplate realistically, anyway, such things. East of the Rockies, you're on the air.
 
 [00:13:04] Caller 2:  
 Hello.
@@ -944,7 +944,7 @@ Well, let's let's maybe refer back to your long-winded interview with him, which
 That's correct.
 
 [01:09:22] Dorian Weisel:  
-Okay, with that in mind, and passing that to scientists, your friends of mine, seismologists, who at the first hearing of of your interview with Gordon said this guy's off the wall, but all of them came back within a week and said, you know, everything he says makes a lot of sense.
+Okay, with that in mind, and passing that to scientists, dear friends of mine, seismologists, who at the first hearing of of your interview with Gordon said this guy's off the wall, but all of them came back within a week and said, you know, everything he says makes a lot of sense.
 
 [01:09:41] Art Bell:  
 Really?
@@ -1087,7 +1087,7 @@ Yeah, my neck's out there a million miles. All I can say is I feel it. I'm just 
 Right.
 
 [01:19:46] Art Bell:  
-But you listen to the program; you've heard a lot other people feel the same thing. I don't have a scientific basis for it. You seem to have more of one. Would you agree that right now, as not in my memory, volcanically with regard to earthquakes, the Ring of Fire is certainly come alive?
+But you listen to the program; you've heard a lot of other people feel the same thing. I don't have a scientific basis for it. You seem to have more of one. Would you agree that right now, as not in my memory, volcanically with regard to earthquakes, the Ring of Fire is certainly come alive?
 
 [01:20:09] Dorian Weisel:  
 Absolutely, we we what Gordon said, what you said in his press release is backed up by all sorts of press releases. If person people were just to follow the weekly, the little weekly report that comes out in people's Sunday papers, the Earthwatch report, you would know that they've been reporting the highest records of earthquakes per month in the six and above category all over the place. We are in a very heightened state of something, but that alone, I'm trying to point out for those in the California area that we're not just in a heightened state of having earthquakes generically, but those earthquakes are also showing us heightened heightened states of dramatic changes. Gordon says the first break in California will essentially be along the San Andreas Fault. He he in your interview said Eureka through Bakersfield.

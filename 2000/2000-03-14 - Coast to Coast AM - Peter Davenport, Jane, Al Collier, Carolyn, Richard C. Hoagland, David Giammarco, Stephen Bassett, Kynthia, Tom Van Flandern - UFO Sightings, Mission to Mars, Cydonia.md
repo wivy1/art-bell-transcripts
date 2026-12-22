@@ -1007,7 +1007,7 @@ Yes.
 And if he was thinking like Reagan, let's assume that Bush were to lose this fall, then John McCain could do a Ronald Reagan, and in four years could pick up all the marbles because obviously with his reform message and his straight talk and his military background and his kind of Eisenhower-esque demeanor, and people sick and tired of being lied to, McCain is in a position to capitalize on what's going to happen in the next four years and make a run for the White House then and probably win.
 
 [01:23:12] Art Bell:  
-No, I have a question for Mister Bassett back in Washington, and that is with regard to McCain. And I was big McCain booster and supporter. I think you probably know that, Stephen. Is there any chance in your mind that he may make a third party run?
+No, I have a question for Mister Bassett back in Washington, and that is with regard to McCain. And I was a big McCain booster and supporter. I think you probably know that, Stephen. Is there any chance in your mind that he may make a third party run?
 
 [01:23:28] Stephen Bassett:  
 No. McCain is first of all, and I also want to refer to Dick's statement, namely that McCain is more about winning the election. I mean, he wants to win, but actually, McCain views himself more as a man of destiny. He has alluded to this several times, and I think he is he has got a sense of greatness. He chose Star Wars

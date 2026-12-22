@@ -1265,7 +1265,7 @@ You're on the new coastline.
 On the new coastline.
 
 [01:47:55] Art Bell:  
-Yeah, you are. You are. If you look at the map, you're on the new coast. So you're on the. On the new high high high-priced property.
+Yeah, you are. You are. If you look at the map, you're on the new coastline. So you're on the. On the new high high high-priced property.
 
 [01:48:03] Caller 7:  
 We're going to have beachfront property after all.

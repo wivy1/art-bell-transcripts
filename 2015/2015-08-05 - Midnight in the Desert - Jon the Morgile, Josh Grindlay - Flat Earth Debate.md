@@ -229,7 +229,7 @@ You're not, of course, you're not seeing the curvature of the earth. You're seei
 With all due respect, Doctor, I think it's high time that you apply some rational skepticism towards the model.
 
 [00:18:52] Josh Grindlay:  
-No, no, no, no. Perfectly rational. That's what science is all about. All right, sir. You go back to the ocean, you and the mast disappearing last. You have precisely what we're talking about. Has nothing to do with perspective.
+No, no, no, no. I'm perfectly rational. That's what science is all about. All right, sir. If you go back to the ocean, you and the mast disappearing last. You have precisely what we're talking about. Has nothing to do with perspective.
 
 [00:19:03] Jon the Morgile:  
 You're actually, if you look at the videos, there's video evidence. There's plenty of it. You're wrong. That's a wives' tale. That's not what happens.

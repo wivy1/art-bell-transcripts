@@ -76,7 +76,7 @@ Yeah, if it- but we're talking about something in the case of the Russian object
 Well, I think that people need something like that to worry about, something to talk about, even if it's fictional, and it is fictional. But so, anyway,
 
 [00:14:20] David Darling:  
-Makes life more interesting, you know. I mean, and of course, scientists are open to all kinds of crazy ideas. There's all kinds of crazy ideas in science.
+It makes life more interesting, you know. I mean, and of course, scientists are open to all kinds of crazy ideas. There's all kinds of crazy ideas in science.
 
 [00:14:30] Art Bell:  
 Well, there's enough real stuff out there that can kill us, right?
@@ -692,7 +692,7 @@ I wasn't aware of this.
 I'm not. Yeah, I guess fast radio bursts. I'm not so familiar with that. Is this some sort of astrophysical or something like gamma ray bursts? Or do you know anything more about it? Because I'm not-
 
 [01:28:17] Caller 5 (Timothy):  
-No, there. I believe they're shortwave radio communications. Just about 20 seconds of some sort of audio at a time. And they've been heard since 2001. At least that's the records I can find at the moment. And the last one happened last year in 20- May of 2014.
+No, there. I believe there's shortwave radio communications. Just about 20 seconds of some sort of audio at a time. And they've been heard since 2001. At least that's the records I can find at the moment. And the last one happened last year in 20- May of 2014.
 
 [01:28:42] Art Bell:  
 Okay, well I monitor short waves, sir, myself very carefully. I'm a ham operator, and I haven't seen any news about what you're talking about in the short wave bands. Would you be so kind as to send me something on this? Do you have anything written?

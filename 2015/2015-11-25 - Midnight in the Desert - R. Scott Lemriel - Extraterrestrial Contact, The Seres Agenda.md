@@ -1904,7 +1904,7 @@ So you know I can understand why there might be a connection, and you know I hav
 Right, I know, but without proof, it's hubris. Anyway, thank you for the call very much. And here's somebody named Steve. Hi, Steve on Skype.
 
 [02:18:34] Caller 8 (Steve):  
-Hey, Art, calling in because I mean, this guy-he sounds very interesting. But why does he keep dancing around when you're asking him for proof? He just
+Hey, Art. I'm calling in because I mean, this guy-he sounds very interesting. But why does he keep dancing around when you're asking him for proof? He just
 
 [02:18:42] Art Bell:  
 Because he doesn't have it.

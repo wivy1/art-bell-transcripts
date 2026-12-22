@@ -534,7 +534,7 @@ It does. It does. But it is on the exterior. The ionosphere is extremely thick. 
 Well, a lot of people scoff at the reports of the thinned ozone, and I'm not one of them. The scientific evidence gathered by our own satellites seems to be fairly comprehensive. Hold on a moment, Frank. We'll be right to you. Seems to be fairly comprehensive regarding the thinning of the the ozone. And while I'm not a great believer in the warming theory, I have great doubts about that. I have not so many doubts about the thinning of the ozone. The ozone across North America, for example, over the last a decade or so, has thinned about ten percent. I have that wrong. It may be a longer period of time, but it's the last forty or fifty years certainly has thinned about ten percent. That has consequences. We are already feeling. We'll be right back.
 
 [01:01:42] Art Bell:  
-Joseph. And, Frank, we've got time for one call, so let's take it. When we get back at the top of the hour, everybody should get a pencil and paper. We're going to tell them how they can get your books. I don't know how you write so many. I wrote one that almost killed me. East of the Rockies, you're on the air with Frank Joseph. Hi.
+Joseph. And, Frank, we've got time for one call, so let's take it. And when we get back at the top of the hour, everybody should get a pencil and paper. We're going to tell them how they can get your books. I don't know how you write so many. I wrote one that almost killed me. East of the Rockies, you're on the air with Frank Joseph. Hi.
 
 [01:02:00] Caller 4:  
 Hi.
@@ -970,7 +970,7 @@ Yes, I am.
 Are you familiar with his theories with regard to tetrahedral physics?
 
 [01:34:14] Frank Joseph:  
-Yes, that's right. I've studied his tapes and his book.
+Yes, that's right. I've studied his tapes and his books.
 
 [01:34:16] Art Bell:  
 And you know the way he feels about the pyramids, and I think that he now carries a theory that parallels yours, that says that cataclysmic geographic, geologic activity can, in fact, be prevented by the use of pyramidal technology at the right points on Earth.

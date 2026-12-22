@@ -767,7 +767,7 @@ Mm-hmm. Well, I think it's just going to keep getting worse. I'm a born again Ch
 Are you?
 
 [00:37:16] Caller 12 (Meredith):  
-Yes. And stop saying that we think you're the devil's sojam because we do not.
+Yes. And stop saying that we think you're the devil's toe jam because we do not.
 
 [00:37:20] Art Bell:  
 Well, some do.

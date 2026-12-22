@@ -843,7 +843,7 @@ Yes.
 Yes, that's interesting. That's an interesting analogy.
 
 [00:58:58] Art Bell:  
-I don't know if it relates at all, but I just have to think of that when we're describing that. Well, what we're going to do, I hope, is to be taking calls here shortly.
+I don't know if it relates at all, but I just have to think of that when you were describing that. Well, what we're going to do, I hope, is to be taking calls here shortly.
 
 [00:59:07] Jim Berkland:  
 Please.
@@ -2827,7 +2827,7 @@ All right, there you are, ma'am.
 Well, I thank you so much, and it's really interesting.
 
 [02:52:05] Art Bell:  
-Thank you. Yes, it is. All right, here's one for you. If time allows, could you tackle this one? Assuming your hypothesis that water table hydraulic pressure frees up the plates, would the would would the drastic lowering of the water table in Central California, especially the San Joaquin Valley, cause the area to act optimistically as an anchor or pessimistically as a pivot?
+Thank you. Yes, it is. All right, here's one for you, Jim, if time allows, could you tackle this one? Assuming your hypothesis that water table hydraulic pressure frees up the plates, would the would would the drastic lowering of the water table in Central California, especially the San Joaquin Valley, cause the area to act optimistically as an anchor or pessimistically as a pivot?
 
 [02:52:33] Jim Berkland:  
 Oh no, I can't see it at all. This was written up in " We Are the Earthquake Generation" by Jeffrey Goodman, and he referred to the San Joaquin Valley as moving up and down, I guess, dozens of feet. I worked there with the Bureau of Reclamation for about three years, and there's two kinds of subsidence going on: a shallow subsidence caused by dry soils getting saturated, and they just collapse, and that causes up to oh twenty or thirty feet of subsidence, along with the pulling out the deep water table from the farmers and ranchers, and that also adds to groundwater table reduction and the surface dropping along with it. So those two main kinds of subsidence create big problems for canals and topographic surveys and everything else through there. But they're not; it will have nothing to do with the plates. The the theory that I talk about is that the the fault lines, the shallow, relatively shallow fault lines, are where the water collects and increases the pressure,

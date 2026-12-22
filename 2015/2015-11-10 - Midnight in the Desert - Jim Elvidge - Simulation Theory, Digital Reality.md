@@ -777,7 +777,7 @@ Well, no, that's a terrific question, and you know, I can definitely imagine. Yo
 Oh well, thank you.
 
 [01:45:07] Art Bell:  
-All right, Sean. Before you go, I'm going to ask you a question without giving it. You've got a Japanese last name, but your English is absolutely perfect. What's up with that?
+All right, Sean. Before you go, I want to ask you a question without giving it. You've got a Japanese last name, but your English is absolutely perfect. What's up with that?
 
 [01:45:19] Caller 5 (Sean):  
 Well,

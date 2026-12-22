@@ -1475,7 +1475,7 @@ Oh, there's a few other little quirks.
 That's quite enough, actually.
 
 [01:17:29] Caller 5 (Jack W.):  
-Yeah, it's quite enough. I'm not- I don't want to- I know there's other people out there. In fact, I was- I've been talking to one all evening.
+Yeah, it's quite enough. I'm not- I don't want to- I know there's other people out there. I know there's other people out there. In fact, I was- I've been talking to one all evening.
 
 [01:17:38] Art Bell:  
 I see.

@@ -39,7 +39,7 @@ Yes.
 I have to get two updates from you. How's the Bob Lazar situation going? And also, do you remember David Cerrito was on?
 
 [00:15:05] Art Bell:  
-Well, okay, one one thing at a time. Bob's fine. I talked to Bob, I think about two weeks ago, and all was well with him. I don't have any further update for you. I mean, Bob is somebody who tells the same story again and again. He doesn't vary. It doesn't get bigger. There's nothing really new to tell.
+Well, okay, one one thing at a time. Bob's fine. I talked to Bob, I think about two weeks ago, and all was well with him. I don't have any further update for you. I mean, Bob is somebody who tells the same story again and again and again. He doesn't vary. It doesn't get bigger. There's nothing really new to tell.
 
 [00:15:25] Caller 1 (Aaron):  
 Well, I thought his computer got nailed by the some SWAT team or something.
@@ -782,7 +782,7 @@ Oh yeah, yeah, definitely was ongoing, and they said it was to the point. The en
 Really?
 
 [00:51:58] Brendan Cook:  
-And they claimed that this entity was actually helping them build this machine. That he was giving him pointers on how to do it.
+And they claimed that this entity was actually helping them build this machine. That he was giving them pointers on how to do it.
 
 [00:52:04] Art Bell:  
 No.

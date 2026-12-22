@@ -8,7 +8,7 @@ From the High Desert and the Great American Southwest, I bid you good evening. A
 
 Now we'll get to the news in a second. I've got a couple of things I want to say and. going to say in less than an hour, I turn half a century. I'll be 50. It is my birthday, and so it'll be a fun show to do. And I have never in my life received such a wonderful birthday present as the one that I got today. It's a real whiz bang. 
 
-Er, now you guys, you know, I'm tied tightly to the information superhighway. We've got a bulletin board service up. I utilize heavily online services, the internet. I'm just all over the place, and these accesses require, of course, a computer. I've also undertaken to write a book, as you know, that process is underway. So the demands, as you can imagine, on my one computer have been overwhelming. Everybody wants a piece of it. Everybody always wants to be on it. 
+Er, now you guys, you know, I'm tied tightly to the information superhighway. We've got a bulletin board service up. I utilize heavily online services, the internet. I'm just all over the place, and these accesses require, of course, a computer. I've also undertaken to write a book, as you know, and that process is underway. So the demands, as you can imagine, on my one computer have been overwhelming. Everybody wants a piece of it. Everybody always wants to be on it. 
 
 So for some time, I have very much wanted a laptop computer, and I went to Hong Kong, and every time I got the opportunity, I went when I was there. I would go into a store and I would look at these beautiful laptop computers. Many of them running possibly as much as it seemed like $1,000 less than I could get them for here. The problem was, of course, they all had names that were indecipherable, and my thinking, and I believe I'm correct, was that do not buy a computer, no matter how good it looks, with a company name that is indecipherable, because when you get it back to the United States, nobody would be able to decipher it. So if you ever had a problem with it, you would be up the proverbial creek without a paddle. And in other words, it'd be a piece of junk if it broke. So I didn't buy one. 
 
@@ -155,7 +155,7 @@ I'll take that as good stern advice, and I'll do it.
 Okay.
 
 [00:26:55] Art Bell:  
-All right. Thank you. Hope he's all right. Sounds a little ominous, though. He's going to be leaving. Think he's going to step in the big corona. And be off. I don't know. He was a lot of fun. West of the Rockies, you're on the air.
+All right. Thank you. Hope he's all right. Sounds a little ominous, though. He's going to be leaving. Think he's going to step in the big corona. And be off. I don't know. It was a lot of fun. West of the Rockies, you're on the air.
 
 [00:27:18] Caller 3:  
 Hi, Art.

@@ -224,7 +224,7 @@ Spectacular! We applauded and cheered. It was -
 Okay. Both of you being in the industry, do either one of you have any conventional explanation for what you saw?
 
 [00:12:51] Russell:  
-I did not. I analyzed it carefully, trying to think of you know was this a spy satellite? Well, they don't go traipsing off into space. They lit up and made their presence known. They stopped, which was interesting in of itself.
+I did not. I analyzed it carefully, trying to think of you know was this a spy satellite? Well, they don't go traipsing off into space. They lit up and made their presence known. They stopped, which was interesting in and of itself.
 
 [00:13:06] Art Bell:  
 Yes.
@@ -359,7 +359,7 @@ Okay, well, thank you much.
 Thank you, guys. Both of them aerospace workers. So, you know that's pretty heavy stuff from my point of view. Anyway, you said you had a guest, James?
 
 [00:21:52] James Gilliland:  
-Yes, there's some other guests I should be on the list, but oh, the guess, yeah. It's what's happening right now is you know people ask you know why don't they land on the White House lawn? You know, in '52, they did fly over the White House lawn quite a bit.
+Yes, there's some other guests I should be on the list, but oh, the guests, yeah. It's what's happening right now is you know people ask you know why don't they land on the White House lawn? You know, in '52, they did fly over the White House lawn quite a bit.
 
 [00:22:03] Art Bell:  
 They did actually, yes.
@@ -374,7 +374,7 @@ I know there are near collisions, even some collisions, I believe, have been rep
 Oh yeah, I mean it's just undeniable there, and mainly it's just our press. We've had real good luck up here. We had ABC come up and Fox News covered it, and Evening Magazine covered it, and the History Channel and the Discovery Channel. We've had real good press because when they come up and see the evidence, the giggle factor just drops right there. And plus the long history, you know, with all you know, Dr. J. Allen Hynek and all the other top researchers. Steve Moreno talked a lot about that. He has all that history.
 
 [00:22:59] Art Bell:  
-All right. We do have others. So let me bring a Robert, I believe it is an aviation expert, on. Robert, welcome.
+All right. All right. We do have others. So let me bring a Robert, I believe it is an aviation expert, on. Robert, welcome.
 
 [00:23:08] Robert:  
 Good evening. How are you, folks?
