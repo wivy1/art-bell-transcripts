@@ -113,7 +113,7 @@ Sure, sure, and so you just after that experience, you just sort of filed it awa
 Yes, sir. Because the intelligence process is collect, evaluate, corroborate, and then come forward with your report. Yeah, that's exactly what I did. I didn't know what it was, so I put it in the back of my head. And here's Linda back.
 
 [00:20:35] Linda Moulton Howe:  
-All right. All right.
+All right, Art.
 
 [00:20:35] Art Bell:  
 Yes.
@@ -242,7 +242,7 @@ Do we know how they acquired it?
 All right. I just want to put one thing in here. It was Hermann Oberth who was referenced in the very important Keyhoe books as having knowledge of researching where the source of this non-human intelligence might be was Herman Oberth, who was talking to Keyhoe, right from that whole period of time that Keyhoe wrote about. And if everybody would go back and read Keyhoe books, they would begin to see that the pattern of what Colonel Corso and William Birnes are describing right now is laid out in another direction.
 
 [00:49:05] Art Bell:  
-Right, Linda. But my question is this: Maybe we can get a simple answer. It is suggested or said that the Germans had alien technology before we did, and my question is simply: Can anybody describe to me how the Germans acquired that, or do we simply know they have it and we don't know how they got it?
+All right, Linda. But my question is this: Maybe we can get a simple answer. It is suggested or said that the Germans had alien technology before we did, and my question is simply: Can anybody describe to me how the Germans acquired that, or do we simply know they have it and we don't know how they got it?
 
 [00:49:23] Linda Moulton Howe:  
 I'll tell you just one brief thing, and then I'll turn it over to Birnes again. That I was told by people during that 83-84 time period when I was working on that HBO project, and after that meeting with Doty at Kirtland, that the story went back to 1937, that the Germans had retrieved either a craft or portions of a craft with technology that our government was extremely concerned about. But proving exactly what was retrieved by the Germans and under what conditions, I do not know the details. And I'm going to turn it back to Mr. Birnes to make a comment, and then we'll go to the Colonel.
@@ -368,7 +368,7 @@ I went on, we used to joke around when he came into my office and he'd say, "Whe
 In other words, IBM, the big ones, who were working.
 
 [01:13:03] Philip J. Corso:  
-We went to well. These came in other factors. This particular one I'm talking about is a line of items. So one day, when we went to one of these industries and had a long, kind of like thing, and at the end of the day, right after supper, I motioned one of the German engineers, German scientists, I told him, "Why don't you take a walk with me?" I went to walk on it. What do you think? He said, "Carl, if I believe everything I've heard today, I've learned everything I've ever learned. So at times you might have to." He just stopped. He said, "I don't remember what you said." So from then on, and then on, Trudeau, when he assigned me as head of that team, made the statement, "This could be bigger than Los Alamos because it could make spaceships light as a feather, can be penetrated by radiation, cosmic action. No, no gunshots can penetrate it."
+We went to well. These came in other factors. This particular one I'm talking about is a line of items. So one day, when we went to one of these industries and had a long, kind of like thing, and at the end of the day, right after supper, I motioned one of the German engineers, German scientists, I told him, "Why don't you take a walk with me?" I went to walk on it. What do you think? He said, "Carl, if I believe everything I've heard today, I've learned everything I've ever learned. So at times you might have to." He just stopped. He said, "I'll remember what you said." So from then on, and then on, Trudeau, when he assigned me as head of that team, made the statement, "This could be bigger than Los Alamos because it could make spaceships light as a feather, can be penetrated by radiation, cosmic action. No, no gunshots can penetrate it."
 
 [01:14:01] Art Bell:  
 You're referring to the metal.
@@ -482,7 +482,7 @@ They weren't sub rosa or anything like that, right? Or any so we can't tell you 
 Fiber optics.
 
 [01:18:59] Philip J. Corso:  
-Yes. Now, also, let me get back to the story on the chip. On the integrated circuit.
+Yes. Now, also, let me get back to a little story on the chip. On the integrated circuit.
 
 [01:19:04] Art Bell:  
 All right. May I stop you and ask you: the material in those filing cabinets was that all from Roswell?
