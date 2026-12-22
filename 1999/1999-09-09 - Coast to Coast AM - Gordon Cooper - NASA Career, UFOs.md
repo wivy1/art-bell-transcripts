@@ -813,7 +813,7 @@ No.
 Nothing out there. Nearly anything at this point would be declassified, and you could talk about it.
 
 [00:54:35] Gordon Cooper:  
-That's right.
+That's correct.
 
 [00:54:38] Art Bell:  
 You've heard reports that on some Apollo missions there were inexplicable things that were seen. Have you not?

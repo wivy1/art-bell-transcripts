@@ -277,10 +277,10 @@ All right.
 All right. Thank you.
 
 [00:29:28] Art Bell:  
-All right. Thank you. Wildcard line, you're on the air. Hi.
+All right. Thank you. Wildcard line, you're on the air.
 
 [00:29:32] Caller 5:  
-Hello. Is this the Art Bell show?
+Hi. Hello. Is this the Art Bell show?
 
 [00:29:34] Art Bell:  
 It is, and you're on the air, sir.
