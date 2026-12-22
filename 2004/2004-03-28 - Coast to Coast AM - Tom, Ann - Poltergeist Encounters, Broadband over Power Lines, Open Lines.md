@@ -299,7 +299,7 @@ Oh, got it.
 Especially me.
 
 [00:14:06] Art Bell:  
-You remember? I asked you saw things. What have you actually seen move through the air?
+You remember? I asked you saw some things. What have you actually seen move through the air?
 
 [00:14:11] Tom:  
 Well, one of the earliest things here in the room was a stick of deodorant that flew across the room, and very recently,
@@ -323,7 +323,7 @@ Do me a favor.
 I'll tell you what she said.
 
 [00:14:44] Art Bell:  
-Well, that's right. Don't tell me fully what she said. Do me a favor though. Will you put the phone down for a second and go get your wife?
+Well, that's all right. Don't tell me fully what she said. Do me a favor though. Will you put the phone down for a second and go get your wife?
 
 [00:14:52] Tom:  
 Okay.
