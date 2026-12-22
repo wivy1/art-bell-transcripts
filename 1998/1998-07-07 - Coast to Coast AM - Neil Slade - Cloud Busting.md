@@ -236,7 +236,7 @@ So what's up?
 Well, I hear you're talking about the Japan problem with the space shuttle.
 
 [00:22:40] Art Bell:  
-Well, I'm not sure it's a problem, and I'm not sure it has anything to. It doesn't really have anything to do with the space shuttle, but they have begun their own space program, and they just launched a probe to Mars. That's what I say too.
+Well, I'm not sure it's a problem, and I'm not sure it has anything to do. It doesn't really have anything to do with the space shuttle, but they have begun their own space program, and they just launched a probe to Mars. That's what I say too.
 
 [00:22:55] Caller 4 (Arianne):  
 Yeah. Okay. Well, I just wanted to know if you had any more information on that.
@@ -353,7 +353,7 @@ Hi, this is Barry in Phoenix.
 Hi, Barry.
 
 [00:26:10] Caller 6 (Barry):  
-Hi. I just wondering what you're going to talk to Jack Smith about tomorrow night.
+Hi. I just wondering what are you going to talk to Jack Smith about tomorrow night.
 
 [00:26:16] Art Bell:  
 Oh, what do you think I'm going to talk to him about?
@@ -779,7 +779,7 @@ Well, a lot of us don't.
 Well, yeah, I know, but some do.
 
 [00:37:24] Caller 12 (Meredith):  
-Yeah, you're right. A lot of us don't. But I think, in my opinion, from a Christian point of view, yeah, I think it's going to keep on getting worse.
+Yeah, you're right. But a lot of us don't. But I think, in my opinion, from a Christian point of view, yeah, I think it's going to keep on getting worse.
 
 [00:37:34] Art Bell:  
 All right, I appreciate the call.
@@ -998,7 +998,7 @@ Absolutely.
 Okay. So this is what the mammal brain does. Now, also in the mammal brain, the mammal brain contains gateway switches which can which control the flow of energy to even higher, more advanced parts of the brain. Inside the mammal brain, the mammal brain is halfway between the most advanced parts, which is the outer layers of the brain, right? And the most primitive parts. So, and we'll get to how that works in a second. The outermost layer of the brain is called of the human brain is called the primate brain and the frontal lobes. Now, this is like the gray matter and the white wrinkly matter. When we look at a brain, this is what we think of when we see Frankenstein's brain in a jar.
 
 [00:54:21] Art Bell:  
-The only one I can remember, Young Frankenstein. Remember Abby Normal?
+It's the only one I can remember, Young Frankenstein. Remember Abby Normal?
 
 [00:54:26] Neil Slade:  
 Mm-hmm.
@@ -1052,7 +1052,7 @@ Well, I'm not sure that the Summer of Love really was exactly that. It was kind 
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art,
 
 [01:00:38] Art Bell:  
-And we've got Neil Slade here tonight. Neil studied the human brain with one of the greatest for many, many years, and he's here talking about the human brain this morning. Stay tuned. I think you'll find it absolutely fascinating. Listen, new crop circle on the website. Man, they're having quite a season in Great Britain, Clanfield, Hampshire crop circle, recorded June 19th. Now we've got a photograph for you on the website. You're going to want to take a look at this. They're becoming more complex as time goes on. Ah, I bet if we could control some great portion of that 90%, we'd probably understand exactly what they mean. What do you think? Anyway, a brand new one. We're going to do a show on crop circles pretty soon. We're going to bring a reporter who's over there, going through each and every one every day now in Great Britain on the air, and we'll probably bring him on the air from Great Britain. He'll talk to you about crop circles. See if he understands any more than he did previously. Once again, Neil Slade. Oh wait, there are a couple of things that I do want to mention. One again is the Cranfield, Hampshire crop circle. The other is when Keith gets back online. He's kind of out of pocket right now. I have sent him a ghost photograph that is really intriguing. You know, it's either a fake or it's one of the more interesting ghost photographs I've ever seen. One of the two. I don't know. You never know, but it sure is intriguing. And so we'll get that up on the website, I'm sure, before the night is done. The other is anybody. I think Linda Moulton Howe is also out of pocket right now, not in Philadelphia. I need to get hold of Linda Moulton Howe. So Linda, if you're out there, call me, or somebody knows where Linda is, tell her to call me, please. Sometime during the day, later in the day, between I don't know, 11 and 3 Pacific time, or something. I need to get hold of Linda Moulton Howe. All right. Now back to Neil Slade. Neil, hi.
+And we've got Neil Slade here tonight. Neil studied the human brain with one of the greatest for many, many years, and he's here talking about the human brain this morning. Stay tuned. I think you'll find it absolutely fascinating. Listen, new crop circle on the website. Man, they're having quite a season in Great Britain, Clanfield, Hampshire crop circle, recorded June 19th. Now we've got a photograph for you on the website. You're going to want to take a look at this. They're becoming more complex as time goes on. Ah, I bet if we could control some great portion of that 90%, we'd probably understand exactly what they mean. What do you think? Anyway, a brand new one. We're going to do a show on crop circles pretty soon. We're going to bring a reporter who's over there, going through each and every one every day now in Great Britain on the air, and we'll probably bring him on the air from Great Britain. He'll talk to you about crop circles. See if he understands any more than he did previously. Once again, Neil Slade. Oh wait, there are a couple of things that I do want to mention. One again is the Cranfield, Hampshire crop circle. The other is when Keith gets back online. He's kind of out of pocket right now. I have sent him a ghost photograph that is really intriguing. You know, it's either a fake or it's one of the more interesting ghost photographs I've ever seen. One of the two. I don't know. You never know, but it sure is intriguing. And so we'll get that up on the website, I'm sure, before the night is done. The other is anybody. I think Linda Moulton Howe is also out of pocket right now, not in Philadelphia. I need to get hold of Linda Moulton Howe. So Linda, if you're out there, call me, or if somebody knows where Linda is, tell her to call me, please. Sometime during the day, later in the day, between I don't know, 11 and 3 Pacific time, or something. I need to get hold of Linda Moulton Howe. All right. Now back to Neil Slade. Neil, hi.
 
 [01:02:50] Neil Slade:  
 Hi again.
@@ -1073,7 +1073,7 @@ Yeah. Okay. Well, you know, as I mentioned before, we've tried in our civilizati
 Yes.
 
 [01:04:02] Neil Slade:  
-And she was a Satanist or a she was a Satanist. She was a Satanist.
+And she was a Satanist or a... No, she was a Satanist. She was a Satanist.
 
 [01:04:08] Art Bell:  
 Hail Satan, whole thing.
@@ -1514,7 +1514,7 @@ Absolutely excellent. All right, hold on right where you are, and we will we'll 
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
 
 [01:42:27] Art Bell:  
-Again, here I am. In a moment, we're going to talk to Neil Slade and kind of get the simple 101 on how to do what he can do. Now, maybe it isn't going to be simple, but we'll do the best job we can. And then shortly, we're going to ask a couple of other questions, and then get the lines open. And for the open minds, for those who have actually done this, this cloud busting business, we'd love to talk to you. And we'll talk more about the implications of controlling the weather and maybe many other things with the power of your mind. All right, Neil Slade is here. And again, Neil studied under T.D.A. Lingo, a brain researcher, for 11 years at the Dormant Brain Research and Development Laboratory. And a lot of what you're hearing, I'm sure, sounds strange and even impossible to you. But it is not. It is indeed possible. And the things we have talked about with regard to yogis and what they are able to do. I know seems like new age gobbledygook, but it's not. It's scientifically established. As a matter of fact, the Sony Corporation. Let me read this one more time. It came from the South China Morning Post. The headline is Sony sees sense to discontinue ESP research. But now listen to the story. Japan's Sony Corporation says it has proved extrasensory perception exists, but nevertheless has closed down its ESP research facility because there did not seem to be any way to turn the knowledge into marketable products. The Japanese, Sony had a team of five researchers who spent seven years inviting people who have claimed psychic powers into their laboratories for a series of scientific tests to see if they really did have the power. The company spokesman, whose name I would not try to pronounce, said, "We found out experimentally that yes, ESP does exist, but that any practical application of this knowledge is not likely in the foreseeable future." That's from Sony. Now Neil Slade, I think, has some rather practical applications in mind, and right now we're going back to him, Neil. Welcome back.
+Once again, here I am. In a moment, we're going to talk to Neil Slade and kind of get the simple 101 on how to do what he can do. Now, maybe it isn't going to be simple, but we'll do the best job we can. And then shortly, we're going to ask a couple of other questions, and then get the lines open. And for the open minds, for those who have actually done this, this cloud busting business, we'd love to talk to you. And we'll talk more about the implications of controlling the weather and maybe many other things with the power of your mind. All right, Neil Slade is here. And again, Neil studied under T.D.A. Lingo, a brain researcher, for 11 years at the Dormant Brain Research and Development Laboratory. And a lot of what you're hearing, I'm sure, sounds strange and even impossible to you. But it is not. It is indeed possible. And the things we have talked about with regard to yogis and what they are able to do. I know seems like new age gobbledygook, but it's not. It's scientifically established. As a matter of fact, the Sony Corporation. Let me read this one more time. It came from the South China Morning Post. The headline is Sony sees sense to discontinue ESP research. But now listen to the story. Japan's Sony Corporation says it has proved extrasensory perception exists, but nevertheless has closed down its ESP research facility because there did not seem to be any way to turn the knowledge into marketable products. The Japanese, Sony had a team of five researchers who spent seven years inviting people who have claimed psychic powers into their laboratories for a series of scientific tests to see if they really did have the power. The company spokesman, whose name I would not try to pronounce, said, "We found out experimentally that yes, ESP does exist, but that any practical application of this knowledge is not likely in the foreseeable future." That's from Sony. Now Neil Slade, I think, has some rather practical applications in mind, and right now we're going back to him, Neil. Welcome back.
 
 [01:45:02] Neil Slade:  
 Hi, thank you.
@@ -1766,7 +1766,7 @@ And they're also very threatened little listeners right now.
 What the point I'm trying to make and I is that we don't know exactly why weather happens and what we may perceive as a negative may in the long run be a way that will encourage people to dig deeper into themselves.
 
 [01:59:01] Art Bell:  
-Look, I'll try anything. So I do want to try this. What how would you suggest we do it?
+Well, look, I'll try anything. So I do want to try this. What how would you suggest we do it?
 
 [01:59:07] Neil Slade:  
 I think that the area. I think if we pick a smaller area, and I believe this is the northeastern coast of Florida that's been hardest hit.
@@ -1973,7 +1973,7 @@ Okay.
 Somebody just sent me a fax with the following question: Art, what if there was some sort of meteorite, large rock, headed straight toward Earth on a definite collision course? If all the people or the majority in the world got together and began to visualize this rock being knocked off course, do you think we could all generate enough brain power to do it?
 
 [02:15:27] Neil Slade:  
-Okay. Is that a question for me?
+Okay. So, is that a question for me?
 
 [02:15:29] Art Bell:  
 I think it is.
@@ -2201,7 +2201,7 @@ Denver Colorado, the zip code again, please.
 80206\. Got it. All right, good. Let's move on west of the Rockies. You're on the air with Neil Slade. Hello.
 
 [02:33:36] Caller 15 (Sasha):  
-Hello. I'd like to say hi to Mr. Bell and Mr. Slade. This is Sasha. I'd like to thank you, Mr. Bell, for putting on this program because it's been a very joyous thing over the past two years. When I've listened to it, me and my grandmother and my brother and my mother have listened to it over the years, and I think you have very amazing guests and programs. And the question is for Mr. Slade: Is how far have you gone with the with this? I mean, what have you done?
+Hello. I'd like to say hi to Mr. Bell and Mr. Slade. This is Sasha. I'd like to thank you, Mr. Bell, for putting on this program because it's been a very joyous thing over the past two years. When I've listened to it, me and my grandmother and my brother and my mother have listened to it over the two years, and I think you have very amazing guests and programs. And the question is for Mr. Slade: Is how far have you gone with the with this? I mean, what have you done?
 
 [02:34:08] Art Bell:  
 That's a good question. We've talked about cloud busting. You have you gone beyond that, Neil?
@@ -2954,7 +2954,7 @@ No kidding. It's amazing.
 Well, there you go. What more proof? That's my case.
 
 [03:15:14] Caller 25 (Mary):  
-So I just had more of a comment than a question. And Neil, I'm delighted to hear you on Art again. I listened to your first show, and I emailed you then.
+But I just had more of a comment than a question. And Neil, I'm delighted to hear you on Art again. I listened to your first show, and I emailed you then.
 
 [03:15:25] Neil Slade:  
 Are you Mary B?
