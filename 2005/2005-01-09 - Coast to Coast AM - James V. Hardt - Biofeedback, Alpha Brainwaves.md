@@ -167,10 +167,10 @@ Okay. What I mean is though, you do need power to generate white noise. You say 
 Yeah, the energy comes from heat. It's one of the parts of heat. Just like if you have a liquid solution with small particles in it, they will move around at random too. The electrons will do the same thing in a circuit. So you'll turn heat into electricity if you rectify them.
 
 [00:17:59] Art Bell:  
-All right. Well, if you get an opportunity, email me a copy of whatever it is you're doing, and I'll. If I can help you out, I'd be glad to. I don't understand the concept exactly of what you're doing, but interesting. First-time caller line, you're on the air. Hello.
+All right. Well, if you get an opportunity, email me a copy of whatever it is you're doing, and I'll. If I can help you out, I'd be glad to. I don't understand the concept exactly of what you're doing, but interesting. First-time caller line, you're on the air.
 
 [00:18:13] Caller 4:  
-Hello.
+Hello. Hello.
 
 [00:18:14] Art Bell:  
 Hello. Turn your radio off, please.
@@ -3185,7 +3185,7 @@ Absolutely, absolutely. But an altered state in which the unconscious is in cont
 Uh huh. So the fact that you could not be hypnotized wouldn't have the first bit of effect with this biofeedback system because it's all conscious?
 
 [02:51:39] James V. Hardt:  
-All conscious, superconscious in some cases.
+It's all conscious. Superconscious in some cases.
 
 [02:51:45] Art Bell:  
 How would you delineate between an altered state of hypnosis and the state somebody's in when they're producing tsunamis of alpha?
