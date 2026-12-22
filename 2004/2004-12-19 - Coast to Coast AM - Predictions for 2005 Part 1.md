@@ -1055,7 +1055,7 @@ It just kind of amazes me. But as far as recording it, I just kind of, you know,
 No, I've got you, but I would think that after a while, when you begin hitting them, you would want to, oh, I don't know, write it on a piece of paper and mail it to yourself or something.
 
 [00:54:07] Caller 18 (Eddie):  
-Well, what I did do is I call family members and let them know that I've had another earthquake dream.
+Well, what I do do is I call family members and let them know that I've had another earthquake dream.
 
 [00:54:11] Art Bell:  
 Ah.
@@ -1698,7 +1698,7 @@ In Chicago.
 In Chicago, and what do you think? What about aliens?
 
 [01:29:53] Caller 30 (David):  
-I believe that my prediction is the aliens are not real, that they're really like either a werewolf or a vampire, and the reason I believe like that, which came to me in a dream.
+I believe that my prediction is that aliens are not real, that they're really like either a werewolf or a vampire, and the reason I believe like that, which came to me in a dream.
 
 [01:30:05] Art Bell:  
 Wait, wait, wait! Now, what we're after here is predictions. So, are you predicting that in the year 2005, aliens will be proven to be not real?
@@ -3047,7 +3047,7 @@ Well, that's all right. Where? What is your name?
 My name is Jim, and I'm calling you from Kansas City, Missouri, where I'm listening to you on News Talk Radio 710 KCMO.
 
 [02:36:01] Art Bell:  
-Yes, sir. And where your football team won today?
+Yes, sir. And where your football team won today, huh?
 
 [02:36:03] Caller 54 (Jim):  
 Yeah, big time. Yeah, and also I want to let you know that my cat Casper sends Yeti a very hearty Merry Christmas as well.
@@ -3191,7 +3191,7 @@ All right, it's down and registered number 52. All right.
 Well, we'll catch you again next year.
 
 [02:42:13] Art Bell:  
-Take care, buddy. All right, a celebrity versus tree in some way. I suggested falling out, hitting it, or falling out of it. And he said, "No, something maybe falling out of the tree, or the tree falling on a house, or the celebrity, or something." But that's a pretty odd one, so we will see. International line, you're on the air. Top of the morning to you.
+Take care, buddy. All right, a celebrity versus tree in some way. I suggested falling out, hitting it, or falling out of it. And he said, "No, something may be falling out of the tree, or the tree falling on a house, or the celebrity, or something." But that's a pretty odd one, so we will see. International line, you're on the air. Top of the morning to you.
 
 [02:42:31] Caller 57:  
 Hello, Art.

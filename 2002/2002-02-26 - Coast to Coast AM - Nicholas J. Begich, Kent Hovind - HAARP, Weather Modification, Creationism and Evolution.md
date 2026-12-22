@@ -1229,7 +1229,7 @@ And they developed very slowly. When they're 18 years old, they still look like 
 Yeah, you're right about the bones in the face continuing to grow. They do seem to do that. You're right.
 
 [01:24:36] Kent Hovind:  
-Let me try a hat that you had when you were twenty years old, see if you can get it on. You know, you'll find it won't fit.
+I mean, try a hat that you had when you were twenty years old, see if you can get it on. You know, you'll find it won't fit.
 
 [01:24:41] Art Bell:  
 No, no, no.
@@ -1730,7 +1730,7 @@ Would you lose your forehead and your frontal lobe?
 I can show you people today. You don't lose a frontal lobe. Okay, I show you people today that have very little forehead.
 
 [01:49:07] Caller 10:  
-Yes, as a- as a hairline, but not as a skull structure. As a skull structure, there's tremendous variation, you know, in modern Homo sapiens. I believe that Homo neanderthalensis is doing a few laps in our gene pool, which is not shared by certain, such as Trinkaus and others have written books on Neanderthal. But I think there's a pretty radical difference between Homo neanderthalensis and Homo sapiens. And that's just one example. You know, I would cite that. I just I can't see your basis for saying that. It just sounds very, very
+Yes, as a- as a hairline, but not as a skull structure. As a skull structure, there's tremendous variation, you know, in modern Homo sapiens. I believe that Homo neanderthalensis is doing a few laps in our gene pool, which is not shared by certain, such as Trinkaus and others have written books on Neanderthals. But I think there's a pretty radical difference between Homo neanderthalensis and Homo sapiens. And that's just one example. You know, I would cite that. I just I can't see your basis for saying that. It just sounds very, very
 
 [01:49:37] Kent Hovind:  
 Okay. Well, yeah, I think you're mistaken, though, to say that it's a different species. I think that if you had not found, for instance, if we only found fossils of a butterfly and a caterpillar, absolutely nobody would think that it's the same animal. But it is in different stages of life. And I think that if people that used to live to be four hundred, like the Bible says they did right after the flood, there might be some radical changes that would cause them to look very different from people that only live seventy or eighty today. So what? It's just still they're still human. They're fully recognizable as human.

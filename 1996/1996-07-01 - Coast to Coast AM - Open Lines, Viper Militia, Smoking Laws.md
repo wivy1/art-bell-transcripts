@@ -444,7 +444,7 @@ Okay, okay, I appreciate that.
 All right, thank you. Yeah, the chupacabra. They now-it's really becoming a cult thing, and there are chupacabra T-shirts, chupacabra coffee cups, probably chupacabra tie clips. Wonder if they make a chupacabra choker. First time caller line. You're on the air. Hi.
 
 [00:49:40] Caller 8 (Paul):  
-Hi, Art. How you doing?
+Hi, Art. How are you doing?
 
 [00:49:41] Art Bell:  
 I'm okay.
@@ -1257,7 +1257,7 @@ Oh, hi, Art.
 Hello.
 
 [01:37:24] Caller 19 (Gary):  
-Yeah, this Gary from Jackson, California.
+Yeah, this is Gary from Jackson, California.
 
 [01:37:26] Art Bell:  
 Yes, sir.
