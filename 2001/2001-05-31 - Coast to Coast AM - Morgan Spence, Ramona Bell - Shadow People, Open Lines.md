@@ -437,7 +437,7 @@ Well, the majority of the people calling me about this have been in their at the
 It makes a lot of sense. Enjoy your show a lot.
 
 [00:41:30] Art Bell:  
-Thank you. Noble, thank you, and take care. East of the Rockies, you're on the air. Good morning.
+Thank you. Oh, well, thank you, and take care. East of the Rockies, you're on the air. Good morning.
 
 [00:41:34] Caller 6 (Iron Mike):  
 Hey, how you doing, Art?
@@ -1583,7 +1583,7 @@ So that's sort of my theory about near death experience is that that could be, a
 Sure.
 
 [02:21:57] Morgan Spence:  
-And so certainly, extraterrestrials and shadow people and other beings would seem to follow that same behavior pattern. And I believe that a lot of people, from what they're reporting and the great diversification in the details, I believe that you know that support to that theory. Now, I believe also with regard to extraterrestrials, for example.
+And so certainly, extraterrestrials and shadow people and other beings would seem to follow that same behavior pattern. And I believe that a lot of people, from what they're reporting and the great diversification in the details, I believe that you know that supports that theory. Now, I believe also with regard to extraterrestrials, for example.
 
 [02:22:24] Art Bell:  
 I was going to ask you about them.
@@ -1961,7 +1961,7 @@ Well, one question that I would have is: photographic memory implies seeing some
 Well, it's more than just seeing. It's the that with the help of hypnosis, you can bring back the total sensations that you're experiencing.
 
 [02:48:41] Morgan Spence:  
-Well, when you get into hypnosis, that's an area where I'm not quite sure if that is reliable as we'd like to believe,
+Well, when you get into hypnosis, that's an area where I'm not quite sure if that's as reliable as we'd like to believe,
 
 [02:48:47] Caller 12 (Don):  
 But well, you have to have someone that's trained and not to lead someone.

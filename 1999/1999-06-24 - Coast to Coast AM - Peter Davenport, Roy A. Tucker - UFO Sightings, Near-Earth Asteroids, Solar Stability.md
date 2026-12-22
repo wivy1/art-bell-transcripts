@@ -1479,7 +1479,7 @@ Yeah, I was looking at the sun today with our instrumentation. There's a pretty 
 The minute she rounds about 200, it begins to get pretty interesting on the HF bands. Anyway, you know, a lot of people. We've got this satellite out there, SOHO, it watches the sun, and we're getting all these reports now on space weather that we've never heard before, and reports on the sun, and really weird things are going on in the media. I mean, they were all worried about Y2K at the beginning of the year, and then that we begin to get these reports that forget about Y2K. What's going to happen with our sun right around January of 2000 may be more of an impact than Y2K.
 
 [01:39:04] Roy A. Tucker:  
-I'm not really quite sure the reports. I'm aware that they've come up with some techniques of recognizing when there's going to be a fairly major coronal mass ejection.
+I'm not really quite sure of the reports. I'm aware that they've come up with some techniques of recognizing when there's going to be a fairly major coronal mass ejection.
 
 [01:39:18] Art Bell:  
 Some sort of S-like appearance.
