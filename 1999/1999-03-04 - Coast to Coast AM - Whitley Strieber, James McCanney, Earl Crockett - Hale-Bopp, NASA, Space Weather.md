@@ -857,13 +857,13 @@ Well, yeah.
 One of the reasons is that it's been a long time since they've been even close to being a civilian agency devoted to peaceful purposes.
 
 [00:44:13] Whitley Strieber:  
-I have to tell you that, and want to get into this when we come back from the break. I think there's more to this than them just trying to conceal the fact that their model of the universe doesn't work.
+I have to tell you that, and I want to get into this when we come back from the break. I think there's more to this than them just trying to conceal the fact that their model of the universe doesn't work.
 
 [00:44:24] Art Bell:  
 All right, we'll be right back. We'll be right back.
 
 [00:44:27] Art Bell:  
-I've had many people on here talking about the sun and ejecta and what's coming from the sun. Ed Dames, many others included, Gordon Michael Scallion, many, many, many, many people warning about what's going on with the sun. So I want to pursue this a little bit, but here's the way I want to pursue it, gentlemen. I need quick answers to these questions because we don't have a lot of airtime tonight. I'm out of here an hour early. Here's the fax. Just answer it for me. All right. Wait a minute. This is from Daryl in Los Angeles. "You mean that the only reason that NASA obscures this is intellectual egotism? That's really hard to swallow. So there's got to be another reason. What is it?"
+I've had many people on here talking about the sun and ejecta and what's coming from the sun. Ed Dames, many others included, Gordon Michael Scallion, many, many, many, many people warning about what's going on with the sun. So I want to pursue this a little bit, but here's the way I want to pursue it, gentlemen. I need quick answers to these questions because we don't have a lot of airtime tonight. I'm out of here an hour early. Here's the fax. Just answer it for me, Art. Wait a minute. This is from Daryl in Los Angeles. "You mean that the only reason that NASA obscures this is intellectual egotism? That's really hard to swallow. So there's got to be another reason. What is it?"
 
 [00:45:06] James McCanney:  
 Well, they don't know what the answers are. They're going to look rather foolish if they come out and say, "Well, look, we see new planets here." Somebody's going to ask them to explain it, and if they can't explain it,
@@ -1382,7 +1382,7 @@ Also at the University of Hawaii. Now, Doctor Hainaut's colleague, Doctor Tholen
 Yes.
 
 [01:02:52] Whitley Strieber:  
-The thing is that it wasn't a. It wasn't a secret at first, in the sense that after we did our first show on this subject, I called a number of observatories. I honestly, I know the Greenwich was one of them. I don't remember the names of two or three others besides that. I remember, and everyone I talked to, and there was also another listener, I believe, who called and sent you some faxes.
+The thing is that it wasn't a. It wasn't a secret at first, in the sense that after we did our first show on this subject, I called a number of observatories. I honestly, I know that Greenwich was one of them. I don't remember the names of two or three others besides that. I remember, and everyone I talked to, and there was also another listener, I believe, who called and sent you some faxes.
 
 [01:03:19] Art Bell:  
 Yes.
@@ -1718,7 +1718,7 @@ Directly to what we've been seeing here, and we now understand these things and 
 All right, gentlemen, we've got to hold it there. It's been extremely provocative. Thank you for the information, Whitley. Thank you for bringing all this together, my friend.
 
 [01:17:41] Whitley Strieber:  
-Art, it's always a pleasure.
+All right, it's always a pleasure.
 
 [01:17:43] Art Bell:  
 Okay, night, all.

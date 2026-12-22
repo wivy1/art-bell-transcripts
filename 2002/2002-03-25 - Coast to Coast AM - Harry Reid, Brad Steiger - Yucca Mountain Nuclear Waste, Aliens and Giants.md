@@ -992,7 +992,7 @@ Yeah, and printed it out.
 Brand new photograph.
 
 [01:50:17] Brad Steiger:  
-If that is real, amigo, that is a fantastic photo.
+If that is real, amigo, that is a fantastic photograph.
 
 [01:50:22] Art Bell:  
 You know what hit me about it was that it's you can see you have perspective because you've got the trees and so you know the size of the trees
@@ -1685,7 +1685,7 @@ When you see, you're going to be really excited because there's a lot more to it
 Well, no, there he had to know something. He had to obviously have to be onto something, right?
 
 [02:30:38] Caller 5 (John):  
-There's a lot of strange things, and even in the museum, he actually has. There's a piece of rock that has been unidentified. Also, nobody talks about that either. It's in the museum right now.
+There's a lot of strange things, and even in the museum, he actually has. There's a piece of rock that has been unidentified. Also, nobody talked about that either. It's in the museum right now.
 
 [02:30:49] Art Bell:  
 All right.

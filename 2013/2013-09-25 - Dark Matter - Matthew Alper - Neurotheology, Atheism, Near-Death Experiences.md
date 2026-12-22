@@ -220,7 +220,7 @@ Yeah. Oh, it is loud and clear. It just sounds like you get louder sometimes, an
 Okay.
 
 [00:26:21] Art Bell:  
-All right, all right, all right. So I guess we ask how you first came to write a book like this.
+All right, all right, all right. So I guess we asked how you first came to write a book like this.
 
 [00:26:30] Matthew Alper:  
 Well, and again to refer back to this new book, Icarus of Brooklyn, which is broken into three parts: childhood, adolescence, and adulthood, which is really early adulthood. The book actually only takes me to my 20th year, and it was basically about myself on a quest because I was a curious child, and the moment I kind of put together the fact that you know we're all going to die, I had questions, and I was very driven by those questions, probably more than most. And you know, ended up with a degree in philosophy, which really didn't answer any of my questions. But yeah, so it was sort of my life's quest, like I'm sure many people. And I eventually resigned myself to the fact that my life quest probably had no answer, at least one that I would ever resolve within my lifetime.
@@ -1203,7 +1203,7 @@ Massive Roswells, Art.
 Massive Roswells. Thank you.
 
 [02:06:54] Caller 1:  
-I just want to thank you for having Matthew back. I think you've clearly packed these early days with some of your most extraordinary guests you've had over the years. So thanks for that.
+I just want to thank you for having Matthew back. I think you've clearly packed these early days with some of your most extraordinary guests that you've had over the years. So thanks for that.
 
 [02:07:03] Art Bell:  
 Well, a lot of people did not exactly consider Matthew to be an extraordinary guest when I first had him on. I can guarantee you.
@@ -1473,7 +1473,7 @@ In a multifaceted-
 I agree.
 
 [02:22:31] Matthew Alper:  
-In a multifaceted community like America is supposed to be, the majority shouldn't rule. So if 10 out of 15 people believe in the Great Big Bird in our particular nation, they should not be able to force the other five to when they go to school to pray to Big Bird or to have Big Bird on in every storefront because it would be you know an insult to the Big Bird if we didn't have it there. That's all I'm saying. Go believe in Big Bird when you go to your church. Pray to Big Bird when you're at home. Decorate the walls with Big Bird.
+In a multifaceted community like America is supposed to be, the majority shouldn't rule. So if 10 out of 15 people believe in the Great Big Bird in our particular nation, they should not be able to force the other five to when they go to school to pray to Big Bird or to have to have Big Bird in every storefront because it would be you know an insult to the Big Bird if we didn't have it there. That's all I'm saying. Go believe in Big Bird when you go to your church. Pray to Big Bird when you're at home. Decorate the walls with Big Bird.
 
 [02:23:06] Caller 2:  
 No, no, well, I think we should all pray to the pharmaceutical companies, right?

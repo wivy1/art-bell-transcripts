@@ -1988,7 +1988,7 @@ No, I think that that 80% of that satellite's mission, and I'll link your listen
 Okay. Back to the lines. First-time caller line. You're on the air with Ed Dames. Good morning.
 
 [03:09:43] Caller 22:  
-Ah, how you doing there?
+Ah, how are you doing there?
 
 [03:09:44] Art Bell:  
 Okay. Where are you?
@@ -2288,4 +2288,4 @@ Okay, good. Ed, thank you very much.
 Thanks, Art.
 
 [03:24:21] Art Bell:  
-Take care. That's PSI TECH's Major Ed Dames. Yikes. So I hope you observed my earlier warnings. Otherwise, if you're the kind of person who's overly concerned about this sort of thing, you're probably pretty much overly concerned right Okay, if you want to get a copy of this program, and I understand that many, many, many, many are, and if the line is busy, continue to try calling tomorrow. You know, today during the day, whatever, tonight, whatever, on and on. And this applies not only to this program, but to any program we do with a guest here on coast. You can get it by calling 1-800-917-4278, and that's a number that's good twenty four hours a day, including right now. Do you have a pencil? Do you have You grab for it, I presume. Let me give you that number one more time. It's 1-800-917-4278 to obtain a copy of this program. Well, folks, that's it. I guess in more ways than one, huh? Keep a smile on that face. Tomorrow night we are going to do kind of an update with Joyce Riley with regard to the Gulf War syndrome. Particularly important in view of the fact that I think in the next seven to ten days we're going to be mixing it up again from the High Desert. Yeah, the High Desert. I'm Art Bell. Good night.
+Take care. That's PSI TECH's Major Ed Dames. Yikes. So I hope you observed my earlier warnings. Otherwise, if you're the kind of person who's overly concerned about this sort of thing, you're probably pretty much overly concerned right now. Okay, if you want to get a copy of this program, and I understand that many, many, many, many are, and if the line is busy, continue to try calling tomorrow. You know, today during the day, whatever, tonight, whatever, on and on. And this applies not only to this program, but to any program we do with a guest here on coast. You can get it by calling 1-800-917-4278, and that's a number that's good twenty four hours a day, including right now. Do you have a pencil? Do you have You grab for it, I presume. Let me give you that number one more time. It's 1-800-917-4278 to obtain a copy of this program. Well, folks, that's it. I guess in more ways than one, huh? Keep a smile on that face. Tomorrow night we are going to do kind of an update with Joyce Riley with regard to the Gulf War syndrome. Particularly important in view of the fact that I think in the next seven to ten days we're going to be mixing it up again from the High Desert. Yeah, the High Desert. I'm Art Bell. Good night.
