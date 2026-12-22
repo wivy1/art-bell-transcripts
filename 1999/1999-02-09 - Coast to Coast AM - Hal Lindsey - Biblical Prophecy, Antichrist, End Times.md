@@ -797,7 +797,7 @@ Well, what about those who would express the view that Muslims, that Catholics, 
 Well,
 
 [01:02:06] Art Bell:  
-These are kind of questions, by the way, that got me thrown out of Sunday school. So
+These are the kind of questions, by the way, that got me thrown out of Sunday school. So
 
 [01:02:09] Hal Lindsey:  
 Yeah, well, that's not a bad question. You know, who wouldn't ask that? You know, the only thing I can say is that God, if He was going to take the trouble to communicate with man, He would give us some sort of a secure way of knowing that it was from Him. And if, as the Bible claims, God stepped out of eternity into time and became a man in the person of Jesus Christ, so that He could then bear the wrath of His own justice against man and take it in our place. Such a terrible deed as that. I mean, I would think that he would want to make it known, and first of all, and secondly, that if he would go to such an extreme measure in order to rescue man, then there must be something very terrible that he sees that we need to be rescued from.
@@ -1553,7 +1553,7 @@ Absolutely
 A hell.
 
 [01:47:25] Hal Lindsey:  
-Jesus said, "What shall it profit a man if he gains the whole world and loses soul? What shall he give in exchange for soul?" I don't think God is stupid. I don't think God would have gone to such extreme means to redeem a man by dying in his place if there wasn't something horrible to be rescued from, and then to make that pardon He purchased for us free to anyone who will just accept it. He's not excluding anybody. He's gone to every, he's done every possible thing he can to make it free, and so if a man rejects it, he's excluding himself, and so you know I just when I look at death, I look at something that is a very permanent, very you know very scary unless you have some assurance that you know where you're going.
+Jesus said, "What shall it profit a man if he gain the whole world and lose his soul? What shall he give in exchange for his soul?" I don't think God is stupid. I don't think God would have gone to such extreme means to redeem a man by dying in his place if there wasn't something horrible to be rescued from, and then to make that pardon He purchased for us free to anyone who will just accept it. He's not excluding anybody. He's gone to every, he's done every possible thing he can to make it free, and so if a man rejects it, he's excluding himself, and so you know I just when I look at death, I look at something that is a very permanent, very you know very scary unless you have some assurance that you know where you're going.
 
 [01:48:35] Art Bell:  
 I interviewed a young lady the other morning, who over a period of about two hours gave the most remarkable story of an NDE I'd ever heard in my whole life. It was completely negative NDE. How she went to hell. People don't talk about these very frequently, and you wouldn't. You can imagine if you clinically died and you went to what appeared to be hell, you wouldn't come back and talk it up a lot.
@@ -2885,7 +2885,7 @@ Oh yeah. You see, this is something that I will agree with totally, and that is 
 I'm one of them.
 
 [02:53:18] Hal Lindsey:  
-Yeah, and I've seen too. I've seen on two or three occasions. But I believe the phenomena is real. The source is what I'm questioning.
+Yeah, and I've seen it too. I've seen on two or three occasions. But I believe the phenomena is real. The source is what I'm questioning.
 
 [02:53:34] Art Bell:  
 You think it could obviously you lean toward the possibility of it being demonic,
