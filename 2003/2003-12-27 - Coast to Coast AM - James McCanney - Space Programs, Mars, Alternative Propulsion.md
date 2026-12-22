@@ -590,7 +590,7 @@ If you go down.
 I've already clicked on that, so.
 
 [00:52:40] James McCanney:  
-Okay, the first one is an artist conception, of the of a shuttle-like craft that they decided not to build.
+Okay, the first one is an artist's conception, of the of a shuttle-like craft that they decided not to build.
 
 [00:52:47] Art Bell:  
 I remember that they built a copy of our shuttle that never flew, right?
@@ -1982,7 +1982,7 @@ No weather, so they should all be sitting there, and we would see. That's a very
 Well, I believe they said it was too bright or something, didn't they?
 
 [02:35:58] James McCanney:  
-The moon was too bright to- One day, some guy who didn't know better from NASA showed on the internet an entire picture of the full moon taken with the Hubble Space Telescope. You know, We all jumped up and down, screamed, and I imagine I think Richard Hoagland will remember this. That we went and said, "Hey, you guys said you couldn't take a picture of this little teeny patch of the moon because it was too bright, and here's the guy taking a picture of the entire full moon."
+The moon was too bright to- One day, some guy who didn't know better from NASA showed on the internet an entire picture of the full moon taken with the Hubble Space Telescope. You know, We all jumped up and down and screamed, and I imagine I think Richard Hoagland will remember this. That we went and said, "Hey, you guys said you couldn't take a picture of this little teeny patch of the moon because it was too bright, and here's the guy taking a picture of the entire full moon."
 
 [02:36:28] Art Bell:  
 Yeah.
