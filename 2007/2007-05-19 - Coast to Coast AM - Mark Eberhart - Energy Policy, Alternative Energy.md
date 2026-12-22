@@ -214,7 +214,7 @@ Uh huh.
 Yes.
 
 [00:18:24] Caller 6:  
-Said if that passed, that he believed that there would be riots, and you know, I just wanted to run that by you. But and I thought about Evelyn Paglini on the show saying that there would be riots this summer.
+He said if that passed, that he believed that there would be riots, and you know, I just wanted to run that by you. But and I thought about Evelyn Paglini on the show saying that there would be riots this summer.
 
 [00:18:42] Art Bell:  
 Yeah, she of course didn't specifically say you know what they would be about or anything else. I have taken a pretty good look at the immigration bill. I doubt it's going to pass in its present form. I think that giving more weight to skills and you know doctors and lawyers and all sort of thing and nurses is all a good idea. But taking weight away from family members for the purpose of immigration is probably going to cause a lot of trouble.
@@ -1673,7 +1673,7 @@ Well, I think we could have a dramatic effect. I think within twenty years, you 
 All right, Bob in Northern California, your turn with Dr. Eberhart.
 
 [02:21:36] Caller 30 (Bob):  
-Hi, Art. Uh, my- Dr. Eberhart. Listen, this is Bob up here in Northern California, and I'm looking at an article that was on the internet, and it talks about aluminum pellets combined with gallium. And this Jerry Woodall, engineering professor at Purdue University, accidentally stumbled on the system. He was cleaning a crucible containing liquid alloys of gallium and aluminum, and he added water to the alloy, and there was a you know a violent poof. And so that led him to do the research, and they've actually got a patent out now. They've the Purdue Research Foundation holds the title to the primary patent, and the they've licensed it to an Indiana startup company called AlGalCo LLC. So, Art, you might want to you know you might want to track that. That's one that I haven't heard of. And the advantages of it is that you know the hydrogen is generated on demand. You know, so you only produce as much as you need and when you need it. And have you heard about that, Dr. Eberhart, or is that something new to you?
+Hi, Art. Hi, Dr. Eberhart. Listen, this is Bob up here in Northern California, and I'm looking at an article that was on the internet, and it talks about aluminum pellets combined with gallium. And this Jerry Woodall, engineering professor at Purdue University, accidentally stumbled on the system. He was cleaning a crucible containing liquid alloys of gallium and aluminum, and he added water to the alloy, and there was a you know a violent poof. And so that led him to do the research, and they've actually got a patent out now. They've the Purdue Research Foundation holds the title to the primary patent, and the they've licensed it to an Indiana startup company called AlGalCo LLC. So, Art, you might want to you know you might want to track that. That's one that I haven't heard of. And the advantages of it is that you know the hydrogen is generated on demand. You know, so you only produce as much as you need and when you need it. And have you heard about that, Dr. Eberhart, or is that something new to you?
 
 [02:22:55] Mark Eberhart:  
 No, I haven't heard about it. But what you're saying it's an alloy of aluminum and gallium, and when you add water, it generates hydrogen.

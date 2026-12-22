@@ -587,10 +587,10 @@ Yeah, you know, I had a piece. I still have a piece, and I don't say where it is
 Exactly, and that's exactly what I've been doing since I started doing this until I my finances are not so good this morning.
 
 [00:40:21] Art Bell:  
-Yeah,
+Yeah, well, there you are.
 
 [00:40:22] Roger Leir:  
-Well, there you are. They're kind of bad.
+They're kind of bad.
 
 [00:40:24] Art Bell:  
 Yeah, there you are. So that's the way it's done, folks, and you can help out by ordering some of this material and understand more as well. Anything else on the explosion in China, Whitley?
@@ -1297,7 +1297,7 @@ We are just beginning to open that kind of Pandora's box.
 I don't know. Is it additional activity from the sun? Is it within our own Earth? I don't know that anybody knows the answers to these things. Really, I'm just noting what's going on.
 
 [01:44:01] James McCanney:  
-Great, exactly. So, what triggers these events? So that could possibly be one of them.
+Right, exactly. So, what triggers these events? So that could possibly be one of them.
 
 [01:44:07] Art Bell:  
 Well, look, I would note this, Professor. They don't. You know, there are enormous weather changes going on right now in the Orient and oh, in Europe, gigantic weather changes, and they're hardly being reported here.

@@ -739,7 +739,7 @@ Okay, let me tell you one other thing. You know Neale Donald Walsch, and he's a 
 Yes.
 
 [01:09:49] Joel Rothschild:  
-Okay. I've never met Neale Donald Walsch. He got a hold of my manuscript through his secretary, read the book, fell in love with it. But I got to tell you, here's a signal that happened with Neale Donald Walsch. Okay. Neale took my manuscript. His secretary fell in love with it. She put it in his luggage. He was doing a European tour. He carried it all over Europe, and he writes in in the foreword to my book that he got to the Piazza Michelangelo. He's looking at the River Arno, and he felt this huge urge, compelled to read my manuscript. And he reads it, and he calls it the treasure of treasures for which every thinking person has ever searched. Meant a lot to me because it meant that people would read my book and read my story. What's the coincidence? One month before Albert took his own life, we were in a thrift store, downtown L.A. We bought an engraving, and he actually picked it out. He said, "You got to buy this. You got to take it home with you." I didn't even like it. What was it an engraving of? The Piazzale Michelangelo, the view looking at the River Arno.
+Okay. I've never met Neale Donald Walsch. He got a hold of my manuscript through his secretary, read the book, fell in love with it. But I got to tell you, here's a signal that happened with Neale Donald Walsch. Okay. Neale took my manuscript. His secretary fell in love with it. She put it in his luggage. He was doing a European tour. He carried it all over Europe, and he writes in in the foreword to my book that he got to the Piazza Michelangelo. He's looking at the River Arno, and he felt this huge urge, compelled to read my manuscript. And he reads it, and he calls it the treasure of treasures for which every thinking person has ever searched. It meant a lot to me because it meant that people would read my book and read my story. What's the coincidence? One month before Albert took his own life, we were in a thrift store, downtown L.A. We bought an engraving, and he actually picked it out. He said, "You got to buy this. You got to take it home with you." I didn't even like it. What was it an engraving of? The Piazzale Michelangelo, the view looking at the River Arno.
 
 [01:10:51] Art Bell:  
 Oh boy,
@@ -933,7 +933,7 @@ Exactly,
 And and there is a signal now. How likely is it that of all the things they bring up would be a mason's ring, which which would not float, obviously.
 
 [01:27:09] Joel Rothschild:  
-Right. No, and these are the things that happen to me, and that's the nice thing about my book. Signals is that forget about all the hatred and and the the crap like that. Faxes. I'm getting people coming forward and telling me that they were embarrassed to tell these stories. This guy at the book signing said he he never told anyone the story. He did, and it's amazing how many people I'm getting twenty thirty emails a day. People telling me similar things that have happened.
+Right. No, and these are the things that happened to me, and that's the nice thing about my book. Signals is that forget about all the hatred and and the the crap like that. Faxes. I'm getting people coming forward and telling me that they were embarrassed to tell these stories. This guy at the book signing said he he never told anyone the story. He did, and it's amazing how many people I'm getting twenty thirty emails a day. People telling me similar things that have happened.
 
 [01:27:35] Art Bell:  
 Are you willing to accept email? I guess I better ask you that.
@@ -1029,7 +1029,7 @@ No.
 You know that's what it's based on, of course, that you keep coming back until you get it to some degree right. and one life doesn't seem like a long enough time to to do that.
 
 [01:30:55] Joel Rothschild:  
-There's a great book. There was an MD, Brian Weiss. You know Brian Weiss.
+There's a great book. There was an MD, Brian Weiss. Do you know Brian Weiss?
 
 [01:30:59] Art Bell:  
 I do,
@@ -1466,7 +1466,7 @@ One. There you had it. That sounds just about what it felt like to me.
 Yeah, it was so compelling that you could not possibly ignore it, and that's the way it was for me. But it only happened once. Wildcard line, you're on the air with Joel Rothschild. Hi.
 
 [02:05:22] Caller 5 (Jim):  
-Hi, This is Jim in Byron Center, Michigan.
+Hi, Art. This is Jim in Byron Center, Michigan.
 
 [02:05:25] Art Bell:  
 Yes, Jim.

@@ -857,7 +857,7 @@ Hard to believe.
 That's hard to believe.
 
 [01:24:14] James McCanney:  
-Yeah, you you can't breathe at that pressure. You know, I mean, talk about having a bad hair day.
+Yeah, you you can't breathe at that pressure. You know, I mean, talk about having a bad air day.
 
 [01:24:20] Unknown Speaker 1:  
 Yeah.
@@ -1784,7 +1784,7 @@ Okay. How do they get it?
 And there's two ways to do that. The eight hundred number, which is active, 800-289-2891.
 
 [02:32:49] Art Bell:  
-Okay. People are really slow on numbers. Yeah, half of them are half asleep right now, next to their bed and stuff, and they're turning on the light. So that number is 1-800-289-2891, and that's that's alive right now.
+Okay. People are really slow on numbers. Yeah, half of them are half asleep right now, next to their bed and stuff, and they're turning on the light. So that number is 1-800-289-2891, and that's that's live right now?
 
 [02:33:05] James McCanney:  
 That is live right now, and the the price is $28 for the two book set, and people can mention that if they want the pamphlet, they could add, I believe it's $5 for the *Surviving Planet X Passage* pamphlet, and through the eight hundred number. The other way is by mail order, and that's to the address J M C C, just those four letters J M C C, P O Box fifty eight five eight, Navarre N A V A R R E, Minnesota is MN.
