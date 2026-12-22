@@ -663,7 +663,7 @@ I don't know. With you,
 I got to tell you though, the Maitreya didn't really build up a lot of confidence in me. It didn't seem very credible. He was calling from St. Louis. Isn't that a dying city where like two thirds of the population, or like a third of it's like, disappeared?
 
 [01:41:20] Art Bell:  
-You know, I've heard that St. Louis is kind of dying away. Yeah, is that is it really true?
+You know, I've heard that, that St. Louis is kind of dying away. Yeah, is that is it really true?
 
 [01:41:25] Caller 6 (Bruce):  
 Yeah, like 20, 30% of the population has left. So to build a base of operations to be the religious leader of the world and pick St. Louis, I don't know. I'm a little skeptical.
@@ -1167,10 +1167,10 @@ Boiling pits of sewage at yahoo dot com? It used to be Edna Pringle at yahoo dot
 Until she left,
 
 [02:22:01] J.C.:  
-It was deleted. I don't know who destroyed it.
+It was deletated. I don't know who destroyed it.
 
 [02:22:05] Art Bell:  
-Deleted.
+Deletated.
 
 [02:22:06] J.C.:  
 Yes, something happened, and I believe she wiped the files so that I wouldn't be able to contact all these people that I could so I could administer to them to the new revelation which needs to save America. And little green men, if there are any such things, they're devils, demons.

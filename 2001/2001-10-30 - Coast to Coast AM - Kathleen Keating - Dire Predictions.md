@@ -2227,8 +2227,8 @@ Yes, yes, on the horns of a dilemma, to be sure. Okay, well, we'll find out, I g
 [02:01:03] Caller 24 (Henry):  
 Morning, Art.
 
-[02:01:04] Art Bell:  
-Good morning, sir.
+[02:01:04] Caller 24 (Henry):  
+Good morning, Kathleen.
 
 [02:01:05] Caller 24 (Henry):  
 Morning. This is Henry listening to Tucson 790 KNST.

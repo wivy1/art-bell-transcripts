@@ -3107,7 +3107,7 @@ Well, how nice to talk to you on the phone. Listen to you out here in Hawaii. My
 Hi, Bob.
 
 [02:35:54] Caller 36 (Bob):  
-How you doing? You sound different on the telephone.
+How are you doing? You sound different on the telephone.
 
 [02:35:57] Art Bell:  
 Ah, that everybody tells me that, Bob.
@@ -3404,7 +3404,7 @@ Yeah. So, they had torn down a mall and actually, they scattered out that site t
 I'm looking forward to the movie. I just wonder. Thank you for the call. With all of the news about asteroids, and I've got a lot of news sitting right here, and I've been kind of holding it because it is something we are going to discuss tomorrow night. I'm a little- is it wrong to be suspicious? I mean, all of a sudden we're told that they have found a near-Earth asteroid that has the possibility, a very short return time, of hitting Earth. Now, we've got a movie, or we've had many movies actually about this kind of thing, and I am, frankly and honestly, a little suspicious. Should I be? Do I have a reason to be? Are you? It's almost like fiction preceding reality, or a known reality being presented as fiction to accustom us to the idea. So when the sucker hits, we'll say, "Oh yeah, an asteroid." Now I know that sounds a little paranoid, and maybe it is, but I find it a little more than just simply coincidental. West of the Rockies, you're on the air. Hi.
 
 [02:53:37] Caller 40:  
-Hi, Art. How you doing?
+Hi, Art. How are you doing?
 
 [02:53:38] Art Bell:  
 Okay.
@@ -4171,7 +4171,7 @@ Yeah. Hi, Art. This is Paul from Green Bay.
 Hi, Paul.
 
 [03:23:53] Caller 52 (Paul):  
-Hey, how you doing today?
+Hey, how are you doing today?
 
 [03:23:54] Art Bell:  
 I'm doing.

@@ -198,7 +198,7 @@ Application for literature. I mean, there was some really interesting stuff list
 Well, Philip, gee, what's next for you? One of our nuclear labs? Hold on, stay right there. We're at the bottom of the hour. My guest is Philip Hoag. His book is No Such Thing as Doomsday. You know, it's true. As long as you look like you know what you're doing, you can go nearly anywhere.
 
 [00:14:22] Art Bell:  
-Guest is Philip Hoag, the Forrest Gump of underground control centers. Listen. Hoag, welcome back.
+My guest is Philip Hoag, the Forrest Gump of underground control centers. Listen. Hoag, welcome back.
 
 [00:14:32] Philip Hoag:  
 Okay, Art.
@@ -610,7 +610,7 @@ You know, all of that really is absolutely true, folks. I know it sounds fantast
 All right, back now to Philip Hoag. You know that listening to that commercial brings to mind another thing. If you're preparing for any potential difficulty of any sort, man-made or otherwise, you've got to worry about medicines. I mean, people depend on certain medicines in our society. We're kept alive for a long time by modern medicine. And what you're going to do if you can't get your medicine?
 
 [00:47:37] Philip Hoag:  
-Well, you know, I've got a in my book, No Such Thing as Doomsday, I cover everything from soup to nuts in extremely comprehensive fashion.
+Well, you know, I've got a in my book, No Such Thing as Doomsday, I cover everything from soup to nuts in an extremely comprehensive fashion.
 
 [00:47:46] Art Bell:  
 Well, I'd like to get some of that out on the air this morning. In other words, let us turn from what can happen, which we all pretty well know, to what we can do about it personally.
@@ -1390,7 +1390,7 @@ Well, but I'm saying for the folks that are going to hear your show and go to th
 All right, now you've talked us to the bottom of the hour, so hold on, sir. We'll come back to you, and we'll come back to Philip after the break. We've got a break here for a moment. Well, I don't know. Some people say this is crazy, and preparedness is crazy. And if that's what you think, then your head belongs right where it is, wherever that is. Be happy, warm and fuzzy.
 
 [01:20:44] Art Bell:  
-Now move back to Philip Hoag. There are a lot of people wish to talk to him. Listen, his book, so that you know, revised in June of 1999, second edition, is 406 pages, with 356 charts, pictures, and illustrations. This is-I guess it's a survival book, right?
+Now move back to Philip Hoag. There are a lot of people who wish to talk to him. Listen, his book, so that you know, revised in June of 1999, second edition, is 406 pages, with 356 charts, pictures, and illustrations. This is-I guess it's a survival book, right?
 
 [01:21:11] Philip Hoag:  
 Well, it's a book that covers all aspects of general preparedness, civil defense, and preparing for any type of disaster there is.
@@ -1783,7 +1783,7 @@ So nobody's-
 They're looking at mandatory population reduction.
 
 [01:41:59] Art Bell:  
-Nobody's ever accused you being right wing, have they?
+Nobody's ever accused you of being right wing, have they?
 
 [01:42:02] Philip Hoag:  
 No.
