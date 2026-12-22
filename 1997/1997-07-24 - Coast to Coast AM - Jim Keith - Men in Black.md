@@ -35,7 +35,7 @@ Exactly.
 But actually, there are hoaxers in the UFO community, and that that includes many prominent UFO researchers. And then, in addition to that, surprising me as I did this research is that there's apparently a supernatural connection. That there really is a supernatural Men in Black, and it's a category that we seem to know a whole lot about, but at the same time cannot explain whatsoever. As far as the government having this kind of alien connection that has been fed into the technology and so forth, it's quite possible. But I always use this kind of Occam's razor thing. I have not seen any proof of that. I do believe that there are all kinds of advanced government programs, and that there have been government aircraft that conform to the shape of flying saucers. But I've never seen that that single bit of data or that that one that got away that proves that that these advanced technologies come from aliens.
 
 [00:05:16] Art Bell:  
-What led you to even consider writing a book like this, which, by its very title, would I would assume to chronicle what history we know of the Men in Black? I mean, casebook after all. So, what led you to be interested in this?
+Jim, what led you to even consider writing a book like this, which, by its very title, would I would assume to chronicle what history we know of the Men in Black? I mean, casebook after all. So, what led you to be interested in this?
 
 [00:05:35] Jim Keith:  
 Boy, that's quite a question. You know, I got interested in UFO and the occult at the age of seven. That was in 1957, and I believed every word that these wild contactees like Adamski and Truman Bethurum had to say about their flights to Venus and so forth. And I've continued to have an interest in the paranormal. Now, why I specifically dug into the Men in Black is really for the obvious reason it's very interesting, and that's how I choose my next book at any given time. Is what is piquing my own interest, so that this, so that my research is really more like play than it is like doing a day job.
@@ -1295,7 +1295,7 @@ And kind of make us woke up because I heard some footsteps, to make us and leave
 Yes.
 
 [01:45:53] Caller 14 (Cougar):  
-So I woke up Tom, and I he woke up, and I said, "You hear that?" He said, "No." I said, "What are you hearing?" He basically was awake, but he was asleep when he was talking to me.
+So I woke up Tom, and I he woke up, and I said, "Did you hear that?" He said, "No." I said, "What are you hearing?" He basically was awake, but he was asleep when he was talking to me.
 
 [01:46:04] Art Bell:  
 I understand.
@@ -1355,7 +1355,7 @@ And they said, no, don't worry about it. You know, it's probably nothing. About 
 Yes.
 
 [01:49:46] Caller 15:  
-And it just leads all the way up and goes down the other side. We saw a caravan of trucks, a big flatbed truck and little vans and things like that. Army, of course, coming from the base. It goes over the pass. And an hour after that, it came back and was something on the flatbed truck under a cover. And you can see all of this from you know because it's a really small place, White Sands.
+And it just leads all the way up and goes down the other side. We saw a caravan of trucks, a big flatbed truck and little vans and things like that. Army, of course, coming from the base. It goes over the pass. And an hour after that, it came back with something on the flatbed truck under a cover. And you can see all of this from you know because it's a really small place, White Sands.
 
 [01:50:05] Art Bell:  
 Ah.
@@ -1373,7 +1373,7 @@ Yeah, whatever. I have no idea what it was. And then I was playing tetherball la
 Sure.
 
 [01:50:36] Caller 15:  
-You know, and it was like an escort or something. And I just remember them sitting on the couch in our living room talking, and I could see them through the back window. And I was playing tetherball. I could. I mean, it was like the big thing at my school. I didn't care. I was just playing tetherball, and I don't know. My mom was really freaked out about the light and everything. She always talked to me. She was talking to me that whole night about it. And they came back out, and I was like, "Who are those people?" And my mom's like, "Oh, some people I work with." And then she goes, "She was talking about it. She goes, that light was just a another one of the war games that they're playing on the mountains, and which they do about every weekend."
+You know, and it was like an escort or something. And I just remember them sitting on the couch in our living room talking, and I could see them through the back window. And I was playing tetherball. I could. I mean, it was like the big thing at my school. I didn't care. I was just playing tetherball, and I don't know. My mom was really freaked out about the light and everything. She always would talk to me. She was talking to me that whole night about it. And they came back out, and I was like, "Who are those people?" And my mom's like, "Oh, some people I work with." And then she goes, "She was talking about it. She goes, that light was just a another one of the war games that they're playing on the mountains, and which they do about every weekend."
 
 [01:51:14] Art Bell:  
 So you're suggesting that was your experience, your family's experience with Men in Black?
@@ -1742,7 +1742,7 @@ This is going to be a very, very, very interesting trip.
 Did you ever hear the Knights of the Apocalypse?
 
 [02:24:05] Art Bell:  
-I never. No, and no, but somehow one can absolutely imagine that there is such a group. I don't know if they call themselves the Knights of the Apocalypse. It's certainly a pretty horrifying name. But I mean, sure, the Church absolutely believes the Antichrist is coming, and I am sure that they have very special groups that are following leads, looking for exactly that occurrence. Of course, I believe it. Yes,
+I never heard. No, and no, but somehow one can absolutely imagine that there is such a group. I don't know if they call themselves the Knights of the Apocalypse. It's certainly a pretty horrifying name. But I mean, sure, the Church absolutely believes the Antichrist is coming, and I am sure that they have very special groups that are following leads, looking for exactly that occurrence. Of course, I believe it. Yes,
 
 [02:24:40] Caller 21 (Vince):  
 And I have a feeling something's up too. Whether it's the quickening or whatever, something's up with the whole alien phenomena that we are experiencing nowadays.
