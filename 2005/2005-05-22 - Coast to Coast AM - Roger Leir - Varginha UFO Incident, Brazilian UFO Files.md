@@ -1729,7 +1729,7 @@ Yes, yes, and there we know also from other testimony that an autopsy was done, 
 How do we know he did the autopsy?
 
 [02:28:23] Roger Leir:  
-Because the witnesses there at the university that he was there doing the autopsy. We got the testimony. Also, he was a teacher there and held classes, and the class members knew that he was doing an autopsy on some kind of a non-human, non-terrestrial being. And they asked him, they pushed him, they begged him as part of the class structure for further information. And he told them, he said, "I will never talk about this in your lifetime."
+Because the witnesses there at the university said that he was there doing the autopsy. We got the testimony. Also, he was a teacher there and held classes, and the class members knew that he was doing an autopsy on some kind of a non-human, non-terrestrial being. And they asked him, they pushed him, they begged him as part of the class structure for further information. And he told them, he said, "I will never talk about this in your lifetime."
 
 [02:28:59] Art Bell:  
 So many witnesses seem to say about that, don't they?

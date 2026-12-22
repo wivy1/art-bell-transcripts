@@ -767,7 +767,7 @@ Yeah, this is Steve in San Francisco.
 Hello, Steve. How are you?
 
 [00:40:38] Caller 3 (Steve):  
-Oh, pretty good. Yeah, I got a ghost story. I got to kind of set the stage for it a little bit. All right. I bought this turn-of-the-century house that was kind of run down. Actually, it was owned by an old man and never used to see him. Everything used to be closed up, and my wife really liked the house, and so.
+Oh, pretty good. Yeah, I got a ghost story. I've got to kind of set the stage for it a little bit. All right. I bought this turn-of-the-century house that was kind of run down. Actually, it was owned by an old man and never used to see him. Everything used to be closed up, and my wife really liked the house, and so.
 
 [00:40:56] Art Bell:  
 Is this in San Francisco?
@@ -1157,7 +1157,7 @@ Like a like something coming up against the wall.
 Gotcha.
 
 [01:02:38] Caller 6 (Joanne):  
-Okay, so I'm like, this is weird. So I look around again and I look to my left and there's my oval clock on the floor. Oh. Now I had been checking this clock for the last say two hours of movie. Now what you have to understand is my living room at the time was like 14 feet long, hardwood floors.
+Okay, so I'm like, this is weird. So I look around again and I look to my left and there's my oval clock on the floor. Oh. Now I had been checking this clock for the last say two hours of the movie. Now what you have to understand is my living room at the time was like 14 feet long, hardwood floors.
 
 [01:02:59] Art Bell:  
 Right.
@@ -2711,7 +2711,7 @@ I work here.
 Or working in a place like that.
 
 [02:47:12] Caller 22 (Trevor):  
-I don't mind it. It's actually not too bad, considering some of the other stuff that goes on here, like you go through every once in a while, you hear music and the TV's off. There's no radios on, and it's just all of a sudden you just cock your head a bit and you can hear it real faint. And you try and find it, you'll never find it. People come in and where's the bar? There's no bar. There is though. I can hear the music. There is no music, but and this is when I only had three people living here at the time.
+I don't mind it. It's actually not too bad, considering some of the other stuff that goes on here, like you go through every once in a while, you hear music and the TV's off. There's no radios on, and it's just all of a sudden you just cock your head a bit and you can hear it real faint. And you try and find it, you'll never find it. People come in and where's the bar? There's no bar. There is though. I can hear the music. There is no music, bud, and this is when I only had three people living here at the time.
 
 [02:47:39] Art Bell:  
 Do you tell them what it is?
