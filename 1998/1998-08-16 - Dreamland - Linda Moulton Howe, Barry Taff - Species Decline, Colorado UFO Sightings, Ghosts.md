@@ -257,7 +257,7 @@ I see.
 That's all it is.
 
 [00:33:47] Art Bell:  
-Boy, I'll say it does. All right. What I would like you to do, if you would, is to tell us about yourself this time. Sort of your life story, including your professional career and how you got into all this.
+Well, I'll say it does. All right. What I would like you to do, if you would, is to tell us about yourself this time. Sort of your life story, including your professional career and how you got into all this.
 
 [00:34:00] Barry Taff:  
 Well, the reason I'm into this field, I should. Well, actually, my background is I've been a parapsychologist for, I've worked in this field for approximately thirty years. I worked out of UCLA's former parapsychology laboratory from 1969 through 1978, when it was formally terminated. I was working there as a research associate. I hold a doctorate in psychophysiology from UCLA, and during my thirty years, I've investigated more than 3,500 cases of ghost hauntings, poltergeists, as such, conducted extensive studies in telepathy, precognition, and remote viewing. Some of the work I did was the, if you call it, the initial protocol development for what was now called remote viewing. This was done in the early 1970s before SRI picked it up and the military took it over. I was also myself investigated as a psychic subject, which was published in a medical journal back 23 years ago.
@@ -386,7 +386,7 @@ Because I could, there were certain things I could turn on. There were certain a
 In what areas mostly?
 
 [00:43:22] Barry Taff:  
-The only thing I've been able to do that's consistent is diagnose people, which, of course, is illegal because I'm not a medical doctor. But I, seem to be good at describing what's physically wrong with people, and I feel it as if I'm having the problem. It caused enormous difficulties.
+The only thing I've been able to do that's consistent is diagnose people, which, of course, is illegal because I'm not a medical doctor. But I, seem to be good at describing what's physically wrong with people, and I feel it as if I'm having the problem. It caused enormous difficulty.
 
 [00:43:39] Art Bell:  
 All right, question for you: Is this something that just is always present when you meet somebody, or do you call it up on demand or what?
@@ -515,7 +515,7 @@ Those of you who are wanting to call, I anticipate oh at the bottom of the hour 
 To talk with Art Bell on Dreamland from the Kingdom of Nye, from east of the Rockies dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. If you're a first time caller to Dreamland, reach Art at area code 702-727-1222. This is Dreamland with Art Bell.
 
 [01:00:48] Art Bell:  
-It is really an amazing thing that you can interview somebody as I have Dr. Taff. This being the fourth time, because he's such a fascinating person, and in the fourth interview find out so much you didn't know about the man. Absolutely remarkable, nothing short of remarkable. Dr. Taff, we'll be right back. Well, all right. Once again, from Los Angeles, California, here is Dr. Barry Taff. Doctor, welcome back.
+It is really an amazing thing that you can interview somebody as I have Dr. Taff. This being the fourth time, because he's such a fascinating person, and in the fourth interview find out so much you didn't know about the man. Absolutely remarkable, nothing short of remarkable. Dr. Taff will be right back. Well, all right. Once again, from Los Angeles, California, here is Dr. Barry Taff. Doctor, welcome back.
 
 [01:03:40] Barry Taff:  
 Pleasure to be here.
@@ -551,7 +551,7 @@ Normal human condition with aging
 Not a pathology or dysfunction or disease process it's what happens unfortunately when we get older and I said that's why you called and I said it's unfortunate you're having the problem but I said I wouldn't pick that up that's like saying I pick up the fact that we age well of course we age
 
 [01:05:52] Art Bell:  
-All right well then I can easily understand how you moved into the area of investigation that you did now I really understand it. With regard to ghosts, one of my favorite subjects of all time. I mean, we actually we could discuss ghost telepathy, poltergeists, UFOs, precognition, remote viewing. I'm beginning to get to the point where I'm almost ready to put all of these into the same bag, and that may be too simplistic. But I'm beginning to wonder if there is not some sort of single source that's behind all of this.
+All right well then I can easily understand how you've moved into the area of investigation that you did now I really understand it. With regard to ghosts, one of my favorite subjects of all time. I mean, we actually we could discuss ghost telepathy, poltergeists, UFOs, precognition, remote viewing. I'm beginning to get to the point where I'm almost ready to put all of these into the same bag, and that may be too simplistic. But I'm beginning to wonder if there is not some sort of single source that's behind all of this.
 
 [01:06:31] Barry Taff:  
 Well, I think what there may be from my own experiences and my research is that there seems to be other forces that work here in our domain, in our universe, in our world. Forces that are not necessarily electromagnetic, or not gravitational, or and certainly not nuclear, as we know them. And these forces seem to may be at the root of the paranormal, and may also be the forces that UFOs may utilize to function and perform the miraculous events they do in our environment. And so, when things appear and disappear, when things go through solid walls, when lights manifest unusual apparitions, we call that paranormal. It's a generic sort of buzzword.
@@ -1010,7 +1010,7 @@ So this is not unusual, although it helps if there's more than one person hearin
 Okay.
 
 [01:50:29] Barry Taff:  
-Objectivity.
+And objectivity.
 
 [01:50:29] Art Bell:  
 You're on one scale. You know, I interview an incredible man called Father Malachi Martin.
@@ -1289,7 +1289,7 @@ All right. When we get back after the break, I'm going to ask you about your boo
 Unquestionably. I mean, I could no more give this up than I could. I would willingly lose the rest of my hair. Ha!
 
 [02:22:21] Art Bell:  
-All right. Hold on. We'll be back to you in a moment. From an area adjacent to an area called Dreamland, This is Dreamland. I'm Art Bell. Stay right where you are. Okay, hello there, `broadcast.com` listeners. You are more than invited to call us. The west of the Rockies line, if you want to pick up the phone and ask a question about a very wide area of inquiry, as you can see, we are having a very, indeed, wide area of inquiry west of the Rockies. It is 1-800-618-8255. That's 1-800-618-8255. Or east of the Rockies, anywhere east of the Rockies, and this includes Canada as well. 1-800-825-5033, 1-800-825-5033, and I would be particularly interested in any of you who have evidence or what you think is evidence of life after death, relatives who have died, that sort of thing. This is going to be an eternal. I don't know if I ought to use that word. Anyway, it's going to be an area of inquiry for me during the rest of my life on Earth. I guarantee that, as Dr. Taff just said. So, any questions you have, we'd be glad to take your calls, and glad you're out there on `broadcast.com`. You can also catch us actually doing the show on website, on the studio cam, which I've got up right now, you're listening to Dreamland from Nevada.
+All right. Hold on. We'll be back to you in a moment. From an area adjacent to an area called Dreamland, This is Dreamland. I'm Art Bell. Stay right where you are. Okay, hello there, `broadcast.com` listeners. You are more than invited to call us. The west of the Rockies line, if you want to pick up the phone and ask a question about a very wide area of inquiry, as you can see, we are having a very, indeed, wide area of inquiry west of the Rockies. It is 1-800-618-8255. That's 1-800-618-8255. Or east of the Rockies, anywhere east of the Rockies, and this includes Canada as well. 1-800-825-5033, 1-800-825-5033, and I would be particularly interested in any of you who have evidence or what you think is evidence of life after death, relatives who have died, that sort of thing. This is going to be an eternal. I don't know if I ought to use that word. Anyway, it's going to be an area of inquiry for me during the rest of my life on Earth. I guarantee that, as Dr. Taff just said. So, any questions you have, we'd be glad to take your calls, and glad you're out there on `broadcast.com`. You can also catch us actually doing the show on the website, on the studio cam, which I've got up right now, you're listening to Dreamland from Nevada.
 
 [02:27:54] Ross Mitchell (recording):  
 To talk with Art Bell on Dreamland from the Kingdom of Nye, east of the Rockies, dial 1-800-825-5033, west of the Rockies. 1-800-618-8255, including Montana, Wyoming, Colorado, and New Mexico. First-time callers may reach Art at area code 702-727-1222, or call Art on the Wild Card line at area code 702-727-1295. Now again, here's Art Bell.
@@ -1520,7 +1520,7 @@ Right, I've seen.
 Only this one emits infrared, and my cat absolutely would chase the infrared all over the place, and I couldn't see a thing.
 
 [02:46:02] Caller 5:  
-Uh-huh. I'll try that. It should be interesting. All right. If I get anything, we'll let you know. Enjoy your show.
+Uh-huh. I'll try that. That should be interesting. All right. If I get anything, we'll let you know. Enjoy your show.
 
 [02:46:09] Art Bell:  
 All right. Thank you very much, and take care. Boy, oh boy, oh boy! Again, being a cat person, I lost one cat, and I've never had a cat jump on me or knead on me that was a ghost of a cat, and I don't know that I want that. But I've had very strong feelings that my cat, whose name was Yaesu, has been present or around me or near me. Now that could be a manifestation of my own wishful thinking in my mind, because I love that cat so much. I don't know.
@@ -1544,7 +1544,7 @@ Well, it's almost like
 It's almost like a religion.
 
 [02:47:46] Barry Taff:  
-Well, they say that if there were such things as ghosts or aliens, it would have to be manifestations of God or the devil. And since there is no such thing as God or the devil, there are no there is no phenomena. So again, it's faulty logic. Their reasoning isn't very clear, but you know, it's hard. Really, I don't waste a lot of my time and energy dealing with you know debunkers or these hardcore skeptics or people that have no open mind. In other words, their mind's made up. They don't want to deal with the facts because, you know, I mean, one debunker I was talking to on one show I was on, TV show, you know, he said, "No matter what evidence you bring me or brought me, no matter what I observed, I know this phenomenon doesn't exist." I go, "Then why are you here? You're not here to debate it. You're here to tell everyone that you don't believe."
+Well, they say that if there were such things as ghosts or aliens, it would have to be manifestations of God or the devil. And since there is no such thing as God or the devil, there are no there is no phenomena. So again, it's faulty logic. Their reasoning isn't very clear, but you know, it's hard. Really, I don't waste a lot of my time and energy dealing with you know debunkers or these hardcore skeptics or people that have no open mind. In other words, their mind's made up. They don't want to deal with the facts because, you know, I mean, one debunker I was talking to on one show I was on, a TV show, you know, he said, "No matter what evidence you bring me or brought me, no matter what I observed, I know this phenomenon doesn't exist." I go, "Then why are you here? You're not here to debate it. You're here to tell everyone that you don't believe."
 
 [02:48:30] Art Bell:  
 Was that Phil? Was that Phil Klass?

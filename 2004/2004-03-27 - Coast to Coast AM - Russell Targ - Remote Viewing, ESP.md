@@ -575,7 +575,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Huh, it is, isn't it? Good evening, everybody. Russell Targ is here. He's a remote viewer, and finally, for the first time in, I guess, first time ever, certainly for me, we found out how remote viewing was born. And after hearing that, it's not hard to imagine why taxpayer dollars began flying into that program. Don't you agree? Once again, Russell Targ. Russell, I really would like to know why is the past tricky?
 
 [01:07:24] Russell Targ:  
-Well, if you can describe something in the past, which I believe you can, you then have to get feedback to know if it's correct. For example, our good friend Stephan Schwartz has written a couple of books called The Secret Vaults of Time and The Alexandria Project, where people would describe what it looks like under the desert. What did they have at Roman times buried in the desert? What were they doing there? And Hella described what they were doing there, and that you would find the circle of green stones if you dig here in the desert, and that's what they had in this ancient bathhouse 2,000 years ago. So she looked back in time and said there was a bathhouse here, and at that point it sounds like a correct view into the past. They then dug up the desert, and right where she marked it, they found a circle of green stones and what appeared to be a bathhouse. So, well, that looks like very good remote viewing into the past. But you could say that she was able to look instead into the future. And because I could have asked her the question, or Stephan Schwartz could have asked her the question, "Hella, we're going to dig at this spot that you've identified.
+Well, if you can describe something in the past, which I believe you can, you then have to get feedback to know if it's correct. For example, our good friend Stephan Schwartz has written a couple of books called The Secret Vaults of Time and The Alexandria Project, where people would describe what it looks like under the desert. What did they have at Roman times buried in the desert? What were they doing there? And Hella described what they were doing there, and that you would find the circle of green stones if you dig here in the desert, and that's what they had in this ancient bathhouse 2,000 years ago. So she looked back in time and said there was a bathhouse here, and at that point it sounds like a correct view into the past. They then dug up the desert, and right where she marked it, they found a circle of green stones in what appeared to be a bathhouse. So, well, that looks like very good remote viewing into the past. But you could say that she was able to look instead into the future. And because I could have asked her the question, or Stephan Schwartz could have asked her the question, "Hella, we're going to dig at this spot that you've identified.
 
 [01:08:37] Art Bell:  
 Yes,
@@ -860,7 +860,7 @@ Joe McMoneagle, who's still alive today, is functions at that level.
 Yes. Yes. So I've heard, but it's fairly rare, is it not? How much of a gap between somebody at home right now who could train themselves to some level of remote viewing, and the kind of people we're talking about now. How much of a gap is there between?
 
 [01:45:50] Russell Targ:  
-Is like a musical ability. I was surprised a few years ago. I'd always wanted to learn to play the piano, and a few years ago, after leaving Lockheed, I took piano lessons for half a year. And at the end of a half a year, I could actually play a little Mozart on the piano, and that greatly pleased me. But I'm never going to get to Carnegie Hall. But I actually could get someplace. And remote viewing is like that. We can show most people how to quiet their mind and describe an object hidden in a box or a picture hidden in an envelope.
+It's like a musical ability. I was surprised a few years ago. I'd always wanted to learn to play the piano, and a few years ago, after leaving Lockheed, I took piano lessons for half a year. And at the end of a half a year, I could actually play a little Mozart on the piano, and that greatly pleased me. But I'm never going to get to Carnegie Hall. But I actually could get someplace. And remote viewing is like that. We can show most people how to quiet their mind and describe an object hidden in a box or a picture hidden in an envelope.
 
 [01:46:26] Art Bell:  
 How many Carnegie Hall quality remote viewers, do you think, are in America, Russell?
@@ -1094,7 +1094,7 @@ Picture just as well, and if you were open to receiving that, then you would be 
 Okay. To the phones. First time caller line. You're on the air with Russell Targ. Hi.
 
 [02:21:49] Caller 8 (Barry):  
-Hello. How you doing?
+Hello. How are you doing?
 
 [02:21:50] Art Bell:  
 All right.
@@ -1436,7 +1436,7 @@ Now we were able to ask someone to describe what we were going to show them at a
 Yes,
 
 [02:47:22] Russell Targ:  
-There's no doubt that that occurs. There's one of the interesting things about remote viewing is that it's no harder to look into the future than it is to look into the present. So that says that the future is affecting the present. So the future can affect the present with regard to the change in the silver markets or a cure for cancer. So I have no doubt. I mean, in the other questions you've asked me, I'm often doubtful about whether I don't know whether you can do this or that, but I'm certain that you can get information from the future.
+There's no doubt that that occurs. There's one of the interesting things about remote viewing is that it's no harder to look into the future than it is to look into the present. So that says that the future is affecting the present. So the future can affect the present with regard to the change in the silver markets or a cure for cancer. So I have no doubt. I mean, of the questions you've asked me, I'm often doubtful about whether I don't know whether you can do this or that, but I'm certain that you can get information from the future.
 
 [02:47:54] Art Bell:  
 Well, I guess I was just asking if there weren't some sort of cosmic consequences to something that big.

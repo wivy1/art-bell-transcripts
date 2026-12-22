@@ -1766,7 +1766,7 @@ I'd like to see anything that would-
 Well, no, let's get down to cases here. I mean, do you want to see Bigfoot? Would you settle for UFO? Would you want to go all the way and be abducted?
 
 [01:54:47] Caller 13:  
-Well, to be honest with you, if I could say I've actually done or seen anything, I would be actually kind of satisfied. You know, because haven't gone to some of the you know I've been out in the middle of the ocean. I've been you know flown across the entire half of the Earth, a twelve-hour flight, and you know you get to looking out your window after twelve hours and you don't see anything.
+Well, to be honest with you, if I could say I've actually done or seen anything, I would be actually kind of satisfied. You know, because having gone to some of the you know I've been out in the middle of the ocean. I've been you know flown across the entire half of the Earth, a twelve-hour flight, and you know you get to looking out your window after twelve hours and you don't see anything.
 
 [01:55:14] Art Bell:  
 Most flights are very boring and you don't see much from a plane, sir. So I wouldn't cite that necessarily as cause for dismay. However, you're spending nights at rest stops in very lonely spots around the Earth, never having seen anything. Well, that's. I mean, there's bound to be a lot of you out there. Not everybody has seen something.
@@ -2197,7 +2197,7 @@ What I'm saying is, let's say that you are actually positively charged, and I pe
 Uh-huh.
 
 [02:14:36] Caller 20 (Ulysses):  
-Because actually, I myself bad luck with PCs.
+Because actually, I myself have bad luck with PCs.
 
 [02:14:42] Art Bell:  
 You're having bad luck with your telephone now too.

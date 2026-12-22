@@ -1468,7 +1468,7 @@ Hi, Art. First time caller, longtime listener. I just wanted to say two things. 
 Sure.
 
 [01:38:09] Art Bell:  
-And he will come back. He will. We talked about that. He knew what he was facing tonight. I think you know he deserves a gold star for even facing off like this on the subject.
+And he will come back. He will. We talked about that. He knew what he was facing tonight. I think you know he deserves a gold star for even facing off like this on this subject.
 
 [01:38:21] Caller 2:  
 Yes, sir. Yep. So the other thing was for Jon. I don't know if he's still on the line with us.
@@ -1675,7 +1675,7 @@ I yeah, I'm not a. I wouldn't go preaching on people's doorsteps about it, but i
 Well, but again, if you want it to be true, then the sun has to be only 3,000 miles up.
 
 [01:49:02] Caller 4 (Will):  
-That may be so. I like he said. Yeah, you'd have to go up and have a look. There's just you know no real way to tell from down here.
+That may be so. Like you said. Yeah, you'd have to go up and have a look. There's just you know no real way to tell from down here.
 
 [01:49:10] Art Bell:  
 Well, do you agree with Jon that all of the NASA stuff, all of the stuff we know about, is fake?
