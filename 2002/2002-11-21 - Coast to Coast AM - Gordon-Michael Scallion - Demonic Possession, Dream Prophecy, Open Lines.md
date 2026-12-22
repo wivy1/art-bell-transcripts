@@ -347,7 +347,7 @@ The usual.
 Well, it's actually something new. There's a congressman from Denver, Tom Tancredo, who's out front on the immigration issues. I was watching last night on O'Reilly. He just came back from the border, and he said the border patrol agents had reported to him they're catching a lot of what they call what they refer to as OTMs, other than Mexicans, and a lot of them are Middle Eastern men that the Mexican crime syndicates are now smuggling in for 50,000 bucks a pop.
 
 [00:38:26] Art Bell:  
-Wonderful, just exactly the kind of news we need. Well, I know it'd be great. It's almost an insurmountable problem. It's almost insurmountable. I mean, that's one gigantic long border.
+Wonderful, just exactly the kind of news we need. Well, I know it's almost an insurmountable problem. It's almost insurmountable. I mean, that's one gigantic long border.
 
 [00:38:39] Caller 6:  
 What do you think about putting the military on the border? Mexicans do it to their southern border. They have the same problem on their southern border that we do.
