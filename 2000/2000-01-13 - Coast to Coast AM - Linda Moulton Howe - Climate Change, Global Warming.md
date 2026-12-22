@@ -536,7 +536,7 @@ Good morning, everybody. I'm Art Bell. Linda Moulton Howe is here, and we're tal
 Is changing. I think there is no longer any question about that. The threshold of belief for that was for me pass a long, long time ago, and we'll get right back to it.
 
 [01:00:54] Art Bell:  
-Now, again, one of the authors of that letter, the letter of the chief U.S. meteorologist and the chief British meteorologist, is is in the middle of an interview with Linda Moulton Howe right now, and we're about to continue that interview. But you know, it was kind of interesting, Linda. I did an interview on the Today Show, talking about precisely, I mean, exactly what you're talking about right now in the interview, and they got really Matt Lauer at NBC got really, really contentious with us, and turned around said to Whitley, "Are you a meteorologist? Are you a climatologist?" said same thing to me. Are you? I said no. Like, you know, if you're not, then what are you here talking to us about it for? Of course, obviously, we've interviewed such people. The kind of person you're interviewing right now, but that's it. They get when they hear this, they get incredibly contentious. Like, who are you to say this?
+Now, again, one of the authors of that letter, the letter of the chief U.S. meteorologist and the chief British meteorologist, is is in the middle of an interview with Linda Moulton Howe right now, and we're about to continue that interview. But you know, it was kind of interesting, Linda. I did an interview on the Today Show, talking about precisely, I mean, exactly what you're talking about right now in the interview, and they got really Matt Lauer at NBC got really, really contentious with us, and turned around and said to Whitley, "Are you a meteorologist? Are you a climatologist?" said same thing to me. Are you? I said no. Like, you know, if you're not, then what are you here talking to us about it for? Of course, obviously, we've interviewed such people. The kind of person you're interviewing right now, but that's it. They get when they hear this, they get incredibly contentious. Like, who are you to say this?
 
 [01:01:53] Linda Moulton Howe:  
 And that's been the politically acceptable point of view of the media and so many people up until now. And I think that's what is so very significant about the fact that Dr. James Baker, head of NOAA, and his colleague in London would jointly sign and release a letter with the full intent of trying to make people aware that this is past the political discussion stage.
@@ -810,7 +810,7 @@ Had the measurements and were forbidden to say anything because of national secu
 Sure.
 
 [01:36:04] Art Bell:  
-In the next segment. So, it's exactly what we're going to do. Linda Moulton Howe is here. And if you have questions about any of this, or if you're feeling contentious about it because it makes you angry, well then, dial us up. You know the number. I'm Art Bell. This is Coast to Coast AM.
+In the next segment. So, that's exactly what we're going to do. Linda Moulton Howe is here. And if you have questions about any of this, or if you're feeling contentious about it because it makes you angry, well then, dial us up. You know the number. I'm Art Bell. This is Coast to Coast AM.
 
 [01:38:18] Art Bell:  
 Many of us have been accused of that. Good morning, everybody. Linda Moulton Howe is here, and we're going to the phones here in a moment. We're talking about climate change because it's happening. All
