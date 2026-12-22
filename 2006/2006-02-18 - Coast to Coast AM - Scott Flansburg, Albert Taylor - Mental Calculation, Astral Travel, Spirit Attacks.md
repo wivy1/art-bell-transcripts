@@ -737,7 +737,7 @@ And then I looked at her leg, and I didn't see any injury. And I said, "Well, in
 Wow!
 
 [00:51:48] Albert Taylor:  
-And that's when, even then, I was still skeptical. But it started leaning me into the direction of thinking, "Oh my God, maybe this is real." And if it is real, what is it? What part of us is doing this? And how come we humans can do this kind of amazing thing? And that was the beginning of me venturing and verifying my experiences, and slowly coming to the realization that the soul is capable of temporarily leaving the body.
+And that's when, even then, I was still skeptical. But it started leaning me into the direction of thinking, "Oh my God, maybe this is real." And if it is real, what is it? What part of us is doing this? And how come we humans can do this kind of amazing thing? And that was the beginning of me venturing in and verifying my experiences, and slowly coming to the realization that the soul is capable of temporarily leaving the body.
 
 [00:52:14] Art Bell:  
 Leaving the body. All right. How many other or similar examples can you cite, either that has happened to you or to others?
@@ -749,7 +749,7 @@ I can cite two more.
 Okay.
 
 [00:52:26] Albert Taylor:  
-Are really amazing.
+That are really amazing.
 
 [00:52:27] Art Bell:  
 Please do it.
@@ -946,7 +946,7 @@ That's very excited.
 Yeah, that's very excited. It was wild.
 
 [01:05:09] Albert Taylor:  
-I think the most wonderful thing about it is, Art, is, you cease to be a bystander and became an experiencer, and there aren't that many talk show hosts who are experiencers. So now you're coming from two different perspectives. First, you were kind of skeptical, as you should have been. But now, after you have experienced it, no matter how long you live, no matter how much time goes by, you will always remember that experience, and you will remember that it happened to you.
+I think the most wonderful thing about it is, Art, is, you ceased to be a bystander and became an experiencer, and there aren't that many talk show hosts who are experiencers. So now you're coming from two different perspectives. First, you were kind of skeptical, as you should have been. But now, after you have experienced it, no matter how long you live, no matter how much time goes by, you will always remember that experience, and you will remember that it happened to you.
 
 [01:05:34] Art Bell:  
 Yes, I yes, but you know what? I'm still kind of I don't know. I'm kind of skeptical. Maybe I'm not about this. I, you know, I try to remain skeptical.

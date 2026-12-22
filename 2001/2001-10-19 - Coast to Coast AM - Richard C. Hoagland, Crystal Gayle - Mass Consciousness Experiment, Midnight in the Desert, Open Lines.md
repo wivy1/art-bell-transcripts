@@ -2233,7 +2233,7 @@ You've had an interesting day.
 Yes, that's an interesting day.
 
 [02:39:36] Caller 33 (Brandy):  
-That song, Crystal Gayle song. That song is gorgeous.
+That song, Crystal Gayle's song. That song is gorgeous.
 
 [02:39:40] Art Bell:  
 Oh, isn't it? It's it absolutely captured me, or and that I guess is exactly what it was intended to do. You know, to capture the whole spirit of the program.

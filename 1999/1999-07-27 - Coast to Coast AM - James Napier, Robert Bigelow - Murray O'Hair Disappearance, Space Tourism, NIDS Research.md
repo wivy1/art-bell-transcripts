@@ -309,7 +309,7 @@ Each stroke.
 And as I watched this program last week, I looked at my partner Kate and I said, "You know, I had forgotten this, but I remembered the exact words as they came back to me." That this discussion about an organizing intelligence, I know that she would just throw a fit if anyone suggested that this was a larger God.
 
 [00:28:25] Art Bell:  
-Well, yes, but maybe nobody but you ever asks her the right question.
+Well, yes, but maybe nobody but you ever asked her the right question.
 
 [00:28:37] James Napier:  
 I think you know, and I notice this as you do your program. You don't give everything up front. You pace the show so that it reaches a certain point where the information that you want your guest to give comes out in a timely fashion.
@@ -800,7 +800,7 @@ Retired and out of it, and out of the way of a possible harm as a result of what
 There's a lot of interest, a lot of talk, and of course they have a huge passion for aerospace, which leads us into why we're doing what we're doing.
 
 [01:19:37] Art Bell:  
-Well, the only people that have really done any serious work in years previous been NASA.
+Well, the only people that have really done any serious work in years previous have been NASA.
 
 [01:19:43] Robert Bigelow:  
 That's right.
@@ -1298,7 +1298,7 @@ Sure.
 15 or 20 percent at least, and there are drugs that mitigate that. But who wants to be dopey during the entire experience?
 
 [01:59:05] Art Bell:  
-So there would be some qualifying, but it wouldn't be as severe as the regimen that NASA puts its astronauts through. It would be, for example, you, Bob, you're older than I am. Would you be eligible to go if it was today?
+So there would be some qualifying, but it wouldn't be as severe as the regimen that NASA puts its astronauts through. It would be, for example, you, Bob, you're a year older than I am. Would you be eligible to go if it was today?
 
 [01:59:22] Robert Bigelow:  
 Physiologically, I think I would, and I don't know whether I'm crazy or not. Maybe I would flunk my, you know, my psychological profile. But yes, I would be theoretically. I would be. We're talking about average people.
@@ -1403,7 +1403,7 @@ Right.
 Over and a two-day trip back, that's not so bad. But there's a disproportionate amount of consumption of fuel if, for example, you wanted to cut it to one day. And so it's not pro rata.
 
 [02:07:25] Art Bell:  
-I wouldn't think so. In other words, two days to get there, I would think would be fast for me.
+I wouldn't think so. In other words, two days to get there, I would think would be too fast for me.
 
 [02:07:32] Robert Bigelow:  
 Well, so you would have a burn that would probably cause you to when you start to leave Earth orbit, you would be in the grip of the moon's pull, close proximity to the moon, within two days or maybe a day and three quarters, something of that sort.
@@ -1424,7 +1424,7 @@ And can you imagine the kinds of ways that you could incorporate music into that
 Oh, I sure can.
 
 [02:08:39] Robert Bigelow:  
-Dancing's important to be able to have situations where you're going to have a lot of the same kinds of enjoyments that you would on a cruise ship. I think also there would be a strong interest from people who would be interested in having crew give classes on astronomy and really getting into detail as to what's going on around them, and describing in detail the moon that they're about to see, and expanding on that through different kinds of lectures that you might have during the day. Of course, going through the craft itself, being told exactly how everything works and why this is the way it is, and how it was built, and going through all that again.
+Dancing's important to be able to have situations where you're going to have a lot of the same kinds of enjoyments that you would on a cruise ship. I think also there would be a strong interest from people who would be interested in having crew give classes on astronomy and cosmology and really getting into detail as to what's going on around them, and describing in detail the moon that they're about to see, and expanding on that through different kinds of lectures that you might have during the day. Of course, going through the craft itself, being told exactly how everything works and why this is the way it is, and how it was built, and going through all that again.
 
 [02:09:26] Art Bell:  
 Well, when you go on a cruise ship, Bob, they'll allow you occasionally to go to the engine room and have tours to the engine room.

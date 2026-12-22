@@ -1199,7 +1199,7 @@ All right, so in other words, here's a man that basically is saying it's not a b
 Exactly. Yeah, they their whole program is to be able to basically migrate here, immigrate. That's the whole program.
 
 [02:03:48] Art Bell:  
-Well, there, I think you agree with Dr. Jacobs, Earth.
+Well, there, I think you agree with Dr. Jacobs.
 
 [02:03:51] David M. Jacobs:  
 Right, and I think that you have to remember that for most people, if it's happened over and over and over and over and over again since the time that they were born, which is what all the evidence seems to suggest, that you know, by the time a person is 40 or 49, they might have had literally hundreds of abductions. I mean, if it's only five a year, which is very, very low count, at age 40, you're dealing with 200, and it's you know, it was only. I mean, the numbers add up very, very quickly, and so the question is, how traumatic can it be if you've had these things done to you over and over and over again over all the course of your life? And the answer is that that oftentimes the trauma, oddly enough, comes in remembering it for the first time when they suddenly when they bring it bringing it to memory and you get this tremendous fear from people. But I found that after people get used to remembering it, there's still unease and there's still fear and all that. But it becomes they become more curious about it and attempt to leave them and it's not as traumatic as people might think it is. So so I don't look upon it as some abduction researchers do as just one trauma after another. I don't think that's necessarily true.

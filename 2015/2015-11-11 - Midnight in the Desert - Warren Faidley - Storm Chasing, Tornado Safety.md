@@ -710,7 +710,7 @@ Well, the best thing to do, I could say to storm chasers, you know, from someone
 All right, well, Warren, I think I'm going to say thank you for being here tonight. It has been a joy to interview you, and I would like to do it again. I'd like to have you back. Perhaps the time to have you would be, I don't know, some spring day when things are really heating up and you're actually out. But then again, you probably couldn't do it under those conditions, could you, or would you?
 
 [01:35:15] Warren Faidley:  
-You know, I would. It sounds like a great idea. Just depends on the circumstances. But a lot of times the storm's in, you know, by eight or nine, and you've got all that time afterwards when you're all wound up. So it'd be kind of fun to do a show under those conditions.
+You know, I would if it sounds like a great idea. It just depends on the circumstances. But a lot of times the storm's in, you know, by eight or nine, and you've got all that time afterwards when you're all wound up. So it'd be kind of fun to do a show under those conditions.
 
 [01:35:28] Art Bell:  
 It really would. I mean, even if you at times would have to put down whatever communication device you were using at the time and just sort of let us listen, it would be wild. I appreciate your being on with us, and we'll do it again sometime.
@@ -899,7 +899,7 @@ And I would go on IRC chat in some of these like UFO style chat rooms
 On IRC. Yes.
 
 [01:46:11] Caller 7 (Joe):  
-And I wouldn't necessarily say a whole lot. You know, I'd go in there and talk to people, but I'd never ever say a thing about me. Well, one evening I'm in there, and there's this lady that used to go in there all the time, and she starts telling me about when she was a kid.
+And I wouldn't necessarily say a whole lot. You know, I'd go in there and talk to people, but I never ever say a thing about me. Well, one evening I'm in there, and there's this lady that used to go in there all the time, and she starts telling me about when she was a kid.
 
 [01:46:25] Art Bell:  
 Yeah.

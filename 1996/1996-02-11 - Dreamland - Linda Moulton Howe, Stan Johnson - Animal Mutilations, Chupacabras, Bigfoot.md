@@ -167,7 +167,7 @@ Oh my!
 And so it is now Post Office 300, and the city is Jamison, J-A-M-I-S-O-N, Pennsylvania, and the zip code is 18929. And again, Post Office Box 300, Jamison, Pennsylvania, 18929. And the toll free eight hundred number for information about my books and documentaries, or to leave a brief message, is 800-707-9993. Again, that's 800-707-9993, and my fax number is 215-491-9842.
 
 [00:12:06] Art Bell:  
-Wonderful, Linda. We will look forward to hearing from you next week, and it'll be at a slightly later hour, giving everybody a taste of Linda Moulton Howe in the third hour of the program.
+Wonderful, Linda. We will look forward to hearing from you next week, and it'll be at a slightly later hour, giving everybody a taste of Linda Howe in the third hour of the program.
 
 [00:12:16] Linda Moulton Howe:  
 That's right.
@@ -191,7 +191,7 @@ Oh yes, you do. All right. So we'll talk to you.
 I'll be up for it.
 
 [00:12:25] Art Bell:  
-All right, we'll talk to you next week. Thank you very much. That's Linda Moulton Howe, of course, all the way from Philadelphia, and I thought I'd surprise her. You know, she gets a whole third hour. It's going to be a very, very interesting show next week. We'll be right back. If you suffer, take a break, and when we come back, it'll be Stan Johnson, the man who has spent part of his life with Sasquatch. He'll tell us all about it next.
+All right, we'll talk to you next week. Thank you very much. That's Linda Howe, of course, all the way from Philadelphia, and I thought I'd surprise her. You know, she gets a whole third hour. It's going to be a very, very interesting show next week. We'll be right back. If you suffer, take a break, and when we come back, it'll be Stan Johnson, the man who has spent part of his life with Sasquatch. He'll tell us all about it next.
 
 [00:12:53] Ross Mitchell (recording):  
 From the kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222 702-727-1222, or the wild card line at area code 702-727-1295 seven two seven one two nine five in the seven zero two area code. Now again, here's Arthur.
@@ -1487,7 +1487,7 @@ So if you take that a step higher, there's an infinite number of three-dimension
 Mm-hmm. All right. Very good. Thank you very much. So there's a little support for you, Stan, west of the Rockies. You're on the air with Stan Johnson.
 
 [01:09:31] Caller 12:  
-Well, good more. That is good evening to you, gentlemen, and I'm calling from Fresno, California, in the San Joaquin Valley, Mr. Bell and Mr. Johnson.
+Well, good morning. That is good evening to you, gentlemen, and I'm calling from Fresno, California, in the San Joaquin Valley, Mr. Bell and Mr. Johnson.
 
 [01:09:38] Art Bell:  
 All right.
@@ -1574,7 +1574,7 @@ Hi. I'm calling from Madison, Wisconsin.
 Yes, Sir.
 
 [01:15:35] Caller 14:  
-And I just like to say that Stan, the guy that was talking before,
+And I'd just like to say that Stan, the guy that was talking before,
 
 [01:15:40] Art Bell:  
 Yep,

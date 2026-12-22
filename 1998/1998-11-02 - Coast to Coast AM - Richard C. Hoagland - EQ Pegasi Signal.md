@@ -287,7 +287,7 @@ Yeah, if you have four per hour, you're okay, but 400 is too much? No, there is 
 I don't get that one at all. Not at all.
 
 [00:18:30] Richard C. Hoagland:  
-No. It is your fill and cover and all that.
+No. It is your fill-in cover and all that.
 
 [00:18:33] Art Bell:  
 Now-
@@ -341,7 +341,7 @@ Well, there's a very English term. It's called "churlish." Or NIH, not invented 
 Not invented here.
 
 [00:24:45] Richard C. Hoagland:  
-I mean, these people instead of doing the scientific thing, turning their membership loose on this signal, so that we had scores and scores and scores of amateurs with various equipment, various engineering specs, you know, various locations, looking and looking, and then pooling their data with the web. We're getting a few here and there of people who aren't affiliated, who just basically either hear you or see this site on the web or hear- see a post to, you know, one of the radio astronomy magazines and decides to just do it because it's the right thing to do, and the organizations that are set up to listen, to be scientific, are reacting in ways that frankly are not very scientific.
+I mean, these people instead of doing the scientific thing, turning their membership loose on this signal, so that we had scores and scores and scores of amateurs with various equipment, various engineering specs, you know, various locations, looking and looking, and then pooling their data with the web. We're getting a few here and there of people who aren't affiliated, who just basically either hear you or see this site on the web or hear- see a post to, you know, one of the radio astronomy magazines and decide to just do it because it's the right thing to do, and the organizations that are set up to listen, to be scientific, are reacting in ways that frankly are not very scientific.
 
 [00:25:26] Art Bell:  
 Scientific. Right. The scientific way, of course, is to listen and see if anything is there, and then screech that it ain't there.
@@ -443,7 +443,7 @@ I'm talking about the secret little guys that run around with hyperdimensional s
 Well, Richard, I am not an astronomer. I can't sit here tonight and say that signal is there because I don't know it to be so. All I know is there are an awful lot of reports, and I'll be damned if I'm going to be afraid to pass them on to my audience for their consideration. And it's like the world comes down on me when I do something like this. All I'm doing is reporting what's occurring elsewhere. I mean, there's all kinds of traffic on the internet about this right now, and that's what I'm reporting, and that's what you're reporting.
 
 [00:31:18] Richard C. Hoagland:  
-I wanted my honest guy, Jim Warwick, who is frankly a really neat guy. Someday you ought to have him on the show. In fact, maybe after the press conference, you'll want him to critique the radio astronomy folks' report.
+I wanted my honest guy, Jim Warwick, who is frankly a really neat guy. Someday you ought to get him on the show. In fact, maybe after the press conference, you'll want him to critique the radio astronomy folks' report.
 
 [00:31:28] Art Bell:  
 Well, I absolutely would, and-
@@ -647,7 +647,7 @@ And change.
 He- And change, and he says, he goes on, this- Here's the interesting part. "I also checked out Harvard's Project BETA. Guess where they're pointing the dish at? I checked Saturday, and just five minutes ago, they are pointing at the Pegasus constellation, where EQ Pegasi is located. In fact, for the past 20 minutes, at the time he wrote this, is traveling in a line that would intersect EQ Pegasi." Imagine that. So, whatever it is they're saying, the fact is they apparently were over there listening real hard at something.
 
 [00:40:04] Richard C. Hoagland:  
-You know, Art, this reminds me what happens on election night. And considering that tomorrow night's an election,
+You know, Art, this reminds me of what happens on election night. And considering that tomorrow night's an election,
 
 [00:40:09] Art Bell:  
 Yeah.
