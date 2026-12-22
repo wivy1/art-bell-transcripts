@@ -1157,7 +1157,7 @@ Yeah, she eats it up. I mean, she, and that's interesting too. So I mean, it's l
 Sure.
 
 [01:42:35] Walter Semkiw:  
-And she actually has a lot of intuition and kind of psychic abilities herself. And yeah, so it's like that's why that's why I think it's a good thing. Is like we're totally on the same wavelength. Whereas before, my even though my ex-wife and I fell in love originally, we never really were on the same wavelength.
+And she actually has a lot of intuition and kind of psychic abilities herself. And yeah, so it's like that's why that's why I think it's a good thing. It's like we're totally on the same wavelength. Whereas before, my even though my ex-wife and I fell in love originally, we never really were on the same wavelength.
 
 [01:42:56] Art Bell:  
 Many other religions, Doctor, embrace reincarnation. I have heard that reincarnation was originally in the Bible. It is in the Bible. That that it was reincarnation was actually voted out by men.
@@ -1334,7 +1334,7 @@ And and so if you there's intellectual learning and then there's emotional learn
 All right. The person goes on. Spiritual work talks about transcending the ego or surrendering the ego. How does that relate to building the ego, as your guest was suggesting?
 
 [01:56:56] Walter Semkiw:  
-Well, I think it's a two stage process. But in beginning, we have to build our ego, and then when our ego is strong enough, then we can start letting go of our ego and see what else is out there. One one thing that I've sort of noticed is that for some people, talking about reincarnation is really scary for them.
+Well, I think it's a two stage process. In the beginning, we have to build our ego, and then when our ego is strong enough, then we can start letting go of our ego and see what else is out there. One one thing that I've sort of noticed is that for some people, talking about reincarnation is really scary for them.
 
 [01:57:19] Art Bell:  
 I know.
