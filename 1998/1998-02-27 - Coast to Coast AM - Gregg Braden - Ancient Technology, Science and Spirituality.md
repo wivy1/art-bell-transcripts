@@ -623,7 +623,7 @@ Sure.
 I think they could be there, Gregg. That's an important difference. But they are not there now, and they may be at the conferences. And I know there's a lot of very interesting things that are presented. But give me a company name, give me a number, let me order one of these devices. Go out, stuff it in the earth, put up my antenna, whatever it is I have to do, get my voltage and even limited amounts of current, and I'll be a believer.
 
 [00:45:45] Gregg Braden:  
-Well, I didn't know we're going to have that conversation tonight. I don't have it right here at my fingertips, and I'd be happy to get back with you on that kind of information.
+Well, I didn't know we were going to have that conversation tonight. I don't have it right here at my fingertips, and I'd be happy to get back with you on that kind of information.
 
 [00:45:54] Art Bell:  
 Okay.
@@ -1621,7 +1621,7 @@ Gotcha.
 And very well done videotape. It was just released in January this year, and those are available at 1-800-243-1438. And Walking Between the Worlds is a book that really encompasses a lot of what we've talked about this last hour. And if people are really interested in this kind of work, I'm also doing a three-day program in Denver, Colorado, March 12th through the 15th. Okay. And they can find out about that through the newsletter number 800-637-5222.
 
 [02:00:13] Art Bell:  
-Okay. You ready for a question?
+Okay. Are you ready for a question?
 
 [02:00:14] Gregg Braden:  
 I am ready for a question. Actually, you asked me a question before the top of the hour, and I'd like to have completion on these.
@@ -1927,7 +1927,7 @@ Oh, I don't think anybody would disagree with that. The bigger question, though,
 Well, it's good. It's good news to hear if that is the case.
 
 [02:17:59] Art Bell:  
-Indeed, it is. Good to hear.
+Indeed, it is. Good news to hear.
 
 [02:18:03] Gregg Braden:  
 Well, thank you for your call tonight. What I just like to reiterate again. You know, there's so many researchers, and I work with them every week, who are out there looking for the same things that you and I are looking at. They're seeing the changes in the Earth, and they're believing the changes are simply happening to us. And all we're laying out here is the possibility that that maybe we've got something to say about how we respond to those changes. They may be catapulting us into you know greater potentials of human expression. And we're not minimizing the changes. We're certainly witnessing and measuring them right now. But the key is now we understand we have a choice as to how we respond, at least in some of the studies.
