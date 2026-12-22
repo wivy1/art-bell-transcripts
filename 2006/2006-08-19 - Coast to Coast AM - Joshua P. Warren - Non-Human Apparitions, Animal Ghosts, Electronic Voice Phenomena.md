@@ -822,10 +822,10 @@ Tim in Casper, Wyoming says, "Here's a thought: What if we're able to travel int
 I'm ready.
 
 [02:02:54] Art Bell:  
-All right, here it comes. Wildcard line, you're on the air with Joshua and Art. Hello.
+All right, here it comes. Wildcard line, you're on the air with Joshua and Art.
 
 [02:02:59] Caller 12:  
-Hi. I wanted to make a comment and share. I have a photo that I took in the Queen's Chamber, the Pyramid, that also has a serpent. Actually, there's two serpents in them. They're on each side of someone. I was taking a picture of the niche in the Queen's Chamber as this person stepped out, and it's very, very clear that there's serpents. And what I wanted to ask him is, the one that they filmed for that Discovery thing, was it blue? Did it have like a blue light emanating from it?
+Hello. Hi. I wanted to make a comment and share. I have a photo that I took in the Queen's Chamber, the Pyramid, that also has a serpent. Actually, there's two serpents in them. They're on each side of someone. I was taking a picture of the niche in the Queen's Chamber as this person stepped out, and it's very, very clear that there's serpents. And what I wanted to ask him is, the one that they filmed for that Discovery thing, was it blue? Did it have like a blue light emanating from it?
 
 [02:03:36] Art Bell:  
 Joshua?
@@ -1044,10 +1044,10 @@ Okay.
 You know that's a wonderful question, Matt. That is a question that I have pondered over for a long time because I hear these stories about people who see ghosts and they don't even realize that they're looking at a ghost until they realize that, say, the floor is at the knee level of the individual, and it indicates that person is at a previous floor level. At this point, I think that whether or not a ghost appears completely physical and tangible, or looks sort of translucent and luminescent, probably depends upon two things. One is the environmental condition, and humidity makes a big difference there. If the humidity is lower, I feel that they look more tangible because the electrostatic charges are able to manifest in a more condensed, concentrated manner. However, if the humidity is high, then that sort of reduces the opacity. The other factor may simply be the ability of the individual to see that particular wavelength that seems to give it substance. And that's why I would love to do an experiment where I have, say, 100 LEDs that are producing a range of wavelengths from infrared to ultraviolet, and take people who have seen ghosts as well as people who have not, have them look through, you know, a little viewer and tell me what range that person can see. Because from a subjective perspective, that would give us great insight. And we have done experiments to prove that some people can see auras, and I don't know if you want to go into that or not.
 
 [02:27:03] Art Bell:  
-No, no, no, no. That's a very, very interesting line of research. In other words, to actually, it's kind of like a hearing test in a way, except for the eye, and you're going to expose them to waves that are just outside normal human vision and see. I wonder if there is a correlation. That's a wonderful experiment. I wish you luck with that. First time - no, Wildcard line. You're on the air with Joshua Warren. Hi.
+No, no, no, no. That's a very, very interesting line of research. In other words, to actually, it's kind of like a hearing test in a way, except for the eye, and you're going to expose them to waves that are just outside normal human vision and see. I wonder if there is a correlation. That's a wonderful experiment. I wish you luck with that. First time - no, Wildcard line. You're on the air with Joshua Warren.
 
 [02:27:31] Caller 19 (John):  
-Hi. This is John in Savannah, Georgia.
+Hi. Hi. This is John in Savannah, Georgia.
 
 [02:27:33] Art Bell:  
 Yes, sir.
