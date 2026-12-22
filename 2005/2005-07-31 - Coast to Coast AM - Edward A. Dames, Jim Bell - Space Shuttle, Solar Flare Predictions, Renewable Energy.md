@@ -2471,10 +2471,10 @@ Well, no, I got the three meals a day. All right, Wildcard Line, you're on the a
 Yeah. Hello. Good morning. I just want to compliment you and thank you yourself, sir, because you've kept me awake most nights, and so I want to thank you very much because you've got Starbucks beat. I want to say.
 
 [02:24:46] Art Bell:  
-Thank you. So you can keep them awake award. Cool.
+Thank you. So you can keep them awake award.
 
 [02:24:49] Caller 11:  
-Oh, absolutely. So my question, I'm going to take off the air. I'm actually also in Canada, and I also live in on Vancouver Island, and I was just wondering if I could ask your guest's impressions and if he's aware of this new, I guess, process that they've been going through with local. Like, there's a company in Canada called Canadian Tire, and they've been putting out these integrated power packs that they sell in addition with solar cells.
+Cool. Oh, absolutely. So my question, I'm going to take off the air. I'm actually also in Canada, and I also live in on Vancouver Island, and I was just wondering if I could ask your guest's impressions and if he's aware of this new, I guess, process that they've been going through with local. Like, there's a company in Canada called Canadian Tire, and they've been putting out these integrated power packs that they sell in addition with solar cells.
 
 [02:25:18] Art Bell:  
 Oh yes.
@@ -2561,10 +2561,10 @@ Man, they got ones you can plug. You can screw into 110 volt sockets now, and th
 Well, and these, but see, these are the positive. These are the positive things that are there, and it's almost like all I'm talking about is integrating them, you know, so that we look at it, you know, as a whole community, as a whole region, or even as a whole country. I mean, like right now, I don't know what the exact number is, but we're I would bet it's in excess of $100 billion a year that we export out of our country just to pay for imported oil.
 
 [02:28:59] Art Bell:  
-All right, very quickly east of the Rockies, you're on the air with Jim Bell. Hi.
+All right, very quickly east of the Rockies, you're on the air with Jim Bell.
 
 [02:29:02] Caller 12:  
-The energy spent on World War One was three times all previous history. World War Two was seven times. I like your guest to estimate what the Cold War cost up to the Berlin Wall. And even if we're getting more efficient at killing one another, as long as the competition between people is violent, it distorts all other priorities that this man wants us to work on.
+Hi. The energy spent on World War One was three times all previous history. World War Two was seven times. I like your guest to estimate what the Cold War cost up to the Berlin Wall. And even if we're getting more efficient at killing one another, as long as the competition between people is violent, it distorts all other priorities that this man wants us to work on.
 
 [02:29:29] Art Bell:  
 All right, that's a fair statement to work with right there, Jim.
