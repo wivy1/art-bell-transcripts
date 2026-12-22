@@ -269,7 +269,7 @@ Does this mean that people go out and run their credit cards up to the limit? Th
 That's correct.
 
 [00:28:23] Art Bell:  
-That's actually was actually their management level answer.
+That was actually their management level answer.
 
 [00:28:27] Gary North:  
 Now you can do that if, and the this, Art. Let's assume you really think it's going to come.
@@ -947,7 +947,7 @@ In the city limits?
 No, I'm 20 miles outside the city limits. Mm-hmm. I own my home, and I have a well that pumps. I have an artesian well, so I've got 100 gallons a minute.
 
 [01:28:31] Gary North:  
-I agree. Well, basically, I would tell you've done what 99 percent of the public would like to do or will want to do in 2000. You've done it. You are in much better shape than the vast majority of Americans. My opinion is the most important thing you do get some food in and make certain that you can pump that well. It indicates that you can. I would say sit tight. It sounds to me as if you're in a much better situation than most people.
+I agree. Well, basically, I would tell you you've done what 99 percent of the public would like to do or will want to do in 2000. You've done it. You are in much better shape than the vast majority of Americans. My opinion is the most important thing you do get some food in and make certain that you can pump that well. It indicates that you can. I would say sit tight. It sounds to me as if you're in a much better situation than most people.
 
 [01:29:00] Caller 3 (Wanda):  
 Okay, thank you very much.
@@ -992,7 +992,7 @@ And that theme-it was subtle but powerful in the movie. It was the story of the 
 I hear you. All right, ma'am, have we answered your question?
 
 [01:30:44] Caller 3 (Wanda):  
-Like to ask one more question. When we had Hurricane Fran that came up through from the coast up through Raleigh,
+Yes, I'd like to ask one more question. When we had Hurricane Fran that came up through from the coast up through Raleigh,
 
 [01:30:53] Art Bell:  
 I well remember.
@@ -1283,7 +1283,7 @@ Like that guy.
 And he tried to point it out a long time ago and got absolutely nowhere.
 
 [01:50:05] Gary North:  
-That is what happened to any of them who tried to point it out. Their careers were on the line, and management did not want to listen. It's joint responsibility in this, but ultimately management's got the bucks, and if management won't do it, the programmer is stuck, just like he was.
+That is what happened to any of them who tried to point it out. Their careers were on the line, and management did not want to listen. There's joint responsibility in this, but ultimately management's got the bucks, and if management won't do it, the programmer is stuck, just like he was.
 
 [01:50:26] Art Bell:  
 So programmers in these languages are going to be real popular guys for a while.
@@ -1373,7 +1373,7 @@ Well, answer it.
 Wait a minute. Hold it, caller. He asked you a valid question. What's that? There is no compliant bank. How are you going to write a check?
 
 [01:55:55] Caller 7:  
-Okay, I want to ask him a question.
+Okay, I want to ask you a question.
 
 [01:55:57] Art Bell:  
 Well, no, no, no, no, no, no. No, wait a minute, caller. Answer that one first.

@@ -275,7 +275,7 @@ Although you know they so clearly said that they identified it as the smell of s
 Well, maybe everything smells. Well, every. I'm not sure what they were thinking.
 
 [00:31:05] Art Bell:  
-I mean, they're not dummies. They would think the same thing that the ultraviolet, you know, hitting their suits or something, would be causing that. But that's not what they said. They said it was the smell of space, and you'd think they, you know enough to know the diff.
+I mean, they're not dummies. They would think the same thing that the ultraviolet, you know, hitting their suits or something, would be causing that. But that's not what they said. They said it was the smell of space, and you'd think they'd, you know, know enough to know the diff.
 
 [00:31:19] Caller 5 (George):  
 Well, unless these were first timers.
@@ -743,7 +743,7 @@ I mean, there's no aging.
 No aging. But there may be notice of age of time passage. That's what I'm getting at. It seems so torturous. All right, number three.
 
 [01:00:04] Barbara McBeath:  
-This is in the same Union Pacific Railroad Museum, and we've done many investigations in this location. And we were up on the second floor, which is a long. They've made it into a an art gallery, and we were standing there, and the pipes started rattling. We could audibly hear these pipes rattling. We've been there many times. We've never heard the pipe to do this before or since. And I recorded this voice before the pipe started. You'll hear this voice say, "Make the pipes do it now," and then the pipes will start banging.
+This is in the same Union Pacific Railroad Museum, and we've done many investigations in this location. And we were up on the second floor, which is a long. They've made it into a an art gallery, and we were standing there, and the pipes started rattling. We could audibly hear these pipes rattling. We've been there many times. We've never heard the pipes do this before or since. And I recorded this voice before the pipe started. You'll hear this voice say, "Make the pipes do it now," and then the pipes will start banging.
 
 [01:00:47] Art Bell:  
 Here we go. You know, I don't know why you didn't just play the first part all three times with the actual banging. That's a freaky part to me. Listen, I guarantee you, if those pipes started banging like that and I was there. I'd be running. I'd be taking off a million miles an hour. That's, you know, that's a sign of. I don't know what that's a sign of, but it's not good.

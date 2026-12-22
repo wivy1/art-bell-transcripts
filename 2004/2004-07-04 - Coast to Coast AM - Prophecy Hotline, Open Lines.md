@@ -742,7 +742,7 @@ Of something kind of like that once before. But if you ever, your listeners, hav
 No, no. The water to the land to the tree to the air. No.
 
 [00:58:53] Caller 11:  
-Yeah. Okay. Well, just want to run it by you. Maybe you do a monster show again soon, and someone can maybe.
+Yeah. Okay. Well, I just wanted to run it by you. Maybe you do a monster show again soon, and someone can maybe.
 
 [00:59:00] Art Bell:  
 Well, that's a good. That's a good entry. That's for sure. Anything else?
@@ -1252,7 +1252,7 @@ Well, how have you reacted to getting this absolutely accurate information? I me
 Well, I suppose he's an angel or something.
 
 [01:23:50] Art Bell:  
-Have you ever asked? I mean, surely you must have questioned after the first couple of things came true. You must said, "Hey, what's up with you?"
+Have you ever asked? I mean, surely you must have questioned after the first couple of things came true. You must have said, "Hey, what's up with you?"
 
 [01:23:58] Caller 17 (John):  
 Yeah, he's a pretty secretive guy. He doesn't tell me much, but his name's Elgin. He's just an old man.
@@ -2785,7 +2785,7 @@ Yeah, I had an experience where a friend of mine we took an infrared camera with
 Yes.
 
 [02:39:35] Caller 41 (Debbie):  
-And we hooked it up at night, and you can't see anything with the naked eye, but on the video monitor, my father has a video production company, and we blew it up in the edit bay and everything, and we did it frame by frame, and they looked exactly like fairies, wings and all, and they play and they dance around your feet, and
+And we hooked it up at night, and you can't see anything with the naked eye, but on the video monitor, my father has a video production company, and we blew it up in the edit bay and everything, and we did it frame by frame, and they look exactly like fairies, wings and all, and they play and they dance around your feet, and
 
 [02:39:56] Art Bell:  
 Well, I had a lady who called me once who said that she had a little fairy that would perch on her hand.

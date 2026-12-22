@@ -372,10 +372,10 @@ And the head of it, Eve Smith, is I believe an Apache, and she has been involved
 Right.
 
 [00:39:43] Richard C. Hoagland:  
-We are signatories. We, the United States, since the Clinton administration has taken office in the last six years, to several international treaties, OAS, Organization of American States, UN treaties that are in several draft versions. If this was allowed to go the way of most other sacred sites or indigenous sites here in the state of Florida, there would now be at the international level major political repercussions. And what Eve and the Miami Circle folks who had a meeting tonight, while the Fox show was on, they were meeting in their new downtown building, which has been donated, to decide their plans to join legally with the county at the level of the grassroots, the level of indigenous representation in the suit against Baumann and the city of Miami to save what is really becoming a more and more interesting treasure. This is like the thing that we were watching opened on television. Only this is a real one. This is not a setup. This is the tip of an extraordinary puzzle here at the mouth of the Miami River. And the more I look at this, and the more I do my homework, and you know, pore into old archives and you know, compare notes with Bob Carr and Ted Riggs, who's the surveyor who found it seven months ago, the more I am convinced that we can document that this is in fact nothing less than an American Stonehenge.
+We are signatories. We, the United States, since the Clinton administration has taken office in the last six years, to several international treaties, OAS, Organization of American States, UN treaties that are in several draft versions. If this was allowed to go the way of most other sacred sites or indigenous sites here in the state of Florida, there would now be at the international level major political repercussions. And what Eve and the Miami Circle folks who had a meeting tonight, while the Fox show was on, they were meeting in their new downtown building, which has been donated, to decide their plans to join legally with the county at the level of the grassroots, the level of indigenous representation in the suit against Baumann and the city of Miami to save what is really becoming a more and more interesting treasure. This is like the things that we were watching opened on television. Only this is a real one. This is not a setup. This is the tip of an extraordinary puzzle here at the mouth of the Miami River. And the more I look at this, and the more I do my homework, and you know, pore into old archives and you know, compare notes with Bob Carr and Ted Riggs, who's the surveyor who found it seven months ago, the more I am convinced that we can document that this is in fact nothing less than an American Stonehenge.
 
 [00:41:14] Art Bell:  
-All right, was told once by somebody, Richard, that with contingency fees for attorneys, and they take a lot of cases on at least some portion of contingency, which means they get a percentage of the settlement. That eventually all of the world's riches, all of the world's riches, will be in the possession of attorneys. It's only a matter of time.
+All right, I was told once by somebody, Richard, that with contingency fees for attorneys, and they take a lot of cases on at least some portion of contingency, which means they get a percentage of the settlement. That eventually all of the world's riches, all of the world's riches, will be in the possession of attorneys. It's only a matter of time.
 
 [00:41:40] Richard C. Hoagland:  
 It's only a matter of time.
@@ -387,7 +387,7 @@ It's only a matter of time.
 Yep.
 
 [00:41:52] Art Bell:  
-I don't know if that really could happen, but I well, it was interesting.
+I don't know if that really could happen, but I thought it was interesting.
 
 [00:41:56] Richard C. Hoagland:  
 I mean, that's the sad side of the story. The upside is as this has now moved into court, where major money is fighting major money.
@@ -555,7 +555,7 @@ Indeed, have you had any further communication from him?
 No, I've not. Now, in truth, I have not really tried because I kind of want to let things cool down.
 
 [00:54:24] Art Bell:  
-I know it was kind of like a "Don't call me; I'll call you" at the end.
+I know it was kind of like a "Don't call me; I'll call you again."
 
 [00:54:27] Richard C. Hoagland:  
 Exactly, and I've been here working on this problem, which to some people may look like some kind of a diversion.
@@ -612,7 +612,7 @@ We need to do a show with Stan Tenen on the Giza complex and the pyramids specif
 Why don't you set it up and we'll do it next week?
 
 [00:57:43] Richard C. Hoagland:  
-Okay, this circle here, which is not a circle, the circle is the thing in the ground the stones were stuck in. I believe firmly there is more here. I've got people standing by with equipment to find it, and I'm proposing to the radio with pictures people that we do a sequel to tonight's show, and we do it here in Miami. And there may in fact be things deep underground that will put whatever Zahi showed us tonight completely in the shade.
+Because this circle here, which is not a circle, the circle is the thing in the ground the stones were stuck in. I believe firmly there is more here. I've got people standing by with equipment to find it, and I'm proposing to the radio with pictures people that we do a sequel to tonight's show, and we do it here in Miami. And there may in fact be things deep underground that will put whatever Zahi showed us tonight completely in the shade.
 
 [00:58:15] Art Bell:  
 That's tempting. What you might get them to go for is a special on archaeological sites like this that are actually all over the world, and try and tie it all together. That's something they certainly might go for.
@@ -633,7 +633,7 @@ All right, Richard. Take care.
 Well, Dapper Hoagland out.
 
 [00:59:02] Art Bell:  
-Dapper Hoagland out. All right, it's time to go to bed, Miami. Anyway, I'm Art Bell. This is Coast to Coast AM. Open lines are directly ahead.
+Dapper Hoagland out. All right, it's time to go to bed in Miami. Anyway, I'm Art Bell. This is Coast to Coast AM. Open lines are directly ahead.
 
 [00:59:24] Art Bell:  
 You know, the really big question is, though, where did we start? Aren't you beginning to wonder a little bit? I am.

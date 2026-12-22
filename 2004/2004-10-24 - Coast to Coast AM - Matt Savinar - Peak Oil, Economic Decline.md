@@ -1364,7 +1364,7 @@ All right, Matt, hold on. Well, I'm trying to pick out any optimistic parts of w
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:50:22] Art Bell:  
-It is indeed, and these are very bleak facts you're hearing this morning from Matt Savinar. Very bleak indeed, but I think I feel an absolute responsibility that you, as my audience, hear them. It's in our immediate future. We'll talk more about it. And by the way, we'll take calls from Matt shortly. I've got just a couple of other questions, but I think the bigger picture has unfolded in a kind of sad, worrisome, scary way. If you can poke any holes in it, and you have an optimistic stick that you can plunge into Matt's arguments, then plunge away. We'll look for that open line shortly. All right, Matt. For years, doing the kind of program that I do here, we attract a lot of people who are interested in alternative energy sources, free energy sources. Gosh, everything from Tesla's work to all of these claimed-you know-they have now conventions, Matt, where everybody brings their own little black box of something that yields more output than it takes as input. It's a miracle, right?
+It is indeed, and these are very bleak facts you're hearing this morning from Matt Savinar. Very bleak indeed, but I think I feel an absolute responsibility that you, as my audience, hear them. It's in our immediate future. We'll talk more about it. And by the way, we'll take calls for Matt shortly. I've got just a couple of other questions, but I think the bigger picture has unfolded in a kind of sad, worrisome, scary way. If you can poke any holes in it, and you have an optimistic stick that you can plunge into Matt's arguments, then plunge away. We'll look for that open line shortly. All right, Matt. For years, doing the kind of program that I do here, we attract a lot of people who are interested in alternative energy sources, free energy sources. Gosh, everything from Tesla's work to all of these claimed-you know-they have now conventions, Matt, where everybody brings their own little black box of something that yields more output than it takes as input. It's a miracle, right?
 
 [01:51:52] Matt Savinar:  
 Well, I'm actually a subscriber to Infinite Energy Magazine, and prior to his death, I had spoken extensively with Dr. Mallove, who you've had on your, who I think George has had on his show.
@@ -1790,7 +1790,7 @@ I never.
 I'd also like to. Well, I'd also like to mention your guest never brought the brought up the fact that the major demand on oil prices right now is increased capitalism in China and India combined with some distribution and production problems in the oil fields in Venezuela.
 
 [02:21:49] Art Bell:  
-Yeah, but all of that, with the exception of Venezuela, it's only going to get worse, sir. And you know it. I mean, China is going to be demanding more and more oil as other third world nations will, but particularly China. That's a fact.
+Yeah, but all of that, with the exception of Venezuela, it's only going to get worse, sir. And you know it. I mean, China is going to be demanding more and more and more oil as other third world nations will, but particularly China. That's a fact.
 
 [02:22:01] Caller 12 (Greg):  
 Would your guest, therefore, with all his knowledge, be opposed? We have not built a nuclear reactor to produce electricity and energy in this country since the early '70s. Let's ask him. Left wing liberals.
@@ -1868,7 +1868,7 @@ So, it's. I guess that Matt, if I've been listening to the interview carefully, 
 Well, it depends on what the time is.
 
 [02:25:37] Art Bell:  
-But I shouldn't speak for Matt. Is that right?
+But I shouldn't speak for him. Matt, is that right?
 
 [02:25:40] Matt Savinar:  
 Well, right. Shale oil has been one of these things now for decades. Now, there's always somebody, you know. Again, this is one of these almost magic bullet alternatives. Although this one is actually from petroleum. Hey, if it comes online and you're producing, you know the amount of oil we need, great, I'll be thrilled. But I'm not waiting around for that.
@@ -2024,7 +2024,7 @@ Well, why don't you respond directly to what he said? He said, you know, our peo
 I almost laughed when he said that. Now he's right. They have known about this, and they do have access to information that you and I don't have. And we look at the documents that have been declassified, such as UKI's Alpha. That was from back in the '70s. There was a CIA report in the late 1970s that was recently declassified about the Soviet oil peak that occurred in 1987, and there was, of course, the report that was commissioned by Dick Cheney in April 2001, and all of them said the same thing, and all of them offered the same solution, and that solution was military intervention to secure oil, and so he's right. How smart they are, you know, that's up for debate, but he's right. They do have a solution, and the solution is to secure oil through military intervention. Now, what he's got to understand is the folks in power, whether they liberal or conservative, they want economic growth as bad as anybody. They want cheap energy as bad as anybody. Right. Now, if you people, let me just use an example: nuclear energy. People will say, "Well, the environmentalists got in the way of nuclear energy." I say, "Do you really think that eight years of Reagan and four years of Bush, now another four years of second Bush, we're going to let some environmentalists stop them from pursuing a source of energy that could realistically provide us with healthy economic growth?"
 
 [02:40:53] Art Bell:  
-It's a good point. It's a very good.
+It's a good point. It's a very good point.
 
 [02:40:56] Matt Savinar:  
 No, they're not because they want cheap energy and a good economy is what gets you reelected. All right, keeps everybody.
