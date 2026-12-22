@@ -1098,7 +1098,7 @@ And one of the, I guess, the offshoot you might say, was a program that aired on
 Okay, where are we going here?
 
 [00:52:28] Caller 9 (Johnny):  
-Okay, well, what I wanted to get around to you was there was a guest on this show, and usually the people who were came to the institute became guests on this show. This guy was an anthropologist or an archaeologist, and he said that you know they have a game that they play at the Society of Archaeology, and it's worldwide. Like, and if you come up with something that doesn't go along with the program, well, you have to suppress it. And he said there was over a hundred sites worldwide that they had found, not he himself, but people, different people had that had proof of civilized societies that went back 30 to hundred million years,
+Okay, well, what I wanted to get around to you was there was a guest on this show, and usually the people who were came to the institute became guests on this show. This guy was an anthropologist or an archaeologist, and he said that you know they have a game that they play at the Society of Archaeology, and it's worldwide. Like, and if you come up with something that doesn't go along with the program, well, you have to suppress it. And he said there was over a hundred sites worldwide that they had found, not he himself, but people, different people had that had proof of civilized societies that went back 30 to 100 million years,
 
 [00:53:16] Art Bell:  
 Sure.
@@ -1552,7 +1552,7 @@ I mean, they say there's no other smell like them. They say they actually, when 
 All right, well, if you actually see one, communicate to me, and I'll abide by whatever conditions are set up, and I'll go out and look at it myself.
 
 [01:12:23] Caller 14 (Eric):  
-Hey, most definitely. Like I say, I'm going to be set up to go out here any day, go out and check this out, and like I said, I'd love to see it myself. And if I can get proof myself, believe you me, you're going to be the first one I'm going to tell.
+Hey, most definitely. Like I say, I'm going to be set up to go out here any day, go out and check this out, and like I said, I'd love to see it myself. And if I can get some proof myself, believe you me, you're going to be the first one I'm going to tell.
 
 [01:12:36] Art Bell:  
 All right, believe you me, it'll be the first website it'll go up on too. And I mean, boom, like that. I think there's a pretty good probability that a creature exists, or continues to exist. There are many possibilities, or exists in some sort of parallel universe. And occasionally things get mixed up, and things slide through and find portals, and or any of the above. But that there is a reason for all these stories. I think that's possible. Call the Wild Card Line, area 702-727-1295,
