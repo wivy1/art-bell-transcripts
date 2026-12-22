@@ -535,7 +535,7 @@ In a lot of areas, though, there is no mass transit to be riding.
 True.
 
 [00:52:04] Art Bell:  
-And so, anyway, the second question actually was that: What pump price do you think your lifestyle would be unsupportable?
+And so, anyway, the second question actually was at what pump price do you think your lifestyle would be unsupportable?
 
 [00:52:09] Caller 7 (Jim):  
 Well, you bought gas in Europe. I mean, we were happy to cruise around at $5 a gallon a couple years ago, right? So, I mean, I'd have to pay it over $5 a gallon, you know, because for my lifestyle, you know, if you look at Europeans, they've been doing it for a long time.
@@ -1246,7 +1246,7 @@ I would agree with another one of your callers that it would be somewhere around
 In other words, where Europe is now. Would Would you steal or kill if you had to to feel to feed your family, I mean, your answer is going to be, I'd grow my own.
 
 [01:33:48] Caller 16 (Stephanie):  
-Well, actually, it's the other way around. I have taken great precautions over the years to make sure that I am not identifiable from the road as a fruit producing farm, and I have made landscaping precautions against what I fear is going to be coming.
+Well, actually, it's the other way around. I have taken great precautions over the years to make sure that I am not identifiable from the road as a food-producing farm, and I have made landscaping precautions against what I fear is going to be coming.
 
 [01:34:06] Art Bell:  
 Oh my God!
@@ -1377,7 +1377,7 @@ He told me that in order to pass the environmental the emissions,
 Yes.
 
 [01:40:22] Caller 18 (Larry):  
-They had to set the truck up so it would not completely burn the fuel, and instead of blowing smoke at the stack, it makes soot and drops into your lubricating oil.
+They had to set the truck up so it would not completely burn the fuel, and instead of blowing smoke out the stack, it makes soot and drops into your lubricating oil.
 
 [01:40:31] Art Bell:  
 Yeah.
@@ -2097,7 +2097,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 It is, and if you're just tuning in, we've been hours on oil, and I've got a number of questions which I am fully prepared to hit you with, and they are in order. Do you believe the crisis, as outlined, and I did that in the first hour of the program. You might not have heard it if you just joined us, but basically the bottom line is we're running out of oil. Do you believe that's true? Number one, and and if you do, at what pump price would your current lifestyle be unsustainable? Do you think most Americans can accept this kind of reality, this harsh reality, if they were actually told about it? I mean, I'm only Art Bell. I can say, hey, you have Hogan. He's crazy as a loon. None of that's true. If it was really announced by somebody in authority that we were, in fact, the world is, in fact, running out of oil, and the people believed it. Could they accept that kind of harsh reality? Would you steal or kill to feed your family if it came to that? And then finally, do you support the U.S. going to war for energy supplies, which is the same as question number four? Would you steal or kill to feed your family? It's just applying it to the entire nation. Back in a moment. Radio.
 
 [02:14:11] Art Bell:  
-I can get away with discussing this kind of thing on national radio because exactly because Art Bell Art Bell's a UFO guy right that's my typecast burden to live with and I'll always have it which makes it easy for people to say well the UFO guy and and to some extent I mean even Rolling Stone magazine, it's where this article came from brilliant article in my opinion and you know I want to take a second to officially invite its author James Howard Kunstler on the program as a guest absolutely would make a superb guest wouldn't he I didn't read you all of the article I left lots good parts out you should go to Rolling Stone and read this article in the meantime he's officially invited my words as a guest love to have him on this is one hot mama of a topic there's no question about it, and it provoked these questions that I cooked up, hard questions. First-time caller line, you're on the air. Top of morning.
+I can get away with discussing this kind of thing on national radio because exactly because Art Bell Art Bell's a UFO guy right that's my typecast burden to live with and I'll always have it which makes it easy for people to say well the UFO guy and and to some extent I mean even Rolling Stone magazine, it's where this article came from brilliant article in my opinion and you know I want to take a second to officially invite its author James Howard Kunstler on the program as a guest absolutely would make a superb guest wouldn't he I didn't read you all of the article I left lots of good parts out you should go to Rolling Stone and read this article in the meantime he's officially invited my words as a guest love to have him on this is one hot mama of a topic there's no question about it, and it provoked these questions that I cooked up, hard questions. First-time caller line, you're on the air. Top of morning.
 
 [02:15:09] Caller 24 (Joe):  
 Yes, good morning, Art.

@@ -380,7 +380,7 @@ I Saw that silver dish from my driveway.
 All right. Well, I appreciate the call and the report. It's pretty difficult to relate any specific weather patterns to anything. We all have our suspicions, but it's very difficult to link it unless we can prove there was activity and prove all kinds of things, and how to tie that to any specific weather change is pretty pretty difficult. First time caller line, you're on the air. Hello.
 
 [00:51:10] Caller 7:  
-Hello. Hello. Yes, Art Bell.
+Hello. Hello. This is Art Bell?
 
 [00:51:12] Art Bell:  
 That's me.
@@ -1987,7 +1987,7 @@ Hello.
 This is, uh, Shane from Neva- uh, Nevada, or Arizona.
 
 [02:08:55] Art Bell:  
-Shane, you're on the wrong line. Then this is the East of the Rockies line. Thank you very much. Line you want to call is 1-800-618-8255. First time caller line, you're on the air. Hi.
+Shane, you're on the wrong line. Then this is the East of the Rockies line. Thank you very much. The line you want to call is 1-800-618-8255. First time caller line, you're on the air. Hi.
 
 [02:09:09] Caller 25:  
 Yeah, is this Art Bell?

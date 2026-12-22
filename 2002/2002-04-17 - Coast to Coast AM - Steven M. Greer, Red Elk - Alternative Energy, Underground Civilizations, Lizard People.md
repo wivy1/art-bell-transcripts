@@ -2099,7 +2099,7 @@ I am not sure. I wrote your phone number down and hey, this trailer eats things,
 Okay. All right, here we go again. First time caller line. You're on the air with Red Elk. Hello.
 
 [03:36:06] Caller 4:  
-Hi, Art. Love you and love your show.
+Hi, Art. Love you. I love your show.
 
 [03:36:08] Art Bell:  
 Thank you.
@@ -2342,7 +2342,7 @@ Third
 Isn't this isn't about the secrets. This is about the solar event, and God is very disturbed that the sun bounced up and down. It's on film. It's on motion picture film.
 
 [03:50:27] Art Bell:  
-Sir, I'm awfully short on time here.
+Sir, I'm woefully short on time here.
 
 [03:50:30] Caller 7 (Walter):  
 Yeah, we got only about

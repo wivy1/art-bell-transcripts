@@ -1082,7 +1082,7 @@ And it was kind of crazy.
 Kind of crazy. That's really crazy. I don't know what to say to you except you had a little preview.
 
 [01:02:11] Caller 12:  
-Yeah, that's what I was teasing my mom. I said maybe it was me spying on them to see what they were like before I came to Earth. I don't know. It was. I'm trying to figure it out to this day. I emailed that parapsychologist you had. He said he's heard stories of that happening to people before.
+Yeah, that's what I was teasing my mom. I said maybe it was me spying on them to see what they were like before I came to Earth. I don't know. It was. I'm trying to figure it out to this day. I emailed that parapsychologist you had. And he said he's heard stories of that happening to people before.
 
 [01:02:25] Art Bell:  
 Really?
@@ -2172,7 +2172,7 @@ Yep.
 Take care. Let's punch next. Hello there. You're on the air.
 
 [01:48:52] Caller 27 (John):  
-Hi, my name is John. I'm first time caller.
+Hi, my name is John. I'm a first-time caller.
 
 [01:48:55] Art Bell:  
 Yeah. Hey, John.
@@ -2818,7 +2818,7 @@ Over Ontario, and I saw that object, and I wanted to add to that story. Would yo
 I would, and I'm sure Peter would too.
 
 [02:18:40] Caller 35:  
-Me and Johnny and Katrina were sitting in Tim Hortons rather late one night, having a coffee. Our table was facing northwest, and Johnny, there was we're kind of kitty corner to the coffee shop. Johnny is out the looking out the right window. I'm looking at the left. Johnny says, "What the what is that?" And he sees. I look at the left window, and I saw this giant white flickering fireball pass over top of the intersection in Kingston, right at Bath and Gardiners, right over top of the plaza next door. You know, so it was like
+Me and Johnny and Katrina were sitting in Tim Hortons rather late one night, having a coffee. Our table was facing northwest, and Johnny, there was we're kind of kitty corner to the coffee shop. Johnny is out the looking out the right window. I'm looking out the left. Johnny says, "What the what is that?" And he sees. I look at the left window, and I saw this giant white flickering fireball pass over top of the intersection in Kingston, right at Bath and Gardiners, right over top of the plaza next door. You know, so it was like
 
 [02:19:28] Art Bell:  
 Was this like something entering the atmosphere, or was it like a craft?

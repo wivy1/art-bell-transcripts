@@ -35,7 +35,7 @@ This, in fact, was taking place. If we had a bona fide leak, someone who had tha
 Actually, it goes back even further than that. I sent you the fax. You read the fax and said you really ought to go ahead and do this interview. I was asking you what you thought of the fax yourself.
 
 [00:05:48] Richard C. Hoagland:  
-Yeah, it appeared to be pretty genuine. Yeah, it had subtle things to it that made it appear to be genuine. Indeed, it turns out that that was part of effort here, but we'll get into that.
+Yeah, it appeared to be pretty genuine. Yeah, it had subtle things to it that made it appear to be genuine. Indeed, it turns out that that was part of a larger effort here, but we'll get into that.
 
 [00:06:02] Art Bell:  
 All right.
@@ -407,7 +407,7 @@ Well, he did say tonight, flat out, he said you're getting really close. And the
 Well, yes, I, you know, once somebody has lied, I'm hesitant to believe anything at all they're going to say, and I would like to offer one more time, just in case. I mean, we all know Kent sitting out there, probably with a nervous tic, listening to every word of this, anticipating the reversals that are about to come up, and again, if you have any possible defense whatsoever, anything that you would like to get off your disinformational chest, you've got my number. Call it from a phone booth or whatever. Give me a number, and we'll call and get you on the air. But you don't expect him to take me up on that offer, do you?
 
 [00:34:55] Richard C. Hoagland:  
-Well, there were two things. He asked me to call him back, which I did, and he had split. So he abrogated the agreement that he would talk to me further because I wanted to go through in point by point some of these reversals to basically ask him what was on your mind when you were saying these things. Number two, he did not want me to do tonight we're doing now. He wanted me to tell you off the air that he had owned up, that he had confessed, that we had caught him.
+Well, there were two things. He asked me to call him back, which I did, and he had split. So he abrogated the agreement that he would talk to me further because I wanted to go through in point by point some of these reversals to basically ask him what was on your mind when you were saying these things. Number two, he did not want me to do tonight, what we're doing now. He wanted me to tell you off the air that he had owned up, that he had confessed, that we had caught him.
 
 [00:35:22] Art Bell:  
 No, I don't do things off the air.
@@ -839,7 +839,7 @@ All right.
 The transcript does never go to the reality of these supposed photographs at all. Not what I've done so far. I'll have the whole transcript finished in time for Richard and my presentation at San Diego on Saturday night. But there's nothing in here about the reality of the photos. But there are reversals, like I say, that a lowly courier should not have knowledge of. A clear plan, and I think a disinformation campaign.
 
 [00:56:57] Richard C. Hoagland:  
-All right, David. Do you have the one before that when you just played, yeah, the question mark will. Yeah, the question mark one.
+All right, David. Do you have the one before that one you just played, yeah, the question mark will. Yeah, the question mark one.
 
 [00:57:04] David John Oates:  
 Okay, well I didn't play that one because there was a word I was unsure of. But maybe if someone can listen to the reversal, they can pick that word out. I actually think it's a he's mentioning someone's name. So let's run that. I'm picking and choosing what I play, Richard.
@@ -866,7 +866,7 @@ All right, one of the ways to do this is not to focus on any specific phrase, bu
 Okay. And I think it was about this time that I rang you, Richard. I think I was about this far through when I rang you. I said, Richard, we've got something else going on here. You do not have a courier who's telling a story about photographs. You have someone with a clear agenda. He has far much more information than a courier should have.
 
 [00:58:55] Art Bell:  
-All right. Now just with one more before the bottom of the hour here.
+All right. Now hit us with one more before the bottom of the hour here.
 
 [00:58:57] David John Oates:  
 Okay. All right. Let's go.
@@ -1154,7 +1154,7 @@ Right.
 All right.
 
 [01:14:20] David John Oates:  
-And I'll have a whole bunch more information to present there. And if I can get out my number for anyone interested in reverse speech, if I may. Yes. At 1-800-669-5789, 1-800-669-5789, for further information about reverse speech or the work there.
+And I'll have a whole bunch more information to present there. And if I can get out my number for anyone interested in reverse speech, if I may. Yes. At 1-800-669-5789, 1-800-669-5789, for further information about reverse speech or the work that I do.
 
 [01:14:41] Art Bell:  
 All right, then at this point, David, I'm going to thank you for the very fast work on this topic.
@@ -1283,7 +1283,7 @@ Yes, I did.
 And you admitted that you were part, he says, of an agency and a disinformation campaign, and that is the game you are saying.
 
 [01:23:27] Kent:  
-But there is a bigger picture, and I think some of your listeners may know what some of that bigger picture is.
+Yes, but there is a bigger picture, and I think some of your listeners may know what some of that bigger picture is.
 
 [01:23:34] Art Bell:  
 Well, try us. Some listeners may know. I don't. What is it?
