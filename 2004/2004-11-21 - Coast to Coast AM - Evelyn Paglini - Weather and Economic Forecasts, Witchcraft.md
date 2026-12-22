@@ -1362,7 +1362,7 @@ Okay, and I told you explicitly what to expect. Your own mind is going to start 
 And fill in the blanks.
 
 [01:42:39] Evelyn Paglini:  
-To fill in the blanks. But if I am a powerful practitioner, I do not need suggestibility. I can reach you wherever you are.
+To fill in the blanks. But if I am a powerful practitioner, then I do not need suggestibility. I can reach you wherever you are.
 
 [01:42:52] Art Bell:  
 Whether I'm willing to contribute psychologically to it or not, you can get me.
@@ -2106,7 +2106,7 @@ I'm fine, thank you.
 My question is, I'm sensitive, and I've been noticing, and I was wondering if you've been noticing that a lot of rare animals and a lot of white albino animals is that any way correlated with like the impending doom that you're talking about? Is that a sign?
 
 [02:22:17] Evelyn Paglini:  
-Well, in ancient cultures, whether it is the American Indian culture and other cultures, state that when rare animals are born and when the white albinos are coming. That is an omen. That is a sign that there is catastrophic events ahead.
+Well, in ancient cultures, whether it is the American Indian culture and other cultures, state that when rare animals are born and when the white albinos are coming, that that is an omen. That is a sign that there is catastrophic events ahead.
 
 [02:22:39] Caller 17:  
 Because they just, I attract them like the plague, and I don't know why.

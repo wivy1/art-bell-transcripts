@@ -94,7 +94,7 @@ Good morning, Art Bell?
 That's true.
 
 [00:19:04] Caller 4:  
-Yes, sirs. Ever since I was in high school, you know the shows I'm doing, you know infinity, you know the universe. Like whenever I had physical science class in high school, and was going over all the atoms and you know chemistry and stoichiometry and all that, I had this theory that you know our universe, that you know with the planets and everything, we were atoms of helium, like each planet is a neutron, the sun is the nucleus. I mean, and imagine. I mean, that would mean there's universes, you know, everywhere. I mean, everything that has matter, everything that has an atom, would have, you know, what would be would have a solar system in it. I mean, are there any good books about that?
+Yes, sir. Ever since I was in high school, you know the shows on the, you know infinity, you know the universe. Like whenever I had physical science class in high school, and was going over all the atoms and you know chemistry and stoichiometry and all that, I had this theory that you know our universe, that you know with the planets and everything, we were atoms of helium, like each planet is a neutron, the sun is the nucleus. I mean, and imagine. I mean, that would mean there's universes, you know, everywhere. I mean, everything that has matter, everything that has an atom, would have, you know, what would be would have a solar system in it. I mean, are there any good books about that?
 
 [00:19:48] Art Bell:  
 Yeah, I kind of follow what you're saying. That we could just be there could be an entire universe in the pen in front of me. That kind of deal, right?
@@ -208,7 +208,7 @@ Hi, this is Ralph. Ralph from Long Beach, California.
 Yes, Ralph.
 
 [00:30:16] Caller 8 (Ralph):  
-I want to talk about the oil and oil.
+I'll talk about the oil and oil.
 
 [00:30:18] Art Bell:  
 Okay.
@@ -259,7 +259,7 @@ Yes, sir.
 And I had a couple of questions from your show a couple of weeks ago from Todd Standing. If you had any new information on that?
 
 [00:35:06] Art Bell:  
-No, I haven't spoken to him since the show. What about it?
+Well, I haven't spoken to him since the show. What about it?
 
 [00:35:09] Caller 10 (Steve):  
 Well, like anything from Bugs or any new developments there.
@@ -1133,7 +1133,7 @@ Hi, Art.
 Hi.
 
 [02:31:24] Caller 18 (Tommy):  
-Here's your chance to be incredulous. Bear with me a few moments to the fantastic circumstances behind my question. I'm standing on an alien planet on the surface, and I'm watching flying saucers disgorge from the mothership. And I asked, "How does interstellar travel work?" And I got these series of mental images of studying a quantum singularity of nearby black hole for several hundred thousand years. And they coupled this with tapping the natural energy of the universe into creating immense gravitational fields to the point where time does not exist. And this is used for instantaneous interstellar travel, according to what they told me, now this is sort of like a beam that goes from here to there, like a laser beam, and they enter this field, and drift a few feet, turn it off, and they're there. No elapsed time involved between going from here to Aldabra or wherever and back. And I'd like your comments on the feasibility of that.
+Here's your chance to be incredulous. Bear with me a few moments to the fantastic circumstances behind my question. I'm standing on an alien planet on the surface, and I'm watching flying saucers disgorged from the mothership. And I asked, "How does interstellar travel work?" And I got these series of mental images of studying a quantum singularity of nearby black hole for several hundred thousand years. And they coupled this with tapping the natural energy of the universe into creating immense gravitational fields to the point where time does not exist. And this is used for instantaneous interstellar travel, according to what they told me, now this is sort of like a beam that goes from here to there, like a laser beam, and they enter this field, and drift a few feet, turn it off, and they're there. No elapsed time involved between going from here to Aldabra or wherever and back. And I'd like your comments on the feasibility of that.
 
 [02:32:41] Janna Levin:  
 Well, Art, do you have comments on the feasibility of that?
