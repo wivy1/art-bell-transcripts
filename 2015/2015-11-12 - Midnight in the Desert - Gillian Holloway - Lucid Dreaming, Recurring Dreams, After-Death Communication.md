@@ -1121,7 +1121,7 @@ Jazmunda, can I ask you a question?
 Sure.
 
 [01:24:24] Art Bell:  
-Would you call me back because I answered your call the wrong way and I put poor Gillian on hold?
+Would you call me back? Because I answered your call the wrong way and I put poor Gillian on hold.
 
 [01:24:30] Caller 4 (Jazmunda):  
 Okay.
