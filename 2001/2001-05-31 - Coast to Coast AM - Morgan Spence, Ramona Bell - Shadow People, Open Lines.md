@@ -428,7 +428,7 @@ I loved that theory that you read. That was great.
 Not bad, huh?
 
 [00:41:00] Caller 5 (Vicki):  
-Yeah, and it makes so much sense. It goes along with those tenets in like metaphysics where everything exists in the state of vibration. It would make perfect sense, and I thought it was really astute that you said that they were younger people and think about all the kids watching video games and that kind of thing all the time.
+Yeah, and it makes so much sense. It goes along with those tenets in like metaphysics where everything exists in the state of vibration. It would make perfect sense, and I thought it was really astute that you said that they were younger people and think about all the kids doing video games and that kind of thing all the time.
 
 [00:41:17] Art Bell:  
 Well, the majority of the people calling me about this have been in their at the latest thirties, mostly then twenties, and then teens. That's really intriguing, isn't it?
@@ -1412,7 +1412,7 @@ Yes. Yeah. As you were brainwashed as a child, which is a circle back to the beg
 Absolutely.
 
 [02:06:15] Art Bell:  
-Do you think we have any reason to be afraid of these beings?
+Do you think we have any reason, any reason to be afraid of these beings?
 
 [02:06:24] Morgan Spence:  
 Well,
@@ -1490,7 +1490,7 @@ That's right. Or they're conning themselves. Either way, it's gone. So good for 
 Remember Jose Escamilla and rods. Ever wonder if they might be on the same frequency as the shadow beings, or perhaps a higher frequency. And so, you've got to wonder if the rods can't see us all, human beings, shadow beings, and all. Or can the shadow beings see the rods? I have a feeling it's all connected.
 
 [02:13:49] Art Bell:  
-Back into the night with my guest, Doctor Morgan Spence, and Doctor Spence. Before we launch any telephones and pogo jump around on topics, which is what it'll do, Karen in Sioux Falls sends the following, talking about sleep disorders. Maybe you don't want to answer this. She says, "With regard to doing things in sleep, my husband will have sex with me while he is sleeping and thinks he is dreaming it as he is doing it. Is this normal?"
+Back into the night with my guest, Doctor Morgan Spence, and Doctor Spence. Before we launch any telephones and pogo jump around on topics, which is what it'll do to us, Karen in Sioux Falls sends the following, talking about sleep disorders. Maybe you don't want to answer this. She says, "With regard to doing things in sleep, my husband will have sex with me while he is sleeping and thinks he is dreaming it as he is doing it. Is this normal?"
 
 [02:14:43] Morgan Spence:  
 Well, normal is such a subjective term.
@@ -1712,7 +1712,7 @@ Exactly, exactly. Pinch me, I'm dreaming, or hum something. I'm afraid. I'm havi
 Yeah, but there's at least an even chance that what happened to her was real.
 
 [02:30:18] Morgan Spence:  
-I believe so. I believe you know perception is something that is very unreliable, and so we may perceive that things are dreams. You know, I have friends who say, "Well, why do you insist this was just a dream? Why don't you just go ahead and say you've been abducted?" Well, first of all, I don't like to be judged, and those people will judge you if you say that. And secondly, to be honest, I honestly don't know that it wasn't a dream. I have no idea. I it felt real. I could feel pain. I had changes occurring in my body that were evident the next day, and so on. But I just don't know. I don't know if it was a dream or not. And yet, at some point, it becomes a question of does it really matter? The brain doesn't know the difference between a dream and reality. This is a fact. We really don't. That's why we respond the way we do when we're having a terrible nightmare or a great dream, so to speak. You know, a wet dream. So who really knows? And doesn't matter whether it's just a dream or not. That doesn't mean that there isn't an entity that's communicating something to us or studying us.
+I believe so. I believe you know perception is something that is very unreliable, and so we may perceive that things are dreams. You know, I have friends who say, "Well, why do you insist this was just a dream? Why don't you just go ahead and say you've been abducted?" Well, first of all, I don't like to be judged, and most people will judge you if you say that. And secondly, to be honest, I honestly don't know that it wasn't a dream. I have no idea. I it felt real. I could feel pain. I had changes occurring in my body that were evident the next day, and so on. But I just don't know. I don't know if it was a dream or not. And yet, at some point, it becomes a question of does it really matter? The brain doesn't know the difference between a dream and reality. This is a fact. We really don't. That's why we respond the way we do when we're having a terrible nightmare or a great dream, so to speak. You know, a wet dream. So who really knows? And doesn't matter whether it's just a dream or not. That doesn't mean that there isn't an entity that's communicating something to us or studying us.
 
 [02:31:19] Art Bell:  
 Yeah. Well, the kind of communication that went on there, we can all do without. Anything else, ma'am?
