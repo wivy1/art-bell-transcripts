@@ -735,7 +735,7 @@ That's right. Yeah, Einstein had died by the time Hubble went up.
 At least.
 
 [00:56:24] Charles Seife:  
-But this is the astronomer, the eponymous astronomer whom the Hubble Space Telescope named after.
+But this is the astronomer, the eponymous astronomer whom the Hubble Space Telescope was named after.
 
 [00:56:30] Art Bell:  
 Thank you. Okay.
@@ -1035,7 +1035,7 @@ See, there's several candidates. There's gamma ray bursts, which are the most en
 Yes.
 
 [01:19:04] Charles Seife:  
-There's also ultra high energy cosmic rays, where you have a single particle which has, in its when it smacks into something, it's almost like a little Big Bang. Are you referring to gamma ray bursts?
+There's also ultra high energy cosmic rays, where you have a single particle which has, in its when it smacks into something, it's almost like a little Big Bang. Were you referring to gamma ray bursts?
 
 [01:19:17] Art Bell:  
 Yes.
@@ -1335,13 +1335,13 @@ Why doesn't this explain telepathy or something like that? In other words, a tho
 Well, in fact, a number of people are trying to figure out whether entanglement is related to telepathy. There is a foundation in Switzerland created by a banker Marcel Odier, and the Odier Foundation funded a number of really good experiments, really good scientific experiments that went in peer-reviewed journals, having to do with teleportation and entanglement.
 
 [01:45:00] Art Bell:  
-All right. Even more fascinating one might be that experiment. The experiments going on now at Princeton.
+All right. An even more fascinating one might be that experiment. The experiments going on now at Princeton.
 
 [01:45:07] Charles Seife:  
-The PEAR lab.
+At the PEAR lab?
 
 [01:45:08] Art Bell:  
-Oh yes. Well, yes. I'm talking now specifically about the Human Consciousness Project. You don't know about that? Oh, it's so fascinating. What they've done is they've taken computers and scattered them geographically around the world, reporting back to Mama Computer at Princeton. And these computers are constantly generating random numbers.
+Oh yes. All right. Well, yes. I'm talking now specifically about the Human Consciousness Project. You don't know about that? Oh, it's so fascinating. What they've done is they've taken computers and scattered them geographically around the world, reporting back to Mama Computer at Princeton. And these computers are constantly generating random numbers.
 
 [01:45:33] Charles Seife:  
 Yes.
