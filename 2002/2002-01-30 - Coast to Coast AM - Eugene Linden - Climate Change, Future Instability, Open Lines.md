@@ -80,7 +80,7 @@ Yeah, I heard, and it's you know critters are coming out, and if we don't get an
 I wonder if anybody, anymore, is doubting the beginning of rapid climate change. Hey,
 
 [00:22:43] Caller 1 (Brandy):  
-I saw a thing on MSNBC today. They were talking about it. You know what he said? Brian Williams said, "If we didn't know better, we would think there was something dangerously wrong with the weather."
+I saw a thing on MSNBC today. They were talking about it. And you know what he said? Brian Williams said, "If we didn't know better, we would think there was something dangerously wrong with the weather."
 
 [00:22:51] Art Bell:  
 Well, if we didn't know better. Yeah, that's right. If we were not soothed every day by those who say, yeah.
@@ -1405,7 +1405,7 @@ Well, there's a huge difference between China and early America. When America wa
 Raw materials.
 
 [01:57:34] Eugene Linden:  
-Raw material, but water. I mean, already you have trade-offs between human use, industry, and agriculture. You can't use water for all three, and that is an enormous limit in the interior. China has bigger water problems than almost any country.
+Raw materials, but water. I mean, already you have trade-offs between human use, industry, and agriculture. You can't use water for all three, and that is an enormous limit in the interior. China has bigger water problems than almost any country.
 
 [01:57:48] Art Bell:  
 As the population of the world increases, with all of these resources being restricted more and more, where is the break point? Six billion people now. Can we tolerate twelve?
