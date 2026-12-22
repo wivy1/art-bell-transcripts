@@ -873,10 +873,10 @@ It's quite a thrill.
 Every pleasure center.
 
 [00:52:26] Roy A. Tucker:  
-That's the way I describe it.
+That's the way I'd describe it.
 
 [00:52:28] Art Bell:  
-Anyhow. Another question: Would we see one, Roy, that was coming directly at us?
+Anyway, here's another question: Would we see one, Roy, that was coming directly at us?
 
 [00:52:40] Roy A. Tucker:  
 Well, you wouldn't immediately know it. Well, the way it works,
@@ -927,7 +927,7 @@ Well, let's see here. If we're talking near-Earth asteroids, there are currently
 So we're not really worried about those, are we?
 
 [00:54:47] Roy A. Tucker:  
-Not terribly worried about those now. It's possible that in future times, say millions of years in the future, their orbits may evolve to where they will become Earth crossers. But for right now, no, they're just pretty to look at.
+We're not terribly worried about those now. It's possible that in future times, say millions of years in the future, their orbits may evolve to where they will become Earth crossers. But for right now, no, they're just pretty to look at.
 
 [00:54:59] Art Bell:  
 I'm more concerned with the ones that cross our orbit.
@@ -1071,7 +1071,7 @@ We might have had perhaps three years' warning.
 Three years' warning.
 
 [01:07:55] Roy A. Tucker:  
-But the deal is, you don't know that initially. In other words, you have to watch these objects for a while to get a good idea what their orbit is. There was some speculation about what if Hyakutake had been on a collision course with Earth. We might not have even known for certain it was going to hit until within perhaps a week before closest approach.
+But the deal is, you don't know that initially. In other words, you have to watch these objects for a while to get a good idea of what their orbit is. There was some speculation about what if Hyakutake had been on a collision course with Earth. We might not have even known for certain it was going to hit until within perhaps a week before closest approach.
 
 [01:08:16] Art Bell:  
 You're kidding.
