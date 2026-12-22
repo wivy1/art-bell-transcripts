@@ -1550,10 +1550,10 @@ All right.
 Quite a high standard these days.
 
 [02:03:55] Art Bell:  
-All right, east of the Rockies, you're on the air with Professor Randall. Good morning.
+All right, east of the Rockies, you're on the air with Professor Randall.
 
 [02:03:59] Caller 5 (Terry):  
-Hi, this is Terry from Harrisburg.
+Good morning. Hi, this is Terry from Harrisburg.
 
 [02:04:02] Art Bell:  
 Yes, sir.
@@ -1972,7 +1972,7 @@ Yes.
 [02:24:25] Caller 12:  
 Is it the fact that they're in tune to like different frequencies or different like EMFs possibly or something like that?
 
-[02:24:31] Art Bell:  
+[02:24:31] Lisa Randall:  
 All right.
 
 [02:24:33] Lisa Randall:  
@@ -1991,10 +1991,10 @@ Do you remember?
 No.
 
 [02:24:52] Art Bell:  
-Okay. East of the Rockies. You're on the air. Hello.
+Okay. East of the Rockies. You're on the air.
 
 [02:24:55] Caller 13 (Charles):  
-Good morning, and thanks for the opportunity to talk to the doctor.
+Hello. Good morning, and thanks for the opportunity to talk to the doctor.
 
 [02:24:58] Art Bell:  
 Sure.
