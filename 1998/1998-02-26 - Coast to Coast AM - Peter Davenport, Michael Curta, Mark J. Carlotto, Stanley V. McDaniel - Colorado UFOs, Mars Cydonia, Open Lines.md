@@ -482,7 +482,7 @@ Which they'll do, so that in late March we'll be able to set up these orbital mo
 Richard suggested that the orbit is now somewhat elliptical. That it's at the low point about 150 miles, and at a high point I think about 300 miles.
 
 [00:48:30] Stanley V. McDaniel:  
-No, actually, it's a lot more than that. It's about 73 miles at the low point.
+Well, actually, it's a lot more than that. It's about 73 miles at the low point.
 
 [00:48:36] Art Bell:  
 Oh my!
@@ -1889,7 +1889,7 @@ Yeah, I just turned it on. I was getting actually I was going to go to bed early
 My words, huh?
 
 [02:31:35] Caller 15 (Michael Hemmingson):  
-Yeah, and I called my girlfriend up, and she goes, "Isn't that something?" She goes, "Don't you remember that article?" And I went, "Oh, yeah, that is my writing."
+Yeah, and I called my girlfriend up, and she goes, "Doesn't that sound like…" She goes, "Don't you remember that article?" And I went, "Oh, yeah, that is my writing."
 
 [02:31:43] Art Bell:  
 Uh huh.
@@ -2027,7 +2027,7 @@ I stand by my story as a speculation, not as an attack. Merely as could it be po
 Can you understand that a lot of people reading your story, your speculation, would embrace it as fact?
 
 [02:36:01] Caller 15 (Michael Hemmingson):  
-I could understand that, but having gone when I went on your webpage to reread it again of something I wrote a year ago and riddled with typos too because I was probably up late at night when I did it. Not sure if they would actually think I was being serious, or if it was just merely a speculation. Not as, oh yes, our Bill is a CIA agent or something like that.
+I could understand that, but having gone when I went on your webpage to reread it again of something I wrote a year ago and riddled with typos too because I was probably up late at night when I did it. I'm not sure if they would actually think I was being serious, or if it was just merely a speculation. Not as, oh yes, our Bill is a CIA agent or something like that.
 
 [02:36:28] Art Bell:  
 That this regional talk show host would meet up with these MIB types, and they would say, "Let's not stop him. It is decided. Your words, quote, let's make him bigger for our purposes."
