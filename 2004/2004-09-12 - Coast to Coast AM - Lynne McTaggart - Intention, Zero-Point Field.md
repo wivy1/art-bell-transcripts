@@ -205,10 +205,10 @@ Fascinating. Well, one thing's for sure, I wouldn't want to be the one doing cri
 Hey, Art. Just kind of concerned about the propaganda you guys are running there on the ONDCP. ONDCP. Yeah, the Office of National Drug Control Policy.
 
 [00:19:19] Art Bell:  
-All right, I'll tell you what. I'm going to take a quick break. I'm going to put you on hold, and we'll come back and talk about propaganda. All right? Cool.
+All right, I'll tell you what. I'm going to take a quick break. I'm going to put you on hold, and we'll come back and talk about propaganda. All right?
 
 [00:19:26] Caller 4:  
-Thanks.
+Cool. Thanks.
 
 [00:19:26] Art Bell:  
 Stay right there. Damn near blew right through that break. All right, you're back on the air now. Propaganda. What do you mean by propaganda?
@@ -1261,7 +1261,13 @@ Well, very well put. So, in other words, the sun is kind of like a giant white n
 Yeah, exactly. It's that you know, it seems to. It's like a metronome for us because it sets up so many things. There are certain harmonics of the sun that are available that more or less become our rhythms at birth, and it's and it seems then that thereafter there are all these explosive effects we've talked about seem to interfere with our sort of ability to pick up things beyond our own senses. Now, when the Earth is noisy, they found that there's some disturbances in electrical balances of the brain, and your EEG readings are destabilized. So your brain's not working so synchronistically, and it seems to upset our energetic equilibrium. And the studies that have been done show that in these noisy geomagnetic days, we're not so good at remote viewing. So I always tell people that you know the good thing to do is to check the NOAA website and check out what the sun's doing before you you know you try doing some of this.
 
 [02:18:06] Art Bell:  
-I do it every day, every day. Oh, I do. I'm a ham radio operator, and you know that that affects radio operation to a great degree. And I've always felt that it affects everything to a great degree. How could it not? The center, the sun is the center of our universe, our little universe anyway. And there's so much energy from it that to imagine that it does not affect us in our lives every day is crazy.
+I do it every day.
+
+[02:18:08] Lynne McTaggart:  
+Every day.
+
+[02:18:09] Art Bell:  
+Oh, I do. I'm a ham radio operator, and you know that that affects radio operation to a great degree. And I've always felt that it affects everything to a great degree. How could it not? The center, the sun is the center of our universe, our little universe anyway. And there's so much energy from it that to imagine that it does not affect us in our lives every day is crazy.
 
 [02:18:35] Lynne McTaggart:  
 Well, I think it's really interesting that you know they've even got a science now called chrono astrobiology, which is looking at the effect of these, you know, of the sun and the other planets on our, you know, on our bodies, and they're finding that our living things have rhythms that correspond with solar activity, and that, as I say, these sort of harmonics and subharmonics seem to affect a lot of things. Even our longevity seems to be related to certain solar cycles. So it's quite, you know, it's quite mystifying and really hard for us to get our heads around that we would again be, you know, in energetic harmony with the whole universe.
