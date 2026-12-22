@@ -863,7 +863,7 @@ He left this voice message on the tape.
 All right. All right. Play it. Just play it first without telling us.
 
 [01:13:43] Caller 6 (Sandy):  
-Okay. Here goes.
+Okay. Here it goes.
 
 [01:13:46] Art Bell:  
 Let's see what we've got here. So far, nothing. Diana. Oh my goodness! That came across okay. It came across. Yeah.
@@ -2417,7 +2417,7 @@ Good morning, Art.
 Hello.
 
 [02:28:21] Caller 26 (Paul):  
-How you doing?
+How are you doing?
 
 [02:28:22] Art Bell:  
 I'm all right. Kind of a weird night.
