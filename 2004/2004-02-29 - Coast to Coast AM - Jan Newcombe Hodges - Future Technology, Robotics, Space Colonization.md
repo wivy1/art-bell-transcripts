@@ -2388,7 +2388,10 @@ And the internet is a very interesting place. I have a computer next to me, and 
 We're about to go to the phones with Jan Newcombe Hodges, which should be very revealing indeed. And what have we on our hands here, do you think, huh? A mad scientist? Somebody who has sort of gone a an interesting path. While we've been doing the interview, to the development of things so that he wouldn't starve to death-practical things-but then to the point where he can't, he can't talk about these things. He can't really even accept investor money to develop these things because they're too dangerous to let out. Some people smell a rat here with you, Jan. Others are supportive and think that you might well be on to something. To those who smell a rat and say, "Phony, phony, phony!" like that guy wrote that thing. What do you say?
 
 [02:14:05] Jan Newcombe Hodges:  
-Oh, not too much. I'm not phony. I'm right here, and this is what I do. I've been doing it for many, many years, and I do it daily. I do it daily.
+Oh, not too much. I'm not phony. I'm right here, and this is what I do. I've been doing it for many, many years, and I do it daily.
+
+[02:14:14] Art Bell:  
+I do it daily.
 
 [02:14:16] Art Bell:  
 All right. Well, he was suggesting that he saw no resume or scientific background on your website, that sort of thing.
