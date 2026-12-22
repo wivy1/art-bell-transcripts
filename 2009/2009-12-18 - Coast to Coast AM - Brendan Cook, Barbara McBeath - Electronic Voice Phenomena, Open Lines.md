@@ -358,8 +358,11 @@ Right.
 [00:44:33] Art Bell:  
 Okay. All right. Number 3.
 
-[00:44:36] Brendan Cook:  
-All right. Now this was sent to us anonymously. The lady didn't want her name used. It was recorded in a private residence. Basically, just the little background behind it. The lady believed that her house was haunted. She had heard us before and decided she was just going to do what we tell people to do and ask if there's anybody there. So you're going to hear the woman doing the investigation say, "Anybody want to talk to us?" And then an EVP of a woman that sounds like she says "Love me."
+[00:44:36] Barbara McBeath:  
+All right.
+
+[00:44:37] Brendan Cook:  
+Now this was sent to us anonymously. The lady didn't want her name used. It was recorded in a private residence. Basically, just the little background behind it. The lady believed that her house was haunted. She had heard us before and decided she was just going to do what we tell people to do and ask if there's anybody there. So you're going to hear the woman doing the investigation say, "Anybody want to talk to us?" And then an EVP of a woman that sounds like she says "Love me."
 
 [00:45:05] Art Bell:  
 Okay, let's listen very closely to cut 3.
