@@ -1284,7 +1284,7 @@ That's right. This one I never will forget. It had happened not very long ago, a
 Wow.
 
 [02:09:31] Sylvia Browne:  
-See we have all this big folderol about people coming in. Not that I don't love births because I've seen my grandchildren and everything born. I think it's a miracle. It's wonderful. It's God's hand working, but the forgotten group is the death. You know, we don't want to face that. We don't want to look at it. We shun that. We don't want to please it. I don't want to touch that.
+See we have all this big folderol about people coming in. Not that I don't love births because I've seen my grandchildren and everything born. I think it's a miracle. It's wonderful. It's God's hand working, but the forgotten group is the death. You know, we don't want to face that. We don't want to look at it. We shun that. We say, "Oh, please." I don't want to touch that.
 
 [02:09:51] Art Bell:  
 You're exactly right.
@@ -1329,7 +1329,7 @@ Now I'll tell you this: I sure would like to have somebody like you at my bedsid
 Yes.
 
 [02:11:52] Art Bell:  
-I just know that I can't be that person. We got a lot of people that want to talk to you, Sylvia. So let's see what we bump into out there in the ether. First-time caller line, you're on the air with Sylvia Browne. Hi.
+I just know that I can't be that person. We've got a lot of people that want to talk to you, Sylvia. So let's see what we bump into out there in the ether. First-time caller line, you're on the air with Sylvia Browne. Hi.
 
 [02:12:02] Caller 7:  
 Hi.

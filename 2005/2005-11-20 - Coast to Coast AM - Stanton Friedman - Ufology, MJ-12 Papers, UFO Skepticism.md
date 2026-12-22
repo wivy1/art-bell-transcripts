@@ -1567,10 +1567,10 @@ I get it.
 She doesn't get things right. For example, she talks about the Allagash case. She doesn't mention the word Allagash, but about two brothers who were in a canoe up in Maine and they saw a bright light, and then later this happened in the '60s. She said, "I'm truncating the story here." And later, one of them fell down an elevator shaft and developed brain damage and mental epilepsy, and then they wrote a book about it. Well, the case happened in 1976. There were four people involved, not two. They were all looked at separately, and the book was written by an engineer, Ray Fowler. How can you get everything wrong?
 
 [02:20:17] Art Bell:  
-I want to ask you about one. I spent a great deal of time and effort interviewing Travis Walton and his boss, as you know, Mike Rogers.
+I want to ask you about one. I spent a great deal of time and effort interviewing Travis Walton and his boss, as you know.
 
 [02:20:28] Stanton Friedman:  
-Yes.
+Mike Rogers, yes.
 
 [02:20:28] Art Bell:  
 At that time, Mike Rogers, and I buy their stories, Stanton. Then and now,
