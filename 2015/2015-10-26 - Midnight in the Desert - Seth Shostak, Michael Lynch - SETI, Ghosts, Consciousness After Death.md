@@ -508,7 +508,7 @@ And we're standing in a circle in the living room, and we are debating our next 
 Yes.
 
 [00:48:40] Michael Lynch:  
-And she says in a very elderly voice, she says, "No, I don't want you to do that. Go downstairs."
+And she says, and she says in a very elderly voice, she says, "No, I don't want you to do that. Go downstairs."
 
 [00:48:50] Art Bell:  
 Yikes!

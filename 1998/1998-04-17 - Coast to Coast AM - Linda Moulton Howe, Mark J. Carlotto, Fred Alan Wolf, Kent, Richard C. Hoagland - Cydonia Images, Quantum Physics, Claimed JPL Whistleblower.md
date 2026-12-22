@@ -86,7 +86,7 @@ That's right, and the camera off 45 degrees off nadir, so there were a lot of di
 Yeah, I think one of the major news magazines said it looks as if the bottom had been drawn with a straight edge.
 
 [00:13:22] Mark J. Carlotto (recording):  
-Yeah, and it's also you can see the other side of it, and it seems to be the case for the other side away from the camera, and it's equally straight and highly symmetrical, not just laterally, but in both directions. What's also very striking is this beveled edge along the side. It's very even, and you know people have remarked about if you look out of your look out of a plane flying over the southwest, you're likely to see all sorts of mesas that look like the face. I've never seen, and you can talk to geologists. We're talking the other night on the air with Jim Urjavec, who's a geologist that's done a lot of analysis on this imagery, and he's he studies looked for a long time, for a similar type of mesa, and you just don't find this kind of regularity. So you've got a very symmetrical platform or base with this very precise beveled edge. The top of the head, the forehead, has these crossed lines. They're very straight. We saw them in the Viking imagery, and they're there in the MGS imagery. They're very, very straight lines, and I haven't heard of a good geological explanation for them either.
+Yeah, and it's also you can see the other side of it, and it seems to be the case for the other side away from the camera, and it's equally straight and highly symmetrical, not just laterally, but in both directions. What's also very striking is this beveled edge along the side. It's very even, and you know people have remarked about if you look out of your look out of a plane flying over the southwest, you're likely to see all sorts of mesas that look like the face. I've never seen, and you can talk to geologists. We were talking the other night on the air with Jim Urjavec, who's a geologist that's done a lot of analysis on this imagery, and he's he studies looked for a long time, for a similar type of mesa, and you just don't find this kind of regularity. So you've got a very symmetrical platform or base with this very precise beveled edge. The top of the head, the forehead, has these crossed lines. They're very straight. We saw them in the Viking imagery, and they're there in the MGS imagery. They're very, very straight lines, and I haven't heard of a good geological explanation for them either.
 
 [00:14:44] Linda Moulton Howe (recording):  
 But why doesn't it look like a face now?
@@ -122,7 +122,7 @@ Hi, Art. Thanks. I had just asked Dr. Carlotto in light of fractal mathematical 
 With the face at the scale to the up to the scale of the Viking or the scale of the Viking imagery, it looked fractal. But now getting really close up, you're seeing detail that was not present in the original Viking data, and it's beginning to look more terrain-like because you're seeing the signs of erosion, which is you know making the terrain look more fractal, more irregular, more like a natural rock formation than a face.
 
 [00:20:58] Linda Moulton Howe (recording):  
-And that's an important point. From the face in 1976 was the camera shot?
+And that's an important point. How far from the face in 1976 was the camera shot?
 
 [00:21:05] Mark J. Carlotto (recording):  
 Well, it was a different camera. You know, the resolution was 50 meters per pixel. You know, now we're looking at something that's, you know, two to four meters per pixel. It's considerably better. So you're seeing detail that you didn't see in the Viking imagery.
@@ -131,7 +131,7 @@ Well, it was a different camera. You know, the resolution was 50 meters per pixe
 Well, sort of like being in a museum when you're close to a painting and you see all the brushstrokes, and you really can't quite see clearly the face or the flowers or the water. But when you stand back across the room, it suddenly is a very clear picture.
 
 [00:21:40] Mark J. Carlotto (recording):  
-That's right. And the Viking in the Viking imagery, we did see all subtle features that we couldn't make out, and we're right at the resolution limit of the camera. And we can see these features in the MGS image. In fact, in this new image, we see what appears to be nostrils, and they correspond to a flat area on the nose. The these thin lines I mentioned above the forehead. We saw there's a broad pattern of stripes across the face on one of the Viking images. It's very pronounced, and you can see the indications of that in the MGS image. You can see where that's coming from, and the pupil. You know all these things. You can see it in the MGS image, and it really you know makes sense now. You have that context of the higher resolution MGS image within the lower resolution Viking image.
+That's right. And the Viking in the Viking imagery, we did see all these subtle features that we couldn't make out, and we're right at the resolution limit of the camera. And we can see these features in the MGS image. In fact, in this new image, we see what appears to be nostrils, and they correspond to a flat area on the nose. The these thin lines I mentioned above the forehead. We saw there's a broad pattern of stripes across the face on one of the Viking images. It's very pronounced, and you can see the indications of that in the MGS image. You can see where that's coming from, and the pupil. You know all these things. You can see it in the MGS image, and it really you know makes sense now. You have that context of the higher resolution MGS image within the lower resolution Viking image.
 
 [00:22:35] Linda Moulton Howe (recording):  
 Do you feel that the door is still open on this being artificial?
@@ -281,7 +281,7 @@ No, it isn't reasonable. The universe itself is not fully reasonable. It's not f
 All right, but what part of theoretical physics, even theoretical, explains that?
 
 [00:44:28] Fred Alan Wolf:  
-Well, it comes from basically from ideas which go back to first observations that were made by Hubble, Edwin Hubble, who was I think he was in California, Caltech. I don't have my data in front of me. Who made some observations which indicated that the things are moving apart from each other? The universe was expanding. For the listener at home, I ask you to imagine a balloon that is blowing up, and I ask you to imagine yourself as living on the surface of that balloon and looking around your world as if it only existed on the surface of that balloon. And look at your nearest neighbors, and you'll see that they're slightly moving away from you. Look at your neighbors that are even further away from you than your nearest ones, and you see they're moving away from you even faster as the balloon is expanding.
+Well, it comes from basically from ideas which go back to first observations that were made by Hubble, Edwin Hubble, who was I think he was in California, Caltech. I don't have my data in front of me. Who made some observations which indicated that the things were moving apart from each other? The universe was expanding. For the listener at home, I ask you to imagine a balloon that is blowing up, and I ask you to imagine yourself as living on the surface of that balloon and looking around your world as if it only existed on the surface of that balloon. And look at your nearest neighbors, and you'll see that they're slightly moving away from you. Look at your neighbors that are even further away from you than your nearest ones, and you see they're moving away from you even faster as the balloon is expanding.
 
 [00:45:23] Art Bell:  
 And the redshift would verify that.
@@ -790,7 +790,7 @@ It's not that people are mean or evil or cruel. It's just that we're basically n
 No, I was in the Air Force. I never saw so much waste in my whole life.
 
 [01:29:15] Fred Alan Wolf:  
-You know what I'm talking about. You know I'm talking about. It's that kind of mentality. You get lazy. You get mentally lazy. And also people that teach at certain kind of schools where they get tenure, they get mentally lazy and they become, you know, they just aren't effective as teachers anymore.
+You know what I'm talking about. You know what I'm talking about. It's that kind of mentality. You get lazy. You get mentally lazy. And also people that teach at certain kind of schools where they get tenure, they get mentally lazy and they become, you know, they just aren't effective as teachers anymore.
 
 [01:29:29] Art Bell:  
 Are you tenured?
@@ -835,7 +835,7 @@ For how much longer do you think we will be distributing information through tra
 Well, if we make a breakthrough in light speed transmissions, if we can break the light barrier, which I presume we're going to, all of this is going to seem as far fetched to us. I mean as old fashioned to us as the computer is to the printing press.
 
 [01:32:18] Art Bell:  
-Huh. So that really says it, not very long.
+Huh. In other words, that really says it's not very long.
 
 [01:32:23] Fred Alan Wolf:  
 Yeah, yeah, I think we're going. I think we are going to break the light barrier. But I myself do not know how to do it. So people don't call me on the phone or go to my website and say, "How are we going to do this?" I mean, I don't know. I just my intuition tells me we're going to break it.

@@ -214,7 +214,7 @@ Well, here's the thing.
 Oh, I'm sorry. There's more?
 
 [00:22:31] Caller 4:  
-Oh, there's it's much more.
+Oh, there's it's much more to this.
 
 [00:22:33] Art Bell:  
 I was just going to say though, and this will argue a little bit with your belief system. I know, but you might as well have said, "In the name of Art Bell, the paranormal talk show host, be gone."
@@ -487,7 +487,7 @@ Yeah, that's almost as good as swamp gas or UFOs.
 This house was built in 1940, so you know, lots of things could have happened here,
 
 [00:35:18] Art Bell:  
-But see, that sort of seems to say that whatever it was locked into that physical place, that physical building.
+But see, that sort of seems to say that whatever it was was locked into that physical place, that physical building.
 
 [00:35:28] Caller 7 (Anita):  
 Uh huh.
@@ -865,7 +865,7 @@ And that's a haunted hotel. They have a room shut down, but that's not my story.
 Yeah.
 
 [01:01:29] Caller 12 (JD):  
-And was nighttime, and I took a dive in, and I'm really yeah I'm a great swimmer. It was a hot summer night. It was in August.
+And, but it was nighttime, and I took a dive in, and I'm really yeah I'm a great swimmer. It was a hot summer night. It was in August.
 
 [01:01:37] Art Bell:  
 Young and stupid, and in Hollywood.
@@ -2074,7 +2074,7 @@ No, wait a minute. You know, I could take the "somebody's fooling around with us
 That's what we thought.
 
 [02:07:58] Art Bell:  
-But then you know, we're three of you now.
+But then you know, three of you, three of you now.
 
 [02:08:01] Caller 28:  
 Yeah.
@@ -2269,7 +2269,7 @@ I was living with a girlfriend of mine at the time, and this one house is a sing
 Closet.
 
 [02:14:31] Caller 31:  
-And then every time I'd hear voices standing by the front door, or somebody'd hear voices standing in the back room, and we'd go outside, nothing, dark, can't see anything. Get a flashlight, don't see nothing. Right. I'd call her on the phone when I was out on the road, and she'd say, "Hold on a minute, somebody's in the bathroom." Then she'd say, "I just heard a toilet flush. I'm the only one in the house." Because her kids would be over at her mom's at the time or something, or the weird things like that would happen all the time. And we'd parked one night about a block away from the house, and we just watched the house, and we just saw shadows moving inside the house. There was, you see, the lights from the next-door neighbor shining through the windows, and you just see shadows roaming back and forth across the house. And it was like, ooh, needless to say, we didn't stay there very long. We ended up moving to another house across town.
+And then every time I'd hear voices standing by the front door, or somebody'd hear voices standing in the back room, and we'd go outside, nothing, dark, can't see anything. Get a flashlight, don't see nothing. Right. I'd call her on the phone when I was out on the road, and she'd say, "Hold on a minute, somebody's in the bathroom." Then she'd say, "I just heard a toilet flush. I'm the only one in the house." Because her kids would be over at her mom's at the time or something, or the weird things like that would happen all the time. And we'd parked one night about a block away from the house, and we just watched the house, and we just saw shadows moving inside the house. There was, you could see the lights from the next-door neighbor shining through the windows, and you just see shadows roaming back and forth across the house. And it was like, ooh, needless to say, we didn't stay there very long. We ended up moving to another house across town.
 
 [02:15:19] Art Bell:  
 You know, let me tell you something. There are haunted houses. I really haven't said this before, but there are haunted houses here in Pahrump, Nevada. In fact, there are references to them on the World Wide Web.
