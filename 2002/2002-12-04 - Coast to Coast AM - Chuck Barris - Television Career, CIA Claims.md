@@ -656,7 +656,7 @@ Yeah, haven't changed. It's a pain.
 I know. I know. It's something that you live. I too live that same thing. I mean, I've been really slammed around, and I've never, even though you try and put on the face, I've never really, you know, they get me. I mean, it gets me. I read somebody who really comes after me, and it gets me. It does get to you. It goes to your soul because you're putting your soul into this, and so I don't know. It just goes right to your soul. It's like there's no way to stop it. You put on a brave face, but really, it still gets you, right?
 
 [00:36:49] Chuck Barris:  
-Yeah, and it does, and it's way out of whack. I mean, you know, the it's just a television program. You know, it's just a movie. It's just a book. There's a zillion other books and a zillion other movies. So, what are you getting so upset about? I mean, that's the way I kind of look at it now. But it's not the way I behave before, and that's a shame.
+Yeah, and it does, and it's way out of whack. I mean, you know, the it's just a television program. You know, it's just a movie. It's just a book. There's a zillion other books and a zillion other movies. So, what are you getting so upset about? I mean, that's the way I kind of look at it now. But it's not the way I behaved before, and that's a shame.
 
 [00:37:10] Art Bell:  
 So, it was a celebrity. It was being recognized all the time. It was not having a private life. It was having to do the show. How about doing the show itself, Chuck? When you were actually doing the show?
@@ -1079,7 +1079,7 @@ I know, you know, whatever, trivial, silly, fun,
 Entertaining,
 
 [01:06:28] Chuck Barris:  
-Entertaining people. I don't think this is. I think this is a small, you know, number, not the big population that we have out there. I think they just don't want to acknowledge the fact that this is a comedy show that can entertain them. It's a personal thing. It's a has to do with their own evaluation of what they think of themselves and so forth. I think that's a you know really ridiculous because on the Gong Show in particular, people always say to me, "I never watch that show. I just never watch it." I mean, but when you had that act on with such and such, all of that was you know it was so telling.
+Entertaining people. I don't think this is. I think this is a small, you know, number, not the big population that we have out there. I think they just don't want to acknowledge the fact that this is a comedy show that can entertain them. It's a personal thing. It has to do with their own evaluation of what they think of themselves and so forth. I think that's a you know really ridiculous because on the Gong Show in particular, people always say to me, "I never watch that show. I just never watch it." I mean, but when you had that act on with such and such, all of that was you know it was so telling.
 
 [01:07:10] Art Bell:  
 Yeah,
