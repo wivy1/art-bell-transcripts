@@ -425,7 +425,7 @@ We do have this little movie making the rounds this weekend, and it is more or l
 And there's no question but what an ice age is coming. As far as I'm concerned.
 
 [00:47:42] Art Bell:  
-Right. Well, I've long said, Robert, that to me it doesn't matter whether it's a cyclical event that man's hand can't control or change in the slightest, or whether we're actually having an effect on it, or any of the above. It just doesn't matter. It's in my opinion underway now, and so we must begin planning for it now, so that a lot of the things you see unfold in the movie this weekend will not come to pass. Now, I guess in the introduction it said that from your point of view, no matter how we differ on how it may form, you believe the process is underway now.
+Right. Well, I've long said, Robert, that to me it doesn't matter whether it's a cyclical event that man's hand can't control or change in the slightest, or whether we're actually having an effect on it, or any of the above. It just doesn't matter. It's in my opinion underway now, and so we must begin planning for it now, so that a lot of the things you see unfold in the movie this weekend will not come to pass. Now, I guess in the introduction it said that, it said that from your point of view, no matter how we differ on how it may form, you believe the process is underway now.
 
 [00:48:22] Robert Felix:  
 I absolutely do believe that, and you know I won't give away your movie, but in the very beginning it mentions that there was an ice age about ten thousand years ago, and a big part of what I say is that ice ages do return in a dependable, predictable cycle. It's a natural cycle, and this cycle is not something that I came up with. This cycle was discovered in the 1970s by a group called CLIMAP, Climate Long Range Investigation Mapping and Prediction. And what they did is they looked at deep sea cores for the last 500,000 years, and they discovered that ice ages have begun or ended abruptly. You talk about abruptly, just like clockwork, every 11,500 years.
@@ -1214,10 +1214,10 @@ But this is still cold comfort for those in Seattle and the other areas you ment
 Yes. Yeah. And well, almost all of Canada was covered by one to two miles of ice.
 
 [01:54:16] Art Bell:  
-Now you see. Again, I have many of concern, many concerned people because we're heard all across Canada.
+Now you see. Again, I have many of concern, many concerned people because we're heard all across Canada. So thank you.
 
 [01:54:23] Robert Felix:  
-So that was covered. What I'd say: watch Newfoundland, watch New Brunswick, because as near as I can tell, previous ice ages is it essentially started there by having not because it was getting colder, but because they were just getting more and more snow, more and more snow, and then it works its way west. Now, last year, and if you have listeners in New Brunswick or Nova Scotia, I'd love to hear from them because the last couple of years, I believe they've had record snows, and so that's something I've seen.
+That was covered. What I'd say: watch Newfoundland, watch New Brunswick, because as near as I can tell, previous ice ages is it essentially started there by having not because it was getting colder, but because they were just getting more and more snow, more and more snow, and then it works its way west. Now, last year, and if you have listeners in New Brunswick or Nova Scotia, I'd love to hear from them because the last couple of years, I believe they've had record snows, and so that's something I've seen.
 
 [01:54:56] Art Bell:  
 Yes, we have listeners in that area. Yes, I mean there's strange stuff going on all over the globe. My listeners in Alaska, oh, they could tell you tales about what's going on in Alaska right now.
@@ -1325,7 +1325,7 @@ Temperatures in, for instance, in Tennessee and Alabama, temperatures in many of
 All right.
 
 [02:02:31] Robert Felix:  
-But we're not hearing about. Right.
+But we're not hearing about it. Right.
 
 [02:02:32] Art Bell:  
 All right. Here's one we did just recently hear about, and maybe you'd like to comment on it. And I'm sorry I don't remember the scientific institution that made the discovery, but the story was basically that the you know the horrid dust bowl that time in the United States where the middle part of the country turned into an unlivable, almost surface of Mars. Right.
@@ -1865,7 +1865,7 @@ I think so. Well, naturally, I think so. But I've certainly heard-I've certainly
 Are you going to be investing in greenhouses?
 
 [02:34:08] Robert Felix:  
-I have certainly considered that. You know, another thing. You know, I had when I first came out with this book, I was really hot on the thought that you know everybody should move south, and I no longer say that. In 1999, I think it was. But anyway, I decided if I was going to believe my own words that I had to move, and so I was renting a house at the time, and I let the house go, and I got a Ryder.
+I have certainly considered that. You know, another thing. You know, I had when I first came out with this book, I was really hot on the thought that you know everybody should move south, and I no longer say that. In 1999, I think it was. But anyway, I decided if I was going to believe my own words that I had to move, and so I was renting a house at the time, and I let the house go, and I got a Ryder rental.
 
 [02:34:36] Art Bell:  
 Where is it you live?
@@ -1907,7 +1907,7 @@ I like it a lot, and I still go back and visit. But what I'm doing is I'm keepin
 So are you thinking there's going to be enough warning so that you could beat feet and get out of the Seattle area?
 
 [02:35:45] Robert Felix:  
-I hope so, but I'll tell you, every time it snows, I wonder if I'm right. I do. I honestly do worry about every time it's because we have had record snows four years ago, Mount Baker in northern Washington had 100 feet of snow in one season. I mean, that's deeper than the trees.
+I hope so, but I'll tell you, every time it snows, I wonder if I'm right. I do. I honestly do worry about it. It's because we have had record snows four years ago, Mount Baker in northern Washington had 100 feet of snow in one season. I mean, that's deeper than the trees.
 
 [02:36:05] Art Bell:  
 Oh yes.
