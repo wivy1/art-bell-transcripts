@@ -273,7 +273,7 @@ Well, Danelle was, Danelle and Kalin were actually scheduled to do it, I think, 
 Yes, I know.
 
 [00:17:33] Jennifer LaVoie:  
-They, you know, decided to do it six weeks prior, and they had another playmate that was supposed to do it, and at the last minute she canceled out, and Danelle had asked me to do it. Oh no, I had called Danelle because I wanted to do the Survivor show, and she's like, "I can't believe you want to go and eat bugs, and you don't want to do the Eco-Challenge with us." And I said, well, she said, "Listen, you know, we're going to go to New York. We're pulling a 24-hour training. Come to New York, train with us. If you like it, you know, then you can tell me if you want to commit to the race."
+They, you know, decided to do it six weeks prior, and they had another playmate that was supposed to do it, and at the last minute she canceled out, and Danelle had asked me to do it. Oh no, I had called to tell her because I wanted to do the Survivor show, and she's like, "I can't believe you want to go and eat bugs, and you don't want to do the Eco-Challenge with us." And I said, well, she said, "Listen, you know, we're going to go to New York. We're pulling a 24-hour training. Come to New York, train with us. If you like it, you know, then you can tell me if you want to commit to the race."
 
 [00:18:05] Art Bell:  
 Everybody thinks Survivor is so bad. Survivor is it's a walk in the park compared to Eco-Challenge.
@@ -2024,7 +2024,7 @@ I still enjoy it. Actually, I have two things that actually happened. One with a
 Oh yes.
 
 [02:32:00] Caller 5:  
-Is like one of those, and like the feel, you know, like everything's okay. Now my daughter, she's grown up too. She told me the next day she called me. She was grandma was here, and I go, what do you mean grandma was here? She was about two o'clock the morning. I felt someone kiss my forehead, and I just felt this sense of well-being, and everything's okay. Kind of weird, huh?
+It's like one of those, and like the feel, you know, like everything's okay. Now my daughter, she's grown up too. She told me the next day she called me. She was grandma was here, and I go, what do you mean grandma was here? She was about two o'clock the morning. I felt someone kiss my forehead, and I just felt this sense of well-being, and everything's okay. Kind of weird, huh?
 
 [02:32:22] Carla Wills-Brandon:  
 That's very common when we have direct contact with deceased loved ones on the other side, and there is a sense of a physical touch. There's always this overwhelming report of a sense of well-being. It's a wonderful feeling.
