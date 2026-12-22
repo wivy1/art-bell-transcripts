@@ -1333,7 +1333,7 @@ Branigan. Oh, that good old Irish
 Branigan. That's right.
 
 [01:40:00] Caller 25 (Joycelyn):  
-Okay, well I'm Irish too, so I know Branigan. Oh God, thank you so much. You think I can get it?
+Okay, well I'm Irish too, so I don't know Branigan. Oh God, thank you so much. You think I can get it?
 
 [01:40:06] Art Bell:  
 Of course you can get it. Okay. Just go to the local record store and say that's what you want. Sing a little bit of it for them. They'll get it.
