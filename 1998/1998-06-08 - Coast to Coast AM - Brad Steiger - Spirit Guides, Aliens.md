@@ -155,7 +155,7 @@ There may be some truth to that.
 I doubt them myself.
 
 [00:13:19] Brad Steiger:  
-But as I've said, you know, if you're in an elevator with six people, twelve people, and the cable snaps, you're all going to fall. No matter. Some people say I'm going to create my own reality, or I'm not going to participate, or I'm going to think very positive thoughts and change the outcome.
+But as I've said, you know, if you're in an elevator with six people, twelve people, and the cable snaps, you're all going to fall. No matter if some people say I'm going to create my own reality, or I'm not going to participate, or I'm going to think very positive thoughts and change the outcome.
 
 [00:13:38] Art Bell:  
 You're being very kind. There are many who say that, and they would still be little puddles when it hits, right?
@@ -593,7 +593,7 @@ Yes, I do. Yes, I do. And again, you wonder why me? You know that big question.
 I wonder that about myself all the time.
 
 [01:06:06] Brad Steiger:  
-Yeah, yeah. I mean, in the last few years, I have had so many of my close friends pass on. And again, every time you're in at the funeral, thinking, you know, that that could just as easily be me. We're the same age. We had the same experiences. They were vibrant, wonderful people, and full of life and energy. And again, we were talking earlier about pessimism, optimism. I guess what really works for me, and Sherry and I use this all the time. This is schoolhouse Earth. We are here learn certain lessons. No one said it's going to be easy. No one said it's going to be a snap to pass the test. But we are learning. We are gaining. We are growing through our life experiences.
+Yeah, yeah. I mean, in the last few years, I have had so many of my close friends pass on. And again, every time you're in at the funeral, thinking, you know, that that could just as easily be me. We're the same age. We had the same experiences. They were vibrant, wonderful people, and full of life and energy. And again, we were talking earlier about pessimism, optimism. I guess what really works for me, and Sherry and I use this all the time. This is schoolhouse Earth. We are here to learn certain lessons. No one said it's going to be easy. No one said it's going to be a snap to pass the test. But we are learning. We are gaining. We are growing through our life experiences.
 
 [01:07:00] Art Bell:  
 If we were to be graded today on the old school grading system A, B, C, D, E, F, what do you think we would? What do you think our today's grade would be?
@@ -1219,7 +1219,7 @@ The first question is, you were telling about the entity that you saw looking in
 Yes. Mm-hmm.
 
 [01:49:29] Caller 6:  
-I was curious know if the next morning you went out to see if the wash tub was still under the window.
+I was curious to know if the next morning you went out to see if the wash tub was still under the window.
 
 [01:49:36] Brad Steiger:  
 You know, that's something I've never been asked. But immediately, the response that came to me is that it was out. Because you see, at that time, the well we had to pump the water, and the wash tub was used as a wash tub. It's also used as like an overflow, you know. So you wouldn't waste any water. And you know, it seems to me that it was
@@ -1432,7 +1432,7 @@ And it deals with these types of things we're talking about tonight. Well, of co
 Then there can be no single heaven, but many, many.
 
 [02:10:19] Brad Steiger:  
-I well, in my house there are many mansions, and I think many mansions. Again, there are many rooms, there are many doors, there are many, many approaches. Only one, but we apprehend that oneness in terms of our own acculturation and in terms of the treasures, quote unquote, that we have gathered while we are on Earth.
+I well, in my house there are many mansions, and I think many mansions. Again, there are many rooms, there are many doors, there are many, many approaches. It's only one, but we apprehend that oneness in terms of our own acculturation and in terms of the treasures, quote unquote, that we have gathered while we are on Earth.
 
 [02:10:42] Art Bell:  
 All right. East of the Rockies, you're on the air with Brad Steiger and Art Bell. Hi.
@@ -1453,7 +1453,7 @@ Yeah, what I feel is that you're a natural clairvoyant, and when your focus is d
 That's interesting because I still have these feelings.
 
 [02:13:17] Brad Steiger:  
-Yeah, I bet you do. I bet you.
+Yeah, I'll bet you do. I'll bet you do.
 
 [02:13:20] Caller 9:  
 I'm like you know I'm 40 years.
@@ -1540,7 +1540,7 @@ Good evening, Nicholas.
 I think early on in the program you took a rather pessimistic view about the likelihood of our avoiding upcoming Earth changes. Mm-hmm. And I have what I believe is good reason to be optimistic that we will, in fact, avoid all of them. And the reason I feel optimistic about this is because I have good reason to believe that people travel out of the body in spirit and heal the planet, and this is how Gordon Michael Scallion's predictions in late '95 failed to come to pass.
 
 [02:18:52] Art Bell:  
-Well, no, no. He said, if you recall carefully, he said if the following events complete themselves, it will occur. And if the cycle of four earthquakes does not complete, then the following will not occur. Now, unfortunately, you might want to listen to tomorrow night Gordon Michael Scallion. He's coming on the air for a very specific reason, and he seems to feel that now they are going to complete. Without going into a lot of detail, I don't want to tell you what he's going to say tomorrow night, or put words in his mouth, but he now feels they're going to complete, and so do the others that I'm speaking with. Now, thank you very much for the call. But in a way, that's the kind of person that you were talking about earlier, isn't it, Brad?
+Well, no, no. He said, if you recall carefully, he said if the following events complete themselves, it will occur. And if the cycle of four earthquakes does not complete, then the following will not occur. Now, unfortunately, you might want to listen tomorrow night to Gordon Michael Scallion. He's coming on the air for a very specific reason, and he seems to feel that now they are going to complete. Without going into a lot of detail, I don't want to tell you what he's going to say tomorrow night, or put words in his mouth, but he now feels they're going to complete, and so do the others that I'm speaking with. Now, thank you very much for the call. But in a way, that's the kind of person that you were talking about earlier, isn't it, Brad?
 
 [02:19:46] Brad Steiger:  
 Well, yeah, and I certainly think there is some truth, but and there is truth in everyone's vision. I think again we need to prepare ourselves spiritually. I think that's what he's advocating. I think, and I pray for healing the planet every night, and I think there are those of us in spirit who are doing that, and I think in our own way, as Goethe said, if you want to clean up the world, start with your own doorstep. Yep. And I think that's what we must do. We must be certain that our corner is is secure, and then hopefully there will be a marvelous domino effect in the whole world. And I think there are those of us of goodwill and spirit who are working for that. But that still, in my opinion, does not change the fact that certain of these earth changes are occurring because of some great cosmic calendar, not because we need to heal, not because we've been evil, not because we're being punished, but simply because, as I said before, in the analogy, winter has come, so we must prepare so that we survive the winter.
@@ -1774,7 +1774,7 @@ Yes.
 Well, I think it's worth going. What do you think?
 
 [02:31:35] Brad Steiger:  
-Absolutely. Absolutely. I think you will probably find a very significant answer for you there. Your pathway is is a very familiar one to me. The experience, the woman just before you mentioned around five, six, and then again, according to the questionnaires, and now that's thirty some thousand people around eleven or twelve. The experience you described is incredibly common, and again, these patterns, these things that are happening to people, the mystical experience seems to be on the rise, and I would that you're going to find something very significant when you get to Peru, and I'd love to hear about it.
+Absolutely. Absolutely. I think you will probably find a very significant answer for you there. Your pathway is is a very familiar one to me. The experience, the woman just before you mentioned around five, six, and then again, according to the questionnaires, and now that's thirty some thousand people around eleven or twelve. The experience you described is incredibly common, and again, these patterns, these things that are happening to people, the mystical experience seems to be on the rise, and I would say that you're going to find something very significant when you get to Peru, and I'd love to hear about it.
 
 [02:32:19] Art Bell:  
 Here's a question I have for you to be the final one of the night, probably. Do you consider it possible, Brad, that there could be a planet-wide, sort of a spiritual shock to the system, something that would be felt by everybody, short of the Second Coming, something that would, without even our knowledge, virtually change us overnight?

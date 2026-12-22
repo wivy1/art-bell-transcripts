@@ -132,7 +132,7 @@ They took her license away. She had, you know, a watch with a second hand that w
 Well, 8:23 was a bad time for that lady. No question about it. In fact, I suppose every hour as the minute hand swept around. Well, wild card line, you're on the air. Hello.
 
 [00:18:07] Caller 4:  
-Hi. I have a solution to the problem of time zones. Sorry, not time zones. The changing back and forth, the daylight saving.
+Hi. I have a solution to the problem of time zones. Sorry, not time zones. They're changing back and forth to daylight saving.
 
 [00:18:17] Art Bell:  
 To me, the solution is just stop doing it.
@@ -1912,7 +1912,7 @@ It's really eye opening, and I just to see the thing was built back in the 1800s
 Yes.
 
 [02:04:24] Barbara McBeath:  
-But you're going to hear Brendan talking to the prison director this clip, and you will hear her ask the question, "What did you do with it?" And she was referring to a CD that he had made for the prison.
+But you're going to hear Brendan talking to the prison director in this clip, and you will hear her ask the question, "What did you do with it?" And she was referring to a CD that he had made for the prison.
 
 [02:04:41] Art Bell:  
 Okay.
