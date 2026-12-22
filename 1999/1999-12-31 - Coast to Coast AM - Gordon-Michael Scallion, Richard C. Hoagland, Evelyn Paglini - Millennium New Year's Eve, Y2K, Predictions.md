@@ -1032,7 +1032,7 @@ The American Red Cross. Notes from the Cosmos. Area code six zero three three si
 Well, Happy New Year to you too.
 
 [02:10:29] Art Bell:  
-Okay, you're little hard to hear, so yell at us.
+Okay, you're a little hard to hear, so yell at us.
 
 [02:10:31] Caller 1 (Donna):  
 Happy New Year to you both.
@@ -1762,7 +1762,7 @@ Your prediction is?
 The next year between 2000 and 2001 when the real millennium transitions. All kinds of absolutely extraordinary revelations are going to come falling out of the closet, and they began tonight with this overtly hyperdimensional tetrahedral sphere lowered, representing the star Sirius in Times Square to kick it
 
 [03:09:40] Art Bell:  
-Off. All right, Richard. True, even down your prediction, you're incredible. Thank you, Richard, and we'll do a show soon, of course.
+Off. All right, Richard. True, even down to your prediction, you're incredible. Thank you, Richard, and we'll do a show soon, of course.
 
 [03:09:50] Richard C. Hoagland:  
 Happy New Year, everybody.
@@ -2603,7 +2603,7 @@ Okay, hon. Thank you.
 You're welcome.
 
 [03:46:57] Art Bell:  
-Good night. That's Evelyn Paglini, and she's a real McCoy, a witch, and so we're sort of sort of spotting the night with people, as you can tell that we know. I've got something I want you to hear. Now, this is the Dana Ray band. Do you remember the Dana band? They sang a Y2K song. Remember that? Remember the Y2K Dana Ray band song? Well, the Dana Ray band has now done, in view of, you know the way things are going right now, at least most of them, the Dana Ray band has prepared a special piece for you tonight, with a bit of a different slant on things, and here it is.
+Good night. That's Evelyn Paglini, and she's a real McCoy, a witch, and so we're sort of sort of spotting the night with people, as you can tell that we know. I've got something I want you to hear. Now, this is the Dana Ray band. Do you remember the Dana Ray Band? They sang a Y2K song. Remember that? Remember the Y2K Dana Ray band song? Well, the Dana Ray band has now done, in view of, you know the way things are going right now, at least most of them, the Dana Ray band has prepared a special piece for you tonight, with a bit of a different slant on things, and here it is.
 
 [03:47:47] Dana Ray Band (recording):  
 Why was I so worried about Y2K? Now there's a thousand cans of tuna fish standing in my way. I'm tripping to the bathroom. It's like walking through a maze. Wish I'd never worried about New Year's Day. It seemed like such a good idea in my mind. Stock up on some food and water while you still have time. You remember that old story, the grasshopper and the ant. They say the future is hard to see. Well, I got news you can't. What the hell was I thinking? Was I just paranoid? Now I'm hunkered in this bunker, trying to avoid the awful truth. It's over and everything's the same. The jerk that wrote that other song, he's the one I blame. Why was I worried about New Year's Day? I was betting that the IRS was just gonna go away. I maxed out all my Visa cards, thought I'd never
@@ -3599,7 +3599,7 @@ Well, it's a sure bet, all right.
 Okay. I wish you and all of yours the best. I I enjoy your shows so much. You're a breath of fresh air in this world.
 
 [04:24:18] Art Bell:  
-Well, I'm air anyway. Thank you. Take care. Wildcard line, you're on the air. Hello.
+Well, I'm here anyway. Thank you. Take care. Wildcard line, you're on the air. Hello.
 
 [04:24:23] Caller 30 (Damien):  
 Hello, Art Bell.
@@ -4157,7 +4157,7 @@ All right. Well, listen. We'll see. Okay.
 Right.
 
 [04:37:35] Art Bell:  
-Take care. I've had worse. I've got predictions that I will die. Usually, that I will be off the air. And that's been going on for better part of fifteen years now. First time caller line. You're on. Eventually, they'll be right. You're on the air. Hi. Hi. Yes.
+Take care. I've had worse. I've got predictions that I will die. Usually, that I will be off the air. And that's been going on for better part of fifteen years now. First time caller line. You're on the air. Eventually, they'll be right. You're on the air. Hi. Hi. Yes.
 
 [04:37:54] Caller 35:  
 Hi. How are you?
@@ -5466,7 +5466,7 @@ Security was unusually tight for such a public event. Eight thousand police offi
 In the nation's capital, trumpets and fireworks along the Washington Mall. President Clinton was there too to ring in the 21st century.
 
 [05:33:13] Steve Kathan:  
-All around the globe, the power's on, the phones are working, computers are churning out information, and ATMs are dishing out money. No major problems. Y2K related. This is CBS News. You already know the a familiar sound at midnight in London. Big bands, thunderous chimes rang in the new millennium, along with fireworks high above the River Thames. In Paris, there was a big light show at the Eiffel Tower, but power problems blamed on recent storms, not Y2K glitches, blacked out the big countdown clock. A Y2K terror scare at the Alexandria Bay, New York border crossing with Canada. Border post was shut down for about three hours last night after a possible chemical residue was found in a car. Experts were called in, but there were no explosives in the vehicle. A lot of planning went into marking the millennium, and there was plenty of planning for cesarean births at Methodist Hospital in Indianapolis. Jacob Wallman was born just after midnight. His sister Jordan was delivered a minute after the stroke of twelve. Similar events with twins taking place at hospitals in Seattle, Fairfax, Virginia, Enid, Oklahoma, and Berlin, Germany. Steve Kathan, CBS News.
+All around the globe, the power's on, the phones are working, computers are churning out information, and ATMs are dishing out money. No major problems. Y2K related. This is CBS News. You already know the a familiar sound at midnight in London. Big Ben's thunderous chimes rang in the new millennium, along with fireworks high above the River Thames. In Paris, there was a big light show at the Eiffel Tower, but power problems blamed on recent storms, not Y2K glitches, blacked out the big countdown clock. A Y2K terror scare at the Alexandria Bay, New York border crossing with Canada. Border post was shut down for about three hours last night after a possible chemical residue was found in a car. Experts were called in, but there were no explosives in the vehicle. A lot of planning went into marking the millennium, and there was plenty of planning for cesarean births at Methodist Hospital in Indianapolis. Jacob Wallman was born just after midnight. His sister Jordan was delivered a minute after the stroke of twelve. Similar events with twins taking place at hospitals in Seattle, Fairfax, Virginia, Enid, Oklahoma, and Berlin, Germany. Steve Kathan, CBS News.
 
 [05:34:30] Unknown Speaker 17:  
 Nonsense. AMA.

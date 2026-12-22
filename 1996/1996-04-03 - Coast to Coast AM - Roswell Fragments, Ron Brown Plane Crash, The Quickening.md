@@ -753,7 +753,7 @@ Hi, everybody. Good morning. I'm Art Bell. And one thing I'm going to have to st
 Thank you for holding. You're back on the air. Hello.
 
 [01:04:36] Caller 11 (Jay):  
-Mr. R.
+Mr. Art.
 
 [01:04:37] Art Bell:  
 Yes.

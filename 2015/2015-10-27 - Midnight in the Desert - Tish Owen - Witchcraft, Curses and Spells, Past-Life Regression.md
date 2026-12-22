@@ -20,7 +20,7 @@ The Cassini spacecraft is about to get an icy shower. It is going to do somethin
 One more item from The Anomalist. It seems that cosmonauts, Russians, got more than their fair share of anomalous experiences while orbiting Earth in the early years of the Russian space program. As we learn more, as reports come out of Russia that we didn't get before, everything from seeing a disappearing island (I like that one) in the Indian Ocean as they watched, to even stranger accounts of bizarre occurrences, they called the space whisperer. Now, what would that be? Go home. Go home. I don't know.
 
 [00:08:28] Art Bell:  
-All right. So, coming up in a moment, we have Tish Owen. In 1991, Tish Owen opened the Goddess and the Moon, a metaphysical shop in downtown Nashville, Tennessee. Country music stars Taylor Swift, Reba McEntire, Keith Urban, and Trisha Yearwood have had her perform at divination parties. How about that? The Atlantic City Tourism Board, Showtime Network, Dell Computers, and many more have hired her for readings as well. And you know, as I read this, I wondered what did Dell want with her, and did Showtime put a you know a curse on HBO? Dell Computers? Who knows what they might have been up to? Anyway, she's been a fixture at Sherrilyn Kenyon romance and fiction writer conventions. Really, on November second, she will appear at the A&E show "Cursed," a five-part program about the Bell Witch. Nice name, huh? Who is a local legend. Tish has appeared on radio, TV, been featured in magazines and newspapers, writes, and is editor of Green Egg Magazine, the oldest pagan magazine in the country. She is also a host on Green Egg Radio. Tish is a practicing witch, and has been for twenty years. She has performed at a pagan church, serving pagans in religion and life. She is the coordinator for Pagan Unity Festival, a four-day event in Middle Tennessee that is eighteen years old and draws people from all over the country. Pagan authors, practitioners of magic, we're going to be asking about that. Music and workshops fill the weekend. This happens every May. Tish also coordinates Spirit Fest, a metaphysical event that is now in its fifth year and happens every October. She was part of the response to my request for a spell casting, cauldron stirring, and so forth and so on. Witch. You get the idea, right? So we'll see about Trish in just a moment. Tish Owen's picture is, well, it won't make your blood run cold, but it may depending on what kind of fifth grade teacher you had.
+All right. So, coming up in a moment, we have Tish Owen. In 1991, Tish Owen opened the Goddess and the Moon, a metaphysical shop in downtown Nashville, Tennessee. Country music stars Taylor Swift, Reba McEntire, Keith Urban, and Trisha Yearwood have had her perform at divination parties. How about that? The Atlantic City Tourism Board, Showtime Network, Dell Computers, and many more have hired her for readings as well. And you know, as I read this, I wondered what did Dell want with her, and did Showtime put a you know a curse on HBO? Dell Computers? Who knows what they might have been up to? Anyway, she's been a fixture at Sherrilyn Kenyon romance and fiction writer conventions. Really, on November second, she will appear at the A&E show "Cursed," in a five-part program about the Bell Witch. Nice name, huh? Who is a local legend. Tish has appeared on radio, TV, been featured in magazines and newspapers, writes, and is editor of Green Egg Magazine, the oldest pagan magazine in the country. She is also a host on Green Egg Radio. Tish is a practicing witch, and has been for twenty years. She has performed at a pagan church, serving pagans in religion and life. She is the coordinator for Pagan Unity Festival, a four-day event in Middle Tennessee that is eighteen years old and draws people from all over the country. Pagan authors, practitioners of magic, we're going to be asking about that. Music and workshops fill the weekend. This happens every May. Tish also coordinates Spirit Fest, a metaphysical event that is now in its fifth year and happens every October. She was part of the response to my request for a spell casting, cauldron stirring, and so forth and so on. Witch. You get the idea, right? So we'll see about Trish in just a moment. Tish Owen's picture is, well, it won't make your blood run cold, but it may depending on what kind of fifth grade teacher you had.
 
 [00:11:02] Art Bell:  
 Hi, Tish. Welcome to the program.
@@ -1592,7 +1592,7 @@ I just wanted to let you know that I used to be a former editor of the Green Egg
 Hot dog. Okay.
 
 [01:32:24] Caller 4 (Joy):  
-And my husband was the original editor. He actually did it on mimeograph back in the sixties.
+And my husband was the original editor. He actually did a mimeograph back in the sixties.
 
 [01:32:32] Art Bell:  
 The Green Egg. What is that anyway? It's a publication, right?
@@ -1628,7 +1628,7 @@ Hi.
 Hi.
 
 [01:34:02] Caller 4 (Joy):  
-I want to actually say yes. I would like her to be the official Art Bell witch.
+I actually want to actually say yes. I would like her to be the official Art Bell witch.
 
 [01:34:09] Art Bell:  
 You too, huh?

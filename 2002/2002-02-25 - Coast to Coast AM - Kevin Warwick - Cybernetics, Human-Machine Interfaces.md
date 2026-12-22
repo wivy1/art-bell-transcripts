@@ -64,7 +64,7 @@ Walk around the building. A particular point, the computer well, it knew where I
 Everybody else would run right into it, huh?
 
 [00:07:04] Kevin Warwick:  
-Oh, that's yeah. Oh, yeah. Good, yeah. The doors stay closed. As coming through the front door, it knew I was coming in. So, and it was me, so it would give me a welcome. I mean, it actually say hello, Professor Warwick. It's quite a formal computer. Hopefully, it's livened up a bit now.
+Oh, that's yeah. Oh, yeah. Good, yeah. The doors stay closed. As coming through the front door, it knew I was coming in. So, and it was me, so it would give me a welcome. I mean, it'd actually say hello, Professor Warwick. It's quite a formal computer. Hopefully, it's livened up a bit now.
 
 [00:07:17] Art Bell:  
 Isn't that a little eerie? Wasn't that a little eerie to begin with?

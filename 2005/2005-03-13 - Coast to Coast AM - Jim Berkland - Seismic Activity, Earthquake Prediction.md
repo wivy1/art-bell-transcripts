@@ -1849,7 +1849,7 @@ Well, they discovered in the 1930s through seismic waves that there is a solid i
 Iron, isn't it? Thought to be nickel iron. Yeah.
 
 [02:17:41] Jim Berkland:  
-Yes. And so it allows the P wave to speed up a little bit going through the middle of the liquid core because there's a solid core inside. Meanwhile, the S wave can't make it there at all because it can't go through a liquid. So, there, in that solid core, reacting to the liquid core and mantle, apparently they're spinning at different directions, and that's where we get our magnetic field. And if you didn't have a liquid core at all, I guess there wouldn't be a magnetic field. Let's see. Then -
+Yes. And so it allows the P wave to speed up a little bit going through the middle of the liquid core because there's a solid core inside. Meanwhile, the S wave can't make it there at all because it can't go through a liquid. So they're in that solid core, reacting to the liquid core and mantle, apparently they're spinning in different directions, and that's where we get our magnetic field. And if you didn't have a liquid core at all, I guess there wouldn't be a magnetic field. Let's see. Then -
 
 [02:18:15] Art Bell:  
 The sonic boom registering 2.7.
@@ -1903,7 +1903,7 @@ Yes, I have four quick questions for you and your guest.
 Four might be too many.
 
 [02:20:00] Caller 15:  
-All right, I'll cut it down to three. The first question has to do with the Earth's magnetic field reversal. I saw a documentary that says every 300,000 years or more, it flips over from north to south and back to south, and the north pole goes down. The positive goes to the south, and the -
+All right, I'll cut it down to three. The first question has to do with the Earth's magnetic field reversing. I saw a documentary that says every 300,000 years or more, it flips over from north to south and back to south, and the north pole goes down. The positive goes to the south, and the -
 
 [02:20:20] Art Bell:  
 And so your question is: Is that true or what?
@@ -2422,7 +2422,7 @@ It doesn't have a magnetic field, and today it used to have,
 Right?
 
 [02:50:11] Jim Berkland:  
-And so, almost certainly, it doesn't have a liquid core, and it doesn't have active volcanoes,
+And so it almost certainly doesn't have a liquid core, and it doesn't have active volcanoes,
 
 [02:50:16] Art Bell:  
 Right?

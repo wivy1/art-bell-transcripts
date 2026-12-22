@@ -1150,7 +1150,7 @@ And you would think by that close, something more detailed would have come into 
 Well, this is probably a silly question for you because you have no way of knowing. But had you not made it the hell out of there. What do you think might have happened?
 
 [01:06:03] Caller 12 (Jim):  
-I've wondered that all these years, and I have no idea what would have happened if it just would have gone poof and it was gone, or would turned out to be people, you know. But I've had doubts as to whether it's people like riding bicycles or something, because even then you would still see some wavering of some kind, or maybe hear the bikes. Plus,
+I've wondered that all these years, and I have no idea what would have happened if it just would have gone poof and it was gone, or what turned out to be people, you know. But I've had doubts as to whether it's people like riding bicycles or something, because even then you would still see some wavering of some kind, or maybe hear the bikes. Plus,
 
 [01:06:25] Art Bell:  
 Well, a rational human brain tries to make sense out of something that makes no sense at all, you know, like floating parts of bodies. Very bad.
@@ -1288,7 +1288,7 @@ And this actually happened when I was living in Southern California. I was a. I 
 That's right.
 
 [01:14:47] Caller 14 (Eric):  
-And so I asked him. I said, "Well, did you go back and investigate?" And he said, "Heck no!" I started hitting that call button to make that elevator come up quicker, and he had the heck out of Dodge. Not a real scary story, sir, but just sort of an odd one.
+And so I asked him. I said, "Well, did you go back and investigate?" And he said, "Heck no!" I started hitting that call button to make that elevator come up quicker, and he got the heck out of Dodge. Not a real scary story, sir, but just sort of an odd one.
 
 [01:14:59] Art Bell:  
 No, probably would have done it for me. Thank you, but I guess I do scare a bit easily. Who was it? Tess Gerritsen, I believe. Tess Gerritsen, Doctor Gerritsen, who told us the story about how they used to put bells with ropes inside of coffins, so that if you were to awaken in your coffin, you'd be able to yank real hard, no doubt, on this cord, and you know, let everybody know you're still alive, but you're trapped in your coffin. Most of you have good hearts. That's one good part of all this. I mean, so much of this is virtually heart stopping. That the majority of you calling, who have been through these experiences, you've just got to have good hearts, right? Good, strong hearts. Because here you are telling your story, east of the Rockies. Your turn to tell your story. Good morning.
@@ -1390,7 +1390,7 @@ Thank you, sir. I've been a long time listening. I started listening to you in 1
 It's been a while.
 
 [01:21:09] Caller 16 (Murray):  
-A long ride. Well, the reason I'm calling is I had quite a ghost experience in 1988, and it's changed my life forever. And it's funny when I found your show, I found that I wasn't the only guy out there that experienced this type stuff. That was great.
+A long ride. Well, the reason I'm calling is I had quite a ghost experience in 1988, and it's changed my life forever. And it's funny when I found your show, I found that I wasn't the only guy out there that experienced this type of stuff. That was great.
 
 [01:21:29] Art Bell:  
 Well, you know that is one thing about this program. Of course, that people do hear other people, and then they say to themselves, "I guess. Well, I guess I'm not nuts."
@@ -2500,7 +2500,7 @@ Yeah, and so then it's like, okay, it's like I gotta get some sleep. I gotta get
 Oh.
 
 [02:25:16] Caller 31 (Diana):  
-The room, everything in the room just starts like crackling all over. And then I look toward my closet door, and there's this face, this like orangish red face with these reddish fire eyes and these horns on the head and like a black hood over the head, and it's like getting brighter and bigger, and it's like I'm frozen, and I'm like, "Oh God, what do I do?" You know, and the only thing I knew to do was just say, "God, get me out of here." And the next thing I know, I'm running, but my feet aren't touching the floor. It's like something's carrying me out of that room, and I ran to my best friend's room and said, "Something happened, something happened." She says, "Well, take it easy, you know. Just sleep in my room tonight." And I didn't go back in that room for the rest of the night.
+The room, everything in the room just starts like crackling all over. And then I look toward my closet door, and there's this face, this like orangish red face with these reddish fire eyes and these horns on the head and like a black hood over the head, and it's like getting brighter and bigger, and it's like I'm frozen, and I'm like, "Oh God, what do I do?" You know, and the only thing I knew to do was just say, "God, get me out of here." And the next thing I know, I'm running, but my feet aren't touching the floor. It's like something's carrying me out of that room, and I ran to my best friend's room and I said, "Something happened, something happened." She says, "Well, take it easy, you know. Just sleep in my room tonight." And I didn't go back in that room for the rest of the night.
 
 [02:26:06] Art Bell:  
 Well, I'm not laughing because anything's funny, only because it's sort of so classic. I mean, running and you can't go anywhere, you know, feet up in the air. It's just the worst of the worst.

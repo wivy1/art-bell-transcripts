@@ -2522,7 +2522,7 @@ Yes.
 With the things that's happening now, do you believe that we would hit anything like that storm that would throw us into that?
 
 [02:49:55] Art Bell:  
-All right, it's a fair question. Could such a storm, as depicted in "The Day After Tomorrow," conceivably occur?
+All right, that's a fair question. Could such a storm, as depicted in "The Day After Tomorrow," conceivably occur?
 
 [02:50:04] Peter Ward:  
 No, physically impossible. That's the worst thing about the movie is to make it dramatic. They sort of sped up everything so quickly. There's no known way that you could have a storm that could be so cold so quickly that would freeze everybody to that extent. They walked out, they were frozen.
@@ -2597,7 +2597,7 @@ Good morning, Art. This is Jason in Portland, listening on 1190 KEX.
 That's way to promo. Yes, sir.
 
 [02:51:45] Caller 21 (Jason):  
-I was just wondering. I heard the, like, you know, the reason that we have the moon and is to sustain life, and like, the reason Jupiter is there is to keep out the rocks from hitting us.
+I was just wondering. I heard the, like, you know, the reason that we have the moon is to sustain life, and like, the reason Jupiter is there is to keep out the rocks from hitting us.
 
 [02:51:58] Art Bell:  
 Mm-hmm.

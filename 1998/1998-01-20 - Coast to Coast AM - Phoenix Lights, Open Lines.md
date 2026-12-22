@@ -160,13 +160,13 @@ Well, it appeared that way, and that's why after I landed, I thought it was unus
 Well, David, I really appreciate it. Did you have a conversation with your first officer about all of this afterwards?
 
 [00:11:28] Caller 1 (David Johnson):  
-Oh yeah, as not a detailed conversation because it was our last flight. We both left to go home, but I'm we talked about the fact that they were unusual, and I and after we had parked the airplane, I said to him, I said, you know, those kind of looked similar to what I had seen on some video about a month or two ago. I saw some video on one of the TV shows in the- of the March 13th famous lights in Phoenix, right? And the difference being the lights that I saw in the video were, I believe, in like a wedge or a V formation.
+Oh yeah, as not a detailed conversation because it was our last flight. We both left to go home, but I'm we talked about the fact that they were unusual, and I and after we had parked the airplane, I said to him, I said, you know, those kind of look similar to what I had seen on some video about a month or two ago. I saw some video on one of the TV shows in the- of the March 13th famous lights in Phoenix, right? And the difference being the lights that I saw in the video were, I believe, in like a wedge or a V formation.
 
 [00:12:02] Art Bell:  
 That's correct.
 
 [00:12:02] Caller 1 (David Johnson):  
-And these particular lights, there was just two of them, and they were by themselves. And but the color and the relative size looked similar.
+And these particular lights, there were just two of them, and they were by themselves. And but the color and the relative size looked similar.
 
 [00:12:12] Art Bell:  
 Boy, what is it about Phoenix? How long have you been flying?
@@ -184,7 +184,7 @@ Like the lights I saw.
 Yes, sir. Never?
 
 [00:12:27] Caller 1 (David Johnson):  
-Never. No. I mean, I've seen lights in the air, and usually it's landing lights or things like that, but nothing. And the color is what really struck me is that odd orange glow, and it kind of they pulse. They were they get slightly brighter and
+Never. No. I mean, I've seen lights in the air, and usually it's landing lights or things like that, but nothing. And the color is what really struck me is that odd orange glow, and it kind of they pulsed. They'd get slightly brighter and
 
 [00:12:45] Art Bell:  
 Was there an unusual amount of pollution over Phoenix that night?
@@ -716,7 +716,7 @@ Unbelievable.
 Well, it provides that there can be experimentation on civilians in America, biological experimentation, and other, as long as local authorities are notified. So I don't know where the lies are. There, it's all out in the open.
 
 [00:33:34] Caller 8:  
-Well, the lies are when. Well, okay, okay. That's I understand what you're saying. I'm nervous. I'm sorry. I was wondering if you're aware of it. And-
+Well, the lies are when. Well, okay, okay. That's I understand what you're saying. I'm nervous. I'm sorry. I was wondering if you were aware of it. And-
 
 [00:33:43] Art Bell:  
 Yes.
@@ -767,7 +767,7 @@ It's something about Phoenix. I don't know what. I've never heard. I mean, there
 Well, one thing that's interesting about Phoenix is that is one of the largest cities in the United States of America, is it not?
 
 [00:35:22] Art Bell:  
-Well, it's on up there. I mean, you know, in the area there would be over two million people, so that's pretty good size.
+Well, it's on up there. I mean, you know, in the area there would be over two million people, so that's a pretty good size.
 
 [00:35:29] Caller 9 (Aileen):  
 Well, I guess if I wanted exposure, I'd want to go to the bigger, one of the biggest cities in the United States, too.

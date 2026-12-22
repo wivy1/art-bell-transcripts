@@ -986,7 +986,7 @@ Well, I understand-
 Because the problem is I can't get a hold of a radio station to listen to you. So I tried calling the Skype number. That was the only thing I could find.
 
 [00:58:45] Art Bell:  
-I understand. Okay. Well, I'm sorry, but I've got to leave you. Try MITD51. There are so many waiting. That's just you know, it's not fair. Here's James. James on Skype, North America. You're on the air.
+I understand. Okay. Well, I'm sorry, but I've got to leave you. Try MITD51. There are so many waiting that it's just, you know, it's not fair. Here's James. James on Skype, North America. You're on the air.
 
 [00:59:00] Caller 11 (James):  
 How's it going, Art?
@@ -2584,7 +2584,7 @@ And frequently, we'd wake up at night feeling like something was tickling us. I 
 No, it's after two blue balls and a flame. You know, it's not odd.
 
 [02:10:07] Caller 23 (Trey):  
-But you could feel this sort of like malicious thing. I don't know how to describe it.
+But you can feel this sort of like malicious thing. I don't know how to describe it.
 
 [02:10:13] Art Bell:  
 Okay.
