@@ -287,7 +287,7 @@ Hello, it's Kathy from Woodbridge, New Jersey.
 Kathy, how are you doing?
 
 [00:28:28] Caller 7 (Kathy):  
-I'm okay, Art. Good. Art, I tell you something. Ninety-nine point ninety percent of the time, and since I've been listening to you, and Lynn Samuels can testify to this, she lets you off on a lot of stuff because she's so totally in love with you.
+I'm okay, Art. Good. Art, I'll tell you something. Ninety-nine point ninety percent of the time, and since I've been listening to you, and Lynn Samuels can testify to this, she lets you off on a lot of stuff because she's so totally in love with you.
 
 [00:28:42] Art Bell:  
 Lynn?
