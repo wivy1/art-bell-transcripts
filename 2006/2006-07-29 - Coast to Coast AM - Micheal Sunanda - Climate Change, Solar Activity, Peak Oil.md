@@ -317,7 +317,7 @@ Oh, hi, Art. So glad to be here.
 Good to have you. I understand you are an expert on climate change, that sort of thing.
 
 [00:43:12] Micheal Sunanda:  
-Mm-hmm. Based on energy, because all the elements, you know, are working, and that's where I started learning that in the early '70s with Buckminster Fuller and nature and meditating and learning about the things that I had missed when I was in college and school before, you know, growing up and all.
+Mm-hmm. I'm based on energy, because all the elements, you know, are working, and that's where I started learning that in the early '70s with Buckminster Fuller and nature and meditating and learning about the things that I had missed when I was in college and school before, you know, growing up and all.
 
 [00:43:31] Art Bell:  
 Mm-hmm. All right, then very directly and specifically, what do you believe is causing our climate here on Earth to heat up so rapidly in the last decade?

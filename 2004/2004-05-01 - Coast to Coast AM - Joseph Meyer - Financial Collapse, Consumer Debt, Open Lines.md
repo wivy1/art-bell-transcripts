@@ -344,7 +344,7 @@ Yes. So you want eternal nothingness? That's beautiful, Mr. Bell.
 Yes.
 
 [00:35:03] Caller 5 (Sergio):  
-My name is Sergio. That's a name I'm just using.
+My name is Sergio. That's the name I'm just using.
 
 [00:35:08] Art Bell:  
 All right.
@@ -1943,7 +1943,7 @@ My gosh.
 So we're going to reach a point with Social Security, I think sooner than later, where we're going to see drastically reduced benefits. Couple that with what's going on with health care. Those two things are enough to scare me by themselves.
 
 [02:39:03] Art Bell:  
-Joseph, kind of a off the wall question for you, but somebody enjoying a nice, medium, well-to-do lifestyle these days, how much money should they, assuming they've paid off everything and they're okay, how much money should somebody have socked away to comfortably retire in their late fifties or early sixties?
+Joseph, kind of an off the wall question for you, but somebody enjoying a nice, medium, well-to-do lifestyle these days, how much money should they, assuming they've paid off everything and they're okay, how much money should somebody have socked away to comfortably retire in their late fifties or early sixties?
 
 [02:39:27] Joseph Meyer:  
 Well, you know, Art, they came out and they said a couple of years ago that if you were earning $200,000 while you were gainfully employed, you were probably going to need a couple of million dollars to continue to give you that lifestyle. I know when I first entered Wall Street, and I had a dream of making $1 million, and I thought that was all the money in the world. But you can't retire today on $1 million with interest rates as low as they are and maintain any semblance of a decent lifestyle. You need several million dollars. Now, I don't believe interest rates will stay down forever, and as you and I agree, they're going to go up, and probably sooner than most people would want to believe, and they're probably going to go higher than anyone could believe. But you've got to have more money than ever before to maintain your lifestyle. The cost of living is going up now so quickly. Retirees living on a little pension and Social Security, folks, you're just not going to make it.
