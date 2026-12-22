@@ -374,7 +374,7 @@ Well, it was not because I knew about the Mayans and the Olmecs.
 What was it?
 
 [00:37:06] Richard C. Hoagland:  
-All right, it was literally spending about at that point what ten years working on this, working with better enhancements from Mark Carlotto on 70A13, which is a high sun angle, and it just leaped out at me when as I was preparing for the UN thing. I began doing left-right halves because a friend of mine in Virginia was deeply into one of the Sufi mystics, and there had been some stuff in the Tibetans about dualities. And I started looking at this one day, and I said, "Damn! If that right hand side doesn't look like it's feline."
+All right, it was literally spending about at that point what ten years working on this, working with better enhancements from Mark Carlotto on 70A13, which is a high sun angle, and it just leaped out at me when as I was preparing for the UN thing. I began doing left-right halves because a friend of mine in Virginia was deeply into one of the Sufi mystics, and there had been some stuff in the Tibetans about duality. And I started looking at this one day, and I said, "Damn! If that right hand side doesn't look like it's feline."
 
 [00:37:48] Art Bell:  
 Uh-huh.
@@ -1120,8 +1120,11 @@ Now, how did my friend at JPL know a year ago that the right side was a feline i
 [01:15:00] Art Bell:  
 How? What, Richard?
 
-[01:15:02] Richard C. Hoagland:  
-That's the only answer I can give you. I don't know. Well, there's only one or two explanations. Either he lied to me, he knew what I'd done with the UN, and he was feeding me my own stuff.
+[01:15:02] Art Bell:  
+Richard, that's the only answer I'll give you. I don't know.
+
+[01:15:04] Richard C. Hoagland:  
+Well, there's only one or two explanations. Either he lied to me, he knew what I'd done with the UN, and he was feeding me my own stuff.
 
 [01:15:12] Art Bell:  
 Yeah.
