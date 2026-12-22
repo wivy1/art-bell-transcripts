@@ -442,7 +442,7 @@ You want to name them? Say hello.
 No, I think a plug for the station is sufficient.
 
 [00:55:03] Art Bell:  
-Plug is okay. All right. You were born in '46. I was born in '45. I was first licensed as a ham in 1958.
+The plug is okay. All right. You were born in '46. I was born in '45. I was first licensed as a ham in 1958.
 
 [00:55:12] H. Paul Shuch:  
 That's the year I started bootlegging. Oh, I'm sorry, I didn't say that.
@@ -685,7 +685,7 @@ We are a paranoid planet. There are those who say, "We cannot give our positions
 You know what? You know what, Doctor? There are two astrophysicists up in Canada right now who wrote to the Prime Minister in Canada and said that they too thought that amateurs should not be allowed to fool around with this sort of thing because they might well engender an invasion of Earth. They're having a big controversy about this up in Canada.
 
 [01:14:57] H. Paul Shuch:  
-Yes, Yvan Dutil's letter was an interesting one because it was intended to be read by politicians. But of course, it got leaked to the press. So now the whole world is commenting on it. What Yvan was saying, as I understand it, is that if Earth is going to transmit, it should be done in a disciplined manner. It should be an international project, and people should have a voice in what's being said. His fear, which may indeed be a valid one, is the question of who speaks for Earth. If any individual can transmit his personal agenda to space, what kind of a message are we sending to our cosmic companions? On the other hand, to have a organized, unified planetary response requires big government. And when big governments get involved in science, the inevitable result is that the project ends up costing twice as much, taking twice as long, and working half as well.
+Yes, Yvan Dutil's letter was an interesting one because it was intended to be read by politicians. But of course, it got leaked to the press. So now the whole world is commenting on it. What Yvan was saying, as I understand it, is that if Earth is going to transmit, it should be done in a disciplined manner. It should be an international project, and people should have a voice in what's being said. His fear, which may indeed be a valid one, is the question of who speaks for Earth. If any individual can transmit his personal agenda to space, what kind of a message are we sending to our cosmic companions? On the other hand, to have an organized, unified planetary response requires big government. And when big governments get involved in science, the inevitable result is that the project ends up costing twice as much, taking twice as long, and working half as well.
 
 [01:15:50] Art Bell:  
 Huh.
@@ -2803,7 +2803,7 @@ Oh, those were the days. Those were the days. I still have a lot of video clips 
 I imagine so.
 
 [03:26:03] Art Bell:  
-East of the Rockies, you're on the air, Dr. Paul Shuch.
+East of the Rockies, you're on the air with Dr. Paul Shuch.
 
 [03:26:06] Caller 20 (Perry):  
 Hi.
