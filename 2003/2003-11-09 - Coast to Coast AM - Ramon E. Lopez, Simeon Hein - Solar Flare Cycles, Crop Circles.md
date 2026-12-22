@@ -55,7 +55,7 @@ That certainly is. We really don't know.
 Yeah, we really. Well, no,
 
 [00:10:07] Ramon E. Lopez:  
-Until we see it.
+We don't know until we see it.
 
 [00:10:09] Art Bell:  
 We don't know as much as we might about the sun. Period, huh?
@@ -343,7 +343,7 @@ We have to wait to see what happens in the in a couple of weeks.
 Is it unusual, Professor, when you take the sun as a whole, that these monstrous spots would congregate kind of in one area and then be so quiescent on the other side? Isn't that strange?
 
 [00:33:59] Ramon E. Lopez:  
-I'm actually not sure how strange that is because you get all kinds of behavior from the sun, and there are plenty of times I've seen that one, you know, the side that's facing us doesn't have any sunspots, but there seems to be magnetic activity on the other side. But the difference is so huge. If they're as big as they were when they was facing us, that does seem a little bit odd to me. But not my field exactly, so I can't say if how many other times people have seen that kind of behavior.
+I'm actually not sure how strange that is because you get all kinds of behavior from the sun, and there are plenty of times I've seen that one, you know, the side that's facing us doesn't have any sunspots, but there seems to be magnetic activity on the other side. But the difference is so huge. If they're as big as they were when they were facing us, that does seem a little bit odd to me. But not my field exactly, so I can't say if how many other times people have seen that kind of behavior.
 
 [00:34:32] Art Bell:  
 Professor, what's at the core of the sun?
@@ -576,7 +576,7 @@ If you look at the graph, I mean there are results. There is no doubt. Now this 
 I know,
 
 [00:51:14] Simeon Hein:  
-But this is the nature of science. It science doesn't mean that it necessarily has to fit into you know with your belief system that you learned in school. So you have to look at the data and have an open mind and say, look, what does this mean? I think if you look at the data from this research, you know when they did the research for the remote viewing program when Jessica Utts did the study for the CIA,
+But this is the nature of science. It science doesn't mean that it necessarily has to fit in with your belief system that you learned in school. So you have to look at the data and have an open mind and say, look, what does this mean? I think if you look at the data from this research, you know when they did the research for the remote viewing program when Jessica Utts did the study for the CIA,
 
 [00:51:35] Art Bell:  
 Yes,
