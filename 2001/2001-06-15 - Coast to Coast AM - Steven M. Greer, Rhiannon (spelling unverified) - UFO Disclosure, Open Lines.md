@@ -428,7 +428,7 @@ Well, let me ask you a question: What are we asking people to ask for? Do we wan
 Well, here's what it is: This is we have a very specific thing that we're asking for. We're asking for and for open, honest hearings in Congress in which these witnesses, whom we've already identified, can be subpoenaed, put under oath, and testify, and where other evidence can be presented. That's number one. We're asking also for legislation banning weapons in space, so that we do not run the risk of antagonizing our neighbors who are out there in space in a way that could be dangerous. We are also asking that people specifically refer to the energy and propulsion systems that are classified that urgently need to be reviewed and declassified for peaceful energy and propulsion applications. In light of the fact that our planet is facing serious environmental and energy crises.
 
 [00:58:11] Art Bell:  
-All right, you've got a lot of this outlined on your website.
+All right, you've got a lot of this outlined on your website, right?
 
 [00:58:14] Steven M. Greer:  
 That's right. That's `disclosureproject.org`.
@@ -920,7 +920,7 @@ I have a couple, maybe three questions for you, if you allow me.
 Go.
 
 [01:40:27] Caller 6 (Rick):  
-A couple weeks ago, a thing on CNN's bottom line: a DJ in New Jersey was going after your record. He broadcast for ninety straight hours.
+A couple weeks ago, I think on CNN's bottom line: a DJ in New Jersey was going after your record. He broadcast for ninety straight hours.
 
 [01:40:37] Art Bell:  
 Oh, my dear sir, my record was broken many years ago.
@@ -1358,7 +1358,7 @@ Went to a local lake, and some of my friends were out on a boat, and it was abou
 So, what do you think you saw?
 
 [02:03:13] Caller 12:  
-I don't know. I do think that there are that these UFOs that we see are probably, at least a certain degree, government test craft. But I think that they're probably based on recovered UFO technology. Robert Hoagland, the gentleman you've had on your show several times, I go to his website. Or I'm sorry, Richard. Yes, I go to his website, the Enterprise Mission, and I, you know, have read some of the stuff that he's proposed out there about hyperdimensional physics.
+I don't know. I do think that there are that these UFOs that we see are probably, at least a certain degree, government test craft. But I think that they're probably based on recovered UFO technology. Robert Hoagland, the gentleman you've had on your show several times, I go to his website. Or I'm sorry, Richard Hoagland. I go to his website, the Enterprise Mission, and I, you know, have read some of the stuff that he's proposed out there about hyperdimensional physics.
 
 [02:03:50] Art Bell:  
 He'll be on the air Wednesday. What? What? I'm going to ask you the same question. Okay. What secret do you think could be profound enough to? What reason could it could there be profound enough to keep the secret?
@@ -3062,7 +3062,7 @@ Oh, it's terrific. Yep. I get you from St. Paul, Albuquerque, Denver. Williamsbu
 Yes, it does. But we are indeed in the air everywhere, and if you've got a radio like that one, you'll hear us all over the place.
 
 [03:29:35] Caller 36 (William):  
-Wow, I counted twenty-two stations on the dial where I get you.
+Well, I've counted twenty-two stations on the dial where I get you.
 
 [03:29:38] Art Bell:  
 Ah ha! You are popular. You know, hey, somebody else out there do that too. We'll have a contest. See who can hear the most stations. You're all bound to an absolute honest response. How's that?

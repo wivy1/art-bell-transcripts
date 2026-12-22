@@ -1160,7 +1160,7 @@ Hi.
 Hi. Pleasure to talk to you.
 
 [01:16:34] Art Bell:  
-And you, what is your first name?
+And to you, what is your first name?
 
 [01:16:37] Caller 11 (Lynn):  
 Lynn.
