@@ -870,10 +870,10 @@ Is that me?
 That's you.
 
 [00:29:45] Caller 3:  
-Yes, I was wondering why you would have to have an oxygen tube to
+Yes, I was wondering why you would have to have an oxygen tube
 
 [00:29:52] Art Bell:  
-Breathe.
+To breathe?
 
 [00:29:52] Caller 3:  
 Yeah. Yeah.
