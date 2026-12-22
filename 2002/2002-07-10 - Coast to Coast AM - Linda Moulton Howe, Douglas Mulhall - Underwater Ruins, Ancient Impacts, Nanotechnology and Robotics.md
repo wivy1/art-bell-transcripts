@@ -74,7 +74,7 @@ Geologically, does Dr. Iturralde and the others have any idea volcanically? Was 
 A series of eruptions, and as he is saying, it is still active. It is still active. Serious eruptions that produced tectonic movement, major tectonic movement to such a degree that land is sinking, and that was long ago geologically. Now, what happened recently, recently geologically, is that land, the region in the Yucatán, islands between Yucatán and Cuba, they sank recently. Also geologically and botanically, in terms of all organic life, Yucatán and Cuba, this northeast extreme of Cuba, which is Peninsula Guanahacabibes, are completely identical. Completely identical. It's the same stone, limestone, and the same organic life, and the same botanic and animal represented.
 
 [00:10:21] Paulina Zelitsky (recording):  
-So, it's very obvious that land that was joining is what we found on ocean bottom that this land was joining Yucatán in Cuba, but this land was sinking because of tectonic movements, which were occurring very suddenly.
+So, it's very obvious that land that was joining, what we found on ocean bottom, that this land that was joining Yucatán in Cuba, but this land was sinking because of tectonic movements, which were occurring very suddenly.
 
 [00:10:44] Linda Moulton Howe (recording):  
 Right.
@@ -134,7 +134,7 @@ Yes, ma'am.
 Does Dr. Iturralde and other geologists, do they have a hypothesis about how 20 square kilometers could drop straight down?
 
 [00:14:46] Paulina Zelitsky (recording):  
-The island sank, and the whole thing sank. Probably, but we think before it really happens that Cuba and Yucatán at one time, at one historical time, both joined, but little by little this land was fractured and sank to the ocean bottom.
+The island sank, and the whole thing sank. Probably what we think, it really happens that Cuba and Yucatán at one time, at one historical time, both joined, but little by little this land was fractured and sank to the ocean bottom.
 
 [00:15:09] Linda Moulton Howe (recording):  
 What in your own mind is the very next most important thing that you could do to collect some kind of sample from the megalithic structure area?
