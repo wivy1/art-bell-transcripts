@@ -121,7 +121,7 @@ And to you as well.
 Ah, with Dr. Kaku coming on, would you ask him if our whole universe became one large black hole, and from a universe beyond a distant region, another black hole would come in, either a regular matter or antimatter, and they would come together. What distinguishing thing would there be between the original Big Bang that we talk about?
 
 [00:23:35] Art Bell:  
-Okay, I will ask. Certainly, there would be a Big Bang. You would never hear it, but there would be a Big Bang, all right. And most of what we know would simply instantly cease to exist. I suppose we could speculate about, you know, exactly how big the bang would be, but that's probably all it would be: speculation. It would depend on the size of the black holes, and I don't know that we've ever actually measured the energy from two black holes colliding. Had that opportunity. Wildcard line. You are on the air. Good morning. Hello.
+Okay, I will ask. Certainly, there would be a Big Bang. You would never hear it, but there would be a Big Bang, all right. And most of what we know would simply instantly cease to exist. I suppose we could speculate about, you know, exactly how big the bang would be, but that's probably all it would be, would be speculation. It would depend on the size of the black holes, and I don't know that we've ever actually measured the energy from two black holes colliding. Had that opportunity. Wildcard line. You are on the air. Good morning. Hello.
 
 [00:24:09] Caller 3 (Phil):  
 Hello. Yes.
@@ -160,7 +160,7 @@ Wow, you know it's amazing since your life has turned around and you have the ne
 Well, I feel 20 years younger.
 
 [00:26:38] Caller 4 (Bob):  
-Yeah, you don't have to worry about getting old. You'll make it way into your nineties.
+Yeah, and you don't have to worry about getting old. You'll make it way into your nineties.
 
 [00:26:42] Art Bell:  
 Well, you never know. I mean, my mom is still going strong, and she's way into her nineties. So there you are.
@@ -412,13 +412,13 @@ Yeah, and you want to hear something really amusing? I had it in my mind that yo
 Well, right. Well, I said east, and perhaps I meant to confuse a little bit. I just didn't say how far east.
 
 [00:35:47] Caller 8:  
-Huh.
+Uh-huh.
 
 [00:35:48] Art Bell:  
 No, I will not go to Texas. I will not interfere with Bugs until I get the word from Bugs that he's ready, and I think that may never occur.
 
 [00:36:00] Caller 8:  
-Well, one thing, and I'll let you go. I want to thank you for having Robert Zimmerman on.
+Well, one thing, and I'll let you go. I want to thank you for having a Robert Zimmerman on.
 
 [00:36:08] Art Bell:  
 Oh yes.
