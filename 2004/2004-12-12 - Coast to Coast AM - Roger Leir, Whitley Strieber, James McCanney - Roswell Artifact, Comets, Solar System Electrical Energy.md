@@ -2071,7 +2071,7 @@ My name's Derek. I'm calling from Kansas.
 Okay, Derek, what's up?
 
 [02:37:08] Caller 5 (Derek):  
-Question. In the extreme unlikely event that somebody would happen to think they stumbled upon something like that,
+A question. In the extreme unlikely event that somebody would happen to think they stumbled upon something like that,
 
 [02:37:16] Art Bell:  
 Yes.
