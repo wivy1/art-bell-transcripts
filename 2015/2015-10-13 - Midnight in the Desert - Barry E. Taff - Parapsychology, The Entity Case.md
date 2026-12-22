@@ -572,7 +572,7 @@ Hi, everybody. My guest is Dr. Barry Taff. We are talking of things that, well, 
 In some cases, they're very real. I don't believe everything everyone tells to me or read about, but there are some really good cases out there that, in my opinion, stand up because of some intriguing evidence that's been collected. This is not recent. I mean, there's good evidence that abductions may go back a very long ways in time. I know we might have misinterpreted them. And what's even more extraordinary, Art, that we have cases that began as an abduction that had paranormal fallout, or began as paranormal experiences and had an abduction.
 
 [01:18:11] Art Bell:  
-Okay, let me run something by you that's kind of in the news because it got started here. I interviewed Dr. David Jacobs and others, I might add, who are making claims that they believe and can prove that there are half humans, humans that have been genetically altered during abductions, and that there is in essence, an invasion underway, and we are slowly being changed as humans, and we are being invaded by our changed selves would be way to put it, I guess.
+Okay, let me run something by you that's kind of in the news because it got started here. I interviewed Dr. David Jacobs and others, I might add, who are making claims that they believe and can prove that there are half humans, humans that have been genetically altered during abductions, and that there is in essence, an invasion underway, and we are slowly being changed as humans, and we are being invaded by our changed selves would be a way to put it, I guess.
 
 [01:18:51] Barry E. Taff:  
 I've read about that. I've read Dr. Jacobs' books. He's an excellent writer. I don't know I necessarily subscribe to his theories and conclusions about what's going on. I'm not saying it's impossible, or it can't happen, or it shouldn't, or wouldn't. It just it sounds too much like an episode of The Invaders or Invasion of the Body Snatchers.
@@ -800,7 +800,7 @@ Right. In other words, my own ego put me in the driver. I thought, oh my God, it
 Right.
 
 [01:35:37] Barry E. Taff:  
-So I thought must be me because I'm dating this woman. So if I don't date her anymore, the problem will be solved. I was wrong.
+So I thought, it must be me because I'm dating this woman. So if I don't date her anymore, the problem will be solved. I was wrong.
 
 [01:35:44] Art Bell:  
 Okay. Gotcha. All right, doctor. A short two-minute break. A lot of people want to talk to you. Doctor Barry Taff is my guest. He's been researching paranormal stuff. Aliens Above, Ghosts Below. You got to love the name of that book, Aliens Above, Ghosts Below, and we'll tell you more about the website and so forth as we move along. All right, Doctor, we're sort of into a lot of calls here, so you ready?
