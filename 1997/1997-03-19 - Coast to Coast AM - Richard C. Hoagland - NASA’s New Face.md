@@ -443,7 +443,7 @@ Oh, I see. No, I sent you something which starts out, "Dear Art, a satellite and
 No, I just got another one, which is kind of funny. No, I did not get the one that you sent to me, unless you give me more clues.
 
 [00:43:35] Art Bell:  
-All right, well, I'll do better than that. During the break, I will get it to you. How's that? All right, all right. Hold on, Richard. We will be right back. We've got lots and lots and lots to talk about tonight. By the way, everybody, a lot of people trying to order tapes of previous programs, including Sean Martin. If you want a copy of that, or for that matter, this night's program, the number is 1-800-917-4278. That's 1-800-917-4278. And you're listening west to the still independent CBC Radio Network.
+All right, well, I'll do better than that. During the break, I will get it to you. How's that? All right, all right. Hold on, Richard. We will be right back. We've got lots and lots and lots to talk about tonight. By the way, everybody, a lot of people trying to order tapes of previous programs, including Sean Martin. If you want a copy of that, or for that matter, this night's program, the number is 1-800-917-4278. That's 1-800-917-4278. And you're listening to the still independent CBC Radio Network.
 
 [00:44:33] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Well, listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222 and wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
@@ -2321,7 +2321,7 @@ And why was it slipped? Because something happened to Bill, right?
 The knee.
 
 [02:59:38] Richard C. Hoagland:  
-Yes. Well, let me now put a few threads together here. And I have to pick my words carefully because we don't have a lot of time, and I got to do this very judiciously. About ten years ago, I was invited to participate in an archaeological expedition in, of all places, Finland, and I was invited to put in money and to receive information in return for my, you know, largess, helping with a number of other people fund an excavation of a site on a private farm outside of Helsinki. And I hadn't a clue as to the significance of any of this except for one datum that struck me even then. This was in 1988. We had just figured out the geometry of Cydonia, and we had just connected it with the hyperdimensional tetrahedral models. And the location of this proposed ancient archive of ancient stuff was at one of those key latitudes, 60 degrees north of the equator, almost due north of Giza.
+Yes. Well, let me now put a few threads together here. And I have to pick my words carefully because we don't have a lot of time, and I've got to do this very judiciously. About ten years ago, I was invited to participate in an archaeological expedition in, of all places, Finland, and I was invited to put in money and to receive information in return for my, you know, largess, helping with a number of other people fund an excavation of a site on a private farm outside of Helsinki. And I hadn't a clue as to the significance of any of this except for one datum that struck me even then. This was in 1988. We had just figured out the geometry of Cydonia, and we had just connected it with the hyperdimensional tetrahedral models. And the location of this proposed ancient archive of ancient stuff was at one of those key latitudes, 60 degrees north of the equator, almost due north of Giza.
 
 [03:01:02] Art Bell:  
 Huh.
@@ -2771,7 +2771,7 @@ All right. Thank you very much for the call. East of the Rockies, you're on the 
 Hi, Art. This is Andy in Norman, Oklahoma, and I've really enjoyed the program tonight. I just wanted to ask briefly if you could touch on while we still have a couple minutes left about maybe his thoughts on the aspects of human evolution that may be coming into play because of this and the quickening and the changing of the harmonic resonance of the hyperdimensional reality, okay, and such.
 
 [03:22:41] Richard C. Hoagland:  
-That's an excellent question, and I think I got a pretty good answer. If we're right, if this physics in fact is part of our reality, is modulating our reality, then as the phase relationship between the planets and the spin axes orient in this key geometry, you would get what Art keeps calling the quickening, which is in fact an accelerating resonance to a resonance peak. This in turn should have an effect on the biology of the planet, on the meteorology. That's why I call it hyperdimensional weather, Art. All right.
+That's an excellent question, and I think I've got a pretty good answer. If we're right, if this physics in fact is part of our reality, is modulating our reality, then as the phase relationship between the planets and the spin axes orient in this key geometry, you would get what Art keeps calling the quickening, which is in fact an accelerating resonance to a resonance peak. This in turn should have an effect on the biology of the planet, on the meteorology. That's why I call it hyperdimensional weather, Art. All right.
 
 [03:23:23] Art Bell:  
 Yes.

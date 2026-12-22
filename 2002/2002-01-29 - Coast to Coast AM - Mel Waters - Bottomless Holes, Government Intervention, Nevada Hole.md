@@ -686,7 +686,7 @@ I'm here in the Pacific Northwest.
 Somewhere in the Pacific Northwest. That'll do. First of all, it's great to hear from you, and I guess we heard from you, Mel, because what were you out somewhere when we did a rebroadcast of the original Mel's Hole thing?
 
 [00:46:22] Mel Waters:  
-Yeah, yeah. I guess this was last week, sometime, and I was coming back from Nevada, and we turned up. I get a lot of rides from truckers.
+Yeah, yeah. I guess this was last week, sometime, and I was coming back from Nevada, and I get a lot of rides from truckers.
 
 [00:46:32] Art Bell:  
 Uh huh.
@@ -1877,7 +1877,7 @@ Let's move this forward.
 Yeah, let's. And what you connected, obviously, because I guess of the plants that you grow, the herbs and all the rest of it, with Native Americans, right?
 
 [01:34:20] Mel Waters:  
-Yeah, and all I'm going to tell you about them, I don't want to give the name to tribe because I don't want a bunch of people running down to there. These are very poor people, as you know. A lot of the Indians on the reservation are very poor people.
+Yeah, and all I'm going to tell you about them, I don't want to give the name of the tribe because I don't want a bunch of people running down to there. These are very poor people, as you know. A lot of the Indians on the reservation are very poor people.
 
 [01:34:34] Art Bell:  
 Now this is in Nevada, right?
@@ -2822,7 +2822,7 @@ I mean, it was pretty hideous.
 Oh God!
 
 [02:16:59] Mel Waters:  
-I didn't. I didn't. I'm getting. You know, I'm getting kind of sick. You get kind of sick thinking about this thing too. But I was getting kind of sick when I was there, so I was kind of. I wasn't as close to all of this as I wanted. You know, would want to be if I was a scientific observer. But there's this huge tumor taking up most of the where the internal organs would be, that so forth, the heart, the lungs, with whatever parts the sheep comes with, they weren't there.
+I didn't. I didn't. I'm getting. You know, I'm getting kind of sick. I get kind of sick thinking about this thing too. But I was getting kind of sick when I was there, so I was kind of. I wasn't as close to all of this as I wanted. You know, would want to be if I was a scientific observer. But there's this huge tumor taking up most of the where the internal organs would be, that so forth, the heart, the lungs, with whatever parts the sheep comes with, they weren't there.
 
 [02:17:27] Art Bell:  
 And what are these Basque guys who are doing this saying at this point?
@@ -3383,7 +3383,7 @@ Do you have it now?
 I have it. It's in my hand as we speak.
 
 [02:44:31] Art Bell:  
-How about a photograph of that, Mel?
+How about a photograph of that now?
 
 [02:44:33] Mel Waters:  
 If I can scan a 1943 dime,
