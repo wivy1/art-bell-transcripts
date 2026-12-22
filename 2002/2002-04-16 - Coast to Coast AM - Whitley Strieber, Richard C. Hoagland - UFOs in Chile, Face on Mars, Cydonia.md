@@ -2375,7 +2375,7 @@ That's a terrible pun. You mean the D&M pyramid buttresses?
 No, I mean all the new pictures, all of them.
 
 [02:40:31] Richard C. Hoagland:  
-No, you're absolutely right, and you know the good news is things are progressing extremely well on the movie front. The bad news is for those that want to desperately see the script, I'm being very cagey- persnickety, not cagey. I just when you get it, I want it to be something I really am really really happy with.
+No, you're absolutely right, and you know the good news is things are progressing extremely well on the movie front. The bad news is for those that want to desperately see this script, I'm being very cagey- persnickety, not cagey. I just when you get it, I want it to be something I really am really really happy with.
 
 [02:40:50] Art Bell:  
 Well, this is an opportunity for MGM to reach an entire new level of frustration, even for them.
@@ -2405,7 +2405,7 @@ They like it, and we want to really, really like it. And there's anyway, I'll ha
 I am laughing just because I know what it brings on.
 
 [02:41:54] Richard C. Hoagland:  
-Because there are people that have followed this research for years, and you know, it's almost like you know how the first three laws of business are location, location, location. Yep. You ask me why CNN isn't calling me up and asking me to talk about this latest stuff. I do. It isn't a big enough media splash yet. The production of a feature film based on in the reality of what we figured out on this that makes the big screen and is reviewed in Variety and you know on the Today Show and all that is going to definitely drive this to number one in terms of media land. And then all those media people who couldn't you know couldn't get arrested with day after day before yesterday will suddenly be asking me on talk shows to talk about how this movie was made and how long you know it was in production and where the research was done and who was involved and all that. So that's reason. That's one of the key reasons why we're doing this. The other reason is it's going to be one hell a lot of fun. And what I want to do is include as many folks in this audience in that fun as we can legitimately get away with. And Thom and Ted are behind me on this.
+Because there are people that have followed this research for years, and you know, it's almost like you know how the first three laws of business are location, location, location. Yep. You ask me why CNN isn't calling me up and asking me to talk about this latest stuff. I do. It isn't a big enough media splash yet. The production of a feature film based on the reality of what we figured out on this that makes the big screen and is reviewed in Variety and you know on the Today Show and all that is going to definitely drive this to number one in terms of media land. And then all those media people who couldn't you know couldn't get arrested with day after day before yesterday will suddenly be asking me on talk shows to talk about how this movie was made and how long you know it was in production and where the research was done and who was involved and all that. So that's reason. That's one of the key reasons why we're doing this. The other reason is it's going to be one hell a lot of fun. And what I want to do is include as many folks in this audience in that fun as we can legitimately get away with. And Thom and Ted are behind me on this.
 
 [02:42:59] Art Bell:  
 What would you need? Or big crowd scenes?

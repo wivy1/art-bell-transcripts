@@ -1297,7 +1297,10 @@ It's the idea of getting again permission, free will, very important, free will 
 Yes,
 
 [01:54:31] Zeph Daniel:  
-It's not over yet for that soul, right? The soul is eternal. So let's look at the light as maybe a mistake or maybe a limitation rather than a final,
+It's not over yet for that soul, right? The soul is eternal.
+
+[01:54:37] Art Bell:  
+So let's look at the light as maybe a mistake or maybe a limitation rather than a final,
 
 [01:54:43] Art Bell:  
 Rather than a fine, absolutely final decision. Right.
