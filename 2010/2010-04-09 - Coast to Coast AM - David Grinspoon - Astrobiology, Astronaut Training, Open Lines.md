@@ -35,7 +35,7 @@ Well, you know, it's I wanted to do sort of a broad survey of the topic of extra
 Do you think we really are primitive as compared to what else may be out there?
 
 [00:14:44] David Grinspoon:  
-Well, certainly, certainly we are because you know if you look at the timescales involved in evolution of the universe, you know the universe is billions of years old, of course, you know something like 13.7 billion years, and our species has been around, you know, depending on how you look at it, for less than a million years, and our civilization for you know a few thousand years, and our technological civilization, much, our scientific civilization, depending on how you look at it, you know, a few hundred years, and our ability to use radio technology and other technology to search the heavens is just decades old. So we're babies, you know, we've only we've been at it such a long time, and surely somebody is out there. Probably, I believe many, many species who've been at it, you know, it meaning this science game for much, much longer than we. And compared to them, we must be very primitive.
+Oh, certainly. Certainly we are because you know if you look at the timescales involved in evolution of the universe, you know the universe is billions of years old, of course, you know something like 13.7 billion years, and our species has been around, you know, depending on how you look at it, for less than a million years, and our civilization for you know a few thousand years, and our technological civilization, much, our scientific civilization, depending on how you look at it, you know, a few hundred years, and our ability to use radio technology and other technology to search the heavens is just decades old. So we're babies, you know, we've only we've been at it such a long time, and surely somebody is out there. Probably, I believe many, many species who've been at it, you know, it meaning this science game for much, much longer than we. And compared to them, we must be very primitive.
 
 [00:15:45] Art Bell:  
 Did you see District 9, the movie?
@@ -1252,7 +1252,7 @@ Yeah. This is Patia. How are you?
 And where are you?
 
 [02:36:55] Caller 19 (Patia):  
-All righty. Sorry about that. I had the speakerphone on.
+All right. Sorry about that. I had the speakerphone on.
 
 [02:36:58] Art Bell:  
 Oh, I'm glad you turned that off. Where are you?
