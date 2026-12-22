@@ -821,7 +821,7 @@ All right, Maurice, hold it right there. We're at a break point. We have to brea
 Maurice, I want you to know I'm not intentionally giving you a hard time. It's my responsibility as a, I guess you would understand, as a presenter, to try and dig as deeply as I can. So, you know, on behalf of the audience who's trying to understand it as I am, so I'm not being mean to you. I'm just trying to get as deep as I can get on a radio program. That's all. Now-
 
 [01:38:45] Maurice Cotterell:  
-That's okay.
+That's okay, Art.
 
 [01:38:45] Art Bell:  
 Okay, good. Listen, a lot of people want to know again what the 144,000 number signifies.
@@ -925,7 +925,7 @@ If he left it behind on every previous occasion, as the super science of the Sun
 Okay, well, Maurice, all of these incarnations that you spoke of are fascinating, essentially delivering what you would expect to be a similar message for all what are now all of these different religions, and indeed there are many many similarities in all the different religions, major religions of the world. But and that would explain them. But there are also major differences, aren't there?
 
 [02:04:52] Maurice Cotterell:  
-You give me one.
+Do you give me one?
 
 [02:04:54] Art Bell:  
 You mean differences?
@@ -1044,7 +1044,7 @@ Okay, Art. I was told that I couldn't mention the author's name. However, Mauric
 Okay. Well, I'm sure there are many, Miriam, who would dispute what Maurice has said about the Holy Grail, but they ought to take the time, certainly, to look into it because it does sound like he's done his research. Dave in Kansas, you're on the air with Maurice.
 
 [02:20:25] Caller 16 (Dave):  
-Thank you, Art. First of all, I'd just make a comment and a question. First of all, Maurice, welcome back. Nine months is too long, and I certainly appreciate respect all the work that you've done. Referring to your book, "The Jesus, King Arthur," I'd like for you to maybe, if you could, speak about the temporary evacuation of the soul from the body and how it relates to the crucifixion.
+Thank you, Art. First of all, I'd just make a comment and a question. First of all, Maurice, welcome back. Nine months is too long, and I certainly appreciate and respect all the work that you've done. Referring to your book, "The Jesus, King Arthur," I'd like for you to maybe, if you could, speak about the temporary evacuation of the soul from the body and how it relates to the crucifixion.
 
 [02:20:54] Maurice Cotterell:  
 Well, the temporary evacuation of the soul from the body, out-of-body experiences, is used by some esoteric orders, namely the Freemasons. And when we reach, so we are told, when we reach a certain state of being, a very enlightened state of being, that the soul can leave the body, but it's connected to the body by a mythical, imaginary umbilical cord called a cable-tow. And as long as we, the cable-tow holds on to the soul, then souls of different people can go into another dimension and actually be together. And this is what was encoded in some of the pictures in Jesus, King Arthur, and the Journey of the Grail, the ones you mentioned. We see the cable-tow. We see how the soul can evacuate the body and come back, and we are told in the Bible that it's in the book of Ecclesiastes that this is a very dangerous practice because if the cable-tow ever breaks, then the soul would be cast adrift from the body and not be able to return.
