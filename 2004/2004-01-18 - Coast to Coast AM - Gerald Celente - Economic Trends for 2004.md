@@ -260,13 +260,13 @@ I wondered what you did with her because I've owned Shar-Peis for years, and I t
 She was a wonderful dog. It's just that we couldn't let her eat our house.
 
 [00:34:03] Caller 3:  
-Did you try to eat the cat too?
+Did she try to eat the cat too?
 
 [00:34:04] Art Bell:  
 No, no. Although given an opportunity, I'm sure it would have been tasty.
 
 [00:34:09] Caller 3:  
-They like to play with the cat. They play pretty rough with them. Another thing I called to just kind of throw at you. I'm a fundamental Baptist, and you, when you start talking about these UFOs and all this supposedly space aliens and all this kind of crap, it's supposed to shake us up and make us wonder about our religion and everything. I sure you already does. It's not supposed to, but it bothers me one bit. I wish we would have total disclosure.
+They like to play with the cat. They play pretty rough with them. Another thing I called to just kind of throw at you. I'm a fundamental Baptist, and you, when you start talking about these UFOs and all this supposedly space aliens and all this kind of crap, it's supposed to shake us up and make us wonder about our religion and everything. I sure you already does. It's not supposed to, but it bothers me one bit. I wish they would have total disclosure.
 
 [00:34:33] Art Bell:  
 Well, that's cool. I'm glad you feel that way, but I must tell you, many of your brethren do not share your view.
@@ -974,7 +974,7 @@ It is quite shockingly good, actually.
 Yeah.
 
 [01:20:01] Art Bell:  
-Yes, I've traveled pretty extensively in the.
+Yes, I've traveled pretty extensively in Europe.
 
 [01:20:04] Gerald Celente:  
 You know what it's like.
@@ -1016,7 +1016,7 @@ India. Oh, okay. Airline. How long have you been here? Well, I'm not here. Where
 That's right. And this is open markets. Again, so most say it's good, bad, right, wrong, indifferent. It's not the issue. These are the facts.
 
 [01:23:56] Art Bell:  
-And the telecommunications world is open up. So now it's so cheap. It's cheaper to pay someone in India to answer questions about your Windows problem, and you're talking to the other side of the world. It's cheaper to have that guy over there doing it.
+And the telecommunications world has opened up. So now it's so cheap. It's cheaper to pay someone in India to answer questions about your Windows problem, and you're talking to the other side of the world. It's cheaper to have that guy over there doing it.
 
 [01:24:09] Gerald Celente:  
 And how many people they have? They're looking at over a billion people. Yeah. You know? Yeah, they're dying to get a little job. The fifth O is online. 25% of the world gross product comes from raw material processing and manufacturing because of computer efficiencies, the B2B efficiencies. Right. That's driven down profits and has increased productivity remarkably. So when you put all these five O's together: overcapacity, overproduction, overpopulation, open market, and online. You have a United States of America where the standard of living you're not going to find. You're not going to find a better job than the one you had before. Your benefits and wages are going to decline.
@@ -1148,7 +1148,7 @@ Well, what we're saying is that there's going to be a market for people because 
 So, so real estate's a good thing to be in. Yeah, real estate. Land, God is not making any more of it. That's right. So, so there you are. Real estate will always be a good place to be.
 
 [01:35:35] Gerald Celente:  
-And we're very bullish on gold and have been for now. Trends Journal since nineteen, what, I think two thousand and one. That was our trend going.
+And we're very bullish on gold and have been from our Trends Journals since nineteen, what, I think two thousand and one. That was our trend going.
 
 [01:35:45] Art Bell:  
 Yeah, gold, and sure enough, gold has been living up to its rep during this time, hasn't it? It's been going right on.
@@ -1388,7 +1388,7 @@ You know, I say I always when I do lectures I say you know I'm blessed to be liv
 Well, I have done a lot of travel, as you mentioned earlier, and there are people in Europe that have perceptibly a better lifestyle than we do. Not as much crime to live with, by long shot, and you know, people in the United States. You tend to think of Europe in a very different way than the way it really is, and that applies to a lot of the world. But then again, there is also a true third world out there, and I am sure you are quite well aware of that.
 
 [01:54:34] Gerald Celente:  
-I am, and also as a trend analyst, when I look at the United States, this is also a first, second, and third world nation wrapped into one, and I am always very clear with that with clients that are selling product or wanted market product.
+I am, and also as a trend analyst, when I look at the United States, this is also a first, second, and third world nation wrapped into one, and I am always very clear with that with clients that are selling product or want to market product.
 
 [01:54:49] Art Bell:  
 What about people? What about people that have left the U.S.? Now, here's somebody asking, all the way from Moscow, what your opinion is on the growing number of American expatriates. Anybody who's been overseas has met up with a lot of fellow Americans. Many Americans that have just said, that's it. I'm leaving. I'm going to wherever you know. And they take up residence overseas and leave.
