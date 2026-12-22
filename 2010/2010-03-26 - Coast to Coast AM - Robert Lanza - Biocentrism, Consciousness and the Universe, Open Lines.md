@@ -823,7 +823,7 @@ Yes.
 Oh, it's me calling you from Youngstown. It's great to hear your voice again. You're part of the reason I used to-
 
 [02:08:15] Art Bell:  
-Great to be heard, sir. We've got a slight time delay because I am on the other side of the world. It's great to be heard.
+It's great to be heard, sir. We've got a slight time delay because I am on the other side of the world. It's great to be heard.
 
 [02:08:20] Caller 9:  
 Thank you.
@@ -1048,7 +1048,7 @@ Shucking around Atlanta.
 Oh, okay.
 
 [02:24:13] Caller 15 (Joe):  
-I've got a question. There's been a lot of scandal going on in the UN with the climate survey thing, right? I don't know all exact words. What's your opinion on that? Because I read your book, the global-
+I've got a question. There's been a lot of scandal going on in the UN with the climate survey thing, right? I don't know all exact words. What's your opinion on that? Because I read your book, the global- The Coming Global Superstorm.
 
 [02:24:29] Art Bell:  
 The Coming Global Superstorm.
