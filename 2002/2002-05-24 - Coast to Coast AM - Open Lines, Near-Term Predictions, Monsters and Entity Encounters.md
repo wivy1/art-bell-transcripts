@@ -2470,4 +2470,4 @@ Thank you. Good night.
 That's the way to do it. All right. Here's the song that Crystal Gayle sang for me. From the high desert, good night.
 
 [02:44:41] Art Bell:  
-Well, we finally got the whole thing in. All right, good night, everybody. Once again, and listen, next week, beginning of the week, we've got a guest coming on, and the subject is anti-gravity. He believes he stumbled into it, invented it. Coming up. Good night.
+Well, we finally got the whole thing in. All right, good night, everybody, once again. And listen, next week, beginning of the week, we've got a guest coming on, and the subject is anti-gravity. He believes he stumbled into it, invented it. Coming up. Good night.
