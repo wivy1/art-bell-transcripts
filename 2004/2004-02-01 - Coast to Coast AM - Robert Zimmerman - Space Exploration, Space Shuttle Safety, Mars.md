@@ -122,7 +122,7 @@ I watch the Weather Channel all the time.
 Yeah, it's really.
 
 [00:15:33] Caller 3:  
-I've never seen the way they're promoting it now.
+And I've never seen the way they're promoting it now.
 
 [00:15:36] Art Bell:  
 Yeah. What did they say?
@@ -2321,7 +2321,7 @@ How are you doing? Good morning. Yes. Mr. Zimmerman, how are you doing?
 Oh, I'm doing great.
 
 [02:41:39] Caller 18:  
-First of all, I want to appreciate. I want to tell you, I really love your show. First time I talked to you, sir. I'm please keep it up.
+First of all, I want to appreciate. I want to tell you, I really love your show. It's the first time I talked to you, sir, and please keep it up.
 
 [02:41:46] Art Bell:  
 Thank you.

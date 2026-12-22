@@ -11,7 +11,7 @@ Now, David John Oates is an interesting fellow. He's an Australian. He has, you 
 Yeah, I think it's a fair statement. Certainly, it far surpasses the lie detector as far as I'm concerned, which will only give an indication of truth or error. Reverse speech will give you your own words in your own voice in great detail. So, sure, yeah, I think as far it's certainly the most advanced form of lie detection and personality analysis technology that is currently available.
 
 [00:01:11] Art Bell:  
-All right. Well, the I'm sitting here speaking to you normally in forward speech right now.
+All right. Well, I'm sitting here speaking to you normally in forward speech right now.
 
 [00:01:18] David John Oates:  
 Right.
@@ -518,7 +518,7 @@ I mean, I don't. You know, it's pretty well blatant. Speak for itself. Make her 
 All right, I think there is some indication that our president feels that oral sex does not constitute the kind of breach that regular intercourse would. Is there any indication of that in reversals?
 
 [00:30:45] David John Oates:  
-That I've seen so far. I've still got a lot more analysis to do with this. This is clearly a reference to oral sex.
+Not that I've seen so far. I've still got a lot more analysis to do with this. This is clearly a reference to oral sex.
 
 [00:30:54] Art Bell:  
 Sure.
