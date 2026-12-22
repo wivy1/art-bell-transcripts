@@ -199,7 +199,7 @@ Until after this experience.
 Huh.
 
 [00:13:50] Caller 3 (Glenn):  
-And out in the marsh, I'm sitting down, and out in the marsh, I hear some dog tags. You know, and they clanking together. And I didn't think much of it. I thought a dog's out there just goofing off. And as I sat there, the chains just started coming closer. The tags, you know, they were clinking and clanking, and started coming closer. So I'm thinking a dog's on its way, and no big deal, no need for alarm. And as my ears, I couldn't really see. To my left was a creek that came out of a pipe that came under the property and it wrapped around in front of me. About a ten, twelve yard drop to the creek. The creek's ten yards, then the sandbank on the other side, and then a bunch of marshy type small trees. And then you could see maybe ten, twenty yards past the creek. Here come those clanking sounds coming closer and closer, and my ears were telling me that that should be visible soon. Should be coming into my range.
+And out in the marsh, I'm sitting down, and out in the marsh, I hear some dog tags. You know, and they clanking together. And I didn't think much of it. I thought a dog's out there just goofing off. And as I sat there, the chains just started coming closer. The tags, you know, they were clinking and clanking, and started coming closer. So I'm thinking a dog's on its way, and no big deal, no need for alarm. And as my ears, I couldn't really see. To my left was a creek that came out of a pipe that came under the property and it wrapped around in front of me. About a ten, twelve yard drop to the creek. The creek's ten yards, then the sandbank on the other side, and then a bunch of marshy type small trees. And then you could see maybe ten, twenty yards past the creek. Here come those clanking sounds coming closer and closer, and my ears were telling me that that should be visible soon. It should be coming into my range.
 
 [00:14:45] Art Bell:  
 I ought to be seeing whatever this is. Yes.
@@ -316,7 +316,7 @@ Yeah.
 You know, this is like 2 miles, and my mom and dad. I came home sweating and huffing, and my parents kind of looked at me odd. And you know, I was always I was a good raised yes sir no sir yes ma'am no ma'am Catholic boy, and I was in almost shock, and I couldn't explain to them what had happened. I didn't dare; they would have committed me. You know, they would have sent me. They would have sent me to private school, or something.
 
 [00:18:55] Art Bell:  
-You've kept this to yourself ever since.
+So you've kept this to yourself ever since?
 
 [00:18:58] Caller 3 (Glenn):  
 I've told one person in my life,
@@ -505,7 +505,7 @@ Calling from Arizona.
 All right.
 
 [00:27:06] Caller 5 (Dana):  
-Thanks to Clear Channel and KFYI, your signal's coming in loud and strong over. That's Halloween Eve tonight.
+Thanks to Clear Channel and KFYI, your signal's coming in loud and strong over this Halloween Eve tonight.
 
 [00:27:12] Art Bell:  
 Way to rock with a promo. So, you have a story for us?
@@ -607,7 +607,7 @@ We took the casket. We took the casket and put it over at Doug's house and kind 
 Yes.
 
 [00:31:13] Caller 5 (Dana):  
-Many years have gone by. The casket's been used for haunted houses. It's been used for spook alleys every Halloween, but nobody really knows the true story of what happened and how it came to be. In one year, the Emerson School was doing a haunted house, and they had wanted to use the casket for their haunted house, and somehow I had gotten volunteered to have to lay in it dressed as a vampire, and I could only take about an hour of it because it just creaked me out just being in that casket. So whatever happened, but through all these years, there's always been three questions in my mind, Art: that what could it have been? Was it damnation, resurrection, or just grave robbers?
+Many years have gone by. The casket's been used for haunted houses. It's been used for spook alleys every Halloween, but nobody really knows the true story of what happened and how it came to be. And one year, the Emerson School was doing a haunted house, and they had wanted to use the casket for their haunted house, and somehow I had gotten volunteered to have to lay in it dressed as a vampire, and I could only take about an hour of it because it just creaked me out just being in that casket. So whatever happened, but through all these years, there's always been three questions in my mind, Art: that what could it have been? Was it damnation, resurrection, or just grave robbers?
 
 [00:31:53] Art Bell:  
 God, I don't know, but that's one hell of a story. Thank you very much. A burned-out casket, finder's keepers, as it relates to caskets. Can you imagine? Still all warm, as if I don't know it sprang from the dirt or something, all by itself, and the occupant gone, Nothing but heat left. Finders keepers. God, only kids, huh? Hi, you're on the air, Ghost to Ghost '05. Welcome.
@@ -631,7 +631,7 @@ Well, it's Ivy, and I'm Phoenix, Arizona.
 Okay, Ivy, what's up?
 
 [00:32:39] Caller 6 (Ivy):  
-Okay. Well, you asked for some somebody to send you email on ghost stories. I've had several ghostly experiences.
+Okay. Well, you asked for some somebody to send you an email on ghost stories. I've had several ghostly experiences.
 
 [00:32:49] Art Bell:  
 All right. Well, we only have time for the scariest of them all.
@@ -1078,7 +1078,7 @@ No, we got the heck out. We ran like crazy.
 Yeah, that's right. That's what I did too.
 
 [01:01:09] Caller 11 (Keith):  
-The car was maybe about fifty, sixty yards from the building, and we got there. And I'm fumbling through my keys, is like a horror movie, like you know. And I'm like, stop, stop! You know, got to get in the car. Got to calm down. And we sat there by the car, and we could still hear all the doors in the building opening and slamming by themselves.
+The car was maybe about fifty, sixty yards from the building, and we got there. And I'm fumbling through my keys. It's like a horror movie, like you know. And I'm like, stop, stop! You know, got to get in the car. Got to calm down. And we sat there by the car, and we could still hear all the doors in the building opening and slamming by themselves.
 
 [01:01:27] Art Bell:  
 That'd do it for me.
@@ -1780,7 +1780,7 @@ Good. I'm glad you're back.
 Well, thank you.
 
 [01:40:04] Caller 20 (Michael):  
-In 1977, actually, I had just rented a lovely little, cozy little duplex, half of a duplex in Portland's West Hills, and about the third night that I was there, just settling in, first I sensed this entity behind me as I walked into, I was going in and out of my little place, and it was evening, and I sensed first, and I figured, well, maybe you know, maybe I'm wrong about this. I sensed a very tall being, and I actually turned around and I addressed him, and it was a male. I knew somehow was a male, and I said and I greeted him and told him I was no harm, I would be no harm to him, and he was welcome in my home.
+In 1977, actually, I had just rented a lovely little, cozy little duplex, half of a duplex in Portland's West Hills, and about the third night that I was there, just settling in, first I sensed this entity behind me as I walked into, I was going in and out of my little place, and it was evening, and I sensed first, and I figured, well, maybe you know, maybe I'm wrong about this. I sensed a very tall being, and I actually turned around and I addressed him, and it was a male. I knew somehow it was a male, and I said and I greeted him and told him I was no harm, I would be no harm to him, and he was welcome in my home.
 
 [01:40:51] Art Bell:  
 Do you mean sensed in the, you know, in the sense that you know somebody's in the room with you, or -
