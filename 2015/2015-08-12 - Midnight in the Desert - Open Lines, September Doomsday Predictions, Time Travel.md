@@ -120,7 +120,7 @@ It was, but Thirdphaseofmoon describes old Hawaiian legend, and that is when the
 I see. Well, okay. I'll tell you what.
 
 [00:17:30] Caller 1:  
-We shared this new video that just came in last night, and it looks-I think it just blow the audience away when they got to look at this.
+We shared this new video that just came in last night, and it looks-I think it just blowed the audience away when they got to look at this.
 
 [00:17:39] Art Bell:  
 Okay, I'll tell you what. You get that one to Art, and then next time you call, I'll put you on with Art.
