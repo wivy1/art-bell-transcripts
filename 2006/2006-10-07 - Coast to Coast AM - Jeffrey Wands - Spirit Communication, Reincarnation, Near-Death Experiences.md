@@ -1414,10 +1414,10 @@ In other words, quiet the mind.
 Very much so.
 
 [02:16:29] Art Bell:  
-Got it. West of the Rockies, you're on the air with Jeffrey Wands. Hi.
+Got it. West of the Rockies, you're on the air with Jeffrey Wands.
 
-[02:16:34] Caller 16:  
-Hi, Art.
+[02:16:33] Caller 16:  
+Hi. Hi, Art.
 
 [02:16:35] Art Bell:  
 Yes.
@@ -1636,10 +1636,10 @@ Yes, my question for Jeff is: I'm a 47-year-old male, and I suffer from manic de
 Well, I mean, I would say to you, just based on my experiences from that point. I mean, it would be repeating again. I mean, it sounds that I really feel for you that you'd be going through all these things, but in that aspect, if you've moved towards turning your life around and you've moved towards, you know, working through that, you've already been through hell and back.
 
 [02:28:29] Art Bell:  
-Yeah, I certainly sympathize with that person very much. So, wild card line, you're on the air with Jeffrey Wands. Hello,
+Yeah, I certainly sympathize with that person very much. So, wild card line, you're on the air with Jeffrey Wands.
 
-[02:28:38] Caller 21 (Judy):  
-Am I talking?
+[02:28:37] Caller 21 (Judy):  
+Hello. Am I talking?
 
 [02:28:40] Art Bell:  
 You're talking.

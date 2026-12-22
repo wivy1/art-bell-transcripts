@@ -192,7 +192,7 @@ I am not going to do what you tell me to do. This is not a spelling bee, Mister 
 All right.
 
 [00:14:55] J.C. Webster III:  
-Spiritual combat.
+This is spiritual combat.
 
 [00:14:56] Art Bell:  
 Global warming is a very important topic to me, so let's hear it. What exactly?
@@ -483,7 +483,7 @@ And you don't join in on that. I take it.
 I hate homosexuals. Is that clear?
 
 [00:23:42] Art Bell:  
-All right, yeah, it's clear. First-time caller line, you're on the air with J.C.
+All right, yeah, that's clear. First-time caller line, you're on the air with J.C.
 
 [00:23:45] Caller 1 (Adam):  
 Hello, it's me.
@@ -1047,7 +1047,7 @@ You know what? Grow up. Get back in your kitchen and get off the phone.
 Get off my back, little man.
 
 [00:33:47] J.C. Webster III:  
-Little man, who you calling a little man?
+Little man, who are you calling a little man?
 
 [00:33:49] Caller 6:  
 You. You're lucky I'm even calling you, little man.
@@ -1805,7 +1805,7 @@ That would indeed be the sun.
 And the report was made by the Astronomical League at the ALConExpo 2005. They had a conference in Kansas City just last week.
 
 [01:12:18] Art Bell:  
-Okay, maybe you'd like to. I mean, clearly, I've felt for some time that our climate is in the midst of a very quick change. By our standards, I mean human beings. I think are not supposed to see changes in the climate that occur over millions of years, and yet a lot of people are beginning to notice a real change in climate. Do you believe there is justification in that?
+Okay, maybe you'd like to. I mean, clearly, I've felt for some time that our climate is in the midst of a very quick change. By our standards, I mean human beings. I think are not supposed to see changes in the climate. They occur over millions of years, and yet a lot of people are beginning to notice a real change in climate. Do you believe there is justification in that?
 
 [01:12:43] Charles Shults III:  
 Well, yes. You know, we haven't kept good records over the last two thousand or four thousand years, so it would be difficult for us to say with great precision just how much change there was. But think about the case of Greenland
@@ -1994,10 +1994,10 @@ So there's an organism being named after you.
 An organism. I'm honored. Is that me in the middle of that rock up there?
 
 [01:21:28] Charles Shults III:  
-It's got that little starfish pattern. I knew that you would recognize it right away, and I thought that that'd be something interesting.
+It's got that little starfish pattern. I knew that you would recognize it right away, but I thought that that'd be something interesting.
 
 [01:21:35] Art Bell:  
-A little stick knee. Okay. Well, all right. So you have concluded basically that there was or is, but was at least was life on Mars.
+A little stick me. Okay. Well, all right. So you have concluded basically that there was or is, but was at least was life on Mars.
 
 [01:21:47] Charles Shults III:  
 That's correct.
