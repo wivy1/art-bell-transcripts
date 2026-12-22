@@ -2551,7 +2551,7 @@ That's the whole thing, and I couldn't agree with you more. And I hope that this
 we'll have to take it as to what it is.
 
 [02:38:39] Art Bell:  
-That's up. That's up to Bugs. That's right. If Bugs decides he wants to trust you with this information, brother, it'll be on the way to you. Believe me. West of the Rockies, you're on the air with Robert W. Morgan and Art Bell. Hi. Oh no, I'm sorry, I didn't push that damn button. Sticks west of the Rockies with a sticking button. You're on the air, huh?
+That's up. That's up to Bugs. That's right. If Bugs decides he wants to trust you with this information, brother, it'll be on the way to you. Believe me. West of the Rockies, you're on the air with Robert W. Morgan and Art Bell. Hi. Oh no, I'm sorry, I didn't push that damn button. Sticks west of the Rockies with a sticking button. You're on the air. Hi.
 
 [02:38:59] Caller 13:  
 Ah, you got me now.
