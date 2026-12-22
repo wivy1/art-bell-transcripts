@@ -183,7 +183,7 @@ Yes.
 [00:28:22] Caller 2 (Nicole):  
 Okay. Hello, Mr. Hoagland. Good morning.
 
-Yes. Good morning. First time I've gotten to speak to you, and I'm really honored. I wanted to ask you three things, and I'll do it real quick because I know there's a lot of people that want to talk to you. But are you know last night when you I wanted to let you know that I really admire you because last night you went in defense of Richard C. Hoagland, and I think that's wonderful.
+Yes. Good morning. First time I've gotten to speak to you, and I'm really honored. I wanted to ask you three things, and I'll do it real quick because I know there's a lot of people that want to talk to you. But Art, you know last night when you I wanted to let you know that I really admire you because last night you went in defense of Richard C. Hoagland, and I think that's wonderful.
 
 [00:28:47] Art Bell:  
 Well, look, it's a defense of the truth as much as I like Richard.
@@ -324,7 +324,7 @@ Hi, Art. Hi, Mister Hoagland. This is Mike calling from well, it's California.
 Hi, Mike.
 
 [00:40:40] Caller 4 (Mike):  
-I must say it's truly a pleasure to speak with both of you. I wanted to bring up a couple things that were talked about last night regarding the cynicism.
+I must say it's truly a pleasure to speak with both of you. I wanted to bring up a couple of things that were talked about last night regarding the cynicism.
 
 [00:40:49] Art Bell:  
 Yes.
@@ -996,7 +996,7 @@ Oh, before we do that, we have to read Mr. James' letter.
 Oh, quite, quite. Remember, right?
 
 [01:35:37] Richard C. Hoagland:  
-Go ahead. You know, part of the problem we've had over the years in doing the show is when we come to a break, sometimes we don't pick up where we left off. And I've gotten a few faxes, so I'm trying to be assiduous about that. Okay. This is from Mark James, Dateline Today. Dear Mr. Rosenthal, your article of five thirteen ninety seven titled " NASA Bops Hale-Bopp Plot Theory is a classic example of irresponsible journalism at its finest. Did you bother to research all the facts, or is this simply a case of sloppy reporting? Or could it have been that you did all the background work on this topic and chose to print your own slanted and biased coverage of the story? Remember, this person doesn't know what we now know via Lindsey. I get the impression from your article that you accept whatever NASA says without question, and you regard Richard C. Hoagland, despite his impressive credentials, as a quote lecturer not worthy of credibility. Did you even attempt to speak with Mr. Hoagland? Also, why was there no mention of Dr. Tom Van Flandern, whose scientific model on the exploded planet theory is the major reason behind the demands for close-up Hubble images of Hale-Bopp. Yes, NASA did use Hubble to image Hale-Bopp when it was quite some distance from Earth, but not so, at least to my knowledge, during its closest passage to us.
+Go ahead. You know, part of the problem we've had over the years in doing this show is when we come to a break, sometimes we don't pick up where we left off. And I've gotten a few faxes, so I'm trying to be assiduous about that. Okay. This is from Mark James, Dateline Today. Dear Mr. Rosenthal, your article of five thirteen ninety seven titled " NASA Bops Hale-Bopp Plot Theory is a classic example of irresponsible journalism at its finest. Did you bother to research all the facts, or is this simply a case of sloppy reporting? Or could it have been that you did all the background work on this topic and chose to print your own slanted and biased coverage of the story? Remember, this person doesn't know what we now know via Lindsey. I get the impression from your article that you accept whatever NASA says without question, and you regard Richard C. Hoagland, despite his impressive credentials, as a quote lecturer not worthy of credibility. Did you even attempt to speak with Mr. Hoagland? Also, why was there no mention of Dr. Tom Van Flandern, whose scientific model on the exploded planet theory is the major reason behind the demands for close-up Hubble images of Hale-Bopp. Yes, NASA did use Hubble to image Hale-Bopp when it was quite some distance from Earth, but not so, at least to my knowledge, during its closest passage to us.
 
 [01:37:02] Art Bell:  
 Right.
