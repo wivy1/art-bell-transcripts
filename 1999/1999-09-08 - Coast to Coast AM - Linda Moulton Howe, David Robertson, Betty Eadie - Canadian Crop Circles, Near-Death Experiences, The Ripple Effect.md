@@ -836,7 +836,7 @@ I'm sure that many people have. The fact is, as they explained to me, that we ar
 Are you saying that, okay, there is reincarnation, but you think it's far less than automatic that you come back to Earth?
 
 [01:38:23] Betty Eadie:  
-Yes. Actually, they explained it to me that reincarnation is not as we think it to be. That you know, many people say claim that they are well, say Cleopatra, and I know years back, I had a psychic who told me that I was Mary, Queen of Scots. I believed that. I believed it with all my heart because I wanted to believe that I had existed before, and not only that, but there was a part of me that actually experienced the smells of being inside of a castle and the loneliness, and I could feel this woman about me. When I had my experience, and I was, I actually inquired about reincarnation, and I was told that cells have memories. Every cell on the human body has memories of everything that has ever existed, and so it would be easy for my cells to recall and experience someone like Mary, Queen of Scots. And you know, just a couple of years back, I remember the, oh, the first lady, Clinton's wife. I can't remember her name.
+Yes. Actually, they explained it to me that reincarnation is not as we think it to be. That you know, many people say claim that they are well, say Cleopatra, and I know years, years back, I had a psychic who told me that I was Mary, Queen of Scots. I believed that. I believed it with all my heart because I wanted to believe that I had existed before, and not only that, but there was a part of me that actually experienced the smells of being inside of a castle and the loneliness, and I could feel this woman about me. When I had my experience, and I was, I actually inquired about reincarnation, and I was told that cells have memories. Every cell on the human body has memories of everything that has ever existed, and so it would be easy for my cells to recall and experience someone like Mary, Queen of Scots. And you know, just a couple of years back, I remember the, oh, the first lady, Clinton's wife. I can't remember her name.
 
 [01:39:40] Art Bell:  
 Hillary.
@@ -1214,7 +1214,7 @@ I am not afraid of anything, and the reason I do not fear death is because it wo
 Well, that was going to, of course, be my next question. Yeah, your family would be very concerned, I would think, if you express that view to them.
 
 [02:03:06] Betty Eadie:  
-Well, not just to them. They ask me not to say it when I'm on tour, because they said there are freaks out there.
+Well, not just to them. They asked me not to say it when I'm on tour, because they said there are freaks out there.
 
 [02:03:14] Art Bell:  
 Yep, there are.
@@ -2251,7 +2251,7 @@ I'll hold.
 I think. All right, good. You stay right where you are and I will try and bring up - here it is - what I had in mind to sort of move out of this half hour with. I'm Art Bell. My guest is Betty Eadie, and her latest book is The Ripple Effect. You should go pick it up and read it.
 
 [03:19:43] Art Bell:  
-And once again, going into final segment, here is Betty Eadie. How are you holding up, Betty?
+And once again, going into the final segment, here is Betty Eadie. How are you holding up, Betty?
 
 [03:19:47] Betty Eadie:  
 Actually, I'm doing quite well, thank you.
