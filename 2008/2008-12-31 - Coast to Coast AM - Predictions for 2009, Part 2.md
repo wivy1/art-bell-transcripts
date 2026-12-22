@@ -589,7 +589,7 @@ Well, the beginning of the no, the beginning of the end of the Mayan calendar. I
 I know. Okay, I see what you're saying. I would probably, if I would probably predict probably somewhere around February that this will start taking place, and I think there'll be rumors, and then it will start escalating there.
 
 [00:32:20] Art Bell:  
-Okay, got it. Thank you very much. I'm still going to call it the beginning of the end of Mayan calendar. In other words, the events foretold or rumored to be occurring toward the end of the Mayan calendar begin. Beginning of the end, right? Okay. Let's go to west of the Rockies. You're on the air. Hi.
+Okay, got it. Thank you very much. I'm still going to call it the beginning of the end of Mayan calendar. In other words, the events foretold or rumored to be occurring toward the end of the Mayan calendar. Again, beginning of the end, right? Okay. Let's go to west of the Rockies. You're on the air. Hi.
 
 [00:32:40] Caller 12:  
 Yeah, is this Art Bell?

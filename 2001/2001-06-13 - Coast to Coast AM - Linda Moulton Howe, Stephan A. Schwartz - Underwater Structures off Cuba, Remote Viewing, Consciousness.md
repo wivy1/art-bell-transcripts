@@ -19,7 +19,7 @@ Hi, Art.
 Hi.
 
 [00:04:33] Linda Moulton Howe:  
-Well, when I reported last month on Coast about the Cuba discovery, I had an interview with Barbara Moffet, director of plans and programs at the National Geographic Society in Washington, who confirmed that the society was aware of the deep water mystery off the western tip of Cuba. She said the Geographic was communicating with Paulina Zelitsky and her husband Paul Weinzweig, partners in Canada's Advanced Digital Communications Company known as ADC. Last month, National Geographic was trying to decide whether to help fund a dive in a remotely operated vehicle that would have cameras to see what is down there. Today, I talked again with Barbara Moffet, and she confirmed that National Geographic has now made an official agreement for exclusive magazine coverage.
+Well, when I reported last month on Coast about the Cuba discovery, I had an interview with Barbara Moffet, director of plans and programs at the National Geographic Society in Washington, who confirmed that the society was aware of the deep water mystery off the western tip of Cuba. She said that Geographic was communicating with Paulina Zelitsky and her husband Paul Weinzweig, partners in Canada's Advanced Digital Communications Company known as ADC. Last month, National Geographic was trying to decide whether to help fund a dive in a remotely operated vehicle that would have cameras to see what is down there. Today, I talked again with Barbara Moffet, and she confirmed that National Geographic has now made an official agreement for exclusive magazine coverage.
 
 [00:05:26] Art Bell:  
 Really, Linda? Before we proceed, maybe just let's assume that some listeners don't know what we're talking about. Can you fill them in on what is claimed to have been found below the waters of Cuba, almost a half mile down? Can you?
@@ -1156,7 +1156,7 @@ Last but not least, I don't know if you're familiar with the writings of H.P. Lo
 To some degree, yes.
 
 [02:10:19] Caller 1 (Stephan):  
-I just reading a short story of his a few weeks ago, and just rang a bell, story about sunken city and elder gods dwelling at the bottom of the ocean, and all sorts of nasty things ensuing. I thought, you know, well, is this thing 2,200 feet under the water for a reason? And are we better off? We should leave it.
+I was just reading a short story of his a few weeks ago, and just rang a bell, story about sunken city and elder gods dwelling at the bottom of the ocean, and all sorts of nasty things ensuing. I thought, you know, well, is this thing 2,200 feet under the water for a reason? And are we better off? We should leave it.
 
 [02:10:42] Art Bell:  
 There are some things better not known, right?
@@ -2497,7 +2497,7 @@ Just the way the craft is behaved.
 Right, the way it looked, the appearance.
 
 [03:02:11] Art Bell:  
-You saw something. I appreciate your call. Thank you. I suppose, as I said, the shadow people would need a way to get around. I just don't know what to do with this topic. You know, we've heard from Ed Dames. We've heard from others. Ed says they are shadows of ghosts. The reports won't quit. The story won't quit. More and more people are seeing these things. I have no idea what other than to continue to monitor the situation, and I suppose be the focal point for these reports. I don't know what else to do. First time caller line. You're on the air. Hello.
+You saw something. I appreciate your call. Thank you. I suppose, as I said, the shadow people would need a way to get around. I just don't know what to do with this topic. You know, we've heard from Ed Dames. We've heard from others. Ed says they are shadows of ghosts. Their reports won't quit. The story won't quit. More and more people are seeing these things. I have no idea what other than to continue to monitor the situation, and I suppose be the focal point for these reports. I don't know what else to do. First time caller line. You're on the air. Hello.
 
 [03:02:49] Caller 16 (Mike):  
 Hi. Hi. Mike.
