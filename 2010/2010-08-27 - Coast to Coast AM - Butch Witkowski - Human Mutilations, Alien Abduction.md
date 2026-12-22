@@ -774,7 +774,13 @@ Hello, Art Bell. It's fun to speak with you. You're such a legend, and I have a 
 I was terrible. Your phone is fading away. You need to get closer to the base.
 
 [01:46:45] Caller 2 (Christian):  
-Oh, hello. Yes, I saw the film *The Fourth Kind*, and when I came home, it scared me to death. I couldn't sleep all night, and I want and it seems now it's like what you're saying about these mutilations that there probably actually is truth to that film that really in a way E.T. is not cute and cuddly and friendly and intellectual, but it sounds like that in a way we need to be very fearful, and it's just like that's I kind of find that very very disturbing. And again, it was a pleasure to talk to you. I mean, Art Bell, you're such a legend, and I wish you well. And I just want to say thank you for this show because the way the government has controlled the media now, you're probably one of the very few outlets where there's actually the freedom of speech is still alive and well. And we need to, you know, especially UFOs. I mean, this is a very important topic that the government is covering up since 1947. But I'd like to know kind of how you feel about what I said about really is this the intellectuals? I mean, or the extraterrestrials? It's something to really be. I think for humanity, do we really need to be fearful of this? And again, thank you for your time. And it was a pleasure talking to you guys, especially you, Art. All the best to you.
+Oh, hello.
+
+[01:46:47] Art Bell:  
+Yes.
+
+[01:46:47] Caller 2 (Christian):  
+I saw the film *The Fourth Kind*, and when I came home, it scared me to death. I couldn't sleep all night, and I want and it seems now it's like what you're saying about these mutilations that there probably actually is truth to that film that really in a way E.T. is not cute and cuddly and friendly and intellectual, but it sounds like that in a way we need to be very fearful, and it's just like that's I kind of find that very very disturbing. And again, it was a pleasure to talk to you. I mean, Art Bell, you're such a legend, and I wish you well. And I just want to say thank you for this show because the way the government has controlled the media now, you're probably one of the very few outlets where there's actually the freedom of speech is still alive and well. And we need to, you know, especially UFOs. I mean, this is a very important topic that the government is covering up since 1947. But I'd like to know kind of how you feel about what I said about really is this the intellectuals? I mean, or the extraterrestrials? It's something to really be. I think for humanity, do we really need to be fearful of this? And again, thank you for your time. And it was a pleasure talking to you guys, especially you, Art. All the best to you.
 
 [01:47:58] Art Bell:  
 Take care. And enough with the legend stuff. It sounds so postmortem. So Butch, again, you want to take a pass at that one?
