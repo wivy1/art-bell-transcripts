@@ -755,7 +755,7 @@ Oh, really?
 It has resulted in really, really nice EVP.
 
 [00:52:09] Art Bell:  
-Oh, wow! What a surprise tonight! I have no idea this would lay in wait for me. So, so...
+Oh, wow! What a surprise tonight! I have no idea this will lay in wait for me. So, so...
 
 [00:52:16] Barbara McBeath:  
 Well, it was a surprise to us too.
@@ -1385,7 +1385,7 @@ That's correct. You can spend as much or as little money on this as you want, an
 Does that include the newer digital hard drive format?
 
 [01:28:56] Brendan Cook:  
-Yeah, I mean, literally, it's all virtually the same. You do it pretty much the same way. The biggest thing we can tell people is if you are using magnetic tape, to always use brand new tapes, and to talk to them like they're regular people. Don't go.
+Yeah, I mean, literally, it's all virtually the same. You do it pretty much the same way. The biggest thing we can tell people is if you are using magnetic tape, to always use brand new tape, and to talk to them like they're regular people. Don't go.
 
 [01:29:13] Art Bell:  
 I'm sorry. In other words, talk to a ghost as though it's alive.
