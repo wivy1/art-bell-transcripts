@@ -468,7 +468,13 @@ The producers are right.
 But you know, the producers are picking and choosing. They're cherry picking their science.
 
 [00:53:22] Art Bell:  
-Well, that's producers for you. Anyway, it was interesting. We shall see. Boy, what a rare find! And I can't ask you any questions without getting in trouble. All right, fine. Let's move on. As I said, in contact, she looks up. What a great waste it would be. I mean, we can see. I don't know. I don't know actually how many stars the eye can see on a good clear night, but many. And there's billions up there, and then probably planets we now know going around those stars. And so I think it's right that the average human being look up at night and imagine there is life up there because it seems logical, and if not, Peter, why not?
+Well, that's producers for you.
+
+[00:53:25] Peter Ward:  
+Anyway, it was interesting.
+
+[00:53:27] Art Bell:  
+We shall see. Boy, what a rare find! And I can't ask you any questions without getting in trouble. All right, fine. Let's move on. As I said, in contact, she looks up. What a great waste it would be. I mean, we can see. I don't know. I don't know actually how many stars the eye can see on a good clear night, but many. And there's billions up there, and then probably planets we now know going around those stars. And so I think it's right that the average human being look up at night and imagine there is life up there because it seems logical, and if not, Peter, why not?
 
 [00:54:04] Peter Ward:  
 I totally agree. I think life is almost everywhere, and this is one of the points of our book. We say that life isn't rare. Microbial life is probably very easy to build, but our point is that almost no planet, very few planets, get enough time, and you need time for evolution to work to build intelligence. Intelligence, I think, is going to be a really rare deal, and the other aspect we were coming at-we're trying to really refute Carl Sagan, and much of the book, although dedicated to him, is kind of a backslap. And I can say this now: Sagan had the view that if you look outside at the stars, you're going to see inevitably some of those stars will have intelligence because his estimate was there are more than a million intelligent species in the Milky Way. That means you or I looking out, you've got to see them. This is a pretty interesting estimate, and it's based on a whole number of scientific aspects, which are much better known now than were known when Sagan made that estimate. And if there were ten more intelligences in the Milky Way, I'd be happy. But that's 500 billion stars, Art. So I think my sense is that we're not particularly alone, but we may be so geographically separated that in fact we are alone.
