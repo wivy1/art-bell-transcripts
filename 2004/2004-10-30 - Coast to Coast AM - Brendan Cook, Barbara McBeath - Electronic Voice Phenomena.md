@@ -940,8 +940,11 @@ But you absolutely don't get an overwhelming amount of that, do you?
 [00:58:07] Barbara McBeath:  
 No.
 
-[00:58:08] Art Bell:  
-No, no, we don't. See, that's very worrisome.
+[00:58:08] Brendan Cook:  
+No, no, we don't.
+
+[00:58:09] Art Bell:  
+See, that's very worrisome.
 
 [00:58:10] Barbara McBeath:  
 It's really really non-existent.
