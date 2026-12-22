@@ -86,7 +86,7 @@ It's fluorescing. If I look overhead a little while ago, there were streamers th
 Actually, it is, yeah.
 
 [00:02:57] Richard C. Hoagland:  
-This is electrons and protons spiraling around the magnetic lines of force of the Earth. The magnetic field of the Earth is being hit by these enormous storms of particles, and it's ringing like a bell. And then it's cascading down into the atmosphere, and you're seeing the colors are caused by various emissions from the various elements, nitrogen and oxygen, things like that. And it comes and goes, comes in waves, and the waves are moving from west to east. We're in New Mexico. We're just now opposite the sun. It's midnight.
+This is electrons and protons spiraling around the magnetic lines of force of the Earth. The magnetic field of the Earth is being hit by these enormous storms of particles, and it's ringing like a bell. And then it's cascading down into the atmosphere, and you're seeing the colors are caused by various emissions from the various elements, nitrogen and oxygen, things like that. And it comes and goes, comes in waves, and the waves are moving from west to east. In New Mexico, we're just now opposite the sun. It's midnight.
 
 [00:03:28] Art Bell:  
 Now, Richard, isn't that interesting? I watched one move from the east to the west.

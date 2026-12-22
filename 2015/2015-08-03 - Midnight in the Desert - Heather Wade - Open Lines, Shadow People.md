@@ -424,7 +424,7 @@ Getting rid of it, part of it, I want to hear right away.
 Okay. Well, it's kind of like getting out of sleep paralysis. You know, the harder you fight it, the worse it gets. You have to relax and let go of the fear, and it's kind of the same thing with these things.
 
 [00:43:09] Art Bell:  
-Right. So how do you do that? How do you get rid of fear? I mean, when you see something that is pretty much not of this world, I mean, you can see through it, and you can see other parts of the room, right? It's just a figure. I don't know how you conquer that fear because it's just abnormally-
+Right. So how do you do that? How do you get rid of fear? I mean, when you see something that is pretty much not of this world, I mean, you can see through it, and you can see other parts of the room, right? It's just a figure. I don't know how you conquer that fear because it's just abnormal.
 
 [00:43:29] Caller 4:  
 What I did was the first time I saw the thing, it scared me to death. I mean, and I'm a fairly rational person, and I looked at this thing. I didn't blink, I didn't look away because I assume it was one of those things where, you know, my mind was mistaking shadows and making a shape that wasn't really there, like a coat rack looks like a guy standing there. Anyway, it wasn't that, and I never looked away from it. And the thing was standing in a stairwell, and it just kind of tipped back. And you know, I got up, I turned all the lights, I got a gun, I freaked out. Next day, I was telling a buddy at work about it, and I never heard tell of a shadow person my entire life. And I was describing it to him, and he said, "You know, that's a real thing. You could look it up on the internet. People have seen these things." So I went home and looked it up. I thought, well, this is horrible. So the more research I did, I never found anybody that got hurt by one. There was never, you know, nobody was sent to a hospital by a shadow person. So I was resolved that the next time I saw one, I was going to do the same thing I did with sleep paralysis. It didn't hurt me the first time I saw it. I'm just going to assume it's not going to hurt me the second time I see it. I'm going to relax.
@@ -1084,7 +1084,7 @@ I know.
 Not good, but you know, but you can practice it. You can surround yourself with white light. You can, any negative coming your way, return to sender.
 
 [01:17:06] Art Bell:  
-Yeah, I mean, the only white light I want to see is the tail end of a stinger missile headed toward them. I appreciate your efforts. Anyway, I'll give it a try. And listen, if white light works, if good, wonderful vibrations actually do the trick, I'm willing to give it a try. Thank you very much for the call. I think we're going to Johnstown, Pennsylvania.
+Yeah, I mean, the only white light I want to see is the tail end of a stinger missile headed toward them. I appreciate your efforts. Anyway, I'll give it a try. And listen, if white light works, if good, wonderful vibrations actually do the trick, I'd like to give it a try. Thank you very much for the call. I think we're going to Johnstown, Pennsylvania.
 
 [01:17:34] Caller 12 (Matt):  
 Hello, Art.

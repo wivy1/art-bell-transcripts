@@ -1908,7 +1908,7 @@ No, that's right. It would have destroyed us.
 Would have.
 
 [02:42:04] Charles Shults III:  
-Now the reason it didn't do any damage to Jupiter is because it's basically all fluid. There is no solid ground. It is a gaseous atmosphere that increases in density as you go toward the core of the planet, and it reaches a point where the transition between gas and liquid can't even be found, and so once you reach that point, you're in a liquid, and then you go all the way down to a rocky core at center.
+Now the reason it didn't do any damage to Jupiter is because it's basically all fluid. There is no solid ground. It is a gaseous atmosphere that increases in density as you go toward the core of the planet, and it reaches a point where the transition between gas and liquid can't even be found, and so once you reach that point, you're in a liquid, and then you go all the way down to a rocky core at its center.
 
 [02:42:27] Art Bell:  
 But if such a thing can happen to Jupiter,
@@ -2046,7 +2046,7 @@ I would say I've gotten probably about 50 percent of what I can out of what they
 So there'll be more.
 
 [02:50:53] Charles Shults III:  
-There will be more, and I'm always behind the curve, but I'm running as fast as I can. So I don't imagine I'm going to run out of good material for quite a while yet, some number of months. However, if there is no response made at this point, I think it may be prudent for me to put packages of this information and all the linkages and references together, and perhaps send them to some congressman to see if we can get some interest up to get some sort of a response.
+There will be more, and I'm always behind the curve, but I'm running as fast as I can. So I don't imagine I'm going to run out of good material for quite a while yet, some number of months. However, if there is no response made at this point, I think it may be prudent for me to put packages of this information and all the linkages and references together, and perhaps send them to some congressmen to see if we can get some interest up to get some sort of a response.
 
 [02:51:20] Art Bell:  
 Well, I certainly wish you luck, Sir Charles. And again, thank you for being here tonight. And as you mentioned, we have material for any number of future shows. Thank you, my friend.

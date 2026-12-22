@@ -608,7 +608,7 @@ I am in Sedona, and welcome back to Sedona.
 Oh well, thank you. It's great to be back.
 
 [00:41:48] Peter Gersten:  
-Been a long time since you've been here.
+It's been a long time since you've been here.
 
 [00:41:51] Art Bell:  
 It's a true statement.
@@ -626,7 +626,7 @@ And it was because of you that I resurrected CAUS.
 Because of me?
 
 [00:41:59] Peter Gersten:  
-Yeah, because of you. Because being on your show and the response I got from being on your show.
+Yeah, because of you. Because of being on your show and the response I got from being on your show.
 
 [00:42:04] Art Bell:  
 Well, we're first of all. I should say tell the audience I don't hide anything from anybody. When we spoke just before the program tonight, you said, "Are there any ground rules?" I said, "Ah, nope, no ground rules."
@@ -722,7 +722,7 @@ Well, I was admitted to the bar in the state of New York in 1971. I worked for t
 My, my. That's quite a background. What takes you from that very solid legal background to aiding in cases of ufologists and so forth?
 
 [00:44:52] Peter Gersten:  
-Well, when I was a kid, I was interested in two subjects, and that was mysteries and UFOs. I wasn't even interested in science fiction for some reason, and I because UFOs, at least at that time, and probably to a certain extent to this time, is the greatest mystery of all time. So I had a fascination. I guess it was part of my program, the reason that I'm here. And there came a time when I could professionally use my talents to get involved in UFOs, and I did that. And without getting into the details, because that was 1977, and there's a lot of things going on now. And I live in the present moment, and the past is the past. But in any events, I represented the Central - I represented the - That's going to be great. You know, David Oates. David Oates doesn't have to reverse that.
+Well, when I was a kid, I was interested in two subjects, and that was mysteries and UFOs. I wasn't even interested in science fiction for some reason, and I because UFOs, at least at that time, and probably to a certain extent to this time, is the greatest mystery of all time. So I had a fascination. I guess it was part of my program, the reason that I'm here. And there came a time when I could professionally use my talents to get involved in UFOs, and I did that. And without getting into the details, because that was 1977, and there's a lot of things going on now. And I live in the present moment, and the past is the past. But in any event, I represented the Central - I represented the - That's going to be great. You know, David Oates. David Oates doesn't have to reverse that.
 
 [00:45:41] Art Bell:  
 I know where that was going.
@@ -824,7 +824,7 @@ At the present time?
 Yes, sir.
 
 [00:52:10] Peter Gersten:  
-You talking about what Richard's talking about?
+You're talking about what Richard's talking about?
 
 [00:52:12] Art Bell:  
 Well, no, it was more of a general, I guess, question concerning UFOs or government craft or being experimented on. In other words, are we chasing something real?
@@ -974,7 +974,7 @@ Okay. Thank you.
 That was an awful softball, Peter.
 
 [01:00:48] Peter Gersten:  
-That was what do they call that on Jeopardy, toss-ups or something like that.
+That was what do they call them on Jeopardy, toss-ups or something like that.
 
 [01:00:53] Art Bell:  
 Something like that.
@@ -1594,7 +1594,7 @@ And you asked me to take my best shot.
 Yeah, that's right.
 
 [01:41:30] Peter Gersten:  
-And I was thinking, and before you went off the air, or actually, the time you went off your air, if you asked me to take my best shot, I probably could have then.
+And I was thinking, and before you went off the air, or actually, at the time you went off your air, if you asked me to take my best shot, I probably could have then.
 
 [01:41:42] Art Bell:  
 Well, you did on your mailing list.

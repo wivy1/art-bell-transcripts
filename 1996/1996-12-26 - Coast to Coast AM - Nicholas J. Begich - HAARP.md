@@ -1036,25 +1036,25 @@ That's really, for me, at this point, impossible to say. You know, we've heard p
 [02:37:59] Art Bell:  
 All right, doctor phones west of the Rockies. You're on the air with Doctor Nick Begich. Hi.
 
-[02:38:04] Caller 11:  
-All right. Good morning. Just walking in Yuma, Arizona.
+[02:38:04] Caller 11 (Joaquin):  
+All right. Good morning. This is Joaquin in Yuma, Arizona.
 
 [02:38:07] Art Bell:  
 Yuma, yes.
 
-[02:38:08] Caller 11:  
+[02:38:08] Caller 11 (Joaquin):  
 Right. I have two questions. One for Art and one for the doc.
 
 [02:38:12] Art Bell:  
 Okay.
 
-[02:38:13] Caller 11:  
+[02:38:13] Caller 11 (Joaquin):  
 Art, did you get my floppy for the black helicopters? And you can answer when I hang up. But anyways, Doc, in about the '60s era over here, we have a proving grounds and UMO proving grounds. We well, I was involved with it a lot later, about in the '80s, and we've only done two tests since the '60s. But the '60s, we used to do extensive tests. I remember when I was a little kid, I used to watch this thing go off all the time. What I'm talking about, it's a Navy gun. It's the big 16/50 Navy gun, which are on the big Navy ships, and there's an extension that is extended on that. It's like a gun, and then you put an extension on it, and we send these projectiles. They're almost twenty pounds shy of a ton into the- I guess it was the ionosphere. They said twenty-five miles high, and we used to send these things off. Of course, it was classified, and you know, I did my test, and I only knew what I did on my test. I was a flash X-ray technician. Well, anyways, this thing would go up into the sky, and it would leave a vortex or a contrail. It would turn blue, green, and purple. It was so beautiful to see the thing go up, and of course, it hit impact somewhere, as we were told. But I'm sure that there was- they were sending something in space, and maybe a pressure plate. It would open up the projectile, or
 
 [02:39:50] Art Bell:  
 At the very least, into the lower atmosphere. You're
 
-[02:39:53] Caller 11:  
+[02:39:53] Caller 11 (Joaquin):  
 Right. I don't know how high 25 feet, 25 miles is, but this thing went super high. And for being so heavy, you know, it could probably, if they lightened the load, it could be even went higher. But I said this to say all this. This project was also known as HAARP. The gun is called HAARP. Now I don't know if it's two A's or just a single A. This gun. It's
 
 [02:40:20] Nicholas J. Begich:  
@@ -1063,7 +1063,7 @@ Interesting. I don't know. It's connected. It's interesting, but I don't see how
 [02:40:24] Art Bell:  
 How it's. Well, that would be what 125,000 feet are a little better than that. So that that'd be be
 
-[02:40:29] Caller 11:  
+[02:40:29] Caller 11 (Joaquin):  
 Below the ionosphere.
 
 [02:40:31] Art Bell:  
@@ -1127,7 +1127,7 @@ Amazing. We did five hours. It went by in a hurry.
 Whoosh, just like that. There are so many questions and so many angles to this that you could probably do 25 hours on it. At any rate, it has been a pleasure, pleasure having you here, and I wish you luck in the continuing fight and be safe.
 
 [02:46:55] Nicholas J. Begich:  
-Thank you very much for all your support,
+Thank you very much for all of your support,
 
 [02:46:57] Art Bell:  
 Doctor Begich. Good night.
@@ -1136,4 +1136,4 @@ Doctor Begich. Good night.
 Good night.
 
 [02:46:59] Art Bell:  
-Bye bye. That's Doctor Nick Begich in Alaska, and the subject was HAARP. H A A R P. Well, folks, that's it for tonight. Don't forget, tomorrow night we begin the process of prediction for 1997. We've got last year's predictions from the Bell family vault, and we will begin constructing the list for next year. Well, that's actually tonight. Good night, all.
+Bye bye. That's Doctor Nick Begich in Alaska, and the subject was HAARP. H A A R P. Well, folks, that's it for tonight. Don't forget, tomorrow night we begin the process of prediction for 1997. We've got last year's predictions from the Bell family vault, and we will begin constructing a list for next year. Well, that's actually tonight. Good night, all.
