@@ -276,10 +276,10 @@ Right here, with the hair though, they did say like 11,000 inmates at some priso
 No.
 
 [00:25:30] Caller 3 (John):  
-I'm just kidding, Art. Thank you.
+I'm just kidding, Art.
 
 [00:25:32] Art Bell:  
-All right, you're kidding, huh? Okay. Well, very good. I certainly appreciate the call. That's pretty strange. Yeah. The gals here in the Philippines tend to all have - well, I shouldn't say all, but the majority of them have very long hair. It's the norm here, so there'd be a lot of raw material. But I just, I can't see, I can't see doing that unless it's some kind of protest or something. I don't know. Wildcard line, you're on the air. Hello.
+Thank you. All right, you're kidding, huh? Okay. Well, very good. I certainly appreciate the call. That's pretty strange. Yeah. The gals here in the Philippines tend to all have - well, I shouldn't say all, but the majority of them have very long hair. It's the norm here, so there'd be a lot of raw material. But I just, I can't see, I can't see doing that unless it's some kind of protest or something. I don't know. Wildcard line, you're on the air. Hello.
 
 [00:26:02] Caller 4:  
 Good evening, Art. It's nice to talk to somebody in the very near future.
@@ -1437,8 +1437,11 @@ Wow, that's a lot of work.
 [02:29:26] Caller 20 (Alan):  
 You know, do you have an easier way?
 
-[02:29:29] Art Bell:  
-Well, you know, I do. I go to Google and I put in Celsius and Fahrenheit, and it gives you a little conversion table.
+[02:29:29] Scott Flansburg:  
+Well, you know.
+
+[02:29:30] Art Bell:  
+I do. I go to Google and I put in Celsius and Fahrenheit, and it gives you a little conversion table.
 
 [02:29:37] Caller 20 (Alan):  
 Well, you know. Well, I got a Kia over here, and it's got the little button you push, and it tells you the outside temperature, right? And sometimes I'll push the button, it says, like, sixteen Celsius or twenty-one Celsius. You know, I'm American, I just can't convert. You know, that means absolutely nothing to me. So I got to convert it into Fahrenheit.

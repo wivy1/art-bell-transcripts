@@ -1328,7 +1328,13 @@ You do gain acceleration, but very slowly, right?
 Exactly, and so you don't get anywhere very quickly, but you get places very very efficiently. There one other comment with regard to interstellar flight. There actually was a concept that was looked at. It came up with come up with some years ago by Freeman Dyson. A truly brilliant man, to use a supermassive object like a neutron star to get up to relativistic speeds. The big dilemma, of course, is that there aren't any of those in our immediate neighborhood, which is a good thing, actually. And so they're not very useful in trying to get to starflight anytime soon.
 
 [02:25:52] Art Bell:  
-Okay, east of the Rockies, your turn with John Mankins. Hi. Hello.
+Okay, east of the Rockies, your turn with John Mankins.
+
+[02:25:56] Caller 13 (Christina):  
+Hi.
+
+[02:25:58] Art Bell:  
+Hello.
 
 [02:25:59] Caller 13 (Christina):  
 Hello. Hi, this is Christina.
@@ -1454,10 +1460,10 @@ Reasonable question, I think.
 I'm not. I'm not familiar with any specific report by OTA on that subject. I am familiar with the general theme, though, and there have been some published papers, I believe, at the International Astronautical Congress on this recently. The general line is that you have to choose the frequency at which you would do the power beaming specifically to modify the weather. Otherwise, if you go with a normal kind of frequency, the kind that you would use in a solar power satellite, you get very very poor coupling with the troposphere, and you don't get good coupling to the climate, to storms or weather or that kind of thing. And if you wanted to affect them, this is the basis of these papers, then you'd have to choose a frequency that would be absorbed deliberately in things like weather patterns in order to get those effects, in order to modify the weather. But you couldn't do it with a normal solar power satellite. You'd have to build a system specifically for that purpose.
 
 [02:35:15] Art Bell:  
-Well, both of those are intriguing. International line, you're on the air with John Mankins. Hi.
+Well, both of those are intriguing. International line, you're on the air with John Mankins.
 
-[02:35:21] Caller 15:  
-Hi, George. Hi, John.
+[02:35:20] Caller 15:  
+Hi. Hi, George. Hi, John.
 
 [02:35:21] John C. Mankins:  
 Hi.

@@ -793,10 +793,10 @@ What about your sight? Well, I'm curious, Whitley. How in the world, when you he
 Well, I can, to be honest with you, and it's true that people who really are in the experience generally always can. But at the same time, it's not appropriate for me to say, well, to pass judgment on people because maybe I'd be wrong. I mean, you know, I don't know. I mean, I think I can. I wouldn't presume to do that because the dialoguing that's necessary, part of it, has to do with letting all of that stuff come out, and over time, what is real will gradually be what is left over time, just the same way as panning for gold. If you keep panning, eventually, what you all you've got left in your pan is the gold.
 
 [02:09:12] Art Bell:  
-Yeah, that's right. All right, West of the Rockies, you're on the air with Whitley Strieber. Hello.
+Yeah, that's right. All right, West of the Rockies, you're on the air with Whitley Strieber.
 
-[02:09:17] Caller 10 (Jake):  
-Hey, Whitley. This is Jake. I'm calling from Boulder, Colorado. It's really awesome to talk to you guys. I don't know much about your book. I haven't read it, but I had a question. Have you come throughout your studies and writing the involvement with the Grays and mind control? Because I've had many experiences where, and like you said, it comes with articulating and getting out what really happened. But have you found a lot of people that were involved with mind control and the Grays and other entities?
+[02:09:16] Caller 10 (Jake):  
+Hello. Hey, Whitley. This is Jake. I'm calling from Boulder, Colorado. It's really awesome to talk to you guys. I don't know much about your book. I haven't read it, but I had a question. Have you come throughout your studies and writing the involvement with the Grays and mind control? Because I've had many experiences where, and like you said, it comes with articulating and getting out what really happened. But have you found a lot of people that were involved with mind control and the Grays and other entities?
 
 [02:09:52] Whitley Strieber:  
 Well, it's a huge subject, a huge subject, and it's a big subject in my life. And the reason I that's true is that in May of 1993, I had an object put in my left ear. I was awake when it happened. I saw the people who did it. There may have been a Gray there, but there were certainly two human beings there. It happened on a May night. I woke up, and as I awoke, I heard a male voice say in the backyard. The windows were all open. It was a warm night. In the backyard, say, condition red. I then saw a man and woman standing in the doorway, at the foot of the bed. They came quickly across the room. I then could not see anymore. I felt myself being turned on my right side, and pressure being applied against my left ear. Waves of pressure, and a female voice saying, "What's I think I don't really remember what they were, but they're sort of comforting things to me, like the fact that this was going to be a wonderful blessing and that I shouldn't be afraid and things like that."
@@ -850,10 +850,10 @@ He makes a very, very good point, Whitley. There are just a lot of people out th
 The weight of that is what we have to bear. If those of our of us who are on the active side of this particular human triad - that those of us who are trying to do something-are strong enough, we will succeed. And if we're not, their inertia will bring the whole species down. There's no question about that. That's really the crossroads we're at right now.
 
 [02:15:17] Art Bell:  
-And you're more of an optimist than I am. First-time caller line, you're on the air with Whitley Strieber. Hi.
+And you're more of an optimist than I am. First-time caller line, you're on the air with Whitley Strieber.
 
-[02:15:23] Caller 12 (Jody):  
-Hi. Are you talking to me?
+[02:15:22] Caller 12 (Jody):  
+Hi. Hi. Are you talking to me?
 
 [02:15:25] Art Bell:  
 I am.
@@ -915,10 +915,10 @@ Fascinating show, and I have to say, I think I'm bordering on a skeptic. Some ni
 They're not at random. I would not say that they were at random at all. I don't have that impression, and I have some rather surprising things to say about that. We made a list of all of the people who had written us letter mails who had given us return addresses and names. It was quite a long list, and we had - I mean, not everyone who had written, but everyone who had written with describing an experience. And to our surprise, many, many of these names appeared to be Scots or Irish names-people from the Celtic countries, in other words - and of course, the fairy lore, which is not there's nothing to do with Tinker Bell. It's a lot more intense than that. Comes from those countries as well, and if you read that lore, you find a lot in it, as Jacques Vallée, the great UFO researcher, did, that is similar to the modern close encounter experience. And you also find in the experience that it moves down generations. If one member of a family has it, almost or quite often, older members of that same family will have it too. And sometimes I've had see I once a family showed up with four generations in tow: a baby, the young mother, the grandmother, and the great-grandmother, all who had had close encounter experiences dating back to the thirties. So it follows families, and it seems to have a Celtic orientation. There's a certain number of American Indians in that as well. The other thing is this: when you get a group of these people together, and I've been in many groups of them, there is a mildness to them, almost as if they've been chosen because they're not aggressive people. They're very mild people. They don't raise their fists to anybody, and it's like they're looking for certain types of people. And there's definitely some kind of process going on with regard to choosing them. It's not random.
 
 [02:27:13] Art Bell:  
-All right, first-time caller line, you're on the air with Whitley. Hi.
+All right, first-time caller line, you're on the air with Whitley.
 
 [02:27:17] Caller 14 (James):  
-Hi, this is James from Bremerton, Washington.
+Hi. Hi, this is James from Bremerton, Washington.
 
 [02:27:20] Whitley Strieber:  
 Yes, James.
