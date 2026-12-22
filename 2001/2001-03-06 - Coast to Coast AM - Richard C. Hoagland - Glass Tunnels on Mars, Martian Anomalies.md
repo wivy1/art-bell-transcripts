@@ -65,7 +65,7 @@ Well, but he's-
 And he's off in Sri Lanka, contemplating his life like a fine wine.
 
 [00:06:36] Richard C. Hoagland:  
-I know this is going to be the model of the evening, but I'm afraid I think it's a little more interesting than that. I think that it's the fact that it's the year 2001 that Arthur and Kubrick tried to tell us 33 years ago.
+I know this is going to be the model of the evening, but I'm afraid I think it's a little more interesting than that. I think that it's the fact that it's the year of 2001 that Arthur and Kubrick tried to tell us 33 years ago.
 
 [00:06:48] Art Bell:  
 Obviously important, I agree.
@@ -259,7 +259,7 @@ There will be more, Art. A model is only as good as its predictions. So let me m
 Absolutely.
 
 [00:20:02] Richard C. Hoagland:  
-Even though, of course, we found this thing first, and you know, we're not going to argue about that. But what you have then is a politically plausible individual who's ostensibly not part of the organization, basically calling attention to extraordinary things to which the agency can then, at some point in the next week or two weeks or months or six months, respond by looking and say, you know Arthur called our attention to all these amazing things. Damn it if there's not some bizarre stuff down there. We got to go to Mars, and a lot of people are in this society will buy it. Not everybody, but they don't want everybody.
+Even though, of course, we found this thing first, and you know, we're not going to argue about that. But what you have then is a politically plausible individual who's ostensibly not part of the organization, basically calling attention to extraordinary things to which the agency can then, at some point in the next week or two weeks or months or six months, respond by looking and say, you know Arthur called our attention to all these amazing things. Damn it if there's not some bizarre stuff down there. We've got to go to Mars, and a lot of people are in this society will buy it. Not everybody, but they don't want everybody.
 
 [00:20:41] Art Bell:  
 I'll buy it. I'll buy it.
@@ -1243,7 +1243,7 @@ Well, maybe.
 Some comments are part of the plan.
 
 [01:10:12] Art Bell:  
-Richard, Bill in Hawaii, beautiful place, asks: the tubes that you're referring to really do look exceptionally cool. However, couldn't they, you said glass, couldn't they as easily be ice with that kind of reflectivity?
+Richard, Bill in Kauai, beautiful place, asks: the tubes that you're referring to really do look exceptionally cool. However, couldn't they, you said glass, couldn't they as easily be ice with that kind of reflectivity?
 
 [01:10:30] Richard C. Hoagland:  
 Well, the problem with ice is you have to look at where they're located. They're at about forty degrees north latitude, just about the same latitude as Cydonia. And in the summer, the temperatures on the ground get well above the freezing point: 50, 60, 70 degrees. And the ice would melt, and there's no way you could get ice to reform on those spars. In other words, if there's not something laterally that you know makes a coherent tube,

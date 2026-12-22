@@ -208,7 +208,13 @@ Oh come on now!
 We want the whole truth and nothing but the truth. Well then, and he won't give it. And he's he.
 
 [00:31:10] Art Bell:  
-Wait a minute, sir. Hold on. Hold on. Slow down. Slow down. No, no, no. You slow down. I'm just trying to get you to slow down. Sure. Do that for me. All right. Look here now. Rush never claimed to be objective. Rush claims.
+Wait a minute, sir. Hold on. Hold on. Slow down.
+
+[00:31:13] Caller 3:  
+Slow down. No, no, no.
+
+[00:31:15] Art Bell:  
+You slow down. I'm just trying to get you to slow down. Sure. Do that for me. All right. Look here now. Rush never claimed to be objective. Rush claims.
 
 [00:31:24] Caller 3:  
 That's for sure.
