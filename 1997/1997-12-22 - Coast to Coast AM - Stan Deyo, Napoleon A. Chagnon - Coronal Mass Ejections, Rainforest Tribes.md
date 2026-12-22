@@ -8,7 +8,7 @@
 After receiving the photograph independently, I then got a call, correct that, email from Stan Deyo down in Australia, commenting also on this ejecta. And so I've got Stan Deyo from Australia on the line here, and we'll talk to him about it in a moment. Two other things of note. This one's really wild. As you well know, during a reverse speech program the other night, at 1:26:21 in the morning, one of my studio cams, while we were doing reversals on Harlot, took a photograph of me that you just simply can't account for. Now, about fourteen or fifteen photographs submitted by listeners who are convinced they have used Photoshop or something to see whatever it is in the picture have been submitted and are on the website right now. Trying to figure out what this apparent apparition by my head is. It may be like a giant Rorschach test. I have no idea. But let me add to the coincidence something today really blew me away. Actually, last night late, I've been holding it and wanting to tell you. You're not going to believe this. Let us add up the coincidences, all right? My camera has been taking these photographs, tens of thousands, for at least a half a year now, and we have never had a photograph showing anything remotely like that photograph under the same lighting conditions, with Art wearing the same watch and the same everything. So, can you look at the possibility of a reflection? Answer to that is, I think not. Whatever it is in that picture, and I don't claim to know what it is, it is not a reflection. Item two, the photograph was taken while we were doing a show on reverse speech, right? And reversing a harlot. And now the final item called to my attention late last night. Did anybody happen to notice? Get a piece of paper and write this down for me, okay? Write it down for me. The time this photograph was taken was precisely, and the time hack is on the picture, so you can't argue about that. The time the photograph was taken was one twenty-six and twenty-one seconds, or the numbers 1, 2, 6, 2, 1, right? Did anybody out there notice that if you read these numbers in reverse, you get one two six two one? You get, in other words, the exact same combination of numbers forward and reverse. It just adds a little to the mystery. I flipped out when I, when somebody finally called that to my attention. 1:26:21 is 1:26:21 in reverse. That's the time hack on the photograph. All right, now again, there has been a large ejecta, which is something more than a flare, on our sun. Here, all the way from Perth, Australia, I think is Stan Deyo. Stan, hello.
 
 [00:07:52] Stan Deyo:  
-Hi, Art. How you going?
+Hi, Art. How are you going?
 
 [00:07:53] Art Bell:  
 I'm well. I'm going constantly going like the Eveready battery.
@@ -380,7 +380,7 @@ Missed the first part of your show, and I wonder if you could tell me in a nutsh
 Yes, there has been a very, very large flare on the sun. A photograph of that has been captured by the SOHO satellite. Stan and others believe that it may be a precursor to a larger event, an ejecta. Should that occur in the next few days, it would be an interesting time here on Earth. Now, if you want to see a photograph of this major event on the sun, it's on my- We've got a link to the SOHO satellite imagery, and it's quite a picture to see if you have a computer or you can get to one. But basically, Stan said that there has been an event. It may be a precursor to a larger event, and we should keep an eye on it.
 
 [00:35:24] Caller 7:  
-Okay, well, thanks a lot. Thank you, sure, Art. Have a good night.
+Okay, well, thanks a lot. Like your show, Art. Have a good night.
 
 [00:35:27] Art Bell:  
 And now one more thing. Well, I guess he's already gone. Are you there?
@@ -458,7 +458,7 @@ Unfortunately, our paths have crossed already, and there's no turning back on th
 Well, that might or might not be right. I don't know. That's another question we'll ask, but will be a very it's a very interesting debate. I know I've got an interesting debate when I can't answer a question myself.
 
 [00:39:08] Caller 8 (Carrie):  
-Definitely. Well, we keep looking forward to the answers on your show.
+Yes, definitely. Well, we keep looking forward to the answers on your show.
 
 [00:39:11] Art Bell:  
 All right. Thank you very much for the call and take care. First time caller line, you're on the air. Hi.
@@ -524,7 +524,7 @@ Okay. First of all, I think with a lot of the topics that you have on there, it'
 All right, what about the other 15%?
 
 [00:41:01] Caller 9 (Arun):  
-Okay, now I'm not discrediting that. I think they're authentic, and I know that it's-
+Okay, now I'm not discrediting that. I think they're authentic, and I know that it would be-
 
 [00:41:08] Art Bell:  
 All right, listen, I'm terribly sorry, but we are out of time. If you even think 15% are authentic, then you've made quite a statement. I personally, I can't say that. I don't know. And you're talking to somebody who's seen something. I just don't know what it was. We'll be back.
