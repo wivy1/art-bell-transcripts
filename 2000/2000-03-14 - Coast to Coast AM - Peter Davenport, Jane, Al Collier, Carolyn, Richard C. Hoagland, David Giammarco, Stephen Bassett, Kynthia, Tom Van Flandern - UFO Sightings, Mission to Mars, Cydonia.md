@@ -494,7 +494,7 @@ Well, I mean, it's funny. The trade papers here in Los Angeles, the Hollywood Re
 It's not that bad.
 
 [00:38:57] Art Bell:  
-No, no, no. Richard, I think like did about an eight or a nine on a scale of ten. I liked it about a three or four, not that much, but I was intrigued by what it did say and what it didn't say. In other words, it's an intriguing film to me. And apparently, you felt somewhat the same way, David.
+No, no, no. Richard, I think, liked it about an eight or a nine on a scale of ten. I liked it about a three or four, not that much, but I was intrigued by what it did say and what it didn't say. In other words, it's an intriguing film to me. And apparently, you felt somewhat the same way, David.
 
 [00:39:15] David Giammarco:  
 Yeah, and you know, talking, I was doing some interviews for another film this weekend, the Ridley Scott movie Gladiator, and I was talking with you know some of my colleagues again about this, and you know, quite frankly, they were just pretty nonplussed about the whole thing. They were, you know, they had moved on to the next film, and they quite frankly, the film opened, and they didn't care much, too much about it. I had mentioned I had called NASA about this to get their reaction to the movie and what developed from that, and their reaction to me was, wow, you're actually doing real journalism.
@@ -503,7 +503,7 @@ Yeah, and you know, talking, I was doing some interviews for another film this w
 I actually saw what I consider to be a very good movie today. In fact, an incredibly good movie called The Green Mile, and I recommend that to anybody. My God, what a movie!
 
 [00:39:59] David Giammarco:  
-But the funny thing, and I mentioned this to Richard, is in the Richard Corliss review in Time magazine this week. Yes. You know he obviously you know credits Richard C. Hoagland's research for you know the for this film, the basis for this film. And yet in the press kit for Mission to Mars, you know the press notes, there are eighty, ninety some odd pages in the press notes. There is not one mention at all of Richard's work. You know it's attributed basically just to the screenwriters, and made you're made to believe that they just brought this out of their heads.
+But the funny thing, and I mentioned this to Richard, is in the Richard Corliss review in Time magazine this week. Yes. You know he obviously you know credits Richard C. Hoagland's research for you know the for this film, the basis for this film. And yet in the press kits for Mission to Mars, you know the press notes, there are eighty, ninety some odd pages in the press notes. There is not one mention at all of Richard's work. You know it's attributed basically just to the screenwriters, and made you're made to believe that they just brought this out of their heads.
 
 [00:40:30] Art Bell:  
 Okay, you know. Okay, fine. I would attribute that to NASA consulting. In other words, NASA would no more let Richard's name be mentioned in that movie than the Man in Moon. But they also wouldn't let it be told about Cydonia, and they did.
@@ -527,7 +527,7 @@ Well, that's another interesting discussion, you know. I have a feeling that we 
 So their juice is Cydonia.
 
 [00:42:43] Richard C. Hoagland:  
-So the juice is Cydonia, as I said in The Monuments of Mars: A City on the Edge of Forever. Cydonia is the reason to commit to go with men and women to Mars, and that's what Time Magazine is trying to gently tell everybody. I mean, this is a wondrous story and a layered mythological tale of cross currents of friends and foes and enemies and black ops and secrets and half truths. I mean, this is that's why I think this film is a really neat film, not because of what you see on the screen, but in part what you don't see on the screen. What you see on CNN instead, as the film is making $23 million on the first weekend, and all the press in the world is trying to tell you, don't go see this horrible film. I mean, the same network that said this gave bad movies the bad name. Has the head of NASA saying we're going to go in ten years to Mars?
+So the juice is Cydonia, as I said in The Monuments of Mars: A City on the Edge of Forever. Cydonia is the reason to commit to go with men and women to Mars, and that's what Time Magazine is trying to gently tell everybody. I mean, this is a wondrous story and a layered mythological tale of cross currents of friends and foes and enemies and black ops and secrets and half truths. I mean, this is that's why I think this film is a really neat film, not because of what you see on the screen, but in part what you don't see on the screen. What you see on CNN instead, as the film is making $23 million on the first weekend, and all the press in the world is trying to tell you, don't go see this horrible film. I mean, the same network that said this gave bad movies a bad name. Has the head of NASA saying we're going to go in ten years to Mars?
 
 [00:43:34] Art Bell:  
 Yes.
@@ -1544,7 +1544,7 @@ That's my Richard. That's my Richard.
 Remember, I'm not alone. The Disney Corporation has said exactly the same thing.
 
 [02:10:25] Art Bell:  
-All right, both of you hold. We're at the bottom of the hour. Never to be disappointed. My guests are Richard C. Hoagland, who wrote the book on Cydonia all those years ago, which you can get, by the way, at `Amazon.com`, through his website, of course, through my website, and astronomer Dr. Thomas Van Flandern. I'm Art Bell.
+All right, both of you hold on. We're at the bottom of the hour. Never to be disappointed. My guests are Richard C. Hoagland, who wrote the book on Cydonia all those years ago, which you can get, by the way, at `Amazon.com`, through his website, of course, through my website, and astronomer Dr. Thomas Van Flandern. I'm Art Bell.
 
 [02:11:12] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. Coast to Coast AM with Art Bell from the Kingdom of Nye.
