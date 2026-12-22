@@ -911,7 +911,7 @@ And it would be a hard time to have Eve, Adam and Eve, Eve being the mother of a
 And did God say we were the only ones?
 
 [01:08:14] Steve Grohman:  
-Well, he didn't say it in that exact tone, but what he did say is he made the sun, moon, and stars, and he talks about them in Amos. He talks about him in Job. He talks about him in Psalm. I mean, there are several places where he talks about him. Well, so it's not like it's a foreign concept to us.
+Well, he didn't say it in that exact tone, but what he did say is he made the sun, moon, and stars, and he talks about them in Amos. He talks about them in Job. He talks about them in Psalm. I mean, there are several places where he talks about them. Well, so it's not like it's a foreign concept to us.
 
 [01:08:32] Art Bell:  
 I'm got you, but Steve, imagine this for a second, and we've been toying with this idea for the last couple of days: an alien lands on Earth, maybe on the south lawn of the White House. God help it! And it comes out, and in its hand is roughly a copy of our Bible. Your attitude would be what?
@@ -1106,7 +1106,7 @@ Well, but that doesn't mean anything anyway. You know, just because we learn new
 What I'm suggesting is that perhaps at one time the appendix, in fact, had a function, and in modern man it does not. So that may be the process of evolution before our very eyes. It's a possibility.
 
 [01:23:59] Steve Grohman:  
-Well, that's the way an evolutionist would look at that, sure. But the way creationists would look at that is, yeah, perhaps there was a function, a purpose. There was a different environment in the original creation. Perhaps it is a there has it has a function today, and we just don't really understand it yet. Maybe there are new things that science finds, you know, about us and about various things, you know, on a weekly basis.
+Well, that's the way an evolutionist would look at that, sure. But the way a creationist would look at that is, yeah, perhaps there was a function, a purpose. There was a different environment in the original creation. Perhaps it is a there has it has a function today, and we just don't really understand it yet. Maybe there are new things that science finds, you know, about us and about various things, you know, on a weekly basis.
 
 [01:24:24] Art Bell:  
 Maybe the appendix produced dinosaur repellent once.
@@ -2906,7 +2906,7 @@ Then you don't know Oprah.
 Well, you know, I generally speaking, actually, Oprah doesn't deal with those kinds of issues. You know, she does more deals more with touchy feely issues than she does with hard political social issues.
 
 [02:35:29] Art Bell:  
-All right. Well, listen, I appreciate your call. I got to move along.
+All right. Well, listen, I appreciate your call. I've got to move along.
 
 [02:35:31] Caller 15 (Bruce):  
 Okay.
