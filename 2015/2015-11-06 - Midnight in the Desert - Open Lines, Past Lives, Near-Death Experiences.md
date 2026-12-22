@@ -1332,7 +1332,7 @@ It's such a gift for so many people to be back on the air. Thank you so much.
 Sure.
 
 [01:10:39] Caller 20:  
-And I just like to say, back in 2000, in December of 2000, I was putting up some Christmas lights at my home, and I got a pretty good electrical shock. And within a day, I don't know how this happened. Within a day, I was learning how to erase chemtrails with mirrors and an infrared light.
+And I'd just like to say, back in 2000, in December of 2000, I was putting up some Christmas lights at my home, and I got a pretty good electrical shock. And within a day, I don't know how this happened. Within a day, I was learning how to erase chemtrails with mirrors and an infrared light.
 
 [01:10:58] Art Bell:  
 Erase chemtrails?
@@ -2398,7 +2398,7 @@ I guess I better straighten something out. Looking at the wormhole screen, every
 And let me go ahead and grab this overseas call and go back to the lady that was on the phone. You're back on the air, ma'am.
 
 [02:07:20] Caller 35 (Jackie):  
-Oh, okay. I was telling you this is kind of how it started for me. I had a dream when I was about 18, and it was so intense. And when I woke up, I felt as if I had just been on fire, so I woke up and I was in a sweat and I was panicked. You know how you would be if you were actually burning, and then it just stuck with me. And then about seven years later, something like that, I had the same dream again, and I thought, okay, this is weird. So I started thinking about it more, like why would I be burning up and what was going on, and so it just stuck with me. I kept thinking about the reasons why that would be happening and what the room looked like, and I remember thinking that I wanted to open a window, and then so I was like looking toward the window, and it started from there. I kind of saw the inside of the room, saw the outside of the house, and started seeing you know things about that that experience there, and I started seeing myself sitting on a stone wall, and I was laughing, and I don't remember why. And then so memories started coming back, and I realized that I lived in a town called Stonewall, Mississippi.
+Oh, okay. I was telling you this is kind of how it started for me. I had a dream when I was about 18, and it was so intense. And when I woke up, I felt as if I had just been on fire, so I woke up and I was in a sweat and I was panicked. You know how you would be if you were actually burning, and then it just stuck with me. And then about seven years later, something like that, I had the same dream again, and I thought, okay, this is weird. So I started thinking about it more, like why would I be burning up and what was going on, and so it just stuck with me. And I kept thinking about the reasons why that would be happening and what the room looked like, and I remember thinking that I wanted to open a window, and then so I was like looking toward the window, and it started from there. I kind of saw the inside of the room, saw the outside of the house, and started seeing you know things about that that experience there, and I started seeing myself sitting on a stone wall, and I was laughing, and I don't remember why. And then so memories started coming back, and I realized that I lived in a town called Stonewall, Mississippi.
 
 [02:08:39] Art Bell:  
 Okay.

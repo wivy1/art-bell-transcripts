@@ -68,7 +68,7 @@ That was cool.
 Support that.
 
 [00:04:10] Art Bell:  
-That was cool. And so, anyway, that was my mention in Wired and everybody. So a lot of people get it. In fact, prior to your coming on tonight, I had a call from somebody who said Wired is very, very cool magazine. I mean, he really.
+That was cool. And so, anyway, that was my mention in Wired and everybody. So a lot of people get it. In fact, prior to your coming on tonight, I had a call from somebody who said Wired is a very, very cool magazine. I mean, he really.
 
 [00:04:25] Alex Heard:  
 Well, I'm glad they like it. As you can imagine, we'll be covering Y2K a lot this year.
@@ -902,7 +902,7 @@ Well, I know. I know that it works. I mean, out of body works, and I'm not going
 I heard you talking about that last night.
 
 [00:48:12] Art Bell:  
-Good. You actually heard about. Oh, good. Did you experience anything at all like that?
+Good. You actually heard about it. Oh, good. Did you experience anything at all like that?
 
 [00:48:19] Alex Heard:  
 Well, what I experienced personally was the tapes definitely had it. They put you in a what they call a sensory deprivation. Well, they call it a CHEC unit, controlled holistic environmental chamber.
@@ -1754,7 +1754,7 @@ Yes.
 I was in the ninth grade, and I was doing a report on poltergeists, and one night I was sitting in my room by myself. My sister was away. I was on the top bunk of my bed, and nobody was in the room with me. And I just thought out loud. I thought, "Gosh, I really would like a piece of gum." And behind me softly, I heard a little thump. And I looked, and there was-and I didn't do drugs or anything. There was a piece of gum sitting on my bed, and I just looked at it. I touched it.
 
 [01:30:23] Art Bell:  
-Well, let's see. You were ninth grade. You were how old?
+Well, let's see. You were in ninth grade. You were how old?
 
 [01:30:26] Caller 2 (Michelle):  
 Grade nine. So I was what, fifteen, sixteen,
@@ -2174,7 +2174,7 @@ Okay, there are a group of people, Alex, who don't feel that way. They are not t
 Yeah.
 
 [01:50:00] Art Bell:  
-Now, I have this neat microphone that allows me to stand up, so I'm standing up right now, and I'm going over and I'm looking at this beautiful, beautiful award I have on the wall. It was given to me by the Council for Media Integrity, it's entitled the Snuffed Candle Award, and it shows this little snuffed candle. It says, "Presented to Art Bell, Coast to Coast AM, for encouraging credulity, presenting pseudoscience as genuine, contributing to the public's lack of understanding of the methods of scientific inquiry." November 13, 1998, Los Angeles, California. It's all in gold, signed by Steve Allen. You know, TV Steve Allen.
+Now, I have this neat microphone that allows me to stand up, so I'm standing up right now, and I'm going over and I'm looking at this beautiful, beautiful award I have on the wall. It was given to me by the Council for Media Integrity, it's entitled the Snuffed Candle Award, and it shows this little snuffed candle. It says, "Presented to Art Bell, Coast to Coast AM, for encouraging credulity, presenting pseudoscience as genuine, contributing to the public's lack of understanding of the methods of scientific inquiry." November 13, 1998, Los Angeles, California. It's all in gold, signed by Steve Allen. You know, TV's Steve Allen.
 
 [01:50:39] Alex Heard:  
 Oh yeah.
@@ -3224,7 +3224,7 @@ Amusing.
 You know, they said the reason they've had it up and down was because they were getting everything, you know, squared away, and so now they got big signs up in the credit union saying, you know, we are ready, you know, with you know, with the big Y2K.
 
 [02:28:15] Art Bell:  
-Mm-hmm. All right. Well, it's very upbeat caller on Y2K, and I suppose in this country, here's what's bugged me about Y2K. In this country, I think we are making pretty good strides toward getting ready, but computers worldwide are all hooked up together, and in a lot of other countries they're not even bothering to try. Russia, for example, says they're going to wait and see what happens, which worries me a little. So, I haven't made up my mind altogether about Y2K. How about you?
+Mm-hmm. All right. Well, it's a very upbeat caller on Y2K, and I suppose in this country, here's what's bugged me about Y2K. In this country, I think we are making pretty good strides toward getting ready, but computers worldwide are all hooked up together, and in a lot of other countries they're not even bothering to try. Russia, for example, says they're going to wait and see what happens, which worries me a little. So, I haven't made up my mind altogether about Y2K. How about you?
 
 [02:28:53] Alex Heard:  
 I haven't, but I'm learning a lot about it, but I just don't know enough to start throwing opinions around. People might expect that since I work here, but not really. I'm not really well versed enough yet. I don't think anybody is. I mean, I think any anyone who knows anything about it admits there's an element of the unknown.
