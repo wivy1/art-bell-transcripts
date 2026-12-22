@@ -936,10 +936,10 @@ Certainly.
 In other aspects of life, you see it going on.
 
 [02:02:37] Art Bell:  
-But in the cell blocks where mass murderers are locked up, serial killers, those kinds of people, you find them very hard to read. You, in other words, they're just trying to tell you what you want to hear, but not really explain what they feel. That's
+But in the cell blocks where mass murderers are locked up, serial killers, those kinds of people, you find them very hard to read. You, in other words, they're just trying to tell you what you want to hear, but not really explain what they feel.
 
 [02:02:58] Raymond Moody:  
-Right. That's right. That's how it is. Not just with serial killers, but sociopaths in general. You don't. They. They. First of all, they are all very talkative usually, and they're very charming. That's why a serial killer can get to their victims because they're so charming that they can get the person right in the car with them and so on. And people think they're very nice people and so on. Often.
+That's right. That's right. That's how it is. Not just with serial killers, but sociopaths in general. You don't. They. They. First of all, they are all very talkative usually, and they're very charming. That's why a serial killer can get to their victims because they're so charming that they can get the person right in the car with them and so on. And people think they're very nice people and so on. Often.
 
 [02:03:28] Art Bell:  
 Well, I guess that's why a program like mine does so well dealing in the paranormal, dealing in all these kinds of things. These are things people want to know about. They really do. Certainly, the people in this audience, for the most part, really are curious about this type of thing, and that leads us into investigations of the paranormal generally, and the things that cannot be explained. Oh, by the way, I've been asking a lot of guests lately. I found this wonderful show on TV called Medium. Have you seen it yet?
