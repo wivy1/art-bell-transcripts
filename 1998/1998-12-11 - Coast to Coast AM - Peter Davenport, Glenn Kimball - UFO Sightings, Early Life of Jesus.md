@@ -1256,7 +1256,7 @@ XMission dot com.
 Right.
 
 [02:39:33] Art Bell:  
-Okay. What I want to do now is break. Well, actually, I want to do - I have to do. I live and die by the clock. Network radio is that way, and so we're going to pause here at the top of the hour, and when we come back, I would like to open the phone lines. For I have had my time with you, and it's time now to do that. So, assuming you can remain for the final hour of the program, doctor, that's what comes next.
+Okay. What I want to do now is break. Well, I actually want to do - I have to do. I live and die by the clock. Network radio is that way, and so we're going to pause here at the top of the hour, and when we come back, I would like to open the phone lines. For I have had my time with you, and it's time now to do that. So, assuming you can remain for the final hour of the program, doctor, that's what comes next.
 
 [02:39:56] Glenn Kimball:  
 Very good.
