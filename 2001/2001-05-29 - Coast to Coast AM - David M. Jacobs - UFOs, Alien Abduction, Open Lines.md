@@ -95,7 +95,7 @@ Well, what happens is that, in my opinion, and now I can't tell you actual stati
 Why would they need these women? Obviously, for yes, for reproductive purposes. But I mean, I didn't mean. I guess I should rephrase my question. What not? Why do they need the women? Why do they need these fetuses at that level?
 
 [00:16:59] David M. Jacobs:  
-Well, actually, why do they need the women? Is just as good a question.
+Well, actually, why do they need the women? Is just as good a question, Art.
 
 [00:17:02] Art Bell:  
 Well, I figure they need them or they wouldn't do it. In other words,
@@ -611,7 +611,7 @@ Oh, I'm sure.
 And they can see me for as many times as they want. It's up to them usually, and of course I don't charge for anything that I do. And
 
 [01:12:37] Art Bell:  
-I know. Let me ask you this, doctor. One of I'm trying to think as they would think, and before they leave your office, they're going to want to know if it can be stopped, if it can be slowed down. I'm sure that's what they ask about. And you said there are some at least part measures that can be taken. What are those?
+I know. I know. Let me ask you this, doctor. One of I'm trying to think as they would think, and before they leave your office, they're going to want to know if it can be stopped, if it can be slowed down. I'm sure that's what they ask about. And you said there are some at least part measures that can be taken. What are those?
 
 [01:12:58] David M. Jacobs:  
 Right. And the answer is that they do want to know that. But I tell them usually right away that that what I'll do with that with them is we'll work for a form of intellectual and emotional control over the subject so that they can get their lives back in order. But I can't give them physical control. I can't stop it from happening. Now, having said that, as you know from previous conversations, we've had a whole heck of a lot of people who've slept underneath the watchful eye of a video camera.
@@ -1424,7 +1424,7 @@ Right.
 At which time, the abduction experiences came to surface. Now, through the course of the years, and I'm 48 years old now, and I'm educated and have advanced degrees, I've pretty much learned to roll with this thing, as Dr. Jacobs has said.
 
 [02:17:51] Art Bell:  
-What everybody's saying.
+That's what everybody's saying.
 
 [02:17:52] Caller 7 (Joe):  
 I'd like to pick his brain, but in my experiences, have been with multiple species, not just one species.
