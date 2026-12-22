@@ -263,7 +263,7 @@ And there's a group of FBI agents sitting in a van outside her house.
 FBI agents.
 
 [00:17:48] Chris Ruddy:  
-And what I pointed out today to you all was that this is very similar to the situation where David Hale, who was the first cooperating Whitewater witness,
+And what I pointed out today to you, Art, was that this is very similar to the situation where David Hale, who was the first cooperating Whitewater witness,
 
 [00:17:58] Art Bell:  
 Judge Hale.
@@ -422,7 +422,7 @@ Or does he quit and turn his evidence over to some sort of congressional committ
 Well, he would literally have to close his investigation down. The grand juries would all have to issue reports. I don't know if he could do that at this point. What he would, because there are several cases ongoing, and the Arkansas, the Tucker thing, cooperation period is ongoing. What he would do is go back to the court and have a successor independent counsel appointed, and that's been done before with different independent counsels, and that would not be that unusual. So he could do that, and there wouldn't be any problem, and the new independent counsel could be up and running. There's no reason. He was the Whitewater independent counsel, and we've already discussed in this program. He never bothered, apparently, according to McDougal, even looking at connections between Foster and Whitewater. That's crazy. And but you know, and you pointed out you couldn't believe that. Well, we have all the documents, for example, from the Fiske investigation, and McDougal wasn't even interviewed for the Fiske investigation when that's by the FBI.
 
 [00:29:44] Art Bell:  
-Really weird.
+That's really weird.
 
 [00:29:45] Chris Ruddy:  
 And none of the colleagues of Foster were interviewed and questioned about Foster's connection with David Hale and Madison Guaranty for that investigation.
@@ -1151,7 +1151,7 @@ Three or four hundred, and you have personally hand constructed each one of thes
 Yes, correct.
 
 [01:12:28] Art Bell:  
-How have your sales mainly come aside from the time you're on my program? Was it word of mouth? Or do you advertise? Time travel catalog somewhere, or how does this work?
+How have your sales mainly come aside from the time you were on my program? Was it word of mouth? Or do you advertise? Time travel catalog somewhere, or how does this work?
 
 [01:12:40] Steven Gibbs:  
 No, it was kind of strange. A friend of mine in Omaha kind of mentioned. Mentioned about Art Bell. She said you got to get on the Art Bell show.
@@ -1694,7 +1694,7 @@ Yeah.
 So that's like 17 days from now. Yep. All right. So you know, in answer to the caller's question, until I have done this myself, how can I make that judgment? I just know that Steven really has been building these, and that I really have talked to people who have used them and claim they work. I brought one on the air a little while ago. So, you know, I would say to people in the listening audience, you ought not judge a book by its cover, and people do that, and it's perhaps a gigantic mistake. Anyway, first time caller line, you're on the air with Steven Gibbs.
 
 [01:46:00] Caller 2 (Doug):  
-Hello, how's Steve? Aloha, hi there, Doug in Honolulu, Hawaii.
+Aloha, Steve. Aloha, Art. Hi there, Doug in Honolulu, Hawaii.
 
 [01:46:02] Art Bell:  
 Yes, sir.

@@ -914,7 +914,7 @@ Yeah, it was actually a scientist that listened to your show created one.
 Right, right.
 
 [00:45:01] Brendan Cook:  
-After that show for us.
+I think, right after that show for us.
 
 [00:45:03] Art Bell:  
 That's right. Did it work?
