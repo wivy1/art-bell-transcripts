@@ -78,7 +78,7 @@ He was dressed.
 Was it contemporary?
 
 [00:23:05] Caller 1 (Teresa):  
-Yeah, just very kind of scruffy, to be honest with you. And I was really fascinated with this money. He had a whole bunch of it. He had it in his pockets and his back, and I even said to him, "You should be having this in a bank safe. You should be carrying this around." And when I saw him, saw the money, I thought to myself, you know, like this is weird, of course. And I said, "Where are you from?" He says, "Well, you know." He says, "I wanted to show you something." So I stood back because he was starting to freak me out at this time. This is like at quarter after twelve at night, so I'm here all by myself.
+Yeah, just very kind of scruffy, to be honest with you. And I was really fascinated with this money. He had a whole bunch of it. He had it in his pockets and his back, and I even said to him, "You should be having this in a bank safe. You should be carrying this around." And when I saw him, saw the money, I thought to myself, you know, like this is weird, of course. And I said, "Where are you from?" He says, "Well, you know." He says, "I want to show you something." So I stood back because he was starting to freak me out at this time. This is like at quarter after twelve at night, so I'm here all by myself.
 
 [00:23:39] Art Bell:  
 Yes.

@@ -209,7 +209,7 @@ So I called the sheriff's department.
 And what'd they say?
 
 [00:12:43] Caller 2:  
-No reports. The next morning I got a phone call about ten o'clock. A friend of mine that lives over on Thousandaire. Yes, they're horrible, right? He says, "Hey, you know, I was sitting out on the patio watching the fireworks downtown." He says, "All of a sudden-" I says, "Yeah, green beans."
+No reports. The next morning I got a phone call about ten o'clock. A friend of mine that lives over on Thousandaire. Yes, they're horrible, right? He says, "Hey, you know, I was sitting out on the patio watching the fireworks downtown." He says, "All of a sudden-" I said, "Yeah, a green bean."
 
 [00:13:03] Art Bell:  
 Yes, right.
@@ -227,7 +227,7 @@ You take care.
 Okay, bye-bye. There's another Pahrumpian, and so the lines I have open for Pahrump right now, and I might just fool around with it a little bit this hour, are 727-1222 and 727-1295. And on that line, you're on the air. Hello,
 
 [00:13:28] Caller 3 (Mark):  
-Hey, Art. This is Mark. Not too far from here in Pahrump.
+Hey, Art. This is Mark. Not too far from you here in Pahrump.
 
 [00:13:31] Art Bell:  
 Hi, Mark. How are you?
