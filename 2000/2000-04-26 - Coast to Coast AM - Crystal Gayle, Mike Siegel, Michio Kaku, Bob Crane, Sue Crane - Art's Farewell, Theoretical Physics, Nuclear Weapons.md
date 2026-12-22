@@ -81,7 +81,7 @@ Well, you know, I have been cutting it back, and I get people that after the sho
 No, tell me it's not that cut, though.
 
 [00:09:09] Crystal Gayle:  
-No, it's not that cut. No, I can still wrap it around.
+No, it's not that cut. No, I can still wrap it around it.
 
 [00:09:16] Art Bell:  
 Listen, Crystal, how's the weather in Nashville? I'm headed that way.
@@ -126,7 +126,7 @@ We got the rocks.
 Okay.
 
 [00:10:38] Art Bell:  
-When you have the time, we've got the rocks.
+When you get the time, we've got the rocks.
 
 [00:10:40] Crystal Gayle:  
 Okay, we'll go rock hunting.
@@ -2032,4 +2032,4 @@ Take care, my friend.
 Okay.
 
 [03:16:50] Art Bell:  
-Good night. All right. Well, listen, I told you all that I'm not good at goodbyes, and I'm not, and that is why I prevented callers from saying goodbye to me. I made that a condition of their getting on the air with Dr. Kaku that they don't break into goodbyes from me because I don't know how to handle it, and I also don't know how in words to sum up the pleasure of such a long career on the air. I don't have words for that, and since I don't have words for it, I better not try, huh? In other words, there's nothing to say. There's literally nothing to say except goodbye. Thank you all for being here for all this time. Anybody I may have missed, we're going to repeat the first hour where I sort of stumbled through trying to say thank you and goodbye and all that sort of stuff. I'm just- I'm lousy at it. So goodbye.
+Good night. All right. Well, listen, I told you all that I'm not good at goodbyes, and I'm not, and that is why I prevented callers from saying goodbye to me. I made that a condition of their getting on the air with Dr. Kaku that they don't break into goodbyes from me because I don't know how to handle it, and I also don't know how in words to sum up the pleasure of such a long career on the air. I don't have words for that, and since I don't have words for it, I better not try, huh? In other words. In other words, there's nothing to say. There's literally nothing to say except goodbye. Thank you all for being here for all this time. Anybody I may have missed, we're going to repeat the first hour where I sort of stumbled through trying to say thank you and goodbye and all that sort of stuff. I'm just- I'm lousy at it. So goodbye.
