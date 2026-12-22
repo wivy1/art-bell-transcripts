@@ -110,7 +110,7 @@ Now answer me this question: As soon as I ask you, what's the first thing you do
 A stop.
 
 [00:17:02] Caller 1:  
-You didn't. Yeah, but you didn't answer. By the way, but stop.
+You didn't. Yeah, but you didn't answer it. By the way, but stop.
 
 [00:17:05] Art Bell:  
 Well, yeah, I'm way out of it.
@@ -302,7 +302,7 @@ Oh, hello, Art. How are you doing tonight?
 I'm just fine. Where are you?
 
 [00:26:23] Caller 2:  
-I'm calling from Louisville, Kentucky, and listening to you on WTAM.
+I'm calling from Louisville, Kentucky. I'm listening to you on WTAM.
 
 [00:26:26] Art Bell:  
 Yes, sir.
@@ -464,7 +464,7 @@ No, no, no, no.
 I mean, is there anything you can show us in photographs?
 
 [00:34:06] Caller 4 (Diane):  
-I might borrow a Polaroid and try that. I just wanted to let you know I've been listening since '94.
+I might can borrow a Polaroid and try that. I just wanted to let you know I've been listening since '94.
 
 [00:34:13] Art Bell:  
 I mean, this is some. Thank you. You. This is something you know. You should document. You really should document. If you have bruises in the shape of hands, I would really like to see them.
@@ -2099,7 +2099,7 @@ Oh, okay. All right. Fire me some email.
 I will.
 
 [02:38:09] Art Bell:  
-`artbell@mindspring.com` with some contact information. Okay. Good. Thank you very much. And we are woefully, Joshua. We're out of time. Too bad. Program is ending. Nothing I can do about that. I really, truly appreciate your being here, and obviously we will have you back again.
+`artbell@mindspring.com` with some contact information. Okay. Good. Thank you very much. And we are woefully, Joshua. We're out of time. Too bad. The program is ending. Nothing I can do about that. I really, truly appreciate your being here, and obviously we will have you back again.
 
 [02:38:26] Joshua P. Warren:  
 Sounds wonderful. Thank you, Art.
