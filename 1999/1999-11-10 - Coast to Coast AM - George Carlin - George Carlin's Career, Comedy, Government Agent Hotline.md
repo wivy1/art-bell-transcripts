@@ -1978,7 +1978,7 @@ And right now George Carlin is my guest. He'll be back in a moment, and we're go
 Yeah, and by the way, this makes a wonderful First Communion gift.
 
 [02:29:21] Art Bell:  
-No.
+Oh?
 
 [02:29:22] George Carlin:  
 Yes. Now this is this is the box set. The albums I talked about earlier from the 1970s. We took all six of them and put them in a CD box set.
@@ -1987,7 +1987,7 @@ Yes. Now this is this is the box set. The albums I talked about earlier from the
 Oh my God.
 
 [02:29:31] George Carlin:  
-And not many comedians have a box set. I'm happy to say. This is all six albums from the 70s plus a bonus album. Got to have a bonus, right?
+And not many comedians have a box set. I'm happy to say. This is all six albums from the 70s plus a bonus album. You've got to have a bonus, right?
 
 [02:29:41] Art Bell:  
 Sure.
@@ -2023,7 +2023,7 @@ It's before that. It's when I was 12. Because before I had my tape recorder, I h
 Yep.
 
 [02:30:58] George Carlin:  
-In the arcades, you put in a quarter, and for a minute, they'd record your voice, and they'd give you a little acetate record.
+In the arcade, you put in a quarter, and for a minute, they'd record your voice, and they'd give you a little acetate record.
 
 [02:31:03] Art Bell:  
 That's right. I oh yes, I remember.

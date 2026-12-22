@@ -1225,7 +1225,7 @@ Well, if HAARP can affect the ionosphere with different geomagnetic reflections 
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:40] Art Bell:  
-Make no mistake about it, you're all on this ride. Good morning from the high desert, across the ocean. Lynne McTaggart is my guest, and we're talking about intention. We're talking about the field, or if you will, the force. Intention. This is really interesting, and this may seem like a really pathetic example to all of you, but it's one that my wife and I believe in. You may recall we had a very ill. You know, we're cat people. We have cats, and we had a very ill cat, Abby. In fact, actually died on the table, as it were. And he was in with a super vet. She was really a super vet who breathed for him. Can you imagine that with a cat? She breathed for our cat and to keep him alive. And he, he came back. Ultimately, he came back. But during the time that he was ill, I was telling my wife that we'd have to get another cat. We would have to continue on. We feel like we should care for cats, and we put out this intent to get another cat, to have another cat, to have another animal in our lives. And that's when Yeti came bounding into our yard. And it's kind of like the intent went out, and oh boy, there was the answer. And it turned out our cat got well. Now we have four cats, right? But the intent went out to call a cat to arrive, and believe me, this one arrived. He was just jumping up and down, bounding around our yard. You know, like here I am, I'm home. Take me. And then he got inside and he looked at the other cats and he said, "Who are you people? I thought I was the only one." Anyway, it's like we sent out an intent and we got our answer, Lynne.
+Make no mistake about it, you're all on this ride. Good morning from the high desert, across the ocean. Lynne McTaggart is my guest, and we're talking about intention. We're talking about the field, or if you will, the force. Intention. This is really interesting, and this may seem like a really pathetic example to all of you, but it's one that my wife and I believe in. You may recall we had a very ill. You know, we're cat people. We have cats, and we had a very ill cat, Abby. In fact, actually died on the table, as it were. And he was in with a super vet. She was really a super vet who breathed for him. Can you imagine that with a cat? She breathed for our cat and to keep him alive. And he, he came back. Ultimately, he came back. But during the time that he was ill, I was telling my wife that we'd have to get another cat. We would have to continue on. We feel like we should care for cats, and we put out this intent to get another cat, to have another cat, to have another animal in our lives. And that's when Yeti came bounding into our yard. And it's kind of like the intent went out, and oh boy, there was the answer. And it turned out our cat got well. Now we have four cats, all right? But the intent went out to call a cat to arrive, and believe me, this one arrived. He was just jumping up and down, bounding around our yard. You know, like here I am, I'm home. Take me. And then he got inside and he looked at the other cats and he said, "Who are you people? I thought I was the only one." Anyway, it's like we sent out an intent and we got our answer, Lynne.
 
 [02:13:47] Lynne McTaggart:  
 Well, I think that that's you know that kind of story gets repeated all the time to me about people who, on their own little basis, try sending out in excuse me intentions in all regards and you know get a result. Now, a lot of people who work on this again, this isn't necessarily scientific, but a lot of people working and you know self-help type people who talk about it, and also gurus of a variety of Eastern type philosophies, say that when you send out an intention, send it out as this as though it's already happened. You know, I have a new cat kind of thing. I am getting a new cat. You know, instead of future tense, I would like a new cat, something like that. It's just my new cat is here, and it's like. And they also say send it out and then forget about it. And a lot of healers talk about this too. They send out their healing intent and then they go on to something else.
@@ -1603,7 +1603,7 @@ Well, see, you prove it.
 Yeah. I called eight times and got cut off eight times.
 
 [02:46:50] Art Bell:  
-All right. Anyway, your intent worked.
+All right. Well, anyway, your intent worked.
 
 [02:46:53] Caller 22 (Brent):  
 Yeah, I know. That's awesome. My name is Brent from Portland, and this is actually the first time I've ever gotten through.
@@ -1657,10 +1657,10 @@ All right, perhaps one last question. First time caller line, you're on the air.
 Hi.
 
 [02:51:07] Caller 23:  
-Hi, Art. How you doing?
+Hi, Art. How are you doing?
 
 [02:51:09] Art Bell:  
-Okay, sir. Not a lot of time, so if you got a quick one, lay it on us.
+Okay, sir. Not a lot of time, so if you've got a quick one, lay it on us.
 
 [02:51:12] Caller 23:  
 Okay, three quick points. The first thing is, I believe it was George Noory who was talking about this about how Bob Hope people would see him die, and it was like a totally different reality. Do you know what I'm talking about?
