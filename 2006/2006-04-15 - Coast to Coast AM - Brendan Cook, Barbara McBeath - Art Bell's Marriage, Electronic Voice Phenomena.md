@@ -14,7 +14,7 @@ Well, all right. So again, here I go. I mean, April 29th, away to the Philippine
 All right. This is Stephen, your fireworks buddy in Columbus, Georgia, buddy. You have done it again, haven't you?
 
 [00:25:30] Art Bell:  
-Hadn't you? Columbus, Georgia, huh? Yeah, I guess I've done it again. This pretty wild.
+Hadn't you? Columbus, Georgia, huh? Yeah, I guess I've done it again. This is pretty wild.
 
 [00:25:33] Caller 1 (Stephen):  
 Congratulations, Art.
@@ -778,7 +778,7 @@ And I hope you are.
 You know that sort of thing. And I'm sure that's what all hope. But listening to what people are about to hear, it's not the angelic future we all or most of us expect. If that's so, I mean,
 
 [00:55:28] Barbara McBeath:  
-Very different than I think we look at, at it. The normal people look at it almost childlike.
+I think it's very different than I think we look at, at it. The normal people look at it almost childlike.
 
 [00:55:38] Brendan Cook:  
 Well, and people have so many preconceived notions that you know this is Hollywood. This is, you know, what I've seen on certain Hollywood movies, and
@@ -991,7 +991,7 @@ And that's just it. And I am glad you brought that up because one of the main th
 Yeah.
 
 [01:03:39] Brendan Cook:  
-And I guess really us putting down what we think it says stems from you know just doing the show. I mean, we've got to say it sounds like something, and to us, you know, we listen to them a thousand times before we ever send them out to use. So this is just kind of what we think from listening to them that many times is what's being said.
+And I guess really us putting down what we think it says stems from you know just doing the show. I mean, we've got to say it sounds like something, and to us, you know, we listen to them a thousand times before we ever send them out to you. So this is just kind of what we think from listening to them that many times is what's being said.
 
 [01:04:00] Art Bell:  
 Another question for those who might want to venture out and try this for themselves: How many hours of recording time do you have to do generally, typically, on an average to get an EVP?
@@ -1372,7 +1372,7 @@ I could hear perhaps I be about three.
 That's what Brendan hears.
 
 [01:21:21] Art Bell:  
-I be about three. Well, Brendan heard I'm about three. Uh huh. I heard I be about three.
+I be about three. Well, Brendan heard I'm about three. Uh huh. I heard I'd be about three.
 
 [01:21:27] Barbara McBeath:  
 I be about three.
@@ -1861,7 +1861,7 @@ Okay, this one. There's no talking before it. It's just the voice. It sounds lik
 A lot of hum. All right. Well, that's pretty buried in hum, Brendan.
 
 [01:47:03] Brendan Cook:  
-Oh, it is, and I've noticed just like what was a track nine, I think, that touched my face.
+Oh, it is, and I've noticed just like what was it, track nine, I think, that touched my face.
 
 [01:47:11] Art Bell:  
 Right.
@@ -2215,7 +2215,7 @@ No, for me, I mean, in my mind, I think that these are people that have lived, h
 Incredibly sad is comes to mind after listening tonight. Gosh, some of these voices,
 
 [02:03:28] Brendan Cook:  
-And some are very and you know, like Barbara says, I don't think they're very happy. I mean, a lot of time I think that leads them to stay here. I don't think they'd be here if they were happy.
+And some are very and you know, like Barbara says, I don't think they're very happy. I mean, a lot of times I think that leads them to stay here. I don't think they'd be here if they were happy.
 
 [02:03:38] Art Bell:  
 Clearly, they're not happy, and you know, I guess in my mind, we adults have had plenty of time to go around sinning and probably get in trouble that might keep us here, or, you know, even send us down. Who knows? But I mean, children of all things, and so many of them. It just-it's so troubling to hear so many children's voices. They ought not. They should go straight to heaven without passing. Go.
