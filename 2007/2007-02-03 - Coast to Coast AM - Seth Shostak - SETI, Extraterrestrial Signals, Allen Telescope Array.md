@@ -221,10 +221,10 @@ Right. Another reason we wouldn't have tides is if that elevator of water stops 
 Okay, it's going to be a very long time before the moon moves far enough away from the Earth to cause the kind of climate change that, as you just pointed out, we're undergoing right now. So, if you want to worry about climate change, Kay, worry about the one we're going through right now.
 
 [00:29:28] Caller 5 (Kay):  
-I am.
+I am. I am.
 
 [00:29:30] Art Bell:  
-Yeah. Yeah. That's a real serious one. As far as the moon, slowly, slowly moving away, everything is slowly moving away. In fact, when you talk to physicists, they will tell you that eventually we'll be all alone. You look up into the sky and you will see no stars at night. Now, this is not a worry for this generation, nor the next, nor any generation. As far as we can see, it'll be millions or billions of years. However, the climate. I should have a little beep thing, you know, so I can be consistent with what's going on and beep myself when I say climate change or global beep warming. Let's worry about the one that's going on right now. The one that I like the commercial. I don't know who's running it on TV. The public service announcement, I guess it is, where there's a fellow standing on the train tracks, and there's a train racing toward him, and there's some verbiage that says something like, "Well, what do I care? I won't be here in 30 years." And he steps aside, and there's his little daughter, and of course she's about to get smacked by the train. That's worth thinking about. Paul, in Oklahoma City, I believe, Oklahoma. You're on the air.
+Yeah. Yeah. That's a real serious one. As far as the moon, slowly, slowly moving away, everything is slowly moving away. In fact, when you talk to physicists, they will tell you that eventually we'll be all alone. You'll look up into the sky and you will see no stars at night. Now, this is not a worry for this generation, nor the next, nor any generation. As far as we can see, it'll be millions or billions of years. However, the climate. I should have a little beep thing, you know, so I can be consistent with what's going on and beep myself when I say climate change or global beep warming. Let's worry about the one that's going on right now. The one that I like the commercial. I don't know who's running it on TV. The public service announcement, I guess it is, where there's a fellow standing on the train tracks, and there's a train racing toward him, and there's some verbiage that says something like, "Well, what do I care? I won't be here in 30 years." And he steps aside, and there's his little daughter, and of course she's about to get smacked by the train. That's worth thinking about. Paul, in Oklahoma City, I believe, Oklahoma. You're on the air.
 
 [00:30:49] Caller 6 (Paul):  
 Congratulations to you and your lovely wife, Art.
@@ -335,7 +335,7 @@ Based on what?
 Based on what?
 
 [00:37:53] Caller 8 (Henry):  
-Based on the observations of the black holes, which he says are the cause of the magnetic disturbances that shifts the poles. There's black holes, you know, floating around out in space all over.
+Based on the observations of the black holes, which he says are the cause of the magnetic disturbances that shift the poles. There's black holes, you know, floating around out in space all over.
 
 [00:38:10] Art Bell:  
 Well, there are black holes, but I'm actually though we can detect the presence of black holes, I wasn't aware that we knew enough about them to predict a pole shift based on anything like that. Now, eventually, I suppose a pole shift is going to occur, but if the last one occurred nigh onto about 800,000 years ago, well, I'd have to do more research. Jim in Arizona, you're on the air, west of the Rockies.
@@ -680,7 +680,7 @@ We didn't know that because the first planets found around other stars weren't f
 What we don't know is whether life is common.
 
 [01:06:27] Seth Shostak:  
-Well, right, exactly. We still don't know that because we haven't found any life, you know, anywhere else. Not even microbes, not yet, not yet. But it turns out that at least there are a lot of worlds that might support life. I mean, in our solar system, right? There are seven other worlds we know about that might have some liquid water. That doesn't mean they have life, but at least they have the conditions such that if you were to take, you know, all the microbes on Earth and throw them at these worlds, some of those microbes would survive on these worlds, so they could host life. It doesn't mean they have it, but so that's you know that's a pretty optimistic thing. The other thing that we found out, and this is actually also very recent, is that life began on Earth very early. There's fossil. There are fossils that are three and a half billion years old on this planet, and you know the Earth was only inhabitable beginning about 3.8 billion years ago. So really, what I'm saying with all these numbers is that as soon as Earth could support life, Bam! There was life. It sounds like it got started right away, which suggests that it's like walking into a casino in Las Vegas, putting in a quarter, pulling the handle, and you win $10,000. You know, if that's the case, that bet must have been fairly probable. Either that, or you're extraordinarily lucky.
+Well, right, exactly. We still don't know that because we haven't found any life, you know, anywhere else. Not even microbes, not yet, not yet. But it turns out that at least there are a lot of worlds that might support life. I mean, in our solar system, right? There are seven other worlds we know about that might have some liquid water. That doesn't mean they have life, but at least they have the conditions such that if you were to take, you know, all the microbes on Earth and throw them at these worlds, some of those microbes would survive on these worlds, so they could host life. That doesn't mean they have it, but so that's you know that's a pretty optimistic thing. The other thing that we found out, and this is actually also very recent, is that life began on Earth very early. There's fossil. There are fossils that are three and a half billion years old on this planet, and you know the Earth was only inhabitable beginning about 3.8 billion years ago. So really, what I'm saying with all these numbers is that as soon as Earth could support life, Bam! There was life. It sounds like it got started right away, which suggests that it's like walking into a casino in Las Vegas, putting in a quarter, pulling the handle, and you win $10,000. You know, if that's the case, that bet must have been fairly probable. Either that, or you're extraordinarily lucky.
 
 [01:07:46] Art Bell:  
 So that would suggest that where conditions are decent for the light kind of life we understand, there probably is going to be life at some level.
@@ -1046,7 +1046,7 @@ There's a little bit of tax money that's gone into some of the electronics for r
 What about the rest of the world, Seth? Are they spending any government money anywhere on this?
 
 [01:34:45] Seth Shostak:  
-Yeah, not much, but there is some. The Italians are, you know, it's at a state university, so that's you know tax money. Okay, and the Australians had also a university project, and of course that's tax money too. Actually, one of the more interesting things about SETI is that it is mostly an American project and has been, has always been. And coming into the field, I said I was somewhat surprised at that because I come from radio astronomy, which is very much international.
+Yeah, not much, but there is some. The Italians are, you know, it's at a state university, so that's you know tax money. Okay, and the Australians, the Australians had also a university project, and of course that's tax money too. Actually, one of the more interesting things about SETI is that it is mostly an American project and has been, has always been. And coming into the field, I said I was somewhat surprised at that because I come from radio astronomy, which is very much international.
 
 [01:35:17] Art Bell:  
 Sure.
@@ -1157,7 +1157,7 @@ Okay, but they do not say you can't aim your antenna at Zeta Reticuli, for examp
 No, they don't say that. But if you were transmitting somewhere in the microwave region and you really were transmitting into space, inevitably you'd collide with somebody's satellite. You'd be on the input frequency of somebody's satellite somewhere, and you'd end up getting in trouble. I bet you.
 
 [01:45:33] Seth Shostak:  
-Well, I'm not so sure of that. Work it out. I mean, we're not going to work it out here now. But you know, if you work out the numbers, if you have some backyard antenna that's you know it's maybe ten feet across. It's maybe fifteen feet across. It's not thousand feet across. So, and then you put your fifteen hundred watt transmitter on it. You aim it up in the sky, and some satellite zips through the beam there in a matter of two seconds. I don't think you're going to cause it a heck of a lot of damage.
+Well, I'm not so sure of that. Work it out. I mean, I'm not going to work it out here now. But you know, if you work out the numbers, if you have some backyard antenna that's you know it's maybe ten feet across. It's maybe fifteen feet across. It's not thousand feet across. So, and then you put your fifteen hundred watt transmitter on it. You aim it up in the sky, and some satellite zips through the beam there in a matter of two seconds. I don't think you're going to cause it a heck of a lot of damage.
 
 [01:46:00] Art Bell:  
 Unless you're anywhere near the Clarke Belt, then you do all kinds of damage. You might even black out HBO or something.
@@ -1169,7 +1169,7 @@ Well, you may have hit something there.
 It's happened actually. I won't talk a lot about it, but it's happened. So, if there were aliens, if we were visited by aliens, here's another question here on the list, and I'd I love it because I'd like to see you answer it. What do you think they would look like?
 
 [01:46:27] Seth Shostak:  
-Yeah, get that question a lot because people do want. I think that the first question we would ask the aliens, I mean, aside from the possibility that they might be here, but if you established radio contact, not just picking up a signal, but suppose they were close enough that you could actually have a conversation.
+Yeah, get that question a lot because people do want it. I think that the first question we would ask the aliens, I mean, aside from the possibility that they might be here, but if you established radio contact, not just picking up a signal, but suppose they were close enough that you could actually have a conversation.
 
 [01:46:46] Art Bell:  
 Oh, that would scare the hell out of people.
