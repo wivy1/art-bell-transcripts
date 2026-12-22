@@ -104,10 +104,10 @@ Good evening, Art. This is Blair in Sedona, Arizona.
 Hi, Blair.
 
 [00:10:59] Caller 2 (Blair):  
-I wanted to talk about Dr. Greer's 2001 disclosure video, a couple of testimonials given by a former staffer of the Eisenhower White House and a former Air Force E9 fellow on NRO. His name was, let me see. Daniel. All right.
+I wanted to talk about Dr. Greer's 2001 disclosure video, a couple of testimonials given by a former staffer of the Eisenhower White House and a former Air Force E9 fellow on NRO. His name was, let me see. Daniel.
 
 [00:11:16] Art Bell:  
-Well, hold the name. I'll tell you what. You're calling about Dr. Greer, right?
+All right. Well, hold the name. I'll tell you what. You're calling about Dr. Greer, right?
 
 [00:11:20] Caller 2 (Blair):  
 Yes, I am.
@@ -578,10 +578,10 @@ And once it's happened to you, you know, we were talking about that. Once you've
 Yeah, yeah. It's it. You those who haven't experienced don't understand it, and I've tried to tell people, and they kind of wonder. But they never.
 
 [00:28:29] Art Bell:  
-They can't fully understand it. No, they'll never understand it. No. But then once you've seen it, it's all over. Your life has changed, and that's what I tried to impart. And I didn't do it nearly so well as you're doing it for me. Thank you.
+They can't fully understand it. No, they'll never understand it. No. But then once you've seen it, it's all over. Your life has changed, and that's what I tried to impart. And I didn't do it nearly so well as you're doing it for me.
 
 [00:28:42] Caller 6:  
-It's a different matter, but I can continue for just a bit here. But they flew to the north, and they it was like they up and just took off, and it took about five seconds for them to go to the horizon, and they were about the size of if you fully extend your arm up into the sky, they would have been about the size of your hand.
+Thank you. It's a different matter, but I can continue for just a bit here. But they flew to the north, and they it was like they up and just took off, and it took about five seconds for them to go to the horizon, and they were about the size of if you fully extend your arm up into the sky, they would have been about the size of your hand.
 
 [00:29:11] Art Bell:  
 That's pretty big.

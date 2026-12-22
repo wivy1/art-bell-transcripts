@@ -49,7 +49,7 @@ Hi there, Art. I just want to say you're the best, and I want to talk about all 
 That's too much to talk about. I mean, can you lump them all together, sort of?
 
 [00:25:45] Caller 1:  
-Yeah, I can. I think there are a certain group of people, and I think they should be on the show all the time and a lot more. And they provide a certain credibility and a certain way of life in thinking.
+Yeah, I can. I think there are a certain group of people, and I think they should be on the show all the time and a lot more. And they provide a certain credibility and a certain way of life and thinking.
 
 [00:26:00] Art Bell:  
 Well, what is it specifically that you like about them?
@@ -772,7 +772,7 @@ I've done both.
 Okay. Well. So there are ways that Earth could be cooled. It could be done. Technology could save us.
 
 [01:50:36] Peter Ward:  
-I think technology will have to save us. And again, in this book, I argue that we need to engineer our way out of these things. That the Gaia hypothesis says that if we simply go back to nature, nature will take care of us. That's pretty naive. We need to understand that there are 6.5 billion of us. That we would like to reduce that population. I don't see it happening anytime soon, and therefore, unless you have some huge global disaster that wipes out a lot of people, which doesn't seem in the offing, we got a lot of mouths to feed, and the only way to do that is through technology. You just have to sort of suck it up and say, you know, this is the hand we're dealt. Let's do the best to cause the least misery out there that we can.
+I think technology will have to save us. And again, in this book, I argue that we need to engineer our way out of these things. That the Gaia hypothesis says that if we simply go back to nature, nature will take care of us. That's pretty naive. We need to understand that there are 6.5 billion of us. That we would like to reduce that population. I don't see it happening anytime soon, and therefore, unless you have some huge global disaster that wipes out a lot of people, which doesn't seem in the offing, we've got a lot of mouths to feed, and the only way to do that is through technology. You just have to sort of suck it up and say, you know, this is the hand we're dealt. Let's do the best to cause the least misery out there that we can.
 
 [01:51:21] Art Bell:  
 What have we got? About 6.5 billion now.
@@ -877,7 +877,7 @@ Yeah, we touch on it as to interestingly enough, Roth said he got this idea abou
 Well, well, I won't ask that. I won't ask that question. I'm curious. You keep saying it will be up to engineers to solve the problems. My question about that is that, in my experience, engineers are people who are really good at precision, and that's what we want them for. We want them to build bridges we can drive over, over and over and over again. But are you talking? Do you mean engineers, or do you mean investigators of all sorts-physicists, chemists, the creative sorts that sit around and scratch their heads, and say, "Hey, what do we do?" And I'll get off the phone and listen to your answer. Thank you very much, and I'll read your book.
 
 [02:06:21] Peter Ward:  
-No, I mean you're absolutely correct. It's all the creativity that we can get. I just try to take a view of this book of being realistic, and the realism is that all these people are not going to go away very soon. It'd be wonderful if you know we have this TV series, "Life Without People" or "The Earth Without People" or whatever it is. It's kind of a wishful thinking. Maybe we'll just go away. It's going back to that guilt for being humans. Let that go. You know, we are a pretty wondrous creature. Let's make the best of it. Let's try to reduce human misery, and we're going to have to do that with our brains. So, what I've tried to do is write a very hopeful book.
+No, I mean you're absolutely correct. It's all the creativity that we can get. I just try to take a view of this book of being realistic, and the realism is that all these people are not going to go away very soon. It'd be wonderful if you know we have this TV series, you know, "Life Without People" or "The Earth Without People" or whatever it is. It's kind of a wishful thinking. Maybe we'll just go away. It's going back to that guilt for being humans. Let that go. You know, we are a pretty wondrous creature. Let's make the best of it. Let's try to reduce human misery, and we're going to have to do that with our brains. So, what I've tried to do is write a very hopeful book.
 
 [02:06:57] Art Bell:  
 Okay, Dustin, I believe it is in Oklahoma. You're on with Professor Ward.
@@ -937,7 +937,7 @@ It's good to talk with you again.
 And with you.
 
 [02:09:45] Caller 9 (Jason):  
-If you don't mind, I have a half a legal pad of topics I'd like to bring up with your guest.
+If you don't mind, I have a half a legal pad of topics I'd like to bring up with your guests.
 
 [02:09:51] Art Bell:  
 No, that's too many. Pick your favorite and let her rip.
