@@ -16,7 +16,7 @@ Hi, Art. It's Anthony from St. Louis. Long time no talk.
 Well, it has been a long time. How you doing?
 
 [00:27:20] Caller 1 (Anthony):  
-Pretty good. Hey, listen, a lot of things have come up on the past couple months. I got your book. Got today it was autographed. Excellent job, Art.
+Pretty good. Hey, listen, a lot of things have come up on the past couple months. I got your book. Got it today. It was autographed. Excellent job, Art.
 
 [00:27:28] Art Bell:  
 Oh, thank you. It is. It really is a good book.
@@ -2673,7 +2673,7 @@ You mean down toward the capital?
 Ah, so in the southern part of Alaska, they're having snow.
 
 [02:33:14] Art Bell:  
-Well, that would that would that would make sense because the the jet stream has come south. So it would make sense that Juno would be getting dumped on. And by the way, we're going on the air, or we did in Juno. I don't know which. I think we're going on the air, real soon in Juno with Coast to Coast AM. They already take Dreamland, but we're going to be on the air. So we'll be hearing a lot from Juno.
+Well, that would that would that would make sense because the the jet stream has come south. So it would make sense that Juneau would be getting dumped on. And by the way, we're going on the air, or we did in Juneau. I don't know which. I think we're going on the air, real soon in Juneau with Coast to Coast AM. They already take Dreamland, but we're going to be on the air. So we'll be hearing a lot from Juneau.
 
 [02:33:37] Caller 35:  
 Well, this is by Catchcan.
@@ -2790,7 +2790,7 @@ I'm kind of interested to see if they call you back and see what they have to sa
 Yeah, I'm sure they'll call today, and I'm sure they'll be very disappointed. They'll say, "Well, why?" And then I'll have to try to explain it, and so they
 
 [02:39:17] Caller 36 (Chris):  
-May not understand that they don't have that over their radio shows like you have. They only have what four TV stations there, you know, that one, two, three, and four.
+May not understand that they don't have that over there, radio shows like you have. They only have what four TV stations there, you know, that one, two, three, and four.
 
 [02:39:25] Art Bell:  
 Right.

@@ -7,7 +7,7 @@
 [00:00:19] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening or good morning, as the case may be, and welcome to a big shoo, as Sullivan used to say. From the Hawaiian and Tahitian Islands west- eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole. Wherever you may be and worldwide on the internet, thanks to broadcast.com. Thank you, broadcast.com. And soon, Intel and broadcast.com will be bringing you streaming live video of this program along with the audio.
 
-All right, I've got a brief announcement. Very nice one. The latest station to join our pre-feed every night is none other than KSFO. KSFO in San Francisco notified us today. The beginning Monday, they're going to start the show at eight o'clock at night Pacific time, two hours early. And they'll be carrying the last two hours for those in the Bay Area that could not stay up late enough to hear it the night before, and this has really gone bananas. As a matter of fact, with KSFO, we have about a hundred radio stations now. It's amazing. I would announce that about two weeks ago. Now taking the pre-feeds. Thank you, Jack Swanson, for carrying the show before the show, and they kind of sort of dovetail one into the other.
+All right, I've got a brief announcement, a very nice one. The latest station to join our pre-feed every night is none other than KSFO. KSFO in San Francisco notified us today. The beginning Monday, they're going to start the show at eight o'clock at night Pacific time, two hours early. And they'll be carrying the last two hours for those in the Bay Area that could not stay up late enough to hear it the night before, and this has really gone bananas. As a matter of fact, with KSFO, we have about a hundred radio stations now. It's amazing. I would announce that about two weeks ago. Now taking the pre-feeds. Thank you, Jack Swanson, for carrying the show before the show, and they kind of sort of dovetail one into the other.
 
 Anyway, in a moment, Peter Davenport has got a report for you about something that has just happened. National news: Senate Friday unanimously, how unusual! Voted on rules for the president's impeachment trial with opening arguments set now for next week. Moments after the 100 to zero vote, a formal summons was dispatched to the White House, and I saw it go. And they had this big vehicle and they drove it really dramatically slowly toward the White House with the summons. You know, surprised they didn't use a hearse.
 
@@ -219,7 +219,7 @@ Censure, yes.
 Okay. Yeah, that's kind of my call too. So we agree. All right. Do you want to outline a little bit of I guess what you've been doing and what we've got coming up tonight.
 
 [00:24:03] Stephen Bassett:  
-Yeah, let me put this program in perspective, and I'll try to be quick on this. Hope some of your listeners have got a good memory. One year ago, actually last Tuesday, the fifth of January, you hosted a program similar to this one, where the centerpiece was the public airing by Dr. Steven Greer of briefings on the UFO issue given to President Clinton, Hillary Clinton, advisors to the president, and the CIA Director Admiral Woolsey.
+Yeah, let me put this program in perspective, and I'll try to be quick on this. I hope some of your listeners have got a good memory. One year ago, actually last Tuesday, the fifth of January, you hosted a program similar to this one, where the centerpiece was the public airing by Dr. Steven Greer of briefings on the UFO issue given to President Clinton, Hillary Clinton, advisors to the president, and the CIA Director Admiral Woolsey.
 
 [00:24:28] Art Bell:  
 That's right.
@@ -1010,7 +1010,7 @@ Bill, can you supply those?
 I certainly can. It's in black and white in the book memoirs.
 
 [02:08:26] Art Bell:  
-Are you going to print? You are going to print it soon.
+Are you going to print it? You are going to print it soon.
 
 [02:08:28] William J. Birnes:  
 And the other thing, yeah, this we're going to print it. We're parts of this we're going to print through the auspices of the magazine. So you'll see some material in the magazine. We're looking for a way. We don't have a way yet, but we're looking for a way to do another edition called Day After Roswell II with the raw material that didn't get into the book, printed as raw material in Day After Roswell II, the Corso files. This is what we want to do, and we're looking for a way to do it. In some cases where we have Phil Corso's own handwritten documents, we want to do these on facing pages so you can read in typescript in regular book format what Phil wrote in his reports, and on the facing page is a photograph of the actual document. So we're trying to find a way to do this.
@@ -1603,7 +1603,7 @@ I talked to other journalists and I said, why don't you all speak up for these p
 Well, yeah, it's kind of like, hey, I've got a family.
 
 [03:15:50] Jim Marrs:  
-That's right. This is nothing new. I've dealt with this my entire journalism career. This even back into the '60s. The people I knew and the people I've known and throughout my lifetime career in journalism, who I considered the very, very best of the investigative reporters, didn't last long. They were all out pretty quick.
+That's right. Steve, this is nothing new. I've dealt with this my entire journalism career. This even back into the '60s. The people I knew and the people I've known and throughout my lifetime career in journalism, who I considered the very, very best of the investigative reporters, didn't last long. They were all out pretty quick.
 
 [03:16:12] Art Bell:  
 Well, this is something very.

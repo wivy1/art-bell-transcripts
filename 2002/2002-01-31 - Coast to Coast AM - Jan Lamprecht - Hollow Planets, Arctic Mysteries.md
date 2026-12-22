@@ -212,7 +212,7 @@ Okay, the thing that they might be missing is that maybe the mass of the Earth i
 Yes,
 
 [00:24:40] Jan Lamprecht:  
-And I spoke to a microwave engineer, for example, who's very interested in the electricity gravity thing, and among the things he said to me was he believes that if there are currents, electric currents that run in parallel, that they will increase gravitational attraction. So what you could end up with is if there are other influencing factors inside the Earth, because we know the Earth is definitely not as neutral and as dormant as the lead ball. The Earth is actually quite a vibrant, almost living entity. It's got electric currents running along the surface of the Earth. Oh yes. Electric currents running deep inside the Earth. So how do we know that those things do not affect gravitational attraction?
+And I spoke to a microwave engineer, for example, who's very interested in the electricity gravity thing, and among the things he said to me was he believes that if there are currents, electric currents that run in parallel, that they will increase gravitational attraction. So what you could end up with is if there are other influencing factors inside the Earth, because we know the Earth is definitely not as neutral and as dormant as the lead ball. The Earth is actually quite a vibrant, almost living entity. It's got electric currents running along the surface of the Earth. It's got electric currents running deep inside the Earth. So how do we know that those things do not affect gravitational attraction?
 
 [00:25:24] Art Bell:  
 Well, we don't know, and in fact, I would agree that it seems quite likely.
@@ -773,25 +773,25 @@ Oh, the Congo with its volcano. Nothing apart from the human tragedy and all tha
 [01:37:50] Art Bell:  
 All right, let me jump back to the phones very quickly. Wildcard line, you're on the air with Jan Lamprecht. Hi.
 
-[01:37:56] Caller 2 (Marlene):  
+[01:37:56] Caller 2 (Marlena):  
 Hello.
 
 [01:37:57] Art Bell:  
 Hello. Hi.
 
-[01:37:58] Caller 2 (Marlene):  
+[01:37:58] Caller 2 (Marlena):  
 Am I on?
 
 [01:37:59] Art Bell:  
 Yes, you're on, ma'am.
 
-[01:37:59] Caller 2 (Marlene):  
-Oh, sorry about that. It's Marlene calling from Toronto, Canada.
+[01:37:59] Caller 2 (Marlena):  
+Oh, sorry about that. It's Marlena calling from Toronto, Canada.
 
 [01:38:02] Art Bell:  
 Yes.
 
-[01:38:03] Caller 2 (Marlene):  
+[01:38:03] Caller 2 (Marlena):  
 And I wanted to know if John knew about it's actually a U.S. Navy ship in 1957. There was a gentleman, William Cooper, that was in the observation tower, and all of a sudden he observed these objects going in and out of the ocean. He then called another man that was on duty. They observed it. Before long, the whole ship on one side was full of the people there watching it for quite a number of times because there was a lot of ships doing this. Now, event they did report it, and eventually they were sworn to silence. This was a person you know, I think, Art Salovec, the host of a TV station here in Toronto.
 
 [01:38:43] Art Bell:  

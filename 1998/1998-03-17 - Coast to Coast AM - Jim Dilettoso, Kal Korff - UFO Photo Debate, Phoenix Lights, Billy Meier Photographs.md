@@ -431,7 +431,7 @@ Then Jim, why don't you get the book and start? Then why don't you start by look
 Yes, I am because you have made allegations, including slanderous, against me, and I just want to know if you're for real,
 
 [00:41:59] Kal Korff:  
-Jim, you haven't seen the book, unless you're psychic, how can you tell what's in it?
+Jim, if you haven't seen the book, unless you're psychic, how can you tell what's in it?
 
 [00:42:07] Jim Dilettoso:  
 Well, I'm a good judge of character and I'm a good judge of intentions.
@@ -1766,7 +1766,7 @@ Okay, I'm sorry.
 That I'm not going to air.
 
 [02:11:34] Kal Korff:  
-Okay, Art Docc Hilford was with Jim Dilettoso years ago. His quote is something to this effect: "It's a lie." Well, fine, Jim, but he says you're a con artist, and the tape is out there. Who is nineteen years old? I didn't record the tape. I never knew who Hilford was. I heard a copy of the tape when he was on. I. What I think it was Erskine Show, if I remember in Phoenix, his radio show.
+Okay, Art Docc Hilford was with Jim Dilettoso years ago. His quote is something to this effect: "It's a lie." Well, fine, Jim, but he says you're a con artist, and the tape is out there. Who is nineteen years old? I didn't record the tape. I never knew who Hilford was. I heard a copy of the tape when he was on. I. What I think it was Erskine's show, if I remember in Phoenix, his radio show.
 
 [02:11:59] Jim Dilettoso:  
 Part of you being on the air.
@@ -1889,7 +1889,7 @@ Okay. Can we make sure he answers the question?
 Well, we got a straight we got a straight answer to the first one. Let's move on now to the second one. When Don the Don Ecker show, go ahead.
 
 [02:18:13] Jim Dilettoso:  
-When Don Ecker called me and invited me to be on the show, I agreed and came on the show. And the first part of the show where he asked me about my educational background, I said I have a high school diploma. I have over a hundred Navy credits in various colleges, and I have no degree. And I've taught at universities and blah blah blah. The first caller in was Kal Korff, who slammed me with this McGill thing. And to excuse the situation and try to cover my tracks, I deliberately said, Yeah, it's an honorary degree.
+When Don Ecker called me and invited me to be on the show, I agreed and came on the show. And the first part of the show where he asked me about my educational background, I said I have a high school diploma. I have over 180 credits in various colleges, and I have no degree. And I've taught at universities and blah blah blah. The first caller in was Kal Korff, who slammed me with this McGill thing. And to excuse the situation and try to cover my tracks, I deliberately said, Yeah, it's an honorary degree.
 
 [02:19:02] Art Bell:  
 Why? Okay, well, that was an untruth.
@@ -2399,7 +2399,7 @@ Hey, but Jim, you were quoted. It showed you in that piece that saying that you.
 Well, you do understand, though, Kal, why you get so labeled because of the reputation of the publisher.
 
 [02:46:25] Kal Korff:  
-Yes, but you know something? For those publishers that publish UFO books that are total There's not the same standard there, Art. The fact is, I am not a debunker. I am not a skeptic. I am a UFO researcher, pure and simple. Not every case comes up as a real UFO, and we have to cleanse the database.
+Yes, but you know something? For those publishers that publish UFO books that are total bogus, there's not the same standard there, Art. The fact is, I am not a debunker. I am not a skeptic. I am a UFO researcher, pure and simple. Not every case comes up as a real UFO, and we have to cleanse the database.
 
 [02:46:44] Art Bell:  
 That's true.

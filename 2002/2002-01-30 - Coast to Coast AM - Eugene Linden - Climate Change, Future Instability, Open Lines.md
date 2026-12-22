@@ -1771,7 +1771,7 @@ Hello.
 Hi.
 
 [02:33:40] Caller 13:  
-Hey. Two part question. I'm going to hang up and listen.
+Hey, two-part question, and I'm going to hang up and listen.
 
 [02:33:43] Art Bell:  
 All right.

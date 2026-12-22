@@ -813,7 +813,7 @@ I know,
 Not in my backyard. And believe me, I can see their point. You know, I live way off grid, six miles from the nearest place where you could plug in a light off the grid.
 
 [00:53:03] Art Bell:  
-Oh, well, then you're if you're that far from even a connection to the grid, then you have no choice.
+Oh, well, then you're if you're that far from even a connection to the grid, then you had no choice.
 
 [00:53:10] Richard Perez:  
 Well, no, I had no choice, and that's what got me started in 1970.
@@ -1467,7 +1467,7 @@ All right, let's get political for a second. I think we all know who President B
 Well, as far as the energy policy of George Bush, it was a total disaster. I mean, Dick Cheney won't even tell us what went on on the secret backroom meetings with Ken Lay of Enron fame that structured his entire energy program, and so we don't even know what went on there. What we do know is that oil has hit $44 a barrel, highest ever, and it isn't likely to come down. We've seen an end to cheap oil. Period.
 
 [01:37:38] Art Bell:  
-You really believe that's true? Yeah. They talk a little vaguely about maybe energy prices coming down, perhaps after the summer, but by and large, you don't think that's going to happen, do you? You believe that the energy prices have gone up and they're going to keep going up and they're not going down again?
+Do you really believe that's true? Yeah. They talk a little vaguely about maybe energy prices coming down, perhaps after the summer, but by and large, you don't think that's going to happen, do you? You believe that the energy prices have gone up and they're going to keep going up and they're not going down again?
 
 [01:37:56] Richard Perez:  
 That's right. That's right. We have a worldwide natural gas shortage. We have a worldwide petroleum shortage. We're demanding more of it all the time. We've passed the peak of easy to get at stuff, easy to mine, easy to pump, easy to transport. It's going to get much, much more expensive, and in transportation particularly. Now, in electricity, well, here in America, we got a lot of coal, and we can keep mining it and we can keep burning it for a while. But the environmental effects of doing this are becoming increasingly obvious. The price of electricity has been going up. The new power plants that utilities have been installing are, by and large, gas-fired, and gas is going up.
@@ -2292,7 +2292,7 @@ Oh, extremely happy. So much so that commercially made biodiesel is available in
 No kid, really?
 
 [02:42:03] Richard Perez:  
-Yes, and it costs a bit more than regular diesel. Why? I have no idea. Maybe because it's new.
+Yes, and it costs a bit more than regular diesel. Why? I have no idea. Mainly because it's new.
 
 [02:42:11] Art Bell:  
 But you're telling me now. I've got a an RV. It's a diesel RV, and so I could go fill up somewhere on this stuff and smell like a big rolling French fry. Yeah, you're telling me. Yeah, and it wouldn't harm my diesel engine. No. Well, that kind of sounds like fun.
@@ -2379,7 +2379,7 @@ Okay, well, I'll let you know the latest. I'm going to do that pretty soon. Wild
 Hello. I'm calling about, well, a quick program note. Tomorrow when you do the UFO thing, a bumper song that you don't play very much is wonderful, called "If I Ever Am Abducted, Don't Let It Be the Gray-" Oh, it's been a long time. If you have that, it's so wonderful.
 
 [02:45:58] Art Bell:  
-All right. Well, we'll-
+All right. Well, we'll see.
 
 [02:45:59] Caller 19:  
 Okay. The other thing is, there is a Skycar that you interviewed the professor that was making that some years-

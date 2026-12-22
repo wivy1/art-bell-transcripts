@@ -16,7 +16,7 @@ His interest in UFOs began after reading Budd Hopkins' book Missing Time. Then a
 So that's a pretty full plate for anybody's life, I would say, and a little fuller than mine has been certainly, and I think most. In just one moment, we'll get to John Lear, and I think you'll find him more than just a little fascinating. Now, ladies and gentlemen, here comes John Lear. John, well, wait a minute. Let me put you on hold there and bring you up here, John. It's been a long time since we've had you on the program. Welcome back.
 
 [00:05:47] John Lear:  
-Well, thank you. Yeah, sure has been. It's been, what, over a year?
+Well, thank you. Yeah, it sure has been. It's been, what, over a year?
 
 [00:05:50] Art Bell:  
 At least that long, John. And the network in that time has grown magnificently. I think we've gone from about twenty-eight stations to about one hundred and twenty.
@@ -1253,7 +1253,7 @@ Apparently, some of them can do that. But according to some of the abduction sto
 Yeah, it's true. I had John Mack on the program about three weeks ago. John.
 
 [01:41:52] John Lear:  
-Very interesting guy, and I really enjoyed his book. It was more the same, but it's interesting stuff. It
+Very interesting guy, and I really enjoyed his book. It was more of the same, but it's interesting stuff. It
 
 [01:41:58] Art Bell:  
 Is. You know about the incident in which some young lady apparently set him up.
@@ -2047,7 +2047,7 @@ Oh, I see. Okay, my mistake. But anyway, they did allude to the time travel too,
 Yeah, they had that same experience.
 
 [02:21:05] Caller 23 (Sunshine):  
-Yeah, wonderful show. Thanks for having it.
+Yeah, wonderful show. Thanks for having us.
 
 [02:21:07] Art Bell:  
 All right, thanks for making the call and good morning on the toll-free line. You're on the air with John Lear. Hello. That was it, I guess, John. On the first-time caller line, you're on the air with John Lear. Hello.
@@ -2604,7 +2604,7 @@ Okay. Well, thanks a lot.
 Thank you very much for the call. And it'll have to be fast, but we'll do one more here on the wild card line. You're on the air. Hello.
 
 [02:44:53] Caller 33:  
-Oh, hello. I was wondering, Mr. Lear, has ever read people such as Charles Fort and H. P. Lovecraft and people like that.
+Oh, hello. I was wondering if Mr. Lear has ever read people such as Charles Fort and H. P. Lovecraft and people like that.
 
 [02:45:02] John Lear:  
 I'm sorry, what's the name?
