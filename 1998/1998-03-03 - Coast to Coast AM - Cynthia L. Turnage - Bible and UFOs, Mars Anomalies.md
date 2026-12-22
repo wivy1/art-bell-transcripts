@@ -620,7 +620,7 @@ Okay, here you. All right. Oh, you can't do it right now. Oh, the scanner's not 
 Oh.
 
 [00:30:30] Cynthia L. Turnage:  
-We don't have software loaded on. See, we've been having computer problems. He just had to rebuild my computer. He knows how to do stuff like that. My husband's a genius. I mean, kind of like Nikola Tesla.
+We don't have the software loaded up. See, we've been having computer problems. He just had to rebuild my computer. He knows how to do stuff like that. My husband's a genius. I mean, kind of like Nikola Tesla.
 
 [00:30:41] Art Bell:  
 Well, too bad. Gee, I would just dearly love to get some of these photographs. Let me ask you this.
@@ -782,7 +782,7 @@ Right below that one, and then I have a picture of the Phobos 2 in there also th
 Boy, I have got to get my hands on some of these pictures.
 
 [00:39:04] Cynthia L. Turnage:  
-Get my book. I will send you some though, some of the photos.
+Well, get my book. I will send you some though, some of the photos.
 
 [00:39:11] Art Bell:  
 I will get them up. I promise on the website as soon as I can.
@@ -1940,7 +1940,7 @@ Well, I've never heard anyone else make a comment about that in the Mormon Churc
 Well, there's a lot of churches that do believe that heaven is a planet, but they don't really publicize that and talk about it that much. Because you got to understand, religion has become so distorted because they, when they translated the Bible, they tried to make it into a generic deity, and they removed these references to Elohim. It appears 3,500 times in the Old Testament.
 
 [01:41:37] Caller 16 (Mary):  
-So I think they tried to take the people's personal power out of it. I think that the church was afraid that people could have a relationship with Jesus or the Lord on their own without going to the church.
+So I think they tried to take the people's personal power out of it. I think that the church was afraid that people could have a relationship with Jesus or the Lord on their own without going through the church.
 
 [01:41:53] Cynthia L. Turnage:  
 Well, that could be part of it, but my main point is that the Bible has been so twisted and warped by the translators that when you go and get one in the store, you're not getting the literal interpretation. You're getting what they want you to see. That's why I've done all this work. That's why I've dug through all this and found all what the words really mean, so I can show everybody that this is a race of beings we're talking about, not one generic deity that they've changed Elohim to God or even God's name, where it's written out as YHWH. They just obliterate that now and just put God.
@@ -2123,7 +2123,7 @@ Yeah, they were built by Earth slaves.
 Huh?
 
 [01:47:41] Caller 18:  
-The extraterrestrials had brought slaves from Earth to Mars and Moon and different hidden planets and asteroids because they've got that capability of traveling that far by far easy. If you ever seen the movie like Contact, you know I mean that's like peanuts to them, you know.
+The extraterrestrials had brought slaves from Earth to Mars and Moon and different hidden planets and asteroids because they've got that capability of traveling that far by far easy. Have you ever seen the movie, like Contact? you know I mean that's like peanuts to them, you know.
 
 [01:47:56] Cynthia L. Turnage:  
 Yeah, and you know it's real interesting. Carl Sagan's spent his whole career talking about how there were no extraterrestrials, and then he writes this book, Contact, and it's this movie's made after he's dead. That's quite a statement.
