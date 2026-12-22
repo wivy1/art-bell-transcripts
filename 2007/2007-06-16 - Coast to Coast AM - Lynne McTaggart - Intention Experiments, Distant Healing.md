@@ -1019,7 +1019,7 @@ And the third one was that the mind looks into the future and brings back this i
 God, all right, listen, Lynne, hold tight. We're at the bottom of the hour. I wonder, folks, what would happen if millions of minds began to concentrate on giving Lee Harvey Oswald an unsteady hand? If we millions of us caused Lee Harvey Oswald to miss, maybe it would all change, and we wouldn't even know it. We'll be right back.
 
 [01:38:56] Art Bell:  
-Boy, I love that song. I really do. Good morning, everybody. Lynne McTaggart is my guest. We're talking about intention, and I said, and actually retro intention. And I said, well, how about giving Lee Harvey Oswald a shaky hand or causing him to miss an error in Salt Lake City, Utah? I said, hey, Art, maybe we did make Oswald miss his shot. That's why they sent back the man on the grassy knoll. We'll be right back. Lynne, how much do intention and remote viewing have in common?
+Boy, I love that song. I really do. Good morning, everybody. Lynne McTaggart is my guest. We're talking about intention, and I said, and actually retro intention. And I said, well, how about giving Lee Harvey Oswald a shaky hand or causing him to miss? And Eric in Salt Lake City, Utah said, hey, Art, maybe we did make Oswald miss his shot. That's why they sent back the man on the grassy knoll. We'll be right back. Lynne, how much do intention and remote viewing have in common?
 
 [01:39:35] Lynne McTaggart:  
 I think it's probably a mechanism where we are in both cases tapping into the quantum energy field, I call the field that unites all of us in its invisible web. And what's interesting to me is that remote viewers like Ingo Swann, who I've interviewed, probably the greatest remote viewer in the world,
@@ -1186,7 +1186,7 @@ And to some degree the other planets.
 All right, intention. What does it have to do with Muhammad Ali?
 
 [01:57:23] Lynne McTaggart:  
-I wanted to look at intention and you know how it's used in real life and whether it's used in real life. And this, my investigation, really brought me to sport because sports elite athletes these days are using mental rehearsal great effect. There, you know, any professional athlete worth his salt realizes that physically he's completely equivalent to you know the people he's going to be against. But what he has to do is have the mental edge, and so they tend to go through exquisite intentions, sending intentions, and go through exquisite mental rehearsal.
+I wanted to look at intention and you know how it's used in real life and whether it's used in real life. And this, my investigation, really brought me to sport because sports elite athletes these days are using mental rehearsal to great effect. There, you know, any professional athlete worth his salt realizes that physically he's completely equivalent to you know the people he's going to be against. But what he has to do is have the mental edge, and so they tend to go through exquisite intentions, sending intentions, and go through exquisite mental rehearsal.
 
 [01:58:07] Art Bell:  
 Oh, Muhammad did that,
@@ -1626,7 +1626,7 @@ I have a question as intention relates to something done by the great man Deepak
 Well, there was that, Mr. Gorbachev, tear this wall down.
 
 [02:29:58] Caller 17 (Dante):  
-Yeah, but that's not when it came down. It came down for no reason on a particular day when the guards just stopped shooting at these Europeans.
+Yeah, but that's not when it came down. It came down for no reason on a particular day when the guards just stopped shooting at the East Europeans.
 
 [02:30:06] Art Bell:  
 Yeah,

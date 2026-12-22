@@ -2473,7 +2473,7 @@ I'm calling from Indianapolis, Indiana.
 All right.
 
 [02:27:46] Caller 9 (Mike):  
-And I might have misrepresented myself. I said I'm a member of PETA. Let me put this way: my mom's a member, and I believe in all this about not experimenting on animals and stuff. And she says, Mike, you know, you really ought to give money to that. Okay, fine. They send me literature, and I'll be honest: I don't read a whole lot. I don't have the time. But from what I gather, I go along with not, you know, I don't like them, you know, using animals, you know, see about perfume and that kind of garbage. But the food thing, I mean, like you were saying earlier, Art, I mean, the stuff tastes good.
+And I might have misrepresented myself. I said I'm a member of PETA. Let me put this way: my mom's a member, and I believe in all this about not experimenting on animals and stuff. And she says, Mike, you know, you really ought to give money to that. Okay, fine. They send me literature, and I'll be honest: I don't read a whole lot of it. I don't have the time. But from what I gather, I go along with not, you know, I don't like them, you know, using animals, you know, see about perfume and that kind of garbage. But the food thing, I mean, like you were saying earlier, Art, I mean, the stuff tastes good.
 
 [02:28:13] Art Bell:  
 Yeah,
