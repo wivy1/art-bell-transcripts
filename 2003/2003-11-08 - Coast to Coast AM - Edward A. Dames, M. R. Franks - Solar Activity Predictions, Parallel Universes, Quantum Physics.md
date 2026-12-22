@@ -434,7 +434,7 @@ It works just as effectively as mass minds concentrating on turning back a hurri
 Yeah, true.
 
 [00:52:00] M. R. Franks:  
-In an article a couple years ago in the London Daily Telegraph, Barbara Lantin told of numerous double-blind experiments showing that ordinary Christian prayer helps heal the sick.
+In an article a couple of years ago in the London Daily Telegraph, Barbara Lantin told of numerous double-blind experiments showing that ordinary Christian prayer helps heal the sick.
 
 [00:52:13] Art Bell:  
 Yes,
