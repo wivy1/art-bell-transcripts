@@ -1851,7 +1851,7 @@ Can you hear me now?
 Yes.
 
 [02:42:14] Art Bell:  
-Are you there, sir?
+I hear you, sir.
 
 [02:42:15] Caller 4:  
 Okay. I wanted to ask your guest. Can you pull up all websites on a wireless device?
