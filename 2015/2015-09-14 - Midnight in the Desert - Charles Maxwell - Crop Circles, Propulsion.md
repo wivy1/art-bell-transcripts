@@ -131,7 +131,7 @@ You'll get in more trouble.
 Yeah, and the phenomenon's in slight decline. I have to be honest there as well, where it seems like it's just kind of winding down.
 
 [00:15:31] Art Bell:  
-Okay, based on your accent, I have another question. I mean, obviously you'd be in position to answer this. Why Great Britain?
+Okay, based on your accent, I have another question. I mean, obviously you'd be in a position to answer this. Why Great Britain?
 
 [00:15:40] Charles Maxwell:  
 Ah, another good question, right? Well, we have to look at the, the environment, the landscape, and in particular that very small area between Avebury, Silbury Hill, and Stonehenge in Wiltshire, what's different about that? Why is it crop circle central? And what it turns out this gives to the work of John Burke is that most of the crop circles in the world come down in this very small area, which happens to be over the largest chalk aquifer in the world. So that's very interesting. So then John Burke looked at that and said, "What's going on here? Why is this the case?" And what he discovered is that over the summer months, as the water, the enormous amount of rain that we get in England over the rest of the year moves through that water table, that chalk aquifer, it creates a ground charge, and that perhaps this ground charge is how the real circles are being created.
