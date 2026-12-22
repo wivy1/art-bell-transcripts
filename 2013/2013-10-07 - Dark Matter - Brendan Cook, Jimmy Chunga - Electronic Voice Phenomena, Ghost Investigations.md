@@ -2340,7 +2340,7 @@ You know, when we first found that, we listened to it as a group, and there wasn
 Yeah,
 
 [02:41:10] Jimmy Chunga:  
-As we heard that. In fact, there was a debate between you know Brendan, Barbara, myself, as to whether or not that was ever going to see the light of day, we almost just erased it and said, you know what, that's too much, that's way too much.
+As we heard that. In fact, there was a debate between you know Brendan, Barbara, and myself, as to whether or not that was ever going to see the light of day, we almost just erased it and said, you know what, that's too much, that's way too much.
 
 [02:41:25] Art Bell:  
 Yeah, Barbara, who is not in favor of this angle of the whole thing, I would have imagined probably would not have wanted to play that.
@@ -2884,7 +2884,7 @@ Yes, yes, of course.
 I would think I would certainly agree with him. If you had a Faraday shield around the recorder with pretty tight mesh, I would say you could be absolutely certain. But you know, reflecting on what we heard tonight, I wasn't hearing radio. There's no way.
 
 [03:13:31] Jimmy Chunga:  
-Well, yeah, and again, if there was, if there was, I mean, if there's anything that's even, if there's a shred of doubt, then we debunk it. It's gone.
+Well, yeah, and again, if there was, if there was, I mean, if there's anything that's even, if there's a shred of doubt, then we'd debunk it. It's gone.
 
 [03:13:42] Caller 9 (Glenn):  
 Yeah.

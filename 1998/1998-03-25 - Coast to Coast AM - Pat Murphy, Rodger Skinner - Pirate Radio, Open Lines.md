@@ -1729,7 +1729,7 @@ Is that how you answer the FCC when they?
 Oh, absolutely, really. I mean, the fact that the phenomena is there and that we have a newsletter that I'd have to tell you, we probably have at least 200 loggings a month of anywhere from shortwave to FM to TV pirates who simply seize the airways. Many of them political in nature, who simply want to have a voice about what's going on.
 
 [01:22:01] Art Bell:  
-I'm doing a chancey thing here because next week is going to be, well, not next week, the following week is going to be the National Association of Broadcasters meeting in Las Vegas, which is just over the hill from me.
+I'm doing a chancy thing here because next week is going to be, well, not next week, the following week is going to be the National Association of Broadcasters meeting in Las Vegas, which is just over the hill from me.
 
 [01:22:17] Pat Murphy:  
 Sure.
@@ -2786,7 +2786,7 @@ Yes.
 What are your comments on Rodger's rulemaking?
 
 [02:18:15] Pat Murphy:  
-I got to tell you that the first thought that crosses my mind, and I'm sure you're familiar with the history of broadcasting, is back in the 1920s we started off with five, ten, twenty watt radio stations, and by the Second World War we've gotten up to 500 kilowatt WLW there in Cincinnati.
+I've got to tell you that the first thought that crosses my mind, and I'm sure you're familiar with the history of broadcasting, is back in the 1920s we started off with five, ten, twenty watt radio stations, and by the Second World War we've gotten up to 500 kilowatt WLW there in Cincinnati.
 
 [02:18:32] Art Bell:  
 Sure.

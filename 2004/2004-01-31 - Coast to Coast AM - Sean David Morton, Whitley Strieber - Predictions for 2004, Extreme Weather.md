@@ -718,7 +718,7 @@ And what is the stock market? The stock market is, in essence, runs off a series
 Yeah.
 
 [01:13:07] Sean David Morton:  
-You know, it is. It is the pulse of the people. It is not. It's not a robot. It runs off people's emotions primarily. So I'm just saying that those are interesting indicators. With that said, I actually see, and this is, you know, for a lot of the things that are going to happen this year, for a lot of the major, I mean, there's a lot of stuff in the markets that's making no sense to me. For example, I predicted. I believe when we had that brief time together, I think it was on for an hour or so. When I was in Hawaii and I was working on the finishing up the *Prophecy of the Pyramids* documentary, at least writing it, and we shot it the last two weeks in November.
+You know, it is. It is the pulse of the people. It is not. It's not a robot. It runs off people's emotions primarily. So I'm just saying that those are interesting indicators. With that said, I actually see, and this is, you know, for a lot of the things that are going to happen this year, for a lot of the major, I mean, there's a lot of stuff in the markets that's making no sense to me. For example, I predicted. I believe when we had that brief time together, I think it was on for an hour or so. When I was in Kauai and I was working on the finishing up the *Prophecy of the Pyramids* documentary, at least writing it, and we shot it the last two weeks in November.
 
 [01:13:43] Art Bell:  
 Right.
@@ -961,7 +961,7 @@ Yes,
 Who has now met with the Pentagon, and through urgings of things that I've done for the Pentagon through Project Foresight, I kept telling them, "Look, you got to look into this Bible Code stuff. I think there is something that is valuable there."
 
 [01:35:29] Art Bell:  
-Okay, let's stop for a second right here, Sean, for the benefit of the audience and my own. Let me understand if you can explain, short, sweet, and simple, why you have become devoted to this Bible Code, Drosnin's Bible Code. Why have you become a believer? What can you tell us about the Bible Code that would make us believe? The process being used to discern from the Bible. I guess we had to explain to people. Explain to them, but tell them what the Bible Code is.
+Okay, let's stop for a second right here, Sean, for the benefit of the audience and my own. Let me understand if you can explain, short, sweet, and simple, why you have become devoted to this Bible Code, Drosnin's Bible Code. Why have you become a believer? What can you tell us about the Bible Code that would make us believe? The process being used to discern from the Bible. I guess we ought to explain to people. Explain to them, but tell them what the Bible Code is.
 
 [01:35:58] Sean David Morton:  
 I'll give it to them. No, there's five books in the Old Testament: Genesis, Exodus, Leviticus, Numbers, Deuteronomy.

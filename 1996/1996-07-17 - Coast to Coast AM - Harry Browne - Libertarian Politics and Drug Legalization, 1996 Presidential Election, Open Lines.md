@@ -14,7 +14,7 @@ Now, I think we're going back to let's see what area code this is. Area code two
 Good morning, Art.
 
 [00:09:22] Art Bell:  
-Good morning to you. It's a pleasure to have you back on the program again, Harry. You were the one of the contenders for the nomination, and I guess it it wasn't much of a contest, was it?
+Good morning to you. It's a pleasure to have you back on the program again, Harry. You were one of the contenders for the nomination, and I guess it it wasn't much of a contest, was it?
 
 [00:09:38] Harry Browne:  
 Well, the Libertarian Party convention was the weekend before last. It was a very exciting experience as people who got on C-SPAN probably got some glimmer of
@@ -1006,7 +1006,7 @@ Well, I tried it for a long time and gave up. It's a big mystery to me, but I wi
 I don't know. Next question.
 
 [02:17:15] Art Bell:  
-Good answer. That's a really a same answer I give. All right, next question is a hard one, and it is this: In Hawaii, there is a big sovereignty issue going on right now. The Hawaiians want sovereignty. In Texas, there is a group drawing up papers to secede from the union. Texas has a strange little clause in their constitution that would seem to possibly allow for such a thing. Years and years and years and years, Alaska has been circulating petitions for secession. I lived up there, so I know. And what would President Harry Browne do if states wanted out?
+Good answer. That's really the same answer I give. All right, next question is a hard one, and it is this: In Hawaii, there is a big sovereignty issue going on right now. The Hawaiians want sovereignty. In Texas, there is a group drawing up papers to secede from the union. Texas has a strange little clause in their constitution that would seem to possibly allow for such a thing. Years and years and years and years, Alaska has been circulating petitions for secession. I lived up there, so I know. And what would President Harry Browne do if states wanted out?
 
 [02:17:59] Harry Browne:  
 Well, I believe states should have the right to secede because that's one way of keeping the federal government in line. States aren't going to secede as long as they get more from the union than they lose. But when they can't secede, then of course the federal government has no reason to respect the the roles of the states and and the decentralized idea that the founding fathers had in mind when they created this union.

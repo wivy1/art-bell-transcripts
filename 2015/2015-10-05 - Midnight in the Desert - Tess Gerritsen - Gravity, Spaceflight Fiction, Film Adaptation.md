@@ -941,7 +941,7 @@ I know it. It's just sort of falls into this whole question of evil, which I thi
 Sure.
 
 [01:08:53] Tess Gerritsen:  
-Pay attention. So anyway, the story about Mephisto Club came about because I have this long term question about what makes somebody do terrible things, and I happen to be browsing in a bookshop in Oxford, England, when I came across a copy of the Book of Enoch.
+Pay attention. So anyway, the story about Mephisto Club came about because I have this long term question about what makes somebody do terrible things, and I happened to be browsing in a bookshop in Oxford, England, when I came across a copy of the Book of Enoch.
 
 [01:09:13] Art Bell:  
 Right.
@@ -1023,7 +1023,7 @@ Yeah, the Nephilim. So here I wrote this book about the Mephisto Club and the Ne
 What, you did?
 
 [01:18:14] Tess Gerritsen:  
-Yes, of course I did. And the general, well, some of them were, I have seen evil. I can recognize them. I know them by their eyes. That's one line of. I got a lot of those, and then we'll talk about some of those stories. But the ones that really kind of freaked me out were the ones that said, "You didn't say good things about us, and we're not happy." And let me just say-
+Yes, of course I did. And the general, well, some of them were, I have seen evil. I can recognize them. I know them by their eyes. That's one line of. Well, I got a lot of those, and then we'll talk about some of those stories. But the ones that really kind of freaked me out were the ones that said, "You didn't say good things about us, and we're not happy." And let me just say-
 
 [01:18:39] Art Bell:  
 Was that the worst of it, actually, or?

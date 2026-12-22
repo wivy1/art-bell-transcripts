@@ -2242,7 +2242,7 @@ Thanks.
 Take care. All right. There you go. For what it's worth, first time caller line. You're on the air. Hello.
 
 [01:56:09] Caller 9 (Albert):  
-Hello, what?
+Hello, Art?
 
 [01:56:10] Art Bell:  
 Yes.
@@ -2384,7 +2384,7 @@ Don't-I don't know if it would be a connection or or not. I, you know, who knows
 My father, as you probably know, had cancer and was in the final stages of that cancer. And I had booked a flight to be leaving that day. As a matter of fact, to go be with him. I don't know if you all knew this or not. And I was I was booked on a flight that day, and I got a call in the middle of the night saying my father had had passed away. He'd had a heart attack, and they thought it was quite merciful, as opposed to going through the end stages, the very end stages of cancer. You know, he just had a heart attack and suddenly passed away. And that morning, that same morning, something really, really, really strange happened. I mean, it just doesn't happen. It's never happened before nor since. We went out to the porch, and there on our porch was a bat. This is in the summer here in the desert. Here was a bat on our porch, just sitting there. We thought it was dead, but it wasn't dead. We thought it was sick, but it wasn't even apparently sick. So my wife scooped up the bat, and we took the bat into the causeway, where there was shade because you know it gets very hot here in the summer, the desert, very hot. And the bat just remained in the causeway, and when we got up much later, after dark, the bat was just gone. That bat stayed here all day. It just stayed the day. It was odd. It was really odd. East of the Rockies, you're on the air. Hello.
 
 [02:06:18] Caller 11:  
-Yeah. First, my was over at my friend's house about two years ago. I was about 15 then. He is petrified going in the woods behind his house after dark. Now I know for good reason. We were going back there, right? I I like hiking. I like especially going out during the night.
+Yeah. First, I was over at my friend's house about two years ago. I was about 15 then. He is petrified going in the woods behind his house after dark. Now I know for good reason. We were going back there, right? I I like hiking. I like especially going out during the night.
 
 [02:06:37] Art Bell:  
 Right.

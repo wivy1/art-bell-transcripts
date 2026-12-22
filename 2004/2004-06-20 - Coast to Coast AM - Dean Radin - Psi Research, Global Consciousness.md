@@ -954,7 +954,7 @@ Oh yes,
 [01:10:56] Dean Radin:  
 As I say in the book over and over again, the it's extremely easy to be fooled. And so anybody who starts looking into psychic phenomena, if they're not also reasonably well trained in close-up magic and illusion techniques, to say nothing of ordinary psychological problems, then you're going to fool yourself fairly quickly.
 
-So I've spent a fair amount of time when I used to live in Las Vegas. I would hang out in the magic shops, and for example, a couple of years ago, somebody came to me claiming that they could bend metal. And to prepare for this person coming to the lab, I went to the local magic shop and I said, "Can you show me a trick or something I can buy to bend a spoon?"
+So I've spent a fair amount of time when I used to live in Las Vegas. I would hang out in the magic shops, and for example, a couple of years ago, somebody came to me claiming that they could bend metal. And to prepare for this person coming to the lab, I went to the local magic shop and I said, "Can you show me a trick or something that I can buy to bend a spoon?"
 
 [01:11:41] Art Bell:  
 Right.
@@ -1572,7 +1572,7 @@ Pretty rare. Most people are going to go running.
 They well, I think actually they they're very deft. They don't actually have to run anywhere. They just use the mental aikido, like a Jedi master, and they just disappear.
 
 [01:43:25] Art Bell:  
-Uh huh. Well, I would think. I mean, you've got to put yourself in such person's shoes, and if you do that, I think very quickly you'd probably not volunteer to go be a lab rat because of the consequences. I mean, if you're for real, then I don't know. You're a lab rat, and I don't know who you could trust not to cut you open ultimately.
+Uh huh. Well, I would think. I mean, you've got to put yourself in such person's shoes, and if you do that, I think very quickly you'd probably not volunteer to go be a lab rat because of the consequences. I mean, if you're for real, then I don't know. You're, you're a lab rat, and I don't know who you could trust not to cut you open ultimately.
 
 [01:43:54] Dean Radin:  
 Well, I don't think we would learn anything if we actually tried to dissect people. But I know what you mean. On the other hand, there are some people who, like in the early days at SRI, doing the government work, Pat Price was a former police commissioner. He was exceptionally well talented, and the reason why he volunteered is because he was patriotic, you know, he wanted to use his skill for some good.

@@ -32,7 +32,7 @@ You know, I think any time there's a change in the millennium, there's always a 
 Well, that's an interesting comment. Religions don't work. I don't go to church every Sunday or any Sunday, really. I don't, and it's because of exactly what you just said. Religion doesn't work for me. It's there's something too organized, too ritualistic, like. Or, you know, I don't want to step on any toes here because I don't harbor any ill will toward anybody's religion, and I never stomp on them. But it's just not for me, and I know that's true of a lot of Americans.
 
 [00:03:23] James Van Praagh:  
-Well, you know, I think art that religion has its place for people. I think people are here to learn lessons, and people have to learn different types of expressions. And if it's the religion that's their truth, then so be it. And God bless them, and they should have that truth, and that's the freedom we have-that freedom of expression. But I believe when man comes into the picture and the ego of man comes into the religions and starts forcing people based on fear, based totally on fear, to control them, then there's something wrong. The essence of the religion is lost. You know what I'm saying?
+Well, you know, I think art that religion has its place for people. I think people are here to learn lessons, and people have to learn different types of expressions. And if it's the religion, if that's their truth, then so be it. And God bless them, and they should have that truth, and that's the freedom we have-that freedom of expression. But I believe when man comes into the picture and the ego of man comes into the religions and starts forcing people based on fear, based totally on fear, to control them, then there's something wrong. The essence of the religion is lost. You know what I'm saying?
 
 [00:03:53] Art Bell:  
 I do. I don't think we're supposed to be afraid of God.
@@ -1094,7 +1094,7 @@ And then we have to question their consciousness and their evolution of spirit. 
 All right. Well, listen, we we're at the bottom of the hour, and we've got to pause again. When we come back, we're going to begin taking calls. I do have one more question for you that involves the whole cloning thing. Oh my, what a mess the cloning is. You know, if we can turn out infinite Art Bells or James Van Praaghs, are we turning out soulless beings, vessels uninhabited by any life form at all? We'll be back. Medium, spiritual medium, James Van Praagh, who now has the number one New York Times bestseller, his book called Talking to Heaven. Maybe you can get it in stores. Maybe not. A lot of stores are sold out right now, right, James?
 
 [01:14:13] James Van Praagh:  
-Yes, they've been sold out, but told them please print more, and they have. So most people have it now.
+Yes, they've been sold out, but I've told them please print more, and they have. So most people have it now.
 
 [01:14:19] Art Bell:  
 Usually you don't have to tell a publisher please print more when they're sold out. They print.
@@ -2306,13 +2306,13 @@ Because I'm ready to go to sleep.
 I'll bet you are. Look, you've got a number one New York Times bestseller right now, Talking to Heaven. What do you advise people who are out there desperately searching for it? I guess in some parts of the country it may be available, other parts not.
 
 [02:06:22] James Van Praagh:  
-You can get it from my website. I have plenty of copies. Be more than happy to. And the bookstore should be having it this week because it's number one, they put another printing in, so they will be able to get it. If not, order it at the bookstore. That's the best way.
+You can get it from my website. I have plenty of copies. I'd be more than happy to. And the bookstore should be having it this week because it's number one, they put another printing in, so they will be able to get it. If not, order it at the bookstore. That's the best way.
 
 [02:06:36] Art Bell:  
 All right, and again, it's called Talking to Heaven. Is it a long book?
 
 [02:06:40] James Van Praagh:  
-No, it's 150 pages. It's an easy read. People read it one day. It's simple read.
+No, it's 150 pages. It's an easy read. People read it in one day. It's simple read.
 
 [02:06:46] Art Bell:  
 Absolutely excellent. Well, listen, my friend, I release you to the world of sleep, and I thank you for one of the best shows that we've ever had on the subject.

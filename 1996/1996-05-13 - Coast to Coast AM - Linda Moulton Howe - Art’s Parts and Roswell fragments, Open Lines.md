@@ -182,7 +182,7 @@ Yeah, I'm sure it is. I wouldn't know from up here. We just have earthquakes, bu
 Mm-hmm.
 
 [00:30:11] Caller 5 (Jim):  
-Which, in my... I'm glad I did. Wouldn't do it for a normal movie, but for that movie, therefore, it you know the movie really didn't have much of a plot. You know, and you hear him say this in the reviews, but that's really not what you were there for. I mean, the storm chasing was good, and any time you get Helen Hunt, you know, in a in a white tank top in the pouring down rain, of course, is going to be well worth itself.
+Which, in my... I'm glad I did. Wouldn't do it for a normal movie, but for that movie, therefore, it you know the movie really didn't have much of a plot. You know, and you hear him say this in the reviews, but that's really not what you were there for. I mean, the storm chasing was good, and any time you get Helen Hunt, you know, in a in a white tank top in the pouring down rain, of course, is going to be well worth it.
 
 [00:30:37] Art Bell:  
 All right, sir. Look, I appreciate the review. I will go to see it, no doubt. I chased tornadoes.
@@ -1780,13 +1780,13 @@ I know you are. Okay, listen. Have a fantastic day. The six-one repeater. If any
 All right, there you are. The six-one repeater in St. Louis. First-time caller line. You're on the air.
 
 [02:08:07] Caller 39:  
-Yeah, Ark.
+Yeah, Art.
 
 [02:08:08] Art Bell:  
 Hello.
 
 [02:08:09] Caller 39:  
-Yeah, Ark.
+Yeah, Art.
 
 [02:08:09] Art Bell:  
 Yes.
@@ -1798,7 +1798,7 @@ Yeah. Listen.
 I'm listening.
 
 [02:08:16] Caller 39:  
-Live in Redding, California.
+I live in Redding, California.
 
 [02:08:17] Art Bell:  
 Okay.
@@ -2160,7 +2160,7 @@ This is Chris from Peoria.
 Hi, Chris.
 
 [02:26:29] Caller 47 (Chris):  
-Just want to thank you for keeping me interested tonight at work.
+Just wanted to thank you for keeping me interested tonight at work.
 
 [02:26:32] Art Bell:  
 Thank you.
@@ -2214,7 +2214,7 @@ Yeah.
 No matter what.
 
 [02:27:57] Caller 47 (Chris):  
-Well, you're right. Well, that's all I had to say. I just want to make a comment about that.
+Well, you're right. Well, that's all I had to say. I just wanted to make a comment about that.
 
 [02:28:00] Art Bell:  
 Appreciate your call. Thank you. I've I've learned that over a period of time, and there will be criticism no matter what you do. So you just, you know, you ignore it and plow ahead and do what you do. All right, back to it we go, and to the first-time caller line, you're on the air. Hi.
