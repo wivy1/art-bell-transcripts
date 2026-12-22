@@ -1324,7 +1324,7 @@ Well, for certain kind of earthquakes, of course, you know the Chinese have been
 Right,
 
 [01:44:33] Alan Vaughan:  
-And so I mean that's part of the problem that the earthquakes are caused in different ways. So what my hope is is that scientists, seismic scientists, will start taking this seriously, and instead of you know standing there with their arms folded and peering down over their glasses at these people they call themselves psychics, being judgmental, that they'll try to work with them. As to create a new science of seismology. I think there's so much more to be learned, and that the present physical methods petered out. They just you know don't seem to go anywhere.
+And so I mean that's part of the problem that the earthquakes are caused in different ways. So what my hope is is that scientists, seismic scientists, will start taking this seriously, and instead of you know standing there with their arms folded and peering down over their glasses at these people they call themselves psychics, being judgmental, that they'll try to work with them. As to create a new science of seismology. I think there's so much more to be learned, and that the present physical methods have petered out. They just you know don't seem to go anywhere.
 
 [01:45:11] Art Bell:  
 Well, the big problem, of course, is repeatability. The scientists they want repeatability. They if they see it happen once, they say, " interesting."
@@ -1675,7 +1675,7 @@ Yes. Yes.
 That is often a good way to kind of tune in to the right era, and it's like watching a movie in your head, say of the past, and you can describe many details. Some people will have dreams about this. Now, when it comes to going into the future. Again, we can do that through dreams, but we can also do it in our waking state. An exercise that I often do with people is to take them into the future and then look back and see how they got there. For instance, oh, you know, I had a babysitter. I was living in San Francisco. She had a PhD in theater, but she was out of work. And I said, "All right, I'm going to take you into the future. You know, a year in the future. Are you looking back? What are you doing?" And she said, "Oh, oh, I've got a grant from a foundation. I'm teaching kids how to act." And this strange look came over her face. She said, "I never thought of that." And so, she applied for a grant at a foundation, got it, and started teaching kids theater. This can be a very practical kind of time travel.
 
 [02:16:42] Art Bell:  
-Friend of mine, by the way, harkening back to dream diaries.
+A friend of mine, by the way, harkening back to dream diaries.
 
 [02:16:47] Alan Vaughan:  
 Yeah.
@@ -1702,7 +1702,7 @@ Oh, he's had dreams about Cleveland.
 No, he's had dreams about Santa Monica.
 
 [02:17:15] Alan Vaughan:  
-Oh, oh, oh! I see. Well, well, you know it's interesting because, although I've been here just over a year in the Santa Monica area, when I was a kid, about eight years old, I had this repeating dream about some fantasy magical land, and there was it was by the ocean, and there was a big Ferris wheel, and a merry-go-round, and it was wonderful. And then when I moved to Santa Monica, I looked, I went down to the pier, and I looked at the Ferris wheel, I looked at the merry-go-round, I thought, "Oh, I'm finally here in my magical land." So I was dreaming about events, you know, over 50 years in the future, so I think everyone is capable of this kind of time travel, and that we, I think, we're restricted only by our thoughts about reality. We kind of put a straitjacket on ourselves, and we're brought up that way. It's not nice to time travel, you know, because it. Well, when we're kids, you know, the teachers want us to pay attention to the schoolwork and so on. We can't do that if we're daydreaming about being in the future or being in the past or whatever. But we're able to do this. No, though I expect your question was: Will we have an apparatus that anybody could step into without any mental training at all.
+Oh, oh, oh! I see. Well, well, you know it's interesting because, although I've been here just over a year in the Santa Monica area, when I was a kid, about eight years old, I had this repeating dream about some fantasy magical land, and there was it was by the ocean, and there was a big Ferris wheel, and a merry-go-round, and it was wonderful. And then when I moved to Santa Monica, I looked, I went down to the pier, and I looked at the Ferris wheel, I looked at the merry-go-round, and I thought, "Oh, I'm finally here in my magical land." So I was dreaming about events, you know, over 50 years in the future, so I think everyone is capable of this kind of time travel, and that we, I think, we're restricted only by our thoughts about reality. We kind of put a straitjacket on ourselves, and we're brought up that way. It's not nice to time travel, you know, because it. Well, when we're kids, you know, the teachers want us to pay attention to the schoolwork and so on. We can't do that if we're daydreaming about being in the future or being in the past or whatever. But we're able to do this. No, though I expect your question was: Will we have an apparatus that anybody could step into without any mental training at all.
 
 [02:18:48] Art Bell:  
 Do you imagine that?

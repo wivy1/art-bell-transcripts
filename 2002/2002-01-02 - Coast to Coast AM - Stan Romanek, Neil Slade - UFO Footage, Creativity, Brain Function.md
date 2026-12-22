@@ -2264,7 +2264,7 @@ You can call the toll free number, and you can order on the phone.
 Okay, what is that?
 
 [02:35:31] Neil Slade:  
-That's 1-888-331-7589. That's 888-331-7589. And if you want more, we have there's actually a complete brain book and music set, which is like ten hours of audio book and brain music, and three books, and there we have five books total. So you can go on the website and read about those, or you can order on the phone or order through the mail, just by calling.
+That's 1-888-331-7589. That's 888-331-7589. And if you want more, we have there's actually a complete brain book and music set, which is like ten hours of audio book and brain music, and three books, and we have five books total. So you can go on the website and read about those, or you can order on the phone or order through the mail, just by calling.
 
 [02:36:02] Art Bell:  
 Right, I should have let you plug that earlier. 1-888-331-7589. One more time, 1-888-331-7589. Neil, why is music so powerful?
