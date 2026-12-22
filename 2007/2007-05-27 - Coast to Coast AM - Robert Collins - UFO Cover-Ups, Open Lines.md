@@ -1908,7 +1908,7 @@ My husband and I we just live north of Toronto. And about a year ago, we were ou
 Yes.
 
 [02:05:56] Caller 28 (Rachel):  
-So we look up and we see, you know, all these different sets of stars, and then we noticed two stars moving perfectly together.
+So we look up and we see, you know, all these different sets of stars, and then we notice two stars moving perfectly together.
 
 [02:06:08] Art Bell:  
 That they should not be doing.
@@ -2307,7 +2307,7 @@ It was two days after 9/11. Now, I work, and for 20 years, I have worked as a pr
 Oh yeah, that's very well.
 
 [02:24:06] Caller 36 (Sandra):  
-Yeah, they would not have been joking. This would not have been a prank. So, I heard that, and for a split second, I considered it, and I thought, "I must be crazy," because you know what the government does to you in your life if you, you know.
+Yeah, they would not have been joking. This would not have been a prank. So, I heard that, and for a split second, I considered it, and I thought, "Boy, I must be crazy," because you know what the government does to you in your life if you, you know.
 
 [02:24:21] Art Bell:  
 Well, did had you come up with? Did you have something?
@@ -2346,7 +2346,7 @@ Yeah, I think the rapture concept is relatively new.
 Yeah, yeah, and I was so disappointed that George cut him off and didn't follow through on the subject. I think we need to get the kind of people on this show which will take Christians back to the Bible and to passages that talk about the saints taking a global kingdom on. They taking it by force. I think we need to get you know some other kind of Bible people on the Coast to Coast show so that we can talk more reasonably about the problems that we're facing in this world. And what about the option of actually praying in an organized way for Jesus to come and help solve these problems? Why don't we hear that? Because everybody believes in this rapture theory, in which they
 
 [02:27:24] Art Bell:  
-No, no, no, no, not everybody believes in the rapture at all. As a matter of fact, Coast to Coast AM is not a religious program. Let me make that very clear. Now, obviously, occasionally religion comes into it, as it would with any talk program. But the very last thing we want to make this, at least as far as I'm concerned, is a pulpit. You know that's your church and it's for Sunday or whatever other day you wish to worship. But this is not the church of the air, nor do we want to make it that. West of the Rockies, you're on the air. Hi,
+No, no, no, no, not everybody believes in the rapture at all. As a matter of fact, Coast to Coast AM is not a religious program. Let me make that very clear. Now, obviously, occasionally religion comes into it, as it would with any talk program. But the very last thing we want to make this, at least as far as I'm concerned, is a pulpit. You know that's your church and it's for Sunday or whatever other day you wish to worship. But this is not the church of the air, nor do we want to make it that. But west of the Rockies, you're on the air. Hi,
 
 [02:28:01] Caller 38:  
 Art.

@@ -467,7 +467,7 @@ Hello, Art.
 Hello.
 
 [00:50:33] Caller 7:  
-Yes. Hold on a second. I got to turn something off.
+Yes. Hold on a second. I've got to turn something off.
 
 [00:50:37] Art Bell:  
 Okay. Yeah. Always do that. I mean, yeah. You got plenty of warning. You're going to be on the air. So.
