@@ -353,7 +353,7 @@ Not that I'm aware of.
 No, same here. All right. Well, so you stand ready to take and would like to have more reports.
 
 [00:35:09] Colm Kelleher:  
-Yes, but I should mention that that I know two shows we said that we had a NIDS publication, a book that's still actually on sale for fifteen dollars at the same hotline number. If you call in on the hotline number, you can.
+Yes, but I should mention that that I know two shows ago we said that we had a NIDS publication, a book that's still actually on sale for fifteen dollars at the same hotline number. If you call in on the hotline number, you can.
 
 [00:35:31] Art Bell:  
 What is the book? What is the book?
@@ -473,7 +473,7 @@ Sure.
 There are lots of tips like that, and there are charts upon charts of shelf lives. That if you want to buy things up when they're on sale, whether it's cosmetics, paint, cork, gasoline, your petrol.
 
 [00:47:15] Art Bell:  
-Actually, I find in your book chart after chart after chart dealing with every manner of food and nutrition, and talking about body weights and how much you should have, and all the rest of it. You obviously have spent a great deal of time researching all of this. A lot of research went into this book, didn't it?
+Actually, I find in your book chart after chart after chart dealing with every manner of food and nutrition, and talking about body weights and how much you should have, and all the rest of it. You obviously have spent a great deal of time researching all of this. There's a lot of research went into this book, didn't it?
 
 [00:47:34] Holly Deyo:  
 Yes, but it was enjoyable and rewarding research, and a lot of it was for our own family here. And then we put a lot of it up on the web for free for people. And then looking at Y2K and so forth, I've always liked having a hard copy. If you have computer problems and you can't get to stuff in cyberspace. You have a hard copy.
@@ -1872,7 +1872,7 @@ Yes, John. Certainly, we've approached it from a scientific view to now then try
 I know John's gone.
 
 [02:40:00] Stan Deyo:  
-Oh, has he gone? All right.
+Oh, is he gone? All right.
 
 [02:40:01] Art Bell:  
 So anyway,
@@ -2067,15 +2067,15 @@ That's right.
 Be a little bit responsible.
 
 [02:55:28] Stan Deyo:  
-That's right. And one last thing, if I can, certainly I would encourage people to look for alternatives. After we die, it's very important. We've mentioned that in every one of our books, and I think that we're going to have to face the reality that we're going to meet our end a lot sooner than we ever thought.
+That's right. And one last thing, if I can, certainly I would encourage people to look for alternatives. After we die, it's very important. We've mentioned that in every one of our books, and I think that we're going to have to face the reality that we're going to meet our end a lot sooner than many of us thought.
 
 [02:55:47] Art Bell:  
 All right, the book that Holly has written and you can get is called Dare to Prepare, and you can get it on the internet, of course, or you can call the following telephone number: area code 805-641-3844. One more time, it's well worth it. This is a book you really want to have. Area code 805-641-3844. You two, thank you very much.
 
 [02:56:14] Stan Deyo:  
-Thank you.
+Thank you, Art.
 
-[02:56:15] Art Bell:  
+[02:56:15] Holly Deyo:  
 It's been a great pleasure.
 
 [02:56:16] Holly Deyo:  

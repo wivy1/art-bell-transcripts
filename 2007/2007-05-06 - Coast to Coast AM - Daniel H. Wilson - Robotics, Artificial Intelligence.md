@@ -1148,10 +1148,10 @@ Well, you know, we've got those. They're doing it right now.
 Not commonly, though.
 
 [01:52:37] Daniel H. Wilson:  
-Yeah, that's true. Well, but I think that that's on the short horizon. Seeing special purpose robots that are around the house, you know, and it's kind of I've noticed this thing where you know when I started writing this, I was thinking, you know, I just I was out of a bar conversation. I said, "You know, where is my job? Where is all this stuff?" You know, I was kind of incensed, and then I started looking and I realized, you know, we got a lot of it. It's just that we immediately take it for granted. As soon as we have some technology, it's just part of the scenery. There's no mystique about it. And it just becomes completely mundane.
+Yeah, that's true. Well, but I think that that's on the short horizon. Seeing special purpose robots that are around the house, you know, and it's kind of I've noticed this thing where you know when I started writing this, I was thinking, you know, I just I was out of a bar conversation. I said, "You know, where is my job? Where is all this stuff?" You know, I was kind of incensed, and then I started looking and I realized, you know, we got a lot of it. It's just that we immediately, immediately take it for granted. As soon as we have some technology, it's just part of the scenery. There's no mystique about it. And it just becomes completely mundane.
 
 [01:53:18] Art Bell:  
-Doctor, would it be possible one day to program a machine to love unconditionally, much as we saw in AI?
+Doctor, would it be possible one day to program a machine to love, to love unconditionally, much as we saw in AI?
 
 [01:53:29] Daniel H. Wilson:  
 Well, so yeah, yeah, that's an interesting question, and I think it boils down to the difference in hardware and between human beings and between machines. And so, if you think of love as being some sort of chemical reaction in a human brain, then you know, no. If you want to make that kind of robot, just you know, have a kid. But in terms of having a machine that perfectly mimics the all the physiological symptoms of being in love, right? Yeah, we're all over that. And you know what is amazing? Actually, this is. Sorry, I get excited about robots. We what all the researchers have found is that human beings will just project like crazy onto anything that's even remotely animal-like or life-like. So there's this really great, you know, it's one thing to be waited on hand and foot by a robot. Actually, I don't think that's really that healthy, particularly for someone who's losing their functionality over time. What's really good is to give somebody something to take care of, to give them something that empowers them, so they feel like they're you know useful. And there's a robot called Paro, who looks like a baby harp seal, which is awfully cute. It's a little white thing with big black eyes, and as soon as you see it, I mean, you just you can't help it. You want to pet it. I saw it at a conference, and it was handed around a room. Every roboticist was, I mean, these are people that are familiar with being around robots, but they were pushing each other out of the way just to pet this thing.
@@ -1257,7 +1257,7 @@ So skin color and all that does play into it as well.
 Yeah, that might go out the window. You know, my cat.
 
 [02:03:09] Caller 10 (Don):  
-I know. I know you got to go on to the next call, but I just want to tell Art real quick that I used to hate cats and now I love them. I don't know what happened. I just got old, and they're good to have when you're old. I don't know why.
+I know. I know you got to go on to the next call, but I just want to tell Art real quick that I used to hate cats and now I love them. I don't know what happened. I just got old, and then they're good to have when you're old. I don't know why.
 
 [02:03:21] Art Bell:  
 I've had them since I was quite young, so I'm glad you've caught on. They're amazing, amazing creatures. They are complicated. They're a little more standoffish than dogs are, so they're not for everybody. But they're amazing animals. Tom in Seattle, you're on with Doctor Wilson. Hi, Tom.
