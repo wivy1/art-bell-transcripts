@@ -60,7 +60,7 @@ Well, what the disruptions that will occur here is the what actually physically 
 Listen, I glommed onto that very quickly. We had a lot about that on the air. I mean, people who were used to surfing and swimming every day would go down to the ocean and they'd go, "Holy smokes!" or something. And when they put their foot in the water, the water was just freezing, and nobody could understand why.
 
 [00:15:17] Whitley Strieber:  
-Nobody and but I knew why, and now it's confirmed. This weakening was already taking place. Now, when that cold water comes down the Eastern Atlantic, especially if it comes down in the summer, it results in very violent weather. But more than that, it causes a reactive effect, and I really must tell you, there's no way to tell, no way to know exactly what it does to the United States. We know it makes the eastern United States and Canada, eastern Canada, much colder, just like Europe.
+Nobody and but I knew why, and now it's confirmed that this weakening was already taking place. Now, when that cold water comes down the Eastern Atlantic, especially if it comes down in the summer, it results in very violent weather. But more than that, it causes a reactive effect, and I really must tell you, there's no way to tell, no way to know exactly what it does to the United States. We know it makes the eastern United States and Canada, eastern Canada, much colder, just like Europe.
 
 [00:15:56] Art Bell:  
 Well, if Europe would freeze, Whitley, that would be such a dramatic shift in what's going on globally that I don't see how it could not affect the rest of the world one way or the other.
@@ -1336,10 +1336,10 @@ And so you've rewritten your own program.
 You've rewritten your program, and it's not doing it through talking to the subconscious. It has nothing to do with that. In sense, you first have to get into the brain balanced state. That's like pushing a record button, and when because when we learn our experiences, those early ones, especially, we are in a brain balanced state. So every experience has both like a logical component and an emotional component. If you then get older, and after you get out of that childhood age, you don't really stay in a brain balanced state. You're either in the emotional side or the logic side. Well, here's the point: try to adjust. You know, if you're in the logic side of your brain and you're trying to change a program, you haven't dealt with the emotional side of it because that's not operating now. And vice versa, if you're in the emotional side, then the logical things what happen don't make sense. And so and the issue is, brain balance opens up a window which leads to a status that's similar to super learning, and you actually can download a belief that will rewrite a database, and it usually takes about five minutes for each particular belief statement that you need to correct about the value of your life and who you really are-the divinity within you, which has been beaten out of you in that sense.
 
 [02:48:15] Art Bell:  
-That's amazing. All right, East of the Rockies, you're on the air with Dr. Lipton. Hi.
+That's amazing. All right, East of the Rockies, you're on the air with Dr. Lipton.
 
 [02:48:19] Caller 6:  
-Good morning, guys. I want to wish you both health and happiness.
+Hi. Good morning, guys. I want to wish you both health and happiness.
 
 [02:48:23] Art Bell:  
 Thank you.
