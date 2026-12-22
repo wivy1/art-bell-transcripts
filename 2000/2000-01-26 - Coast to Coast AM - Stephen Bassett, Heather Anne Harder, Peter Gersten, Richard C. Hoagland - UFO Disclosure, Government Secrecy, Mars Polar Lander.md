@@ -454,7 +454,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 [00:53:41] Art Bell:  
 When the wind blows, and the wind did blow today here in the desert. Good morning, everybody. I'm Art Bell, and coming up in a moment, we will continue with Stephen Bassett, who is our nation's only ufologist lobbyist. Maybe that sounds better. Ufology lobbyist. How's that? We, in a moment, will be joined by the esteemed Richard C. Hoagland, founder of the Enterprise Mission, author of the Monuments of Mars. Oh, we've got some news about that too, and numerous videos addressing a range of space and science-related topics. He of course received the Angstrom Medal for his excellence in science in 1993, and he is beloved. All the halls of NASA, as you well know, and I always add somehow.
 
-Peter Gersten is joining us as well now. He is founder of CAUS, Citizens Against UFO Secrecy, the publisher of the CAUS updates list, which you can get for free, and he's a pioneer in the use of FOIA lawsuits to force UFO-related document disclosure. I've had him run a couple for me over the last couple of years, as a matter of fact. So, once again, in a moment, all of these gentlemen, as we continue with what we call disclosure 2000. All right, here comes the group, and they should make life easy for me, and I'll make them all talk. Included, of course, again, Richard C. Hoagland, the man voted by NASA as the man they would most likely wish to launch into eternal orbit before he actually turns to ashes.
+Peter Gersten is joining us as well now. He is founder of CAUS, Citizens Against UFO Secrecy, the publisher of the CAUS updates mail list, which you can get for free, and he's a pioneer in the use of FOIA lawsuits to force UFO-related document disclosure. I've had him run a couple for me over the last couple of years, as a matter of fact. So, once again, in a moment, all of these gentlemen, as we continue with what we call disclosure 2000. All right, here comes the group, and they should make life easy for me, and I'll make them all talk. Included, of course, again, Richard C. Hoagland, the man voted by NASA as the man they would most likely wish to launch into eternal orbit before he actually turns to ashes.
 
 [00:55:36] Richard C. Hoagland:  
 You have so much fun with that.
@@ -2295,7 +2295,7 @@ That's true.
 Which could include the polar regions.
 
 [02:58:43] Caller 6 (John Vincent Sanders):  
-Well, thanks a lot, Richard. Nice talk with you again.
+Well, thanks a lot, Richard. Nice to talk with you again.
 
 [02:58:46] Art Bell:  
 All right. Thank you very much for the call and take care. West of the Rockies, without a lot of time, you're on the air with Richard C. Hoagland.

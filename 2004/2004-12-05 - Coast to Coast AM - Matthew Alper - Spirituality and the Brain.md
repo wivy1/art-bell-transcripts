@@ -345,7 +345,7 @@ No, you're getting full 1080 as the HD big standard. So yeah, I mean, there's ot
 Okay, yeah, 1080 sure, but also that's horizontal though, correct, or is that vertical lines?
 
 [00:34:32] Art Bell:  
-I think that's let's see, 1080 would-
+I think that's let's see, 1080 would be-
 
 [00:34:34] Caller 2 (Stephen):  
 1080 by seven, seven eight, right?
@@ -522,7 +522,7 @@ NASCAR coming up. This you know blah blah blah.
 Yes.
 
 [00:40:10] Caller 5 (Jeff):  
-You understand? I'm trying to say.
+You understand what I'm trying to say?
 
 [00:40:11] Art Bell:  
 Well, I do.
@@ -1308,7 +1308,7 @@ You wouldn't do that, would you?
 Well, I wouldn't do it, but hypothetically, you take someone else's child, and then maybe a week later say, oh, we were just kidding with you. This is your real child.
 
 [01:42:44] Art Bell:  
-You know what's actually happened. Only not a week later, like 20 years later, they found out it switched at birth.
+You know, it's actually happened. Only not a week later, like 20 years later, they found out it switched at birth.
 
 [01:42:49] Matthew Alper:  
 And nevertheless, the mother's not going to necessarily relinquish her feelings for a child that isn't even hers. Well, she'll still have those strong that strong connection because of the visual imprint.
@@ -1784,7 +1784,7 @@ That's what I find the fascinating part is the group dynamic component. That how
 Pretty much. Well, I mean, look, every culture that's isolated at some point were like a feral group. Let's say you know, maybe two people, an Adam and Eve of a community, where whether they were ostracized or there was a short food shortage, so maybe they marched a few hundred miles and they migrated. Maybe it was two people, maybe it was ten people, but eventually they started a whole new culture, one that never had exposure to other people for maybe another five, ten, twenty thousand years. Nevertheless, those people were religious and those people had a language. So it seems that in isolated groups, these things do emerge. In an isolated individual, that's never been found. They never found like a child raised by wolves in the woods who was praying or had built certain shrines.
 
 [02:24:03] Art Bell:  
-Really, a good question, caller. Anything?
+Really, a good question, caller. Anything else?
 
 [02:24:04] Matthew Alper:  
 Very good question.

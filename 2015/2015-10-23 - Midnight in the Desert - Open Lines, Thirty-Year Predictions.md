@@ -1663,7 +1663,7 @@ Well, that you don't sound excited. Only okay, huh?
 I'm not into radio. It excites you, but I'll be listening to the show regardless what you name it.
 
 [01:33:12] Art Bell:  
-Dead air from a radio perspective, Bernadette scares me. Yeah, serious scare.
+Dead air, from a radio perspective, Bernadette, scares me. Yeah, serious scare.
 
 [01:33:22] Caller 20 (Bernadette):  
 I love the show. You have nothing to worry about, sir. You have no competition. You're just there's nobody like you, and there nobody will ever be like you. So that's very you have nothing to worry about.
