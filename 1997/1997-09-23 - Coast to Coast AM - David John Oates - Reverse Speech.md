@@ -311,7 +311,7 @@ I for one believe there are lessons to be drawn from her life and from the extra
 So sincere. Yeah, so sincere, huh?
 
 [00:18:52] David John Oates:  
-Extremely, just to be sarcastic. And let me run this whole track.
+Extremely, just to be sarcastic. And let me run this whole track back.
 
 [00:18:58] Art Bell:  
 No, no, no. Hold, hold on. We're at the bottom of the hour, David. Oh, really? So we take. Yeah, that's right. We're going to take a break here, and we'll be right back. This is Coast to Coast AM.
@@ -626,7 +626,7 @@ And you really need a lot of tonal inflections in voices to find reversals. But 
 You get more from emotion, don't you?
 
 [00:39:35] David John Oates:  
-Oh, most definitely, emotion and casual conversation, as and the increase is very very dramatic in the emotion, you will get reversals once every two or three seconds. And but where you get the public prepared script, particularly if someone is reading or they're very monotone, the left brain.
+Oh, most definitely, emotion and casual conversation, as and the increase is very very dramatic in the emotion, you will get reversals once every two or three seconds. And but when you get the public prepared script, particularly if someone is reading or they're very monotone, the left brain.
 
 [00:39:57] Art Bell:  
 Then you don't get so many reversals. All right, David, hold on. We're at the top of the hour. You've got a good break here, and we'll be right back. David John Oates and reverse speech tonight. This is Coast to Coast.
@@ -1094,7 +1094,7 @@ Well, you know, you've got to lead people into this slowly. I don't want a repea
 And by the way, yes, what did the judge say? I meant to ask you.
 
 [01:10:21] David John Oates:  
-The judge found the whole thing very bizarre, to be quite frank, and he's saying what he played the tape backwards, and that's what she got upset about, and he was found the whole thing really quite incredulous, and she really lost the case because she started accusing me of using Charles Manson cult practices and mind programming, and you know she really went quite paranoid, and that's what lost the case essentially. But the other thing too was a she all my clients before I take them sign a release, it's a standard release form and absolving me of all responsibility, and that's essentially what happened.
+The judge found the whole thing very bizarre, to be quite frank, and he's saying what he played the tape backwards, and that's what she got upset about, and he found the whole thing really quite incredulous, and she really lost the case because she started accusing me of using Charles Manson cult practices and mind programming, and you know she really went quite paranoid, and that's what lost the case essentially. But the other thing too was a she all my clients before I take them sign a release, it's a standard release form and absolving me of all responsibility, and that's essentially what happened.
 
 [01:11:05] Art Bell:  
 I understand.
@@ -1319,7 +1319,7 @@ No. And here we. I've got three or four of whom I want to play them more, just t
 All right.
 
 [01:26:48] David John Oates:  
-This is an interesting reversal that came in right out of the blue. In one of your earlier programs, I think I mentioned that often in reverse, we will hear reversals something is discussed, forwards, and this is the unconscious mind leading the conscious, and so we'll play one of these now.
+This is an interesting reversal that came in right out of the blue. In one of your earlier programs, I think I mentioned that often in reverse, we will hear reversals before something is discussed, forwards, and this is the unconscious mind leading the conscious, and so we'll play one of these now.
 
 [01:27:09] Steve (recording):  
 S-4.
@@ -2219,7 +2219,7 @@ And all right, David, hold tight. We'll be right back.
 This is Coast to Coast AM, Reverse Speech Night. Don't forget tomorrow, Michio Kaku, Professor Kaku, about other dimensions. He's a theoretical physicist, and you will absolutely love this show.
 
 [02:22:42] Art Bell:  
-Coming up for another half hour, David John Oates. Reverse speech is what it's all about, and I just don't know how you can listen and not believe. You ever sit down and just listen words to this thing. You know who this is, right? It's Heart, Crazy on You. Good morning, everybody. Back now to Alaska, Alaska. I said, and David John Oates, David. In this last segment, why don't we just hit them with all of the best?
+Coming up for another half hour, David John Oates. Reverse speech is what it's all about, and I just don't know how you can listen and not believe. You ever sit down and just listen to the words to this thing. You know who this is, right? It's Heart, Crazy on You. Good morning, everybody. Back now to Alaska, Alaska. I said, and David John Oates, David. In this last segment, why don't we just hit them with all of the best?
 
 [02:23:48] David John Oates:  
 That's what I'm going to do. Well, actually, I've just got one more queued up on NASA, so let's do that. All right. We'll go to Neil Armstrong and all the classic ones.
@@ -2270,7 +2270,7 @@ Yeah, you know, it's obviously his hope for mankind as he moves towards into spa
 All right, I have a quick question for you, Arthur. Please ask David if he has ever reversed someone talking in their sleep. That's Mary in Longmont, Colorado.
 
 [02:25:55] David John Oates:  
-No, I haven't. I've wanted to many times. I've some people try to catch me talking my sleep, but you know you can't leave a tape recorder running all night. I would love to do that. If someone's got a tape of that, send it into me, and I will do that.
+No, I haven't. I've wanted to many times. I've some people try to catch me talking in my sleep, but you know you can't leave a tape recorder running all night. I would love to do that. If someone's got a tape of that, send it into me, and I will do that.
 
 [02:26:09] Art Bell:  
 All right. If anybody out there has a tape of themselves or their mate, better yet, talking in their sleep. Send it to David, and we'll destroy your marriage for you right here on the air.

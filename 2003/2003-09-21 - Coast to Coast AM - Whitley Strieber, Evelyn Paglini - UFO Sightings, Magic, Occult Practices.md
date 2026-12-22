@@ -1351,7 +1351,7 @@ All right, but if magic is as you suggest it is, and this powerful, and you can 
 Well, that's always been done.
 
 [01:42:27] Art Bell:  
-With has it?
+Has it?
 
 [01:42:29] Evelyn Paglini:  
 Yeah, it's always been done. It's always been tried. It's always had magic as an influence. There is sometimes a succession because remember there is an opposing factor. But yeah, it has been used.
@@ -1638,7 +1638,7 @@ So was I.
 Oh, how were you able to research your lineage as far as the craft was concerned? Because I can't even I can't even mention this to anybody.
 
 [01:57:43] Evelyn Paglini:  
-I didn't have to research. Unfortunately, for people like yourself, you don't have the family that is the tradition and has been using it for generations. And I was initiated at four years old, so
+I didn't have to research it. Unfortunately, for people like yourself, you don't have the family that is the tradition and has been using it for generations. And I was initiated at four years old, so
 
 [01:57:58] Caller 1:  
 You are so lucky.

@@ -417,7 +417,7 @@ A reasonably common occurrence, I think.
 It does seem to be a reasonably common occurrence, but it goes to the very center of what you have talked about in your book, the God part of the brain. Oh, hey, by the way, I understand your book is now on `Amazon.com`.
 
 [00:56:38] Matthew Alper:  
-As well as in Barnes and Noble.
+Mm-hmm. As well as in Barnes and Noble.
 
 [00:56:41] Art Bell:  
 Oh, really?
@@ -1056,7 +1056,7 @@ Are you sure you have not done all of this because you could not find it?
 No, I did this because this is what I found.
 
 [01:31:33] Art Bell:  
-You cite. Let's get back to the science part. You cite as one of the reasons that scientific proof there exists God part of the brain, just the brain, not a God, but part of the brain that demands God be there. Temporal lobe epilepsy. How does that fit in?
+You cite. Let's get back to the science part. You cite as one of the reasons that, as scientific proof, there exists God part of the brain, just the brain, not a God, but part of the brain that demands God be there. Temporal lobe epilepsy. How does that fit in?
 
 [01:31:49] Matthew Alper:  
 Okay. Well, it was one of the most provocative experiments done that sort of led to even the. I mean, I had written my book before that experiment was done, but now the main body of neurophysiologists believe what they call that there is a God module in the brain. That's their word for it. And this this research was triggered by a series of experiments done by a Dr. Ramachandran, who came out with a book last year called "Phantoms in the Brain," and he was at UC San Diego. And he found that there were, while studying epileptics, that there was a there was a group, a population of epileptics whose epilepsy, whereas like some people, the epilepsy was triggered by like a flashing light, in others it was triggered by a sequence of certain musical notes or chords,
