@@ -269,7 +269,7 @@ The second thing.
 It's like being a little bit pregnant as the old adage.
 
 [00:21:47] Art Bell:  
-Item number two. We never saw anything blast off. In other words, we never saw the launch from Earth. Either one. Twenty dollars, you could have a launch. You could have some kind of spacecraft that would launch from Earth, and they never bothered to show that. They showed what? They showed a supposed international or world space station. That's all we ever got to see. Now I understand that Mission Mars would leave from a space station, but still, you would expect to see some sort of advanced craft capable of leaving the atmosphere. That's gone beyond the show. We never saw any of the world's press. Never saw NASA at Mission Control. We all we saw was this World Space Station with this German scientist who was making every decision involving both of the missions, apparently, to Mars. That's all we ever saw: a German guy.
+Item number two. We never saw anything blast off. In other words, we never saw the launch from Earth. Either one. Twenty dollars, you could have a launch. You could have some kind of spacecraft that would launch from Earth, and they never bothered to show that. They showed what? They showed a supposed international or world space station. That's all we ever got to see. Now I understand that Mission Mars would leave from a space station, but still, you would expect to see some sort of advanced craft capable of leaving the atmosphere. That's gone beyond the shuttle. We never saw any of the world's press. Never saw NASA at Mission Control. We all we saw was this World Space Station with this German scientist who was making every decision involving both of the missions, apparently, to Mars. That's all we ever saw: a German guy.
 
 [00:22:47] Richard C. Hoagland:  
 Yes, wearing a big WSS patch.
@@ -1154,7 +1154,7 @@ Can see I was sitting here, but my
 I mean, it depends on when you watch the news. They were talking about how you know the political candidates are mopping up and getting delegates. So,
 
 [01:34:22] Richard C. Hoagland:  
-Well, this was on Super Tuesday. I mean, this is when everybody showed it up on the Republican and Democratic.
+Well, this was on Super Tuesday. I mean, this is when everybody sewed it up on the Republican and Democratic.
 
 [01:34:27] Richard C. Hoagland:  
 No, I'm talking about a much more fundamental story. Today was the story of the Human Genome Project.
