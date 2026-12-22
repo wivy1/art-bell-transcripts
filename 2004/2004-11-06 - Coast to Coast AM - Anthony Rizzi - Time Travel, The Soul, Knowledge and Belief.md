@@ -1211,7 +1211,7 @@ Because we just already showed that it can't be. That is a non-material operatio
 Do you think that any of this could account for what people call ghosts?
 
 [01:40:12] Anthony Rizzi:  
-Before we get into that, if you don't mind, go back a sec because I remember you there was somebody talking to you. I think we're talking to somebody who was born blind.
+Before we get into that, if you don't mind, go back a sec because I remember you there was somebody talking to—you, I think, were talking to somebody who was born blind.
 
 [01:40:26] Art Bell:  
 Yes,
@@ -1862,10 +1862,10 @@ Well, I think quite clearly he said he saw what he interpreted to be a galaxy, a
 He interpreted it as a-
 
 [02:35:06] Art Bell:  
-That was his interpretation. Yeah.
+That was his interpretation.
 
 [02:35:08] Anthony Rizzi:  
-So there was like interpretation mixed in within with which happens in a lot of these sort of witnessing interpretation mixed in with facts.
+Yeah, so there was like interpretation mixed in within with which happens in a lot of these sort of witnessing interpretation mixed in with facts.
 
 [02:35:15] Art Bell:  
 Right? So I'm just trying to broaden the question a little bit, really, and ask if there could be these kinds of things.
@@ -2024,7 +2024,7 @@ Does your guest believe that time is the fourth dimension?
 Okay. All right. Perfect. Actually, you did allude earlier, Professor, to the fact that there may be more than one dimension. Could it be, do you think eventually that we will come to understand the nature of, or be able to tap into for information, or any other reason, another dimension?
 
 [02:46:40] Anthony Rizzi:  
-I mean, I think to answer the caller's question, the word dimension has to be carefully defined and understood. And of course, what I already have said needs to be put back on the table, and that is that time is not a dimension in the sense of a space. In other words, the space is there all at once, and the time isn't. So it's not a dimension in that sense. It's a dimension in what we call an analogical sense. And so there's all kinds of dimensions in that analogical sense. There's, you know, every possible thing that can happen can be considered a dimension. So I can consider different colors, each different color dimension. And in that sense, and the things that these mathematical theories are bringing out, sort of pulling out things that we can't see out of the depths of the information we have. There probably is in there. It definitely is new information that we're getting as we progress forward in the mathematization of our understanding of the universe. So it's like you got to be careful what the distinction is, and that is that the dimension is- not all dimensions aren't spatial dimensions when we're looking at a physical theory. They're different. They're analogical things, and in that sense, they are presenting us with new information, and we can learn new things from them.
+I mean, I think to answer the caller's question, the word dimension has to be carefully defined and understood. And of course, what I already have said needs to be put back on the table, and that is that time is not a dimension in the sense of a space. In other words, the space is there all at once, and the time isn't. So it's not a dimension in that sense. It's a dimension in what we call an analogical sense. And so there's all kinds of dimensions in that analogical sense. There's, you know, every possible thing that can happen can be considered a dimension. So I can consider different colors, each different color dimension. And in that sense, and the things that these mathematical theories are bringing out, sort of pulling out things that we can't see out of the depths of the information we have. There probably is, there definitely is new information that we're getting as we progress forward in the mathematization of our understanding of the universe. So it's like you got to be careful what the distinction is, and that is that the dimension is- not all dimensions aren't spatial dimensions when we're looking at a physical theory. They're different. They're analogical things, and in that sense, they are presenting us with new information, and we can learn new things from them.
 
 [02:47:56] Art Bell:  
 All right, we're running a little short on time, and I want to get a plug in for your book, which we're going to do. Wildcard line, you're on the air with Dr. Anthony Rizzi. Hello.
@@ -2036,7 +2036,7 @@ Hey. Good evening.
 Good evening, sir.
 
 [02:48:07] Caller 20:  
-Quick comment. I thought we'd- we- there's many cases of information traveling faster than the speed of light so far in laboratory experiments, and I thought that critically Einstein had said that things can travel faster than speed light, perhaps, but it was information that could not. But anyway, a quick question: the effect of Lorentz's closed surface integration of the EM energy flow vector. You might want to keep me on the line just to clarify that.
+Quick comment. I thought we'd- we- there's many cases of information traveling faster than the speed of light so far in laboratory experiments, and I thought that critically Einstein had said that things can travel faster than speed of light, perhaps, but it was information that could not. But anyway, a quick question: the effect of Lorentz's closed surface integration of the EM energy flow vector. You might want to keep me on the line just to clarify that.
 
 [02:48:36] Art Bell:  
 Ah, you know what? We're not going to have time to clarify that. Was there a question?
