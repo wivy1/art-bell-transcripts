@@ -921,7 +921,7 @@ Well, let me just answer that last one first. No.
 No,
 
 [01:23:38] Seth Shostak:  
-Not discouraged. So no, no, it's early days, early days. This project, which is of course as we've discussed, Project Phoenix, was begun 1995. So that's six to seven years ago now, and we've looked at about 600 star systems since then in quite some detail. In other words, over a wide part of the radio dial,
+Not discouraged. So no, no, it's early days, early days. This project, which is of course as we've discussed, Project Phoenix, was begun 1995. So that's six or seven years ago now, and we've looked at about 600 star systems since then in quite some detail. In other words, over a wide part of the radio dial,
 
 [01:24:00] Art Bell:  
 Right?
@@ -2152,4 +2152,4 @@ Good night.
 Good night.
 
 [02:53:03] Art Bell:  
-That's Dr. Seth Shostak, all the way from Arecibo, Puerto Rico. That was really neat. I just love doing that. And one other thing that I forgot to ask him is I'm going to take vacation down there one of these days, and boy, I sure would like to get out. I sure would like to walk around on that telescope. How fun. Why didn't I ask? Anyway, that's it for tonight. For all concerned in producing this broadcast, I'm Art Bell. Ta-ta.
+That's Dr. Seth Shostak, all the way from Arecibo, Puerto Rico. That was really neat. I just love doing that. And one other thing that I forgot to ask him is I'm going to take a vacation down there one of these days, and boy, I sure would like to get out. I sure would like to walk around on that telescope. How fun. Why didn't I ask? Anyway, that's it for tonight. For all concerned in producing this broadcast, I'm Art Bell. Ta-ta.

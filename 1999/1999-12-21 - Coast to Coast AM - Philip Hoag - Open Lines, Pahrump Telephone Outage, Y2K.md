@@ -779,7 +779,7 @@ Thank you. Take care. So there you are. Yeah, this has been pretty strange. This
 Hi, Art. This is Joe.
 
 [00:39:07] Art Bell:  
-Hi, Joe. How you doing?
+Hi, Joe. How are you doing?
 
 [00:39:08] Caller 9 (Joe):  
 I'm just fine. I heard you talking about the oil on the radio, so I thought I'm going to give you a call.
