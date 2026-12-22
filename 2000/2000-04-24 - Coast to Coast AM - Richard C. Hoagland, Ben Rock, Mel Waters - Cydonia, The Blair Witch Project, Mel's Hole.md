@@ -1187,7 +1187,7 @@ Well, you were screwing with somebody you shouldn't have been screwing with.
 Well, you know, I would think that the easy answer would be is that it had something to do with I'm going to get on the air and you know blah blah blah and say this and that.
 
 [00:48:56] Art Bell:  
-In other words, since I had promoted the show.
+In other words, since I had promoed the show.
 
 [00:48:58] Mel Waters:  
 Yeah, but that's really not it.
@@ -1472,7 +1472,7 @@ Well, part of this is also connected with the gun, so I'm going to tell you a li
 Fire away.
 
 [00:58:51] Mel Waters:  
-I talked with this guy's son, and this guy said that you know his father kind of became obsessed with this gun here, and I believe what he indicated to you is that he would shoot this gun and it wouldn't make a sound.
+I had talked with this guy's son, and this guy said that you know his father kind of became obsessed with this gun here, and I believe what he indicated to you is that he would shoot this gun and it wouldn't make a sound.
 
 [00:59:05] Art Bell:  
 Yeah, I remember that. That was a long time ago, didn't it?

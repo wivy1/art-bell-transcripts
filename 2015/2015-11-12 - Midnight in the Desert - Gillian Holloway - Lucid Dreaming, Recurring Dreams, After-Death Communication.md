@@ -1778,7 +1778,7 @@ Well, see, there you go. So, what's your question, Mario? Did you want some kind
 Yeah, I'm just curious. What I'm like? I know that's a lot, maybe to take in, and probably you might not be able to give a detailed answer. But any sort of interpretation that you'd be able to gather from any of that.
 
 [02:00:55] Gillian Holloway:  
-Well, the here's the bottom line with interpreting any dream: the messaging of the dream, one of the values of the dream is what you take away from it. So you don't have to mess around with every single symbol, or you know what triggered it. Just what's your takeaway? And it's clear that your takeaway on this dream was kind of a spiritual one, basically, wasn't it?
+Well, the here's the bottom line with interpreting any dream: the messaging of the dream, one of the values of the dream is what you take away from it. So you don't have to mess around with every single symbol or, you know, what triggered it. Just what's your takeaway? And it's clear that your takeaway on this dream was kind of a spiritual one, basically, wasn't it?
 
 [02:01:19] Art Bell:  
 Right. He's gone now, but right. Yeah,

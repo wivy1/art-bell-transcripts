@@ -35,7 +35,7 @@ In fact, indeed, that's where I am right now as I'm speaking to you because I ha
 All right. I know that you've watched the coverage of Lake Charles very carefully. I'm sure from Baton Rouge. What are you able to conclude anything about your area?
 
 [00:09:04] Lyn Whitlake:  
-Oh yes. When I get back, it's going to be an entirely new skyline. And in fact, my neighborhood, which of course has been shrouded in a - I think I told you before - a forest, has been literally decimated. That's from what I'm told.
+Oh yes. When I get back, it's going to be an entirely new skyline. And in fact, my neighborhood, which of course has been shrouded in a - I think I've told you before - a forest, has been literally decimated. That's from what I'm told.
 
 [00:09:19] Art Bell:  
 You said there were like hundred-foot-plus trees all around your home.
@@ -233,7 +233,7 @@ I mean, you know, and you was talking about watching the news. I had to turn it 
 Yes, yes, yes, yes, yes. No doubt about it.
 
 [00:29:10] Caller 3:  
-I mean, I had to. I dug out some old albums that I haven't listened to in years, and I just turn the TV off, and I'm a TV junkie like you are.
+I mean, I had to. I dug out some old albums that I haven't listened to in years, and I just turned the TV off, and I'm a TV junkie like you are.
 
 [00:29:19] Art Bell:  
 Well, there you are. I agree with you completely, and I think that it almost contributed to a little clinical depression for me. I mean, you can only watch so much of it. I'm drawn to it as a fly to a you know some sort of light, but as you continue to take it in, it's just so heartbreaking, and there's just so much of it. As if one hurricane wasn't enough, then another follows on and destroys the western part of Louisiana. Yikes! The damage in some areas is so comprehensive. They indeed, some people dodged a bullet, but the bullet still hit, and from what I can see. There are some areas that just virtually got erased, just about erased. East of the Rockies, you're on the air.
@@ -335,7 +335,7 @@ And you know, last night I had my kids over the weekend, and yeah, I said, you k
 Yes.
 
 [00:35:02] Caller 6:  
-She, I was thinking, you know, these things that she talks about people coming and telephoning you and leaving signs that they're there with you, you know, and these things would never happen to me, and that sort of thing. But -
+She, I was thinking, you know, these things that she talked about people coming and telephoning you and leaving signs that they're there with you, you know, and these things would never happen to me, and that sort of thing. But -
 
 [00:35:19] Art Bell:  
 What happened?
@@ -377,7 +377,7 @@ Art, I got a timeline for you. A lot of the things, a lot of the subjects that y
 Well, I've got a timeline for you, and it's less than a minute, so we're coming to the top of the hour. So -
 
 [00:37:22] Caller 7 (John):  
-It was 30 years, 30 years ago that many of the things that you cover that we're experiencing now, such as the weather, etc., that I was going through and seeing and things. It was 26 years ago that I moved to an area that was supposed to be a safety land. Just something to jot down, in so far as a timeline is concerned.
+It was 30 years, 30 years ago that many of the things that you covered that we're experiencing now, such as the weather, etc., that I was going through and seeing and things. It was 26 years ago that I moved to an area that was supposed to be a safety land. Just something to jot down, in so far as a timeline is concerned.
 
 [00:37:45] Art Bell:  
 Well, there are many, many people, sir, who are seeing and have seen what we appear to be experiencing right now with the strength of storms, that sort of thing. In fact, I would urge many of you to go back and look at the predictions made with me by Evelyn Paglini of all the people that we've had on the air here. Evelyn and perhaps one or two others have simply been dead on the mark. Researching several key developments such as global warming and peak oil, we talk a lot about those things here. Chip was moved to come up with some solutions, actual solutions, to the dire road we're otherwise headed down if we don't start planning accordingly. He has written and directed a film called Gaia Selene, which illustrates why space exploration is, in his view, crucial to the economic and overall survival of humans. On the edge of crisis here on Earth, a timely appearance. So, Chip Proser in a moment.
@@ -902,7 +902,7 @@ Well, when we know that getting things to orbit is too costly, then we look at f
 And you think it would be reasonable to microwave that power back from the moon to Earth? Would that be would it be economically feasible, technically feasible, and then economically feasible?
 
 [01:20:01] Charles Proser:  
-Yes. In fact, there's a very intelligent scientist, David Criswell, at the University of Houston, who's been working on the problem for last twenty years or so. Has done all the engineering data, and has come up with a you know very compelling paper, which is included both in my site and in the DVD.
+Yes. In fact, there's a very intelligent scientist, David Criswell, at the University of Houston, who's been working on the problem for last twenty years or so. Has done all the engineering data, and has come up with a you know very compelling paper, which is included both on my site and in the DVD.
 
 [01:20:21] Art Bell:  
 Right, and you're making the case what that solar power in orbit, solar power in orbit in the long run is not economically nor scientifically feasible because things would hit it. The amount of junk after a while that we'd have up there would be overwhelming to the point that it would make it not practical.
@@ -1631,7 +1631,7 @@ I don't know whether it's right or wrong, but it's you know, reciprocating engin
 All right. By the way, Scott McGee in Anchorage, Alaska, reminds us both that to go say 22,500 miles into space in two days, you would be traveling at 468.75 miles per hour, kind of like just about same speed as a typical passenger jet. How about that?
 
 [02:10:23] Charles Proser:  
-That sounds good to me. Doesn't hurt me when I fly in a jet, so it would be you know comfortable to do that.
+That sounds good to me. It doesn't hurt me when I fly in a jet, so it would be you know comfortable to do that.
 
 [02:10:31] Art Bell:  
 No, it sounds utterly doable to me, and the whole concept of the space elevator does sound like a saving grace. If we could get things into space at a very inexpensive rate per pound, ladies and gentlemen, there is no question we could put hardware in geosync orbit that would return power to Earth, and I think would be profitable. And the same may well go, though I haven't studied it, for the moon. So Chip Proser may be exactly right. Chip, you'll find this interesting, Joseph from Austin, Texas, says, "I enthusiastically invite Art Bell and Chip Proser to reduce the number of humans on Earth by two. Please follow your own sick analysis and commit suicide ASAP. Do Gaia Earth a favor and commit suicide, you charlatans."
