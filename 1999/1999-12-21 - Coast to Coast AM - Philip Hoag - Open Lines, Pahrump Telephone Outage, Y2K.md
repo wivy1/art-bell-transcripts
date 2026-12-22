@@ -209,7 +209,7 @@ So I called the sheriff's department.
 And what'd they say?
 
 [00:12:43] Caller 2:  
-No reports. The next morning I got a phone call about ten o'clock. Friend of mine that lives over on Thousandaire. Yes, they're horrible, right? He says, "Hey, you know, I was sitting out on the patio watching the fireworks downtown." He says, "All of a sudden-" I says, "Yeah, green beans."
+No reports. The next morning I got a phone call about ten o'clock. A friend of mine that lives over on Thousandaire. Yes, they're horrible, right? He says, "Hey, you know, I was sitting out on the patio watching the fireworks downtown." He says, "All of a sudden-" I says, "Yeah, green beans."
 
 [00:13:03] Art Bell:  
 Yes, right.
@@ -305,7 +305,7 @@ Yeah, you too.
 Right now, Pahrumpians have really got the ability to get through, as they never have had before. So on whatever station you're listening to me on, if you're in Pahrump, give us a call because that's the only place that can get through to me right now. On my first time caller line, you're on the air. Hi.
 
 [00:14:53] Caller 4:  
-Hi. How you doing tonight?
+Hi. How are you doing tonight?
 
 [00:14:55] Art Bell:  
 Well, you can tell. All right.
