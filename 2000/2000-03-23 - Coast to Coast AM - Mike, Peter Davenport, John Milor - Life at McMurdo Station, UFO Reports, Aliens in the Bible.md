@@ -728,7 +728,7 @@ Well, we also know there are glorious planets going around a lot of these glorio
 Yeah,
 
 [01:06:51] Art Bell:  
-And so modern science, for the most part, says, "Look, the odds are way out in favor of there being life elsewhere. You know, else elsewhere, other than Earth, other planets that harbor intelligent life. That the numbers dictate it almost has to be true." Now, would these be gods, creatures, or would there be other creators?
+And so modern science, for the most part, says, "Look, the odds are way out in favor of there being life elsewhere. You know, else elsewhere, other than Earth, other planets that harbor intelligent life. That the numbers dictate it almost has to be true." Now, would these be God's creatures, or would there be other creators?
 
 [01:07:25] John Milor:  
 Okay, well, when you read in Genesis six, the Elohim that said, "Let there be light," is the Elohim that created all life. He's God, and I will not ever confuse him with any created being.
