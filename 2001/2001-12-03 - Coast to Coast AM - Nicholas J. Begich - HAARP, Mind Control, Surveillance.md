@@ -68,7 +68,7 @@ I don't know. It's been happening probably for a good seven or eight years now. 
 Huh. Well, every now and then, sir, I get a new one, and you've dropped a new one on me. And you're on a cell phone that's about to be disconnected. You've dropped a new one on me, so I don't know what to tell you, sir.
 
 [00:13:19] Caller 1:  
-Okay. Well, I thought I could entertain you for a little bit and extra making my call.
+Okay. Well, I thought I could entertain you for a little bit and thanks for taking my call.
 
 [00:13:24] Art Bell:  
 You did. Take care. Of course, there are psychiatric conditions associated a lot. A lot of people would say, or psychiatrists would say, with hearing voices. But it doesn't sound like the same sort of thing to me. So what you've got there is something new. I don't know what to tell you about that. Voices, and then sometimes a singular voice yelling your name. That's what caused me to say maybe somebody on the other side is trying to get your attention. Other than that, I don't know. First time caller line, you're on the air. Cheerio.
@@ -1187,7 +1187,7 @@ Absolutely.
 We're ringing off the hook, so we'll do that. Stay right where you are. Doctor Nick Begich is my guest. Pretty chilling stuff, huh? Or does it make you feel safer? I'm Art Bell. This is Coast to Coast AM. Calls for Doctor Begich coming up next, and it might be you.
 
 [01:52:42] Art Bell:  
-Right, I've had him long enough. Dr. Nick Begich is now all yours, Dr. Begich. If you're ready, there's lots of people want to talk to you. All set?
+Right, I've had him long enough. Dr. Nick Begich is now all yours, Dr. Begich. If you're ready, there's lots of people who want to talk to you. All set?
 
 [01:52:54] Nicholas J. Begich:  
 I'm all set. Let's go.
@@ -1643,4 +1643,4 @@ All right, Doctor Begich, thank you so much.
 Thanks for having me again.
 
 [02:29:49] Art Bell:  
-Good night. That's Doctor Nick Begich in Alaska. And I know a lot of what you heard sounds like science fiction, but as I tried to point out to you. I really tried to point out to you earlier in the show, much of what we have discussed on this program, now well over a decade old nationally, has come to pass. So you should be careful about what you adore and dismiss as poppycock, 'cause it's not. From the high desert, I'm Art Bell. Tata.
+Good night. That's Doctor Nick Begich in Alaska. And I know a lot of what you heard sounds like science fiction, but as I tried to point out to you. I really tried to point out to you earlier in the show, much of what we have discussed on this program, now well over a decade old nationally, has come to pass. So you should be careful about what you ignore and dismiss as poppycock, 'cause it's not. From the high desert, I'm Art Bell. Tata.

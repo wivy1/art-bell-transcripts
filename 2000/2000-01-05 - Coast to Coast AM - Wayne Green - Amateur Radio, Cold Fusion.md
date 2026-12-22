@@ -1928,7 +1928,7 @@ Well, I don't go into how to lose it because why not? That's very simple. Just t
 All right.
 
 [02:07:00] Wayne Green:  
-And I've had no problem with that, and I've you know supported an awful lot of companies that started up that weren't runway well and so forth. But any time I put my mind to it, there's just no problem in making lots of money, and I explain in the book how you do it.
+And I've had no problem with that, and I've you know supported an awful lot of companies that started up that weren't run well and so forth. But any time I put my mind to it, there's just no problem in making lots of money, and I explain in the book how you do it.
 
 [02:07:16] Art Bell:  
 Well, what is an encapsulated version of that?

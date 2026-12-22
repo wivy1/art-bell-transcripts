@@ -100,7 +100,7 @@ And I think that the want to take a ride actually came from that.
 Jonathan Reed.
 
 [00:31:23] Caller 2 (Paul):  
-Yeah. Whatever happened? I mean, I never heard. I apologize if if this you know had been debunked or whatever. But whatever happened to those guys? I mean, I
+Yeah. Whatever happened? I mean, I never heard, and I apologize if if this you know had been debunked or whatever. But whatever happened to those guys? I mean, I
 
 [00:31:31] Art Bell:  
 Know. Well, there's a lot. Look, there a lot of debunking went on. People claim to have seen people working jobs and all all kinds of things. But as far as I'm concerned, it's still, as they say, in my gray box. There is not one thing that has not been debunked. I mean, look at Roswell. Look at anything really that you want to talk about. You know, if the debunkers want to go to work on something like that, they can absolutely ruin it.
@@ -178,7 +178,7 @@ Hey, Art. How are you?
 Oh, quite well.
 
 [00:36:13] Caller 4 (J. C.):  
-Wonderful. Hey, congratulations on Dolly. That's very compassionate of you. But it's amazing how an animal can come into your life, a creature, living creature, and expand the compassion.
+Wonderful. Hey, congratulations on Dolly. That's very compassionate of you. But it's amazing how an animal can come into your life, a creature, a living creature, and expand the compassion.
 
 [00:36:28] Art Bell:  
 I mean, there are limits. I mean, you walk every night, and every night this little thing runs up to you like, "Oh, my savior! Oh, mommy! Oh, daddy! Take me! Take me! Take me!" You can't take that night after night. You just can't.
@@ -374,7 +374,7 @@ Peter, the other thing is this is it's not just New Jersey. It's not just the Am
 Well, certainly in the wing creatures, I mean, you know, the Texas big bird, and I mean, those things have been tied in. The Thunderbird, of course, and there was that sighting. I'm sure you covered back in 2004, I believe. That was, you know, incredible sighting up in Alaska of a some creature with a 15 foot wingspan, sighted by a pilot and the passengers, and two independent sighters on the ground, and they described it as looking like something out of Jurassic Park.
 
 [00:59:55] Art Bell:  
-No, you know, how could I have missed that? No, the answer is no. I guess you're going to have to tell me about that one. Something out of Jurassic Park, huh? All right. Peter von Puttkamer is my guest. He's an adventurer, kind of guy who heads off into the wild and tries to put a face, a fact, on these otherwise mythological creatures. From Manila in the Philippines. I'm Art Bell. It is. My guest is Peter von Puttkamer. Now, Peter puts together expeditions, camera crews, groups going out and looking for things like the Jersey Devil, a Bigfoot, and various other monsters. He was getting all set to tell us about one, which he will indeed do in just one moment. Don't move.
+No, you know, how could I have missed that? No, the answer is no. I guess you're going to have to tell me about that one. Something out of Jurassic Park, huh? All right. Peter von Puttkamer is my guest. He's an adventurer, kind of guy who heads off into the wild and tries to put a face, a fact, on these otherwise mythological creatures. From Manila in the Philippines. I'm Art Bell. It is. My guest is Peter von Puttkamer. Now, Peter puts together expeditions, camera crews, groups going out and looking for things like the Jersey Devil, a Bigfoot, and various other monsters. He was getting all set to tell us about one, which he will indeed do in just one moment. Don't move. Don't move.
 
 [01:01:05] Art Bell:  
 Once again, Peter, Peter von Puttkamer, Peter, welcome back. And we were about to talk about something seen in Alaska, and somehow that one got past me. What? Tell me.

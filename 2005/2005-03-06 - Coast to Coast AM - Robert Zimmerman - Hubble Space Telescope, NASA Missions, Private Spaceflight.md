@@ -1184,7 +1184,7 @@ Well, that's the other thing I notice in the change, Congress is they gave NASA 
 But it may be that they were told not to ask for much.
 
 [01:31:59] Robert Zimmerman:  
-In this case, maybe it's possible. But there's a change in the air, and I look at that as optimistically.
+In this case, maybe it's possible. But there's a change in the air, and I look at that as optimism.
 
 [01:32:07] Art Bell:  
 I hope you're right.
