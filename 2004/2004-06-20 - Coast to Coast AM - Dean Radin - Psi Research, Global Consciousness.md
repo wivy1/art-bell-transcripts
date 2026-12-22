@@ -340,7 +340,7 @@ Gotcha. All right. Well, they do know what they're doing, and they're an amazing
 West of the Rockies, you are on the air.
 
 [00:29:03] Caller 3 (Blair):  
-Hi. Hi, Art. How you doing tonight? This is Blair in Sedona.
+Hi. Hi, Art. How are you doing tonight? This is Blair in Sedona.
 
 [00:29:05] Art Bell:  
 Blair, hi.

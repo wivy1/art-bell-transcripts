@@ -490,7 +490,7 @@ Certainly, if you do the math, the probability is very high, almost 100%, that t
 That's quite a statement to make.
 
 [00:56:51] David John Oates:  
-And that we have a very simple reversal. It just simply says, "There is life."
+And then we have a very simple reversal. It just simply says, "There is life."
 
 [00:56:55] Don Savage (reversed recording):  
 There is life.
@@ -583,7 +583,7 @@ All right.
 And you another question you asked him was about the conditions of the Mir space station, which, as we since know, you probably have a better idea what's happened since than I do. But I believe there's been major disaster there since then.
 
 [01:00:46] Art Bell:  
-Ah, actually, yes, and the situation this night looks to be not good. In other words, I have right along thought they were not telling us the full truth about Mir, and even now they're finally coming out and admitting the space station was in a tumble attitude for a while. Finally, right came out and admitted that there's a lot they're not telling us. Right, and I thought at the time Mir was not safe, and that was confirmed for me. Anyway, go ahead.
+Ah, actually, yes, and the situation this night looks to be not good. In other words, I have right along thought they were not telling us the full truth about Mir, and even now they're finally coming out and admitting the space station was in a tumble attitude for a while. Finally, they came out and admitted that there's a lot they're not telling us. Right, and I thought at the time Mir was not safe, and that was confirmed for me. Anyway, go ahead.
 
 [01:01:17] David John Oates:  
 There you go.
@@ -1024,7 +1024,7 @@ Okay, all right. Well, let's do the share a secret with NASA. That's the very fi
 I'm sorry, I just don't have any information for that. All I know is what the Air Force did, and that if you overlay much of their claims and you look at the Air Force scientific research, you can see it's obvious that what we're talking about at Roswell,
 
 [01:32:51] David John Oates:  
-And here he have reversal on this. He's talking if forwards, he says right at the very beginning, I have no information. But in reverse, we hear him say, "Share a secret with NASA."
+And here we have reversal on this. He's talking if forwards, he says right at the very beginning, I have no information. But in reverse, we hear him say, "Share a secret with NASA."
 
 [01:33:02] John Haynes (reversed recording):  
 Share a secret with NASA.
@@ -1162,7 +1162,7 @@ Right. Yeah. That's the reversals here actually don't relate to that. But the fi
 Hurry up. Oh yes. Yeah. Press, hurry up. Somebody sent me a cartoon yesterday, David. It showed a saucer about to crash, and there were two aliens in the saucer. Alien one said, "Oh my God, we're going to crash." Alien two said, "Okay, throw out the air force dummies."
 
 [01:37:47] David John Oates:  
-That's funny. That's hilarious. There was actually one that someone posted on my bulletin board about it. Said applying reverse psychology, and I thought was interesting considering the program we're doing now. And I had the colonel saying, "We all lied. There was a UFO there, and there were alien bodies recovered." And then the public says, "Yeah, right." Reverse you know.
+That's funny. That's hilarious. There was actually one that someone posted on my bulletin board about it. Said applying reverse psychology, and I thought it was interesting considering the program we're doing now. And I had the colonel saying, "We all lied. There was a UFO there, and there were alien bodies recovered." And then the public says, "Yeah, right." Reverse you know.
 
 [01:38:16] Art Bell:  
 Yes.
