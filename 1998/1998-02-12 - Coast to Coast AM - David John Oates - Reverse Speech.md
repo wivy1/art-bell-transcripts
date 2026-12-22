@@ -323,10 +323,10 @@ Yeah. Do you want here? Let's run that one one more time. I am so used.
 I am so used. I am so used. God, you can hear that so clearly.
 
 [00:24:37] David John Oates:  
-Yeah, I know. My heart wrenched out when I heard that one. I've been a lot of people asking to play Hillary to present the other side of the story. So there we go. You know,
+Yeah, I know. My heart wrenched out when I heard that one. I've been a lot of people asking to play Hillary to present the other side of the story. So there we go.
 
 [00:24:47] Art Bell:  
-I've got one more thing that I want to say. Yep. And it is that, you know, I understand that they may have an understanding which doesn't bother me. Right. But the one I feel sorry for is Chelsea.
+You know, I have one more thing that I want to say. Yep. And it is that, you know, I understand that they may have an understanding which doesn't bother me. Right. But the one I feel sorry for is Chelsea.
 
 [00:25:00] David John Oates:  
 Yeah.
@@ -389,7 +389,7 @@ Yeah. But yeah, actually, when we come to the Zahi Hawass reversals later on the
 Good.
 
 [00:29:40] David John Oates:  
-So
+Sorry?
 
 [00:29:40] Art Bell:  
 Good, I said.
@@ -794,7 +794,7 @@ In this one, he says there's a federal effort to sign note. Now, note is a loan,
 Oh yes.
 
 [00:49:11] David John Oates:  
-Not too sure what this one means. It makes me wonder whether is the zero deficit as zero as he would make us believe, or are they financing funds somewhere?
+I'm not too sure what this one means. It makes me wonder whether is the zero deficit as zero as he would make us believe, or are they financing funds somewhere?
 
 [00:49:20] Art Bell:  
 Let's hear it.
@@ -2180,7 +2180,7 @@ And here's that half asked sentence again. Oops. Gee whiz! Now my computer's dro
 Okay. Ah oin. How old straight out?
 
 [01:58:51] David John Oates:  
-Exactly right. And here's that whole thing again, played forwards, reversal, superimposed. Yeah. How old? How old are you smoking? Since I was seventeen. And your ah.
+Exactly right. And here's that whole thing again, played forwards, reversal, superimposed. Yeah. How old? How long have you been smoking? Since I was seventeen. And your ah.
 
 [01:59:03] Art Bell:  
 Ah oin. I'm forty. Ha ha ha ha.

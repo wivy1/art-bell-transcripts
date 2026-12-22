@@ -1877,7 +1877,7 @@ Earth may have a hairy mane of dark matter flowing around it. Well, that's quite
 Come on, men and women, Skype up! Call Midnight in the Desert at MITD51. That's MITD51.
 
 [02:17:06] Art Bell:  
-That's right. Skype up out there. I love the way he puts that. What a voice! Michael Rugg is my guest, and he's here right now. Back to Mike and questions from all over the place, including from looks like Steve somewhere. Steve, hello.
+That's right. Skype up out there. I love the way he puts that. What a voice! Mike Rugg is my guest, and he's here right now. Back to Mike and questions from all over the place, including from looks like Steve somewhere. Steve, hello.
 
 [02:17:26] Caller 15 (Steve):  
 Yeah, hi, hi, Roswells again. Hi, calling from Germany again. We talked yesterday.
