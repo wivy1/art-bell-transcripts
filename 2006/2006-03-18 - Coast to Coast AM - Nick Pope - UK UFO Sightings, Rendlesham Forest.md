@@ -535,7 +535,13 @@ My name's Robert.
 Yes, Robert. Where are you?
 
 [00:34:53] Caller 8 (Robert):  
-I'm calling from the East Coast, Boston. Yes, sir. Boston. Yeah.
+I'm calling from the East Coast, Boston.
+
+[00:34:54] Art Bell:  
+Yes, sir. Boston?
+
+[00:34:55] Caller 8 (Robert):  
+Yeah.
 
 [00:34:56] Art Bell:  
 Huh?
@@ -1900,10 +1906,10 @@ Yes,
 I don't know why we'd be doing space shuttles and rockets anymore at all.
 
 [02:04:01] Art Bell:  
-Nor do I. East of the Rockies, you're on the air with Nick Pope in Great Britain. Hello.
+Nor do I. East of the Rockies, you're on the air with Nick Pope in Great Britain.
 
 [02:04:06] Caller 11:  
-Hello.
+Hello. Hello.
 
 [02:04:06] Art Bell:  
 Yes.

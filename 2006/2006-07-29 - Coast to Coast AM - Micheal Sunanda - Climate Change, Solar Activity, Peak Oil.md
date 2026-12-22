@@ -163,10 +163,10 @@ Funny.
 Well, I just wondered because you had used that name a few times, and I thought maybe you had a cat as crazy and enjoyable as some of the ones that I've had. But I'll tell you, I remember the night that you told us about losing Abby, and I was outside like I like to watch or listen to Coast to Coast, watching the stars. And I tell you, those tears melted that sky for me too because I really love cats. And I wanted to ask you about cats as onboards. I have had basically clans of cats from rescues and friends of mine that we've observed this, and at first they thought I was whacked, but I said, you know, look at this cat. It's picked up some traits of our cat that we just lost that it never exhibited before, ever. And it didn't happen just once, Art. It's probably happened about 15 times, noticeably, sometimes more subtle than others. But there's been no doubt in my mind that, like a passenger getting in the car, there's the driver spirit, and then there's the onboard spirit that seems to say, oh, turn left here, or whatever that specific trait that's so unique to the cat that passed, part of the nine lives syndrome, maybe.
 
 [00:29:59] Art Bell:  
-All right. Well, look, first of all, I know exactly what you're talking about. The moment you get a new cat and you name it for the old one, you begin to see characteristics of the old one. Now, either a that may be true, and there may be some kind of cross spirit movement, or b, and probably more likely, it's something that we as human beings do ourselves. In other words, our own brain looks for similarities. We are staggered by the loss that we feel, and so we look for similarities, and we immediately, our brain immediately makes that attachment. Our brains do that; they try to make sense out of the inscrutable. Our brains reach out and try to make sense out of things that we don't understand. So when we see a similarity, we want to see a similarity. We want to believe that that terrible loss we just went through, you know, has something to do with that cat. And so I'm not sure which it is. It could be one of either one. I think most likely the latter, though. I hate to be that way, but I suspect that's true. Or maybe there a little there is a little bit of what you lost that has come back, and maybe it has more to do with you than anything heaven does. Let's see. A first-time caller line. You're on the air. Hello.
+All right. Well, look, first of all, I know exactly what you're talking about. The moment you get a new cat and you name it for the old one, you begin to see characteristics of the old one. Now, either a that may be true, and there may be some kind of cross spirit movement, or b, and probably more likely, it's something that we as human beings do ourselves. In other words, our own brain looks for similarities. We are staggered by the loss that we feel, and so we look for similarities, and we immediately, our brain immediately makes that attachment. Our brains do that; they try to make sense out of the inscrutable. Our brains reach out and try to make sense out of things that we don't understand. So when we see a similarity, we want to see a similarity. We want to believe that that terrible loss we just went through, you know, has something to do with that cat. And so I'm not sure which it is. It could be one of either one. I think most likely the latter, though. I hate to be that way, but I suspect that's true. Or maybe there a little there is a little bit of what you lost that has come back, and maybe it has more to do with you than anything heaven does. Let's see. A first-time caller line. You're on the air.
 
 [00:31:22] Caller 4 (Lori):  
-Hello, Art. This is Lori.
+Hello. Hello, Art. This is Lori.
 
 [00:31:23] Art Bell:  
 Hi, Lori.
@@ -1065,10 +1065,10 @@ Okay, hold it for a second. Just explain to me how you know this.
 It's a Catholic apparition site. The Virgin Mary appeared there from 1961 to 1965. She gave two messages to the world. Joseph Lomangino of New York was blinded in 1946 by a exploding tire, and he upon falling asleep, he was given a vision of a future miracle up in the heavens. I see. And
 
 [02:14:08] Art Bell:  
-I see. Okay, so you know this is going to occur. We certainly will watch for it and see if it does occur. I've read a great deal about these miracles, and of course Fatima as well. And believe me, I don't dismiss them at all. In fact, actually, I can't go so far as to say I have faith that they are real. I'll say I hope they are real. East of the Rockies, you're on the air. Hello.
+I see. Okay, so you know this is going to occur. We certainly will watch for it and see if it does occur. I've read a great deal about these miracles, and of course Fatima as well. And believe me, I don't dismiss them at all. In fact, actually, I can't go so far as to say I have faith that they are real. I'll say I hope they are real. East of the Rockies, you're on the air.
 
-[02:14:35] Caller 20 (Michael):  
-Good afternoon, Art.
+[02:14:33] Caller 20 (Michael):  
+Hello. Good afternoon, Art.
 
 [02:14:36] Art Bell:  
 Hi.
@@ -1343,10 +1343,10 @@ This sounds an awful lot like sleep paralysis. Right, sleep paralysis. You know,
 But I wasn't sleeping the first time. I mean, I was you know walking to the freezer in the spare room, and the door closed behind me. I remember it was winter time, and I don't know if you know that you know when it's there's a lot of snow outside. There's somewhat light in the room, and I that's why I could see it. And the second time, like I say, I couldn't move, and I did hear about sleep paralysis on your show, and I thought, well, that's what it was. But like I say, the first time I wasn't sleeping, but I and I did see this thing, and I don't know what it was. It was a was an evil spirit. Was it somebody from another planet or something checking me out, programming me? Or you know, I didn't know what it was.
 
 [02:37:40] Art Bell:  
-Okay. Well, of course, I have no way of answering that, nor any secondhand experience that I hear about. One that you would describe, but these things do go on, and it's why a program like this is sustained again and again and again. And even if you're one of the ones who sits out there and scoffs at this kind of thing, what you hear these people describe is not just, for the most part, usually just their opportunity to get on the air and talk for a few minutes. It's because they really did have these experiences. And so again, it's why a program like this is sustained. Wildcard line, you're on the air. Hi,
+Okay. Well, of course, I have no way of answering that, nor any secondhand experience that I hear about. One that you would describe, but these things do go on, and it's why a program like this is sustained again and again and again. And even if you're one of the ones who sits out there and scoffs at this kind of thing, what you hear these people describe is not just, for the most part, usually just their opportunity to get on the air and talk for a few minutes. It's because they really did have these experiences. And so again, it's why a program like this is sustained. Wildcard line, you're on the air.
 
-[02:38:16] Caller 29:  
-Hey, how you doing, Mr. Bell?
+[02:38:15] Caller 29:  
+Hi. Hey, how you doing, Mr. Bell?
 
 [02:38:17] Art Bell:  
 Quite well, sir. Where are you?
