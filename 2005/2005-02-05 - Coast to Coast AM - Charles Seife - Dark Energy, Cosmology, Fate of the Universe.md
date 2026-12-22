@@ -1928,8 +1928,11 @@ No, I do not.
 [02:27:41] Caller 11 (Sandra):  
 So explain why there's all these different nationalities. If we, if it was a Big Bang, wouldn't we just be all one type of person?
 
-[02:27:49] Charles Seife:  
-Okay, not necessarily. It's just as every galaxy is different. As the Big Bang happened, the quantum fluctuations caused very minute differences in different places, and as the universe expanded, those differences caused great differences in galaxies and galaxy clusters, and that's why the Milky Way galaxy doesn't look like a galaxy many billions of years away. So, if there's differences on that level, there can certainly be differences on levels of organisms and peoples and nations and languages. As the Earth evolves, those differences can evolve also. Things might start off from one organism and branch out into many different types.
+[02:27:49] Art Bell:  
+Okay.
+
+[02:27:50] Charles Seife:  
+Not necessarily. It's just as every galaxy is different. As the Big Bang happened, the quantum fluctuations caused very minute differences in different places, and as the universe expanded, those differences caused great differences in galaxies and galaxy clusters, and that's why the Milky Way galaxy doesn't look like a galaxy many billions of years away. So, if there's differences on that level, there can certainly be differences on levels of organisms and peoples and nations and languages. As the Earth evolves, those differences can evolve also. Things might start off from one organism and branch out into many different types.
 
 [02:28:42] Art Bell:  
 Charles, what do you say to those people who say, "Well, the proof is all around me. The proof of God, that is, Charles. My gosh, look at it. Everything on this Earth is exactly the way it needs to be for man to flourish, and much of it on very tiny margins, indeed. Of you know, different temperatures, for example, and why certain species will just die and go away, and so everything has to be just so exactly perfect for man to be here, and it is that exactly perfect."
