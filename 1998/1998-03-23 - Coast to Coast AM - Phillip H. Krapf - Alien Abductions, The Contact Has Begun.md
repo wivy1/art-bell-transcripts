@@ -134,7 +134,7 @@ I can't see how I can't see how it wouldn't. It's a new medium, and I think news
 How do they do that? I for example rely heavily on electronic media, the internet, CNN for my news, so that I know what's going on, and I will absorb as much as I can just prior to my airtime. And if I read the newspaper, I'm reading about what occurred yesterday. A problem for newspapers is it hurting circulation?
 
 [00:18:23] Phillip H. Krapf:  
-I don't know if that is hurting circulation. All I know is I think there is a general trend for fewer and fewer people to get their news from newspapers. I don't know what the reasons are. If it's because people are too lazy to read. They're not interested in getting a more in depth coverage of the news. I don't know if it's because they're just too busy. It takes an awful lot of time to read a major metropolitan daily newspaper because they do cover stories in depth and it takes quite a an investment of time. I'm not even willing myself to put in that investment in time anymore. I used to be before because as I say, I was down there all day long and I had time to read the newspaper all day long. But even now, as I'm retired, when I'm retired, I don't spend the time with the newspaper, and I feel sometimes that the you know I get a little frustrated. I said, "Well, you get on with it? Get on with it. Get me to the point of the story." You know, so I get a little, I get a little impatient. I think the newspapers are going to have to change there.
+I don't know if that is hurting circulation. All I know is I think there is a general trend for fewer and fewer people to get their news from newspapers. I don't know what the reasons are. If it's because people are too lazy to read. They're not interested in getting a more in depth coverage of the news. I don't know if it's because they're just too busy. It takes an awful lot of time to read a major metropolitan daily newspaper because they do cover stories in depth and it takes quite a an investment of time. I'm not even willing myself to put in that investment of time anymore. I used to be before because as I say, I was down there all day long and I had time to read the newspaper all day long. But even now, as I'm retired, when I'm retired, I don't spend the time with the newspaper, and I feel sometimes that the you know I get a little frustrated. I said, "Well, you get on with it? Get on with it. Get me to the point of the story." You know, so I get a little, I get a little impatient. I think the newspapers are going to have to change there.
 
 [00:19:39] Art Bell:  
 And what does that mean? Does that mean change?
@@ -446,7 +446,7 @@ In this genre, I just didn't follow these stories. It didn't, if it didn't appea
 Well, that's because that's where you work. And plus, I'm sure that the pressures at the Los Angeles Times would really prevent you from moving into or even being interested in that kind of material. And so I fully understand that
 
 [00:35:16] Phillip H. Krapf:  
-I had no interest in it. I had no interest in stories of alien abductions because I didn't believe them. Sure. I didn't have any interest in extraterrestrials because I didn't think there was enough evidence to support the belief that they are here. I did not. I was not a disbeliever in the possibility of extraterrestrial life because it's a big universe out there and I thought it would be actually quite surprising if there wasn't life out there. I just never felt that the evidence there was enough evidence to support the belief that they were indeed here. And so I never read in that genre. I never read in the metaphysical new age genre. I wasn't interested.
+I had no interest in it. I had no interest in stories of alien abductions because I didn't believe them. Sure. I didn't have any interest in extraterrestrials because I didn't think there was enough evidence to support the belief that they are here. I did not. I was not a disbeliever in the possibility of extraterrestrial life because it's a big universe out there and I thought it would be actually quite surprising if there wasn't life out there. I just never felt that the evidence there was enough evidence to support the belief that they were indeed here. And so I never read in that genre. I'd never read in the metaphysical new age genre. I wasn't interested.
 
 [00:35:58] Art Bell:  
 Okay, but surely since your experience, I'm sure you picked up a few books, and you've probably seen a photograph of the typical gray with a large oval black eyes. Blah blah blah. You've seen that picture, right?
@@ -470,7 +470,7 @@ To be honest with you, I have not really read anything yet. One book I read, and
 All right, if you were asked to draw one of these creatures or in Medmen. Maybe you've already done it. I would presume, since you wrote a book, you probably have.
 
 [00:37:34] Phillip H. Krapf:  
-I can't even draw stick figure.
+I can't even draw a stick figure.
 
 [00:37:36] Art Bell:  
 You know, that's my problem too. That's what I do. In fact, I draw stick figures, dumb looking things. When yeah,
@@ -1322,7 +1322,7 @@ Could I inject something here?
 You may.
 
 [01:34:08] Phillip H. Krapf:  
-This is regarding the book. I didn't even read the book after I got it because I read it so many times on proof and everything else. And I was reading it recently, and I discovered an error there that I'm going to catch on that I'm going to fix on the next printing, in which I caught a minor error that I was talking about the radius of the universe at fifteen billion light years, and I think pretty. The I refer to it as the diameter, and the diameter is actually I think twice that, which is about thirty billion light years. And we're going to correct that on the.
+This is regarding the book. I didn't even read the book after I got it because I read it so many times on proof and everything else. And I was reading it recently, and I discovered an error in there that I'm going to catch on that I'm going to fix on the next printing, in which I caught a minor error that I was talking about the radius of the universe at fifteen billion light years, and I think pretty. The I refer to it as the diameter, and the diameter is actually I think twice that, which is about thirty billion light years. And we're going to correct that on the.
 
 [01:34:42] Art Bell:  
 Do you believe the universe, in effect, is a circular thing that you would eventually double back?

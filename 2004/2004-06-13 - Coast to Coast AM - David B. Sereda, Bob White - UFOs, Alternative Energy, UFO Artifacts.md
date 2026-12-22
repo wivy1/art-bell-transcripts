@@ -2042,10 +2042,10 @@ A new religion that will bring you to your knees. I saw a fascinating CNN story 
 Well, there is the case of Zeitoun in Egypt in the late '60s, and it also started in the year 2000. BBC and ABC News reported this. There were orbs of light in the sky over Egypt that looked like UFOs, photographed in 1968, accompanied by apparitions of the Virgin Mary that were full-blown visible apparitions. That's at Z-E-I-T-U-N-E-G dot org on the internet, and those photographs were, you know, that made the back pages of the New York Times in the late '60s. Two million people, according to the BBC, flooded the town of Assiut in the year 2000, and again these orbs of light are in the sky, and this incredible translucent, luminous body of light of the Virgin Mary appears, and there are documented healings, and Muslims and Christians are all praying together to her, and it was all over the news in England. I mean, I remember it, and I actually wanted to go out there with my video camera and try to film it, but I never could get there. But and they went on for quite a while, and again, that is UFO phenomena associated with a full blown apparition of a you know of mystical figure, and that would not be a new religion. That would be kind of a revelation on our existing religion, because a lot of Catholics and Protestants and born-agains don't believe that angels have to travel in light ships or are UFOs.
 
 [02:14:12] Art Bell:  
-So well, it might be that it might
+So well, it might be that.
 
 [02:14:14] David B. Sereda:  
-Be that it's you know this is a well documented case.
+It might be that it's you know this is a well documented case.
 
 [02:14:19] Art Bell:  
 On the other hand, if they're our creators, that means that with technology they created us, and that would be in some conflict with the biblical version.
