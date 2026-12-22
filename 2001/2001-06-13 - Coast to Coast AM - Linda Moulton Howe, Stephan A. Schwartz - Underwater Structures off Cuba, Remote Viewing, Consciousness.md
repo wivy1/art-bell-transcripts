@@ -148,7 +148,7 @@ Have straight edges that may be in both rectangular form and in triangular form,
 Was swallowed up. All right, hold it right there. We'll be right back.
 
 [00:22:47] Art Bell:  
-Good morning. It would be the story of the century, or maybe many centuries, if there was an entire civilization, a continent that sank half mile below the Atlantic. Headline here in Cuban territorial waters. Something we didn't know before. That's a headline. Cuban territorial waters. New information. Flash, flash. We'll be right back.
+Good morning. It would be the story of the century, or maybe many centuries, if there was an entire civilization, a continent that sank half mile below the Atlantic. Headline here in Cuban territorial waters. That's something we didn't know before. That's a headline. Cuban territorial waters. New information. Flash, flash. We'll be right back.
 
 [00:23:51] Art Bell:  
 Well, I have quite a few questions, but right now, immediately back to Linda Moulton Howe in Philadelphia, Linda.
@@ -834,7 +834,7 @@ You raised the money to do it.
 Oh, absolutely. I organized this thing. There were about 45. It was filmed. The entire thing was filmed, photographed. It was. It was. When it broke, it was on all the national media. But back in '79, '80, '81.
 
 [01:26:49] Art Bell:  
-All right, Stephan, we're at the top of the hour, so we'll bite into this hard when we get back. Stephan A. Schwartz is my guest, and when we get back, we'll find out what he did, when he did it, and what it resulted in in Egypt. Even though we sort of already know, wild stuff. I'm Art Bell. This is Coast to Coast AM.
+All right, Stephan, we're at the top of the hour, so we'll bite into this hard when we get back. Stephan A. Schwartz is my guest, and when we get back, we'll find out what he did, when he did it, and what it resulted in in Egypt. Even though we certainly already know, wild stuff. I'm Art Bell. This is Coast to Coast AM.
 
 [01:29:06] Art Bell:  
 There's something very appropriate about "Year of the Cat" when you're about to talk about Egypt. Cats are very Egyptian. Look at them carefully. In fact, you don't even really have to look carefully. They're just plain very Egyptian. Egypt is a very strange place that all of you must get to if you have the time and inclination in your life. I was there and I can tell you, it's inexplicable. It's just something that you have to experience. Get your ticket. Anyway, Stephan A. Schwartz will be right back.
@@ -2887,7 +2887,7 @@ Yeah, that's that. That I was in total agreement with you. Just thought I'd poin
 I appreciate the call, sir, and I certainly agree with you. I don't know. It doesn't, as I said last night, it doesn't rock my faith in some sort of creation- a creator, and a creation that occurred, because I believe that. I really do. Even the physicists shy away from explaining the moment of creation. They can't. Nobody can, and so you might as well believe there is a creator, particularly for what it implies with regard to your immortal soul. Right. West of the Rockies, you're on the air. Hello.
 
 [03:21:23] Caller 25 (Gary):  
-Hello, Art. This Gary from San Diego.
+Hello, Art. This is Gary from San Diego.
 
 [03:21:25] Art Bell:  
 Yes, Gary.
