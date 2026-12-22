@@ -692,7 +692,7 @@ Yeah, that court case you were talking about was last week.
 Last
 
 [01:07:03] Dick Allgire:  
-Week, all right, yeah, that was when they're talking about Wednesday. They're talking about last Wednesday. They challenged this. The judge ruled that it could go on, and this testing started last week and is going to go on for three more weeks. Before we get to the whales, can I ask you a quick question?
+Week, all right, yeah, that was when they're talking about Wednesday. They're talking about last Wednesday. They challenged this. The judge ruled that it could go on, and this testing started last week and is going to go on for three more weeks. Before we get to the whales, can I ask you a quick question, Art?
 
 [01:07:20] Art Bell:  
 Of course.
@@ -878,7 +878,7 @@ Right.
 All right. I want to remind everybody that was copyrighted material provided through the kindness of an employee of KITV, who you're listening to, Dick Allgire. And so I want to thank you, and I want to again thank KITV in Honolulu.
 
 [01:18:18] Dick Allgire:  
-And it will be interesting to hear. I wasn't able to interview Michael Bailey. I was out on the ship. They whisked us out, and then we I had to get back and catch a plane to from Kona to Honolulu to meet my deadline. I never talked to the other side. So another reporter at KITV interviewed Michael Bailey. All I got was a soundbite from him. So I never really talked to him in depth. And I'll be eager to hear what he says. Coming up next.
+And it will be interesting to hear. I wasn't able to interview Michael Bailey. I was out on the ship. They whisked us out, and then we I had to get back and catch a plane to from Kona to Honolulu to meet my deadline. I never talked to the other side. So another reporter at KITV interviewed Michael Bailey. All I got was a soundbite from him. So I never really talked to him in depth. And I'll be eager to hear what he said. Coming up next.
 
 [01:18:41] Art Bell:  
 Thanks, Dick.
