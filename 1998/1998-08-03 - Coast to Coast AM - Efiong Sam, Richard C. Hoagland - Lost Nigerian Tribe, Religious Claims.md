@@ -740,7 +740,7 @@ Just and what I'm telling, selling is this. God is on earth.
 Oh, I understand that. No, I meant, are you selling anything? Books?
 
 [01:12:51] Efiong Sam:  
-Oh no, I'm not. I have a lot of things that publications that I can you know send to, who's anybody interested? Because what I'm telling you, we have everything outlined. We have books that we published about his second coming of, yeah, we have books here about his second coming, the tribe he had, you know, he was foretold, prophesied that he will manifest at this end time. Then there are other documents about have you about the lost tribes? And yeah, I have a few things that I can that might help enlighten whoever is interested.
+Oh no, I'm not. I have a lot of things that publications that I can you know send to whoever is interested. Because what I'm telling you, we have everything outlined. We have books that we published about his second coming of, yeah, we have books here about his second coming, the tribe he had, you know, he was foretold, prophesied that he will manifest at this end time. Then there are other documents about have you about the lost tribes? And yeah, I have a few things that I can that might help enlighten whoever is interested.
 
 [01:13:36] Art Bell:  
 Ah, this is a very hard interview for me, Efiong, because I have no way of knowing except by your faith and your word, what you say is true. Ah, you say that the events will begin in a very short time, very few months. You say now.
@@ -2711,7 +2711,7 @@ All right, thanks.
 West of the Rockies, you're on the air. Hi.
 
 [02:57:58] Caller 28:  
-Oh, good morning, Art. Want to tell you, you're being brave for opening up such a can of worms tonight.
+Oh, good morning, Art. I want to tell you, you're being brave for opening up such a can of worms tonight.
 
 [02:58:05] Art Bell:  
 Oh, look, I live on worms. You know that's.
@@ -2750,7 +2750,7 @@ Yeah,
 You should be able to know. I think you would if it was the real thing, you know. I mean, we've all walking down the street in our local downtowns have I'm sure run across somebody who claimed to be the Messiah and looked like somebody who just downed a bottle of Ripple or whatever. So you know the difference. I think if you're in the presence of the real person or the real being, you would know. You would feel.
 
 [03:00:23] Art Bell:  
-Well, maybe, but you've got also imagine. Thank you. That minus the bottle of Ripple, that somebody might have just downed, and there's plenty of those. And I, you know, I turn those down all the time. I get plenty of people like that. Believe, email, letters. This fellow was different. That's why I put him on the air. Of course, was not claiming to personally be the Messiah. Now, there would be some people who would have a mental disturbance, minus the ripple, and would still probably give that aura off. So that's why I wonder if you were in the presence of the real McCoy, whether you would know. And I lean toward thinking that yes, the answer is yes. So you know, if I actually thought for a second that God was in that very difficult portion of Africa, I would make the trip anyway, despite the apparent danger, and there is quite a bit of danger. And if I was sufficiently convinced, I might do it. Would you? First time caller line, you're on the air. Hi.
+Well, maybe, but you've got to also imagine. Thank you. That minus the bottle of Ripple, that somebody might have just downed, and there's plenty of those. And I, you know, I turn those down all the time. I get plenty of people like that. Believe, email, letters. This fellow was different. That's why I put him on the air. Of course, was not claiming to personally be the Messiah. Now, there would be some people who would have a mental disturbance, minus the ripple, and would still probably give that aura off. So that's why I wonder if you were in the presence of the real McCoy, whether you would know. And I lean toward thinking that yes, the answer is yes. So you know, if I actually thought for a second that God was in that very difficult portion of Africa, I would make the trip anyway, despite the apparent danger, and there is quite a bit of danger. And if I was sufficiently convinced, I might do it. Would you? First time caller line, you're on the air. Hi.
 
 [03:01:44] Caller 29 (Felicia):  
 Hello.
@@ -3071,7 +3071,7 @@ Well, last time I checked, I was. You know, I'm feeling a little drowsy, but mos
 Okay. Well, I'm listening to the radio, and it's not. It doesn't.
 
 [03:12:56] Art Bell:  
-Well, that's why we tell everybody don't listen to radio.
+Well, that's why we tell everybody don't listen to the radio.
 
 [03:13:00] Caller 33 (Pat):  
 Okay. How you doing?
@@ -3161,7 +3161,7 @@ Well, life is full of danger. I've done a lot of dangerous things, you know. But
 Yeah. Well, I just wanted to let you know about that, and I'm glad I got through. I've been trying to call you forever.
 
 [03:15:23] Art Bell:  
-Glad you did too. Thank you.
+I'm glad you did too. Thank you.
 
 [03:15:24] Caller 33 (Pat):  
 Okay.
@@ -3344,7 +3344,7 @@ Hi. You've kind of touched on a subject that's of interest to me, but I think I'
 Okay.
 
 [03:21:20] Caller 37:  
-Which is maybe the Bible should be read something as like a metaphor. In other words, it might be truth, like say, or it might be factual, like say, the Battle of Troy, is an historical fact. I mean, they dug up the remains of the city, but it's still a myth. Or the Odyssey is a myth, but you couldn't use the Odyssey as a sea chart. So why is it every time the Bible talks about walking on water, people look around for actual incidents of walking on water? Why can't it just be a means of expressing something that that lies beyond understanding?
+Which is maybe the Bible should be read something as like a metaphor. In other words, it might be truth, like say, or it might be factual, like say, the Battle of Troy, is an historical fact. I mean, they dug up the remains of the city, but it's still a myth. Or the Odyssey is a myth, but you couldn't use the Odyssey as a sea chart. So why is it every time the Bible talks about walking on water, people look around for actual incidents of walking on water? Why can't it just be a means of expressing something that that lies beyond our understanding?
 
 [03:22:02] Art Bell:  
 It can.

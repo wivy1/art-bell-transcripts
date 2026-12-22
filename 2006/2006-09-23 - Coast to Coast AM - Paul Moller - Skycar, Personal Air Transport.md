@@ -748,7 +748,7 @@ Well, big companies become kind of complacent over a period of time. For the Jap
 So you began. Give me a rough idea of when you began the actual Skycar concept. Where in your life did that start?
 
 [01:33:37] Paul Moller:  
-When I was doing my PhD at McGill University, not as part of my PhD, but as a you know, like everybody needs a hobby when they're doing a PhD. But in any case, I loved vertical takeoff aircraft so much that I ended up in the evening working on a model of an aircraft which we called the XM-2, and what we called the model XM-1. But it was a scale model of the first one that I built in my garage in 1964 and '65, and flew it at the University Airport. And actually, it got quite a bit of publicity. It was shown Walter Cronkite on CBS and other things as we flew around the University Airport at three or four feet off the ground. But it wasn't a stable aircraft. If you tried to go any higher than that, you would have crashed because you needed artificial stabilization when you were near the ground, and that was the limitation. That took us, you know, that took about $25 million in about fifteen years to get a system that would fly the aircraft for itself.
+When I was doing my PhD at McGill University, not as part of my PhD, but as a you know, like everybody needs a hobby when they're doing a PhD. But in any case, I loved vertical takeoff aircraft so much that I ended up in the evening working on a model of an aircraft which we called the XM-2, and, well, we called the model XM-1. But it was a scale model of the first one that I built in my garage in 1964 and '65, and flew it at the University Airport. And actually, it got quite a bit of publicity. It was shown Walter Cronkite on CBS and other things as we flew around the University Airport at three or four feet off the ground. But it wasn't a stable aircraft. If you tried to go any higher than that, you would have crashed because you needed artificial stabilization when you were near the ground, and that was the limitation. That took us, you know, that took about $25 million in about fifteen years to get a system that would fly the aircraft for itself.
 
 [01:34:41] Art Bell:  
 What prevents, now, in your opinion, what prevents a sizeable investment-the additional hundred million or a lot more-that you need to make this practical? What's preventing that? What's stopping these companies when they come take a look? There must be something, some hole in this whole idea that's stopping them from forking over the money.
@@ -925,7 +925,7 @@ Published in, you know, on the net and everything.
 Published on the net, okay. Well, Paul, what he's talking about, you know, what overunity is, don't you?
 
 [01:54:22] Paul Moller:  
-I'm familiar with what he's talking about, but the fact of the matter is, I've never seen one of these work in front of me, and I think things like this may eventually come, but I don't think the physics is there yet. That's just my impression.
+I'm familiar with what he's talking about, but the fact of the matter is, I've never seen one of these work in front of me, and I think something like this may eventually come, but I don't think the physics is there yet. That's just my impression.
 
 [01:54:35] Art Bell:  
 Actually, the physics totally argues with it all the way. Wildcard line, you're on the air with Paul Moller.
@@ -1225,7 +1225,7 @@ I interviewed her about a creature called the aswang. You can hear that. I think
 No, you know what? I did hear that, but what I was talking about her life, you know, growing up, and you know, up to the time of and including marrying you.
 
 [02:22:04] Art Bell:  
-Okay. Well, you never know. Maybe I'll do that someday. She was born in a little place called Bukidnon, and I'm slaughtering that. It's Bukidnon, and I'm still slaughtering it, and that's on Mindanao, which is an island, a larger island to the south of here. And she is a teacher. She was teaching. K. I think it was one through now. Now let me see if I can get her in here. Hold on one sec. We'll see. What the heck? Why not? I have a quick question for you. You were teaching school, right?
+Okay. Well, you never know. Maybe I'll do that someday. She was born in a little place called Bukidnon, and I'm slaughtering that. It's Bukidnon, and I'm still slaughtering it, and that's on Mindanao, which is an island, a larger island to the south of here. And she is a teacher. She was teaching, actually, K. I think it was one through now. Now let me see if I can get her in here. Hold on one sec. We'll see. What the heck? Why not? I have a quick question for you. You were teaching school, right?
 
 [02:22:53] Airyn Bell:  
 Yeah.

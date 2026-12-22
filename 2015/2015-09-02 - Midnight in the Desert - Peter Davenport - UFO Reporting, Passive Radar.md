@@ -161,7 +161,7 @@ Thanks a lot for that, Art. They can report it to the answering service during t
 You know, do you have any device, just as a curiosity, Peter? That you know, if something did happen, let's say at three o'clock in the morning, Pacific time, and you started getting three hundred calls, you know, your phone was just ringing off the hook. Do you have any way for your phone to alert you? Oh, big one.
 
 [00:27:51] Peter Davenport:  
-No, I'm not that sophisticated. I'm not wired for sound very extensively up here, Art. It's a pretty simple operation. It's one telephone, one computer, one tape recorder, one very dedicated operator and director, and a webmaster. That's it.
+No, I'm not that sophisticated. I'm not wired for sound very extensively up here, Art. It's a pretty simple operation. It's one telephone, one computer, one tape recorder, one very dedicated operator and director, and a webmaster, and that's it.
 
 [00:28:08] Art Bell:  
 I see. All right. Well, then you could conceivably miss the big one until you woke up.
