@@ -2105,7 +2105,7 @@ Hi.
 Hello.
 
 [01:55:06] Caller 4 (Josh):  
-How you doing? Great to have you back, Art.
+How are you doing? Great to have you back, Art.
 
 [01:55:07] Art Bell:  
 Thank you.
@@ -2336,7 +2336,7 @@ All right, you're not the first that said that.
 Really? So other people thought that too. Maybe that was just a little too cutesy, and so you decided not to go with that, huh?
 
 [02:03:49] Barbara McBeath:  
-Well, it just reminds me of a little cowboy song.
+Well, it just reminds me of an old cowboy song.
 
 [02:03:52] Art Bell:  
 All right, is that it, caller?
