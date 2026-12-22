@@ -958,7 +958,10 @@ Why does evolution rule out intelligent design anyway? Why could it not be that 
 You know, very well could be, and but science can't speak to that. Again, the supernatural, which God would be, is not something that any scientific law can look at. It doesn't mean it doesn't exist. It just means that science can't address it.
 
 [02:11:39] Art Bell:  
-Fair enough. Cornelius in Alexandria, Louisiana. You're on with Professor Ward. Hello.
+Fair enough. Cornelius in Alexandria, Louisiana. You're on with Professor Ward.
+
+[02:11:44] Peter Ward:  
+Hello.
 
 [02:11:45] Caller 10 (Cornelius):  
 Hello, Art. God bless you and Mr. Ward, and thank you to your call screener, Miss Gina. I just wanted to ask: with it, with the global warming and stuff, would the pandemic be more like an outbreak killing millions or billions of people, and that's my question. I'll take it off the air.
