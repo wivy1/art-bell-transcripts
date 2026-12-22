@@ -1647,7 +1647,7 @@ Are you speaking to me?
 I am speaking to you, sir.
 
 [02:13:11] Caller 1:  
-Very good. During the break, I called Michael Glickman in England and told him what this gentleman has been saying, and he thinks on the grounds of that all the complicated ones are man-made. He thinks it's rubbish, and you could call him right now, Art, if you like.
+Very good. During the break, I called Michael Glickman in England and told him what this gentleman has been saying, and he thinks on the grounds of that all the complicated ones are man-made. He thinks it's rubbish, and you could call him right now, Art, if you'd like.
 
 [02:13:29] Art Bell:  
 And Michael Glickman thinks the concept of the big ones, the complex ones, being human-made, he thinks that's rubbish.
@@ -1788,7 +1788,7 @@ Well, the best there are two evidences that I can cite, and one of the best evid
 Okay,
 
 [02:25:23] Michael Glickman:  
-And various protocols, geometric protocols, have been thrown at them, and it has been discovered that every single one of these formations squares the circle. Now, this is one of the most important ancient exercise, sacred geometry.
+And various protocols, geometric protocols, have been thrown at them, and it has been discovered that every single one of these formations squares the circle. Now, this is one of the most important ancient exercises in sacred geometry.
 
 [02:25:40] Art Bell:  
 Michael and Dr. Hein, look, it's either been demonstrated by a group of people that they can do one of these ten-acre intricate monsters, or it hasn't. Is it possible that humans can do it physically? Can do it in some of the times that we've seen these things done, or not?

@@ -781,7 +781,7 @@ And I have a description of how that works. So I'd like to give my website, whic
 All right.
 
 [01:14:34] Russell Targ:  
-I have a number of papers on my website to talk about how ESP works together with other things that I'm doing. So you can find Russell Targ at my website, `espresearch.com`.
+I have a number of papers on my website that talk about how ESP works together with other things that I'm doing. So you can find Russell Targ at my website, `espresearch.com`.
 
 [01:14:45] Art Bell:  
 I hope it holds up. We've taken a lot of websites down. A lot of people listen, Russell. Remote viewing then could conceivably predict a specific event in the future, correct?
@@ -1248,8 +1248,11 @@ Yes, if you are comfortable with that experience, if you are comfortable with th
 [02:00:13] Art Bell:  
 All right, this is a question that I once asked Ed Dames, but I think it's absolutely relevant to ask you this too. As I mean, you were at the top of the pyramid of the training of remote viewers in America, but as the pyramid now expands, and when it finally gets to the point where perhaps even millions and millions of people are remote viewing, Russell, then -
 
-[02:00:37] Russell Targ:  
-Finally Michio Kaku will catch on. The scientists will be the last ones, but when their kids come home from school, you see, you know, I've learned to be a remote viewer. Then the scientists will begin to listen.
+[02:00:37] Art Bell:  
+Finally Michio Kaku will catch on.
+
+[02:00:42] Russell Targ:  
+The scientists will be the last ones, but when their kids come home from school, you see, you know, I've learned to be a remote viewer. Then the scientists will begin to listen.
 
 [02:00:53] Art Bell:  
 Huh. Well, my question, though, actually, was what kind of impact would there be in the non-local mind with that many people doing it? Would there be an impact? Would that be something that a remote viewer would know that millions of minds are out there roaming?
