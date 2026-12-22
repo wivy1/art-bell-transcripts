@@ -257,7 +257,7 @@ Right there's a certain logic that's built in here that in all sort of inexorabl
 Yeah.
 
 [00:34:24] David M. Jacobs:  
-And I used to say, oh no no no, there's no evidence for that. There's no evidence for that at all. And but now I've been hearing reports from people saying that they used an opera person and they think that this person was a hybrid and of course my first answer is well yeah yeah yeah, but then they would go ahead and begin to describe various traits of this person and the oddities of it. I think, God, I don't know. Maybe he's onto something here, you know. And so and I've heard so many of these stories that I'm thinking, well, I've moved to the position of I don't know as opposed to no, I don't think so. That's the best I can do. But I can't say absolutely not anymore. I'm not. I heard too many stories.
+And I used to say, oh no no no, there's no evidence for that. There's no evidence for that at all. And but now I've been hearing reports from people saying that they used to know a person and they think that this person was a hybrid and of course my first answer is well yeah yeah yeah, but then they would go ahead and begin to describe various traits of this person and the oddities of it. I think, God, I don't know. Maybe he's onto something here, you know. And so and I've heard so many of these stories that I'm thinking, well, I've moved to the position of I don't know as opposed to no, I don't think so. That's the best I can do. But I can't say absolutely not anymore. I'm not. I heard too many stories.
 
 [00:35:06] Art Bell:  
 Well, whether they're there or here would depend on what the ultimate motivation is. And if you would think that if you believe it to be what you just suggested, that is a complete integration.
@@ -359,7 +359,7 @@ That's an excellent question. I don't know whether it's uniformly global because
 Right. Right.
 
 [00:46:02] David M. Jacobs:  
-But we do have well the concept of a hotspot really really isn't a concept. Every person who's from every town in the country has come rushing up to me to tell them that tell me that their town is a hotspot of UFO activity and it's just everywhere. Every town seems to be that that way, at least when people tell me. But what happens sometimes is that this is an intergenerational phenomenon. That is to say, if a person is abducted, the chances are that their mother or their father was an abductee as well, and unfortunately, it happens to the children. And so, so you get families and generations.
+But we do have well the concept of a hotspot really really isn't a concept. Every person who's from every town in the country has come rushing up to me to tell them that tell me that their town is a hotspot of UFO activity and it's just everywhere. Every town seems to be that that way, at least what people tell me. But what happens sometimes is that this is an intergenerational phenomenon. That is to say, if a person is abducted, the chances are that their mother or their father was an abductee as well, and unfortunately, it happens to the children. And so, so you get families and generations.
 
 [00:46:43] Art Bell:  
 Why would you imagine that to be true?
@@ -371,7 +371,7 @@ Well, we don't know that exactly. We just don't know why it's not completely ran
 It could just be genetic follow up.
 
 [00:47:11] David M. Jacobs:  
-It could be that. It could be that. But I think there might be a little bit more more to it, but the point is though that that in some towns which are more isolated, for example in Brazil or whatever, there'll be a lot of UFO activity and people will start saying that they're seeing a lot of UFOs in this town in the middle of nowhere, you know. And what has happened? My guess is, and once again, I'm speculating here, but I think I'm I might be right about this. I don't know, but is that if the abduction phenomenon is is intergenerational, what happens is the people who grow up in this town tend to marry into each other. They marry people down the block, and they, you know, and then they and everybody eventually becomes sort of semi-related; they're cousins and this and that, and they have large, large, large extended families. And you get a very rapid growth of abduction activity in that town, and abductees tend to see UFOs in extremely high numbers compared to non-abductees, right? And so that's where you get these little hot spots in the middle of nowhere that makes no sense otherwise.
+It could be that. It could be that. But I think there might be a little bit more more to it, but the point is though that that in some towns which are more isolated, for example in Brazil or whatever, there'll be a lot of UFO activity and people will start saying that there's a lot of UFOs in this town in the middle of nowhere, you know. And what has happened? My guess is, and once again, I'm speculating here, but I think I'm I might be right about this. I don't know, but is that if the abduction phenomenon is is intergenerational, what happens is the people who grow up in this town tend to marry into each other. They marry people down the block, and they, you know, and then they and everybody eventually becomes sort of semi-related; they're cousins and this and that, and they have large, large, large extended families. And you get a very rapid growth of abduction activity in that town, and abductees tend to see UFOs in extremely high numbers compared to non-abductees, right? And so that's where you get these little hot spots in the middle of nowhere that makes no sense otherwise.
 
 [00:48:29] Art Bell:  
 Ah, okay. Well, preparation. Are we talking about something that you believe is a many generations long project before culmination? Is there a culmination to all of this?
@@ -1811,7 +1811,7 @@ You talking about
 They've taken them all apart?
 
 [02:35:03] Art Bell:  
-Talking about the classic eyes of the gray, sir?
+You're talking about the classic eyes of the gray, sir?
 
 [02:35:05] Caller 11 (Tom):  
 Yeah, dark
@@ -1877,7 +1877,7 @@ How do you know they're not just going along with you, so that they're reacting 
 Well, because my life has changed so much. Yes, there is an inclusion that happens into a group mind, but it's not an insectoid group mind. We're not being assimilated like with the Borg. We're being opened to more of a universal mind that they're already a part of.
 
 [02:36:46] Art Bell:  
-How do you know that's not a what's the right word? A trick.
+How do you know that that's not a what's the right word? A trick.
 
 [02:36:53] Caller 12 (Mark):  
 Yeah. Oh, I know because it works from human to human.
