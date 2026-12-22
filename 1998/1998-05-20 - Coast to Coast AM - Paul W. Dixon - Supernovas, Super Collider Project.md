@@ -329,7 +329,7 @@ He just makes you shiver when he gives your breaks here for you. What'd you do w
 Well, it is sitting in a rather sad, squashed, stationary position at the moment while we try and decide what to do.
 
 [00:30:00] Caller 5 (Kansas Corn-servative):  
-I tell you what, if you'll give your fax number here a little bit later, because I don't have a pencil in my hand right now. Yes, I do too, have one. I'll send you a fax tomorrow. I'll make you an offer. How's that? The weather in Kansas looked like a beautiful day in L.A. today.
+I'll tell you what, if you'll give your fax number here a little bit later, because I don't have a pencil in my hand right now. Yes, I do too, have one. I'll send you a fax tomorrow. I'll make you an offer. How's that? The weather in Kansas looked like a beautiful day in L.A. today.
 
 [00:30:19] Art Bell:  
 Yeah, that's what I'm hearing. It's pretty awful what's going on down there, and we're not being told.
@@ -554,7 +554,7 @@ Three times.
 About three times. This is for the work dealing with the topic this evening, the supernova from experimentation.
 
 [00:42:46] Art Bell:  
-Let's see what we mean by supernova by from experimentation. Now, a supernova, as I understand it, is the explosion of a star. So, when you say supernova from experimentation, what do you mean?
+All right. Let's see what we mean by supernova by from experimentation. Now, a supernova, as I understand it, is the explosion of a star. So, when you say supernova from experimentation, what do you mean?
 
 [00:43:03] Paul W. Dixon:  
 Well, there's, as you know, there's a history of accidents in high energy physics. These accidents, if you're familiar with the field, have become increasingly large. They're dealing with atomic energy and things like that, and scientists may be killed, and larger and larger areas are then destroyed by what is called an oversight in their equations. So it's only common sense, and we'll call it horse sense then, to understand that as these energies are now used in high energy physics accelerators, the energies found that only trillionths of a second after the Big Bang, that's the origin of the universe. If we have a laboratory mischance, we'll call it a screw up. This would be of the greatest proportions.
@@ -1490,7 +1490,7 @@ I think you know it would increase the power.
 It's worth a try.
 
 [02:17:19] Caller 18 (Carol):  
-Ask all. Ask him to do it.
+Ask them to do it.
 
 [02:17:21] Art Bell:  
 I bet they will. Well, we'll be monitoring over 48 hours now, so we'll see. Okay. Thank you.
@@ -2069,7 +2069,7 @@ Okay, there was a situation that went on back in 1980 that you might be interest
 Yes.
 
 [02:37:58] Caller 26:  
-In trouble, and it looked like it was having trouble staying aloft. And then they noticed like a lot of heat and whatever. It must have been like about 200 yards from them, but they also noticed that there was like 20 military helicopters that came out and encircled this thing, and were there for like I guess 15, 20 minutes, and then finally they kind of escorted the thing off, and they all just you know went off to the horizon. But it left like burn marks on the roadway. They developed, I guess, symptoms like they start to lose their hair, diarrhea, things like that. It's a listed case. I think it's called the Landrum case incident in 1988, right around South Texas in Houston.
+In trouble, and it looked like it was having trouble staying aloft. And then they noticed like a lot of heat and whatever. It must have been like about 200 yards from them, but they also noticed that there was like 20 military helicopters that came out and encircled this thing. They were there for like I guess 15, 20 minutes, and then finally they kind of escorted the thing off, and they all just you know went off to the horizon. But it left like burn marks on the roadway. They developed, I guess, symptoms like they start to lose their hair, diarrhea, things like that. It's a listed case. I think it's called the Landrum case incident in 1988, right around South Texas in Houston.
 
 [02:38:56] Art Bell:  
 Weird.
@@ -2078,7 +2078,7 @@ Weird.
 And it pretty well correlates what he was talking about last night. It was something they believed had to do with either extraterrestrial vehicle or testing of a nuclear propulsion.
 
 [02:39:10] Art Bell:  
-All right. Well, I appreciate the collaboration. I believed the general last night, not based exactly on what he said on the program, because how you going to tell about somebody on a voice changer, right? But because Doctor Leir has known him for thirty years, because so many people vouch for him that he is exactly who he says he is. My guess was that the man is a reserve officer. I'm just guessing, folks. I know that through no knowledge passed on to me by anybody, but I would guess he is a reserve officer, and may have come back with ID, acting in an official capacity. People kind of picked apart the fact that he didn't have ID with him. If he was a reserve officer, that could have been the case. West of the Rockies, you're on the air. Hi.
+All right. Well, I appreciate the collaboration. I believed the general last night, not based exactly on what he said on the program, because how are you going to tell about somebody on a voice changer, right? But because Doctor Leir has known him for thirty years, because so many people vouch for him that he is exactly who he says he is. My guess was that the man is a reserve officer. I'm just guessing, folks. I know that through no knowledge passed on to me by anybody, but I would guess he is a reserve officer, and may have come back with ID, acting in an official capacity. People kind of picked apart the fact that he didn't have ID with him. If he was a reserve officer, that could have been the case. West of the Rockies, you're on the air. Hi.
 
 [02:40:10] Caller 27 (Dr. Singh):  
 Hi, Art Bell.
@@ -2111,7 +2111,7 @@ Gene Meyers.
 Yes.
 
 [02:40:22] Caller 27 (Dr. Singh):  
-I'm getting involved with it, and we're going to be promoting it as a science project, and a multiplayer internet game kind of scenario, to promote the idea worldwide.
+I'm getting involved with it, and you're going to be promoting it as a science project, and a multiplayer internet game kind of scenario, to promote the idea worldwide.
 
 [02:40:39] Art Bell:  
 Good. It needs promotion.
