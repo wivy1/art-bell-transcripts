@@ -1044,7 +1044,7 @@ Now got my cappuccino here. Gotta stay awake now.
 All right now. I sense you're stalling here.
 
 [00:57:34] Caller 5:  
-Oh, no, no, no, no, no, really, trying to put it in the proper order. The Paradise Valley crash of 1947.
+Oh, no, no, no, no, no, really, I'm trying to put it in the proper order. The Paradise Valley crash of 1947.
 
 [00:57:42] Art Bell:  
 Yes. Yes.
@@ -2468,7 +2468,7 @@ Yep, sure. But
 You know,
 
 [02:00:40] Art Bell:  
-What could you say if we were to say to you, doubt what you're saying, we don't believe you. What could you say that would help us believe you?
+What could you say if we were to say to you, we doubt what you're saying, we don't believe you. What could you say that would help us believe you?
 
 [02:00:51] Caller 19:  
 Well, look at what the government has come out with over the few years, okay. CIA has admitted that they, yes, indeed, did plant stories about UFOs to cover the U2 spy planes and the SR-71.
@@ -3893,7 +3893,7 @@ Good morning, Art. It's Bill from Alberta, Canada.
 Hi, Bill.
 
 [03:06:38] Caller 32 (Bill):  
-What I wanted to question about is, what do you think that the name of this place would be? Like, say, from these people were off-world. Obviously, they wouldn't use the name Earth. What do you think the rest of the universe would call?
+What I wanted to question about is, what do you think that the name of this place would be? Like, say, from these, if people were off-world. Obviously, they wouldn't use the name Earth. What do you think the rest of the universe would call?
 
 [03:06:50] Art Bell:  
 Would call us?
