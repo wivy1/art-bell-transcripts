@@ -871,7 +871,7 @@ Right.
 But 30 million years ago, Michael.
 
 [01:19:38] Michael Cremo:  
-Yeah, well, that would be before. See, now they say the oldest, the very oldest ape man, the Australopithecines. The oldest fossils that they actually have are about 4 million years old.
+Yeah, well, that would be before. See, now they say the oldest, the very oldest ape men, the Australopithecines. The oldest fossils that they actually have are about 4 million years old.
 
 [01:19:47] Art Bell:  
 Mm-hmm.
@@ -1567,7 +1567,7 @@ But what I would say is the people are moving in a different direction. Some of 
 And may I say one more thing? Let's see if you agree with this. This is an important aspect. I'm sure I'm going to be viewed as a heretic for suggesting it, or that it's sacrilegious. But I believe in a creator. And for me personally, there is not a conflict with believing that human beings have been around for millions, or if you wish, billions of years, and that there was still a creator involved in the process.
 
 [02:09:33] Michael Cremo:  
-Well, that's my idea exactly, and something I'll be talking about in a book that I'm writing now.
+Well, that's my idea exactly. It's something I'm going to be talking about in a book that I'm writing now.
 
 [02:09:41] Art Bell:  
 Well, you're really going to get into trouble with that one because you're attacking the main reason, of course, why all of this is suppressed, and people like you have to write books about this kind of thing. But why couldn't there be a creator involved, and why couldn't it be not literally and specifically as outlined in the Bible, but the Bible generally true to accommodate this truth, and still believe in a creator?

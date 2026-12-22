@@ -126,7 +126,7 @@ Why have you been named the official, authorized American media representative f
 [00:15:12] Michael Horn:  
 Well, probably one of the reasons is I stepped up to the plate because I want to do this work. I had originally in '79 I got the book, and I was like everybody else that had that book, fascinated by the photos. In 1986, I was sitting in a little cafe in Sedona, Arizona, with my daughter and a friend. I think it's called the Sunflower Cafe, where it was. We were waiting for our alfalfa, you know, sandwiches with sprouts, like everybody was in the New Age. And there was one other guy in the place, and he's sitting back there. So we started to chat with him, and he was a retired IRS agent, and of course the talk went in the direction of UFOs and all. And he, Billy Meier case came up, and he said, "Well, have you read the contact reports?" And I said, "What's that?" And he says, "Well, that's all those conversations, you know, in the picture book."
 
-I said, "Yeah." He says, "You know those quotes in the side panels from these extraterrestrials?" I said, "Yeah." He says, "Well, there's 2,000 pages of that." So I said, "Well, where do I get?" He says, "Well, when you come back to L.A., come on up, you know, Decker Canyon, I think it's called, and I'll give it to you." I came back. I called him. He was true to his word.
+I said, "Yeah." He says, "You know those quotes in the side panels from these extraterrestrials?" I said, "Yeah." He says, "Well, there's 2,000 pages of that." So I said, "Well, where do I get it?" He says, "Well, when you come back to L.A., come on up, you know, Decker Canyon, I think it's called, and I'll give it to you." I came back. I called him. He was true to his word.
 
 He gave me all this material, and for weeks on end, I was up reading it, fascinated. And it took a long time also because it was kind of strange, you know, backwards English from Swiss German, some of it. And what was exciting about it was that there were all of these pieces of information being conversationally conveyed, and what we were missing in these contact reports was this, what I call hokey thing of, we're the space brothers and we bring you love and light and you know they didn't they never spoke that way. And interestingly enough, in reading of the several thousand pages I've read of the
 
@@ -953,7 +953,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 And by the way, if you want to reach me by email, it's easy to do. I'm `artbell@mindspring.com`. That's A-R-T-B-E-L-L at `mindspring.com`, or `artbell@aol.com`. Either one, both of those will reach me. Number two, we have now completed in my mind the first part of the program, and that is the evidence. And I think for any who were listening objectively, a lot of this is pretty impressive evidence. Actually, we're talking about Billy Meier and the contacts he's had. Now, part two is going to consist of moving on to the warnings that we, as a people, have been given by the Plejaren. I believe that's close, anyway. It's a new name-not Pleiadians, but Plejaren-and Michael can correct me on that if I got it wrong. It's new, but that's what it was always supposed to be, according to Michael. And we've been issued a very specific set of warnings-very dire warnings-and that's what's coming up next. Then we're going to go to the telephone. So, if you've got questions-and I know you do-that would be the moment. Kind of nice to hear the thunder going out occasionally. I guess they put that on there, and so I thought, what the hay? I think anybody listening to the last two hours objectively has to be a little bit impressed. Really does. Certainly I am. I think the evidence is pretty good. So now a big question, having accepted at least for the sake of this discussion the first two hours of presented evidence, let's now talk to the message that Billy Meier was given. I think that's very important, Michael. But you have to lay that groundwork first, or nobody's going to pay much attention to the message itself.
 
 [01:30:40] Michael Horn:  
-Agree.
+I agree.
 
 [01:30:41] Art Bell:  
 So what is it? Is it the Plejarens? Is that Plejarens?
@@ -1885,7 +1885,7 @@ All right, you're going to have to speak up. All of a sudden, you got weak.
 Oh, okay.
 
 [02:34:29] Art Bell:  
-What are doing?
+What are you doing?
 
 [02:34:30] Michael Horn:  
 Oops, there we go. Can you hear me now?
