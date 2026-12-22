@@ -734,7 +734,7 @@ I agree, there's danger out there. I'm an optimist, but I try not to be a Pollya
 Another is, and I'm going to say this to you, and you can deal with it the way you want. I get thousands of letters every week dealing with these topics, and fully 20 percent of them, professor, are from religious fundamentalists. And these folks, about that number of them by percentage, if they were to encounter extraterrestrial life, would view it as of the devil. And if a saucer landed somewhere, just theoretically, and a little guy was walking down the ramp, he would be so full of lead before he hit the bottom of the ramp that they'd need two wheelbarrows to carry them away. So there are a lot of people who would view any extraterrestrial life as of the devil, and there'd be real trouble.
 
 [01:10:48] Albert A. Harrison:  
-Yes, I think I'm not sure if it was from the Brookings report, but in addition to scientists, they mentioned somebody's mentioned politicians would have a lot to lose. That it could cause problems for people with mental illness.
+Yes, I think, and I'm not sure if it was from the Brookings report, but in addition to scientists, they mentioned somebody's mentioned politicians would have a lot to lose. That it could cause problems for people with mental illness.
 
 [01:11:04] Art Bell:  
 Indeed.
@@ -992,7 +992,7 @@ Right. They didn't even go into the geometric patterns that are up there.
 Sure. It goes to a question about Professor, scientific bias. There is an awful lot of it, isn't there? Which is connected to the chuckle factor.
 
 [01:50:10] Albert A. Harrison:  
-Yes, I think. But this can also be true on everybody's part. That once we form an impression of something, we tend to process additional information both to bolster our initial opinion. It can be shaken, it can be changed, but my hunch is that yes, there is a bias in science against this interpretation, but there may also be a bias in some quarters against the an illusion of light interpretation.
+Yes, I think. But this could also be true on everybody's part. That once we form an impression of something, we tend to process additional information both to bolster our initial opinion. It can be shaken, it can be changed, but my hunch is that yes, there is a bias in science against this interpretation, but there may also be a bias in some quarters against the an illusion of light interpretation.
 
 [01:50:39] Art Bell:  
 Indeed, wildcard line, you are on the air with Professor Harrison and Art Bell. Good morning. Hello there.
