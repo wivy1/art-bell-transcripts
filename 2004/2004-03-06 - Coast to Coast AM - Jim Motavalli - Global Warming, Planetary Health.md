@@ -2135,7 +2135,7 @@ I vaguely recall that.
 Excuse me, but I live in Florida and we're like surrounded with water. So what I'm wondering what the weather's going to be like here. I'm thinking of making a move up around Pennsylvania, Ohio Valley, and my family goes way back in the greenhouse, hothouse business, and I'm a farmer from way back, so I know how to take care of me.
 
 [02:49:30] Art Bell:  
-So so here's a lady who lives in Florida. Florida's an interesting case because it too is rather low land-wise with respect to the oceans, right?
+All right, so here's a lady who lives in Florida. Florida's an interesting case because it too is rather low land-wise with respect to the oceans, right?
 
 [02:49:40] Jim Motavalli:  
 Mm-hmm. It's very flat, very low.
@@ -2183,7 +2183,7 @@ Ma'am, we're out of time, so we might get there. What about that, Jim?
 I think that's very true. I think people should be contacting their legislators, saying they're concerned about global warming, saying they want to see investment in renewable energy technologies, so we can have an alternative to fossil fuels. We don't want to end up fighting World War III over the last remaining oil supplies.
 
 [02:52:21] Art Bell:  
-And that's where it's headed, Jim. Buddy, thank you for being on the program. It's been a pleasure.
+And that's where it's headed. Jim, buddy, thank you for being on the program. It's been a pleasure.
 
 [02:52:25] Jim Motavalli:  
 Yeah, it was great.
