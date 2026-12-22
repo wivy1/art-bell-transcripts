@@ -302,7 +302,7 @@ Right, right. As a matter of fact, I, after considering and looking very careful
 Yeah, it was that was my first introduction to radio interviews.
 
 [00:29:26] Art Bell:  
-That was the first one, huh? Now I not having a lead on my audience, I don't have the map sitting in front of me, and I really prefer it that way because then I would see something, you know what it is, but they don't. So I would ask all the wrong questions.
+That was the first one, huh? Now, not having a lead on my audience, I don't have the map sitting in front of me, and I really prefer it that way because then I would see something, you know what it is, but they don't. So I would ask all the wrong questions.
 
 [00:29:42] Lori Toye:  
 Okay.
@@ -791,7 +791,7 @@ Well, they're always very interested in prophecy.
 Sure, but when you go on a national radio program like this, even though I deal with a lot of material of this nature, you're then talking to a much wider body of people, many of whom have never even been exposed to prophecy before, and I wonder if you have ever noted yourself the reaction of anger in some of the mail you get or emails or whatever.
 
 [01:16:42] Lori Toye:  
-Oh yes, and that kind of comes to the territory. Yep. I've noticed when people see an America map for the first time, the reaction is either strong like or strong dislike, and there's generally no in between. It's either they like it or they hate it, and I have observed that very very early on.
+Oh yes, and that kind of comes to the territory. Yep. I've noticed when people see an I Am America map for the first time, the reaction is either strong like or strong dislike, and there's generally no in between. It's either they like it or they hate it, and I have observed that very very early on.
 
 [01:17:03] Art Bell:  
 Mm-hmm.
@@ -1109,7 +1109,7 @@ I have always been what people would call a geosensitive to some extent, and I h
 Well, it's. I've always been aware, and there have been times to look for knowledge and not being able to find it, I left L.A. six years ago because of the stress I was under. My living experience was just getting negative, and I wanted to go home. And the Lord said, "No, you have to remain here." So I came up to Salt Lake, thinking it would be better. But I am seeing what I call the undertow effect here. What I saw nine years ago in L.A., and then we had the riots, and I was like, "Okay, it's time for me to move."
 
 [01:41:41] Lori Toye:  
-I think that's the most important thing that you're tuned into your own inner guidance. I feel that is the most important thing, and it's interesting because I think it's map number four of the six map scenario in the updated global warming map talk about Salt Lake City and that area, and there's a whole series of fractures that exist underneath in there, and that might be what you are indeed picking up.
+I think that's the most important thing that you're tuned into your own inner guidance. I feel that is the most important thing, and it's interesting because I think it's map number four of the six map scenario in the updated global warming map. They talk about Salt Lake City and that area, and there's a whole series of fractures that exist underneath in there, and that might be what you are indeed picking up.
 
 [01:42:13] Caller 5 (Bill):  
 Oh yeah, we're sitting on soft ground. From the geotechnics, it's there's no granite base here in the valley at all. It's all soft ground, and I've been watching the last four years. I've watched the weather pattern and water levels change dramatically, and I've always thought, okay, it's time to move. But I'm looking forward to seeing your maps and continue the work. And Art Bell, I appreciate your energy and your activity.
@@ -1490,7 +1490,7 @@ Well, when you suddenly, and it would seem, I think, to the casual observer, you
 Yes.
 
 [02:06:05] Art Bell:  
-Ah. It just must have. It must. It must have been for you. Was it scary, or was it something for you that you were so driven to do that you never took a second look back, or even thought about the danger you were exposing your children to?
+Ah. It just must have. It must. It must have been for you. Was it scary, or was it something for you that you were so driven to do that you never took a second and looked back, or even thought about the danger you were exposing your children to?
 
 [02:06:27] Lori Toye:  
 I felt it had to happen. I felt again. I. I really did it for my children. I felt you know we need to have a world that they can live in and. What if again if I had not acted and I had seen this and that this did happen. I would feel sort of a sense of not responsibility for the whole thing, but I would feel some sense of remorse that I hadn't have done something.
@@ -1787,7 +1787,7 @@ Yeah, I'm not mocking her. I believe every word of it.
 No, I know. Well, I don't. You know, I think that it is true. I feel that it is true. I can't sit here and tell you that I believe every word of it. I just, in my mind, I sense that it is so.
 
 [02:30:18] Caller 13 (Dennis):  
-Well, first of all, I'm really glad that you had her on. I haven't had a chance to hear her before. I've also been frantically searching for how to get hold of her map or Gordon Michael Scallion's work or somebody. I have had a gut feeling for more than half my life, and I'm middle aged, that all this was going to occur, and I've been frantically trying to get myself where I need to be going, but and if I'm still in Phoenix, I'm far from it. I have to tell you about a dream I had. Not being able to get hold of these maps, I've heard very little, if almost nothing, as to what it's going to look like around here in Arizona, as to what these maps have to say. And one night I was thinking about it. You know, I've been studying geologic maps and geologic history of the area and trying to figure out, well, if this happened and this happened, what might it look like? And anyway, I fell asleep thinking about this, and I had a dream, and I was looking at a watercolor map, beautiful map, and something that Lori told the previous caller from Phoenix about that we'd be on the shoreline really caused what's left of my hair to stand on end, and what it was I saw Arizona, what was obviously the new coastline, southwestern coastline of the United States, and water was the ocean was represented by blue, and I haven't seen the map, so maybe you can verify something here.
+Well, first of all, I'm really glad that you had her on. I haven't had a chance to hear her before. I've also been frantically searching for how to get hold of her map or Gordon Michael Scallion's work or somebody. I have had a gut feeling for more than half my life, and I'm middle aged, that all this was going to occur, and I've been frantically trying to get myself where I need to be going, but and if I'm still in Phoenix, I'm far from it. I have to tell you about a dream I had. Not being able to get hold of these maps, I've heard very little, if almost nothing, as to what it's going to look like around here in Arizona, as to what these maps have to say. And one night I was thinking about it. You know, I've been studying geologic maps and geologic history of the area and trying to figure out, well, if this happened and this happened, what might it look like? And anyway, I fell asleep thinking about this, and I had a dream, and I was looking at a watercolor map, beautiful map, and something that Lori told the previous caller from Phoenix about that we'd be on the shoreline really caused what's left of my hair to stand on end, and what it was, was I saw Arizona, what was obviously the new coastline, southwestern coastline of the United States, and water was the ocean was represented by blue, and I haven't seen the map, so maybe you can verify something here.
 
 [02:31:55] Art Bell:  
 Well, if you have a computer, it's online.
@@ -1991,7 +1991,7 @@ Oh, that'd be so hard to say, though. I look. I'll see what I can do.
 Okay.
 
 [02:42:17] Art Bell:  
-All right. Thank you very much. Bye bye. You know, we've got to rearrange something. So many people back there. It is the bottom of the hour, so we'll pause. Stations will do what they do.
+All right. Thank you very much. Bye bye. You know, we've got to rearrange something. There's so many people back there. It is the bottom of the hour, so we'll pause. Stations will do what they do.
 
 [02:43:30] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.

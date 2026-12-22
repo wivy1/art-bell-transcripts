@@ -1100,7 +1100,7 @@ Yeah, and they'd say, "No, that was nothing. Watch this," and they'd show a scen
 You know, yes, I'm with you.
 
 [01:43:57] Howard Storm:  
-And what they had hoped I would have done was to have cared about that person, you know, giving them a little time and attention. Not that- my job wasn't to fix them, but to simply, you know, be there for them, to care about them, be compassionate. So it was- my life review as it progressed was increasingly a disaster, and I'm like really embarrassed and ashamed. And the only good part of it was is that I knew that the company that I was in, Jesus and the angels, were- that they loved me in spite of the fact that they knew everything about me. They knew all my dirty little secrets and all of the rotten things I'd done in the world, and they still loved me. Although they- I can really say that they hated things that I did, they still loved me as a person. Just as I love my kids, no matter what they do, you know, even if they make me really angry or displeased with them, I still love them.
+And what they had hoped I would have done was to have cared about that person, you know, given them a little time and attention. Not that- my job wasn't to fix them, but to simply, you know, be there for them, to care about them, be compassionate. So it was- my life review as it progressed was increasingly a disaster, and I'm like really embarrassed and ashamed. And the only good part of it was is that I knew that the company that I was in, Jesus and the angels, were- that they loved me in spite of the fact that they knew everything about me. They knew all my dirty little secrets and all of the rotten things I'd done in the world, and they still loved me. Although they- I can really say that they hated things that I did, they still loved me as a person. Just as I love my kids, no matter what they do, you know, even if they make me really angry or displeased with them, I still love them.
 
 [01:45:02] Art Bell:  
 Right.
@@ -2651,7 +2651,7 @@ Hi. How are you?
 Fine.
 
 [03:10:00] Caller 30:  
-Just two catchphrases made me really want to call. When your guest earlier said, "It's all about love,"
+Just two catchwords made me really want to call. When your guest earlier said, "It's all about love,"
 
 [03:10:07] Art Bell:  
 Right?
