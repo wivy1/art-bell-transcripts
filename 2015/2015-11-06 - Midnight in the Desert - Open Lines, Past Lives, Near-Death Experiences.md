@@ -1573,13 +1573,13 @@ It was. It was a great show. I listened to it on. I'm a time traveler.
 Right.
 
 [01:23:03] Caller 22:  
-I wish I could have called in last night because I wanted to know if he believed. A possible interpretation for past life regression is, maybe these individuals aren't remembering past lives that they lived, but maybe they're remembering being guardian angels to those individuals.
+I wish I could have called in last night because I wanted to know if he believed a possible interpretation for past life regression is, maybe these individuals aren't remembering past lives that they lived, but maybe they're remembering being guardian angels to those individuals.
 
 [01:23:28] Art Bell:  
 Well, if that's true, how can you account for the fact that many of the people who he did take back into prior lives collected details? Of course, you know tape machines were running and stuff like that, and they went and actually dug up proof of this prior life.
 
 [01:23:48] Caller 22:  
-Well, one of the other things that my faith teaches is that we lived as spirits before we came to this earth, and so my thinking is maybe, like, let's say before I came to Earth, I was a guardian angel don't know Moses or Edison, and I was with them through many.
+Well, one of the other things that my faith teaches is that we lived as spirits before we came to this earth, and so my thinking is maybe, like, let's say before I came to Earth, I was a guardian angel to, I don't know, Moses or Edison, and I was with them through many.
 
 [01:24:12] Art Bell:  
 Why would you imagine that you would be with such people of stature like that?
