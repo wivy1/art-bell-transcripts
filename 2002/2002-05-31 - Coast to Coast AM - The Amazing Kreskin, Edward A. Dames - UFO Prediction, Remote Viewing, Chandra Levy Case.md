@@ -437,7 +437,13 @@ Do you think there's a constant voice from above that's probably by now, if all 
 No, I think God's one of those that's just going. He's going to keep going until he gets things right. I think he's a perfectionist.
 
 [00:35:09] Art Bell:  
-All right, sir. Thank, thank, thank you very much. Wild card line. Not a lot of time here. You're on the air. If you'll turn your radio off. Uh huh. Yes.
+All right, sir. Thank, thank, thank you very much. Wild card line. Not a lot of time here. You're on the air. If you'll turn your radio off.
+
+[00:35:16] Caller 6:  
+Art?
+
+[00:35:17] Art Bell:  
+Yes.
 
 [00:35:18] Caller 6:  
 I've been wanting to call you ever since you started talking about those ear candles.

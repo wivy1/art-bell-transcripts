@@ -488,7 +488,7 @@ Yes, sir.
 All right, I'm really glad that you at least spilled a couple of the STS-80 beans for everybody, because I couldn't hold it very much longer. It was killing me.
 
 [00:42:20] Richard C. Hoagland:  
-It's terrible to give a radio person tape and then say you can't
+It's terrible to give a radio person a tape and then say you can't
 
 [00:42:25] Art Bell:  
 Say anything. Yeah, that's right.
@@ -843,7 +843,7 @@ And but what I really am representing is a family of concern and interest and ex
 If you're right, Richard, if you're right, isn't it dangerous for you?
 
 [01:09:22] Richard C. Hoagland:  
-No, not at all. No, no, no. That isn't even. It's not even in the equation. Doesn't even cross my mind. We have so transcended that trivial nonsense. This is for big stakes. This is for the heart and soul of humankind. I know. This is for. This is for a grand vision on both sides, be it the light or the dark, and one person is not important enough to even be viewed as a problem. That's the saving grace here. The people we're dealing with are so incredibly insulated from the democratic ideal, from the idea that individual people, the common man, can affect change and the future and their own destiny, that they are beyond thinking that we matter. And that is the exquisite insurance that we possess because they don't think this will matter and count at all. And it's up to the Americans listening to my voice to show them that's not quite true.
+No, not at all. No, no, no. That isn't even. It's not even in the equation. Doesn't even cross my mind. We have so transcended that trivial nonsense. This is for big stakes. This is for the heart and soul of humankind. I know. This is for. This is for a grand vision on both sides, be it the light or the dark, and one person is not important enough to even be viewed as a problem. That's the saving grace here. The people we're dealing with are so incredibly insulated from the democratic ideal, from the idea that individual people, the common man, can affect change and the future and their own destiny, that they are beyond thinking that we matter. And that is the exquisite insurance that we possess because they don't think this will matter and count at all. And it's up to the Americans listening to my voice to show them that that's not quite true.
 
 [01:10:23] Art Bell:  
 All right. Give us a schedule of Pathfinder. In other words, I recall when it was launched. When is it due to arrive? Let me start. And what is it supposed to do when it gets there?
@@ -2060,7 +2060,7 @@ The point of it being older is that the entire system that's been constructed ar
 Mm-hmm.
 
 [02:47:11] Caller 9:  
-That's an overlay. That's an overlay. There's a plan that's so much greater than having to do with what they've been talking about. The Great Pyramid having to do with it doesn't have in itself anything to do with Orion. Those other pyramids and the other structures around it were built considerably after it, as afterthoughts by rather egotistical pharaohs. But the pyramid itself was built by a man known as Enoch, and the reason we know that is because of the legends having to do with the phoenix tied in with the Great Pyramid. Phoenix is the Greek form of the Egyptian name Paenoch, and Paenoch means father of the house of Enoch. Now these things all coincide, actually, in Racine, Wisconsin, and this has to do with this country. Now Phoenix, Arizona, is interesting, like you say, because of the name. The name has to do with Enoch, who was the builder of the Great Pyramid.
+That's an overlay. That's an overlay. There's a plan that's so much greater than having to do with what they've been talking about. The Great Pyramid having to do with it doesn't have in itself anything to do with Orion. Those other pyramids and the other structures around it were built considerably after it, as afterthoughts by rather egotistical pharaohs. But the pyramid itself was built by a man known as Enoch, and the reason we know that is because of the legends having to do with the phoenix tied in with the Great Pyramid. Phoenix is the Greek form of the Egyptian name Paenoch, and Paenoch means father of the house of Enoch. Now these things all coincide, actually, in Racine, Wisconsin, and this has to do with this country. Now Phoenix, Arizona, is interesting, like you say, because of the name, but the name has to do with Enoch, who was the builder of the Great Pyramid.
 
 [02:48:18] Art Bell:  
 You've absolutely lost me, Richard.
