@@ -301,10 +301,10 @@ Well, in a general way, it did. Yes, the world is going through some very tremen
 No, no, no, no. Listen.
 
 [00:31:38] Art Bell:  
-All right.
+All right. If I'm angry with anyone?
 
 [00:31:39] Guy Finley:  
-If I'm angry yes with anyone, first of all, that is not saying that someone didn't do something stupid. That man or woman, whoever it was that did that, it's inexcusable. Art, I absolutely can I couldn't agree with you more.
+Yes. First of all, that is not saying that someone didn't do something stupid. That man or woman, whoever it was that did that, it's inexcusable. Art, I absolutely can I couldn't agree with you more.
 
 [00:31:58] Art Bell:  
 Well, if they do something stupid that affects themselves, that in from my way of looking at it is their freedom. They're free to do that to be stupid. However, if their stupidity ends up stepping on my toe, I'm stepping back.
@@ -1056,7 +1056,7 @@ First call, Champaign, Illinois.
 Okay.
 
 [01:25:22] Caller 2:  
-And this is my mad. Hi, Guy. Hi, Art. I was wondering, Guy, do you think that anger, depression, frustration? You saying that those kind of things are choices?
+And this is my mad. Hi, Guy. Hi, Art. I was wondering, Guy, do you think that anger, depression, frustration? Are you saying that those kind of things are choices?
 
 [01:25:34] Guy Finley:  
 I'm saying that there, it is a kind of choice that's being made by our present nature, in the only way it knows to respond to the moment. But that we have something else within us that can recognize in these instances the futility of those states or the self defeating aspects of them. For instance, when we're frustrated, have you ever? I used to be a carpenter, and you know, you get mad at a piece of wood and a nail.
@@ -1122,10 +1122,10 @@ Yeah, and I think to slightly change the metaphor, what I'm saying is that there
 Yes.
 
 [01:29:57] Guy Finley:  
-And then there is the kind of life that I'm describing-that is indeed not only possible, but I believe what we're here for, where we realize that trying to win those kind of races just spends our life on a track created by something that really has no essential value. I hear that. See, that's all I'm saying.
+And then there is the kind of life that I'm describing-that is indeed not only possible, but I believe what we're here for, where we realize that trying to win those kind of races just spends our life on a track created by something that really has no essential value. I hear that. See…
 
 [01:30:21] Caller 2:  
-I think I'm in the middle of all that because I get mad, but yet I rationalize my good behavior.
+I hear that. That's all I'm saying. I think I'm in the middle of all that because I get mad, but yet I rationalize my good behavior.
 
 [01:30:26] Guy Finley:  
 What good is it to run a race and cross the finish line and get ready to get your trophy and the starting and bang, the starting gun goes again? You have to go run the race again.

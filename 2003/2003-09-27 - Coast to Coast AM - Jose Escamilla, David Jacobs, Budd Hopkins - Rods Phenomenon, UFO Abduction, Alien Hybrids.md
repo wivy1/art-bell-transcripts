@@ -56,7 +56,7 @@ They're very similar as we depict them, but we also have high shutter setting ro
 Well, they're they're making the case though, and by the way, this Brian Bessent. I made my best attempt to get hold of him. Sent several emails. Tried to find a number for him in San Saba, Texas. Couldn't find one. The only one on the web was disconnected, so I couldn't get hold of the photographer who took these. But he maintains That the curvature of the lens, all lenses that would do this kind of work, Jose, produce the effect.
 
 [00:12:09] Jose Escamilla:  
-Yeah, but you know, Art, I beg to differ on that. And you know, I said it's damning; it's very damning evidence there. But you know, they're doing nighttime stuff and they're doing low shutter setting stuff, which I covered back in '94. I'll reiterate: when you shoot at high shutter settings in broad daylight, a rod is a rod, an insect is an insect. You can tell an insect; it will not show the rod shape that you see at nighttime, low shutter settings.
+Yeah, well, you know, Art, I beg to differ on that. And you know, I said it's damning; it's very damning evidence there. But you know, they're doing nighttime stuff and they're doing low shutter setting stuff, which I covered back in '94. I'll reiterate: when you shoot at high shutter settings in broad daylight, a rod is a rod, an insect is an insect. You can tell an insect; it will not show the rod shape that you see at nighttime, low shutter settings.
 
 [00:12:32] Art Bell:  
 Well, right now, a lot of listeners, a lot of my listeners, are going through these photographs and trying to probably make up their own minds. I mean, when when you when when they have gone through them, what do you think they're going to conclude after seeing this?
