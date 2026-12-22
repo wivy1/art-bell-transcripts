@@ -409,7 +409,7 @@ No, I mean, where are you going to put it on an application? First of all, you k
 I wonder how many people at that point turned around and walked away.
 
 [00:25:24] Brittany Petros:  
-Yeah, oh, I'm sure a lot of people did, and so I, it was funny because I turned off the camera. I got up to leave, and I was like, "Oh God," she said five times an extensive physical, and I turned around and I said to the interviewer, "I said, okay, there's something that I haven't told you. I haven't exactly had sex yet."
+Yeah, oh, I'm sure. I'm sure a lot of people did, and so I, it was funny because I turned off the camera. I got up to leave, and I was like, "Oh God," she said five times an extensive physical, and I turned around and I said to the interviewer, "I said, okay, there's something that I haven't told you. I haven't exactly had sex yet."
 
 [00:25:43] Art Bell:  
 So, so they still they knew this then before the final final right?
@@ -802,7 +802,7 @@ All right.
 Well,
 
 [00:47:16] Art Bell:  
-Well, watch. We'll keep track of it. Brittany, you're a sweetheart. You're a real sweetheart. Thank you so much. Thank you for being here tonight.
+We'll watch. We'll keep track of it. Brittany, you're a sweetheart. You're a real sweetheart. Thank you so much. Thank you for being here tonight.
 
 [00:47:22] Brittany Petros:  
 Thanks for having me.
@@ -2224,7 +2224,7 @@ Oh right, yes.
 I guess he must be retired because I can't imagine he has any time left to actually be a sheriff anymore.
 
 [02:16:38] Burt Kearns:  
-You call him sheriff? That's right. Okay, I know who you mean.
+You call him sheriff? That's right. Okay, I know who you mean, of course.
 
 [02:16:40] Art Bell:  
 Yeah, and he's just everywhere now. Yeah. And these shows are full of. For an hour, you get car chases, police chases, and you see some of the most horrendous crashes where people are maimed, sometimes killed, and it's all done ostensibly. You know, we're getting the bad guys. But what's the real thing that they're selling? They're selling the car running off the road, going into a ditch, disintegrating, hitting a train, some giant explosion, people getting hurt. The lady's right.
