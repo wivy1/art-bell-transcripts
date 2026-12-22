@@ -434,7 +434,7 @@ It's near central Wyoming. It's about twenty miles out of Casper, if you're fami
 All right, Whitley, go ahead. Whitley, hello, Whitley. Where'd you go? Well, I don't know where Whitley went.
 
 [00:57:32] Whitley Strieber:  
-Came right here.
+I'm right here.
 
 [00:57:33] Art Bell:  
 Oh, oh, you're right there. Okay, you disappeared on us for a second.
@@ -506,7 +506,7 @@ Could you all see out the window at all?
 With the flashes of lightning, yeah, and that was the thing that that really, you know, got my attention at that point. Being that young, was I didn't see anybody out there, so I thought it was some sort of you know magic, I guess.
 
 [01:01:23] Whitley Strieber:  
-You know, when this happened to me in upstate New York, it was so powerful, and I sat in the chair, I go out? Can I go out? And to be very honest, as I reported in Transformation, I was just too scared.
+You know, when this happened to me in upstate New York, it was so powerful, and I sat in the chair thinking, should I go out? Can I go out? And to be very honest, as I reported in Transformation, I was just too scared.
 
 [01:01:40] Art Bell:  
 I wouldn't have gone out there.
@@ -839,10 +839,10 @@ All right.
 All right.
 
 [01:32:56] Whitley Strieber:  
-Go right ahead. Let the listeners listen to that and see what they we're holding. Yeah, we're. I'm sorry, we're just getting it started. Okay,
+Go right ahead. Let the listeners listen to that and see what they we're holding. Yeah, we're. I'm sorry, we're just getting it started here.
 
 [01:33:11] Art Bell:  
-This is a videotape that was taken during a missing time segment that wasn't even discovered until
+Okay. This is a videotape that was taken during a missing time segment that wasn't even discovered until
 
 [01:33:17] Whitley Strieber:  
 A month later.
@@ -1013,7 +1013,7 @@ Yes. On December the night of December 26th, 27th, 1986, I was awakened in the m
 That wouldn't help me to stop screaming.
 
 [01:41:00] Whitley Strieber:  
-No, no, it wasn't helpful in that direction. At some point, right after that, I blacked out. Shortly after that, a few other things were done, and I blacked out. And the next thing I remember is waking in the morning with the feeling that I had been beaten up during the night, and I felt dreadful, absolutely dreadful. I had a thought that there had been an owl flying around in the house, and then there had been owls at the window. All these ideas about owls. Later in the afternoon, the side of my head and other parts of my body also began to hurt, and my wife could see an injury on the side of my head, and I began to remember first in flashes and then more clearly the story that I have just told you, and I went to the doctor because I was a couple of days later because I was very disturbed about this at this point, because I had these extremely bizarre memories. No idea at all about UFOs. It was not something in aliens. It was not something that was in my mind. I had been fascinated with them as a child, but not in my adult years. I told the story to my doctor, and he laughingly said, "Well, you're telling me you were taken aboard a flying saucer by little men." And I thought, "Oh God, he's right. I am insane." And we had neurological tests, a full neurological workup, including an MRI scan. We did a series of tests for these called temporal lobe epilepsy that causes vivid hallucinations. I did a full set of psychological tests that revealed me to be under a very high level of stress, which is not too surprising.
+No, no, it wasn't helpful in that direction. At some point, right after that, I blacked out. Shortly after that, a few other things were done, and I blacked out. And the next thing I remember is waking in the morning with the feeling that I had been beaten up during the night, and I felt dreadful, absolutely dreadful. I had a thought that there had been an owl flying around in the house, and then there had been owls at the window. I had all these ideas about owls. Later in the afternoon, the side of my head and other parts of my body also began to hurt, and my wife could see an injury on the side of my head, and I began to remember first in flashes and then more clearly the story that I have just told you, and I went to the doctor because I was a couple of days later because I was very disturbed about this at this point, because I had these extremely bizarre memories. No idea at all about UFOs. It was not something in aliens. It was not something that was in my mind. I had been fascinated with them as a child, but not in my adult years. I told the story to my doctor, and he laughingly said, "Well, you're telling me you were taken aboard a flying saucer by little men." And I thought, "Oh God, he's right. I am insane." And we had neurological tests, a full neurological workup, including an MRI scan. We did a series of tests for these called temporal lobe epilepsy that causes vivid hallucinations. I did a full set of psychological tests that revealed me to be under a very high level of stress, which is not too surprising.
 
 [01:42:51] Art Bell:  
 But not schizophrenic.
@@ -1691,13 +1691,16 @@ Do want to know what really happened?
 What?
 
 [03:24:47] Art Bell:  
-I'm asking you. Do you want to know what really happened? You told me you had this dream or this sense that you were in a laboratory.
+I'm asking you. Do you want to know what really happened? You told me you had this dream or this sense that you were in a laboratory,
 
-[03:24:55] Caller 3:  
-It was strange people, right?
+[03:24:55] Art Bell:  
+with strange people, right?
 
-[03:24:58] Art Bell:  
-What exactly? Do you really want to know what happened?
+[03:24:58] Caller 3:  
+Exactly.
+
+[03:24:59] Art Bell:  
+Do you really want to know what happened?
 
 [03:25:02] Caller 3:  
 Yes. What I mean, I.
