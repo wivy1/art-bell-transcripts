@@ -113,10 +113,10 @@ Well, anything else?
 I no, I was just wondering. Does it make you feel strange walking down the street because you're the only Caucasoid?
 
 [00:25:24] Art Bell:  
-The only Caucasoid? No, no, it does not. It might interest some of you to know. Just adding a couple of factoids here, that Americans are by far not the biggest group of retirees here in the Philippines. And I'm going to get this wrong, but I'm close to being right. The largest group here, I believe, is Japanese of retirees, people retiring in the Philippines, followed by I think the Chinese and the Koreans. And so Americans are somewhere down the list, fourth or fifth or something like that. No, I spent, as many of you know, I spent ten years in the Orient, ten years on the island of Okinawa, which has a very similar climate to the Philippines. It's hot, it's humid, and it's tropical. There's simply no two ways around it. It's definitely tropical. So, no, I don't feel at all odd to answer your question. It is a lovely, lovely land, and the people are really first class. West of the Rockies, you're on the air. Hi.
+The only Caucasoid? No, no, it does not. It might interest some of you to know. Just adding a couple of factoids here, that Americans are by far not the biggest group of retirees here in the Philippines. And I'm going to get this wrong, but I'm close to being right. The largest group here, I believe, is Japanese of retirees, people retiring in the Philippines, followed by I think the Chinese and the Koreans. And so Americans are somewhere down the list, fourth or fifth or something like that. No, I spent, as many of you know, I spent ten years in the Orient, ten years on the island of Okinawa, which has a very similar climate to the Philippines. It's hot, it's humid, and it's tropical. There's simply no two ways around it. It's definitely tropical. So, no, I don't feel at all odd to answer your question. It is a lovely, lovely land, and the people are really first class. West of the Rockies, you're on the air.
 
-[00:26:32] Caller 3 (Colleen):  
-Howdy, Art. This is Colleen from Colorado.
+[00:26:31] Caller 3 (Colleen):  
+Hi. Howdy, Art. This is Colleen from Colorado.
 
 [00:26:35] Art Bell:  
 Hi, Colleen.
