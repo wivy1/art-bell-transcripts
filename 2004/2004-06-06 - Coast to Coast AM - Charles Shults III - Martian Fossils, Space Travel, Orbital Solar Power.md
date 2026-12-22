@@ -1785,7 +1785,10 @@ Would you turn your radio off, please?
 All right.
 
 [02:35:05] Art Bell:  
-Thanks. Okay. You have to have your everybody do that. It's confusing as having. Yeah. Okay. Okay.
+Thanks. Okay. You have to have your everybody do that. It's confusing as having.
+
+[02:35:10] Caller 15:  
+Yeah. Okay. Okay.
 
 [02:35:11] Caller 15:  
 I was wondering, did you happen to think that, like, maybe life on Mars, that existed like millions of years ago, like human beings, or just like marine life?
