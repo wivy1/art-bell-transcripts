@@ -459,7 +459,7 @@ Yeah.
 All right. Thanks for the call. Well, I think you told me basically what I suspected you would tell me, based on what you said, just a couple million. It's war. You know, when there's a war, why you can march people in showers and gas them. You, sir, are a white Aryan. You, sir, are a white supremacist. You, sir, are probably a Nazi as well. If not, have sympathy with Nazis. That's what I would conclude from what you tiptoed about and tried to say. So that's what I think. First time caller line, you're on the air. Hello.
 
 [00:41:14] Caller 6 (TJ):  
-Hi, Art. It's finally good to talk to you. How you doing?
+Hi, Art. It's finally good to talk to you. How are you doing?
 
 [00:41:17] Art Bell:  
 I'm fine. Where are you?

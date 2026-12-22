@@ -1687,7 +1687,7 @@ All right, I'm getting this promise from you on the air, so it's got to be kept.
 Yes.
 
 [01:22:11] Art Bell:  
-And it's what called the question in mind something about a flash.
+And it's what called the question to mind something about a flash.
 
 [01:22:16] Brendan Cook:  
 Yeah. So this one again is Rawlins prison. Not the same night, though. I believe this was actually like a year later, and it was in the death house of Rawlins prison. We stayed the night there, the five of us. And Barry was testing out this new camera he had that had a new flash system. And you're going to hear Barry say, "Well, we'll see what the flash is going to do. We'll see." And this, like, really disgruntled old man. It is kind of in the background, but it's almost like he's making fun of Barry. He's being very sarcastic, and he says, "You'll see in a little bit."
@@ -1750,7 +1750,7 @@ That is lucky.
 So, yeah, we spent Friday up. Yeah, Friday night until Monday morning, just the five of us in this gigantic prison. So this place where I recorded this voice, I was just there by myself. I mean, it was just me for an hour or so.
 
 [01:25:50] Art Bell:  
-Is it worth asking how you guys manage to stay in these creepy locations, and particularly by yourself?
+Is it worth asking how you guys managed to stay in these creepy locations, and particularly by yourself?
 
 [01:26:01] Barbara McBeath:  
 Well, it's not a scary.

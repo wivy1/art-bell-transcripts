@@ -50,7 +50,7 @@ Kreskin, do you know Travis Walton?
 I know about Travis Walton, but I don't know.
 
 [00:07:57] Art Bell:  
-You know about Travis? I interviewed extensively. I really interviewed him for a long time, and his boss. This is a really well documented story. They've done lie detectors. Oh, they've really been down the road. I'm convinced that was a real abduction.
+Do you know about Travis? I interviewed extensively. I really interviewed him for a long time, and his boss. This is a really well documented story. They've done lie detectors. Oh, they've really been down the road. I'm convinced that was a real abduction.
 
 [00:08:11] The Amazing Kreskin:  
 I respect your thoughts, but by the way, listen. I have in my family over a dozen people in law enforcement. I have worked in eighty-four crime cases through the years. I have great respect for law enforcement, but I don't think the lie detector can tell if a person is telling the truth or not. If a person is morally strong or has great fear, they can use the lie detector as a focal point to break them in some way because of the fear of it. And I know polygraphing.
@@ -125,7 +125,7 @@ It came. It came over a series of. Now I have through the years studied the hist
 It absolutely repeats itself.
 
 [00:14:33] The Amazing Kreskin:  
-It will, and it will continue to. And we, I folks listening, and there's only one thing I'm going to say.
+It will, and it will continue to. And we - Folks listening, there's only one thing I'm going to say.
 
 [00:14:41] Art Bell:  
 But you know, just saying history repeats itself isn't enough to put up $50,000.
@@ -245,7 +245,7 @@ It's not the same since and events that happen that could have worldwide attenti
 Something to would it be fair to say then something that will be of the magnitude that will attract the attention of the entire world?
 
 [00:25:45] The Amazing Kreskin:  
-Oh, I think to a degree, yes, it will. I think well, not the entire world, but people will turn up. But I the interpretation of it, of course, we look at all the vast literature on UFOs. If we look at the various writers, from science writers to science fiction writers.
+Oh, I think to a degree, yes, it will. I think well, not the entire world, but people will turn up. But I the interpretation of it, of course, we look at all the vast literature on UFOs. If you look at the various writers, from science writers to science fiction writers.
 
 [00:26:02] Art Bell:  
 I don't suppose you can tell me whether this is going to happen when I'm on the air, can it?

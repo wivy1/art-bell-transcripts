@@ -188,7 +188,7 @@ Yeah, and
 I think it really does do that because it, you know, even what we tried to convey in the main title, and I think it's a really cool main title, is you know, death is all around us. It's there just as much as you know when we go to work and when we and we play basketball and when we eat lunch and when we're on the bus, it is everywhere. But it's just a part of life. So let's get on with it and let's not make it this big monster that some people, you know, unfortunately or you know, rightfully so, whatever do, because it is just it's natural and it's going to happen.
 
 [00:11:48] Art Bell:  
-Yeah, that's quite true, isn't it? The show sort of I don't know. You come away with the impression that look, every second you're here, it could happen. You know, death could happen any time, any way, in the most unexpected way, at the most unexpected time.
+Yeah, that sounds quite true, isn't it? The show sort of I don't know. You come away with the impression that look, every second you're here, it could happen. You know, death could happen any time, any way, in the most unexpected way, at the most unexpected time.
 
 [00:12:03] Hank Cohen:  
 So make it count while you have your chance to live. Exactly.
@@ -551,7 +551,7 @@ Yeah. I didn't know if I could say that or not.
 Oh, sure you can say it. Sure you can.
 
 [00:33:06] Hank Cohen:  
-Yeah, sorry if we weren't supposed to, but we did it. We're doing a big tie-in. It starts. I think it starts next month or next week on with MTV and Gavin because music has become such an important part of this show and and all that credit goes to well John Masius, our executive producer, of course, but Stewart Copeland who writes this wonderfully imaginative music and a program that music really does sometimes help shape the mood for what
+Yeah, sorry if we weren't supposed to, but we did it. We're doing a big tie-in. It starts. I think it starts next month or next week on with MTV and Gavin because music has become such an important part of this show and and all that credit goes to well John Masius, our executive producer, of course, but Stewart Copeland who writes this wonderfully imaginative music in a program that music really does sometimes help shape the mood for what
 
 [00:33:34] Art Bell:  
 Boy does it ever
@@ -608,7 +608,7 @@ Yeah. Follow up to the first two species.
 Oh yes, indeed.
 
 [00:36:20] Hank Cohen:  
-We did the Carrie remake, which everybody you know said was brave, if nothing else, that we did for NBC last year. So yeah, we really do. We seem to have an interest in it, and we sort of found a niche for ourselves. And yeah, I can tell you, there will definitely be more of them.
+We did the Carrie remake, which everybody you know said was brave, if nothing else, that we did for NBC last year. So yeah, we really do. We seem to have an interest in it. We've sort of found a niche for ourselves. And yeah, I can tell you, there will definitely be more of them.
 
 [00:36:36] Art Bell:  
 All right. So
@@ -665,7 +665,7 @@ Well, I don't really think of it as being like falling into it because it was th
 Oh no, you're perfect.
 
 [00:37:53] Hank Cohen:  
-She is perfect, and I can tell you that, well, I, not personally, but our casting people, Paul Weber, who I think put together just an amazing cast on the show. He looked at probably between four or five hundred girls, and you know, we saw George and we just I mean, Ellen, and we said there you know there's George.
+She is perfect, and I can tell you that, well, I, not personally, but our casting people, Paul Weber, who I think put together just an amazing cast on the show. He looked at probably between four or five hundred girls, and you know, we saw George and we did, I mean, Ellen, and we said there you know there's George.
 
 [00:38:13] Art Bell:  
 Happens to you too.

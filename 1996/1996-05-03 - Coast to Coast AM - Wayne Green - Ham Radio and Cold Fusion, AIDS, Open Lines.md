@@ -167,7 +167,7 @@ I started publishing articles one after the other on how to set up these automat
 Now, repeaters are on large buildings or on top of mountains, and they simply allow you with a little handheld, you know, a small radio to communicate literally hundreds of miles in many cases.
 
 [00:22:23] Wayne Green:  
-That's right. And so I started publishing articles on how to build those and how to use them, and the readers of my magazine responded enthusiastically, saying, "We don't want to see any more articles on that, or we'll cancel our subscription." And I wrote my editorial. I said, "No, you're wrong." And I published a few hundred more articles.
+That's right. And so I started publishing articles on how to build those and how to use them, and the readers of my magazine responded enthusiastically, saying, "We don't want to see any more articles on that, or we'll cancel our subscription." And I wrote my editorial, and I said, "No, you're wrong." And I published a few hundred more articles.
 
 [00:22:44] Art Bell:  
 Why were they afraid of repeaters, Wayne? Why, why were hams scared of repeaters?
