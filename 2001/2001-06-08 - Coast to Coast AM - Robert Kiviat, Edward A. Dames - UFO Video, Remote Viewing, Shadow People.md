@@ -242,7 +242,7 @@ Exactly. We did almost as well on a Monday night against *Monday Night Football*
 Yep.
 
 [00:27:18] Robert Kiviat:  
-I said to the guys at Fox, "Come on, I mean, look at this. We need to get into many more cases. A lot of stuff to clean up, and great stuff to break." And they're like, "Well, we'll think about it." And sure enough, here we are, you know, doing specials for them. But you know, we're trying, and we're talking about doing a new case as well. So again, Could It Be True? is the series that we hope will sort of clean up the phenomenal end of TV and get to what's possibly real and throw out the stuff that's completely ridiculous, and I have to say, there are a few cases that look great at the start, but they fall apart. And you got to be honest and say, "You know what? The case is looking a little shaky." And if it looks really shaky, you tell the public, and that's what we're doing. We're moving up the story from a maybe to a possibility to maybe not.
+I said to the guys at Fox, "Come on, I mean, look at this. We need to get into many more cases. A lot of stuff to clean up, and great stuff to break." And they're like, "Well, we'll think about it." And sure enough, here we are, you know, doing specials for them. But you know, we're trying, and we're talking about doing a new case as well. So again, Could It Be True? is the series that we hope will sort of clean up the phenomenal end of TV and get to what's possibly real and throw out the stuff that's completely ridiculous, and I have to say, there are a few cases that look great at the start, but they fall apart. And you've got to be honest and say, "You know what? The case is looking a little shaky." And if it looks really shaky, you tell the public, and that's what we're doing. We're moving up the story from a maybe to a possibility to maybe not.
 
 [00:28:05] Art Bell:  
 So then, this particular footage is going to be in a show called?
@@ -386,7 +386,7 @@ So I'm sitting here going, when will we really start to study these things serio
 Well, you know, when they finally do set the Mars mission, the manned mission, if we ever get one, it's going to be interesting to see where they decide to land.
 
 [00:37:32] Robert Kiviat:  
-Well, I still believe, as the cover of that Omni magazine article from many many years ago in '94 that I wrote, I still believe the cover said it all. Eventually, you'll see an astronaut walking toward the face of pyramid-like structures, and TV people are going to be watching on television.
+Well, I still believe, there's a cover of that Omni magazine article from many many years ago in '94 that I wrote, I still believe the cover said it all. Eventually, you'll see an astronaut walking toward the face of pyramid-like structures, and TV people are going to be watching on television.
 
 [00:37:50] Art Bell:  
 I hope we live long enough to see it.
@@ -422,7 +422,7 @@ But there's one case that is about a Bigfoot shot in the Everglades in Florida, 
 Is it as good technically as the Patterson film?
 
 [00:39:05] Robert Kiviat:  
-I'll let the viewer decide, but I will say this: at least there's a direct provenance. The guy is alive, and boy, I'll say he's alive. He's a very interesting guy, and he has a lot to say about people who think he's a faker. And we like that because again, he takes anybody on. And the video, by the way, again follows many years of sightings in the area of the Everglades down in Florida. And again, a legend has been built about the skunk ape, chiefly because there's been some photographs taken.
+I'll let the viewer decide, but I will say this: at least there's a direct provenance. The guy is alive, and boy, I'll say, is he alive. He's a very interesting guy, and he has a lot to say about people who think he's a faker. And we like that because again, he takes anybody on. And the video, by the way, again follows many years of sightings in the area of the Everglades down in Florida. And again, a legend has been built about the skunk ape, chiefly because there's been some photographs taken.
 
 [00:39:37] Art Bell:  
 So photographs were first. Some pretty doggone good photographs, I guess.
