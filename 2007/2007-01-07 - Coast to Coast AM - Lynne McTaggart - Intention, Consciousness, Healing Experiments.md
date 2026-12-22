@@ -197,7 +197,7 @@ Well, that is it is interesting. I'll give you that.
 You isolate it like that. I mean, I've got some crazy theories. I mean, the craziest theory is the most conservative American Indians believe that modern Homo sapiens sapiens evolved in the Western Hemisphere 250,000 years ago. I think. But
 
 [00:17:57] Art Bell:  
-That you think that's the craziest?
+Do you think that's the craziest?
 
 [00:17:59] Caller 2 (Matthew):  
 There's crazier than that.
@@ -248,7 +248,7 @@ Well, but then there's ley lines. There's the magnetic lines of the magical ener
 It's only magical if you don't understand them.
 
 [00:19:29] Caller 2 (Matthew):  
-Well, there's a science. You buy the Shadowrun game books. I mean, they scientifically talk about magic. It's another dimension. And some people have the gene to manipulate mana, which is the magical energy. That's what they use. They use the term mana. It's like would be the system international measurement of magical energy.
+Well, there's a science. You buy the Shadowrun game books. I mean, they scientifically talk about magic. It's another dimension. And some people have the gene to manipulate mana, which is the magical energy. That's what they use. They use the term mana. It's like it would be the system international measurement of magical energy.
 
 [00:19:49] Art Bell:  
 I thought it was bread.
@@ -559,7 +559,7 @@ Yes, absolutely. Well, it's you know, it's a new paradigm. It's a new understand
 You have looked carefully at what's going on at Princeton, right? I hope
 
 [00:57:14] Lynne McTaggart:  
-I've looked carefully. Yes, what's been going on all over the world. I mean, in terms of science, I mean the Princeton people were fascinating because they set up. That's the PEAR group, the Princeton Engineering Anomalies Research Group. They set up this very scholarly program to measure whether or not consciousness could affect random event generators, which are a 21st century equivalent of a toss of a coin, and they are things that produce heads or tails, pretty much fifty percent of the time when left to run on their own devices. And usually they're like a computer screen, and they'll have alternating pictures of, say, cowboys and Indians. And the PEAR people asked all their volunteers, and there were, you know, thousands of them, to sit in front of these computers and to send their intentions to create more cowboys and Indians than on the screen, than to do the reverse, and then to not to try not to have an effect at all. And over hundreds and thousands of studies, they discovered that in a significant portion of the time, they could send that they would be affecting these machines out of their random course.
+I've looked carefully. Yes, what's been going on all over the world. I mean, in terms of science, I mean the Princeton people were fascinating because they set up. That's the PEAR group, the Princeton Engineering Anomalies Research Group. They set up this very scholarly program to measure whether or not consciousness could affect random event generators, which are a 21st century equivalent of a toss of a coin, and they are things that produce heads or tails, pretty much fifty percent of the time when left to run on their own devices. And usually they're like a computer screen, and they'll have alternating pictures of, say, cowboys and Indians. And the PEAR people asked all their volunteers, and there were, you know, thousands of them, to sit in front of these computers and to send their intentions to create more cowboys and Indians than on the screen, then to do the reverse, and then to not to try not to have an effect at all. And over hundreds and thousands of studies, they discovered that in a significant portion of the time, they could send that they would be affecting these machines out of their random course.
 
 [00:58:30] Art Bell:  
 There's no question about it.
@@ -918,7 +918,7 @@ Nine eleven, the biggest shift of all. So these are, but these are again, are lo
 All right. Well, what what blew me away about the nine eleven measurements at Princeton were that it occurred about thirty minutes before the actual event. And I've been running that through my head and running that through my head. I guess we all know the quantum world defies time as we understand it. How does that settle out with you? The fact that this great spike occurred just before, time-wise, thirty minutes before the actual event.
 
 [01:57:07] Lynne McTaggart:  
-There's a lot of evidence, Art, that we have an anticipatory effect here. When we're picking up news and bad news, we pick it up early, and they found that with a lot of studies, it's like you hear the signal early. There's no, there's no question that there's good evidence for precognition, is what they call it.
+There's a lot of evidence, Art, that we have an anticipatory effect here. When we're picking up news and bad news, we pick it up early, and they found that with a lot of studies, it's like you hear this signal early. There's no, there's no question that there's good evidence for precognition, is what they call it.
 
 [01:57:30] Art Bell:  
 Right.
@@ -975,7 +975,7 @@ I got caught up. Hi, Lynne, and hi, Art. Hi. First time caller, so let's see. Le
 Mm-hmm. Mm-hmm.
 
 [02:05:05] Caller 9 (Lenny):  
-It seemed. It seems like the intention of so many millions of people that saw that movie seemed to create and even more incredible, powerful mindset to bring on even more global warming.
+It seemed. It seems like the intention of so many millions of people that saw that movie seemed to create an even more incredible, powerful mindset to bring on even more global warming.
 
 [02:05:19] Art Bell:  
 Exactly. I'm willing to entertain that notion that we are the causative factor in making whether it's global warming or the war in Iraq or anything else worse. It's it it. If you're honest, you've got to entertain the notion.
@@ -1122,7 +1122,7 @@ My name is Seth Inway, and what interests me is the notion that this a kind of t
 All right. Well, that's a hot potato. All right, Lynne.
 
 [02:31:34] Lynne McTaggart:  
-I think that there is. I think I have a. I have a way to walk between this art, which is every single intention master I talk to put out an intention, and these were some of them very deeply spiritual and religious people. They put out their intention. They believe that was an important thing to do, but they also then surrendered to the higher force. You move out of the way. You get your ego out of the way, and that was you kind of in a sense move aside, as I call it, and that means that maybe the propeller of this is the greater force, but that I suppose we were given this intention in order to use it.
+I think that there is. I think I have a. I have a way to walk between this art, which is every single intention master I talk to put out an intention, and these are some of them very deeply spiritual and religious people. They put out their intention. They believed that was an important thing to do, but they also then surrendered to the higher force. You move out of the way. You get your ego out of the way, and that was you kind of in a sense move aside, as I call it, and that means that maybe the propeller of this is the greater force, but that I suppose we were given this intention in order to use it.
 
 [02:32:18] Art Bell:  
 There you go. I suppose if it were not for us to use, we would not be able to. Wildcard line, Eddie in Dallas, Texas. You're on the air with Lynne.
