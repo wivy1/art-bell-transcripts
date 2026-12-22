@@ -142,7 +142,7 @@ You don't think so? All right, but hold that thought. Hold that thought. We have
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:15:58] Art Bell:  
-My guest is Mike Rugg, co-founder of the Bigfoot Discovery Project, curator of the Bigfoot Museum, actually in the Santa Cruz Mountains, and that's probably where Bigfoot would be. Question was, the Abominable Snowman and Bigfoot-they do seem, you know, in the face of them. Sorry about that. Like the same creatures, one in a cold place, one-I don't know, maybe in the Santa Cruz Mountains.
+My guest is Mike Rugg, co-founder of the Bigfoot Discovery Project, curator of the Bigfoot Museum, actually in the Santa Cruz Mountains, and that's probably where Bigfoot would be. Question was, the Abominable Snowman and Bigfoot-they do seem, you know, on the face of them. Sorry about that. Like the same creatures, one in a cold place, one-I don't know, maybe in the Santa Cruz Mountains.
 
 [00:16:26] Michael Rugg:  
 Mm-hmm. Well, they certainly are both mystery primates. Animals that are seen by indigenous peoples and described and denied by science, so they have that in common. Also, the descriptions are similar. And one of the misconceptions, of course, about the Abominable Snowman is that they're white. They're always depicted looking like a white ape, and most of the individuals have seen them and described them. The great majority of them have described them as black or brown or reddish, you know, similar colors to the Bigfoot and to other apes.

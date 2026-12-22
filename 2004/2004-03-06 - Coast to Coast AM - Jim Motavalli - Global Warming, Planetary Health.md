@@ -319,7 +319,7 @@ Yeah, yeah, I know. If you listen to what's coming up in the next hour, I think 
 I'll be listening all night. It's an occupational hazard.
 
 [00:38:09] Art Bell:  
-Huh? You heard that?
+I heard that.
 
 [00:38:10] Caller 6 (Mike):  
 All right, thanks.
@@ -481,7 +481,7 @@ Yeah, we we fixed all the mistakes since then.
 I see. All right. Well, since the book is not in hands out there yet, let's see if we can whet their appetites and talk about it a little bit. It's a timely publication, certainly, Jim, because boy, Woods Hole began it, and then Fortune, and now NASA and the Pentagon report, and we've been blitzed recently with all of this. Look out! Here comes rapid climate change, maybe stuff.
 
 [00:47:43] Jim Motavalli:  
-Yes. Well, I've just disclosed that the last summer in Europe was the warmest in 500 years, and 15,000 people died last summer as a result of the heat wave, and just in France alone.
+Yes. Well, they've just disclosed that the last summer in Europe was the warmest in 500 years, and 15,000 people died last summer as a result of the heat wave, and just in France alone.
 
 [00:47:56] Art Bell:  
 Right. Right. And and of course, ultimately, should the conveyor belt in the ocean stop, Europe would just freeze. I mean,
@@ -1023,7 +1023,7 @@ Got it. Okay,
 That's why some companies talked about having electric heaters in the catalytic converter so that it would already be warm when you started the car. That would actually make a big difference.
 
 [01:25:34] Art Bell:  
-Huh? Fascinating. I had no idea, and I bet a lot of the audience did not as well. So just getting it closer to the exhaust manifold is going to get it warm up.
+Huh? Fascinating. I had no idea, and I bet a lot of the audience did not as well. So just getting it closer to the exhaust manifold is going to get it warmer.
 
 [01:25:43] Jim Motavalli:  
 Let me mention another great advantage of the PZEV. They have what is called zero evaporative emissions.
@@ -1696,7 +1696,7 @@ Well, you can bet that if it's really changing, that's one avenue that the avenu
 Sure,
 
 [02:22:09] Art Bell:  
-Certainly they certainly turn to the scientists.
+Certainly they'd certainly turn to the scientists.
 
 [02:22:11] Jim Motavalli:  
 We've talked about putting weapons in space of changing.
