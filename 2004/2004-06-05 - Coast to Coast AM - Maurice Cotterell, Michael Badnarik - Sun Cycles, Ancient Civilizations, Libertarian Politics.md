@@ -663,7 +663,7 @@ When I wrote The Tutankhamun Prophecies in 1999, I originally entitled it "Galax
 Well, I have a feeling I personally don't have enough voltage to dimly light an LED low voltage bulb right now. So, I'm curious: how do, by what measure do we understand where we are voltage wise and where we are soul wise individually? Is there any manner of understanding how mature our soul is?
 
 [01:41:45] Maurice Cotterell:  
-Yes, there is. Wisdom comes to knowledge, and knowledge, once it's assimilated and brought together, gives us a clearer picture of what is required of us and the knowledge which we're talking about tonight. And Jesus simplified the message by saying, "Love God and love your neighbor." Once you've done that, you know you're ready for the next step of the journey. Now, of course, it's very difficult to love our neighbor, but once you've achieved that, you will be on the heavenly path, the narrow way, and you will be on your way to heaven. And if you can sit there this evening and say, "Well, you know, I don't love everybody in the world. You know, you love your own children more than other people's children," then you're not yet ready to go to heaven.
+Yes, there is. Wisdom comes through knowledge, and knowledge, once it's assimilated and brought together, gives us a clearer picture of what is required of us and the knowledge which we're talking about tonight. And Jesus simplified the message by saying, "Love God and love your neighbor." Once you've done that, you know you're ready for the next step of the journey. Now, of course, it's very difficult to love our neighbor, but once you've achieved that, you will be on the heavenly path, the narrow way, and you will be on your way to heaven. And if you can sit there this evening and say, "Well, you know, I don't love everybody in the world. You know, you love your own children more than other people's children," then you're not yet ready to go to heaven.
 
 [01:42:29] Art Bell:  
 I'm in trouble. No doubt about that. I knew that, and there just are not many. There aren't many. Maybe perhaps a few. I don't know. I mean, it seems by that measure, Maurice, that a very few souls indeed move on to heaven or at all.
@@ -809,7 +809,7 @@ You come down back as a poor person. People kick you around, and you start quest
 Yes.
 
 [02:05:30] Maurice Cotterell:  
-And your soul voltage starts to go up because you wouldn't kick somebody because you know how much he hurts. So in the next life, you come back rich again, and it's like this elevator going up and down, up and down, up and down. And we can never get to the hundredth floor to get to heaven. And if we were given the answers, it would be far too easy to get to heaven. And it's very very difficult to get to heaven. And this is why all this stuff's encoded, as we said earlier. It's only for those on the middle way who are spiritual. And as the philosopher, the Chinese philosopher Lao Tzu once commented, on hearing of the way, the way to heaven, the middle way, the best of men explore its length. Mediocre men pick it up and put it down, and fools, when they hear of the way, they laugh out loud. And if they didn't laugh, it wouldn't be the way. Now, this is what the main reason why it's secret. We can't have bad people getting to heaven, and this is why there is no memory from life to life. Maya is an ancient Sanskrit word which means illusion. Everything we see is illusion. We think our children belong to us when they're total strangers. For example, we think we have some power over others if we're rich, when in fact we do not even have power over ourselves. He who masters himself is master of himself and master of the world.
+And your soul voltage starts to go up because you wouldn't kick somebody because you know how much he hurts. So in the next life, you come back rich again, and it's like this elevator going up and up and down, up and down, up and down. And we can never get to the hundredth floor to get to heaven. And if we were given the answers, it would be far too easy to get to heaven. And it's very very difficult to get to heaven. And this is why all this stuff's encoded, as we said earlier. It's only for those on the middle way who are spiritual. And as the philosopher, the Chinese philosopher Lao Tzu once commented, on hearing of the way, the way to heaven, the middle way, the best of men explore its length. Mediocre men pick it up and put it down, and fools, when they hear of the way, they laugh out loud. And if they didn't laugh, it wouldn't be the way. Now, this is what the main reason why it's secret. We can't have bad people getting to heaven, and this is why there is no memory from life to life. Maya is an ancient Sanskrit word which means illusion. Everything we see is illusion. We think our children belong to us when they're total strangers. For example, we think we have some power over others if we're rich, when in fact we do not even have power over ourselves. He who masters himself is master of himself and master of the world.
 
 [02:06:48] Art Bell:  
 So, if we had knowledge, Maurice, from one life to the other, then the trip to heaven would be too easy.
@@ -904,7 +904,7 @@ Yes, to listen to this is jarring, actually, in a lot of ways. Quite jarring.
 And I- I don't. Again, Maurice, I almost, you know, I use the word religion very loosely here. But when I said, hasn't it become a religion for you? How could you understand all you have explained to us, believe it to be true, and not have it? Allow me the loose use of the word religion as your new religion, as your new entire belief system.
 
 [02:22:57] Maurice Cotterell:  
-Well, it could alienate some listeners because you know some people think we've got enough religions already. And in fact, what I'm actually doing is going back in time to the time of Moses and, as I say, Akhenaten, rather than having another branch of the same theistic tree.
+Well, it could alienate some listeners because you know some people think we've got enough religions already. And in fact, what I'm actually doing is going back in time to the time of Moses and, as I say, Akhenaten, rather than having another branch off the same theistic tree.
 
 [02:23:13] Art Bell:  
 Yes, but it does amount to a full belief system.
@@ -916,7 +916,7 @@ Oh, it certainly is a full belief system. And just going back to the caller, it 
 And Maurice, some people would get very angry.
 
 [02:24:00] Maurice Cotterell:  
-People get very angry, indeed, because they're not ready for the knowledge.
+Some people get very angry, indeed, because they're not ready for the knowledge.
 
 [02:24:03] Art Bell:  
 Well, or it conflicts with very specific knowledge they have and their entire belief system.

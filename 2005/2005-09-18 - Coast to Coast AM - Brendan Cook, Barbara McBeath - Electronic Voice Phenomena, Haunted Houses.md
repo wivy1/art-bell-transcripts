@@ -77,7 +77,7 @@ Yes, Blair.
 2001\. You mentioned about our sun no longer being pale yellow. You only mentioned it once, and it said it sort of turned white, white hot.
 
 [00:27:31] Art Bell:  
-Actually, not so much that I mentioned it, but we had a string of callers who began to observe that indeed the sun was not, or didn't have as much yellow content in it as they could remember. Now that could be due, I suppose, to a lot of things. But an awful lot of people did observe that it seemed whiter than it had been.
+Actually, not so much that I mentioned it, but we had a string of callers who began to observe that indeed the sun was not, or didn't have as much yellow content in it as they could remember. Now that could be due, I suppose, to a lot of things. But an awful lot of people did observe that, that it seemed whiter than it had been.
 
 [00:27:55] Caller 3 (Blair):  
 Well, just go out and look at the full moon now. It's sure a hell of a lot brighter than it was in the '60s, '70s, and '80s. I mean, that's one thing a lot of people are noticing when they're out of the city. The full moons they comment, you know, hey, look at the full moon. It's brighter. So we got some solar energy that's coming down. Wouldn't you think that this also adds a boost to whatever we decide we want to believe or focus on? It sort of gives us that extra solar boost for either good or bad.
@@ -824,7 +824,7 @@ We're going to start keeping documentation of the times of day, what the weather
 Whispered. Whispered. So they had an infrared light radiating from the camera, and that was anybody challenged that? Was that not, that was a whisper. Yes,
 
 [01:12:57] Barbara McBeath:  
-Yes, it was very whispery. But she, even though it was a whisper, she was loud.
+Yes, it was very whispery. But she, she, even though it was a whisper, she was loud.
 
 [01:13:04] Art Bell:  
 Why would it - why would a ghost, someone on the other side, whisper?
@@ -2027,7 +2027,7 @@ Exactly,
 And becomes unusable.
 
 [02:17:07] Brendan Cook:  
-And I think that's more into like a residual haunting kind of deal, where it's just something being played over and over.
+And I think that that's more into like a residual haunting kind of deal, where it's just something being played over and over.
 
 [02:17:14] Art Bell:  
 All right, a lot of people with questions. Wildcard line, you're on the air with GIS.

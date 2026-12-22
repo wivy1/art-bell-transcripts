@@ -1079,7 +1079,7 @@ It is off.
 Okay, excellent. Thank you. All right, it's midnight. You're on with Seth. Go ahead.
 
 [01:19:17] Caller 6 (Wade):  
-Hello, Art. How are you doing? This is Wade. Ham radio operators around the world are listening to you this evening, and I've got a question about the reason you need high powered transmitters to listen. The spacecraft that just did the Pluto flyby has a maximum output of 12 watts. 12 watts isn't a lot of power, and it's got about a 30 dB gain antenna. That's one, and the other one it is called long path, and the signal does skip around the world. And a lot of times, I've been unable to work stations pointing my beam type antenna directly at them, but been able to operate with them through the long path.
+Hello, Art. How are you doing? This is Wade. Ham radio operators around the world will listen to you this evening, and I've got a question about the reason you need high powered transmitters to listen. The spacecraft that just did the Pluto flyby has a maximum output of 12 watts. 12 watts isn't a lot of power, and it's got about a 30 dB gain antenna. That's one, and the other one it is called long path, and the signal does skip around the world. And a lot of times, I've been unable to work stations pointing my beam type antenna directly at them, but been able to operate with them through the long path.
 
 [01:19:53] Art Bell:  
 All right, opposite direction
@@ -1756,7 +1756,7 @@ No, absolutely not.
 No, no, no, not proven, not proven. Now you're on the wrong side of it, caller. Not proven, Seth.
 
 [02:03:38] Seth Shostak:  
-Yeah, no, no. The fact that you haven't found a signal doesn't prove that they are they're not doing that. It means you haven't found a signal. Right? Maybe you've been listening to the wrong part of the radio dial. Maybe you don't have enough sensitivity. Maybe you're pointing the antennas in the wrong direction. That's just to name three things you could be doing wrong, and there are many more. So the fact that you haven't found them yet, I you know, I wouldn't lose hope if this is something you hope for. I wouldn't give up just because you've looked at the you know one. This is what it comes down to. You've looked at one acre of Africa and decided, well, no megafauna in Africa because you didn't see any elephants in that one acre.
+Yeah, no, no. The fact that you haven't found a signal doesn't prove that they are they're not doing that. It means you haven't found a signal. Right? Maybe you've been listening to the wrong part of the radio dial. Maybe you don't have enough sensitivity. Maybe you've been pointing the antennas in the wrong direction. That's just to name three things you could be doing wrong, and there are many more. So the fact that you haven't found them yet, I you know, I wouldn't lose hope if this is something you hope for. I wouldn't give up just because you've looked at the you know one. This is what it comes down to. You've looked at one acre of Africa and decided, well, no megafauna in Africa because you didn't see any elephants in that one acre.
 
 [02:04:11] Art Bell:  
 I had more of a feeling that he was hoping you wouldn't find anything.

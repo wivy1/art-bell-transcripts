@@ -2636,7 +2636,7 @@ Boy, trying to listen at the Philadelphia station is really hit and miss.
 Yeah, from Michigan, I can imagine it would be.
 
 [03:07:43] Caller 20 (Haley):  
-Yeah, I'd like to emphasize what that one of your last callers said about the dualistic nature of creation. You know, we've positive and negative aspects, and human view of taking the negative bad and the positive good. That it takes two ends of the same stick. You know, to create this illusion that we perceive is reality. So he's right on the money that it's primarily what we hope to be the right case. There's also a people have a there's a left hand approach to God as well as a right hand approach. And I'm just wondering what your friend Harlot will have to say about her abilities with regard to this process you're talking about.
+Yeah, I'd like to emphasize what one of your last callers said about the dualistic nature of creation. You know, we've positive and negative aspects, and human view of taking the negative bad and the positive good. That it takes two ends of the same stick. You know, to create this illusion that we perceive is reality. So he's right on the money that it's primarily what we hope to be the right case. There's also a people have a there's a left hand approach to God as well as a right hand approach. And I'm just wondering what your friend Harlot will have to say about her abilities with regard to this process you're talking about.
 
 [03:08:36] Art Bell:  
 Well, as I was said to a caller I think yesterday, I now have somebody who has sent me a fax who claims that Harlot compared to her is a Girl Scout.
