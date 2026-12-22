@@ -641,7 +641,7 @@ So all is right. All is not right in China. All right, gentlemen, that's it. We'
 Will do, Art.
 
 [00:42:52] Art Bell:  
-Thank you, Whitley. Talk to you, I'm sure, with Anne next week.
+Thank you. Whitley, talk to you, I'm sure, with Anne next week.
 
 [00:42:56] Whitley Strieber:  
 Next week with Anne. That's right.
