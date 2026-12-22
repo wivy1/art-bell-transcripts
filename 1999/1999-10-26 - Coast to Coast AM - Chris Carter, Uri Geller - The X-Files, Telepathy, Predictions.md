@@ -91,7 +91,7 @@ Do you personally, underline personally, believe there is an ET presence on Eart
 Well, it's funny because I've never ever had an experience myself. I've never had an encounter, never seen a UFO. But I have some kind of instinctual sense that there is more, you know, to the world than meets the eye. And certainly, like even skeptics like Carl Sagan, believe that the odds are too great to discount it.
 
 [00:11:18] Art Bell:  
-You may have heard the beginning of the show just before you came on. I said two commercial airline pilots, heavies, you know, 747-type pilots in the southern tier of the U.S. have sighted a giant black triangle moving, and they said monstrous. Actually, I think that was a word they used. Traveling at an incredible speed, it's pretty hard to ignore those kind of reports.
+You may have heard the beginning of the show just before you came on. I said two commercial airline pilots, heavies, you know, 747-type pilots in the southern tier of the U.S. have sighted a giant black triangle moving, and they said monstrous. Actually, I think that was the word they used. Traveling at an incredible speed, it's pretty hard to ignore those kind of reports.
 
 [00:11:40] Chris Carter:  
 Every time I get on a commercial airliner, I ask the pilots if they've ever seen a UFO, and the flight attendants for that matter.
@@ -250,10 +250,10 @@ So they don't really take you on for the social side of preaching doom and gloom
 The critics, I think, have taken me on more than anyone. You know, they called the Millennium a relentlessly grim show, and
 
 [00:25:41] Art Bell:  
-Relentlessly grim. Yes, I describe the same way. But somehow, there's a big audience out there for relentlessly grim, isn't there?
+Relentlessly grim. Yes, I describe it the same way. But somehow, there's a big audience out there for relentlessly grim, isn't there?
 
 [00:25:54] Chris Carter:  
-Well, I mean, you know, no one wants. I mean, life is is too short to dwell on the grim. But you know, the Frank Black was a very romantic hero. I mean, he had the weight of the world on his shoulders and wanted to keep the world safe for his family. That's a very bright hero in a way. He just happened to speak in a very laconic and you know heavy voice, and so I think people took it as grim. When I took it as you know as the as Alice.
+Well, I mean, you know, no one wants. I mean, life is is too short to dwell on the grim. But you know, the Frank Black was a very romantic hero. I mean, he had the weight of the world on his shoulders and wanted to keep the world safe for his family. That's a very bright hero in a way. He just happened to speak in a very laconic and you know heavy voice, and so I think people took that as grim. When I took it as you know as the as Alice.
 
 [00:26:29] Art Bell:  
 Well, extinctions. Let's talk about extinctions. In fact, did you know that the latest theory among some very prestigious Israeli scientists is that the dinosaurs were not killed by a large rock that smashed us, but rather by an eruption of the sun that virtually sterilized everything on the planet, killed and sterilized everything on the planet. That's actually a somewhat mainstream notion now, and might account for a series of extinctions on the planet. And there are some people who believe that there was perhaps even ancient technology that is still present in some of the relics we see on Earth, the pyramids that are all over the Earth, and some strange stone arrangements that may have given a hint about all of this. And if we just knew how to read it, we might be able to prevent whatever may be coming. You've heard any of those rumblings?
@@ -1996,13 +1996,13 @@ Fantastic.
 Thank you.
 
 [02:30:33] Uri Geller:  
-Right. Art.
+Great. Art.
 
 [02:30:35] Art Bell:  
 Yes.
 
 [02:30:36] Uri Geller:  
-Your book. I allow me to mention my book again.
+Your book. Allow me to mention my book again.
 
 [02:30:39] Art Bell:  
 Yeah, I'm about to demand it actually.
@@ -2041,7 +2041,7 @@ That's wonderful. That's absolutely wonderful and appropriate with regard to the
 No, and I told you why because you know I have enough, and I came to the conclusion that enough is enough. And now I want to enjoy life and write and create. You know, besides writing nonfiction and fiction. You know, I my fourth novel is coming out in March of next year, and you can find all my novels on `Amazon.com`. I also write columns, and I mentioned to you an hour ago that I wrote a column about you in the London Times.
 
 [02:33:15] Art Bell:  
-Yeah, I want to read that. I really want to get a copy of. I haven't read that already.
+Yeah, I want to read that. I really want to get a copy of it. I haven't read that already.
 
 [02:33:19] Uri Geller:  
 I either we email it to you or just tell your people to get onto the Times's website, right? And put your name in the search engine, and it'll bring up the column. So and you know that's a very prestigious paper. It's the equivalent to, for instance, to the New York Times.
