@@ -31,7 +31,7 @@ Right, everybody, listen very carefully. The numbers are a little different on t
 To talk with Art Bell, call the Wildcard Line at 1-775-727-1295. The first time caller line is 1-775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903.
 
 [00:23:42] Art Bell:  
-Keep your eyes on the skies. Good morning from the high desert. This is Coast to Coast AM. And so it begins. East of the Rockies, you are on the air. How you doing?
+Keep your eyes on the skies. Good morning from the high desert. This is Coast to Coast AM. And so it begins. East of the Rockies, you are on the air. How are you doing?
 
 [00:24:13] Caller 1 (George):  
 I'm doing just fine.
@@ -103,7 +103,13 @@ All right. If you listened very carefully last night, Ed Dames told you that he 
 Right. So he just said these things just kind of come to him, in other words, and he tries to understand.
 
 [00:29:30] Art Bell:  
-Well, yes. Again, it probably is related to something quantum. We don't know. It's occurring at the speed of thought, not light. The speed of thought, and that apparently is instantaneous. So Ed Dames own words last night, he does not understand the medium that he does this through. Only how to do it, and he has refined the method of doing remote viewing. Certainly, since he was in the CIA program. Wildcard line, you are on the air. Hello. Hello.
+Well, yes. Again, it probably is related to something quantum. We don't know. It's occurring at the speed of thought, not light. The speed of thought, and that apparently is instantaneous. So Ed Dames own words last night, he does not understand the medium that he does this through. Only how to do it, and he has refined the method of doing remote viewing. Certainly, since he was in the CIA program. Wildcard line, you are on the air.
+
+[00:30:01] Caller 4:  
+Hello.
+
+[00:30:02] Art Bell:  
+Hello?
 
 [00:30:03] Caller 4:  
 Hello.
@@ -112,7 +118,7 @@ Hello.
 Yes.
 
 [00:30:05] Caller 4:  
-All right.
+Art?
 
 [00:30:05] Art Bell:  
 That would be me, yes.
@@ -346,7 +352,7 @@ I have a. Well, I have a story, and I have a question about gold.
 Do you?
 
 [00:38:55] Caller 9:  
-Yes. When it's buried in the ground, a clayey kind of soil.
+Yes. When it's buried in the ground, it's a clay kind of soil.
 
 [00:39:01] Art Bell:  
 Yes.
