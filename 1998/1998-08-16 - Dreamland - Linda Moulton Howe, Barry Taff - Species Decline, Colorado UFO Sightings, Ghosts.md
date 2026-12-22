@@ -335,7 +335,7 @@ Sure.
 But what happened was I was in, I think I was in upper division college, and I heard about Dr. Thelma Moss at UCLA and tried to get hold of her. Initially, I couldn't, but I met one of her.
 
 [00:40:23] Art Bell:  
-What age were you then?
+What age were you, now?
 
 [00:40:24] Barry Taff:  
 I was twenty, I think twenty-one.
@@ -584,7 +584,7 @@ And you know, go to any psychiatric journal; it's full of people who claim they'
 Well, here is, in my opinion, the $64 million question, or maybe with inflation, billion now, and that is, do we continue to exist after physical death, and in what form?
 
 [01:09:22] Barry Taff:  
-Right. I think that's the probably the greatest single question facing the human condition.
+Right. I think that's probably the greatest single question facing the human condition.
 
 [01:09:27] Art Bell:  
 Right. But with your area of investigation, you'd be better qualified to answer it than many, most.
@@ -704,7 +704,7 @@ Go ahead.
 You saw this with the owners.
 
 [01:20:50] Barry Taff:  
-Oh yeah. And at one point, we're standing in a pantry, and thousands of coins appeared from nowhere and started raining down from the ceiling.
+Oh yeah. And at one point, we were standing in a pantry, and thousands of coins appeared from nowhere and started raining down from the ceiling.
 
 [01:20:59] Art Bell:  
 What?
@@ -947,7 +947,7 @@ I was going to have a question for Dr. Taff, but just may I support some comment
 It went somewhere, yes.
 
 [01:46:33] Caller 2 (Bill):  
-And I had to believe that was her. You know, how else could you explain it? I don't.
+And I had to believe that was her. You know, how else could you explain it? I don't know.
 
 [01:46:37] Art Bell:  
 Well, I'll give you one story that I can't erase from my mind. That was told to me recently. It was a caller, I think, or a faxer. But this person was with a relative, like you were, when they died. And in a sort of loving final gesture, as that dying moment came, my caller threw their body over the body of the person who was at the moment of death. And they felt the person or the person's spirit pass right through them.
@@ -1151,7 +1151,7 @@ All right. Well, doctor, let me back that up with something else regarding Nativ
 It's not that uncommon, actually. I've heard many stories over the years of people, not quite identical to what this man described, but similar in that they've had on Native American, you know, grounds where they've had run-ins with something that you know really unnerved them. Sometimes glowing apparitions, sometimes you know embodied, full-bodied apparitions, sometimes faces. And the problem is, it's really hard to know what it is you're dealing with because it's a subjective experience. You know, you don't have a camera. There aren't a whole bunch of people observing the same thing at the same time. So we're left with: Is it the environment that's affecting you, or is it some force in the environment that's trying to subtly communicate with you. You know, no one knows. This is a real hard thing to pin down.
 
 [02:11:23] Art Bell:  
-This is a question that I frequently ask people like yourself. Do you anticipate, doctor, that number one during our lifetimes, this question about life after death will be settled? You think that's possible?
+This is a question that I frequently ask people like yourself. Do you anticipate, doctor, that number one during our lifetimes, this question about life after death will be settled? Do you think that's possible?
 
 [02:11:40] Barry Taff:  
 No, unquestionably not. No, I think it's going to be. And I'll tell you that I wouldn't be surprised that if there are breakthroughs in this area, which is you know problematic at best, but if there were real breakthroughs, that information would probably be withheld or disseminated over a long period of time because it would be very shocking to a lot of people. One way or the other, it's the same thing. Regarding if, let's say, the whole catalog is regarding the UFO phenomena was dumped in you know people's laps. I think it would be extremely destabilizing.
@@ -1226,7 +1226,7 @@ Probably five.
 Five.
 
 [02:16:19] Barry Taff:  
-The only reason is that I should preface this or clarify it. It's real rare to be in these environments when the phenomenon transpires. Most of the time, you go out, you interview the people, you do some background checking and questioning, and that's it. It's very uncommon to be there when the phenomenon occurs. Again, like being at an airport when a plane crashes, it's just it's like astronomical. So we go in expecting nothing, and most of the time nothing happens. That doesn't mean there's nothing there. Doesn't mean something is there. Just that we are not present with sufficient frequency to encounter the phenomena.
+The only reason is that I should preface this or clarify it. It's real rare to be in these environments when the phenomenon transpires. Most of the time, you go out, you interview the people, you do some background checking and questioning, and that's it. It's very uncommon to be there when the phenomenon occurs. Again, like being at an airport when a plane crashes, it's just it's like astronomical. So we go in expecting nothing, and most of the time nothing happens. That doesn't mean there's nothing there. Doesn't mean something is there. It's just that we are not present with sufficient frequency to encounter the phenomena.
 
 [02:16:53] Art Bell:  
 Well, of course, followers of most mainstream religions, particularly at least in the West, would really bristle at even the mention of the possibility of animals having souls. And I'm not sure if you're aware, but there was a study done by a doctor. I had it posted on my website. Way back in the late 1800s, it was a good, sound scientific a study of people who were measured, actually put on scales at the moment of death, and at the exact instant of death, they lost three quarters of one ounce. Now they did the same experiment with animals and noted no change. Now, of course, in 1998, you could never, in a gazillion years, do this kind of a an experiment, controlled experiment. I don't think you could politically get away with it. But there was that one well-documented experiment. I posted it up on the website. It had been myth, and then I finally found it. That would imply that there's a an actual weight involved in whatever leaves us at the moment of death.
@@ -1382,7 +1382,7 @@ Astounding. But I don't think these pale by comparison. You see, my attitude is 
 Would not be governable. Right,
 
 [02:40:29] Barry Taff:  
-And they the one they would not write checks every April 15 because they wouldn't care. We're not the supreme rulers on this world. Why are they going to look up to the government and pay them their money every year?
+And they the one they would not write checks every April 15 because they wouldn't care. If we're not the supreme rulers on this world. Why are they going to look up to the government and pay them their money every year?
 
 [02:40:43] Art Bell:  
 Boy, are you right about that.
