@@ -1908,10 +1908,10 @@ I haven't heard about this one. Is this a for a hotspot in South America?
 Well, there's spot. There are hotspots all over the place. Have you been to the Andes though to observe?
 
 [02:34:33] Guillermo Gonzalez:  
-Yeah, yeah, beautiful place.
+Yeah, yeah.
 
 [02:34:35] Art Bell:  
-And what is it you were observing in the Andes?
+Beautiful place. And what is it you were observing in the Andes?
 
 [02:34:38] Guillermo Gonzalez:  
 Oh, I was using a large telescope, a four meter telescope, to observe stars and globular clusters.

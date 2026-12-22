@@ -859,7 +859,7 @@ And so it got this. The company got this myth around it that maybe it was alien 
 Well, it's so new and so revolutionary that I understand how people could believe that, but pretty good bit I would say. So in other words, the rumor was true in the sense that you generated.
 
 [01:15:42] Bonnie Crystal:  
-Well, you know, it was funny because the very first day we put up this trade show booth, we call it, or an exhibit. Although it was nothing like anyone had seen before, people didn't want to come in. They would walk by and it would say restricted area, you know, Area 51. And they go, well, you know, this is Las Vegas. Maybe this really is restricted. And so they didn't go in. Then a few people came up and started asking about it. And the next day there was a line, a half a mile long to get into it.
+Well, you know, it was funny because the very first day we put up this trade show booth, we call it, or an exhibit. Although it was nothing like anyone had seen before, people didn't want to come in. They would walk by and it would say restricted area, you know, Area 51. And they'd go, well, you know, this is Las Vegas. Maybe this really is restricted. And so they didn't go in. Then a few people came up and started asking about it. And the next day there was a line, a half a mile long to get into it.
 
 [01:16:14] Art Bell:  
 Really? All right. Tell me a little bit about the reality of Telegen. You're producing these flat panel displays. What's the difference? Why is what your company is producing or invented? I guess you're not producing yet, but invented. Why is it revolutionary? How is it different from, I don't know, the monitor I have in front of me, or my laptop, or whatever? How is it different?

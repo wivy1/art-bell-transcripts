@@ -1580,7 +1580,7 @@ Maybe 30% of the time, we might see a spike in the EMF detector when an EVP appe
 Okay.
 
 [01:39:11] Barbara McBeath:  
-Also, Roger wears a regular compass. We went and bought a compass that in a sports store that hikers use to put on their watch bands.
+Also, Roger wears a regular compass. We went and bought a compass in a sports store that hikers use to put on their watch bands.
 
 [01:39:21] Art Bell:  
 Oh, how interesting!
@@ -2213,7 +2213,7 @@ Hello.
 Yes, sir.
 
 [02:05:36] Caller 15 (Randy):  
-Yeah, a couple of questions, real quick. Have y'all ever recorded voices in the normal octave of people that y'all didn't hear at the time? Now, like normal speaking voices.
+Yeah, a couple of questions, real quick. Have y'all ever recorded voices in the normal octave of people that y'all didn't hear at the time? You know, like normal speaking voices?
 
 [02:05:52] Brendan Cook:  
 Yeah, we have. And that's interesting because a lot of this doesn't is not audible at the time. There are times when we do hear it at the time, but that's extremely rare. But yes, we have recorded them in the regular human speech sound.
