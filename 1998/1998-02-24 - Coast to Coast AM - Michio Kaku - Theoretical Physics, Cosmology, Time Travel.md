@@ -449,7 +449,7 @@ To orbit the sun, right?
 So we would have a lot of difficulty finding negative matter in the universe. However, once we have rocket ships that can then start to look what's out there, and we have huge replacements for the Hubble Space Telescope, which are coming, by the way, there's a replacement for the Hubble Space Telescope coming up in a few years.
 
 [00:35:42] Art Bell:  
-Can, by the way, can the Hubble Space Telescope? I've really wanted to ask this. I read the book part to you here. Can it look to the edge of everything? Is there a place the Hubble Telescope can look where they can no longer see any stars?
+Can, by the way, can the Hubble Space Telescope? I really wanted to ask this. I read the book part to you here. Can it look to the edge of everything? Is there a place the Hubble Telescope can look where they can no longer see any stars?
 
 [00:36:00] Michio Kaku:  
 The Hubble Space Telescope is almost at the point where you can look at the edge of the universe. The Hubble Space Telescope can look about a billion light years, a few billion light years into space.
@@ -488,7 +488,7 @@ Well, the experimental data that we have, okay, would take us to a few seconds a
 Yes.
 
 [00:38:09] Michio Kaku:  
-And we see this background radiation, which is the afterglow of the explosion. We've measured the afterglow, and by calculating how much afterglow there is, we can calculate the physics down to a few seconds after the Big Bang, when the universe is perhaps maybe the size of a bowling ball. Okay, when you get smaller than a bowling ball, then you start to have you have to invoke the unified field theory, which is what I work on. Okay, and we think that perhaps even smaller than a quark was a string, was very very tiny string, and the string existed in you know ten dimensional hyperspace. So the universe was much smaller than a bowling ball, much smaller than an apple, was basically the size of a string, which was, you know even smaller than a quark.
+And we see this background radiation, which is the afterglow of the explosion. We've measured the afterglow, and by calculating how much afterglow there is, we can calculate the physics down to a few seconds after the Big Bang, when the universe is perhaps maybe the size of a bowling ball. Okay, when you get smaller than a bowling ball, then you start to have you have to invoke the unified field theory, which is what I work on. Okay, and we think that perhaps even smaller than a quark was a string, a very very tiny string, and the string existed in you know ten dimensional hyperspace. So the universe was much smaller than a bowling ball, much smaller than an apple, was basically the size of a string, which was, you know even smaller than a quark.
 
 [00:38:54] Art Bell:  
 Well then, professor, why are there not more Big Bangs?
