@@ -238,7 +238,7 @@ So I'm looking at this thing and I'm thinking, okay, maybe I'm just seeing an ou
 Yeah, we don't have a lot of time here, sir.
 
 [00:27:45] Caller 7:  
-Okay, so he pulled it up on the website, and it was exactly what I described to him.
+Okay, so he pulled it up on the website, and it was exactly what I had described to him.
 
 [00:27:51] Art Bell:  
 A reptilian.
@@ -250,7 +250,7 @@ Yeah, and it was called Reptilian, is what they call him.
 Okay, well, now how can you not believe once you've seen with your own eyes?
 
 [00:28:01] Caller 7:  
-I do believe because I've been researching it and watching for ten years and videotaping. Yeah, and I do have videotape of UFO activity in that area.
+I do believe because I've been researching it and watching for ten years and videotaping. Yes, and I do have videotape of UFO activity in that area.
 
 [00:28:13] Art Bell:  
 Okay, well then the answer is you do believe, and there's nothing like seeing something with your own eyes, as the song said. Don't let anybody tell you what you haven't seen, and they will try. Believe me, they will try any excuse. You know, you've you had a little too much of this or that, as I sort of jokingly mentioned to him, or anything else they might suggest. You know, the moon was bright, the moon was full. You had an illusion. Anything except you saw something from somewhere else. Wild card line, you're on the air.
@@ -262,7 +262,7 @@ Hello, this is John from New York.
 Yes, John.
 
 [00:28:53] Caller 8 (John):  
-Okay, so I have a question. Why you and your former wife, when the UFO flew over? I know exactly the exact the where you were, but I think it was your house. Why didn't you and your wife grab a camera, try to get?
+Okay, so I have a question. Why you and your former wife, when the UFO flew over? I know exactly the exact the where you were, but I think it was your house. Why didn't you and your wife grab a camera and try to get?
 
 [00:29:07] Art Bell:  
 No, sir. We were on the way back. If you remember the story, we were on the way back from Las Vegas. We were about I can estimate for you about a quarter or a half mile away from our home when we stopped the car and saw it. So we were in a vehicle pulled over to the side of the road. We were not at home. Otherwise, I promise you, I would have been running for a camera.
@@ -459,7 +459,7 @@ Right, Evelyn. Can I ask you this? Is it this increase in evil that we're talkin
 There's a real fight against light and darkness going on.
 
 [00:43:39] Art Bell:  
-Is there Lucifer? Is there really an entity that is promoting evil on Earth?
+Is there a Lucifer? Is there really an entity that is promoting evil on Earth?
 
 [00:43:45] Evelyn Paglini:  
 Yes, yes, there is. Always has been, but because of the shifting in consciousness, because of our level of awareness being expanding and our capabilities, our psi abilities being enhanced, now the dark forces are in for the fight, and the fight is not only for the Earth and for our souls, and so yeah, there will be an increase in evil and carnage around the world.
@@ -1287,7 +1287,7 @@ Oh, definitely. In fact, I have a class up there called Mirror Magic that is abs
 All right, here comes Wade in Kentucky. You're on with Evelyn Paglini.
 
 [01:58:18] Caller 14 (Wade):  
-Oh, hi, Art. Hi, Evelyn. How y'all doing tonight?
+Oh, hi, Art. Hi, Evelyn. How are y'all doing tonight?
 
 [01:58:20] Evelyn Paglini:  
 Hi.
