@@ -505,7 +505,7 @@ Take care. Don't run for office. So China, but that's a pretty good prediction, 
 Yeah, he just took my prediction almost. I'm going to go ahead.
 
 [00:49:29] Art Bell:  
-That took your prediction?
+That man took your prediction?
 
 [00:49:31] Caller 8:  
 Almost. I'm going to go a step further.
@@ -1558,7 +1558,7 @@ Yeah, I saw it the first time in November.
 Amazing, huh?
 
 [01:41:31] Caller 23 (Sarah Jane Lee):  
-Yes. And so, for that, my projection is that there'll be increasing international cooperation between the United States and Russia. Okay. And will help to mitigate the situation between Pakistan and India.
+Yes. And look forward to that. My projection is that there'll be increasing international cooperation between the United States and Russia. Okay. And will help to mitigate the situation between Pakistan and India.
 
 [01:41:52] Art Bell:  
 Do you think that Russia and the U.S. have the power to virtually tell them they will not go to war?
@@ -2449,7 +2449,7 @@ You were troubled to get?
 No, no. I got some time. You know, a lot of redialing. You know?
 
 [02:32:49] Art Bell:  
-Oh, oh, it was troubled to get there. I see.
+Oh, oh, it was troubled to get through. I see.
 
 [02:32:51] Caller 36:  
 Yeah, but the prediction I have is I think we're going to see a lot of strides made in the cloning area. I don't know how you are with the scientific thing, but you know some people may think that the religious people may believe that it's not meant for us to mess with nature. But
@@ -2626,7 +2626,7 @@ Good morning, Art.
 Good morning, sir.
 
 [02:37:54] Caller 38 (Blue Moon Rising):  
-Sir, to speak with you.
+Pleasure to speak with you.
 
 [02:37:55] Art Bell:  
 And with you, where are you?
