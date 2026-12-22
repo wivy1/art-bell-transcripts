@@ -1093,7 +1093,7 @@ I understand. I think it's a good idea.
 Thank you.
 
 [02:32:56] Caller 8 (Derek):  
-I have two questions for John. First one is: What is the most long-reaching or the furthest-out prediction that you have that you're comfortable talking about?
+I have two questions for John. The first one is: What is the most long-reaching or the furthest-out prediction that you have that you're comfortable talking about?
 
 [02:33:12] John Hogue:  
 Wow, let's see. Wow. Well, yes, the five evolutions of human politics that will expand the next thousand years. The...

@@ -1321,7 +1321,7 @@ Just basically a cover-up for lethargy or to just sit there like a little baby b
 Very much.
 
 [01:25:42] Patrick Quirk:  
-When we help from the head, everything is descriptive. It's not normative. It's like a clinician looking at the world and determining what the parameters of acceptable modality are. And if you don't follow that, then my goodness, there's something wrong with you, and either get out or get with the program. When we look at the patience within ourself through the heart, then we have to understand that what we're doing is because we love doing it, because we feel a love for someone, and then we kind of remember that they're not feeling well, and as they're not feeling well, well, sometimes we can make a few allowances, and we begin to understand something: that mirror that we see in them is actually something that we're doing that we're not aware of.
+When we help from the head, everything is descriptive. It's not normative. It's like a clinician looking at the world and determining what the parameters of acceptable modality are. And if you don't follow that, then my goodness, there's something wrong with you, and either get out or get with the program. When we look at the patience within ourself through the heart, then we have to understand that what we're doing is because we love doing it, because we feel a love for someone, and then we kind of remember that they're not feeling well, and as they're not feeling well, well, sometimes we can make a few allowances, and we begin to understand something: that that mirror that we see in them is actually something that we're doing that we're not aware of.
 
 And visualize a circle of life around you, and your peripheral vision is 180 degrees. Anything on the positive quadrant that you can see, we can work with and we can understand because we deal with that on a daily basis. But the things behind us, the other 180 degrees, are things we can't see unless somebody else shows them to us. So in regard to that, when people get us upset, when they get us angry, they're basically just showing us something we couldn't see without them. And when you keep that in the front of your mind, chances are that your latitude of longevity in this area of patience will begin to grow. Because everyone comes to us with a wonderful message, and it's a message of hope, a message of peace, a message of love. Because that message is all about us. And when we can see that, then everybody becomes equal, and everybody becomes our relation. And we know that what we're doing has a purpose.
 
@@ -1689,7 +1689,7 @@ Speaking Wind, you're good for another hour?
 Sure am, Art.
 
 [01:51:49] Art Bell:  
-Good to your name. All right. Stay right there. We'll break here at the top of the hour, and in some markets, we will continue. By the way, again reminding radio stations and listeners, we now pre-feed Coast to Coast AM three hours earlier, beginning at 7 p.m. Pacific time. You might let your radio station know about that.
+Good to your name. All right. Stay right there. We'll break here at the top of the hour, and in some markets, we will continue. By the way, again reminding radio stations and listeners, we now pre-feed Coast to Coast AM three hours earlier, beginning at 7 o'clock p.m. Pacific time. You might let your radio station know about that.
 
 [01:52:28] Art Bell:  
 Back now to Speaking Wind and the young lady in Redding, where the ground is shaking and the Redding ripple is moving a bit. Welcome back. Please continue.
@@ -1911,7 +1911,7 @@ Yes.
 That type of dream.
 
 [02:09:11] Patrick Quirk:  
-It is not a dimension beyond sight and sound, as in The Twilight Zone. What you are actually looking at, apparently, you've been doing a lot of internalizing and thought processes about the reality of time, the concept of time, and the riff is really your ability to break beyond the time barrier and realize that it's all in the present. If we just let go of the blinders that we have, and yes, there are many people working this issue right now, working - a lot of prayer, a lot of meditation, a lot of speaking, to remind people that time is as fixed as a proof in science. You know, and think about a proof in science. 500 years ago, it was scientific fact that the Earth was flat, and everything revolved around the Earth, the Sun, the solar system, and whatnot. It's amazing how scientific fact changes with time.
+It is not a dimension beyond sight and sound, as in The Twilight Zone. What you were actually looking at, apparently, you've been doing a lot of internalizing and thought processes about the reality of time, the concept of time, and the riff is really your ability to break beyond the time barrier and realize that it's all in the present. If we just let go of the blinders that we have, and yes, there are many people working this issue right now, working - a lot of prayer, a lot of meditation, a lot of speaking, to remind people that time is as fixed as a proof in science. You know, and think about a proof in science. 500 years ago, it was scientific fact that the Earth was flat, and everything revolved around the Earth, the Sun, the solar system, and whatnot. It's amazing how scientific fact changes with time.
 
 [02:10:15] Art Bell:  
 Isn't it?
