@@ -794,7 +794,7 @@ Now, twinkling stars. Yeah, some people could maybe mistake them for UFOs. This 
 There's one little problem here, Kenny. If it was a twinkling of stars, then police departments all over the United States with clear skies should have been inundated with similar twinkling star calls.
 
 [00:41:10] Kenny Young:  
-Well, yeah, yeah. The inference, I guess, the theory goes that the there's a refraction of the atmosphere the light is being refracted through the atmosphere a certain way to cause certain colors. In fact there's a case here from this area. I was actually in Clermont County traveling with a researcher Charles Stewart.
+Well, yeah, yeah. The inference is, I guess, the theory goes that the there's a refraction of the atmosphere the light is being refracted through the atmosphere a certain way to cause certain colors. In fact there's a case here from this area. I was actually in Clermont County traveling with a researcher Charles Stewart.
 
 [00:41:34] Art Bell:  
 All right, listen, we're you can pick up on that story as we get back. Okay. But I'm sorry, twinkling in a certain way with the atmosphere just above Trumbull County.
@@ -3749,7 +3749,7 @@ North Carolina.
 Yes.
 
 [02:31:32] Art Bell:  
-Well, you don't say hello out there anyway. Say hey.
+Well, you don't say hello out there anyway. You say hey.
 
 [02:31:34] Caller 9:  
 Hey. I was just listening to the show. I listen from the net, and I think the video stream is very cool.
