@@ -866,7 +866,7 @@ All right. All right. Play it. Just play it first without telling us.
 Okay. Here goes.
 
 [01:13:46] Art Bell:  
-See what we've got here. So far, nothing. Diana. Oh my goodness! That came across okay. It came across. Yeah.
+Let's see what we've got here. So far, nothing. Diana. Oh my goodness! That came across okay. It came across. Yeah.
 
 [01:14:08] Caller 6 (Sandy):  
 It's got kind of a long trail at the beginning. It's been put onto another tape from the original.

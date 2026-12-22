@@ -550,7 +550,7 @@ Okay, great.
 And when you have more time, you can come back and see me. But forever, you have immortalized for me this program in this song.
 
 [00:56:00] Crystal Gayle:  
-Oh, that's real sweet for you to say that.
+Oh, well, that's so sweet for you to say that.
 
 [00:56:02] Art Bell:  
 Thank you, and I'm going to play it again right now.
@@ -2110,7 +2110,7 @@ Hi there. Where are you?
 I'm in Idaho right now.
 
 [02:36:06] Art Bell:  
-Idaho. Okay. And you're first time caller.
+Idaho. Okay. And you're a first-time caller?
 
 [02:36:08] Caller 32 (Becky):  
 Yes, I am.
