@@ -240,7 +240,7 @@ Right, they had calls from other neighbors that there was explosion in the neigh
 Got it.
 
 [00:35:56] Caller 6 (Paul):  
-And we went back to bed, and I thought everything's fine. I don't know where this flash came from. So the next day before I went to work, I went down the driveway and an elderly lady next door to us. She opened the window and she said, "Paul, she goes, your house exploded last night." She said there was such an unusual flash coming out of your house, and I said, "You know, we seen it too." She said, "Well, we seen it and it lit up her house." And she said the house exploded also, and there was not a thing wrong. I have no idea what really happened in there, but there was a tremendous flash inside this house.
+And we went back to bed, and I thought everything's fine. I don't know where this flash came from. So the next day before I went to work, I went down the driveway and an elderly lady next door to us. She opened the window and she said, "Paul, she goes, your house exploded last night." She said there was such an unusual flash coming out of your house, and I said, "You know, we've seen it too." She said, "Well, we've seen it and it lit up her house." And she said the house exploded also, and there was not a thing wrong. I have no idea what really happened in there, but there was this tremendous flash inside this house.
 
 [00:36:36] Art Bell:  
 Got it. That is same story. Yeah, I've got it, Paul. That is an amazing story. I have no idea what that could have been? I'm sitting here actually trying to consider what that might have been. That's really, really a strange one. Wow. Fourth wild card line from New York. You're on the air.

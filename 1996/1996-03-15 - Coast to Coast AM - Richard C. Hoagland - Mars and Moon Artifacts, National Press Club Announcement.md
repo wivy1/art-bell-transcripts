@@ -1630,7 +1630,7 @@ But how do you know that on March 21st you're not going to be going to a place w
 Well, Faint heart never won fair maiden.
 
 [02:06:40] Art Bell:  
-All right, look, I want to take a couple calls. A lot of people want to talk to you. It's only fair. East of the Rockies, you're on the air with Richard C. Hoagland. Hello.
+All right, look, I want to take a couple calls. A lot of people want to talk to you. It's only fair. East of the Rockies, you're on the air with Richard Hoagland. Hello.
 
 [02:06:46] Caller 1:  
 How you doing, sir?
@@ -2016,7 +2016,7 @@ I understand.
 Why getting people to sign on your web page and see this data, to spread it around. By all means, copy what's on Art Bell's board from us and give it to every billboard, every electronic news service, every place you can send it. Send it and call C-SPAN.
 
 [02:22:24] Art Bell:  
-All right, west of the Rockies, your turn with Richard C. Hoagland. Where are you, please?
+All right, west of the Rockies, your turn with Richard Hoagland. Where are you, please?
 
 [02:22:29] Caller 7:  
 I'm in Longview, Washington.

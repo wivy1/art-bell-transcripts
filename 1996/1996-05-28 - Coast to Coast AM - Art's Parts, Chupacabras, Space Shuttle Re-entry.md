@@ -858,7 +858,7 @@ All right. Thanks, Art.
 You're welcome, sir. Take care. West of the Rockies, you're on the air. Hi.
 
 [00:59:48] Caller 16:  
-Hey, Art. How you doing?
+Hey, Art. How are you doing?
 
 [00:59:49] Art Bell:  
 Okay. Where are you?
@@ -1622,7 +1622,7 @@ You haven't played that Art Bell song in a long time. We hear that tonight.
 That's true. I haven't, have I? I'll see what I can do. Where are you?
 
 [01:36:15] Caller 27:  
-In Nebraska.
+I'm in Nebraska.
 
 [01:36:16] Art Bell:  
 Nebraska. All right, sir. Thank you. I'll see what I can do. Guy wrote the art. I like the new Chupa song myself. But I'll see if I can get to that west of the Rockies. You're on the air. Hi.
@@ -2220,7 +2220,7 @@ We have we have totally annihilated our our own beliefs and our values and and t
 All right, where are you calling from, sir?
 
 [02:00:50] Caller 36 (Art):  
-I'm from St. Louis, sir.
+I'm from St. Louis, Missouri.
 
 [02:00:52] Art Bell:  
 St. Louis. All right, you're a little hard to hear. You're way down in the mud there. Well, that's a good question. What has happened to to America and to our values? And a lot of things have happened, haven't they? We now have a president who is able to politically co-opt just about every issue that Bob Dole might bring up. And about the only way that I think Mr. Clinton is going to lose the election is if he does it to himself. Do you understand what I mean? He's got to lose the election. The election is his to lose. Even with Whitewater, they will keep it at bay at least until the election. I guarantee. I guarantee. And barring a miracle, Mr. Clinton's going to be reelected. Simple as that. That's what I believe. I wish I didn't believe it, but I do. And so I guess that's one of the reasons, aside from yesterday's news, that I am just sort of disenchanted with politics altogether. Not excited yet this year. Maybe I will be. Maybe I will be. Maybe something will come along and make it make it exciting, but it's not there now. Good morning, east of the Rockies. You're on the air.

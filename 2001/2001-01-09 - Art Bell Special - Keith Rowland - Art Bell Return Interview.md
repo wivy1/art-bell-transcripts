@@ -86,7 +86,7 @@ You got it. Uh-huh. Well, that's great. I also know you've been working on a rad
 Well, we've been working on that for five years, actually five years, and we finally have the CP, which is a construction permit. We are applying to raise the tower higher than it is right now. That'll be resolved very shortly, and then we're going to put it on the air. It's 95.1 KNYE here in Pahrump, and it will be an all-talk station. And one of the things that my contract provides for is that I will receive Premiere product. That means Rush and Laura, and oh, I don't know, Mike Reagan, and that guy who does all those parodies of me, Phil Hendrie, Phil Hendrie, and of course my program. So we're going to bring talk radio to the Pahrump Valley.
 
 [00:05:16] Keith Rowland:  
-Well, there was a lot of speculation before an announcement that you were coming back, that people thought KNYE was your way to get back on the air, and everybody thought that that was your way back in. But tell us a little bit about that.
+Well, there was a lot of speculation before an announcement that you were coming back, that people thought that KNYE was your way to get back on the air, and everybody thought that that was your way back in. But tell us a little bit about that.
 
 [00:05:29] Art Bell:  
 No, that really wasn't it. For some reason, the audience out there, when they heard that we were about to get the license, grasped that and suggested to themselves that it would be a way I'd be back on the air. But no, we simply allowed that rumor to live. We didn't reach out and squash it because it served to mask what was really going on, which was negotiation to return to Coast to Coast AM.

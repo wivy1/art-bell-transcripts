@@ -412,7 +412,7 @@ Here in California, we wake up one morning, the legislatures give themselves gig
 And if it's going to have to come to this, Art, if you knew me, I'm not even the type of person that would even believe in this. My husband would die if you know I'm sitting here talking to you on the phone right now. But in my heart, I know that we have. It's going to take something this drastic to wake up America and to actually get the media focused on some of the issues that they just refuse to report. And I think it's not going to take anything less than what Linda Thompson wants to do. Anything else? Other groups have done it during the '60s. We had the war protests, thousands, hundreds of thousands of people.
 
 [00:20:56] Art Bell:  
-Ma'am, we had civil disobedience. We weren't lynching Congress people. I've got to run. I'm at the bottom of the hour. Thank you very much for the call. And you sounded like a very nice lady, but you're wrong. I'm sorry, you're wrong. We could lose it all. Be careful what you wish for.
+Ma'am, we had civil disobedience. We weren't lynching Congress people. I've got to run. I'm at the bottom of the hour. Thank you very much for the call. And you sound like a very nice lady, but you're wrong. I'm sorry, you're wrong. We could lose it all. Be careful what you wish for.
 
 [00:22:55] Art Bell:  
 For the next 30 minutes, we continue to hold that toll-free line open for Phoenix only. Repeat, Phoenix only at 1-800-618-255. Celebrating KFYI, picking up the. Actually, they're carrying the entire show.
@@ -533,7 +533,7 @@ Well, I'd be glad to read it.
 I hope you do, and I hope that you get the word out because otherwise, what Linda Thompson has done is she's provided a lot of people with ears open looking for a solution.
 
 [00:28:50] Art Bell:  
-Yeah. Well, it's bad solution. It's either stupid or dangerous or both. Thank you very much for the call. So I asked my feeling on it. If Linda Thompson were here, I'd tell her myself, and I did when she was here. Stupid or dangerous? I'm not sure which. Both maybe. If it's carried through, it's dangerous. Announcing it ahead of time is stupid. Except that it has promoted a very large controversy, of course.
+Yeah. Well, it's bad solution. It's either stupid or dangerous or both. Thank you very much for the call. So that's my feeling on it. If Linda Thompson were here, I'd tell her myself, and I did when she was here. Stupid or dangerous? I'm not sure which. Both maybe. If it's carried through, it's dangerous. Announcing it ahead of time is stupid. Except that it has promoted a very large controversy, of course.
 
 Postal workers. Let me see. Postal Service, IRS developing national identity cards. Clinton may give okay.
 
@@ -2766,7 +2766,7 @@ Is this Art?
 It is, yes.
 
 [02:04:58] Caller 38:  
-Okay, let me give my radio away from my head, there.
+Okay, let me get my radio away from my head, there.
 
 [02:05:01] Art Bell:  
 No, just plain turn it off, sir.

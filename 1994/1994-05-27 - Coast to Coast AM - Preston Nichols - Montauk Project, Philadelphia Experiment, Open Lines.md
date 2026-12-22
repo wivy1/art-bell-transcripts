@@ -1147,7 +1147,7 @@ I can tune in and listen and hear the stuff.
 All right, back to the telephone lines, and let's see what questions everybody has on the toll-free line. You're on the air with Preston Nichols. Hello.
 
 [00:56:21] Caller 4 (Leonard):  
-Hello, Leonard. This is Leonard from Albany, Oregon, and I've been listening to you and your guest. And the one thing you said just before the news, we're talking about all the bad things going on around the country. You know the shootings and the mindless crimes and that kind of thing. But what I'm wondered about is actually changing the mind of people so that they might vote in a in a
+Hello, Art. This is Leonard from Albany, Oregon, and I've been listening to you and your guest. And the one thing you said just before the news, we're talking about all the bad things going on around the country. You know the shootings and the mindless crimes and that kind of thing. But what I'm wondered about is actually changing the mind of people so that they might vote in a in a
 
 [00:56:50] Art Bell:  
 Certain way
@@ -1805,7 +1805,7 @@ Weather war. Yeah, I've read about it in the book called The Third Millennium.
 
 Are you familiar with that book?
 
-I think it is correct. Okay, that's all I want to
+I think it is correct. Okay, that's all I wanted to know.
 
 [01:18:45] Art Bell:  
 All right, thank you. So you think the weather is being manipulated, Preston?

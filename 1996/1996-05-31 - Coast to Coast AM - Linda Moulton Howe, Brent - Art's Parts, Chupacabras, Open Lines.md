@@ -1853,7 +1853,7 @@ Hi.
 Hello.
 
 [02:47:03] Caller 29 (Doug):  
-Yes, this Art.
+Yeah, is this Art?
 
 [02:47:04] Art Bell:  
 Yes.
@@ -2444,7 +2444,7 @@ And so I was listening to your show, and I was having a lot of coffee, pretty bu
 Yes,
 
 [03:13:50] Caller 42:  
-And sure enough, they told me the name, and it began with a K and ended with an E. And I met the little nephew for the first time today, and it's pretty cool.
+And sure enough, they told me the name, and it began with a K and ended with an E. And I met the little nephew for the first time today, and that's pretty cool.
 
 [03:13:58] Art Bell:  
 That's pretty cool indeed. Thank you very much for that. Wow, coincidence. Pretty unlikely, huh? Listen, if you'd like to join me online, we are on America Online right now. So if you're able to log in, just log in and go to keyword. It's very easy, and enter keyword Art Bell, A R T B E L L, and it will take you. It'll show you a photograph of me, and it will take you to an area where you have an opportunity to go into what's known as the Grassy Knoll chat room, and I'm in there at this very moment, not able to say much, obviously, when I'm on the air, but would love to have you join in. There is a wild conversation going on in there right now about all kinds of things. Well, all right, this really has been quite a week for me in more ways than one. It's been a very, it's been a week in which many things have coalesced, many things have happened, personally and professionally. It's been very interesting, to say the least, and scary at times. East of the Rockies, you're on the air. Hello.
@@ -2638,7 +2638,7 @@ Yes.
 Don't do that to yourself. That'll give you a headache. I appreciate the call, though. East of the Rockies, you're on the air.
 
 [03:21:41] Caller 48 (Mike):  
-This is Mike in Madison. I got to be the last caller.
+This is Mike in Madison. I've got to be the last caller.
 
 [03:21:44] Art Bell:  
 Well, I don't know. We'll see.

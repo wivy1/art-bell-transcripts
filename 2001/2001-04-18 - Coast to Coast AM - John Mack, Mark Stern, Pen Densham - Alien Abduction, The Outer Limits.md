@@ -41,7 +41,7 @@ Danny Sheehan, you're talking about...
 Yeah, Danny Sheehan, right.
 
 [00:07:30] John Mack:  
-No. I mean, when I was thinking about like now, you know, lawyer. This was a few years back that he and I worked together on that, on my case, as they say.
+Yeah. No, I mean, when I was thinking about like now, you know, lawyer. This was a few years back that he and I worked together on that, on my case, as they say.
 
 [00:07:40] Art Bell:  
 Right. Well, when I spoke to Danny Sheehan about your case and that fight, he said, you know, "I wanted..." Now, maybe he was speaking only for himself, or maybe he was speaking for you. You can tell me. But he said, "What I wanted was, in essence, a trial." In other words, a full hearing where you bring all kinds of people forward to support your side of the argument. And he said, when they, Harvard, learned that that's what was coming, they decided they'd rather not do it. And that's when everything, you know, backed away and got better. Is that characterization, in your estimation, accurate? And is it?

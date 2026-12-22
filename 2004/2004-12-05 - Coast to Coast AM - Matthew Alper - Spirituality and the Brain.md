@@ -360,7 +360,7 @@ Okay. Well, I was told next year they're going to have it in the horizontal also
 Uh huh.
 
 [00:34:45] Caller 2 (Stephen):  
-But any rate, doggone it, they look good and-
+But at any rate, doggone it, they look good and-
 
 [00:34:49] Art Bell:  
 No, they look better than good. They look like a window on the world. I mean, there is as big a difference between regular TV and honest to God HD TV as there was between black and white and color. And you will notice the first time you walk into a Circuit City or one of those places that specializes in HD, you know your jaw will go down and hit your chest. I mean, it is that good. Really, it is. East of the Rockies, you're on the air. Hi.
@@ -1482,7 +1482,7 @@ Right, or that.
 Yeah, or that, and but as manipulation of these areas becomes possible, then oh, for the benefit of all of society, oh God, it's going to be a strange future.
 
 [01:58:31] Matthew Alper:  
-Well, let's say you know you keep throwing the ball into my lap, I'll throw it in yours. Let's say you know you were in charge of these things, and someone said you know we've discovered the gene for sociopathy. All 90 percent of the criminals that flood our prisons, that and that you know cause the crime rates in America, can be cured by giving them a genetic therapy. We've now found that will give balance to their what would be called the Brodmann 10 area in the brain, which a deficiency of leads towards sociopathic behaviors, inability to feel remorse. Let's say you were the person in charge, you were the legislator, and they said all you got to do is sign here, and this will allow scientists from now on. Let's say they'll give an injection to pregnant women, and it will make all. It will do. It won't affect people who already don't have a problem, but those who would have had a problem with their Brodmann 10 region in the brain that would have led to a high percentage of them being criminal in nature. This will solve that problem.
+Well, let's say you know you keep throwing the ball into my lap, I'll throw it in yours. Let's say you know you were in charge of these things, and someone said you know we've discovered the gene for sociopathy. All 90 percent of the criminals that flood our prisons, that and that you know cause the crime rates in America, can be cured by giving them a genetic therapy. We've now found that will give balance to their what would be called the Brodmann 10 area in the brain, which a deficiency of leads towards sociopathic behaviors, inability to feel remorse. Let's say you were the person in charge, you were the legislator, and they said all you've got to do is sign here, and this will allow scientists from now on. Let's say they'll give an injection to pregnant women, and it will make all. It will do. It won't affect people who already don't have a problem, but those who would have had a problem with their Brodmann 10 region in the brain that would have led to a high percentage of them being criminal in nature. This will solve that problem.
 
 [01:59:37] Art Bell:  
 Yeah. Well, if you'd signed a little paper before you came on the program, allowing you to ask that kind of a question to me, you could ask it. Otherwise, I'm sorry.
@@ -2279,7 +2279,7 @@ Right. He revealed himself according to one particular culture. At a, but there 
 Well, you know what I don't. I can't really answer that question.
 
 [02:46:30] Matthew Alper:  
-Okay, well, I'm just trying to point out that each person's belief system is relative in nature, relative to the culture that we're raised by, and people from the various cultures who are raised with these various belief systems believe they know their gods as truth with the same conviction. So the same people who are blowing up our soldiers in Iraq speak of their god, knowing him with the same conviction to the extent that they're willing to kill themselves in his name. But for us, you know, those gods don't exist. We don't speak of them.
+Okay, well, I'm just trying to point out that each person's belief system is relative in nature, relative to the culture that we're raised by, and people from the various cultures who were raised with these various belief systems believe they know their gods as truth with the same conviction. So the same people who are blowing up our soldiers in Iraq speak of their god, knowing him with the same conviction to the extent that they're willing to kill themselves in his name. But for us, you know, those gods don't exist. We don't speak of them.
 
 [02:47:05] Art Bell:  
 Matthew.

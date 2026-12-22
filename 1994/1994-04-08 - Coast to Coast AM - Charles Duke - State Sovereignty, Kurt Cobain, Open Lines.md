@@ -2737,7 +2737,7 @@ Right now. All right. Well, I think you're not alone. Thank you very much for th
 On our toll-free line, you're on the air. Good morning.
 
 [02:57:16] Caller 40:  
-Good morning. All right.
+Good morning, Art.
 
 [02:57:17] Art Bell:  
 Hi. Where are you?
@@ -2769,7 +2769,7 @@ From Phoenix, Arizona.
 Good. Okay, you're on the air.
 
 [02:57:46] Caller 41 (Judd):  
-Okay, I just like to make a quick comment about previous callers about the grunge scene, or as it were, the the term grunge.
+Okay, I'd just like to make a quick comment about previous callers about the grunge scene, or as it were, the the term grunge.
 
 [02:57:55] Art Bell:  
 Right.
@@ -3267,7 +3267,7 @@ Yep.
 Okay, you're on the air.
 
 [03:22:37] Caller 51 (Stephen):  
-I just wanted to tell the people out there that this radio station was kind of cool because this shows how great America really is. I mean, that somebody can call up and just voice their opinion on just anything, and people really take that for granted. I just think that people who complain about America's problems should just sit back and just appreciate what we can do compared to the other countries. I just wanted to make that.
+I just wanted to tell the people out there that this radio station is kind of cool because this shows how great America really is. I mean, that somebody can call up and just voice their opinion on just anything, and people really take that for granted. I just think that people who complain about America's problems should just sit back and just appreciate what we can do compared to the other countries. I just wanted to make that.
 
 [03:23:10] Art Bell:  
 I'm glad you did, and at least that's kind of an up sound. Good for you. Thank you for the call. That's right. This is the greatest country. If you doubt that, if you doubt that, do a little traveling. I'm telling you, get out of the, you know, get out of the area, get out of the country, go visit some Caribbean islands, something cheap won't cost you that much. Go down to Mexico, go on down to Central or South America, go to parts of Asia, travel around the world and look at what it's like elsewhere. You'll reconsider losing what we have here. I think.
