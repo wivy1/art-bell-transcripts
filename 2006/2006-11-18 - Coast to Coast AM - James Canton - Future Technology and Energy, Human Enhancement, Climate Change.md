@@ -704,7 +704,7 @@ Yeah.
 So what about the rest of the world? A lot of the rest of the world is Catholic, and it's just not going to happen.
 
 [01:55:25] James Canton:  
-Yeah, and I understand, and that's where governments play a role because you have in India, for instance, you have selective birth control. Okay, so you have boys better than girls, and in a lot of Asia, you have girls not being welcome. So in countries where, I mean, here's the point: you could think about carrying capacity not just as a global challenge, but a regional or national challenge. Okay, so you can have situations where you have a collision of the economics of carrying capacity collide with religion. Okay, and you have some nations that basically abandon, if you will, religion because they have to change their values because one, it's taxing out the carrying capacity, and that could happen.
+Yeah, and I understand, and that's where governments play a role because you have in India, for instance, you have selective birth control. Okay, so you have boys better than girls, and in a lot of Asia, you have girls not being welcome. So in countries where, I mean, here's the point: you could think about carrying capacity not just as a global challenge, but a regional or national challenge. Okay, so you could have situations where you have a collision of the economics of carrying capacity collide with religion. Okay, and you have some nations that basically abandon, if you will, religion because they have to change their values because one, it's taxing out the carrying capacity, and that could happen.
 
 [01:56:18] Art Bell:  
 Boy, I sure don't see it happening. At least for example here, the Philippines. In the United States, we separate religion and the state. In the Philippines, religion basically drives the state. It drives the kind of laws that are made and or not made. And I can just assure you, this is true. And trust me when I tell you, there are not going to be any laws limiting the number of children you can have in the Philippines and many other Catholic countries, not just Philippines. So
@@ -754,7 +754,7 @@ I have a hypothetical question about time travel.
 All right.
 
 [02:01:28] Caller 8 (Lou):  
-If - let's say someone developed either a device or a method to travel, and for instance, they did it and they were in Kansas City, and that was the point they started off at. No matter how long they're gone, or whether they go to the future or the past, because the Earth turns on its axis and because the Earth revolves around the sun, do you think he would the traveler would come back to the spot he left, which might even be empty space, or the spot that the method took him from?
+If - let's say someone developed either a device or a method to travel, and for instance, they did it and they were in Kansas City, and that was the point they started off at. No matter how long they're gone, or whether they go to the future or the past, because the Earth turns on its axis and because the Earth revolves around the sun, do you think he would the traveler would come back to a spot he left, which might even be empty space, or the spot that the method took him from?
 
 [02:02:04] Art Bell:  
 Well, one would hope that he would come back to the same rough space. Now, I understand what you're saying. The Earth is, of course, all the time moving, and so would you come? Would you suddenly appear, for example, in empty space, a place where the Earth currently is not? And I suppose that's a possibility. But one would hope, whatever time travel method they came up with, that it would automatically return you to the Earth. But it's a very good question, and I don't have the full answer to it. That's for sure. If I did, I guess we'd have a time machine already, and we'd be traveling. So his question has been asked by many, and that is, of course, that the Earth is in orbit around the sun. So if you did time travel, would you suddenly appear in the vacuum of space, which wouldn't do you a whole lot of good, would it? Wild card line, Sean in New York, you're on the air. Hi.
@@ -802,7 +802,7 @@ Yes, but by decreasing the salinity in places where the ocean is overly saline, 
 Why?
 
 [02:06:01] Caller 9 (Sean):  
-Why? Because it would reduce the overall saline content, and the fresh the ice would be less susceptible to melting.
+Why? Because it would, because it would reduce the overall saline content, and the fresh the ice would be less susceptible to melting.
 
 [02:06:18] Art Bell:  
 The ice would oh, I see by having less salt. I don't think I necessarily follow that as logical. Right now, we are having a significant problem with ocean currents because of the decreasing salinity of many parts of the oceans, or at least that's my understanding of what the scientists are saying. That as much of the ice melts, we get less salinity in the oceans, and some of the ocean currents that we depend on for moderating climates, for example, Europe's climate, are in quite a bit of danger. So if we were to remove more salt from the oceans, which I guess with the process he talked about certainly would be possible, I'm not sure we wouldn't make the problem worse. I don't know. I'm obviously not a scientist, but it didn't sound right to me. West of the Rockies, you're on the air, Liz.
@@ -820,7 +820,7 @@ Long time listener, by the way, and it's a pleasure to talk to you. I've tried t
 Oh yes.
 
 [02:08:22] Caller 10 (Liz):  
-And I said, "My God, what is that thing?" And I, you know, I got off the bed. I didn't know what it was. And the shadow literally just ran down the wall and ducked into a little tiny alcove into the bathroom, and then it was gone. And then, so I told my nan. I said, "You know, we got to get that book out of the house because I think that things like that open windows to problems, much like a Ouija board."
+And I said, "My God, what is that thing?" And I, you know, I got off the bed. I didn't know what it was. And the shadow literally just ran down the wall and ducked into the little tiny alcove into the bathroom, and then it was gone. And then, so I told my nan. I said, "You know, we got to get that book out of the house because I think that things like that open windows to problems, much like a Ouija board."
 
 [02:08:48] Art Bell:  
 That may be, Liz. I'm not sure. I do agree that windows to another universe or the other side or however we want to think of it can be opened by things like Ouija boards and perhaps the reading of that book, but it may be that the two were totally disconnected. Now, the phenomena of shadow people is something else again, and it appears to be increasing exponentially. More and more people are seeing what may be artifacts from another universe, little flashes and little pieces of what may be from another universe. It's really a fascinating phenomena and one that I'm going to continue to watch shadow people, and they're generally described in the way she just did with these fedora hats and I don't know. It's a strange phenomena, but more and more people are beginning to see them for whatever reason. Wildcard line, Jim in Cleveland, you're on the air.
@@ -920,7 +920,7 @@ Indeed, Sean in Toronto, Canada says, "Cremation will be mandatory." It's going 
 All right, back to open lines we go. Anything you want to talk about is fair game. But we are sort of generally talking about the future. Let's go to wildcard line three. It's Paul in Chicago. Hi, Paul.
 
 [02:20:21] Caller 14 (Paul):  
-Hey, how you doing, George? I just wanted to talk about the futurist that was on earlier, and he was talking.
+Hey, how you doing, George? I just wanted to talk about the futurist that was on earlier, and he was talking about…
 
 [02:20:26] Art Bell:  
 Oh, wait, wait a sec. George is not here. I'm Art. I think George is pretty well. He's probably relaxing over the weekend.
