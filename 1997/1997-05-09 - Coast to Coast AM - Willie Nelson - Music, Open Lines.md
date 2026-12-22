@@ -733,7 +733,7 @@ Think you were planned one time here in Roseburg, but then they canceled. You kn
 Hi Willie.
 
 [00:50:49] Willie Nelson:  
-Hi, Johnny. How you doing?
+Hi, Johnny. How are you doing?
 
 [00:50:50] Caller 1:  
 Hi. How are you?
@@ -1026,7 +1026,7 @@ Uh huh.
 You like Amsterdam?
 
 [01:01:12] Art Bell:  
-Yes, beautiful, absolutely beautiful. West of the Rockies, you're on the air with Willie Nelson. How you doing?
+Yes, beautiful, absolutely beautiful. West of the Rockies, you're on the air with Willie Nelson. How are you doing?
 
 [01:01:18] Caller 5 (Daryl):  
 Hello, Willie. My name is Daryl, and I'm calling from Seattle, Washington, about as far across the coast across the United States as we can get apart from each other right now. But I feel so close to you. I feel like you are a father figure to me. got a pioneer spirit, man. You are what freedom is all about, and I really want to thank you for your stance on hemp because I'm a stone cold hempster. I call talk radio shows every day of my life, telling people that marijuana should be legal and that the farmers need this product, and we need to save our forests. And I was wondering, have you ever met with Woody Harrelson?
@@ -1572,7 +1572,7 @@ Hi.
 Hi, my name's Cindy, and I just can't believe I've got my two favorite men on the radio at the same time.
 
 [01:20:12] Art Bell:  
-How you doing?
+How are you doing?
 
 [01:20:14] Art Bell:  
 Well, good morning to you, Temptation.
@@ -1758,7 +1758,7 @@ All right.
 I just thought I'd let you know that, and I can't believe I'm actually talking to you.
 
 [01:26:36] Willie Nelson:  
-Well, great. I appreciate it.
+Well, that's great. I appreciate it.
 
 [01:26:37] Willie Nelson:  
 Thank you.
