@@ -280,7 +280,7 @@ Hey. Well, my day was basically my worst day and my bad, my best day.
 All together?
 
 [00:46:30] Caller 6 (Mel):  
-Altogether, and I've got a problem. I got two people just come on my site. I got to get off.
+Altogether, and I've got a problem. I've got two people just come on my site. I've got to get off.
 
 [00:46:39] Art Bell:  
 Really,
@@ -360,7 +360,7 @@ And I was talking to him, and I thought he looked really familiar. And finally, 
 So you had, in fact, been talking to a ghost. Who was this person? I a friend or what?
 
 [00:53:11] Caller 8 (Tim):  
-Well, not really a friend. I didn't really know him, but I knew of him. Remember the little musical group, The Doors?
+Well, not really a friend. I didn't really know him, but I knew of him. Remember the old musical group, The Doors?
 
 [00:53:17] Art Bell:  
 Of course.
@@ -372,7 +372,7 @@ It was Jim Morrison.
 Who's Jim Morrison?
 
 [00:53:22] Caller 8 (Tim):  
-Lead singer The Doors.
+Lead singer of The Doors.
 
 [00:53:23] Art Bell:  
 Oh yeah, of course.
@@ -793,7 +793,7 @@ Good, good. I'm a fellow radio person. I never heard your show before, but I'm h
 Okay.
 
 [01:41:27] Caller 17 (Sean):  
-Back when I was 18 years old, I was friends with a news anchor who who had relocated to Presque Isle, Maine, which is, for those of you don't know, the northern tip of Maine. I was in Boston, Massachusetts, seven hours away. In my infinite knowledge, this is my worst day ever, by the way, I decide I'm going to go up there to visit her. Now she's back in Boston to visit her family for you know her birthday. I decide, you know what, this Sunday I'm going to come up and visit you, Marcia. She's like, all right, sure. So I pack my clothes, I pack some music for the road because I'm going to be driving in the sticks, and there's no radio in the sticks. I forget my clothes. I forget my music. So I start driving. Pass through New Hampshire. Pass through Maine. Get just south of Bangor, and I see a sign for food. I haven't eaten yet, so I'm like, all right, sure, go over there. I'm driving an '89 Volkswagen Cabriolet, small car, convertible, definitely a girl car, but I was driving. Lovely. I get my food. Let the car rest for a couple minutes. Get back on the road. Now, when you scarf down food, Art, what's the first thing that comes to mind? Get a little gassy. So I got a little gassy on the road, and I felt I'm going 100 miles an hour, and it's a convertible, so no one will smell it. It wasn't gas. In the middle of nowhere,
+Back when I was 18 years old, I was friends with a news anchor who who had relocated to Presque Isle, Maine, which is, for those of you who don't know, the northern tip of Maine. I was in Boston, Massachusetts, seven hours away. In my infinite knowledge, this is my worst day ever, by the way, I decide I'm going to go up there to visit her. Now she's back in Boston to visit her family for you know her birthday. I decide, you know what, this Sunday I'm going to come up and visit you, Marcia. She's like, all right, sure. So I pack my clothes, I pack some music for the road because I'm going to be driving in the sticks, and there's no radio in the sticks. I forget my clothes. I forget my music. So I start driving. Pass through New Hampshire. Pass through Maine. Get just south of Bangor, and I see a sign for food. I haven't eaten yet, so I'm like, all right, sure, go over there. I'm driving an '89 Volkswagen Cabriolet, small car, convertible, definitely a girl car, but I was driving. Lovely. I get my food. Let the car rest for a couple minutes. Get back on the road. Now, when you scarf down food, Art, what's the first thing that comes to mind? Get a little gassy. So I got a little gassy on the road, and I felt I'm going 100 miles an hour, and it's a convertible, so no one will smell it. It wasn't gas. In the middle of nowhere,
 
 [01:42:57] Art Bell:  
 Oh my god!
@@ -840,7 +840,7 @@ Yeah, buddy, I hear you.
 Most humiliating day, but my friend, as one radio person to another, you've been in it for much longer, and hopefully, I will continue to be in it. You're doing a great job. I love it.
 
 [01:45:00] Art Bell:  
-Right, thanks, Sean, and good luck to you. And after that, this is where we'll take our break. We'll be back in a moment.
+All right, thanks, Sean, and good luck to you. And after that, this is where we'll take our break. We'll be back in a moment.
 
 [01:45:27] Art Bell:  
 You know, it may be that more people tend to remember bad days and good days. Looking at what's lined up for me, almost all of them are the worst days. So off we go east of the Rockies to Rick in Kansas City. Hi, Rick.
