@@ -392,7 +392,7 @@ Great to have you. Okay, John, you've been apparently looking at- Did you happen
 I absolutely did, and I was stunned by the relevance to what we're discussing this evening.
 
 [00:42:07] Art Bell:  
-Solar cycle 24. I'm getting some weird stuff here. On the, I'm wondering how our phone line is. You didn't switch phone lines on me, did you?
+Solar cycle 24. I'm getting some weird stuff here on the... I wonder how our phone line is. You didn't switch phone lines on me, did you?
 
 [00:42:17] John Jay Harper:  
 No, but I did hear that too, and I'm wondering what that might be about.
@@ -825,7 +825,7 @@ Well, I'm what I'm looking at is I'm trying to find parts of the country that ha
 Perhaps so. We live in an area here, in the middle of the desert, where you wouldn't think it's true, and we have one of the, I think, second or third largest aquifers running directly underneath us in this otherwise very dry desert. So our water is superb and available, and as long as you have a way to pump it from the ground, as in solar or wind power, then you're in pretty good shape if something happens.
 
 [01:58:17] John Jay Harper:  
-Yes, that's excellent idea to look for these natural aquifers, and they are there are many throughout the country. In fact, Spokane also sits on a huge underground lake and has some of the finest drinking water that I've ever had, and I'm from the Northwest, and I've lived in other parts of the country, so I can really appreciate good water.
+Yes, that's an excellent idea to look for these natural aquifers, and they are there are many throughout the country. In fact, Spokane also sits on a huge underground lake and has some of the finest drinking water that I've ever had, and I'm from the Northwest, and I've lived in other parts of the country, so I can really appreciate good water.
 
 [01:58:38] Art Bell:  
 All right, John. Coming up in a moment, we're going to turn you over to the audience.
@@ -834,7 +834,7 @@ All right, John. Coming up in a moment, we're going to turn you over to the audi
 All right, good.
 
 [01:58:44] Art Bell:  
-Stay right where you are. I'm Art Bell. It is interesting. So much of what we've talked about on Coast to Coast AM in years prior has now come true, and is coming true right before our eyes. Everything from the hurricane season that brought us Katrina and more, to the rapidly now obvious weather changes that are occurring right before our eyes, locally and globally, all of it is now beginning to come true. So the words of people like John Jay Harper and others are beginning to get taken a lot more seriously. At any rate, if you have questions for John, it's your turn. With John coming next, John, I take it your book is available `Amazon.com`, or do you have a special deal on your website, or what's going on?
+Stay right where you are. I'm Art Bell. It is. It is interesting. So much of what we've talked about on Coast to Coast AM in years prior has now come true, and is coming true right before our eyes. Everything from the hurricane season that brought us Katrina and more, to the rapidly now obvious weather changes that are occurring right before our eyes, locally and globally, all of it is now beginning to come true. So the words of people like John Jay Harper and others are beginning to get taken a lot more seriously. At any rate, if you have questions for John, it's your turn. With John coming next, John, I take it your book is available `Amazon.com`, or do you have a special deal on your website, or what's going on?
 
 [01:59:39] John Jay Harper:  
 Yeah, it is at `Amazon.com`, `BarnesandNoble.com`, or through Reality Press and other bookstores. But yeah, the best way is to come to the website, and then you can see all the different options for purchase right from there.
