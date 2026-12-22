@@ -1332,7 +1332,13 @@ Yeah.
 And she said, "Not only I've seen them around your mother, I've seen them walk around this house." And she says, "I've seen small animals too." Well, anyway, I just read something in the Urantia Book, and they were talking about midway creatures.
 
 [01:25:08] Art Bell:  
-All right, listen, we're not going to have time for midway creatures. I appreciate very much your call. However, shadow people are real. Whatever they are, you know, maybe we're over dramatizing it, but they're real. Whatever they are, they're real.
+All right, listen, we're not going to have time for midway creatures. I appreciate very much your call.
+
+[01:25:13] Caller 18 (Carl):  
+However, shadow people are real.
+
+[01:25:18] Art Bell:  
+Whatever they are, you know, maybe we're over dramatizing it, but they're real. Whatever they are, they're real.
 
 [01:26:59] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

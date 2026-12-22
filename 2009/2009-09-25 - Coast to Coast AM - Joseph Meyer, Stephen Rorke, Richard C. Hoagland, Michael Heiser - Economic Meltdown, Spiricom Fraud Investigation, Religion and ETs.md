@@ -111,7 +111,7 @@ Yeah, well, it was faster than your Commodore 64. That's true, and we'll talk ab
 Actually, it was a VIC-20. All right, buddy. Tomorrow night, huh? Sounds good.
 
 [00:22:16] Ian Punnett:  
-Always.
+Always a pleasure.
 
 [00:22:17] Art Bell:  
 Thank you very much, and we will be back with Joe, who called it a few years ago. Called it, called it, called it. What happened? This horrible economic disaster we're having. My one G show with Joe in a moment. All right. Well, because of, I guess the storm, I'll blame it on that, and because I've got so much on this night's program coming up at the top of the hour, or probably a little past, I'm going to bump him a little bit. I've got Dr. Rorke now. He's going to be actually talking about two things: Spiricom, which is one of the most interesting topics I've ever covered on the program, and he's got some new recordings, and the Moon Hoax, the grand old "Did we or did we not go to the Moon?" debate. So that'll be coming up. I may push it just a little bit, but it's coming up. It's ahead of us, so just hang in there. Right now, Joe Meyer is talking to us about the economy and Joe. As I do a program like this, I get messages Fast Blast messages on my computer, and I'm getting all kinds of people saying, "Please ask you what's going to happen to the dollar." I'm also concerned about that. I have dollars, Joe, and I convert them to Philippine pesos, and we're always watching. Yeah, I was afraid that you were going to say that. What's going to happen to the dollar, Joe?
@@ -132,7 +132,7 @@ So, so you know, these people want to know some sort of timeline regarding the v
 Well, let me say this: commodity bull markets typically last eighteen to twenty years. So we have at an absolute minimum another ten years of rising commodity prices. We are in the sixth mega bull market in commodities in history, and I'll name very quickly for your listeners the five previous bull markets that we've had. The first one was the War of 1812. The second one was the Civil War. The third one was World War One. The fourth one was World War Two in Korea. The fifth one was the Cold War, and now we're in the sixth one, which is the War on Terror. So this bull in commodities has at least another decade to run, and people think a thousand dollar gold is ridiculous. You have to remember, a thousand dollar gold today is the same as buying a Mercedes-Benz at 1980 prices. So it's not too late to buy gold. It's not too late to buy silver. Silver has only sold twice in history, at 1% the value of gold, it did it first in 1940, and it did it again in 1990. Silver is currently selling for 1.6% the price of gold. It is dirt cheap, Art. It's the most undervalued sector of the precious metals, and people should buy it and put it away.
 
 [00:26:36] Art Bell:  
-Okay. So many places to go. Let's go to oil for a moment. Oil was at 150. A lot of people would say that Lehman Brothers are what took us down. Then oil fell. Oh God, I think it got down to 30 something, 40 bucks, whatever it was.
+Okay. So many places to go. Let's go to oil for a moment. Oil was at 150. A lot of people would say that, and Lehman Brothers are what took us down. Then oil fell. Oh God, I think it got down to 30 something, 40 bucks, whatever it was.
 
 [00:26:54] Joseph Meyer:  
 Yes, it did.
