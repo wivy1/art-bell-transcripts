@@ -140,7 +140,7 @@ Yeah, I know.
 Okay, all right. So that gets it going. Then on Android, anything else?
 
 [00:10:42] Keith Rowland:  
-Even on a regular computer, iTunes supports this. You can just go into your iTunes and it'll. One of the options, menu options, is subscribe to podcast, and you click on that. You just paste in that same URL, and it'll join and ask you for the password. And after running on your Mac or even I think you know iTunes on Windows.
+Even on a regular computer, iTunes supports this. You can just go into your iTunes and it'll. One of the options, menu options, is subscribe to podcast, and you click on that. You just paste in that same URL, and it'll join and ask you for the password. And off and running on your Mac or even I think you know iTunes on Windows.
 
 [00:11:01] Art Bell:  
 All right. Well, we had hundreds of people begging for this, so here it is. And we have somebody we should thank publicly. I think on the air, and that is, Keith?
