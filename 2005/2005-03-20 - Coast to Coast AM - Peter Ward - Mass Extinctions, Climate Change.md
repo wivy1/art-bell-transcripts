@@ -2038,19 +2038,19 @@ I don't think it'd be an interesting point, and what a cool coincidence! But in 
 [02:18:20] Art Bell:  
 Yeah, yeah. Most scientists I've asked about that have said exactly that. That we should expect absolutely nothing. Okay, let's see. East of the Rockies, you're on the air with Peter Ward. Hi.
 
-[02:18:32] Caller 13 (Lena):  
+[02:18:32] Caller 13 (Elena):  
 Hi there. Thank you for taking my call.
 
 [02:18:35] Art Bell:  
 Most welcome. What is your first name?
 
-[02:18:36] Caller 13 (Lena):  
-This is Lena, and I'm just northeast of the city of Winnipeg in Manitoba, Canada.
+[02:18:36] Caller 13 (Elena):  
+This is Elena, and I'm just northeast of the city of Winnipeg in Manitoba, Canada.
 
 [02:18:42] Art Bell:  
 Okay.
 
-[02:18:42] Caller 13 (Lena):  
+[02:18:42] Caller 13 (Elena):  
 And I have a question. There is this beautiful big sand and gravel quarry pit across the road from my farm yard here, where I went away for 16 years and came back. And the sand and gravel quarry pit, which was absolutely pristine, they had had artesian spring wells, lots of birds and wildflowers and berries, and they filled this entire quarry pit with garbage, tons and tons of garbage over the years. It's like approximately three city block lengths long and about a block length wide. They exhumed about a third of it and piled it up on the surface of the other garbage. And it's I'm wanting to know from your guest if it's a concern about this methane that, like this garbage they dug up is the garbage that was buried fifty, sixty years ago.
 
 [02:19:32] Art Bell:  
@@ -2071,7 +2071,7 @@ So they should pipe it into the atmosphere.
 [02:20:13] Peter Ward:  
 Yeah, well, you got it's the best way to concentrate it out. Let the wind blow it away, because otherwise it concentrates.
 
-[02:20:18] Caller 13 (Lena):  
+[02:20:18] Caller 13 (Elena):  
 Yeah, you can smell. I could smell it. They started last July, and they were digging throughout the fall, and it's really quite awful. And like I say, I'm quite concerned because there was no publicity on this. There was no nothing was. It was kind of hushed up.
 
 [02:20:35] Art Bell:  

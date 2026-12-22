@@ -611,7 +611,7 @@ That's right.
 But we're going to put that out again, hopefully next year, and it will be all of the recorded material. It'll be two albums in one CD or two CDs rather in one box, and.
 
 [00:47:54] Art Bell:  
-I can tell you, it's going to be a hit, Nancy. I mean, any time I start playing a song and I get thousands, thousands of emails about it. Oh my God, what is that? Is you know people hearing it for the first time and totally falling in love. So anytime you get that kind of response, I can guarantee a re-release is going to be a big hit.
+I can tell you, it's going to be a hit, Nancy. I mean, any time I start playing a song and I get thousands, thousands of emails about it: "Oh my God, what is that?" You know, people hearing it for the first time and totally falling in love. So anytime you get that kind of response, I can guarantee a re-release is going to be a big hit.
 
 [00:48:16] Nancy Sinatra:  
 Well, maybe they'll feel that way about 99 Miles.
@@ -2000,4 +2000,4 @@ Thank you, Hal, and good night.
 Good night.
 
 [03:50:55] Art Bell:  
-All right, that's it for now, folks. That was Hal Lindsey, an amazing man, no matter where you are in the spectrum, and I'm pretty far out of the strictly religious spectrum, way far out probably. I cannot ignore, nor will I ignore on this program, the possibility that people like Hal Lindsey are absolutely right. When you look at the signs and you listen to the news on a daily basis, it's all coming down just the way it was written. Something you've got to objectively observe and consider, as I am. From the high deserts, I'm Art Bell. Good night.
+All right, that's it for now, folks. That was Hal Lindsey, an amazing man. And no matter where you are in the spectrum, and I'm pretty far out of the strictly religious spectrum, way far out probably. I cannot ignore, nor will I ignore on this program, the possibility that people like Hal Lindsey are absolutely right. When you look at the signs and you listen to the news on a daily basis, it's all coming down just the way it was written. Something you've got to objectively observe and consider, as I am. From the high deserts, I'm Art Bell. Good night.
