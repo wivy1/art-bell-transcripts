@@ -272,7 +272,7 @@ Absolutely, Art. It was, as James said, it was about a week later before I recov
 What kind of thoughts went through your head afterward? In other words, I remember my thoughts. I've had two distinct experiences, and I remember my thoughts in about a week. You know, actually, I went into shock for a little while, and then I began to think hard about what I had seen, and that must have happened to you as well.
 
 [00:17:48] Russell:  
-It did. It absolutely did. And shock was a good word for it for a couple of days, and then I had to deal with that for you know all the things that it meant that we're connected to that. I'm very well grounded in science, and I'm very excited about the next few years with a Large Hadron Collider coming on board, and all those things that are going to, I think, change the face of the earth.
+It did. It absolutely did. And shock was a good word for it for a couple of days, and then I had to deal with that for you know all the things that it meant that were connected to that. I'm very well grounded in science, and I'm very excited about the next few years with a Large Hadron Collider coming on board, and all those things that are going to, I think, change the face of the earth.
 
 [00:18:12] Art Bell:  
 Do any of you have any idea how these things could be traversing our atmosphere at these incredible speeds? Sometimes, without our military being fully aware of them, and if not dealing with them in some way?

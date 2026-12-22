@@ -1305,7 +1305,7 @@ Yes, everything. The ultrasonics at the bottom, the stools at the bottom, and a 
 Right.
 
 [01:32:46] Caller 5 (Bob):  
-The deal was is that all of this was down the bottom of the rear steps. There were dents in the side of the walls on the steps, in the ceiling above the steps, where it had bounced and bounced on the way down.
+The deal was is that all of this was down the bottom of the rear steps. There were dents in the side of the walls on the steps, in the ceiling above the steps, where it had bounced and bounced and bounced on the way down.
 
 [01:32:57] Art Bell:  
 It's like somebody threw it down.
@@ -1461,7 +1461,7 @@ Well, when I say shrine, I suppose I'm being overly dramatic.
 Well, no. Look, if you push a button and the wall changes and a picture comes out, that's a kind of a shrine. She had to go to a lot of trouble do that.
 
 [01:44:42] Caller 6 (Melissa):  
-No, I think the wall that that sort of secret room was always there. I think she made that Mary Wells Brown's secret room. I mean, she hung the picture there. You know, as it's like, all right, I'm giving her own space so that she doesn't get honked off that we're here.
+No, I think the wall that that sort of secret room was always there. I think she made that Mary Wells Brown's secret room. I mean, she hung the picture there. You know, as it's like, all right, I'm giving her her own space so that she doesn't get honked off that we're here.
 
 [01:44:59] Art Bell:  
 Well, that's going a pretty long way, isn't it?
