@@ -1808,7 +1808,7 @@ It was in New Mexico. It's not documented, but it was actually in New Mexico. He
 Alaska.
 
 [02:31:27] Caller 18 (Kerry):  
-Alaska. For obvious reasons, because they were concerned, as I guess, so far as contamination or bacteria or whatever. But at that point, the craft did open, and I did, in fact, see the people. And their point was that they were mostly concerned in talking to not necessarily adults, but younger children, because they felt that as we grew older, we became more close-minded. And so they actually, I spoke to them and asked various questions. And I guess I answered the right questions because they continued to talk. And some of the questions, like for instance, they asked us, "What was the most that your civilization could learn, and obvious question was what was before after the craft landed.
+Alaska. For obvious reasons, because they were concerned, as I guess, so far as contamination or bacteria or whatever. But at that point, the craft did open, and I did, in fact, see the people. And their point was that they were mostly concerned in talking to not necessarily adults, but younger children, because they felt that as we grew older, we became more close-minded. And so they actually, I spoke to them and asked various questions. And I guess I answered the right questions because they continued to talk. And some of the questions, like for instance, they asked us, "What was the most that your civilization could learn, and obvious question was what was before or after the craft landed.
 
 [02:32:20] Art Bell:  
 And how old were you at the time?

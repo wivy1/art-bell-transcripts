@@ -682,7 +682,7 @@ Okay.
 Okay. The first one I'll point to, which you just referred to, was the work done by Eugene d'Aquili and his assistant Andrew Newberg, where they took monks, Buddhist monks, and as well as Franciscan nuns. They took two separate groups that believed in two separate religions, and in the midst of there, they took the nuns and had them pray, and had them pull a string when they reached that heightened sense of experience that they say they feel when they pray, and they had the monks do the same when they reached that sense of transcendental meditation that they were seeking, and they turned on an MRI to read to do a brain scan, and what they found was that they ended up with the same results. The same changes to the brain were shown through the tests of these two different groups, as compared to people who were not meditating or praying. It does a number of things. One thing it does is when you meditate or pray, your brain's amygdala, which is a part that every human possesses, it's a part of what's called the limbic system where emotions are generated.
 
 [01:03:31] Art Bell:  
-All right, hold that thought. We're at the bottom of the hour, Matthew. My guest is Matthew Alper. His book is The God Part of the Brain. And you get just that point. You pull the string. I'm Art Bell from the High Desert, Coast to Coast AM underway in the dark.
+All right, hold that thought. We're at the bottom of the hour, Matthew. My guest is Matthew Alper. His book is The God Part of the Brain. And you get to just that point. You pull the string. I'm Art Bell from the High Desert, Coast to Coast AM underway in the dark.
 
 [01:05:05] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -1036,10 +1036,10 @@ Well, first, okay. First of all, the ethics that we live by today, if we're basi
 Yes.
 
 [01:40:18] Matthew Alper:  
-We're basing all of our conduct on a book written by a bunch of guys who got together one day who had visions of some supernatural reality and decided now they were now the moral compass for all people. They were going to decide what's wrong and right for everybody. Since that time, we've now developed a very methodical science that it can also be applied to the social sciences. We apply it to our economic policies, our political policies, our sociological policies, to education policies. Why should we not apply these same sciences, these social sciences, based on methodology, on testing, on statistics?
+We're basing all of our conduct on a book written by a bunch of guys who got together one day who had visions of some supernatural reality and decided now they were now the moral compass for all people. They were going to decide what's wrong and right for everybody. Since that time, we've now developed a very methodical science that it can also be applied to the social sciences. We apply it to our economic policies, our political policies, our sociological policies, to education policies. Why should we not apply these same sciences, these social sciences, based on methodology, on testing, on statistics, to our moral gauge?
 
 [01:41:00] Art Bell:  
-Okay, just help me align to our moral gauge. Okay, well, let's have some fun here. Okay, fine. Let's envision the world where magic change has occurred and the rules have been rewritten. My question to you is: What kind of world do you envision that we would have living under these new rules? What would be different?
+Okay, well, let's have some fun here. Okay, fine. Let's envision the world where magic change has occurred and the rules have been rewritten. My question to you is: What kind of world do you envision that we would have living under these new rules? What would be different?
 
 [01:41:22] Matthew Alper:  
 Well, the whole world would be my slave race, and I would live in a very big mansion.
