@@ -177,7 +177,7 @@ All right, sir. Thank you very much. Well, so far North America, except the temp
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:24:07] Art Bell:  
-It sure is. Good day to you, everybody. Whatever time of day it is, John in Post Falls, Idaho, blasts away at me. "Come on, Art. We're getting tired of all this global warming crap. The Earth is cycling, and we can't do anything about it. You're just pushing your book and your fictional movie." Well, no, I wrote that book along with Whitley because it's what I believe is happening. The movie was just sort of a side benefit of that, and all that pushing stopped a long time ago. What I'm doing now is reporting. I'm just I'm reporting the conditions in the place where you, John, live. And if you find that uninteresting or boring, then I would be very interested to see what does excite you. Folks -
+It sure is. Good day to you, everybody. Whatever time of day it is, John in Post Falls, Idaho, blasts away at me. "Come on, Art. We're getting tired of all this global warming crap. The Earth is cycling, and we can't do anything about it. You're just pushing your book in your fictional movie." Well, no, I wrote that book along with Whitley because it's what I believe is happening. The movie was just sort of a side benefit of that, and all that pushing stopped a long time ago. What I'm doing now is reporting. I'm just I'm reporting the conditions in the place where you, John, live. And if you find that uninteresting or boring, then I would be very interested to see what does excite you. Folks -
 
 [00:25:18] Art Bell:  
 Tomorrow night, by the way, Whitley Strieber and Dr. Roger Leir, and they're going to be on in the first hour talking about a piece that's been investigated, ostensibly a piece from the Roswell crash, and what's happened? Some pretty amazing things with that investigation, and then James McCanney. So it's going to be all, all things told, a very, very interesting weekend. First time caller line, you are on the air. Hello.
@@ -976,7 +976,7 @@ The mystics of now, and when I read about string theory and M theorems and paral
 That's right.
 
 [01:32:23] Brian L. Weiss:  
-Similar to what I'm writing about now.
+Very similar to what I'm writing about now.
 
 [01:32:25] Art Bell:  
 It certainly is. All right, we were talking about the process itself, this reincarnation process, and in trying to understand it, here is one of the things that has always baffled me. As we grow older, I would like to think, though some things begin to fade, I guess, like vision and hearing, and that sort of thing, as the body erodes, we do acquire mental wisdom, and you know, it's kind of like the school of hard knocks, going through this life, and as you get older, you do acquire a certain wisdom just from having lived so long. Now, all of that would seem to go to waste if the nature of reincarnation mostly includes not remembering, recalling, or experiencing in this life whatever happened in another life. Only having it hit you subconsciously, and I don't know, causing you to have a smoking habit or some other unsavory something.
@@ -1153,7 +1153,7 @@ Absolutely.
 And so, of course, they seem to have that characteristic. So, they go on too. And I don't know that much about animal souls, or whether we come back as animals. I don't find that in my research, but I know that's an Eastern concept. It could be perhaps that we just don't remember lifetimes as animals, because maybe there's no cross-species memory. I don't know, but it's certainly fascinating that so many people do describe meeting loved animals, pets usually.
 
 [01:55:31] Art Bell:  
-Well, they do that, and you must be right about the other because you haven't run in, and I've never heard of anybody else running into, you know, a sudden memory of I don't know, having fur, you know, leading an entirely different kind of life.
+Well, they do that, and you must be right about the other because you haven't run in, and I've never heard of anybody else running into, you know, a sudden memory of I don't know, I don't know, having fur, you know, leading an entirely different kind of life.
 
 [01:55:50] Brian L. Weiss:  
 No, and usually it's a metaphor when that happens. For example, you might find yourself as a lion, and that means there's something requiring courage.
@@ -1330,7 +1330,7 @@ Right, but eventually you're going to make it through, and that's the key to it.
 Have you had any indication in your research, or would you not, of somebody who has made graduation?
 
 [02:13:48] Brian L. Weiss:  
-Oh, normally I'm seeing patients, so they didn't graduate. They tell me because sometimes, and I've studied mediums and people like that. I've studied consciousness. I want to know how people have these abilities. But in working with my patients, I find they're telling me that yeah, the people have graduated, and I guess like then they don't have to come back here, but they're helping us out from the other side because at a deeper level, we're really all connected. There's this connecting energy. We're not so separate as we seem. So in the final analysis, we don't really graduate until everybody graduates. But there are others who are on the other side helping us out now, and that makes sense. That makes sense. We're, I guess, the Christian mystic Teilhard de Chardin put it the best way for me. He said, "We are not human beings having a spiritual experience. We are spiritual beings having a human experience." So that's us.
+Oh, normally I'm seeing patients, so they didn't graduate. But they tell me because sometimes, and I've studied mediums and people like that. I've studied consciousness. I want to know how people have these abilities. But in working with my patients, I find they're telling me that yeah, the people have graduated, and I guess like then they don't have to come back here, but they're helping us out from the other side because at a deeper level, we're really all connected. There's this connecting energy. We're not so separate as we seem. So in the final analysis, we don't really graduate until everybody graduates. But there are others who are on the other side helping us out now, and that makes sense. That makes sense. We're, I guess, the Christian mystic Teilhard de Chardin put it the best way for me. He said, "We are not human beings having a spiritual experience. We are spiritual beings having a human experience." So that's us.
 
 [02:14:51] Art Bell:  
 Pretty good.
