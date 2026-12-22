@@ -244,7 +244,7 @@ And yes, I do know some things that Father Malachi and I became very close, both
 Wildcard line, you're on the air. Hi.
 
 [00:33:39] Caller 5 (John):  
-Hi. My name is John. In South Carolina.
+Hi. My name is John from South Carolina.
 
 [00:33:42] Art Bell:  
 Yes, John.
@@ -698,7 +698,7 @@ So you don't get burnt. You get back into that column of light in your own spina
 Is the animal, in this case, a cat, aware that you are now in a mode of communication with this animal that you've never been before? In other words, is it aware that suddenly a channel of communication is open that's never been open before?
 
 [01:19:10] Amelia Kinkade:  
-Yes. Yeah, and this is it's an advanced question, and it's a fascinating question, and it's something that we- well, there's that music again.
+Yes. Yeah, and this is it's an advanced question, and it's a fascinating question, and it's something that we- oh, there's that music again.
 
 [01:19:22] Art Bell:  
 Yeah.

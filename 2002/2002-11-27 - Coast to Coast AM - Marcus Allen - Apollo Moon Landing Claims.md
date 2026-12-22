@@ -470,7 +470,7 @@ No, I didn't hear that, and I would be happy to look into that. Believe me, I'm 
 Question is more like, did we take a ride, huh? Or were we on their ride, which wasn't to the moon? Who could be talking about that? I've got this very interesting article, and then the one man mentioned in here, Marcus Allen. I've got him from Great Britain. Marcus Allen actually is the British distributor and publisher of the UK edition of Nexus Magazine. Nexus, you probably all know about it, originates from Australia, deals with news and information overlooked, unreported, or even ignored by the mainstream media. Gee, would they do that? Things like hidden history, future science, alternative health issues, conspiracies, and of course UFOs. Marcus has been involved with Nexus in the UK for the past eight years, and Nexus is widely available throughout the USA and Canada. Like so many others, Marcus watched the Apollo moon landings live on TV, and at the time, applauded the apparent success of those missions. It was seven years later, after he had attended a lecture in which he questioned, in which rather, I guess, during the lecture, the whole question was questioned. The question was questioned: validity of the moon landings. Did we or did we not? He decided to carry out his own research and find out. Having worked as a photographer in London in the 1960s, Marcus was able to examine the well-known photographs issued from NASA from a professional viewpoint. He's also researched many other aspects of Apollo, as well as giving public presentations on the subject. Of which he always asks for someone to prove him wrong. To date, he says no one has. He's reluctantly come to the conclusion that it is beyond reasonable doubt some manipulation of the Apollo record, indeed, has taken place.
 
 [00:47:01] Art Bell:  
-Well, all right. I read it to you earlier, but once again from the London Telegraph, that's what got Marcus Allen here tonight. From the London Telegraph, we've got this story, which I think is very, very good. It indicates that a very large telescope in Chile is going to point itself toward the moon, and they're going to actually look for the artifacts that man is said to have left when he quested on the moon, courtesy of NASA. If that really happened, if it really happened as they say, as we saw, I too saw on television man step on the moon. I saw that the way everybody else did. Marcus Allen, not the football guy. Welcome.
+Well, all right. I read it to you earlier, but once again from the London Telegraph, that's what got Marcus Allen here tonight. From the London Telegraph, we've got this story, which I think is very, very good. It indicates that a very large telescope in Chile is going to point itself toward the moon, and they're going to actually look for the artifacts that man is said to have left when he quested on the moon, courtesy of NASA. If that really happened, if it really happened as they say, as we saw, I too saw on television man step on the moon. I saw that the way everybody else did. Marcus, Marcus Allen, not the football guy. Welcome.
 
 [00:47:48] Marcus Allen:  
 Hello. Good evening, Art.
@@ -2649,11 +2649,8 @@ Am I on the phone?
 [02:44:18] Art Bell:  
 You're on.
 
-[02:44:18] Caller 12 (Tom):  
-Yes,
-
 [02:44:18] Art Bell:  
-It's you, sir. Where are you?
+Yes, it's you, sir. Where are you?
 
 [02:44:20] Caller 12 (Tom):  
 Okay, I'm in Cherry Valley, California.
