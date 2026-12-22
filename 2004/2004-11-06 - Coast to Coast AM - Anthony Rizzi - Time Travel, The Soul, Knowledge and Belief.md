@@ -1514,7 +1514,7 @@ A pretty big skeptic on just about everything in your field, and I guess that's 
 Yes.
 
 [02:02:51] Anthony Rizzi:  
-10\. Yes. This is all string theory, and this has to do with the trying to bring in these four, these five forces. If you count electricity and magnetism as separate forces, they've been unified so long people sometimes count them as one. But those five forces, then you end up introducing all kinds of other mathematical dimensions. Now I'm very interested in string theory, and I think that it's really the best bet that I know of right now that we have to unify the forces. And you know, the only caveat that I have is I want to wait and see. I don't think I don't see any particular reason why it has to be wrong. And a matter of fact, I see lots of reasons why it gives insight into a lot of different things. So, but because of the fact that the theory itself is still being formed, and mathematically, I mean, and because of the fact that we're still looking for any of the predictions, the unique predictions it makes, outside of the fact that it seems to capture some aspects of these five forces, makes me just you know want to wait and see.
+10\. Yes. This is all string theory, and this has to do with the trying to bring in these four, these five forces. If you count electricity and magnetism as separate forces, they've been unified so long people sometimes count them as one. But those five forces, then you end up introducing all kinds of other mathematical dimensions. Now I'm very interested in string theory, and I think that it's really the best bet that I know of right now that we have to unify the forces. And you know, the only caveat that I have is I want to wait and see. I don't think I don't see any particular reason why it has to be wrong. And as a matter of fact, I see lots of reasons why it gives insight into a lot of different things. So, but because of the fact that the theory itself is still being formed, and mathematically, I mean, and because of the fact that we're still looking for any of the predictions, the unique predictions it makes, outside of the fact that it seems to capture some aspects of these five forces, makes me just you know want to wait and see.
 
 [02:04:07] Art Bell:  
 Well, about certain things we have no choice but to wait and see.
@@ -1889,7 +1889,7 @@ Yes, that's right.
 All right, wildcard line. You're on the air with Professor Anthony Rizzi. Hi.
 
 [02:36:18] Caller 16 (Gary):  
-Hi, Art. This is Gary, Bakersfield, California.
+Hi, Art. This is Gary of Bakersfield, California.
 
 [02:36:20] Art Bell:  
 Yes, Gary.
@@ -2060,7 +2060,7 @@ A baby.
 And where might people grab one up? I mean, the usual `Amazon.com`?
 
 [02:49:43] Anthony Rizzi:  
-`Amazon.com`. Our website, `iapweb.org`. Barnes & Noble is carrying them on their shelves. You know, `BarnesandNoble.com`.
+`Amazon.com`. Our website, `iapweb.org`. And Barnes & Noble is carrying them on their shelves. You know, `BarnesandNoble.com`.
 
 [02:49:55] Art Bell:  
 All right. Is this book written in a way that the kind of listeners we've had calling tonight can understand?
