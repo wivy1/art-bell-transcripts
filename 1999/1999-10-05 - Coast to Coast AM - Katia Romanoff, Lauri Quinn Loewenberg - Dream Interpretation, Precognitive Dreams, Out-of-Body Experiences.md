@@ -680,7 +680,7 @@ Well, yeah, wow was right. I sank to my knees.
 You were a believer then.
 
 [01:16:31] Art Bell:  
-Oh, it absolutely freaked me out. I sank to my knees and I was in shock for a second, and then I got up and I yelled out the now open door. I said, "I saw that." He sure did. And he said, "He said I'm stopping. I'm stopping," and it was no big deal. There's some damage to my bumper, but there's also no question about what happened to me. I had a precognitive mandated. I mean, it wouldn't leave me alone.
+Oh, it absolutely freaked me out. I sank to my knees and I was in shock for a second, and then I got up and I yelled out the now open door. I said, "I saw that." He sure did. And he said, "He said I'm stopping. I'm stopping," and it was no big deal. There was some damage to my bumper, but there's also no question about what happened to me. I had a precognitive mandated. I mean, it wouldn't leave me alone.
 
 [01:17:00] Lauri Quinn Loewenberg:  
 He certainly did.
