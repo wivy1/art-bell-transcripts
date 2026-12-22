@@ -1424,10 +1424,10 @@ Professor, I take it that you are monitoring parallel work being done, for examp
 Yes, I know Bob Jahn and Roger Nelson.
 
 [01:28:09] Art Bell:  
-Okay, good. So you well know about human consciousness.
+Okay, good. So you well know about human consciousness. Yes.
 
 [01:28:12] William A. Tiller:  
-Yes, and their device and such.
+And their device and such.
 
 [01:28:15] Art Bell:  
 Yes.
@@ -2071,10 +2071,10 @@ But our experiments show that we not only have that level, but we access magneti
 I'm going to have to take this caller away from you, professor.
 
 [02:10:03] William A. Tiller:  
-Sorry. Okay.
+Sorry.
 
 [02:10:04] Art Bell:  
-But -
+Okay, but -
 
 [02:10:06] William A. Tiller:  
 But yeah.
