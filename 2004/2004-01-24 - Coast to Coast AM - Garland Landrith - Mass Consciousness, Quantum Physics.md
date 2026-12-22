@@ -154,7 +154,7 @@ My sister's name is Lynn.
 Lynn. Well, if you woke up in the middle of the night and saw a green glowing object under Lynn's bed. Why didn't you say, "Hey, Lynn, there's something glowing under your bed"?
 
 [00:15:51] Caller 3 (Chris):  
-I did.
+I did. I did.
 
 [00:15:52] Art Bell:  
 Oh, you did.
@@ -574,7 +574,7 @@ Okay, and
 No, but nobody knows.
 
 [00:35:43] Caller 11:  
-Okay, and you know those shadow people.
+Okay, and do you know those shadow people?
 
 [00:35:47] Art Bell:  
 The shadow people, yes.
@@ -1947,7 +1947,7 @@ So, so that's what I meant when I said, do we really understand the laws of natu
 Yes, I mean, I think you're making brilliant points, brilliant philosophical questions that really, I think that.
 
 [02:05:56] Art Bell:  
-Well, yeah, but I'm trying to do in support. You see, of not of saying that we don't properly understand this force sufficiently to be just experimenting with it, I certainly like what you have done in support of the whole process in looking at these stats. That makes sense to me, and it just sort of underlines all this as being absolutely real. But when we get down to the actual use part of it, you say in support of the laws of nature. I just don't know that we properly can interpret them.
+Well, yeah, but I'm trying to do it in support. You see, of not of saying that we don't properly understand this force sufficiently to be just experimenting with it, I certainly like what you have done in support of the whole process in looking at these stats. That makes sense to me, and it just sort of underlines all this as being absolutely real. But when we get down to the actual use part of it, you say in support of the laws of nature. I just don't know that we properly can interpret them.
 
 [02:06:29] Garland Landrith:  
 I agree, and the only way they can be with a human consciousness. I don't think we can actually understand fully the laws of nature. I don't. So what I do think we can do is we can through consciousness stimulate the laws of nature through pure consciousness, and therein lies the difference. When these meditators are sent to these places, they aren't meditating on the effects; they're meditating on pure consciousness. The effects happen afterwards. This is what I was trying to talk about before with the Dean Radin's experience. Some of his experiments were done where people were focusing on machines. The others were done when they're focusing something else, but they changed the machines.

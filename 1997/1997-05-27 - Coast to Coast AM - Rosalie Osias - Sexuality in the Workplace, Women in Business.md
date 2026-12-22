@@ -57,7 +57,7 @@ What I would have said was, "What a tremendous opportunity you're getting." I wo
 You would have gone from a GS-4 to a GS-13.
 
 [00:12:53] Rosalie Osias:  
-Well, let's just say he would have owed me a lot, and I would have got much more out of that deal than just a lot of lawsuits and a lot of press. Because what you really did was she's not going to really get anything from it, and more importantly than that, what she's sending a message out to the world is don't hire women, don't get them into the workplace, don't move them up, because the minute you look at them the wrong way, the minute you touch them the wrong way, the minute you say something that doesn't sound right, you're going to have a lawsuit. And-
+Well, let's just say he would have owed me a lot, and I would have got much more out of that deal than just a lot of lawsuits and a lot of press. Because what she really did was she's not going to really get anything from it, and more importantly than that, what she's sending a message out to the world is don't hire women, don't get them into the workplace, don't move them up, because the minute you look at them the wrong way, the minute you touch them the wrong way, the minute you say something that doesn't sound right, you're going to have a lawsuit. And-
 
 [00:13:32] Art Bell:  
 Well, no, no, no. She's saying she wants her reputation back.
@@ -1162,7 +1162,7 @@ Hi, this is Rosemary from Minneapolis.
 All right.
 
 [01:48:23] Caller 11 (Rosemary):  
-Have to say, I love the show.
+I have to say, I love the show.
 
 [01:48:24] Art Bell:  
 Thank you.
@@ -1270,7 +1270,7 @@ And love your show. I'm a longtime listener.
 Thank you.
 
 [01:55:15] Caller 12 (Catherine):  
-I'm also a feminist and I'm a liberal Democrat. All those scary things thrown in together. And I figure you must be doing still another paranormal show tonight because Rosalie is obviously from another planet. Either that or the state of Oregon is from another planet. I'm trying to figure out: this is an East Coast, West Coast thing, or what? My male friends will absolutely crack up tomorrow when I tell them about this. I feel like I'm listening to the 1950s.
+I'm also a feminist and I'm a liberal Democrat. All those scary things thrown in together. And I figure you must be doing still another paranormal show tonight because Rosalie is obviously from another planet. Either that or the state of Oregon is from another planet. I'm trying to figure out if this is an East Coast, West Coast thing, or what? My male friends will absolutely crack up tomorrow when I tell them about this. I feel like I'm listening to the 1950s.
 
 [01:55:43] Art Bell:  
 In a way, you are.
