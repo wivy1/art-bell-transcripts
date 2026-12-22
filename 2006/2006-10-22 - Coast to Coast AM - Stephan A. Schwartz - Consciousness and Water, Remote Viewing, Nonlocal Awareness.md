@@ -369,10 +369,10 @@ How is this? Is this better?
 It is indeed.
 
 [00:45:40] Stephan A. Schwartz:  
-Okay. There you go.
+Okay.
 
 [00:45:41] Art Bell:  
-Yes, I like it. I like it much better. All right. Now, when she was very young, I left this part of the story out. She had her appendix removed.
+There you go. Yes, I like it. I like it much better. All right. Now, when she was very young, I left this part of the story out. She had her appendix removed.
 
 [00:45:50] Stephan A. Schwartz:  
 Right.
@@ -519,7 +519,13 @@ Oh, you're exactly right, Stephan. The placebo effect. I always wondered what th
 That by itself is, as you point out, it's absolutely astounding, and everybody just glosses right over it.
 
 [01:15:54] Stephan A. Schwartz:  
-Absolutely, yeah. No, you're right. It's extraordinary, and I think what's actually happening in healing is not that the healer's doing anything. That is, nothing's coming out of the healer. This is the part of the problem about thinking about this whole area, is that we are trapped in time, space, and so we persist in thinking that there's something coming out of the healer going into the healee. That there's some kind that when we think about communication, we think there's got to be a sender and a receiver and some kind of signal. I don't think any of that is true. I think all of that is.
+Absolutely.
+
+[01:15:56] Art Bell:  
+Yeah. No, you're right.
+
+[01:15:57] Stephan A. Schwartz:  
+It's extraordinary, and I think what's actually happening in healing is not that the healer's doing anything. That is, nothing's coming out of the healer. This is the part of the problem about thinking about this whole area, is that we are trapped in time, space, and so we persist in thinking that there's something coming out of the healer going into the healee. That there's some kind that when we think about communication, we think there's got to be a sender and a receiver and some kind of signal. I don't think any of that is true. I think all of that is.
 
 [01:16:29] Art Bell:  
 Yeah, I'm kind of stuck in that place. I'm a little stuck in that place myself because I'm, you know, I'm a radio guy and I understand.
