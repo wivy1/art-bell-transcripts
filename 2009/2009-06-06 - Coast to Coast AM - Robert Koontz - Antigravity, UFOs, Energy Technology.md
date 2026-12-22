@@ -1048,10 +1048,10 @@ Maybe I could get a look at that car. I'd really love to see that.
 I would love to see it too. You can convince yourself, and I'm convinced that this fellow is doing what he said he was doing. And by the way, to do this, you need high voltage. You need, I think, possibly 10,000 volts. I'm not exactly sure of what voltage, but you need something in the neighborhood of 6 kilohertz high voltage at 10 kilovolts.
 
 [02:23:46] Art Bell:  
-Something like that. All right. To my hometown, may never see it again. Bill in Pahrump, Nevada. You're on the air with Dr. Koontz. Hi.
+Something like that. All right. To my hometown, may never see it again. Bill in Pahrump, Nevada. You're on the air with Dr. Koontz.
 
 [02:23:54] Caller 11 (Bill):  
-Hi. How are you doing? And your hometown is a wonderful place. Let me tell you that, Art.
+Hi. Hi. How are you doing? And your hometown is a wonderful place. Let me tell you that, Art.
 
 [02:23:59] Art Bell:  
 It is indeed.
