@@ -506,7 +506,7 @@ Oh no, I'm I just oh.
 Wait a minute! I hear another one in the background. Oh no, you turned up your radio.
 
 [00:38:07] Caller 9 (Wade):  
-Oh, my radio's on. I gotta turn that down. There, they were helping me talk about things, and it's real nice to finally get a hold of you, sir. How are you tonight?
+Oh, my radio's on. I gotta turn that down. There, they were having me talk about things, and it's real nice to finally get a hold of you, sir. How are you tonight?
 
 [00:38:19] Art Bell:  
 I'm fine. Turn your radio off.
@@ -845,10 +845,10 @@ All right. Now you see that's very important. So you actually saw motion. You sa
 Oh my gosh! Yes.
 
 [00:58:28] Art Bell:  
-All right. You see, almost
+All right. You see -
 
 [00:58:29] Monica Watson:  
-Like we just lost it. Like it just was there, and then it just it was gone. It just zoomed out.
+It's almost like we just lost it. Like it just was there, and then it just it was gone. It just zoomed out.
 
 [00:58:34] Art Bell:  
 All of the lights.
