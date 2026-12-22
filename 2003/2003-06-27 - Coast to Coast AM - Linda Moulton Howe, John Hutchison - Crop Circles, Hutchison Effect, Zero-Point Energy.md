@@ -1831,7 +1831,7 @@ That's right.
 Yeah. Two thousand.
 
 [01:57:38] John Hutchison:  
-Yeah. Mark A. Solis there wrote that up. It was actually during a film crew. I actually was out here from Miramax Motion Pictures. Still, there's a lot of people want to do my whole life story.
+Yeah. Mark A. Solis there wrote that up. It was actually during a film crew. I actually was out here from Miramax Motion Pictures. Still, there's a lot of people who want to do my whole life story.
 
 [01:57:50] Art Bell:  
 I bet there are.
@@ -2581,7 +2581,7 @@ Madman Mark? Is this a no? Okay, I'm all ears. Sorry.
 Really? You haven't heard the story of Mad Man Marcum?
 
 [02:28:12] John Hutchison:  
-Don't think so.
+I don't think so.
 
 Is this about time travel?
 
