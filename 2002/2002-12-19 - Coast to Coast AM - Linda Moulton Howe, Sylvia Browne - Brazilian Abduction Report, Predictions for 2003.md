@@ -1499,7 +1499,7 @@ Well, they sort of protect us, you know, along with our angels. They sort of pro
 So, your book is Contacting Your Spirit Guide, and contacting your spirit guide is a positive, good thing to do in this lifetime.
 
 [02:07:58] Sylvia Browne:  
-Oh yeah, I think the more we can call on, it's like we talked about earlier. The harmonic convergences, call them the angels, the spirit guides, the loved ones. You know, who's to say we can't? With all the stuff that's going on, we can't raise the consciousness level of people.
+Oh yeah, I think the more we can call on, it's like we talked about earlier. The harmonic convergences, call on the angels, the spirit guides, the loved ones. You know, who's to say we can't? With all the stuff that's going on, we can't raise the consciousness level of people.
 
 [02:08:15] Art Bell:  
 And you think that the meditation exercises in the CD is the
@@ -1517,7 +1517,7 @@ Absolutely know it will because it's like finding a place for them to come. You 
 Why did you write this book?
 
 [02:08:39] Sylvia Browne:  
-Because everyone wanted to know what their spirit guide was and if they had one and what their name was, and so I've always had my ear to the rail. Whatever anybody wants, that's why I wrote Life on the Other Side or The Other Side and Back. It's because after you garnered all these years of information, you think, why do you want to keep it yourself? Why don't you want to put it out there?
+Because everyone wanted to know what their spirit guide was and if they had one and what their name was, and so I've always had my ear to the rail. Whatever anybody wants, that's why I wrote Life on the Other Side or The Other Side and Back. It's because after you've garnered all these years of information, you think, why do you want to keep it to yourself? Why don't you want to put it out there?
 
 [02:09:02] Art Bell:  
 Again, you have considered and absolutely reject the concept that it could be all baloney.
