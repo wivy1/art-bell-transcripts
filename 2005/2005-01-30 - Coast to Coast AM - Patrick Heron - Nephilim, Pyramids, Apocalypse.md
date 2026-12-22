@@ -1330,7 +1330,7 @@ Besides, who's in heaven?
 [02:21:15] Art Bell:  
 Besides, who's in heaven? Yeah.
 
-[02:21:17] Art Bell:  
+[02:21:17] Patrick Heron:  
 I don't think there are. I think we're the only show that's going on at the moment. The only show in the world.
 
 [02:21:21] Art Bell:  
