@@ -1724,7 +1724,7 @@ Thank you for my call.
 All right, you're, you're. Thank you for making it. and you were a little breaking up there, but, but okay. Let's let's stick with the phone for a moment and go to Pennsylvania. Hello there. You're on the air with Elaine. Hello, Pennsylvania.
 
 [02:13:18] Caller 18:  
-Dooby dooby doo. On Bigfoot looking at you. I mean, look, look. Elaine sounds like a very nice woman, but she's either a pathological liar or a complete toke. I mean, she said earlier in the interview, right, that the Bigfoot sits there so long in one particular area that it actually kills the grass. But she can't get a photograph of it. There's just no way. We get photographs of celebrities. We get photographs of obscure, rare creatures of all you know sizes and shapes. I just can't buy that she can't get a clear shot of this Bigfoot for years.
+Dooby dooby doo. On Bigfoot looking at you. I mean, look, look. Elaine sounds like a very nice woman, but she's either a pathological liar or a complete kook. I mean, she said earlier in the interview, right, that the Bigfoot sits there so long in one particular area that it actually kills the grass. But she can't get a photograph of it. There's just no way. We get photographs of celebrities. We get photographs of obscure, rare creatures of all you know sizes and shapes. I just can't buy that she can't get a clear shot of this Bigfoot for years.
 
 [02:14:05] Elaine:  
 I don't go out there in the middle of the night looking for Bigfoot sitting in the grass.
