@@ -1316,7 +1316,7 @@ What do you mean? They don't. They don't hear the demon speaking. As the little 
 [01:43:47] Brendan Cook:  
 Yeah. When this happened, I mean, it's it goes back to what we were saying about EVP. They're not hearing any of this. And then, can you imagine what a shock that is to go back and hear it?
 
-[01:43:53] Jimmy Chunga:  
+[01:43:58] Jimmy Chunga:  
 And the little boy says, "You know, I saw something move on the screen, but it's not there anymore." As the EVP is coming. Well,
 
 [01:44:04] Art Bell:  
