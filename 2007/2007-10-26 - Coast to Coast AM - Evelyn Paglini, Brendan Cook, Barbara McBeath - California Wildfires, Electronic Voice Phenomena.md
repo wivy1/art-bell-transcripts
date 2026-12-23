@@ -1894,7 +1894,7 @@ This was recorded on the laptop.
 On a laptop. So you just left the laptop with a what? What kind of mic?
 
 [01:47:23] Brendan Cook:  
-This was not the condenser mic. This was just a standard external mic that we use.
+This was not the condenser mic. This was just a standard external mic that we used.
 
 [01:47:28] Art Bell:  
 Everybody left the building. You just left it there for what hours?
