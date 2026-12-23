@@ -1577,7 +1577,7 @@ But not something you really want to do to excess.
 No, I don't believe in it honestly myself. I mean, I believe that it exists.
 
 [01:57:41] Art Bell:  
-Oh, it happens. It happened to me once, and it so surprised me. It shocked me, and it was instantaneous. It so shocked me that I popped right. I went right back in my body. But-
+Oh, it happens. It happened to me once, and it so surprised me. It shocked me, and it was instantaneous. It so shocked me that I popped right. I went right back into my body. But-
 
 [01:57:54] Sylvia Browne:  
 I did not. I wasn't thrilled about it. I did it once during a tantric yoga situation, and I was like you. I popped out, and I said, "Well, I don't like anything where I feel out of control." And for that moment, I really felt out of control, and I thought-
@@ -1661,7 +1661,7 @@ Well, I think that they're always there. I think it makes it nice though just to
 So it's just a matter of stepping back and.
 
 [02:01:36] Sylvia Browne:  
-That's right. Stepping back. My spirit guide always says, "Please don't be in the body. Try to be above the body." I think we get too earthbound in this body, and I don't mean like we're talking about earlier in a state of astral, but be a little bit removed from. Don't be so earthbound, you know, because it's like illness or anything else. You get too settled in your body, you get too involved in your own aches and pains, you're just miserable. Somebody calls on the phone that's happy and wants to take you out somewhere, and all of a sudden you forget all that and you go out and have a great time.
+That's right. Stepping back. My spirit guide always says, "Please don't be in the body. Try to be above the body." I think we get too earthbound in this body, and I don't mean like we were talking about earlier in a state of astral, but be a little bit removed from. Don't be so earthbound, you know, because it's like illness or anything else. You get too settled in your body, you get too involved in your own aches and pains, you're just miserable. Somebody calls on the phone that's happy and wants to take you out somewhere, and all of a sudden you forget all that and you go out and have a great time.
 
 [02:02:06] Caller 13 (Amy):  
 Right. Well, thank you very much, and I'll be seeing you in Minneapolis in October.
@@ -1679,13 +1679,13 @@ Yes, it's been like that for the last two years.
 Do you like to travel, Sylvia?
 
 [02:02:21] Sylvia Browne:  
-I guess so. I, you know, it's sort of like if it's Tuesday, it's got to be Belgium or whatever. Or, but yeah, I really do, and I love the people. I mean, I don't think there's anything better than to be able to talk to people in audience where you feel the warmth and the love, and they're with you. I think that's the greatest euphoria.
+I guess so. I, you know, it's sort of like if it's Tuesday, it's got to be Belgium or whatever. Or, but yeah, I really do, and I love the people. I mean, I don't think there's anything better than to be able to talk to people in an audience where you feel the warmth and the love, and they're with you. I think that's the greatest euphoria.
 
 [02:02:41] Art Bell:  
 Well, they're sure with you this morning. Hold on, we'll be right back to you. Sylvia Browne is my guest. Her number one bestseller is a book that I guess you better check out. It's called The Other Side and Back. The Other Side and Back. It's a very good title, actually. I'm Art Bell, and this, of course, is Coast to Coast AM. And by the way, congratulations to somebody who caught a still frame of a meteor on a little show we're putting on tonight. We'll have that posted at the end of the program, unless I get a better one between now and then.
 
 [02:03:38] Art Bell:  
-All right, here we go again. The final segment with Sylvia Browne, who has really been a trooper and hung in there the whole time, doing very well, I must say. All right, well here they come. A lot of people want to talk to you. First-time caller line, your turn with Sylvia Browne. Good morning.
+All right, here we go again. The final segment with Sylvia Browne, who has really been a trooper and hung in there the whole time. You're doing very well, I must say. All right, well here they come. A lot of people want to talk to you. First-time caller line, your turn with Sylvia Browne. Good morning.
 
 [02:03:54] Caller 14 (Debbie):  
 Hi, I'm Debbie from Mesquite.
