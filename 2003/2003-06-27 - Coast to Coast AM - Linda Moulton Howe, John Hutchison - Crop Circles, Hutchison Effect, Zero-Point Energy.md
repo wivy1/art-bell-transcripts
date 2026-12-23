@@ -1855,10 +1855,10 @@ I have a. Or you have a
 20 millimeter anti-aircraft gun. You have one.
 
 [01:58:42] John Hutchison:  
-Mm hmm. Used to work on Navy ships. See,
+Mm hmm. Used to work on Navy ships.
 
 [01:58:44] Art Bell:  
-John, you know they have problems with that kind of thing these days. I think pilots probably are made nervous by the knowledge that there's people with anti-aircraft guns out on their balconies. That why would you have that?
+See, John, you know they have problems with that kind of thing these days. I think pilots probably are made nervous by the knowledge that there's people with anti-aircraft guns out on their balconies. That why would you have that?
 
 [01:58:58] John Hutchison:  
 Oh, I like I like armaments. I'm a historian for old guns and stuff too, and machine tools and radio equipment, surplus and more surplus. And I had, you know, the best part of my life was when I had the chance to work on three destroyers. And the deal was I didn't ask for any money. I just took care of the care of the cannons and take anything off the ships I wanted. So I did. I took a lot off the ships, including my aircraft gun. Plus the original X.
