@@ -1484,7 +1484,16 @@ Yes, I mean that's something that the group has talked about.
 And I mean at this point that seems to make the most sense. So you all get together, and I presume that you discuss the work you're doing and the results you're getting and the implications of the work that you're doing, don't you?
 
 [01:18:31] Brendan Cook:  
-Every day. Every day. Yeah. Every day. Every day.
+Every day.
+
+[01:18:32] Art Bell:  
+Every day?
+
+[01:18:33] Brendan Cook:  
+Yeah. Every day.
+
+[01:18:34] Barbara McBeath:  
+Every day.
 
 [01:18:35] Art Bell:  
 What do you think the implications are? In other words, if eventually this is taken up like crazy and people actually prove to themselves there is another side, another dimension, heaven or hell or whatever it is that we're communicating with here, what are the implications of that?
