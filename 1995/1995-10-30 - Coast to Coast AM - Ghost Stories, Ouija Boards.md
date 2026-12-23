@@ -2573,7 +2573,7 @@ Jacksonville, Florida.
 All right, good to have you.
 
 [02:37:31] Caller 26:  
-It's great to be here. I've been enjoying your ghost stories, and it's one of the few times I've been able to tune in here and everything.
+It's great to be here. I've been enjoying your ghost stories, and it's one of the few times I've been able to tune you in here and everything.
 
 [02:37:40] Art Bell:  
 What, what station are you managing to get us on?
@@ -3110,7 +3110,7 @@ I am very, very happy.
 I'm. Is is that tell everybody? I've really not been soliciting comment yet, but is that one quality book or what?
 
 [03:04:06] Caller 34 (Robert):  
-Oh yes, there it is. It's much better than I thought it would be.
+Oh, yes, sir, it is. It's much better than I thought it would be.
 
 [03:04:09] Art Bell:  
 Well, there you are. I'm glad to hear it. We'll we'll do a day later this week and solicit comment. Anyway, it is Ghost to Ghost night.
