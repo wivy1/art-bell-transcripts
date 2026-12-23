@@ -1007,7 +1007,13 @@ One question at a time, sir. Okay.
 Well, that was a comment.
 
 [01:07:38] Art Bell:  
-That was quite a serving. That was a comment. You do agree with that, doctor? She agrees.
+That was quite a serving.
+
+[01:07:39] Caller 6:  
+That was a comment.
+
+[01:07:40] Art Bell:  
+You do agree with that, doctor? She agrees.
 
 [01:07:43] Caller 6:  
 Okay. And my question is: Do you believe that there is only one form under the ground, and that the installation they work in is a robot warehouse? And listen off the air.
@@ -1184,10 +1190,10 @@ I got you all right, and I guess that is what you're saying too.
 Well, there's good and bad among all of them.
 
 [01:16:59] Art Bell:  
-All right, first time caller line. You're on the air with Doctor Lockwood. Hi.
+All right, first time caller line. You're on the air with Doctor Lockwood.
 
 [01:17:03] Caller 10 (Bill):  
-Yeah, hi. This is Bill from Nebraska.
+Hi. Yeah, hi. This is Bill from Nebraska.
 
 [01:17:05] Art Bell:  
 Hello, Bill.
@@ -1442,10 +1448,10 @@ And that's where you are. You're adjacent, outside or inside or what?
 Yeah, I'm outside of a grocery store. How'd you like the comic book art? Yeah, there's a truck driver over there. He's loading up the truck, or it's the bagel guy delivering bagels.
 
 [01:34:42] Art Bell:  
-Is there anybody there that you could call to the phone?
+Is there anybody there that you could call to the phone to confirm my story?
 
 [01:34:47] Mr. Fidget:  
-To confirm my story. Hey buddy, can you confirm something for me? I got this guy walking over from a truck. He's curious. So, Art, as long as I'm on the line.
+Hey buddy, can you confirm something for me? I got this guy walking over from a truck. He's curious. So, Art, as long as I'm on the line.
 
 [01:34:58] Art Bell:  
 Yes.
@@ -3225,10 +3231,10 @@ No, I've actually been engaged in having a logistical manager and dealing with m
 This happened in front of a whole crowd of people, huh?
 
 [02:51:58] Mr. Fidget:  
-Yeah, there was a whole line of witnesses that saw me effectively at some business which will remain nameless. They have a no bike, skateboard, or rollerblade policy, and I asked him about what that meant, and he told me what it meant, and I responded to try to understand what it meant. And then another guy I wasn't even talking to turned around, said, "Well, if you don't like the policy, you can leave." I said, "Well, hey, I don't have a problem with policy." He said, "I told you to leave." I said, "Hey, you treat me like that. You're right. I'm going to leave, but I need my bike." He said, "No, you get across the tracks right now, or you're going to jail for trespassing." And I said, "Hey, look, you moron, you can't take my bike." And then they threw me down on the ground, and so I got four witnesses that saw me
+Yeah, there was a whole line of witnesses that saw me effectively at some business which will remain nameless. They have a no bike, skateboard, or rollerblade policy, and I asked him about what that meant, and he told me what it meant, and I responded to try to understand what it meant. And then another guy I wasn't even talking to turned around, said, "Well, if you don't like the policy, you can leave." I said, "Well, hey, I don't have a problem with policy." He said, "I told you to leave." I said, "Hey, you treat me like that. You're right. I'm going to leave, but I need my bike." He said, "No, you get across the tracks right now, or you're going to jail for trespassing." And I said, "Hey, look, you moron, you can't take my bike." And then they threw me down on the ground, and so I got four witnesses that saw me saying...
 
 [02:52:30] Art Bell:  
-Saying, "Was this an actual cop or like a renter?"
+Was this an actual cop or like a renter?
 
 [02:52:32] Mr. Fidget:  
 That was a renter. It was a company security guard. But you know, the thing is, though, he was doing the best thing that he could do. I don't fault that man because he wouldn't have made that decision if he didn't think it was the right thing to do. But in the future, I'd like to see that company have a mediation.
