@@ -635,7 +635,7 @@ Sylvia Browne is my guest. Do you wonder what it would be like to have a lot of 
 Once again, Sylvia Browne. I'm Art Bell on Coast to Coast AM. Sylvia, welcome back.
 
 [01:05:43] Sylvia Browne:  
-Oh, it's good to be there.
+Oh, it's good to be back.
 
 [01:05:45] Art Bell:  
 Sylvia, do you... This is hard to put into words. Do you receive this just in the normal process of thinking? I mean, we all have imaginations, and we can let our minds wander, and various things will occur to us. Is... does it occur to you in that manner? When you get - when you do a reading on somebody, or you get information on that person,
