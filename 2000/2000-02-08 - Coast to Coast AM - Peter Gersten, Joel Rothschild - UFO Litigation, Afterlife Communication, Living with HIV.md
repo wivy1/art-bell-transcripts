@@ -1312,7 +1312,7 @@ So
 [01:54:52] Joel Rothschild:  
 Anyway, after that, needless to say, we were very close friends.
 
-[01:54:54] Art Bell:  
+[01:54:56] Art Bell:  
 Wow, that's an amazing story. And he referenced one other story. I don't
 
 [01:55:00] Joel Rothschild:  
