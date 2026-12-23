@@ -1172,10 +1172,10 @@ Right.
 Notice the geometry of these reflections.
 
 [01:11:01] Art Bell:  
-I know this is such a stopper. It looks
+I know. This is such a stopper.
 
 [01:11:04] Richard C. Hoagland:  
-Like panels. It looks like aluminum siding.
+It looks like panels. It looks like aluminum siding.
 
 [01:11:07] Art Bell:  
 It really does.
@@ -1664,10 +1664,10 @@ Well, disconnect.
 Let me let me just give you the disconnect. Yep. We resemble apes. Does that mean they created us or we created them?
 
 [01:38:32] Richard C. Hoagland:  
-No, we're related. We're part of the same family. We're genetically related. See,
+No, we're related. We're part of the same family. We're genetically related.
 
 [01:38:36] Michael Heiser:  
-That's a whole different question.
+See, that's a whole different question.
 
 [01:38:37] Richard C. Hoagland:  
 No, it isn't. Ah, we evolved from, or they evolved from, that kind of relatedness.
