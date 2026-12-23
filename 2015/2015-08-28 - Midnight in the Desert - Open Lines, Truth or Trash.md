@@ -753,7 +753,7 @@ No, I know I've done it myself.
 I take everything out of the room. There's literally furniture. There are lamps, everything. There's nothing in the room. I'm now I'm standing in the other room. My roommate never got out of his chair. He was watching a ball game.
 
 [00:33:24] Art Bell:  
-They thought you lost your mind.
+Probably thought you lost your mind.
 
 [00:33:27] Caller 16 (Jereen):  
 Exactly. And I'm saying, man, it's got to be here. It's got to be here. What's the deal? He's like, oh, you left it someplace. You know, you took it somewhere or whatever. I walk back in the room, and there's my tamp in the middle of the floor.

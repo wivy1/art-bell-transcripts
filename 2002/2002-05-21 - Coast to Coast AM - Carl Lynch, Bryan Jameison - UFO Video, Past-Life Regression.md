@@ -1544,7 +1544,7 @@ No, quite often they think it's a baloney after they're done with it.
 Oh, really?
 
 [01:43:36] Bryan Jameison:  
-Oh, sure. I mean, during the process, somebody will be regressed into some past life, and they'll say, you know, I've got to be making this all up. And I say, well, what are you doing? Well, I'm eating gruel. Well, how does your gruel taste? You know, and they say it's horrible. So, you know, it's just not the kind of experiences that people would choose to fantasize. And at least half of the people that I regress the first ten years in doing this didn't believe in reincarnation and didn't believe in past lives and didn't believe that
+Oh, sure. I mean, during the process, somebody will be regressed into some past life, and they'll say, you know, I've got to be making this all up. And I say, well, what are you doing? Well, I'm eating gruel. Well, how does your gruel taste? You know, and it tastes horrible. So, you know, it's just not the kind of experiences that people would choose to fantasize. And at least half of the people that I regress the first ten years in doing this didn't believe in reincarnation and didn't believe in past lives and didn't believe that
 
 [01:44:03] Art Bell:  
 Some of the trouble with all this is that people have guilt about things they've done in this life, and so when they turn to fantasy, they in effect are punishing themselves. Now, that could be true, couldn't it?
