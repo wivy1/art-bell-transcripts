@@ -284,7 +284,7 @@ And now, here from Chicago - he's actually in this country right now, I think Ch
 Hi Art, how are you doing? Nice to talk to you again.
 
 [00:42:52] Art Bell:  
-Good, great to talk to you as well, Graham. I've been following really closely a story down off the coast of Cuba.
+Good, great to talk to you as well, Graham. Graham, I've been following really closely a story down off the coast of Cuba.
 
 [00:43:02] Graham Hancock:  
 Me too.
@@ -615,7 +615,7 @@ Yeah, it does. Although I remain convinced that the inquiry into the mystery of 
 How do you come up with that from what you've studied?
 
 [01:24:37] Graham Hancock:  
-Well, it's very for me. It's very clear in the ancient Egyptian religion and how this evolved into another religion around about the time of Christ that was generally known by the term Gnosticism, and Gnosticism means knowledge. It's not a religion of faith. It's a religion of knowledge of finding the key to life and of finding it by personal experience and personal inquiry. Again and again, if you study the ancient Egyptian religious texts, you see that there is this emphasis on knowledge, of understanding, and of living our life as though it were a work of art that we are given seventy or whatever years to however many we get to work on and to perfect. And this is so far removed from the notion of blind faith that we find in more recent religions, and it's always been interesting to me that Gnosticism and Hermeticism, which I do believe are the intellectual descendants of the ancient Egyptian faith, the ancient Egyptian religion, how they were stamped out and punished by the Christian Church, unfortunately, in the early days, there were terrible burnings and persecutions.
+Well, it's very for me. It's very clear in the ancient Egyptian religion and how this evolved into another religion around about the time of Christ that was generally known by the term Gnosticism, and Gnosticism means knowledge. It's not a religion of faith. It's a religion of knowledge of finding the key to life and of finding it by personal experience and personal inquiry. Again and again, if you study the ancient Egyptian religious texts, you see that there is this emphasis on knowledge, of understanding, and of living our life as though it were a work of art that we are given seventy or whatever years to however many we get to work on and to perfect. And this is so far removed from the notion of blind faith that we find in more recent religions, and it's always been interesting to me that Gnosticism and Hermeticism, which I do believe are the intellectual descendants of the ancient Egyptian faith, of the ancient Egyptian religion, how they were stamped out and punished by the Christian Church, unfortunately, in the early days, there were terrible burnings and persecutions.
 
 [01:25:52] Art Bell:  
 Can you explain Gnosticism?

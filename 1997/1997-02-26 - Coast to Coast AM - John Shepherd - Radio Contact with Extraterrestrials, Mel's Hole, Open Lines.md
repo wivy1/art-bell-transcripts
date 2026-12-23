@@ -1792,7 +1792,7 @@ Well, the only reason why I imagine, I mean, that I feel this way is because it.
 It happens here.
 
 [02:33:39] Caller 23:  
-Yeah, that's what I'm saying. We're a fluke of nature, is what I'm saying. It would just be... it's so impossible for it even happening anywhere else. It... God doesn't even know what happened here, is my opinion.
+Yeah, that's what I'm saying. We're a fluke of nature, is what I'm saying. It would just be... it's so impossible for it to even happen anywhere else. It... God doesn't even know what happened here, is my opinion.
 
 [02:33:52] Art Bell:  
 God doesn't know what happened here.
@@ -2629,7 +2629,7 @@ Good morning, WKXY, Sarasota. Good job, Art, interviewing that man just now with
 Very interesting, huh?
 
 [03:11:24] Caller 35:  
-But that was a good job you did. But you have said before that sometimes people who are not really articulate are really people who have a lot to say. And when he first started talking, you stayed with him, and you drew him out. And anyway, I really appreciate you because what you have said that sometimes ordinary people have extraordinary aptitudes or gifts. So thank you.
+But that was a good job you did. But you have said before that sometimes people who are not really articulate are really people who have a lot to give. And when he first started talking, you stayed with him, and you drew him out. And anyway, I really appreciate you because what you have said that sometimes ordinary people have extraordinary aptitudes or gifts. So thank you.
 
 [03:11:55] Art Bell:  
 Well, thank you.
