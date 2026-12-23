@@ -1117,7 +1117,7 @@ When you speak to people who do have fame, very few say that say they enjoy that
 Right.
 
 [01:15:42] Burt Kearns:  
-You can you know get to the front of the line at a movie theater, right? But you have lost your privacy.
+You can you know get to the front of the line in a movie theater, right? But you have lost your privacy.
 
 [01:15:48] Art Bell:  
 That's right, and that's a big price.
@@ -1369,7 +1369,7 @@ Well, then it moves over to the internet, and you get what they have the show, S
 Well, that man was seriously hurt. I mean, they showed the skin peeling off his hands. He obviously was badly burned.
 
 [01:31:13] Burt Kearns:  
-Yes, it was hard to look at. They were they I thought they were tasteful in what they showed, but even then, it was much more than anything I expected to see on CBS. But then it goes to show that you know these are supposed to be game shows, and these are people who are really you know putting their lives on the line? I mean, there was trouble behind the scenes at Temptation Island. There was a hurricane that tore through that set.
+Yes, it was hard to look at. They were they I thought they were tasteful in what they showed, but even then, it was much more than anything I've expected to see on CBS. But then it goes to show that you know these are supposed to be game shows, and these are people who are really you know putting their lives on the line? I mean, there was trouble behind the scenes at Temptation Island. There was a hurricane that tore through that set.
 
 [01:31:36] Art Bell:  
 Really,
@@ -1537,7 +1537,7 @@ Right. I think they followed up with a sexiest bachelor special instead. If you 
 Burt, who sits around and thinks these things up?
 
 [01:38:53] Burt Kearns:  
-Well, these kind of shows, there are a number of independent producers and production companies who sit around and say what you know. How do we get on this bandwagon? What's the next one? What do we do? There's also a mad genius at Fox named Mike Darnell, who they keep tucked away there, and they say we're never going to do one of these kind of shows ever again. It was so embarrassing, but they when they need the ratings, they go to the genius and he comes up with these shows that will rate at all costs.
+Well, these kind of shows, there are a number of independent producers and production companies who sit around and say what you know. How do we get on this bandwagon? What's the next one? What do we do? There's also a mad genius at Fox named Mike Darnell, who they keep tucked away there, and they say we're never going to do one of these kind of shows ever again. It was so embarrassing, but they when they need the ratings, they go to the genius and he comes up with these shows that we'll rate at all costs.
 
 [01:39:22] Art Bell:  
 I had my wife and I had an idea that we wanted to submit to Fox, and somebody has actually we did submit it to Fox, and we thought, you know, do something like Big Brother, except instead go to a place a haunted house, and I mean a real haunted house, and put ten people in there and in their rooms, and then proceed after you've told them the story of the house, and you've related the real hauntings that have actually gone on. And TV is very good at this with special effects. Proceed to scare the holy hell out of them, and see who's going to run out, who's going to bail, how the bonding, the sexual tension, all the rest of it that'll go on. But I mean, just really scare the hell out of these people. And I haven't heard back yet, but we'll see.
@@ -2125,7 +2125,7 @@ And I'd like to say, Art, stay on the radio. You're Mr. Radio. You never belong 
 Trust me, I know.
 
 [02:10:06] Caller 7:  
-And I think it's interesting that Henry David Thoreau said never read the newspaper because there was no TV in that day. He said that it's just gossip. It makes you judgmental and it takes your focus off the important, good things of life. But I'd like to ask Burt if he thought The Truman Show was prophetic, and if he ever feels a twinge of guilt, you know, maybe just a little twinge of guilt for what's going on TV now.
+And I think it's interesting that Henry David Thoreau said never read the newspaper because there was no TV in that day. He said that it's just gossip. It makes you judgmental and it takes your focus off the important, good things of life. But I'd like to ask Burt if he thought The Truman Show was prophetic, and if he ever feels a twinge of guilt, you know, maybe just a little twinge of guilt for what's going on on TV now.
 
 [02:10:35] Burt Kearns:  
 Yeah,
