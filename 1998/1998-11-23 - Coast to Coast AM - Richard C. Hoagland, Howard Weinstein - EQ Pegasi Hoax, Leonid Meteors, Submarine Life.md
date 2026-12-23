@@ -348,7 +348,7 @@ My comment on that show was, doesn't it seem weird to you? I don't know how you 
 I didn't pick him.
 
 [00:24:38] Caller 1:  
-Oh, okay. So that makes it even more so. It seems to me really strange that of the people to come on to your show, they would pick to send somebody who would never even listen to your show.
+Oh, okay. So that makes it even more so. It seems to me really strange that of the people to come on to your show, they would pick to send somebody who had never even listened to your show.
 
 [00:24:48] Art Bell:  
 I thought it strange myself.

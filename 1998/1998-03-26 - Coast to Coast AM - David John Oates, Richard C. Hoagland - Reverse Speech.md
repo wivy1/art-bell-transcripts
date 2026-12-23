@@ -2673,7 +2673,7 @@ I've got his email address. I can send that to you, if you'd like.
 Well, that's helpful. Anything is helpful. So many people will write to me and ask me to have this person or that person on, but no way to contact them.
 
 [02:43:32] Caller 10 (Mike):  
-Right. I figured I'd do it for you instead of asking you to do it. I'd see if I could take care of it. And he hasn't gotten back to you, but it was just yesterday though.
+Right. I figured I'd do it for you instead of asking you to do it. I'd see if I could take care of it. And he hasn't gotten back to me, but it was just yesterday though.
 
 [02:43:39] Art Bell:  
 All right, my friend. Thank you. You have a good night. You take care. Hi, Art. Here's the fax. Hey, I'll try it. The time machine, really? Try and send a friend first, or better yet, maybe an enemy. He he. But seriously, if you do go, make sure someone is there watching you and documenting it with video or something, so at least maybe they'll be able to help get you back. Boy, you know, I am not Mad Man Marcum. Now, I was willing to go document Mad Man Marcum's march through the Arch. That was slightly metaphorical, but I'm not sure that I want my march through the arch documented. I kind of like where I am, and as I said, if I was sure I could get back, then I'd try it. Tonight I can't tell you whether I'm going to or not. Anyway, my time machine arrived. I've got a picture of it on my website. I'm going to leave it there because I know a lot of you want to see it. So, if you go to my webcam, just click on the webcam, you will see the machine. I took that photo just oh a couple of minutes before I went on the air. Second tech, west of the Rockies, you're on the air.

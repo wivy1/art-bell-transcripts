@@ -1155,7 +1155,7 @@ I'm writing a book about it.
 Well, it's an awfully interesting conjecture, sir. Ann, with regard to the nature of time and time travel, is this something you have considered?
 
 [01:17:13] Ann Druffel:  
-I've considered it as a theory that some scientists are espousing that UFOs are time machines for the future.
+I've considered it as a theory that some scientists are espousing that UFOs are time machines from the future.
 
 [01:17:22] Art Bell:  
 Sure. Sure.
