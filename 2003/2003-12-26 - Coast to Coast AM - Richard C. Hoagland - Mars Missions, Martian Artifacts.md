@@ -2630,10 +2630,10 @@ All right,
 Where we go through all the weird areas I've been right will be appropriate.
 
 [02:38:59] Art Bell:  
-Oh, I'd love to. All right, wild card line. You're on the air with Richard C. Hoagland. Hi. Hi.
+Oh, I'd love to. All right, wild card line. You're on the air with Richard C. Hoagland.
 
 [02:39:06] Caller 6 (Meredith):  
-My name's Meredith, and I'm calling from Georgia.
+Hi. Hi. My name's Meredith, and I'm calling from Georgia.
 
 [02:39:10] Art Bell:  
 Okay, Meredith.
@@ -2671,8 +2671,11 @@ Well, we well we don't buy into it. We have data that confirms it's the tidal mo
 [02:40:05] Art Bell:  
 That's where people actually lived, and then they built this monument on Mars.
 
-[02:40:10] Richard C. Hoagland:  
-No, no, no, that's what Tom said. That's what Tom thought. No, no, no, no, no, no, no. Don't confuse Tom's ideas with mine. Tom thinks they lived on this other planet. I don't.
+[02:40:10] Art Bell:  
+No, no, no, that's what Tom said. That's what Tom thought.
+
+[02:40:13] Richard C. Hoagland:  
+No, no, no, no, no, no, no. Don't confuse Tom's ideas with mine. Tom thinks they lived on this other planet. I don't.
 
 [02:40:19] Art Bell:  
 Oh.
