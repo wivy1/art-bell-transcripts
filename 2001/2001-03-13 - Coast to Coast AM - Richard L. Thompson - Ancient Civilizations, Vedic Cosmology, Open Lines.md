@@ -2087,7 +2087,7 @@ Okay, thank you.
 Okay, thank you, and take care. That just came rolling off my lips. I don't know. There are many I have interviewed. Now I think thousands of people. So that was just a recent one that came to mind. West of the Rockies, you're on the air. Hi.
 
 [02:36:46] Caller 16:  
-Good morning, Art.
+Morning, Art.
 
 [02:36:46] Art Bell:  
 Good morning.
@@ -2211,7 +2211,7 @@ Now, this is regarding. Let me tell you what it's about before I start to explai
 Yes.
 
 [02:40:56] Caller 17 (James):  
-And now the pineal gland metabolizes melatonin is the first step.
+And now the pineal gland metabolizes melatonin as the first step.
 
 [02:41:00] Art Bell:  
 Now, did you hear all of what he said about the production of DMT? For example, the spike in the fetus on the 49th day.
