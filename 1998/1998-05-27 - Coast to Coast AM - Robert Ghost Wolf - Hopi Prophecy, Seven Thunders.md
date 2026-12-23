@@ -239,10 +239,10 @@ I mean, for first time caller.
 You are nervous.
 
 [00:27:29] Caller 4:  
-Yeah. All right.
+Yeah.
 
 [00:27:30] Art Bell:  
-What's up?
+All right. What's up?
 
 [00:27:30] Caller 4:  
 I'm highly nervous. I'm very rambunctious type.
