@@ -142,13 +142,13 @@ Classified information that has been collected and not disseminated, and that we
 I'm wondering if you've ever been close enough that you've received a sort of a back channel, subtle warning.
 
 [00:16:16] Chris Carter:  
-No, I've never actually had any warnings. I had a funny thing happen to me when we first started the X-Files. We had were calling the FBI to get information on procedure and protocol, and they were answering our questions very happily and dutifully, and then all of a sudden they shut us, cut us off.
+No, I've never actually had any warnings. I had a funny thing happen to me when we first started the X-Files. We were calling the FBI to get information on procedure and protocol, and they were answering our questions very happily and dutifully, and then all of a sudden they shut us, cut us off.
 
 [00:16:33] Art Bell:  
 Oh!
 
 [00:16:34] Chris Carter:  
-And well, we weren't even on the air then, so they didn't know I was just some you know upstart Hollywood type. And they, as the show came close to air, probably two weeks from air, the FBI called and in a kind of alarming way and said, "Who are you and why are you doing this?" And it was one of those sort of you know instant fears where you think that the ghost of Uri Geller is going to come and shut you down.
+And well, we weren't even on the air then, so they didn't know I was just some you know upstart Hollywood type. And they, as the show came close to air, probably two weeks from air, the FBI called in a kind of alarming way and said, "Who are you and why are you doing this?" And it was one of those sort of you know instant fears where you think that the ghost of Uri Geller is going to come and shut you down.
 
 [00:17:01] Art Bell:  
 Well, they're not so obvious in the way they work, Chris. They're not so obvious. It can be in a lot more subtle ways. I mean, Harsh Realm is gone, but and we talk about a lot of things about why we think it might be gone, but maybe we don't truly know.
@@ -163,7 +163,7 @@ You know, you sound a lot like Lance Henriksen. You've got that quality to your 
 He was perfect in that part, wasn't he?
 
 [00:17:33] Chris Carter:  
-Yes, he was. He was the person I wrote it for. I and no one else could have done it like he.
+Yes, he was. He was the person I wrote it for. No one else could have done it like he.
 
 [00:17:40] Art Bell:  
 So you knew beforehand when you approached him, did he have the same zeal?
@@ -361,7 +361,7 @@ And I try to do something different. As I have done over the past while with X-F
 Well, I think the entertainment industry, taken as a whole, ran out of ideas years ago, and it just seems like we're seeing them regurgitated all over the place. And that's kind of why I stepped away from what I was doing about a decade ago and began doing something. I was sick of it all.
 
 [00:34:53] Chris Carter:  
-Yeah. Well, I mean, you have to. There's nothing worse than working. You know, at something you're unhappy at, and.
+Yeah. Well, I mean, you have to. There's nothing worse than working with something you're unhappy at, and.
 
 [00:35:01] Art Bell:  
 That's right.
@@ -1180,7 +1180,7 @@ You really could get in trouble for that kind of thing, or hold it right there. 
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:37:27] Art Bell:  
-Do you believe in miracles, prayer, what we're doing right now-do you think they're the same thing? We'll ask a little bit about that. Oh, just a couple of quick questions for Uri Geller, then we're back to the phones. Uri, if you can make a watch start, can you make a watch stop?
+Do you believe in miracles, prayer, what we're doing right now-do you think they're the same thing? We'll ask a little bit about that. Oh, just a couple of quick questions for Uri Geller, then we're back to the phones. Uri, if you could make a watch start, can you make a watch stop?
 
 [01:37:47] Uri Geller:  
 Well, I did stop the Big Ben,
@@ -1441,7 +1441,7 @@ Done. Uri, stay right there. Uri Geller is my guest. I'm Art Bell from the High 
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:57:03] Art Bell:  
-Hey, don't you know you are on a ride, and it's what you make of it that counts. Uri Geller is here with us this night, and he'll be right back. Oh, I almost interrupted my infamous stinger. I can't do that. Listen, I am trying at the last moment to see if I can get the attention of Jane Seymour, who of course was in Somewhere in Time, as you know. I'm going to the Somewhere in Time reunion at Mackinac Island in Michigan. It's going to be some a plane flight. You ought to check the weather forecast for the Northwest. There is the mother of all storms coming in, so I don't know what's going to happen. We'll see. But I thought it'd be real kick to get Jane Seymour on the air and just talk to her a few minutes about Somewhere in Time. It's such a very special, special movie for me. So if you have any influence with Jane Seymour, I'm making my back channel calls already. But any of you have any influence with her, I'd sure love to have her here tomorrow night for a few minutes. All right, back to Uri Geller.
+Hey, don't you know you are on a ride, and it's what you make of it that counts. Uri Geller is here with us this night, and he'll be right back. Oh, I almost interrupted my infamous stinger. I can't do that. Listen, I am trying at the last moment to see if I can get the attention of Jane Seymour, who of course was in Somewhere in Time, as you know. I'm going to the Somewhere in Time reunion at Mackinac Island in Michigan. It's going to be some a plane flight. You ought to check the weather forecast for the Northwest. There is the mother of all storms coming in, so I don't know what's going to happen. We'll see. But I thought it'd be a real kick to get Jane Seymour on the air and just talk to her a few minutes about Somewhere in Time. It's such a very special, special movie for me. So if you have any influence with Jane Seymour, I'm making my back channel calls already. But any of you have any influence with her, I'd sure love to have her here tomorrow night for a few minutes. All right, back to Uri Geller.
 
 [01:58:06] Uri Geller:  
 Actually, Art, let's all influence her right now to get on your show tomorrow. Come on, let's give it a 15-second try. Come on, Jane Seymour, get on our bill tomorrow.
