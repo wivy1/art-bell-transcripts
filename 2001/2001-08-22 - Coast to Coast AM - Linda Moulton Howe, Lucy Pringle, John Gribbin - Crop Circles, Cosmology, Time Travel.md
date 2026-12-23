@@ -282,7 +282,7 @@ And it is exciting about next summer, isn't it?
 It's always exciting, and no matter how we try and imagine what's going to happen. We're always several steps behind the phenomenon.
 
 [00:42:06] Linda Moulton Howe:  
-It's true.
+That's true.
 
 [00:42:08] Lucy Pringle:  
 Yes,
@@ -543,7 +543,7 @@ That's right. I mean, you can think of it. Another analogy is like with the bran
 Well, Professor, then might it be possible, or would there be any difference, delineation between time travel as we have discussed it, and the possibility of either communicating with or moving to one of these alternative universes?
 
 [01:17:51] John Gribbin:  
-No, I mean, this is something that people- there's a guy called David Deutsch at the University of Oxford who looks at these kinds of possibilities. And if you could travel, if you like, sideways in time, then you could move into these other universes, and you could experience them, and perhaps come back or send communications back and get information. And there's a practical thing which sounds like the weirdest science fiction, but people are taking very seriously. It's a kind of computer which would exist in more than one reality at the same time because of quantum processes going on inside it.
+No, I mean, this is something that people- there's a guy called David Deutsch at the University of Oxford who looks at these kinds of possibilities. And if you can travel, if you like, sideways in time, then you could move into these other universes, and you could experience them, and perhaps come back or send communications back and get information. And there's a practical thing which sounds like the weirdest science fiction, but people are taking very seriously. It's a kind of computer which would exist in more than one reality at the same time because of quantum processes going on inside it.
 
 [01:18:29] Art Bell:  
 A quantum computer.
@@ -2184,7 +2184,7 @@ That's the first thing that caught my eye.
 Ah, you know, it does kind of look that way, doesn't it?
 
 [02:59:13] Caller 22 (Stan):  
-Doesn't it? Yeah. And when I walk away from the computer and look at it,
+It does, doesn't it? Yeah. And when I walk away from the computer and look at it,
 
 [02:59:17] Art Bell:  
 I had more concern about what appears to be coming out of the mouth, but. I see what you're talking about.
@@ -2193,7 +2193,7 @@ I had more concern about what appears to be coming out of the mouth, but. I see 
 Yeah. You know,
 
 [02:59:24] Art Bell:  
-I mean, is that alien dribble or is that a? I hope that's not a tongue.
+I mean, is that alien dribble or is that a tongue? I hope that's not a tongue.
 
 [02:59:29] Caller 22 (Stan):  
 I, you know, that's weird. That is weird down there. But you know, it's too bad that there's not a something that we can see like a tractor or something down there to get an indication how huge this thing is.
@@ -2364,7 +2364,7 @@ The reason I'm calling it's not about the crop circles. I had talked to you befo
 Yes.
 
 [03:07:30] Caller 24 (Rhonda):  
-With your back, but anyway, about the little boy, the picture that was on your website with the black mass on the little boy.
+With your back, but anyway, about the little boy, the picture that was on your website with the black mask on the little boy.
 
 [03:07:37] Art Bell:  
 Oh, I must tell you, ma'am, I received an email—
@@ -2394,7 +2394,7 @@ Oh, that's wonderful. Because I was worried about that little boy.
 I'm still worried about that little boy. I wish I could tell you I had an update. I don't.
 
 [03:08:27] Caller 24 (Rhonda):  
-Okay. Well, if you hear anything from the mother or anything, you know, let at least let me know. Say something on the radio where I can at least you know depend on it. Thank you so much.
+Okay. Well, if you hear anything from the mother or anything, you know, let at least let me know. Play something on the radio where I can at least you know depend on it. Thank you so much.
 
 [03:08:40] Art Bell:  
 Thank you so much, and take care. And I have a feeling we're going to receive a number of other stories very much like that one. Anybody out there get the feeling things are changing here on Earth, radically changing, and that we are like the boiling frogs? Some of us feel it. Some of us know it. But most of us just get warmer and don't notice. West of the Rockies. You're on the air.
@@ -3012,7 +3012,7 @@ Well, I'm looking forward to. I'm going to be near a computer on Saturday, so I'
 Oh, you haven't seen these yet?
 
 [03:31:30] Caller 33 (Steve):  
-No, I just saw a very brief picture of it on television, and they just did a. It was just a short piece. You couldn't really get a good look at it. It was just. It was there and it was gone.
+No, I just saw a very brief picture of it on television, and they just did a. It was just a short piece. You couldn't even really get a good look at it. It was just. It was there and it was gone.
 
 [03:31:40] Art Bell:  
 Oh, CNN Headline News was running a really long piece when they when it first happened. When they first got the video, and they did almost a ten minute piece on it.
