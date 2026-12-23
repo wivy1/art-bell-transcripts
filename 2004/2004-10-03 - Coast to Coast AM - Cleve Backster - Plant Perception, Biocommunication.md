@@ -1331,7 +1331,7 @@ I heard that was on your website.
 It is, and one of these plants is being, you know, just nice classical music, and the other one has acid rock. And the one with acid rock, the plants are bent over, they're brown, they're dying, they're in severe plant distress.
 
 [01:34:43] Cleve Backster:  
-Well, you know, Dorothy Retallack that started all this music and plants was a friend of mine. She passed away several years ago, but in fact, I have an unpublished book that of hers, a manuscript, the second book.
+Well, you know, Dorothy Retallack that started all this music and plants was a friend of mine. She passed away several years ago, but in fact, I have an unpublished book of hers, a manuscript, the second book.
 
 [01:34:57] Art Bell:  
 Really?
