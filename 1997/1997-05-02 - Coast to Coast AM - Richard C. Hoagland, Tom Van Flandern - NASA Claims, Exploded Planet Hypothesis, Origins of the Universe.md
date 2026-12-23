@@ -1388,10 +1388,7 @@ But that's a political problem. In fact, I'm just keeping on, keeping on. I'm go
 But that's the convergence which is coming down the pike. Tom's data and Tom's interests are converging with my data and my interests, and that's what real science is supposed to be about?
 
 [01:57:01] Art Bell:  
-In some
-
-[01:57:01] Richard C. Hoagland:  
-Areas.
+In some areas.
 
 [01:57:02] Art Bell:  
 Now, let's see if they converge with respect to Cydonia. Last night, my guests from NASA, I asked them about Cydonia, the face on Mars, and of course, in the beginning, as we all know, NASA said no, no, no, no, tricks of light and shadow. We're sending a new mission to Mars.
