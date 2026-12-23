@@ -2588,7 +2588,7 @@ Okay. Well, I mean, we all know that big trial's coming up in New York. So, you 
 I think that he's not getting the picture, and this is going to be an opportunity. They've already tried to show him in Washington by having their gatherings and his stupidity, if you will, of not seeing what people want it is scaring me.
 
 [02:33:50] Art Bell:  
-We'll see now. You know, all right. See, you're almost going to cause me to. You know what? I'm not writing that down. That's made that too political. Political heat. I'm not taking those. So number 56 is still open, and we'll fill it tomorrow.
+We'll see now. You know, all right. See, you're almost going to cause me to. You know what? I'm not writing that down. That's made that too political. Political hate. I'm not taking those. So number 56 is still open, and we'll fill it tomorrow.
 
 [02:34:08] Art Bell:  
 We're out of time. That's it for tonight. Predictions for 2010 continue tomorrow night from Manila in the Philippines. I'm Art Bell. Thanks for staying with me. See you tomorrow night.
