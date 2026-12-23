@@ -571,13 +571,10 @@ I know.
 And I think it comes down to this: if you know, if if your enemies call you ugly, you might not be ugly. But when your own family starts calling you ugly, there's a chance that you're actually ugly. And I think these people better these Republicans need to start looking at some reality here. If conservatives are saying this guy's too extreme, then there maybe maybe there's something to that. And I think that I think the argument holds some water there.
 
 [01:17:58] Art Bell:  
-All right, Charlie. Thank you. My own personal view is that there are a number of things, as you know, that I disagree with Pat Buchanan on. The one particular area that I agree with him is on immigration-whether it takes a wall, electronics, human beings, border guards, like the one who was just on the air. Charlie, you've got to recall, works for the Border Patrol. You've got to wonder when Charlie's out on patrol and sees the running hordes that are coming into this country by the millions, how his attitude transfers into the enforcement of his sworn duty, and you've got to wonder whether it does. There's a little side note there for you to think about. Wildcard line, you're on the air. Hello. Oh
+All right, Charlie. Thank you. My own personal view is that there are a number of things, as you know, that I disagree with Pat Buchanan on. The one particular area that I agree with him is on immigration-whether it takes a wall, electronics, human beings, border guards, like the one who was just on the air. Charlie, you've got to recall, works for the Border Patrol. You've got to wonder when Charlie's out on patrol and sees the running hordes that are coming into this country by the millions, how his attitude transfers into the enforcement of his sworn duty, and you've got to wonder whether it does. There's a little side note there for you to think about. Wildcard line, you're on the air. Hello.
 
 [01:18:55] Caller 3:  
-Yeah. Good morning, Art. Yeah. Thanks for the Fleetwood Mac
-
-[01:19:01] Art Bell:  
-Bumper.
+Oh, yeah. Good morning, Art. Yeah. Thanks for the Fleetwood Mac bumper.
 
 [01:19:02] Caller 3:  
 Oh yeah.
@@ -716,7 +713,13 @@ Okay. Is this sort of a Louis Farrakhan speech? You know, nineteen or whatever i
 No.
 
 [01:35:26] Art Bell:  
-No. No. Well, then, what do you mean? You're going to have to give it to me quickly and succinctly.
+No?
+
+[01:35:27] Caller 5 (Steve):  
+No.
+
+[01:35:28] Art Bell:  
+Well, then, what do you mean? You're going to have to give it to me quickly and succinctly.
 
 [01:35:32] Caller 5 (Steve):  
 Okay, like the Mayan calendar, for instance.
@@ -1888,43 +1891,43 @@ Perhaps we could solve one of the two problems and not the other as well, if som
 [02:40:47] Art Bell:  
 That. All right. Thank Thank you very much. It's an argument worth making, and the it's an argument worth having the audience respond to. To me, it's a road that once you begin going down it, and in making homosexual relationships inclusive with heterosexual, then you've opened the door to arguments, similar arguments from Literally all kinds of groups, so it's not an argument easily made from the way I think about it. West of the Rockies, you're on the air. Hello.
 
-[02:41:24] Caller 23:  
-Hi, Art. I'm calling from California.
+[02:41:24] Caller 23 (Cole):  
+Hi, Art. I'm Cole from California.
 
 [02:41:25] Art Bell:  
 Yes, sir.
 
-[02:41:26] Caller 23:  
+[02:41:26] Caller 23 (Cole):  
 And let's see. I was surprised to see something on an early morning talk show this morning. They were covering in part the trial of McVeigh in the Oklahoma City bombing.
 
 [02:41:40] Art Bell:  
 Yes.
 
-[02:41:41] Caller 23:  
+[02:41:41] Caller 23 (Cole):  
 And it showed a clip of one of the mothers of two of the children that were killed in the bombing from an earlier show.
 
 [02:41:48] Art Bell:  
 Right.
 
-[02:41:49] Caller 23:  
+[02:41:49] Caller 23 (Cole):  
 And this mother and her father expressed some suspicion that they saw that morning before the bombing took place bomb squads in the area, ready, and I-I'd never seen that before. Well,
 
 [02:42:06] Art Bell:  
 Maybe you know, there's a lot of things here that we don't know about the Oklahoma bombing. There may have been some sort of warning issued up that we don't even know about, and if there was, you know, there's going to be a bomb or whatever is somebody would say. There are frequently things like that done before bombings. Maybe they were alerted.
 
-[02:42:27] Caller 23:  
+[02:42:27] Caller 23 (Cole):  
 Yeah, that's possible.
 
 [02:42:29] Art Bell:  
 I don't know.
 
-[02:42:30] Caller 23:  
+[02:42:30] Caller 23 (Cole):  
 That's possible. Do you know who's going to be on Dreamland Sunday?
 
 [02:42:34] Art Bell:  
 I do. If I look, yeah. Let me see. Can I get to it? It's going to be Raymond Fowler, Raymond Doctor Fowler, author of Watchers II and Betty Andreasson Luca together, and I'm sure you're familiar with both those names.
 
-[02:42:56] Caller 23:  
+[02:42:56] Caller 23 (Cole):  
 Oh yeah. Okay, thanks.
 
 [02:42:58] Art Bell:  
