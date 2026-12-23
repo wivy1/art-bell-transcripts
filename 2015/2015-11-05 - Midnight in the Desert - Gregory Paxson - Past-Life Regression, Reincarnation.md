@@ -262,7 +262,7 @@ Okay, all right. Hold it right there.
 That was impossible, and it happened.
 
 [00:24:06] Art Bell:  
-Hold it right there. We've got that break I told you about coming up.
+Hold it right there. We've got that break I told you about coming up. This is going to be an interesting night, I guarantee you.
 
 [00:24:09] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. Russia and Egypt have both dismissed notions that a bomb may have caused the crash that killed 224 people on board a Russian flight over Egypt last Saturday. The two countries have said that such speculation is a rush to judgment. As the Egyptian president met with British Prime Minister David Cameron on Thursday, following a halt of all UK flights to Egypt, Cameron also addressed Vladimir Putin that his concerns for safety had led the government to go public with its suspicions about a bomb. According to the Associated Press, the Metrojet plane crashed 23 minutes after takeoff from the Red Sea resort of Sharm el-Sheikh for St. Petersburg, with mostly Russians aboard. British officials declined to say what intelligence was shared with other countries on the crash, while U.S. President Barack Obama explained that the government was taking the possibility of a bomb on the flight very seriously. Thousands of British tourists are still stranded in Egypt. British Transportation Secretary Patrick McLoughlin told Parliament that short-term security measures would allow the stranded tourists to return home, though longer-term measures would have to be in place before regular flights to Egypt from Britain could resume. Officials still speculate that it could take 10 days or more for over 20,000 British tourists to make their way home.
