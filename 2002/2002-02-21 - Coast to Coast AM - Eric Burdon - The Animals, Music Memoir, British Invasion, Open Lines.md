@@ -59,7 +59,7 @@ Hello, Art. How's it going?
 Going okay, sir.
 
 [00:15:32] Caller 2 (Joseph):  
-This is Joseph here in Atlanta.
+Hey, this is Joseph here in Atlanta.
 
 [00:15:34] Art Bell:  
 Okay.
@@ -980,7 +980,7 @@ Yeah.
 No, I didn't mean out of control like that.
 
 [01:13:24] Eric Burdon:  
-Yeah, but that takes a lot of intense self-control to be able to pull that off. But he was into. He'd created. He'd created this role for himself, and it was impossible to step back from the burning of the guitars, and the you know, and the reputation two, three girls a night, whatever. But I really believe that there was an inner person that I knew because he would come over to my house and over to my apartment, knock on the door, and just say, "I've had enough of that stuff, man. Let's just kick back and listen to some music," because I had a great stereo system, and we listened to everything from classical music to his latest demo tapes that he'd bring over to my house. So we formed a pretty close relationship on that level, and it was pretty bizarre how I got pulled into his demise, into his death, because I hadn't seen him for about a year. I'd given up on trying to reach him, and I came into London, and his road manager said, "Jimi wants to see you." And my reaction was, "Well, if he wants to see me, he'll come and find me," because I knew that would draw him out of his self-imposed exile. He was hiding out in a hotel and with a current girlfriend, and I was playing at Ronnie Scott's Club in London. And he did; it worked. He came across the door.
+Yeah, but that takes a lot of intense self-control to be able to pull that off. But he was into. He'd created. He'd created this role for himself, and it was impossible to step back from the burning of the guitars, and the you know, and the reputation two, three girls a night, whatever. But I really believe that there was an inner person that I knew because he would come over to my house and over to my apartment, knock on the door, and just say, "I've had enough of that stuff, man. Let's just kick back and listen to some music," because I had a great stereo system, and we'd listen to everything from classical music to his latest demo tapes that he'd bring over to my house. So we formed a pretty close relationship on that level, and it was pretty bizarre how I got pulled into his demise, into his death, because I hadn't seen him for about a year. I'd given up on trying to reach him, and I came into London, and his road manager said, "Jimi wants to see you." And my reaction was, "Well, if he wants to see me, he'll come and find me," because I knew that would draw him out of his self-imposed exile. He was hiding out in a hotel and with a current girlfriend, and I was playing at Ronnie Scott's Club in London. And he did; it worked. He came across the door.
 
 [01:15:06] Art Bell:  
 Did you know the girl?
@@ -1775,7 +1775,7 @@ Hello, Mr. Bell. Hi, Mr. Burdon. My name is Steve. I'm a senior at the Universit
 Oh, okay.
 
 [02:14:47] Caller 12 (Steve):  
-And I'm a research assistant to a class taught on Elvis Presley called Elvis as Anthology.
+And I'm a research assistant to a class taught on Elvis Presley called Elvis's Anthology.
 
 [02:14:53] Art Bell:  
 Really?
