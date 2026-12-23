@@ -398,7 +398,7 @@ And even still, Art, it was very courageous for the people that have participate
 Well, this was going to be my next question. Yes, it was courageous to go on camera, but I've got to ask: Where did NBC obtain their copy of the audio that was used? Was that from you, or did they go back to the 911 center?
 
 [00:27:34] Kenny Young:  
-Well, actually, I believe after I posted some of this information on the internet, a gentleman, CNI News Editor Michael Lindemann.
+Well, actually, I believe after I've posted some of this information on the internet, a gentleman, CNI News Editor Michael Lindemann.
 
 [00:27:42] Art Bell:  
 I know Michael. Yes.
@@ -1529,7 +1529,7 @@ Usually, helicopters are not necessarily equipped with stealth technology.
 That's right. That's right.
 
 [01:11:41] Kenny Young:  
-I mean, how about that? I mean, yeah, maybe a low flying helicopter could be off radar, but in most cases, radar can go down low. And in fact, they had a interview with a gentleman from the Cincinnati FAA tower several years ago, Bob Liebel with Natural Life Productions. He interviewed the tower operator that said that they can pick up trucks on the interstate.
+I mean, how about that? I mean, yeah, maybe a low flying helicopter could be off radar, but in most cases, radar can go down low. And in fact, they had an interview with a gentleman from the Cincinnati FAA tower several years ago, Bob Liebel with Natural Life Productions. He interviewed the tower operator that said that they can pick up trucks on the interstate.
 
 [01:12:03] Art Bell:  
 Really?
@@ -1538,7 +1538,7 @@ Really?
 With their FAA tower. So, for that matter, why would have why would he have suggested a life flight helicopter maybe as a explanation when he turned around and said he didn't even have anything on radar? I don't know. That's just my you know surmising.
 
 [01:12:18] Art Bell:  
-That's well taken. It's a really good one, better than mine. Mine was that she continually was asking him to sort of sanction an explanation that she could turn around and give to the cops out there. You know, she kept saying, well, couldn't it be a helicopter or a low flying plane or what can I tell them? She was saying.
+That's one take. It's a really good one, better than mine. Mine was that she continually was asking him to sort of sanction an explanation that she could turn around and give to the cops out there. You know, she kept saying, well, couldn't it be a helicopter or a low flying plane or what can I tell them? She was saying.
 
 [01:12:39] Kenny Young:  
 Right. Right.
@@ -1697,7 +1697,7 @@ Yeah, he's the one. Kind of a chubby guy. He's a cop.
 Okay.
 
 [01:16:20] Caller 3 (Bill):  
-And I listened to you all night. And I usually on a break, go up to an all-night supermarket, and I ran into him at that time. And he knows that I'm psychic, and he's not a real believer. We used to kibitz, and he'd ask me a psychic question. And I said, "Tony, you're going to see a UFO." And he said to me, "I already have." Never forget this. But what they showed on the TV thing, and what he described to me were two totally different scenarios. He saw something hovering over a house, covering the house and the entire lot. The lot on Sampson Road would have a frontage of 120 to more, because it's a high and high scenario real estate over there. And he said it was red, so red that he couldn't look at it. It was blinding. That's not what they did in the show. They showed him looking above his car.
+And I listened to you all night. And I usually on a break, go up to an all-night supermarket, and I ran into him at that time. And he knows that I'm psychic, and he's not a real believer. We used to kibitz, and he'd ask me a psychic question. And I said, "Tony, are you going to see a UFO?" And he said to me, "I already have." Never forget this. But what they showed on the TV thing, and what he described to me were two totally different scenarios. He saw something hovering over a house, covering the house and the entire lot. The lot on Sampson Road would have a frontage of 120 to more, because it's a high and high scenario real estate over there. And he said it was red, so red that he couldn't look at it. It was blinding. That's not what they did in the show. They showed him looking above his car.
 
 [01:17:13] Art Bell:  
 No, every yeah, every thank you very much. Every program like this takes some dramatic license, and what you see visually, in terms of a presentation, as NBC put together, may or may not reflect accurately what was described. Kenny, do you have any comments on that?
@@ -2837,7 +2837,7 @@ Let's briefly comment on what we just heard. I think it's it that the last segme
 Yes,
 
 [02:03:06] Kenny Young:  
-It was the police pursuit, and we do get indications that they have triangulated the object's position as they approach from varying places. That's kind of difficult to do, I guess, if it were a star. You know, there's a saying: it's like if it's too good to be true, it probably is. You know, is not true.
+It was the police pursuit, and we do get indications that they have triangulated the object's position as they approach from varying places. That's kind of difficult to do, I guess, if it were a star. You know, there's a saying: it's like if it's too good to be true, it probably is. You know, it's not true.
 
 [02:03:33] Art Bell:  
 Right.
@@ -3800,7 +3800,7 @@ Alrighty.
 And take care. First-time caller line, you're on the air with Kenny Young and Art Bell. Hi.
 
 [02:33:51] Caller 11:  
-Hi, Art. How you doing tonight?
+Hi, Art. How are you doing tonight?
 
 [02:33:53] Art Bell:  
 Well, it's been quite a night.
