@@ -533,7 +533,7 @@ And I always thought he could have done anything.
 Well, he did a lot of great work. You know, being with Reprise, I actually was associated with Sinatra because he was one of the owners of that that record company.
 
 [00:36:32] Art Bell:  
-He was an amazing man. I've seen a lot of movies about Frank and the Rat Pack and all the rest of them, and that was quite a thing down here, just across the hill from me in Las Vegas. They had quite a bit going. Well, I cannot. I wish we had more time. Is there anything? You know, they're listening all across Canada now, and all across the U.S. as well. Is there anything you want to tell all those folks out there?
+He was an amazing man. I've seen a lot of movies about Frank and the Rat Pack and all the rest of them, and that was quite a thing down here, just across the hill from me in Las Vegas. They had quite a thing going. Well, I cannot. I wish we had more time. Is there anything? You know, they're listening all across Canada now, and all across the U.S. as well. Is there anything you want to tell all those folks out there?
 
 [00:36:56] Gordon Lightfoot:  
 Well, I just, you know, be well. Just be well.
@@ -1887,7 +1887,7 @@ Yeah, yeah, he said that. You forgot that, huh?
 No, I guess I didn't hear it, but I mean, he ought to like publish them before they happen and have them, you know.
 
 [02:46:27] Art Bell:  
-Well, when he goes on the radio and gives them, that's like publishing them and obviously have some hits, you have some misses. That's all there is to it. He doesn't claim, short- what- if you listen, Ed Dames carefully, he says that only predictions that are done by the entire group at PSI TECH will be guaranteed to be 100%. Anything else, independent work he's done and so forth, well, I know, is not 100% at all, and he doesn't claim it.
+Well, when he goes on the radio and gives them, that's like publishing them and obviously you have some hits, you have some misses. That's all there is to it. He doesn't claim, short- what- if you listen, Ed Dames carefully, he says that only predictions that are done by the entire group at PSI TECH will be guaranteed to be 100%. Anything else, independent work he's done and so forth, well, I know, is not 100% at all, and he doesn't claim it.
 
 [02:46:55] Caller 11:  
 But I remember that the Nostradamus thing was one that he claimed that, you know, several members had worked on.
