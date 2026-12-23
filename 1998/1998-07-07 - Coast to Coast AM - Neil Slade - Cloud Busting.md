@@ -1223,7 +1223,7 @@ So, right, and he says this is how we survive this. What is obviously fear of de
 That's correct.
 
 [01:13:16] Neil Slade:  
-That's right. Okay. Now it's. I don't know exactly what this photo is, other than it shows the brain energy. The brain energy itself might be invisible, but it can most definitely have. Perhaps it had an effect on dust particles in the air, and as the energy was so strong coming out of the brain, just like in a wind tunnel, it ionized the dust particles, so they formed a pattern that was in that went along with the strong force of invisible perhaps psychic energy coming from your brain, or even if it was smoke, the force of the energy was so strong, it may have formed a pattern that you could see in the photograph because of the flow of that energy.
+That's right. Okay. Now it's. I don't know exactly what this photo is, other than it shows the brain energy. The brain energy itself might be invisible, but it can most definitely have. Perhaps it had an effect on dust particles in the air, and as the energy was so strong coming out of the brain, just like in a wind tunnel, it ionized the dust particles, so they formed a pattern that was in that went along with the strong force of invisible perhaps psychic energy coming from your brain, or even if it was smoke, the force of the energy was so strong and they have formed a pattern that you could see in the photograph because of the flow of that energy.
 
 [01:14:03] Art Bell:  
 I am telling you right now, it was not smoke.

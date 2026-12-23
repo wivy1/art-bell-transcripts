@@ -1150,7 +1150,7 @@ The only this. The only thing.
 Yes.
 
 [00:55:28] Caller 11 (Dave):  
-Exactly. At that same moment that we realize the shack isn't there, there's a graveyard of cars. And when I say a graveyard of cars, it's almost-it was like a. Well, let me just tell you that the cars that were there had-I don't know-we didn't count them, but there was thirty to fifty Corvettes.
+Exactly. At that same moment that we realize the shack isn't there, there's a graveyard of cars. And when I say a graveyard of cars, it's almost-it was like a. Well, let me just tell you that the cars that were there had-I don't know-we didn't count them, but there was thirty to fifty Corvairs.
 
 [00:55:50] Art Bell:  
 Corvairs?
@@ -1234,7 +1234,7 @@ The house still seems haunted. Never seen any people.
 All right, we're running short on time. Okay,
 
 [00:57:52] Caller 11 (Dave):  
-Okay. About nine months later, a friend of mine tells me that he's seen a bunch of Corvettes parked around that house. And I was like, "Are you kidding me? You know, what are you talking about?" He said, "Man, I just drove by there, you know, an hour ago, and I seen a bunch of Corvairs parked around that house you were talking about." Yes, I was. So I decided to grab a friend of mine, and we went out there.
+Okay. About nine months later, a friend of mine tells me that he's seen a bunch of Corvairs parked around that house. And I was like, "Are you kidding me? You know, what are you talking about?" He said, "Man, I just drove by there, you know, an hour ago, and I seen a bunch of Corvairs parked around that house you were talking about." Yes, I was. So I decided to grab a friend of mine, and we went out there.
 
 [00:58:18] Art Bell:  
 And?
