@@ -476,7 +476,7 @@ Yeah. In other words, when I get on a plane, and I think this is most people, it
 And you could end up like Apollo 13 out there halfway to the moon and nowhere to go.
 
 [00:52:46] Art Bell:  
-Yep, well that's more or less right. And so I always worry about it, and I have a sort of thought, and I try to trust my intuition, and I always go through those little flicks, and you're never really sure. In other words, it should be before you walk away from that flight, and I've thought about it a few times. It should be a true overpowering feeling. Is that right? Not just sort of a gentle worry.
+Yep, well that's more or less right. And so I always worry about it, and I have a sort of thought, and I try to trust my intuition, and I always get those little flicks, and you're never really sure. In other words, it should be before you walk away from that flight, and I've thought about it a few times. It should be a true overpowering feeling. Is that right? Not just sort of a gentle worry.
 
 [00:53:08] John Ronner:  
 Well, the people who have a powerful intuitive experiences will usually report that you know that there's no doubt in their mind about it.
