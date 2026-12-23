@@ -2282,7 +2282,7 @@ Oh yes, yes. News Talk 990.
 And I'll bet they hardly know what to think about us over there.
 
 [02:02:20] Caller 6 (Shannon):  
-Well, we seem to enjoy the listeners, and I know. I wanted to ask Brendan and Barbara. Does the tune of the Whistling Ghost you had sound familiar to you?
+Well, we seem to enjoy you, the listeners, and I know. I wanted to ask Brendan and Barbara. Does the tune of the Whistling Ghost you had sound familiar to you?
 
 [02:02:31] Barbara McBeath:  
 No, I mean it sounds. It reminds me of an old Western song, and I would love if anybody out there knows what that tune is. I would love to know it.
