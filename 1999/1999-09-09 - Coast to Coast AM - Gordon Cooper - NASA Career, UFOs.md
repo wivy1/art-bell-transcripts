@@ -729,7 +729,7 @@ Okay. Anyway, I listen to your show almost every night, and you've got a great s
 Thank you. Do you have a question for Gordon?
 
 [00:51:04] Caller 1 (Space Mummy):  
-Yes, this is the question for Gordon. Gordon, I believe it was Neil Armstrong who made a report or a remark, excuse me, while walking on the moon. This was during the live actual broadcast when he said that he saw what looked like footprints on the moon. Do you- Do either one of you remember Mr. Armstrong making that statement?
+Yes, this is a question for Gordon. Gordon, I believe it was Neil Armstrong who made a report or a remark, excuse me, while walking on the moon. This was during the live actual broadcast when he said that he saw what looked like footprints on the moon. Do you- Do either one of you remember Mr. Armstrong making that statement?
 
 [00:51:24] Art Bell:  
 I do not. Gordon, do you?
