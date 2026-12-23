@@ -614,7 +614,7 @@ You're right.
 And I would like to see that we could see that our future could be an expansion of the human species into space, and the restoration of the Earth, and the freeing of people from hunger and want.
 
 [01:00:08] Art Bell:  
-All right. What I would like to do. We're at the bottom of the hour. I want to pause here.
+Right. What I would like to do. We're at the bottom of the hour. I want to pause here.
 
 [01:00:11] Barbara Marx Hubbard:  
 That's some new goals, Art.
@@ -950,7 +950,7 @@ If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area cod
 Once again, here I am. My guest is Barbara Marx Hubbard, and she'll be right back to take more of your calls for at least thirty more minutes.
 
 [01:22:16] Art Bell:  
-If you listen carefully to the words of that, it sort of fits right in with what we're talking about this morning. Good morning. I'm Art Bell. All right. Very quickly, Barbara, a fax. Barbara, the last two thousand years of recorded human history is the best indicator of the path that mankind is following. If the world was going to embark on this happy global consciousness, it would have happened a millennium ago. The world grows more divided and complicated every day. Comments?
+If you listen carefully to the words about it, sort of fits right in with what we're talking about this morning. Good morning. I'm Art Bell. All right. Very quickly, Barbara, a fax. Barbara, the last two thousand years of recorded human history is the best indicator of the path that mankind is following. If the world was going to embark on this happy global consciousness, it would have happened a millennium ago. The world grows more divided and complicated every day. Comments?
 
 [01:22:46] Barbara Marx Hubbard:  
 Well, I think that it certainly is growing more complex, but on the other hand, I don't think it's growing more divided. I think that there's far more connection on a planetary scale than ever existed two thousand years ago. I mean, we now know that our environments are linked, our defense systems are linked, our communication systems are linked. Despite ourselves, we're being integrated into one whole living system, and in that system, there's a lot pain, but the fact is, we're feeling the whole pain of the whole body. If a child is starving in Somalia, we feel it. If there's a war in Iraq, it's in our living room. This has never existed before.

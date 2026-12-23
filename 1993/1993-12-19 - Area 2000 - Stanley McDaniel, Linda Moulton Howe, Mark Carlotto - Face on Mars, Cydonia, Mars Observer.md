@@ -354,7 +354,7 @@ Ooh.
 There's no indication that, for example, the material piled up on the side of it where the crater would have impacted, and then there would be what they call an impact shadow behind the object. And so that's a very interesting object. But yes, there are quite a few. Most of those are outlined in Mark Carlotto's book called Martian Enigmas.
 
 [00:38:03] Art Bell:  
-Well, it probably calls for conjecture, but I'm interested. Would you think which of these two probabilities would you think more likely? An ancient civilization, some sort that was thrived at one point apparently on Mars did it, or that somebody from someplace else did it as to leave some sort of message or I'm fumbling here, but I think you understand.
+Well, it probably calls for conjecture, but I'm interested. Would you think which of these two possibilities would you think more likely? An ancient civilization, some sort that was thrived at one point apparently on Mars did it, or that somebody from someplace else did it as to leave some sort of message or I'm fumbling here, but I think you understand.
 
 [00:38:29] Stanley McDaniel:  
 Oh, Art, you just outlined the two major theories on the subject.

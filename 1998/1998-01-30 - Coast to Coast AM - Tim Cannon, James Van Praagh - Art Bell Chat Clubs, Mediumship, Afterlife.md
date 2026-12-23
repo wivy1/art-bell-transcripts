@@ -20,7 +20,7 @@ Kind of bizarre, actually, kind of surreal. Because I had a feeling it would do 
 All right, that's a good place to start. Why?
 
 [00:01:48] James Van Praagh:  
-Well, I think that it speaks to people on all different levels. First of all, I wrote the book very simply, so it doesn't speak over people's oversteep, but over or under, it gets right to them. And it's very simply put. The truth is very simple. I don't confess to know everything in the book. I say exactly what my experiences have been in 14 years of working with spirits and working with mediumship. And I just explain that to people what my experiences have been, I think people see this very real, and it's something that they can touch and relate to. And I've had such great response from people who have read the book.
+Well, I think that it speaks to people on all different levels. First of all, I wrote the book very simply, so it doesn't speak over people's oversteep, but over or under, it gets right to them. And it's very simply put. The truth is very simple. I don't confess to know everything in the book. I say exactly what my experiences have been in 14 years of working with spirits and working with mediumship. And I just explain that to people what my experiences have been, I think people see this very real, and it's something that they can touch and relate to. And I've had such great response from people that read the book.
 
 [00:02:23] Art Bell:  
 There must be some sort of spiritual renaissance going on in America.

@@ -1328,7 +1328,7 @@ Naturally. So you're really going to do that?
 Art, I never bluff. Not on this issue. This is important. How many times must I say it? You really think that I've had nothing better to do for fifteen years but twiddle my thumbs to come up to where they can fake it and say, "Okay, go home, boys and girls. It was all a sham." That is not going to happen.
 
 [02:23:59] Art Bell:  
-All right. Are you ready to face the people that have been listening to all this, see what they have to say?
+Right. Are you ready to face the people that have been listening to all this, see what they have to say?
 
 [02:24:05] Richard C. Hoagland:  
 How much time we have to the end of the hour?
