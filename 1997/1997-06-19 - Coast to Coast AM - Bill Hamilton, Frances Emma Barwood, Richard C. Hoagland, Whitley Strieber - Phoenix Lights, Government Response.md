@@ -536,7 +536,7 @@ For both manned and unmanned missions? And we now have database extending from t
 All right. For a lot of Americans listening, this becomes very obscure, and they would ask, "Okay, fine. How then do you take that database and come up with a prediction about Phoenix?" For heaven's sakes.
 
 [00:59:47] Richard C. Hoagland:  
-Because as we were looking at the impending Moon Mars mission Pathfinder, in because of the web now and the ability to get accurate data from inside NASA, from the honest side of NASA, from the engineers running the mission, on NASA's own website, there was posted a time on July 4th when the Mars Pathfinder, as a bullet, is not going to go into orbit. It's going to streak right from space to the ground in four minutes. When it was going to enter the Earth, the Martian atmosphere at about 125 kilometers. I misspoke the other night. It's very high in the atmosphere when the entry into the air of Mars begins.
+Because as we were looking at the impending Mars mission Pathfinder, because of the web now and the ability to get accurate data from inside NASA, from the honest side of NASA, from the engineers running the mission, on NASA's own website, there was posted a time on July 4th when the Mars Pathfinder, as a bullet, is not going to go into orbit. It's going to streak right from space to the ground in four minutes. When it was going to enter the Earth, the Martian atmosphere at about 125 kilometers. I misspoke the other night. It's very high in the atmosphere when the entry into the air of Mars begins.
 
 [01:00:27] Art Bell:  
 Okay.
@@ -1271,7 +1271,7 @@ So there you go.
 So you've got all of that up on the web right now.
 
 [02:20:58] Keith Rowland:  
-Okay, then after that we have a few more links for the Phoenix UFO sightings. Also in the Arizona Republic is a new story, also dated today, June the 20th, covering all the things that have happened regarding the new coverage of this episode. Talking about even Frances Barwood and all the stories that have been running on the networks and so on, and they cover a lot of details. And it's a very lengthy article on the web with some links to some other stories that they've done. They talk about Governor Fife Symington and what he's done, and they cover. They have some quotes and a pretty good little story on the website there for people to look at. And then we still have another link to the CNN story and some of the original links to some of the websites that have some of the original pictures from a few months back.
+Okay, then after that we have a few more links for the Phoenix UFO sightings. Also in the Arizona Republic is a new story, also dated today, June the 20th, covering all the things that have happened regarding the new coverage of this episode. Talking about even Frances Barwood and all the stories that have been running on the networks and so on, and they cover a lot of details. And there's a very lengthy article on the web with some links to some other stories that they've done. They talk about Governor Fife Symington and what he's done, and they cover. They have some quotes and a pretty good little story on the website there for people to look at. And then we still have another link to the CNN story and some of the original links to some of the websites that have some of the original pictures from a few months back.
 
 [02:21:51] Art Bell:  
 Good deal. Okay. Listen, one one more question.
@@ -1400,7 +1400,7 @@ When will that be out, and where can people get it?
 Well, let me tell you what I have out now, just so that everybody knows. What's out right now is this story, the Open Doors. I believe I referred to earlier, that gives what is my idea of what the possible one of the possible reasons for the cover up may be, and it's in a book called Revelations, that's out now, a Harper Collins book. Also from Harper Collins will come the Communion Letters, in December.
 
 [02:36:20] Art Bell:  
-Or December,
+Oh, December.
 
 [02:36:21] Whitley Strieber:  
 And then next year, Saint Martin's Press is bringing out Communion Two, which I think is going to surprise some people a great deal. We'll find out what that's out, what that's about when it comes out.
