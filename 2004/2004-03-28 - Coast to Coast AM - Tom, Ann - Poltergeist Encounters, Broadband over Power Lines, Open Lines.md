@@ -341,7 +341,7 @@ All right, sure. You're listening to Thomas. He's a ham radio operator, KN4LF. I
 I'm fine. How are you?
 
 [00:15:05] Art Bell:  
-Fine. What's first name?
+Fine. What's your first name?
 
 [00:15:07] Ann:  
 Anne.
@@ -1580,7 +1580,7 @@ But anyway,
 Could you say? Could you mention something about the gas prices?
 
 [01:34:17] Caller 11:  
-Yeah, I already did. But anyway, I explained to him about what it would do. Okay, I said I don't think that they have told you everything, and so I explained it to him and just left it that.
+Yeah, I already did. But anyway, I explained to him about what it would do. Okay, I said I don't think that they have told you everything, and so I explained it to him and just left it at that.
 
 [01:34:32] Art Bell:  
 Well, so boy, a big thank you. Do you think?
@@ -1847,7 +1847,7 @@ Yeah.
 So I grabbed her and I put my arms around her and I held her, and eventually it went away. But she was saying that it did penetrate and make love to her.
 
 [01:45:19] Art Bell:  
-Okay, look, I'll tell you what. You know, it's hard. I guess it's hard to talk about because it's radio, right? We're doing a radio program. But last night's guest, who was a remote viewer and countless remote viewers before him and countless others who have talked about poltergeist ghost activity and possession, weaving its way through all of this, and at a level that we really can't talk about on the air, there really is an awful lot of sexual content to this whole thing. I mean, more than I ever imagined when I first began investigating the paranormal. I'm coming to realize that there really is a gigantic sexual aspect to it, from out-of-body experiences to remote viewing, in which those who practice constantly are reporting sexual liaisons with partners, with perhaps who they know, or in many cases who they don't know, as in the case of the phone call you just heard.
+Okay, look, I'll tell you what. You know, it's hard. I guess it's hard to talk about because it's radio, right? We're doing a radio program. But with last night's guest, who was a remote viewer and countless remote viewers before him and countless others who have talked about poltergeist ghost activity and possession, weaving its way through all of this, and at a level that we really can't talk about on the air, there really is an awful lot of sexual content to this whole thing. I mean, more than I ever imagined when I first began investigating the paranormal. I'm coming to realize that there really is a gigantic sexual aspect to it, from out-of-body experiences to remote viewing, in which those who practice constantly are reporting sexual liaisons with partners, with perhaps who they know, or in many cases who they don't know, as in the case of the phone call you just heard.
 
 In other words, there really is an awful lot more sex involved in all of this than I had had ever realized, and I think that is worth noting, and maybe calling attention to. It's just one of those things that, because of you know, because it's radio, it's kind of hard to talk about without it sounding somewhat gratuitous. But it's not gratuitous. I'm telling you that wrapped in the paranormal, I'm beginning to get more and more reports of sexual contact. So I guess we need to sort of bridge the gap a little. And even if it sounds a little gratuitous, and I don't know how it can not explore the whole thing and find out what really is going on here. Why is there such a sexual content to paranormal occurrences? Is it because it's such a powerful, basic human drive? I guess that might be it. It's certainly prevalent on this side, so why not the other side as well? From the high desert in the middle of the night, this is Coast to Coast AM. That's the kind of music you have, you want to have drifting through your window.
 
@@ -1951,7 +1951,7 @@ Twice as nice.
 Oh yeah.
 
 [01:53:58] Art Bell:  
-All right. Well, listen, I got to run. Thank you very much for that story. You would think, though, that a person with six fingers would absolutely have an advantage on a piano, wouldn't they? A knock out tune that nobody else could quite accomplish. If it was a long and slender finger. Well, anyway, we will soon be doing that. All of humanity, I suppose, will have the opportunity to make custom babies. Now, if you would, you have a custom baby, and if you did, in what way would you design your baby to be different? On one episode of Married with Children, Al once said that a man would need an extra arm, but that would be for dancing. International line, you're on the air. Hello.
+All right. Well, listen, I've got to run. Thank you very much for that story. You would think, though, that a person with six fingers would absolutely have an advantage on a piano, wouldn't they? A knock out tune that nobody else could quite accomplish. If it was a long and slender finger. Well, anyway, we will soon be doing that. All of humanity, I suppose, will have the opportunity to make custom babies. Now, if you would, you have a custom baby, and if you did, in what way would you design your baby to be different? On one episode of Married with Children, Al once said that a man would need an extra arm, but that would be for dancing. International line, you're on the air. Hello.
 
 [01:54:45] Caller 16 (John):  
 Yeah. Hi. My name is John.
