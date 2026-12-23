@@ -1376,10 +1376,10 @@ When? When do you think the one world government will become absolutely apparent
 It is apparent absolutely now.
 
 [01:46:14] Art Bell:  
-Well, it may
+Well, it may be apparent.
 
 [01:46:14] Aaron C. Donahue:  
-Be apparent socially and culturally. The U.S. Constitution is, of course, the thing in a way. Communism is in a way. And now we're pairing up China with the United States. I've always seen a war between China and the United States, and I would like to avert the war. I want to be wrong. I want to stop this war.
+Socially and culturally. The U.S. Constitution is, of course, the thing in a way. Communism is in a way. And now we're pairing up China with the United States. I've always seen a war between China and the United States, and I would like to avert the war. I want to be wrong. I want to stop this war.
 
 [01:46:29] Art Bell:  
 Yes. While we're on the subject, I would like whatever predictions you can give us to sort of, I don't know, lay down here publicly and throw down the gauntlet and see if you're right.

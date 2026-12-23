@@ -1068,10 +1068,10 @@ And you mean before we realized it coming even closer to us?
 Well, by the time everybody noticed it, we would have how long before it did its thing by us?
 
 [01:13:20] James McCanney:  
-It could be a number of years, and it depends on its orbits. The orbits are strange things. Now, when the Quetzalcoatl Venus comet was captured by Jupiter, according to the legends and what we can put together. It was captured by Jupiter, and that's when they first noticed that Venus was born of Jupiter. The old mythology of where Venus came from, and it was probably 600 years before it migrated in and circularized and spiraled in, so to speak, to where it came in through Mars and then towards
+It could be a number of years, and it depends on its orbits. The orbits are strange things. Now, when the Quetzalcoatl Venus comet was captured by Jupiter, according to the legends and what we can put together. It was captured by Jupiter, and that's when they first noticed that Venus was born of Jupiter. The old mythology of where Venus came from, and it was probably 600 years before it migrated in and circularized and spiraled in, so to speak, to where it came in through Mars and then towards Earth.
 
 [01:13:57] Art Bell:  
-Earth. Okay, well, I'm still stuck back on years. You said it could be years, so in other words, the human race could find out that here comes this thing that's going to pass very close to Earth, probably causing an extinction of life on Earth. My next question is: something of that size, planetary size, James, what would be the chances of our diverting it?
+Okay, well, I'm still stuck back on years. You said it could be years, so in other words, the human race could find out that here comes this thing that's going to pass very close to Earth, probably causing an extinction of life on Earth. My next question is: something of that size, planetary size, James, what would be the chances of our diverting it?
 
 [01:14:19] James McCanney:  
 Zero.

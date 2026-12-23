@@ -179,10 +179,10 @@ Oh, by the way, I've got a surprise for you.
 Oh.
 
 [00:12:18] Art Bell:  
-You get to do the whole third hour. Oh, I
+You get to do the whole third hour.
 
 [00:12:21] Linda Moulton Howe:  
-Do.
+Oh, I do.
 
 [00:12:21] Art Bell:  
 Oh yes, you do. All right. So we'll talk to you.

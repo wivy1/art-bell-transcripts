@@ -347,10 +347,10 @@ It is here I am and we have an adventure to take you through tonight. My guest i
 Glad to be here, Art.
 
 [00:50:18] Art Bell:  
-Whitley, rattle off if you would the books that you have authored, beginning, of
+Whitley, rattle off if you would the books that you have authored, beginning, of course, with Communion.
 
 [00:50:25] Whitley Strieber:  
-Course, with Communion. Communion. Its sequel, Transformation, then Majestic about the Roswell incident, Breakthrough, then the Secret School about my childhood, and out right now is The Communion Letters, a hundred letters taken from the thousands that have come into the Communion Foundation over the years. And I just found out the comic book Beyond Communion is out in the comic book stores. No, can't wait. Which is great. It's a really neat comic book from Caliber Comics, coming out in May or before, is Confirmation: The Hard Evidence of Aliens Among Us. That among other things is going to prove that the cover up is real, and is going to take this whole controversy to another level.
+Communion. Its sequel, Transformation, then Majestic about the Roswell incident, Breakthrough, then the Secret School about my childhood, and out right now is The Communion Letters, a hundred letters taken from the thousands that have come into the Communion Foundation over the years. And I just found out the comic book Beyond Communion is out in the comic book stores. No, can't wait. Which is great. It's a really neat comic book from Caliber Comics, coming out in May or before, is Confirmation: The Hard Evidence of Aliens Among Us. That among other things is going to prove that the cover up is real, and is going to take this whole controversy to another level.
 
 [00:51:22] Art Bell:  
 I remember last week you used the word a ghettoized that a ufology has been ghettoized, and so you're all about deghettoizing it.
