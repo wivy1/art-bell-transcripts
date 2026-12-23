@@ -908,7 +908,7 @@ Once again, Doctor Alschuler, welcome back. Three hundred billion suns in our ga
 And of those, a very large number are more or less like the sun. A minority are brighter and hotter. The majority are as bright as or fainter than the sun and cooler,
 
 [00:58:31] Art Bell:  
-So that if we imagine planets at somewhat equal distances from those suns, as a strong possibility, then isn't the likelihood of life? Although I know this is a big jump, but isn't likelihood of life rather high?
+So that if we imagine planets at somewhat equal distances from those suns, as a strong possibility, then isn't the likelihood of life? Although I know this is a big jump, but isn't the likelihood of life rather high?
 
 [00:58:51] William R. Alschuler:  
 I would think so, because when you look at these suns, the great majority of them have chemical compositions that are like our sun, and for that reason, one would think, since our sun has basically all the elements we find on Earth, though in different proportions, that it's pretty likely planets around other similarly composed stars will also. Some of them have compositions like the Earth and therefore have all the elements for life, and presumably at some moment, we're going to see some of these planets using new technology we don't have up yet, but on the drawing boards there is a range of techniques people are thinking about, mainly for space-based telescopes, successors to the Hubble, for example, with more specialized equipment.
