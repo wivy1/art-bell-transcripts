@@ -804,7 +804,7 @@ Yeah, in other words, that they're the love that they felt for you would keep th
 I think so. I mean, I wouldn't eat them. I jokingly call my birds sometimes they smell like little chicken McNuggets. You know, I mean, but I never eat them. You know, I mean, I love them. And you know, we see this in interesting relationships with animals here on Earth, where a goat and a mountain lion are friends, or a bear and a dog, or you know, people who have had like actual lions as pets, then release them into the wild, come back four years later, and the lion runs out of the crowd and tackles the owner, remembering the bond, you know, or even yeah,
 
 [01:59:58] Art Bell:  
-No, all of that is true. Nevertheless, I think that if they were starving, Jason, they'd chow down.
+No, all of that is true. Nevertheless, I think that if they were starving, Jason, they chow down.
 
 [02:00:03] Jason Martell:  
 Well, you know, I love them that much, Art, that if I'm dead and they need to feast on me, then hey, no problem.
@@ -1509,7 +1509,7 @@ I got a quick question. I'm curious about the pyramids, and could we not combine
 Electromagnetic pulse?
 
 [02:58:33] Caller 17 (Greg):  
-Yeah, the white noise. The recordings of the white noise in Egyptian pyramids.
+Yeah, love the white noise. The recordings of the white noise in Egyptian pyramids.
 
 [02:58:37] Jason Martell:  
 Oh, huh. So you're saying could we start to like detect resonance?

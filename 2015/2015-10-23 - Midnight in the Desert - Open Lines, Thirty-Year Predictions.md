@@ -1432,7 +1432,7 @@ Probably the probably best way I could answer that question is I hear things, an
 Ah.
 
 [01:25:46] Caller 17 (Lino):  
-Does that kind of make sense? I mean, you know, that's how I've always dreamed, at least, you know.
+That kind of makes sense. I mean, you know, that's how I've always dreamed, at least, you know.
 
 [01:25:49] Art Bell:  
 Of course, it makes sense. Yes.

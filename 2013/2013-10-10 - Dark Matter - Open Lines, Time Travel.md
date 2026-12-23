@@ -834,7 +834,7 @@ Hey, Roswells, man.
 Thank you.
 
 [01:01:09] Caller 18:  
-Yes, I'm actually. I just went through Roswell about an hour and a half ago. I'm a truck driver.
+Yes, I'm actually. I just went through Roswell about an hour and a half ago. I'm truck driver.
 
 [01:01:15] Art Bell:  
 Awesome.

@@ -1181,7 +1181,7 @@ Well, I'm no longer married. Definitely in those early years, it had a devastati
 Fair enough. You know, I kind of like your answers, Jim. Or maybe I'm saying this to the audience more than I am to you. I kind of like your answers. Florida brings Andy. Andy, hello.
 
 [03:16:20] Caller 13 (Andy):  
-Hi. I have a quick question. With his abductions that he's gone through over the period of years, how does the story compare with the Travis Walton, but the Fire in the Sky when his abduction happened there, and I'll take my answer. I'll be here. Thank you.
+Hi. I have a quick question. With his abductions that he's gone through over the period of years, how does the story compare with the Travis Walton, but the Fire in the Sky when his abduction happened there, and I'll take my answer off the air. Thank you.
 
 [03:16:36] Art Bell:  
 All right. Well, I you know I interviewed Travis Walton extensively. I don't know Andy whether or rather Jim whether you heard any of those interviews and if so and or read the book, can you comment?

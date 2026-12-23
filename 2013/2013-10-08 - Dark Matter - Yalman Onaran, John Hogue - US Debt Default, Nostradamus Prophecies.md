@@ -1027,7 +1027,7 @@ It is in consciousness. It is the witnessing. There is no safe place in a world 
 There are volunteers?
 
 [02:30:41] John Hogue:  
-Yes, well, you know, if they could find a beach, I'd go there. But it's all a beach anyway. The yeah, if you ask me, from looking at the different places, I would say that there is no safe place but intelligence, because that will make the need of us to hide from stupid disappear.
+Yes. Well, you know, I'm here. If they could find a beach, I'd go there. But it's all a beach anyway. The yeah, if you ask me, from looking at the different places, I would say that there is no safe place but intelligence, because that will make the need of us to hide from stupid disappear.
 
 [02:31:03] Art Bell:  
 All right. You're on the air with John Hogue.
