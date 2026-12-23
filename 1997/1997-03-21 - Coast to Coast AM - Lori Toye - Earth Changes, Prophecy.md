@@ -668,7 +668,7 @@ I guess so.
 Yeah, I guess so.
 
 [01:09:06] Lori Toye:  
-Yeah, well, did our thoughts create the nature reality? Yes. I've always, I know that that is truth, and that's why, of course, I always, you know, indicate that you know this is not an inevitability because if that is indeed true, as scientists are proving more and more each day, perhaps maybe our thoughts even can change the most catastrophic of events. Even.
+Yeah, well, did our thoughts create the nature reality? Yes. I've always, I know that that is true, and that's why, of course, I always, you know, indicate that you know this is not an inevitability because if that is indeed true, as scientists are proving more and more each day, perhaps maybe our thoughts even can change the most catastrophic of events. Even.
 
 [01:09:32] Art Bell:  
 I want to ask you. I want to ask you about a very personal worry, and I've thought about it, and I bet you have too, and that is that when you go public as a prophet and you predict truly catastrophic earth changes of the kind that you are predicting. That you're going to cause them to occur.
@@ -1685,7 +1685,7 @@ All right. This will give you some idea of the reach. A fax from David in New Ze
 New Zealand. Let me pull up my map.
 
 [02:17:47] Art Bell:  
-Right.
+All right.
 
 [02:17:48] Lori Toye:  
 Sometimes it's really hard to remember all the prophecies. I know the United States prophecies fairly well, but the foreign prophecies, I I need to always source back to the original material. Interesting enough, a lot of new land comes up over New Zealand.
@@ -1742,7 +1742,7 @@ Hi, my name is Elaine, and I'm in Sacramento.
 Okay.
 
 [02:21:59] Caller 13 (Elaine):  
-Hi, Lori. Hi. You know, I also want to say too, thank God for redial. It was next to impossible to get through, but on cred, I did. You know, Lori, I have seen you before on television, and even before that, you know, it's like I have had a feeling of not. I've been transient, moved around a lot, and not feeling like I need to be in California. don't know why, and when I saw what you had presented, I mean it absolutely told me that for myself I need to go.
+Hi, Lori. Hi. You know, I also want to say too, thank God for redial. It was next to impossible to get through, but I'm glad I did. You know, Lori, I have seen you before on television, and even before that, you know, it's like I have had a feeling of not. I've been transient, moved around a lot, and not feeling like I need to be in California. don't know why, and when I saw what you had presented, I mean it absolutely told me that for myself I need to go.
 
 [02:22:40] Lori Toye:  
 It all came together just like tumblers in a lock, click, click, click, and you knew, didn't you?
