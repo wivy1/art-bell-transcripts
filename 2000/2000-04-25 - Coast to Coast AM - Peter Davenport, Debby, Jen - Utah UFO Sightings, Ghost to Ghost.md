@@ -563,7 +563,7 @@ So anyway, my wife went to California with one of her girlfriends, seeing a bunc
 Right. Okay.
 
 [00:26:59] Caller 1 (Marshall):  
-Here I am. I just, what do you call it? One of my days off, because I worked nights at that time. I just got into bed, and my basement was our master bedroom back then. And here, you know how it is when you're just kind of getting ready to doze off and everything. And here's a silhouette of a man with a hat on, walking upstairs. Walking upstairs. Oh, walking right past me, probably twenty feet away. I'm going, whoa! There's somebody else in the house.
+Here I am. I just, what do you call it? One of my days off, because I worked nights at that time. I just got into bed, and our basement was our master bedroom back then. And here, you know how it is when you're just kind of getting ready to doze off and everything. And here's a silhouette of a man with a hat on, walking upstairs. Walking upstairs. Oh, walking right past me, probably twenty feet away. I'm going, whoa! There's somebody else in the house.
 
 [00:27:25] Art Bell:  
 Oh, you but yeah, people sit and they listen to this, and it just sort of they hear this, but honest, to God, truth. You cannot understand the terror when you've got a deadbolt and someone's in your house.
@@ -1508,7 +1508,7 @@ That's what makes it fun.
 Anyway, you go right ahead.
 
 [01:25:38] Caller 10 (Elizabeth):  
-Well, oh, and listen, just quickly, while you were telling that dog story,
+Well, oh, and listen, just quickly, while you're telling that dog story,
 
 [01:25:43] Art Bell:  
 Yes,
@@ -2366,7 +2366,7 @@ Do I still have time?
 Yeah, a little bit.
 
 [02:18:27] Caller 17 (Cheryl):  
-Okay, so we had two cats and two dogs. They wouldn't go upstairs. So the priest came. He came in the house. He went upstairs. He started sweating real bad. He started becoming real ill. He said, and so he blessed the house as good as he could. He said he had to leave anyway. He had to serve mass later that afternoon, and he fainted at mass, and he became real ill for about two or three weeks. And then when we go to mass, he wouldn't talk to us. And so finally, we started blessing the house ourselves, and I believe that we finally sent the old woman to the light, and her grave settled. I've heard we had heard that when there's still a mound over the grave and it hasn't settled, that means the spirit's earthbound. We don't know if that's true or not, but anyway, the grave settled because we found her grave, and there was a baby that would cry, and it was just okay.
+Okay, so we had two cats and two dogs. They wouldn't go upstairs. So the priest came. He came in the house. He went upstairs. He started sweating real bad. He started becoming real ill. He said, and so he blessed the house as good as he could. He said he had to leave anyway. He had to serve mass later that afternoon, and he fainted at mass, and he became real ill for about two or three weeks. And then when we'd go to mass, he wouldn't talk to us. And so finally, we started blessing the house ourselves, and I believe that we finally sent the old woman to the light, and her grave settled. I've heard we had heard that when there's still a mound over the grave and it hasn't settled, that means the spirit's earthbound. We don't know if that's true or not, but anyway, the grave settled because we found her grave, and there was a baby that would cry, and it was just okay.
 
 [02:19:24] Art Bell:  
 I believe me, I've got this picture graphically. Thank you very much.
