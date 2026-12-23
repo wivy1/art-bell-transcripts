@@ -704,10 +704,10 @@ Hear, hear.
 And if you know he could put us here, why couldn't he put some people other places? And so, you know, while I've never seen anything and I'm totally skeptical, I do want to see something. I, I feel you know it's let's just keep an open mind and look at everything.
 
 [00:51:20] Art Bell:  
-I share that view. Wildcard line, you're on the air with Councilwoman Frances Barwood. Hello.
+I share that view. Wildcard line, you're on the air with Councilwoman Frances Barwood.
 
 [00:51:25] Caller 2:  
-Hi, Art. Hi. Come to Mesa, Frances. So I'll vote for mayor for you over there.
+Hello. Hi, Art. Hi. Come to Mesa, Frances. So I'll vote for mayor for you over there.
 
 [00:51:32] Art Bell:  
 You're in Mesa, huh?
