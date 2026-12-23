@@ -2324,7 +2324,7 @@ Oh yes.
 Okay.
 
 [02:26:15] Art Bell:  
-Well, yes. There is one qualification to that, I think. Mostly, you can buy a ham rig anytime you want. I think, though, that with linear amplifiers, they require for certain bands that you produce a ham license, so that it doesn't get into the hands of a CBer. Like that really works, but they try it anyway. And so, isn't that right, Wayne? Can't he get a ham rig? Wayne? Oh, I lost Wayne. Wayne went into the ether. Anyway, that is the answer to your question. Now, let me try and call back Wayne live on the air right now. These things do occur. Let me see here. We'll see if he's wise enough to hang up the phone since we the phone company did him in. God damn it! Anyway, you know these things happen. Is that you, Wayne?
+Well, yes. There is one qualification to that, I think. Mostly, you can buy a ham rig anytime you want. I think, though, that with linear amplifiers, they require for certain bands that you produce a ham license, so that it doesn't get into the hands of a CBer. Like that really works, but they try it anyway. And so, isn't that right, Wayne? Can't he get a ham rig? Wayne? Oh, I lost Wayne. Wayne went into the ether. Anyway, that is the answer to your question. Now, let me try and call back Wayne live on the air right now. These things do occur. Let me see here. I'll see if he's wise enough to hang up the phone since we the phone company did him in. God damn it! Anyway, you know these things happen. Is that you, Wayne?
 
 [02:27:17] Wayne Green:  
 Yeah, the phone gremlins are at it.

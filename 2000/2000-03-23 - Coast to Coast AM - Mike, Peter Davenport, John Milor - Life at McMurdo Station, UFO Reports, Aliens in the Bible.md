@@ -416,7 +416,7 @@ There might be one closer, but Christchurch is 2,400 miles. So it's not like we 
 Well, let me ask you this. Let me ask you this: there are other nations. It's an international area, I guess, controlled by the UN, and other nations have stations there in the Antarctic. If one of them gets in trouble, or if you get in trouble, can one come to the rescue of the other?
 
 [00:32:40] Mike:  
-Absolutely. The only station quite near to us is Scott Base, the New Zealand Antarctic Program base, and they have a much smaller program, but they are entirely cooperative with the U.S. program. They only have, I believe, it's nine people spending the winter over there, and yeah, they'll invite us over for dinner. Not all of us, of course, but yeah, they'll take turns and invite a handful of people to come join them for dinner. And they're about two miles away.
+Absolutely. The only station quite near to us is Scott Base, the New Zealand Antarctic Program base, and they have a much smaller program, but they are entirely cooperative with the U.S. program. They only have, I believe, it's nine people spending the winter over there, and yeah, someone invites us over for dinner. Not all of us, of course, but yeah, they'll take turns and invite a handful of people to come join them for dinner. And they're about two miles away.
 
 [00:33:14] Art Bell:  
 So there's a little bit of socializing that goes on.

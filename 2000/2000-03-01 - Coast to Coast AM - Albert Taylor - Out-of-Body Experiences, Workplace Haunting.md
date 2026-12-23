@@ -1602,7 +1602,7 @@ And he he had an encounter with a being of light.
 By the way, you sound like Dannion.
 
 [01:40:22] Albert Taylor:  
-That's what you always say. And Dannion is a wonderful friend of mine, and he has helped me so much. I'm truly grateful to him because he was one of the few people that I could actually talk about this beyond just using the label " angel." We were talking about the same thing, but Dannion was very, very non-dogmatic in in his references.
+That's what you always say. And Dannion is a wonderful friend of mine, and he has helped me so much. I'm truly grateful to him because he was one of the few people that I can actually talk about this beyond just using the label " angel." We were talking about the same thing, but Dannion was very, very non-dogmatic in in his references.
 
 [01:40:43] Art Bell:  
 Let me return to my question. You are very thankful for what this angel, God, an angel, has done for you in this physical world, right?
