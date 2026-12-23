@@ -943,7 +943,7 @@ And so we start walking down the stairs because you know they have to, you know,
 Yes.
 
 [00:59:36] Caller 10 (Jason):  
-We get about four steps down, and all of a sudden you hear bang, bang, bang, and the police go running back upstairs, check the bathroom again. Nobody's in there. Now they're looking at us like, "How are we going to explain this?" And I'm like, so you thought we were kidding? Something's going on here, and it wasn't plumbing. It wasn't, you know, there was no leaks, no nothing.
+We get about four steps down, and all of a sudden you hear bang, bang, bang, and the police go running back upstairs, check the bathroom again. Nobody's in there. Now they're looking at us like, how we're going to explain this, and I'm like, so you thought we were kidding? Something's going on here, and it wasn't plumbing. It wasn't, you know, there was no leaks, no nothing.
 
 [01:00:00] Art Bell:  
 Come on, it's not your job to explain. You did everything you could have possibly done, including calling the cops. So at this point, it's up to them.

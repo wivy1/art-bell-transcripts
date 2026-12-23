@@ -1133,7 +1133,7 @@ And once again, the technology, when it does go online, is not going to be acces
 All right, on to Dale. Hello, Dale on Skype. You're on.
 
 [02:07:36] Caller 9 (Dale):  
-Hey, Art Bell. How are you doing?
+Hey, Art Bell. How you doing?
 
 [02:07:37] Art Bell:  
 Very well, thank you.

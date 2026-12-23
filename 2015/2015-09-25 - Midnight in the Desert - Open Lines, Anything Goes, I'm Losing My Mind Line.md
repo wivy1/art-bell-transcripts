@@ -1388,7 +1388,7 @@ Well, I mean, I heard that somewhere where they're maybe trying to figure out a 
 You know, I always wonder about those shows. And I'm sorry to say this, but you know, you get a camera guy and a sound guy, and you go out looking for ghosts, you know, ghost hunting. And I don't know, I what are the odds of seeing a ghost in your entire lifetime? So then, what are the odds of having a camera crew and a host, and then just see where I'm going with this, right? Steve, hello, Steve.
 
 [01:12:38] Caller 17 (Steve):  
-How are you doing, Art?
+How you doing, Art?
 
 [01:12:39] Art Bell:  
 Sounds like you fell down or something.

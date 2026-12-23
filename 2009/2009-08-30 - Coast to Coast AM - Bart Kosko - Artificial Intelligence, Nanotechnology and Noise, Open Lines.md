@@ -103,7 +103,7 @@ Well, first of all, the temptation is to get you, but I'm I am Mr. Bell.
 Oh, I am sorry, Mr. Bell.
 
 [00:28:03] Art Bell:  
-See, I directly answered. There's no screener or anything. I just directly answer the phone. So, no, you can talk about. Isn't that interesting and a little freaky? I'm telling you, I'm telling you. As I told you, my daughter just does it all the time. She'll look at the ceiling in the bedroom and say hi, hi. You know, it's like somebody's waving back at her.
+See, I directly answer. There's no screener or anything. I just directly answer the phone. So, no, you can talk about. Isn't that interesting and a little freaky? I'm telling you, I'm telling you. As I told you, my daughter just does it all the time. She'll look at the ceiling in the bedroom and say hi, hi. You know, it's like somebody's waving back at her.
 
 [00:28:26] Caller 2:  
 There's just something so mysterious about that, and I would be curious to know if any of your listeners would know if anyone had done any really serious study on that, or if there was any real good information about that. Because I always felt that a child had some connection to some other existence that we perhaps have forgotten.

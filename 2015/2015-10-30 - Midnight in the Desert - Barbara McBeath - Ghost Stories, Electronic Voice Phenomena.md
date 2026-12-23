@@ -2348,7 +2348,7 @@ Usually, it's a nose growing, not a table bowing.
 I think the lady that died in there was telling us, "Don't do it."
 
 [02:22:55] Art Bell:  
-At least I had a laugh tonight. Thank you so very, very much for that story. My goodness, folks! All right, let's go back over here and say, Barbara, you're back on the air again. That was quite a story, wasn't it?
+At least I got a laugh tonight. Thank you so very, very much for that story. My goodness, folks! All right, let's go back over here and say, Barbara, you're back on the air again. That was quite a story, wasn't it?
 
 [02:23:14] Barbara McBeath:  
 That's great.

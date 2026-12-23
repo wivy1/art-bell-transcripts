@@ -752,7 +752,7 @@ Yeah, yeah.
 Spielbergish.
 
 [00:55:35] Caller 15 (Miguel Cano):  
-No, he looked kind of scary, green, like a green normal green alien, but it seemed kind of scary. And he said that it was gonna change the world. That they were gonna change the world. So yeah.
+No, he looked kind of scary, green, like a green normal green alien, but it looked kind of scary. And he said that it was gonna change the world. That they were gonna change the world. So yeah.
 
 [00:55:47] Art Bell:  
 Did the aliens speak English, or was there a translator?

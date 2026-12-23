@@ -1512,7 +1512,7 @@ I understand it's extremely worrisome. Thank you very much. He mentioned the nam
 We'll do that in the next break. That way, everybody will have an opportunity to get through between now and then. And you'll know that as of the next break, you should all hang up, and we'll just hang in there for time travelers and the rest of that jolly little group and see what we can get. In view of the fact that we don't have a special line, that's about all I can do. Dark Matter, you're on the air. Hello.
 
 [01:46:54] Caller 31:  
-Hi, Art Bell. I got a question for you. Remember earlier this year when a lot of strange phenomena, strange noises from the sky, were reported, and it was all over the internet. I had seen it, and I had heard it.
+Hi, Art Bell. I got a question for you. Remember earlier this year when a lot of strange phenomena, strange noises from the sky, were reported, and it was all over the internet. I have seen it. I have heard it.
 
 [01:47:08] Art Bell:  
 Oh, you're kind of breaking up on me a little bit. Earlier in the year, a strange phenomena all over the internet. Something.

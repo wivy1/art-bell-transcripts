@@ -543,7 +543,7 @@ All right, thanks.
 You have a good night. So the little box virtually said everything but Pandora on it. Don't forget, folks, if you think you're married to an alien, and he or she is not within earshot. Difficult at this time of night, I'm sure. Call I'm married to an alien line at area code 575-208-7787. The last story was gripping and scary beyond all belief. Remember, she told him, essentially, she is in charge. "You will do as I say from this moment on." Right after the vows. Hello there, in Washington, I think you're on the air.
 
 [00:37:46] Caller 9:  
-Hello, Art. How are you doing?
+Hello, Art. How you doing?
 
 [00:37:48] Art Bell:  
 I'm doing fine. Where, in fact, are you actually?
@@ -1002,7 +1002,7 @@ Man.
 And I sent it to Keith because I can't, you know, post it. I sent it to Keith. So and I said, if you like it, you can post it.
 
 [00:55:46] Art Bell:  
-All right. Let me give you full credit. You want to give your last name on the air?
+All right. Let me give you folks credit. You want to give your last name on the air?
 
 [00:55:53] Caller 13 (Mike Gingrich):  
 Mike Gingrich.

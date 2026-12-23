@@ -26,7 +26,7 @@ The government at this hour is still closed for repairs. All day long, it's been
 Hi, Art. This is Andy in Melbourne, Australia. We spoke the other day.
 
 [00:10:20] Art Bell:  
-Andy, how are you doing?
+Andy, how you doing?
 
 [00:10:22] Caller 1 (Andy):  
 I'm doing great, and the number works just fine.
@@ -394,7 +394,7 @@ I've consulted with a bunch of shows. I very often get interviewed for news show
 Oh no kidding.
 
 [00:41:03] Loyd Auerbach:  
-And a couple of movie writers, film writers have talked to me about things. And my first book has actually been named by Whoopi Goldberg and a few other people as having helped the screenwriter of the movie Ghost. In fact,
+And a couple movie writers, film writers have talked to me about things. And my first book has actually been named by Whoopi Goldberg and a few other people as having helped the screenwriter of the movie Ghost. In fact,
 
 [00:41:19] Art Bell:  
 Okay. Would you say, and I certainly would, that the Japanese, they're mainly Buddhist, right? I know the
