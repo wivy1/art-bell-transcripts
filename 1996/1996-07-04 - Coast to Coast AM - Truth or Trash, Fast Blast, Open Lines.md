@@ -2584,7 +2584,13 @@ My name is Rich.
 Rich, you're going to have to speak up, good and loud. Rich, where are you located?
 
 [01:51:40] Caller 75 (Rich):  
-I'm at LAX airport. Yes.
+I'm at LAX.
+
+[01:51:41] Art Bell:  
+Airport?
+
+[01:51:42] Caller 75 (Rich):  
+Yes.
 
 [01:51:42] Art Bell:  
 All right, Rich, go ahead.
