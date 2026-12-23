@@ -892,7 +892,7 @@ So then we've got one here called a RealVideo called Insect Bird Rod Comparisons
 [01:07:30] Jose Escamilla:  
 Exactly. There's two birds that fly by, and then you see a rod pass by in two frames. There's a big distinction between birds and rods, and you can definitely see the difference when you look at that clip. So that discounts the bird theory.
 
-[01:07:48] Art Bell:  
+[01:07:44] Art Bell:  
 It shows you a bird. It shows you an insect. It shows you a bird, and it shows you a rod.
 
 [01:07:50] Jose Escamilla:  
