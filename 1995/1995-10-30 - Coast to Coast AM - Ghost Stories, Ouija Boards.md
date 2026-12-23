@@ -567,7 +567,7 @@ Doing guy stuff.
 Yeah. And I was sitting there, and I, watching my smoke from my cigarette go up, and all of a sudden I see a face kind of appear into it. You know the smoke going up into the air,
 
 [00:48:54] Caller 5:  
-And I asked my friend, you know, "Do you see it?" And he's like, "Yeah," and it smiled kind of, and then it smiled. Yeah, it just smiled.
+And I ask my friend, you know, "You see it?" And he's like, "Yeah," and it smiled kind of, and then it smiled. Yeah, it just smiled.
 
 [00:49:07] Art Bell:  
 Now I could understand people blow smoke rings. Yeah, I could even understand blowing a face, but I can't understand it smiling.
