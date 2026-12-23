@@ -31,7 +31,7 @@ Yeah, 7:30 p.m. God, I hope it's p.m. Let me look. No, it's 7 p.m.
 7 p.m.
 
 [00:06:12] Whitley Strieber:  
-Signing books at 7 p.m. That would be interesting.
+Signing books at 7 a.m. Must be interesting.
 
 [00:06:15] Art Bell:  
 You're on an author tour, which means that you're here and there and everywhere. Like if today it's today, it must be right. Must be Denver.

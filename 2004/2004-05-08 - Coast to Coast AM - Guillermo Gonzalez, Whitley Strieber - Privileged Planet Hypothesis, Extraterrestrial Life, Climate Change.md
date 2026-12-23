@@ -737,7 +737,7 @@ And the universe, well, there are about a hundred billion or a few hundred billi
 Okay.
 
 [01:02:11] Guillermo Gonzalez:  
-And so from my upper limit, the amount of life, 0.01 by 10 to the 11th, is about a billion or so civilizations in the universe as an upper limit.
+And so from my upper limit, multiply 0.01 by 10 to the 11th, is about a billion or so civilizations in the universe as an upper limit.
 
 [01:02:22] Art Bell:  
 You're saying an upper limit of a billion could have life?
