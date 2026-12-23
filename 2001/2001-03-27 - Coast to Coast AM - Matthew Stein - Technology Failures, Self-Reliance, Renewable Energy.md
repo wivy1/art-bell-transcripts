@@ -2591,7 +2591,10 @@ You really want to take this to Art, all the way to Art?
 Well, I don't know. I'm not sure if it's actually that interesting of a question. I just- I've never heard him talk about-
 
 [02:42:41] Harry:  
-Material. We're going to pass it on to him then. All right.
+Material.
+
+[02:42:41] Art Bell:  
+We're going to pass it on to him then. All right.
 
 [02:42:46] Caller 20:  
 Well, I mean, if it's an interesting enough question, sure.
