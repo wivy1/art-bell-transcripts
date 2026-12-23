@@ -87,7 +87,7 @@ They're always shot. Messengers are always shot. If it's bad news, people don't 
 The thing is to have to live through it, and I suspect I strongly believe I have my reasons. I won't get into them, but and I was talking to somebody from California today who's moved here, and actually I don't think Phoenix is a safe place. I've got my reasons for that. I won't belabor this conversation, but he said, you know, we're due for cleaning, and you know, the human race, or at least this country, and I says, "Well, you know, if the populace doesn't do it, I suspect actually Mother Nature will do it before the populace does."
 
 [00:29:24] Art Bell:  
-Well, here's the thing about Mother Nature. Mother Nature, kind of like with justice, is you could think of her, you know, holding a couple of weights, right? And he's right about that. Mother Nature doesn't get angry. Mother Nature doesn't get mad. Mother Nature gets even. Is a sort of a way to think about it. In other words, if something becomes too far out of balance, then inevitably there's something in nature that will act to correct that balance. Simple as that. A Wildcard line. You're on the air. Hello.
+Well, here's the thing about Mother Nature. Mother Nature, kind of like with justice, is you could think of her, you know, holding a couple of weights, right? And he's right about that. Mother Nature doesn't get angry. Mother Nature doesn't get mad. Mother Nature gets even, as a sort of a way to think about it. In other words, if something becomes too far out of balance, then inevitably there's something in nature that will act to correct that balance. Simple as that. A Wildcard line. You're on the air. Hello.
 
 [00:30:02] Caller 3 (Pat):  
 Good evening, Art.
