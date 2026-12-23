@@ -41,7 +41,7 @@ Well, this is once again synchronicity chimes in, and as I was thinking about ho
 Sure.
 
 [00:08:36] Gregg Braden:  
-I believe this is an example of a question that I asked. I actually just wrote an entire article about this in our most recent newsletter.
+I believe this is an example of a question that I ask. I actually just wrote an entire article about this in our most recent newsletter.
 
 [00:08:48] Art Bell:  
 Okay.
@@ -71,7 +71,7 @@ There are subtexts that suggest that there are many halls of records, and that p
 Oh yes.
 
 [00:11:01] Gregg Braden:  
-In that moment, humanity never can look at itself the same again. All of a sudden, we're not Egyptians and Americans and blacks and whites and Native Americans. All of a sudden, we're human with a collective history, and if we're to believe what the texts suggest, we're on a collective path towards a great turning point that is apparently very close at hand, and we'll lead into that for the rest of the evening.
+In that moment, humanity never can look at itself the same again. All of a sudden, we're not Egyptians and Americans and blacks and whites and Native Americans. All of a sudden, we're human with a collective history, and if we're to believe what the text suggests, we're on a collective path towards a great turning point that is apparently very close at hand, and we'll lead into that for the rest of the evening.
 
 [00:11:28] Art Bell:  
 Oh, I believe that.
