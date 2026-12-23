@@ -1202,7 +1202,7 @@ I was yes. I was out of work for two and a half months. Cost me thousands of dol
 Right.
 
 [01:28:27] Jim Berkland:  
-So I was doing what I could with what I had. And I've been predicting quakes since 1974. The very first one I made in January 8th of 1974 happened two days later, and I predicted what's called the Thanksgiving Day quake in 1974, the first five magnitude quake in the Bay Area in about five years. I predicted it at a meeting of the USGS the night before it happened, and the next day I took my daughter to the Thanksgiving Day. What happened while we were in the movies? And we didn't recognize the jolt because we thought it was part of the special effect, the first run of the movie Earthquake.
+So I was doing what I could with what I had. And I've been predicting quakes since 1974. The very first one I made in January 8th of 1974 happened two days later, and I predicted what's called the Thanksgiving Day quake in 1974, the first five magnitude quake in the Bay Area in about five years. I predicted it at a meeting of the USGS the night before it happened, and the next day I took my daughter to the Thanksgiving Day. It just happened while we're in the movies, and we didn't recognize the jolt because we thought it was part of the special effect, the first run of the movie Earthquake.
 
 [01:29:04] Art Bell:  
 Ah, oh my! What was your USGS when you were suspended?

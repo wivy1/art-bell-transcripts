@@ -549,7 +549,7 @@ So, what you wanted to do is what happened?
 Exactly. I had this strong desire of love for them, and I wanted to be with them.
 
 [00:59:14] Art Bell:  
-And so it happened. There you were.
+And so what happened? There you were.
 
 [00:59:16] Betty Eadie:  
 And then I went actually, as I thought it. I looked around the room and I looked for a place to exit, which is another curious thought because wouldn't you naturally exit through the door?
