@@ -107,7 +107,7 @@ That's what I'm here for, brother. All right, thank you.
 Thank you.
 
 [00:17:43] Art Bell:  
-Take care, West of the Rockies. You're on the air. Good morning.
+Take care. West of the Rockies, you're on the air. Good morning.
 
 [00:17:46] Caller 2 (Richard):  
 Hello.
@@ -1577,7 +1577,7 @@ Okay.
 Good.
 
 [01:59:06] Art Bell:  
-All right. Take care, Aaron. Thank you very much, and I'm sure you'll recognize her when she pops in wherever it is.
+All right. Take care. And thank you very much, and I'm sure you'll recognize her when she pops in wherever it is.
 
 [01:59:12] Aaron C. Donahue:  
 She'll remind me.
@@ -1604,7 +1604,7 @@ Okay, yeah, Aaron, I'm a huge fan of yours. In fact, I listen to you every Sunda
 Well, thank you, Dragon. That's wow, it's quite an honor. Thank you for the the compliment, and wow, that's that's uplifting to think that we get That's thank you very much. That's very nice.
 
 [02:01:28] Caller 11 (Dragon):  
-Really, yes. It well, thank you. And and
+Really, yes. Well, thank you. And and
 
 [02:01:30] Art Bell:  
 All right. So this really has changed your life. in In what way? Are you materially better off? Have things started going well? What's the deal?

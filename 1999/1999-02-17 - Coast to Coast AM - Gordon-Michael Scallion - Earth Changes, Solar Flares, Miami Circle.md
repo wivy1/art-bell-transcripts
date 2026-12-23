@@ -50,7 +50,7 @@ Exactly, my voice simply locked up in the middle of a presentation. The people w
 Sure.
 
 [00:04:28] Gordon-Michael Scallion:  
-There was no pain. It's just that I could not speak. Went to the hospital. They were going to keep me for observation. And while in the hospital, waiting for Johnny Carson to come on around eleven o'clock on the East Coast, Carson came on at eleven thirty. So I had a half an hour to watch the news. And I was sitting with a notepad, just kind of reviewing the project I was working on. And in the room, colors began to emanate from the doorway. And at first, I thought that they had some kind of equipment out in the hall. The colors were blue, and I assumed that that I've seen that before on pieces of equipment or certain lighting. So I didn't pay too much attention to it, and a few seconds went by, and now the lights were emanating inside of the room, and so I put the pad down and I looked up. I was the only one in the room, and before another few seconds went by, the whole room lit up. There were colors just dancing everywhere. It was like someone came in with a laser show and flashed it all around. And at that point, I really started to dig my heels in because this was something that I could not see where it was coming from or anything about it.
+There was no pain. It's just that I could not speak. Went to the hospital. They were going to keep me for observation. And while in the hospital, waiting for Johnny Carson to come on around eleven o'clock on the East Coast, Carson came on at eleven thirty. So I had a half an hour to watch the news. And I was sitting with a notepad, just kind of reviewing the project I was working on. And in the room, colors began to emanate from the doorway. And at first, I thought that they had some kind of equipment out in the hall. The colors were blue, and I assumed that that I've seen that before on pieces of equipment or certain lighting. So I didn't pay too much attention to it, and then a few seconds went by, and now the lights were emanating inside of the room, and so I put the pad down and I looked up. I was the only one in the room, and before another few seconds went by, the whole room lit up. There were colors just dancing everywhere. It was like someone came in with a laser show and flashed it all around. And at that point, I really started to dig my heels in because this was something that I could not see where it was coming from or anything about it.
 
 They had put two IVs in, one in each arm on and bottled on tubes on either side of the bed, so my mobility was very limited. But as I dug in, I reached for the nurse call button, just in a panic. And as I reached for it, one of the bottles started swinging on the left. I reached over to stabilize that bottle. The other bottle started swinging, and the nurse call button went to the floor. At that instant, the colors in the room changed and became very mist-like, almost like you were in a fog. And various pictures and symbols were actually floating in the room. And terror is probably the most accurate word I could use at this stage. And then it hit me. I said, " It's the IVs. I'm having some kind of a reaction to what's in the IVs."
 
@@ -64,7 +64,7 @@ Well, in the morning, I found out that the doctor came in and that there was glu
 Nothing.
 
 [00:07:04] Gordon-Michael Scallion:  
-And so immediately, of course, my mind went other places. That you know, when they were talking about, they couldn't find anything wrong with me. That I perhaps should look into another area. Obviously, they were referring to psychological batteries of tests and examinations. And so, you know, as long as I could feel technically that this was something that could be fixed, that if it's something to do with a brain problem or something that we could take some CAT scans, we can, you know, we can look at things. But-
+And so immediately, of course, my mind went other places. That you know, when they were talking about, they couldn't find anything wrong with me. That I perhaps should look into another area. Obviously, they were referring to psychological batteries of tests and examinations. And so, you know, as long as I could feel technically that this was something that could be fixed, that if it's something to do with a brain problem or something that we could take some CAT scans, we can, you know, we could look at things. But-
 
 [00:07:36] Art Bell:  
 And they did do that. Now, Gordon, when you lost your voice, that must have been even- I mean, for you personally, you must have been wondering initially the same things: whether I'm having a stroke or what's happening to me. It must have scared the hell out of you.
@@ -148,7 +148,7 @@ No. It. As you know, we've talked about this before, but the last time I was in 
 There's a reason you don't go to California.
 
 [00:15:36] Gordon-Michael Scallion:  
-Part of the reason is that I only had a main reason to go, and that was to give the message, and I did that, and then to go any time thereafter would be of no advantage. I could do the same thing as where I was. I needed to cut back on my travel. Going out to the West Coast is very difficult. If I was not publishing, you know, I wasn't publishing a newsletter and writing books. I could find the time, but it really takes me a whole week. I have very difficult time energy wise when I get out there.
+Part of the reason is that I only had a main reason to go, and that was to give the message, and I did that, and then to go any time thereafter would be of no advantage. I could do the same thing as where I was. I needed to cut back on my travel. Going up to the West Coast is very difficult. If I was not publishing, you know, I wasn't publishing a newsletter and writing books. I could find the time, but it really takes me a whole week. I have very difficult time energy wise when I get out there.
 
 [00:16:07] Art Bell:  
 Gordon, if you let them, they will take your entire life. Hold on, we're at the bottom of the hour, and I have the same problem. I have a really really hard time saying no, and the number of offers is just absolutely staggering. And the fact of the matter is, if you don't learn to say no, not only do they take your life, but they literally eventually take your life. You'll not live through it. So a person has to learn to say no. I'm Art Bell. This is Coast to Coast AM. Gordon-Michael Scallion's here.
@@ -181,13 +181,13 @@ Yeah, that's exactly what I had said, but-
 That's the old Roseanne.
 
 [00:18:31] Gordon-Michael Scallion:  
-Yeah, but I've also learned to trust the information I have and not to filter it. Once you start filtering, then you're into a different thing. You're no longer a you know somehow you sold your integrity, and you're not. You know, you have to trust that eventually, in time, whatever you're getting has some meaning, and whatever you're being asked to do will have some meaning. So I did go out there. It was a one-day thing, exactly as it was told. I went out for one day. She was supposed to have six guests on the show that day. She cleared all the guests off, and I was the only guest. And so that was interesting.
+Yeah, but I've also learned to trust the information I have and not to filter it. Once you start filtering, then you're into a different thing. You're no longer a you know somehow you've sold your integrity, and you're not. You know, you have to trust that eventually, in time, whatever you're getting has some meaning, and whatever you're being asked to do will have some meaning. So I did go out there. It was a one-day thing, exactly as it was told. I went out for one day. She was supposed to have six guests on the show that day. She cleared all the guests off, and I was the only guest. And so that was interesting.
 
 [00:19:11] Art Bell:  
 No, it came off very well. I got nothing but real raves and compliments about it. So that show really came off well.
 
 [00:19:18] Gordon-Michael Scallion:  
-It turned out to be a good show. She was, as it turns out, she is. She even teaches classes dealing with spiritual belief systems. She does it a couple times a week, I had a chance to chat with her about some of her out of body experiences in her life and the new path that she's on and just as my guides had said she was really on a new path. Anyways, the you know so I again I assume that this show was because of what's coming up in '99 and it was to go to California and set that message and it did it. From that message there, various pieces of that show have been picked up and rebroadcast in different forms and so people are listening now. And you got to remember, when I went out in '91 there was really nothing going on in California. I mean, there was a quake in '89 but California was quiet. The world was fairly quiet. We weren't having the incredible disasters that we're having now. So this is a much different time going out in '99 versus going out in '91.
+It turned out to be a good show. She was, as it turns out, she is. She even teaches classes dealing with spiritual belief systems. She does it a couple times a week. And so I had a chance to chat with her about some of her out of body experiences in her life and the new path that she's on and just as my guides had said she was really on a new path. Anyways, the you know so I again I assume that this show was because of what's coming up in '99 and it was to go to California and set that message and it did it. From that message there, various pieces of that show have been picked up and rebroadcast in different forms and so people are listening now. And you got to remember, when I went out in '91 there was really nothing going on in California. I mean, there was a quake in '89 but California was quiet. The world was fairly quiet. We weren't having the incredible disasters that we're having now. So this is a much different time going out in '99 versus going out in '91.
 
 [00:20:23] Art Bell:  
 Well, I'm just a lay observer with regard to the weather, but it's obvious there is a profound change underway. Now, the only question I have as a casual observer is: Is this change we're in short and cyclical, or long and profound and serious? What are we into? More tornadoes? You were right about that. You called that one on the money. And violent weather all over the place. Now, what are we in for? Where are we going with this? Is it going to get better or worse?
@@ -235,7 +235,7 @@ I don't think it's as precise as some of the people who follow this and believe 
 Yes.
 
 [00:25:16] Gordon-Michael Scallion:  
-And through those core samples, they're able to date times that the Earth's magnetic field has changed positions. Now that's something that in our lifetimes we haven't experienced, but through cores we can see that there's a cycle there. That cycle seems to be running about 12,000 to 13,000 years.
+And through those core samples, they're able to date times that the Earth's magnetic field has changed its positions. Now that's something that in our lifetimes we haven't experienced, but through cores we can see that there's a cycle there. That cycle seems to be running about 12,000 to 13,000 years.
 
 [00:25:34] Art Bell:  
 Well, the recent research that I've heard about all of this, Gordon, seems to indicate now that these changes they originally thought occurred over very long periods of time. Now they're beginning to say, well, you know what? Maybe according to the core samples, the changes occurred quite rapidly.
@@ -537,7 +537,7 @@ You're going to feel a reaction because when there is an eruption or when there'
 That's right.
 
 [00:59:55] Gordon-Michael Scallion:  
-In my particular case, I start having dreams about a month before. I may two or three years out. I may know that a significant quake is going to hit a certain area, but about a month before I start having dreams, my body starts reacting, and other people as well. They start feeling these things. So we're going to see a lot of this electrical sensation. We're going to see a lot more brain tumors, unprecedented year for brain tumors, heart failures, people who have pacers. It's just going to be a lot of electrical. This is an electrical year, literally.
+In my particular case, I started having dreams about a month before. I may two or three years out. I may know that a significant quake is going to hit a certain area, but about a month before I start having dreams, my body starts reacting, and other people as well. They start feeling these things. So we're going to see a lot of this electrical sensation. We're going to see a lot more brain tumors, unprecedented year for brain tumors, heart failures, people who have pacers. It's just going to be a lot of electrical. This is an electrical year, literally.
 
 [01:00:30] Art Bell:  
 Fascinating, fascinating. What about you? Remember when you were on, and everybody who heard you recalls this. You talked about the mega Earth changes that would begin when those two volcanoes became active, and we talked about many times a cycle of earthquakes that would occur around the Ring of Fire, and a lot of people misunderstood and said, "See, it didn't happen." But what, in fact, the cycle never did complete that you said would have to complete before the mega Earth changes would begin. Have you had another look at that, or do you have any idea where we are?
@@ -1065,7 +1065,7 @@ I think to answer your caller's question is that the audience that listens to yo
 Yes.
 
 [01:50:18] Gordon-Michael Scallion:  
-We still don't know the outcome of it.
+But we still don't know the outcome of it.
 
 [01:50:20] Art Bell:  
 Right.
@@ -1221,7 +1221,7 @@ Sure, take a look at his map.
 I see.
 
 [02:00:51] Gordon-Michael Scallion:  
-But in Cuba and a landmass going from Florida to Cuba, that I had not seen through 2012. I have seen Florida tilted.
+But in Cuba and a landmass going from Florida to Cuba, that I have not seen through 2012. I have seen Florida tilted.
 
 [02:01:03] Caller 3 (Joan):  
 Yeah.
