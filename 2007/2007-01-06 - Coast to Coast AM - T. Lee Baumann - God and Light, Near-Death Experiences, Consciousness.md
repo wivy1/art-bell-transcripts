@@ -77,10 +77,10 @@ I'm Art.
 You're Art. Did our diddles, Art?
 
 [00:18:41] Art Bell:  
-Yes,
+Yes, thank you.
 
 [00:18:43] Caller 2 (Phil):  
-Thank you. Thank you for keeping us second shifters awake on the way home here. Sweetly, I have been digging in the archives on the web here for Coast to Coast, trying to find a show you did. Oh gosh, probably a couple of three years ago. Device. It's an active device. It's not an EVP kind of thing, but it's an active device that somebody came up with and was actually communicating with a professor, I believe, from Orange Coast Community College.
+Thank you for keeping us second shifters awake on the way home here. Sweetly, I have been digging in the archives on the web here for Coast to Coast, trying to find a show you did. Oh gosh, probably a couple of three years ago. Device. It's an active device. It's not an EVP kind of thing, but it's an active device that somebody came up with and was actually communicating with a professor, I believe, from Orange Coast Community College.
 
 [00:19:14] Art Bell:  
 Oh yes,
