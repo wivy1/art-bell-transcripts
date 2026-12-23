@@ -875,7 +875,7 @@ Well, whatever it is that's coming, I tend I would tend to believe that it canno
 Yeah, right. It is strange that our own calendar is fomenting this millennial fever, at a time that the Maya predicted would be a time of incredible ambiguity and change and uncertainty for the planet.
 
 [01:33:21] Art Bell:  
-Well, the neat thing is, I'm 53 now, and I'm going. Most of us on Earth now, the majority of us, are going to get to see 2012. Right. We may look at it through dimmed eyes, some of us, but nevertheless, we're going to get to see 2012 if we're lucky, and we're going to get to live through this. So the old Chinese curse of living in interesting times may be dead on.
+Well, the neat thing is, I'm 53 now, and I'm going. Most of us on Earth now, the majority of us, are going to get to see 2012. Right. We may look at it through dimmed eyes, some of us, but nevertheless, we're going to get to see 2012 if we're lucky, and we're going to get to live through this. So the old curse of living in interesting times may be dead on.
 
 [01:33:50] John Major Jenkins:  
 That is very true. That is very very true. We're in it now. I mean, the effects of this kind of alignment are so spread out that you know, like I said, fifty years on either side of 2012 might apply. But nevertheless, you know, a hundred year period in the life of the Earth is is just a nanosecond, and the for the Earth to transform itself over a period of a hundred years into something completely different is a-

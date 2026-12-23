@@ -684,7 +684,7 @@ Your used car, van, or pickup will help. Your used RV will help also, and so wil
 [01:00:40] Unknown Speaker 3:  
 Coast to Coast with Art Bell. Now on KOMO News Talk 1000.
 
-[01:01:30] Ross Mitchell:  
+[01:01:30] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye   from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wild Card Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:02:30] Art Bell:  
@@ -1991,7 +1991,7 @@ At 1:02, I'm Tom Daniel with the top local story. A Seattle tugboat is at the sc
 [02:57:41] Unknown Speaker 3:  
 Coast to Coast with Art Bell. Now on KOMO News Talk 1000.
 
-[02:57:51] Ross Mitchell:  
+[02:57:51] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:58:44] Art Bell:  
@@ -2929,7 +2929,7 @@ In 1997, King County shelters said no to the homeless over 100,000 times. Hello,
 [03:56:33] Unknown Speaker 3:  
 Coast to Coast with Art Bell now on KOMO News Talk 1000.
 
-[03:56:45] Ross Mitchell:  
+[03:56:45] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. Or call Art on the Wild Card line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [03:57:32] Art Bell:  
@@ -3255,7 +3255,7 @@ I'll tell you what. Hold on, caller. We're at a break point here, Sylvia. Hold o
 [04:23:13] Tom Daniel:  
 At 2:33, the 24-hour traffic network reports northbound I-5 got a couple of accidents south of Northgate, blocking the HOV lanes. The KOMO Weather Center forecast for this morning: We'll see rain developing. It'll turn to showers later and decrease by the afternoon. Highs 45 to 50. I'm Tom Daniel with Art Bell on KOMO News Talk 1000.
 
-[04:23:59] Ross Mitchell:  
+[04:23:59] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222. 702-727-1222. Now, here again is Art.
 
 [04:24:44] Art Bell:  
