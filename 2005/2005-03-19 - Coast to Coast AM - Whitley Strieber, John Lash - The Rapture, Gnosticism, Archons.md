@@ -613,7 +613,7 @@ Yes.
 But not with the particular evolution of the Earth. One of the things about these pagan seers and their vision of creation was that they saw the earth in a very special light, and they connected it with actually a goddess. And they believed, or I believe, they actually knew on the basis of their investigations that these archons are kind of like our cosmic cousins. Yeah, you could say that, but they are extraterrestrials in the sense that they cannot live and do not live on the planet with us.
 
 [01:03:34] Art Bell:  
-But they're matter or they're energy that was created along with the original creative energy itself.
+But their matter or their energy that was created along with the original creative energy itself.
 
 [01:03:43] John Lash:  
 Yes, their matter was created along with the matter of the solar system, but this is very specific cosmology. It's very precise the way that it's described in the Gnostic creation myth.

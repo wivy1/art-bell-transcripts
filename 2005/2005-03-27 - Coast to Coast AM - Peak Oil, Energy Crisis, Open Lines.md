@@ -598,7 +598,7 @@ And so a final quick point: a 2% reduction in oil supply would cause the economi
 That's a good question.
 
 [00:54:36] Caller 7 (Jim):  
-I mean, look, we have $30 trillion in private debt. Everybody's worried about a government debt.
+I mean, look, we have $30 billion or $30 trillion in private debt. Everybody's worried about a government debt.
 
 [00:54:43] Art Bell:  
 I know.
