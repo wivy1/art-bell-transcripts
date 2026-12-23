@@ -256,7 +256,7 @@ Ah, have a recent sighting last week. I picked my daughter and two of her friend
 I'm sorry. There's holes in what?
 
 [00:34:12] Caller 5 (John):  
-There's holes in the cloud. And I looked up. I leaned up and looked out of the windshield, and there were three perfectly round holes in the cloud. They looked like to be about probably about 20 yards across. I mean, they were perfectly cylindrical cloud holes. I mean, this was real, real thick cloud, and they weren't jagged-edged holes or anything. It looked like something just flew right up through them, and there were three of them.
+There's holes in the cloud. And I looked up. I leaned up and looked out of the windshield, and there were three perfectly round holes in the cloud. They looked like to be about probably about 20 yards across. I mean, there were perfectly cylindrical cloud holes. I mean, this was real, real thick cloud, and they weren't jagged-edged holes or anything. It looked like something just flew right up through them, and there were three of them.
 
 [00:34:46] Art Bell:  
 Maybe that's exactly what occurred. Of course, in Chicago, above O'Hare, that essentially is what occurred. That craft, when it took off, punched a perfect hole through the clouds. So I'm not sure you could say. I mean, there are weird weather conditions that occur, and I'm not sure you can say that an unusual shape in a cloud is because a craft went through it. Had you seen something punch a hole through the clouds, we'd be at a different level of story, but nevertheless interesting, but not conclusive. First time caller line, you are on the air.

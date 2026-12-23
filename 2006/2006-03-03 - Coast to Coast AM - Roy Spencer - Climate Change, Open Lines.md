@@ -997,7 +997,7 @@ Exactly.
 You know, they're to some degree gagged. I I guess they can say the science unless their particular science points to something too dire, and then shouldn't talk about it.
 
 [01:27:57] Caller 3:  
-Exactly, and from what I could see, I've been looking at maps for many years on the internet, and and I've looked at the I don't know if you've looked at the polar caps and looked at how the white widening of the so called hole in ozone is widening. Okay.
+Exactly, and from what I can see, I've been looking at maps for many years on the internet, and and I've looked at the I don't know if you've looked at the polar caps and looked at how the white widening of the so called hole in ozone is widening. Okay.
 
 [01:28:12] Art Bell:  
 Yes.
