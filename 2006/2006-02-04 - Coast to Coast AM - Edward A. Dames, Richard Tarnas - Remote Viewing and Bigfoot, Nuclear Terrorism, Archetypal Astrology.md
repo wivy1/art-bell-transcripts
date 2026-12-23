@@ -1364,7 +1364,10 @@ They certainly do. Well, I do that. I'm a gigantic reader. I just read and read 
 Okay.
 
 [01:53:10] Art Bell:  
-So let's try it. East of the Rockies, you're on the air with Richard Tarnas. Hi.
+So let's try it. East of the Rockies, you're on the air with Richard Tarnas.
+
+[01:53:14] Caller 1 (Jim):  
+Hi.
 
 [01:53:15] Caller 1 (Jim):  
 Yes.
