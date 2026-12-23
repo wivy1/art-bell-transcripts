@@ -536,7 +536,7 @@ Only- yeah, only back towards the northern direction of east. And-
 All right, well, I would immediately say the only thing I could imagine that might do that would be a helicopter, maybe.
 
 [00:29:17] Sean:  
-Well, that's what I thought too. But I was careful to step out of the car, and like I said, it was about 75 degrees above the horizon, and there was not a sound I could hear. It was a very fairly quiet night. I mean, 10 o'clock. It was late enough that I could hear fairly well. No sound at all, so.
+Well, that's what I thought too. But I was careful to step out of the car, and like I said, it was about 75 degrees above the horizon, and there was not a sound I could hear. It was a very fairly quiet night. I mean, 10 o'clock. It was late enough, but I could hear fairly well. No sound at all, so.
 
 [00:29:34] Art Bell:  
 And you saw this with a young lady, is that right?
@@ -554,7 +554,7 @@ Yeah.
 I mean, did you sit down after? Usually, after something like this, Ramona and myself saw a triangle, and for a long time, we just sat down and talked about it after the shock wore off.
 
 [00:29:55] Sean:  
-Oh yeah. We talked about it a great deal actually, and comparing notes, but yeah, they match up pretty well. I mean, it was pretty clear. It wasn't a question of what we saw; we're just trying to figure out exactly what it was.
+Oh yeah. We talked about it a great deal actually, and comparing notes, but yeah, they match up pretty well. I mean, it was pretty clear. It wasn't a question of what we saw; we were just trying to figure out exactly what it was.
 
 [00:30:08] Art Bell:  
 So then, if I were to pin you up against the wall and say, "What did you see?" What do you say?
@@ -572,7 +572,7 @@ Well, it started traveling. Well, it started traveling back towards the way it c
 Right.
 
 [00:30:39] Sean:  
-That's when we, I was in the car. She jumped back in. We drove a couple blocks. When we were on 15th. We were in clear view of it again. That's when it. There was a couple other people actually in the street pointing, noticing the same thing, and that's when it emitted the ball of light.
+That's when we, I was in the car. She jumped back in. We drove a couple blocks. That's when we were on 15th. We were in clear view of it again. That's when it. There was a couple other people actually in the street pointing, noticing the same thing, and that's when it emitted the ball of light.
 
 [00:30:59] Art Bell:  
 The ball of light.
@@ -770,7 +770,7 @@ I'm really pleased to bring these two reports to our listeners tonight. Are the 
 Either that or opens it wide open again.
 
 [00:36:47] Peter Davenport:  
-Exactly. Thanks to Amy Hebert, we've now gotten really new, very gripping new data about this case. When you put the two together, it's really dynamite. It's very interesting stuff. And again, I invite anybody in the press to please not assume that everything that's bright and fast in the night sky is a meteor. There are alternative explanations. That's what I really like to bring to the table tonight.
+Exactly. Thanks to Amy Hebert, we've now gotten really new, very gripping new data about this case. When you put the two together, it's really dynamite. It's very interesting stuff. And again, I invite anybody in the press to please not assume that everything that's bright and fast in the night sky is a meteor. There are alternative explanations. That's what I'd really like to bring to the table tonight.
 
 [00:37:14] Art Bell:  
 Well, I hate to say this, but most newsrooms, radio, even television, walk over to the teletype, they rip off what's there, they get a regional feed and a state and national feed, and if it's occurred in their region and it says meteor, they say meteor, and they never leave the newsroom. They just read the copy, and so that's how that happens, Peter.
@@ -1757,7 +1757,7 @@ It seems to have intimidated NASA.
 Really?
 
 [02:35:20] James Oberg:  
-Yeah, they don't want to do it anymore. Well, I think it's a missed opportunity because there are all sorts of things to be checking out.
+Yeah, they don't want to do it anymore. Well, I think there's a missed opportunity because there are all sorts of things to be checking out.
 
 [02:35:29] Art Bell:  
 Well, there was energy where there should not have been.
