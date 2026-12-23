@@ -2086,7 +2086,7 @@ Yes, it says the Lord of the worlds, the world that God talks about, which we ca
 Oh, that's wonderful.
 
 [03:12:33] Caller 7:  
-Yes, please. And the concept of hell and heaven is like the Christian. We believe in heaven and hell, and whoever have the good deeds and believe in oneness of God will go to heaven, and whoever is evil will be an intimate of the Shay- We call it Satan, which same thing. Now my question is, please, has any Muslims called you and asked you, or told you that they had the same dream or NDE, near-death experience?
+Yes, please. And the concept of hell and heaven is like the Christian. We believe in heaven and hell, and whoever have the good deeds and believe in oneness of God will go to heaven, and whoever is evil will be an intimate of the Shay- We call it Satan, which is the same thing. Now my question is, please, has any Muslims called you and asked you, or told you that they had the same dream or NDE, near-death experience?
 
 [03:13:10] Betty Eadie:  
 Oh yes.

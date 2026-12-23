@@ -1817,7 +1817,7 @@ This is all within me. I just remember.
 Within you? What about actual evidence, though?
 
 [01:31:06] Dallas Thompson:  
-This is actual evidence. This document is. I have documents. I can show you.
+This is actual evidence. This is documented. I have documents. I can show you.
 
 [01:31:10] Art Bell:  
 I know, but these are your documents, right?
@@ -3092,7 +3092,7 @@ You know maybe if and I didn't even.
 Well, are you going to on the first trip? Are you going to just scout it out and find the hole, or are you going to take this incredible one-man vehicle, air vehicle into the hole?
 
 [02:10:55] Dallas Thompson:  
-I may do a few fly arounds and then go for it. So and if I just get some aerial views of it, that's good. And it depends with the media that I have. And I want to say real quick, I'm getting thousands of email from all over the world.
+I may do a few fly arounds and then go for it. So and if I just get some aerial views of it, that's good. And it depends with the media that I have. And I want to say real quick, I'm getting thousands of emails from all over the world.
 
 [02:11:08] Art Bell:  
 It's very interesting, Dallas. Do you remember Mel's hole?
@@ -3422,7 +3422,7 @@ Can I say something real quick, Art?
 Oh yeah.
 
 [02:17:22] Dallas Thompson:  
-Okay, I'm getting thousands of email from all the world, and I apologize, I can't get back to everyone in time.
+Okay, I'm getting thousands of emails from all the world, and I apologize, I can't get back to everyone in time.
 
 [02:17:26] Art Bell:  
 Well, where do people send you email?
@@ -4172,7 +4172,7 @@ Oh, really?
 Oh, yes.
 
 [02:38:28] Caller 19:  
-Oh man, this is hard to believe. I've been listening to you ever since you was just on KDWN. Roy Masters was on just before. Anyway, it's a long time ago. Get to the point.
+Oh man, this is hard to believe, Art. I've been listening to you ever since you was just on KDWN. Roy Masters was on just before. Anyway, it's a long time ago. Get to the point.
 
 [02:38:36] Art Bell:  
 Yes, please.
