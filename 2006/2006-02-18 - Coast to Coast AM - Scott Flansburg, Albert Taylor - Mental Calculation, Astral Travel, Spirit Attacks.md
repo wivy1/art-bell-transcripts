@@ -410,10 +410,10 @@ Well, mine was 36, where my calendar and the nine theory and the matrix. I disco
 What was that like? I mean, you meet another person who can do it. And by the way, was it all guys?
 
 [00:31:43] Scott Flansburg:  
-No, great question. One girl. She was from Germany and was held in Germany. And there was three or four German guys, people from India, Pakistan, Libya. You know, the square root king. Yeah, but
+No, great question. One girl. She was from Germany and was held in Germany. And there was three or four German guys, people from India, Pakistan, Libya. You know, the square root king.
 
 [00:31:55] Art Bell:  
-There's just one girl.
+Yeah, but there's just one girl.
 
 [00:31:56] Scott Flansburg:  
 One girl from Germany, and she was amazing. She did. She went for the overall. There were six contests. I just set my world record for my counting skills at 36, and nobody could beat that. I met the multiplication king, the guy from Germany who can multiply two eight-digit numbers together in less than 30 seconds, which is no big deal to most people, but it's mind-boggling because I, you know, I was there, knew what he was doing, and we. The other thing we had was a human calendar contest. There was about a half dozen of us that could all calculate the days of the week instantly, and so they have six people lined up, and a judge yell out a date, and six people yell out the date, and the girl was part of that too. It was just fascinating, and we learned so much about each other about how we see numbers and why we think the way we do. And I introduced the nine thing to everybody from every country, and they all took it back with them, and none of them have sent me anything to show me documentation that it had existed there before.
