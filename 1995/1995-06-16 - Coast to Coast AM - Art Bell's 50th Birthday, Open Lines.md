@@ -507,7 +507,7 @@ Thank you. Well, I do that on purpose. When you pause, it creates a certain dram
 Yes. And you just don't blur it out, thought.
 
 [00:41:18] Art Bell:  
-Well, thank you. I try not to do that too. But there is a value in a pause. I have always thought, and it is a natural thing, and it is a way of providing vocal emphasis, and so I have always used it. They might call it the artful pause. East of the Rockies, you're on the air.
+Well, thank you. I try not to do that too. But there is a value in a pause. I have always thought, and it is a natural thing, and it is a way of providing vocal emphasis, and so I have always used it. Then I call it the artful pause. East of the Rockies, you're on the air.
 
 [00:41:46] Caller 8:  
 Hey, Art! Happy birthday!
@@ -1615,7 +1615,7 @@ Well, I just wanted to wish Art a happy birthday.
 This is Art,
 
 [01:41:32] Caller 19:  
-And Art, I know your birthday blues you were having last night are about over. You're sounding happier. But I just thought I'd tell you that every year you make it through is a great accomplishment. And you sound like a guy that's got a lot done in your life. You sound like you've got a beautiful wife and a good future ahead of you, and a guy can't ask for much more than that.
+And Art, I know your birthday blues you were having last night are about over. You're sounding happier. But I just thought I'd tell you that every year you make it through is a great accomplishment. And you sound like a guy that's got a lot done in your life. Sound like you got a beautiful wife and a good future ahead of you, and a guy can't ask for much more than that.
 
 [01:42:00] Art Bell:  
 I thank you for the call, sir. And that man is absolutely right. You really can't. You can't ask for more than that. I do have a good life.
@@ -2651,7 +2651,7 @@ Well, that makes it special then. Especially for your mom, I suppose.
 I suppose.
 
 [02:29:43] Caller 37:  
-Anyway, I just wanted to say that I've been listening to you for about three years and learn a little at a time about you. And I think you should be really proud of your life. You've got to experience so many things.
+Anyway, I just wanted to say that I've been listening to you for about three years and learn a little at a time about you. And I think you should be really proud of your life. You got to experience so many things.
 
 [02:30:00] Art Bell:  
 It's true.

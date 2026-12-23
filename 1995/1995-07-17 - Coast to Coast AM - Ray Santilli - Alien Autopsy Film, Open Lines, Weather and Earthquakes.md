@@ -1698,7 +1698,7 @@ Good morning, Art.
 Hello.
 
 [01:45:40] Caller 24:  
-For the fellow that moved to San Francisco and is disappointed he hasn't felt any earthquakes, he may be like, like I am. I don't usually feel them if they're under a magnitude 3, but if you check his Friday newspaper, there's a little feature in there called Geo Watch by the USGS, and it shows everything above 1.0.
+For the fellow that moved to San Francisco and at this point he hasn't felt any earthquakes, he may be like, like I am. I don't usually feel them if they're under a magnitude 3, but if you check his Friday newspaper, there's a little feature in there called Geo Watch by the USGS, and it shows everything above 1.0.
 
 [01:46:05] Art Bell:  
 There you are.
