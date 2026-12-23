@@ -347,7 +347,7 @@ I mean, these people instead of doing the scientific thing, turning their member
 Scientific. Right. The scientific way, of course, is to listen and see if anything is there, and then screech that it ain't there.
 
 [00:25:33] Richard C. Hoagland:  
-Now-
+No.
 
 [00:25:34] Art Bell:  
 Now, I have one other caution. That is, you know, the person who sent me this email about the inbound asteroid, could that be correct, Richard? Could we be irradiating some incoming something or another and getting a reflection from that?
@@ -497,7 +497,7 @@ Well, and exactly, it's a lot of drift. You know electronics, and you know they'
 Oh yeah.
 
 [00:33:28] Richard C. Hoagland:  
-All right. So no, it's kind of like you don't want to leap yet, but remember, Friday night I said it had to drift. Sunday night we get the report. It's drifting. That's called prediction and success. And we'll have more data points. Remember, every single day this thing is getting closer. If I'm right, it's getting stronger. If I'm right, more amateurs should be able to pick it up. If I'm right, and on Wednesday we got a major press conference backed by major astronomical associations in London, and an Enterprise rep will be there.
+All right. So no, it's kind of like you don't want to leap yet, but remember, Friday night I said it had to drift. Sunday night we get the report. It's drifting. That's called prediction and success. And we'll have more data points. Remember, every single day this thing is getting closer. If I'm right, it's getting stronger. If I'm right, more amateurs should be able to pick it up. If I'm right, and on Wednesday, we've got a major press conference backed by major astronomical associations in London, and an Enterprise rep will be there.
 
 [00:33:58] Art Bell:  
 Well, there are, as I said, a lot of people out trashing me, trashing you, trashing, I guess, the people that are putting these reports up, and that's all fine and well. But they're not doing it. The only thing that bothers me about the criticism is the criticism doesn't seem to be saying, "Hey, we have trained our dishes up there. Ha ha ha. There's nothing. We hear nothing." That's not what they're saying. They're just sort of coming at this like, you know, "We don't believe it. We don't believe- we have not announced it. We don't believe it." That's the way they're attacking it.
@@ -719,7 +719,7 @@ The establishment said, "Ah, no way! It's a hoax. He's anonymous. He can't be re
 Right.
 
 [00:46:44] Richard C. Hoagland:  
-Who reported it as pretty much where Dore had reported it, and then on Sunday, a Japanese amateur astronomer connected with a major communications firm in Japan, on his equipment, which was apparently better grade, had a spectrum analyzer, picked up the signal. But the most remarkable thing about his confirmation is it was almost two million cycles, two megahertz down in frequency from Dore's original intercept.
+Who reported it as pretty much where Dore had reported it, and then on Sunday, a Japanese amateur astronomer connected with a major communications firm in Japan, on his equipment, which was apparently better grade, who had a spectrum analyzer, picked up the signal. But the most remarkable thing about his confirmation is it was almost two million cycles, two megahertz down in frequency from Dore's original intercept.
 
 [00:47:12] Art Bell:  
 Moving down, as in-
@@ -869,7 +869,7 @@ Wait a minute, guys. Too many? You mean you don't want people to know what's goi
 Some-
 
 [00:51:58] Richard C. Hoagland:  
-Come again? But they don't post the anomalies.
+Some again? But they don't post the anomalies.
 
 [00:52:02] Art Bell:  
 Some anomalies. All right, I have a message here which I read earlier, and I'll just read this part again from somebody who checked on Saturday at Harvard's Project BETA when they could get in, and he said, "Guess where they're pointing their dish at? I checked Saturday five minutes ago. As of the time of the writing of this on Saturday, they were pointing at the Pegasus constellation." Now, how about that? So, you know, I have- As I said in the earlier hour, I'm not a radio astronomer. I have no way of personally confirming or denying this, but I'll be damned if I'm not going to report on it. And I don't care how much consternation it causes out there. There's something going on here.
