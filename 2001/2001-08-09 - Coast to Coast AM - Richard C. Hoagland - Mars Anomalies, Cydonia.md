@@ -896,7 +896,7 @@ I sent you a link also about vampire researchers from Great Britain and how to g
 I really would like to do a show on vampires.
 
 [00:36:23] Caller 12 (Dave Crawford):  
-I sent you a link on. There's a group of folks from the New England area, Great Britain, England, the UK, and how to contact them. That they have a whole website up there, and they're really into that. They travel around the world, and I sent you a link on how to contact them.
+I sent you a link on it. There's a group of folks from the England area, Great Britain, England, the UK, and how to contact them. That they have a whole website up there, and they're really into that. They travel around the world, and I sent you a link on how to contact them.
 
 [00:36:40] Art Bell:  
 Well, our British listeners and guests are going to be more accessible soon. Coming up next month, I think we're going to be on London Broadcasting. Going to have a full five-hour show on London Broadcasting. It's going to be interesting to see what the British think of the program. So I'll check into it. Vampires, I don't know. Are they myth, or is there some reality at the base of the myth? Certainly, some of it, or even a lot of it, is myth. But is all of it myth? I don't know. West of the Rockies, you're on the air. Good morning.
@@ -1286,7 +1286,7 @@ It's very impressive. So we were talking about life and possible life on Mars, a
 All right.
 
 [01:02:30] Richard C. Hoagland:  
-Because later in the evening, we're going to tie these two things, which we did not know were connected, back to what we think we have now discovered.
+Because later in the evening, we're going to tie these two things, which I did not know were connected, back to what we think we have now discovered.
 
 [01:02:37] Art Bell:  
 All right. We're also going to have some very interesting photographs for you, probably just after the top of the hour on my website. So stay tuned for that. Stay by your computer. We'll tell you when we're ready. Not. Yeah.
