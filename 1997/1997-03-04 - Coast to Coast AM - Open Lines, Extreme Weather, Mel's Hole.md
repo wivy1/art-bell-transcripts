@@ -2246,10 +2246,10 @@ Okay. I have seen some crazy stuff out there, and and had weird feelings, but no
 Himself.
 
 [01:54:01] Caller 34 (Ben):  
-Of himself, but the personality of the clone took his bad side, and and the language was just terrible. Personal, the time
+Of himself, but the personality of the clone took his bad side, and and the language was just terrible, cursing all the time.
 
 [01:54:10] Art Bell:  
-Of this is working up to a very very old joke about pushing a clone down the steps. An obscene clone. Don't tell me that joke, and don't anybody send it to me anymore. I've got a thousand copies of it.
+This is working up to a very very old joke about pushing a clone down the steps. An obscene clone. Don't tell me that joke, and don't anybody send it to me anymore. I've got a thousand copies of it.
 
 [01:54:22] Caller 34 (Ben):  
 Okay, Art. I'm sorry about that. I enjoy your show, and I'm going to send you some info. I ran into an organization over 25 years ago.
@@ -2657,7 +2657,7 @@ Good night, Art.
 Good night. First-time caller line, you're on the air. Hello. What have been? Wild card line, you're on the air. Good morning.
 
 [02:05:38] Caller 42:  
-Hi. Good morning, Art. I have a couple of questions about cloning, but first of all, I think it's pretty obvious how much the Tripartite Commission paid you. How much? It's not very much money, but you couldn't resist the symbolic significance. Six hundred and sixty-six thousand dollars.
+Hi. Good morning, Art. I have a couple of questions about cloning, but first of all, I think it's pretty obvious how much the Trilateral Commission paid you. How much? It's not very much money, but you couldn't resist the symbolic significance. Six hundred and sixty-six thousand dollars.
 
 [02:05:51] Art Bell:  
 Of course, sir. You've hit it right on the head.
@@ -4456,7 +4456,7 @@ Look at it this. Really? Suppose, suppose the concept was to clone J C. A J C. i
 Like I look at it, it's just a photocopy, but no personality. It would have to be a different personality. They're just built the same. Think of it like automobiles, right? They stamp them out. They all look the same, but they don't drive the same, huh? You get a lemon every now and again.
 
 [03:01:26] Art Bell:  
-You do. And I, you know, we were talking about that sunny on Dreamland. how the human mind can affect complex mechanisms and random number generators and that sort of thing.
+You do. And I, you know, we were talking about that Sunday on Dreamland, how the human mind can affect complex mechanisms and random number generators and that sort of thing.
 
 [03:01:37] Caller 64:  
 I'm thinking yeah that, but here here's a
