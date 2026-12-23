@@ -1117,10 +1117,10 @@ What? Any idea? I mean,
 No. The the only reason that they sell the other kind, and the cats like the mouse, is because the mouse moves and the rest of the food doesn't move.
 
 [01:14:32] Art Bell:  
-So they don't actually like to eat mice. They don't like the taste. No, they
+So they don't actually like to eat mice. They don't like the taste.
 
 [01:14:36] Caller 23 (Nancy):  
-Like to chase them.
+No, they like to chase them.
 
 [01:14:38] Art Bell:  
 But there are a lot of cats that do eat mice. Witness.
@@ -1872,10 +1872,10 @@ I know we are, and I, you know, I wish that it goes along with my comment about 
 I I know useless junk. Thank you. She's absolutely right about that. You've got to learn how to. I think the answer is that you've got to learn how to manage the technology capability that you have. If you go to the internet, you incessantly visit chat rooms and read the unending garbage that is up there. It is, after a while, in control of you. If, on the other hand, you are selective about its use and use it as an information resource, as one would use a library, then you are its master, as opposed to the other way around. But there is there is a pretty good argument or discussion, I think, to be had about the value of technology and whether it really is helping our lives right now or it's more of a negative. And I'm really not sure what the answer is because a lot of people are so far buried into it. east of the Rockies, you're on the air.
 
 [02:02:18] Caller 37 (Jeff):  
-Hi, hi, Art. Hello. East of the Rockies, this is Jeff from Dover, Delaware. Dover,
+Hi, hi, Art. Hello. East of the Rockies, this is Jeff from Dover, Delaware.
 
 [02:02:24] Art Bell:  
-Delaware.
+Dover, Delaware.
 
 [02:02:24] Caller 37 (Jeff):  
 Of course, I've been listening to your earlier eight ninety and eleven hundred and all that. The signal fine. Just wanted to say thank you, WCAU, WPHT, whoever you are now. Thank you for broadcasting the show. So apparently
@@ -1920,10 +1920,10 @@ Ah, very good, sir.
 I appreciate your call. Oh man, come on, folks! Cat flavored cat food, please. that is truly disgusting. However, mouse flavored cat food-now that really does have possibilities. And the one reason that they're not doing it is because the owners, I'm convinced, would not like it, or somebody is convinced. Let me change. That's absolutely wrong. I think it would be cool, and if I saw it on a store shelf, I would buy it. East of the Rockies, you are on the air. Good morning. Hello there. Going once, going twice, gone. West of the Rockies, you're on the air. Good morning.
 
 [02:05:02] Caller 38 (Michael):  
-Good morning, Art. This is Michael from Kelso. Hi,
+Good morning, Art. This is Michael from Kelso.
 
 [02:05:05] Art Bell:  
-Michael.
+Hi, Michael.
 
 [02:05:05] Caller 38 (Michael):  
 And I talked to you three years ago on a ham radio. I just bought a ham radio, brand new one, three years ago, and I talked to you then, and I asked you what you did for a living. After the conversation went on, you said you got to sit in a room and talk to talk on the radio and got paid for it. I thought that was just great. It's true. Yeah, I know. And so I wrote that in my logbook, and I listened to you. It must have been a couple days after I talked to you, and I really enjoy your program. Well, it's excellent. And well, I wish I could do the same thing. I mean, but it's great. And what I wanted to tell you about was that I think you could sell sand in the Sierra and get away with it. But I really enjoy your show.

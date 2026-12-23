@@ -296,10 +296,10 @@ With no feet.
 No feet at all.
 
 [00:29:51] Art Bell:  
-Oh, God, I -
+Oh, God.
 
 [00:29:51] Caller 1:  
-Didn't even pay attention to her.
+I didn't even pay attention to her.
 
 [00:29:53] Art Bell:  
 What is it? When a law enforcement officer sees something like this, what do you do?

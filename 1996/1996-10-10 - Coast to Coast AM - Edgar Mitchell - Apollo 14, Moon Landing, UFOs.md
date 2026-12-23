@@ -2063,7 +2063,7 @@ Sightings.
 Sightings
 
 [02:28:53] Edgar Mitchell:  
-Is showing tonight, right?
+Sightings is showing tonight, right?
 
 [02:28:54] Caller 16:  
 Okay, great. It was nice talking to you.
