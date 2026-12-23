@@ -1564,7 +1564,7 @@ No. Thank you.
 Okay. Thank you, Tracy, and take care. I believe from San Francisco, California, it's Angela. Hi.
 
 [02:30:16] Caller 18 (Angela):  
-Thank you, and many, many blessings, much love to Art and James and everyone out there.
+Thank you. And many, many blessings. Much love to Art and James and everyone out there.
 
 [02:30:23] Art Bell:  
 Thank you.
@@ -1579,7 +1579,7 @@ I don't think it had a connection with the plasma ships because they're extremel
 All right, Mary in New York City, you're on with James.
 
 [02:32:28] Caller 19 (Mary):  
-Oh hi, thank you. Yeah, first hi Art James, and thank you for another great show. I think we can all remember the first time we heard your show because that's the last time any of us got any good sleep.
+Oh, hi. Thank you. Yeah, first, hi, Art, James, and thank you for another great show. I think we can all remember the first time we heard your show because that's the last time any of us got any good sleep.
 
 [02:32:40] Art Bell:  
 Thank you.
