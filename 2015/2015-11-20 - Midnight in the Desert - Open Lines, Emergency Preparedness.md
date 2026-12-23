@@ -1816,7 +1816,7 @@ Yeah, they like a CB. Like you know, when I was growing up, I used to play with 
 There was a day, my friend, when I would have bristled, double tapped you, and thrown you off my phone for saying something like that. But increasingly, I'm sad to say, ham radio doesn't exactly sound like CB, but it's more like CB than it used to be, and I'm hating it. Does that answer your question?
 
 [01:57:13] Caller 23:  
-Kind of. I've actually never heard of that. I've got a cheap shortwave radio, but it's kind of yeah, it's not ham for sure. Have you
+Kind of. I've actually never heard that. I've got a cheap shortwave radio, but it's kind of yeah, it's not ham for sure. Have you
 
 [01:57:22] Art Bell:  
 Have you listened to us on 5.085?

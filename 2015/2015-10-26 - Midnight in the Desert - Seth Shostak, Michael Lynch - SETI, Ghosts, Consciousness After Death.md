@@ -757,7 +757,7 @@ Go to eBay. You get them for about ten bucks. They're older technology.
 Ten bucks?
 
 [01:03:17] Michael Lynch:  
-Yeah, ten bucks. I bought one off of eBay the other day for ten bucks and some shipping cost. People are just like throwing this stuff away.
+Yeah, ten bucks. I bought one off eBay the other day for ten bucks and some shipping cost. People are just like throwing this stuff away.
 
 [01:03:25] Art Bell:  
 Okay, and the model again, please.

@@ -599,7 +599,7 @@ And this is discussed in depth in my book. Leonard Stringfield, a lot of his, I 
 Maybe I don't know how. What your, you know, this kind of crosses over into the political realm, and I don't really want to do that. But there is, I think, substantial science showing that our planet is in really, really, really serious trouble, and if we don't modify our behavior, or perhaps it's time for a statement that it's too late to modify our behavior to change what's going to happen, so, for that reason, they might be interfering. Does that touch a nerve?
 
 [01:21:05] Barry E. Taff:  
-Yeah, I've read about stuff like that. I've heard people discuss it. To be honest with you, I'm more worried about the fact that we can't trust our government to tell us the truth about anything anymore.
+Yeah, I've read about stuff like that. I heard people discuss it. To be honest with you, I'm more worried about the fact that we can't trust our government to tell us the truth about anything anymore.
 
 [01:21:16] Art Bell:  
 Oh, I know.

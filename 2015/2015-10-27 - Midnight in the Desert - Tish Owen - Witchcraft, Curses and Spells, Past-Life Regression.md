@@ -1424,7 +1424,7 @@ Do I, do we have time for that yet?
 Yeah, okay. Yeah, sure. It's radio.
 
 [01:25:01] Tish Owen:  
-Okay, it's radio. We can do whatever we want to. Okay, so first of all, maybe we should explain the Indigo Children, which theoretically there's a lot of people that are coming in that are incarnating because we really need them to be enlightened and to help us to go forward as a species and not blow ourselves up. So, and I think I got that right. Correct me if I'm wrong. Protection spell. So I would tell you to do this. I would tell you to go and get. You might have to look for this, but a black bag, a little black bag, a little satin black bag, hemlock, which is hard to find, but it's very effective. Clove, some salt, a piece of jet stone. Zip it up, tie it up. Don't ever open it. Put it over your door.
+Okay, it's radio. We do whatever we want to. Okay, so first of all, maybe we should explain the Indigo Children, which theoretically there's a lot of people that are coming in that are incarnating because we really need them to be enlightened and to help us to go forward as a species and not blow ourselves up. So, and I think I got that right. Correct me if I'm wrong. Protection spell. So I would tell you to do this. I would tell you to go and get. You might have to look for this, but a black bag, a little black bag, a little satin black bag, hemlock, which is hard to find, but it's very effective. Clove, some salt, a piece of jet stone. Zip it up, tie it up. Don't ever open it. Put it over your door.
 
 [01:25:44] Art Bell:  
 Isn't hemlock poisonous?

@@ -1252,7 +1252,7 @@ Right? Everybody always asks, and I'm getting messages on my computer called the
 Well, the native lore is that they take care of their own. If they're like a people, like I think they are, they probably bury their own, assuming they die. You know, we don't find bones of a lot of animals. If anything lays around in the woods very long, it gets consumed. Nature takes care of itself, so it's not. It's not so unusual to not find bones.
 
 [01:39:09] Art Bell:  
-Okay. Somebody else said, "Well, you saw one, and they asked, 'Can you describe in any way the face of the creature?'"
+Okay. Somebody else said, "Well, you saw one, and they ask, 'Can you describe in any way the face of the creature?'"
 
 [01:39:18] Ron Morehead:  
 No, I can't. It was just fast. I remember that it was just extremely fast. No human could go through the woods that fast. It was a bright moonlit night. By the time it got dusk and started getting dark, it really wasn't dark. You could read a newspaper at 8,400 feet in those mountains, and it was so bright the moon was. That's why we got just looks of them bouncing between the trees.

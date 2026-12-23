@@ -1053,7 +1053,7 @@ That's fine. Is how's Asia doing? Is she doing better?
 Yes, she went through a week of being at home, missing school. Must be heartbreaking, missing school, and yeah, that's pretty serious stuff. You know, she had 103 and a half temperature, and that scared the you know what out of me.
 
 [00:57:43] Caller 14 (Ryan):  
-Yeah, I hope she's doing better, and I'm, you know, I'm glad that to hear that. I was just going to throw a couple of things at you here, and how about have you thought about bringing back the honors to the final call, saying goodnight to the world and America? And have you thought about, remember you used to do that years ago, the voice box when JC would call you, you would have that funny sound.
+Yeah, I hope she's doing better, and I'm, you know, I'm glad that to hear that. I was just going to throw a couple things at you here, and how about have you thought about bringing back the honors to the final call, saying goodnight to the world and America? And have you thought about, remember you used to do that years ago, the voice box when JC would call you, you would have that funny sound.
 
 [00:58:10] Art Bell:  
 Yes, I'm the one who put that voice box together and adapted it to broadcast. But JC is missing. JC may have passed into the next life. You know, you got to wonder how he's doing too. When he got to the gates, I wonder if they recognized him, oh, you're our guy. You were the one calling Art Bell, right?

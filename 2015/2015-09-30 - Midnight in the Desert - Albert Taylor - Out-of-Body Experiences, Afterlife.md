@@ -170,7 +170,7 @@ Can we go back to walls for just a moment? Preston said something that I would l
 Oh, that you know, it's I've been doing this for a while now, and you know, I've heard a lot of people share their experiences, and I can always tell when someone really knows what it feels like by details that you don't hear about, and that's one of them. I talk I've talked about it periodically, but I don't talk about it that much.
 
 [00:18:42] Art Bell:  
-You never talk about that with me.
+You never talked about that with me.
 
 [00:18:45] Albert Taylor:  
 Well, I'd say maybe about twenty years ago, man.

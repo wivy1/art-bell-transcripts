@@ -486,7 +486,7 @@ Oh, you're an optimist.
 Yeah, I know I am.
 
 [01:13:36] Art Bell:  
-Somehow that commercial. Have you ever seen that commercial on TV about the guy in a horror movie watching these people run away? Let's get in the running car. No, no, no, no. Let's hide behind the chainsaws. You've seen that, right?
+Somehow that commercial. You ever seen that commercial on TV about the guy in a horror movie watching these people run away? Let's get in the running car. No, no, no, no. Let's hide behind the chainsaws. You've seen that, right?
 
 [01:13:51] Jim Elvidge:  
 No, I haven't seen that one.

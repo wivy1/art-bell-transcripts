@@ -433,7 +433,7 @@ Yeah, if it gets to the nuclear stuff, well,
 Yeah, I wonder if you're gonna be doing a show on it any time soon.
 
 [00:37:02] Art Bell:  
-Well, you know, I obviously I knew about it. I've got the story sitting here, so I'm aware of it. But you know, I don't really want to scare the hell out of people, and I think they're watching it very carefully. And I think the fire is not so much getting closer; it is a gigantic underground fire. But I mean, you're right, caller. It's a frightening situation. I just you know, if it starts moving, if it starts getting close, I'll be all over it. I just don't want to scare people.
+Well, you know, I obviously I knew about it. I've got the stories sitting here, so I'm aware of it. But you know, I don't really want to scare the hell out of people, and I think they're watching it very carefully. And I think the fire is not so much getting closer; it is a gigantic underground fire. But I mean, you're right, caller. It's a frightening situation. I just you know, if it starts moving, if it starts getting close, I'll be all over it. I just don't want to scare people.
 
 [00:37:32] Caller 8 (Chuck):  
 Yeah, they said this could be Times Beach times 100.
