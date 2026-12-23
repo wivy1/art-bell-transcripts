@@ -1457,13 +1457,13 @@ Well, it's good to be back, Art. And before we go any further, I'd just like to 
 Well, he was a recipient of one of the experiments when I was still doing them.
 
 [01:49:55] Gregg Braden:  
-That's right. I remember. I remember that very well. Well, the information that we shared just before the break is just one little piece of a research project. And the listeners, if they're interested in seeing that entire project, it's published in the Journal of Theoretics. And we do have a hot link to that entire article on our website. So when we give out the website, they could look for that hot link. And the researcher is M., Mary Sue Benford, B-E-N-F-O-R-D.
+That's right. I remember. I remember that very well. Well, the information that we shared just before the break is just one little piece of a research project. And the listeners, if they're interested in seeing that entire project, it's published in the Journal of Theoretics. And we do have a hot link to that entire article on our website. So when we give out the website, they can look for that hot link. And the researcher is M., Mary Sue Benford, B-E-N-F-O-R-D.
 
 [01:50:24] Art Bell:  
 I think we've got a link to your website up there also.
 
 [01:50:26] Gregg Braden:  
-Okay, so so what we did just before the break is amazing as it sounds. It falls well within the bounds of what we would expect to find the kinds of effects we would see if there is this all pervading field of energy, this holographic field or the quantum hologram, as many researchers are now calling it, that links us in ways and in realms and a non physical level that we're only beginning to understand.
+Okay, so so what we did just before the break, as amazing as it sounds, it falls well within the bounds of what we would expect to find the kinds of effects we would see if there is this all pervading field of energy, this holographic field or the quantum hologram, as many researchers are now calling it, that links us in ways and in realms and a non physical level that we're only beginning to understand.
 
 [01:50:57] Art Bell:  
 I.e., everything is a collective.
@@ -1817,7 +1817,7 @@ They were not taking the blood for the purpose of DNA analysis, so they had stic
 Is it not possible then that this glyph, this answer to the Arecibo message that everybody's so excited about right now, is suggesting to us the manner in which DNA might be changed or once was I have no way of knowing which would approximate if we could achieve it or yeah if we could achieve it I'll say that would, in effect, make us gods or super-
 
 [02:28:35] Gregg Braden:  
-Well, I think what it's saying, I mean, to use the language and the terminology of our program here tonight and of your program, Richard, last night, I think what it's saying is that it's showing us the time in our lives when we are most complete, when we are closer to that pristine form than we are at any other time, and I believe that may be why the body is depicted the way it's depicted, why the twin strands of DNA are not mirror images of one another.
+Well, I think what it's saying, I mean, to use the language and the terminology of our program here tonight and of your program with Richard last night, I think what it's saying is that it's showing us the time in our lives when we are most complete, when we are closer to that pristine form than we are at any other time, and I believe that may be why the body is depicted the way it's depicted, why the twin strands of DNA are not mirror images of one another.
 
 [02:29:05] Art Bell:  
 So it makes sense to you.
