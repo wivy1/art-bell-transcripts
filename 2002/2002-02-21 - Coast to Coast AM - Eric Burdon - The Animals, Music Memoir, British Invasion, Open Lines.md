@@ -131,10 +131,10 @@ I'm in Washington.
 State or D.C.?
 
 [00:17:40] Caller 3 (Jeremy):  
-State. All right.
+State.
 
 [00:17:41] Art Bell:  
-What's up?
+All right. What's up?
 
 [00:17:43] Caller 3 (Jeremy):  
 Yeah. Like there was a caller on the show the other day.
