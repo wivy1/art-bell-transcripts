@@ -248,7 +248,7 @@ Oh, now he was literally inviting investigation. Obviously.
 Yes, he was.
 
 [00:29:12] Art Bell:  
-So if people saw, Peter- Let's stop right now and give out a little information.
+So if people saw it, Peter- Let's stop right now and give out a little information.
 
 [00:29:18] Peter Davenport:  
 Yeah, what we would really prefer, if anybody saw that or any other sighting this afternoon or evening, we would be most grateful if they would simply go to our website, and that website address is one of these easy to remember website addresses. It's `www.ufocenter.com`. `ufocenter.com`.
