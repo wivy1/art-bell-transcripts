@@ -859,7 +859,7 @@ Uh-huh.
 And he threw you out.
 
 [00:50:51] Caller 11:  
-He threw me out. So now I'm staying with my little brother. It's the first time I ever heard your radio show, so I'm like, okay, I got to call this guy.
+He threw me out. So now I'm staying with my little brother. It's the first time I ever heard the radio show, so I was like, okay, I got to call this guy.
 
 [00:50:57] Art Bell:  
 What kind of perverted justice is that?
@@ -1546,7 +1546,7 @@ With a twist.
 Yes. A gentleman I had known for oh, ten, fifteen years asked me out on a date, and the first date he ever took me on was to a movie called Motel Hell. Have you ever seen that movie?
 
 [01:12:57] Art Bell:  
-I haven't. But is it a Freddy Krueger kind of thing?
+No, I haven't. But is it a Freddy Krueger kind of thing?
 
 [01:13:00] Caller 18:  
 You should rent it sometime. It's. I thought it was horrible, and he laughed through the whole thing. But the twist is, we've been married almost twenty years.
@@ -3733,7 +3733,7 @@ My question was Speaking Wind and Ghost Wind, or Ghost Wolf.
 Speaking Wind, yes, the late Speaking Wind.
 
 [02:47:31] Caller 39 (Mike):  
-Yeah, sorry to hear that.
+Yeah, I'm sorry to hear that.
 
 [02:47:32] Art Bell:  
 Robert Ghost Wolf, yes.
@@ -3751,7 +3751,7 @@ Could the third world have been the lost city of Atlantis?
 I don't know.
 
 [02:47:47] Caller 39 (Mike):  
-I was just wondering that.
+I was just wondering about that.
 
 [02:47:48] Art Bell:  
 You know, I'm the wrong guy to ask. I mean, I guess Robert Ghost Wolf might be able to answer that for you. I don't know. I'm sorry, I can't. I do think that we're in for a change. Now I don't know if that's a change of a present venue, as in our Earth to another dimension. I don't know. And I don't know what the third dimension is. First time, no, date from hell line. You're on the air.
@@ -3835,7 +3835,7 @@ This is Kaya from Colorado.
 Kaya from Colorado, how you doing, Kaya?
 
 [02:55:24] Caller 41 (Kaya):  
-Ah, pretty good. I had a date story, date from hell story to share.
+Ah, pretty good. I have a date story, date from hell story to share.
 
 [02:55:29] Art Bell:  
 Okay. What kind of phone are you on, hon?

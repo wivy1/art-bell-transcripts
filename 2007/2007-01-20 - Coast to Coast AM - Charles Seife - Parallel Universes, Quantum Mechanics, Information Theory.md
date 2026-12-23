@@ -983,7 +983,7 @@ Yeah. Yeah. Sabbatai Zevi. Well, that Messiah, he announced his messiahship on J
 Yeah.
 
 [02:21:07] Caller 10 (Ann):  
-And his ideas are motivating the people in power in Israel today. They want to get rid of the Torah observant Jews, and they want to have a religion based on the exact opposite of Yahweh's intentions. That's what's motivating. It's called the Frankist vision, but it started with Sabbi, and I just wanted to bring that out when you mention him, I was going, wow, I've got to get on the phone.
+And his ideas are motivating the people in power in Israel today. They want to get rid of the Torah observant Jews, and they want to have a religion based on the exact opposite of Yahweh's intentions. That's what's motivating. It's called the Frankist vision, but it started with Sabbi, and I just wanted to bring that out when you mentioned him, I was going, wow, I've got to get on the phone.
 
 [02:21:38] Charles Seife:  
 Well, it's interesting you bring up the Torah in particular. Yeah. If you look at if look at the Kabbalistic teachings, the idea is that the universe is really an emanation of the Torah. That the letters which create the Torah, the information within the Torah, is what creates the universe, the fabric of the universe.

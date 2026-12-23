@@ -2168,7 +2168,7 @@ That looks just like me.
 Oh.
 
 [02:33:11] Caller 37:  
-Yeah. And my stomach just dropped. And so I asked him. I said, "Were they good to you?" And he said, "Yeah." And I said, "What did they look like?" And he said, "You know, Grandma, big eyes." And I asked him if they talked to him, and he said they didn't have mouths, but they talked to him.
+Yeah. And my stomach just dropped. And so I asked him. I said, "Were they good to you?" And he said, "Yeah." And I said, "What did they look like?" And he said, "You know, Grandma, big eyes." And I asked him if they talked to him, and he said, he said they didn't have mouths, but they talked to him.
 
 [02:33:35] Art Bell:  
 This was a two-year-old.

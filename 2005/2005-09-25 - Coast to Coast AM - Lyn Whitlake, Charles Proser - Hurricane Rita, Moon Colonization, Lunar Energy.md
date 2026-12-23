@@ -281,7 +281,7 @@ So.
 Yes.
 
 [00:31:41] Caller 4 (Marnie):  
-Have a good night.
+So, have a good night.
 
 [00:31:41] Art Bell:  
 You have a good night too. It was so awful. In other words, virtually the end of the world. Mankind had exchanged all we had in megatonnage, and it was the end of the world. There were several of those made, and you know, I think Hollywood did us a favor because, of course, those movies make it around the world, and I'm sure many of our enemy watched that, and. You know, back then at least, the assumption was made that most people were ultimately rational; that they were not suicidal; they would not push a button that would result in their own death. I'm not sure that that kind of thinking remains in totality around the world today. I think there are people who would indeed push that button at the expense of their lives and their family's lives. That's the kind of world we live in today. It was almost easier, wasn't it, in the Cold War, when your enemies were certainly your sworn deadly enemies, but at least you could credit them with not being suicidal. Not necessarily true today. West of the Rockies, you're on the air. Hello.
