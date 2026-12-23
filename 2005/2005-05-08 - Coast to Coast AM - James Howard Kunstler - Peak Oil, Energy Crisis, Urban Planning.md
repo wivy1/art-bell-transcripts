@@ -1161,7 +1161,7 @@ Well, wait a minute. I'm talking about biodiesel fuels as one of the alternative
 Right.
 
 [01:57:51] James Howard Kunstler:  
-A lot of people think we're just going to take, you know, X amount of acreage and devote it to growing soybeans or hemp or algae or something that will produce oil, and that we'll run the interstate highway system on these crops.
+A lot of people think we're just going to take, you know, X amount of acreage and devote it to growing soybeans or hemp or algae or something that will produce oil, and that that will run the interstate highway system on these crops.
 
 [01:58:06] Art Bell:  
 Well, not in totality, certainly, but it can help, right?

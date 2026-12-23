@@ -202,7 +202,7 @@ Oh, maybe. All right. Well, that's a good prediction. I appreciate it. Thank you
 Thank you so much. Bye.
 
 [00:16:39] Art Bell:  
-All right. So WD5, so called, will smack Mars, and in the process reveal well something that shows there were others. Wouldn't that be something? First-time caller line. You are on the air. Hi.
+All right. So WD5, so called, will smack Mars, and in the process reveal well something that shows there were others. Would that be something? First-time caller line. You are on the air. Hi.
 
 [00:16:57] Caller 4:  
 Hey, Art, so good to hear your voice again.
