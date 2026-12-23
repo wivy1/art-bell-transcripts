@@ -2377,10 +2377,10 @@ You think so?
 Yeah, yeah. Because that's always been my- if I could go back in time, I would. I don't know if I'd approach myself because you never know what would happen with physics. But I'd go back and look and see what I was doing at some certain pivotal point in my life.
 
 [01:47:42] Art Bell:  
-Well, that might not be a pleasant experience. I appreciate your call. Thank you. Any past life review, for I think the majority of us might not be a necessarily a pleasant experience at all. What do you think? Or would it? I guess it would depend on where you went and what you were doing and all the rest of that. East of the Rockies, you're on the air. Hi. Hello.
+Well, that might not be a pleasant experience. I appreciate your call. Thank you. Any past life review, for I think the majority of us might not be a necessarily a pleasant experience at all. What do you think? Or would it? I guess it would depend on where you went and what you were doing and all the rest of that. East of the Rockies, you're on the air. Hi.
 
 [01:48:13] Caller 36:  
-Art.
+Hello? Art.
 
 [01:48:13] Art Bell:  
 Yes.
@@ -3363,11 +3363,8 @@ K-970.
 [02:33:46] Art Bell:  
 Bob and Linda.
 
-[02:33:48] Caller 58 (Bob and Linda):  
-Pardon me.
-
 [02:33:48] Art Bell:  
-Did you say Bob and Linda?
+Pardon me? Did you say Bob and Linda?
 
 [02:33:50] Caller 58 (Bob and Linda):  
 Right.
