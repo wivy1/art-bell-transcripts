@@ -1666,7 +1666,7 @@ First-time caller line, you're on the air with Al Taylor. Hi.
 Hello. Hello. I'm listening to you on 1510 KGA out of Spokane.
 
 [02:07:47] Art Bell:  
-Yes, ma'am. Do you hear that radio station up at the North Pole?
+Yes, ma'am. They can hear that radio station up at the North Pole.
 
 [02:07:51] Caller 4:  
 Well, yeah. I'm basically right below the Canadian border.

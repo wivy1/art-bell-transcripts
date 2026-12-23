@@ -195,13 +195,13 @@ Was that their biggest hit?
 Pardon me?
 
 [00:27:01] Art Bell:  
-Ask them if that was their biggest hit.
+Ask him if that was their biggest hit.
 
 [00:27:03] Caller 2 (Paulette):  
 Was that their biggest hit?
 
 [00:27:05] Art Bell:  
-Stumped them finally. Finally, stumped them, huh?
+Stumped him finally. Finally, stumped him, huh?
 
 [00:27:10] Caller 2 (Paulette):  
 Yeah. Well, you sure are a good. We love your show, and I listen to you as much as I can.
