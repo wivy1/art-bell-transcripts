@@ -782,7 +782,7 @@ Believe me, I know exactly what you're saying. I'm going to have to go because I
 Well, I am, but I have to tell you that this fellow told me about an experience that he had.
 
 [01:45:20] Art Bell:  
-All right, well that'll have to be next call because I've got to run, huh? Thank you very much. It's been a very, very interesting call, and right on the money, exactly on the money. And if I don't do this, there won't be any money.  Back to open lines, and that's what it's going to be for the balance of the show. And I don't know, I'm holding Thursday open as well, we may do open lines then too. I don't know. I'm kind of getting in an open lines mood. Wildcard line, you're on the air. Hello there, in a truck. I think you're in a truck.
+All right, well that'll have to be next call because I've got to run, hon. Thank you very much. It's been a very, very interesting call, and right on the money, exactly on the money. And if I don't do this, there won't be any money.  Back to open lines, and that's what it's going to be for the balance of the show. And I don't know, I'm holding Thursday open as well, we may do open lines then too. I don't know. I'm kind of getting in an open lines mood. Wildcard line, you're on the air. Hello there, in a truck. I think you're in a truck.
 
 [01:45:57] Caller 2 (Mark):  
 Pardon me?

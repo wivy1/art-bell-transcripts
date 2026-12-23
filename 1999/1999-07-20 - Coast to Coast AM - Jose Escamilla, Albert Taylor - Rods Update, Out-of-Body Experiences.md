@@ -319,7 +319,7 @@ Right. Yeah. I, you know, I have no reason to steer it in either direction. Just
 I hear you. When I-
 
 [00:48:00] Albert Taylor:  
-I actually did training of astronauts at Johnson Space Center, so I have a good perspective.
+I actually did training of astronauts at Johnson Space Center, so that's the perspective.
 
 [00:48:05] Art Bell:  
 Well, one of those astronauts is Edgar Mitchell, Apollo 14, right? And I've interviewed Edgar a number of times.
