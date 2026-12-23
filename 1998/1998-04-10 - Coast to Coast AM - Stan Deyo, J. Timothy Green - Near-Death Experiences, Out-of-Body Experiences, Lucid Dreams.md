@@ -917,7 +917,7 @@ See again, it depends on how you define soul. What I would say is that during al
 Right,
 
 [01:38:19] J. Timothy Green:  
-Leaves and is experiences outside of your physical body.
+Leaves and is experienced as outside of your physical body.
 
 [01:38:24] Art Bell:  
 So the answer is more or less yes.
