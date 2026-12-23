@@ -190,7 +190,7 @@ In other words, you're an optimist.
 Yeah, I guess you could put it that way. I did.
 
 [00:08:15] Art Bell:  
-All right, thank you very much for the call. Now I'm sorry, but yes, obviously, if I have a guest on the air who's made a specific prediction, then that is memorable as well as being memorialized. If you have just sent me a letter and said I am a prophet of God or something or another, and I make the following predictions, it may slip through the cracks. I'm sorry, that is the kind of volume of mail and communication I get from all of you out there, and I try to pay as the best attention I can to it, but some of it does slip through my fingers. East of the Rockies, you're on the air. Tally-ho. Hello.
+All right, thank you very much for the call. Now I'm sorry, but yes, obviously, if I have a guest on the air who's made a specific prediction, then that is memorable as well as being memorialized. If you have just sent me a letter and said I am a prophet of God or something or another, and I make the following predictions, it may slip through the cracks. I'm sorry, that is the kind of volume of mail and communication I get from all of you out there, and I try to pay the best attention I can to it, but some of it does slip through my fingers. East of the Rockies, you're on the air. Tally-ho. Hello.
 
 [00:08:55] Caller 3:  
 Hello.
@@ -274,7 +274,7 @@ Now, stupid humans look at that and they say, "What the hell's the matter with t
 Well, I think they meditate.
 
 [00:10:53] Art Bell:  
-I might even. I thought they even see rods. You know. You know what rods?
+I might even. I thought they even see rods. You know. You know what rods are?
 
 [00:10:57] Caller 4 (Ten):  
 Yeah, those that rod thing. I always wondered about that.
@@ -436,7 +436,7 @@ As a goddess,
 That's right. And I get lots of prayers about children.
 
 [00:14:36] Art Bell:  
-How do you do that, by the way, as a goddess? You just sort of close your eyes, squinch them together, and say, "Squeeze that tube shut."
+How do you do that, by the way, as a goddess? Do you just sort of close your eyes, squinch them together, and say, "Squeeze that tube shut."
 
 [00:14:44] Caller 4 (Ten):  
 No, I actually, what I'll do is I'll give her a case of acne, and then he doesn't like her.
