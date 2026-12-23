@@ -102,13 +102,7 @@ Listening to KTRH 740.
 The Mighty.
 
 [00:28:32] Caller 2 (Jack):  
-Yeah, Art. My reason for calling tonight is to ask a question and make a comment
-
-[00:28:36] Art Bell:  
-About
-
-[00:28:37] Caller 2 (Jack):  
-Life on Mars.
+Yeah, Art. My reason for calling tonight is to ask a question and make a comment about life on Mars.
 
 [00:28:39] Art Bell:  
 Yes.
