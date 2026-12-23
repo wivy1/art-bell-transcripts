@@ -844,6 +844,9 @@ Prove that one, and the lawyers will have a field day with it. I didn't do it. Y
 [01:39:48] Charles Seife:  
 Yeah, that's absolutely right, and it's also a paradox. I mean, if you look back in time, we the idea of time as this flowing whole gives a free will problem because if I mean if you look if you're able to kind of have this godlike eye and step back and see the entire evolution of the universe, then in some sense everything that is ever going to happen is visible and has happened. So every time slice, every moment that we're taking, it looks like we're taking action or have free will or doing something,
 
+[01:40:27] Art Bell:  
+But we're not.
+
 [01:40:28] Charles Seife:  
 but we're not in some sense.
 

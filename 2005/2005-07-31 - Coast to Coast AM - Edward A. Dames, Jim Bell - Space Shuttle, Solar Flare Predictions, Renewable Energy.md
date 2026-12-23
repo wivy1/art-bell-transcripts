@@ -1282,6 +1282,9 @@ Probably worse than we think.
 [01:18:27] Jim Bell:  
 But you know, our planet, our life support system has, you know, has been amazingly, you know,
 
+[01:18:32] Art Bell:  
+Resilient.
+
 [01:18:33] Jim Bell:  
 resilient. I mean, just when you really begin to think about it, it's just amazing because I mean, the millions. I mean, like -
 
