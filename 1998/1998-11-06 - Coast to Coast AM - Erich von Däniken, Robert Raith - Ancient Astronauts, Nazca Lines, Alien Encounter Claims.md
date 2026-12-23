@@ -885,7 +885,7 @@ Take your pencil and write. It's `www.aas-ra.org`.
 Okay, thank you.
 
 [01:00:35] Erich von Däniken:  
-That's in Switzerland, and once you are in my website, you really can see everything because we have a new organization in Switzerland, the United States. I have a theme park coming, and so on. It's absolutely very well informed this website.
+That's in Switzerland, and once you are in my website, you really can see everything because we have a new organization in Switzerland, the United States. I have a theme park coming, and so on. It's absolutely very well informated, this website.
 
 [01:00:57] Art Bell:  
 Yes, I heard about this theme park. What- tell me about that? A theme park.
