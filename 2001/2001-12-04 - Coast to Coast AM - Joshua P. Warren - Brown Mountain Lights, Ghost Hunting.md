@@ -1391,7 +1391,7 @@ That's right, and so I think that you know of all the things I investigate, prob
 How convinced, with the research that you've done thus far, are you that in fact consciousness survives physical death?
 
 [01:49:54] Joshua P. Warren:  
-I personally feel convinced of that because that I have been in situations where I feel like that via the equipment I have had an interaction with a conscious entity. For example, I was in a house one time where someone who was rather close to me committed suicide. And obviously it was a peculiar position for myself to be in the ghost investigator, and so I was invited to go into the home of this person. Only a couple days after the incident had taken place, and at one point, I had a field meter set up on a table, and I was asking questions out into the air. And after some questions, there was a distinct jump on the scale of the meter. And after a while, I began to realize that there was some form of primitive communication going on here that I was getting response clearly to some questions, whereas not a response to others.
+I personally feel convinced of that because that I have been in situations where I feel like that via the equipment I have had an interaction with a conscious entity. For example, I was in a house one time where someone who was rather close to me committed suicide. And obviously it was a peculiar position for myself to be in the ghost investigator, and so I was invited to go into the home of this person. Only a couple days after the incident had taken place, and at one point, I had a field meter set up on a table, and I was asking questions out into the air. And after some questions, there was a distinct jump on the scale of the meter. And after a while, I began to realize that there was some form of primitive communication going on here that I was getting a response clearly to some questions, whereas not a response to others.
 
 [01:50:51] Art Bell:  
 Did you try to enlarge on that once you realized you were getting a response? Did you? I mean, after all, people have communicated by squeezing a hand once for yes and two for no, or blinking their eyes if they're incapable of doing anything else. So along those lines, did you try to actually get communication going?
@@ -1838,13 +1838,13 @@ Well, not so much that evil thoughts. Perhaps homicidal, yes.
 Wow.
 
 [02:23:25] Caller 10 (Eric):  
-But one night, you know, I could feel this presence, this right next to me, and I'm watching a television show where the television pastor is talking about how to get rid of these kind of things.
+But one night, you know, I could feel this presence just right next to me, and I'm watching a television show where the television pastor is talking about how to get rid of these kind of things.
 
 [02:23:38] Art Bell:  
 Right.
 
 [02:23:40] Caller 10 (Eric):  
-And I'm praying to Christ, and he called it pleading the blood of the Lamb, and you know, it was the strangest thing, it was late at night, and the wind was very calm. And as I'm praying, the wind outside came up. It must have been 60, 70 miles. This started howling, and whatever this was, I felt that something bigger, something stronger, came and told it to go away.
+And I'm praying to Christ, and he called it pleading the blood of the Lamb, and you know, it was the strangest thing, it was late at night, and the wind was very calm. And as I'm praying, the wind outside came up. It must have been 60, 70 miles. It just started howling, and whatever this was, I felt that something bigger, something stronger, came and told it to go away.
 
 [02:24:06] Art Bell:  
 All right. Well, there, Joshua, is a typical, a religious testimony.
