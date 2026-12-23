@@ -2182,8 +2182,11 @@ And in fact, on my new album, which will be out in the next few weeks, I have a 
 [02:35:16] Art Bell:  
 Wow! I haven't heard any of that. Holy smokes! First time caller line. You're on the air with Eric Burdon. Hi.
 
-[02:35:24] Caller 18:  
-Hello. Good morning.
+[02:35:24] Art Bell:  
+Hello.
+
+[02:35:26] Eric Burdon:  
+Good morning.
 
 [02:35:27] Art Bell:  
 Good morning.
