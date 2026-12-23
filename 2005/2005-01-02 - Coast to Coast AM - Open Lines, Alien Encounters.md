@@ -2963,7 +2963,7 @@ Great. I've been listening for about eight or nine years. I've never called in b
 Welcome.
 
 [02:48:23] Caller 29 (Jason):  
-Yeah, I want to tell you a little story about something that happened to me about six, seven, maybe seven or eight years ago.
+Yeah, I just want to tell you a little story about something that happened to me about six, seven, maybe seven or eight years ago.
 
 [02:48:33] Art Bell:  
 Okay.
