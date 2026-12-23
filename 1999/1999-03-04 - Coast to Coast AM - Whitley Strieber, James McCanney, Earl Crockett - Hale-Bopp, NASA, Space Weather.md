@@ -59,7 +59,7 @@ Did you really get hired and fired and hired and fired?
 I think I may hold the record for the- Yes. For being fired twice from the same location.
 
 [00:02:54] Art Bell:  
-Oh, we'll ask about that, and then also Gary, you, rather, Earl. You are a scientific generalist with passion for quantum mechanics. Quantum mechanics, I understand. What is a scientific generalist?
+Oh, we'll ask about that, and then also Gary, you, rather, Earl. You are a scientific generalist with a passion for quantum mechanics. Quantum mechanics, I understand. What is a scientific generalist?
 
 [00:03:11] Earl Crockett:  
 Well, Art, I have a great deal of interest in many things. I'm a businessman, first and foremost. I've been a self-employed financial management organizational consultant for some 25 years. I kind of grew up in Silicon Valley when it was first starting, doing venture capital, startup things, and so forth. And I've always had a great deal of interest in the environment around us. Also, have a great deal of interest in truth, and particularly in science.
