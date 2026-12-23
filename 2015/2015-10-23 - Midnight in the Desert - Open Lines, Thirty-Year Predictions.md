@@ -606,7 +606,7 @@ Doesn't believe me about not knowing the numbers?
 Yeah, I mean, you're pretty familiar with radio,
 
 [00:43:57] Art Bell:  
-Dude. I told you, I told him, and I'm going to tell you. It's complicated, you know, like on Facebook with your relationship. It's complicated. It's really complicated. There are radio stations out there. By the way, the next one will be KABC in Los Angeles. Anyway, it is really honestly, it's complicated because we've got people that listen live, of course, like yourself right now to the stream. Then we've got radio stations out there, like forty or fifty now, whatever it is, and more coming all the time. And we have no way of knowing, short of when they do surveys of what their listening audience is. I couldn't give you a number. I wouldn't lie to you.
+Dude. I told you, I told him, and I'm going to tell you. It's complicated, you know, like on Facebook with your relationship. It's complicated. It's really complicated. There are radio stations out there. By the way, and the next one will be KABC in Los Angeles. Anyway, it is really honestly, it's complicated because we've got people that listen live, of course, like yourself right now to the stream. Then we've got radio stations out there, like forty or fifty now, whatever it is, and more coming all the time. And we have no way of knowing, short of when they do surveys of what their listening audience is. I couldn't give you a number. I wouldn't lie to you.
 
 [00:44:41] Caller 6 (Ryan):  
 So it's a number that you want to know too, though, right?
@@ -2390,7 +2390,7 @@ Sixteen hundred Ike.
 No idea what that means. Almost looked like a date with the one six zero zero.
 
 [02:11:52] Art Bell:  
-Maybe I maybe you missed a little of it and said I like Ike.
+Maybe I maybe you missed a little bit and said I like Ike.
 
 [02:11:58] Caller 32 (Justin):  
 I don't know. I am confused. I don't know. I will. I'll keep you posted if I see anything. As far as the show for Halloween, I'm loving Dead Air. I think that that is that's the spot. And I got to tell you, Art, for as far as mysteries go, I've got a suggestion for a show topic.
