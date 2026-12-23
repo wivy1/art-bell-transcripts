@@ -442,7 +442,7 @@ Really?
 Really?
 
 [00:39:35] Caller 4 (Wade):  
-You know, I kind of had a theory about that.
+No, I kind of had a theory about that.
 
 [00:39:37] Art Bell:  
 And?
@@ -756,7 +756,7 @@ You're right.
 The ships have been doing something, or the aliens. And I, the thing is, people say, how do you know it's not our government? Well, I've seen the aliens. So I saw the aliens in California, and I saw them. I saw the aliens in California inside the craft, and I saw the aliens in Pine Bush inside the craft.
 
 [01:05:41] Art Bell:  
-This is absolutely excellent. I've seen two UFOs and no aliens. So I guess let's begin there. When you were in Hollywood, I mean, it's one thing to see a light in the sky. It's another to see a ship. But boy, it's a big jump to seeing an alien.
+This is absolutely excellent. I've seen two UFOs and no alien. So I guess let's begin there. When you were in Hollywood, I mean, it's one thing to see a light in the sky. It's another to see a ship. But boy, it's a big jump to seeing an alien.
 
 [01:05:57] Ellen Crystall:  
 Right. Really. I don't make these comments lightly. I mean, something always gets lost in the translation. Where the skeptics say, "Oh God, you know, he's another delusional, whatever." But what I did, which I'm so glad I did, and I keep encouraging people to this day, when you see something, or you're going to go out into, you know, and look at night, take a camera, take a video. In 1971, I took my camera and I went up to a hill with this friend of mine because we wanted to see these things closer. And when we got up on the hill, the saucer came in, and I took a bunch of pictures. And we were up there two different nights, and I took pictures, and I still have the pictures.
@@ -852,7 +852,7 @@ I'll describe the circumstances of how they came to be. Okay. In 1980, I found o
 We'll take you out there, and then you're on your own.
 
 [01:10:16] Ellen Crystall:  
-Well, but their terminology was where the ships land. So I said, "Show me where the ships are landing," you know? And so they took us to the center of town, a farm town, and we got out of the car at 10 p.m. at night, and we're instantly surrounded by at least 20 triangle crafts, and we could see them all clearly. They were silent. I snapped away with my camera. Harry had a Leica. Harry passed away a few years ago, unfortunately. It happens when
+Well, but the terminology was where the ships land. So I said, "Show me where the ships are landing," you know? And so they took us to the center of town, a farm town, and we got out of the car at 10 p.m. at night, and we're instantly surrounded by at least 20 triangle crafts, and we could see them all clearly. They were silent. I snapped away with my camera. Harry had a Leica. Harry passed away a few years ago, unfortunately. It happens when
 
 [01:10:48] Art Bell:  
 Sorry.
@@ -1151,7 +1151,7 @@ Well, what our joke was that the aliens turned the sound off and just watched ou
 Well, yeah, but maybe they recognize tones of voice, you know, like animals do.
 
 [01:36:53] Ellen Crystall:  
-I think they recognized exactly the words me and everybody else were saying to them.
+I think they recognize exactly the words me and everybody else were saying to them.
 
 [01:37:00] Art Bell:  
 And they were not kind words.
@@ -1643,7 +1643,7 @@ In other words, it's looking worried, so you're feeling relatively, I guess, saf
 I couldn't figure out what was going on. I'm thinking, why is this thing worried? I'm worried. This thing should not be worried.
 
 [02:07:52] Art Bell:  
-Oh, I hear you.
+No, I hear you.
 
 [02:07:53] Ellen Crystall:  
 You know, and I'm trying to analyze it, so I like the fear is, you know, was lessened because I'm trying to figure out. But this thing is looking worried. What the heck is? And suddenly I realized I was totally paralyzed with fear. I mean I couldn't even breathe properly, and I was trying to talk and nothing was coming out. I felt like a fool.
@@ -1859,7 +1859,7 @@ Pens. Pens.
 You know, like holding pens.
 
 [02:15:35] Ellen Crystall:  
-Holding areas. Well, yeah, I mean it could be for any reason, but I mean I've talked to people.
+Holding areas. Well, yeah, I mean it could be for any reason, but I mean I talk to people.
 
 [02:15:45] Art Bell:  
 About the breeding thing?
@@ -3117,7 +3117,7 @@ Money. No. No,
 I. Yeah, that's why you're selling a book, right?
 
 [03:42:59] Ellen Crystall:  
-No, I want to get information out. I mean, I like to hear from people what they've experienced. Please, if you can include a stamped address, so, you know, an SASE, it helps me.
+No, I wanted to get information out. I mean, I like to hear from people what they've experienced. Please, if you can include a stamped address, so, you know, an SASE, it helps me.
 
 [03:43:18] Art Bell:  
 So you do try to write back to them.
@@ -3423,7 +3423,7 @@ You ever heard of the books called the Gilgamesh Scribes?
 No. Have I? I mean, it's vaguely familiar, only.
 
 [04:03:13] Caller 15 (Jason):  
-If you could find any information, I think you would be pretty much intrigued. From what little bit that I do understand, they can't even do carbon-14 tests on it. They say that the book is so old, you know, it's supposedly not even written in any text that they can decipher. And there's a lot to it. It talks about like the creation of Earth, and it really upsets a lot of people who are deep into their roots in the religion.
+If you could find any information, I think you would be pretty much intrigued. From what little bit that I do understand, they can't even do carbon-14 tests on it. They said the book is so old, you know, it's supposedly not even written in any text that they can decipher. And there's a lot to it. It talks about like the creation of Earth, and it really upsets a lot of people who are deep into their roots in the religion.
 
 [04:03:39] Art Bell:  
 So. In some movies, all they find is a badge. Anyway, I gotta go, sir. Yes, sir. Thank you. Good luck to you. Wildcard line, you're on the air. Hi.
@@ -3567,7 +3567,7 @@ There's another book that's called. I don't know if you've ever. Have you ever h
 No.
 
 [04:08:34] Caller 17 (Joe):  
-Okay. Well, they wrote a book. They both at the time were residing on a ranch. I think it's about 20 miles outside of Sedona. They didn't ever actually exactly say where they both lived, but they were within a few miles of each other. But the only thing I'll mention is, if you grab, if you buy Ellen's book and you enjoy that, you might want to grab this book. It's called Merging Dimensions.
+Okay. Well, they wrote a book. They both at the time were residing on a ranch. I think it's about 20 miles outside of Sedona. They didn't ever actually exactly say where they both live, but they were within a few miles of each other. But the other thing I'll mention is, if you grab, if you buy Ellen's book and you enjoy that, you might want to grab this book. It's called Merging Dimensions.
 
 [04:08:53] Art Bell:  
 Right. Okay.
@@ -3645,7 +3645,7 @@ All right. I'm calling about the thing you were talking about in Mexico, figurin
 Do you have your radio on?
 
 [04:11:59] Caller 19:  
-Oh yeah, I better turn it down.
+Oh yeah, better turn it down.
 
 [04:12:01] Art Bell:  
 Better do that. Very confusing. You're going to sound like you don't know what you're talking about.
