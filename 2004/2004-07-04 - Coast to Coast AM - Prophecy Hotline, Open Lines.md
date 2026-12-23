@@ -514,7 +514,7 @@ Yeah, and
 Well, okay. Again, though, the question is, how does this come to you?
 
 [00:48:02] Caller 8:  
-Basically, when I'm visually impaired, I'm blind, and when I write, I kind of go into a different world. And it's the first and last book that I've ever written or will ever write because I'm a very sick man, and I may not live for the next years. So, but that's where the talents lie, and I just go into a different dimension. But ever since I wrote this, Art, and stuff and copyrighted it a long time ago, then I haven't been able to write anything since.
+Basically, when I'm visually impaired, I'm blind, and when I write, I kind of go into a different world. And it's the first and last book that I've ever written or will ever write because I'm a very sick man, and I may not live for the next years. So, but that's where the talents lie, and I just go into a different dimension. But ever since I wrote this part and stuff and copyrighted it a long time ago, then I haven't been able to write anything since.
 
 [00:48:40] Art Bell:  
 Wow, is your book a published book?
