@@ -505,10 +505,10 @@ All right. Well, I will ask her that.
 Okay.
 
 [00:28:34] Art Bell:  
-All right. And
+All right.
 
 [00:28:34] Caller 6 (Rusty):  
-The other one was is dark skies.
+And the other one was is dark skies.
 
 [00:28:38] Art Bell:  
 Yes.
@@ -3315,10 +3315,10 @@ All right. Well, let's see what we can find out from the audience. All right.
 Okay, and Art, I'm sure glad I finally got to talk to you.
 
 [02:22:49] Art Bell:  
-I'm glad you made it. Thank you. You
+I'm glad you made it. Thank you.
 
 [02:22:50] Caller 46 (Roberta):  
-Keep me company many a night here.
+You keep me company many a night here.
 
 [02:22:52] Art Bell:  
 Take care. Yes, it makes the night go faster. If you're out on the road, talk radio is really cool on the road. You can only take so much of the music and the beat, and then you you've just had enough, and you've got to go do something else. And your mind with talk radio will be occupied in a way it never can be with music. As a matter of fact, music after a while will begin to put you to sleep. West of the Rockies, you're on the air. Hi.

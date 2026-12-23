@@ -494,10 +494,10 @@ Ah, yes, sir. How you doing?
 Ah, pretty good. I'm picking you up on WJR out of Detroit.
 
 [00:53:33] Art Bell:  
-Boy, I'll tell you, that's a big signal. And
+Boy, I'll tell you, that's a big signal.
 
 [00:53:34] Caller 9 (Rob):  
-I'm in my car on my cellular phone.
+And I'm in my car on my cellular phone.
 
 [00:53:36] Art Bell:  
 I can tell.
@@ -901,10 +901,10 @@ Okay. One other thing. Who
 Knows?
 
 [01:18:02] Caller 16:  
-Richard Hoagland and Scallion. You had Richard Hoagland on, and at one point you were talking about Scallion with him, and Richard Hoagland was saying that he gets Scallion gets his information from somewhere else. Now, what did he mean by that? I
+Richard Hoagland and Scallion. You had Richard Hoagland on, and at one point you were talking about Scallion with him, and Richard Hoagland was saying that he gets Scallion gets his information from somewhere else. Now, what did he mean by that?
 
 [01:18:17] Art Bell:  
-Don't know. You'd have to ask Richard.
+I don't know. You'd have to ask Richard.
 
 [01:18:19] Caller 16:  
 Oh, okay. I don't. But anyway, it's great. You have all these people on, and and Moira too. She was great, and and you're having Brian O'Leary on. That's really cool. I have him on video.
