@@ -1872,7 +1872,7 @@ Yes.
 You know, all right, I would begin to say, you know, that's very unusual. That's very strange. So, you know, I'm sure that there are some experiences where I would scratch my head and say, you know, maybe this is it. Never had any like that, but you know, sort of hypothetical. But I don't know.
 
 [03:12:39] Art Bell:  
-You know what? I bet if you did, I bet if you did, you'd keep your mouth shut.
+But you know what? I bet if you did, I bet if you did, you'd keep your mouth shut.
 
 [03:12:45] Seth Shostak:  
 No.

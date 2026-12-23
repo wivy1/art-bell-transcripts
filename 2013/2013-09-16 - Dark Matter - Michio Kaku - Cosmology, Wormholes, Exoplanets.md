@@ -2066,4 +2066,4 @@ You know who that is, right?
 This is Crystal Gayle, and this is how we close the show.
 
 [03:27:13] Art Bell:  
-What a sweetheart! She gave this to me, came out to Nevada, and actually handed me the song and said, "Art, this is for you." We'll do this again tomorrow night. Until then, I see that I've survived it. Good night, everybody, and thank you for being here.
+A sweetheart! She gave this to me, came out to Nevada, and actually handed me the song and said, "Art, this is for you." We'll do this again tomorrow night. Until then, I see that I've survived it. Good night, everybody, and thank you for being here.
