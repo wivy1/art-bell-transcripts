@@ -917,7 +917,13 @@ Six, six, six.
 Exactly.
 
 [01:06:17] Art Bell:  
-Well, you know people don't have a sense of humor about this kind of thing. I know it. They just don't, or they don't understand mine.
+Well, you know people don't have a sense of humor about this kind of thing.
+
+[01:06:21] Caller 9:  
+I know it.
+
+[01:06:22] Art Bell:  
+They just don't, or they don't understand mine.
 
 [01:06:27] Caller 9:  
 Anyway, I heard you joking around nine nine nine.
@@ -938,7 +944,13 @@ I swear, I seven months. You threw something out at your audience about seven mo
 What was it?
 
 [01:06:52] Caller 9:  
-You put it out. You said, "What if you got up in the morning and you dressed and showered, went downstairs, and the sun didn't come out?" Right, and that actually happened in 1780.
+You put it out. You said, "What if you got up in the morning and you dressed and showered, went downstairs?"
+
+[01:06:57] Art Bell:  
+And the sun didn't come out.
+
+[01:06:59] Caller 9:  
+Right, and that actually happened in 1780.
 
 [01:07:03] Art Bell:  
 Well, on May the 19th. I think there would be worldwide pandemonium. I think people would go berserk.
@@ -947,7 +959,13 @@ Well, on May the 19th. I think there would be worldwide pandemonium. I think peo
 Some of your people called in and says, "Well, that's great. I wouldn't have to go to work today." And some folks said it scared the hell out of me. And
 
 [01:07:17] Art Bell:  
-Yeah, that's right. All kinds of answers. That's right. I appreciate the call. It's because it's a good question. It's just one of those things that would turn us. I am convinced into instant savages. It would only take one day to wake up, and the sun simply not to come up. Within hours, cities would be burning, people would be trampled, the world would be a complete disaster. In hours, you want to bet?
+Yeah, that's right.
+
+[01:07:18] Caller 9:  
+All kinds of answers.
+
+[01:07:19] Art Bell:  
+That's right. I appreciate the call. It's because it's a good question. It's just one of those things that would turn us. I am convinced into instant savages. It would only take one day to wake up, and the sun simply not to come up. Within hours, cities would be burning, people would be trampled, the world would be a complete disaster. In hours, you want to bet?
 
 [01:08:22] Art Bell:  
 We're going to continue with open lines at midnight. I'm going to repeat the very good but very brief half hour with Leonard Nimoy. That was very good, and then we may pursue this subject of artificial intelligence. And we may do it. Maybe I'll give Charles Ostman a call. Charles, if you're out there, get ready because I might call you. Charles works and has worked. He was he writes. He was actually at the genetic programming conference at Stanford last week, and you heard what I read you earlier. And I just I really am curious if we set loose, which we're about to do, a machine that is capable of replicating, improving itself, expanding neural connections. What are we going to have on our hands if we develop an artificial intelligence minus all the emotions and ethical dilemmas and moral values of human beings, and it becomes truly intelligence, intelligent? Excuse me. What are we going to have on our hands? How will it treat us? I think these are all reasonable questions to proffer. East of the Rockies, you're on the air. Good morning.
@@ -1097,10 +1115,10 @@ What would you say that humans are born with this morality, or do we grow it ove
 Are we taught it to grow it?
 
 [01:14:37] Art Bell:  
-Well, to some degree, probably both. In other words, if you grew up utterly without direction and teaching, you might still understand the basic value of life. Or you might not. I'm not really sure. In other words, without parents, maybe without direction, I still have a feeling that some basic things would be understood. Maybe the computer
+Well, to some degree, probably both. In other words, if you grew up utterly without direction and teaching, you might still understand the basic value of life. Or you might not. I'm not really sure. In other words, without parents, maybe without direction, I still have a feeling that some basic things would be understood.
 
 [01:15:07] Caller 11 (Chris):  
-Just needs a happy two-parent family.
+Maybe the computer just needs a happy two-parent family.
 
 [01:15:09] Art Bell:  
 Yeah, but you see, that's what it would not have. Well, thank you very much. And all right. And once you set that computer free, and we're really not just talking about a computer here. We're talking about a sentience, something that is aware of itself, is able to build and improve itself and learn. Something right now. We cannot do at anywhere near the scale that this machine, this sentience would be able to do it. Now that could very very quickly get out of control. And if that conscience was on the internet, which it certainly would be, it would have access to everything and everybody. Think about it. East of the Rockies, you're on the air. Hi.
@@ -2303,10 +2321,10 @@ I saw your picture, and you look like my probably a next door neighbor.
 Exactly right. That's really all I am. I don't take well to this celebrity status thing. I don't even really, I don't like. You want to know the truth? I really don't like it.
 
 [02:46:57] Caller 21 (Steve):  
-Well, I don't see how it would be sort of. Well, I mean,
+Well, I don't see how it would be sort of.
 
 [02:47:00] Art Bell:  
-Let me put it this way. I love doing the program. I love it. I love it. I love it. But I don't love the attention.
+Well, I mean, let me put it this way. I love doing the program. I love it. I love it. I love it. But I don't love the attention.
 
 [02:47:07] Caller 21 (Steve):  
 Yeah, yeah. I mean, at least your radio, so most people may not recognize you. You can go out and shop, do things. But
