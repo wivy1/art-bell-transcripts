@@ -179,7 +179,7 @@ Hang on, can you have about two minutes, talk to my husband Tom? He's really -
 Of course, yes. Yeah, put him on. Put him on. Sure.
 
 [00:25:24] Caller 3 (Nena):  
-Tom.
+Tom, Tom.
 
 [00:25:24] Unknown Speaker 1:  
 Sure.
