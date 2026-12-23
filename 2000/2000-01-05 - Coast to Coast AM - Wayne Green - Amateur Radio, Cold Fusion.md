@@ -326,7 +326,7 @@ All right, great to have you back. You don't sound like it. Why don't you sound 
 Why show up?
 
 [00:48:04] Art Bell:  
-All right. Well, the FCC has made this gigantic change in the rules for ham radio. Now,
+All right. Well, the FCC has made this gigantic, gigantic change in the rules for ham radio. Now,
 
 [00:48:14] Wayne Green:  
 Thank heavens.
