@@ -1267,10 +1267,10 @@ You know, you want my shot at what was being said? What's that? I thought, I tho
 See, in Ireland, where they have the euros, it was less expensive.
 
 [01:38:56] Art Bell:  
-I seek delirium.
+I seek delirium. I don't know.
 
 [01:39:03] Barbara McBeath:  
-I don't know. I don't hear that, Art.
+I don't hear that, Art.
 
 [01:39:06] Art Bell:  
 No, huh? Okay, we'll see what the audience says. It may be another language, and it may be something out there that somebody can decode. How frequently do you get other languages?
