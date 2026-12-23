@@ -311,7 +311,7 @@ Yeah. I had gone to schools. I had gone to schools and it sponsored by you know 
 Well, I'm sure that it was. So you really let go. I mean, how seriously did you let go?
 
 [00:38:50] Caller 1 (Jim):  
-It was a couple events, actually. It wasn't just one. I. I always say I kind of laugh now. I say I chewed out the boss one too many times. I. Would let it. I would let it out, no matter who was there, who it was, I didn't play the political game. I spoke my mind, and that's just not accepted anymore.
+It was a couple of things. Actually, it wasn't just one. I. I always say I kind of laugh now. I say I chewed out the boss one too many times. I. Would let it. I would let it out, no matter who was there, who it was, I didn't play the political game. I spoke my mind, and that's just not accepted anymore.
 
 [00:39:11] Art Bell:  
 All right, Jim, my friend, thank you very very much for coming on the air, and hopefully we will hear from others on this.

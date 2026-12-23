@@ -689,7 +689,7 @@ All right, Graham, hold on. It sounds to me a lot like what I call the quickenin
 All right, back now to Graham Hancock. Graham, are you there?
 
 [01:36:37] Graham Hancock:  
-Yes, I'm still here. Fading fast. It's getting close to four in the morning here, and I'm going to get up in about two hours. But I'm still here.
+Yes, I'm still here. Fading fast. It's getting close to four in the morning here, and I've got to get up in about two hours. But I'm still here.
 
 [01:36:43] Art Bell:  
 Oh my. All right, Graham. So this, all this incredible information may be below the Sphinx, may be contained yet in the pyramids. I have got to ask you about the Ark of the Covenant.

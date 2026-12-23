@@ -1568,7 +1568,7 @@ Suddenly, your forward motion into your frontal lobe's fun circuits was cut off.
 Oh, you've got it, Neil. For me, it was lima beans. Have you ever considered the foul consistency of a lima bean? They're horrible. I had to. I used to have to take lima beans and eat them like you know. I couldn't have dessert, see, unless I ate them. So I had to take them like pills. I would swallow them whole with a glass of milk to get to my dessert.
 
 [01:52:21] Neil Slade:  
-Well, you know, too, if your mother said that you could never have lima beans, you'd probably want them every day.
+Well, you know, too, if your mother said that you could never have lima beans, you probably want them every day.
 
 [01:52:27] Art Bell:  
 Not a chance, Neil. Not a chance. To this very day, they are a foul vegetable from hell that I want nothing to do with. Even the thought I can see I can do some fun little work here right now, and I can image, I can think of a lima bean, I can taste its lousy consistency and its foul taste, and I can image all that right now. And I'm sure it's blowing me right back to reptilian times.
