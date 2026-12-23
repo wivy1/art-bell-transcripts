@@ -635,7 +635,10 @@ Oh, that's possible.
 Beings?
 
 [00:31:39] Art Bell:  
-Yeah, that's possible. Have? Do you have any opinion on that, or do you think it's?
+Yeah, that's possible.
+
+[00:31:41] Caller 7:  
+Have? Do you have any opinion on that, or do you think it's?
 
 [00:31:44] Caller 7:  
 That's it.

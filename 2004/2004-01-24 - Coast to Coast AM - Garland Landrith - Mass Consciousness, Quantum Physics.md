@@ -1335,7 +1335,13 @@ So here's one, doctor. Welcome back.
 Thanks.
 
 [01:28:21] Art Bell:  
-Another hour in front of us here. Here's one for you. When we talk about consciousness and mass consciousness, now, now let's factor in. Oh, I don't know. Let's take tonight's, last night's, now, according to this time zone event. The second little machine landed on Mars. Second little robot, right? Right. Well, there was a time in the world not very long ago when we didn't have telephones. We didn't have radio and television. We didn't have the internet. We didn't have all the gazillions of things now that let us all know and join in with the celebration at NASA as this thing lands successfully on Mars. We didn't have that. We had a world where, you know, a guy on a horse would take news from one place to another, and people didn't know about things simultaneously at exactly the same instant, large world events like that, for example, when we land something successfully on Mars. So if there is this consciousness and this power, then there surely must be a gigantic influence on it by the mass media and by the communications the world has now.
+Another hour in front of us here. Here's one for you. When we talk about consciousness and mass consciousness, now, now let's factor in. Oh, I don't know. Let's take tonight's, last night's, now, according to this time zone event. The second little machine landed on Mars. Second little robot, right?
+
+[01:28:41] Garland Landrith:  
+Right.
+
+[01:28:42] Art Bell:  
+Well, there was a time in the world not very long ago when we didn't have telephones. We didn't have radio and television. We didn't have the internet. We didn't have all the gazillions of things now that let us all know and join in with the celebration at NASA as this thing lands successfully on Mars. We didn't have that. We had a world where, you know, a guy on a horse would take news from one place to another, and people didn't know about things simultaneously at exactly the same instant, large world events like that, for example, when we land something successfully on Mars. So if there is this consciousness and this power, then there surely must be a gigantic influence on it by the mass media and by the communications the world has now.
 
 [01:29:35] Garland Landrith:  
 I think that's a brilliant point.
