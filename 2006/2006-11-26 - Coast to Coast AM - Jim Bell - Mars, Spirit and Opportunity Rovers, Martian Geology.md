@@ -1130,7 +1130,7 @@ All right, we'll see if we can.
 Hey, you know, one thing I wanted to say is this is a real thrill being on your show. You may not know it, but you probably have a huge fraction of your audience that is astronomers because we're up in the middle of the night, you know, we're up at telescopes on mountaintops all over the world and listening to AM radio. It's a great thrill; it really is.
 
 [02:22:40] Art Bell:  
-All right, thank you. It's great to have you. Steve in Miami, You're on with Professor Bell.
+All right. Thank you. It's great to have you. Steve in Miami, You're on with Professor Bell.
 
 [02:22:45] Caller 11 (Steve):  
 Hi. Hi, Art Bell. How are you? Hi, hi, Professor Bell.
@@ -1358,4 +1358,4 @@ Professor, what a pleasure it has been to have you here. You have a good night a
 Thank you so much, Art. It's been great fun. I really really appreciate it.
 
 [02:39:38] Art Bell:  
-Take care, my friend. And that's our weekend, ladies and gentlemen. I will see you next weekend. Remember, I'm `artbell@mindspring.com`. Everybody have a great week ahead. Good night.
+Take care, my friend. And that's our weekend. Ladies and gentlemen, I will see you next weekend. Remember, I'm `artbell@mindspring.com`. Everybody have a great week ahead. Good night.

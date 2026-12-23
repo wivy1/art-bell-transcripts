@@ -703,7 +703,7 @@ It scared the hell out of me.
 Under the bed with red- Under the bed with red eyes.
 
 [00:49:59] Caller 4:  
-Yes, and like shadowy, and I was so scared. I called my husband in there and he went in there and he said, "What the hell was that?" And I said, "I really don't know." And then my son just informed me that he has seen this again. He was in his room one night and this shadowy figure went by, and he's also seen it again at my mother's house. It was in the like in the shadows, and he threw a rock at it. So, I think we're going to be doing a lot of praying in the near future because I have no idea what that thing is. I personally don't want to see it.
+Yes, and like shadowy, and I was so scared. I called my husband in there and he went in there and he said, "What the hell was that?" And I said, "I really don't know." And then my son just informed me that he has seen this again. He was in his room one night and this shadowy figure went by, and he's also seen it again at my mother's house. It was in the like in the shadows, and he threw a rock at it. So, I think we're going to be doing a lot of praying in the near future because I have no idea what that thing is. I personally don't want to say it.
 
 [00:50:28] Art Bell:  
 He threw a rock at it?
@@ -1149,7 +1149,7 @@ And that's exactly what we were going to do.
 Figures.
 
 [01:14:01] Caller 8:  
-And we says, "Hey, let's go down-" And the place is called Spouting Horn.
+And we said, "Hey, let's go down-" And the place is called Spouting Horn.
 
 [01:14:06] Art Bell:  
 Spouting Horn.
@@ -1179,13 +1179,13 @@ Like a dog. Because they said don't whistle, and we said, ha ha, that's just goi
 Sure.
 
 [01:15:30] Caller 8:  
-And I see like he's crouching over, standing position, but he's crouching over. So I'm laughing. He says, "Oh, look, look, look at him!" Well, you know, what's he doing? And then my brother turns around and says, "I don't know. I don't know what he's doing." So we had a ball. We went down and we drove like about a mile to the bottom of the hill towards the hotels, or that one hotel out in that area. And so we parked, and we laughed, and we were talking, and we're saying how funny it is, how he likes to scare people, and on and on. And so we finally decided, you know what? It's been a few minutes. Let's go get him. The gag's over. You know, let's just go get him and get out of here. You know, we had our laugh. But the driver cousin of mine, he totally acted strange. And when we said, okay, let's go get him, Henry, let's you know, let's go up and get. And he just you know laughed in a strange voice and says, no, no, we'll wait some more. So we sort of chuckled a little bit and said, okay, we'll go along with him. Well, we asked him to drive up a couple of times, and when it came to the third time, it was really weird. You know, this isn't like our cousin talking strange voice. Keep on saying no. Let him walk down to us. So my brother, being the oldest in the car that time, says, "Well, look, if you're not going to turn around and get him, I'll kick you out of the car. I'll drive the car up. We'll get him. You walk home." So then he agreed. Okay, well, go get him. So we're going back up the road, and as we get closer to the end, we decide to turn the lights off to creep up on him. We shut the radio down, but we couldn't see him. So we sort of made the corner, and we were at the ledge, and you know the windows are down, of course, and we hear this some Hawaiian chanting sort of music, no instruments to it. I know you know the music I'm talking about.
+And I see like he's crouching over, standing position, but he's crouching over. So I'm laughing. He says, "Oh, look, look, look at him!" Well, you know, what's he doing? And then my brother turns around and says, "I don't know. I don't know what he's doing." So we had a ball. We went down and we drove like about a mile to the bottom of the hill towards the hotels, or that one hotel out in that area. And so we parked, and we laughed, and we were talking, and we're saying how funny it is, how he likes to scare people, and on and on. And so we finally decided, you know what? It's been a few minutes. Let's go get him. The gag's over. You know, let's just go get him and get out of here. You know, we had our laugh. But the driver cousin of mine, he totally acted strange. And when we said, okay, let's go get him, Henry, let's you know, let's go up and get. And he just you know laughed in a strange voice and says, no, no, we'll wait some more. So we sort of chuckled a little bit and said, okay, we'll go along with him. Well, we asked him to drive up a couple of times, and when it came to the third time, it was really weird. You know, this isn't like our cousin talking strange voice. Keep on saying no. Let him walk down to us. So my brother, being the oldest in the car that time, says, "Well, look, if you're not going to turn around and get him, I'll kick you out of the car. I'll drive the car up. We'll get him. You walk home." So then he agreed. Okay, we'll go get him. So we're going back up the road, and as we get closer to the end, we decide to turn the lights off to creep up on him. We shut the radio down, but we couldn't see him. So we sort of made the corner, and we were at the ledge, and you know the windows are down, of course, and we hear this some Hawaiian chanting sort of music, no instruments to it. I know you know the music I'm talking about.
 
 [01:17:06] Art Bell:  
 I, of course, I do. I've got about less than a minute.
 
 [01:17:09] Caller 8:  
-Okay. Well, anyway, we get there, we find him sitting on the end, and so he's crying his heart out, you know, and we're sort of getting scared now, and we're saying, you know, come on, let's go, you know. My brother was a football star, you know, in Hawaii at that time, and he said, let's go, let's get out of here, you know. Joke's over, so we tried. He tried to lift him; he couldn't lift him. And my cousin, like I said, small, skinny guy as he was, we couldn't lift him. Well, when he finally got him in the car, we couldn't talk to him. Well, what we had to do to get him in the car is, I don't know if you're familiar what the parents used to tell us then. If you have trouble, you swear and you urinate or whatever. Well, I try to do that when you're afraid, but we're swearing. We finally get him free. We're going down the hill, and we're trying to talk to him. He can't answer us, and we question why was he bending over and cursing.
+Okay. Well, anyway, we get there, we find him sitting on the end, and so he's crying his heart out, you know, and we're sort of getting scared now, and we're saying, you know, come on, let's go, you know. My brother was a football star, you know, in Hawaii at that time, and he said, let's go, let's get out of here, you know. Joke's over, so we tried. He tried to lift him; he couldn't lift him. And my cousin, like I said, small, skinny guy as he was, we couldn't lift him. Well, when he finally got him in the car, we couldn't talk to him. Well, what we had to do to get him in the car is, I don't know if you're familiar with what the parents used to tell us then. If you have trouble, you swear and you urinate or whatever. Well, I try to do that when you're afraid, but we're swearing. We finally get him free. We're going down the hill, and we're trying to talk to him. He can't answer us, and we question why was he bending over and cursing.
 
 [01:17:59] Art Bell:  
 Real quick now.
@@ -1551,7 +1551,7 @@ And he would cuss every time he said, "That house I built, I made 100,000 of the
 Right.
 
 [01:35:31] Caller 12 (Mike):  
-Well, we first moved in, things would start to happen. A light switch. We had these distinctive light switch. My grandfather was a scrounger, and if he could get it from a military base, he'd get it. These lights would go click, click.
+When we first moved in, things would start to happen. A light switch. We had these distinctive light switch. My grandfather was a scrounger, and if he could get it from a military base, he'd get it. These lights would go click, click.
 
 [01:35:43] Art Bell:  
 Right.
@@ -1593,7 +1593,7 @@ Yeah. Where were we at? We were at my oh my grandfather's house.
 Yes.
 
 [01:40:26] Caller 12 (Mike):  
-Yeah. He was a character, but as I say, he loved his cement, and he would get friends to do things for him and build things. And the house started off with one room, and then they added on. Well, over a period of time, after they passed away, and my girlfriend moved in, things you know started happening. You know, cigar smoke-you could smell it. You can, you know, fried chicken. Lights would come on and off. You'd be sitting there, and you'd get a whiff of my grandmother's perfume, or you'd get a cold breeze by your head. Nothing demonic. It was all-it was fun. It made you feel good. And my girlfriend would be home alone, and she'd be sitting in the garage room, which was where my grandmother spent most of her time. She'd say, "Damn it, Mike, she's back," and she'd say, "She's in here. She's turned the TV on and off a couple times," and she'd laugh. But then things would start to happen. He, my grandfather, had a cement shed where he did all his work for his pots and stuff. And we were one night sitting in bed, and we kept hearing this noise, and it was the cement mixer going around and around.
+Yeah. He was a good character, but as I say, he loved his cement, and he would get friends to do things for him and build things. And the house started off with one room, and then they added on. Well, over a period of time, after they passed away, and my girlfriend moved in, things you know started happening. You know, cigar smoke-you could smell it. You can, you know, fried chicken. Lights would come on and off. You'd be sitting there, and you'd get a whiff of my grandmother's perfume, or you'd get a cold breeze by your head. Nothing demonic. It was all-it was fun. It made you feel good. And my girlfriend would be home alone, and she'd be sitting in the garage room, which was where my grandmother spent most of her time. She'd say, "Damn it, Mike, she's back," and she'd say, "She's in here. She's turned the TV on and off a couple times," and she'd laugh. But then things would start to happen. He, my grandfather, had a cement shed where he did all his work for his pots and stuff. And we were one night sitting in bed, and we kept hearing this noise, and it was the cement mixer going around and around.
 
 [01:41:30] Art Bell:  
 Oh my!
@@ -1857,7 +1857,7 @@ I hear you.
 But you know, there's- Anyway.
 
 [01:51:38] Caller 14 (Steve):  
-Yeah. My thing that happened-it's not a very long story, but it freaks me out. Freaks me out every night I go to bed, and it's where I'd be laying sleeping. I keep my room pretty dark, and then I just felt there was another presence in the room when I'm sleeping. It's dark, but you can still see silhouettes. But anyway, I'd be laying there and with my eyes closed, I wouldn't be moving, and I'd just be thinking to myself, "Now, if I get up really quick and look really fast, I'm going to see anything, just because I felt something else in there."
+Yeah. My thing that happened-it's not a very long story, but it freaks me out. Freaks me out every night I go to bed, and it's where I'd be laying sleeping. I keep my room pretty dark, and then I just felt there was another presence in the room when I'm sleeping. It's dark, but you can still see silhouettes. But anyway, I'd be laying there and with my eyes closed, I wouldn't be moving, and I'd just be thinking to myself, "Now, if I get up really quick and look really fast, if I'm going to see anything, just because I felt something else in there."
 
 [01:52:15] Art Bell:  
 Uh-huh.
@@ -2271,7 +2271,7 @@ So I walked into the building around three o'clock in the morning, and there was
 Sure.
 
 [02:15:19] Caller 18 (Pat):  
-Well, after being there a few minutes, I thought I heard someone else in the building. So I called out to see if it was my friend that I was supposed to meet, and there was no answer. So I thought, well, maybe I had heard something. Well, a few minutes later, I heard another noise. So again, I called out, and no response. Well, finally, a few more minutes. I definitely heard someone in the building, and proceeded to walk around to try and find out who it was. Walked into the next room, which was just off of the newsroom, and saw a girl there. Well, basically looked like she was there, but really strange looking. It didn't look like an actual person.
+Well, after being there a few minutes, I thought I heard someone else in the building. So I called out to see if it was my friend that I was supposed to meet, and there was no answer. So I thought, well, maybe I had heard something. Well, a few minutes later, I heard another noise. So again, I called out, and no response. Well, finally, again, a few more minutes. I definitely heard someone in the building, and proceeded to walk around to try and find out who it was. Walked into the next room, which was just off of the newsroom, and saw a girl there. Well, basically looked like she was there, but really strange looking. It didn't look like an actual person.
 
 [02:16:15] Art Bell:  
 No, translucent or in what way different than a real person?
@@ -2679,7 +2679,7 @@ Then shortly afterwards, there was another person, a female, with the person. Ok
 Well, that rules out Curtis.
 
 [02:38:51] Caller 23 (Kathy):  
-Art, this was all the time. This was way into the summertime. You could see him. You could look into the hallway as I'm doing now, which is dark, and you could see them looking at you, and you could smell the beginnings of when you light a cigarette. You know the smell.
+Art, this was all the time. This was way into the summertime. You could see them. You could look into the hallway as I'm doing now, which is dark, and you could see them looking at you, and you could smell the beginnings of when you light a cigarette. You know the smell.
 
 [02:39:06] Art Bell:  
 Do I know the smell?
@@ -3105,7 +3105,7 @@ And they had like a little apartment. It was all attached to the side of it.
 Now, one would think a church would be a relatively safe place to live.
 
 [03:02:51] Caller 26 (Sterling):  
-Oh yeah. You would, but no. No. It started like, oh, I don't know, probably four months after we got there, you would start. You'd hear people like knock on the door, and so you go to the door and answer it, and nobody there. Nobody there. And they had the typical church doors where you know you have the push bar and you have the little window that's probably a foot long and six inches wide, so you can look through. You know, and so you shut the door and you turn around and boom, boom, boom on the door again, and you spin back around. You're looking out through the door, and there is nobody there. And so I'm like, okay. So I start, you know, telling my parents, you know, that really weird things are going on, you know, and they're like, well, you know, just keep it quiet, you know, it's probably just kids playing jokes, you know, and of course all this. And so then I started going down. One night when it got really bad. It started getting like worse towards the end of the summer, going into the winter. It started getting really, really bad. And I walked downstairs. My mom told me go get my dad. So I was going downstairs one night, and I passed by the youth pastor's office, and I just glanced in. Well, here's this black ghost of a figure, and I said the only thing I can ever equate it out is I don't know if you remember the old Equalizer, that show that used to be on TV?
+Oh yeah. You would, but no. No. It started like, oh, I don't know, probably four months after we got there, you would start. You'd hear people like knock on the door, and so you go to the door and answer it, and nobody there. Nobody there. And they had the typical church doors where you know you have the push bar and you have the little window that's probably a foot long and six inches wide, so you can look through. You know, and so you shut the door and you turn around and boom, boom, boom on the door again, and you spin back around. You're looking out through the door, and there is nobody there. And so I'm like, okay. So I start, you know, telling my parents, you know, that really weird things are going on, you know, and they're like, well, you know, just keep it quiet, you know, it's probably just kids playing jokes, you know, and of course all this. And so then I started going down. One night when it got really bad. It started getting like worse towards the end of the summer, going into the winter. It started getting really, really bad. And I walked downstairs. My mom told me to go get my dad. So I was going downstairs one night, and I passed by the youth pastor's office, and I just glanced in. Well, here's this black ghost of a figure, and I said the only thing I can ever equate it out is I don't know if you remember the old Equalizer, that show that used to be on TV?
 
 [03:04:14] Art Bell:  
 I do.
