@@ -7,7 +7,7 @@
 [00:00:23] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours. Commercially heard from the Tahitian and Hawaiian island chains in the west, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north of course, all the way to the pole, wherever it may be at the moment, and worldwide on the internet, this is Coast to Coast AM, and I'm Art Bell. Coming up here in the first hour, in a few moments, my co-author Whitley Strieber. 
 
-Now, because there is a lot of news to talk about that relates coincidentally to what we have written, as you all know, the networks blasted it all yesterday about climate change. We'll get to that, and then in the second hour, one of the actually, perhaps one of the greatest minds in America today, that of Professor Michio Kaku. He's just an amazing, remarkable man who, with whom we can discuss all kinds of things that otherwise sound like science fiction. And I caught him on a financial channel in a discussion the other day that was really awesome. I mean, he had them reeling on their heels. So there'd be a lot of interesting talk in the next hour. This one as well. That's kind of a brief outline of what's going to happen now. 
+Now, because there is a lot of news to talk about that relates coincidentally to what we have written, as you well know, the networks blasted it all yesterday about climate change. We'll get to that, and then in the second hour, one of the actually, perhaps one of the greatest minds in America today, that of Professor Michio Kaku. He's just an amazing, remarkable man who, with whom we can discuss all kinds of things that otherwise sound like science fiction. And I caught him on a financial channel in a discussion the other day that was really awesome. I mean, he had them reeling on their heels. So there'd be a lot of interesting talk in the next hour. This one as well. That's kind of a brief outline of what's going to happen now. 
 
 The moon tonight, as you know, is in total. Has gone through total eclipse. It's going through it, and you know, I live here in the desert where I swear to you, we must have, on average, 345 days at least, if not more, of pure sunshine, clear skies in the desert, because that's what you get, except when you have a celestial event of this magnitude, and then the high clouds come in, and screw up picture taking totally. So I have taken a fairly pathetic picture of the moon as it looks here. About twenty minutes ago, just as the moon was starting to come back, barely you could see a little bit at the bottom, and it is a pathetic picture because I was doing it through the clouds. So, if any of you out there, and I presume that some of you out there have done good things and have really good pictures. I would like to invite you now to send them to my webmaster, who is alert and ready, and all set to receive your pictures and put up the really good ones. So, who out there got a really, really good picture of what was, in fact, a blood-red moon in eclipse? Send your pictures right now at the speed of light to webmaster at `artbell.com`. That's the address, and we will share them with the world as the moon does its thing. Kind of an eerie thing too, isn't it, to see the moon disappear that way? Anyway, send your best candidates right now to webmaster at artbell dot com, and we'll get them up for you. Coming up in a moment, my co-author of a soon to be announced New York Times best-selling book called "The Coming Global Superstorm," and we're going to cover sort of a multitude of things here. Should be rather interesting.
 
@@ -350,7 +350,7 @@ I was very careful not to spit.
 Good. Somehow, I don't picture you as spitting on the streets of New York either. So
 
 [00:29:06] Michio Kaku:  
-I know I wouldn't do that. So the point here is that this cyberspace revolution is more than just internet stocks. It's actually the change in the nature of wealth. Wealth creation is going to be more and more hooked to intellectual capital.
+No, I wouldn't do that. So the point here is that this cyberspace revolution is more than just internet stocks. It's actually the change in the nature of wealth. Wealth creation is going to be more and more hooked to intellectual capital.
 
 [00:29:22] Art Bell:  
 Well, look who the wealthiest person in the world is.
@@ -365,10 +365,10 @@ Have you seen the commercial that's running on TV? The guy who's riding home wit
 That's right.
 
 [00:30:11] Art Bell:  
-So well,
+So...
 
 [00:30:12] Michio Kaku:  
-Like I said, every eighteen months, computer power doubles every eighteen months.
+Well, like I said, every eighteen months, computer power doubles every eighteen months.
 
 [00:30:15] Art Bell:  
 So what is a mother to do? I mean, my computers are already hopelessly out of date.
@@ -1544,7 +1544,7 @@ And it's basically the same thing. It could even be here and we're not even seei
 That's right.
 
 [01:56:36] Caller 4 (Rob):  
-And a thing about black holes. It is funny. When I was growing up as as a kid, when I was in fourth grade, I used to separate myself from from the kids and I'd sit there and I'd look at the sky and one star you'd see and the teachers wonder what I was doing. And I'd tell them I tell the stars, you know, we don't really see those that you know light. Somehow I don't know how I knew this when I was a kid about light speed. And I said they're not there. You know, the dinosaurs would have have seen this, and I listen. I go to other side of the courtyard and they play handball, and I actually notice there's a time dilation before my visual. Let's see the ball hit the wall. Say there's a time thing here, and then I'd sit there and I notice the weather in the 70s when it first changed, and when I did that, somebody from my school they flew somebody halfway across the United States to talk to me, ask me about that. When I told the teacher there's something wrong with the weather, that was really strange. 
+And a thing about black holes. It is funny. When I was growing up as as a kid, when I was in fourth grade, I used to separate myself from from the kids and I'd sit there and I'd look at the sky and one star you'd see and the teachers wonder what I was doing. And I'd tell them I'd tell the stars, you know, we don't really see those that you know light. Somehow I don't know how I knew this when I was a kid about light speed. And I said they're not there. You know, the dinosaurs would have have seen this, and I listen. I go to other side of the courtyard and they play handball, and I actually notice there's a time dilation before my visual. Let's see the ball hit the wall. Say there's a time thing here, and then I'd sit there and I notice the weather in the 70s when it first changed, and when I did that, somebody from my school they flew somebody halfway across the United States to talk to me, ask me about that. When I told the teacher there's something wrong with the weather, that was really strange. 
 
 What I did is I was out playing. I was in fourth grade, and I went underneath of a tree, and I took the teacher. I said, " Come over here, look at this. I'm under a tree. Last summer, it was warm under the tree, and it was sunny and in the sunlight, and I said, now it's cold. It's like 10 degrees difference underneath the tree. It's actually literally cold in the shade, rather than just warm. I said there's something about the weather, and after that, some lady she said I flew all the way across the U.S. to talk to you.
 
@@ -1564,7 +1564,7 @@ We had that epiphany, looking at the universe and realizing that the Earth was n
 Yes,
 
 [01:58:56] Michio Kaku:  
-It's more convenient to talk that way. It's much easier for me to talk in equations. When I talk to another physicist, we talk in blocks of equations. We use certain words to represent blocks of mathematical structures. It's very convenient to talk that way, and so when an outsider listens in to us physicists talking about superstring theory in the tenth dimension, they think that we're nuts, absolutely nuts, because we're using English words that have no meaning put together when we talk about hyperspace, and so we've lost that sense of wonder. We lost that sense of childlike attachment to that first moment of epiphany, that when we looked at the sky and realized that we're part of a bigger universe, which is kind of a shame, you know. 
+It's more convenient to talk that way. It's much easier for me to talk in equations. When I talk to another physicist, we talk in blocks of equations. We use certain words to represent blocks of mathematical structures. It's very convenient to talk that way, and so when an outsider listens in to us physicists talking about superstring theory in the tenth dimension, they think that we're nuts, absolutely nuts, because we're using English words that have no meaning put together when we talk about hyperspace, and so we've lost that sense of wonder. We've lost that sense of childlike attachment to that first moment of epiphany, that when we looked at the sky and realized that we're part of a bigger universe, which is kind of a shame, you know. 
 
 But now, you know, now that the Cold War is over, we scientists have to sing for our supper, because Congress has been cutting our budget,
 
