@@ -999,10 +999,10 @@ Bus.
 Bus.
 
 [00:59:31] Willie Nelson:  
-It is my home, but it's a
+It is my home, but it's a bus.
 
 [00:59:33] Art Bell:  
-Bus. Ah ha! Here's a question for you by fax. Please ask Willie what drew him to the part in the film made about the American skydiving champion stranded in Russia. Did you do a movie about that? Something called Coming Out of the Ice.
+Ah ha! Here's a question for you by fax. Please ask Willie what drew him to the part in the film made about the American skydiving champion stranded in Russia. Did you do a movie about that? Something called Coming Out of the Ice.
 
 [00:59:49] Willie Nelson:  
 Yeah, with John Savage. It was a movie for I think CBS Television, and it was several years ago. And we did that up in Finland.

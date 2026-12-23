@@ -98,7 +98,7 @@ Began running into walls until he bloodied himself.
 Ooh!
 
 [00:08:31] Art Bell:  
-Was as wild as any animal I have ever seen in my whole life. Either had no contact with humans or bad contact. But then Teresa, ah, he was so wild. I mean, so totally out of control that we had to. He lived in our bathroom for about a half a year. Couldn't come out of the bathroom.
+Was as wild as any animal I have ever seen in my whole life. Either had no contact with humans or bad contact. But then Teresa, ah, he was so wild. I mean, so totally out of control that we had to. He lived in our bathroom for about a half a year. Didn't come out of the bathroom.
 
 [00:08:55] Teresa Martino:  
 Whoa!
