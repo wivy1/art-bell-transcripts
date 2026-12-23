@@ -1332,7 +1332,13 @@ So it's sort of like you had a list, or you knew what the right stuff was going 
 That's kind of right. I didn't quite exactly know, but I just kept adding credentials and qualifications, and hoping that sooner or later they couldn't ignore me any longer, which turned out to be true by 1966.
 
 [01:31:19] Art Bell:  
-All right. Well, most people today, because all of this occurred so long ago, have forgotten a lot about it. What reminded them about it all was Apollo 13. That's true, of course. And would would you say, to the best of your knowledge, that Apollo 13, minus a little bit of dramatic license, was fairly correct?
+All right. Well, most people today, because all of this occurred so long ago, have forgotten a lot about it. What reminded them about it all was Apollo 13.
+
+[01:31:29] Edgar Mitchell:  
+That's true.
+
+[01:31:30] Art Bell:  
+Of course. And would would you say, to the best of your knowledge, that Apollo 13, minus a little bit of dramatic license, was fairly correct?
 
 [01:31:39] Edgar Mitchell:  
 Oh yes, there was very little dramatic license in Apollo in the movie Apollo 13. Yet they did a marvelous job of keeping it right on track and very, very true to true to actually what happened.
