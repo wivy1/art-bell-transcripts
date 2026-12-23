@@ -719,7 +719,13 @@ All right, Wildcard Line, you're on the air with Elizabeth Clare Prophet. Good m
 Good morning.
 
 [01:12:25] Art Bell:  
-Where are you? Seattle. Seattle. Okay.
+Where are you?
+
+[01:12:26] Caller 2:  
+Seattle.
+
+[01:12:27] Art Bell:  
+Seattle. Okay.
 
 [01:12:28] Caller 2:  
 I had a question when you were talking about suicide and the souls being stuck, and then you said that it would be hard to find the mothers. Well, I would like to have another child, and I have friends that are hoping to have more children, and that was I was wondering what if you could explain that.
@@ -1094,7 +1100,13 @@ All right, sure, sure. And
 I and you know I also have a friend here who has a question too.
 
 [01:37:06] Art Bell:  
-Well, one one at a time. Okay. All right. Your question is a good one. He wants more about the violet flame. He wants to understand that.
+Well, one one at a time.
+
+[01:37:08] Caller 6 (Russell):  
+Okay.
+
+[01:37:08] Art Bell:  
+All right. Your question is a good one. He wants more about the violet flame. He wants to understand that.
 
 [01:37:14] Elizabeth Clare Prophet:  
 Well, may I give another mantra?
@@ -1295,10 +1307,10 @@ Yeah. Hi. This is Richard in Eugene.
 Hello, Richard.
 
 [01:51:59] Caller 11 (Richard):  
-Yeah. Good morning. Bless you both. Elizabeth, you mentioned your ranch in Montana. I was just wondering where that might be, and you said it could be visited. That's right.
+Yeah. Good morning. Bless you both. Elizabeth, you mentioned your ranch in Montana. I was just wondering where that might be, and you said it could be visited.
 
 [01:52:09] Elizabeth Clare Prophet:  
-We're at the northern entrance to Yellowstone Park. The town of Gardiner, Montana.
+That's right. We're at the northern entrance to Yellowstone Park. The town of Gardiner, Montana.
 
 [01:52:14] Caller 11 (Richard):  
 Gardiner. Gardiner.
@@ -1784,7 +1796,13 @@ Well look I've even wondered about myself sir I I appreciate your call. I've had
 Hi, Radio.
 
 [02:25:28] Art Bell:  
-Yes, turn that sucker off. Okay. All right. Where are you?
+Yes, turn that sucker off.
+
+[02:25:33] Caller 21 (JJ):  
+Okay.
+
+[02:25:33] Art Bell:  
+All right. Where are you?
 
 [02:25:34] Caller 21 (JJ):  
 This is JJ in Austin.
@@ -1877,7 +1895,13 @@ Oh, good morning, Art. I very much enjoy your show, and I'm so glad I got throug
 Hey there, Rick.
 
 [02:35:02] Caller 23 (Rick):  
-How are you this morning? Very well. All right. I'll mind a question about Rodney Barker. That was quite. That was probably one of your most intriguing shows I've heard. Glad liked it. My question is, did you do any more? How should I say, investigating or looking into basically his claims or what is really going on?
+How are you this morning?
+
+[02:35:03] Art Bell:  
+Very well.
+
+[02:35:04] Caller 23 (Rick):  
+All right. I'll mind a question about Rodney Barker. That was quite. That was probably one of your most intriguing shows I've heard. Glad liked it. My question is, did you do any more? How should I say, investigating or looking into basically his claims or what is really going on?
 
 [02:35:29] Art Bell:  
 I would say, I would say that about ninety percent of the people who responded, who had looked into this, verified that what he said is exactly true.
