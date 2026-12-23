@@ -1096,7 +1096,7 @@ Hello, this is Richard. I'm out here in the desert by Baker, California.
 Hmm. That's near home.
 
 [02:30:32] Caller 18 (Richard):  
-Yes, sir. It's an honor and a privilege to talk to you. I've listened to you for years, and I miss you very much. I had a theory on the trees falling in forests, if a tree falls in a forest and a man's standing next to it and he hears it fall, but he has no one to tell it to, it is still making noise.
+Yes, sir. It's an honor and a privilege to talk to you. I've listened to you for years, and I miss you very much. I had a theory on the trees falling in forests, if a tree falls in a forest and a man's standing next to it and he hears it fall, but he has no one to tell it to, did it still make a noise?
 
 [02:30:59] Art Bell:  
 Absolutely. That's a new one.

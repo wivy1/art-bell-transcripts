@@ -3674,10 +3674,10 @@ Now.
 Did I hear you say you were going to be on the air here
 
 [03:15:01] Art Bell:  
-Soon? I don't think I said that. Oh, I
+Soon? I don't think I said that.
 
 [03:15:05] Caller 65 (Tony):  
-Thought you had.
+Oh, I thought you had.
 
 [03:15:06] Art Bell:  
 But as a matter of fact, yes, we're coming to Buffalo.

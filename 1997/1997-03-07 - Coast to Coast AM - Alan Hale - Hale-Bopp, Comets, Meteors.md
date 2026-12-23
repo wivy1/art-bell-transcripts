@@ -1090,10 +1090,10 @@ It's an interesting feeling. Of course, I kind of that approach. I still have a 
 Yes,
 
 [01:22:21] Alan Hale:  
-And then some of the work I do-that's with the Southwest Institute and everything. I
+And then some of the work I do-that's with the Southwest Institute and everything.
 
 [01:22:27] Art Bell:  
-Assume, on balance, though, it is an advantage.
+I assume, on balance, though, it is an advantage.
 
 [01:22:29] Alan Hale:  
 Oh, certainly. I guess one of the neatest impressions for me is that we know from studying the comet's orbit that it will be back in about twenty-four hundred years.
