@@ -796,7 +796,7 @@ Or the energy. What's left of that?
 No. It maintains its identity. Remember, you can't have consciousness without memory. Memory requires a form of energy, right? So, so whatever this was knew how to scratch, and it knew how to attack. So, the memory may not be. Let's say it's. Let's say the memory is of someone who's just not very pleasant, a bully. Let's just say a bully. Well, that bully dies. It's still a bully. You see.
 
 [01:06:23] Art Bell:  
-Well, that that was another area I was going to go. I've had countless people come on, including EVP researchers, who say, "Look, whatever you were in life, if you're on the other side, you're the same thing. If you were a grouchy and a mean person, you're a grouchy mean ghost."
+Well, that that was another area I was going to go. I've had countless people come on, including EVP researchers, who say, "Look, whatever you were in life, if you're on the other side, you're the same thing. If you were a grouch and a mean person, you're a grouchy mean ghost."
 
 [01:06:44] Michael Lynch:  
 Yes, yes, yes. Odors and smells go along with some of this. Some people are notorious smokers, and when they die, people smell the pipe smoke or the cigarette smoke or cigar smoke still in that same area. Odors go along with this as well as everything else. And like I said, in 2000, we really 2001, we kind of broke the barrier, and after that, we started to realize these things are real. They're large and in charge.
