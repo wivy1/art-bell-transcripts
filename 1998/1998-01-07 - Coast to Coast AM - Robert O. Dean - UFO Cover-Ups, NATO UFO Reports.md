@@ -242,7 +242,19 @@ I think you've probably done more on your program to interest the American peopl
 All right. Well, Monday, of course, was the you know a lot of people. I had a very mixed reaction. Some people said, "Whoa, what was the big news? I didn't hear it." Well, to me, when CSETI has met for three hours with the head of the CIA and he's got his head in his hands, going, "Oh my God!" I want to ask you something, Robert. The one thing I didn't ask, and I obviously should have, was what the hell was it that was said to the director of the CIA that would cause him to put his head in his hands, saying, "Oh my God."
 
 [00:10:35] Robert O. Dean:  
-Well, I've asked Stephen the very same thing. I wish I had, huh? I wish I had. Well, I've asked him that same thing, and he says that he knew absolutely nothing, and all Greer did was give him a little background briefing about what we have learned and what we had prepared. Now, I had helped prepare some of this material. I had helped put this together for Greer, and that he gave a package of it over to the.
+Well, I've asked Stephen the very same thing.
+
+[00:10:38] Art Bell:  
+I wish I had.
+
+[00:10:39] Robert O. Dean:  
+Huh?
+
+[00:10:39] Art Bell:  
+I wish I had.
+
+[00:10:40] Robert O. Dean:  
+Well, I've asked him that same thing, and he says that he knew absolutely nothing, and all Greer did was give him a little background briefing about what we have learned and what we had prepared. Now, I had helped prepare some of this material. I had helped put this together for Greer, and that he gave a package of it over to the.
 
 [00:11:00] Art Bell:  
 Well, then you must know some of what was in it. I'm sorry, you must then know some of what was in it.
@@ -1843,7 +1855,10 @@ Ah, good question. That too was brought up Monday night on the program. Crop cir
 Well, my own personal opinion is the crop circles are a definite form of communication by an advanced intelligence. Now, I've talked to a lot of guys who go out and make phony crop circles.
 
 [01:47:52] Art Bell:  
-Yep, that's been going on for a long time.
+Yep.
+
+[01:47:52] Robert O. Dean:  
+That's been going on for a long time.
 
 [01:47:54] Robert O. Dean:  
 But the real ones are kind of complicated and very intricate, and there's some aspects to them that no guys with a bunch of boards and string can really pull off. And so, I've concluded many times, many years ago, that there is some there communication. They are a form of communication, and I think we need to pay attention. I think an advanced intelligence is trying to get our attention, get us to wake up and start asking some proper questions here.
