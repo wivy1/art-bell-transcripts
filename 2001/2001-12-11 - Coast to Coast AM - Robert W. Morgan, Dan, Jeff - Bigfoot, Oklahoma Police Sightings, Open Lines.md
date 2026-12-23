@@ -845,7 +845,7 @@ All right.
 He never threatened you, did he?
 
 [01:21:27] Dan:  
-No, no. We had gone back since, and I know what you were going to say to that about you're glad that I didn't shoot it because of the theory that if there's one, there's probably at least one more there. But and we have gone back since, and we'll have. I've heard rocks clacking together on one side of the camp. I mean, we're talking ten feet in the woods, and twenty feet on the other side of the woods. You'd hear rocks clacking and movement, and so on and so forth.
+No, no. We had gone back since, and I know what you were going to say to that about you're glad that I didn't shoot it because of the theory that if there's one, there's probably at least one more there. You bet. And we have gone back since, and we'll have. I've heard rocks clacking together on one side of the camp. I mean, we're talking ten feet in the woods, and twenty feet on the other side of the woods. You'd hear rocks clacking and movement, and so on and so forth.
 
 [01:21:59] Art Bell:  
 Well, Dan, in the same area, have there been locals reporting anything like this?
@@ -1853,7 +1853,7 @@ Thank God for a scientist like this. I don't know who they are, but I wish you w
 Ah, natural, a natural trap. That's kind of an interesting. That would be an interesting place to search for artifacts, wouldn't it?
 
 [02:47:39] Robert W. Morgan:  
-Yes, it would, except for one a problem here. You're dealing with a human-like species. Now, how many Neanderthals, Cro-Magnon, etc., have we found in the tar pits or places like this? We have found very few, very few, and I don't know of any. Now there may be some, but I don't know of any. Well, the idea is that if you fell in, if we would we wouldn't hunt alone. We would be out someplace, and Art, if you fell into one of those traps, I'm going to get you out. Okay, and I will throw you rope. I will find a way. I'll break a tree off and send it down. So we're an elephant. Of course, they will try to get their people out, but they can't do it because of their massive weight. They're going to go down. So you're going to find mastodon. You're going to find things like this. You're going to find deer because deer don't help one another. If one gets in trouble, the rest run away and say, "Thank God, it's not me."
+Yes, it would, except for one a problem here. You're dealing with a human-like species. Now, how many Neanderthals, Cro-Magnon, etc., have we found in the tar pits or places like this? We have found very few, very few, and I don't know of any. Now there may be some, but I don't know of any. Well, the idea is that if you fell in, if we would we wouldn't hunt alone. We would be out someplace, and Art, if you fell into one of those traps, I'm going to get you out. Okay, and We'll throw you a rope. I will find a way. I'll break a tree off and send it down. So we're an elephant. Of course, they will try to get their people out, but they can't do it because of their massive weight. They're going to go down. So you're going to find mastodon. You're going to find things like this. You're going to find deer because deer don't help one another. If one gets in trouble, the rest run away and say, "Thank God, it's not me."
 
 [02:48:36] Art Bell:  
 Yeah.
