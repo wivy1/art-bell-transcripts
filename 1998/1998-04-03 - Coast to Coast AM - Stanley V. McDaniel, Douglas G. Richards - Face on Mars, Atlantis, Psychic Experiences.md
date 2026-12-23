@@ -59,7 +59,7 @@ I think that there are two main things that have led to this new. I don't want t
 Right.
 
 [00:06:09] Stanley V. McDaniel:  
-And the other one, though, that wants to take them because they've become curious as to whether or not there might be something there. So,
+And the other one, though, that wants to take them because they become curious as to whether or not there might be something there. So,
 
 [00:06:15] Art Bell:  
 What, Professor, is the best short version of the best evidence to go back and take the photos? In other words, that there is serious science at stake here.
@@ -461,7 +461,7 @@ Not reasonable at all. But surprising how often it happens. That's the interesti
 Well, everybody knows I'm strange, so there's no problem.
 
 [00:55:00] Douglas G. Richards:  
-And you're on national radio, and you can share them. And then some people may call in with them. But it's amazing that that often I would get calls from people who would say, you know, you're the first person I've ever told this. Then would relate to me a very common psychic experience because they figured no one would ever believe them, and I'd just go, well, great, yeah, that's a pretty common psychic experience.
+And you're on national radio, and you can share them. And then some people may call in with them. But it's amazing that that often I would get calls from people who would say, you know, you're the first person I've ever told this. Then would relate to me a very common psychic experience because they figured no one would ever believe them, and I just go, well, great, yeah, that's a pretty common psychic experience.
 
 [00:55:21] Art Bell:  
 Oh, you're right. I get exactly the same thing. Even people who finally come forward on the radio won't even tell their own family members, but once they hear somebody else say it happened, it's like they can't get on the air quick enough to say, "Yeah, it happened to me too."

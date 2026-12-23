@@ -1378,7 +1378,7 @@ Or again, I asked the same question I asked earlier, and that is that, how can y
 I do all the time. It is the one of the main ethical issues that I deal with in this profession, and it is the it is definitely a possibility, and that's why I hope that the people listening will not just listen to what we're just touching upon here, and will actually read my books and read them completely.
 
 [02:06:43] Art Bell:  
-Now, let me promo your book while we're at it. Your book is called
+Now, let me promote your book while we're at it. Your book is called
 
 [02:06:46] John Hogue:  
 "1000 for 2000: Startling Predictions for the New Millennium," and it's published by HarperSanFrancisco.
@@ -1417,7 +1417,7 @@ Yeah, but because there's so much myopia in this particular genre of prophecy, b
 I've got to sit here and wonder objectively and probably will cause trouble. But I mean, what if somebody else's prophet comes back first and they're right?
 
 [02:08:19] John Hogue:  
-Well, this is there's thirty and one chance of that. And I've listed them all, and I've also kind of leveled the playing field by sometimes I'll have their quotes, and they won't give you the bylines. So you just read the quote, and you wonder, oh, that sounds like a very beautiful statement, like a Buddha or Christ would say, and then you look at the little box and find out it's Adolf Hitler or something.
+Well, this is there's thirty and one chance of that. And I've listed them all, and I've also kind of leveled the playing field by sometimes I'll have their quotes, and I won't give you the bylines. So you just read the quote, and you wonder, oh, that sounds like a very beautiful statement, like a Buddha or Christ would say, and then you look at the little box and find out it's Adolf Hitler or something.
 
 [02:08:44] Art Bell:  
 Or what if the radical Shiite prophet comes back? You know what they think of us. What are we, the Great Satan, right? So we're the-

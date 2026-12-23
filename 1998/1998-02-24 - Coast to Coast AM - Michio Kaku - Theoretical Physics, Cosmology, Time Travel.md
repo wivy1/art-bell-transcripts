@@ -449,7 +449,7 @@ To orbit the sun, right?
 So we would have a lot of difficulty finding negative matter in the universe. However, once we have rocket ships that can then start to look what's out there, and we have huge replacements for the Hubble Space Telescope, which are coming, by the way, there's a replacement for the Hubble Space Telescope coming up in a few years.
 
 [00:35:42] Art Bell:  
-Can, by the way, can the Hubble Space Telescope? I really wanted to ask this. I read the book part to you here. Can it look to the edge of everything? Is there a place the Hubble Telescope can look where they can no longer see any stars?
+Can, by the way, can the Hubble Space Telescope? I've really wanted to ask this. I read the book part to you here. Can it look to the edge of everything? Is there a place the Hubble Telescope can look where they can no longer see any stars?
 
 [00:36:00] Michio Kaku:  
 The Hubble Space Telescope is almost at the point where you can look at the edge of the universe. The Hubble Space Telescope can look about a billion light years, a few billion light years into space.
@@ -1247,7 +1247,7 @@ No, I don't. Good thing you called me on a day that I don't teach. Otherwise, I'
 Oh, you are.
 
 [01:35:05] Michio Kaku:  
-Yeah. And I also I was getting tired of teaching elementary physics, so I put in for a new course called the Physics of Science Fiction, where I could talk about Star Wars and Independence Day, and talk about real science through the movies. So the course got approved, and I've been teaching it for many years, and it's a lot of fun because a lot of kids get to realize that physics is not boring. Physics could be fascinating. It's the universe. It's the cosmos. What could be more interesting than that?
+Yeah. And I also I was getting tired of teaching elementary physics, so I put in for a new course called the Physics of Science Fiction, where I could talk about Star Wars and Independence Day, and talk about real science through the movies. So the course got approved, and I've been teaching it for many years, and it's a lot of fun because a lot of kids get to realize that physics is not boring. Physics can be fascinating. It's the universe. It's the cosmos. What could be more interesting than that?
 
 [01:35:36] Art Bell:  
 Nothing that I know of, Doctor. It's always a pleasure to have you on the program. I really want to thank you for being here.

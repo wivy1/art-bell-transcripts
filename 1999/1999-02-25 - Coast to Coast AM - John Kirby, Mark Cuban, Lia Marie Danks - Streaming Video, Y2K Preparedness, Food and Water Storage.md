@@ -703,7 +703,7 @@ And they lump everybody into that label, and you know, the churches for years ha
 They are.
 
 [00:47:11] Lia Marie Danks:  
-I just heard this yesterday from a Mormon, and I studied with them actually recently because I figured I had a lot to learn, and turns out they're real experts at it. And if anyone has a friend who's a Mormon, go talk to them because they have experience in putting up for hard times. Because you never know when you're going to lose your job. There's going to be a flood. Something could happen.
+I just heard this yesterday from a Mormon, and I studied with him actually recently because I figured I had a lot to learn, and turns out they're real experts at it. And if anyone has a friend who's a Mormon, go talk to them because they have experience in putting up for hard times. Because you never know when you're going to lose your job. There's going to be a flood. Something could happen.
 
 [00:47:32] Art Bell:  
 So, in other words, a lot of the preparations that we might discuss tonight, a lot of the preparations, Lia, would do you well no matter what happens to you in life. If Y2K comes to a bunch of nothing,
@@ -3066,7 +3066,7 @@ About which way it's going to go?
 Yes.
 
 [02:36:26] Lia Marie Danks:  
-Well, I just think it's up to anybody that has any intimation of a problem to get the word out and not to worry about what people think about them because if I'm wrong, I'm more than willing to be wrong. I'm not attached to that at all, like you said, but I certainly don't want to look back and say I could or should have done something
+Well, I just think it's up to anybody that has any intimation of a problem to get the word out and not to worry about what people think about them because if I'm wrong, I'm more than willing to be wrong. I'm not attached to that at all, like you said, but I certainly don't want to look back and say I could have, should have done something
 
 [02:36:45] Art Bell:  
 And didn't,
