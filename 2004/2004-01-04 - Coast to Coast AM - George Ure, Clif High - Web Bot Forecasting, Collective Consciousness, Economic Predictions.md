@@ -197,7 +197,7 @@ Okay, I have no clue. Just it just came to me. But let me explain this other thi
 Yes. All right.
 
 [00:16:12] Caller 2 (Russ):  
-All right. This all and and I did speak to some people about this, but listening to the show for the past year, I started to realize that everything that I knew started to was started to be validated. You know, this black energy you're talking about, I knew about this
+All right. This all and and I did speak to some people about this, but listening to your show for the past year, I started to realize that everything that I knew started to was started to be validated. You know, this black energy you're talking about, I knew about this
 
 [00:16:29] Art Bell:  
 Dark energy, yes.
@@ -431,7 +431,7 @@ Hi.
 Hello.
 
 [00:29:12] Caller 7:  
-I just couldn't help chuckle and listen, comment on my in my own head when you were when you were saying things to people. I have a problem, and I need your help, and I need your listeners' help.
+I just couldn't help chuckle and listen and comment on my in my own head when you were when you were saying things to people. I have a problem, and I need your help, and I need your listeners' help.
 
 [00:29:26] Art Bell:  
 Listening.
