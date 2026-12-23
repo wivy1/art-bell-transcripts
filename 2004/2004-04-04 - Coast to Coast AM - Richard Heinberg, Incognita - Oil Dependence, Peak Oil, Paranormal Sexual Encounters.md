@@ -2045,7 +2045,7 @@ And that's the message in The Party's Over, right?
 Yeah,
 
 [02:49:42] Art Bell:  
-People can get this on Amazon, places like
+People can get this on Amazon, places like that?
 
 [02:49:44] Richard Heinberg:  
 Oh, absolutely, yeah. In the book, I try to inform the reader just how important oil is to our way of life, and give the scientific arguments for why oil is about to peak in production, and then discuss all the various alternatives from nuclear to solar and wind, and then just in the final chapter talk about the choices that people can make in their individual lives. By the way, we have

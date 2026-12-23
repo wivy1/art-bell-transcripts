@@ -176,7 +176,7 @@ The diameter of was nine feet, and what I did is I built a metal cover for the t
 Oh yeah, you'd be charged with a crime or something.
 
 [00:07:34] Mel Waters:  
-Well, well, yeah. I'm beginning to wonder now if they would have ever been heard from again if it had gone into it.
+Well, well, yeah. I begin to wonder now if they would have ever been heard from again if it had gone into it.
 
 [00:07:42] Art Bell:  
 I don't think so. You just hear a scream disappearing.
@@ -803,7 +803,7 @@ I had at the property. I had both civilian and military people that were there.
 Yeah, that would.
 
 [00:33:25] Mel Waters:  
-But I got to tell you something. I mean, you know, I was in the army many many years ago, and I you know I know what a green you know, uniform looks like, and you know and the fatigues and so forth. But I got to tell you something. When I'm thinking about it, there, I couldn't tell you which army they were.
+But I've got to tell you something. I mean, you know, I was in the army many many years ago, and I you know I know what a green you know, uniform looks like, and you know and the fatigues and so forth. But I've got to tell you something. When I'm thinking about it, there, I couldn't tell you which army they were.
 
 [00:33:43] Art Bell:  
 Which army?
@@ -944,7 +944,7 @@ Oh, oh, I'll tell you, it was great. I built some facilities out there in the ne
 Wombat rescue.
 
 [00:38:50] Mel Waters:  
-Yeah, yeah, they're native marsupials out there, kind of a good-sized critter out there, but a lot of them are becoming- were becoming endangered, and I can tell you this right now. The wombats now, and I do believe to some degree with the work that I'd done out there, they're making a comeback out there.
+Yeah, yeah, they're native marsupials out there, kind of a good-sized critter out there, but a lot of them are becoming- were becoming endangered, and I can tell you this right now. The wombats now, and I do believe to some degree with the work that I've done out there, they're making a comeback out there.
 
 [00:39:13] Art Bell:  
 Well, that's wonderful. They're making a comeback, but Mel, what the hell happened? In other words, here you were in Australia with all this money, and now you're back here and you've fallen on hard times.
