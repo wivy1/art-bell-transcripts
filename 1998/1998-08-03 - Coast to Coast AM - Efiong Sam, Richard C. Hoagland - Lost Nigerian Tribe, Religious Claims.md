@@ -584,7 +584,7 @@ Red garment. So, if you go there, what I'm telling you, you will see it for your
 Okay, I know that there are passages in the Bible about the second coming of our Lord, but how, what I guess I must ask you is how you why you believe that these passages refer to this man?
 
 [01:01:59] Efiong Sam:  
-Because he is first, I told you, is among his chosen people, and secondly, this tribe, you know, the Edomites and the Israelites, we know who we are, where we came from, the promise God made to our own great grandparents, our father Abraham Jacob, that when he comes back, he will be among us, and that's why he is among us, and we know him, we believe him. Any time he says something, he makes a pronouncement. So so so, it's going to happen. It's going to happen.
+Because he is first, I told you, is among his chosen people, and secondly, this tribe, you know, the Edomites and the Israelites, we know who we are, where we came from, the promise God made to our own great-great-great-grandparents, our father Abraham Jacob, that when he comes back, he will be among us, and that's why he is among us, and we know him, we believe him. Any time he says something, he makes a pronouncement. So so so, it's going to happen. It's going to happen.
 
 [01:02:32] Art Bell:  
 All right. So you are saying then, for maybe 70 years, or for how long, have these tribes known that this man is God?
@@ -596,7 +596,7 @@ Yes.
 How long?
 
 [01:02:45] Efiong Sam:  
-Oh, not even before our great grandparents. You know, I'm just I'm about 50 years of age.
+Oh, not even before our great-great-grandparents. You know, I'm just I'm about 50 years of age.
 
 [01:02:53] Art Bell:  
 Yes, sir.
@@ -614,7 +614,7 @@ Yes.
 Oh,
 
 [01:03:26] Efiong Sam:  
-Are what the you know this what I'm the message I'm just revealing to you is something that I don't know what to say, but is a most profound revelation that ever been made in the entire universe.
+Are what the you know this what I'm the message I'm just revealing to you is something that I don't know what to say, but it's a most profound revelation that ever been made in the entire universe.
 
 [01:03:44] Art Bell:  
 You told me that Israel, the nation of Israel, sent a delegation.
