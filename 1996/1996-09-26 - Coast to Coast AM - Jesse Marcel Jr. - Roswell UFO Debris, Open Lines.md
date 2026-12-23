@@ -2589,10 +2589,10 @@ Yeah, he was a friend of President Nixon, and he asked Nixon to see the bodies. 
 I cannot confirm it. I, you know, I heard the same rumor.
 
 [02:18:15] Caller 25 (Ed):  
-Yeah, well, that's something. But and also, you know, I'm interested in Nikola Tesla, and there was a city in Northern California named after Tesla, and I can't find too much information about. And I wonder if anybody out there might. I
+Yeah, well, that's something. But and also, you know, I'm interested in Nikola Tesla, and there was a city in Northern California named after Tesla, and I can't find too much information about. And I wonder if anybody out there might.
 
 [02:18:30] Art Bell:  
-Suppose that would be Tesla, California, right?
+I suppose that would be Tesla, California, right?
 
 [02:18:32] Caller 25 (Ed):  
 Yes, that's it. Was near Livermore, California.
@@ -2871,10 +2871,10 @@ Well, I thought I heard in Massachusetts or something.
 There. Really? I mean, here you go now, spreading new information. I haven't heard it was in New England. There's
 
 [02:28:44] Caller 28:  
-An article in Outside Magazine. I
+An article in Outside Magazine. I think.
 
 [02:28:48] Art Bell:  
-Think. Here we go. All right, sir. Thank you. All right, so the chupacabra now seen in New England. Tisk tisk, sir. Spreading rumors like that. East of the Rockies, you're on the air.
+Here we go. All right, sir. Thank you. All right, so the chupacabra now seen in New England. Tisk tisk, sir. Spreading rumors like that. East of the Rockies, you're on the air.
 
 [02:28:59] Art Bell:  
 Hi.

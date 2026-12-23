@@ -62,10 +62,10 @@ Well, you know, a couple of days of sleep deprivation, most of us can handle it.
 Right.
 
 [00:06:01] Charles T. Tart:  
-It seemed like less than a second. You know, my eyes would close and I'd be off in another world. Boom! Just like that, just like your experience. You know, that old dream process.
+It seemed like less than a second. You know, my eyes would close and I'd be off in another world. Boom! Just like that, just like your experience. You know, that old dream process at least would just create another world instantly.
 
-[00:06:10] Art Bell:  
-At least we just created another world instantly. Was that, in other words, I to the people that were watching me, I wasn't gone and I wasn't asleep. Now, was I having a conscious dream? Was my brain taking some kind of protective action? What's your best guess?
+[00:06:14] Art Bell:  
+Was that, in other words, I to the people that were watching me, I wasn't gone and I wasn't asleep. Now, was I having a conscious dream? Was my brain taking some kind of protective action? What's your best guess?
 
 [00:06:32] Charles T. Tart:  
 Well, you'll like this analogy, Art. When I've thought about what altered states of consciousness are, the best analogy I've come up with them is that our mind creates a virtual reality. The old bio computer in there is constantly creating a virtual reality, and we're in it right now, except it's heavily tied to what's coming in through our senses. So the virtual reality that we actually experience is a real good replica of the everyday world. Now you go to sleep and you have a dream. That same virtual reality process creates a world that seems real while you're in the dream, but it doesn't have to deal with sensory input. Now normally, you know, you have to go to sleep, you know, and it happens roughly every 90 minutes and so forth. But you get real fatigued like that. It can only take a second or two for your brain to go into a state where the virtual reality process creates a dream world instead of sinking in with the ordinary world.
