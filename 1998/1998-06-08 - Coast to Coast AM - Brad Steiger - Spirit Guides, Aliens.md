@@ -998,7 +998,7 @@ I would say just keep on with your book search because they should really not be
 Okay, and the second question is: Is the Wilhelm Reich Foundation in Maine still in existence? Do you know?
 
 [01:33:28] Brad Steiger:  
-Well, I was going to be my next suggestion. I'm again, you know, time goes so fast, but it's not that long that I did a seminar, which his daughter was present, and it was still functioning then, so I-I mean, I'll give a tentative yes.
+Well, that was going to be my next suggestion. I'm again, you know, time goes so fast, but it's not that long that I did a seminar, which his daughter was present, and it was still functioning then, so I-I mean, I'll give a tentative yes.
 
 [01:33:48] Caller 3 (Red):  
 Okay. Do you happen to have the address of that particular organization?

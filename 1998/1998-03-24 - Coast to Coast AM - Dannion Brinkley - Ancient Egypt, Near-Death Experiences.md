@@ -682,7 +682,7 @@ First of all, enjoy your show. Finally, there's a show that you have host. You'r
 Well, which would be one of your questions?
 
 [00:55:57] Caller 5:  
-Well, okay. My question is to some my own experience. I'm fascinated with stars. And sorry, don't you?
+Well, okay. My question is, just in my own experience. I'm fascinated with stars. And sorry, don't you?
 
 [00:56:04] Art Bell:  
 But no, ask us a specific question that you would ask a priest that that he handles.
