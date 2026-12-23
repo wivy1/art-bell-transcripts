@@ -353,7 +353,7 @@ Well, of course they do. I mean, when you write about, when we're sitting here w
 Yes, the one thing that Sherry will always insist is that we put in the cautions about we do not seek, we do not pray to, we do not worship. She's very firm about you know the biblical admonitions, and I find those same admonitions in all cultures. They are not unique to the Judeo-Christian. As a Native American shaman told me, if you summon a spirit, the spirit will want something in return. Okay, now that's not a guide. That's not an angel. That is.
 
 [00:33:20] Art Bell:  
-As a used car dealer.
+That's a used car dealer.
 
 [00:33:22] Brad Steiger:  
 Pardon me.
@@ -362,10 +362,10 @@ Pardon me.
 The used car dealer.
 
 [00:33:23] Brad Steiger:  
-Yeah.
+Yeah, who wants your soul in exchange.
 
-[00:33:24] Art Bell:  
-Who wants your soul in exchange? I want to tell you something and get your reaction to this. And I hope you didn't hear the show or hear about it, so I can get your reaction. I did a show with a guy not long ago that I just can't shake. His name was Matthew Alper, and he wrote a book called "The God Part of the Brain." The contention is really simple, Brad. It is that through the process of evolution, he believes in evolution, and it's possible to believe in evolution and creation simultaneously. I've always thought, right? But through the process of evolution, because we are mortal beings, and because our we live a very short time, and our greatest fear is death, that the brain, as a natural evolutionary function, developed what he calls the God part of the brain or the worship part of the brain,
+[00:33:27] Art Bell:  
+I want to tell you something and get your reaction to this. And I hope you didn't hear the show or hear about it, so I can get your reaction. I did a show with a guy not long ago that I just can't shake. His name was Matthew Alper, and he wrote a book called "The God Part of the Brain." The contention is really simple, Brad. It is that through the process of evolution, he believes in evolution, and it's possible to believe in evolution and creation simultaneously. I've always thought, right? But through the process of evolution, because we are mortal beings, and because our we live a very short time, and our greatest fear is death, that the brain, as a natural evolutionary function, developed what he calls the God part of the brain or the worship part of the brain,
 
 [00:34:22] Brad Steiger:  
 The God module,

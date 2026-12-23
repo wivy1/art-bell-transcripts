@@ -2879,10 +2879,10 @@ Me, right? And then, as an adult, I kept it up. So. Oh
 Right, with your radio.
 
 [02:37:55] Art Bell:  
-That's right. So I've been. I was a gypsy. I've only now settled down the last five years or so. It
+That's right. So I've been. I was a gypsy. I've only now settled down the last five years or so.
 
 [02:38:00] Caller 36 (Jeff):  
-Really shows in in his style. I tell you, your son's a big star.
+It really shows in in his style. I tell you, your son's a big star.
 
 [02:38:05] Jane Bell:  
 Thank you.
@@ -4246,10 +4246,10 @@ Hi, Mike.
 Hi. It's good to hear your mom's voice. Thank you. Howdy, Mrs. Bell. Howdy. I sent you, yeah. I sent the fax. I hope you got it the other day, and you must got a lot of them. Which one
 
 [03:17:29] Jane Bell:  
-Was that? Which one? It
+Was that? Which one?
 
 [03:17:30] Caller 58 (Mike):  
-Had a little smiling face on it, and I talked about how much Art's wife has been such a.
+It had a little smiling face on it, and I talked about how much Art's wife has been such a.
 
 [03:17:40] Jane Bell:  
 I remember. Yeah,

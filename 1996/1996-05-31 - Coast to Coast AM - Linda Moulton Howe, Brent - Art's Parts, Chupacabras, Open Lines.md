@@ -1985,10 +1985,10 @@ How are you tonight?
 Fine.
 
 [02:52:15] Caller 32 (Matt):  
-Great. That was really interesting earlier with Linda Moulton Howe. Strange stuff. Anyway, I wanted to part. Listen, I know you have an affinity for cute movie actresses. I
+Great. That was really interesting earlier with Linda Moulton Howe. Strange stuff. Anyway, I wanted to part. Listen, I know you have an affinity for cute movie actresses.
 
 [02:52:29] Art Bell:  
-Have an affinity, sir, for cute women. Period.
+I have an affinity, sir, for cute women. Period.
 
 [02:52:32] Caller 32 (Matt):  
 Have you Have you heard the actress Tamlyn Tomita?
