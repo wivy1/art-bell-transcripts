@@ -154,7 +154,7 @@ Okay, maybe that was it. And the other thing, just quick, is I still think the K
 You don't think that's been supplanted by the 9/11 thing?
 
 [00:24:10] Caller 5 (Phil):  
-I don't think so. When it gets down to the nitty gritty, I don't think that many people believe that our government. And let me tell you something. I hate the Bush administration, but I don't think that he. I do think he's a good American. I just don't believe in him. I don't think he. His administration.
+I don't think so. When it gets down to the nitty gritty, I don't think that many people believe that our government. And let me tell you something. I hate the Bush administration, but I don't think that he. I do think he's a good American. I just don't believe in him. I don't think he's doing, his administration.
 
 [00:24:30] Art Bell:  
 Actually, I'm with you like that. Yeah, I'm. I'm really with you. Thank you very much. I'm not particularly fond of President Bush, but I do not, for one second, and basically, I do think he's a good American, and I don't for one second think that our government did this to itself, as many do, as some sort of conspiracy, I suppose, among the those who run the great war machine, so we could turn out more bullets and bombs and make more people money to go after enemies that really don't exist. I think that that's kind of what supports that theory. Wildcard line, you're on the air.
