@@ -673,19 +673,19 @@ Well, what is a cult? It's got charismatic leadership, a strong dogma, strong re
 [01:38:27] Art Bell:  
 All right. Look, if I don't go to the phones, I'm going to be in trouble. So the ever persistent voice from Arizona, I think you're on the air with Stanton Friedman. Good, good evening.
 
-[01:38:39] Caller 1 (Fred):  
-Good evening. This is Fred from Phoenix,
+[01:38:39] Caller 1 (Fritz):  
+Good evening. This is Fritz from Phoenix, of course.
 
 [01:38:42] Art Bell:  
-Of course. I knew. I guessed that one right.
+I knew. I guessed that one right.
 
-[01:38:43] Caller 1 (Fred):  
+[01:38:43] Caller 1 (Fritz):  
 You sure did. Hi, Stanton.
 
 [01:38:46] Stanton Friedman:  
-Hi, Fred.
+Hi, Fritz.
 
-[01:38:47] Caller 1 (Fred):  
+[01:38:47] Caller 1 (Fritz):  
 Stanton, you're a researcher that is highly respected worldwide. Of course, that means everybody knows that you are. Means a lot. But even Stanton, you has to leap yet over a few hurdles. And believe I get, yes, Stan, honestly, and whenever I get a chance to talk to you like this radio program, of course the Billy Meier contact case comes up, and you a scientific defense shotguns me usually, or you make comments about it negative. Now I told you on numerous occasions that the Billy Meier case is not over yet, and that's recorded, and that the Pleiadian contact case phase two will sooner or later emerge. Well, phase two is now in full swing. That's known as the Miami contact case. Now, Stan, are you a scientist enough to face that?
 
 [01:39:39] Art Bell:  
