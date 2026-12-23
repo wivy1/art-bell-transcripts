@@ -2351,4 +2351,4 @@ Cheery, cheery. All right, doctor. Thank you so much. We'll do it again, my frie
 I'm looking forward to it.
 
 [02:35:48] Art Bell:  
-Good night, and from the high desert to the nation and the world, thank you for being here. Oh, don't forget, folks. Open lines tomorrow night. We're going to do something special. That's for sure. So be here or be whatever you don't want to be. Good night.
+Good night. And from the high desert to the nation and the world, thank you for being here. Oh, don't forget, folks, open lines tomorrow night. We're going to do something special. That's for sure. So be here or be whatever you don't want to be. Good night.
