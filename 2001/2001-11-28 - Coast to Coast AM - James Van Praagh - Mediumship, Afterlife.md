@@ -68,7 +68,7 @@ Nova Scotia.
 Yes, sir.
 
 [00:12:01] Caller 1:  
-Yeah. Anyhow, my cousin put me onto you because of things I've been saying. I was wondering if he had anything you could add to it. I've been seeing the same numbers. I know it sounds crazy, but seeing 11, 22, 33, 44, 55, 66, 77.
+Yeah. Anyhow, my cousin put me onto you because of things I've been saying. I was wondering if you had anything you could add to it. I've been seeing the same numbers. I know it sounds crazy, but seeing 11, 22, 33, 44, 55, 66, 77.
 
 [00:12:17] Art Bell:  
 Keep going.

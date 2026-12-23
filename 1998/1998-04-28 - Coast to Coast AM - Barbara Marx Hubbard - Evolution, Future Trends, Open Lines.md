@@ -560,7 +560,7 @@ Sure, but this would carry that message.
 It would. I mean, I'm a great supporter of the internet. I use it myself, and I want to tell your listeners that we have a website. It's www dot cocreation, one word, dot org, and you can put your projects in there that you think are helping the world move forward. And our goal, Art, is to just try to collect and be a search engine for what's working.
 
 [00:55:19] Art Bell:  
-All right. Well, I should tell you and my listeners that, and we have a gigantic website, Barbara, that we have a link up. And if they go to my website now and just go scroll down to your name. They will quickly be on your website or immediate. So I hope you can carry a lot of traffic.
+All right. Well, I should tell you and my listeners that, and we have a gigantic website, Barbara, that we have a link up. And if they go to my website now and just go scroll down to your name. They will quickly be on your website or immediately. So I hope you can carry a lot of traffic.
 
 [00:55:36] Barbara Marx Hubbard:  
 Yeah, thank you. Thank you, Art. Sure. You see, we also know that as you think, so you act, and as you act, so the world becomes. So it's very important that we think realistically what our positive options are, and that more and more of us are motivated to act on our own potential.
