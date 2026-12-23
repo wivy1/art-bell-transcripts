@@ -1052,7 +1052,7 @@ Hi.
 By the way, that caller who was talking about the blacksmith was making a joke about a Back to the Future movie, the final Back to the Future movie, where he went and he talked about having a train. He was yanking your chain.
 
 [02:13:53] Art Bell:  
-Yeah, well, they can't resist.
+Yeah, well, I can't resist.
 
 [02:13:54] Andrew D. Basiago:  
 I haven't seen it, so I can't comment.
