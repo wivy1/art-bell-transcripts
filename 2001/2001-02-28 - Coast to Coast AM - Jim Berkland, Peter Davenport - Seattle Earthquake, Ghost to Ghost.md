@@ -263,7 +263,7 @@ Well, I'm sure all the people listening in Seattle are real happy to hear this.
 Well, I should think to be forewarned is to be forearmed.
 
 [00:15:36] Art Bell (recording):  
-It is, it is. But I mean, if you have you know a house you paid a lot of money for and have a big mortgage on, and a job, and the kids are in school and you're really involved in your community. It's not necessarily something you want to hear, but fair enough.
+It is, it is. But I mean, if you have you know a house you've paid a lot of money for and have a big mortgage on, and a job, and the kids are in school and you're really involved in your community. It's not necessarily something you want to hear, but fair enough.
 
 [00:15:52] Caller 1 (Reba) (recording):  
 Oh, I believe that the kids will be out of school by the time this happens, or at least I hope so. I do hope so, and I hope people take it serious.
@@ -677,7 +677,7 @@ Yeah, and they- fortunately, they believed us, and then we sent them a cassette 
 Enough is enough, right?
 
 [00:39:33] Mark Schwab:  
-Well, yeah, I mean it was. I also they also paged me. That was the other thing when I got into the house when I checked in that Thursday. Five minutes after I had been there, my pager went off. 8888, and I didn't think anything of it. I figured somebody paged me a toll-free number, and I never got the rest of it. I called my boss, called a couple friends. Nobody had paged me, and I just disregarded it and moved on. After I hung up with Mike that day on the afternoon show, when Mary Ann had said, "They're here," and I had heard all the swishing, I hung up, went into the bedroom to pack up an overnight bag, and I got paged again, 8888. And I had talked to her later on. I said, "Can they do anything with a pager?" She said, "Yeah, they can use, you know, they can use the phone. It's easy for them to use the five and the eight button." So I'm like, "So is it?"
+Well, yeah, I mean it was. I also they also paged me. That was the other thing when I got into the house when I checked in that Thursday. Five minutes after I had been there, my pager went off. 8888, and I didn't think anything of it. I figured somebody paged me a toll-free number, and I never got the rest of it. I called my boss, called a couple friends. Nobody had paged me, and I just disregarded it and moved on. After I hung up with Mike that day on the afternoon show, when Mary Ann had said, "They're here," and I had heard all the swishing, I hung up, went into the bedroom to pack up an overnight bag, and I got paged again, 8888. And I had talked to her later on. I said, "Can they do anything with your pager?" She said, "Yeah, they can use, you know, they can use the phone. It's easy for them to use the five and the eight button." So I'm like, "So is it?"
 
 [00:40:21] Art Bell:  
 Well, Mark, as somebody who was is very level headed because you still are, and never believed in this kind of stuff, How do you feel now?
@@ -909,7 +909,7 @@ Pull you out of your body?
 Pull me out of my own body. Yes, that's correct. And it actually became a struggle for quite a while. It seemed like a long time, but I'm sure it was only just a few seconds. And I got the sense that this being was almost trying to get inside of me. I don't know if that's what it was. If it was just my imagination, I know it wasn't a dream. I know that for sure. And because as soon as I snapped back and kind of got right back into myself, I was awake right away. And that was by far the, even though things that happened physically in the house and things like that, that was by far the most dramatic experience.
 
 [01:17:11] Art Bell:  
-All right. Well, you and I guess then have no way to know that it was J.T. Walsh, but it was his house shortly after he passed away. So that's some story, my friend. I really appreciate you're telling us. I assume that house has now been sold.
+All right. Well, you and I guess then have no way to know that it was J.T. Walsh, but it was his house shortly after he passed away. So that's some story, my friend. I really appreciate your telling us. I assume that house has now been sold.
 
 [01:17:28] Caller 2 (Todd):  
 Yes, it has.
@@ -1803,7 +1803,7 @@ Good morning. I hope I can be as eloquent as your other speakers. It's kind of w
 Not monsters. I mean, you could think of them that way. What I said was, in the next hour, I wanted to get stories from people who saw what obviously is an evil entity. And to me, the scariest description of evil are these glowing red eyes that so many people have seen.
 
 [02:05:29] Caller 11 (Mark):  
-What happened to me? I was sleeping in a twin bed by myself, and I thought I was in a dream state, a lucid dream. I mean, because I could picture the bed and picture the wall; everything was as it was. And I noticed at the foot of the bed a figure, and the only way I can make out that it was a figure. The room was dark here. I mean, you know, night no night lights or anything. But and I've heard you mention this before, but honest to goodness, is is truth. The only reason I could I can make it out because it was blacker than-
+What happened to me? I was sleeping in a twin bed by myself, and I thought I was in a dream state, a lucid dream. I mean, because I could picture the bed and picture the wall; everything was as it was. And I noticed at the foot of the bed a figure, and the only way I could make out that it was a figure. The room was dark here. I mean, you know, night no night lights or anything. But and I've heard you mention this before, but honest to goodness, is is truth. The only reason I could I can make it out because it was blacker than-
 
 [02:06:20] Art Bell:  
 Black.
