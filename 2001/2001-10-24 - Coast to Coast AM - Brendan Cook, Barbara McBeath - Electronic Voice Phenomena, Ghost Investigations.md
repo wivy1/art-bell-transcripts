@@ -266,7 +266,7 @@ The outer realm.
 Yes, sir.
 
 [00:13:36] Caller 2 (Chris):  
-Which is almost what we need to look more to and forget about all this. What's going on Earth and start looking more out in space? Yeah, we're. Yeah, we're. What's going on?
+Which is almost what we need to look more to and forget about all this. What's going on Earth and start looking more out in space, seeing what's going on.
 
 [00:13:45] Art Bell:  
 The people in the middle are all consumed with the business of life, and they are...
@@ -482,7 +482,7 @@ It's been a while since I've seen her. And then, how about putting a picture of 
 We will do that.
 
 [00:26:24] Caller 8 (Jerry):  
-Okay, I'd appreciate it. Thanks very much.
+Okay, I'd appreciate it. Thank you very much.
 
 [00:26:25] Art Bell:  
 Consider it done, and for God's sakes, get a computer.
@@ -1946,10 +1946,10 @@ There's going to be a lot of activity.
 Yes, that you've got to.
 
 [01:44:46] Art Bell:  
-All right, then let me ask you this: After years, if you go to a place of you know really high activity, wherever it would be, a graveyard, your favorite graveyard, whatever, does the activity level as time goes on, in your opinion, lessen, or does it remain the same or even grow? I mean, what can you tell us?
+All right, then let me ask you this: After years, if you go to a place of you know really high activity, wherever it would be, a graveyard, your favorite graveyard, whatever, does the activity level as time goes on, in your opinion, lessen, or does it remain the same or even grow? I mean, what could you tell us?
 
 [01:45:14] Brendan Cook:  
-Well, for one, I don't know if they being ghosts, even have a concept of time. I wonder if they're just stuck in whatever time it was that they had passed on.
+Well, for one, I don't know if they, they being ghosts, even have a concept of time. I wonder if they're just stuck in whatever time it was that they had passed on.
 
 [01:45:29] Art Bell:  
 So, is your answer then that the activity, to the best of your knowledge, doesn't lessen, it remains the same?

@@ -259,7 +259,13 @@ About the guns. You know, if they try to take our guns away, I've never committe
 Right. Well, you and many others, sir, that's right. I know, and I don't think the American government is dumb enough to try to tell Americans to give up their guns. You might be able to get away with that in Australia. You might be able to get away with that in other more socialist countries, but not here. Not Americans. No way. Now I know that it's occurred in certain specific areas, New York City, for example, the San Francisco Bay Area, California, in general, some certain areas, but other than that, I think that any order for Americans to give up their guns would be met with walls of lead. First-time caller line, you're on the air. Hello.
 
 [00:36:21] Caller 9 (Courtney):  
-Yes. Hello, Art. Yes. Oh yeah. Thanks for taking my call. I'm Courtney in Mitchell, South Dakota, listening on 1490 KORN.
+Yes. Hello, Art.
+
+[00:36:22] Art Bell:  
+Yes.
+
+[00:36:23] Caller 9 (Courtney):  
+Oh yeah. Thanks for taking my call. I'm Courtney in Mitchell, South Dakota, listening on 1490 KORN.
 
 [00:36:30] Art Bell:  
 Happy to have you. What's up?
@@ -1110,7 +1116,7 @@ Good morning, fellas.
 Good morning.
 
 [02:24:21] Caller 13:  
-Yeah, I've had two of them. One, my first one was when I was about 15 years old. I was leaving my parents' farm, going to work, and there's a real steep hill about a quarter mile away from their farm. And I was putting along. I just listening was listening to a CD I just got, which is kind of ironic with the guest name as Moody Blues.
+Yeah, I've had two of them. One, my first one was when I was about 15 years old. I was leaving my parents' farm, going to work, and there's a real steep hill about a quarter mile away from their farm. And I was putting along. I just was listening to a CD I just got, which is kind of ironic with the guest name. That's Moody Blues.
 
 [02:24:43] Art Bell:  
 Yeah.
