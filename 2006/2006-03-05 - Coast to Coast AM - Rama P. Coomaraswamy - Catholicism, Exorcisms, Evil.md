@@ -2359,10 +2359,10 @@ Father, do you have any?
 Well, I certainly think that God loves him. I would have some question as to whether it's okay to be gay, but there's no doubt in my mind that God loves him.
 
 [02:26:38] Art Bell:  
-Half, half full there, caller. And I
+Half, half full there, caller.
 
 [02:26:42] Caller 30 (Jeff):  
-Wouldn't. You know, why would I choose to to be? I used to be married to a beautiful young woman. Why would I? And I gave it to God. And the thing is, I feel like you know, no matter who I would tell as a Christian, you know, that I gave to God this. You know, of course I want to go to heaven and be in the goodness and be with God and not separated from that merely to you know for sexual reasons, but it's not just a sexual reason. I believe that I am whole, complete, being honest with myself, and accepted by God to be gay. And I just and I reject evil, and I believe there is evil, and I know that I'm not evil, and that I reject evil, and that it's okay to be gay. And well,
+And I wouldn't. You know, why would I choose to to be? I used to be married to a beautiful young woman. Why would I? And I gave it to God. And the thing is, I feel like you know, no matter who I would tell as a Christian, you know, that I gave to God this. You know, of course I want to go to heaven and be in the goodness and be with God and not separated from that merely to you know for sexual reasons, but it's not just a sexual reason. I believe that I am whole, complete, being honest with myself, and accepted by God to be gay. And I just and I reject evil, and I believe there is evil, and I know that I'm not evil, and that I reject evil, and that it's okay to be gay. And well,
 
 [02:27:20] Rama P. Coomaraswamy:  
 All I can say is that God told us in Scripture, He said, "If you love me, you will obey my commandments." And He has rejected homosexual activity as acceptable.
