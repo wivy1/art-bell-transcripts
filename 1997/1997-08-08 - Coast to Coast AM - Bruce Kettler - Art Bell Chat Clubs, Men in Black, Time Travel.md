@@ -264,7 +264,7 @@ I can only assume so from the casebook of Men in Black and the author you had on
 Now wait a minute. I thought you just said you were a Man in Black.
 
 [00:26:30] Caller 3 (the auditor):  
-Yes, I am Men in Black, but I'm a human one, and they are not.
+Yes, I am a man in black, but I'm a human one, and they are not.
 
 [00:26:35] Art Bell:  
 So you are. Well, when you say you are the auditor.
@@ -402,7 +402,7 @@ I am calling you from a location that I cannot currently reveal tonight.
 We understand.
 
 [00:33:27] Caller 5:  
-Just hold on a minute. I got a machine here. I got a check.
+Just hold on a minute. I've got a machine here. I've got to check.
 
 [00:33:30] Art Bell:  
 All right.
@@ -594,7 +594,7 @@ Money is no object.
 Money is no object. Hasn't been for a very long time. All these taxpayers out here know that. All right then, hold on. We'll be back with a Man in Black.
 
 [00:41:33] Art Bell:  
-The first-time caller line, what normally is tonight, is being reserved for Men in Black, time travelers, and anybody out there building a time machine. It is a multi-purpose line, and we have on a line right now a Man in Black who says money is no object. He can hang on, so I may even let the audience grill him if he sounds good. We're going to get back to him in a moment. Well, I'll tell you can find anything on these phone lines? Even Men in Black. Anyway, I just got a fax. Art, here is the latest Koch fractal crop formation you mentioned. Photos should be on the Connector website soon. A number of other new formations as well, plus at least 38 new circles now in Holland as of 31 July. And that's from Paul Anderson, director of Circles Phenomenon Research in Canada. Paul, if you know anything about this is apparently an answer. The news I've got here, which references Peter Sorensen and Dr. Bruce Maccabee, is that we apparently have received an answer to a crop circle. This is something brand new. So anybody with definitive information, fax me your phone number, and I'll give you a call. My fax number is area code 702-727-8499. And this is absolutely fascinating. Can you imagine that, folks? We may have received an answer. In other words, we, I guess, created a crop circle, missing one piece or part, and there was an answer filling that in. That's absolutely incredible to contemplate, isn't it? But it does look as though it has occurred. So there you are. Let's see. What do I have to do? I know I've got something. I've got to do. Yes, I do. Here it is, and it's coming right up. And then we're going to get back to our man in black. And if I think he really sounds as good as he was sounding before the top of the hour, I may open the lines and let you ask him a question or two.
+The first-time caller line, what normally is tonight, is being reserved for Men in Black, time travelers, and anybody out there building a time machine. It is a multi-purpose line, and we have on a line right now a Man in Black who says money is no object. He can hang on, so I may even let the audience grill him if he sounds good. We're going to get back to him in a moment. Well, I'll tell you can find anything on these phone lines? Even Men in Black. Anyway, I just got a fax. Art, here is the latest Koch fractal crop formation you mentioned. Photos should be on the Connector website soon. A number of other new formations as well, plus at least 38 new circles now in Holland as of 31 July. And that's from Paul Anderson, director of Circles Phenomenon Research in Canada. Paul, if you know anything about this, this is apparently an answer. The news I've got here, which references Peter Sorensen and Dr. Bruce Maccabee, is that we apparently have received an answer to a crop circle. This is something brand new. So anybody with definitive information, fax me your phone number, and I'll give you a call. My fax number is area code 702-727-8499. And this is absolutely fascinating. Can you imagine that, folks? We may have received an answer. In other words, we, I guess, created a crop circle, missing one piece or part, and there was an answer filling that in. That's absolutely incredible to contemplate, isn't it? But it does look as though it has occurred. So there you are. Let's see. What do I have to do? I know I've got something. I've got to do. Yes, I do. Here it is, and it's coming right up. And then we're going to get back to our man in black. And if I think he really sounds as good as he was sounding before the top of the hour, I may open the lines and let you ask him a question or two.
 
 [00:44:18] Art Bell:  
 Back now to my man in black. Are you there?
@@ -1518,7 +1518,7 @@ I had a couple extra links because it wasn't quite long enough to. It was a litt
 Well, all right. What the fidget then is actually the device that allows this to occur, is that correct?
 
 [01:18:21] Caller 9:  
-Absolutely. It's the first cyclical process technology object that will not break, fail, or wear out in a given life.
+Absolutely. It's the first cyclical process technology object that will not break, fail, or wear out in a given lifetime.
 
 [01:18:27] Art Bell:  
 Fine. Then what is a hundred dollar fidget? I mean, I can now understand why a fidget would be basically inexpensive. Is your hundred dollar fidget gold plated or something or what?
@@ -1775,7 +1775,7 @@ I well, I didn't call on that line. I called on a different line.
 I see. Well, I You know there's nobody to hang up on you because I'm the only one here.
 
 [01:34:38] Caller 12 (Wotakashe):  
-Well, something must have been a the phone here. Then I'm I can't hardly hear you. But what I was trying to call about was 19.5 in the Book of Genesis.
+Well, there must have been the phone here then. I'm I can't hardly hear you. But what I was trying to call about was 19.5 in the Book of Genesis.
 
 [01:34:52] Art Bell:  
 Yes.
@@ -2093,7 +2093,7 @@ No, sir. No, where I met this guy was, well, like I said, the town I'm from. I w
 Well, listen, I take it you listen to WGST Planet Radio.
 
 [01:47:52] Caller 17:  
-Yes, I'm listening to it now. I got the radio turned down. But
+Yes, I'm listening to it now. I got my radio turned down. But
 
 [01:47:56] Art Bell:  
 All right, do me a big favor, will you?
@@ -2216,7 +2216,7 @@ You're a Men in Black.
 Yes.
 
 [01:52:00] Art Bell:  
-I'm shocked that I am getting so many Men in Black. Now I thought never would I get a Men in Black because they are so secretive, so many levels, no doubt above top secret, that we could never get one to call. And yet here you are.
+I'm shocked that I am getting so many Men in Black. Now I thought never would I get a man in black because they are so secretive, so many levels, no doubt above top secret, that we could never get one to call. And yet here you are.
 
 [01:52:15] Caller 19:  
 Here I am. Yes.
