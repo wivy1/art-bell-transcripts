@@ -1432,7 +1432,10 @@ Psychic mediums like Sylvia Browne and George Anderson. Yeah. You know, they're 
 That is a good question. Thank you, Mr. Templar.
 
 [01:19:50] James S. Templar:  
-You know, each person has to be investigated to see if they're. I haven't investigated those two people in particular. I don't have too much use for channels because you really don't know what you're bringing in or not. They just open themselves up and take anything into it. And I've never seen really any concrete information coming from any of these people. I frankly am suspicious of channels. Period.
+You know, each person has to be investigated to see if they're. I haven't investigated those two people in particular. I don't have too much use for channels because you really don't know what you're bringing in or not. They just open themselves up and take anything into it. And I've never seen really any concrete information coming from any of these people.
+
+[01:20:06] Art Bell:  
+I frankly am suspicious of channels. Period.
 
 [01:20:10] James S. Templar:  
 Yeah, I mean they feed you the same old mumbo jumbo that's been written for the last you know hundreds of years on spiritual belief systems. I don't really every time you ask them for you know this or that they can never come up with it.
