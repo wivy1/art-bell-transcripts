@@ -29,7 +29,7 @@ The possibility that global warming will trigger abrupt climate change is someth
 
 Well, I like this idea much better than another NASA-generated idea, which was, I thought, very risky. And they really thought about this. It was to find a very large rock, you know, a near Earth orbiting or Earth passing. I guess would be more appropriate. More appropriate way to put it, asteroid something big, and then move it a little bit so that it just grazes Earth enough to move Earth a little further away from the sun, which would also have a very you know cooling effect on the planet since we'd be farther away from the sun. And then, when a global warming reverses itself someday, they would take another rock, have it come close to the Earth, and move us back into the original orbit. Now you can imagine there's a you know slight room for error here, and any error in such a scheme would be catastrophic for everybody on Earth. So I didn't like that idea as much. This idea seems a little less risky, but anything that really toys with Mother Nature, like to you know eliminating, putting up a giant sunshade and eliminating two percent of the sunlight that would otherwise reach Earth, might have consequences that we haven't quite fully computed at this point.
 
-Let's take a call in this half hour. First-time caller line in Las Vegas, Richard, you're on the air.
+Let's take a call in this half hour. First-time caller line in Las Vegas. Richard, you're on the air.
 
 [00:17:39] Caller 1 (Richard):  
 Hello, Art.
@@ -113,7 +113,7 @@ They have done it.
 Yes, it's been done.
 
 [00:25:22] Caller 3 (Daniel):  
-That was just on my mind. Thank-
+That was just on my mind. Thanks.
 
 [00:25:24] Art Bell:  
 Oh, you're very welcome. Yes, to the very best of my knowledge, it has been done. They've seen where the lander was, that sort of thing. I think there have been additional pictures from some of the orbiting satellites that we put around the moon, that sort of thing. I'm not one of those who doubts for a second that we went to the moon. I'm somebody who is intensely curious about why we haven't gone back and why we haven't gone further. I really think there's more to that than meets the eye. Not only has the U.S. not done it, but nobody else has either. We've sent a lot of mechanical things to and past the moon and much further out, but have we actually sent men? No. Isn't that curious? Doesn't that spark your curiosity a little bit? Of course, everybody can say it's money, and it is very expensive to send men to the moon and back, or Mars, or whatever. But the fact that we did it so long ago now, and have never done it again, that is suspicious. East of the Rockies, Scott, you're on the air in Redding.
