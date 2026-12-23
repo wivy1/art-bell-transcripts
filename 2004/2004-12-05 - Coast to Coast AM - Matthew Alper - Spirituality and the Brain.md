@@ -1895,7 +1895,7 @@ Then certainly those things would be possible without a god. It would just be so
 The paranormal.
 
 [02:28:22] Matthew Alper:  
-Extend our powers beyond our physical reach.
+Extend our powers beyond
 
 [02:28:24] Art Bell:  
 Paranormal part of the brain.
