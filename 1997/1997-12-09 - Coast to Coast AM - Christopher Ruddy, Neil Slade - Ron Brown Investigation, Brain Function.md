@@ -653,7 +653,7 @@ All right. All right. All right. We're at the bottom of the hour. This is incred
 This is Coast to Coast AM with Art Bell.
 
 [00:57:07] Art Bell:  
-It sure is. Neil Slade is my guest. One of my favorite areas of examination, things that I know we can do, but I can't prove. The story I told you about myself is absolutely true. Now, what it was, I don't know. I think we've got the fellow who's about to tell us. You told us the story of the lady in Las Vegas who, for good reasons, goes and wins money at the casinos. They know that she's doing something. Now, casinos in Las Vegas watch for card counters.
+It sure is. Neil Slade is my guest. One of my favorite areas of examination, things that I know we can do, but I can't prove. The story I told you about myself is absolutely, unequivocally true. Now, what it was, I don't know. I think we've got the fellow who's about to tell us. You told us the story of the lady in Las Vegas who, for good reasons, goes and wins money at the casinos. They know that she's doing something. Now, casinos in Las Vegas watch for card counters.
 
 [00:57:43] Neil Slade:  
 Right.
@@ -2630,7 +2630,7 @@ I'd like to tell you that I'm really looking forward to your acquisition of a ne
 We're on the way.
 
 [03:07:36] Caller 20 (Haley):  
-Boy, trying to listen at the Philadelphia station is really hit and miss.
+Boy, trying to listen to that Philadelphia station is really hit and miss.
 
 [03:07:41] Art Bell:  
 Yeah, from Michigan, I can imagine it would be.
