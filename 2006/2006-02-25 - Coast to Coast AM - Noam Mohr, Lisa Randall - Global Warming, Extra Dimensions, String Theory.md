@@ -1178,7 +1178,7 @@ So, I mean, the way we can look at it is, can do some of these phenomena suggest
 Yes.
 
 [01:37:08] Lisa Randall:  
-And we already have a good idea of what the possibilities are if there are extra dimensions. So, I guess we can look at it at a case by case basis, and this is a little too abstract because we're just talking about everything, and I don't know which particular phenomena we're talking about. Doesn't matter. We can't actually predict what are the types of things that can happen if extra dimensions exist, and I don't know ways to match onto the particular type of things I've, at least so far, heard described.
+And we already have a good idea of what the possibilities are if there are extra dimensions. So, I guess we can look at it at a case by case basis, and this is a little too abstract because we're just talking about everything, and I don't know which particular phenomena we're talking about. Doesn't matter. We can actually predict what are the types of things that can happen if extra dimensions exist, and I don't know ways to match onto the particular type of things I've, at least so far, heard described.
 
 [01:37:36] Art Bell:  
 Well, instead of trying to describe any specific instance, let me just ask you: generally, can your vision of physics with other dimensions imagine that there could be any intermixture, intercommunication, or mixture between those dimensions?
