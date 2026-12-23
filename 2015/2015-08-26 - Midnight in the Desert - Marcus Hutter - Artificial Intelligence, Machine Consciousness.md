@@ -226,7 +226,7 @@ All right, professor, hold tight. We are at a-
 Problem of consciousness.
 
 [00:24:17] Art Bell:  
-Yes, it's not an easy problem. We are at a break point, professor. Sorry, we've got a break here, so hold tight.
+Yes, it's not an easy problem. We are at a break point, professor. Sorry, we've got a break here, so hold tight. This is Midnight in the Desert. Professor Hutter is my guest from Australia, and we'll be right back.
 
 [00:24:23] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft. Has Atlantis been discovered in the Bermuda Triangle? Scientists working off the coast of Cuba have verified via sonar that there are ancient ruins at the bottom of the ocean, about a mile in depth. Four large pyramids and other city-like structures have been detected, which may have a connection with the legend of Atlantis. Commonly known as the Cuban Subsea Complex, this discovery may lend support to the theory and speculations that Atlantis suffered from rising waters and eventually had its demise when the land sank into the Atlantic Ocean. A couple working with the Cuban government first reported on the discovery in 2001 and has since returned to the site for further investigation. Some symbols found on the structures were also found elsewhere in Cuba. It was estimated that it would have taken around 50,000 years for the structures to have sunk to its current depth. Large stone blocks and formations are clearly visible from the data, and a marine geologist stated that there are no known cultures at that time which had architectural capability to create such complicated formations.
@@ -1000,7 +1000,7 @@ I know, I know, I understand that, but this is just my point of view.
 No, no, even if the soul doesn't exist, I think I forgot your name. You have a point here, and it is most likely not that it is a little bit too naive to think that the programmer yeah does the final touch in sort of whether the system becomes benign or malicious. It's like sort of we build a knife right, and the knife can be used for something good or bad. And the factory, I mean, there are many scenarios, but one scenario is that the factory produces a rather neutral robot, and then it can be used for good or used for bad by the customer. It's less so. It's less likely that the company will design bad robots or good robots. That's sort of the good old fashioned AI approach, which probably will not succeed. The more modern machine learning approach will be that you create a blank baby, and then you raise this robot baby to become what you want it to be, and then of course you have to be careful that we raise it in an appropriate way.
 
 [01:51:10] Art Bell:  
-Okay, all right, ma'am, I've got to leave you. I'm sorry. Thank you for the question, though. Professor Marcus Hutter is my guest, world class AI. He's coming to us from Australia, and we're discussing a lot of aspects of this very very interesting stuff. Professor, you know what a torrent is, right? In the world of downloading?
+Okay, all right, ma'am, I've got to leave you. I'm sorry. Thank you for the question, Zoe. It's good. Professor Marcus Hutter is my guest, world class AI. He's coming to us from Australia, and we're discussing a lot of aspects of this very very interesting stuff. Professor, you know what a torrent is, right? In the world of downloading?
 
 [01:51:31] Marcus Hutter:  
 Yeah.
