@@ -970,7 +970,7 @@ I'm from Clydebank in Scotland.
 In Scotland, all right.
 
 [01:02:24] Caller 16 (Artie):  
-Yeah, it's brilliant to speak to you, sir. I've been listening to you for a long, long time, and I'm listening on the internet at just about six o'clock in the morning here.
+Yeah, it's brilliant to speak to you, sir. I've been listening to you for a long, long time, and I'm listening on the internet. Just about six o'clock in the morning here.
 
 [01:02:34] Art Bell:  
 Yeah, probably sitting there with coffee or tea or something, right?
@@ -2263,7 +2263,7 @@ You know, I really wish I hadn't had that mom call. That's going to be with me a
 Okay, hi, Art. Okay, so.
 
 [02:05:05] Art Bell:  
-You were on the air, right?
+You were on air, right?
 
 [02:05:08] Caller 32 (George):  
 Yes.

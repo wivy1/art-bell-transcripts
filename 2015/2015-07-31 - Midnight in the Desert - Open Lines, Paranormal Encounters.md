@@ -2524,7 +2524,7 @@ It's a blue ball with a blue ball and it had kind and it's going straight down. 
 So you had two blue balls.
 
 [02:08:22] Caller 22 (Scott):  
-Yeah, they were all in the- it was one thing, but it was look. You saw the outer and it had like an inner center.
+Yeah, they were all in this. It was one thing, but it was look. You saw the outer and it had like an inner center.
 
 [02:08:29] Art Bell:  
 Yes. Okay. Yes.
@@ -2888,7 +2888,7 @@ Okay. Well, let's see. My story is when I, back when I was in, back when I was i
 Only a woman would remember the fashion statement made by the entity. But go ahead.
 
 [02:28:48] Caller 26:  
-Yeah, I know, right? Yeah. But I remembered exactly what she looked like. I know that she had dark hair and she had it up in a bun, and I you know I didn't mention anything about it to my other roommates at the time because I was like, well, they're not going to believe me. You know, I look over and I see this like strange woman standing over my bed.
+Yeah, I know, right? Yeah. But I remember exactly what she looked like. I know that she had dark hair and she had it up in a bun, and I you know I didn't mention anything about it to my other roommates at the time because I was like, well, they're not going to believe me. You know, I look over and I see this like strange woman standing over my bed.
 
 [02:29:08] Art Bell:  
 Sure.
