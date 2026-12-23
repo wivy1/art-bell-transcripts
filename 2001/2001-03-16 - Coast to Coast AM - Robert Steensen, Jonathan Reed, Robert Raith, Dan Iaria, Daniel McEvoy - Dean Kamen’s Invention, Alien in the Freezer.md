@@ -1622,7 +1622,7 @@ Okay, well MUFON somehow in San Diego I remember got involved in this.
 Yeah, one of the MUFON members in San Diego eventually did some supportive work for him.
 
 [02:20:15] Art Bell:  
-All right, anyway, he called these places.
+All right, so anyway, he called these places.
 
 [02:20:18] Jonathan Reed:  
 Called these agencies and said, "What if I found something? What would I do about it? Where would I go? Who would I talk to?"
@@ -2312,7 +2312,7 @@ And so, how did you do it, and what did you find?
 Well, what we did was, I interviewed. I spent many hours with Dr. Reed, interviewing him personally, cross-examining aspects of the story, constantly questioning him in a variety of settings and times, and he's always been consistent and has always answered questions forthrightly.
 
 [03:12:25] Art Bell:  
-Well, I also noticed that he's always been consistent in the way he's described it on this program. No doubt about that, and we really pressed him pretty hard.
+Well, I also noticed that he's always been consistent in the way he's described it on this program. No doubt about that, and we've really pressed him pretty hard.
 
 [03:12:33] Daniel McEvoy:  
 Yes. The next step was to try and interview people who could substantiate his background, and I was most interested in finding someone who could verify his educational credentials, and after hundreds of hours of getting to know Dr. Reed and Robert, they gave me the name of a professor who had taught Jonathan at UCLA. And in June of this year, I was able to conduct an interview at the professor's home. He, in fact, remembered Dr. Reed. We he remembers him in one of his classes. He was able to pull out a grade book that had Jonathan Reed's name in it. The grade he received in the class is a 3.0.
