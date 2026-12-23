@@ -597,7 +597,7 @@ Lay into it.
 Hard questions. Now, you've got actually written here that there's past the evidence that we've talked about. There's even a higher standard of proof that meets your words legal and scientific standards.
 
 [00:57:09] Michael Horn:  
-Yes, correct.
+That's correct.
 
 [00:57:10] Art Bell:  
 Explain.
@@ -1876,7 +1876,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 It is. Every now and then I scan my email, you know, sort of looking at what the reaction of the audience is like and all the rest of it. Ha! I kind of like the guy who told me to go to hell. This is left-wing propaganda. I'm turning it off right now. Said go to hell. And then he sent 15 more emails after that about every single word that was said. Oh well, Michael Horn is my guest, and we're talking about the Billy Meier case, an extremely controversial. And as of tonight, perhaps with some of this information, even much now more controversial story, whether you believe it or not, that's up to you. We are but the messenger. Well, Michael, you've made a very impassioned case for Billy Meier, and so I feel like I should give you a chance to hawk your wares. And your wares are a DVD, right?
 
 [02:34:13] Michael Horn:  
-Yes, and the new book will be out. This is what I wanted to say to your listeners about that. There's two books coming out. One is the softcover copy, and one is the hardcover on. And Still They Fly. It will.
+Yes, and the new book will be out. This is what I wanted to say to your listeners about that. There's two books coming out. One is a softcover copy, and one is the hardcover on. And Still They Fly. It will.
 
 [02:34:26] Art Bell:  
 All right, you're going to have to speak up. All of a sudden, you got weak.
@@ -1951,7 +1951,7 @@ You're about to go see Billy, right?
 I'm going to ask him. You know, I'll see what they've got. You know, if you talk to,
 
 [02:38:44] Art Bell:  
-I mean, make a list of things that you want to ask about. I mean, being the official American spokesperson is a very large responsibility, and he should understand that there are many considering his story in this country when you listen to a program like this, and you need as much evidence as he's willing to give.
+I mean, make a list of things that you want to ask about. I mean, being the official American spokesperson is a very large responsibility, and he should understand that that there are many considering his story in this country when you listen to a program like this, and you need as much evidence as he's willing to give.
 
 [02:39:03] Michael Horn:  
 As he's willing to give or can give is still

@@ -2351,7 +2351,7 @@ I think the lady that died in there was telling us, "Don't do it."
 At least I had a laugh tonight. Thank you so very, very much for that story. My goodness, folks! All right, let's go back over here and say, Barbara, you're back on the air again. That was quite a story, wasn't it?
 
 [02:23:14] Barbara McBeath:  
-That's great.
+That was great.
 
 [02:23:15] Art Bell:  
 Okay, we're way short on time. I'm determined to get to the last two, so let's do it. Number twenty-three.
