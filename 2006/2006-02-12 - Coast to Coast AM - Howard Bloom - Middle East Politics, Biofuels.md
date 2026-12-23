@@ -162,7 +162,10 @@ All right, I'm looking forward to hearing from you about how you do with it. All
 Fantastic, Art.
 
 [00:23:47] Art Bell:  
-Take care, buddy. Yeah. So you can if you wish take a leap and order these things that are not ready for American distribution directly from Japan. But with it comes an instruction manual in Japanese, and so I'm trying to restrain myself. I'm always, you know, I've always been out there on the edge of whatever technology is around. I've always been a, you know, a high quality video fan, so I'm very much into it. And Blu-ray, hurry up. East of the Rockies, you're on the air. Hello,
+Take care, buddy. Yeah. So you can if you wish take a leap and order these things that are not ready for American distribution directly from Japan. But with it comes an instruction manual in Japanese, and so I'm trying to restrain myself. I'm always, you know, I've always been out there on the edge of whatever technology is around. I've always been a, you know, a high quality video fan, so I'm very much into it. And Blu-ray, hurry up. East of the Rockies, you're on the air.
+
+[00:24:23] Caller 3 (Joe):  
+Hello.
 
 [00:24:24] Caller 3 (Joe):  
 Hello, this is Joe from Illinois.
@@ -366,10 +369,10 @@ Nor am I.
 But I just wanted to go ahead and give a report of that, and I'm not sure if anybody else went ahead in the Charlotte area actually noticed what was going on in the uptown area.
 
 [00:31:22] Art Bell:  
-All right. Well, let's ask anybody else in Charlotte notice guys in suits with earpieces, sort of wandering around in the middle of Charlotte for who knows what reason. Interesting. Wildcard line, you're on the air. Hello.
+All right. Well, let's ask anybody else in Charlotte notice guys in suits with earpieces, sort of wandering around in the middle of Charlotte for who knows what reason. Interesting. Wildcard line, you're on the air.
 
 [00:31:39] Caller 7 (George):  
-Hi, Art.
+Hello. Hi, Art.
 
 [00:31:40] Art Bell:  
 Hello.
@@ -2218,10 +2221,10 @@ Mm-hmm.
 Is a man whose spirit is going to live on for a long time to come. And Osama has established that mark on history. And again, this is a 1,400-year-long global war, world war, and the one religious system that is set up for global governance and has been from the very beginning is Islam. I'll leave that dangling without explaining it because we're-
 
 [02:16:32] Art Bell:  
-Short on time. Wildcard line, you're on the air with Howard Bloom. Hi.
+Short on time. Wildcard line, you're on the air with Howard Bloom.
 
 [02:16:35] Caller 14 (Vince):  
-Good morning, Art and Howard.
+Hi. Good morning, Art and Howard.
 
 [02:16:37] Art Bell:  
 Yes.
