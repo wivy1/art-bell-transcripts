@@ -697,7 +697,7 @@ And one photograph does not convince me, especially since you see things like th
 I certainly agree with you, but there are many people who are saying that NASA, for some reason, seems very disinclined, almost amazingly disinclined, to want to go back and rephotograph it at all.
 
 [01:03:01] Harold Levison:  
-It's in the plan to rephotograph. I think NASA really needs to. Right, I'm not a representative of NASA in any way. Right, so you have to take that into account when I'm going to say they have a very fine line they need to balance. Right, that they have to give the impression, which and it's a true impression that their interest is the scientific interest.
+It's in the plan to rephotograph. I think NASA really needs to. Right, I'm not a representative of NASA in any way. Right, so you have to take that into account what I'm going to say. They have a very fine line they need to balance. Right, that they have to give the impression, which and it's a true impression that their interest is the scientific interest.
 
 [01:03:26] Art Bell:  
 Right.
@@ -1624,7 +1624,7 @@ There's no thick atmosphere on Europa. Remember, the Earth has got such a nice, 
 Right.
 
 [02:10:18] Harold Levison:  
-That's holding on the light in the Moon, for example. If you get in the shadow of the Moon, it's very cold.
+That's holding the light in. The Moon, for example, if you get in the shadow of the Moon, it's very cold.
 
 [02:10:23] Art Bell:  
 Doctor, stop for a second. We're at the end of this hour now. If you've got another hour to give me, I'll sure hold you. If you want to get to bed, I sure understand.
@@ -1936,7 +1936,7 @@ I understand.
 Uh huh. I have you pushed a button a while ago when you mentioned a creator? I noticed that they haven't been mentioned during the whole program. It's been very interesting, but I'm wondering if the doctor is familiar with Sir Fred Hoyle in England, the astronomer. You know that he has studied the laws of probabilities, and the I think the last statistic I read was the probability of any form of well, a protein molecule. As a matter of fact, this is just a molecule arising by chance is 10 to the power of 249, which is a tremendous number. And if you negate creation, a creator altogether. Then I don't see how you can have any answers to anything.
 
 [02:37:00] Art Bell:  
-No, I'm surprised we didn't get this one a long time ago.
+Well, I'm surprised we didn't get this one a long time ago.
 
 [02:37:03] Harold Levison:  
 Me too, actually.
