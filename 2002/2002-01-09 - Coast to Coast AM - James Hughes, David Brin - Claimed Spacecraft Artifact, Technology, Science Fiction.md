@@ -628,10 +628,10 @@ No, I'm not. I I no, I have. I'm not independent. No, no, I'm not.
 No. So, but this would so this would be a a sudden change in your lifestyle.
 
 [00:31:29] James Hughes:  
-Oh yes, but I I think up ideas a lot of ideas and could help the country. I
+Oh yes, but I I think up ideas a lot of ideas and could help the country. I believe.
 
 [00:31:40] Art Bell:  
-Believe. Well, you say in the ad bringing you know to bring America back to its greatness. So, you think that America should have anti gravity technology?
+Well, you say in the ad bringing you know to bring America back to its greatness. So, you think that America should have anti gravity technology?
 
 [00:31:50] James Hughes:  
 I think that we should invent it. We represent all of mankind. We have always done that, and I think that
