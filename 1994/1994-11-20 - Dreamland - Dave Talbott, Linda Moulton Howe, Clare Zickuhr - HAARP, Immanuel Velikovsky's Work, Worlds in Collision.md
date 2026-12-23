@@ -910,7 +910,7 @@ All right.
 [01:24:47] Dave Talbott:  
 Well, the twelve signs of the zodiac, I personally believe, are late, sir. But the astronomical or celestial origins of the the great myths of the world, I have no doubt of that.
 
-The first expressions of the religions were intimately tied to these great mythical traditions. The religions were entirely cosmic in their original orientations, and I mentioned earlier the the myth of the original superior sun god. And those religions venerated or worshipped that ancient celestial power around the world. There really is no question on that, and I'd be happy to talk further on that if there's specific questions that anybody has in that area.
+The first expressions of the religions were intimately tied to these great mythical traditions. The religions were entirely cosmic in their original orientations, and I mentioned earlier the the myth of the original superior sun god. And those religions venerated or worshipped that ancient celestial power around the world. There really is no question on that, and I'd be happy to talk further on that if there's any specific questions that anybody has in that area.
 
 [01:25:33] Art Bell:  
 Well, what would be the best example you could give us of of that tracing some of the modern religions?
@@ -1146,7 +1146,7 @@ Oh sure, hold on.
 About primitive religions. Okay. Yes, go ahead now.
 
 [01:46:28] Caller 18:  
-I was curious that he made a statement saying that primitive religions, and he cited Egyptian solar religions, saying that they were merely based on astronomical phenomena or myths associated with astronomical phenomena. And yet, in my studies, I've been taught that primitive religions really are based on the worship of nature or anthropomorphic. Yeah,
+I was curious that he had made a statement saying that primitive religions, and he cited Egyptian solar religions, saying that they were merely based on astronomical phenomena or myths associated with astronomical phenomena. And yet, in my studies, I've been taught that primitive religions really are based on the worship of nature or anthropomorphic. Yeah,
 
 [01:46:50] Dave Talbott:  
 We we have to distinguish here between primitive religions in the sense that I was using it and in the sense that you use it. You mean like modern primitive tribes and so on?
