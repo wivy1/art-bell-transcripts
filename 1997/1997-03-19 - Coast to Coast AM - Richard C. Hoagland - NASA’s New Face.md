@@ -2357,7 +2357,7 @@ You should make some good reading.
 Well, it's a hell of a read. Yeah. But what's really important is that the numbers and the correspondences to the physics and the history we have begun to figure out seem to be there. And what this history does is to make critically important the spot of land on which was ultimately built and established Helsinki. And it basically says that those people in Finland and in the Nordic lands of which my own ancestry comes from Sweden were the survivors of the catastrophe that wiped out most of the rest of the world, and from which the rebuilding came forth, including expeditions to Egypt and the construction of the time capsules we think of as the pyramids on the Giza plateau, and the cross-correlation of the ethnography and the amount of scholarship that is now being brought to this is the only reason I'm even mentioning it, because it's beginning to tie together. Now let me propose to you the following idea.
 
 [03:04:44] Art Bell:  
-All right, and then please, you've given them so much to chew on, Richard. Let them ask a few questions.
+All right, and then please, you've given them so much to chew on, Richard. Let him ask a few questions.
 
 [03:04:50] Richard C. Hoagland:  
 Well, these are the final connecting threads.
@@ -2675,7 +2675,7 @@ Only one person can talk at a time, sir.
 I just... my question was that planet that blew up or is that disintegrated? Potentially blew up.
 
 [03:19:05] Richard C. Hoagland:  
-Well, this is a model. It's not a fact. Yeah.
+Well, this is a model. It's not a fact yet.
 
 [03:19:08] Caller 2:  
 It's supposed to be Omega. Am I right?
@@ -2759,7 +2759,7 @@ And you have to get the tape and listen to it again carefully.
 Right. Right. I'm just kind of curious where we're going with all this.
 
 [03:21:35] Richard C. Hoagland:  
-We're trying to figure it out. I don't know where we're going. All right. Remember, science is not a prescription. It's a process. When I started 15 years ago, I hadn't a clue I'd be sitting here tonight discussing this at the level that we're discussing it. I don't know what we're going to find out tomorrow. I have a meeting on the weekend relating to Egypt. I have clues to what's going to happen there. The point is that if you get your process down, if you have your checks in, whatever comes at you, you know, you can handle because you've got a way of testing whether it's real or it's not real. But you got to have a process.
+We're trying to figure it out. I don't know where we're going. All right. Remember, science is not a prescription. It's a process. When I started 15 years ago, I hadn't a clue I'd be sitting here tonight discussing this at the level that we're discussing it. I don't know what we're going to find out tomorrow. I have a meeting on the weekend relating to Egypt. I have a clue as to what's going to happen there. The point is that if you get your process down, if you have your checks in, whatever comes at you, you know, you can handle because you've got a way of testing whether it's real or it's not real. But you got to have a process.
 
 [03:22:13] Caller 4 (Kerry):  
 Fair enough.
