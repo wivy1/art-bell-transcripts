@@ -225,10 +225,10 @@ No, I know. We'll get to it. Joe in Delaware wants to know if you have had any v
 I think part of the terrorism that I saw was the fires that were going to be started by arson by a group of individuals, not just the crazies that are out there that normally start arsons, but I had a group of individuals that I felt were planning arson fires that were in more than one state, and that was the only thing I had picked up about that. But what I did pick up, and I don't know if this is a terrorism plot or not, but there's going to be riots this summer. Now it's not a done deal yet, but I felt that there's going to be civil unrest started in major cities, and it would be this summer, and something was going to set it off. But it could be stopped. I mean, it's not a done deal yet, but it's a planning stage.
 
 [00:23:46] Art Bell:  
-Do you have any clue? Now
+Do you have any clue?
 
 [00:23:48] Evelyn Paglini:  
-I thought it was major cities, Chicago, L.A. Major, major riots were going to be started by something, and it was in the heat of the summer. And I said, I don't know if it's the heat that's also causing it, but something triggers it, and what I was hoping for that I would get enough knowledge ahead of time so I could figure out what would be the trigger and maybe stop it.
+No, I thought it was major cities, Chicago, L.A. Major, major riots were going to be started by something, and it was in the heat of the summer. And I said, I don't know if it's the heat that's also causing it, but something triggers it, and what I was hoping for that I would get enough knowledge ahead of time so I could figure out what would be the trigger and maybe stop it.
 
 [00:24:11] Art Bell:  
 Stop it. Yeah. Is time, Evelyn, able to be manipulated that way? Are you convinced?
