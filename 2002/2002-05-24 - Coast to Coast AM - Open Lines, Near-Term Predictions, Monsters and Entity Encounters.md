@@ -2305,7 +2305,7 @@ Yeah, and but he would never do anything to me. I mean, he tried to push me out 
 How did you handle all of that information?
 
 [02:34:05] Caller 22:  
-Well, I kind of thought it was kind of humorous at first because I'd already, you know, experienced a lot of pranks and stuff that George, you know, had done pretty much my whole life. You know, messing with lights and doors, and you know, pushing people around and whatnot. But you know, the pinning people down, I was kind of, you know, standoffish about it.
+Well, I kind of thought it was kind of humorous at first because I'd already, you know, experienced all the pranks and stuff that George, you know, had done pretty much my whole life. You know, messing with lights and doors, and you know, pushing people around and whatnot. But you know, the pinning people down, I was kind of, you know, standoffish about it.
 
 [02:34:26] Art Bell:  
 Yeah, that moves off into kind of a different category, huh?

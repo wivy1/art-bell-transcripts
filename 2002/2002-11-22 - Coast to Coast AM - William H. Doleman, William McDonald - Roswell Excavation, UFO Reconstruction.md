@@ -1151,7 +1151,7 @@ Mesa, Arizona. All right. How in the world, Bill, can you promise to take us on 
 It's actually a process of compositing of witness testimony, and I have to give credit to where credit is due. Kevin Randle and Don Schmitt, back when they were still partners before the big fallout, when they were writing the book together, allowed me to interview their witnesses to work the case from the inside out. In other words, they, Stan Friedman, Karl Pflock, Cliff Stone, and Kent Jeffrey were all working the case from the point of view of the witnesses, their backgrounds, the veracity of their statements, you know, the whole thing. Right. But nobody had focused on the spacecraft and the bodies, with the exception of Len Stringfield. Nobody had done that. More importantly, nobody had surveyed all the witnesses that were still alive and able to talk to see if their descriptions of the vehicles that they claimed to see and their descriptions of the bodies, whether they would match or whether they would be in conflict.
 
 [01:34:22] Art Bell:  
-Now you told me earlier that you only saw the first I don't know three quarters of the program because you had to do some work. In fact, I'm yanking you out of your normal work assignment tonight to be here, right?
+Now you told me earlier that you only saw the first I don't know three quarters of the program because you had to do some work. In fact, I'm yanking you out of your normal work time tonight to be here, right?
 
 [01:34:33] William McDonald:  
 Oh yeah, I got yanked right off the job.
@@ -2027,7 +2027,7 @@ One more thing to run by you. I also interviewed another man. He's rather contro
 My research supports Bob Lazar. I have no arguments or problems with anything that he said.
 
 [02:38:01] Art Bell:  
-His story has always remained excruciatingly the same. You know, a lot of guests you give them the opportunity and they will come back and have another appearance and they'll enlarge their story in some way, or new details will emerge that have not previously. But with Bob, I've interviewed him a number of times. It never changes. It's never embellished. It's always the same, and it's very precise.
+His story has always remained excruciatingly the same. You know, a lot of guys you give them the opportunity and they will come back and have another appearance and they'll enlarge their story in some way, or new details will emerge that have not previously. But with Bob, I've interviewed him a number of times. It never changes. It's never embellished. It's always the same, and it's very precise.
 
 [02:38:28] William McDonald:  
 Agreed. Absolutely. He's a good person. I just wish I had the pleasure to meet him.

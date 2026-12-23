@@ -560,7 +560,7 @@ You can't do it. You can't watch.
 They don't. They don't move me. I mean, I don't find anything you know exciting about them. But
 
 [00:30:49] Art Bell:  
-Well, that's what a lot of people said about your shows, though.
+Well, that's what a lot of people said about your show, though.
 
 [00:30:52] Chuck Barris:  
 Oh yeah.
@@ -953,7 +953,7 @@ We always sent chaperone, and then on many occasions,
 That there must be a lot of stories with that alone.
 
 [00:57:06] Chuck Barris:  
-Oh, there was there were a couple of books the kids wrote. I mean, yeah, there were plenty of stories about that alone. But I was I'd catch a trip now and then. You know, I'd go chaperone a trip to Pamplona and watch the bulls run. You know, or go off to here or go off to there.
+Oh, there was there were a couple of books the kids wrote. I mean, yeah, there were plenty of stories about that alone. But I was I'd catch a trip now and then. You know, I go chaperone a trip to Pamplona and watch the bulls run. You know, or go off to here or go off to there.
 
 [00:57:24] Art Bell:  
 Go off to here or there,

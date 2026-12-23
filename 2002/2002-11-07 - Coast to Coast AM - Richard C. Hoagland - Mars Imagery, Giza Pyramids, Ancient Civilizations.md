@@ -2965,7 +2965,7 @@ That's part of why I think I got the phone call, and the other. Let me go back t
 Sure,
 
 [02:22:30] Richard C. Hoagland:  
-Because the reason I keep coming on and doing your show, besides you know you're a hell of a nice guy, is that there's a lot of people out there who really deserve to know what's going on, who we are, where we've come from, and I'm frankly very mad and upset that this keeps being hidden from them, and they keep being lied to and whippersnapped and snookered in every fashion possible down to something as stupid as when a picture was taken. I mean, aren't you a little tired of it?
+Because the reason I keep coming on and doing your show, besides you know you're a hell of a nice guy, is that there's a lot of people out there who really deserve to know what's going on, who we are, where we come from, and I'm frankly very mad and upset that this keeps being hidden from them, and they keep being lied to and whippersnapped and snookered in every fashion possible down to something as stupid as when a picture was taken. I mean, aren't you a little tired of it?
 
 [02:23:00] Art Bell:  
 Yes, if in fact it really is motivated by hiding everything we just talked about. It of course.

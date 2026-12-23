@@ -353,7 +353,7 @@ It sounds like he's going to die.
 Because they said in the commercial it's going to be live, except on the West Coast.
 
 [00:37:01] Art Bell:  
-Live. You mean the videos are going to be live, or the transmission will be live?
+Live. You mean the video is going to be live, or the transmission will be live?
 
 [00:37:07] Caller 2 (Maureen):  
 Yeah.

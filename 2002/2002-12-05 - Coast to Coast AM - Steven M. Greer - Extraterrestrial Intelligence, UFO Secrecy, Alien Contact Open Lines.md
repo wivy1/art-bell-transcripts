@@ -480,7 +480,7 @@ And I went over. I just stepped over to look to see what it was.
 And?
 
 [00:34:49] Caller 6:  
-And there was this creature. It was like about a mid sized dog. And he had a little tail on him, like his thumb sticking out. And I just saw his rump. And he had a little like pig feet.
+And there was this creature. It was like about a mid sized dog. And he had a little tail on him, like your thumb sticking out. And I just saw his rump. And he had a little like pig feet.
 
 [00:35:07] Art Bell:  
 Maybe it was a pig.
@@ -2466,7 +2466,7 @@ It was definitely unbelievable.
 That's what I'm. All of this does seem to revolve around the reproductive cycle. And
 
 [02:37:26] Caller 21:  
-Well, I could tell you another encounter that's very bad.
+Well, I can tell you another encounter that's very bad.
 
 [02:37:29] Art Bell:  
 Well, no, you know, having heard number one, I'm not really inclined. But I appreciate your call, and

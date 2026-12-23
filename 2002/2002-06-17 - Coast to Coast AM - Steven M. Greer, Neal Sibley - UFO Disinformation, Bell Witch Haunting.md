@@ -457,7 +457,7 @@ Really don't know this?
 No, I've heard.
 
 [00:57:29] Neal Sibley:  
-I just feel that you're going to trace your roots back to this farm. I just,
+I just feel that we're going to trace your roots back to this farm. I just,
 
 [00:57:32] Art Bell:  
 Ha ha. you know, I said no relation, but I I have no way of knowing that, of course, for sure, and frankly, I hope there is no relation based on what's happened to you. I I hope there's no relation. So this became
@@ -1415,7 +1415,7 @@ This one's got your name on it.
 Yeah, quit reminding me. Okay, so.
 
 [01:51:54] Neal Sibley:  
-So the point I'm getting at is, is that I have to. I realize when I start to write my script, I cannot write my script because I don't know the motive. You see, I have to. I knew in my heart I had to parallel this with the original haunting.
+So the point I'm getting at is, is that I have to. I realize when I'm starting to write my script, I cannot write my script because I don't know the motive. You see, I have to. I knew in my heart I had to parallel this with the original haunting.
 
 [01:52:09] Art Bell:  
 You couldn't end the story without a motive.
@@ -1436,7 +1436,7 @@ We are not supposed to be threatening the Lord, but go right ahead.
 It gets worse, and I learned my lesson the hard way. So anyhow, lo and behold, I'm with a lady at a bookstore here in Mississippi. You know, there's some kind of there's a local author who sold a screenplay, and you want to go see these guys see they really exist, you know. And I'm walking out, and I looked at this lady, and it was just a little voice in my head. Now this is in my head, not outside of my head. That's called schizophrenia. Okay, and it says, "Go back inside." There's a book on the Bell Witch that you need.
 
 [01:53:23] Neal Sibley:  
-So I just stopped in my tracks, and I told her, I said, "I've got to go back inside. There's a book I need." "What are you talking about?" I said, "Just hold up." I go back inside. I asked the person at the desk, "There's a book on the Bell Witch of Tennessee, a new book that just came out, and I need it." He said, "I don't know what you're talking about." I said, "Well, look in your computer." Lo and behold, he looks in the computer, and it's there in the system. It's the book is not-they don't have it in stock yet, but it's in the system.
+So I just stopped in my tracks, and I told her, I said, "I've got to go back inside. There's a book I need." "What are you talking about?" I said, "Just hold up." I go back inside. I ask the person at the desk, "There's a book on the Bell Witch of Tennessee, a new book that just came out, and I need it." He said, "I don't know what you're talking about." I said, "Well, look in your computer." Lo and behold, he looks in the computer, and it's there in the system. It's the book is not-they don't have it in stock yet, but it's in the system.
 
 [01:53:47] Art Bell:  
 I'm beginning to get very suspicious of what you're calling your little voice.
@@ -1886,7 +1886,7 @@ Well, as if it was messing with me. It's more like when I took it, it was this e
 And it's never been back.
 
 [02:22:39] Neal Sibley:  
-Well, I'll get there, but
+Well, we'll get there, but
 
 [02:22:43] Art Bell:  
 Oh,

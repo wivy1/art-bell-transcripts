@@ -1609,7 +1609,7 @@ So in other words, you had to have medical knowledge, right?
 Yeah, that makes sense. And that made me kind of get beyond it, but still, there's that little twinge back inside me, you know, that says, "Ooh, don't."
 
 [02:03:04] Art Bell:  
-What are the hardships when you descend really far into the earth? We hear a lot about you know the glamour side of it. What about the hardship side of it?
+What are the hardships when you descend really far into the earth? We hear a lot about you know the glamorous side of it. What about the hardship side of it?
 
 [02:03:16] Bonnie Crystal:  
 Well, I think to a certain extent, the caving is the dirty science. A lot of scientists don't want to do it because you get muddy, sometimes covered in mud or bat guano from head to toe.

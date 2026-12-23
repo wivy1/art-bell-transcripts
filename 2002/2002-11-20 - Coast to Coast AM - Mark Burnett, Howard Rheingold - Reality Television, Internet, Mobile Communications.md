@@ -29,7 +29,7 @@ Yeah, I actually did compete in contests very similar to Eco-Challenge before I 
 I heard you won one Eco-Challenge, right? And then I think that maybe in another one you got lost or something at the end.
 
 [00:04:05] Mark Burnett:  
-No, I never actually won, but I did very well. I did have a very high finish for a number of years in a French contest similar to Eco-Challenge. It was the highest American finish I think it held for like seven years, and you know that was very successful. But on the other hand, I've also done miserably in some contests in those kind of races. I had the good and the bad, and probably learned more from failing than from succeeding.
+No, I never actually won, but I did very well. I did have a very high finish for a number of years in a French contest similar to Eco-Challenge. It was the highest American finish I think it held for like seven years, and you know that was very successful. But on the other hand, I've also done miserably in some contests in those kind of races. I had the good and the bad, and probably learn more from failing than from succeeding.
 
 [00:04:33] Art Bell:  
 That's interesting. I've watched a lot of people on your programs learn a very great deal because I've seen a lot of pain. Eco-Challenge really is an amazing program. A lot of Americans, you know, probably have just seen Survivor, and so that's all they know about. They don't know about the Eco-Challenge. They're very serious, very serious affairs, life-challenging affairs, aren't they?
@@ -413,7 +413,7 @@ Yeah, unfortunately, I was prepared. On 9/11, when that disaster happened, I, in
 You seem to have a propensity for going to that area of the world, and you certainly like islands, and it's not hard to see why, right?
 
 [00:36:39] Mark Burnett:  
-No, it just fits the brand pretty well.
+No, it just fits the brand very well.
 
 [00:36:41] Art Bell:  
 Well, I mean, if you have an island, it's a pretty controlled situation where very nearly the TV crew for that period of time, anyway, can almost control the entire environment on that island.
