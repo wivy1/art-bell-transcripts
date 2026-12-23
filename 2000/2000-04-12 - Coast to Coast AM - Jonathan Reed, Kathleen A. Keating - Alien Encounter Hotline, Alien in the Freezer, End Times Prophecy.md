@@ -2051,7 +2051,7 @@ A soul. I touched on this lightly. Is an entity that God created before we were 
 Have you always truly believed this, Kathleen, or have you ever wondered? You must have at times whether at death it's simply ashes to ashes, lights out, black velvet, good night, end of story.
 
 [01:57:58] Kathleen Keating:  
-I reached a point where I did. I felt that it was over. It didn't matter what you did. But then I started. I don't know whether God touched me or I woke up. I got to a point in my life where the only thing that made sense was God, and that was because I got myself into a corner where I couldn't get out. I couldn't rationalize one way or the other. It didn't make sense that there had to be something more beyond what we see here. That the love that we feel for one another had to have been instilled in us by a greater being and certainly God, and I found that out, and my life changed after that.
+I reached a point where I did. I felt that it was over. It didn't matter what you did. But then I started to. I don't know whether God touched me or I woke up. I got to a point in my life where the only thing that made sense was God, and that was because I got myself into a corner where I couldn't get out. I couldn't rationalize one way or the other. It didn't make sense that there had to be something more beyond what we see here. That the love that we feel for one another had to have been instilled in us by a greater being and certainly God, and I found that out, and my life changed after that.
 
 [01:58:36] Art Bell:  
 All right, east of the Rockies, you're on the air with Kathleen Keating. Hi. Hello.
@@ -2291,7 +2291,7 @@ I don't know what particular thing you're talking about. Heaven is upset by a lo
 Well, I thought you said I might have misunderstood that because of the word got out from the previous show that you were on with Art.
 
 [02:17:53] Kathleen Keating:  
-Oh, well, yeah. Heaven was. This is through some visionaries that are very trusted and they're. Their what they prophesy has come true. So there's a lot of validity in it. And this one particular visionary was associate of Father Martin, and I was told that Art had a big splash in heaven because people finally got caught on to what was being said, and because of his believability, that it helped the message to come through.
+Oh, well, yeah. Heaven was. This is through some visionaries that are very trusted and they're. Their what they prophesy has come true. So there's a lot of validity in it. And this one particular visionary was an associate of Father Martin, and I was told that Art had a big splash in heaven because people finally got caught on to what was being said, and because of his believability, that it helped the message to come through.
 
 [02:18:24] Caller 11 (Nancy):  
 Okay, that's what I was wondering if it was you or someone else. And my other question was about on the other previous show you had said about the three days of darkness and ways you could prepare was putting plastic on your windows.
@@ -2342,7 +2342,7 @@ Hello, Art. First of all, I'd just like to say that I feel horrible that you're 
 Well, I have things in my life, sir, that my family that I must put first.
 
 [02:20:10] Caller 12:  
-Okay, and Kathleen, what I have for you tonight, your, actually, your first-time caller kind of beat me to the punch, but I also have a Strong's Exhaustive Concordance of the Bible. I'm a, I don't study the Bible probably as much as he does, but I do understand that in the passage that is in Isaiah, where he, the Lord speaks, saying that he is the cause of good and evil, not that he created evil, but is all directly related to him. And I think that to help you along, Art, with being open and the way your show is run, is that one of the most important prayers that we can have for God is to give us wisdom to make the right decisions in our life. A big part of that is when we are hearing information that's given to us from different people, and or even listening to these guys that get on TV, these evangelists, we should be able to, in ourselves, choose what we believe is the correct path to follow, and which is not exactly true. That things that we should stay away from.
+Okay, and Kathleen, what I have for you tonight, your, actually, your first-time caller kind of beat me to the punch, but I also have a Strong's Exhaustive Concordance of the Bible. I'm a, I don't study the Bible probably as much as he does, but I do understand that in the passage that is in Isaiah, where he, the Lord speaks, saying that he is the cause of good and evil, not that he created evil, but it's all directly related to him. And I think that to help you along, Art, with being open and the way your show is run, is that one of the most important prayers that we can have for God is to give us wisdom to make the right decisions in our life. A big part of that is when we are hearing information that's given to us from different people, and or even listening to these guys that get on TV, these evangelists, we should be able to, in ourselves, choose what we believe is the correct path to follow, and which is not exactly true. That things that we should stay away from.
 
 [02:21:25] Art Bell:  
 Well, you know, I think Father Martin would probably take great exception to that, and he would say you're wanting to have it your way and cherry pick your way along, and it that isn't the way it works, Kathleen.
@@ -2639,7 +2639,7 @@ They say that it was the darkest since Christ was crucified, and all kinds of th
 Yes, it was a very strange week, also.
 
 [02:34:49] Caller 16 (Gary):  
-It was. Our friend Putin was actually appointed prime minister that week, also, on August the 9th. Kathleen, you see any special significance to that? What is your take on that?
+It was. Our friend Putin was actually appointed prime minister that week, also, on August the 9th. Kathleen, do you see any special significance to that? What is your take on that?
 
 [02:35:03] Kathleen Keating:  
 What? Yeah. Well, Pope John Paul II was born under an eclipse, and some people have said that he would die under that eclipse. But I think that that is the eclipse itself. Obviously, the Pope is still with us. I think it signifies because it darkened the Vatican. I think we're going to see the rise of the antipope very soon, and I think it was a significant part of the eclipse itself.
