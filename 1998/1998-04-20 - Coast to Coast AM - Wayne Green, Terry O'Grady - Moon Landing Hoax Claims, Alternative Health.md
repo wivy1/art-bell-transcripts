@@ -257,7 +257,7 @@ Mm-hmm.
 Earthrise.
 
 [00:16:27] Wayne Green:  
-That's not difficult to do. They have that on Destination Moon, which was you know what ten years or fifteen years earlier.
+That's not difficult to do. They have that on the movie Destination Moon, which was you know what ten years or fifteen years earlier.
 
 [00:16:36] Art Bell:  
 All right, so let's leave that as a question mark. No stars in the photographs. I know that's true.
@@ -1085,7 +1085,7 @@ What I propose is that we try to save our school system at the same time. Well, 
 I do agree; they are connected. It's all a matter of education.
 
 [00:54:21] Wayne Green:  
-What I would like to have, and the model of a school that is fabulous, that is the best that I know of in the world, is this Sudbury Valley School down in Framingham, Massachusetts. And I've got eight different books written about that school. Now, that school has no curriculum, no grades, no mandatory attendance, et cetera. And their graduates can get into any college. Their graduates are outstanding. Now, what I want to do is have our schools have an eight-year course in the fundamentals of electricity, communications, and computers, and have this course taught by a magazine, either monthly or bi-monthly, so that it'll be up to date rather than in a textbook, which is two to five years out of date by the time it comes out. And in there, we will have columns about various high-tech clubs that or groups that people can have, like a column on amateur radio and what's going on. We need youngsters in amateur radio to develop new technologies. Good heavens, I helped pioneer narrowband FM back in 1946.
+What I would like to have, and the model of a school that is fabulous, that is the best that I know of in the world, is this Sudbury Valley School down in Framingham, Massachusetts. And I've got eight different books written about that school. Now, that school has no curriculum, no grades, no mandatory attendance, et cetera, et cetera. And their graduates can get into any college. Their graduates are outstanding. Now, what I want to do is have our schools have an eight-year course in the fundamentals of electricity, communications, and computers, and have this course taught by a magazine, either monthly or bi-monthly, so that it'll be up to date rather than in a textbook, which is two to five years out of date by the time it comes out. And in there, we will have columns about various high-tech clubs that or groups that people can have, like a column on amateur radio and what's going on. We need youngsters in amateur radio to develop new technologies. Good heavens, I helped pioneer narrowband FM back in 1946.
 
 [00:55:38] Art Bell:  
 All right, now let me stop you right there.
@@ -3098,7 +3098,7 @@ There's 400 people in Hancock, New Hampshire.
 I'm living here on a 200-acre farm.
 
 [02:34:34] Art Bell:  
-Oh, you have four fellow you.
+Oh, you poor fellow, you.
 
 [02:34:37] Wayne Green:  
 We have wild turkeys going out here every day, deer all over the place, and so forth.
