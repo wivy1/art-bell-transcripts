@@ -230,7 +230,7 @@ And the Marshall Islands are about 5 to 7 degrees above the equator, so they don
 Well, I love the Pacific. I lived on Okinawa for ten years.
 
 [00:12:04] Susan Meckley:  
-Radio conditions are much quieter than high desert in Nevada.
+The radio conditions are much quieter than high desert in Nevada.
 
 [00:12:10] Art Bell:  
 Oh, I can imagine that. I just finished listening to all the static we're putting up with yet again tonight. All the Midwest thunderstorms are raging away. Believe me, Susan. Did you have any serious, real serious moments on the voyage to Hawaii?

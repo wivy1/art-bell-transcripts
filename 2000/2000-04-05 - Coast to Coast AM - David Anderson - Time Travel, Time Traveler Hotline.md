@@ -197,7 +197,7 @@ And I don't much have respect for a lot of them either.
 Okay. Well, then I apologize.
 
 [00:13:50] Art Bell:  
-So, in fact, it worries me to even think that I might be one in another.
+So, in fact, it worries me to even think that I might be one or another.
 
 [00:13:53] Caller 1 (Robert):  
 Okay.
@@ -410,7 +410,7 @@ Yeah. Interesting. I also wanted to ask him about trains and aircraft.
 How would you guys feel being consolidated as U.S. never having been?
 
 [00:23:04] Caller 2 (Larry):  
-Well, if it was the natural evolution of history, I mean, it would be fine. You know what I mean? As long as you don't force the issue. I mean, if that's the way it happened, well, that's the way it happened.
+Well, if it was the natural evolution of history, I mean, it would be fine. You know what I mean? As long as you don't force the issue. I mean, if that's the way it had happened, well, that's the way it had happened.
 
 [00:23:14] Art Bell:  
 That's right.
@@ -1055,7 +1055,7 @@ I realize what we're telling everybody. I will tell everybody though, also that 
 Let me begin, and I guess there will be some proprietary information you can't give me. But how would such a field be created? Can you give me any broad outline?
 
 [00:50:11] David Anderson:  
-Well, there is some proprietary information I cannot provide, but give you a rough outline, creating the field, I'd say, would pretty much happen in a, I guess, a three-step process. First, we use an antenna configuration that introduces a high-speed rotational magnetic field in the core area of the field.
+Well, there is some proprietary information I cannot provide, but to give you a rough outline, creating the field, I'd say, would pretty much happen in a, I guess, a three-step process. First, we use an antenna configuration that introduces a high-speed rotational magnetic field in the core area of the field.
 
 [00:50:34] Art Bell:  
 Bingo. Okay, I had a feeling it was going to be that.
@@ -1265,7 +1265,7 @@ Exactly, or radiating the mouse is maybe a better way to put it. But we know we 
 What do you believe stands between you and the ability to subject biological entities to this? In other words, what in the manner that you now create the field, there's going to have to be a whole new manner of the creation of that field to avoid the effect on biological organisms, isn't there?
 
 [01:07:22] David Anderson:  
-Yeah, that's correct. The first issue is is understanding the boundary layer better. And I got to tell you, we've had great successes in the last two years, and we're making some great results. But when it comes to the boundary layer and understanding it, which is very important to us, we must understand it better. We have more questions than we have answers.
+Yeah, that's correct. The first issue is is understanding the boundary layer better. And I've got to tell you, we've had great successes in the last two years, and we're making some great results. But when it comes to the boundary layer and understanding it, which is very important to us, we must understand it better. We have more questions than we have answers.
 
 [01:07:41] Art Bell:  
 Sure.
@@ -2813,7 +2813,7 @@ Well, I appreciate that. Actually, it's a real pleasure to be with you, Art, and
 Thank you.
 
 [03:15:03] David Anderson:  
-The only thing I could say is, you know, a lot of people ask me when I speak about our research why they should believe a word I say and why they should believe a word that anybody says about space and time. And the answer is, I always give is they shouldn't. Keep an open mind. Study. If one of the best things, if I can put in a plug, is we sponsor as part of one of our side efforts an organization called the Time Travel Research Association. It has offers a free membership. It has a simple goal. It networks thousands of people from multiple countries around the world with a single goal to advance the study and development of time and time travel, and it doesn't matter whether it's from the perspective of spirituality, mathematics, physics, metaphysics, art, poetry. If it has to do with time and time travel, this is a wonderful association, and you can really meet and network with a lot of really talented people. And again, that's something that comes from our heart. We really just want to make this information available and free for everybody to study, and it's available and free on our website at `www.time-travel.com`.
+The only thing I could say is, you know, a lot of people ask me when I speak about our research why they should believe a word I say and why they should believe a word that anybody says about space and time. And the answer is, I always give is they shouldn't. Keep an open mind. Study. One of the best things, if I can put in a plug, is we sponsor as part of one of our side efforts an organization called the Time Travel Research Association. It has offers a free membership. It has a simple goal. It networks thousands of people from multiple countries around the world with a single goal to advance the study and development of time and time travel, and it doesn't matter whether it's from the perspective of spirituality, mathematics, physics, metaphysics, art, poetry. If it has to do with time and time travel, this is a wonderful association, and you can really meet and network with a lot of really talented people. And again, that's something that comes from our heart. We really just want to make this information available and free for everybody to study, and it's available and free on our website at `www.time-travel.com`.
 
 [03:16:10] Art Bell:  
 And we've got a link up. And I imagine, how's your site doing this morning? Have you had an opportunity to check? By the way,
