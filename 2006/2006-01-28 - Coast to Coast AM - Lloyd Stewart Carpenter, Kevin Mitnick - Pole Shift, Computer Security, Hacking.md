@@ -77,7 +77,7 @@ Well, I would say the one of the main signs is that some two startling events. F
 Oh, wait a minute! Now that you just pulled that one out, and I we need to examine that a little bit. I had not heard that the sun's magnetic field has doubled in the last how long, please?
 
 [00:11:15] Lloyd Stewart Carpenter:  
-Since 1963, it has doubled. Good God. According to Russian scientists that are very respected by American scientists, and all the other planets' magnetic field has also increased substantially, except the Earth, and it has decreased. Oh. That's one thing. The other thing is, is you know, when you and I were kids, we're always taught the Earth is not round perfectly; it's sort of like an egg.
+Since 1963, it has doubled in strength. Good God. According to Russian scientists that are very respected by American scientists, and all the other planets' magnetic field has also increased substantially, except the Earth, and it has decreased. Oh. That's one thing. The other thing is, is you know, when you and I were kids, we're always taught the Earth is not round perfectly; it's sort of like an egg.
 
 [00:11:37] Art Bell:  
 Are we? I'm sorry. We've - I've got to go back. You - this is very serious. Of course. If you're really sure, I mean, you say Russian scientists. Well, a lot of things are printed in Pravda that turn out to be, frankly, BS. This is fascinating. Okay.
