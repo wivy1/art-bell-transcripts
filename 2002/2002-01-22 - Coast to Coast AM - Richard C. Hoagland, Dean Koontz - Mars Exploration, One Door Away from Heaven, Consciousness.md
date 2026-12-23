@@ -1211,7 +1211,7 @@ Well, anyway, I do appreciate your books. I don't. I can't see very well, you kn
 Well, books on tape are a blessing, not just for those without sight, but for those who travel or are on the road a lot. They're a blessing. Are you putting most of your books or a lot of them on tape, Dean?
 
 [02:50:06] Dean Koontz:  
-You know, originally when they put books on tape, they only would do abridged versions, and so I licensed one of those, and it was so horrid that they cut 75 percent of the novel, and I said I'll never license that again. So for years I didn't license them, and then finally they started doing unabridged, and I started licensing them. And now virtually all of the new ones, as they come out, go well. All of the new ones go right on tape.
+You know, originally when they put books on tape, they only would do abridged versions, and so I licensed one of those, and it was so hard that they cut 75 percent of the novel, and I said I'll never license that again. So for years I didn't license them, and then finally they started doing unabridged, and I started licensing them. And now virtually all of the new ones, as they come out, go well. All of the new ones go right on tape.
 
 [02:50:29] Art Bell:  
 Well, in the beginning too, it was a cold reading, and now you've got them acted virtually, and it's pretty good stuff. If you're on the road, you don't have to be without sight to enjoy books on tape. I've certainly found that one out. When you're driving, music after a while just about puts you to sleep. However, talk or a story stimulates your brain and keeps you alert.
