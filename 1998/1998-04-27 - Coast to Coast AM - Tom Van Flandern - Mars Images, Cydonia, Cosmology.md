@@ -47,7 +47,7 @@ That's right. Yes.
 Oh, that's interesting. That's very interesting. Of course, it would require an understanding of the horn o' plenty. In other words, what is it that is dispensing all of this material that's spiraling outward?
 
 [00:08:56] Tom Van Flandern:  
-Indeed. The well-known astronomer Halton Arp has a complete model in which matter is continually being manufactured out of vacuum energy, something that we can measure. We know the vacuum is not empty; that it has a good deal of energy called zero point energy.
+Indeed. There is an astronomer, Halton Arp, has a complete model in which matter is continually being manufactured out of vacuum energy, something that we can measure. We know the vacuum is not empty; that it has a good deal of energy called zero point energy.
 
 [00:09:20] Art Bell:  
 Right.

@@ -689,7 +689,7 @@ Has he had this dream since he was young? I mean, has it continued?
 I'm not sure if he has or not. He said he's had it like reoccurring dream about it.
 
 [00:45:29] Art Bell:  
-Why do we have recurring dreams? Is it because we're trying to, something is trying to get worked out? Something needs to be worked out? Why do we have recurring dreams?
+Why do we have recurring dreams? Is it because we're trying to, something is trying to get worked out, or something needs to be worked out? Why do we have recurring dreams?
 
 [00:45:41] Trish MacGregor:  
 I think there are a lot of reasons. You know, I mean, I think it can be, you know, something that needs to be worked out. Certainly, that's on a, you know, on a basic level. But also, it could be that some type of memory, some type of cellular memory or past life memory, is trying to come through at a particular point in our life where we need that knowledge.
