@@ -71,7 +71,7 @@ Right on the iOS devices, the Safari browser is the easiest one. So if you're us
 All right, brief little thing. After you've clicked on the link, put in your password and everything. It may or may not automatically launch your podcast player. So if it doesn't, just go to your podcast player after you put your you know password in, and it'll be alive.
 
 [00:07:06] Keith Rowland:  
-Ah, correct. But it should launch it because it's got to pass that URL. If not, you just right click that URL and you can put it in there manually in the podcast player too. But we're hoping that this will just jump right over there automatically, which would be kind of cool. And then when the podcast player runs and it says, "Okay, I'm going to go subscribe to Midnight in the Desert RSS feed," it's going to ask you for your username, password again,
+Ah, correct. But it should launch it because it's got to pass that URL. If not, you just right click that URL and you can put it in there manually in the podcast player too. But we're hoping that this will just jump right over there automatically, which would be kind of cool. And then when the podcast player runs and it says, "Okay, I'm going to go subscribe to Midnight in the Desert RSS feed," it's going to ask you for your username and password again,
 
 [00:07:27] Art Bell:  
 And you're going to be saying bad words by then.
