@@ -431,7 +431,7 @@ Oh, I absolutely agree. That's that's absolutely correct. It's interesting to be
 Many of the prophets that one might speak to would suggest that these coming changes that we all seem to know are coming can either be lessened or modified or negated altogether by human behavior. Is that your belief?
 
 [00:53:40] Robert Morning Sky:  
-I think so. I think that again, at any given moment, we have the opportunity to make a change, both as an individual and as a whole. The problem that I have is believing that we will be able to get together with a common direction. we have too many again powers that be from institutions that are oriented towards religion or education or economic sources, bankers, politicians. The institutions are the ones that are really possibly past the point of no return.
+I think so. I think that again, at any given moment, we have the opportunity to make a change, both as an individual and as a whole. The problem that I have is believing that we will be able to get together with a common direction. Unfortunately, we have too many again powers that be from institutions that are oriented towards religion or education or economic sources, bankers, politicians. The institutions are the ones that are really possibly past the point of no return.
 
 [00:54:17] Art Bell:  
 In other words, Robert, hold on. We're at the bottom of the hour. We'll be right back to you, Robert Morning Sky. More in a moment.
@@ -1080,7 +1080,7 @@ I have had several people indicate indicate that they believed it was either the
 All right. So little time, so much to do. West of the Rockies, you're on the air with Robert Morning Sky.
 
 [01:41:16] Caller 14:  
-Were both talking about Mother Earth, and I just have to say that is my feeling, actually my opinion, that there is no Mother Earth, that there is just a planet which is a thing, and it is more or less a creation, but it should never be worshipped because we should worship the creator, God, not the creation or the creation process.
+Were both talking about Mother Earth, and I just have to say that it's my feeling, actually my opinion, that there is no Mother Earth, that there is just a planet which is a thing, and it is more or less a creation, but it should never be worshipped because we should worship the creator, God, not the creation or the creation process.
 
 [01:41:40] Art Bell:  
 All right. Let us find out if that is in fact what is worshipped. Robert, is is the Earth itself worshipped by the Hopi, by the Apache?
@@ -1188,7 +1188,7 @@ Dennis in Medford. I had a quick question for you on basically arts. The quicken
 Ah, yes.
 
 [01:47:52] Robert Morning Sky:  
-Yes, sir. As a matter of fact, there is a story. One of the legends speaks of Spider Woman who has placed twin grandsons, one at the North Pole, one at the South Pole, in the Northlands and in the Southlands. And the legends, and there are numerous legends, do speak of the changing of positions of the two twins several times. And I am going to suggest that these legends that say the twins change places in fact verifies and confirms the concept of a pole shift.
+Yes, sir. As a matter of fact, there is a story. One of the legends speaks of Spider Woman who has placed two twin grandsons, one at the North Pole, one at the South Pole, in the Northlands and in the Southlands. And the legends, and there are numerous legends, do speak of the changing of positions of the two twins several times. And I am going to suggest that these legends that say the twins change places in fact verifies and confirms the concept of a pole shift.
 
 [01:48:23] Caller 17 (Dennis):  
 I was just speaking myself. I know from from the Comanche legends that the the sun at one time did come up in the west and sat in the east.
