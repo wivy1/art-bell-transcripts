@@ -915,7 +915,13 @@ If the if if the mountain were to begin to drain, and it has done this repetitiv
 Yeah, well, I don't know a lot about volcanoes, but they form they form domes, right, at times, and then that creates the pressure begins to build and build and build, just like in a bomb, really. Yeah,
 
 [01:03:17] Dorian Weisel:  
-You're thinking of what we refer to as stratovolcanoes, or or what you would understand as the volcanoes that occupy the entire Ring of Fire. That's right. Hawaii is a shield volcano, and essentially the magma is coming from deep within the Earth, rather than the source of magma in stratovolcanoes being more a shallower.
+You're thinking of what we refer to as stratovolcanoes, or or what you would understand as the volcanoes that occupy the entire Ring of Fire.
+
+[01:03:25] Art Bell:  
+That's right.
+
+[01:03:26] Dorian Weisel:  
+Hawaii is a shield volcano, and essentially the magma is coming from deep within the Earth, rather than the source of magma in stratovolcanoes being more a shallower.
 
 [01:03:37] Art Bell:  
 All right, I've got you. Now we're very short on time. We're at the bottom of the hour here. Vesuvius, many many earthquakes under Vesuvius. I saw a CBS piece about Sunday a week ago that said, and they showed an Italian geologist who said she thinks Vesuvius is getting ready to blow. Now, when we come back, I want to ask you about that. Stay right there, Dorian.
