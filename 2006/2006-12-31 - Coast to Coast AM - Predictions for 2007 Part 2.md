@@ -2416,7 +2416,7 @@ And so everything's going to get slowed down. Shelves are going to start getting
 Very interesting, very interesting prediction. Thank you.
 
 [02:32:31] Caller 56 (Brenda):  
-You're welcome, and take care, and a big hi and welcome to North America to Airyn.
+You're welcome. And take care. And a big hi and welcome to North America to Airyn.
 
 [02:32:36] Art Bell:  
 Yes, indeed. Thank you very much. Well, can you imagine coming from near the equator, from where she just come from, which is basically way out in the sticks, to suddenly coming to North America. Boy, I'll tell you, she had a little bit of decompression going to Manila, but then ending up in America. four days in America. What must it feel like? I can only begin to guess from my. Of course, I'm a world traveler, but having spent the time that I did in the Philippines, I can imagine what she's going through, and it should be interesting. Rusty in Milperra, California. You're on the air, and perhaps the last.
