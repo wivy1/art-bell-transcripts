@@ -2213,10 +2213,10 @@ But millions of people, if it's suggested by hundreds of emails on a program lik
 Yes. You mean you just started getting emails saying Nelson Mandela is dead?
 
 [02:27:42] Art Bell:  
-Well, we had some caller who said Nelson Mandela is dead, right? And at the time, maybe I said, "Oh yeah, I think I heard that too or something." And you know, somehow it began, and a lot of people had the same thought. And one possibility being considered about this mass, whatever it is, misthought, is that in some other reality, it did work out that way, and Nelson Mandela died, and a lot of people sort of vaguely remember that in some weird way in another timeline. If you're following me, absolutely.
+Well, we had some caller who said Nelson Mandela is dead, right? And at the time, maybe I said, "Oh yeah, I think I heard that too or something." And you know, somehow it began, and a lot of people had the same thought. And one possibility being considered about this mass, whatever it is, misthought, is that in some other reality, it did work out that way, and Nelson Mandela died, and a lot of people sort of vaguely remember that in some weird way in another timeline. If you're following me.
 
 [02:28:16] Stephan A. Schwartz:  
-All I can tell you is, I in these things, I favor Occam's razor. The simplest way is usually the best.
+Absolutely. All I can tell you is, I in these things, I favor Occam's razor. The simplest way is usually the best.
 
 [02:28:24] Art Bell:  
 Well, what's okay? Fine. What's the simplest solution to this? Why do that many people think that?
