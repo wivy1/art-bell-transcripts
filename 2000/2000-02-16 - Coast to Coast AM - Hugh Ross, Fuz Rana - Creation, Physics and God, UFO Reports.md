@@ -914,7 +914,7 @@ And we're taking this very short course where we get exposed to evil and sufferi
 Then I will ask you what many who have lost their faith would ask, and that is, when an F5 tornado plows into a church and kills women and infants along with others, strong believers. So many say, what kind of God, even casually observing what's going on here, could allow such a thing to occur? In what way do you answer?
 
 [01:44:51] Hugh Ross:  
-Well, as I go through the Bible and look at the whole question of death and suffering, what I found helpful is to develop categories. One category is good people dying young, dying before their time. Evil people that die at an early age. Wicked people who live to be ninety or hundred, and then people who are righteous who also live to be ninety and a hundred. And what you see is the Bible is filled with insights as to why God brings about different circumstances for different people, and it's all predicated on the information we have in the Bible that the new creation, the place for the righteous, is a place with different levels of reward.
+Well, as I go through the Bible and look at the whole question of death and suffering, what I found helpful is to develop four categories. One category is good people dying young, dying before their time. Evil people that die at an early age. Wicked people who live to be ninety or hundred, and then people who are righteous who also live to be ninety and a hundred. And what you see is the Bible is filled with insights as to why God brings about different circumstances for different people, and it's all predicated on the information we have in the Bible that the new creation, the place for the righteous, is a place with different levels of reward.
 
 God works to protect that reward. I mean, it tells us in Isaiah, Isaiah, for example, that people ponder why do good, righteous people die when they're ten years old, twenty years old, thirty years old,
 
@@ -980,7 +980,7 @@ One category of murder, though, that is not down, is children killing children. 
 As a matter of fact, I saw a gang member on TV, doctors, and he looked right in the screen several years ago, and it impressed me and stays with me to this moment. And he said, " I don't give a damn about my own life, so you can imagine how I feel about yours." Right. And we have so many people that seem to not have any value for life whatsoever, theirs and certainly anybody else's. And we've got this this phenomena of children killing children. Bad sign.
 
 [01:51:41] Hugh Ross:  
-It's a bad sign. The suicide rate is a bad sign. Hey, you can just look at the 20th century. Look how many people have died in wars and civil wars in that century compared to previous centuries. So I think certain believers have a point when they say that you know things really are getting worse from a spiritual perspective rather than better. Although perhaps a more balanced way to put a spin on that is that we're seeing a polarization. At the same time, we're seeing wickedness rise to a level we've never seen before. We're also seeing righteousness rise to a level it's never had before. I mean, people all over the world are repenting of their rebellion against God and receiving Jesus Christ as Lord and Savior, and people's lives are being transformed. So think we're seeing both phenomena take place simultaneously.
+It's a bad sign. The suicide rate is a bad sign. Hey, you can just look at the 20th century. Look how many people have died in wars and civil wars in that century compared to previous centuries. So I think certain believers have a point when they say that you know things really are getting worse from a spiritual perspective rather than better. Although perhaps a more balanced way to put a spin on that is that we're seeing a polarization. At the same time, we're seeing wickedness rise to a level we've never seen before. We're also seeing righteousness rise to a level it's never had before. I mean, people all over the world are repenting of their rebellion against God and receiving Jesus Christ as Lord and Savior, and people's lives are being transformed. So I think we're seeing both phenomena take place simultaneously.
 
 [01:52:33] Art Bell:  
 But there's another one, Doctor, is going on right now that I'm sure deserves your comment, and that is not embracing the Lord and Jesus, but rather embracing a new spirituality that seems minus the Lord as you would describe him, and more of what is called a New Age philosophy. Where does that fit in?
@@ -1406,7 +1406,7 @@ Well, they don't deny it, but they think of it as different than Father, Son, an
 That's right. It's not the three persons, one essence that you see in Christianity.
 
 [02:32:52] Caller 9:  
-And one more question: Why do some fundamentalists? anyone that's non-Christian is, or not anyone, but a number of non-Christians are anti-Christian when they basically try to accept anybody that's good.
+And one more question: Why do some fundamentalists think anyone that's non-Christian is, or not anyone, but a number of non-Christians are anti-Christian when they basically try to accept anybody that's good.
 
 [02:33:18] Hugh Ross:  
 Well, I do see that going on, where certain groups of Christians look at all non-Christians as an enemy to be destroyed.
