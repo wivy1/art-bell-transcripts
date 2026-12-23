@@ -152,7 +152,7 @@ There was a little bit of she was fatigued the two days before, but it was not l
 Yeah, that was it. No warning, and that's the way it can happen. And so live life every moment as you get it.
 
 [00:12:56] Whitley Strieber:  
-She did her show on Thursday, Mysterious Powers, and which incidentally was another remarkable thing that happened. She happened to pick out a book about the miracle of the loaves and fishes called Twelve Conditions of a Miracle, and she did an interview with the author. And I was fascinated. It was a wonderful interview, and I was listening to it, and listening to him doing it. And she said afterwards, " Would you like to read the book?" And I said, " Well, do you think I should? Because you know I have to do a lot of reading and shows and stuff. And she said, " I think this is when you should read very carefully." And I had this, and this book has been like, it was like as if the universe threw me and Andrew a life saver. It has just been the most incredibly helpful thing for us, and it came from Anne right before this happened.
+She did her show on Thursday, Mysterious Powers, and which incidentally was another remarkable thing that happened. She happened to pick out a book about the miracle of the loaves and fishes called Twelve Conditions of a Miracle, and she did an interview with the author. And I was fascinated. It was a wonderful interview, and I was listening to it, and listening to him doing it. And she said afterwards, " Would you like to read the book?" And I said, " Well, do you think I should? Because you know I have to do a lot of reading and shows and stuff. And she said, " I think this is one you should read very carefully." And I had this, and this book has been like, it was like as if the universe threw me and Andrew a life saver. It has just been the most incredibly helpful thing for us, and it came from Anne right before this happened.
 
 [00:13:58] Art Bell:  
 Well, I, you know, I'm unsure what to believe. I mean, there are what seems like miracles, Whitley, and then there's a lot of times when there's not miracles, so-called, and I just. I'm not. I'm not sure what to believe. I do believe that prayer works, but I don't know why, and I don't know how. It seems like we can scientifically actually satisfy ourselves, and they have with double blind testing about prayer. It works.
@@ -1205,7 +1205,7 @@ Right. Now, mind you, we've had composers and musicians. Some of them are very r
 Understood, caller. Anything else?
 
 [02:29:31] Caller 2:  
-I was, yeah. I guess there's a follow-up to what I had asked: if there are parts of the government that are supportive of this kind of work, or for that matter, any other parts of the government that are specifically unsupportive.
+I was, yeah. I guess as a follow-up to what I had asked: if there are parts of the government that are supportive of this kind of work, or for that matter, any other parts of the government that are specifically unsupportive.
 
 [02:29:44] Art Bell:  
 Yes, that's very a very good question. Are there very supportive portions, and conversely, very unsupportive ones?
