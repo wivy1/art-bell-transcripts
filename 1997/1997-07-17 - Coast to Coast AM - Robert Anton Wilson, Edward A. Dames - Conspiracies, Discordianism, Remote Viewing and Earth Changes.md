@@ -967,7 +967,7 @@ Yeah. I haven't seen the. You mean the new movie with Mel Gibson? Yeah. I haven'
 [01:09:43] Caller 9 (Andrew):  
 I don't think it's out yet. I've just seen a couple of videos.
 
-[01:09:44] Robert Anton Wilson:  
+[01:09:46] Robert Anton Wilson:  
 You mean videos and video stores that I'd recommend?
 
 [01:09:48] Caller 9 (Andrew):  
