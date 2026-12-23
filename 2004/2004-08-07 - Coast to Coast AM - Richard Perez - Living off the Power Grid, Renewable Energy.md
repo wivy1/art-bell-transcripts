@@ -2292,7 +2292,7 @@ Oh, extremely happy. So much so that commercially made biodiesel is available in
 No kid, really?
 
 [02:42:03] Richard Perez:  
-Yes, and it costs a bit more than regular diesel. Why? I have no idea. Mainly because it's new.
+Yes, and it costs a bit more than regular diesel. Why? I have no idea. Maybe because it's new.
 
 [02:42:11] Art Bell:  
 But you're telling me now. I've got a an RV. It's a diesel RV, and so I could go fill up somewhere on this stuff and smell like a big rolling French fry. Yeah, you're telling me. Yeah, and it wouldn't harm my diesel engine. No. Well, that kind of sounds like fun.
