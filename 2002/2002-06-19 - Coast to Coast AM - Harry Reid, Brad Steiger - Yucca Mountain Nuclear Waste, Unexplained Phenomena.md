@@ -470,7 +470,7 @@ And maybe the greater society will always turn a deaf ear. Maybe that's the way 
 Right. But still, that's the central.
 
 [00:47:47] Brad Steiger:  
-Yeah, yeah. I mean, I'm saying that very very simply. You know, that we are just more than physical beings, and that we have a spirit, and that a contact with a higher intelligence. There is someone out there who cares, and interacts with us.
+Yeah, yeah. I mean, I was saying that very very simply. You know, that we are just more than physical beings, and that we have a spirit, and that a contact with a higher intelligence. There is someone out there who cares, and interacts with us.
 
 [00:48:03] Art Bell:  
 There is increasing evidence, Brad, with a city about 2,200 feet under the water off the coast of Cuba, and boy, I'll tell you, I could just rattle them off around the world. All these discoveries being made, that civilization may have been here before, and I mean even perhaps some sort of technological civilization, and then even before that and before that, in other words, a man or beings like men could have come and gone on this planet many times. This evidence is roundly pretty much being ignored.
@@ -1915,7 +1915,7 @@ Yes.
 Oh, well, that makes it even more and more interesting.
 
 [02:05:02] Brad Steiger:  
-Yeah, Alex Hamilton-Brown is the really wonderful man who put this together, and Graham Wiffler, who has done a number of specials for NBC, and David McCallum is the narrator. He was a friend, boyhood chum of Alex's dad back in Scotland. And this grew out of Alex Hamilton-Brown reading my *Worlds Before Our Own* in the British edition, and cherishing the idea. The chapter Giant Men and Giant Reptiles.
+Yeah, Alex Hamilton-Brown is the really wonderful man who put this together, and Graeme Whifler, who has done a number of specials for NBC, and David McCallum is the narrator. He was a friend, boyhood chum of Alex's dad back in Scotland. And this grew out of Alex Hamilton-Brown reading my *Worlds Before Our Own* in the British edition, and cherishing the idea. The chapter Giant Men and Giant Reptiles.
 
 [02:05:39] Art Bell:  
 So it's coming up this Friday. Check local listings on the Learning Channel. Bless their heart for doing this, and bless your heart for being here tonight, Brad.
