@@ -944,7 +944,7 @@ All right, sir. Thank you very much for the call. Quite a prediction, eh? Canadi
 Yes, sir. This is John. I'm a truck driver on I-80 West.
 
 [00:49:21] Art Bell:  
-Yes, John. Just moving along out there. All right. We keep you guys a lot of company. Are you receiving us on radio, XM?
+Yes, John. Just moving along out there. All right. We keep you guys a lot of company. Are you receiving us on radio or XM?
 
 [00:49:31] Caller 16 (John):  
 Yes, sir.
