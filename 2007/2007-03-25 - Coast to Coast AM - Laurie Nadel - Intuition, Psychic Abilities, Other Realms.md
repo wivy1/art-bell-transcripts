@@ -367,7 +367,7 @@ You say Nebraska? Oh, go ahead, sir.
 Yeah, I just I think there is there are beings like that. I do from the government or whatever, you know, you know, you get the feeling like you're gonna run into one of those guys someday or something, you know.
 
 [00:37:00] Art Bell:  
-All right, listen, thank you very much for the call. No, that wasn't your door. On the international line, you're on the air. Hello.
+All right, listen. Thank you very much for the call. No, that wasn't your door. On the international line, you're on the air. Hello.
 
 [00:37:07] Caller 11:  
 Hi, Art.
