@@ -1444,7 +1444,7 @@ I'm in Makati, old in Art's old hometown of Makati.
 My first Philippine call. Okay. Well, you're on with Graham Hancock.
 
 [02:50:03] Caller 7 (Pete):  
-All right. Awesome. Great. Great to hear you. I have first a question about Makati. You used to live here.
+Art. Awesome. Great. Great to hear you. I have first a question about Makati. You used to live here.
 
 [02:50:08] Art Bell:  
 Yes.
