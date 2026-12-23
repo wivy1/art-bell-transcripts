@@ -1079,7 +1079,7 @@ In other words, if I've got this straight, boil all that down. He's saying a civ
 That's right. That is right.
 
 [02:20:40] Art Bell:  
-That then is roughly Dr. Kaku's a description of a civilization that would be a, uh, a Type Two. A civilization that would have learned to, uh, harness the, uh, the power of a star. Doctor, have we seen any such evidence?
+That then is roughly Dr. Kaku's a description of a civilization that would be a civilization to harness the, uh, the power of a star. Doctor, have we seen any such evidence?
 
 [02:21:02] Tom Van Flandern:  
 Ah, well, I think the short answer is no. Nothing that we would credit as being likely to be Dyson spheres. So these things, if they exist, either don't leak much or they're not very abundant in the galaxy around us.
