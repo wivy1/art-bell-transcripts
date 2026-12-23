@@ -676,7 +676,7 @@ Hope you have him on soon.
 Maybe.
 
 [00:55:57] Caller 11:  
-Yeah, I called. I wanted to run some of this story past you because you've heard it all, and maybe you'll have an idea. I'm a ham radio operator. I actually heard this on several ham radio operators talking. I think it's on 20 meters, about fifteen years ago or so. These guys were from Louisiana, and they would go out to I wasn't the bay. I think was down to the ocean, and they would go crabbing or something like that, frogging late at night.
+Yeah, I called. I wanted to run some of this story past you because you've heard it all, and maybe you'll have an idea. I'm a ham radio operator. I actually heard this on several ham radio operators talking. I think it's on 20 meters, about fifteen years ago or so. These guys were from Louisiana, and they would go out to, it wasn't the bay. I think it was down to the ocean, and they would go crabbing or something like that, frogging late at night.
 
 [00:56:26] Art Bell:  
 Yes.
@@ -778,7 +778,7 @@ Yes.
 Okay. Any idea where in California?
 
 [01:01:10] Caller 12:  
-Actually, northern California is going to be the odd spot for it, and it's going to hit, and it's going to cause a concussion going down the lower right hand side of the state, and a very unusual geologic pattern. It's going to be following part of the Ring of Fire that goes underneath the continent.
+Actually, northern California is going to be the odd spot for it, and it's going to hit, and it's going to cause a concussion going down the lower right hand side of the state, in a very unusual geologic pattern. It's going to be following part of the Ring of Fire that goes underneath the continent.
 
 [01:01:27] Art Bell:  
 This is beginning to sound like that movie they just had.
@@ -1549,7 +1549,7 @@ No, actually, I'm not really a sports fan. I really don't follow sports that muc
 Well, in that case, it's a pretty weird prediction.
 
 [01:42:51] Caller 22 (Ted):  
-Yeah, and it's just something that I seen, and when I saw it on TV today, I thought, "This is it. This is the start of it." This guy is going to create some type of an investigation. I'm sure there's going to be a complaint, and then they're going to investigate and find out. And I think it's going to put tighter restrictions too on how they judge the different sports games.
+Yeah, and it's just something that I've seen, and when I saw it on TV today, I thought, "This is it. This is the start of it." This guy is going to create some type of an investigation. I'm sure there's going to be a complaint, and then they're going to investigate and find out. And I think it's going to put tighter restrictions too on how they judge the different sports games.
 
 [01:43:15] Art Bell:  
 So the umpire is going to be- You think he's going to just in some way he's going to leave his position?
@@ -2662,7 +2662,7 @@ Hi.
 Hello.
 
 [02:36:20] Caller 39:  
-I had a rather weird dream, and this doesn't really fall along with what other people have been talking about doom and gloom and all this other stuff.
+I had a rather weird dream, and this doesn't really fall along with what other people have been talking about, about doom and gloom and all this other stuff.
 
 [02:36:27] Art Bell:  
 Oh, that's okay. We've had plenty of that.
