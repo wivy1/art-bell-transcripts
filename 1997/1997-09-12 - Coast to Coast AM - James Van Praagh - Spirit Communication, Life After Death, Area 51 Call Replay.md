@@ -167,7 +167,7 @@ And I would just have to go based upon my the readings I've been in, the session
 All right. I understand you've got a two-year waiting list for individual consultation, lectures, interviews, that kind of thing.
 
 [00:16:04] James Van Praagh:  
-Right. And let me just finish with that. The reason is because what I do is I'm known as a survival evidence medium, which means my specialty is really bringing through evidential details, names, places, events, things I would know nothing about. And many of the times when I'm reading the person, they don't know certain information. If not in their consciousness, they have to go home and ask a relative to verify. And nine times out of ten, it makes sense. And I don't know how it happens, but it does. So,
+Right. And let me just finish with that. The reason is because what I do is I'm known as a survival evidence medium, which means my specialty is really bringing through evidential details, names, places, events, things I would know nothing about. And many of the times when I'm reading the person, they don't know certain information. It's not in their consciousness, they have to go home and ask a relative to verify. And nine times out of ten, it makes sense. And I don't know how it happens, but it does. So,
 
 [00:16:33] Art Bell:  
 James, do you do things that go beyond individual readings? In other words, are you sensitive to what may be coming for all of us, or larger events as well?
@@ -479,7 +479,7 @@ Right. The measurement of time is only. It really only relates to the physical w
 When you experience contact with somebody on the other side, I guess you've been doing it so long now that it's I don't want to say ho hum for you, but
 
 [00:36:02] James Van Praagh:  
-Well, it's never ho hum because each experience is miraculous. It really is a miracle. Each it really is, and the energy of love which comes through I can't even give you in English the language here that we have because the feelings are just incredible, and that's why I do the work I do is just it's just incredible amount of love.
+Well, it's never ho hum because each experience is a miracle. It really is a miracle. Each it really is, and the energy of love which comes through I can't even give you in English the language here that we have because the feelings are just incredible, and that's why I do the work I do is just it's just incredible amount of love.
 
 [00:36:19] Art Bell:  
 Do you believe the time will ever come, and how will it come that we actually establish contact other than you know through somebody like yourself or Dannion or others?
@@ -569,7 +569,7 @@ Well, again, it goes the heaven and hell question because with one there is anot
 Is that a danger for you? In other words, have you ever run into something that, part of the expression, scared the hell out of you?
 
 [00:40:05] James Van Praagh:  
-Oh sure, and I should tell you that you know the way I work and the way the natural law really is is like attracts like. If you keep yourself in a loving place, you will only attract that which is at that level. It's like walking into a room where there's too much light; it's too bright for someone, and they have to close their eyes. The level that I work at, the level that I'm in or that I'm on, is a very loving level. So I wouldn't draw those negative things to me, but I'm not saying they're not around. But I think I'm very often very well protected too, because I made an agreement with my guides. If I did this work, then I'd be well protected, and they said you will be. I will tell you, I had a story though once. A girl came to me, complete stranger, of course, and she said, "I want to speak to my adopted brother." And I said, "Well, we'll see if he's here." And about 20 minutes later, I said, "There is a man here," and I said, "He's very interesting because he is speaking to me from the floor up towards me." And most spirit people talk to me from the top of the ceiling down to me, like the left side of me. And this is very peculiar because he's cursing at me. He's saying some horrible things to me.
+Oh sure, and I should tell you that you know the way I work and the way the natural law really is is like attracts like. If you keep yourself in a loving place, you will only attract that which is at that level. It's like walking into a room where there's too much light; it's too bright for someone, and they have to close their eyes. The level that I work at, the level that I'm in or that I'm on, is a very loving level. So I wouldn't draw those negative things to me, but I'm not saying they're not around. But I think I'm very often very well protected too, because I made an agreement with my guides. If I did this work, then I'd be well protected, and they said you will be. I will tell you, I had a story though once. A girl came to me, complete stranger, of course, and she said, "I want to speak to my adopted brother." And I said, "Well, we'll see if he's here." And about 20 minutes later, I said, "There is a man here," and I said, "He's very interesting because he is speaking to me from the floor up towards me." And most spirit people talk to me from the top of the ceiling down to me, like the left side of me. And I said, this is very peculiar because he's cursing at me. He's saying some horrible things to me.
 
 [00:41:09] Art Bell:  
 Really?
@@ -731,7 +731,7 @@ And I said to the man who was heading toward the group here, "I said, you know, 
 Right.
 
 [00:52:52] James Van Praagh:  
-So that's the sort of thing I was feeling. And I opened myself up, and I got that these were beings from the Pleiades. And all they said to me was, "We do not understand how the human being has an element known as love all around them, everywhere with them, around them, and they do not use it." That interesting? That was the message. I was like, "Oh my God."
+So that's the sort of thing I was feeling. And I opened myself up, and I got that these were beings from the Pleiades. And all they said to me was, "We do not understand how the human being has an element known as love all around them, everywhere with them, around them, and they do not use it." Isn't that interesting? That was the message. I was like, "Oh my God."
 
 [00:53:19] Art Bell:  
 Well, on one level in society right now, that's absolutely true. More and more, I'm sorry to say. On another level, some individuals are growing spiritually, but some are going in the exact opposite direction.
@@ -1458,7 +1458,7 @@ Yeah. Well, she had a heart attack and died.
 Yeah. Who had a stroke or a problem with the brain? Like a. Because what I'm telling you, what I'm getting here is this: this woman. The only sense I get is that she was totally unconscious, very unconscious, and she wasn't in control of things.
 
 [01:35:51] Art Bell:  
-Never mind. All right, there you are. I don't know if I'd like this, James, to be able to know all you just said, just based on talking to me. I don't know if I'd like that. Like. Like I don't know if I'd like that. I don't know if I would want to be in that. What you just did. To literally be in communication.
+Never mind. All right, there you are. I don't know if I'd like this, James, to be able to know all you just said, just based on talking to somebody. I don't know if I'd like that. Like. Like I don't know if I'd like that. I don't know if I would want to be in that. What you just did. To literally be in communication.
 
 [01:36:11] James Van Praagh:  
 Oh, in my space that I'm picking these things up.
@@ -1467,7 +1467,7 @@ Oh, in my space that I'm picking these things up.
 I understand, but.
 
 [01:36:15] James Van Praagh:  
-He gives me the ebb and ebbs. Oh, the ebb and ebbs. Oh, it's weird, Art. It's that's something pretty weird. But you know the thing which gets me is I get this information and the person doesn't understand some of what I'm saying and I know I'm hearing so it's like sometimes the interpretation is messed up.
+He gives me the ebb and ebbs. Oh, the ebb and ebbs. Oh, it's weird, Art. It's that's something pretty weird. But you know the thing which gets me is I get this information and the person doesn't understand some of what I'm saying and I know what I'm hearing so it's like sometimes the interpretation is messed up.
 
 [01:36:33] Art Bell:  
 Yeah.
