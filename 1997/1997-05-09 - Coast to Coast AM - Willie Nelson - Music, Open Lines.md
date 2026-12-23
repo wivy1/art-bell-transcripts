@@ -23,7 +23,7 @@ And before we went on the air, she said, " Well, the way you two guys feel about
 Honestly, when I first made a little money playing music, I felt like that I was successful. I I've been doing a lot of hard work, like picking cotton, corn, and baling hay for a little money. When I first went out, and made eight dollars playing with this Bohemian polka band when I was like nine years old. I figured that I'd hit the big time, and I've been a star ever since.
 
 [00:02:25] Art Bell:  
-Ah, so, so in other words, whenever you were working, far as you're concerned, you were a star.
+Ah, so, so in other words, whenever you were working, as far as you're concerned, you were a star.
 
 [00:02:30] Willie Nelson:  
 Yeah, I mean, I felt like it. People were coming up wanting my autograph, and so even though it might have been just two people in six years, maybe
@@ -77,7 +77,7 @@ Sure.
 And so he got us all to listen to you, and now we're all big fans.
 
 [00:05:56] Art Bell:  
-I I've got a email here I'd like to read. It says, "Art, it's early Friday morning, sitting in my office, listening to Highwaymen. The road goes on forever, and deep in reflection, ask Willie about playing at the Ferguson Unit, Texas Department of Corrections in 1974. Due to a bout with juvenile insanity, I remember that myself. I found myself there at at Christmas time that particular year. Willie and his sister Bobby played a concert there that made my situation tolerable. Many years later, I got the opportunity to thank Bobby, but never did get a chance to thank Willie, as he got off the stage quick in Mexia, Texas. Art, Willie has given a lot of his time and money just to brighten up those whose lives are, at least for the moment, somewhat less than positive. Thanks, Willie." From Tim. Do you remember doing that?
+I I've got a email here I'd like to read. It says, "Art, it's early Friday morning, sitting in my office, listening to Highwaymen. The road goes on forever, and deep in reflection, ask Willie about playing at the Ferguson Unit, Texas Department of Corrections in 1974. Due to a bout with juvenile insanity, I remember that myself. I found myself there at at Christmas time that particular year. Willie and his sister Bobby played a concert there that made my situation tolerable. Many years later, I got the opportunity to thank Bobby, but never did get a chance to thank Willie, because he got off the stage quick in Mexia, Texas. Art, Willie has given a lot of his time and money just to brighten up those whose lives are, at least for the moment, somewhat less than positive. Thanks, Willie." From Tim. Do you remember doing that?
 
 [00:06:47] Willie Nelson:  
 Yeah, I sure do. We went down there. It was a friend of ours that was serving some time down there. A guy named Sam Coleman. We went down there to do a show for him and you know the other inmates down there.
@@ -155,7 +155,7 @@ Yeah, there's some scary things beginning to happen, Willie. There's this new or
 Yeah, we may have already.
 
 [00:13:06] Art Bell:  
-Well, that's my view. We may have already. I I don't like to seem real negative about things, and you always want to try and do what's right, but we may have gone too far already, and I I don't know how you turn it around. I mean, industrial farming is increasing, the small farmers going away, it's happening more and more and more. How do you turn that around?
+Well, that's my view. We may have already. I I don't like to seem real negative about things, and you always want to try and do what's right, but we may have gone too far already, and I I don't know how you turn it around. I mean, industrial farming is increasing, the small farmer is going away. It's happening more and more and more. How do you turn that around?
 
 [00:13:26] Willie Nelson:  
 Now we have what they call factory farms, where you'll have a hundred thousand hogs in in a small farm community, then you'll have a hundred thousand chickens laying a million eggs, and then you've got ten thousand cows. It's not the way nature intended it. Where you a farm, you have a two three hundred acre farm, and you have a little this, you have chickens, cows, hogs. That's the way it's supposed to be because that way the environment can handle it. But when you put that much hog manure running off of small areas into land and water and supplies around small communities, it's a horrible situation. We've I've gone to two three maybe now, different places in the country where farmers and people who live next to these factories have called me and told me how horrible it was. We go in there and we try to call attention to it. In a lot of instances, in a couple instances, we have got those factory farms closed, and in some instances, we have them being sued or moved. So it can be done, but it's a horrible way to treat the people first of all, and then the land itself, and then the animals themselves. That's an inhuman way to raise chickens, hogs, or cattle.
@@ -1029,7 +1029,7 @@ You like Amsterdam?
 Yes, beautiful, absolutely beautiful. West of the Rockies, you're on the air with Willie Nelson. How are you doing?
 
 [01:01:18] Caller 5 (Daryl):  
-Hello, Willie. My name is Daryl, and I'm calling from Seattle, Washington, about as far across the coast across the United States as we can get apart from each other right now. But I feel so close to you. I feel like you are a father figure to me. got a pioneer spirit, man. You are what freedom is all about, and I really want to thank you for your stance on hemp because I'm a stone cold hempster. I call talk radio shows every day of my life, telling people that marijuana should be legal and that the farmers need this product, and we need to save our forests. And I was wondering, have you ever met with Woody Harrelson?
+Hello, Willie. My name is Daryl, and I'm calling from Seattle, Washington, about as far across the coast across the United States as we can get apart from each other right now. But I feel so close to you. I feel like you are a father figure to me. You've got a pioneer spirit, man. You are what freedom is all about, and I really want to thank you for your stance on hemp because I'm a stone cold hempster. I call talk radio shows every day of my life, telling people that marijuana should be legal and that the farmers need this product, and we need to save our forests. And I was wondering, have you ever met with Woody Harrelson?
 
 [01:01:54] Willie Nelson:  
 Yeah, I know Woody. He's a good friend.
@@ -1284,7 +1284,7 @@ Yeah,
 I was. So marijuana takes the place of of booze.
 
 [01:10:03] Willie Nelson:  
-For me, it has, and maybe it was a natural progression for me because whenever I used to get too drunk to know what I was doing, well, Paul English, my good friend and drummer, would bring me a big fat joint and say, "Here, smoke this." Next thing, next thing, you know, I'm laying on the floor. So at least I'm controllable. So that's the way I started switched over, and and I sort of like Paul's the way Paul was handling it than the way I was handling it. I really wasn't handling alcohol that well.
+For me, it has, and maybe it was a natural progression for me because whenever I used to get too drunk to know what I was doing, well, Paul English, my good friend and drummer, would bring me a big fat joint and say, "Here, smoke this." Next thing, next thing, you know, I'm laying on the floor. So at least I'm controllable. So that's the way I sort of switched over, and and I sort of like Paul's the way Paul was handling it than the way I was handling it. I really wasn't handling alcohol that well.
 
 [01:10:37] Art Bell:  
 Yeah, what kind of drinker were you? A lot of people. Some people get happy. Some people get belligerent.
