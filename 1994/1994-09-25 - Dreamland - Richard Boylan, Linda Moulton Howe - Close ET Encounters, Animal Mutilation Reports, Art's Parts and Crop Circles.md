@@ -486,7 +486,7 @@ Gradually, in the modern era, we've seen a program of gradualistic exposure of t
 [01:02:51] Art Bell:  
 All right, we're we're at about a break point here, Doc.
 
-[01:02:52] Richard Boylan:  
+[01:02:53] Richard Boylan:  
 Yeah, and you know, the '70s we started having close encounters. The '80s we had videotape of them, and now in the '90s, all hell is breaking loose. We have flaps all over the place, right over Sacramento, where I am. Last night there was a slow-moving green light with
 
 [01:03:11] Art Bell:  
