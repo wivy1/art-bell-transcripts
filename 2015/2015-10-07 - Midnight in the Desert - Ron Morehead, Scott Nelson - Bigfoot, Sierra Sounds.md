@@ -2156,7 +2156,7 @@ Well, the Lord would never do anything like that.
 Yeah, tell him to open up his eyes, and you can see a lot of things around. You know,
 
 [02:34:02] Art Bell:  
-Well, the Lord does many things more than even he knows. Thank you very much for the call. I'll slip into that character, Tom, calling on Skype. Hello. No, I guess not. Let's give Skinny Bob. We're going to give Skinny Bob one chance here. Hello. Going once, going twice, gone, and to the phones we go. I'm not sure where, but on the phone you're on the air.
+Well, the Lord does many things more than even he knows. Thank you very much for the call. I'll slip into that character, Tom, calling on Skype. Hello. No, I guess not. Let's give Skinny Bob. We're going to give Skinny Bob one chance here. Hello. Going once, going twice, gone, and to the phones we go to, I'm not sure where, but on the phone you're on the air.
 
 [02:34:33] Caller 15 (Millie):  
 Hi, I'm Millie in Arkansas.
@@ -2225,4 +2225,4 @@ Thank you, Art. It's our honor.
 Thank you, Art.
 
 [02:37:21] Art Bell:  
-Have a good night. All right. Well, that's it, folks. We're out of time. Out time. So we'll do it again tomorrow. And by the way, there'll be an open lines show on Friday, which is just when I do fun stuff. So, if you have a suggestion for, I don't know, a good special line, email it to me, `artbell@artbell.com`. Seems pretty easy, right? `artbell@artbell.com`. And by the way, I think Amy is just fantastic. Fantastic. Good night, all time zones.
+Have a good night. All right. Well, that's it, folks. We're out of time. Out time. So we'll do it again tomorrow. And by the way, there'll be an open line show on Friday, which is just when I do fun stuff. So, if you have a suggestion for, I don't know, a good special line, email it to me, `artbell@artbell.com`. Seems pretty easy, right? `artbell@artbell.com`. And by the way, I think Amy is just fantastic. Fantastic. Good night, all time zones.
