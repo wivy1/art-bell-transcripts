@@ -706,7 +706,7 @@ Now, I had my experience, which was just poof, and I had no precursor, none of t
 Right.
 
 [01:15:20] Art Bell:  
-That's how it happened. Was not voluntary.
+That's how it happened. It was not voluntary.
 
 [01:15:23] Albert Taylor:  
 Right.
@@ -730,7 +730,10 @@ Yes.
 In its natural state, because that's where you really come from. That's where you know things that you never ever dreamed about yourself. Once you get to that point, anything and the sky is the limit. I have not found any limitations as far as physical locations on where I could go and what I could access. But what I found out is that the physical is just a minute and very tiny part of where you can go. The non-physical is where you find the universe and things that you never dreamed existed, like life after death. Because I never believed in that. I never believed in that at all. I thought we were just this genetic accident that after you died that was it. You turned to dust. But that door swings open where you can find validation and personal validation. Not believing what I say, but you can actually experience it yourself. Where you see relatives that you know or that have passed away in the past, you can see strangers even, and you can see things, people or entities that you- that we've written books about, biblical books about like angels and things like that.
 
 [01:16:56] Art Bell:  
-Non-human entities, right?
+Non-human entities.
+
+[01:16:57] Albert Taylor:  
+Right.
 
 [01:16:58] Albert Taylor:  
 Or you can see this light that everyone talks about when they've had the near-death experience.
