@@ -883,7 +883,7 @@ Well, my mom died in 1984, and I was 19 years old, and so it was a real shock. I
 Sure.
 
 [00:58:22] Preston Dennett:  
-I saw her ghost. I'm thinking, all right, you know, I'm really flipped my lid. I'm not going to tell anyone this. I'll tell you that.
+I saw her ghost. Thinking, all right, you know, I'm really flipped my lid. I'm not going to tell anyone this. I'll tell you that.
 
 [00:58:31] Art Bell:  
 Right. I get that too. If you were to describe all this, I think in everyday life, I mean, you and I are on a program right now, that talks about this kind of thing. But you know, if this was unraveling to a stranger in a bar, it'd be a problem.

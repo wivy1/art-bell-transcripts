@@ -218,7 +218,7 @@ Right? They're all the same elements. I'm going to have to interrupt you there, 
 Yeah.
 
 [00:44:00] Art Bell:  
-Michael Heiser is my guest. So stay right where you are because it will be quite a night, ladies and gentlemen.
+Michael Heiser is my guest. So stay right where you are because it's going to be quite a night, ladies and gentlemen.
 
 [00:46:18] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-

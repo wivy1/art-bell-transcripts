@@ -30,7 +30,7 @@ Absolutely. I mean, we're at the tipping point. Back in the day, they used to sa
 That's right. That is them, and there is so much to prove it now. And I really hate taking you back to this story again, but that's what I have to do because they'd crucify me otherwise. Are- you're still married, right, to Mike Rogers' sister?
 
 [00:08:50] Travis Walton:  
-Yeah, but we've been separated a number of years, amicably, but definitely living apart.
+Yeah, but we'd been separated a number of years, amicably, but definitely living apart.
 
 [00:08:55] Art Bell:  
 Okay.

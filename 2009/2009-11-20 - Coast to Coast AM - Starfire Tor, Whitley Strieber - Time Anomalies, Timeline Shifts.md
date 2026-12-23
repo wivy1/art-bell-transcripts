@@ -1159,7 +1159,7 @@ I'm not trying to be mean or anything, but you're you know you're a little. I th
 Okay.
 
 [02:32:30] Starfire Tor:  
-Okay. Well, you know, if I'm full of myself, well, shame on me. I thought that I had touched on certain examples of time shifts. One of them is the time shift, Living Dead. Were you listening during the show when I was discussing that?
+Okay. Well, you know, if I'm full of myself, well, shame on me. I thought that I had touched on certain examples of time shifts. One of them is the time shift, Living Dead. Were you listening during the show, and I was discussing that?
 
 [02:32:48] Art Bell:  
 Hopefully, she was.

@@ -740,7 +740,7 @@ Yeah, my prediction is. I actually had a dream that President Obama went on NBC 
 So Obama goes on TV and announces that aliens do exist. Wow, that would be quite a story, wouldn't it? And then to sort of bolster the whole thing, he would have an alien there to-I don't know-to show to everybody.
 
 [00:55:22] Caller 15 (Miguel Cano):  
-Yeah, and the alien actually talks to everybody on camera. I actually have that dream; it was pretty scary.
+Yeah, and the alien actually talks to everybody on camera. I actually had that dream; it was pretty scary.
 
 [00:55:29] Art Bell:  
 Was it a scary looking alien, or was it you know?

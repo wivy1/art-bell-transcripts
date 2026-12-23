@@ -1587,7 +1587,7 @@ Oh, okay.
 Yes, front cover. Anyway, I thought I would call and share that. I believe you. I totally believe you. I follow this stuff. I try to. I'm fascinated with it, but I've never seen anything myself. Maybe someday I will, but I'd never want to have to go through the experience that you went through. And anyway, Roswells again to you guys, and thank you for taking my call.
 
 [02:47:23] Art Bell:  
-Thank you very much for this story. I thought he saw you.
+Thank you very much for the story. I thought he saw you.
 
 [02:47:27] Whitley Strieber:  
 Yeah. Yeah. Well, that's happened too, but so far

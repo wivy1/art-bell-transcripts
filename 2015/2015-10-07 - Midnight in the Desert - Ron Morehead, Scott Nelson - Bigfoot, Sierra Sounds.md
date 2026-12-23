@@ -2156,7 +2156,7 @@ Well, the Lord would never do anything like that.
 Yeah, tell him to open up his eyes, and you can see a lot of things around. You know,
 
 [02:34:02] Art Bell:  
-Well, the Lord does many things more than even he knows. Thank you very much for the call. I'll slip into that character, Tom, calling on Skype. Hello. No, I guess not. Let's give Skinny Bob. We're going to give Skinny Bob one chance here. Hello. Going once, going twice, gone, and to the phones we go to, I'm not sure where, but on the phone you're on the air.
+Well, the Lord does many things more than even he knows. Thank you very much for the call. I'll slip into that character, Tom, calling on Skype. Hello. No, I guess not. Let's give Skinny Bob. We're going to give Skinny Bob one chance here. Hello. Going once, going twice, gone, and to the phones we go. I'm not sure where, but on the phone you're on the air.
 
 [02:34:33] Caller 15 (Millie):  
 Hi, I'm Millie in Arkansas.
