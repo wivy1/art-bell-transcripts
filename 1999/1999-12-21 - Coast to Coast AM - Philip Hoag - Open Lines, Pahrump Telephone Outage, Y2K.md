@@ -287,7 +287,7 @@ Yeah. They've got you, and also KOMO at 1000.
 KOMO 1000 in Seattle.
 
 [00:14:11] Caller 3 (Mark):  
-That's what I could pick up one.
+That's what I could pick up on.
 
 [00:14:13] Art Bell:  
 Ha ha ha ha. So you're hearing me in all those places. I'm trying to tell them about our wind. Not particularly enjoyable. I was home a little bit ago. This has been the wind from hell. It's been going on and on and on and on relentlessly.

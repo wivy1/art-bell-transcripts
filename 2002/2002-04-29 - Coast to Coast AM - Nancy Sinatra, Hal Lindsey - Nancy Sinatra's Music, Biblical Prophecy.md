@@ -779,7 +779,7 @@ Well, then he's at the door. Plagues, mysterious, untreatable diseases. I get to
 Let me read something about this breakdown in children in the last days. This is from Second Timothy chapter three. It says, "But realize this: that in the last days perilous times will come, for men will be lovers of self, lovers of money, boastful, arrogant, revilers, disobedient to parents, ungrateful, unholy, without natural affection, unreconcilable, malicious, gossipers, without self-control, brutal, haters of good, treacherous, reckless, and so on." Now, one of the things thrown in the midst of all of this that seems to almost not fit is it says, "Disobedient to parents," and you see here basically a breakdown of society.
 
 [01:14:19] Art Bell:  
-Wasn't there something about honoring your parents?
+Well, there's something about honoring your parents.
 
 [01:14:21] Hal Lindsey:  
 That's right. In other words, starting back at least in our part of the world, starting back with Dr. Spock, there began to be a breakdown in authority in the home, and a lot of liberalized education and so forth set in. And what happened was a general breakdown in what had been the traditional family order of things. And once that broke down, given a few generations, it just began to increase geometrically in breakdown. So now we have parents that are afraid of their children. I mean, and rightly so.

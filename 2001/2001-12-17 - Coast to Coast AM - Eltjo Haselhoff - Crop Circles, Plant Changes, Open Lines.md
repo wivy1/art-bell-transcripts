@@ -1349,7 +1349,7 @@ Yes, that's a very good suggestion indeed. And actually, I have personally perfo
 Really?
 
 [02:30:14] Eltjo Haselhoff:  
-Yeah, and it's not a very hard thing to do. Actually, we're trying to photograph these light spheres because there are many photographs of these balls of light, and I think that in many cases there are simpler explanations. So, but if you can make a stereoscopic photograph and it appears in two separate photographs, and then you can actually not only conclude that the thing must have really been there, but you can also measure its size and its distance from the cameras and so on.
+Yeah, and it's another very hard thing to do. Actually, we're trying to photograph these light spheres because there are many photographs of these balls of light, and I think that in many cases there are simpler explanations. So, but if you can make a stereoscopic photograph and it appears in two separate photographs, and then you can actually not only conclude that the thing must have really been there, but you can also measure its size and its distance from the cameras and so on.
 
 [02:30:40] Art Bell:  
 Well, that one photograph that you mentioned, I truly would like to put that on my website for everybody to see. So my...

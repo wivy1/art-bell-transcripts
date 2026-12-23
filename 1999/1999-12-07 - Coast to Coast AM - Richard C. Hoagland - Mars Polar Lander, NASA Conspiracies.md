@@ -1826,7 +1826,7 @@ Oh yes, yes. In fact, I was going to announce that at the top of the show.
 Oh man, it was a great movie. Just saw the the trailer and it said, and they sum up the trailer very well. They say, for all time, people, men have been looking for the answers to the origins of life on Earth, but they've just been looking on the wrong planet.
 
 [02:17:49] Richard C. Hoagland:  
-Oh, I have something better, sir. All right. Remember, we have a Hollywood movie based on our work, which is at Universal, which is being given a very close hearing. I mean, the actual head of Universal called a few weeks ago and said that they they love the script. They actually find the script enthralling, and now they're discussing practicalities of budget and stuff like that. So we'll wait with bated breath to see which way they decide. But as part of this research, we've been looking at all these other sudden Mars movies coming out of Hollywood, and you know, Art, there's a big one next spring, supposed to be debuting in March, called Mission to Mars.
+Oh, I have something better, sir. All right. Remember, we have a Hollywood movie based on our work, which is at Universal, which is being given a very close hearing. I mean, the actual head of Universal called a few weeks ago and said that they they love the script. They absolutely find the script enthralling, and now they're discussing practicalities of budget and stuff like that. So we'll wait with bated breath to see which way they decide. But as part of this research, we've been looking at all these other sudden Mars movies coming out of Hollywood, and you know, Art, there's a big one next spring, supposed to be debuting in March, called Mission to Mars.
 
 [02:18:24] Art Bell:  
 Yes,
