@@ -785,10 +785,10 @@ Now that's, you know, we're up to the edge of space there.
 Well, we're looking at a volcano that is. It would be the biggest volcano that has ever erupted since Toba.
 
 [01:23:45] Art Bell:  
-I'm just trying to think, though, if you blew lava up to 150,000 feet, you'd reach super cold temperatures. You'd get rocks. Rocks would-
+I'm just trying to think, though, if you blew lava up to 150,000 feet, you'd reach super cold temperatures. You'd get rocks.
 
 [01:23:53] Robert Felix:  
-Be falling from the sky.
+Rocks would be falling from the sky.
 
 [01:23:54] Art Bell:  
 Rocks would be falling from the sky. Yes.

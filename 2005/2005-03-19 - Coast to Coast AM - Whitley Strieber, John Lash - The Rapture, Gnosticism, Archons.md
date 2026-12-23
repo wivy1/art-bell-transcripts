@@ -242,10 +242,10 @@ Lying for Christ, in other words, going out and saying and doing things that wer
 What?
 
 [00:26:25] Whitley Strieber:  
-In order to promote the Christian message, like -
+In order to promote the Christian message.
 
 [00:26:29] Art Bell:  
-What?
+Like what?
 
 [00:26:30] Whitley Strieber:  
 Well, I, I, it was small stuff. It wasn't huge. I mean, it wasn't, it wasn't some enormous. It was had to do with a political campaign in San Antonio. I don't want to get into the details there, but they're just boring. But they were willing to go out and to lie about this poor guy that was running because he was a Catholic, basically.

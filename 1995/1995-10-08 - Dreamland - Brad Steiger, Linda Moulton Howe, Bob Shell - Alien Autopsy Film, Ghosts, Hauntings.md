@@ -1150,10 +1150,10 @@ And then I have the handwriting of a ghost. The famous Borley Rectory in England
 All right. How do people get your latest?
 
 [01:29:35] Brad Steiger:  
-Well, hopefully, as with all the others, it would be in their favorite bookstore. But if not, if I may give out an 800 number, you
+Well, hopefully, as with all the others, it would be in their favorite bookstore. But if not, if I may give out an 800 number.
 
 [01:29:44] Art Bell:  
-May.
+You may.
 
 [01:29:44] Brad Steiger:  
 It is 800-777-3454.

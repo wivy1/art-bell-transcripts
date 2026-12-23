@@ -503,10 +503,10 @@ I've heard the name. Yes.
 He's the Rouse Ball Professor of Mathematics at Oxford.
 
 [00:35:44] Art Bell:  
-Yes. And
+Yes.
 
 [00:35:46] Caller 9 (Eric):  
-When he was a child, he came up with a construction called the Penrose triangle.
+And when he was a child, he came up with a construction called the Penrose triangle.
 
 [00:35:54] Art Bell:  
 The Penrose triangle.
@@ -752,10 +752,10 @@ Yeah, well, that's what I was about to ask you. In other words, where was I?
 Well, it sounds like if you didn't see your hands, your astral hands. Which, if you would have seen them, you would have definitely remembered them because they look like nothing I've ever seen before. But if you didn't experience the astral form, then that's another positive thing because that that probably implies that you were experiencing the etheric body. And the etheric body is a lot different than the astral form. It's not necessarily humanoid. It's more like a pinpoint of consciousness, or even if someone I'd say could look at you from afar, you would be this brilliant source of light, so that may be what you experience. Usually, when I have experience, because I don't always fly or travel with the astral form, I found out early on that I could leave it. And when I've done that, that's when usually I can see the room in all directions. I don't see my body. I don't look down and see my legs. There's nothing there. So that might be what you experienced.
 
 [01:03:22] Art Bell:  
-It was nothing slow about this. It was like that. I was just, I was gone. I was up there suddenly, and I was in this state of ecstasy. Right,
+It was nothing slow about this. It was like that. I was just, I was gone. I was up there suddenly, and I was in this state of ecstasy.
 
 [01:03:34] Albert Taylor:  
-And that's another indication because generally when you just have an astral projection, because not all out of body experiences are astral projection. There's some beyond the astral plane. So generally, when you have an astral projection, you don't necessarily get that wonderful feeling that you got. The wonderful feeling comes when you get closer back to where we originated, back to our natural self. So that's what it sounds like you experienced, which I think is fantastic. It's wonderful. You can't believe how happy that makes me.
+Right. And that's another indication because generally when you just have an astral projection, because not all out of body experiences are astral projection. There's some beyond the astral plane. So generally, when you have an astral projection, you don't necessarily get that wonderful feeling that you got. The wonderful feeling comes when you get closer back to where we originated, back to our natural self. So that's what it sounds like you experienced, which I think is fantastic. It's wonderful. You can't believe how happy that makes me.
 
 [01:04:05] Art Bell:  
 Well, it made me happy too. I mean, that-that is the right word. It made me more than happy. Happy is insufficient, and I wish that I could come up with the right words to impart to my audience how absolutely amazing this was. Right. The words won't come. There are simply not words for this.
