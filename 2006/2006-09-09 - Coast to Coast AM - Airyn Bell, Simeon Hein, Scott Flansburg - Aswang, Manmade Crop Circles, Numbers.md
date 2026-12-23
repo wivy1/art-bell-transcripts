@@ -1017,7 +1017,7 @@ Well, that what you just did. Isn't that what you just did?
 Well, I don't know. I don't think so. I mean, it's not like I had to twist the numbers around or anything. I mean, they're all very simple addition facts. You know, there's so many of them, and the fact that New York City is the 11th state, and there's 11 letters in New York City, and all that. Sure, you know, you can call it coincidence if you want, but I try to find deeper meaning in things, and I really believe that we live in a time dimension that it just it's just a momentary lapse of reason, and we're in this time where we're going. It's like a lesson we're learning for some higher understanding that we're going to go through. You know, you talk about paradigm shifts and dimensions and things like that. And I think between Y2K, 9/11, and all the things that are happening in the world today, this is time for that.
 
 [01:46:14] Art Bell:  
-Okay, so Scott, my name is Arthur W. Bell.
+Okay, but Scott, my name is Arthur W. Bell.
 
 [01:46:18] Scott Flansburg:  
 Right.
@@ -1525,7 +1525,7 @@ Zero, not one thing.
 Oh, very interesting. Thank you.
 
 [02:35:48] Art Bell:  
-You got it. You're very welcome. Take care. We might have time for one more Wildcard line. You're on the air. Hello.
+You got it. You're very welcome. Take care. We might have time for one more. Wildcard line, you're on the air. Hello.
 
 [02:35:55] Caller 23:  
 Hi. On that centigrade to Fahrenheit, Fahrenheit to centigrade.

@@ -394,7 +394,7 @@ Seven one two two two, or the wild card line at 702-727-1295. This is the CBC Ra
 It is indeed. I'm Art Bell. Strieber and a fascinating interview. More of it coming up in a moment. Whitley Strieber is my guest, and we've got a. We're going to get to the phones here shortly. Everybody, be patient. We're going to go through some rapid-fire important questions, hopefully, and then we're going to get to the phones. So stand by. Jody in Hawaii writes Whitley that she bought a few years ago. Communion scared her so badly she couldn't finish reading it. She didn't even want it in the house. Got rid of it. Now because of Dreamland, she's getting ready to read it again. And I just thought you'd like to know that.
 
 [00:39:21] Whitley Strieber:  
-Oh, I think she should read Breakthrough.
+Well, I think she should read Breakthrough.
 
 [00:39:24] Art Bell:  
 Oh, do you?
