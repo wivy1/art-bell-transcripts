@@ -134,7 +134,7 @@ Hello. Oh yes, I got it. Hey, oh hold on, let me turn off my radio, okay?
 Oh, yeah, thanks. That's a must. Yes, first thing all callers should do: turn off radio. Okay, all right, that's all right. Where are you?
 
 [00:17:46] Caller 4 (Damian):  
-I'm in Pomona, California. My name's Damian. Dan. And I've been listening since boy, high school. I'm about 23 right now. Actually, 24. I just had my birthday. Well, anyway, Art, I wanted to mention something that on your website for about oh since earlier this year, remember how you were having the timeline people calling up a time?
+I'm in Pomona, California. My name's Damian. And I've been listening since boy, high school. I'm about 23 right now. Actually, 24. I just had my birthday. Well, anyway, Art, I wanted to mention something that on your website for about oh since earlier this year, remember how you were having the timeline people calling up a time?
 
 [00:18:12] Art Bell:  
 Absolutely yes.
@@ -242,7 +242,7 @@ Discriminating and stuff like that
 Or worse?
 
 [00:21:14] Caller 5:  
-Right, but when you're at war with terrorists right now, I believe securing your country is the most important thing out of all. Hurting people's feelings, whether it's with racial profiling or any situation like that, is total nonsense. Odd. First thing is
+Right, but when you're at war with terrorists right now, I believe securing your country is the most important thing out of all. Hurting people's feelings, whether it's with racial profiling or any situation like that, is total nonsense, Art. First thing is
 
 [00:21:31] Art Bell:  
 You know yeah, but this is of course it's exactly the thinking that got us into the Japanese internment camps.
@@ -290,7 +290,7 @@ Which sometimes I listen to once in a while. Besides your show, there's an excel
 All right. Well, look. Not only that, thank you. But the people when the mail went through, the government really has admitted that they didn't exactly think this one through on the spot. In other words, when the letters began arriving in Washington, it really should have occurred to them to check the route that they came over. They were a little slow to do that. They knew they came through post offices, but they didn't begin to test for the possibility of anthrax until we got sick postal workers, so they were kind of slow on the draw there, but live and learn I hope. Wildcard line, you're on the air. Hello. Hello. Yes,
 
 [00:24:14] Caller 6:  
-You had a fellow on last hour, or last half hour that is, who was talking about Cuba and things going on there.
+You had a fellow on last hour, who was- last half hour that is, who was talking about Cuba and things going on there.
 
 [00:24:21] Art Bell:  
 Radio Havana. Yes.
@@ -1811,7 +1811,7 @@ Yeah, there's a lot of underlying symbolism in the sentences. Like there can be 
 Yeah, the dog. Well, that was because Crowley left the Order of the Golden Dawn and started his own A.A.
 
 [01:50:41] Caller 16:  
-Yeah, and the A.A., and if you translate in English, says Silver Star, which is also Dog Star Sirius. That's right. I've just been reading a lot of books and get into it. And the well, after coincidence and synchronicity, actually has been coming up a lot now.
+Yeah, and the A.A., and if you translate in English, says Silver Star, which is also Dog Star Sirius. That's right. I've just been reading a lot of books and getting into it. And the well, after coincidence and synchronicity, actually has been coming up a lot now.
 
 [01:50:56] Evelyn Paglini:  
 Anytime you delve into magic, synchronicity comes into play. You will find books. You will be introduced to people. You will be guided. That is what magic does. It attracts those people who can enhance you.
@@ -2138,7 +2138,7 @@ Then you're going to call in the elements of air, fire, earth, and water. All of
 Mm-hmm. All right. That's a good square answer to the question. First time caller line. You're on the air with Doctor Paglini. Hello.
 
 [02:07:00] Caller 22:  
-Hi, Art. Hi, Doctor. Hi. Yeah. Say, very interesting. That some of these things you're mentioning today, some just click with me as far as what you were just discussing. As far as medical engineering. Mm-hmm. A few thousand years back, actually a little bit more than a few thousand years back, but what I wanted to suggest and mention as far as that you might have familiarity with, because I was planning on calling Art tomorrow, is this problem that we have had from these fellows out in the east, and as far as the spiritual aspects, as far as their worshiping of their deity and their effectiveness of their methods of how they went about doing what they did, and what I wanted to say was that not only them, and I believe that they had some empowerment by doing so, but I think there might have been some other people that are not part of their group, but are with within America that are very very well familiar with the elements and tapped into them, and assisted them, and had a very nice formula, and went about doing this.
+Hi, Art. Hi, Doctor. Hi. Yeah. Say, very interesting. That some of these things you were mentioning today, some just click with me as far as what you were just discussing. As far as medical engineering. Mm-hmm. A few thousand years back, actually a little bit more than a few thousand years back, but what I wanted to suggest and mention as far as that you might have familiarity with, because I was planning on calling Art tomorrow, is this problem that we have had from these fellows out in the east, and as far as the spiritual aspects, as far as their worshiping of their deity and their effectiveness of their methods of how they went about doing what they did, and what I wanted to say was that not only them, and I believe that they had some empowerment by doing so, but I think there might have been some other people that are not part of their group, but are with within America that are very very well familiar with the elements and tapped into them, and assisted them, and had a very nice formula, and went about doing this.
 
 [02:08:24] Evelyn Paglini:  
 I will have to agree that there are some individuals across the world, as well as here in this nation, for their own gain, would join in this agenda. Yes.
@@ -2366,7 +2366,7 @@ And it would take you probably a good 10 years in order to understand the call. 
 Okay.
 
 [02:20:38] Art Bell:  
-All right. Thank you very much. Right, thank you. First time caller line, you're on the air with Dr. Paglini. Hello.
+All right. Thank you very much. All right, thank you. First time caller line, you're on the air with Dr. Paglini. Hello.
 
 [02:20:45] Caller 26:  
 Hello.

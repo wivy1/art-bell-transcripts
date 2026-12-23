@@ -2399,7 +2399,7 @@ Well, you obviously know a very great deal about it and have done a lot of it, w
 Oh, it's been an honor. Thanks.
 
 [02:28:51] Art Bell:  
-And you can be sure I'm sure we'll do it again, buddy.
+And you can be sure, I'm sure we'll do it again, buddy.
 
 [02:28:54] Preston Dennett:  
 Awesome.
