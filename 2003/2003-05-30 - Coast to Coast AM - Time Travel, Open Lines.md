@@ -1592,7 +1592,10 @@ Yeah, well, maybe there's bones in the air too, you know, or in space. What I'm 
 Yes.
 
 [01:42:43] Art Bell:  
-They're in the catacombs. We know about that. So they're looking for something they haven't told us about, and it's pretty intriguing to imagine what that might be. Do I think it's as casual as any any astronomers' observation of the heavens? No, I think that the Vatican is driven by something specific. Now, I don't claim to know what that is, or even have a hint, but I think there's more to it than meets the eyepiece. First time caller line. You're on. Actually, time travel line. You're on the air. Hello.
+They're in the catacombs. We know about that. So they're looking for something they haven't told us about, and it's pretty intriguing to imagine what that might be. Do I think it's as casual as any any astronomers' observation of the heavens? No, I think that the Vatican is driven by something specific. Now, I don't claim to know what that is, or even have a hint, but I think there's more to it than meets the eyepiece. First time caller line. You're on. Actually, time travel line. You're on the air.
+
+[01:43:14] Caller 18 (Steve):  
+Hello.
 
 [01:43:15] Caller 18 (Steve):  
 Hi, my name is Steve. I'm from New Jersey.
@@ -2489,10 +2492,10 @@ All right. Well, that's all I had. But I'm just going to keep tuning in. I just 
 So, you think the Nephilim?
 
 [02:26:26] Caller 24:  
-Well, the way the Bible describes them is they're kind of like giants, like Goliath was. And I mean, I couldn't say maybe the NBA is a bunch of. But I'm not really sure. You know, if they are that nowadays alien, the
+Well, the way the Bible describes them is they're kind of like giants, like Goliath was. And I mean, I couldn't say maybe the NBA is a bunch of. But I'm not really sure. You know, if they are that nowadays alien,
 
 [02:26:45] Art Bell:  
-NBA a bunch of Nephilim, huh?
+The NBA, a bunch of Nephilim, huh?
 
 [02:26:46] Caller 24:  
 Well, it could, you know, never know.
