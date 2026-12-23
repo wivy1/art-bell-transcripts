@@ -287,7 +287,7 @@ Well, first of all, you have to put it into your conscious mind that you have th
 Okay.
 
 [00:42:26] Pat Fregia:  
-And you begin to feel fear. When we feel fear and our heart starts to beat faster in a dream, we become very cognizant of it. And what you do instead of experiencing the fear, you say, Okay, this is a dream. This dream has a very important message for me. I'm going to look at this in a detached fashion, and what you can normally do is say, for example, turn that falling dream into a flying dream, rise above the situation, view it from a different perspective, and see it from an overall look. If, say, for example, it's a monster chasing you, instead of running, you realize that you're running, you realize that your heart is pounding, you say, okay, this is a an aspect of myself that's chasing me, and I'm going to find out where it is and why. You stop, you approach the monster, you ask it, why are you following me? What is it that you want? And you will get a response. Your subconscious mind will quit using the symbol of the monster and give you direct information.
+And you begin to feel fear. When we feel fear and our heart starts to beat faster in a dream, we become very cognizant of it. And what you do instead of experiencing the fear, you say, Okay, this is a dream. This dream has a very important message for me. I'm going to look at this in a detached fashion, and what you can normally do is say, for example, turn that falling dream into a flying dream, rise above the situation, view it from a different perspective, and see it from an overall look. If, say, for example, it's a monster chasing you, instead of running, you realize that you're running, you realize that your heart is pounding, you say, okay, this is a an aspect of myself that's chasing me, and I'm going to find out what it is and why. You stop, you approach the monster, you ask it, why are you following me? What is it that you want? And you will get a response. Your subconscious mind will quit using the symbol of the monster and give you direct information.
 
 [00:43:31] Art Bell:  
 All right. How do you know? Now I've had monsters chasing me in my dreams.
@@ -647,7 +647,7 @@ Yes.
 Oh, and it's one of the good answer.
 
 [01:19:16] Pat Fregia:  
-One of the things that frequently we don't talk about, but yes, and for many, many years. And the interesting thing about this is that I have documented probably close to different cases of people that have had, and I am very reluctant to call these dreams. I refuse almost now to do that, to recall these experiences and to relate them. And they have returned with phenomenal information that I don't think they have just creatively come from their subconscious mind. I think they were given this information. For example, one woman was given information about a new gland that is in the body that is going to help us move into this next millennium and to survive these coming earth changes and events. Another woman was given information about. She's a nurse, by the way, was given information about a change in the DNA, and the importance of the first three weeks of pregnancy for women, to keep this DNA from mutating, so to speak. Wow! All kinds of very valuable information that these are people that don't wouldn't normally have these sources.
+One of the things that frequently we don't talk about, but yes, and for many, many years. And the interesting thing about this is that I have documented probably close to different cases of people that have had, and I am very reluctant to call these dreams. I refuse almost now to do that, to recall these experiences and to relate them. And they have returned with phenomenal, phenomenal information that I don't think they have just creatively come from their subconscious mind. I think they were given this information. For example, one woman was given information about a new gland that is in the body that is going to help us move into this next millennium and to survive these coming earth changes and events. Another woman was given information about. She's a nurse, by the way, was given information about a change in the DNA, and the importance of the first three weeks of pregnancy for women, to keep this DNA from mutating, so to speak. Wow! All kinds of very valuable information that these are people that don't wouldn't normally have these sources.
 
 [01:20:36] Art Bell:  
 All right. Now you've taken me down this path, so I will proceed. I mentioned. I'm sure you heard me mention. I've got a book out nationally now called The Quickening. This book poured forth from me, and its basic contention is that in every single area of human endeavor, from politics to the economy to the environment, to foreign relations, to social behavior-you name it. Events are beginning to quicken. Events are beginning to quicken at an exponential rate, and we are headed toward an event or a series of events. And I'm not saying it's the end of the world, because I don't think that's what it is. I think it is a change of some sort. Some major change is close to occurring. You mentioned Earth changes and things of that sort. It may be leading toward something like that. I am not a prophet, so I don't try and call what it's going to be. But I think something's on the way. And what I did in this book was to document the fact that it's real, that these events are not merely manifestations of the media that we have today, the increased amount of information that we have today, that they are real events and we are in the middle of them right now. Do you have any comments?
@@ -782,7 +782,7 @@ My question is with regards to dreams: Is there any way that you can set up your
 That is an excellent question. What you do is you simply go to bed and just before you go to sleep, you start telling yourself, "This is what I want to dream about. I want to dream about this particular issue. I want to dream about this particular person," and don't give yourself any answers. Just ask the question and tell your unconscious mind that this is what you would like to dream about, and you go over this about three times.
 
 [01:41:48] Pat Fregia:  
-Now, Jim and I do this in a couple of different ways, and there's a wide variety of different ways you can do it. I write myself a pillow message. I simply write the question out on a pillow. I mean, on a piece of paper, and I crumble it up and I stick it inside of my pillowcase. Now when I roll over at night, the sound of that crumpling paper in my ears is gonna remind my subconscious. I don't know what message you have for me tonight, but this supersedes it. This is what I'm interested in receiving. Don't tell me where I blew it today and I wasn't nice to so and how I need to modify my personality. Answer this question. Okay. Now what Jim does is he writes the question down on a piece of paper and he drinks a large glass of water before he goes to bed. Because he'll get up and go to the bathroom, and when he does get up and go to the bathroom, his dream call is is closer to him rather than waiting and see. We get dreams in stages, and so we'll get act one, act two, act three, and act four. He doesn't want to wait for Act Four and then have to put the pieces together. He wants to get all the acts, all the pieces of puzzle.
+Now, Jim and I do this in a couple of different ways, and there's a wide variety of different ways you can do it. I write myself a pillow message. I simply write the question out on a pillow. I mean, on a piece of paper, and I crumble it up and I stick it inside of my pillowcase. Now when I roll over at night, the sound of that crumpling paper in my ears is gonna remind my subconscious. I don't know what message you have for me tonight, but this supersedes it. This is what I'm interested in receiving. Don't tell me where I blew it today and I wasn't nice to so-and-so and how I need to modify my personality. Answer this question. Okay. Now what Jim does is he writes the question down on a piece of paper and he drinks a large glass of water before he goes to bed. Because he'll get up and go to the bathroom, and when he does get up and go to the bathroom, his dream call is is closer to him rather than waiting and see. We get dreams in stages, and so we'll get act one, act two, act three, and act four. He doesn't want to wait for Act Four and then have to put the pieces together. He wants to get all the acts, all the pieces of puzzle.
 
 [01:42:52] Art Bell:  
 Well, there you are. That's the tooth fairy way of having your dream.
@@ -824,7 +824,7 @@ Hi. Where are you?
 Alaska.
 
 [01:44:11] Art Bell:  
-Alaska. Where in Alaska are you, Prateel?
+Alaska. Where in Alaska are you, pray tell?
 
 [01:44:14] Caller 3:  
 Anchorage.
@@ -899,7 +899,7 @@ I had a disturbing lucid dream where I was helping my brother, 15 miles south so
 All right, Tony. Thank you. Las Vegas always is destroyed in motion pictures. It's always a first. Go on. It's a lot of wishful thinking, I think. Anyway, what do you two think?
 
 [01:49:13] Pat Fregia:  
-First of all, we have to see if this had anything to do with his brother and his brother's business being destroyed, are going under, are having a lot of turbulence around the personalities that deal with the business. That's the practical level. The secondary level, because he's not involved in the business, he was just viewing this situation. Yeah, I think there's a possibility he might be given a message, and if it is a message, maybe the number 43, I believe it was 42 or 43.
+First of all, we have to see if this had anything to do with his brother and his brother's business being destroyed, or going under, or having a lot of turbulence around the personalities that deal with the business. That's the practical level. The secondary level, because he's not involved in the business, he was just viewing this situation. Yeah, I think there's a possibility he might be given a message, and if it is a message, maybe the number 43, I believe it was 42 or 43.
 
 [01:49:46] Art Bell:  
 Yes,
@@ -926,7 +926,7 @@ You did it for PBS.
 Well, originally it was done for PBS, but it never as many things that never that are done for PBS never made the air. It's a two hour how to video.
 
 [01:51:26] Art Bell:  
-Oh, that's one. And the video is $17.95. The book is $12.95. Both of them can be retrieved with the appropriate amount of money and a call to a free eight hundred number, which is 1-800-247-6553. Now, is that a twenty-four hour number?
+Oh, that's awesome. And the video is $17.95. The book is $12.95. Both of them can be retrieved with the appropriate amount of money and a call to a free eight hundred number, which is 1-800-247-6553. Now, is that a twenty-four hour number?
 
 [01:51:50] Pat Fregia:  
 Yes.
@@ -1151,7 +1151,7 @@ Yes, sure.
 Well, now lately, I'd say within the last year, let's say, I've had this dream where I'm going about my daily routine, I'm going to work or, you know, leisure time, whatever, and I'm about to arrive wherever I am, and all of a sudden I notice I'm naked. And at first I'm like, oh, I'm naked, big deal. They'll just, they don't like it. And then I start getting worried, you know, and I start wanting to cover up, and I get scared, like God, where can I go? And I feel kind of trapped.
 
 [02:17:20] Pat Fregia:  
-So this one is such a common dream. We you would be absolutely amazed. We I don't think we have ever done a show that we have not had this dream in some form or another. Really, it's very simple. Everybody, all of us at one point in our life, if we talk a lot, have this dream. You're revealing too much of yourself. You're over exposing yourself. You're revealing probably because you're going to work in the dream. You're revealing in the worst place some of the things that may be inappropriate, and may not be in your best interest to reveal. And so you need to look at that when you get when any of us get a reoccurring dream. The message is simple. It's saying, "Listen up, dummy. I've told you this before. You're not paying attention. Let me give it to you again."
+So this one is such a common dream. We you would be absolutely amazed. We I don't think we have ever done a show that we have not had this dream in some form or another. Really, it's very simple. Everybody, all of us at one point in our life, if we talk a lot, have this dream. You're revealing too much of yourself. You're over exposing yourself. You're revealing probably because you're going to work in the dream. You're revealing in the workplace some of the things that may be inappropriate, and may not be in your best interest to reveal. And so you need to look at that when you get when any of us get a reoccurring dream. The message is simple. It's saying, "Listen up, dummy. I've told you this before. You're not paying attention. Let me give it to you again."
 
 [02:18:06] Caller 6:  
 Okay, I'll check that out. I think I know what that is too.
@@ -1334,7 +1334,7 @@ Yeah, welcome to the show.
 Yeah, got a question about a dream I've had more than once, probably over a period of two or three years. I'm 27, be 27, and the dream takes place in the 30s. I don't see myself in the dream, but it starts out with a white house in the winter time. I can feel the cold as I'm walking up to the White House, and I remember an old car on the street corner. And as I walked in the front door, I know I went to the left-hand side, and there was the living room. And in the living room was about, I don't know, I'd say five or six people whom I don't know, who may have, you know, I just don't know who they are, but they waved to me like they knew me, like I was a family member coming home. There was no TV, but there was a radio in the room, so I figured this was probably the 30s, early 40s. And when I said when I waved to them and went up the top of the stairs, I could, you know, hear the creaking of the boards as I was walking up to the top of the steps, and when I got to the door and would go to open it up, I would wake up, and that's you know this is my dream of maybe a previous life or you know what could it be?
 
 [02:34:40] Pat Fregia:  
-More than likely, this is what it is, especially if you see yourself in period clothes that are not necessarily from that you would be.
+More than likely, this is what it is, especially if you see yourself in period clothes, clothes that are not necessarily from that you would be.
 
 [02:34:49] Caller 9:  
 Well, the people sitting in the room were wearing clothes of the period, but like I said, I didn't
@@ -1388,7 +1388,7 @@ How many people have this dream? You would be amazed how many people have this s
 I don't. I wouldn't care for it. What does it mean?
 
 [02:37:09] Pat Fregia:  
-There's something that they're trying to hide. There's something in their past they're trying to not look at. Now, if they've had this since early child, since childhood, fourteen, fifteen, it might be abuse. It might be something in their immediate past, not necessarily from a past life, but something from their past that they that needs to be revealed, needs to be brought to the surface and looked at. It is something that they tried to stuff in a hole, bury in a bag, can't get rid of, and it keeps coming back and over in different ways. There's something that is in the subconscious mind that is so ugly that they refuse to look at it. And probably in this case, Jim has Jim does a lot of counseling, and this is pretty common abuse situation. Do you agree, Jim?
+There's something that they're trying to hide. There's something in their past they're trying to not look at. Now, if they've had this since early child, since childhood, fourteen, fifteen, it might be abuse. It might be something in their immediate past, not necessarily from a past life, but something from their past that they that needs to be revealed, needs to be brought to the surface and looked at. It is something that they tried to stuff in a hole, bury in a bag, can't get rid of, and it keeps coming back and over and over in different ways. There's something that is in the subconscious mind that is so ugly that they refuse to look at it. And probably in this case, Jim has Jim does a lot of counseling, and this is pretty common abuse situation. Do you agree, Jim?
 
 [02:38:02] Jim Fregia:  
 Yes, I definitely agree that there's something in his background that he needs to bring out. With a situation like this, when you have a problem and it's in your unconscious mind, when you bring it to the conscious mind and face it, then you can handle it and it'll go away. But as long as it stays in the unconscious, it'll continue to bother you.
@@ -1658,7 +1658,7 @@ My wife is using portable phone, and the phone went dead.
 I see.
 
 [02:49:22] Jim Fregia:  
-Battery ran out. No, I think that the I think the lady is very gifted, frankly, and I think it's extremely important that she develop these gifts. We've had people tell us that, well, I don't want this bad news. Well, whether you want it or not, if you can get information of this sort, you should continue encouraging it.
+Battery ran out. No, I think that the I think the lady is very gifted, frankly, and I think it's extremely important that she develop these gifts. We've had people tell us that, well, I don't want all this bad news. Well, whether you want it or not, if you can get information of this sort, you should continue encouraging it.
 
 [02:49:40] Art Bell:  
 All right, we've got again. And record it. We've got a big old hum on the line, but let's go back to the wild card line and take one more call. You're on the air with the Dream Team. Hello.
