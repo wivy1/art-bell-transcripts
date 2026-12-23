@@ -1006,7 +1006,7 @@ All right, hold it right there, doctor. We're at the top of the hour. We're goin
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:24] Art Bell:  
-It is. Welcome to the University of the Knowledge of Nights. Or would that be knowledge in the night? Doctor Bruce Lipton, this hour is my guest, and in a moment we'll move over to you. In other words, we'll take calls. Stay right there. The good doctor's book is "The Biology of Belief: Unleashing the Power of Consciousness." And I suppose in that book you describe exactly how to unleash that power. Is that correct?
+It is. Welcome to the University of the Knowledge of Night. Or would that be knowledge in the night? Doctor Bruce Lipton, this hour is my guest, and in a moment we'll move over to you. In other words, we'll take calls. Stay right there. The good doctor's book is "The Biology of Belief: Unleashing the Power of Consciousness." And I suppose in that book you describe exactly how to unleash that power. Is that correct?
 
 [02:14:10] Bruce Lipton:  
 Well, we describe how it works and how you can get to it, and it's a book and a it's a science book written for the lay audience, and if they go to the website, there's a place on there they can get information on the book. They can actually read a chapter, because its design was to take that leading edge science and make it everyday kind of knowledge.
@@ -1015,7 +1015,7 @@ Well, we describe how it works and how you can get to it, and it's a book and a 
 I think that's very wise. A lot of authors are deciding to put their first chapters up on the web, and it's a very effective strategy.
 
 [02:14:37] Bruce Lipton:  
-Well, it gives them a chance to see what they're getting into. I mean, I bought like Stephen Hawking's Beyond Time and got about halfway through it and started realizing I'm reading the same chapter over and over and over again, and then put it on the shelf only to find that almost everybody else that I know got the book, ended up doing the same thing, and that is, if you make the science that complex, it lost the value. So you can write it, I and this is what the opportunity is to see. You can write about science and make it readable.
+Well, it gives them a chance to see what they're getting into. I mean, I bought like Stephen Hawking's Beyond Time and got about halfway through it and started realizing I'm reading the same chapter over and over and over again, and then put it on the shelf only to find that almost everybody else that I know who got the book, ended up doing the same thing, and that is, if you make the science that complex, it lost the value. So you can write it, I and this is what the opportunity is to see. You can write about science and make it readable.
 
 [02:15:05] Art Bell:  
 All right, your work would suggest neo-Darwinian theory does not fully reflect how life arose on the planet. Does this new biology support evolution or creationism in a way or what?
@@ -1408,7 +1408,7 @@ That's on the website right now.
 Oh, you've already got it there.
 
 [02:52:32] Bruce Lipton:  
-You can go on the website. There's a belief book. It says book site information. Click on that, and you'll get all the details of the book. And for those on this show that buy the book, actually, when they click on the website `brucelipton.com`, there's also a free gift. If you buy a book from this show, you'll get a chapter from a wonderful book called Healing Yourself, Healing the Planet, an important insight into the fact that we are indeed on an evolutionary track right now that is going to cause something to happen in the next few years. And those people that are aware with consciousness are going to be able to get through this. And those people that are not acting with consciousness are going to be lost, and it's just going to be like a very strange world coming up. It's kind of strange every day now, actually.
+You can go on the website. There's the belief book. It says book site information. Click on that, and you'll get all the details of the book. And for those on this show that buy the book, actually, when they click on the website `brucelipton.com`, there's also a free gift. If you buy a book from this show, you'll get a chapter from a wonderful book called Healing Yourself, Healing the Planet, an important insight into the fact that we are indeed on an evolutionary track right now that is going to cause something to happen in the next few years. And those people that are aware with consciousness are going to be able to get through this. And those people that are not acting with consciousness are going to be lost, and it's just going to be like a very strange world coming up. It's kind of strange every day now, actually.
 
 [02:53:23] Art Bell:  
 Boy, you're not kidding.
