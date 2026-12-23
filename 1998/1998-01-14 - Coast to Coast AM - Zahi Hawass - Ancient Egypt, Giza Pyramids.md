@@ -170,7 +170,7 @@ The Sphinx is not smiling. I meant by the Sphinx that all of us are Egyptian are
 Oh.
 
 [00:13:22] Zahi Hawass:  
-Will open the third pyramid next week when I go back. Our president will come to the Sphinx and announce to the world that we restored the Sphinx and we'll open also Queen's the pyramids of the queens of Cheops.
+We'll open the third pyramid next week when I go back. Our president will come to the Sphinx and announce to the world that we restored the Sphinx and we'll open also Queen's the pyramids of the queens of Cheops.
 
 [00:13:38] Art Bell:  
 Wow!
@@ -857,7 +857,13 @@ Yes. Oh. Is going to be done by the by Hawaii State University in Honolulu, and 
 When do you think all of this information will generally be released to the world?
 
 [01:12:47] Zahi Hawass:  
-I mean, part of it should be. I should have some of it in the cruise. Of course, I will tell all the data that we have and all the information. I will tell the people about all of that.
+I mean, part of it should be. I should have some of it in the cruise.
+
+[01:12:53] Art Bell:  
+Of course.
+
+[01:12:54] Zahi Hawass:  
+I will tell all the data that we have and all the information. I will tell the people about all of that.
 
 [01:13:01] Art Bell:  
 Doctor. If we have, if we wanted to, could we build another great pyramid today?
@@ -887,7 +893,13 @@ Oh, good morning, Art. My name is Mark, Kansas City. Kansas City.
 All right.
 
 [01:14:00] Caller 4 (Mark):  
-Yes, and a question for the good doctor. Good morning. Morning. I'd like to know if the pyramids, over the period of time since they've been built, if you've noticed any settling in them at all, of course, falling with ground level. That's all I had at this time.
+Yes, and a question for the good doctor. Good morning.
+
+[01:14:02] Zahi Hawass:  
+Good morning.
+
+[01:14:03] Caller 4 (Mark):  
+I'd like to know if the pyramids, over the period of time since they've been built, if you've noticed any settling in them at all, of course, falling with ground level. That's all I had at this time.
 
 [01:14:14] Art Bell:  
 All right. Have they settled? In other words, have they? A much as when you get a new house and it rains, why the house will settle. Have the pyramids done all the settling they're going to do, or is it still going on?
