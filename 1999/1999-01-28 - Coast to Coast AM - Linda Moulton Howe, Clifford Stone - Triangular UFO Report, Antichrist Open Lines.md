@@ -1699,7 +1699,7 @@ Thank you, Emily.
 Okay,
 
 [01:42:55] Art Bell:  
-Night. Take care. On my Antichrist line, you are up next. Better up. Turn your radio down, Antichrist.
+Night. Take care. On my Antichrist line, you are up next. Batter up. Turn your radio down, Antichrist.
 
 [01:43:04] Caller 13:  
 Oh, this is Antichrist line.
