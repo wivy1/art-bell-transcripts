@@ -752,7 +752,7 @@ Well, he did. He believed that there would be a way at some point in the future,
 I don't know.
 
 [00:50:09] Brendan Cook:  
-You know, I'm sorry. It was done in the '80s. It was done by a guy named Dr. George Meek, and I'm sure you've heard about this art. He had actually, and for some reason, nobody's followed up on this since. But he did end up building a machine that somehow was allowing communication from the other side using different frequencies to interact with our side. And you know, we were lucky enough that somebody had sent us these tapes of these recordings that George Meek had done. And it was just so amazing to hear him talking and having this entity on the other side responding to him.
+You know, I'm trying to. I'm sorry. It was done in the '80s. It was done by a guy named Dr. George Meek, and I'm sure you've heard about this art. He had actually, and for some reason, nobody's followed up on this since. But he did end up building a machine that somehow was allowing communication from the other side using different frequencies to interact with our side. And you know, we were lucky enough that somebody had sent us these tapes of these recordings that George Meek had done. And it was just so amazing to hear him talking and having this entity on the other side responding to him.
 
 [00:50:53] Art Bell:  
 My God, you've heard the tapes?
@@ -1456,7 +1456,7 @@ Gotta put you on edge a little bit. So how many of you went in?
 It was all five of us.
 
 [01:34:39] Art Bell:  
-Yeah, five. All right. When you go into a big place like a prison, for example, do you the five of you? Do you disperse? How do you do it? You all spread up.
+Yeah, five. All right. When you go into a big place like a prison, for example, do you the five of you? Do you disperse? How do you do it? Are you all spread up?
 
 [01:34:51] Barbara McBeath:  
 Yeah, we have walkie talkies to keep in touch with each other, keep in contact with one another.
