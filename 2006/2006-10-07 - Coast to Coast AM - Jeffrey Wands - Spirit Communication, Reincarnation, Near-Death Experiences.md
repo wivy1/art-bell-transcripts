@@ -1402,7 +1402,7 @@ Oh, I'm in KEX. I'm in Oregon.
 Right. Okay. Well, there is a dead zone off the Oregon coast, but there are now, as I think, about 200 dead zones worldwide, sir, and they're getting gigantic. This is scary stuff. Anyway, go ahead.
 
 [02:15:32] Caller 15:  
-Yes, it is. Okay, I have two quick questions. One for you, Art. Very wonderful, strong name for a young man would be Ace. That's what I named my son, and it's been great. And for Jeff, how can one go about to refine one's abilities?
+Yes, it is. Okay, I have two quick questions. One for you, Art. A very wonderful, strong name for a young man would be Ace. That's what I named my son, and it's been great. And for Jeff, how can one go about to refine one's abilities?
 
 [02:15:53] Jeffrey Wands:  
 I tell people there's different exercises. I think it's more in being able to like learn to focus and do things with concentration. Most people can't sit still more than three four minutes a day. So I describe little exercises that you can do to try to hone that. You could do it through psychometry, which is the idea of taking an object and being able to pick up the vibrations from that particular object. There's all different levels of that that you can do, but that would be. But I usually tell people the first step is learning how to meditate, maybe three four days, three four minutes a day.
@@ -1735,7 +1735,7 @@ The one who did it out of spite.
 Yeah, that's a good point. It does sound like that's exactly what Jeffrey's found.
 
 [02:37:04] Jeffrey Wands:  
-Very much so, and I was just actually when you were saying, I was just thinking of another instance that I had. I had a elderly gentleman that was married to his wife for 62 years. He went out to get milk, and the wife had a massive heart attack and died. And he had this terrible grief process with this because he wasn't there, and he thought he could call the ambulance, and he ended up taking his own life in the garage. You know, from the point of starting the car and letting the carbon monoxide get to him, and the family was extremely upset. They were very Catholic, and they were extremely upset because he killed himself. That he wasn't going to get there, and you know that's a perfect example, like what your caller was saying about how you interpret, you know, what's written.
+Very much so, and I was just actually when you were saying, I was just thinking of another instance that I had. I had an elderly gentleman that was married to his wife for 62 years. He went out to get milk, and the wife had a massive heart attack and died. And he had this terrible grief process with this because he wasn't there, and he thought he could call the ambulance, and he ended up taking his own life in the garage. You know, from the point of starting the car and letting the carbon monoxide get to him, and the family was extremely upset. They were very Catholic, and they were extremely upset because he killed himself. That he wasn't going to get there, and you know that's a perfect example, like what your caller was saying about how you interpret, you know, what's written.
 
 [02:37:42] Art Bell:  
 All right, listen, we're at the end of this episode, Jeffrey. Another Door Opens is your book. How long has it been out now?
@@ -1744,7 +1744,7 @@ All right, listen, we're at the end of this episode, Jeffrey. Another Door Opens
 It's just been out, actually, about three weeks.
 
 [02:37:52] Art Bell:  
-All right, well, let's hope this kicks it right in the tail end, and it does really well. If you're interested in what Jeffrey's had to say tonight, you want to follow up on it. Another Door Opens is his book, and I suppose that door is available on `amazon.com`, right?
+All right, well, let's hope this kicks it right in the tail end, and it does really well. If you're interested in what Jeffrey's had to say tonight and you want to follow up on it, Another Door Opens is his book, and I suppose that door is available on `amazon.com`, right?
 
 [02:38:06] Jeffrey Wands:  
 Yes, it is.
