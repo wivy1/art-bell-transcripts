@@ -513,7 +513,7 @@ Okay.
 Unusually, we have a good connection. So yeah, you can be a little further back. so then, did you know anything when you before you first put pen to paper? Did you know anything about the effects of the human body, physiologically physiological effects in microgravity?
 
 [00:52:22] Tess Gerritsen:  
-Only what I had been reading, you know, in the popular literature, in newspapers. I think I'm a pretty well-informed person, but it did involve quite a bit of research in aerospace medicine.
+Only what I had been reading, you know, in the popular literature and newspapers. I think I'm a pretty well-informed person, but it did involve quite a bit of research in aerospace medicine.
 
 [00:52:33] Art Bell:  
 I would think, for example, you might go and talk to somebody in NASA or NASA itself. Did you try that?
