@@ -160,7 +160,7 @@ I'd like to just-I was just wanted to call in. I've-I'm not one to be like a doo
 We're becoming less civilized.
 
 [00:32:35] Caller 5 (Chris):  
-Yeah, and that's I believe that's one of the final things of a civilization before it collapses that people go and go to the poor and the lower class and what some people would call the middle class, but I would even call it just a just an uneducated, slaying class start to take over, and all the people want to be you know just because you make four hundred million dollars selling records or whatever doesn't mean that you know people in society should listen to you or want to be you.
+Yeah, and that's I believe that's one of the final things of a civilization before it collapses that people go and go to the poor and the lower class and what some people would call the middle class, but I would even call it just a just an uneducated, slaying class starting to take over, and all the people want to be you know just because you make four hundred million dollars selling records or whatever doesn't mean that you know people in society should listen to you or want to be you.
 
 [00:33:06] Art Bell:  
 That's right.
@@ -730,10 +730,10 @@ Yes, that was George interviewing him.
 That's quite right.
 
 [01:25:21] Charles Shults III:  
-Yes, he basically said more or less that the government had alien hardware stashed somewhere. If you really listen to what he said, he didn't say it in so many words, but by implication, and that's a very unusual thing to hear. Somebody of that background say.
+Yes, he basically said more or less that the government had alien hardware stashed somewhere. If you really listen to what he said, he didn't say it in so many words, but by implication, and that's a very unusual thing to hear somebody of that background say.
 
 [01:25:35] Art Bell:  
-Yeah, one of the men who walked upon the moon is saying that, and the astronauts are saying a lot more too if you listen very carefully. Even Neil Armstrong has said things intended to get the real thinkers out there energized and really thinking. From the high desert, in the midst of the darkness, I'm Art Bell.
+Well, one of the men who walked upon the moon is saying that, and the astronauts are saying a lot more too if you listen very carefully. Even Neil Armstrong has said things intended to get the real thinkers out there energized and really thinking. From the high desert, in the midst of the darkness, I'm Art Bell.
 
 [01:26:34] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at 775-727-1295. The first time caller line is 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
