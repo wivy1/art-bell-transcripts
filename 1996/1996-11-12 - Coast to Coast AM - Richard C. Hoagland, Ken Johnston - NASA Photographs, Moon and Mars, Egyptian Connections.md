@@ -976,16 +976,16 @@ Richard, all I'm trying to tell you in a kindly way is you're beginning to step 
 Who cares?
 
 [01:49:53] Art Bell:  
-Well, I know. I don't. I understand. I'm
+Well, I know. I don't. I understand.
 
 [01:49:55] Richard C. Hoagland:  
-After the truth.
+I'm after the truth.
 
 [01:49:56] Art Bell:  
-I understand. West of the Rockies, and I'm not
+I understand. West of the Rockies.
 
-[01:49:58] Richard C. Hoagland:  
-Alone.
+[01:49:57] Richard C. Hoagland:  
+And I'm not alone.
 
 [01:49:58] Art Bell:  
 West of the Rockies, you're not alone now. You're on the air with Richard C. Hoagland.
