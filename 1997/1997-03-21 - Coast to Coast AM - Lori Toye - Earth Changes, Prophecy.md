@@ -1451,10 +1451,10 @@ I am wearing Dr. Fred Bell's Palladian necklace.
 Anyway, they they discovered that the same elements are contained there as the elements that David Hudson is doing his. incredible research with right now.
 
 [02:03:47] Art Bell:  
-All right, let's move on west of the Rockies. You're on the air with Lori Toye. Good morning.
+All right, let's move on west of the Rockies. You're on the air with Lori Toye.
 
 [02:03:52] Caller 9 (Smoker Dave):  
-Good morning, Art. Good morning, Lori.
+Good morning. Good morning, Art. Good morning, Lori.
 
 [02:03:53] Lori Toye:  
 Good morning.
@@ -2087,10 +2087,10 @@ Well, there's. Believe me, a lot of listeners in Kansas City right now. What do 
 Well, in the prophecies, they said that that was going to be a sort of a major spiritual area after the times of changes, and that the prophecies for Kansas City is that it would be sort of like a intergalactic portal, and that in that area, that that would that would be an area where we would have maybe intercolonization between our world and other systems, other worlds. Almost like I guess I could sort of imagine like the bar in Star Wars or something like that. But very interesting prophecy that somewhat correlates that Omaha, Nebraska prophecy.
 
 [02:46:55] Art Bell:  
-Well, I can almost hear the people at KCMO going, "Cool, you've got to have a sense of humor about all of this." You do. Yeah, first time caller line. You're on the air with Lori Toye. Hi.
+Well, I can almost hear the people at KCMO going, "Cool, you've got to have a sense of humor about all of this." You do. Yeah, first time caller line. You're on the air with Lori Toye.
 
 [02:47:06] Caller 22:  
-Good morning.
+Hi. Good morning.
 
 [02:47:07] Art Bell:  
 Good morning. Where are you?
