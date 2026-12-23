@@ -32,7 +32,7 @@ Yeah, I am on the web as we speak.
 What the hell's going on?
 
 [00:13:17] Richard C. Hoagland:  
-Well, I don't want to, you know, get out ahead of ourselves here, but I think that the last couple of nights could be historic. This is looking better and better and better. Let me tell you what, the engineer in question now has an identity. His name is Paul Dore, D O R E. He is a well-known engineer with the British military-industrial complex.
+Well, I don't want to, you know, get out ahead of ourselves here, but I think that the last couple of nights could be historic. This is looking better and better and better. Let me tell you why. The engineer in question now has an identity. His name is Paul Dore, D O R E. He is a well-known engineer with the British military-industrial complex.
 
 [00:13:42] Art Bell:  
 All right, this is now the first engineer, the one that people declared his information was a hoax.
@@ -591,7 +591,7 @@ To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial yo
 All right, we're back, and I'm going to delay the caller on the wildcard line for a moment, and I'm going to bring a real SETI person, Seth Shostak, on the air. He still, I'm convinced, thinks that this is probably a hoax, but I want to talk to him anyway. Seth, are you there?
 
 [00:58:53] Seth Shostak:  
-Definitely here, Art.
+I'm definitely here, Art.
 
 [00:58:53] Art Bell:  
 All right. You did make it into my website, right?

@@ -220,7 +220,7 @@ You're very welcome. This is Art, sir.
 Oh, I'm on the air. Okay.
 
 [00:26:36] Art Bell:  
-Yeah, that's how. I don't have call screeners, so you just oh go on.
+Yeah, that's how. I don't have call screeners, so you just oh go on the air.
 
 [00:26:39] Caller 4:  
 Okay, great. Listen, I really want to thank you, Art, for that interview and asking Candice some tough questions there. I don't know if you've had these folks on as guests, but did you ever have Dan Gifford, the retired journalist who did the Rules of Engagement documentary?
@@ -427,7 +427,7 @@ I don't know about souls.
 Well, I thought only the soulful got raptured.
 
 [00:35:45] Caller 7 (Dan):  
-But anyhow, cause you got to really know.
+But anyhow, the cause is neutrinos.
 
 [00:35:48] Art Bell:  
 All right. Well, listen. I appreciate the thought, but according to strict religious folk, animals don't have souls. I'm not so strict. I think they do. I, in fact, I absolutely, I believe as much in animals having souls as I do in people having souls. How's that for a shocker? I have four cats now. We have four cats now, you know, and they are as individual in temperament and personality and emotion, emotion. That's right, emotion. As a lot of people I know, and maybe a little more so than some. So I believe they have souls. I have always believed that. Shocking? You think that's shocking? So I think, and plus I think that a higher percentage of soulful animals will rise when the rapture comes, when and if it comes, as human beings. In fact, might even be three to one. Who knows? Wildcard line, you're on the air. Good morning.
@@ -1225,7 +1225,7 @@ Well, they're not. No, I don't have four feral cats. I have one really feral cat
 Yeah, but he's educating the other three.
 
 [01:12:45] Art Bell:  
-For the thought, sir, and good night. They do give each other looks from time to time. Got to make you wonder. But I do have one extremely feral cat, extremely feral. I mean, he is as wild as they come, and he still is. He will never get near another human being. Myself, for the most part, my wife a little bit, but pretty much me. And anybody else would be in danger of lost skin on sight. West of the Rockies, you're on the air. Hello.
+Thanks for the thought, sir, and good night. They do give each other looks from time to time. Got to make you wonder. But I do have one extremely feral cat, extremely feral. I mean, he is as wild as they come, and he still is. He will never get near another human being. Myself, for the most part, my wife a little bit, but pretty much me. And anybody else would be in danger of lost skin on sight. West of the Rockies, you're on the air. Hello.
 
 [01:13:19] Caller 18 (Vicky):  
 Hi.
@@ -2146,7 +2146,7 @@ Are you saying the fourth seal is opened?
 Yes, I am saying the fourth seal is opened.
 
 [01:43:34] Art Bell:  
-You realize, then, you're talking about the end times.
+You realize, then, you're talking about the end, end times.
 
 [01:43:38] Caller 30 (Kathy):  
 Well, yes, but it'll stretch out a little.
@@ -2386,7 +2386,7 @@ Yeah, the Salty's killing his family members, this bet guy today, forty-one deat
 You know that wouldn't be my first guess. My first guess would be that the crop circles are trying obviously now to tell us something very loudly. But I'm not so sure that the crop circles I would assign as affecting what's going on. More like a reflection of what's going on. I, in other words, I don't think they're a causative factor.
 
 [01:53:05] Caller 33 (Keith):  
-That's just something put together. Also, to a noted a little while back, you said you could feel something happening, and you being the writer of The Quickening. What do you think? What do you think is going to happen?
+That's just something put together. Also, too, I noted a little while back, you said you could feel something happening, and you being the writer of The Quickening. What do you think? What do you think is going to happen?
 
 [01:53:18] Art Bell:  
 Okay, I'll give you my answer to that. I don't know in terms of what is going to happen. I don't know, but I have never quite felt a period of time like that which I feel right now. Since I wrote that book, I documented what I felt then and felt very strongly. And I would say now that feeling is magnified. That something large is imminent. I know that's very vague, but I'm not a prophet. All I can tell you is what I feel. Events are accelerating in every aspect of human life, and it's all actually headed somewhere. There is going to be an event, perhaps not the world-ending event that some imagine might occur, or the biblical event that others imagine might occur, as the seals are cracked open one by one, but something big. Something big is getting ready to happen. Everything points to it: the behavior of humans, our economy, the behavior of animals, our weather, our environment in general. We've got a the commander of the International Space Station sending what to me reads like a dire warning, as he looks back at Earth about what's going on down here. These crop circles, fascinating stuff. Are they real? Don't know. Certainly, they're not proven to be fake. In fact, quite the opposite. Thus far, we'll see what Levengood says, but even he's not the final authority on that. We've got people saying they could not be done on the ground. That means either a) they were done from the air with lasers of some sort, or they were done from space, but they weren't done on the ground. So either way, you got to figure you got a big story there, right? West of the Rockies, you're on the air. Hello.

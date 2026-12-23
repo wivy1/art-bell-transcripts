@@ -907,7 +907,7 @@ Got it, John. Hold on, John Lash, all the way from Belgium, is my guest, and I g
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:11] Art Bell:  
-It is, and from all the way in Belgium, John Lash is here, and what he is saying this night seems to be resonating with many of you out there quite well. Mike in Kent, Washington says, "You know, I've long thought that Greys and other visitors envy us for our emotions and ability to experience feelings. Many abductions seem to be centered on forcing the abductee to relive emotions and emotional experiences." Or this from area in Fort Lauderdale, Florida, Mr. Bell. I'm rather new listener to C2C, and in addition to saying I love the program as usual, thank you. I wanted to thank you for tonight's guest as a Wiccan. I'm rather proud to have my religious ancestors given the credit they deserve. Today is our Ostara holiday. Blessed be. So, and and then from Christians, they see this course as proof of angelic presence. So it's resonating obviously with a lot of people, but for different reasons.
+It is, and from all the way in Belgium, John Lash is here, and what he is saying this night seems to be resonating with many of you out there quite well. Mike in Kent, Washington says, "You know, I've long thought that Greys and other visitors envy us for our emotions and ability to experience feelings. Many abductions seem to be centered on forcing the abductee to relive emotions and emotional experiences." Or this from area in Fort Lauderdale, Florida, Mr. Bell. I'm a rather new listener to C2C, and in addition to saying I love the program as usual, thank you. I wanted to thank you for tonight's guest as a Wiccan. I'm rather proud to have my religious ancestors given the credit they deserve. Today is our Ostara holiday. Blessed be. So, and and then from Christians, they see this course as proof of angelic presence. So it's resonating obviously with a lot of people, but for different reasons.
 
 [01:30:22] Unknown Speaker 5:  
 Would you?
@@ -2038,4 +2038,4 @@ It's been a lot of fun. Good night.
 Good night.
 
 [02:54:10] Art Bell:  
-All right, actually, good morning. It's probably middle morning there or something. From the high desert, I am Art Bell. See you tomorrow night. Good night.
+All right. Well, actually, good morning. It's probably middle morning there or something. From the high desert, I am Art Bell. See you tomorrow night. Good night.
