@@ -2049,7 +2049,7 @@ Yeah. That's weird. Here we go.
 Can you tell us what it's like where you're at?
 
 [02:16:43] Art Bell:  
-All right. I didn't eat today. I think I'm overtime for a break here, so let me do that. You're listening to Dark Matter and Voices from the Other Side. Clearly, I believe that.
+All right. I didn't eat today. I think I'm over time for a break here, so let me do that. You're listening to Dark Matter and Voices from the Other Side. Clearly, I believe that.
 
 [02:19:27] Ross Mitchell (recording):  
 Wanna take a ride? To call Dark Matter with Art Bell and be part of the Sirius XM's VLS, very large signal. Please call 1-855-REAL-UFO. That's 1-855-732-5836.
