@@ -71,7 +71,7 @@ Well, let me continue with this meeting because at the meeting you and Robert ca
 Rory Milliken is the representative of the Canadian government.
 
 [00:15:08] Richard C. Hoagland:  
-The Canadian government rep, yes.
+He's the Canadian government rep, yes.
 
 [00:15:09] Art Bell:  
 He was there at the meeting.
@@ -113,7 +113,7 @@ Right. Right. He then shows up in a 1987 expedition back to Egypt, ostensibly lo
 You are absolutely right, and this is where we were stunned in that this statement was made in the Egyptian press in March of this year by Dr. Zahi Hawass himself, who, as I understand, is a very, very good and personal friend of Dr. Farouk El-Baz.
 
 [00:17:40] Richard C. Hoagland:  
-Well, Dr. El-Baz, I was able to demonstrate to Joe Schor is a pivotal figure connecting the NASA evidence we have of an extraordinary and sustained interest in Egypt, in Egyptian mythology, in the constellations of Osiris, Orion, Sirius, Ursa-I'm sorry, Canis Major, Aldebaran, Taurus-that whole Duat region of the sky shows up not only in key NASA documentation relating to the space program, but in terms of personnel connecting Egypt and the American space program. And when I laid all this out to Joe Schor, my reason for doing it was to basically say, "Look, Joe, we're all playing in a sandbox where there have been lots of other people before us with much higher power and connections and agendas that we are not aware of. Be careful." And he has apparently taken that dictum to heart. And one of the things he has done is to invite me to be present, and the other thing he did at my urging was to tender an invitation to you, gentlemen, to have a private meeting with him. And I know that the substance of that meeting was to discuss how you can be present also when these investigations are pursued on the plateau.
+Well, Dr. El-Baz, I was able to demonstrate to Joe Schor is a pivotal figure connecting the NASA evidence we have of its extraordinary and sustained interest in Egypt, in Egyptian mythology, in the constellations of Osiris, Orion, Sirius, Ursa-I'm sorry, Canis Major, Aldebaran, Taurus-that whole Duat region of the sky shows up not only in key NASA documentation relating to the space program, but in terms of personnel connecting Egypt and the American space program. And when I laid all this out to Joe Schor, my reason for doing it was to basically say, "Look, Joe, we're all playing in a sandbox where there have been lots of other people before us with much higher power and connections and agendas that we are not aware of. Be careful." And he has apparently taken that dictum to heart. And one of the things he has done is to invite me to be present, and the other thing he did at my urging was to tender an invitation to you, gentlemen, to have a private meeting with him. And I know that the substance of that meeting was to discuss how you can be present also when these investigations are pursued on the plateau.
 
 [00:19:04] Graham Hancock:  
 I would like to state immediately in response to that, Richard, that we cannot be party to anything about which the public is not fully informed. That may be naive; it may not be geopolitical, but we think that absolute honesty and openness and public accountability are essential in this matter.
@@ -188,7 +188,7 @@ Personality extraordinary personality problems, occasioned because of both indiv
 Yeah,
 
 [00:27:53] Richard C. Hoagland:  
-But the fact you are aware, I've shown you the documents. The fact is that when that Rubicon was crossed, when John West, for whatever reason, and I know Robert, you urged him not to do that. You counselled him to be far more diplomatic. When he took those steps, he basically, you know, cut himself off by his own choice and own action, because the reaction on the other side, where opinions and and attitudes and emotions are very strongly held in the Middle East, was violent and and flung back in his face, so to speak.
+But the fact you are aware, I've shown you the document. The fact is that when that Rubicon was crossed, when John West, for whatever reason, and I know Robert, you urged him not to do that. You counselled him to be far more diplomatic. When he took those steps, he basically, you know, cut himself off by his own choice and own action, because the reaction on the other side, where opinions and and attitudes and emotions are very strongly held in the Middle East, was violent and and flung back in his face, so to speak.
 
 [00:28:28] Robert Bauval:  
 What I urged him not to do was to take a position that would cause a confrontation with Joe Schor at the time. But
