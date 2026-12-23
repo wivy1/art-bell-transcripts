@@ -2180,7 +2180,7 @@ And I just want- I was listening to JC and he said something Canadian invasion. 
 Yes.
 
 [03:02:23] Caller 33:  
-And he would be great to be a guest. He did a show that takes place in a small town in Washington State, Rosalia, Washington, kind of a play on Roswell, New Mexico.
+And he would be great to be a guest. He did a show that takes place in a small town in Washington State, Roswell, Washington, kind of a play on Roswell, New Mexico.
 
 [03:02:32] Art Bell:  
 Oh.
