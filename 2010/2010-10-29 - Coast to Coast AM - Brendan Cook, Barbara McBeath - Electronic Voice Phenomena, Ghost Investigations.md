@@ -1182,7 +1182,7 @@ Either way, it's a baby.
 It's a baby.
 
 [01:24:28] Art Bell:  
-Yeah, yeah. There's no question about that. It's a baby, and I don't know what kind of range your mics have. I don't even know actually that the mic is picking up the sound anyway. And I guess we ought to talk about that. Could it? Could it be? And do you wonder if it's some other element in the recording device picking this up? In other words, somehow imprint being imprinted on the recording device.
+Yeah, yeah. There's no question about that. It's a baby, and I don't know what kind of range your mics have. I don't even know actually that the mic is picking up the sound anyway. And I guess we had to talk about that. Could it? Could it be? And do you wonder if it's some other element in the recording device picking this up? In other words, somehow imprint being imprinted on the recording device.
 
 [01:24:59] Brendan Cook:  
 Oh yeah, yeah, that's something we've always wondered about. And yeah, I just I don't know. We've tried before using a recorder with no mic whatsoever. The mic was actually cut out of it and didn't pick up anything. So the microphone has to have something to do with it. I'm just not sure. Not sure what.
@@ -1446,7 +1446,7 @@ Okay.
 Hi. Hi.
 
 [01:50:58] Art Bell:  
-That was a long clip. We won't play that again, but you know, I thought she was saying "that was funky," not "funny."
+That was a long clip. We'll play that again, but you know, I thought she was saying "that was funky," not "funny."
 
 [01:51:05] Barbara McBeath:  
 And very possibly she did, you know.

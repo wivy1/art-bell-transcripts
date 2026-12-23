@@ -639,10 +639,10 @@ You mean you had a missing missing memory about a book, right?
 Yeah, about your book. About your book. No, my question is, brief. I want to know if you think that we have experimental aircraft that flies as fast as the speed of light.
 
 [00:57:32] Caller 3 (Bill):  
-All right, all right, Mr. Bell. Guess I
+All right, all right. Mr. Bell's guess.
 
 [00:57:35] Budd Hopkins:  
-Would doubt that very seriously. I'm not a scientist, and but I would doubt very seriously if we have anything that remotely approaches the speed of light.
+I would doubt that very seriously. I'm not a scientist, and but I would doubt very seriously if we have anything that remotely approaches the speed of light.
 
 I think that there are undoubtedly aircraft under you know in the planning stages, advanced aircraft of one sort or another, and also there is evidence that has come up actually in Nevada and so forth that would suggest that perhaps there's been some reverse engineering of crashed UFOs, which would suggest attempts to try to get something to work. But the idea that we've got anything that can go near the speed of light that if somebody had that NASA would be out of business and somebody would be making zillions of dollars at it and so on.
 
