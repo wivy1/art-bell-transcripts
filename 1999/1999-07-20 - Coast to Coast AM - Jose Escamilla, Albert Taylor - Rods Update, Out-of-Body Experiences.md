@@ -841,7 +841,7 @@ Well, I get that question a lot.
 Good, you've got it now.
 
 [01:22:53] Albert Taylor:  
-The one thing I say is is that, and I don't want to generalize and say this is going to happen to everybody, but I can tell you this: in my life, it has changed my perspective on everyday occurrences. It has changed my perspective on how I relate to other people. I have more peace and well-being and satisfaction in my life than I ever dreamed. And even in the face of adversity, I've had some really tragic things happen to me since you and I have been speaking. I mean, a year ago, my son, who is a Marine, had a horrible car accident and broke his neck and is now in a wheelchair, paralyzed. And for a while, he was on a respirator, and we thought we were going to lose him. And all of that. And through that adversity, I had a spiritual light at the end of the tunnel that helped me make it through. And I would say that I'm glad that I had these out-of-body experiences and this change in my life.
+The one thing I say is is that, and I don't want to generalize and say this is going to happen to everybody, but I can tell you this: in my life, it has changed my perspective on everyday occurrences. It has changed my perspective on how I relate to other people. I have more peace and well-being and satisfaction in my life than I ever dreamed. And even in the face of adversity, I've had some really tragic things happen to me since you and I have been speaking. I mean, a year ago, my son, who is a Marine, had a horrible car accident and broke his neck and is now in a wheelchair, paralyzed. And for a while, he was on a respirator, and we thought we were going to lose him. And all of that. And then through that adversity, I had a spiritual light at the end of the tunnel that helped me make it through. And I would say that I'm glad that I had these out-of-body experiences and this change in my life.
 
 [01:23:47] Art Bell:  
 In other words, it helped you. It helped you handle that.
@@ -1081,7 +1081,7 @@ So.
 That's rather strange.
 
 [01:35:32] Art Bell:  
-So how- If there's strange signals you didn't understand, how the hell would you know where they're going?
+So how- If they're strange signals you didn't understand, how the hell would you know where they're going?
 
 [01:35:38] Caller 1 (Adam):  
 Well, that's the question. All right. You know, we were talking about sex, soul, space, etc. I know I sound a little spaced out now. I want to get this.
@@ -1591,7 +1591,7 @@ That's what makes sense to me.
 You can do that in life, though, and in death, because a lot of people convince themselves of certain things here without any tangible proof and operate within a kind of a fenced life, so to speak. So you can definitely do it either way. It's about you. It's almost like this. I say this: we create our own realities in the body and out of the body. In a lot of cases.
 
 [02:03:14] Art Bell:  
-Yeah, I believe that. I believe that. And for some, they would not allow themselves. They know what they did in their life. They would be their own worst, harshest judges. It's like facing the hanging judge. You never want to see yourself.
+Yeah, I believe that. I believe that. And for some, they would not allow themselves. They know what they did in their life. They would be their own worst, harshest judges. It's like facing the hanging judge. You'd never want to see yourself.
 
 [02:03:29] Albert Taylor:  
 Exactly. Now, if you knew that in the beginning, when you were maybe stepping off the path, so to speak, whatever you may have- be judging yourself on. If you knew that, it's not about someone else judging me or like the child doing something that the parent doesn't know about, and if they get caught, the parent's going to chastise them. If you knew that beyond a shadow of doubt that it was going to be you that was letting you down, that would have a tremendous impact on whether you did something or not.
@@ -2680,7 +2680,7 @@ Yes,
 Or it's just not affecting me the way it was.
 
 [02:54:20] Albert Taylor:  
-Well, I don't know. It sounds like it was just happening to you without you trying, and you experimented when it was available, when it presented itself to you. But if you become proactive about it and try to make it happen, and read some of- maybe some- try some of those techniques that I've written in my book and in other books, if you've done it once, you can do it again. I mean, do it. If you can do it once, you can do it many, many, many times.
+Well, I don't know. It sounds like it was just happening to you without you trying, and you experimented when it was available, or when it presented itself to you. But if you become proactive about it and try to make it happen, and read some of- maybe some- try some of those techniques that I've written in my book and in other books, if you've done it once, you can do it again. I mean, do it. If you can do it once, you can do it many, many, many times.
 
 [02:54:46] Caller 14:  
 Yeah, I did it many times when I was very young.
@@ -2701,7 +2701,7 @@ Of course. I just, you know, I just it seems that I just don't remember it. I-
 That's okay.
 
 [02:55:02] Caller 14:  
-I have a question for you, Art.
+And I have a question for you, Art.
 
 [02:55:05] Art Bell:  
 Sure.
@@ -3013,7 +3013,7 @@ Well, you know, let me share this with you real quick because there's probably a
 Right.
 
 [03:01:40] Albert Taylor:  
-So if you are, the big thing that I found is that most of us are trying to move the entire body and reconnect with the entire body, and it's very difficult, and maybe even frightening because we can't make it happen right away. But instead of trying to move the entire body and jump back in and sit up or something like that, just think about moving a small portion of your body, maybe the little finger, your toe, or something like that. Because what happens is once you're able to move one of those, it's kind of just dominoes, and eventually you're reconnected, and you can move the physical body.
+So if you are, the big thing that I found is that most of us are trying to move the entire body and reconnect with the entire body, and it's very difficult, and maybe even frightening because we can't make it happen right away. But instead of trying to move the entire body and jump back in and sit up or something like that, just think about moving a small portion of your body, maybe the little finger, or your toe, or something like that. Because what happens is once you're able to move one of those, it's kind of just dominoes, and eventually you're reconnected, and you can move the physical body.
 
 [03:02:13] Art Bell:  
 Either that or think immediately of the IRS.
