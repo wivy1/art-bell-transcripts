@@ -762,7 +762,7 @@ Oh.
 And then I see her in the front yard, and she's she looks like someone had beaten her up. And I confronted her. I said, "Are you okay? What happened?" And she told me that since they moved in the house,
 
 [00:46:08] Art Bell:  
-Hold it right there. Hold it. That's a great hold it right there.
+Hold it right there. Hold it. That's a great hold it right there. We've got a break. It's a long one I told you about. What do you think she said?
 
 [00:46:13] Art Bell:  
 Hi, everybody. I'm Art Bell. This is Midnight in the Desert. I am interviewing Deborah Moffitt, and I want to give you a warning that what's coming up is going to be really frightening stuff. If you, well, if you have a weak heart, take care. Perhaps it's not for the kids. So the first part has been sort of, I don't know, light, kind of scary for me in a way, but not the heavy duty stuff that's coming.
