@@ -245,7 +245,7 @@ Even if that's, let's say that's true, and we've got another hundred or even two
 Yeah, the advancement of technology and growth and learning will make eventually in the next thirty, forty, fifty years, I believe, you know, oil consumption obsolete to the great degree, whether we use it up first or not. I mean, you know, so we're eventually they cannot keep the advanced technology, you know, for greater long periods of time from the human race.
 
 [00:42:43] Art Bell:  
-Oh, look! If go, say, to $10 a gallon, okay, before, long before it got to $10 a gallon, we would have my guest's wish. We would have anarchy. So, you know, it'll get worked out, and I'm sure the oil companies know what they're doing. And when I say that, I mean that they will have the solution at the right time.
+Oh, look! If oil were to go, say, to $10 a gallon, okay, before, long before it got to $10 a gallon, we would have my guest's wish. We would have anarchy. So, you know, it'll get worked out, and I'm sure the oil companies know what they're doing. And when I say that, I mean that they will have the solution at the right time.
 
 [00:43:08] Caller 3 (John):  
 Well, I hope it's sooner than later.
@@ -1691,7 +1691,7 @@ I don't think so. But you know, maybe we'll never know that for sure.
 Well, my guess would be in that idyllic time that you're talking about that I'm not sure existed. That people probably chewed on stuff and partied. You know, that's why I'm saying I think the whole thing is is human nature, and in some ways, your fight is against human nature. I know you don't view it that way, but
 
 [02:49:20] John Zerzan:  
-You can see the ideological use value. If I mean, even granting whoever of us is right, relatively, but you know, you can see the utility having everyone think that and having it pounded into us from every institution, every angle, forever, to keep us in line, and you know, that is very useful to the system of hierarchy and domination. To you know, so we don't stray out there. In fact, they always said that. You know, outside the city walls, it's death and doom, and oh, you don't want to go there. You're lucky we've got these troops here, you know, to keep you here because it's not safe. And I mean, since the beginning of civilization, people have been told that, and you know, it's just it's a kind of myth, whether it's true or not. It certainly serves the people in power.
+You can see the ideological use value. If I mean, even granting whoever of us is right, relatively, but you know, you can see the utility of having everyone think that and having it pounded into us from every institution, every angle, forever, to keep us in line, and you know, that is very useful to the system of hierarchy and domination. To you know, so we don't stray out there. In fact, they always said that. You know, outside the city walls, it's death and doom, and oh, you don't want to go there. You're lucky we've got these troops here, you know, to keep you here because it's not safe. And I mean, since the beginning of civilization, people have been told that, and you know, it's just it's a kind of myth, whether it's true or not. It certainly serves the people in power.
 
 [02:50:07] Art Bell:  
 You see, the thing was that then, at least, certainly in some of history or a lot of history, we can document the people who didn't live behind those walls and have the protection of those walls and whatever organization protected them. For the most part, died in bloody puddles, and so
@@ -1793,7 +1793,7 @@ You can have jetliners fly into skyscrapers. It's a scale of death that you didn
 Are you an atheist?
 
 [03:10:01] John Zerzan:  
-I would say so. I see. I think religion is just one of those compensations or consolations that comes along as the real stuff slips away. Then you know, that's the thing. That's part of the progression to civilization. You get these you get the claim that the things can be healed on some imagined realm, which is easier than facing the real realm, which is you know here now in this world. That's where the healing happens, or else it doesn't happen. The rest is an illusion.
+I would say so. I see. I think religion is just one of those compensations or consolations that comes along as the real stuff slips away. Then you know, that's the thing. That's part of the progression to civilization. You get these you get the claim that the things can be healed on some imagined realm, which is easier than facing the real realm, which is you know here and now in this world. That's where the healing happens, or else it doesn't happen. The rest is an illusion.
 
 [03:10:36] Art Bell:  
 Well,
