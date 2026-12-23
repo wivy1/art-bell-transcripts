@@ -392,10 +392,10 @@ Horrible, horrible. So that's a big swear. All right. Okay. All right.
 Bye.
 
 [00:38:51] Art Bell:  
-Bye. No. Could that be true? Could that really be true? Now that would blow me away. Anybody else hear that? Somebody filling in for Rush. Di said, "What do you think of when you think of America?" She said, "Pahrump, Nevada." I don't know if I buy that. We'll see. First time caller line, you're on the air. Hi.
+Bye. No. Could that be true? Could that really be true? Now that would blow me away. Anybody else hear that? Somebody filling in for Rush. Di said, "What do you think of when you think of America?" She said, "Pahrump, Nevada." I don't know if I buy that. We'll see. First time caller line, you're on the air.
 
 [00:39:19] Caller 7 (Bill):  
-Yes, Art.
+Hi. Yes, Art.
 
 [00:39:20] Art Bell:  
 Yes.
