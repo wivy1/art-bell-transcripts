@@ -460,7 +460,7 @@ Okay.
 Happy New Year, you and your family.
 
 [00:48:08] Art Bell:  
-Thank you, thank you so very much, and and take care. And you know, without going into the details of it, I got an email today from Ramona's OB/GYN doctor. He had been her doctor for many, many years, and just a wonderful, wonderful email. And he offered to care for Airyn and deliver her baby. And what what an incredible, wonderful email. I wish I could read it to you, but you know, it's a private thing, and so I'm not going to do do that. I'm just going to tell you that I got a communication from Ramona's OB/GYN doctor in Las Vegas, and he's just one of the best, and he just a wonderful guy. So he offered to do the prenatal care for Airyn and deliver the baby, and so it shall be. All right, onward to number thirteen. I think we're going to go to Tim in Houston, Texas. Welcome.
+Thank you. Thank you so very much, and and take care. And you know, without going into the details of it, I got an email today from Ramona's OB/GYN doctor. He had been her doctor for many, many years, and just a wonderful, wonderful email. And he offered to care for Airyn and deliver her baby. And what what an incredible, wonderful email. I wish I could read it to you, but you know, it's a private thing, and so I'm not going to do do that. I'm just going to tell you that I got a communication from Ramona's OB/GYN doctor in Las Vegas, and he's just one of the best, and he just a wonderful guy. So he offered to do the prenatal care for Airyn and deliver the baby, and so it shall be. All right, onward to number thirteen. I think we're going to go to Tim in Houston, Texas. Welcome.
 
 [00:49:09] Caller 13 (Tim):  
 Way, that was good news about the doctor. That was pretty nice that you were sharing that with us, and wanted to say, Art, that I know what you were saying about you know you know having feelings and unctions and hope. No, you don't. You don't want that. You want people with real psychic abilities. People who, when they see things, are really there.
@@ -1924,7 +1924,7 @@ Okay, officially recorded as number forty-five.
 Thank you, Art.
 
 [02:22:27] Art Bell:  
-All right, thank you, and take care. See, there's no hanky panky here. When you get to make a prediction on Coast to Coast AM on this particular program every year, there's no hanky panky. There is no going back. If you get it right, you really get it right in front of millions. East of the Rockies, Mike in Nashville.
+All right. Thank you, and take care. See, there's no hanky panky here. When you get to make a prediction on Coast to Coast AM on this particular program every year, there's no hanky panky. There is no going back. If you get it right, you really get it right in front of millions. East of the Rockies, Mike in Nashville.
 
 [02:22:46] Caller 46 (Mike):  
 Hi, Art. Art, I wish you had stayed in the Philippines. I didn't want you to come back till next week. You blew my prediction.
