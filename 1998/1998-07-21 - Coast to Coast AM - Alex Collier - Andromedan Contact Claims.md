@@ -790,7 +790,7 @@ Yes, sir.
 How many additional contacts, or is it uncountable, have you had with the Andromedans?
 
 [01:05:09] Alex Collier:  
-I stopped counting at two hundred and seventy-nine. Now let me just explain something here. It has not been There have been stretches of years where there's been no contact, and in truth, there's no pattern to it whatsoever. I will have three in a week. I will have two in a month, and then I'll have nothing for six months or eight months.
+I stopped counting at two hundred and seventy-nine. Now let me just explain something here. It has not been continuous. There have been stretches of years where there's been no contact, and in truth, there's no pattern to it whatsoever. I will have three in a week. I will have two in a month, and then I'll have nothing for six months or eight months.
 
 [01:05:33] Art Bell:  
 What's it been like lately?
@@ -1789,7 +1789,7 @@ Yes, sir.
 Yeah, Alex. I'm really enjoying what you're saying. I'd like to maybe try to converse with you some way through email later on because I am part of a group, probably well into the hundreds of thousands, where you're just touching on what we believe in, and I'm about to fall off my chair listening to you and how close you are to what we believe in. So, like I said, I'd like to get with you somehow through email or however, and talk with you more.
 
 [02:29:18] Art Bell:  
-All right. Well, let's see if we can get you something you can work with. Then call her, Alex. Do you have?
+All right. Well, let's see if we can get you something you can work with then, caller. Alex, do you have...
 
 [02:29:24] Alex Collier:  
 We have an email that you can send correspondence to. It is Robinson, R-O-B-I-N-S-O-N,
