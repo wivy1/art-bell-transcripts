@@ -865,7 +865,13 @@ Yeah, yeah, I do. I I think that it may take thirty years. It may take exhaustiv
 Yeah, I hope it's not before we're all all the rest of us are hosed down. First time caller line, you're on the air with John Hogue. Hello.
 
 [02:26:14] Caller 8 (Ronnie):  
-Hi, this is Ronnie. I'm calling from Pennsylvania. It's a pleasure talking to you, Art. Thank you. First time I've ever talked to you. And hi, John.
+Hi, this is Ronnie. I'm calling from Pennsylvania. It's a pleasure talking to you, Art.
+
+[02:26:20] Art Bell:  
+Thank you.
+
+[02:26:21] Caller 8 (Ronnie):  
+First time I've ever talked to you. And hi, John.
 
 [02:26:25] John Hogue:  
 Hi.
