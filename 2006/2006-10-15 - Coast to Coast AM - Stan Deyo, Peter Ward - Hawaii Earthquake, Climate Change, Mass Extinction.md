@@ -657,7 +657,7 @@ Well, there was a professor, a colleague of mine at the University of Washington
 Well, I am told that those who circle our Earth in the International Space Station or any other low orbiting mechanism look down on the Earth and see these terrible, horrible fires, you know, in the world's forests, and they're just scared to death when they look down and see that. If we lose the rainforests or largely lose the rainforests, are we on the way to that ELE eventually you're talking about, or what?
 
 [01:07:42] Peter Ward:  
-If we remove all the forests and don't replace them with vegetation, yes. As you know now, so much of the rainforest is turned into grassland for hamburgers. Oh, I mean beef. This happens in Central America and in the Amazon. And if you're in the Philippines, I work there too, and I got to see an awful lot of Philippine vegetation disappear and get replaced by some cropland. But you know as well as I, erosion removes an awful lot of that. And what's the estimate on Earth that we've lost 25% of the world's soil in the last 50 years or so?
+If we remove all the forests and don't replace them with vegetation, yes. As you know now, so much of the rainforest is turned into grassland for hamburgers. Oh, I mean beef. This happens in Central America and in the Amazon. And if you're in the Philippines, I worked there too, and I got to see an awful lot of Philippine vegetation disappear and get replaced by some cropland. But you know as well as I, erosion removes an awful lot of that. And what's the estimate on Earth that we've lost 25% of the world's soil in the last 50 years or so?
 
 [01:08:13] Art Bell:  
 I think that's right. Yes.

@@ -445,7 +445,7 @@ We would not. Clearly, countries like the United States that are, I guess, we're
 And Europe, yeah, we would be absolutely. Ironically, the people that would be the least affected would be like in Africa, where they probably wouldn't even miss unless there was a gamma ray burst that hit the planet, they wouldn't even know it was happening.
 
 [00:41:55] Art Bell:  
-Well, maybe that would be the weak inheriting, Whitley.
+Well, maybe that would be the meek inheriting, Whitley.
 
 [00:41:58] Whitley Strieber:  
 Maybe the meek inheriting the earth. Yeah, the question of when it will happen. Of course, the trouble. One of the troubles with the scientific community is nobody wants to say anything that's too controversial. It will draw too much attention to them because then their careers are on the line. It's the most unfortunate thing.

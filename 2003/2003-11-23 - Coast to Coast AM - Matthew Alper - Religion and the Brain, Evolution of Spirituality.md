@@ -1789,7 +1789,7 @@ But just because things are here, I also don't make the presumption that there m
 But why don't you well, why don't you allow for the possibility, though, and go back one step from atheist to agnostic? West of the- wildcard line, I'm sorry, you're on the air with Matthew Alper.
 
 [02:44:14] Caller 15 (Rick):  
-Yes. Good evening, guys. Hi, Rick from Calgary, Mr. Alper. Well, you've kind of got me a little bit of a loss here because you use the words belief, belief, faith, proof, science rather extravagantly, and if you've only have your limited amount of field and you're to me, I'm not sure if you're actually an atheist or just a pure skeptic.
+Yes. Good evening, guys. Hi, Rick from Calgary, Mr. Alper. Well, you've kind of got me a little bit of a loss here because you use the words belief, believe, faith, proof, science rather extravagantly, and if you've only have your limited amount of field and you're to me, I'm not sure if you're actually an atheist or just a pure skeptic.
 
 [02:44:39] Art Bell:  
 No, he's an atheist.
