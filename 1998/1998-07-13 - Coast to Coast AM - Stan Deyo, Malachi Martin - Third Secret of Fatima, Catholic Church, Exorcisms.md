@@ -1167,7 +1167,7 @@ No, no, no, no, no. The Pope was going right back to Clement, Pope Clement, who 
 Father. In view of the state of the church and the Vatican and the cardinals and bishops that we now know, when the Lord takes this Pope, what do you expect will occur with regard to succession? The next
 
 [02:00:13] Malachi Martin:  
-Much trouble, ah, much trouble. The prime candidates at the present moment, we all know them because for the last year and a half, certainly the most frequent word in people's minds and in thoughts in Rome is conclave, the election of the next Pope. And the prime candidates, we now know, the three or four of them, they do not look very, very promising as regards what is needed to pull this organization together? You must. What do I mean? Pulling together to get something going, which is really evangelical, which is really forceful in the field of morality and religious teaching, and which has the power of God behind it.
+Much trouble, ah, much trouble. The prime candidates at the present moment, we all know them because for the last year and a half, certainly the most frequent word in people's minds and in thoughts in Rome is conclave, the election of the next Pope. And the prime candidates, we now know, there are three or four of them, they do not look very, very promising as regards what is needed to pull this organization together? You must. What do I mean? Pulling together to get something going, which is really evangelical, which is really forceful in the field of morality and religious teaching, and which has the power of God behind it.
 
 [02:01:08] Art Bell:  
 Father, by now a lot of people are going to want Windswept House. And before we leave this hour, I would like you to give the address out again.
