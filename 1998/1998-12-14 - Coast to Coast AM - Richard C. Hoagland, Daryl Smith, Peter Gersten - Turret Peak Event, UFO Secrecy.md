@@ -266,7 +266,7 @@ I've got you. Okay.
 [00:19:29] Daryl Smith:  
 And so when the rear right tire got lanced, basically since they were all in part of the same central system, all of the air for all four went out of that one tire.
 
-[00:19:43] Richard C. Hoagland:  
+[00:19:41] Richard C. Hoagland:  
 See, Art. Normally, if you were to run over a small rock or nail or something, you'd have a very slow leak.
 
 [00:19:46] Art Bell:  
