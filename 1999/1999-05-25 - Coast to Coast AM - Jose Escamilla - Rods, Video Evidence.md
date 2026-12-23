@@ -466,7 +466,7 @@ Oh.
 I'm not accredited. I am not accredited.
 
 [00:31:19] Art Bell:  
-Well, I know, but yes, yes, maybe so, Jose. But once you have presented them with undeniable evidence of the existence of a whole new life form, which is what this - how can they not go out and find an accredited scientist to go with you on this expedition? Isn't it that important?
+Well, I know, but yes, yes, maybe so, Jose. But once you have presented them with undeniable evidence of the existence of a whole new life form, which is what this is. How can they not go out and find an accredited scientist to go with you on this expedition? Isn't it that important?
 
 [00:31:41] Jose Escamilla:  
 Well, that's the stumbling block we've had, you know, to deal with. And so far, we've already submitted again, and we haven't gotten an answer. And time passes. I mean,
@@ -628,7 +628,7 @@ Well, I don't know. I mean -
 In other words, have you ever caught a video or a frame of a rod apparently merging with another rod?
 
 [00:44:06] Jose Escamilla:  
-We do. We have rods that seem to connect and then disconnect. I mean, this happened in Mexico. I was there. I was filming these things, and looked like they -
+We do. We have rods that seem to connect and then disconnect. I mean, this happened in Mexico. I was there. I was filming these things, and it looked like they -
 
 [00:44:16] Art Bell:  
 But that could be a rod sexual interlude.
