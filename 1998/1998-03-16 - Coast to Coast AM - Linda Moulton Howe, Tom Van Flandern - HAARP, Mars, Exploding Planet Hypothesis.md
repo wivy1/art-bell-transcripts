@@ -1028,7 +1028,7 @@ And so far, that's not panning out with the observational evidence. On my websit
 All right. So, folks, you should go to my website immediately. I really mean this. And scroll on down to the guest names. You will see Dr. Van Flandern's name there. Click on that. You'll go right over to his website, which is fascinating. East of the Rockies, you're on the air with Dr. Van Flandern. Where are you, please? Hello.
 
 [02:16:03] Caller 3:  
-Hello, calling from Madison, New Hampshire.
+Hello.
 
 [02:16:05] Art Bell:  
 Yes, sir.
