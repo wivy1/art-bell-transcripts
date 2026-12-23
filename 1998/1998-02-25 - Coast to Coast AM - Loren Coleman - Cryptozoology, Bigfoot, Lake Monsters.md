@@ -1020,7 +1020,13 @@ Okay, listen here, we're almost out of time here at the top of the hour. Do you 
 Yeah, I just wondered if he had heard that, and they had a tooth. Is there ever been anything like that that has been found?
 
 [01:10:13] Loren Coleman:  
-Not like a no bones or teeth yet. Nope, not over in the United States. Some things over in Tibet. In Tibet. Yeah, in Tibet they've they have different relics and hands and bones and.
+Not like a no bones or teeth yet. Nope, not over in the United States. Some things over in Tibet.
+
+[01:10:20] Art Bell:  
+In Tibet?
+
+[01:10:21] Loren Coleman:  
+Yeah, in Tibet they've they have different relics and hands and bones and.
 
 [01:10:26] Art Bell:  
 Well, what do they do with this evidence? I mean, this is significant evidence. I would presume that you could get DNA, for example, from a tooth.

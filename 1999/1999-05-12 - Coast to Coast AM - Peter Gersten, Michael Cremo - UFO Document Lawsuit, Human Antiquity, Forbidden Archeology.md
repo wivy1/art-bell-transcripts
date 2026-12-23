@@ -67,7 +67,7 @@ Because this is the reason I'm here. It's my purpose. It's my dharma. As you wer
 Boy, do I agree with that in every sense of the word.
 
 [00:08:45] Peter Gersten:  
-Oh, or first contact, possibly. But this is the reason we are all here. If we're here now, this is the reason for it. So let's watch it unfold as a witness, without reacting to it. But my particular purpose is this contact. It's almost like this cosmic computer program that we call reality has been infected with a virus, and we see evidence of that.
+Oh, or first contact, possibly. But this is the reason we are all here. We're here now. This is the reason for it. So let's watch it unfold as a witness, without reacting to it. But my particular purpose is this contact. It's almost like this cosmic computer program that we call reality has been infected with a virus, and we see evidence of that.
 
 [00:09:07] Art Bell:  
 Reality infected with a virus. I'm going to keep that and hold that one. I like it, Peter.
