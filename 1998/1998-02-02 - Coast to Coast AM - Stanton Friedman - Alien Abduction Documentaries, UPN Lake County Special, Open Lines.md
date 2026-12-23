@@ -869,7 +869,7 @@ This is Coast to Coast AM from the Kingdom of Nye Now, once again, here's Art Be
 Once again, here I am. Good morning, everybody. Stanton Friedman is my guest. He is a nuclear physicist who was recently commenting on abductions for UPN. And I don't think he's too happy about his part in that. He's contacted the FCC and Dick Clark Productions, and we'll see what happens on the rerun. Whether there's any disclaimers or not.             Back to Stanton Friedman. Stanton, what is going on now in the world of ufology? Where are we?
 
 [01:08:30] Stanton Friedman:  
-Well, one thing that's happening to me, and I'm pleased to announce it to your audience side, is that because of the problems of not having control of anything when you do television, you sign releases. Often the program doesn't get released for a long time. You don't know how you're going to be used. I'm going to be a producer of all things.
+Well, one thing that's happening to me, and I'm pleased to announce it to your audience, Art, is that because of the problems of not having control of anything when you do television, you sign releases. Often the program doesn't get released for a long time. You don't know how you're going to be used. I'm going to be a producer of all things.
 
 [01:08:49] Art Bell:  
 You are?
