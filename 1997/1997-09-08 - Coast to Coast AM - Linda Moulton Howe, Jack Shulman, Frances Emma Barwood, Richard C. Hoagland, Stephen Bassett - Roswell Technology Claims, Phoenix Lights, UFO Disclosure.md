@@ -169,13 +169,13 @@ Is what you're suggesting is the hull?
 [00:35:35] Jack Shulman (recording):  
 Including some forms of metals that are similar to some- to iridium, magnesium. I think we mentioned something very similar to uranium, but they did not have the, um, the weight or the radiant characteristics of uranium. So they can- what the gentleman told me that the as radiant analyzing materials have decided that they were decidedly artificial, meaning they were probably constructed from actual matter, but they have been in some way formed into non-naturally occurring matter structures, not unlike something like a triangular wedge of some sort. With no physical attributes, just like almost smooth. No seams, no openings. Can buckyball or you know the nano tubes that have been speculated about or the buckminsterfullerene, very unusual non-natural matter, but resemblingly structured matter that we do find in the universe, someplace like the moon.
 
-[00:36:38] Linda Moulton Howe (recording):  
+[00:36:28] Linda Moulton Howe (recording):  
 And that relates to the phrase arranged in a microscopic array, much more complicated than even now we humans have ever been able to assemble.
 
-[00:36:40] Jack Shulman (recording):  
+[00:36:36] Jack Shulman (recording):  
 Correct.
 
-[00:36:40] Linda Moulton Howe:  
+[00:36:38] Linda Moulton Howe:  
 And after that, he also talked to me about a quote from the consultant describing a title or name that was referred to in Bell Labs to these crafts, these two crafts were called Roswell extraterrestrial landers number two, also known as REL one and two, ultimately giving Bell the opportunity to derive a commercial advance or advances from research into the nature of the devices found on REL one and two. I asked Mr. Shulman how the consultant described the shapes of REL one and two, and this is where we get into what looks a little bit like what you've got on the web page.
 
 [00:37:23] Art Bell:  
