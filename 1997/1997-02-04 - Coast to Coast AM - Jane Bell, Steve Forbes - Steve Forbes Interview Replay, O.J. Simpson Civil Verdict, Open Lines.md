@@ -49,7 +49,7 @@ All right.
 [00:16:04] Caller 2 (Ed):  
 Good. Well, I hope you're going to have a good vacation.
 
-[00:16:05] Art Bell:  
+[00:16:06] Art Bell:  
 I hope so.
 
 [00:16:07] Caller 2 (Ed):  

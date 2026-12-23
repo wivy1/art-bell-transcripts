@@ -1186,7 +1186,7 @@ That's why they're called archangels.
 [00:53:35] Art Bell:  
 Archangels.
 
-[00:53:37] Stan Johnson:  
+[00:53:36] Stan Johnson:  
 Look it up in the Bible and you'll find it there.
 
 [00:53:38] Art Bell:  
