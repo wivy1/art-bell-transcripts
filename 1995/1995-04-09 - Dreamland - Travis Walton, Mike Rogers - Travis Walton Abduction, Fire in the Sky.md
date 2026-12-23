@@ -371,7 +371,7 @@ How far down the road going? I guess still going down the mountain, right? How f
 [00:14:41] Mike Rogers:  
 Ah, not- probably not even a quarter of a mile. You know, we- me and Ken Peterson, who was sitting right next to me, the one sitting between Travis and I in the front seat of the truck, he was the next oldest to myself. He was only two years younger than me. He was 26. I was 28. And he was, like, the, the next oldest. Travis was actually four years younger than that.
 
-But Ken and I both seem to realize about the same time that, you know, here we are flying down the road like this. But it was- it was like as soon as I could see that it wasn't following us. As soon as you could tell from looking in the rearview mirror and the other guys looking back and it's not following us. Whatever it is, it's still way back there. We've got a quarter of a mile distance between us. In fact, in the trees, we've lost sight of it.
+But Ken and I both seemed to realize about the same time that, you know, here we are flying down the road like this. But it was- it was like as soon as I could see that it wasn't following us. As soon as you could tell from looking in the rearview mirror and the other guys looking back and it's not following us. Whatever it is, it's still way back there. We've got a quarter of a mile distance between us. In fact, in the trees, we've lost sight of it.
 
 And then, then it's not quite so panicky. It's like, you know, what do we do? We- we left Travis back there.
 
@@ -426,7 +426,7 @@ And, as a matter of fact, I would think the other guys would resent the way the 
 [00:18:53] Mike Rogers:  
 Well, yeah, there has been a little of that. Well, for all of us, I guess there's- there's been the, the good and the bad as far as the way we looked at the movie. But this was one particular difference that made a lot of difference to me because it made it look like I was the only one that went back at all and, and had any, you know, look-see, when in reality everybody went back.
 
-And one thing that made it easier for us, I think, was kind of the reason why we just went ahead and went back is because as I was rounding the truck to get back in my door on the other side of the truck, and the other guys are getting in, we looked back over in the direction that this thing had been, and- and a light. This thing never really got above the treetops. It just- you could see the light. I mean, it lifted up and streaked away to the, the northeast.
+And one thing that made it easier for us, I think, was kind of the reason why we just went ahead and went back is because as I was rounding the truck to get back in my door on the other side of the truck, and the other guys were getting in, we looked back over in the direction that this thing had been, and- and a light. This thing never really got above the treetops. It just- you could see the light. I mean, it lifted up and streaked away to the, the northeast.
 
 [00:19:46] Art Bell:  
 Oh my God. Well, now see, they missed that one in the movie, too, really.
