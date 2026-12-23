@@ -1180,7 +1180,7 @@ When I it shocked me so bad, I just lost my composure there for a minute. I drop
 I don't know what to say about that.
 
 [01:49:42] Caller 10:  
-This cat was a- this cat scared me to death. I mean, it was not a physical cat. It was a- she told me that from that day forward, she'd never go back in there again. And she said that was the first time.
+This cat was a- this cat scared me to death. I mean, it was not a physical cat. It was a- she told me that from that day forward, she'd never go back in there again. And she said that wasn't the first time.
 
 [01:49:55] Art Bell:  
 I don't blame her. I wouldn't do it either. In fact, I'd probably quit, go find another job, or even transfer or something. Listen, I gotta go. We're up-

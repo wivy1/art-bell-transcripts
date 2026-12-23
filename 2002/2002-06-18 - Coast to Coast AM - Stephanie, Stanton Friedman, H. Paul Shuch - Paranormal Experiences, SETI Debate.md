@@ -197,7 +197,7 @@ This is like well, when it happens to me, it would shake. I think it was part of
 Yes.
 
 [00:10:27] Stephanie:  
-I'm actually like half asleep and half awake, but he was awake because he had, you know, he hadn't fallen asleep yet. And then he, he was terrified. You know, he's a smart kid, so I know when, you know, when he's really scared. So I try to comfort him, and then we shut the light again. I says maybe it'll go away, you know.
+I'm actually like half asleep and half awake, but he was awake because he had, you know, he hadn't fallen asleep yet. And then he, he was terrified. You know, he's a small kid, so I know when, you know, when he's really scared. So I try to comfort him, and then we shut the light again. I says maybe it'll go away, you know.
 
 [00:10:46] Art Bell:  
 Right.
@@ -493,7 +493,7 @@ Yeah, that stress is terrible. You're pulling up, and you know you're like an A-
 I know, but those things are-they were built like.
 
 [00:25:34] Caller 2 (Don):  
-Oh yeah, they were. But you're putting thirty years of- I know. I would. I was within. I've been with the airlines for thirty-two years.
+Oh yeah, they were. But you're putting thirty years of- I know. I would. I was within. I've been with the airlines for thirty-three years.
 
 [00:25:41] Art Bell:  
 Yeah. Anyway, I got two stories on why they're grounded. One because of the crash, and two because the winds were so fierce in Colorado, they couldn't fly today. So I don't know. Maybe maybe both are true.

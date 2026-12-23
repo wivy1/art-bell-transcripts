@@ -325,7 +325,7 @@ Hello. Hello, Art. Hi. My name is Terry, and I've been listening to you on 1240 
 Yes, ma'am.
 
 [00:44:50] Caller 5 (Terry):  
-Anyway, I've tried for several months to get through to you, and I know I've just recently emailed you, and I haven't heard back from you yet. But I'm the educated 40-year-old mother of two.
+Anyway, I've tried for several minutes to get through to you, and I know I've just recently emailed you, and I haven't heard back from you yet. But I'm the educated 40-year-old mother of two.
 
 [00:44:59] Art Bell:  
 Yes.

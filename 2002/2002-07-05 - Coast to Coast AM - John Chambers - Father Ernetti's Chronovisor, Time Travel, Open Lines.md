@@ -513,10 +513,10 @@ Yes, and we don't have a radio station here, so I
 Am. I'm very impressed that you were able to get through on the West of the Rockies line from Ithaca, New York.
 
 [01:03:49] Caller 2:  
-Oh, West of the Rockies line? Is that what I called on?
+Oh, West of the Rockies line? Is that what I call that?
 
 [01:03:51] Art Bell:  
-That's what you called on somehow.
+That's what you're calling. Somehow.
 
 [01:03:52] Caller 2:  
 I thought it was Wild Card or Wild.

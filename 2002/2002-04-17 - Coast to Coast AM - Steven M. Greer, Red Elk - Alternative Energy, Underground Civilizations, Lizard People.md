@@ -845,7 +845,7 @@ Well, I read contrarian. Well, I just read your interaction here.
 I don't even know what contrarian means, but I'm contrary.
 
 [01:44:59] Art Bell:  
-You don't know what it means? A contrarian is one who is totally opposite to the status quo. One who.
+I know what a contrarian is. One is one who is totally opposite to the status quo. One who.
 
 [01:45:11] Red Elk:  
 Well, okay, we call that just contrary. It that extra one is.

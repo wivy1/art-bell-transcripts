@@ -197,7 +197,7 @@ This is like, well, when it happens to me, it would shake. I think it was part o
 Yes.
 
 [00:08:48] Stephanie:  
-And I'm actually like half asleep and half awake, but he was awake because he, you know, he hadn't fallen asleep yet. And then he was terrified. You know, he's a smart kid, so I know when you know when he's really scared, so I try to comfort him, and then we shut the light again. I says maybe it'll go away, you know.
+And I'm actually like half asleep and half awake, but he was awake because he, you know, he hadn't fallen asleep yet. And then he was terrified. You know, he's a small kid, so I know when you know when he's really scared, so I try to comfort him, and then we shut the light again. I says maybe it'll go away, you know.
 
 [00:09:07] Art Bell:  
 Right.
@@ -377,7 +377,7 @@ Good night. All right, that's Stephanie from New York. Yeah, you know, after hea
 All right, listen, we're going to take the regular network break now, and we'll be back shortly with a couple of more items. Boy, there's an awful lot going on out there. Can you believe an earthquake on the New Madrid fault? Gordon Michael said, watch for it. I'm Art Bell, and this from the Left Coast is Coast.
 
 [00:17:22] Art Bell:  
-Okay, here we go into the night. There seems to be some dispute. By the way, I'm getting word that there is a big UFO flap possibly going on in, I think it was New Hampshire. And maybe my wife will come in. I know Peter called just prior to the show and said that he couldn't confirm anything yet, but that there was something going on in New Hampshire. He's getting some sort of word. So consider that one sort of as Stan, no doubt, will say before the night is over in the gray box, and we'll see what happens. West of the Rockies, you're on the air. Good morning. Hi.
+Okay, here we go into the night. There seems to be some dispute. By the way, I'm getting word that there is a big UFO flap possibly going on in, I think it was New Hampshire. And maybe my wife will comment. I know Peter called just prior to the show and said that he couldn't confirm anything yet, but that there was something going on in New Hampshire. He's getting some sort of word. So consider that one sort of as Stan, no doubt, will say before the night is over in the gray box, and we'll see what happens. West of the Rockies, you're on the air. Good morning. Hi.
 
 [00:18:09] Caller 1:  
 Hi. I just wanted to call and inform you about the bottomless pit in Seattle, Washington. I think it is.
