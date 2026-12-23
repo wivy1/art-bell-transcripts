@@ -491,7 +491,7 @@ There's these you know UFO alien abductions.
 Oh yes.
 
 [00:55:09] John Major Jenkins:  
-Some kind of paranormal thing that's going on on the planet.
+Some kind of paranormal thing is going on on the planet.
 
 [00:55:14] Art Bell:  
 More and more.

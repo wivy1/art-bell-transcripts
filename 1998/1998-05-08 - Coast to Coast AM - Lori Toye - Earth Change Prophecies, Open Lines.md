@@ -761,7 +761,7 @@ And that's really nice because it's a way to sort of see: are we in map number o
 Most prophets, Lori, seem to sort of lay it out the same way, and Gordon is also that way. He says, if the following sequence occurs, then I believe, blah blah blah is going to occur. In other words, the second more serious sequence of events will follow.
 
 [01:07:03] Lori Toye:  
-It's a nice way to understand it because it is a it's a pretty abstract thing. I mean, when you begin to understand it all, how this could happen so suddenly, when you see the I Am America map, and you know you've got you know at least eight states gone, you wonder how could that have happened. In the six map scenario, it's really nice because you can see how the changes could happen, sort of sequentially, and I think at any point along the line they might stop. I mean, we don't know really, but it's a nice idea to sort of have a guideline of maybe how it could happen.
+It's a nice way to understand it because it is a it's a pretty abstract thing. I mean, when you begin to understand at all how this could happen so suddenly, when you see the I Am America map, and you know you've got you know at least eight states gone, you wonder how could that have happened. In the six map scenario, it's really nice because you can see how the changes could happen, sort of sequentially, and I think at any point along the line they might stop. I mean, we don't know really, but it's a nice idea to sort of have a guideline of maybe how it could happen.
 
 [01:07:47] Art Bell:  
 Yeah, the only thing I guess we don't understand for sure is whether it is in fact going to happen as described. But your general feeling, and I probed that last hour, again for those who joined this hour, your general feeling is, you did this 10 years ago. The updates are fairly recent, but it's still roughly the same thing. We are on course for these changes.
@@ -1502,7 +1502,7 @@ Well, when you suddenly, and it would seem, I think, to the casual observer, you
 Yes.
 
 [02:06:05] Art Bell:  
-Ah. It just must have. It must. It must have been for you. Was it scary, or was it something for you that you were so driven to do that you never took a second and looked back, or even thought about the danger you were exposing your children to?
+Ah. It just must have. It must. It must have been for you. Was it scary, or was it something for you that you were so driven to do that you never took a second look back, or even thought about the danger you were exposing your children to?
 
 [02:06:27] Lori Toye:  
 I felt it had to happen. I felt again. I. I really did it for my children. I felt you know we need to have a world that they can live in and. What if again if I had not acted and I had seen this and that this did happen. I would feel sort of a sense of not responsibility for the whole thing, but I would feel some sense of remorse that I hadn't have done something.
