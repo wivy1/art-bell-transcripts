@@ -419,7 +419,7 @@ Surely not in a graveyard.
 Oh no,
 
 [01:08:52] Dale Kaczmarek:  
-That's why I believe most graveyards are not haunted. I believe that most locations where ghosts are often seen or experienced are places that, again, that they recollect happy memories where they had a good time. This can be a business, this can be a restaurant, this can be a bar. We even have haunted bowling alleys here in Chicago that are
+That's why I believe most graveyards are not haunted. I believe that most locations where ghosts are often seen or experienced are places that, again, that they recollect happy memories where they had a good time. This can be a business, this can be a restaurant, this can be a bar. We even have haunted bowling alleys here in Chicago that are haunted.
 
 [01:09:16] Art Bell:  
 Haunted bowling alleys?
