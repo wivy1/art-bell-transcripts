@@ -74,7 +74,7 @@ With regard to crop circles, the real ones, the fake ones?
 That's a very good question. And what it boils down to is it's literally this simple. Jeff Wilson is an American researcher with the ICCRA, that's the International Crop Circle Research Association, and he says it's this simple, folks. All you need is a ruler and 35 samples from in the circle, 35 from without the circle, which we call our control, and then you measure the length of something called the apical node of the plant. Now, whether it's barley or wheat, these freestanding stalks they have knuckles just like your finger, and what happens is when we measure them statistically, these knuckles in certain formations there is a significant difference between the controls. They have elongated, and in certain instances, we're getting a bit ahead of ourselves here. We have something called an expulsion cavity in that apical node in the plants, where it literally explodes from the inside out, rather like a chest.
 
 [00:11:22] Art Bell:  
-Right, and the conventional thinking is that probably it indicates some sort of microwave has been at work. Hold on one second. I didn't do my break, and so I better do it.
+Right, and the conventional thinking is that probably it indicates some sort of microwave has been at work. Hold on one second. I didn't do my break, and so I better do it. They insist on this stuff. Charles Maxwell is my guest.
 
 [00:11:35] Art Bell:  
 Charles Maxwell is our guest, and I was mentioning that generally those little explosions. I, you know, I spent years with crop circles, Linda, and I became convinced beyond any shadow of a doubt that some of them are real, as in not man-made and not done by the environment, and that doesn't leave much. So I believe in them, but I also believe that a bunch of them are hooey and that that is one way you decide. I guess nobody's going to be in the field with the microwave ovens snapping those things, so that's one clue for sure. What else?
@@ -377,7 +377,7 @@ Yeah, glue is probably not top of the line for interstellar possible drives. I t
 No, it's extremely dangerous. While we're doing this,
 
 [00:45:55] Art Bell:  
-Charles, you're going to have to hold on. When we come back, we'll try and get a better mental picture, if not a picture of what you put together.
+Charles, you're going to have to hold on. When we come back, we'll try and get a better mental picture, if not a picture of what you put together. I want to picture it in my head, and I don't quite yet.
 
 [00:46:02] Art Bell:  
 He attempted to build a drive from crop circles, and I'm trying to get a sense in my mind, mechanically, of what this was like. Obviously, he built a disc, and interior to that disc were the magnets.
