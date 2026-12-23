@@ -1676,7 +1676,7 @@ Oh, that's fine. I live in the world of wild guesses. All right. If that's the c
 Oh, that opens a huge can of worms, doesn't it? Because when you ask me that, I'm going. Well, I don't have quite all the intellectual, you know, stuff that needs to go with that to say that. I've had personal experiences with the pyramids on the Giza Plateau.
 
 [01:33:44] Art Bell:  
-All right, let's talk about that because I, I am. I've had it. We do a yearly cruise, you know, and I changed the cruise coming up. We were going to do one cruise of the Eastern Mediterranean. I said, "No. I want to go see the pyramids," and I have felt drawn to the pyramids and to the Sphinx for a very long time. So I'm going to do it. I'm just plain going to do it. I want to go, and I don't know why I feel drawn to it, but I do. And so you were there.
+All right, let's talk about that because I, I am. I've had it. We do a yearly cruise, you know, and I changed the cruise coming up. We were going to do one cruise of the Eastern Med, and I said, "No. I want to go see the pyramids," and I have felt drawn to the pyramids and to the Sphinx for a very long time. So I'm going to do it. I'm just plain going to do it. I want to go, and I don't know why I feel drawn to it, but I do. And so you were there.
 
 [01:34:14] Caroline Davies:  
 Yeah.
@@ -1745,7 +1745,7 @@ Caroline, I got a call from London a few days ago from Robert Bauval, and you kn
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:43:16] Art Bell:  
-Once again, here I am, and we will have Graham Hancock and Robert Bauval here Friday night, Saturday morning, and they will talk about the hesitate to use the word hardware aspects of the Sphinx and the pyramids, but there's more to those things, those artifacts, than just the hardware and the secrets that may lie beneath. There is the spiritual side of these things, and clearly there is something to it. We're talking mainly about that, is Caroline Davies, who has participated in some of the major works documentaries done on this subject. Caroline, are you there?
+Once again, here I am, and we will have Graham Hancock and Robert Bauval here Friday night, Saturday morning, and they will talk about the hesitate to use the word hardware aspects of the Sphinx and the pyramids, but there's more to those things, those artifacts, than just the hardware and the secrets that may lie beneath. There is the spiritual side of these things, and clearly there is something to it. Here talking mainly about that is Caroline Davies, who has participated in some of the major works documentaries done on this subject. Caroline, are you there?
 
 [01:43:59] Caroline Davies:  
 Yes, I am.
@@ -1763,7 +1763,7 @@ But I was already aware of that, so there's something else that they're on to th
 No, I don't. And you know, I've not met Robert Bauval at all.
 
 [01:44:29] Caroline Davies:  
-I'm wondering if you know they have a conference and symposium this weekend dealing with these subject matters. That's right. Wondering if they're saving it for that.
+I'm wondering if you know they have a conference and symposium this weekend dealing with these subject matters. That's right. I'm wondering if they're saving it for that.
 
 [01:44:39] Art Bell:  
 I suppose they are, and that's probably why he wouldn't tell me. So I'll hear about it Saturday morning.
