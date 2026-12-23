@@ -948,7 +948,7 @@ All right. Good night, Philip.
 [01:39:17] Philip Gardiner:  
 Bye-bye.
 
-[01:39:18] Philip Gardiner:  
+[01:39:18] Art Bell:  
 Very best to you as well.
 
 [01:39:19] Art Bell:  
