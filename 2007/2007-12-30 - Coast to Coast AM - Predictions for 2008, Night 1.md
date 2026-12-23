@@ -1629,7 +1629,7 @@ It sure was. Over the years, we've done-
 It's the most interesting show I've ever heard of.
 
 [01:34:18] Art Bell:  
-Really? Thank you very much. Well, it was. We've done many fascinating programs, and of course, I've received invitations to see this or that, but traveling, you know, sort of picking up sticks when you're doing a program five or six nights a week is very, very difficult. So I did take up some people's offers. For example, I've still got a time machine in the closet. Wildcard line 4, you're on the air. Hello.
+Really? Thank you very much. Well, it was. We've done many fascinating programs, and of course, I've received invitations to see this or that, but traveling, you know, sort of picking up stakes when you're doing a program five or six nights a week is very, very difficult. So I did take up some people's offers. For example, I've still got a time machine in the closet. Wildcard line 4, you're on the air. Hello.
 
 [01:34:49] Caller 32 (Bob):  
 Good morning, Mister Bell. How are you doing this morning?
