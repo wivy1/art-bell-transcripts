@@ -308,10 +308,10 @@ Well, Japanese Buddhism, for example, since we fought the Japanese, you may reca
 Yeah, it's again, it's not to say that all spirituality and/or religion is bad, but because we've got this impulse wired into us, it does come with its potential excesses. There's an excess for every impulse, even the musical impulse. You know, you end up with a Mozart, but if you take a person who is hyper-religious, they are going to be exercising their power of thought and their influence in trying to make others accept and embrace this religion with often a ferocity which is destructive, and we call that fanaticism. Fanaticism is the excess of the religious impulse, and it's that fanatic that same fanaticism when people become insecure in their lives. When you have these economic depressions, or even it might not be on a world level, but just a societal level. So you have societies undergoing an economic depression, and then they're prone to being, I guess, influenced by voices of the fanatics, those who would compel others, you know, to compel us to fight those others who we feel have more than ourselves.
 
 [00:42:06] Art Bell:  
-Yes, you believe the God part of the brain to be a product of evolution. Is it possible in your mind that evolution will eventually break the cycle that you just described? That we will, in some way, rise above this economic cycle?
+Yes, you believe the God part of the brain to be a product of evolution. Is it possible in your mind that evolution will eventually break the cycle that you just described? That we will, in some way, rise above this.
 
 [00:42:25] Matthew Alper:  
-Which cycle?
+The economic cycle. Which cycle?
 
 [00:42:28] Art Bell:  
 No, the human reaction to the economic cycle. I wouldn't be so bold as to suggest we could get... stop the economic cycle, but the human reaction to it, we might.
