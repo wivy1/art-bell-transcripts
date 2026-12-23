@@ -136,7 +136,7 @@ Oh yeah. Oh yeah.
 Tell the guards or something.
 
 [00:14:52] Caller 2 (Wade):  
-Yeah. Yeah. I rattle the cages, and there was people I had warned about. Someone, including someone, had been on your show. I won't say who it is.
+Yeah. Yeah. I rattled the cages, and there was people I had warned about. Someone, including someone, had been on your show. I won't say who it is.
 
 [00:14:59] Art Bell:  
 Should I ask you what you did to get incarcerated at that moment, that critical moment?
