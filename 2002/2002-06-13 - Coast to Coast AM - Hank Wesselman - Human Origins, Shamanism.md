@@ -1376,7 +1376,7 @@ By the way, a lot of people in the audience, and I'm sorry to interrupt you, wil
 Berkeley,
 
 [01:27:52] Art Bell:  
-Berkeley, huh? Well, no wonder you was floating up out of the tents. So you want to dismiss that?
+Berkeley, huh? Well, no wonder he was floating up out of the tents. So you want to dismiss that?
 
 [01:27:59] Hank Wesselman:  
 Well, you know, as I've said, I was very straight in the '70s. I, you know, I was helping to run these field expeditions. I was doing high-powered science in in a lab, the lab of human evolutionary studies.

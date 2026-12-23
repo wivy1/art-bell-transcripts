@@ -62,7 +62,7 @@ Well, the transmitter itself is on the order of a million watts. I think in '74,
 Oh no, that's a big transmitter.
 
 [00:03:37] Seth Shostak:  
-Your local outlet, yeah, the FCC would want to talk to you, and probably that the power company would as well. But you know, that was a million watts, but the real point is that when you have this huge antenna,
+Your local outlet, yeah, the FCC would want to talk to you, and probably that the power company would as well. But you know, that wasn't a million watts, but the real point is that when you have this huge antenna,
 
 [00:03:48] Art Bell:  
 Effective radiated power, it's called.
