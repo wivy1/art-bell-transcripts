@@ -1019,10 +1019,10 @@ My question is, with these problems going on, Mr. Deyo, do you believe to be a s
 Yeah, yeah. Look, I, I've kind of danced around this issue for a number of reasons, but if you were to ask me where would I move if I had to move back to the United States, it would definitely be east of the Rockies and west of the Appalachians. It would not be on the California side of the coast anywhere.
 
 [01:56:54] Art Bell:  
-All right. I, as you know, I guess you heard part of the show with the climatologist. He seemed to think, Stan, that the El Niño was going to freight train its way in around Southern California, but he wasn't sure. Is there?
+All right. I, as you know, I guess you heard part of the show with the climatologist. He seemed to think, Stan, that the El Niño was going to freight train its way in around Southern California, but he wasn't sure.
 
 [01:57:07] Stan Deyo:  
-He's probably right.
+I think he's probably right.
 
 [01:57:08] Art Bell:  
 You do. Yep. Okay. It is possible, though. Is it not that it could move north or south of that point by a little bit?
@@ -1229,7 +1229,7 @@ So you know, just cross your fingers and hope for the best. Okay, this is from K
 Mm-hmm. Can you see? Well, actually, yeah, I can see it on my map here. All of Northern Europe and what would be the Nordic countries is superheated by average comparison. And excuse me, the heating is moving out over toward Iceland and Greenland in a long, wide band, and then it hits where that that sea is. I forget the name of between the tip of Greenland and the United States, it goes to there and drifts down the coast where the Gulf Current is, and across back over to Africa. It's a big circle forming, and Norway, Sweden, all that are just absolutely covered in this red heating, like we saw around the California coast three four months ago.
 
 [02:11:33] Art Bell:  
-All right, and by the way, I just went outside, and for the first time in days and days, I can see stars out there. So we may have a temporary clearing now. What happens when the sun comes up and we begin to get heating again? I don't know, but there are stars out there for the first time in days and days. East of the Rockies, you're on the air with Stan Deyo. Good morning. What's going on?
+All right, and by the way, I just went outside, and for the first time in days and days and days, I can see stars out there. So we may have a temporary clearing now. What happens when the sun comes up and we begin to get heating again? I don't know, but there are stars out there for the first time in days and days and days. East of the Rockies, you're on the air with Stan Deyo. Good morning. What's going on?
 
 [02:12:00] Caller 6:  
 Yeah.
@@ -1262,7 +1262,7 @@ I was wanting to know if the big one they so call would that mess up the New Mad
 I don't know. It's a. It's a. It actually it's a kind of an interesting question, Stan. Is there a sympathetic reaction if the big one should occur in California, as he suggested, would or could there be a sympathetic reaction on other major fault lines elsewhere?
 
 [02:12:52] Stan Deyo:  
-I most certainly would think so. I would be more prone to say that the reaction would be around the Ring of Fire, which is directly connected by a you know fault line around the Pacific. Just looking at the seismic hazard map here of the United States, I don't see a major connection between any of those fault lines in California over to the New Madrid. However, there, if you look at the map, you'll see a little bit of there's a very weak seismic potential acceleration coming from Arizona, northern Arizona, and a tiny little band across Copper, Texas, across Oklahoma, and over into the New Madrid area. But I would say I would be I would thinking more that like Japan or the Aleutians or even over in New Guinea, five or six days after the big one would be affected rather than just the New Madrid. However, something that big could fool us all. It could shake it, and if the New Madrid was ready to go, it might just be the trigger that does it. So I think it rather quickly if it
+I most certainly would think so. I would be more prone to say that the reaction would be around the Ring of Fire, which is directly connected by a you know fault line around the Pacific. Just looking at the seismic hazard map here of the United States, I don't see a major connection between any of those fault lines in California over to the New Madrid. However, there, if you look at the map, you'll see a little bit of there's a very weak seismic potential acceleration coming from Arizona, northern Arizona, and a tiny little band across the top of Texas, across Oklahoma, and over into the New Madrid area. But I would say I would be I would thinking more that like Japan or the Aleutians or even over in New Guinea, five or six days after the big one would be affected rather than just the New Madrid. However, something that big could fool us all. It could shake it, and if the New Madrid was ready to go, it might just be the trigger that does it. So I think it rather quickly if it
 
 [02:14:00] Art Bell:  
 Did. One other question, and this may sound weird, but I have sort of noticed over a lot of a long period of time a relationship between the sun's activity and geologic activity. There are also people who believe there is a relationship between a great deal of rain and geologic activity. Any thoughts?
@@ -1382,7 +1382,7 @@ Yeah, or over you know the short haul. Either way.
 Well, I think in time that it will probably be a cyclic thing, and it'll back off. You know, I suspect that we will see the effects of this for a year and a half to two years at home.
 
 [02:18:56] Art Bell:  
-It's kind of like an earthquake, ma'am. You know, up there in Alaska, you should know when it begins shaking, and you're sitting there shaking. You don't know how long it's going to go on, or whether it's going to get worse and worse, or suddenly quit.
+It's kind of like an earthquake, ma'am. You know, up there in Alaska, you should know when it begins shaking, and you're sitting there shaking. You don't know how long it's going to go on, or whether it's going to get worse and worse and worse, or suddenly quit.
 
 [02:19:09] Caller 8:  
 That's true.
@@ -1481,7 +1481,7 @@ Hi, Stan. I'm Mike from St. Pete, Florida.
 Yes, sir.
 
 [02:26:03] Caller 10 (Mike):  
-People wonder like how when all these horrible things are going to happen. And I have you know in my spiritual life, I have a reason to believe they're not only possible, but they're probable. You know, it's a matter of perspective. From our perspective is pretty terrible, but how you can have affection for the deity, knowing that these kind of things happen, you know, and here's how I figured. I just wanted to leave this thought with your listeners, and I really admire your show art. It's that subtle interaction, you know, between our soul and that really beautiful light that we call God or Ishvara or whatever we call it, you know, and sometimes you know it's just little things, but we see them, the synchronistic, compassionate sort of interaction, you know, the real subtle stuff that we notice, and I think that's a big clue on the type of perspective you should try to maintain when you know that these really bad things are going to happen.
+People wonder like how when all these horrible things are going to happen. And I have you know in my spiritual life, I have a reason to believe they're not only possible, but they're probable. You know, it's a matter of perspective. From our perspective is pretty terrible, but how you can have affection for the deity, knowing that these kind of things happen, you know, and here's how I figured. I just wanted to leave this thought with your listeners, and I really admire your show art. It's that subtle interaction, you know, between our soul and that really beautiful life that we call God or Ishvara or whatever we call it, you know, and sometimes you know it's just little things, but we see them, the synchronistic, compassionate sort of interaction, you know, the real subtle stuff that we notice, and I think that's a big clue on the type of perspective you should try to maintain when you know that these really bad things are going to happen.
 
 [02:26:58] Art Bell:  
 All right, that's an interesting comment, and we'll pick up on it when we come back from the break. How could a God, compassionate God, let this happen? I don't know. You wanna, you might want to look around. You might want to look in a mirror. You might want to ask yourself if you were that God and look down here at our behavior right now, what you would do. I don't know.
@@ -1547,7 +1547,7 @@ Right. Yeah. Well, I'll ask Keith. He's listening. He'll think about it. West of
 Yes, this is Randy up here in Olympia, and I'm curious if he has anything to say with Mount Rainier. Well, again, seismic activity around there and stuff, and I had a dream about Rainier coming to you know light the top half of it exploding and stuff. I just want to know if there's, he's got anything on his.
 
 [02:35:20] Stan Deyo:  
-Well, let me tell you this. I've heard, you know, of rumors of the magma flow being closer to the surface there than it used to be by a long way. I have a brother that's a doctor there in Tacoma, and I had a dream last year about him telling him to get out and going and getting his family and putting him in a car. He was saying, "Oh, it won't happen." And I saw not only Mount Rainier but seven, sorry, six other volcanoes south of there and one north of there, all going off at the same time and blowing it stack. And we just in the dream we just managed to get him through the pass to the other side somewhere to safety in the dream. So, if that's worth anything to you, that's what happened to us.
+Well, let me tell you this. I've heard, you know, of rumors of the magma flow being closer to the surface there than it used to be by a long way. I have a brother that's a doctor there in Tacoma, and I had a dream last year about him telling him to get out and going and getting his family and putting him in a car. He was saying, "Oh, it won't happen, it won't happen." And I saw not only Mount Rainier but seven, sorry, six other volcanoes south of there and one north of there, all going off at the same time and blowing it stack. And we just in the dream we just managed to get him through the pass to the other side somewhere to safety in the dream. So, if that's worth anything to you, that's what happened to us.
 
 [02:36:05] Art Bell:  
 All right, we're pretty short on time. So, first time caller line, you're on the air with Stan Deyo in Perth, Australia. Good morning.
