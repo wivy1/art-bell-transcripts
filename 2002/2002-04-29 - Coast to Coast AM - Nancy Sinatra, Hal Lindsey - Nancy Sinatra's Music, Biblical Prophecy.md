@@ -284,7 +284,7 @@ Well, that's okay. I can see you could do that easily.
 Country is great. It's very cool stuff. You know, you get to express yourself a lot better, and you get to sing more. Rock, you don't sing as much. You kind of talk sing a little.
 
 [00:21:03] Art Bell:  
-How many with most of these records? How many takes does it usually take to get it done? Does it ever just pop out the first time and everybody said, "Okay, let's go"?
+How many with most of these records? How many takes does it usually take to get it done? Does it ever just pop out the first time and everybody says, "Okay, let's go"?
 
 [00:21:13] Nancy Sinatra:  
 That happened on this album, on "California Man" and "Cuando Calienta El Sol." Both of them, we did them live. I was in the booth with the engineer. And the band was in the studio. And that's not a good way to record a vocal because you hear you pick up all of the sounds in the booth.
