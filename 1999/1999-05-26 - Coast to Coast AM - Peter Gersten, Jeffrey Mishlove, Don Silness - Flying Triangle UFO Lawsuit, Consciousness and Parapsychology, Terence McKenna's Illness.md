@@ -1917,7 +1917,7 @@ Let me understand something you said earlier, caller. You suggested that paranor
 Yes.
 
 [02:35:40] Art Bell:  
-You suggested may be a ultimate distraction itself.
+You suggested may be an ultimate distraction itself.
 
 [02:35:44] Caller 5 (Mike):  
 So say the sages, yes, in many, in most traditions, not including tantric, and also not including Tibetan Buddhism.
