@@ -1994,7 +1994,7 @@ You sure about that?
 Ah, yes, sir. Absolutely.
 
 [02:55:56] Art Bell:  
-Makes it easier to listen to, then. Okay, thank you very much for the call. Have a good night. Now, you wanted to hear it. There have been many who say that's baloney, and it's hogwash, and it's made up, and it's this and it's that. But it is what it is. Same recording from years ago. It was a legit wire story, and it may be so much hogwash, or maybe not. You decide. Dark matter, you're on the air. Hello.
+Makes it easier to listen to, then. Okay, thank you very much for the call. Have a good night. Well, you wanted to hear it. There have been many who say that's baloney, and it's hogwash, and it's made up, and it's this and it's that. But it is what it is. Same recording from years ago. It was a legit wire story, and it may be so much hogwash, or maybe not. You decide. Dark matter, you're on the air. Hello.
 
 [02:56:31] Caller 17 (Ward):  
 Hello, Art. Hi. This is Ward calling from Running Springs, California.
