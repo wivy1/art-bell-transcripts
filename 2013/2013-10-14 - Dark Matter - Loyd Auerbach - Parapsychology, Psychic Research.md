@@ -2317,7 +2317,7 @@ Yeah, yeah.
 My mother and father passed within about three months of each other. My father was an ex-Marine, and he always said, "You suck it up and you go on, and you be a man about it." And so that's what I did. And about 18 months later, I found myself waking up about every night, feeling as if I was smothered. And I was in a room, and I had to get to a window and look out. And how it manifests. I just wanted to share with the viewers: if you don't grieve, it manifests.
 
 [03:26:11] Art Bell:  
-We don't have viewers. We have radio folks here listening. But I'll tell you something. I said it earlier. If it doesn't get you now, it's going to get you later, and that's basically what you're saying.
+We have internet viewers. We have radio folks here listening. But I'll tell you something. I said it earlier. If it doesn't get you now, it's going to get you later, and that's basically what you're saying.
 
 [03:26:23] Caller 14 (Mike):  
 Yes, and I had I've gone to the doctor. He sent me to a therapist, and the therapist sat me down and told me if you do not grieve, it's like putting potatoes in a boiling pot. Sooner or later, it's going to boil over.

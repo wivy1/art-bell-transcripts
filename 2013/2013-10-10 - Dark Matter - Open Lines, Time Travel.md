@@ -448,7 +448,7 @@ Oh yes, no, no speakerphones. All right,
 Hold on a minute.
 
 [00:39:21] Art Bell:  
-I'm hanging. Cell phones, we have to live with these days, but speakerphones on cell phones? Oh no.
+I'm hanging. Cell phones, we have to live with these days, but speakerphones on cell phones? Who knew?
 
 [00:39:27] Caller 10:  
 Yeah.
