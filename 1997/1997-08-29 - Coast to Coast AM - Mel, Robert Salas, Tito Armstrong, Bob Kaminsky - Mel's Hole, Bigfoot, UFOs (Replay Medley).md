@@ -122,7 +122,7 @@ Well, my wife does work for a local university here, and you know we've been tal
 Have you ever thought of winding it all back up again?
 
 [00:07:56] Mel Waters:  
-Well, when I let out the first fifteen hundred yards of line, I reeled all of that back in, and I wanted to know if I hit water down there because I thought that's a lot of that's a lot of feet. You bet. It's forty-five hundred feet of line. Did I hit water? So I did. What I did is I sent down a roll of lifesavers.
+Well, when I let out the first fifteen hundred yards of line, I reeled all of that back in, and I wanted to know if I had hit water down there because I thought that's a lot of that's a lot of feet. You bet. It's forty-five hundred feet of line. Did I hit water? So I did. What I did is I sent down a roll of lifesavers.
 
 [00:08:24] Art Bell:  
 Lifesavers.
@@ -737,7 +737,7 @@ Yeah, the first series of letting down line, I got about forty-five hundred feet
 Yeah, just trying to find out where the bottom is.
 
 [00:29:16] Mel Waters:  
-Yeah, that's my that was my main question. Like, how deep is this thing? Where does it go? You know, well, it goes into the earth, but you know, how far does it go before it'll stop? You know.
+Yeah, that's my that was my main question. It's like, how deep is this thing? Where does it go? You know, well, it goes into the earth, but you know, how far does it go before it'll stop? You know.
 
 [00:29:27] Art Bell:  
 All right, thank you, ma'am. I think that a light and a video camera. I mean, Mel, you could have a special as you got down past what did they say was the deepest hole, sixteen hundred feet.
@@ -2690,7 +2690,7 @@ Well, then that that means that that definitely something stranger is is going o
 Right, which is very interesting indeed. It is, and it seems to be spreading quickly. If you had to make a guess, or maybe I had to ask you, Tito, what is the best guess about where this thing comes from?
 
 [02:19:07] Tito Armstrong:  
-I would hesitate to hazard a guess, but basically the consensus, if there is any, seems to be that this is something that that is not native to the Earth. I mean, how strange that sounds. I think regarding everything that's been going on, that's our best bet. And then if we go from there, then. I mean, then we go from there. But this is definitely something that that hasn't been seen before, and everything about it, even its attacks, the way it does this, samples that have been collected of the creature itself, point to something that that hasn't been seen, that is not native to the Earth.
+I would hesitate to hazard a guess, but basically the consensus, if there is any, seems to be that this is something that that is not native to the Earth. I mean, however strange that sounds. I think regarding everything that's been going on, that's our best bet. And then if we go from there, then. I mean, then we go from there. But this is definitely something that that hasn't been seen before, and everything about it, even its attacks, the way it does this, samples that have been collected of the creature itself, point to something that that hasn't been seen, that is not native to the Earth.
 
 [02:19:52] Art Bell:  
 Not native to the Earth. Which
