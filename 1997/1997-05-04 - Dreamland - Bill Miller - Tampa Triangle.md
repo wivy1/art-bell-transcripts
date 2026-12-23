@@ -1336,7 +1336,7 @@ Oh no, I thought it was neat.
 All right, all right for you, all you people who love this kind of thing. I'm intrigued by it, but I don't know that I would go and seek it out. I might. Wildcard line, you're on the air with Captain Bill Miller. Hi.
 
 [01:22:21] Caller 14:  
-Hi, thank you very much, and you know, good evening to both you.
+Hi, thank you very much, and you know, good evening to both of you.
 
 [01:22:23] Art Bell:  
 Good evening. Where are you?
