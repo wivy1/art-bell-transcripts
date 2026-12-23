@@ -2368,7 +2368,7 @@ Could be anything. All right, thank you very much. We've got to kind of pause ri
 The shores of Tripoli. Let me say-
 
 [02:03:44] Ross Mitchell (recording):  
-Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
+Then, with a smile on your face, please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:03:54] Art Bell:  
 You know why you hear this song a lot? Because I love it. I'm just stuck on this tune, and because I can play it, so I do. All right, welcome back, everybody. It is Paranormal Story Night. We could probably do this week in and week out because virtually everybody has one, right? Some kind of paranormal story. It's kind of a paranormal world out there, and these things do happen to people. All right, let's see where to go. How about Scott? Your turn.

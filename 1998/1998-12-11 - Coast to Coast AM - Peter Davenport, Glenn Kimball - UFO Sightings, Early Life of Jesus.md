@@ -717,7 +717,7 @@ Actually, it doesn't conflict at all if you allow the Bible the free agency to b
 No question about it.
 
 [01:09:02] Glenn Kimball:  
-And yet, that gift of gold, frankincense, and myrrh would have kept a hundred families wealthy at that time. Certainly, this myth that Jesus was a poor, poor carpenter's son is conflicted in the Bible itself, and is in fact a myth. The family of Jesus came from royal blood. They had preserved their family fortunes, and in fact, had augmented that family fortune. And at the time of Jesus, were very, very wealthy. And that story continues. We could go through the night and talk about the wealth of Jesus and the financial information about that. For -
+And yet, that gift of gold, frankincense, and myrrh would have kept a hundred families wealthy at that time. Certainly, this myth that Jesus was a poor, poor carpenter's son is conflicted in the Bible itself, and is in fact a myth. The family of Jesus came from royal blood. They had preserved their family fortunes, and in fact, they had augmented that family fortune. And at the time of Jesus, were very, very wealthy. And that story continues. We could go through the night and talk about the wealth of Jesus and the financial information about that. For -
 
 [01:09:35] Art Bell:  
 Well, we have only just begun, and you have totally blown me away. The family of Jesus was rich.

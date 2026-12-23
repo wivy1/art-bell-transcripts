@@ -114,7 +114,7 @@ Well, you know, the only last thing I just like to say, you know, a lot of peopl
 I certainly agree with that. All right, thank you very much. Well, perhaps it should be that marijuana just should be legal, not just for people with a doctor's note, but just plain legal. Thought about that? I certainly have. I lived in the state of Alaska when the Alaskan Supreme Court absolutely said, "Look, two ounces of marijuana, perfectly okay for anybody to have, at home." And the roof did not cave in. Women were not suddenly being raped in droves. Accident rates didn't go up. It just plain wasn't a problem. And then the Washington boys came along and sponsored an effort to get it made illegal once again in Alaska, because of course they're trying to fight the war on drugs. And they won, but for a long period of time, it was quite legal in Alaska. And the walls of Jericho did not come tumbling down. East of the Rockies, you're on the air. Hi.
 
 [00:15:51] Caller 3:  
-Yeah. Hi. How you doing, Art?
+Yeah. Hi. How are you doing, Art?
 
 [00:15:52] Art Bell:  
 Quite well, thank you.
