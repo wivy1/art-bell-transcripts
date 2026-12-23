@@ -691,7 +691,7 @@ Anyway, they wanted to go out with me because I was cute. So we had these great 
 Sure.
 
 [00:45:23] Caller 8 (Philip):  
-And so we went home, and I was we went all three times. We went home together, and I was called cute between probably thirty and forty times that night. And then later on, I really wanted to date like a girl and get married and buy a house and that stuff. But no, they wanted to date cute guys. And the situation was that you know I finally got around to saying I like a girlfriend so I can bring them home to my parents. And I got the same line. It's like oh you're a really nice guy, but I'm not interested in dating anybody in particular right now. Anyway, so I've been left emotionally scarred and really screwed up from that.
+And so we went home, and I was we went all three times. We went home together, and I was called cute between probably thirty and forty times that night. And then later on, I really wanted to date like a girl and get married and buy a house and that stuff. But no, they wanted to date cute guys. And the situation was that you know I finally got around to saying I'd like a girlfriend so I can bring them home to my parents. And I got the same line. It's like oh you're a really nice guy, but I'm not interested in dating anybody in particular right now. Anyway, so I've been left emotionally scarred and really screwed up from that.
 
 [00:45:57] Art Bell:  
 Emotionally scarred by being cute. All right. Well, look, I appreciate your call. Thank you. That's a problem I never had. I was never cute. I'm still not cute. And I, you know, I wonder what that problem would be like. To have the problem of being cute, a truly beautiful person. It's a problem I wouldn't know about. No one has ever, ever called me cute. Well, maybe when I was in diapers and crawling around and tipping over ashtrays, but you know, nothing I remember. Wildcard line, you're on the air. Hi.
@@ -1594,7 +1594,7 @@ Thanks for the call.
 Uh-huh.
 
 [01:14:11] Art Bell:  
-Take care. People, their head sticking out of the ground and the best bacon in town. Great, huh? Wildcard line, you're on the air. Hi.
+Take care. People with their heads sticking out of the ground and the best bacon in town. Great, huh? Wildcard line, you're on the air. Hi.
 
 [01:14:18] Caller 19:  
 Is this Mr. Bell?
@@ -2893,7 +2893,7 @@ Okay, and one other thing.
 Yes.
 
 [02:08:23] Caller 33 (Phyllis):  
-I don't know whether you're aware of it or not, but there's about two or three minutes of dead air. You all, you know, goes back to the local station when you take a break,
+I don't know whether you're aware of it or not, but there's about two or three minutes of dead air. You all, you know, it goes back to the local station when you take a break,
 
 [02:08:34] Art Bell:  
 Right?
@@ -3688,10 +3688,13 @@ Yeah, well, you know where you probably ended up in a chair in the middle of the
 Probably.
 
 [02:44:39] Art Bell:  
-Oh god! Horrid little story, but I appreciate it. Thank you.
+Oh god! Horrid little story, but I appreciate it.
 
 [02:44:43] Caller 38 (Ray):  
-Yeah, I'll take care.
+Thank you.
+
+[02:44:43] Art Bell:  
+Yeah, take care.
 
 [02:44:45] Art Bell:  
 What does that remind me of? I saw a movie. Remember the movie where? What was the name of that movie? She was. She finally ended up clubbing the guy's legs so he couldn't leave. Here's another one. This is from Michael in San Diego, and I won't identify Michael more than because listen to what he says here. I'm going to read it except for one word that I've got to modify. All right. Boy, Art, do I have a date from hell story for you, and it's all your fault. It's recent too. Six months ago, I go out on a date with this 33-year-old woman who's a playwright, we go to bed on the first date. All seems sensual and good. I have a hard time sleeping. She seems to be sound asleep. I get up, turn her radio on. It's about one o'clock in the morning, and turn to KOGO 600. Richard Hoagland was on. I don't remember what he was saying. Not 15 minutes later, she wakes up, goes to the bathroom, and returns with evil on her face. Says, "Why are you listening to Art Bell?" I say, "I like his show." She says, "My ex-husband was an Art Bell freak." She said, "He'd never come to bed or pay attention to me or make love to me until Art Bell was over at 4:00 a.m." She cried, "I effing hate Art Bell." Then she kicked me out. Wouldn't return any calls. Jeez, Art Richard, thanks. One hundred percent true, Mike. I don't know what to say about that one. This you know, when I asked for date from hell stories, I imagined humor, but I'm getting real date from hell stories. You just, you never know. You just never know. Wild card line, you're on the air.
