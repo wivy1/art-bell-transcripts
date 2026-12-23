@@ -179,7 +179,7 @@ Yeah, and the other thing I wondered is if people who have a birthday on Februar
 I don't know. That's very interesting. Thank you very much. I have no idea that people born on February 29th do they have a little jump on everybody else? I am so. I wonder why I am so fascinated with time travel. I just don't know. I really am. It's an endless fascination for me. And I would love to give it a try, wouldn't you? Have you ever wondered if you had the option, for example, of leaving the present time you're in and going to any time you would like in the past or in the future? Just one little catch, because there always is a catch to things, you know. You couldn't come back. What would you do? Would you go forward in time, and where would you go? To when would you go? Would you go back in time? I think the majority choice would probably be to go back in time, because of course going ahead is the unknown. You have no idea. There'd be a few adventurous people would do that. My guess is they'd probably be disappointed. I mean, consider what's happening to rock music right now. Jump ahead a hundred or two hundred or five hundred years, and your disappointment would know no ends. Go back, on the other hand, and you kind of could pick the era you wanted. East of the Rockies, you're on the air. Hello. Hello. Hello.
 
 [00:25:49] Caller 4:  
-Hey, Art, how you doing?
+Hey, Art, how are you doing?
 
 [00:25:51] Art Bell:  
 Doing okay, sir. Where are you?
@@ -662,7 +662,7 @@ Okay.
 All right.
 
 [00:40:28] Art Bell:  
-Right. Good luck. West of the Rockies, you're on the air. Hello.
+All right. Good luck. West of the Rockies, you're on the air. Hello.
 
 [00:40:31] Caller 9 (Olin):  
 Yes, this is Olin in Culver City, California.
@@ -790,7 +790,7 @@ Building like objects. What sort of building like objects?
 Well, I haven't seen that picture myself, but that was the description that the Tom Van Flandern gave me. You yes, and you know, I couldn't pin him down any more than that. I don't think he's you know given. Obviously, he's not given to hyperbole, so last person to be. So you know, that's as far as we could make it. But he feels as I do that this greatly enhances the likelihood that it's artificially constructed, meaning that it was actually built by somebody.
 
 [00:52:07] Art Bell:  
-By somebody or by us? I mean, I don't know. By us? Well, all right. I'm just jumping ahead a little bit. There are a lot of people who think that we are Martians.
+By somebody or by us? I mean, I mean, I don't know. By us? Well, all right. I'm just jumping ahead a little bit. There are a lot of people who think that we are Martians.
 
 [00:52:22] Michael C. Luckman:  
 Yes.
@@ -1272,7 +1272,7 @@ Well, it wasn't me. It was CNN, Showbiz Today, when they did a report at the tim
 Why do you think they compared you?
 
 [01:29:38] Michael C. Luckman:  
-Well, I'm not sure. Actually, I never saw the movie, so I can't tell you.
+Well, I'm not sure, actually. Actually, I never saw the movie, so I can't tell you.
 
 [01:29:42] Art Bell:  
 Oh, really?
@@ -1512,7 +1512,7 @@ Yeah.
 And I'm getting a lot of messages like that, and one of them is somebody a voice that you will recognize. It's Richard C. Hoagland. Richard, you're on the air with Michael.
 
 [01:49:25] Richard C. Hoagland:  
-Evening, guys. Hi. How you doing, Michael? It's been a while.
+Evening, guys. Hi. How are you doing, Michael? It's been a while.
 
 [01:49:31] Art Bell:  
 Yeah, it's been a while.
