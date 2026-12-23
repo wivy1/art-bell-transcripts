@@ -137,7 +137,7 @@ Results confirm that a lot of heating has occurred during the last 40 years, and
 And that the missing heat is trapped in the ocean.
 
 [00:27:30] Sydney Levitus (recording):  
-It's there in the oceans, but it's quite possible the oceans are starting to give some of that up. This has been happening in the northern North Atlantic since 1971, but it's very difficult for us separate out natural variability from what we call human-induced or anthropogenic effects.
+It's there in the oceans, but it's quite possible the oceans are starting to give some of that up. This has been happening in the northern North Atlantic since 1971, but it's very difficult for us to separate out natural variability from what we call human-induced or anthropogenic effects.
 
 [00:27:52] Linda Moulton Howe (recording):  
 But isn't this new data that you have gathered in the last seven years really piling up on the side that something really outside of statistical abnormalities in the Earth changes is beginning to happen? If 1,000 feet down the oceans have warmed up almost half a degree.
@@ -392,7 +392,7 @@ I don't have the slightest idea. I just I look at a statement made by the Pentag
 Yes, because on the other side of that is guilt about denying the world from knowing that they are.
 
 [01:30:00] Art Bell:  
-You are. Well, let's see what's out there. First-time caller line. You're on the air with Linda Moulton Howe in Philadelphia. Hi.
+There you are. Well, let's see what's out there. First-time caller line. You're on the air with Linda Moulton Howe in Philadelphia. Hi.
 
 [01:30:06] Caller 1 (Jim):  
 Hi, Art. This is Jim from Ontario, Canada.
@@ -795,7 +795,7 @@ Yeah, the sun will be coming up soon.
 We all depend on that. All right.
 
 [02:26:30] Linda Moulton Howe:  
-But I can't think of anything that I would rather have done tonight, Art, in the fact that you're going to close a chapter on one part of your life and go into another. Because really, it has been one of the highlights of my life to be able to talk about subjects I think that are important as long as we can in this format.
+But I can't think of anything that I would rather have done tonight, Art, in the fact that you're going to close a chapter on one part of your life and go on to another. Because really, it has been one of the highlights of my life to be able to talk about subjects I think that are important as long as we can in this format.
 
 [02:26:52] Art Bell:  
 And I would hope, Linda, that you would continue to do that with Mike Siegel.
@@ -948,7 +948,7 @@ Yes.
 And which is right out of Sonora. And I've heard you know Linda many times, and I just don't recall ever hearing her discuss these gosh darn chemtrails.
 
 [02:37:19] Linda Moulton Howe:  
-Oh, I did a whole series of reports. Yes, a year and a half ago. It was in fact I was down in Sedona, Arizona, and Phoenix, on a weekend, a two days apart, where I saw with my own eyes some kind of a large silver plane make a gigantic single X, singular X, in a blue sky in Sedona, and I was standing there watching with several other people, and we really couldn't fathom why this plane would be making this gigantic X. And we went to lunch, and within about 90 minutes, when we came back, that blue Sedona sky with that big X was now all milky colored all over. It was just milky cloud. And two days later, I was in Phoenix, landed at the airport there, and I was stunned to see a plane making another big X in the sky over the Phoenix airport. And that was at the time when everybody was beginning to talk about this, the frustration there on that story. I found it intriguing to interview people who had either photographs or videotape of what you would say look like some kind of an object in a contrail, and in some cases it actually looks silver. But when I took the contrail photos that seemed to me to be baffling as 90 degrees or X's or spirals to pilots, including my own brother, they dismissed it all as this is no consequence that X is over a place like Sedona. If you look on an airport map, you will see that's where air traffic crosses right over Sedona. They always had logical explanations, and I'm not saying there isn't something to all of these stories over Canada and the United States. But I found, Art, that it was like trying to pick up mercury.
+Oh, I did a whole series of reports. Yes, a year and a half ago. It was in fact I was down in Sedona, Arizona, and Phoenix, on a weekend, a two days apart, where I saw with my own eyes some kind of a large silver plane make a gigantic single X, singular X, in a blue sky in Sedona, and I was standing there watching with several other people, and we really couldn't fathom why this plane would be making this gigantic X. And we went to lunch, and within about 90 minutes, when we came back, that blue Sedona sky with that big X was now all milky colored all over. It was just milky cloud. And two days later, I was in Phoenix, landed at the airport there, and I was stunned to see a plane making another big X in the sky over the Phoenix airport. And that was at the time when everybody was beginning to talk about this, the frustration there on that story. I found it intriguing to interview people who had either photographs or videotape of what you would say looked like some kind of an object in a contrail, and in some cases it actually looks silver. But when I took the contrail photos that seemed to me to be baffling as 90 degrees or X's or spirals to pilots, including my own brother, they dismissed it all as this is no consequence that X is over a place like Sedona. If you look on an airport map, you will see that's where air traffic crosses right over Sedona. They always had logical explanations, and I'm not saying there isn't something to all of these stories over Canada and the United States. But I found, Art, that it was like trying to pick up mercury.
 
 [02:39:26] Art Bell:  
 Yeah.
