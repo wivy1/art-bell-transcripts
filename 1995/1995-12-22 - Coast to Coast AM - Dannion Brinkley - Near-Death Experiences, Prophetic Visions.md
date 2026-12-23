@@ -874,7 +874,7 @@ All right, look, I'm going to make you do it. Your two books, Saved by the Light
 HarperCollins. Hardcover.
 
 [01:39:39] Art Bell:  
-Yeah. Well, I've got the hardback version of the new book. At any rate, they are available widely. people can go get them in just about any bookstore, right?
+Yeah. Well, I've got the hardback version of your new book. At any rate, they are available widely. people can go get them in just about any bookstore, right?
 
 [01:39:48] Dannion Brinkley:  
 Yeah. Yep.
@@ -883,7 +883,7 @@ Yeah. Yep.
 All right. That's good. That's good.
 
 [01:39:51] Dannion Brinkley:  
-Thank you very much, Art. Thank everybody for listening. Thanks for going and buying my book.
+Thank you very much, Art. Well, thanks, everybody, for listening. Thanks for going and buying my book.
 
 [01:39:57] Art Bell:  
 All right, west of the Rockies, you're on the air with Dannion Brinkley.
@@ -898,7 +898,7 @@ Hi, Art. This is Barbara in Oregon.
 Barbara in Oregon.
 
 [01:40:05] Caller 3 (Barbara):  
-Hi, Dannion. Art, I want to thank you for being so open-minded and having people like Dannion on the on the on your show. Sure. Dannion, I'm. I've written to you. I'm one of the probably many people who've written to you after they seen you on TV, and and I went to buy *Saved by the Light*, and it was sold out when it first came out. The clerk at the store asked, "What's the big deal with this book?"
+Hi, Dannion. Art, I want to thank you for being so open-minded and having people like Dannion on the on the on your show. Sure. Dannion, I'm. I've written to you. I'm one of the probably many people who've written to you after they've seen you on TV, and and I went to buy *Saved by the Light*, and it was sold out when it first came out. The clerk at the store asked, "What's the big deal with this book?"
 
 [01:40:34] Dannion Brinkley:  
 And it sold a lot of copies. It sold a couple million copies.

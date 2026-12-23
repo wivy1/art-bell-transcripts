@@ -407,7 +407,7 @@ Well, it's different. That's for sure. Listen, buddy, I have got to split. We're
 Yes, I am. I'm here.
 
 [00:42:24] Art Bell:  
-Welcome to the program, buddy. How you doing?
+Welcome to the program, buddy. How are you doing?
 
 [00:42:26] Jeffrey Wands:  
 Good. Thank you, and congratulations on your happiness coming.
@@ -1756,4 +1756,4 @@ All right, there you go, Jeffrey. It's been an absolute pleasure having you on t
 And thank you, and good luck with your new addition.
 
 [02:38:19] Art Bell:  
-Thank you, Jeffrey. All right, folks, that's it. What a wonderful show it's been. I will see you tomorrow night. It's going to be a very interesting night with Dr. Doug Beason and America's Directed Energy Weapons. From Manila in the Philippines. I'm Art Bell. Night, night.
+Thank you, Jeffrey. All right, folks, that's it. What a wonderful show it's been. I will see you tomorrow night. It's going to be a very interesting night with Dr. Doug Beason and America's Directed Energy Weapons. From Manila in the Philippines, I'm Art Bell. Night, night.

@@ -1154,7 +1154,7 @@ Yes, quite dangerous in that part of the country when you have those supercell t
 Just for the thrill.
 
 [01:15:14] Warren Faidley:  
-The thrill of it. Now, some of these people do it. They've been doing it for years. A matter of fact, the first real storm chasers, the first people that went out and did it for the enjoyment, began in the 1950s. And since Twister, the number of people have gone up into the hundreds. You can, a matter of fact, you can go out on any big storm day now in the plains. As you used to do in Amarillo, you would be shocked. You'll see hundreds of cars lining the road, traveling towards these storms.
+The thrill of it. Now, some of these people do it. They've been doing it for years. As a matter of fact, the first real storm chasers, the first people that went out and did it for the enjoyment, began in the 1950s. And since Twister, the number of people have gone up into the hundreds. You can, a matter of fact, you can go out on any big storm day now in the plains. As you used to do in Amarillo, you would be shocked. You'll see hundreds of cars lining the road, traveling towards these storms.
 
 [01:15:42] Art Bell:  
 Really,
@@ -1232,7 +1232,7 @@ And
 You actually had an NDE?
 
 [01:23:04] Warren Faidley:  
-Actually had that, and I remember it to this day. And of course, at twelve years old, there's not much, but it was a little significant, you know, fast moving little movie that everyone talks about. And to this day I can vividly remember it. I
+Actually had that, and I can remember it to this day. And of course, at twelve years old, there's not much, but there was a little significant, you know, fast moving little movie that everyone talks about. And to this day I can vividly remember it. I
 
 [01:23:18] Art Bell:  
 Listen. Hold on, we're at the bottom of the hour. This is all about storm chasing. Warren Faidley is my guest. I'm Art Bell.
@@ -1352,7 +1352,7 @@ Well, I tell you what, most journalists, and I believe there's even old footage 
 No, actually, there's another side of this, and a lot of people won't understand it. But I've not seen an F five, but I've seen plenty of tornadoes, and the listeners aren't going to understand this because people have been killed, and you know, a lot of houses have been destroyed, and towns have been destroyed. But there's something incredibly beautiful about that demonstration of nature. Beautiful is a dangerous word to use, but it's true, isn't it?
 
 [01:40:31] Warren Faidley:  
-Absolutely. To see a storm that's towering, you know, over three times the height of Mount Everest, or close to it, sometimes. Oh, yeah. And just the colors, and the powers, and the energy of that, and the light-the light, the way the light plays on these storms-it's just, it's just beautiful. And you know, people usually have two opinions. They're either terrified of storms, as a lot of people probably were in your area today, or they're fascinated. It's it seems that people's interest swings one way or the other.
+Absolutely. To see a storm that's towering, you know, over three times the height of Mount Everest, or close to it, sometimes. Oh, yeah. And just the colors, and the power, and the energy of that, and the light-the light, the way the light plays on these storms-it's just, it's just beautiful. And you know, people usually have two opinions. They're either terrified of storms, as a lot of people probably were in your area today, or they're fascinated. It's it seems that people's interest swings one way or the other.
 
 [01:41:01] Art Bell:  
 Well, it's fascinating to listen to if you weren't in it. And perhaps when we look back on it, we can stay. We can say, remember the storm of 2002? You know, then it'll be fascinating. In the middle of it today, it was simply downright frightening,
@@ -1457,7 +1457,7 @@ Yeah.
 In other words, when, for example, when the air falls from a thunderstorm and hits the ground, it moves out laterally in one direction. With a tornado, you have circulation, so the damage would be in a different type of pattern. The weather researchers or the people that go out and do damage surveys will look for this, they'll go and look at the weather data and see which way the wind was blowing and see if the if the damage relates to that. Of course, today there was no question; it was straight line winds.
 
 [01:47:13] Art Bell:  
-All right. In the desert, we have these things called dust devils, and they always they look for all the world like miniature tornadoes. Now, what is the difference in the physics, if there is a difference, between a dust devil and a tornado that's formed as a result of a or you know comes from is mothered from a thunderstorm?
+All right. Here in the desert, we have these things called dust devils, and they always they look for all the world like miniature tornadoes. Now, what is the difference in the physics, if there is a difference, between a dust devil and a tornado that's formed as a result of a or you know comes from is mothered from a thunderstorm?
 
 [01:47:37] Warren Faidley:  
 Well, they're both rotating columns of air. They're both a type of vortices. The difference is a tornado is associated with a thunderstorm,
@@ -1520,7 +1520,7 @@ That's great. You know, and I've thought about in recent history, nowadays, to g
 So probably not. Do you get approached by local authorities frequently when you're out?
 
 [01:50:13] Warren Faidley:  
-Yes, as a matter of fact. Most of the time the local authorities want some kind of weather update, and I have a pretty good working relationship with most of them, as I do with the Weather Service offices throughout the plains. But yeah, you know, the law enforcement and the spotters really don't get a lot of the credit they deserve. I mean, in any community right now, a matter of fact, as we're talking as late as this, I'm sure somewhere in the United States right now there are storm spotters out looking at a storm, reporting it back to the Weather Service. Storm spotters are really overlooked. You know, we hear all this about chasing, but storm spotters and the people that work at the Weather Service are often overlooked in all this.
+Yes, as a matter of fact. Most of the time the local authorities want some kind of weather update, and I have a pretty good working relationship with most of them, as I do with the Weather Service offices throughout the plains. But yeah, you know, the law enforcement and the spotters really don't get a lot of the credit they deserve. I mean, in any community right now, a matter of fact, as we're talking as late as it is, I'm sure somewhere in the United States right now there are storm spotters out looking at a storm, reporting it back to the Weather Service. Storm spotters are really overlooked. You know, we hear all this about chasing, but storm spotters and the people that work at the Weather Service are often overlooked in all this.
 
 [01:50:53] Art Bell:  
 Very important.
@@ -1664,7 +1664,7 @@ Well, during the dissipation stage of a tornado, you can still have a very weak 
 Did you say gustnado?
 
 [02:09:44] Warren Faidley:  
-Gustnado, located the leading edge of a thunderstorm or just in front of it. As we were talking earlier, some of the winds, the microburst type winds, fanning out from the storm will kick up these little. It's very similar to dust devils in front of the storm, and they're often mistaken. I've seen them. It's and if you're depending on which way you're looking at the storm, and if you don't have your bearing straight, it will look like a real tornado. And many of the false reports you get around thunderstorms are gustnadoes.
+Gustnado, located at the leading edge of a thunderstorm or just in front of it. As we were talking earlier, some of the winds, the microburst type winds, fanning out from the storm will kick up these little. It's very similar to dust devils in front of the storm, and they're often mistaken. I've seen them. It's and if you're depending on which way you're looking at the storm, and if you don't have your bearing straight, it will look like a real tornado. And many of the false reports you get around thunderstorms are gustnadoes.
 
 [02:10:11] Art Bell:  
 Okay, are we perhaps overdue for a major, very deadly weather event? It's been so quiet, but quiet and weird. I mean, what did they say? Minnesota, 90 degrees today, or something like that in Minnesota. That's a, that's insane.
@@ -1835,7 +1835,7 @@ Warren Faidley, who's one of our nation's premier storm chasers, something a lot
 Now this should be getting to get very interesting, Warren. You mentioned a phrase a little while ago that keyed a memory for me: "Perfect Storm." Of course, it was a movie called "Perfect Storm," and occasionally storms can sort of come together, can't they? It doesn't happen all that frequently, but large storms can come together and become one.
 
 [02:32:46] Warren Faidley:  
-You know, the elements that help create the large storm systems, like the Perfect Storm, for example, it's really a timing of elements coming together at the right time. Whether you're talking about your the wind you had today, or the perfect storm, you know it's like a machine. Everything has to work the right time and come together the right place to create,
+You know, the elements that help create the large storm systems, like the Perfect Storm, for example, it's really a timing of elements coming together at the right time. Whether you're talking about your the wind you had today, or the perfect storm, you know it's like a machine. Everything has to work at the right time and come together at the right place to create,
 
 [02:33:09] Art Bell:  
 Or the wrong way, depending on your-
@@ -2291,7 +2291,7 @@ Right. Absolutely. So when you go to your insurance company and you go to get in
 Well, I actually have commercial insurance, which covers normal driving. I pay the extra and go the full commercial route for the vehicle. As far as that kind of damage goes, I self-insure myself. I, as much as people might not like insurance companies, I don't. I would not take the advantage of that of going out through my own decision and damage something. And just like that storm, I think it ended up doing $700 or $800 damage just to the windows, a couple windows it took out. But that's all self-insured. I pay for that. I don't. I don't claim that because that is part of the my opinion. Part of business operations, and now of course, if someone slams into the back of me when I'm driving home from chasing, that's a whole different issue or something, you know, that's in the normal course of business.
 
 [03:11:25] Art Bell:  
-All right, here was another big question we had today. Then I'm going to get to callers. I'm sorry, callers. We'll be right with you. With the tremendous wind we had here today, there was an argument that went on about whether you're better off having a window cracked open to, in some way, equalize the pressure when you're having like hundred mile an hour winds or near hundred mile an hour winds, or you're better off having everything sealed up. A lot of people say, well, you leave something open, you give the wind an avenue to get in. That would certainly be true in a bigger, you know, if there was a bigger opening. But I just so I just don't know what's the answer, or is there one?
+All right, here's another big question we had today. Then I'm going to get to callers. I'm sorry, callers. We'll be right with you. With the tremendous wind we had here today, there was an argument that went on about whether you're better off having a window cracked open to, in some way, equalize the pressure when you're having like hundred mile an hour winds or near hundred mile an hour winds, or you're better off having everything sealed up. A lot of people say, well, you leave something open, you give the wind an avenue to get in. That would certainly be true in a bigger, you know, if there was a bigger opening. But I just so I just don't know what's the answer, or is there one?
 
 [03:12:02] Warren Faidley:  
 That's an old wives' tale. Years ago, they used to say if there was a tornado or hurricane, you should crack the windows and let the pressure equalize. The pressure is not intense enough in those storms to disintegrate and implode a building from the pressure. And you got to look at it this way: if the winds get so intense that you're going to have that kind of damage, the windows are going to break out and take care of it themselves.
@@ -2603,7 +2603,7 @@ Has anybody ever seen the inside of a tornado?
 Yeah, actually, that's a good. Is a pretty good.
 
 [03:35:48] Warren Faidley:  
-There have been a couple eyewitness reports about looking up into a tornado, but I'll tell you the problem with that, and that is, I myself and a lot of other chasers will tell you when those clouds are very turbulent, you can look up and there's all kinds of circulation. It's not uncommon to look up and see swirls going right above you that are not necessarily tornadic swirls. They may just be the agitation in the clouds and some low level shear going on. There one account I can't remember the specifics, but there was one account where there was actually a tornado with damage that moved over a location and the gentleman there described in the story how he looked up into the tornado. So that you know it's possible, but then again there's a lot of things that can fool you.
+There have been a couple eyewitness reports about looking up into a tornado, but I'll tell you the problem with that, and that is, I myself and a lot of other chasers will tell you when those clouds are very turbulent, you can look up and there's all kinds of circulation. It's not uncommon to look up and see swirls going right above you that are not necessarily tornadic swirls. They may just be the agitation in the clouds and some low level shear going on. There is one account I can't remember the specifics, but there was one account where there was actually a tornado with damage that moved over a location and the gentleman there described in the story how he looked up into the tornado. So that you know it's possible, but then again there's a lot of things that can fool you.
 
 [03:36:34] Art Bell:  
 Would you if you had the opportunity? Would you get in a ditch and let one pass over?
