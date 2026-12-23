@@ -475,7 +475,7 @@ Yes, August 26.
 I'll be going on a trip to Virginia this coming weekend. So we're all taking vacations.
 
 [00:40:09] Art Bell:  
-Well, it's that time of year. Yes, right. Thank you very much from Orlando, Florida. By the way, if you would like to come along on the Egyptian trip, I think that there is an opening or two. Now, don't hold me to that because I'm really not sure. But you're certainly welcome to. Boy, you know, I can never remember the number that I'm supposed to give out, and isn't that just great? I've got a whole file full of stuff here, and whenever I want this number, I can't remember it. You would like to come on the Egyptian trip? You could probably come along, but not until I give you the number. So I'll sort of try to look for the number during a break. Total bummer. West of the Rockies, you're on the air. Hi.
+Well, it's that time of year. Yes, right. Thank you very much from Orlando, Florida. By the way, if you would like to come along on the Egyptian trip, I think that there is an opening or two. Now, don't hold me to that because I'm really not sure. But you're certainly welcome to. Boy, you know, I can never remember the number that I'm supposed to give out, and isn't that just great? I've got a whole file full of stuff here, and whenever I want this number, I can't remember it. You would like to come on the Egyptian trip? You could probably come along, but not until I give you the number. So I'll sort of try to look for the number during a break. Little bummer. West of the Rockies, you're on the air. Hi.
 
 [00:40:59] Caller 7 (Robert):  
 Good evening, Mister Bell. This is Robert in the San Joaquin Valley, in California.

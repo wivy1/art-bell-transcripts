@@ -152,13 +152,13 @@ Yes.
 At what you receive, and as an editor, I'm sure that hits home with you.
 
 [00:20:36] Phillip H. Krapf:  
-Yeah, you're even seeing it. I think in the newspapers themselves. I think even the best writers. I think their writing skills are their language skills, let's say, are diminishing. I think what we have is. I grew up at a time when there was no television. I learned the language by reading. I think a lot of the reporters you see today, a lot of their language is a kind of an audio language. They pick the language up by listening to it on television, and I see a lot of that kind of stuff working its way into the newspaper. Where it wasn't, I didn't see that you know ten years back when I was editing.
+Yeah, you're even seeing it. I think in the newspapers themselves. I think even the best writers. I think their writing skills are their language skills. I'd say are diminishing. I think what we have is. I grew up at a time when there was no television. I learned the language by reading. I think a lot of the reporters you see today, a lot of their language is a kind of an audio language. They pick the language up by listening to it on television, and I see a lot of that kind of stuff working its way into the newspaper. Where it wasn't, I didn't see that you know ten years back when I was editing.
 
 [00:21:22] Art Bell:  
 Well, you were once a cub reporter. If you were to advise somebody lusting for a journalistic career today, having made it to the top yourself, what would you say to them?
 
 [00:21:32] Phillip H. Krapf:  
-What would I say to someone who was lusting for a journalistic career? There are. I don't know. All I know is that I heard that someone was telling me I went to a state college in Northridge, and I heard somebody told me that many of the journalism students out there hope to get careers in journalism, and a lot of them didn't even subscribe to a newspaper. You have to read. You have to read a newspaper. You have to get the language into your bones. You can't just pick it up on television. So read. Read. If you want to write you have to read.
+What would I say to someone who's lusting for it? There are. I don't know. All I know is that I heard that someone was telling me I went to a state college in Northridge, and I heard somebody told me that many of the journalism students out there hope to get careers in journalism, and a lot of them didn't even subscribe to a newspaper. You have to read. You have to read a newspaper. You have to get the language into your bones. You can't just pick it up on television. So read. Read. If you want to write you have to read.
 
 [00:22:24] Art Bell:  
 I recall watching a movie, All the President's Men. I'm sure you saw that, right? A remarkable story of Woodward and Bernstein, right? And you know how it all came down. And there were constantly meetings in which they were trying to determine if a story that they were about to run would end up in some way causing the newspaper grief and financial judgments, and whether something could be said legally. Right? Does an editor, as you were at the L.A. Times, spend a lot of time doing that kind of work?
@@ -224,7 +224,7 @@ Not yet.
 Okay, when we come back, we'll tell the audience the rest of the story. Phillip Krapf is my guest. I'm Art Bell, and this is Coast to Coast AM. Ghosts, goblins, aliens, little green guys, blah blah.
 
 [00:26:26] Phillip H. Krapf:  
-I don't know more than one or two people that I knew who believed in that kind of stuff. No, I did not believe in it.
+I don't know more than one or two people that I knew who believed in that kind of stuff. I know I did not believe in it.
 
 [00:26:37] Art Bell:  
 Not a believer?
@@ -506,7 +506,7 @@ Yeah, they renamed it. The contact has begun, and under that a subhead: The True
 Well, you are a ufologist dream come true, because like a policeman, like a fireman, like other trained observers, particularly somebody with your extremely mainstream background, you're just going to be a dream for any ufologist. There are some pretty credible abduction stories as you go back through the Travis Walton story, for example. I interviewed Travis and his boss, which occurred down in Snowflake, Arizona, and I think you may have seen the movie, or maybe you haven't. It was called Fire in the Sky, and there was also a book by the same name.
 
 [00:39:51] Phillip H. Krapf:  
-I'm not familiar with it.
+Not familiar.
 
 [00:39:52] Art Bell:  
 Not familiar.
@@ -533,7 +533,7 @@ Yep.
 And also, I, quite frankly, I value my privacy, and I'm paying a price that I don't particularly like.
 
 [00:41:23] Art Bell:  
-People rarely understand. People in the audience don't understand that I'm now on four hundred radio stations across the country, and when you become, when you achieve some certain level of notoriety, everybody out there thinks, "Oh, wouldn't that be great? I'd love to do that." And I'm I tell them all the time, Phillip, be careful what you wish for, because there really is a very serious price you pay for becoming so public.
+People rarely understand. People in the audience don't understand that I'm now on four hundred radio stations across the country, and when you become, when you achieve some certain level of notoriety, everybody out there thinks, "Oh, wouldn't that be great? Love to do that." And I'm I tell them all the time, Phillip, be careful what you wish for, because there really is a very serious price you pay for becoming so public.
 
 [00:41:51] Phillip H. Krapf:  
 Yes, I'm finding that out, and it's not pleasant. I don't like it. It affects you psychologically. It affects you physically. That's right. That's right.
