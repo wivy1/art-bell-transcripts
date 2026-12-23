@@ -47,10 +47,10 @@ Thank you.
 God bless you, hon. That's all I can say.
 
 [00:22:33] Art Bell:  
-Thank you very much. Bye bye. Take care. Yeah, the cycle of life. Well, it's true, isn't it? And I've done a lot of thinking about that. So that Fast Blast hit me right between the eyes. East of the Rockies, you're on the air. Hi.
+Thank you very much. Bye bye. Take care. Yeah, the cycle of life. Well, it's true, isn't it? And I've done a lot of thinking about that. So that Fast Blast hit me right between the eyes. East of the Rockies, you're on the air.
 
 [00:22:49] Caller 2:  
-Hi, Art.
+Hi. Hi, Art.
 
 [00:22:51] Art Bell:  
 Hello.
