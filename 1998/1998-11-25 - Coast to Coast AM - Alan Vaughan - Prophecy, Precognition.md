@@ -781,7 +781,7 @@ Ah,
 Because people have free will and they're forever changing things.
 
 [00:57:25] Art Bell:  
-Well, Gordon-Michael, one of the more interesting people that I've interviewed on the subject, would describe his predictive ability this way. He would say, "I could see three. You could think of it this way: three TV screens, and of those three, one would be perhaps brighter, sharper, more contrast, even in color, compared to the other two, which were there, much less likely to occur." And he would look at the brightest one and say, "That's what I think is going to happen," but it's not set in stone, and human will could change it.
+Well, Gordon-Michael, one of the more interesting people that I've interviewed on this subject, would describe his predictive ability this way. He would say, "I could see three. You could think of it this way: three TV screens, and of those three, one would be perhaps brighter, sharper, more contrast, even in color, compared to the other two, which were there, much less likely to occur." And he would look at the brightest one and say, "That's what I think is going to happen," but it's not set in stone, and human will could change it.
 
 [00:58:06] Alan Vaughan:  
 Yeah, well, I think he's correct in that. Of course, people perceive these images somewhat differently. I sometimes will see pictures in my mind. Sometimes I'll hear things like when I five years ago when I was somebody asked me about Russia and what's going to happen leader of Russia, and I saw that a picture of a riot. But I heard, oh, it's going to be in October. There's going to be, there're going to be riots, and that's in fact what happened. And then the name Yevgeny came to me, and I had studied Russian years ago, so as such an uncommon name, I knew that's got to be right. And he's going to be taking over for Yeltsin, and now this has happened.
@@ -1618,7 +1618,7 @@ They've they in Austria early this year. They did an experiment in teleportation
 You know, IBM is working on it too.
 
 [02:07:01] Alan Vaughan:  
-But when I give a lecture on this sort of thing, I ask people, "Have you ever had such an experience?" And it's interesting that will say, "Well, I never wanted to talk about this before because people would think I'm nuts." But then, you know, they describe something. A friend of mine, for instance, was being interviewed on a radio show by a skeptic. She's an intuitive and also a PhD, and she got so flustered that that pendant around her neck vanished, and her husband was looking for it. Another a woman friend was looking for it, and it stayed vanished for about five minutes, and then boom, it was back. You know, it's not the sort of thing you tell people at a scientific meeting to gain their confidence.
+But when I give a lecture on this sort of thing, I ask people, "Have you ever had such an experience?" And it's interesting that will say, "Well, I never wanted to talk about this before because people would think I'm nuts." But then, you know, they describe something. A friend of mine, for instance, was being interviewed on a radio show by a skeptic. She's an intuitive and also a PhD, and she got so flustered that that pendant around her neck vanished, and her husband was looking for it. And another woman friend was looking for it, and it stayed vanished for about five minutes, and then boom, it was back. You know, it's not the sort of thing you tell people at a scientific meeting to gain their confidence.
 
 [02:07:48] Art Bell:  
 No, it's true,
@@ -2215,7 +2215,7 @@ Right. I have personally done this by myself twice, and I've done it with a frie
 Could you share with us what your friend taught you to do?
 
 [02:50:54] Caller 11 (Vince):  
-Basically, this was back in the old hippie days. Back in end of the sixties, early seventies, naturally, and we started out disappearing clouds together.
+Basically, this was back in the old hippie days. Back in the end of the sixties, early seventies, naturally, and we started out disappearing clouds together.
 
 [02:51:08] Alan Vaughan:  
 Oh, I see.
