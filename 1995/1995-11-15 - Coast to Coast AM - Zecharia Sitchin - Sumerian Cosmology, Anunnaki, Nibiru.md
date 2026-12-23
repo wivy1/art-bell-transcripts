@@ -186,7 +186,7 @@ I saw them, and they're incredible.
 Incredible is correct, Doctor. When did? How did we begin? Do you? When did time? Is there a beginning to time and an end?
 
 [00:18:50] Zecharia Sitchin:  
-I don't think so. I don't think so in universal terms. There is, of course, a universal time, dealing with the whole universe, which we are now only beginning to see in ever-growing detail. And those photographs by the Hubble Space Telescope are really amazing. So there's this great universe. You know, the theories about its beginning are mostly focused on the idea of the Big Bang. You know that everything was some small, small ball that exploded.
+I don't think so. I don't think so in universal terms. There is, of course, a universal time, dealing, universal time, dealing with the whole universe, which we are now only beginning to see in ever-growing detail. And those photographs by the Hubble Space Telescope are really amazing. So there's this great universe. You know, the theories about its beginning are mostly focused on the idea of the Big Bang. You know that everything was some small, small ball that exploded.
 
 [00:19:28] Art Bell:  
 Do you subscribe to that?
