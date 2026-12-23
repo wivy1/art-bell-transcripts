@@ -553,7 +553,7 @@ California, sir.
 All right.
 
 [01:18:55] Caller 4:  
-Real quick, Mr. Morning Sky. From what I understand, you're saying what the cycle is about ready to happen. Is that because of some malevolence on the part of mankind, or just a normal cycle of nature?
+Real quick, Mr. Morning Sky. From what I understand, you're saying what the cycle is about ready to happen. Is that because of some malevolence on the part of mankind, or is it just a normal cycle of nature?
 
 [01:19:10] Robert Morning Sky:  
 I hate to attribute it to nature. I would simply say that it is a natural part of the rhythm of the existence in our universe, and that's very simplistic. Again, hesitate, but man is not causing it. Man just happens to be at that cusp where the change is going to occur, it is part of the natural rhythm of the universe. That's something.
@@ -603,7 +603,7 @@ I can only respond with two very brief comments. One, I suppose what is at issue
 And secondly, I absolutely agree. I don't believe that there is anything I can ever say or do. I don't believe there's anything that you will ever see that will persuade you, and I respect that. And, you know, I am not here to convert. I believe that you have presented your position quite well. Hopefully, I have done the same. And the best that either one of us can do is to hope that listeners and whoever we speak to simply hear our story, and then they need to make a choice.
 
 [01:25:16] Caller 5 (Steve):  
-It's more stories. You know, I kind of find it a little arrogant if you assume that I have very limited perception that I couldn't possibly feel what you feel-the great mysterious power within this universe.
+It's more stories. You know, I kind of find it a little arrogant of you to assume that I have very limited perception that I couldn't possibly feel what you feel-the great mysterious power within this universe.
 
 I will vision quest with you anytime, anywhere in the world, you name the date and the place, and I'll fly there. I'm open to amazing possibilities. You don't know what's happened to me in my lifetime, so you certainly can't make conclusions about my perception. And if you want to say that all you've done, I feel, is present a suggestion that what we think of as life is not quite what we what it could or should be. That life contains more than what we think it is. And again, if that's what you think, say so, but don't say it the same thing. That makes me greater than a bowling ball because we're both a compilation of earthly materials, silicone, water, whatever matter you want to put into it. We're all atoms and molecules in the end run.
 
