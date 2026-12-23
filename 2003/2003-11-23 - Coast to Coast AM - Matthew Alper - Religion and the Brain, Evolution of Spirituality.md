@@ -844,7 +844,7 @@ Yes.
 They cite various studies, and what they say is that, you know, it has been a, you know, in question whether people prayed for who have no knowledge that they're even prayed for, whether that has any consequences, and according to this article, the answer is no.
 
 [01:22:53] Art Bell:  
-Oh, no. We really did read different.
+Oh, now we really did read different.
 
 [01:22:56] Matthew Alper:  
 Well, I'm just that's I'm just going by November 10th Newsweek. You know, whether one wants to trust Newsweek as an authority, as a respectable, you know, source of information, that's up to one's you know subjectivity. Personally, I don't believe that it's possible that the act of prayer without one's knowledge. Now, I believe a lot of you know people might think that because I believe there's no God, then I believe that praying wouldn't even have a beneficial medical consequence.

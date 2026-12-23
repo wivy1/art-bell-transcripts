@@ -1354,7 +1354,7 @@ How could you not? You know, how can you not? I mean, once you have seen, or eve
 Oh yeah, well it's been beating. I'm always looking, and you know, I I would like to make contact. And since that's your topic tonight, you know, I think a lot of us would like to make contact.
 
 [01:31:02] Art Bell:  
-Well, you're right about that. Thank you very much for the call and the shout out to the fantastic forum folks. I guess it is about contact, you know. When you just throw throw the lines open, you really don't know what you're going to get. You do tend to get a pattern, and so far tonight, obviously, that's the pattern. Sightings, contacts, first time caller line. You're on the air. Hi.
+Well, you're right about that. Thank you very much for the call and the shout out to the fantastic forum folks. I guess it is about contact, you know. When you just throw throw the lines open, you never know what you're going to get. You do tend to get a pattern, and so far tonight, obviously, that's the pattern. Sightings, contacts, first time caller line. You're on the air. Hi.
 
 [01:31:26] Caller 14:  
 How you doing?

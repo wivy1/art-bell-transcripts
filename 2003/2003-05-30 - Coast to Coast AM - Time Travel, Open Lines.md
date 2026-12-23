@@ -2501,7 +2501,7 @@ The NBA, a bunch of Nephilim, huh?
 Well, it could, you know, never know.
 
 [02:26:47] Art Bell:  
-It could be. Maybe that's a good idea. All right, listen. I got to go. Thank you. And then those women, you know, tempting these tempting women. Could it be? Yeah, sure it could be. Middle of the night, Friday night, Saturday morning. I'm Art Bell.
+Never know. It could be. All right, listen. I got to go. Thank you. And then those women, you know, tempting these tempting women. Could it be? Yeah, sure it could be. Middle of the night, Friday night, Saturday morning. I'm Art Bell.
 
 [02:28:29] Ross Mitchell (recording):  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.

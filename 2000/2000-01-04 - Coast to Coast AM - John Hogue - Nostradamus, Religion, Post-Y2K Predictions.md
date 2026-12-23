@@ -856,7 +856,7 @@ But I'm ready.
 You're ready. If the Ayatollah were to give your book a read, not that he's around, but the equivalent thereof, what do you think they would say over there about you?
 
 [01:19:56] John Hogue:  
-All I can say is, if you make me a martyr, you make my books sell even more. So that's why.
+All I can say is, if you make me a martyr, you make my book sell even more. So that's why.
 
 [01:20:01] Art Bell:  
 But if you're not around to collect the royalties, what's the diff?

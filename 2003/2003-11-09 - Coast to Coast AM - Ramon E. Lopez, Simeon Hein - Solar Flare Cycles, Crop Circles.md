@@ -1983,7 +1983,7 @@ I haven't seen a ten-acre one.
 Not the little ones, Doctor.
 
 [02:39:38] Simeon Hein:  
-No, the one. You know, we made one in 2001 that was 300 feet across, Art. 300 feet is pretty big. It's the size of a football field, and again, it's on the Opening Minds website. It's on the back cover of Opening Minds. We made that with beginners in five hours. It just seems to me a logical extension. If you had ten, twenty-year-olds or people in that age group who had a lot of experience, you could do a big one. But I can't prove that. It's just my belief system based on what I've seen.
+No, the one. You know, we made one in 2001 that was 300 feet across, Art. 300 feet is pretty big. It's the size of a football field, and again, it's on the Opening Minds website. It's on the back cover of Opening Minds. We made that with beginners in five hours. It just seems to me a logical extension. If you had ten, twenty-year-olds or people in that age group who had a lot of experience, you could do a big one. But I can't prove that. It's just my belief system based on what I was seeing.
 
 [02:40:04] Art Bell:  
 Oh, but proof is important, and you're you know you are telling me you did make the statement tonight that your opinion, even the big, giant, complicated ones, were darn well man-made.

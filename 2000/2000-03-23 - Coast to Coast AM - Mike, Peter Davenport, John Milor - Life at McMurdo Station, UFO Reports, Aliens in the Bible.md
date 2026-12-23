@@ -2258,7 +2258,7 @@ I'm sure it is. I just couldn't believe it. I thought, you know, this man's not 
 I felt like a whole new person. Not much of what was in me anyway. Enough of you. I anything else of great substance?
 
 [02:45:00] Caller 7:  
-No, I just wanted to tell you that here I was trying to go to sleep by you. Now I can't go to sleep at night for wanting to listen to you.
+No, I just wanted to tell you that here I was trying to go to sleep, but now I can't go to sleep at night for wanting to listen to you.
 
 [02:45:06] Art Bell:  
 Ah, that's nice. Thank you, dear.

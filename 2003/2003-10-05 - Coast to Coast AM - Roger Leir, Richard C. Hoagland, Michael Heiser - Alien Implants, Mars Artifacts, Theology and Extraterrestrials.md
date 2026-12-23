@@ -2821,7 +2821,7 @@ I understand. I'm just telling you how hard a mission you have in front of you. 
 Richard's used to uphill battles.
 
 [02:47:38] Richard C. Hoagland:  
-I was. You guys don't know some of mine, but I have great sympathy for the Schwarzenegger campaign. The nonsense that's been thrown at us for the questions we have raised.
+I was. You guys don't know some of mine, but I have no sympathy for the Schwarzenegger campaign. The nonsense that's been thrown at us for the questions we have raised.
 
 [02:47:50] Art Bell:  
 Yes.

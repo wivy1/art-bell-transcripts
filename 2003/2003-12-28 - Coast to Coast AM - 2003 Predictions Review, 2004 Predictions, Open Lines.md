@@ -226,7 +226,7 @@ All right, thank you.
 Have a good year.
 
 [00:14:56] Art Bell:  
-Later. Well, it's not going to happen. It's not going to happen for a whole lot of reasons. One, George is doing a great job where he is. Number two, really, if you have the opportunity to work two days and then get five off, would you take that deal? Number three, I am trying to do other things in my life. You've got to remember, I did this program, and yes, it's my life. But I did it for more years than you know, most of you, probably nigh on 15 years doing the All Night Show. 15 years. You think about that, 15 years, and then a long career before that. So, no, I have no intention whatsoever, whatsoever, of coming back full time, I like it exactly the way it is, and my wife likes it by the way exactly the way it is, and we wouldn't change that unless George doesn't come back from the fifties or wherever he's going. West of the Rockies, you're on the air. Hello.
+Later. Well, it's not going to happen. It's not going to happen for a whole lot of reasons. One, George is doing a great job where he is. Number two, really, if you had the opportunity to work two days and then get five off, would you take that deal? Number three, I am trying to do other things in my life. You've got to remember, I did this program, and yes, it's my life. But I did it for more years than you know, most of you, probably nigh on 15 years doing the All Night Show. 15 years. You think about that, 15 years, and then a long career before that. So, no, I have no intention whatsoever, whatsoever, of coming back full time, I like it exactly the way it is, and my wife likes it by the way exactly the way it is, and we wouldn't change that unless George doesn't come back from the fifties or wherever he's going. West of the Rockies, you're on the air. Hello.
 
 [00:16:02] Caller 4 (Jamie):  
 Good evening, Art.
@@ -2806,7 +2806,7 @@ Your money, and it's an absolute rule you can't opt out of that your money goes 
 You can't opt out of that, but you might not get your paycheck on time.
 
 [02:16:38] Art Bell:  
-Okay. Well, you can't opt out of it then.
+Okay. Well, you can opt out of it then.
 
 [02:16:40] Caller 38 (Matt):  
 Yeah, you can opt out of it. You can, but they prefer you to have direct deposit, or they will give you if you don't have a bank account. They will provide you with a card, like a debit card, your whole paycheck goes to that. You can go to an ATM and withdraw all your money.

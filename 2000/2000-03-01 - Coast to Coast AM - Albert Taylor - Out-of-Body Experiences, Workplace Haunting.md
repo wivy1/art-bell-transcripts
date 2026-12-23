@@ -3136,7 +3136,7 @@ This is Leonard from Tucson.
 All right,
 
 [03:21:14] Caller 17 (Leonard):  
-Albert, I have had two partial out-of-body experiences. First time was during the Cuban Missile Crisis, and I was dreaming, and then I saw this light flash and people running, and and I was in a in a cataleptic state, and when I popped back into my body, it was only a partial separation. It scared me so bad that I went into my mom and dad's bedroom and stood there for an hour. I didn't I did not know what was going on.
+Albert, I have had two partial out-of-body experiences. First time was during the Cuban Missile Crisis, and I was dreaming, and then I saw this light flash and people running, and and I was in a in a cataleptic state, and when I popped back into my body, it was only a partial separation. It scared me so bad that I went into my mom's bedroom and stood there for an hour. I didn't I did not know what was going on.
 
 [03:21:46] Albert Taylor:  
 Right,

@@ -704,7 +704,7 @@ I think that's quite clear. You're right. The first part of it goes quite quickl
 No, not at this time. There wasn't.
 
 [01:15:59] Art Bell:  
-That would appear to be one ghost, one entity speaking, then to another.
+Now what appeared to be one ghost, one entity speaking, then to another.
 
 [01:16:06] Barbara McBeath:  
 And I also can hear another. It sounds like a young little child in between her sentence.
@@ -731,7 +731,7 @@ That's kind of what it reminded me of when I first heard that.
 Huh. As you see, I'm always trying to draw, and perhaps more times than not, I'm sure, incorrectly some sort of inference about the other side or about the condition these spirits are in from what they say, and that would imply, I don't know, hon, that implies some sort of loving relationship taking place on the other side, right?
 
 [01:17:25] Barbara McBeath:  
-Right. I believe that you still have emotion and love and for the things that you did in life after you die.
+Right. I believe maybe you still have emotion and love and for the things that you did in life after you die.
 
 [01:17:35] Art Bell:  
 I hope so. I hope so. Otherwise, we haven't really transferred our consciousness to the other side because our consciousness, at least part of it, is made up of all the emotions that we feel and experience, right?

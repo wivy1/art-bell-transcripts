@@ -503,7 +503,7 @@ Yeah, and you know, talking, I was doing some interviews for another film this w
 I actually saw what I consider to be a very good movie today. In fact, an incredibly good movie called The Green Mile, and I recommend that to anybody. My God, what a movie!
 
 [00:39:59] David Giammarco:  
-But the funny thing, and I mentioned this to Richard, is in the Richard Corliss review in Time magazine this week. Yes. You know he obviously you know credits Richard C. Hoagland's research for you know the for this film, the basis for this film. And yet in the press kits for Mission to Mars, you know the press notes, there are eighty, ninety some odd pages in the press notes. There is not one mention at all of Richard's work. You know it's attributed basically just to the screenwriters, and made you're made to believe that they just brought this out of their heads.
+But the funny thing, and I mentioned this to Richard, is in the Richard Corliss review in Time magazine this week. Yes. You know he obviously you know credits Richard C. Hoagland's research for you know the for this film, the basis for this film. And yet in the press kit for Mission to Mars, you know the press notes, there are eighty, ninety some odd pages in the press notes. There is not one mention at all of Richard's work. You know it's attributed basically just to the screenwriters, and made you're made to believe that they just brought this out of their heads.
 
 [00:40:30] Art Bell:  
 Okay, you know. Okay, fine. I would attribute that to NASA consulting. In other words, NASA would no more let Richard's name be mentioned in that movie than the Man in Moon. But they also wouldn't let it be told about Cydonia, and they did.
