@@ -320,7 +320,7 @@ Shows nine lights in what can be viewed as either a very large circular or boome
 Right.
 
 [00:37:11] Jim Dilettoso:  
-Moved it to 3D Studio Max, matched the position that each of the videographers shot their video, went to exactly that position and dropped in the dots. Went to the next position. Did that with all the videos. Then rose up above the 3D model, looked down to see what we have. Voila, we have a V-shaped formation of lights.
+Moved it to 3D Studio Max, matched the position that each of the videographers shot their video, went to exactly that position and dropped in the dots. Went to the next position, the next position. Did that with all the videos. Then rose up above the 3D model, looked down to see what we have. Voila, we have a V-shaped formation of lights.
 
 [00:37:41] Art Bell:  
 Wow. That sounds like some solid scientific work to me. In other words, it all came together. You were able then to get a 3D view, and you go above it, and there it is.
@@ -905,7 +905,7 @@ Yeah. Well, to get an audio, I mean you can. Yeah, that's true. You've got to fi
 Yeah. Loud audio. Good enough. I can just put the phone up to it. But I'm sorry you didn't understand that. No, it's a digital answering machine. It has a maximum of 25 messages, and you have to clear it off. And so you did this to save it. Well, yeah, we'll give you a good like eight, nine, ten, and it's even more.
 
 [01:15:40] Art Bell:  
-I'll do my best. Okay. Fine. That will help settle it because, you're saying that when you talked to the captain, she was sick of hearing from people basically about this whole thing.
+I'll do my best. Okay. Fine. That will help settle it because, Jim, you're saying that when you talked to the captain, she was sick of hearing from people basically about this whole thing.
 
 [01:15:52] Jim Dilettoso:  
 Well, this was today when she called the lab. Huh. This discussion with Richard is about a call maybe a month ago. When I think that's fairly close. Let me try to remember. I was in Atlanta the week before. Yeah, that would be pretty accurate. I would say three to four weeks ago would be correct.
