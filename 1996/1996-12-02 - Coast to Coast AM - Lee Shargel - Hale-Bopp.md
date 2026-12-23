@@ -166,7 +166,7 @@ Even I don't know about that one.
 Nobody does. Well, I'm saying nobody. Nobody in the public domain knows about it. That's another satellite that's taking some very interesting pictures out there of of Hale-Bopp and some other things.
 
 [00:09:05] Art Bell:  
-Well, let me tell you something else to add to the the mystery. As you know, the shuttle is up right now, and they have extended the shuttle's mission by one day. Now they've done this at a moment when the shuttle door won't even open. In other words, they're very worried about that. They don't want anybody going outside. They have nevertheless extended the mission one day with a satellite outside, and from the sources, I'm getting from a lot of sources that the reason they're doing this is get this to get more images of guess what, Hale-Bopp.
+Well, let me tell you something else to add to the the mystery. As you know, the shuttle is up right now, and they have extended the shuttle's mission by one day. Now they've done this at a moment when the shuttle door won't even open. In other words, they're very worried about that. They don't want anybody going outside. They have nevertheless, they have nevertheless extended the mission one day with a satellite outside, and from the sources, I'm getting from a lot of sources that the reason they're doing this is get this to get more images of guess what, Hale-Bopp.
 
 [00:09:40] Lee Shargel:  
 Yeah, isn't it interesting that the door doesn't open? It's always open before.
@@ -340,7 +340,7 @@ Photographs.
 It's very clear that there's an object there. It's not clear what it is, other than that it is an object. It looks like a globe. It may possibly be transparent or have the ability to be transparent, but it is reflecting light, and it's also absorbing light.
 
 [00:17:29] Art Bell:  
-Yeah, you're saying the exact same things that so many others have, and it's also clear to you that there is an incoming signal with a specific message which we haven't heard before, a greeting and a warning.
+Now, you're saying the exact same things that so many others have, and it's also clear to you that there is an incoming signal with a specific message which we haven't heard before, a greeting and a warning.
 
 [00:17:42] Lee Shargel:  
 That's correct.
