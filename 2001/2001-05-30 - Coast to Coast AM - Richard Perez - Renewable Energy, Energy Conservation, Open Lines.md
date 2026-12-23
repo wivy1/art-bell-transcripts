@@ -2093,7 +2093,7 @@ They're retooling. There's four generators offline right now. One and two is hav
 Yes.
 
 [02:20:23] Caller 14 (Robert):  
-And it was because well, they just found this out just recently that it was because there's a solar plant a mile from here, and of course, the intake and exhaust are going out in the same area that the plant is. So when all that mixes out there, and the water, it's sending it right back to the beach.
+And it was because well, they just found this out just recently that it was because there's a solar plant a mile from here, and of course, the intake and exhaust are going out in the same area that the plant is. So when all that mix is out there in the water, it's sending it right back to the beach.
 
 [02:20:42] Art Bell:  
 Yeah,
