@@ -1022,7 +1022,10 @@ A great that was a great explanation. It's exactly that. It's thoughtless words.
 Just like real life.
 
 [00:56:34] James Van Praagh:  
-Just like real life, exactly, exactly.
+Just like real life.
+
+[00:56:35] Art Bell:  
+Exactly, exactly.
 
 [00:56:37] Art Bell:  
 A point of curiosity, and then we'll carry on. In the bio, it talks about animals, and boy, I'll tell you, James. You know, I guess the Bible says something or another about humans having souls and animals not. But you know, you look into the eyes of a cat, like our animals that we have here at the house, or a cat, and there is no question; they have an absolute personality. They have emotions to match human emotions, right up and down the line. They have angry sessions. They withdraw and pout sometimes. They play and they want to make you laugh and they love you and they have all these things that say they're all the same as us, except that they can't speak. And I've always thought, well, why? How are they so different then than we are? They're not. Answer: They must have souls. They must have some form of afterlife. And you included animals in here, and so how about that?
