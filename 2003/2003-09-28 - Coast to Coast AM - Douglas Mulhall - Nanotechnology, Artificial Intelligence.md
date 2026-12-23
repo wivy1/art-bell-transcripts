@@ -1439,10 +1439,10 @@ Hi.
 Hi. I'm calling from Wichita, Kansas, and my name is Sai.
 
 [02:20:01] Art Bell:  
-Yes, Wichita, Kansas. All right.
+Yes, Wichita, Kansas.
 
 [02:20:02] Caller 8 (Sai):  
-Yeah. What a great show today, sir, and what a great guest to have on the show. Indeed. I just have two quick questions. Earlier in the show, he was talking about something. invisible, making the cosmetics invisible. And is that possible while cloning, for example, the Dolly the sheep? Is that possible to genetic nanotechnology? By using nanotechnology, we can make the newborn invisible. Where I'm getting to is, we can have invisible robos, which can crime fight, which can do crime fight in hostage situations, which is invisible, which will be much more advantageous. And second, my second question is that.
+All right. Yeah. What a great show today, sir, and what a great guest to have on the show. Indeed. I just have two quick questions. Earlier in the show, he was talking about something. invisible, making the cosmetics invisible. And is that possible while cloning, for example, the Dolly the sheep? Is that possible to genetic nanotechnology? By using nanotechnology, we can make the newborn invisible. Where I'm getting to is, we can have invisible robos, which can crime fight, which can do crime fight in hostage situations, which is invisible, which will be much more advantageous. And second, my second question is that.
 
 [02:20:48] Art Bell:  
 Well, wait a minute, one one at a time. Did you get that one, Douglas?
@@ -1487,10 +1487,10 @@ But we would rather fight a war instead, is what you're saying?
 Well, Art, as you know, it's a heavy, complicated topic, but it kind of makes you wonder when we have this technology to do this, and also why there's while there's a whole bunch of oil sitting up in the Canadian tar sands that are equal to the total reserves of Saudi Arabia and Iraq put together, why we're not using that first? But that's another argument.
 
 [02:24:13] Art Bell:  
-I wonder all the time, Douglas. Wildcard line, you're on the air with Douglas Mulhall.
+I wonder all the time, Douglas. Wildcard line, you're on the air with Douglas Mulhall. Hello.
 
 [02:24:18] Caller 9 (Eric):  
-Hello, Lauren, can you hear me?
+Lauren, can you hear me?
 
 [02:24:19] Art Bell:  
 I hear you.
@@ -1634,10 +1634,10 @@ Okay, fine. It gets very good, but it doesn't really get to and the illusion of 
 That I don't profess to know anything about.
 
 [02:34:17] Art Bell:  
-Okay, first time caller line. You're on the air with Douglas Mulhall. Hi.
+Okay, first time caller line. You're on the air with Douglas Mulhall.
 
 [02:34:21] Caller 12 (Rick):  
-Yeah, this is Rick from South Carolina.
+Hi. Yeah, this is Rick from South Carolina.
 
 [02:34:24] Art Bell:  
 Hello, Rick.
