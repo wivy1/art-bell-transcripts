@@ -291,7 +291,7 @@ Not me though, and not me. All right, hold on, Peter, Peter Davenport, and somet
 [00:18:14] Art Bell:  
 This is a group, ABBA, that you know I love. There is news about ABBA tonight. You know, they just turned down $1 billion, $1 billion to get together and have a world tour, and I congratulate them. You know why? Because they're never, ever going to be this good. And maybe they, maybe just maybe they want to be remembered as this good. And they were absolutely one of the best. So Abba turning down $1 billion to get together, proving I guess that money ain't everything. Not all the time, and not for everybody. How about that? 
 
-By the way, for those of you wanting in the press, wanting to contact Peter Gersten, I know there's going to be a lot of press activity about this. I use that same number, but between nine and five, please. That same phone number to get hold of Peter Gersten: 480, 480, 609, 9120. During business hours, please. So we're just breaking the ice all over the place. Sorry for the pun, but that's that's it. Peter Gersten with his foot through the door in the courtroom against the feds versus the feds, and now Peter Davenport with the ice in Missouri. That, well, we don't know. That's just it. We don't know. We don't know what happened. Peter, there's there's more. I got a report and I said I should fax this to you, and you already knew about it. You were a step ahead of me, but it looked like an important report to me. Something about a triangle and a couple little girls. You know anything about that?
+By the way, for those of you wanting in the press, wanting to contact Peter Gersten, I know there's going to be a lot of press activity about this. I use that same number, but between nine and five, please. That same phone number to get hold of Peter Gersten: 480, 480, 609, 9120. During business hours, please. So we're just breaking the ice all over the place. Sorry for the pun, but that's that's it. Peter Gersten with his foot through the door in the courtroom against the feds versus the feds, and now Peter Davenport with the ice in Missouri. That, well, we don't know. That's just it. We don't know. We don't know what happened. Peter, there's there's more. I got a report and I said I should fax this to you, and you already knew about it. You were a step ahead of me, but it looked like an important report to me. Something about a triangle and a couple little girls. Do you know anything about that?
 
 [00:20:33] Peter Davenport:  
 Yeah,
@@ -360,7 +360,7 @@ I have seen The Thing so many times. I, I like the the latter version of The Thi
 Oh, I haven't seen that.
 
 [00:24:19] Art Bell:  
-Well, you haven't seen the new version at all.
+Well, you haven't seen the new version of it?
 
 [00:24:21] Peter Davenport:  
 No, I haven't.
@@ -529,7 +529,7 @@ Once again, in a stunning and surprising defeat for the government and its propo
 All right, coming up in a moment. Boy, have I got something for you. Her name is Kathleen Keating. She was a friend of the late Father Malachi Martin. And this is one I guarantee you're not going to want to miss. Coming up next.
 
 [00:38:01] Art Bell:  
-All right, I think most of the people on this program remember fondly Father Malachi Martin. I was very close to him. We did many, many interviews together. A long, intricate. involved interviews, and I talked to Father Martin on a number of occasions privately. And he did-I've had about a million faxes about this. He did give me some information that he asked not be given out, and so I have not. But I-I-I was privy to some conversation with Father Martin off the air that was pretty interesting. I know, makes you angry, huh? I should blurt it out, but I promised not to tell. It's just that simple. 
+Well, all right, I think most of the people on this program remember fondly Father Malachi Martin. I was very close to him. We did many, many interviews together. A long, intricate. involved interviews, and I talked to Father Martin on a number of occasions privately. And he did-I've had about a million faxes about this. He did give me some information that he asked not be given out, and so I have not. But I-I-I was privy to some conversation with Father Martin off the air that was pretty interesting. I know, makes you angry, huh? I should blurt it out, but I promised not to tell. It's just that simple. 
 
 Now comes Kathleen Keating, who is an investigative journalist, a former radio talk show personality herself, who's been working on a chilling story for the past seven years. She was also a friend of Father Malachi Martin, who was the technical advisor on two of her works called " Torn Sky" and " The Final Warning." Kathleen is the published author of a suspense novel, " Noise of the Mourning," that's with a U in there, which is based on a true government conspiracy. The book is now under development with a production company. " Torn Sky" is now under development as a major motion picture. The world, she says, is not prepared for this movie, but it is a story that must be told. Being released this spring is Kathleen's book, *The Final Warning*, your survival guide to the new millennium. *The Final Warning*, she says, is our last chance. The book details how politics, prophecy, and people collide with some sort of cataclysm that is just moments away. The countdown, she says, has begun. Here is Kathleen Keating. Kathleen, welcome to the program.
 
@@ -624,7 +624,7 @@ Do you think, really thinking about this before you go into any detail, do you r
 I really tossed that around. I intimated to you some experiences that I've had briefly. We never got a chance to get into them yet, and I've really prayed about it and talked about it to a lot of advisors. And I don't know. It's a good question.
 
 [00:44:52] Art Bell:  
-It is. It's a really good question. I, you know, if you present people with information that seems there's no holes and it's going to happen.
+It is. It's a really good question. I, you know, if you present people with information that seems there's no holes in it, it's going to happen.
 
 [00:45:04] Kathleen A. Keating:  
 Well, let me ask you a question, Art. Prophecy, as it is, is is kind of a a nebulous thing.
@@ -1099,7 +1099,7 @@ Well, he he he didn't disagree.
 Nothing more than a high.
 
 [01:05:52] Kathleen A. Keating:  
-No. And the reason that he didn't say anything else, I found out later from this woman who was referring to a writer in England who was writing on the same serious subject matter as I was, and at this particular venture, the man knocked on her door, and he was accompanied by a guy dressed in army fatigues. They both gotten out of a beamer that was parked at her curb. I think she was in London, and she opened the door, and she was startled by the guy. And the army, the guy dressed in the fatigues, turned to this man who was dressed again in in terrific clothing. Go ahead, the door is open, and the suave gentleman looked at the army guy and said, "I can't get in," and the guy said. course you can get in. The door is open. He said, No, I can't. And and then he turned to the woman and said, How would you like a better life? I would like to give you a much better life than you're used to.
+No. And the reason that he didn't say anything else, I found out later from this woman who was referring to a writer in England who was writing on the same serious subject matter as I was, and at this particular venture, the man knocked on her door, and he was accompanied by a guy dressed in army fatigues. They had both gotten out of a beamer that was parked at her curb. I think she was in London, and she opened the door, and she was startled by the guy. And the army, the guy dressed in the fatigues, turned to this man who was dressed again in in terrific clothing. Go ahead, the door is open, and the suave gentleman looked at the army guy and said, "I can't get in," and the guy said. course you can get in. The door is open. He said, No, I can't. And and then he turned to the woman and said, How would you like a better life? I would like to give you a much better life than you're used to.
 
 [01:07:01] Art Bell:  
 Yes.
