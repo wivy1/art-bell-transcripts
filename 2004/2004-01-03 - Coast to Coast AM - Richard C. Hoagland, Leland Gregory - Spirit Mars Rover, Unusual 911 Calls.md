@@ -440,7 +440,7 @@ Yes, sir. Well, a lot of people have seen it, and it's wonderful to be on your s
 You have a good year, too. It is that, isn't it? Also, the beginning of a brand new year. But oh yes, the aurora has been rather visible to quite a few people lately. Quite a few trips out over the water and back. Wildcard line, you're on the air. Hello.
 
 [00:24:21] Caller 2 (Kim):  
-Hi, this Kim from Utah.
+Hi, this is Kim from Utah.
 
 [00:24:23] Art Bell:  
 Hi, Kim.
@@ -848,7 +848,7 @@ They're very fundamentalist. They believe that they're earth centric and human c
 Hey, I was the other night when you were doing the predictions. I like got through and got cut off.
 
 [00:39:20] Art Bell:  
-Nah, won't work. They're already locked up and sealed. But if you want to mention what you would have said, you're welcome to. I simply cannot record it.
+Nah, won't work. They're already locked up and sealed. But if you want to mention what you would have said, you're welcome to. I simply cannot record it officially.
 
 [00:39:31] Caller 6:  
 I know.
@@ -3841,7 +3841,7 @@ What are you doing?
 Yeah, that was funny. That was really cute. See, that's cute.
 
 [02:29:44] Leland Gregory:  
-Yeah, actually, this is great. I've already I just checked my my email again, and I've gotten like two or three. Well, I've gotten like 15 emails, but I've gotten a couple of audio samples already. So I really encourage people to go to `realwacky.com` and send me stories. In fact, I'll take this opportunity to solicit.
+Yeah, actually, this is great. I've already I just checked my my email again, and I've gotten like two or three. Well, I've gotten like 15 emails, but I've gotten a couple of audio samples already. So I really encourage people to go to `realwacky.com` and email me stories. In fact, I'll take this opportunity to solicit.
 
 [02:30:04] Art Bell:  
 Sure.
