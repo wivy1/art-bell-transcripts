@@ -97,7 +97,7 @@ They came in just close to it, and that's how you got those real clear recording
 Okay, that makes all sense in the world. And for many years, you suffered in having these sounds, but not having a clue what they meant, right?
 
 [00:15:27] Ron Morehead:  
-Correct. Didn't know what they meant. We thought between ourselves that they were communicating with each other, and later on, communicating and trying to communicate with us.
+Correct. Didn't know what they meant. We thought between ourselves that they were communicating with each other, and later on, communicating, trying to communicate with us.
 
 [00:15:36] Art Bell:  
 Okay.
@@ -2168,7 +2168,7 @@ Well,
 Okay. I want to give a shout out to Art Bell Time Travelers first of all, and they took my question, so I've been trying to think of something to ask, and I guess a good question would be does he does your guest go to the same place all the time, or does he have different places that he goes to to find these? Is he just like tracking one specific family, or is does he just you know where does he go?
 
 [02:35:07] Ron Morehead:  
-I mainly go to the Sierra Camp. That's where I like to go because I know I think they know me up there. I have been all over though. I've explored and been invited to all kinds of places. And here in the Olympics, where I am now, it seems like a real hot spot. There's a lot going on here, and can't wait. I haven't been here that long since last February. But no, I go. I've been to Peru. I've been to Russia. I've been in Siberia. Been into Nepal, researching the enigmas. And basically, they weren't so much enigmas over there, just sightings and trying to find out more about them. How it might relate to Bigfoot over here, if there's a commonality in the species.
+I mainly go to the Sierra Camp. That's where I like to go because I know I think they know me up there. I have been all over though. I've explored and been invited to all kinds of places. And here in the Olympics, where I am now, it seems like a real hot spot. There's a lot going on here, and can't wait. I haven't been here that long since last February. But no, I go. I've been to Peru. I've been to Russia. Been in Siberia. Been into Nepal, researching the enigmas. And basically, they weren't so much enigmas over there, just sightings and trying to find out more about them. How it might relate to Bigfoot over here, if there's a commonality in the species.
 
 [02:35:50] Caller 15 (Millie):  
 Right, right. Do you spend the night there? Do you like camp out, have tents?

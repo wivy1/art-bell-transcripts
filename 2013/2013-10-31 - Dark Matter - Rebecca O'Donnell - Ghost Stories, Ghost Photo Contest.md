@@ -265,7 +265,7 @@ It couldn't happen any other way?
 No, it couldn't have. I really appreciate your story. That's two stories in a row.
 
 [00:25:12] Caller 2 (John):  
-Well, I wanted to mention one other thing. I had moved back to Iowa. My dad had Alzheimer's and stuff, and I was driving down the street and I saw they had an open house at that house. And I was telling my girlfriend, I said, "You know, I used to own this place," and I said, "Let's go in and take a look." You know. And I'm talking to the realtor. I did want to check. There was a little cheap, little under the counter kitchen light that I'd put in when I bought the place, and it was still there. But I talked to the realtor, and she said that house had sold seven times since I had it. Seven times. So nobody ever stayed very long in it. I don't know if anybody else had trouble or not. But
+Well, I wanted to mention one other thing. I moved back to Iowa. My dad had Alzheimer's and stuff, and I was driving down the street and I saw they had an open house at that house. And I was telling my girlfriend, I said, "You know, I used to own this place," and I said, "Let's go in and take a look." You know. And I'm talking to the realtor. I did want to check. There was a little cheap, little under the counter kitchen light that I'd put in when I bought the place, and it was still there. But I talked to the realtor, and she said that house had sold seven times since I had it. Seven times. So nobody ever stayed very long in it. I don't know if anybody else had trouble or not. But
 
 [00:25:53] Art Bell:  
 Did you tell the realtor about?

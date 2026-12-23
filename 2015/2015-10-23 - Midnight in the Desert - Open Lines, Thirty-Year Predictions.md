@@ -2390,7 +2390,7 @@ Sixteen hundred Ike.
 No idea what that means. Almost looked like a date with the one six zero zero.
 
 [02:11:52] Art Bell:  
-Maybe I maybe you missed a little bit and said I like Ike.
+Maybe I maybe you missed a little of it and said I like Ike.
 
 [02:11:58] Caller 32 (Justin):  
 I don't know. I am confused. I don't know. I will. I'll keep you posted if I see anything. As far as the show for Halloween, I'm loving Dead Air. I think that that is that's the spot. And I got to tell you, Art, for as far as mysteries go, I've got a suggestion for a show topic.
