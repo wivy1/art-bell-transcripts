@@ -77,7 +77,7 @@ And when they interpreted this redshift as being due to the Doppler effect, that
 All right.
 
 [00:13:54] John Kierein:  
-There should have been a beginning.
+There could have been a beginning.
 
 [00:13:55] Art Bell:  
 And they concluded, did they not, from this, that the edge of the universe was about 15 billion years out? Is that roughly correct?
@@ -1729,7 +1729,7 @@ Through? If it chewed through my door?
 Right.
 
 [02:25:07] Art Bell:  
-Well, then I would call on my alter ego and Lead it head on.
+Well, then I would call on my alter ego and meet it head on.
 
 [02:25:13] Caller 28:  
 Okay. How do you go to
