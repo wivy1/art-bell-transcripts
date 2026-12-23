@@ -541,7 +541,7 @@ That's right. Oh no, that's absolutely correct. It is the idea, and from there a
 That's right. And so I think there are a lot of reverse engineered technologies that are in the marketplace today, and they're important.
 
 [01:19:06] Art Bell:  
-All right, and so's the break coming up. Ryan Wood, hold tight. Ryan Wood has investigated 74 plus 10 crash sites. We'll touch on a number of them as this program proceeds from the High Desert. I'm Art Bell. My guest is Ryan Wood. He has written a book called Majic Eyes Only. In it, he reviews 74 UFO crashes and subsequent military retrievals. So we're going to talk a little bit about retrievals. There must be a very specific order of things that are done when our government goes to a crash site, and I would imagine Ryan knows what those are. In a moment, we'll ask Ryan. Welcome back. Let's settle a couple of things. You've got some White Sands coordinates for us?
+All right, and so's the break coming up. Ryan Wood, hold tight. Ryan Wood has investigated 74 plus 10 crash sites. We'll touch on a number of them as this program proceeds from the High Desert. I'm Art Bell. My guest is Ryan Wood. He has written a book called Majic Eyes Only. In it, he reviews 74 UFO crashes and subsequent military retrievals. So we're going to talk a little bit about retrievals. There must be a very specific order of things that are done when our government goes to a crash site, and I would imagine Ryan knows what those are. In a moment, we'll ask Ryan. Ryan, welcome back. Let's settle a couple of things. You've got some White Sands coordinates for us?
 
 [01:19:52] Ryan S. Wood:  
 Yeah. If you want me, just read them to you.
