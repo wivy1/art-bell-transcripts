@@ -1923,7 +1923,7 @@ Hello.
 Yes.
 
 [02:49:04] Caller 18:  
-Yes, I wanted to ask him if he is familiar with the book by Thomas Bearden called "Energy from the Vacuum."
+Oh, yes, I wanted to ask him if he is familiar with the book by Thomas Bearden called "Energy from the Vacuum."
 
 [02:49:12] Art Bell:  
 Ah, yes, Professor.
@@ -2001,7 +2001,7 @@ If I can understand time travel as much as a layman can understand it, if you we
 No, at any speed you achieve time travel. If you walk across a room and walk back, you are actually a little bit younger than the person that was sitting still on the couch. The amount that you are younger, however, is so tiny it's a billionth of a billionth of a second. You don't notice it. So the faster you go, the more the time travel takes place, and the more manifest it becomes. Near the speed of light, it's the largest effect that it could be. So indeed, if you want to jump thousands of years into the future, that speed is what you'd need to achieve.
 
 [02:53:52] Art Bell:  
-Well, right now we need to achieve the end. We're falling to the end of time, Professor. It has been a pleasure having you on the air. You're brilliant. Thank you.
+Well, right now we need to achieve the end. We're falling to the end of time. Professor, it has been a pleasure having you on the air. You're brilliant. Thank you.
 
 [02:54:02] Brian Greene:  
 Well, thank you very much. I've enjoyed it.
