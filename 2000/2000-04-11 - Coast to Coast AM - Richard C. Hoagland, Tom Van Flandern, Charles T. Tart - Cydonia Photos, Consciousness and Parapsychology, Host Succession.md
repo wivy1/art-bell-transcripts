@@ -749,7 +749,7 @@ Yep, I'm at the conference called Toward a Science of Consciousness. It's the fo
 Why are you there?
 
 [01:04:19] Charles T. Tart:  
-Well, because I could have done it from my hotel room, but my wife Judy said, "If you do that, I'll hear you, but the radio will be delayed, and I can't listen to the program."
+Well, because I could have done it from my hotel room, but my wife Judy said, "If you do that, I'll be getting, I'll hear you, but the radio will be delayed, and I can't listen to the program."
 
 [01:04:30] Art Bell:  
 Get out of here. Ha ha!
