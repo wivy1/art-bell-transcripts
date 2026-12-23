@@ -173,7 +173,7 @@ Well, I'm listening for the obvious words, you know.
 All right. The other one I love so much is the one where you've got the microphone. I know. Right in your child's face.
 
 [00:16:18] David John Oates:  
-I've got that pulled up right now. I'm chasing around the room with the tape player. She suddenly sees his tape player and reaches out for
+I've got that pulled up right now. I'm chasing around the room with the tape player. She suddenly sees this tape player and reaches out for it.
 
 [00:16:32] Art Bell:  
 Now, bear in mind, everybody. This is a child with a tape player right in front of its face. Now, what is a child with something new in front of it likely to say? Here you go.

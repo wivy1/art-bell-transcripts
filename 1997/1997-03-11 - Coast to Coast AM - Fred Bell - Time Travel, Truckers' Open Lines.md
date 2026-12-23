@@ -960,10 +960,10 @@ Wait a minute! Wait a minute! Your dad did that?
 Yeah, yeah. Him and Stevie Woods and Bob McCulloch did that. Alan Bell is his name.
 
 [00:58:13] Art Bell:  
-Why did he do that? It
+Why did he do that?
 
 [00:58:15] Fred Bell:  
-Was a commercial venture. They wanted that was called Site Six, and it was a commercial venture to make money because they put the bridge and there wasn't any water in there then.
+It was a commercial venture. They wanted that was called Site Six, and it was a commercial venture to make money because they put the bridge and there wasn't any water in there then.
 
 [00:58:26] Art Bell:  
 Right.
@@ -1050,10 +1050,10 @@ It is. I'm Art Bell, and my guest is Doctor Fred Bell. No relation, as far as I 
 Well, they're freedom to say whatever they want.
 
 [01:03:07] Art Bell:  
-That's right. However, however, some of what you have said makes sense to me. Moreover, I have a soft spot in my heart, but without a doubt, for people who have been doing the kinds of things that you have done, and you're out on the cutting edge. A lot of times, people like you get cut. Yeah, well, at
+That's right. However, however, some of what you have said makes sense to me. Moreover, I have a soft spot in my heart, but without a doubt, for people who have been doing the kinds of things that you have done, and you're out on the cutting edge. A lot of times, people like you get cut. Yeah.
 
 [01:03:27] Fred Bell:  
-Least we got the the wherewithal to get there. You know, I'm pretty the person that can't go anywhere. You know.
+Well, at least we got the the wherewithal to get there. You know, I'm pretty the person that can't go anywhere. You know.
 
 [01:03:33] Art Bell:  
 Well,
@@ -2368,10 +2368,10 @@ Yeah, a trucking show.
 Oh, a trucking show. Well, they they might. You never know. But I'll tell you this: we're number one.
 
 [02:10:18] Caller 16:  
-Well, that you know, you
+Well, that you know,
 
 [02:10:20] Art Bell:  
-Know, I've got the survey for Rochester, and we've been number one for a long time.
+You know, I've got the survey for Rochester, and we've been number one for a long time.
 
 [02:10:23] Caller 16:  
 Yeah, with the stuff you do, I don't know what I would want to change up there.
