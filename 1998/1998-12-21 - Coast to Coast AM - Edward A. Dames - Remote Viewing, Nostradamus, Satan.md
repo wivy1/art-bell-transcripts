@@ -179,7 +179,7 @@ The ones up in the Northwest?
 Yes, indeed.
 
 [00:15:49] Edward A. Dames:  
-There were two photos on your website.
+There are a few photos on your website.
 
 [00:15:52] Art Bell:  
 The obelisk, right?
