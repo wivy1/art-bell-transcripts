@@ -107,7 +107,7 @@ Right, gradually warming the planet.
 So it will be completely inhospitable for the MIM.
 
 [00:04:06] Single Seven:  
-Correct. And this is where the time gets to be wavy at best. They can go, they can travel through time. They don't consider it traveling through time. When they come to Earth, they come to Earth in different times. They can't control that. And we think in a linear line, and this is where you have to study a lot to understand this. They exist in all times all at once, and we are following a linear course. That is right. That's the only part of the universe is what we live in exists that way, and they want that.
+Correct. And this is where the time gets to be wavy at best. They can go, they can travel through time. They don't consider it traveling through time. When they come to Earth, they come to Earth in different times. They can't control that. And we think in a linear line, and this is where you have to, you have to study a lot to understand this. They exist in all times all at once, and we are following a linear course. That is right. That's the only part of the universe is what we live in exists that way, and they want that.
 
 [00:04:51] Art Bell:  
 They want our planet, our resources, or they want our, in effect, our dimension, our linear way of living in
