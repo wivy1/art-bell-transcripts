@@ -596,7 +596,7 @@ So this was not just your basic.
 No, it was aggressive, but gentle.
 
 [01:02:00] Art Bell:  
-Am I? Right, right. Oh, by the way, the last time you were on, we did not have a drawing, of your reptilian friend.
+Am I? Right, right. Oh, by the way, by the way, the last time you were on, we did not have a drawing, of your reptilian friend.
 
 [01:02:13] Pamela Stonebrooke:  
 Right
@@ -1109,7 +1109,7 @@ So in other words, anything that I would pry out of you now about these two thin
 Oh yeah. I've got a lot of new things, but like I say, I don't want to disclose everything because I'm also writing a book and my co-author's in Hong Kong and I didn't have a chance to call him and say, "What could I talk about?"
 
 [01:29:10] Art Bell:  
-Believe me when I tell you that anything that you would say now.
+Believe me, believe me when I tell you that anything that you would say now.
 
 [01:29:15] Pamela Stonebrooke:  
 No, it'll be between you and I, right?
@@ -1718,7 +1718,7 @@ I'd like to know how long she thinks it'll be before a book's come out. I'd like
 You would.
 
 [01:51:50] Caller 2 (Jim):  
-I definitely believe that she has an encounter with something. Oh, no doubt in my mind.
+I definitely believe that she has had an encounter with something. Oh, no doubt in my mind.
 
 [01:51:57] Pamela Stonebrooke:  
 Well, thank you.
