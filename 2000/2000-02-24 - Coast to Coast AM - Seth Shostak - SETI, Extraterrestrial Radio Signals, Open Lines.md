@@ -650,7 +650,7 @@ It's pretty accurate. In fact, people often wonder why the world's largest radio
 Yes.
 
 [00:50:17] Seth Shostak:  
-Now the first thing I have to mention is that Puerto Rico is the most densely populated country. It's not a country; it's a commonwealth, of course, of the United States. But the most densely populated area in the world is equivalent to the population density of Holland.
+Now the first thing I have to mention is that Puerto Rico is the most densely populated country. It's not a country; it's a commonwealth, of course, of the United States. But the most densely populated area in the world. It's equivalent to the population density of Holland.
 
 [00:50:34] Art Bell:  
 Wow.
@@ -863,7 +863,7 @@ And they've written this book. I think it's called Rare Earth. Not to plug their
 Based on what?
 
 [01:05:35] Seth Shostak:  
-Well, if you you know what they did was they they sort of made a laundry list of things that are special about Earth. For example, I'll give you a couple of examples. They they point out that Earth has a big moon, something you no doubt noticed.
+Well, if you you know what they did was they they sort of made a laundry list of things that are special about Earth. For example, I'll give you a couple of examples. They they point out that Earth has a big moon, something you've no doubt noticed.
 
 [01:05:49] Art Bell:  
 I've seen it. Yes.
@@ -1325,7 +1325,7 @@ So now you get it.
 Yes, I now I get it. In other words, they're going to be pointed past us toward the center because that's the most interesting, likely place to find a signal.
 
 [01:33:24] Seth Shostak:  
-Well, it's certainly the one of the most interesting places to study in our galaxy. You know, for for natural phenomena, and of course, they might pick up our signal. Hey, we're here.
+Well, it's certainly one of the most interesting places to study in our galaxy. You know, for for natural phenomena, and of course, they might pick up our signal. Hey, we're here.
 
 [01:33:35] Art Bell:  
 What interesting reasoning! You're absolutely right. Now, is there are there any interesting star systems that we would reach before twenty thousand years doing that.
@@ -1379,7 +1379,7 @@ So we're kind of the new kids on the block.
 Very short time. Yes.
 
 [01:35:52] Seth Shostak:  
-And there's going to be civilizations out there that are way ahead of ours. I don't mean a hundred years ahead of us. I don't mean a thousand years. They're going to be way ahead of us.
+And there are going to be civilizations out there that are way ahead of ours. I don't mean a hundred years ahead of us. I don't mean a thousand years. They're going to be way ahead of us.
 
 [01:36:00] Art Bell:  
 Right.

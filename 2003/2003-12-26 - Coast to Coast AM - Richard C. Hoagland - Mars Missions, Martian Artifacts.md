@@ -1565,7 +1565,7 @@ It is not a trivial percentage. It's an important part of American society. I wi
 Okay. Well, the temperature of those emails is out of sight, Richard. They think all of this is absolute bunk. Not only were there never living things on Mars or beings or intelligent beings, but such an idea it goes against everything they know and they believe and they were told Genesis explains every word of how it happened, and that's literally how they believe it occurred. And there are no others. Were it
 
 [01:30:39] Richard C. Hoagland:  
-Well, see, this is the discussion that has to occur, and we formally began it, you know, from our side at the University of Wisconsin last October 25th.
+Well, see, this is the discussion that has to occur, and we formally began it, you know, from our side at the University of Wisconsin last October, October 25th.
 
 [01:30:49] Art Bell:  
 How'd it go?
@@ -1790,7 +1790,7 @@ All right, hold it right there, Richard. Bottom of the hour from the high desert
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with guest host Art Bell. To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222, to talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. And now sitting in for George Noory, here is Art Bell.
 
 [01:48:31] Art Bell:  
-And indeed, tonight we will open the lines for Richard, which is always a very interesting experience. Get his point of view on a lot of things. So if you have questions for Richard C. Hoagland, questions perhaps you've always wanted. Ask. This is going to be your opportunity. All right, Richard. I do want to get people on the line with you tonight and let them ask some questions. But I'm sure there is a thing or two you wish to get in first.
+And indeed, tonight we will open the lines for Richard, which is always a very interesting experience. Get his point of view on a lot of things. So if you have questions for Richard C. Hoagland, questions perhaps you've always wanted to ask. This is going to be your opportunity. All right, Richard. I do want to get people on the line with you tonight and let them ask some questions. But I'm sure there is a thing or two you wish to get in first.
 
 [01:49:06] Richard C. Hoagland:  
 Well, we were working our way down the list of why should we care about this.
@@ -2444,7 +2444,7 @@ Well, you know, it's interesting because I kind of half expected tonight you wer
 No, because you disappointed me. I know how you'd react to the Lear test.
 
 [02:26:02] Richard C. Hoagland:  
-Okay, good. Look, given that we're looking at ruins, and I'm 99% convinced now that they're really there, and given that we may be looking at human ruins, and an extraordinarily ancient and wondrous epoch. You then have to ask yourself: if only some of us came here, where do the rest of us go? And my answer is that they're also here. They've come back, and they're meddling. And part of the reason, Art, that maybe there has been an inhibition in letting the rest of us know our true history, is that some of us out there have been meddling with the timeline, meddling with historical curve to keep us in the dark.
+Okay, good. Look, given that we're looking at ruins, and I'm 99% convinced now that they're really there, and given that we may be looking at human ruins, and an extraordinarily ancient and wondrous epoch. You then have to ask yourself: if only some of us came here, where do the rest of us go? And my answer is that they're also here. They've come back, and they're meddling. And part of the reason, Art, that maybe there has been an inhibition in letting the rest of us know our true history, is that some of us out there have been meddling with the timeline, meddling with the historical curve to keep us in the dark.
 
 [02:26:52] Art Bell:  
 Well, since you're that far out on a limb, then why don't you go ahead and tell us why would they meddle? Motivation? Why?
