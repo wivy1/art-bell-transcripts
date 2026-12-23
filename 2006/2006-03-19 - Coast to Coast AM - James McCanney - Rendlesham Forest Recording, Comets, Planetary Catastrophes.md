@@ -679,10 +679,10 @@ Right? Even though we have photos, we can deny them at a later date. So it's ama
 Isn't that embarrassing?
 
 [00:48:22] James McCanney:  
-Well, they found it in the tail, so they keep saying, "Well, it's got to be coming from the nucleus." And what I keep saying is, "No, it's being pulled into the nucleus." And these small comets are too warm to maintain it, so that water just gets funneled back out into the comet tail region as in the form of neutrals, and that's a term, a cometary science term, For a neutral atom or molecule that is then flowing back out in the solar wind, so it's kind of a cycling process. But when they crashed into Tempel 1 this past July Fourth, a couple things: the entire surface, well, out of the exploded area of the crater, they found chemicals and organic chemicals and other types of dust and other materials, but no water. And they were expecting that the water must be just right under the surface. Well, let me
+Well, they found it in the tail, so they keep saying, "Well, it's got to be coming from the nucleus." And what I keep saying is, "No, it's being pulled into the nucleus." And these small comets are too warm to maintain it, so that water just gets funneled back out into the comet tail region as in the form of neutrals, and that's a term, a cometary science term, For a neutral atom or molecule that is then flowing back out in the solar wind, so it's kind of a cycling process. But when they crashed into Tempel 1 this past July Fourth, a couple things: the entire surface, well, out of the exploded area of the crater, they found chemicals and organic chemicals and other types of dust and other materials, but no water. And they were expecting that the water must be just right under the surface. Well,
 
 [00:49:17] Art Bell:  
-Ask you a question, James. Sorry to interrupt. Oh, that's fine. I'm just curious. They advertised this ahead of time as a big July Fourth. You might even see it with your own eyes, kind of deal. I guess they figured they were going to crash into the snowball and split it into fifty million pieces, and there was going to be this incredible sky show that people on Earth could see. Well, that didn't seem to happen. So, does that give credence to what you're saying? I mean, they didn't.
+Let me ask you a question, James. Sorry to interrupt. Oh, that's fine. I'm just curious. They advertised this ahead of time as a big July Fourth. You might even see it with your own eyes, kind of deal. I guess they figured they were going to crash into the snowball and split it into fifty million pieces, and there was going to be this incredible sky show that people on Earth could see. Well, that didn't seem to happen. So, does that give credence to what you're saying? I mean, they didn't.
 
 [00:49:45] James McCanney:  
 Well, that part it was just a bit harder than they thought. They did have a pretty good plume of material coming out of the crater.
@@ -993,10 +993,10 @@ Who?
 Rush. Boy, I tell you, he just loved that movie. He talked, man. He talked about it every day for a while. And anyway, go ahead, James. I'm sorry.
 
 [01:09:07] James McCanney:  
-Yeah, but the point is, we can maybe have some differences on theoretical about this or that or what may cause it. But we're in a very dynamic, changing solar system. The electrical nature. That's what I keep harping on. Is the meteorologists don't have a handle on the electrical component of this weather system. But be that as it may. Well,
+Yeah, but the point is, we can maybe have some differences on theoretical about this or that or what may cause it. But we're in a very dynamic, changing solar system. The electrical nature. That's what I keep harping on. Is the meteorologists don't have a handle on the electrical component of this weather system. But be that as it may.
 
 [01:09:31] Art Bell:  
-Of course, they don't have much of a grasp of their own science. I mean, how accurate is weather forecasting?
+Well, of course, they don't have much of a grasp of their own science. I mean, how accurate is weather forecasting?
 
 [01:09:39] James McCanney:  
 Well, and that's the problem. If you had all the factors and the best supercomputers in the world, you'd probably do a little better.
