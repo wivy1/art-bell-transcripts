@@ -2358,7 +2358,7 @@ I had a question. I have a belief that I'm from a very contrary tribe. I'm learn
 I'm not sure what you mean by contrary in his learning. What do you mean?
 
 [02:40:35] Caller 21 (Bart):  
-Were there - there were backward tribes who actually learned everything backwards? I guess is my simple way of putting that. I had always heard my great-grandfather rather than my grandfather in my teachings or learnings. And I learned things usually backwards. I was thinking about, in a sense, with Art's, with Nose Buckets' cold. You know, part of that is the anger, and the other part is that if the HAARP or HAARP changed the emotions of the people, you know, recently, then it would make sense he's angry. I know. I don't know. I know. I come from a backwards way most of the time. I heard-
+Were there - there were backward tribes who actually learned everything backwards? I guess is my simple way of putting that. I had always heard my great-grandfather rather than my grandfather in my teachings or learnings. And I learn things usually backwards. I was thinking about, in a sense, with Art's, with Nose Buckets' cold. You know, part of that is the anger, and the other part is that if the HAARP or HAARP changed the emotions of the people, you know, recently, then it would make sense he's angry. I know. I don't know. I know. I come from a backwards way most of the time. I heard-
 
 [02:41:34] Art Bell:  
 Well, you said that you learn things backwards all the way.

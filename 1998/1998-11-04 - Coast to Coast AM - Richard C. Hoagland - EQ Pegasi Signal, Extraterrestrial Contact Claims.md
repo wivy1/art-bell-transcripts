@@ -925,7 +925,7 @@ Yeah, but I'm not the fun, okay?
 I listen to you.
 
 [00:54:04] Richard C. Hoagland:  
-Maybe Ed Dames is the fun. Maybe blowing up the sun is fun. But I have been very serious, and my colleagues are serious, and this is a serious investigation.
+Maybe Ed Dames is the fun. Maybe blowing up the sun is fun. But I am very serious, and my colleagues are serious, and this is a serious investigation.
 
 [00:54:11] Art Bell:  
 Well, I give the right- I give the right answer, didn't I? 19.5.
