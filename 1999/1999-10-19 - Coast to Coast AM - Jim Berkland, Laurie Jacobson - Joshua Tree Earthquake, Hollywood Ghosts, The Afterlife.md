@@ -1719,7 +1719,7 @@ Who will it be? Yeah. So for Laurie, though, being in Los Angeles, I've heard ab
 Tell you what, sir, can you hold that story? Otherwise, we won't do it justice. We'll be back right after the break, which is now. I'm Art Bell.
 
 [02:25:41] Art Bell:  
-Good morning. This is for Cat in Hawaii. Just that very name alone recalls the fact that I wanted to hear this one again tonight. It's haunting. So many songs like that. It's good to be here. We've got Laurie Jacobson more directly ahead with your phone calls as we talk about ghosts. Her book is Hollywood Haunted. It's one you're going to want, and the new version is out, and you can get an autographed copy. And I'll go over that number one more.
+Good morning. This is for Cat in Hawaii. Just that very name alone recalls the fact that I wanted to hear this one again tonight. It's haunting. So many songs like that. It's good to be here. We've got Laurie Jacobson more directly ahead with your phone calls as we talk about ghosts. Her book is Hollywood Haunted. It's one you're going to want, and the new version is out, and you can get an autographed copy. And I'll go over that number one more time.
 
 [02:29:30] Art Bell:  
 All right, once again, going back to Laurie Jacobson, and you can get an autographed copy of Hollywood Haunted, just about to hit the store shelves ahead of time. Autographed, yet. Back now to Laurie, and there was a gentleman with us, sir. You're back on the air again.
