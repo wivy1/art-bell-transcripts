@@ -734,10 +734,10 @@ Has there ever been a moment in the program, Ellen, where you said we can't do t
 No. You know why? I don't know. The type of person that I am, I'm really willing to try anything
 
 [00:41:46] Ellen Muth:  
-As long as it's not going to kill me. And George is already dead, so there's no reason for
+As long as it's not going to kill me. And George is already dead, so there's no reason for her to be afraid.
 
 [00:41:51] Hank Cohen:  
-Him to be afraid. You know, Art. It's funny you should say that. I, the only time we would say no, we can't do this, is if we think it's too predictable or too thought, you know, too corny.
+You know, Art. It's funny you should say that. I, the only time we would say no, we can't do this, is if we think it's too predictable or too thought, you know, too corny.
 
 [00:42:01] Art Bell:  
 Way to go! You never get anywhere by copying, and you two are big originals. So Hank Cohen, Ellen Muth, thank you both so very much for being here. And if you ever want to reap a talk show host, we know where to look.
