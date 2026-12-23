@@ -1289,7 +1289,7 @@ Yeah, and again, we know that angelic beings are with us. They may assume the ap
 So her action in getting rid of the music boxes may have been premature or inappropriate,
 
 [01:39:37] Brad Steiger:  
-Unless there were circumstances. If she felt she were somehow holding the spirit, I could see that. Keeping the spirit earthbound, a concern with earthly things. But you know that that was her choice to sell them. I think here again, obviously no hard feelings, since she appeared to predicate the loan.
+Unless there were circumstances. If she felt she were somehow holding the spirit, I could see that. Keeping the spirit earthbound or concerned with earthly things. But you know that that was her choice to sell them. I think here again, obviously no hard feelings, since she appeared to predicate the loan.
 
 [01:39:59] Art Bell:  
 Well, I would think that right. I would think that the spirit of a departed one would understand the fear.
