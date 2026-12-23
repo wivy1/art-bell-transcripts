@@ -2285,7 +2285,7 @@ Well, we're just the period. This is where everybody gets confused. The period t
 Right.
 
 [03:05:03] Sean David Morton:  
-Right. And this 40-year Exodus period allows one entire generation to pass away, so a new generation will grow up educated in the laws of creation and the laws of freedom and how to think for yourself and fend for yourself, which then culminates in the birth of the next central messianic figure. Very clearly points to a person born in Bethlehem in 2 BC as being the first central messianic figure, and the next central messianic figure will be born somewhere in England and or around the area of Stonehenge in 2034 and take control of the planet through some sort of monarchical system by 2039, which would be the birth of the messianic figure, the Messiah.
+Right. And this 40-year Exodus period allows one entire generation to pass away, so a new generation will grow up educated in the laws of, the laws of creation and the laws of freedom and how to think for yourself and fend for yourself, which then culminates in the birth of the next central messianic figure. Very clearly points to a person born in Bethlehem in 2 BC as being the first central messianic figure, and the next central messianic figure will be born somewhere in England and or around the area of Stonehenge in 2034 and take control of the planet through some sort of monarchical system by 2039, which would be the birth of the messianic figure, the Messiah.
 
 [03:05:45] Art Bell:  
 All right, east of the Rockies, you're on the air, Sean David Morton. Hello,
