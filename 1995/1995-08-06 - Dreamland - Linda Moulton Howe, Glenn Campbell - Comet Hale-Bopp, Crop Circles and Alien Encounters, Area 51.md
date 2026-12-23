@@ -420,7 +420,7 @@ And that's the sort of thing you can track down much more easily than you can tr
 Well, I've never seen any UFOs before. Oh, I've seen lights. I guess most of us have, but Glenn, this was close. It was very close. There was no mistaking then nor now what I saw as I described to you. Close enough so that you know you could see the actual substance of the craft, and it was just a dead triangle. No, it couldn't have been an F-117 or anything like that. And it was gigantic. Now, doggone it, I saw it. I've never seen any other, and I, I, I don't know if I would like to see one again. But I,
 
 [00:42:30] Glenn Campbell:  
-But I certainly changed you.
+Yeah, it certainly changed you.
 
 [00:42:31] Art Bell:  
 I, I,
@@ -1701,7 +1701,7 @@ The first, the crop circles. I just heard them mentioned. The the producers of t
 Well, this is already way out of my field because I just don't deal with crop circles.
 
 [01:48:23] Art Bell:  
-That's in Linda Moulton Howe's field, and when we have her as a guest, you're welcome to call her. Okay. She would have some strong opposite arguments, but that's not the time for the question. What else do you have?
+That's in Linda Moulton Howe's field, and when we have her as a guest, you're welcome to call, sir. Okay. She would have some strong opposite arguments, but that's not the time for the question. What else do you have?
 
 [01:48:32] Caller 18:  
 Oh, these the sightings. I think the reason there are more sightings now, people aren't afraid to come out. It's more of a open area, and -
