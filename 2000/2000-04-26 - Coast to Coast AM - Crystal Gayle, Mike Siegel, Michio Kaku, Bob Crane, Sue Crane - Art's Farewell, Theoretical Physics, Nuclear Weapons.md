@@ -1897,7 +1897,7 @@ This is Reverend Mother Gabriella from the Big Island of Hawaii.
 Mm-hmm.
 
 [03:05:46] Caller 4 (Gabriella):  
-And first question: Do you have a regular mail address for computer-deprived people that don't have computers?
+And first off, first question: Do you have a regular mail address for computer-deprived people that don't have computers?
 
 [03:06:02] Michio Kaku:  
 Email? Well, you can write the City University of New York,
