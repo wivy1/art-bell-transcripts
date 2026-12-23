@@ -470,7 +470,7 @@ He called it spooky.
 [01:02:10] Art Bell:  
 Spooky. Yeah, that's it. Spooky interaction at a distance. He didn't like it because it didn't fit in, and it does indeed seem to violate everything. In other words, it wouldn't matter whether these two particles were Philippines to North America or North America to Alpha Centauri. They would interact at the same time. Now that necessitates, necessitates communication. You can't have, you just simply can't have a coordinated movement without a communication occurring. Maybe, maybe at some level that we don't possibly understand yet, but it exceeds the speed of light. However, it's happening. It's, it's, it's bending all the rules, which I guess explains why he didn't like it because he loves rules.
 
-[01:03:00] Unknown Speaker 2:  
+[01:03:00] Sean Carroll:  
 Loved rules.
 
 [01:03:01] Sean Carroll:  
@@ -1092,7 +1092,7 @@ Dr. Carroll, Nikola Tesla was working on energy essentially from the ether, from
 [02:25:31] Sean Carroll:  
 Well, all I can say is that I would be extremely surprised if that were the case. The dark energy, in particular, is sort of the most useless kind of energy there can possibly be. You know, if you imagine having a gallon of water, if that gallon of water is at the top of a mountain, you can do something useful with it because as it comes down the mountain, as it rolls down, you can put a little flywheel there and extract energy from it. But once the water is down in the valley, it's useless to you in terms of getting energy out. And all the dark energy is down at the bottom of the valley in this particular metaphor. So the fact that the dark matter and the dark energy are very hard to interact with at all, and the fact that, especially for the dark energy, their form of energy is kind of useless. Would make it extremely, extremely surprising to me that we will ever tap into them as practical energy sources. But
 
-[02:26:25] Unknown Speaker 3:  
+[02:26:25] Unknown Speaker 2:  
 I
 
 [02:26:25] Art Bell:  
