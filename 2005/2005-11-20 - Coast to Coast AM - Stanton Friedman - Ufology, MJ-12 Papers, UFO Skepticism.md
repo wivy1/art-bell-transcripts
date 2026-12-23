@@ -737,7 +737,7 @@ Yes, as a matter of fact, you know that his family sent a letter asking leniency
 Okay, all right. We'll leave it there, but in Hong Kong, you're saying they may feel differently.
 
 [01:17:01] Stanton Friedman:  
-Well, they did feel differently, but they weren't aware of the fact because they didn't drive on the English side of the road. You know that when you go someplace else, you better be careful. China, on the other hand, incidentally drives on the American side of the road.
+Well, they did feel differently, but they weren't aware of the fact because they drive on the English side of the road. You know that when you go someplace else, you better be careful. China, on the other hand, incidentally drives on the American side of the road.
 
 [01:17:16] Art Bell:  
 Yes, yes, I know.

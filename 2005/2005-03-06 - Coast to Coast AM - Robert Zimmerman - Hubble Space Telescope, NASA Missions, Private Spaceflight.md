@@ -662,7 +662,7 @@ Oh.
 Right.
 
 [00:41:16] Caller 16 (Jesse):  
-I've never heard it before.
+I've heard it before.
 
 [00:41:17] Art Bell:  
 Well, obviously you have, or you couldn't have sung me a line from it. Thank you. West of the Rockies, you're on the air. Hello.
@@ -1739,7 +1739,7 @@ Yeah, a lot. Russians,
 A lot, not so publicized, some publicized, but a lot of it not.
 
 [02:16:07] Robert Zimmerman:  
-Well, a lot of it actually is has been both. Yes, both the Americans when they went to Mir, especially NASA people, it was like they had no idea what happened on Skylab, and they made all the same mistakes again. The Russians have spent a lot of years learning these mistakes, and they've kept at least at this point they seem to understand what to do, and they let the people in the space station run their situation. But I will say that we always see indications of that. It's very difficult for us on Earth to dictate to the people in space, and sooner or later they're going to tell us to go jump in a lake, without question.
+Well, a lot of it actually is has been both. Yes, both the Americans when they went to Mir, especially NASA people, it was like they had no idea what happened on Skylab, and they made all the same mistakes again. The Russians have spent a lot of years learning these mistakes, and they've kept at least at this point they seem to understand what to do, and they let the people in the space station run their situation. But I will say that we already see indications of that. It's very difficult for us on Earth to dictate to the people in space, and sooner or later they're going to tell us to go jump in a lake, without question.
 
 [02:16:37] Art Bell:  
 Well, at least we can say, well, then at least we've got a lake.
