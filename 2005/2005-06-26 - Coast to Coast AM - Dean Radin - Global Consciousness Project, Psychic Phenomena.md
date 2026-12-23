@@ -1853,7 +1853,7 @@ Hi, I am calling from Seattle. My name is Vivian.
 Yes, Vivian.
 
 [02:05:16] Caller 16 (Vivian):  
-And I've been listening to you for years. Me and my mom and dad actually drove down to see you in Portland, but there were so many people who couldn't get in line.
+And I've been listening to you for years. Me and my mom and dad actually drove down to see you in Portland, but there were so many people we couldn't get in line.
 
 [02:05:22] Art Bell:  
 Okay.

@@ -2200,7 +2200,7 @@ Against your memory, which ties you down to earthly. You understand earthly even
 Yes, I've read Ouspensky.
 
 [02:15:44] Caller 16:  
-Okay, he states that memory is consciousness. The storage of memory, when disregarded for a couple of days or so, I believe is when the energy may be transferred, or as you say, the information. So I don't know if you believe in spiritual. You said it's about spiritual.
+Okay, he states that memory is consciousness. The storage of memory, when disregarded for a couple of days or so, I believe is when the energy may be transferred, or as you say, the information. So I don't know if you believe in spiritual. You said it's not spiritual.
 
 [02:16:03] Art Bell:  
 Well, he said spiritual, but not necessarily specifically religious.

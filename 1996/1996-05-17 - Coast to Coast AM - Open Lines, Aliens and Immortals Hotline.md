@@ -1087,10 +1087,10 @@ Hello, Art. How you doing? This is Stephen from Baton Rouge, Louisiana.
 Baton Rouge. All right.
 
 [01:02:07] Caller 16 (Stephen):  
-All right. Hey, I was a little off the subject tonight, but I just wanted to tell you about something I read in Popular Mechanics magazine. Yes.
+All right. Hey, I was a little off the subject tonight, but I just wanted to tell you about something I read in Popular Mechanics magazine. Yes. I don't know if you get that magazine.
 
 [01:02:19] Art Bell:  
-I don't know if you get that magazine. Oh, about what?
+Oh, about what?
 
 [01:02:20] Caller 16 (Stephen):  
 About the SETI program.
