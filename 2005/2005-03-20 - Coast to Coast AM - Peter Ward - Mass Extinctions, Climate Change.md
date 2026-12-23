@@ -839,7 +839,7 @@ So in 20 years, methane converts to CO2. It goes from CH4 to CO2. It takes up ox
 Peter, what could trigger a methane release? How can we imagine that might occur?
 
 [00:57:46] Peter Ward:  
-The scariest scenario comes from a guy at Northwestern, a chemical engineer named Gregory Ryskin, and he's written two papers. The scientific publications, the normal mainstream scientific publications, wouldn't publish them, although I thought they were pretty good science. I saw them at pre-publications. This ought to be published. He has suggested that there's enough methane in the Black Sea that could come out of solution as a big bubble,
+The scariest scenario comes from a guy at Northwestern, a chemical engineer named Gregory Ryskin, and he's written two papers. The scientific publications, the normal mainstream scientific publications, wouldn't publish them, although I thought they were pretty good science. I saw them at pre-publications, said, "This ought to be published." He has suggested that there's enough methane in the Black Sea that could come out of solution as a big bubble,
 
 [00:58:13] Art Bell:  
 Right.
@@ -1391,7 +1391,7 @@ I just suspect that the trauma coming out of that, where you say you lose tens o
 Well, let's hope it doesn't. That's certainly one of the things threatened right now, and you can be absolutely sure that if those who want us dead could get their hands on one of these things, that's they would use it that way or in some equally dramatic, traumatic way. No question about it, right?
 
 [01:41:02] Peter Ward:  
-Yeah, I suspect that they would if they could get it. And to me, that's the greatest single fear. We live... Where I live in Seattle is a port town. We have these containers coming in -
+Yeah, I suspect that they would if they could get it. And to me, that's the greatest single fear. We live... Where I live in Seattle, it's a port town. We have these containers coming in -
 
 [01:41:10] Art Bell:  
 Sure.
