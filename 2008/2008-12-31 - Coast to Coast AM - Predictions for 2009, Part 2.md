@@ -3244,7 +3244,7 @@ I see. So if it were to form, if it really happened, would you be suspicious?
 Would I be suspicious? I would try to understand. I think that that's always the most important thing is to try to understand where it's coming from, what it's about, and not be afraid of it straight out.
 
 [02:27:42] Art Bell:  
-Well, one thing that I guess I could say is that the older people certainly have screwed it up. They have screwed up the world.
+Well, one thing that I guess I could say is that the older people certainly have screwed it up. We have screwed up the world.
 
 [02:27:55] Caller 54 (Catherine):  
 Well, yes, yes, and I don't think we have a lot of connection these days with-I hate to use the phrase-the younger generation. But you know, I don't know that we connect with them as well as we should in a meaningful level.
