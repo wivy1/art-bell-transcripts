@@ -294,7 +294,7 @@ From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of t
 Soon to be winner of the famous Snorted Candle Award. God, I can't wait. It's like I've never actually received any big honor like that before. We'll get back to Richard C. Hoagland and the latest, and there is some late news on the Pegasus story. Somehow or another, it just won't die, or maybe it's that I won't let it go until I find out what's really going on here. I don't know, but there's something happening. Anyway, we'll be right back. All right, here once again is the winner of a real award, the Angstrom, Richard C. Hoagland. Richard?
 
 [00:20:08] Richard C. Hoagland:  
-Yeah, but you're going to get the Snookered Candle. I mean, come on.
+Yeah, but you're going to get the Snooker Candle. I mean, come on.
 
 [00:20:10] Art Bell:  
 I know, I know, and I'm going to cherish it, and I'm going to take pictures of it and put it up on the web and everything else, and I mean, really, it's quite an honor, Richard, when you think about it. When you consider, to use the old phrase, consider the source. Anyway,
