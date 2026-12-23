@@ -1756,7 +1756,7 @@ No, no. On the contrary, he should be aided immediately. There should be a mecha
 Does that does the fact that you just said that make it less likely that you would become a bishop?
 
 [01:43:03] Malachi Martin:  
-No, no, it doesn't. It depends on the will of those who make bishops. But anyway, but it is pathetic. Ah, it really is pathetic. Even in this archdiocese of New York, there are people who need attention, but they don't get it.
+No, no, it doesn't. It depends on the will of those who make bishops. But anyway, but it is pathetic, Art. It really is pathetic. Even in this archdiocese of New York, there are people who need attention, but they don't get it.
 
 [01:43:23] Art Bell:  
 But don't get it
@@ -1885,7 +1885,13 @@ Or if he uses T-shirts,
 One Pope did, oh, mind you, use T-shirts, valued cotton, Egyptian cotton T-shirts, things like that.
 
 [01:47:57] Art Bell:  
-I see. Simple things, sure. All right, first time caller line. You're on the air with Father Malachi Martin. Good morning.
+I see.
+
+[01:47:57] Malachi Martin:  
+Simple things.
+
+[01:47:58] Art Bell:  
+Simple things, sure. All right, first time caller line. You're on the air with Father Malachi Martin. Good morning.
 
 [01:48:05] Caller 6 (Ken):  
 Hello, this is Ken from Steubenville, Ohio.
