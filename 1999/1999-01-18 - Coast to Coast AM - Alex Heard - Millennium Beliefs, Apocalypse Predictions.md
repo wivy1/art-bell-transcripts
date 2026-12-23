@@ -1292,7 +1292,7 @@ Oh well.
 She wasn't as freaked out as I necessarily was.
 
 [01:03:38] Art Bell:  
-I don't- It'd stop me taking pictures. Well, listen, I really appreciate you coming on the air in the middle of the night with this, Jeff. Congratulations on taking one of the top ghost photographs I've seen.
+I don't- It'd stop me taking pictures. Well, listen, I really appreciate you coming on the air in the middle of the night with us, Jeff. Congratulations on taking one of the top ghost photographs I've seen.
 
 [01:03:51] Caller 1 (Jeff Burden):  
 No problem.
@@ -2129,7 +2129,13 @@ Oh yeah, you only been here a month, huh?
 Yeah.
 
 [01:46:22] Caller 4 (Jay):  
-Yeah, I came here about August from Maui. Oh. But anyways, my question to you, or I was just wondering what you would think about this. Like most, everybody is born with five senses that they develop, right? But I think we got more than that. Like maybe like ten or twenty
+Yeah, I came here about August from Maui.
+
+[01:46:25] Alex Heard:  
+Oh.
+
+[01:46:26] Caller 4 (Jay):  
+But anyways, my question to you, or I was just wondering what you would think about this. Like most, everybody is born with five senses that they develop, right? But I think we got more than that. Like maybe like ten or twenty
 
 [01:46:44] Art Bell:  
 Senses.
@@ -3251,7 +3257,7 @@ Hi. How are you doing tonight?
 I'm all right, sir.
 
 [02:29:32] Caller 12:  
-I'm calling from Wichita. It's funny. I tried to call you the other night when you mentioned about the problems with your phone. I happen to own a small telecommunications consulting firm out here in Kansas.
+I'm calling from Wichita, and it's funny. I tried to call you the other night when you mentioned about the problems with your phone. I happen to own a small telecommunications consulting firm out here in Kansas.
 
 [02:29:42] Art Bell:  
 Yes.
@@ -3470,7 +3476,7 @@ I think it's more of a matter. My guess is it's more of a matter of competition 
 Not fully,
 
 [02:39:08] Caller 14 (Dave):  
-But well, the telecommunications industries are terribly complicated, like the caller, couple callers back alluded to.
+But well, the telecommunications industries are terribly complicated, like the caller a couple callers back alluded to.
 
 [02:39:16] Art Bell:  
 Well, I hear there's going to be a vote in the House in the next couple weeks about something about local line charges per minute when you're on the internet.
