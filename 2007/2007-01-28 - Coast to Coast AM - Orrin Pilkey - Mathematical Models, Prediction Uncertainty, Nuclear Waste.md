@@ -1253,7 +1253,7 @@ Well, I think that's a really good example of where we stand in our modeling, in
 Oh boy, Bruce in Memphis, you're on with Doctor Pilkey. Good morning.
 
 [02:31:14] Caller 19 (Bruce):  
-Hey Art, welcome back.
+Hey, Art. Welcome back.
 
 [02:31:16] Art Bell:  
 Thank you.
@@ -1325,7 +1325,7 @@ Just what we'd need, just what we'd need. Listen, Dr. Pilkey, it has been a plea
 Thank you for saying that. I really appreciate that, and I really appreciate the opportunity to be on your show, Art.
 
 [02:36:03] Art Bell:  
-All right, my friend. Thank you, and you have a good night. The clock says we've got to go. We've got to go. Good night, Doctor Pilkey.
+All right, my friend. Thank you. And you have a good night. The clock says we've got to go. We've got to go. Good night, Doctor Pilkey.
 
 [02:36:09] Orrin Pilkey:  
 Good night,
