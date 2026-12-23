@@ -485,10 +485,10 @@ That would be fun.
 All right, `unknowncountry.com` is Whitley's website. He told you how to find what you need to find regarding what we talked about tonight. Whitley, thank you.
 
 [00:42:18] Whitley Strieber:  
-When I search. Yeah.
+When I search. Yeah. Good night.
 
-[00:42:18] Art Bell:  
-Good night. We'll be back in a moment. When we do come back, be warned. We're going to be talking about magic, witchcraft. Coming next, Evelyn Paglini.
+[00:42:21] Art Bell:  
+We'll be back in a moment. When we do come back, be warned. We're going to be talking about magic, witchcraft. Coming next, Evelyn Paglini.
 
 [00:43:02] Ross Mitchell (recording):  
 Take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
