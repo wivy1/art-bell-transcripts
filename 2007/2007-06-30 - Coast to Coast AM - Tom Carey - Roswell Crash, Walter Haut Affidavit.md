@@ -1391,7 +1391,7 @@ Yeah,
 I am so dramatically shocked to be kind of even a fringe player on this evening. I can hardly believe my fortune, and I want to thank you all. I have in my possession a clip from the 1890s from a newspaper in Michigan where one of my father's grandfather's employees saw a UFO over a railroad. So I've sort of been a lifelong interest person here. I want to also give you quick information. On my internet, I was able to find out Art McQuiddy. You referenced him earlier, and you didn't know if he was the KSWS or
 
 [02:10:18] Art Bell:  
-Yeah. Apparently, it was the dispatch, right?
+Yeah. Apparently, he was the dispatch, right?
 
 [02:10:20] Caller 9 (Carol):  
 The dispatch. Yes, indeed. Yep, indeed. But I'm very curious and I'm puzzled about the heavy-handed tactics that apparently, according to a lot of documentaries I've seen tactics used verbally, threats, something as melodramatic as actually taking a truncheon is that is that the right word?

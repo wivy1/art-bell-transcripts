@@ -266,7 +266,7 @@ Did she try to eat the cat too?
 No, no. Although given an opportunity, I'm sure it would have been tasty.
 
 [00:34:09] Caller 3:  
-They like to play with the cat. They play pretty rough with them. Another thing I called to just kind of throw at you. I'm a fundamental Baptist, and you, when you start talking about these UFOs and all this supposedly space aliens and all this kind of crap, it's supposed to shake us up and make us wonder about our religion and everything. I sure you already does. It's not supposed to, but it bothers me one bit. I wish they would have total disclosure.
+They like to play with the cat. They play pretty rough with them. Another thing I called to just kind of throw at you. I'm a fundamental Baptist, and you, when you start talking about these UFOs and all this supposedly space aliens and all this kind of crap, it's supposed to shake us up and make us wonder about our religion and everything. I sure you already does. It's not supposed to, but it bothers me one bit. I wish we would have total disclosure.
 
 [00:34:33] Art Bell:  
 Well, that's cool. I'm glad you feel that way, but I must tell you, many of your brethren do not share your view.

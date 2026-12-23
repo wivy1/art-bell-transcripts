@@ -2900,7 +2900,7 @@ Yeah, it was more all over the place.
 Connect to the other, and I really tried, but you know, after a certain point, why you have to say.
 
 [02:46:11] Caller 37 (Ryan):  
-Yeah, let them go. That was good.
+Yeah, let him go. That was good.
 
 [02:46:12] Art Bell:  
 Yeah, that was good. Yeah.
