@@ -57,7 +57,7 @@ All right, very good.
 Here we go.
 
 [00:07:41] Scott Benson (recording):  
-I had a UFO sighting Wednesday afternoon, about 1 p.m. Wednesday, 26 of May, westbound I-90 between Bellevue, approaching Mercer Island. A cylinder, a silvery cylinder, was accelerating in front of my vehicle, fairly close, less than half a mile, maybe a third of a mile, and it appeared about inch and a half long. If you held a ballpoint pen at arm's length, that shaft of the pen, about that width and about inch and a half long. Bright blue sky, high contrast, no tail visible, no wing visible. Obviously, it was not a plane. Could have seen such- any structures, such high contrast and closeness. I let-
+I had a UFO sighting Wednesday afternoon, about 1 p.m. Wednesday, 26 of May, westbound I-90 between Bellevue, approaching Mercer Island. A cylinder, a silvery cylinder, was accelerating in front of my vehicle, fairly close, less than half a mile, maybe a third of a mile, and it appeared about an inch and a half long. If you held a ballpoint pen at arm's length, that shaft of the pen, about that width and about inch and a half long. Bright blue sky, high contrast, no tail visible, no wing visible. Obviously, it was not a plane. Could have seen such- any structures, such high contrast and closeness. I let-
 
 [00:08:22] Peter Davenport:  
 That's what first came in.
@@ -165,7 +165,7 @@ Right.
 There was no fuzziness about it at all. My guess is no more than a quarter mile.
 
 [00:13:24] Art Bell:  
-No more than a quarter mile.
+More than a quarter mile.
 
 [00:13:25] Scott Benson:  
 Yeah, which would mean at that scale, about 66 feet long.
@@ -303,7 +303,7 @@ And tell us all what you saw.
 My pleasure.
 
 [00:19:07] Art Bell:  
-Scott, thanks a million. That's Scott Benson, folks, and Peter Davenport from the National UFO Reporting Center in Seattle. We'll be back in a moment. Well, there you have it. Welcome to the club, Scott, the club that millions of Americans belong to, those who have seen things for which there is no present contemporary explanation. Is it ours? Is it theirs? Either way, from my point of view, it's a big, big story. This is Coast to Coast AM.
+Scott, thanks a million. That's Scott Benson, folks, and Peter Davenport from the National UFO Reporting Center in Seattle will be back in a moment. Well, there you have it. Welcome to the club, Scott, the club that millions of Americans belong to, those who have seen things for which there is no present contemporary explanation. Is it ours? Is it theirs? Either way, from my point of view, it's a big, big story. This is Coast to Coast AM.
 
 [00:20:12] Art Bell:  
 Top of the evening or morning to you wherever you may be, everybody. On a ride we are with Peter Davenport from the National UFO Reporting Center in Seattle, Washington. He's got more for you coming up. Again, I want to mention, at the top of the next hour, or for 30 minutes into the next hour, depending on how you want to look at it, I'm going to tell you why I left the air in October of 1998. I'm going to tell you exactly why because the story has now broken. I told you I would not break the story, but it's out, and so I'm going to go ahead and tell you what I know and what led up to it and all the rest of it. That'll be beginning of the next hour. You know, Peter, if we had more people who would come forward like Scott Benson, maybe the mystery would be over by now.
@@ -402,7 +402,7 @@ Yeah.
 That we thought of, not that at all.
 
 [00:28:54] Peter Davenport:  
-Yep. And I feel I know nothing about those alleged creatures, but I do come down on the side of Dr. Jacobs with regard to the issue of safety. If we're going to err, clearly we should err on the side of caution when it comes to matters regarding our continued existence in this galaxy, and the fact that the government is saying nothing about it, and the press refuses to cover it, good gracious, why are the members of the press are not talking about the gorgeous, gorgeous crop circles that have been appearing in England and in fact around the world since April of this year? They are preoccupied with Monica Lewinsky's lipstick color, and they don't publish a single one of those fascinating crop circles and the excellent work that Colin Andrews and many others are doing in that field.
+Yep. And I feel I know nothing about those alleged creatures, but I do come down on the side of Dr. Jacobs with regard to the issue of safety. If we're going to err, clearly we should err on the side of caution when it comes to matters regarding our continued existence in this galaxy, and the fact that the government is saying nothing about it, and the press refuses to cover it, good gracious, why are the members of the press not talking about the gorgeous, gorgeous crop circles that have been appearing in England and in fact around the world since April of this year? They are preoccupied with Monica Lewinsky's lipstick color, and they don't publish a single one of those fascinating crop circles and the excellent work that Colin Andrews and many others are doing in that field.
 
 [00:29:45] Art Bell:  
 Well, single word: agenda, I think, because of course there have been a couple of programs on television designed obviously to debunk the whole crop circle thing, with people attempting to make crop circles to demonstrate how it's done and faked, and you know it's all a fraud. Well, anybody with five seconds of investigation into this knows there have been crop circles in Great Britain that could not possibly, possibly, have been done with two guys and a board and a chain.
@@ -543,7 +543,7 @@ Uh-huh.
 And what kind of resistance - can you give me any examples? - was offered up, and what happened?
 
 [00:41:27] Ann Druffel:  
-One of the most striking ones is just plain physical struggle, and I have several abductees who have simply jumped out of bed when the creatures have approached them, and either pushed them or told them very, very frantically, you know, "Don't- I can't be bothered tonight. Go away," and they vanish. They vanish. The one who pushed the creature is Morgana Van Klausen, who lives in the San Gabriel Valley, and she had been bothered several times by these creatures that came in the middle of the night. And one day she was just sick and tired of it. One evening, she was sound asleep. The creature appeared at her bedside, and she simply jumped up and pushed it on its chest. And she could feel that it was soft like satin, she said, and it vanished before her eyes. But yes, she was ostensibly awake. She was on her feet. You know.
+One of the most striking ones is just plain physical struggle, and I have several abductees who have simply jumped out of bed when the creatures have approached them, and either pushed them or told them very, very frantically, you know, "Don't- I can't be bothered tonight. Go away," and they vanish. They vanish. The one who pushed the creature is Morgana Van Klausen, who lives in the San Gabriel Valley, and she had been bothered several times by these creatures that came in the middle of the night. And one day she was just sick and tired of it. One evening, she was sound asleep. The creature appeared at her bedside, and she simply jumped up and pushed it on its chest. And she could feel that it was soft like satin, she said, and it vanished before her eyes. But yet she was ostensibly awake. She was on her feet. You know.
 
 [00:42:30] Art Bell:  
 I understand. I have heard from others, Ann, and I wonder if this is common that these creatures are not physically strong by our standards. That many of them, when shoved, sort of- it's as if they're very light or something, and they get shoved around very easily.
@@ -1155,7 +1155,7 @@ I'm writing a book about it.
 Well, it's an awfully interesting conjecture, sir. Ann, with regard to the nature of time and time travel, is this something you have considered?
 
 [01:17:13] Ann Druffel:  
-I've considered it as a theory that some scientists are espousing that UFOs are time machines from the future.
+I've considered it as a theory that some scientists are espousing that UFOs are time machines for the future.
 
 [01:17:22] Art Bell:  
 Sure. Sure.
@@ -1764,7 +1764,7 @@ All right, well, that brings then to mind the following question, Ann, and I thi
 The UFO field is very strange. All sorts of strange things happen. There's a woman called Stella Lansing that has been followed by a psychiatrist who is a UFO researcher for years and years, and she can go out and take a picture of a UFO in a park, hovering over a man's head, and no one sees the UFO, but it comes out on her film. This may be related in some way to that, but Stella Lansing can do this at will, whereas this happened once to you.
 
 [01:49:24] Art Bell:  
-Well, see, that really would suggest that she is projecting this, and when you get into the area of ghosts and poltergeists and that sort of thing, the researchers, the serious researchers, will tell you that young, teenage girls are particularly prone to having these things occur around them. They have raging hormones and raging emotions, and that this kind of intense emotion and energy from a young lady produces these kinds of things around them. Now, why wouldn't that necessarily apply to ufology?
+But see, that would suggest, that really would suggest that she is projecting this, and when you get into the area of ghosts and poltergeists and that sort of thing, the researchers, the serious researchers, will tell you that young, teenage girls are particularly prone to having these things occur around them. They have raging hormones and raging emotions, and that this kind of intense emotion and energy from a young lady produces these kinds of things around them. Now, why wouldn't that necessarily apply to ufology?
 
 [01:50:04] Ann Druffel:  
 Well, it would because there is a strong psychic element in ufology, straight down the line from the physical craft up to the abductors, whatever they are.
