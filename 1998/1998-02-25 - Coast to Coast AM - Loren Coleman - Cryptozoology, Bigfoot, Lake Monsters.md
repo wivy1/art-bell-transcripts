@@ -891,7 +891,7 @@ Yeah, well, I think that these creatures are great artists of camouflage, and it
 All right, east of the Rockies, you're on the air with Loren Coleman. Hi.
 
 [01:03:13] Caller 3:  
-Hi, hi, Doctor Coleman. It's nice to speak to you again, Doctor Coleman. In the '70s, I worked for a research lab, and we used to get wild rhesus monkeys from South Africa to do research on. And my job was to handle the animals, to take them out of the cage for different types of tests and things. And during the courses that I had to take to be an animal handler, I was informed that there are ten times a wild monkey is ten times stronger than a man. Now, one of these monkeys would weigh about twenty-five pounds, and that makes them about a two hundred and fifty pounds strong person. And when I tried taking him out of the cage with double thick leather gloves, it was showed to me by the by a twenty-five pound monkey how very strong they can be.
+Hi, hi, Doctor Coleman. It's nice to speak to you again, Doctor Coleman. In the '70s, I worked for a research lab, and we used to get wild rhesus monkeys from South Africa to do research on. And my job was to handle the animals, to take them out of the cage for different types of tests and things. And during the courses that I had to take to be an animal handler, I was informed that there are ten times a wild monkey is ten times stronger than a man. Now, a lot of these monkeys would weigh about twenty-five pounds, and that makes them about a two hundred and fifty pounds strong person. And when I tried taking him out of the cage with double thick leather gloves, it was showed to me by the by a twenty-five pound monkey how very strong they can be.
 
 [01:04:12] Loren Coleman:  
 Right.
