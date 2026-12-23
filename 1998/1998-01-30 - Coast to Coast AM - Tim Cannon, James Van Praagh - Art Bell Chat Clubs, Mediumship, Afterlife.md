@@ -20,7 +20,7 @@ Kind of bizarre, actually, kind of surreal. Because I had a feeling it would do 
 All right, that's a good place to start. Why?
 
 [00:01:48] James Van Praagh:  
-Well, I think that it speaks to people on all different levels. First of all, I wrote the book very simply, so it doesn't speak over people's oversteep, but over or under, it gets right to them. And it's very simply put. The truth is very simple. I don't confess to know everything in the book. I say exactly what my experiences have been in 14 years of working with spirits and working with mediumship. And I just explain that to people what my experiences have been, I think people see this very real, and it's something that they can touch and relate to. And I've had such great response from people that read the book.
+Well, I think that it speaks to people on all different levels. First of all, I wrote the book very simply, so it doesn't speak over people's oversteep, but over or under, it gets right to them. And it's very simply put. The truth is very simple. I don't confess to know everything in the book. I say exactly what my experiences have been in 14 years of working with spirits and working with mediumship. And I just explain that to people what my experiences have been, I think people see this very real, and it's something that they can touch and relate to. And I've had such great response from people who have read the book.
 
 [00:02:23] Art Bell:  
 There must be some sort of spiritual renaissance going on in America.
@@ -203,10 +203,10 @@ Everything. You feel everything that anybody ever felt from you."
 Yes, exactly. And that's you know, I love that explanation he gives because it is true. And again, I base this upon thousands, thousands of readings that I have done, and you know, heard from spirit when they come back, and hundreds of books that I've read also on the subject from all over the world, because I'm a natural researcher. Many, many times, the spirit will come back, and they'll talk about they a review. They have like when they pass over, and again, they're outside of time when they pass over. There's no such thing as time in the spirit world. It's only relative to the physical world. So I can't say they do it in a day or you know it's different. It's an experience you're experiencing everything, and what happens is you see your life in almost like movies or some people have explained it like a huge television set which is broken down into sections, and you will see how your you affected someone. For instance, let's say you were in a very bad mood one day and you went to the bank and you yelled at the teller. You will feel how that teller felt when you yelled at that person, and then you'll see how the teller got so angry and turned to the coworker and yelled the coworker and upset that person and so forth and so on, and you see how each person felt based upon your one initial word or feeling, and then you have to try to forgive yourself, and that's hell.
 
 [00:15:41] Art Bell:  
-That's exactly where I was going. That sounds like hell to a you know I have hurt people in my life I know that and I can sit here right now and go back through it now I can't know for sure what the other person felt but it scares the hell out of me because I know that I have hurt people we all have we're just not perfect and exactly
+That's exactly where I was going. That sounds like hell to a you know I have hurt people in my life I know that and I can sit here right now and go back through it now I can't know for sure what the other person felt but it scares the hell out of me because I know that I have hurt people we all have we're just not perfect.
 
 [00:16:03] James Van Praagh:  
-Not perfect
+Exactly. We're not perfect.
 
 [00:16:04] Art Bell:  
 To go through that and to imagine that you would have to face up to what they felt that's really terrifying
