@@ -816,7 +816,7 @@ Huh?
 See Lucifer.
 
 [01:07:52] Art Bell:  
-See Lucifer. Well, look. Sad as this is going to be for some of my listeners, there does appear to be cooperation now in the scientific community. In fact, published, I guess. Where big publishing going on about your theory? Only they're not giving you credit. Or what's this all about?
+See Lucifer. Well, look. Sad as this is going to be for some of my listeners, there does appear to be corroboration now in the scientific community. In fact, published, I guess. Where big publishing going on about your theory? Only they're not giving you credit. Or what's this all about?
 
 [01:08:15] Matthew Alper:  
 Well,
