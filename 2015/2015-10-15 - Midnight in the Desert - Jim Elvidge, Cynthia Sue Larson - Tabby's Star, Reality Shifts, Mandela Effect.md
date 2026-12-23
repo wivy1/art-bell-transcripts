@@ -1282,7 +1282,7 @@ This is to me making some sense now of the reality shifting. I'm curious. She's 
 That's right.
 
 [02:01:49] Caller 7 (Jereen):  
-Some kind of emotional attachment is that a necessary thing or is something perhaps just jokingly doing things of you know playful things where things are shifting around us and it's nothing like a
+Some kind of emotional attachment is that a necessary thing or is something perhaps just jokingly doing things of you know playful things where things are shifting around us and it's nothing like a tragic thing?
 
 [02:02:04] Art Bell:  
 You mean like a poltergeist playing with our matrix?
