@@ -380,7 +380,7 @@ You have a good day.
 And you as well. Thank you. You're on the air, Coast to Coast AM with Art Bell. Where are you calling from, please?
 
 [00:30:59] Caller 9 (Tremein):  
-Well, Tremein here calling from Powell River, BC.
+Well, it's Tremein here calling from Powell River, BC.
 
 [00:31:01] Art Bell:  
 Up in British Columbia. And your first name?

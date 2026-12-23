@@ -511,7 +511,7 @@ We sure do.
 But one thing's for sure: something's going on tonight.
 
 [00:45:21] Peter Davenport:  
-Yeah, that certainly appears to be the case from our vantage point, and it is. It's not just tonight. From my perspective, it appears to be a continuation of what's been going on for the last ten days or two weeks, approximately. Daytime sightings. Of course, I played the tape from Vancouver today, two o'clock today. The sighting over Westborough, Massachusetts. We've been getting sightings all day reported to us all day long. Of course, we have yet to receive the written reports on these. The written report can change a lot of things, but it is clear that there are a lot of strange events that are being seen allegedly by people and reported to us.
+Yeah, that certainly appears to be the case from our vantage point, and it is. It's not just tonight. From my perspective, Art, it appears to be a continuation of what's been going on for the last ten days or two weeks, approximately. Daytime sightings. Of course, I played the tape from Vancouver today, two o'clock today. The sighting over Westborough, Massachusetts. We've been getting sightings all day reported to us all day long. Of course, we have yet to receive the written reports on these. The written report can change a lot of things, but it is clear that there are a lot of strange events that are being seen allegedly by people and reported to us.
 
 [00:46:04] Art Bell:  
 All right. Well, one more time with your reporting number, please, and then-
@@ -1312,7 +1312,7 @@ Where my whole body and mind goes to where I'm looking, and when I'm like in a s
 Well, actually, that's really easy to answer. In part of the prelude to actual sleep, or to the processes of the body going to sleep, there is a disconnect that occurs where you mentally are wide awake and functioning, but you're disconnected in a sense physically from the rest of your body, and it translates into a form of paralysis where you think you'd like to move your arm, but it won't move, and that sort of thing. And that's a very normal occurrence, and it occurs with everyone who can retain consciousness long enough as they're going to sleep, or retain consciousness early enough when they're waking up to notice.
 
 [01:54:35] Art Bell:  
-Joe, we've done extensive talking on this program about out-of-body experiences, the Monroe Institute, and on and on and on and on, a lot of guests on the subject. I've got kind of a funny story. For a few years now, as we've discussed all of this, I've come to that state where I've been paralyzed, even heard the buzzing, and frankly, I'm such a control freak that it made me nauseated, and I yank myself out of it every single time. I could no more let that go than the man in the moon. I can't lose that kind of control, and so I've never been able to allow myself to go from that point and actually have an OBE. But I was recently in Paris, and I was lying in bed with my wife, and without any warning, without any paralysis, without any precursor of any sort, I shot up at an indescribable velocity out of my body and above the city of Paris in some kind of space. All I've been able to do is describe it as the greatest feeling of ecstasy that I have ever felt. So great, there are not words to describe it. It shocked me so badly, I snapped right back and I woke my wife up and I started telling her about it, and it's never happened before. I can't say it won't ever happen again, but it's nothing I willed to occur, knew was occurring or had any warning about. Boom! It just happened. Now I was completely out of my current- I do a radio show every day. Very structured life. I was on vacation in Paris. Total change. That's when it happened.
+Joe, we've done extensive talking on this program about out-of-body experiences, the Monroe Institute, and on and on and on and on, a lot of guests on the subject. I've got kind of a funny story. For a few years now, as we've discussed all of this, I've come to that state where I've been paralyzed, even heard the buzzing, and frankly, I'm such a control freak that it made me nauseated, and I yank myself out of it every single time. I could no more let that go than the man in the moon. I can't lose that kind of control, and so I've never been able to allow myself to go from that point and actually have an OBE. But I was recently in Paris, Joe, and I was lying in bed with my wife, and without any warning, without any paralysis, without any precursor of any sort, I shot up at an indescribable velocity out of my body and above the city of Paris in some kind of space. All I've been able to do is describe it as the greatest feeling of ecstasy that I have ever felt. So great, there are not words to describe it. It shocked me so badly, I snapped right back and I woke my wife up and I started telling her about it, and it's never happened before. I can't say it won't ever happen again, but it's nothing I willed to occur, knew was occurring or had any warning about. Boom! It just happened. Now I was completely out of my current- I do a radio show every day. Very structured life. I was on vacation in Paris. Total change. That's when it happened.
 
 [01:56:38] Joseph McMoneagle:  
 Well, in fact, probably 90% of the OBEs are spontaneous with people.
@@ -1333,7 +1333,7 @@ The day's activities, or all of the above.
 Yes.
 
 [01:57:01] Joseph McMoneagle:  
-Right. You were probably not in as much control as you are normally. I imagine during the radio show you're very structured about your time.
+Right. You were probably not in as much control as you are normally. I imagine doing the radio show, you're very structured about your time.
 
 [01:57:11] Art Bell:  
 I am.
@@ -1762,7 +1762,7 @@ Yeah, that's what I'm wondering about.
 We have a serious, serious problem socially, in that over the past 50 years we have essentially developed a whole new managerial level within government, without - where people make decisions based on computer runs and whether or not the right column's filled in, and they don't. They no longer make those decisions based on intuitive gut feeling or instinct, and as a result of that, when these people are forced to make some very major decisions because of a lack of automation, they may be making the wrong ones, and that's going to have a great deal of impact across the board.
 
 [02:34:23] Art Bell:  
-I'm afraid I agree with that as well, caller. You have something else?
+I'm afraid I agree with that as well, caller. You had something else?
 
 [02:34:28] Caller 15 (Roger):  
 Well, WWTN Talk Radio, Jon Grayson-
