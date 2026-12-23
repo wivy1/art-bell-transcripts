@@ -62,7 +62,7 @@ Morning. I was just curious. Now I get the impression from your response to the 
 Oh, I'm sure that's true. I mean, everybody that isn't that what makes life interesting? You know, I'm for example, I'm one of those who thinks that all this President Bush ordered the planes to fly into our buildings stuff is baloney. George, I think, has another view of it, and we differ on many things. But you know, that's what it's all about. I mean, we all have different views.
 
 [00:25:47] Caller 2:  
-My question relates to something that George mentioned. I would have preferred to ask him this question, but it has to do with the mobile phones or cell phones. And there was something that he read, and then he posted it on the website, the Coast website, next day. And I checked it out, and most of the things didn't work or didn't work well. And I was just curious.
+My question relates to something that George mentioned. I would have preferred to ask him this question, but it has to do with the mobile phones or cell phones. And there was something that he read, and then he posted it on the website, the Coast website, the next day. And I checked it out, and most of the things didn't work or didn't work well. And I was just curious.
 
 [00:26:11] Art Bell:  
 First of all, I was the one who read that. Not George.
@@ -1040,7 +1040,7 @@ The one I bought. But A, my wife doesn't want a maid. B, then she wouldn't have 
 Unreal. Yeah, I know. There's, what, about like 50,000 to 100,000 Americans that are living in the Philippines that are retired.
 
 [02:06:14] Art Bell:  
-You know, that's interesting. I don't know what the number is, but there are quite a few of us.
+You know, it's interesting. I don't know what the number is, but there are quite a few of us.
 
 [02:06:18] Caller 20:  
 Unreal. I can't blame them though for those kind of prices.
