@@ -3281,7 +3281,7 @@ We missed you.
 Thank you.
 
 [02:59:38] Caller 20 (Rich):  
-And Kathleen, I was raised a Catholic. Although I don't no longer attend the Catholic Church, I am still a Christian. Earlier, you were talking about the making images speak and such. I think in the Bible, the Book of Exodus works where it speaks of not making any graven images or any likeness of anything in heaven above or the earth beneath, I think that's probably the reason that was written.
+And Kathleen, I was raised a Catholic. Although I don't no longer attend the Catholic Church, I am still a Christian. Earlier, you was talking about the making images speak and such. I think in the Bible, the Book of Exodus works where it speaks of not making any graven images or any likeness of anything in heaven above or the earth beneath, I think that's probably the reason that was written.
 
 [03:00:11] Kathleen A. Keating:  
 Well, well, it could be in the long run. But do you keep pictures of your family up? I think a lot of people that are in the Catholic faith, anyway, or in Christian faith, put pictures of Jesus up. I mean, they feel that they're part of His family, and I don't think it's idolatry. But I think it-it certainly, with the end times, lots of strange things will be happening.

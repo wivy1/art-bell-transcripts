@@ -742,7 +742,7 @@ Can I ask you a question, Richard?
 Of course.
 
 [00:51:03] Art Bell:  
-If this was a city on Mars, and you know, I think clearly, even I can conceive that's what it was. When was it a city?
+If this was a city on Mars, and you know, I think clearly, even I can concede that's what it was. When was it a city?
 
 [00:51:13] Richard C. Hoagland:  
 What a heck of a good question. That's why we have to go back. Our alignment data, the geometry that I've been talking about for years. If you stand in the center of the pyramid complex, which is off the frame to the left there, and you look across the face to that linear feature on the other side called the cliff, there is a solstice alignment. We're going to talk a bit about the solstices later on tonight, and that alignment says that that thing, whatever was done there, was done in the order of half a million to 300,000 years ago. It was not yesterday. And you know, when I initially proposed that,
