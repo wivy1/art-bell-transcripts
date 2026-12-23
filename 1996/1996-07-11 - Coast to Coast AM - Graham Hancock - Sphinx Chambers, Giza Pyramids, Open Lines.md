@@ -2343,7 +2343,13 @@ The one that was choking.
 Yeah.
 
 [03:09:53] Art Bell:  
-I would guess the answer was yes. You're right. I didn't ask him, but it apparently did not have a bad outcome, or he would have told us.
+I would guess the answer was yes.
+
+[03:09:55] Caller 34:  
+You're right.
+
+[03:09:55] Art Bell:  
+I didn't ask him, but it apparently did not have a bad outcome, or he would have told us.
 
 [03:10:00] Caller 34:  
 Well,
@@ -2541,7 +2547,10 @@ Maybe.
 The definite maybe.
 
 [03:15:19] Art Bell:  
-A definite maybe. A definite maybe.
+A definite maybe.
+
+[03:15:20] Caller 35 (Joe):  
+A definite maybe.
 
 [03:15:21] Caller 35 (Joe):  
 Well, okay. All right. Is there? Do you have a satellite dish station I can pick up after five a.m.
@@ -2816,10 +2825,10 @@ Jeez. Goodbye.
 Have a good one.
 
 [03:20:52] Art Bell:  
-Yeah, we'll see you later. It's going to be a big fight, I'm sure, in the house. Well, maybe the big fight's over, and the big vote is about to occur. On the first-time caller line, you're on the air. Hello.
+Yeah, we'll see you later. It's going to be a big fight, I'm sure, in the house. Well, maybe the big fight's over, and the big vote is about to occur. On the first-time caller line, you're on the air.
 
 [03:21:02] Caller 40:  
-Hello, Art. How are you this morning?
+Hello. Hello, Art. How are you this morning?
 
 [03:21:03] Art Bell:  
 I'm just fine.
