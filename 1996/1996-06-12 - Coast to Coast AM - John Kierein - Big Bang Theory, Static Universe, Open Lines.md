@@ -31,7 +31,10 @@ Oh well, I've worked in physics or physics-related areas of aerospace for about 
 And that is indeed your present field of employment, actually.
 
 [00:08:36] John Kierein:  
-Oh yeah, right.
+Oh yeah.
+
+[00:08:36] Art Bell:  
+Right.
 
 [00:08:38] Art Bell:  
 All right. I'm trying to make sense. You know, your fax was very interesting, but a lot of people out there are gonna, their eyes are gonna glaze over, and they're not gonna understand exactly what you mean.
@@ -483,10 +486,10 @@ I think that might be right, John.
 Possible. Maybe they were picking up some, using that to capture some of these energetic electrons that are getting heavier and heavier as they are, and tapping some of that energy that stored in them. That would be a fun thing to think about if you want to talk about speculation.
 
 [01:01:29] Art Bell:  
-Yes, indeed. All right. I appreciate the answer. Thank you. East of the Rockies, you're on the air with John Kierein. Hi.
+Yes, indeed. All right. I appreciate the answer. Thank you. East of the Rockies, you're on the air with John Kierein.
 
 [01:01:36] Caller 5 (Kurt):  
-Yeah. Hi. This is Kurt calling from Edina, Minnesota.
+Hi. Yeah. Hi. This is Kurt calling from Edina, Minnesota.
 
 [01:01:39] Art Bell:  
 Yes, Kurt.
@@ -770,7 +773,13 @@ Yes.
 Okay. I've heard a theory that electrons are being spontaneously produced all through the universe through whatever wall or dimension I don't know, and I'm wondering has he ever heard of that theory and I've never heard anybody expound upon it.
 
 [01:24:13] Art Bell:  
-All right, where are you, sir? Memphis, Tennessee. Have you heard anything like that, John?
+All right, where are you, sir?
+
+[01:24:15] Caller 13:  
+Memphis, Tennessee.
+
+[01:24:16] Art Bell:  
+Have you heard anything like that, John?
 
 [01:24:18] John Kierein:  
 Well, that's basically the the Hoyle theory that he was talking about, the so called steady state theory, where in order to keep the density of the universe constant, he just created the idea that mass would be created from out of nothing and just pop into the universe as as the universe was expanding. Now, of course, I don't believe that the universe is expanding, and so I don't need that mechanism to to occur. But that is indeed a a theory that was widely held and published for many years, and although not always accepted, certainly Fred Hoyle is a is a well respected scientist.
@@ -1971,8 +1980,11 @@ But what happened is you may have heard the story. The you know after he said he
 [02:31:38] Caller 31:  
 They're Having a feast.
 
+[02:31:40] Caller 31:  
+So he couldn't.
+
 [02:31:40] Art Bell:  
-So he couldn't. Yeah, that's right. So he couldn't very well go back on it.
+Yeah, that's right. So he couldn't very well go back on it.
 
 [02:31:44] Caller 31:  
 So, do you think that the desert can become farmland then?
