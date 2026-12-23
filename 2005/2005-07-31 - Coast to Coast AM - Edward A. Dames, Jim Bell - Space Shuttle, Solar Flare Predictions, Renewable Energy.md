@@ -2585,7 +2585,7 @@ A case study.
 So nuts and bolts.
 
 [02:30:45] Art Bell:  
-It- good enough, buddy. Thank you for being here. I really appreciate it. Good luck with all you do.
+It- good enough. Buddy, thank you for being here. I really appreciate it. Good luck with all you do.
 
 [02:30:51] Jim Bell:  
 And thank you so much for this wonderful opportunity.
