@@ -304,10 +304,10 @@ No, it does not
 Tell you to be ready.
 
 [00:36:57] Art Bell:  
-All right. Well, listen, Tiffany. It
+All right. Well, listen, Tiffany.
 
 [00:37:01] Caller 8 (Tiffany):  
-Just it kind of scares me. I guess
+It just, it kind of scares me, I guess.
 
 [00:37:03] Art Bell:  
 Get get ready. All right.
