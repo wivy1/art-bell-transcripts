@@ -1408,7 +1408,7 @@ I haven't made up my mind yet.
 No.
 
 [01:45:21] Art Bell:  
-All right, listen, January or December 31st of this year, Dr. Hoagland and others are going to replace the gold capstone on the Great Pyramid.
+All right, listen, January or December 31st of this year, Dr. Hawass and others are going to replace the gold capstone on the Great Pyramid.
 
 [01:45:37] Dannion Brinkley:  
 Absolutely.
