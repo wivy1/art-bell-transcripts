@@ -621,7 +621,7 @@ Okay. So the thing is that one has to be careful about that sort of thing, and s
 Well, but according to what I, if I've been listening correctly, not much that you would go back and do would affect the present universe's timeline, would it?
 
 [01:35:01] Ronald Mallett:  
-Well, see, that's what I was getting at. In other words, if you think of time travel and think of the notion of that all you have is the present moment, then that means you really can't have the possibility of affecting the future. Now it sounds weird in the sense that you know, what happened to that future out there? Did it just simply disappear? Perhaps. In other words, there may not be a parallel universe. You may, in fact, since all you're dealing with is here and now, you may, in fact, be changing and creating a whole new future. And there is no other future except for the future that you have evolved from, from this particular point. Not a parallel one, but a new one.
+Well, see, that's what I was getting at. In other words, if you think of time travel and think of the notion of that all you have is the present moment, then that means you really can have the possibility of affecting the future. Now it sounds weird in the sense that you know, what happened to that future out there? Did it just simply disappear? Perhaps. In other words, there may not be a parallel universe. You may, in fact, since all you're dealing with is here and now, you may, in fact, be changing and creating a whole new future. And there is no other future except for the future that you have evolved from, from this particular point. Not a parallel one, but a new one.
 
 [01:35:44] Art Bell:  
 So it all depends on whether this parallel universe theory is correct or not.
