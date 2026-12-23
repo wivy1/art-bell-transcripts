@@ -1010,7 +1010,7 @@ Yes, in a real sense, I like that analogy. But they're talking about an explosio
 Okay, what do you think? Once you get out to 15 billion years, what do you think would be beyond that?
 
 [02:14:20] Tom Van Flandern:  
-Well, in the Big Bang theory, the higher the redshift, the closer you're getting to the Big Bang. But in other theories, the higher the redshift, the more distant you are looking in the universe. Yes. In a possibly infinite universe, so how far away you're looking depends upon which theory you're using. We can't tell absolute distance. We can only use a theory. To infer the distance.
+Well, in the Big Bang theory, the higher the redshift, the closer you're getting to the Big Bang. But in other theories, the higher the redshift, the more distant you are looking in the universe. Yes. In a possibly infinite universe, so how far away you're looking depends upon which theory you're using. We can't tell absolute distance. We can only use a theory.
 
 [02:14:46] Art Bell:  
 Okay. There are those who would think there would be then infinity as one possibility, and another would be that if you could look back far enough, be again looking at yourself. In other words, that it's one large circle.
@@ -1154,7 +1154,7 @@ Yes, it's one-tenth of the mass of the Earth.
 All right, so there would have been then, by definition, a lot of gravity on that planet. Bigger planet, more gravity. Is that true?
 
 [02:25:40] Tom Van Flandern:  
-Well, not necessarily. It's true that more mass would mean more gravity. But if it were a larger in radius, the surface gravity, because it's further from the center, might actually wind up being less.
+It's true that more mass would mean more gravity. But if it were a larger in radius, the surface gravity, because it's further from the center, might actually wind up being less.
 
 [02:25:55] Art Bell:  
 Really? Oh well, then that destroys my challenge because I would have said, "How would you get humanoid-looking creatures with, say, double the gravity?" But you're saying that that wasn't the case. All right, caller. Anything else?
@@ -1166,13 +1166,7 @@ Yeah, I have a suggestion. I love the theory that of the planet the parent plane
 Oh, that's now. Wait a minute now. Okay, that is mythical.
 
 [02:27:10] Caller 4 (Darren):  
-That's what I'm saying. But what if the thought of the face on the moon isn't meant for our moon, but the face of the moon
-
-[02:27:21] Art Bell:  
-Oh!
-
-[02:27:22] Caller 4 (Darren):  
-of the planetary there?
+That's what I'm saying. But what if the thought of the face on the moon isn't of the planetary there?
 
 [02:27:22] Art Bell:  
 In other words, in other words, how an old myth was derived.
@@ -1187,13 +1181,7 @@ You mean kind of like the story of the ark?
 I'm not sure how you mean that.
 
 [02:27:38] Art Bell:  
-Well, in other words, as Mars or as rather the parent planet was preparing to blow up, in effect, there would have been
-
-[02:27:48] Caller 4 (Darren):  
-Yeah, yeah, yeah.
-
-[02:27:49] Art Bell:  
-there would have been an ark to bring two of everything along, seed a new planet.
+Well, in other words, as Mars or as rather the parent planet was preparing to blow up, to bring everything on, seed a new planet.
 
 [02:27:52] Caller 4 (Darren):  
 Right. They knew their own planet was demise was coming, and so they sent yes a start here and built on their own moon, a face with answers to our own origins.
@@ -1225,11 +1213,8 @@ All right, I'm sorry. I have a rather thought-provoking question to ask. I'd lik
 [02:29:23] Tom Van Flandern:  
 The answer to that is yes. But of course, you'd have to be 65 million light years away in order to look back 65 million years, because that's how far light would travel in that amount of time.
 
-[02:29:41] Art Bell:  
-And you'd have to have a very good telescope.
-
 [02:29:42] Tom Van Flandern:  
-Yeah. And in fact, with our technology, as best we know it, the answer would be no. Because by the time light had traveled that distance, you wouldn't have enough resolving power left to be able to see anything as small as dinosaurs, or even or the Earth, for that matter. But perhaps a very advanced species could solve that problem in some way.
+And in fact, with our technology, as best we know it, the answer would be no. Because by the time light had traveled that distance, you wouldn't have enough resolving power left to be able to see anything as small as dinosaurs, or even or the Earth, for that matter. But perhaps a very advanced species could solve that problem in some way.
 
 [02:30:06] Caller 5:  
 What is your belief about time?
@@ -1311,7 +1296,7 @@ There is the possibility of such a thing again. Either this year, 1998 in Novemb
 Should something of that magnitude occur, would the world's communication at jeopardy?
 
 [02:38:58] Tom Van Flandern:  
-I'd have to say yes. Even though these are very very small meteorites, that produce these intense storms, there are so many of them and they're moving so fast that they can damage satellites. And I would say some of the unshielded satellites have a certainly a higher, much higher than normal probability of suffering some damage during a storm that intense.
+I'd have to say yes. Even though these are very very small meteorites, there are so many of them and they're moving so fast that they can damage satellites. And I would say some of the unshielded satellites have a certainly a higher, much higher than normal probability of suffering some damage during a storm that intense.
 
 [02:39:27] Art Bell:  
 I depend very heavily on satellites to be here. Actually, several of them. And if any one of them were to go Ku band or C band, I would be I'd be gone.
