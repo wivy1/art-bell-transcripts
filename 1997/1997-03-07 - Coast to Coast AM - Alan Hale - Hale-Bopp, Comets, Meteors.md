@@ -610,10 +610,10 @@ Well, maybe it's a little like the virgins tossed into the volcano business. Vol
 Right.
 
 [00:48:13] Art Bell:  
-Same theory. Yeah.
+Same theory.
 
 [00:48:15] Alan Hale:  
-I mean, I've had somebody point out to me, kind of tongue in cheek, you know, comets are associated with the death of rulers. Sometimes that's always been one of the things that comets are supposed to foretell. Hale-Bopp is in the sky. Deng Xiaoping just died.
+Yeah. I mean, I've had somebody point out to me, kind of tongue in cheek, you know, comets are associated with the death of rulers. Sometimes that's always been one of the things that comets are supposed to foretell. Hale-Bopp is in the sky. Deng Xiaoping just died.
 
 [00:48:27] Art Bell:  
 Yes, he did.
