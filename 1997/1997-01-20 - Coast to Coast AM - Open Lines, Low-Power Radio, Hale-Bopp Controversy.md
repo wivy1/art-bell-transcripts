@@ -1893,10 +1893,10 @@ I have clocks coming out of my ears.
 It's fun, isn't it? It's just amazing to sit there and look at these things and how they can keep track of time, and it's a mechanical invention that man came up with.
 
 [01:48:30] Art Bell:  
-Well, I have actually. Now that you've raised it, thank you. A question for the entire audience. Of my mighty collection of clocks, I have a number of them that are operated by you know like AA batteries or you know they're operated by batteries, and every now and then I have a failure, in the sense that it will lose up to half an hour. All of a sudden it will stop working. Now the only reason that I'm mentioning this to you is because all the clocks that are operated by batteries are affected in exactly the same way. In my home, it is a real oddity. It is as though I mean how can that be? These are independent power sources. Unless it's some sort of radiation, that's what I thought about. You know I'm a ham operator, and maybe some sort of radiation is affecting the electronic mechanism. That's possible, but it's happened on days when I have not been transmitting on short wave or anything else. And so I wonder if anybody out there has had a similar difficulty: battery-operated clocks suddenly failing for similar periods of time at exactly the same time. Just a question. First-time caller line. You're on the air. Hi.
+Well, I have actually. Now that you've raised it, thank you. A question for the entire audience. Of my mighty collection of clocks, I have a number of them that are operated by you know like AA batteries or you know they're operated by batteries, and every now and then I have a failure, in the sense that it will lose up to half an hour. All of a sudden it will stop working. Now the only reason that I'm mentioning this to you is because all the clocks that are operated by batteries are affected in exactly the same way. In my home, it is a real oddity. It is as though I mean how can that be? These are independent power sources. Unless it's some sort of radiation, that's what I thought about. You know I'm a ham operator, and maybe some sort of radiation is affecting the electronic mechanism. That's possible, but it's happened on days when I have not been transmitting on short wave or anything else. And so I wonder if anybody out there has had a similar difficulty: battery-operated clocks suddenly failing for similar periods of time at exactly the same time. Just a question. First-time caller line. You're on the air.
 
 [01:50:01] Caller 26 (Jeff):  
-Hi, Art. This is Jeff in Tri-City, Oregon.
+Hi. Hi, Art. This is Jeff in Tri-City, Oregon.
 
 [01:50:03] Art Bell:  
 Yes, sir.
@@ -2396,10 +2396,10 @@ Well, on the 30th of this month, we're going to be doing that. Major Dames is my
 I see. I'll look forward to that program, Art.
 
 [02:05:06] Art Bell:  
-I'm sure many will. All right, sir. Thank you. Oh, I'm sure there's going to be a lot of people. That is going to be very, very interesting. West of the Rockies, you're on the air. Hi.
+I'm sure many will. All right, sir. Thank you. Oh, I'm sure there's going to be a lot of people. That is going to be very, very interesting. West of the Rockies, you're on the air.
 
 [02:05:18] Caller 34:  
-Hi, Art. Ender here from San Francisco. I beg you to tell me what is the music you play every day at the beginning of the show.
+Hi. Hi, Art. Ender here from San Francisco. I beg you to tell me what is the music you play every day at the beginning of the show.
 
 [02:05:24] Art Bell:  
 It's called Midnight Express. It is from a movie of the same name.
@@ -2552,10 +2552,10 @@ All right, well, we're happy to hear it, and we thank the AudioNet people in Dal
 You bet. And hey, don't forget the United States is still the best country in the world, even though I may not like policies and some of the living conditions there. As far as freedom, it is a free, a very free place, I think.
 
 [02:11:35] Art Bell:  
-You better believe it. Thank you very much. You better believe it. You do a little traveling and you find that out. The years I spent in the Orient were very strange years indeed. First in the Air Force, then as a civilian. And you really do reach a kind of a breaking point. And I thought this over very, very carefully, and I knew that if I didn't come back pretty soon, despite the reacclimation problems I was going to have, that I would never come back. It was that close. You know, I was beginning. They use the term going native. Well, you do, and you get so used to the way things are there. When I first came back to the United States, I, I wanted to leave. I wanted to leave. I missed Okinawa. It was home. I said, boy, I did a dumb thing. I never should have left. And it took a while. And I was right. You know, if I had stayed there very much longer, I would have completely gone native, and that would have been that. I'd still be there right now. That was kind of nice to hear from Okinawa. All right, back to it we go. East of the Rockies, you're on the air. Hi.
+You better believe it. Thank you very much. You better believe it. You do a little traveling and you find that out. The years I spent in the Orient were very strange years indeed. First in the Air Force, then as a civilian. And you really do reach a kind of a breaking point. And I thought this over very, very carefully, and I knew that if I didn't come back pretty soon, despite the reacclimation problems I was going to have, that I would never come back. It was that close. You know, I was beginning. They use the term going native. Well, you do, and you get so used to the way things are there. When I first came back to the United States, I, I wanted to leave. I wanted to leave. I missed Okinawa. It was home. I said, boy, I did a dumb thing. I never should have left. And it took a while. And I was right. You know, if I had stayed there very much longer, I would have completely gone native, and that would have been that. I'd still be there right now. That was kind of nice to hear from Okinawa. All right, back to it we go. East of the Rockies, you're on the air.
 
 [02:12:48] Caller 37 (Don):  
-Good morning, Art. This is Don from Westmore. How you doing?
+Hi. Good morning, Art. This is Don from Westmore. How you doing?
 
 [02:12:50] Art Bell:  
 Ah, just fine.
@@ -4399,10 +4399,10 @@ Listen, I'm running out of time here.
 Okay, they brought the alphabet, Dogronieries. They may be the Phoenicians. In fact, may even have been down in Egypt.
 
 [03:26:38] Art Bell:  
-All right, look, I gotta go. I gotta go. I gotta go. Thank you very much. You'll have to continue the tribe story later. First time caller line, you're on the air. Hello.
+All right, look, I gotta go. I gotta go. I gotta go. Thank you very much. You'll have to continue the tribe story later. First time caller line, you're on the air.
 
 [03:26:48] Caller 63 (Henry):  
-Hi, this is Henry calling from Hawaii.
+Hello. Hi, this is Henry calling from Hawaii.
 
 [03:26:51] Art Bell:  
 Hello, Henry.

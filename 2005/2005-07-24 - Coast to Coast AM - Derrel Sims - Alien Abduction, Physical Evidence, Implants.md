@@ -287,7 +287,7 @@ All right, do me a favor. A lot of people are going to be going, "Oh, come on!" 
 Okay, but about the cats, you'll want to keep them away because they'll learn to associate the spraying.
 
 [00:32:40] Art Bell:  
-You think? They would eat Tower. I mean, in a second, in a New York or Nevada second, that'd be that. So thank you very much, and I'll look forward to getting an email from you and or any of the rest of you. By the way, I'm `artbell@aol.com` or `artbell@mindspring.com`. Now, as for him squarely. This bird does seem to enjoy the mealie worms, so it's going to be hard, would be hard, very hard to break it of that. Really likes the mealie worms, and we do have to go by what it seems to like, you know. And anyway, it's been quite a job, mainly taken on by Ramona, and she's been up there like six times, eight times a day feeding it a lot of times a day. East of the Rockies, you're on the air. Hi.
+You think? They would eat a tower. I mean, in a second, in a New York or Nevada second, that'd be that. So thank you very much, and I'll look forward to getting an email from you and or any of the rest of you. By the way, I'm `artbell@aol.com` or `artbell@mindspring.com`. Now, as for him squarely. This bird does seem to enjoy the mealie worms, so it's going to be hard, would be hard, very hard to break it of that. Really likes the mealie worms, and we do have to go by what it seems to like, you know. And anyway, it's been quite a job, mainly taken on by Ramona, and she's been up there like six times, eight times a day feeding it a lot of times a day. East of the Rockies, you're on the air. Hi.
 
 [00:33:26] Caller 4 (Captain Spike Mike):  
 Art Bell.
