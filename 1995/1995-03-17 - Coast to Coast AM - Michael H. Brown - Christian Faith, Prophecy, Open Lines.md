@@ -999,7 +999,7 @@ And the question I have for you, Michael, is these apparitions of the Virgin Mar
 All right.
 
 [01:34:34] Michael H. Brown:  
-Well, it's a very good question, and I have to say that. And back, I think in Exodus and Deuteronomy, we were told about sorcery and enchanters and so forth. Necromancy is is communicating with the dead. We should not consort with mediums and people who allow spirits to talk through them.
+Well, it's a very good question, and I have to say that. And back, I think in Exodus and Deuteronomy, when we were told about sorcery and enchanters and so forth. Necromancy is is communicating with the dead. We should not consort with mediums and people who allow spirits to talk through them.
 
 But I think you have to draw a distinction between occultic communication with the dead and holy mysticism. You look at Christ. Christ in his Transfiguration spoke to the dead. He was still a in human form when he spoke to, when he spoke to Moses and Elijah. He had apparitions of Moses and Elijah, along with a couple of his disciples. So there is a precedent for it, and I think that these appearances of the Virgin Mary are are quite distinct from that type of occultism.
 

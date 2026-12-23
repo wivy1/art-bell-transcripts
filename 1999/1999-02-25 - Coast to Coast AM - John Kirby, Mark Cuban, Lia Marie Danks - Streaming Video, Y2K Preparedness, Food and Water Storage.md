@@ -697,7 +697,7 @@ And they lump everybody into that label, and you know, the churches for years ha
 They are.
 
 [00:47:11] Lia Marie Danks:  
-I just heard this yesterday from a Mormon, and I studied with him actually recently because I figured I had a lot to learn, and turns out they're real experts at it. And if anyone has a friend who's a Mormon, go talk to them because they have experience in putting up for hard times. Because you never know when you're going to lose your job. There's going to be a flood. Something could happen.
+I just heard this yesterday from a Mormon, and I studied with them actually recently because I figured I had a lot to learn, and turns out they're real experts at it. And if anyone has a friend who's a Mormon, go talk to them because they have experience in putting up for hard times. Because you never know when you're going to lose your job. There's going to be a flood. Something could happen.
 
 [00:47:32] Art Bell:  
 So, in other words, a lot of the preparations that we might discuss tonight, a lot of the preparations, Lia, would do you well no matter what happens to you in life. If Y2K comes to a bunch of nothing,
@@ -988,7 +988,7 @@ In all likelihood, it's jammed and you might be on your own.
 Exactly.
 
 [00:57:51] Art Bell:  
-So we'll talk a little bit about what you might do if you do get sick. And there's a lot out there with special problems. In fact, I've a report I'm going to read here in a moment on the pharmaceutical companies. I'm Art Bell. Lia Danks is my guest. We'll be right back.
+So we'll talk a little bit about what you might do if you do get sick. And there's a lot out there with special problems. In fact, I've got a report I'm going to read here in a moment on the pharmaceutical companies. I'm Art Bell. Lia Danks is my guest. We'll be right back.
 
 [00:58:54] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
@@ -1917,7 +1917,7 @@ Yeah.
 Oh, Tina.
 
 [01:42:39] Caller 6 (Tina):  
-We've been hearing lately that Alaska is pretty much done with their stuff, and they're supposed to start their testing in June, but anyway, a few of my comments was my husband found this Y2K in November of '97, right after my sister bought me a brand new Gateway 2000 for Christmas. Once we found that, we started doing a little more looking, and I turned around and sold my Gateway for close to the price I paid for it, and we started getting prepared back then. And so, a comment on that medical
+We've been hearing lately that Alaska is pretty much done with their stuff, and they're supposed to start their testing in June, but anyway, a few of my comments was my husband found this Y2K in November of '97, right after my sister bought me a brand new Gateway 2000 for Christmas. Once we found that, we started to do a little more looking, and I turned around and sold my Gateway for close to the price I paid for it, and we started getting prepared back then. And so, a comment on that medical
 
 [01:43:20] Art Bell:  
 Yes, yes,
@@ -2319,7 +2319,7 @@ Not necessarily.
 Yeah, there's no comment necessary.
 
 [02:00:35] Art Bell:  
-I probably yeah I probably wouldn't even comment on the thing myself. I don't know what to say except in such a situation, if it was required, I wouldn't sleep. Get my drift there, Anonymous? In other words, there's more than one person here, and they're well qualified. Long ago, my wife and I got concealed weapon permits, and you have to go through, of course, a very rigorous course. Get my drift, anonymous. So nobody, God help us, Lia, if it comes to that. Just that's all I'll say is God help us.
+I probably yeah I probably wouldn't even comment on the thing myself. I don't know what to say except in such a situation, if it was required, I wouldn't sleep. Get my drift? They're anonymous. In other words, there's more than one person here, and they're well qualified. Long ago, my wife and I got concealed weapon permits, and you have to go through, of course, a very rigorous course. Get my drift, anonymous. So nobody, God help us, Lia, if it comes to that. Just that's all I'll say is God help us.
 
 [02:01:17] Lia Marie Danks:  
 Well, I think the only real answer that we have to something like that is to talk about it ahead of time to organize
@@ -2670,7 +2670,7 @@ Yes, I will post parts of it, at least a summary of it, on my update site.
 All right. First-time caller line, you're on the air with Lia Danks and Art Bell. Hi.
 
 [02:15:12] Caller 12 (Joe):  
-Hi, Art. How you doing? This is Joe. I'm calling from the Pacific Northwest, and I wanted to let you know that your feelings about the Y2K are right on. I'm in the security business, and I'm in the business of transporting securities by armored car.
+Hi, Art. How are you doing? This is Joe. I'm calling from the Pacific Northwest, and I wanted to let you know that your feelings about the Y2K are right on. I'm in the security business, and I'm in the business of transporting securities by armored car.
 
 [02:15:33] Art Bell:  
 Oh, yes. Interesting.
@@ -3060,7 +3060,7 @@ About which way it's going to go?
 Yes.
 
 [02:36:26] Lia Marie Danks:  
-Well, I just think it's up to anybody that has any intimation of a problem to get the word out and not to worry about what people think about them because if I'm wrong, I'm more than willing to be wrong. I'm not attached to that at all, like you said, but I certainly don't want to look back and say I could have, should have done something
+Well, I just think it's up to anybody that has any intimation of a problem to get the word out and not to worry about what people think about them because if I'm wrong, I'm more than willing to be wrong. I'm not attached to that at all, like you said, but I certainly don't want to look back and say I could or should have done something
 
 [02:36:45] Art Bell:  
 And didn't,

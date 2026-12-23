@@ -2690,7 +2690,7 @@ That's true,
 And they are now understanding not only the power of the mind, but as I had mentioned, remote viewing, remote influencing. This is all now being tested, as well as the consciousness of the people. They are now being able to measure it.
 
 [02:24:26] Art Bell:  
-Well, that's great. Yeah, that's all true. I mean, that's going on at Princeton. Thank you very much for the call, East of the Rockies. You're on the air with Dr. Paglini. Good morning.
+Well, that's great. Yeah, that's all true. I mean, that's going on at Princeton. Thank you very much for the call. East of the Rockies, you're on the air with Dr. Paglini. Good morning.
 
 [02:24:35] Caller 29:  
 Hello, is it I?
@@ -2738,7 +2738,7 @@ And there's so much more of this going on, even in this modern enlightened Ameri
 Correct.
 
 [02:26:00] Art Bell:  
-West of the Rockies, I hope we have enough time. You're on the air with hello, Dr. Paglini. Hello.
+West of the Rockies, I hope we have enough time. You're on the air with Dr. Paglini. Hello.
 
 [02:26:06] Caller 30 (Judy):  
 Hi, I'm so glad I got through.
