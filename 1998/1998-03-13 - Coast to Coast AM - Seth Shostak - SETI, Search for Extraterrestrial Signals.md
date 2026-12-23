@@ -308,7 +308,7 @@ It's by far the largest radio antenna in the world, radio telescope.
 That's astounding. In fact, it's so big that if I understood what I saw correctly, the dish itself does not move, but the feed horn moves.
 
 [00:25:39] Seth Shostak:  
-That's what happens, indeed. The dish sits there, and the receivers move back and forth at the focus.
+That's what happens. Indeed, it sits there, and the receivers move back and forth at the focus.
 
 [00:25:44] Art Bell:  
 That's remarkable. Now, I suppose there's a slight sacrifice because you're not always at the center of the parabolic point. Is that correct?
