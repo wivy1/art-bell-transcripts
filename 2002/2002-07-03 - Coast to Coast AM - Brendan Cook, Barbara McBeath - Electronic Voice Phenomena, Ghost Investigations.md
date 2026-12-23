@@ -464,7 +464,7 @@ What do you think? I have no idea of the percentage, but
 I think it really is all going to depend on where you live. Say you're living in Los Angeles, you'd be more likely to run across more mean-hearted people than if you were living in Utah.
 
 [00:43:57] Art Bell:  
-Well, the people of the city of Angels would argue that point very strenuously with you, or maybe they wouldn't and prove it. I don't know. All right. Well, so you go. I guess we ought to tell everybody the methods used are scrupulous. In other words, they unwrap brand new tapes that could not possibly have anything recorded on them previously. Correct.
+Well, the people of the city of Angels would argue that point very strenuously with you, or maybe they wouldn't and prove it. I don't know. All right. Well, so you go. I guess we got to tell everybody the methods used are scrupulous. In other words, they unwrap brand new tapes that could not possibly have anything recorded on them previously. Correct.
 
 [00:44:24] Barbara McBeath:  
 That's correct. We never reuse any tapes. All the tapes that we have recorded, we we keep, you know, in our personal library.

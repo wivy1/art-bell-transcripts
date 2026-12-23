@@ -1145,7 +1145,7 @@ All right. Well, somebody named Amy with you?
 There is a voice. A name comes through constantly for me in this location. A spirit that I call Amy. I got the name came through on my Ovilus device one night. Amy, and then I got EVP with the name Amy coming through. Sometimes it's a male voice that says it, and this is unusual, Art, because we're in a historic district. We're assuming that all the ghosts in this area are old. Amy would not have been a name that women would have gone by back in the 1800s. But you know, so we're assuming we're working under the construct that these must be old ghosts. But people have lived in this area since the 1730s. There, and I mean there are residential properties all over. Who knows if this is spirit of somebody who passed away there? Who knows when this individual passed away?
 
 [01:27:37] Art Bell:  
-That's true. Very true. We somebody was mentioning how many people have died in the modern history of the world, and it's billions and billions and billions of people. So not everybody obviously remains around, or all you'd get is a crowd of voices, even with EVPs. I wonder what qualifies somebody to remain. Many people believe that violent death does that. Many believe that unrequited love does that. I'm sure those are the same things you run into, right?
+That's true. Very true. We somebody was mentioning how many people have died in the modern history of the world, and it's billions and billions and billions of people. So not everybody obviously remains round, or all you'd get is a crowd of voices, even with EVPs. I wonder what qualifies somebody to remain. Many people believe that violent death does that. Many believe that unrequited love does that. I'm sure those are the same things you run into, right?
 
 [01:28:14] Patrick Burns:  
 Absolutely, absolutely. You know, and then there are also the ideas that you know maybe somebody sticks around. They don't even realize that they're dead. They've you know that their death may have happened so suddenly that they just believe that they're injured. They got hit really bad, and they're kind of walking around in this ethereal daze, and they don't realize that they've passed on. You know, there are, of course, many, many different ideas, different you know philosophies and schools of thought where that's concerned. And of course, I'm I believe you know all of them are a possibility.
@@ -1676,7 +1676,7 @@ Yeah,
 Sure, sure.
 
 [01:52:48] Caller 2:  
-I really love to do that. I love to hear, and I got one, Art. I got one in my whole life. A and one of these EVPs, after I heard your show, and I was just in my room messing around, you know, trying to get sleepy. I was just recording nothing, and I heard, "Extinguish your device, please."
+I really love to do that. I love to hear, and I got one, Art. I got one in my whole life. A and one of these EVPs, after I heard your show, and I was just in my room messing around, you know, trying to get sleep in. I was just recording nothing, and I heard, "Extinguish your device, please."
 
 [01:53:11] Art Bell:  
 Yeah, right.

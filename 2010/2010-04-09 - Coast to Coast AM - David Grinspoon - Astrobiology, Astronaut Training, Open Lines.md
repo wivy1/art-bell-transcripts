@@ -44,7 +44,7 @@ Did you see District 9, the movie?
 Oh yeah, oh yeah.
 
 [00:15:50] Art Bell:  
-I love it. So you don't think the odds of something parking over Johannesburg or Denver, for that matter, and then dispersing a million dummies and garbage-scouring aliens is probable?
+I love it. So you don't think the odds of something parking over Johannesburg or Denver, for that matter, and then dispersing a million dummies and garbage-scavenging aliens is probable?
 
 [00:16:05] David Grinspoon:  
 Well, it depends on how you look at it. You know, I'm sure that- I'm virtually sure that they are out there. The thing that bothers me about science fiction movies like that is that the aliens are just-they don't seem that imaginative to me. They seem like sort of minor variations on Earth creatures. And their interactions. I mean, I love that movie because of the whole allegory and the fact that you know it's always interesting when it turns around. The humans are the bad guys, and you know it was an interesting movie in terms of the plot. But I didn't think that aliens were that imaginative. They just weren't that they weren't strange enough for me. I think real aliens will be much stranger than most movie aliens.
