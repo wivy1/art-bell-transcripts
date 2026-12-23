@@ -605,7 +605,7 @@ All right. Let's see. Michael Theroux began working with Borderland Sciences Res
 Hello, Art. Pleasure to be on your show.
 
 [00:43:17] Art Bell:  
-Yeah, great to have you. I should have had you a long time ago. What actually called my attention to you was the whole Stephens thing, and I'm I plan on spending very small amount of time on that right now. But I guess I've got to. It's one of those things like you've got to cover it. You put up a website for the now infamous Stephens at some point, and I guess maybe you'd like to tell us the story just briefly, if you would, of how and why you got involved with Stephens.
+Yeah, great to have you. Probably should have had you a long time ago. What actually called my attention to you was the whole Stephens thing, and I'm I plan on spending very small amount of time on that right now. But I guess I've got to. It's one of those things like you've got to cover it. You put up a website for the now infamous Stephens at some point, and I guess maybe you'd like to tell us the story just briefly, if you would, of how and why you got involved with Stephens.
 
 [00:43:51] Michael Theroux:  
 Okay. Well, Robert Stephens had contacted me some time ago, I believe it was in late November, and he started talking about all the things that everybody knows that you know he's been talking about, and some of them sounded quite interesting. And at one point, I said, "You know, how come you don't have a website?" And he said he didn't have the time. And I said I'd be willing to put up a website for him.
@@ -689,7 +689,7 @@ Huh. All right. How much do you know? First of all, is it in- prop- Is it not pr
 Well, yeah, you know, plants are very interesting in that respect. When you use the term consciousness, you know, there's a lot more involved than just simple reactions on a chart recorder. When you hook, you know, for instance, when you go through the experiment and you hook the plant up to the electronics and look at what's happening with the plant on the chart recorder, there's a lot of electrical explanations for that. But when you give the plant a certain stimulus or you give a plant some kind of emotion or something like that and see the reactions that it has at certain times, I mean, what else can you say is going on with that plant? I mean, we did about a four-year study with basically what we were doing was recreating Cleve Backster's original experiments from the 60s, and you know what he did was he was a polygraph specialist and he had you know at one point decided well what if I hook a plant up to my polygraph and see what happens and then he went on from there. Well, we recreated a lot of those experiments to see you know if there was anything to it and
 
 [00:52:46] Art Bell:  
-And you found a lot.
+And you found what?
 
 [00:52:48] Michael Theroux:  
 Well, we were just amazed at the reactions that plants had. Now, interest-it's interesting about plants. Plants react like humans do, and this is something you know a lot of scientists or botanists will say. Well, the plant is just reacting to its environment; it's not reacting to the stimulus of the person or you know watering the plant or doing things like that.
