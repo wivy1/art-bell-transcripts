@@ -2549,10 +2549,10 @@ Richard, have you read the Martian Chronicles?
 Of course, absolutely. In fact, our first Mars investigation at SRI International, the name of the computer conference that we put together to knit our merry little band of researchers coast to coast, was called Martian Chronicles.
 
 [02:43:12] Caller 8 (Paul):  
-Oh, perfect! I'll have to tell Ray about that. He's a very good friend of mine, actually. And well,
+Oh, perfect! I'll have to tell Ray about that. He's a very good friend of mine, actually. And...
 
 [02:43:17] Richard C. Hoagland:  
-It'll be nice to hear what his thoughts are on what we've been doing because the last time I talked with Ray, he did not want to hear about any of this from Hunger. I am consistently disappointed at how the science fiction crowd, you know, those you would think would be on the cutting edge.
+Well, it would be nice to hear what his thoughts are on what we've been doing because the last time I talked with Ray, he did not want to hear about any of this from Hunger. I am consistently disappointed at how the science fiction crowd, you know, those you would think would be on the cutting edge.
 
 [02:43:33] Caller 8 (Paul):  
 Oh yes,

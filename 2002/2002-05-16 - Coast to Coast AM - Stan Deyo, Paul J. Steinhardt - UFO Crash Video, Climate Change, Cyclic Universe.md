@@ -767,7 +767,7 @@ Well, shouldn't there be lots of civilizations out there? Since we're speculatin
 Sure.
 
 [01:03:03] Art Bell:  
-You say sure. So that would mean then that there could be people with such craft, and you never know. But that these things that are seen by people that are not explained could be, huh?
+So you say sure. So that would mean then that there could be people with such craft, and you never know. But that these things that are seen by people that are not explained could be, huh?
 
 [01:03:17] Paul J. Steinhardt:  
 Could be. I don't know that this would be the most efficient. I mean, I don't know how efficient this would be compared to other forms of energy that might be developed. But it certainly could be.
@@ -1049,7 +1049,7 @@ And that would be out about what, 15 and a half, 15 billion light years, somethi
 That's right. That's right. The most distant light we can see is about was emitted. It comes from sources which today are about 15 billion light years away, and these would be at exponentially greater distances from us.
 
 [01:33:46] Art Bell:  
-All right. Does your theory embrace the inevitability of things out beyond where we can see? In other words, this is the old "How high is the sky, Daddy?" question. But I mean, is there anything out beyond that 15 billion light years that we can presently see to, or is it what?
+All right. Does your theory embrace the inevitability of things out beyond where we can see? In other words, this is the old "How high is the sky, Daddy?" question. But I mean, is there anything out beyond that 15 billion light years that we can presently see to, or is there what?
 
 [01:34:07] Paul J. Steinhardt:  
 Yes, I think both in the conventional theory and in the cyclic theory, what we see is just is limited just by the fact that we can only see what light is able to reach us, and light's only been able to travel a certain distance since either the beginning of the universe in the standard picture, or since the last cycle in the picture I'm proposing. Neil Turok and my collaborator and I are proposing. But in both pictures, the universe is very likely to stretch way beyond the distant, the limited distance we can see, and there to be many more galaxies out there. In the cyclic picture, if it's really if we're really talking about a universe that existed forever, going through an infinite number of cycles, really our three dimensions, our space, would be infinitely of infinite extent, and we're only just seeing a tiny corner of it because we can only because when we observe light, we can only see light from the last bang, and that was that's only light that's bright enough, and that's only had a chance to travel 14 or 15 billion years since the last bang.
@@ -1094,7 +1094,7 @@ It would have been meaningless to talk about it in the standard picture, and in 
 Because there are always objects there. There is always a being. Therefore, time has always been. Yes.
 
 [01:38:40] Paul J. Steinhardt:  
-Right, and it's always been a steady evolution. In other words, these bangs occur over and over again. There's always. We didn't really get rid of stuff in the previous cycle. We simply spread it out to a point that it's not having a big effect and it's very thinned out. So in fact, there's a time has a steady progression throughout this, and there's a kind of natural, what we call, arrow to time, a natural directionality that the universe has in its evolution, or even though it cycles, in fact, it's cycling with a certain direction in time.
+Right, and it's always been a steady evolution. In other words, these bangs occur over and over again. There's always. We didn't really get rid of stuff in the previous cycle. We simply spread it out to a point that it's not having a big effect and it's very thinned out. So in fact, there's a time has a steady progression throughout this, and there's a kind of natural, what we call, arrow to time, a natural directionality that the universe has in its evolution, or even though it cycles, in fact, it's cycling in a certain direction in time.
 
 [01:39:17] Art Bell:  
 Do you believe that any sort of travel in time or communication through time could be possible, conceivable?
@@ -1301,7 +1301,7 @@ I try to avoid it if possible. I just try to let people know that this that that
 There are many people who believe that of the life we have, we are an energy that even though when our physical bodies die, the energy does not, just like the light that continues or at least out to 15 billion years. Our energy, in some coherent form, would continue in that same manner. Is that imaginable?
 
 [02:06:29] Paul J. Steinhardt:  
-It's beyond what I know, but certainly. But I guess it's imaginable. It's nothing inconsistent with that, and anything that we've been talking, and any of the scientific issues.
+It's beyond what I know, but certainly. But I guess it's imaginable. It's nothing inconsistent with that in anything that we've been talking, and any of the scientific issues.
 
 [02:06:43] Art Bell:  
 Yeah, there really isn't, is there? Is it? No, it's no.
