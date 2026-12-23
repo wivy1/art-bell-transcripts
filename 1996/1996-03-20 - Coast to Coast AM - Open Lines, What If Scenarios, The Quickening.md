@@ -51,7 +51,13 @@ Oh, I guess he means his radio. Now you've got to have your radio next to your p
 Yes. What if Rauf puts his hand over his heart and sings the national anthem big time?
 
 [00:27:02] Art Bell:  
-Well, I'd faint. I don't expect it. What if? What if? If you. And now I have a joke. I thought that that was it.
+Well, I'd faint. I don't expect it. What if? What if? If you.
+
+[00:27:09] Caller 1 (Jim):  
+And now I have a joke.
+
+[00:27:10] Art Bell:  
+I thought that that was it.
 
 [00:27:11] Caller 1 (Jim):  
 No,
@@ -1550,10 +1556,10 @@ At this level, we're our. It could be a thousand times, or ten thousand times, o
 All right, sir, we've got to hold it there. I think such an event would be cruel indeed. Having written a book which made me go and revisit much of my life anyway, was cruel enough to take me through it again would be totally unfair. But I suppose it will occur. Maybe they'll have my book up there, you know. Wouldn't that be something if I if I got up to the pearly gates and they sat me down and there, sitting on the desk, was a copy of my book. Ah, boy. By the way, you can still get my book, folks. It's called *The Art of Talk*. And I'm going to even have to dig to get the number. I haven't even mentioned it in a few days since the signing. Boy, that book signing in Portland that was unbelievable. Thousands and thousands of people. But the the book is and will continue to be available if I can find the the number here. Oh, here's high flight. Somebody sent me high flight. “Oh, I have slipped the surly bonds of earth and danced the skies on laughter's silvered wings. Sunward I've climbed and joined the tumbling mirth of sun-split clouds and done a hundred things you have not dreamed of. Wielded and soared and swung high in the sunlit silence. Hovering there, I've chased the shouting wind along and flung my eager craft through footless halls of air. Up, up the long, delirious, burning blue, I've topped the wind-swept heights with easy grace. Where never lark or even eagle flew, and while with silent lifting mind I've trod the high, untroubled sanctity of space. Put my, put out my hand and touched the face of God.” Isn't that great? That's high flight. If you want a copy of my book, I can take off this page about the book signing. It's done. You can still get a copy of my book in hardback, which is the only way you're ever going to be able to get it, or the audio version is out, out as they say, and I think you'll really enjoy it. It's had very good reviews. The number to call is 1-800-864-7991. Now, here's the only promise I will make. I'm not going to do another book signing. That was my only one. However, should I meet you, a chance encounter somewhere, I would of course sign your book for you. I would never refuse that. So, if you want to get a copy of the book, the number to call is 1-800-864-7991. That's 1-800-864-7991.
 
 [02:06:17] Art Bell:  
-First-time caller line. You're on the air. Hello. Whoa.
+First-time caller line. You're on the air.
 
 [02:06:19] Caller 24 (Mike):  
-Hello. Is this Art Bell?
+Hello. Whoa, hello. Is this Art Bell?
 
 [02:06:21] Art Bell:  
 It is.
