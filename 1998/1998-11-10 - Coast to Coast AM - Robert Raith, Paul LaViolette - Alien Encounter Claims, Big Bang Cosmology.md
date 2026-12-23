@@ -2097,7 +2097,7 @@ I know.
 Because that would make them worry and feel depressed, and then you end up having the problem. You know, and if we can just say, look, be a little detached about this, say look at it as a phenomenon. It's something that happens in the galaxy. Other civilizations went through this same thing in other planets, and that's what determines if race evolves to a higher level. Because if you're going to get swatted down every time a superwave comes, you're not going to get very far. But if you're going to manage to convey knowledge to your future generations that this thing happens and prepare for the next one, you will advance, and I believe that there are civilizations that did make it, and I think humanity can do it too.
 
 [03:28:32] Caller 15 (Joshua):  
-Don't you believe that? I mean, for me, how do you know what the past is? I mean, I never see a fixed point which is the past, and I don't see it evolving towards anything except right now. Where is this evolution? I don't see evolution. I guess to me, it's all fixed. It's all an illusion of movement.
+Don't you believe that? I mean, for me, how do you know what the past is? I mean, I never see a fixed point which is the past, and I don't see it evolving towards anything except right now. I mean, where is this evolution? I don't see evolution. I guess to me, it's all fixed. It's all an illusion of movement.
 
 [03:28:53] Paul LaViolette:  
 Okay, you have a perspective that goes beyond the three-dimensional realm.
