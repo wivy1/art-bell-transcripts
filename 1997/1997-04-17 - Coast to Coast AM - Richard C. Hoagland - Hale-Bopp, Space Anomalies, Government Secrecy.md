@@ -455,7 +455,13 @@ Yes, which we will actually go in a studio and put out as a video so that anybod
 What does it show?
 
 [01:03:45] Richard C. Hoagland:  
-If anybody had shown this video to these people, they would have had zero doubt, Art, as you will when you see it, that if they were told that a spaceship was going to land in the backyard by the pool at 9:30 in the morning, it would be there, no question, because this video is that good. What is in the video? Objects photographed from the shuttle that are pursuing flight dynamics in Earth orbit that are absolutely violating every law Newton ever wrote.
+If anybody had shown this video to these people, they would have had zero doubt, Art, as you will when you see it, that if they were told that a spaceship was going to land in the backyard by the pool at 9:30 in the morning, it would be there, no question, because this video is that good.
+
+[01:04:06] Art Bell:  
+What is in the video?
+
+[01:04:08] Richard C. Hoagland:  
+Objects photographed from the shuttle that are pursuing flight dynamics in Earth orbit that are absolutely violating every law Newton ever wrote.
 
 [01:04:19] Art Bell:  
 What about the NASA explanation of ice crystals and all that stuff?
