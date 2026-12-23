@@ -3654,7 +3654,7 @@ Okay.
 [02:55:31] Caller 49:  
 Thank you very much. You're doing a very good job, sir.
 
-[02:55:32] Art Bell:  
+[02:55:33] Art Bell:  
 Thank you. That's all you can do. Unfortunately, without all the information, without all the clues, the proper clues, you're cut off at some passes, you know, stopped. But time and time has a way of solving things, and I have a feeling it'll be the case here. Wildcard line, you're on the air.
 
 [02:55:58] Caller 50 (Carrie):  
