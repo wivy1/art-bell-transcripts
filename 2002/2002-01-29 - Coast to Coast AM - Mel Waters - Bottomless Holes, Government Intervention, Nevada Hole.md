@@ -3410,7 +3410,7 @@ I will do everything I can to do that.
 You know my email address, right?
 
 [02:44:55] Mel Waters:  
-Yes, we can do that. And but that's what he left me with, and he said to me that it was very, very, very important. Or they told me because they finished the rest of it. Told me this was something I had to have. Now I hadn't told them anything. In fact, outside the fellow in Ellensburg, no one else knew about the dimes and the red envelope. He found one out there, and he had it for years. I think he had it since the '40s. To be honest with you, late 1943.
+Yes, we can do that. And but that's what he left me with, and he said to me that it was very, very, very important. Or they told me because they finished the rest of it. Told me this is something I had to have. Now I hadn't told them anything. In fact, outside the fellow in Ellensburg, no one else knew about the dimes and the red envelope. He found one out there, and he had it for years. I think he had it since the '40s. To be honest with you, late 1943.
 
 [02:45:32] Art Bell:  
 Mel, all I can tell you is we are out of time. This was one hell of a story.
