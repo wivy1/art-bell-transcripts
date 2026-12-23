@@ -1669,7 +1669,7 @@ First time I've been able to get through to you.
 Well, here you are.
 
 [02:05:21] Caller 11:  
-Okay. The question I had. Oh, I just wanted to real quick say I'd love your program.
+Okay. The question I had. Oh, I just wanted to real quick say I love your program.
 
 [02:05:26] Art Bell:  
 Thank you.
@@ -1795,7 +1795,10 @@ Yes.
 Can thought travel faster than the speed of light?
 
 [02:14:17] Art Bell:  
-Ah, you'll say, well, thought doesn't travel at all, right, professor? Right.
+Ah, you'll say, well, thought doesn't travel at all, right, professor?
+
+[02:14:21] J. Richard Gott III:  
+Right.
 
 [02:14:23] J. Richard Gott III:  
 Well,
@@ -1899,7 +1902,10 @@ But you might pluck the answer from.
 I've had to do. I've had to build one.
 
 [02:22:24] Art Bell:  
-Yes, sir. Yes, sir. Right. Right.
+Yes, sir. Yes, sir. Right.
+
+[02:22:26] J. Richard Gott III:  
+Right.
 
 [02:22:27] J. Richard Gott III:  
 That might be helpful. Yeah.
