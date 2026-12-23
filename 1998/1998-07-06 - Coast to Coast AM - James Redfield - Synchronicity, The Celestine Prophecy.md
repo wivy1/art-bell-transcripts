@@ -161,7 +161,7 @@ Yes, I am.
 Oh, okay. Well, I just thought it might be an interesting... Maitreya might be here.
 
 [00:25:57] Art Bell:  
-The Antichrist might be here. We might have all kinds of distinguished visitors.
+The Christ might be here. We might have all kinds of distinguished visitors.
 
 [00:26:05] Caller 3 (Gene):  
 Yeah, I just thought maybe an interview with Benjamin Creme might be interesting because
