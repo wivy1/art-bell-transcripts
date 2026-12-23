@@ -136,7 +136,7 @@ So there's a lot of more data that we don't have, so we can see how this ring fo
 All right.
 
 [00:13:22] Richard C. Hoagland:  
-And how long it takes to dissipate because the physics of what you're seeing is remarkable and very hyper-dimensional, and that brings in HAARP because my colleague Mike Bara, who's done an incredible job in the last several weeks in posting and co-writing these things we were putting on our website, went to the HAARP site and found that during all of Plyler's weird things happening across the weekend and this major storm, this once in an eight-nine year storm, the last time we had snow like this down there, Art, it turned out, was eight years ago, and it was 0.4 of an inch.
+And how long it takes to dissipate because the physics of what you're seeing is remarkable and very hyper-dimensional, and that brings in HAARP because my colleague Mike Bara, who's done an incredible job in the last several weeks in posting and co-writing these things we were putting on our website, went to the HAARP site and found that during all of Plyler's weird things happening across the weekend and this major storm, this once in an eight-nine year storm, the last time they had snow like this down there, Art, it turned out, was eight years ago, and it was 0.4 of an inch.
 
 [00:13:56] Art Bell:  
 Nothing like this.
@@ -310,7 +310,7 @@ Okay, actually as you're driving down, it's the Forest Route 269. We get off. We
 Okay, we heard reports that the snow, for some odd reason, was not falling altogether. In other words, there wasn't a lot of wind. It wasn't falling straight down. It was going virtually sideways. A number of observers said that. Did you see that?
 
 [00:23:59] Terry Major:  
-At times we did, and on the interstate we did. It depended on where we were. Of course, as we got closer to Turret Peak, there was less snow.
+Yes, at times we did, and on the interstate we did. It depended on where we were. Of course, as we got closer to Turret Peak, there was less snow.
 
 [00:24:09] Art Bell:  
 Right.
