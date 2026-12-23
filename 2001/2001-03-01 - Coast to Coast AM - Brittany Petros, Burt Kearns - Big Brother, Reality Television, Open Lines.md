@@ -2605,7 +2605,7 @@ Nobody announced me. Art, right, I'd like to echo everyone's gladness in seeing 
 Thank you.
 
 [02:39:49] Caller 13:  
-And Burt, it's nice to talk with you. My comments don't necessarily have to do specifically with reality television, but I wanted to bring up a book that I was given back in a sociology class in college, called "Four Arguments for the Elimination of Television." It's a pretty interesting book, and it takes a kind of a scientific approach to the whole thing. It states in pretty plain English that there are actual medical problems that can come up with TV addiction, and I don't think. Excuse me. Hold on one second.
+And Burt, it's nice to talk with you. My comments don't necessarily have to do specifically with reality television, but I wanted to bring up a book that I was given back in a sociology class in college. It's called "Four Arguments for the Elimination of Television." It's a pretty interesting book, and it takes a kind of a scientific approach to the whole thing. It states in pretty plain English that there are actual medical problems that can come up with TV addiction, and I don't think. Excuse me. Hold on one second.
 
 [02:40:26] Art Bell:  
 Holy.
