@@ -1055,7 +1055,7 @@ I understand, and I understand that this is a real phenomenon. And if you want t
 Yeah. Well, on that note, I just wanted to tell people there are, of course, there's a plethora of voice note applications for doing audio recordings on your device. I tell people you might have to experiment with several apps until you find one that works. You absolutely do not want anything that has noise reduction. A lot of these apps will zero out if there's no spoken word going on.
 
 [01:21:25] Art Bell:  
-Okay. Let me ask you for a recommendation. A lot of people want to know. Do you know of a good app?
+Okay. Let me ask you for a recommendation. A lot of people want to know. You know of a good app?
 
 [01:21:31] Patrick Burns:  
 BlackBerry Curve from 2009, actually. I haven't really worked as much on my Android or my phone, my current phone, as the BlackBerry because the BlackBerry just works for me, man.
@@ -1064,7 +1064,7 @@ BlackBerry Curve from 2009, actually. I haven't really worked as much on my Andr
 Okay, I hear you. I hear you. I'm gonna lay off the BlackBerry. All right, somebody out there, give me the name of a really good app and what are the qualities you say?
 
 [01:21:56] Patrick Burns:  
-I say you don't want anything that has noise reduction or attenuates or zeroes out when there's no spoken word going because EVP, as we've just demonstrated, is very very often at a lower fidelity, lower amplitude.
+I say you don't want anything that has noise reduction or attenuates or zeroes out when there's no spoken word going because EVP, as we've demonstrated, is very very often at a lower fidelity, lower amplitude.
 
 [01:22:08] Art Bell:  
 Right.
@@ -1433,7 +1433,7 @@ Let's pause here. We're going to open the phone lines. So if you have questions 
 Remember, when calling Midnight in the Desert, let the phone ring until answered. These calls are unscreened for your listening pleasure. Call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:45:25] Art Bell:  
-Well, okay, my guest is Patrick Burns. He is a ghost hunter, paranormal investigator, and I did get that app, by the way. I went and got that app, so I now have on my phone GR Connect, Ghost Radar. I presume it records audio as well as video. Is that correct, Patrick?
+Well, okay, my guest is Patrick Burns. He is a ghost hunter, paranormal investigator, and I did get that app by the way. Went and got that app, so I now have on my phone GR Connect, Ghost Radar. I presume it records audio as well as video. Is that correct, Patrick?
 
 [01:45:51] Patrick Burns:  
 I have not worked with the new version of that app, so I'm gonna plead ignorance on that.
@@ -2093,7 +2093,7 @@ Billy, Billy, it's your turn. Hello. Hello, Billy. Going once. Going twice. And 
 On the phone, you're on the air. Hi.
 
 [02:10:13] Caller 9:  
-Hello. How are you doing?
+Hello. How you doing?
 
 [02:10:14] Art Bell:  
 I'm doing fine.

@@ -22,7 +22,7 @@ In that darkest time, between dusk and dawn, from the high desert, it's Art Bell
 I think it's been about, I don't know, eleven years or so since I've spoken to Doctor Darling. So, eleven years, really. So, hello, Darling.
 
 [00:09:30] David Darling:  
-Hi, Art. How are you doing? Has been a while, isn't it?
+Hi, Art. How you doing? Has been a while, isn't it?
 
 [00:09:34] Art Bell:  
 Yes, sir. It certainly has. I, and it's been too long. So, welcome back. It's great to have you. And I guess you've been prolific in writing books and stuff like that since we have last talked.
@@ -509,7 +509,7 @@ Hey, Art. This is Tom from Florida, former juror.
 Oh, okay. Hi.
 
 [01:16:11] Caller 2 (Tom):  
-Hi, how are you doing? Yes, Doctor. I had a question. We were talking about a catastrophe from an impact and everything earlier. I was wondering what would happen if something catastrophic was to happen to our moon, like it was to break up somehow or explode. How would that affect the Earth?
+Hi, how you doing? Yes, Doctor. I had a question. We were talking about a catastrophe from an impact and everything earlier. I was wondering what would happen if something catastrophic was to happen to our moon, like it was to break up somehow or explode. How would that affect the Earth?
 
 [01:16:31] Art Bell:  
 Yeah, good question.
@@ -668,7 +668,7 @@ I'm sorry.
 That's better.
 
 [01:27:27] Caller 5 (Timothy):  
-I'm talking on my Android phone.
+Talking on my Android phone.
 
 [01:27:29] Art Bell:  
 That's fine.
@@ -899,7 +899,7 @@ Well, it's fair to say I think we know where most of the large pieces of space j
 Yes.
 
 [01:42:33] David Darling:  
-If a bright object is seen reentering the Earth's atmosphere, well, it could be artificial or it could be a meteorite. I don't know about this. It's hard to comment on something when I don't know the details, but if something has been seen coming down, it doesn't have to be artificial. Of course, meteorites fall to the earth all the time, so we'd have to know what it was.
+If a bright object is seen reentering the Earth's atmosphere, well, it could be artificial or it could be a meteorite. I don't know about this. It's hard to comment on something when I don't know the details, but if something has been seen coming down, it doesn't have to be artificial. Of course, meteorites fall to the earth all the time, so we have to know what it was.
 
 [01:42:53] Art Bell:  
 Right.
@@ -938,7 +938,7 @@ Okay. All right. Multiverse, doctor.
 Okay. Well. Well. Yeah. It's now a commonly accepted theory. We don't know whether it's true or not, but there's certainly no disbelief in the idea that there may be many, many other universes out there. We may be just one of many, just like there are billions of stars. There may be billions of other universes, and it's not so much of a controversial theory anymore. It's kind of mainstream, really, in science. So from that perspective, yes, really, anything goes. The laws could be different in these other universes. Many of them may be sterile. Many of them may have forms of life. We don't know. Anything goes, really. They would each have their own starting conditions and laws of physics, so the possibilities are endless. So, in general, that's a reasonable comment. As far as the dimensions go, of the eleven dimensions, and we don't know about this. There are various theories. Some involve fewer, some involve more dimensions. But the number eleven is kicked around quite a lot. The three, of course, we're familiar with the three dimensions of space and the one of time. But the other dimensions are not macroscopic dimensions; they're quantum level dimensions. So, in other words, space is curled up very, very small along those dimensions.
 
 [01:45:35] Art Bell:  
-Doctor, I'm sorry to have to do this, but we have to break. So, hold tight, and we'll come back and discuss the dimensions.
+Doctor, I'm sorry I have to do this, but we have to break. So, hold tight, and we'll come back and discuss the dimensions.
 
 [01:46:11] Ross Mitchell (recording):  
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know, to call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
@@ -1070,7 +1070,7 @@ Okay, thanks, Art.
 All right, thank you very much for the call. Take care, and let's see. Let's go to Phoenix, Arizona. Hello, in Phoenix, Arizona.
 
 [01:54:10] Caller 11:  
-Hi, Art. How are you doing?
+Hi, Art. How you doing?
 
 [01:54:11] Art Bell:  
 Just fine, sir.

@@ -20,7 +20,7 @@ Hi, Peter.
 Good evening, Art. Good evening. How nice to hear your voice again, and what high honor to be invited onto this program. I'm delighted to be here tonight.
 
 [00:10:19] Art Bell:  
-Thank you, my friend. It's a little different animal than you know the old. Well, I don't want to say broadcast radio, because we are on broadcast radio on several stations, but it is a different animal that we've put together here. You'll sort of hear that as night wears on. But man, it's great to hear your voice too. It's been a long time.
+Thank you, my friend. It's a little different animal than you know the old. Well, I don't want to say broadcast radio. We are on broadcast radio on several stations, but it is a different animal that we've put together here. You'll sort of hear that as night wears on. But man, it's great to hear your voice too. It's been a long time.
 
 [00:10:37] Peter Davenport:  
 It has. It's been I think over a decade since we've done a program together, and I'm going to only estimate. That's all I can do. But I think we probably did hundreds of programs.

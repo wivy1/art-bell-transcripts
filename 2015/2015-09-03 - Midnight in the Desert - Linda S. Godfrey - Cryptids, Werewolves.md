@@ -1526,7 +1526,7 @@ Yeah. My question is, what does this smell like?
 You described a dirty dog, right? I said that earlier on the program too. A dirty, dirty dog in need of a bath. Bad dog urine. That
 
 [02:15:35] Art Bell:  
-That almost everybody knows what that smell is like. Yeah,
+That almost almost everybody knows what that smell is like. Yeah,
 
 [02:15:39] Linda S. Godfrey:  
 Exactly.
