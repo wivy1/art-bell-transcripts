@@ -1532,10 +1532,10 @@ Oh, you didn't? No. Well, he's on there
 Doing what?
 
 [01:25:59] Caller 28:  
-You know how hard it is to tune a slide Doberman. Well, look,
+You know how hard it is to tune a slide Doberman.
 
 [01:26:03] Art Bell:  
-Roseanne did better with the national anthem.
+Well, look, Roseanne did better with the national anthem.
 
 [01:26:08] Caller 28:  
 Oh yeah, you know, and I can see why.
