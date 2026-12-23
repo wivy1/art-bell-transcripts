@@ -835,7 +835,7 @@ But they've really messed up here, severely messed up. And I kind of wonder whet
 Well, that's what they've done with this twice now.
 
 [01:13:07] Art Bell:  
-Well, there you have it. Yeah. All right, hold.
+Well, there you have it. Yeah. All right. Hold on, John. We'll be right back.
 
 [01:13:11] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft. Some breaking news coming in this evening. Parts of Japan are evacuating as a minor tsunami is expected following the cancellations of the tsunami advisory for California this afternoon, according to a report from the National Weather Service. Low lying parts of Japan are being evacuated as the small waves are set to hit the coast starting at 2020 UTC. We will continue to provide updates throughout the day of any news relating to these developments here on Dark Matter News Radio as well as `darkmatternews.com`. Our editor in chief, Haunted Skeptic, is keeping a close eye on this, and there's extensive articles that she's written throughout the evening and throughout the day regarding these earthquakes and this tsunami. Imagine being trapped in one place for an entire year. You're not allowed to leave. The lighting never changes. The smells and sounds are the same. You can't even step outside for a breath of fresh air. This is your home. It's your life for an entire year. That's pretty much what American astronaut Scott Kelly and Russian cosmonaut Mikhail Kornienko have been experiencing for the past six months on the International Space Station as their nearly twelve month mission passes the halfway mark. Kelly and Kornienko are studying ways in which astronauts can be better protected for long periods of time in space. The data they're collecting and the experiments they're conducting will help scientists as they continue to determine how humans can physically survive the voyage to Mars. Earlier in the week, the astronauts acknowledged the unknown impact twelve months of space can have on the body, saying that they physically feel good, but there are a lot of effects of the environment that can't be seen or felt, like bone loss, effects on vision and genetics, DNA, RNA, and protein. Of course, not to mention the mental strain. They say that not even the occasional spacewalk is a substitute for what's missing at home. You can find out more information on Kelly's year in space by visiting NASA's official website, or you can track their progress on Twitter at hashtag Year in Space.
@@ -1068,7 +1068,7 @@ Well, he certainly said that was exactly what's involved, right?
 Yeah, and I think that I have written some stuff over at the Midnight Fan site that you might want to look at, John. That talks about this just a few days ago.
 
 [01:36:46] Art Bell:  
-All right, I'm going to have to cut it short there. If there's something in print, though, everybody can go look at it if they wish.
+All right, I'm going to have to cut it short there. If there's something in print, though, everybody can go look at it if they wish. All right. We'll be back.
 
 [01:36:54] Art Bell:  
 I get a sense about these things, and I have a sense that while John has told us a great deal, that there are things that he has not mentioned publicly. Are there things, John, that really are so out there that you would be afraid of people? What people would think of you?
