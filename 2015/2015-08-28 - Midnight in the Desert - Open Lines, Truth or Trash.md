@@ -2985,7 +2985,7 @@ I'm going to say trash because I would find it hard to believe there's no other 
 Well, no, wait a minute. It was the overnight guy. All right. Well, anyway, trash it is. All right, Scott. Time for the truth.
 
 [01:44:26] Caller 42 (Scott):  
-Well, Art and three quarters of the panel, I am happy to say I got you guys, but not the last guy. Strangely enough, actually, the station was about 40 miles outside of DC in the burbs back in '73, so there wouldn't have been anybody overnights. But that story actually did happen at another place.
+Well, Art and three quarters of the panel, I am happy to say I got you guys, but not the last guy. Strangely enough, actually, the station was about 40 miles outside of DC in the suburbs back in '73, so there wouldn't have been anybody overnights. But that story actually did happen at another place.
 
 [01:44:48] Art Bell:  
 Well, that's all right. You know, you're allowed to lie. That's the whole point of this thing.

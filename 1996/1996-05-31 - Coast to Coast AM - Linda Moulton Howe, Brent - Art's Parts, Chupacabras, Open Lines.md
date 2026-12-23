@@ -2638,7 +2638,7 @@ Yes.
 Don't do that to yourself. That'll give you a headache. I appreciate the call, though. East of the Rockies, you're on the air.
 
 [03:21:41] Caller 48 (Mike):  
-This is Mike in Madison. I've got to be the last caller.
+This is Mike in Madison. I got to be the last caller.
 
 [03:21:44] Art Bell:  
 Well, I don't know. We'll see.

@@ -476,7 +476,7 @@ Perhaps the most underheralded aspect of the space program was the need to minia
 So, what's happened to us? In other words, why can't this case be successfully made to those who hold the purse strings for whatever we want to do?
 
 [00:52:43] Neil deGrasse Tyson:  
-Well, so I wrote a whole book on this. Like it was called Space Chronicles: Facing the Ultimate Frontier. And by the way, that book was- I- My- The title I submitted it with to the publisher was not that title. The title I submitted it with was Failure to Launch: The Dreams and Delusions of Space Enthusiasts. And the salespeople said, "Oh, we can't sell a book that has the word failure in it." That's and I had a whole argument with them and that I lost. Okay, so here's the thing: many of us who remember the space program, our we will recount it as being the deeds of you know the deeds of explorers. It's in our DNA, perhaps not only as a species but as Americans. Look what we did.
+Well, so I wrote a whole book on this. Like it was called Space Chronicles: Facing the Ultimate Frontier. And by the way, that book was- I- My- The title I submitted it with to the publisher was not that title. The title I submitted it with was Failure to Launch: The Dreams and Delusions of Space Enthusiasts. And the sales team said, "Well, we can't sell a book that has the word failure in it." That's and I had a whole argument with them and that I lost. Okay, so here's the thing: many of us who remember the space program, our we will recount it as being the deeds of you know the deeds of explorers. It's in our DNA, perhaps not only as a species but as Americans. Look what we did.
 
 [00:53:34] Art Bell:  
 Yes.

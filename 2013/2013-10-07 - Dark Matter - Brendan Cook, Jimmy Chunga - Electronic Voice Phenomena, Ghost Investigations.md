@@ -1380,7 +1380,7 @@ Yeah, and back to a kid's voice.
 Oh, great.
 
 [01:45:53] Brendan Cook:  
-Yeah, I know, right? So, and this is one of the. Aside from a couple of the voices we'll play tonight, this is one of the worst, just because it implies to me that a kid is still around and it's still interacting with people, thinking it's still there, thinking he can still do all that, and that to me is horrible. But yeah, we're in a cemetery. This and this is one of the old analog recording. I mean, this was '99, 2000 maybe somewhere around there,
+Yeah, I know, right? So, and this is one of the. Aside from a couple of the voices we'll play tonight, this is one of the worst, just because it implies to me the kid is still around and it's still interacting with people, thinking it's still there, thinking he can still do all that, and that to me is horrible. But yeah, we're in a cemetery. This and this is one of the old analog recording. I mean, this was '99, 2000 maybe somewhere around there,
 
 [01:46:32] Art Bell:  
 Right?

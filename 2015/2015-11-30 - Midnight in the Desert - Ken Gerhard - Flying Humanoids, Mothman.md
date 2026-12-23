@@ -837,7 +837,7 @@ Am I on? Can you hear me?
 Yes, I can hear you.
 
 [01:47:18] Caller 7:  
-Okay, my bad about that. Yeah, well, I have a question for Ken. I wanted to ask him, like, has any time during his research or his investigation, like, has he ever been threatened or harassed by like men in black or people of the government?
+Okay, my bad about that. Yeah, I had a question for Ken. Wanted to ask him, like, has any time during his research or his investigation, like, has he ever been threatened or harassed by like men in black or people of the government?
 
 [01:47:34] Art Bell:  
 No, not personally. We did have him describe a little bit earlier a kind of a strange encounter. Was it on an airplane, right, Ken?

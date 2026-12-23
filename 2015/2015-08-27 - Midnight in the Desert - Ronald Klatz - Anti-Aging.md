@@ -2062,7 +2062,7 @@ Hi,
 Hello.
 
 [02:09:14] Caller 9 (Rebecca):  
-Are you talking to me?
+Talking to me?
 
 [02:09:15] Art Bell:  
 Yes, I am. Turn your radio or device off immediately.

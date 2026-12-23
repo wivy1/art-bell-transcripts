@@ -606,7 +606,7 @@ Yes, this is Jonathan. I really enjoyed a very interesting interview with the ge
 Yes.
 
 [00:40:18] Caller 8 (Jonathan):  
-Progressions yesterday. Very fascinating. I want to suggest two alternate possibilities of how to interpret what people are experiencing there. First of all, if there are beings, whether good or malevolent, who are as much bigger than us as we are than bacteria, they could, if they wanted to, give us the impression that we are experiencing a past life regression. They could mess with our minds just like we do with experimenting with bacteria and
+Regressions yesterday. Very fascinating. I want to suggest two alternate possibilities of how to interpret what people are experiencing there. First of all, if there are beings, whether good or malevolent, who are as much bigger than us as we are than bacteria, they could, if they wanted to, give us the impression that we are experiencing a past life regression. They could mess with our minds just like we do with experimenting with bacteria and
 
 [00:40:53] Art Bell:  
 I suppose

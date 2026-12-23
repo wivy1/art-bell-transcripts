@@ -1250,7 +1250,7 @@ It's not a pleasant sight when you're really in it. I agree entirely with that.
 It is true. All right, back to the lines east of the Rockies. You're on the air with Doctor Snow. Hi.
 
 [01:45:11] Caller 11 (Dave):  
-Hi, Art. This is Dave from Cape Coral, Florida. How you doing?
+Hi, Art, it's Dave from Cape Coral, Florida. How you doing?
 
 [01:45:13] Art Bell:  
 Hi, Dave, Cape Coral, Florida. Huh? Get good and close to your phone.
