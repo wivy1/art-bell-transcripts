@@ -353,7 +353,7 @@ I need a little help with an unruly ham operator that's blowing away the signal 
 300-watt crystal radio. That's a new one on me. Listen, it's more than likely. Now, I'm not saying this for sure, but it's more than likely a CB'er, not a ham. So, if you know where he is, knock on his door and have a little talk with him. We all can live together, can't we? I'm Art Bell. Coming up in a moment, Seth Shostak. He is the senior astronomer for SETI, Search for Extraterrestrial Intelligence. He's responsible for much of the outreach activities of the institute. He and actually, he's kind of the mouthpiece, really. He edits the newsletter, oversees the website, gives talks, writes magazine articles and books about SETI. He also teaches a half dozen informal education classes on astronomy and other topics in the Bay Area. In a moment, the man who's looking for extraterrestrial life will find out if that long-awaited signal has now been received by SETI. There is a taunt. We'll be right back.
 
 [00:40:13] Art Bell:  
-Well, all right, Seth Shostak. It's been quite a while for you and I. Welcome to the program.
+Well, all right. Seth Shostak, it's been quite a while for you and I. Welcome to the program.
 
 [00:40:17] Seth Shostak:  
 Thanks, Art. It's good to be here.
@@ -1436,7 +1436,7 @@ Well, that's great. That's the SETI Institute's membership organization.
 Okay, well, it's been good talking to you.
 
 [02:09:27] Art Bell:  
-Okay. Thank you very much for the call. And I've got a question for you, Seth. Amateurs, ham radio operators, use for the most part frequencies in the HF range, right?
+Okay, thank you very much for the call. And I've got a question for you, Seth. Amateurs, ham radio operators, use for the most part frequencies in the HF range, right?
 
 [02:09:39] Seth Shostak:  
 Yeah.
@@ -1625,7 +1625,7 @@ So if you don't aim it at the moon, and there isn't a planet in the way, and the
 Sure. Okay, to Susan in San Diego.
 
 [02:27:05] Caller 18 (Susan):  
-Hi, thank you for taking my call.
+Hi. Thank you for taking my call.
 
 [02:27:08] Art Bell:  
 Sure.
