@@ -1681,7 +1681,7 @@ Well, usually that's not done because of course once you announce an exit strate
 Mm-hmm.
 
 [01:19:33] Art Bell:  
-Yeah. All right. Well, thank you very much for that reason. I wouldn't think they would announce something of that sort until they're actually prepared, ready to do it. But anyway, number 32, President Bush begins to give hints of an exit strategy for Iraq. East of the Rockies, you are on the air. Hi.
+Yeah. All right. Well, thank you very much. For that reason, I wouldn't think they would announce something of that sort until they're actually prepared, ready to do it. But anyway, number 32, President Bush begins to give hints of an exit strategy for Iraq. East of the Rockies, you are on the air. Hi.
 
 [01:19:50] Caller 33 (Keith):  
 Hi, hello, Art.

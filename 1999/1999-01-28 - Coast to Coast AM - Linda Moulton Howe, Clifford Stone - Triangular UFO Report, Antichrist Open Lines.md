@@ -763,7 +763,7 @@ People are constantly worried about something, and they want to participate, and
 So, in other words, then you, the Antichrist, has actually been in the process of taking normal people who should be paying attention to normal things and turn them into treehuggers.
 
 [01:10:55] Caller 4:  
-Well, not treehuggers. It's not tree. It's like you're the most important thing in your life right now. Is your radio show, and you spend more time on your radio show than you spend time in your actual life.
+Well, not treehuggers. It's not tree. It's like you're the most important thing in your life right now, Art, is your radio show, and you spend more time on your radio show than you spend time in your actual life.
 
 [01:11:09] Art Bell:  
 Did you have you? I want to know right now whether you've had anything to do with my recent computer problems, severe computer problems.
@@ -916,7 +916,7 @@ Yes. And it's slightly hellish every time I go.
 Well, slightly hellish, but your mind can handle it.
 
 [01:15:39] Art Bell:  
-I don't like that many people around at any.
+I don't like that many people around at any given time.
 
 [01:15:41] Caller 4:  
 But your mind can handle it. You're going to be able to handle it.
@@ -1423,7 +1423,7 @@ Yes, sir, Mister Bell.
 That would be me.
 
 [01:34:58] Caller 10:  
-Yeah, I've tried to get through to you quite a few times, but never. First time ever got actually got through. I've heard you have people. Well, I think you have your Antichrist line, and you've had on people who are Wiccans and things like that. Have you ever considered putting on anybody that follows the Norse gods?
+Yeah, I've tried to get through to you quite a few times, but never. First time ever got actually got through. I've heard you have people. Well, like tonight you have your Antichrist line, and you've had on people who are Wiccans and things like that. Have you ever considered putting on anybody that follows the Norse gods?
 
 [01:35:19] Art Bell:  
 Is that you?
@@ -2197,7 +2197,7 @@ Don't give them on the air.
 Yeah, I wasn't sure about that.
 
 [01:59:58] Art Bell:  
-We don't do that.
+No, we don't do that.
 
 [01:59:58] Caller 17 (Ethan):  
 Um, do you-
@@ -2749,7 +2749,7 @@ Well,
 With your, I
 
 [02:12:03] Art Bell:  
-You know what I'm going to have to do. I'm going to have to start. I'm going to have to start. I'm going to have to put some sort of. I don't what the hell I'm going to do. I guess I'm going to have to keep the door shut.
+You know what I'm going to have to do. I'm going to have to start. I'm going to have to start. I'm going to have to put some sort of. I don't know what the hell I'm going to do. I guess I'm going to have to keep the door shut.
 
 [02:12:14] Caller 21 (Larry):  
 Don't wave the Glock in front of them because they tend to know what that is. That's an evil black looking thing.

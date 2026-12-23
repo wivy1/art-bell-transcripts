@@ -802,7 +802,7 @@ Yes.
 All right. Take care, James. That's James Hughes in Florida. They just opened the door, dumped it out forty four years ago. He's got it. He's got it. He's got it. He'd like nine million for it.
 
 [00:38:33] Art Bell:  
-In a moment. In the moments, David Brin, a scientist, public speaker, and author. Several of his novels have been New York Times bestsellers, winning multiple Hugo, Nebula, and other awards. His eighty nine ecological thriller Earth foreshadowed global warming, cyber warfare, and near future trends like world like World Wide Web. A 1998 movie, directed by Kevin Costner, was loosely based on the Postman. His 15 novels have been translated into more than 20 languages. Several studio financed screenplays under pre-development consideration right now. Brin's 98 nonfiction book *The Transparent Society: Will Technology Force Us to Choose Between Freedom and Privacy?* deals with a wide range of threats and opportunities facing our wired society during this incredible information age we live in. His papers in scientific journals cover an eclectic range of topics from astronautics, astronomy, and optics to alternative dispute resolution, and it just goes on and on. His latest novel is called Kiln People. Kiln People, that's K I L N. Kiln People, released by Tor Books in December of 2001. We'll talk about that. He's also recently completed two major science fiction trilogies, with Heaven's Reach and Foundation's Triumph. The latter bringing to a grand finale Isaac Asimov's famed Foundation universe. So this is an interesting man. David Brin is his name, and in a moment he will be here.
+In a moment. In the moment, David Brin, a scientist, public speaker, and author. Several of his novels have been New York Times bestsellers, winning multiple Hugo, Nebula, and other awards. His eighty nine ecological thriller Earth foreshadowed global warming, cyber warfare, and near future trends like world like World Wide Web. A 1998 movie, directed by Kevin Costner, was loosely based on the Postman. His 15 novels have been translated into more than 20 languages. Several studio financed screenplays under pre-development consideration right now. Brin's 98 nonfiction book *The Transparent Society: Will Technology Force Us to Choose Between Freedom and Privacy?* deals with a wide range of threats and opportunities facing our wired society during this incredible information age we live in. His papers in scientific journals cover an eclectic range of topics from astronautics, astronomy, and optics to alternative dispute resolution, and it just goes on and on. His latest novel is called Kiln People. Kiln People, that's K I L N. Kiln People, released by Tor Books in December of 2001. We'll talk about that. He's also recently completed two major science fiction trilogies, with Heaven's Reach and Foundation's Triumph. The latter bringing to a grand finale Isaac Asimov's famed Foundation universe. So this is an interesting man. David Brin is his name, and in a moment he will be here.
 
 [00:43:30] Art Bell:  
 And now we enter the world of David Brin. David, welcome to the program.
@@ -1306,7 +1306,7 @@ And the and we can talk about dolphins.
 I'd like to.
 
 [01:15:29] David Brin:  
-It's quite fascinating, and the notion is that perhaps in two, three hundred years we will have genetically engineered dolphins to give them speech, to give them the skills that they might need to become co-citizens in our civilization. Previous authors have talked about the, what I call the uplift, and one of my novels is called The Uplift War, the uplifting of animals. But every single one of them went for that idiot plot that we talked about before. In other words, giving it to some mad scientist. H.G. Wells did it in The Fruit of the Gods. Pierre Boulle did it in Planet of the Apes. The notion that the animals are upraised and made to be slaves and treated horribly and then rebel. And I got a little bit sick of the cliches. 
+It's quite fascinating, and the notion is that perhaps in two, three hundred years we will have genetically engineered dolphins to give them speech, to give them the skills that they might need to become co-citizens in our civilization. Now, previous authors have talked about the, what I call the uplift, and one of my novels is called The Uplift War, the uplifting of animals. But every single one of them went for that idiot plot that we talked about before. In other words, giving it to some mad scientist. H.G. Wells did it in The Fruit of the Gods. Pierre Boulle did it in Planet of the Apes. The notion that the animals are upraised and made to be slaves and treated horribly and then rebel. And I got a little bit sick of the cliches. 
 
 So in my future history, we all do it openly. We help the dolphins along, and as soon as they're smart enough to vote, we give them the vote.
 
@@ -1440,7 +1440,7 @@ Yeah,
 I've done a lot with aliens, and I have a feeling that we we may be at opposite ends of this spectrum. You are actually a participant in SETI, aren't you?
 
 [01:27:39] David Brin:  
-Yes, I've been I've been on the International Astronomical Union's Committee 51 on the search for extraterrestrial life. I'm a member of one of the NASA groups on exobiology, the study of the possibility of life. And my, I have a paper that people can download from my website, `davidbrin.com`, that was one of the one of the main review articles about the whole idea of why we don't seem to be in contact and the list of maybe about 40 or 50 possible explanations.
+Yes, I've been I've been on the International Astronomical Union's Committee, Committee 51 on the search for extraterrestrial life. I'm a member of one of the NASA groups on exobiology, the study of the possibility of life. And my, I have a paper that people can download from my website, `davidbrin.com`, that was one of the one of the main review articles about the whole idea of why we don't seem to be in contact and the list of maybe about 40 or 50 possible explanations.
 
 [01:28:14] Art Bell:  
 Oh, I'd like to talk about all of that. Anyway, since you're I interview frequently, I interview Seth Shostak. You must know him.
@@ -1970,7 +1970,7 @@ He sure was.
 But the thing that that he absolutely nailed was the basic, basic decency and the basic moral heart of what I was trying to say. He didn't catch capture very much of the intelligence of the book, but it's visually a gorgeous movie, just almost as as beautiful visually as Dances with Wolves, and I think it should have been treated better.
 
 [01:58:08] Art Bell:  
-Were you present while it was unfolding?
+Were you present while it was unfolded?
 
 [01:58:10] David Brin:  
 I showed up for about two days, and they treated me with minimal courtesy. They never consulted me, so they were fools in that regard. But you know, people tend to take themselves too seriously, and people tend to have too high expectations. And I, I try to be I try to be a grown-up about this. After all, you know how many people get a movie.
@@ -2296,7 +2296,7 @@ Oh, because they hang around men.
 Oh, I see.
 
 [02:25:51] David Brin:  
-I hope I at least amused the caller. In a sense, my new novel, Kiln People, and again, let's emphasize, that's K I L N. It's about making clay duplicates of people. In a sense, this is a kind of immortality. Only instead of extending the human lifespan linearly in the number of years you get, it's about extending the human lifespan in parallel, where each day you can live the same day with three bodies, then bring them together, get the memory back, be in two places, three places at once at the same time.
+I hope I at least amused the caller. In a sense, my new novel, Kiln People, and again, let's emphasize, that's K I L N. That's about making clay duplicates of people. In a sense, this is a kind of immortality. Only instead of extending the human lifespan linearly in the number of years you get, it's about extending the human lifespan in parallel, where each day you can live the same day with three bodies, then bring them together, get the memory back, be in two places, three places at once at the same time.
 
 [02:26:27] Art Bell:  
 But doesn't Kiln People, fascinating as it is, fall short of the application of the technology at that point?
