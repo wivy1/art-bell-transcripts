@@ -1514,7 +1514,7 @@ Right.
 A Wildcard line. You're on the air with Chip Proser. Hi.
 
 [01:57:40] Caller 9:  
-Yes. Good morning, Art, and to your guest. You're both doing a great service to humanity, and I wanted to say that first of all.
+Yes. Good morning, Art, and to your guests. You're both doing a great service to humanity, and I wanted to say that first of all.
 
 [01:57:48] Art Bell:  
 Thank you. I hope we're doing something. Making people think is, I think, what our mission is.
