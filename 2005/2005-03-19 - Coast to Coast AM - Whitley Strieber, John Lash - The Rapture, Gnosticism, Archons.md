@@ -1729,7 +1729,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Ramona, my wife, just observed that all of this seems to have a connection to the HBO hit Carnivàle. I wonder if you've seen that. It's a pretty deep stuff, and who knows? Maybe yes, maybe it does in a way. And as for me, I remember an old Commodore 64 game called Archon, which was my favorite. I'm looking for it on a modern platform, you know, like Windows or something fairly modern. I wonder if anybody's ever brought Archon forward. In a moment, we'll get back to Belgium and John Lash.
 
 [02:35:42] Art Bell:  
-Once again, from Belgium, here is John Lash, who has been studying these documents very hard. And you know, a lot of people, John, are going to ask about the why, and they did earlier, and I'm kind of asking again why these should be believed above and beyond any other ancient document that's described the way it is or was?
+Once again, from Belgium, here is John Lash, who has been studying these documents very hard. And you know, a lot of people, John, are going to ask about the why, and they did earlier, and we're kind of asking again why these should be believed above and beyond any other ancient document that's described the way it is or was?
 
 [02:36:13] John Lash:  
 Well, I want to make it clear that I'm really not asking anyone to believe these documents. It's not a question of belief, but rather a question of determining the validity of the knowledge. I am convinced that there is genuine and reliable knowledge in here about our cosmology, our connection to the Earth, and these aliens.
