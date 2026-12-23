@@ -1440,7 +1440,7 @@ And I have a theory that some of this might have to do with time travel because 
 Sure.
 
 [01:39:19] Caller 20 (Lisa):  
-And my middle daughter was always a little afraid of her talents, and so we didn't encourage her in anything. And she had moved away; she just gotten married, and she was living in an old Victorian down in La Grange, Illinois. And I was kind of hesitant for her living in an old place because she really liked; she would have liked to have gone back to the Victorian times anyway. Oh. Well, one morning I called her to see how she was doing, and there was no answer. And she always promptly picked up the phone, so I was really worried. Like, where could she be? And if I was there, she probably wouldn't have been there. But then, later on, she called me, and she was crying and really upset. And I said, " What's the matter, honey?" And she said, " Well, Mom, you know, Tom got up and went to work, and I went back to sleep, and and I heard some noises outside. So I got up and I looked out the window, and she said, ' What I had heard was clip clopping, like on Mackinac Island, you know, horses.' And she said, ' The street was full of horses and carriages, and people were dressed in the old-fashioned way.'
+And my middle daughter was always a little afraid of her talents, and so we didn't encourage her in anything. And she had moved away; she'd just gotten married, and she was living in an old Victorian down in La Grange, Illinois. And I was kind of hesitant for her living in an old place because she really liked; she would have liked to have gone back to the Victorian times anyway. Oh. Well, one morning I called her to see how she was doing, and there was no answer. And she always promptly picked up the phone, so I was really worried. Like, where could she be? And if I was there, she probably wouldn't have been there. But then, later on, she called me, and she was crying and really upset. And I said, " What's the matter, honey?" And she said, " Well, Mom, you know, Tom got up and went to work, and I went back to sleep, and and I heard some noises outside. So I got up and I looked out the window, and she said, ' What I had heard was clip clopping, like on Mackinac Island, you know, horses.' And she said, ' The street was full of horses and carriages, and people were dressed in the old-fashioned way.'
 
 [01:40:23] Art Bell:  
 Holy mackerel! And
@@ -1470,7 +1470,7 @@ So you
 Should really be careful with with these things.
 
 [01:42:48] Art Bell:  
-I'm with you. I'm with you all the way there. And the
+I've got you. I'm with you all the way there. And the
 
 [01:42:50] Caller 20 (Lisa):  
 Cloud, you can do the cloud. You could learn it. You yourself could learn it. But then the cloud starts to get stronger than you are if you do it too much or you don't do it right. And
@@ -2443,7 +2443,7 @@ I know like ten minutes, ten minutes straight of just standing and staring, and 
 I hear you. So, for what it's worth, it was a darkened room, but with some natural light getting.
 
 [02:35:33] Caller 28 (Jeremy):  
-Yeah, with some natural. It was like a five o'clock light coming from outside one window. It's kind of a dark bluish light. It was really, you know, it wasn't completely dark. It's say maybe fifty percent dark.
+Yeah, with some natural. It was like a five o'clock light coming from outside one window. It was kind of a dark bluish light. It was really, you know, it wasn't completely dark. I'd say maybe fifty percent dark.
 
 [02:35:45] Art Bell:  
 Would you describe the experience as intriguing, desirable, frightening? What?
@@ -3768,7 +3768,7 @@ A couple quick hits.
 All right.
 
 [03:43:56] Caller 36 (Tom):  
-First of all, about the mirrors. Garry Shandling once said that he had something that said, "The mirror over my bed reads, objects appear larger than they are." But anyway, the great Colin Wilson. I don't know if he was on your show, Art, or one of your cohorts, but you should get him one. I have had an interest in mirrors for years, and every book I read, I will index it myself.
+First of all, about the mirrors. Garry Shandling once said that he had something that said, "The mirror over my bed reads, objects appear larger than they are." But anyway, the great Colin Wilson. I don't know if he was on your show, Art, or one of your cohorts, but you should get him on. I have had an interest in mirrors for years, and every book I read, I will index it myself.
 
 [03:44:24] Art Bell:  
 Well, you've heard a multitude of stories tonight. Some of them sounded absolutely straight on to me.
