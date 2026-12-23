@@ -188,7 +188,7 @@ Oh my! Do you have a couple of hours?
 No, I don't. I mean, in a nutshell, have you found it to be some kind of scam, or is it real? Do you expect those on the negative side, like Gary North, to be correct, or those on the positive side who say it'll all be fixed, no problem, it'll be a day like any other, or is it something in between?
 
 [00:26:16] Caller 3:  
-It is the most severe, disastrous that this country, in fact, the world has ever seen.
+It is the most severe disaster that this country, in fact, the world has ever seen.
 
 [00:26:24] Art Bell:  
 Oh.
@@ -1571,7 +1571,7 @@ Well, kind of in relation to the K2Y problem we've got.
 Y2K.
 
 [01:47:13] Caller 16:  
-Y2K. I'm sorry. It's early in the morning for me too. But he said, if I believe I heard him correct on the air, that if the problem arises, the supercomputer was going to fix it.
+Y2K. I'm sorry, sir. It's early in the morning for me too. But he said, if I believe I heard him correct on the air, that if the problem arises, the supercomputer was going to fix it.
 
 [01:47:28] Art Bell:  
 Yeah.
