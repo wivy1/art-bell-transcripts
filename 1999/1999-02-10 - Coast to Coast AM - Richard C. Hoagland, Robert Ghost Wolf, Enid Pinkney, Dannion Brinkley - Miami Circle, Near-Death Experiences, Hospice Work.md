@@ -1120,7 +1120,7 @@ I had to make the choice of having open heart surgery or die within a matter of 
 Well, with respect to what you tell dying veterans, there is also this. Just in case you are wrong, I guess it doesn't matter. You still feel like you're doing the right thing for them at the right time. Is that correct?
 
 [01:19:26] Dannion Brinkley:  
-I know I'm doing the right thing for him, but I don't tell him all the same stuff, Art.
+I know I'm doing the right thing for them, but I don't tell them all the same stuff, Art.
 
 [01:19:30] Art Bell:  
 All right, Dan, hold on. We're at a break point. We'll be right back. This is Coast to Coast AM.
@@ -1159,7 +1159,7 @@ Yeah, and you've gone and blown my cover.
 Have you learned to keep a lot of it to yourself?
 
 [01:22:28] Dannion Brinkley:  
-Yeah, I don't tell people everything. I try to tell people the things that I think help them grow in their spiritual way, and to try to give that kind of advice. I pick up so much about people.
+Yeah, I don't tell people everything. I try to tell people the things that I think will help them grow in their spiritual way, and to try to give that kind of advice. I pick up so much about people.
 
 [01:22:40] Art Bell:  
 Yeah.
@@ -1591,7 +1591,7 @@ Oh, it's real.
 Something real is going to come. There is going to be a great disturbance because of this Y2K thing.
 
 [01:54:18] Dannion Brinkley:  
-I think that Y2K really is the point of the beginning of the change of consciousness. I mean, when you have a time dated chip that they've known about for years and years.
+I think that Y2K really is the point of the beginning of the change of consciousness. I mean, when you have a time dated chip that they've known about for years and years and years.
 
 [01:54:33] Art Bell:  
 Yes.
@@ -2288,7 +2288,7 @@ Cold. Ooh. Okay. Actually, I had a question about what can you say? I didn't get
 Well, that was another earlier program, sir.
 
 [02:43:10] Caller 3:  
-Oh, I know. I know. I was asking when to ask him what he feels. I mean, he is psychic to some degree, correct?
+Oh, I know. I know. I was asking, I want to ask him what he feels. I mean, he is psychic to some degree, correct?
 
 [02:43:17] Art Bell:  
 Oh, absolutely.
@@ -2393,7 +2393,7 @@ I know. I hear that all the time.
 But
 
 [02:49:10] Dannion Brinkley:  
-We're but you see something to remember. Just like Art, what Art allows me to talk about. He lets me talk about like everyone else must talk about issues, but we're making a difference. Just you talking and you calling and Art being able to talk about it, people will venture. People will venture out. They will hunt their local hospice. They will start looking at this. They'll look at the rights because we're having to make decisions about our moms and dads and brothers and sisters. It's not a time to. It's not something to ponder. It's time for action. And the more we understand the process called death, the more we can truly empower ourselves to live life. And I'm trying. That's what I try to do. You know, I'm not. I'm a guy who has a pretty good time, and you know, I have a lot of fun in my life. Although it's very limited now because of all the crap I've been through, but I want people love this life. I think it's the that it's a great opportunity that we come to be co-creators and to live every moment and every day with as much joy and intensity and study and learning that we can possibly can. So
+We're but you see something to remember. Just like Art, what Art allows me to talk about. He lets me talk about like everyone else must talk about issues, but we're making a difference. Just you talking and you calling and Art being able to talk about it, people will venture. People will venture out. They will hunt their local hospice. They will start looking at this. They'll look at the rights because we're having to make decisions about our moms and dads and brothers and sisters. It's not a time to. It's not something to ponder. It's time for action. And the more we understand the process called death, the more we can truly empower ourselves to live life. And I'm trying. That's what I try to do. You know, I'm not. I'm a guy who has a pretty good time, and you know, I have a lot of fun in my life. Although it's very limited now because of all the crap I've been through, but I want people to love this life. I think it's the that it's a great opportunity that we come to be co-creators and to live every moment and every day with as much joy and intensity and study and learning that we can possibly can. So
 
 [02:50:14] Art Bell:  
 In other words, it's not like "Life's a bitch, then you die."
@@ -2683,7 +2683,7 @@ Oh good.
 Accepted that. It's still hard on me because I miss her because I loved her dearly.
 
 [03:02:21] Dannion Brinkley:  
-Oh yeah, but remember we all grieve. Don't let anybody tell you how to grieve. I mean, you take your time. You'll miss. You miss her. You can cry when you want to. You can laugh when you want to. But try to do this for me. Make you a list some afternoon of the funniest things that you ever saw happen between the two of you, or the funniest things she ever did. That is the key to be able to keep in close contact. It's not the sadness of the loss. It's the humor, the funny things of the lightness. And when you want to pull her close to you, pick a certain day or time, like her birthday, or a time you guys had special to you, and think of the really funny stuff that went on between the two of you and the senses of humor. And always the people that I always remember the sense of humor and of a person, and I can stay connected to them.
+Oh yeah, but remember we all grieve. Don't let anybody tell you how to grieve. I mean, you take your time. You'll miss. You miss her. You can cry when you want to. You can laugh when you want to. But try to do this for me. Make you a list some afternoon of the funniest things that you ever saw happen between the two of you, or the funniest things she ever did. That is the key to be able to keep in close contact. It's not the sadness or the loss. It's the humor, the funny things of the lightness. And when you want to pull her close to you, pick a certain day at a time, like her birthday, or a time you guys had special to you, and think of the really funny stuff that went on between the two of you and the senses of humor. And always the people that I always remember the sense of humor and of a person, and I can stay connected to them.
 
 [03:03:18] Caller 7 (Barb):  
 Another thing, we're going through a lot within the family now. I have two brothers that are totally destroying what family we have left.
@@ -2701,7 +2701,7 @@ The number one new legal field is probating wills and lawsuits dealing with prob
 I mean, they stole my mother's really her last will. She didn't. I know she wrote it on a piece of paper and she left a cassette tape. This is what I feel in my heart, and they went in and stole that, and now we have to take them to court to bring justice and honesty.
 
 [03:04:04] Art Bell:  
-Boy, you hit that one in the head, Dan.
+Boy, you hit that one on the head, Dan.
 
 [03:04:07] Caller 7 (Barb):  
 And it's like, you know, it's tearing. I mean, I don't sleep.
@@ -2743,7 +2743,7 @@ Hey, hi, Greg.
 Hi, Dannion. I can't tell you how pleased I am to talk to you. I've tried many times and failed.
 
 [03:05:33] Dannion Brinkley:  
-Oh well, thanks. Do I make you a fuzzy bunny when I talk?
+Oh well, thanks. Did I make you a fuzzy bunny when I talk?
 
 [03:05:37] Caller 8 (Greg):  
 What's that?
@@ -2767,7 +2767,7 @@ When the show first came on, my wife adores your works, and she says that someti
 Oh, thanks, Greg,
 
 [03:06:10] Caller 8 (Greg):  
-Dannion, the question that—it's not a question, but an experience that I had back in late '93. It's something that I've wanted to ask your opinion about for a while. My father-in-law died, who I cared and loved very much. I was very close to him. Matter of fact, as far as a man goes, I admired him probably very much more than anyone I've known. And I knew him for such a very short time. I married my wife in '89, so I knew him for maybe a little over five years total.
+Dannion, the question that—it's not a question, but it's an experience that I had back in late '93. It's something that I've wanted to ask your opinion about for a while. My father-in-law died, who I cared and loved very much. I was very close to him. Matter of fact, as far as a man goes, I admired him probably very much more than anyone I've known. And I knew him for such a very short time. I married my wife in '89, so I knew him for maybe a little over five years total.
 
 [03:06:44] Dannion Brinkley:  
 Oh, but he gave you good piece of advice when you were going through your job change.
