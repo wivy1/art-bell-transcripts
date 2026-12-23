@@ -1094,7 +1094,7 @@ You know, recording. So if it's pretty late, we and it usually is, we will wait 
 Uh huh. Is it like a committee? Do you all sit down and listen, or do you does one of you pick them out and then sort of play them for everybody?
 
 [01:10:51] Brendan Cook:  
-No, we all listen, you know, because all of us record, all five of us, and we all listen to our own recordings, and then you know we just we pick out what we hear, and then once we do hear something, we let everybody else hear it. They all, you know, think, you know, figure out what it's saying. Just in
+No, we all listen, you know, because all of us record, all five of us, and we all listen to our own recordings, and then you know we just we pick out what we hear, and then once we do hear something, we let everybody else hear it. We all, you know, think, you know, figure out what it's saying. Just in
 
 [01:11:08] Barbara McBeath:  
 Our two cents.

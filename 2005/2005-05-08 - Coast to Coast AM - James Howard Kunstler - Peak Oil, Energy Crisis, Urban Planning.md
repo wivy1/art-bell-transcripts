@@ -1317,7 +1317,7 @@ Well, I live in small town America. I live in upstate New York, in a classic Ame
 Wise Fool, really?
 
 [02:16:45] James Howard Kunstler:  
-It was an equivocal review, and what he said in a nutshell was: these ideas that Kunstler is retailing seem pretty far out, and I'm not sure whether we can believe them or not. But they also seem maybe kind of plausible, and maybe we ought to take them seriously. So he really didn't know which way to go. Finally, and I imagine there'll be a lot more of that. But as I said earlier, you know, I'm allergic to conspiracy theories. I just I think people generally overplay them, and I don't think that there will be any you know conspiracy to keep this information away from the public.
+It was an equivocal review, and what he said in a nutshell was: these ideas that Kunstler is retailing seem pretty far out, and I'm not sure whether we can believe him or not. But they also seem maybe kind of plausible, and maybe we ought to take them seriously. So he really didn't know which way to go. Finally, and I imagine there'll be a lot more of that. But as I said earlier, you know, I'm allergic to conspiracy theories. I just I think people generally overplay them, and I don't think that there will be any you know conspiracy to keep this information away from the public.
 
 [02:17:25] Art Bell:  
 Unless it's by the public themselves in just not wanting to hear it.
