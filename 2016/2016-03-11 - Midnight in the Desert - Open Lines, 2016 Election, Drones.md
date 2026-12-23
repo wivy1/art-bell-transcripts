@@ -789,7 +789,7 @@ Oh, it's great. We transmit worldwide. They're a great group of people.
 Yes, they are.
 
 [01:02:32] Caller 10 (James):  
-Okay, so I wanted to weigh in on the whole Trump thing, but first I think I want to ask a question that all of your diehard fans should be asking: How did Asia do on the regional spelling bee?
+Okay, so I wanted to weigh in on the whole Trump thing, but first I think I want to ask the question that all of your diehard fans should be asking: How did Asia do on the regional spelling bee?
 
 [01:02:44] Art Bell:  
 Okay, see what you think of this. I'm no fan, by the way, of Common Core, but Asia did this. She won the spelling bee in her classroom. That was the first thing she did. Then she won against the other, a third grade class in the school, and then she won. She's representing the school, the whole school. She went on to the big spelling bee, district wide.

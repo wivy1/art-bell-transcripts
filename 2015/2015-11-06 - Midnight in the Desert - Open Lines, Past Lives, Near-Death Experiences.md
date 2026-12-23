@@ -1921,7 +1921,7 @@ Makes sense. That's right.
 So so yeah. So sometimes I have trouble, but that day I had no problem. I'm I OBE'd myself into that hole and down in there, and I went to the door and went through went into the one door, opened it up, went into the other door, opened it up, and you're going to laugh. I opened it up, and inside of it was a whole bunch of people. Now these were people from older ages. There was an old lady cooking, a heavy set old lady cooking. There was an old man sitting on the table, a guy that had one leg. There was a little kid huddled up in the corner. There was this weird looking thing.
 
 [01:42:13] Art Bell:  
-You mean to sound like a Star Wars bar?
+It's beginning to sound like a Star Wars bar.
 
 [01:42:17] Caller 27 (Millie):  
 Almost like yeah. There was straw strewn around on the floor, and the strangest thing when they all seen me, they started singing, "Hail, hail, the gang's all here," and I just, Now in my mind, you know, they kind of told me. You know, I wanted to know what it was. I went around and was kind of like, I don't remember. It was a long time ago, and I was kind of talking to some of them, and they said that they're me. And I just kind of at one point.

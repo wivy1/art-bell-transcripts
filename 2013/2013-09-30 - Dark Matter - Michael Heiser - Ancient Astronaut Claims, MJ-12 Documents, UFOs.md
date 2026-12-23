@@ -362,7 +362,7 @@ No, the late Zecharia Sitchin did not need his head examined. What I think, and 
 No, but you think everything, everything pretty much that he thought was wrong.
 
 [01:16:11] Michael Heiser:  
-And I think his narrative, his explanation of the Sumerian text is completely wrong. What I think he actually did is you know he reads the text in translation, you know, using Kramer or some other known translation at the time, and I think he essentially created what you could loosely call an allegory. I think he tried to marry what he was reading with the characters and the mythologies, and then he would get into cosmological text, and he married that somewhat to Velikovsky, you know, the whole Worlds in Collision thing.
+And I think his narrative, his explanation of the Sumerian text is completely wrong. What I think he actually did is you know he reads the text in translation, you know, using Kramer or some other known translation at the time, and I think he essentially created what you could loosely call an allegory. I think he tried to marry what he was reading with the characters in the mythologies, and then he would get into cosmological text, and he married that somewhat to Velikovsky, you know, the whole Worlds in Collision thing.
 
 [01:16:47] Art Bell:  
 Right, right. Well, I interviewed him.

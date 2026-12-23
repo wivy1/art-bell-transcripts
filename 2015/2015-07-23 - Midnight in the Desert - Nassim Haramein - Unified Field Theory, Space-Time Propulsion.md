@@ -1478,7 +1478,7 @@ Yeah, very good. Absolutely. In fact, particles may be waves in the structure of
 That's it. We're out of time. My friend, it has been an honor to have you on the program. You've been amazing, and we're going to have you back again.
 
 [02:28:50] Nassim Haramein:  
-Art, it's an honor, and thank you so much for having me.
+Art, it's my honor, and thank you so much for having me.
 
 [02:28:53] Art Bell:  
 And gee, you know, tough it out there in Paris, huh?

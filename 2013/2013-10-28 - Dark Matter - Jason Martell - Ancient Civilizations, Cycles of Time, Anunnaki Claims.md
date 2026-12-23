@@ -393,7 +393,7 @@ Ballpark. When you say much older, give me an idea of how much older.
 10,500 BC and older, maybe between 10,500 BC to let's say 50,000 BC. So much further into our past. We've just now started to uncover sites, thankfully due to the work of a you know show on the History Channel that's now in its sixth season. I'm grateful to be a part of it, Ancient Aliens. They have been finding and researching sites that really were not even on the radar. Sites like Göbekli Tepe in Turkey.
 
 [01:01:32] Art Bell:  
-All right, now. What is the best evidence that you would cite from these programs, from that research of something that old?
+All right, Jason. What is the best evidence that you would cite from these programs, from that research of something that old?
 
 [01:01:42] Jason Martell:  
 I get that question a lot. I love it, and you know, I think for me the answer is vitrification. You have to. Some people might have to Google that. It is a good term, but vitrification means the heating of a stone until it becomes a molten state. And so, what we see, Art, is you know at Machu Picchu and Teotihuacan and Puma Punku and all these sites where the stones are perfectly fit together or carved out with these intricate patterns like putty. There's no way to explain how they did that. Other than they were heating the stone, some of these diorite granite, they would heat this stone somehow to a molten state. Then you can slice it in half, stick it together, drill holes through it, no problem, and then it hardens back into a stone. But we have no answer to explain what tools or how they were able to make granite into a molten state.

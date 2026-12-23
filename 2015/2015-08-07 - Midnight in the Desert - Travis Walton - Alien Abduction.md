@@ -1154,7 +1154,7 @@ Yeah, apparently either a hangar or maybe possibly a larger craft.
 And how did you get out of that?
 
 [01:43:48] Travis Walton:  
-Well, I was rendered unconscious, and but when I woke up, I was returned. So obviously they transported me to a vehicle after I was unconscious and brought me back. And in a way that really just reinforced my theory that it was with concern for my welfare. I mean, they could have dumped me off on some asteroid or even back in the woods where it happened, where I would have froze to death before I got help. So,
+Well, I was rendered unconscious, and but when I woke up, I was returned. So obviously they transported me to a vehicle after I was unconscious and brought me back. And in a way that really just reinforces my theory that it was with concern for my welfare. I mean, they could have dumped me off on some asteroid or even back in the woods where it happened, where I would have froze to death before I got help. So,
 
 [01:44:20] Caller 7:  
 But you didn't know the time that was happening, right? You didn't know when you were being transported. You didn't- that you- yeah, you have no consciousness of that at all, right?

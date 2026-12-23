@@ -366,7 +366,7 @@ I have to agree with that. Yes.
 Okay. Thank you. And in fifty years, they've had absence of evidence. I would just challenge you, Art. Before your time on Earth is done, you should make a call on whether it really should be considered to be evidence of absence.
 
 [00:34:22] Art Bell:  
-Brother. If I could have made that call, brother, I would have made it already. So thank you. It's a good question. It really is, and I would love to be able to make that call, but I can't any more than, well, I mean, you can, you have faith, but I can't make that call. I'm hopeful. The only way I can put it is I am hopeful. I hope there is a God, and if there isn't, I sure hope there isn't a devil. Right, that's kind of in a song somewhere, isn't it? Hello there, on our first time caller line, you're on the air.
+Brother. If I could have made that call, brother, I would have made it already. So thank you. It's a good question. It really is, and I would love to be able to make that call, but I can't any more than, well, I mean, you can, you have faith, but I can't make that call. I'm hopeful. The only way I can put it is I am hopeful. I hope there is God, and if there isn't, I sure hope there isn't a devil. Right, that's kind of in a song somewhere, isn't it? Hello there, on our first time caller line, you're on the air.
 
 [00:35:00] Caller 5 (Frank):  
 Hello, Art. This is Frank from Tennessee. I want to tell you this story right here. I was going to send you an email for your whatever you want to call it, Dead Air, Spooky Matter, or whatever you want to call it this year?

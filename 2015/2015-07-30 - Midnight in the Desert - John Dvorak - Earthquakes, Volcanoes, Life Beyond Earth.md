@@ -1946,7 +1946,7 @@ A mystery over a group picture. Everyone was having a good time until they notic
 It's not radio, but it is what's next. To cast your ray of light into the darkness. Please call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:18:12] Art Bell:  
-Again, everybody, we have included now the Leo Ashcraft newscast in the podcast because so many people asked for it. It is very, very unusual to be sure, unlike any other newscast you hear, and he does quite the job, no question. My guest is Doctor John Dvorak. He is in Hawaii with a bunch of frogs, I guess. Welcome back, Doctor.
+Again, everybody, we have included now the Leo Ashcraft newscast in the podcast because so many people ask for it. It is very, very unusual to be sure, unlike any other newscast you hear, and he does quite the job, no question. My guest is Doctor John Dvorak. He is in Hawaii with a bunch of frogs, I guess. Welcome back, Doctor.
 
 [02:18:40] John Dvorak:  
 Well, thank you.

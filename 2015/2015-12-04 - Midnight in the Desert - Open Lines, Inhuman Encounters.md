@@ -457,7 +457,7 @@ I couldn't remember. I was so young that I couldn't remember, Mr. Bell.
 Gotcha. Okay. Well, I appreciate the story. Thank you. What do y'all make out of that? A little bit of a nosebleed, maybe, and a big imagination. I don't know, but she did say alien, didn't she? So anything goes. Friday nights. The rest of the week, we do very serious guests, as you can tell. Monday, Tuesday, Wednesday, Thursday. If Fridays come, it's anything goes. Whatever you want to talk about is fair game. On our special line, somebody who met something eye to eye, face to face. You're on the air. Where are you calling from?
 
 [00:33:51] Caller 5 (Steve):  
-Would that be me you're talking to?
+That be me you're talking to?
 
 [00:33:52] Art Bell:  
 That would be you.
