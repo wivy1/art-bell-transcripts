@@ -774,7 +774,7 @@ But in terms of flat out lies, his work with the government that you documented 
 Well, no, actually, it doesn't surprise me that he's caught fibbing a couple times. I read the book and I wondered it sometimes when I was reading it whether it was all the truth or not. But I just want to get one thing clear here. You're saying that there's not really been much back engineering of anything. That all those statements are.
 
 [01:31:19] Art Bell:  
-Well, no, no, no. He was saying Philip Corso didn't tell the truth. Now look, if somebody lies, I'm sorry, but if I was an attorney and I was in court, I would have the whole damn thing thrown out successfully if I proved he lied.
+Well, no, no, no. You were saying Philip Corso didn't tell the truth. Now look, if somebody lies, I'm sorry, but if I was an attorney and I was in court, I would have the whole damn thing thrown out successfully if I proved he lied.
 
 [01:31:34] Jay Weidner:  
 Yep.

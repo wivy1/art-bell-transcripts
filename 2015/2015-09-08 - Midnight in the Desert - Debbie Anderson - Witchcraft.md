@@ -2032,7 +2032,7 @@ Well,
 No.
 
 [02:04:08] Art Bell:  
-She has a job. She has a job to defend somebody, and that you've really got to understand that's what an attorney does. If they don't do it, the bar will go after them. You you present a zealous defense no matter what, and if you don't, you're not doing your job. Right.
+She has a job. She has a job to defend somebody, and that you've really got to understand that's what an attorney does. If they don't do it, the bar will go after him. You you present a zealous defense no matter what, and if you don't, you're not doing your job. Right.
 
 [02:04:25] Debbie Anderson:  
 Exactly. I'm not doing my job, and I pride myself on doing my job well.

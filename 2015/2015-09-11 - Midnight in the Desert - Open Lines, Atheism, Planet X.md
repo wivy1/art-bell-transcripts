@@ -1546,7 +1546,7 @@ I just mean it. What What has he studied, or what has he What has he delved into
 You don't have to study anything to not believe in God.
 
 [01:20:17] Caller 20:  
-I understand. I just if you're going to have some sort of a debate, you have. I just want to know kind of where he's coming from and what he's studied or what he knows. That's all.
+I understand. I just if you're going to have some sort of a debate, you have. I just want to know kind of where he's coming from and what what he studied or what he knows. That's all.
 
 [01:20:25] Art Bell:  
 I see.

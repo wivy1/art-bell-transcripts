@@ -11,7 +11,7 @@ That's "Venus," Shocking Blue on WTWW, ladies and gentlemen. The Art Bell Show d
 From the high desert and the great American Southwest, I bid you good morning, good afternoon, good evening, wherever you are in the universe and the world. We're covering it all with a brand new program called Midnight in the Desert. I'm Art Bell, and it is my pleasure to be here. It's going to be an interesting evening. The first thing we're going to do is cover the genesis of the name of the program. Now let's think about it a little bit. Midnight in the desert. Where have you heard that before? Midnight in the desert. Midnight in the desert. Let me think about that. Oh yes, there's this lovely gal in Nashville. There's this lovely gal in Nashville who. I'm hearing music. I wonder where that's coming from. It's really strange. Ah, now it's gone. All right. There's a lovely gal in Nashville who sang it for me, and her name is Crystal Gayle. Crystal, welcome to the program.
 
 [00:03:54] Crystal Gayle:  
-Well, thank you for having me on. I'm so excited.
+Well, thank you for having me on. I was so excited.
 
 [00:04:00] Art Bell:  
 I guess now I should reach back. I should tell everybody that one day you came to my house here in Nevada. You came all the way to Pahrump, Nevada, and handed me a song on a CD, and it blew me away. And then, Crystal, as time went on, and you said, "I sang this for you. Here you go. It's yours." And as time went on, I fell more and more and more in love with the song. It's the last song I play every single night. And so, first of all, I guess I would like to ask about the genesis of this song. Did you write it yourself?

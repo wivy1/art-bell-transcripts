@@ -1990,7 +1990,7 @@ Really?
 Yeah, I couldn't believe it. To hear you say that, it's so cool because that's exactly what I did.
 
 [02:04:16] Caller 9:  
-The first night that I well, the first time I had, I fell out of my body and I was laying on the floor, looking up at my legs on the bed, and it was like, and then boom, I was back. But then the next night, I was able to completely just roll out, and I got to the foot of the bed, and I was standing there. I could see my wife and myself sleeping, and I was a little hesitant to leave the room. And I did, I don't know, like triple somersaults and stuff right there. It was just amazing. And then I was back. And after that, I got brave, and I thought, okay, I'm going to go somewhere, and I dove through the front windows in the bedroom, which I thought was going to take me out into like my front yard, and I ended up in the tunnel with the light at the end.
+The first night that I well, the first time I had, I fell out of my body and I was laying on the floor, looking up at my legs on the bed, and it was like, and then boom, I was back. But then the next night, I was able to completely just roll out, and I got to the foot of the bed, and I was standing there. I could see my wife and myself sleeping, and I was a little hesitant to leave the room. And I did. I did like triple somersaults and stuff right there. It was just amazing. And then I was back. And after that, I got brave, and I thought, okay, I'm going to go somewhere, and I dove through the front windows in the bedroom, which I thought was going to take me out into like my front yard, and I ended up in the tunnel with the light at the end.
 
 [02:05:05] Art Bell:  
 Wow.

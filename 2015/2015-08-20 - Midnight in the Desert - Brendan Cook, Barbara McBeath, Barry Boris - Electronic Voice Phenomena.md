@@ -2467,7 +2467,7 @@ Yes.
 I think it was. To me, it sounded almost like it was something being said backwards, like it was being played backwards. Have you ever received any noises that like- Have you ever played any of this backwards? Do you ever maybe inaudible noise maybe backwards because it just had that feel like playing a record backwards or something just for that particular one. So I was wondering.
 
 [02:00:54] Barry Boris:  
-I'll take this one. We actually have. It isn't something that we did on a regular basis because we were trying to prove one thing, and by playing it reverse, we didn't want to take away from that. But we were at a local, well, it was a bookstore at one time, and they were doing new age stuff, and I actually recorded something that we couldn't audibly make out what it was saying, and when we played it in reverse, it said, "Now you can hear it."
+I'll take this one. We actually have. It isn't something that we did on a regular basis because we're trying to prove one thing, and by playing it reverse, we didn't want to take away from that. But we were at a local, well, it was a bookstore at one time, and they were doing new age stuff, and I actually recorded something that we couldn't audibly make out what it was saying, and when we played it in reverse, it said, "Now you can hear it."
 
 [02:01:25] Caller 5:  
 Wow.

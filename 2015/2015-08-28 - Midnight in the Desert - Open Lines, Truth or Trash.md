@@ -549,7 +549,7 @@ Really?
 Yeah, I mean, I served in the military. I was in the United States Air Force. Two minutes in, I'm surprised he. I knew guys who worked on flight crews. If you put your bag over a line, they would jack you up. Okay. And he didn't sound like he got very jacked up. I mean, the $650 fine is a lot, but
 
 [00:25:09] Art Bell:  
-Okay. All right. Well, he was really in. All right, Johnny. Hold it there. So trash, Tom.
+Okay. All right. Well, he's really in. All right, Johnny. Hold it there. So trash, Tom.
 
 [00:25:16] Caller 9 (Tom):  
 I'm gonna say trash too because you know you were - he was just going to eat a sandwich and to look around and he's saying -
@@ -837,7 +837,7 @@ Really?
 Yes. So you have to imagine.
 
 [00:35:30] Art Bell:  
-No, no, wait a minute. You're on an airplane, right?
+No, no, wait a minute. You were on an airplane, right?
 
 [00:35:33] Caller 17 (Sandra):  
 Well, it didn't happen on the airplane, but it was my first jet plane.
