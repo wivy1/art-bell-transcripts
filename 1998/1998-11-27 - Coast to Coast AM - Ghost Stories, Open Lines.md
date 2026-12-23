@@ -2353,7 +2353,7 @@ It seems like it feels like a restless kind of spirit. Like she doesn't want to 
 Precisely.
 
 [02:30:22] Caller 22 (Heidi):  
-Switching on the house lights and pounding up in the stairways and messing with the curtains and everything.
+Flicking on the house lights and pounding up in the stairways and messing with the curtains and everything.
 
 [02:30:28] Art Bell:  
 Heidi, how did the play go?
