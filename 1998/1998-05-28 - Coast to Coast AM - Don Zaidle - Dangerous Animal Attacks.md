@@ -954,7 +954,13 @@ I get faxes like that. How lucky were you?
 You know, it's great being a person people love to hate.
 
 [01:07:06] Art Bell:  
-God, I hope someone from PETA calls. Oh, really? All right, let's go to the phones. First time caller line. You're on the air with Don Zaidle. Hi.
+God, I hope someone from PETA calls.
+
+[01:07:08] Don Zaidle:  
+Oh, really?
+
+[01:07:09] Art Bell:  
+All right, let's go to the phones. First time caller line. You're on the air with Don Zaidle. Hi.
 
 [01:07:13] Caller 1:  
 Hey, how are you?

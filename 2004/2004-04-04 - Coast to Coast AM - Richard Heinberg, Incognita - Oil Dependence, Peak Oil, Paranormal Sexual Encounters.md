@@ -1318,11 +1318,11 @@ So-
 [02:07:12] Richard Heinberg:  
 Well, you know, it's like I said, it's been a great party, and in some ways I think it's worth enjoying as it winds down. What we have, I mean, the automobile as art form. Sure.
 
-[02:07:23] Art Bell:  
-Yes.
-
 [02:07:23] Richard Heinberg:  
 I can appreciate that.
+
+[02:07:23] Art Bell:  
+Yes.
 
 [02:07:25] Art Bell:  
 Yes, there is that. And so how much, even though the first couple of guests may have wandered to the door and be on the way out, the party's ending. For how much longer can we have a general expectation of the party rolling on?
@@ -1832,7 +1832,7 @@ I agree, and it's taken me a while to get used to the idea too, and I'm certainl
 I hope you are. I have a nagging suspicion that you're not. First time caller line, you're on the air with Richard Heinberg. Hi,
 
 [02:37:50] Caller 16:  
-How you doing? I'll tell you, you know, I'm calling from Glen Mills, Pennsylvania, and I started listening to you in '96 when I went to Vegas, and I've been listening ever since. You're doing a great job.
+How you doing? I'll tell you, you know, I'm calling from Glen Mills, Pennsylvania, Art, and I started listening to you in '96 when I went to Vegas, and I've been listening ever since. You're doing a great job.
 
 [02:38:01] Art Bell:  
 Thank you.
