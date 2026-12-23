@@ -904,7 +904,7 @@ Well, as I mentioned, I can't now unhear this. Now I'm going to worry about this
 Now, Michael, see what you did.
 
 [01:46:26] Michael Sebastian:  
-I can bet that Art's going to be HUing every night. Now I know it.
+I can bet that Art's going to be HUing every night now. I know it.
 
 [01:46:29] Art Bell:  
 Oh, you've got it, and then so if I were, if somebody were to shoot me in a dream, I could be shot dead.
