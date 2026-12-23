@@ -511,7 +511,7 @@ Okay. Sorry, I just ran out of my room. The radio's on in there. You're getting 
 Mm-hmm.
 
 [01:05:08] Caller 11 (Donna):  
-Just a lot of bleed over of another station, totally cutting you out. Anyway, I've been trying to get hold of you forever to see if you would have Thunder Strikes on again.
+Just a lot of bleed over of another station, totally cut me out. Anyway, I've been trying to get hold of you forever to see if you would have Thunder Strikes on again.
 
 [01:05:18] Art Bell:  
 Thunder Strikes. Yeah. Yes. You mean the man who?
