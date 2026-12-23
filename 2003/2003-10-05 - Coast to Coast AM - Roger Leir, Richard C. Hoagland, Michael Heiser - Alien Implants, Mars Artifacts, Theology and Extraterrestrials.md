@@ -1898,7 +1898,7 @@ Two five nine five two two zero zero. And you should call during business hours,
 Now, for those who are not going to make it because they're going to delay and dally and put it off and procrastinate, we've arranged to have this videotaped art, and we're going to be very quickly after the conference, within four to six weeks, we will have the tapes of the entire day available. And there's a pre-order form on Mike's site for that. And what we're going to do with these tapes, and this is very important, we're going to send them to other departments, university departments all over the country, so people can see how this plays in Peoria. Okay. It's actually not that far from Peoria. No thanks. And it's basically a grassroots campaign to put this question front and center. Whose time has come? If this is real, what the heck does it mean?
 
 [01:53:46] Art Bell:  
-Well, all right, I can play a part here, Richard, very easily. You say I look at this. You put all of this in front of me, and as a fundamentalist, what do I think? I think it's the devil's work. I think you're being led down the path. You're being lied to because that is what Lucifer does. That's what he does, and you're going to be led down the path into worshiping false gods. You're led away from God's path. It's the devil's work.
+Well, all right, I can play a part here, Richard, very easily. You say I look at this. You've put all of this in front of me, and as a fundamentalist, what do I think? I think it's the devil's work. I think you're being led down the path. You're being lied to because that is what Lucifer does. That's what he does, and you're going to be led down the path into worshiping false gods. You're led away from God's path. It's the devil's work.
 
 [01:54:11] Michael Heiser:  
 You know what, Art? When we when you came back on the air, you were expressed a little concern about us using the conference time to teach people something different. That isn't actually what what's going to take place at the conference.
@@ -1928,7 +1928,7 @@ Boy, talk about having your cake and eating it too.
 No, it.
 
 [01:54:54] Art Bell:  
-Ah, yeah, yeah. In other words, we were here with the dinosaurs, Mike. We were here with the dinosaurs. Create it, boom, just down there like that.
+Ah, yeah, yeah. In other words, we were here with the dinosaurs, Mike. We were here with the dinosaurs. Created, boom, just down there like that.
 
 [01:55:01] Michael Heiser:  
 No.
@@ -2063,7 +2063,7 @@ Yeah, don't worry, they'll show up.
 But if if if people show up and and the tapes sell out and we can get other institutions like Georgetown, I would love to hold this in Washington at Georgetown, because among the people that we could get in the audience would be congressional people and congressional staff people to listen to other real people responding and debating and discussing this third rail of this issue, which is the theological implications of man created only here.
 
 [02:00:59] Art Bell:  
-Well, it may be the first tier, really, because until this gets settled or dealt with in some way or another, it potentially is stopping everything. Richard, missions to Mars and a lot other things that I can think about.
+Well, it may be the first tier, really, because until this gets settled or dealt with in some way or another, it potentially is stopping everything. Richard, missions to Mars and a lot of other things that I can think about.
 
 [02:01:16] Michael Heiser:  
 I think you know another thing we're trying to offer, just from my perspective, is that look, we're not we don't want to create the impression that Richard and I or anybody else on the panel agree in toto. We we do agree. I think in principle that hey, we want to know. We want the truth to be known. The people do have a right to know. From my side, it's I'm thinking. Look, you know this can theism can bear the weight of this. All right. It's on the one hand, you're correct, Art, that there will be a lot of people who will not bother to think. Well, welcome to the world of theology. I mean, this is this is just the way it is. You know, Richard's accustomed to uphill battles, trying to get people to think about these things. You know, in in his line of
@@ -2222,7 +2222,7 @@ Okay, it's October 25th, which is a Saturday.
 It's two weeks from now.
 
 [02:10:53] Michael Heiser:  
-Yep. Boy, doesn't seems just so short. It's an all day event, eight in the morning till nine at night. Eight o'clock is the registration on site. By the way, and we'll go into the wee hours of the night, so to speak. The number again is two six two five nine five two two zero zero. That's what you call to register, and the cost-I don't think I mentioned the cost last time-is twenty-five dollars. Now this this is an all-day pass and two catered meals, so I mean you just can't beat it.
+Yep. Boy, it seems just so short. It's an all day event, eight in the morning till nine at night. Eight o'clock is the registration on site. By the way, and we'll go into the wee hours of the night, so to speak. The number again is two six two five nine five two two zero zero. That's what you call to register, and the cost-I don't think I mentioned the cost last time-is twenty-five dollars. Now this this is an all-day pass and two catered meals, so I mean you just can't beat it.
 
 [02:11:30] Art Bell:  
 Okay. All right. All right.
@@ -2341,7 +2341,7 @@ We're not marginalizing; we're talking to them.
 Well, but but but by your very statements about how small their numbers are, and I'm not even sure you're right about that.
 
 [02:18:15] Michael Heiser:  
-Well, I'm quite confident in in that. I mean, that is the environment I initially, religiously speaking, came from. When I when I use the word marginalized, I I'm referring to their numbers. I'm not referring to them as as people or anything like that. I mean, my my concern is with the broader evangelical world. Okay, they're going to the resistance is going to be there if, as I said, depending on on how it's packaged. The Christian community, the academic Christian community, and there is a very large, active academic Christian community within the evangelical spectrum, has always adapted to things like this. Let me just give you an example: the whole quantum model, the whole quantum physics thing. Initially, when that came out, it was like, oh, this is just the boogeyman. This is just a tremendous threat. I mean, once people started thinking about it, they realized, wow, you know, this can really give us a lot of insight onto a number of theological issues. And once again, and I think the ET thing, if Richard's right, I mean, if this actually pans out in a reality someday, once again, I think theism can sustain this. It has sustained many things. You know, from a theistic perspective, we believe that God is the creator. He knows how the universe ticks. We discover it, and we go on.
+Well, I'm quite confident in in that. I mean, that is the environment I initially, religiously speaking, came from. When I when I use the word marginalized, I I'm referring to their numbers. I'm not referring to them as as people or anything like that. I mean, my my concern is with the broader evangelical world. Okay, they're going to the resistance is going to be there if, as I said, depending on on how it's packaged. The Christian community, the academic Christian community, and there is a very large, active academic Christian community within the evangelical spectrum, has always adapted to things like this. Let me just give you an example: the whole quantum model, the whole quantum physics thing. Initially, when that came out, it was like, oh, this is just the boogeyman. This is just a tremendous threat. I mean, once people started thinking about it, they realized, wow, you know, this can really give us a lot of insight onto a number of theological issues. And once again, and I think the ET thing, if Richard's right, I mean, if this actually pans out into reality someday, once again, I think theism can sustain this. It has sustained many things. You know, from a theistic perspective, we believe that God is the creator. He knows how the universe ticks. We discover it, and we go on.
 
 [02:19:45] Art Bell:  
 Well, a lot of this, though, gentlemen, is going to depend on how this occurs. And many qualified guests have said to me, " Okay, Art, fine. If we get a signal from 10,000 light years away, and that's announced to the the world, the world will handle that reasonably well. Yes, there'll be a lot of speculation and nervousness and all that, but it'll be handled pretty well because it's 10,000 light years away, and we'll just have lots of questions about it, like we do about religion anyway. Now, however, if there is something really traumatic, like a real-time landing in Atlanta, for example, I mean, you know, something really serious, and we're presented with the fact, for example, that we've been authored and tampered with for some time now, and that our genetic fathers just walked down that corrugated, unknown metallic thing there from the saucer, and these are our fathers, these are our creators. That would not be handled so well.
@@ -2353,7 +2353,7 @@ Well, the first, the first question of thinking Christian is going to ask is, ho
 Let me read.
 
 [02:21:17] Michael Heiser:  
-There is a significant disconnect here, but I again I have to agree with Art that people aren't gonna. I understand what you're saying. That a lot of people aren't going to even ask the question: Is there a disconnect? They're going to just react.
+There is a significant disconnect here, but I again I have to agree with you, Art, that people aren't gonna. I understand what you're saying. That a lot of people aren't going to even ask the question: Is there a disconnect? They're going to just react.
 
 [02:21:30] Art Bell:  
 Now I don't minimize what you guys are doing because it is my belief that the Brookings report governs what we do now. It governs what we're not told right now. It it certainly allows for secrecy and top secrecy and levels a million times above that of things that we're never going to know about. It laid the groundwork for that. It it was the baseline for all of that, and they like to keep secrets anyway. So they just will cite that forevermore, and maybe they're not wrong.
@@ -2857,7 +2857,7 @@ It will be in Kenosha, Wisconsin, which is just south of Milwaukee, and the numb
 That's a good deal. All right.
 
 [02:49:06] Richard C. Hoagland:  
-There are links on Enterprise main page, and if you want an 800 number to get the videos, if you can't make it to Kenosha, it's 1-800-350-4639.
+And there are links on Enterprise main page, and if you want an 800 number to get the videos, if you can't make it to Kenosha, it's 1-800-350-4639.
 
 [02:49:18] Art Bell:  
 All right, you two. Good night.

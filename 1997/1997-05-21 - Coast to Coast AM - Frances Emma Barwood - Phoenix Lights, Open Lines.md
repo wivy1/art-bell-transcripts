@@ -512,7 +512,7 @@ Very slow.
 Very slow and utterly quiet. I mean, out here where I am, you can hear crickets at a quarter mile, and I could hear them as this thing came directly over our head. No known propulsion system that I'm aware of can do that. Frances, I want you to hold on because I want to take some calls from Phoenix. All right, so stay right there and we'll do a little more after the top of the hour. My guest is a Phoenix councilwoman named Frances Barwood, who appears to be in some trouble for just asking questions about what happened over Phoenix. If you are one of the five people, you can put that one in quotes, who saw this object, I would very much appreciate a call from you at about this point, and we'll get you on the air after the top of the hour from the High Desert. I'm Art Bell.
 
 [00:41:54] Art Bell:  
-My guest is Phoenix Councilwoman Frances Barwood. She had the guts to ask a few questions that seem to have her in all kinds of trouble. Aside from what other political troubles may be looming on the horizon, she dared to ask about the lights, the massive, massive lights that appeared over the city of Phoenix. It's a big city, folks. A couple million people in the Phoenix area. And so we're talking with her, and there's more to the story. Stand by. Once again, I've got the lines open specifically for Phoenix. If you saw the lights, if you know about the story, then we would encourage you to participate. We're going to be getting to the phones in just a moment. Now, once again, back to Frances Barwood, a council lady, a councilwoman, I guess, for the city of Phoenix for at least a while longer, huh?
+My guest is Phoenix Councilwoman Frances Barwood. She had the guts to ask a few questions that seemed to have her in all kinds of trouble. Aside from what other political troubles may be looming on the horizon, she dared to ask about the lights, the massive, massive lights that appeared over the city of Phoenix. It's a big city, folks. A couple million people in the Phoenix area. And so we're talking with her, and there's more to the story. Stand by. Once again, I've got the lines open specifically for Phoenix. If you saw the lights, if you know about the story, then we would encourage you to participate. We're going to be getting to the phones in just a moment. Now, once again, back to Frances Barwood, a council lady, a councilwoman, I guess, for the city of Phoenix for at least a while longer, huh?
 
 [00:42:54] Frances Emma Barwood:  
 Yeah, that's true.
@@ -737,7 +737,7 @@ Well, that's true, but I would think I'm thinking it's probably some you know so
 And they were being kind of obvious,
 
 [00:53:53] Caller 2:  
-Right? That seems strange, but I watched it for a good five minutes. Fly third to the north and directly straight line to the south towards Tucson until it went out of the horizon. I wish I would have thought to grab my video camera, you know. I, but I didn't even think, you know, didn't even.
+Right? That seems strange, but I watched it for a good five minutes. Fly third to the north and directly straight line to the south towards Tucson until it went out of the horizon. I would have thought I'd grab my video camera, you know. I, but I didn't even think, you know, didn't even.
 
 [00:54:11] Art Bell:  
 Well, apparently, lots of people, or at least enough people, did grab video cameras, and there's plenty for footage circulating around. Although I must say, after the initial running of the footage, it's like you didn't see it again. And this is one of the more massive sightings anywhere in a long time. And suddenly, the the footage kind of disappeared from the radar scopes. No pun intended.
@@ -839,7 +839,7 @@ Yeah, I think it started the next day because of the video. the only video they 
 Yes, indeed. How do you feel about the city's reaction? Now, I read the piece by the Republic on the air, and the city's reaction seems to be, we don't want to investigate anything like that.
 
 [00:59:18] Caller 3 (Scott):  
-It seems to be nervous. It seems to be a nervous reaction. The only thing I've heard from the mayor, any quote that I, it may not even be a real quote, but it seems that he said there are no UFOs over Phoenix. And that's where the terminology of UFO gets confused. People forget it. It doesn't mean it's something from outer space. It just we don't know what it is.
+It seems to be nervous. It seems to be a nervous reaction. The only thing I've heard from the mayor, any quote that I, it may not even be a real quote, but it seems that he said there are no UFOs over Phoenix. And that's where the terminology of UFO gets confused. People forget it. It doesn't mean it's something from outer space. It's just, we don't know what it is.
 
 [00:59:41] Art Bell:  
 In other words, we don't want any of those things over our city. We don't want to talk about it.
@@ -2998,7 +2998,7 @@ Hello, Art. Super Dave up here in the HAARP country, Alaska.
 Super Dave. All right, I like that name, Super Dave.
 
 [03:02:08] Caller 29 (Super Dave):  
-Right. I just wanted to let you know that well, JC was hilarious. I was rolling.
+All right. I just wanted to let you know that well, JC was hilarious. I was rolling.
 
 [03:02:13] Art Bell:  
 That was. I don't know. I you know I don't even know what to make of that guy. I I vacillate between thinking, you know, that he is just a put on, but you know what? I really I really don't think he is because I put him on the air one night for an hour. I said, JC, I'm going to have you. You remember that, do you?
@@ -3196,7 +3196,7 @@ Good evening, Art, or should say good morning. I'm calling from Fairbanks, Alask
 Well, even there, I think it's solidly morning now.
 
 [03:13:01] Caller 31:  
-Yes, it is. I'm so glad I got through. Art, I want to say two things. I listened to you the night that you asked us to meditate or to send our thoughts to whatever intelligences out there.
+Yes, it is. I'm so glad I got through. Art, I want to say two things. I listened to you the night that you asked us to meditate or to send our thoughts to whatever intelligence is out there.
 
 [03:13:20] Art Bell:  
 Yes.
