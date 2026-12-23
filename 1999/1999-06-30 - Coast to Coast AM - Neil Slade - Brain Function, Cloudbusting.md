@@ -139,7 +139,7 @@ He was extremely successful. In fact, what would happen is that the kids would c
 All right, what accounts? What methods did he use that you can tell us about that accounted for that much success?
 
 [00:12:29] Neil Slade:  
-Well, the first thing he began to do is there were a couple of methods that he used, and these are things that I also teach my students and people who buy the books. All these methods are, you know, continue to let people know. One of them is called self trauma drama, and what it is, it's a method that he developed, utilizing practices and theories that came from a variety of psychiatric types of sources. And essentially, what you're doing is you're reprogramming negative conditioning and memories in the brain. When people get into trouble and have bad behaviors,
+Well, the first thing he began to do is there were a couple of methods that he used, and these are things that I also teach my students and people who buy the books. All these methods are, you know, I continue to let people know. One of them is called self trauma drama, and what it is, it's a method that he developed, utilizing practices and theories that came from a variety of psychiatric types of sources. And essentially, what you're doing is you're reprogramming negative conditioning and memories in the brain. When people get into trouble and have bad behaviors,
 
 [00:13:17] Art Bell:  
 Right?
@@ -688,7 +688,7 @@ By the way, you know, even as far out as some of these things I'm talking about,
 Oh no kidding.
 
 [00:46:20] Neil Slade:  
-And you know, I mean, these guys are no dummy, and they're doing a very enthusiastic review of all the materials this next month. So you know, people should know that you know I'm. This is not some crazy thing. This is all coming out of the newest science.
+And you know, I mean, these guys are no dummies, and they're doing a very enthusiastic review of all the materials this next month. So you know, people should know that you know I'm. This is not some crazy thing. This is all coming out of the newest science.
 
 [00:46:37] Art Bell:  
 So Mensa then is prepared to review your material.
@@ -718,7 +718,7 @@ Okay. If you want some more information or books, just call 1-888-331-7589, and 
 What do they get there?
 
 [00:47:30] Neil Slade:  
-I've got a couple books. I've got the newest book is called Brain Magic, and it's $12.95. And it's a month-long series of exercises that we will teach you how to turn on all the infinity circuits in your brain and do all these things we're talking about. There's a book called The Frontal Lobes Supercharge, which was the book that came out before that, and that really goes into detail of how to click your amygdala forward and why the brain works the way it does. And then there's a thing called the Complete Brain Book and Music Set, which to my surprise, as many people are buying as anything, and it's got three brain books, those two books and another brain book, and eight hours of special brain music and audio book cassette, and an interview with T.D. Lingo radio interview, and that's $59. That's 25 years of work that I put into that, and people tell me I'm crazy to sell for $59, but I don't. I want more people to get this, so I keep everything like as cheap as I possibly can, and also I almost never get anything returned. People are wild about these books when they get them, and very satisfied. So end of commercial.
+I've got a couple books. I've got the newest book is called Brain Magic, and it's $12.95. And it's a month-long series of exercises that we will teach you how to turn on all the infinity circuits in your brain and do all these things we're talking about. There's a book called The Frontal Lobes Supercharge, which was the book that came out before that, and that really goes into detail of how to click your amygdala forward and why the brain works the way it does. And then there's a thing called the Complete Brain Book and Music Set, which to my surprise, as many people are buying as anything, and it's got three brain books, those two books and another brain book, and eight hours of special brain music and audio book cassette, and an interview with T.D. Lingo radio interview, and that's $59. That's 25 years of work that I put into that, and people tell me I'm crazy to sell it for $59, but I don't. I want more people to get this, so I keep everything like as cheap as I possibly can, and also I almost never get anything returned. People are wild about these books when they get them, and very satisfied. So end of commercial.
 
 [00:48:39] Art Bell:  
 All right. Well, I'm glad to help you out there. I think that obviously you stimulate interest, and people who want to look into this further should read the books.
