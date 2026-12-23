@@ -2689,7 +2689,7 @@ And the station out of Portland, I can't remember the call letters though.
 KEX.
 
 [02:25:59] Caller 21 (Lonnie):  
-And then when I'm up against Hood, and I can't get the signal, I pick up KOMO out of Seattle.
+And then when I'm up against Hood, and I can't get their signal, I pick up KOMO out of Seattle.
 
 [02:26:03] Art Bell:  
 KOMO 1000, yes, sure.
@@ -2839,7 +2839,7 @@ Yeah, I drove for 14 years over the road. Now I'm a night dispatcher for a truck
 Oh, you are.
 
 [02:30:02] Caller 25:  
-Yeah. Now the main reason that that I listen to you is that it kept my mind active. Late at night, when I'm rolling down the road and I listen to country music or rock music, any type of music really, it's a mood depressor. It either depresses you and puts you to sleep, or you just keep hearing the same thing and you get bored. But on your show, everything was all new. It was exciting. It got your mind thinking.
+Yeah. Now the main reason that that I listen to you is that it kept my mind active. Late at night, when I'm rolling down the road and I listen to country music or rock music, any type of music really, it's a mood depressor. It either depresses you and puts you to sleep, or you just keep hearing the same thing and you get bored. But on your show, everything was all new. It was exciting and got your mind thinking.
 
 [02:30:25] Art Bell:  
 And the time passes quickly.
@@ -3055,7 +3055,7 @@ Okay, I'm down here just north of Wichita, Kansas.
 Yes, sir.
 
 [02:34:37] Caller 30:  
-And I'll tell you, I'd rather listen to you than any of the truckers' networks because, well, I mean, like the other the other driver said, it's it keeps your mind active. It keeps you thinking.
+And I tell you, I'd rather listen to you than any of the truckers' networks because, well, I mean, like the other the other driver said, it's it keeps your mind active. It keeps you thinking.
 
 [02:34:49] Art Bell:  
 Well, what do you hear from other truckers? I'm sure you must talk to other people about what they listen to.

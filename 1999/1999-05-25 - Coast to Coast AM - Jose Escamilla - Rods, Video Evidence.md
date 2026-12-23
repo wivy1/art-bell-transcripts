@@ -1795,7 +1795,7 @@ Yes. Hello.
 Hello.
 
 [01:47:12] Caller 13 (Bud Z):  
-Hi. This is Bud Z from Potland, Oregon.
+Hi. This is Bud Z from Portland, Oregon.
 
 [01:47:17] Art Bell:  
 Hello, Bud.

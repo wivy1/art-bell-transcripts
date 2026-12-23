@@ -319,7 +319,7 @@ And that's where we're going to go. Now, orbs are generally 90- I'm going to say
 All right, Doctor. So what you and I are going to tangle a little bit on orbs, I think, or maybe not. Yeah, well, maybe you can prove to me that I'm wrong. Let's back up. How do you know, or do you know that ghosts are real? And let's define it so that we know what we're talking about. When I say ghost, I mean an entity that has once been alive as a human being and is now presenting itself in a different form. That is what I mean by ghost.
 
 [00:38:27] Michael Lynch:  
-Right, right. Now, a ghost. How would we know that it is real? Because it has an energy signature that reveals itself, and that is what we're after. A 10-watt light bulb has a glow signature, just like a you know similar to a hundred, but we can tell by the basic density of the light that it is a different type of entity, so a lot of this deals with energy. It is energy signature. It is a plasma form.
+Right, right. Now, a ghost. How do we know that it is real? Because it has an energy signature that reveals itself, and that is what we're after. A 10-watt light bulb has a glow signature, just like a you know similar to a hundred, but we can tell by the basic density of the light that it is a different type of entity, so a lot of this deals with energy. It is energy signature. It is a plasma form.
 
 [00:39:05] Art Bell:  
 I get it. I really get it. I mean, you're saying that these things, whatever they are, present themselves as energy, and that does make sense. We have energy in life. Our brains contain energy, and people think it continues. And you're saying, oh yes, it does, and that's what these are. But I just wonder how you prove it.
@@ -697,7 +697,7 @@ Well, while we're setting this up on a little table with some of the other toys 
 Oh man, you should have brought the-
 
 [01:00:17] Michael Lynch:  
-You didn't even know where it came from. Okay, and then the next thing we know, the Barbie doll disappears.
+Don't even know where it came from. Okay, and then the next thing we know, the Barbie doll disappears.
 
 [01:00:24] Art Bell:  
 Seriously.
