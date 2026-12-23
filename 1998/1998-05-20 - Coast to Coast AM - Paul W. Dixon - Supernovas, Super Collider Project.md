@@ -1664,7 +1664,7 @@ Our own little SETI experiment going on for the next 48 hours, monitoring 6890 m
 Yeah.
 
 [02:24:34] Art Bell:  
-And you've been pouring water in it for literally hours and hours, or all day?
+And you've been pouring water in it for literally hours and hours and hours, or all day?
 
 [02:24:40] Caller 20 (Rand):  
 Well, like I said, this is in my aunt's backyard, and it's been a while since she did that. She found when she first moved up here, she, you know, she's out in the back and found this little hole, and so she has irrigation had irrigation water that would she'd run in there every week, and they did a little trench right to it, and they let the water run in there, let it run, let it run, let it run, never filled it up, let it run for I think it was all night or something, you know, running for quite a while.

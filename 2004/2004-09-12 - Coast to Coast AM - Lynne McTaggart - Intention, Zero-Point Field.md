@@ -85,7 +85,7 @@ You talked to some of them, and they just you know like admitted to you that tha
 See you from another dimension.
 
 [00:13:34] Art Bell:  
-All right. Well, I guess it could be. Actually, that would be a pretty good way to really invade a planet, wouldn't it? To look just like human beings, and sort of mix in. I guess. Well, there's a theory. Wildcard line here on the air. Hello.
+All right. Well, I guess it could be. Actually, that would be a pretty good way to really invade a planet, wouldn't it? To look just like human beings, and sort of mix in. I guess. Well, there's a theory. Wildcard line, you're on the air. Hello.
 
 [00:13:56] Caller 2:  
 Yes. Hi, Art.
@@ -253,7 +253,7 @@ Pretty well. I just, I think I just pretty well, exactly described what it is th
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:11] Art Bell:  
-It is indeed. It's so easy to get engrossed in what one is doing here and totally blow by break. So I'm not going to let this one blow by. We're going to do this one right now, and then we will proceed with open lines and all of you. And away we go. Open lines until we get to Lynne McTaggart at the top of the hour. This coming hour should be very interesting. Should be talking about. Well, actually, she wrote a book called Living Field or The Field. Actually, The Field. That's kind of like the Force, isn't it? The Quest for the Secret Force of the Universe. and I think you're going to find that all of this bumps right into what we've been talking about so much lately. Wildcard line, you're on the air. Hi.
+It is indeed. It's so easy to get engrossed in what one is doing here and totally blow by breaks. So I'm not going to let this one blow by. We're going to do this one right now, and then we will proceed with open lines and all of you. And away we go. Open lines until we get to Lynne McTaggart at the top of the hour. This coming hour should be very interesting. Should be talking about. Well, actually, she wrote a book called Living Field or The Field. Actually, The Field. That's kind of like the Force, isn't it? The Quest for the Secret Force of the Universe. and I think you're going to find that all of this bumps right into what we've been talking about so much lately. Wildcard line, you're on the air. Hi.
 
 [00:24:11] Caller 5:  
 Hey, Art. How you doing, sir?
@@ -1519,7 +1519,7 @@ Yeah, but I'm not sure that the Tonight Show, for example, is the same as a labo
 Well, yeah, and the reason I wanted to bring in people like Edgar Mitchell because Edgar Mitchell and Hal Puthoff? Hal Puthoff is a physicist who ran the Scientific Research Institute studies on remote viewing, and he's an extremely well-respected physicist. And he and Mitchell worked with Geller and had they controlled for all sorts of scientific, you know, for fraud, and they are convinced that he was not a fraud, that he was doing this, and it wasn't clever. It was they had, as I say, they had controlled for it. And these are skeptical scientists. So, and Mitchell's an astrophysicist as well as being an astronaut. And I think that you have to. It's very easy to be a James Randi, but when you actually and to just try to poke holes in things and just say it doesn't exist, because all of our brains are now-we're all programmed with science as we know it-to believe that you know these sorts of things don't exist. The point is, as I said earlier in the show, some of the best science in the world is being done on parapsychology. It is more blinded. It is more scientific, and there is no question that this goes on.
 
 [02:39:19] Art Bell:  
-Well, I sure want to ask Ed Mitchell about that thing that appeared in his mouth. I'm on to that one. Wildcard line, you're on the air with Lynne McTaggart, London. Hi.
+Well, I sure want to ask Ed Mitchell about that thing that appeared in his mouth. I'm on to that one. Wildcard line, you're on the air with Lynne McTaggart in London. Hi.
 
 [02:39:28] Caller 20:  
 Good morning, Art and Lynne. I tell my children that God is like Play-Doh, and that we are the Play-Doh creations, and that the substance of everything, God is the substance of all things, and everything is created from that substance, and that we are co-creators. We can help create the shape that we are, of the form that we are, and of our life. And I'm wondering what how this fits in with Lynne's perspective. I think the Jello example is what got me thinking about this.
