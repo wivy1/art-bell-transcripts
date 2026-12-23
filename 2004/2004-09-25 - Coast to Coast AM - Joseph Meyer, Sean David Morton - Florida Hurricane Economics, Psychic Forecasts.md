@@ -633,7 +633,7 @@ I have no idea, sir. When I do this program, I'm ready for anything.
 I also was in the center of Ivan. His name is not Ivan. His name is Cyclops.
 
 [00:36:01] Art Bell:  
-Cyclops. All right. Well, if you get to talk to Grant, be sure and ask him if that's really his name, and be absolutely certain you know that he's in the right tomb. First time caller line. You're on the air. Hello.
+Cyclops. All right. Well, if you get to talk to Grant, be sure and ask him if that's really his name, and being absolutely certain you know that he's in the right tomb. First time caller line. You're on the air. Hello.
 
 [00:36:14] Caller 12:  
 Hey, how you doing?

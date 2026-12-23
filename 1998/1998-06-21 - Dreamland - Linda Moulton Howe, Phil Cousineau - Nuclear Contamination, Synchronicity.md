@@ -503,7 +503,7 @@ Absolutely.
 And you can't create. You can't be truthful with your friends, your wives, your husband. You know, there's a great scene in the movie The Adventures of Baron von Munchausen with Robin Williams, who plays the King of the Moon. Every time he has an argument with his wife, the Queen of the Moon, he literally spins off his shoulders, and he flies around the moon like a UFO. And after she goes to bed, he slips back. He slips back inside the castle and back into bed. It's an incredible image for the mind body split.
 
 [00:53:59] Art Bell:  
-There is another category that I don't understand, and this would be people who are eminently successful but extremely unhappy. Now there is a program on CNN that runs. It's called Pinnacle that profiles people who are at the top of their game, whatever it is. And they profiled the man who owns CNN, and they talked to him for oh I don't know a good half hour, and then at the very end of the interview, they asked him what it's like to be so successful, to own baseball teams and news networks and so forth and so on, and he said, you know, it was one of those moments you talked about, and he just laid back and thought about the answer for a little bit, and he said, you know, success really is kind of an empty bag. In other words, he'd made all this money, married to a famous actress. We all know who we're talking about here, and yet he was unhappy. Success, having all of this, he's asking himself, what does it mean? Doesn't mean anything to me. Doesn't make me happy.
+There is another category that I don't understand, and this would be people who are eminently successful but extremely unhappy. Now there is a program on CNN that runs. It's called Pinnacle that profiles people who are at the top of their game, whatever it is. And they profiled the man who owns CNN, and they talked to him for oh I don't know a good half hour, and then at the very end of the interview, they asked him what it's like to be so successful, to own baseball teams and news networks and so forth and so on, and he said, you know, it was one of those moments you talked about, and he just laid back and thought about the answer for a little bit, and he said, you know, success really is kind of an empty bag. In other words, he'd made all this money, married to a famous actress. We all know who we're talking about here, and yet he was unhappy. Success, having all of this, he's asking himself, what does it mean? It doesn't mean anything to me. It doesn't make me happy.
 
 [00:55:22] Phil Cousineau:  
 Well, you clicked on the word right there. That's why I call the synchronicities meaningful coincidences. If it's clever, if it's hip, if it's cosmic, so what? It doesn't mean too much. But meaning is the thing that transfigures our lives. And if you are worth a billion dollars, but you're miserable and you can't sleep at night, then it means less than zero, like the book title says. So the question is, where do you go for your meaning?
@@ -872,10 +872,10 @@ Needless to say, we both decided we weren't going. She called her grandmother, w
 All right, listen, ma'am, we're at the bottom of the hour. I've got to break it off here.
 
 [01:34:47] Caller 4 (Julie):  
-Okay.
+Okay, well...
 
 [01:34:47] Art Bell:  
-But I think that I've got the picture. Hold on, we'll pick it up after the break. This is Dreamland. Oh, Phil, do you think that the mere consideration of the concept of synchronicity in itself will cause an occurrence?
+I think that I've got the picture. Hold on, we'll pick it up after the break. This is Dreamland. Oh, Phil, do you think that the mere consideration of the concept of synchronicity in itself will cause an occurrence?
 
 [01:35:14] Phil Cousineau:  
 Not cause, because remember in the original definition these are coincidences that have no known cause. If you believe that God caused you to come together with the love of your life or brought about the new job change, or if you believe in literal angels, angels as messengers,
