@@ -171,7 +171,7 @@ Most of us seem to think that yes, we did. That it was just creeping through the
 Linda, there is a report right now that at the Skunk Works they have a plane. I'm getting reports that people in Southern California hear planes go over them, directly over them, and they look up and they don't see them. And there's this technology that is being rumored now that they really can make them optically, essentially invisible.
 
 [00:17:06] Linda Moulton Howe:  
-Well, this, Art, was as if you're looking up to a star field at night, and that it is not anything low. It is as if the very stars themselves are moving, and I just also got a email coming in saying this is from a Michael Rapsin in Bendigo or Bendigo, Victoria, Australia, and he's just looked at my website story and he says that twice he has seen what he thought were stars suddenly move in horizontal paths, stop, move again. They've seen several stars moving back and forth along horizontal planes, stopping each time, and on all occasions they look like ordinary stars before they began to move and stop.
+Well, this, Art, was as if you're looking up to a star field at night, and that it is not anything low. It is as if the very stars themselves are moving, and I just also got a email coming in saying this is from a Michael Rapsin in Bendigo or Bendigo, Victoria, Australia, and he's just looked at my website story and he says that twice he has seen what he thought were stars suddenly move in horizontal paths, stop, move again. They've seen several stars moving back and forth along horizontal planes, stopping each time, and on all occasions they look like ordinary stars before they begin to move and stop.
 
 And these look like ordinary stars, and what all of us have talked about that night and since is who or what could have been in those three star points of light, if anything, and if they are programmed by another intelligence to monitor this planet, do they move once a year, once every six months, once every 45 days? Did we see something that happens only occasionally? And if they are monitoring, what are they monitoring and why?
 
@@ -520,7 +520,7 @@ Right, right, Linda.
 And you've got the same ancient weathering puzzle inside the red pyramid at Dahshur, don't you?
 
 [00:38:45] John Anthony West:  
-Well, that's another. That's a big piece of the puzzle. It's not quite the same weathering, but inside this red pyramid, it's just opened to the public a few years ago. There's a very strange looking chamber. It looks megalithic, like something out of England or Wales or Scotland, and the point is that it's made of roughly cut blocks, fairly large, not huge, but it looks megalithic. And those rocks are weathered. They're not weathered the same way as the Sphinx, but they're weathered through long periods of exposure to the open air. And of course, this is in the middle of the pyramid, so they can't have weathered once the pyramid was built. So we are absolutely certain of this that this is an older construction. Whether as old as the Sphinx, I don't know, but it's an older period of Egyptian civilization. It was there first, and then the Egyptians built the Red Pyramid around it. The Red Pyramid is very early; it's before the Great Pyramid.
+Well, that's another. That's a big piece of the puzzle. It's not quite the same weathering, but inside this red pyramid, it's just opened to the public a few years ago. There's a very strange looking chamber. It looks megalithic, like something out of England or Wales or Scotland, and the point is that it's made of roughly cut blocks, fairly large, not huge, but it looks megalithic. And those rocks are weathered. They're not weathered the same way as the Sphinx, but they're weathered through long periods of exposure to the open air. And of course, this is in the middle of the pyramid, so they can't have weathered once the pyramid was built. So we are absolutely certain of this that this is an older construction. Whether as old as the Sphinx, I don't know, but it's an older period of Egyptian civilization. It was there first, and then the Egyptians built the Red Pyramid around it. And the Red Pyramid is very early; it's before the Great Pyramid.
 
 So we're talking about we're actually talking about a lot of pieces of evidence that come together to support this whole theory, in other words, that the Egyptians, the ancient Egyptians themselves, knew their own history, and they talk about prior reigns, thousands and thousands of years, when Egypt was ruled first by what they call the gods themselves, and then by a shadowy group called the companions of Horus. And we're talking here about many, many thousands of years. So this water weathering theory is not simply a question of well, how old is the Sphinx? Who cares? It's a question of overturning, in its entirety, everything we've been taught in school about the evolution of human civilization.
 
@@ -587,7 +587,7 @@ And John, on this most recent trip, didn't you talk with Zahi Hawass about this 
 Oh yeah,
 
 [00:44:22] Linda Moulton Howe:  
-Can you tell us what his reaction was?
+And can you tell us what his reaction was?
 
 [00:44:24] John Anthony West:  
 Sure, sure. Yeah, well, I've mentioned this to him for over the last few years, and he's been very supportive of the whole thing, and said we'll put the panel together and come to me. But in fact, it was only until only recently that I came across a fellow with exactly the right kinds of credentials and the right kind of interest, a man who's a who is independent of ourselves, is Schoch and myself, and he is a geoarchaeologist. That's what he does for a living. He studies the geology of ancient, you know, archaeological sites, and he's very interested in this theory and very keen to get over there and check it firsthand with a team. So he and Schoch will be putting the team together. Zahi, I've invited. In fact, I prefer it this way to put some geologists of his own on there, so it doesn't look as though we've stacked the deck and bring a dozen or so of them over there.
@@ -606,7 +606,7 @@ Now that they were established, so we think the same sort of thing about the los
 And it's beginning to open, really all.
 
 [00:47:04] John Anthony West:  
-Well, we think so. But this geo panel of ours is the battering ram. We feel, of course, they may find so. You know, we could be wrong.
+Well, we think so. But this geo panel of ours is the battering ram, we feel. And of course, they may find so. You know, we could be wrong.
 
 [00:47:13] Art Bell:  
 But John, John, off the coast of Cuba, amazing finds.
