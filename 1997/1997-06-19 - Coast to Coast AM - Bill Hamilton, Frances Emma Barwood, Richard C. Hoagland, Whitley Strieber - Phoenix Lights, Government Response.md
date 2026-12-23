@@ -179,7 +179,7 @@ How are you?
 I'm confused.
 
 [00:25:06] Frances Barwood:  
-Well, we've got to stop meeting like this, Art.
+Well, we've got to stop meeting like this, don't we?
 
 [00:25:08] Art Bell:  
 I understand you were on CBS's morning program and also on ABC's Good Morning America. Is that right?

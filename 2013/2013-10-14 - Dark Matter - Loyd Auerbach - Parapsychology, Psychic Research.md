@@ -286,7 +286,7 @@ Oh sure, sure,
 Right?
 
 [00:31:52] Loyd Auerbach:  
-Yeah, absolutely, and I like to think that that class will be fun. The fact is that if universities offered this subject at like a major university, you could guarantee that that subject that class would absolutely fill up no matter how large it is, especially as an elective, and that's a problem. I actually went through this years ago at a community college where I was offering a non-academic adult Ed class, and they were afraid. Some people in the social science department were afraid the student population would start asking for my class for credit, and as soon as they entered and added my class, they'd have to delete one of their classes.
+Yeah, absolutely, and I like to think that that class will be fun. The fact is that if universities offered this subject at like a major university, you could guarantee that that subject that class would absolutely fill up no matter how large it is, especially as an elective, and that's a problem. I actually went through this years ago at a community college where I was offering a non-academic adult Ed class, and they were afraid. Some people in the social science department were afraid. The student population started asking for my class for credit, and as soon as they entered and added my class, they'd have to delete one of their classes.
 
 [00:32:26] Art Bell:  
 All right. Well, let me ask this: In your opinion, should there be a class at many major universities taught by somebody like yourself?
