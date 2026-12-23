@@ -1232,7 +1232,7 @@ Yes, it is possible, and it's possible the other way around too. We know that me
 Right.
 
 [02:09:21] David Darling:  
-Right. And so it is possible, and that's actually a mainstream idea that we may be Martians. Basically, that life may have evolved on Mars and transferred to Earth. There's nothing you know, really controversial about that. It's entirely possible. In fact, it would be surprising if life hadn't evolved on Mars a long time ago, whether there's life still there or not. We'd have some explaining to do if it hadn't evolved there. It's perfectly reasonable that it would have done.
+Right. And so it is possible, and that's actually a mainstream idea that we may be Martians. Basically, that life may have evolved on Mars and transferred to Earth. There's nothing you know, really controversial about that. It's entirely possible. In fact, it would be surprising if life hadn't evolved on Mars a long time ago, whether there's life still there or not. We'd have some explaining to do if it hadn't evolved there. It's perfectly reasonable. It would have done.
 
 [02:09:47] Art Bell:  
 There you go. All right. Hello there. You're on the air with Doctor Darling. Hello. Going once.

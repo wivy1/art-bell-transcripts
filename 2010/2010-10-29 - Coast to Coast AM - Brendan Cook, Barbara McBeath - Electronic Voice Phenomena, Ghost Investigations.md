@@ -228,7 +228,7 @@ Really?
 Now, in this clip, there's been. You're actually going to hear in a clip a little bit later talking. Barbara says something about a man in a felt hat, and that's one of the ghosts that have been seen in this location, is this old man that wears a felt hat that just kind of walks through walls in the basement.
 
 [00:24:00] Barbara McBeath:  
-And he's also been seen on the main floor. He's been seen by different people, and he's always wearing this felt hat, this gray felt hat.
+Also been seen on the main floor. He's been seen by different people, and he's always wearing this felt hat, this gray felt hat.
 
 [00:24:09] Art Bell:  
 Well, did either one of you on the occasion of the taping see anything this time?

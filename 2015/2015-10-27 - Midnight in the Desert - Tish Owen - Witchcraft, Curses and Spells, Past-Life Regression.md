@@ -693,7 +693,7 @@ A lot of people have disappeared in national parks, you know that.
 Well, it was a Nashville park. It wasn't a national…
 
 [00:41:32] Art Bell:  
-It was a Nashville park, okay.
+Was a Nashville park, okay.
 
 [00:41:34] Tish Owen:  
 Yeah, and so it was. So we scared the rangers, and they came locked and loaded. So it was a rather interesting evening.

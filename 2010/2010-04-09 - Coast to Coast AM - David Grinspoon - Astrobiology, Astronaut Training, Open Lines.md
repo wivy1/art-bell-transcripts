@@ -62,7 +62,7 @@ You loved it.
 Yeah, I mean, I have some criticisms, of course, but how could you not love how beautifully rendered and beautifully imagined the world was that they created? I mean, you know, the part I didn't really like was that again the interaction with the sort of intelligent aliens, the Na'vi. I mean, they were fun in a cartoon kind of way, but they were just so human-like. They were these minor variations of humans, really. They were, and I just picture real aliens being much stranger. But what I really did love, and I thought was wonderful, was the jungle life. You know, all the strange plants and birds and animals, and just those scenes. I thought it was the most fully rendered sort of alien ecosystem I've ever seen done in a movie. You got to give-
 
 [00:17:43] Art Bell:  
-I've got a very good friend. He's a professor over. I talk to him on ham radio almost every night over in Thailand in Bangkok, and he hated the movie. He teaches motion pictures, and he hated the movie. And he's the first person I've run into that really, just absolutely hated it based on the story. He found so many holes in it.
+I've got a very good friend. He's a professor over. I talk to him on ham radio almost every night over in Thailand in Bangkok, and he hated the movie. He teaches motion pictures, and he hated the movie. And he's the first person I've run into that really, just absolutely hated it. Based on the story, he found so many holes in it.
 
 [00:18:06] David Grinspoon:  
 What was it that he didn't like?
