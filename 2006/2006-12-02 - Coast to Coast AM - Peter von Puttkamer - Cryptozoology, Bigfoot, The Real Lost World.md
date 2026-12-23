@@ -184,7 +184,7 @@ Wonderful. Hey, congratulations on Dolly. That's very compassionate of you. But 
 I mean, there are limits. I mean, you walk every night, and every night this little thing runs up to you like, "Oh, my savior! Oh, mommy! Oh, daddy! Take me! Take me! Take me!" You can't take that night after night. You just can't.
 
 [00:36:43] Caller 4 (J. C.):  
-Well, I'm glad you survived the hurricane. And I don't get to listen as often as I'd like to, but I'm traveling right now. And I was listening in the beginning of your show, and there was a little news brief you were discussing about something about in New York, the fellow that was shot, I guess, murdered essentially by on his wedding day, and and then this angry mob of not angry mob. No,
+Well, I'm glad you survived the hurricane. And I don't get to listen as often as I'd like to, but I'm traveling right now. And I was listening in the beginning of your show, and there's a little news brief you were discussing about something about in New York, the fellow that was shot, I guess, murdered essentially by on his wedding day, and and then this angry mob of not angry mob. No,
 
 [00:37:11] Art Bell:  
 It was an angry mob. That's a fair. That's a fair comment.
