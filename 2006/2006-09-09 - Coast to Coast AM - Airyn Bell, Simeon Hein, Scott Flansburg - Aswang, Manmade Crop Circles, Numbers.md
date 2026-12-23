@@ -1324,7 +1324,7 @@ Affirmative.
 Yeah, I guess Scott, you agree with that, right?
 
 [02:20:55] Scott Flansburg:  
-Well, I do, Art, and you know, energy is once again measured in numbers, everything is. There's nothing that's not. And so, I don't know the impact that this in particular thing will have, the mathematical matrix, or the zero through nine, and how that's developed now over the past several hundred years. And we're really just coming around to it now. It's just taken that long to get the message around, and only this really our generation has it been our ability to communicate with each other on such a high level. And so it's time for it.
+Well, I do, Art, and you know, energy is once again measured in numbers, everything is. There's nothing that's not. And so, I don't know the impact that this in particular thing will have, the Math Magical Matrix, or the zero through nine, and how that's developed now over the past several hundred years. And we're really just coming around to it now. It's just taken that long to get the message around, and only this really our generation has it been our ability to communicate with each other on such a high level. And so it's time for it.
 
 [02:21:30] Art Bell:  
 Okay, Joanne. I believe in Los Angeles. You're on the air with Scott Flansburg. Hi.
