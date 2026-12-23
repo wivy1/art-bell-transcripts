@@ -665,7 +665,13 @@ Do you believe her body will be located in the manner, you know, in the manner t
 I'm going to put an X in the next week. I'm going to put an X exactly on a map, map exactly over where the body is.
 
 [00:56:43] Art Bell:  
-That's exactly what you need to do. Once again, Major Ed Dames. Welcome back, Ed. Thank you. Okay, so you've got it to the point where you actually, truly, this time, and and there was you sort of made the same declaration not long ago that you would, you know, actually nail down a way for the where the exact where of things.
+That's exactly what you need to do. Once again, Major Ed Dames. Welcome back, Ed.
+
+[00:57:00] Edward A. Dames:  
+Thank you.
+
+[00:57:01] Art Bell:  
+Okay, so you've got it to the point where you actually, truly, this time, and and there was you sort of made the same declaration not long ago that you would, you know, actually nail down a way for the where the exact where of things.
 
 [00:57:18] Edward A. Dames:  
 Get it down to within ten miles, and then the the system started to get it. It became unwieldy, and there were mistakes that we were making in the process as well. But we fixed that. We fixed that in no uncertain terms.
@@ -1397,13 +1403,13 @@ I really believe that too, Ed. It's just that I'm very tentative. In other words
 Well, we know in my business what we can get away with, and but there's a whole a gray zone out there, a no man's land where we kind of stay away from because we don't have any control. We have control within our little the boundaries of our little compound. For instance, we can slow your clock down and those kinds of things. We've seen that, but when you get outside, when you get into to that outside the gates of the compound, allegorically speaking. Katy, bar the door. We don't know. We don't understand the dynamics. We're just now beginning to gain some insight into remote viewing, which is a relatively passive act. And I don't think I'm ready to step too far away from that compound. And -
 
 [01:43:47] Art Bell:  
-All right, West of the Rockies, you're on the air with Major Ed Dames. Good morning. Okay, I've got to cut that out. Only first names.
+All right, West of the Rockies, you're on the air with Major Ed Dames. Good morning. Okay, I've got to cut that out. Only first names on the program.
 
 [01:43:55] Caller 12 (Martin):  
 Oh.
 
 [01:43:55] Art Bell:  
-Okay. On the program. So your first name is?
+Okay. So your first name is?
 
 [01:43:57] Caller 12 (Martin):  
 Yeah, Martin.
