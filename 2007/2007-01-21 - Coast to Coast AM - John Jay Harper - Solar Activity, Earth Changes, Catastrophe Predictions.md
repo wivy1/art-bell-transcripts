@@ -909,7 +909,7 @@ Okay. All right. Take care. Yes, it sure is a cold blast we're going through. We
 Hello, Art. Glad you're back.
 
 [02:04:52] Art Bell:  
-Thank you,
+Thank you.
 
 [02:04:53] Caller 10 (Christina):  
 Mr. Harper. John, I'd like to know what you think about this. Please bear with me. I was 10 years old in bright light outside collecting acorns, and my father was there. And this is what happened. I'm going to say it as I did when I was 10. Papa, all time is going on at the same time, but on different planes. I come to dump the acorns in the wheelbarrow again. He happens to be there, and I say, "When I am old enough to have grandchildren, Papa, the United States of America will no longer be the most powerful nation on the earth." This, though, with no emotion at all, component.
