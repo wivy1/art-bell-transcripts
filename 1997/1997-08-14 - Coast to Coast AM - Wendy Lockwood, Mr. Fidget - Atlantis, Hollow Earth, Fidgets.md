@@ -1448,10 +1448,10 @@ And that's where you are. You're adjacent, outside or inside or what?
 Yeah, I'm outside of a grocery store. How'd you like the comic book art? Yeah, there's a truck driver over there. He's loading up the truck, or it's the bagel guy delivering bagels.
 
 [01:34:42] Art Bell:  
-Is there anybody there that you could call to the phone to confirm my story?
+Is there anybody there that you could call to the phone?
 
 [01:34:47] Mr. Fidget:  
-Hey buddy, can you confirm something for me? I got this guy walking over from a truck. He's curious. So, Art, as long as I'm on the line.
+To confirm my story. Hey buddy, can you confirm something for me? I got this guy walking over from a truck. He's curious. So, Art, as long as I'm on the line.
 
 [01:34:58] Art Bell:  
 Yes.
