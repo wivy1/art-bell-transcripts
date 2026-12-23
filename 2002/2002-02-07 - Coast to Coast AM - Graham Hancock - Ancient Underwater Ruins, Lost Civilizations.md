@@ -927,10 +927,10 @@ The only problem for me now is I can't pace. You see, I like to pace when I'm ta
 Do you really like to pace back and forth?
 
 [01:40:38] Graham Hancock:  
-Yes, I do. I'm a pacer. I don't know why, but I just can't take a telephone call sitting still. However, I'm doing so now.
+Yes, I do. I'm a pacer. I don't know why, but I just can't take a telephone call sitting still. However, I'm doing so now, so it's a good experience for me.
 
-[01:40:46] Art Bell:  
-Yeah, you seem to be for me. All right, you've been doing an Indiana Jones thing all over the world. It seems like something in the Bay of Bengal. What are you doing there?
+[01:40:48] Art Bell:  
+All right, you've been doing an Indiana Jones thing all over the world. It seems like something in the Bay of Bengal. What are you doing there?
 
 [01:40:55] Graham Hancock:  
 This is Southeast India. We were talking a few moments ago about big cities that have been discovered underwater in Northwest India.
