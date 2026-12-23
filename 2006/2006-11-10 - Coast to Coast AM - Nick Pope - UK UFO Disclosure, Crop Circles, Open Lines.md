@@ -660,7 +660,7 @@ That's me. Hi. Amazing night so far. Amazing show. You've had the Maitreya and t
 I don't know. With you,
 
 [01:41:06] Caller 6 (Bruce):  
-I got to tell you though, the Maitreya didn't really build up a lot of confidence in me. It didn't seem very credible. He was calling from St. Louis. Isn't that a dying city where like two thirds of the population, or like a third of it's like, disappeared?
+I've got to tell you though, the Maitreya didn't really build up a lot of confidence in me. It didn't seem very credible. He was calling from St. Louis. Isn't that a dying city where like two thirds of the population, or like a third of it's like, disappeared?
 
 [01:41:20] Art Bell:  
 You know, I've heard that, that St. Louis is kind of dying away. Yeah, is that is it really true?
