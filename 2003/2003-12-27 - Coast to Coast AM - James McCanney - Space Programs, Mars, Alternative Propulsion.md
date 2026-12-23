@@ -161,7 +161,10 @@ So you think they hear the prediction and that drives the way people vote is wha
 You think that that that never occurred to you?
 
 [00:25:18] Art Bell:  
-No, I mean, for example, Sean David Morton comes on the air and says, "Well, you know, Bush is going to squeak by," so people go out and vote for George Bush just because Sean David Morton said that. Now I don't believe that for a second. And if it's true, it's pathetic. So, no. I mean, how many of you raise your hands, vote for a candidate because someone made a prediction? That guy, I saw him. That caller there. He raised his hand. That was it. No, the only ones I don't allow, as I've said, are predictions of assassination. That will get you a visit every time. I'm telling you. Hi, Mr. Bell. We're from the Secret Service, and then we have a long talk. And I say things like, "Hey, it's a talk show. That was a prediction." And they say things like, "Well, we understand that, but we have to follow up, and that's just the way it goes. And then they say a lot more, and so I don't do that. Wildcard line, you're on the air. Hello. Yes, sir. Yes.
+No, I mean, for example, Sean David Morton comes on the air and says, "Well, you know, Bush is going to squeak by," so people go out and vote for George Bush just because Sean David Morton said that. Now I don't believe that for a second. And if it's true, it's pathetic. So, no. I mean, how many of you raise your hands, vote for a candidate because someone made a prediction? That guy, I saw him. That caller there. He raised his hand. That was it. No, the only ones I don't allow, as I've said, are predictions of assassination. That will get you a visit every time. I'm telling you. Hi, Mr. Bell. We're from the Secret Service, and then we have a long talk. And I say things like, "Hey, it's a talk show. That was a prediction." And they say things like, "Well, we understand that, but we have to follow up, and that's just the way it goes. And then they say a lot more, and so I don't do that. Wildcard line, you're on the air.
+
+[00:26:24] Caller 4:  
+Hello. Yes, sir. Yes.
 
 [00:26:26] Caller 4:  
 Yeah. Hi, long time listener, long time. I enjoy your show quite good. I'm listening on AM 1100 out of Cleveland.
@@ -449,10 +452,10 @@ Right.
 This was back in the '73 or '74, and these guys were coming back from their two-week maneuvers, and they were, for all intents and purposes, attacked by a UFO. It made the newspapers, and that I was just wondering if any of the guys that were involved with that are listening to the show and could call in and give more details on it.
 
 [00:40:26] Art Bell:  
-Well, if there are, let us collect them in this manner. You may contact me by email. Very reliable email sources. I am `artbell@mindspring.com`. That's A-R-T-B-E-L-L, all lowercase, at `mindspring.com` or `artbell@aol.com`. Both of those addresses remain current, despite the fact that I have had them so many years now that they are on every spam list in the world. That's what happens when you have public email addresses for that period of time. West of the Rockies, you're on the air. Hello.
+Well, if there are, let us collect them in this manner. You may contact me by email. Very reliable email sources. I am `artbell@mindspring.com`. That's A-R-T-B-E-L-L, all lowercase, at `mindspring.com` or `artbell@aol.com`. Both of those addresses remain current, despite the fact that I have had them so many years now that they are on every spam list in the world. That's what happens when you have public email addresses for that period of time. West of the Rockies, you're on the air.
 
 [00:41:02] Caller 11:  
-Hey Art, how are you doing?
+Hello. Hey Art, how are you doing?
 
 [00:41:03] Art Bell:  
 I'm all right, sir. Where are you?
