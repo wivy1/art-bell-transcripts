@@ -20,7 +20,7 @@ Where are you?
 I'm in Los Angeles. Well, Hollywood, actually.
 
 [00:02:46] Art Bell:  
-Excellent. Oh, you're okay. So you were right there. It was convenient for you to go. You're doing some sort of- I mean, why were you there? You're doing documentary work, I guess, on the paranormal?
+Excellent. Oh, you're okay. So you were right there. It was convenient for you to go. You are- you're doing some sort of- I mean, why were you there? You're doing documentary work, I guess, on the paranormal?
 
 [00:02:55] Ed Bannon:  
 Yes, I'm involved with this producer that is doing this independent project of a documentary on paranormal phenomena.
@@ -359,7 +359,7 @@ All right, here we go. Back now to Richard C. Hoagland, and let us now move on t
 Well, we saw a posting a few days ago on some website, and unfortunately, when I went back to look for it, it went away. And I didn't really think much of it because I thought, you know, the web, the internet is absolutely awash with stuff you can't check.
 
 [00:23:13] Art Bell:  
-That's-
+That's true.
 
 [00:23:15] Richard C. Hoagland:  
 Someone faxed me, and I got more intrigued because they had seen something similar. Then I, you know, forwarded some material over to Peter Gersten, who runs CAUS.
@@ -533,7 +533,7 @@ Yes.
 What do you think Hubble might want to be pointed toward that someone would not want us to see?
 
 [00:31:57] Art Bell:  
-What, can I guess? Something perhaps coming from the direction of EQ Pegasus.
+Well, can I guess? Something perhaps coming from the direction of EQ Pegasus.
 
 [00:32:04] Richard C. Hoagland:  
 You got it.
@@ -812,7 +812,7 @@ Selected out a couple of other passages from Revelations. We selected the Beast 
 I remember. I remember your saying this. Kind of, it has to be what, three years ago?
 
 [00:58:19] Edward A. Dames:  
-About two and a half years.
+About two and a half years ago.
 
 [00:58:21] Art Bell:  
 Two and a half years ago. Okay.
