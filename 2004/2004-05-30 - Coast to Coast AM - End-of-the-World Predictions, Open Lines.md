@@ -733,7 +733,7 @@ Hi, Art. How are you?
 I am just fine. How about yourself?
 
 [00:46:26] Caller 10:  
-I'm doing good. I'm first-time caller from Des Moines, Iowa. Listening to you on KXNO.
+I'm doing good. I'm a first-time caller from Des Moines, Iowa. Listening to you on KXNO.
 
 [00:46:30] Art Bell:  
 Yes, sir.
