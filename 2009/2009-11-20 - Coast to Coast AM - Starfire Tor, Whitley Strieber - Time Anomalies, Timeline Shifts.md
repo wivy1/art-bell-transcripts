@@ -164,7 +164,7 @@ Of course, yeah.
 That was it.
 
 [00:32:34] Art Bell:  
-So no, you were just suddenly there with no explanation of where that time went at all.
+So no, you were just suddenly there with no explanation of where that time went at all. Did you look down? Did you look down?
 
 [00:32:43] Whitley Strieber:  
 Except for that, that was the explanation. That's what we finally decided.
