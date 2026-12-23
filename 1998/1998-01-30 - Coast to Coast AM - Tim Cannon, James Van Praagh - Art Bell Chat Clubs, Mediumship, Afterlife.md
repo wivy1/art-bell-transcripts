@@ -1256,7 +1256,7 @@ I mentioned earlier on the I was on my site early and I mentioned I'm going to b
 Oh, we will get a link up immediately, `vanpraagh.com`, and you've even got a chat room up there.
 
 [01:20:34] James Van Praagh:  
-Yes, I have a chat room. I'm going to have a members chat, and I'm going to do readings over the computer.
+Yes, I have a chat room. I'm going to have a members chat, and we do readings over the computer.
 
 [01:20:38] Caller 1 (Ryan):  
 Oh my gosh! Of course, now it'll be harder to get in touch with you.

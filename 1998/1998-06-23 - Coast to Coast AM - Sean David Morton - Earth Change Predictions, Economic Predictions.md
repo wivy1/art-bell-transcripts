@@ -845,7 +845,7 @@ Yeah, very quick. Well, you know what I see happening with the market. I for tho
 Sure.
 
 [01:41:20] Sean David Morton:  
-And so that's what I see happening with the market. But remember that the banks desperately want to not only conglomerate, but they want to get their hands on mutual funds and social security, and so grandma and grandpa can roll the dice in the stock market as the interest rates are kept artificially low so that the stock market becomes more and more attractive. And once they get their hooks into the mutual funds and the social security, that's when the market's going to collapse.
+And so that's what I see happening with the market. But remember that the banks desperately want to not only conglomerate, but they want to get their hands on mutual funds and social security, and so grandma and grandpa can roll the dice in the stock market as the interest rates are kept artificially low. So if the stock market becomes more and more attractive, and once they get their hooks into the mutual funds and the social security, that's when the market's going to collapse.
 
 [01:41:46] Art Bell:  
 All right. I think that we have covered most of what we intended to cover at the beginning of the program.

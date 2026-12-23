@@ -164,7 +164,7 @@ We have. That's what I believe. That's right. We haven't had a goal. Oh. When Ke
 Well, I've heard a lot of rumors. I've heard rumors that there, you know, UFOs have been actually that you know extraterrestrials have been seen and examined. And I have many friends who believe that. I don't know, and it isn't a train of thought that I follow. I don't say it's true or not true because I actually don't know it. But I do know that there are many signs that we're still a very immature species. That's right. I agree with you. I don't know if we're going to make it, but I have along with the space program. You see, the environmental movement.
 
 [00:15:02] Art Bell:  
-Okay, we can talk about that. Boy, can I talk about that. The environmental movement certainly has awakened, but industry and governments are proceeding in the exact opposite direction. We have pieces of the Antarctic ice cap breaking off. Larsen B shelf is breaking up, unstable now, and expected to totally dump into the water.
+Okay, we didn't talk about that. Boy, can I talk about that. The environmental movement certainly has awakened, but industry and governments are proceeding in the exact opposite direction. We have pieces of the Antarctic ice cap breaking off. Larsen B shelf is breaking up, unstable now, and expected to totally dump into the water.
 
 [00:15:26] Barbara Marx Hubbard:  
 Mm-hmm.
