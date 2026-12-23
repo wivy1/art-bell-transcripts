@@ -95,10 +95,10 @@ Not only biological in the physical sense, but also in the mental sense. In the 
 Oh, brother.
 
 [00:11:49] Charles Ostman:  
-And as a matter of fact, we if you want to look at social economic system paradigm, we are shifting even now as we speak away from a hard asset based commodity driven
+And as a matter of fact, we if you want to look at social economic system paradigm, we are shifting even now as we speak away from a hard asset based commodity driven system.
 
 [00:12:00] Art Bell:  
-That drive us toward a a single consciousness, though, that will make us to use Star Trekism Borg like?
+Doesn't that drive us toward a a single consciousness, though, that will make us to use Star Trekism Borg like?
 
 [00:12:09] Charles Ostman:  
 In a sense, that is one of the possible options, and that's why this is a test. Every time the human species, and I think this has happened many times, many other worlds throughout the known universe. I think this was a very common rote series of processes that any organism would go through, intelligent organism. So here we climb this ladder, as we get to these rungs which are ever more closely spaced. By the way, the risk gain ratio, volume of that rung, provides us the potential of traumatic failure or the potential of spectacular growth, and each one has to increment larger than the one before. I mean, we've already survived global warfare, global nuclear warfare. The coin is still being flipped as to whether or not we suppress the biosphere's capacity to support life beyond what it is now, and I think you know the bet is still off on that one. But racing at the longest is the essence that we have the potential of utilizing this experiential conveyance engine as a method as a methodology for enhancing one's educational potential. And let me see if I can communicate what I'm trying to say here. I first saw the most compelling version of virtual reality quite a few years ago, not with goggles and gloves and trying to shoot at something like you've seen in an arcade. No, that's that's stupid as well. What I saw was the following: a friend of mine who unfortunately passed away, his dream was to capture the great archaeological sites throughout the world, especially ones which are trapped in politically difficult circumstances, like Al-Abbas in Iraq or Angkor Wat in Cambodia. Sure, and or many of the sites that are now crumbling away because of an explosion of pollution. That sort of thing. The point is that by capturing these things and making these very elaborate virtual models, you can then not only preserve them, but allow the community around the world to visit the same site and have the same experience. But more importantly, the efficiency by which that experience is conveyed cannot be matched by any other medium. And here's the first: I went to Brazil as part of a international virtual reality consortium demonstration. This was about five, six years ago, actually, and Harry was on stage in downtown Rio, this fellow had dragged along his ever-innovative supercomputer, this huge, enormous box. He was sitting down in this place with what we call a lead helmet, and we had people coming up on stage from all walks of life, all genders, young kids, old folks, people who drove cars for a living, college professors, Indians, many of whom didn't speak English at all. They could put on that helmet, and suddenly they were inside a five-thousand-year-old African city called Buhen, which at that time was the capital of the Nubian Empire, which is now the Sudan. In other words, unless you were a professional archaeologist to go to some obscure library and find the right book and read about it, you would never even know this place existed, let alone have a sense for who these people were, the culture, the spectacular beauty of the buildings, and the complexity of the sociology and so on. And yet, you've got all of that stuff almost instantaneously in a matter of seconds.
@@ -1251,13 +1251,13 @@ Better. Yeah, a little bit. Tom from Denver.
 [01:44:45] Art Bell:  
 Yes.
 
-[01:44:46] Charles Ostman:  
+[01:44:46] Caller 7:  
 And I don't know. I'm a very new listener. I've only been listening about two months now, and I think this is the best program you've had on.
 
 [01:44:52] Art Bell:  
 Glad you enjoyed it.
 
-[01:44:54] Charles Ostman:  
+[01:44:54] Caller 7:  
 It's wonderful.
 
 [01:44:55] Caller 7:  
@@ -2236,7 +2236,7 @@ Hi. Yeah. Well, I would like to make two comments if I may first.
 Sure.
 
 [02:44:44] Caller 18 (Joe):  
-Okay. Well, it goes with the other callers. Well, the one part is what I believe is that if Charles was doing this and the people with Charles, there would be the other people and everybody's looking at the bad things. Well, they could use those bad things against If you look at the part where you call me,
+Okay. Well, it goes with the other callers. Well, the one part is what I believe is that if Charles wasn't doing this and the people with Charles, there would be the other people and everybody's looking at the bad things. Well, they could use those bad things against If you look at the part where you call me,
 
 [02:45:01] Charles Ostman:  
 Yeah, no, I follow that we're saying, and I think that the folks that I hang around with or try to hang around if possible are the benign side, if you want to call it that. I can say to the, on behalf of the woman who was ranting and raving, yeah, there is a really dark side out there. I completely understand this, and and what made it so sad was that she was so blinded by that sense that she was completely incapable of trying to sort out that there are individual human beings that God help us all, at least a handful of them in there, who do see that we have to correctly manage this arena that we're about to be thrust into. Otherwise, all bets are off. And so for all you know, I try to encourage as many people as possible who might take an interest in some of this to become informed. Underline the word informed participant.
