@@ -389,7 +389,7 @@ Hi. Hey, good morning, Art. Long time no talk to you, buddy.
 All right, where are you?
 
 [00:24:55] Caller 6 (Michael):  
-This is Michael. I mean, excuse me. This is the professor. Haven't heard from me for a while. The
+This is Michael. I mean, excuse me. This is the professor. Haven't heard from me for a while, have you?
 
 [00:24:59] Art Bell:  
 The professor.
