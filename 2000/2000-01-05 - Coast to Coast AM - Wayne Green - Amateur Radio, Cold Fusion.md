@@ -239,7 +239,7 @@ I think Larry Flynt should run for president. What do you think? Might be an imp
 I don't know. Well, you know, I don't know. I'm pretty disappointed in the field of choice right now.
 
 [00:34:03] Caller 4 (John):  
-I think. I think. Well, maybe he should start a internet website, news site, and call it the Flynt Report. And instead of digging up dirt, he could just go broke buying dirt. You know.
+I think. I think. Well, maybe he should start an internet website, a news site, and call it the Flynt Report. And instead of digging up dirt, he could just go broke buying dirt. You know.
 
 [00:34:14] Art Bell:  
 I don't know. Do you think, since we're on the subject, that what people did fifteen, twenty years ago, or something, sexually in their private lives, is the business or should be of the general public.
@@ -545,7 +545,7 @@ We really did it, and we had a ball. One of these days, I'm going to publish a b
 Well, today's cost-if you wanted to go to on a safari like that today at today's inflated prices-what do you think it would be?
 
 [00:58:47] Wayne Green:  
-I bet you could do it for $2,500.
+I'll bet you could do it for $2,500.
 
 [00:58:49] Art Bell:  
 Really?
@@ -695,7 +695,7 @@ Yeah,
 I'm on a 200 acre farm up here in New Hampshire, and I can do anything I want.
 
 [01:11:49] Art Bell:  
-Well, there you go, boy. I bet you have a lot of antennas, huh? 200 acres. That's a farm.
+Well, there you are, boy. I bet you have a lot of antennas, huh? 200 acres. That's a farm.
 
 [01:11:54] Wayne Green:  
 I may have a better one. The cell people want to put a 200 foot tower in back of my house.
@@ -1874,7 +1874,7 @@ And where would I get books on learning all that?
 Well, he already told you.
 
 [02:05:30] Wayne Green:  
-You can start at Radio Shack, and if you get the ham magazines, and you can find those, if you write to me at Wayne Green, Hancock, New Hampshire, I'll get you information on my magazine.
+You can start at Radio Shack, and if you get the ham magazines, and you can find those, if you write to me at Wayne Green, Hancock, New Hampshire, I'll get your information on my magazine.
 
 [02:05:44] Art Bell:  
 Yeah, and I should add that Wayne has a list of how many books now that you're crazy if you don't read.
@@ -1904,10 +1904,10 @@ So you know it goes far more than just a list.
 So I know you've got that list, and then you've got something else. And what is that?
 
 [02:06:10] Wayne Green:  
-Well, I have three books that are doing very well. There's the Secret Guide to Wealth, which explains how you can get out of the rat race and make all the money you want. And it's a very practical thing, except that we're not taught that in school, and it just is a big surprise to people that you don't have to be average. And now
+Well, I have three books that are doing very well. There's the Secret Guide to Wealth, which explains how you can get out of the rat race and make all the money you want. And it's a very practical thing, except that we're not taught that in school, and it just is a big surprise to people that you don't have to be average.
 
 [02:06:32] Art Bell:  
-You have been a millionaire.
+Now, you have been a millionaire.
 
 [02:06:35] Wayne Green:  
 So I've done that over and over,
@@ -2090,7 +2090,7 @@ Hello, this is Chris up in Fairbanks, Alaska.
 Fairbanks. Is it getting cold up there?
 
 [02:14:21] Caller 11 (Chris):  
-Well, the one they called on the prediction night, number seventy-one, the new power source. Odd that you have Wayne Green on talking about cold fusion. But yeah, it's about twenty-five below, so it's actually warmed up by twenty-five degrees.
+Well, it's the one they called on the prediction night, number seventy-one, the new power source. Odd that you have Wayne Green on talking about cold fusion. But yeah, it's about twenty-five below, so it's actually warmed up by twenty-five degrees.
 
 [02:14:34] Art Bell:  
 Well, that is twenty-five below.
@@ -2900,7 +2900,7 @@ Do the wild thing at 775-727-1295.
 An hour and a half to get on here.
 
 [02:53:34] Art Bell:  
-Okay, well, listen, I have to eliminate your call because that would give your address out, and I don't want to do that.
+Okay, well, listen, I had to eliminate your call because that would give your address out, and I don't want to do that.
 
 [02:53:40] Caller 21:  
 Oh, I'm sorry.
@@ -3218,7 +3218,7 @@ I've heard people getting like a million dollars in a paycheck. Now, if you got 
 Okay, Art. Thank you.
 
 [03:08:34] Art Bell:  
-You take care. Don't want to push him through that wild card line. You're on the air. Hello.
+You take care. Don't want to push them through that wild card line. You're on the air. Hello.
 
 [03:08:40] Caller 27 (Glenn):  
 Well, how are you, Art?

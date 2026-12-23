@@ -349,13 +349,13 @@ Oh, Powell River is kind of like, you know where Victoria is?
 Yes.
 
 [00:30:39] Caller 7:  
-It's you hop across the water toward Vancouver, just across about forty, fifty minutes.
+It's you hop across the water toward Vancouver, just across about the 40–50-minute ride.
 
 [00:30:46] Art Bell:  
 All right.
 
 [00:30:47] Caller 7:  
-Yeah, you know what Mel Blanc's tombstone reads?
+Yeah, do you know what Mel Blanc's tombstone reads?
 
 [00:30:50] Art Bell:  
 What does it read?
