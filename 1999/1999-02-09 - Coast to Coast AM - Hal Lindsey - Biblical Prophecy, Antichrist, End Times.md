@@ -2183,7 +2183,7 @@ Hi. Good morning, gentlemen. I do have some questions for Mr. Lindsey.
 Fire away.
 
 [02:25:44] Caller 11:  
-And I just want to preface with, I worship no man because I know y'all have clay feet. But I want you to know that speaking to both you gentlemen tonight is going to be something I'm going to remember for the rest of my life. Thank you so much.
+And I just want to preface with, I worship no man because I know y'all have clay feet. But I want you to know that speaking to both of you gentlemen tonight is going to be something I'm going to remember for the rest of my life. Thank you so much.
 
 [02:25:57] Art Bell:  
 Thank you.
