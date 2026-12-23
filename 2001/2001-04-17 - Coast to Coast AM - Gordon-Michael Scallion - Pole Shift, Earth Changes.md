@@ -434,7 +434,7 @@ No.
 And it is.
 
 [00:36:34] Art Bell:  
-But it's even rotation on an axis is very important to us. And if it began to go like you just described,
+But its even rotation on an axis is very important to us. And if it began to go like you just described,
 
 [00:36:41] Caller 6 (David):  
 Yeah.
