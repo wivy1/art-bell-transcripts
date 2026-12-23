@@ -2746,10 +2746,10 @@ Well, this was kind of like a previous caller who suggested that the baby boomer
 Kind of a coincidence, but my take is is a little bit to the opposite of that. I mean, the youth rights movement, I think, will likely generate historic divisions in our culture.
 
 [01:59:33] Art Bell:  
-So I can expect to maybe get a nose ring and have to wear baggy pants
+So I can expect to maybe get a nose ring and have to wear baggy pants here.
 
 [01:59:38] Caller 51 (DJ):  
-Here. No, no, not necessarily that type of thing. But I mean, through the heated debate that will ensue and the coming together of minds, new political policies, and I think the key is a major society wide shift in thinking regarding how we view a person's age versus their degree of maturity and intelligence. I think, like an excellent example of this, would be some policies that move away from age restrictions or start to move away from age restrictions, such as eighteen being considered the age of majority or adulthood, and closer to the acceptance of looking at young people as mature and intelligent individuals, regardless of their calendar age.
+No, no, not necessarily that type of thing. But I mean, through the heated debate that will ensue and the coming together of minds, new political policies, and I think the key is a major society wide shift in thinking regarding how we view a person's age versus their degree of maturity and intelligence. I think, like an excellent example of this, would be some policies that move away from age restrictions or start to move away from age restrictions, such as eighteen being considered the age of majority or adulthood, and closer to the acceptance of looking at young people as mature and intelligent individuals, regardless of their calendar age.
 
 [02:00:28] Art Bell:  
 Uh huh. So no doubt.
