@@ -538,7 +538,7 @@ Yes, Quincy.
 Hi. Can I say hi to someone on the internet?
 
 [00:53:44] Art Bell:  
-No, you're not supposed to. But if you do, it leaks out, and I can't do anything about it.
+Well, you're not supposed to. But if you do, it leaks out, and I can't do anything about it.
 
 [00:53:48] Caller 5 (Quincy):  
 Okay, well, anyway, I was just calling about the November seventh date. What what happened, or what was supposed to happen?
@@ -703,7 +703,7 @@ Good. Let's have them.
 federal caller. Well, bring the people in, and I'll ask them a couple of questions, and we'll see if they're authentic.
 
 [01:04:01] Art Bell:  
-Well, you're on that line, so I can't. Okay. So give me the ammo. What do I ask them to?
+Well, you're on that line, so I can't. Okay. So give me the ammo. What do I ask them?
 
 [01:04:07] Caller 7:  
 Well, I mean, there's a few key things that you could ask them, but it's obviously you kind of have to catch them off guard. I would ask them things like when you first came into whatever agency, what pay grade did you start at? And we'd be looking for a certain title or a certain couple of letters and numbers that I would be able to recognize. I would ask them about their computer logins and the rules involved with that. Various questions about some of the facilities and the security procedures that only an insider would know.
@@ -922,10 +922,10 @@ Well, that that's scary. If they're waiting to see something that they don't alr
 Huh. Well, they're going to get some really good offers.
 
 [01:16:40] Caller 8 (Larry):  
-Well, well, I hope I'm going to be. I'll tell you that night. I want to listen to your show because, for one thing, you have touched basically the whole world calling in, and I think that the news will be more real time coming from you and. Oh, it it
+Well, well, I hope I'm going to be. I'll tell you that night. I want to listen to your show because, for one thing, you have touched basically the whole world calling in, and I think that the news will be more real time coming from you.
 
 [01:16:53] Art Bell:  
-Will, and we're coming on here at seven o'clock Pacific. I'm going to do an eight hour radio.
+Oh, it will. And we're coming on here at seven o'clock Pacific. I'm going to do an eight hour radio.
 
 [01:16:59] Caller 8 (Larry):  
 Well, I can speak for myself, and a lot of my friends will be right here with you, Art. Thanks a lot.
@@ -1348,10 +1348,10 @@ Now, yeah, you know you're right, but I can't remember what I was segueing from.
 If you've lost it, it couldn't have been too profound.
 
 [01:44:32] George Carlin:  
-Well, it was a profound connection, but I lost the connection. What I think. Well,
+Well, it was a profound connection, but I lost the connection. What I think.
 
 [01:44:37] Art Bell:  
-We'll see if we can get back to it. I I note on your HBO specials that you now you do a lot of politics.
+Well, we'll see if we can get back to it. I I note on your HBO specials that you now you do a lot of politics.
 
 [01:44:45] George Carlin:  
 Well, I call them social issues rather than because politics to me means Democrat Republican, and I don't do much of that. No. You know, I don't do a lot of topical stuff, but I do do things that are timely. You know, race and love and war and hate and those kind of things. But it's not partisan. I don't talk about you know specific people.
@@ -1465,7 +1465,7 @@ Go up twenty feet.
 Yeah, I forget if it's the eastern or the western ice shelf or whatever that might break off. If it does,
 
 [01:50:24] Art Bell:  
-Right?
+That's right.
 
 [01:50:25] George Carlin:  
 It's wonderful because you have all new beachfront property.
