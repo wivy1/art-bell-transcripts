@@ -215,9 +215,13 @@ I think he's the senior entertainment writer for the Post.
 [00:14:07] Art Bell:  
 Great. That's fine. Okay.
 
-But he's the guy who's flown around you know, and they do a slew of movies and they review them all, and and he's he's seen the movie, right?
-
 [00:14:08] Richard C. Hoagland:  
+But he's the guy who's flown around you know, and they do a slew of movies and they review them all,
+
+[00:14:13] Art Bell:  
+and and he's he's seen the movie, right?
+
+[00:14:15] Richard C. Hoagland:  
 He's seen the movie, and he's going to see it again tomorrow night.
 
 [00:14:18] Art Bell:  
