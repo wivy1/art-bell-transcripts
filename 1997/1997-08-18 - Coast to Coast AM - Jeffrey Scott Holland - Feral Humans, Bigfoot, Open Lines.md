@@ -203,14 +203,23 @@ Yeah, I proved that. I proved that. But thank you very much. Listen on the air. 
 [00:34:32] Caller 3:  
 Good morning, Art.
 
-[00:34:34] Art Bell:  
-Good morning. Calling from Altoona, Pennsylvania. Altoona, okay. Get into that phone and yell at us.
+[00:34:32] Art Bell:  
+Good morning.
+
+[00:34:33] Caller 3:  
+Calling from Altoona, Pennsylvania.
+
+[00:34:35] Art Bell:  
+Altoona, okay. Get into that phone and yell at us.
 
 [00:34:39] Caller 3:  
 Oh, I might. Okay, I can yell too loud. Everybody else is in bed.
 
 [00:34:43] Art Bell:  
-I understand. It's getting late in Altoona. Yeah, it was getting late everywhere.
+I understand. It's getting late in Altoona.
+
+[00:34:44] Caller 3:  
+Yeah, it was getting late everywhere.
 
 [00:34:46] Caller 3:  
 But first of all, I don't. As far as the Heaven's Gate, I know some people blamed you. You were interviewed after that, right?
@@ -327,7 +336,13 @@ Yeah. Well, you have a good night.
 All right, you too. Take care. I will be on the air the remainder of this week. I will be doing Dreamland this coming Sunday. Matter of fact, I wonder who I've got on. Let me see if I can find that. It's up on the website, so you guys might know before I get to it here. Well, I guess I'm going to have to look harder. Whenever I want to find something, I can't. Oh, here we go. All right, coming up this week is going to be Doctor Dean Radin, author of The Conscious Universe. Ooh, the scientific truth of psychic phenomena. Ooh, that sounds good. Anyway, I'll do Dreamland. Then I will be here Monday night, Tuesday morning, as well, and then off I go. So there you are. First time caller line. You're on the air.
 
 [00:38:59] Caller 5:  
-Art. Hey, yes. How's it going?
+Hi. Hey, Art.
+
+[00:39:01] Art Bell:  
+Hey, yes.
+
+[00:39:02] Caller 5:  
+How's it going?
 
 [00:39:02] Art Bell:  
 It's going.
