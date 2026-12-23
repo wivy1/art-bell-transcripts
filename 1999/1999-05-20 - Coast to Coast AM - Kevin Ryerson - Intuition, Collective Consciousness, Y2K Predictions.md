@@ -1049,7 +1049,7 @@ Hello.
 I heard somebody say once, the universe created us, so it can become aware of itself.
 
 [01:35:35] Kevin Ryerson:  
-You know, I like that. It's called the anthropomorphic concept of the universe. It's one of those principles in science where it says that there's no, if there's no one to, if you can't observe it or haven't observed it, it doesn't exist, and that that's one of those paradoxes that Schrödinger and the Heisenberg uncertainty principle are based on per se. So it's the idea that the universe developed the process of evolution, so scientists could come in existence to see it, so it could exist.
+You know, I like that. It's called the anthropomorphic concept of the universe. It's one of those principles in science where it says that there's no, if there's no one to, if you can't observe it or have an observer, it doesn't exist, and that that's one of those paradoxes that Schrödinger and the Heisenberg uncertainty principle are based on per se. So it's the idea that the universe developed the process of evolution, so scientists could come in existence to see it, so it could exist.
 
 [01:36:09] Caller 7:  
 Are you familiar with the works of Carlos Castaneda?
