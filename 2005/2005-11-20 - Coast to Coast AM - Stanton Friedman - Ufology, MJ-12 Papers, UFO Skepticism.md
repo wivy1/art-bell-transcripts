@@ -824,7 +824,7 @@ The SETI cultists-that's a little harsh.
 I think that their actions and their commentary deserve it, and then some. Art, quite frankly, it's Really Silly Effort To Investigate, which is even harsher. I guess.
 
 [01:23:11] Art Bell:  
-Well, if Rodney was here, he'd just say, "Why can't we get along? I'll get along now."
+Well, if Rodney was here, he'd just say, "Why can't we get along? All get along now."
 
 [01:23:16] Stanton Friedman:  
 Well, there's some good reasons. These guys consistently and overwhelmingly refuse to look at the UFO evidence.

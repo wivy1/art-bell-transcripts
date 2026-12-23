@@ -165,7 +165,7 @@ Right.
 There was no fuzziness about it at all. My guess is no more than a quarter mile.
 
 [00:13:24] Art Bell:  
-More than a quarter mile.
+No more than a quarter mile.
 
 [00:13:25] Scott Benson:  
 Yeah, which would mean at that scale, about 66 feet long.
