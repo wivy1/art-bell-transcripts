@@ -2129,7 +2129,13 @@ Yeah, if you're much below that, you're starting to encounter the outer fringes 
 Why do you think we haven't gone back to the moon? Could you answer that?
 
 [02:29:54] Art Bell:  
-No, listen off here. Why we haven't gone back to the moon? That's a good question. We went to the moon, and then we retracted completely. Not only have we not gone back to the moon, but a lot of us are wondering if we'll ever get to Mars.
+No, listen off here.
+
+[02:29:56] William R. Alschuler:  
+Why we haven't gone back to the moon?
+
+[02:29:57] Art Bell:  
+That's a good question. We went to the moon, and then we retracted completely. Not only have we not gone back to the moon, but a lot of us are wondering if we'll ever get to Mars.
 
 [02:30:08] William R. Alschuler:  
 Yeah, I guess I would say first I hope we go back to the moon soon, and I hope we do go to Mars. And why we haven't, I think earthly politics and the intervention of concerns about the environment, to some extent, has caused us to sort of look away from doing that scale of project.
