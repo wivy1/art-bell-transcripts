@@ -492,7 +492,7 @@ And number three.
 Number three is that it's an advanced military craft of some sort that is being tested and people practice with it. You know, and they do it in odd places that don't normally see much air traffic. And you know, this is a this would be an ideal place, the place that I would have located it on the map if I were to you know put a mark on there is over an area called the Horse Heaven Hills. It's a very remote rural part of the country. There's very few farms out there. It's mostly dry land farming. Population centers are none. There's no cities. There's no villages. An occasional ranch you find out there, you know. So, it would be a good place to practice if you wanted to kind of be off the beaten path.
 
 [00:38:28] Art Bell:  
-Well, a given. But you know, if you're an extraterrestrial craft and you don't want to be seen, or gee, if you're a Area 51 type secret craft and you don't want to be seen, in either one of those cases, the last place you'd want to appear, it seems to me, would be adjacent to an air show where everybody be looking into the sky. What do you think?
+Well, a given. But you know, if you're an extraterrestrial craft and you don't want to be seen, or gee, if you're a Area 51 type secret craft and you don't want to be seen, in either one of those cases, the last place you'd want to appear, it seems to me, would be adjacent to an air show where everybody'd be looking at the sky. What do you think?
 
 [00:38:52] Steve Cattola:  
 Well, you know that's a good point. The only thing I'd say is that if you didn't know where to look for this craft with the naked eye, you would probably never see it.
@@ -648,7 +648,7 @@ Absolutely, it was a shape.
 And its shape was what?
 
 [00:51:50] Sue Watson:  
-It was similar to a very huge kind of boomerang shape. It went. It was. It kind of had a point in front, but it was curvy point, and it was very, very, very wide. So we saw it from the front at first.
+It was similar to a very huge kind of boomerang shape. It went. It was. It kind of had a point in front, but it was a curvy point, and it was very, very, very wide. So we saw it from the front at first.
 
 [00:52:06] Art Bell:  
 Gotcha.
@@ -872,7 +872,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [01:06:07] Art Bell:  
 We really do have that kind of coverage. We're literally talking to the world, and so talk to the world is what we'll do about ufology. And with Peter Davenport, who's been taking reports on this all his adult life, we're going to have a pretty good discussion on ufology in general in a moment. It was Thursday night, March 13th, 1997. I was on the air doing this program, which was certainly at that point well defined in the sense that we look at paranormal phenomena, we look at ufology, we look at things that other talk shows don't look at. That's all there is to it. I mean, we were defined as that kind of program then, and certainly are now as well.
 
-Well, everything went nuts. I mean, it went totally nuts. Something gigantic passed over one of the largest cities in the United States, Phoenix. It's well over two million in population now. Something really major occurred over one of our biggest cities. It went berserk here. It went berserk where Peter is, and then something really strange happened. It was like the cone of silence descended over the entire happening. I mean, yes, there were reports in Phoenix, and of course we screamed our heads off on the radio. But nationally, not a whisper. A week went by, two weeks, three weeks, four weeks, five weeks, I forget. God, it was two or three months later. All of a sudden, one night on ABC and NBC and CBS and everywhere, just like it had happened just that minute, that all the nightly news reported on the Phoenix Lights and what had happened in Phoenix. Like somebody threw some damn switch somewhere, and it was time to report on this. It was the- I've never seen anything like it my whole life, Peter. A lot of time has gone by. Can you explain that now?
+Well, everything went nuts. I mean, it went totally nuts. Something gigantic passed over one of the largest cities in the United States, Phoenix. It's well over two million in population now. Something really major occurred over one of our biggest cities. It went berserk here. It went berserk where Peter is, and then something really strange happened. It was like the cone of silence descended over the entire happening. I mean, yes, there were reports in Phoenix, and of course we screamed our heads off on the radio. But nationally, not a whisper. A week went by, two weeks, three weeks, four weeks, five weeks, I forget. God, it was two or three months later. All of a sudden, one night on ABC and NBC and CBS and everywhere, just like it had happened just that minute, that all the nightly news reported on the Phoenix Lights and what had happened in Phoenix. Like somebody threw some damn switch somewhere, and it was time to report on this. It was the- I've never seen anything like it in my whole life, Peter. A lot of time has gone by. Can you explain that now?
 
 [01:08:13] Peter Davenport:  
 No, Art. It is still as big a mystery today to me what happened in response to that event, as it was back then. It was- I remember the date. Of course, the Phoenix Lights, as you pointed out, was March 13th, 1997. The big article that hit USA Today was on Wednesday, the 18th of June. So it's more than two months.
@@ -905,7 +905,7 @@ As a result of one article in USA Today by I think the gentleman's name was Rich
 Yes.
 
 [01:09:41] Peter Davenport:  
-It was just nonsense. People seemed to think that the interesting part of my job is the UFOs, I don't think so any longer, Art. The most interesting part of my job is the human psychology I see, but even more than that, the response of our society to the UFO phenomenon. I sit here day in and day out taking data, as you know, and I am incredulous. I can't believe it that the press is not addressing this issue the way, for example, Coast to Coast has addressed it squarely, honestly, but they won't touch it. Not the way they did back in the '50s when I was a kid. You probably remember as well. It was frequently the case that newspapers and radio stations would report UFO events. Today, not at all, except in local press, they will handle it. In fact,
+It was just nonsense. People seem to think that the interesting part of my job is the UFOs, I don't think so any longer, Art. The most interesting part of my job is the human psychology I see, but even more than that, the response of our society to the UFO phenomenon. I sit here day in and day out taking data, as you know, and I am incredulous. I can't believe it that the press is not addressing this issue the way, for example, Coast to Coast has addressed it squarely, honestly, but they won't touch it. Not the way they did back in the '50s when I was a kid. You probably remember as well. It was frequently the case that newspapers and radio stations would report UFO events. Today, not at all, except in local press, they will handle it. In fact,
 
 [01:10:42] Art Bell:  
 Yes, yes, yes.
