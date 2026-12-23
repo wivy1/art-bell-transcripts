@@ -32,7 +32,7 @@ Well, listen, a month ago, if you remember, I played on Dreamland, the sounds of
 I will never, never forget it, Linda.
 
 [00:01:10] Linda Moulton Howe:  
-Well, stand by because I'm going to let our listeners hear a little bit to it again because I had a very interesting response from a woman up in Washington who, upon hearing what I'm just going to play here in a moment, contacted you and you forwarded the letter to me, and I have talked with her, and it's a very interesting interview, and it's current.
+Well, stand by because I'm going to let our listeners hear a little bit to it again because I've had a very interesting response from a woman up in Washington who, upon hearing what I'm just going to play here in a moment, contacted you and you forwarded the letter to me, and I have talked with her, and it's a very interesting interview, and it's current.
 
 Now, what I'm going to play now is from the '70s. After two people there saw long-haired primate-looking creatures over eight feet tall, associated with these sounds. Here they come.
 
@@ -46,7 +46,7 @@ I know it's really something, and I'll make you a dub. I promise.
 Oh, please, by all means, I want that sound. I mean, that's just. I'll use that on my Halloween show. My God, that's awful.
 
 [00:02:47] Linda Moulton Howe:  
-Well, after that broadcast, I receive a letter that you faxed from a 29-year-old woman in Forks, Washington, who wrote, and this is a quote:
+Well, after that broadcast, I received a letter that you faxed from a 29-year-old woman in Forks, Washington, who wrote, and this is a quote:
 
 "I live in a fairly remote area of the Olympic Peninsula of Washington State near Forks, Washington, and about four miles inland from the coast. Shortly after moving here in the summer of 1993, I heard the same wail that you played on Dreamland, and several times since then I have heard that same sound as well." Meaning up to the current year. "I have also seen numerous strange nocturnal moving lights since moving here to the Olympic Peninsula."
 
