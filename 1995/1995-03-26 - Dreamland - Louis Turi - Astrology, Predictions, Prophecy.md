@@ -1221,7 +1221,7 @@ Mm-hmm.
 Well, there's a sad message from the stars.
 
 [01:11:53] Louis Turi:  
-Well, sorry, but you know the stars don't care. They do things as they supposed to.
+Well, I'm sorry, but you know the stars don't care. They do things as they supposed to.
 
 [01:11:59] Art Bell:  
 All right, from Daryl in Arizona: "Ask your guest whether we will have World War III ever, and if so, when will it be?"
@@ -1548,7 +1548,7 @@ Okay, first-
 Well, actually, that's a good question.
 
 [01:24:29] Louis Turi:  
-Okay, first of all, just to understand, it's extremely difficult to teach the manifestation of God through the stars. That's scientific. That took me many, many years to understand and to master. Plus, on top of that, you have to have the gift and the natural gift of curiosity. Now, some people do not have all these tools with them, so it's easy to tell them things are easier for them to assimilate.
+Okay, first of all, you have to understand, it's extremely difficult to teach the manifestation of God through the stars. That's scientific. That took me many, many years to understand and to master. Plus, on top of that, you have to have the gift and the natural gift of curiosity. Now, some people do not have all these tools with them, so it's easy to tell them things are easier for them to assimilate.
 
 On top of that, a lot of religion are growing non-stop because it's the best way to make a good living by feeding with fears. People are easily manipulated. They're all insecure. It's part of man's nature to fight for his life. So by imposing rules and imposing fears and the God is going to send you to hell, you will end up controlling them. So that's what is religion are about, basically.
 
