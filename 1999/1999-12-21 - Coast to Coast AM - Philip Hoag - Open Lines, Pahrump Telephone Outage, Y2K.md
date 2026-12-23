@@ -35,7 +35,7 @@ Yeah, yeah, that's right. I get you all the time.
 So, you're probably just down the road from me or something.
 
 [00:07:45] Caller 1:  
-Yes, I am. I'm about a block away from Bell Vista, but I won't say where I-
+Yes, I am. I'm about a block away from Bell Vista, but I won't say where I am.
 
 [00:07:51] Art Bell:  
 Well, that's what. No, that's close enough. Tell everybody about the wind we've been having.
@@ -293,7 +293,7 @@ That's what I could pick up one.
 Ha ha ha ha. So you're hearing me in all those places. I'm trying to tell them about our wind. Not particularly enjoyable. I was home a little bit ago. This has been the wind from hell. It's been going on and on and on and on relentlessly.
 
 [00:14:29] Caller 3 (Mark):  
-Yeah, I'll let you go. I just had to let you know where I picked you up. One.
+Yeah, I'll let you go. I just thought I'd let you know where I picked you up. One.
 
 [00:14:37] Art Bell:  
 I appreciate that, sir. All right. Take care. Have a good day.
@@ -308,10 +308,10 @@ Right now, Pahrumpians have really got the ability to get through, as they never
 Hi. How are you doing tonight?
 
 [00:14:55] Art Bell:  
-Well, you can tell. All right.
+Well, you can tell.
 
 [00:14:57] Caller 4:  
-Well, well. I haven't been able to get a hold of you since you left, or hear your show since you left the FM station. Oh, and I went and got you know I ordered one of those CCRadios. It didn't help. It didn't help. Nope.
+Right, right. Well, I haven't been able to get a hold of you since you left, or hear your show since you left the FM station. Oh, and I went and got you know I ordered one of those CCRadios. It didn't help. It didn't help. Nope.
 
 [00:15:16] Art Bell:  
 You should be able. Gee, you ought to be able to get me on. Did you hear the last guy was on?
@@ -422,7 +422,7 @@ But that's all right now. I've been people have been calling me, and I've been p
 Have you?
 
 [00:24:30] Caller 5 (Dave):  
-Yeah, you know, I sure miss you guys. You supply Joe's pizza with that oil. You remember that olive oil?
+Yeah, you know, I sure miss you guys. You supply Joe's pizza with that oil. Do you remember that olive oil?
 
 [00:24:38] Art Bell:  
 That was good. No, this is a story that the rest of the country has not heard of. My wife and I went to France. And when we were in Paris, we went to this little tiny Italian restaurant, and they brought out a cheese pizza, and I thought, man, how bland a cheese pizza! And then the guy brings out this bottle full of all zillions of different things, and he puts it on the table. And I tried some of it. I put it on the pizza, and I went, "Wow, this is really good!" And so while we were sitting there in the restaurant in Paris, we, my wife, sort of started writing down she could recognize each ingredient floating in the bottle that made this incredible topping for a pizza. And when we got home, she managed to duplicate the recipe, and that's what we took down to Joe's Pizza, which of course is now closed.
@@ -782,7 +782,7 @@ Hi, Art. This is Joe.
 Hi, Joe. How are you doing?
 
 [00:39:08] Caller 9 (Joe):  
-I'm just fine. I heard you talking about the oil on the radio, so I thought I'm going to give you a call.
+I'm just fine. I heard you talking about the oil on the radio, so I thought, well, I'm going to give you a call.
 
 [00:39:15] Art Bell:  
 Oh, you mean Pizza Punch?
@@ -818,7 +818,7 @@ Yeah. Well, if I get tired of being retired, we'll have to get your business goi
 Yeah. Well, you know, first Joe's punch. I tell you, it would go like crazy.
 
 [00:39:45] Caller 9 (Joe):  
-Yes, it was.
+Yes, it would.
 
 [00:39:45] Art Bell:  
 We just never had an opportunity, you know, enough time to get it done.
