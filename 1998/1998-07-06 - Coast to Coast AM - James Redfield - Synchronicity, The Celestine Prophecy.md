@@ -344,7 +344,7 @@ Oh man, we missed you too. Hooked on your show, listening on KSTE, Sacramento.
 Yes, sir.
 
 [00:31:38] Caller 6:  
-Actually, Rancho Cordova. Hey, listen, you had a guy on your show. His name was Sean. I can't remember his last name. He called him the Prophet.
+Actually, Rancho Cordova. Hey, listen, you had a guy on your show. His name was Sean. I can't remember his last name. You called him the Prophet.
 
 [00:31:46] Art Bell:  
 Oh, Sean David Morton.
@@ -506,7 +506,7 @@ That something could be done. That they that
 Something could be done, and I think that's certainly my belief, and one of the things that I'm interested, I think, in getting out there equally with the prophecies, and that is that what I think now is that we do have a framework of understanding for what it is that we have to do in terms of re-entering the sacred, turning it around, repenting, that sort of thing.
 
 [00:42:24] James Redfield:  
-I think we have a framework for that. I think we now know where we have to go.
+We have a framework for that. I think we now know where we have to go.
 
 [00:42:28] Art Bell:  
 I do too. But on a slightly more pessimistic note, if I look at whether, while I do see a large, relatively large percentage-wise move toward the spiritual, I see a larger percentage, I'm afraid, going in the exact opposite direction. Would that be your view?

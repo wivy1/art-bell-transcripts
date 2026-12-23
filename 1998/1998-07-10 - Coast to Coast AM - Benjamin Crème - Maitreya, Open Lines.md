@@ -2981,7 +2981,7 @@ Okay. Well, right now we've already got about five or six links up there.
 Yeah, he's. Well, this one kind of links up UFOs, ET, crop circles, Maitreya.
 
 [03:06:37] Art Bell:  
-Well, he talked about that too. I'm sure. I'm sure you heard him. Thank you very much, sir. I appreciate it. Yeah, he's a very interesting man. Now, I understand that if you've not heard of him or if you don't know of Benjamin Crème, then to hear him suddenly, and to hear only an hour and a half in this case, you might sit there and think "crackpot city," and you might be right, or you might be wrong. Now, on my website, there's an abundance of links, and you can do some reading and see what you think. But there are many, many, many people out there, believe me, like the man you just heard, quite articulate, who follow exactly what he says, understand it, and tend to believe it. So there you are. Wildcard line, you're on the air. Hi.
+Well, he talked about that too. I'm sure. I'm sure you heard him. Thank you very much, sir. I appreciate it. Yeah, he's a very interesting man. Now, I understand that if you've not heard of him or if you don't know of Benjamin Crème, then to hear him suddenly, and to hear only an hour and a half in this case, you might sit there and think "crackpot city," and you might be right, or you might be wrong. Now, on my website, there's an abundance of links, and you can do some reading and see what you think. But there are many, many, many people out there, believe me, like the man you just heard, quite articulate, who follow exactly what he says, understand it, and can believe it. So there you are. Wildcard line, you're on the air. Hi.
 
 [03:07:29] Caller 31 (Ray):  
 Hey, Art.
