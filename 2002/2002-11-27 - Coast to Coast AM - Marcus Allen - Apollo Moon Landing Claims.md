@@ -1510,7 +1510,7 @@ Well, maybe, maybe not. So, given the political context that we've got,
 Yes.
 
 [01:40:47] Marcus Allen:  
-Given that Russia had continually achieved space firsts-they've been first to the moon, they've been first to Mars, been first to Venus, first with a man in space, first with a woman, first with a dog, first with actually everything.
+Given that Russia had continually achieved space firsts-they'd been first to the moon, they'd been first to Mars, been first to Venus, first with a man in space, first with a woman, first with a dog, first with actually everything.
 
 [01:41:01] Art Bell:  
 Yeah.
@@ -2269,7 +2269,7 @@ That's right.
 My question is: What kind of proof do you need to say that we have been to the moon? I mean, do you need an astronaut on the moon waving a great big flag?
 
 [02:22:57] Art Bell:  
-Well, no, actually, it's a pretty good question, Marcus. If you were to set out to try and prove the opposite of what you've been discussing tonight, and you were going to try and prove we've been to the moon other than television and the photographs that were taken, what evidence would you cite that we had been to the moon? If you were trying to set out to prove the opposite argument, what would you use?
+Well, no, actually, it's a pretty good question, Marcus. If you were to set out to try and prove the opposite of what you've been discussing tonight, and you were going to try and prove we've been to the moon other than television and the photographs that were taken, what evidence would you cite that we have been to the moon? If you were trying to set out to prove the opposite argument, what would you use?
 
 [02:23:20] Marcus Allen:  
 Right, very very good question. It's a point which I do get asked, so I have been asked in the past, and it's very valid because I will always answer it exactly the same way.
@@ -2404,7 +2404,7 @@ Well, the problem was actually put into words by the new head of NASA, Sean O'Ke
 Who said what very quickly?
 
 [02:29:23] Marcus Allen:  
-He made announcement April this year. He said, "In my tenure as head of NASA, I will have two objectives. One is the development of more advanced propulsion systems for space travel,
+He made an announcement April this year. He said, "In my tenure as head of NASA, I will have two objectives. One is the development of more advanced propulsion systems for space travel,
 
 [02:29:34] Art Bell:  
 And the other,
