@@ -18,7 +18,7 @@ Hey, first time caller and second time survivor of
 Second time survivor. Where are you?
 
 [00:08:32] Caller 1:  
-In Lakeland.
+In Lakeland, Florida.
 
 [00:08:33] Art Bell:  
 Lakeland, Florida. And what's happening in Lakeland? And where is that with respect to the palms, for example?
