@@ -3166,7 +3166,13 @@ Art. Hello. Hey, good to talk to you.
 Where are you?
 
 [02:38:34] Caller 36:  
-I'm Pennsylvania. Pennsylvania. Yeah, I listen to you. Oh, I guess about two or three years now.
+I'm in Pennsylvania.
+
+[02:38:35] Art Bell:  
+Pennsylvania.
+
+[02:38:36] Caller 36:  
+Yeah, I listen to you. Oh, I guess about two or three years now.
 
 [02:38:40] Art Bell:  
 Two or three years, right?
