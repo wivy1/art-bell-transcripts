@@ -92,7 +92,7 @@ Over the Northwest, over roughly Salem, Oregon, Reno, Nevada, and down over Ariz
 Now that's interesting, isn't it?
 
 [00:17:15] Peter Davenport:  
-It is. So there's a lot going on, but I'm delighted to be on tonight. We've had some very interesting reports just this afternoon and evening, and it's been relatively quiet for the last three, maybe four weeks, which is something I welcome. It seems to run in waves, and I would swear that they coincide with your absence from the radio when you take a vacation. UFO activity seems to slow down.
+Yes, it is. So there's a lot going on, but I'm delighted to be on tonight. We've had some very interesting reports just this afternoon and evening, and it's been relatively quiet for the last three, maybe four weeks, which is something I welcome. It seems to run in waves, and I would swear that they coincide with your absence from the radio when you take a vacation. UFO activity seems to slow down.
 
 [00:17:45] Art Bell:  
 I know, and the rest of the world goes to hell. We go to war. God knows what happens. Earthquakes occur. You're absolutely right. UFO activity comes to a screeching halt when I go, and everything else goes to hell.
@@ -278,7 +278,7 @@ However, if Venus is about to land, definitely call.
 Yeah, or if they see aliens dropping out of the bottom of Venus, they're free to call at any time. But the UFO Center may not be staffed in that event. I'll warn you now.
 
 [00:32:14] Art Bell:  
-What now? That there is an interesting, humorous little sidebar. If there actually was a landing, Peter, what would you do?
+Now, there's an interesting, humorous little sidebar. If there actually was a landing, Peter, what would you do?
 
 [00:32:25] Peter Davenport:  
 Well, I think I'd be here handling the data, Art.
@@ -311,7 +311,7 @@ I think we are dealing with something that must be gotten out to the public. The
 Oh no, you're right. I mean, it's one thing for you to come on here and say, "Here's the report. Here's what the fellow saw," but to hear it from the person involved, that's a different story.
 
 [00:33:40] Peter Davenport:  
-Yeah, when you hear the emotion in their voice, you hear the inflection, you hear them. Oh, there are a lot of cues, a lot of aspects to a report like this that give it a human side, and I think it's very important that people hear the raw data with their own ears. You know, let me go back to a case that occurred just about almost exactly a week ago out in Hawaii.
+Yeah, when you hear the emotion in their voice, you hear the inflection, you hear them. Oh, there are a lot of cues, a lot of aspects to a report like this that make it, give it a human side, and I think it's very important that people hear the raw data with their own ears. You know, let me go back to a case that occurred just about almost exactly a week ago out in Hawaii.
 
 [00:34:07] Art Bell:  
 All right.
@@ -698,7 +698,7 @@ I don't know, and I don't think they know. Nobody can know.
 Well, I mean there are certain facts, like Gary North, for example, will come on and say, "Look, there are hundreds of thousands of embedded chips in power company switching equipment. That's a fact, and that's not going to change. They don't know where they are, and they're going to find out January 1st."
 
 [01:06:16] Steve Shenk:  
-And that's true. And I believe personally that we are going to have some very, very serious difficulties. But the point is, what I want to do with my family, and what I am almost on a vendetta with regard to what's going on with the downplay of Y2K, about, is I want to be in the same situation with my family that you are with your water, where I can sit back and say, maybe they're right, maybe they're wrong. I figure there's a pony in there someplace. There's going to be a problem there someplace, and it's probably going to be severe. At least I know a lot of the people that are coming up with the statistics. Jim Lord, I talk to fairly regularly with regard to what's going. I don't know if you know Jim.
+And that's true. And I believe personally that we are going to have some very, very serious difficulties. But the point is, what I want to do with my family, and what I am almost on a vendetta with regard to what's going on with the downplay of Y2K, about, is I want to be in the same situation with my family that you are with your water, where I can sit back and say, maybe they're right, maybe they're wrong. I figure there's a pony in there someplace. There's going to be a problem there someplace, and it's probably going to be severe. At least I know a lot of the people that are coming up with the statistics. Jim Lord, I talk to fairly regularly with regard to what's going on. I don't know if you know Jim.
 
 [01:07:05] Art Bell:  
 No, who is Jim?
@@ -776,7 +776,7 @@ But you see, what would have happened? You see, we've got the Book of Revelation
 Have you?
 
 [01:11:29] Steve Shenk:  
-They don't occur, then you're just a bit ahead of the game.
+If they don't occur, then you're just a bit ahead of the game.
 
 [01:11:32] Art Bell:  
 That's right. Have you ever? Do you recall a time when our country, either independently or in concert with others, attacked a sovereign nation in a conflict that had not spilled across to any other border, and we simply decided to attack a sovereign nation? I think I said to you on the phone the other day, and I've said to my audience, I consider this to be the first big step for the New World Order.
@@ -935,7 +935,7 @@ Yep, I think that they lit a backfire. Are you familiar with the concept of ligh
 Of course.
 
 [01:26:28] Steve Shenk:  
-Okay. Think about it this way: if with your program and with the various voices screaming, something had to be done. There was a deep concern here about Y2K. At first, there were short news blasts that came out and said things will be fine, it'll be cool. But ultimately, they were drug kicking and screaming backwards through the knothole of public opinion that said, "What's going on?" They had to address it. Now, if you and I were smart and we were running the show, we would, instead of resisting at that point, we would all of a sudden turn around and go with the flow. And I think that the switch was flipped at the beginning of the year. And then you had all of this information and all of the pump that came through the media that was coming from the authorities as such, and that gave them credibility so that the population was saying, "Golly, they're on the bandwagon. They're recognizing this. They're saying there's something serious. I guess we better do something because they say that it could be of concern." Now, let's look. I know that these folks are well-intended that run our government and they are basically on our side and they're trying to take care of us. If they understood human nature and what went on in places like Kosovo and that type of thing, would it make sense to you, Art, that they would continue to pass on information: "Hey, it could get rough. Any of you guys that can take care of yourself, do it because we can't take care of everybody, and a bunch of people are going to be taken care of. Now we don't know for sure that it's going to go down badly. We're doing everything we can to mop up and damage control, but we may not be able to handle it. So be aware. Go ahead, and those of you who can prepare as much as you can do for yourselves, because we may not be able to handle it." Now, if nothing happened, would anybody be mad at them?
+Okay. Think about it this way: if with your program and with the various voices screaming, something had to be done. There was a deep concern here about Y2K. At first, there were short news blasts that came out and said things will be fine, it'll be cool. But ultimately, they were drug kicking and screaming backwards through the knothole of public opinion that said, "What's going on?" They had to address it. Now, if you and I were smart and we were running the show, we would, instead of resisting at that point, we would all of a sudden turn around and go with the flow. And I think that the switch was flipped at the beginning of the year. And then you had all of this information and all of the pump that came through the media that was coming from the authorities as such, and that gave them credibility so that the population was saying, "Golly, they're on the bandwagon. They're recognizing this. They're saying there's something serious. I guess we better do something because they say that it could be of concern." Now, let's look at it. I know that these folks are well-intended that run our government and they are basically on our side and they're trying to take care of us. If they understood human nature and what went on in places like Kosovo and that type of thing, would it make sense to you, Art, that they would continue to pass on information: "Hey, it could get rough. Any of you guys that can take care of yourself, do it because we can't take care of everybody, and a bunch of people are going to be taken care of. Now we don't know for sure that it's going to go down badly. We're doing everything we can to mop up and damage control, but we may not be able to handle it. So be aware. Go ahead, and those of you who can prepare as much as you can do for yourselves, because we may not be able to handle it." Now, if nothing happened, would anybody be mad at them?
 
 [01:28:42] Art Bell:  
 Yes, because I know you expected the other answer, but the answer would be yes. They would be. That's the kind of nation we have today. I bought all this stuff for nothing. What the hell's the matter with you people?
@@ -1511,7 +1511,7 @@ It's the most despicable. It's an atrocity against mankind. For pity's sake, I s
 Please, yeah, don't hold back.
 
 [02:11:06] Steve Shenk:  
-I won't hold.
+I won't hold back.
 
 [02:11:07] Art Bell:  
 All right, a lot of people want to talk to you. First-time caller line, you're on the air with Steve Shenk. Hi, hello there.
@@ -1697,7 +1697,7 @@ You got it, my friend. I'll check it out.
 And I think you'd be interested in the cover too.
 
 [02:17:50] Art Bell:  
-Well, I'm all right. I'm certainly a watcher. All right, everybody, hold tight. We'll be back and do another half hour with Steve Shenk. I'm Art Bell, and this is Coast to Coast AM. Oh, I knew I left a little time for a good reason. Coming tomorrow night and Monday is going to be my good friend Whitley Strieber. He'll be filling in, and on the Monday program, he's going to have somebody on talking about an in-depth investigation into Art's Parts. So these are programs you're not going to want to miss. That's technically, I suppose, tonight and then Monday. Whitley Strieber. I'm Art Bell.
+Well, all right. I'm certainly a watcher. All right, everybody, hold tight. We'll be back and do another half hour with Steve Shenk. I'm Art Bell, and this is Coast to Coast AM. Oh, I knew I left a little time for a good reason. Coming tomorrow night and Monday is going to be my good friend Whitley Strieber. He'll be filling in, and on the Monday program, he's going to have somebody on talking about an in-depth investigation into Art's Parts. So these are programs you're not going to want to miss. That's technically, I suppose, tonight and then Monday. Whitley Strieber. I'm Art Bell.
 
 [02:19:51] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
