@@ -2525,7 +2525,7 @@ All right, stay right where you are.
 What's going on?
 
 [02:28:17] Art Bell:  
-Good morning, everybody. What a night it has been! Another one to mark down in the annals of strange talk radio. Anyway, it's good to be here, and we've got another hour to go. I'll tell you a funny story. I'm not big game hunter. I'm concerned more about my little game, my little wild feral cat, and he has been venturing forth in the middle of the night, and I just went out there during this break, and my big 17 pounder, my lump of love, my big 17 pound cat, Abby, came over, and sat on my lap. Not an unusual thing for him to do, and promptly began to purr and beg, getting petted. Well, out comes our little scared, scaredy cat friend, feral cat. He's looking at this, and he's watching. You know, this big cat is his buddy. I mean, he wants to be buddies with my big cat, and so he came strolling out of the bedroom cautiously, tentatively, and he'll back up, and then he'll come forward a little, and back up. You know, scaredy cat. And he looked at the big 17 pounder sitting on my lap, and he had the doggonest expression on his face, like, "Are you out of your mind? You're sitting on a human lap." It was like, really, look at what he's doing. He's sitting on that human's lap as he lost his cat mind. And well, maybe I could do well, but I better not. But gee, it looks like it's okay. He's not getting shredded. And so let me get a little closer. And he got so close to me. This cat is coming around slowly but surely. He's coming around. My big seventeen pounder is helping, showing him that humans do not shred little cats that get near humans. He just had a natural inbred fear of human beings, but that's slowly beginning to seep away. And he gets closer and stays out longer. But if you could have seen the expression on this cat's face, it was like, "Have you lost your cat mind? You're actually on a human being. What's matter with you?"
+Good morning, everybody. What a night it has been! Another one to mark down in the annals of strange talk radio. Anyway, it's good to be here, and we've got another hour to go. I'll tell you a funny story. I'm not big game hunter. I'm concerned more about my little game, my little wild feral cat, and he has been venturing forth in the middle of the night, and I just went out there during this break, and my big 17 pounder, my lump of love, my big 17 pound cat, Abby, came over, and sat on my lap. Not an unusual thing for him to do, and promptly began to purr and beg, getting petted. Well, out comes our little scared, scaredy cat friend, feral cat. He's looking at this, and he's watching. You know, this big cat is his buddy. I mean, he wants to be buddies with my big cat, and so he came strolling out of the bedroom cautiously, tentatively, and he'll back up, and then he'll come forward a little, and back up. You know, scaredy cat. And he looked at the big 17 pounder sitting on my lap, and he had the doggonest expression on his face, like, "Are you out of your mind? You're sitting on a human lap." It was like, really, look at what he's doing. He's sitting on that human's lap. Has he lost his cat mind? And well, maybe I could do well, but I better not. But gee, it looks like it's okay. He's not getting shredded. And so let me get a little closer. And he got so close to me. This cat is coming around slowly but surely. He's coming around. My big seventeen pounder is helping, showing him that humans do not shred little cats that get near humans. He just had a natural inbred fear of human beings, but that's slowly beginning to seep away. And he gets closer and stays out longer. But if you could have seen the expression on this cat's face, it was like, "Have you lost your cat mind? You're actually on a human being. What's matter with you?"
 
 [02:30:25] Art Bell:  
 West of the Rockies, you're on the air. Hello.
@@ -3217,7 +3217,7 @@ Yes.
 He's sending out messages to the female population, and it seems to me that that's reaping benefits for for him.
 
 [03:15:24] Art Bell:  
-Well, that's that just shows that he knows what he's doing as being a politician. Now, I remember, and I know you do too, Ronald Reagan, George Bush, other Republican presidents, who have at various times during signings of bills lined up police officers behind them, and other groups that they thought would be favorable, favorably receive. Right.
+Well, that's that just shows that he knows what he's doing as being a politician. Now, I remember, and I know you do too, Ronald Reagan, George Bush, other Republican presidents, who have at various times during signings of bills lined up police officers behind them, and other groups that they thought would be favorable, favorably received. Right.
 
 [03:15:46] Caller 51:  
 Exactly. That's why I'm.
@@ -3319,7 +3319,7 @@ Well, I thought that Polaroids were generally, particularly then, if you could d
 You may be right there. You may have me on that.
 
 [03:18:29] Art Bell:  
-In other words, if they're able to date photographs,
+In other words, if they're able to date the photographs,
 
 [03:18:32] Caller 53 (Larry):  
 Yeah,
