@@ -1553,7 +1553,7 @@ Yeah.
 Okay.
 
 [01:58:47] Caller 14 (Sam):  
-And I go around and do resets in all the Fred Meyer stores in the Northwest.
+And I go around and do resets in Fred Meyer stores in the Northwest.
 
 [01:58:53] Art Bell:  
 I'm sorry, you do what?

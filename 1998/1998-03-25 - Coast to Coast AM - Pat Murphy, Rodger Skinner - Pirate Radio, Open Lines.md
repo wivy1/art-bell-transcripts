@@ -2938,7 +2938,7 @@ They sure do.
 What What are they likely to hear? What's being broadcast up there?
 
 [02:26:46] Pat Murphy:  
-Well, we've got Friday Radio, which is a station that comes on only on Fridays and talks about Fridays.
+Well, we've got Friday Radio, which is a station that comes on early on Fridays and talks about Fridays.
 
 [02:26:54] Art Bell:  
 You mean that's the subject?

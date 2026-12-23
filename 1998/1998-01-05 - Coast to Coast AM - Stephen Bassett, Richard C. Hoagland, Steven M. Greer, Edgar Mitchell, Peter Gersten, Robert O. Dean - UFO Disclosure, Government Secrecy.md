@@ -91,7 +91,7 @@ For those people just joining the show, there's still a bit of time. If you know
 All right. Well, then here he is, Richard C. Hoagland from near Albuquerque. Richard, thanks for joining us.
 
 [00:21:19] Richard C. Hoagland:  
-Good morning, gentlemen. It's the first show I've ever been on, Art, where I could sit back and listen to the show. Hi, Steve.
+Good morning, gentlemen. It's the first show I've ever been on, Art, where I can sit back and listen to the show. Hi, Steve.
 
 [00:21:25] Stephen Bassett:  
 Hi, Art. Hi, Dick.
