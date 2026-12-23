@@ -216,7 +216,7 @@ There weren't any memories. The last one I recall is looking at it and seeing it
 You found yourself then staring down into the woods, staring-
 
 [00:17:26] Brixon Price:  
-Yeah, I had to turn back around, look at where it was at before.
+Yeah, I had to turn back around and look at where it was at before.
 
 [00:17:30] Peter Davenport:  
 Yeah.
