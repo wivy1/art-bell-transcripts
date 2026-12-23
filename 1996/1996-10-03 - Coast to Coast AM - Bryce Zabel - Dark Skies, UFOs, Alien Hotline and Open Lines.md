@@ -1841,10 +1841,10 @@ Yes, sir. I was wondering if there would ever be an episode where there might be
 Here we go again.
 
 [01:56:21] Bryce Zabel:  
-There's a lobbying effort going on here. I
+There's a lobbying effort going on here.
 
 [01:56:23] Caller 17:  
-Think that would be a great idea. I really would. You know, maybe not not for several you know episodes, but at least for one or maybe two episodes.
+I think that would be a great idea. I really would. You know, maybe not not for several you know episodes, but at least for one or maybe two episodes.
 
 [01:56:30] Bryce Zabel:  
 I think we have the most flexible concept around, and you know, I could see Art becoming the Wolfman Jack of our our series here.

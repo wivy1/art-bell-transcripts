@@ -1573,10 +1573,10 @@ Then I started walking. You know, right as it hit three, I started walking, and 
 Right.
 
 [01:10:10] Caller 42 (Reverend):  
-I started to panic, and I'm starting to think up of excuses to tell the stage manager because you know, yeah, I
+I started to panic, and I'm starting to think up of excuses to tell the stage manager because you know,
 
 [01:10:18] Art Bell:  
-Know how that works. Yeah, believe me, I know.
+Yeah, I know how that works. Yeah, believe me, I know.
 
 [01:10:22] Caller 42 (Reverend):  
 So, and then you know, see, I was pretty irresponsible as a kid. You know, so I've been late a couple times before, and I'm walking along, and I'm trying to think of some excuse, and I'm thinking of my stage manager's reaction. When I remember last week, she had said something, or I had made a send excuse, and she said, "Yeah, sure you did." Right. And I was thinking of that. Now, keep in mind, this is the theater is at the science museum, so at this point in the day, there are school buses lined up with kids taking field trips, right?
