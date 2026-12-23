@@ -111,7 +111,7 @@ And that show on 60 Minutes tonight was just phenomenal.
 Are you beginning? Are you beginning now, sir, to see what I've been trying to say?
 
 [00:09:38] Caller 3 (Rick):  
-Well, Art, I've been listening to your program for many, many years, and it's the alarm bells are starting to go off. I listen to the BBC World News all the time on public radio, and they're talking about it in Europe like nothing else.
+Well, Art, I've been listening to your program for many, many years, and the alarm bells are starting to go off. I listen to the BBC World News all the time on public radio, and they're talking about it in Europe like nothing else.
 
 [00:09:52] Art Bell:  
 I know.
@@ -228,7 +228,7 @@ Took him apart.
 Yes, you did. And I watched the show tonight as you recommended, and I I thought that it was surprising that it was a lawyer, like you said before, that was doing the editing of the NASA scientist report. But I didn't find it surprising that he's now working for Exxon Mobil, and that's all I had. Thank you.
 
 [00:13:53] Art Bell:  
-You're very welcome. Have a good, good evening, good future. I don't know how many of you took my advice and watched that, but if you're not ticked off, then I I don't know. I guess you didn't take my advice. Wildcard line, you're on the air. Hello.
+You're very welcome. Have a good, good evening, a good future. I don't know how many of you took my advice and watched that, but if you're not ticked off, then I I don't know. I guess you didn't take my advice. Wildcard line, you're on the air. Hello.
 
 [00:14:07] Caller 6:  
 Hey there, right? How are you tonight?
