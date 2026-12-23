@@ -139,7 +139,7 @@ So the first white buffalo was born when?
 Is that what the white buffalo means? That we are entering a period of peace and harmony? Is that what it means?
 
 [00:24:54] Arvol Looking Horse:  
-Yes, that's what it means. Because after four years, according to our ceremonies, it's four days and four years. So it was four years after we did that ceremony, but where our whole nation did the ceremony at Wounded Knee, and this ceremony, we were told through the sacred altar that we're going to see things that are going to show themselves, and just four years later, a white bison calf is born, and it was four days after our sun dance, and then 19 generations ago, the white bison calf woman when she brought the sacred pipe was when the cherries were ripe, and that was the month of August, and that's when this white bison calf was born, from 19 generations later, the same month and four days after a sacred ceremony, and four years after a whole nation did a ceremony, all came to this one time, and that's when the white buffalo calf was born. And then from there, within four years, four white buffalo calves were born.
+Yes, that's what it means. Because after four years, according to our ceremonies, it's four days and four years. So it was four years after we did that ceremony, but where our whole nation did the ceremony at Wounded Knee, and this ceremony, we were told through the sacred altar that we're going to see things that are going to show themselves, and just four years later, a white buffalo calf is born, and it was four days after our sun dance, and then 19 generations ago, the white buffalo calf woman when she brought the sacred pipe was when the cherries were ripe, and that was the month of August, and that's when this white buffalo calf was born, from 19 generations later, the same month and four days after a sacred ceremony, and four years after a whole nation did a ceremony, all came to this one time, and that's when the white buffalo calf was born. And then from there, within four years, four white buffalo calves were born.
 
 [00:26:33] Art Bell:  
 Four.
@@ -574,7 +574,7 @@ Uh huh.
 Chief, there are many like this young lady, aren't there? Lost children from the Lakota Nation.
 
 [01:04:42] Arvol Looking Horse:  
-Yes, he is. I travel a lot, and I've been to a lot of cities. And every place I go, I will see a relative of ours from our nation.
+Yes, there is. I travel a lot, and I've been to a lot of cities. And every place I go, I will see a relative of ours from our nation.
 
 [01:04:58] Art Bell:  
 A wild card line. You're on the air with Chief Arvol Looking Horse. Hello.
@@ -964,7 +964,7 @@ Happening.
 Where your relatives and ancestors are buried. These are also sacred places, are they not?
 
 [01:33:43] Arvol Looking Horse:  
-Yes, they are. Places where they have our ceremonies. Any place that we have a ceremony is a sacred place to us. It's like that could be a like burial grounds or
+Yes, they are. These places where they have our ceremonies. Any place that we have a ceremony is a sacred place to us. It's like that could be a like burial grounds or
 
 [01:34:05] Art Bell:  
 Yes, yes. Well, many times we have built things and places over sacred ground, and many strange things, sometimes not so good, have happened when this was done. There was recently a big controversy in Colorado, when they built the new airport at Denver, there are many who say that was built over sacred ground. Do you know anything about that?
