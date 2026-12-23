@@ -720,7 +720,7 @@ It is indeed. By the way, the webcam shot up there of me-I forgot to mention tha
 Anyway, coming up in a moment, one of my favorite topics of all time, really, or current time, anyway, is mass consciousness and consciousness itself. And so, Dr. Garland Landrith, he was the first to publish in a conservative peer-reviewed scientific journal about how the thoughts of individuals can actually influence the outer world by reducing such variables as crime, automobile accidents, even suicides. His research found that within our minds, we have the ability to decrease these negative variables simply by our thoughts alone. His research has been published in numerous peer-reviewed scientific journals. He's also taught at numerous psychology classes at major universities and even at the federal penitentiary at Leavenworth. At his first opportunity, he traveled to the Far East and studied several years in China, in India, in an attempt to understand the meaning of this life. Oh, I've got a good question for him, man. During this time, he lived as a monk while studying with some great teachers. Dr. Landrith received his master's in social psychology at the University of Kansas, and later achieved his Ph.D. in psychology. He has had thousands of individual and group training sessions that have helped clients become more attuned with their intuition and achieve a greater ability to listen to their own inner wisdom. In a moment, Dr. Landrith. And now, Dr. Garland Landrith. Doctor, welcome to the program.
 
 [00:47:06] Garland Landrith:  
-Great to be here, Art.
+Great being here, Art.
 
 [00:47:08] Art Bell:  
 Is this your first time?
