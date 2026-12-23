@@ -2331,7 +2331,7 @@ And it vanished in the fog, you know, that sort of. It was only seen once every 
 Yes.
 
 [02:21:57] Caller 28 (Carlin):  
-And I just thought it was a very cool subject. You might be able to get somebody on it.
+And I just thought it was a pretty cool subject. You might be able to get somebody on it.
 
 [02:22:01] Art Bell:  
 I would. I'd love to. You're in a better place to you know get that person for me than I am.
