@@ -1117,7 +1117,7 @@ Oh God, Bonnie.
 Several of us did it. I mean, we're a team. Caving is a team effort, and we had nine people on this expedition, nine experienced cavers, and I've got a picture of them, the whole group on my website. If you click on that.
 
 [01:32:53] Art Bell:  
-Oh yeah, we've got it. We've got a link. As a matter of fact, we got a couple things on the website. If you'll go to my website, `artbell.com`, go to program tonight's guest info. You will see below Billy Rogers' name. You'll see Bonnie Crystal, and then we're going to get to the Wildcard Cave diagram. That's really cute. You got to see that. And then of course a link to Bonnie's website. And there's what all is on the website.
+Oh yeah, we've got it. We've got a link. As a matter of fact, we've got a couple things on the website. If you'll go to my website, `artbell.com`, go to program tonight's guest info. You will see below Billy Rogers' name. You'll see Bonnie Crystal, and then we're going to get to the Wildcard Cave diagram. That's really cute. You got to see that. And then of course a link to Bonnie's website. And there's what all is on the website.
 
 [01:33:19] Bonnie Crystal:  
 Well, we've got The World That Time Forgot, which I'll talk a little bit more about that later in the show. But Underground World of Bonnie Crystal. We've got South American caving expedition, and pictures, images of some of the different fantastic caves I've been in, such as Lechuguilla Cave, which is in New Mexico, the most beautiful cave in the world, where you've got hanging chandeliers made out of clear gypsum crystal that are 20 feet long hanging down from the ceiling. You've got flowing rivers underground, where you can swim. Totally underground lakes, holes in the ceiling, where you have to drop a rope down into this lake and then swim off the edge of that rope out into the lake, underwater, into flowing rivers. You know, you got vampire bats down there. You got fish swimming in blind fish. You've got reptiles. You know, 20 feet. You've got the footprints of biped lizards.
@@ -1609,7 +1609,7 @@ So in other words, you had to have medical knowledge, right?
 Yeah, that makes sense. And that made me kind of get beyond it, but still, there's that little twinge back inside me, you know, that says, "Ooh, don't."
 
 [02:03:04] Art Bell:  
-What are the hardships when you descend really far into the earth? We hear a lot about you know the glamorous side of it. What about the hardship side of it?
+What are the hardships when you descend really far into the earth? We hear a lot about you know the glamour side of it. What about the hardship side of it?
 
 [02:03:16] Bonnie Crystal:  
 Well, I think to a certain extent, the caving is the dirty science. A lot of scientists don't want to do it because you get muddy, sometimes covered in mud or bat guano from head to toe.
@@ -2274,7 +2274,7 @@ We come from the Earth, we come from the stars.
 And we go back there. We return to be part of it, and it seems like it just seems, Bonnie, like we've gone out of space. We've gone into the oceans. We've explored the landmasses pretty much now, but we've ignored all of that below us. It seems incredible that we have that there wouldn't be some something like our space program only devoted to going down where Pat Boone went.
 
 [02:44:10] Bonnie Crystal:  
-It's fascinating, and it's a it's an unknown, and it's a frontier, it will continue to be a frontier, probably as long as outer space is, because it is so difficult to get down very far underground. And we are continually finding new caves and finding new areas. And if there is evidence of old civilizations, it's very likely that we will find some of that in caves. And it's like a time machine going down there.
+It's fascinating, and it's a it's an unknown, and it's a frontier, and it will continue to be a frontier, probably as long as outer space is, because it is so difficult to get down very far underground. And we are continually finding new caves and finding new areas. And if there is evidence of old civilizations, it's very likely that we will find some of that in caves. And it's like a time machine going down there.
 
 [02:44:41] Art Bell:  
 But if that occurred, if you find that Bonnie, you would turn that to science, and it might be years before the rest of us would know about it. And there would be solid reasons for that, right?
@@ -2286,7 +2286,7 @@ Absolutely.
 You wouldn't just go to a newspaper and say, "Look what I found."
 
 [02:44:57] Bonnie Crystal:  
-As scientists, we want to make sure that we've, you know, protected what we found, as well as making sure that people know about it in a good way, and that it's really covered, that we can protect it and make it something that people can cherish for the rest of their life.
+As scientists, we want to make sure that we've, you know, protected what we found, as well as making sure that people know about it in a good way, and that it's really covered, that we can protect it and make it something that people can cherish for the rest of their lives.
 
 [02:45:15] Art Bell:  
 All the way around, you're an incredible person, Bonnie, and I want to thank you for being on the program tonight. And don't forget, folks, `cavescience@aol.com` is where to get hold of Bonnie, and you will answer email.

@@ -446,7 +446,7 @@ Oh.
 I don't hear the "say" part. I hear "goodbye." I don't hear the man saying "say goodbye." Maybe I'm just not listening carefully enough. So as usual, we'll do it one more time. Cut 4 one more time, please.
 
 [00:49:36] Unknown Speaker 8 (recording):  
-Say goodbye.
+Say goodbye. Say goodbye.
 
 [00:49:53] Art Bell:  
 I don't even know if I hear a goodbye. I'm not sure what I hear there, but it doesn't sound pleasant.
