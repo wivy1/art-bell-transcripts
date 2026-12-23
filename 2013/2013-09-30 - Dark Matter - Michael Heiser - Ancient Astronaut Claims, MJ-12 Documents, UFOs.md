@@ -218,7 +218,7 @@ Right? They're all the same elements. I'm going to have to interrupt you there, 
 Yeah.
 
 [00:44:00] Art Bell:  
-Michael Heiser is my guest. So stay right where you are because it's going to be quite a night, ladies and gentlemen.
+Michael Heiser is my guest. So stay right where you are because it will be quite a night, ladies and gentlemen.
 
 [00:46:18] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-
@@ -998,7 +998,7 @@ Yeah, it's more or less in that ball right there, what you had just said. The an
 Yeah, I don't. I don't see how someone's grasp of this or that piece of content, in other words, their intelligence. I don't see any correlation of that being some sort of gateway to, you know, seeing other dimensions. So I guess that's the best way I can answer that.
 
 [02:35:50] Art Bell:  
-Okay, very good. You are on the air with Michael Heiser. Now you're on the air. I think. Hello.
+Okay, very good. You are on the air with Mike Heiser. Now you're on the air. I think. Hello.
 
 [02:35:57] Caller 8 (Dunsey):  
 Hey, this is Dunsey.
