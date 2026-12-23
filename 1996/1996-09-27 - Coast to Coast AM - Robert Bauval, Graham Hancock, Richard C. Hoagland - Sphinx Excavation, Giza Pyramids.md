@@ -47,7 +47,7 @@ Not without a great deal of background and digression, so for the time being, th
 The article in the Daily Mail was the issue of possible signs of life in the meteorite from Mars.
 
 [00:10:59] Robert Bauval:  
-Indeed, and following the conferences that we had with you in the UK in England, Richard, I must admit that although we were rather novices on the subject at the time, I have been very convinced that there is a lot to investigate here, and that you've done a great service in bringing this to the attention of the public. We're referring to your work on Mars now. But could you please carry on with this meeting with Doctor Schor that you've had?
+Indeed, and following the conferences that we had with you in the UK in England, Richard, I must admit that although we were rather novices on the subject at the time, I have been very, very convinced that there is a lot to investigate here, and that you've done a great service in bringing this to the attention of the public. We're referring to your work on Mars now. But could you please carry on with this meeting with Doctor Schor that you've had?
 
 [00:11:31] Graham Hancock:  
 I mean, they must in five hours have told you what they were looking for, and since they've given you carte blanche, please share it with us and the audience.
@@ -257,7 +257,7 @@ Sorry, there's one. I have to say this. It's very important that people understa
 Well, Graham, I'm a little puzzled because you say I can't represent it alone, and I'm saying that Dr. Schor wants you to be there, and you say you can't be there.
 
 [00:33:42] Graham Hancock:  
-I will be very happy to be there as long as the world media is present. I don't want to play any part in a private party.
+I will be very happy to be there as long as the world's media is present. I don't want to play any part in a private party.
 
 [00:33:48] Art Bell:  
 All right, let's find out how much media is invited. Richard, you alluded to me earlier, in the day, alluded to the fact that somebody representing the Fox Network, perhaps.
