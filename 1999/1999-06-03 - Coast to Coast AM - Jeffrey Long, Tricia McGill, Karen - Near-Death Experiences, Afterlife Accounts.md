@@ -503,7 +503,7 @@ Yeah, that is a mind blower.
 She was quite shaken too, and we taped it all. We've got it on tape, and I can even have you talk to one of the hypnotherapists who's here with us now.
 
 [00:24:43] Art Bell:  
-Holy mackerel! So you got all this on tape?
+Holy mackerel! So you've got all this on tape?
 
 [00:24:46] Tricia McGill:  
 Yes, I do.
@@ -1019,7 +1019,7 @@ Right. It was something that had been preplanned before.
 Okay. Well, where do we go from there?
 
 [00:52:30] Karen:  
-Okay. Well, basically, I started out telling, you know, that there were three guides and I really wanted to point out who my guides were because I feel that that's really important. One of my guides, as I had said previously, was my grandfather, and his purpose was basically to help me move my human self into a spiritual self. Okay.
+Okay. Well, basically, I started out telling you that there were three guides and I really wanted to point out who my guides were because I feel that that's really important. One of my guides, as I had said previously, was my grandfather, and his purpose was basically to help me move my human self into a spiritual self. Okay.
 
 [00:52:55] Art Bell:  
 All right, Karen, I give up. I'm going to ask you to go back to the other phone. It had kind of a weird characteristic to it, but it was much louder. So if you would pick up that other phone and hang up your portable.
@@ -1082,7 +1082,7 @@ Actually, I've heard that a lot. That there is sort of like a transitioning plan
 Gee, that reminds me of the Air Force. Wait here until we come for you. Okay, go on.
 
 [00:56:38] Karen:  
-And so anyway, so I was told, you know, that as I transitioned, I would get to learn about these other levels, and that basically, you know, some of the learning that I had acquired on Earth would determine, you know, where I was able to go within this realm. Let me think. What else? I know that I had questioned, you know, the fact even though I had seen the accident, why is it that I didn't remember it? And I was told basically that my soul was taken out immediately because of the fact that it wasn't necessary for my soul to experience that death process, and that sometimes in violent deaths it's better for the soul to be taken out immediately so that it doesn't suffer any ill effects.
+And so anyway, so I was told, you know, that as I transitioned, then I would get to learn about these other levels, and that basically, you know, some of the learning that I had acquired on Earth would determine, you know, where I was able to go within this realm. Let me think. What else? I know that I had questioned, you know, the fact even though I had seen the accident, why is it that I didn't remember it? And I was told basically that my soul was taken out immediately because of the fact that it wasn't necessary for my soul to experience that death process, and that sometimes in violent deaths it's better for the soul to be taken out immediately so that it doesn't suffer any ill effects.
 
 [00:57:33] Art Bell:  
 Gotcha.
