@@ -1107,7 +1107,7 @@ Oh yeah, I'll be right behind you.
 Well, congratulations. Push me forward, will you?
 
 [01:48:11] Caller 4:  
-It strikes me as odd that you've mentioned my country. I appreciate it. Thanks for having me on.
+It struck me as odd that you'd mention my country. I appreciate it. Thanks for having me on.
 
 [01:48:16] Art Bell:  
 All right, you bet. Thank you very much for calling. Would you make a trip if you thought you could find it, Doctor?
@@ -1473,7 +1473,7 @@ Please do because it for me has helped me a lot.
 Okay, we're woefully short on time. Thank you very, very much for the call. Churchianity. West of the Rockies, you're on the air with Doctor Kimball, and not a lot of time left, I'm afraid. Hello.
 
 [02:14:25] Caller 11:  
-Yes, hello, Art Bell and Doctor Kimball. It's so good to get through because they've been doing it to me right here, and I'm on West of the Rockies line, but I'm located in the central point of central area of North America, up in Canada, and it's so good to hear your program. I missed the first three hours, unfortunately. I don't do that, except it seems to have happened in the past when I've sent some faxes off to you, Mr. Bell, and it's so wonderful and exciting to get through to you. And
+Yes, hello, Art Bell and Doctor Kimball. It's so good to get through because they've been doing it to me right here, and I'm on the West of the Rockies line, but I'm located in the central point of the central area of North America, up in Canada, and it's so good to hear your program. I missed the first three hours, unfortunately. I don't do that, except it seems to have happened in the past when I've sent some faxes off to you, Mr. Bell, and it's so wonderful and exciting to get through to you. And
 
 [02:14:56] Art Bell:  
 Well, I'm glad you have, but time is short.
