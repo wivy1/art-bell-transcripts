@@ -1586,10 +1586,10 @@ Oh, I know.
 And if we postulate that consciousness is the only reality, and two living versions of the person exist in, or an infinite number in different universes, that individual's consciousness will inhabit only one of those. The others are not necessarily physically dead, but they are devoid of the sense of awareness. They behave as if they were conscious. Back to Julian Jaynes's idea that there's nothing but matter in motion. That man has nothing beyond the brain, and it's all a phenomenon in the brain.
 
 [02:18:46] Art Bell:  
-Okay, first time caller line. You're on the air with Professor Franks. Hello,
+Okay, first time caller line. You're on the air with Professor Franks.
 
 [02:18:51] Caller 2:  
-Professor Franks. Can you hear me?
+Hello, Professor Franks. Can you hear me?
 
 [02:18:52] M. R. Franks:  
 Yes, I can.
