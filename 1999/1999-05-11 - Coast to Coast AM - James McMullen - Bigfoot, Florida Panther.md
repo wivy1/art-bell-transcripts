@@ -184,7 +184,7 @@ We missed you, hon.
 Well, here I am.
 
 [00:09:28] Caller 3 (Dee):  
-I just thought I'd call and let you know I'm out here.
+I just said I'd call and let you know I'm out here.
 
 [00:09:30] Art Bell:  
 Oh, I see. So you have nothing special to say?
@@ -475,7 +475,7 @@ And I'm listening to you on KMAJ 1440.
 Yes. Yes, sir.
 
 [00:24:26] Caller 9 (Stewart):  
-I also listened to you the other night talking to Bonnie on 3830. You are the strongest station out there.
+I also listened to you the other night talking to Bonnie on 3830. You were the strongest station out there.
 
 [00:24:33] Art Bell:  
 His chest puffs out a little bit.
@@ -511,7 +511,7 @@ I have a reception report all made out. Will you QSL with me?
 Yes, I will.
 
 [00:25:16] Caller 9 (Stewart):  
-Okay, I'll send it out in the morning. I also have you on tape. You want a copy of that?
+Okay, I'll send it out in the morning. I also have you on tape. Do you want a copy of that?
 
 [00:25:21] Art Bell:  
 I'd love it. Yes.
@@ -922,7 +922,7 @@ Well, I say that because I went down to a real small village down here in Evergl
 Well, let me give you a little parallel. I don't know if it's the same thing or not, but I live in a little town of Pahrump, Nevada, near Death Valley, and a lot of people try and find where I live for whatever reason. The people here in Pahrump, in my little town, tend to protect me, and since I maybe I'm like an endangered species or something, I don't know, but people will not tell reporters and people where I live. It's just a nice thing that they do for me here in Pahrump, and we're a town of about 30,000 now. And I wonder if there's a parallel there. In other words, perhaps there are many people who knew the panther still existed, but because they didn't want it to pass from existence, they virtually told stories denying its existence. You think that's it?
 
 [00:47:23] James McMullen:  
-Absolutely, that is extremely good parallel because I think because of my attitude from the very beginning of saving the cat and informing students of how to save the cat, you know, this sort of thing prevailed.
+Absolutely, that is an extremely good parallel because I think because of my attitude from the very beginning of saving the cat and informing students of how to save the cat, you know, this sort of thing prevailed.
 
 [00:47:40] Art Bell:  
 So until they were sure that you had no evil intentions.
@@ -1039,7 +1039,7 @@ All right. It was about four years ago on this program, Jim, and a fellow called
 He killed them both?
 
 [00:55:19] Art Bell:  
-Yep, killed them both. And when he got a good close-up look at them, he realized that their look was so close to human - a human appearance, but with all the hair and all the rest of the way we've seen Bigfoot in the Patterson film, he was so scared that he buried them. Now I had this man talked into leading us to the spot where he had buried them, but by the time the program was over, we had callers who would call in, and they said he's liable to be charged with murder, and he finally got so freaked out that he refused to talk any more about it. He closed down completely, and I guess I can understand that.
+Yep, killed them both. And when he got a good close-up look at them, he realized that their look was so close to human - to a human appearance, but with all the hair and all the rest of the way we've seen Bigfoot in the Patterson film, he was so scared that he buried them. Now I had this man talked into leading us to the spot where he had buried them, but by the time the program was over, we had callers who would call in, and they said he's liable to be charged with murder, and he finally got so freaked out that he refused to talk any more about it. He closed down completely, and I guess I can understand that.
 
 [00:56:07] James McMullen:  
 Well, I'll tell you something interesting about that. My father was a lawyer for 60 years, and I got with a lawyer down here, and I asked him about a dead Bigfoot. After he got done chuckling a little bit, he realized that I was the one that came forward on the Florida panther and then also the Bigfoot phenomena down here.
@@ -1216,7 +1216,7 @@ Oh, no question at all. No question at all.
 You have never gone back and thought, well, you know, psychologically, maybe my mind played a trick on me. I was out hunting. I wanted to find this creature. Maybe I saw what I wanted to see. None of that?
 
 [01:13:25] James McMullen:  
-Well, no, because there was what I call scanty physical evidence of where he was standing. There were no tracks because he was up on a high ground. But you could see where a very heavy weighted person animal was standing there, and it had pressed down into the grass and pressed down onto that dirt there. Okay, no, I saw him. I know what you're talking about. I have told this story to Linda Howe and a couple other people, anthropologists, and they explored that possibility. And I said, you have to understand that I even critique myself as a tracker for all these years. So it's not something that I would just look off in the tree line and see a shadow and assume that it was an unknown creature like Bigfoot. So I saw what I saw, what I saw, and I'll stick to it.
+Well, no, because there was what I call scanty physical evidence of where he was standing. There were no tracks because he was up on a high ground. But you could see where a very heavy weighted person animal was standing there, and it had pressed down into the grass and pressed down onto that dirt there. Okay, no, I saw him. I know what you're talking about. I have told this story to Linda Howe and a couple other people, anthropologists, and they explored that possibility. And I said, you have to understand that I even critique myself as a tracker for all these years. So it's not something that I would just look off from the tree line and see a shadow and assume that it was an unknown creature like Bigfoot. So I saw what I saw, what I saw, and I'll stick to it.
 
 [01:14:19] Art Bell:  
 Okay, all right, James. What is your best guess about what Bigfoot is? Is this something that has been here for a very long time, and is a physical animal just like the panther you found, or panthers, or is Bigfoot some sort of a paranormal creature that comes and goes in ways that mystify us? Or what do you- What's your best guess, James?
@@ -1525,7 +1525,7 @@ Well, basically, what it is is an extremely remote area. In fact, I was tracking
 Oh my!
 
 [01:48:34] James McMullen:  
-And in I went, and I have to tell you that there were two impressions that if they were a laydown site, a resting site, in the back part, and this thing was probably roughly about maybe 15 feet in diameter. So it wasn't a big one. And the only reason I went in there is because my eye caught this hole in the vegetation. There were two laydown sites, and if they were black bear laydown sites, that puts those bears enormous. Okay, and you could even see the impressions on the dead leaves of where the creature had laid out his long arm, and it weighed down into the leaves like he had his head down on his arm. Okay, I measured one of the resting sites, the laydown sites, and it appeared to be somewhere in the area of six and a half feet long. The reason that was, it wasn't six and a half feet; it was more like seven or over seven feet long. But appeared as though the knee, there was a knee indentation in the leaves itself, to where it looked like, let's assume it's Bigfoot, had brought its knees up a little bit.
+And in I went, and I have to tell you that there were two impressions that if they were a laydown site, a resting site, in the back part, and this thing was probably roughly about maybe 15 feet in diameter. So it wasn't a big one. And the only reason I went in there is because my eye caught this hole in the vegetation. There were two laydown sites, and if they were black bear laydown sites, that puts those bears enormous. Okay, and you could even see the impressions on the dead leaves of where the creature had laid out its long arm, and it weighed down into the leaves like he had his head down on his arm. Okay, I measured one of the resting sites, the laydown sites, and it appeared to be somewhere in the area of six and a half feet long. The reason that was, it wasn't six and a half feet; it was more like seven or over seven feet long. But appeared as though the knee, there was a knee indentation in the leaves itself, to where it looked like, let's assume it's Bigfoot, had brought its knees up a little bit.
 
 [01:50:03] Art Bell:  
 Okay.
@@ -1714,7 +1714,7 @@ All right, James. We're going to try and lay into the phone lines heavily again.
 You're listening to James McMullen, who has been a tracker all his life. James also was in Vietnam in the Marine Corps. As a matter of fact, First Marine Division, General Walt's amphibious landing force. Wounded in action, he received the Purple Heart. So this is a serious man embarking on a serious endeavor to find and prove the existence of Bigfoot, which he has seen. There are photographs on my website that you should see. You'll find it under the newest site additions area, and you'll also find it down near James McMullen's name. You'll find links to the cast of the foot that he made, and that sucker is big. That's on my website now at `www.artbell.com`. Go take a look and let me know what you think.
 
 [02:03:38] Art Bell:  
-Okay, back now to James McMullen, and we're going to lay heavily into the phone lines this hour. James, you there?
+Okay, back now to James McMullen, and we're going to lay heavily into the phone lines this hour. James, are you there?
 
 [02:03:46] James McMullen:  
 Art. Remind me to tell you about the Bigfoot disappearing act as I experienced back in the late '80s when we have a chance.
@@ -2011,7 +2011,7 @@ One of the chapters in my Bigfoot book, we were talking about coming eye to eye 
 Right.
 
 [02:27:15] James McMullen:  
-And I was coming out of the tree line, but any time that I was coming out of a tree line, I always stopped, like right on the edge of the tree line, and do a scan of roughly 180 degrees back and forth to see if anything's crossing the prairie, or there might be a panther on the other side, or maybe have a sighting of a deer feeding, something like that. And I kept going past this tree line, and I thought that I could see two eyes inside of the trees and inside of some salt pond, looking back at me, and they riveted me to the spot. And I just, we - it was like we were staring at each other, and I wasn't even sure what I was staring at because all I saw was shadow and two dark, wild eyes staring back at me.
+And I was coming out of the tree line, but any time that I was coming out of a tree line, I always stopped, like right on the edge of the tree line, and do a scan of roughly 180 degrees back and forth to see if anything's crossing the prairie, or if there might be a panther on the other side, or maybe have a sighting of a deer feeding, something like that. And I kept going past this tree line, and I thought that I could see two eyes inside of the trees and inside of some salt pond, looking back at me, and they riveted me to the spot. And I just, we - it was like we were staring at each other, and I wasn't even sure what I was staring at because all I saw was shadow and two dark, wild eyes staring back at me.
 
 [02:28:03] Art Bell:  
 I wouldn't do that, Jim. All right, we've got a lot of people here. First-time caller line, you're on the air with Jim McMullen. Hi, where are you, please?
