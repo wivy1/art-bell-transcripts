@@ -1118,10 +1118,10 @@ All right, I'm going to turn you over to the masses. Are you ready?
 Uh huh.
 
 [02:01:45] Art Bell:  
-All right, here they come. First time caller line, you're on the air with Albert Taylor. Hello.
+All right, here they come. First time caller line, you're on the air with Albert Taylor.
 
 [02:01:50] Caller 1 (Keith):  
-Good morning, gentlemen.
+Hello. Good morning, gentlemen.
 
 [02:01:51] Albert Taylor:  
 Good morning.
