@@ -2813,10 +2813,10 @@ That's a good one. All right, my friend. I thank you, and I'm glad you weren't c
 Yeah.
 
 [02:56:35] Art Bell:  
-You take care. That's a an on station story. Well, I don't know. What do you rack that one up to? An angel? Maybe a relative that's passed on. Somebody who's watching over you. I don't know. Wildcard line, you're on the air. Hi.
+You take care. That's a an on station story. Well, I don't know. What do you rack that one up to? An angel? Maybe a relative that's passed on. Somebody who's watching over you. I don't know. Wildcard line, you're on the air.
 
 [02:57:00] Caller 24:  
-Wildcard line.
+Hi. Wildcard line.
 
 [02:57:01] Art Bell:  
 Yep.
