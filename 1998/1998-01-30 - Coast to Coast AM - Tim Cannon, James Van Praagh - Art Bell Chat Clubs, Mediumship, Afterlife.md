@@ -350,7 +350,7 @@ That's why I do it because I feel a rush of energy when I do this work, which I 
 Oh, I'm glad you brought that up. One of the most interesting lines in the movie Contact, which I love so dearly, was when Jodie Foster was talking to this man of the cloth, and you know he asked her. In a moment of trying to get to the proof of things, he said, "Did you love your father?" And Jodie Foster said, "Oh yes, of course, deeply." And he said, "Prove it." She just stood there, wide-eyed. And of course, how do you prove that? There's no words that you can say that will prove that you love somebody. It's just something that is.
 
 [00:26:38] James Van Praagh:  
-It just is. It's a different language. And now when you asked me before about skeptics, what do I say to skeptics? What can I say to skeptics? How can I describe it? You can't describe these things. They're feelings. How can you describe feelings? How can you describe?
+It just is. It's a different language. And now when you ask me before about skeptics, what do I say to skeptics? What can I say to skeptics? How can I describe it? You can't describe these things. They're feelings. How can you describe feelings? How can you describe?
 
 [00:26:51] Art Bell:  
 Well, you did a little bit of it because you've written a number one bestseller.

@@ -665,7 +665,7 @@ It was empty, but people have started to come back again, and in fact, there was
 Yeah, you know, Mary, I still. It's like what's happening between me and this fight. It's like it's going another fight to happen. You know, I feel the pyramid should have dignity and respect. We cannot have this thing on the pyramid, and we have twenty thousand young people coming and dancing in front of the Great Pyramid. This will kill- The pyramid has to have dignity and power and magic, and therefore I believe that we should have respected the type of for year 2000 for the millennium. We should have someone like a famous operno. We have we should have you know a singer with like you know maybe Whitney Davis, Whitney Houston. You know something with romantic with love to be shown in front of the pyramid with respected people coming all over the world, and we are really planning even to put a capstone made of gold up the Great Pyramid.
 
 [00:56:57] Art Bell:  
-So you don't want, doctor? Don't want anything without class. There is what you're saying.
+So you don't want, doctor, you don't want anything without class there, is what you're saying.
 
 [00:57:03] Zahi Hawass:  
 Exactly, and that is my objection, Mary, about this guy who wants to bring singers, famous singer, this thing, and you know, maybe Michael Jackson and things like that. Can you believe the pyramid would have things like this?
@@ -722,7 +722,13 @@ Good morning, gentlemen.
 Where are you?
 
 [01:00:19] Caller 2 (Jason):  
-I am. I'm in San Diego. This is Jason from San Diego. Yes, always a pleasure, Art, and Dr. Hawass. I must say, in a very serious note, this is an honor to speak with you. Thank you very much. I, you know, modern technology. This is great. I follow this very carefully, and I'm going to read a quick little thing. I've got two quick points to make. Here's the first one: If NASA really does have a secret interest in the monuments of Mars, it would be expected that such an interest would also have manifested here on Earth, in particular the Sphinx and Giza in Egypt. Now, before I even say anything further, I respect your opinion either way, regardless as to whether you agree with me, because we are both on different terms, and anything you say is still very respectable.
+I am. I'm in San Diego. This is Jason from San Diego. Yes, always a pleasure, Art, and Dr. Hawass. I must say, in a very serious note, this is an honor to speak with you.
+
+[01:00:29] Zahi Hawass:  
+Thank you very much.
+
+[01:00:30] Caller 2 (Jason):  
+I, you know, modern technology. This is great. I follow this very carefully, and I'm going to read a quick little thing. I've got two quick points to make. Here's the first one: If NASA really does have a secret interest in the monuments of Mars, it would be expected that such an interest would also have manifested here on Earth, in particular the Sphinx and Giza in Egypt. Now, before I even say anything further, I respect your opinion either way, regardless as to whether you agree with me, because we are both on different terms, and anything you say is still very respectable.
 
 [01:01:01] Art Bell:  
 Well, let's just ask him, Doctor. Do you think there is any connection between the monuments of Mars and what is at Giza?
