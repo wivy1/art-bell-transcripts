@@ -58,7 +58,7 @@ Well, I'll be honest with you. What I had to do to stay the right side of the li
 Yes.
 
 [00:09:07] Nick Pope:  
-Is let the department see a copy of my manuscripts before I published.
+Is let the department see a copy of my manuscript before I published.
 
 [00:09:13] Art Bell:  
 Ah.
@@ -670,7 +670,7 @@ Yeah.
 Okay. Very good. East of the Rockies, you're on the air with Nick Pope. Hello there.
 
 [01:06:40] Caller 3:  
-Hi, I'm calling from Cincinnati, Ohio, east of the Rockies. I listened to you on 610 out of Columbus, Ohio.
+Hi, I'm calling from Cincinnati, Ohio, east of the Rockies. I listen to you on 610 out of Columbus, Ohio.
 
 [01:06:45] Art Bell:  
 Yes, sir.

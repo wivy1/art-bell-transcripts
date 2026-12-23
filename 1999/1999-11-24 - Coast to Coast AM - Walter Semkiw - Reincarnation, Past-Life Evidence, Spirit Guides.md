@@ -737,7 +737,7 @@ It's it was quite close, you know. But what was more shocking? See, the thing th
 Interesting, but coincidental.
 
 [01:00:08] Walter Semkiw:  
-Exactly. What what started to make me believe that this was real when when I could identify recurring family units. So if you can imagine, well, we were going to talk about that movie, What Dreams Can Come.
+Exactly. What what started to make me believe that this was real when when I could identify recurring family units. So if you can imagine, well, we were going to talk about that movie, What Dreams May Come.
 
 [01:00:21] Art Bell:  
 Oh, actually, I did. I asked you to to watch What Dreams May Come and The Sixth Sense.
@@ -915,7 +915,7 @@ Yeah, oh well, no, it's a group of fifty that that I have, and I have portraits 
 Right.
 
 [01:22:20] Walter Semkiw:  
-They had two kids. The kids looked the same. Well, then they got divorced, and the wife remarried, and she's extremely happy in her new marriage, much to the chagrin of my friend, who's the military guy.
+They had two kids. The kids look the same. Well, then they got divorced, and the wife remarried, and she's extremely happy in her new marriage, much to the chagrin of my friend, who's the military guy.
 
 [01:22:34] Art Bell:  
 Right.

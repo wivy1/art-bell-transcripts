@@ -246,7 +246,7 @@ Hello.
 Yes, my name's Dean. I'm from Toronto.
 
 [00:32:20] Art Bell:  
-Dean in Toronto. Boy, do we have an echo? Hold on, Dean. Let me correct that. I think that should do it. Hi, Dean.
+Dean in Toronto. Boy, we have an echo. Hold on, Dean. Let me correct that. I think that should do it. Hi, Dean.
 
 [00:32:25] Caller 4 (Dean):  
 Hi. I'm from Toronto, and two things I want to mention. Did you get my package with photos of the skull on the grave on Bell grave?
@@ -345,7 +345,7 @@ Wow. One of the things that Richard Hoagland is-he was in Seattle about four or 
 Oh man.
 
 [00:36:01] Caller 5 (Rick):  
-And the amazing thing about that tape was the pieces of debris or the UFOs, whatever they were that were station keeping with the space shuttle, and that was they didn't kind of show that on that television program that was on a couple weeks ago.
+And the amazing thing about that tape was the pieces of debris or the UFOs, whatever they were that were station keeping with the space shuttle, and that was they didn't kind of show that on that television program I was on a couple weeks ago.
 
 [00:36:16] Art Bell:  
 The STS-80 video is going to send anybody scratching their head, walking away. There's no way you can look at what was on that video and not know that you saw a weapons test of some kind or a vehicle leaving Earth at a real clip.
@@ -450,7 +450,7 @@ Oh God. So of course you would want to understand the nature of life, I guess, a
 Right.
 
 [00:50:10] Art Bell:  
-I guess let's begin with a simple sort of 101 on consciousness, Peter. What is consciousness? How do you define that?
+I guess let's begin with a simple sort of one-on-one on consciousness, Peter. What is consciousness? How do you define that?
 
 [00:50:20] Peter Novak:  
 Well, I would have to go with what psychology has been studying and what it claims to have discovered over the last century. It basically describes the human psyche as being composed of two parts: the conscious and the unconscious. And I've been very interested in the division of labor between the two halves.

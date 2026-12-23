@@ -91,7 +91,7 @@ Do you personally, underline personally, believe there is an ET presence on Eart
 Well, it's funny because I've never ever had an experience myself. I've never had an encounter, never seen a UFO. But I have some kind of instinctual sense that there is more, you know, to the world than meets the eye. And certainly, like even skeptics like Carl Sagan, believe that the odds are too great to discount it.
 
 [00:11:18] Art Bell:  
-You may have heard the beginning of the show just before you came on. I said two commercial airline pilots, heavies, you know, 747-type pilots in the southern tier of the U.S. have sighted a giant black triangle moving, and they said monstrous. Actually, I think that was the word they used. Traveling at an incredible speed, it's pretty hard to ignore those kind of reports.
+You may have heard the beginning of the show just before you came on. I said two commercial airline pilots, heavies, you know, 747-type pilots in the southern tier of the U.S. have sighted a giant black triangle moving, and they said monstrous. Actually, I think that was a word they used. Traveling at an incredible speed, it's pretty hard to ignore those kind of reports.
 
 [00:11:40] Chris Carter:  
 Every time I get on a commercial airliner, I ask the pilots if they've ever seen a UFO, and the flight attendants for that matter.
@@ -295,7 +295,7 @@ Yes. You know, I don't know. I don't know what the sort of that's the Y2K questi
 I'm very curious what's going to happen too. Do you have any guesses about this whole Y2K thing? I mean, there's a million different scenarios, from very grim to nothing but a hiccup and a laugh and another glass of champagne.
 
 [00:29:44] Chris Carter:  
-I think that well, I was just saying to a guy I worked with today, Frank Spotnitz. I was saying that I'm spending, you know, the I'm staying home. I'm staying put. I'm staying grounded.
+I think that well, I was just saying to a guy I worked with today, Frank Spotnitz. I was saying that I'm spending, you know, the I'm staying home. I'm staying put. Staying grounded.
 
 [00:29:57] Art Bell:  
 Me too.
@@ -361,7 +361,7 @@ And I try to do something different. As I have done over the past while with X-F
 Well, I think the entertainment industry, taken as a whole, ran out of ideas years ago, and it just seems like we're seeing them regurgitated all over the place. And that's kind of why I stepped away from what I was doing about a decade ago and began doing something. I was sick of it all.
 
 [00:34:53] Chris Carter:  
-Yeah. Well, I mean, you have to. There's nothing worse than working with something you're unhappy at, and.
+Yeah. Well, I mean, you have to. There's nothing worse than working. You know, at something you're unhappy at, and.
 
 [00:35:01] Art Bell:  
 That's right.

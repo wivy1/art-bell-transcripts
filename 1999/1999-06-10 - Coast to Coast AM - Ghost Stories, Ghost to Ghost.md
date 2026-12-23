@@ -703,7 +703,7 @@ It scared the hell out of me.
 Under the bed with red- Under the bed with red eyes.
 
 [00:49:59] Caller 4:  
-Yes, and like shadowy, and I was so scared. I called my husband in there and he went in there and he said, "What the hell was that?" And I said, "I really don't know." And then my son just informed me that he has seen this again. He was in his room one night and this shadowy figure went by, and he's also seen it again at my mother's house. It was in the like in the shadows, and he threw a rock at it. So, I think we're going to be doing a lot of praying in the near future because I have no idea what that thing is. I personally don't want to say it.
+Yes, and like shadowy, and I was so scared. I called my husband in there and he went in there and he said, "What the hell was that?" And I said, "I really don't know." And then my son just informed me that he has seen this again. He was in his room one night and this shadowy figure went by, and he's also seen it again at my mother's house. It was in the like in the shadows, and he threw a rock at it. So, I think we're going to be doing a lot of praying in the near future because I have no idea what that thing is. I personally don't want to see it.
 
 [00:50:28] Art Bell:  
 He threw a rock at it?
@@ -1506,7 +1506,7 @@ No doubt. All right, my dear. Thank you.
 Thank you so much.
 
 [01:33:39] Art Bell:  
-All right. Oh no, thank you. I don't like that one. I don't like that one at all. Can you imagine being taken in the night by a spirit to the place underground where the body, what's left, is buried, to spend time with the spirit there? No, no, thank you. West of the Rockies, you're on the air.
+Right. Oh no, thank you. I don't like that one. I don't like that one at all. Can you imagine being taken in the night by a spirit to the place underground where the body, what's left, is buried, to spend time with the spirit there? No, no, thank you. West of the Rockies, you're on the air.
 
 [01:34:07] Caller 12 (Mike):  
 Hello.
@@ -2103,7 +2103,7 @@ Hi.
 Hi. Where are you?
 
 [02:09:47] Caller 17 (Wes):  
-I'm over here in Milan, New Mexico, at the Petro Truck Stop. My name's Wes, truck driver.
+I'm over here in Milan, New Mexico, at the Petro Truck Stop. Name's Wes, truck driver.
 
 [02:09:52] Art Bell:  
 You say in New Mexico?
