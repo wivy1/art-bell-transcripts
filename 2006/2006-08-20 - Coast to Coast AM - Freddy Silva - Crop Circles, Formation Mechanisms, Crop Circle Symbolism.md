@@ -287,7 +287,7 @@ And while I was standing there, I heard a voice, and I believe the sky that was 
 And that accounts for why you're now on an international show telling us the story because you're required to talk about the second coming. How soon do you feel it may occur?
 
 [00:39:42] Caller 7:  
-Well, this was done maybe about 30 years ago, but time really is nothing to God, you know.
+Well, this was done about maybe about 30 years ago, but time really is nothing to God, you know.
 
 [00:39:53] Art Bell:  
 So I've heard.
