@@ -595,7 +595,7 @@ Oh, sure, terrific.
 Okay, do you have another book planned? And how long has this book been out now?
 
 [01:57:52] Larry Schweiger:  
-Well, the book came out in September, and at this moment, I have another book in mind. I don't want to announce it yet, but clearly, I you know, I've seen a lot since I've written a book, and there's plenty to write about these days with you know the incredible spill and you know some of the additional changes we've seen. But I think I might take a larger look in terms of how we're treating the biological diversity of our planet, and the not just in terms of what we're doing climatically, but what we're doing ecologically as well to the planet.
+Well, the book came out in September, and at this moment, I have another book in mind. I don't want to announce it yet, but clearly, I you know, I've seen a lot since I've written the book, and there's plenty to write about these days with you know the incredible spill and you know some of the additional changes we've seen. But I think I might take a larger look in terms of how we're treating the biological diversity of our planet, and the not just in terms of what we're doing climatically, but what we're doing ecologically as well to the planet.
 
 [01:58:40] Art Bell:  
 Indeed. All right, stay right where you are, Larry. And when we come back, we will do as I suggested. We're going to open the phone lines. Listen very carefully as we come back. They'll give you the numbers, and it's your chance to talk with the chief executive officer of the National Wildlife Federation, Larry Schweiger. From Manila in the Philippines, all islands, I'm Art Bell.

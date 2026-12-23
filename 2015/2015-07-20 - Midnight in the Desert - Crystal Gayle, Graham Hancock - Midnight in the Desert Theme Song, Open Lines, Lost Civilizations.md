@@ -53,7 +53,7 @@ My sister Peggy and Loretta and I will be all together there, and we have so muc
 How come so much talent gathers in one family?
 
 [00:07:13] Crystal Gayle:  
-You know, I don't know. I think my mother would sing. My father, I think he sang and played the guitar. But mom had a twin sister that they'd sing around at socials, and it was a part of our upbringing. In Kentucky, everybody gathered on the porch, and you know we didn't have the video machines and everything else.
+You know, I don't know. I think my mother would sing. My father, I think he sang and played the guitar. But mom had a twin sister that they'd sing around at socials, and it was a part of our upbringing. In Kentucky, everybody gathered on the porch, and you know we didn't have the video machine and everything else.
 
 [00:07:38] Art Bell:  
 Oh, I know about Kentucky. I do. It's really laid back. There's so much beautiful farm country there. Horses all over the place. It's gorgeous.
@@ -86,7 +86,7 @@ Somehow I can imagine you all listening as you're on a bus or on something going
 Definitely that, at home as well. Yeah. You know when you enjoy something, and I enjoy what you talk about, so all those interesting things.
 
 [00:08:37] Art Bell:  
-Well, when I played this, you know, I'm married again. I played it for my wife, and she just absolutely fell in love with it. And then I told her that I actually met you, and I showed her your picture, and she about fell over. So I've got to ask you about your hair. You're world famous for your hair. You're there was some rumor or something. I don't know. I heard from somebody that you were at one time thinking of cutting it.
+Well, when I played this, you know, I'm married again. I played it for my wife, and she just absolutely fell in love with it. And then I told her that I actually met you, and I showed her your picture, and she about fell over herself. I've got to ask you about your hair. You're world famous for your hair. You're there was some rumor or something. I don't know. I heard from somebody that you were at one time thinking of cutting it.
 
 [00:09:06] Crystal Gayle:  
 No. I have been cutting it back some. It's not quite as long, but it's hard to get rid of something that's been with you as long as it has. So that's one thing. But you know, I do dream about having short hair. You know, where I can just wash it and go.

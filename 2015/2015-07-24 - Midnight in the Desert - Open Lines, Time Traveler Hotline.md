@@ -1308,7 +1308,7 @@ I'm in a conversion van and decided to call my wife at home.
 Yes.
 
 [01:19:52] Caller 11 (John):  
-And just you know, touch base before getting there. And I started smelling pickles in the whole van. It smelled like vinegar. It smelled like pickles, and it was just inundating.
+And just you know, touch base before getting there. And I started smelling pickles in the whole van. It smelled like vinegar. Smelled like pickles, and it was just inundating.
 
 [01:20:02] Art Bell:  
 Really?

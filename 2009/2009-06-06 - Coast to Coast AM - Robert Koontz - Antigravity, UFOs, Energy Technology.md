@@ -628,7 +628,7 @@ A lot of people call those chemtrails. You mentioned chemtrails earlier. Chemtra
 Chemtrails would be like imagine peaks and valleys and lines in the sky. I can send you an email with it, but this is definitely not a natural phenomena, and it appears to be some sort of technology. Dr. Bearden says that it's scalar electromagnetic weaponry from the Soviet from then that would be the Soviets, and now would be the Russians.
 
 [01:36:20] Art Bell:  
-Could be. The Russians at one point back when they were indeed the Soviets offered to create a typhoon here in the Pacific in order to relieve some areas that were in very great danger as a result of not having any rain. The government involved didn't take them up on it, but they claimed that from satellite they could create a typhoon and offered to do so for x number of dollars.
+Could be. The Russians at one point back when they were indeed the Soviets offered to create a typhoon here in the Pacific in order to relieve some areas that were in very great danger as a result of not having any rain. The governments involved didn't take them up on it, but they claimed that from satellite they could create a typhoon and offered to do so for x number of dollars.
 
 [01:36:51] Robert Koontz:  
 I understand that to be the case. Now, I heard from one researcher that they did take that the Russians up on that offer, and they did. Well, I don't know, but anyhow, you're definitely right. The story goes that the Russians offered to do that. Now, I can't say much about. I don't have any classified information, and I have very little unclassified information on these Soviet or Russian scalar electromagnetic weapons. But I do know. But let me finish, Art, please.

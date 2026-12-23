@@ -1300,4 +1300,4 @@ All righty, but yeah, he I met a giant, and he was dressed in orange. He's about
 Well, very much like the government, which when they come many times suggests they are there to help you. All I can say is beware. 20-foot orange giant.
 
 [02:38:21] Art Bell:  
-All right. Well, that'll do it. I wish we had more time for open lines. I really do. We'll come back and do an open line show one of these days. It's been my pleasure filling in for George Noory, who will be back, of course, next week. Ian Punnett over the weekend, but for right now, from Southeast Asia, Manila, in the Philippines, where it's very dry. I'm Art Bell. Good night, all.
+All right. Well, that'll do it. I wish we had more time for open lines. I really do. We'll come back and do an open lines show one of these days. It's been my pleasure filling in for George Noory, who will be back, of course, next week. Ian Punnett over the weekend, but for right now, from Southeast Asia, Manila, in the Philippines, where it's very dry. I'm Art Bell. Good night, all.
