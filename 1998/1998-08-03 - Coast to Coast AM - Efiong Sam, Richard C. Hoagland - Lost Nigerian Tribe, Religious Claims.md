@@ -38,7 +38,7 @@ A rock fall that kicks something up 9,000 feet?
 Yep, that's what I thought too. They've been having some of the earthquakes there. You just begin to wonder.
 
 [00:30:30] Art Bell:  
-A rock fall? Mmm. Tectonic rock fall? I don't think that I'd buy it. Nope. I suppose if it was a like a landslide, a gigantic landslide, then that's
+A rock fall? Mmm. Tectonic rock fall? I don't think that I buy it. Nope. I suppose if it was a like a landslide, a gigantic landslide, then that's
 
 [00:30:43] Caller 1 (Rick):  
 What they're saying.
