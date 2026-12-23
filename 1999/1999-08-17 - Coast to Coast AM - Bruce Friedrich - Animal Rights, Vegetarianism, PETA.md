@@ -2248,7 +2248,7 @@ No, look, I really want a straight out answer on this.
 On which?
 
 [02:21:22] Art Bell:  
-The question I'm about to ask. Then we'll go back to this caller who's got more for you. I know. My straight out question is: Do you support, in spirit or in more than spirit, the groups that are out there burning down labs and clinics?
+The question I'm about to ask, and then we'll go back to this caller who's got more for you. I know. My straight out question is: Do you support, in spirit or in more than spirit, the groups that are out there burning down labs and clinics?
 
 [02:21:45] Bruce Friedrich:  
 Do I personally?
