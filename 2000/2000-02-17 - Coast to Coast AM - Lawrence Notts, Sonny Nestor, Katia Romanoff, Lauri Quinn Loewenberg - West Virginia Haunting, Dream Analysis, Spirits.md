@@ -38,7 +38,7 @@ Yes, I am.
 Okay, and where are you? How how far away?
 
 [00:03:10] Sonny Nestor:  
-Just about five miles, Nestorville.
+Oh, about five miles, Nestorville.
 
 [00:03:12] Art Bell:  
 Five miles away. All right. What I heard earlier today, when I talked to you, Lawrence, I thought was horrifying. You said you told me. I guess you listen to me at night because you can't sleep at night anyway. Is that right?
@@ -1508,7 +1508,7 @@ Your mind is suddenly open to it. You've reached a threshold.
 Great.
 
 [01:32:40] Katia Romanoff:  
-You're out of new phase in your life.
+You're at a new phase in your life.
 
 [01:32:43] Art Bell:  
 Oh, great.
@@ -1529,10 +1529,10 @@ No, I'm not. I'm not happy. No.
 Are they literal?
 
 [01:33:29] Art Bell:  
-They're so literal. They're literal down to furnishings in the house. My mom, my dad, my relatives, my brothers, and I don't have brothers, by the way, in real life. I have sisters. I mean, I could go on and on and on and on. So literal that it's got me sitting here jabbering about it to you. That literal, and so I've opened up to it. Huh? Well, I don't know if that's a good thing. I don't know that I like dropping into somebody else's life like that. I felt all their, you know, some of their happiness and a lot of their pain. And sure,
+They're so literal. They're literal down to furnishings in the house. My mom, my dad, my relatives, my brothers, and I don't have brothers, by the way, in real life. I have sisters. I mean, I could go on and on and on and on. So literal that it's got me sitting here jabbering about it to you. That literal, and so I've opened up to it. Huh? Well, I don't know if that's a good thing. I don't know that I like dropping into somebody else's life like that. I felt all their, you know, some of their happiness and a lot of their pain.
 
 [01:34:12] Katia Romanoff:  
-Yeah, you were you were touching all the emotional highs and lows.
+Sure, yeah, you were you were touching all the emotional highs and lows.
 
 [01:34:16] Art Bell:  
 Yup, yup, yup. And put bluntly, it wasn't that cool. It wasn't that much fun.
@@ -1592,7 +1592,7 @@ No, it's just no. I'm not aware of that. No, not at all. I'm. You're
 You're really living it.
 
 [01:35:53] Art Bell:  
-I'm living it. The life. Yeah. I'm. I'm. It's like I'm dropped. It just
+I'm living the life. Yeah. I'm. I'm. It's like I'm dropped. It just
 
 [01:35:58] Lauri Quinn Loewenberg:  
 Like you're thrown back into it.
