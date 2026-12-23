@@ -932,7 +932,7 @@ Of keep it supposed to.
 You know, look, I do have a website. People that aren't in Pahrump, we have a hard time. But you've got to understand that I have no desire to see it wiped out, destroyed, and otherwise mauled. So rather than give it out on the air, I'm not going to.
 
 [01:08:14] Caller 6 (Steve):  
-I'll probably find it easy enough to. Anyways, okay, Art, well, we all miss you, and we hope that you come back and visit us very, you know, often as you can. Thank you.
+I'll probably find it easy enough to. Anyways, okay, Art, well, we all miss you, and we hope that you come back and visit us very, you know, as often as you can. Thank you.
 
 [01:08:23] Art Bell:  
 You're very welcome. Take care. You know, there are some some websites that I have an interest in, or or whatever, but you have to understand that we have killed on this program. I mean, the number of notches in coast to coast, we've killed website, posted are pretty pretty long, and so I have to be very careful about URLs I get out. You're on the air, coast to coast AM on the wildcard line. Hello.
