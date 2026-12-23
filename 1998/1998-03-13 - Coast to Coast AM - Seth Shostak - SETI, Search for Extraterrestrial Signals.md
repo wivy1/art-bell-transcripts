@@ -1811,7 +1811,7 @@ It's not something you see every day. Well, let me just, I don't know.
 I guess the question is, how do you buy it?
 
 [02:11:03] Seth Shostak:  
-Well, all you can do is, you know, in astronomy, astronomy's it's an old science, but it's a peculiar science in one sense, in that it's mostly observational. You can't go out there and bring all the stuff into the lab and try it there. A lot of it. So all you can do is go by what you see, and what you see is the universe expanding. You can run that backwards. You can run that film backwards in your mind. That you can do, right? Right. Okay. So you run it back seven billion years or so, and how is the universe different? Well, all the galaxies are more or less half as far away as they are now.
+Well, all I can do is, you know, in astronomy, astronomy's it's an old science, but it's a peculiar science in one sense, in that it's mostly observational. You can't go out there and bring all the stuff into the lab and try it there. A lot of it. So all you can do is go by what you see, and what you see is the universe expanding. You can run that backwards. You can run that film backwards in your mind. That you can do, right? Right. Okay. So you run it back seven billion years or so, and how is the universe different? Well, all the galaxies are more or less half as far away as they are now.
 
 [02:11:35] Art Bell:  
 So it's crowded.
