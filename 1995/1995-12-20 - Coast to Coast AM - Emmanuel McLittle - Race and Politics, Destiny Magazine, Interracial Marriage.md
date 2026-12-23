@@ -5,7 +5,7 @@
 **Topics:** Race and Politics, Destiny Magazine, Interracial Marriage  
 
 [00:00:30] Art Bell:  
-From the High Desert and the Great American Southwest. I bid you all good evening or good morning, as the case may be, and welcome to another edition of Coast to Coast AM, live talk radio throughout the nighttime, while others repeat, regurgitate, and recycle. We're actually here live from the Tahitian and Hawaiian islands in the west, all the way out east to the Caribbean and the U.S. Virgin Islands, south well into South America. I know that to be true. North to the pole. This indeed is Coast to Coast AM. You know, working these hours, I confuse myself half the time about which day I'm talking about. And I thought I had scheduled Emmanuel McLittle for Thursday. Last night, I think I said he would be on tonight. So I called up Emanuel and he said about same thing. Anyway, he's here.
+From the High Desert and the Great American Southwest. I bid you all good evening or good morning, as the case may be, and welcome to another edition of Coast to Coast AM, live talk radio throughout the nighttime, while others repeat, regurgitate, and recycle. We're actually here live from the Tahitian and Hawaiian islands in the west, all the way out east to the Caribbean and the U.S. Virgin Islands, south well into South America. I know that to be true. North to the pole. This indeed is Coast to Coast AM. You know, working these hours, I confuse myself half the time about which day I'm talking about. And I thought I had scheduled Emmanuel McLittle for Thursday. Last night, I think I said he would be on tonight. So I called up Emmanuel and he said about same thing. Anyway, he's here.
 
 Emmanuel McLittle is the founder, publisher, and editor in chief of something called Destiny Magazine. Grew up on Detroit's west side, so a lot of the hometown folk are going to be listening in Detroit. Attended Mumford High School, getting by with poor reading skills, non-existent study habits, and a lackluster work ethic, like millions of young black males. He was programmed angry during his senior year in high school. Emanuel and his wife, now of 27 years, Sharon, became parents. They married. Both finished high school at a later time, a high school dropout, Emanuel eventually took a job as a security guard at Mercy College of Detroit. Very pedestrian thus far.
 
@@ -631,7 +631,7 @@ I don't know anything. I don't know anything about all of that. A wise man, a wi
 But you're not operating on a natural ability. You're operating on what you learned, learned behavior. And if you want to go back to something natural, seek what prophets had, seek what Moses taught, and you ain't going to be able to find it unless you unless you look at the Quran and you'll find human beings have not changed since the time of Adam, since the time of Noah, well, we
 
 [01:03:03] Emmanuel McLittle:  
-We definitely disagree on where we are to look for truth. But we, you are from my old country, and I'm happy to talk to you. And I I think that I'd like to get to some of the my enemies Art Bell is looking for in Detroit.
+We definitely disagree on where we ought to look for truth. But we, you are from my old country, and I'm happy to talk to you. And I I think that I'd like to get to some of the my enemies Art Bell is looking for in Detroit.
 
 [01:03:23] Caller 1:  
 Who is enemy?

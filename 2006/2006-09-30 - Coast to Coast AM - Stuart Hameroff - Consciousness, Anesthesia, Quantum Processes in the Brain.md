@@ -289,7 +289,7 @@ I hear what you're saying. Bad as what we had here was, and it was bad. Obviousl
 Sounds good, Art. How are you?
 
 [00:42:09] Art Bell:  
-I'm just fine and very, very pleased to have you on the air. You're obviously a very appropriate person to talk about consciousness. I think.
+I'm just fine and very, very pleased to have you on the air. You're obviously a very appropriate person to talk about consciousness, I think. I think.
 
 [00:42:18] Stuart Hameroff:  
 Well, thank you.
@@ -694,7 +694,7 @@ That's right, do no harm. And I was afraid that without understanding the force 
 Once again, Dr. Stuart Hameroff, he's a anesthesiologist talking to us about consciousness. An incredible interview, actually. Doctor, welcome back.
 
 [01:42:00] Stuart Hameroff:  
-Thank you, Art.
+Well, thank you, Art.
 
 [01:42:01] Art Bell:  
 Anyway, that's sort of my take on it. I watched this really, really happen, and when you nine or ten or eleven times have seen this actually occur, it is it's kind of frightening. I mean, it's fascinating on the one hand, but it's a little frightening on the other hand because you really can't know the ultimate outcome of some of what you might do. But it indicated to me that many minds, and this is where the question is going, many minds concentrating on one outcome can be more powerful than a single mind concentrating its intent on an outcome. What do you think?
@@ -988,7 +988,7 @@ The special, the 1905. Special theory of relativity.
 Yeah. Well. Well, yeah. But her name was on that, and in their diaries, it was her paper. Her name got taken off. So you know, nothing is what it seems to be. She was a physicist in her own right, and she very much seemed to have come up with those theories with him. But what I want to bring in terms of the main discussion is, Art. You know, a book such as Creative Visualization gives you an approach, and there are many others in terms of doing affirmations, where you actually do it in such a way where you refer it to the divine source or good ordered design or quantum leap, however you refer to, you know what some might call God, and that's a way where you don't have the unintended consequences. So I hope that you might consider getting back to that. But Stuart, I want you to I want to put on the table very briefly, and I'll listen over the air. I want to hear how you factor in déjà vu because that's such a bizarre feeling that you've lived through something, and how that factors into time. I want to hear if you've done any work around our health status and our consciousness, and also the new methods such as microwave and radio frequency, the patents of mind control and consciousness. And I appreciate your program, and I love you, Art, and I love you now, Stuart, and I listen over the air.
 
 [02:18:49] Stuart Hameroff:  
-No, thank you. Wow, question, two questions there. Yeah, I might say about Mileva and Einstein. I don't know about that. I do know that a woman was instrumental in the DNA structure discovery with Watson and Crick, but didn't get credit. And unfortunately, I forget her name, Rosalind something. But so yeah, that kind of thing does happen. I don't know about Einstein and Mileva. I suspect. Well, anyway, what was the other?
+Well, thank you. Wow, question, two questions there. Yeah, I might say about Mileva and Einstein. I don't know about that. I do know that a woman was instrumental in the DNA structure discovery with Watson and Crick, but didn't get credit. And unfortunately, I forget her name, Rosalind something. But so yeah, that kind of thing does happen. I don't know about Einstein and Mileva. I suspect. Well, anyway, what was the other?
 
 [02:19:16] Art Bell:  
 No, no, wait a minute. You suspect what?
