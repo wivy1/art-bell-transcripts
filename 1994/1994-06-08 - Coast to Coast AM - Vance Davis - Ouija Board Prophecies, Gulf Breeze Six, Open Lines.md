@@ -3369,10 +3369,10 @@ That's not important.
 Okay.
 
 [02:20:56] Art Bell:  
-All right. Thank you very much for the call. Sounds like you were outside, maybe at a phone booth or something. On the wild card line, you're on the air. Hello,
+All right. Thank you very much for the call. Sounds like you were outside, maybe at a phone booth or something. On the wild card line, you're on the air.
 
 [02:21:04] Caller 28 (Nathan):  
-Mr. Bell. This is Nathan.
+Hello, Mr. Bell. This is Nathan.
 
 [02:21:06] Art Bell:  
 Well, hello, Nathan.

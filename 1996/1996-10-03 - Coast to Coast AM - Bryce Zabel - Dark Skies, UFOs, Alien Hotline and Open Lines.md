@@ -3338,7 +3338,7 @@ Okay. Sent it to a few people.
 Very good,
 
 [02:55:48] Caller 41 (Dan):  
-Including Michael Lindemann. So keep up the good work. Your shows continue to knock me out.
+Including Michael Lindemann. So keep up the good work. They just you just continue to knock me out.
 
 [02:55:54] Art Bell:  
 Thank you, Dan. Right on the chin, huh? Alien line, you are on the air. Hello.
