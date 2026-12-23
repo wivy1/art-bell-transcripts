@@ -1730,7 +1730,13 @@ Ah, North Battleford, Saskatchewan.
 Okay.
 
 [01:54:33] Caller 4:  
-And am I talking to Art Bell? Yes. Wild. Holy, do you ever sound different on the phone?
+And am I talking to Art Bell?
+
+[01:54:35] Art Bell:  
+Yes.
+
+[01:54:36] Caller 4:  
+Wild. Holy, do you ever sound different on the phone?
 
 [01:54:39] Art Bell:  
 Nobody ever says that.
