@@ -2952,7 +2952,7 @@ Let me see how quick you can go. You got about 20 seconds.
 I was on the America when that was hit, and the reason that they hit Liberty, was because she was transmitting confidential information that the Israelis did not want put out.
 
 [03:17:33] Art Bell:  
-Well, that's what I was trying to say. That we were not necessarily pure in that, but they certainly weren't either. And in my opinion, it was absolutely intentional. Look, show's over. Got to go. Tell you get the honors. Tell him good night.
+Well, that's what I was trying to say. That we were not necessarily pure in that, but they certainly weren't either. And in my opinion, it was absolutely intentional. Look, show's over. Got to go. Tell you get the honors. Tell them good night.
 
 [03:17:44] Caller 33:  
 Outstanding. Well, from the trucker in California that listens to you every night. Good night, world. Have a pleasant day.
