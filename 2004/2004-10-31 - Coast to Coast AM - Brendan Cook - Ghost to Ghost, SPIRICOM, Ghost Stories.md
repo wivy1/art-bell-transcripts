@@ -749,7 +749,7 @@ Well, I think I have a story that falls right up the alley you're looking for to
 Fire away.
 
 [01:31:36] Caller 7 (Scott):  
-Well, this story was told by my grandfather, told me many times when I was a young kid, and it wasn't just a story to scare myself. It was a story he told me that happened to him during the war. It's World War II, and he was stationed in England. And him and his friend had some time off, and he said cars were very hard to get a hold of. Gas was hard to get a hold of. What was actually plentiful was horses and carriages.
+Well, this story was told by my grandfather. He told me many times when I was a young kid, and it wasn't just a story to scare myself. It was a story he told me that happened to him during the war. It's World War II, and he was stationed in England. And him and his friend had some time off, and he said cars were very hard to get a hold of. Gas was hard to get a hold of. What was actually plentiful was horses and carriages.
 
 [01:32:02] Art Bell:  
 Right.
