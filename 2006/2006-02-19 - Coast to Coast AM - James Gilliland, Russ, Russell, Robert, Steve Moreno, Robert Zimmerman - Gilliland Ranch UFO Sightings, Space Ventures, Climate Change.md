@@ -446,7 +446,7 @@ Yeah.
 Suddenly they would just sort of veer off, light up, and just shoot off into the sky at a 90-degree angle and travel. You know, three four, three or four times easily, as fast as the commercial airliner would be doing. So that's kind of very unique for me to see. And as I say, I'm not one that's easily convinced on many things, but it does seem to be happening at the ranch, more so than not.
 
 [00:29:16] Art Bell:  
-It does, Robert. In the interest of time, I'm going to scoot and thank you so very much for being here.
+It does. Robert, in the interest of time, I'm going to scoot and thank you so very much for being here.
 
 [00:29:22] Robert:  
 Hey, thanks for having me. And James, take care of yourself and be well.
@@ -1474,7 +1474,7 @@ I agree. We adapt.
 All right, east of the Rockies, you're on the air with Robert Zimmerman. Hello.
 
 [01:57:10] Caller 6 (Kent):  
-Hi, Kent in Kansas City, and I'm normally a sports talk caller, but you got me hooked, and I'd just like to say, Art, I understand your frustration. All the people out there typing you. It's a privilege to be on the radio. Any chance I get, so folks, pick up the phone. The trick is redial, redial, redial. My question: I am in the National Guard. I had the privilege of serving this country. September down in New Orleans, and I heard you all talk about New Orleans earlier in the show. What I saw there was what I thought was pretty much a sacked city, and I'm really shocked to hear that they're rebuilding the Superdome. They plan on the Saints playing there next season. Even as I was there, they were rebuilding the city, and when Rita came in, they ushered us up into Jackson, Mississippi, because they didn't think the levees could hold the water back for Rita. After Rita brought us back down, and I've not heard that the levees have been repaired, and to me, it's absolute nonsense for them to rebuild the city if the levees aren't fixed yet. And how we're supposed to think that these sandbags can hold back more hurricanes? And I just I'm clueless as to why they're rebuilding and why they would expect anyone to move back in there. And if you all know something to enlighten me,
+Hi, Kent in Kansas City, and I'm normally a sports talk caller, but you got me hooked, and I'd just like to say, Art, I understand your frustration. All the people out there typing you. It's a privilege to be on the radio any chance I get. So, folks, pick up the phone. The trick is redial, redial, redial. My question: I am in the National Guard. I had the privilege of serving this country. September down in New Orleans, and I heard you all talk about New Orleans earlier in the show. What I saw there was what I thought was pretty much a sacked city, and I'm really shocked to hear that they're rebuilding the Superdome. They plan on the Saints playing there next season. Even as I was there, they were rebuilding the city, and when Rita came in, they ushered us up into Jackson, Mississippi, because they didn't think the levees could hold the water back for Rita. After Rita brought us back down, and I've not heard that the levees have been repaired, and to me, it's absolute nonsense for them to rebuild the city if the levees aren't fixed yet. And how we're supposed to think that these sandbags can hold back more hurricanes? And I just I'm clueless as to why they're rebuilding and why they would expect anyone to move back in there. And if you all know something to enlighten me,
 
 [01:58:15] Art Bell:  
 No, I think that clueless is a reasonable word in this situation, Robert.
