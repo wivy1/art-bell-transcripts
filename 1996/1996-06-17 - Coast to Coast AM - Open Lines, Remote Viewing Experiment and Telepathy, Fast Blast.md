@@ -242,14 +242,14 @@ Oh, you mean money for cars?
 [00:31:00] Caller 3 (Charlie):  
 Yeah, absolutely.
 
-[00:31:01] Art Bell:  
+[00:31:01] Caller 3 (Charlie):  
 Oh well, we've created a
 
 [00:31:02] Caller 3 (Charlie):  
-False economic system
+false economic system which has some beneficiaries.
 
 [00:31:04] Art Bell:  
-Which has some beneficiaries. Hey, listen, how much would you offer me if I were to endorse my million-dollar Freeman check over to you?
+Hey, listen, how much would you offer me if I were to endorse my million-dollar Freeman check over to you?
 
 [00:31:14] Caller 3 (Charlie):  
 I'm afraid I don't have much to offer you, sir.
@@ -551,10 +551,10 @@ That's very nice of you. I don't know. I don't. I don't know what we're going to
 I don't want to hurt their feelings because I'm, you know, sure they're nice people. But it just wasn't anywhere close to listening to the Art Bell show. And I'd much rather listen to reruns of you.
 
 [00:38:38] Art Bell:  
-You get used to things. I think that's probably what they're going to do. But you know, final determination, as they say, has not been made. So, well,
+You get used to things. I think that's probably what they're going to do. But you know, final determination, as they say, has not been made. So,
 
 [00:38:46] Caller 7:  
-You've had so many great shows here lately. You just got a wealth of stuff to choose from to put on. So
+Well, you've had so many great shows here lately. You just got a wealth of stuff to choose from to put on. So
 
 [00:38:51] Art Bell:  
 That's true.
@@ -929,10 +929,10 @@ Well, contact us.
 I've been trying to. I've been trying to call you for an hour, and you know something. You're a busy man.
 
 [00:52:37] Art Bell:  
-Well, I'm a you know the thing to do is send me a piece of email or a fax. Uh huh. I've
+Well, I'm a you know the thing to do is send me a piece of email or a fax.
 
 [00:52:45] Caller 12:  
-Contacted everybody here. You know, I'm already squared away with KSD, which is a local, your local affiliate.
+Uh huh. I've contacted everybody here. You know, I'm already squared away with KSD, which is a local, your local affiliate.
 
 [00:52:50] Art Bell:  
 Really? Yeah. Well, okay. I guess that'd be a great way to begin it. You know, start your advertising on KSD. That's the way to work. And then, as it balloons, why come to come to our network?
@@ -2241,7 +2241,13 @@ Is that okay? Is that okay with you, Craig?
 Yeah. I got it, Mom. It's for me.
 
 [01:50:10] Art Bell:  
-Tell tell her it's a national radio show. It is. You're on the air all over the country right now. Listen, Craig, you sent me the fax, right?
+Tell tell her it's a national radio show.
+
+[01:50:13] Caller 35 (Craig):  
+It is.
+
+[01:50:14] Art Bell:  
+You're on the air all over the country right now. Listen, Craig, you sent me the fax, right?
 
 [01:50:20] Caller 35 (Craig):  
 Yeah.
@@ -2465,10 +2471,10 @@ That's the best week that I've ever heard in a long time.
 Well, they have been good, haven't they?
 
 [01:58:11] Caller 38 (Louis):  
-Gee, man, these-it's just too phenomenal. Okay, you don't want to
+Gee, man, these-it's just too phenomenal.
 
 [01:58:14] Art Bell:  
-Miss Graham Hancock tomorrow.
+Okay, you don't want to miss Graham Hancock tomorrow.
 
 [01:58:16] Caller 38 (Louis):  
 I won't. And he had that one Japanese fellow on there, and I came in on just part of that one. Something that was supposed to be on TV on Fox that you were encouraging everybody to watch.
