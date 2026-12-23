@@ -92,7 +92,7 @@ Yeah,
 And it was blue and like smoky blue, like you could see like a haze, almost like a tie dye effect. But it was like lightning, just zap, but no sound.
 
 [00:23:30] Art Bell:  
-Well, you know, I never know what to say to these things. Almost everybody, everybody has had a sighting of a UFO. Now, let me swap around a little bit here and ask you about this story that I read a little while ago about George H. W. Bush and what he might have said if this is a true story. He said stuff before, and now he said that we couldn't take the truth. What do you think?
+Well, you know, I never know what to say to these things. Almost everybody, everybody has had a sighting of a UFO. Now, let me swap around a little bit here and ask you about this story that I read a little while ago about George H. W. Bush and what he might have said if this is a true story. He's said stuff before, and now he said that we couldn't take the truth. What do you think?
 
 [00:23:55] Caller 1 (Mike):  
 Well, I think he said that. I believe that. I mean, they probably think that most people would be terrified if they told them all the truth.
