@@ -1163,7 +1163,7 @@ Well, I certainly can't make out what's being said. So let's listen one more tim
 The Indians that were in that area at the time were the Ute Indians. I don't know if the dialect is that much different from other tribes, but it sounds like Indian language to me.
 
 [01:10:31] Art Bell:  
-Maybe we'll get some help. In fact, let me give out my email address for the remainder of the program. It's `artbell@mindspring.com`. That's A-R-T-B-E-L-L at `mindspring.com`, or `artbell@aol.com`. You can reach me with email at either one of those. And by the way, you two, you have a website and probably hundreds or even thousands of electronic voice phenomena recordings for people to listen to on your website, correct?
+Maybe, maybe we'll get some help. In fact, let me give out my email address for the remainder of the program. It's `artbell@mindspring.com`. That's A-R-T-B-E-L-L at `mindspring.com`, or `artbell@aol.com`. You can reach me with email at either one of those. And by the way, you two, you have a website and probably hundreds or even thousands of electronic voice phenomena recordings for people to listen to on your website, correct?
 
 [01:11:02] Brendan Cook:  
 We do, and I'm glad you brought that up.
@@ -1715,7 +1715,7 @@ There. No. Hey. Hey. Hey. God.
 My God, that's creepy. That's really creepy, and that's what I said. I'm sure you've had emails from these guys, but these poor lot, thousands of truckers at this time of the night are crisscrossing the interstates of the United States, and we cover just about every inch of it, right? And they're hearing this stuff in the middle of the night. And I'll tell you what, this will creep you out. It will seriously creep you out. It will also keep you awake.
 
 [01:40:15] Brendan Cook:  
-Well, and you know, I'm I was actually surprised how many truckers do listen to the show. There was one time we were at a truck stop in Wyoming.
+Well, and you know, I'm I was actually surprised how many truckers do listen to this show. There was one time we were at a truck stop in Wyoming.
 
 [01:40:24] Art Bell:  
 Oh.
