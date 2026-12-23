@@ -14,7 +14,7 @@ Hi. This is Wes. How are you tonight?
 Quite well, sir.
 
 [00:22:03] Caller 1 (Wes):  
-I was going to tell you a story about a couple of kids here in the mobile home park I live in, just outside of Knoxville, Tennessee, that drove almost 2,000 miles and got turned around, sent back home by the National Guard.
+I was going to tell you a story about a couple of kids here in the mobile home park I live in, just outside of Knoxville, Tennessee, that drove almost 2,000 miles and got turned around and sent back home by the National Guard.
 
 [00:22:24] Art Bell:  
 Oh yes.
@@ -35,7 +35,7 @@ I know. I know.
 In these cases, they had a complete mobile rig.
 
 [00:22:38] Art Bell:  
-I know, sir. They were turned away. I know. It was out. It's just outrageous. I mean, they were. That is the one thing, of course. They were most suffering was the inability to communicate between shelters and so forth. And so, to have turned away a volunteer with radios and generators ready to do the job is unthink. A lot of unthinkable things happen during all of this.
+I know, sir. They were turned away. I know. It was out. It's just outrageous. I mean, they were. That is the one thing, of course. They were most suffering was the inability to communicate between shelters and so forth. And so, to have turned away volunteers with radios and generators ready to do the job is unthink. A lot of unthinkable things happen during all of this.
 
 [00:23:00] Caller 1 (Wes):  
 Well, I get to thinking about your kitty, and my wife and I have just taken in our fourth. We call them dumpster kitties in a mobile home park. It's like a breeding ground for cats because it's real easy for them to get under the skirting under these mobile homes.
