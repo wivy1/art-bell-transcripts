@@ -1310,7 +1310,7 @@ Okay, well, well, the point is, every now and then, pause and allow him to respo
 Okay. Okay. The Ortega wanted to know if it was possible to interview Ken Dinwiddie to check my account where Dinwiddie, where I sat down, Ken Dinwiddie, the science, the technician at the De Anza Systems, where some Meier enhancements were done. I sat Dinwiddie down in his living room with the Meier book, went through the photo analysis section. I said, comment on each of the captions. Are they true? Yes or no? I quoted Dinwiddie's statements that it was made up stuff, essentially in the book. Ortega says, well, I want to verify that myself. I want to call Dinwiddie, and I said, I don't have his number. I haven't talked to him in a long time. I said I don't even think he'll talk because he's always turned down subsequent interviews. But
 
 [01:45:50] Jim Dilettoso:  
-Right, because Jim Masters, the founder of that company, now involved with the company that I work with.
+Right, because people know that Chuck Masters, the founder of that company, is now involved with the company that I work with.
 
 [01:45:56] Kal Korff:  
 Well, okay, let me finish my statement, please. So much to my surprise, when the story comes out, and I end up getting a copy of it, it turns out that Dinwiddie did talk, and you'd have to ask Tony Ortega for the full stuff he said. What Ortega did is he lifted verbatim quotes from my book and simply noted that Dinwiddie said that I quoted him accurately, but
