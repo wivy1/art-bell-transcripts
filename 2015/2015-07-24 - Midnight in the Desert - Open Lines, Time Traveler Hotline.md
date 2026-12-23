@@ -3009,7 +3009,7 @@ Pretty cool.
 Right. Well, if you've got to drink vodka from a crystal skull, I guess way to do it. All right, I gotta go.
 
 [02:35:15] Caller 31:  
-That's great.
+That's right.
 
 [02:35:16] Art Bell:  
 Right, thank you.
