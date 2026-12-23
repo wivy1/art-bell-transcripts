@@ -941,7 +941,7 @@ It is, but I think it's something that you have to have. And I think if you love
 Kathleen, how close were you to Father Martin?
 
 [00:52:25] Kathleen A. Keating:  
-Close enough that some of his intimacies would make the hair in the back of your neck stand up.
+Close enough that some of his intimacies would make the hair on the back of your neck stand up.
 
 [00:52:32] Art Bell:  
 Yes, I know. I was that close as well. Without being able to say everything that I know about it, I will ask you, as I have many others, this question. The third secret of Fatima supposedly has been revealed, as you know. In your opinion, has it really been completely revealed?
@@ -1007,7 +1007,7 @@ They do, don't they? Yes. And a lot of them, you start to listen to it, and it s
 Ah, or what about was in other words that our beginnings are not as described in the Bible, that Genesis is not the way it all began, that evolution is in fact a scientific reality.
 
 [01:00:21] Kathleen A. Keating:  
-Mm-hmm. I you know I think if that happens or if that comes about and people accept that I think they will readily lose their minds within a short period of time because I think God is the glue-
+Mm-hmm. I you know I think if that happens Art, if that comes about and people accept that I think they will readily lose their minds within a short period of time because I think God is the glue-
 
 [01:00:32] Art Bell:  
 That holds everything together.
@@ -1919,7 +1919,7 @@ People are going nuts with your website down.
 I know it. They're doing everything they can. They I think 300,000 people hit it at once, literally. That's-
 
 [01:54:28] Art Bell:  
-Yes. No, I understand, Kathleen. We have a very, very large pipe, a hundred megabit pipe, if you can believe that, for our website. But every other guest website we put up crashes because of the immediate load that slammed into it. So people will be able to get in there in the next few days. But during the program tonight, folks, you may not make it. Let's face facts. But up there is the name of the Antichrist and the organization that is forwarding the Antichrist, according to Kathleen. All right.
+Yes, I know. I understand, Kathleen. We have a very, very large pipe, a hundred megabit pipe, if you can believe that, for our website. But every other guest website we put up crashes because of the immediate load that slammed into it. So people will be able to get in there in the next few days. But during the program tonight, folks, you may not make it. Let's face facts. But up there is the name of the Antichrist and the organization that is forwarding the Antichrist, according to Kathleen. All right.
 
 [01:54:57] Kathleen A. Keating:  
 And according to Father Martin, and 500 visionaries who don't talk to one another have come to the same conclusion.
@@ -2588,7 +2588,7 @@ And Kathleen, hi. Hi. I have a question about: Have you ever read the book *The 
 No.
 
 [02:22:57] Caller 10:  
-Okay. Well, it goes along with what you're discussing earlier about how people who think they see Christ and they don't-that's basically what the book's about. Where Satan appears to these people, and it's such a beautiful thing. They, the person that's confronting them, they think it's Jesus.
+Okay. Well, it goes along with what you were discussing earlier about how people who think they see Christ and they don't-that's basically what the book's about. Where Satan appears to these people, and it's such a beautiful thing. They, the person that's confronting them, they think it's Jesus.
 
 [02:23:14] Kathleen A. Keating:  
 Well, he appears as the angel of light, doesn't he?
@@ -3281,7 +3281,7 @@ We missed you.
 Thank you.
 
 [02:59:38] Caller 20 (Rich):  
-And Kathleen, I was raised a Catholic. Although I don't no longer attend the Catholic Church, I am still a Christian. Earlier, you was talking about the making images speak and such. I think in the Bible, the Book of Exodus works where it speaks of not making any graven images or any likeness of anything in heaven above or the earth beneath, I think that's probably the reason that was written.
+And Kathleen, I was raised a Catholic. Although I don't no longer attend the Catholic Church, I am still a Christian. Earlier, you were talking about the making images speak and such. I think in the Bible, the Book of Exodus works where it speaks of not making any graven images or any likeness of anything in heaven above or the earth beneath, I think that's probably the reason that was written.
 
 [03:00:11] Kathleen A. Keating:  
 Well, well, it could be in the long run. But do you keep pictures of your family up? I think a lot of people that are in the Catholic faith, anyway, or in Christian faith, put pictures of Jesus up. I mean, they feel that they're part of His family, and I don't think it's idolatry. But I think it-it certainly, with the end times, lots of strange things will be happening.
