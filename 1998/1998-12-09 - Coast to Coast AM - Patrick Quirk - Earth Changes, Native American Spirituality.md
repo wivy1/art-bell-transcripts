@@ -721,7 +721,7 @@ I've been given really nice ones, but I just got to keep where it's got all the 
 Exactly.
 
 [01:00:22] Caller 1 (Waldo):  
-But anyway, I guess what I really want to know is when I last spoke with you, it was over the phone with Debbie or something like that. Long time ago.
+But anyway, I guess what I really want to know is when I last spoke with you, it was over the phone with Debbie or something like that. A long time ago.
 
 [01:00:35] Patrick Quirk:  
 Yes.
@@ -1725,7 +1725,7 @@ Right.
 That were making the low hums. Those are called time doors or time portals. The next time you're close to one, if they're going forward, they will unlock a picture for you of what is about to happen in your life. If they're going counterclockwise, there's a message coming to you from the past in a vision like this. Now-
 
 [01:55:47] Caller 11:  
-Even though there were just so many of them?
+Even though there were, there were just so many of them?
 
 [01:55:51] Patrick Quirk:  
 Yes, all you have to do is hold your hand out, and one will come to you.
@@ -1896,7 +1896,7 @@ Right.
 But that's about all I know.
 
 [02:10:16] Caller 12 (Lynn):  
-Uh huh. And you know, I had this really interesting dream about six weeks ago, and it was - seemed so real. It was an hourglass in the sky. The stars had made an hourglass, and then there was a rip inside the hourglass, and there was this beautiful, beautiful liquid golden, almost like watery light coming from this rip in the sky.
+Uh huh. And you know, I had this really interesting dream about six weeks ago, and it was - seemed so real. It was an hourglass in the sky. The stars had made an hourglass, and then there was a rip inside this hourglass, and there was this beautiful, beautiful liquid golden, almost like watery light coming from this rip in the sky.
 
 [02:10:46] Patrick Quirk:  
 Mhm.
