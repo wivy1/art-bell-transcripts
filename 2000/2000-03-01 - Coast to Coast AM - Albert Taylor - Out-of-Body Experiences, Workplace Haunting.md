@@ -2618,7 +2618,7 @@ Really?
 You know how this energizes me.
 
 [02:46:56] Art Bell:  
-I do actually. All right, the book, folks. `Amazon.com` is where you get what 30% discount. It's called Soul Traveler. You can go look it up. It's linked on my website right now, or you can email Dr. Albert Taylor at Soul Traveler. That's S O L S O L, traveler, common spelling at aol dot com, soul traveler at aol dot com, or by all means, trust me when I tell you, get this book, and you will be able to do this. Now, may want to decide whether you want to do it beforehand. That's a decision that's all yours. But I'm telling you, it can be done, and I'm telling you, this book will teach you how to do it. It's up to you.
+I do actually. All right, the book, folks. `Amazon.com` is where you can get what 30% discount. It's called Soul Traveler. You can go look it up. It's linked on my website right now, or you can email Dr. Albert Taylor at Soul Traveler. That's S O L S O L, traveler, common spelling at aol dot com, soul traveler at aol dot com, or by all means, trust me when I tell you, get this book, and you will be able to do this. Now, you may want to decide whether you want to do it beforehand. That's a decision that's all yours. But I'm telling you, it can be done, and I'm telling you, this book will teach you how to do it. It's up to you.
 
 [02:48:28] Unknown Speaker 6:  
 We'll be right back.
