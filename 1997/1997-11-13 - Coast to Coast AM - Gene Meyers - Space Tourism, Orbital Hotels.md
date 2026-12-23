@@ -1310,7 +1310,7 @@ Right, so that station would, in effect, be an endless ferry that could carry pe
 You're pretty serious about this, aren't you?
 
 [02:15:58] Gene Meyers:  
-Oh yeah, and it's you know this stuff was those of us that grew up in the fifties and sixties. This is what we live for. I mean, Disney was talking about this, and Wernher von Braun is the guy that proposed these ring shaped space stations in the first place back in 1956 and '55. So there was nothing new about it. It's just sort of going back and revisiting what Hollywood really has been selling us since the fifties,
+Oh yeah, and it's you know this stuff was those of us that grew up in the fifties and sixties. This is what we lived for. I mean, Disney was talking about this, and Wernher von Braun is the guy that proposed these ring shaped space stations in the first place back in 1956 and '55. So there was nothing new about it. It's just sort of going back and revisiting what Hollywood really has been selling us since the fifties,
 
 [02:16:22] Art Bell:  
 Except in a totally practical sense. All right, east of the Rockies, you're on the air with Gene Meyers. Good morning.
