@@ -1505,7 +1505,7 @@ I understand that.
 All right,
 
 [02:08:28] Caller 14 (Chuck):  
-I really appreciate your show, and I think you have some interesting concepts on that. Molly's thing is that whatever it was, after thinking about this from having been out there on two different occasions, is that it and it would take too much detail to go in to make this correlation. But from what I understood, and this is just an opinion, but it seemed like whatever had gotten loose out there and had been out there weeks before this sighting appeared, something had some way of tracking this animal, and it had to be something with a lot more technology than we have, and was because after that incident, after the UFO incident, that there were no more dead animals.
+I really appreciate your show, and I think you have some interesting concepts on that. My only thing is that whatever it was, after thinking about this from having been out there on two different occasions, is that it and it would take too much detail to go in to make this correlation. But from what I understood, and this is just an opinion, but it seemed like whatever had gotten loose out there and had been out there weeks before this sighting appeared, something had some way of tracking this animal, and it had to be something with a lot more technology than we have, and was because after that incident, after the UFO incident, that there were no more dead animals.
 
 [02:09:09] Art Bell:  
 Maybe it came and collected whatever it was, Doctor. Thank you very much.
