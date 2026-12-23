@@ -1367,7 +1367,7 @@ You had to be tough to be in that part of Liverpool.
 Absolutely, absolutely. But you know, that's part of partly what the drug culture did. It changed a lot of people. It turned a lot of people instantly into the desire for peace. And I think that the greatest thing that rock and roll music aspired to was the period during the mid-'60s through to the mid-'70s where it became an international peace movement and was accepted as such throughout the world. And it's never gotten back to that.
 
 [01:44:34] Art Bell:  
-But it was the words of what he's saying. We're at the bottom of the hour. It was the words of what he's saying that made people think that. Maybe they just took it the wrong way. But you know, if you listen carefully,
+But it was the words of what he sang. We're at the bottom of the hour. It was the words of what he sang that made people think that. Maybe they just took it the wrong way. But you know, if you listen carefully,
 
 [01:47:36] Art Bell:  
 My guest is Eric Burdon. That's the title of his new book, by the way. We'll be right back.

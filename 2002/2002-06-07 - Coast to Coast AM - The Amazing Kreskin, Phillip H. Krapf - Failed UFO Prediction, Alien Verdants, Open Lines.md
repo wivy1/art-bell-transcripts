@@ -637,7 +637,7 @@ That's pretty wild.
 But this gets you in the door and heard where perhaps others are not heard, except who might get through open lines on my show or something like that. Otherwise, they're not heard on a national basis or international.
 
 [00:52:17] Phillip H. Krapf:  
-That's that's true. My my credentials. Open doors. They do they do help. Yeah, right. But again, it doesn't make me that much different from a lot of other people. They accept the fact that I wrote a couple of books and other people have not written.
+That's that's true. My my credentials. Open doors. They do they do help. Yeah, right. But again, it doesn't make me that much different from a lot of other people, except the fact that I wrote a couple of books and other people have not written.
 
 [00:52:34] Art Bell:  
 Although maybe that's what the Verdants thought. Maybe the Verdants thought that you know we've done this so much and we get so little from it. Why not pick somebody whose voice will be heard?
