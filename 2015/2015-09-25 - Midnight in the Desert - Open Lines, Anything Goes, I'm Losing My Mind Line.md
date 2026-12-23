@@ -1842,7 +1842,7 @@ Well, it is an open lines night on every other line, but you've called the "I'm 
 No, I'm not losing my mind on this. Yeah, I'm sorry about that, big guy.
 
 [01:35:44] Art Bell:  
-Thanks, thanks for the try and the call. Maybe I'm losing mine. Yeah, the clothes part. It's dark over there, right? The clothes part walks right past Jesus. Probably has red eyes, right? Raging into the night, indeed. And don't be offended by my bumper music, but Amy, hi there.
+Thanks, thanks for the try and the call. Maybe I'm losing mine. Yeah, the clothes part. It's dark over there, right? The clothes part walks right past Jesus. Probably has red eyes, right? And then it's over. Raging into the night, indeed. And don't be offended by my bumper music, but Amy, hi there.
 
 [01:36:07] Caller 23 (Amy):  
 Hi there, Art. I had a funny story, and it's regarding the very subject you just mentioned-bumper music.
@@ -2529,7 +2529,7 @@ And all right, this is for you then. Okay.
 All right. Thanks.
 
 [02:04:18] Art Bell:  
-All right. You have a good one.
+All right. You have a good one. In jolly old.
 
 [02:04:21] Leo Ashcraft (recording):  
 Dark Matter News. I'm Leo Ashcraft. By 2020, billionaire philanthropist and entrepreneur Elon Musk plans to launch around 4,000 satellites to bring internet access to the most remote areas on Earth. This, according to an FCC filing on Monday, Musk's flotilla will launch through his company SpaceX into slow-moving low orbits of approximately 650 kilometers to improve issues of latency, which other satellite internet providers face. His eventual goal is to improve connections between Earth and sistering Mars colonization projects. But he's facing some opposition. Fellow billionaire entrepreneur philanthropist Richard Branson of the Virgin and Virgin Galactic space empires says his engineers will likely beat Musk to the punch. According to Branson, there's not enough space in this area of orbit to accommodate both projects, and that Musk will have to accept defeat. Still, SpaceX beat out the competition as the first commercial space flight to rendezvous with the International Space Station in 2012. Could we be witnessing a new era of corporate space race heating up? Who do you think will make it first?
