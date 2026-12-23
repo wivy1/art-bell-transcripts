@@ -550,7 +550,7 @@ Yeah, the whole thing. Very clear features, sitting very imposingly, carved into
 Well, if everybody can lend with me and use a little bit of my, let me submit an interpretation. I don't want to shock people's realities. I just would like people to wake up and realize that perhaps there's something else. And when there is something else, it doesn't mean it's the end of anything, or there's no God, or it's all darkness. It means that maybe we're a little more than we've been led to believe. And in my understanding, and in my belief pattern, and this is my belief pattern based on the countless books that I've had come across to me from seeing things like the face on Mars, from understanding what the Elders taught me about our origins and our beginnings. The Sphinxes were built way, way longer than 50,000 years ago. They were built by a race of beings that traveled through many galaxies and through many planets. And there is a strange correlation between, again, between all sacred sites. You have granite, you have limestone, you have quartz. All of these elements are used, and I used to sit there when I was younger and go. I remember when I was I saw the movie Chariots of the Gods, and I wondered, "Why did they build these things like this? I mean, if they were so technologically advanced, why don't they build?" Because natural elements can go through time shifts. Natural elements can survive dimensional shifts, because everything is connected to consciousness. But let's just leave that there simply for now, and get back to the Sphinx. The Sphinx in Egypt, in my opinion, is well over 28,000 years old. Just from the evidence that I saw of erosion, where you could see where the water eroded in a certain way along the bottom, along the base. That was not rain. There was no way that was rain. That was floods and rivers.
 
 [01:04:30] Art Bell:  
-Well, I tend to go along with you, but listen, Robert. The Sphinx in Egypt and the Sphinx that you have found are virtually identical.
+Well, I tend to go along with you, but listen, Robert. The Sphinx in Egypt and the Sphinx that you have found are virtually, virtually identical.
 
 [01:04:42] Robert Ghost Wolf:  
 They are, aren't they?
@@ -1048,7 +1048,7 @@ You know, I don't for one second think these are fake photographs. Period. I'm c
 Well, I'll sit down with you and Richard and some scientists and have them go over the negatives. If it ever came to that, because I have the negatives.
 
 [01:48:30] Art Bell:  
-All right. Yeah. Look. I again, I'll say it. I have no doubt these are real photographs, and the reason you're going to get challenge on this is because of what it means if they are real, and what it means if they are real is that all our notions of where we came from and what we are are simply wrong. They're wrong. They're wrong.
+All right. Yeah. Look. I again, I'll say it. I have no doubt these are real photographs, and the reason you're going to get challenged on this is because of what it means if they are real, and what it means if they are real is that all our notions of where we came from and what we are are simply wrong. They're wrong. They're wrong.
 
 [01:48:58] Robert Ghost Wolf:  
 They're incomplete. And maybe part of what the work that I'm doing, that Richard's doing, that Zecharia's doing, we're trying to show that there's something more to the picture. And when we can look at the wholeness of what we are, then maybe we'll understand why things are the way they are, and then maybe we can change things.
@@ -1951,7 +1951,7 @@ I'm in Sacramento.
 And have you seen these photographs?
 
 [03:01:58] Caller 22:  
-Absolutely. And they're incredible. They're apt. I mean, I think people are getting hung up on the terms that Robert gave them because he just anointed them with terms that he was compelled with, and so people are going there and they're looking for a sphinx. And in regard to the people that couldn't make it out or said they couldn't see it, you might want to, or let's advise them to look to the side of the rock where the face is on the side and not directly straight on. Look, trying to make something out of the shadows directly straight on. Right. If you look to the side of the rock, it's absolutely perfectly crystal clear. And the other thing that really quick one to say was earlier. Art, you had said `wolflodge.com`, and it's `wolflodge.org`.
+Absolutely. And they're incredible. They're apt. I mean, I think people are getting hung up on the terms that Robert gave them because he just anointed them with terms that he was compelled with, and so people are going there and they're looking for a sphinx. And in regard to the people that couldn't make it out or said they couldn't see it, you might want to, or let's advise them to look to the side of the rock where the face is on the side and not directly straight on. Look, trying to make something out of the shadows directly straight on. Right. If you look to the side of the rock, it's absolutely perfectly crystal clear. And the other thing that I really quick wanted to say was earlier. Art, you had said `wolflodge.com`, and it's `wolflodge.org`.
 
 [03:02:45] Art Bell:  
 Thank you.
