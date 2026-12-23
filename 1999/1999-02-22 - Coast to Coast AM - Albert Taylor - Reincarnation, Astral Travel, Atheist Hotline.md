@@ -1255,7 +1255,7 @@ I'm on a cell phone. I'm so sorry, but it's about the only way. I'm at work, so 
 It's all right.
 
 [01:00:16] Caller 3 (Tina):  
-I don't know. I, I'm not sure about the definition of atheist. I thought I always thought the atheist was the someone who didn't believe in God, not necessarily someone who didn't believe in your soul. So maybe I don't believe in God. I've been reading a lot of Zecharia Sitchin's books, and I read Lloyd Pye's "Everything You- What is it? Everything You Thought You Know Was Wrong" or something.
+I don't know. I, I'm not sure about the definition of atheist. I thought I always thought that an atheist was just someone who didn't believe in God, not necessarily someone who didn't believe in your soul. So maybe I don't believe in God. I've been reading a lot of Zecharia Sitchin's books, and I read Lloyd Pye's "Everything You- What is it? Everything You Thought You Know Was Wrong" or something.
 
 [01:00:36] Art Bell:  
 Right.
@@ -1402,7 +1402,7 @@ Rockford, Illinois. The Rock. All right.
 Yeah.
 
 [01:09:33] Albert Taylor:  
-Hello, William. How you doing?
+Hello, William. How are you doing?
 
 [01:09:34] Caller 4 (William):  
 I just want to say that I believe that all these experiences that you're talking about are can be reproduced by science. Have you heard anything about this?
@@ -1615,7 +1615,7 @@ Right?
 There's been like maybe a small percentage who've talked about hell, but the people who aren't Christians, because hell and heaven and hell is kind of a Christian belief, but the people who aren't and aren't believers at all talk about this particular thing, and they haven't talked about having an encounter with Satan or being locked away or that type of thing.
 
 [01:19:41] Art Bell:  
-You better listen to what I have to say, then.
+Well, you better listen to what I have to say, then.
 
 [01:19:43] Albert Taylor:  
 Okay.
@@ -2044,7 +2044,7 @@ Interesting.
 Yeah.
 
 [01:49:07] Albert Taylor:  
-Interesting. I think yeah. Well, you know, in a way, you could look at it like if you want to be afraid in the life that now because you're creating of the that you're setting up the possible learning experiences for the next life.
+Interesting. I think yeah. Well, you know, in a way, you can look at it like if you want to be afraid in the life that now because you're creating of the that you're setting up the possible learning experiences for the next life.
 
 [01:49:20] Caller 7 (John):  
 Right.
@@ -2119,7 +2119,7 @@ Well, no, it's not. It's not. It. Well, that's what getting saved or born again 
 I know we're very familiar with all of this. Thank you.
 
 [01:55:00] Albert Taylor:  
-That's kind of like you know what I was talking about. Art. You mentioned is that I think people humanize God and they give them all these traits, these negative traits that we have, like vengeful and jealous. Can you imagine a supreme being with no competition being jealous? That doesn't really make sense on a human level to me.
+That's kind of like you know what I was talking about, or you mentioned, is that I think people humanize God and they give him all these traits, these negative traits that we have, like vengeful and jealous. Can you imagine a supreme being with no competition being jealous? That doesn't really make sense on a human level to me.
 
 [01:55:19] Art Bell:  
 Yeah, I always wondered about that.
@@ -2368,7 +2368,7 @@ Yeah, I was born and raised there, and then I've got a lot of family that are st
 And what did they say?
 
 [02:10:50] Caller 11 (Jim):  
-They told me that they were kind of freaked out about everything that was going on. It happened a while back, and they were all just kind of getting over it by now. But it seems like everybody's kind of getting up in arms by this point and trying to do something about it. And who knows? Maybe they're trying to sequester or keep everything very quiet by not letting many people know about it, because the city council met today. I don't have any idea what happened down there, but I'm sure I'll probably find out today. But it was quite a mess from the sounds of it.
+They told me that they were kind of freaked out about everything that was going on. It had happened a while back, and they were all just kind of getting over it by now. But it seems like everybody's kind of getting up in arms by this point and trying to do something about it. And who knows? Maybe they're trying to sequester or keep everything very quiet by not letting many people know about it, because the city council met today. I don't have any idea what happened down there, but I'm sure I'll probably find out today. But it was quite a mess from the sounds of it.
 
 [02:11:24] Art Bell:  
 Well, I'll tell you, if I woke up in the middle of the night and there were a bunch of black socked, helmeted, thug booted guys shooting rifles and throwing grenades and stuff, I don't know what the hell I'd think.
@@ -2803,7 +2803,7 @@ I borrowed money on everything I had, and I published the book, and sales were d
 Oh my God.
 
 [02:28:45] Albert Taylor:  
-Yeah, everything fell apart. That was my only income. Three months later, I was sitting in my bedroom with an eviction notice, with a notice that they were going to turn off my electricity bill. I had a notice from my car dealer car place that with the repo man was looking for my car. Everything was crashing down around me, and I sat there because I've been having these spiritual experiences. I call it having a light at the end of my spirit, my a spiritual light at the end of my tunnel.
+Yeah, everything fell apart. That was my only income. Three months later, I was sitting in my bedroom with an eviction notice, with a notice that they were going to turn off my electricity bill. I had a notice from my car dealer car place, that the repo man was looking for my car. Everything was crashing down around me, and I sat there because I've been having these spiritual experiences. I call it having a light at the end of my spirit, my a spiritual light at the end of my tunnel.
 
 [02:29:17] Art Bell:  
 Sure.
@@ -2860,7 +2860,7 @@ Yes. Well, dreams. You're talking about level of consciousness here and level of
 Well, I was talking more like, uh, I mean, pre-cognitive dreams, you know, you dream it.
 
 [02:32:17] Albert Taylor:  
-Well, that's all. I'd say that's all a talent of spirit, you know. When spirit is capable of, it's getting all kinds of information other than what the five senses are giving it. So sometimes, but unfortunately, not everybody can interpret this information. So sometimes it comes to you in symbolic, in a lot of symbolic symbology. Sometimes it comes in to you, but the way it comes to you is in a way that you can understand it. The more and more awareness and the more and more lucidity you have during these experiences, the less and less symbols and convoluted things, images that you get. Eventually, you get a clearer and clearer and clearer idea of what's going on beyond the physical. Eventually, if you get to a heightened sense, you can actually project the consciousness beyond the body and have an out of body experience. So yes, it's all related. It's just a lower level of awareness.
+Well, that's all. I'd say that's all a talent of spirit, you know. When spirit is capable of, it's getting all kinds of information other than what the five senses are giving it. So sometimes, but unfortunately, not everybody can interpret this information. So sometimes it comes to you in symbolic, in a lot of symbolic symbology. Sometimes it comes to you, but the way it comes to you is in a way that you can understand it. The more and more awareness and the more and more lucidity you have during these experiences, the less and less symbols and convoluted things, images that you get. Eventually, you get a clearer and clearer and clearer idea of what's going on beyond the physical. Eventually, if you get to a heightened sense, you can actually project the consciousness beyond the body and have an out of body experience. So yes, it's all related. It's just a lower level of awareness.
 
 [02:33:11] Caller 14 (Brian):  
 Okay, thank you.
