@@ -1122,7 +1122,7 @@ That's my question. Good night, Art. I'm going to listen off the air.
 All right, all right, all right. Which part of the brain evolved first, do you think, Peter, right or left?
 
 [01:41:20] Peter Novak:  
-Well, actually, I would, I think that they probably evolved simultaneously, and they then slowly differentiated. There was originally a single... I don't know. I'm talking about the brain so much as the mind itself. I don't identify the two.
+Well, actually, I would, I think that they probably evolved simultaneously, and they then slowly differentiated. They were originally a single... I don't know. I'm talking about the brain so much as the mind itself. I don't identify the two.
 
 [01:41:40] Art Bell:  
 You, yeah, I know what you're talking about. In other words, you have been sort of preaching throughout all this that the separation between what the psychologists are now looking at in modern day is the meat that we are, the physical meat that we are, versus the immortal aspects of ourselves. Yes.
