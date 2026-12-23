@@ -1512,7 +1512,7 @@ I am.
 Oh hi. I'm from California.
 
 [02:16:45] Art Bell:  
-In California. All right. Very good. What's your first name?
+In California. All right. Very good. What's her first name?
 
 [02:16:50] Caller 9 (Karen):  
 Karen.
