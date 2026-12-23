@@ -230,10 +230,19 @@ They leave most of that in.
 Really?
 
 [00:14:59] Bruce Rux:  
-And yeah, it's a wonderful print. The print they show is the best I've seen, actually. All right. Just keep your eyes open for it there, and it's still out on video, I think.
+And yeah, it's a wonderful print. The print they show is the best I've seen, actually.
+
+[00:15:02] Art Bell:  
+All right.
+
+[00:15:03] Bruce Rux:  
+Just keep your eyes open for it there, and it's still out on video, I think.
 
 [00:15:07] Art Bell:  
-So you think the thing was from Roswell, or reflecting Roswell, or yes, trying to tell us, look, this here's how it happens. Yes.
+So you think the thing was from Roswell, or reflecting Roswell, or yes, trying to tell us, look, this here's how it happens.
+
+[00:15:18] Bruce Rux:  
+Yes.
 
 [00:15:19] Bruce Rux:  
 What they were doing, if you stop and look at all the particulars in that movie, it's got a lot of stuff that reflects accurately. First off, the elements of Project Twinkle, which was not even partially declassified for another five years.
