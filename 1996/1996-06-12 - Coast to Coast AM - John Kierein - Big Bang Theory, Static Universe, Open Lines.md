@@ -80,7 +80,7 @@ And when they interpreted this redshift as being due to the Doppler effect, that
 All right.
 
 [00:13:54] John Kierein:  
-There could have been a beginning.
+There should have been a beginning.
 
 [00:13:55] Art Bell:  
 And they concluded, did they not, from this, that the edge of the universe was about 15 billion years out? Is that roughly correct?
