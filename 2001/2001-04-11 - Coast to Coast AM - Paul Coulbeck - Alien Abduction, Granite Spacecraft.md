@@ -2198,7 +2198,7 @@ Yeah, but I'm talking about now. I guess it's because it's Canada, and you know,
 The aliens told him that they give this information to us many times, but it gets lost. And he researched it and found pictures in the pyramid, and he found one pyramid in of the Indians in Mexico, and has the same thing. They're the writings. If I if you ever get a book, I can't think what it is now, but it has all the hieroglyphics of the pyramid. Yes, it does have pictures of this device in the pyramids.
 
 [02:18:23] Art Bell:  
-I'll be damned! All right, call him.
+I'll be damned! All right. All right.
 
 [02:18:25] Paul Coulbeck:  
 And instructions built in that language cuneiform of how to go about building this thing, and how to control it, and everything is. This is ancient knowledge that we had, and we've lost it. And they came back together.
