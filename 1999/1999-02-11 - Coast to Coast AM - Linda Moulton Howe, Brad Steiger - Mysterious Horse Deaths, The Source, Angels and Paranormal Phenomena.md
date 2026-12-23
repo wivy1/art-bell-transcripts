@@ -245,7 +245,7 @@ Okay.
 [00:29:03] Art Bell:  
 All right. Take care. All right. There's something I want to talk to you about. By the way, quickly, what is the news? By midday Friday, the Senate should vote on whether our prez stays or goes. It's a foregone-he's going to stay-and he's probably not going to be real happy. They're saying with the House managers that went after him. Well, in politics, what comes around goes around, you know. This one should chill you to the bone. A federal jury found several gun makers liable Thursday in three shootings because of negligent marketing practices. Because of negligent marketing practices, what the hell does that mean? The verdict set a precedent for cities trying to recoup the cost of gun violence. The jury ordered that Stephen Fox, 19, the only survivor in the New York area shootings, be paid $560,000. The defendants were accused of dumping handguns onto the market while making no effort to identify and discipline honest distributors. Oh my my my! What does dumping guns onto the market mean? How does dumping guns onto the market make you responsible for somebody who murders somebody else? This is a very chilling ruling. Very very chilling. So that sums up the news, such as it is. I've got so much for you and so little time to give it to you in today here in the valley. Something.
 
-Do any of you remember the? I'm not sure how to approach this properly with you. Do you remember the show we did with William Thomas on contrails? Well, fortunately, I've scheduled William Thomas to come back next week. And let me tell you why I say fortunately for me. Three separate times today, I'm not sure how to present this to you without really sounding like a crackpot. But that won't surprise a lot of you who probably think I am anyway. So who cares? I'm going to just tell you what I saw, what's usual and what was unusual. Usual here in the Pahrump Valley is for jets at high altitude, you know, to be either headed toward Las Vegas, mainly east-west routes we see here. Occasional north-south, but mostly east-west. Generally, San Francisco-bound flights, for example, will be seen flying from the east over us toward the west, toward San Francisco, cutting to the north and west. That's typical. We can see the path to the south toward Los Angeles. You can see contrails occasionally there. And I've been looking at jets traverse my little valley now for better than a decade. You know they just do it. They come, they go. Today, three separate times, folks, jets, big ones, at altitude. And when I say at altitude, I'm talking about cruising altitude, probably 33,000 feet or better. Three times today, jets came into the Pahrump Valley or above it, I should say, and cut a very tight 360-degree turn, and then kept on trucking in the direction they were headed. Now, there's simply no reason whatsoever for a jet outbound from Las Vegas to go into any sort of pattern, much less a 360 degree turn over the Las Vegas Valley, Pahrump Valley. Now, you could imagine they might do that in Las Vegas where they might get stacked up for traffic or something, but not here. Moreover, these contrails were extremely unusual. They looked like the kind of contrail you would see from a ramjet engine, and by that I mean sort of smoke rings. The contrails formed into O-rings. And then they spread and joined, and formed into a bank of cloudiness. I will call it.
+Do any of you remember the? I'm not sure how to approach this properly with you. Do you remember the show we did with William Thomas on contrails? Well, fortunately, I've scheduled William Thomas to come back next week. And let me tell you why I say fortunately for me. Three separate times today, I'm not sure how to present this to you without really sounding like a crackpot. But that won't surprise a lot of you who probably think I am anyway. So who cares? I want to just tell you what I saw, what's usual and what was unusual. Usual here in the Pahrump Valley is for jets at high altitude, you know, to be either headed toward Las Vegas, mainly east-west routes we see here. Occasional north-south, but mostly east-west. Generally, San Francisco-bound flights, for example, will be seen flying from the east over us toward the west, toward San Francisco, cutting to the north and west. That's typical. We can see the path to the south toward Los Angeles. You can see contrails occasionally there. And I've been looking at jets traverse my little valley now for better than a decade. You know they just do it. They come, they go. Today, three separate times, folks, jets, big ones, at altitude. And when I say at altitude, I'm talking about cruising altitude, probably 33,000 feet or better. Three times today, jets came into the Pahrump Valley or above it, I should say, and cut a very tight 360-degree turn, and then kept on trucking in the direction they were headed. Now, there's simply no reason whatsoever for a jet outbound from Las Vegas to go into any sort of pattern, much less a 360 degree turn over the Las Vegas Valley, Pahrump Valley. Now, you could imagine they might do that in Las Vegas where they might get stacked up for traffic or something, but not here. Moreover, these contrails were extremely unusual. They looked like the kind of contrail you would see from a ramjet engine, and by that I mean sort of smoke rings. The contrails formed into O-rings. And then they spread and joined, and formed into a bank of cloudiness. I will call it.
 
 Now that occurred not once, but three times today. One, two, three times today. I am not given to nasal problems. I've always been pretty clear all my life. I've had several sneezing fits today, and when I say fits, I mean to where for three or four minutes or five minutes, I literally couldn't stop sneezing. Then, in my sleep, I was awakened by a sneezing fit. I mean, it just it went on for five minutes. I'm not subject to respiratory difficulty, never have been all my life, and my wife, who is subject to respiratory difficulty, she has asthma, is having an attack of asthma today. So, you know, I'm not exactly sure how you approach the subject that I'm obviously talking about without sounding like a crackpot. But I'm glad I've got William Thomas coming back on next week. Oh, and one more thing. I went out and took photographs of these very, very, very odd contrails. I took photographs of them, and with any luck at all, we'll have them back tomorrow. They're going to be developed tomorrow, and I'm going to get them up on the web. I want you to see them. For three separate at altitude commercial size aircraft. I didn't say commercial because there's I had no way of knowing. They're too far up. Large aircraft, military or civilian, to come across our valley and literally do a tight 360 degree turn, and then continue on in their direction westward. In this case, north of west towards San Francisco. Is completely bizarre. To see these kind of contrails is completely bizarre.
 
@@ -374,7 +374,7 @@ Well, Heaven's Gate was an intentional pick, because of course of the controvers
 Oh, and that's so unfair.
 
 [00:50:49] Art Bell:  
-I know. You know the only reviews worth reading are those of people who have read books, and even the good reviews. I would discount the four or five star ones. I would discount because the people haven't read the book yet, so they don't know what's in there. It's an incredible book, folks, and you can decide that because you can now get the book. And of course, we will tell you how. But it will discuss a lot of categories that you're going to hear us talk about tonight. I'll tell you how to get the book here in a bit.
+I know. So the only reviews worth reading are those of people who have read books, and even the good reviews. I would discount the four or five star ones. I would discount because the people haven't read the book yet, so they don't know what's in there. It's an incredible book, folks, and you can decide that because you can now get the book. And of course, we will tell you how. But it will discuss a lot of categories that you're going to hear us talk about tonight. I'll tell you how to get the book here in a bit.
 
 [00:51:22] Brad Steiger:  
 You know, I've got to bring up a little bit of synchronicity. Excuse me.
@@ -561,7 +561,7 @@ That's good.
 And I said, "I wouldn't have it any other way."
 
 [01:08:45] Art Bell:  
-I'm so shy about it all. I'm really shy. It's just I don't know. It's I haven't figured out exactly how to handle it yet. I suppose maybe I maybe someday I will. I wrote a little article for the newsletter, for my own newsletter that's entitled "Be Careful What You Wish For." And a lot, a lot of people think that it's really cool to be well known or famous, and they just think about the cool side of it. They never think about the down side of it.
+I'm so shy about it all. I'm really shy. It's just I don't know. It's I haven't figured out exactly how to handle it yet. I suppose maybe I maybe someday I will. I wrote a little article for the newsletter, from my own newsletter that's entitled "Be Careful What You Wish For." And a lot, a lot of people think that it's really cool to be well known or famous, and they just think about the cool side of it. They never think about the down side of it.
 
 [01:09:16] Brad Steiger:  
 Oh, that's true.
@@ -663,7 +663,7 @@ That wreck, that's just-
 That's a "you’re dead" wreck.
 
 [01:14:52] Brad Steiger:  
-Yes, it's and again, like I say, whether and let's accept then as a given in good faith. Will accept it in good faith. I think it's a remarkable photograph.
+Yes, it's and again, like I say, whether and let's accept then as a given in good faith. We'll accept it in good faith. I think it's a remarkable photograph.
 
 [01:15:05] Art Bell:  
 I always accept that something can be faked. Now, when you get a computer photograph, the odds of it being faked unfortunately go up because of the day and age we live in. It's not impossible to fake something on a computer and then have a print or a negative and a print created from that. I'm well aware of that. So we are in very difficult times, but this is a very, very convincing picture.
@@ -675,7 +675,7 @@ Very convincing picture, and as I say, we know angels were there if those people
 Well, the thing is that then there are the stories, the millions of stories that people have of apparent intervention by angels, I guess angels. You know, it's as good a word as any, I suppose.
 
 [01:15:59] Brad Steiger:  
-Good a word as any.
+It's as good a word as any.
 
 [01:16:00] Art Bell:  
 It's as good a word as any, and so you have all these stories, and some rare like this photographic evidence, and it just blew me away. And so I make no warranties about its authenticity. How can I?
@@ -1311,7 +1311,7 @@ There are endless examples in that book of archaeological finds, Brad, that legi
 Oh yes.
 
 [01:55:58] Art Bell:  
-Submitted, and because it doesn't fit in somebody's paradigm, whatever it is, the physical object that proves something is actually put on a shelf where it gathers dust and is never considered because it challenges somebody's cherished little paradigm.
+Submitted, and because it doesn't fit into somebody's paradigm, whatever it is, the physical object that proves something is actually put on a shelf where it gathers dust and is never considered because it challenges somebody's cherished little paradigm.
 
 [01:56:17] Brad Steiger:  
 Exactly, and paradigm is the word. Now, Michael Cremo presented me with a copy of the book. He was kind enough to quote my Mysteries of Time and Space and Worlds Before Our Own and actually give me credit, which I thank him for. But I said in those books exactly the same thing, which we repeat with another theme in The Source.
@@ -2160,7 +2160,7 @@ I definitely feel we have accountability.
 Yes,
 
 [02:51:05] Brad Steiger:  
-And as we were talking earlier, I don't know if you heard that portion, sir, but we were saying that this is part of what's falling away from us: is that so many people had the confidence of our technology, our science, and these are wonderful things. But we felt as though maybe we really were gods, maybe we really were in complete control. And what we're finding out now is, you know, just how puny we are. We have the resources, we have the intellect, we have the spirit if we choose to use it. But accountability has to be a very large part of our responsibility to this planet and to each other.
+And as we were talking earlier, I don't know if you heard that portion, sir, but we were saying that this is part of what's falling away from us: is that so many people have the confidence of our technology, our science, and these are wonderful things. But we felt as though maybe we really were gods, maybe we really were in complete control. And what we're finding out now is, you know, just how puny we are. We have the resources, we have the intellect, we have the spirit if we choose to use it. But accountability has to be a very large part of our responsibility to this planet and to each other.
 
 [02:51:48] Art Bell:  
 You know it's like a race, and I wonder, as we race down this path toward whatever is coming or coming back, whether we spiritually will rise to the occasion or the occasion will run over us, as one would.
@@ -2448,7 +2448,7 @@ Oh, great. Hi, Brad.
 Hi.
 
 [03:09:14] Caller 9 (Bob):  
-I know we got a few minutes left. This is Bob from 790 KABC Radio down in Los Angeles here, and I was wondering your book. The it's interesting title. It seems like you're trying to figure out basically the creation of everything. What you're trying to
+I know we got a few minutes left. This is Bob from 790 KABC Radio down in Los Angeles here, and I was wondering your book. The it's interesting title. It seems like you're trying to figure out basically the creation of everything. What you're trying to do.
 
 [03:09:31] Brad Steiger:  
 Not the creation of everything, of course. We've repeatedly over the years we've done shows together. We keep asking ourselves and questioning if there could not be a single source of all phenomena that manifests itself differently depending upon the receptivity or the level of awareness of the percipient. So we're using source in that sense.

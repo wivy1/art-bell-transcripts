@@ -454,7 +454,7 @@ Well, he basically felt that tomorrow never comes, and the past is dead, and you
 Wow.
 
 [01:13:02] John Hogue:  
-Three hundred and fifty of which are in English, and I have perused through all of them and gathered. What I usually do in my work is I gather anything that's prescient or prophetic, and I put it on a little card. I have a big wall in my flat where where I have it's all cork, and I just pin them all up on the wall, and then I use use my bit of dyslexia in a way that's very helpful, and that is that you can see things vertically and backwards and forwards a lot easier when you're a bit dyslexic.
+Three hundred and fifty of which are in English, and I have perused through all of them and gathered. What I usually do in my work is I gather anything that's prescient or prophetic, and I put it on a little card. I have this big wall in my flat where where I have it's all cork, and I just pin them all up on the wall, and then I use use my bit of dyslexia in a way that's very helpful, and that is that you can see things vertically and backwards and forwards a lot easier when you're a bit dyslexic.
 
 [01:13:36] Art Bell:  
 So, if a large event occurs, you go to the wall.
@@ -638,7 +638,7 @@ It was, yes, it was, it was an awakening, and it was a glimpse of what is possib
 What a shame!
 
 [01:34:56] John Hogue:  
-But it, but it - there are times when through meditation, for the practice of the science of self-observation, I can get detached from my emotions and my feelings and be able to watch them. And in that state, there are times, even in my daily meditation, where I feel the gap of, of that same state is possible, is there?
+But it, but it - there are times when through meditation, through the practice of the science of self-observation, I can get detached from my emotions and my feelings and be able to watch them. And in that state, there are times, even in my daily meditation, where I feel the gap of, of that same state is possible, is there?
 
 And so, I mean, for twenty years now, I've been a practitioner of meditation techniques. Many of them I describe in the narrative for the new book, because there are many prophecies concerning meditation as the next step after superstitious and orthodox religions.
 
@@ -790,7 +790,7 @@ Unless we have a quantum change leap in our technologies, I mean, we could susta
 
 However, the way the trend is going, we are too divided right now, too split, too schizophrenic in our dividing the world into 300 nations, 300 mindsets on God. Three, you know, it goes on and on. This, this is one of the things that will not survive well in the coming century, simply because of the necessity of human survival to drop anything that does not help planned parenting, does not help population control.
 
-I mean, it's going to be a tough time for people in orthodox religions like leaders of orthodox religions like the Pope to hold on to ideas like contraception as being a sin. When the what is screaming all over the world is that too many people blindly being burst into this world without enough resources is a greater sin.
+I mean, it's going to be a tough time for people in orthodox religions like leaders of orthodox religions like the Pope to hold on to ideas like contraception as being a sin. When the what is screaming all over the world is that too many people blindly being birthed into this world without enough resources is a greater sin.
 
 [01:49:36] Art Bell:  
 Well, I could not agree more, and I am afraid that if we're waiting Rome's change of heart and mind on this issue, the world is doomed.
@@ -1096,7 +1096,7 @@ Problem problem with the key first first first about the great king of the Mongo
 Yes,
 
 [02:37:35] John Hogue:  
-I did find out that in the end of the '80s, after Tiananmen Square massacre, the the leaders, the old leaders of China, rehabilitated Genghis Khan in Chinese schoolbooks, put him back in, and made him as a noble model of all that was good in being a tyrant. So in a way, bringing back to life Genghis Khan does not have to mean that actually a reincarnation of Genghis Khan or a Eastern leader, but simply it's already happened. So 1989 would be the begin one end of the window that ends with the other end in 1999.
+I did find out that in the end of the '80s, after Tiananmen Square massacre, the the leaders, the old leaders of China, rehabilitated Genghis Khan in Chinese schoolbooks, put him back in, and made him as a noble model of all that was good in being a tyrant. So in a way, bringing back to life Genghis Khan does not have to mean that actually a reincarnation of Genghis Khan or a Eastern leader, but simply it's already happened. So 1989 would be the beginning, one end of the window that ends with the other end in 1999.
 
 Now, about there's a hopeful clue inside this prophecy, and that is the link is Mars. Now, if you most interpreters of Nostradamus, I would criticize them for not looking at the occult significance of the application of words in his prophecies. The man was a mystic and an occult scientist. You know, Mars is every everything in the occult has two aspects: one negative and one positive.
 
