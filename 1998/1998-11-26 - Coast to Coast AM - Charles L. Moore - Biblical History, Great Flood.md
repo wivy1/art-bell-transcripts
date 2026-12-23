@@ -1327,7 +1327,7 @@ Well, I do know that astronomers have categorized. I believe they claim 10 to 15
 Right.
 
 [01:24:21] Art Bell:  
-24 hours ago, and that something came very close that we had no idea was out there, and we find out about it two days later. Now, does that give me a lot of hope?
+24 hours ago. And then something came very close that we had no idea was out there, and we find out about it two days later. Now, does that give me a lot of hope?
 
 [01:24:31] Charles L. Moore:  
 Well-
@@ -1468,7 +1468,7 @@ Hi, Art. Thanks for taking my call.
 Sure.
 
 [01:29:45] Caller 9:  
-And you're great to the world community, and I'd like to ask your guest first. I'm calling from Los Angeles, California. I would like to ask your guest if possibly he might think that... I'm 34. I've been doing a lot of reading and really interested in alien abductions since I was 17.
+And you're great to the world community, and I'd like to ask your guest first. I'm calling from Los Angeles, California. I would like to ask your guest if possibly he might think that I've been doing a lot of- I'm 34. I've been doing a lot of reading and really interested in alien abductions since I was 17.
 
 [01:30:06] Art Bell:  
 Huh.
@@ -2369,7 +2369,7 @@ Okay. The first one is a small observation. I wonder if this potential impact ma
 That's what they're saying. They're going to shut down the Hubble for two years of maintenance. I thought, though, the more interesting consideration was the hurried, red-tape-slashing observatory that the Vatican got up on Mount Graham in Arizona.
 
 [02:30:49] Caller 17:  
-Now the second and possibly more intriguing observation I have is: say we do have a mass extinction event in June, or as Nostradamus said in July, where does that leave the Antichrist? I mean, it would seem to me that world destruction would leave the Antichrist with his finger in an uncomfortable place. He's been promised world domination, the years of control and everything, and suddenly they're not following the demonic script. You understand what I mean?
+Now the second and possibly more intriguing observation I have is: say we do have a mass extinction event in June, or as Nostradamus said in July, where does that leave the Antichrist? I mean, it would seem to me that world destruction would leave the Antichrist with his finger in an uncomfortable place. He's been promised world domination, the years of control and everything, and suddenly they're not following the demonic script. Do you understand what I mean?
 
 [02:31:20] Charles L. Moore:  
 Yes.
@@ -2726,7 +2726,7 @@ Right. He basically sums it all up as you know, from the New Guinean ritual to S
 Yeah.
 
 [02:47:41] Caller 21:  
-So you know, though we have most societies saying, well, this is the new age thing, and this is the hidden stuff you should stay away from. This is how they try to suck you in, blah blah blah. Why does the church and a state seem so defensive and ridiculing? I mean, what's your opinion?
+So you know, though we have most societies saying, well, this is the new age thing, and this is the hidden stuff you should stay away from. This is how they try to suck you in, blah blah blah. Why does the church and a state seem so defensive and ridiculing? I mean, what's your opinion on that?
 
 [02:47:59] Charles L. Moore:  
 Well, my opinion is on that, that the church has been corrupted by imperialism.
@@ -2894,7 +2894,7 @@ And I understand you're coming up here. You mentioned that last night.
 I am going to do a segment of Millennium, in which I'm going to get to play myself, which I think is going to be fun. And they do their taping there in your fair city, and it is a fair city. God, it's a beautiful city.
 
 [03:02:34] Caller 23 (Wayne):  
-Thank you. Well, if I can be of any service to you when you're here, be glad to help out. So, in, you know, picking up the airport, whatever.
+Thank you. Well, if I can be of any service to you when you're here, I'd be glad to help out. So, in, you know, picking up the airport, whatever.
 
 [03:02:44] Art Bell:  
 Okay, I appreciate the offer. Thank you.
