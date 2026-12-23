@@ -1473,7 +1473,7 @@ It is, and we are discussing a remarkable, remarkable archaeological find in the
 [02:32:27] Robert Ghost Wolf:  
 Yes, I was. I was. I was like, okay. It just goes to show that you never keep learning. You never stop learning. You just keep learning, and you know when I find these things and these sites and I go there, it's like what happens to me is I start to realize that like it's time for petty squabbles and separatism and arguments over things, resources, material. It's like it's time to realize that we are really moving forward into something where the only thing that matters is the soul. So what does it matter? You know, we're going to find things like this in Tibet. We're going to find things like this in South America. We're going to find things like this in Africa. We are starting to find, and people are starting to come out and present this because of the way the world's shrinking with internet and web, and you don't have to wait for Charlton Heston to produce a movie. You can just put it up like we're trying to do tonight, right? And I just think I know that this is going to shock some people. It's going to anger some people. It's going to excite other people. But I just think it's incredible that we're now evidencing what prior to this was just story and myth.
 
-[02:33:47] Art Bell:  
+[02:33:45] Art Bell:  
 All right, back to the lines. First-time caller line. You're on the air with Robert Ghost Wolf. Hi, hi. Where are you, sir?
 
 [02:33:52] Caller 14:  
