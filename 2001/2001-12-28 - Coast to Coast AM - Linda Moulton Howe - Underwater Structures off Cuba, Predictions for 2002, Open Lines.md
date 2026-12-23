@@ -2470,7 +2470,7 @@ Yeah, yeah, but it's at a time that you're going to be taking, like planning a t
 How does all this come to you?
 
 [02:16:27] Caller 27 (Isabel):  
-I
+I ask.
 
 [02:16:30] Art Bell:  
 Good answer. All right, thank you.
