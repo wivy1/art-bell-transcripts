@@ -854,7 +854,7 @@ And it's a continuing disaster. It sounds like your typical call.
 Yeah.
 
 [00:57:41] Art Bell:  
-And I talked to, for example, Dr. Evelyn Paglini. You may have heard her on the radio. I don't know. Yes, that's right. And she said, in many cases like this, people have had curses put on them.
+And I talked to, for example, Dr. Evelyn Paglini. You may have heard her on the radio. Yeah, okay. Yes, that's right. And she said, in many cases like this, people have had curses put on them.
 
 [00:57:58] Diana Burney:  
 Yes.

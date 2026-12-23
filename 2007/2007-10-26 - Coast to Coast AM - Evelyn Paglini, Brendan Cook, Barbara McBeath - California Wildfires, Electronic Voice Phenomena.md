@@ -1253,7 +1253,7 @@ There was times where we did. We don't so much do it anymore, especially now tha
 And you know,
 
 [01:18:38] Brendan Cook:  
-We had to take that out. But no, we don't do it so much anymore.
+We had to take that out. But now we don't do it so much anymore.
 
 [01:18:42] Art Bell:  
 All right. Well, we're leaving the mausoleum, and when we return, we're going to go to a deer lodge for a while. Lots of very interesting voices. These are voices, if you will, from the other side, life after death. You answer the question for us. The Ghost Investigators Society are my guests. They do recordings of voices from the other side, and we're going to pick up the pace. And you're going to hear a lot more this hour and next. So if you'll just stay right where you are, perhaps we'll prove something to you in a moment. All right, it's on to Deer Lodge now, and I suppose we have a lot ahead of us, so we better pick up the pace a little bit. Make of these what you will, folks, but there's a lot of integrity that has gone into the work to get them, to process them, to present them to you as they are, and you make of them what they will. And I'm very curious what you do make of them. All right, you two on to the Deer Lodge.

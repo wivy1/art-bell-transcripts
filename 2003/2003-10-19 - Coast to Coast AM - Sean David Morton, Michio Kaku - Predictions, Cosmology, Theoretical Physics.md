@@ -974,7 +974,7 @@ Well, yes, but how many godlike renegades does one need? I mean, it could be awf
 Yeah, well, there's always a possibility of aberration. There's always a possibility of malevolence sneaking in there, and there's always a possibility of a throwback, a throwback to a more primitive state, whereby we are more rapacious and more aggressive and selfish.
 
 [01:35:29] Art Bell:  
-You mean, like a year like this one, right?
+I mean, like a year like this one, right?
 
 [01:35:31] Michio Kaku:  
 So there is always that possibility. So when we encounter a Type Three civilization, that is a civilization that could actually reach us. You know, smaller civilizations don't have the energy to actually reach us on the planet Earth. These civilizations are too far away, but a Type Three would have the capability to reach us. By the time they attain that capability, I would expect that they have had plenty of time to work out internal differences. Now my only fear is that if we do encounter one of these advanced civilizations, they may not think too highly of us. You know, they may, in their own wisdom, treat other types of civilizations with dignity, but we may be like ants to them. In which case, we may you know not benefit from their technology simply because we're too small. We're not even on their radar screen.

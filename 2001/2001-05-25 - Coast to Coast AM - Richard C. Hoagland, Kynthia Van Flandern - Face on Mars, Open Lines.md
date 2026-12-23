@@ -53,7 +53,7 @@ Yes.
 Ten years ago I said this thing was a puddy tat.
 
 [00:10:46] Art Bell:  
-You did say that at the UN, did you?
+You did say that at the UN, didn't you?
 
 [00:10:47] Richard C. Hoagland:  
 On the right hand side, in front of about 200 people in two packed auditoriums during a grueling multi-afternoon session, I laid out. You know, it's available on the UN video that we offer at the Enterprise Mission. I laid out the model that, unlike everybody else who had been looking at this since DiPietro and Molenaar started looking back in the late '70s, where everyone assumed that this would be a symmetrical statue. That if we only got good pictures of the other side, it would look like Paul Newman or Marilyn Monroe or you know.

@@ -743,7 +743,7 @@ And I was basically told that there was an airplane accident there. An airplane 
 And you told them it was your property.
 
 [00:31:31] Mel Waters:  
-Oh yeah, yes. In fact, I think they knew it was my property. I mean, there was, you know, there was no, you know, I mean, it was, you know, I let them know, "This is my property." So well you know we're going to have to you know we have to deal with the situation. Well, I didn't see any smoke. I didn't see any evidence of a plane crash or anything. But they were not going to let me onto my property.
+Oh yeah, yes. In fact, I think they knew it was my property. I mean, there was, you know, there was no, you know, I mean, it was, you know, I told them, "No, this is my property." So well you know we're going to have to you know we have to deal with the situation. Well, I didn't see any smoke. I didn't see any evidence of a plane crash or anything. But they were not going to let me onto my property.
 
 [00:31:51] Art Bell:  
 Yeah.

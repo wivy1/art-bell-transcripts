@@ -172,7 +172,7 @@ You do?
 Yes, I do.
 
 [00:12:45] Art Bell:  
-All right. Well, you'll never get to working for one of the wire services, but fine.
+All right. Well, you'll never get to work for one of the wire services, but fine.
 
 [00:12:50] Caller 3 (Dave):  
 I hear it in your voice, man. I think sometime during the year-I don't know how it's going to come about-but I think you, Mister Bell, you're going to come back full time on the air. I don't know if how it's going to be, but I-I hear it in your voice, and I know. I feel it that you're going to be somehow, some way, come back full time.

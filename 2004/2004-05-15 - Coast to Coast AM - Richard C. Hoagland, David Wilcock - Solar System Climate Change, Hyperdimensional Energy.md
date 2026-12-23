@@ -1706,7 +1706,7 @@ Well, you get the hell out of the way. You can't do anything about it.
 Yes. Well, the archaeological side of it, I'm afraid, is on the side of this occurring.
 
 [02:23:10] Richard C. Hoagland:  
-But it doesn't say that you have to keep repeating the sins of the fathers. Maybe we can be smarter this time around. Maybe we can, you know, get enough people to take us seriously. And the cool part, Art, the part that David and I are 100% agreement on, is that we don't have to invent anything, because we know from data that's leaked out in a variety of ways, and that piece of video that I, you know, gave to you, we know the black ops boys have all the necessary technology to at least begin to tackle the problem, if they are of a mind to, and it's up to us to make them of a mind to.
+But it doesn't say we have to keep repeating the sins of the fathers. Maybe we can be smarter this time around. Maybe we can, you know, get enough people to take us seriously. And the cool part, Art, the part that David and I are 100% agreement on, is that we don't have to invent anything, because we know from data that's leaked out in a variety of ways, and that piece of video that I, you know, gave to you, we know the black ops boys have all the necessary technology to at least begin to tackle the problem, if they are of a mind to, and it's up to us to make them of a mind to.
 
 [02:23:47] Art Bell:  
 David, do you agree with all of that for the most part, or if you disagree, where?

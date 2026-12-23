@@ -476,7 +476,7 @@ Yeah, it really is. I mean, I even keep my time on the same time. Like me and my
 Liars. Maybe state by state, we should begin switching, whether they like it or not. That's how we do it. See, at the grassroots level, we get our state legislatures say, Washington, take your time, and you know, whatever. In other words, Nevada. We could join Arizona very quickly. We're, you know, neighbors. Why not?
 
 [00:36:06] Caller 11 (Steve):  
-Yeah, especially in the southern state, because I mean, you know, when it stays light so doggone long, it makes it hotter in the evening time, and it doesn't save energy because it makes people have to run air conditioning longer because it doesn't. The sun doesn't set as early when people come home from work, so it makes it use up more electricity.
+Yeah, especially in the southern states, because I mean, you know, when it stays light so doggone long, it makes it hotter in the evening time, and it doesn't save energy because it makes people have to run air conditioning longer because it doesn't. The sun doesn't set as early when people come home from work, so it makes it use up more electricity.
 
 [00:36:23] Art Bell:  
 Well said, sir. Thank you very much. So, in the name of energy and conservation and the oil we're running out of, for God's sake, stop this foolishness. Even if we had all the oil in the world, I'd be saying that. This is insanity, and there's not one person out there who can give me one logical, good reason why we should continue to do this. It's stupid. First time caller line. You're on the air. Hello.

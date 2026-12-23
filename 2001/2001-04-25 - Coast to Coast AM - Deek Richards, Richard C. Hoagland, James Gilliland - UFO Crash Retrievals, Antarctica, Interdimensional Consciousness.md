@@ -3197,7 +3197,7 @@ So again, you've got to be able to reproduce with a lot of bass. You've got to h
 A lot of this needs more analysis, and it's brand new. I mean, the March 10th landing is very new, and we have shipped it out to certain people, and a couple of them I don't want to mention their name because, you know, until we get the evidence back, because it might change the outcome.
 
 [02:40:06] Art Bell:  
-All right, yeah, we're going to want to do that. First-time caller line, you're on the air with James Gilliland. Hi.
+All right, yeah, we don't want to do that. First-time caller line, you're on the air with James Gilliland. Hi.
 
 [02:40:12] Caller 6 (Tim):  
 Hi, James. This is Tim from Longmont. I'm wondering, do these beings believe in a higher power?
