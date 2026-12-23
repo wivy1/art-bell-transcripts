@@ -1828,10 +1828,10 @@ Well, they've got a magnetic generator right now that they're bringing out. I th
 [02:29:59] Art Bell:  
 Yeah. Oh, okay. Caller, hold on. I'm sure you've seen the ads, Don. Yeah. Haven't you?
 
-[02:29:59] Donald Wulfinghoff:  
+[02:30:06] Donald Wulfinghoff:  
 No.
 
-[02:29:59] Art Bell:  
+[02:30:07] Art Bell:  
 Well, really, you haven't. They've got these ads out saying that you invest. How much is it, caller?
 
 [02:30:13] Caller 13:  
