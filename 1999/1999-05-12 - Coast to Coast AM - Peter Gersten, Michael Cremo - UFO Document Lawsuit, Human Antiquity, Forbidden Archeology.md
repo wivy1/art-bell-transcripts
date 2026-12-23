@@ -907,7 +907,7 @@ So, maybe they'd be digging. Say, in one report, okay, they're 1,000 feet inside
 Humans, human skeletons?
 
 [01:21:31] Michael Cremo:  
-Yeah, not ape men, but human. Yeah. And these were all reported to the scientific world by a professional scientist who was the state geologist of California at the time, a Dr. J.D. Whitney.
+Yeah, not ape men, but human. Yeah. And these were all reported to the scientific world by a professional scientist. He was the state geologist of California at the time, a Dr. J.D. Whitney.
 
 [01:21:44] Art Bell:  
 Yes.

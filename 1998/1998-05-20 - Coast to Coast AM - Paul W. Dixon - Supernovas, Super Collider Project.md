@@ -1424,7 +1424,7 @@ No, I haven't. I'm dying to see it.
 It's on the Comedy Channel. It's very irrelevant. It's.
 
 [02:14:15] Caller 17 (Dennis):  
-I've heard of it, and I've heard you speak of it.
+Heard of it, and I've heard you speak.
 
 [02:14:18] Art Bell:  
 Irreverent, he's very irreverent, and I'm wearing a T-shirt right now. It says The Many Deaths of Kenny, and they always kill Kenny in the show.

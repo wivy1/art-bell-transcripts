@@ -695,7 +695,7 @@ No, no, they vary. It all depends on the individual. I've been out for three hou
 How do you measure time?
 
 [00:55:00] Albert Taylor:  
-Well, I know what time I went to bed, and as soon as I return, it's not like I return and my body's sleeping. I return, reconnect, and sit up and look back at the clock. So, and that's what I documented in my book. Because the thing about this whole experience, Art, is that people asked me about proving it, but you know what? I think the best proof is having the individual like yourself have the experience.
+Well, I know what time I went to bed, and as soon as I return, it's not like I return and my body's sleeping. I return, reconnect, and sit up and look back at the clock. So, and that's what I documented in my book. Because the thing about this whole experience, Art, is that people ask me about proving it, but you know what? I think the best proof is having the individual like yourself have the experience.
 
 [00:55:25] Art Bell:  
 That's it. Oh, there! Look, there's no question about my experience. Hold on, Al. We're at the bottom of the hour. Oh, but yes, I absolutely had it. Never before. I wonder if ever again.

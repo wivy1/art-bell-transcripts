@@ -265,7 +265,7 @@ Yep.
 I bet they are. What did you tell NASA?
 
 [00:32:46] Arvol Looking Horse:  
-According, we just related the prophecies, and you know it goes back to that. For myself, I refer back to the World Peace and Prayer Day, but that other nations, they made statements, but now going back to similar things that I've been saying, like going back to respecting Mother Earth and prayers. Yeah, it's get the people and our children to be aware of what's happening globally.
+According, we just related the prophecies, and you know it goes back to that. For myself, I refer back to the World Peace and Prayer Day, but that other nations, they make statements, but now going back to similar things that I've been saying, like going back to respecting Mother Earth and prayers. Yeah, it's get the people and our children to be aware of what's happening globally.
 
 [00:33:25] Art Bell:  
 It's actually very nice to hear that NASA has at least some understanding or sensitivity to the fact that they may not have all of the answers. They certainly have some of the evidence, but they don't have all of the answers. And your people believe, and I believe that you are right, that we are connected and always will be connected to the earth we live on. We are actually part of that earth, aren't we?

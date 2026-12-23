@@ -933,7 +933,7 @@ Well, firstly, it definitely- The longer we stay in this area of research, the m
 So you still remain with a healthy bit of skepticism?
 
 [01:34:59] Colm Kelleher:  
-Oh, definitely, yeah. I believe that we need to be skeptical, but not to the point of debunking what people do.
+Oh, definitely, yeah. I believe that we need to be skeptical, but not to the point of debunking what people say.
 
 [01:35:08] Art Bell:  
 No, no, no, no, no.
