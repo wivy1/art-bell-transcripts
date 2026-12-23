@@ -720,7 +720,13 @@ Hi, Art. This is Eric from Tulsa.
 Hi, Eric. KQLL. KQLL.
 
 [00:51:52] Caller 5 (Eric):  
-Yeah. Thank you. I have three quick points I want to make.
+Yeah.
+
+[00:51:56] Art Bell:  
+Thank you.
+
+[00:51:57] Caller 5 (Eric):  
+I have three quick points I want to make.
 
 [00:52:00] Art Bell:  
 Sure.
@@ -4616,7 +4622,7 @@ Right. I don't. I don't get how they can.
 So you know where that song says, "This land is your land." Not all of it. Right. So anyway, I appreciate your skeptical call.
 
 [03:13:35] Caller 31:  
-Oh, no problem. I love your show. Keep it up.
+Oh, no problem. And I love your show. Keep it up.
 
 [03:13:37] Art Bell:  
 Thank you. Take care.
@@ -4751,4 +4757,4 @@ And power.
 Huh? And power. Yeah. And it comes through the socket.
 
 [03:16:38] Art Bell:  
-Yeah, power. That's right, power to the people. All right, see you later. Okay, that'll do it. Linda Moulton Howe, hour one tomorrow night. After that, I don't have the slightest idea. So, y'all take care now. From the high desert, where we hope it won't shake anymore. Good night.
+Yeah, power. That's right, power to the people. All right, see you later. Okay, that'll do it. Linda Moulton Howe in hour one tomorrow night. After that, I don't have the slightest idea. So, y'all take care now. From the high desert, where we hope it won't shake anymore. Good night.

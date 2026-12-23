@@ -258,7 +258,13 @@ I bid you, whatever time of day it is, wherever you happen to be. Hi, Dean Radin
 Thanks, Art. It's always good to be on your show.
 
 [00:43:36] Art Bell:  
-Well, it's been a while, and a lot of water under the bridge since we last spoke, Dean. I have so many questions for you. Go ahead. Okay, Dean. Can you give us and the audience a little bit of a sort of a 101 on what was going on at Princeton? The - I presume the experiment is still going on. I think it's on the web. People can actually log on and see the little eggs chirping away. That experiment is still underway, correct?
+Well, it's been a while, and a lot of water under the bridge since we last spoke, Dean. I have so many questions for you.
+
+[00:43:46] Dean Radin:  
+Go ahead.
+
+[00:43:47] Art Bell:  
+Okay, Dean. Can you give us and the audience a little bit of a sort of a 101 on what was going on at Princeton? The - I presume the experiment is still going on. I think it's on the web. People can actually log on and see the little eggs chirping away. That experiment is still underway, correct?
 
 [00:44:07] Dean Radin:  
 It's still going. Yes. Yeah, you're talking about the Global Consciousness Project,
