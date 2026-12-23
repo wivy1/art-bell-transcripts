@@ -806,7 +806,7 @@ Yeah, well, that's not a bad question. You know, who wouldn't ask that? You know
 Yes,
 
 [01:03:12] Hal Lindsey:  
-And I believe that if this is all true, and I believe it to be true, then there can't be many ways to God because it's not based on good deeds or feelings or anything else. God says, and I say, God. This is what the Bible says, and I believe it is from God. God says that man will never be acceptable to Him on the basis of these good deeds, no matter how sincere he is, but only on the basis of the provision of pardon that He Himself purchased for us by His own death.
+And I believe that if this is all true, and I believe it to be true, then there can't be many ways to God because it's not based on good deeds or feelings or anything else. God says, and I say, God. This is what the Bible says, and I believe it is from God. God says that man will never be acceptable to Him on the basis of his good deeds, no matter how sincere he is, but only on the basis of the provision of pardon that He Himself purchased for us by His own death.
 
 [01:03:54] Art Bell:  
 But that leaves so many people out who don't believe that. Well, even the majority of the world's population, it leaves them out.
@@ -1388,7 +1388,7 @@ It's a lot of writing.
 Yeah, I haven't had time to do justice to anything like that.
 
 [01:40:33] Art Bell:  
-All right. One thing that Father Malachi Martin and others have spoken of is three days of darkness. You know anything about that?
+All right. One thing that Father Malachi Martin and others have spoken of is three days of darkness. Do you know anything about that?
 
 [01:40:45] Hal Lindsey:  
 No, I don't.
@@ -1469,7 +1469,7 @@ And when they cease to be as a majority honest and honorable, that Constitution 
 That's absolutely correct. It's like law enforcement. Law enforcement depends on the great majority of the people being law abiding. And if even
 
 [01:44:31] Hal Lindsey:  
-Because it's a thin blue line,
+Because it's a thin blue line out there.
 
 [01:44:33] Art Bell:  
 You bet it is. And if even a small percentage of the people stopped becoming law abiding, we wouldn't have anywhere near enough police.
@@ -1607,7 +1607,7 @@ And I was wondering if what Mr. Lindsey thought on this.
 All right. Let's take cloning first. We are entering a really interesting time, where it's going to be possible. For example, they're about to do it now, where they would take a woman's unfertilized egg and fertilize it with her own genetic code, and implant it, and you would end up with a perfect replica of that woman. What are we doing here? I mean, we're really edging toward the creative force ourselves, aren't we?
 
 [01:51:25] Hal Lindsey:  
-Well, I think we're getting into an area that that we were never supposed to get into. You know, I still remember about oh, it's been almost 25 years ago. I heard a great Christian theologian named Doctor Francis Schaeffer talking about the fact that scientists used to they used to ask the question, "Can it be done?"
+Well, I think we're getting into an area that that we were never supposed to get into. You know, I still remember about oh, it's been almost 25 years ago. I heard a great Christian theologian named Doctor Francis Schaeffer talking about the fact that scientists used to think, they used to ask the question, "Can it be done?"
 
 [01:51:53] Art Bell:  
 Right,
@@ -1898,7 +1898,7 @@ Not in every case. Well, then how do you rationalize or you know throw the negat
 I've heard of another, and I believe in that case they were probably genuinely seeing the truth, because that's what there are some indications will happen.
 
 [02:08:44] Art Bell:  
-I want just one other quick item. Going back to Father Martin, I think of Father Martin who frequently now he had a stroke, you know, and he's recovering, and he is recovering, by the way. For those of you who want to know.
+I want just one other quick item. Going back to Father Martin, I think of Father Martin so frequently now. He had a stroke, you know, and he's recovering, and he is recovering, by the way. For those of you who want to know.
 
 [02:08:56] Hal Lindsey:  
 I wish the very best to him. I'm sorry to hear he had a stroke.
@@ -2435,7 +2435,7 @@ I don't think so.
 Oh,
 
 [02:33:19] Caller 14:  
-You should read what this guy is saying. That asteroid that they said was going to hit the Earth, he's saying it's definitely going to hit. I believe it's October 16th at 1:30 p.m. in the year 2039. He says that the space missions are all designed to develop a way to extend man's life, but only for the elite people. He's got a lot of weird stuff. That's why I was wondering if either one of you were familiar with it.
+You should read what this guy is saying. That asteroid that they said was going to hit the Earth, he's saying it's definitely going to hit. I believe it's October 16th at 1:30 p.m. in the year 2039. He says that the space missions are all designed to develop a way to extend man's life, but only for the elite people. He's got a lot of weird stuff. That's why I was wondering if either one of you were familiar with him.
 
 [02:33:58] Art Bell:  
 No, well, no, but it doesn't matter. I am familiar with many prophets, modern-day New Age prophets, who are saying that the Earth will be struck by a large, a rock, an asteroid, a bolide, whatever you want to call it. We will be hit, and indeed, Hal, you mentioned earlier, Hollywood is knocking them out one after another, disaster movies one after another.
@@ -2609,7 +2609,7 @@ That's terrific.
 Here's an interesting little fax for you. Art, Please ask Hal the following. Speak. Get this. Speaking as one of the damned, and I say that only because I've looked very hard for God and I cannot bring myself, for all of my desire to believe in Jesus or the God of the Bible, what are people like me looking forward to? Hell, damnation. I believe myself to be a good person, and I believe in God. I just can't buy into a God that plans on destroying the majority of all the people on the planet, both past and present and future. Just like to know ahead of time, so I can crack open a six-pack, smoke a joint, clip my toenails, and watch reruns of MASH until damnation. So I can die happily. John. What do you say to someone like that?
 
 [02:41:55] Hal Lindsey:  
-That's a very sad fax. But you know, I just say to John that I think we're going to be surprised how many people will be with God, but he obviously has a concern about where he is, and if he really desires to know Jesus and whether he's true or not, then I believe he'll find him.
+That's a very sad fax. But you know, I'll just say to John that I think we're going to be surprised how many people will be with God, but he obviously has a concern about where he is, and if he really desires to know Jesus and whether he's true or not, then I believe he'll find him.
 
 [02:42:30] Art Bell:  
 One more,
@@ -2708,10 +2708,10 @@ Hello, Larry.
 I have a question for you. You were talking about the Jesus coming back to Earth or coming back to within the next whenever. Let's say that the Antichrist was here. How would the Antichrist know that he was the Antichrist? And wouldn't they both have to be here at the same time? And if so, when was this thousand years that the Antichrist was supposed to reign?
 
 [02:47:22] Hal Lindsey:  
-Well, the Antichrist is not supposed to reign for a thousand years. It's Jesus who's supposed to reign for a thousand.
+Well, the Antichrist is not supposed to reign for a thousand years. It's Jesus who's supposed to reign for a thousand years.
 
 [02:47:29] Art Bell:  
-Thousand years of peace, right?
+A thousand years of peace, right?
 
 [02:47:31] Hal Lindsey:  
 Right. But how will the Antichrist know he's the Antichrist?
@@ -3005,7 +3005,7 @@ I've been an Art Bell listener for about six years now, and I think I've been li
 Wow, the Park of the Pines-I haven't heard that in a long time.
 
 [03:02:11] Caller 19 (Wayne):  
-Yeah, so I've got a fairly good feel for both of you gentlemen and where you're coming from. We have a strange paradox. It seems like most people you talk to seriously really do want to go to heaven, but nobody I know wants to die to get there. A more serious note, though, I do have two questions. One, one would be what must one do to gain eternal life or salvation? And secondly, Art Bell opens up an Antichrist line every once in a while, and there's no shortage of callers in America.
+Yeah, so I've got a fairly good feel for both of you gentlemen and where you're coming from. We have a strange paradox. It seems like most people you talk to seriously really do want to go to heaven, but nobody I know wants to die to get there. On a more serious note, though, I do have two questions. One, one would be what must one do to gain eternal life or salvation? And secondly, Art Bell opens up an Antichrist line every once in a while, and there's no shortage of callers in America.
 
 [03:02:49] Art Bell:  
 Boy, that's the truth.
