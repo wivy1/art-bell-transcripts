@@ -569,7 +569,7 @@ Lovers of the paranormal. This is what really didn't make me sit down. Well, oka
 All right. Well, let me give you what would be the worst possible scenario. All right. We have pressured them politically into doing what they're about to do. You acknowledge that. I think we all know it's true. With our gazillions of faxes and emails, and now they're really doing it. I mean, they've given us the three dates, and they're really going to do it. Here's what I see possibly happening. You said they turn the spacecraft around, right? Well, they have to turn it from side to side.
 
 [01:09:14] Richard C. Hoagland:  
-Yeah. If when they pass to the left of the objects they want to photograph, they got to roll it to the right so the camera points down toward the left, right? Versa.
+Yeah. If when they pass to the left of the objects they want to photograph, they got to roll it to the right so the camera points down toward the left, and vice versa.
 
 [01:09:21] Art Bell:  
 And this is done fairly low in the Martian atmosphere, right?
