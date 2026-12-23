@@ -483,7 +483,7 @@ What if there were only three planes?
 Well, what if a lot of things? But but here's something we can we can do. It's a hard search. I mean, I know we will come up with the photographs. I trust we will because I do believe that a plane did indeed impact the Pentagon. I just thought it is a challenging question because my brief look didn't yield anything at all, and my memory of seeing the early photographs also didn't yield anything in that category. And I sort of vaguely wondered about it at the time, but those things you just let go unless you're forced to think about it. That's what this email did from the high desert. I'm Art Bell. Coming up, Seth Shostak from Arecibo in Puerto Rico.
 
 [00:44:49] Art Bell:  
-In a moment, we're going all the way to Puerto Rico and Dr. Seth Shostak, who is the director of SETI, Search for Extraterrestrial Intelligence, it should be very interesting. Matter of fact, we're going to dial him up directly because I want you to hear the intro you get when you call Arecibo. We'll do that here in a moment. Stay right where you are.
+In a moment, we're going all the way to Puerto Rico and Dr. Seth Shostak, who is the director of SETI, Search for Extraterrestrial Intelligence, it should be very interesting. Matter of fact, we're going to dial them up directly because I want you to hear the intro you get when you call Arecibo. We'll do that here in a moment. Stay right where you are.
 
 [00:47:42] Art Bell:  
 All right, this should be kind of cool. We are now going to call. As I speak, we're going to call Arecibo. I think. So, I wanted you to hear this. Let's see. Let's do this and bring this
