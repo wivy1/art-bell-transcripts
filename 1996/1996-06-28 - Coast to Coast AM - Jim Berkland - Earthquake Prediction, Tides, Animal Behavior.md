@@ -1863,10 +1863,10 @@ In Saint Joe, Missouri,
 In near New Madrid, in Missouri.
 
 [02:02:57] Caller 11 (Brad):  
-Yeah, it
+Yeah.
 
 [02:02:57] Jim Berkland:  
-Was in September, and they said, "Boy, we're getting close to the December critical date, and maybe he's right." Now, Iben Browning was also looking at tides from the sun and moon, but he went way overboard on the data because he was calling for a particular place to have this almost unprecedented earthquake a year in advance, and you can't. There's no way you can logically do that. You don't know if that area is susceptible to a big, big earthquake, especially at the time that you've selected a year in advance.
+It was in September, and they said, "Boy, we're getting close to the December critical date, and maybe he's right." Now, Iben Browning was also looking at tides from the sun and moon, but he went way overboard on the data because he was calling for a particular place to have this almost unprecedented earthquake a year in advance, and you can't. There's no way you can logically do that. You don't know if that area is susceptible to a big, big earthquake, especially at the time that you've selected a year in advance.
 
 [02:03:27] Art Bell:  
 So that was a big, big miss, is what it was.
@@ -2486,13 +2486,13 @@ I thought we lost you. No,
 No.
 
 [02:40:23] Art Bell:  
-Maybe a shaker. I
+Maybe a shaker.
 
 [02:40:24] Jim Berkland:  
-Hope
+I hope so.
 
 [02:40:25] Art Bell:  
-So. No, now don't. You're not supposed to say that.
+No, now don't. You're not supposed to say that.
 
 [02:40:28] Jim Berkland:  
 The little ones, Joe. I love them.
@@ -2516,10 +2516,10 @@ Sure. Where are you?
 I am Minneapolis.
 
 [02:41:04] Art Bell:  
-Minneapolis. Oh boy. I
+Minneapolis. Oh boy.
 
 [02:41:07] Caller 16:  
-Enjoy your program very much, but I do work daily, so I don't get to watch listen to very often. What I was concerned about was I'm flying into to San Jose Sunday for trial for on Monday.
+I enjoy your program very much, but I do work daily, so I don't get to watch listen to very often. What I was concerned about was I'm flying into to San Jose Sunday for trial for on Monday.
 
 [02:41:21] Art Bell:  
 Or you can sure pick your times.

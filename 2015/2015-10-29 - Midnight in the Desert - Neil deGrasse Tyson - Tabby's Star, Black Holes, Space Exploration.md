@@ -41,7 +41,7 @@ Well, just to be clear, I got implicated. Going back now, fifteen, sixteen years
 [00:09:15] Art Bell:  
 Really, third graders?
 
-[00:09:16] Art Bell:  
+[00:09:16] Neil deGrasse Tyson:  
 Yes, indeed.
 
 [00:09:18] Art Bell:  
