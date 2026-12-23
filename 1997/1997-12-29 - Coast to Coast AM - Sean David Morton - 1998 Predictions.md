@@ -554,7 +554,13 @@ I don't know. I don't think I would.
 I see. Really?
 
 [00:33:45] Caller 7:  
-Well, it's a lot of money. Yeah, that is a lot of money, especially as a college student.
+Well.
+
+[00:33:46] Art Bell:  
+It's a lot of money.
+
+[00:33:47] Caller 7:  
+Yeah, that is a lot of money, especially as a college student.
 
 [00:33:50] Art Bell:  
 Let's push it up a little bit and call it an even million.
