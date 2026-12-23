@@ -1047,7 +1047,7 @@ And he added just an awful lot of information from massive research that really 
 I know the name, yes.
 
 [01:44:25] Richard Kieninger:  
-And he wrote a lot of things, but there's quite a bit about the Great Pyramid at Giza in The Ultimate Frontier, and that spurred him along and to further information that he managed to gather. So, yeah, I've certainly been exposed to Einstein's letter, and yes, certain kinds of scientific minds will give credence to certain things if there's enough points that just make sense. And of course, that depends upon evidence that has been gathered too.
+And he wrote a lot of things, but there's quite a bit about the Great Pyramid at Giza in The Ultimate Frontier, and that spurred him along and to further information that he managed to gather. So, yeah, I've certainly been exposed to Einstein's letter, and I guess certain kinds of scientific minds will give credence to certain things if there's enough points that just make sense. And of course, that depends upon evidence that has been gathered too.
 
 [01:45:03] Art Bell:  
 All right, then let me throw a little bit of dissent at you, all right?
