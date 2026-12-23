@@ -443,7 +443,10 @@ You take care. Soul, huh? First time caller line. You're on the air. Hi.
 Hi, Art. This is Morgan from Seattle.
 
 [00:31:02] Art Bell:  
-Morgan. Yo.
+Morgan.
+
+[00:31:03] Caller 6 (Morgan):  
+Yo.
 
 [00:31:04] Caller 6 (Morgan):  
 I'd like to read a short letter I wrote to the NASA public affairs.
