@@ -1190,7 +1190,7 @@ I understand. All right, east of the Rockies, you're on the air with Cynthia Tur
 Hi, Art. Good morning. How are you?
 
 [01:03:20] Art Bell:  
-Fine. Where? Turn your radio off for us for a moment and then tell us where you are.
+Fine. Where? Turn your radio off for us, number one, and then tell us where you are.
 
 [01:03:23] Caller 2:  
 I am actually. Let me just say, first of all, I will never complain about Fritz getting on the line all the time. I called last night. I'm a police officer in Shelby, Ohio.

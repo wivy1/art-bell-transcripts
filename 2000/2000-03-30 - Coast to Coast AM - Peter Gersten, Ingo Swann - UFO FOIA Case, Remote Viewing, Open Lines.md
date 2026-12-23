@@ -1067,7 +1067,7 @@ Well, they had it had to be one. You see, in the early seventies, the only frame
 Did you scare the people you worked for?
 
 [01:22:52] Ingo Swann:  
-Sure. I mean, I didn't set about to do that, but you know, for instance, all through 1973, '72 and '73, people would come from Washington to talk with Puthoff, but they wouldn't want to talk with me. They wouldn't eat lunch with me because they were afraid I could read their minds.
+Sure. I mean, I didn't set about to do that, but you know, for instance, all through 1973, '72 and '73, people would come from Washington to talk with Puthoff, but they wouldn't want to talk with me. They wouldn't even lunch with me because they were afraid I could read their minds.
 
 [01:23:10] Art Bell:  
 Could you?

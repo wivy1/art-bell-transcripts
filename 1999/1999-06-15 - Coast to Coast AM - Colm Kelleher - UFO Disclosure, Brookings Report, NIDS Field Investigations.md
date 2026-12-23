@@ -422,7 +422,7 @@ Yeah, people would say, "Why are they doing it? There must be a reason." Now, pe
 Oh, they asked you, were you CIA?
 
 [00:31:49] Art Bell:  
-Yeah, that's right. They ask me all the time, and I got so sick of being asked that I finally said, "Yep." You know, and that, and then there's a long silence on the line, and they say, "Thank you, goodbye." And so that's the way I've handled it. But see, many of us would imagine that since the government could not do a survey like the one you have just done, some people would imagine that the government would come to an organization like yours to get such a survey done. So, are you working for the government?
+Yeah, that's right. They ask me all the time, and I got so sick of being asked that I finally said, "Yep." You know, and that, and then there's a long silence on the line, and they say, "Thank you, goodbye." And so that's why I've handled it. But see, many of us would imagine that since the government could not do a survey like the one you have just done, some people would imagine that the government would come to an organization like yours to get such a survey done. So, are you working for the government?
 
 [00:32:31] Colm Kelleher:  
 Well, it's a very easy answer to that question. The answer is no.
