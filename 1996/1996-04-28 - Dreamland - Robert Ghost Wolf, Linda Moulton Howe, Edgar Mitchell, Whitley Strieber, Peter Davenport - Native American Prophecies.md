@@ -71,7 +71,7 @@ Supply and demand are now out of whack.
 Out of whack. And art calls it the quickening. And you've talked with him before. And right now, at this conference in San Francisco, where the whole issue of a whole new relationship with the universe seems to be what everybody is talking about, if you were personally looking at the next three to five years in art's terms, the quickening, what would you personally think is going to happen in terms of the prophecy that you are trying to describe in this new book? I think
 
 [00:08:04] Whitley Strieber (recording):  
-Anyone who was willing to try to predict out three to five years at this point would be have a big fat ego. I have to tell you that when I feel. feel is a tremendous sense of a huge energy just flowing into me and flowing into all all over the world. That there is quickening is a good word, but it's like an acceleration of being is taking place. I don't know what lies beyond this. I really don't know. This is it. It's the most difficult thing to prophesy. I think that that that that you could ask. I think that well, things come unstrung.
+Anyone who was willing to try to predict out three to five years at this point would be have a big fat ego. I have to tell you that what I feel is a tremendous sense of a huge energy just flowing into me and flowing into all of us, all over the world. That there is quickening is a good word, but it's like an acceleration of being is taking place. I don't know what lies beyond this. I really don't know. This is it. It's the most difficult thing to prophesy. I think that that that that you could ask. I think that well, things come unstrung.
 
 [00:08:47] Linda Moulton Howe (recording):  
 Do you think when the visitors are introduced, things will come unstrung in a lot of different ways.
@@ -641,7 +641,7 @@ Well, it is and it's not. The, the Hopi referred to the emergence of the fifth w
 Where in Illinois?
 
 [01:11:02] Robert Ghost Wolf:  
-In the mounds in Illinois. I would prefer to just put it that way before he gets inundated with people. There are also statues there that he found of these winged beings. You see, basically bringing us all to one understanding, and yes, we are being uplifted. And if this gentleman would like to get a hold of me, I would love to take him to New Mexico and show him the writings.
+In the mounds in Illinois. I would prefer to just put it that way before he gets inundated with people. There are also statues there that he found of these winged beings, you see, which are basically bringing us all to one understanding, and yes, we are being uplifted. And if this gentleman would like to get a hold of me, I would love to take him to New Mexico and show him the writings.
 
 [01:11:26] Art Bell:  
 All right,
