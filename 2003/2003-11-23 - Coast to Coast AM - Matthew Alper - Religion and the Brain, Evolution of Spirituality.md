@@ -664,10 +664,10 @@ So obviously these same people, separated, raised in completely different enviro
 And a 50% greater, you know, corollary as compared to fraternal twins that were given the same study.
 
 [01:01:59] Art Bell:  
-Yeah, that'd be a wow. Okay. Okay,
+Yeah, that'd be a wow. Okay.
 
 [01:02:01] Matthew Alper:  
-And then the last, which is again going back to the neurophysiological argument, which deals with various studies that have been done specifically on the human brain to see if the sociobiological premise pays off.
+Okay, and then the last, which is again going back to the neurophysiological argument, which deals with various studies that have been done specifically on the human brain to see if the sociobiological premise pays off.
 
 [01:02:16] Art Bell:  
 How recent are these studies?
@@ -1432,10 +1432,10 @@ Well, it's not really because they would take your phone card in hell. You know,
 Heaven gives you a phone card. You have communal privileges.
 
 [02:18:03] Art Bell:  
-I'm going to have to introduce you to some of the EVP people. East of the Rockies, you're on the air with Matthew Alper. Hi.
+I'm going to have to introduce you to some of the EVP people. East of the Rockies, you're on the air with Matthew Alper.
 
 [02:18:10] Caller 9 (Ben):  
-Howdy. Ben from Brookline.
+Hi. Howdy. Ben from Brookline.
 
 [02:18:13] Art Bell:  
 Brookline, Mass.
