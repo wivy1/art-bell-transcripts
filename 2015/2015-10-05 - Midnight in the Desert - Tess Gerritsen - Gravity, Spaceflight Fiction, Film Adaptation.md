@@ -350,7 +350,7 @@ It has to be seen in 3D because that's really how it works. So it was a. It real
 Right.
 
 [00:32:35] Tess Gerritsen:  
-So I went home and I just I people asked me, you know, was that based on your book? And I thought I can't prove that it is. So I just said it's despite all the similarities from what I've told, it's not based on my novel. Although there was a journalist in South Africa who wrote a column that said this was Hollywood's biggest ripoff. He said that the movie was a Reader's Digest condensed version of the book,
+So I went home and I just I people asked me, you know, was that based on your book? And I thought I can't prove that it is. So I just said it's despite all the similarities from what I've told, it's not based on my novel. Although there was a journalist in South Africa who wrote a column. It said this was Hollywood's biggest ripoff. He said that the movie was a Reader's Digest condensed version of the book,
 
 [00:33:01] Art Bell:  
 Right?

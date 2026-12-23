@@ -1036,7 +1036,7 @@ Yep. You've lived out in the Far East.
 Yeah. Trust me, Asian accents- Asian accents are nothing like Scottish accents. Not even close.
 
 [01:04:14] Caller 16 (Artie):  
-Really? So you've not come across many Scots people?
+Really? So you've not come across many Scotch people then?
 
 [01:04:17] Art Bell:  
 Not that many, but I'm glad to know you're out there. I don't think we've ever heard from you before, have we?
@@ -1474,7 +1474,7 @@ I'm sorry.
 Where do you people come from? And this sound would attract. I take it big feet.
 
 [01:25:53] Caller 22 (Ruby):  
-I just use it mostly when I go camping. It just keeps anything that might come close to me that's furry away.
+I just use it mostly when I go camp, and it just keeps anything that might come close to me that's furry away.
 
 [01:26:02] Art Bell:  
 I bet it does. I bet the wolves and the mountain lions run for their lives. All right, sir. Thank you. That's technically not a superpower, and technically it's a violation of my line policy. Steve. You're on the air on Skype. Hello. Steve?

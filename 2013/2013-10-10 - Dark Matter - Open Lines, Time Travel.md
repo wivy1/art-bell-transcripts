@@ -463,7 +463,7 @@ Oh, that's so much better. Yes.
 Okay. All right. Well, this will do. All right. Well, first of all, I just want to say that I've been listening to you off and on for years. 24 years old, and I even remember listening to you when I was in high school, late at night, trying to find you on the AM dial, going back and forth. One station would finally go out, and I'd have to find you on another station. I'd listen to half of you part of the time, and then when that was over, I'd have to find another station. Miss part that I missed earlier.
 
 [00:40:03] Art Bell:  
-Ah, the good old days. Bad old days, actually.
+Ah, the good old days. Yeah, old days actually.
 
 [00:40:07] Caller 10:  
 Yeah, they really were. Just a couple of things. Would like to hear something on the shroud sometime. I've heard something here a few months ago. A
@@ -538,7 +538,7 @@ Yeah. So the gas on the stove would turn on at random times during the evening, 
 That's pretty weird. I'm afraid that if you know my gas was coming on by itself, I'd be thinking somebody was trying to do me in.
 
 [00:44:01] Caller 11:  
-Yeah, that'd be a pretty good assumption. But my dad and my mom went to Illinois to get some holy water from my very Catholic great-grandmother.
+Yeah, that'd be a pretty good assumption. But my dad and my mom went to Illinois to get some holy water for my very Catholic great grandmother.
 
 [00:44:10] Art Bell:  
 Oh, really?

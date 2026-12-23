@@ -547,7 +547,7 @@ Yes.
 In what? All right, we're going to pick up right there.
 
 [00:48:17] John Burroughs:  
-That's why I figured I'd give you a second because I saw the time.
+That's why I figured I gave you a second because I saw the time.
 
 [00:48:20] Art Bell:  
 Yeah,

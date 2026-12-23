@@ -903,7 +903,7 @@ I think the phone will be better. Bristol is actually one of my favorite towns i
 It is. I wish we could hear them. Marty?
 
 [01:49:53] Caller 8 (Marty):  
-Is that any better, Art?
+Any better, Art?
 
 [01:49:54] Art Bell:  
 Oh my God, Marty! It's like day and night. Don't ever call me with Bluetooth. Okay. So go ahead. Talk into the phone and speak.
