@@ -1748,7 +1748,7 @@ Well, in Victor's case, he did. I mean, he got the footage out, and he spilled i
 There's more people than Victor.
 
 [02:37:14] Art Bell:  
-Yeah, it's true. You mean well? I look. I imagine others are going to come forward.
+Yeah, it's true. Well, look, I imagine others are going to come forward.
 
 [02:37:19] Caller 24:  
 Well, I wish they really would. You know, I think it's about time. I'm not trying to say, you know, just because it's the year of the tiger.
@@ -1778,10 +1778,10 @@ Ah, hi. Do you wish to take a moment to cry?
 Oh no, not at all. I'm. I like football, but I'm not that big a football fan. You know, unrealistically, the 49ers really. I mean, Packers played good, but they coaching a lot of coaching decisions cost them that game, though too.
 
 [02:38:40] Art Bell:  
-Okay, well, blame it on the coaches. That's well,
+Okay, well, blame it on the coaches. That's a little.
 
 [02:38:42] Caller 25 (Ralph):  
-No, you know. But anyway, I just thought I. I've never been listening to your show for a lot of months.
+Well, no, you know. But anyway, I just thought I. I've never been listening to your show for a lot of months.
 
 [02:38:48] Art Bell:  
 Young coach, there. He's got a lot to learn.
