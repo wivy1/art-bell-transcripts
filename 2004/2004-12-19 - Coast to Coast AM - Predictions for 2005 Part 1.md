@@ -1025,7 +1025,7 @@ Good morning, Art. It's nice to talk to you. Eddie, San Diego.
 Eddie in San Diego, yes.
 
 [00:52:59] Caller 18 (Eddie):  
-I haven't listened in so long. I need to start a twelve-step program. I wish I had a positive prediction, but I feel that there's going to be a 6.5 earthquake about 30 miles west of, excuse me, Los Angeles.
+I've been listening so long. I need to start a twelve-step program. I wish I had a positive prediction, but I feel that there's going to be a 6.5 earthquake about 30 miles west of, excuse me, Los Angeles.
 
 [00:53:20] Art Bell:  
 Really?
