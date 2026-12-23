@@ -450,7 +450,7 @@ Well, you know, I live in New York City, and there are a lot of cockroaches in N
 Yeah.
 
 [00:36:22] Michio Kaku:  
-It's that stupid. So I think we have a long ways to go before we have any kind of robot that can parallel the complexity of the human mind. And I have a whole chapter on this in my book, Visions. I've interviewed all the top people in artificial intelligence, and they tell me that it's a long ways away.
+Is that stupid? So I think we have a long ways to go before we have any kind of robot that can parallel the complexity of the human mind. And I have a whole chapter on this in my book, Visions. I've interviewed all the top people in artificial intelligence, and they tell me that it's a long ways away.
 
 [00:36:38] Art Bell:  
 How far? What has to happen before we have the first? I don't even know what the right word is. Thinking computer, aware computer, self-aware computer.

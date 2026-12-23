@@ -2603,7 +2603,7 @@ Of course. So now,
 You know, one thing we've never discussed is what it's like to be in a submarine in World War II. We can talk about that next time.
 
 [02:39:06] Art Bell:  
-Let's do that. In the meantime, for a free list of what you can get, if you don't have a computer, then send Wayne Green a self-addressed stamped envelope. Wayne Green, Hancock, New Hampshire, 03449. That's really easy. Or Wayne, just even Wayne in Hancock, New Hampshire. Right. And the website. The website is linked from ours.
+Let's do that. In the meantime, for a free list of what you can get, if you don't have a computer, then send Wayne Green a self-addressed stamped envelope. Wayne Green, Hancock, New Hampshire, 03449. That's really easy. Or Wayne, just even Wayne in Hancock, New Hampshire. Right. And the website. The website is a link from ours.
 
 [02:39:29] Wayne Green:  
 Right.
@@ -3284,7 +3284,7 @@ Okay, Glenn. I'll take a look. See.
 Take a look inside, Art. I'll tell you a lot of things that you've been questioning will be answered in the tape, not necessarily from the paradigm's point of view that I think that you subscribe to, but nonetheless there will definitely be some answers there.
 
 [03:10:04] Art Bell:  
-Oh, you know me. I'll look at anything.
+Oh, you know me. I don't look at anything.
 
 [03:10:06] Caller 27 (Glenn):  
 I'd appreciate hearing from you, Art.

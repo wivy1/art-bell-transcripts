@@ -1437,7 +1437,7 @@ I know, but if you would have heard the way Fox handled it, it was a joke. But t
 Going to have to put up with that for a while. Yeah, we're going to have to put up with that for a while. Anybody who listened to those police officers on my program knows damn well it was nothing to laugh at.
 
 [02:10:25] Caller 11:  
-Well, the thing that really got me though is that when they showed the story originally, they gave it a lot of validity. Two nights later, they had a specialist on that said it was Venus. I called the station and let him have it.
+Well, the thing that really got me though is that when they showed the story originally, they gave it a lot of validity. Two nights later, they had specialists on that said it was Venus. I called the station and let him have it.
 
 [02:10:43] Art Bell:  
 It sounds like, you know, we could make a good song, Venus at Treetop Level.
