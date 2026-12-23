@@ -889,8 +889,8 @@ All right. Well, here it is.
 [01:02:45] Unknown Speaker 2 (recording):  
 Are you alone?
 
-[01:02:52] Brendan Cook (recording):  
-It's acting weird.
+[01:02:52] Unknown Speaker 19 (recording):  
+*Unclear recorded comment.*
 
 [01:02:54] Unknown Speaker 2 (recording):  
 Are you alone? Are you alone?
@@ -937,8 +937,8 @@ I mean, this one, for example, it sounded like this was just a woman, you know, 
 [01:04:31] Unknown Speaker 2 (recording):  
 Are you alone?
 
-[01:04:37] Brendan Cook (recording):  
-It's acting weird.
+[01:04:37] Unknown Speaker 19 (recording):  
+*Unclear recorded comment.*
 
 [01:04:39] Unknown Speaker 2 (recording):  
 Are you alone? Are you alone?
@@ -2690,8 +2690,8 @@ You'll kind of hear me burp a little bit, and then you'll hear this crash and me
 [02:28:30] Art Bell:  
 Go ahead. Let's try.
 
-[02:28:38] Caller 16 (Tanya) (recording):  
-Now what the hell?
+[02:28:38] Unknown Speaker 20 (recording):  
+*Noisy playback, words unclear.*
 
 [02:28:40] Caller 16 (Tanya):  
 That was it.
