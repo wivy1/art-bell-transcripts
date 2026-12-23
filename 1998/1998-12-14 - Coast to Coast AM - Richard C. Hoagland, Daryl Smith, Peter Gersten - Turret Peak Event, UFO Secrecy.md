@@ -132,7 +132,7 @@ It was a Monday night, December seventh.
 Okay. What happened?
 
 [00:11:00] Daryl Smith:  
-Well, a friend of mine, Kevin, had called and he said, "Daryl, are you interested in going to Turret Peak tonight?" Because we've been following everything that had been taking place on the show for the last few months, and I told him I wasn't sure, and then he told me he was going to drive out there in his car, and then I told him that, "Come on over, I'm going to go with you."
+Well, a friend of mine, Kevin, had called and he had said, "Daryl, are you interested in going to Turret Peak tonight?" Because we've been following everything that had been taking place on the show for the last few months, and I told him I wasn't sure, and then he told me he was going to drive out there in his car, and then I told him that, "Come on over, I'm going to go with you."
 
 [00:11:22] Art Bell:  
 All right. A little background on you, Daryl. Who are you? What kind of work do you do?
@@ -360,7 +360,7 @@ Now, one of the other things that kind of got strange as we were doing that is w
 Yeah, you'd think for $70,000 they'd clear that up.
 
 [00:24:31] Daryl Smith:  
-Yeah, exactly. But when the car was off, one of the things that we were noticing is we still couldn't get the stations properly, and that was a little bit strange. So I said, well, maybe it's something wrong with my radio, so I pulled out my BayGen, kind of like walked away from the car, cranked it up, and was trying to pick up just any other AM station.
+Yeah, exactly. But when the car was off, one of the things that we were noticing is we still couldn't get the stations properly, and that was a little bit strange. So I said, well, maybe there's something wrong with my radio, so I pulled out my BayGen, kind of like walked away from the car, cranked it up, and was trying to pick up just any other AM station.
 
 [00:24:53] Art Bell:  
 Sure.
@@ -411,7 +411,7 @@ We were going to hike our way out. At first, our original intention was to go ab
 Right.
 
 [00:27:58] Daryl Smith:  
-Well, so we started leaving at that point in time and now it's approximately - it's around 2, 2:30 in the morning, and the ground has gotten to the point of very firm. Everything that was mud is now solid, and there's like sheets of ice all over the place. But the thing that was interesting at that point in time is as we were starting to walk away and start to head down the hill it the temperature felt fairly warm. It didn't feel like it was that cold. And at first we didn't think of it because after sitting there for almost two hours trying to change up a tire and pulling a 250-pound tire off the back and putting it on the car and all of that going through that acrobatics, we're going, "Well, we just worked up, and that's why we're not cold." Well, it got to the point where we're walking and we start noticing that our heartbeat is getting back to normal and we're getting back into like a normal state of mind and being. And we were noticing that the temperature was still a lot higher than it should have been. And the strange thing is, at that elevation it should have been fairly cold. But during that evening as we were walking down for at least about one to two miles distance from Turret Peak itself, it was fairly warm. But the further we got away from Turret Peak, it started the temperatures started to diminish. And I'm not sure if now part of it naturally is because temperatures naturally go down as time continues during the night. But the weird part is, as we were going back to the highway or in the direction of the highway, we were changing in elevation, as in we were going down. And so when you're going down, normally in this state, temperature goes up.
+Well, so we started leaving at that point in time and now it's approximately - it's around 2, 2:30 in the morning, and the ground has gotten to the point of very firm. Everything that was mud is now solid, and there's like sheets of ice all over the place. But the thing that was interesting at that point in time is as we were starting to walk away and start to head down the hill it the temperature felt fairly warm. It didn't feel like it was that cold. And at first we didn't think anything of it because after sitting there for almost two hours trying to change up a tire and pulling a 250-pound tire off the back and putting it on the car and all of that going through that acrobatics, we're going, "Well, we just worked up, and that's why we're not cold." Well, it got to the point where we're walking and we start noticing that our heartbeat is getting back to normal and we're getting back into like a normal state of mind and being. And we were noticing that the temperature was still a lot higher than it should have been. And the strange thing is, at that elevation it should have been fairly cold. But during that evening as we were walking down for at least about one to two miles distance from Turret Peak itself, it was fairly warm. But the further we got away from Turret Peak, it started the temperatures started to diminish. And I'm not sure if now part of it naturally is because temperatures naturally go down as time continues during the night. But the weird part is, as we were going back to the highway or in the direction of the highway, we were changing in elevation, as in we were going down. And so when you're going down, normally in this state, temperature goes up.
 
 [00:29:50] Art Bell:  
 Of course.
@@ -722,7 +722,7 @@ Well, I was admitted to the bar in the state of New York in 1971. I worked for t
 My, my. That's quite a background. What takes you from that very solid legal background to aiding in cases of ufologists and so forth?
 
 [00:44:52] Peter Gersten:  
-Well, when I was a kid, I was interested in two subjects, and that was mysteries and UFOs. I wasn't even interested in science fiction for some reason, and I because UFOs, at least at that time, and probably to a certain extent to this time, is the greatest mystery of all time. So I had a fascination. I guess it was part of my program, the reason that I'm here. And there came a time when I could professionally use my talents to get involved in UFOs, and I did that. And without getting into the details, because that was 1977, and there's a lot of things going on now. And I live in the present moment, and the past is the past. But in any event, I represented the Central - I represented the - That's going to be great. You know, David Oates. David Oates doesn't have to reverse that.
+Well, when I was a kid, I was interested in two subjects, and that was mysteries and UFOs. I wasn't even interested in science fiction for some reason, and I guess because UFOs, at least at that time, and probably to a certain extent to this time, is the greatest mystery of all time. So I had a fascination. I guess it was part of my program, the reason that I'm here. And there came a time when I could professionally use my talents to get involved in UFOs, and I did that. And without getting into the details, because that was 1977, and there's a lot of things going on now. And I live in the present moment, and the past is the past. But in any event, I represented the Central - I represented the - That's going to be great. You know, David Oates. David Oates doesn't have to reverse that.
 
 [00:45:41] Art Bell:  
 I know where that was going.
@@ -776,7 +776,7 @@ The United States Supreme Court decided that it wasn't even worthy of review. Th
 So that we are clear, does this involve? Are we talking about the Area 51 lawsuit?
 
 [00:47:44] Peter Gersten:  
-No, this has nothing to do. The Area 51 lawsuit is a workman's comp.
+No, this has nothing to do with the Area 51 lawsuit is a workman's comp.
 
 [00:47:48] Art Bell:  
 Yeah, well, it ended up about the same way, though, didn't it?
