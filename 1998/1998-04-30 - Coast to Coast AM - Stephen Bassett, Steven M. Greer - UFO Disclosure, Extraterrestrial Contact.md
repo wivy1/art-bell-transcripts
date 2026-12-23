@@ -1598,7 +1598,7 @@ Yes, good morning, Art. Good morning, Stephen. This is John in Scottsdale. Good 
 Okay.
 
 [02:50:47] Caller 4 (John):  
-We had Peter Davenport, and we had Colin Andrews, and we also had Travis Walton and Mike Rogers, all impeccable people, very nice people. Certainly, your characterizations of them are very good. Question I'd like to ask you is because people, when I inevitably when I come up to people and present them with some bit of evidence, like say Hoagland's pictures or something, they say, "Why isn't this on CNN?" meaning, of course, that until and unless people see this on the major news media, we saw the cat box photo. Where are the other shoes that are going to drop? Where are the other pictures?
+We had Peter Davenport, and we had Colin Andrews, and we also had Travis Walton and Mike Rogers, all impeccable people, very nice people. Certainly, your characterizations of them are very good. Question I'd like to ask you is because people, when I inevitably when I come up to people and present them with some bit of evidence, like say Hoagland's pictures or something, they say, "Was it on CNN?" meaning, of course, that until and unless people see this on the major news media, we saw the cat box photo. Where are the other shoes that are going to drop? Where are the other pictures?
 
 [02:51:24] Stephen Bassett:  
 You've opened up an interesting question. Let me tell you, I have some restraints here, constraints, but let me say this: for those who haven't been paying attention for the last couple of weeks, we've got some photographs from Mars that are brand new.

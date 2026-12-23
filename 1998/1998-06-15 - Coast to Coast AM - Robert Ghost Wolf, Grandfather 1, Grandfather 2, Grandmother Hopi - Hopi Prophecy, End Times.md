@@ -428,7 +428,7 @@ So are we talking? Are we talking within the next two years?
 Well, he seemed to say within the year or by the year 2000. Has I guess this would be a first question if there is a way to phrase this: Is the weather change that we now have the first domino?
 
 [00:49:19] Grandfather 2:  
-It's been known that this had happened a long time ago. So, but in our prior world, it happened before. You know, same things had you know that they had gone through, and the teachings were that we were not supposed to follow in the same pattern and you know try to keep ourselves from going astray from our teachings. And but these weather patterns that we talked about and the cataclysms that will take place are not really set in order in a fashion that any person could say that you know okay the winds are going to do do it this year and then next year will be fires and next the following year will be earthquakes you know but it's and also he's saying that it's not exactly his words that that that's the way it will take place but he knows that these are signs and they're readily available all the signs are out there anyone can see that that it is taking place and it's only going to get bigger.
+It's been known that this had happened a long time ago. So, but in our prior worlds, it happened before. You know, same things had you know that they had gone through, and the teachings were that we were not supposed to follow in the same pattern and you know try to keep ourselves from going astray from our teachings. And but these weather patterns that we talked about and the cataclysms that will take place are not really set in order in a fashion that any person could say that you know okay the winds are going to do do it this year and then next year will be fires and next the following year will be earthquakes you know but it's and also he's saying that it's not exactly his words that that that's the way it will take place but he knows that these are signs and they're readily available all the signs are out there anyone can see that that it is taking place and it's only going to get bigger.
 
 [00:50:55] Art Bell:  
 Grandfather said other worlds or other civilizations, and that this has happened before? Now, did Grandfather mean by that that men have walked on the earth before, and that great catastrophes like the one we are now talking about came and wiped them out, and man started again? Is that what Grandfather meant?
@@ -1160,7 +1160,7 @@ I really, really, really want to get back.
 Okay, because there's someone up here. I think you've got to talk to, pertain to this issue. I was just wondering what the position of Grandfather was with the Hopi people, and I'd like to comment after that, if I could.
 
 [02:44:17] Robert Ghost Wolf:  
-I don't understand the question.
+I don't understand the position.
 
 [02:44:18] Caller 7 (Pat):  
 The position. He probably had a role, or what did he do? Was he a shaman, or just a craftsman, a farmer? It's very important to the.
