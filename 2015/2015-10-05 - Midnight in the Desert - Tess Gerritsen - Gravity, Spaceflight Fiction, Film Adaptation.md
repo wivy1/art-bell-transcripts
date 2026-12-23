@@ -611,7 +611,7 @@ Yes.
 Yes, and so you know.
 
 [00:46:08] Art Bell:  
-So I know. I know. Yes, that's right. You have to be ready to pay a really big price, Tess. And any attorney worth his salt before he takes you on had better sit you down and tell you about the emotional toll because it's gigantic. Listen, hold tight. We're up top of the hour here, so.
+So I know. I know. Yes, that's right. You have to be ready to pay a really big price, Tess. And any attorney worth his salt before he takes you on had better sit you down and tell you about the emotional toll because it's gigantic. Listen, hold tight. We're up top of the hour here, so we'll take a brief break and come back and talk about, I don't know, the weirder stuff.
 
 [00:46:32] Art Bell:  
 Anyway, my guest is Tess Gerritsen, and the subject we're about to delve into is evil. I guess we're going to talk a little bit about evil. Now, you're a doctor, Tess, and I would say I'm just going to ballpark it here. I don't know, 75, 80 percent of the doctors I have dealt with all say that they don't believe in God.
@@ -992,7 +992,7 @@ I'm sure you do.
 From people, and among them are people who say, "You wrote your book. I read your book. You have- You're saying bad things about us."
 
 [01:14:20] Art Bell:  
-Hold on, Tess. Tess Gerritsen is my guest.
+Hold on, Tess. Tess Gerritsen is my guest, and we're at a break point.
 
 [01:14:23] Amy Martin:  
 Dark Matter Network News. I'm Amy Martin. Facebook will be bringing free internet services to residents in sub-Saharan Africa by middle of next year. The social media giant is partnering up with Eutelsat to launch a satellite leased from the Israeli company Spacecom through its `Internet.org` initiative. It has already brought internet access to over 20 countries through use of other satellites, lasers, and drones. As it looks to connect with its next billion users, General Mills, the same company under fire this year for utilizing the psychic television personality Miss Cleo, has reportedly issued a recall for nearly two million boxes of its gluten-free Cheerios. Company spokesperson Jim Murphy says that the recall comes as a contamination of wheat and oat products were found at a California manufacturing facility. He says that it is believed to be an isolated incident, accounting for around only one percent of annual cereal production.
