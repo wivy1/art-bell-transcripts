@@ -137,7 +137,7 @@ That's why they think those of us that choose to spend the winter here are a bit
 Well, I was going to ask. I was going to ask that question a little further down the line.
 
 [00:10:42] Mike:  
-Well, at the end of February, the last of the summer folks left, and a few of us went outside to wave at the plane as it went by, and there will be nothing coming this way till August. So, as a matter of,
+Well, at the end of February, the last of the summer folks left, and a few of us went outside to wave at the plane as it went by, and there will be nothing coming this way till August. So it's a matter of,
 
 [00:10:56] Art Bell:  
 Oh my God!
@@ -242,7 +242,7 @@ What's likely to happen? Is it going to? Is it moving away now, or will it kind 
 Well, it's about 200 miles from here. From what I read in that same press release, the National Science Foundation, you know, emailed all of us down here so we know what's going on. Right. They don't know. There's folks that are doing some computer modeling right now, trying to estimate where this is going to go, and I'm sure it depends on weather conditions because which way the wind is blowing and the currents are going have a lot to do with that. I guess there is some possibility it could flow this way or it could break up some before it goes out to sea. At this point, it just broke off, and as far as I know, they're still waiting to see what it chooses to do.
 
 [00:17:38] Art Bell:  
-I wonder if there were any scientists dispatched from McMurdo or elsewhere. Of course, it's a whole international area you're in to observe the breakaway of the calving of this thing, and there that must have been some cracking sound when it went.
+I wonder if there were any scientists dispatched from McMurdo or elsewhere. Of course, it's a whole international area you're in to observe the breakaway of the calving of this thing, and that must have been some cracking sound when it went.
 
 [00:17:56] Mike:  
 I'm not aware of anyone over there. I can tell you, no one left from McMurdo because again, we're closed off for the season. There's nobody coming or going.
@@ -404,7 +404,7 @@ Really, it's not so bad, and we do have access to the internet, and I think thes
 And it's also a very nice way, I guess, to stay in touch with your family and friends.
 
 [00:31:55] Mike:  
-Exactly, and you can do everything from read your hometown newspaper to you listen to your favorite radio show, and that means a lot because we are isolated. The next nearest town is 2,400 miles away.
+Exactly, and you can do everything from read your hometown newspaper to listen to your favorite radio show, and that means a lot because we are isolated. The next nearest town is 2,400 miles away.
 
 [00:32:09] Art Bell:  
 Oh my God! 2,400 miles.
@@ -437,7 +437,7 @@ Single, but that's good. When you told your mom and dad, “Listen, I'm going to
 Well, I think Mom's face pretty much went blank. I think my family is somewhat used to it. I think Antarctica was a bit of a surprise. I haven't really told anybody since I but since I was about eight or nine years old, I had wanted to come to Antarctica, and I you know through friends and friends and friends, I heard about a chance of maybe going there and working. So I thought great, and I kind of kept it on a back burner. About two years ago at Christmas, I mentioned that hopefully this time next year I'll be in Antarctica, and people were a little surprised, but I think they've stopped being surprised. I'm the sort that I was living and working in Washington D.C. and changed careers and moved to Santa Fe, New Mexico, to become a chef, and then moved to Mount Shasta to try something a little different. And then, you know, I realized that if there's something I really want to do, I'm probably going to pursue it.
 
 [00:34:50] Art Bell:  
-Well, how does one go about getting a job down there? I mean, is it like you pick up the newspaper and near Mount Shasta and it says, "Job opening, rare opportunity, come south."
+Well, how does one go about getting a job down there? I mean, is it like you pick up the newspaper near Mount Shasta and it says, "Job opening, rare opportunity, come south."
 
 [00:35:02] Mike:  
 Well, actually, no. Although in the Denver area, it was advertised a little more heavily in the newspapers. We, the civilians here, actually everybody here now is civilian. They work for a government contractor who advertised in the Denver area. I just happened to have a friend who had a landlord who was one of the electricians down here. And as soon as I heard the word Antarctica, I immediately started asking questions and found out what to do. And it took me about a year and a half. It's a pretty rigorous application process, and if you make it through the normal job interview type things and the resume screening and the reference checks, then it begins a you know a physical screening. You've got to be physically fit to endure the conditions here. So it's a pretty prolonged process. But about a year and a half later, I was on my way.
@@ -920,7 +920,7 @@ Demonic.
 Demonic, yes, the big ugly Christians.
 
 [01:17:05] Art Bell:  
-Can you give me an example of what you would consider demonic? Something that you would be said to you or.
+Can you give me an example of what you would consider demonic? Something that would be said to you or.
 
 [01:17:12] John Milor:  
 Okay. If a spirit appears and wants to continue to have an ongoing rapport with someone, it seems to indicate that that's okay. Well, the Bible clearly indicates that necromancy is a forbidden art. It's something that should not be practiced, and primarily because of demonic influences.
@@ -932,7 +932,7 @@ So, in other words, an ongoing dialogue or a request for one
 That would be one indicator. Yeah, definitely. Or say if somebody contacted a spirit through a Ouija board. Well, that's a type of necromancy. That's where you're reaching out, and it wouldn't have to be a Ouija board. There's tons of things that are out there, and they're waiting for you to throw sticks on the ground or whatever it may be to reach out to them, and they're on it.
 
 [01:18:04] Art Bell:  
-I've a long time now, John. I thought, when you even mentally open yourself to the possibility of this kind of thing, then you might as well be playing with a Ouija board because your door is open and something might walk through.
+Look, a long time now, John, I thought, when you even mentally open yourself to the possibility of this kind of thing, then you might as well be playing with a Ouija board because your door is open and something might walk through.
 
 [01:18:25] John Milor:  
 Right. Well, there's a difference between opening yourself up and opening yourself up to deception. You can have your eyes open and look and see what's going on around you. I mean, if you're sitting on your couch watching TV and a spirit pops up in front of you, and you just happen to see it, that doesn't mean that there's anything wrong with you or that you did anything wrong. Right. It happens, you know, and that kind of stuff happens.
