@@ -40,7 +40,7 @@ It's tricky because, as you mentioned in your intro, I have been looking into th
 Have you had your own sightings or sighting?
 
 [00:10:00] Richard Dolan:  
-I had a couple of boring sightings that are almost not even worth it. I mean, compared with what I've learned, what you know, interviewing many other people, the two odd things that I've seen in the daytime sky here in Rochester, New York, where I'm living, are not all that great shakes. What really got me into this field, I simply backed into it through academic training. That's really back in the '90s. I was working on a PhD in history at the University of Rochester. I was just doing graduate studies on Harry Truman.
+I had a couple of boring sightings. They're almost not even worth it. I mean, compared with what I've learned, what you know, interviewing many other people, the two odd things that I've seen in the daytime sky here in Rochester, New York, where I'm living, are not all that great shakes. What really got me into this field, I simply backed into it through academic training. That's really back in the '90s. I was working on a PhD in history at the University of Rochester. I was just doing graduate studies on Harry Truman.
 
 [00:10:29] Art Bell:  
 And how does that get to UFOs?
