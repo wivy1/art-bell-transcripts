@@ -941,7 +941,7 @@ Yeah, it is.
 So it's a specific details that really is the proof, I believe.
 
 [00:49:03] Art Bell:  
-Well, you know, of course, that skeptics say that's where the parlor tricks come in. In other words, that somehow people like yourself obtain those kind of details or things that shouldn't be known ahead of doing this. That that's the big charge.
+Well, you know, of course, that skeptics say that that's where the parlor tricks come in. In other words, that somehow people like yourself obtain those kind of details or things that shouldn't be known ahead of doing this. That that's the big charge.
 
 [00:49:22] James Van Praagh:  
 Sure, and that's a legitimate charge for them in their belief system. That's the way they think, and that's fine. But when there are so many details which they can't easily. I mean, how could someone have known about a chipped tooth? Or how would someone know about a tattoo?
@@ -1175,7 +1175,7 @@ It's both because number one, if you have a spirit who's a wonderful communicato
 So all of this varies all of the time.
 
 [01:09:07] James Van Praagh:  
-Oh, all the time, depending on the spirit of the person coming through. Sure, it's just like, for instance, if I'm trying to read a skeptic, well, it's very hard because they're very close-minded. So I first have to drill through that heavy armor and get through something. So Emily, I'm wasting all that energy and time drilling, drilling, drilling. Opposed to someone who's just very open, who just is open and accepts whatever comes through will come through, and whatever you know.
+Oh, all the time, depending on the spirit of the person coming through. Sure, it's just like, for instance, if I'm trying to read a skeptic, well, it's very hard because they're very closed-minded. So I first have to drill through that heavy armor and get through something. So Emily, I'm wasting all that energy and time drilling, drilling, drilling. Opposed to someone who's just very open, who just is open and accepts whatever comes through will come through, and whatever you know.
 
 [01:09:32] Art Bell:  
 Well, but some of these skeptics, James, you could drill until the cows come home, and you'd never hit brain.
@@ -1283,7 +1283,7 @@ You know, if you want to put it that way, it could be a waiting room. It could b
 You believe there is no hell as in the biblical hell?
 
 [01:16:10] James Van Praagh:  
-Oh God, no, no, no, no, not at all. That's like harps, you know, angels, harps and wings and flying around. I don't believe in that either. I believe that the hell is created by what we, how we live our life on Earth, and we have to relive what we did to each other. And that could be hell. We have, you know, just imagine this Earth, the three dimensional world. This Earth, we have trouble sometimes. How we behaved with someone, how we treated someone. Imagine when you have eternity, when there is no time.
+Oh God, no, no, no, no, not at all. That's like harps, you know, angels with harps and wings and flying around. I don't believe in that either. I believe that the hell is created by what we, how we live our life on Earth, and we have to relive what we did to each other. And that could be hell. We have, you know, just imagine this Earth, the three dimensional world. This Earth, we have trouble sometimes. How we behaved with someone, how we treated someone. Imagine when you have eternity, when there is no time.
 
 [01:16:34] Art Bell:  
 Well, at least if it's an ongoing process with reincarnation and it's a schoolroom and we're supposed to improve, then at least the process has meaning.
@@ -1715,7 +1715,7 @@ Okay. The mind is not part of the soul. I mean, the mind is part of the soul, be
 So the answer is yes, you can.
 
 [01:49:53] James Van Praagh:  
-Yeah, I have. You know, when we look at that, people ask me that question all the time. Because, and I say to them, well, you're looking at it once again from a linear point of view, and looking at it from that's a very three-dimensional question because we're more than just the three-dimensional beings. We exist on many, many levels. So there's a part of the soul which exists on, and let's say part of that soul can come back and have another incarnation. But that part that you might be aware of, that last lifetime, will necessarily not necessarily come back. There might be more of the essence of that soul in the etheric, any other dimension.
+Yeah, I have. You know, when we look at that, and people ask me that question all the time. Because, and I say to them, well, you're looking at it once again from a linear point of view, and looking at it from that's a very three-dimensional question because we're more than just the three-dimensional beings. We exist on many, many levels. So there's a part of the soul which exists on, and let's say part of that soul can come back and have another incarnation. But that part that you might be aware of, that last lifetime, will necessarily not necessarily come back. There might be more of the essence of that soul in the etheric, any other dimension.
 
 [01:50:30] Art Bell:  
 Okay, I'm having a hard time grasping how a contemporary consciousness can be two places at one time.
@@ -1757,7 +1757,7 @@ Okay, okay. So you're a Gemini, ruled by Mercury, same way. Okay. So both commun
 It's the same thing.
 
 [01:52:48] James Van Praagh:  
-But let me say something. Because people say, well, what's the difference in a psychic and a medium? The thing is, every single person is born with a sixth sense. It's just part of who we are. We're aware of the five senses, but there is a sixth sense. There is a psychic or intuition. We all are born with a soul, and the language of the soul, the essence of the soul, the nature of the soul is intuition. That's just part of us. So that is a part of every single person. We're born with that. Yes, some people are more aware of it than others. Some people are more sensitive and psychic, if you want to call it that, than others. So they're able to perceive things and see things and know things before they happen.
+But let me say something. Because people say, well, what's the difference between a psychic and a medium? The thing is, every single person is born with a sixth sense. It's just part of who we are. We're aware of the five senses, but there is a sixth sense. There is a psychic or intuition. We all are born with a soul, and the language of the soul, the essence of the soul, the nature of the soul is intuition. That's just part of us. So that is a part of every single person. We're born with that. Yes, some people are more aware of it than others. Some people are more sensitive and psychic, if you want to call it that, than others. So they're able to perceive things and see things and know things before they happen.
 
 [01:53:26] Art Bell:  
 I would think that by this time in the program, all the people who go that's a bunch of baloney they've already turned it off. So you're exactly you're now speaking to I don't know. I think more than not a fairly attuned group of people who are willing to open their minds and look at this square on, and so assume that you're talking to that group because you probably are. So
