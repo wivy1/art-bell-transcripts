@@ -83,7 +83,7 @@ Art, let me first say how I got into this.
 Good. Yeah,
 
 [00:04:37] Dannion Brinkley:  
-I'm going back and forth to Egypt and always looking at these kinds of things. And Cayce, and because after you have two or three near-death experiences, you know you don't die, so you just wonder about everything else. Ronnie Mound, Compassion in Action in Spokane, working her tail off in VAs. She came and she said, "Do you know Robert?" And I said, "Sure." She means talking, casual friends. Right. And she said, "You know, he's going through a lot of stuff in his life." And she said, "Would you talk to him?" Sure. And as we talked to him, you know, everybody goes through those kinds of things. Good and bad times. And as I talked to him, I was watching him, and what he was doing with this dig was amazing. So as I said, "Listen, if it is this, and it's this possibility, there are ways to check this thing out." And so through Compassion in Action and what his wife does and helps in the VA's, and she said I really trust all this stuff. So I read everything on the internet. And then I called him and I talked to him. I spent a little time with him, and then he trusted me enough to show me two things. And it was just little artifacts and details about the place. And I felt it move through me, and I didn't know what it was at that point. So I started talking to him and, you know, spending time with him, and that's how I came into this.
+I'm going back and forth to Egypt and always looking at these kinds of things. And Cayce, and because after you have two or three near-death experiences, you know you don't die, so you just wonder about everything else. Ronnie Mound, Compassion in Action in Spokane, working her tail off in VAs. She came and she said, "Do you know Robert?" And I said, "Sure." She means talking, casual friends. Right. And she said, "You know, he's going through a lot of stuff in his life." And she said, "Would you talk to him?" Sure. And as we talked to him, you know, everybody goes through those kinds of things. Good times and bad times. And as I talked to him, I was watching him, and what he was doing with this dig was amazing. So as I said, "Listen, if it is this, and it's this possibility, there are ways to check this thing out." And so through Compassion in Action and what his wife does and helps in the VA's, and she said I really trust all this stuff. So I read everything on the internet. And then I called him and I talked to him. I spent a little time with him, and then he trusted me enough to show me two things. And it was just little artifacts and details about the place. And I felt it move through me, and I didn't know what it was at that point. So I started talking to him and, you know, spending time with him, and that's how I came into this.
 
 [00:06:06] Art Bell:  
 Well, I've got photographs in front of me that are on the website. I guess mine and on Robert's. We're going to try to get as many people to see it as we can. And what I'm looking at, if you're telling me this came from the United States, it's impossible. It's impossible. These artifacts, and I'm just a layman, but you know I've been to Egypt, as you all know, Dan.
@@ -188,7 +188,7 @@ Yes. In South America he was known as Quetzalcoatl.
 Oh, gang on it!
 
 [00:12:43] Art Bell:  
-And his prophecy that things are not as we thought them to be, or he explained in these papers.
+And his prophecy was that things are not as we thought them to be, or he explained in these papers.
 
 [00:12:51] Robert Ghost Wolf:  
 He was known throughout each of these cultures by a different name with each culture, but the native nations, the native, the original native nations here. He just the conquistadors came over, and they were telling everybody here about their religion and their beliefs. Everybody welcomed them because it was the story of a person who they knew.
@@ -308,10 +308,10 @@ Hold it one at a time, Robert.
 I said that's why Daniel's made all those trips to Egypt in order to verify. Well, to bring back all these things in small parcels.
 
 [00:18:23] Art Bell:  
-Yeah, but what if, Robert? It's got to be asked. Obviously, what if somebody went to Egypt, stole some of these things, and brought them here and buried them like diamonds salted in a mine to be found? If Egypt
+Yeah, but what if, Robert? It's got to be asked. Obviously, what if somebody went to Egypt, stole some of these things, and brought them here and buried them like diamonds salted in a mine to be found?
 
 [00:18:40] Robert Ghost Wolf:  
-Is all we were talking about, then I would say okay, that would be interesting. But the other strange thing about that situation would be that whoever did that would have had to do that, done that a long time ago, a very long time ago. This wasn't just done.
+If Egypt is what we were talking about, then I would say okay, that would be interesting. But the other strange thing about that situation would be that whoever did that would have had to do that, done that a long time ago, a very long time ago. This wasn't just done.
 
 [00:18:53] Dannion Brinkley:  
 And if I can prove, then it had to be before 1492. And if it's right, you know, as I begin to truly look at it, knowing the Egyptian parts, knowing it, and at the same time, in the end of the year, and the capstone's not going on, then the point that is revealed in this storage place or this sacred place was to tell us, to show it to us that that capstone must be on, and they know something. And I look at Cayce and all the predictions, and then I can prove because of my nature and knowledge of Egypt, first that point, and there's a bunch of objects, that can prove that point, and how geologically old this place is. Then look when it begins to steady go through each of those things.
@@ -689,7 +689,7 @@ Well, here's I think this will satisfy you. I hope it will, Dan. This is the fax
 Jesus Christ. You know what? Yeah. And that's what Compassion in Action is. And did I tell you today, thanks, Art? Because you put it out there, you come and save my life. You know, I was I got mad at you about that. You know how I hate people to get me up from the dead. And I apologize. But you got me up. Compassion in Action is doing that, and I am very, very proud.
 
 [00:47:07] Art Bell:  
-Yeah, my only complaint is you seem to be doing the best you can to die again. Why do you always to be right? All right, folks. Up to my website you go at `www.artbell.com`. There has been a major archaeological discovery in Middle America. We've got the photographs of the artifacts. You go look for yourselves, and you tell us what we have found. And I shouldn't say we. I don't have a thing to do with it other than I guess breaking the news to you. But as you sift through these photographs, if your mind doesn't do a couple of paradigm twists, a sort of a Linda Blair twist, then you're not looking carefully. I'm Art Bell from the High Desert. This is Coast to Coast AM. Went to Egypt when he should not have and wore himself to a frazzle, will be with us only through this next segment, and we will continue with Robert Ghost Wolf. But we wanted to have Dan on because he was verifying so much of what you're hearing about tonight. Dan, again, thank you for training to be here. You had a site you wanted to mention to the public website.
+Yeah, my only complaint is you seem to be doing the best you can to die again. Why do you always have to be right? All right, folks. Up to my website you go at `www.artbell.com`. There has been a major archaeological discovery in Middle America. We've got the photographs of the artifacts. You go look for yourselves, and you tell us what we have found. And I shouldn't say we. I don't have a thing to do with it other than I guess breaking the news to you. But as you sift through these photographs, if your mind doesn't do a couple of paradigm twists, a sort of a Linda Blair twist, then you're not looking carefully. I'm Art Bell from the High Desert. This is Coast to Coast AM. Went to Egypt when he should not have and wore himself to a frazzle, will be with us only through this next segment, and we will continue with Robert Ghost Wolf. But we wanted to have Dan on because he was verifying so much of what you're hearing about tonight. Dan, again, thank you for training to be here. You had a site you wanted to mention to the public website.
 
 [00:48:32] Dannion Brinkley:  
 Yeah, it's just Twilight Brigade. It's Danny Dannion dot com. I'm gonna get Finley, get me a website, Art.
@@ -806,7 +806,7 @@ Well, they sure took a lot of vacations and brought home a lot of great treasure
 Well, I'm telling you, this is not going to go down well in a lot of places. It-it just isn't. Robert, when if ever are you going to make public the location of these artifacts?
 
 [00:59:24] Robert Ghost Wolf:  
-When we go into the actual other chambers, right now we're going to rubble, and then I think that one of the things we're going to do is to bring you in there with a camera.
+When we go into the actual other chambers, right now we're going through rubble, and then I think that one of the things we're going to do is to bring you in there with a camera.
 
 [00:59:35] Art Bell:  
 You, I'd love it. You know there are more chambers already.
@@ -956,7 +956,7 @@ I've got a couple of questions, and then we're going to go to the phones. All ri
 I'm going to say that at There's some things that we have not put up here. I mean, like I said, we have over 200 artifacts that I've seen. I have close to 2,000 photographs. There are things there that indicate that that could be a total probability, and then beyond that, we go into a personal understanding, which is that it's totally probable because it happens.
 
 [01:10:58] Art Bell:  
-You know, it reminds me of the beginning of Close Encounters of the Third Kind. You remember they're out in the desert, middle of the desert, and the airplanes that disappeared in the Bermuda Triangle are all sitting there, brand new with a gas in them, and it's just unbelievable. All right, here's one more. I just wanted to say that it's a really great show tonight. Great topic. Wondering if you were aware that the timeline that Robert and your guests are talking about, with regard to these artifacts, is the same basic timeline that the Book of Mormon is setting. The Book of Mormon also says that these people wrote in a form of revised Egyptian. Is it possible that Joseph Smith was indeed a prophet, and the Book of Mormon is all true? I'd like to hear you and your guests discuss this issue. Has it been brought up to you?
+You know, it reminds me of the beginning of Close Encounters of the Third Kind. You remember they're out in the desert, middle of the desert, and the airplanes that disappeared in the Bermuda Triangle are all sitting there, brand new with a gas in them, and it's just unbelievable. All right, here's one more. Art, I just wanted to say that it's a really great show tonight. Great topic. Wondering if you were aware that the timeline that Robert and your guests are talking about, with regard to these artifacts, is the same basic timeline that the Book of Mormon is setting. The Book of Mormon also says that these people wrote in a form of revised Egyptian. Is it possible that Joseph Smith was indeed a prophet, and the Book of Mormon is all true? I'd like to hear you and your guests discuss this issue. Has it been brought up to you?
 
 [01:11:50] Robert Ghost Wolf:  
 It's been brought up to me several times. I am not at all qualified to be an expert on that book. From what I understand and people who I have discussed this with um it's an absolute affirmation as to the information in the book. As far as the historical records, as far as accuracy, again, I'm not the expert to speak about that. But as you go through what we have here, just on the site, yes, it talks about everything from the Ark of the Covenant to the priesthood of Aaron, who was Moses's brother. It talks about how it came here. We have a picture on one of those stones, which is obviously the Ark of the Covenant. Next to it, we have a seal of Solomon.
@@ -1478,7 +1478,7 @@ Yep, but you never know. My second.
 If it is, I'm going to send Art in first.
 
 [01:49:42] Caller 8 (Dan):  
-Yeah, right. My second question is: two and a half years ago, when you were showing your amulet, yes, okay, I just gotten back from the Philippines, and had someone scan it and send you a disk. Oh yeah, that you could take a look at it. Ironically, similar. Yeah, very similar. And I found that in a sacred cave in the Philippines, and there's all kinds of things that were there.
+Yeah, right. My second question is: two and a half years ago, when you were showing your amulet, yes, okay, I had just gotten back from the Philippines, and had someone scan it and send you a disk. Oh yeah, that you could take a look at it. Ironically, similar. Yeah, very similar. And I found that in a sacred cave in the Philippines, and there's all kinds of things that were there.
 
 [01:50:09] Robert Ghost Wolf:  
 Write to me again so we can contact on that.
@@ -1670,7 +1670,7 @@ Well, thank you very much.
 All right, take care, sir. First time caller line, you're on the air with Robert Ghost Wolf.
 
 [01:57:07] Caller 13 (Stuart):  
-Aloha, this is Stuart on Maui, listening to KHVH out of Honolulu, Hawaii's Real Radio 830. Thank you, Rob. Aloha, thank you, Robert, very much for the work that you're doing. I'm delighted in what you're discovering, but I'm not surprised. Reason being, there's a vast amount of evidence and information which has recently come to light, which offers a paradigm, including, I would say, a full explanation into which or for which this into which what you're discovering would fit. And of course, I would very anxious and appreciative if you could make time available. I would like to share this with you, and if it's ever appropriate with the Art Bell audience,
+Aloha, this is Stuart on Maui, listening to KHVH out of Honolulu, Hawaii's Real Radio 830. Thank you, Rob. Aloha, thank you, Robert, very much for the work that you're doing. I'm delighted in what you're discovering, but I'm not surprised. Reason being, there's a vast amount of evidence and information which has recently come to light, which offers a paradigm, including, I would say, a full explanation into which or for which this into which what you're discovering would fit. And of course, I would be very anxious and appreciative if you could make time available. I would like to share this with you, and if it's ever appropriate with the Art Bell audience,
 
 [01:57:54] Art Bell:  
 Do you think what is being discovered here will be spread? The news will spread, and that paradigms will shift, or that it will be essentially in some way reburied.
