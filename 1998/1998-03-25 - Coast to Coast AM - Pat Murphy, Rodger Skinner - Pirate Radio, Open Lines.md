@@ -2983,7 +2983,7 @@ Really?
 Sure. I think you would chuckle beyond belief.
 
 [02:27:58] Art Bell:  
-I really would. I've got to sit here and think, could I play those for my audience and get away with it?
+I really would. I'm going to sit here and think. Could I play those for my audience and get away with it?
 
 [02:28:03] Pat Murphy:  
 Some of it you could.

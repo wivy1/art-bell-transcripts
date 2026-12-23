@@ -2205,7 +2205,7 @@ Good morning.
 Hi there. Where-
 
 [02:28:17] Caller 17 (Two Bears):  
-We're in Nashville, Tennessee, listening on WWTN.
+I'm in Nashville, Tennessee, listening on WWTN.
 
 [02:28:21] Art Bell:  
 The 100,000-watt monster. Yes, sir.
