@@ -566,7 +566,7 @@ Oh, yes, yes, yes, yes. But I mean, when we get right down to it, we're saying o
 That's true. But let me throw one other thing in here. The person in Rainbow Valley that we were talking to says that she thought either this had to do maybe with drug enforcement exercises or border, you know, containing our borders. And this was a training exercise. But the BLM land was open for everybody, and then it is a denied access. And she says that's exactly where this is happening. And I'll be in contact with her tomorrow again because I'd like to have her come forward. I think she will.
 
 [00:56:53] Art Bell:  
-All right. If the DEA did it though, by now the DEA should have come forward to settle this. I mean, this has been saturation nationwide, and I think it is a reasonable expectation that some official, if there really was an official explanation, would have come forward by now.
+All right. If the DEA did it though, by now the DEA should have come forward to settle this. I mean, this has been saturation nationwide, and I think it is reasonable, a reasonable expectation that some official, if there really was an official explanation, would have come forward by now.
 
 [00:57:15] Caller 1 (Richard Motzer):  
 Jim, get that written statement from that captain saying that they're tired of it. I'd like to have that in your hands. Ask him to get that for you.
@@ -848,7 +848,7 @@ Do it. I thought the audiences need to hear the tape. If I said that, I'm willin
 All right, let me try to get. I got to put an AC adapter on the camera. Let me try to get the proper tape and find the spot.
 
 [01:13:18] Art Bell:  
-You got a good eight or nine minutes.
+You've got, look, a good eight or nine minutes.
 
 [01:13:21] Caller 1 (Richard Motzer):  
 All right, I will try my best, buddy.
@@ -896,7 +896,7 @@ I just want to know how I'm going to patch it. Okay, I'll figure it out here.
 It doesn't matter. I mean, you can if it's an answering machine, right? Is what it is.
 
 [01:14:58] Caller 1 (Richard Motzer):  
-Oh no, no. What I did. Oh, excuse me, What I did was I turned my eight millimeter camcorder on and photographed the answer machine as I pushed to play the message. Yeah, I have it archived on eight millimeter camcorder film. It was easy enough. It was on the answer machine. I could just push the button. So I'm sorry you didn't understand what I'm up against on this end. I have to first of all get the camcorder out. I got to put an audio patch out.
+Oh no, no. What I did. Oh, excuse me, Art. What I did was I turned my eight millimeter camcorder on and photographed the answer machine as I pushed to play the message. Yeah, I have it archived on eight millimeter camcorder film. It was easy enough. It was on the answer machine. I could just push the button. So I'm sorry you didn't understand what I'm up against on this end. I have to first of all get the camcorder out. I got to put an audio patch out.
 
 [01:15:22] Art Bell:  
 Yeah. Well, to get an audio, I mean you can. Yeah, that's true. You've got to find a way to get some audio. Right.
