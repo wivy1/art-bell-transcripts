@@ -52,7 +52,7 @@ Yep, I just received it yesterday.
 And okay, good. Well, Monty.
 
 [00:25:09] Caller 1 (Monty):  
-And it's great.
+Man, it's great.
 
 [00:25:11] Art Bell:  
 It is the single most powerful AM radio ever produced. I have never seen anything like it.
@@ -793,7 +793,7 @@ It doesn't seem like Yeltsin has very long to go.
 No, Yeltsin's in the hospital. He hasn't got much long, much longer to go. So it's a combination of things, but I often, you know.
 
 [00:59:17] Art Bell:  
-Now, do you do? May I ask this? Do you see them, or would you just say that it's sort of a subtle mental image or sense that you get, but you don't, or do you see clear pictures of the future?
+Now, do you do? May I ask this? Do you see them, or would you just say that it's sort of a subtle mental image or sense that you get, but you don't, you don't, or do you see clear pictures of the future?
 
 [00:59:35] Alan Vaughan:  
 I don't see pictures as clearly as some people do. I'm more oriented toward words. I often hear words that will describe the future event. I can feel it on a faster vibration. It feels different from like ordinary thoughts in your head, and it's a matter of practice. And I've been at this for a long time now, so I've learned how to discriminate.
