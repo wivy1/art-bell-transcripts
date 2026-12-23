@@ -860,7 +860,7 @@ Well, yes, according to you, that cave art could not be thirty.
 No, no, no, no, no, absolutely not. No, it's not that old. But I'm just saying, even the evolutionists, they'll talk about these things and they'll throw this stuff out at us, but we never really think it through, because even if that timing was correct, it's impossible for somebody thirty thousand years ago to have known what they look like because they're not going to find the bones till 1841.
 
 [01:05:23] Art Bell:  
-Steve, when you go outside at night and you look at the stars and you realize, I don't know if you where is it you are now.
+Steve, when you go outside at night and you look at the stars and you realize, I don't know if you were, where is it you are now.
 
 [01:05:30] Steve Grohman:  
 Right now we are in Mount Carmel, Pennsylvania.
@@ -914,7 +914,7 @@ And did God say we were the only ones?
 Well, he didn't say it in that exact tone, but what he did say is he made the sun, moon, and stars, and he talks about them in Amos. He talks about them in Job. He talks about them in Psalm. I mean, there are several places where he talks about them. Well, so it's not like it's a foreign concept to us.
 
 [01:08:32] Art Bell:  
-I'm got you, but Steve, imagine this for a second, and we've been toying with this idea for the last couple of days: an alien lands on Earth, maybe on the south lawn of the White House. God help it! And it comes out, and in its hand is roughly a copy of our Bible. Your attitude would be what?
+I've got you, but Steve, imagine this for a second, and we've been toying with this idea for the last couple of days: an alien lands on Earth, maybe on the south lawn of the White House. God help it! And it comes out, and in its hand is roughly a copy of our Bible. Your attitude would be what?
 
 [01:08:54] Steve Grohman:  
 Well, I don't know. I'd have to wait till that would happen, I think. But of course, it would depend. I mean, at first, I would probably assume it to be not true, not real, a hoax. Yes, and it wouldn't certainly be the first time that not necessarily in that issue, on that issue, but just the evolutionist in general have built up a lot of you know hopeful examples of things.
@@ -1982,7 +1982,7 @@ I know, I know, I know. I know. I appreciate your call, sir. I'm sorry, I don't 
 Oh, I'm calling from Winnipeg, Manitoba, Canada.
 
 [02:07:52] Art Bell:  
-All right. Hold on, we have an echo here. Turn your radio off. That's very important. Now let me see if I can get rid of the echo. Say, that's better.
+All right. Hold on, we have an echo here. Turn your radio off. That's very important. Now let me see if I can get rid of the echo. Say something. That's better.
 
 [02:08:01] Caller 9 (Val):  
 Well, I'm so happy I got through. My name is Val. I'm not short for Valentine. And I want to tell you about a dream that I had about a month ago.
@@ -1997,7 +1997,7 @@ No, no, but I just want to tell the listening audience, okay?
 What is your dream?
 
 [02:08:18] Caller 9 (Val):  
-All right, well, okay. I was kind of listening to the radio and I was kind of sleeping, and I was weren't really sleeping when I had this dream.
+All right, well, okay. I was kind of listening to the radio and I was kind of sleeping, and I was really sleeping when I had this dream.
 
 [02:08:28] Art Bell:  
 Yeah.
@@ -2270,7 +2270,7 @@ Well, I don't know. Maybe. Move into the kitchen.
 Okay. Can't hear her.
 
 [02:15:36] Art Bell:  
-There are many would say that's where you belong anyway.
+There are many who would say that's where you belong anyway.
 
 [02:15:38] Caller 12:  
 In the kitchen. I
@@ -2498,7 +2498,7 @@ Right above North Dakota.
 I know. Scary. I never knew a thing about Canada. Now I'm learning so much.
 
 [02:22:17] Caller 13:  
-Yeah. See, you said we can call in about just about anything.
+Yeah. See, you said we can call in just about anything.
 
 [02:22:20] Art Bell:  
 That's right.
@@ -3407,7 +3407,7 @@ When's your next show about nanotechnology?
 Oh, anytime. I just did one, as you know, on nanotechnology, with Charles Ostman, and I'll do another. And I'm also going to have at some point Dr. Klatz back on. He leads a team of physicians who are looking into this whole question of immortality. They're doing the hard research on human growth hormone and telomeres and all the things they're looking at now that may soon result in much longer lives and then ultimately immortality. So I'll have him on again too.
 
 [02:53:13] Caller 20 (Shane):  
-Wow, well, great! I love your show.
+Wow. That's great. I love your show.
 
 [02:53:16] Art Bell:  
 Thank you.
