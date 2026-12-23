@@ -91,10 +91,10 @@ Yeah, I'll be kind of interested because basically you've got two things from th
 I agree.
 
 [00:26:31] Caller 1:  
-You know, I agree.
+You know, I
 
 [00:26:32] Art Bell:  
-I agree, and I'm willing to submit this photograph for testing. Believe me.
+Agree, and I'm willing to submit this photograph for testing. Believe me.
 
 [00:26:35] Caller 1:  
 Yeah. So I would be kind of interested to see.
