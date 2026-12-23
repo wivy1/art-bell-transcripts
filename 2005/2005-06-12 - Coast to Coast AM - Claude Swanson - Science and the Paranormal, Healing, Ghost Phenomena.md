@@ -529,7 +529,7 @@ I'm so glad you've come back to New York.
 Well, listen, my dear, WABC was with me all my childhood, I grew up listening to Cousin Brucie.
 
 [00:35:18] Caller 14:  
-I've only started listening to radio about ten years. I never listened to the radio.
+I've only started listening to the radio about ten years. I never listened to the radio.
 
 [00:35:22] Art Bell:  
 Really?
