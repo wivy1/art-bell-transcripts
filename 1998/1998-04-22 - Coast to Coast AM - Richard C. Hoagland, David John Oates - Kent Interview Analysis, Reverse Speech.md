@@ -620,7 +620,7 @@ Yes, that's very clear. But again, they were smart.
 Yep.
 
 [00:47:05] Art Bell:  
-What does that mean?
+Was that me?
 
 [00:47:07] David John Oates:  
 Once again, it's not related to the forward dialogue. He's clearly talking about someone else. You put that with the reversal we do with the snide bigot. They were smart. I started to see an ulterior motive here, a plan running out. They were smart in setting up this entire scenario. Is how I came to the conclusion as I did more and more reversals.
