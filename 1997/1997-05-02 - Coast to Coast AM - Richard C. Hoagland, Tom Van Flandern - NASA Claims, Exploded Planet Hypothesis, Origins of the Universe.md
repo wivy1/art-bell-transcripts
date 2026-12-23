@@ -1662,10 +1662,10 @@ Yes.
 That their stated agenda is not in consonance with their real agenda.
 
 [02:17:57] Art Bell:  
-Yes, I know, but that, but and Cydonia, the the argument or the debate, better said, could be on purely on
+Yes, I know, but that, but and Cydonia, the the argument or the debate, better said, could be on purely on science, right?
 
 [02:18:09] Tom Van Flandern:  
-Science, right? That's right, it could, and you could act as moderator and make sure that people don't interrupt one another or hurl insults. Keep it on topic and on science and on merit.
+That's right, it could, and you could act as moderator and make sure that people don't interrupt one another or hurl insults. Keep it on topic and on science and on merit.
 
 [02:18:20] Art Bell:  
 That's my idea.

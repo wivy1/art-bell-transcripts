@@ -1091,10 +1091,10 @@ I'm trying to come as close as possible, art, to give the people as much warning
 Oh, okay.
 
 [01:06:01] Evelyn Paglini:  
-Now you mentioned about the bird flu, and there are so many people out there who have an expertise in that area. So I'm not going to touch that
+Now you mentioned about the bird flu, and there are so many people out there who have an expertise in that area. So I'm not going to touch that one.
 
 [01:06:09] Art Bell:  
-One. Well, only that I'm reading a new news story every weekend or two about where the bird flu is now, and now we're expecting it in the U.S. from birds that are going to come from Asia. So clearly, the bird flu is now spreading around the world. It's in Europe. It's going around the world. The only question, Evelyn, and it's the big one, and that is if it becomes transmissible human to human. We have just an unimaginable horror. Yeah, we
+Well, only that I'm reading a new news story every weekend or two about where the bird flu is now, and now we're expecting it in the U.S. from birds that are going to come from Asia. So clearly, the bird flu is now spreading around the world. It's in Europe. It's going around the world. The only question, Evelyn, and it's the big one, and that is if it becomes transmissible human to human. We have just an unimaginable horror. Yeah, we
 
 [01:06:39] Evelyn Paglini:  
 Have a pandemic on our hands.

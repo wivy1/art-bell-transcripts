@@ -544,10 +544,10 @@ That's correct,
 And I sense that you know perhaps we maybe we're looking at this from the wrong side of the microscope or the telescope, in the sense that you know maybe it's when we go quiet, when we really just don't even focus on anything, and you know, in other words, we didn't know the verdict for OJ Simpson. We did not know what was coming with 9/11. At least most of us didn't, and so what we're sensing is this kind of a you know breathless state, this almost a meditative state, and what we're seeing with the random event generators is basically the lack of disturbance of the field. In other words, we cut out the noise that most of us, you know, the chit chat that most of us are doing most of the time, and all of a sudden, what they're registering is this non disturbance in the field.
 
 [01:14:35] Art Bell:  
-Well, that's right. In other words, as these random number generators become non random, something's up, or something's
+Well, that's right. In other words, as these random number generators become non random, something's up.
 
 [01:14:45] John Jay Harper:  
-Down. You know, something might be zeroed out, like hitting a reset button.
+Or something's down. You know, something might be zeroed out, like hitting a reset button.
 
 [01:14:51] Art Bell:  
 Huh. All right. There's the Schumann resonance cavity frequency that Gregg Braden speaks to as linking the core of the Earth with the magnetosphere and our theta brainwave frequency, which is also about 7.8 cycles per second. Yes.
