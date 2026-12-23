@@ -868,7 +868,7 @@ Yeah, Art. You were just talking about the Vatican. It'd be interesting to see w
 Where are you, sir?
 
 [01:03:00] Caller 18:  
-York.
+Rochester, New York.
 
 [01:03:01] Art Bell:  
 Rochester, okay. The

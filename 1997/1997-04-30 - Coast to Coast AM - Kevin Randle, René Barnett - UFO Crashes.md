@@ -607,7 +607,7 @@ Yes. But that's it. The news media, unfortunately, has got to get their story ri
 That's right. Well, and that's it.
 
 [00:59:11] Kevin Randle:  
-We we take a look at the Heaven's Gate cult, and it has nothing to do with don't know why the the comet that we had the year before wasn't the
+We we take a look at the Heaven's Gate cult, and it has nothing to do with UFOs in reality. And I don't know why the the comet that we had the year before wasn't the
 
 [00:59:22] Art Bell:  
 Marker for them. I don't either. Neil
