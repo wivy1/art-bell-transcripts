@@ -1946,7 +1946,13 @@ Either way, hot poker.
 Well, you know what? Unfortunately, it's human wiring because it seems like the majority of our species, you know, has a propensity towards selfish behavior, and unfortunately, you know, we're not the most cooperative animal out there, which is why we seem to be tearing ourselves apart, limb from limb. But yes, it's part of the human condition, and you know, and I'm stuck here amongst it all. And yes, it's true. I'm not claiming that these men are possessed by the evil forces of Satan, but just that whether they're nature or they're nurture, they're just not the nicest people.
 
 [02:30:05] Art Bell:  
-Whatever it is, but he wants it treated with a hot poker, nevertheless. Nevertheless, on the international line, you're on the air with Matthew Alper. Hi.
+Whatever it is.
+
+[02:30:06] Matthew Alper:  
+Whatever it is.
+
+[02:30:07] Art Bell:  
+But he wants it treated with a hot poker, nevertheless. Nevertheless, on the international line, you're on the air with Matthew Alper. Hi.
 
 [02:30:14] Caller 10:  
 Hi there.
