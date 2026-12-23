@@ -833,7 +833,7 @@ Ghost in the machine, right?
 Ghost in the machine, yeah. Okay, we can squeeze one more in. Let's do it.
 
 [01:10:02] Patrick Burns:  
-All right. This one, another name comes through. This was in Calhoun Square as well, I believe. This goes back a couple of months ago, and you'll hear the name Chuck being called out. Let me stop. Let me bring that up. I'm sorry.
+All right. This one, another name comes through. This was in Calhoun Square as well, I believe. This was back a couple of months ago, and you'll hear the name Chuck being called out. Let me stop. Let me bring that up. I'm sorry.
 
 [01:10:28] Patrick Burns (recording):  
 If Amy's not here, who's here?

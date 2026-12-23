@@ -742,7 +742,7 @@ Well, I hope we have the cure for death, Art, but yes, okay, but there's an adva
 It would be interesting. I certainly agree with you, but it also could be catastrophic. That thought in mind, Walnut Creek, you're on the air with Seth. It's Midnight. Hi.
 
 [00:57:49] Caller 2:  
-Hi, Art. It's an honor to speak to you. And I'm calling from Walnut Creek, California. Good evening, Seth. I'm not a comedian. I'm not trying to be funny. There's just some weird things that pop up in my head every so often, and I've wondered. Nobody can seem to answer this question. I'll email people. Nobody gets back to me. Nobody has an answer. I'm wondering: Is there anything slower than not moving?
+Hi, Art. It's an honor to speak to you. And I'm calling from Walnut Creek, California. Good evening, Seth. I'm not a comedian. I'm not trying to be funny. There's just some weird things that pop up in my head every so often, and I've wondered. Nobody can seem to answer this question. I've emailed people. Nobody gets back to me. Nobody has an answer. I'm wondering: Is there anything slower than not moving?
 
 [00:58:16] Art Bell:  
 Is there anything slower than not moving? I think it's interesting twist on how high is the sky, right?

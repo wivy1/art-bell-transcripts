@@ -1869,7 +1869,7 @@ I sure do.
 Still working on that last one. Okay, so proceed. Jury, please listen.
 
 [01:07:34] Caller 29 (Ralph):  
-Probably about, let's see, this happened about 20 years ago. I picked up a car for my daughter. She was going to school in Alabama. I lived in Georgia. There's a manual car driving the car from Alabama to Georgia. It was a four-lane highway.
+Probably about, let's see, this happened about 20 years ago. I picked up a car for my daughter. She was going to school in Alabama. I lived in Georgia. There's a manual car driving the car from Alabama to Georgia. It's a four-lane highway.
 
 [01:07:52] Art Bell:  
 Yes.

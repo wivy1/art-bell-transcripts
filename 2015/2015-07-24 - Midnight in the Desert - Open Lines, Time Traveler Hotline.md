@@ -1320,7 +1320,7 @@ So yeah, so I'm talking to my wife on the phone, and I tell her, and she says, "
 Yeah, well, that would do it. So nothing paranormal about that.
 
 [01:20:19] Caller 11 (John):  
-Nothing. All right, so that's just connected. Anyway, it's great to have you. I'm one of those people that love to hear you on the radio. I've been listening forever, and you've captured it, man. You're riding the wave. You've conquered it. It's good to hear it.
+Nothing. All right, so that's just connected. Anyway, it's great to have you. I'm one of those people that love to hear you on the radio. I've been listening forever, and you've captured it, man. You're riding the wave. You conquered it. It's good to hear it.
 
 [01:20:30] Art Bell:  
 Thank you, buddy.
@@ -1791,7 +1791,7 @@ Hey, Art, it's a pleasure to finally talk to you.
 Well, thank you.
 
 [01:38:32] Caller 17 (Ray):  
-I just want to say from Oregon, a big fan and good friend of mine, Chad, who's also a big fan. We're very happy to have you back on the air.
+I just want to say from Oregon, a big fan and good friend of mine, Chad, is also a big fan. We're very happy to have you back on the air.
 
 [01:38:40] Art Bell:  
 It's great to be here. Are you where in Oregon are you?

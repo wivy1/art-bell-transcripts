@@ -299,7 +299,7 @@ Well, I have noticed something very different about Midnight in the Desert.
 Yes,
 
 [00:22:23] Art Bell:  
-And that is that over the period of time we've been on now, what is it, seven weeks? That's like a record, you know? And I've noticed that the oh, there's Debbie calling. Okay. Let me answer that, Debbie. Are you there?
+And that is that over the period of time we've been on now, what is it, seven weeks? That's like a record, yeah. And I've noticed that the oh, there's Debbie calling. Okay. Let me answer that, Debbie. Are you there?
 
 [00:22:37] Debbie Anderson:  
 I'm here.

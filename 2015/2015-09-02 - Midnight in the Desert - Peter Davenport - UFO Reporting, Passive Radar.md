@@ -125,7 +125,7 @@ Nine letters, one word. They can go right there, and we've got, as I mentioned e
 Wow. How does your organization interact with MUFON, which is sort of the official? I don't know. MUFON is. You tell me what MUFON is compared to what you do,
 
 [00:24:01] Peter Davenport:  
-Yeah, yeah. Well, MUFON is a much larger organization. They're a membership-based organization. They send out about three thousand of their journals every month. They have more more members than that who do not take the journal, or they're in households that already receive the journal. And they're more involved in research and investigation than I am. The National UFO Reporting Center, on the other hand, is principally a conduit of information. People who see something need somebody to talk to immediately,
+Yeah, yeah. Well, MUFON is a much larger organization. They're a membership-based organization. They send out about three thousand of their journals every month. They have more more members than that who do not take the journal, or they're in households that already received the journal. And they're more involved in research and investigation than I am. The National UFO Reporting Center, on the other hand, is principally a conduit of information. People who see something need somebody to talk to immediately,
 
 [00:24:37] Art Bell:  
 Right?

@@ -198,7 +198,7 @@ I'm sorry, I don't like red eyes, Ken. Not even a little.
 Wow. So this is kind of hitting a nerve, huh? These giant red eyes. Are you envisioning that?
 
 [00:35:23] Art Bell:  
-Yeah, I don't like that. I really, really. I'm. There are a few things in life that scare me. Red eyes, definitely one of them. When I was a kid, I always envisioned red eyes in my closet, and I kept the door shut, the closet door shut, all the time for that reason. Anyway, so Mothman is said to have red eyes, huh? Glowing red eyes.
+Yeah, I don't like that. I really, really. I'm. There are a few things in life that scare me. Red eyes, definitely one of them. When I was a kid, I always envisioned red eyes in my closet, and I kept the door shut, closet door shut, all the time for that reason. Anyway, so Mothman is said to have red eyes, huh? Glowing red eyes.
 
 [00:35:47] Ken Gerhard:  
 Red eyes, and some people have claimed that you know when they were looking into these eyes that they basically lost you know all control, fell into a hypnotic trance-like state. But the really frightening thing is that Mothman's behavior. There have been many accounts of Mothman chasing cars at speeds approaching 100 miles an hour. His sole purpose seems to be to absolutely terrify human beings. And you know, obviously, the story is that there were literally dozens, or according to researcher John Keel, hundreds of sightings of the Mothman beginning in November of 1966 with the Scarberry-Mallette sighting, and then over the course of that next year, there were literally you know dozens or hundreds of sightings of this Mothman creature in and around the sleepy little town of Point Pleasant, West Virginia.
