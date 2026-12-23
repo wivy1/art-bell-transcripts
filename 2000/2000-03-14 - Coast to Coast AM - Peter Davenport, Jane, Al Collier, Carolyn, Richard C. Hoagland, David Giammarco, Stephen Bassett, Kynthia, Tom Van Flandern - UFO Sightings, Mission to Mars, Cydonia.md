@@ -1058,7 +1058,7 @@ He left himself open. McCain may or may not have strong views on this. I think h
 Okay, Stephen, we're about out of time here. Do you want to direct the audience towards some sort of effort to do
 
 [01:27:25] Stephen Bassett:  
-All this? Well, all of these types of fax is Dick is conveniently made available on his website. They can go there get that information. The other thing I want to mention tonight: this is breaking news, and this is important.
+All this? Well, all of these types of fax is Dick is conveniently made available on his website. They can go there and get that information. The other thing I want to mention tonight: this is breaking news, and this is important.
 
 [01:27:36] Art Bell:  
 Yes.
@@ -1700,7 +1700,13 @@ You know, you said earlier, Art. You asked the question, did I think or did Tom 
 I think I said that.
 
 [02:27:37] Richard C. Hoagland:  
-And I think I can say yes. And I will give you one fact tonight. It's kind of like what happened between the time that a Carl panned this work. Carl Sagan panned the work on Cydonia viciously, and then the book written on his deathbed, you know, The Demon-Haunted World. He basically said that Cydonia was science, and urged new missions to go back and get new pictures. Yeah, oh yes. Which of course was just the point when all the new missions kept disappearing, tried to go back and get new pictures. I think that Dan Goldin's change of heart, based on you know what he said Sunday about now ten years to go to Mars, the men and women. Yeah, he pulled that out of somehow. Has to be occasioned by something, and let's assume that we're dealing with sober skeptical science, which from '98 to now has taken every opportunity to get for a group of scientists, some kind of team inside the agency, the best pictures to analyze, so the administrator can basically build a case for a man mission to Mars.
+And I think I can say yes. And I will give you one fact tonight. It's kind of like what happened between the time that a Carl panned this work. Carl Sagan panned the work on Cydonia viciously, and then the book written on his deathbed, you know, The Demon-Haunted World. He basically said that Cydonia was science, and urged new missions to go back and get new pictures. Yeah.
+
+[02:27:58] Art Bell:  
+Oh, yes.
+
+[02:27:58] Richard C. Hoagland:  
+Which of course was just the point when all the new missions kept disappearing, tried to go back and get new pictures. I think that Dan Goldin's change of heart, based on you know what he said Sunday about now ten years to go to Mars, the men and women. Yeah, he pulled that out of somehow. Has to be occasioned by something, and let's assume that we're dealing with sober skeptical science, which from '98 to now has taken every opportunity to get for a group of scientists, some kind of team inside the agency, the best pictures to analyze, so the administrator can basically build a case for a man mission to Mars.
 
 [02:28:35] Art Bell:  
 Hey Richard, how much would it cost us to put on a man mission to Mars?
