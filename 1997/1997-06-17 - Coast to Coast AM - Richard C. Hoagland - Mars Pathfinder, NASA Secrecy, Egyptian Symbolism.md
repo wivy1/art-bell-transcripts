@@ -107,7 +107,7 @@ That was great. Thank you all. You know, what do you say after something like th
 Happy birthday, baby.
 
 [00:11:11] Art Bell:  
-And I've got a birthday pie in front of me, and I'm going to blow it out. I've got one candle. One candle. That's very appropriate. I don't want a birthday. Very funny. All right, here it is. I've got it. Thanks, thank you. All right, well, so much for my birthday. I'm trying not to think about it, you know. That was really, though, I thought a particularly wonderful tape. Thank you all from the bottom of my heart. Well, tonight, let's see how much trouble we can get in, and I suspect a substantial amount because Richard C. Hoagland is here, and Richard, like myself, has trouble as his little name. If it wasn't Charles, quick note for Stan who could not send me any earthquakes. Stan, you recorded that too early. We are showing a 6.6 a short time ago in the Aleutian Islands and a 5.6 in Argentina.
+And I've got a birthday pie in front of me, and I'm going to blow it out. I've got one candle. One candle. That's very appropriate. I don't want a birthday. Very funny. All right, here it is. I've got it. Thanks, thank you. All right, well, so much for my birthday. I'm trying not to think about it, you know. That was really, though, I thought a particularly wonderful tape. Thank you. Thank you all from the bottom of my heart. Well, tonight, let's see how much trouble we can get in, and I suspect a substantial amount because Richard C. Hoagland is here, and Richard, like myself, has trouble as his little name. If it wasn't Charles, quick note for Stan who could not send me any earthquakes. Stan, you recorded that too early. We are showing a 6.6 a short time ago in the Aleutian Islands and a 5.6 in Argentina.
 
 Also, this note, hi Art, did you hear about the weather in the Pacific Northwest? More tornadoes, more thunderstorms, torrential rain. The jet stream is absolutely weird. This time of year, it is supposed to be up by the border of the U.S. and Canada, but it's all the way down in the bottom of the Southern Plains. That's what they said on the Weather Channel today. From Laura. Laura, you are correct. The weather is strange, and I've been meaning to comment for days on this. I live in the desert. It is now mid-June, my birthday, 17th, and the desert should be cooking. We should be well above 100 degrees, and I must tell you, we still have snow on the mountain above me, and we've been getting, if we're luck, into the 80s every day. There is something very, very bizarre going on with the weather. I think, personally, it is the quickening, and that's the last thing I'll cover. And then we're off to a Manhattan, and Richard C. Hoagland.
 
@@ -254,7 +254,7 @@ And the little bright instance you have a copy. You can now go look at it and ma
 Right.
 
 [00:26:48] Richard C. Hoagland:  
-This city occupied a teeny, tiny fraction of that whole nightside moonlit pass
+This city occupied a teeny, teeny, tiny, tiny fraction of that whole nightside moonlit pass
 
 [00:26:57] Art Bell:  
 Until he zoomed in.
@@ -937,7 +937,7 @@ Bill Clinton told us this. Bob Dole told us this.
 Right.
 
 [01:16:46] Richard C. Hoagland:  
-You know the news media telling us this. NASA is telling us this. The NASA website at the Ames Research Center, the Pathfinder website, that's telling us this. In fact, the website is is very revealing because a lot of the data that we're going to lay out tonight, in terms of the disappearance of Pathfinder, is information gleaned directly and indirectly from NASA's own website. The neat thing now is that back in the days when I was covering space with Cronkite and all that, you would go to these NASA centers and you would say, pretty please, can I have some data, please, please, please? And they would look at you kind of scornfully and say, that's not for public release.
+You know the news media telling us this. NASA is telling us this. The NASA website at the Ames Research Center, the Pathfinder website, that's telling us this. In fact, the website is is very revealing because a lot of the data that we're going to lay out tonight, in terms of the disappearance of Pathfinder, is information gleaned directly and indirectly from NASA's own website. The neat thing now is that back in the days when I was covering space with Cronkite and all that, you would go to these NASA centers and you would say, pretty please, pretty please, can I have some data, please, please, please? And they would look at you kind of scornfully and say, that's not for public release.
 
 Now, because of the web, and because most of the system is honest, I mean, most of the engineers, most of these men and women really believe they're serving the best and the brightest and the most honored traditions of the United States of America. And so, with this incredible tool, the World Wide Web, they could not wait to put all this wonderful information out electronically all over the world. So, the guys that have a hidden agenda that are manipulating the system and trying to pull off different things than most of NASA even knows about, they're having a more difficult time because now we can read the tea leaves, as it were. In this case, the numbers. In this case, the Doppler plots and the mid-course maneuvers and all that. And we can discern a pattern that even the guys inside the system could not discern in years before, because they wouldn't have access to the paperwork. So the web is doing what it's supposed to do. It's democratizing the process art.
 
@@ -1381,13 +1381,13 @@ What would you see?
 Orion.
 
 [01:50:01] Richard C. Hoagland:  
-You would see Orion at nineteen point five degrees above the western horizon. Right.
+You would see Orion at nineteen point five degrees above the western horizon.
 
 [01:50:06] Art Bell:  
-I recall that.
+Right, I recall that.
 
 [01:50:07] Richard C. Hoagland:  
-No, no, this is on the twentieth.
+No, no, no. This is on the twentieth.
 
 [01:50:09] Art Bell:  
 I mean, you have said that before.
@@ -1889,7 +1889,7 @@ Richard. In 1969, I was at La Costa, Rancho Santa Fe area in California. Saw a n
 Okay, in the interest of time, we've got it.
 
 [02:31:05] Caller 7 (Susan):  
-Yes, I my curiosity. First of all, I don't know why I placed myself or have been placed for almost 30 years in this conversation involving UFOs and involving Egypt. I've always, however, felt that I never belonged to my family, and I've always felt left out that a UFO never contacted me. I don't know how I'm being used or what the purpose is for me having a house full of documentation of all sorts that I still haven't gotten rid of, and I have no use for it now. So I'd love to send that to you or to someone. Secondly, a friend died recently, willed me all her books. I just came back from Washington where I picked them up, and I was going to deliver them to my friend David Kaplan, who's working on the Mars probe at NASA. However, this woman's husband was Dr. Tony Calio, the former head of NOAA, and I have these books. They seem important. I'm not interested in them, and I seem to be getting to what's next. I would not be on the phone with you tonight, nor would I have ever listened to this KTRH radio if there wasn't this tornado or level one hurricane winds here in Houston today, and I had no power. I couldn't go to sleep, and I put on the radio. So, the confluence of all of this, the synergy, the synchronicity. I called KTRH because I wanted to send a word to you. I couldn't get through, dialing for hours. Finally, I call KTRH. I got a very negative report about the two of you. That did not deter me, but the person was very helpful. Gave me your fax number and all these other numbers. I prepared a fax. My partner was trying to send it, couldn't get through, and there's some meaning in this. I intend to be an agent for change, and for the last 30 years, I've devoted myself to giving people wake-up calls.
+Yes, I my curiosity. First of all, I don't know why I placed myself or have been placed for almost 30 years in this conversation involving UFOs and involving Egypt. I've always, however, felt that I never belonged to my family, and I've always felt left out that a UFO never contacted me. I don't know how I'm being used or what the purpose is for me having a house full of documentation of all sorts that I still haven't gotten rid of, and I have no use for it now. So I'd love to send that to you or to someone. Secondly, a friend died recently, willed me all her books. I just came back from Washington where I picked them up, and I was going to deliver them to my friend David Kaplan, who's working on the Mars probe at NASA. However, this woman's husband was Dr. Tony Calio, the former head of NOAA, and I have these books. They seem important. I'm not interested in them, and I seem to be getting to what's next. I would not be on the phone with you tonight, nor would I have ever listened to this KTRH radio if there wasn't this tornado or level one hurricane winds here in Houston today, and I had no power. I couldn't go to sleep, and I put on the radio. So, the confluence of all of this, the synergy, the synchronicity. I called KTRH because I wanted to send a word to you. I couldn't get through, dialing, dialing for hours. Finally, I called KTRH. I got a very negative report about the two of you. That did not deter me, but the person was very helpful. Gave me your fax number and all these other numbers. I prepared a fax. My partner was trying to send it, couldn't get through, and there's some meaning in this. I intend to be an agent for change, and for the last 30 years, I've devoted myself to giving people wake-up calls.
 
 [02:33:11] Art Bell:  
 All right, ma'am, we have got to cut it off at this point. Contact Richard C. Hoagland. You've got his fax number. If you don't, I'll give it to you.
