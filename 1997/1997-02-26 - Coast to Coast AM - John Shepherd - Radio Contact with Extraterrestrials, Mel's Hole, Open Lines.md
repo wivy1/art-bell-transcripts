@@ -575,10 +575,10 @@ Is there any difference between what you were sending then and what you're sendi
 Yes, quite a degree of difference. At that time, of course, the transmitter, the only transmitter on the air, was the 150-watt V L V M B, vertical marker beacon, and that was just basically I had an amplifier wired up that would feed back on itself and would pulse and modulate, make all kinds of racket. That was the best way to describe it. And then after I got that refined to the point where I could control that racket and actually get exact tones or pulses and given time sequences, and I had a tone pulse transmitter, and that signal was what I started with. And then we added about a year later, I added this song from a humpback whale, and then music from the group Soft Machine, which was a rather interesting kind of almost fusion electronic jazz group. And then things just kept going on from there, and I got more and more involved in creating even my own music and signals to send out. And Mike, by nature, was artistically inclined. He had a real strong interest in these areas, music and so forth. And we often played together and created our own music, and even in live settings, recorded it, then brought it back and aired it. So it was kind of like a real grassroots create your own radio program radio station thing.
 
 [00:58:35] Art Bell:  
-Yep. All right. I've got a couple of people who would like to say hello to you. Sure. West of the Rockies, you're on the air with John Shepherd. Hello.
+Yep. All right. I've got a couple of people who would like to say hello to you. Sure. West of the Rockies, you're on the air with John Shepherd.
 
 [00:58:44] Caller 1 (Frank):  
-Yes.
+Hello. Yes.
 
 [00:58:44] Art Bell:  
 Hi.
@@ -698,10 +698,10 @@ Oh yes. Out of curiosity, what would any buyer do with this?
 I would imagine it would be a situation where either the person would want to would have to have the kind of eccentric degree of interest in electronics or in the UFO phenomena, or, say, a movie company or somebody that would want this for some use like that for filming or for studio for whatever.
 
 [01:07:59] Art Bell:  
-Yeah, that I can understand. All right, first-time caller line. You're on the air with John Shepherd in Michigan. Hello.
+Yeah, that I can understand. All right, first-time caller line. You're on the air with John Shepherd in Michigan.
 
 [01:08:08] Caller 2 (Jack):  
-Yes, my name is Jack.
+Hello. Yes, my name is Jack.
 
 [01:08:09] Art Bell:  
 Hi, Jack. Where are you?
@@ -770,10 +770,10 @@ True.
 So you're not exposed to that same resonance or energy frequency bombarding yourself all the time-it's changing constantly. More like a natural background kind of signal would be.
 
 [01:11:22] Art Bell:  
-Wildcard line, you're on the air with John Shepherd, Michigan. Hi. Hello.
+Wildcard line, you're on the air with John Shepherd, Michigan. Hi.
 
 [01:11:27] Caller 3 (Charlotte):  
-This is Charlotte.
+Hello. This is Charlotte.
 
 [01:11:28] Art Bell:  
 Hello, Charlotte. How are you?
@@ -1031,7 +1031,13 @@ Hello.
 Hi. Is this Art Bell?
 
 [01:39:47] Art Bell:  
-Yes. Turn your radio off, please. Okay. Why do I have this problem? Now he turned it off. Thank you.
+Yes. Turn your radio off, please.
+
+[01:39:50] Caller 7:  
+Okay.
+
+[01:39:51] Art Bell:  
+Why do I have this problem? Now he turned it off. Thank you.
 
 [01:39:58] Caller 7:  
 Art Bell?
@@ -1981,10 +1987,10 @@ Dreamland will most assuredly, either on the station you're now listening to or 
 Okay. Thank you very much, Art.
 
 [02:41:55] Art Bell:  
-All right. Take care. All things given time. West of the Rockies, you're on the air. Hello.
+All right. Take care. All things given time. West of the Rockies, you're on the air.
 
 [02:42:02] Caller 28:  
-Hi. Let me turn my radio off here.
+Hello. Hi. Let me turn my radio off here.
 
 [02:42:03] Art Bell:  
 Turn it off.
