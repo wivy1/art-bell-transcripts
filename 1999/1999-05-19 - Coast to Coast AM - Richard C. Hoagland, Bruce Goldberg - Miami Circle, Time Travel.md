@@ -503,7 +503,7 @@ All right.
 And that would give you Traksa, and that would give you a bunch of details with his picture there and details about who he is and how he is.
 
 [00:29:10] Art Bell:  
-All right, your website is coming to a screeching crawl. I'll get there eventually.
+All right, your website is coming to a screeching crawl. So I'll get there eventually.
 
 [00:29:16] Bruce Goldberg:  
 It's probably being hit on right now by a lot of people.
@@ -1205,7 +1205,7 @@ Well, I would love to connect with him sometime. We'd have a lot to discuss over
 Connect is indeed what you would do.
 
 [01:14:25] Bruce Goldberg:  
-Let me give you an example of law here, of a personal experience I had. The best vacation I ever had my entire life up until I moved to the West Coast was 1977. I went to Montego Bay, Jamaica. All right, and it was a lot of fun. I spent about a week there between Christmas and New Year's of 1977. And now it's eight years later, and I was in Baltimore, Maryland. And I said to myself, you know, it's cold out. I don't like this weather. I was just kind of fantasizing and saying to myself, I would really like to go to Montego Bay, but it was too late to make plans. So I said, why not use my teleportation technique? Other patients of mine have teleported. Why not me?
+Let me give you an example of law here, of a personal experience I had. The best vacation I ever had in my entire life up until I moved to the West Coast was 1977. I went to Montego Bay, Jamaica. All right, and it was a lot of fun. I spent about a week there between Christmas and New Year's of 1977. And now it's eight years later, and I was in Baltimore, Maryland. And I said to myself, you know, it's cold out. I don't like this weather. I was just kind of fantasizing and saying to myself, I would really like to go to Montego Bay, but it was too late to make plans. So I said, why not use my teleportation technique? Other patients of mine have teleported. Why not me?
 
 [01:15:00] Art Bell:  
 Yes.
@@ -1571,7 +1571,13 @@ Oh my heavens!
 Hey, next time you're in L.A., come to Woodland Hills. We'll have coffee.
 
 [01:34:59] Caller 1 (Jean):  
-Oh, great! Sounds wonderful. All right. Thank you so much.
+Oh, great! Sounds wonderful.
+
+[01:35:00] Art Bell:  
+All right.
+
+[01:35:00] Caller 1 (Jean):  
+Thank you so much.
 
 [01:35:01] Art Bell:  
 There you are. Wildcard line. You're on the air with Doctor Goldberg. Hi.
@@ -2216,7 +2222,7 @@ If you're doing time traveling, they actually leave the body and even teleport a
 Well, I've been told repeatedly I'm doing a lot on the spiritual planes. I'm very busy, very productive, but I sure am not on the physical.
 
 [02:08:56] Bruce Goldberg:  
-Well, maybe you see what happens. That let's say you're on the etheric plane, which is a really cool plane to go to, or you're on the other. The Earth plane compared to the physical to the etheric plane is like South Central Los Angeles to Bel Air. Okay, there's a big difference here. So if you want to learn, I tell you what, if you want to learn more about, check my website. I'm going to be doing several talks coming up in Burbank, Thousand Oaks for the MUFON people, and Art Bell Chat Club in Montclair in July. I'll be spending a lot of time, and there'll be a lot of time for Q and A, and I'll be able to go into much greater detail than I can during a radio thing where you have only limited time to answer a question.
+Well, maybe you see what happens. That let's say you're on the etheric plane, which is a really cool plane to go to, or you're on the other. The Earth plane compared to the physical to the etheric plane is like South Central Los Angeles to Bel Air. Okay, there's a big difference here. So if you want to learn, I tell you what, if you want to learn more about it, check my website. I'm going to be doing several talks coming up in Burbank, Thousand Oaks for the MUFON people, and Art Bell Chat Club in Montclair in July. I'll be spending a lot of time, and there'll be a lot of time for Q and A, and I'll be able to go into much greater detail than I can during a radio thing where you have only limited time to answer a question.
 
 [02:09:29] Caller 10 (Jeff):  
 So you're saying I should ask you in person?
