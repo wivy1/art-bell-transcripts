@@ -36,17 +36,23 @@ All right. If you wish, and he's close by, go ahead and put him on the phone, an
 [00:04:54] Fuz Rana:  
 Okay.
 
+[00:04:55] Fuz Rana:  
+Here he is.
+
 [00:04:55] Art Bell:  
-Here he is. It will work out eventually.
+It will work out eventually.
 
 [00:04:56] Fuz Rana:  
 Yes, it will.
 
-[00:04:58] Art Bell:  
+[00:04:58] Fuz Rana:  
 Here he is.
 
+[00:05:01] Hugh Ross:  
+Hello.
+
 [00:05:01] Art Bell:  
-Hello. Hi, Doctor Ross.
+Hi, Doctor Ross.
 
 [00:05:03] Hugh Ross:  
 Hello. Hi.
@@ -992,7 +998,7 @@ Well, I think that fits in that the evidence scientifically today for the existe
 Do you really think that's being fair to those who really do believe that they're able to be spiritual and are in fact very spiritual within themselves?
 
 [01:53:58] Hugh Ross:  
-Well, everybody is spiritual. I we are spiritual beings. We're compelled to worship something. Some people worship these little white balls on large green patches of green, chasing around with these little scepters we call golf clubs. And we all have our different aspects of worship. And I think it's just coming out in this way. I mean, I saw that when I was in the Soviet Union in the days of the communists. You know, belief in God was outlawed. What happened? People began to pursue occult physics. Government didn't ban that, so they were expressing their spirituality that way.
+Well, everybody is spiritual. I mean, we are spiritual beings. We're compelled to worship something. Some people worship these little white balls on large green patches of green, chasing around with these little scepters we call golf clubs. And we all have our different aspects of worship. And I think it's just coming out in this way. I mean, I saw that when I was in the Soviet Union in the days of the communists. You know, belief in God was outlawed. What happened? People began to pursue occult physics. Government didn't ban that, so they were expressing their spirituality that way.
 
 [01:54:36] Art Bell:  
 That goes on today in Russia.
