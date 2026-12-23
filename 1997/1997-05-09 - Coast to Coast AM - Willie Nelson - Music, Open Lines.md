@@ -2832,10 +2832,10 @@ So at that time he was in Los Angeles doing his first session that he'd ever don
 Boy, classic. The whole thing has been classic, Willie. We're out of time.
 
 [02:10:29] Willie Nelson:  
-Good. I mean, I don't mean good. I
+Good. I mean, I don't mean good.
 
 [02:10:33] Art Bell:  
-Mean, like you've hung in there for the entire five hours. What a total pleasure it's been.
+I mean, like you've hung in there for the entire five hours. What a total pleasure it's been.
 
 [02:10:38] Willie Nelson:  
 Same here.
