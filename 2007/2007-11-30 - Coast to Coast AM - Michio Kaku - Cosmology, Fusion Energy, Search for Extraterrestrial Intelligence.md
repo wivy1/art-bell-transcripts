@@ -146,10 +146,10 @@ You are.
 Yeah. Oh, hello, Art. It's great to talk to you. Today I saw a triangular shaped aircraft in the air about eight o'clock today.
 
 [00:28:50] Art Bell:  
-They're out there, all right. It
+They're out there, all right.
 
 [00:28:52] Caller 3 (Eric):  
-Was about. It was hovering over me a little bit over the trees for about a minute or so, and I was working at a ski resort at the time. And to my amazement, nobody else saw it, even though I kind of pointed it out.
+It was about, it was hovering over me a little bit over the trees for about a minute or so, and I was working at a ski resort at the time. And to my amazement, nobody else saw it, even though I kind of pointed it out.
 
 [00:29:04] Art Bell:  
 You mean you talk? You yelled at other people, look at that, and they didn't see it.
