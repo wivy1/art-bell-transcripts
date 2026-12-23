@@ -341,7 +341,7 @@ And he said, I want to see this and this and this. Then I said, Dannion, take th
 Why are you doing that now?
 
 [00:25:19] Zahi Hawass:  
-I really do not know. I said one thing. When I talked to Dannion last time, when I was here in summer, I said, "Dannion, I think I believe that the people who are listening to us now are the people who listened to your show for the last two years.
+I really do not know. I said one thing. When I talked to Dannion last time, when I was there in summer, I said, "Dannion, I think I believe that the people who are listening to us now are the people who listened to your show for the last two years.
 
 [00:25:35] Art Bell:  
 Yes,
@@ -752,7 +752,7 @@ Thank you.
 Doctor, again, you think there is no connection with Cydonia?
 
 [01:02:21] Zahi Hawass:  
-No, because there is no evidence that they see. You know, I would like anyone to show me what has been found in Mars.
+No, because there is no evidence that I see. You know, I would like anyone to show me what has been found in Mars.
 
 [01:02:28] Art Bell:  
 There was no magic about how the pyramids were built. You know how they were built, right?

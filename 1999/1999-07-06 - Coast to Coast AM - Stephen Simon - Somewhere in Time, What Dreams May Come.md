@@ -1531,7 +1531,7 @@ Drug?
 Yes, like a needle in my arm, and I was gone. My heart stopped. I stopped breathing. I was dead for about three or four minutes, and the CPR brought me back, and I completely changed my life around. So I will never go there again. Anyway, my question for Mr. Simon, sir, you mentioned earlier about going independent and Star Trek. The people of Star Trek and everything they have really good moral things going for their movies a lot of times, and like the condition of humanity. And I just wondered if there was any way that you could get people of Star Trek on board for the independent filmmaking crew. So that might give you a really good jump in the right direction.
 
 [02:06:50] Stephen Simon:  
-Well, it's an interesting idea. They certainly do do terrific work, and they certainly put together that a fascinating way of being able to do the subsequent Star Trek series. And it's an interesting idea, something we should think about.
+Well, it's an interesting idea. They certainly do do terrific work, and they certainly put together that a fascinating way of being able to do the subsequent Star Trek series. And it's an interesting idea, so I mean, we should think about.
 
 [02:07:05] Caller 9 (Shauna):  
 Okay, thank you.

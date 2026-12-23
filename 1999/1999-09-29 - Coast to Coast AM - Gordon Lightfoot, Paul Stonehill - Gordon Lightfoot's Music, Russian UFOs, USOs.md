@@ -47,7 +47,7 @@ Pointer Sisters, all of them, son of a preacher man, you know, did a lot of gosp
 Yeah, I got started real early on. My mother was into having me take piano lessons as well, you know, at that time. So the singing and the piano lessons-I got right into it really young.
 
 [00:05:18] Art Bell:  
-So music just grabbed you and never, I guess, never let go.
+Some music just grabbed you and never, I guess, never let go.
 
 [00:05:22] Gordon Lightfoot:  
 No, I really, I was wanting to make my living at it. I think by the time I was about ten, I'm sure of that.

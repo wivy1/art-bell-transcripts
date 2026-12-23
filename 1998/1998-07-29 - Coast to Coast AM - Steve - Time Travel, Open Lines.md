@@ -1394,7 +1394,7 @@ Let's see.
 You can pick it.
 
 [01:41:29] Caller 11 (Steve):  
-Okay. Let me see. If I had called last week, I could have told you if Clinton would testify, but we're too close to that now.
+Okay. Let me see. If I had called last week, I could have told you that Clinton would testify, but we're too close to that now.
 
 [01:41:36] Art Bell:  
 We certainly are. He's already said that he would, so that wouldn't be good. Now. Now, now, I, I'll tell you what you could tell us. Okay. How it turns out.
@@ -3488,4 +3488,4 @@ Me too. All right, listen. You've got the honor, so you get to say good night.
 Hey, that's great. From the crossroads of America, good night, world.
 
 [03:15:20] Art Bell:  
-That's it. That's how to do it. And we will be back tomorrow night. I don't know what we're going to do. Something else crazy. Then I do have a guest Friday night, Saturday morning, and boy, what a guest! So the adventure continues. I'm Art Bell from the High Desert, with the stars, obviously, you can look at my cam, are bright and clear. Good night.
+That's it. That's how to do it. And we will be back tomorrow night. I don't know what we're going to do. Something else crazy. Then I do have a guest Friday night, Saturday morning, and boy, what a guest! So the adventure continues. I'm Art Bell from the High Desert, where the stars, obviously, you can look at my cam, are bright and clear. Good night.

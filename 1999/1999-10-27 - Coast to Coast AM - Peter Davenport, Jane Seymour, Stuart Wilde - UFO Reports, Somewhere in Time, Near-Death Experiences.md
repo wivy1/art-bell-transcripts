@@ -1973,7 +1973,7 @@ Another question I had was like the coincidences.
 Stuart said, "Grab your private parts and go."
 
 [02:50:22] Caller 9:  
-Another question I had was like coincidences. Like you wrote the book The Quickening. He wrote a book, The Quickening. Yes. It's like a lot of coincidences seem to be going on. Yes.
+Another question I had was like coincidences. Like you wrote the book The Quickening. He wrote the book The Quickening. Yes. It's like a lot of coincidences seem to be going on. Yes.
 
 [02:50:32] Art Bell:  
 Oh, I don't know.
@@ -2012,7 +2012,7 @@ Yep. All right. When it was happening, though, I feel like somebody was standing
 Right. That's it. That's a typical description, frankly. First time caller line, you're on the air with Stuart Wilde. Hi.
 
 [02:51:49] Caller 10:  
-Hello, Art. Thanks for taking my call.
+Hello, Art. Please take my call.
 
 [02:51:51] Art Bell:  
 You bet.
