@@ -1256,7 +1256,7 @@ Art, is this you?
 Ah, it is me. Yes.
 
 [02:01:15] Caller 3:  
-Oh, it's great to hear you're back on the air.
+Oh, it's great to hear you back on the air.
 
 [02:01:19] Art Bell:  
 Thank you.

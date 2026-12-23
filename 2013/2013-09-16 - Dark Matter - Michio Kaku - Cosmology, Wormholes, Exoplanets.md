@@ -1808,7 +1808,7 @@ It is so nice to hear you on the air. I have missed you so much. You just don't 
 Thank you.
 
 [03:14:45] Caller 16 (Kirby):  
-Are you going? Is there any way that we can record shows on this? Are you going to set up some kind of a service where we can do it like they do on Brand X show, or you can buy some sort of a subscription so we can download the things and listen to them the next day?
+Are you going? Is there any way that we can record shows on this? Are you going to set up some kind of a service where we can do it like they do on Brand X show, or you can buy some sort of a subscription so you can download the things and listen to them the next day.
 
 [03:15:05] Art Bell:  
 Well, I know that you can actually do that. In other words, as far as I know, you're able to join Sirius XM, and the old hands at it here will let me know. But I think you can join either to listen to Sirius XM in your car, in your home with the right receiver, or you can listen on your phone. For example, I've got it on my iPhone, no problem. And you can listen to it on your computer. Now, of course, you could record on any of those devices and play it back. I think, in fact, if you've got the right receiver, it even offers a rewind, so that you can rewind an hour or two and play it. There's just all kinds of things available now. Is there on demand? I don't know. I'm sure that Sirius XM will provide me with the answer to that, but I would imagine there's some kind of, you know, on demand, or there will be if there isn't yet. That's the best answer I can give you. And you are now on the air on Dark Matter. I'm Art Bell. Hi.

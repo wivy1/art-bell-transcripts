@@ -269,7 +269,7 @@ In his where he lived in Palomar Terraces, and he got some great photographs. An
 Perhaps you could describe it here.
 
 [00:45:03] Timothy Good:  
-Essentially, yes, certainly. This is something that went on for decades around the world. Actually, official meetings with aliens who collaborated with some of our scientists and people from all walks of life. It went on for a very long time. And were it not for the fact that I met one of the people who was involved for forty years, I would have been extremely sceptical. But this was absolutely on the level, and the amount of information that has been passed, including technological information, provided for me by Professor Stefano Breccia, who sadly died a couple of years ago. I got to know him, and my girlfriend and I visited him on two occasions in Italy, and we got a tremendous amount of information. He was a scientist; he lectured at the Russian Academy of Sciences, and so on and so forth. And he had meetings with these people on a regular basis for nearly forty years.
+Essentially, yes, certainly. This is something that went on for decades around the world. Actually, official meetings with aliens who collaborated with some of our scientists and people from all walks of life. It went on for a very long time. And were it not for the fact that I met one of the people who was involved for forty years, I would have been extremely sceptical. But this was absolutely on the level, and the amount of information that has been passed, including technological information, provided for me by Professor Stefano Breccia, who sadly died a couple of years ago. I got to know him, and my girlfriend and I visited him on two occasions in Italy, and he got a tremendous amount of information. He was a scientist; he lectured at the Russian Academy of Sciences, and so on and so forth. And he had meetings with these people on a regular basis for nearly forty years.
 
 [00:46:10] Art Bell:  
 Well, all right, you said he had a great deal of specific technical information.
@@ -1036,7 +1036,7 @@ He is, but those races aren't created in his image. For example, the angels. If 
 You do.
 
 [02:00:39] Caller 9 (Derek):  
-I kind of do. And in that line of thinking, I don't think that they have emotions. I think they because they're teleported. That's not
+I kind of do. And in that line of thinking, I think they have emotions. I think they because they're teleported. That's not
 
 [02:00:49] Art Bell:  
 That's not consistent with the Bible, sir. I'm sorry. That's you're going way off track there. Either God is everywhere, and everybody's God, or not. And angels equal aliens, or aliens equal angels. I don't think so. I mean, your whole premise began with I believe every word in the Bible. So that just doesn't work. I'm gonna try Skype again, Brendan. You're on the air on Skype. Hello,
@@ -1306,7 +1306,7 @@ Not so long ago, you had a gentleman on the phone who was trying to pilot his pl
 Well, it may well be that a railgun shot him down, and he's nothing but dust.
 
 [02:16:05] Caller 15 (Craig):  
-It does seem a bit strange that he was able to use a cell phone, you know, in an airplane. You know, he just came across a bit strange. That was all.
+I find this a bit strange that he was able to use a cell phone, you know, in an airplane. You know, he just came across a bit strange. That was all.
 
 [02:16:15] Art Bell:  
 Well, I really appreciated it.

@@ -412,7 +412,7 @@ Got it. All right. So, so the whole thing. Gee, I hate to think that. You know, 
 Hi, Art. Yeah, my name's Paul. I'm a truck driver from the Northwest, from the Seattle area. I happened to be in Portland today, but later, earlier this afternoon, I was near Mountain Home, Idaho, and I happened to witness what appeared to me to be an ICBM launch. Oh my! It just, I came up over the horizon, shot up sky, accelerated like nothing I'd ever seen before, and shot across the sky to the east.
 
 [00:36:32] Art Bell:  
-I don't suppose you got any photography, did you?
+I suppose you got any photography? Did you?
 
 [00:36:36] Caller 9 (Paul):  
 Oh no! Oh Lord, I wish I did. But I called a Boise television station to see if they had any information, and of course he was as shocked to hear about it as I was to see it. So, so as far as he was concerned, he had no idea about any kind of planned launch. Of course, you know, I had my fingers crossed for a while there, wondering if I was going to hear on the news about something on the other side of the world disintegrating. Fortunately, never heard anything like that. So, as far as I know, it was probably just a test launch. But you'd think that you know that they'd informed the local TV station they were going to do something like that.
