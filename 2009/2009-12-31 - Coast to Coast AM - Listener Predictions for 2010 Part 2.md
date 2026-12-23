@@ -2194,7 +2194,7 @@ Hi.
 Hi. Is this Art?
 
 [02:22:30] Art Bell:  
-Is Art. It is.
+It is.
 
 [02:22:32] Caller 51:  
 Hi, it's wonderful to talk to you. I ditto everyone in saying that, yeah, we just love you and thank you for what you do. But my prediction is we all love JC caller, and I predict that he finds some inner peace and a love for humanity this year. And when he calls,
