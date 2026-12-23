@@ -2448,7 +2448,7 @@ Yeah,
 We'd love to hear it. Right? Okay.
 
 [02:13:55] Art Bell:  
-Awesome. Thanks, Scott. I'm that way, Tish. I if something is you know I live a I'm a real A type personality, and if I get stressed, I cannot sleep, and I can take strong sleeping pills.
+Okay. Thanks, Scott. I'm that way, Tish. I if something is you know I live a I'm a real A type personality, and if I get stressed, I cannot sleep, and I can take strong sleeping pills.
 
 [02:14:19] Tish Owen:  
 Right,

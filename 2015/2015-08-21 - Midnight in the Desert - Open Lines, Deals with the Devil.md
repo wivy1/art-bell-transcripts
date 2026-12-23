@@ -2597,7 +2597,7 @@ Yeah. Well, and there is something called you know, even in law, somebody who's 
 Uh-huh.
 
 [01:45:51] Caller 29 (James):  
-There's a big difference. And, anyways, that's my story. It's truth.
+There's a big difference. And, anyways, that's my story. Well, that's truth.
 
 [01:45:56] Art Bell:  
 And you're sticking to it, right?

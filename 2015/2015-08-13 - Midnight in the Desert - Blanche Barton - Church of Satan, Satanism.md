@@ -1003,7 +1003,7 @@ I'm actually interested in that, and that I do have a question, though. Why do y
 Well, if they're practicing magic and they're and it's working for them, my only beef with Wiccans, well, two beefs really, is one they worship a horned god, and if you're worshiping a horned god, I don't see why you don't just call it Satan. You know, I mean, you can call it Pan, you can call it Lucifer, because it's more comfortable for you. But you know, just grow a pair and call it Satan. You know,
 
 [01:44:42] Caller 8 (Paula):  
-Yeah. I was just asking this because, like, I was talking to my one of them at the moment, and it was like, just say that. But yeah, thank you, thank you.
+Yeah. I'm just asking this because, like, I was talking to my one of them at the moment, and it was like, just say that. But yeah, thank you, thank you.
 
 [01:44:54] Blanche Barton:  
 The other point is that during the Satanic Panic, a lot of Wiccans were asked, you know, well, what about Satanists? You know, what do they do? They do bad things, or they were attacked. They were thrown into the same boiling pot of water with Satanists in these accusations. And instead of coming forward and saying, "Yes, I'm a Wiccan. I've read about Satanism. I know Satanists, and they don't do bad things." Instead, a lot of them actually crawled on the bandwagon to protect themselves and said, "Oh, we're good witches, but those people over there-I don't know what they're doing." So I was front and center to that.

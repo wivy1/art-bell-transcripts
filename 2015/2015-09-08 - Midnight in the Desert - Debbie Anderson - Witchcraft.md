@@ -215,7 +215,7 @@ Yeah, JC, huh? You're breaking up right now, actually, which is really weird. I 
 The person whom you are trying to reach is currently unavailable. Please leave a message after the beep.
 
 [00:18:43] Art Bell:  
-Whoa, that beep hurt. Hi there. You're going to get this a long time from now, Linda. I tried calling you and you weren't there, so I'm going to try your landline number. And I'm going to do that after we take a break. So if somebody would like to make a call right now, I think I'll take a call and see. See, that's what I get. So is this going to be my night? Well, I'll try the call again. Really weird stuff. Really weird. you all heard that developing, and it just got scratchier and scratchier. Really weird stuff. So we're trying Linda again. I think what she's done probably is that she's gone to a landline. You know,
+Whoa, that beep hurt. Hi there. You're going to get this a long time from now, Linda. I tried calling you and you weren't there, so I'm going to try your landline number. And I'm going to do that after we take a break. So if somebody would like to make a call right now, I think I'll take a call and see. See, that's what I get. So is this going to be my night? Ah, we'll try the call again. Really weird stuff. Really weird. you all heard that developing, and it just got scratchier and scratchier. Really weird stuff. So we're trying Linda again. I think what she's done probably is that she's gone to a landline. You know,
 
 [00:19:34] Unknown Speaker 1 (recording):  
 The person whom you're trying to reach is currently unavailable.

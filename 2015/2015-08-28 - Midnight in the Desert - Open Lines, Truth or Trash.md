@@ -525,7 +525,7 @@ Not that I can see, but I was just like scared out of my mind at this point. I w
 Okay, hold on. We're gonna I see what I can do now. I can put all my jurors on at once. All right, good. All of the jurors are on. Now, you asked your question, Johnny, Tom, Howard, and Patrick. Do you have any questions for this story?
 
 [00:24:14] Caller 9 (Tom):  
-Yeah. Yeah, I wanted to ask him. Well, he made it sound like that he did realize that he was doing something wrong because of everybody screaming and telling him to stop, and he said he didn't.
+Yeah. Yeah, I want to ask him. Well, he made it sound like that he did realize that he was doing something wrong because of everybody screaming and telling him to stop, and he said he didn't.
 
 [00:24:25] Art Bell:  
 And he kept going.

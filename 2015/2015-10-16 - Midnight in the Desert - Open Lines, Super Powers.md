@@ -1705,7 +1705,7 @@ Yeah, that's more generous than a lot of recent end dates that we've had. Usuall
 No, if you listen to their message, which was given on a radio television station in 1977, they interrupted a television station. There are many people who can communicate with aliens. By the way, I know that may sound very strange and crazy.
 
 [01:38:25] Art Bell:  
-No, not on this show.
+No, not on the show.
 
 [01:38:26] Caller 25:  
 No, but for most people, if you tell them that I'm an ER doc, so if I told people that, I would be taken away. I think
