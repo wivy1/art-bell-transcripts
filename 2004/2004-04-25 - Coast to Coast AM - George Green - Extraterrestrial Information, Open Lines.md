@@ -1565,7 +1565,7 @@ I, you know, just a horrible vision I had. I pray I got it wrong, but I just had
 Great, great vision, sir. I appreciate the call. Thank you. Visions are interesting. I wonder what percentage of people's visions actually come true. I wonder if anybody's done a study of that? Have you ever had a vision, and if so, have you had multiple visions? And if so, how many have come true? East of the Rockies, you're on the air.
 
 [01:35:47] Caller 12 (Dave):  
-Good morning, sir.
+Good morning, Art.
 
 [01:35:48] Art Bell:  
 Hello.
