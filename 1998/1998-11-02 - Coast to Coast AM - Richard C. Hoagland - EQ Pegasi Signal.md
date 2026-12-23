@@ -869,7 +869,7 @@ Wait a minute, guys. Too many? You mean you don't want people to know what's goi
 Some-
 
 [00:51:58] Richard C. Hoagland:  
-Some again? But they don't post the anomalies.
+Come again? But they don't post the anomalies.
 
 [00:52:02] Art Bell:  
 Some anomalies. All right, I have a message here which I read earlier, and I'll just read this part again from somebody who checked on Saturday at Harvard's Project BETA when they could get in, and he said, "Guess where they're pointing their dish at? I checked Saturday five minutes ago. As of the time of the writing of this on Saturday, they were pointing at the Pegasus constellation." Now, how about that? So, you know, I have- As I said in the earlier hour, I'm not a radio astronomer. I have no way of personally confirming or denying this, but I'll be damned if I'm not going to report on it. And I don't care how much consternation it causes out there. There's something going on here.

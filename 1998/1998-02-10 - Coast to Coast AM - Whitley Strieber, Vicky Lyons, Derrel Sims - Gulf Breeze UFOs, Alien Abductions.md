@@ -1709,7 +1709,7 @@ Well, listen, I appreciate the story.
 Yeah, and
 
 [02:26:24] Art Bell:  
-What a hell of a story.
+One hell of a story.
 
 [02:26:25] Caller 3 (Todd):  
 Thank you. And I've never told you. You have this for me. I've been listening to you about six months, and I've been going like, "This is pretty wild." And then I expect to get through tonight. And right now, I'm. See, as Mister Sims will be aware, there's a you have a fan club, Art, in many organizations with Alphabet Soup in their names.
