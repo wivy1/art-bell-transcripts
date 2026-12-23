@@ -877,7 +877,7 @@ Thank you very much.
 Thank you.
 
 [01:55:57] Art Bell:  
-Yes. Good night. Good night. And next time we do this, we're going to actually put the MPegs up there for you when we get back in a moment. Anything you want. Open lines. Indeed. Here I am. You know, I've got a comment about Ed and Kris Sherwood, and they totally denied this, but based on what they've said, and it doesn't. It's not just Ed and Kris; it's many others that have sat out in the woods, sat on top of apartment buildings, sat in various places, and shined lights, sat and done consciousness work, actually willing these things to appear. I'm not at all convinced that they are not manifesting these things themselves. Now, that's not to say that I'm right, because I could be as wrong as wrong can be. But so many people who want to see these things who consciously spend time projecting thoughts for them to appear, do seem to see them, and then beyond that, even photograph them. So, they are something. It's just that I'm leaning toward thinking they're manifestations of the consciousness of those projecting the intent. That's just my feeling, and again, I could be completely wrong. In a moment, we'll turn to open lines. Anything you want to talk about is fair game. All right, off to the races we go. Open lines, here it comes. First-time caller, line John in Michigan. You're on the air.
+Yes, good night. Good night. And next time we do this, we're going to actually put the MPegs up there for you when we get back in a moment. Anything you want. Open lines. Indeed. Here I am. You know, I've got a comment about Ed and Kris Sherwood, and they totally denied this, but based on what they've said, and it doesn't. It's not just Ed and Kris; it's many others that have sat out in the woods, sat on top of apartment buildings, sat in various places, and shined lights, sat and done consciousness work, actually willing these things to appear. I'm not at all convinced that they are not manifesting these things themselves. Now, that's not to say that I'm right, because I could be as wrong as wrong can be. But so many people who want to see these things who consciously spend time projecting thoughts for them to appear, do seem to see them, and then beyond that, even photograph them. So, they are something. It's just that I'm leaning toward thinking they're manifestations of the consciousness of those projecting the intent. That's just my feeling, and again, I could be completely wrong. In a moment, we'll turn to open lines. Anything you want to talk about is fair game. All right, off to the races we go. Open lines, here it comes. First-time caller, line John in Michigan. You're on the air.
 
 [01:57:36] Caller 10 (John):  
 Hi, Art. It's a pleasure to talk to you.
@@ -1216,7 +1216,7 @@ I have not yet, but I will certainly look into it.
 Okay, thank you so much.
 
 [02:13:18] Art Bell:  
-All right, thank you very much, and take care.
+All right. Thank you very much, and take care.
 
 [02:13:20] Caller 16 (Diane):  
 You.
