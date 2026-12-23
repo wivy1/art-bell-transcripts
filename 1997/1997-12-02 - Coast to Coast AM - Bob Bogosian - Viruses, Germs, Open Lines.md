@@ -27,7 +27,7 @@ Hello, Art. It's Vince in Chicago.
 Hey, Vince.
 
 [00:12:47] Caller 1 (Vince):  
-You know your programs recently have been really quite a bit on the serious side, and they could be quite depressing. But I'd like to talk to you about some of the more funny things I've you've had me rolling over, laughing at home, listening to your program. What? I think it was last night. You had a caller from Brooklyn, New York. I don't know if you've ever heard of the Jerky Boys. The "They're coming to take me away, ha-ha" guy. They, well, they're these a comic that they do these prank phone calls. They're really famous. They've had a couple of hit comedy albums. I think one of the Jerky Boys called you last night. And well, I didn't think it was that original. No, it wasn't too funny. But another program you had, you Mark Ritchie on Dreamland.
+You know your programs recently have been really quite a bit on the serious side, and they could be quite depressing. But I'd like to talk to you about some of the more funny things I've you've had me rolling over, laughing at home, listening to your program. What? I think it was last night. You had a caller from Brooklyn, New York. I don't know if you've ever heard of the Jerky Boys. The "They're coming to take me away, ha-ha" guy. They, well, they're these a comic that they do these prank phone calls. They're really famous. They've had a couple of hit comedy albums. I think one of the Jerky Boys called you last night. And well, I didn't think it was that original. No, it wasn't too funny. But another program you had, you had Mark Ritchie on Dreamland.
 
 [00:13:32] Art Bell:  
 Yes.
@@ -66,7 +66,7 @@ What is your point, Vince?
 Well, I was just kind of bringing up some of the funny things on your show recently.
 
 [00:14:26] Art Bell:  
-Well, it just goes to show you what tickles one's bone might not tickle others.
+Well, it just goes to show you what tickles one's bone might not tickle another's.
 
 [00:14:32] Caller 1 (Vince):  
 As far as one of the strangest and kind of funny things also was when Richard Hoagland was talking about the Old Navy stores thing.
@@ -96,7 +96,7 @@ Well, either there's something serious there, or they've got a grand sense of hu
 And the funniest thing was when Richard Hoagland. Now, this was-I was rolling over listening when he, Richard Hoagland, said, "Wear your tetrahedrons and go to Old Navy stores and tell them you're there for the meeting." I know. I know. That was. That is so bizarre. It's.
 
 [00:15:35] Art Bell:  
-Well, if you think that's bizarre, thanks, Vince. You should hear what the results of that were. Ah, that was some of the funniest stuff I ever read my whole was getting email after email from people who did it and said the clerk said, "Oh no, my God, here comes another one." It was a riot. West of the Rockies, you're on the air.
+Well, if you think that's bizarre, thanks, Vince. You should hear what the results of that were. Ah, that was some of the funniest stuff I ever read my whole life. I was getting email after email from people who did it and said the clerk said, "Oh no, my God, here comes another one." It was a riot. West of the Rockies, you're on the air.
 
 [00:15:59] Caller 2 (John):  
 Hi, Art. This is John from Albuquerque, New Mexico.
@@ -318,7 +318,7 @@ I-
 From you?
 
 [00:28:41] Caller 5 (Shama):  
-Yeah, the regular mail.
+Yeah, through regular mail.
 
 [00:28:43] Art Bell:  
 Well, I get you know that's a question that is very hard for me to answer. I get good zillions of photographs and tapes. So unless you tell me what it's all about.
