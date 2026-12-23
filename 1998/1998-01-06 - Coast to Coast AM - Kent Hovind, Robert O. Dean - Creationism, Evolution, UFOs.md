@@ -194,7 +194,7 @@ Well, it may be like putting chrome on your car. You know, it doesn't do much. I
 For us to see a pretty sky.
 
 [00:22:39] Kent Hovind:  
-Yeah. Well, the Bible says, you know, Eve is the mother of all living. So I guess scripturally, I would have a hard time getting around that verse. All of us came from Adam and Eve, and after the flood, the Bible says the whole earth was overspread from the descendants of Noah. So I guess I'm not locked into a position, you know, 100 percent in concrete or anything, but I would have to say, so far, there is no proof that there's any other planets, let alone any other life, any life on it. So as I said, arguing from the negative.
+Yeah. Well, the Bible says, you know, Eve is the mother of all living. So I guess scripturally, I would have a hard time getting around that verse. All of us came from Adam and Eve, and after the flood, the Bible says the whole earth was overspread from the descendants of Noah. So I guess I'm not locked into a position, you know, 100 percent in concrete or anything, but I would have to say, so far, there is no proof that there's any other planets, let alone any other life, any life on it. So as I said, it's arguing from the negative.
 
 [00:23:17] Art Bell:  
 All right, but still, my question stands: if there was concrete evidence of contact, how would you react? Would you react negatively? Would that shake your faith?
@@ -677,7 +677,7 @@ Circular reasoning. I see.
 Again, it wouldn't hold up ten seconds in a court of law with a freshman law student, and yet that's how they date these things. And I've got all sorts of quotes from major brand name evolutionists who are admitting it. Hey, look, this is definitely based on circular reasoning.
 
 [00:59:48] Art Bell:  
-Okay, I understand. Here's another one for you. Hi, Art. I beg to differ with your guest. He said there was no proof that there were any other planets around any other stars. I thought the Hubble telescope had just discovered planets around other stars. What does your guest have to say about this?
+Okay, I understand. Here's another one for you. Hi, Art. I beg to differ with your guest. He said there was no proof that there were any other planets around any other stars. I thought the Hubble telescope had just discovered several planets around other stars. What does your guest have to say about this?
 
 [01:00:03] Kent Hovind:  
 Okay, they discovered there was a wobble that was producing a light phenomena that was producing. As they looked at the star, it wasn't the Hubble either. It was a ground-based telescope, and it was a wobble that was producing this effect of a dark spot
@@ -1082,7 +1082,7 @@ And that'll be hands on time.
 Oh boy, that will be hands on time.
 
 [01:21:00] Art Bell:  
-Right. Again, though, for those of us who wish to believe that or embrace portions of both, we're cherry picking and we're out of our minds. And but you see, I came at you and I said, look, both theories, evolution and creation, are not totally verifiable by any scientific method that we know of. You're tearing evolution apart tonight, and I think you have many good points, as does the other side. So I choose to sort of believe in the middle. That why not combine them and imagine that God allowed an evolutionary process to ensue as He allows free will now on Earth.
+All right. Again, though, for those of us who wish to believe that or embrace portions of both, we're cherry picking and we're out of our minds. And but you see, I came at you and I said, look, both theories, evolution and creation, are not totally verifiable by any scientific method that we know of. You're tearing evolution apart tonight, and I think you have many good points, as does the other side. So I choose to sort of believe in the middle. That why not combine them and imagine that God allowed an evolutionary process to ensue as He allows free will now on Earth.
 
 [01:21:39] Kent Hovind:  
 Sure.
