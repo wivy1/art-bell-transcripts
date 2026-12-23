@@ -164,7 +164,7 @@ I, I hear you.
 I don't. I don't have access to a fax machine, so I can't fax this to you. But if there is anyone listening,
 
 [00:37:24] Art Bell:  
-What is the essence of the article?
+What is the essence?
 
 [00:37:25] Caller 3 (Jason):  
 What's that?
