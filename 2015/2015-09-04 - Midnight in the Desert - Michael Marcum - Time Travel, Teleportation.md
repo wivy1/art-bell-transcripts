@@ -1268,7 +1268,7 @@ Yeah, yeah, which included my, which included my ID, my credit cards, and all th
 So, so you didn't even have ID on you?
 
 [01:15:36] Michael Marcum:  
-Nope, I had to go to the D. Basically, eventually, once I figured, remember my name. I mean, after a couple days, I remember my Social Security number. So, I had to go to the DMV and get another one.
+Nope, I had to go to the DM. Basically, eventually, once I figured, remember my name. I mean, after a couple days, I remember my Social Security number. So, I had to go to the DMV and get another one.
 
 [01:15:46] Art Bell:  
 Holy smokes! So here you are, utterly homeless, without ID. You slowly begin to get ID again. You're staying in a homeless shelter, and you have no memories of those years.
