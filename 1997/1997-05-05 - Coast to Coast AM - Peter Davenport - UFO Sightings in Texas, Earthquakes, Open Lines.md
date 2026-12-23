@@ -616,7 +616,7 @@ Art Bell.
 Yes.
 
 [00:53:53] Caller 13 (Doug):  
-Doug from Depoe Bay, Oregon. Remember me? Called me a couple times already.
+Doug from Depoe Bay, Oregon. Remember me? Called you a couple times already.
 
 [00:53:58] Art Bell:  
 Welcome back.
