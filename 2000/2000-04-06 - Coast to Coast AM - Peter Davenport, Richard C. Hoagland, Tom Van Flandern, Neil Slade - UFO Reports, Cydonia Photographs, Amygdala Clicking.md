@@ -1657,7 +1657,7 @@ Well, the thing is, in order to have that experience, then you have to be comput
 Is it really? I just happened to pick the most dramatic example, huh? Yeah, I think so. Hours of orgasm.
 
 [01:32:02] Neil Slade:  
-Yeah, and you know, and T.D.A. Lingo actually had written about this in the early seventies, and he stumbled upon this. Now we know that there has been a lot of more ancient literature, like the Kama Sutra, which is a very old text.
+Yeah, and you know, and T.D. Lingo actually had written about this in the early seventies, and he stumbled upon this. Now we know that there has been a lot of more ancient literature, like the Kama Sutra, which is a very old text.
 
 [01:32:23] Art Bell:  
 Well, that's true.

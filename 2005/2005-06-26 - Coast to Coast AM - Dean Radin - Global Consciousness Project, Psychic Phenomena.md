@@ -335,7 +335,7 @@ Hello, Art. This is Blair in Sedona, Arizona.
 Yes.
 
 [00:25:04] Caller 7 (Blair):  
-One last mention of Deep Impact, and I want to talk about the bugaboo of having free will. We have a local magazine called the Sedona Journal of Emergence. The July 2005 issue has Project Deep Impact, Comet Tempel 1, talking about some of the things I've been able to talk to you about of the incredible backlash of energy coming from the center of the comet, and if we take a very small bullet, an enormous amount of damage can be done the human body. Well, just think what's going to happen if this is the same situation with living energy on that comet and an unusual energy stream coming back to Earth.
+One last mention of Deep Impact, and I want to talk about the bugaboo of having free will. We have a local, a magazine called the Sedona Journal of Emergence. The July 2005 issue has Project Deep Impact, Comet Tempel 1, talking about some of the things I've been able to talk to you about of the incredible backlash of energy coming from the center of the comet, and if we take a very small bullet, an enormous amount of damage can be done the human body. Well, just think what's going to happen if this is the same situation with living energy on that comet and an unusual energy stream coming back to Earth.
 
 [00:25:39] Art Bell:  
 Well, then we'll be sorry.
