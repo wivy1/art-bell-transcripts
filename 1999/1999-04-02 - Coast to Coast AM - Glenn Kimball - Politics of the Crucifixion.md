@@ -337,7 +337,7 @@ Thank you very much, Art. It's a pleasure to be with you.
 It's Doctor Kimball. I mean, you've got a Ph.D. here, Doctor Kimball. So, Doctor, how do we know? I'll start out with a very different kind of question. How do we know that Jesus was real?
 
 [00:34:48] Glenn Kimball:  
-I think that's a real important question. I think if we take the single perspective that comes biblically to us from history, we're looking at a very narrow perspective, not narrow in a too critical sort of way, but certainly in terms of perspective, it's a single perspective in history. And the historians in our day have quoted Josephus as being the only other voice of historical records from the time of Jesus, which is blatantly false. Josephus was the greatest traitor the world has ever known, and wrote his histories of the Jewish wars as an adopted son of the Caesars after having betrayed his own people, and won that adopted status for having betrayed his own people. And that's like trusting Hitler to write the history of the Second World War for him to say. And for anyone to think that Josephus was the only voice that evidences the existence of Jesus in the world at the time of Jesus is just simply not true. We can return, for example, in history to the great book written in 1782 by Gibbon called The Decline and Fall of the Roman Empire, which we all have on the tip of our tongues, most of us. Tiberius Caesar, in that book, is quoted as having gone to the Roman Senate just after the death of Jesus, after the crucifixion, and petitioned the Roman Senate to raise Jesus as a god, little g, for alongside Mars and Saturn and Jupiter in the house of Rome. Now, if that's not a voice evidencing that Jesus exists, I don't know what was. And there are hundreds and hundreds and hundreds of us.
+I think that's a real important question. I think if we take the single perspective that comes biblically to us from history, we're looking at a very narrow perspective, not narrow in a critical sort of way, but certainly in terms of perspective, it's a single perspective in history. And the historians in our day have quoted Josephus as being the only other voice of historical records from the time of Jesus, which is blatantly false. Josephus was the greatest traitor the world has ever known, and wrote his histories of the Jewish wars as an adopted son of the Caesars after having betrayed his own people, and won that adopted status for having betrayed his own people. And that's like trusting Hitler to write the history of the Second World War for him to say. And for anyone to think that Josephus was the only voice that evidences the existence of Jesus in the world at the time of Jesus is just simply not true. We can return, for example, in history to the great book written in 1782 by Gibbon called The Decline and Fall of the Roman Empire, which we all have on the tip of our tongues, most of us. Tiberius Caesar, in that book, is quoted as having gone to the Roman Senate just after the death of Jesus, after the crucifixion, and petitioned the Roman Senate to raise Jesus as a god, little g, for alongside Mars and Saturn and Jupiter in the house of Rome. Now, if that's not a voice evidencing that Jesus exists, I don't know what was. And there are hundreds and hundreds and hundreds of us.
 
 [00:36:38] Ross Mitchell (recording):  
 Call us toll free at 1-800-618-825-
@@ -490,7 +490,7 @@ Not exact, but I mean just generally.
 If we were to believe the Incas and the Mayas, and if we were to believe the ancient Hebrew text and the Druid text, they all focus around the years 2008 through 2012. I would suggest that we are very close to that, and that that is probably the era that we're looking at now. There are prophecies during the time of Jesus where he says, "No man will know the day and the hour of my coming."
 
 [00:54:04] Art Bell:  
-Right.
+That's right.
 
 [00:54:05] Glenn Kimball:  
 However, he didn't say anything about the year.
@@ -568,7 +568,7 @@ Even today, we allow - we entrust our lives to people who are named pilots.
 That's correct.
 
 [01:04:38] Art Bell:  
-Glenn, hold on. At the top of the hour, we'll be right back. This is Coast to Coast AM. Good morning, everybody. It's great to be here. Glenn Kimball is here, and we're kind of taking a ride for Easter. It's a discussion of Jesus now, the politics of the crucifixion. That's exactly where we're going when we get back.
+Glenn, hold on. It's the top of the hour. We'll be right back. This is Coast to Coast AM. Good morning, everybody. It's great to be here. Glenn Kimball is here, and we're kind of taking a ride for Easter. It's a discussion of Jesus now, the politics of the crucifixion. That's exactly where we're going when we get back.
 
 [01:05:23] Art Bell:  
 All right, back to Glenn Kimball. Hi, Glenn.
@@ -613,7 +613,7 @@ All right, Hidden Stories of the Childhood of Jesus, or Hidden Politics of the C
 Yes, we have a bank of operators, and you know the great David Stirland, who was the co-author of the Hidden Politics of the Crucifixion, is with us this evening. He's also a great fan of Harley-Davidson, as I am. I'm sorry for a political commercial there.
 
 [01:07:20] Art Bell:  
-No, that's all right.
+No, that's right.
 
 [01:07:21] Glenn Kimball:  
 But Dave and I have spent many, many hours, and there isn't a better scholar in the world, or a greater man in my personal life than David Stirland, who was the co-author. He's been the inspiration in many times in my life when I've been discouraged. And Dave, you're out there. He's a wonderful individual and has vindicated many of these same things. The way this all came about is he and I had a kitchen table discussion one day, and we were both ancient manuscript specialists, and we began to compare notes about the life and times of Jesus. And we looked at each other and we said, "Why in the world doesn't the world know these things?"
@@ -837,7 +837,7 @@ This does not deny anybody's tradition. This is just the rest of the story, Art.
 All right, let's find out exactly what some do think, shall we? First-time caller line, you're on the air with Art Bell and Dr. Kimball. Hi.
 
 [01:29:54] Caller 1:  
-Hello. How you doing?
+Hello. How are you doing?
 
 [01:29:55] Art Bell:  
 Okay.
@@ -879,7 +879,7 @@ Yeah, that didn't offend the Romans. The Roman - Tiberius Caesar, proposed the i
 Yeah, but what about Jesus? What was his response to that proposal?
 
 [01:30:55] Glenn Kimball:  
-Jesus stood firm, fast that he was the way, the truth, and the light, and he that believeth in him, though he were dead, yet shall he live. Obviously referring once again to the resurrection. But he had made a comment in the streets at the time of the crucifixion that you could tear down this temple and I would rebuild it in three days. That made him a large target because the Pharisees even then began to worry because they were the great wealthy people in town and they didn't like any destruction of property. They didn't want to have any invitation for people to destroy their property, especially the religious holy shrines. And so there were in fact some Pharisees in the crowd who were concerned, but they weren't the instigators of the crucifixion. The instigators were in fact the Sadducees, and the Sadducees and the Pharisees didn't get along very well with each other.
+Jesus stood firm, fast that he was the way, the truth, and the light, and he that believeth in him, though he were dead, yet shall he live. Obviously referring once again to the resurrection. But he had made a comment in the streets at the time of the crucifixion that you could tear down this temple and I would rebuild it in three days. That made him a large target because the Pharisees even then began to worry because they were the great wealthy people in town and they didn't like any destruction of property. They didn't want to have any invitation for people to destroy their property, especially their religious holy shrines. And so there were in fact some Pharisees in the crowd who were concerned, but they weren't the instigators of the crucifixion. The instigators were in fact the Sadducees, and the Sadducees and the Pharisees didn't get along very well with each other.
 
 [01:31:48] Art Bell:  
 But again, the question is, was he generally in agreement with this representation of him as a god, or did those words that "I am the way, I am the light," did it just sort of underscore and say, "Yes, I am"? Politically, is that the way it came out?
@@ -897,7 +897,7 @@ Well, strangely enough, I'm a little bit - I'm a well-trained microbiologist as 
 And if those differences could be documented, one, discovered, one, then documented and then duplicated. Suppose we could modify present human DNA structure to duplicate that which we found the structure in Jesus.
 
 [01:34:07] Glenn Kimball:  
-You ask the perfect Easter question, Art, because someday we'll all be resurrected and have that very characteristic in our veins too. That was the whole plan. That was the scenario. That was the reason for the resurrection from the beginning.
+You asked the perfect Easter question, Art, because someday we'll all be resurrected and have that very characteristic in our veins too. That was the whole plan. That was the scenario. That was the reason for the resurrection from the beginning.
 
 [01:34:26] Art Bell:  
 Well, I look around the world right now. It's obvious there's none of that DNA walking about on the planet presently.
@@ -1224,7 +1224,7 @@ I certainly will, sir. My next question was, and I think you've already answered
 Ah, that's all it is - it's talk, so don't worry about it.
 
 [01:55:06] Caller 5 (Paul):  
-Thank you, Mr. Bell. Well, that's something everybody tells me I'm good at. But anyway, I've been on a quest for some commentaries on the Old Testament written before the first century A.D. Would that be available on your website, sir, Doctor?
+Thank you, Mr. Bell. Well, that's something everybody tells me I'm good at. So anyway, I've been on a quest for some commentaries on the Old Testament written before the first century A.D. Would that be available on your website, sir, Doctor?
 
 [01:55:20] Glenn Kimball:  
 Ah, yes, there's links. You're going to have to dig for them, but yes, there are.
@@ -1269,7 +1269,7 @@ Good morning.
 I'd like to touch on once again. I know a previous caller talked about Laurence Gardner's book, Bloodline of the Holy Grail. He makes a contention there, which struck a chord with me of a previous book that I had read before called Holy Blood, Holy Grail, regarding the offspring that Jesus had, and that they survived and are supposedly some of the royal families of European dynasty. I'd like to get your comment on that.
 
 [01:58:33] Glenn Kimball:  
-Well, not only is Doctor Gardner correct about that, but the royal families throughout history were intermingled and related to Jesus in some way, shape, or form. We have to remember that Jesus's grandmother was born in England. She was born in England because her family was the royal house of David and had to escape the Babylonian conquest in the sixth century B.C. She only returned back to Palestine to marry someone of her own faith a generation before the birth of Jesus. And not only was her royal family living in England at that time, but also the royal family of the Greeks who had led the Trojan Wars, and also the royal families of many civilizations who were conquered by other civilizations. The royal families had to get out of town. They took their wealth with them. They took it to England with them, which was the safest place on the earth, sequestered by an isthmus of water. And these royal families intermingled and intermarried. And in fact, Jesus himself had Greek royal blood in him as well as Jude royal blood in him. And today, the descendants of Jesus are in fact represented in the royal families of Europe.
+Well, not only is Doctor Gardner correct about that, but the royal families throughout history were intermingled and related to Jesus in some way, shape, or form. We have to remember that Jesus's grandmother was born in England. She was born in England because her family was the royal house of David and had to escape the Babylonian conquest in the sixth century B.C. She only returned back to Palestine to marry someone of her own faith a generation before the birth of Jesus. And not only was her royal family living in England at that time, but also the royal family of the Greeks who had led the Trojan Wars, and also the royal families of many civilizations who were conquered by other civilizations. But royal families had to get out of town. They took their wealth with them. They took it to England with them, which was the safest place on the earth, sequestered by an isthmus of water. And these royal families intermingled and intermarried. And in fact, Jesus himself had Greek royal blood in him as well as Jude royal blood in him. And today, the descendants of Jesus are in fact represented in the royal families of Europe.
 
 [01:59:47] Art Bell:  
 Doctor Kimball, we've got to hold it there. Clock says we got to go. We'll be right back. This is Coast to Coast AM.
