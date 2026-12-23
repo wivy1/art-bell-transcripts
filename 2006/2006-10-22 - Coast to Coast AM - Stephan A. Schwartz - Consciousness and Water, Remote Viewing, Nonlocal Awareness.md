@@ -252,7 +252,7 @@ Hello.
 Yes, hello, Richard.
 
 [00:36:59] Caller 7 (Richard):  
-Oh, hey, Art. How you doing? Great show last night. I just wanted to call you up and thank you for having that lady on the air. You've got to have her on the air more and have her tell more of those stories, like that pancreas.
+Oh, hey, Art. How are you doing? Great show last night. I just wanted to call you up and thank you for having that lady on the air. You've got to have her on the air more and have her tell more of those stories, like that pancreas.
 
 [00:37:09] Art Bell:  
 Amazing lady, yeah.
@@ -918,7 +918,7 @@ Okay, well, I'm not sure that therapeutic intention or these consciousness effec
 Okay, good enough. First-time caller line, Paul in New Jersey. You're on the air with Stephan Schwartz. Hi.
 
 [02:05:40] Caller 9 (Paul):  
-Hi, Art. It's a pleasure to talk to you, first-time caller, longtime listener. It's an honor. Stephan, your guest is very interesting. My basic question was sort of what the last caller asked, but I'd like a more specific AIDS, HIV, hepatitis, all these diseases coming out recently, the increase in cancer rates. Could that have anything to do with like the lessened water quality, with the glaciers melting? Maybe something like that.
+Hi, Art. It's a pleasure to talk to you. First-time caller, longtime listener. It's an honor. Stephan, your guest is very interesting. My basic question was sort of what the last caller asked, but I'd like a more specific AIDS, HIV, hepatitis, all these diseases coming out recently, the increase in cancer rates. Could that have anything to do with like the lessened water quality, with the glaciers melting? Maybe something like that.
 
 [02:06:12] Stephan A. Schwartz:  
 Well, it's certainly there's no question that pollution in water. I mean, Art and I were describing earlier what's happening, for instance, to fish and mussels and oysters, who are exposed to the pollutants. And if those, if the fish and oysters and the crabs are being affected, the people that drink the water from those water sources, I mean, they're being affected as well. So there's no question that pollution in our water is causing effects on our systems, just as we can see these same effects occurring in fish and crabs and even in birds whose shells don't form properly, for instance. So there's a great deal of evidence that suggests that the purity of water has a very strong effect on the health and well-being of the creatures who partake of that water.
@@ -1269,7 +1269,7 @@ Okay, I just have to be brief. Two things to possibly be a solution. One is the 
 I'm sorry, I've got to cut you off. There, we're out of time. All of that is a possibility and something to think about, Stephan. We are out of time. It has been an incredible program, and of course, we will have you back as you mentioned. It's already planned. So, thank you for being here, and you have a wonderful night, partner.
 
 [02:38:19] Stephan A. Schwartz:  
-It was a pleasure to talk to you again, Art, and you have a great evening. And thanks for having me on as a guest.
+It was a pleasure to talk to you again, Art. And you have a great evening. And thanks for having me on as a guest.
 
 [02:38:24] Art Bell:  
 Good night. All right, folks. That's it. What a program it was! What a last... Well, I had three days, didn't I? It's been a long time since I had three days in a row. From Manila in the Philippines, Southeast Asia. Good day to you all. Good night.

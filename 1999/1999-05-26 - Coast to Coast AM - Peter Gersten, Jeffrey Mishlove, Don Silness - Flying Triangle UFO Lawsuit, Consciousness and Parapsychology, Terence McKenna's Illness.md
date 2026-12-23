@@ -531,7 +531,7 @@ Exactly. Something is wrong here. There is a violation. I think we see evidence 
 Yes, we do.
 
 [00:29:01] Peter Gersten:  
-So the thing is, though, what's significant about it is it seems that as difficult it is to accept is that we are here in this particular time period to try to change something that has been put into motion that will affect future generations. Something is happening. In other words, we are giving our power up to this technology, to this machine. The machines of the future are probably a life form of some kind, maybe a combination of organic or inorganic.
+So the thing is, though, what's significant about it is it seems that as difficult as it is to accept is that we are here in this particular time period to try to change something that has been put into motion that will affect future generations. Something is happening. In other words, we are giving our power up to this technology, to this machine. The machines of the future are probably a life form of some kind, maybe a combination of organic or inorganic.
 
 [00:29:33] Art Bell:  
 Mm-hmm.
@@ -948,7 +948,7 @@ But if we think of ourselves not just as human, but if we think of ourselves as 
 Well, yes, indeed, it may be in the form of cockroaches and other little crawly things. But you're correct; some form of life will continue. But it is rather selfishly important to us as human beings to see to it that the human race continues. And I don't see we're doing a lot of good things toward that end right now.
 
 [01:07:55] Jeffrey Mishlove:  
-I guess it's- you could point to many, many positive developments, or you could point to many negative. To me, it's like- is a delicate balance, and it's hard for me to tell which way it's tilting.
+I guess it's- you could point to many, many positive developments, or you could point to many negative. To me, it's like- it's a delicate balance, and it's hard for me to tell which way it's tilting.
 
 [01:08:07] Art Bell:  
 Well, I wish I was as much of an optimist as you apparently are.
@@ -1206,7 +1206,7 @@ All right, there's a phenomena, ugly, horrible, going on in the world right now 
 Well, you know, I think the statistics just came out last week that show that overall violent crime is declining, and it has been every year for seven years for adults.
 
 [01:31:42] Art Bell:  
-Yes, indeed, you are correct. In fact, burglary and various other crimes for adults are all on the wane. They're all going down, but sharply up for our young people. Interesting dilemma.
+Yes, indeed, you are correct. In fact, burglary and various other crimes for adults are all on the wane. They're all going down, but sharply up for our young people. An interesting dilemma.
 
 [01:32:00] Jeffrey Mishlove:  
 It is. It's a tragic situation. It suggests a lot of social alienation. I think the media has some responsibility here. The shooting in Georgia seems to be a copycat crime.
@@ -1260,7 +1260,7 @@ You're absolutely correct. How do we change that, Doctor? Because if we don't ch
 And you, of all people, Art, are uniquely positioned to make a difference because of your own awareness of these things, and because of the audience that you have, and also the recognition that we talked about earlier, working with the focused attention of that audience, it's possible, I think, to really begin to use that as an instrument for creating positive change.
 
 [01:36:07] Art Bell:  
-The one little concern that I have, Doctor, is that I am not God, and I know I am not God. And some of the things that you and I are talking about working on are kind of godlike, and it worries me because Art Bell, the talk show host, could make a big mistake, and I'm worried about the whiplash of something going wrong. I just- I wish that I could say, well, I am Godlike, and I know that we can correct this, and I know that we can stop this of environmental deterioration, and that we will have this great wonderful mass concentration. But I'm afraid that it'll cause some boomerang effect. Should I not be afraid of that?
+The one little concern that I have, Doctor, is that I am not God, and I know I am not God. And some of the things that you and I are talking about working on are kind of godlike, and it worries me because Art Bell, the talk show host, could make a big mistake, and I'm worried about the whiplash of something going wrong. I just- I wish that I could say, well, I am Godlike, and I know that we can correct this, and I know that we can stop this environmental deterioration, and that we will have this great wonderful mass concentration. But I'm afraid that it'll cause some boomerang effect. Should I not be afraid of that?
 
 [01:36:59] Jeffrey Mishlove:  
 No, I think you should listen to your fears.
@@ -1425,7 +1425,7 @@ A lot of people who listen to my program and listen to me and have for years int
 You're really just responding like any intelligent person would. I think you're perfectly willing to entertain a hypothesis and examine the implications of that hypothesis, and weigh and balance evidence for and against it, and look at other competing hypotheses.
 
 [01:52:25] Art Bell:  
-You're right on the nose. East of the Rockies, you're on the air with Dr. Mishlove. Hello.
+That's right on the nose. East of the Rockies, you're on the air with Dr. Mishlove. Hello.
 
 [01:52:30] Caller 3:  
 Hello, Art. Hello, Doc.
@@ -1872,7 +1872,7 @@ Well, that isn't too much of a problem for most humans. I think that most of the
 Well, you see, my mentor would disagree. I think he would say that you know cultivating an ego means really achieving mastery of the physical plane. That's why we have an ego. And if you see the way we're making a mess of things on this planet, it may be that we don't have enough.
 
 [02:30:37] Caller 5 (Mike):  
-Yeah, I follow what you're saying. That is one perspective. Would you think that that perspective that you just name would be a- that what most of the buddhas and sages and the enlightened and the awakened, in terms of the thousands of years of history that we have in all these various traditions, do you think that that would be maybe a consensus of their experience, or do you think that what you just name would be sort of a rarer viewpoint?
+Yeah, I follow what you're saying. That is one perspective. Would you think that that perspective that you just named would be a- that what most of the buddhas and sages and the enlightened and the awakened, in terms of the thousands of years of history that we have in all these various traditions, do you think that that would be maybe a consensus of their experience, or do you think that what you just named would be sort of a rarer viewpoint?
 
 [02:31:03] Jeffrey Mishlove:  
 Well, I don't know. I can't presume to speak for the consensus of spiritual teachers on this planet, but I guess I can say from my own perspective that we're in a new moment in time, and we can't rely just on the spiritual teachers of the past. We have to address the needs of the present. We have to see things freshly, also through our own eyes.
@@ -1884,7 +1884,7 @@ Well, maybe it would be good to just say that that's one possibility, but not ge
 I, gee, I'm a little- I'm just sort of absorbing what you're saying. I'm trying to imagine reading that whole record.
 
 [02:33:01] Caller 5 (Mike):  
-Well, yeah, probably not the- I'm sorry, I'm at fault there because naming the Tibetan canons with 15,000 and 5,000 is a bit much. But we could sample something from the Tibetan traditions and the Vedantic traditions and the Zen Buddhist traditions and the Sufi traditions and Christian mysticism, et cetera, and see if what the consensus is in terms of what the sages think will actually end our human sorrow.
+Well, yeah, probably not the- I'm sorry, I'm at fault there because naming the Tibetan canons with 15,000 and 5,000 is a bit much. But we could sample something from the Tibetan traditions and the Vedantic traditions and the Zen Buddhist traditions and the Sufi traditions and Christian mysticism, et cetera, and see what the consensus is in terms of what the sages think will actually end our human sorrow.
 
 [02:33:33] Jeffrey Mishlove:  
 Well, you know, I think if we do that, we would find that there's not exactly a final answer, that it's a process, that it's- there's always another comment. I'm very moved, for example, and perhaps you are also, by the Heart Sutra in Buddhism,
