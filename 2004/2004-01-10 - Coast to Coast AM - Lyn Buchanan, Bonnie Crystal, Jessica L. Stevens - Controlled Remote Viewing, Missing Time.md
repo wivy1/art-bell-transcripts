@@ -368,7 +368,7 @@ I wanted to call about the debris field around the rover.
 Yes.
 
 [00:27:32] Caller 4 (Michael):  
-And you know, I don't have a computer. I haven't seen the latest pictures, but I've been listening every night and had heard everyone describe what's there and right great detail.
+And you know, I don't have a computer. I haven't seen the latest pictures, but I've been listening every night and had heard everyone describe what's there in great detail.
 
 [00:27:42] Art Bell:  
 Oh yes.
@@ -929,7 +929,7 @@ And then there's that nasty timeline thing, right?
 That's right. And you know, if there's no feedback, then you can't know that. But now that we're in the computer age, you can keep a track record on known targets and find out over hundreds and hundreds of sessions how good you are, and how accurate you are on questions of, let's say, the color of an object, or the size, or the shape, or something like that. Then, when you do one of these, what's called esoteric targets, then you can look back at your track record and say, well, I can't prove it, but I can prove that I'm right 90% of the time.
 
 [01:06:25] Art Bell:  
-All right, Mark in Tucson, fast blast me a computer question. I get these questions while we're on the air. It's pretty cool. He says, and I don't know if this is true. Aaron Donahue, a remote viewer of some renown, readily says remote viewing is occult in nature. Fallen angels, demons have the answers. Many deceptive and misleading, others true and based on their immense knowledge, that's pretty heavy duty. Do you know if Aaron has that view that it's somewhat occult in nature?
+All right, Mark in Tucson, fast blast me a computer question. I can get these questions while we're on the air. It's pretty cool. He says, and I don't know if this is true. Aaron Donahue, a remote viewer of some renown, readily says remote viewing is occult in nature. Fallen angels, demons have the answers. Many deceptive and misleading, others true and based on their immense knowledge, that's pretty heavy duty. Do you know if Aaron has that view that it's somewhat occult in nature?
 
 [01:06:57] Lyn Buchanan:  
 There, I think he has that view. He does.
@@ -1979,7 +1979,7 @@ Yes.
 And if that's the way you want to spend your time, then I guess you could say you know, for entertainment purposes only. Yours.
 
 [02:28:06] Art Bell:  
-Well, you could. This will bring many. Well, you stop right there. I mean,
+Well, you could. This will bring many. Well, you can stop right there. I mean,
 
 [02:28:13] Lyn Buchanan:  
 Sure.
