@@ -2111,7 +2111,7 @@ Gene Meyers.
 Yes.
 
 [02:40:22] Caller 27 (Dr. Singh):  
-I'm getting involved with it, and you're going to be promoting it as a science project, and a multiplayer internet game kind of scenario, to promote the idea worldwide.
+I'm getting involved with it, and we're going to be promoting it as a science project, and a multiplayer internet game kind of scenario, to promote the idea worldwide.
 
 [02:40:39] Art Bell:  
 Good. It needs promotion.
