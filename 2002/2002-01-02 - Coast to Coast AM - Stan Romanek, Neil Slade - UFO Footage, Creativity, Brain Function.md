@@ -596,7 +596,7 @@ That's correct.
 How hard did you think about all of this after a call like that before you decided to go on ahead?
 
 [00:34:27] Stan Romanek:  
-Actually, I was pretty P.O.'d. I was more determined than ever to you know get this out, and you know there's a lot of unusual people out there, you know, just a lot of close-minded people, and yes, I have to admit that I was one of them at one time, but now you know.
+Actually, I was pretty P.O.'d. I was more determined than ever to you know get this out, and you know there's a lot of unusual people out there, you know, just a lot of closed-minded people, and yes, I have to admit that I was one of them at one time, but now you know.
 
 [00:34:45] Art Bell:  
 Are you a religious person?
@@ -881,7 +881,7 @@ He also struck me as being, you know, in person totally sincere, and I invited h
 Oh,
 
 [00:48:06] Neil Slade:  
-No, no ulterior motive.
+No, he has no ulterior motive.
 
 [00:48:08] Art Bell:  
 Absolutely, no, no question about it. But what convinced me, I didn't have access to meeting him personally and all that. But you know, at the end of the second video,
@@ -1088,10 +1088,10 @@ Quite, I spent quite a bit, and we could, we can, we'll go into this because it 
 Really? Did you mention my name?
 
 [00:58:58] Neil Slade:  
-No, I'm sorry, I didn't mention my name.
+No, I'm sorry.
 
 [00:59:00] Art Bell:  
-It's a good thing it wouldn't have gotten you anywhere.
+You didn't mention my name? It's a good thing it wouldn't have gotten you anywhere.
 
 [00:59:04] Neil Slade:  
 Well, I was shocked.
@@ -2063,7 +2063,7 @@ It happens when she's emotionally charged, rather than when she's, you know, jus
 I investigate ghosts a lot, and I talked to a lot of ghost investigators, and every single one of them will tell you that young teenage girls have more incidents of poltergeist activity and a general paranormal activity surrounding them than any other demographic group in the world. Young teenage girls, hormones raging, emotional as hell, just every which way but loose. Right at a certain age, even boys can to some degree empathize with that period of time. And apparently this energy produces paranormal events in the immediate area of these people. You know about that?
 
 [02:22:26] Neil Slade:  
-No, this is first time I've heard it. It does seem to me more likely that females, being of the, you know, emotional, you know, more nonverbal, right-brained type of.
+No, this is the first time I've heard it. It does seem to me more likely that females, being of the, you know, emotional, you know, more nonverbal, right-brained type of.
 
 [02:22:41] Art Bell:  
 Well, that's an area you should be looking into.
