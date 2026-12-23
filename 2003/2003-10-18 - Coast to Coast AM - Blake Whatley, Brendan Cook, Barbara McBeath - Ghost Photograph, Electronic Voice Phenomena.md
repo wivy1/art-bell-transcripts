@@ -530,7 +530,7 @@ Ah yes yes. Do they read the minds of the living? That would clearly. How many t
 It's happened before, but not very often. And I mean, obviously, that one is just so it just blows you away.
 
 [01:02:26] Art Bell:  
-Blatant, so blatant. That's the way I'd put it. How does it feel to have your mind read, Brendan? Little strange.
+Blatant, so blatant. That's the way I put it. How does it feel to have your mind read, Brendan? Little strange.
 
 [01:02:36] Brendan Cook:  
 Yeah, a little bit.
