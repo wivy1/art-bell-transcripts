@@ -2635,7 +2635,7 @@ Good morning, WKXY, Sarasota. Good job, Art, interviewing that man just now with
 Very interesting, huh?
 
 [03:11:24] Caller 35:  
-But that was a good job you did. But you have said before that sometimes people who are not really articulate are really people who have a lot to give. And when he first started talking, you stayed with him, and you drew him out. And anyway, I really appreciate you because what you have said that sometimes ordinary people have extraordinary aptitudes or gifts. So thank you.
+But that was a good job you did. But you have said before that sometimes people who are not really articulate are really people who have a lot to say. And when he first started talking, you stayed with him, and you drew him out. And anyway, I really appreciate you because what you have said that sometimes ordinary people have extraordinary aptitudes or gifts. So thank you.
 
 [03:11:55] Art Bell:  
 Well, thank you.

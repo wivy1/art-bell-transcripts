@@ -1427,7 +1427,7 @@ Okay, here I'll pick up the other phone next door. There's the dial tone from th
 Ah.
 
 [01:33:43] Mr. Fidget:  
-Here's the other phone hanging up. See, I'm a dual dialer, Art. I dial on two lines simultaneously because I'm fully ambidextrous. I've been using these fidgets for six years. I got a dexterity that you wouldn't believe. I really want to be studied. I'm prepared to get on the EKG. They can look at me, figure out what's wrong with me or what's great with me. But the reality is, I'm super skilled. Wait till you see my hands in motion with these fidgets. I will blow anybody's dexterity away, reaction time, ability, because I've been practicing every day for six years. What?
+Here's the other phone hanging up. See, I'm a dual dialer, Art. I dial on two lines simultaneously because I'm polyambidextrous. I've been using these fidgets for six years. I got a dexterity that you wouldn't believe. I really want to be studied. I'm prepared to get on the EKG. They can look at me, figure out what's wrong with me or what's great with me. But the reality is, I'm super skilled. Wait till you see my hands in motion with these fidgets. I will blow anybody's dexterity away, reaction time, ability, because I've been practicing every day for six years. What?
 
 [01:34:12] Art Bell:  
 Wait a minute. What city? What city are you in?
