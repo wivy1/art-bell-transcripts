@@ -1119,7 +1119,7 @@ No, I don't either.
 And this old boy network that I'm a member of, we're willing to lay our lives down, and many of us already have, to see that this doesn't happen. And that's why the people have got to be informed. That's why the people have got to be educated. Damn it! We've got to get this into the constitutional process where it should have been in the first place. We've got to get it in the halls of Congress. We've got to get it out in the daylight. And the only people who can do that, Art, are the American people themselves.
 
 [00:58:16] Art Bell:  
-Well, that's probably right. I had an attorney on the other night, thought he could do it in court, but
+Well, that's probably right. I had an attorney on the other night who thought he could do it in court, but
 
 [00:58:21] Robert O. Dean:  
 Yeah, I remember Peter. I have a great admiration for him, but I don't think he can do it in a courtroom. I think the people themselves have got to do it through their elected representatives, and that's why I try very hard in what small way I can to get them pissed off enough, to get them angry enough that they're going to do something about it. This, in my opinion, literally is the greatest secret and the greatest issue in the history of the human race. And by God, that says a lot.
