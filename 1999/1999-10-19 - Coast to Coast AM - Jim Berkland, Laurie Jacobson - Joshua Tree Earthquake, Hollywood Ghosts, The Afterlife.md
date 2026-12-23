@@ -897,7 +897,7 @@ If you, by the way, Laurie, are you're on a portable phone?
 Yes.
 
 [01:14:21] Art Bell:  
-And it sounds just fine, but stay good and close your base for us.
+And it sounds just fine, but stay good and close to your base for us.
 
 [01:14:24] Laurie Jacobson:  
 Okay.
@@ -1014,7 +1014,7 @@ I was.
 And you know we all have spirits watching over us, and you really needed one then, more strongly than ever. I think it just and somebody was there for you.
 
 [01:26:59] Art Bell:  
-Yeah, I wonder. So was that an outside force, or was that from within, or I all I know is it's real. You know I don't fake things, and I just don't. That's a real photograph. Or whatever it is, I don't know what it is. It's either external or internal. It came from within me, or it was from without. I take it from what you just said. You feel it came from out without.
+Yeah, I wonder. So was that an outside force, or was that from within, or I all I know is it's real. You know I don't fake things, and I just don't. That's a real photograph. Or whatever it is, I don't know what it is. It's either external or internal. It came from within me, or it was from without. I take it from what you just said. You feel it came from without.
 
 [01:27:26] Laurie Jacobson:  
 Yes, I feel it was a protective spirit that's probably always with you, and you're just not aware of it. But if ever you had a time of need, that was it. Your darkest show ever.
@@ -1533,13 +1533,13 @@ Always laughs. But the second comment I have for you, which we're not going to d
 I understand.
 
 [02:10:38] Caller 1 (Cat):  
-But then my question for Laurie is, I had a couple of experiences when I was living in Southern California, and I completely believe in everything they're talking about. But it was right after I had my son. He's almost 13 now, and I guess he was about four months old at the time. And I always had him sleep with me, and I got up in the night with him, you know, new mom, and was lying there in bed, hadn't fallen back to sleep yet, and had this experience of these little creatures coming around me, like little dark shadowy figures, and it frightened me. It didn't frighten me for my son, but it scared me for me, and I screamed, and they just like dispersed. And so there was a period of time where I was scared to go to sleep. Got over it, and about two years later, the exact same thing happened in a different apartment, and now he was two, you know, two years old at this time. And I just want to know what your comment is on some kind of experience like that, because most people think I'm nuts when I talk about it.
+But then my question for Laurie is, I had a couple of experiences when I was living in Southern California, and I completely believe in everything you're talking about. But it was right after I had my son. He's almost 13 now, and I guess he was about four months old at the time. And I always had him sleep with me, and I got up in the night with him, you know, new mom, and was lying there in bed, hadn't fallen back to sleep yet, and had this experience of these little creatures coming around me, like little dark shadowy figures, and it frightened me. It didn't frighten me for my son, but it scared me for me, and I screamed, and they just like dispersed. And so there was a period of time where I was scared to go to sleep. Got over it, and about two years later, the exact same thing happened in a different apartment, and now he was two, you know, two years old at this time. And I just want to know what your comment is on some kind of experience like that, because most people think I'm nuts when I talk about it.
 
 [02:11:36] Laurie Jacobson:  
 When they came back two years later, was it to the same place?
 
 [02:11:39] Caller 1 (Cat):  
-No, it was a different apartment. The only same thing about the apartment, same town. The only similarities was of the same kind of windows. They were the crank windows that open out. It was in Ventura, California, in a both really old apartment building.
+No, it was a different apartment. The only same thing about the apartment, same town. The only similarities was the same kind of windows. They were the crank windows that open out. It was in Ventura, California, in a both really old apartment building.
 
 [02:11:57] Laurie Jacobson:  
 Boy, I know Barry Taff would be all over you, asking if there were any odd marks on your body, or because he has described abductions.
@@ -1713,7 +1713,7 @@ Little signals, little signals. Now, for Laurie, we all stand around looking at 
 Who's next?
 
 [02:22:59] Caller 4:  
-Who will it be? Yeah. So for Laurie, though, being in Los Angeles, I've heard about the Variety Arts Center, and I wonder if Laurie's aware of it because through a friend of mine, a ghost story was related where maybe three people in the bar area. It was an old entertainment building in downtown Los Angeles, they there were about three people having a drink.
+Who will it be? Yeah. So for Laurie, though, being in Los Angeles, I've heard about the Variety Arts Center, and I wonder if Laurie's aware of it because through a friend of mine, a ghost story was related where maybe three people went in the bar area. It was an old entertainment building in downtown Los Angeles, they there were about three people having a drink.
 
 [02:23:21] Art Bell:  
 Tell you what, sir, can you hold that story? Otherwise, we won't do it justice. We'll be back right after the break, which is now. I'm Art Bell.
@@ -1887,7 +1887,7 @@ That she was rather a you know frenetic.
 Yeah. Oh yes.
 
 [02:38:16] Laurie Jacobson:  
-And that you know that energy you know can draw negative things to you. Many of the people that who allowed me into their homes with Barry and with psychics said that after we left, the spirits in their house kicked up a big fuss.
+And that you know that energy you know can draw negative things to you. Many of the people who allowed me into their homes with Barry and with psychics said that after we left, the spirits in their house kicked up a big fuss.
 
 [02:38:36] Art Bell:  
 Yes.
