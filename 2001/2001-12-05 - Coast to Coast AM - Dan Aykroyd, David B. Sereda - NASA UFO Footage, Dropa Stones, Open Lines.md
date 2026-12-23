@@ -182,7 +182,7 @@ A poor lawyer, extremely extremely poor, but hopefully happy.
 Good for you.
 
 [00:25:43] Caller 4 (Jeff):  
-My question is regarding shadow people, and I've been involved in investigating people sightings of ghosts for some time, about five years. I've been involved with some organizations here on the East Coast, and what I've come across, I wonder what you think about it, is that it seems that some of the top theories are revolving around what ghosts actually are that they're actually imprints of energy on particular areas.
+My question is regarding shadow people, and I've been involved in investigating people sightings of ghosts for some time, about five years. I've been involved with some organizations here on the East Coast, and what I've come across, I wonder what you think about it, is that it seems that some of the top theories are revolving around what ghosts actually are, are that they're actually imprints of energy on particular areas.
 
 [00:26:16] Art Bell:  
 It's what we spent most of last night talking about. I don't. Did you catch the shadow—
@@ -218,7 +218,7 @@ Oh well, that changes everything then.
 Yeah, it would seem to.
 
 [00:27:24] Caller 4 (Jeff):  
-Yeah, that's they're certainly one of the most frightening people that I've collected many stories and spoke with many people, and these shadow people seem to scare people more so than any other specter or paranormal experience.
+Yeah, that's they're certainly one of the most frightening people that I've heard. I've collected many stories and spoke with many people, and these shadow people seem to scare people more so than any other specter or paranormal experience.
 
 [00:27:41] Art Bell:  
 Well, and there are so many of them. One has to wonder what percentage of us might become shadow people.
@@ -613,7 +613,7 @@ Ah, that's your apparition.
 Yeah, that was you know, of course he you know it takes direction too. You know, he's going to say you know you're slackjawed, you're wild, you laugh, you're nervous, you're scared. You want you know he would be you know basically talking us through all the emotions, and then he picks it later in editing so that the most genuine reactions are used.
 
 [00:53:02] Art Bell:  
-Then how cool is it later to see the finished product and see how right it all was?
+And how cool is it later to see the finished product and see how right it all was?
 
 [00:53:08] Dan Aykroyd:  
 Well, it's a miracle how movies get made in the movie place. You have 150 people coming together for three months, all of different trades. It's still a business that hasn't changed since 1928, since sound came in, because you have the picture recorded separately and then the sound recorded separately, and it's all married later. That still hasn't changed. The lighting essentially hasn't changed. There's new types of lights and trucks and that, but basically it's the same technologically really, except there's video assist now and editing is done on video. But the way a movie's shot is essentially the same as it is in 1928. You have this primitive system. You have you know still I believe negatives sometimes are being cut by a negative cutter with white gloves, you know, and you know you have all these different trades contributing. It takes a long time. You have a star actor working for a week or two, and then that actor might go away for a week and come back. You know, you hope nothing happens to them.
