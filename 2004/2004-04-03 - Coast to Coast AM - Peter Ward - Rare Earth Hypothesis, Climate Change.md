@@ -1992,7 +1992,7 @@ Thank you, Art. As usual, I hope. I hope. Actually, get hold of Seth. Get us bot
 You know, I really would like to do that. And so, if you're up for that, actually, we'll do it. Does it get pretty good and heated when you and Seth are together?
 
 [02:51:21] Peter Ward:  
-It gets really heated. We're just going and going and going. Why don't you hear us talk about binary star systems? Why, I think you can't have anything on a multiple star system, and on and on and on, etc.
+It gets really heated. We're just going and going and going. When you hear us talk about binary star systems, why I think you can't have anything on a multiple star system, and on and on and on, etc.
 
 [02:51:31] Art Bell:  
 Well, good. I'll work on exactly that. And you have a good night, Peter.
