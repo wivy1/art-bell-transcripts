@@ -1298,7 +1298,7 @@ Hi, Art. Hi, John. How are you doing?
 Hi.
 
 [02:35:21] Caller 24 (Melinda):  
-That's good. I just have a question. My husband and I feel- we feel the same way about John about something really bad's going to happen, and we've been feeling it this way for a while. We have a house we still owe on it. We're thinking about selling a house and living in a travel trailer, because the way things are, it's gotten so bad. What do you think about that? Well, and also we live in as far as Houston. How do you feel about that?
+That's good. I just have a question. My husband and I feel- we feel the same way about John about something really bad's going to happen, and we've been feeling it this way for a while. We have a house we still owe on it. We're thinking about selling our house and living in a travel trailer, because the way things are, it's gotten so bad. What do you think about that? Well, and also we live in as far as Houston. How do you feel about that?
 
 [02:35:47] John Jay Harper:  
 Ah, yeah. Well, again, those are personal decisions, and I think go with your own intuition. However, just lay out the facts for yourself and see how they stack up. I mean, are you in an area that you know you could survive the weather severe weather in a trailer, for example. Most parts of the country probably not either too hot, too cold, too windy, etc. So you know, give that serious thought, and you want to be in a solid structure at a minimum. I believe.

@@ -1232,7 +1232,7 @@ But and it's a big but, they will only buy it at wholesale rates. They'll sell t
 He thought it was really cool that instead of him sending the utility company a check every month, they sent him one.
 
 [01:22:17] Art Bell:  
-Well, yeah. Well, it can be done. It can be done. But again, they, I actually went down there and talked to them. They said, oh, I've got to put in another meter, and we'll only buy it from you at wholesale rates, big discount rates, and on the other hand, if you need it, we'll sell it to you at retail. And I thought, that doesn't seem right.
+Well, yeah. Well, it can be done. It can be done. But again, they, I actually went down there and talked to them. They said, oh, you got to put in another meter, and we'll only buy it from you at wholesale rates, big discount rates, and on the other hand, if you need it, we'll sell it to you at retail. And I thought, that doesn't seem right.
 
 [01:22:36] Caller 13:  
 Yeah, they're probably not producing much to make it worthwhile to install the equipment and everything either.
