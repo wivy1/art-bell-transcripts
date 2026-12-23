@@ -1084,7 +1084,7 @@ Or you just see something and you assume it means that.
 Well, whenever I see something that is not really in place, I just it just sends me a vibe that I just get a feeling that that's what it means.
 
 [00:45:32] Art Bell:  
-That's very interesting. All right, thank you very much. It is interesting because people use very different methods there, and many of us, if not most of us, I think, feel that at times we have intuitive power, right? And we certainly do have intuitive power, but I think it comes to people obviously. If listening to the last man there, in very different ways. For some, it would be a dream. For some, it would be a thought coming by whatever means. And it's just very different. And it's interesting to ask people that question. A wild card line. You're on the air. Hi.
+That's very interesting. All right, thank you very much. It is interesting because people use very different methods there, and many of us, if not most of us, I think, feel that at times we have intuitive power, right? And we certainly do have intuitive power, but I think it comes to people obviously. If listening to the last man there, in very different ways. For some, it would be a dream. For some, it would be a thought coming by whatever means. And it's just very different. And it's interesting to ask people that question. Wild card line. You're on the air. Hi.
 
 [00:46:09] Caller 17 (Steve):  
 How are you doing?
@@ -2773,7 +2773,7 @@ I don't have.
 Sir, when they get back,
 
 [02:09:56] Art Bell:  
-Sir, I don't have associates. I'm sitting here doing the show by myself.
+Sir, I don't have associates. I'm sitting here doing a show by myself.
 
 [02:10:01] Caller 43 (Dean):  
 Oh, did you answer that before then?
@@ -3178,7 +3178,7 @@ I predict that evidence will appear that is so conclusive that it will force Ric
 All right, all right. So incontrovertible evidence. How should I put this? That disproves Hoagland's theories. Okay. It could happen. The pictures that he wants could, I suppose, go the other way, and then his theory would be wrong. So he could be wrong. East of the Rockies, you're on the air. Hi. Hello.
 
 [02:26:17] Caller 52 (Paul):  
-Hello.
+Hello, Art.
 
 [02:26:18] Art Bell:  
 Yes.
