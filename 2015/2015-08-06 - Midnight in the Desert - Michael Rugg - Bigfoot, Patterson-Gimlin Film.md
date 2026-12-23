@@ -673,7 +673,7 @@ But that's not a typical Bigfoot.
 Okay, okay, I understand. He's a gentle, beautiful creature. This will serve a dual purpose, Mike. This is reported by a very- a person close to me that many of you in the audience know to be the sound of a Bigfoot. It will also help you to understand whether you think Bigfoot is gentle or not. This comes to me via Linda Moulton Howe, and it also serves to check and see that all of you are still awake out there. This is the actual recorded sound of a real Bigfoot. All right, so if you were asleep, welcome back. Glad to have you back. Well, what woke you up was the sound of a Bigfoot, and if in real life that woke you up, and you're still alive, then fine. So, Mike, have you heard that sound before?
 
 [00:56:26] Michael Rugg:  
-Yes, I have. We had occasion to record something very similar to that, where after a while the sound didn't even seem organic, because what we recorded was a Bigfoot that was howling in siren-like fashion, ah, long drawn-out siren.
+Yes, I have. We had occasionally recorded something very similar to that, where after a while the sound didn't even seem organic, because what we recorded was a Bigfoot that was howling in siren-like fashion, ah, long drawn-out siren.
 
 [00:56:45] Art Bell:  
 There you've got it.
@@ -976,7 +976,7 @@ Very, very serious.
 She was a few years ahead of me, but we did meet there.
 
 [01:18:24] Art Bell:  
-All right, I have one serious question for you before we begin taking calls, and it's going to come up after the break. And we kind of touched on it earlier, but didn't do it real service. And that is, if you want to have a Bigfoot encounter, if you actually want to see one of these things close up, what do you have to do to do it? Now, I guess whether it's paranormal or not paranormal will bear on your answer. Anyway, what I'd like you to do is think about it during the break, and when you come back, we'll describe.
+All right, I have one serious question for you before we begin taking calls, and it's going to come up after the break. And we kind of touched on it earlier, but didn't do it real service. And that is, if you want to have a Bigfoot encounter, if you actually want to see one of these things close up, what do you have to do to do it? Now, I guess whether it's paranormal or not paranormal will bear on your answer. Anyway, what I'd like you to do is think about it during the break, and when you come back, we'll discuss.
 
 [01:19:04] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. Malaysia's Transport Ministry said Thursday that more plane parts have washed up on the same island as a wing part, believed with varying degrees of certainty to be from missing Malaysia Airlines Flight 370. Those new items, which the Malaysians described as pieces of windows, seat cushions, and aluminum, will be tested by the same international team of experts that is examining a piece of wing that Malaysia said Wednesday is definitely from MH370. Though the Malaysian Prime Minister announced that the wing part called a flaperon is certainly from MH370, other officials have expressed more caution and say that more testing is needed. The Boeing 777 carrying 239 people disappeared on a flight from Kuala Lumpur, Malaysia, to Beijing on March 8, 2014.

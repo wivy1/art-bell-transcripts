@@ -560,7 +560,7 @@ Well, yeah. The only thing I can say about that is that the, you know, the we do
 Right.
 
 [00:50:22] James Redfield:  
-And there was a the Republicans, the people who like to sponge off our national forests, both Democrats and Republicans, got together and they decided that they would create a new bill and try to push it through Congress, saying that the multinational corporations, the big the timber industry, could go into our national forests and cut in places, much of those places, unspoiled virgin forest, ancient forest, and be exempt from all environmental laws. That means being able to clear cut right up to the salmon streams and so on.
+And there was a the Republicans, the people who like to sponge off our national forests, both Democrats and Republicans, got together and they decided that they would create a new bill and try to push it through Congress, saying that the multinational corporations, the big the timber industry, go into our national forests and cut in places, much of those places, unspoiled virgin forest, ancient forest, and be exempt from all environmental laws. That means being able to clear cut right up to the salmon streams and so on.
 
 [00:51:06] Art Bell:  
 Sure.

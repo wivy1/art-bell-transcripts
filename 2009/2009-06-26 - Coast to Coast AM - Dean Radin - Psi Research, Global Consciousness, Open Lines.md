@@ -172,7 +172,7 @@ Oh no, no, no, George! Listen, you've got that wrong. You said you were unable t
 Let's try east of the Rockies, perhaps. Or do I have these? No, this is west of the Rockies. You're on the air. Good morning.
 
 [00:33:45] Caller 4 (Gabriel):  
-Yes, good morning, sir. My name is Gabriel. I'm calling from California, and I'd just like to raise awareness or some type of consciousness about these ghost cars or ghost vehicles. These are typically cars.
+Yes, good morning, sir. My name is Gabriel. I'm calling from California, and I just like to raise awareness or some type of consciousness about these ghost cars or ghost vehicles. These are typically cars.
 
 [00:33:59] Art Bell:  
 Wait, wait, wait, wait, wait, wait! Ghost vehicles?
@@ -751,7 +751,7 @@ Oh, yeah. Go ahead.
 On the way back, he suddenly had the first opportunity of actually relaxing a little bit, and that's when he had this big noetic experience. That's what was a founding experience for our whole institute. When he had the moment to relax and reflect on what he had just done, he had a full blown mystical experience, and the scientist in him said, "What in the world is this?" And that was the origin of why we have this institute.
 
 [01:44:07] Art Bell:  
-Edgar and others who participated back in the days when our country did things like going to the moon, they've all made some intriguing statements. A lot of them have sort of refused to make statements. A lot of them have had troubled lives. I wonder when I listened to Edgar, as I mentioned a few moments ago, his statements have become progressively, as the years have gone on, stronger and stronger and stronger. And I wonder if there is something that he wants to say, something he wants to mention that he really hasn't said yet. Do you have any sense of that?
+Edgar and others who participated back in the days when our country did things like going to the moon, they've all made some intriguing statements. A lot of them have sort of refused to make statements. A lot of them have had troubled lives. I wonder when I listen to Edgar, as I mentioned a few moments ago, his statements have become progressively, as the years have gone on, stronger and stronger and stronger. And I wonder if there is something that he wants to say, something he wants to mention that he really hasn't said yet. Do you have any sense of that?
 
 [01:44:50] Dean Radin:  
 No, I think it's just a matter of impatience. That there, you know, there really is something going on. Isn't it time finally that we can actually talk about it, rather than having it always shoved out into the fringe? I mean, we can talk about it here in the middle of the night, but you know where can you go in a mainstream serious dialogue to talk about it in a way that it doesn't end up in the fringe? And we still don't have that, and that's a pity. And of course, it's exactly the same pity for psychic phenomena and lots of other things. But it's just the fabric of society allows certain things to be talked about and others not.
