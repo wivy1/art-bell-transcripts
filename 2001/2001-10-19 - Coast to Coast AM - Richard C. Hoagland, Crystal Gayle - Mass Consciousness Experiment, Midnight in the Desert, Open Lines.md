@@ -1354,10 +1354,10 @@ Foul-mouthed.
 Well.
 
 [01:47:22] Caller 18 (JC):  
-I know this is Mike Siegel,
+I know this is Mike Siegel, isn't it?
 
 [01:47:25] Art Bell:  
-Isn't it? No, it isn't.
+No, it isn't.
 
 [01:47:26] Caller 18 (JC):  
 Yes, it is.
