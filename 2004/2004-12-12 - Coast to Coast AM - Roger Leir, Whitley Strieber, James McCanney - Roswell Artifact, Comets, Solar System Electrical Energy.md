@@ -1567,7 +1567,7 @@ My sergeant, I got to talk to him for a second. But anyways, he said that it las
 Okay. All right. Thank you very much. I don't know if the two are related. Yes, Americas-7 just went. It disappeared.
 
 [02:03:09] James McCanney:  
-Right.
+Great.
 
 [02:03:09] Art Bell:  
 Very very strange indeed. And of course the news about China this morning. And how often, James, are we getting bombarded? I mean, we do get an awful lot of reports like this.
