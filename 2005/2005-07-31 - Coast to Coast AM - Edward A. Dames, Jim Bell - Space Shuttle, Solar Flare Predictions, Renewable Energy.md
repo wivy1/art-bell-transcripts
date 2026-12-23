@@ -2084,7 +2084,7 @@ Yes, in La Jolla, California.
 La Jolla. Okay.
 
 [02:03:28] Caller 5:  
-And actually, I wanted to say hello to my friend Jim Bell. We're fellow alumni from Clairemont High School in San Diego.
+And actually, I wanted to say hello to my friend Jim Bell. We're a fellow alumni from Clairemont High School in San Diego.
 
 [02:03:35] Art Bell:  
 Oh.
@@ -2150,7 +2150,7 @@ David.
 And where are you, David?
 
 [02:06:34] Caller 6 (David):  
-I'm off the coast of Vancouver Island, British Columbia.
+I'm off the coast of Vancouver Island in British Columbia.
 
 [02:06:37] Art Bell:  
 Absolutely excellent. Well, welcome.
