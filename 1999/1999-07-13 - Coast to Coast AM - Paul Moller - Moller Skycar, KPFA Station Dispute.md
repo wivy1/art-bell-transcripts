@@ -838,7 +838,7 @@ Because you didn't have a license to fly it.
 That's correct.
 
 [00:48:51] Caller 2 (Annel):  
-Yeah, I remember this. So I moved away when I was 16, and I remember telling friends up here in Idaho about it, and they all just - they just thought I was a blatant liar. And then you came out. You were published, and it came out, and I said, "See, I told you." This is great. I am so proud of you.
+Yeah, I remember this. So I moved away when I was 16, and I can remember telling friends up here in Idaho about it, and they all just - they just thought I was a blatant liar. And then you came out. You were published, and it came out, and I said, "See, I told you." This is great. I am so proud of you.
 
 [00:49:11] Paul Moller:  
 That's great. Appreciate the call.
@@ -1021,7 +1021,7 @@ All right, hold it right there, Doctor. We're at the bottom of the hour. It goes
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:57:58] Art Bell:  
-Professor Paul Moller is my guest. He's chairman of the board of Moller International, and they're producing the Skycar. It's a car. It's something that would go in your driveway and take you where you want to go at about 350 miles an hour or better, after taking off, and of course then being able to land vertically. Can you imagine that? Seats four people. Is going to be tested in August. Kind of like a magic carpet. That's what I used to play when I was a little tyke. I played magic carpet, and I've always wanted to fly, as most of you, many of you know. To the degree that I went hang gliding and broke my arm, big old compound fracture actually, and it's been in my blood ever since. It's just that every time I try, I seem to shed blood. We'll be right back.
+Professor Paul Moller is my guest. He's chairman of the board of Moller International, and they're producing the Skycar. It's a car. It's something that would go in your driveway and take you where you want to go at about 350 miles an hour or better, after taking off, and of course then being able to land vertically. Can you imagine that? Seats four people. Is going to be tested in August. Kind of like a magic carpet. That's what I used to play when I was a little tyke. I played magic carpet, and I've always wanted to fly, as most of you, or many of you know. To the degree that I went hang gliding and broke my arm, big old compound fracture actually, and it's been in my blood ever since. It's just that every time I try, I seem to shed blood. We'll be right back.
 
 [00:59:03] Art Bell:  
 Professor Moller, welcome back. When I was small, I mean all my life, Professor, I've wanted to fly, and I used to jump off. Actually, I jumped off houses with umbrellas, and you know that a good umbrella will actually support your weight for at least a fraction of a second.
@@ -1552,7 +1552,7 @@ Well, I'll tell you what. What a pleasure.
 Thank you.
 
 [01:26:42] Caller 11 (Michael):  
-I just want to say first, every night as I'm falling asleep, I listen to your show and I say a quick prayer for you and yours.
+I just want to say first, Art, every night as I'm falling asleep, I listen to your show and I say a quick prayer for you and yours.
 
 [01:26:49] Art Bell:  
 Thank you.
@@ -1750,7 +1750,7 @@ Hello.
 Hello.
 
 [01:35:57] Caller 14:  
-Been looking at that car since you published it ten years ago, and I marvel at your will to keep at this for two, three decades.
+I've been looking at that car since you published it ten years ago, and I marvel at your will to keep at this for two, three decades.
 
 [01:36:06] Paul Moller:  
 Yeah, it's been a - well, of course, you know I'm pretty motivated by small victories along the line. Every time we fly one of these, it's a great reward. But it has been far more difficult to carry it forward. Obviously, dependent upon other technologies, new materials, and also raising money has been a big part of our activity.
