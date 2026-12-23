@@ -2078,7 +2078,13 @@ How's your front yard like? Is it just full of sand with tumbleweed in it or?
 Well, not sand exactly. It's more like clay and some sand and dirt and yeah, tumbleweeds and cactus and wow, you know, it's like the real desert.
 
 [02:26:48] Caller 23 (Jeff):  
-The real desert, huh? Yeah. That's interesting. Well, I got no not much to say. I just enjoy the show, and we'll catch you later.
+The real desert, huh?
+
+[02:26:49] Art Bell:  
+Yeah.
+
+[02:26:49] Caller 23 (Jeff):  
+That's interesting. Well, I got no not much to say. I just enjoy the show, and we'll catch you later.
 
 [02:26:55] Art Bell:  
 All right, take care. If the gentleman from Amsterdam would be so kind as to call us back. It's toll free. That happens a lot of times. I'm not exactly sure why. You go into a period of silence during a break in an international call, and you get a disconnect for whatever reason. It may be they do that automatically on international calls. I don't know. Let's see. Oh, with regard to the cruise, here's somebody writing. This is the euthanasia cruise. "Good morning, Art. Hey, what's the big deal? I, like many others, will take my mother-in-law along with me. A good time for all out at sea. Dave in Chicago." I don't know, Dave. The whole idea of a euthanasia cruise. Do you think? Now I've been on a lot of cruises. Do you think that there would be the tooting of the boat's whistle and people would throw confetti and stuff when they leave? Even more confetti or no confetti? Or maybe they'd throw something else more appropriate. To anyway, west of the Rockies, you're on the air.
