@@ -1184,7 +1184,7 @@ Well, Art, this is how I see it. Two years ago, before you and I spoke, you didn
 That's for sure.
 
 [01:34:50] Albert Taylor:  
-You know now has totally blown away everything that you thought about.
+What you know now has totally blown away everything that you thought about.
 
 [01:34:54] Art Bell:  
 Sure.
