@@ -1959,11 +1959,8 @@ I know. I'm jealous. I'm insanely jealous. You said it cost about four hundred d
 [02:31:07] Art Bell:  
 And I can't even. Yeah, it was really funny. Bob bought it for me. Bob Crane,
 
-[02:31:13] Caller 31:  
-And
-
 [02:31:13] Art Bell:  
-He thought he got his currency all wrong.
+And he thought he got his currency all wrong.
 
 [02:31:16] Caller 31:  
 Mm-hmm.
@@ -2804,11 +2801,8 @@ Save them up or something. All right. Well, I thank you for the call, next time 
 [03:16:44] Caller 45 (Mark):  
 Yes, Art Bomp.
 
-[03:16:46] Art Bell:  
-This is
-
 [03:16:46] Caller 45 (Mark):  
-Mark in Manory.
+This is Mark in Manory.
 
 [03:16:47] Art Bell:  
 Hello, Mark.
