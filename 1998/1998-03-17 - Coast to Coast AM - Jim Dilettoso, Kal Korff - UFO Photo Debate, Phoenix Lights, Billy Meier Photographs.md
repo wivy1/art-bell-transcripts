@@ -500,7 +500,7 @@ Well, apparently not because you haven't even opened it, Jim.
 All right, but again, we're arguing about we know he hasn't read the book, and you've both seen the same photographs. One believing they're absolutely genuine, the other believing they're absolutely a hoax.
 
 [00:45:33] Jim Dilettoso:  
-And people that are known skeptics, ranging from Michael Malin to Eric Eliason and others, who all signed non-disclosures that we went to in an attempt to understand what we had here, and I don't think that I could get Michael Malin to lie for me. Michael, in the book Light Years, said that he thought I was optimistic, jovial, a believer, but he didn't say anything that he could find to be a hoax in the Meier case, and I find that very revealing. I find that very revealing. And if we were trying to create a hoax, or if Meier was perpetrating a hoax, and we were all naively entrapped by it, what a wild thing we did, Jim.
+And people that are known skeptics, ranging from Michael Malin to Eric Eliason and others, who all signed non-disclosures that we went to in an attempt to understand what we had here, and I don't think that I could get Michael Malin to lie for me. Michael, in the book Light Years, said that he thought I was optimistic, jovial, a believer, but he didn't say anything that he could find to be a hoax in the Meier case, and I find that very revealing. I find that very revealing. And if we were trying to create a hoax, or if Meier was perpetrating a hoax, and we were all naively entrapped by it, what a wild thing we did.
 
 [00:46:28] Art Bell:  
 Jim, there's no question about the credentials of Dr. Malin. Now, did he make a specific statement, as you just suggested, that he found nothing in the Meier photographs to suggest hoaxes?
@@ -644,7 +644,7 @@ I gave you my webmaster's address.
 No, I understand that. I still have it on the posted notepad here. I'm happy to upload any image.
 
 [00:53:12] Art Bell:  
-All right, Utah. That's how we'll settle it. When we come back, the Phoenix Lights.
+All right, you two. That's how we'll settle it. When we come back, the Phoenix Lights.
 
 [00:53:15] Ross Mitchell:  
 This is Coast to Coast AM. We'll be right back. Five zero three three. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. Now again, here's Art Bell.
