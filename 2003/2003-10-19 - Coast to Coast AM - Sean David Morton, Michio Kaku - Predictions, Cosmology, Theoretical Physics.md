@@ -833,7 +833,7 @@ Yeah. Well, the best we could do is to look for these things becoming unstable, 
 Really?
 
 [01:23:20] Michio Kaku:  
-It's the only star that's close enough and big enough so that you can actually see the disk, and you can actually see the disk is unstable. So we do know that the star is unstable, and you know you can see it every night in the constellation Orion. It's the most visible constellation in the night sky.
+It's the only star that's close enough and big enough so that you can actually see the disk, and you can actually see the disk is unstable. So we do know that the star is unstable, and you know you can see it every night in the constellation Orion. It's the most visible constellation of the night sky.
 
 [01:23:36] Art Bell:  
 Do you think they would see Betelgeuse doing a little Betelgeuse dance just before?
@@ -887,7 +887,7 @@ Yes. Well, in the final moments of the movie Men in Black,
 Yes.
 
 [01:28:40] Michio Kaku:  
-Remember that scene where they whiz out from the Earth?
+Remember that scene when they whiz out from the Earth?
 
 [01:28:43] Art Bell:  
 Oh yes.
@@ -1538,7 +1538,7 @@ Professor, hold on. Coming up on the top of the hour, we'll take a brief break a
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:10:20] Art Bell:  
-I suppose to some it seems like an episode from your wildest dreams, but these are things that lie ahead for us. We're talking with one of the brightest minds of our time, Dr. Michio Kaku, and he's coming right back. And by the way, yes, we will go to the phones this hour. You know, it was last weekend on page two or three of the Coast to Coast AM website. There were two photographs of the Arctic, and it hit me right between the eyes. Oh my God! You look at five years separate photographs of the Arctic, and in one there's ice everywhere, and in the second picture, taken recently, there's about two thirds water and not so much ice. And I went, Oh my God! Now we know it's happening at the bottom of the world. It's happening at the top of the world. I talk to my listeners in Alaska. They're telling me it's melting up there. This may not be exactly your area of expertise, Professor, but really big things appear to be happening when you look at our globe.
+I suppose to some it seems like an episode from your wildest dreams, but these are things that lie ahead for us. We're talking with one of the brightest minds of our time, Dr. Michio Kaku, and he's coming right back. And by the way, yes, we will go to the phones this hour. You know, it was last weekend on page two or three of the Coast to Coast AM website. There were two photographs of the Arctic, and it hit me right between the eyes. Oh my God! You look at five years separate photographs of the Arctic, and in one there's ice everywhere, and in the second picture, taken recently, there's about two thirds water and not so much ice. And I went, Oh my God! Now we know it's happening at the bottom of the world. It's happening at the top of the world. I talked to my listeners in Alaska. They're telling me it's melting up there. This may not be exactly your area of expertise, Professor, but really big things appear to be happening when you look at our globe.
 
 [02:11:34] Michio Kaku:  
 That's right. In fact, just two weeks ago, it was announced that the largest ice shelf in the Arctic, the largest ice shelf in the Arctic, split in half.
@@ -1664,7 +1664,7 @@ That's right. So, is it possible that we're actually already across that thresho
 Well, I don't think we're there yet. I don't think we're at the point of no return. However, the Kyoto Protocols are in very bad shape. Russia, just last week, announced that it may perhaps not go ahead with the Kyoto Protocols. In which case, the Kyoto Protocols are doomed. If both the United States and Russia pull out, then there's no, mathematically speaking, there's no way that the Kyoto Protocols can be ratified, and that was our best hope to try to rein in the production of carbon dioxide.
 
 [02:20:09] Art Bell:  
-Well, watching the present trends and seeing what's going on around the world with all of this incredible melting. I mean, there's going to be a sea where the Arctic was, an entire sea that our navy is already planning how they're going to navigate.
+Well, watching the present trends and seeing what's going on around the world with all of this incredible, incredible melting. I mean, there's going to be a sea where the Arctic was, an entire sea that our navy is already planning how they're going to navigate.
 
 [02:20:23] Michio Kaku:  
 That's right. Every single glacier on the planet Earth is being affected by this.
@@ -1763,7 +1763,7 @@ Well, again, this is still a question mark. We do not have the fountain of youth
 As a scientist, do you ever feel that science is moving too quickly? That it's getting ahead of the social capability to handle the discoveries? Do you ever feel that?
 
 [02:27:36] Michio Kaku:  
-I think science is getting ahead of the capability of political leaders to digest. In fact, I think the public, for example, wants to live longer and wants to have a better life.
+I think science is getting ahead of the capability of political leaders to digest this fact. I think the public, for example, wants to live longer and wants to have a better life.
 
 [02:27:46] Art Bell:  
 Oh yes,
@@ -1832,7 +1832,7 @@ Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-
 Funny thing is, we're on that ride right now. My guest is Dr. Michio Kaku and we're talking of all kinds of things. It's absolutely fascinating. Stay right where you are. Professor Kaku's next book will be out in April, next year April, and it's called Einstein's Cosmos. How do you feel about the book, Doctor?
 
 [02:32:32] Michio Kaku:  
-I feel very good about it because Einstein was sort of like a hero to me when I was a child, and as a child I didn't know what it would take to become a theoretical physicist. However, reading his life, I had like a career path. I knew exactly what I had to do at every single milestone of my life to become a professor of theoretical physics, and now I can really appreciate his work. I can read all his work. I can really understand where he was headed for, and I think has really been a renaissance, another appreciation of the man, realizing that he was much more of a visionary than we gave him credit for.
+I feel very good about it because Einstein was sort of like a hero to me when I was a child, and as a child I didn't know what it would take to become a theoretical physicist. However, reading his life, I had like a career path. I knew exactly what I had to do at every single milestone of my life to become a professor of theoretical physics, and now I can really appreciate his work. I can read all his work. I can really understand where he was headed for, and I think there's really been a renaissance, another appreciation of the man, realizing that he was much more of a visionary than we gave him credit for.
 
 [02:33:08] Art Bell:  
 With obviously the way you feel about him, with that feeling, do you think you were able to write it objectively?

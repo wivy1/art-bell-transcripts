@@ -64,7 +64,7 @@ Fantastic. This is Stephen calling. Listen to you on WDAK News Talk five forty.
 Yes, sir.
 
 [00:26:41] Caller 2 (Stephen):  
-Here in Columbus, Georgia, we're sitting and just waiting on the rain to come.
+Here in Columbus, Georgia, we're sitting here just waiting on the rain to come.
 
 [00:26:44] Art Bell:  
 It's headed your way, is what I mean.
@@ -736,7 +736,7 @@ Well, the ones that I take most seriously are ones where there were independent 
 That would be good, yes.
 
 [01:22:01] Rupert Sheldrake:  
-Some a lot of people who had these dreams they were so dramatic, so unusual. I mean, one I quote in my book was a forensic scientist who's a skeptic. You know, he and he said he was very reluctant to write to me about it, but he just couldn't get it out of his mind. He had this dramatic dream of flying low into New York in a plane that was heading over Southern Manhattan, and he knew it wasn't on a normal flight path. He got an increasing sense of dread and foreboding, and then he could see it going towards buildings. In fact, where the World Trade Center is, and he woke up with such a shock and so disturbed, he told his wife, and for several days afterwards was really perturbed by this. And then, 9/11 happened. He worked just a few blocks from the World Trade Center, so here was a guy who had something very unusual, didn't normally have these things. Told somebody else, was a scientist and a skeptic, had no reason to claim this. He was very uncomfortable with the whole thing happening because it went against his world view.
+Some a lot of people who had these dreams they were so dramatic, so unusual. I mean, one I quote in my book was from a forensic scientist who's a skeptic. You know, he and he said he was very reluctant to write to me about it, but he just couldn't get it out of his mind. He had this dramatic dream of flying low into New York in a plane that was heading over Southern Manhattan, and he knew it wasn't on a normal flight path. He got an increasing sense of dread and foreboding, and then he could see it going towards buildings. In fact, where the World Trade Center is, and he woke up with such a shock and so disturbed, he told his wife, and for several days afterwards was really perturbed by this. And then, 9/11 happened. He worked just a few blocks from the World Trade Center, so here was a guy who had something very unusual, didn't normally have these things. Told somebody else, was a scientist and a skeptic, had no reason to claim this. He was very uncomfortable with the whole thing happening because it went against his world view.
 
 [01:23:02] Art Bell:  
 And has his world view changed?
