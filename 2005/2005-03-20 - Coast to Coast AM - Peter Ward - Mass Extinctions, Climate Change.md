@@ -2156,7 +2156,7 @@ No. It once you run away, you run away forever.
 Really?
 
 [02:25:43] Peter Ward:  
-And that will be the fate of the Earth, of course. Is that our own fate is going to be a runaway sooner or later? And Don Brownlee and I, who wrote Rare Earth in another book, have posited that we have about 500 million years before we go runaway.
+And that will be the fate of the Earth, of course. Is that our own fate is going to be a runaway sooner or later? And Don Brownlee and I, who wrote Rare Earth, in another book, have posited that we have about 500 million years before we go runaway.
 
 [02:25:58] Art Bell:  
 All right, West of the Rockies, you're on the air with Peter Ward. Good morning.
