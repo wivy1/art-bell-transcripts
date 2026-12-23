@@ -886,7 +886,7 @@ Yeah, but you know what? You know what, John?
 Yes.
 
 [01:17:39] Art Bell:  
-My wife went up to a local casino where we had very nice meal the other day, and she hit four of a kind three times in a row.
+My wife went up to a local casino where we had a very nice meal the other day, and she hit four of a kind three times in a row.
 
 [01:17:50] John Hogue:  
 Wow.
@@ -1882,10 +1882,10 @@ No, it's BC.
 Yeah, British Columbia. Other, I've heard people say that, but you know, if we are, if we're doing what I think we're doing to our environment, I don't think there's anywhere to hide. Now that's just me, negative, old, cynical me. But I look at the, I've been following the environment like a hawk, and I really think the changes are going to be global, and there's not really going to be a safe place to hide if what I think is going to happen is going to happen.
 
 [02:53:33] John Hogue:  
-Your consciousness is your only safe place. The one myth the Osho used to call the Noah's Ark of consciousness.
+Your consciousness is your only safe place. The one mystic, Osho, used to call the Noah's Ark of consciousness.
 
 [02:53:38] Art Bell:  
-Yeah, the Ark we're going to have.
+Yeah, the only Ark we're going to have.
 
 [02:53:41] John Hogue:  
 Yeah. Our own intelligence is going to be our Ark to get us through the navigate through this time.
