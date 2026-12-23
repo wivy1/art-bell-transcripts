@@ -269,7 +269,7 @@ Welcome back, everybody. We'll get it together. We're having quite a time of it.
 Good evening. I'm very happy to be with you, and happy birthday.
 
 [00:37:04] Art Bell:  
-Thank you very much, Russell. From all the way in the Philippines, it's great to have you back on the... Russell, tell me about that. The End of Suffering. How did you pick that title, and why?
+Thank you very much, Russell, from all the way in the Philippines. It's great to have you back on the... Russell, tell me about that. The End of Suffering. How did you pick that title, and why?
 
 [00:37:14] Russell Targ:  
 Well, I could have called this book " Why Bother with ESP." As you mentioned, I'd written three, six other books about how to get in touch with a part of yourself that's psychic, and it began to be clear to me that everyone now knows how to get in touch with their remote viewing, their psychic abilities, and the question is why do that? And in this book, I try and encourage people to move from their day-to-day meat and potatoes activity and move into the spaciousness that's available to them, so they can participate in what you were describing, experience their mind as the most powerful element in the universe, and after you get in touch with your psychic ability and move into this peaceful, loving space, you catch onto the fact that you couldn't just be a physical body. The idea that if you look in the mirror,
@@ -583,7 +583,7 @@ All right. Let me ask this: If the dead or those who have passed do not drift in
 Well, certainly, a lot of people function as mediums that quiet their minds and have the experience of a deceased person, and we generally call them mediums. The remote viewing can do a lot of things, but it probably doesn't do everything. The remote viewing generally deals with the ordinary, so-called real world. Space can look into the distance and can look into the future, but in general, a person doing remote viewing isn't asked to communicate with a deceased person. We have the ability to do that, but it's generally not part of what we think of as remote viewing.
 
 [01:33:27] Art Bell:  
-Okay, well that that was a question whether you actually have the ability to do it, and apparently you do. Listen, hold tight, Russell. We're at a break point, so stand by, and we'll be right back to you from the. I almost said high desert, but it's not, is it? It's Southeast Asia, the capital city of the Philippines, Manila. I'm Art Bell, and you're listening to Coast to Coast AM.
+Okay, well that that was a question whether you actually have the ability to do it, and apparently you do. Listen, hold tight, Russell. We're at a break point, so stand by, and we'll be right back to you. From the, I almost said high desert, but it's not, is it? It's Southeast Asia, the capital city of the Philippines, Manila. I'm Art Bell, and you're listening to Coast to Coast AM.
 
 [01:33:51] Art Bell:  
 Yes, indeed, from Manila, the Philippines. Here I am. Good, good afternoon, everybody. Actually, it's the middle of the night back there, isn't it? I've got Russell Targ on the line. He's a remote viewer, and we're talking about. We've kind of drifted into an interesting area, and that's life after death, and whether or not there's any connection with remote viewing. I'm very, very curious about that. As you know, I'm very curious about the entire subject of life after death. So, more of this, and much more in a moment.
@@ -982,7 +982,7 @@ You can quickly learn to do that.
 Wildcard line, you're on the air with Russell Targ. Good morning.
 
 [02:23:47] Caller 16 (Eric):  
-Hey, how are you doing that?
+Hey, how are you doing?
 
 [02:23:49] Art Bell:  
 I'm doing all right, sir.
