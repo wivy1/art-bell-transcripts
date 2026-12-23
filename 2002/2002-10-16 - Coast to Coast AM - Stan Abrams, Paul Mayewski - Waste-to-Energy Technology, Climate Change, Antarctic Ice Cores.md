@@ -1439,7 +1439,7 @@ Rarely do you get somebody with Dr. Mayewski's credentials to talk about ice cor
 All right, we'll go right back to the phones, Doctor Mayewski. Question for you: If you were to suddenly conclude something truly startling from the ice cores, something that would have an extremely immediate effect on probably the entire globe, or at least some very important portion of it, like the one we live on, would you? How would you proceed with such information? Would you release it within the scientific community and allow debate? Would you consult with colleagues? Would you go to politicians? How would you proceed with it?
 
 [02:36:13] Paul Mayewski:  
-In my field, probably the first way to do it would be to put it in a high-profile scientific journal, one that's read not just by people in my field but by scientists all over the world, because then it goes through a review process. Other scientists get the opportunity to look at what you've suggested and to determine whether or not it makes sense. And then, if it gets into those high-profile magazines, it usually gets into the media, and at that stage, the discussion begins.
+In my field, probably the first way to do it would be to put it in a high-profile scientific journal, one that's read not just by people in my field but by scientists all over the world, because then it goes through a review process. Other scientists get the opportunity to look at what you suggested and to determine whether or not it makes sense. And then, if it gets into those high-profile magazines, it usually gets into the media, and at that stage, the discussion begins.
 
 [02:36:44] Art Bell:  
 So, something like Nature, you'd fire it off to something like Nature.
@@ -1499,7 +1499,7 @@ Doc, about four or five years ago, the NOVA television series on PBS did a show 
 Yes.
 
 [02:39:49] Caller 4:  
-Okay, so you're familiar with what I'm talking about. Yeah, you dramatically underplayed the fluctuations of the climate going back tens of thousands of years. I mean, from the findings from that program, it showed that our climate has been miraculously stable for like the last 7,000 or 8,000 years, and before that, it was so wild that nothing could have survived-human, animal, nothing. So if our whole greenhouse effect and all that stuff is pretty much a moot point because even if our global average temperature spiked four or five degrees, it would still be happy vacation weather compared to what happened in the past?
+Okay, so you're familiar with what I'm talking about. Yeah, you've dramatically underplayed the fluctuations of the climate going back tens of thousands of years. I mean, from the findings from that program, it showed that our climate has been miraculously stable for like the last 7,000 or 8,000 years, and before that, it was so wild that nothing could have survived-human, animal, nothing. So if our whole greenhouse effect and all that stuff is pretty much a moot point because even if our global average temperature spiked four or five degrees, it would still be happy vacation weather compared to what happened in the past?
 
 [02:40:30] Art Bell:  
 Is that accurate, doctor?
@@ -1604,7 +1604,7 @@ I'm in Peoria, Phoenix.
 Phoenix in the Phoenix area. All right, doctor. It is interesting. It was about a year or better ago. I can't recall, but our air, which is normally crystal clear here, as we talked discussed earlier, suddenly our air began to turn this really strange yellow, and it got so bad that it was almost like a London fog, except it was yellow. And for several days, our weather people on the local weather station, TV stations, they had no idea what to say, and they just kept saying, "We don't know what it is." And then finally, we found out that it was, gosh, I forget. It was from somewhere in China or something like that, some monstrous dust storm that occurred there, and somehow it was transported across on the jet stream and dumped right on us. It was the most incredible thing I've ever seen or experienced. Unless you were here, you just wouldn't have believed what you saw. So, an event that occurs on one part of the Earth can really suddenly affect another part of the Earth dramatically, can't it?
 
 [02:48:03] Paul Mayewski:  
-Well put. I've been in China during some of those big storms, and they are very dramatic. And for it to travel right across the Pacific and not be come out with rain or be precipitated out is means that it was a pretty major event. And certainly there were big reports in China, and air traffic was shut down in China. It was major.
+Well put. I've been to China during some of those big storms, and they are very dramatic. And for it to travel right across the Pacific and not be come out with rain or be precipitated out is means that it was a pretty major event. And certainly there were big reports in China, and air traffic was shut down in China. It was major.
 
 [02:48:26] Art Bell:  
 Oh, then you know all about that.
