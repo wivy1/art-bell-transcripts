@@ -70,7 +70,7 @@ Well, I don't think there's much doubt that the globe is spherical. We've got lo
 Oh, me too.
 
 [00:11:20] Josh Grindlay:  
-You can go around it in 90 minutes. So I think this whole debate is quite amusing, but I'm happy to be part of it.
+You can go around it in 90 minutes. So I think this whole debate is
 
 [00:11:24] Art Bell:  
 Silly.
