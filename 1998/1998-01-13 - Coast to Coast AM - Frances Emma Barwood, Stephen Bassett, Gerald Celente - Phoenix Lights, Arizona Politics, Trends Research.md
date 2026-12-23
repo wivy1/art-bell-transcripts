@@ -743,7 +743,7 @@ Well, what we're saying is is that if you're going to have a presence or take or
 Oh yes.
 
 [01:33:13] Gerald Celente:  
-So you know, so anytime you get in these kind of situations, are you're asking for problems?
+So you know, so anytime you get in these kind of situations, Art, you're asking for problems.
 
 [01:33:19] Art Bell:  
 What would happen societally with our society? Let's say that in some major city, we won't even pick one here. Ah, sure, let's pick one: Las Vegas. Let's say a nuclear device goes off in Las Vegas and blows the capitalist mecca, Sin City, into smithereens. They do that in most movies. What would the reaction of the American people likely be to that?
