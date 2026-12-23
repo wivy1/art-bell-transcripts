@@ -195,7 +195,7 @@ Yes, it looks like ancient Greek.
 Ancient Greek.
 
 [00:09:10] Bob Shell:  
-It isn't. I mean, it's that, that type of- it's, it's letters. It looks like an alphabet, angular and circular. One person who's looked at at the quote "writing" says he thinks it's a form of digitally encoded and it's digitally encoded information.
+It isn't, but I mean, it's that, that type of- it's, it's letters. It looks like an alphabet, angular and circular. One person who's looked at at the quote "writing" says he thinks it's a form of digitally encoded and it's digitally encoded information.
 
 [00:09:27] Art Bell:  
 Well, now nobody, nobody was doing that in 1947.
