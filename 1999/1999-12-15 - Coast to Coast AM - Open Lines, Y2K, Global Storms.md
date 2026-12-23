@@ -562,7 +562,7 @@ Hi, Bill.
 I must apologize. I didn't hear your show the other night, and I was just wondering if you touched on the state of the art, and as far as what scientists are saying this week about glaciation and the fact that all of the recent studies-you know, the flash-frozen mammoths with the food fresh in their stomachs and mouths, et cetera-that all indicates to them that a very plausible scenario for these events taking place could transpire in not centuries as they thought before, or even decades, but just a matter of twenty years.
 
 [01:13:34] Art Bell:  
-Hello there, or even sooner. There's really no way to know. It's kind of like you know, waiting for the big one in Southern California. You know what's going to happen. You don't know when.
+Hello there, or even sooner. There's really no way to know. It's kind of like you know, waiting for the big one in Southern California. You don't. You just you know it's going to happen. You don't know when.
 
 [01:13:46] Caller 10 (Bill):  
 And another thing, I really do enjoy you sharing the soundtrack of your life with us on the occasions that you have the opportunity to do so, and I know how it can be. I had a good friend that was a radio personality. He was a DJ, as they used to be called, I guess, and still are. And because of that, he didn't really have the opportunity to hear as much music as he would like to. So I sat down to compile some tunes that I thought you might find of interest, especially for your friend Curtis. And one of them, and it's off of a Lou Reed album called New York.

@@ -561,7 +561,7 @@ That's good.
 And I said, "I wouldn't have it any other way."
 
 [01:08:45] Art Bell:  
-I'm so shy about it all. I'm really shy. It's just I don't know. It's I haven't figured out exactly how to handle it yet. I suppose maybe I maybe someday I will. I wrote a little article for the newsletter, from my own newsletter that's entitled "Be Careful What You Wish For." And a lot, a lot of people think that it's really cool to be well known or famous, and they just think about the cool side of it. They never think about the down side of it.
+I'm so shy about it all. I'm really shy. It's just I don't know. It's I haven't figured out exactly how to handle it yet. I suppose maybe I maybe someday I will. I wrote a little article for the newsletter, for my own newsletter that's entitled "Be Careful What You Wish For." And a lot, a lot of people think that it's really cool to be well known or famous, and they just think about the cool side of it. They never think about the down side of it.
 
 [01:09:16] Brad Steiger:  
 Oh, that's true.
