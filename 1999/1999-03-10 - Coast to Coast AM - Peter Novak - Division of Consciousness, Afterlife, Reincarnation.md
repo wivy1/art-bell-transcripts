@@ -2265,7 +2265,7 @@ That the things seen at the end of the edge of vision.
 Yes.
 
 [02:42:08] Caller 23:  
-Yeah. Yeah. Well, I was just you know, geez, I'm scratching my head hardly, just trying to get back to that sort of that date when you were talking about. You know, I was trying to. You guys are on such late at night.
+Yeah. Yeah. Well, I was just you know, geez, I'm scratching my head hardly, just trying to get back to that sort of that date when you were talking about it. You know, I was trying to. You guys are on such late at night.
 
 [02:42:25] Art Bell:  
 I know, you know. I know. Well, you know there is, of course, Dreamland, right?
@@ -2451,7 +2451,7 @@ She just said that she didn't like me listen to it because, like, I'm a bit of a
 Well, I don't believe it either. I don't believe everything,
 
 [02:48:57] Caller 26 (Tim):  
-But I think that the press as a whole isn't addressing the issue of like a solar flare the extent that it should be.
+But I think that the press as a whole isn't addressing the issue of like a solar flare to the extent that it should be.
 
 [02:49:07] Art Bell:  
 Yeah. Shall I go over my McCartney quote again?
@@ -3006,7 +3006,7 @@ How are you doing tonight?
 I'm fine.
 
 [03:08:56] Caller 31 (Barry):  
-Prayers are with Richard Hoagland. I had the pleasure of talking to him on your show one night. I sure hope he gets better.
+Prayers are with Richard Hoagland. I had the pleasure of talking to him on your show one night, and I sure hope he gets better.
 
 [03:09:01] Art Bell:  
 Yes, sir.
