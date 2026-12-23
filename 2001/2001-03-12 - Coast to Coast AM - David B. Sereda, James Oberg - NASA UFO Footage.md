@@ -1603,7 +1603,7 @@ If you read H. G. Wells' novel, how did the man become invisible? Well, he was b
 Well, would there be conceivably another universe as populated as this one, and very much like or very much different from this one?
 
 [02:14:42] Michio Kaku (recording, 2001-02-06):  
-Well, we don't know. However, the speculation is that if there's another bubble just a millimeter away from our bubble, we would feel its gravity. The other universe would be invisible, just like the Invisible Man. So it could be a paradigm for dark matter. Of course, this is still wild speculation. But some of the people at MIT are seriously proposing this as a model for dark matter. That dark matter is invisible, but it has gravity, just like another alternate universe that's about a millimeter away from ours would be invisible and light goes underneath it. But it would have gravity. Gravity goes across hyperspace.
+Well, we don't know. However, the speculation is that if there's another bubble just a millimeter away from our bubble, we would feel its gravity. The other universe would be invisible, just like the Invisible Man. So it could be a paradigm for dark matter. Of course, this is still wild speculation. But some of the people at MIT are seriously proposing this as a model for dark matter. That dark matter is invisible, but it has gravity, just like another alternate universe that's about a millimeter away from ours would be invisible because light goes underneath it. But it would have gravity because gravity goes across hyperspace.
 
 [02:15:21] Art Bell (recording, 2001-02-06):  
 But I'm wondering, what's the greatest likelihood? If we were to pop into it, would we be lonely, looking back at this and invisible, or would we be in a completely alternate place?
