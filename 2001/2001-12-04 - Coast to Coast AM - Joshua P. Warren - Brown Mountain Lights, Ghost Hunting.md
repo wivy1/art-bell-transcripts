@@ -1844,7 +1844,7 @@ But one night, you know, I could feel this presence just right next to me, and I
 Right.
 
 [02:23:40] Caller 10 (Eric):  
-And I'm praying to Christ, and he called it pleading the blood of the Lamb, and you know, it was the strangest thing, it was late at night, and the wind was very calm. And as I'm praying, the wind outside came up. It must have been 60, 70 miles. It just started howling, and whatever this was, I felt that something bigger, something stronger, came and told it to go away.
+And I'm praying to Christ, and he called it pleading the blood of the Lamb, and you know, it was the strangest thing, it was late at night, and the wind was very calm. And as I'm praying, the wind outside came up. It must have been 60, 70 miles. This started howling, and whatever this was, I felt that something bigger, something stronger, came and told it to go away.
 
 [02:24:06] Art Bell:  
 All right. Well, there, Joshua, is a typical, a religious testimony.
