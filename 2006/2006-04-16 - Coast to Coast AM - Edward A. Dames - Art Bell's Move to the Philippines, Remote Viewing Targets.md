@@ -2289,10 +2289,10 @@ All right, it's been a fascinating night as always, Ed, and we will have you bac
 No, perhaps about it. That's what we'll do.
 
 [02:27:04] Art Bell:  
-Wouldn't that be something? Yeah, we'll do it.
+Wouldn't that be something?
 
 [02:27:05] Edward A. Dames:  
-And I wish you and your bride all good things. I'm very happy for you.
+Yeah, we'll do it. And I wish you and your bride all good things. I'm very happy for you.
 
 [02:27:09] Art Bell:  
 Right back at you, buddy. Take care.
