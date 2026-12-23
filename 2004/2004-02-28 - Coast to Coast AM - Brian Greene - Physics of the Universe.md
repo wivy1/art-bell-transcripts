@@ -744,7 +744,7 @@ Definitely not. There are a lot of issues as to whether number one wormholes act
 All right.
 
 [00:57:36] Brian Greene:  
-Number two, even if they do exist, there is a lot of work that has been done indicating that it may be very hard, perhaps impossible, keep a wormhole open long enough for anything, even a radio transmission, to go through it. The problem is, energy can cycle through the wormhole. It's sort of like you know when you have feedback when you take a microphone and you put it next to a speaker and the sound cycles through and you get that screeching noise.
+Number two, even if they do exist, there is a lot of work that has been done indicating that it may be very hard, perhaps impossible, to keep a wormhole open long enough for anything, even a radio transmission, to go through it. The problem is, energy can cycle through the wormhole. It's sort of like you know when you have feedback when you take a microphone and you put it next to a speaker and the sound cycles through and you get that screeching noise.
 
 [00:58:03] Art Bell:  
 Yes,
@@ -926,7 +926,7 @@ computer. So I can imagine. I can imagine, way beyond the technology that we cur
 If we were to create a being intellectually far greater than ourselves, would we have done a wise thing?
 
 [01:15:13] Brian Greene:  
-Again, I think it depends. You know, with hindsight, you can look back on a discovery and wonder what the world would have been like without it. So, in this particular case, you know, we're speculating on speculation here. But were one to create a being whose intelligence was beyond ours, and were that being to give us a cure for cancer, were that being able to open up the heavens in a manner we could communicate and perhaps visit distant worlds?
+Again, I think it depends. You know, with hindsight, you can look back on a discovery and wonder what the world would have been like without it. So, in this particular case, you know, we're speculating on speculation here. But were one to create a being whose intelligence was beyond ours, and were that being to give us a cure for cancer, were that being able to open up the heavens in a manner where we could communicate and perhaps visit distant worlds?
 
 [01:15:43] Art Bell:  
 Yes.
