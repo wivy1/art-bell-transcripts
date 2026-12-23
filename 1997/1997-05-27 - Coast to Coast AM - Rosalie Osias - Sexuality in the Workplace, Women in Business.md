@@ -574,7 +574,7 @@ Rosalie, I'm sorry. Okay. Osias. Yes. And just with the comments about women loo
 The only problem, sir, she lost the case.
 
 [01:13:37] Caller 3 (Steve):  
-Well, I know. I didn't say it made her more competent. But it made her. I mean, you know, everybody talked about how she looked and everything, and I know it didn't make her more competent. I didn't think she did a very good job.
+Well, I know. I didn't say it made her more confident. But it made her. I mean, you know, everybody talked about how she looked and everything, and I know it didn't make her more confident. I didn't think she did a very good job.
 
 [01:13:48] Rosalie Osias:  
 That's true, but you know, I'm reading her book, and I read a lot of comments about her. She did change her look. She didn't change her look enough. She didn't know. Well, she was still very much, you know, very much conforming to male standards of you know being tough, and she's got to be this, and she's got to be that, and you know, she'll just do so much. I think if she would have been a lot more sexy, and would have come across in that way. There would have been a much nicer, better connection with that jury. You know, Johnnie Cochran wore purple suits for a reason, and he was very, very sexy in that courtroom. Believe me, he used that sexuality.
@@ -1441,7 +1441,7 @@ Well, I think I-
 I mean, is there a problem with that?
 
 [02:03:17] Caller 12 (Catherine):  
-No, no. I think I do look like a woman. I'm not sure what your definition of looking like. I don't have the internet, so I don't know what you look like. Nothing matters. Too bad.
+No, no. I think I do look like a woman. I'm not sure what your definition of looking like. I don't have the internet, so I don't know what you look like, not that it matters.
 
 [02:03:23] Rosalie Osias:  
 Well, but I mean, well, what do you look like as a woman? I mean, I don't know. Maybe you look the same way I do.
@@ -1705,7 +1705,7 @@ Let me tell you something.
 I have ever worked, it's been an open-door policy-
 
 [02:15:01] Art Bell:  
-Has it? Let me tell you both something that's true. Listen to me for a sec, both of you, because it's true with men too. When I was younger, I was very talented in radio, very talented. I had wonderful ideas that absolutely would have made a number one show and would have worked. But you know, I was a nobody. Nobody listened to me. Only after I achieved some degree of success did the professional ears begin to listen. So you've got to achieve a certain position before people even begin to listen. That's true, even in the man's world.
+Has it? Let me tell you both something that's true. Listen to me for a sec, both of you, because it's true with men too. When I was younger, I was very talented in radio, very talented. I had wonderful ideas. Ideas that absolutely would have made a number one show and would have worked. But you know, I was a nobody. Nobody listened to me. Only after I achieved some degree of success did the professional ears begin to listen. So you've got to achieve a certain position before people even begin to listen. That's true, even in the man's world.
 
 [02:15:34] Rosalie Osias:  
 Well, in a man's world, that's correct. You do have to achieve something in order to have some credibility and be heard. But as a woman, it doesn't matter how much you achieve.
@@ -1840,7 +1840,7 @@ If you have very-
 That's the way they are everywhere.
 
 [02:23:33] Caller 14 (Anastasia):  
-Conservative judges, I think they're going to have a problem with that. I don't know if you ever saw the movie My Cousin Vinny, but it's got that kind of a scene. The man is in a small town, and he's dressed New York, and his girlfriend is dressed New York, and they don't take him seriously at first. In fact, they give him a lot of flack.
+Conservative judges, I think they're going to have a problem with that. I don't know if you ever saw the movie My Cousin Vinny, but it's got that kind of a theme. The man is in a small town, and he's dressed New York, and his girlfriend is dressed New York, and they don't take him seriously at first. In fact, they give him a lot of flack.
 
 [02:23:50] Rosalie Osias:  
 There you go.
@@ -1855,7 +1855,7 @@ All right. Now, did you hear what she said? You change to accommodate the person
 That's right. Well, I understand. I have no problem with that. I understand business. Business is business, and we're not going to change, you know, business overnight. And there may be some changes, like women having their own businesses, and there are some men who are, you know, sensitive men who don't necessarily think that way. It's not the majority. I would say the majority would probably be more interested in somebody who looked really sexy and pay more attention. That's the way the world seems to be. I can also understand the feminist who comes from the position where she wants to say, let's change that. I can understand that too. Realistically, I think that's going to take a long time. And if you want to really get there now, Rosalie in New York might probably be doing really well. But if she came up here, she might have some trouble with the conservative judges. I really do think so.
 
 [02:25:05] Rosalie Osias:  
-I think if more women would stop taking the negative position, it's almost like a cop out. You know, all we women say is we want, we want, we want. But when it comes to action, unfortunately, it's the men who play the game and go out and take the risks and don't mind falling down and getting up again. We women seem to be very wimpy when it comes to that. We want, but we're not willing to take the risk. If all the women in the entire country went and did what I did, what is the world? What is the country going to do? Are they going to close up everything? We women really are the support staff for the entire country. You're not going to have banks closed down. You're not going to have companies closed down. They're going to have to deal with it. Think about it. If you don't show up for your boss, is he going to sit at the computer and type?
+I think if more women would stop taking the negative position, it's almost like a cop out. You know, all we women say is we want, we want, we want. But when it comes to action, unfortunately, it's the men who play the game and go out and take the risks and don't mind falling down and getting up again. We women seem to be very wimpy when it comes to that. We want, but we're not willing to take the risk. If all the women in the entire country went and did what I did, what is the world? What is the country going to do? Are they going to close up everything? We women really are the support staff for the entire country. You're not going to have banks closed down. You're not going to have companies closed down. They're going to have to deal with it. Think about it. If you don't show up for your boss, are you going to sit at the computer and type?
 
 [02:25:58] Art Bell:  
 I'm trying to sit and imagine a world in which everybody is Rosalie or some version thereof. Wow, things would change, Rosalie.
