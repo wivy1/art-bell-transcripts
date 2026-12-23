@@ -357,7 +357,7 @@ I thought it strange myself.
 I mean, it was kind of embarrassing for him. I think.
 
 [00:24:53] Art Bell:  
-Well, yes, in a way. I mean, here, obviously, he's coming on my program to, at least in part, talk about the reason they gave me the supposed derogatory award. And so you would think, wouldn't you? And I said it to him on that night.
+Well, yes, in a way. I mean, here, obviously, he's coming on my program to, at least in part, talk about the reason they gave me this supposed derogatory award. And so you would think, wouldn't you? And I said it to him on that night.
 
 [00:25:13] Caller 1:  
 Right.
