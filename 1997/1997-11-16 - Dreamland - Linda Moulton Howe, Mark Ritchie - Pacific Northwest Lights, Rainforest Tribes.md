@@ -28,7 +28,7 @@ Yeah, but it was 100%. It was not a meteor storm.
 [00:03:02] Ken Henriksson (recording):  
 Yeah, there was no way that it was a meteor storm.
 
-[00:03:03] Linda Moulton Howe (recording):  
+[00:03:04] Linda Moulton Howe (recording):  
 What were you doing that caused you to be able to see this?
 
 [00:03:08] Ken Henriksson (recording):  
