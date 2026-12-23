@@ -896,7 +896,13 @@ I know. I looked at a little hole and I said, "No way." But look, I had one day,
 Yes.
 
 [01:38:46] Art Bell:  
-So, when Doctor Hawass says you have blanket permission to go anywhere you want, if you don't know where to go, let's assume that for a second that Doctor Hawass has made discoveries that he has not told you, or me, or the world about. And by the way, I do assume that. I'm sure. We wouldn't find them if he didn't want us to. I'm sure. Isn't that a fair comment?
+So, when Doctor Hawass says you have blanket permission to go anywhere you want, if you don't know where to go, let's assume that for a second that Doctor Hawass has made discoveries that he has not told you, or me, or the world about. And by the way, I do assume that. I'm sure. We wouldn't find them if he didn't want us to.
+
+[01:39:07] Boris Said:  
+I'm sure.
+
+[01:39:08] Art Bell:  
+Isn't that a fair comment?
 
 [01:39:10] Boris Said:  
 Absolutely. And that's why he's the director of the plateau. And I mean, he's responsible for the plateau. He's responsible to his government. And I think we have to honor that and work with him, you know, and not try and bring the weight of world press down to bear against him, and try and bulldoze him, and blackmail him, and bully him into doing things that he's not prepared to do. That's why I've been so desperate to stay in the middle of this thing and not on one side or another because I think you have to acknowledge that it's Egypt, and I think you have to acknowledge that there are a lot of very sensitive social and political and economical problems over there, and you got to be aware of those things and you got to respect those things and then they let you go where you want.
@@ -1151,10 +1157,10 @@ And then they will both say that there's a chamber under the back of the Sphinx 
 Okay. Yep.
 
 [02:09:26] Boris Said:  
-And Zahi Hawass is going to say that's a lot of nonsense, that we've dug up, you know, signs of a bakery and a brewery, and we know how these pyramids were built, and the whole thing was done by Egyptians, and then we've got-
+And Zahi Hawass is going to say that's a lot of nonsense, that we've dug up, you know, signs of a bakery and a brewery, and we know how these pyramids were built, and the whole thing was done by Egyptians.
 
 [02:09:37] Art Bell:  
-As a matter of fact, he's got further proof in the burial ground of those who built it. You know, I was there
+And we've got, as a matter of fact, he's got further proof in the burial ground of those who built it. You know, I was there
 
 [02:09:43] Boris Said:  
 Twenty thousand workers. That's let's say that conservatively that's fifteen thousand loads of bread a day.
@@ -1214,10 +1220,10 @@ Yes.
 Where there's no vibration at all. It's like a Faraday cage. And I think that place has great significance, and nobody studied it yet. So what do I think it means? I think I don't. Gosh, I don't know. I don't see huge giant boulders and stakes and, you know, poisoned gases and stuff. I don't see anything sinister in it. I think it's just that it's going to be difficult to figure it out, and I think that in order to figure it out we're going to have to find our clues in places like the Great Pyramid that I believe.
 
 [02:16:04] Art Bell:  
-All right, let us begin to take some calls. I'd like to open the lines and since you know so much about the pyramids, Sphinx, and you'd be a good one qualified to answer listeners' questions. First time caller line, you're on the air with Boris Said. Hello.
+All right, let us begin to take some calls. I'd like to open the lines and since you know so much about the pyramids, Sphinx, and you'd be a good one qualified to answer listeners' questions. First time caller line, you're on the air with Boris Said.
 
 [02:16:19] Caller 1 (David):  
-Hi Art, this is David from Phoenix.
+Hello. Hi Art, this is David from Phoenix.
 
 [02:16:22] Art Bell:  
 Yes, David.
@@ -1628,7 +1634,13 @@ And pyramids have always been a fascinating subject with me. The nature of them 
 Yes,
 
 [02:44:58] Caller 9 (Rod):  
-And put an orange, put glass of milk, and I put some bean sprouts in a moistened paper towel inside the pyramid, one inside the cube, also a dull razor blade. After three weeks, the razor blade was sharp. The bean sprouts had grown about three times as fast as the ones in the cube. The milk was not sour; it was in fact yogurt. And the orange, although dry on the outside, was still juicy on the inside. And the cube, the cube, oh, it was nasty. It was pretty disgusting.
+And put an orange, put glass of milk, and I put some bean sprouts in a moistened paper towel inside the pyramid, one inside the cube, also a dull razor blade. After three weeks, the razor blade was sharp. The bean sprouts had grown about three times as fast as the ones in the cube. The milk was not sour; it was in fact yogurt. And the orange, although dry on the outside, was still juicy on the inside.
+
+[02:45:20] Art Bell:  
+And the cube?
+
+[02:45:22] Caller 9 (Rod):  
+The cube, oh, it was nasty. It was pretty disgusting.
 
 [02:45:28] Art Bell:  
 All right, I have heard this. That was well described. Now I've heard this same story from many many people about pyramids anywhere, which may, by the way, account for why we have found pyramids all over the world. Right. An orange is an organic thing. A human being is an organic thing, and it kind of makes you wonder. Do you think there is anything to this business about the power of the pyramidal shape?
@@ -1976,10 +1988,10 @@ Right. And all the contributions, they are donations, they all go directly and s
 So they're really financing the expedition?
 
 [03:11:56] Boris Said:  
-That's right. And twenty of the twenty of their number are going to come over and be witnesses to what we find. Incidentally, I should say that in addition to that eight hundred number, if you're in Seattle, which is where I am, or outside the U.S., it's 425-455-1053. 425-455-1053. If you're in Seattle or outside the U.S.,
+That's right. And twenty of the twenty of their number are going to come over and be witnesses to what we find. Incidentally, I should say that in addition to that eight hundred number, if you're in Seattle, which is where I am, or outside the U.S., it's 425-455-1053. 425-455-1053.
 
 [03:12:17] Art Bell:  
-When can they call these numbers?
+If you're in Seattle or outside the U.S., when can they call these numbers?
 
 [03:12:19] Boris Said:  
 Anytime. It's a 24-hour service. I think they have an answering service on at night, but it's a 24-hour fulfillment service. You leave your credit card number or whatever, and they send you the tape. And you can either buy it by credit card, or you can order by fax, by mail. You can send them a check or whatever.
@@ -2030,7 +2042,13 @@ Hi guys, this is Debbie. I'm from Denver.
 Hi Debbie,
 
 [03:16:51] Caller 17 (Debbie):  
-And I'm wondering, you know, aren't you were just in Egypt and you were in that sarcophagus? Yes. And Gregg Braden talks about that those things simulated the zero point that he sees us heading towards with the zero magnetics. Yep. And increased frequency, the space resonant frequencies. Did you feel something, maybe akin to something that we're heading towards, when you were in there?
+And I'm wondering, you know, aren't you were just in Egypt and you were in that sarcophagus?
+
+[03:16:57] Art Bell:  
+Yes.
+
+[03:16:58] Caller 17 (Debbie):  
+And Gregg Braden talks about that those things simulated the zero point that he sees us heading towards with the zero magnetics. Yep. And increased frequency, the space resonant frequencies. Did you feel something, maybe akin to something that we're heading towards, when you were in there?
 
 [03:17:20] Art Bell:  
 I had no great revelation, if that's what you mean. What I felt, I cannot yet put words to, but it was a sort of a jeez. What I felt, I felt in every fiber of my being, my whole body. There was no question about it. But I experienced no out of body stuff. I experienced no revelation or anything like that. But something was definitely going on. I'm sorry, that's insufficient. One day I'll figure out how to say it all.
