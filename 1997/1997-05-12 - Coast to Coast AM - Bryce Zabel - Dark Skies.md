@@ -59,7 +59,7 @@ They were. They were very good. Or at the very least, I'd say they were more tha
 Three weeks they think you're canceled.
 
 [00:06:51] Bryce Zabel:  
-Well, in this environment, because let's face it, what have the networks done historically? But had a very hair trigger on these things and pulled shows off. I mean, there's one legendary show I don't remember what it was, but it got canceled between while somebody was flying in an airplane from the east coast to the west coast. So you know they take you off pretty quickly these days.
+Well, in this environment, because let's face it, what have the networks done historically? But had a very hair trigger on these things and pulled shows off. I mean, there's one legendary show I don't remember what it was, but it got canceled between… Well, somebody was flying in an airplane from the east coast to the west coast. So you know they take you off pretty quickly these days.
 
 [00:07:12] Art Bell:  
 Ah, right. that's because you guys survive day to day to day. In other words, you've got your overnight ratings, correct?
@@ -101,7 +101,7 @@ It's not the end of the line when you have international success because we are 
 Well, if you're pulling 20 shares in Britain where they're running it consecutively as it should be run, I would say there's definite hope.
 
 [00:10:34] Bryce Zabel:  
-There, you know, I know a lot. I've had some friends today call and say, "Jim, I'm really sorry to hear what happened." And the the point is, the fans and myself, we've all been expecting this. We we knew this was coming weeks ago. I mean, let's face it. When someone puts you in a nine week preemption, that's pretty much you know you don't need to end of the line.
+There, you know, I know a lot. I've had some friends today call and say, "Gee, I'm really sorry to hear what happened." And the the point is, the fans and myself, we've all been expecting this. We we knew this was coming weeks ago. I mean, let's face it. When someone puts you in a nine week preemption, that's pretty much you know you don't need to end of the line.
 
 [00:10:52] Bryce Zabel:  
 Yeah, I don't think you need a newspaper headline to tell you what's happening. So we've been planning all along how to how to take the show on the road. And and I have to tell you, I am quite heartened by what's going on. And I owe it all to the internet. Not only has the network situation changed, but the internet has allowed fans of television series to get together.
@@ -305,10 +305,10 @@ Yes,
 I remember last time I asked you about taping it. You said you didn't have a problem. You wanted everybody to tape it and distribute it to everybody they know. You still don't feel that way?
 
 [00:25:31] Bryce Zabel:  
-Well, sure. I mean, the only problem I have with taping it is is just that in effect, someone who watches a tape that someone else made is part of the problem, and that NBC was not measuring them, and and so they feel like those people weren't represented. One of the things that I was encouraging people to do if they taped it is to take that little black tab out of the tape, the the record tab, and mail it to these people and say, hey, you know, just because I'm watching it, a lot of other people are watching it too. Great, appreciate it. Thanks, guys. Thank you. Thank
+Well, sure. I mean, the only problem I have with taping it is is just that in effect, someone who watches a tape that someone else made is part of the problem, and that NBC was not measuring them, and and so they feel like those people weren't represented. One of the things that I was encouraging people to do if they taped it is to take that little black tab out of the tape, the the record tab, and mail it to these people and say, hey, you know, just because I'm watching it, a lot of other people are watching it too. Great, appreciate it. Thanks, guys. Thank you.
 
 [00:26:03] Art Bell:  
-You very much for the call, and have a good morning. First time caller line, you're on the air with Bryce Zabel.
+Thank you very much for the call, and have a good morning. First time caller line, you're on the air with Bryce Zabel.
 
 [00:26:08] Bryce Zabel:  
 Hi.
@@ -335,13 +335,13 @@ Excellent. And by the way, one quick thing: I noticed that your web number is no
 Is it really?
 
 [00:26:25] Caller 2 (Mark):  
-Yes, it is. You're all over the place. Okay. You're everywhere.
+Yes, it is. You're all over the place. Okay. You're everywhere, Art.
 
 [00:26:29] Caller 2 (Mark):  
 Anyways, from Mr. Bryce, I was wondering if you could maybe let us know if how the general course of the show, the direction, might have gone had it continued, maybe in another season.
 
 [00:26:40] Bryce Zabel:  
-Well, in fact, that's a that is not a simple question because when Brent Friedman, the co-creator with myself, and I set out the whole scenario, we had basically a five year plan that started with basically Roswell and picked up the story in our pilot in the '60s, with the idea that we would catch up with real time on the eve of the millennium. That we would the show would hit 1999 in 1999.
+Well, in fact, that's a that is not a simple question because when Brent Friedman, the co-creator with myself, and I set out the whole scenario, we had basically a five year plan that started with basically Roswell and picked up the story in our pilot in the '60s, with the idea being that we would catch up with real time on the eve of the millennium. That we would the show would hit 1999 in 1999.
 
 [00:27:08] Art Bell:  
 Wow!
