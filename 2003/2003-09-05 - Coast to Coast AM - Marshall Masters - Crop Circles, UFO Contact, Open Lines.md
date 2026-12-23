@@ -530,10 +530,10 @@ No, although he did say that governments did know about them.
 Mhm. Okay. Thanks.
 
 [00:47:38] Art Bell:  
-You're very welcome. Take care. Yes, Father Martin. Wonder how he's doing. Probably got a real good place up there, I'd say, wouldn't you? And that's you know that's one of the reasons. Like for example, in the last hour, and we were having a discussion about whether these beings, these message givers, may be good guys or bad guys. I'm not sure. I'm really you know, right there on the fence about that. I have no idea. They could as easily be one as the other. Do I think there really is intervention going on in the form of messaging or something? Certainly, all the sightings. Oh yes, indeed I do. But, but I'm very open-minded about what it all is just yet. Wildcard line, you are on the air. Good morning,
+You're very welcome. Take care. Yes, Father Martin. Wonder how he's doing. Probably got a real good place up there, I'd say, wouldn't you? And that's you know that's one of the reasons. Like for example, in the last hour, and we were having a discussion about whether these beings, these message givers, may be good guys or bad guys. I'm not sure. I'm really you know, right there on the fence about that. I have no idea. They could as easily be one as the other. Do I think there really is intervention going on in the form of messaging or something? Certainly, all the sightings. Oh yes, indeed I do. But, but I'm very open-minded about what it all is just yet. Wildcard line, you are on the air. Good morning.
 
 [00:48:26] Caller 2 (Lido):  
-Art. Hi. My name is Lido. I'm calling from Sacramento.
+Art, hi. My name is Lido. I'm calling from Sacramento.
 
 [00:48:29] Art Bell:  
 Yes, sir.
