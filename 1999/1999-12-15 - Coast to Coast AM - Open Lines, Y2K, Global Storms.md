@@ -490,7 +490,7 @@ Okay.
 Turn your radio off.
 
 [01:03:38] Caller 8:  
-I got her. I just expecting somebody else to answer that.
+I got her. I just expected somebody else to answer that.
 
 [01:03:42] Art Bell:  
 Well, now we don't screen calls.
@@ -1827,7 +1827,7 @@ Apparently,
 He was going to, and he's going to hold up signs, calling me the Antichrist, and he's going to, and he's going to make a fool out of me.
 
 [02:06:20] Caller 20:  
-Exactly. Uh huh. Exactly. You know, I get your newsletter, and I, here in Canada, we get a lot of the stuff that's been recycled, like a year or two years down the road, and you know, it's nice to hear a live program once in a while, especially when I'm making donuts every night. I put it on, I hear you.
+Exactly. Uh huh. Exactly. You know, I get your newsletter, and I, here in Canada, we get a lot of the stuff that's been recycled, like a year or two years down the road, and you know, it's nice to hear a live program once in a while, especially when I'm making donuts every night. I put it on and I hear you.
 
 [02:06:41] Art Bell:  
 Well, you know, people are able to judge things for themselves, and they will see me, and then they will see Curtis and his beret bunch holding up signs, calling me the Antichrist, and they'll make their own judgments about who is the idiot.
@@ -3213,7 +3213,10 @@ It's yeah, coming from a firefighter myself, it's old boys. They did the ultimat
 Thank you, sir.
 
 [03:13:48] Caller 44:  
-It's an honor. Thank you, sir.
+It's an honor.
+
+[03:13:48] Art Bell:  
+Thank you, sir.
 
 [03:13:49] Art Bell:  
 Take care. They sure did. They put their lives on the line, and there are going to be a lot of people doing that on New Year's Eve. It's going to be quite a night. Ah, west of the Rockies, you're on the air. Hi.
