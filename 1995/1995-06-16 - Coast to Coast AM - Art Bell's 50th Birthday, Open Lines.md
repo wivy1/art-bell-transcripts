@@ -1911,7 +1911,7 @@ Happy birthday, Art.
 Thank you.
 
 [01:59:57] Caller 25:  
-I'm really glad. You know, I've got two internet pages now.
+I'm really glad. You know, you've got two internet pages now.
 
 [02:00:02] Art Bell:  
 I beg your pardon.

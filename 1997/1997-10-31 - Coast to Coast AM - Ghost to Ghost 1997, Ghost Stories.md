@@ -1909,10 +1909,10 @@ Hi.
 Yes, hello.
 
 [03:15:59] Caller 23:  
-Oh, you're talking to me. Yes,
+Oh, you're talking to me.
 
 [03:16:00] Art Bell:  
-I am.
+Yes, I am.
 
 [03:16:00] Caller 23:  
 Oh, terrific! I just heard a slight beep, and that was it.
