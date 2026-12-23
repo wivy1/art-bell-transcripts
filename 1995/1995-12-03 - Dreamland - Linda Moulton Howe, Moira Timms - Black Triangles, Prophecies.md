@@ -82,7 +82,7 @@ Were there any other parts of the tissue, the ears, the eyes, jaw, tongue?
 [00:14:05] Eddie Deese Conde (recording):  
 They were not attacked, no way. Nothing. There was no other way. The the only thing that we had on the cow that she was in pain. She was actually crying out that in pain, and we I looked, I opened up her eyes. Her eyes were completely, almost vanished. They were completely black.
 
-[00:14:29] Linda Moulton Howe (recording):  
+[00:14:26] Linda Moulton Howe (recording):  
 What did the senator who owned this cow? What did he say?
 
 [00:14:30] Eddie Deese Conde (recording):  

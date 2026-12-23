@@ -2171,7 +2171,7 @@ Yeah, things to worry about. Yeah. Yeah.
 [02:15:33] Art Bell:  
 And as we speak, by the way, Long Island's getting clobbered. So, in fact, the whole Northeast is. Yeah. I don't know. I think Brokaw was right tonight. They're running out of words to describe this winter. Now, you've been through a lot of winters, right? I mean, you lived in the Northeast all your life. Right. I abandoned the Northeast, as you know, as soon as I could.
 
-[02:15:53] Jane Bell:  
+[02:15:52] Jane Bell:  
 Well, I know you love warm weather, and I don't blame you.
 
 [02:15:54] Art Bell:  
