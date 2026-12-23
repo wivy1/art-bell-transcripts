@@ -914,7 +914,7 @@ Yeah, this was one of them.
 Yeah, yeah, and there's others that are just so. I mean, they're almost buried in the static. And that's something else we should have mentioned at the beginning. Is you know what we're playing tonight are you know what they call a class A EVP. These are you know you can hear them. You know there's something there.
 
 [01:03:50] Art Bell:  
-Top of the line. It should be mentioned. You guys spend hours and hours and hours going over recordings to come up with these very short little things, right?
+Top of the line. It should be mentioned. You guys spent hours and hours and hours going over recordings to come up with these very short little things, right?
 
 [01:04:00] Brendan Cook:  
 Oh yes, definitely. And there's certainly things that we couldn't play, you know, because either somebody is talking during the time that the EVP comes in, so it's just too hard to decipher.

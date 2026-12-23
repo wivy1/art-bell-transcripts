@@ -511,7 +511,7 @@ Christian.
 That's a little ironic, actually.
 
 [01:08:45] Art Bell:  
-I'll reserve comment, but you're absolutely correct. They do bill themselves in that manner, and yet the lineup of the broadcast they make. Actually, I think they are predominantly a radio station that blocks out time in the broadcast industry. That means you, Joe Blow, go in with dollars in your hand and you buy airtime and you just broadcast whatever you want. Something like that, right?
+I'll reserve comment, but you're absolutely correct. They do bill themselves in that manner, and yet the lineup of the broadcasts they make. Actually, I think they are predominantly a radio station that blocks out time in the broadcast industry. That means you, Joe Blow, go in with dollars in your hand and you buy airtime and you just broadcast whatever you want. Something like that, right?
 
 [01:09:12] Gerard Fox:  
 Yeah, I mean, I think through our case, we found that they do in fact have legitimate Christian radio programming.
