@@ -766,7 +766,7 @@ Thank you.
 [00:34:55] Caller 11 (Kathy):  
 Thanks.
 
-[00:34:55] Art Bell:  
+[00:34:56] Art Bell:  
 Take care. The sightings that are really good are the ones that are so close that you don't wonder what you see. You wonder why more people haven't reported it, but of course, really they have. Something so close you could almost throw a rock at it. That's what I saw. You know, once you've seen something of that magnitude, so close up, it sort of changes your outlook on everything because you understand at least some things. You understand a lot of these reports are damn well true because you've seen it with your own eyes. West of the Rockies, you are on the air. Good morning. Hello. Going once. Gone. East of the Rockies, you're on the air. Hi.
 
 [00:35:45] Caller 12 (Dee):  
