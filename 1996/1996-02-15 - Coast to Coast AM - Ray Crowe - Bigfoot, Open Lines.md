@@ -493,10 +493,10 @@ Oh, we have a number of stations in Florida. Yes, the Tampa area. Yeah,
 We're yeah we're in Tampa. Oh, okay. And then
 
 [01:13:35] Art Bell:  
-Let me see. What Tampa W E N D. Okay. Seven sixty in Tampa, Florida. I'll
+Let me see. What Tampa W E N D. Okay. Seven sixty in Tampa, Florida.
 
 [01:13:44] Caller 1:  
-Pass that along.
+I'll pass that along.
 
 [01:13:45] Art Bell:  
 Okay.
