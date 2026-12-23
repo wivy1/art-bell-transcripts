@@ -349,7 +349,7 @@ I sure hope it doesn't.
 I sure hope not too. But I would say the odds of our blowing ourselves up are greater than not.
 
 [00:26:10] Caller 4 (Paul):  
-Hey, listen. Saw a movie last night. Fantastic.
+Hey, listen. Saw your movie last night. Fantastic.
 
 [00:26:13] Art Bell:  
 Oh, you went to it.
@@ -2437,7 +2437,7 @@ Yes, I did.
 You got into a midnight showing.
 
 [01:59:24] Caller 32:  
-I did, and it was the theater was almost sold out, not quite, but the movie was absolutely terrific. I can't comment enough on how good the movie was. It was. How good the special effects were. It was just it was awesome.
+I did, and it was the theater was almost sold out, not quite, but the movie was absolutely terrific. I can't comment enough on how good the movie was. It was. How good the special effects were, and it was just, it was awesome.
 
 [01:59:41] Art Bell:  
 Right, without actually being able to talk about the plot, which we can't, because that's not fair to people. You can say it grabs you from the minute you get in that theater, and it doesn't let go of you.
