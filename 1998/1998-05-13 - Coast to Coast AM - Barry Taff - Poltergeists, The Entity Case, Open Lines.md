@@ -191,7 +191,7 @@ Of course, what he does when he's away from me, God only knows. But I wanted to 
 A tank?
 
 [00:32:09] Caller 3:  
-Well, seventy-seven children.
+Well, you know, '77 Chevy Impala is-
 
 [00:32:12] Art Bell:  
 I might want to put him in a tank. All right. Well, listen. Thank you very much. I appreciate the call. I think that he can contemplate for a while driving before he actually gets to drive again. And it's really a shame too, because when he got the car, when I gave him the car, you know, it was like Christmas. Of course, I mean, here he is of an age to drive, and so I gave him the car, and he was so in love with it that he would go out in the driveway and he'd sit in the car for hours, just sit there, dreaming the dream. This was before he got his license, and I gave him the car, and he would sit in the car literally for hours, just enjoying his own space, and he was so in love with that car, and now look at it, dent city, crushed city. First time caller line, you're on the air. Hello.

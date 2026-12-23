@@ -485,10 +485,10 @@ Do you think that the thousands and even even tens or hundreds of thousands of s
 Well, we have to take each one of those by itself, but the sum total is that this experience is very meaningful to people in terms of the near death experience. It sets people on a different path. It gives them a different set of values for it to come back and go to work and live life differently.
 
 [00:40:13] Art Bell:  
-Yes, it absolutely does. It
+Yes, it absolutely does.
 
 [00:40:15] Edgar Mitchell:  
-Sure does.
+It sure does.
 
 [00:40:16] Art Bell:  
 And I've talked to people like Dannion Brinkley, very, very interesting guy, who by his own admission was a really bad kind of guy in his early life, had this experience, and you know what he does now since?
