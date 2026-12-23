@@ -1135,7 +1135,7 @@ The staggering impact on that election would be so profound, both psychologicall
 Well, we indeed may. I'm really looking forward to what would happen if she got elected. There'd be a lot of trouble in River City, and Benson would get real busy, and it'd be a fun time.
 
 [01:18:01] Richard C. Hoagland:  
-You know the core thing that I am intrigued with Francis about, and I have been ever since we actually met, is that here is a politician who has vision. I mean, she went, she expanded her envelope enormously by asking that unthinkable question. She would never imagine that UFOs would have anything to do with her lifestyle or politics or those of her neighbors or her, you know, people she represented. And she did ask that question. And now that she's been fired at, you know, big cannons brought out, governor making fun of her, you know, the mayor talking to the tinfoil Frances, that kind of thing.
+You know the core thing that I am intrigued with Frances about, and I have been ever since we actually met, is that here is a politician who has vision. I mean, she went, she expanded her envelope enormously by asking that unthinkable question. She would never imagine that UFOs would have anything to do with her lifestyle or politics or those of her neighbors or her, you know, people she represented. And she did ask that question. And now that she's been fired at, you know, big cannons brought out, governor making fun of her, you know, the mayor talking to the tinfoil Frances, that kind of thing.
 
 [01:18:35] Art Bell:  
 I know.
