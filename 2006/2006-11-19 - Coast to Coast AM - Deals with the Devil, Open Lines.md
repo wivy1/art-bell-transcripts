@@ -1385,7 +1385,7 @@ Well, there's no guarantee that it would go any further. I mean, absolutely not.
 It is. I agree, but can I mention their name?
 
 [01:56:18] Art Bell:  
-No, no, no. I'm afraid not. All right, you're very welcome, and I just don't know what to say about that. I mean, to sell your soul to have a record played is just absolutely ridiculous. Song played that's just absolutely ridiculous. Let's jump to Ray on the second wild card line. Ray apparently almost sold his soul for something or another. Ray,
+No, no, no. I'm afraid not. All right. You're very welcome. And I just don't know what to say about that. I mean, to sell your soul to have a record played is just absolutely ridiculous. Song played that's just absolutely ridiculous. Let's jump to Ray on the second wild card line. Ray apparently almost sold his soul for something or another. Ray,
 
 [01:56:49] Caller 19 (Ray):  
 Yeah, hi, Art.
@@ -2180,7 +2180,7 @@ Thank you very much.
 All right. See you later. All right. Let's jump to Tom in Phoenix, Arizona, on a wild card line. You're on the air, Tom.
 
 [02:35:16] Caller 27 (Tom):  
-Hi, Art, a long time listener, first time caller. I've waited ten years to talk to you.
+Hi, Art. A long time listener, first time caller. I've waited ten years to talk to you.
 
 [02:35:23] Art Bell:  
 Welcome.
