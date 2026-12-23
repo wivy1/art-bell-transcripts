@@ -229,7 +229,7 @@ Well, there are some out there who would think that's being done so, you know, t
 No, no, nothing like that. In fact, most of the secrets of masonry, to the chagrin of a lot of masons, have come out in books and even on TV. A lot of the
 
 [00:31:07] Art Bell:  
-All the secrets are all the secrets. No, no, no. You said no. Wait. Let's qualify it. You said you're a master mason. How does that compare to a thirty- There is a 33rd degree Mason, right?
+All the secrets are out? All the secrets? No, no, no. You said no. Wait. Let's qualify it. You said you're a master mason. How does that compare to a thirty- There is a 33rd degree Mason, right?
 
 [00:31:19] Caller 2:  
 And actually, I let's before I get into that, let's go into the levels, okay? What people call levels, there really aren't levels. Well, there's, there is and there isn't. Okay, I'm a master mason.
@@ -666,7 +666,7 @@ Well, I didn't say darker. I wouldn't say anything like that about them. Healing
 What did you say then? It wasn't darker. Would you say?
 
 [00:48:40] Caller 4:  
-I said there is a side to them that didn't meet the eye. You know, there's a.
+I said there was a side to them that didn't meet the eye. You know, there's a.
 
 [00:48:45] Art Bell:  
 Oh, I guess I just jumped on the negative side. Yeah. But you're saying it's positive.
@@ -720,7 +720,7 @@ Hi, Art. This is Eric from Tulsa.
 Hi, Eric. KQLL. KQLL.
 
 [00:51:52] Caller 5 (Eric):  
-Yeah. Thank you. Three quick points I want to make.
+Yeah. Thank you. I have three quick points I want to make.
 
 [00:52:00] Art Bell:  
 Sure.
@@ -1103,7 +1103,7 @@ Of course.
 And that is that way with any fraternity or sorority.
 
 [01:07:00] Art Bell:  
-Of course. All right. Well, thank you very much. I appreciate the call and the information. I now I'm a little what's the right word and not fully embracing the preceding call. And I'm not saying that I'm doubting everything she said, but I have a feeling that there's more there, and that's just me. Wildcard line, you're on the air. Hello.
+Of course. All right. Well, thank you very much. I appreciate the call and the information. I know I'm a little what's the right word and not fully embracing the preceding call. And I'm not saying that I'm doubting everything she said, but I have a feeling that there's more there, and that's just me. Wildcard line, you're on the air. Hello.
 
 [01:07:32] Caller 8:  
 Hey, Art.
@@ -2102,7 +2102,7 @@ Do you?
 Yes. In fact, like I said, I'm the one that originally invented it, so it's a real good design.
 
 [01:36:39] Art Bell:  
-Well, I certainly want one, but I don't I just don't have any advice give you. Listen, all I can say is stay tuned.
+Well, I certainly want one, but I don't I just don't have any advice to give you. Listen, all I can say is stay tuned.
 
 [01:38:37] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. That's the Kingdom of Nye, N-Y-E. That Nye.
@@ -2618,7 +2618,7 @@ Take care. All right, we break right here. Secret societies and open lines all n
 Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:00:24] Art Bell:  
-It certainly is. Good morning, everybody. It's great to be here. We're talking about secret societies and whatever else you want to talk about. Open lines, and we may well do exactly the same. Well, not exactly the same thing. Tomorrow night in the first hour, we are going to have Linda Moulton Howe here, and I'm sure you're aware somebody has poisoned, it would appear, about 20,000 endangered birds. It's the damnedest story you've ever heard. She's got the lowdown on it tomorrow night. The first hour. After that, who knows? Chances of quitting actually would improve if I were strapped to a chair, and fed intravenously. First time caller line, you're on the air. Hi.
+It certainly is. Good morning, everybody. It's great to be here. We're talking about secret societies and whatever else you want to talk about. Open lines, and we may well do exactly the same thing. Well, not exactly the same thing. Tomorrow night in the first hour, we are going to have Linda Moulton Howe here, and I'm sure you're aware somebody has poisoned, it would appear, about 20,000 endangered birds. It's the damnedest story you've ever heard. She's got the lowdown on it tomorrow night. The first hour. After that, who knows? Chances of quitting actually would improve if I were strapped to a chair, and fed intravenously. First time caller line, you're on the air. Hi.
 
 [02:01:17] Caller 21:  
 Hello.
@@ -3167,10 +3167,10 @@ Okay. And another media organization. Okay, but
 October second, October second, BBC News. The headline is "Death to the New World Order." The conspiracy theory about the New World Order is not new, but it is one that everyone is talking about, and taking seriously as we draw closer to the year 2000. A growing number of Americans are so convinced that the New World Order is about to take power that they are making plans to fight back, stockpiling foods, weapons, ammunition. Major Boyd is a trooper in the New Mexico Militia, an armed unit of volunteers, farmers, salesmen, former police officers who are preparing to take the New World Order on. There are 19 million armed American patriots. It says here, this is the BBC, ready to take their country back. I love the BBC.
 
 [02:22:33] Caller 22:  
-Good luck. It won't happen. I'm glad for them, but it's just it's a great sensationalized news story. The but
+Good luck. It won't happen. I'm glad for them, but it's just it's a great sensationalized news story.
 
 [02:22:44] Art Bell:  
-You're really saying the same thing. You're just saying there's no chance.
+But you're really saying the same thing. You're just saying there's no chance.
 
 [02:22:49] Caller 22:  
 There really isn't a chance. They've already got a foothold, and it's not going to happen. But I will say this: it's going to happen. It won't happen overnight. It's happening on a day-to-day basis. You just can't see it happen because they're very well organized. Now let me explain why our world, and you will see this, and so will your listeners, because it's very logical. Our world in terms of our music, our language, our mathematics, our computers, everything is done on numerals. Everything is number based.
@@ -3599,7 +3599,7 @@ There's a large percentage of them that are fundamentalist Christians.
 Maybe like Jerry Falwell.
 
 [02:40:48] Caller 26:  
-Right. I believe the world will be consumed by fire.
+Right. They believe the world will be consumed by fire.
 
 [02:40:50] Art Bell:  
 Actually, you know, there's another person I want to interview: Jerry Falwell. I'd really like to interview him.
