@@ -1058,7 +1058,7 @@ Fluorescent swirl of white light. Later in the conversation with this pilot, he 
 Anybody, anybody who can sit out in the audience tonight and listen to all of this and not understand that this planet is being visited, I think has a closed mind, Peter.
 
 [01:13:31] Peter Davenport:  
-That is my impression too, Art. And again, my only raison d'être, the only reason I do this, is to bring to the American public, to those individuals who might like to know what is really going on, bring to them the evidence and the information. Thanks to Dreamland and Art Bell, what is really going on on this planet. It is clear that the U.S. government is going to be the last ones to inform the citizens of our country what is really going on, and that they know is going on. After my meeting with representatives of the federal government just about seven months ago, I know that they are aware of.
+That is my impression too, Art. And again, my only raison d'être, the only reason I do this, is to bring to the American public, to those individuals who might like to know what is really going on, bring to them the evidence and the information. Thanks to Dreamland and Art Bell, what is really going on on this planet. It is clear that the U.S. government is going to be the last ones to inform the citizens of our country what is really going on, and that they know is going on. After my meeting with representatives of the federal government just about seven months ago, I know that they are aware of that.
 
 [01:14:12] Art Bell:  
 Actually, you didn't tell the Dreamland audience about that. You had two representatives of the government who came to see you and identified themselves and said essentially,
