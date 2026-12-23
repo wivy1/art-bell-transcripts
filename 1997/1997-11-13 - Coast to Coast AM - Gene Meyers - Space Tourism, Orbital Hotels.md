@@ -1135,7 +1135,7 @@ Yes. I can give you the number if you'd like.
 [01:58:29] Art Bell:  
 Well, you think we ought to do that? You think they'll get angry?
 
-[01:58:30] Gene Meyers:  
+[01:58:33] Gene Meyers:  
 I don't see why they should. I mean, that's their job. But it's you know, it's your call. I was originally thinking of
 
 [01:58:42] Art Bell:  

@@ -372,7 +372,7 @@ I am in Lake Zurich, Illinois.
 [00:35:21] Art Bell:  
 Okay, you're going to have to speak up good and loud for us.
 
-[00:35:22] Caller 5:  
+[00:35:23] Caller 5:  
 And I got hooked on you when you had a replay of the Sean David Morton five hour show.
 
 [00:35:29] Art Bell:  
