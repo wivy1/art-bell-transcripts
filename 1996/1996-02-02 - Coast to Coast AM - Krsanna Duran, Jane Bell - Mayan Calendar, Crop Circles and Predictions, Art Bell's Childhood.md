@@ -2882,7 +2882,7 @@ Right, with your radio.
 That's right. So I've been. I was a gypsy. I've only now settled down the last five years or so. It
 
 [02:38:00] Caller 36 (Jeff):  
-Really shows in in his dialect. I tell you, your son's a big star.
+Really shows in in his style. I tell you, your son's a big star.
 
 [02:38:05] Jane Bell:  
 Thank you.
@@ -3289,7 +3289,7 @@ Oh yes, Art's really got a good show there.
 All right, well listen, bless your heart, sir. You're out there in the truck most times, huh?
 
 [02:48:24] Caller 42:  
-Oh yeah, every night I guess. Yeah, I run Chicago at night from seven to seven o'clock at night till three thirty in the morning. So.
+Oh yeah, every night. Like I say, I run Chicago at night from seven to seven o'clock at night till three thirty in the morning. So.
 
 [02:48:30] Art Bell:  
 Oh, I see. When you say "run Chicago," that means you're back and forth between Milwaukee and Chicago.
@@ -3571,7 +3571,7 @@ Really? He came over and I said, "Would you like to earn some money taking me to
 Did you really?
 
 [02:56:15] Jane Bell:  
-Yeah, because I was frantic at that point. You know, time was marching on, and he said, "I'm sorry." He checked with his wife and he said, "My wife won't let me going to New York." So
+Yeah, because I was frantic at that point. You know, time was marching on, and he said, "I'm sorry." He checked with his wife and he said, "My wife won't let me go to New York." So
 
 [02:56:26] Art Bell:  
 I see. Well, he was, but he he was thinking about it even after he took his front porch out.

@@ -1736,7 +1736,7 @@ Yeah.
 Okay, sir. Well, thank you, and take care, and good night.
 
 [02:05:12] Art Bell:  
-Yes, good night indeed from South Korea, just a bit north here. Let's go to Cape Cod, Massachusetts, and Greg. Hello, Greg.
+Yes, good night indeed. From South Korea, just a bit north here. Let's go to Cape Cod, Massachusetts, and Greg. Hello, Greg.
 
 [02:05:23] Caller 23 (Greg):  
 Good morning, Art. This is Greg.
@@ -2186,4 +2186,4 @@ I understand, Troy, the difficulty of all this. But it seems as though what is i
 Oh, you're absolutely right. In fact, you know, I was thinking about what would I do if I could be invisible. My answer is, I'd go into the government vaults and find out what we really know, because I have a feeling that we've probably got technology already developed that's about that we're not going to see for 20 or 25 years.
 
 [02:36:47] Art Bell:  
-All right, Troy. I've got to end it right there. Listen, everybody, this has been a blast. I'm Art Bell, and I have very much enjoyed filling in for George Noory. And I'll be back tomorrow, as well as the next day, for the usual weekend fare. It's going to be a good weekend. So, from Manila in the Philippines, Southeast Asia, you all have a good morning, afternoon, evening, whatever it is, wherever you are. From Manila, good night.
+All right, Troy, I've got to end it right there. Listen, everybody, this has been a blast. I'm Art Bell, and I have very much enjoyed filling in for George Noory. And I'll be back tomorrow, as well as the next day, for the usual weekend fare. It's going to be a good weekend. So, from Manila in the Philippines, Southeast Asia, you all have a good morning, afternoon, evening, whatever it is, wherever you are. From Manila, good night.
