@@ -209,7 +209,7 @@ In the movie we mentioned a little while ago, one of the questions he asked was,
 [00:25:07] David Scott:  
 Well, you know, there- as you're probably well aware, there are millions of people throughout the world who believe that there is. And that they believe that if you don't do certain things in this life, you won't go to heaven, but you'll go to hell.
 
-Now, I personally believe, after countless and hours of study on the subject, yes, there is a hell, but let me explain that. There are different spheres of existence in the, in the spiritual realm. Many people have said that who have gone there and seen them suggest that there are seven spheres of existence. There are three below and four up higher, and the lower spheres or the darker realms constitute what is hell.
+Now, I personally believe, after countless years and hours of study on the subject, yes, there is a hell, but let me explain that. There are different spheres of existence in the, in the spiritual realm. Many people have said that who have gone there and seen them suggest that there are seven spheres of existence. There are three below and four up higher, and the lower spheres or the darker realms constitute what is hell.
 
 Now, I just finished reading a book called "Wanderer in Spirit Lands." It's a- briefly, it's an account of an individual from Italy who died and was permitted to return, and he had a hell experience.
 
@@ -955,7 +955,7 @@ This is Fritz from Phoenix.
 Hi, Fritz.
 
 [01:18:27] Caller 7 (Fritz):  
-As man progresses in his evolution and grows up, it becomes now easier and easier to grasp the old question, David: Who am I? Where do I come from? And where do I go? David, it is shows like this that educates the public. Keep up the good work.
+As man progresses in his evolution and grows up, it becomes now easier and easier to grasp your question, David: Who am I? Where do I come from? And where do I go? David, it is shows like this that educates the public. Keep up the good work.
 
 [01:18:44] Art Bell:  
 Thank you.
@@ -1789,7 +1789,7 @@ I've got you.
 Your spirit waits for judgment in either heaven or hell.
 
 [02:06:20] Art Bell:  
-All right, thank you. Well, there you are, David. Here it is again. Somebody saying, "Look, you're not going to do any negotiating, or you're not going to be able to modify or change your behavior once you leave this earth. Everything then is already determined."
+All right, thank you. Well, there you are, David. Here it is again. Somebody's saying, "Look, you're not going to do any negotiating, or you're not going to be able to modify or change your behavior once you leave this earth. Everything then is already determined."
 
 [02:06:39] David Scott:  
 Well, of course, I said it many times earlier that I don't. I know that that's not so. I think many times people interpret the scriptures to a way that they want it to mean, and it discounts a loving and gracious heavenly Father, or Mother, for that matter. Father loves all his children, and he wants all his children to return back to him, and he will provide them every opportunity to do so, in however long it may take.
