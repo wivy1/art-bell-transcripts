@@ -259,7 +259,7 @@ Yes, turn your radio off, please.
 Would you-
 
 [00:15:28] Art Bell:  
-Okay. Well, you got to turn your radio off, folks, or I can't talk to you. Wildcard line, you're on the air.
+Okay. Well, you've got to turn your radio off, folks, or I can't talk to you. Wildcard line, you're on the air.
 
 [00:15:34] Caller 5 (Dan):  
 Yeah, this is Dan in Idaho Falls.
@@ -316,7 +316,7 @@ He's attending my briefing right now.
 Where is your briefing?
 
 [00:16:23] Caller 5 (Dan):  
-It's at a undisclosed location.
+It's at an undisclosed location.
 
 [00:16:26] Art Bell:  
 So the president has- You mean he's actually had to sneak away to listen to what you've had to say?
