@@ -26,7 +26,7 @@ Well, I was always a skeptic, like you, like you were, and that was the furthest
 Oh well, there is an offer.
 
 [00:06:38] Bob White:  
-Yeah, so I did, and I was asleep. She was driving in her car, and we left Denver, and I was asleep. It was a evening, and it was really, really nice, nice air. It had been hot all day.
+Yeah, so I did, and I was asleep. She was driving in her car, and we left Denver, and I was asleep. It was an evening, and it was really, really nice, nice air. It had been hot all day.
 
 [00:06:51] Art Bell:  
 Where were you roughly?
@@ -653,7 +653,7 @@ And they insisted that I tell the truth. They wanted to be certain that I was te
 Sure.
 
 [00:27:45] Bob White:  
-So they took me to their friend or an acquaintance that they knew. I didn't know him, but he did polygraph tests for the Springfield Police Department for 28 years.
+And so they took me to their friend or an acquaintance that they knew. I didn't know him, but he did polygraph tests for the Springfield Police Department for 28 years.
 
 [00:27:58] Art Bell:  
 Gotcha.
