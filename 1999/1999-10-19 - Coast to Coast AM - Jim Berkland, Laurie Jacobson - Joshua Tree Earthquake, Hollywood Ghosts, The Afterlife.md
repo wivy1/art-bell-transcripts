@@ -675,7 +675,7 @@ High level jobs get bumped upstairs.
 And we help other people, other spirits, in those positions.
 
 [00:50:20] Art Bell:  
-You ever heard of the Peter Principle?
+You ever hear the Peter Principle?
 
 [00:50:24] Laurie Jacobson:  
 I have.
@@ -1953,7 +1953,7 @@ No, I just no. I've just heard the story and seen it, you know, in the frame.
 Yeah.
 
 [02:41:45] Art Bell:  
-Oh, so you've seen it too.
+Also, you've seen it too.
 
 [02:41:47] Laurie Jacobson:  
 Yes.

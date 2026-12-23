@@ -506,7 +506,7 @@ And that would give you Traksa, and that would give you a bunch of details with 
 All right, your website is coming to a screeching crawl. So I'll get there eventually.
 
 [00:29:16] Bruce Goldberg:  
-It's probably being hit on right now by a lot of people.
+It's probably being hit on right now by a few people.
 
 [00:29:18] Art Bell:  
 Yes.

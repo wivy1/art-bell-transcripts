@@ -623,7 +623,7 @@ Sure.
 I think they could be there, Gregg. That's an important difference. But they are not there now, and they may be at the conferences. And I know there's a lot of very interesting things that are presented. But give me a company name, give me a number, let me order one of these devices. Go out, stuff it in the earth, put up my antenna, whatever it is I have to do, get my voltage and even limited amounts of current, and I'll be a believer.
 
 [00:45:45] Gregg Braden:  
-Well, I didn't know we were going to have that conversation tonight. I don't have it right here at my fingertips, and I'd be happy to get back with you on that kind of information.
+Well, I didn't know we're going to have that conversation tonight. I don't have it right here at my fingertips, and I'd be happy to get back with you on that kind of information.
 
 [00:45:54] Art Bell:  
 Okay.
@@ -1621,7 +1621,7 @@ Gotcha.
 And very well done videotape. It was just released in January this year, and those are available at 1-800-243-1438. And Walking Between the Worlds is a book that really encompasses a lot of what we've talked about this last hour. And if people are really interested in this kind of work, I'm also doing a three-day program in Denver, Colorado, March 12th through the 15th. Okay. And they can find out about that through the newsletter number 800-637-5222.
 
 [02:00:13] Art Bell:  
-Okay. Are you ready for a question?
+Okay. You ready for a question?
 
 [02:00:14] Gregg Braden:  
 I am ready for a question. Actually, you asked me a question before the top of the hour, and I'd like to have completion on these.
@@ -1918,7 +1918,7 @@ You're so art. It's so refreshing to hear a guest just tonight who is so positiv
 Well, I'm kind of against attacking people who are not here to defend themselves.
 
 [02:17:14] Caller 8:  
-Well, I definitely agree with everything your guest is saying today. That's positive, and certainly it's been shown in the laboratory by many writers, like Deepak Chopra, talks about emotions release a substance called neuropeptides throughout our body, and they can either strengthen or weaken our immune system. The positive emotions, like love, compassion, send positive neuropeptides to our immune system.
+Well, I definitely agree with everything your guests are saying tonight. That's positive, and certainly it's been shown in the laboratory by many writers, like Deepak Chopra, talks about emotions release a substance called neuropeptides throughout our body, and they can either strengthen or weaken our immune system. The positive emotions, like love, compassion, send positive neuropeptides to our immune system.
 
 [02:17:41] Art Bell:  
 Oh, I don't think anybody would disagree with that. The bigger question, though, is whether we can actually modify our gene structure through those sort of mental and emotional actions.
@@ -2176,4 +2176,4 @@ All right, my friend. Take care. Until next time.
 You take good care.
 
 [02:33:46] Art Bell:  
-All right. That's Gregg Braden, folks. That's it. We are woefully out of time. I would like to say that if you would like a copy of this program, and I am getting multiple gazillions of requests for it, it is a four-hour program, and you may get it by calling beginning now 1-800-917-4278. Let me give that number again. Please write it down: 1-800-917-4278. We'll be back with Dreamland on Sunday, and then of course Monday night, Tuesday morning, we are going to be discussing- very timely thing: the Titanic. Have you seen that motion picture yet? It deserves everything it's going to get. What an incredible, incredible story the Titanic is! That's what we're going to be talking about either Monday night or Tuesday morning, dependent on your time zone. For now, from the high deserts in all the Americas and across this great globe. Good night.
+Right, that's Gregg Braden, folks. That's it. We are woefully out of time. I would like to say that if you would like a copy of this program, and I am getting multiple gazillions of requests for it, it is a four-hour program, and you may get it by calling beginning now 1-800-917-4278. Let me give that number again. Please write it down: 1-800-917-4278. We'll be back with Dreamland on Sunday, and then of course Monday night, Tuesday morning, we are going to be discussing- very timely thing: the Titanic. Have you seen that motion picture yet? It deserves everything it's going to get. What an incredible, incredible story the Titanic is! That's what we're going to be talking about either Monday night or Tuesday morning, dependent on your time zone. For now, from the high deserts in all the Americas and across this great globe. Good night.
