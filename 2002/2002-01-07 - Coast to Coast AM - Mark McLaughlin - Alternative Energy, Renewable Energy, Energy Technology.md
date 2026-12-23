@@ -41,7 +41,7 @@ Yes.
 Since the year 325 A.D., the devil has been deceiving the nations.
 
 [00:20:02] Art Bell:  
-No. Now you see what I mean. This has attracted a tremendous, just a tremendous amount of response. Answering it sometimes in exactly, in my opinion, the wrong way. I mean, if I asked you to get into the devil's shoes, you're not supposed to say, "Well, if I was the devil, I get down on my hands and knees and pray to God and Jesus and everything," because the devil's a bad dude, and he's not interested in doing any of that stuff. Not at all. He's interested in subterfuge, killing Armageddon, and harvesting of human souls. So, if you're truly putting yourself in his shoes, I mean, you got to move out of character a little bit. West of the Rockies, you're on the air. Hello.
+No. Now you see what I mean. This has attracted a tremendous, just a tremendous amount of response. People answering it sometimes in exactly, in my opinion, the wrong way. I mean, if I asked you to get into the devil's shoes, you're not supposed to say, "Well, if I was the devil, I get down on my hands and knees and pray to God and Jesus and everything," because the devil's a bad dude, and he's not interested in doing any of that stuff. Not at all. He's interested in subterfuge, killing Armageddon, and harvesting of human souls. So, if you're truly putting yourself in his shoes, I mean, you got to move out of character a little bit. West of the Rockies, you're on the air. Hello.
 
 [00:20:52] Caller 2 (Jim):  
 Hi.
@@ -134,7 +134,7 @@ I would then announce that I had a revelation from some entity or being that the
 Okay.
 
 [00:24:07] Caller 4:  
-But the reason I called was over the weekend on Discovery Channel, the Discovery Network, digital cable. They interviewed the assistant director of the Pope Scope in Arizona.
+But the reason I called was over the weekend on Discovery Channel, one of the Discovery Networks, digital cable. They interviewed the assistant director of the Pope Scope in Arizona.
 
 [00:24:18] Art Bell:  
 Oh, the telescope the Vatican muscled their way into in Arizona. Yeah, yes.
@@ -347,7 +347,7 @@ So all right. So what do you think happened?
 Well, it's beaming it down. You can see the beam.
 
 [00:32:43] Art Bell:  
-Well, but you did that.
+Well, but you did that, sir.
 
 [00:32:46] Caller 7 (Ron):  
 No, no, I didn't put anything in. I'm taking away. No, no, no.
@@ -2312,7 +2312,7 @@ Yeah, and my question falls under the category of whatever happened to.
 Okay.
 
 [02:19:37] Caller 17 (Vince):  
-I remember, I heard a- I actually saw a TV report on ABC News where they interviewed a French engineer who had perfected a car that ran on compressed air. They, he spoke English. Interviewed him. They showed him driving around.
+I remember, I heard a- I actually saw a TV report on ABC News where they interviewed a French engineer who had perfected a car that ran on compressed air. They, he spoke English. Interviewed him. They showed him driving around in the park.
 
 [02:19:51] Art Bell:  
 Oh yeah. Oh yeah. I okay. Good.
@@ -2450,7 +2450,7 @@ Hi. Wow. I've been dialing for so long.
 Well, here you are.
 
 [02:25:29] Caller 20:  
-Well, I have couple things to say. I've just been listening to your dialogue, and I'm feeling kind of sympathy for this guy Mark because he seems to sometimes can't get his rebuttals in order quick enough for you, Art. And you were talking about California being paying because they're clean. Do you remember that?
+Well, I have couple things to say. I've just been listening to your dialogue, and I'm feeling kind of some sympathy for this guy Mark because he seems to sometimes can't get his rebuttals in order quick enough for you, Art. And you were talking about California being paying because they're clean. Do you remember that?
 
 [02:25:55] Art Bell:  
 We were talking. Yes, I think I believe I said that California, acting in probably what a lot of Californians consider to be an environmentally friendly way, have paid for it with what's happened to them now. Yes, yes, yes, because they didn't build the plants. Yes,

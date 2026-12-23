@@ -966,19 +966,19 @@ Great, thanks very much.
 [01:47:21] Art Bell:  
 All right, thank you. And my goodness, let's go to the phones and say, Gardnerville. I believe you're on the air. You will. You will be when I get this up. Hi, I'm sorry. Go ahead.
 
-[01:47:36] Caller 5:  
+[01:47:36] Caller 5 (Zoe):  
 I have a few questions, and I'm what I'm worried about is, you know, once the robots are made, and who will the robots end up being programmed by? Like for instance, the physicists usually create a lot of good ideas, and then in time, like the government military take over, and then they use it against the enemy or us, and like the robot could actually end up being a killing machine. It's always ends up to be who the programmer ends up being, and if there's a lot of robots, eventually, how will we know what is going to be programmed to do?
 
 [01:48:19] Art Bell:  
 Well, that's up to us, isn't it?
 
-[01:48:22] Caller 5:  
+[01:48:22] Caller 5 (Zoe):  
 No, depending on the mentality of the programmer. See, he's talking about all the great ideas of the robot and what it can do at this point.
 
 [01:48:31] Art Bell:  
 Well, he's talking about artificial intelligence, not so much robots, but yeah.
 
-[01:48:35] Caller 5:  
+[01:48:35] Caller 5 (Zoe):  
 Right.
 
 [01:48:35] Art Bell:  
@@ -987,13 +987,13 @@ Yeah, but it's related enough.
 [01:48:37] Marcus Hutter:  
 So I think that's a valid question. Okay. So, but I can always, you know, it's always interesting to transfer these questions back to humans. You know, somebody has a child and trains it to be a serial killer, right? What do we do about it? And that is definitely a possibility, and that happens. So, and others raise their children in a benign way, and they become useful citizens. And depending again on the approach we have for AI, that can happen for these robots too. So, you will buy a household robot, and you train this robot to do your dishes and cleaning and so on, and it becomes a friendly helper. You give the same robot to the military and train it to fight in a war, and it will become a fighter. And this is of course a severe risk if these machines are very powerful, and there is where the government then has to step in and come up with regulations and with laws and so on.
 
-[01:49:43] Caller 5:  
+[01:49:43] Caller 5 (Zoe):  
 You know, my personal opinion, like the rob- the robot would have no soul, and for me, a soul helps govern our decisions and usually for the good of all. And without the soul, it seems robot is then again left up just to the programmer.
 
 [01:49:59] Art Bell:  
 Well, again, young lady, you're speaking to a man who believes the soul is not a thing as we understand it.
 
-[01:50:05] Caller 5:  
+[01:50:05] Caller 5 (Zoe):  
 I know, I know, I understand that, but this is just my point of view.
 
 [01:50:08] Marcus Hutter:  
