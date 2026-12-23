@@ -2138,7 +2138,7 @@ Okay.
 And by the way, I also successfully accessed America Online. Went into the internet, went into World Wide Web, and everything worked perfectly.
 
 [02:47:40] Art Bell:  
-All the graphics look proper.
+All the graphics looked proper?
 
 [02:47:42] Caller 35:  
 In fact, the graphics came up faster than they had ever come up before. I couldn't believe it.
@@ -2531,7 +2531,7 @@ Yes, sir. But as soon as I went out to Matrox and they're up in Canada and you k
 I agree.
 
 [03:04:54] Caller 42 (Dave):  
-Norton's and PC Tools, these kinds of, and even Photoshop, if you're into multimedia like I am.
+Norton's and PC Tools, these kinds of programs, and even Photoshop, if you're into multimedia like I am.
 
 [03:05:01] Art Bell:  
 I am. And I do have Norton and I do have PC Tools, and you're going to tell me they're not going to run?
