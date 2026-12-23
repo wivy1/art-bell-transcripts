@@ -1136,7 +1136,7 @@ West of the Rockies, you're on the air with Jordan Maxwell.
 [01:29:51] Caller 17:  
 Hello, Art. I agree with a lot of the points that are being made by by your guest. Now, I am a 32nd-degree Scottish Rite Mason.
 
-[01:30:03] Art Bell:  
+[01:30:02] Art Bell:  
 All right, well, I'm hearing echo on you for some reason.
 
 [01:30:04] Caller 17:  

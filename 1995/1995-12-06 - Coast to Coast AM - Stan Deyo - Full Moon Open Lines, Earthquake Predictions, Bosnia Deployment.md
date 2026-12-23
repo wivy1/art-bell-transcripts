@@ -23,7 +23,7 @@ Top of the morning, everybody. Two hundred and forty-one affiliates now strong a
 [00:22:20] Caller 1:  
 Ah, hi. I'd like to speak with Art Bell, if I can.
 
-[00:22:21] Art Bell:  
+[00:22:22] Art Bell:  
 That's me, sir. We don't have a call screener. We just put you on the air. So this is it. You're on.
 
 [00:22:27] Caller 1:  
