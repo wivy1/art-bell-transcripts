@@ -10,7 +10,7 @@ Wanna take a ride? From the high desert and the Great American Southwest exclusi
 [00:01:47] Art Bell:  
 Extraterrestrial Radio, actually broadcast from my home in Pahrump, Nevada, immediately adjacent to Area 51. A couple of a few programming notes, actually. If you want to follow me, I'm Art Bell 51 on Twitter, and I go there and make announcements every now and then. That's Art Bell 51. Five one on Twitter. Email me. Probably the best email to use is `artbell@artbell.com`. How's that? `artbell@artbell.com`. It will reach me. Trust me. Now, I was told that this program now reaches Canadian listeners. Okay, we're going to find out about that right now. I have just left three phone lines open, and I would like them filled with three tasty Canadians. We used to call Canadians "tasty Canadians." Anyway, if you're in Canada, you can help us that you know confirm that you're really there, that you really can call by calling. So call right now if you're in Canada only, only if you're in Canada, call 1-855-732-5836 and call now, or 1-855-REAL-UFO. That's 1-855-REAL-UFO, only from Canada. So we're going to find out if we've really got Canada there. Now, updating on a few things. The weekend schedule. Here's what's going to happen. I am told, and they told me this. Over the next, and by the way, you can screen those Canadians. Make sure they're really Canadians before you put them on hold. Because I'm going to talk to them. Make sure they're Canadians. Over the next weekend, we are going to do something interesting over the weekend. Meaning Friday, Saturday, and Sunday. We're going to replay three shows twice. That's right, three shows twice. We're going to pick three from the week and replay them twice. Actually, every day, Friday, Saturday, and Sunday. So, if you missed something or a friend did, they're going to get a chance to probably hear it.
 
-Then I got a lot of emails about how are all the ABs. They're very well, thank you. And that's Art Bell, Airyn Bell, Asia Bell, and then at least as many about my cats. My cats are fine. This is pretty incredible. Yeti, who I'm sure you all remember, is now check it out, 22 years old. A lot of you will have been listening way back when he bounded into our yard. Yeti is now 22 years old, and his bones are stiff, but he motivates around, and when he has to, he can run at about 1,000 miles an hour. Abby is fine. Dolly is fine. All three of these cats have been around the world now. One, two, three times. They've been around the world three times. That's right. I shipped them back and forth, and they had to go through Europe, Scandinavia, actually. So, leave that to get to the Philippines. Remember, folks, if you want to wish me well, I'm stealing from Rush here. If you want to wish me well, it's Roswells. Roswells, Art. That means welcome back. Happy to have you. If not, then just don't say a word. You know, have nothing good to say. Don't say anything.
+Then I got a lot of emails about how are all the ABs. They're very well, thank you. And that's Art Bell, Airyn Bell, Asia Bell, and then at least as many about my cats. My cats are fine. This is pretty incredible. Yeti, who I'm sure you all remember, is now check it out, 22 years old. A lot of you will have been listening way back when, when he bounded into our yard. Yeti is now 22 years old, and his bones are stiff, but he motivates around, and when he has to, he can run at about 1,000 miles an hour. Abby is fine. Dolly is fine. All three of these cats have been around the world now. One, two, three times. They've been around the world three times. That's right. I shipped them back and forth, and they had to go through Europe, Scandinavia, actually. So, leave that to get to the Philippines. Remember, folks, if you want to wish me well, I'm stealing from Rush here. If you want to wish me well, it's Roswells. Roswells, Art. That means welcome back. Happy to have you. If not, then just don't say a word. You know, have nothing good to say. Don't say anything.
 
 From the Times of India, and this is really, really sad. There were predictions that 2013 would see an upsurge in solar activity. The sun would be going nuts, and geomagnetic storms abounding, communication systems afallen. You know, just we'd really get it. Well, it hasn't worked out that way. Something went wrong. Something terribly wrong. This is the weakest solar cycle that we have had in a hundred years. I repeat, a hundred years. Now I don't know if my Canadian callers are on there or not. Oh yes, I guess. I guess. Okay, let's find out, shall we? Very quickly. I'm very curious. And Dark Matter. There, I think we've done it. You are on the air. Hello. Okay, I'm not getting good vibes yet. Was that a Canadian? Hello there.
 
@@ -2508,7 +2508,7 @@ Okay. Can I follow up with another question? Am I the only one that, when I read
 Exactly.
 
 [02:34:55] Art Bell:  
-There you go. All right. Fair enough. I and maybe if they were to redo Brookings, we'd come up with a whole different answer. Let's go here. Dark Matter. You're on the air with Richard C. Hoagland.
+There you go. All right. Fair enough. I and maybe if they were to redo Brookings, we'd come up with a whole different answer. Let's go here. Dark Matter. You're on the air with Richard Hoagland.
 
 [02:35:08] Caller 5:  
 Yeah. Hey, Richard. I'm a supporter of your premise here, but I was wondering when you use the term civilization, what if they just uncovered like a small complex of structures, like an outpost? Would you know Would you say that's a civilization or?
@@ -2886,7 +2886,7 @@ Yeah, you've got to give him that one. Exactly.
 Thank you. Black and white. Yes. There are a few questions in the universe that are so clear cut. Remember, it only takes one white crow.
 
 [02:52:49] Art Bell:  
-Right. Right. I'm with you there, white bird. Okay. Let's see. Number nine, lucky number nine. You're on the air with Richard C. Hoagland.
+Right. Right. I'm with you there, white bird. Okay. Let's see. Number nine, lucky number nine. You're on the air with Richard Hoagland.
 
 [02:52:58] Caller 12:  
 Okay. Hi, hi, Art. Richard.
@@ -2996,7 +2996,7 @@ There are very few things that stop me cold, and that was one of them. To hear t
 It's incontrovertible that something weird's going on. The question is, what? It ain't
 
 [03:05:50] Art Bell:  
-All right. Dark Matter. You're on the air with Richard C. Hoagland. Hi.
+All right. Dark Matter. You're on the air with Richard Hoagland. Hi.
 
 [03:05:55] Caller 15:  
 Hi. Is it me on the air?

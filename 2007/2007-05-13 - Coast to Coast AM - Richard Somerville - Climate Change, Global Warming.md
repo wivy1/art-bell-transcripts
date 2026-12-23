@@ -205,7 +205,7 @@ That's fantastic. But that's a lot of aspirin, brother.
 Yeah.
 
 [00:28:38] Art Bell:  
-All right. All right. Listen. Thank you very much for the call. Sicko, huh? Well, watch for that at your local theaters or pay per view. I suppose. Whatever. Confiscate the film. I don't think we're to that point just yet. Oh, let's go west of the Rockies. You're on the air. Hi.
+All right. All right. Listen, thank you very much for the call. Sicko, huh? Well, watch for that at your local theaters or pay per view. I suppose. Whatever. Confiscate the film. I don't think we're to that point just yet. Oh, let's go west of the Rockies. You're on the air. Hi.
 
 [00:28:56] Caller 7:  
 Hello, Art.
@@ -469,7 +469,7 @@ Or yeah, 11:11 is very common, or 2:22. I think the human mind just looks at tho
 Thanks very much, Art. A pleasure to be on your show.
 
 [00:39:57] Art Bell:  
-It is indeed a pleasure to have you here, Professor. Why should I or anybody else think that global warming is a real problem and a serious matter?
+It is indeed a pleasure to have you here. Professor, why should I or anybody else think that global warming is a real problem and a serious matter?
 
 [00:40:10] Richard Somerville:  
 Well, there's been a remarkable set of advances in the science, Art. We've come a long way in about the last 30 years scientifically. We've got a whole array of tools from satellites to observe the Earth to computer simulations to help us understand the climate system, and during that time, the signal of man-made global warming has become so strong that there's a real scientific consensus. Now we have settled science that demonstrates, really beyond reasonable doubt, that we are seeing the fingerprint of human activities on the climate system. And a good summary of that is in the most recent report of this remarkable international body called the Intergovernmental Panel on Climate Change. So basically, we've simply seen an enormous amount of scientific progress at the same time that Mother Nature is showing us in the real Earth exactly the things that we had predicted would happen: the melting of glaciers, the thinning and shrinking of sea ice, the rise in global temperatures, changes in precipitation patterns-all of those things are being observed on the planet now, and they're not a surprise to the scientists because it's a sense of déjà vu. We had expected them, and now they're showing up in the measurements.
@@ -1054,4 +1054,4 @@ Indeed, we'll see the rates go up. Professor, we're out of time. That's it. I th
 It's been my pleasure, Art, and I've enjoyed the discussion with the listeners too.
 
 [02:35:24] Art Bell:  
-Good night, my friend, and for all of you, also a great big good night from the High Desert. I'm Art Bell. See you next weekend.
+Good night, my friend. And for all of you, also a great big good night from the High Desert. I'm Art Bell. See you next weekend.

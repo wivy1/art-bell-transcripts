@@ -265,7 +265,7 @@ Yeah. Now, there's a great assortment of stories called almost, in fact, they've
 Yes, sir.
 
 [00:24:34] Caller 4:  
-And as they crossed this what they called Cole Pepper Creek, they saw ahead that a woman was walking in the middle of the road. Now, this was not unusual in the country in about 1910.
+And as they crossed this what they called Culpepper Creek, they saw ahead that a woman was walking in the middle of the road. Now, this was not unusual in the country in about 1910.
 
 [00:24:44] Art Bell:  
 Sure.
@@ -335,7 +335,7 @@ Mm-hmm.
 [00:26:41] Caller 5 (Stan):  
 And one night my mother was coming downstairs to check on me and my son, and she saw a little boy run across right in front of the stairs. She yelled for my father. My father came downstairs with a baseball bat, and nobody was there. Well, about three days after this, I recently put my son down for a nap, and I just got done doing laundry and I folded all his clothes. I went in there to put a load of laundry into my room, and all my- all his clothes was unfolded.
 
-And so about a week or so after that, my little brother was also living at the home at home with my parents at the time. And my son woke up, and I looked at the end of my bed, and I thought it was my little brother sitting at the end of my bed, and I asked him to go get me a bottle. And I just glanced back down at my son, and I looked back up, and
+And so about a week or so after that, my little brother was also living at the home at home with my parents at the time. And my son woke up, and I looked up at the end of my bed, and I thought it was my little brother sitting at the end of my bed, and I asked him to go get me a bottle. And I just glanced back down at my son, and I looked back up, and
 
 [00:27:32] Art Bell:  
 He was gone.
@@ -537,7 +537,7 @@ But it went above the ridge. You could see the skyline, the stars in the backgro
 What do you think it was?
 
 [00:33:56] Caller 6 (Tony):  
-It well, it stopped, then it took a right and it started to move slowly, like a moth to light, and it moved on. And it did that. We both, we all got up and we took off running to the car, needless to say, we got the heck out of there. That's one story, and that was that really got the hell out back.
+It well, it stopped, then it took a right and it started to move slowly, like a moth to light, and it moved on. When it did that, we both, we all got up and we took off running to the car, needless to say, we got the heck out of there. That's one story, and that was that really got the hell out back.
 
 [00:34:14] Art Bell:  
 So you have no idea what it was.
@@ -937,7 +937,7 @@ It had old wood stove. You know, we had to chop wood for it and everything.
 Yes.
 
 [00:53:28] Caller 12:  
-And really liked it, but it was spooky. One night, my mother had to leave, and she was going to be gone overnight. I had a girlfriend come stay with me, and we stayed up and watched TV till it was no more television, and we went upstairs. I had my bedroom upstairs, and it was a nice evening. It was summer, and it was moonlit night, and we're talking and laughing and telling stories as girls will. And all of a sudden, I heard something outside, and I, as an old tree had grown there, and it was real close to my window, some of the limbs, and I thought, well, the wind must have come up. It's knocking against that window, and we looked, and it wasn't. And I kept listening and listening, and I thought, well, that is a very familiar sound. And she goes, "Well, what is it?" And I said, oh my God, it sounds like somebody's chopping wood. We had a woodpile right outside the house there on the back by close to the back porch, and I chopped a lot of wood, so I knew what that sound was.
+And really liked it, but it was spooky. One night, my mother had to leave, and she was going to be gone overnight. I had a girlfriend come stay with me, and we stayed up and watched TV till it was no more television, and we went upstairs. I had my bedroom upstairs, and it was a nice evening. It was summer, and it was moonlit night, and we're talking and laughing and telling stories as girls will. And all of a sudden, I heard something outside, and I, as an old tree had grown there, and it was real close to my window, some of the limbs, and I thought, well, the wind must have come up. It's knocking against that window, and we looked, and it wasn't. And I kept listening and listening, and I thought, well, that is a very familiar sound. And she goes, "Well, what is it?" And I said, oh my God, it sounds like somebody's chopping wood. We had a woodpile right outside the house there on the back side, close to the back porch, and I chopped a lot of wood, so I knew what that sound was.
 
 [00:54:22] Art Bell:  
 You bet.
@@ -3062,7 +3062,7 @@ And I've got a pretty interesting story for you.
 All right, let her rip.
 
 [02:33:31] Caller 34 (Jenny):  
-Okay. I live in a house that is probably 112 years old. I'm a historic district in Golden.
+Okay. I live in a house that is probably 112 years old, from the historic district in Golden.
 
 [02:33:37] Art Bell:  
 Yes, sir.
@@ -3248,7 +3248,7 @@ Yeah, yeah. This one is the officer will remain anonymous as well as the agency,
 That's fine.
 
 [02:41:16] Caller 36 (Forrest):  
-A couple years ago, a veteran officer in Colorado was on a routine night patrol on a kind of a misty night, and he was driving along a road he knew very well. Haven't been in that area for many years. He saw a gentleman walking or standing alongside the road. Well, it was a little bit unusual because it was in a rather desolate area of Colorado. He pulled over.
+A couple years ago, a veteran officer in Colorado was on a routine night patrol on a kind of a misty night, and he was driving along a road he knew very well. Hadn't been in that area for many years. He saw a gentleman walking or standing alongside the road. Well, it was a little bit unusual because it was in a rather desolate area of Colorado. He pulled over.
 
 [02:41:39] Art Bell:  
 Sure.
