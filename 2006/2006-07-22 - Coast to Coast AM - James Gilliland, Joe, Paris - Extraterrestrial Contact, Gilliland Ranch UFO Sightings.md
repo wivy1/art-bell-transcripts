@@ -221,7 +221,7 @@ Jim in Hollywood, California.
 Art in Manila, the Philippines. Glad to meet you.
 
 [00:37:51] Caller 6 (Jim):  
-I remember a occasion a couple of years ago, give or take, where Mister Gilliland was interviewed, and he talked about some very interesting technology he believed would be available sometime in the future. Right. As do other guests, and whether it's interesting conversations with people or things you might read in books or on the internet. It seems like a common fear amongst people who claim to have very interesting stuff. Is they're afraid that they might not actually live to see that it be used.
+I remember an occasion a couple of years ago, give or take, where Mister Gilliland was interviewed, and he talked about some very interesting technology he believed would be available sometime in the future. Right. As do other guests, and whether it's interesting conversations with people or things you might read in books or on the internet. It seems like a common fear amongst people who claim to have very interesting stuff. Is they're afraid that they might not actually live to see that it be used.
 
 [00:38:25] Art Bell:  
 Right.
@@ -1129,7 +1129,7 @@ Hi. Hello. This is Troy from Colorado Springs.
 Hey, Troy.
 
 [02:16:20] Caller 10 (Troy):  
-Yes, James. Have a question. Since I was about five or six, I've had ships flying above my head. Then, as I got older, I had, I guess, I don't want to call it an abduction experience, but a thing with the Greys. I felt like we all became one. I was like looking through their eyes at me and looking through my eyes at them, and felt like I was even kind of one with the plant life and everything. But I've heard that the Greys were not so good, and my experience was quite scary. I don't know if that was just an experience I wasn't used to or what. But what is your opinion about Greys being bad or good? What's your thing on that?
+Yes, James, I have a question. Since I was about five or six, I've had ships flying above my head. Then, as I got older, I had, I guess, I don't want to call it an abduction experience, but a thing with the Greys. I felt like we all became one. I was like looking through their eyes at me and looking through my eyes at them, and felt like I was even kind of one with the plant life and everything. But I've heard that the Greys were not so good, and my experience was quite scary. I don't know if that was just an experience I wasn't used to or what. But what is your opinion about Greys being bad or good? What's your thing on that?
 
 [02:17:12] James Gilliland:  
 Well, I kind of feel it's a real gray area. You know, not to make a pun, but it seems to be some people have some good experiences about you know with these, and some people have some not so good experiences, and it's you never know. It's kind of a you know what's going to happen in those experiences. I would rather work with the more humanistic ones that are have the love frequency, you might say, or the higher frequencies. It opens you up to a greater experience. So, you know, I tell people if you're not really in control of your other fields and you're not connected, you know, to the higher source and don't know how to maintain your self authority, it's probably not a good idea. You know, to work in those areas because I've seen a lot of people being misled and giving erroneous information and being set up by.
