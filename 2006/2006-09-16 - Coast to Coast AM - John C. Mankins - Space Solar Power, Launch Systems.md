@@ -1121,7 +1121,7 @@ But if you dynamically control the fields as it tries to slip, you can adjust it
 It sure does. Wildcard line, you're on the air with John Mankins. Hi.
 
 [02:09:24] Caller 7 (Steve):  
-Wildcard.
+Wildcard?
 
 [02:09:25] Art Bell:  
 Yes.
