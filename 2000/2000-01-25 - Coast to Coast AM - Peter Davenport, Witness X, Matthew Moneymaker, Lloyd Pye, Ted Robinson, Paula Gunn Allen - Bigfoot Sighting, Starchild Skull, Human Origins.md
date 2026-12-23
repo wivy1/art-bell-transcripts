@@ -1577,7 +1577,7 @@ Are all over Native America. There's a whole cycle called abduction,
 Not just America, though.
 
 [02:03:46] Paula Gunn Allen:  
-No, actually, they're all over the world. The Japanese emperor is the son of the sun, the son of heaven, and they believe that he is the son of heaven. They're not kidding. Well, you think of Moses in the boat. So was Osiris and his twin Seth. By the way, they were these strange people, and they were in a boat because they had been. Their mother was trying to hide them, and I think the idea that the gods who aren't gods-they're these other beings-were going to come take their sons, and Mom didn't want hers to lose her sons. I think that's
+No, actually, they're all over the world. The Japanese emperor is the son of the sun. He's the son of heaven. And they believe that he is the son of heaven. They're not kidding. Well, you think of Moses in the boat. So was Osiris and his twin Seth. By the way, they were these strange people, and they were in a boat because they had been. Their mother was trying to hide them, and I think the idea that the gods who aren't gods-they're these other beings-were going to come take their sons, and Mom didn't want hers to lose her sons. I think that's
 
 [02:04:22] Art Bell:  
 Right. Okay, well, whether you're talking about myth of that long ago which you are studying, or modern day abductions,
