@@ -67,7 +67,7 @@ Because this is the reason I'm here. It's my purpose. It's my dharma. As you wer
 Boy, do I agree with that in every sense of the word.
 
 [00:08:45] Peter Gersten:  
-Oh, or first contact, possibly. But this is the reason we are all here. We're here now. This is the reason for it. So let's watch it unfold as a witness, without reacting to it. But my particular purpose is this contact. It's almost like this cosmic computer program that we call reality has been infected with a virus, and we see evidence of that.
+Oh, or first contact, possibly. But this is the reason we are all here. If we're here now, this is the reason for it. So let's watch it unfold as a witness, without reacting to it. But my particular purpose is this contact. It's almost like this cosmic computer program that we call reality has been infected with a virus, and we see evidence of that.
 
 [00:09:07] Art Bell:  
 Reality infected with a virus. I'm going to keep that and hold that one. I like it, Peter.
@@ -127,7 +127,7 @@ So I asked the court to send the Army back and justify what happened to the docu
 I've got you. I've got you. And so, on what grounds then did the judge toss this out?
 
 [00:11:51] Peter Gersten:  
-Because what I was asking, there is no precedent for. The standard is a reasonable search, not an exhaustive search, and basically, Corso is no longer alive. So I have a little problem even going forward, assuming that it wasn't dismissed. But basically, the court found that that search was reasonable under the circumstances. Did not buy my argument that they had to justify- nowhere in the Freedom of Information Act or any cases does it say an agency has to justify why it hasn't found documents.
+Because what I was asking, there is no precedent for. The standard is a reasonable search, not an exhaustive search, and basically, Corso is no longer alive. So I have a little problem even going forward, assuming that it wasn't dismissed. But basically, the court found that their search was reasonable under the circumstances. Did not buy my argument that they had to justify- nowhere in the Freedom of Information Act or any cases does it say an agency has to justify why it hasn't found documents.
 
 [00:12:23] Art Bell:  
 Peter, I love you, but you know something? They are not going to tell us until they want us to know. I mean that really is the bottom line. And you could file stuff until the cows came home, probably, and not get anywhere if they don't want you to get anywhere.
@@ -475,7 +475,7 @@ Right. You got to. The people have to help me prove it. They have to help me pro
 All right. And to that end, they can go to your website. They get a free, everyday, dealy-flopper there in your computer that comes to you and tells you everything that's going on in the UFO community. You get the latest every day, and it's free. You go- simply go to `www.caus.org`. Correct?
 
 [00:39:37] Peter Gersten:  
-Well, go to your website and click on the link under my name.
+Or go to your website and click on the link under my name.
 
 [00:39:45] Art Bell:  
 That's right. We have it linked, and so just go there, fill out the little form. You'll get the reports every day. Otherwise, the new newsletter can be yours for a phone call. Peter, you have been wonderful. As always, thank you, and I hope we can break through the wall, my friend.
@@ -754,7 +754,7 @@ Boy, I sure would love to have one. I'd love- I was in Johannesburg and I was go
 Well, I know. When I got to South Africa, I- the first day I was in Cape Town, I just stayed in my hotel. I didn't. But I'm not going to live my life like that. I walked out in the street.
 
 [01:13:06] Art Bell:  
-I hear you. Cape Town, though, was a dream compared to Johannesburg. There's real trouble up there.
+I hear you. Cape Town, though, was a dream compared to Johannesburg. There was real trouble up there.
 
 [01:13:11] Michael Cremo:  
 Yeah, I know. I know what you mean, but I don't know. I live in Los Angeles. You could get hurt on the streets of Los Angeles. You know, so-
@@ -823,7 +823,7 @@ So, arrowheads, spear points, axe heads,
 Steel points. Axe heads.
 
 [01:17:10] Michael Cremo:  
-Yes, stone, made out of stone. You know, flint. Basically, they're made out of flint, and there were many hundreds of them, and there are many different types. There were scrapers, cutters.
+Yes, stone, made out of stone. You know, flint. Basically, they're made out of flint, and there were many hundreds of them, and there were many different types. There were scrapers, cutters.
 
 [01:17:23] Art Bell:  
 There was no mistaking that you- these absolutely had purpose. These were not something abhorrent of nature that nature created. These things that looked like tools. There was no controversy about that. It's obvious they're tools, weapons, whatever.
@@ -1237,10 +1237,10 @@ But maybe-
 Remember now: desperate people do desperate things, and in the last stages, we're approaching desperation on their part.
 
 [01:44:04] Michael Cremo:  
-That's right. That's when they become a little dangerous.
+That's right. That's where they become a little dangerous.
 
 [01:44:07] Art Bell:  
-Yeah, absolutely. So, what do you think would change? Let's imagine a world where Michael Cremo has proven everything. Somehow, ratings and money have tempted large networks into distributing this information again and again until finally most of the American people believe it. What would change if we suddenly believed that we have been here 50 million years ago, or longer, or even billions of years? What would change in our current society?
+Yeah, absolutely. So, what do you think would change? Let's imagine a world where Michael Cremo has proven everything. Somehow, ratings and money have tempted large networks into distributing this information again and again until finally most of the American people believe it. What would change if we suddenly believed that we had been here 50 million years ago, or longer, or even billions of years? What would change in our current society?
 
 [01:44:42] Michael Cremo:  
 Well, here's what I think would happen. First of all, there'd be a demand for a new explanation of human origins. See, that's what's really, I think, behind the incredible resistance that's coming out from the scientific community, because they know what it will lead to is an explanation of a different sort. I think an explanation that's going to have to involve some kind of intelligent design and control in the universe, because the evidence for a human presence goes so far back on this planet that I don't think it can be explained by any, you know, evolutionary process. I think you have to start going back to the design hypothesis.
@@ -1381,7 +1381,7 @@ But then he said these- that there had been a gathering in Budapest of some of t
 Now the one thing you're right about though is what you're saying is not true of the people. And a good parallel is my program. The people are here in massive, unbelievable, unaccountable numbers. You know, it amazes people how many people listen to this show. But from the science side, we get ridicule and worse. You know, personal attacks and whatever they think will work. I mean, they're just absolutely mortified that we would broadcast this kind of information, believe me, Michael. But the people, oh, they're here.
 
 [01:57:49] Michael Cremo:  
-Yeah, and I think you know, even some of these orthodox scientists. I give you an example. You know, when I was in Hungary a couple of years ago, I was lecturing on my, you know, Forbidden Archeology subject. But some of, you know, I was also talking sometimes about this hidden history of physics that we were going over a little bit earlier. So I was invited to give a talk at the Department of Nuclear Physics at the main science university in Budapest. And I went there and I laid out for them this whole hidden history of physics about the Curies doing paranormal psychical research, other Nobel Prize-winning physicists doing- I went through the whole history with them, and I was wondering, well, what are they going to say? So the audience was all physics professors and graduate students of physics. So afterwards, the head of the physics department of a big university came up to me and he said, "Actually, you know, I'm very glad that you gave this talk because," he says, "by day I'm a plasma physicist. Privately, I'm conducting experiments in telepathy." And he said, "I put my little son in another room, and I'm in another room, and I flip a coin. If it's heads, I project the image heads to him. If it's tails, I project the image tails." He says, "My son is getting 70 to 80 percent correct."
+Yeah, and I think you know, even some of these orthodox scientists. I'll give you an example. You know, when I was in Hungary a couple of years ago, I was lecturing on my, you know, Forbidden Archeology subject. But some of, you know, I was also talking sometimes about this hidden history of physics that we were going over a little bit earlier. So I was invited to give a talk at the Department of Nuclear Physics at the main science university in Budapest. And I went there and I laid out for them this whole hidden history of physics about the Curies doing paranormal psychical research, other Nobel Prize-winning physicists doing- I went through the whole history with them, and I was wondering, well, what are they going to say? So the audience was all physics professors and graduate students of physics. So afterwards, the head of the physics department of a big university came up to me and he said, "Actually, you know, I'm very glad that you gave this talk because," he says, "by day I'm a plasma physicist. Privately, I'm conducting experiments in telepathy." And he said, "I put my little son in another room, and I'm in another room, and I flip a coin. If it's heads, I project the image heads to him. If it's tails, I project the image tails." He says, "My son is getting 70 to 80 percent correct."
 
 [01:59:15] Art Bell:  
 Far above-
@@ -1894,7 +1894,7 @@ Well, yeah. Well, he cursed him, and I've heard a couple of preachers say that m
 Ape men?
 
 [02:38:21] Caller 3:  
-Yeah, they were cursed like Nebuchadnezzar for you know some disobedience that they have done. Have you ever heard that?
+Yeah, they were cursed like Nebuchadnezzar for you know some disobedience that they had done. Have you ever heard that?
 
 [02:38:30] Michael Cremo:  
 Not exactly in that way. No, that's very interesting. Do you know some of the names of the preachers who preach like that?
