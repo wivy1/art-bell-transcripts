@@ -3131,10 +3131,10 @@ Okay, we'll see what I can do about it.
 All right, my friend, thank you.
 
 [02:54:12] Caller 28 (Tim):  
-Good talking to you.
+Good talking to you. Take care.
 
 [02:54:13] Art Bell:  
-Take care. Ooh, that sounds like a similar shot, but if the foliage is different, then obviously, taken at a different place. Wow.
+Ooh, that sounds like a similar shot, but if the foliage is different, then obviously, taken at a different place. Wow.
 
 [02:54:27] Art Bell:  
 First time caller line. You're on the air. Good morning.
@@ -3653,10 +3653,10 @@ Better do it again.
 That's Dr. Evelyn Paglini, P-A-G-L-I-N-I, at P.O. Box 57932, Sherman Oaks, California 91413.
 
 [03:20:16] Art Bell:  
-Got it. All right. If I can get it, they can get it. That's the way I figure. All right. East of the Rockies. You're on the air with Art Bell and Dr. Evelyn Paglini. Hi.
+Got it. All right. If I can get it, they can get it. That's the way I figure. All right. East of the Rockies. You're on the air with Art Bell and Dr. Evelyn Paglini.
 
 [03:20:24] Caller 34:  
-Hi, Art. How are you doing?
+Hi. Hi, Art. How are you doing?
 
 [03:20:26] Art Bell:  
 I'm all right, sir.
@@ -3689,10 +3689,10 @@ I understand. So call me tomorrow night.
 Okay.
 
 [03:20:58] Art Bell:  
-All right. Take care. See, you shouldn't do that. Don't call the blind like that. West of the Rockies, you're on the air with Dr. Evelyn Paglini and Art Bell. Hi.
+All right. Take care. See, you shouldn't do that. Don't call the blind like that. West of the Rockies, you're on the air with Dr. Evelyn Paglini and Art Bell.
 
 [03:21:04] Caller 35 (Aaron):  
-Hello. This is Aaron.
+Hi. Hello. This is Aaron.
 
 [03:21:06] Art Bell:  
 Aaron, turn your radio off, please.
@@ -3746,10 +3746,10 @@ Okay,
 Thanks a lot.
 
 [03:21:57] Art Bell:  
-You're welcome. Thank you very much for the call. Wildcard line, you're on the air with Art Bell and Dr. Evelyn Paglini. Hi.
+You're welcome. Thank you very much for the call. Wildcard line, you're on the air with Art Bell and Dr. Evelyn Paglini.
 
 [03:22:03] Caller 36 (Jason):  
-Oh, wow. Hello, Art. This is Jason from Tacoma.
+Hi. Oh, wow. Hello, Art. This is Jason from Tacoma.
 
 [03:22:05] Art Bell:  
 Yes, Jason.
