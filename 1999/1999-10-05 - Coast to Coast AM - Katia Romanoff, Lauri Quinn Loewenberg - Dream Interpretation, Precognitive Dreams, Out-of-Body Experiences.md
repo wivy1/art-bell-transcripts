@@ -584,7 +584,7 @@ Oh, that's really interesting.
 Yeah, so there are studies where people will report their dreams every day, and then of course they perish later in the day. So then they remember those. They record the dreams that the person had, but as they are dying, I don't know what they might be dreaming because it depends on the physiological condition. Yeah,
 
 [01:04:12] Art Bell:  
-Of course. Obviously, as you point out, we can't ask. Right, hold on, ladies. We'll be right back. I sleep twice every day, which makes me a day tripper. Sorry, I couldn't resist.
+Of course. Obviously, as you point out, we can't ask. All right, hold on, ladies. We'll be right back. I sleep twice every day, which makes me a day tripper. Sorry, I couldn't resist.
 
 [01:06:30] Art Bell:  
 This is my Monday, everybody. Good morning. But it's kind of not like a Monday, as in the song, because I love being here.
