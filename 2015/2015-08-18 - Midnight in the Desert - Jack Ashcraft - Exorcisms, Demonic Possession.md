@@ -382,7 +382,7 @@ I see it. I see it all. I mean, we could tick through the emotions. We don't nee
 Well, you know, there are those who would argue that those emotions are the effect of a soul, and so,
 
 [00:47:22] Art Bell:  
-Well, exactly. All right, we're at a break point. It's a good one too. Father. Hold on, Father Ashcraft is my guest. We haven't even begun to talk about what you do about possession. Of course, I'm talking about exorcism.
+Well, exactly. All right, we're at a break point. It's a good one too. Father. Hold on, Father Ashcraft is my guest. And I knew he was going to be good, and he's good. We haven't even begun to talk about what you do about possession. Of course, I'm talking about exorcism.
 
 [00:47:38] Art Bell:  
 Welcome back. Father Jack Ashcraft is my guest, and knew this would be a good show. I just knew it would be, and it is. All right, Father. You mentioned Armageddon, and you mentioned that you thought the influence of Satan was increasing, as did Father Martin. I wonder if that final day that nobody knows when it will be, Armageddon itself, simply occurs when his influence becomes predominant, when it takes over, and then that's it.

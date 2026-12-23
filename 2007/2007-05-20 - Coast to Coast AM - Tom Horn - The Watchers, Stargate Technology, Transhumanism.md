@@ -275,7 +275,7 @@ On the internet.
 The only way this is going to get settled, sir, is when they come up with a realistic way of measuring what the actual audience is for any given internet stream,
 
 [00:23:20] Caller 4 (Tony):  
-Yeah. Well, I was just wondering because they're going to pass the bill. They're trying to pass the bill to either stop it or not stop it, January or excuse me, June 15th. I would encourage your listeners to call their congressman to say, "Please save internet radio." If
+Yeah. Well, I was just wondering because they're going to pass a bill. They're trying to pass a bill to either stop it or not stop it, January or excuse me, June 15th. I would encourage your listeners to call their congressman to say, "Please save internet radio." If
 
 [00:23:41] Art Bell:  
 Well, one thing you can do is internet talk. You know, you're not going to get levied for that. So, why not consider doing talk on the internet? That you know, they're not going to send you a bill for that.
