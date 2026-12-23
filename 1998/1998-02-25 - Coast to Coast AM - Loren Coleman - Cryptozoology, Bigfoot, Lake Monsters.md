@@ -314,7 +314,7 @@ Do you take a lot of heat?
 Oh, of course. Yeah, sure.
 
 [00:27:30] Art Bell:  
-Bigfoot is by no means the only creature that you have investigated. You've looked at quite a few, haven't you? And one that you didn't list here, but that I have found eternally interesting, is the chupacabra.
+Bigfoot is by no means the only creature that you have investigated. You've looked at quite a few, haven't you? And one that you didn't list here, but that I found eternally interesting, is the chupacabra.
 
 [00:27:45] Loren Coleman:  
 Chupacabra, sure.
@@ -1753,7 +1753,7 @@ Okay. Good. I have a question. Back in the mid-'50s, I recall as a child, there 
 I've not heard of that one at all.
 
 [01:49:41] Caller 17:  
-A friend of mine reiterated that same story to me. He was from the same area, and we were talking about that just the other day. I was just curious if you'd heard of it.
+A friend of mine reiterated that same story to me. He was from the same area, and we were talking about that just the other day. I was just curious if you'd heard it.
 
 [01:49:49] Art Bell:  
 A lead coffin
