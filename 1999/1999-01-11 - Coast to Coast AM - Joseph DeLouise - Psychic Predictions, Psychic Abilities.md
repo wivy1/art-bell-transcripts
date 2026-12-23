@@ -575,7 +575,7 @@ Yeah.
 Better your phone than you. So anyway, if you were on the line when Mount Hood went, it would be very cool to listen. So try to get through if it seems to be going.
 
 [00:42:57] Caller 9 (Tim):  
-Yeah, actually, I don't know if you hear anything because when Mount St Helens blew up,
+Yeah, actually, I don't know if you'd hear anything because when Mount St Helens blew up,
 
 [00:43:00] Art Bell:  
 Yeah,
@@ -812,7 +812,7 @@ And that's your notes.
 I really can't do anything without her. She is the most beautiful cat.
 
 [00:59:45] Art Bell:  
-Either that or it's a sign that you shouldn't be on the air.
+It's either that or it's a sign that you shouldn't be on the air.
 
 [00:59:53] Joseph DeLouise:  
 What? Are you superstitious? You're starting to believe. You know. Another thing I want you to know. Belief can kill you.
@@ -2323,7 +2323,7 @@ As long as you recognize it.
 Well, in this one case, I felt something great was going to happen. I got a work call today, and then within an hour they called back said, "No, we don't need you." So,
 
 [02:25:01] Joseph DeLouise:  
-Okay. You know why? We're probably going to get something better. I remember a couple of years ago I did a show in Pasadena, and actually we had a big auditorium. Hundreds of people showed up with their own booths, and we had not nobody come in. I had two ladies come in that I gave a reading, and both of these ladies were interested some type of oil stock or getting rid of the oil stock. Well, the point is, I turned around, gave the ladies the name of this lawyer that I knew that was in there, and I made a commission. I made more than everybody made there, but something, not something bad, something that didn't happen, turned out weeks later, for you know, benefited me.
+Okay. You know why? You're probably going to get something better. I remember a couple of years ago I did a show in Pasadena, and actually we had a big auditorium. Hundreds of people showed up with their own booths, and we had not nobody come in. I had two ladies come in that I gave a reading, and both of these ladies were interested some type of oil stock or getting rid of the oil stock. Well, the point is, I turned around, gave the ladies the name of this lawyer that I knew that was in there, and I made a commission. I made more than everybody made there, but something, not something bad, something that didn't happen, turned out weeks later, for you know, benefited me.
 
 [02:25:48] Caller 13:  
 Right, but these feelings
@@ -2380,7 +2380,7 @@ You see, I didn't have the calling. You have to have a calling. You know what? D
 Now, you sure you don't want to sell something? I mean, you've got a book, don't you?
 
 [02:28:24] Joseph DeLouise:  
-Well, I want to make a plea. Let me. Well, first thing they can get my book in the library is called Psychic Mission. It's written by Tom Valentine.
+Well, I want to make a plea. Let me. Well, first thing they can get my book in the library. It's called Psychic Mission. It's written by Tom Valentine.
 
 [02:28:34] Art Bell:  
 Is it out of print now or still in print?
@@ -2626,10 +2626,10 @@ I have a question for Joseph.
 Sure.
 
 [02:37:21] Caller 16:  
-A lot of times, this is kind of weird when I drive under or walk under street lights, they turn off or on. It kind of happens quite a bit, so I don't even you know it doesn't even surprise me anymore. But you think that's a coincidence or no?
+A lot of times, this is kind of weird when I drive under or walk under street lights, they turn off or on. It kind of happens quite a bit, so I don't even you know it doesn't even surprise me anymore. But you think that's a coincidence?
 
 [02:37:34] Joseph DeLouise:  
-That psychokinesis.
+No, that's psychokinesis.
 
 [02:37:36] Caller 16:  
 Really?
@@ -2695,7 +2695,7 @@ Is it possible? I would say yes.
 Is the power?
 
 [02:39:43] Joseph DeLouise:  
-You did something good, and it turned out be bad. On top of it,
+You did something good, and it turned out to be bad. On top of it,
 
 [02:39:46] Art Bell:  
 Is there anything to this? Do you believe the power of millions of minds concentrating on a single event is more powerful than one?
@@ -2806,7 +2806,7 @@ Always had cats.
 Me too.
 
 [02:44:13] Joseph DeLouise:  
-Always had cats, and you know, once in a while I sit around and I tell the cats to make a prediction. Of course, they meow, meow, meow. They don't do anything. Say, well, what good are you? Well, we want to eat, of course. Let's go take you down to eat. But I don't know. I draw some energy on cats for some reason. Makes me feel very comfortable and they're very loving.
+Always had cats, and you know, once in a while I sit around and I tell the cats to make a prediction. Of course, they meow, meow, meow. They don't do anything. They say, well, what good are you? Well, we want to eat, of course. Let's go take you down to eat. But I don't know. I draw some energy on cats for some reason. Makes me feel very comfortable and they're very loving.
 
 [02:44:33] Caller 18 (Catherine):  
 Oh yeah.

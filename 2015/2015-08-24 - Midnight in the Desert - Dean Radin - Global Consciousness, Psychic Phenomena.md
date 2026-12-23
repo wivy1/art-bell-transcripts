@@ -583,7 +583,7 @@ Oh, I have tried so hard.
 Yeah. But in terms of pinwheels, extremely sensitive systems, yes, I've seen things that I think are real. Most of the evidence for mind matter interaction are random systems, or what we've been doing recently, involving optical systems with interferometers and things of that sort.
 
 [00:47:49] Art Bell:  
-Right. I know the Russians did a lot of experiments in this area. Do you think, when we get back (we're in a break), do you think any of that is real? And so we'll pick up on that when we get back. But boy, the Russians really did some impressive stuff. Could have been tricks. Who knows?
+Right. I know the Russians did a lot of experiments in this area. Do you think, when we get back (we're in a break), do you think any of that is real? And so we'll pick up on that when we get back. But boy, the Russians really did some impressive stuff. Could have been tricks. Who knows? I'm Art Bell.
 
 [00:48:04] Art Bell:  
 His latest book is Supernormal. And we're beginning to talk about supernormal things here, and indeed they are. And I did mention at the break the Russians. Boy, they did some seemingly really incredible experiments that were captured on video some time ago, and I'm sure that in your quest you've looked at those. And I wonder what you concluded.
