@@ -262,7 +262,7 @@ Yes, wonderful movie.
 However, as you recall, and that's what people are going to want to know here, where this power comes from, and if it doesn't come from God, then look out.
 
 [00:24:34] JoAnn Parks:  
-Well, that's what I was going to bring up, as I've written several articles for magazines, and I do believe that Max, I believe that all good things come from God, so I do believe that Max is a gift from God. So I feel that God has given us many gifts and tools and many forms, such as our teachers, our Bibles, our books, to help us all along our own spiritual path to truth. And I believe that Max is simply one of those gifts and tools given to help us along for those who wish to open their heart and minds and receive.
+Well, that's what I was going to bring up, because I've written several articles for magazines, and I do believe that Max, I believe that all good things come from God, so I do believe that Max is a gift from God. So I feel that God has given us many gifts and tools in many forms, such as our preachers, our Bibles, our books, to help us all along our own spiritual path to truth. And I believe that Max is simply one of those gifts and tools given to help us along for those who wish to open their heart and minds and receive.
 
 [00:25:09] Art Bell:  
 Do you concur with that, Star?

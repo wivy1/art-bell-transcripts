@@ -192,91 +192,91 @@ You know, it's been interesting.
 [00:31:57] Art Bell:  
 All right, all right. Well, thank you very much. Yes, I had a feeling that there were people out there like this. They, for the most part, of course, under normal circumstances, would not admit it. And I would advise you. By the way, if somebody came to me and said, "Art, you know," and they have, this is my condition, and I am virtually unbreakable, and/or immortal. Whatever, however you want to look at it. And I've received some very serious private inquiries about this sort of thing, as you can imagine. That's another reason I'm talking about it tonight. And I have advised these people not to seek publicity, not to make themselves public for a lot of what I consider very obvious reasons. West of the Rockies, you're on the air. Good morning.
 
-[00:32:43] Caller 3:  
+[00:32:43] Caller 3 (Alan):  
 Good morning.
 
 [00:32:44] Art Bell:  
 Hi.
 
-[00:32:45] Caller 3:  
+[00:32:45] Caller 3 (Alan):  
 How are you doing?
 
 [00:32:46] Art Bell:  
 I'm doing all right, sir. Where are you?
 
-[00:32:47] Caller 3:  
-I'm in Western Oregon. I'm a self-enlightened guy.
+[00:32:47] Caller 3 (Alan):  
+I'm in Western Oregon. I'm Alan, a self-enlightened guy.
 
 [00:32:52] Art Bell:  
 Yes, sir.
 
-[00:32:52] Caller 3:  
-And I've had the recent pleasure of discovering your show in the past few weeks, and I caught Mel's Hole, Part One, and shortly thereafter, Part Two.
+[00:32:52] Caller 3 (Alan):  
+And I've had the recent pleasure of discovering your shows in the past few weeks, and I caught Mel's Hole, Part One, and shortly thereafter, Part Two.
 
 [00:33:02] Art Bell:  
 Yes, wasn't that something? Well, replaying part one is what got us part two.
 
-[00:33:07] Caller 3:  
+[00:33:07] Caller 3 (Alan):  
 Yes, and I'm-I for one am very grateful. I thought, how curious! Being in Western Oregon, I'm only about four hours away from Yakima, and so close examination is at hand, and I like that. But I put much thought into it, and I've been listening to the rest of your shows, and I wanted to bring up something and tie in the other thing, other shows that pertain.
 
 [00:33:31] Art Bell:  
 Sure.
 
-[00:33:34] Caller 3:  
+[00:33:34] Caller 3 (Alan):  
 I believe quite possibly Mel's Hole could be connected with those cities that they found that been underwater for about eleven hundred and fifty years,
 
 [00:33:43] Art Bell:  
 Or much longer. Eleven thousand five hundred. Eleven thousand five hundred. Yes.
 
-[00:33:46] Caller 3:  
+[00:33:46] Caller 3 (Alan):  
 Right for that possible early civilization. As far as you were talking, is their technology, and this is something I like. You, I'm a skeptic. I don't take anything one hundred percent, but I sure like to look at the possibilities.
 
 [00:34:01] Art Bell:  
 So do I.
 
-[00:34:02] Caller 3:  
+[00:34:02] Caller 3 (Alan):  
 And if they did indeed have a technology like that, something like Mel's Hole, whatever it is, might be connected. Would be a technology that we don't understand.
 
 [00:34:14] Art Bell:  
 That to us would appear magic.
 
-[00:34:16] Caller 3:  
+[00:34:16] Caller 3 (Alan):  
 Right. I mean, if the properties he described, as far as the burning ice and the most imagination staggering thing of the small creature coming out of the sheep.
 
 [00:34:29] Art Bell:  
 Yeah.
 
-[00:34:29] Caller 3:  
+[00:34:29] Caller 3 (Alan):  
 I probably say six months ago, there is no way I could believe it. But through, I don't know. Like I said, I'm a self-enlightened guy. I meditate every single night, just trying to discover the secrets of life and the universe, as it were.
 
 [00:34:48] Art Bell:  
 Well, one thing that I've sort of come to understand, or maybe believe, is that the inner part of the Earth is something we really don't know about. We really, really, really don't know about it. We think we know. We do models and computer models and that sort of thing, but we really don't know what's down there.
 
-[00:35:06] Caller 3:  
+[00:35:06] Caller 3 (Alan):  
 Now, wasn't the second hole in Northern Nevada?
 
 [00:35:11] Art Bell:  
 Yes, that's right.
 
-[00:35:12] Caller 3:  
+[00:35:12] Caller 3 (Alan):  
 And isn't that where Bush wants to start dumping nuclear waste here?
 
 [00:35:16] Art Bell:  
 No, that's just further north than that.
 
-[00:35:18] Caller 3:  
+[00:35:18] Caller 3 (Alan):  
 Is a little further north. Good, good. I'm worried about that. I think that the government would probably know what those are because of.
 
 [00:35:25] Art Bell:  
 Hey, you know, you might have just hit on something. I wonder. I wonder if the government wanted Mel's Hole in the first place because it was represented a possibility for dumping nuke waste.
 
-[00:35:33] Caller 3:  
+[00:35:33] Caller 3 (Alan):  
 That is possibility, but I haven't heard of them. You know, I think that they would have known what it was before, and I would think that they possibly have other ones under their control already.
 
 [00:35:44] Art Bell:  
 With our luck-
 
-[00:35:45] Caller 3:  
+[00:35:45] Caller 3 (Alan):  
 They wouldn't have moved on that one so fast.
 
 [00:35:47] Art Bell:  
@@ -319,7 +319,7 @@ I'm outside of Springfield, Missouri.
 Okay.
 
 [00:38:42] Caller 5:  
-And I was just responding to the thing that you guys are talking about the immortal stuff.
+And I was just responding to the thing that you guys are talking about, about the immortal stuff.
 
 [00:38:47] Art Bell:  
 Yes.
@@ -1300,7 +1300,7 @@ Hi. I was calling about a book that I was reading about an old Hindu philosophy 
 Yes.
 
 [01:21:20] Caller 16:  
-And that we in fact are moving towards the center of the galaxy now, and I think that speaks to immortality, to cell regeneration, to astral travel, you know, seeing things that you didn't see before. People are starting to wake up to these things now.
+And that we in fact are moving towards the center of the galaxy now, and I think that that speaks to immortality, to cell regeneration, to astral travel, you know, seeing things that you didn't see before. People are starting to wake up to these things now.
 
 [01:21:36] Art Bell:  
 They appear to be, yes.
@@ -1471,7 +1471,7 @@ Hi, Art. This is John from Goodland, Minnesota.
 Hi, John.
 
 [01:33:27] Caller 19 (John):  
-Art, I really enjoyed that good E.T., bad E.T. discussion you had Wednesday night.
+Art, I really enjoyed that good E.T., bad E.T. discussion you had on Wednesday night.
 
 [01:33:32] Art Bell:  
 Oh yes. Well, so many of my guests, you know, really are just convinced that those that are out there are good, and I'm just not one of those people. I think it's an even shot.
