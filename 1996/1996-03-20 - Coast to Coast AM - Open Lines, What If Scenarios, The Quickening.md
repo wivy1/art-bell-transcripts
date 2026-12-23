@@ -879,10 +879,16 @@ Have to fight for it, but well,
 You might, and I guess you could still do that. I mean, there are a lot of unoccupied islands. You, they're generally claimed as possessions of somebody or another. But you know, if you got the guts, you can go out there and plant a flag and see who comes with guns.
 
 [01:30:29] Caller 13:  
-Well, I thought that'd be a good. What if?
+Well, I thought that'd be a good. What if? You have a good night.
 
 [01:30:31] Art Bell:  
-You have a good night. Wait, wait a minute. Wait. Yeah. Let's say you did that. Okay. What kind of society would you create?
+Wait, wait a minute. Wait. Yeah. Let's say you did that.
+
+[01:30:34] Caller 13:  
+Okay.
+
+[01:30:35] Art Bell:  
+What kind of society would you create?
 
 [01:30:39] Caller 13:  
 Oh boy, I definitely a free society. I think U.S. is the best nation on earth because they give us the options to succeed in anything we want to succeed in, and but.
