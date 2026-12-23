@@ -925,7 +925,7 @@ But your mind can handle it. You're going to be able to handle it.
 Well, I intend really. Okay. Okay. So I'll handle it. So you'll wall me in, and I'll thank you.
 
 [01:15:52] Caller 4:  
-Well, you'll not thank me. You'll just be standing there, sort of. You'll be definitely freaked out, but your mind will be able to handle it. Do you understand what I'm saying?
+Well, you must thank me. You'll just be standing there, sort of. You'll be definitely freaked out, but your mind will be able to handle it. Do you understand what I'm saying?
 
 [01:16:02] Art Bell:  
 I do. I'll remain. I'll remain sane. You're saying.

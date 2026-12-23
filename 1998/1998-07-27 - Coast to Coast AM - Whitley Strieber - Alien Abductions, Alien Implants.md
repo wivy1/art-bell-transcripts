@@ -898,7 +898,7 @@ Well, it hasn't been scheduled, finally scheduled yet. It's going to be somewher
 All right.
 
 [00:42:56] Whitley Strieber:  
-As soon as we get it finished, it'll also be scheduled, or nearly finished.
+As soon as we get it finished, it'll also be scheduled. We're nearly finished.
 
 [00:43:01] Art Bell:  
 All right. What? More importantly, what is it going to be all about?

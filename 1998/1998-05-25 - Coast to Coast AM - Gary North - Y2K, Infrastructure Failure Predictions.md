@@ -1373,7 +1373,7 @@ Well, answer it.
 Wait a minute. Hold it, caller. He asked you a valid question. What's that? There is no compliant bank. How are you going to write a check?
 
 [01:55:55] Caller 7:  
-Okay, I want to ask you a question.
+Okay, I want to ask him a question.
 
 [01:55:57] Art Bell:  
 Well, no, no, no, no, no, no. No, wait a minute, caller. Answer that one first.

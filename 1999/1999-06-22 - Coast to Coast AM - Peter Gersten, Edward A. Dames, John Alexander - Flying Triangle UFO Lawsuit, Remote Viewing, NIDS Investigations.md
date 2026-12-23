@@ -404,7 +404,7 @@ Okay, that was area code 408-723-1706.
 So
 
 [00:25:45] Peter Gersten:  
-That's what I want you to do at Roswell.
+That's what I wanted to do at Roswell.
 
 [00:25:47] Art Bell:  
 You know, what do you think? You know, here's what we ought to do, Peter.
