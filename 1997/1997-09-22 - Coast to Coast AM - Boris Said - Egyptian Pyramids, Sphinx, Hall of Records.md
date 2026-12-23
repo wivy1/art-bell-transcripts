@@ -167,7 +167,7 @@ Well, I had I've had a lot of very strange experiences there. I had one which wa
 Yes,
 
 [00:33:17] Boris Said:  
-And I had a sensation that I was going out to the top of the pyramid, and I can remember, and this was 1992, and we were in the middle of our Mystery of the Sphinx show, and I had the distinct impression that I was walking in the rain, and I thought, well, now this is strange, you know, that I must be dreaming about my own show because, of course, we'd stated that rain had damaged the pyramid, and the Sphinx, and I wound up, of all things, playing backgammon in a cafe at the foot of the Sphinx. There's a cafe where a lot of friends of mine play backgammon late at night, and I wound up playing backgammon with them. Now, you know, as some people go back and become put in common, and other people go get the dance with Nefertiti, right? I went and played a little backgammon with my buddies, and when they woke me up, I was very disappointed to come to in the pyramid, and I thought to myself, "Well, I slept through my first night in the pyramid." We know what a bore, and I we when we went down as we were walking down the stairs, my companion said, "You know, what did you experience?" And I said, "Well, I went for a walk in the rain," and she said, "That's ridiculous. It's July." Well, when we got outside the pyramid, that was the first shocker because it had rained all morning, all night, and on into the morning there were puddles everywhere.
+And I had a sensation that I was going out to the top of the pyramid, and I can remember, and this was 1992, and we were in the middle of our Mystery of the Sphinx show, and I had the distinct impression that I was walking in the rain, and I thought, well, now this is strange, you know, that I must be dreaming about my own show because, of course, we'd stated that rain had damaged the pyramid, damaged the pyramid and the Sphinx, and I wound up, of all things, playing backgammon in a cafe at the foot of the Sphinx. There's a cafe where a lot of friends of mine play backgammon late at night, and I wound up playing backgammon with them. Now, you know, as some people go back and become put in common, and other people go get the dance with Nefertiti, right? I went and played a little backgammon with my buddies, and when they woke me up, I was very disappointed to come to in the pyramid, and I thought to myself, "Well, I slept through my first night in the pyramid." We know what a bore, and I we when we went down as we were walking down the stairs, my companion said, "You know, what did you experience?" And I said, "Well, I went for a walk in the rain," and she said, "That's ridiculous. It's July." Well, when we got outside the pyramid, that was the first shocker because it had rained all morning, all night, and on into the morning there were puddles everywhere.
 
 [00:34:34] Art Bell:  
 Really,
@@ -509,7 +509,7 @@ Maybe I should. Maybe I should stop you for a minute there, Art, because those a
 All right.
 
 [01:03:02] Boris Said:  
-The rest of the pictures are absolutely act and depict what's going on. But I thought maybe at this juncture I should tell you why I'm suddenly talking about all this after two years of silence and why the need for secrecy in the first place.
+The rest of the pictures are absolutely accurate and depict what's going on. But I thought maybe at this juncture I should tell you why I'm suddenly talking about all this after two years of silence and why the need for secrecy in the first place.
 
 [01:03:15] Art Bell:  
 Well, let's proceed. We'll get to that in a minute. Okay. Let's proceed with your story. I mean, here you were going down this rickety metal ladder into a well.
@@ -1517,7 +1517,7 @@ Well, I'm here, and so is Boris Said, and ready for your questions in this next 
 I'm here, wide awake.
 
 [02:25:28] Art Bell:  
-All right, and I take it you got to do an information exchange with the young lady. We add on.
+All right, and I take it you got to do an information exchange with the young lady we had on.
 
 [02:25:34] Boris Said:  
 Yeah, I'm going to be on the phone to Jim Hurtak tomorrow to tell him about those stones. It sounds fascinating.
@@ -1805,7 +1805,7 @@ Oh yes.
 Oh, okay. Have you ever had him on the show?
 
 [02:37:02] Art Bell:  
-No, but I have watched Doctor Scott sit there hour after hour.
+No, but I have watched Doctor Scott sit there hour after hour after hour.
 
 [02:37:07] Caller 15:  
 Uh-huh. Have you seen him do the pyramid? His pyramid,
