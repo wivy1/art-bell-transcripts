@@ -745,7 +745,7 @@ Thank you. Anyway, the whole point of this is that the EQ designation is also bi
 Yes.
 
 [00:49:17] Richard C. Hoagland:  
-Sorry. The M-type dwarfs do flare. They're sun flares, except a thousand times or ten thousand times brighter. Which would irradiate any planets with life on. By the way, which is another reason why Seth looking is weird. But here's where things get really interesting. EQ Pegasi. Pegasus is the flying horse, right? The horse of the wings.
+Sorry. The M-type dwarfs do flare. They're sun flares, except a thousand times or ten thousand times brighter. Which would irradiate any planets with life on. By the way, which is another reason why Seth looking is weird. But here's where things get really interesting. EQ Pegasus. Pegasus is the flying horse, right? The horse of the wings.
 
 [00:49:38] Art Bell:  
 Yes.
