@@ -277,7 +277,7 @@ That's right. It wasn't Sputnik. Sputnik would have taken a very to the eye slow
 Hi there, Art. How you doing?
 
 [00:36:59] Art Bell:  
-Very well, thank you.
+Very well. Thank you.
 
 [00:37:00] Caller 7:  
 Oh, by the way, I love that little hint you gave us into the birth of Coast to Coast when that older gentleman called.
@@ -1323,7 +1323,7 @@ Wow.
 Joan in New York, you're on with Amelia.
 
 [02:20:47] Caller 13 (Joan):  
-Hi Art and Amelia, thank you so much for taking my call, and good morning.
+Hi, Art and Amelia. Thank you so much for taking my call, and good morning.
 
 [02:20:51] Amelia Kinkade:  
 Good morning.
