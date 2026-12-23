@@ -2493,7 +2493,16 @@ Hi, Art. How you doing?
 I'm okay, sir. How are you?
 
 [02:07:26] Caller 44:  
-Oh, I'm fine, thank you. Where? This is the first time I've been able to talk to you in like eight, ten years. Wow.
+Oh, I'm fine, thank you.
+
+[02:07:27] Art Bell:  
+Where?
+
+[02:07:28] Caller 44:  
+This is the first time I've been able to talk to you in like eight, ten years.
+
+[02:07:31] Art Bell:  
+Wow.
 
 [02:07:32] Art Bell:  
 Where are you?
