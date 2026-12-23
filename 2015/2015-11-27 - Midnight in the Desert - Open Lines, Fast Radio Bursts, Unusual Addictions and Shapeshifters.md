@@ -1959,7 +1959,7 @@ Really?
 Yeah, I do. I really do. So
 
 [01:41:00] Caller 21:  
-I don't know. I think we're still in this. I don't think we're paranoid against aliens. I think we're paranoid against other countries because any communication that we have with aliens, where it's radio, who's going to control that? And then you have, you know, all the. I mean, I know we have supposed and supposed allies around the world, but that's, you know, they're tentative at best. If some deal can be struck with, you know, an outside force with technology that will give another country the edge.
+I don't. I think we're still in this. I don't think we're paranoid against aliens. I think we're paranoid against other countries because any communication that we have with aliens, where it's radio, who's going to control that? And then you have, you know, all the. I mean, I know we have supposed and supposed allies around the world, but that's, you know, they're tentative at best. If some deal can be struck with, you know, an outside force with technology that will give another country the edge.
 
 [01:41:31] Art Bell:  
 Well, okay, think about this. Think about how horrible it would be if we did get in communication with aliens, and all they wanted to do was speak to Putin.

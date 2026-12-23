@@ -23,7 +23,7 @@ In the words of Yogi Berra, "Is this deja vu all over again?"
 It is. These breaking stories that just absolutely go berserk. We're right in the middle of another one.
 
 [00:03:23] Richard C. Hoagland:  
-Well, with good reason, because it's looking more and more like. And I don't want to get everybody's hopes up, but this may really be real. And I had extensive discussions with some folks in England today. People like Michael Glickman, who I think you're going to have on as a guest Monday.
+Well, with good reason, because it's looking more and more like. And I don't want to get everybody's hopes up, but this may really be real. And I had extensive discussions with some folks in England today. People like Michael Glickman, who I think we're going to have on as a guest Monday.
 
 [00:03:38] Art Bell:  
 Monday, yes, Michael.
