@@ -122,7 +122,7 @@ At that point, we got in the truck and let's we said let's go follow the damn th
 No, it was moving.
 
 [00:25:16] Carl Lynch:  
-Well, it was moving just under like the speed of your regular air traffic. It was going super slow. But, you know, we realized there's no way we were going to catch up with it in the truck. So I got probably close to two minutes of video of this thing.
+Well, it was moving just under like the speed of your regular air traffic. Wasn't going super slow. And but you, we realized there's no way we were going to catch up with it in the truck. So I got probably close to two minutes of video of this thing.
 
 [00:25:35] Art Bell:  
 Yeah. So you finally- I mean, at what you just said, what? Given up and going to continue where we were headed, or?

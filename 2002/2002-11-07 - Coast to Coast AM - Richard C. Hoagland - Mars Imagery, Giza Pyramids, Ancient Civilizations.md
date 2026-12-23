@@ -78,7 +78,7 @@ No, no, I feel exactly the same way. Now, I did hesitate before I posted them, b
 Yeah.
 
 [00:13:55] Art Bell:  
-But then I thought, you know what? No, I think they're real, and I think that it's appropriate that they be up, even if they're not pretty.
+But then I thought, you know what? Now I think they're real, and I think that it's appropriate that they be up, even if they're not pretty.
 
 [00:14:02] Caller 1 (Raymond):  
 I think they're real too, and I also think it's a big responsibility you took.

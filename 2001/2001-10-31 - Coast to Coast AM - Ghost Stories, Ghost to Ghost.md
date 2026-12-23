@@ -2647,7 +2647,7 @@ Uh huh. And this was a-
 I could imagine one or the other depending on a draft, but not opening and closing.
 
 [02:13:28] Caller 29 (Rosemary):  
-And that's what it did. And this was a really old, cool house, and I thought, well, shoot, you know, maybe it was a draft, but no. I said, if something is in this room, then move the handles on the- I had a shopping bag on the coffee table.
+And that's what it did. And this was a really old, cool house, and I thought, well, shoot, you know, maybe it was a draft. But now I said, if something is in this room, then move the handles on the- I had a shopping bag on the coffee table.
 
 [02:13:44] Art Bell:  
 Yeah.

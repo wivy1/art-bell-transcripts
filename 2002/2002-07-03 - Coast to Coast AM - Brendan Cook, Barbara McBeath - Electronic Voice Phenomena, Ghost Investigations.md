@@ -2060,7 +2060,7 @@ No, other than just maybe the attitude of that entity at the time, whatever mood
 And I can imagine a lot of the prisoners probably pass their time singing.
 
 [02:00:23] Art Bell:  
-Yeah, so can I actually? West of the Rockies, you're on the air with the the EVP Kings and Queens. Hello. No, push the button, Arthur. Now you're on the air. Sorry about that, caller.
+Yeah, so can I actually? West of the Rockies, you're on the air with the the EVP Kings and Queens. Hello. Now push the button, Arthur. Now you're on the air. Sorry about that, caller.
 
 [02:00:37] Caller 12 (Anthony):  
 Hello, this is Anthony in Fairbanks,

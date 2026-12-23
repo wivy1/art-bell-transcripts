@@ -1642,7 +1642,7 @@ Yeah. Well, exactly. Exactly. Okay. So all I'm saying is that because of all thi
 Okay.
 
 [01:41:36] Seth Shostak:  
-So that that second observatory, of course, as soon as they find the signal, you can be sure that they've called their buddies at yet another observatory. This is spreading like wildfire at this point, and I think it's tough to put it out. I think it's impossible to put it out. You don't agree? Now, suppose they do put it out. They come in and they say, sorry, you've got to do this. And by the way, your buddies in France or wherever it is, they've got to do it too. I'm not sure the buddies in France are going to listen.
+So that that second observatory, of course, as soon as they find the signal, you can be sure that they've called their buddies at yet another observatory. This is spreading like wildfire at this point, and I think it's tough to put it out. I think it's impossible to put it out. You don't agree? Now, suppose they do put it out. They come in and they say, sorry, you've got to do this. And by the way, your buddies in France or wherever it is, they got to do it too. I don't know. Not sure the buddies in France are going to listen.
 
 [01:42:03] Art Bell:  
 Well, the French are really obstinate. But when it comes down to matters of mutual high security, they probably could be talked into it.
