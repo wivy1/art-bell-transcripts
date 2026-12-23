@@ -473,7 +473,7 @@ Oh, really?
 Saying, "Oh boy, we got a peeking tom."
 
 [00:24:16] Art Bell:  
-So you believe them?
+So you believe them, right?
 
 [00:24:17] Caller 1 (Marshall):  
 Oh yeah, my you know I would believe them, you know. But the only problem is the window's about twenty foot off the ground.
