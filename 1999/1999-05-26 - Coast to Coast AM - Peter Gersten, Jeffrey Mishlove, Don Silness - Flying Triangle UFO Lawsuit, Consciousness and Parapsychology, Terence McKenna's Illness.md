@@ -1425,7 +1425,7 @@ A lot of people who listen to my program and listen to me and have for years int
 You're really just responding like any intelligent person would. I think you're perfectly willing to entertain a hypothesis and examine the implications of that hypothesis, and weigh and balance evidence for and against it, and look at other competing hypotheses.
 
 [01:52:25] Art Bell:  
-That's right on the nose. East of the Rockies, you're on the air with Dr. Mishlove. Hello.
+You're right on the nose. East of the Rockies, you're on the air with Dr. Mishlove. Hello.
 
 [01:52:30] Caller 3:  
 Hello, Art. Hello, Doc.

@@ -334,7 +334,7 @@ East of the Rockies, you're on the air. Hi.
 Hi. I was wondering—
 
 [00:55:45] Art Bell:  
-You're gonna have to yell at us here. Where are you?
+You're gonna have to yell at us, dear. Where are you?
 
 [00:55:48] Caller 5 (Linda):  
 I'm in Des Moines, Iowa. Des Moines. My name is Linda, but I was wondering, whatever happened to that thing that crashed into the reservoir in Australia?
