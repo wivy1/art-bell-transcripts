@@ -154,13 +154,13 @@ All right, and he said that his grandmother used to tell stories before this kid
 Okay, I see that, and I hear the radio, and they're not going to cooperate with you. I'm sorry. Let that sort of serve as a lesson to all. I know that your buddies Or your friends would like to hear you on the radio, and that's a big deal. Well, if they want to do that, they need to go to a completely different part of the house and listen. It's got to be out of your earshot because, for obvious reasons, for broadcast we delay everything by about six or seven seconds-the time during which you have an opportunity to make a career decision if something is said-and so everything you say comes out of the radio actually six or seven seconds later. And if you have the radio turned up, you're going to hear that, and it is going to confuse you to the point that you're going to lose your train of thought completely, and you're not going to sound coherent. And certainly, you don't want that. West of the Rockies, you're on the air. Hello.
 
 [00:36:45] Caller 6:  
-Hey, how you doing?
+Hey, how are you doing?
 
 [00:36:46] Art Bell:  
 I'm doing fine. Turn your radio off. Yeah.
 
 [00:36:48] Caller 6:  
-Oh, yes, sir. You bet. I'm sorry, I wasn't prepared for you to jump on so quick.
+Oh, yes, sir. You betcha. I'm sorry, I wasn't prepared for you to jump on so quick.
 
 [00:36:52] Art Bell:  
 Well, I don't screen calls. So anyway, what's up?
@@ -208,7 +208,7 @@ Art.
 Yes.
 
 [00:38:17] Caller 7:  
-This is... I'm calling from St. Louis.
+Hi. This is... I'm calling from St. Louis.
 
 [00:38:18] Art Bell:  
 Yes, sir.
