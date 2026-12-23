@@ -1048,13 +1048,13 @@ Hello, Art. This is Bob up in KOMO country, Seattle.
 Hi, Bob.
 
 [01:49:26] Caller 12 (Bob):  
-Hi, I have a question and a suggestion. First, Have you gotten around to having your parts tested for superconductivity themselves?
+Hi, I have a question and a suggestion. Suggestion first. Have you gotten around to having your parts tested for superconductivity themselves?
 
 [01:49:36] Art Bell:  
 Well, that's what- Oh, yes, they're working on that now.
 
 [01:49:39] Caller 12 (Bob):  
-Okay, along the lines of Dr. Hoagland's and, and-
+Okay, because along the lines of Dr. Hoagland's and, and-
 
 [01:49:44] Art Bell:  
 All the, all the arrows, sir, of the research thus far points towards superconductivity. If that helps you, almost every scientist has said-
