@@ -793,7 +793,7 @@ Oh, hi, Scott.
 [01:07:43] Caller 11 (Scott):  
 How you doing?
 
-Love the show.
+Love your show.
 
 [01:07:45] Art Bell:  
 Yes, sir.
