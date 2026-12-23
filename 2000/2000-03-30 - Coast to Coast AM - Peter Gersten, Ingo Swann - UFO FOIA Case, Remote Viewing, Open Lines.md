@@ -314,7 +314,7 @@ Exactly. So if it was doing an and search, which means it had to have all of the
 Sure. If you put Art Bell in, you'll get a million. If you put Art Bell, Slinky, Tokyo, and Amsterdam, you probably won't get a return.
 
 [00:24:21] Keith Rowland:  
-You would not get a single thing. Exactly. And people have done this on the internet. They know what I'm talking about. You put in too much information. You say I want pages that have all of this on it. You'll get little if nothing. Now let's say that they did an or operation, which means they're looking for anything that has any of these words in it. That means they're telling you that they don't have any documents that have the word sound in it, or size, or corner, or red. I think that's just basically an out and out lie.
+You would not get a single thing. Exactly. And people have done this on the internet. They know what I'm talking about. You put in too much information. You say I want pages that have all of this on it. You'll get little if nothing. Now let's say that they did an or operation, which means they're looking for anything that has any of these words in it. That means they're telling you that they don't have any documents that have the word sound in it, or size, or corner, or red. Now, I think that's just basically an out and out lie.
 
 [00:24:52] Art Bell:  
 So in other words, Peter, that's how they screwed you.
@@ -455,7 +455,7 @@ Directing that they do the imaging based on some constitutional or some kind of 
 Wow.
 
 [00:32:36] Peter Gersten:  
-Based on that charter, and the welfare and the information that this brings to benefit humankind, mankind, whatever our species. I think it's that critical that they do that. It's not like we're asking that they send something up there, at a cost of millions of dollars to take photographs. The.
+Based on their charter, and the welfare and the information that this brings to benefit humankind, mankind, whatever our species. I think it's that critical that they do that. It's not like we're asking that they send something up there, at a cost of millions of dollars to take photographs. The.
 
 [00:32:56] Art Bell:  
 Why not just another FOIA request indicating nose, lips, ears, eyes.
@@ -536,7 +536,7 @@ Thank you and good night, my friend.
 Good night, Arthur.
 
 [00:38:39] Art Bell:  
-You listen. Go to my website at `www.artbell.com`. Jump over to the CAUS website and sign up for the daily news flash that will come to you for free. It's quite a deal. I'm Art Bell. This is Coast to Coast AM.
+Listen, go to my website at `www.artbell.com`. Jump over to the CAUS website and sign up for the daily news flash that will come to you for free. It's quite a deal. I'm Art Bell. This is Coast to Coast AM.
 
 [00:39:28] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -1046,7 +1046,7 @@ And were these bureaucrats?
 Oh, they were bureaucrats. They were military people, but you know, there's chains of command everywhere, and people that are putting up money like to get what they think should be done. And but you know, I'm not going to sit around and waste my time just trying to fulfill a mandate like that when it's real to me that it's never going to get anywhere.
 
 [01:21:23] Art Bell:  
-So in other words, put simply, a couple times, few times, you told him just to get screwed.
+So in other words, put simply, a couple times, few times, you told them just to get screwed.
 
 [01:21:27] Ingo Swann:  
 Well, I left SRI about five times.
@@ -2096,7 +2096,7 @@ Is about power.
 That's why I don't know how they can leave you alone.
 
 [02:35:10] Ingo Swann:  
-Well, they're not knocking down my doors. Every once in a while, I get lots of visitors from all over the world, you know, and you know, come to check me out and things, and ask me questions, and I answer them to the best of my ability. So that's not exactly leaving me alone, you know. As you know, you can think that I'm a threat, a danger, but also I'm a resource. I mean, you know, I've aligned all this data and gathered it and so forth.
+Well, they're not knocking down my doors. Every once in a while, I get lots of visitors from all over the world, you know, and you know, they come to check me out and things, and ask me questions, and I answer them to the best of my ability. So that's not exactly leaving me alone, you know. As you know, you can think that I'm a threat, a danger, but also I'm a resource. I mean, you know, I've aligned all this data and gathered it and so forth.
 
 [02:35:41] Art Bell:  
 Well, let's think about this. Take our president, for example, President Clinton.
@@ -2141,7 +2141,7 @@ Have you done a lot of things that you would not and could not talk about?
 Yes.
 
 [02:37:35] Art Bell:  
-You know, I have thought you might have. Listen, what an interview this has been. I have, in my program, I have one hour left, and I can always open the lines and allow people to ask questions, or I can allow you to go to bed and get a little sleep because it's like about five o'clock in the morning back there.
+You know, I thought you might have. Listen, what an interview this has been. I have, in my program, I have one hour left, and I can always open the lines and allow people to ask questions, or I can allow you to go to bed and get a little sleep because it's like about five o'clock in the morning back there.
 
 [02:37:54] Ingo Swann:  
 Yes, sir.
@@ -2291,7 +2291,7 @@ No, I'm not done. No blood immediately around her. Very little of it compared to
 That is very scary. And there's one other factor here that you know about when it comes to police work and about convictions and getting arrests and the information stream you get. You know, nine times out of ten, people convict themselves by what they say or whether they give a statement or there's an informant. There's nothing to do with informants in this. There's no information coming from second or third parties, tips. This is a cold avenue. It's going down a dead end. And why is that? Because there's something that we don't know about that's happening here. And this is really big news.
 
 [02:47:29] Art Bell:  
-I'm with you. I agree completely. That's why we have concentrated on what's going on in Oregon. It's really big news. It has to be really big news when you consider what's been going on. There is no reasonable logical explanation. And occasionally I get faxes from people say, "Oh, it's the Satan worshippers out there doing their thing." Yeah, right. Sure. With all of the perfect surgical cuts, with a lack of blood, with a lack of any, you know, footprints nearby, or any other forensic evidence indicating humans had something to do with it, and quite to the contrary. And oh, by the way, how do you get a cow in a tree? No, it's pretty interesting stuff. East of the Rockies, you're on the air. Hi.
+I'm with you. I agree completely. That's why we have concentrated on what's going on in Oregon. It's really big news. It has to be really big news when you consider what's been going on. There is no reasonable logical explanation. And occasionally I get faxes from people who say, "Oh, it's the Satan worshippers out there doing their thing." Yeah, right. Sure. With all of the perfect surgical cuts, with a lack of blood, with a lack of any, you know, footprints nearby, or any other forensic evidence indicating humans had something to do with it, and quite to the contrary. And oh, by the way, how do you get a cow in a tree? No, it's pretty interesting stuff. East of the Rockies, you're on the air. Hi.
 
 [02:48:24] Caller 3 (Scott):  
 Hi. Hi, Art. How's it going?
@@ -2648,7 +2648,7 @@ Would it interfere with somebody sensitive to the other side?
 Well, would it interfere or would it help? That's what I'm curious about.
 
 [03:01:08] Art Bell:  
-I guess that would depend on how you used it. Thank you very much. It would depend on how you used it. You know, if you listen, Ingo, that's what he was saying all the way through the conversation. That it simply is, and how you use it-ethics, morality, all of that does not really enter into it, which runs in the face of, by the way, what a lot of other remote viewers and sensitives have said. That things done for ill-gotten gains or negative things, like popping the blood vessel, you know, that we've talked about, this sort of thing, simply cannot be done in those realms. But the fact of the matter is, they can. Now that it's really provocative to think about, but I think Ingo's right on the money. First time caller line, you're on the air. Hello.
+I guess that would depend on how you used it. Thank you very much. It would depend on how you used it. You know, if you listen, Ingo, that's what he was saying all the way through the conversation. That it simply is, and how you use it-ethics, morality, all of that does not really enter into it, which runs in the face of, by the way, what a lot of other remote viewers and sensitives have said. That things done for ill-gotten gains or negative things, like popping the blood vessel, you know, that we've talked about, this sort of thing, simply cannot be done in those realms. But the fact of the matter is, they can. Now, that's really provocative to think about, but I think Ingo's right on the money. First time caller line, you're on the air. Hello.
 
 [03:02:09] Caller 6 (Doug):  
 Good morning, Art Bell.
@@ -2669,7 +2669,7 @@ Okay, well, listen, I need to ask you something.
 Yeah.
 
 [03:02:26] Caller 6 (Doug):  
-On this long discussion, y'all had several. I think it's about a year or two ago with Richard C. Hoagland.
+On this long discussion, y'all had several. I think it was about a year or two ago with Richard C. Hoagland.
 
 [03:02:32] Art Bell:  
 Yes.
