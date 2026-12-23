@@ -2824,7 +2824,7 @@ Exactly. Do you know where Pathfinder is landing on Mars in July, Art?
 [03:25:33] Richard C. Hoagland:  
 No, 19.5. Look, I rest my case. It's all over but the shouting. Look, please, folks, go to these Old Navy stores and ask to find out what's going on.
 
-[03:25:46] Art Bell:  
+[03:25:45] Art Bell:  
 Oh, I can't wait to see the results of this one.
 
 [03:25:47] Richard C. Hoagland:  
