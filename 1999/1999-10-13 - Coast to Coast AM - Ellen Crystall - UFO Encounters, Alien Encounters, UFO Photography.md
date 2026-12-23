@@ -2403,7 +2403,10 @@ I'm here in New Orleans.
 New Orleans. All right.
 
 [03:06:09] Caller 8 (Al):  
-My name is Al. Al. How you doing, Helen? Okay, Ellen.
+My name is Al. Al. How you doing, Helen?
+
+[03:06:12] Ellen Crystall:  
+Okay. Ellen.
 
 [03:06:13] Art Bell:  
 Ellen.
@@ -3606,7 +3609,7 @@ I had a question. I was wondering, do you think some of your viewers would be in
 I don't know. What filming?
 
 [04:10:29] Caller 18 (Icos):  
-Well, it's actually the name of the film is going to be the Space Island dot com movie, and what we're doing is we're beginning to film in a town in Idaho called Moscow, Idaho.
+Well, it's actually the name of the film is going to be the Space Island dot com movie, and what we're doing is we're beginning a film in a town in Idaho called Moscow, Idaho.
 
 [04:10:42] Art Bell:  
 Moscow, yes.
@@ -4316,7 +4319,7 @@ Not a chance.
 I think there's enough organizations like Oh, Gun Owners of America, Gun Owners of California, that are just so tired of being, you know, having people just take the rights and freedoms away.
 
 [04:43:20] Art Bell:  
-Well, how do you think that's happening? It's happening because they are the minority, not the majority. Yeah, the significant minority, as a matter of fact. We've been talking tonight about well, for example, Colt. Now, Colt is like the oldest name in guns, probably in the world. Well, maybe not the world, but certainly this country. Colt, and they're going to stop manufacturing an awful lot of what they've been manufacturing. The gun that won the West is going to stop. The .45 caliber automatic, which has been the stable of military men for I don't know how long now. All of that going to stop.
+Well, how do you think that's happening? It's happening because they are the minority, not the majority. Yeah, the significant minority, as a matter of fact. We've been talking tonight about well, for example, Colt. Now, Colt is like the oldest name in guns, probably in the world. Well, maybe not the world, but certainly this country. Colt, and they're going to stop manufacturing an awful lot of what they've been manufacturing. The gun that won the West is going to stop. The .45 caliber automatic, which has been the stable of military men for I don't know how long now. All of that is going to stop.
 
 [04:44:01] Caller 25 (John):  
 Well, it just seems like a heck of a shame that people want to give up this fight because I think there's still a chance of winning it. But maybe I'm just a little Don Quixote.
