@@ -1331,7 +1331,7 @@ I've got a lot of people that would like to chat with you.
 All right.
 
 [01:26:45] Art Bell:  
-And I suppose they have questions or comments for you, but you've opened up about 10,000 miles of intriguing territory to talk about. Really. So obviously they've got questions. First-time caller line, you're on the air with Rob Riggs. Hi.
+And I suppose they have questions or comments for you, but you've opened up about 10,000 miles of intriguing territory to talk about here. So obviously they've got questions. First-time caller line, you're on the air with Rob Riggs. Hi.
 
 [01:26:59] Caller 1:  
 Hello. Good evening.
