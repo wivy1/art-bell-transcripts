@@ -502,7 +502,7 @@ Thanks, Art.
 Take care. Don't run for office. So China, but that's a pretty good prediction, actually. When you think about it, China probably is going to make some moves to begin consolidating a number of territories, not just the Spratlys, and boy, we've had a lot of trouble over that, but never know. Could be the year for Taiwan. Maybe they'd be satisfied with that, and even at that, we'd probably get involved with that. We said we would, right? Wild card line. You are on the air. Good morning.
 
 [00:49:25] Caller 8:  
-Yeah, you just took my prediction almost. I'm going to go ahead.
+Yeah, he just took my prediction almost. I'm going to go ahead.
 
 [00:49:29] Art Bell:  
 That man took your prediction?
@@ -2071,7 +2071,7 @@ Yeah.
 Now, I get a hero's welcome.
 
 [02:13:07] Art Bell:  
-Now, you're in demand now, right?
+Yeah, you're in demand now, right?
 
 [02:13:09] Caller 30:  
 They dust off the seat; they're ready for me. So it's been very very nice in that aspect. But a lot more people are going to start traveling a lot more. And another problem you're going to see is at the security checkpoints. You're

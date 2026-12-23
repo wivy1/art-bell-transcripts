@@ -1229,7 +1229,7 @@ Yeah. Who have you had in your life around you? Who's been pulling them? Pulling
 Well, as you walk down the street, and as you observe people in mass at lectures or whatever, how many of those people, generally percentage wise, have bright, happy little auras versus those who are obviously troubled in some way?
 
 [01:23:56] James Van Praagh:  
-You know, it runs a gamut, depending on the development of that person, their awareness. I have seen, oh gosh, I have seen, mostly in spiritual groups. Believe it or not, in many churches when I've been there, I've seen some wonderful, wonderful energetic people, beautiful colored auras. Their energy is very strong and solid. The aura itself, the shape of the aura is well oval, if you will. There aren't many tears, many leaks. But I've also run into that, too, in groups where I've seen people like that. The majority of people out there seem to be living other people's lives, and that's the worst part.
+You know, it runs a gamut, depending on the development of that person, their awareness. I have seen, oh gosh, I have seen, mostly in spiritual groups. Believe it or not, in many churches when I've been there, I've seen some wonderful, wonderful energetic people, beautiful colored auras. Their energy is very strong and solid. The aura itself, the shape of the aura is well oval, if you will. There aren't many tears, many leaks. But I've also run into a few in groups where I've seen people like that. The majority of people out there seem to be living other people's lives, and that's the worst part.
 
 [01:24:30] Art Bell:  
 Well, I would imagine that deep faith would do that for you, wouldn't it?

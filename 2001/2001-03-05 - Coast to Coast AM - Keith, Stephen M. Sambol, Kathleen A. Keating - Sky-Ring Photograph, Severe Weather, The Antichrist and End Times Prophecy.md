@@ -1919,7 +1919,7 @@ People are going nuts with your website down.
 I know it. They're doing everything they can. They I think 300,000 people hit it at once, literally. That's-
 
 [01:54:28] Art Bell:  
-Yes, I know. I understand, Kathleen. We have a very, very large pipe, a hundred megabit pipe, if you can believe that, for our website. But every other guest website we put up crashes because of the immediate load that slammed into it. So people will be able to get in there in the next few days. But during the program tonight, folks, you may not make it. Let's face facts. But up there is the name of the Antichrist and the organization that is forwarding the Antichrist, according to Kathleen. All right.
+Yes. No, I understand, Kathleen. We have a very, very large pipe, a hundred megabit pipe, if you can believe that, for our website. But every other guest website we put up crashes because of the immediate load that slammed into it. So people will be able to get in there in the next few days. But during the program tonight, folks, you may not make it. Let's face facts. But up there is the name of the Antichrist and the organization that is forwarding the Antichrist, according to Kathleen. All right.
 
 [01:54:57] Kathleen A. Keating:  
 And according to Father Martin, and 500 visionaries who don't talk to one another have come to the same conclusion.
@@ -2588,7 +2588,7 @@ And Kathleen, hi. Hi. I have a question about: Have you ever read the book *The 
 No.
 
 [02:22:57] Caller 10:  
-Okay. Well, it goes along with what you were discussing earlier about how people who think they see Christ and they don't-that's basically what the book's about. Where Satan appears to these people, and it's such a beautiful thing. They, the person that's confronting them, they think it's Jesus.
+Okay. Well, it goes along with what you're discussing earlier about how people who think they see Christ and they don't-that's basically what the book's about. Where Satan appears to these people, and it's such a beautiful thing. They, the person that's confronting them, they think it's Jesus.
 
 [02:23:14] Kathleen A. Keating:  
 Well, he appears as the angel of light, doesn't he?

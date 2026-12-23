@@ -197,7 +197,7 @@ I don't know, Sean. I think this fellow's a Darwin Award candidate from Mexico. 
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:23:04] Art Bell:  
-Can we know the future? Well, yes, I think we can. I too had a caller on the show that predicted a big earthquake in Seattle. It's what Sean David Morton does, and I don't know. After you've had enough examples of people doing what Sean David Morton does, what that lady did, and what a lot of other people did with regard to Seattle, you've got to, I guess, close your eyes and consider that yes, it might be possible people can predict. That sax is so good for my soul; it helps my flu go away. Sean David Morton. I'll be right back.
+Can we know the future? Well, yes, I think we can. I too had a caller on the show that predicted a big earthquake in Seattle. It's what Sean David Morton does, and I don't know. After you've had enough examples of people doing what Sean David Morton does, what that lady did, and what a lot of other people did with regard to Seattle, you've got to, I guess, close your eyes and consider that yes, it might be possible people can predict. That sax is so good for my soul; it helps my flu go away. Sean David Morton will be right back.
 
 [00:23:47] Art Bell:  
 All right, back to Sean David Morton, who's in New York City right now. Sean, you're back on the air again.
