@@ -205,7 +205,7 @@ But it was a very minor accident. It dented the machine.
 Well, there aren't many aircraft companies that can make such a claim.
 
 [00:14:17] Paul Moller:  
-Yes, we've been - well, we've been very cautious, of course. I, you know, I'm concerned about my longevity too. So I'm obviously going to be as cautious as possible. But I've also had, I would say, some very good people working for me, and I owe them a great deal because all they had to do was make a mistake in the electronics or the mechanics, and I wouldn't be talking to you in this time.
+Yes, we've been - well, we've been very cautious, of course. I, you know, I'm concerned about my longevity too. So I'm obviously going to be as cautious as possible. But I've also had, I would say, some very good people working for me, and I owe them a great deal because all they had to do was make a mistake in the electronics or the mechanics, and I wouldn't be talking to you at this time.
 
 [00:14:37] Art Bell:  
 Well, I understand. It'll do about 5 miles per liter of gas. Is that right?
@@ -316,7 +316,7 @@ No, for the vehicle.
 The vehicle itself. Now that's something I've been hearing about. Even light planes-they're now putting parachutes in.
 
 [00:20:57] Paul Moller:  
-There is one light plane that's being certified right now by the FAA, that carries a parachute, and it's the - I think it's kind of amusing because it turns out that they've got enormous backlog, and apparently it's wives that now let their husbands buy the airplane because it's got the parachute. It just makes a lot more -
+There is one light plane that's being certified right now by the FAA, that carries a parachute, and it's the - I think it's kind of amusing because it turns out that they've got an enormous backlog, and apparently it's wives that now let their husbands buy the airplane because it's got the parachute. It just makes a lot more -
 
 [00:21:13] Art Bell:  
 Why didn't somebody, doctor, do that a long time ago? I mean, it makes so much sense. A light plane, light planes, you hear about crashing all the time.
@@ -1456,7 +1456,7 @@ Yeah, they could call my number in Davis, which is Moller International at area 
 What videotapes are available?
 
 [01:23:19] Paul Moller:  
-Well, we have - what we've done, we have a videotape of a number of very well-done programs. The Smithsonian Institute did a series called the Invention Series, and they had a segment on the Skycar, which is very professionally done. There's a company in Europe, again, affiliate of Discovery, that did Extreme Machines, that was shown on the Learning Channel and other programs, which we include, and then we also include the piece that Peter Jennings did called The Cutting Edge Technology on Primetime News. So it's about a, I guess, about a total of a half an hour that shows many of the aircraft flying, because of course, in each one of these segments, they take pieces of some of the history of the aircraft.
+Well, we have - what we've done, we have a videotape of a number of very well-done programs. The Smithsonian Institute did a series called the Invention Series, and they had a segment on the Skycar, which is very professionally done. There's a company in Europe, again, an affiliate of Discovery, that did Extreme Machines, that was shown on the Learning Channel and other programs, which we include, and then we also include the piece that Peter Jennings did called The Cutting Edge Technology on Primetime News. So it's about a, I guess, about a total of a half an hour that shows many of the aircraft flying, because of course, in each one of these segments, they take pieces of some of the history of the aircraft.
 
 [01:24:02] Art Bell:  
 Now, I've heard that people can lay down money. How much money to reserve on?
