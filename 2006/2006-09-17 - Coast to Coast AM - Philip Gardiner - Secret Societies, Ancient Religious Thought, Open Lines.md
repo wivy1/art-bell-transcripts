@@ -670,7 +670,7 @@ Well, exactly. You know, Gopi Krishna, you've obviously heard of Gopi Krishna. H
 Okay, that would make sense, actually. Actually, that would make sense.
 
 [01:19:01] Philip Gardiner:  
-Yeah, exactly, and that's the beauty of it because now we have a new explanation. That's what's in the book is the explanation that it could possibly be here, quantum entanglement, and that's incredible because that means these theoretical other dimensions that they speak about in the quantum world. You know, especially people like James Gardner, who says that, for instance, he says that intelligence is actually programming the structure of evolution, and has done from the start, and that that structure is sending the message back like DNA into itself, so it's kind of evolving itself all the time. These are scientists that this is a peer-reviewed guy who is saying things like this. And quantum entanglement is where our particles entangle with other particles.
+Yeah, exactly, and that's the beauty of it because now we have a new explanation, and that's what's in the book is the explanation that it could possibly be here, quantum entanglement, and that's incredible because that means these theoretical other dimensions that they speak about in the quantum world. You know, especially people like James Gardner, who says that, for instance, he says that intelligence is actually programming the structure of evolution, and has done from the start, and that that structure is sending the message back like DNA into itself, so it's kind of evolving itself all the time. These are scientists that this is a peer-reviewed guy who is saying things like this. And quantum entanglement is where our particles entangle with other particles.
 
 [01:19:46] Art Bell:  
 That's right.
