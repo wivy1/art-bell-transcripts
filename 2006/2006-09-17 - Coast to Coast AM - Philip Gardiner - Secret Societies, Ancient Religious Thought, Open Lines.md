@@ -316,7 +316,7 @@ Philip Gardiner, I would like to welcome you, my friend, to the program.
 Thank you for having me, the mighty Art Bell.
 
 [00:42:03] Art Bell:  
-Ah, it's just absolutely great having you on. You know, from one side of the world to the other. Where are you located, Philip?
+Ah, it's just absolutely great having you on, you know, from one side of the world to the other. Where are you located, Philip?
 
 [00:42:08] Philip Gardiner:  
 I'm actually right now. I'm in California.
@@ -945,10 +945,10 @@ All right. Good night, Philip.
 [01:39:17] Philip Gardiner:  
 Bye-bye.
 
-[01:39:18] Art Bell:  
+[01:39:18] Philip Gardiner:  
 Very best to you as well.
 
-[01:39:19] Philip Gardiner:  
+[01:39:19] Art Bell:  
 All right.
 
 [01:39:19] Art Bell:  
@@ -1636,4 +1636,4 @@ Yeah, you would think so.
 So what the hell do we do? What do we do here in a situation like this where everybody thinks?
 
 [02:37:11] Art Bell:  
-I think what you do is exactly what you're doing. You go to a specialist, and if that doesn't satisfy you, then you probably travel to the United States and you find a doctor who has dealt with this disease and knows something about it. Beyond that, I'm afraid I can't help you, particularly because we're out of time. But the open lines, really have been a blast. Listen, I'm `artbell@aol.com` or I'm `artbell@mindspring.com`. I would love to hear from any and all of you. In fact, I depend on you for many of the stories that I use here on the air. So if you have an opportunity to fire me an email, again, I'm Art Bell, A R T B E L L at `mindspring.com`. With that, it has been a terrific weekend. Thank you all, and from Manila in the Philippines, other side of the world. Good night.
+I think what you do is exactly what you're doing. You go to a specialist, and if that doesn't satisfy you, then you probably travel to the United States and you find a doctor who has dealt with this disease and knows something about it. Beyond that, I'm afraid I can't help you, particularly because we're out of time. But the open lines, really have been a blast. Listen, I'm `artbell@aol.com` or I'm `artbell@mindspring.com`. I would love to hear from any and all of you. In fact, I depend on you for many of the stories that I use here on the air. So if you have an opportunity to fire me an email, again, I'm Art Bell, A R T B E L L at `mindspring.com`. With that, it has been a terrific weekend. Thank you all. And from Manila in the Philippines, other side of the world, good night.

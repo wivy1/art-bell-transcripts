@@ -272,7 +272,7 @@ And so obviously there is existential value in struggle, as you know, Jean-Paul 
 Well, of course, but the back of your the back of the back of your book, Moira, seems to suggest that mankind can still avert with the proper kind of karmic transmission what is to come. And you are now suggesting that may not be the case.
 
 [00:32:06] Moira Timms:  
-No, I could expound on that a little more. I would just say that there are certain things that are cyclical, and they're in the scheme of things, and the intensity really depends on how well we deal with the crisis. So I think that when I speak about 1953 as like a certain karma being set, I think there's no chance to avert the whole thing at that point. But actions and expectations certainly influence outcomes. So anything we do between that, anything we have done since that point, and what we continue to do between now and say the year 2000 or 2012, when this cycle is predicted to end, that will lessen or aggravate, you know, the final outcome.
+No, I could expound on that a little more. I would just say that there are certain things that are cyclical, and they're in the scheme of things, and the intensity really depends on how well we deal with the crisis. So I think that when I think about 1953 as like a certain karma being set, I think there's no chance to avert the whole thing at that point. But actions and expectations certainly influence outcomes. So anything we do between that, anything we have done since that point, and what we continue to do between now and say the year 2000 or 2012, when this cycle is predicted to end, that will lessen or aggravate, you know, the final outcome.
 
 [00:32:52] Art Bell:  
 I see. All right, hold on a moment, Moira. We'll be right back to you. I don't know. To me, I the the line I've used again and again is mankind's little red light has come on, the one that says point of no return. In a moment, more of Moira Timms. How many?
@@ -575,7 +575,7 @@ This is our problem, but there's a way through it. I'm just saying there's a way
 All right, Moira, I think you're selling some people short. I think you're underestimating their ability to assimilate information without panicking or quickening the quickening, but simply observing it. I am able to observe it, for example, without tearing my hair out. I simply watch the news, whether it's social, economic, political. I watch all of these arenas every single day. It's my job, and I nevertheless manage to stay centered. So, in a way, it kind of sells people short a little bit to suggest because they hear factual news about an eight-point earthquake, they're going to go off the deep end. I don't think so.
 
 [01:04:35] Moira Timms:  
-Well, I really am not implying that so much as just saying that this is what takes up space as the news. The real good news is probably less tangible, and so it doesn't get reported. And so
+Well, I really am not implying that so much as just saying that this is what takes up space as the news. The real good news is totally less tangible, and so it doesn't get reported. And so
 
 [01:04:48] Art Bell:  
 That's true.

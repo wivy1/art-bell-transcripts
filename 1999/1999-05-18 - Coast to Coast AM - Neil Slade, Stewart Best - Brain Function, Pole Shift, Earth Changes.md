@@ -58,7 +58,7 @@ Weather modification that seemed to work out.
 Yeah, they scared the hell out of me.
 
 [00:10:02] Neil Slade:  
-By the way, I want to mention people on this- actually, you know, it's hard to believe this chicken story, but people go to my website; they can see an actual photograph of Mike the Wonder Chicken.
+By the way, I want to mention people on this- actually, you know, it's hard to believe this chicken story, but if people go to my website; they can see an actual photograph of Mike the Wonder Chicken.
 
 [00:10:12] Art Bell:  
 How- now, now, now. Let's come back down to ground for a second here, Neil. How? Pardon me, but how could anything survive, particularly long term? We've all heard stories of, you know, the chicken gets the head cut off and it goes running around the barnyard for a few minutes and then it's dead, right?
@@ -391,7 +391,7 @@ And that's also where all the paranormal abilities seem to generate is in these 
 And it is your firm contention that it is possible to, in effect, click a switch, turn on the amygdala. Is it?
 
 [00:26:24] Neil Slade:  
-Yes, well, right.
+Yes, you're all right.
 
 [00:26:25] Art Bell:  
 I'm getting better.
@@ -1402,7 +1402,7 @@ Will it precede the events that we've just been talking about with regard to the
 It- well, there's two ways of looking at that. I believe that right now we are under judgment, and as the world gets more materialistic and more and more evil, even though it professes itself to be good, we enter into World War III. And as you were talking about, this could well be the preliminaries of that war.
 
 [01:33:28] Art Bell:  
-Now it's where the other ones began.
+That's where the other ones began.
 
 [01:33:31] Stewart Best:  
 Yes, exactly. And as we progress into World War III, major destruction comes, and then I believe phase one of the major shifts in the Earth will begin to take place. And then there's going to be a calm period, a little bit of a calm period, in which the actual new world order will rise up. In other words, this is just a preliminary. The new world order, as far as we can figure out prophetically and from everything we can read politically and everything, is actually designed to fail, as we are seeing it today.
@@ -1675,7 +1675,7 @@ This was- who told- A pilot?
 This guy was a pilot, and he had been a lieutenant commander in the Navy, and he flew the heavy aircraft. And I don't know exactly how he got involved in that particular instance, but he swore to me that it was the truth, and I have no reason to doubt him.
 
 [01:52:38] Art Bell:  
-Well, now I got a story for you, this is going to wind right back into what we're talking about. This occurred, I'm going to say a month and a half ago. I got several faxes from pilots flying, uh, cargo routes to Minneapolis-St. Paul. Who, yeah, this is tough stuff, Stewart. But the pilot and first officer both reported the fact that they were suddenly disoriented. They had the- there was a Northern Lights display going on, unlike one they've ever seen. You know, normally you see a shimmering. I lived in Alaska. I've seen it plenty of times.
+Well, now I've got a story for you, this is going to wind right back into what we're talking about. This occurred, I'm going to say a month and a half ago. I got several faxes from pilots flying, uh, cargo routes to Minneapolis-St. Paul. Who, yeah, this is tough stuff, Stewart. But the pilot and first officer both reported the fact that they were suddenly disoriented. They had the- there was a Northern Lights display going on, unlike one they've ever seen. You know, normally you see a shimmering. I lived in Alaska. I've seen it plenty of times.
 
 [01:53:23] Stewart Best:  
 Yes, we had one here not very long ago.
@@ -2626,7 +2626,7 @@ Well, this is hard to explain, but the way I look at it, you have- let's say you
 They're not true prophets, right?
 
 [02:47:47] Stewart Best:  
-Right. They have to be 100% accurate, and so prophecy from the scriptures is not prediction. It's historical fact.
+That's right. They have to be 100% accurate, and so prophecy from the scriptures is not prediction. It's historical fact.
 
 [02:47:57] Art Bell:  
 All right. Well, then what do we have when we have people like Gordon-Michael Scallion, and people of his stature who are incredible prophets or seers or whatever you want to call them, but they're not right 100% of the time? Then what are they? There's something more than-
@@ -2836,7 +2836,7 @@ Yes.
 All right, sir. Thank you very much for the call. Listen, let me read this email. Water flowing from the rock, a sign of redemption. One of the most exciting events over the last few days has been the news of the water flowing from the holy rock of Abraham and Isaac on the Temple Mount, which was in the midst of the First and Second Temples, according to what we now know. The water is definitely flowing from under the rock. The Arabs on the Temple Mount deny this and have tried to stop the flow by many means, and just have not succeeded. What we now know is that they're trying to bring in special pumps to stop the flow. In any case, the water continues to flow. Nothing can stop it. The special news has caused a lot of excitement in Israel. Since the destruction of the Second Temple, the Jewish people have been in anticipation of this event with great desire and prayers, because we always knew this would be one of the signs of the last days and the redemption of Israel and the Third Temple. I'll be son of a gun if that isn't what I've got in email here.
 
 [02:59:46] Stewart Best:  
-Yeah, we had heard that. That's been around for about a week. We hadn't put it out on our global reports because we weren't able to confirm it. We'll have to check that out and see if that's actually- if it is true, that is a fulfillment, or a partial, or a beginning fulfillment of a river that's actually going to flow from there.
+Yeah, we have heard that. That's been around for about a week. We hadn't put it out on our global reports because we weren't able to confirm it. We'll have to check that out and see if that's actually true. If it is true, that is a fulfillment, or a partial, or a beginning fulfillment of a river that's actually going to flow from there.
 
 [03:00:07] Art Bell:  
 Boy, that would be something. West of the Rockies, you're on the air. Hi.
@@ -3090,7 +3090,7 @@ Right.
 And it's a tradition. It's a traditional system. You do have your renegades, and thank God for the renegades, because they're the pioneers who probably have more truth about what's going on. You do have the scientists that believe in cataclysm, you know.
 
 [03:17:49] Caller 14 (John):  
-Well, there's been- I can't pinpoint it, but there's been some studies that I read about that talked about, you know, the rapid evolution thing, that a lot of that takes place
+Well, there's been- I can't pinpoint it, but there's been some studies that I had read about that talked about, you know, the rapid evolution thing, that a lot of that takes place
 
 [03:18:02] Art Bell:  
 Out of-
@@ -3141,7 +3141,7 @@ Take care. I've always thought the two could go hand in hand. East of the Rockie
 Yeah, yeah. Since the term is Earth science, one caller mentioned Mr.- well, that says he had on. Let's look at the oceans as a lens that may be heating the Earth. This is kind of an interesting concept. I'd like to be finding somebody that might- this is my own personal theory that you know the ocean could work as a lens to heat the core of the earth. Now somebody might say, well, the oceans are cold inside there, but a lens stays cold, but yet you can light a cigarette if you light it. Now, you want- I'm a little into astrogeology and volcanology and all that, and why there is a Ring of Fire, and this subject becomes rather interesting. The- to Michio Kaku, he might- I'd like to get some earth scientists interested in this theory of mine. What do you think about that, Art? And I'd like to know what your guest thinks about it too, because I think this could be, you know, kind of profound. There might be mountains in there. You might have scratches in the lens, but you still light a cigarette. The focal end is still in the center of the earth, and as the sun reacts on this, of course the earth is going to heat.
 
 [03:20:06] Art Bell:  
-Well, you're talking about the theory of global warming, sir. Is what you're talking about the lens effect produced by additional things in our atmosphere? What you're talking about, I don't think it's just your theory. It's a lot of people's theory. Listen, we are running out of time, Stewart. I want you to be able to- We have a link to your website on our website now. I should have had that up much earlier. I should have asked you. Everybody has a website. I just forgot to ask. Would you give out your email address for people who want to contact you, please?
+Well, you're talking about the theory of global warming, sir. Is what you're talking about the lens effect produced by additional things in our atmosphere? That's what you're talking about. I don't think it's just your theory. It's a lot of people's theory. Listen, we are running out of time, Stewart. I want you to be able to- We have a link to your website on our website now. I should have had that up much earlier. I should have asked you. Everybody has a website. I just forgot to ask. Would you give out your email address for people who want to contact you, please?
 
 [03:20:39] Stewart Best:  
 Yes, it's enigma at truinsight, and you drop the E. It's T-R-U insight dot com.
