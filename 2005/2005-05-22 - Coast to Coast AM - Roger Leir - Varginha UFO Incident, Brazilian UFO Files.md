@@ -1174,7 +1174,7 @@ That's correct. It was cordoned off by military personnel and restricted, and no
 Uh huh. Ah, this is just an astounding story, isn't it?
 
 [01:42:02] Roger Leir:  
-Oh, it is, in all aspects. And you know, writing the book, which took me quite some time, and discussing it, even in the time that we have on the air, we're only highlighting a few of the features of the case. So, you know, someone is interested, and I certainly can't see why they wouldn't be. They've got to get a book and you know read what's in there because I've got almost the latest information.
+Oh, it is, in all aspects. And you know, writing the book, which took me quite some time, and discussing it, even in the time that we have on the air, we're only highlighting a few of the features of the case. So, you know, if someone is interested, and I certainly can't see why they wouldn't be. They've got to get a book and you know read what's in there because I've got almost the latest information.
 
 [01:42:30] Art Bell:  
 Let me pull all the way back to the crashing vehicle with the piece missing and smoke. Do you think, Doctor, that it's worth speculating that the United States shot this thing, shot at this thing, and that NORAD damn well knew where it was going to come down because they were tracking it after we did whatever we did?
@@ -1915,7 +1915,7 @@ This is Karen from Sacramento.
 Karen, you're going to have to yell at us. You're not too loud. Go ahead.
 
 [02:42:53] Caller 13 (Karen):  
-I'm sorry. That better?
+I'm sorry. Is that better?
 
 [02:42:55] Art Bell:  
 Better.
