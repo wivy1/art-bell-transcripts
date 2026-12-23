@@ -1487,10 +1487,10 @@ So twelve and eleven are connected. It turns out that if you were standing at th
 Yes.
 
 [01:44:59] Richard C. Hoagland:  
-In darkness. The only thing that's at the twelve site is Little Surveyor Three. Remember Surveyor Three? I
+In darkness. The only thing that's at the twelve site is Little Surveyor Three. Remember Surveyor Three?
 
 [01:45:07] Art Bell:  
-Do.
+I do.
 
 [01:45:07] Richard C. Hoagland:  
 The unmanned spacecraft we landed in 1967, right after Farouk El-Baz comes on board NASA.
