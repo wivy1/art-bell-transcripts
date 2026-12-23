@@ -596,7 +596,7 @@ That would - yes. Well, this is Art Bell.
 Oh, this is Art Bell?
 
 [00:34:05] Art Bell:  
-Yes, in Coast to Coast AM. Would you like to make a prediction?
+Yes, and Coast to Coast AM. Would you like to make a prediction?
 
 [00:34:09] Caller 11:  
 Yes, I would, Art.
