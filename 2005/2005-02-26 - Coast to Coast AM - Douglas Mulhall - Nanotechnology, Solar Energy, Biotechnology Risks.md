@@ -34,7 +34,7 @@ You can really tell she loves you.
 Well, we've been very much in love. We're soulmates. Been married well over a decade now, and it's going well.
 
 [00:14:52] Caller 1:  
-Well, my 82-year-old mother watched the show, and of course, she's seen things that she had never seen before, and of course she asked me. She says, "Was that trick photography?" And I said, "No, mother. That's was very good pictures." But the only thing I saw wrong with it, and I've been studying this stuff ever since I, you know, I was a little kid.
+Well, my 82-year-old mother watched the show, and of course, she's seen things that she had never seen before, and of course she asked me. She says, "Was that trick photography?" And I said, "No, mother. That was very good pictures." But the only thing I saw wrong with it, and I've been studying this stuff ever since I, you know, I was a little kid.
 
 [00:15:12] Art Bell:  
 See, that qualifies you though as somebody very much in the know.
