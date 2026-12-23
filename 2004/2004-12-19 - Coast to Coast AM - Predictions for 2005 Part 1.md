@@ -83,7 +83,7 @@ Well, Art, it's great talking to you.
 Appreciate the call, sir, and have a good morning. All right. Number one then is recorded as 100,000 more troops to Iraq. God, that could come true. That really could come true. And he said to guard the borders. Maybe. I mean, I don't know how much stability and security the Iraqi government is going to have, and how soon they're going to have it. But what have they got on their borders? Well, for one thing, Iran. And vacuums tend to be filled by power. And Iran is a power that would just love to fill up Iraq, and so we might end up guarding their borders. And that could - that's an eerie "could be true" prediction. Wildcard line, you're on the air. Welcome.
 
 [00:12:02] Caller 2 (Casey):  
-Hello, Art. I'd like to make a prediction, and my prediction coming out of Tennessee.
+Hello, Art. I'd like to make a prediction, and my prediction coming out from Tennessee.
 
 [00:12:07] Art Bell:  
 All right, hold on. What is your first name, please?
@@ -3128,7 +3128,7 @@ Absolutely, absolutely. But I think that this is probably going to be the year t
 Got it.
 
 [02:40:07] Caller 55 (Nick):  
-Thanks a lot, Art.
+Thank you very much.
 
 [02:40:08] Art Bell:  
 Thank you very much for the call. He certainly has defied all predictions, not just on this program, but around the world. And frail though he may be, he somehow, through I don't know, some sheer incredible willpower, remains. West of the Rockies, you're on the air. Hi.
