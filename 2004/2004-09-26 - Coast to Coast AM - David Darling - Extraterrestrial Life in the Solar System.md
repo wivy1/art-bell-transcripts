@@ -763,7 +763,7 @@ Okay.
 David, you are and have been an astronomer. Obviously, pretty impeccable credentials. For how long?
 
 [00:46:55] David Darling:  
-Well, I qualified in astronomy back in the 70s and did some research. And for the past almost 30 years now, I've been actually writing on astronomy, so combining the two of freelance writer and working astronomy itself.
+Well, I qualified in astronomy back in the 70s and did some research. And for the past almost 30 years now, I've been actually writing on astronomy, so combining the two of a freelance writer and working astronomy itself.
 
 [00:47:12] Art Bell:  
 When you say working astronomy, you mean behind a telescope, right?
@@ -2018,7 +2018,7 @@ Huh?
 He better not tell that story at JPL.
 
 [02:21:23] David Darling:  
-No, but you know that that's right. Well, he's you know the guy I was telling you about got out, but yeah, he's yeah he wouldn't be able to talk in the lunchroom even with his fellow workers on something.
+No, but you know that that's right. Well, he's you know the guy I was telling you about got out, but yeah, he's yeah he wouldn't be able to talk in the lunchroom even with his fellow workers on something like that.
 
 [02:21:36] Art Bell:  
 That's quite right. East of the Rockies. You're on the air with Professor Darling. Hello.
