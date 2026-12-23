@@ -2276,4 +2276,4 @@ All right, listen, you're not going to believe this. Wait, we're out of time. Oh
 Let me shoot in quickly. It was a pleasure.
 
 [02:19:33] Art Bell:  
-It's really been a pleasure. Confessions of a Dangerous Mind, the book, the movie. It's all right there. Everybody, go check it out, Chuck. Thank you so much.
+It's really been a pleasure. Confessions of a Dangerous Mind, the book, the movie. It's all right there. Everybody, go check it out. Chuck, thank you so much.

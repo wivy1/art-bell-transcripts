@@ -3199,7 +3199,7 @@ Possibly true.
 Possibly true, but I got a great cat story.
 
 [02:05:48] Art Bell:  
-Well, unfortunately, you were just on the jury, so you'll have to get back through. First time caller line, you're on the air, on the jury. Truth or trash?
+Well, unfortunately, you were just on a jury, so you'll have to get back through. First time caller line, you're on the air, on the jury. Truth or trash?
 
 [02:05:55] Caller 73:  
 I think the first part is true, but I think the last part is trash.
