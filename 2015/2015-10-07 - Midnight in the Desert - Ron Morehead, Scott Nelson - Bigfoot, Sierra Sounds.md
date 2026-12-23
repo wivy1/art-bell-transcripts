@@ -97,7 +97,7 @@ They came in just close to it, and that's how you got those real clear recording
 Okay, that makes all sense in the world. And for many years, you suffered in having these sounds, but not having a clue what they meant, right?
 
 [00:15:27] Ron Morehead:  
-Correct. Didn't know what they meant. We thought between ourselves that they were communicating with each other, and later on, communicating, trying to communicate with us.
+Correct. Didn't know what they meant. We thought between ourselves that they were communicating with each other, and later on, communicating and trying to communicate with us.
 
 [00:15:36] Art Bell:  
 Okay.
@@ -422,7 +422,7 @@ All right, well I'm going to play this number one again, and Scott, we should be
 Sure.
 
 [00:41:17] Art Bell:  
-Possibly in a minor dispute. So I'll put it that way. Okay, here we go.
+Possibly in a minor dispute. I guess I'll put it that way. Okay, here we go.
 
 [00:42:32] Warren Johnson (recording):  
 That's not nice.
@@ -1342,7 +1342,7 @@ The clock strikes twelve, and Midnight in the Desert is pounding packets your wa
 All right, again, we have two guests with us tonight: Ron Morehead, a researcher for a very long time now, forty plus years, and Scott Nelson, who is a crypto linguist with thirty five years' experience. And we're talking Bigfoot. Boy, have we been talking Bigfoot! So, gentlemen, welcome back. I want to play that number one again because it's so impressive. I would take it that because you played it first, you probably brought it to me because it's one of your better, or even best samples. Would that be fair?
 
 [01:48:16] Ron Morehead:  
-I wouldn't say it's the best. It's just was one of many of the same type vocalizations that we had at the beginning. '71, '72, most all of them sounded kind of like that, just big confrontational. And you heard the whistle later on, and that was less. That was the interaction, and that was in '72.
+I wouldn't say it's the best. It's just was one of many of the same type vocalizations that we had at the beginning. '71, '72, most all of them sounded kind of like that, just big confrontational. And you heard the whistle later on, and that was less, and that was the interaction, and that was in '72.
 
 [01:48:38] Art Bell:  
 Well, let me rephrase. The best I've heard tonight. How about that?
@@ -2168,7 +2168,7 @@ Well,
 Okay. I want to give a shout out to Art Bell Time Travelers first of all, and they took my question, so I've been trying to think of something to ask, and I guess a good question would be does he does your guest go to the same place all the time, or does he have different places that he goes to to find these? Is he just like tracking one specific family, or is does he just you know where does he go?
 
 [02:35:07] Ron Morehead:  
-I mainly go to the Sierra Camp. That's where I like to go because I know I think they know me up there. I have been all over though. I've explored and been invited to all kinds of places. And here in the Olympics, where I am now, it seems like a real hot spot. There's a lot going on here, and can't wait. I haven't been here that long since last February. But no, I go. I've been to Peru. I've been to Russia. Been in Siberia. Been into Nepal, researching the enigmas. And basically, they weren't so much enigmas over there, just sightings and trying to find out more about them. How it might relate to Bigfoot over here, if there's a commonality in the species.
+I mainly go to the Sierra Camp. That's where I like to go because I know I think they know me up there. I have been all over though. I've explored and been invited to all kinds of places. And here in the Olympics, where I am now, it seems like a real hot spot. There's a lot going on here, and can't wait. I haven't been here that long since last February. But no, I go. I've been to Peru. I've been to Russia. I've been in Siberia. Been into Nepal, researching the enigmas. And basically, they weren't so much enigmas over there, just sightings and trying to find out more about them. How it might relate to Bigfoot over here, if there's a commonality in the species.
 
 [02:35:50] Caller 15 (Millie):  
 Right, right. Do you spend the night there? Do you like camp out, have tents?
