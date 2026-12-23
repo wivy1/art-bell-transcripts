@@ -45,7 +45,7 @@ Yes.
 The first, second, and the third was on a Sunday night, and I was going to leave there the next morning.
 
 [00:32:39] Art Bell:  
-Not Shoshone, Nevada, folks.
+That's Shoshone, Nevada, folks.
 
 [00:32:41] Caller 1 (Rose):  
 Right.
@@ -321,7 +321,7 @@ I don't know. That's a good question. I should give Gordon a call and arrange so
 Yeah, I haven't heard you talk to him. It's been a long time.
 
 [00:45:38] Art Bell:  
-No, it's been a while. And I would be glad to give Gordon a call. We get in touch with him. Have him back on the air. Have him back.
+No, it's been a while. And I would be glad to give Gordon a call or get in touch with him. Have him back on the air. Have him back.
 
 [00:45:45] Caller 6 (Joanne):  
 Wonderful. Thank you.

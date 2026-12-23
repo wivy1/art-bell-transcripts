@@ -1293,7 +1293,7 @@ Oh, it's been going on at least ten, ten or twelve years.
 All right. Well, that begs a question, John. Do angelic things tend to happen around churches, or is the incidence of angelic assistance simply widespread?
 
 [01:56:36] John Ronner:  
-I would say this, Art. I'd say angelic things tend to happen where the belief in them is strongest, and that the belief is an energy that facilitates these things. Lack of belief is denying it energy, and you know, whatever we put our belief and our attention into tends to expand in our lives, and whatever we withdraw our attention or belief from tends to contract from our lives. And this is one reason why I think we have such adamant skeptics out there in their universe, in the universe that they have created for themselves with their skeptical consciousness. There are no healings. There are no miracles. So, in other words, those there are no visitations.
+I would say this, Art. I'd say angelic things tend to happen where the belief in them is strongest, and that the belief is an energy that facilitates these things. Lack of belief is denying it energy, and you know, whatever we put our belief and our attention into tends to expand in our lives, and whatever we withdraw our attention or our belief from tends to contract from our lives. And this is one reason why I think we have such adamant skeptics out there in their universe, in the universe that they have created for themselves with their skeptical consciousness. There are no healings. There are no miracles. So, in other words, those there are no visitations.
 
 [01:57:11] Art Bell:  
 Those who say it's a bunch of baloney are liable to experience that reality for them.
@@ -1322,7 +1322,7 @@ John.
 New star.
 
 [01:58:29] John Ronner:  
-Well, I'll have to ask you about that, Tanaka. Could you inform me?
+Well, I'll have to ask you about that, Sanaka. Could you inform me?
 
 [01:58:32] Caller 14 (Sanaka):  
 There is one new star. The only mention I've heard of it so far has been on the G. Liddy program, and all he did was read the 25-word-or-less AP wire, which said, you know, basically there was a new star. It took 18.5 million years or something like that for us to see it.
