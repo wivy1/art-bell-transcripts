@@ -26,7 +26,7 @@ No, it doesn't. And how? Tell me. I mean, how? What? How did you come to be knig
 Well, there's a fellow by the name of Dr. Nelson Ying, and he is a baron in Scotland by right of purchasing a large tract of land, which comes with a title. Right. Under the terms of the Magna Carta, he is allowed to knight people into his service. In this case, for some research that he paid for, one of the honors bestowed upon me was being knighted and receiving a five-year grant to fund my research.
 
 [00:05:37] Art Bell:  
-Excellent. Well, you know, we're here to talk about what I call sand dollars. Okay. But after reading what I just read about you, after we get to that, if you wouldn't mind, I have a few questions about some of the work that you've done. I think that would be fascinating. I mean, you're just into a million fields here that I'm highly curious about. So, can I pummel you with a few questions about that afterwards?
+Excellent. Well, you know, we're here to talk about what I call sand dollars. Okay. But, but, but, after reading what I just read about you, after we get to that, if you wouldn't mind, I have a few questions about some of the work that you've done. I think that would be fascinating. I mean, you're just into a million fields here that I'm highly curious about. So, can I pummel you with a few questions about that afterwards?
 
 [00:06:05] Charles Shults III:  
 Well, certainly. Anything that isn't classified that I can speak freely about, I'd be glad to talk about.
@@ -1538,10 +1538,10 @@ Well, he's feeding you a bunch of points. He said he was a being of light.
 Now he's being of light.
 
 [02:05:05] Caller 5 (Jean):  
-A being of light. Yes,
+A being of light.
 
 [02:05:07] Art Bell:  
-I got that.
+Yes, I got that.
 
 [02:05:08] Caller 5 (Jean):  
 And then an alien. We see all these beings in light all around us right now. So I imagine it's a being of very high vibration or concentration or rapid energy. I don't know what is light.
