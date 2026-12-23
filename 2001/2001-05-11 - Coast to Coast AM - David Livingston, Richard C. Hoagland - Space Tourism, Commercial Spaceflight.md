@@ -77,7 +77,13 @@ Absolutely get it into the focus and see where it goes. And that's all I want to
 All right. Well, you've said it. Thank you very much. I appreciate it. Yes, the old Navy. God, that was fun. That really was fun. We heard from old Navy store people for the longest time. Remember their little headsets. This goes back a long ways, and their little microphones, and the meetings. That was a riot. The whole thing was a riot. I'll. We'll have to. Maybe I'll get Richard to tell that story. East of the Rockies, you're on the air. Good morning. Hello.
 
 [00:25:34] Caller 2:  
-Hello. Yes. Oh, I thought you said somewhere else.
+Hello.
+
+[00:25:35] Art Bell:  
+Yes.
+
+[00:25:35] Caller 2:  
+Oh, I thought you said somewhere else.
 
 [00:25:36] Art Bell:  
 No.
