@@ -89,7 +89,7 @@ Oh, all right. What I guess I would like to do, because we have an audience made
 Well, we better tell them what it's about.
 
 [00:04:52] Art Bell:  
-We better tell them what ham radio is about. If you, when you stand up in front of an audience and address an audience of people who are not hams, and you want to entrance them, you want to interest them, you want to get them going, and tell them why it would be good to pursue a ham license, how do you do it?
+We better tell them what ham radio is about. If you, when you stand up in front of an audience and address an audience of people who are non-hams, and you want to entrance them, you want to interest them, you want to get them going, and tell them why it would be good to pursue a ham license, how do you do it?
 
 [00:05:09] Wayne Green:  
 Well, there are several aspects to that. First of all, I try to explain that amateur radio is really a whole bunch of hobbies held together by a license issued by the federal government to use radio frequencies, use our radio spectrum, and amateurs have a whole bunch of different ham bands that we can use, going through from very low frequencies right on up until the micro microwaves. So there is a whole bunch of things we can do with this hobby.
@@ -1015,7 +1015,7 @@ Well, all right. So tell us what happened to her, if you can do it quickly. I've
 Okay.
 
 [01:09:14] Art Bell:  
-Amelia, of course we want to know, and and throw in Judge Crater if you've got anything on him.
+Amelia Earhart, of course we want to know, and and throw in Judge Crater if you've got anything on him.
 
 [01:09:18] Wayne Green:  
 No, no. But Amelia, see, my father was in aviation right from the beginning, and he started the first transatlantic airline. And one of the people in aviation that we knew quite well was a chap who was the chief engineer on Amelia's airplane for her trip around the world. And he came to visit us well before the trip and explained what he was doing in modifying her plane for this trip, and he said that he was putting on a extra special, powerful engine and extra wing tanks because she was actually the whole trip around the world was a spy mission for the Navy to get pictures of Truk Island and the Japanese installations there because the Navy wanted to know what was going on.
@@ -1420,7 +1420,7 @@ Good morning, Art and Wayne. This is Eric in Fresno on KMJ 580.
 Yes, sir.
 
 [01:28:20] Caller 4 (Eric):  
-And I was just gonna to chime in and say when other hams and we get this satellite. system hooked up over here, so we were playing around on it and stuff. And we got some other people, non-hams, over here, and they were just absolutely fascinated that we can send a signal up on a satellite and talk on it. And these people were just tripping out, and they thought it was so great, and they got interested in it and stuff.
+And I was just gonna to chime in there and say when other hams and we get this satellite. system hooked up over here, so we were playing around on it and stuff. And we got some other people, non-hams, over here, and they were just absolutely fascinated that we can send a signal up on a satellite and talk on it. And these people were just tripping out, and they thought it was so great, and they got interested in it and stuff.
 
 [01:28:50] Wayne Green:  
 Oh, heck, we've got over two dozen satellites up there just for ham radio.
