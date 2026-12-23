@@ -505,7 +505,7 @@ I have a feeling that the caller called in about four years ago and said that he
 Yes,
 
 [00:40:47] Caller 5 (Charlie):  
-And that I don't know if you remember the caller or not.
+And that I don't know if you remember the call or not.
 
 [00:40:53] Art Bell:  
 Not specifically, but I can picture it occurring.
@@ -1232,7 +1232,7 @@ But and it's a big but, they will only buy it at wholesale rates. They'll sell t
 He thought it was really cool that instead of him sending the utility company a check every month, they sent him one.
 
 [01:22:17] Art Bell:  
-Well, yeah. Well, it can be done. It can be done. But again, they, I actually went down there and talked to them. They said, oh, you got to put in another meter, and we'll only buy it from you at wholesale rates, big discount rates, and on the other hand, if you need it, we'll sell it to you at retail. And I thought, that doesn't seem right.
+Well, yeah. Well, it can be done. It can be done. But again, they, I actually went down there and talked to them. They said, oh, I've got to put in another meter, and we'll only buy it from you at wholesale rates, big discount rates, and on the other hand, if you need it, we'll sell it to you at retail. And I thought, that doesn't seem right.
 
 [01:22:36] Caller 13:  
 Yeah, they're probably not producing much to make it worthwhile to install the equipment and everything either.
@@ -2540,7 +2540,7 @@ I was talking on the phone with my girlfriend, and I was struck by lightning, an
 I would rather imagine so. Can you describe exactly what happened? What you can recall?
 
 [02:30:29] Caller 25 (Phil):  
-Sure. I was sitting on a couch that my mom and dad had had covered with plastic, the nineteen sixty stuff.
+Sure. I was sitting on a couch that my mom and dad had had covered with plastic, the 1960s stuff.
 
 [02:30:38] Art Bell:  
 Yeah, of course. Yes.
