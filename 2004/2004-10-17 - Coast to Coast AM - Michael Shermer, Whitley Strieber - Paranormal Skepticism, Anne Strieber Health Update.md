@@ -488,7 +488,7 @@ Yeah, I know. I wonder. Do you think they were listening?
 They are now.
 
 [00:40:02] Art Bell:  
-It's a little late. I'm telling you, the horse is out of the barn, sir. The horse
+It's a little late. I'm telling you, the horse is out of the barn, sir.
 
 [00:40:11] Caller 12:  
 The horse is out of the barn, but the truckers control the barn door in this country. Everything you get comes by a truck. I know. And what's going to happen is these truckers. There's a.
