@@ -1864,7 +1864,7 @@ Target graphically, sir.
 Target
 
 [02:20:54] Art Bell:  
-Graphically, sir. I appreciate your call. Thank you very much. So it a little like the considerations that must have been rumbling around the brains of those who invented the bomb and made the bomb. Sure. East of the Rockies, you're on the air. Good morning. Hello. Going once. Going twice. Gone. West of the Rockies, you're on the air. Good morning.
+Graphically, sir. I appreciate your call. Thank you very much. So it is a little like the considerations that must have been rumbling around the brains of those who invented the bomb and made the bomb. Sure. East of the Rockies, you're on the air. Good morning. Hello. Going once. Going twice. Gone. West of the Rockies, you're on the air. Good morning.
 
 [02:21:27] Caller 28 (Keith):  
 Yeah, this is my name's Keith. I'm call from Arizona.
