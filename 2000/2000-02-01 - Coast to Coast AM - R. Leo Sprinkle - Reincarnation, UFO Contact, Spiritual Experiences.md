@@ -1254,7 +1254,7 @@ It is indeed. Good morning, everybody. A little while ago, we were talking about
 West of the Rockies, you're on the air. Hello.
 
 [02:03:27] Caller 7 (Rob):  
-Hello, it's Rob from California, Hollywood.
+Hello, Art. It's Rob from California, Hollywood.
 
 [02:03:29] Art Bell:  
 Yes, yes, sir.
@@ -1287,7 +1287,7 @@ Yes, he was.
 And about God. Oh,
 
 [02:04:07] Art Bell:  
-By the way, tomorrow night you're going to want to be here because tomorrow night I'm going to have a very, very, very, very interesting lady on who worked with the late Father Malachi Martin. Oh. Oh yes, and she's Kathleen Keating, and she's written a book called A Final Warning, The Final Warning. And it's all about the kind of stuff that Malachi talked about. Should be a really interesting program.
+By the way, tomorrow night you're going to want to be here because tomorrow night I'm going to have a very, very, very, very interesting lady on who worked with the late Father Malachi Martin. Oh. Oh yes, and she's Kathleen Keating, and she's written a book called A Final Warning, The Final Warning. And it's all about the kind of stuff that Malachi talked about. It should be a really interesting program.
 
 [02:04:36] Caller 7 (Rob):  
 Yeah, he's a wonderful man. He's done a lot.
@@ -1842,7 +1842,13 @@ I was just wondering. I'm doing a research project on time travel. What is your 
 Generally, on time travel. Yes, my opinion is that it can be done. You want a fast opinion? There it is. Yes. Have I done it? No. Do I think it can be done? Yes. What about the scientists? What about the physicists? What do they think? Well, they think when we get enough power, we'll be able to travel in time. So if there is a future and if time is a linear thing that progresses on, and humans continue, then we will acquire time travel, which may mean that they may be here now. Sure, I think it's possible. Welcome to the Rockies. You're on the air. Hi.
 
 [02:28:30] Caller 20:  
-Art. Hello. I've been listening to you since 1994.
+Art.
+
+[02:28:30] Art Bell:  
+Hello.
+
+[02:28:31] Caller 20:  
+I've been listening to you since 1994.
 
 [02:28:34] Art Bell:  
 Yes. Thank you all for giving these dates and making me feel so old. I appreciate that.
