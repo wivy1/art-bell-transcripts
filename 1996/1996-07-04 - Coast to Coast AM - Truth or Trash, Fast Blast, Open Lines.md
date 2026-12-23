@@ -4467,7 +4467,7 @@ Art Bell is an alien from outer space.
 Well, that's a that's as as good hypothetical. Wildcard line. You're on the air.
 
 [03:01:11] Caller 175:  
-Resistance is futile. Your life, as it has been, is over. From this time forward, service us.
+Resistance is futile. Your life, as it has been, is over. From this time forward, you will service us.
 
 [03:01:29] Art Bell:  
 East of the Rockies, you're on the air.
@@ -4988,7 +4988,7 @@ Yes, Hillary Clinton wrote a book called "It Takes a Village." Is this title som
 Ah, probably. First-time caller line, you're on the air. What was that? Well, we got two of them. Wildcard line, you're on the air.
 
 [03:19:09] Caller 248 (Jericho):  
-Yeah, Jericho from Seattle. Years from now, when aliens do finally show up, they're going to say, "Planet Earth, human beings. Oh, yeah, should have made some good movies. Other than that, yeah."
+Yeah, Jericho from Seattle. Years from now, when aliens do finally show up, they're going to say, "Planet Earth, human beings. Oh, yeah, sure, they made some good movies. Other than that, yeah."
 
 [03:19:20] Art Bell:  
 Well, that's about all we've got left. Some say is our motion pictures. East of the Rockies, you're on the air.
