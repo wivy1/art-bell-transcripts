@@ -61,7 +61,7 @@ And more general systems which are able to do a wide variety of jobs, like say a
 We wish, yes.
 
 [00:09:11] Marcus Hutter:  
-And so we should distinguish whether we talk about narrow AI for particular task or general AI like we humans can do. So if we only talk about narrow AI, so we have speech recognition capacity on a scale between zero and ten, and say humans are maybe nine or ten or so.
+And so we should distinguish whether we talk about narrow AI for particular tasks or general AI like we humans can do. So if we only talk about narrow AI, so we have speech recognition capacity on a scale between zero and ten, and say humans are maybe nine or ten or so.
 
 [00:09:29] Art Bell:  
 Okay.
