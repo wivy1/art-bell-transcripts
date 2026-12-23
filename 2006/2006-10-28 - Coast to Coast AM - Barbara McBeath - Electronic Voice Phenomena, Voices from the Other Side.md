@@ -1338,7 +1338,7 @@ Brendan, you'll hear him. He dropped his recorder as he's walking in, and he say
 Oh, here we go.
 
 [01:53:15] Brendan Cook (recording):  
-Oh, that can't be good.
+Oh, I can't do this.
 
 [01:53:20] Art Bell:  
 Oh boy. That is chillingly clear.
