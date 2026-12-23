@@ -1316,7 +1316,7 @@ So, a lot of people you feel might have passed it by because they didn't know wh
 Well, they may not. They may not be, you know, clearly understand what sentience is.
 
 [01:33:57] Art Bell:  
-Yeah. Well, that's worth part of the show all by itself. We won't do that. All right. So, there's a picture on the website, our website, of these two sets of plants, which is incredibly striking. And you know, the Fate Magazine stuff showing the photograph of one plant having what is it?
+Yeah. Well, that's worth part of a show all by itself. We won't do that. All right. So, there's a picture on the website, our website, of these two sets of plants, which is incredibly striking. And you know, the Fate Magazine stuff showing the photograph of one plant having what is it?
 
 [01:34:20] Cleve Backster:  
 Was this the work of Dorothy Retallack on music and plants?
@@ -2222,7 +2222,7 @@ Please, it's no myth. It is no myth. I'm not naive at all, and the evidence that
 How have the, you know, the big important experiments you've done? How has this affected your life? Has it changed your life and the way you regard things and plants and everything?
 
 [02:29:34] Cleve Backster:  
-Well, I'll tell you. When I was raised again in northern New Jersey, and my father was the superintendent of a Presbyterian Sunday school for 30 years, and I had to go to Sunday school and church every Sunday to get that wreath and whatever those little dangling bars are that tell how many years you've done that. And I got, I think, up to 14 years in that before I went away to school, and I thought to myself, "Well, gee whiz, you know, let me take 14 years off to see if it makes any difference." Because I was attributing many of the things that I'd learned during those early years just to the power of suggestion. And then I got associated with someone on a trip I made to the West Coast that was very interested. He was from a Theosophical family, and the Theosophical people are sort of the interface between Eastern philosophy and the West.
+Well, I'll tell you. When I was raised again in northern New Jersey, and my father was the superintendent of a Presbyterian Sunday school for 30 years, and I had to go to Sunday school and church every Sunday to get that wreath and whatever those little dangling bars are that tell how many years you've done that. And I got, I think, up to 14 years in that before I went away to school, and I thought to myself, "Well, gee whiz, you know, let me take 14 years off to see if it makes any difference." Because I was attributing many of the things that I'd learned during those early years just to the power of suggestion. And then I got associated with someone on a trip I made to the West Coast that was very interested. He was from a Theosophical family, and the Theosophical people are sort of an interface between Eastern philosophy and the West.
 
 [02:30:29] Art Bell:  
 Sure.
