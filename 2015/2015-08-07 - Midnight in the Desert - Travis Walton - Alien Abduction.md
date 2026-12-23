@@ -630,7 +630,7 @@ You know, for many years I thought that you know I was taken aboard to for exper
 Richard asks, did Travis get the feeling that the aliens didn't care whether you lived or died? In other words, did you feel they were caring for you, about you, or just sort of didn't?
 
 [00:55:43] Travis Walton:  
-Yeah, Richard's question is related to what I was just saying. That at the time, their complete lack of emotion, I interpret it as hostility, but in total perspective, analyzing what happened, the way it fits in with the medical tests afterwards, and how I was returned and everything, it took me years to realize that it was probably more of an ambulance call than an abduction. That I got myself hurt, and that made it necessary to take me aboard just to avoid leaving me there as galactic roadkill.
+Yeah, Richard's question is related to what I was just saying. That at the time, their complete lack of emotion I interpreted as hostility, but in total perspective, analyzing what happened, the way it fits in with the medical tests afterwards, and how I was returned and everything, it took me years to realize that it was probably more of an ambulance call than an abduction. That I got myself hurt, and that made it necessary to take me aboard just to avoid leaving me there as galactic roadkill.
 
 [00:56:18] Art Bell:  
 You said you don't. You didn't feel as though you were. Oh, more than about an hour in total had passed on board the craft. Yes.

@@ -1810,7 +1810,7 @@ I mean, four or five years, like stuff out of the ordinary. That's very quiet. Y
 Caller, you're not. This is you're not preaching to the choir here at all because Seth doesn't believe that they're here. So, no matter what you say, it's really not going to matter. He's searching for signals out there and is absolutely convinced they have not yet come here.
 
 [02:07:11] Caller 15 (Twala):  
-But I mean, there's so many things that people have seen and so much footage, and I just don't understand why.
+But I mean, there's so many things that I know people have seen and so much footage, and I just don't understand why.
 
 [02:07:20] Art Bell:  
 I don't either.
