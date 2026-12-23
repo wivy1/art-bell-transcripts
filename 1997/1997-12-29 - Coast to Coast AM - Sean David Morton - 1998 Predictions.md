@@ -1838,10 +1838,10 @@ Well, I have never heard of it.
 I've never heard of it either, and I thought I knew every weird thing. As a matter of fact, my great grandfather was John Morton, who explored and discovered a lot of the caves up in Mount Shasta, up around and through there. So it's. I mean, there's gigantic cave systems that run all through Shasta and Lassen, and in all surrounding areas. And there certainly can be some, you know, some kind of activity going on. But well,
 
 [02:42:18] Art Bell:  
-I would very much like to hear more about it. So if somebody out there has more info on the McCloud effect or sound, please send it to me. Wildcard line, you're on the air with Sean David Morton. Hello.
+I would very much like to hear more about it. So if somebody out there has more info on the McCloud effect or sound, please send it to me. Wildcard line, you're on the air with Sean David Morton.
 
 [02:42:30] Caller 10 (Lapto):  
-Good morning. How are you doing?
+Hello. Good morning. How are you doing?
 
 [02:42:31] Art Bell:  
 Fine. Where are you?
@@ -1901,10 +1901,10 @@ Have you seen anything on that?
 We talked about it a little bit earlier when we were simply talking about the military report, The Flight of the Kee Bird, which was a white paper that said the electromagnetic north is jumping, and that when an EM north hits true north sometime in late 2012, 2013, that there could conceivably be a massive electromagnetic pole shift. I don't. Once again, I don't think it's going to be that bad. I think there's going to be a global electrical disturbance. I think that you're going to see a huge number of the technological advancements and achievements that we've managed to develop are going to begin to sort of collapse and implode upon themselves within about the next 10 year time frame or so. The future visions that I've had of the planet, and I've written about this extensively of what the Earth looks like about 100 years from now. The North Magnetic Pole is substantially different, but does not shift altogether. It's actually closer to the border of Canada and the United States, but there is no there's no actual polar shift that I've seen from a hundred years from now.
 
 [02:47:39] Art Bell:  
-Okay, good. West of the Rockies, you're on the air with Sean David Morton. Hello.
+Okay, good. West of the Rockies, you're on the air with Sean David Morton.
 
 [02:47:44] Caller 12:  
-Hi. I had a three part question for Mr. Morton.
+Hello. Hi. I had a three part question for Mr. Morton.
 
 [02:47:47] Art Bell:  
 Oh, three-part.
@@ -2108,10 +2108,10 @@ That's a fact.
 We always get on the phone and just have a great time. Just it's also so great too because all your listeners are, you know, they're so intelligent, and you just got the you have absolutely the best audience in the world.
 
 [02:57:09] Art Bell:  
-We do have a good audience. East of the Rockies, you're on the air with Sean David Morton. Hello.
+We do have a good audience. East of the Rockies, you're on the air with Sean David Morton.
 
 [02:57:13] Caller 18:  
-Yes, hello. The reason you have the best audience is because you have the best show.
+Hello. Yes, hello. The reason you have the best audience is because you have the best show.
 
 [02:57:18] Art Bell:  
 Well, that's kind. Where are you?
@@ -2198,10 +2198,10 @@ Oh yes.
 So as long as they continue along the lines of it being a medicinal herb, but the laws against that are going to collapse as these organized structures are going to collapse. We shouldn't be speaking in terms of destruction anymore. We should be thinking in terms of de-structuring because all of this is about to become de-structured all around you.
 
 [03:02:49] Art Bell:  
-All right. First time caller line. You're on the air with Sean David Morton. Hello.
+All right. First time caller line. You're on the air with Sean David Morton.
 
 [03:02:54] Caller 20 (Chip):  
-Thank you. This is Chip from Kansas City.
+Hello. Thank you. This is Chip from Kansas City.
 
 [03:02:56] Art Bell:  
 Hey Chip.
@@ -2357,10 +2357,10 @@ Okay.
 Edgar Cayce talked about actually sections of Atlantis being found in the early 1970s, which was supposedly the causeways that were found off of Bermuda. But no, I've gotten all my research going through the quatrains and the sextains and everything else. I've we've never been able to find anything that I know of about Atlantis.
 
 [03:09:43] Art Bell:  
-No, no. East of the Rockies, you're on the air with Sean David Morton. Hello.
+No, no. East of the Rockies, you're on the air with Sean David Morton.
 
 [03:09:47] Caller 23 (Rick):  
-Good morning.
+Hello. Good morning.
 
 [03:09:48] Art Bell:  
 Good morning. Where are you?
