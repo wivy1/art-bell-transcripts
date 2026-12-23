@@ -275,7 +275,7 @@ Right.
 They used various types of animals, but they mixed them with you know the they mixed us with like a fish, and that's where that concept of the mermaid came up with a person's body, you know, being fish at the bottom and human at the top. The minotaur of the, I think the Greeks had the bull's body, or maybe it was a human body and a bull's head. And of course, you know, there was a lot of different other types of chimera type creatures like that created. They would just use like the lion's body and put the human head on it.
 
 [00:13:13] Art Bell:  
-Okay, well, this is not an impertinent question, but I've got to ask: of the number of because I've only talked to Pamela, of the number of cases that you have studied, how many of the human partners found it satisfactory or okay, or didn't complain a lot.
+Okay, well, this is not an impertinent question, but I've got to ask: of the number of cases, because I've only talked to Pamela, of the number of cases that you have studied, how many of the human partners found it satisfactory or okay, or didn't complain a lot.
 
 [00:13:32] Cynthia L. Turnage:  
 Well, most of the people liked it. Alvin definitely liked it. The tall Nordic female, and this other, the truck stop waitress liked it. And the most famous case that I really liked the most is Antonio Villas Boas. It occurred in 1957 in Brazil.
@@ -1466,7 +1466,7 @@ Oh yeah, and well, I've listened to Zecharia. I've heard him talk in person, and
 Well, why don't you do that?
 
 [01:14:38] Caller 6:  
-Well, I just really don't. Everything that she says, I have to agree with. The dark side of the moon, and matter of fact, there was a guy. Even the trees and the landscape. I would. No, no, I would. There was a guy that I listened to talk quite a long time ago at the library out there in West Charleston, Doctor Stranges. I don't know if you've ever heard of him.
+Well, I just really don't. Everything that she says, I have to agree with. The dark side of the moon, and matter of fact, there was a guy. Even the trees and the landscape. I would. No, no, I wouldn't. There was a guy that I listened to talk quite a long time ago at the library out there in West Charleston, Doctor Stranges. I don't know if you've ever heard of him.
 
 [01:15:02] Art Bell:  
 Oh yes, I've interviewed him.
@@ -1487,7 +1487,7 @@ Wow.
 In relation to the aliens and et cetera and et cetera. Although I don't agree with her that we went there by spaceship. I think we go there by time vortex. But
 
 [01:15:24] Art Bell:  
-All right. Well, see now there we have. I have a problem that he says we didn't go to the moon in a spaceship.
+All right. Well, see now there we have. I have a problem with that. He says we didn't go to the moon in a spaceship.
 
 [01:15:31] Cynthia L. Turnage:  
 Are you talking about our astronauts didn't go in the?
@@ -2621,7 +2621,7 @@ Right. All right. East of the Rockies. Without a lot of time, you're on the air 
 Hi. I just have one comment, and that was an earlier caller asked you about you knew about contact between aliens, but you wouldn't go into it. So therefore, you lose a lot of credibility.
 
 [02:12:28] Cynthia L. Turnage:  
-Well, I don't care whether I lose credibility or not. I'm not going to get people hurt just because somebody wants to know something that I don't want to tell.
+Well, I don't care whether I lose any credibility or not. I'm not going to get people hurt just because somebody wants to know something that I don't want to tell.
 
 [02:12:35] Caller 28:  
 Oh, you're full of it. You're full of it. That's all.
