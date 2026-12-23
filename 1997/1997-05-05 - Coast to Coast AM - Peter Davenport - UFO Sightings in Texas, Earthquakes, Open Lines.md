@@ -706,7 +706,7 @@ Oh, this is John up here in Calgary. How you doing, man?
 Calgary, Alberta. Yes, hi, John.
 
 [00:57:54] Caller 15 (John):  
-Yeah, yeah, yeah. Just a few things here. First of all, I want to thank you for finally getting in the Atlanta market. All my friends down there were dependent on me. I had to call them the next day and report what the show was about. Ridiculous. So,
+Yeah, yeah, yeah. Just a few things here. First of all, I want to thank you for finally getting in the Atlanta market. All my friends down there were dependent on me. I have to call them the next day and report what the show was about. Ridiculous. So,
 
 [00:58:09] Art Bell:  
 Well, we're glad to be on the air in Atlanta too.
