@@ -773,7 +773,7 @@ Oh, pretty good. Yeah, I got a ghost story. I've got to kind of set the stage fo
 Is this in San Francisco?
 
 [00:40:58] Caller 3 (Steve):  
-Ah, it's just outside. All right. And so anyway, we saw somebody going up, or she did, going up to the house, and he, you know, was dressed in a suit and looked like a real estate agent. So she caught him, and he goes, "Yeah, the guy's going to sell the house." So we ended up making an offer and we bought the house. And we kept noticing it was really rundown, had old wiring in it, and you know, wasn't many lights. So it was really kind of a dark, dark house anyway. And we used to feel like somebody was, you know, following us. And you'd turn around and you'd get like a glimpse of something, you know, moving real quick away, but you never really saw it.
+Ah, it's just outside. All right. And so anyway, we saw somebody going up, or she did, going up to the house, and he, you know, was dressed in a suit and looked like a real estate agent. So she caught him, and he goes, "Yeah, the guy's going to sell the house." So we ended up making an offer and we bought the house. And we kept noticing it was really rundown, had old wiring in it, and there wasn't many lights. So it was really kind of a dark, dark house anyway. And we used to feel like somebody was, you know, following us. And you'd turn around and you'd get like a glimpse of something, you know, moving real quick away, but you never really saw it.
 
 [00:41:37] Art Bell:  
 So corner of the eye kind of deal.
@@ -1331,7 +1331,7 @@ Set, and I'm being honest, and set on the bed. Yes. You know, when somebody sits
 Oh yes.
 
 [01:15:27] Caller 8:  
-And they whisper, "John," and I'm like, you know, I said, "Angie," and that was my wife's name, and she didn't say nothing. I raised up fast, you know, and I was freaking out, and it was so cold in here, and I could hear scattering noises, like you know, like if somebody was running about in my room,
+And they whisper, "John," and I'm like, you know, I said, "Angie," and that was my wife's name, and she didn't say nothing. I raised up fast, you know, and I was freaking out, and it was so cold in there, and I could hear scattering noises, like you know, like if somebody was running about in my room,
 
 [01:15:46] Art Bell:  
 Yes, yes,
@@ -1544,7 +1544,7 @@ Yeah, yeah. He was just kissing the phone again.
 I hear you.
 
 [01:26:31] Caller 10 (Elizabeth):  
-Well, listen. I got a funny story for you. You were talking about people, artists being night people, and so on. Well, I'm one of those, and I'm also an actual clairvoyant medium. And for many years, I couldn't just figure out what to do with all this. So I took myself to a little spiritualist church in Toronto, that was had been there for many years, and I was pretty skeptical about the whole deal. But I needed to find out what this was going on with me.
+Well, listen. I've got a funny story for you. You were talking about people, artists being night people, and so on. Well, I'm one of those, and I'm also an actual clairvoyant medium. And for many years, I couldn't just figure out what to do with all this. So I took myself to a little spiritualist church in Toronto, that was had been there for many years, and I was pretty skeptical about the whole deal. But I needed to find out what this was going on with me.
 
 [01:27:01] Art Bell:  
 Yeah.
