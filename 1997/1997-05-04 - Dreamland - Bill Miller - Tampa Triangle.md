@@ -631,10 +631,10 @@ Uh huh,
 It could superheat the blood, which could heat to that ten thousand degrees.
 
 [00:45:30] Art Bell:  
-That's interesting. That's I appreciate that call. I guess that's as good an explanation as any, but not good enough. In other words, I still, in my wildest dreams, cannot imagine what something made mainly of water can suddenly just burn burn to a cinder, leaving everything around it basically untouched. It's wild. Speaking of wild, wild card line, you're on the air with Captain Miller. Hello.
+That's interesting. That's I appreciate that call. I guess that's as good an explanation as any, but not good enough. In other words, I still, in my wildest dreams, cannot imagine what something made mainly of water can suddenly just burn burn to a cinder, leaving everything around it basically untouched. It's wild. Speaking of wild, wild card line, you're on the air with Captain Miller.
 
 [00:45:57] Caller 3 (Robert):  
-Good evening, Mister Bell.
+Hello. Good evening, Mister Bell.
 
 [00:45:58] Art Bell:  
 Good evening. Where are you?
