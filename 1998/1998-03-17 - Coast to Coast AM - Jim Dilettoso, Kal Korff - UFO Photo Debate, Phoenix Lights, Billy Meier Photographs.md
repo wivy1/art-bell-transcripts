@@ -749,7 +749,13 @@ Kal, I don't know.
 Please, Jim.
 
 [01:12:59] Kal Korff:  
-Jim, please don't. All right, Jim, give me a chance to respond. Please, don't. Yeah, thank you, Art. You know, whatever Tony Ortega wrote and what those people said about you, Jim, I had nothing to do with that. Okay, in fact, I was shocked to find out that Ken Dinwiddie of De Anza Systems even went on record because he had turned down numerous interviews, and I was shocked to find out that he validated what I had quoted in my book about you.
+Jim, please don't.
+
+[01:13:04] Art Bell:  
+All right, Jim, give him a chance to respond.
+
+[01:13:06] Kal Korff:  
+Please, don't. Yeah, thank you, Art. You know, whatever Tony Ortega wrote and what those people said about you, Jim, I had nothing to do with that. Okay, in fact, I was shocked to find out that Ken Dinwiddie of De Anza Systems even went on record because he had turned down numerous interviews, and I was shocked to find out that he validated what I had quoted in my book about you.
 
 [01:13:31] Jim Dilettoso:  
 Why were you shocked?
@@ -1001,7 +1007,7 @@ All right, look, we're not going to be able to settle whether or not we'd argue 
 Yes, I am.
 
 [01:31:24] Art Bell:  
-So, if you would like to take the opportunity during the between now and the bottom of the break to rewind that tape and play back the segment in question. Would you like to do that?
+So, if you would like to take the opportunity during the between now and the bottom of the hour break to rewind that tape and play back the segment in question. Would you like to do that?
 
 [01:31:37] Peter Davenport:  
 Yeah, that sounds like a good idea. I'll see if I can find it.
@@ -2657,7 +2663,7 @@ Yes, correct.
 And Kal Korff brought out the fact in his book that that was none other than his, I believe, his wife or somebody with a wig.
 
 [03:05:59] Art Bell:  
-Well, that may or may not be. I don't know. I would have no way of verifying that, and that that may be so. What I do know is that if what we are doing in ufology is trying to get to the truth, then what we did tonight is a service to that. There will be, there always are those out there who say, "Ah, it was just nothing but a bunch of noise and hot air." Well, no, it wasn't. There were many things revealed, many things revealed, and I think everybody involved, those who listened, those who participated, came away with perhaps a new respect for the truth. Served to give people a new respect for the truth, an understanding of why they should be searching for the truth, then it was indeed of service to the larger community, and that's what I meant for it to be. East of the Rockies, you are on the air.
+Well, that may or may not be. I don't know. I would have no way of verifying that, and that that may be so. What I do know is that if what we are doing in ufology is trying to get to the truth, then what we did tonight is a service to that. There will be, there always are those out there who say, "Ah, it was just nothing but a bunch of noise and hot air." Well, no, it wasn't. There were many things revealed, many things revealed, and I think everybody involved, those who listened, those who participated, came away with perhaps a new respect for the truth. So if it served to give people a new respect for the truth, an understanding of why they should be searching for the truth, then it was indeed of service to the larger community, and that's what I meant for it to be. East of the Rockies, you are on the air.
 
 [03:07:03] Caller 7:  
 Hey, Art.
@@ -2765,7 +2771,7 @@ Yeah,
 I would. I just wish he had.
 
 [03:12:00] Art Bell:  
-Thank you very much for the call and take care. On my international line, somewhere out there, you're on the air. Hello.
+Okay, thank you very much for the call and take care. On my international line, somewhere out there, you're on the air. Hello.
 
 [03:12:09] Caller 9 (Stephen):  
 Hello, Stephen from Nanaimo calling in Western Canada.
