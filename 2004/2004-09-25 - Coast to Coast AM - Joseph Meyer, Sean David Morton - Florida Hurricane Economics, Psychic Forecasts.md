@@ -1957,10 +1957,10 @@ Specifically, the New Madrid Fault. This is where I think that even though this 
 With regard to the future,
 
 [02:47:34] Sean David Morton:  
-Eighteen twelve, and then regards to the future, very specifically, it said that there would be two great fracturings of the New Madrid Fault in approximately two thousand ten and two thousand eleven. Things like economic collapse we put in came up with nineteen twenty nine and two thousand five. Things we put in for Mount Rainier. So,
+Eighteen twelve, and then regards to the future, very specifically, it said that there would be two great fracturings of the New Madrid Fault in approximately two thousand ten and two thousand eleven. Things like economic collapse we put in came up with nineteen twenty nine and two thousand five. Things we put in for Mount Rainier.
 
 [02:47:53] Art Bell:  
-Your prediction then for the stock market, Sean?
+So your prediction then for the stock market, Sean?
 
 [02:47:55] Sean David Morton:  
 The biggest thing is that the markets. I had always thought that the markets this next year that we would see a huge run up in the markets that you would see the price of oil drop. You're going to see Bush completely revamp the tax code, which I think is also going to you know send the markets way up.
