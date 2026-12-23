@@ -29,7 +29,7 @@ That's right. You said you're getting cats and hammer handles tonight.
 You got it. Boy, it's pouring. And as a matter of fact, let me quickly read this. At 10:10 p.m., Central San Diego County got hit with what hit you, Art, last night. The National Weather Service has issued a flood warning, advising people in low-lying areas to seek higher ground at any sign of flooding. They are predicting, get this, Richard, up to one inch an hour until 3 a.m. So it's very serious. The lights are flickering in San Diego, and this is somebody who barely got the facts out before the power apparently was about to go. So it's a very serious situation here, and this El Nino business is probably about three times worse than any of us thought it would be. Anyway, welcome to the show, Richard.
 
 [00:07:26] Richard C. Hoagland:  
-Oh, it's nice to be here, and I'm on a 7,000 foot so I'm not totally concerned.
+Oh, it's nice to be here, and I'm on a 7,000-foot mountain, so I'm not totally concerned.
 
 [00:07:33] Art Bell:  
 Oh well, maybe not with flooding, but wait till you see the amount of snow you get.
