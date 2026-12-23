@@ -182,7 +182,7 @@ And I am saying anybody who disagrees with me is being unreasonable.
 All right.
 
 [00:14:10] Charles T. Tart:  
-Okay, and this doesn't mean you can do them at will or every time you want it, but it happens enough that people can read minds. Yes, telepathy-that's one of the big five. Second is clairvoyance, knowing what the state of the physical world is. That happens sometimes. You know, the typical test for those, to use the old-fashioned standard, if somebody's looking at a deck of cards and trying to send them, and you're getting correctly, telepathy. If nobody's looking at the deck of cards, the information isn't in anybody's mind, but you guess more than you should by chance. Now we've got clairvoyance.
+Okay, and this doesn't mean you can do them at will or every time you want it, but it happens enough that people can read minds. Yes, telepathy-that's one of the big five. Second is clairvoyance, knowing what the state of the physical world is. That happens sometimes. You know, the typical test for those two is the old-fashioned standard: if somebody's looking at a deck of cards and trying to send them, and you're getting correctly, telepathy. If nobody's looking at the deck of cards, the information isn't in anybody's mind, but you guess more than you should by chance. Now we've got clairvoyance.
 
 [00:14:41] Art Bell:  
 Okay.

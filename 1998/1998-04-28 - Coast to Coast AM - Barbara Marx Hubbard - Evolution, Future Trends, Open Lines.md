@@ -77,7 +77,7 @@ That's correct, but I'm looking for the positive potentials in the system.
 Okay, what current trends do you see that gives you reason for a potential optimism?
 
 [00:06:24] Barbara Marx Hubbard:  
-Well, there are a couple of them. One is the awakening of women. I mean, I'd like to give you a perspective on it. I think this whole global crisis, the whole planetary crisis, could be seen as the crisis of birth of the next stage of human evolution. If you think of it, the planet Earth is one living system, and it's natural that we've kind of hit a population limit. We've hit a pollution. We've hit a growth limits to growth, and up until about thirty or forty years ago, we did not know we had these limits.
+Well, there are a couple of them. One is the awakening of women. I mean, I'd like to give you a perspective on it. I think this whole global crisis, the whole planetary crisis, could be seen as the crisis of birth of the next stage of human evolution. Think of it, the planet Earth is one living system, and it's natural that we've kind of hit a population limit. We've hit a pollution. We've hit a growth limits to growth, and up until about thirty or forty years ago, we did not know we had these limits.
 
 [00:07:02] Art Bell:  
 What would you consider to be the next step in human evolution?
