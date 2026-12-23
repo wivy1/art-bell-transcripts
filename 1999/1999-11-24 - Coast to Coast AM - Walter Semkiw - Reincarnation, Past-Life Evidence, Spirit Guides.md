@@ -188,7 +188,7 @@ Yeah.
 Okay.
 
 [00:30:23] Caller 3:  
-Konichiwa, Art-san.
+Konnichiwa, Art-san.
 
 [00:30:24] Art Bell:  
 Oh, you've been to Japan.
@@ -197,7 +197,7 @@ Oh, you've been to Japan.
 Yeah. Well, I listened to you long enough.
 
 [00:30:29] Art Bell:  
-Actually, for you, it would be Ohio Gaisamas.
+Actually, for you, it would be Ohayō gozaimasu.
 
 [00:30:32] Caller 3:  
 Well,
@@ -1546,13 +1546,13 @@ Well, I can say this, and I don't know if it means anything, but I have, I'm a c
 And so there may be a kind of a progression, and that would suggest the possibility that though we don't go back as animals, they may come forward as humans.
 
 [02:16:37] Walter Semkiw:  
-I think that's how it works, and and again, I have no way to prove it, but intuitively, I feel that's true. And like I, I've always had a real connection with birds, and even as I'm talking to you now, I've got two cockatiels on my shoulders. And my
+I think that's how it works, and and again, I have no way to prove it, but intuitively, I feel that's true. And like I, I've always had a real connection with birds, and even as I'm talking to you now, I've got two cockatiels on my shoulders. And
 
 [02:16:52] Art Bell:  
-Cats would like them.
+My cats would like them.
 
 [02:16:53] Walter Semkiw:  
-Yeah, tasty. But but it's interesting because some of the people in my karmic group are really into birds too, and it's almost like bird people stick together, and then there's your you know mammal people. That's right.
+Yeah, they're tasty. But but it's interesting because some of the people in my karmic group are really into birds too, and it's almost like bird people stick together, and then there's your you know mammal people. That's right.
 
 [02:17:09] Art Bell:  
 That's right. I was at one time in birds into birds. I had I had parrots. I had grays. I had all kinds of birds, and they're really interesting. Matter of fact, listen, we've got a few people waiting to talk to you. So let
