@@ -1796,7 +1796,7 @@ I guess somebody stole my thunder about the Ouija board, huh?
 Well, no, because I'm not going to answer it.
 
 [01:35:17] Caller 16:  
-Well, no, but so I've got to come up with another question.
+Well, no, but so I got to come up with another question.
 
 [01:35:20] Art Bell:  
 So you mean you were going to say the same thing about it being sent and?
@@ -2098,7 +2098,7 @@ So I watched him, and I could see just I couldn't see the numbers, but I could s
 Oh sure.
 
 [01:50:22] Caller 19:  
-And I knew I figured out which numbers he pushed, and I kind of forced myself to wake up, and I'm repeating the number over and over and over. Forced myself somehow to wake up. I turned on the light. I told my friend, "Oh my God, get me a pen. I've got to write this number down." And I wrote it down, but it was like two o'clock in the morning.
+And I knew I figured out which numbers he pushed, and I kind of forced myself to wake up, and I'm repeating the number over and over and over. Forced myself somehow to wake up. I turned on the light. I told my friend, "Oh my God, get me a pen. I got to write this number down." And I wrote it down, but it was like two o'clock in the morning.
 
 [01:50:41] Art Bell:  
 Huh.
@@ -2362,7 +2362,7 @@ Yes.
 Deep, deep, deep, and who knows where it goes to? You know, could be anything.
 
 [02:01:48] Art Bell:  
-Could be anything. All right, thank you very much. We've got to kind of pause right here. You're listening to, of course, Midnight in the Desert. I'm Art Bell.
+Could be anything. All right, thank you very much. We got to kind of pause right here. You're listening to, of course, Midnight in the Desert. I'm Art Bell.
 
 [02:03:41] Art Bell:  
 The shores of Tripoli. Let me say-

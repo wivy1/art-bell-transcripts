@@ -97,7 +97,7 @@ Who flew an airplane in there, and I found it on YouTube. And I listened to that
 That's right.
 
 [00:11:37] Caller 2 (Shane):  
-I've got to say, I think it's real.
+I got to say, I think it's real.
 
 [00:11:41] Art Bell:  
 Oh, me too.
@@ -2057,7 +2057,7 @@ Okay, BellGab. All right, BellGab is a site that follows this program to some de
 Art?
 
 [01:26:15] Art Bell:  
-Yes. Extinguish your instrument, please. By the way, while he's doing that, if anybody thinks they're going to call up and say a bad word on the air, it doesn't work. I've got a seven-second delay, so you're wasting your time. Okay, you all set? You've got to turn it off. Mike,
+Yes. Extinguish your instrument, please. By the way, while he's doing that, if anybody thinks they're going to call up and say a bad word on the air, it doesn't work. I've got a seven-second delay, so you're wasting your time. Okay, you all set? You got to turn it off. Mike,
 
 [01:26:36] Caller 24 (Michael):  
 Art, I'm trying to call you, but I'm hearing the other broadcast.
@@ -2837,7 +2837,7 @@ All right. Well, it sounds insane, Michelle. Thank you, and thanks for helping w
 Well. I, you know, I just live life. It doesn't. I don't look at all the negative things that happen and think that that's the reason, you know. But I do, you know. It does go through my mind here and there. Of you know, am I cursed? I ended up dating a coworker of mine, and well, his son's name was Damien, and his name was Byron. And the thing about it was, is it was, it was, I didn't know that he was considered a Satanist. He told me he did not believe in, you know, Satan and all this. But I went over to his house, and he had, you know, all sorts of Satanist books and a few other weird.
 
 [01:53:54] Art Bell:  
-All right, listen. I've got a break. I've got a break. I've got a break here.
+All right, listen. I've got a break. I've got a break. I got a break here.
 
 [01:53:57] Caller 31:  
 Okay.

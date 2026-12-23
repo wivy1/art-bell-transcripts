@@ -2433,7 +2433,7 @@ And it was very confusing because I can remember the time that Brendan had had t
 No, but I remember up in Montana another incident where he tried that out.
 
 [01:55:41] Art Bell:  
-Okay, you've got to speak up, good and loud. We've got a very weak connection with you guys.
+Okay, you got to speak up, good and loud. We've got a very weak connection with you guys.
 
 [01:55:45] Barry Boris:  
 We had another trip in Montana where Brendan was experimenting with that to actually audibly hear it.

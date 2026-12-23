@@ -951,7 +951,7 @@ Truth. Wow. And Patrick.
 I'll say truth because of the curtsy detail.
 
 [00:38:13] Art Bell:  
-Yeah, that was kind of a cute little detail. All right, all right. So Sandra, now you've got to own up. Is that story true or trash? Truth or trash? Sandra,
+Yeah, that was kind of a cute little detail. All right, all right. So Sandra, now you got to own up. Is that story true or trash? Truth or trash? Sandra,
 
 [00:38:27] Caller 17 (Sandra):  
 There's nothing I could make up about it.
@@ -2379,7 +2379,7 @@ Yes.
 And again, the guy turned around to me and he smiled a little macho smile at me and he said, "Sorry, we are closed." And then I got angry. Then I got out. I walked.
 
 [01:22:10] Art Bell:  
-Okay, we're short on time now, so we've got to get to the end of this.
+Okay, we're short on time now, so we got to get to the end of this.
 
 [01:22:14] Caller 4 (Kaal):  
 I walked outside of the bar.
@@ -3006,7 +3006,7 @@ By the way, I'm sorry, we lost one of our jury members earlier. She wanted to te
 Let's try Jim. Hello, Jim.
 
 [01:46:22] Caller 43 (Jim):  
-Hey, Art. I'm calling from Washington D.C. I've got a story for you.
+Hey, Art. I'm calling from Washington D.C. I got a story for you.
 
 [01:46:25] Art Bell:  
 Absolutely, go ahead.
@@ -3593,7 +3593,7 @@ What was he saying? Like, I really like you. You're a really nice girl.
 You know, it was actually kind of like that. I mean, he was talking about my hair and everything, and it was just, it was really weird.
 
 [02:05:41] Art Bell:  
-Okay, so we've got to get to the end of it. So what happened?
+Okay, so we got to get to the end of it. So what happened?
 
 [02:05:44] Caller 47 (Amy):  
 Okay, so getting to the end of it, I went outside and I was looking for my girlfriend. I see this light kind of out in this field back behind the house, and I don't see her anywhere. I don't hear the dog. So I decided, okay, well, maybe there's like another house or something over there. Maybe she went to go and talk to somebody else for the phone. So I walked toward this light, and turns out it's like this giant bonfire. And so I approach like this area, this whole area, and I just see nothing but like maybe it was like maybe eight women out there fighting in nightgowns. It was just so strange. It was the strangest thing. It was like they were in some sort of makeshift temple or something.

@@ -1994,7 +1994,7 @@ Good. I like that last comment there.
 Well.
 
 [02:07:20] Caller 25 (Cam):  
-Hey, what a great show! Who needs a guest when you've got all these callers?
+Hey, what a great show! Who needs a guest when you got all these callers?
 
 [02:07:23] Art Bell:  
 Well, there is that.
