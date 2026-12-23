@@ -771,7 +771,7 @@ The other half became Earth. Well, before her destruction, Tiamat had released e
 Boy, listen, William, hold on. When we come back, I'm going to try to reduce this to language that we can all understand. William is saying a lot, and I'm sure for those students of Zecharia Sitchin and others, you understand exactly what he's saying. But a lot of this is flying by me at about a million miles an hour. I'm going to try to return to. He came a couple thousand years ago, and he's coming back in July. That part I get. I'm Art Bell. This is Coast to Coast AM.
 
 [01:02:36] Art Bell:  
-My guest is William Henry, and we're going to try and break this down into a simpler way to explain it all. I'm certainly familiar with Zecharia Sitchin's Anunnaki, a 12th Planet theory. I'm not exactly sure about this gateway of souls. The King of Terror. The King of Terror. We refer here to Jesus and a device put here before Jesus walked the earth. And so I'm going to try to get all that straight here in a moment, if possible. So I suggest you stay exactly where you are. Don't touch that dial.
+My guest is William Henry, and we're going to try and break this down into a simpler way to explain it all. I'm certainly familiar with Zecharia Sitchin's Anunnaki, a 12th Planet theory. But I'm not exactly sure about this gateway of souls. The King of Terror. The King of Terror. We refer here to Jesus and a device put here before Jesus walked the earth. And so I'm going to try to get all that straight here in a moment, if possible. So I suggest you stay exactly where you are. Don't touch that dial.
 
 [01:03:51] Art Bell:  
 Back to William Henry. Now, let's try this. I guess from the top, William.
@@ -1881,7 +1881,7 @@ Yeah, Mr. Henry, you sort of redeemed yourself from some of the comments I was g
 Yeah, I can hear you're about to break down.
 
 [02:14:40] Caller 10 (April):  
-Yeah, but thanks. I'd really like to hear what you have to say.
+Yeah, but thank you. I'd really like to hear what you have to say.
 
 [02:14:42] Art Bell:  
 All right,
@@ -1983,7 +1983,7 @@ We're just playing with words here, and but the meaning is the same.
 Right.
 
 [02:20:05] Art Bell:  
-Just virtually a vessel.
+It's just virtually a vessel.
 
 [02:20:07] William Henry:  
 What happened after that cataclysm on Tiamat that created the earth? The Essenes, the priesthood out of which Jesus preached had sacred texts that described the earth as a pit, and Sitchin points out in his lecture, at least he did in Zurich when I was with him there last month.
@@ -2193,7 +2193,7 @@ But I've got them from the ancient texts.
 I understand. I now I understand. Believe me, I understand where you're coming from. It's not easy, but I get it.
 
 [02:34:06] William Henry:  
-And that's why I say, if there's one person that can understand these myths and the texts, it would be Dr. Kaku.
+And that's why I say, if there's one person that could understand these myths and the texts, it would be Dr. Kaku.
 
 [02:34:11] Art Bell:  
 It would be him. Yeah, I get it. Wildcard line, you're on the air with William Henry.
