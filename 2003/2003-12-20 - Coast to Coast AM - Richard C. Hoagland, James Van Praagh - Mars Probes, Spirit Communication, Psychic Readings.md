@@ -914,7 +914,7 @@ Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 77
 You know, I think Ross copied. Actually, went to the movie, watched the movie Contact, so he could say, "Want to take a ride?" Just right, and he did. The exact tonal qualities in the voice when that was asked in the movie, which is where I plucked that from, to have Ross use it. Same tonal qualities are there, so I have a feeling this time when he recorded it, he went back and got it exactly right. Coming up in a moment is James Van Praagh. Now James is the number one New York Times best-selling author. Arguably, listen carefully to this part: the most famous and successful medium of our time. James is world renowned for his extraordinary ability to communicate with the spirits of men, women, and animals who have died. He's been the host of his own television show, Beyond. Featured guest on Oprah Winfrey, Larry King, you know the big circuit, lots of radio and TV over the past twenty years. He's spoken to thousands of people through his lectures, demonstrations, and spiritual tours, and here on Coast to Coast, millions at a time. You know the big question is: is what James can do and others the real McCoy? Can you really communicate with the dead, or is something else at work here? I mean, that really is a question. Can we really, really, really communicate with the spirits of the dead? By the way, folks, on the 28th of December, a Sunday, I'm going to hold it open lines, and then the 31st. Yes, I'm going to get to do that program. Both the 28th and the 31st, I will take predictions for the coming year. Now, this is no small matter. We've been doing this yearly as a yearly event. I don't know for better than a decade, I guess. And we lock the predictions away in the family- Bell family vault, hold them for a year, bring them out, and then discuss the previous year's predictions, which I must say, by the way, in this case were rather pathetic in terms of their accuracy. But hopefully we'll do better this year. So I want you to concentrate between now and then on what you want your prediction to be. Give serious thought to it. Let your mind go black, blank, and black. A more serious level of difficulty for some than others. And then try and pluck from that emptiness what you feel will be an ironclad prediction for the year 2004. And then we'll have two days for you to get it in. So I wanted to let you know we're going to be doing that tonight. James Van Praagh, and here we go. James, welcome to the program.
 
 [00:47:44] James Van Praagh:  
-Thank you very much, Art. Thanks for having me back again.
+Thank you very much. All right, thanks for having me back again.
 
 [00:47:46] Art Bell:  
 Yeah, just great to have you. Where are you physically in the world now?
@@ -1244,7 +1244,7 @@ I've done thousands and thousands of readings from all around the world, and I'v
 Well, I admit I've done a lot of things in my life that I'm not looking forward to reliving. I'm actually rather pleased that they passed, is my attitude.
 
 [01:13:42] James Van Praagh:  
-But let me say one thing, Art. So you have a consciousness because you're aware that you might have done some things wrong.
+But let me say one thing. All right, so you have a consciousness because you're aware that you might have done some things wrong.
 
 [01:13:47] Art Bell:  
 Oh yes.
