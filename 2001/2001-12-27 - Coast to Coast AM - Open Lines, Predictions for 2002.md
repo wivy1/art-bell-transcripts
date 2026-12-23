@@ -502,7 +502,7 @@ Thanks, Art.
 Take care. Don't run for office. So China, but that's a pretty good prediction, actually. When you think about it, China probably is going to make some moves to begin consolidating a number of territories, not just the Spratlys, and boy, we've had a lot of trouble over that, but never know. Could be the year for Taiwan. Maybe they'd be satisfied with that, and even at that, we'd probably get involved with that. We said we would, right? Wild card line. You are on the air. Good morning.
 
 [00:49:25] Caller 8:  
-Yeah, he just took my prediction almost. I'm going to go ahead.
+Yeah, you just took my prediction almost. I'm going to go ahead.
 
 [00:49:29] Art Bell:  
 That man took your prediction?
@@ -1291,7 +1291,7 @@ So are you a fairly warm frog right now?
 You know I am the coolest frog on the block. I, I, I don't.
 
 [01:25:00] Art Bell:  
-Yeah, but that's because you're in the pot and it's slowly heating and you don't know. I mean that's your own theory. I'm turning back on you there. I'm Art Bell and this is Coast to Coast AM roaring through the night. I'm doing predictions. Hope you get a chance to make yours. Number twenty-eight is going to be next. Stay right where you are.
+Yeah, but that's because you're in the pot and it's slowly heating and you don't know. I mean that's your own theory. I'm turning back on you there. I'm Art Bell and this is Coast to Coast AM roaring through the nighttime, doing predictions. Hope you get a chance to make yours. Number twenty-eight is going to be next. Stay right where you are.
 
 [01:27:14] Art Bell:  
 That's kind of what we do right here: is run with the night and play with the shadows. Good morning. We're doing predictions for the year to come, and it's coming quickly. This will all get cut off. New Year's Eve will be the last time we'll take predictions. Then it all gets sealed in the Bell family vault for another year. So, prediction show continues in a moment.
@@ -1426,7 +1426,7 @@ Well, I think that it's going to turn around, and I think there's already indica
 Pretty much.
 
 [01:35:51] Caller 21 (Rob):  
-And I just I no longer believe that they're for the small people or for the working people, and they've just changed their attitude, and what they've gone through lately, are they're causing us to have this economic problem because they want to get reelected, and I guess you can't blame them for that. But
+Pretty much. And I just I no longer believe that they're for the small people or for the working people, and they've just changed their attitude, and what they've gone through lately, are they're causing us to have this economic problem because they want to get reelected, and I guess you can't blame them for that. But
 
 [01:36:11] Art Bell:  
 Do they still like burn people in San Francisco?
@@ -1534,7 +1534,7 @@ They may reveal it to the Pope, maybe the Pope, and then he'll keep the secret. 
 Oh, all right, sir. I appreciate the call. Thank you. All right. Israel will find the Ark of the Covenant. You know, there are many who feel it's already been found and is under guard, and I'm sure those guards think that's what they're guarding. Steve in Brighton Fast Blasts me the following, and several people have done the same, so I'm sure it is so. Steve says, "Solar blast: twisted magnetic fields above sunspot group 9742 erupted December 26th. The blast sparked an hours-long M7-class solar flare and hurled a bright coronal mass ejection (CME) into space." Now, whether or not it is headed for us, I don't know. But if people are predicting aurora, that sounds like it is. I'm not surprised. Our sun is really going berserk, and again, you will all note, so is the Earth right now. East of the Rockies, you're on the air. Hello.
 
 [01:41:15] Caller 23 (Sarah Jane Lee):  
-Sarah Jane Lee.
+Hello. Sarah Jane Lee.
 
 [01:41:17] Art Bell:  
 Yes, hi there.
@@ -1765,7 +1765,7 @@ No, I think your prediction is probably a pretty sound one, considering how much
 They're probably going to get more serious treat, more serious and yeah,
 
 [01:59:07] Art Bell:  
-Yeah. I mean, yeah, it's yes, sir. It's a foregone conclusion. So more hackers busted. I would agree with that, and it's inevitable, isn't it? If so much of our economy is going to be based on e-commerce, then in order to make people comfortable with that economy, with that reality, that's what it is. It's a reality. Anybody who threatens that will be treated like a bank robber, and that's not so far off base, really, right? Robbing banks. It's the modern version of going into a bank and say, "Stick 'em up." So I would imagine they're going to get very tough. They're going to protect the economy. We're in a nation that protects its economy, wherever it may go and whatever it may be, and that's always changing. So sure, I bet you're right. East of the Rockies, you're on the air.
+Yeah. I mean, yeah, it's yes, sir. It's a foregone conclusion. So more hackers busted. I would agree with that, and it's inevitable, isn't it? If so much of our economy is going to be based on e-commerce, then in order to make people comfortable with that economy, with that reality, that's what it is. It's a reality. Anybody who threatens that will be treated like a bank robber, and that's not so far off base, really, right? Robbing banks. It's the modern version of going into a bank and say, "Stick 'em up." So I would imagine they're going to get very tough. They're going to protect the economy. We're in a nation that protects its economy, wherever it may go and whatever it may be, and that's always changing. So sure, I bet you're right. East of the Rockies, you're on the air. Hello.
 
 [02:00:06] Caller 27 (Mikey):  
 Hello?
@@ -2203,7 +2203,7 @@ It's just awful.
 I just think I know that there's a powerful underground scene of music in this country as of now, and as far as what you see on your TV and what they're pumping into your head, like Britney Spears and well, Britney's all right. I mean, yeah, she's okay. I mean, as far as that's concerned, you know. But like DMX and all these other rappers, you know. Yeah. I just think that there's going to be a definite uprising before you know it. The kids are going to realize that this is just not for them.
 
 [02:18:20] Art Bell:  
-That would be so cool. I mean, if people are out there demonstrating for music that they could, for one thing, understand the lyrics of, for another, sing along with, absolutely, for another, that actually carried a tune that you could hum.
+That would be so cool. I mean, if people are out there demonstrating for music that they could, for one thing, understand the lyrics of, for another, sing along with, absolutely, for another, that actually carried a tune that you can hum.
 
 [02:18:33] Caller 31:  
 Right, like a nice cadence.
