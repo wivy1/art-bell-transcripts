@@ -1125,7 +1125,13 @@ Yes.
 They want to help people. That's all they want to do.
 
 [01:31:02] Art Bell:  
-Well, that it's absolute. The whole thing is absolutely amazing, and it would appear. I mean, we only got part way through your evidence. I want to get all the way through it if we're able to. Okay. I know we're giving away the book, but this evidence part to me is really important, Dianne.
+Well, that it's absolute. The whole thing is absolutely amazing, and it would appear. I mean, we only got part way through your evidence. I want to get all the way through it if we're able to.
+
+[01:31:21] Dianne Arcangel:  
+Okay.
+
+[01:31:21] Art Bell:  
+I know we're giving away the book, but this evidence part to me is really important, Dianne.
 
 [01:31:28] Dianne Arcangel:  
 Okay.
