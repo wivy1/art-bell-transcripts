@@ -1471,7 +1471,7 @@ Horror!
 That's a horror all in itself. You actually woke up.
 
 [02:31:16] Caller 9:  
-Yes, and there was a circle of people around me. Mine isn't quite as dramatic as his was, but there were eight or ten people around me, and I blinked, and then all of a sudden I started shaking violently, I've had enough work on the fringes of medicine and research and writing to just be a nuisance and have some small knowledge of what was going on. And I thought, gee, this must be what it feels like when you get defibrillated, and then I lost consciousness. After I went back in the for my checkup, after I got out of the hospital, I asked the doctor about it, and the body language was just amazing. All of a sudden, he saw somebody down the hall that he had to talk to right away, and he never came back.
+Yes, and there was a circle of people around me. Mine isn't quite as dramatic as his was, but there were eight or ten people around me, and I blinked, and then all of a sudden I started shaking violently, I've had enough work on the fringes of medicine and research and writing to just be a nuisance and have some small knowledge of what was going on. And I thought, gee, this must be what it feels like when you get defibrillated, and then I lost consciousness. After I went back in the for my checkup, after I got out of the hospital, I asked the doctor about it, and the body language was just amazing. All of a sudden, he saw somebody down the hall that he had to talk to right quick, and he never came back.
 
 [02:32:03] Art Bell:  
 So he wouldn't even talk to you about it.
