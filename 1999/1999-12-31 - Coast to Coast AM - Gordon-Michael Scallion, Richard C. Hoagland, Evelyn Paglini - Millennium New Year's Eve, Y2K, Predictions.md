@@ -6226,13 +6226,25 @@ We're towards Manley Hot Springs. That'd be about eighty miles west of Fairbanks
 West of Fairbanks. Oh man, you are out in the middle of
 
 [06:15:31] Caller 59 (Ron):  
-Nowhere. Yeah. Well, I live on a flying remote lake. In fact, there's I don't have anybody around me right now for ten miles away. So you're using what?
+Nowhere. Yeah. Well, I live on a fly-in remote lake. In fact, there's I don't have anybody around me right now for ten miles away.
+
+[06:15:40] Art Bell:  
+So you're using what?
 
 [06:15:43] Art Bell:  
 You obviously don't have have a telephone there. No,
 
 [06:15:46] Caller 59 (Ron):  
-Actually, you know, I used to have a radio telephone, and I bought this cell phone, and I bounce off of the mountain and pick the signal up from the tower here at Fairbanks. No kidding. Yeah, no kidding. Well, it's working very well.
+Actually, you know, I used to have a radio telephone, and I bought this cell phone, and I bounce off of the mountain and pick the signal up from the tower here at Fairbanks.
+
+[06:15:56] Art Bell:  
+No kidding.
+
+[06:15:57] Caller 59 (Ron):  
+Yeah, no kidding.
+
+[06:15:58] Art Bell:  
+Well, it's working very well.
 
 [06:16:00] Art Bell:  
 Actually, you sound better than a lot of people who are using portable phones down here.
@@ -6292,7 +6304,13 @@ Well, thank you, Art, and it's great it's great talking to you, and keep it up.
 Well, listen, tell everybody from the middle of nowhere. Good night, because
 
 [06:18:01] Caller 59 (Ron):  
-The show. Well, you know we we were going to have a big New Year's party tonight, but everybody had to cancel because it was too cold for the snow machines and the dog sleds tonight. So, that's true. We were going to have a log cabin party about fifteen miles from here, and my friends Bill and Cheryl canceled out. Well, tell them good night. Okay, Art. Good night. Good night.
+The show. Well, you know we we were going to have a big New Year's party tonight, but everybody had to cancel because it was too cold for the snow machines and the dog sleds tonight. So, that's true. We were going to have a log cabin party about fifteen miles from here, and my friends Bill and Cheryl canceled out.
+
+[06:18:16] Art Bell:  
+Well, tell them good night.
+
+[06:18:18] Caller 59 (Ron):  
+Okay, Art. Good night. Good night.
 
 [06:18:21] Art Bell:  
 That's it, folks. That's eight hours in a row.
