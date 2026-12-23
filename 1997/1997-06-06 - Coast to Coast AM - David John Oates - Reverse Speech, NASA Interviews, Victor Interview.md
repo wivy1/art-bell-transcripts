@@ -76,7 +76,7 @@ Now, ah, stop. An accomplished politician equals, most cases, in my opinion, an 
 [00:10:58] David John Oates:  
 I think you're exactly correct.
 
-[00:10:58] Art Bell:  
+[00:11:00] Art Bell:  
 I don't pull any punches. So when they give speeches, and I don't refer just to our president or any particular politician, although our president is particularly good at it, they are smoothly and slickly lying to us many times, and is that so easily discernible by the process of reverse speech?
 
 [00:11:26] David John Oates:  
