@@ -1123,7 +1123,7 @@ Well, I live in an area where hundreds are normal, but Vancouver, B.C., 104 degr
 Mind-boggling. Also, another thing, I don't know if you've noticed this, but if you have your own thermometers, you will find them generally going up a few degrees, or sometimes more than a few degrees higher than is being reported by the weather.
 
 [00:57:35] Art Bell:  
-So you think that the reporting is not necessarily accurate?
+So you think that the reporting is not necessarily accurate then?
 
 [00:57:39] Whitley Strieber:  
 Well, I don't think that they, I don't think that they're reporting these from the right places, or maybe they're just shaving a few notches off so that they're
@@ -2901,7 +2901,7 @@ Right.
 Which was, but it was only about thirty seconds in what I would say was normal reality. This one just proceeded. It was like, and I just wondered, you know, who this man was. I've even thought to myself that maybe he was just a perfectly ordinary person who woke me up out of a dead sleep, and I just reacted this way, but I don't think so.
 
 [03:19:15] Caller 22 (Mike):  
-Well, that was you mentioned if I'd read Communion. Now, I read Communion. I read it. I spent the night with it, and I fell asleep that night and I had a an interesting dream, and that's why I was kind of talking to you about this. Yeah. And I in the dream I was just laying there and these apparently tan type beings, small, were just scurrying around at extremely rapid pace, and it was very instantaneous kind of thing. I heard my daughter crying in the bedroom. I woke up, and it was all over. But it was a really weird experience, and that's why I guess I was kind of talking to you a little bit about dreams and you know hey I guess I thought it was a dream, and that's the way I still feel today it was a dream. You know.
+Well, that was you mentioned if I'd read Communion. Now, I read Communion. I read it. I spent the night with it, and I fell asleep that night and I had a an interesting dream, and that's why I was kind of talking to you about this. Yeah. And I in the dream I was just laying there and these apparently tan type beings, small, were just scurrying around at an extremely rapid pace, and it was a very instantaneous kind of thing. I heard my daughter crying in the bedroom. I woke up, and it was all over. But it was a really weird experience, and that's why I guess I was kind of talking to you a little bit about dreams and you know hey I guess I thought it was a dream, and that's the way I still feel today it was a dream. You know.
 
 [03:19:58] Whitley Strieber:  
 Well, these experiences are, you know, they feel real, but they unfold like dreams. That type of experience does. I had I went through a long period of time in the late '80s trying to decide, like when I wanted to keep writing about this, but what do you write about? How do you choose? What was a dream and what was not a dream? It was really a hard choice to make in some cases because I was never certain that I was certain that all of it wasn't a dream because even then there were enough physical experiences like I had these nine knocks on the side of my house one night. There were not a dream. There was no question about what they were, they were, A, impossible, B, delivered with perfect precision beyond anything I had ever heard in my life before, and, C, my cats reacted to them just like I did.
