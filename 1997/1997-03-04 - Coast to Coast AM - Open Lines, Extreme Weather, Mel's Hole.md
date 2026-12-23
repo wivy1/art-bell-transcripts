@@ -2195,7 +2195,7 @@ I'll tell you, you are a cool customer.
 Thank you.
 
 [01:52:10] Art Bell:  
-All right, thank you, sir, for the call. Have a good morning. How about the rest of you? Brush your teeth. Look down a little bit. You're brushing your teeth and. What is that? This little looks like a. What is it? Partridge hair. Three sixes. There they are. What would you do? East of the Rockies, you're on the air. Good morning.
+All right, thank you, sir, for the call. Have a good morning. How about the rest of you? Brush your teeth. Look down a little bit. You're brushing your teeth and. What is that? This little looks like a. What is it? Part your hair. Three sixes. There they are. What would you do? East of the Rockies, you're on the air. Good morning.
 
 [01:52:35] Caller 34 (Ben):  
 Good morning, Art. Is 707 a new area code?
