@@ -115,7 +115,7 @@ Yeah, like your-
 Actually, we'll give you a website. You can go and listen yourself to what you call the top ones on our website if you wish. What we try to present on each new program are the latest ones. Some of them are chilling. Some of them not. What we're trying to do is give you an example of everything that comes through, so you can kind of begin to draw your own conclusions about the nature of the other side.
 
 [00:24:55] Caller 2 (Martin):  
-Oh, the other side, yes. All righty, thank you, Art. I appreciate it.
+Oh, the other side, yes. All righty. Thank you, Art. I appreciate it.
 
 [00:25:00] Art Bell:  
 You're very welcome, and have a good night. So again, those of you who would wish to get on the air, we gave you the numbers. Feel free to dial us up and join us. Let's go east of the Rockies this time to Lucas, I think, in St. Louis. Hello, Lucas.
@@ -1773,10 +1773,10 @@ That's all what it comes down to.
 West of the Rockies, Phoenix, Arizona. Robert.
 
 [02:23:23] Caller 14 (Robert):  
-Art, it's a pleasure to speak with you again. Finally,
+Art, it's a pleasure to speak with you again, finally.
 
 [02:23:26] Art Bell:  
-And you, sir,
+And you, sir.
 
 [02:23:27] Caller 14 (Robert):  
 Barbara. Is it possible to record, I guess, family EVP in a place that you've never lived in before? And well, I went blind three years ago, and ever since then, I have been visited by family members, animals, you know, whatever. And I'm just curious. I mean, I don't consider them haunting. I'm just curious, though, as to whether these spirits would have followed me here to Phoenix, and whether or not it would be possible to record them if they were so inclined.
