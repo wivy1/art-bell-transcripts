@@ -475,7 +475,7 @@ Stay careful. Yes, there's almost an obligatory chuckle at the end of any UFO st
 That's absolutely right. When you mention the word, it's so loaded, you know. That's why a lot of scientists prefer to use some other terminology. So it's not fun, but you know, hopefully it'll change over time. The more you know, the more serious information we can get out there, the more and more people will acclimate to it.
 
 [00:40:40] Art Bell:  
-Well said, Leslie Kean. Thank you for being here.
+Well said. Leslie Kean, thank you for being here.
 
 [00:40:42] Leslie Kean:  
 Thanks very much for having me, Art.
@@ -1416,7 +1416,7 @@ Okay, it has been such a pleasure to have the two of you on, Dominick. You've re
 Yeah, `www.lucidity.com`. There's a lot of material up there, both scientific research and excerpts from Stephen's books, and of course our Lucid Dreaming Bootcamp is coming up in April, and the details are posted on the site as well.
 
 [02:36:56] Art Bell:  
-All at the website. All right, Dominick. Thank you for being here, my friend, and good night.
+All at the website. All right, Dominick, thank you for being here, my friend, and good night.
 
 [02:37:00] Dominick Attisani:  
 Thank you very much, Art. Good night.
