@@ -1360,7 +1360,7 @@ I'm not making fun of him at all.
 Even though he comes off the way he does, he's absolutely serious. There are people who live their lives the way J.C. does.
 
 [01:27:53] Caller 21 (Sarah Jane):  
-No, and I'm not making fun of J.C. I hope he's listening. I'm not. I just that I thank you, J.C. for being who he is. All right. And that just to say that he lifted my soul up. But and but anyway, I was going to talk about cloning, but before I do, I was saying that last caller about in the woods, sounds in the woods.
+No, and I'm not making fun of J.C. I hope he's listening. I'm not. I just said that I thank you, J.C. for being who he is. All right. And that just to say that he lifted my soul up. But and but anyway, I was going to talk about cloning, but before I do, I was saying that last caller about in the woods, sounds in the woods.
 
 [01:28:18] Art Bell:  
 Yes.
