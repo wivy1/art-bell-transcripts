@@ -1221,10 +1221,10 @@ So yeah, I'm glad to see at least so far that. Well, I'm sure that there's still
 Actually, that's my attitude as well. I have a strong feeling inside, and I ever, I have ever since I've known Gordon, that he is correct as others are about what's coming. But that doesn't change things really. You've still got to live your life. You've still got to do what you do and care for the ones you love, and you know, try to do your best. And that's what I'm going to do.
 
 [02:22:13] Caller 10 (Larry):  
-Exactly. Exactly. That's my point entirely. And I have others I talk to who are very concerned about this, if not worried. And I just tell them, hey, you know, just keep plugging away. Do what you can as you can, and hopefully, the
+Exactly. Exactly. That's my point entirely. And I have others I talk to who are very concerned about this, if not worried. And I just tell them, hey, you know, just keep plugging away. Do what you can as you can, and hopefully.
 
 [02:22:30] Art Bell:  
-One thing that has dawned on me is that these changes that we've been talking about for so long,
+Now, one thing that has dawned on me is that these changes that we've been talking about for so long,
 
 [02:22:37] Caller 10 (Larry):  
 Right,
@@ -1278,7 +1278,7 @@ That'd be my advice.
 All right, thank you.
 
 [02:23:54] Art Bell:  
-Thank you, and take care. And if you want to do that, you can go to my website and simply go to `www.artbell.com`. Scroll down to the guest listings. You will find the name Gordon-Michael Scallion, and you will see a link there, which says `EarthChanges.com`. Click on that. Go over and take a look at the specific part of the map that concerns you. So, although Gordon produces that map and has for years commercially, you'll notice he's got it on the web, and you can look for yourself. If you don't have a computer, get to a friend or go to a library and get there that way. West of the Rockies, you're on the air. Hi. Hello there. Going twice, on east of the Rockies. You're on the air. All right. Hello.
+Thank you, and take care. And if you want to do that, you can go to my website and simply go to `www.artbell.com`. Scroll down to the guest listings. You will find the name Gordon-Michael Scallion, and you will see a link there, which says `EarthChanges.com`. Click on that. Go over and take a look at the specific part of the map that concerns you. So, although Gordon produces that map and has for years commercially, you'll notice he's got it on the web, and you can look for yourself. If you don't have a computer, get to a friend or go to a library and get there that way. West of the Rockies, you're on the air. Hi. Hello there. Going once. Going twice, on east of the Rockies. You're on the air. All right. Hello.
 
 [02:24:54] Caller 12 (Ben):  
 Art.
@@ -1323,7 +1323,7 @@ Hi, Art. This is Ron from North Carolina.
 Hi, Ron.
 
 [02:27:12] Caller 13 (Ron):  
-I've got some things I think that can tie us all together. If you'll allow me to go on.
+I've got some things I think that can tie this all together. If you'll allow me to go on.
 
 [02:27:18] Art Bell:  
 Go on.
