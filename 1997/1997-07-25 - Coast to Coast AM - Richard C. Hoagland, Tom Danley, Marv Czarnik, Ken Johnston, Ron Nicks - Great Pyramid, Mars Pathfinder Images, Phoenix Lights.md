@@ -155,7 +155,7 @@ Really? Yeah. You didn't note any artifacts of a celebration, did you?
 No, no. At the time, it was strictly rough hewn stone.
 
 [00:20:01] Art Bell:  
-All right. All right, Tom. Hold on, and Richard, hang tight. Richard is going to be changing to a better phone during this break, and we'll be back, and we'll find out what's going on in Egypt. It is interesting, isn't it? I'm Art Bell and this is CBC reminding you. By the way, my book, The Quickening, is now available just about everywhere in America. Barnes and Noble, bookstores everywhere, Borders, Waldenbooks, that sort of thing. The Quickening by Art Bell, available all
+All right. All right, Tom. Hold on, and Richard, hang tight. Richard is going to be changing to a better phone during this break, and we'll be back, and we'll find out what's going on in Egypt. It is very, very interesting, isn't it? I'm Art Bell and this is CBC reminding you. By the way, my book, The Quickening, is now available just about everywhere in America. Barnes and Noble, bookstores everywhere, Borders, Waldenbooks, that sort of thing. The Quickening by Art Bell, available all
 
 [00:21:11] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -314,7 +314,7 @@ Right. Right. So there are two.
 Now you're describing it as a room, but again, I want to suggest it probably was not an intended room. They probably reached a point where they thought something is very near us. Let's enlarge it.
 
 [00:32:44] Tom Danley:  
-Yep. Yeah, it's certainly not hewn out with the precision of most of the other places I went in. You know, where they bother to make square corners and stuff like that. This is basically just carved out and much much than the tunnel was to begin with.
+Yep. Yeah, it's certainly not hewn out with the precision of most of the other places I went in. You know, where they bother to make square corners and stuff like that. This is basically just carved out and much, much bigger than the tunnel was to begin with.
 
 [00:33:02] Richard C. Hoagland:  
 Now Tom, this is all done by hand. Describe the conditions under which you found yourself.
@@ -590,7 +590,7 @@ Right. We have waited. Now what have we seen? Are we there?
 Given what we are going to announce tonight, and we have chosen this program, the Art Bell Show, on the morning of the 26th, which will take place in another half hour, all right, in the United States, to make a rather remarkable major announcement of a discovery we have made, our team, our effort, our enterprise mission here, in terms of the Pathfinder data, there is now no doubt in my mind that (a) we are on Mars, (b) we are at 19.5, and this was part of the plan. See, the problem is that we're the three of us, Ken and Marvin, myself, are approaching this from a technical engineering perspective. The problem is that the guys on the other side, the guys who are running the politics of this, approaching it from a political perspective. So their decisions are difficult sometimes to reverse engineer because they can change. It's like a pitcher who throws a change up at the last minute. Sure. And what we're looking for here is the larger pattern that is being served by the various events and the various facts we uncover. Well, we have now discovered the missing puzzle pieces, and it has to do with Pathfinder's specific. And I'm going to say it on the air tonight. Apparently serendipitous, surreptitious mission. There are two missions going on. There's the mission we're getting to see on television, which is kind of Mickey Mouse, and our guys are going to describe that in a minute, and then there apparently is the real mission where we have had a major leak, a major insight, a window into what Pathfinder is really doing there, and we're going to describe what that entails, where the data is, how to look at it on the website, and the steps we're going to take in the coming days, including the invitation to your audience to help us verify this discovery as we proceed through the rest of this mission.
 
 [00:59:00] Art Bell:  
-All right. Well, so far, from a layman's point of view, and any of you are welcome to comment on this. All I've seen them find is red rocks, without major change from what they would expect to find from a red rock here on Earth. Now, that wrong?
+All right. Well, so far, from a layman's point of view, and any of you are welcome to comment on this. All I've seen them find is red rocks, without major change from what they would expect to find from a red rock here on Earth. Now, is that wrong?
 
 [00:59:17] Richard C. Hoagland:  
 That's partially partly correct. What apparently is going on is that we're being shown red rocks. But if you start looking at the photographs on the NASA website, which of course now after Phoenix, I've had extensive time to go onto the web, download, look at meticulously, you find some astonishing weirdness in the way this data is being laid out. Most of the people out there tonight who have computers may have started with these little handheld scanners. You probably had one yourself, Art, before we had the big flatbed.
@@ -782,7 +782,7 @@ Well, I didn't because I didn't have a physics reason. I was looking at it symbo
 All right, either Marv or Ken, gentlemen, regarding the location that we are now presently said to be on at Mars, on Mars, is there anything that either one of you have seen, and I know we'll go into detail, that does not look like rocks? I mean, that suggests there is any unnatural formation or something that shouldn't be there.
 
 [01:18:03] Marv Czarnik:  
-This is Marv. I was reviewing the images again tonight, and there's one of the more recent panoramics. It's number eighty-one two hundred five in NASA's numbering system on the website, and if you go to the far right of that image, you see some things on the horizon that look extremely interesting. Vertical sides to formations, and unfortunately, you know, you would just love to go there and get a look but unfortunately NASA says that the maximum range of the rover is 500 meters you know, which is less than the half a mile that Richard mentioned earlier, and not very far, not far enough to go investigate that interesting looking object.
+This is Marv. I was reviewing the images again tonight, and there's one of the more recent panoramics. It's number eighty-one two hundred five in NASA's numbering system on the website, and if you go to the far right of that image, you see some things on the horizon that look extremely interesting. Vertical sides to formations, and unfortunately, you know, you would just love to go there and get a closer look but unfortunately NASA says that the maximum range of the rover is 500 meters you know, which is less than the half a mile that Richard mentioned earlier, and not very far, not far enough to go investigate that interesting looking object.
 
 [01:19:05] Art Bell:  
 Would they have had enough time in this signal loss period to have gone to investigate this sort of thing?
@@ -848,7 +848,7 @@ The talk station, AM 1500 KSTP.
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:23:02] Art Bell:  
-That's who we are, and I've got several guests right now: Richard C. Hoagland, with Marv Czarnik and Ken Johnston, both NASA veterans. Richard C. Hoagland is telling us that present location or near the present location, where Pathfinder is and Rover, there is a city buried beneath that entire area, that floodplain area, and that I believe is what NASA is really investigating. I think that's exactly what he's telling us. If I'm wrong, we'll find out in a moment. All right, I am receiving many, many faxes from the Phoenix area. Richard C. Hoagland suggested there would be an occurrence between the 20th and the 26th that would be connected to Phoenix or have to do with Phoenix. And Richard, all the people want to know exactly what it is you think occurred.
+That's who we are, and I've got several guests right now: Richard C. Hoagland, with Marv Czarnik and Ken Johnston, both NASA veterans. Richard C. Hoagland is telling us that at the present location or near the present location, where Pathfinder is and Rover, there is a city buried beneath that entire area, that floodplain area, and that I believe is what NASA is really investigating. I think that's exactly what he's telling us. If I'm wrong, we'll find out in a moment. All right, I am receiving many, many faxes from the Phoenix area. Richard C. Hoagland suggested there would be an occurrence between the 20th and the 26th that would be connected to Phoenix or have to do with Phoenix. And Richard, all the people want to know exactly what it is you think occurred.
 
 [01:23:58] Richard C. Hoagland:  
 Well, I didn't say it was going to be in Phoenix. I said it was going to be part of this whole connection, which links the Moon, Phoenix, Giza, and Mars.
@@ -1655,7 +1655,7 @@ Well, there's a correlation to the question. If you go and look at the website f
 Yeah.
 
 [02:23:52] Richard C. Hoagland:  
-For NASA, not to tout it, to brag about it, to send it all over, but to withdraw it, to hide it, is very telling.
+For NASA, not to tout it, to brag about it, to send it all over, but to withdraw it, to hide it, is very, very telling.
 
 [02:24:02] Art Bell:  
 Well, unless they just hate you so much, Richard, that they said let's pull this photograph. It'll drive Richard C. Hoagland absolutely out of his mind. Ron, do you want to?
@@ -1787,7 +1787,7 @@ Is what they look like.
 I agree with that.
 
 [02:32:54] Ron Nicks:  
-And I just say what they look like. I don't know what they are, but there's more pieces of evidence that to lead you to say, well, gosh, you know, there are some interesting edges on these things that you can see, and the whole where we I think do have agreement with the conventional wisdom and everything else about a catastrophic flood. These features appear to have withstood that flood, and whatever remnants are left is what we're looking at. But they still retain some interesting characteristics and structure, which is just not real easy to explain. Floods like that, why wouldn't it smooth everything over and fill it in, make it all nice and rounded? Well, that's not the way it is. You know, you look at those; that's not the way those two features are, and that just needs to be answered,
+And I just say what they look like. I don't know what they are, but there's more pieces of evidence that tend to lead you to say, well, gosh, you know, there are some interesting edges on these things that you can see, and the whole where we I think do have agreement with the conventional wisdom and everything else about a catastrophic flood. These features appear to have withstood that flood, and whatever remnants are left is what we're looking at. But they still retain some interesting characteristics and structure, which is just not real easy to explain. Floods like that, why wouldn't it smooth everything over and fill it in, make it all nice and rounded? Well, that's not the way it is. You know, you look at those; that's not the way those two features are, and that just needs to be answered,
 
 [02:33:46] Art Bell:  
 Ron. For the audience, because of what you're because what you're saying is so important. Would you be willing to go over, please, Ron, some of your background? I know you were with Parsons Engineering,
@@ -1856,7 +1856,7 @@ So this is not a result of cheaper, faster, quicker, whatever.
 Well, I don't know whether it is or not, but it certainly isn't what we're capable of doing.
 
 [02:39:17] Richard C. Hoagland:  
-When you look at the quality of this super resolution view, and then you go to the Ames website where the background and the other examples, which by the way, you'll find this gentleman very interesting, the prime example of what the capability of the super resolution technology is capable of producing. Yes. Is a dollar bill. It's the Masonic emblem in the middle of E Pluribus and they've split it in half, and they show you the left half without the technology, and the right half after they stitch together x number of pictures, and there's a stunning eight to one improvement in resolution. So the very hallmark of the group doing this is, if I may say, very, very Masonic.
+When you look at the quality of this super resolution view, and then you go to the Ames website where the background and the other examples, which by the way, you'll find this gentleman very interesting, the prime example of what the capability of the super resolution technology is capable of producing. Yes. Is a dollar bill. It's the Masonic emblem in the middle of E Pluribus Unum and they've split it in half, and they show you the left half without the technology, and the right half after they stitch together x number of pictures, and there's a stunning eight to one improvement in resolution. So the very hallmark of the group doing this is, if I may say, very, very Masonic.
 
 [02:40:06] Art Bell:  
 Well, you may say that.
@@ -2588,7 +2588,7 @@ Well, in the classical equations of Maxwell, in the work of Lord Kelvin, who was
 This goes to the earlier ad hominem attack question, by the way.
 
 [03:15:07] Richard C. Hoagland:  
-And in a whole series of mathematical papers from the 20s on through the 70s and 80s, in the mathematical literature, which is a subset of, you know, topologists, a subset of mathematicians, there is a whole field called hyperdimensional topology, which models higher dimensional sets. And when you rotate these models in the mathematics in your mind's eye in the conceptual frame, they produce vorticular motion at 19.5 degrees in a three-dimensional sphere. And isn't it that we find a lot of stuff occurring at exactly that latitude, all over the solar system, and beyond?
+And in a whole series of mathematical papers from the 20s on through the 70s and 80s, in the mathematical literature, which is a subset of, you know, topologists, a subset of mathematicians, there is a whole field called hyperdimensional topology, which models higher dimensional sets. And when you rotate these models in the mathematics in your mind's eye in the conceptual frame, they produce vorticular motion at 19.5 degrees in a three-dimensional sphere. And isn't it curious that we find a lot of stuff occurring at exactly that latitude, all over the solar system, and beyond?
 
 [03:15:52] Art Bell:  
 All right, first-time caller line. You're on the air with Richard C. Hoagland. Hi, where are you?
