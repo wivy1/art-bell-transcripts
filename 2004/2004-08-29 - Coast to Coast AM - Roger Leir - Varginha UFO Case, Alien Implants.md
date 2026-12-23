@@ -1844,7 +1844,7 @@ Well, this episode occurs and a weekend happens. The husbands didn't come home, 
 Oh, gee. Well, how about the Brazilian press. How did it treat the whole thing? I mean, there would be it would be a big story. If not here, then there at least.
 
 [02:26:22] Roger Leir:  
-Big big story. Headlines in most of the major newspapers. A lot of TV. In fact, when I was there, I did on the spot TV, two radio programs, and these remote units are broadcast out to millions of people who get these channels in Brazil. Very very open. Not unusual there to see you know OVNI hovering above São Paulo or above the capital Brasilia as a headline in the paper, and people don't really get too excited.
+Big big story. Headlines in most of the major newspapers. A lot of TV. In fact, when I was there, I did on the spot TV, two radio programs, and these remote units are broadcast out to millions of people who get these channels in Brazil. They're very, very open. Not unusual there to see you know OVNI hovering above São Paulo or above the capital Brasilia as a headline in the paper, and people don't really get too excited.
 
 [02:26:59] Art Bell:  
 Well, that was going to be my question: How Brazilians react compared to U.S. citizens?
