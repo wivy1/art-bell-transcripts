@@ -476,7 +476,7 @@ No, there are people out there that I'm sure would love to create a feud.
 Yeah, they always do that. You know, it just hasn't happened.
 
 [00:49:19] Richard C. Hoagland:  
-And when David and I cooked up this little thing we're going to do tonight, the first person I picked up the phone and called was you, because you and I started this on the air many, many years ago, discussing the backdrop to the new physics that Gene Mallove gave his life for, which is a complete revolution in the paradigm that is not being discussed in any mainstream halls, any mainstream venues. In fact, what I like to do to kind of intro this section of the program tonight is to read a short section. And I know you hate reading, but-
+And when David and I cooked up this little thing we're going to do tonight, the first person I picked up the phone and called was you, because you and I started this on the air many, many years ago, discussing the backdrop to the new physics that Gene Mallove gave his life for, which is a complete revolution in the paradigm that is not being discussed in any mainstream halls, any mainstream venues. In fact, what I'd like to do to kind of intro this section of the program tonight is to read a short section. And I know you hate reading, but-
 
 [00:49:56] Art Bell:  
 Yeah, I do.
