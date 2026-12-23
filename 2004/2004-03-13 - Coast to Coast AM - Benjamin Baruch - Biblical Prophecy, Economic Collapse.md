@@ -473,7 +473,7 @@ Ah, bug off!
 What's that?
 
 [00:39:46] Art Bell:  
-I'm kidding you! I'm kidding you. Go on.
+Kidding you! I'm kidding you. Go on.
 
 [00:39:49] Caller 10 (Blaine):  
 Gotcha. Back in 95, 96, I remember you were talking about and this. You were talking about homosexuality, and you were kind of talking about it not in a judgmental way. Certainly, you always you know seem to be open to everything, but sort of distanced. Like I just don't understand that. I don't see that. And I heard you a couple of weeks ago.
@@ -506,7 +506,7 @@ Well, you've always been like really fair and open minded, and it's been a pleas
 Thank you. I kind of pride myself on presenting different things to you all. Some things, you know, are pretty out there, and you-it's up to you as adults to make your own minds up about whether it's truth or trash.
 
 [00:42:05] Caller 10 (Blaine):  
-That's it. That's it. That's what you know dragged me in at the start, and that's what's kept me listening for years, and what will keep me listening.
+That's it. That's it. That's what you know dragged me in at the start, and that's what kept me listening for years, and what will keep me listening.
 
 [00:42:12] Art Bell:  
 And it'll keep me honest. I listen. I appreciate your call.

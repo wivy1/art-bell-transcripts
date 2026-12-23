@@ -424,7 +424,7 @@ I don't have it. I don't have one.
 Yeah, it's a pleasure to talk to you, Art.
 
 [00:38:42] Art Bell:  
-And to you.
+And you.
 
 [00:38:43] Caller 7 (Mark):  
 My mother has been listening to you and George Noory for years.

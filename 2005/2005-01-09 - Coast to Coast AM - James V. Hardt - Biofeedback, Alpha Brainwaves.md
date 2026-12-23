@@ -176,7 +176,7 @@ Hello. Hello.
 Hello. Turn your radio off, please.
 
 [00:18:16] Caller 4:  
-Yeah, I can do that.
+Yeah, I did that.
 
 [00:18:17] Art Bell:  
 That's the first thing you should do, yes, sir.
