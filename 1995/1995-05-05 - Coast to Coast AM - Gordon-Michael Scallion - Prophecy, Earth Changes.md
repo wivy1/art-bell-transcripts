@@ -1260,7 +1260,7 @@ Yes, sir.
 I was wondering about the sun. You said there's going to be two suns. Will the sun split, or will it just- Where will the other sun come from?
 
 [02:01:40] Gordon-Michael Scallion:  
-I've done an article on it in our newsletter. It's a past issue. If you want all the details, it's available there. But generally, what I've seen in the vision is that another sun moves. We the Earth itself doesn't move into another orbit, but another another sun moves in almost. In the vision, it was like it just appeared, but I was aware that that it had moved outside of our system and entered into and entered into our system, and it literally appeared overnight. And again, you have to remember that this would be like a star. If you could imagine at night looking at the brightest star, you can see it would be like that during the day. It would be clearly visible, and then you would know that this is a tiny another sun, but it would be clearly there. So how how it happens and the whole dynamics of that is another matter entirely. But it it comes from outside of our system, really.
+I've done an article on it in our newsletter. It's a past issue. If you want all the details, it's available there. But generally, what I've seen in the vision is that another sun moves. We the Earth itself doesn't move into another orbit, but another another sun moves in almost. In the vision, it was like it just appeared, but I was aware that that it had moved outside of our system and entered into and entered into our system, and it literally appeared overnight. And again, you have to remember that this would be like a star. Like you could imagine at night looking at the brightest star, you can see it would be like that during the day. It would be clearly visible, and then you would know that this is a tiny another sun, but it would be clearly there. So how how it happens and the whole dynamics of that is another matter entirely. But it it comes from outside of our system, really.
 
 [02:02:47] Art Bell:  
 All right, sir. Thank you. Fascinating. First-time caller line. You're on the air with Gordon-Michael Scallion.
@@ -1367,7 +1367,7 @@ When I was in the Great Pyramid and internal to it, I had all kinds of incredibl
 Can you tell us some about the pyramids? I'm fascinated. Many people are fascinated by them, and and I didn't realize you'd had that experience. So tell us.
 
 [02:10:26] Gordon-Michael Scallion:  
-The one the the Pyramid is the is the is one of the oldest structures, and it- when I was there, I actually had a chance to to watch it in a vision. Instead of vision being a few seconds like it normally is, I watched a vision that lasted for probably 15 minutes at a time, and I actually watched the construction. I watched the the whole land and-
+The one the the Great Pyramid is the is the is one of the oldest structures, and it- when I was there, I actually had a chance to to watch it in a vision. Instead of vision being a few seconds like it normally is, I watched a vision that lasted for probably 15 minutes at a time, and I actually watched the construction. I watched the the whole land and-
 
 [02:10:52] Art Bell:  
 You watched the construction?
