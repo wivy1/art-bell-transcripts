@@ -559,7 +559,7 @@ While all this was obviously going on, huh?
 Yes, and then she went around the front, unlocked it, and went in, and went back to that back door, and that door was unlocked, and no one was there, and I was looking out every window in that house to make sure that you know nobody came running out of there because it is a college town.
 
 [00:38:44] Art Bell:  
-I've got to go at that point. Thank you. This is Ghost to Ghost AM. Good morning, everybody. I'm Art Bell, and tonight we're telling only ghost stories. That's all we're doing- ghost stories. If you don't have a ghost story, don't call. And it better be a good one too. And we're only taking quality ghost photographs sent to my esteemed webmaster. If you have a ghost photograph that just won't quit- not smoke, not, you know, camera straps or anything like that- we want the real McCoy. Send it to webmaster at `artbell.com`, and we will post it tonight during the program. You can go look at them. By the way, I've got my own webcam. Remember when you were a kid? Well, wait till you see what the results are with me earlier tonight on my webcam, it says volumes about my mood. You know, I look at my own webcam picture and it scares me. I did that myself. I look at that and I go, "Oh, my God, what's in me?" You know, maybe that's a good question. What's in me? You take a look at that. Do I have my evil side? God, I look terrible, absolutely terrible. West of the Rockies, you're on the air. Hello.
+I've got to go at that point. Thank you. This is Ghost to Ghost AM. Good morning, everybody. I'm Art Bell, and tonight we're telling only ghost stories. That's all we're doing- ghost stories. If you don't have a ghost story, don't call. And it better be a good one too. And we're only taking quality ghost photographs sent to my esteemed webmaster. If you have a ghost photograph that just won't quit- not smoke, not, you know, camera straps or anything like that- we want the real McCoy. Send it to webmaster at `artbell.com`, and we will post it tonight during the program. You can go look at it. By the way, I've got my own webcam. Remember when you were a kid? Well, wait till you see what the results are with me earlier tonight on my webcam, it says volumes about my mood. You know, I look at my own webcam picture and it scares me. I did that myself. I look at that and I go, "Oh, my God, what's in me?" You know, maybe that's a good question. What's in me? You take a look at that. Do I have my evil side? God, I look terrible, absolutely terrible. West of the Rockies, you're on the air. Hello.
 
 [00:40:40] Caller 9 (Andrew):  
 Hello there.
@@ -613,7 +613,10 @@ Yep,
 Kind of a crow's nest.
 
 [00:42:24] Art Bell:  
-No, I can picture it. I've seen the buildings. Okay.
+No, I can picture it. I've seen the buildings.
+
+[00:42:26] Caller 9 (Andrew):  
+Okay.
 
 [00:42:27] Caller 9 (Andrew):  
 Well, we got in there, and the whole downstairs was all marble. I think it had been redone in the '20s and kind of Art Deco style, and there was dust and cobwebs everywhere. And we started setting up our equipment and looking around, and mostly, we were using the film as an excuse to goof off because it was just such a tremendously interesting playground, you know. And to have the keys to this place, I felt like I was getting away with something. But we started hearing banging noises coming from the upper floors, and we hadn't been up there yet, so we didn't know if anyone was in the building or not. And so we went up and checked it out. Two of us did, and we had our girlfriends there. They stayed downstairs. They didn't want to go up, and there was no one there. So we came back down. We looked in all the courtrooms, and believe me, the courtrooms were lavish. You know, dark varnished wood.
