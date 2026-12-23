@@ -1592,7 +1592,7 @@ I just wanted to let you know that I used to be a former editor of the Green Egg
 Hot dog. Okay.
 
 [01:32:24] Caller 4 (Joy):  
-And my husband was the original editor. He actually did a mimeograph back in the sixties.
+And my husband was the original editor. He actually did it on mimeograph back in the sixties.
 
 [01:32:32] Art Bell:  
 The Green Egg. What is that anyway? It's a publication, right?

@@ -1379,7 +1379,7 @@ Oh, okay.
 Near Columbus.
 
 [02:10:08] Linda S. Godfrey:  
-Okay, I've had a long, long-standing werewolf habitat or wolfman habitation situation going on, not too far from Columbus, and I found quite a few sightings in Columbus. And I'll also say that Wisconsin has the same sort of historic background to what they called the werewolf, or or we now call werewolves, where you have these German emigrants who bring these cultural tales and cultural beliefs with them, and they seem to manifest here as well as they did there.
+Okay, I've had a long, long-standing werewolf habitat or wolfman habitation situation going on, not too far from Columbus, and I found quite a few sightings in Columbus. And I'll also say that Wisconsin has the same sort of historic background to what they called the werewolf, or or we now call werewolves, where you have these German immigrants who bring these cultural tales and cultural beliefs with them, and they seem to manifest here as well as they did there.
 
 [02:10:44] Caller 11 (James):  
 Exactly, it's lycanthropy, and and that's what I'm saying. Anyways, he still exists. I have an experience with him that I talk about sometimes, but it's a long story, and I'm sure you'd be bored with it. But

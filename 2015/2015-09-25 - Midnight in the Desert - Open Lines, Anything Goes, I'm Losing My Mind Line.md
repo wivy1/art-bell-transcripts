@@ -2172,7 +2172,7 @@ Yep.
 Take care. Let's punch next. Hello there. You're on the air.
 
 [01:48:52] Caller 27 (John):  
-Hi, my name is John. I'm a first-time caller.
+Hi, my name is John. I'm first time caller.
 
 [01:48:55] Art Bell:  
 Yeah. Hey, John.

@@ -984,7 +984,7 @@ All right,
 Thank you.
 
 [01:56:17] Art Bell:  
-All right, thank you very much. There are all these groups that spring up that support the show. Thank you all.
+All right, thank you very much. There are all these groups that spring up to support the show. Thank you all.
 
 [01:56:22] Jim Elvidge:  
 If I may, Art,

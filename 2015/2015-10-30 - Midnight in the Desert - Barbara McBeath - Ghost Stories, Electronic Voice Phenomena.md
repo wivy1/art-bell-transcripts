@@ -371,7 +371,7 @@ All right, Art, take care.
 Take care. Let's take one more quickly. Hello there. You are on Dead Air.
 
 [00:32:48] Caller 2 (Ed):  
-Good evening, Art. It's Ed from New Jersey. How are you doing?
+Good evening, Art. It's Ed from New Jersey. How you doing?
 
 [00:32:52] Art Bell:  
 Hi, Ed. New Jersey, back to the East Coast again. All right.
