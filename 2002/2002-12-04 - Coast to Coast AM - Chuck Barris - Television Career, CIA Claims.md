@@ -560,7 +560,7 @@ You can't do it. You can't watch.
 They don't. They don't move me. I mean, I don't find anything you know exciting about them. But
 
 [00:30:49] Art Bell:  
-Well, that's what a lot of people said about your show, though.
+Well, that's what a lot of people said about your shows, though.
 
 [00:30:52] Chuck Barris:  
 Oh yeah.
@@ -632,7 +632,7 @@ Well, you know, I again I don't think this is a great attitude. I mean, you go u
 No, that's fine.
 
 [00:34:57] Chuck Barris:  
-I go out in television, and you're out there. These people feel that they have a kind of familiarity with you, and you should accept that, and there shouldn't be anything wrong with that, and you actually should embrace it. I mean, this is what you're doing, and these people, everybody's got a right to feel that way. Why you should feel angry about it and something like that? I again, I don't think it's right. Yet that's what I did. That was the reaction I had. Like leave me alone. You know, I just want to eat my little sandwich and have a cup of coffee here. Which is again, I think wrong. I don't know if I'll ever. You were talking about my age. I'm seventy three.
+I go out on television, and you're out there. These people feel that they have a kind of familiarity with you, and you should accept that, and there shouldn't be anything wrong with that, and you actually should embrace it. I mean, this is what you're doing, and these people, everybody's got a right to feel that way. Why you should feel angry about it and something like that? I again, I don't think it's right. Yet that's what I did. That was the reaction I had. Like leave me alone. You know, I just want to eat my little sandwich and have a cup of coffee here. Which is again, I think wrong. I don't know if I'll ever. You were talking about my age. I'm seventy three.
 
 [00:35:38] Art Bell:  
 Seventy three.
@@ -863,7 +863,7 @@ Well, I'm not going to talk about it. I wrote the book.
 Well, all right, let's see.
 
 [00:52:19] Chuck Barris:  
-And they made the movie, and the movie is you know with George Clooney and Julia Roberts and Drew Barrymore. It's really good, and it's opening up the end of the year. And both those things. Well, the movie tells the story of the book.
+And they made the movie, and the movie is you know with George Clooney and Julia Roberts and Drew Barrymore. It's really good, and it's opening up at the end of the year. And both those things. Well, the movie tells the story of the book.
 
 [00:52:31] Art Bell:  
 Is that going to be a December movie?
@@ -953,7 +953,7 @@ We always sent chaperone, and then on many occasions,
 That there must be a lot of stories with that alone.
 
 [00:57:06] Chuck Barris:  
-Oh, there was there were a couple of books the kids wrote. I mean, yeah, there were plenty of stories about that alone. But I was I'd catch a trip now and then. You know, I go chaperone a trip to Pamplona and watch the bulls run. You know, or go off to here or go off to there.
+Oh, there was there were a couple of books the kids wrote. I mean, yeah, there were plenty of stories about that alone. But I was I'd catch a trip now and then. You know, I'd go chaperone a trip to Pamplona and watch the bulls run. You know, or go off to here or go off to there.
 
 [00:57:24] Art Bell:  
 Go off to here or there,
@@ -1037,7 +1037,7 @@ You know, I couldn't get the baseball scores, the basketball scores, you know, a
 So were you alone most of that time? The time you were in France?
 
 [01:01:20] Chuck Barris:  
-No, I was married for part of that time, and you know, I had friends there, other writers who were my friends previously who lived there, and gave me the idea going there. It was great. I mean, I lived in the south of France, I had this great little house overlooking the Mediterranean, a little little speedboat, and I played pool and the you know bocce in the town square in the afternoon, and it was fun. It was great. But then all of a sudden, like you just looked up. I looked up one day and wondered what I was doing there.
+No, I was married for part of that time, and you know, I had friends there, other writers who were my friends previously who lived there, and gave me the idea of going there. It was great. I mean, I lived in the south of France, I had this great little house overlooking the Mediterranean, a little little speedboat, and I played pool and the you know bocce in the town square in the afternoon, and it was fun. It was great. But then all of a sudden, like you just looked up. I looked up one day and wondered what I was doing there.
 
 [01:02:01] Art Bell:  
 Time to go home.
@@ -1211,7 +1211,7 @@ But I wouldn't.
 Yeah. Toward the end of the Gong Show, you said you did ridicule. What happened at towards the very end of the Gong Show? I mean,
 
 [01:15:28] Chuck Barris:  
-Oh, well, at the end of the Gong Show, I think that a lot of stuff was coming to a confluence. There were just converging, and I was tired. I was fatigued. The shows were going through a bad time. That the country was not, you know, the country was going through a pretty clean time. Jerry Falwell is chasing me, and these are for shows that you know that I was doing at that time. And I was doing the Gong Show, and it was a murderous schedule. And one day I was standing on my mark, waiting for a commercial break, and I watched the audience. They were going crazy. The band was having, you know, screaming and yelling, and I just had it, you know, and broke out and it was sweat, and I was standing there, and the makeup girl was trying to pat me down, and I said, you know, I don't really, I just love to just quit. She said, why don't you? And I said, well, and I did.
+Oh, well, at the end of the Gong Show, I think that a lot of stuff was coming to a confluence. They were just converging, and I was tired. I was fatigued. The shows were going through a bad time. That the country was not, you know, the country was going through a pretty clean time. Jerry Falwell is chasing me, and these are for shows that you know that I was doing at that time. And I was doing the Gong Show, and it was a murderous schedule. And one day I was standing on my mark, waiting for a commercial break, and I watched the audience. They were going crazy. The band was having, you know, screaming and yelling, and I just had it, you know, and broke out and it was sweat, and I was standing there, and the makeup girl was trying to pat me down, and I said, you know, I don't really, I just love to just quit. She said, why don't you? And I said, well, and I did.
 
 [01:16:33] Art Bell:  
 What did Jerry Falwell say about you? He's coming after a lot of people. Oh, believe me, Jerry. Jerry typically goes out and he says something so intolerably outrageous, and then ends up apologizing for it later. How did he come after you?
@@ -1565,7 +1565,7 @@ That's right, and then somebody would say, "Well, how about night when you went 
 You needed work.
 
 [01:36:11] Chuck Barris:  
-You bet. So you know, I got that job, and then Dick and I became friends because Dick knew that you know that this was a life preserver to a certain extent, and we remained friends for I don't know, almost fifty years, I guess, and that's where I was during that whole thing.
+You bet. So you know, I got that job, and then Dick and I became friends because Dick knew that you know that this was a life preserver to a certain extent, and we remained friends for I don't know, it's been almost fifty years, I guess, and that's where I was during that whole thing.
 
 [01:36:33] Art Bell:  
 You remember the game show scandals?
@@ -1859,7 +1859,7 @@ I think in the country, it's not far off from the norm. I think the country goes
 And was it per? Did you keep stats? In other words, fairly real?
 
 [01:57:11] Chuck Barris:  
-Yeah, basically we could at least we could do a medium statistical number that wasn't. It didn't have to be a huge number. Wow. But you know something most married couples do not respect each other, and another aspect of it is that most married couple the couples that do have respect for each other aside from love but respect never did the Newlywed Game, so we had couples that coming in, you know, were only the minority really, you know, had a great love or respect for each other. The others didn't care. They were young, they were newlywed, and they it was a really condemnation of marriage in a sense.
+Yeah, basically we could at least we could do a medium statistical number that wasn't. It didn't have to be a huge number. Wow. But you know something most married couples do not respect each other, and another aspect of it is that most married couples, the couples that do have respect for each other aside from love but respect never did the Newlywed Game, so we had couples that coming in, you know, were only the minority really, you know, had a great love or respect for each other. The others didn't care. They were young, they were newlywed, and they it was a really condemnation of marriage in a sense.
 
 [01:57:56] Art Bell:  
 Did you did that work on you? I mean, did it work?
