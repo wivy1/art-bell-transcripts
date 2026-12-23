@@ -584,7 +584,7 @@ Exactly.
 I don't know. Maybe they want to confuse the bars so they don't know when to open or close. I don't know.
 
 [00:44:15] Art Bell:  
-And the International Space Station, by the way, has once again been delayed for financial reasons, I suppose. Sad to hear because it doesn't look like Mir is going to last very much longer.
+And the International Space Station, by the way, has once again been delayed. Financial reasons, I suppose. Sad to hear because it doesn't look like Mir is going to last very much longer.
 
 [00:44:30] Albert Taylor:  
 Well, they spent three times the budget that was originally projected for the space station. It's gone through numerous redesigns. I think when I was there, we were in our fourth redesign, and that was because of Clinton coming into office. So I'm really saddened by that because the first element launch should have been off like last year or maybe a year ago. And as a taxpayer and a space enthusiast, it really that's very very saddening and disappointing.

@@ -299,7 +299,7 @@ Okay, now I will tell you exactly that I believe in this coming May in this deba
 Yes, sir.
 
 [00:22:46] Zahi Hawass:  
-And this tunnel was. We would like to reopen it again because we'd like this is cutting exactly the middle of the Sphinx, and I believe when we open it, we can really understand exactly what's underneath the Sphinx.
+And this tunnel was. We would like to reopen it again because we'd like this is cutting exactly in the middle of the Sphinx, and I believe when we open it, we can really understand exactly what's underneath the Sphinx.
 
 [00:23:03] Art Bell:  
 I saw some video of you standing right at that opening, saying that yes, you were going to open it and investigate.

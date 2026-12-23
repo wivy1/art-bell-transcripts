@@ -773,7 +773,7 @@ Oh.
 Oh yeah.
 
 [00:36:29] Caller 9 (James):  
-I'm not surprised. I do enjoy your show. Sometimes I'm asleep when it comes on because of my schedule. But I do enjoy it when I can listen to it. What I was calling about is, in regards to truck driving, is that there seems to be some spots. Like I drive all around the U.S. and I drive up into Canada, up into Ontario, Quebec. There seems to be some spots in the states where, like, for lack of a better phrasing for it, time seems to pass a bit faster.
+I'm not surprised. I do enjoy your show. Sometimes I'm asleep when it comes on because of my schedule. But I do enjoy it when I can listen to it. What I was calling about is, in regards to truck driving, is that there seems to be some spots. Like I drive all around the U.S. and we drive up into Canada, up into Ontario, Quebec. There seems to be some spots in the states where, like, for lack of a better phrasing for it, time seems to pass a bit faster.
 
 [00:37:01] Art Bell:  
 Really.
@@ -3688,7 +3688,7 @@ Okay, it's delayed on this radio. We know that. Yeah, it's freaking me out.
 That's why you have to turn it off.
 
 [02:40:54] Caller 55:  
-Okay. What's up? This is my first time listening to your show. I was just calling. I'm in San Diego. I just moved out here, man.
+Okay. What's up? This is my first time listening to yourself. I was just calling. I'm in San Diego. I just moved out here, man.
 
 [02:41:03] Art Bell:  
 How do you like it?
