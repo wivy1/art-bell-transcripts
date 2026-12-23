@@ -277,7 +277,7 @@ You know, curiously, we have brought Lance Henriksen onto the X-Files to finish 
 Oh, really?
 
 [00:28:23] Chris Carter:  
-Yes, and Mulder and Scully have on New Year's Eve. They have an opportunity to do what lot of people do on New Year's Eve, and so it is a something of a millennial episode for them as well.
+Yes, and Mulder and Scully have on New Year's Eve. They have an opportunity to do what a lot of people do on New Year's Eve, and so it is a something of a millennial episode for them as well.
 
 [00:28:38] Art Bell:  
 Uh-huh. What do you think will happen to Millennium after the first of the year? I'm sure a million people ask you that all the time. How will it affect the show?
@@ -1534,7 +1534,7 @@ No, no. He suspected that maybe I was tricking him. And there was snow outside, 
 They're not really different things, though, are they?
 
 [02:05:52] Uri Geller:  
-But they happened. Are this thing occurred to me? What am I going to hide it? Am I going to avoid talking about because other people will make fun out of me.
+But they happened. Are this thing occurred to me? What am I going to hide it? Am I going to avoid talking about it because other people will make fun out of me.
 
 [02:06:03] Art Bell:  
 No, and I think this all this power and all these things we're talking about come from one single source, whatever that is. I'm very hesitant to say what it is. I'm I don't know.
@@ -1744,7 +1744,13 @@ Hi, Uri. It's a pleasure to talk to you. And thank you. I'd like to let you both
 Wow.
 
 [02:18:26] Caller 7:  
-And I did have the pleasure of working with you on stage once at one of your performances, and we did some levitation together back in the 70s.
+And I did have the pleasure of working with you on stage once at one of your performances.
+
+[02:18:32] Uri Geller:  
+Really?
+
+[02:18:33] Caller 7:  
+And we did some levitation together back in the 70s.
 
 [02:18:36] Uri Geller:  
 My goodness. And were you how old were you then?
