@@ -326,7 +326,7 @@ It's not like they said you couldn't have done it. They just thought that there 
 Well, delusional would be you're saying there's a bag on this girl, and there isn't, and then there isn't one. Then you'd have to wonder about delusional. But when there is one, then even a ten-year-old mind has got to begin to conclude, why do I know this and everybody else does not?
 
 [00:39:52] Barry Taff:  
-Right, and so I just from that point on, I had a lot of friends, but they were kind of they kept me at an arm's length because they were kind of frightened because I'd always come up with things that I shouldn't know or shouldn't have known or couldn't have known, and you know trivial things, you know, as you're growing the minutia of life.
+Right, and so I just from that point on, I had a lot of friends, but they were kind of they kept me at an arm's length because they were kind of frightened because I'd always come up with things that I shouldn't know or shouldn't have known or couldn't have known, and you know trivial things, you know, as you're growing the minutiae of life.
 
 [00:40:09] Art Bell:  
 Sure.
@@ -626,7 +626,7 @@ Can, you know, I don't know, soul, spirit, whatever. I don't know. Can leave the
 All right, but the key thing again, well, let's roll over it. You have abilities, and you've had them all your life, but you're alive now.
 
 [01:14:12] Barry Taff:  
-Well, I guess the best way to describe it is when I was a young kid, I lay back in bed and think, someday I'm going to get old like everyone else. Yep. Someday I'm going to die like everyone else.
+Well, I guess the best way to describe it is when I was a young kid, I'd lay back in bed and think, someday I'm going to get old like everyone else. Yep. Someday I'm going to die like everyone else.
 
 [01:14:20] Art Bell:  
 Yep.
