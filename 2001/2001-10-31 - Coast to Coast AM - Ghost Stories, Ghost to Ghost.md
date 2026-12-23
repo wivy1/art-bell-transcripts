@@ -223,10 +223,10 @@ On the ground near the foot of the bed was a golf ball.
 Ha ha. So your granddad had been there and left a sign for you-a golf ball.
 
 [00:12:27] Caller 2 (Anthony):  
-I would either that or somebody was playing a elaborate hoax on me. But as I you know, I still have his golf clubs and I have some of his golf balls. So maybe they just happened to be in that room and I just didn't notice them when I went to bed. But it was an eerie, eerie thing. I hear you, Art.
+I would either that or somebody was playing a elaborate hoax on me. But as I you know, I still have his golf clubs and I have some of his golf balls. So maybe they just happened to be in that room and I just didn't notice them when I went to bed. But it was an eerie, eerie thing. I hear you.
 
 [00:12:49] Art Bell:  
-Thank you. Yes, the covers. The covers were always refuge from. For me, it was things in the closet. To this very day, I cannot abide an open closet while I sleep. I will not go to sleep with an open closet. Because a little six-year-old Art was absolutely certain there was something in his closet, certain. And I was manic about having the closet closed. And how's this for an admission? I still am. East of the Rockies, you're on the air. Hello.
+All right. Thank you. Yes, the covers. The covers were always refuge from. For me, it was things in the closet. To this very day, I cannot abide an open closet while I sleep. I will not go to sleep with an open closet. Because a little six-year-old Art was absolutely certain there was something in his closet, certain. And I was manic about having the closet closed. And how's this for an admission? I still am. East of the Rockies, you're on the air. Hello.
 
 [00:13:26] Caller 3 (John):  
 Hi, Art. How are you doing?
@@ -1060,7 +1060,7 @@ I just want to start by saying this story began and ended on Halloween night, an
 Okay.
 
 [00:51:38] Caller 11 (Dave):  
-Let me just start by saying I was in college. I was dorming with a few friends off campus at an apartment, and about half a mile down the road was a house that I suspected to be haunted. I don't, you know, I've always I've seen those before and things like that. It's just a whole different story, but I just felt that this house was haunted, just from its the way it looked, things that were going nothing actually was going on there. You never seen anybody. Just the only thing that ever happened there was that there would be a curtain up in the high window that on occasion was drawn slightly.
+Let me just start by saying I was in college. I was dorming with a few friends off campus at an apartment, and about half a mile down the road was a house that I suspected to be haunted. I don't, you know, I've always I've seen ghosts before and things like that. It's just a whole different story, but I just felt that this house was haunted, just from its the way it looked, things that were going nothing actually was going on there. You never seen anybody. Just the only thing that ever happened there was that there would be a curtain up in the high window that on occasion was drawn slightly.
 
 [00:52:18] Art Bell:  
 This was an unoccupied or occupied house?
@@ -1885,7 +1885,7 @@ Thank you. I've listened to your show for a long time and Ghost to Ghost for a l
 Yes, here you are.
 
 [01:33:55] Caller 20 (Nathan):  
-Great. This happened to my family about 15 years ago when my daughters were about four years old and my ex-wife and I sublet a house for the summer and shortly after we moved in we started my ex and I argued a great deal and our daughters started having nightmares and they would tell us that they both of them had the same dreams on different nights and would tell us that they saw a red lady in their room.
+Great. This happened to my family, gosh, about 15 years ago when my daughters were about four years old and my ex-wife and I sublet a house for the summer and shortly after we moved in we started my ex and I argued a great deal and our daughters started having nightmares and they would tell us that they both of them had the same dreams on different nights and would tell us that they saw a red lady in their room.
 
 [01:34:31] Art Bell:  
 A red lady.
@@ -1978,7 +1978,7 @@ On did you see on a cross?
 Yeah. Yeah. Yeah, it was bad. It was really bad. It was so bad it I urinated in my pants, and I went into the bathroom and prayed, pretty much.
 
 [01:40:44] Art Bell:  
-So yeah, be about all you could do.
+So yeah, it would be about all you could do.
 
 [01:40:47] Caller 21 (Mark):  
 Well, you know, I was scared, but you know it. So, make a long story short, the weird thing about the whole piece of property was, you know, we were renting at the time. Let's see, I got kicked out of this place because my mom, her boyfriend, and stuff, and I left in '91 when I was 16, and it took about two years for the house to be sold by the landlord, and the guy who moved in demolished the 110-, 115-year-old house. He built a new one. And the weird thing is, is that he got married or was already married, had a kid, a baby, who coincidentally lived in right around the same area upstairs. And during that time, when he moved in, he tore down about he ripped out about 150 to 100 trees that were pretty much kind of considered sacred. These were old trees, 100, 150 years old, and it's almost as if you know there were rumors, just all kinds of scary, scary rumors going around through the town. And the baby died of cancer. His wife died of cancer. And the last thing I heard was the guy just picked up and left.
@@ -2053,7 +2053,7 @@ Ah, this happened when I was about five years old, and it was kind of like a nig
 Sure.
 
 [01:45:38] Caller 22 (Mike):  
-And so they went to the front door, and across the way was a schoolyard, and they could see the figure of this man, like I described, going across the schoolyard. So my dad went out after him, and he'd gone around the corner. My dad was going to you know follow his footprints, and there weren't any. But what's really strange about it is, I mean, you know, that was pretty scary for me. But my wife is the one who wanted me to call because she found out we'd been married ten years, and ten years ago, my mother told my wife, which she'd never told me, a week before that it happened. My parents, you know, tucked me to bed, and they came in like twenty minutes later to say good night, and I wasn't there, and they couldn't find me.
+And so they went to the front door, and across the way was a schoolyard, and they could see the figure of this man, like I described, going across the schoolyard. So my dad went out after him, and he'd gone around the corner. My dad was going to you know follow his footprints, and there weren't any. But what's really strange about it is, I mean, you know, that was pretty scary for me. But my wife is the one who wanted me to call because she found out we'd been married ten years, and ten years ago, my mother told my wife, which she'd never told me, a week before that it happened. My parents, you know, tucked me into bed, and they came in like twenty minutes later to say good night, and I wasn't there, and they couldn't find me.
 
 [01:46:22] Art Bell:  
 And you weren't there?
@@ -2275,7 +2275,7 @@ And I hear you from an Omaha station.
 That's right.
 
 [01:54:39] Caller 25:  
-Yeah. My dad and I drove tractor trailer for 15 years together, he drove it many years before that and a few after that. But then I started getting involved, having babies and everything, so I quit. Well, it was during the mid-'70s, and we were hauling produce from Homestead, Florida. We picked up avocados and limes, and we'd take it to the West Coast. Well, sometimes when we had to reload, we'd have to go all the way down the coast, picking up partial loads to go back to Florida or other places. But anyway, my dad, this one day I hadn't been feeling very well, so he took the whole day reloading the, you know, going down from Northern California down towards Indio there to finish off the load. Well, I got up and it was my turn to drive. And he got us about oh, not too far from the Arizona border. And it was beautiful night, clear. Everything was just clear, but there wasn't a lot of traffic. And so I was feeling great. I mean, I'd been driving for quite a few years, four or five years, about three, maybe three to four or five years then. And I always liked driving nights, and it was a beautiful night. There wasn't much traffic. And I don't know if you know, but there's four lanes with a large median between it.
+Yeah. My dad and I drove tractor trailer for 15 years together, he drove it many years before that and a few after that. But then I started getting involved, having babies and everything, so I quit. Well, it was during the mid-'70s, and we were hauling produce from Homestead, Florida. We picked up avocados and limes, and we'd take it to the West Coast. Well, sometimes when we had to reload, we'd have to go all the way down the coast, picking up partial loads to go back to Florida or other places. But anyway, my dad, this one day I hadn't been feeling very well, so he took the whole day reloading the, you know, going down from Northern California down towards Indio there to finish off the load. Well, I got up and it was my turn to drive. And he got us about oh, not too far from the Arizona border. And it was beautiful night, clear. Everything was just clear, but there wasn't a lot of traffic. And so I was feeling great. I mean, I'd been driving for quite a few years, four or five years, about three, maybe three to four or five years then. And I always liked driving nights, and it was a beautiful night. There wasn't that much traffic. And I don't know if you know, but there's four lanes with a large median between it.
 
 [01:56:05] Art Bell:  
 Right.
@@ -3061,7 +3061,7 @@ You see, she had moved into one of those beautiful old Victorian mansions there,
 I do.
 
 [02:34:24] Caller 34 (Jeremy):  
-Has their own suite.
+They have their own suite.
 
 [02:34:25] Art Bell:  
 Sure.
