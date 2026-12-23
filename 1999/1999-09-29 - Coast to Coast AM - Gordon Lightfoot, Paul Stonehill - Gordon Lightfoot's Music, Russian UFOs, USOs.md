@@ -263,7 +263,7 @@ That that sounds like a very acceptable interpretation to me.
 Well, it was it sure was mine at first, and my wife's as well. And then another surprise came along, and here's where I'm going to pin you down a little bit. One of my favorite songs of all time, all time, is this one. It's Sundown. Let me just play a little bit of it, all right? Because I really, really want to know what some of this song means. This, and I never even knew it was Gordon. Boy, was that a surprise!
 
 [00:22:26] Art Bell:  
-About do it right there. Gordon, I listened to that song and loved it as one of my favorites for years, and somehow no one ever told me it was Gordon Lightfoot. The about two weeks ago, somebody said that's Gordon Lightfoot, and I said, "What?
+About do it right there. Gordon, I listened to that song and loved it as one of my favorites for years, and somehow no one ever told me it was Gordon Lightfoot. About two weeks ago, somebody said that's Gordon Lightfoot, and I said, "What?
 
 [00:22:40] Gordon Lightfoot:  
 Oh, no kidding!
@@ -329,7 +329,7 @@ But Gordon, there's a lot of people that can carry a tune.
 And she did it in a gentle way too. That's the nice part about it.
 
 [00:26:38] Art Bell:  
-But there, it's like a another genius was, in my opinion, John Lennon, who wrote and wrote and wrote. And I mean, there are only a few people like you, Gordon. There aren't many, and that maybe you don't see it that way. But there aren't many of you out there. And so where does this come from?
+But it's like another genius was, in my opinion, John Lennon, who wrote and wrote and wrote. And I mean, there are only a few people like you, Gordon. There aren't many, and that maybe you don't see it that way. But there aren't many of you out there. And so where does this come from?
 
 [00:27:01] Gordon Lightfoot:  
 Maybe it's just it helps to pay the bills. Maybe it was the recording contracts because when I started to get recording contracts,
@@ -1422,7 +1422,7 @@ Hi, Art. This is Dave from Waterbury, Connecticut.
 Hi, Dave.
 
 [02:08:20] Caller 4 (Dave):  
-Listen, I have a question for both of you. You know, I've been listening for to you for about two years, Art.
+Listen, I have a question for both of you. You know, I've been listening to you for about two years, Art.
 
 [02:08:24] Art Bell:  
 Yes, sir.
