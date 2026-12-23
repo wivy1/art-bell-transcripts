@@ -59,7 +59,7 @@ We tend to be type A's and burn quickly and have short lives.
 Right, and we drop dead on the newsroom floor off too often.
 
 [00:12:15] Art Bell:  
-Yeah, in my case why it's just a head a header right into my desk here you know with a very dramatic clunk on the air and that'd be about it right so I think you did make indeed a wise decision now there are some interesting things happening between what was your business and what is my business now broadcasting and television news and the various types of magazine shows that are on television and now even with newspapers around the country, things are changing, and the line between news and entertainment and information that may or may not be true is all beginning to get blurred. It's occurred most particularly in the last few years. Did you, prior to your retirement, begin to notice that?
+Yeah, in my case why it's just a head a header right into my desk here you know with a very dramatic clunk on the air and that'd be about it right so I think you did make indeed a wise decision now there are some interesting things happening between what was your business and what is my business now broadcasting and television and television news and the various types of magazine shows that are on television and now even with newspapers around the country, things are changing, and the line between news and entertainment and information that may or may not be true is all beginning to get blurred. It's occurred most particularly in the last few years. Did you, prior to your retirement, begin to notice that?
 
 [00:13:08] Phillip H. Krapf:  
 In my at the Los Angeles Times, I didn't really see too much of it. No, I've seen more of it since I've retired and it's been five years. I have seen it in television, but well,
@@ -1757,7 +1757,7 @@ Okay, there are two power bases: Pembroke and Lone Star. Did they mention anythi
 No. They simply talked about the darker element of the human character and I think we all know those and the people who represent that and we know that those are the people who are serial killers who bring down airplanes as terrorists who are who run governments with without any human rights.
 
 [01:56:45] Art Bell:  
-Well, I know you're getting tired. We're at the top of the hour. I've got another hour. If you wanted to stay, I'd keep you, but I it sounds like you might be headed to bed.
+Phillip, I know you're getting tired. We're at the top of the hour. I've got another hour. If you wanted to stay, I'd keep you, but I it sounds like you might be headed to bed.
 
 [01:56:52] Phillip H. Krapf:  
 I'm sorry. I'm starting to fade.
@@ -1769,4 +1769,10 @@ I'm so honored you decided to come on my program and tell all of this.
 It's been my pleasure.
 
 [01:57:00] Art Bell:  
-Thank you, my friend, and I hope you sell a gazillion books. I'm sure you will. Thank you very much, Phillip Krapf, my guest. Thank you very much, Phillip, and good night. And again, if you would like his book entitled "The Contact Has Begun," call 1-800-654-5126 or B. Dalton or whatever. To get a copy of this program, call 1-800-917-4278.
+Thank you, my friend, and I hope you sell a gazillion books. I'm sure you will.
+
+[01:57:03] Phillip H. Krapf:  
+Thank you very much.
+
+[01:57:04] Art Bell:  
+Phillip Krapf, my guest. Thank you very much, Phillip, and good night. And again, if you would like his book entitled "The Contact Has Begun," call 1-800-654-5126 or B. Dalton or whatever. To get a copy of this program, call 1-800-917-4278.
