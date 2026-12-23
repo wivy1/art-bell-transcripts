@@ -1015,7 +1015,7 @@ Yes.
 And well, because I thought of this during the guest, and I was thinking, if we humans, if we're going to ruin this planet, if we do ruin it, what right should we have to go to other places and ruin them?
 
 [02:17:11] Art Bell:  
-Absolutely not at all is the answer. So we have to either change our ways, but of course, you know, we want to continue living. We want the species to continue. So even if we don't change our ways, I guess we will pursue a policy of trying to get humans to, for example, Mars. That's hard, but it's probably doable. Now, is it moral? Maybe not, but you know, that's really never stopped the human instinct for survival.
+Absolutely, none at all is the answer. So we have to either change our ways, but of course, you know, we want to continue living. We want the species to continue. So even if we don't change our ways, I guess we will pursue a policy of trying to get humans to, for example, Mars. That's hard, but it's probably doable. Now, is it moral? Maybe not, but you know, that's really never stopped the human instinct for survival.
 
 [02:17:47] Caller 11:  
 You're right.
