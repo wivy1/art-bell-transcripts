@@ -1361,7 +1361,7 @@ Ah, from the United Arab Emirates, yes. On
 Emirates, yeah. I'm, I'm, I'm a. I've been listening to you for two years in, in Denver. I'm, I'm studying in Denver. And where, where I really enjoy your show.
 
 [01:13:55] Art Bell:  
-Yes, sir. Where are you now? You're back now in the United Arab.
+Yes, sir. Where are you now? You're back now in the United Arab Emirates.
 
 [01:13:58] Caller 18 (Salim):  
 Yeah, I'm back.
