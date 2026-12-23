@@ -149,7 +149,7 @@ Hi, Doctor. I'm kind of curious. Your PhD is in astronomy, and my favorite quest
 That's an amazing question, and that's one that some astronomers like Stephen Hawking and Carl Sagan believe that it all happened with a big bang fifteen billion years ago, and I happen to think that that's partially true, but not the whole story, because our consciousness, just our ability to create out of nothing. And that's really what my whole story has been about, Miracle in the Void. That's my book. In other words, there's more to the story than just that.
 
 [00:21:07] Art Bell:  
-Well, okay. Are you suggesting then that a consciousness as in God consciousness, in effect created the Big Bang?
+Well, okay. Are you suggesting then that a consciousness, a consciousness as in God consciousness, in effect created the Big Bang?
 
 [00:21:21] Brian O'Leary:  
 Well, it might have. Of course, none of us really knows, but that's one of the causes, original causes of the effects we see in the universe. But it's just one of them, and so in my belief system, there's much more to it than just that.
@@ -2180,7 +2180,7 @@ And I just want- I was listening to JC and he said something Canadian invasion. 
 Yes.
 
 [03:02:23] Caller 33:  
-And he would be great to be a guest. He did a show that takes place in a small town in Washington State, Roswell, Washington, kind of a play on Roswell, New Mexico.
+And he would be great to be a guest. He did a show that takes place in a small town in Washington State, Rosalia, Washington, kind of a play on Roswell, New Mexico.
 
 [03:02:32] Art Bell:  
 Oh.
