@@ -666,7 +666,7 @@ How do you think NASA felt about that flight?
 [01:20:25] Charles Shults III:  
 I couldn't even begin to speak for them. I know that it makes some of them wonder why it takes them many billions of dollars to fly seven people in a shuttle, and for oh, $25 million, we could have had nine people up. We had three individual flights that that cost very very little and completely reusable at that.
 
-[01:20:33] Art Bell:  
+[01:20:42] Art Bell:  
 Well, I'm sure publicly they're cheering for it, but I wonder if privately they're not cheering.
 
 [01:20:49] Charles Shults III:  
@@ -1704,7 +1704,7 @@ Well, I'll tell you something very interesting that I discovered in the course o
 [02:39:53] Art Bell:  
 I am. I am an oceanographer. Uh huh. I wonder what that oceanographer has been telling them.
 
-[02:39:53] Charles Shults III:  
+[02:40:00] Charles Shults III:  
 I would love to know.
 
 [02:40:02] Caller 14:  
