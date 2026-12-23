@@ -935,7 +935,13 @@ Well, let me stop you there.
 All right.
 
 [01:09:11] Richard C. Hoagland:  
-No, they didn't. No, they didn't. We had to threaten them with a damn lawsuit-
+No, they didn't.
+
+[01:09:12] Art Bell:  
+No, they didn't.
+
+[01:09:12] Richard C. Hoagland:  
+We had to threaten them with a damn lawsuit-
 
 [01:09:13] Art Bell:  
 Well-
