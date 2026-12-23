@@ -94,7 +94,7 @@ Yes.
 D2 or what was his name?
 
 [00:24:52] Art Bell:  
-Well, there was R2-D2. That was a little one, and then 3CPO, I believe.
+Well, it was R2-D2. That was a little one, and then 3CPO, I believe.
 
 [00:24:56] Caller 2 (Diane):  
 Yeah, it was the taller one. That's right. This is what it looked like, but I don't know what it's called when scientists work with their calculus and you see all these lines crossed and all that stuff. Well, he was entirely the toy. What looked like that figure, but was of all these lines, dimensions, and everything crossed.
