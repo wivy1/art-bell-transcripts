@@ -318,7 +318,7 @@ You know, the reason for that is because it is one of the equinoxes. It's it sho
 Yeah, that's also true, and it could also be predictive programming, also where our consciousness actually leads to some kind of cataclysmic event.
 
 [00:19:13] Caller 7 (Michelle):  
-And that could be true. But again, how does that lead to an asteroid or meteor, or whatever.
+Or that could be too. But again, how does that lead to an asteroid or meteor, or whatever.
 
 [00:19:21] Caller 5 (Ronald):  
 Based on the research that I've been looking at, is that a large? There's a lot of people out there who really believe that it is an asteroid, especially since there's been two asteroid impacts very recently, and that this is just a little bit incoming debris from the larger asteroid. So, okay, not being hit.

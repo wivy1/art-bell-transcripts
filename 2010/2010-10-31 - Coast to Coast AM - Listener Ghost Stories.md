@@ -484,7 +484,7 @@ Oh man, what a story! This is Ghost to Ghost AM. You can kind of feel it in the 
 Oh, I'm doing quite well. I've been a big fan of yours since I was 10 years old, and I've been listening to your show ever since.
 
 [01:01:14] Art Bell:  
-How old are you now? I don't want to know.
+How old are you now? I don't want to - never mind.
 
 [01:01:16] Caller 10 (Joseph):  
 I'm 27 right now.

@@ -1968,7 +1968,7 @@ All right. It started in a dream. I kept seeing this young girl with long dark h
 All right, you've got your radio on in the background, or your whatever. Gotta have that off.
 
 [01:43:16] Caller 18 (James):  
-I apologize. Anyway, me and my friend were coming home one night from this dance place that we used to frequent, and we were getting ready to pass by this church. Now we used to take the side road right before we get to the church, and yeah, this is going to sound really weird, but it was about two o'clock in the morning, and there's this extremely large African American man on a unicycle going down the road.
+I apologize. Anyway, me and my friend were coming home one night from this dance place I used to frequent, and we were getting ready to pass by this church. Now we used to take the side road right before we get to the church, and yeah, this is going to sound really weird, but it was about two o'clock in the morning, and there's this extremely large African American man on a unicycle going down the road.
 
 After that, we got to the church, and my friend who was sitting next to me asked me if what we were seeing at the church was really there. And what happened to be there was a young girl standing on the front porch of the steps at about two o'clock in the morning. And there's no houses around this place. The place is completely empty.
 

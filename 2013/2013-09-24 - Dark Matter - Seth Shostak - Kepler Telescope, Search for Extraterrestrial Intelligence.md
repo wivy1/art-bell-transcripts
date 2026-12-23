@@ -533,7 +533,7 @@ Yeah, that's right. Here it is. Build it.
 Right.
 
 [01:05:06] Art Bell:  
-Which was really cool. But in real life, what would you expect? Would you expect prime numbers, or what do you imagine you might get?
+Which was really cool. But in real life, what would you expect? Would you expect prime numbers, or what do you imagine we might get?
 
 [01:05:16] Seth Shostak:  
 Yeah, prime numbers, the value pi, all those sorts of things to mark it as a clearly artificial signal. You know, you don't need to do that. That's kind of silly. Prime numbers, they're going to know the prime numbers, because the characteristic of the signal that sets it apart from natural radio noise that the universe is pumping out all the time, you know, quasars and pulsars and all that, is that it's narrow band. That is to say, and you know what this means, but for listeners who are not into radio, that just means that the signal is at more or less one spot on the dial. It's not all over the dial the way natural interference is. Okay, so if you find a signal where it's you know one spot on the dial, like an AM signal, it occupies whatever 810 kilohertz, and it you know occupies 3 kilohertz of that or whatever. A signal that's being made by a transmitter is at one spot on the dial. So if you find that, that's you know pretty convincing that it's for real, and you don't have to rely on them sending you a bunch of prime numbers. And in fact, I think that that would be a waste of their time. That would be a waste of their transmitter power to send prime numbers because, well, look, they're likely to be hundreds of light years away. I mean, we don't know, but they're probably not very close.

@@ -1244,7 +1244,7 @@ Yes, sir. I was just want to speak to the doctor. I had an experience many years
 Can we go back for a second? Caller, to the burger. I want to hear that again.
 
 [01:57:37] Caller 9:  
-Yeah, we had gone out. She was a singer, and I watched her sing that night. And we decided to get some food on the way home.
+Yeah, we had gone out. She was a singer, and we watched her sing that night. And we decided to get some food on the way home.
 
 [01:57:45] Art Bell:  
 Yes,

@@ -817,7 +817,7 @@ All right. Howard from my home state in Nevada, you're on the air with Starfire.
 Oh, is this me, Howard?
 
 [02:05:03] Art Bell:  
-Ah, yes, it is. I don't know that for sure, but it's like you, yes.
+Ah, yes, it is. Only you know that for sure, but it's like you, yes.
 
 [02:05:07] Caller 2 (Howard Beale):  
 Yeah, Howard Beale calling, Art. Super cool. One of my goals is accomplished. I used to be a dumb old farm boy in the Pacific Northwest when you were like an independent doing your political stuff, and I would catch you on the skip. Anyway, so I get to talk to Art Bell. Anyway, to Starfire, my question was if you would try to shift time at this very, very moment. Tell me, what would you like to do? We can do it now.

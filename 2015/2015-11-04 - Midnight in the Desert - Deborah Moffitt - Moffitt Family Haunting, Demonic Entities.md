@@ -1269,7 +1269,7 @@ Up to a point, we weren't because, in a way, like I said at the beginning, for t
 Indians, okay.
 
 [01:11:54] Deborah Moffitt:  
-Shamans, very nice people. They really tried to help us. There were two shamans came, a female and a male, and I went with them upstairs. Now, no one was upstairs. The entity took over the upstairs; it became his upstairs. You could feel it if you started going up the steps. You'd get halfway up the steps, and it was like something would just tell you no, and you didn't want to come back down the steps. You just left it alone, so we didn't use the upstairs for like six years.
+Shamans, very nice people. They really tried to help us. There were two shamans came, a female and a male, and I went with them upstairs. Now, no one was upstairs. The entity took over the upstairs; it became his upstairs. You could feel it if you started going up the steps. You'd get halfway up the steps, and it was like something would just tell you no, and you'd want to come back down the steps. You just left it alone, so we didn't use the upstairs for like six years.
 
 [01:12:20] Art Bell:  
 Good Lord.
@@ -1431,7 +1431,7 @@ Yeah,
 It would be enough.
 
 [01:25:51] Deborah Moffitt:  
-In the book, Unwelcomed. That's why I actually wrote the second book because the second book actually I just wanted to show people the pictures. There's over 100 pictures in that book of what went on, and that's what's so fascinating. Even me who went through it. See, for 25 years we hid it because once it left, we decided we're not going to talk about it because people said, "Well, don't talk about it because you'll bring it back." So we didn't want it to come back. So we never, for 25 years, we made a vow. We never spoke to a person about it. No one ever knew anything about it. Even my kids didn't know about it.
+In the book, Unwelcomed. That's why I actually wrote the second book because the second book actually I just wanted to show people the pictures. There's over 100 pictures in that book of what went on, and that's what's so fascinating. Even me who went through it. See, for 25 years we hid it because once it left, we decided we're not going to talk about it because people said, "Well, don't talk about it because you'll bring it back." So we didn't want it to come back. So we never, for 25 years, we made a vow. We never spoke to a person about it. No one never knew anything about it. Even my kids didn't know about it.
 
 [01:26:24] Art Bell:  
 You said you indicated that something strange happened. Well, go ahead. Your husband died.
