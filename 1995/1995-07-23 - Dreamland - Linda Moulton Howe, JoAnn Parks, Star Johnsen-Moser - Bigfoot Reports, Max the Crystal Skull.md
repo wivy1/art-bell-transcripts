@@ -847,7 +847,7 @@ All right.
 I was curious if they've ever thought about having all the skulls pulled together in one spot to see what kind of power would come about.
 
 [00:57:23] JoAnn Parks:  
-Yes. In fact, that was one of Nick Nocerino's dreams is to have all the skulls to come together at one time. However, the skulls don't want their million dollar artifacts out of the museum, and they won't cooperate. So Mitchell-Hedges skull and Max were the only skulls that have been together.
+Yes. In fact, that was one of Nick Nocerino's dreams is to have all the skulls to come together at one time. However, the skulls don't want their million dollar artifacts out of the museum, and they won't cooperate. So Mitchell-Hedges skull and Max was the only skulls that have been together.
 
 [00:57:39] Caller 9:  
 Well, I really appreciate you being on the air tonight.

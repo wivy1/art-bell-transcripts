@@ -781,7 +781,7 @@ But now the problem with these ships that you're going to see over and over agai
 No, it's quite. You're absolutely right. Anything that is very, very bright against a very dark background, and is far away, and you've got to zoom in, you're going to end up with just exactly what you've got right here.
 
 [01:16:08] James Gilliland:  
-Mm-hmm. And you know, at the last conference, we had people just shooting out in the field, and they didn't see anything when they got their film back. You know, they had the ships showing up on the film. So it's a lot of times they can actually make themselves invisible to our. You know, we can only see so much of the visible light spectrum, and a lot of times they're just outside of that.
+Mm-hmm. And you know, at the last conference, we had people just shooting out in the field, and they didn't see anything when they got their film back. You know, they had the ship showing up on the film. So it's a lot of times they can actually make themselves invisible to our. You know, we can only see so much of the visible light spectrum, and a lot of times they're just outside of that.
 
 [01:16:30] Art Bell:  
 That's right.
