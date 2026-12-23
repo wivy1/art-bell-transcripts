@@ -331,7 +331,7 @@ Well, at first I was just kind of floating above my body, and it was really weir
 Oh.
 
 [00:18:56] Caller 2 (Eric):  
-And I saw it was a small dog, probably like a black poodle. It was about the closest I could make out what it was.
+And I saw it was a small dog, probably like a black poodle. Is about the closest I could make out what it was.
 
 [00:19:04] Art Bell:  
 Yes.

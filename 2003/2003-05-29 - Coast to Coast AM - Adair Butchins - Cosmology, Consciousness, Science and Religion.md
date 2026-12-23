@@ -897,7 +897,7 @@ Interesting. All right. Let me ask you about something that's very close to my c
 Oh yes.
 
 [01:35:41] Art Bell:  
-We were talking about consciousness in the first hour a little bit, and I heard somebody come in this program, and I don't recall who, and it doesn't matter in the last week or so or something or another, said animals have no soul. Now that's perhaps a little bit of a leap from a discussion of consciousness, but let's or maybe it isn't. I'm not sure. Define for me what you believe consciousness to be.
+We're talking about consciousness in the first hour a little bit, and I heard somebody come in this program, and I don't recall who, and it doesn't matter in the last week or so or something or another, said animals have no soul. Now that's perhaps a little bit of a leap from a discussion of consciousness, but let's or maybe it isn't. I'm not sure. Define for me what you believe consciousness to be.
 
 [01:36:09] Adair Butchins:  
 Well, first of all, we could understand the universe. Well, it would be able to understand the universe much better if there wasn't such a thing as consciousness. The stars would shine, and all the laws of physics would take place, and everything would happen without any life or consciousness, and it would be much easier to understand. The only problem, of course, is that we wouldn't be here to understand it.

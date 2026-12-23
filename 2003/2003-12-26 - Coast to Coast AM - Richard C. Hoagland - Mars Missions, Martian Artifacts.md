@@ -1880,7 +1880,7 @@ Yes.
 Imagine if the autonomous systems he's creating could be incorporated into a rover, which could be landed at Cydonia, and could literally find the libraries. Plug into the crystals or the CDs or whatever matrix that this data is recorded, and it will likely be underground. Because if you look at the close-ups now we're getting of that area of the D&M, there's an incredible pattern which indicates we're looking at a surface porous structure that is hiding a lot of stuff beneath.
 
 [01:55:52] Art Bell:  
-Well, if it survived, it had to be underground.
+All of it survived. It had to be underground.
 
 [01:55:54] Richard C. Hoagland:  
 The stuff beneath will have survived. The planet is a literal museum, Art. It's kind of like a planetary Smithsonian, because there is no oxygen. There's no oxidation. There's no corrosion. The air is CO2. I mean, the Constitution is protected in a glass case in Washington with CO2.
@@ -2783,7 +2783,7 @@ And that is not forbidden by this idea.
 For example, Richard, people who believe in reincarnation lately have been telling me they think that there's a great chance that you will be reincarnated as another intelligent being elsewhere in the universe.
 
 [02:43:00] Richard C. Hoagland:  
-Would it surprise you? I've met people who claim the reverse has happened, and they have come here from other places over the years of this.
+Would it surprise you? I've met people who claim the reverses happen, and they have come here from other places over the years of this.
 
 [02:43:06] Art Bell:  
 No, I've talked to some of those same people, Richard. Believe me. East of the Rockies, you're on the air with Richard C. Hoagland. Hello. Hello. Yes, hello.

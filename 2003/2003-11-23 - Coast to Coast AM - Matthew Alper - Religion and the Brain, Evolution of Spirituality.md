@@ -526,7 +526,7 @@ Well, I'm kind of pointing it more toward the specific behavior because what it 
 Okay.
 
 [00:49:14] Matthew Alper:  
-So, for instance, the fact that every culture from the beginning of our species, no matter how isolated, has created some form of a spoken language would suggest that humans are a linguistic animal, or an animal with the capacity to create a language, to put together sounds that represent symbolically objects.
+So, for instance, the fact that every culture from the beginning of our species, no matter how isolated, has created some form of a spoken language, which suggests that humans are a linguistic animal, or an animal with the capacity to create a language, to put together sounds that represent symbolically objects.
 
 [00:49:33] Art Bell:  
 Fair. Okay.
