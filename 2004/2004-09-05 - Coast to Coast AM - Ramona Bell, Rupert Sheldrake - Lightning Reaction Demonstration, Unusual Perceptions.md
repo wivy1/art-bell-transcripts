@@ -301,7 +301,7 @@ You know what? I do remember that, and I remember you commenting and saying all 
 Yes.
 
 [00:39:41] Caller 7 (Paul):  
-And see, so besides that, you must have tapes and stuff, so you'd be registered. But see, maybe you keyed them in, and they thought, "Well, we'll check it out." And then they did. So you'd have your movie, and it turned out to actually be contact.
+And see, so besides that, you must have tapes and stuff, so you'd be registered. But see, maybe you keyed them in, and they thought, "Well, we'll check it out." And then they did. So you'd have your movie, and if it turned out to actually be contact.
 
 [00:39:54] Art Bell:  
 I know.
@@ -1186,7 +1186,7 @@ Interesting. All right. What about the Kirlian photography of auras? Do you beli
 I just don't know, is the answer. The Kirlian photographs are based on a high voltage electric discharge? They're very sensitive to moisture. If you put a piece of damp blotting paper, you'll get an aura around it because the water vapor from the edge of the blotting paper will show up on the Kirlian photo. If you put your hand on a cold pane of glass, you'll get a kind of aura of steam or condensation around it. If you photograph that, you'd say that's the aura. How much of this is really an aura or a field that's being photographed, and how much is simply due to moisture given off by the thing that's being photographed?
 
 [02:25:17] Art Bell:  
-Well, rather sounds like you've concluded that that is in fact what is being photographed.
+Well, it rather sounds like you've concluded that that is in fact what is being photographed.
 
 [02:25:22] Rupert Sheldrake:  
 Well, I don't know. I mean, I'd love to believe that Kirlian photography really was picking up what I call morphic fields. I mean, I'd be excited if that were the case, but the evidence I've seen hasn't impressed me that it really is picking up the field. I think it might be just an artifact from the moisture. That's. It's just a doubt in my mind. You know, my sort of standard scientific thinking kicks in when I'm confronted with this kind of evidence.
