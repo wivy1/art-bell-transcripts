@@ -161,10 +161,10 @@ That's good.
 They will do it?
 
 [00:30:30] Caller 3 (Ann):  
-I hope so. No,
+I hope so.
 
 [00:30:31] Art Bell:  
-I'm asking you.
+No, I'm asking you.
 
 [00:30:32] Caller 3 (Ann):  
 Yes, they'll do it, but.
@@ -641,10 +641,10 @@ Richmond, Virginia, or sometimes 1100 in Cleveland.
 Okay.
 
 [00:55:29] Caller 9:  
-But I live in London, Ontario. CJBK 1290. We just got you overnight.
+But I live in London, Ontario. CJBK 1290. We just got you overnight. Thank you very much.
 
 [00:55:33] Art Bell:  
-Thank you very much. Yes, sir. We are tromping across Canada like nobody's business.
+Yes, sir. We are tromping across Canada like nobody's business.
 
 [00:55:40] Caller 9:  
 It's absolutely wonderful to hear you at night. So here's two ideas for a nuclear case.
@@ -1304,10 +1304,10 @@ I'll look it up. Thank you.
 All right, take care.
 
 [01:43:05] Art Bell:  
-East of the Rockies, you're on the air. Good morning.
+East of the Rockies, you're on the air.
 
 [01:43:08] Caller 19:  
-Good morning, Art.
+Good morning. Good morning, Art.
 
 [01:43:09] Art Bell:  
 How are you?
@@ -1742,13 +1742,19 @@ That's right. That's right.
 That's right. I think I don't think he's. I think maybe the place where he lives, there's too much light, and he doesn't ever get to see any stars.
 
 [01:59:31] Art Bell:  
-Thanks. Yeah, I kind of feel the same way. He needs to go north. I think I suggested it to him and said it scares him to look up in the sky like that, so he probably doesn't look up. East of the Rockies, you're on the air. Hello.
+Thanks. Yeah, I kind of feel the same way. He needs to go north. I think I suggested it to him and said it scares him to look up in the sky like that, so he probably doesn't look up. East of the Rockies, you're on the air.
 
 [01:59:43] Caller 23:  
-Yes, I'm calling from Halifax.
+Hello. Yes, I'm calling from Halifax.
 
 [01:59:46] Art Bell:  
-Halifax, Nova Scotia. Yeah. Well, now wait a minute. You sound pretty good.
+Halifax, Nova Scotia?
+
+[01:59:47] Caller 23:  
+Yeah.
+
+[01:59:48] Art Bell:  
+Well, now wait a minute. You sound pretty good.
 
 [01:59:50] Caller 23:  
 Well, why shouldn't I?
