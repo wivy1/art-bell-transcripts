@@ -1307,7 +1307,7 @@ Yeah, I could hear you loud and clear. You wanted me to tell Tess? Am I on the a
 You are.
 
 [01:40:18] Caller 2 (Eric):  
-I'm sorry, but yeah, I met a guy that I felt like I was sitting across the table from an octopus. I mean, there was no; he was just pure psychopath, and I felt like the only reason he didn't, you know, kill me was because he wasn't, you know, he just didn't feel like it.
+I'm sorry, bud. Yeah, I met a guy that I felt like I was sitting across the table from an octopus. I mean, there was no; he was just pure psychopath, and I felt like the only reason he didn't, you know, kill me was because he wasn't, you know, he just didn't feel like it.
 
 [01:40:37] Art Bell:  
 Actually, earlier you said because he wasn't hungry.
