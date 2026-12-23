@@ -605,7 +605,7 @@ Oh, he was a great big guy, like the Cro-Magnons. He was over six feet tall on t
 Better IQ, better IQ, right?
 
 [01:02:17] John Cogan:  
-Yeah, he was. They were pretty, pretty good men. They'd made a good football team, or whatever. And then, but then the rest of mankind kind of shrunk with all the rest of animals. Most of the animals that we have on the Earth today are smaller than the ones that existed prior to ten five. And so, man. Well, in the Middle Ages, man was only averaging five foot two tall, five four inches. You know, a little guy. And so, actually, after ten five, mankind goes into the Mesolithic Age, so-called Middle Stone Age, and that's a time of total quiet on the Earth. There's just hardly any activity by mankind. And then all of a sudden, 5,000 years later, 5,000 years ago from now, after the Mesolithic Age is over, here pops up four civilizations all at once, like mushrooms.
+Yeah, he was. They were pretty, pretty good men. They made a good football team, or whatever. And then, but then the rest of mankind kind of shrunk with all the rest of animals. Most of the animals that we have on the Earth today are smaller than the ones that existed prior to ten five. And so, man. Well, in the Middle Ages, man was only averaging five foot two tall, five four inches. You know, a little guy. And so, actually, after ten five, mankind goes into the Mesolithic Age, so-called Middle Stone Age, and that's a time of total quiet on the Earth. There's just hardly any activity by mankind. And then all of a sudden, 5,000 years later, 5,000 years ago from now, after the Mesolithic Age is over, here pops up four civilizations all at once, like mushrooms.
 
 [01:03:11] Art Bell:  
 All right, we'll come back to that in a moment. When you say mankind, you of course mean men and women, the human race.
@@ -1360,7 +1360,7 @@ Yes, hi. My name is Michael. I'm calling from Ajax, Ontario, via Mojo Radio.
 Yes, sir.
 
 [01:59:08] Caller 9 (Michael):  
-And I just want to ask just a couple quick questions and a statement, real quick. My dad was a geologist, and he had a pastime hobby with topographical maps, and he kind of passed this on to me. And he noticed early on that a lot of the stuff that he was being told or that he was studying didn't quite match up. He passed it on to me, and I started studying a couple of guys, Graham Hancock and Stan Deyo, and they seem to make a lot of sense. I was just wondering if you've actually you know looked into some of their studies and what they found, and I'll hang up and listen on the air.
+And I just want to ask just a couple of quick questions and a statement, real quick. My dad was a geologist, and he had a pastime hobby with topographical maps, and he kind of passed this on to me. And he noticed early on that a lot of the stuff that he was being told or that he was studying didn't quite match up. He passed it on to me, and I started studying a couple of guys, Graham Hancock and Stan Deyo, and they seem to make a lot of sense. I was just wondering if you've actually you know looked into some of their studies and what they found, and I'll hang up and listen on the air.
 
 [01:59:47] Art Bell:  
 All right, thank you very much. The work of Graham Hancock, for example.
