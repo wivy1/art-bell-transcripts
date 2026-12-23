@@ -2650,7 +2650,7 @@ I said, in what way? I asked, in what way?
 Through historical references, such as the New Test-excuse me-the Old Testament is historically accurate. The New Testament, however, is not. And you know, interesting-that's a debate I don't even want to get into. You know, because it's a very sensitive subject, and I'm not here to, you know, I'm not here to condemn anybody's belief in anything. The question was asked.
 
 [03:17:09] Art Bell:  
-Nobody, but the allies. Hold on, everybody, hold on. In a way, you're here to challenge it, though. In other words, challenge it.
+Nobody, but the allies. Hold on, everybody, hold on. In a way, you're here to challenge it, though. Your words challenge it.
 
 [03:17:17] Alex Collier:  
 Yes, I am. I definitely am. But you know, Art, I would be more comfortable dealing with that in another show.

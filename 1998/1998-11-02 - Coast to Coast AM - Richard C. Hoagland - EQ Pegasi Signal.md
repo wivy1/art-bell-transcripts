@@ -107,7 +107,7 @@ A number, in itself, kind of intriguing. So I made the projection that if this w
 Right.
 
 [00:10:47] Richard C. Hoagland:  
-So-called Doppler shift. Well, that's how we left it for our audience on Friday night. On Sunday, on the first of November, there is posted on the web from a Japanese amateur astronomer a very high precision radio spectrum analysis of the same signal. And guess what? In two days, it has fallen by about one and a half megahertz, which translates to a rough curve that will bring it to zero the first week at Earth in December.
+So-called Doppler shift. Well, that's how we left our audience on Friday night. On Sunday, on the first of November, there is posted on the web from a Japanese amateur astronomer a very high precision radio spectrum analysis of the same signal. And guess what? In two days, it has fallen by about one and a half megahertz, which translates to a rough curve that will bring it to zero the first week at Earth in December.
 
 [00:11:17] Art Bell:  
 You know-
@@ -173,7 +173,7 @@ That's what they're assuming. All right, they're looking for Earth.
 Well-
 
 [00:14:21] Richard C. Hoagland:  
-Right? Well, the only question that should be asked, and you didn't ask him because you know you can't think of everything, but the question I'd like you to ask him someday is: if it's not the place where anybody would hang out, why were you listening to it in the first place? Why was it on his list? Because time on Arecibo is very valuable.
+Right? Well, the only question that should be asked, and you didn't ask him because you know you can't think of everything, but the question I'd like to ask him someday is: if it's not the place where anybody would hang out, why were you listening to it in the first place? Why was it on his list? Because time on Arecibo is very valuable.
 
 [00:14:37] Art Bell:  
 Yes, it is.
