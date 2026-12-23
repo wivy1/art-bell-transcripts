@@ -598,7 +598,7 @@ It's not suggested that it could, is it?
 No, no, it's not. Thank goodness. I mean, obviously the analogy is not perfect, but it is very, very interesting. Some of the similarities that they've found, they're not saying it's just like our universe. They're saying that we can learn something by conducting these experiments using a particular kind of soap bubble because, I mean, it gets very complicated, but it essentially ties into one of the competing theories for the expansion of the universe.
 
 [00:50:54] Art Bell:  
-Okay, well, what this expansion apparently means is that somewhere in the dark future, or pun intended. I guess I ought to say we're going to be entirely alone. In other words, somewhere we're going to be able to look into the night sky, and the stars are going to be literally gone.
+Okay, well, what this expansion apparently means is that somewhere in the dark future, no or pun intended. I guess I ought to say we're going to be entirely alone. In other words, somewhere we're going to be able to look into the night sky, and the stars are going to be literally gone.
 
 [00:51:14] Jennifer Ouellette:  
 Yeah, that's a really terrifying thought to me because I've always loved looking at the stars. And essentially, I believe that that's kind of what cosmologists are saying. I mean, you know, if the universe expansion is accelerating, then what's going to happen is things are going to just get farther and farther apart until to the point where the light from the stars will not be able to reach us. It will just have too far to travel, and we will be in darkness. And the universe will become a very cold, dark, lonely place. And I just
