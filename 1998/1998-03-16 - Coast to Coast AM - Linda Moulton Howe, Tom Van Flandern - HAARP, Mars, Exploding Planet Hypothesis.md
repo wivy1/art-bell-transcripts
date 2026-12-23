@@ -1202,7 +1202,7 @@ Right. They knew their own planet was demise was coming, and so they sent yes a 
 Mm-hmm. All right. I suppose, Doctor, if you can imagine one, you can imagine the other.
 
 [02:28:14] Tom Van Flandern:  
-Yes, sir. Certainly, if these structures, uh, at Cydonia turn out to be artificial, I think, uh, uh, there would hardly be a, a member of the planet, uh, with the possible exception of some of those you mentioned earlier, Art, that that wouldn't want a follow-up mission to land there and see what secrets are resident in those structures.
+Yes, sir. Certainly, if these structures, uh, at Cydonia turn out to be artificial, I think, uh, uh, there would hardly be a, a member of the planet, uh, with the possible exception of some of those you mentioned earlier, Art, that that wouldn't want a follow-up mission to land there and be in those structures.
 
 [02:28:39] Art Bell:  
 Oh my yes, but it would be it'd be a wild time on the old planet before we came to terms with it. I guarantee you. First time caller line, you're on the air with Doctor Tom Van Flandern. Hello, where are you? Hello.
@@ -1297,10 +1297,10 @@ There may be millions of Earth-crossing orbit. When we get down to smaller objec
 Right.
 
 [02:36:54] Tom Van Flandern:  
-But now that we have all this modern technology and a lot more people aware of goings on above us, I think that we're tending to notice these events a lot more than was possible any time in the past.
+With modernity and a lot more people aware of goings on above us, I think that we're tending to notice these events a lot more than was possible any time in the past.
 
 [02:37:07] Art Bell:  
-That may well be so. Now, one other question: This coming November, I'm hearing a mainstream press reports that the Leonid meteor shower is going to be perhaps the one in a hundred. years, gigantic shower that will take everybody's breath away, that it's going to be tremendous. It may knock out communication satellites. That we're really in for quite a show in November. Is that? Could that be?
+That may well be so. Now, one other question: This coming November, I'm hearing a mainstream press reports that the Leonid meteor shower is going to be perhaps the one in a hundred. Like everybody, that it's going to be tremendous. It may knock out communication satellites. That we're really in for quite a show in November. Is that? Could that be?
 
 [02:37:35] Tom Van Flandern:  
 Yes, it is a possibility, but not a likelihood. What you're referring to there is that the parent comet that broke up to give rise to the showers that are the Leonid meteor showers around the second week of November. Every time the parent comet comes by again, which is every 33 years, we get extra intense showers, and on a few occasions, the showers have been what are called meteor storms. so intense that in 1966, when this last happened, some people who, the startled people who saw it, said they had the impression of the Earth rushing through space. In 1833, the first great storm recorded in modern times, people all across the United States were awakened during their sleep by the flash of the fireballs outside. Some of these storms have been truly intense, not in the sense of threatening, but in the sense of spectacular.
