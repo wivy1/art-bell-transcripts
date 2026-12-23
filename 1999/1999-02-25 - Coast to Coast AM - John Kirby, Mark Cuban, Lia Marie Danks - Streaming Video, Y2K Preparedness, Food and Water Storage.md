@@ -379,7 +379,13 @@ Well, that's a problem if you haven't made preparations.
 Let's say I have. Now, water is pretty bulky to store.
 
 [00:26:37] Lia Marie Danks:  
-Right. Right. Right.
+Right.
+
+[00:26:38] Art Bell:  
+Right?
+
+[00:26:39] Lia Marie Danks:  
+Right.
 
 [00:26:39] Art Bell:  
 So, how much water can I store in an apartment? I can fill maybe I can fill my bathtub or something.
