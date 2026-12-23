@@ -645,7 +645,7 @@ I think so, yes.
 Gordon, most Americans, unfortunately, because- at least Americans my age, are never going to get to go to orbit. They're never going to be in space. They're never going to know what it feels like.
 
 [00:46:14] Gordon Cooper:  
-Don't give up yet.
+Well, don't give up yet.
 
 [00:46:17] Art Bell:  
 Well, I'm not giving up, but I mean, I just you know, kind of looking around at the odds right now, I'd say it doesn't look too good. What- when you first experience weightlessness, is it a terrifying feeling of falling, as I've heard people describe it? Do you get used to it? Do you enjoy it after a while? What's it like?
