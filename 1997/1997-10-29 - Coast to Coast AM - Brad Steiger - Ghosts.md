@@ -164,7 +164,7 @@ No, I don't have enough hours in the day to get everything down. I've got a whol
 I'm trying to remember that. Do you investigate? Do you still letters because it stands out to you? Somebody who will write experience they're having right now in some city, and you must be occasionally tempted to get on an airplane and go.
 
 [00:22:22] Brad Steiger:  
-Well, of course, I spent thirty years doing exactly that, getting on airplanes, going all over. We don't do that much anymore, and we've really cut down on the lecture appearances. We try to communicate by letters. Have the questionnaire that I've been sending out for over thirty years now that people fill out, and I guess the research has focused a little differently. As I say, we don't go out that often and go through the houses anymore, and the actual sites like we used to.
+Well, of course, I spent thirty years doing exactly that, getting on airplanes, going all over. We don't do that as much anymore, and we've really cut down on the lecture appearances. We try to communicate by letters. Have the questionnaire that I've been sending out for over thirty years now that people fill out, and I guess the research has focused a little differently. As I say, we don't go out that often and go through the houses anymore, and the actual sites like we used to.
 
 [00:22:57] Art Bell:  
 Okay, but you did do that, and you did it for years and years and years,
@@ -425,16 +425,16 @@ Oh, that's quite a story. All right, Brad, hold tight. It's the bottom of the ho
 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages.
 
 [00:54:31] Art Bell:  
-And speaking of the Kingdom of Nye, there's a pretty good photograph up there on the website live studio cam right now. That fits the Kingdom of Nye. My guest Brad Steiger, and he'll be right back right now. All the lines are humming, of course, and we will get to the phones in due course. Brad Steiger is my guest, and here is a question for you, Brad. Dear Art, it says, " Is there a person with a very active imagination and life, and yet I've never experienced a ghost experience, a spiritual manifestation of some sort? Are there any public places that Brad might suggest where some sort of entity would likely drop by. Failing that, what could I offer as an invitation? That's from Ian in Tucson.
+And speaking of the Kingdom of Nye, there's a pretty good photograph up there on the website live studio cam right now. That fits the Kingdom of Nye. My guest Brad Steiger, and he'll be right back right now. All the lines are humming, of course, and we will get to the phones in due course. Brad Steiger is my guest, and here is a question for you, Brad. Dear Art, it says, " Is there a person with a very active imagination and life, and yet I've never experienced a ghostly experience, a spiritual manifestation of some sort? Are there any public places that Brad might suggest where some sort of entity would likely drop by. Failing that, what could I offer as an invitation? That's from Ian in Tucson.
 
 [00:56:29] Brad Steiger:  
-Well, so often I get quite the other query. Of course, how do I get rid of it? That's right. There are people who are ghost magnets, you know, who seem to attract them. I'm just not the kind of person who believes in forcing these kinds of experiences. I know it is no consolation to someone who probably would secretly like an experience to say it will happen when the time is right. But as annoying as that might be to people, I really have to stand by that. I don't believe in putting yourself to where you might not be able to handle it. I think so often of the police officer who was with me, and when we saw a ghost materializing, he had given me such a bad time all day about who believed in ghosts and so forth that I'm afraid I was began to materialize.
+Well, so often I get quite the other query. Of course, how do I get rid of it? That's right. There are people who are ghost magnets, you know, who seem to attract them. I'm just not the kind of person who believes in forcing these kinds of experiences. I know it is no consolation to someone who probably would secretly like an experience to say it will happen when the time is right. But as annoying as that might be to people, I really have to stand by that. I don't believe in putting yourself to where you might not be able to handle it. I think so often of the police officer who was with me, and when we saw a ghost materializing, he had given me such a bad time all day about believing in ghosts and so forth that I'm afraid I was began to materialize.
 
 [00:57:24] Art Bell:  
 Maybe you ought to tell that whole story.
 
 [00:57:27] Brad Steiger:  
-Well, that was, it's a very detailed story, but I'll just finish this, and then I can go put it in context. All right. At any rate, it began, the ghost began to form in front of us. No, I don't see anything because he had been writing me. Finally, then, when it solid, more solid, and he was about to pull out his police special, that's when I said yes. Really? And that was the only time I put my hand inside a ghost. Putting it in dry ice, it was just very cold inside there.
+Well, that was, it's a very detailed story, but I'll just finish this, and then I can go put it in context. All right. At any rate, it began, the ghost began to form in front of us. No, I don't see anything because he had been writing me. Finally, then, when it got solid, more solid, and he was about to pull out his police special, that's when I said yes. Really? And that was the only time I put my hand inside a ghost. Putting it in dry ice, it was just very cold inside there.
 
 [00:57:59] Art Bell:  
 Where? Where were you roughly?
@@ -770,13 +770,13 @@ No, you just did. And that's another thing. You know, usually when I hear people
 Or maybe it's pointless to argue with someone. The caller might be that you're the one attempting here to promote, in effect, an argument. And to me, that would indicate that internally, your own beliefs are challenged.
 
 [01:42:04] Caller 1 (John):  
-No, not my own beliefs challenged. I promote an argument because argument is discourse, and argument is the only way that opposing ideas so anybody can make their own choice.
+No, not my own beliefs are challenged. I promote an argument because argument is discourse, and argument is the only way that opposing ideas so anybody can make their own choice.
 
 [01:42:13] Brad Steiger:  
 Yeah, discussion works, but arguments never work.
 
 [01:42:15] Art Bell:  
-That's right. No, I absolutely agree with that. And he, in my again, because of his own insecurities, he's trying to convince himself. If he was truly, absolutely convinced and had rock solid faith, he wouldn't even pick up the phone.
+That's right. No, I absolutely agree with that. And he, in my again, because of his own insecurities, he's trying to convince himself. If he was truly, absolutely convinced and had rock solid faith, he wouldn't have even picked up the phone.
 
 [01:42:30] Brad Steiger:  
 I would agree with that, but then that's our opinion.
