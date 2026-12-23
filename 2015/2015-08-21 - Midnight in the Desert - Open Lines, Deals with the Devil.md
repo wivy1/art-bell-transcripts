@@ -1102,7 +1102,7 @@ Art Bell, and I was listening, and I was listening to all your conversations wit
 So, how old were you when you made the deal?
 
 [00:53:29] Caller 14:  
-Well, 20, 21.
+About 20, 21.
 
 [00:53:30] Art Bell:  
 Okay. How has it gone since?
