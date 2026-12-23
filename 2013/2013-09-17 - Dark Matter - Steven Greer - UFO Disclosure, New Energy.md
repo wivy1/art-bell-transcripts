@@ -1285,7 +1285,7 @@ Ah, hello.
 Hello.
 
 [03:09:31] Caller 11:  
-Hello, Art. How are you doing?
+Hello, Art. How you doing?
 
 [03:09:32] Art Bell:  
 Okay.

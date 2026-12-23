@@ -1482,7 +1482,7 @@ That's well, it's a good idea. I got a Wilson cloud chamber in the lab. We just 
 All right, professor, I've got to stop you there because the show is ending. I mean, I don't know where it went. It just it's ending. So two things: one, incredible what you've said tonight. Two, I need to have you back. We could do shows on this and any number of other subjects. So will you come back again, please?
 
 [02:24:39] David Pares:  
-Oh, absolutely. I thoroughly enjoy talking with you and to the audience as well. It's for me. This is kind of like a little vacation. It's relaxing.
+Oh, absolutely. I thoroughly enjoyed talking with you and and to the audience as well. It's for me. This is kind of like a little vacation. It's relaxing.
 
 [02:24:49] Art Bell:  
 Well, as you can see, they're a pretty bright bunch. They really are.

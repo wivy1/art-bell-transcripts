@@ -92,7 +92,7 @@ Yeah,
 And it was blue and like smoky blue, like you could see like a haze, almost like a tie dye effect. But it was like lightning, just zap, but no sound.
 
 [00:23:30] Art Bell:  
-Well, you know, I never know what to say to these things. Almost everybody, everybody has had a sighting of a UFO. Now, let me swap around a little bit here and ask you about this story that I read a little while ago about George H. W. Bush and what he might have said if this is a true story. He said stuff before, and now he said that we couldn't take the truth. What do you think?
+Well, you know, I never know what to say to these things. Almost everybody, everybody has had a sighting of a UFO. Now, let me swap around a little bit here and ask you about this story that I read a little while ago about George H. W. Bush and what he might have said if this is a true story. He said stuff before, and now he said that we couldn't take the truth. What are you thinking?
 
 [00:23:55] Caller 1 (Mike):  
 Well, I think he said that. I believe that. I mean, they probably think that most people would be terrified if they told them all the truth.
@@ -2744,7 +2744,7 @@ I mean, it was just like having teeth like we do, but just ten times bigger.
 I got you.
 
 [02:19:27] Caller 34 (Adriana):  
-Yeah, yeah. I felt him again when I was 15, and my dad walked up the stairs, and he said that he saw it watching me. And I mean, I was sitting right there, and I didn't see him, so I didn't quite understand how my dad could see him, but I couldn't. And he asked me, he was like, "Hey, you know what? Can you describe to me again what you saw when you were younger?" And I described it.
+Yeah, yeah. I saw him again when I was 15, and my dad walked up the stairs, and he said that he saw it watching me. And I mean, I was sitting right there, and I didn't see him, so I didn't quite understand how my dad could see him, but I couldn't. And he asked me, he was like, "Hey, you know what? Can you describe to me again what you saw when you were younger?" And I described it.
 
 [02:19:47] Art Bell:  
 Yes.

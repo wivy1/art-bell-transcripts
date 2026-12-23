@@ -3030,7 +3030,7 @@ He was alive, right?
 Sure, sure.
 
 [02:20:29] Caller 40 (Sharon):  
-So my grandfather, we were at my grandparents' house, his father's house, and my grandfather asked me when I was going to see him, and I said, "Oh, I don't want to go and see him." And he said, "Why not?" I said, "Well, I'd just rather remember him the way he was when he was alive."
+So my grandfather, we were at my grandparents' house, his father's house, and my grandfather asked me when I was going to see him, and I said, "Oh, I don't want to go and see him." And he said, "Why not?" I said, "Well, I just try to remember him the way he was when he was alive."
 
 [02:20:49] Art Bell:  
 That's

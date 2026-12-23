@@ -974,7 +974,7 @@ And I'm sitting upstairs, and I'm and there's three people on this futon with ou
 Yes.
 
 [01:04:59] Caller 5 (Wendy):  
-And what we don't know about the house is there was a staircase in the house that had been gutted. It had been taken out, you know. But originally the plans had to have an elaborate staircase, like many of these homes did, with the big, you know, newel post - posts all the way up, and it had been gutted though; it wasn't there anymore.
+And what we don't know about the house is there was a staircase in the house that had been gutted. It had been taken out, you know. But originally the plans had had an elaborate staircase, like many of these homes did, with the big, you know, newel post - posts all the way up, and it had been gutted though; it wasn't there anymore.
 
 [01:05:18] Art Bell:  
 All right, we're kind of running out of time here.
