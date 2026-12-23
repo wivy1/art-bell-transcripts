@@ -3197,7 +3197,7 @@ No, I didn't. But I just got his tape, his two new tapes of the structure on the
 That's right.
 
 [03:11:11] John Lear:  
-It's very interesting, and I ordered the photographs myself from NASA, and I'm looking forward to him arriving within the next few days.
+It's very interesting, and I ordered the photographs myself from NASA, and I'm looking forward to them arriving within the next few days.
 
 [03:11:18] Art Bell:  
 All right, very good. Yeah, I have a lot of the pictures. I also have the videotapes. The presentation was very captivating, and you would think that it would be breaking in the news, but not so far, John.

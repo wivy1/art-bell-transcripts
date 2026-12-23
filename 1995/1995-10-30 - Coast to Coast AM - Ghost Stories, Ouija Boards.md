@@ -2441,7 +2441,7 @@ Yeah. Now I've got to tell you my quick, short story. I have a lot of stories. I
 Oh, you did.
 
 [02:32:18] Caller 25:  
-Yes, but that's a long story. But I got a short one. When I was in high school, late fifties, I had an old '49 Ford, and I was driving down one of the Reno streets with my girlfriend, and we were talking, but now we're quiet, and this beautiful classical music came on, and it was very loud. It was too loud, and I looked at us. "Could you turn down the radio?" And she says, "Yeah, that's loud." And she reached over and she said, "You don't have a radio."
+Yes, but that's a long story. But I got a short one. When I was in high school, late fifties, I had an old '49 Ford, and I was driving down one of the Reno streets with my girlfriend, and we were talking, but now we're quiet, and this beautiful classical music came on, and it was very loud. It was too loud, and I looked at her. "Could you turn down the radio?" And she says, "Yeah, that's loud." And she reached over and she said, "You don't have a radio."
 
 [02:32:45] Art Bell:  
 No.
