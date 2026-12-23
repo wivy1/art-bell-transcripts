@@ -1712,7 +1712,7 @@ Well, I got to see those, Art.
 Oh, then you've got to get to my website.
 
 [02:02:58] Seth Shostak:  
-Okay, I'll check that out. I do recall when the BBC camera crew with some low-light equipment up onto a hill and you know just filmed fields of wheat every night until one day a crop circle appeared in one of them, and then they got some of these crop circle, these cereologists as they're called, one of them to come in and say, "All right, now is this one of these Doug and Dave boards and ropes fakoe crop circles, or is this the real thing?" Right. And the guys, you know, looked at it and they looked at it some more, and then they said, "This is the real thing." And then they ran the videotape and showed some guys with boards and ropes that had made it the night before.
+Okay, I'll check that out. I do recall when the BBC sent a camera crew with some low-light equipment up onto a hill and you know just filmed fields of wheat every night until one day a crop circle appeared in one of them, and then they got some of these crop circle, these cereologists as they're called, one of them to come in and say, "All right, now is this one of these Doug and Dave boards and ropes fakoe crop circles, or is this the real thing?" Right. And the guys, you know, looked at it and they looked at it some more, and then they said, "This is the real thing." And then they ran the videotape and showed some guys with boards and ropes that had made it the night before.
 
 [02:03:28] Art Bell:  
 Really.
