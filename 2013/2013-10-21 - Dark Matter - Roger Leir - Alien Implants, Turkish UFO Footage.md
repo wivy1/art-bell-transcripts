@@ -428,7 +428,7 @@ Yeah, he's plugging away.
 Yeah, he's plugging away, and he's, you know, fortunately, been able to raise the money outside the country to do things like this. These events are tremendous, and they're tremendously expensive.
 
 [01:07:21] Art Bell:  
-Okay, when you know what, let's take our break here and pick up on the other side. I want to talk a little bit about that time thing, the possibility that it was movement in time, again and again and again.
+Okay, when... You know what? Let's take our break here and pick up on the other side. I want to talk a little bit about that time thing, the possibility that it was movement in time, again and again and again.
 
 [01:10:09] Ross Mitchell (recording):  
 Please motivate your container to turn to Dark Matter. No, it's not a trick. Just call 855-REAL-UFO. That's 855-732-5836.

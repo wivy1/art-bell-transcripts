@@ -457,7 +457,7 @@ All right. Well, by the way, where are you?
 I'm in Northern California, in Anderson.
 
 [00:37:54] Art Bell:  
-Anderson, California.
+Anderson, California. Okay.
 
 [00:37:56] Caller 11:  
 I'm a truck driver, but what do I do to try to, I don't know, not follow in your footsteps? But I've been thinking about it for years.

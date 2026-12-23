@@ -73,7 +73,7 @@ From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of t
 Once again, here I am. Things rarely, if ever, and I think possibly never, go back to where they began, right? Anyway, good morning from the high desert. This is Coast to Coast AM. West of the Rockies, you're on the air. Good morning.
 
 [00:08:41] Caller 2:  
-Hey, Art, how you doing?
+Hey, Art, how are you doing?
 
 [00:08:42] Art Bell:  
 I'm doing okay.

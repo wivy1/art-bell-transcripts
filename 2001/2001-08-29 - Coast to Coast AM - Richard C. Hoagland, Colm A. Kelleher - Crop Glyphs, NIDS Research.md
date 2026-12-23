@@ -646,7 +646,7 @@ So in other words, sir, if it was kind of like an outward going spiral, I think 
 Yeah, there was a whole range.
 
 [01:08:16] Art Bell:  
-There were a range, and it was even in each spiral. They were the same size.
+There were a range, and it was even in each spiral. They were the same size, sir.
 
 [01:08:21] Colm Kelleher:  
 That's right. And the smallest was less than a foot in diameter, and we think it was in the inches diameter, and the largest was over 70 feet. Now the interesting thing also in terms of timing of this is over in the United Kingdom, because of the latitude, that the hours of darkness are not that much. In other words, six to seven hours is the best you can hope for. So if that was done during a rainy night, 409 circles in six hours, which is 360 minutes. If you do the math, it means that one circle every 48 seconds would have needed to be done without mistakes in the rain and in the
@@ -906,7 +906,7 @@ Hi, Mr. Kelleher. Yourself. This is Steve out of Tennessee near the hospital pla
 Yes, sir.
 
 [01:33:44] Caller 6 (Steve):  
-What I wanted to mention is I don't know if either one of you have ever noticed. I saw a movie. I don't believe in a lot of science fiction movies, but I saw a movie one time called the Roswell UFO autopsy. And in that thing, they showed this metal piece, and this pertains something to the crop circles we're talking about. On that metal piece, you have to observe it very quick and very close. The same symbols that are in these fields are on those pieces of metal. If you follow my means,
+What I wanted to mention is I don't know if either one of you have ever noticed. I saw a movie. I don't believe in a lot of science fiction movies, but I saw a movie one time called the Roswell UFO autopsy. And in that thing, they showed this metal piece, and this pertains something to the crop circles we're talking about. On that metal piece, you have to observe it very quick and very close. The same symbols that are in these fields are on those pieces of metal. If you follow my meaning,
 
 [01:34:25] Art Bell:  
 I don't think I've ever seen it. I certainly know what you're referring to. I'd have to go back and look.
@@ -1302,7 +1302,7 @@ Okay, well, I can't put all that in right now, but I'll see if I can get to the-
 Okay.
 
 [01:57:08] Colm Kelleher:  
-Well, logistically, that particular one with 409 separate circles, like I mentioned before, it would need an enormous number of people to have carried that out because I'm not sure if it was discussed on the show before. But from any given point in the circle, there's so many hills and valleys in that actual field that it is impossible to see all points in the circle from any vantage point. In other words, if you're trying to coordinate this kind of 409 circle construction in the rain during the night, you would need an army of people with walkie-talkies.
+Well, logistically, that particular one with 409 separate circles, like I mentioned before, it would need an enormous number of people to have carried that out because I'm not sure if it was discussed on the show before. But from any given point in this circle, there's so many hills and valleys in that actual field that it is impossible to see all points in the circle from any vantage point. In other words, if you're trying to coordinate this kind of 409 circle construction in the rain during the night, you would need an army of people with walkie-talkies.
 
 [01:57:54] Art Bell:  
 Right. All right. Well, I'm sorry, I can't get to it that quickly.
