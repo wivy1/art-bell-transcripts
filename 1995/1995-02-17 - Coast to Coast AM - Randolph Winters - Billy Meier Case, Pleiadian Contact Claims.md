@@ -150,7 +150,7 @@ Yeah, he'd snap these pictures. Actually, they examined the camera and found tha
 So we have a man in Switzerland who, for a three year period, takes hundreds and hundreds of beautiful daytime clear photos, and these are. This is the first time we've ever seen anything like this. So of course it gets our attention and lends credibility to the idea that he's actually having contacts and conversations with somebody, somebody whoever they are from another place. And of course the premise is that if they have the technology to fly here, they obviously must be from another world.
 
 [00:13:04] Art Bell:  
-Okay, so you began seeing these photographs yourself. Right, they made it here to the states.
+Okay, so you began seeing these photographs yourself. Right, they've made it here to the states.
 
 [00:13:09] Randolph Winters:  
 They do, and I'm, I'm very curious. I'm, you know, it be- kind of becomes, it preoccupies me, actually. At the time I was a businessman and owned a series of retail stores.
@@ -595,7 +595,7 @@ Yeah, I've had dinner with Gordon. I know him.
 All right. He made some predictions, frankly, that would curl your hair about the West Coast, and they're near, near-term predictions. What do you know of that would either tend to validate or not validate predictions of very soon coming Earth changes?
 
 [00:53:38] Randolph Winters:  
-Well, all I can tell you is that two weeks ago on the phone, the man in Florida told me he just had a contact, and it was about that. It wasn't about California; it was about Florida, and he said that they wanted him to be aware of the increase in problems. I asked him if there was any news about California, and he said at the time they didn't tell him anything that, that the- there would be a major quake, several of them here in California, but it wasn't time for them yet. And he was telling me about a hurricane that's going to head down in Florida that they allowed him to see and envision.
+Well, all I can tell you is that two weeks ago on the phone, the man in Florida told me he had just had a contact, and it was about that. It wasn't about California; it was about Florida, and he said that they wanted him to be aware of the increase in problems. I asked him if there was any news about California, and he said at the time they didn't tell him anything that, that the- there would be a major quake, several of them here in California, but it wasn't time for them yet. And he was telling me about a hurricane that's going to head down in Florida that they allowed him to see and envision.
 
 And so I'm not sure what things that Gordon might have said. I didn't hear the show, so I don't know what he was saying about the current things here in California. But we certainly are living on the edge of things. But there's nothing from the Pleiadians at the moment to either validate that or not.
 
@@ -893,7 +893,7 @@ And I'm not a follower type. I'm not much for one to get into groups in that kin
 All right, are you convinced beyond a reasonable doubt, to use an OJism, that all of this is real?
 
 [01:13:51] Randolph Winters:  
-I tell you what, I'm convinced. I'm pretty, pretty much convinced. I was never when I was traveling over to Meier's, I was never convinced that it was real 100%. I was always trying to keep about 10%, 20% of my mind, you know, open to another solution, another possibility. And I was never convinced that they were from the Pleiades. It always occurred to me there might be other societies here on Earth that had discs like this that, you know, it might be wanting to call themselves ETs, and maybe there is another answer to all of this.
+I'll tell you what, I'm convinced. I'm pretty, pretty much convinced. I was never when I was traveling over to Meier's, I was never convinced that it was real 100%. I was always trying to keep about 10%, 20% of my mind, you know, open to another solution, another possibility. And I was never convinced that they were from the Pleiades. It always occurred to me there might be other societies here on Earth that had discs like this that, you know, it might be wanting to call themselves ETs, and maybe there is another answer to all of this.
 
 So I've kept my mind open to it, and I've closed the gap, I guess you might say, recently by virtue of the new contacts that are happening now. Same craft, same photos, new information, which to me really validates the fact that they're real. It's happening. I still have a few doubts in my mind about who's in those ships and really who they may be, but I'd say I'm close to 99% convinced it's all happening.
 

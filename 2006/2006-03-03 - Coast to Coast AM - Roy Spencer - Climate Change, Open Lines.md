@@ -1009,7 +1009,7 @@ It's get it is so large right now. It is so huge. Ultraviolet radiation from the
 Yeah, I can tell you this, sir. I I talk to people on a regular basis in New Zealand, and particularly in Australia. And there, you know, this is just not widely known by the American people. But there, by law, by law, the children have to wear things, you know, hats, something to cover their head. In other words, the the radiation is so severe right now that by law they have to wear something to cover their heads, because that kind of unchecked radiation causes cancer. East of the Rockies, you're on the air. Good morning.
 
 [01:29:07] Caller 4 (Rick):  
-Good morning, I'm Rick from Kennebunk, Maine.
+Good morning, Art. Rick from Kennebunk, Maine.
 
 [01:29:09] Art Bell:  
 Yes, sir.
@@ -1231,7 +1231,7 @@ Hi, Art. It's John in Arkansas. How you doing this morning?
 I'm ripping right along, buddy.
 
 [01:38:31] Caller 8 (John):  
-I am a first time caller. Obviously, I'm on the first time caller line. I drive a lot at night and listen to you, and I'm always entertained. But I wanted to call tonight because I listened to your guest tonight.
+I am a first time caller, obviously. I'm on the first time caller line. I drive a lot at night and listen to you, and I'm always entertained. But I wanted to call tonight because I listened to your guest tonight.
 
 [01:38:41] Art Bell:  
 Oh, yes.
