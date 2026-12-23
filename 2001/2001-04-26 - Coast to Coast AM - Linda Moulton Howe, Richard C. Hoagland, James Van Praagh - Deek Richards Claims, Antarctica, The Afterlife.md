@@ -211,7 +211,7 @@ And stay up late. More later.
 [00:19:17] Art Bell:  
 Later, indeed. That's Linda Moulton Howe, and oh my, my, my! When you think about all of this, and we'll sort of chronicle it here in a moment for you. Kent tells second lie and caves in immediately. Second time. First time, JPL. Second time- and there's more to tell. There's a lot more to tell about this, and there's a lot to wonder about it. Is he really DIA? Is he really an official disinformation agent? Maybe. We're going to update Antarctica in a moment.
 
-[00:20:48] Ross Mitchell:  
+[00:20:48] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:21:14] Art Bell:  

@@ -133,7 +133,7 @@ Dwight Eisenhower.
 [00:20:51] Art Bell:  
 And so we were warned. Doctor, hold on. We're at the bottom of the hour. We'll be right back. Doctor Steven Greer is my guest. And when we get back, I think we'll ask whether, gee, shouldn't the press approach the current director of the Defense Intelligence Agency and ask him about that statement? We'll be right back.
 
-[00:22:13] Ross Mitchell:  
+[00:22:13] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:50] Art Bell:  
@@ -283,7 +283,7 @@ So that more and more of these insiders can come forward and establish this to t
 [00:42:02] Art Bell:  
 Doctor, hold on. We'll be right back. It's the top of the hour. We'll have a surprise guest for you in this coming hour. Doctor Steven Greer is my guest.
 
-[00:43:29] Ross Mitchell:  
+[00:43:29] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:44:25] Art Bell:  
@@ -481,7 +481,7 @@ Thanks, Rhiannon. Great hearing your voice again.
 [01:03:11] Art Bell:  
 Thank you. Good night, Doctor. Hold on, we'll be right back.
 
-[01:03:58] Ross Mitchell:  
+[01:03:58] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:04:38] Art Bell:  
@@ -619,7 +619,7 @@ Thank you so much for having me, Art.
 [01:24:12] Art Bell:  
 Doctor Greer. Good night. Good night. Take care, my friend. We'll be right back. Open lines directly ahead. You may have comment on everything you've just heard. I'm Art Bell.
 
-[01:24:35] Ross Mitchell:  
+[01:24:35] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:26:26] Art Bell:  
@@ -1393,7 +1393,7 @@ Thanks for having me on.
 [02:06:21] Art Bell:  
 Thank you. But he's right, you know. Absolutely right. We will be right back.
 
-[02:08:13] Ross Mitchell:  
+[02:08:13] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:08:49] Art Bell:  
@@ -1771,7 +1771,7 @@ Well, I think they want to do what they want. Wow. They have their own reasons t
 [02:26:19] Art Bell:  
 Well, how about this one? Maybe they're observing us, and certainly the way we see them would indicate they are indeed observing us because they have not yet come down and said glad to meet you. So they're probably watching us since we have all these sightings. If they're watching us, then perhaps they're saying to themselves, Well, look at Earth, God, what a mess! Now, are they really going to put weapons in space? You see, while we're down here and we're in low Earth orbit, not much problem, right? But if we begin to put weapons in space, well, that might be a decision point for them. And if they have a little button they can push, when they decide that we're not worthy to join in the Galactic Federation. Well.
 
-[02:28:34] Ross Mitchell:  
+[02:28:34] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:29:12] Art Bell:  
@@ -2647,7 +2647,7 @@ But do you think that the government is going to?
 [03:09:55] Art Bell:  
 I think if we, sir, I think if we don't try, then there is no hope, and they will keep their secrets. So we have no choice but to try. That's my opinion.
 
-[03:10:51] Ross Mitchell:  
+[03:10:51] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [03:12:08] Art Bell:  

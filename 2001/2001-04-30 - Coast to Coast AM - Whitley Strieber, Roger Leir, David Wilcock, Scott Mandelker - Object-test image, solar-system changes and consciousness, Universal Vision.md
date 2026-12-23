@@ -229,7 +229,7 @@ Yes, I certainly, having studied them extensively, I do know.
 [00:19:45] Art Bell:  
 So we've got a couple really weird things here. There's no question about that. Anyway, so if you were to project this, what would it be? Is there any way to know at all how big it would be, for example? Is it just a little tiny piece from something giant, or in fact- hold on to that, if you would, please. Hold on to your answers, and we'll get- we'll pick that up after the bottom of the hour. Whitley Strieber, Dr. Roger Leir, and they've got something out of this world. The isotopes tell the story. The question is, I wonder what it was part of and what we're going to do with it.
 
-[00:21:50] Ross Mitchell:  
+[00:21:50] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:22:25] Art Bell:  
