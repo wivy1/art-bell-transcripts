@@ -635,10 +635,10 @@ Right. We think that gigantic explosions in outer space may, in fact, make possi
 But huge, though, only next to the Big Bang itself. All right.
 
 [01:11:57] Michio Kaku:  
-That's right, in size.
+That's right.
 
 [01:11:58] Art Bell:  
-But I'm actually asking about the Big Bang. I mean, we don't know really what caused the Big Bang. Might have been God's command or hand, or it might have been something we certainly don't understand yet. Even you physicists don't quite grasp that second before the Big Bang. So how do we know it won't happen again?
+In size. But I'm actually asking about the Big Bang. I mean, we don't know really what caused the Big Bang. Might have been God's command or hand, or it might have been something we certainly don't understand yet. Even you physicists don't quite grasp that second before the Big Bang. So how do we know it won't happen again?
 
 [01:12:20] Michio Kaku:  
 It could happen again. And well, we think that originally in ten eleven dimensional hyperspace, it was unstable. A little rip, a little tear took place, or what is called a quantum fluctuation, and a little bubble began to form. And this bubble began to expand very rapidly, giving us the Big Bang of today. Which means that other tears could take place, other little quantum fluctuations, other little rips in the fabric of space-time, could happen
