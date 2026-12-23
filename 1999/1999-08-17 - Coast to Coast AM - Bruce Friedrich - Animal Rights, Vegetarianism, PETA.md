@@ -3046,7 +3046,7 @@ I think I'll pass. Although any time you want to drop in on us, we'd be happy to
 Which would probably consist of green stringy things.
 
 [02:57:43] Bruce Friedrich:  
-No, we would make sure that it was because of this conversation. We would make sure that you liked it. We would make sure that many meat eaters cannot tell the difference.
+No, we would make sure that it was because of this conversation. We would make sure that you liked it. We would make sure that any meat eaters cannot tell the difference.
 
 [02:57:53] Art Bell:  
 Well, listen, if I was willing to try whatever it is, you would foist off on me as something I should be eating? Then why wouldn't you try my Kobe beef, which had been massaged?
