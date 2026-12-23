@@ -32,7 +32,7 @@ And you said, "Why don't you come with me?"
 Yeah. Yeah.
 
 [00:07:57] Art Bell:  
-So we walked down to close. We've got a gate that closes and slides closed, and we went down and closed the gate and started back up toward the house. And it is not an infrequent sight out here. I mean, we've got very wide horizons. We're in the middle of the very serious desert out here, and so you see a lot of sky, and it is not unusual for us to see a lot of jet activity at high altitudes. So, I looked up. We both looked up. Well, actually, first I think I did, at a contrail, and it was something leaving a contrail, going like a bat out of hell, from the east. Let me get this straight: east southeast to the west northwest, and just to a bit north of the Pahrump Valley. Now, so far not unusual, but I stood there looking at it about halfway up the driveway, saying, "God, that thing is going high," I thought for a second, you know, it might be a launch. It was gaining altitude so quickly, and already at a high altitude, that I thought I might be seeing a launch. So I said to my wife, "Let's get the binoculars and we'll look at it." And I ran inside and got the binoculars and came outside. And I've got a very, very good set of binoculars, and I was able to resolve the fact that it was a jet aircraft of some kind. I could not resolve what kind. It left a double contrail. Maybe that will help some of you decide what kind it was. I don't know, but it left a big double contrail. I big Y. That's what made me notice it. And as we were standing in the backyard and I was looking at this jet, what do you say?
+So we walked down to close. We've got a gate that closes and slides closed, and we went down and closed the gate and started back up toward the house. And it is not an infrequent sight out here. I mean, we've got very wide horizons. We're in the middle of the very serious desert out here, and so you see a lot of sky, and it is not unusual for us to see a lot of jet activity at high altitudes. So, I looked up. We both looked up. Well, actually, first I think I did, at a contrail, and it was something leaving a contrail, going like a bat out of hell, from the east. Let me get this straight: east southeast to the west northwest, and just to a bit north of the Pahrump Valley. Now, so far not unusual, but I stood there looking at it about halfway up the driveway, saying, "God, that thing is going high," I thought for a second, you know, it might be a launch. It was gaining altitude so quickly, and already at a high altitude, that I thought I might be seeing a launch. So I said to my wife, "Let's get the binoculars and we'll look at it." And I ran inside and got the binoculars and came outside. And I've got a very, very good set of binoculars, and I was able to resolve the fact that it was a jet aircraft of some kind. I could not resolve what kind. It left a double contrail. Maybe that will help some of you decide what kind it was. I don't know, but it left a big double contrail. I big Y. That's what made me notice it. And as we were standing in the backyard and I was looking at this jet, what did you say?
 
 [00:09:46] Ramona Bell:  
 I was looking at the same contrail, but as I was watching the jet go up, making contrail, I noticed just below it something shining, and I said, "What is that? Just you know, what is that? It was very curious."
@@ -1091,7 +1091,7 @@ I'm just outside Chicago. You know, I got relatives up there in Wisconsin. Last 
 Actually, ironically, that is true.
 
 [01:13:02] Caller 12:  
-They won the Super Bowl, and there's something, some weird story. I didn't get the whole thing, but that's weird. All right, it's very, very strange. I haven't talked to him about it, but there was something weird they were telling me about. I can't remember the story. Do you know anything about that?
+They won the Super Bowl, and there's something, some weird story. I didn't get the whole thing, but that's weird. All right, it's very, very strange. I haven't talked to them about it, but there was something weird they were telling me about. I can't remember the story. Do you know anything about that?
 
 [01:13:16] John McKinnon:  
 I think it's totally unrelated, but I did actually notice it. I'm not sure that it has anything to do with what's going on here. But yes, the Green Bay Packers, I think, are completely disassociated.
@@ -3478,7 +3478,7 @@ I got something. I disagree with you on the new world order. You believe that it
 That's right. Not in our lifetimes.
 
 [03:17:50] Caller 52 (Italian Stallion):  
-But believe it or not, it's unfolding right before you really can't tell what you know because it's unfolding in front of us. And I believe that.
+But believe it or not, it's unfolding right before us. You really can't tell what you know because it's unfolding in front of us. And I believe that.
 
 [03:18:04] Art Bell:  
 Well, what's your- Mr. Stallion, what is your evidence?
