@@ -1049,7 +1049,7 @@ Well, the society is only five people. I mean, it's me and Barbara, Jenny and he
 How about if you count all the voices?
 
 [01:05:26] Brendan Cook:  
-I don't know if I count them as members of the society, but they definitely help us.
+I don't know if I'd count them as members of the society, but they definitely help us.
 
 [01:05:33] Art Bell:  
 All right. All right. We're up to number 13, and we're not going as fast as I had hoped because we have 30 cuts. So number 13, folks.
@@ -1115,7 +1115,7 @@ It says Arthur. It says Arthur.
 Well, clearly, yes, Arthur was what was said. Yikes!
 
 [01:09:02] Barbara McBeath:  
-And you can kind of hear his frustration, trying to tell us what it says.
+And you can kind of hear his frustration, his trying to tell us what it says.
 
 [01:09:09] Art Bell:  
 Frustration would also be something that somehow you wouldn't expect on the other side, indicating that the other side is not all that different than this side in producing the kinds of emotions that are flowing from it.
