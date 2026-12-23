@@ -319,7 +319,13 @@ And right there, right there, a lot of people are gonna have a problem. A whole 
 Hundred dollar bills. Yeah. And he he turned it over to the company owner, who said that he was gonna wait and see if the money was claimed, and apparently the money was never claimed, and he gave a portion of the money to to this guy and kept the rest, and now he seems to be buying up a lot of the other companies, like a limo company and other airport taxi services.
 
 [00:27:57] Art Bell:  
-Wait a minute! Now the taxi driver turned it over to his boss. The boss waited for somebody to claim it. Uh huh. Nobody did, and then he kept a lot of the money. Excuse me. Then he kept a lot of the money.
+Wait a minute! Now the taxi driver turned it over to his boss. The boss waited for somebody to claim it. Uh huh. Nobody did, and then he kept a lot of the money.
+
+[00:28:06] Caller 6 (Vinny):  
+Excuse me.
+
+[00:28:07] Art Bell:  
+Then he kept a lot of the money.
 
 [00:28:09] Caller 6 (Vinny):  
 Yeah.
@@ -537,10 +543,10 @@ So, what was it? One of the brothers?
 Well, yes, it turned out to be one of the brothers who had spent time in reform school and some time in prison.
 
 [00:34:54] Art Bell:  
-So Beth encounters bad guy, and and I'll tell you, Beth, I'm not going to submit that to my panel because it's just I don't know. It's just it's a story, but not weird enough. Unfortunate, isn't that strange? I appreciate the story, Beth, but in today's world, the encountering of somebody who would break into your house, Beth, is just not that unusual, isn't that sad? That itself is probably a sort of a sign of the quickening, isn't it? Now, let me try again. Truth or trash line. You're on the air. Hello.
+So Beth encounters bad guy, and and I'll tell you, Beth, I'm not going to submit that to my panel because it's just I don't know. It's just it's a story, but not weird enough. Unfortunate, isn't that strange? I appreciate the story, Beth, but in today's world, the encountering of somebody who would break into your house, Beth, is just not that unusual, isn't that sad? That itself is probably a sort of a sign of the quickening, isn't it? Now, let me try again. Truth or trash line. You're on the air.
 
 [00:35:32] Caller 13 (Teresa):  
-Hi, my name is Teresa. I'm from Los Angeles.
+Hello. Hi, my name is Teresa. I'm from Los Angeles.
 
 [00:35:35] Art Bell:  
 Teresa, L A. How you doing?
@@ -2081,7 +2087,13 @@ Really?
 The truth.
 
 [01:35:18] Art Bell:  
-Ah, and and so you got a you got a free TV, a color TV from Mrs. Nat King Cole, right? For fixing a flat tire?
+Ah, and and so you got a you got a free TV, a color TV from Mrs. Nat King Cole.
+
+[01:35:25] Caller 61 (Ron):  
+Right.
+
+[01:35:25] Art Bell:  
+For fixing a flat tire?
 
 [01:35:27] Caller 61 (Ron):  
 For fixing the flat tire. She wanted to give me $5, and we went through a big, you know...
