@@ -2207,4 +2207,4 @@ Is there any history in your family that would point to what he said? In other w
 If they are, I don't know about it. But I got to tell you one more thing, real quick. He is psychic. He can take a camera and take photographs of orbs.
 
 [02:36:49] Art Bell:  
-Okay, on that note, I've got to go, ma'am. Thank you very much. I'm sorry, we're flat out of time. Thank you all for the stories. And if this doesn't get you thinking along with what's going in our skies right now, I don't know what will. At any rate, we'll be back tomorrow evening. Jim Sparks will be back. He's really quite something. That'll be a program you don't want to miss. From the High Desert, I'm Art Bell. Night all.
+Okay, on that note, I've got to go, ma'am. Thank you very much. I'm sorry. We're flat out of time. Thank you all for the stories. And if this doesn't get you thinking along with what's going in our skies right now, I don't know what will. At any rate, we'll be back tomorrow evening. Jim Sparks will be back. He's really quite something. That'll be a program you don't want to miss. From the High Desert, I'm Art Bell. Night all.
