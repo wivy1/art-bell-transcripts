@@ -2550,10 +2550,10 @@ Can I be
 Glad to answer anybody's questions or help them in any way.
 
 [02:34:31] Art Bell:  
-Oh, they're going to have a lot of questions. Questions are
+Oh, they're going to have a lot of questions.
 
 [02:34:34] Kathleen A. Keating:  
-Good.
+Questions are good.
 
 [02:34:35] Art Bell:  
 All right. Well, then let's keep them coming. First time caller line. You're on the air with Kathleen Keating. Hi.
@@ -2751,7 +2751,13 @@ That seems clear to me.
 All right.
 
 [02:42:37] Art Bell:  
-All right. Thank you. Thank you. East of the Rockies, you're on the air with Kathleen Keating. Hello.
+All right.
+
+[02:42:38] Caller 10 (Chris):  
+Thank you.
+
+[02:42:38] Art Bell:  
+Thank you. East of the Rockies, you're on the air with Kathleen Keating. Hello.
 
 [02:42:41] Caller 11 (Steve):  
 Yes. Hi. This is Steve in Dallas.

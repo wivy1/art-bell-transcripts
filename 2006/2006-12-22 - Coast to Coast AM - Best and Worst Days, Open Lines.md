@@ -1139,7 +1139,7 @@ All right. Well, that's yet another story. There you go. As I said a little bit 
 [02:13:21] Caller 26:  
 Hi, Art.
 
-[02:13:22] Caller 26:  
+[02:13:22] Art Bell:  
 Hi.
 
 [02:13:23] Caller 26:  
