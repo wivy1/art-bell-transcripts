@@ -1261,7 +1261,7 @@ Right.
 [02:30:31] Douglas G. Richards:  
 And so every now and then you'll find someone where, whenever they're around, things break and stuff falls off the shelves and that sort of thing. And then you'd begin to suspect that you are in fact manifesting it rather than simply having precognition.
 
-[02:30:42] Douglas G. Richards:  
+[02:30:42] Art Bell:  
 The monster from the id.
 
 [02:30:44] Art Bell:  
