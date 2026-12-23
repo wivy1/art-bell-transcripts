@@ -1205,10 +1205,10 @@ You get to the point where you look at the movement of the dots through the mode
 Yes.
 
 [01:14:12] Clif High:  
-Usually verbs, many times adverbs, sometimes prepositional statements,
+Usually verbs, many times adverbs, sometimes prepositional statements, etc.
 
 [01:14:17] Art Bell:  
-Etc. Right, right.
+Right, right.
 
 [01:14:19] Clif High:  
 Makes sense.
@@ -1949,10 +1949,10 @@ You got to be careful not to choke the baby in the cradle.
 Yeah, exactly, exactly. On the other hand, some of the things, you know, the last time we made a a V12 engine in the U.S. was back in the Depression, and I noticed that I think it's 2004 or 2005, Cadillac's coming out with its V12. Well, you
 
 [02:02:33] Art Bell:  
-You guys are in the new big business coming for the internet. I mean, you should think that way. Think big, right? Well,
+You guys are in the new big business coming for the internet. I mean, you should think that way. Think big, right?
 
 [02:02:42] George Ure:  
-Yeah.
+Well, yeah.
 
 [02:02:43] Art Bell:  
 I mean, predicting predicting the future that's no small matter. Definitely no small matter. So, gentlemen, hold on. That's a big business to be in, predicting the future, going on out into the internet.

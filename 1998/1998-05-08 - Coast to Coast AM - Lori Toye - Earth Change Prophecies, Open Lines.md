@@ -1028,7 +1028,13 @@ That's what she said. She said it's just gonna, it's gonna hit us, boom, boom, b
 Well, children are also a lot more sensitive. Now they are. An awful lot of an awful lot of what we sense and know as children is left behind as we grow to be adults. We gain something, but we also lose something.
 
 [01:31:15] Caller 4:  
-That's true, and I mean, my son's 17. My oldest one's 28, but they're a lot more savvy than I ever was at 17. Oh yes. I was dumb at 17. They know the truth. They know the truth, and they'll stand up for what they believe, and they don't care what you say. If they don't agree with you, they're more than happy to tell you that they have a lot more guts, paw than we ever had.
+That's true, and I mean, my son's 17. My oldest one's 28, but they're a lot more savvy than I ever was at 17. Oh yes. I was dumb at 17.
+
+[01:31:26] Lori Toye:  
+They know the truth.
+
+[01:31:27] Caller 4:  
+They know the truth, and they'll stand up for what they believe, and they don't care what you say. If they don't agree with you, they're more than happy to tell you that they have a lot more chutzpah than we ever had.
 
 [01:31:38] Art Bell:  
 At seventeen, I was a hormone on two legs.
