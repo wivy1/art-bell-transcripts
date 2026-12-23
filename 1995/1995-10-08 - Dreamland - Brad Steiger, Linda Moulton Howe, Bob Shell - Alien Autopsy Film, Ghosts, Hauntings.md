@@ -230,7 +230,7 @@ I'm surprised you have any life left after that. It was a killer job for me. Wel
 [00:18:38] Brad Steiger:  
 But you don't have a copy of the book. I can't believe it.
 
-[00:18:39] Art Bell:  
+[00:18:40] Art Bell:  
 No, I don't. I have a copy of The Strange World of Brad Steiger and In My Soul I Am Free, and that's it so far. So, if you are so inclined, I would sure love to have an autographed version.
 
 [00:18:51] Brad Steiger:  

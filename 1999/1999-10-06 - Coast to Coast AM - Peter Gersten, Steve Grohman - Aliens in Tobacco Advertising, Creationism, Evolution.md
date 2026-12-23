@@ -287,7 +287,13 @@ Well, let's hope so. They. You going to give them a?
 I'll give you a fax number. Fax number for you, R. J. Reynolds. My fax number is area code 775-727-8499. All you have to do is fax me and say yes. A representative would just love to come on, Art, and explain this ad. Or maybe, Peter, the whole concept was put out something so inexplicable, so puzzling, that it will cause a gigantic controversy on places like the Art Bell show. And you know, our name gets out. That's advertising in itself, in a way. I mean, you've got to think like Madison Avenue thinks.
 
 [00:28:19] Peter Gersten:  
-Anything is possible. So you're saying that R. J. Reynolds owes me some money for continuing this controversy? They may, they may, and they may owe me some too. You know, I just turned the page on this Seattle Weekly, and you know, synchronicity is amazing. On the next page is an advertisement for George Winston, a solo piano concert.
+Anything is possible. So you're saying that R. J. Reynolds owes me some money for continuing this controversy?
+
+[00:28:26] Art Bell:  
+They may, they may, and they may owe me some too.
+
+[00:28:30] Peter Gersten:  
+You know, I just turned the page on this Seattle Weekly, and you know, synchronicity is amazing. On the next page is an advertisement for George Winston, a solo piano concert.
 
 [00:28:44] Art Bell:  
 And then probably following that is Stan Winston, the special effects guy. Well, I just don't know what to say about it, Peter. Except.

@@ -1665,7 +1665,7 @@ First time caller line. You're on the air. Hi.
 [02:47:11] Caller 17 (Kevin):  
 Hi. This is Kevin. I'm calling from the Roaring Fork Valley in Colorado.
 
-[02:47:12] Art Bell:  
+[02:47:14] Art Bell:  
 Roaring Fork Valley?
 
 [02:47:16] Caller 17 (Kevin):  
