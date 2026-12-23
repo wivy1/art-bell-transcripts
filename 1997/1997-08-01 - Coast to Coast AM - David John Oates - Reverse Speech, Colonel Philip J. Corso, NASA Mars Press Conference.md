@@ -119,7 +119,7 @@ That was the first one in speech I ever found. I'd spent quite some time on musi
 Sure.
 
 [00:13:24] David John Oates:  
-The history of music, and I was down the local record store and saw this record, you know, famous radio broadcast, and there were some songs in it, and that's where I began. And then, ah, straight after the Neil Armstrong example, I found the one on the live commentary of JFK. It says in reverse, he shot bad. Except, you know, shot bad. Hold to try and look up. And then the next significant aha moment from that is a little bit embarrassing. I had some friends over, a married couple, over in my apartment back, and this was back in Australia, you know, back in the mid-'80s. And we were just chatting and recording. And I ran the tape back, and the very first thing I heard was reversal on the right, which expressed intense sexual interest towards me. And she went bright red with embarrassment. The this
+The history of music, and I was down the local record store and saw this record, you know, famous radio broadcast, and there were some songs in it, and that's where I began. And then, ah, straight after the Neil Armstrong example, I found the one on the live commentary of JFK. It says in reverse, he shot bad. Except, you know, shot bad. Hold to try and look up. And then the next significant aha moment from that is a little bit embarrassing. I had some friends over, a married couple, over in my apartment back then. And this was back in Australia, you know, back in the mid-'80s. And we were just chatting and recording. And I ran the tape back, and the very first thing I heard was reversal on the right, which expressed intense sexual interest towards me. And she went bright red with embarrassment. The this
 
 [00:14:18] Art Bell:  
 Was the this was the wife of a guest in your home.
@@ -263,7 +263,7 @@ I mean, how do you explain that?
 You well, you don't. You don't. That's so clear. Yeah. And you actually found that before you even listen to the forward version. Before
 
 [00:19:57] David John Oates:  
-I listen to the forward version, and I should point out that for many years, not so much now, but for many many years, I refused to listen to the tape forwards because I wanted to reduce my own bias in this. I mean, yeah, I ask all the questions everyone is asking now, and yeah, I know the mental process people are going through because I've been there. I've done it, and I used to listen to the tape backwards. And it was it took me many years to be fully convinced in this. And it was like over and over again the contextual basis. And then as I started to become very good at it was finding facts, names of people and events and things that they've done and thoughts they are having and feeling and the evidence is just totally overwhelming.
+I listen to the forward version, and I should point out that for many years, not so much now, but for many many years, I refused to listen to the tape forwards because I wanted to reduce my own bias in this. I mean, yeah, I ask all the questions everyone is asking now, and yeah, I know the mental process people are going through because I've been there. I've done it, and I used to listen to the tape backwards. And it was it took me many years to be fully convinced in this. And it was like over and over and over again, the contextual basis, the contextual basis. And then as I started to become very good at it was finding facts, names of people and events and things that they've done and thoughts they are having and feeling and the evidence is just totally overwhelming.
 
 [00:20:50] Art Bell:  
 All right, so it is, and I agree with David. Reverse speech is real, and it is dangerous. But you're going to hear a lot of it tonight. Why is it dangerous? We'll talk about that beyond that which we've already said.
@@ -338,7 +338,7 @@ Yeah, there was no choice. Here it is once more. We are to sign it. Okay, so yea
 All right. Well, I guess I'm getting to be an old hand, David, and everybody. David's running these backwards at two speeds. I feel like I don't need it, but I guess a lot of people do.
 
 [00:28:59] David John Oates:  
-Yeah, well, they still do. I think you know, I find that some people can't hear it when the first confiner with this. I mean, you go back to your very first time I was on the air. It was probably the third speed before you could pick up. And that's fairly common in class in the classes they teach for the first one or two months, we run them at varying speeds, and as people are used to this and playing a lot of reversals, you know, we begin to hear it at normal speed.
+Yeah, well, they still do. I think you know, I find that some people can't hear it when they're first confronted with this. I mean, you go back to your very first time I was on the air. It was probably the third speed before you could pick up. And that's fairly common in class in the classes they teach for the first one or two months, we run them at varying speeds, and as people are used to this and playing a lot of reversals, you know, we begin to hear it at normal speed.
 
 [00:29:28] Art Bell:  
 Sure.
@@ -407,7 +407,7 @@ I do. I do, and I had confirmation, by the way, through some sources, that rever
 Yeah.
 
 [00:33:31] Art Bell:  
-Whose three-letter initials we all know for years and years and years.
+Whose three-letter initials we all know for years and years and years and years.
 
 [00:33:35] David John Oates:  
 Yeah.
@@ -545,7 +545,7 @@ If you have any more children, let's get it in now. We've got about a minute or 
 Okay, this is an Australian example. It's two kids playing, and the one of the one child notices an inoculation mark on the other kid's arm and says, "Do you have an injection?". He has injection, but what to do? Much better. And backwards, she says, "I hated them. I hated them. I hated them." And that's a very clear example, you know, and just a natural reaction for a young child to have. I don't like these injections. Please don't give them to me.
 
 [00:41:56] Art Bell:  
-Of course, David. I've got to ask why sort of ethereal sound? This, you know, you can take two tapes and you can phase them together, and you can get a sound that is very much approximates that. What do you think we've got going on
+Of course, David. I've got to ask why this sort of ethereal sound? This, you know, you can take two tapes and you can phase them together, and you can get a sound that is very much approximates that. What do you think we've got going on
 
 [00:42:12] David John Oates:  
 Here? Well, it's well, I have a theory only. Okay, it's only a theory, but see, I don't believe it's just one voice speaking. I believe it's many voices speaking. I part of my deeper theory of reverse speech is that consciousness is comprised of hundreds or thousands of different parts, and these different parts are all speaking in reverse. But and you've got three or four at once.
@@ -671,7 +671,7 @@ See, I don't hear that. No way do I hear that.
 There's no way you can hear that. In you know, I understand the skepticism, but the fact is, if it's not there, you will not hear it. I can suggest it till I'm blue in the face.
 
 [00:53:05] Art Bell:  
-Yeah. Okay. That's the way I want to prove it. And let me take a second to tell the audience again. I've spent a year of my life as a police dispatcher in Monterey County, as a matter of fact, I've heard from a lot of my old colleagues since I mentioned that. And for weeks and weeks, they don't let you anywhere near real dispatching because lives are at stake. And they make you sit there with headphones and listen to the traffic. I mean, you've got stuff coming at you left and right, fast and furious, particularly in an emergency. And frankly, the newbie, the new person, can no more hear what's going on than the man in the moon. They sit there with their mouths hung open and have, you know, the saying to themselves, " I'll never be able to do this." Well, the fact of the matter is, after you've done it and listened to it, eight hours a day, grindingly, five days a week. Trust me. In about two or three weeks, you begin to hear it all. Your mind, your brain begins to become adjusted. So that's what the brain does.
+Yeah. Okay. That's the way I want to prove it. And let me take a second to tell the audience again. I've spent a year of my life as a police dispatcher in Monterey County, as a matter of fact, I've heard from a lot of my old colleagues since I mentioned that. And for weeks and weeks and weeks, they don't let you anywhere near real dispatching because lives are at stake. And they make you sit there with headphones and listen to the traffic. I mean, you've got stuff coming at you left and right, fast and furious, particularly in an emergency. And frankly, the newbie, the new person, can no more hear what's going on than the man in the moon. They sit there with their mouths hung open and have, you know, the saying to themselves, " I'll never be able to do this." Well, the fact of the matter is, after you've done it and listened to it, eight hours a day, grindingly, five days a week. Trust me. In about two or three weeks, you begin to hear it all. Your mind, your brain begins to become adjusted. So that's what the brain does.
 
 And I think we need to even go a little further with what we're doing right now. Let's do it one more time. Take the same one that I could not honestly properly hear. I couldn't tell you what was being said until you told me. But if you tell me something else, or you lie to me, it then doesn't come out. Only when you tell me what really is being said, do I hear it.
 
@@ -1180,7 +1180,7 @@ Yeah, they are all individually modified. We cover the warranty, so you know the
 I would think in your employment application, you should ask people about their firearms capability, their firefighting capability, their martial arts capability.
 
 [01:39:18] David John Oates:  
-Oh, I was very tempted to ask when I interviewed people this time. Believe me, and if anyone out there is a former security guard and wants to come and work for me, I would seriously consider the application at this stage. It's, I mean, people are beginning to catch on. Hey, this guy is not crazy. This stuff is real. I know. And when you consider the implication, I mean, I firmly believe it. It will take many years to be accepted. I am aware of that. But as it becomes more and more accepted, the implications are just monumental. I mean, what is going on? I mean, you've got so many people on your program presenting so many different theories. Some of them are just outstanding. And are they real or not?
+Oh, I was very tempted to ask when I interviewed people this time. Believe me, and if anyone out there is a former security guard and wants to come and work for me, I would seriously consider the application at this stage. It's, I mean, people are beginning to catch on. Hey, this guy is not crazy. This stuff is real. I know. And when you consider the implication, I mean, I firmly believe it. It will take many years to be accepted. I am aware of that. But as it becomes more and more accepted, the implications are just monumental. Monumental. I mean, what is going on? I mean, you've got so many people on your program presenting so many different theories. Some of them are just outstanding. And are they real or not?
 
 [01:40:07] Art Bell:  
 Well, let us continue with what we have left of Colonel Corso.
@@ -1567,7 +1567,7 @@ Hi, I'm a little bit shaken here.
 So am I, because I had no idea you have been nominated for a Nobel Prize.
 
 [02:01:55] David John Oates:  
-Well, there's a lot of stuff around reverse speech that I don't like talking about. I mean, I really don't. Reverse speech really does have a lot more acceptance than what I even let on on the program. I've got many professional people who back me in my work. Well, this
+Well, there's a lot of stuff around reverse speech that I don't like talking about. I mean, I really don't. Reverse speech really does have a lot more acceptance than what I even let on on the program. I've got many, many professional people who back me in my work. Well, this
 
 [02:02:14] Art Bell:  
 Was very this was very impressive.
@@ -1633,7 +1633,7 @@ And back with he says art, they're hiding it. Art, they're hiding huh? They're h
 Clearly.
 
 [02:06:05] David John Oates:  
-Yeah, they're hiding the body. Art, they're hiding it. Yeah, and he's talking directly to you. And of the same, actually, I'm going to play one other in this trend. This is so significant because his reversals. Here we have the next reversal is three reversals in a row that confirm it. And my computer won't load this file. Let me just try once more. Time, I got an error message on it.
+Yeah, they're hiding the body. Art, they're hiding it. Yeah, and he's talking directly to you. And of the same, actually, I'm going to play one other in this trend. This is so significant because his reversals. Here we have the next reversal is three reversals in a row that confirm it. And my computer won't load this file. Let me just try one more time. I've got an error message on it.
 
 [02:06:30] Art Bell:  
 Okay.
@@ -2390,7 +2390,7 @@ David, could I mess you up using something like this? Would this mess you up, Da
 I suppose I ran it the other way.
 
 [02:47:07] Art Bell:  
-Suppose I got even deeper and deeper. In other words, could you deal with that?
+Suppose I got even deeper and deeper and deeper and deeper and deeper. In other words, could you deal with that?
 
 [02:47:16] David John Oates:  
 Oh, I can deal with that. I can still understand what you're saying, and as we proved on the Victor one, you can actually get reversals on that too.
