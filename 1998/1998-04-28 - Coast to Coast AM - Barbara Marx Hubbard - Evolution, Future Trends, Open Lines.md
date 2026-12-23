@@ -683,7 +683,7 @@ Well, that shows the difference. You see, I, as a child, also shook hands with D
 Oh, really?
 
 [01:04:18] Art Bell:  
-And he was there, and I got to shake hands with him. I was so awed I couldn't ask anything.
+And he was there, and he and I got to shake hands with him. I was so awed I couldn't ask anything.
 
 [01:04:23] Barbara Marx Hubbard:  
 Well, he was like a Santa Claus. You know, he gave away so many toys, and he was a self-made man. He was a poor boy in Brooklyn, and he made his way, you know, like a Horatio Alger. And I'm the oldest of nine children, so I had advantage of being with a father who had that gut-level hope and strength. And he imbued me with hope. And when we asked him what religion were we, he said, "You're an American. Do your best."

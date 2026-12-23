@@ -1352,7 +1352,7 @@ All right, hold it, hold it right there. We'll be right back with you. We're at 
 Loren, any idea what that might be?
 
 [01:29:53] Loren Coleman:  
-Somebody's recording of a Bigfoot. Is it from Washington State?
+Is this recording of a Bigfoot? Is it? Is it from Washington State?
 
 [01:29:58] Art Bell:  
 I really, at this point, couldn't tell you. I have collected these as people have sent them to me, but that's a pretty terrifying sound.
