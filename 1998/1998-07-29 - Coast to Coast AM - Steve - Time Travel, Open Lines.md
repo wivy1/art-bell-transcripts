@@ -521,7 +521,13 @@ Well, as I was saying kind of earlier to my companion, that's somewhat hard to p
 3050\. That sure is a long time from now.
 
 [00:48:56] Caller 7 (Nightcloud):  
-Yes, it is. My name is Nightcloud. Nightcloud. Yes, sir. And I have various other names. I've been known as various other names.
+Yes, it is. My name is Nightcloud.
+
+[00:49:00] Art Bell:  
+Nightcloud.
+
+[00:49:01] Caller 7 (Nightcloud):  
+Yes, sir. And I have various other names. I've been known as various other names.
 
 [00:49:07] Art Bell:  
 Nightcloud actually sounds like a Native American name.
