@@ -1243,7 +1243,7 @@ Hi, Art Bell. This is Arrow calling from Corvallis, listening to 1340 KLOO.
 Yes, sir.
 
 [01:40:11] Caller 8 (Arrow):  
-And yeah, I have actually a question and a comment. I'm actually glad to talk to you guys, Linda and Art. Very honored to talk to you. And the question I have is, as well, the comment I have first is, I've been playing. I've lived in the same apartment here in the same place for about seven years now. I played the same basketball hoop right around my house, and I mean I've been playing the same place for - same summer, you know, for over seven years. And it's just in the last year now that there's been a condensement of these contrails that's been going around.
+And yeah, I have actually a question and a comment. I'm actually glad to talk to you guys, Linda and Art. Very honored to talk to you. And the question I have is, as well, the comment I have first is, I've been playing. I've lived in the same apartment here in the same place for about seven years now. I played the same basketball hoop right around my house, and I mean I've been playing the same place for - the same summer, you know, for over seven years. And it's just in the last year now that there's been a condensement of these contrails that's been going around.
 
 [01:40:38] Art Bell:  
 That's right. That's correct.
@@ -1297,7 +1297,7 @@ Oh, I thought I-
 Turn it off. It's an absolute mandated obligation.
 
 [01:41:40] Caller 9:  
-Very sorry. Hold on, just one second.
+I'm very sorry. Hold on, just one second.
 
 [01:41:42] Art Bell:  
 Put the phone down. We'll even wait because it really confuses.
