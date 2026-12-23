@@ -1805,7 +1805,7 @@ That would indeed be the sun.
 And the report was made by the Astronomical League at the ALConExpo 2005. They had a conference in Kansas City just last week.
 
 [01:12:18] Art Bell:  
-Okay, maybe you'd like to. I mean, clearly, I've felt for some time that our climate is in the midst of a very quick change. By our standards, I mean human beings. I think are not supposed to see changes in the climate. They occur over millions of years, and yet a lot of people are beginning to notice a real change in climate. Do you believe there is justification in that?
+Okay, maybe you'd like to. I mean, clearly, I've felt for some time that our climate is in the midst of a very quick change. By our standards, I mean human beings. I think are not supposed to see changes in the climate that occur over millions of years, and yet a lot of people are beginning to notice a real change in climate. Do you believe there is justification in that?
 
 [01:12:43] Charles Shults III:  
 Well, yes. You know, we haven't kept good records over the last two thousand or four thousand years, so it would be difficult for us to say with great precision just how much change there was. But think about the case of Greenland
