@@ -1139,7 +1139,13 @@ How far? How far away from something like that do you think we might be?
 Art, we could be two or three months away. We could be a year or two away. I think we. What I'm watching is this: is the United States. As soon as the United States gets in severe trouble, I think all heck is going to break loose across the planet because they're going to be opportunists trying to bring America down. Then, if you have a say for instance, say next month.
 
 [01:45:35] Art Bell:  
-You mean there's nations that would want to bring us down? Stan, I know that's a surprise. Come on, we'll be right back. Stay right there. Bad moon rising, indeed. Listen to the words of this one. All right, I've got a couple of questions that I've got to fire down to Australia, and then we'll go back to the phone lines. Question number one, and these are not going to be easy ones, Stan. A question number one is: It was told to us that you were aware or you knew what the third secret of Fatima is. Do you in fact know what the third secret of Fatima is?
+You mean there's nations that would want to bring us down, Stan?
+
+[01:45:38] Stan Deyo:  
+I know that's a surprise.
+
+[01:45:40] Art Bell:  
+Come on, we'll be right back. Stay right there. Bad moon rising, indeed. Listen to the words of this one. All right, I've got a couple of questions that I've got to fire down to Australia, and then we'll go back to the phone lines. Question number one, and these are not going to be easy ones, Stan. A question number one is: It was told to us that you were aware or you knew what the third secret of Fatima is. Do you in fact know what the third secret of Fatima is?
 
 [01:46:52] Stan Deyo:  
 Well, what I had told him was by a Jesuit priest who was apparently privy to this in the Vatican when the Pope had who was it John XXIII that opened it up. I can't remember who was the one that opened it up.
@@ -1377,7 +1383,7 @@ Yes, I'm Jessica from La Crosse, Wisconsin. Please bear with me. I have a cold.
 That's quite all right.
 
 [02:14:38] Caller 2 (Jessica):  
-All right. Thank you, Art, for accepting my call. I've spoken with you many times, and I have everything under the sun. No pun intended on the sun from C. Crane Company. However, please don't cut me off. I'm on an AM radio. You keep fading in and out.
+All right. Thank you, Art, for accepting my call. I've spoken with you many times, and I have everything under the sun. No pun intended on the sun from C. Crane Company. However, please don't click me off. I'm on an AM radio. You keep fading in and out.
 
 [02:14:54] Art Bell:  
 Okay.
@@ -1548,7 +1554,7 @@ How do you feel about living near a volcano?
 Not a problem. It being quiet, leaving us alone, so we're leaving it alone.
 
 [02:21:19] Art Bell:  
-All right. Well, again, your website, of course, is linked to mine. A lot of people are used to going mine, so just get on my website as usual and scroll down to Stan and Holly's name. Click on that, and off you go to their website, and you can see what they're doing. All right. Here we go. First-time caller line. You're on the air with Stan and Holly Deyo.
+All right. Well, again, your website, of course, is linked to mine. A lot of people are used to going to mine, so just get on my website as usual and scroll down to Stan and Holly's name. Click on that, and off you go to their website, and you can see what they're doing. All right. Here we go. First-time caller line. You're on the air with Stan and Holly Deyo.
 
 [02:21:40] Caller 3 (Kimberly):  
 Hi, Holly. This is Kimberly from Dayton, Ohio. I'm glad your book's out. I've got a question for you though. Years ago, I had prepared like become by becoming a nurse, so if we had martial law or something, I could get around basically and could barter, you know, my services. My question is, how are we going to get through with? Should we buy silver or gold, or should maybe we buy food as a bartering tool? Which one should you invest in more, or maybe gold or silver? And also, what are we also going to do about like antibiotics and things that we have to get a hold of there?
