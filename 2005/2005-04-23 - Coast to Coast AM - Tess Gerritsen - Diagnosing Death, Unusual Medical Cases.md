@@ -2564,7 +2564,7 @@ Good morning.
 Hello.
 
 [02:47:19] Caller 17:  
-Hi, I'm calling from Pennsylvania. I have a question for the doctor.
+Hi, I'm calling from Pennsylvania. I have a question for a doctor.
 
 [02:47:24] Art Bell:  
 Okay.
