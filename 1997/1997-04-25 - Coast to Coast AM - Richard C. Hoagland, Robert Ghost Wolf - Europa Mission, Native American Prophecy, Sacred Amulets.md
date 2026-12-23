@@ -1544,7 +1544,7 @@ It can afford to be.
 And and yes, and yet it's got its its own defense mechanism that says keep a safe distance. And maybe with some of us, what we need to do to not feel so paranoid is to learn to define our borders. It's like this is my reality, and I'm not attacking your reality, but like let me have my space. I think that's what the porcupine does. So I wouldn't put the porcupine down.
 
 [03:19:42] Art Bell:  
-So that was good advice. And Nora would I pick it up? No, no, no.
+So that was good advice. Nor would I pick it up. No, no, no.
 
 [03:19:47] Robert Ghost Wolf:  
 And don't put it in the back seat of your car.

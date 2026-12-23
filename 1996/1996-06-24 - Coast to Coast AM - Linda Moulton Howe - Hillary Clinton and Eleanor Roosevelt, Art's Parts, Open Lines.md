@@ -1072,7 +1072,7 @@ Okay. Remember what he said?
 Yes, I do.
 
 [01:12:55] Caller 18:  
-Okay. Well, in that weird, remember Star Trek: Journey Home when Scotty and Bones, I think, were looking for that aluminum to bring the whales home.
+Okay. Well, isn't that weird? Remember Star Trek: Journey Home when Scotty and Bones, I think, were looking for that aluminum to bring the whales home.
 
 [01:13:05] Art Bell:  
 Yes.
