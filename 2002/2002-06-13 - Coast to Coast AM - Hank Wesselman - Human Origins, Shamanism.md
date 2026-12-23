@@ -597,7 +597,7 @@ Good evening, Art.
 We did do another program. How long ago was that?
 
 [00:43:14] Hank Wesselman:  
-Well, it was on January the fifteenth, I recall.
+Well, it was on January the fifteenth, as I recall.
 
 [00:43:18] Art Bell:  
 January fifteenth.
@@ -1310,10 +1310,10 @@ No.
 You know, like corned beef doesn't really yank my chain. In fact, I had curried corned beef, roast corned beef, corned beef hash, corned beef sandwiches, bladed corned beef.
 
 [01:25:50] Art Bell:  
-Once okay, once or twice, you know, every now and then. But-
+Oh, it's okay once or twice, you know, every now and then. But-
 
 [01:25:54] Hank Wesselman:  
-So what would happen is I'd get very tired of the food we were eating, and I'd begin to specialize in things like rice and beans, something that very very simple.
+So what would happen is I'd get very tired of the food we were eating, and I'd begin to specialize in things like rice and beans, something that's very very simple.
 
 [01:26:01] Art Bell:  
 Yes.
