@@ -149,7 +149,7 @@ I did. He issued a statement initially that made the mailing lists, and I respon
 Well, this is so curious. So, so Bob wasn't so happy about this either.
 
 [00:20:13] Peter Gersten:  
-No, how can anybody be happy? And the reason I wasn't happy is because it's directly, well, not directly, indirectly connected to my lawsuit. Basically, I'm vouching for the credibility of these abductees. I'm bringing a lawsuit against the state of Arizona and the U.S. government based on the U.S. Constitution, Article Four, Section Four, which requires the federal government to protect the states against invasion. The theory of my invasion are these alien abductions. So these will be the witnesses if we ever get out there in court. You know the dumbest people on earth. And it's not true. You see, that's the bottom line of it. It's not true. It's.
+No, how can anybody be happy? And the reason I wasn't happy is because it's directly, well, not directly, indirectly connected to my lawsuit. Basically, I'm vouching for the credibility of these abductees. I'm bringing a lawsuit against the state of Arizona and the U.S. government based on the U.S. Constitution, Article Four, Section Four, which requires the federal government to protect the states against invasion. The theory of my invasion are these alien abductions. So these will be the witnesses if we ever get our day in court. You know the dumbest people on earth. And it's not true. You see, that's the bottom line of it. It's not true. It's.
 
 [00:20:52] Art Bell:  
 I wonder if they're reacting to your lawsuit.
@@ -935,7 +935,7 @@ No, I did not.
 Oh darn! All right, well then I'm going to set something up for you when we come back. We're at the top of the hour and we will have open lines because I just know a lot of you out there have questions. My guest is a Baptist minister, Steve Grohman, a creationist. I'm Art Bell, or am I?
 
 [01:10:48] Art Bell:  
-Or to a federation of alien races, perhaps. I know all very wildly speculative, no doubt about it. But let us assume, for the sake of the conversation, that such is occurring. Now, you go through a list of candidates who would be the proper candidates to represent humanity, and there would be a panel asking questions of these prospective candidates, and the most provocative of all the questions would be, do you believe in God, the God of the Bible? In fact, that was the question in the movie, that caused the actress playing the part, Jodie Foster, playing a scientist, said he scientist, to finally have to say, no, and that cost her the seat on the machine. That cost her the seat, and it was a minister, probably much like yourself, that asked that question. If those were the circumstances, would you think that to be an appropriate question?
+Or to a federation of alien races, perhaps. I know all very wildly speculative, no doubt about it. But let us assume, for the sake of the conversation, that such is occurring. Now, you go through a list of candidates who would be the proper candidates to represent humanity, and there would be a panel asking questions of these prospective candidates, and the most provocative of all the questions would be, do you believe in God, the God of the Bible? In fact, that was the question in the movie, that caused the actress playing the part, Jodie Foster, playing a scientist, SETI scientist, to finally have to say, no, and that cost her the seat on the machine. That cost her the seat, and it was a minister, probably much like yourself, that asked that question. If those were the circumstances, would you think that to be an appropriate question?
 
 [01:11:54] Steve Grohman:  
 Oh boy,
@@ -2069,7 +2069,7 @@ Yeah, it's probably.
 That's what I've heard.
 
 [02:10:26] Caller 10 (Ed):  
-Probably pretty good. That's where your buddies are Fortuna.
+Probably pretty good. That's where your buddies are down in Fortuna.
 
 [02:10:31] Art Bell:  
 That's right.
@@ -3008,10 +3008,10 @@ Yeah. I'm Yeah, I'm calling from Denver, and I was just hoping that you could ma
 Well, I'm not doing that.
 
 [02:39:42] Caller 16:  
-You can't do that. Okay.
+You can't do that.
 
 [02:39:43] Art Bell:  
-No, I'm not telling you. I have also heard it from more sources than you have, but obviously it's not something for air yet.
+Okay. No, I'm not telling you. I have also heard it from more sources than you have, but obviously it's not something for air yet.
 
 [02:39:52] Caller 16:  
 Yeah. Oh, well, just onto something lighter then. Sure. You're a movie buff, and I was just wondering, there is a movie that I saw, I think may have been a made for TV thing back in the 70s, and it had Elizabeth Montgomery in it, and it was about a woman who was pregnant and had been impregnated by a spaceship or a beam from a spaceship, and it's the most amazing movie, especially when I think back to the times that I saw it in. It was very advanced for those times, and I can't remember the name of the thing. I haven't seen it in the stores, and I was wondering if it rings a bell to
