@@ -412,10 +412,10 @@ Yeah, we are.
 This is Barbara and Brendan. I should tell you, they are members, but two of them, of the GIS, the Ghost Investigators Society. And in the first hour of my program, I read a story from the Denver Post. In fact, only part of a story from the Denver Post about the two of you and the GIS. Right? That's correct. Did you guys know that story had run?
 
 [00:44:52] Brendan Cook:  
-Actually, I didn't know that it had run yet. Oh.
+Actually, I didn't know that it had run yet. Oh. I didn't know it was going to be around Halloween.
 
 [00:44:58] Art Bell:  
-I didn't know it was going to be around Halloween. Ah, well, it is, it's in the Denver Post, my friend, and so there you are. You're famous, or maybe you're a little infamous. I don't know. Yeah, well, who knows? But they're giving you - actually, in a lot of ways, I thought they treated you in the press fairly well.
+Ah, well, it is, it's in the Denver Post, my friend, and so there you are. You're famous, or maybe you're a little infamous. I don't know. Yeah, well, who knows? But they're giving you - actually, in a lot of ways, I thought they treated you in the press fairly well.
 
 [00:45:16] Barbara McBeath:  
 Oh, that's good. That's nice. That's nice to know.
