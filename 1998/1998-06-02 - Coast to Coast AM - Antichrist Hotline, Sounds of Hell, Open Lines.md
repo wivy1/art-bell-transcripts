@@ -1630,13 +1630,13 @@ You knew about that, did you?
 I heard about that.
 
 [01:27:38] Caller 23 (Steve):  
-I guess it's the just the head and face section right now, and it's supposedly gazing sternly over the.
+I guess it's the just the head and face section right now, and it's supposedly gazing sternly over the South Dakota mountain tops.
 
 [01:27:45] Art Bell:  
-That's right,
+That's right.
 
 [01:27:46] Caller 23 (Steve):  
-South Dakota mountain tops. That's right, head being nine stories high, and I guess when it's finished, it's going to be with horse, outstretched arm, will be as long as the football field, and overall, it'll dwarf the pyramids.
+Head being nine stories high, and I guess when it's finished, it's going to be complete with horse, outstretched arm, will be as long as the football field, and overall, it'll dwarf the pyramids.
 
 [01:27:59] Art Bell:  
 Did you see the man who worked on that all of his life? They did a story on him. They did a story on him, and now his family is carrying the work on.
