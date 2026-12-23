@@ -1220,7 +1220,7 @@ Yeah, I mean the news travels fast, and you had to be careful too, never to give
 Yes.
 
 [01:53:21] Eric Brende:  
-And she made a very serious mistake very early on in her stay when a neighbor donated to her a jar of green beans that she'd canned to tide her over until they could get their own stuff going.
+And she made a very serious mistake very early on in her stay when a neighbor donated to her a jar of green beans that she canned.
 
 [01:53:32] Art Bell:  
 Yes.

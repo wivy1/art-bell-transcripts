@@ -68,7 +68,7 @@ I know you have an interest in time traveling. Just wanted to let you know I'm a
 You're a time traveler.
 
 [00:18:56] Caller 3:  
-Well, I've done it once. I wouldn't say.
+Well, I've done it once. I would say.
 
 [00:18:59] Art Bell:  
 Well, once, hey, once counts. Time traveler. Once absolutely counts. Yeah. And what was the manner of your travel? Machine or?
