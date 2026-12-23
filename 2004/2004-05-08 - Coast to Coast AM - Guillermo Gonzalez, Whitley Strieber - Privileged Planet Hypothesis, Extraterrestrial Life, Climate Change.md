@@ -59,7 +59,7 @@ We have found life in the most inhospitable corners and cracks of our own planet
 Deepest parts of the ocean with volcanic venting.
 
 [00:07:53] Whitley Strieber:  
-Now we find it on Mars, which is not a nice place to live, is no question whatsoever about that, and it means that you couple that with the recent discovery that there must be literally tens of billions of rocky planets like Mars and Earth in our galaxy, you come right back to the question that I have been debating, that you and I have been talking about for years. I've been debating ever since I had my close encounter in 1986. Is why is it so quiet? If I mean, what is really going on out there?
+Now we find it on Mars, which is not a nice place to live. There's no question whatsoever about that, and it means that you couple that with the recent discovery that there must be literally tens of billions of rocky planets like Mars and Earth in our galaxy, you come right back to the question that I have been debating, that you and I have been talking about for years. I've been debating ever since I had my close encounter in 1986. Is why is it so quiet? If I mean, what is really going on out there?
 
 [00:08:32] Art Bell:  
 Well, it's why we do this program, right?
@@ -74,7 +74,7 @@ It's the basis for it, and I still don't know the answer to that one. But that i
 A few other things,
 
 [00:08:48] Art Bell:  
-Just few. I mean, there are also many planets where there may once have been life, and there doesn't seem to be now. And I would rather avoid being one of those, if possible.
+Just a few. I mean, there are also many planets where there may once have been life, and there doesn't seem to be now. And I would rather avoid being one of those, if possible.
 
 [00:09:02] Whitley Strieber:  
 Well, that's right. Of course, we all would, and you know, we are in a position on our planet where things are happening now that we really don't have much precedent for, except during other periods of mass extinction, and we really don't want to be in one of those periods. Which is, for example, you were quoting that the San Diego paper where they were saying, "Well, the movie says it's all man's fault," and I don't seem to recall that. I read the script before I wrote the Day After Tomorrow book, and by the way, just to everyone who's bought the book, thank you, because it's going on the bestseller list.
@@ -773,7 +773,7 @@ As a civilization.
 How did you come to terms with that? I mean, that's such a serious foreboding thought that we're totally alone.
 
 [01:03:08] Guillermo Gonzalez:  
-It is. In fact, up until my twenties, I was a strong supporter of the SETI program, and I was a strong believer that there was life that was common. In fact, I you know I was somewhat of a UFO believer also up until my twenties. I was a very strong believer in extraterrestrial civilizations. I grew up with Star Trek and with the Apollo lunar program, so I've been very interested in space from a very young age, and I was an amateur astronomer. But then, when I became a graduate student, I just started studying it on my own. All the requirements you need for a habitable planet, and I just became more skeptical over time. As I started studying it on my own.
+It is. In fact, up until my twenties, I was a strong supporter of the SETI program, and I was a strong believer that there was life. It was common. In fact, I you know I was somewhat of a UFO believer also up until my twenties. I was a very strong believer in extraterrestrial civilizations. I grew up with Star Trek and with the Apollo lunar program, so I've been very interested in space from a very young age, and I was an amateur astronomer. But then, when I became a graduate student, I just started studying it on my own. All the requirements you need for a habitable planet, and I just became more skeptical over time. As I started studying it on my own.
 
 [01:03:48] Art Bell:  
 That's like going from being a liberal to an arch conservative, or whatever. All right, Professor, hold on. Professor Guillermo Gonzalez is my guest. He wrote a book called Privileged Planet. And how about the rest of you? How would you feel if you came to the personal conclusion that we were totally alone? That in all the rest of the universe and all you can see out there, we are the only ones, the only intelligent ones.
@@ -903,7 +903,7 @@ And then the explanation is just chance.
 What's wrong with that?
 
 [01:16:31] Guillermo Gonzalez:  
-Well, that could be the explanation. Again, we say that we can't say for sure just based on probabilities that we're completely alone in the universe. So, just based on rarity alone, we don't argue that the universe is designed. It's on this particular privileged planet hypothesis that you that I stated at the very beginning of the show. That's evidence of design. The universe is designed, not only for life, but that that life be able to discover the universe around it. So, the universe is designed for discovery, for scientific discovery, and that's the evidence of design. Now, that evidence by itself doesn't say that okay, God created other planets with life, but it does open it up to that possibility. If the universe is designed for so it can contain life, and so that life could discover things about the universe, then the possibility is opened up that it's designed for life to be in other places as well, not just for one planet. So we think if you're open to the possibility of the universe being designed, it greatly increases the chances for there being other civilizations as compared to just a purely materialistic view of the universe, like the Rare Earth hypothesis.
+Well, that could be the explanation. Again, we say that we can't say for sure just based on probabilities that we're completely alone in the universe. So, just based on rarity alone, we don't argue that the universe is designed. It's on this particular privileged planet hypothesis that you that I stated at the very beginning of the show. That's evidence of design, that the universe is designed, not only for life, but that that life be able to discover the universe around it. So, the universe is designed for discovery, for scientific discovery, and that's the evidence of design. Now, that evidence by itself doesn't say that okay, God created other planets with life, but it does open it up to that possibility. If the universe is designed for so it can contain life, and so that life could discover things about the universe, then the possibility is opened up that it's designed for life to be in other places as well, not just for one planet. So we think if you're open to the possibility of the universe being designed, it greatly increases the chances for there being other civilizations as compared to just a purely materialistic view of the universe, like the Rare Earth hypothesis.
 
 [01:17:50] Art Bell:  
 Well, I thought for a moment perhaps you were going to say I have no particular religious views, in which I'd have asked you then what in the world do you hang on to if you think we may be well may well be alone and you don't have God, then you have well. I don't know what you have. I would have asked, but you have God. You are religious.
@@ -957,7 +957,7 @@ Yeah, consciousness, self-awareness, our beliefs, our free will, free choices.
 Huh. I never thought about it that way before.
 
 [01:21:54] Guillermo Gonzalez:  
-I'd recommend somebody, philosopher J.P. Moreland, who's written about this. If you could maybe have him on one day, he would be a good one.
+I'd recommend somebody, a philosopher, J.P. Moreland, who's written about this. If you could maybe have him on one day, he would be a good one.
 
 [01:22:02] Art Bell:  
 But are there metaphysical aspects to your research, any at all, that you've run into?

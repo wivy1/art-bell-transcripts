@@ -390,7 +390,7 @@ Hi, Art. How are you? Just a couple of comments. First of all, being invisible, 
 That's a worthwhile endeavor. I can see spending a little time there, sure.
 
 [01:01:52] Caller 5 (John):  
-And the other comment: I spoke to you once about a month or so ago. If you ever move back to the United States, move back to Long Island, since you have a kid on the way, you got the best schooling, you got the best beaches, you got the best city in the world. You take a limo out to Manhattan. You take your wife to Tavern on the Green. She'll love it.
+And the other comment: I spoke to you once about a month or so ago. If you ever move back to the United States, move back to Long Island, since you have a kid on the way, you've got the best schooling, you got the best beaches, you got the best city in the world. You take a limo out to Manhattan. You take your wife to Tavern on the Green. She'll love it.
 
 [01:02:12] Art Bell:  
 Well, if we do get back to the United States. I will certainly show her around the United States, and that'll be one area we'll get to, and we'll see what she thinks of it.
@@ -998,7 +998,7 @@ At this time, I'd like to speak to more of the audience, so I can.
 All right, well, all right then, all right. Let's see, Timothy in San Francisco. You're on the air with J.C.
 
 [01:32:06] Caller 13 (Timothy):  
-Yes. Oh, good evening, Art. Art, and God bless you. Love your family.
+Yes. Oh, good evening, Art. Art, and God bless you, and love your family.
 
 [01:32:11] Art Bell:  
 Well, thank you.
