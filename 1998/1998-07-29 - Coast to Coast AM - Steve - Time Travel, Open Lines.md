@@ -548,10 +548,10 @@ You're saying it requires a great deal of energy to remain here.
 Oh yes, yes indeed. Dr. Goldberg is not who he would claim he is. Dr. Goldberg is in fact one of many who.
 
 [00:50:40] Art Bell:  
-I got a whole bunch of faxes like that that said Dr. Goldberg knew too much. He obviously is not who he says he
+I got a whole bunch of faxes like that that said Dr. Goldberg knew too much. He obviously is not who he says he is.
 
 [00:50:49] Caller 7 (Nightcloud):  
-Is. No, he isn't. And in fact, he is what we refer to as ourselves. What we travel on, what you know, 1998 third dimension, what you know as wormholes, which we in the later 3000s, we in 30 right around 3050, what we consider and what we call translucent transient pathways, and we are all we consider all of ourselves, Dr. Goldberg included, as luminous animals, and it is of the luminous animals where we are. What we do is we affect everything that happens. I was going to tell you I've been known as other people, Hermes being my first name here, and I'm sure you heard Dr. Goldberg discuss Hermes discuss Osiris, and who he failed to mention, of course, currently would be myself, Nightcloud.
+No, he isn't. And in fact, he is what we refer to as ourselves. What we travel on, what you know, 1998 third dimension, what you know as wormholes, which we in the later 3000s, we in 30 right around 3050, what we consider and what we call translucent transient pathways, and we are all we consider all of ourselves, Dr. Goldberg included, as luminous animals, and it is of the luminous animals where we are. What we do is we affect everything that happens. I was going to tell you I've been known as other people, Hermes being my first name here, and I'm sure you heard Dr. Goldberg discuss Hermes discuss Osiris, and who he failed to mention, of course, currently would be myself, Nightcloud.
 
 [00:51:52] Art Bell:  
 Nightcloud. All right. Well, what can you tell us about our future?
