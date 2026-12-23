@@ -1373,10 +1373,10 @@ I don't know. It's different. It's not the same thing. There's an extraction of 
 So the question is, is it our age?
 
 [02:12:40] Merle Haggard:  
-Like I heard Burt Reynolds talking about films. It's the same thing in films. They don't do the stunts anymore. The computers do it.
+Like I heard Burt Reynolds talking about films. It's the same thing in films. They don't do the stunts anymore. The computers do it, for example.
 
 [02:12:52] Art Bell:  
-For example, you know it's funny. You should mention that I sat down earlier today and watched a movie called Volcano. It was all special effects.
+You know it's funny. You should mention that I sat down earlier today and watched a movie called Volcano. It was all special effects.
 
 [02:13:01] Merle Haggard:  
 Yeah,
@@ -1484,7 +1484,13 @@ Yeah. Yeah. Some of your earliest recordings. Your first album was recorded for 
 Well, no. My first album was recorded for Tally Records in 1962.
 
 [02:21:49] Art Bell:  
-In 1962. Yeah. What was that?
+In 1962.
+
+[02:21:51] Merle Haggard:  
+Yeah.
+
+[02:21:53] Art Bell:  
+What was that?
 
 [02:21:55] Merle Haggard:  
 That was called "Sing Me a Sad Song."
@@ -1859,10 +1865,10 @@ That's correct.
 He may know more than anybody else.
 
 [02:43:18] Art Bell:  
-He's been advisor to two popes, and no, you're exactly right. You have that sense when you listen to the man that he well may know a whole lot more, and he alludes to the fact that he knows more, and he's such an honest guy that I believe it. Anyway, West of the Rockies, you're on the air with Merle Haggard. Hi.
+He's been advisor to two popes, and no, you're exactly right. You have that sense when you listen to the man that he well may know a whole lot more, and he alludes to the fact that he knows more, and he's such an honest guy that I believe it. Anyway, West of the Rockies, you're on the air with Merle Haggard.
 
 [02:43:37] Caller 8 (Brian):  
-Hello. Hello. Yeah, this is Brian from Ground Zero once again.
+Hi. Hello. Hello. Yeah, this is Brian from Ground Zero once again.
 
 [02:43:42] Art Bell:  
 Phoenix, huh?
