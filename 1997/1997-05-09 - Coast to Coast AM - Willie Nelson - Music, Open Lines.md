@@ -433,13 +433,19 @@ You you love the road?
 Sure.
 
 [00:33:36] Art Bell:  
-Where is your wife? What part of the world? Texas. Texas. Figure she's listening to you?
+Where is your wife? What part of the world?
+
+[00:33:39] Willie Nelson:  
+Texas.
+
+[00:33:40] Art Bell:  
+Texas. Figure she's listening to you?
 
 [00:33:43] Willie Nelson:  
-Probably not. She she runs a Montessori school there in Texas, and and you know she's probably in
+Probably not. She she runs a Montessori school there in Texas, and and you know she's probably in bed sleeping.
 
 [00:33:50] Art Bell:  
-Bed sleeping. In bed sleeping, yeah. my wife is, you know, I believe in the soulmate thing. Me
+In bed sleeping, yeah. my wife is, you know, I believe in the soulmate thing. Me
 
 [00:33:59] Willie Nelson:  
 Too.
@@ -724,7 +730,13 @@ And Glead, right across, right across Portland, up there.
 Yeah. Somewhere up up north there, yeah. But you haven't been back since, and we really miss you.
 
 [00:50:18] Willie Nelson:  
-Up close to Yakima. Yeah. Yeah. Well, I haven't been there, and I don't know why not. You know, maybe somebody will, some promoter will bring us in there. Maybe we're headed that way. I don't know. We played Portland and Seattle. Yeah, I
+Up close to Yakima.
+
+[00:50:21] Caller 1:  
+Yeah.
+
+[00:50:21] Willie Nelson:  
+Yeah. Well, I haven't been there, and I don't know why not. You know, maybe somebody will, some promoter will bring us in there. Maybe we're headed that way. I don't know. We played Portland and Seattle. Yeah, I
 
 [00:50:31] Caller 1:  
 Think you were planned one time here in Roseburg, but then they canceled. You know, Roseburg's not to adapt to a really getting into big time operator operating music, you know. Yeah. But anyway, we had really enjoyed the concert, and Johnny, say hi to Willie.
@@ -1311,10 +1323,10 @@ You know. You know, we were talking about reincarnation. Your place, your your p
 I think I've been around a few times.
 
 [01:11:58] Art Bell:  
-Yep. Yeah, I do too. West of the Rockies, you're on the air with the guy who's been around a few times, Willie. Willie Nelson. Hi.
+Yep. Yeah, I do too. West of the Rockies, you're on the air with the guy who's been around a few times, Willie. Willie Nelson.
 
 [01:12:07] Caller 8 (Tony):  
-Hi, this is Tony in Palm Desert.
+Hi. Hi, this is Tony in Palm Desert.
 
 [01:12:09] Art Bell:  
 Hi, Tony.
@@ -1820,10 +1832,10 @@ Thank you very much.
 What What is your sense of the pulse of America? Where do you think we are as a people? Where do you get the feeling that we're going?
 
 [01:30:27] Art Bell:  
-Oh, that's a good question. Well, I'm
+Oh, that's a good question.
 
 [01:30:29] Willie Nelson:  
-A I'm a positive thinker, so naturally, I'm thinking that the fact that you and I and are and the people who called in tonight have the ability to be here tonight and and say what we're thinking and to have it being heard by millions of people all over the world. To me, that's a positive sign because if enough of us get out there thinking and talking positively, then you know the Berlin Wall fell. So, what's next?
+Well, I'm a positive thinker, so naturally, I'm thinking that the fact that you and I and are and the people who called in tonight have the ability to be here tonight and and say what we're thinking and to have it being heard by millions of people all over the world. To me, that's a positive sign because if enough of us get out there thinking and talking positively, then you know the Berlin Wall fell. So, what's next?
 
 [01:30:58] Art Bell:  
 What I find is that the older I get, the easier it seems like it is for me to say what I really feel, without caring. In other words, just to say what I feel, and and and and that's kind of recent for me. Like in the last decade or something, I sort of began to change and not care, and and so I just started saying exactly what I felt without regard for the consequences. And I'm sure you've become a little. You ever listen to Barry Goldwater?
