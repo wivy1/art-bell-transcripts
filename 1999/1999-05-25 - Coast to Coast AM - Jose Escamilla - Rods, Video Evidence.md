@@ -103,7 +103,7 @@ There are things among us, man, and after the five years of research that we've 
 Were you surprised, Jose, when Ed Dames came on the program? I'm sure that it filtered back to you that he had come on the program and out of the blue, I had not asked him to look at rods. He did it all on his own.
 
 [00:08:07] Jose Escamilla:  
-Yeah, and you know, I got tons of emails, you know, the following day. Hey, Ed Dames. Ed Dames said on Art Bell last night that he had, you know, remote-viewed rods and that he definitely knew how to you know how to bring him in and things like this. I don't know the full story.
+Yeah, and you know, I got tons of emails, you know, the following day. Hey, Ed Dames. Ed Dames said on Art Bell last night that he had, you know, remote-viewed rods and that he definitely knew how to you know how to bring them in and things like this. I don't know the full story.
 
 [00:08:23] Art Bell:  
 Well, what he said was even more direct than that. He said "Rods, Art, are a living - are an actual living organism coexisting with us on the planet," which is exactly what you have always said to me, Jose.
@@ -142,7 +142,7 @@ I'm running it right now on streaming video.
 I mean, it's incredible. We finally know more things about these things than we did before. You know, five years ago. Five years ago, I thought these things were alien probes or interdimensional craft and what have you. You know, I just had no clue. But I've been educated. You know, the last five years, and I've had a good team of people with me. Jim Peters, who he's an army specialist with computers, and also Ken Swartz, who jumped on with us last year. He's a biologist, a professor, and Dr. Jack Kasher, who's professor of physics out of Nebraska. They've been real integral in helping us research this phenomenon like never before, and I'm just totally blown away, Art.
 
 [00:10:48] Art Bell:  
-Man, you know I'm totally blown away. What can I say? Now, the rods that you've been capturing of late have taken on a very - there appear to be two different kinds of rods, or maybe there aren't. There's rods that look just exactly like what it sounds - a rod, a straight rod, or even one that curls a little bit as it moves. But then we've got these newer rods that - can you describe the shape of them and how they apparently move?
+Man, you know I'm totally blown away. What did I say? Now, the rods that you've been capturing of late have taken on a very - there appear to be two different kinds of rods, or maybe there aren't. There's rods that look just exactly like what it sounds - a rod, a straight rod, or even one that curls a little bit as it moves. But then we've got these newer rods that - can you describe the shape of them and how they apparently move?
 
 [00:11:22] Jose Escamilla:  
 Well, you know, we used to think that these things flew, and they had tiny little wings along the torso that propelled them. And you know, we - or we thought they were globes of energy because you know, some of them we thought they were actual craft. But you know, we found out that they possess an undulatory membrane that runs along both sides of the torso and undulates much like the membrane of a cuttlefish in the ocean. And these things - that's the way they seem to propel themselves. And I've given up the notion that they fly through the air. I say now they swim through the air because of the undulatory wave fin.
@@ -253,7 +253,7 @@ Okay, John Bro developed a technique where you shoot into the sun and you hide t
 Yes.
 
 [00:19:05] Jose Escamilla:  
-And these guys have been working closely with them for the last few years, and I was with them. And I swear to God, Art, one of the shots that I sent you that the people are going to see is a rod that comes from inside the apartment where we were at, which is Adrian's apartment, and it's a translucent thing, and then it just zips by in two frames, and then I zoom into the lower right corner, and then you can see the little undulation membrane thing, you know, it's illuminated by the sun, and these guys have captured some of the most incredible footage. We're producing, we're co-producing a couple of videos. I'm doing Rods Three, which is going to include a lot of their footage and some of the newer stuff from Mexicali, Mexico, which you know the little mariachi dude and the other little kids that are - have rods flying by. But we're also doing a video called Sky Monsters, which was a title.
+And these guys have been working closely with them for the last few years, and I was with them. And I swear to God, Art, one of the shots that I sent you that the people are going to see is a rod that comes from inside the apartment where we were at, which was Adrian's apartment, and it's a translucent thing, and then it just zips by in two frames, and then I zoom into the lower right corner, and then you can see the little undulation membrane thing, you know, it's illuminated by the sun, and these guys have captured some of the most incredible footage. We're producing, we're co-producing a couple of videos. I'm doing Rods Three, which is going to include a lot of their footage and some of the newer stuff from Mexicali, Mexico, which you know the little mariachi dude and the other little kids that are - have rods flying by. But we're also doing a video called Sky Monsters, which was a title.
 
 [00:19:56] Art Bell:  
 Sky Monsters. That's a great title.
@@ -724,7 +724,7 @@ Yeah, so you know these things travel in one to two to five frames out of 30 fra
 So that tells you the speed at which they're going.
 
 [00:50:12] Jose Escamilla:  
-Yeah. So you may not see them. I mean, if you're going - train on streaming video, I'd suggest stream - you know, train your eyes on your home videos and look at TV. And if you see something that passed by look like an insect, rewind the tape and go frame by frame. If it's an insect, it'll appear as it is. But if it's an elongated thing, you just saw a rod, and I'm seeing rods all the time.
+Yeah. So you may not see them. I mean, if you're going to train on streaming video, I'd suggest stream - you know, train your eyes on your home videos and look at TV. And if you see something that passed by look like an insect, rewind the tape and go frame by frame. If it's an insect, it'll appear as it is. But if it's an elongated thing, you just saw a rod, and I'm seeing rods all the time.
 
 [00:50:35] Art Bell:  
 I mean, I like the way you describe them as swimming in our atmosphere, and that is exactly what it looks like they're doing. Some people might say flying, but it's more like - it is more like swimming, isn't it?
@@ -736,7 +736,7 @@ Exactly. I mean, for a long time I said, are these things flying or are they swi
 Or could we suggest that this creature - We've got to open our minds and imagine that its physical existence is different than ours. So it may well be that for these creatures, our air, made up of what it is, our air, is to them like water is to us.
 
 [00:51:39] Jose Escamilla:  
-Exactly. I mean that's the only way I can make sense of it until we actually catch or find a specimen that we can do tests on. We won't know how they do it, but I guarantee you. Now that we saw that underwater footage taken by National Geographic Explorer, there's a specimen of a rod-like object, and I'm not saying it's a rod. I'm just saying it's a rod-like object because I always have to protect my integrity.
+Exactly. I mean that's the only way I can make sense of it until we actually catch or find a specimen that we can do tests on. We won't know how they do it, but I guarantee you. Now that we saw that underwater footage taken by National Geographic Explorer, there's a specimen of a rod-like object, and I'm not saying it's a rod. I'm just saying it's a rod-like object because I always have to protect my integrity here.
 
 [00:52:03] Art Bell:  
 Sure.
@@ -982,7 +982,7 @@ North Carolina. Have you seen the rods video?
 Yes, I did. It was fantastic.
 
 [01:05:42] Art Bell:  
-What do you make of it? You have any -
+What do you make of it? Do you have any -
 
 [01:05:44] Caller 2:  
 Well, I've done a little - I've always been one to look up in the sky, and I'd see images. And I got a video camera about a year ago. And I did an experiment, and I'd film the moon for several hours and go back and slow it down.
@@ -1093,7 +1093,7 @@ Like to bring them in?
 Yes.
 
 [01:11:10] Jose Escamilla:  
-Okay, let me tell you something. My two friends who are here with me, by the way, Crayton and Adrian, they know how to bring them in. I mentally - when I was in New Mexico, I created a name for Rods scientifically because I was saying okay, I'm going to approach the scientific community. I'm going to give him a scientific name. So I came up with the name Skyfish, and then I said okay, I'm going to think of a scientific, you know, connotation, and it's called Caelum Ictos. Caelum is Latin for sky, Ictos is Greek for fish, and that's the way scientists you know give certain specimens names.
+Okay, let me tell you something. My two friends who are here with me, by the way, Crayton and Adrian, they know how to bring them in. I mentally - when I was in New Mexico, I created a name for Rods scientifically because I was saying okay, I'm going to approach the scientific community. I'm going to give them a scientific name. So I came up with the name Skyfish, and then I said okay, I'm going to think of a scientific, you know, connotation, and it's called Caelum Ictos. Caelum is Latin for sky, Ictos is Greek for fish, and that's the way scientists you know give certain specimens names.
 
 [01:11:46] Art Bell:  
 They like names like that.
@@ -1333,7 +1333,7 @@ Please send me an email with all the other data so that I can check it out. And 
 Okay, and again, Jose's email address is skyfish at PacBell dot net. That's P A C K B E L L.
 
 [01:25:17] Jose Escamilla:  
-Exactly. And I welcome anybody that has any materials, any videos out there, or any theories and things. Please do email us because you know I'm not the - I'm - I don't know. Sometimes I feel like I'm not the real one, but all I'm looking for is enough evidence to compile so that we can make more of a solid case until we do the expedition. But I welcome anybody. Please send me your videos.
+Exactly. And I welcome anybody that has any materials, any videos out there, or any theories and things. Please do email us because you know I'm not the - I'm - I don't know. Sometimes I feel like I'm not the real one, but all I'm looking for is enough evidence to compile so that we can make more of a solid case until we do the expedition. But I welcome any, anybody. Please send me your videos.
 
 [01:25:41] Art Bell:  
 All right.
@@ -1615,7 +1615,7 @@ They'll hit the high C.
 So
 
 [01:37:54] Jose Escamilla:  
-Hit that octave. I mean, my goodness, you know, I'd love video of that one. That's all I can say.
+Hit that octave. I mean, my goodness, you know, I'd love video of that one. That's what I'm going to say.
 
 [01:38:00] Art Bell:  
 Yeah. So you don't have any videos of people swallowing rods?
@@ -1681,7 +1681,7 @@ You have to do that. That's part of the scientific study. You have to show what 
 I'm convinced that anybody who would see this video would understand immediately they are not bugs, but it's just something you should do, and going to do obviously.
 
 [01:41:16] Jose Escamilla:  
-I am going to do that, and this video is going to nail it on the head. I mean, I've got to do it as part of the investigation.
+I am going to do that, and this video is going to nail it on the head. I mean, I've got to do it. That's part of the investigation.
 
 [01:41:21] Art Bell:  
 Okay, from a listener: "Hi, Art and Jose. This is Woody in San Diego. Amazing video. The only way that I can describe these things are by imagining a stretched out jellyfish that is then flattened. The undulating wave-like motions that it uses to move through the air are amazing. I'm also astounded at the size of these things. Now, I expected them to be about the size of a bee at most, but these things are big. It's hard to believe that we don't notice them. Yeah, I've studied environmental science at the University of California, and I'm extremely interested in determining the niche that these creatures fill in our environment."
