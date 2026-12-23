@@ -2442,7 +2442,13 @@ Oh, definitely, I do. Definitely, I do, sir.
 Okay.
 
 [02:41:11] Caller 32 (Elvis Presley):  
-Ah, well, first of all, I do go by the name of Elvis Presley. Same identical spelling as that. It is. You go by the name of Elvis Presley. Yeah, I'm from here, from Edmonton, Alberta, Canada.
+Ah, well, first of all, I do go by the name of Elvis Presley. Same identical spelling as that. It is.
+
+[02:41:17] Art Bell:  
+You go by the name of Elvis Presley?
+
+[02:41:19] Caller 32 (Elvis Presley):  
+Yeah, I'm from here, from Edmonton, Alberta, Canada.
 
 [02:41:24] Art Bell:  
 So you're a Canadian version of Elvis Presley.
