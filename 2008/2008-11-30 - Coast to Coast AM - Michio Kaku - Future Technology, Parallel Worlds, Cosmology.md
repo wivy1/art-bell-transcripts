@@ -740,7 +740,7 @@ Well, what happened is Pluto. You would notice that Pluto would be flung into ou
 So, how would you tell six billion people that it's the end of the world? The answer is you wouldn't. You probably wouldn't, right?
 
 [01:50:23] Michio Kaku:  
-There's nothing you can do. The even a comet could conceivably whip around the sun. A virgin comet on its first pass, so that it's covered with soot and has no tail whatsoever. As it whips around the sun burns off the soot, and then it has a tail.
+There's nothing you can do. The even a comet could conceivably whip around the sun. A virgin comet on its first pass, so that it's covered with soot and has no tail whatsoever. As it whips around the sun, the sun burns off the soot, and then it has a tail.
 
 [01:50:42] Art Bell:  
 Right.

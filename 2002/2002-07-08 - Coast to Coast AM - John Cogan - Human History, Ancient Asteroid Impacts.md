@@ -536,7 +536,7 @@ Well, okay. Well, what about how does the evolution of man, though, fit into all
 Oh, yeah.
 
 [00:57:23] Art Bell:  
-The exception of the missing link. Other than that, the evolution of man has been going on, according to science, for a really long time-more than 10,500 years-and according to you, it couldn't have been because man would have been as extinct as everything else had that rock hit.
+The exception of Lucy. Other than that, the evolution of man has been going on, according to science, for a really long time-more than 10,500 years-and according to you, it couldn't have been because man would have been as extinct as everything else had that rock hit.
 
 [00:57:40] John Cogan:  
 Oh no, man made it just barely by the skin of his teeth, but a lot of animals didn't make it, but man was coming along at that time. 10,500. You have to have a picture of the world scene. Man had developed in North Africa. That's where he came down from the trees, turned into a hunter-gatherer, and then slowly from that point started to develop a civilization.
