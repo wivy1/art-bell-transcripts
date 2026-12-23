@@ -966,7 +966,7 @@ Now, probably the strangest and the most bizarre event, it, I think, and of cour
 My God.
 
 [01:22:56] Neal Sibley:  
-And the man wrote them back from England. It actually did communicate with his...
+And the man wrote them back from England. It actually did communicate with us.
 
 [01:23:01] Art Bell:  
 What?
