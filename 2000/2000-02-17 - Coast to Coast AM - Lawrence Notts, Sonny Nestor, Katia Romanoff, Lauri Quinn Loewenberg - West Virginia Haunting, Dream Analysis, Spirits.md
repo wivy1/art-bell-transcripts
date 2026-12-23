@@ -1970,7 +1970,7 @@ Yeah. Well, I wanted to mention the happy part of it to you, and this is not nec
 Right,
 
 [01:58:37] Art Bell:  
-And that she has on a couple of occasions awakened me, you know, from that condition, and obviously didn't mention to me at the time that she woke me up because I was bawling or whatever, crying. What's the best way?
+And that she has on a couple of occasions awakened me, you know, from that condition, and obviously didn't mention to me at the time that she woke me up because I was bawling or whatever, crying, let's specify.
 
 [01:58:53] Katia Romanoff:  
 How do you feel when she awakens you? Do you remember? Do you do you feel any of the emotion?
