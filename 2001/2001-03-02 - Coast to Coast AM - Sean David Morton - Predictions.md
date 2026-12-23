@@ -197,7 +197,7 @@ I don't know, Sean. I think this fellow's a Darwin Award candidate from Mexico. 
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:23:04] Art Bell:  
-Can we know the future? Well, yes, I think we can. I too had a caller on the show that predicted a big earthquake in Seattle. It's what Sean David Morton does, and I don't know. After you've had enough examples of people doing what Sean David Morton does, what that lady did, and what a lot of other people did with regard to Seattle, you've got to, I guess, close your eyes and consider that yes, it might be possible people can predict. That sax is so good for my soul; it helps my flu go away. Sean David Morton will be right back.
+Can we know the future? Well, yes, I think we can. I too had a caller on the show that predicted a big earthquake in Seattle. It's what Sean David Morton does, and I don't know. After you've had enough examples of people doing what Sean David Morton does, what that lady did, and what a lot of other people did with regard to Seattle, you've got to, I guess, close your eyes and consider that yes, it might be possible people can predict. That sax is so good for my soul; it helps my flu go away. Sean David Morton. I'll be right back.
 
 [00:23:47] Art Bell:  
 All right, back to Sean David Morton, who's in New York City right now. Sean, you're back on the air again.
@@ -1361,7 +1361,7 @@ So.
 How about your puberty again?
 
 [02:18:39] Caller 2 (Christopher):  
-Yeah, right. Hey, my hair is turning back again. It's growing in, and it's dark. Well, let's see. Where do I want to start? Okay, I was going to ask you about HAARP. The one thing I like to know here is, and my take on it is this: in the 1950s, both you gentlemen are familiar with Wilhelm Reich, right?
+Yeah, right. Hey, my hair is turning back again. It's growing in, and it's dark. Well, let's see. Where do I want to start? Okay, I was going to ask you about HAARP. The one thing I'd like to know here is, and my take on it is this: in the 1950s, both you gentlemen are familiar with Wilhelm Reich, right?
 
 [02:19:01] Art Bell:  
 Yes. Yes.
@@ -1394,7 +1394,7 @@ All right, thank you. East of the Rockies, you're on the air with Sean David Mor
 Good morning, Art. Good morning, Sean.
 
 [02:20:40] Sean David Morton:  
-Morning, sir.
+Good morning, sir.
 
 [02:20:41] Caller 3:  
 What I'm curious about, Sean, is what is your percentage of accuracy? I'm just curious.
@@ -1526,7 +1526,7 @@ Right.
 "Art, would you please ask Sean about Victor and the alien footage smuggled out of Area 51? Any news on that?"
 
 [02:32:13] Sean David Morton:  
-You know, we just we did our interview with him, I think like three years ago. Yes, this was '97. Man, that was a big year. He's you know really nothing. The whole thing with the Area 51 alien interview, we still actually sell the tape on the website, which is the two minutes and 55 seconds of what we believe to be actual footage of an extraterrestrial who'd been captured and was being interrogated at Area 51. It's the kind of footage that drives UFO investigators insane because there's you know you can't prove it or disprove it outside of the testimony of the eyewitness. And because Victor literally does fear for his life, was I think disappointed in the way the video was distributed. He originally approached Fox. Fox, I guess wasn't interested, and then he approached Rocket Video, and Tom Coleman, and I'm not sure Tom got the kind of distribution that he was looking for. Although there were television ads and you know a big campaign for it, Victor just you know we haven't he won't come out and talk about it really. It's not the kind of thing that you can. It's not like a UFO photo or a piece of UFO footage, which investigators love because you can put it into a computer and you can do you know parallax views on it and you figure the light bouncing off it and you can see that it's a big object and it's in the sky and there are points of reference to it. With this, you don't know. I mean, it's a creature at the end of a table in a darkened room behind what appears to be a plate of glass, a biocontainment field, if you will, that begins to cough up blood, and these doctors come in and try to help it. And it was, you know, was up on your website.
+You know, we just, since we did our interview with him, I think like three years ago. Yes, this was '97. Man, that was a big year. He's you know really nothing. The whole thing with the Area 51 alien interview, we still actually sell the tape on the website, which is the two minutes and 55 seconds of what we believe to be actual footage of an extraterrestrial who'd been captured and was being interrogated at Area 51. It's the kind of footage that drives UFO investigators insane because there's you know you can't prove it or disprove it outside of the testimony of the eyewitness. And because Victor literally does fear for his life, was I think disappointed in the way the video was distributed. He originally approached Fox. Fox, I guess wasn't interested, and then he approached Rocket Video, and Tom Coleman, and I'm not sure Tom got the kind of distribution that he was looking for. Although there were television ads and you know a big campaign for it, Victor just you know we haven't he won't come out and talk about it really. It's not the kind of thing that you can. It's not like a UFO photo or a piece of UFO footage, which investigators love because you can put it into a computer and you can do you know parallax views on it and you figure the light bouncing off it and you can see that it's a big object and it's in the sky and there are points of reference to it. With this, you don't know. I mean, it's a creature at the end of a table in a darkened room behind what appears to be a plate of glass, a biocontainment field, if you will, that begins to cough up blood, and these doctors come in and try to help it. And it was, you know, was up on your website.
 
 [02:33:52] Art Bell:  
 Oh yes.
