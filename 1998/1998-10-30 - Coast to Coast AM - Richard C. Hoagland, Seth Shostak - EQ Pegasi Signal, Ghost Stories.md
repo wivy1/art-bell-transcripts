@@ -801,7 +801,7 @@ Yeah. Okay. Now that Mr. Benton's is another story, but you know this is the fir
 Very excited, yeah.
 
 [01:10:40] Seth Shostak:  
-And he accidentally put the same one up twice. Although he did manage to shift it 30 or 50 pixels, which I find is kind of interesting. So the point is that every time that someone pointed out something wrong with these GIF files,
+And he accidentally put the same one up twice. Although he did manage to shift it 30 or 50 pixels, which I think is kind of interesting. So the point is that every time that someone pointed out something wrong with these GIF files,
 
 [01:10:54] Art Bell:  
 He seemed to change it.
