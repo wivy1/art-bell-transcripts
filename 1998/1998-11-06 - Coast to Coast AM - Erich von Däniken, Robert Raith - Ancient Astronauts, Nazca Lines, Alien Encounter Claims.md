@@ -795,7 +795,7 @@ Pardon me?
 Thank you.
 
 [00:56:43] Caller 5 (Pete):  
-Ah, quite welcome. I've been a fan of yours for over 20 years.
+Ah, quite welcome. Been a fan of yours for over 20 years.
 
 [00:56:47] Erich von Däniken:  
 Well, now read the newest books of mine.
