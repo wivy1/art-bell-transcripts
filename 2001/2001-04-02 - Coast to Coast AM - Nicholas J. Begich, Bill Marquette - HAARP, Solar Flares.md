@@ -1679,7 +1679,7 @@ Ah, it would indeed. A hundred members of humanity.
 And what you know? What kind of materials? What kind of technologies should they bring? I mean, what represents humanity?
 
 [02:38:24] Art Bell:  
-Well, I don't think any regular people would go. And as far as the House, the Senate, and the executive branch are concerned, it would be a matter of I guess longevity, and they'd all go, and we'd sit here and fry. You really doubt that?
+Well, I don't think any regular people would go. And as far as the House, the Senate, and the executive branch are concerned, it would be a matter of I guess longevity, and they'd all go, and we'd sit here and fry. Do you really doubt that?
 
 [02:38:41] Caller 13:  
 I think there would be a lot of furor over it, but perhaps-
