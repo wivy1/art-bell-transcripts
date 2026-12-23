@@ -74,7 +74,7 @@ So I've taken that interest and beginning about two years ago, met the other key
 Oh, we just can't let that go. Let's for a second return to good old Hale-Bopp. What did the Millennium Group conclude about the entire Hale-Bopp fiasco?
 
 [00:04:18] Earl Crockett:  
-What we concluded is that there's a whole story to be told that still isn't told.
+What we've concluded is that there's a whole story to be told that still isn't told.
 
 [00:04:25] Art Bell:  
 Well, if anybody in the world wants to hear that story, it's me. And the other guy is Whitley, right?
@@ -197,7 +197,7 @@ Okay.
 And at the time, I didn't know where they would have come from, but I did it just as a you know theoreticians do those kind of things, and what I noticed was that I gained quite an understanding of how these things work and they're very subtle and they only come into play at certain times and it's something that had been totally overlooked in previous theoretical work. So at any rate, being at Cornell, I had access to an incredible amount of data that was coming in from the spacecraft, primarily Voyager and Pioneer, and at that time, data was freely available. NASA is a- has a repository of data at Cornell, and now data is locked under- hidden under lock and key so that people like me cannot see it.
 
 [00:12:45] Art Bell:  
-No, why would they do that?
+Now, why would they do that?
 
 [00:12:48] James McCanney:  
 Because they want to have the say on what it says. They want to interpret it, and they do not want anybody else to interpret it for them.
@@ -572,7 +572,7 @@ Meaning that we're going to have stronger and stronger storms.
 Absolutely,
 
 [00:32:21] Whitley Strieber:  
-Exactly, which explains the virtual hurricane that just went roaring up the Pacific coast last-
+Exactly, which explains the virtual hurricane that just went roaring up the Pacific coast last night.
 
 [00:32:27] James McCanney:  
 Wasn't that incredible? That was so incredible that nobody even mentioned it.
@@ -1526,7 +1526,7 @@ Twenty-five. Yeah, I remember all of that. Sure.
 But what you're saying is it was a planetoid with something orbiting around it.
 
 [01:09:28] James McCanney:  
-Yeah. You know, you'll see too that Gary made a calculation. That's one of the first things he did. And he took the distance to the comet. He took the triangulation, given the scale of the photos we had, and determined that the two, what we call the eyes, because the eye kept pop, the second eye kept popping up and then disappearing.
+Yeah, now you'll see, too that Gary made a calculation. That's one of the first things he did. And he took the distance to the comet. He took the triangulation, given the scale of the photos we had, and determined that the two, what we call the eyes, because the eye kept pop, the second eye kept popping up and then disappearing.
 
 [01:09:47] Art Bell:  
 Yeah, what was that?
@@ -1571,7 +1571,7 @@ Looks that way. Could be very, very plausible.
 But why again would Courtney protect somebody and see all of this science and all of this paradigm shift and all of the rest of it that's involved with this if Hale-Bopp really had a companion go up in flames?
 
 [01:11:03] Whitley Strieber:  
-What if the guy is a friend of Courtney's and he said to him, Look, I am going to lose my career. Of course, Courtney lost his thing. His loss, his Farsight Institute, is no more. And I think that it has to a degree to do with the fact that he was involved in this.
+What if the guy is a friend of Courtney's and he said to him, Look, I am going to lose my career. Of course, Courtney lost his thing. His loss, his Farsight Institute, is no more. And I think that it has to do a degree to do with the fact that he was involved in this.
 
 [01:11:20] Art Bell:  
 I know, but there are issues here larger than Courtney's friend's career.
@@ -1625,7 +1625,7 @@ All right, we've got a link to your site, so anybody who wants to read about all
 And we'll get this other paper up from the JPL people.
 
 [01:13:05] Whitley Strieber:  
-And you know what, you guys need to do? You need to sit down and think out the issue. Why all the hiding and the secrecy is really going on? Because I don't think you got that right yet. I do think. I do think.
+And you know what, you guys need to do? You need to sit down and think out the issue. Why all the hiding and the secrecy is really going on? Because I don't think you've got that right yet. But I do think. I do think.
 
 [01:13:20] James McCanney:  
 Whitley, you know, we are not NASA, and we can only second-guess them.
@@ -1655,7 +1655,7 @@ Maybe what it comes down to is this.
 Yes,
 
 [01:14:09] Whitley Strieber:  
-They know that there are going to be a lot of these objects coming in, as indeed there has been and are, they can see them, and that any one of them could cause an extraordinary situation, and maybe even the sun to go into a nova.
+They know that there are going to be a lot of these objects coming in, as indeed there have been and are, they can see them, and that any one of them could cause an extraordinary situation, and maybe even the sun to go into a nova.
 
 [01:14:28] Art Bell:  
 Yeah, okay, that's bottom line.
