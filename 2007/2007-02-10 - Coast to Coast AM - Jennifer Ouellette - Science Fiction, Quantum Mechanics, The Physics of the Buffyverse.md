@@ -68,7 +68,7 @@ After listening to the show last weekend, when you had on, when we were talking 
 That's fine.
 
 [00:15:07] Caller 2 (Ryan):  
-And it just makes me think sometimes. Like I'm watching the news the other night, and they tell us at 11 o'clock it's going to be 32 degrees tonight, and you find out in the morning it only got down to 38. So if they can't predict the temperature for six hours from now, how do these guys really, if they have a grip on global warming?
+And it just makes me think sometimes. Like I'm watching the news the other night, and they tell us at 11 o'clock it's going to be 32 degrees tonight, and they find out in the morning it only got down to 38. So if they can't predict the temperature for six hours from now, how do these guys really, if they have a grip on global warming?
 
 [00:15:24] Art Bell:  
 I'm thinking that instead of weather forecasting, sir, they should call it weather observing.
@@ -2140,7 +2140,7 @@ Hi, Jennifer.
 Hi.
 
 [02:35:47] Caller 21 (Matt):  
-Yes, I had a question and a comment for you.
+Yes, I have a question and a comment for you.
 
 [02:35:49] Jennifer Ouellette:  
 Okay.

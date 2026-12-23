@@ -1216,7 +1216,7 @@ Yes, I did. Must have been on a Sunday.
 Could well have been. Yes.
 
 [02:21:15] Caller 27:  
-Yeah, I had to get up early on Monday, and Sundays are kind of out for me.
+Yeah, I have to get up early on Monday, and Sundays are kind of out for me.
 
 [02:21:22] Art Bell:  
 I interviewed her about a creature called the aswang. You can hear that. I think probably on the, you know, in the archives if you have the archives available to you. But I would love to one day getting her to talk on the radio is not easy. She really doesn't want to, and that's most people, frankly. You know, you have to sort of drag them in here. So I did interview her briefly, and you can hear that in the archives. It would have been a Sunday or two Sundays ago, I think.
