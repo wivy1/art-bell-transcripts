@@ -265,7 +265,7 @@ It couldn't happen any other way?
 No, it couldn't have. I really appreciate your story. That's two stories in a row.
 
 [00:25:12] Caller 2 (John):  
-Well, I wanted to mention one other thing. I moved back to Iowa. My dad had Alzheimer's and stuff, and I was driving down the street and I saw they had an open house at that house. And I was telling my girlfriend, I said, "You know, I used to own this place," and I said, "Let's go in and take a look." You know. And I'm talking to the realtor. I did want to check. There was a little cheap, little under the counter kitchen light that I'd put in when I bought the place, and it was still there. But I talked to the realtor, and she said that house had sold seven times since I had it. Seven times. So nobody ever stayed very long in it. I don't know if anybody else had trouble or not. But
+Well, I wanted to mention one other thing. I had moved back to Iowa. My dad had Alzheimer's and stuff, and I was driving down the street and I saw they had an open house at that house. And I was telling my girlfriend, I said, "You know, I used to own this place," and I said, "Let's go in and take a look." You know. And I'm talking to the realtor. I did want to check. There was a little cheap, little under the counter kitchen light that I'd put in when I bought the place, and it was still there. But I talked to the realtor, and she said that house had sold seven times since I had it. Seven times. So nobody ever stayed very long in it. I don't know if anybody else had trouble or not. But
 
 [00:25:53] Art Bell:  
 Did you tell the realtor about?
@@ -379,7 +379,7 @@ Yes, I've been a fan ever since.
 The story goes that Mel sold his hole to the selling his hole. He sold his hole to the government and moved to Australia, where he's living presumably happily ever after. But I'd sure love to talk to Mel anyway. Proceed.
 
 [00:32:13] Caller 4 (Chris):  
-Yes, sir. 25 years ago, I was a brand new Border Patrol agent. We had more trainees than journeymen, so they would stick two trainees together and say, "Go do your job." And usual shift, there might be four people working. So we had two guys upriver, myself and my partner downriver. Very little experience between the two of us.
+Yes, sir. 25 years ago, I was a brand new Border Patrol agent. We had more trainees than journeymen, so they would stick two trainees together and say, "Go do your job." And your usual shift, there might be four people working. So we had two guys upriver, myself and my partner downriver. Very little experience between the two of us.
 
 [00:32:39] Art Bell:  
 What would you see? I hate this, but I have to know some things.
