@@ -282,7 +282,7 @@ Well, I'm not too familiar with those experiments. I know folks like Terence McK
 Fascinating. that's a brave statement to make. A lot of people wouldn't make it. Now, would you say these things, and did you when you were on the staff of these academic facilities? Because
 
 [00:24:37] Dr. Brian O'Leary:  
-You know, obviously not. It's one of those situations. Art, you know, it's just like the UFO phenomenon itself. The more you look at it, the more you realize there's something to it, and most scientists, the people who call themselves scientists, are so smug as to sit in their armchairs and deny evidence that's very obvious.
+You know, obviously not. It's one of those situations. Art, you know, it's just like the UFO phenomenon itself. The more you look at it, the more you realize there's something to it, and most scientists, the people who call themselves scientists, are so smug as to sit in their armchairs and deny evidence. It's very obvious.
 
 [00:24:55] Art Bell:  
 Well, you know, John.
