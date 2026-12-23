@@ -575,7 +575,7 @@ Yeah.
 Better your phone than you. So anyway, if you were on the line when Mount Hood went, it would be very cool to listen. So try to get through if it seems to be going.
 
 [00:42:57] Caller 9 (Tim):  
-Yeah, actually, I don't know if you'd hear anything because when Mount St Helens blew up,
+Yeah, actually, I don't know if you hear anything because when Mount St Helens blew up,
 
 [00:43:00] Art Bell:  
 Yeah,
@@ -2677,7 +2677,7 @@ The question is just an open one that I haven't only wondered about you, Joseph,
 Oh, in other words, I can accuse you of causing a big event, causing the floods.
 
 [02:39:27] Art Bell:  
-Oh, absolutely. You can, and I'll tell you I don't necessarily
+No, absolutely, you can, and I'll tell you I don't necessarily
 
 [02:39:32] Joseph DeLouise:  
 But you didn't do it alone. You did it with thousands of other people,

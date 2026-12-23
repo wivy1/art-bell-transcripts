@@ -239,7 +239,7 @@ It's a waste of - it's a waste of our time. In the truest sense, I mean, we've g
 What we did was almost unforgivable, and I wonder if we would do it again. In other words, if something else like it cropped up with this president or a future president, would we really allow ourselves to be diverted for that kind of period of time again?
 
 [00:35:47] Caller 3 (Andrew):  
-You've got to wonder. But you know what the really interesting thing about this is too. That I saw a survey recently that says that now 90% of the American populace say they would vote for a woman, and the speculation is that somehow Monica is responsible for this. I don't understand how this plays out, but I guess they see her as a woman who I don't know. I would vote
+You got to wonder. But you know what the really interesting thing about this is too. That I saw a survey recently that says that now 90% of the American populace say they would vote for a woman, and the speculation is that somehow Monica is responsible for this. I don't understand how this plays out, but I guess they see her as a woman who I don't know. I would vote
 
 [00:36:10] Art Bell:  
 I would vote for a woman, but I wouldn't vote for Monica.
@@ -1237,7 +1237,7 @@ Yes.
 And be part of all this.
 
 [01:56:58] H. Paul Shuch:  
-And a lot of people are doing that right now, but we need a lot more to make this work, and that's why we're pitching it to the masses as you will through this wonderful radio network of Art's. We're trying to tell you to tell people that they can be part of it, and if enough people will work together on this, we can accomplish something that no government could accomplish. The beauty of privatized science is that when you have thousands of people in dozens of countries around the world working together collaboratively, no matter what we discover, it will become public knowledge. No government can ever squelch what we're doing. They can't cut our budget.
+And a lot of people are doing that right now, but we need a lot more to make this work, and that's why we're pitching it to the masses as you will through this wonderful radio network of ours. We're trying to tell you to tell people that they can be part of it, and if enough people will work together on this, we can accomplish something that no government could accomplish. The beauty of privatized science is that when you have thousands of people in dozens of countries around the world working together collaboratively, no matter what we discover, it will become public knowledge. No government can ever squelch what we're doing. They can't cut our budget.
 
 [01:57:33] Art Bell:  
 Well, I'm sure we'll get to talking about that in a moment. But let's come back for a second now. To okay, we've got all this working as you described.
@@ -2947,7 +2947,7 @@ Right.
 So it's complementary with our approach of trying to see in every direction at once.
 
 [03:31:03] Caller 21 (H.B.):  
-Right. I was going to mention also that those with Macs don't have to worry about the Y2K problem, because it was Y2K compliant from day one. I had another request.
+Right. I was going to mention also that those with Macs don't have to worry about the Y2K problem, because it was Y2K compliant from day one. I have another request.
 
 [03:31:12] Art Bell:  
 We will see.

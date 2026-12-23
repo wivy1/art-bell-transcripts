@@ -538,7 +538,7 @@ Yes, Quincy.
 Hi. Can I say hi to someone on the internet?
 
 [00:53:44] Art Bell:  
-Well, you're not supposed to. But if you do, it leaks out, and I can't do anything about it.
+No, you're not supposed to. But if you do, it leaks out, and I can't do anything about it.
 
 [00:53:48] Caller 5 (Quincy):  
 Okay, well, anyway, I was just calling about the November seventh date. What what happened, or what was supposed to happen?
@@ -1987,7 +1987,7 @@ Yes. Now this is this is the box set. The albums I talked about earlier from the
 Oh my God.
 
 [02:29:31] George Carlin:  
-And not many comedians have a box set. I'm happy to say. This is all six albums from the 70s plus a bonus album. You've got to have a bonus, right?
+And not many comedians have a box set. I'm happy to say. This is all six albums from the 70s plus a bonus album. Got to have a bonus, right?
 
 [02:29:41] Art Bell:  
 Sure.
@@ -2167,7 +2167,7 @@ Boom.
 All right, look, I do have a radio show. Can I put a couple of callers on with you?
 
 [02:36:40] George Carlin:  
-Oh, I'd love that. And by the way, I have a website called `georgecarlin.com`. It's a really nice, well-engineered website. And again, I speak mostly to fans. I'm not trying to sell myself to the general public. I have a nice little percentage of the population that likes me, and I want them to know I have a great website called `georgecarlin.com`.
+Oh, I love that. And by the way, I have a website called `georgecarlin.com`. It's a really nice, well-engineered website. And again, I speak mostly to fans. I'm not trying to sell myself to the general public. I have a nice little percentage of the population that likes me, and I want them to know I have a great website called `georgecarlin.com`.
 
 [02:36:59] Art Bell:  
 Well, if we don't have a link, we will within minutes.
