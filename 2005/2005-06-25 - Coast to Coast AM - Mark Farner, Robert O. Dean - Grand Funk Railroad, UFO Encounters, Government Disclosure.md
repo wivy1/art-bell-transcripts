@@ -182,7 +182,7 @@ Yeah.
 Thank God. And music had something to do with that. I mean, it absolutely had that. That's how important music is, and that's why I'm saying today. You know, if we're if our kids are listening to music urging them to kill cops or something, is that message every bit as strong and as real and as impressive as the one then? I would guess, huh?
 
 [00:12:36] Mark Farner:  
-You got it, you got it. And I'm I mean I have four sons, Art, and I look and I'm, you know, I try to listen to some of the music that they're listening to part of the time, because my youngest son Jesse is the one that's listening to country, but then I got a 22-year-old and a 25-year-old and a 27-year-old, and they all listen to different kinds of music. So I try to listen to it because I know that there's a message in there, and I know that there's a young person who's pissed off and he's trying to get his message across in the best way that he knows how, or they know how. And so I and I've listened to some you know some good music. I mean some good lyrics, but it's just hard for me to listen to because it doesn't have the criteria that I'm looking for, which is like you said, Art, you know, what about the melody? What about somebody actually singing it? You know harmony.
+You got it, you got it. And I'm I mean I have four sons, Art, and I look and I'm, you know, I try to listen to some of the music that they're listening to part of the time, because my youngest son Jesse is the one that's listening to the country, but then I got a 22-year-old and a 25-year-old and a 27-year-old, and they all listen to different kinds of music. So I try to listen to it because I know that there's a message in there, and I know that there's a young person who's pissed off and he's trying to get his message across in the best way that he knows how, or they know how. And so I and I've listened to some you know some good music. I mean some good lyrics, but it's just hard for me to listen to because it doesn't have the criteria that I'm looking for, which is like you said, Art, you know, what about the melody? What about somebody actually singing it? You know harmony.
 
 [00:13:34] Art Bell:  
 And there were an awful lot of songs about love.
@@ -2456,7 +2456,7 @@ I suspect we'll probably be seeing a little bit about it, and maybe they'll star
 Year or so. First-time caller line, you're on the air with Robert Dean. Good morning.
 
 [02:21:28] Caller 8:  
-Yes. Good morning. First of all, I want to say it's an honor to speak with both of you.
+Yes. Yes, good morning. First of all, I want to say it's an honor to speak with both of you.
 
 [02:21:33] Art Bell:  
 Thank you.
