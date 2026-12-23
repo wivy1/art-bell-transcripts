@@ -1578,7 +1578,7 @@ Dr. Raymond Moody.
 Yes, who's a wonderful man, and he did a great service to humanity by breaking the mold and starting to talk about these subjects. And he brought a lot of credibility to the topic because he was a he was a medical he was a physician, and people started to take this stuff seriously. And then from then on, there was quite a few books, including my own, come out in '96, which, thank goodness, now's and it's it did well and's in eight languages.
 
 [00:54:37] Art Bell:  
-Okay, so this is a still though it's a relatively new recognized phenomena. Is that fair to say?
+Okay, so this is a still though it's a relatively new recognized phenomenon. Is that fair to say?
 
 [00:54:45] William Buhlman:  
 Is. It's really about 20 years or 20 to 30 years old that it's in. Really, in the last ten, though, I would say it's really become mainstream, where you see bumper stickers and T-shirts and stuff like that out there. And
@@ -3352,7 +3352,7 @@ It's no wonder there's still wars and killing, mass mass murders occurring on a 
 Yes, but I mean, as somebody familiar with hypnosis and psychology to some degree, I mean, you must have some theory on why this is. It's so.
 
 [02:49:36] William Buhlman:  
-It's part of our evolution. There's individuals are evolving beyond matter. Let's face the physical world is like the matrix, like the movie The Matrix.
+It's part of our evolution. There's individuals are evolving beyond matter. Let's face it, the physical world is like the matrix, like the movie The Matrix.
 
 [02:49:46] Art Bell:  
 Yes.
