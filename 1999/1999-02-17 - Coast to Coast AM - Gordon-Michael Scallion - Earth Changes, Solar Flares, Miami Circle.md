@@ -720,7 +720,7 @@ So that's out there in the consciousness.
 Yes.
 
 [01:20:54] Gordon-Michael Scallion:  
-And so what happens when things like that start? There are those who begin early, you know, start doing it now, so they start their own little program. Say, I'm not going to wait. But as is the habit with human nature, is that we tend to do things the last minute. So we can expect that come December, we're going to see a lot of that. But I'm willing to bet you that it's going to start in October, September, October.
+And so what happens when things like that start? There are those who begin early, you know, start doing it now, so they start their own little program and say, I'm not going to wait. But as is the habit with human nature, is that we tend to do things the last minute. So we can expect that come December, we're going to see a lot of that. But I'm willing to bet you that it's going to start in October, September, October.
 
 [01:21:18] Art Bell:  
 I agree. In other words, people are going to know there's going to be a last minute panic. They're not going to want to be part of that, so they're going to start on it a little bit early.
@@ -1143,10 +1143,10 @@ Hi. This is Dan in Virginia.
 Hello, Dan.
 
 [01:55:37] Caller 2 (Dan):  
-Fascinating, fascinating show. Gordon, I have a quick question. It's kind of a two-part question. Nostradamus predicted something major happening in July of 1999, and that's one part of my question. I want to know if you had any visions around that time, and secondly, in any of your visions, do you see, you know, an asteroid in the picture somewhere?
+Fascinating, fascinating show. Gordon, I have a quick question. It's kind of a two-part question. Nostradamus predicted something major happening in July of 1999, and that's one part of my question. I wanted to know if you had any visions around that time, and secondly, in any of your visions, do you see, you know, an asteroid in the picture somewhere?
 
 [01:56:02] Art Bell:  
-Oh, good question. All right, Nostradamus and the latter portion of '99.
+Oh, good question. All right, Nostradamus in the latter portion of '99.
 
 [01:56:08] Gordon-Michael Scallion:  
 Okay, I am not as well versed on Cayce or Nostradamus, I have tended to stay away from the material, so that it wouldn't interact with me. But it's impossible because every time I do a show or, you know, so I'm introduced to material. The quatrain you're speaking about, says that in the seventh month of 1999, I have seen that quatrain.
