@@ -1250,7 +1250,7 @@ Hi, Art. I'm proud to be talking with you.
 Thank you.
 
 [02:03:56] Caller 8 (John):  
-Enjoy your show all these years, and Mr. Carey. Thank you for your work. My father was the flight operations officer that night, and he was flight operations officer on the plane that Mr. Marcel flew out of there. And I wondered if you had talked with him. I know Mr. Schmitt, Mr. Randle have interviewed him for their other books.
+Enjoy your show all these years. And Mr. Carey, thank you for your work. My father was the flight operations officer that night, and he was flight operations officer on the plane that Mr. Marcel flew out of there. And I wondered if you had talked with him. I know Mr. Schmitt, Mr. Randle have interviewed him for their other books.
 
 [02:04:16] Tom Carey:  
 Do you mean Bob Shirkey?
