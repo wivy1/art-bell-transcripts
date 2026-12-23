@@ -164,7 +164,7 @@ And then my parents took me to the grocery store. We have a lot of kids, no mone
 Scott, do you make your living as the human calculator?
 
 [00:11:37] Scott Flansburg:  
-Yeah, I was. I got. I didn't make it to school. I never graduated. I didn't work out my senior year. I had a little personality conflict with my English teacher, and he failed me by one point on my last credit of my last day. So -
+Yeah, I was. I got. I didn't make it through school. I never graduated. It didn't work out my senior year. I had a little personality conflict with my English teacher, and he failed me by one point on my last credit of my last day. So -
 
 [00:11:51] Art Bell:  
 Figures.

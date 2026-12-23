@@ -197,7 +197,13 @@ The head itself. I am not convinced that it was the actual head, but at least th
 Do you still have these papers?
 
 [00:25:08] Robert Morning Sky:  
-Yes, sir, I do. You do? Yes.
+Yes, sir, I do.
+
+[00:25:09] Art Bell:  
+You do?
+
+[00:25:10] Robert Morning Sky:  
+Yes.
 
 [00:25:10] Art Bell:  
 And through the reading and the interpretation of them, you have come to believe that this is true.
