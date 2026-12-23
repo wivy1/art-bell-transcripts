@@ -1132,10 +1132,10 @@ And see, I've looked for mine. I have not seen it, but I kind of think of it as 
 That makes sense.
 
 [01:48:32] Albert Taylor:  
-Yeah. Yeah,
+Yeah.
 
 [01:48:33] Art Bell:  
-That makes sense. But you apparently don't need it.
+Yeah, that makes sense. But you apparently don't need it.
 
 [01:48:36] Albert Taylor:  
 No, you don't need it, and as a matter of fact, you don't need the astral body. See, Robert Monroe slipped out of the second body, and I have too. And you can exist as a pinpoint of consciousness, or in your light body, which is your natural state. You don't need the astral form, but it provides. But see, if you went from a physical reality to a non physical reality, like a pinpoint of consciousness, you'd be so disoriented, you probably would panic. So the astral form is like a security blanket in itself, because you feel like you're normal. You don't. You feel like you have hands. You feel like you have feet or torso. So it doesn't feel that that odd.
@@ -2350,10 +2350,10 @@ All right.
 That's all I have to say.
 
 [03:45:16] Art Bell:  
-All right. Thank you very much. Well, that was just fine. West of the Rockies, you're on the air with Al Taylor. Hi.
+All right. Thank you very much. Well, that was just fine. West of the Rockies, you're on the air with Al Taylor.
 
 [03:45:22] Caller 14:  
-Good morning, gentlemen.
+Hi. Good morning, gentlemen.
 
 [03:45:23] Art Bell:  
 Good morning. Where are you, sir?
