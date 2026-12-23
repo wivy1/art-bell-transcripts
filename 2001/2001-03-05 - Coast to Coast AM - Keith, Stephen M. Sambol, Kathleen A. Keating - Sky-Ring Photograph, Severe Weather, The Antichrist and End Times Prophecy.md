@@ -2849,7 +2849,7 @@ Yeah, and there was intervention with us.
 But that intervention may have been from other creations. Why is that? Why is that not outside the realm?
 
 [02:39:39] Kathleen A. Keating:  
-Well, I think that we're going to see that's an improbability. I think we're going to have it browbeaten that maybe the ETs, you know, did intervene, and we're going to hear a lot about it. But the people that have really studied the ETs, that have had up close and personal contact with them, have a whole different opinion of them. Are not all of them get enlightenment or they channel through and hear about these great and glorious plans that they have for man and how they-
+Well, I think that we're going to see that's an improbability. I think we're going to have it browbeaten that maybe the ETs, you know, did intervene, and we're going to hear a lot about it. But the people that have really studied the ETs, that have had up close and personal contact with them, have a whole different opinion of them, Art. Not all of them get enlightenment or they channel through and hear about these great and glorious plans that they have for man and how they-
 
 [02:40:04] Art Bell:  
 Oh, I know, I know, I know.
