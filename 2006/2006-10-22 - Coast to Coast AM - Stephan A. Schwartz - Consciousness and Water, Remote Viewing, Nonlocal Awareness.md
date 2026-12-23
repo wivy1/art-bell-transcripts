@@ -786,7 +786,7 @@ No, two and a half billion people don't have water. What do you think's going to
 That's true.
 
 [01:50:23] Stephan A. Schwartz:  
-Which group of special interests are going to be able to get access to that water is destiny.
+Which group of special interests are going to be able to get access to that? Water is destiny.
 
 [01:50:30] Art Bell:  
 It's true. So there's the answer to the question. It certainly is political, and eventually it's going to be water wars. That's been predicted for a number of years that there would be wars about water.
