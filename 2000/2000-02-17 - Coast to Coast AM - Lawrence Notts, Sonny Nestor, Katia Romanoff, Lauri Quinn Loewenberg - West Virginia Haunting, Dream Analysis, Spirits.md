@@ -449,7 +449,7 @@ All right. I didn't know you had videotaped Lawrence. Is there a way we can get 
 Well, probably. I I don't have nothing to copy them up with myself. But
 
 [00:22:28] Art Bell:  
-Okay, maybe you can work it out with Sonny or somebody else because you know obviously we'd love to have comp. This is real important stuff. Now for you, I guess a horror. You lost your mom. She she left. Your fiance, you said left. That's a horror in itself. Tell me something, Lawrence. Why haven't you left?
+Okay, maybe you can work it out with Sonny or somebody else because you know obviously we'd love to have copies. This is real important stuff. Now for you, I guess a horror. You lost your mom. She she left. Your fiance, you said left. That's a horror in itself. Tell me something, Lawrence. Why haven't you left?
 
 [00:22:53] Lawrence Notts:  
 Well, I lived here for 28 years and I built the place up myself. And
@@ -788,13 +788,13 @@ Correct.
 Ever since you cut that wood.
 
 [00:45:55] Lawrence Notts:  
-Yeah, well, yeah. It it started before actually the timber cutting was done. Just started the week that I sold the timber off of it.
+Yeah, well, yeah. It it started before actually the timber cutting was done. It started the week that I sold the timber off of it.
 
 [00:46:07] Art Bell:  
 Oh, you mean when you signed the contract to have the timber cut?
 
 [00:46:09] Lawrence Notts:  
-Right. That's the way it started.
+Right. That's the week it started.
 
 [00:46:13] Art Bell:  
 You're pretty sure that was Native American land previous to your ownership.
@@ -809,7 +809,7 @@ So in other words, it's not just Indian land. There's Indian. It's Indian burial
 Yeah.
 
 [00:46:35] Lawrence Notts:  
-Oh, my. My family showed me where the my uncle did it. I heard off of where the grave Indian graveyard was, and his back in his recollection, they was the people that owned the land. He he bought it off of some other people and owned the land a couple generations down. But them guys, there was some boys in that family, and they went and dug them Indian graves up, and there was about four out of six of them died in a mental institution.
+Oh, my. My family showed me where the my uncle did it. I heard off of where the grave Indian graveyard was, and his back in his recollection, they was the people that owned the land. He he bought it off of some other people that owned the land a couple generations down. But them guys, there was some boys in that family, and they went and dug them Indian graves up, and there was about four out of six of them died in a mental institution.
 
 [00:47:09] Art Bell:  
 Four of the six who dug who dug these graves up on that land.
