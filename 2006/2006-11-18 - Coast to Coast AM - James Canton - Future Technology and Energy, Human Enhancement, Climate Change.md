@@ -79,7 +79,7 @@ Go ahead, Daniel. Anything else?
 Nope. That's pretty much.
 
 [00:19:26] Art Bell:  
-That's it. All right. You should immediately have your mom or dad report this to somebody other than myself, Daniel. Thank you for calling.
+That's it. All right. You should immediately have your mom or dad report this to somebody other than myself, Daniel, thank you for calling.
 
 [00:19:39] Caller 1 (Daniel):  
 Okay.
@@ -1016,7 +1016,7 @@ Well, I remember one of the interviews that you had done. It might have been ear
 Of course, it's possible. I have no way of knowing for sure, Jim. As I mentioned to you, the only thing I know, and toward the end, when Father Martin was in the hospital, those around him controlled the information very strictly, very strongly. Almost nothing about his final days got out, or about the accident that allegedly took his life. So I, you know, I don't know a lot about it. I would like to know more, but I do know that those who were close to him, those that were caring for him, simply didn't report very much about what happened at the end. I mean, there was just an extreme control of information. East of the Rockies. Mary, you're on the air.
 
 [02:27:13] Caller 17 (Mary):  
-Hey, Art, how are you doing?
+Hey, Art. How are you doing?
 
 [02:27:15] Art Bell:  
 I'm doing all right.
@@ -1046,7 +1046,7 @@ Yes. On May the 20th, 2003, Robert Felix said that there is a 100-mile-long stri
 Not necessarily, Olin. The typhoons that we have get here in pretty much the traditional way. Some of them have formed all the way off the west coast of Mexico, as typhoons tend to. They begin as hurricanes, of course, off the North American coast, and then they travel across the Pacific. Now, the reason they get to be so large, as compared to hurricanes, is because the Pacific is so much larger. In other words, they have a very great deal of ocean to travel across before they hit land here on the Asian continent. Now, many typhoons also begin very close by. For example, the one we had, the recent one we had, actually became a tropical storm and then became a typhoon in the space of about 24 hours. And it did that to the let's see, it would be to the east of the Philippine Islands, and then in just no time at all became a very very large typhoon and slammed into the Philippines. So they can either form very close by or very far away off the Mexican coast is pretty typical. Now, as far as undersea volcanoes are concerned, I think it's been pretty well documented that the melting of the Arctic is due to a sort of a runaway process that has begun. In other words, as the world begins to warm, as we get more sunshine, the ice melts. Now, the ice has traditionally reflected sunlight, but as more ice melts, there is more water to absorb the sunlight instead of reflect it, and so the process begins a sort of an acceleration that feeds on itself. That's what the scientists are worried about-that we get a kind of a triggering point where it really gets going, and we're watching. I should say the scientists are watching all that very, very carefully. Let's go to the international line and say hello, Charlene from Calgary, Alberta.
 
 [02:34:46] Caller 20 (Charlene):  
-Hello, Art, and I'm so proud of you bringing upon to this world the much-needed radio talk show that we needed. So, having said that, I have a question, Art, and I have a few comments to follow. Shouldn't life be getting better, Art? You know, after all,
+Hello, Art. And I'm so proud of you bringing upon to this world the much-needed radio talk show that we needed. So, having said that, I have a question, Art, and I have a few comments to follow. Shouldn't life be getting better, Art? You know, after all,
 
 [02:35:02] Art Bell:  
 It should be, yes.
