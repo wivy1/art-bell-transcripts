@@ -328,7 +328,13 @@ You know what I'm saying?
 Do I know what you're saying? I wrote the book. Yes, I know what you're saying. Of course, it's not fiction. I'm going to be doing my one big book signing for the Quickening. It's going to be this Saturday, ten o'clock, Saturday morning. I hope I will see you there. We'll be right back.
 
 [00:40:22] Art Bell:  
-Well, as I said earlier on Strange Universe, I got a call actually from Strange Universe earlier today, and they're going to have a weird person contest. And so I thought I would get the jump on them and see how I could do in that category, knowing that I have lots of you in that category out there, and I have one contestant on the line right now. And I pre-screened his call a little bit, so I can tell you it's pretty weird. At any rate, here he is. Let's see how weird he really is. Hello there. Hi. Would you consider yourself weird?
+Well, as I said earlier on Strange Universe, I got a call actually from Strange Universe earlier today, and they're going to have a weird person contest. And so I thought I would get the jump on them and see how I could do in that category, knowing that I have lots of you in that category out there, and I have one contestant on the line right now. And I pre-screened his call a little bit, so I can tell you it's pretty weird. At any rate, here he is. Let's see how weird he really is. Hello there.
+
+[00:40:55] Caller 5:  
+Hi.
+
+[00:40:56] Art Bell:  
+Would you consider yourself weird?
 
 [00:40:59] Caller 5:  
 I don't think of myself as weird on a moment-to-moment basis, but every so often, if I'm able to step back far enough from the forest to see the trees, I would have to be considered weird. Yes.
@@ -1585,10 +1591,10 @@ And was using high speed photography just to take you know a picture of the scen
 A phantom craft.
 
 [01:34:39] Caller 15 (Dakota):  
-You got it. So what he did, he sent it to the Pentagon. He took a couple of you know proofs of it and kept them for himself and blew it up a little bit. He sent it to the Pentagon, and about two weeks later, the Pentagon sent back a letter. I have the letter that you know is a rough copy, just stating that you know it's probably fluke in your photography. It's nothing to worry about. But we'd like your negatives, right? Yeah, indeed. So he knew he had something right away. Yeah, men in men
+You got it. So what he did, he sent it to the Pentagon. He took a couple of you know proofs of it and kept them for himself and blew it up a little bit. He sent it to the Pentagon, and about two weeks later, the Pentagon sent back a letter. I have the letter that you know is a rough copy, just stating that you know it's probably fluke in your photography. It's nothing to worry about. But we'd like your negatives, right? Yeah, indeed. So he knew he had something right away.
 
 [01:35:06] Art Bell:  
-In black.
+Yeah, men in, men in black.
 
 [01:35:07] Caller 15 (Dakota):  
 You got it. What he tried to do, and he contacted Time Magazine.
@@ -2248,10 +2254,10 @@ Totally cool.
 Fifteen and fifteen is thirty.
 
 [02:00:45] Art Bell:  
-Like bank error in your favor, like in Monopoly. All right, thank you very much. That's pretty cool. I'm going to have to give that a try. Have any of the rest of you ever done that? You find money, change, small change, pennies even, and put it in your right shoe, and then within a day or two, money will come to you through somewhat you know unexpected way. Somebody will hand you money, bank error in your favor, whatever. You will make money. I've always had a thing about pennies, and I always, always, always pick them up. Very important to me. I feel as though if I ever leave a penny, I know this is you know very superstitious, but if I ever leave a penny, I think that I will have terrible financial trouble, so I don't do it. I always pick up pennies. Wildcard line, you're on the air. Hi.
+Like bank error in your favor, like in Monopoly. All right, thank you very much. That's pretty cool. I'm going to have to give that a try. Have any of the rest of you ever done that? You find money, change, small change, pennies even, and put it in your right shoe, and then within a day or two, money will come to you through somewhat you know unexpected way. Somebody will hand you money, bank error in your favor, whatever. You will make money. I've always had a thing about pennies, and I always, always, always pick them up. Very important to me. I feel as though if I ever leave a penny, I know this is you know very superstitious, but if I ever leave a penny, I think that I will have terrible financial trouble, so I don't do it. I always pick up pennies. Wildcard line, you're on the air.
 
 [02:01:45] Caller 20 (Steve):  
-Yes.
+Hi. Yes.
 
 [02:01:46] Art Bell:  
 Good morning.
@@ -2737,7 +2743,13 @@ It may be that you don't naturally eliminate it, and one day when you have not h
 Well, I had to have my appendix out in March. I don't know. I kind of wonder if that had anything to do with it. Either that or chewing bubble gum.
 
 [02:16:34] Art Bell:  
-Yeah, a lot of people swallow bubble gum. That's not good. All right. Well, listen. Thank you very much. Thank you. You definitely qualify as in there. He eats paste. Now, as an adult, he does not consume large quantities as he did earlier, but rather takes an occasional lick. On my international line, you are on the air. Good morning.
+Yeah, a lot of people swallow bubble gum. That's not good. All right. Well, listen. Thank you very much.
+
+[02:16:40] Caller 22:  
+Thank you.
+
+[02:16:41] Art Bell:  
+You definitely qualify as in there. He eats paste. Now, as an adult, he does not consume large quantities as he did earlier, but rather takes an occasional lick. On my international line, you are on the air. Good morning.
 
 [02:16:55] Caller 23 (Larry):  
 Good morning, Art.
@@ -3415,7 +3427,13 @@ Yeah.
 Weird line, actually. Right. Are you weird?
 
 [02:46:01] Caller 30:  
-No. I was just talking about a carburetor. A carburetor? I heard on the radio a while ago, or at least I'm listening on the tape. I got a hundred mile an hour carburetor.
+No. I was just talking about a carburetor.
+
+[02:46:04] Art Bell:  
+A carburetor?
+
+[02:46:05] Caller 30:  
+I heard on the radio a while ago, or at least I'm listening on the tape. I got a hundred mile an hour carburetor.
 
 [02:46:10] Art Bell:  
 Well, first of all, you've got your radio on. That's a no-no.
