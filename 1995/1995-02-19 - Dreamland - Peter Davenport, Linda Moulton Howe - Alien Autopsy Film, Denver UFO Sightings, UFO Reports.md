@@ -1507,7 +1507,7 @@ I have taken some very mysterious calls alleging that UFOs have been seen to sin
 [01:40:14] Art Bell:  
 All right, we don't have a lot of time, so let's keep moving. West of the Rockies, you're on the air with Peter Davenport. Hi.
 
-[01:40:26] Caller 22:  
+[01:40:21] Caller 22:  
 Yes, my question is: Why were you chosen to do this work for the UFO community?
 
 [01:40:27] Art Bell:  
