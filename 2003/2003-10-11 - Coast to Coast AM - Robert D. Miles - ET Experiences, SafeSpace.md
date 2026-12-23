@@ -741,7 +741,7 @@ It felt like skin, absolutely.
 Okay.
 
 [01:06:31] Robert D. Miles:  
-And but again, there was that tingling sensation that absolutely is it's like nothing that I had ever felt prior to that time. It was an absolute unique experience.
+And but again, there was that tingling sensation that absolutely is it's like nothing that I had ever felt prior to that time. It was this absolute unique experience.
 
 [01:06:47] Art Bell:  
 Okay, and then.
@@ -1317,7 +1317,7 @@ All right.
 And you know it was conducted fairly quickly.
 
 [01:34:21] Art Bell:  
-These were I don't I just don't know how to ask it. I mean like middle age human people, men, women, administrators. women.
+These were I don't I just don't know how to ask it. I mean like middle-aged human people, men, women, administrators. women.
 
 [01:34:31] Robert D. Miles:  
 Yeah, yeah.
@@ -1545,7 +1545,7 @@ Yeah. Not only did they show me the past, they showed us the possible future. An
 What was what was the possible future, Robert?
 
 [01:50:48] Robert D. Miles:  
-Possible future is airing on your program and on the web every day, and that's the cataclysms, the planetary changes, the war, the insanity, the breakdown of society, the poverty, the disease, the ignorance.
+The possible future is airing on your program and on the web every day, and that's the cataclysms, the planetary changes, the war, the insanity, the breakdown of society, the poverty, the disease, the ignorance.
 
 [01:51:07] Art Bell:  
 Yeah, all of that describes it pretty well. All right.
@@ -1668,7 +1668,7 @@ Well, hopefully that that would not occur.
 Well, aha, there's a but here, isn't there? But if it does, that is what it's for. Am I getting that correctly?
 
 [01:57:39] Robert D. Miles:  
-No, it's not really for that. It could it could be used as a safe space for people, but there also would be island communities, and there would also be organic farms, and there would also be, well, if you would call them model cities, where people would be doing the same thing. Not everyone wants to go to go to sea, and as the conditions change, and things get better, the lifestyle on the planet becomes totally different. It becomes one of harmony and people working together, and those things those things can take place. There's, you, I'm sure you realize that just in a matter of a few days, whole consciousness.
+No, it's not really for that. It could it could be used as a safe space for people, but there also would be island communities, and there would also be organic farms, and there would also be, well, if you would call them model cities, where people would be doing the same thing. Not everyone wants to go to go to sea, and as the conditions change, and things get better, the lifestyle on the planet becomes totally different. It becomes one of harmony and people working together, and those things those things can take place. There's, you, I'm sure you realize that just in a matter of a few days, the whole consciousness.
 
 [01:58:32] Art Bell:  
 But you're not talking about. I mean, unless you're talking about dumping mass Valium or something. We live on a planet where people agitate, fight, have disagreements with each other, have gigantic political disagreements, have large-scale disagreements that we call wars. I mean, this is our world today.
@@ -1698,7 +1698,7 @@ Absolutely. Not only considered the possible possibility, but I've you know I've
 Why?
 
 [02:01:33] Robert D. Miles:  
-Because I I felt like I needed to understand the process of of what these these things that we were going to do as a society we would have to go through, and you know I I firmly believe that we first of all there is no shortage of food on the planet. Bucky Fuller in the World Game clear back in the 60s created the model that showed that there was adequate resources and even at that time adequate technology to be able to feed and house and clothe the population of planet.
+Because I I felt like I needed to understand the process of of what these these things that we were going to do as a society we would have to go through, and you know I I firmly believe that we first of all there is no shortage of food on the planet. Bucky Fuller in the World Game clear back in the 60s created the model that showed that there was adequate resources and even at that time adequate technology to be able to feed and house and clothe the population of the planet.
 
 [02:02:15] Art Bell:  
 Where is that technology?
@@ -2306,7 +2306,7 @@ Hello.
 Yes, sir. Eugene, Oregon.
 
 [02:39:16] Caller 9 (Chad):  
-Yeah, yeah. Hey, yeah, Robert. If I could, real fast, I had done some recently remote viewing under Major Ed Dames. I've been doing that about six and a half years, and I pick up a little bit on some different items as far as stuff coming up, and as far as what can you see as far as with your ships, supposedly. Is that anything that you know, as far as conventional that you see building them, or how will that work?
+Yeah, yeah. Hey, yeah, Robert. If I could, real fast, I had done some recently remote viewing under Major Ed Dames. I've been doing that about six and a half years, and I picked up a little bit on some different items as far as stuff coming up, and as far as what can you see as far as with your ships, supposedly. Is that anything that you know, as far as conventional that you see building them, or how will that work?
 
 [02:39:47] Robert D. Miles:  
 Yeah, actually, I I see a lot of ships, but I see the safe space one being physically dimensionally 255 feet long and 153 feet wide.
@@ -2407,7 +2407,7 @@ Have you read David Jacobs' book, *The Threat*?
 No, I sure haven't.
 
 [02:42:54] Art Bell:  
-Okay, that's it. It reflects the possibility that they're really not nice guys at all. Something that I talked to you about earlier. Number three, ma'am.
+Okay, that's it. It reflects the possibility that they're really not nice guys at all. Something that I talked to you about earlier. And number three, ma'am.
 
 [02:43:02] Caller 10 (Nikki):  
 Have he had any experience with men in black? And
