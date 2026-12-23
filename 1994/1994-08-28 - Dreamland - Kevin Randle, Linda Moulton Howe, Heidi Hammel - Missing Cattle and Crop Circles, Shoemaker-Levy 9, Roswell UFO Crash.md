@@ -98,7 +98,7 @@ And how long do you think, at this point, are these brighter spots on the surfac
 [00:10:35] Heidi Hammel (recording):  
 Well, that's a that's a good question, and I don't think I can really answer that in any detail. We know the features are still there now. We just had some new data from the Hubble Telescope come down yesterday, and you can very clearly see them, and we can see them in ground-based images too. You don't need the Hubble to see them.
 
-So we know that the stuff is still hanging around there now, a month more than a month afterwards. As to whether or not it's going to be permanent, we really don't know. We won't know that for a while. Maybe you know next year, if we see these things are fading rapidly, we'll be able to say yeah they're going to go away.
+So we know that this stuff is still hanging around there now, a month more than a month afterwards. As to whether or not it's going to be permanent, we really don't know. We won't know that for a while. Maybe you know next year, if we see these things are fading rapidly, we'll be able to say yeah they're going to go away.
 
 It's pretty clear they're not forming a new red spot. Some people thought, oh, this is how the Great Red Spot was formed, but that doesn't seem to be true. We're not seeing giant new vortices or hurricanes forming at these latitudes. We're really seeing a band of material. So it's just a question of how long it takes that band to fade. It might take a year. It might take two. Mhm.
 
@@ -912,7 +912,7 @@ My belief is that it it there's a 95 percent probability that what was found at 
 Oh yes.
 
 [01:11:40] Kevin Randle:  
-But but comes from outside. But I think the most logical explanation based on the evidence that we have is as extraterrestrial, meaning interstellar, as opposed to interdimensional or something else.
+But but comes from outside. But I think the most logical explanation based on the evidence that we have is, it's extraterrestrial, meaning interstellar, as opposed to interdimensional or something else.
 
 [01:11:53] Art Bell:  
 All right. Very good. Let's keep moving. There are a lot of people talking about this interdimensional business now, and it seems, frankly, as likely as it does that they, you know, come from someplace else, to me. On the wild card line, you're on the air with Kevin Randle. Hi.
