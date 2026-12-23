@@ -1385,7 +1385,7 @@ Of course.
 And the heavens were there, and I'm sure that from the very earliest times, people looked up and wondered what this was, and did it have some effect on us, or was there a way of telling the future? Chinese astrologers used to observe sunspots as part of their regimen of astronomical data collection, not for science as we know it, but for casting the horoscope for the emperor. So, people are always in search of explanations.
 
 [01:54:59] Art Bell:  
-Well, there you go. That that goes to behavior, right? Or let's see, maybe behavior isn't the right word. Ah, predicted effect on behavior.
+Well, there you go. That that goes to behavior, right? Or let's see, maybe behavior is the right word. Ah, predicted effect on behavior.
 
 [01:55:10] Ramon E. Lopez:  
 But here again, where does you know the role of self fulfilling prophecy? If you tell people now is the time that you should launch an attack on the neighboring kingdom because the stars are right, well then the king might actually do it, and then people say, "Aha! You see, the stars were right, and so we had a war."
