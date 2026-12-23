@@ -3609,7 +3609,7 @@ I had a question. I was wondering, do you think some of your viewers would be in
 I don't know. What filming?
 
 [04:10:29] Caller 18 (Icos):  
-Well, it's actually the name of the film is going to be the Space Island dot com movie, and what we're doing is we're beginning a film in a town in Idaho called Moscow, Idaho.
+Well, it's actually the name of the film is going to be the Space Island dot com movie, and what we're doing is we're beginning to film in a town in Idaho called Moscow, Idaho.
 
 [04:10:42] Art Bell:  
 Moscow, yes.
