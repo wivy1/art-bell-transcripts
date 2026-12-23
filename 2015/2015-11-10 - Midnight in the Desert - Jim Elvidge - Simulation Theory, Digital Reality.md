@@ -330,7 +330,7 @@ Well, you know why not?
 Why not? Sure. Yeah, theoretically could be. However, the evidence. You know, again, I use the word evidence in a pretty broad sense. The evidence of the people who have had near-death experiences and out-of-body experiences and spiritual experiences or mystical experiences is not horrifying. It's not that they're encountering some you know weird alien race that are overlords, whether they're experiencing this, you know, geeky kid with, you know, in his mom's basement creating a universe, the experiences are typically consistent and they're more holistic. They're more, you know, seeing light. They're more connected oriented, and that leads me to think that the greater system or God is really this, you know, big set of consciousness, this big global consciousness that we really are part of, and it's probably dispassionate. I don't know that it's designing our life for us. I think that it probably has a mechanism in it where it keeps on improving itself. It's driven. Tom Campbell's theory is that it's driven by like an evolutionary rule of continuous improvement. That makes a whole lot of sense to me. That's really all you need to be able to create a universe over time that has these amazingly perfect criteria that we apparently have.
 
 [01:00:18] Art Bell:  
-All right. Well, let's flip it for a second, Jim, and let's forget about whether we're in a matrix, but we are. I'll say it again: advancing so quickly that if you look at the last 50 years and project, I don't know, 300 years from now, we might well be in a position to be gods ourselves and to create a world with living, conscious, aware entities that may or may not have a soul, depending on whether you think that when we attain AI, the soul comes along with it, or what we call the soul. What would be the ethical arguments about us creating such a world ourselves?
+All right. Well, let's flip it for a second, Jim, and let's forget about whether we're in a matrix, but we are. I'll say it again: advancing so quickly that if you look at the last 50 years and project, I don't know, 300 years from now, we might well be in a position to be gods ourselves and to create a world with living, conscious, aware entities that may or may not have a soul, depending on whether you think that when you attain AI, soul comes along with it, or what we call the soul. What would be the ethical arguments about us creating such a world ourselves?
 
 [01:01:05] Jim Elvidge:  
 Well, it gets a little bit far away from my arguments.
@@ -777,7 +777,7 @@ Well, no, that's a terrific question, and you know, I can definitely imagine. Yo
 Oh well, thank you.
 
 [01:45:07] Art Bell:  
-All right, Sean. Before you go, I want to ask you a question without giving it. You've got a Japanese last name, but your English is absolutely perfect. What's up with that?
+All right, Sean. Before you go, I'm going to ask you a question without giving it. You've got a Japanese last name, but your English is absolutely perfect. What's up with that?
 
 [01:45:19] Caller 5 (Sean):  
 Well,

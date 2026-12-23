@@ -1451,7 +1451,7 @@ The best way to go about exploring deliberately hidden truth for yourself, which
 And they do this by hewing.
 
 [01:56:58] R. Scott Lemriel:  
-Yes, and you can. Here's the other thing. There's a protection that comes with this, that each individual needs to experience for themselves. Taking my word for it is not what I want anybody to do, including the gentleman that just called. That I don't want. But I would like them to try this in the privacy and sanctity of their own home. Get comfortable somewhere. Take some deep breaths. And the first prerequisite is, imagine someone or something you love. It can be a person, place, or thing. But the vibration of love towards all life is really essential in that process. Because when you're here, you're going to be connecting into the greater life that is beyond this planet, that is benevolent.
+Yes, and you can. Here's the other thing. There's a protection that comes with this, that each individual needs to experience for themselves. Taking my word for it is not what I want anybody to do, including the gentleman that just called. That I don't want. But I would like them to try this in the privacy and sanctity of their own home. Get comfortable somewhere. Take some deep breaths. And the first prerequisite is, imagine someone or something you love. It can be a person, place, or thing. But the vibration of love towards all life is really essential in that process. Because when you hear, you're going to be connecting into the greater life that is beyond this planet, that is benevolent.
 
 [01:57:41] Art Bell:  
 Okay.

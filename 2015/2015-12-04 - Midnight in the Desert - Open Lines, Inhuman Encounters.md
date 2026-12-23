@@ -97,7 +97,7 @@ Oh yeah, we were both fearful for our lives with that night.
 Blame you.
 
 [00:18:43] Caller 1 (Tim):  
-We were driving and this thing chased us. We went down a dirt road, and we were trying to get back to my house. And this thing chased us, airborne.
+We were driving and this thing chased us. We went down a dirt road, and we're trying to get back to my house. And this thing chased us, airborne.
 
 [00:18:52] Art Bell:  
 Oh God! You know, I thought the story was over, and you were out. Now you're saying it's after you, and it's airborne on top of everything else. And now it's-
@@ -1954,7 +1954,7 @@ No, it felt like a he. All my I'm pretty good at reading stuff, and you have to 
 I would not think less of you if it was a she.
 
 [01:49:21] Caller 20 (Fontaine):  
-Well, I know, but the thing I want to talk to you about is the point I want to make is that, you're so funny. The point I want to make was that it seemed like it was a member of an ancient. It had never been human. It was an ancient being, very, very. I mean, like millions of years old, maybe.
+Well, I know, but the thing I want to talk to you about is the point we made is that you're so funny. The point we made was that it seemed like it was a member of an ancient. It had never been human. It was an ancient being, very, very. I mean, like millions of years old, maybe.
 
 [01:49:41] Art Bell:  
 Which you could see through your closed eyelids, right?

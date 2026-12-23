@@ -774,7 +774,7 @@ Ah, well, what I figured was back in well '66, '67, drove with my parents back t
 Yeah,
 
 [00:47:57] Caller 11:  
-We were taking a lot of the, you know, the blue highways because my dad liked to do that.
+We're taking a lot of the, you know, the blue highways because my dad liked to do that.
 
 [00:48:04] Art Bell:  
 Are you like chewing gum?

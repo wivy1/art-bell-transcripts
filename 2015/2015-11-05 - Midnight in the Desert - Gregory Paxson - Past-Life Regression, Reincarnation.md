@@ -780,7 +780,7 @@ I ask people to focus on what they can see and feel, so they're describing thing
 Gotcha.
 
 [00:53:37] Gregory Paxson:  
-That's one. The other one is, and this has just always been with me. When people go into regression, I can see everything they see. I check once in a while with a little detailed question, so I'm not intruding. You know, maybe I say, "Look over to the left of that house you're looking at," and they'll say, "Yeah," and I've already seen a goat over there, and I'll ask them if there's anything over there besides grass, and they'll say, "Oh, yeah. Well, there's a goat."
+That's one. The other one is, and this has just always been with me. When people go into regression, I can see everything they see. I check once in a while with a little detailed question, so I'm not intruding. You know, maybe I say, "Look over to the left of that house you're looking at," and they'll say, "Yeah," and I've already seen a goat over there, and I'll ask him if there's anything over there besides grass, and they'll say, "Oh, yeah. Well, there's a goat."
 
 [00:54:03] Art Bell:  
 Okay,

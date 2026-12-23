@@ -244,7 +244,7 @@ Yeah, I can. I can turn my phone off. Yeah.
 Not your.
 
 [00:20:08] Caller 3:  
-Who you were talking to a minute ago when I called you with my phone is not me.
+Who we were talking to a minute ago when I called you with my phone is not me.
 
 [00:20:13] Art Bell:  
 Hello. Well, I don't know what you're talking about, but you've got your radio on or your device in the background, and that's interfering with things.
@@ -1090,7 +1090,7 @@ So
 Okay,
 
 [00:58:29] Caller 11 (Michelle):  
-Yeah. So I've got about oh 350 or so old video games in my living room in my apartment, neatly arranged on the shelves, not everywhere.
+Yeah. So I've got about oh 350 or so old video games in my living room in my apartment, neatly arranged on shelves and everywhere.
 
 [00:58:39] Art Bell:  
 I would love to have copies of some of those. I, my goodness.
@@ -1162,7 +1162,7 @@ I would say they're both equal, and the reason is because they're both so backwa
 They are indeed. You have to actually learn to think in a different way.
 
 [01:00:56] Caller 11 (Michelle):  
-You do. People don't know. They really do learn how to just think and talk in a completely different way.
+You do. People don't know. You do learn how to just think and talk in a completely different way.
 
 [01:01:00] Art Bell:  
 The Japanese actually read from the rear of a magazine or a book to the front, right?
