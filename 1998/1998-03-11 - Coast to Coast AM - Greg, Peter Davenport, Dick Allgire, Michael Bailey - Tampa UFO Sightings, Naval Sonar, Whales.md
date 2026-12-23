@@ -404,7 +404,13 @@ Yes. Now, if the object is just rising vertically and at some distance from them
 Maybe so.
 
 [00:38:08] Peter Davenport:  
-But everybody on the western shore of Florida reported that they were looking at these things as they were flying from right to left, that is, to the north or to the northwest, distinctly to the northwest. Many people said. Don't you? Now, the interesting thing about that is that the one witness who was quoted from Bermuda in the Bermuda newspaper, a chartered accountant, that is a CPA, was standing on the shore of Bermuda, reportedly looking at this light display with his binoculars. He is looking to the west or perhaps to the southwest, watching this, and he reports he's quoted to say in the newspaper that the lights were moving from his right to the left, that is, from the western sky to the southwest. What I do not understand, and it doesn't make an ounce of sense to me, is how those lights viewed from Bermuda can be moving from right to left, and everybody over Florida is reporting that the objects are going to the northwest. That is from their right to left. Now there's one interesting addendum to all of this, Art. I've spent the last two days on long distance trying to resolve this apparent dilemma.
+But everybody on the western shore of Florida reported that they were looking at these things as they were flying from right to left, that is, to the north or to the northwest, distinctly to the northwest, many people said.
+
+[00:38:23] Art Bell:  
+Gotcha.
+
+[00:38:23] Peter Davenport:  
+Now, the interesting thing about that is that the one witness who was quoted from Bermuda in the Bermuda newspaper, a chartered accountant, that is a CPA, was standing on the shore of Bermuda, reportedly looking at this light display with his binoculars. He is looking to the west or perhaps to the southwest, watching this, and he reports he's quoted to say in the newspaper that the lights were moving from his right to the left, that is, from the western sky to the southwest. What I do not understand, and it doesn't make an ounce of sense to me, is how those lights viewed from Bermuda can be moving from right to left, and everybody over Florida is reporting that the objects are going to the northwest. That is from their right to left. Now there's one interesting addendum to all of this, Art. I've spent the last two days on long distance trying to resolve this apparent dilemma.
 
 [00:39:20] Art Bell:  
 Sure.
