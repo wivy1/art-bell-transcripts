@@ -1094,7 +1094,7 @@ That's the moment you're just about to go under. He woke me up. Out in the bus, 
 That is an incredible story.
 
 [01:53:49] Merle Haggard:  
-It was something. I wasn't even fully awake. I mean, it was totally all Willie's find. I mean, it's just finding a good song is almost like writing a good song, you know, it's the next thing to it, and he found that great song, and it was written by. I'm trying to think of the kid's name. I can't think of his name.
+It was something. I wasn't even fully awake. I mean, it was totally all Willie's find. I mean, it's just finding a good song is almost like writing a good song, you know, it's the next thing to it, and he found that great song, and it was written by. I'm trying to think of the kid's name. Can you think of his name?
 
 [01:54:11] Art Bell:  
 Well, anyway, it's a grand.
