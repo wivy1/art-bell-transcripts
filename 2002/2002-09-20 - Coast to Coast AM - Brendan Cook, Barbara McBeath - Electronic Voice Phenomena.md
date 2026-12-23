@@ -1271,7 +1271,7 @@ Oh, you have not?
 No, we'll do that tomorrow night.
 
 [01:20:24] Barbara McBeath:  
-Maybe we'll do it tomorrow night when we do our follow-up.
+We'll do it tomorrow night when we do our follow-up.
 
 [01:20:27] Art Bell:  
 Has it occurred to you he might be listening?
