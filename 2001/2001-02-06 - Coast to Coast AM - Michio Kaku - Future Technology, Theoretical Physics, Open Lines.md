@@ -2284,7 +2284,7 @@ I cried when I saw the equation for the electron, the relativistic equation, and
 [03:09:51] Art Bell:  
 Oh, we can only hope. All right, Doctor, hold on. We are yet at the bottom of another hour, and have one more segment to go. From the high desert, where the winds blew like the devil today. Oh, we had about 50-mile-an-hour winds earlier today. I'm Art Bell. This is Coast to Coast AM.
 
-[03:11:09] Ross Mitchell:  
+[03:11:09] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [03:11:42] Art Bell:  

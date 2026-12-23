@@ -2479,7 +2479,7 @@ Oh, you're exactly right, Doctor. Hold on, we're at the bottom of the hour again
 [04:07:28] Unknown Speaker 2 (recording):  
 Now, Coast to Coast with Art Bell on KOMO News Talk 1000.
 
-[04:08:00] Ross Mitchell:  
+[04:08:00] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [04:08:56] Art Bell:  

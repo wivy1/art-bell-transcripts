@@ -289,7 +289,7 @@ It's really tremendous.
 [00:20:31] Art Bell:  
 All right, hold it right there. We'll be right back. He took 100 pounds of clay and made a really cute Raiders cheerleader. I'm Art Bell, and this is Coast to Coast AM. In one of those cycles and moving pretty fast. Stay right where you are.
 
-[00:22:10] Ross Mitchell:  
+[00:22:10] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295, to talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:22:44] Art Bell:  
@@ -703,7 +703,7 @@ Thank you very much.
 [00:42:32] Art Bell:  
 Take care, my friend. I'm Art Bell. This is Coast to Coast AM. Dr. Gary Schwartz up next.
 
-[00:43:12] Ross Mitchell:  
+[00:43:12] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:43:48] Art Bell:  
@@ -892,7 +892,7 @@ Magic happens because you start accumulating complex information. That's how a f
 [01:01:46] Art Bell:  
 All right, and I want to talk about that. Stay right there. We're at the bottom of the hour. We'll be right back. Actually, under the right conditions, particularly out here where I live, you can see for miles.
 
-[01:02:14] Ross Mitchell:  
+[01:02:14] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:03:52] Art Bell:  
@@ -1138,7 +1138,7 @@ Oh, absolutely. But I mean, and you know, we've done research now in water, and 
 [01:23:24] Art Bell:  
 Well, that I understand. All right, Dr. Schwartz, hold on, stay right there. We've reached a pretty interesting point here. Now, if he had never gone any further and had never proven that it was a separate entity, as I just mentioned to him, he'd still be onto something really big. Because, what was the human mind doing that would produce spikes in a microphone, actual high-frequency spikes, much higher than we're able to hear, that you could record when thinking about such things? That alone would be a big scientific discovery. But if, in fact, it's actually led to the discovery of life on the other side. Well, that's much bigger.
 
-[01:24:45] Ross Mitchell:  
+[01:24:45] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:25:33] Art Bell:  
@@ -1342,7 +1342,7 @@ So, so Susy said. So Linda said, "Well, why'd you draw a poinsettia?" And she sa
 [01:45:07] Art Bell:  
 It is really interesting. I'll go for that, Dr. Schwartz. Hold on, and we'll be right back to you. Well, if you buy all of this, and you buy that, there really is consciousness that survives death, and I strongly suspect that. Then the next thing you have to wonder about is the nature of the other side. I wonder if we know anything. We'll be right back.
 
-[01:46:36] Ross Mitchell:  
+[01:46:36] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:47:12] Art Bell:  
@@ -1522,7 +1522,7 @@ Sure. I mean, what happens if quote the death penalty is not the ultimate punish
 [02:06:23] Art Bell:  
 I wonder if action could be taken from the other side. That's kind of an interesting question, Doctor. Let's make sure we get back to that. Yeah, we will get back to that. Hold on, we'll break right here and be right back. This is Coast to Coast AM. On this side, maybe that one too.
 
-[02:08:18] Ross Mitchell:  
+[02:08:18] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:08:55] Art Bell:  
@@ -1873,7 +1873,7 @@ You assume it because you are because we are interacting directly.
 [02:28:02] Art Bell:  
 All right, you two. You two, hold on. You both of you, hold on. We'll be right back.
 
-[02:29:16] Ross Mitchell:  
+[02:29:16] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:29:51] Art Bell:  
@@ -2149,7 +2149,7 @@ I'll do it.
 [02:49:28] Art Bell:  
 All right, good. Any more questions? They sure have been interesting, haven't they? I'm Art Bell. This is Coast to Coast AM, rocking on through the night. One more hour to go in most markets. Is yours one of them? If not, ask.
 
-[02:50:59] Ross Mitchell:  
+[02:50:59] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:51:35] Art Bell:  
@@ -2485,7 +2485,7 @@ Well, obviously, this is an extreme minority, but I think that there's a tremend
 [03:09:49] Art Bell:  
 Of course, that would be true. Sure, as we expose it. Hold on, we're at the bottom of the hour. We'll be right back.
 
-[03:11:31] Ross Mitchell:  
+[03:11:31] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:12:08] Art Bell:  
