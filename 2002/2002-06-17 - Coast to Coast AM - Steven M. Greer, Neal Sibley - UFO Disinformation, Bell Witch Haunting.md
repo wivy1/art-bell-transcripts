@@ -457,7 +457,7 @@ Really don't know this?
 No, I've heard.
 
 [00:57:29] Neal Sibley:  
-I just feel that we're going to trace your roots back to this farm. I just,
+I just feel that you're going to trace your roots back to this farm. I just,
 
 [00:57:32] Art Bell:  
 Ha ha. you know, I said no relation, but I I have no way of knowing that, of course, for sure, and frankly, I hope there is no relation based on what's happened to you. I I hope there's no relation. So this became
@@ -529,7 +529,7 @@ And it will before the night...
 I mean, why, why, why do little children's lives get taken at two weeks, you know, by some kidnapper or parent who doesn't really want a child and they're tossed in trash cans? Why do those things happen? We ask that kind of question about God all the time. So.
 
 [01:00:27] Neal Sibley:  
-Right, right, right. Well, this I can't answer that question, but I can, I can, I will be able to answer before the night's over why this thing was allowed by God. If the pieces of this puzzle fit together, you're sort of the last link. You're the one, you know, the vehicle to reveal this to the nation.
+Right, right, right. Well, this I can't answer that question, but I can, I can, I will be able to answer before the night's over why this thing was allowed by God. If the pieces of this puzzle fit together, and you're sort of the last link. You're the one, you know, the vehicle to reveal this to the nation.
 
 [01:00:47] Art Bell:  
 Oh, great!
@@ -1307,7 +1307,7 @@ Yes. What happened? I'm going to backtrack here a little bit. But when I when th
 Yeah.
 
 [01:46:22] Neal Sibley:  
-But yet I was a little uncomfortable with it, as you can imagine. But I then, as I said, looked on the map and realized that I was born just a few miles from that farm. Then, of course, I moved when I was three. Now, I couldn't understand if this thing was true. Why had I never heard of it? So I called a friend in North Mississippi. Now, this is significant because it's the first person I called, and I knew he was a very well-read person. I wanted, I thought, if anybody knew about this, he might know. But I didn't really think he would. And he, when I called him, he said, "I know a lot about it." He said my best friend was the world's leading authority back in the seventies on this.
+But yet I was a little uncomfortable with it, as you can imagine. But I then, as I said, looked on the map and realized that I was born just a few miles from that farm, and of course, I moved when I was three. Now, I couldn't understand if this thing was true. Why had I never heard of it? So I called a friend in North Mississippi. Now, this is significant because it's the first person I called, and I knew he was a very well-read person. I wanted, I thought, if anybody knew about this, he might know. But I didn't really think he would. And he, when I called him, he said, "I know a lot about it." He said my best friend was the world's leading authority back in the seventies on this.
 
 [01:47:00] Art Bell:  
 Oh.
@@ -1415,7 +1415,7 @@ This one's got your name on it.
 Yeah, quit reminding me. Okay, so.
 
 [01:51:54] Neal Sibley:  
-So the point I'm getting at is, is that I have to. I realize when I'm starting to write my script, I cannot write my script because I don't know the motive. You see, I have to. I knew in my heart I had to parallel this with the original haunting.
+So the point I'm getting at is, is that I have to. I realize when I start to write my script, I cannot write my script because I don't know the motive. You see, I have to. I knew in my heart I had to parallel this with the original haunting.
 
 [01:52:09] Art Bell:  
 You couldn't end the story without a motive.
@@ -1436,7 +1436,7 @@ We are not supposed to be threatening the Lord, but go right ahead.
 It gets worse, and I learned my lesson the hard way. So anyhow, lo and behold, I'm with a lady at a bookstore here in Mississippi. You know, there's some kind of there's a local author who sold a screenplay, and you want to go see these guys see they really exist, you know. And I'm walking out, and I looked at this lady, and it was just a little voice in my head. Now this is in my head, not outside of my head. That's called schizophrenia. Okay, and it says, "Go back inside." There's a book on the Bell Witch that you need.
 
 [01:53:23] Neal Sibley:  
-So I just stopped in my tracks, and I told her, I said, "I've got to go back inside. There's a book I need." "What are you talking about?" I said, "Just hold up." I go back inside. I ask the person at the desk, "There's a book on the Bell Witch of Tennessee, a new book that just came out, and I need it." He said, "I don't know what you're talking about." I said, "Well, look in your computer." Lo and behold, he looks in the computer, and it's there in the system. It's the book is not-they don't have it in stock yet, but it's in the system.
+So I just stopped in my tracks, and I told her, I said, "I've got to go back inside. There's a book I need." "What are you talking about?" I said, "Just hold up." I go back inside. I asked the person at the desk, "There's a book on the Bell Witch of Tennessee, a new book that just came out, and I need it." He said, "I don't know what you're talking about." I said, "Well, look in your computer." Lo and behold, he looks in the computer, and it's there in the system. It's the book is not-they don't have it in stock yet, but it's in the system.
 
 [01:53:47] Art Bell:  
 I'm beginning to get very suspicious of what you're calling your little voice.
@@ -1886,7 +1886,7 @@ Well, as if it was messing with me. It's more like when I took it, it was this e
 And it's never been back.
 
 [02:22:39] Neal Sibley:  
-Well, we'll get there, but
+Well, I'll get there, but
 
 [02:22:43] Art Bell:  
 Oh,
