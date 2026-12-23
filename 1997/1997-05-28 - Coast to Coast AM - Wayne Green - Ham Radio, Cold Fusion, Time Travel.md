@@ -5,7 +5,7 @@
 **Topics:** Ham Radio, Cold Fusion, Time Travel
 
 [00:00:13] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening or good morning, as the case may be, across all these many prolific time zones, from the Hawaiian and Tahitian island chains, even Guam. Here's out Guam, all the way east to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. I'm Art Bell, and tonight, boy, what a treat you're in for! Wayne Green is here, and I know some of you out there are going, huh? Who's Wayne Green? Well, it's easier to answer who isn't Wayne Green and what hasn't he done. He sent me a list of things that Wayne Green has done. I'll give you a few in a moment. I'm not going to begin to read all of these. So that's what's coming up tonight, and you name it, we'll talk about it. Now, as I said, it really might be easier to list what Wayne Green has not done: piloted a nuclear attack submarine 800 feet under the Pacific. Now that I would like to try. Piloted an Air Force C-5B. Oh man, that's a big aircraft. Climbed the Great Wall of China. Has operated a ham station from the famed American Embassy in Tehran. Operated from the Korean DMZ as a ham. From King Hussein's palace in Amman, Jordan. That must been fun. I've been to 132 countries. Helped new technologies like cellular phones, personal computers, and compact discs to grow into major industries. Represented the U.S. at an international communications conference. Represented New Hampshire for Governor Sununu at a governors conference in Halifax, served on the New Hampshire Economic Development Commission, has had a hundred long editorials published thus far, began the first personal computer magazine Byte, started the first computer magazine devoted to a single computer, 80 Micro, started one of the first personal computer software companies, opened computer stores nationwide, eventually sold a chain of fifty-eight stores, and I'm about a third of the way through the list. He's that kind of guy. He's done it all, or has he? Wayne Green from New Hampshire. Wayne.
+From the high desert and the great American Southwest, I bid you all good evening or good morning, as the case may be, across all these many prolific time zones, from the Hawaiian and Tahitian island chains, even Guam. Here's out Guam, all the way east to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. I'm Art Bell, and tonight, boy, what a treat you're in for! Wayne Green is here, and I know some of you out there are going, huh? Who's Wayne Green? Well, it's easier to answer who isn't Wayne Green and what hasn't he done. He sent me a list of things that Wayne Green has done. I'll give you a few in a moment. I'm not going to begin to read all of these. So that's what's coming up tonight, and you name it, we'll talk about it. Now, as I said, it really might be easier to list what Wayne Green has not done: piloted a nuclear attack submarine 800 feet under the Pacific. Now that I would like to try. Piloted an Air Force C-5B. Oh man, that's a big aircraft. Climbed the Great Wall of China. Has operated a ham station from the famed American Embassy in Tehran. Operated from the Korean DMZ as a ham. From King Hussein's palace in Amman, Jordan. That must have been fun. I've been to 132 countries. Helped new technologies like cellular phones, personal computers, and compact discs to grow into major industries. Represented the U.S. at an international communications conference. Represented New Hampshire for Governor Sununu at a governors conference in Halifax, served on the New Hampshire Economic Development Commission, has had a hundred long editorials published thus far, began the first personal computer magazine Byte, started the first computer magazine devoted to a single computer, 80 Micro, started one of the first personal computer software companies, opened computer stores nationwide, eventually sold a chain of fifty-eight stores, and I'm about a third of the way through the list. He's that kind of guy. He's done it all, or has he? Wayne Green from New Hampshire. Wayne.
 
 [00:02:57] Wayne Green:  
 Well, good morning, Art.
@@ -3395,13 +3395,13 @@ Great.
 Australia. Something. East of the Rockies. You're on the air with Wayne Green. Hello.
 
 [03:03:30] Caller 12:  
-Yeah. Hi, Art. Hi. You made the comment a while ago. We know where the truth is. Yeah. I believe it's a sad fact, but I believe the truth is in a doggone wallet. It's called money. Probably eighty five percent of what you hear is dependent on whether there could be a buck made off the profit of it or not.
+Yeah. Hi, Art. Hi. You made the comment a while ago. We know where the truth is. Yeah. I believe it's a sad, sad fact, but I believe the truth is in our doggone wallet. It's called money. Probably eighty five percent of what you hear is dependent on whether there could be a buck made off the profit of it or not.
 
 [03:03:50] Art Bell:  
 Yeah.
 
 [03:03:51] Caller 12:  
-It's really sad that it's that way. There's hardly any truth anymore in the whole world. And Wayne, I really appreciate your knowledge. You just you amaze me. The things you come up with. You're one of those people that would really be an honor and a pleasure to know personally. And every time you come on our show, I get really enthused. I've been sick with a nagging cold when you came on the night and already announced that you was going to be on. I thought, oh boy, this is going to be great. Are you located? I didn't fall asleep three times during the show.
+It's really sad that it's that way. There's hardly any truth anymore in the whole world. And Wayne, I really appreciate your knowledge. You just you amaze me. The things you come up with. You're one of those people that would really be an honor and a pleasure to know personally. And every time you come on Art's show, I get really enthused. I've been sick with a nagging cold when you came on the night and already announced that you was going to be on. I thought, oh boy, this is going to be great. Are you located? I didn't fall asleep three times during the show.
 
 [03:04:24] Art Bell:  
 Where are you, sir?
@@ -3413,7 +3413,7 @@ I'm in Illinois.
 Okay. If you ever get to New Hampshire, look me up. For goodness' sakes.
 
 [03:04:30] Caller 12:  
-My golly, I ever get that way, I definitely will.
+By golly, I ever get that way, I definitely will.
 
 [03:04:32] Wayne Green:  
 I'm always open for a free lunch.
