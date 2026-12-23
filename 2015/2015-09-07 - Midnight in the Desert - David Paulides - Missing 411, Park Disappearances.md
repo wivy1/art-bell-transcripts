@@ -472,7 +472,7 @@ I don't see how that can be.
 Well, he he walked off on a trail. Was supposedly going to go check on something. Reports said that it was late in the afternoon. People saw him leave. He left. They went and searched the area later. They found nothing.
 
 [00:47:07] Art Bell:  
-Yeah. That that is. It's just not within my realm of understanding. To I'm going to have to try and process this. All right. David Paulides is my guest. Missing people missing in national parks across America. People missing, not just in. Well, he or she wandered off, and that was that. Well, actually, it is that. But there's no trace. There's no scent. There's no bones. There's no autopsy. Or in the few cases there is, then. a cause of death is apparently many times not found. So David, welcome back. Somebody asks that you tell a story or tell me about some little girl who was actually fed berries by a wolf. Hello.
+Yeah. That that is. It's just not within my realm of understanding. To I'm going to have to try and process this. All right. David Paulides is my guest. We've got a bit of a break coming up while I think all this over. Missing people missing in national parks across America. People missing, not just in. Well, he or she wandered off, and that was that. Well, actually, it is that. But there's no trace. There's no scent. There's no bones. There's no autopsy. Or in the few cases there is, then. a cause of death is apparently many times not found. So David, welcome back. Somebody asks that you tell a story or tell me about some little girl who was actually fed berries by a wolf. Hello.
 
 [00:47:59] David Paulides:  
 There was a story a while back where a girl disappeared in the 1800s in Michigan, and her dad and another guy were looking for her. And as they walked up, something jumped off a log into the water. She was really a small girl; didn't have a good grasp on language yet because she was so small. And she said that wolf fed me berries. He asked where her hat was. Wolf ate it. What happened to your shoes? Wolf ate them. It. It was one of those stories that was fascinating, but you can't take it literally because of the limited language ability of a small child. So you don't really know what she might have been explaining.
@@ -592,7 +592,7 @@ Okay, this is going to really come out of left field, and maybe you've never hea
 So somebody sent me to a link to where this was originally posted, and I heard both sides of this. I heard some people saying it was a hoax. I heard some people saying it was true. So I really don't know what to believe about it. But with the number of people in the woods that have a cell phone, you would think that there would be a whole lot of pictures of these floating around if it was true.
 
 [01:03:21] Art Bell:  
-You would think. You certainly would think so. I agree with you. Hold on, we're at another break. David, let me ask you a couple of things. They're asking me. Josh says, ask him about the case of Dennis Martin in the Smoky Mountains and what he was told by Dennis's father about the FBI agent on the case. That resonate?
+You would think. You certainly would think so. I agree with you. Hold on, we're at another break. Here I am again. David, let me ask you a couple of things. They're asking me. Josh says, ask him about the case of Dennis Martin in the Smoky Mountains and what he was told by Dennis's father about the FBI agent on the case. That resonate?
 
 [01:03:44] David Paulides:  
 Oh yeah, this this is a lengthy story.

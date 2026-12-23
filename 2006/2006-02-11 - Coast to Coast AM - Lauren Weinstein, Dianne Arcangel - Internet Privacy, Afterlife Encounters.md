@@ -1329,7 +1329,7 @@ Do you know what it's measuring?
 It's measuring the frequency, energy frequency.
 
 [01:48:14] Art Bell:  
-Well. Okay. I would I understand, Dianne, that you're not familiar with the technical details. I'm a technical kind of guy, and I would really love to know what it's measuring. Who would know that?
+Well, okay. I understand, Dianne, that you're not familiar with the technical details. I'm a technical kind of guy, and I would really love to know what it's measuring. Who would know that?
 
 [01:48:29] Dianne Arcangel:  
 Well, I'll tell you what. Bill Roll and I are going to be at Esalen in August, and we are going to have them with us to demonstrate. So I can either have Bill give you a call or And actually, there is an experiment written up in my book, Afterlife Encounters. We took place in Nevada with George Anderson, and there's information in there as well as to some of the machines that we use for tapping into and measuring energy, heat, so forth.
