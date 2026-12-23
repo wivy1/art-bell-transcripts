@@ -830,7 +830,7 @@ And it begins to come through. It doesn't mean that it's any necessarily easier 
 I know. I know. Believe me, I know. We experience. I think all creative people know about the zone, and when they're in it, they sure know it, and when they're not, they sure know it. It's an amazing thing, and I'm not beyond imagining, Dean, that at times you may be plucking some concepts and ideas from the mass consciousness.
 
 [02:21:09] Dean Koontz:  
-It's I look I've considered all kinds of things about it. I've even said that there are times when you're in that flow state and everything is coming to you, and you're creating whole worlds on paper that seem meticulously detailed. That you feel a sense, you feel godlike, and you feel not only godlike, but you feel and this may sound I don't it sounds perfectly normal to me, but you feel in touch with God when that creativity is flowing, and you feel like you understand the creative force that made universe. And I say I don't mean by that that I think I write better fiction than God. God writes better fiction than I do any time he wants to try. But you do feel like you're in touch with some greater creativity, some massive consciousness that that from which everything flows to you, and that to me is the essence of the flow state. I've been in a flow state, excuse me, a couple of times where it went on for 36 hours, and I did not go to bed. I stayed up and stayed at the keyboard for 36 hours, exhausted but exhilarated, and it's just an amazing feeling.
+It's I look I've considered all kinds of things about it. I've even said that there are times when you're in that flow state and everything is coming to you, and you're creating whole worlds on paper that seem meticulously detailed. That you feel a sense, you feel godlike, and you feel not only godlike, but you feel and this may sound I don't it sounds perfectly normal to me, but you feel in touch with God when that creativity is flowing, and you feel like you understand the creative force that made the universe. And I say I don't mean by that that I think I write better fiction than God. God writes better fiction than I do any time he wants to try. But you do feel like you're in touch with some greater creativity, some massive consciousness that that from which everything flows to you, and that to me is the essence of the flow state. I've been in a flow state, excuse me, a couple of times where it went on for 36 hours, and I did not go to bed. I stayed up and stayed at the keyboard for 36 hours, exhausted but exhilarated, and it's just an amazing feeling.
 
 [02:22:22] Art Bell:  
 A lot of people would not understand all of this, and they would translate it to ego. And I can see how it could easily be seen that way, but that's not what it is. It's just something that that happens, and you just know you are there, boy. You are doing it right.
@@ -1043,7 +1043,7 @@ Good morning, it's Chris from Wheeling,
 Wheeling, West Virginia. Yes, sir.
 
 [02:39:57] Caller 4 (Chris):  
-Art, it's really a great show tonight. Continuously, a very informative show.
+Art, it's really a great show tonight, and continuously, a very informative show.
 
 [02:40:02] Art Bell:  
 Thank you.
@@ -1355,7 +1355,7 @@ And you know, it's hard for the readers not to want to revisit somebody you've a
 Oh, absolutely! It's one of the things you get all the time: is please bring back those characters, please redo that story, and you think, well, I'm in my head onto something else now, so it's kind of hard to get back.
 
 [03:06:24] Art Bell:  
-Well, there you are. Okay, one last quick question: in the interview on I don't know if it was in the book, but on the book on tape, you had an interview at the end of Dark Rivers of the Heart. Did the book come before the political views, or did the political views influence the book?
+Well, there you are. Okay, and one last quick question: in the interview on I don't know if it was in the book, but on the book on tape, you had an interview at the end of Dark Rivers of the Heart. Did the book come before the political views, or did the political views influence the book?
 
 [03:06:39] Dean Koontz:  
 I think let's see. I think there was a little bit of both. Some of the political views were there before the book, and then as you write about it, books change you. That's I think that's always a sign for me if the book is working that that things evolve in your thinking as you're working on the book that are new to you and that you begin to convince yourself are things you needed to think and develop. So books always change you and always teach me things as I write them.

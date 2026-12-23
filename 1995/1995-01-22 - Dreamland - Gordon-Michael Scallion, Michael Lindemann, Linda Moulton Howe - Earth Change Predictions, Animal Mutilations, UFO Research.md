@@ -89,7 +89,7 @@ So I went through that test, and then I said, "Well, why don't you look at these
 Well, that's odd, isn't it? Because you would think that he would imagine there would be a clue there to the origins.
 
 [00:08:36] Gordon-Michael Scallion:  
-Yeah. So I dismissed him, and I had a friend I used to go sailing with who, who was also a Gestalt therapist, and so I called him up and I told him what had happened, and he would-he just loved to sail, so he-anything for an excuse to go sailing, for him to get out of his practice.
+Yeah. So I dismissed him, and I had a friend I used to go sailing with who, who was also a Gestalt therapist, and so I called him up and I told him what had happened, and he would-he just loved to sail, so he-anything for an excuse to go sailing for him and get out of his practice.
 
 [00:08:54] Art Bell:  
 Sure.
