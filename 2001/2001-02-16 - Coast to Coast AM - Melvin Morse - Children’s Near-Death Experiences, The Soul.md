@@ -2090,7 +2090,7 @@ Yes, I'd like to. Yeah,
 Which I compare to a kind of worldwide web. Yeah. Before I do that, I'd like to discuss the problems of consciousness after death and the impossibility of proving it to a person like yourself, who believes in a kind of worldwide web that records everything and who also believes in demons and angels. The reason it would be impossible is because it's virtually impossible to prove a negative, and what you have to do when you're dealing with a medium is prove that they are not either contacting some extraterrestrial being to get their information or using this worldwide web that you talk about.
 
 [02:25:45] Melvin Morse:  
-Correct. I think that's. I don't know about the extraterrestrial being part, but right. I think that's the whole problem. Right. You summed it up. You put your finger on it. But let's hear. Let's hear. You know. Let's hear more now. You put your finger on the problem.
+Correct. I think that's. I don't know about the extraterrestrial being part, but right. I think that's the whole problem. Right. You've summed it up. You put your finger on it. But let's hear. Let's hear. You know. Let's hear more now. You put your finger on the problem.
 
 [02:25:58] Caller 6 (Michael):  
 Okay. Well, now to look at the problem that you present, if and it's very unclear as to what your anthropology is, but if it is true that men are born with these capabilities and men have been on this planet for thousands of years, at a time when the Bible was written. Then we got a real problem there because the question is: if you believe in evolution, do you believe that there could be even more superior beings somewhere else in the universe that perhaps even created the mankind that we see on this planet?
