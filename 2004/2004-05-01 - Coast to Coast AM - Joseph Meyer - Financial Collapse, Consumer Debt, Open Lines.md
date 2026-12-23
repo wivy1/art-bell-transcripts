@@ -1034,7 +1034,13 @@ Okay, that might be fair enough to say, I suppose, but again, is it reality?
 No.
 
 [01:24:48] Art Bell:  
-No, it's not reality. It's not. And so the only way to step in the middle of that and ensure that jobs stay in America would be to virtually pass a law and say you can't send those jobs overseas. Which of course in turn would have the effect of driving a business out of business, right? Yes. So it's a sort of big conundrum, isn't it, Joseph? Stay in business. They have to do it, and when they do it, they cost American jobs. Listen, stay where you are. I really do want to continue with this discussion. I'm Art Bell. Joseph Meyer is my guest.
+No, it's not reality. It's not. And so the only way to step in the middle of that and ensure that jobs stay in America would be to virtually pass a law and say you can't send those jobs overseas. Which of course in turn would have the effect of driving a business out of business, right?
+
+[01:25:09] Joseph Meyer:  
+Yes.
+
+[01:25:10] Art Bell:  
+So it's a sort of big conundrum, isn't it, Joseph? Stay in business. They have to do it, and when they do it, they cost American jobs. Listen, stay where you are. I really do want to continue with this discussion. I'm Art Bell. Joseph Meyer is my guest.
 
 [01:27:07] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

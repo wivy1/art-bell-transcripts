@@ -2490,7 +2490,13 @@ I've had radio stations say back 1982 here in the city that that actually put me
 Well, so far though, you don't sound like the Elvis Presley.
 
 [02:42:33] Caller 32 (Elvis Presley):  
-For me. Let me hear your Elvis. Let me hear my. Oh, this is terrible on telephone.
+For me.
+
+[02:42:35] Art Bell:  
+Let me hear your Elvis.
+
+[02:42:37] Caller 32 (Elvis Presley):  
+Let me hear my. Oh, this is terrible on telephone.
 
 [02:42:42] Art Bell:  
 Well, try it.
