@@ -663,7 +663,7 @@ At the beginning. It's hype, why?
 Well, it's hype because it's just like any other event. Y2K. Sorry, Art. I got to grab something on the other side of the room. Hang tight.
 
 [00:39:10] Art Bell:  
-Really? Apparently, he had a written outline or something that he's got to go get. it's interesting to me, and of course, everybody wraps this into into Jade Helm as well.
+Really? Apparently, he had a written outline of something that he's got to go get. it's interesting to me, and of course, everybody wraps this into into Jade Helm as well.
 
 [00:39:22] Caller 8:  
 Well, I will I will say that Art, you're going to have a heck of a night, a heck of a time staying on the air that night, so you shouldn't plan a guest.
@@ -1567,7 +1567,7 @@ I don't know. I'm waiting for JC Junior to call in or something.
 Yeah, JC. No, he's actually he's my son. No, you know
 
 [01:21:00] Art Bell:  
-I hate to say this, but I think JC may have passed on. Yeah, they're they're making all kinds of excuses for him, I'm connected to him actually on Facebook, and I keep hearing from Petunia or whatever name is that he's he's off and they're searching for him. But I think he's
+I hate to say this, but I think JC may have passed on. Yeah, they're they're making all kinds of excuses for him, I'm connected to him actually on Facebook, and I keep hearing from Petunia or whatever her name is that he's he's off and they're searching for him. But I think he's
 
 [01:21:19] Caller 20:  
 Well. We've got the Sunday school teacher, and that's not me. So I understand,

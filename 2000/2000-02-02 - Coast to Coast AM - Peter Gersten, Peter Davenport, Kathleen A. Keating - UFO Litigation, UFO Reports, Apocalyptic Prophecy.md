@@ -3316,7 +3316,7 @@ Good show.
 Thank you.
 
 [03:05:00] Caller 19:  
-I got a question for you, Miss Keating. That every time I ask somebody of any religious denomination, they look at me with a very nasty look and walk away.
+I've got a question for you, Miss Keating. That every time I ask somebody of any religious denomination, they look at me with a very nasty look and walk away.
 
 [03:05:07] Kathleen A. Keating:  
 Okay, I can't see you, so maybe you can win on this one.
