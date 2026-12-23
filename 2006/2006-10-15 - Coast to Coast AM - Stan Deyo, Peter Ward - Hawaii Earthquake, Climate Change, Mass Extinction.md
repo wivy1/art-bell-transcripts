@@ -405,7 +405,7 @@ Depends a lot of times, John, on the ground beneath you. Thank you very much for
 Yes, I don't know whether they've got power enough to look at the website, but as you know, for some time Holly's had a whole thing up there on emergency preparedness for particular things like earthquake. Some very good practical suggestions there. We don't have time to say over the air, but like you know, what kind of stuff you need to put together.
 
 [00:39:50] Art Bell:  
-All right, we've got a link to Stan's website. Stan, we've got to go. Thank you so very, very much on short notice for coming on the program.
+All right, well, we've got a link to Stan's website. Stan, we've got to go. Thank you so very, very much on short notice for coming on the program.
 
 [00:39:58] Stan Deyo:  
 Not a problem. Good talking to you again, Art. Take care.
@@ -657,7 +657,7 @@ Well, there was a professor, a colleague of mine at the University of Washington
 Well, I am told that those who circle our Earth in the International Space Station or any other low orbiting mechanism look down on the Earth and see these terrible, horrible fires, you know, in the world's forests, and they're just scared to death when they look down and see that. If we lose the rainforests or largely lose the rainforests, are we on the way to that ELE eventually you're talking about, or what?
 
 [01:07:42] Peter Ward:  
-If we remove all the forests and don't replace them with vegetation, yes. As you know now, so much of the rainforest is turned into grassland for hamburgers. Oh, I mean beef. This happens in Central America and in the Amazon. And if you're in the Philippines, I worked there too, and I got to see an awful lot of Philippine vegetation disappear and get replaced by some cropland. But you know as well as I, erosion removes an awful lot of that. And what's the estimate on Earth that we've lost 25% of the world's soil in the last 50 years or so?
+If we remove all the forests and don't replace them with vegetation, yes. As you know now, so much of the rainforest is turned into grassland for hamburgers. Oh, I mean beef. This happens in Central America and in the Amazon. And if you're in the Philippines, I work there too, and I got to see an awful lot of Philippine vegetation disappear and get replaced by some cropland. But you know as well as I, erosion removes an awful lot of that. And what's the estimate on Earth that we've lost 25% of the world's soil in the last 50 years or so?
 
 [01:08:13] Art Bell:  
 I think that's right. Yes.
