@@ -715,10 +715,7 @@ Yeah, they're well. There's three, and they're lengthwise. Now I'm getting three
 Just an officer just sent me a message here. He says.
 
 [00:40:17] Jack Bushong (recording):  
-About maybe they're separated by about 50 kilometers. Yeah, and they're very strong returns. I'm getting a real. They're spiky, so there's something pretty solid. Not a precipitation or anything, especially up at that height.
-
-[00:40:41] Unknown Speaker 4 (recording):  
-Yeah, an officer in solid.
+About maybe they're separated by about 50 kilometers. Yeah, and they're very strong returns. I'm getting a real. They're spiky, so there's something pretty solid.
 
 [00:40:42] Jack Bushong (recording):  
 No precipitation or anything, especially up at that height.
