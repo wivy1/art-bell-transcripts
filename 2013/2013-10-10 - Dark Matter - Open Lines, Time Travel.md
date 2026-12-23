@@ -619,7 +619,7 @@ You're very welcome, and take care. There's going to be a lot of that, and a lot
 Dark Matter, and you're on the air. Hello.
 
 [00:48:16] Caller 14 (Andy):  
-Hi, that's Infinite Roswells and 51s to you from the Vaguely Lovable at BellGab.
+Hi, Art. Infinite Roswells and 51s to you from the Vaguely Lovable at BellGab.
 
 [00:48:22] Art Bell:  
 Vaguely lovable, yes.
