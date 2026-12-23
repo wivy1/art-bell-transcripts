@@ -152,7 +152,7 @@ The meter can be set for different types of things, from electromagnetic to simp
 Okay. Okay.
 
 [00:35:16] Dale Kaczmarek:  
-And this device has safeguards built in, so that whatever reading you're getting is, for the most part, not caused by power surges in the house, electrical wiring. There, in other words, there are filters and safeguards built in for this. But whatever reading you get, you then have to sort of analyze it as you're getting it to find out if there is another possible explanation for it. We've used this with great success in investigating sites because not only will it pick up electromagnetic disturbances. If you set this on simply the electrical setting and leave it in a room, it'll react to any motion or any movement in that room, which then can would then give an audible and a visual signal on the device. We often use that along with voice-activated tape record at the same time. In other words, when that there would be a movement in the room, it would then kick on the tape recorder, and the tape recorder would begin to record the sounds of what's going on in that particular room.
+And this device has safeguards built in, so that whatever reading you're getting is, for the most part, not caused by power surges in the house, electrical wiring. There, in other words, there are filters and safeguards built in for this. But whatever reading you get, you then have to sort of analyze it as you're getting it to find out if there is another possible explanation for it. We've used this with great success in investigating sites because not only will it pick up electromagnetic disturbances. If you set this on simply the electrical setting and leave it in a room, it'll react to any motion or any movement in that room, which then can would then give an audible and a visual signal on the device. We often use that along with voice-activated tape recorders at the same time. In other words, when that there would be a movement in the room, it would then kick on the tape recorder, and the tape recorder would begin to record the sounds of what's going on in that particular room.
 
 [00:36:22] Art Bell:  
 All right. One at a time. The electromagnetic deviation that you look for, that makes absolute sense to me, and I understand that. The movement sensor. Now, a movement sensor, for example, I have them all around my home, and when people are within, you know, 100 yards or 50 yards or whatever, they sense movement or heat of the body and automatically turn on floods. Is it the same kind of thing?
@@ -329,7 +329,7 @@ Oh yes, for quite a number of years. Most often, what we seem to encounter in ou
 Absolutely, I know a person who does it.
 
 [00:56:05] Dale Kaczmarek:  
-That's pretty much the same thing as having a ghost basically attached itself to a personal heirloom, an antique, or even, for instance, a whole you know?
+That's pretty much the same thing as having a ghost basically attached itself to a personal heirloom, an antique, or even, for instance, a whole house.
 
 [00:56:15] Art Bell:  
 Do you know Dannion Brinkley? Or know of him?
@@ -362,7 +362,7 @@ That strong.
 That strong. This home was only a few years old at the time. It was a brand new home in a brand new subdivision. They tried every possible natural way to find out what was going on, including calling in Commonwealth Edison, the electric company. They called in the gas company. They called in the builders. They called in people from all different areas to try to figure out what was going on. See if there were power surges, subterranean gas that might have been causing this problem. Everything was negative. It was checking out to be perfectly normal.
 
 [01:01:50] Art Bell:  
-All right, we are at the bottom there, and we'll pick this up as we come back. Well, the web page revived itself, so you can go up there and take a look at that photograph now. It is back. I was about a half hour there. I just couldn't get in. Probably net traffic. It's `www.artbell.com`, and it's the studio cam shot you're going to want to look at. Any analysis, opinion is welcome. I'm Art Bell, and this is Coast to Coast AM.
+All right, we are at the bottom of the hour, and we'll pick this up as we come back. Well, the web page revived itself, so you can go up there and take a look at that photograph now. It is back. I was about a half hour there. I just couldn't get in. Probably net traffic. It's `www.artbell.com`, and it's the studio cam shot you're going to want to look at. Any analysis, opinion is welcome. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:02:59] Ross Mitchell (recording):  
 New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
@@ -404,7 +404,7 @@ Room, a full room that would, or even go to a room where there are frequent mani
 It surely would answer a lot of questions that we've had about spirits from all along. Number one, do they really exist? Which I do believe they do, and being able to get one again, you have to know the frequency of this operation. What frequency that they're working on? It's a lot of unanswered questions, but I think it's worth the scientific experimentation.
 
 [01:08:31] Art Bell:  
-You worked in graveyards. Do spirits remain near their deteriorating physical bodies? That's a horrid little thought.
+You worked in graveyards. Do spirits remain near their deteriorating physical bodies? That's a hard little thought.
 
 [01:08:40] Dale Kaczmarek:  
 Usually not, and that's what I often tell people that if I give them a scenario like if you died and came back as a ghost, where would you want to hang out?
