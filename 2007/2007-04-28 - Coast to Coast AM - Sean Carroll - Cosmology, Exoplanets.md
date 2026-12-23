@@ -343,7 +343,7 @@ Yeah, I think you're right about that. But I'm just maybe we'd get lucky, and on
 The well, so do I. The answer is that I do, in a way, agree with Seth. In other words, as various observatories were called upon to confirm the finding or the signal, that eventually word would leak out. But I think that for a while, for a period of time, particularly depending on where the signal came from, how close it was deemed to be. In other words, if it was 20 light years away, well, they might tell us. If the signal appeared to be a lot closer, my opinion is it would be a matter of national, if not world, security, and it might be some time before we'd hear about it. West of the Rockies, you're on the air, hi.
 
 [00:35:30] Caller 7:  
-Well, hey, Art, that's not a bootlicker. I just wanted to say hi to you, and I had a great guest idea.
+Well, hey, Art, this is not a bootlicker. I just wanted to say hi to you, and I had a great guest idea.
 
 [00:35:36] Art Bell:  
 Okay,
@@ -1239,7 +1239,7 @@ I'm just a mortal, and I'm trying to follow the Big Bang situation with your exp
 Yeah, the moment itself, t equals zero, as a mathematician would say, the beginning of time is not something we claim to understand. The name, the Big Bang, was coined by Sir Fred Hoyle, an astrophysicist in the 1950s, who didn't believe in the Big Bang. He was basically making fun of it because it's kind of a silly name, the Big Bang. You should be able to be a little bit more dignified when you come up with your best theory about the origin of the universe. So we're working on that. It's we. There are things we know about it. It's not that we don't know anything. We know that it was not an explosion, as in some bomb was sitting there ticking in a pre-existing space time. But we don't know whether or not there was some space and time before the Big Bang. We don't know whether we're a baby universe or a unique universe. Do we have other brother and sister universes elsewhere out there? We don't know what the far future will hold either. So we're doing our best. We're speculating at the edges of what we currently understand, and we're very interested in new data, new observations that are coming in. So I'm optimistic about understanding the Big Bang, but I'm happy to admit that we're not there yet.
 
 [02:17:29] Art Bell:  
-Doctor. In working backwards, it's not possible then to roughly determine a point of origin?
+Doctor. In working backwards, is it not possible then to roughly determine a point of origin?
 
 [02:17:36] Sean Carroll:  
 Well, we know when exactly our information gives out. So we know that the universe is about 14 billion years after the Big Bang, and we know what it was doing one second after the Big Bang, but we don't know what it was doing half a second after the Big Bang or a tenth of a second, etc. So in terms of time, there's a moment when we have our earliest information about, and it seems to fit the theory.

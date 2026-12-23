@@ -1064,7 +1064,7 @@ Science is moving faster than ever. Yeah, and I think you know what I look at re
 Transatlantic flight.
 
 [01:48:45] Daniel H. Wilson:  
-Exactly right. Go to the polls, things like that, and you know I'm happy to see that people are getting are being optimistic about the technology.
+Exactly right. Go to the poles, things like that, and you know I'm happy to see that people are getting are being optimistic about the technology.
 
 [01:48:52] Art Bell:  
 Well, I have a friend who is orbiting satellites privately right now, and plans eventually to have a well a space station in which we can all perhaps take a vacation one day. I mean, he's actually working on that.
