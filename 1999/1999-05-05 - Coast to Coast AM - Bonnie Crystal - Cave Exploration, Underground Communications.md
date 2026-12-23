@@ -1267,7 +1267,7 @@ It is, and it's something that has been looked at in the way of space travel and
 Do you have any sense of why that would be?
 
 [01:34:14] Bonnie Crystal:  
-I don't really know for sure. As a scientist, I can imagine that maybe it's our way of preservation of the species to be able to have a longer day, and therefore to deal with the day as being a 24-hour day. We can do the 24-hour day with more energy than we could if we were to have a 30-hour day. It's just guessing.
+I don't really know for sure. As a scientist, I can imagine that maybe it's our way of preservation of the species to be able to have a longer day, and therefore to deal with the day as being a 24-hour day. We can do the 24-hour day with more energy than we could if we were to have a 30-hour day. I'm just guessing.
 
 [01:34:46] Art Bell:  
 Boy, there is so much we don't know, and apparently so much we don't know about our own Earth. Why has there been so relatively little money spent from government agencies to NASA to whatever, to go into space, and it's not- And I love the space program. I'm certainly not against that in any way. But why hasn't there been at least something on a par with that, looking into our own Earth?
