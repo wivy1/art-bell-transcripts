@@ -253,7 +253,7 @@ Is that me, Art?
 That would be you, sir.
 
 [00:34:40] Caller 5 (JC):  
-Can I get my initials? I'm JC.
+Can I give my initials? I'm JC.
 
 [00:34:43] Art Bell:  
 Oh, oh, not the JC though.
@@ -424,7 +424,7 @@ I don't have it. I don't have one.
 Yeah, it's a pleasure to talk to you, Art.
 
 [00:38:42] Art Bell:  
-And you.
+And to you.
 
 [00:38:43] Caller 7 (Mark):  
 My mother has been listening to you and George Noory for years.
