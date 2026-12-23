@@ -235,7 +235,7 @@ Thank you.
 I'm calling to you from the great Show Me State of Missouri. It was an honor to have George Noory here for several weeks, and I wanted to tell you a story. When I was a child, hearing the story about these UFOs over in Britain, reminded me of something that I saw when I was a child. My brother, who's a couple years younger than I, and his best friend were all together, and happened to be sitting on his front porch. All at the same time, we decided to look up in the air, and we see three lights, and we're like, "Okay, well, maybe this is an airplane or something of that nature." But they were flying in the form of a triangle. Well, as soon as they got over us, they came into a straight line, and two of them on the ends switched positions. Then they formed a triangle back and zipped off across the horizon. Have you ever heard of anything like that? Any type of formation switching with UFOs?
 
 [00:37:50] Art Bell:  
-Yes, yes, of course I have. And the guest we have coming on in this next hour is going to talk exactly about that sort of thing. I've, of course, I've heard of it. We've had, my God, millions of reports of triangles, of things that have been in formation, shifted formation, morphed, done everything you can imagine. Millions of reports of UFOs, and we still can't nail it down.
+Yes, yes, of course I have. And the guest we have coming on in this next hour is going to talk exactly about that sort of thing. I've, of course, I've heard of it. We've had, my God, millions of reports of triangles, of things that have been in formation, shifted formation, morphed, done everything you can imagine. Millions of reports of UFOs, and we still -
 
 [00:38:13] Caller 7:  
 Yes, yes.
