@@ -620,7 +620,7 @@ Yes, I am.
 Well, I'm Millennium Master. Glad.
 
 [00:44:26] Michael Theroux:  
-Well, I put up the website for him, and you know, we put up a number of things on that website that he wanted me to put up. There's several things that I didn't put up there because I didn't feel they were appropriate, but in any case, after his show with you, I believe that was December 30th. Many people started to wonder, well, what's up with this guy?
+Well, I put up the website for him, and you know, we put up a number of things on that website that he wanted me to put up there. There's several things that I didn't put up there because I didn't feel they were appropriate, but in any case, after his show with you, I believe that was December 30th. Many people started to wonder, well, what's up with this guy?
 
 [00:44:51] Art Bell:  
 Any idea, out of curiosity, Michael, why it took my program for people to start to wonder? In other words, my understanding is that Mr. Stephens was out doing other programs and pretty active on the internet and other radio shows for like eighty days. Eighty days-that's a long time.
@@ -689,7 +689,7 @@ Huh. All right. How much do you know? First of all, is it in- prop- Is it not pr
 Well, yeah, you know, plants are very interesting in that respect. When you use the term consciousness, you know, there's a lot more involved than just simple reactions on a chart recorder. When you hook, you know, for instance, when you go through the experiment and you hook the plant up to the electronics and look at what's happening with the plant on the chart recorder, there's a lot of electrical explanations for that. But when you give the plant a certain stimulus or you give a plant some kind of emotion or something like that and see the reactions that it has at certain times, I mean, what else can you say is going on with that plant? I mean, we did about a four-year study with basically what we were doing was recreating Cleve Backster's original experiments from the 60s, and you know what he did was he was a polygraph specialist and he had you know at one point decided well what if I hook a plant up to my polygraph and see what happens and then he went on from there. Well, we recreated a lot of those experiments to see you know if there was anything to it and
 
 [00:52:46] Art Bell:  
-And you found what?
+And you found a lot.
 
 [00:52:48] Michael Theroux:  
 Well, we were just amazed at the reactions that plants had. Now, interest-it's interesting about plants. Plants react like humans do, and this is something you know a lot of scientists or botanists will say. Well, the plant is just reacting to its environment; it's not reacting to the stimulus of the person or you know watering the plant or doing things like that.
@@ -1960,7 +1960,7 @@ Cotati's out in California.
 Okay.
 
 [02:37:28] Caller 11 (Hal):  
-But I got two things, you know, Michael. We'll talk about etheric physics in a moment, Mr. Bell. I wanted to thank you for not only protecting the Wales and Sussex, but also the Isle of Man, because we're all islands on this planet, and your entertainment broadcasts bring us more together as humans.
+But I've got two things, you know, Michael. We'll talk about etheric physics in a moment, Mr. Bell. I wanted to thank you for not only protecting the Wales and Sussex, but also the Isle of Man, because we're all islands on this planet, and your entertainment broadcasts bring us more together as humans.
 
 [02:37:56] Art Bell:  
 Well, you're welcome.
@@ -2374,7 +2374,7 @@ Okay, thank you. I'm not a scholar, so I'm not going to bring any wonderful info
 Sure.
 
 [03:04:31] Caller 15 (Diana):  
-Okay, Mr. Theroux, I thoroughly enjoyed the way you presented all information on all the subjects that you talked about tonight. Could you spell your last name, and do you have anything in publication that one could get a hold of to read? And then my second question, if you
+Okay, Mr. Theroux, I thoroughly enjoyed the way you've presented all information on all the subjects that you talked about tonight. Could you spell your last name, and do you have anything in publication that one could get a hold of to read? And then my second question, if you
 
 [03:04:45] Art Bell:  
 Oh wait wait one at a time.
