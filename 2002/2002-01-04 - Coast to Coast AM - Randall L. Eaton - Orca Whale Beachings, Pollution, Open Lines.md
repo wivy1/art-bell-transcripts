@@ -489,7 +489,7 @@ Art.
 Yes.
 
 [00:59:02] Caller 4:  
-Hi. I just heard you ask the question. That wasn't exactly the reason that I called.
+Hi. I just heard you ask the question, but that wasn't exactly the reason that I called.
 
 [00:59:09] Art Bell:  
 However, you have an answer.
@@ -600,7 +600,7 @@ Fully formed as we would see an old man with a beard in front of us?
 Not quite fully formed. Most of the detail I could see was in his face, but then again, it was nighttime and I was laying in my bed.
 
 [01:03:00] Art Bell:  
-Right. So, Barry, in the interest of time, the other you saw.
+Right. So, okay, in the interest of time, the other you saw.
 
 [01:03:05] Caller 4:  
 Sometimes I see shapes of, you know, they're slightly blurry, kind of like an outline. And the reason that I called is that this past year of my life, it's become more and more common. And I noticed that it depends on the geographic region, the country that I'm in, where I see more or where I see less. And I have a friend who fully believes in all this. He believes in remote viewing and etc. etc. And one time I was at his house. Actually, he is the father of one of my best friends, and I hadn't seen this guy in a long time. I was at his house visiting my best buddy who was in town, and the subject of ghosts came up. And I told him, well, you know, it's funny you mention this. I've seen some things lately that have given me pause. And he said, well, why don't you do me a favor and go into this certain room in my house and tell me what you feel and tell me what you see. And this is completely unprompted. And I saw something that scared me and felt made me feel very well, made me feel very strange.
@@ -856,7 +856,7 @@ Well, yeah, I guess from the devil's point of view, you know, he's a car salesma
 Well, people are content. They're content with what they have. They feel that there's no need for anything else in their life, and so if they're content, they're not going to look for anything else, and that's it.
 
 [01:23:52] Art Bell:  
-All right. Thank you. Have you ever dealt with a car salesperson? In a way, it's, you know, it's kind of like they're trying to make a deal for your soul, right? Is that right? I mean, they take you into the showroom, they you look at the car and you go, and they what do they do? They say things like, "Well, I see you in this car. I mean, this car is you have a seat, sir. You feel the leather. Do you feel the appointments? Do you see that wonderful screen there that will guide you electronically through every turn? You'll never have to ask directions again, sir. Sit there, get the feel of the machine. Can you feel the machine around you? You feel the power. It's just like the devil. He's right. East of the Rockies, you're on the air. Hello.
+All right. All right. Thank you. Have you ever dealt with a car salesperson? In a way, it's, you know, it's kind of like they're trying to make a deal for your soul, right? Is that right? I mean, they take you into the showroom, they you look at the car and you go, and they what do they do? They say things like, "Well, I see you in this car. I mean, this car is you have a seat, sir. You feel the leather. Do you feel the appointments? Do you see that wonderful screen there that will guide you electronically through every turn? You'll never have to ask directions again, sir. Sit there, get the feel of the machine. Can you feel the machine around you? You feel the power. It's just like the devil. He's right. East of the Rockies, you're on the air. Hello.
 
 [01:24:54] Caller 9 (Jay):  
 Hi, Art.
@@ -1111,7 +1111,7 @@ Yes. Yes. Would like to have a comment? Is this Art?
 It is. Yes. Turn your radio off. Yes. Yes. Extinguish it in totality. All right.
 
 [01:36:35] Caller 13:  
-Okay. If I may, I'd like to read a statement I am prepared.
+Okay. If I may, I'd like to read a statement I have prepared.
 
 [01:36:43] Art Bell:  
 No, I don't let people read prepared statements.
@@ -1387,7 +1387,7 @@ All right. Well, I think if I was the devil, I would certainly, like other calle
 Well, let's come right out and ask it, sir. Do you think? Obviously, you also think the devil is doing a very good job right now. In fact, would you go so far as to say that in the fight between God and the devil for the souls of mankind, the devil is in the lead right now, and we're in the fourth quarter?
 
 [01:49:10] Caller 19 (Darren):  
-I don't. I'm not some sir. He's he may be in the lead, but he's losing his lead. And I think there's especially since September 11th, you really feel the momentum of the game changing. Oh yeah, yeah, certainly.
+I don't. I'm not so sure. He's he may be in the lead, but he's losing his lead. And I think there's especially since September 11th, you really feel the momentum of the game changing. Oh yeah, yeah, certainly.
 
 [01:49:27] Art Bell:  
 Well, that's definitely the half full glass of water point of view, but September 11th in time was not very very long ago, was it? But I think the discussion goes far beyond what happened September 11th. Evil as that was, it's more about sort of a general who's winning, who's losing kind of deal. And I think that you might imagine it, you know, if you don't mind football analogies, as the fourth quarter, and maybe even in overtime, for all we know, and one team is driving down the field toward a field goal. And believe me, it's guys in red. East of the Rockies, you're on the air. Hello.
@@ -1873,7 +1873,7 @@ I mean, I've always had cats. I love cats, and but oh. His name is Shamu, and he
 Why would you name a cat with a whale's name?
 
 [02:12:51] Caller 29:  
-Because his coloring, you know, he's got the classic black and white combination, and then this cute spot on his nose. And my husband hates me, even though it was originally his cat.
+Because his coloring, you know, he's got the classic black and white combination, and then this cute spot on his nose. And my husband hates him, even though it was originally his cat.
 
 [02:13:04] Art Bell:  
 I see.
@@ -2296,7 +2296,7 @@ I just watch CNN.
 That's a major possibility.
 
 [02:32:04] Art Bell:  
-I appreciate your call. Okay, thank you very much. Take care. Gonna get in trouble. First time caller line. You're on the air. Hello.
+I appreciate your call, sir. Okay, thank you very much. Take care. Gonna get in trouble. First time caller line. You're on the air. Hello.
 
 [02:32:13] Caller 39:  
 Yes. If I was the devil, I would be a writer.
@@ -2371,7 +2371,7 @@ Yeah.
 All right. Well, reach over there and give me a good blast on the horn.
 
 [02:34:11] Caller 39:  
-Well, I'm parked right now. I can't do it.
+Well, I'm parked right now, and I can't do it.
 
 [02:34:14] Art Bell:  
 I know. You'd wake the others up. All right. Well, thank you. From the high desert, I'm Art Bell. Ha ha ha ha ha

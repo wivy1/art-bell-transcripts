@@ -959,7 +959,7 @@ Yeah.
 All right. Well, go over there and then blow that up. And when you finally get it blown up to proper size, let me know what you think. This is one weird picture, boy. Right. I love weird radio, and we do weird radio here. There's no question about that. We do weird radio.
 
 [00:50:24] Alex Heard:  
-That's pretty nifty. It just came up.
+Well, that's pretty nifty. It just came up.
 
 [00:50:26] Art Bell:  
 Can you see the whole thing?
@@ -1079,7 +1079,7 @@ She's a nice person, and he talked about Sun Bear, who has since passed away.
 Yes.
 
 [00:53:28] Alex Heard:  
-And he just described the basic idea of it-that the for people, I mean, do you think all your listeners know what it is or Earth changes?
+And he just described the basic idea of it-that the for people who, I mean, do you think all your listeners know what it is or Earth changes?
 
 [00:53:39] Art Bell:  
 Well, you're welcome to fill them in. Let me tell my audience just quickly. Tomorrow night, I'm going to have Paul McGuire on, and he is very much into biblical prophecy. Now, is this timely or what? And guess what? Earth changes. Okay. Tomorrow night.
@@ -1223,7 +1223,7 @@ And the picture was taken on Denton Road, which is very notorious around here fo
 Yes.
 
 [01:01:56] Caller 1 (Jeff Burden):  
-And we're all just goofing around late one night, and we're like, "Hey, so we get our pictures taken by the sign on Denton Road." So we're just you know, grabbing a lot of pictures, no big deal. And about I guess a week later, maybe two weeks later, we got the film developed, and oh my.
+And we were all just goofing around late one night, and we're like, "Hey, so we get our pictures taken by the sign on Denton Road." So we're just you know, grabbing a lot of pictures, no big deal. And about I guess a week later, maybe two weeks later, we got the film developed, and oh my.
 
 [01:02:15] Art Bell:  
 Now that
@@ -1238,7 +1238,7 @@ Is it? This is a young lady in the photograph, isn't it?
 Yes, it's one of my sister's best friends.
 
 [01:02:22] Art Bell:  
-One of your sister's best friends.
+It's one of your sister's best friends.
 
 [01:02:23] Caller 1 (Jeff Burden):  
 It's Carrie, yes.
@@ -3281,7 +3281,7 @@ Yeah, and that's actually part of the question I was going to talk to Alex about
 Oh, you should. I tell everybody that,
 
 [02:31:58] Caller 12:  
-And very interesting stuff, and it's nice to hear that. But my question, Alex, is you know I deal with this stuff at the Y2K stuff every day for my customers, and I'm just like you said a few minutes ago. I'm kind of up in the air about it too, and still learning. But my biggest concern is more so the panic that's going to be caused by the people than the actual technology failures. And I was trying to find out if you looked into that at all and what your feeling is on that.
+And it's very interesting stuff, and it's nice to hear that. But my question, Alex, is you know I deal with this stuff at the Y2K stuff every day for my customers, and I'm just like you said a few minutes ago. I'm kind of up in the air about it too, and still learning. But my biggest concern is more so the panic that's going to be caused by the people than the actual technology failures. And I was trying to find out if you looked into that at all and what your feeling is on that.
 
 [02:32:25] Art Bell:  
 Oh, good, good, good, good, good question, Alex. CNN ran a little stat the other day. You know, one of their little factoids that said that 47% of the American people are concerned enough that they will draw extra cash out of the bank for Y2K. 47%. Now, if 47% really did do that, I'm not sure the banks would have enough cash.
