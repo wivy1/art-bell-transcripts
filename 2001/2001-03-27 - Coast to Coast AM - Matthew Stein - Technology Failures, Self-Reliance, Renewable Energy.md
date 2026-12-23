@@ -1685,7 +1685,7 @@ So turn your radio off and let me guess that you're calling from New York or New
 Philadelphia.
 
 [02:15:03] Art Bell:  
-Philadelphia. Close.
+Philadelphia. Well, close.
 
 [02:15:05] Caller 11:  
 Pennsylvania.
