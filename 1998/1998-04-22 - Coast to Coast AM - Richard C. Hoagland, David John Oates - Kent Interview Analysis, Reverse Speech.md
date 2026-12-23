@@ -914,7 +914,7 @@ As they were being downlinked to Earth at around noon, Clinton and Goldin and a 
 I recall.
 
 [01:02:59] Richard C. Hoagland:  
-Now I have given David that tape.
+Now I have given that tape.
 
 [01:03:00] David John Oates:  
 I will have those reversals ready for our presentation, San Diego, on Saturday night.
