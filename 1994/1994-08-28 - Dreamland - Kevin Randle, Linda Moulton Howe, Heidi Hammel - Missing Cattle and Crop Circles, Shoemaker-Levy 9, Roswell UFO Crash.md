@@ -1403,7 +1403,7 @@ I'm in Salt Lake City.
 [01:44:48] Art Bell:  
 Okay. KCNR. Okay, KCNR. Yes, sir.
 
-[01:44:52] Caller 19:  
+[01:44:49] Caller 19:  
 Did you know that the 800 telephone system only gives you so many rings, and that doesn't?
 
 [01:44:53] Art Bell:  
