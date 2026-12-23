@@ -50,7 +50,7 @@ Well, you know, you have to come from based on experiences, don't you? I mean, t
 And they're afraid of it.
 
 [00:05:03] James Van Praagh:  
-And they're afraid of it's based on fear. You know, I always tell people it's so hard for them to believe that I can do this, but yet we have cell phones, we have radios. What are we doing here? We have televisions. How do we don't see the waves in the air, do we? But yet we receive these images, or we hear these things, and yet they're signals. It's electronically done. It's proven. It's energy.
+And they're afraid of it. It's based on fear. You know, I always tell people it's so hard for them to believe that I can do this, but yet we have cell phones, we have radios. What are we doing here? We have televisions. How do we don't see the waves in the air, do we? But yet we receive these images, or we hear these things, and yet they're signals. It's electronically done. It's proven. It's energy.
 
 [00:05:21] Art Bell:  
 Oh, listen! I frequently said, James, if you could see microwave energy, if you could see radio and television energy, if you could see all the RF in the air, if it were colored and you could actually see it, they'd begin to pass laws against it.
@@ -1436,7 +1436,7 @@ So there really are angels.
 There are angels, but angels not with wings. Angels are your family that passed over. Angels are teachers that you knew, known before in lifetimes. Those are angels or guides. I always say angels are guides, the same thing.
 
 [01:27:30] Art Bell:  
-All right. John writes the following. Edgar Mitchell, the Apollo 14 astronaut I have interviewed many times, has said, "I see spirituality as a personal experience of divine reality. I see religion as believing in somebody else's experience of divine reality."
+All right. John writes the following. Edgar Mitchell, the Apollo 14 astronaut I have interviewed many times, has said, quote, "I see spirituality as a personal experience of divine reality. I see religion as believing in somebody else's experience of divine reality."
 
 [01:27:48] James Van Praagh:  
 I couldn't say it better myself. I totally agree. Totally, totally agree.
@@ -1619,7 +1619,7 @@ Exactly, because what you put out there, you know, you know, you'll put out into
 Have you, as a psychic, as a medium, spiritual medium, have you ever had a glimpse yourself into the apparent future of the globe, of the world, where we're headed?
 
 [01:34:11] James Van Praagh:  
-I think you know it goes into free will. Okay, I think that again, the majority of the consciousness of the people of the earth, it makes a big deal, makes a big difference. I think there are a lot of people out there, or a lot of negative people, negative energy. I also believe there are a lot of loving individuals out there, and I do believe that light. Those going home, light workers or healers or whatever you want to call them, were born or are born a certain generation, certain times to almost balance out the negativity, negative forces.
+I think you know it goes into free will. Okay, I think that again, the majority of the consciousness of the people of the earth, it makes a big deal, it makes a big difference. I think there are a lot of people out there, or a lot of negative people, negative energy. I also believe there are a lot of loving individuals out there, and I do believe that light. Those going home, light workers or healers or whatever you want to call them, were born or are born a certain generation, certain times to almost balance out the negativity, negative forces.
 
 [01:34:48] Art Bell:  
 Let me give you a good specific example. Right now, the whole world is talking about biological warfare-the little germs that could eventually take us all out. Now we're concentrating so heavily on it, and we're literally expecting it. The expectation is we are going to be attacked by biological weapons. Is that going to bring about that reality if we don't stop thinking so hard about it?
@@ -2066,7 +2066,7 @@ More enlightened,
 And one who is thick as a brick spiritually now might simply be in an early stage.
 
 [01:54:44] James Van Praagh:  
-Mm-hmm. Sure. And what helps you to progress? Experience, experiences are the great teachers, aren't they? This is how we learn our lessons, and that's how we become enlightened, evolved. You see, and we're all at different levels of that, and we're thrown down here in this world so we can learn different methods and lessons with other people on different levels. When you pass over, you're on a level which you've created, and you're with other souls of like minds who are on the same exact level as you. But down here, it's a mishmash of all different types of people.
+Mm-hmm. Sure. And what helps you to progress? Experience. Experiences. Experiences are the great teachers, aren't they? This is how we learn our lessons, and that's how we become enlightened, evolved. You see, and we're all at different levels of that, and we're thrown down here in this world so we can learn different methods and lessons with other people on different levels. When you pass over, you're on a level which you've created, and you're with other souls of like minds who are on the same exact level as you. But down here, it's a mishmash of all different types of people.
 
 [01:55:18] Art Bell:  
 Makes sense. First time caller line, you're on the air with James Van Praagh. Hello.
