@@ -1460,7 +1460,7 @@ Okay, my issue is, Stan. I'm reading the Jim Marrs book, Alien Agenda, and I wou
 All right. Did you read Alien Agenda?
 
 [02:17:59] Stanton Friedman:  
-I didn't get through it all. I got so disgusted. I said, if I read twenty books, I can do a book. You seem to do very little original research into blind. Totally wrong and false and so forth. So it's got a lot of information in it. Some of it is legitimate. It comes from other places. Some good, some bad. But it isn't the I forget what the fancy phrase was on the cover of the book. But it isn't the end. I was disappointed. I expect some original research if he's going to write a book, not just compilation of others' work. You know, I'm sure it sold well. It's a good looking book.
+I didn't get through it all. I got so disgusted. I said, if I read twenty books, I can do a book. He seemed to do very little original research into blind. Totally wrong and false and so forth. So it's got a lot of information in it. Some of it is legitimate. It comes from other places. Some good, some bad. But it isn't the I forget what the fancy phrase was on the cover of the book. But it isn't the end. I was disappointed. I expect some original research if he's going to write a book, not just compilation of others' work. You know, I'm sure it sold well. It's a good looking book.
 
 [02:18:36] Art Bell:  
 Your take on remote viewing?
