@@ -212,7 +212,7 @@ Two miles.
 And that's where it's 300 feet thick. And that part doesn't really melt away seasonally. But where we're at is traditionally the point where the water comes to, which is why all of the early explorers chose this spot to embark. The seasonal ice will get to be about six to eight feet thick, I'm told. And believe it or not, they this past summer landed a fully loaded C-5 on that ice.
 
 [00:14:47] Art Bell:  
-Oh my goodness! Six feet, six feet of ice. How far out does the ice freeze from the shore eventually, or in the dead of winter? How far out does it go?
+On that ice? Oh my goodness! Six feet, six feet of ice. How far out does the ice freeze from the shore eventually, or in the dead of winter? How far out does it go?
 
 [00:15:00] Mike:  
 Well, I'm not sure if you're aware, but McMurdo is actually on Ross Island, which is an island just off the coast. I can see the continent of Antarctica from this same window I'm looking at right now. It's just across the water, but it will freeze solid between the island and the continent, and the seasonal ice will go for hundreds of miles. It will break up each year.
@@ -2264,10 +2264,10 @@ No, I just wanted to tell you that here I was trying to go to sleep by you. Now 
 Ah, that's nice. Thank you, dear.
 
 [02:45:08] Caller 7:  
-You're welcome.
+You're welcome. Bye-bye.
 
 [02:45:08] Art Bell:  
-Bye-bye. See you later. That's one of the sadder experiences of my life that I don't care to repeat. And he gave us a whole. But we have it stored in a bottle. You have stored in a bottle. This cayenne stuff is so strong that you dare not even get a little bit of it on your hand or nose or God help you, your eye or anything like that. I mean, this is dangerous stuff. Really dangerous stuff. And when you do use it in chili. You use like a lot of chili and about a half a teaspoon of this stuff, and even then, you're risking internal Armageddon. The Wildcard line, you're on the air. Hello.
+See you later. That's one of the sadder experiences of my life that I don't care to repeat. And he gave us a whole. But we have it stored in a bottle. You have stored in a bottle. This cayenne stuff is so strong that you dare not even get a little bit of it on your hand or nose or God help you, your eye or anything like that. I mean, this is dangerous stuff. Really dangerous stuff. And when you do use it in chili. You use like a lot of chili and about a half a teaspoon of this stuff, and even then, you're risking internal Armageddon. The Wildcard line, you're on the air. Hello.
 
 [02:45:52] Caller 8:  
 Hey, Art.
