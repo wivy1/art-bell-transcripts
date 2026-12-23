@@ -2970,10 +2970,10 @@ I hope so. I really do. Because
 I guess I got to find out more about it and talk to them. Because if that song got re-released today, oh man, it would be a hit.
 
 [03:24:40] Caller 17:  
-Yeah, and when you played, you know how it actually begins with the piano and everything like that. Man, that thing rocks. I tell you. Well,
+Yeah, and when you played, you know how it actually begins with the piano and everything like that. Man, that thing rocks. I tell you.
 
 [03:24:47] Art Bell:  
-How about the way it starts?
+Well, how about the way it starts?
 
 [03:24:49] Caller 17:  
 I mean. Oh, I love that. That's what I'm talking about-the way you play it. You know. I
