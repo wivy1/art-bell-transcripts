@@ -68,7 +68,7 @@ Well, it didn't the first time around, but the second time around, we did it aga
 Right.
 
 [00:05:01] Joe Rogan:  
-And then I was worried because there were some episodes that we did where they really kept upping the ante further and further, and there was a few accidents where nobody got hurt, not nothing serious, but it was like, wow, this is more risky than we ever did before, and I always felt like we got lucky the first time around. Especially, there was a few stunts like they had a ride bulls, and I'm like, that is just a risk. You're just rolling the dice.
+And then I was worried because there were some episodes that we did where they really kept upping the ante further and further, and there was a few accidents where nobody got hurt, not nothing serious, but it was like, wow, this is more risky than we ever did before, and I always felt like we got lucky the first time around. Especially, there was a few stunts like they had to ride bulls, and I'm like, that is just a risk. You're just rolling the dice.
 
 [00:05:27] Art Bell:  
 Oh yeah,
@@ -626,7 +626,7 @@ Yeah, yeah. But so
 They kept touring.
 
 [00:41:40] Caller 3:  
-Yeah, because if you think about Joe, if you go back to discography, there's they there's the other two guys sung a lot too, just as much as Jerry.
+Yeah, because if you think about Joe, if you go back to the discography, there's they there's the other two guys sung a lot too, just as much as Jerry.
 
 But the real point that I wanted to make tonight to really open your mind up a little bit more, you know, talking about the UFO community and stuff like that is, you know, I believe that mind altering substances is a gateway, you know, for us not to only be able to see interdimensional beings and extraterrestrials, but to communicate. But those substances are strong tools used in mind control and ritual abuse. And I'll take my comments off the air. Thank you guys. It's an honor to be talking out together.
 
