@@ -253,7 +253,7 @@ Well, you know, this is just extraordinary. This night marks a real watershed, I
 Yeah.
 
 [00:19:30] Richard C. Hoagland:  
-There will be more, Art. A model is only as good as its predictions. So let me make a prediction tonight. I keep coming back to that weird dream I had, which really, you know, stuck in my mind. If this is part of the official disclosure, I mean, what better way for NASA to get out from under this forty years of deception than to put out a whole bunch of photographs, tens of thousands, and have someone like Arthur find things in the public literature.
+There will be more, Art. A model is only as good as its prediction. So let me make a prediction tonight. I keep coming back to that weird dream I had, which really, you know, stuck in my mind. If this is part of the official disclosure, I mean, what better way for NASA to get out from under this forty years of deception than to put out a whole bunch of photographs, tens of thousands, and have someone like Arthur find things in the public literature.
 
 [00:20:01] Art Bell:  
 Absolutely.
@@ -763,7 +763,7 @@ Yes,
 They wanted me to do *Crossfire* to represent the reasons for going to Mars. They didn't call NASA. They didn't call somebody from the White House. They called Dick Hoagland, and Hoagland at that moment happened to be in the middle of Yosemite, about as far away from a television studio as you can possibly get. So I couldn't do the show. But the president wanted to initiate a Moon-Mars program and to, within, you know, 10, 15 years, get to Mars.
 
 [00:42:41] Art Bell:  
-If all our boosters are toast, our big boosters, the Saturns-they're all toast and rusted down.
+But all our boosters are toast, our big boosters, the Saturns-they're all toast and rusted down.
 
 [00:42:46] Richard C. Hoagland:  
 Oh, everything is toast. Well, but see, you would do it in stages. You would basically stage it in orbit. You would put up a ship like the shuttle is putting, you know, the space station in place.
@@ -793,7 +793,7 @@ So we could do it. We could do it.
 So we, no, it's only money. It's only money.
 
 [00:43:55] Art Bell:  
-Well, that's only money. How much money do you imagine? Just guess.
+Well, it's only money. How much money do you imagine? Just guess.
 
 [00:43:58] Richard C. Hoagland:  
 Well, given that we have the surpluses we're projecting, and given we have a trillion contingency, the NASA number ten years ago was $500 billion, half a trillion,
