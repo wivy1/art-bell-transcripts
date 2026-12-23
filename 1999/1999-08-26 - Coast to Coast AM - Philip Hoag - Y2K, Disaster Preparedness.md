@@ -33,7 +33,7 @@ Well, I see. I'll take the opposite tack here a little bit. I think most of the 
 Well, I would tend to agree that there is a general tendency among the American public to be wrapped up in what I would call delusion and illusion. I think that we're a Hollywood society, and our illusions about the invulnerability of our lifestyle relate to what we see on the movie screen. You know, the good guys always win. You know, the bad guys, the U.S. always kicks butt on the bad guys.
 
 [00:04:19] Art Bell:  
-Oh yeah, I remember. You know, the movie Independence Day was a prime example of it. If you watch the first half of that movie, there's no way in hell Earth could have won. I mean, they were going to wipe us out absolutely, and we had sort of a heroic, wonderful ending to it that, in real life, I would not expect. Now, I'm not saying there's going to be an alien invasion, but if there, you know, the first half of that movie should have ended with the end of everything, but instead, you know, we had this fantastic ending at Area 51 and people flying up in this captured saucer to destroy the mothership. Well, in real life, it probably would not have worked out that way. The way I saw the forces arrayed and with the aliens' intent, the way it was. Did you see that movie?
+Oh yeah, I remember. You know, the movie Independence Day was a prime example of it. If you watch the first half of that movie, there's no way in hell Earth could have won. I mean, they were going to wipe us out absolutely, and we had sort of a heroic, wonderful ending to it that, in real life, I would not expect. Now, I'm not saying there's going to be an alien invasion, but if there were, you know, the first half of that movie should have ended with the end of everything, but instead, you know, we had this fantastic ending at Area 51 and people flying up in this captured saucer to destroy the mothership. Well, in real life, it probably would not have worked out that way. The way I saw the forces arrayed and with the aliens' intent, the way it was. Did you see that movie?
 
 [00:05:04] Philip Hoag:  
 Yes, I did. I thought it was really entertaining. I liked the Marine fighter pilot best of all. I think.
@@ -970,7 +970,7 @@ They can call tonight too.
 In other words, this is a number that rings right there at your house.
 
 [01:04:37] Philip Hoag:  
-That's correct. In fact, it just rang. Somebody dialed it. We also have, if the line gets busy, because I remember the last time I was on your show, the phone rang solid for three days. We have a secondary number with a call fulfillment service. If you get a busy number, you can call there and they'll get your order. And that's 1-800-326-1817. That's 1-800-326-1817.
+That's correct. In fact, it just rang. Somebody dialed it. But we also have, if the line gets busy, because I remember the last time I was on your show, the phone rang solid for three days. We have a secondary number with a call fulfillment service. If you get a busy number, you can call there and they'll get your order. And that's 1-800-326-1817. That's 1-800-326-1817.
 
 [01:05:04] Art Bell:  
 How much is your book?
@@ -1117,7 +1117,7 @@ He said that all depends on how much power goes out, how far the grid is, and ho
 Well, Philip, you want to comment on that? It goes to the question of communications.
 
 [01:09:59] Philip Hoag:  
-Well, it stands to reason. Like I do a lot of reading in major disasters with EMS and fire and whatnot, and typically the first thing that happens in a disaster is the frequencies get totally overloaded. You know, you get a plane crash, a train wreck, or something like that. The same thing is going to happen in a disaster where civilians are involved. I am familiar a little bit with the phone company backup systems. They have some kind of sophisticated batteries that they've been using for years, and they have a float charger system on them, and so I'm sure at some of their facilities they actually have backup generators. They're probably most of them run by natural gas. Some cases diesel, but the bulk of their backup systems, as I understand, are a battery system. Because I have friends that buy them now and then. That on a scheduled basis they retire these batteries and put new batteries in place. And so yes, there is a battery system. Also, I've heard say that most of your phone system is hardened against electromagnetic pulse damage, also, which is refreshing knowledge. We'll find out for sure after such an event. But yeah, there's a potential problem there. I have a whole chapter in my book on disaster communications, and I actually have a picture of the C. Crane BayGen radio, an excellent product. It's great, great Y2K item.
+Well, it stands to reason. Like I do a lot of reading in major disasters with EMS and fire and whatnot, and typically the first thing that happens in a disaster is the frequencies get totally overloaded. You know, you get a plane crash or a train wreck or something like that. The same thing is going to happen in a disaster where civilians are involved. I am familiar a little bit with the phone company backup systems. They have some kind of sophisticated batteries that they've been using for years, and they have a float charger system on them, and so I'm sure at some of their facilities they actually have backup generators. They're probably most of them run by natural gas. Some cases diesel, but the bulk of their backup systems, as I understand, are a battery system. Because I have friends that buy them now and then. That on a scheduled basis they retire these batteries and put new batteries in place. And so yes, there is a battery system. Also, I've heard say that most of your phone system is hardened against electromagnetic pulse damage, also, which is refreshing knowledge. We'll find out for sure after such an event. But yeah, there's a potential problem there. I have a whole chapter in my book on disaster communications, and I actually have a picture of the C. Crane BayGen radio, an excellent product. It's great, great Y2K item.
 
 [01:11:24] Art Bell:  
 Yeah, it is with a light. You know, it's because it gives you, you know, obviously if your phone is out, if the lights are out, what are you going to want? You're going to want to know what the hell's going on, and you're going to want to not stumble over something and break your leg.
@@ -1504,7 +1504,7 @@ And you know, one of my concerns is primarily the federal government is already 
 All right, that really is a pretty good question. In other words, if the worst case scenario manifests itself, what do you envision arising from the ashes, like the phoenix? What comes after?
 
 [01:26:56] Philip Hoag:  
-Well, the worst scenario and what comes after. I know what I would like to see. What comes after? I mean, we're looking at a situation. If we look at the worst case scenario,
+Well, the worst case scenario and what comes after. I know what I would like to see. What comes after? I mean, we're looking at a situation. If we look at the worst case scenario,
 
 [01:27:10] Art Bell:  
 Yes.
