@@ -62,7 +62,7 @@ Yes.
 Then I understand why you made reference. All right. So what happened? You say you've been through the Bermuda Triangle many times. Weird things have occurred.
 
 [00:02:09] Robert Bodell:  
-Yeah. Yeah. I've seen the compass cards start to spin. Strange hazes.
+Yeah. Yeah. I've seen the compass cards start to spin and strange hazes.
 
 [00:02:17] Art Bell:  
 That those things really happen?
@@ -321,7 +321,7 @@ But it doesn't answer the question about whether these, whether the immortal sou
 I. It's a good question.
 
 [00:20:03] Art Bell:  
-Yeah, it's an important question, particularly if you're the family of one of those people, or I suppose one of those people. All right, Captain Miller, stand by. We'll be back to… Ah, welcome back.
+Yeah, it's an important question, particularly if you're the family of one of those people, or I suppose one of those people. All right, Captain Miller, stand by. We'll be back to you… Ah, welcome back.
 
 [00:20:16] Bill Miller:  
 Thank you.
@@ -542,7 +542,7 @@ Well, her spirit came back. Her her son, who was the doctor, reported that famil
 Yeah, you know, how do you take all this in? I mean, how do you absorb it? When I absorb it, it puts me in a very strange state, as I think I've already described to you, because I'm so concerned about what might come after. How do you assimilate all this information? I mean, you hear about all these things, you write about all these things. What does it do to you?
 
 [00:41:45] Bill Miller:  
-It's been really exciting for me because I kind of just stumbled onto it. I didn't start out to write about the paranormal. I started to write out about shipping disasters, and yet the more I look into it, the more unusual events pop, bubble to the surface.
+It's been really exciting for me because I kind of just stumbled onto it. I didn't start out to write about the paranormal. I started to write out about shipping disasters, and yet the more I looked into it, the more unusual events bubbled to the surface.
 
 [00:41:59] Art Bell:  
 All right, you know something also about the chupacabra, don't you?
@@ -733,7 +733,7 @@ Yeah, I'd have been out of there when I saw the tanned sailors, submariners. Cre
 Blew me! I would have been out of there.
 
 [00:52:23] Bill Miller:  
-He's a tough guy and a nice guy too. Anyway, about this time, the government starts getting in touch with them, and they say, "Jim, you got to leave the submarine alone." And Jim, who's dove on many wrecks, says, "What's the big deal?" He says, "There's there's sunk subs all around the coast of Florida, and there's several of them, and the government admits they're out there. What's the big deal about this one?"
+He's a tough guy and a nice guy too. Anyway, about this time, the government starts getting in touch with him, and they say, "Jim, you got to leave the submarine alone." And Jim, who's dove on many wrecks, says, "What's the big deal?" He says, "There's there's sunk subs all around the coast of Florida, and there's several of them, and the government admits they're out there. What's the big deal about this one?"
 
 [00:52:46] Art Bell:  
 Huh.
@@ -1096,7 +1096,7 @@ This is Jim. I'm up in Saltville, Virginia.
 Yes, sir.
 
 [01:11:26] Caller 9 (Jim):  
-Mountains in Southwest Virginia. I had kind of a two-part thing here. The first part was one time I read a story about up in I think it was on the Suwannee River, up in northern part of Florida. There were some sightings of like some giant birds for a short period there. Some sort of prehistoric penguin or something. It was really a weird story I read, and I was just wondering if y'all ever heard about that,
+Mountains in Southwest Virginia. I had kind of a two-part thing here. The first part was one time I read a story about up in I think it was on the Suwannee River, up in northern part of Florida. There were some sightings of like some giant birds for a short period there. Some sort of prehistoric penguin or something. It was really a weird story I read, and I was just wondering if y'all had ever heard about that,
 
 [01:11:49] Art Bell:  
 Captain.
