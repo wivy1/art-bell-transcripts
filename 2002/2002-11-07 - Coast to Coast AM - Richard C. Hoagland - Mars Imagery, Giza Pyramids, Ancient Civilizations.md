@@ -2713,7 +2713,7 @@ And it doesn't look like a face, which you would not expect it to, because that'
 Yes.
 
 [02:13:47] Richard C. Hoagland:  
-But what it looks like, go to the next image number. Well, stay on that one for a moment. All right.
+But what it looks like, go to the next image, image number. Well, stay on that one for a moment. All right.
 
 [02:13:53] Art Bell:  
 I already left.
@@ -2965,7 +2965,7 @@ That's part of why I think I got the phone call, and the other. Let me go back t
 Sure,
 
 [02:22:30] Richard C. Hoagland:  
-Because the reason I keep coming on and doing your show, besides you know you're a hell of a nice guy, is that there's a lot of people out there who really deserve to know what's going on, who we are, where we come from, and I'm frankly very mad and upset that this keeps being hidden from them, and they keep being lied to and whippersnapped and snookered in every fashion possible down to something as stupid as when a picture was taken. I mean, aren't you a little tired of it?
+Because the reason I keep coming on and doing your show, besides you know you're a hell of a nice guy, is that there's a lot of people out there who really deserve to know what's going on, who we are, where we've come from, and I'm frankly very mad and upset that this keeps being hidden from them, and they keep being lied to and whippersnapped and snookered in every fashion possible down to something as stupid as when a picture was taken. I mean, aren't you a little tired of it?
 
 [02:23:00] Art Bell:  
 Yes, if in fact it really is motivated by hiding everything we just talked about. It of course.
@@ -3091,7 +3091,7 @@ That is your mission, should you choose to accept it, Mr. Bell. Second, everybod
 Yes.
 
 [02:34:06] Richard C. Hoagland:  
-Keith Rowland, who is soon to be the ex-webmaster of the Art Bell Show, because Art is walking off into the sunset for a while, and I have gone into an interesting co-venture. Keith is Scotty again. He is the masterful engineer of the Good Ship Enterprise, and he is running the first paid conference that I know of, probably in web history, we've had enough of the trolls and the agents and the provocateurs and the disinfo artists and all that. So what we did is we moved our website and we set up the conference under Scotty's able stewardship. And for a lousy four bucks a month, you can help Enterprise and join the political campaign. Because in that conference, which is really becoming more of a think tank, we are going to hammer out a strategy and then launch it beginning next year in January. And I will come on the show and explain exactly what we're doing. But this is where we're putting together various representatives that are going to have a major difference in the months and years ahead.
+Keith Rowland, who is soon to be the ex-webmaster of the Art Bell Show, because Art is walking off into the sunset for a while, and I have gone into an interesting co-venture. Keith is Scotty again. He is the masterful engineer of the Good Ship Enterprise, and he is running the first paid conference that I know of, probably in web history, we've had enough of the trolls and the agents and the provocateurs and the disinfo artists and all that. So what we did is we moved our website and we set up the conference under Scotty's able stewardship. And for a lousy four bucks a month, you can help Enterprise and join the political campaign. Because in that conference, which is really becoming more of a think tank, we are going to hammer out a strategy and then launch it beginning next year in January. And I will come on the show and explain exactly what we're doing. But this is where we're putting together various representatives that are going to have a major, major difference in the months and years ahead.
 
 [02:35:12] Art Bell:  
 So you're saying people can join that conference?
