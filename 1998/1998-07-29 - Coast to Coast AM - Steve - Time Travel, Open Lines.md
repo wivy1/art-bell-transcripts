@@ -3473,7 +3473,7 @@ War of the Worlds thing, and he said people were calling up in a state of panic.
 Bad, bad Orson Welles. I would never do anything like that.
 
 [03:15:02] Caller 36 (Michael):  
-Well, I don't know. Your time travel line is kind of freaking me out today.
+Well, I don't know. Your time travel line is kind of freaking me out tonight.
 
 [03:15:08] Art Bell:  
 Me too.

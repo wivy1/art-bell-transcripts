@@ -389,7 +389,7 @@ I'll look for it when-
 And then hopefully, and we're waiting to hear now, and then it will definitely be on Showtime afterwards.
 
 [00:41:51] Art Bell (recording):  
-On Showtime. All right. Well, I'm not going to miss it as I don't miss a thing you do, Jane. I know you're busy, and I want to thank you. But one thing, there are a lot of people from all over the country and beyond getting ready to converge in the morning and Friday on Mackinac Island, and so you might have a word or two for them.
+On Showtime, right? Well, I'm not going to miss it as I don't miss a thing you do, Jane. I know you're busy, and I want to thank you. But one thing, there are a lot of people from all over the country and beyond getting ready to converge in the morning and Friday on Mackinac Island, and so you might have a word or two for them.
 
 [00:42:11] Jane Seymour (recording):  
 Well, I really wish I could be with all of them. I am so upset that I didn't get to make it this year. I've sent a brief video message, so hopefully they'll put that up on the screen for everybody. And I will be there. I will find a way to get there one of these years. And I just thank you all for being supporters of Somewhere in Time. And let's see if we can't get it re-released as a feature because that would be so exciting for people to see it and to share it with this generation.
@@ -1157,7 +1157,7 @@ There's well, I mean, I cannot say categorically that I know how Cro-Magnon man 
 Yes, that's quite correct. Do you lean toward the? You recall 2001 and the obelisk? In other words, was there intervention?
 
 [01:57:09] Stuart Wilde:  
-Well, you know, nobody could say for certain that there was or there wasn't. But certainly, now that we have the technology to understand how that might have happened, it makes it a greater possibility.
+Well, you know, nobody can say for certain that there was or there wasn't. But certainly, now that we have the technology to understand how that might have happened, it makes it a greater possibility.
 
 [01:57:20] Art Bell:  
 Well, it bothers me a lot that we live in a time where, you know, 30-plus years ago we went to the moon and back, haven't been out since, and we haven't even figured out what the pyramids are all about, what these odd stone structures worldwide and pyramids worldwide are all about. There was an apparent technology long ago that we haven't even figured out yet here on Earth.
@@ -1172,7 +1172,7 @@ Really?
 Just flat out wouldn't work. Then we go back down to the Mena House Hotel, which is at the bottom of the pyramid. Everything be working fine. Then we go back to the pyramid at six in the morning. This is before it's open for tourists, and we'd go through these all these experiments, and nothing would work again. And we did that for three days in a row, and we just quit on trying to work with the machinery. So there's a force in there, definitely without any shadow of a doubt.
 
 [01:58:31] Art Bell:  
-I was there and I had a tour. I went to the same place as you did, pretty much. But I was with Dr. Hawass, Zahi Hawass.
+I was there and I had a tour. I went the same places you did, pretty much. But I was with Dr. Hawass, Zahi Hawass.
 
 [01:58:39] Stuart Wilde:  
 Yes.
@@ -1541,7 +1541,7 @@ Hello.
 Hi there.
 
 [02:25:25] Caller 4:  
-Hi, Stuart. Your show is wonderful. I'm just so fascinated listening to you and listening to everybody calling in. My question is rather a personal one. I've been meditating quite a lot in the last, God, ever since I was maybe five or six years old. It's always come naturally to me. And as I got older, I took some classes in trance work and in you know deeper meditation techniques. And I had some extremely frightening experiences, mostly on my own actually. And they would happen before I'd go to bed. And it would be, I would be half awake and half asleep, but totally aware of my consciousness. And I would get this intense, almost painful sound in my ears, almost like a jet propeller trying to take off from my head.
+Hi, Stuart. Your show is wonderful. I'm so so fascinated listening to you and listening to everybody calling in. My question is rather a personal one. I've been meditating quite a lot in the last, God, ever since I was maybe five or six years old. It's always come naturally to me. And as I got older, I took some classes in trance work and in you know deeper meditation techniques. And I had some extremely frightening experiences, mostly on my own actually. And they would happen before I'd go to bed. And it would be, I would be half awake and half asleep, but totally aware of my consciousness. And I would get this intense, almost painful sound in my ears, almost like a jet propeller trying to take off from my head.
 
 [02:26:26] Stuart Wilde:  
 Right.

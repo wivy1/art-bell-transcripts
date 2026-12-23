@@ -128,7 +128,7 @@ Oh,
 You know, became disinterested because they saw that this was you know a fake. And before that, when Ivan Sanderson and Bernard Heuvelmans had showed up and taken pictures and smelled the rotting flesh, we knew it that it was a much more real. So the whole idea that there are no bodies, that there have not been any bodies, that that those you know there's no hair samples or things like that, it's just not true. But we're still really at the beginning of the stages of looking at Bigfoot. If you look at the securing of mountain gorillas, it took over sixty years to come up with the mountain gorilla. After expedition after expedition went to Africa specifically looking for mountain gorillas. Well, the modern era of Bigfoot really started in 1958. So we're still at the beginning stages, but you know, for Americans who are everything they have to get right away, it's you know fast food thinking.
 
 [00:15:26] Art Bell:  
-Sure. How much really good evidence is there that they exist? They are there are footprints. You just told us a story. It sounded pretty good.
+Sure. How much really good evidence is there that they exist? They are there are footprints. You just told us a story. It sounds pretty good.
 
 [00:15:35] Loren Coleman:  
 Yeah.
@@ -891,7 +891,7 @@ Yeah, well, I think that these creatures are great artists of camouflage, and it
 All right, east of the Rockies, you're on the air with Loren Coleman. Hi.
 
 [01:03:13] Caller 3:  
-Hi, hi, Doctor Coleman. It's nice to speak to you again, Doctor Coleman. In the '70s, I worked for a research lab, and we used to get wild rhesus monkeys from South Africa to do research on. And my job was to handle the animals, to take them out of the cage for different types of tests and things. And during the courses that I had to take to be an animal handler, I was informed that there are ten times a wild monkey is ten times stronger than a man. Now, a lot of these monkeys would weigh about twenty-five pounds, and that makes them about a two hundred and fifty pounds strong person. And when I tried taking him out of the cage with double thick leather gloves, it was showed to me by the by a twenty-five pound monkey how very strong they can be.
+Hi, hi, Doctor Coleman. It's nice to speak to you again, Doctor Coleman. In the '70s, I worked for a research lab, and we used to get wild rhesus monkeys from South Africa to do research on. And my job was to handle the animals, to take them out of the cage for different types of tests and things. And during the courses that I had to take to be an animal handler, I was informed that there are ten times a wild monkey is ten times stronger than a man. Now, one of these monkeys would weigh about twenty-five pounds, and that makes them about a two hundred and fifty pounds strong person. And when I tried taking him out of the cage with double thick leather gloves, it was showed to me by the by a twenty-five pound monkey how very strong they can be.
 
 [01:04:12] Loren Coleman:  
 Right.
@@ -1573,7 +1573,7 @@ Ah, well, I don't know.
 His mailbox is full. I know that. Yes, it is.
 
 [01:42:56] Caller 15 (Graham):  
-No kidding. Actually, yeah, I've actually just moved to this part of the country a couple years back from Ogopogo Land. Well, this is what I was wondering if you know anything about the suspected little critter that we have down in our lake here.
+No kidding. Actually, yeah, I actually just moved to this part of the country a couple years back from Ogopogo Land. Well, this is what I was wondering if you know anything about the suspected little critter that we have down in our lake here.
 
 [01:43:10] Loren Coleman:  
 Oh yeah, Ogopogo is very famous. A little lake monster that in many ways is very similar to the Loch Ness monster and the Lake Champlain monster. And there's even some good films and photographs of Ogopogo. It's got a great long history.

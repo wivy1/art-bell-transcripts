@@ -2147,7 +2147,7 @@ Right. Because a lot of times you fight it. Because...
 Of course, because nobody, nobody wants to be out of control. It's a terrible feeling.
 
 [02:12:07] Caller 9 (Dennis):  
-Right. So one night I decided, "Okay, I'm just going to see what happens." Because there's always some kind of a compelling feeling that there's something else that's going to happen.
+Right. So one night I decided, "Okay, I'm just going to see where it goes." Because there's always some kind of a compelling feeling that there's something else that's going to happen.
 
 [02:12:17] Art Bell:  
 Yep.

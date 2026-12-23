@@ -1457,7 +1457,7 @@ Also, there's a publication out there now called "You Are Becoming a Galactic Hu
 All right. Well, we've heard that from a number of other people. There are massive numbers of publications out there. Are there any that you particularly prefer, Peter?
 
 [01:36:46] Peter Davenport:  
-I've always liked the Flying Saucer Review. I don't know if it's still published. I am a member of the Mutual UFO Network, so I got the UFO Journal, UFO Magazine. I am grateful to them. They just carried a short article about us.
+I've always liked the Flying Saucer Review. I don't know if it's still published. I am a member of the Mutual UFO Network, so I get the UFO Journal, UFO Magazine. I am grateful to them. They just carried a short article about us.
 
 There are a lot of good publications, but what I prefer to read is the older books out of the '30s, '40s, and '50s, and some of the old newspaper articles. I've got about a half a dozen very interesting newspaper articles that go back a hundred years, and those are the things that I find to be tremendously interesting. The UFO phenomenon has not changed in the 20th century from what it was or has been in the past, in my opinion.
 

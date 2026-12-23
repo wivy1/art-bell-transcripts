@@ -179,7 +179,7 @@ Me too. You know, actually, Gordon, I'm kind of a recluse, to be frank with you,
 Yeah, yeah, so am I.
 
 [00:15:02] Art Bell:  
-Really, I love what I do when I'm on the air. Probably like you love what you do when you're on stage or when you're cutting a new album, and you know you've got a piece of gold in your hands.
+Really, I love what I do when I'm on the air. Probably like you love what you do when you're on stage or when you're cutting a new album, and you know you got a piece of gold in your hands.
 
 [00:15:14] Gordon Lightfoot:  
 I've got a family too on the other side, and I balance. I try to balance the two of them.
@@ -293,7 +293,7 @@ Oh, I do know. Believe me, I do know. And then the reference to feeling better t
 Yeah, yeah. I had a tussle with that too, but I got that one covered by 1982. But it was starting to catch up with me. I think at that point.
 
 [00:24:49] Art Bell:  
-But you were like mixing it up with In Sundown with the rest of it, and so it's kind of like you could see how that would be connected in your head. Yeah, is that right?
+Well, you were like mixing it up with In Sundown with the rest of it, and so it's kind of like you could see how that would be connected in your head. Yeah, is that right?
 
 [00:25:02] Gordon Lightfoot:  
 Oh yeah.
@@ -533,7 +533,7 @@ And I always thought he could have done anything.
 Well, he did a lot of great work. You know, being with Reprise, I actually was associated with Sinatra because he was one of the owners of that that record company.
 
 [00:36:32] Art Bell:  
-He was an amazing man. I've seen a lot of movies about Frank and the Rat Pack and all the rest of them, and that was quite a thing down here, just across the hill from me in Las Vegas. They had quite a thing going. Well, I cannot. I wish we had more time. Is there anything? You know, they're listening all across Canada now, and all across the U.S. as well. Is there anything you want to tell all those folks out there?
+He was an amazing man. I've seen a lot of movies about Frank and the Rat Pack and all the rest of them, and that was quite a thing down here, just across the hill from me in Las Vegas. They had quite a bit going. Well, I cannot. I wish we had more time. Is there anything? You know, they're listening all across Canada now, and all across the U.S. as well. Is there anything you want to tell all those folks out there?
 
 [00:36:56] Gordon Lightfoot:  
 Well, I just, you know, be well. Just be well.

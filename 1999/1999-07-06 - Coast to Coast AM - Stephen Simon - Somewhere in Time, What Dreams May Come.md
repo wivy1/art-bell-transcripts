@@ -1132,7 +1132,7 @@ Mr. Simon, I just want to say how much an impetus for changing my life your movi
 Okay.
 
 [01:35:49] Caller 5 (Bill):  
-It was an excellent, excellent film, and I can't tell you how many times we've had little coffee table chats here in Austin about this movie and about the implications for the fact that we've come to believe we really do make our own reality, and most likely make our own afterlife. I want to ask you a couple of questions. First of all, have you ever seen Groundhog Day?
+It was an excellent, excellent film, and I can't tell you how many times we've had little coffee table chats here in Austin about this movie and about the implications for the fact that we come to believe we really do make our own reality, and most likely make our own afterlife. I want to ask you a couple of questions. First of all, have you ever seen Groundhog Day?
 
 [01:36:09] Stephen Simon:  
 Oh sure.
@@ -1684,7 +1684,7 @@ You know, I might have my computer on. It might be doing it.
 Okay.
 
 [02:18:31] Caller 12:  
-But I'm a talented comedian and writer from Chicago. I've written for the Chicago Tribune, and I know Stephen that you couldn't possibly take ideas from us to you because you'd be overwhelmed by the responses with the listeners to Art's show, but as an honor to Art's show, I was wondering if I could give you my email address and if you would let me run a comedy idea for a movie I had past you by contacting me.
+But I'm a talented comedian and writer from Chicago. I've written for the Chicago Tribune, and I know Stephen that you couldn't possibly take ideas from us to you because you'd be overwhelmed by the responses with the listeners to our show, but as an honor to our show, I was wondering if I could give you my email address and if you would let me run a comedy idea for a movie I had past you by contacting me.
 
 [02:19:01] Stephen Simon:  
 Well, that's up, Art. How do you feel about that?
@@ -2065,7 +2065,7 @@ And well, it is. It happened to me personally, and it's changed my life. And I k
 Well, as he has said, without we're trying not to give out phone number or even an address because they are so swamped with stuff. But if you want him to read it, I think his answer was, "You'll find a way to find him."
 
 [02:36:46] Stephen Simon:  
-That's right. You know, people have. It's not a great mystery. You know, there's not a booming film business in North Dakota, so we're not in North Dakota. It's not that difficult. No, no, no, no slight meant to North Dakota. It's not that difficult to find us if you're meant to find us. But what I would really suggest is that you try to find somebody who is a lawyer or an agent or somebody along those lines who can help you get your idea down on paper and get it organized and get it protected from copyright infringements and things like that. And then try to find the proper people to read it, and if we are the proper people, you will find its way to us. I can tell you that we are developing something now that we are definitely going to make. That found its way to us by somebody who just heard about us and decided that he wanted to find us, and he did, and he sent us a script. And it took us two months to read it, and it was one of the few that we've read that we really like, and we're actually going to wind up making that film. So these things do happen. But it's-
+That's right. You know, people have. It's not a great mystery. You know, there's not a booming film business in North Dakota, so we're not in North Dakota. It's not that difficult. No, no, no, no slight meant to North Dakota. It's not that difficult to find us if you're meant to find us. But what I would really suggest is that you try to find somebody who is a lawyer or an agent or somebody along those lines who can help you get your idea down on paper and get it organized and get it protected from copyright infringements and things like that. And then try to find the proper people to read it, and if we are the proper people, you will find its way to us. I can tell you that we are developing something now that we are definitely going to make. That found its way to us by somebody who just heard about us and decided that he wanted to find us, and he did, and he sent us the script. And it took us two months to read it, and it was one of the few that we've read that we really like, and we're actually going to wind up making that film. So these things do happen. But it's-
 
 [02:37:58] Art Bell:  
 You must have the same problem I do. When I was on one radio station for many, many years, I could always read the material. I would get emails or faxes or whatever letters. I could always take care of it all myself. Now I'm on nearly 500 radio stations, and it's all overwhelming, and my wife helps as best she can. But you know what? I still have to do it myself.
@@ -2113,7 +2113,7 @@ All right, I appreciate the call, but you know what? I don't. I don't share the 
 No, and neither do I.
 
 [02:40:05] Art Bell:  
-It has been wonderful, wonderful having you on the show.
+It has been wonderful, wonderful having you on the air.
 
 [02:40:08] Stephen Simon:  
 Oh, it's been a lot of fun.

@@ -318,7 +318,7 @@ Now, there is an interesting thought: the actual reason for the construction. I'
 Sure.
 
 [00:22:27] Art Bell:  
-Russia. I know that you were going to Russia, or were going to go to Russia, or did go to Russia, or what have you brought from Russia?
+Russia. I know that you are going to Russia, or were going to go to Russia, or did go to Russia, or what have you brought from Russia?
 
 [00:22:38] George Knapp:  
 Well, just a tremendous amount of information. You know, we suspect the reason for the trip to Russia was we suspected that our government has studied UFOs secretly, takes them seriously behind closed doors, that they have infiltrated UFO research groups, that they've spied on UFO researchers, compiled dossiers on them, they've disseminated disinformation in order to muddy the waters about ufology, and they've shown no inclination to open the doors and tell us what they really know. In fact, even though the Cold War is over, they seem to be going in the other direction.
