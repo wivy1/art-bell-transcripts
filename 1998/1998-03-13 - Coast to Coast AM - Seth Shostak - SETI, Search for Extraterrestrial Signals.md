@@ -254,7 +254,13 @@ So okay, so but again, the question: How much of the sky have you actually surve
 Very small amount. We've in this particular project, Project Phoenix, we have a list of a thousand star systems on our hit list, if you want to call it that. Okay.
 
 [00:19:40] Art Bell:  
-You better be careful with that word. Okay. Targets. Targets.
+You better be careful with that word. Okay.
+
+[00:19:42] Seth Shostak:  
+Targets.
+
+[00:19:43] Art Bell:  
+Targets.
 
 [00:19:44] Seth Shostak:  
 That's the maybe that's a bad word too. But anyhow, that's the official candidates. Candidates.

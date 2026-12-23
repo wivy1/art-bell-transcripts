@@ -451,10 +451,10 @@ That's the Chupacabra. Chupacabra. It is my mission in life to teach people how 
 Chupacabra.
 
 [00:58:20] Art Bell:  
-You got it. Yeah. And so they think Chupacabras are in in Kentucky. In
+You got it. Yeah. And so they think Chupacabras are in in Kentucky.
 
 [00:58:25] Caller 9 (Chris):  
-Nashville.
+In Nashville.
 
 [00:58:26] Art Bell:  
 I'm sorry, Tennessee. Nashville, Tennessee.
@@ -805,19 +805,13 @@ Because we're protected by that by all the gree gree around the place, supposedl
 Uh huh.
 
 [01:16:13] Caller 13 (Robert):  
-Now this is where zombies come from, or people are put under spells to do certain things. Not really for. Do you
+Now this is where zombies come from, or people are put under spells to do certain things. Not really for.
 
 [01:16:19] Art Bell:  
-Believe that about New Orleans?
+Do you believe that about New Orleans? I mean, is it that mystical a place?
 
-[01:16:20] Caller 13 (Robert):  
-I mean, is
-
-[01:16:21] Art Bell:  
-It that
-
-[01:16:21] Caller 13 (Robert):  
-Mystical a place? It is for some people, and a lot of people want to believe that, and it draws a lot of tourists because of it.
+[01:16:23] Caller 13 (Robert):  
+It is for some people, and a lot of people want to believe that, and it draws a lot of tourists because of it.
 
 [01:16:27] Art Bell:  
 I'll bet. I mean, but do you believe it?

@@ -935,7 +935,7 @@ When I went there, this might give it to you. I was there with one of the Americ
 How long ago?
 
 [01:31:18] Michael Horn:  
-This is last May. Okay. We were walking on the property. We were there, you know, to meet people and all this stuff. And suddenly Billy Meier, in his blue jeans and his work shirt, comes bouncing out of a door with his one arm and his keys and whatever else, and Mark is a gregarious Texan. He says to him, Billy, I just want to thank you for everything you've done for everybody. And Billy just looks at me and says, Don't mention it. It's my duty. And walked away. And that was kind of the energy. The guy was like, There was nothing special about the man. He was plainly not special.
+This is last May. Okay. We were walking on the property. We were there, you know, to meet people and all this stuff. And suddenly Billy Meier, in his blue jeans and his work shirt, comes bouncing out of a door with his one arm and his keys and whatever else, and Mark is a gregarious Texan. He says to him, Billy, I just want to thank you for everything you've done for everybody. And Billy just looks at him and says, Don't mention it. It's my duty. And walked away. And that was kind of the energy. The guy was like, There was nothing special about the man. He was plainly not special.
 
 [01:31:49] Art Bell:  
 Yeah, he didn't have Cadillacs lined up.
