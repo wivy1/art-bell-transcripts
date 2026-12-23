@@ -1927,7 +1927,13 @@ No.
 All right, first time caller line. You're on the air with Dr. Levison. Where are you calling from, please?
 
 [02:36:05] Caller 15:  
-St. Petersburg, Florida. Yes, St. Petersburg, Florida, not Russia.
+St. Petersburg.
+
+[02:36:06] Art Bell:  
+Florida.
+
+[02:36:07] Caller 15:  
+Yes, St. Petersburg, Florida, not Russia.
 
 [02:36:09] Art Bell:  
 I understand.
