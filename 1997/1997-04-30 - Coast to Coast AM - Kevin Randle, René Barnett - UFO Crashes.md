@@ -107,7 +107,7 @@ Remind me and the audience, Kenneth Arnold.
 Yes, and you know Kevin is actually the expert, but I can tell you that I believe it was. Correct me if I'm wrong, Kevin. June 24th, 1947, Kenneth Arnold was a pilot, and he saw a flying, or what he saw looked like a saucer, and that was actually when the term flying saucer was coined, which is another important thing about that event.
 
 [00:06:06] Kevin Randle:  
-If I might, sure. What Kenneth Arnold saw, excuse me, near Mount near Washington on June 24th, you were right, was nine objects moving with this motion that he described like saucers skipping across the pond. So he really wasn't describing the shape of the objects as saucer, but their motion like saucers, and he said they were crescent shaped objects. And what is important about the Arnold sighting, of course, is it began the whole UFO phenomena, the modern phenomena, alerted the media to it. But as Arnold's sighting ended, there was a fellow named Fred Johnson who saw the same but Johnson reported that his compass began to spin wildly as these objects neard him. So we have the first of the electromagnetic effects, and the Air Force, and you really can't blame them in 1947. The Air Force decided that the action of the compass was not related to the appearance of the UFOs. We now know about the electromagnetic effects, but at that point there didn't seem to be any causal relationship between the appearance of the objects and the spinning of his compass.
+If I might, sure. What Kenneth Arnold saw, excuse me, near Mount near Washington on June 24th, you were right, was nine objects moving with this motion that he described like saucers skipping across the pond. So he really wasn't describing the shape of the objects as saucer, but their motion like saucers, and he said they were crescent shaped objects. And what is important about the Arnold sighting, of course, is it began the whole UFO phenomena, the modern phenomena, alerted the media to it. But as Arnold's sighting ended, there was a fellow named Fred Johnson who saw the same objects. But Johnson reported that his compass began to spin wildly as these objects neared him. So we have the first of the electromagnetic effects, and the Air Force, and you really can't blame them in 1947. The Air Force decided that the action of the compass was not related to the appearance of the UFOs. We now know about the electromagnetic effects, but at that point there didn't seem to be any causal relationship between the appearance of the objects and the spinning of his compass.
 
 [00:07:14] Art Bell:  
 I probably should know about the Arnold, more about the Arnold incident. Has it been, in effect, buried a little bit by Roswell occurring in the same year?
@@ -239,7 +239,7 @@ Sightings!
 Oh, so in other words,
 
 [00:17:52] René Barnett:  
-See Kevin on the on the page.
+See Kevin on the on the piece.
 
 [00:17:54] Art Bell:  
 We'll get to see Kevin. All right.
