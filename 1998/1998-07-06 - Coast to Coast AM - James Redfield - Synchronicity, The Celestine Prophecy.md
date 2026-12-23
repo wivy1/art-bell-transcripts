@@ -1694,10 +1694,16 @@ Pahrump. Spelled it.
 Can you spell it?
 
 [02:30:34] Caller 16:  
-P-A-R-E-N-T. P-A-H.
+P-A-R-E-N-T.
 
 [02:30:35] Art Bell:  
-R-U-M-P. R-U-M-P. Pahrump. Yes, Nevada, zip code 89041.
+P-A-H-R-U-M-P.
+
+[02:30:41] Caller 16:  
+R-U-M-P. Pahrump.
+
+[02:30:43] Art Bell:  
+Yes, Nevada, zip code 89041.
 
 [02:30:48] Caller 16:  
 89041?
