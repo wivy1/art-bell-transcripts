@@ -2089,7 +2089,7 @@ I was nineteen years old. It was a daytime station, a thousand watts. It was cal
 That's right.
 
 [02:33:31] George Carlin:  
-So it was a good station, and I had a very lucky childhood. I got to plan my own life and live it out, and I consider myself a very lucky man. And I've worked hard for it too, but that's genetic, you know. Working hard is not something you decide. It's something that comes to you because you. I kind of feel like you ought to do it.
+So it was a good station, and I had a very lucky childhood. I got to plan my own life and live it out, and I consider myself a very lucky man. And I've worked hard for it too, but that's genetic, you know. Working hard is not something you decide. It's something that comes to you because you kind of feel like you ought to do it.
 
 [02:33:49] Art Bell:  
 I I always knew too exactly what I was going to do. Radio all the way, and it's been that all my life. And but but there are so many people out there who are, I don't know, they're they have no idea what they want to do. Yeah. You talk to the kids, and like I don't know.
@@ -2158,7 +2158,13 @@ Well, if you were one of the ones.
 They could be alternative. That's
 
 [02:36:32] Art Bell:  
-Right. All right, look, I do have a radio show. Can I put a couple of callers on with you?
+Right.
+
+[02:36:35] George Carlin:  
+Boom.
+
+[02:36:35] Art Bell:  
+All right, look, I do have a radio show. Can I put a couple of callers on with you?
 
 [02:36:40] George Carlin:  
 Oh, I'd love that. And by the way, I have a website called `georgecarlin.com`. It's a really nice, well-engineered website. And again, I speak mostly to fans. I'm not trying to sell myself to the general public. I have a nice little percentage of the population that likes me, and I want them to know I have a great website called `georgecarlin.com`.
