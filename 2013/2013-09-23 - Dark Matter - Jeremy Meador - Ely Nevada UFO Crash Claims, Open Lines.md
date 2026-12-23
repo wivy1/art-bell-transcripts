@@ -1667,7 +1667,7 @@ I found it fascinating. The guy called about the mirror. I had an incident my wi
 Yes.
 
 [02:37:27] Caller 12:  
-And I sat up in the bed and I looked at that, and I was like, looked at her. So you hear that? She goes, Yeah. And I say, What in the world? And it just kept wiggling. And I was getting ready to get out of bed to go see what it was. And my wife grabs me. She goes, No, no, no, no, no, no. I says, Well, something's obviously in there. I don't know what, but anyway, the door just opened. Door handle to open, you know. And I was just, I was flabbergasted. I was just like, What, you know? And anyway, we had a mirror, one of those long rectangular mirrors, she does on that door. And just as that door opened, that mirror cracked.
+And I sat up in the bed and I looked at that, and I was like, looked at her. So you hear that? She goes, Yeah. And I was like, What in the world? And it just kept wiggling. And I was getting ready to get out of bed to go see what it was. And my wife grabs me. She goes, No, no, no, no, no, no. I says, Well, something's obviously in there. I don't know what, but anyway, the door just opened. Door handle to open, you know. And I was just, I was flabbergasted. I was just like, What, you know? And anyway, we had a mirror, one of those long rectangular mirrors, she does on that door. And just as that door opened, that mirror cracked.
 
 [02:38:04] Art Bell:  
 I wonder. I wonder what it is about mirrors. Do you have any thoughts? There's something that has to do with paranormal and mirrors. I don't know what it is.
@@ -2063,7 +2063,7 @@ She played it for me during one of these sessions. I guess that they were with t
 Shut the door and leave, and I'm sorry, and leave the key.
 
 [02:59:59] Caller 18:  
-Leave E.V.P. Those were the only two things you could hear, and from the time I heard that until now, it still gives me the chills. I've never heard any other E.V.P. before. I just tuned into your show tonight, and I wanted to share that with you.
+Leave the key. Those were the only two things you could hear, and from the time I heard that until now, it still gives me the chills. I've never heard any other E.V.P. before. I just tuned into your show tonight, and I wanted to share that with you.
 
 [03:00:18] Art Bell:  
 Well, why were your parents messing around with stuff like that?
