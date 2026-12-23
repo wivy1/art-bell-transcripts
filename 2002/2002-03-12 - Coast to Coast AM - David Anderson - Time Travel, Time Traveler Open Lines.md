@@ -53,7 +53,7 @@ Yeah,
 I really am serious. Although I can imagine that if I were, you can bet that if I traveled in time back within say the years that I've been on the air, or forward to whatever years I have left to be on the air, I sure as hell would want to call my show. Except I suppose that people would, they'd really doubt me, wouldn't they?
 
 [00:06:21] Caller 1 (Connor):  
-Yeah. I mean I'm waiting. You know, maybe hear like someone I know, or imagine hearing yourself on the radio. You know, twelve years in the future, or whenever someone's calling you're, you know, a young kid or something, hearing yourself on the radio.
+Yeah. I mean I'm waiting. You know, maybe hear like someone I know, or imagine hearing yourself on the radio. You know, twelve years in the future, or whenever someone's calling you, you know, a young kid or something, hearing yourself on the radio.
 
 [00:06:33] Art Bell:  
 Yeah.
