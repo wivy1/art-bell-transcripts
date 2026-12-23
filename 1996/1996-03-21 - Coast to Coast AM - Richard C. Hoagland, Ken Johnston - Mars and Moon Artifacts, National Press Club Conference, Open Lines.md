@@ -2714,13 +2714,7 @@ Good morning, there, Art.
 Good morning to you. Where are you, sir?
 
 [03:20:49] Caller 30 (Mike):  
-This Mike in Cheyenne for
-
-[03:20:51] Art Bell:  
-KRAE
-
-[03:20:52] Caller 30 (Mike):  
-Country.
+This Mike in Cheyenne for KRAE Country.
 
 [03:20:53] Art Bell:  
 K R A E.
