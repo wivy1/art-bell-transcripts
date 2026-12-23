@@ -1135,7 +1135,7 @@ Okay.
 Oh, Mr. Bell. Special sincere congratulations to you for your outstanding lifetime achievement award.
 
 [02:20:37] Art Bell:  
-Oh well, thank you.
+Oh, well, thank you.
 
 [02:20:39] David Kagan:  
 Oh my gosh, you have indeed set the highest standards for excellence in radio broadcasting.
@@ -1150,7 +1150,7 @@ I mean-
 This is David who wrote a book called Sunstroke, which was about a satellite that returned energy. It was a science fiction book about a satellite that returned energy to Earth, and of course, in science fiction, so in that book, the satellite began to wander, and of course the field of energy began to burn its path across buildings and humanity and everything in its way. David Kagan, is that correct?
 
 [02:21:13] David Kagan:  
-That's correct, Mr. Bell. Thank you so very much, and I would like to change the subject matter a little bit here. I have a couple questions for your outstanding, esteemed guest, Mr. Bigelow. Mr. Bigelow?
+That's correct, Mr. Bell. Thank you so very much. And I would like to change the subject matter a little bit here. I have a couple questions for your outstanding, esteemed guest, Mr. Bigelow. Mr. Bigelow?
 
 [02:21:29] Robert Bigelow:  
 Yes?
