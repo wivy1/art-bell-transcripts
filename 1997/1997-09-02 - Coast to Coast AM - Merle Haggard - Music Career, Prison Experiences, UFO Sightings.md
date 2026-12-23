@@ -142,13 +142,13 @@ Yeah, that's when I lived there. It was about one hundred and fifty thousand. It
 [00:17:27] Merle Haggard:  
 Benny Binion's one of my, was one of my closest friends. I was very close to Benny.
 
-[00:17:39] Art Bell:  
+[00:17:34] Art Bell:  
 Those are the old days of Vegas.
 
-[00:17:40] Merle Haggard:  
+[00:17:36] Merle Haggard:  
 Yeah, they were great. They were really great. You remember those days?
 
-[00:17:41] Art Bell:  
+[00:17:40] Art Bell:  
 Well, yes. That was one wild town. It was very different than the way it is now.
 
 [00:17:45] Merle Haggard:  
