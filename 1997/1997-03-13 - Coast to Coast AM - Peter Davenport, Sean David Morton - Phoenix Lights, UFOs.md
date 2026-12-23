@@ -17,13 +17,13 @@ Good evening, Art.
 Hi, hi. What in the world is going on?
 
 [00:12:57] Peter Davenport:  
-Well, I'm not sure myself, but it's been a very busy night in the skies above Arizona tonight. Just about three hours ago, we started taking calls nose to tail from all over Arizona. The first call came in from a retired police officer who lives in Paulden, Arizona. Paulden. That's, I guess, about 150 or 200 miles straight north of Phoenix, north of Prescott, Arizona. Right. He was out with his family driving. They saw a cluster of lights. It looked like four or five, maybe six of them, in a large cluster, followed by a single lone light behind them, moving from northwest to southeast. Approximately. That was the first of what turned out to be many calls. I've taken about eighteen calls tonight from Arizona. Those objects were seen over Paulden. A minute later, they were seen over Prescott, Arizona. A
+Well, I'm not sure myself, but it's been a very busy night in the skies above Arizona tonight. Just about three hours ago, we started taking calls nose to tail from all over Arizona. The first call came in from a retired police officer who lives in Paulden, Arizona. Paulden. That's, I guess, about 150 or 200 miles straight north of Phoenix, north of Prescott, Arizona. Right. He was out with his family driving. They saw a cluster of lights. It looked like four or five, maybe six of them, in a large cluster, followed by a single lone light behind them, moving from northwest to southeast. Approximately. That was the first of what turned out to be many calls. I've taken about eighteen calls tonight from Arizona. Those objects were seen over Paulden. A minute later, they were seen over Prescott, Arizona.
 
 [00:13:51] Art Bell:  
-Minute
+A minute later.
 
 [00:13:53] Peter Davenport:  
-Later. That's. It's got to be at least fifty, maybe more, like a hundred miles between Paulden and Prescott, Arizona. Two or three minutes later, they were seen all over Phoenix, Arizona, over Glendale, over Tempe, and literally the calls were coming in on top of each other.
+That's. It's got to be at least fifty, maybe more, like a hundred miles between Paulden and Prescott, Arizona. Two or three minutes later, they were seen all over Phoenix, Arizona, over Glendale, over Tempe, and literally the calls were coming in on top of each other.
 
 [00:14:11] Art Bell:  
 Listen, I can tell you it's true because I sat down here at the board just before the program began to answer a few calls, and the Arizona calls were frantic. Art, you should see what's going on down here. Yeah. So what are people saying? What is the best description of these objects so far?
