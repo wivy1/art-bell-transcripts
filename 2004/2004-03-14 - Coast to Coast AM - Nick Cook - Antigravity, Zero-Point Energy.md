@@ -59,7 +59,7 @@ Oh yeah,
 And the Minions and whatnot. And then, well, I believe that, like the incident in Spain, is an example of that. And that what's going to end up happening in the next several years for us, that the United Nations will be taken over our country as far as policing it.
 
 [00:19:50] Art Bell:  
-I think that'll be over our dead bodies, collectively, sir. I I don't agree with you, and I don't think that. I also don't think that there's certainly there is a Skull and Crossbones, but do I think it's in charge of some newer world order that either okay's or is part of killing its own citizens? No, sir. I don't believe that. I definitely whatever whatever argument I may have with the president, I don't for not a million years, and this is this kind of accusation has been made about almost every president, and I don't for one second believe that. I believe when most decent men attain that high office, they do rise to it and they don't order the death of their own citizens. So I'm sorry, that one's way too far out there for me. From the high desert, the middle of the night. This is the one and only Coast to Coast AM.
+I think that'll be over our dead bodies, collectively, sir. I I don't agree with you, and I don't think that. I also don't think that there's certainly there is a Skull and Crossbones, but do I think it's in charge of some newer world order that either okay's or is part of killing its own citizens? No, sir. I don't believe that. I definitely whatever whatever argument I may have with the president, I don't for not a million years, and this is this kind of accusation has been made about almost every president, and I don't for one second believe that. I believe when most decent men attain that high office, they do rise to it and they don't order the death of their own citizens. So I'm sorry, that one's way too far out there for me. From the high desert in the middle of the night. This is the one and only Coast to Coast AM.
 
 [00:22:45] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
@@ -1364,7 +1364,7 @@ Yeah, you know, kind of stock response. But bug off. Basically, yeah.
 First time caller line. You're on the air with Nick Cook. Hello.
 
 [02:44:07] Caller 13 (Steve):  
-Hi. Hi. I'm Steve, and I'm in Phoenix.
+Hi. Hi. My name's Steve, and I'm in Phoenix.
 
 [02:44:09] Art Bell:  
 Hey, Steve.
