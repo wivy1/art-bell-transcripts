@@ -2087,10 +2087,10 @@ But I mean, can you, as you listen, can you believe that this many people are ju
 I think why I think the reason why we're tough times right now, people are having it really, really hard.
 
 [02:30:38] Art Bell:  
-Not that hard. You want to see hard? You come over here to where I am and look at some of the poor people over here. You'll see hard. We're spoiled,
+Not that hard. You want to see hard? You come over here to where I am and look at some of the poor people over here. You'll see hard.
 
 [02:30:46] Caller 25 (Tammy):  
-And I don't think Americans realize how spoiled that we actually are.
+We're spoiled. And I don't think Americans realize how spoiled that we actually are.
 
 [02:30:51] Art Bell:  
 I mean, look at the stock market is hitting a new record now every day. Yeah, the housing market is a little depressed. That's about as bad as it gets. Basically, it's pretty good back there.
