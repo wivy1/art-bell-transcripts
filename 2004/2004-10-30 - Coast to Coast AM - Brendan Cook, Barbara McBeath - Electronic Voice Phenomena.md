@@ -611,7 +611,7 @@ Oh.
 And at that time I was about eighteen, and I went and slept on my parents' floor.
 
 [00:40:00] Art Bell:  
-Yeah, I was going to say I bet you were screaming, "Mommy!" All right, sir. Thank you very much. If you know that would do it, all right. I mean, the one refuge that we all know we have against monsters and things that hide in the closet would be our covers, and if we don't have our covers, we have nothing, right? Our covers are our it's our little house of protection. Nothing can violate that. And to hear the footsteps is bad enough. You throw the covers over your head and then gone. That would do it. Wildcard line, you're on the air. Hello.
+Yeah, I was going to say I bet you were screaming, "Mommy! Mommy!" All right, sir. Thank you very much. If you know that would do it, all right. I mean, the one refuge that we all know we have against monsters and things that hide in the closet would be our covers, and if we don't have our covers, we have nothing, right? Our covers are our it's our little house of protection. Nothing can violate that. And to hear the footsteps is bad enough. You throw the covers over your head and then gone. That would do it. Wildcard line, you're on the air. Hello.
 
 [00:40:36] Caller 14 (Al):  
 How you doing, Art?
