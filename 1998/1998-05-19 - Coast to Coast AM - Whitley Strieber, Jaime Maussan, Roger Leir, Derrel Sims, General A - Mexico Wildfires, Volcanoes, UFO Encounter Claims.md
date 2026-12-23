@@ -378,7 +378,7 @@ Moreover, twenty to twenty-five seconds is a very, very long time. You concur wi
 Yes, and it just makes no sense why it would be a meteorite. Of course, as you'll find later in the story here, when the general begins to make his statement, as well as Roger telling the rest of the story, you'll see that there in fact was no meteorite.
 
 [00:50:32] Art Bell:  
-Uh huh. Roger.
+Uh huh. Roger?
 
 [00:50:33] Roger Leir:  
 That's the very peculiar thing I was going to mention was that when you stop and think about this logically, you know we've all seen meteorites shooting through the sky. You know why they're called shooting stars. You know as a kid you look for shooting stars.
