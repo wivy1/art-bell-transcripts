@@ -219,7 +219,7 @@ Girls' answers.
 Oh, really? And the answer was?
 
 [00:35:41] Caller 3 (Kurt):  
-And the answer was, which was the best answer I've had to date about Y2K, and something I agree very much with, and that is, anybody tries to tell you it's definitely not going to be anything at all is wrong. Anybody that tries to say it's going to be the end of the world is probably wrong too. It's somewhere in the middle, and nobody knows for sure.
+And the answer was, which was the best answer I've had to date about Y2K, and it's something I agree very much with, and that is, anybody tries to tell you it's definitely not going to be anything at all is wrong. Anybody that tries to say it's going to be the end of the world is probably wrong too. It's somewhere in the middle, and nobody knows for sure.
 
 [00:36:01] Art Bell:  
 Yeah, that's my take on it too. I have no idea what's going to happen now. This, I'm calling it a precursor event in Great Britain that got vastly underreported. Is, I think, a kind of an interesting indicator, don't you?
@@ -354,7 +354,7 @@ Well, I did, and I didn't. Because, Art, he started out to be a great man. He to
 One of the things when?
 
 [00:48:53] Jack Anderson:  
-In other words, well, my first tangle with him was over the mafia. He said there was no mafia. He denied that it existed. I had evidence that it did exist. I went out to prove it, and I talked to I think over half of the mafia Godfathers. I met them in their lair.
+In other words, well, my first tangle with him, Art, was over the mafia. He said there was no mafia. He denied that it existed. I had evidence that it did exist. I went out to prove it, and I talked to I think over half of the mafia Godfathers. I met them in their lair.
 
 [00:49:21] Art Bell:  
 May I ask you this? Why would he say there is no mafia? Why would he even say that?
@@ -456,7 +456,7 @@ Yeah, if you're going to denounce gays, it's best not to be.
 Yeah, that's definitely true. That's definitely true. But you still maintain, all in all, he built an agency that America was proud of.
 
 [00:54:37] Jack Anderson:  
-There is no question about it. We owe him our gratitude for that. Can be doggone glad we stopped him when we did.
+There is no question about it. We owe him our gratitude for that, and we can be doggone glad we stopped him when we did.
 
 [00:54:51] Art Bell:  
 Well, what was it specifically that caused him to say you were lower than regurgitated filth of vultures? Now that's pretty bad.
@@ -519,7 +519,7 @@ You stayed a lot longer than you planned to stay, didn't you?
 Yeah, I guess I would have been about thirty years old then.
 
 [00:57:30] Art Bell:  
-Yep, that's about the time when you're young enough, you're foolish enough. In retrospect, boy, I'll tell you, I don't know whether I would have done that. I mean, you had to worry that somebody in the middle of the night was going to show up, and you're going to end up out of windows or something like that.
+Yep, that's about the time when you're young enough, you're foolish enough. In retrospect, boy, I'll tell you, I don't know whether I would have done that. I mean, you had to worry that somebody in the middle of the night was going to show up, and you were going to end up out of windows or something like that.
 
 [00:57:47] Jack Anderson:  
 Well, we had Nixon's aide, G. Gordon Liddy, who.
@@ -693,7 +693,7 @@ Oh, a guy named Doug Cohn.
 Doug Cohn.
 
 [01:14:58] Jack Anderson:  
-Doug Cohn is my partner. Doug Cohn, does the column with me. He believes in the same things that I do. We don't agree on everything. We have some serious disagreements, but I tell you the truth, I'm concerned about the kids. I'm concerned. This priceless American inheritance, the many Americans have left to the schools to provide. The surveys show that the schools have failed us. I have established Utah State University, the School of the Future, because I'm so concerned about what they're teaching in school-they've banished God from the classrooms.
+Doug Cohn is my partner. Doug Cohn, does the column with me. He believes in the same things that I do. We don't agree on everything. We have some serious disagreements, but I'll tell you the truth, I'm concerned about the kids. I'm concerned. This priceless American inheritance, the many Americans have left to the schools to provide. The surveys show that the schools have failed us. I have established Utah State University, the School of the Future, because I'm so concerned about what they're teaching in school-they've banished God from the classrooms.
 
 [01:15:48] Art Bell:  
 Oh, I know.
@@ -1902,7 +1902,7 @@ Well, do you know what I think?
 When you've seen something like that, what do you think? Well, you know.
 
 [02:34:57] Jack Anderson:  
-Well, you have to believe your eyes, and I know your reputation, and I think that I've gotten to know you well enough to believe you completely. And you know what I think is happening. I think that we're under quarantine, and visitors from outer space, out of curiosity, are coming through to see what's going on here. I think they're curiosity seekers. I don't think that they're spying on us. I don't think they're going to do us any damage. I think that they are just curious because we have been shut off from the interplanetary system that the ancient prophets wrote about, believed in.
+Well, you have to believe your eyes, and I know your reputation, and I think that I've gotten to know you well enough to believe you completely. And do you know what I think is happening. I think that we're under quarantine, and visitors from outer space, out of curiosity, are coming through to see what's going on here. I think they're curiosity seekers. I don't think that they're spying on us. I don't think they're going to do us any damage. I think that they are just curious because we have been shut off from the interplanetary system that the ancient prophets wrote about, believed in.
 
 [02:35:44] Art Bell:  
 Have you ever told anybody else you believe this?
@@ -2178,7 +2178,7 @@ Well, I have been threatened a number of times, including by Moe Dalitz. Moe Dal
 Still, though, you got to take it somewhat seriously.
 
 [03:01:45] Jack Anderson:  
-But when I came to Las Vegas, I drove out with my wife and my kids in the station wagon, and I suddenly said to my wife, "You wait here. I'm going over to the Desert Inn." I went over to the Desert Inn. I asked for Moe Dalitz. He came down the lobby. He met me. I said, "I got your message. I thought that I would try to make it easier for you. What are you going to do about it?"
+But when I came to Las Vegas, I drove out with my wife and my kids in the station wagon, and I suddenly said to my wife, "You wait here. I'm going over to the Desert Inn." I went over to the Desert Inn. I asked for Moe Dalitz. He came down the lobby. He met me. I said, "I got your message. I thought that I would come and make it easier for you. What are you going to do about it?"
 
 [03:02:13] Art Bell:  
 What message? What message? What message?
