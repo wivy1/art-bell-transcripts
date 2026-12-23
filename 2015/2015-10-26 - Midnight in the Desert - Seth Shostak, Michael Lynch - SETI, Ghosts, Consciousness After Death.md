@@ -1142,7 +1142,7 @@ Well, that's a good point. I, you know, some remote viewers are full of baloney.
 Yes, I remember that show.
 
 [01:41:54] Art Bell:  
-That woman was astounding. All right, hold it right there. We've got a break coming up, short one. I'm Art Bell.
+That woman was astounding. All right, hold it right there. We've got a break coming up, short one. I'm Art Bell. Dr. Michael Lynch is my guest.
 
 [01:42:02] Art Bell:  
 And we do have a first-time caller line. Let me dig it out here, and, uh, let's see, our first-time caller line is area code 775-285-5800. Area code 775-285-5800. I know there's a lot of people out there that look at orbs and believe in orbs, and I have not been one of them. But I must say, what the doctor has captured on film here seems to me to be a very different sort of animal. Now, I had my producer look, doctor, for the sound you talked about. The I think it was sort of a grunt or a scream you mentioned that was on your website.
