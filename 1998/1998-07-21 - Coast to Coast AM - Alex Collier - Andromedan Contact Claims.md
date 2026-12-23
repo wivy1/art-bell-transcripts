@@ -670,7 +670,7 @@ And you know, my mother was the first to see me, and she came over and screamed 
 Okay, no, no, no. Wait a minute. Slow up here for a second. So you're saying, go through it again. You were in a field. You were lying down at about what time?
 
 [00:57:34] Alex Collier:  
-About one o'clock in the afternoon.
+At one o'clock in the afternoon.
 
 [00:57:35] Art Bell:  
 One o'clock in the afternoon. And the next thing you knew, it was what?
@@ -1405,7 +1405,7 @@ All right. Have you ever?
 You know, I look at the world. I look at what we've been taught, and is the world heading in a direction that is creating freedom, self, and voluntary introspection, and unconditional love? And the answer is no. It's going completely in the opposite direction.
 
 [01:54:20] Art Bell:  
-Well, now we get to the book I wrote, *The Quickening*. I wrote that over two years ago now, and I'm in many ways, you know, I have mixed emotions. I'm gratified that what I wrote seems to be accurate, but it scares the crap out of me. If you want to know the truth, I see what I wrote now. Right, we're right in the middle of it all coming true, day by day by day by day, it's happening all around us in every field of human endeavor. Things are spiraling up and out of control at an exponential rate. I called it the quickening. Call it whatever you want. It's real and it's happening now.
+Well, now we get to the book I wrote, *The Quickening*. I wrote that over two years ago now, and I'm in many ways, you know, I have mixed emotions. I'm gratified that what I wrote seems to be accurate, but it scares the crap out of me. If you want to know the truth, I see what I wrote now. Right, we're right in the middle of it all coming true, day by day by day by day, it's happening all around us in every field of human endeavor. Things are spiraling up and out of control at an exponential rate. I call it the quickening. Call it whatever you want. It's real and it's happening now.
 
 [01:55:02] Alex Collier:  
 We're reaching crisis point.
