@@ -71,7 +71,7 @@ It's the aswang, sir.
 That's it. That's it. But yeah, I've been. You know, I called during the earthquake we had here, and I wanted to talk to you about the radio waves then too. But it was a little too much going on then. But yeah, I just think it's real neat that I can pick you up from all over the place. It's amazing.
 
 [00:25:32] Art Bell:  
-Yes, you can. you You can just you can get us from virtually anywhere if you search hard enough. It's absolutely amazing what you can do. Just amazing. All right, my friend. Thank you very much for the call, and take care. We're going to go east of the Rockies to no, yes, east of the Rockies to John in Illinois. Hi, John.
+Yes, you can. you You can just you can get us from virtually anywhere if you search hard enough. It's absolutely amazing what you can do. Just amazing. All right, my friend. Thank you very much for the call. And take care. We're going to go east of the Rockies to no, yes, east of the Rockies to John in Illinois. Hi, John.
 
 [00:25:56] Caller 2 (John):  
 Hi, Art Bell. It's a great honor to talk to you. I wanted to talk to you. I've listened to you for ten years. Got a hundred questions, but I'll I'll narrow it down. First, have you heard of the Out There TV people? They're from Pahrump, Nevada.
@@ -1020,10 +1020,10 @@ Well, I think I think there's there's some merit to that idea. I wouldn't know h
 All right, what a wonderful interview you've been, Doctor Haisch. It's been a pleasure having you here. It truly has. I've very much enjoyed it, and I hope you'll come back and we will do it again.
 
 [02:39:36] Bernard Haisch:  
-Let's do it again,
+Let's do it again.
 
 [02:39:38] Art Bell:  
-Doctor Haisch. Have a good night.
+Doctor Haisch, have a good night.
 
 [02:39:39] Bernard Haisch:  
 Thank you.
