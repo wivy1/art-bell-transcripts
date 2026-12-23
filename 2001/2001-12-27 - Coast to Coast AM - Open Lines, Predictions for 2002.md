@@ -2071,7 +2071,7 @@ Yeah.
 Now, I get a hero's welcome.
 
 [02:13:07] Art Bell:  
-Yeah, you're in demand now, right?
+Now, you're in demand now, right?
 
 [02:13:09] Caller 30:  
 They dust off the seat; they're ready for me. So it's been very very nice in that aspect. But a lot more people are going to start traveling a lot more. And another problem you're going to see is at the security checkpoints. You're
