@@ -1357,7 +1357,7 @@ Puyallup up, Washington. Pull you up. Yeah, I'm familiar with it. All right. Wel
 Awesome. Thank you, Art.
 
 [01:30:12] Art Bell:  
-Right. Take care. And that's the way you do it. Get close to the computer. Get it set up, and you're all set. Now, I'm seeing it suggested to me that she unplugged the USB headset that she's got plugged in and plug it back in again. Maybe it is a USB connected problem. Weird.
+Right. Take care. And that's the way you do it. Get close to the computer. Get it set up, and you're all set. Now, I'm seeing it suggested to me that she unplug the USB headset that she's got plugged in and plug it back in again. Maybe it is a USB connected problem. Weird.
 
 [01:30:33] Art Bell:  
 On the phone, you're on the air. Hello.
