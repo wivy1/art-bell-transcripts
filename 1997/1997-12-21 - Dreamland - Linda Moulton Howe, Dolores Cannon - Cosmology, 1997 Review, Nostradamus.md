@@ -587,7 +587,7 @@ Yes.
 And from this point, I guess we're going to begin to move forward. And I guess you can give us the highlights, can't you?
 
 [00:51:57] Dolores Cannon:  
-Yes. Well, one thing he said he was giving us. You know, a lot of people don't like the prophecies because they say that they are doom and gloom.
+Yes. Well, one thing he said, he said he was giving us. You know, a lot of people don't like the prophecies because they say that they are doom and gloom.
 
 [00:52:04] Art Bell:  
 Right.
@@ -596,7 +596,7 @@ Right.
 He said he was giving us the worst case scenarios. What would happen if mankind didn't do something to stop these things? In order to shake them up, he was going to have to give them the worst. He said, if I tell you the most horrible things mankind can do to himself, will you do something to stop it? That was the whole purpose of the communication was to tell us what was going to happen so we could do something about it.
 
 [00:52:31] Art Bell:  
-Right, then when we return after the bottom of the hour, what I would like you to do, if you're willing, is to give us sort of a summary of what the worst case scenario is.
+All right, then when we return after the bottom of the hour, what I would like you to do, if you're willing, is to give us sort of a summary of what the worst case scenario is.
 
 [00:52:44] Dolores Cannon:  
 Okay.
