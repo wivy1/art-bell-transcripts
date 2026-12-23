@@ -949,10 +949,10 @@ Well, I'm breathless. I almost don't know what to say. I mean, these pictures st
 Well, Art called me this morning, Robert. He, I was very chastened. It was like I've got to show you this secret stuff, and don't you tell anybody. But oh my God! And I you know logged on the web live when he was on the phone, and sure enough, his awe was vindicated.
 
 [01:41:42] Art Bell:  
-Richard, you and I are going to do a show Tuesday night, Wednesday morning. Yes. And we will go into this and many many other things at that time. I really appreciate your coming on though this morning just to give us your
+Richard, you and I are going to do a show Tuesday night, Wednesday morning. Yes. And we will go into this and many many other things at that time. I really appreciate your coming on though this morning just to give us your reaction.
 
 [01:41:56] Richard C. Hoagland:  
-Reaction. Well, I am heartened that we're making progress. The Cydonia announcement yesterday is good news. If they follow up, this is astonishingly correlative. Robert, you and I obviously need to talk off the air. That would be very good. And to compare some notes.
+Well, I am heartened that we're making progress. The Cydonia announcement yesterday is good news. If they follow up, this is astonishingly correlative. Robert, you and I obviously need to talk off the air. That would be very good. And to compare some notes.
 
 [01:42:11] Art Bell:  
 Yeah, just in case you don't have,
