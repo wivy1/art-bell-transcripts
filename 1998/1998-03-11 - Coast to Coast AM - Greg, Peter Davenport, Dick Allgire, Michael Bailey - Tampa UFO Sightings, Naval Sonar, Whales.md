@@ -457,7 +457,7 @@ That'll be fine.
 [00:40:42] Art Bell:  
 All right, good. Peter Davenport is with us right now from the UFO Reporting Center, the National UFO Reporting Center in Seattle, and we will talk about much more right after the news. We're also tracking this sonic testing that's going on in the world's oceans, and had a remarkable report from Dick Allgire in Hawaii. So we'll pick up on that as well. And I'm wanting to hear from anybody, any Greenpeace person out there would like to follow up. My fax number is 702, 702-727-8499. This is Coast to Coast AM.
 
-[00:41:26] Ross Mitchell:  
+[00:41:26] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499. 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [00:42:03] Art Bell:  

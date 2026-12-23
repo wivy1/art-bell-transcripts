@@ -13,7 +13,7 @@ And a check of the KOMO 24-hour traffic network for this late Wednesday evening.
 [00:01:55] Unknown Speaker 1:  
 He's intriguing. He's captivating, and he can stay up really late. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
-[00:02:54] Ross Mitchell:  
+[00:02:54] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [00:03:06] Art Bell:  
@@ -475,7 +475,7 @@ Taking a look at the KOMO 24-hour traffic network. So far, things in the Seattle
 [01:00:50] Unknown Speaker 1:  
 Now Coast to Coast with Art Bell on KOMO News Talk 1000.
 
-[01:01:16] Ross Mitchell:  
+[01:01:16] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wild Card Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:01:59] Art Bell:  

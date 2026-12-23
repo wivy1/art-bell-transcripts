@@ -1797,7 +1797,7 @@ If you want to know what's really going on in Springfield, the State Journal-Reg
 [03:06:41] Unknown Speaker 2:  
 970 WMAY Satellite Weather brought to you by Jim Xamis in Lincoln, looking for a few good people. Call 732-2111. Windy and much cooler overnight. A low of 45. Cooler on Thursday with a high of just 62. Friday, high 65. Hot talk 970 WMAY.
 
-[03:07:28] Ross Mitchell:  
+[03:07:28] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the wild card line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [03:07:44] Art Bell:  

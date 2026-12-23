@@ -1720,7 +1720,7 @@ Now in the world of C, you know the suppression world, you don't go to the inven
 [01:47:38] Art Bell:  
 All right, look, we're at the top of the hour. You're going to have to hold it right there. I want everybody to get up to my website. `www.artbell.com`. You have got to see this book signing in Denver and the 777 photos. They're totally awesome. All right, in some markets back with Tom Bearden, Richard C. Hoagland. The headline for this program ought to be the weather control statements now verified. The weapons statements. Can you imagine our Thresher blown up that way? That long ago. This is Coast to Coast AM.
 
-[01:49:56] Ross Mitchell:  
+[01:49:56] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [01:50:19] Art Bell:  
