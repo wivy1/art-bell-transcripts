@@ -196,7 +196,7 @@ Well, yeah, that's exactly it. In other words, the fact that they are selling a 
 I think Ed Dames is great.
 
 [00:12:20] Art Bell:  
-You think he's great?
+You think he's great, huh?
 
 [00:12:21] Caller 2:  
 I think he's - he put - when he was on, he put a very, very credible- He had his facts straight.
