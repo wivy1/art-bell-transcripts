@@ -2742,7 +2742,7 @@ Plus, we have a whole book of Mark found in around 120, our college date of 125 
 
 I've heard this theory before and questioned people about it, and they insist on it. But then, when you present with the fact that the New Testament can be recovered from documents before the time they say they were changed, they just kind of go on and don't discuss it anymore.
 
-[02:52:55] John Lear:  
+[02:52:53] John Lear:  
 Well, they may be recovered, but they're not in the King James version.
 
 [02:52:56] Caller 35 (Mike):  
