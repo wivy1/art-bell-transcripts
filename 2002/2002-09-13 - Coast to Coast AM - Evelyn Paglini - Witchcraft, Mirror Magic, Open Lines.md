@@ -29,7 +29,7 @@ All right. This is Jason in Door County.
 Hi, Jason.
 
 [00:23:48] Caller 1 (Jason):  
-First of all, I appreciate the line. Second, I got to say I don't get to listen to you very often, so if my theory's been discussed already, feel free to cut me off. The topic of zero point energy,
+First of all, I appreciate the line. Second, I got to say I don't get to listen to you very often, so if my theory's been discussed already, feel free to cut me off. On the topic of zero point energy,
 
 [00:24:02] Art Bell:  
 Yes,

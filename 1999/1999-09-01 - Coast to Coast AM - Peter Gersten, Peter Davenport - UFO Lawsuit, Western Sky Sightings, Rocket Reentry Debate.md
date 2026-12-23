@@ -278,7 +278,7 @@ No, no, indeed not. So you've got some audio for us?
 Yeah, let me play one short clip. I think is about forty seconds. This comes from a family in Chico, California. I think mother and four children were able to see the objects and they counted them. Let's just go to the cut. Here we go.
 
 [00:23:09] Unknown Speaker 1 (recording):  
-Wednesday night at 9:34, and my boys and I were just outside and saw a group of glittery-tailed UFOs going from northwest to southeast across our from horizon to horizon. It took- they were visible for probably a minute, a minute and a half.
+It's Wednesday night at 9:34, and my boys and I were just outside and saw a group of glittery-tailed UFOs going from northwest to southeast across our from horizon to horizon. It took- they were visible for probably a minute, a minute and a half.
 
 [00:23:33] Art Bell:  
 Listen to that.
@@ -338,7 +338,7 @@ So is mine.
 Interestingly, so if somebody could please email my webmaster, that would be Keith Rowland, `webmaster@artbell.com`. I would like to know how extensive the power failure is. I don't know, for example, whether they have power in Las Vegas or not, and I would like to know. I have no idea how extensive the outage is, whether it's related or not. But you go right ahead with more.
 
 [00:26:22] Peter Davenport:  
-Let me go to another cut that comes in from Novato, California, again just north of San Francisco. Comes in from a young woman who is driving with her husband. I think they were going east on Route 37, and this is what she describes that the two of them saw. Here we go, Novato, California.
+Let me go to another cut that comes in from Novato, California, again just north of San Francisco. Comes in from a young woman who was driving with her husband. I think they were going east on Route 37, and this is what she describes that the two of them saw. Here we go, Novato, California.
 
 [00:26:38] Unknown Speaker 2 (recording):  
 Which was a series of three glowing trails slowly moving across the sky at a low altitude, and we I watched one of them break off, and so these looked like they were heading south across the sky, maybe southeast, and I watched one break off from that configuration and go off into an easterly direction. And we pulled over on the side of the highway to see what was happening with that. And just as we pulled over, they actually just completely disappeared from view.
@@ -605,7 +605,7 @@ Are you talking to me now?
 Yes, I'm sorry, Peter Davenport. I better say that.
 
 [00:49:10] Peter Davenport:  
-When we were approached by these people and they requested the meeting, one proviso they requested was that they did not want members of the press knocking on their door, and they said, Peter, we would like to meet, but can we do it in such a fashion that you do not reveal who we are? Well, I consented to that, Art. I explained to them that we do handle privileged information, probably on a daily basis, with regard to not revealing personal information about the people who contact us without their express permission. If we get their permission, of course, we give out name, telephone number, and so on. For example, for purposes of investigation, at Peter's request, I went back to these people and I explained to them that Peter Gersten had a case in federal court. He was very interested in talking to them or knowing who they were, and I did consent to Peter's request to try to get them to go public, contact Peter. I've exchanged probably three or four emails with them, and they have declined to do that. They do not want publicity, and it's that simple.
+When we were approached by these people and they requested the meeting, one proviso they requested was that they did not want members of the press knocking on their door, and they said, Peter, we would like to meet, but can we do it in such a fashion that you do not reveal who we are? Well, I consented to that, Art. I explained to them that we do handle privileged information, probably on a daily basis, with regard to not revealing personal information about the people who contact us without their express permission. If we get their permission, of course, we give out name, telephone number, and so on. For example, for purposes of investigation, at Peter's request, I went back to these people and I explained to them that Peter Gersten had a case in federal court. He was very interested in talking to them or knowing who they were, and I did consent to Peter's request to try to get them to go public or to contact Peter. I've exchanged probably three or four emails with them, and they have declined to do that. They do not want publicity, and it's that simple.
 
 [00:50:25] Art Bell:  
 So then, short of a subpoena, I know you said if you were subpoenaed, you would come forward with the information. But short of that, you gave your word as a man, as an investigator, that you wouldn't reveal your source.
@@ -848,7 +848,7 @@ One radio station.
 We'll come back to all of this, but there's a couple of things I really, really want to get on the air tonight. One is your new website, which we have linked from my website, of course. But it's a major new website just put together with the help of the genius of websites, and that's Keith Rowland, my webmaster, and he's put a website together for you. What do you think of it, Peter?
 
 [01:09:22] Peter Gersten:  
-What do I think of it? I'm amazed. I tell you, it's been a really bad day, except for Keith. Keith is a wizard, a web wizard. He is unbelievable.
+What do I think of it? I'm amazed. I'll tell you, it's been a really bad day, except for Keith. Keith is a wizard, a web wizard. He is unbelievable.
 
 [01:09:32] Art Bell:  
 I know. I know he is the best, actually, and so it's all together. And what is the website address?
