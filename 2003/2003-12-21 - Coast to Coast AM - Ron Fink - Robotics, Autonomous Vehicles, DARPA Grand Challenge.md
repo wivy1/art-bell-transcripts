@@ -590,7 +590,7 @@ Sort of. We wore pretty grubby clothes, or I guess translates just into my regul
 Right, but you're supposed to look dejected, right?
 
 [00:28:45] Caller 3 (Eric):  
-Probably never got that close to our faces. I mean, we were part of masses of tired refugees. Like in one scene, we had to carry bags of rice. There were supposed to be fifty kilo bags of rice from the U.S. Army truck passing them out.
+Probably never got that close to our faces. I mean, we were part of masses of tired refugees. Like in one scene, we had to carry bags of rice. They were supposed to be fifty kilo bags of rice from the U.S. Army truck passing them out.
 
 [00:28:59] Art Bell:  
 Well, the trailer is kick butt.

@@ -366,7 +366,7 @@ Oh, hi, Art. Can you hear me okay?
 I hear you well. Okay. Yes.
 
 [00:55:33] Caller 9 (Steve):  
-Okay. I'll get a little closer. The producer said that maybe it wasn't coming in too clearly. As I agree with Kissinger about we can't win over there. Things are getting chaotic-
+Okay. I'll get a little closer. The producer said that maybe I wasn't coming in too clearly. As I agree with Kissinger about we can't win over there. Things are getting chaotic-
 
 [00:55:45] Art Bell:  
 No, wait a minute. What Kissinger said was we cannot win militarily. Now, I just don't buy that.

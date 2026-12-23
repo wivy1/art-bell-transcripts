@@ -1586,7 +1586,7 @@ Oh, hey, good morning. Thanks for putting me on.
 Sure.
 
 [02:22:47] Caller 26 (Carolyn):  
-And first, Art, congratulations on the blessed event. We're all looking forward to it.
+And first, our congratulations on the blessed event. We're all looking forward to it.
 
 [02:22:53] Art Bell:  
 On pins and needles here.
