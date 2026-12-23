@@ -1433,7 +1433,7 @@ Stole my life. Stole my life. Yeah.
 Wow.
 
 [01:31:38] David John Oates:  
-Interesting. And I actually think in his second interview he gave something away. I actually think he does have some knowledge of something, but he uses or he did in the past or something, but he uses his own words. He beefs it up. And this next one would cause some people to think too.
+Interesting. And I actually think in his second interview he gave something away. I actually think he does have some knowledge of something, but he uses or he did in the past or something, but to use his own words, He beefs it up. And this next one would cause some people to think too.
 
 [01:31:59] Art Bell (recording):  
 Atlantis. Atlantis. Atlantis that was destroyed. Because there was no intervention or what?
@@ -1463,7 +1463,7 @@ Well, I have no way of knowing whether one word of what you have said is true, b
 Well, thank you very much.
 
 [01:32:48] David John Oates:  
-He says, "Well, thank you very much." Macquistsy says, "I'm arrogant." I'm arrogant. I'm arrogant. I'm arrogant.
+Well, he says, "Well, thank you very much." Macquistsy says, "I'm arrogant." I'm arrogant. I'm arrogant. I'm arrogant.
 
 [01:32:57] Art Bell:  
 Oh boy, is that clear?
