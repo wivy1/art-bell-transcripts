@@ -28,13 +28,13 @@ They show incredibly cracked ice. They show an incredibly jumbled surface that i
 I actually heard somebody say there may be more water on Europa than there is on Earth. Could that be?
 
 [00:01:53] Richard C. Hoagland:  
-Actually, if you do a volume calculation, Europa is about the size of our moon, two thousand miles across. The ocean is supposed to be on the order of sixty miles deep. So if you do a volume calculation, the oceans on the Earth are only a few miles deep. The deepest site is the Mariana's Trench, which is about five miles. You take the surface area, take the volume, you do all that simple high school stuff of you know solid geometry, and it turns out that the oceans of Europa probably have more volume. There's more water on Europa tonight than there is all over the Earth. What Nightline did not get into, they had a really intriguing discussion. They had three scientists. They had Dr. Greeley, who was the geologist on the team, one of the geologists. They had Wes Huntress, who's deputy administrator for NASA and headquarters for space science, who's very aggressively pursuing missions now to Europa, and they had Richard Barronson, former head of the American University and now an astronomer in the astronomy department at the American University in Washington D.C.
+Actually, if you do a volume calculation, Europa is about the size of our moon, two thousand miles across. The ocean is supposed to be on the order of sixty miles deep. So if you do a volume calculation, the oceans on the Earth are only a few miles deep. The deepest site is the Mariana's Trench, which is about five miles. You take the surface area, take the volume, you do all that simple high school stuff of you know solid geometry, and it turns out that the oceans of Europa probably have more volume. There's more water on Europa tonight than there is all over the Earth. What Nightline did not get into, they had a really intriguing discussion. They had three scientists. They had Dr. Greeley, who was the geologist on the team, one of the geologists. They had Wes Huntress, who's deputy administrator for NASA and headquarters for space science, who's very aggressively pursuing missions now to Europa, and they had Richard Berendzen, former head of the American University and now an astronomer in the astronomy department at the American University in Washington D.C.
 
 [00:02:57] Art Bell:  
 Yes,
 
 [00:02:57] Richard C. Hoagland:  
-I've been. Who I have debated with on the Mars issue and who, of course, has become rather antagonistic, and Wes Huntress is not exactly in my corner either. And when Ted announced that I was the one who had predicted this, to come up with a concept seventeen years ago, you could see Wes Huntress really gulp. But they they they toughed it out and they discussed the extraordinary possibilities, and they were extraordinarily conservative. I mean, what I would like to do when we come back on next week is to lim out what I think is really waiting for us, and the fact that there is an aggressive NASA effort now to go to Europa to send missions. Huntress was talking about going into orbit and taking pictures. Greeley was talking about getting down to the surface and drilling through the ice, and Ted said querulously, " Well, how exactly do you, by remote control, go down through several miles of ice? And Hunter's kind of let the cat out of the bag when he said, " Well, we've been doing some interesting things in the Antarctic along these lines." What has NASA been doing in the Antarctic?
+I've been. Who I have debated with on the Mars issue and who, of course, has become rather antagonistic, and Wes Huntress is not exactly in my corner either. And when Ted announced that I was the one who had predicted this, to come up with a concept seventeen years ago, you could see Wes Huntress really gulp. But they they they toughed it out and they discussed the extraordinary possibilities, and they were extraordinarily conservative. I mean, what I would like to do when we come back on next week is to lim out what I think is really waiting for us, and the fact that there is an aggressive NASA effort now to go to Europa to send missions. Huntress was talking about going into orbit and taking pictures. Greeley was talking about getting down to the surface and drilling through the ice, and Ted said querulously, " Well, how exactly do you, by remote control, go down through several miles of ice? And Huntress kind of let the cat out of the bag when he said, " Well, we've been doing some interesting things in the Antarctic along these lines." What has NASA been doing in the Antarctic?
 
 [00:03:58] Art Bell:  
 Good question.
@@ -292,7 +292,7 @@ Well, some to an extent, what had happened was there was a prior agreement as to
 I see. And
 
 [00:19:15] René Barnett:  
-Anyone else that Rucker Pictures has shown the video to outside of that group, they had special nondisclosure agreements which they signed. There wasn't one of those on hand, and so that was the deal. It was unfortunate. I would have personally liked for Doctor Lair to have taken a look at it, and of course Strange Universe had no objection to it, but it was a legal matter, and we just had no control over it that that day.
+Anyone else that Rocket Pictures has shown the video to outside of that group, they had special nondisclosure agreements which they signed. There wasn't one of those on hand, and so that was the deal. It was unfortunate. I would have personally liked for Doctor Lair to have taken a look at it, and of course Strange Universe had no objection to it, but it was a legal matter, and we just had no control over it that that day.
 
 [00:19:41] Art Bell:  
 Gotcha. All right, Renee, what is your take? Before I get Whitley's, you've seen it probably more times than anybody else, I would imagine, since it's now in your hands or anybody else I can talk to. So I'd like to know just your impressions, Renee. What do you think of this video?
@@ -1000,16 +1000,13 @@ All right, there is a designation at the bottom of the still photograph I've got
 Idea what any of that means.
 
 [01:07:30] Art Bell:  
-Was that was that present through the entire?
+Was that was that present through the entire video?
 
 [01:07:33] Whitley Strieber:  
 Yes, it is, and there's also
 
-[01:07:35] Art Bell:  
-A
-
 [01:07:35] Whitley Strieber:  
-Counter reading out along the bottom. Let me get back to the description of the video, if I may.
+A counter reading out along the bottom. Let me get back to the description of the video, if I may.
 
 [01:07:43] Art Bell:  
 Go ahead.
