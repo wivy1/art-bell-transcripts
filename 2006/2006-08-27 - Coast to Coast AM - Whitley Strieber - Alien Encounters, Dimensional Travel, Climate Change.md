@@ -231,10 +231,10 @@ Hi, Linda.
 Hi. What makes my experience really unique? I happen to be blind from birth, and my physical sight situation - I've only been able to see light out of one eye, and so what makes this really weird? Between the ages of four and seven, I would be awakened in the middle of the night, and I would see things, lights, beings of light, out of both eyes. It started out. The first time it happened, I would just see lights, and of course, I didn't know what I was, you know, experiencing. And I ran to my mom out in the living room. "Mommy, mommy, I see bugs in my bed," and of course, that's you know, she confirmed that, no, I - there were no bugs, there were no lights.
 
 [00:29:52] Art Bell:  
-And you're sure it wasn't a dream, just a bad dream, right?
+And you're sure it wasn't a dream, just a bad dream?
 
 [00:29:55] Caller 5 (Linda):  
-Exactly. But then when it kept on happening, first, it was as if a presence would show me shapes. Like first, the little dot of light would be about the size of a dime, and then it would get bigger and be the size of my pillow and more intense in quality. I never have seen color, so I don't. It looked like sunlight, except more intense. And then gradually, as I got older, I would see beings that were made out of light.
+Right, exactly. But then when it kept on happening, first, it was as if a presence would show me shapes. Like first, the little dot of light would be about the size of a dime, and then it would get bigger and be the size of my pillow and more intense in quality. I never have seen color, so I don't. It looked like sunlight, except more intense. And then gradually, as I got older, I would see beings that were made out of light.
 
 [00:30:31] Art Bell:  
 Linda, do you think that you were? Do you think you were seeing these with some kind of actual, suddenly restored vision, or do you think you were seeing them in your mind?
@@ -742,10 +742,10 @@ Coming to you from a land where it's a little after four o'clock in the afternoo
 Well, I'm ready.
 
 [02:01:13] Art Bell:  
-Okay, then here they come. Wildcard line, you are on the air with Whitley Strieber. Hello.
+Okay, then here they come. Wildcard line, you are on the air with Whitley Strieber.
 
 [02:01:18] Caller 8 (George):  
-Hi, Art, and Whitley. My name is George. I'm from Ohio, and I've been an abductee all my life. It happened to me first when I was five years old in 1951. Again, when I was 21 years old in 1967, after I just returned from Vietnam and was at a duty station in California, that experience I remember totally, and did get help with regression on the examination part. I got to say that I was scared to death when I realized where I was, and this person stepped into the light, and I saw him. I couldn't talk, but I thought, "Oh my God, I'm going to die!" And immediately, this being in my head said, "You're not going to die. You're going to be just fine. We're going to do a few things, and we're going to put you back where we found you." And my fear was completely gone; it was like it was old home week. But what I wanted to stress was, I had a very spiritual experience during this abduction, and I do have some knowledge of the subject since I'm involved, and I'm here to help if you need it, and I can email you.
+Hello. Hi, Art, and Whitley. My name is George. I'm from Ohio, and I've been an abductee all my life. It happened to me first when I was five years old in 1951. Again, when I was 21 years old in 1967, after I just returned from Vietnam and was at a duty station in California, that experience I remember totally, and did get help with regression on the examination part. I got to say that I was scared to death when I realized where I was, and this person stepped into the light, and I saw him. I couldn't talk, but I thought, "Oh my God, I'm going to die!" And immediately, this being in my head said, "You're not going to die. You're going to be just fine. We're going to do a few things, and we're going to put you back where we found you." And my fear was completely gone; it was like it was old home week. But what I wanted to stress was, I had a very spiritual experience during this abduction, and I do have some knowledge of the subject since I'm involved, and I'm here to help if you need it, and I can email you.
 
 [02:02:37] Whitley Strieber:  
 Well, sure, you can. It's simple to email me. You can email me at `whitley@unknowncountry.com`. Now let's ask - let me ask you -
