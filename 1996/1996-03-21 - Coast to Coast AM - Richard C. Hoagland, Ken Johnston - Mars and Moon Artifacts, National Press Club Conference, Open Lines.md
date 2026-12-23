@@ -474,7 +474,7 @@ All right, we will do that then.
 [00:42:44] Richard C. Hoagland:  
 The more folks we get, the better the system will get.
 
-[00:42:45] Art Bell:  
+[00:42:46] Art Bell:  
 You got to hold on, Richard. All right, both of you hold on. We'll be back to you shortly.
 
 [00:44:05] Art Bell:  
