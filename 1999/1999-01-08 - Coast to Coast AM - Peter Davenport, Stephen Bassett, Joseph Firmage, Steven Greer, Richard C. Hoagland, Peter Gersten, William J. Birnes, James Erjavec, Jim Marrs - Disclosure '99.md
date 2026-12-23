@@ -151,7 +151,7 @@ Yeah.
 Let us give out your contact number.
 
 [00:14:14] Peter Davenport:  
-Yeah, I give a telephone number and I'll also give out our website. People can submit reports over the internet to us. Now we're getting about fifty a day. Art,
+Yeah, I'll give a telephone number and I'll also give out our website. People can submit reports over the internet to us. Now we're getting about fifty a day. Art,
 
 [00:14:25] Art Bell:  
 Okay,
@@ -1067,7 +1067,7 @@ Answer is because number one, he firmly said later in the letter that was it. He
 But he's been identified already.
 
 [02:13:45] Art Bell:  
-Well, I don't want it to be all over, and I don't want him named.
+Well, I don't want it to be all over, and I don't want him named here.
 
 [02:13:47] Peter Gersten:  
 No, I'm not going to name him. I'm just saying he was mentioned on the internet. And the point is, the people that he refers to in that letter, they know who it is. In other words, if he gives them as much credit as he is, then they definitely know who it is.
@@ -1206,7 +1206,7 @@ This brings up an interesting thing you have in common with Bill Birnes, and tha
 [02:27:28] William J. Birnes:  
 Well, I'll tell you. I'll tell you. This even gets more astounding for this reason: when Phil was testifying before Robert Dornan's House Committee on POWs that were not returned from the Korean War, Time and Newsweek magazine did profiles of the man. When this whole flap happened with Senator Strom Thurmond, and he was a guy who was born 34 years after the impeachment of Andrew Johnson, who's swearing in Chief Justice Rehnquist at the impeachment hearings. I mean, talk about history. When this man claimed he didn't understand what book he was writing a foreword to, that got The Day After Roswell on page one of the New York Times, and we hit page one twice. Page one because Strom Thurmond denied that he knew what he was writing about when he wrote the foreword for the book. So this is fascinating stuff. That's how you get into the news media.
 
-But I can tell you this from personal experience: the news media shy away, especially the television news media, shy away from anything that can compromise the corporations that own the TV news. I mean, when you realize that CBS is owned by Westinghouse, a defense contractor, NBC is owned by General Electric, a defense contractor, ABC is owned by the Disney company, who really deals with a lot of the regulatory commissions in Washington, and is an international corporation and has dealings with China and other countries. It is no wonder that these reporters and reporters from newspapers are going to rely on access journalism. That is to say, they report the wrong news, they get denied access by the very organizations that can help put them give them a good byline. So they're going to play ball. That's why these stories don't appear.
+But I can tell you this from personal experience: the news media shy away, especially the television news media, shy away from anything that can compromise the corporations that own the TV news. I mean, when you realize that CBS is owned by Westinghouse, a defense contractor, NBC is owned by General Electric, a defense contractor, ABC is owned by the Disney company, who really deals with a lot of the regulatory commissions in Washington, and is an international corporation and has dealings with China and other countries. It is no wonder that these reporters and reporters from newspapers are going to rely on access journalism. That is to say, if they report the wrong news, they get denied access by the very organizations that can help put them give them a good byline. So they're going to play ball. That's why these stories don't appear.
 
 [02:29:26] Stephen Bassett:  
 You've just given our listeners an incredibly good reason to get to the Paradigm Clock website and start signing up for that congressional hearing petition. Get their name on record, James. There was a lot of tension and a lot of tough times there between the SPSR group and NASA and the JPL laboratories. There was a lot of odd behavior, difficult communications. Where are things now? Obviously, they're kind of off the hook for a while. Is there still some tension between you all and NASA JPL? Are they communicating with you? What's happening there?
@@ -1288,7 +1288,7 @@ Exactly.
 I thought that's what you were going to say.
 
 [02:38:40] Stephen Bassett:  
-Jim and I are going to talk about a number of things later on toward the end of the program. But I wanted to give James a chance to say a little bit more about SPSR's mission and and the book, educate people a little bit who may not know that a lot of mainstream scientists, a lot of mainstream engineers, have been studying face intently and have by no means put this issue aside, as explained.
+Jim and I are going to talk about a number of things a little later on toward the end of the program. But I wanted to give James a chance to say a little bit more about SPSR's mission and and the book, educate people a little bit who may not know that a lot of mainstream scientists, a lot of mainstream engineers, have been studying face intently and have by no means put this issue aside, as explained.
 
 [02:39:03] James Erjavec:  
 Okay, well let me plug the book, The Case for the Face. Probably the easiest way to get it is to go to Amazon.com and my website. You can access through Art Bell's website is probably the simplest way to do that at this point.
@@ -1380,7 +1380,7 @@ Well, one of the places that we're putting to use a saganism billions and billio
 That's a good question, James. Is the space station money well spent?
 
 [02:47:11] James Erjavec:  
-I don't know. I'm not really up too much on it. I don't know. It is a lot of money. I'm not sure what their whole you know what the goal is there. I mean what you know space station for what? Are we then going to plan to move to the moon from there? We're going to plan a mission to Mars? Is this something we don't know? It's kind of you know we're just going to float some people around for a while. I don't know. You know this. What kind of studies are they doing? I mean why make all these studies you know in a you know gravity free condition if you don't plan on doing something with that?
+I don't know. I'm not really up too much on it. I don't know. It is a lot of money. I'm not sure what their whole you know what the goal is there. I mean what you know space station for what? Are we then going to plan to move to the moon from there? Are we going to plan a mission to Mars? Is this something we don't know? It's kind of you know we're just going to float some people around for a while. I don't know. You know this. What kind of studies are they doing? I mean why make all these studies you know in a you know gravity free condition if you don't plan on doing something with that?
 
 [02:47:39] Art Bell:  
 Well here here's the $64,000 question. I'll move back in time. Have we received our value from the space shuttle? And in answering that question, you really answer whether or not a space station that's going to cost a whole lot more is worth doing.
