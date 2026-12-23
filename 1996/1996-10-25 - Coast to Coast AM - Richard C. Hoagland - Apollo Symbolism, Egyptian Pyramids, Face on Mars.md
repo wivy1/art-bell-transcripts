@@ -620,13 +620,7 @@ Well, I could never be let in, and I obviously would like to be there. But in in
 So you're going to blow our invitation, huh?
 
 [00:45:49] Richard C. Hoagland:  
-Well,
-
-[00:45:50] Art Bell:  
-Maybe
-
-[00:45:51] Richard C. Hoagland:  
-Mine. I don't know whether it's yours.
+Well, maybe mine. I don't know whether it's yours.
 
 [00:45:54] Richard C. Hoagland:  
 Anyway.
