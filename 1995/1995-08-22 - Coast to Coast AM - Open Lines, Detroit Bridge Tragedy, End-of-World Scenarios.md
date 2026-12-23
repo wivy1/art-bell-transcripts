@@ -3075,7 +3075,7 @@ You ever heard of that place?
 I have. Yes.
 
 [03:11:15] Caller 43:  
-Yeah, and she was tossing the fish market.
+Yeah, and she was tossing fish at the fish market.
 
 [03:11:19] Art Bell:  
 She was.

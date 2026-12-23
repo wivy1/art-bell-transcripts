@@ -793,7 +793,7 @@ Hello Fred.
 Yep.
 
 [00:36:46] Art Bell:  
-This is Art Bell. Are you doing, sir?
+This is Art Bell. How you doing, sir?
 
 [00:36:49] Caller 7 (Fred):  
 Well, I'm doing just fine.

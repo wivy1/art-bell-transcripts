@@ -267,7 +267,7 @@ That's true.
 Think of the automobile market. The automobile industry in the 1920s had a had a shakeout, and out of that shakeout came Ford and General Motors. By the 1940s, we're still in that early era. The basic players of cyberspace are not in place yet. People don't realize how infant, what kind of infant technology we're facing right now, and so the basic players, the infrastructure, the lay of the land, is not in place yet.
 
 [00:25:29] Art Bell:  
-Boy, it sure yeah, but it sure is. I heard that a stocker stocks on the Nasdaq were worth more than all of our you know GM and Ford and Chrysler and all of that thrown together. The worth that they had collected toward the building of this thing that's ahead of us.
+Boy, it sure yeah, but it sure is. I heard that a stock or stocks on the Nasdaq were worth more than all of our you know GM and Ford and Chrysler and all of that thrown together. The worth that they had collected toward the building of this thing that's ahead of us.
 
 [00:25:46] Michio Kaku:  
 Right. Well, I think there's going to be a shakeout, and I think certain people will be burned. However, I think other people will be investing in the future General Motors of cyberspace, and so I think we're going to see the turmoil that also happened in the automobile industry.

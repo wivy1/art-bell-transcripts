@@ -875,7 +875,7 @@ Well, you're in Des Moines, which is actually among cities, probably a pretty go
 A mobile home and a well.
 
 [01:25:29] Gary North:  
-Yeah, it sound like a lot of money, and compared to what most people have in their 401(k)s, it isn't a lot of money. But people won't do it.
+Yeah, it doesn't sound like a lot of money, and compared to what most people have in their 401(k)s, it isn't a lot of money. But people won't do it.
 
 [01:25:37] Art Bell:  
 Well, that's what I've got-a mobile home and a well.
