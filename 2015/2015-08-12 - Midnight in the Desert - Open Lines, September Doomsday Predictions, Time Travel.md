@@ -185,7 +185,7 @@ Of course not. We're looking at what, 2 feet in the next 50 years? So a good por
 Yeah, we'll be kind of high and dry. I'm afraid all the people that live in the Miami area will be coming up here.
 
 [00:19:34] Art Bell:  
-Uh huh. Interesting. So many people are trying to get through on Skype. My Skype just said I give up. It didn't say that. It just said it has stopped working. I'm sorry. And people calling on Skype, you're going to have to. I'm going to have to bring the program up again. That's really weird to get so many calling in. It just goes. I give up.
+Uh huh. Interesting. So many people are trying to get through on Skype. My Skype just said I give up. It didn't say that. It just said it has stopped working. I'm sorry. And people calling on Skype, you're going to have to. I'm going to have to bring the program up again. That's really weird to get so many calling, and it just goes, "I give up."
 
 [00:19:56] Caller 2:  
 Well, I'm really low tech. I sit at my PC, and when I get tired of that, I use my flip top cell phone and put it on speaker and use the dial-in numbers.
@@ -1929,7 +1929,7 @@ They have them now, and that they were being developed by Lexus.
 Yes,
 
 [01:33:17] Caller 17 (Michelle):  
-This is a news story that went around. There was a video of it. Tony Hawk was helping promote it. He was actually in the video, and they had these hoverboards, and they were new. They could only be used on certain surfaces, but they looked really cool, and they had actual video of it. Well, the whole thing was staged. It was a prank between Lexus, and I believe it was Lexus, and Tony Hawk, and some other company.
+This is a news story that went around. There was a video of it. Tony Hawk was helping promote it. He was actually in the video, and they had these hoverboards, and they were new. They could only be used on certain surfaces, but it looked really cool, and they had actual video of it. Well, the whole thing was staged. It was a prank between Lexus, and I believe it was Lexus, and Tony Hawk, and some other company.
 
 [01:33:40] Art Bell:  
 Yeah,
