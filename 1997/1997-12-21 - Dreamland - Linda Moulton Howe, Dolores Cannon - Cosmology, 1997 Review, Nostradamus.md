@@ -86,7 +86,7 @@ Well, I am going to opt for a positive evolution here, and we might be able to c
 May I ask you a personal question? Yeah. Do you think, Linda, more likely that we will find the missing link, or the equivalent of the obelisk?
 
 [00:12:27] Linda Moulton Howe:  
-In this new book, "Glimpses of Other Realities," Volume Two, that's coming out in March, I'm actually trying to deal with what appear to be growing implications that our history, our forebears, may actually be linked manipulation of DNA in already evolving primates, and that would mean, Art, that the missing link is not what we are expecting to find under sand somewhere. It means that the potential is that the missing link has to do with another intelligence interacting with our planet. And is the human family prepared, ready, and desiring to understand more about what I think of as the forbidden history of man?
+In this new book, "Glimpses of Other Realities," Volume Two, that's coming out in March, I'm actually trying to deal with what appear to be growing implications that our history, our forebears, may actually be linked manipulation of DNA in already evolving primates, and that would mean, Art, that the missing link is not what we are expecting to find under sand somewhere. It means that the potential is that the missing link has to do with another intelligence interacting with our planet. And is the human family prepared, ready, and desiring to understand more about what I think of as the forbidden history of mankind?
 
 [00:13:20] Art Bell:  
 I don't think so, Linda.
@@ -821,7 +821,7 @@ Yes, and this sounds like what he was describing. He said he saw something being
 Well, all of that would spring from Tesla technology.
 
 [01:09:41] Dolores Cannon:  
-Yes, yes, it would, and you know when I first began writing the books and giving the lectures, I was like a blank piece of paper. I had never done a lot of research, and maybe that was the way it was supposed to be. I couldn't censor it, I couldn't change it in any way. And I began doing the lectures. People began telling me, "You don't know what you're talking about. That this is real. It's not fiction." And people began calling me and say, "I know what you're saying is true because I'm working on it."
+Yes, yes, it would, and you know when I first began writing the books and giving the lectures, I was like a blank piece of paper. I had never done a lot of research, and maybe that was the way it was supposed to be. I couldn't censor it, I couldn't change it in any way. And I began doing the lectures. People began telling me, "You don't know what you're talking about. That this is real. It's not fiction." And people began calling me and saying, "I know what you're saying is true because I'm working on it."
 
 [01:10:11] Art Bell:  
 Right.
