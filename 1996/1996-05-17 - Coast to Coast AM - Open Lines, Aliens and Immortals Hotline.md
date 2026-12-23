@@ -232,16 +232,22 @@ Okay. I just want to say I've been listening to you for four years. Four years?
 Huh.
 
 [00:31:07] Caller 4:  
-Yeah. And this is my first time call. Well, I'm happy to
+Yeah. And this is my first time call.
 
-[00:31:12] Art Bell:  
-Have you. Where are you?
+[00:31:11] Art Bell:  
+Well, I'm happy to have you. Where are you?
 
 [00:31:13] Caller 4:  
 Salt Lake City, Utah. All right. K C
 
 [00:31:16] Art Bell:  
-K C N R. Yeah, and I'm kind of nervous. Well, it'll it'll pass.
+K C N R.
+
+[00:31:17] Caller 4:  
+Yeah, and I'm kind of nervous.
+
+[00:31:19] Art Bell:  
+Well, it'll it'll pass.
 
 [00:31:20] Caller 4:  
 Okay. I do enjoy Dreamland very much.
