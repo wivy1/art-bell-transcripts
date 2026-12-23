@@ -335,7 +335,7 @@ Uh-huh.
 And he also turned off his car and he turned off all of his radios, which later he said in retrospect that was a really bad idea because then I was out of communication.
 
 [00:34:30] Art Bell:  
-Actually, I did the same thing. I pulled over to the side of the road. My wife saw it coming from behind us and stopped the car and turned off the engine and the radio that had been on. And we both got out individually on our sides and stood there, transfixed, watching this thing come up behind us and then finally directly over our heads. I mean, it was like it was close enough, Sue, that you could just about throw a rock at it. Though I did not and would not have.
+Well, actually, I did the same thing. I pulled over to the side of the road. My wife saw it coming from behind us and stopped the car and turned off the engine and the radio that had been on. And we both got out individually on our sides and stood there, transfixed, watching this thing come up behind us and then finally directly over our heads. I mean, it was like it was close enough, Sue, that you could just about throw a rock at it. Though I did not and would not have.
 
 [00:34:57] Sue Kovach:  
 Well, I guess it would be a natural reaction to turn off the car and the radio because you want to find out if there's a noise.
