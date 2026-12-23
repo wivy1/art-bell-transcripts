@@ -1785,7 +1785,7 @@ Would you turn your radio off, please?
 All right.
 
 [02:35:05] Art Bell:  
-Thanks. Okay. You have to have your everybody do that. It's confusing as having.
+Thank you. Okay. You have to have your everybody do that. It's confusing as heck.
 
 [02:35:10] Caller 15:  
 Yeah. Okay. Okay.
