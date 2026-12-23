@@ -127,10 +127,10 @@ Blah blah blah. But there's various climate. Hold on. There's various climatolog
 You know that, don't you?"
 
 [00:15:30] Art Bell:  
-See, look, sir. Most climatologists now have gone off the bandwagon of trying to unsell this because they can't, because the truth is now in front of us, and so I would urge you. I'll tell you what, buddy. You get out and you talk to some of the people that you respect in climatology these days, and see what kind of opinion you get. See how many dissenters you still find to the obvious fact that our climate is in very, very fast, fast change. East of the Rockies, you're on the air. Hi.
+See, look, sir. Most climatologists now have gone off the bandwagon of trying to unsell this because they can't, because the truth is now in front of us, and so I would urge you. I'll tell you what, buddy. You get out and you talk to some of the people that you respect in climatology these days, and see what kind of opinion you get. See how many dissenters you still find to the obvious fact that our climate is in very, very fast, fast change. East of the Rockies, you're on the air.
 
 [00:16:05] Caller 3 (Jeff):  
-Thank you for taking my call this morning.
+Hi. Thank you for taking my call this morning.
 
 [00:16:07] Art Bell:  
 Thank you for making it. Well, I'm sorry. Your name?
@@ -2023,7 +2023,10 @@ I've got it.
 Some of the other descriptions did suggest a little bit more height and depth. So there were some indications that we were dealing, in some of these cases at least, not with something flat and triangular, but something more diamond shaped.
 
 [02:10:06] Art Bell:  
-Right. Let me squeeze a call in. West of the Rockies, you're on the air with Nick Pope in Great Britain. Hello.
+Right. Let me squeeze a call in. West of the Rockies, you're on the air with Nick Pope in Great Britain.
+
+[02:10:12] Caller 12 (Roger):  
+Hello.
 
 [02:10:13] Caller 12 (Roger):  
 Hello. This is Roger from Washington State.
