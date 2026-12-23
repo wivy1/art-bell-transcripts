@@ -1797,7 +1797,7 @@ I just kind of, I guess, want to lighten the air. We all talk about politics and
 Okay.
 
 [02:02:01] Caller 26:  
-I want to. I've got two jokes, and the first one. Let me see. There's a grandmother walking along a beach with her beloved little grandson, and suddenly a giant wave comes out. There's a clap of lightning and thunder, and a wave comes out and takes her grandson off to sea. So she falls to her feet and looks to the sky, and she says, "Oh Lord, I know I've bothered you for so many stupid things, but please, please, just bring my grandson back. I'll never ask you for another thing." So there's another lightning and thunder, another giant wave, and the grandson is back at her feet. So she looks at him and she looks to the sky, and she says, "He was wearing a hat. Where's his hat?"
+I want to. I've got two jokes, and the first one. Let me see. There's a grandmother walking along a beach with her beloved little grandson, and suddenly a giant wave comes out. There's a clap of lightning and thunder, and a wave comes out and takes her grandson off to sea. So she falls to her feet and looks to the sky, and she says, "Oh Lord, I know I bother you for so many stupid things, but please, please, just bring my grandson back. I'll never ask you for another thing." So there's another lightning and thunder, another giant wave, and the grandson is back at her feet. So she looks at him and she looks to the sky, and she says, "He was wearing a hat. Where's his hat?"
 
 [02:02:51] Art Bell:  
 Okay.

@@ -625,7 +625,7 @@ You did think of burying it.
 Oh yes, I wanted to get rid of this. I didn't want to have anything to do with this.
 
 [00:37:49] Art Bell:  
-Boy, I'm not sure I'd want to have it sitting in there on top of my TV dinners and pizzas, but I guess.
+Boy, I'm not sure I'd want to have it sitting in there on top of my TV dinners and pizzas, but I guess so.
 
 [00:37:56] Jonathan Reed:  
 And again, to make the long story short, about three and a half days later, I went back out to the freezer, hearing a noise which I thought might have been rats or the compressor going out. And I looked around, and no, the compressor was working and everything seemed okay, but I heard what sounded like a scratching sound coming from what I thought was behind the freezer. But then I realized no, I don't think it's behind the freezer. And I thought, okay, well I'll just open the lid. And all of a sudden I realized that my extraterrestrial was no longer dead or never had been. At this point it was moving and turned its head and moved its arm, and I screamed. It screamed. I slammed the lid and ran to the house.
@@ -970,7 +970,7 @@ No, not at all.
 Not at all.
 
 [00:57:03] Caller 1 (Randy):  
-Okay. My other question was: You're going to go public with this. What venue are you going to use to get this to the public? Are you going to use the media or newspapers?
+Okay. My other question was: You're going to go public with this. What venue are you going to use to get this to the public? Were you going to use the media or newspapers?
 
 [00:57:13] Jonathan Reed:  
 Well, we're attempting to use every venue possible that's committed to getting a positive statement out. We're not looking to make this fear-based. This is not about fear. It's about hope. It's about the new future that all of us have to embrace. The information that I have that is in the book, when people read it, will give them a great deal more to think about than what's been said at this time. There are events that are taking place in and around this show, Art's show, that are only starting now to happen. That are chronicled in the book. Art, you have the last chapter. There is a section in the last chapter that talks about answers that people need to know, and it's a list.
@@ -1333,7 +1333,7 @@ Where are you?
 I'm in Louisville, Kentucky.
 
 [01:13:56] Art Bell:  
-Okay, you too will have to yell at us.
+Okay, you two will have to yell at us.
 
 [01:13:58] Caller 6:  
 Okay, is that better?
@@ -1984,7 +1984,7 @@ And it's really a book I think every thinking person ought to read and just thin
 I agree.
 
 [01:42:51] Caller 14 (Felix):  
-It's a very detailed book and it pieces a lot of things together. And I, you know, I don't want to tell anyone what to believe, but you know, I say read the book.
+Because it's a very detailed book and it pieces a lot of things together. And I, you know, I don't want to tell anyone what to believe, but you know, I say read the book.
 
 [01:43:00] Art Bell:  
 All right,
@@ -2872,7 +2872,7 @@ First, I was wondering. You know, you had mentioned the doctor had mentioned ear
 There has been.
 
 [02:11:49] Caller 26 (Jerry):  
-Okay, is that? Are you going to include copies of that or anything in your?
+Okay, is that? Are you going to include copies of that or anything in your book?
 
 [02:11:53] Jonathan Reed:  
 No, I'm not, because these people are innocent bystanders that are left, and my life and my significant other's life were totally torn apart because of this event. I mean, I lost my relationship because of this event. I lost my best friend because of this event, and I am not going to throw their names into the hat to again be torn apart.

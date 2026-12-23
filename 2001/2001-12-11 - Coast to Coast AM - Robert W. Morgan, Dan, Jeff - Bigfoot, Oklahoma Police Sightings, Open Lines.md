@@ -68,7 +68,7 @@ Oh, well, that could be. They could be around us. There is a large group of peop
 Hey, I want to ask you if anybody out there, any of the experts on Champ, Lake Champlain, if there's any kind of a pattern for him when he shows up in the summertime, because my family and I would like to go, you know, just a camp, stay like.
 
 [00:26:40] Art Bell:  
-When who shows up, sir?
+When, when, when, who shows up, sir?
 
 [00:26:42] Caller 2:  
 Champ, the lake monster.
@@ -119,7 +119,7 @@ Right. The American Indians and well, the individual that discovered Lake Champl
 So it may well be that Champ comes and goes as Champ pleases.
 
 [00:28:18] Caller 2:  
-Correct. Maybe breeding or comes in there, you know, for certain reasons in the summertime, and that's when it seems to they have the highest sightings is around July and August. I was wondering if anybody really knew if there was a pattern.
+Correct. Maybe breeding or comes in there, you know, for certain reasons in the summertime, and that's when it seems to have, they have the highest sightings is around July and August. I was wondering if anybody really knew if there was a pattern.
 
 [00:28:33] Art Bell:  
 No, I understand. Are you looking to be in the company of Champ?
@@ -140,7 +140,7 @@ Well, one thing's for sure: if it's mating time, you don't want to get in the wa
 No, but I was just wondering if anybody out there, any experts, this past summer, if there's been any.
 
 [00:29:10] Art Bell:  
-All right, all right. Well, you've asked enough. They'll answer. I'm sure. Thank you very much for the call. Sure, those of you who know something about Champ in Lake Champlain would be able to answer that question. We are going to be talking about I don't know what is Bigfoot. You know, what is Bigfoot? Is Bigfoot a monster? Is Bigfoot a dimensional being? Is Bigfoot simply something that has been here all the time, or much longer than we have, and continues to exist in sort of a an interesting existence, one that is neither fully here nor fully there because of the nature of sightings and the fact that we don't have any bodies yet. West of the Rockies, you are on the air. Hello.
+All right, all right. Well, you've asked enough. They'll answer. I'm sure. Thank you very much for the call. Sure, those of you who know something about Champ and Lake Champlain would be able to answer that question. We are going to be talking about I don't know what is Bigfoot. You know, what is Bigfoot? Is Bigfoot a monster? Is Bigfoot a dimensional being? Is Bigfoot simply something that has been here all the time, or much longer than we have, and continues to exist in sort of a an interesting existence, one that is neither fully here nor fully there because of the nature of sightings and the fact that we don't have any bodies yet. West of the Rockies, you are on the air. Hello.
 
 [00:29:57] Caller 3 (Bob):  
 Yes, Art. Art.
@@ -257,7 +257,7 @@ I mean to take 15 men or so and bring them over here and keep them undercover fo
 Yes,
 
 [00:35:16] Caller 5 (Dale):  
-And he's got some people under him that are, I'd say, their IQ is above average. Would you think?
+And he's got some people under him that are, I'd say, their IQ is above average. Wouldn't you think?
 
 [00:35:22] Art Bell:  
 Perhaps so.
@@ -1487,7 +1487,7 @@ On 1400 KFRU.
 All right.
 
 [02:16:34] Caller 9:  
-This takes place about two years ago. About three of my friends, we were up hunting around Cody, Wyoming. And our me and my friends, we're more like traditionalists. We try to preserve the style of hunting back to the mountain man type, you know, with old muzzle loaders. And so we really have done a lot of research and a lot, you know, researching in clothing and weapon use and all that. Well, we were up in Cody, Wyoming, at a friend's ranch up there doing mule deer hunting in the old traditional style. And we were up there, and we had shot a mule deer. We've been up there about two weeks, and finally shot a mule deer. We're up there with pack horses, and we're cutting this mule deer up. Put on pack horses, and all of a sudden, there's what I thought at the time was this animal coming up, and it was kind of growling and snarling, not really snarling, but kind of baring its teeth. I told my friends, I said, "Let's go, let's go with what we got on the horses and leave the rest." And so we went back to our base camp. Later that night, I heard rustling in the leaves, and I figured I told my friends, I said, "Well, bears are trying to get to the meat. Let's reposition it." And we do, and didn't really notice anything, and got up the next morning. I asked my friends, I said, "Did you know something odd about that animal yesterday?" They just kind of said, "Yeah," I really hadn't seen anything like that. But we're not really from this country, so I figured it was something just native to this country. Yeah, me too. So we go out and go scouting for more mule deer, and I come back. Me and a friend of mine come back early, and I heard some rustling in the camp. I said, "Bears are dropping into the meat again." So let's sneak up real quiet and see if we can catch it and scare it off. So we sneak up to it, and there's this looks like a guy in a. Have you ever seen the old pictures of the Indians or the mountain men with big buffalo capes around them?
+This takes place about two years ago. About three of my friends, we were up hunting around Cody, Wyoming. And our me and my friends, we're more like traditionalists. We try to preserve the style of hunting back to the mountain man type, you know, with old muzzle loaders. And so we really have done a lot of research and a lot, you know, researching in clothing and weapon use and all that. Well, we were up in Cody, Wyoming, at a friend's ranch up there doing mule deer hunting in the old traditional style. And we were up there, and we had shot a mule deer. We've been up there about two weeks, and finally shot a mule deer. We're up there with pack horses, and we're cutting this mule deer up. Put on pack horses, and all of a sudden, there's what I thought at the time was this animal coming up, and it was kind of growling and snarling, not really snarling, but kind of baring its teeth. I told my friends, I said, "Let's go, let's go with what we got on the horses and leave the rest." And so we went back to our base camp. Later that night, I heard rustling in the leaves, and I figured I told my friends, I said, "Well, bears are trying to get to the meat. Let's reposition it." And we do, and didn't really notice anything, and got up the next morning. I asked my friends, I said, "Did you know something odd about that animal yesterday?" They just kind of said, "Yeah," I really hadn't seen anything like that. But we're not really from this country, so I figured it was something just native to this country. I said, "Yeah, me too." So we go out and go scouting for more mule deer, and I come back. Me and a friend of mine come back early, and I heard some rustling in the camp. I said, "Bears are dropping into the meat again." So let's sneak up real quiet and see if we can catch it and scare it off. So we sneak up to it, and there's this looks like a guy in a. Have you ever seen the old pictures of the Indians or the mountain men with big buffalo capes around them?
 
 [02:18:37] Art Bell:  
 Oh yes,
@@ -1901,7 +1901,7 @@ No, it's the opposite. What has happened is that they had report after report af
 Oh man!
 
 [02:50:32] Robert W. Morgan:  
-And I absolutely rejected it. I thought this is the most ludicrous. But I kept getting them, and suddenly it dawned on me. And thank God it was for Nino Cochise, my adopted father. He said, "Look, dummy." I think that was his favorite name for me. Hey, dummy." He said, "Look, they must think that's what we smell like, and they're trying to." When because lots of times people smell this putrid thing next to your house that they actually find human feces, rub themselves in it, in order to think that's the way we smell. And the other night when I was in Walmart, I was in those long lines. No, never mind.
+And I absolutely rejected it. I thought this was the most ludicrous. But I kept getting them, and suddenly it dawned on me. And thank God it was for Nino Cochise, my adopted father. He said, "Look, dummy." I think that was his favorite name for me. Hey, dummy." He said, "Look, they must think that's what we smell like, and they're trying to." When because lots of times people smell this putrid thing next to your house that they actually find human feces, rub themselves in it, in order to think that's the way we smell. And the other night when I was in Walmart, I was in those long lines. No, never mind.
 
 [02:51:13] Art Bell:  
 You thought you detected a Bigfoot in lines.

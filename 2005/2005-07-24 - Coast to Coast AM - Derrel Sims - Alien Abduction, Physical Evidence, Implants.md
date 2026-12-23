@@ -2423,4 +2423,10 @@ All right.
 I'm so glad you're doing this work.
 
 [02:29:40] Art Bell:  
-And we'll look forward to the next time. Take care, my friend. Good night.
+And we'll look forward to the next time. Take care, my friend.
+
+[02:29:42] Derrel Sims:  
+Thank you.
+
+[02:29:43] Art Bell:  
+Good night.
