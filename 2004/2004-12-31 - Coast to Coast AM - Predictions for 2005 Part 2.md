@@ -2440,7 +2440,7 @@ Yes, a positive one.
 Uh huh.
 
 [02:06:25] Caller 36:  
-We're going to see a huge economic growth in transportation this year, especially on the Mississippi River, running all the way down to the Gulf, and it's going to cause global markets to expand and our own economy and market.
+We're going to see a huge economic growth in transportation this year, especially on the Mississippi River, running all the way down to the Gulf, and it may cause global markets to expand and our own economy and market.
 
 [02:06:39] Art Bell:  
 All right, you're going to have to- Now I'm having to put down new numbers. I didn't plan that we would get this many, so I'm numbering as we speak. But you're going to have to consolidate your prediction for me so I can write it quickly. What would you say in just a few words?
