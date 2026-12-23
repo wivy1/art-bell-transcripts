@@ -733,11 +733,8 @@ Has there ever been a moment in the program, Ellen, where you said we can't do t
 [00:41:40] Ellen Muth:  
 No. You know why? I don't know. The type of person that I am, I'm really willing to try anything
 
-[00:41:46] Art Bell:  
-As
-
 [00:41:46] Ellen Muth:  
-Long as it's not going to kill me. And George is already dead, so there's no reason for
+As long as it's not going to kill me. And George is already dead, so there's no reason for
 
 [00:41:51] Hank Cohen:  
 Him to be afraid. You know, Art. It's funny you should say that. I, the only time we would say no, we can't do this, is if we think it's too predictable or too thought, you know, too corny.
