@@ -1784,13 +1784,13 @@ Okay.
 What? So, what do we call you?
 
 [01:37:39] Caller 29 (Nancy):  
-Oh, it doesn't matter. My name is not important. Well,
+Oh, it doesn't matter. My name is not important.
 
 [01:37:42] Art Bell:  
-It is
+Well, it is too.
 
 [01:37:42] Caller 29 (Nancy):  
-Too. Okay. Okay, you can have my name.
+Okay. Okay, you can have my name.
 
 [01:37:45] Art Bell:  
 All right.
@@ -2453,13 +2453,7 @@ By the way, have you noticed that your New Orleans affiliate, WSMB, it is,
 Yes, sir,
 
 [01:59:31] Art Bell:  
-Has added A the last hour of the program and
-
-[01:59:35] Caller 38 (Jeff):  
-And B
-
-[01:59:36] Art Bell:  
-Dreamland.
+Has added A the last hour of the program and and B, Dreamland.
 
 [01:59:37] Caller 38 (Jeff):  
 I was gonna. That's what I was going about. One of the things. Do the wild thing at 702-727-1295.

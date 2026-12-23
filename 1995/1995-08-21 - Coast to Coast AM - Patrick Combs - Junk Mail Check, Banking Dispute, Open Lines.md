@@ -2046,11 +2046,8 @@ Yes, and you can call me Herr Wilhelm.
 [02:25:36] Art Bell:  
 All right.
 
-[02:25:37] Caller 23 (Herr Wilhelm):  
-Herr
-
 [02:25:37] Art Bell:  
-Wilhelm.
+Herr Wilhelm.
 
 [02:25:39] Caller 23 (Herr Wilhelm):  
 All right. You're missing. You're missing the most important excavation Vendel is on. He is about to unearth the Ark of the Covenant, the Tabernacle tent, and all of the temple artifacts of the ancient Hebrew temple.

@@ -1697,11 +1697,8 @@ Really?
 [01:36:44] Caller 8:  
 Yeah. And so, I go up the street, I cross the schoolyard, and then have to go through this small little park, have a few picnic benches and stuff,
 
-[01:36:53] Art Bell:  
-And
-
 [01:36:53] Caller 8:  
-I'm walking around, and I'm like, I'm just terrified. You know what happened? The automatic sprinklers came on. I think I automatically assume fetal position.
+And I'm walking around, and I'm like, I'm just terrified. You know what happened? The automatic sprinklers came on. I think I automatically assume fetal position.
 
 [01:37:04] Art Bell:  
 Do you remember a movie called The Babysitter?
@@ -1785,10 +1782,10 @@ He didn't sound crazy at all, Art. Really, a little maybe on the fringe, but we'
 Well, I live on the fringe. I I don't have a problem with that.
 
 [01:39:10] Caller 9 (Tim):  
-Yeah, but I I hope you give him give him another try here. I hope we hear from him again and interesting
+Yeah, but I I hope you give him give him another try here. I hope we hear from him again and
 
 [01:39:19] Art Bell:  
-Guy. Yeah,
+Interesting guy. Yeah,
 
 [01:39:20] Caller 9 (Tim):  
 I would like to have heard what he had to say about some of the things Ed Dames has come up with concerning Hale-Bopp and the moment of transformation.
