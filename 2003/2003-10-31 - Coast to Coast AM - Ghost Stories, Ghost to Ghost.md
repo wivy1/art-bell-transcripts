@@ -1378,7 +1378,10 @@ Yeah. All right, son. I know about watches. Watch this.
 Exactly. It was great, though.
 
 [01:19:41] Art Bell:  
-I got you. All right, thank you. Well, yes, in the category of how to get a message across, a watchmaker, you got yourself a new watch, and you didn't stick around for me, huh? Watch this. First time caller line. You're on the air. Hello.
+I got you. All right, thank you. Well, yes, in the category of how to get a message across, a watchmaker, you got yourself a new watch, and you didn't stick around for me, huh? Watch this. First time caller line. You're on the air.
+
+[01:19:56] Caller 13 (Randy):  
+Hello.
 
 [01:19:57] Caller 13 (Randy):  
 Hi, Art.
@@ -2152,10 +2155,10 @@ It changes the way you believe things and what you believe, doesn't it?
 Well, I mean, observe that it's just inexplicable. I mean, there was no rain, and you know, for two years it would rain.
 
 [02:13:04] Art Bell:  
-Oh no, I'm with you. I quite it's quite clear. It was another message. Well, I don't know if that's enough. I too had a message, and I think that that was a message from my father. But you know, I'm the kind of person who just requires this incredible, unobtainable, ironclad proof, and I haven't had it yet. But that's why I listen to these stories with intrigue, because there are so many of them. It's so common. There's got to be something to it, don't you think? Wildcard line, you're on the air. Hi.
+Oh no, I'm with you. I quite it's quite clear. It was another message. Well, I don't know if that's enough. I too had a message, and I think that that was a message from my father. But you know, I'm the kind of person who just requires this incredible, unobtainable, ironclad proof, and I haven't had it yet. But that's why I listen to these stories with intrigue, because there are so many of them. It's so common. There's got to be something to it, don't you think? Wildcard line, you're on the air.
 
 [02:13:41] Caller 23 (Joan):  
-Hi, Art.
+Hi. Hi, Art.
 
 [02:13:42] Art Bell:  
 Hello.
@@ -3244,10 +3247,10 @@ My God, the power, though. That's really a cool story. Really a cool story. Than
 Thank you.
 
 [03:03:58] Art Bell:  
-Right. Right. Take care. That's really a cool story. What if the entity on the other side, the relative, has enough power to not just manifest himself, but manifest an entire setting that this man would see- a home, an old ranch house that's not there anymore. That wasn't really there in the first place. Along with himself in period dress and all the rest of it, taking him right to the gold. That's quite a bit of power. That's a lot of power. East of the Rockies, you're on the air. Hello. Hello.
+Right. Right. Take care. That's really a cool story. What if the entity on the other side, the relative, has enough power to not just manifest himself, but manifest an entire setting that this man would see- a home, an old ranch house that's not there anymore. That wasn't really there in the first place. Along with himself in period dress and all the rest of it, taking him right to the gold. That's quite a bit of power. That's a lot of power. East of the Rockies, you're on the air. Hello.
 
 [03:04:39] Caller 32 (Terry):  
-Hello.
+Hello. Hello.
 
 [03:04:39] Art Bell:  
 Yes, hi.
