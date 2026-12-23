@@ -640,7 +640,7 @@ Ah, see, I knew that's what it was. I'm going to do it again. All right, pick an
 I'm not going for something this lame twice.
 
 [00:47:19] Caller 11:  
-It's four. It's four. You just thought of four. No, yeah, that's what it looks.
+It's four. It's four. You just thought of four. No, yeah, that's what it is.
 
 [00:47:24] Art Bell:  
 That's it. You hung up. Very pathetic, especially for a first-time caller. Pathetic. Let's see. Let's go to Superpower Line. You're on the air. Hello.
@@ -970,7 +970,7 @@ I'm from Clydebank in Scotland.
 In Scotland, all right.
 
 [01:02:24] Caller 16 (Artie):  
-Yeah, it's brilliant to speak to you, sir. I've been listening to you for a long, long time, and I'm listening on the internet. Just about six o'clock in the morning here.
+Yeah, it's brilliant to speak to you, sir. I've been listening to you for a long, long time, and I'm listening on the internet at just about six o'clock in the morning here.
 
 [01:02:34] Art Bell:  
 Yeah, probably sitting there with coffee or tea or something, right?
@@ -2263,7 +2263,7 @@ You know, I really wish I hadn't had that mom call. That's going to be with me a
 Okay, hi, Art. Okay, so.
 
 [02:05:05] Art Bell:  
-You were on air, right?
+You were on the air, right?
 
 [02:05:08] Caller 32 (George):  
 Yes.
