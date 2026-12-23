@@ -1163,7 +1163,7 @@ Well, I'm going to get to this because I had no idea. You know, my immediate hyp
 Obviously,
 
 [01:30:22] Gary E. Schwartz:  
-Right? She went to the web. You know, she has a detective. You know, I asked all these things, and you're going to see why all of this gets discounted in a minute. I then say, okay, this is very interesting. I say, well, let me ask you one other question, Laurie. I said, can you tell me anything about a person by the name of William James? Now, William James is a very distinguished deceased scientist who has been purportedly in communication with a woman named Susy Smith, who has just finished her thirtieth book called The Afterlife Codes and has a website called `www.afterlifecodes.com`. And Susy has been purportedly in communication with this dead scientist for forty-some odd years. And you know, I couldn't believe any of this, so I said, "She said." So Laurie asked me, "Who's William James?" You have to remember, Laurie is a housewife from Irvine, California, uneducated.
+Right? She went to the web. You know, she has a detective. You know, I ask all these things, and you're going to see why all of this gets discounted in a minute. I then say, okay, this is very interesting. I say, well, let me ask you one other question, Laurie. I said, can you tell me anything about a person by the name of William James? Now, William James is a very distinguished deceased scientist who has been purportedly in communication with a woman named Susy Smith, who has just finished her thirtieth book called The Afterlife Codes and has a website called `www.afterlifecodes.com`. And Susy has been purportedly in communication with this dead scientist for forty-some odd years. And you know, I couldn't believe any of this, so I said, "She said." So Laurie asked me, "Who's William James?" You have to remember, Laurie is a housewife from Irvine, California, uneducated.
 
 [01:31:12] Art Bell:  
 Right?
@@ -1175,7 +1175,7 @@ She doesn't know anything about any Harvard professors. So I said, "Well, he's a
 Of course.
 
 [01:31:48] Gary E. Schwartz:  
-So here's what happens, and this is the take-home message. I call Linda. I have to catch a plane to get back to Tucson. Linda was not with me. I said, Linda, I've just met this remarkable woman, and I said, I don't know what to make of this. I'm going to put her on the phone. She doesn't know anything about you or your father. Not that I've told her. And I said, you talk to Laurie. Be very cautious and come to your own conclusion. So I hand the phone to Laurie, and Laurie says to Linda, she says, Laurie, she says, hi, and she says, my name is Laurie. She says, ' I want you to know your father's here, and your father wants me to tell you to thank you for the music. Just those five words: thank you for the music.' I hear the words, ' thank you for the music.' What does that mean? Doesn't mean anything to me. Meanwhile, on the other end of the phone in Tucson, Linda is in tears. Why? Because when her father was dying, he was in intensive care unit, and he was on a ventilator, and the doctors thought that he was unconscious in a coma, but Linda was convinced that he was somehow still aware. So what she did was she brought in a tape recorder and pillow speaker.
+So here's what happens, and this is the take-home message. I call Linda. I had to catch a plane to get back to Tucson. Linda was not with me. I said, Linda, I've just met this remarkable woman, and I said, I don't know what to make of this. I'm going to put her on the phone. She doesn't know anything about you or your father. Not that I've told her. And I said, you talk to Laurie. Be very cautious and come to your own conclusion. So I hand the phone to Laurie, and Laurie says to Linda, she says, Laurie, she says, hi, and she says, my name is Laurie. She says, ' I want you to know your father's here, and your father wants me to tell you to thank you for the music. Just those five words: thank you for the music.' I hear the words, ' thank you for the music.' What does that mean? Doesn't mean anything to me. Meanwhile, on the other end of the phone in Tucson, Linda is in tears. Why? Because when her father was dying, he was in intensive care unit, and he was on a ventilator, and the doctors thought that he was unconscious in a coma, but Linda was convinced that he was somehow still aware. So what she did was she brought in a tape recorder and pillow speaker.
 
 [01:32:50] Art Bell:  
 Oh boy!
@@ -2639,7 +2639,7 @@ And what I would like to find out is if Gary has actually thought about how to k
 Right. I believe that, and I believe that's how I can feel the things I do about what's happening out there. And I think I'm not unusual in that. I think any fairly sensitive person can.
 
 [03:23:05] Caller 12 (Joy):  
-Well, Art, you have been a really incredible person in trying to take that message out. I was just wondering what Gary thought about it too.
+Well, Art, you have been a really incredible person in trying to take that message up. I was just wondering what Gary thought about it too.
 
 [03:23:13] Gary E. Schwartz:  
 Sure.
@@ -2702,7 +2702,7 @@ Right, but you're giving some good ideas.
 Okay.
 
 [03:27:50] Art Bell:  
-Right. It goes central to the whole question about your research is just like that giant question about your research. That final question, isn't it?
+Right. It goes central to the whole question about your research. It's just like that giant question about your research. That final question, isn't it?
 
 [03:27:58] Gary E. Schwartz:  
 Absolutely. By the way, just although you haven't mentioned it, I know in your program that you sometimes talk about what are called quote UFOs.
