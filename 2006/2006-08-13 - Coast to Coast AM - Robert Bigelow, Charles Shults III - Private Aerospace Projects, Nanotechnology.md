@@ -873,7 +873,10 @@ Uh huh. A number of scientists, very bright minds that I've had on the air here,
 Well, I think that we could also undo any damage eventually. I mean, it would not be a very pleasant thing. My personal feeling is, when we reach the technical level to be able to do it, the Earth should be a park. We should live elsewhere.
 
 [01:50:09] Art Bell:  
-All right, west of the Rockies, you're on the air with Sir Charles. Hi.
+All right, west of the Rockies, you're on the air with Sir Charles.
+
+[01:50:12] Caller 3:  
+Hi.
 
 [01:50:13] Caller 3:  
 Hello?
