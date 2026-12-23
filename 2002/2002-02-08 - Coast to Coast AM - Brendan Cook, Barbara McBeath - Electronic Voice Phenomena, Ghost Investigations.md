@@ -576,6 +576,9 @@ All right. Well, I don't think anybody wants to think that they're going to hang
 [00:54:09] Barbara McBeath:  
 Oh yeah. Yes, we have, and I can't explain why there would be, especially like in this one that we go to that has always yielded up some of our best voices. Why there would be
 
+[00:54:24] Art Bell:  
+So many,
+
 [00:54:25] Barbara McBeath:  
 So many in this, and the cemetery isn't a very large cemetery. It's a old pioneer cemetery.
 
