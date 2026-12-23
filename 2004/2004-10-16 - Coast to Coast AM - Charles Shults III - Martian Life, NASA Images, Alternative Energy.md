@@ -1837,7 +1837,7 @@ And nor do I. It's an amazing technology, and it should be in force right now.
 Wildcard line, you're on the air with Sir Charles. Hello.
 
 [02:44:40] Caller 16 (Roger):  
-Hi there. Hi. Yeah, this is Roger calling from Omaha, Nebraska. Listening to you on 1110 KFAB.
+Hi there, Art. Hi. Yeah, this is Roger calling from Omaha, Nebraska. Listening to you on 1110 KFAB.
 
 [02:44:46] Art Bell:  
 Yes, sir.
