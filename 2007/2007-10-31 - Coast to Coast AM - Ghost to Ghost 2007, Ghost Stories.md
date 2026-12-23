@@ -286,7 +286,7 @@ I've been listening since 1998 to you and George Noory, and this is the first ti
 Okay, so what finally happened? Did you did it just stop or what?
 
 [00:27:44] Caller 6 (Candy):  
-No, when I turned into the doorway, real fast, like there was this thing that I can't describe to anybody, but I could have drawn pictures of it. To
+No, when I turned into the doorway, real fast, like there was this thing that I can't describe to anybody, but I have drawn pictures of it. To
 
 [00:27:58] Art Bell:  
 Okay, we'll try. You're going to have to give it a try. This thing, yes, non-human thing. I guess if it was human, you wouldn't say thing, would you?
@@ -1345,7 +1345,7 @@ Am I going to remember that?
 We're almost out of time, so end it quickly.
 
 [01:56:33] Caller 28:  
-Anyways, I just made a number up out of the clear blue. As it turns out, the next day, my brother verified that that was the correct number in the book. I thought he was pulling a prank on me and a grin with it, but as it turns out, that was true. The number was true.
+Anyways, I just made a number up out of the clear blue. As it turns out, the next day, my brother verified that that was the correct number in the book. I thought he was pulling a prank on me and agreeing with it, but as it turns out, that was true. The number was true.
 
 [01:56:51] Art Bell:  
 There you've got it, sir. The Ouija board, unfortunately, worked. It's Halloween, actually, into the hours just after, in some time zones. Good morning, Ghost to Ghost underway. One story per customer. One folks. Make it your best. And if it doesn't scare you, it probably won't scare us. And if at all possible, please do not use a cell phone. They're just too difficult to understand, and you miss certain little parts. At any rate, in a moment, back to Ghost to Ghost AM.
