@@ -16,7 +16,7 @@ Yep.
 We have an affiliate right there in Palm Springs, KPSI. I wonder if you're aware of that.
 
 [00:04:00] James S. Templar:  
-Yes, I am. I recently picked up your show.
+Yes, I am. They recently picked up your show.
 
 [00:04:02] Art Bell:  
 That's correct. Glad to be on in Palm Springs. All right. Is the Answer Man ready?
