@@ -146,13 +146,13 @@ Fifteen minutes later, I'm not exactly sure if I was still heading the same dire
 Wow.
 
 [00:17:11] Peter Davenport:  
-A dome, a dome, purple colored dome with what appeared to be sort of lightning bolts coming out of it. This thing was, according to this report, it was hovering beside I-5, not too far off the ground, probably within 500 or 1,000 feet, perhaps, of the ground. Very difficult to estimate accurately. But I talked to this gentleman just this morning. He called that Wednesday night, was when I was on Coast live, reporting some of the reports that were coming into us.
+A dome, a dome, purple colored dome with what appeared to be sort of lightning bolts coming out of it. This thing was, according to this report, it was hovering beside I-5, not too far off the ground, probably within 500 or 1,000 feet, perhaps, of the ground. Very difficult to estimate accurately. But I talked to this gentleman just this morning. He called that Wednesday night when I was on Coast live, reporting some of the reports that were coming into us.
 
 [00:17:42] Art Bell:  
 Yes.
 
 [00:17:43] Peter Davenport:  
-And it was only just today that I finally unburden myself of enough work to get be able to get back to him.
+And it was only just today that I finally unburden myself of enough work to be able to get back to him.
 
 [00:17:48] Art Bell:  
 Sure.
@@ -491,7 +491,7 @@ It is definitely it's a demonstration of the highly interactive nature that huma
 All right, Doctor. Hold it right there. We'll be right back. Doctor Steven Greer of CSETI is my guest. This is Coast to Coast AM.
 
 [01:05:41] Art Bell:  
-I'll tell you, there's nothing like an actual sighting to make you a convert, like the pastor last week, who was a sudden convert just before five o'clock in the morning. Remarkable. And what Dr. Greer and twenty other witnesses saw and photographed was remarkable. So, obviously something is with us, and that's what we're talking about with Dr. Steven Greer. He'll be right back.
+Well, I'll tell you, there's nothing like an actual sighting to make you a convert, like the pastor last week, who was a sudden convert just before five o'clock in the morning. Remarkable. And what Dr. Greer and twenty other witnesses saw and photographed was remarkable. So, obviously something is with us, and that's what we're talking about with Dr. Steven Greer. He'll be right back.
 
 [01:06:42] Art Bell:  
 Dr. Greer, welcome back.
