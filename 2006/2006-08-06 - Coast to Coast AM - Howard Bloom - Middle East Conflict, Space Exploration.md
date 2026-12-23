@@ -1291,7 +1291,10 @@ Have them get hold of Lisa Lyon, my producer, and have them scheduled to be on a
 I will.
 
 [02:04:55] Art Bell:  
-All right, east of the Rockies, you're on the air with Howard Bloom. Hi.
+All right, east of the Rockies, you're on the air with Howard Bloom.
+
+[02:04:57] Caller 9 (Gary):  
+Hi.
 
 [02:04:58] Caller 9 (Gary):  
 Hi, Art. It's Gary calling you from near St. Louis, Missouri. It's a pleasure to talk to you again after about four years.
