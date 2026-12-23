@@ -736,10 +736,10 @@ Up close to Yakima.
 Yeah.
 
 [00:50:21] Willie Nelson:  
-Yeah. Well, I haven't been there, and I don't know why not. You know, maybe somebody will, some promoter will bring us in there. Maybe we're headed that way. I don't know. We played Portland and Seattle. Yeah, I
+Yeah. Well, I haven't been there, and I don't know why not. You know, maybe somebody will, some promoter will bring us in there. Maybe we're headed that way. I don't know. We played Portland and Seattle.
 
 [00:50:31] Caller 1:  
-Think you were planned one time here in Roseburg, but then they canceled. You know, Roseburg's not to adapt to a really getting into big time operator operating music, you know. Yeah. But anyway, we had really enjoyed the concert, and Johnny, say hi to Willie.
+Yeah, I think you were planned one time here in Roseburg, but then they canceled. You know, Roseburg's not to adapt to a really getting into big time operator operating music, you know. Yeah. But anyway, we had really enjoyed the concert, and Johnny, say hi to Willie.
 
 [00:50:48] Caller 1:  
 Hi Willie.
