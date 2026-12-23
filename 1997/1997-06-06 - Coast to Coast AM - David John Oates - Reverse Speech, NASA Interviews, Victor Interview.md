@@ -38,7 +38,7 @@ Correct.
 But everybody should know. I mean, come on, folks. I get people who call this radio program, David, and they get on the air and they freeze instantly. Boosh! And so, coming on the radio is not necessarily one of the less nervous situations in the world.
 
 [00:07:43] David John Oates:  
-Right. Well, especially when I first started my broadcasts, you know, I was thinking about the millions of people out listening to me, and they would immediately shut me down. But nowadays, I just try to think, well, I'm just talking to you, and I forget the others out there. And you know, and then it seems to be okay.
+Right. Well, especially when I first started my broadcasts, you know, I was thinking about the millions of people out listening to me, and they would immediately shut me down. But nowadays, I just try to think, well, I'm just talking, talking to you, and I forget the others out there. And you know, and then it seems to be okay.
 
 [00:07:59] Art Bell:  
 All right. Look. In a nutshell, what is reverse speech?
@@ -1460,7 +1460,7 @@ You're unfamiliar with this.
 Have that again several times at regular speed.
 
 [02:17:18] David John Oates:  
-I thought she'd want to hear that one again.
+I thought you'd want to hear that one again.
 
 [02:17:19] Art Bell:  
 Yes, On the Pleiades.
@@ -2228,7 +2228,7 @@ I'm very happy you're done with your singing. Okay, it's 1-800-669-5789, and I'l
 Well, I want to thank you, Art, for having this man on the program as many times as you have. Obviously, both of you are committed to discerning the truth in many aspects. Some of them kind of weird, but this one isn't weird. This one works.
 
 [03:16:14] Art Bell:  
-Well, if it works for you, sir. I mean, to some people it's going to be weird. Some people, almost everything I do is weird. That's fine. I think that if you listen to the whole thing objectively, you had to come away with the feeling that something about this is absolutely real, or you can be in denial. I don't know which.
+Well, if it works for you, sir. I mean, to some people it's going to be weird. Some people, almost everything I do is weird. That's fine. I think that if you listen to the whole thing objectively, you had to come away with the feeling that something about all of this is absolutely real, or you can be in denial. I don't know which.
 
 [03:16:35] Caller 12 (Ken):  
 Well, there's a lot of people in NASA that are apparently in denial.

@@ -1334,7 +1334,7 @@ Well then, don't you ask yourself why, whatever your mainstream religion happens
 Well, if you read the Bible, of course, the Lord says, if you have but faith enough, you, not him. You can move this mountain. So it should be. But I'm not going to philosophize about what organized religion has gone through over the course of two millennia.
 
 [01:58:44] Art Bell:  
-But many mainstream religions, professor, considers such things, you know, like voodoo and like the paranormal, to be demonstrations of evil. Of it's the work of demonic forces.
+But many mainstream religions, professor, consider such things, you know, like voodoo and like the paranormal, to be demonstrations of evil. Of it's the work of demonic forces.
 
 [01:59:04] M. R. Franks:  
 Yeah, and I think that's an overly simplistic explanation for it.
@@ -1343,13 +1343,13 @@ Yeah, and I think that's an overly simplistic explanation for it.
 Oh, you think so?
 
 [01:59:10] M. R. Franks:  
-Absolutely. Although I have no doubt that there is such a thing as good and evil. I have no doubt that the abilities human humans have to influence matter, to influence the universe. I have no doubt that this ability can be used either for good or for evil.
+Absolutely. Although I have no doubt that there is such a thing as good and evil, and I have no doubt that the abilities human humans have to influence matter, to influence the universe. I have no doubt that this ability can be used either for good or for evil.
 
 [01:59:32] Art Bell:  
 Well, can be.
 
 [01:59:33] M. R. Franks:  
-I'm certainly not advocating that to be used for evil.
+I'm certainly not advocating that it be used for evil.
 
 [01:59:36] Art Bell:  
 Do you actually think that, professor, that there is a force of good and a force of evil, as in, I mean, as directly in God and the devil?
@@ -1811,7 +1811,7 @@ Thank you.
 In regard to my own personal experience as of going through life in my reality and it splitting off into all these different universes. Do any of the universes ever converge so that I can essentially be myself?
 
 [02:36:56] M. R. Franks:  
-Sure. Sure. In fact, the theory. This is one problem that conventional parallel universes has. That they have our consciousnesses splitting into myriad copies every instant that are unaware of the existence of each other. But the theory requires also that pasts converge or merge into a present. And I'm not aware of having had umpteen million different histories. As I'm not aware of myself splitting into the future, it just doesn't ring true unless you make the universes static. But sure, the film Frequency, starring Dennis Quaid, was an example of pasts merging into the future. A very authentic film in terms of parallel universes theory. A brilliant film. And sure, they do. Sure, multiple pasts can merge into the future. And this may also explain why people come to the same event with different memories of the past. Sure, absolutely, you're right on target, sir.
+Sure. Sure. In fact, the theory. And this is one problem that conventional parallel universes has. That they have our consciousnesses splitting into myriad copies every instant that are unaware of the existence of each other. But the theory requires also that pasts converge or merge into a present. And I'm not aware of having had umpteen million different histories. As I'm not aware of myself splitting into the future, it just doesn't ring true unless you make the universes static. But sure, the film Frequency, starring Dennis Quaid, was an example of pasts merging into the future. A very authentic film in terms of parallel universes theory. A brilliant film. And sure, they do. Sure, multiple pasts can merge into the future. And this may also explain why people come to the same event with different memories of the past. Sure, absolutely, you're right on target, sir.
 
 [02:38:07] Art Bell:  
 Okay, try this one out for size. There are sometimes, Professor, mass memories of things that apparently didn't happen. Now this is confusing, but I'm going to give you an example. There are many people, for example, who, en masse, believed that Nelson Mandela died in prison. It's almost like a large group of people in this country, or for all I know in the world, remembered a time when Nelson Mandela died in prison. They remembered that instead of the fact that he didn't die, and he went on to become the president of South Africa. So I wonder what this might mean. I wonder if there might be mass slips between these parallel universes or realities that we've been discussing, static or not, that there might be a time splits in which people, for some reason, seem to have collected a memory of something that maybe it did happen somewhere else, like that.
@@ -1820,7 +1820,7 @@ Okay, try this one out for size. There are sometimes, Professor, mass memories o
 Yeah, I think you've hit it right on the head, Art. There has to have been a parallel universe because we're required to accept that by the multiple realities theory that every universe that conceivably could exist exists, there has to have been a series of parallel universes. Remember, each is like a frame in motion picture footage. There has to be a string or a series of them in which Mr. Mandela died. How else do you explain also the fact that an article appeared in a newspaper in Australia before President Kennedy was murdered, telling of his assassination? And we're not talking about a date difference because of the international date line. We're talking absolutely appeared in the paper before he died.
 
 [02:40:25] Art Bell:  
-You're really sure that?
+You're really sure of that?
 
 [02:40:27] M. R. Franks:  
 I'm sure enough for well, first of all, for an and
