@@ -464,7 +464,13 @@ And so I went back over a period of two years to check on her, and she actually 
 Let me ask you about you. Another part of the back of your book says, "On the paths through the woods, hunting with the wolves, another me walks. My hair grows longer. I do not tie it up. The blackberry bushes take hairs from me that I suppose the birds will use later. Walking slowly and watching carefully, I think of the deer and their narrow slotted hooves. Step, pause, step, breathe, look. Don't slap at the twigs that grab and poke. Stroke them aside, and soon they dance with my movements and gracefully let me pass. The little wolf does these things naturally." So I guess that's your way of saying that as you were out there, you began to take on a certain wildness yourself.
 
 [00:33:59] Teresa Martino:  
-Yeah, and a slowness. You know, people. One of the things that has to happen, I think, in order for us to fix what's going on in the world, is we all have to slow down. Because when you move fast, you make mistakes. And people are living so quickly. I mean, like your quickening. I know. Idea of the quickening.
+Yeah, and a slowness. You know, people. One of the things that has to happen, I think, in order for us to fix what's going on in the world, is we all have to slow down. Because when you move fast, you make mistakes. And people are living so quickly. I mean, like your quickening.
+
+[00:34:16] Art Bell:  
+I know.
+
+[00:34:17] Teresa Martino:  
+Idea of the quickening.
 
 [00:34:17] Art Bell:  
 Yes.
@@ -1106,10 +1112,13 @@ The thing is, is that we had this is back in 1968 to about 1975. We had this one
 Well, maybe.
 
 [01:17:23] Caller 8 (Robert):  
-I'm sorry, Teresa.
+I'm sorry.
+
+[01:17:25] Art Bell:  
+Teresa, go ahead.
 
 [01:17:26] Teresa Martino:  
-Go ahead. I was going to say, what year was this?
+I was going to say, what year was this?
 
 [01:17:29] Caller 8 (Robert):  
 This is the 1968 until 1975. There was a corner they called it the Wolf Corner, and it was out there at Highway Six and I-10.
@@ -1172,10 +1181,10 @@ Good morning, Art.
 Yes. Good morning. Richard, we're going to talk about Egypt tonight. This is something that you and I have been discussing privately for I don't know what a couple of months now.
 
 [01:21:59] Richard C. Hoagland:  
-At least a couple of months. Hopefully, we're going to pull some very major threads together and lay out this tapestry that we've been carefully weaving over, in fact, the last several years. Tonight is going to be one for the books. Okay.
+At least a couple of months. Hopefully, we're going to pull some very major threads together and lay out this tapestry that we've been carefully weaving over, in fact, the last several years. Tonight is going to be one for the books.
 
 [01:22:14] Art Bell:  
-How much trouble are we going to be in when it's over?
+Okay. How much trouble are we going to be in when it's over?
 
 [01:22:17] Richard C. Hoagland:  
 Well, given that we're opening a system that has been closed and kept secretive by a tiny handful of people, very similar to other institutions we've talked about. Yes, I don't think we're going to be in much trouble at all because before our representative left Cairo this morning, he provided the evidence that we're going to provide to America tonight to key Egyptian officials, to the editor, the assistant managing editor of one of the major Cairo newspapers, and to a group of independent archaeologists who are not part of the in crowd that has been controlling access and discussions on the plateau. So what we're doing tonight is in essence simultaneously launching the American side of a major investigation to open up the secrets at Giza that have been by a few for far too long.
@@ -2063,10 +2072,10 @@ He was able to go and get the guard on tape. Larry from October twentieth. All r
 So in other words, you got the interview this time that you were unable to get last time.
 
 [02:45:54] Larry Hunter:  
-Well, the last time I really didn't think I needed it, but Richard seemed to think. See, I'm not a reporter in any sense, so I'm not trained in that level. What Richard was seeing is something that I didn't. Well, sure.
+Well, the last time I really didn't think I needed it, but Richard seemed to think. See, I'm not a reporter in any sense, so I'm not trained in that level. What Richard was seeing is something that I didn't.
 
 [02:46:07] Art Bell:  
-In other words, you thought it would be okay to come back and tell Richard what the guard had said, right?
+Well, sure. In other words, you thought it would be okay to come back and tell Richard what the guard had said, right?
 
 [02:46:11] Larry Hunter:  
 Or that that he was that that references to that he was there, not that I ever talked to him. And Richard said, "No, we've really got to have something concrete before we can go public."
@@ -2417,10 +2426,10 @@ In service to it not being too late, Larry is going to be joining us in Phoenix.
 Indeed. All right, Larry. I want to thank you for. I know you're tired. I know it was a long, long plane ride from Egypt, and so I want to thank you for being here. And I'll look forward to getting that FedEx delivery from you. And Richard, as always,
 
 [03:19:57] Larry Hunter:  
-Art. Can I say one thing to the people of Egypt before you do this? Cut me down real quick. I am.
+Art. Can I say one thing to the people of Egypt before you do this? Cut me down real quick. I am. I love you.
 
 [03:20:04] Art Bell:  
-I love you. All right, that's it, Richard. Good night.
+All right, that's it, Richard. Good night.
 
 [03:20:06] Richard C. Hoagland:  
 Good night, Art.
