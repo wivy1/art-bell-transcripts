@@ -1103,7 +1103,7 @@ Well, sure. Let's blame everything on women. Women have been blamed for the orig
 Well, you were the one who held out the apple there.
 
 [01:31:44] Morgan Spence:  
-You know, you took a bite of it. That's right. No one forced you to take the bite, did they?
+You know, take a bite of this. That's right. No one forced you to take the bite, did they?
 
 [01:31:51] Art Bell:  
 No. Well, no, not exactly. Anyway, I'm not sure we want to go down this road.
