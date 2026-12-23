@@ -641,7 +641,7 @@ It's a complete mystery. Yeah, and that's one reason I advocate going back to th
 Uh huh. So, but even if we did prove some sort of early cellular life by finding something on the moon, that would mean what to you?
 
 [00:57:23] Guillermo Gonzalez:  
-Well, it would eliminate certain options. There are certain theories that posit that there are certain precursor molecules that posit a primordial soup of a certain type at a certain time. And if we find that there's no such kind of biochemicals as are expected, that would throw out lots of theories. If we find that cells are found complete at the very earliest stages, with no precursors, that would throw out a lot of theories also. So, yeah, there are certain theories that it would eliminate. I don't know if it would positively narrow it down to one possible explanation. I can't predict that, but it would certainly narrow down the range of explanations.
+Well, it would eliminate certain options. There are certain theories that posit that there are certain precursor molecules that posit a primordial soup of a certain type at a certain time. And if we find that there's no such kind of biochemicals as are expected, that would throw out lots of theories. If we find that cells are found complete at the very earliest stages, with no precursors, that would throw out a lot of theories also. So, yeah, there are certain theories that it would eliminate. I don't know if it would positively narrow it down to one possible explanation. I can't predict that, but it will certainly narrow down the range of explanations.
 
 [00:58:11] Art Bell:  
 Professor, do you imagine us to be so rare and so privileged as to actually be, with respect to intelligent life, alone?

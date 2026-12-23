@@ -452,7 +452,7 @@ All right. Well, it is now duly registered, I assure you. And if you are correct
 No, I just you know, if there's somebody in Philadelphia who knows where this place is, just so they can you know warn people.
 
 [00:27:10] Art Bell:  
-All right, I appreciate the call. I doubt that any warning served up from a vision would be followed, but I can I mean that's just the way the world is. But I can absolutely assure you that if it occurs after this phone call, there will be many people paying attention. I doubt anything will be done because of a vision, but certainly if you hit it, we'll pay attention. West of the Rockies, you're on the air. Hello.
+All right, I appreciate the call. I doubt that any warning served up from a vision would be followed, but I can I mean that's just the way the world is. But I can absolutely assure you that if it occurs after this phone call, there will be many people paying attention. I doubt anything would be done because of a vision, but certainly if you hit it, we'll pay attention. West of the Rockies, you're on the air. Hello.
 
 [00:27:37] Caller 8:  
 Hi, Art. How you doing?

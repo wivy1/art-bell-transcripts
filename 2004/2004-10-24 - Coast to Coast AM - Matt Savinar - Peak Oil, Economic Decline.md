@@ -926,7 +926,7 @@ We're in the, you know...
 If you look, we've got economically feasible oil.
 
 [01:12:21] Matt Savinar:  
-Yeah, we've got about one generation of economically feasible oil. Now, we'll probably be somebody on the planet. We'll probably still be using oil in some capacity even 100 or 150 years from now, but it won't. You know, that will be a very a relatively small number of people who will have access to what we would consider modern energy.
+Yeah, we've got about one generation of economically feasible oil. Now, we'll probably be somebody on the planet. We'll probably still be using oil in some capacity even 100 or 150 years from now, but it won't. You know, that will be a very a relatively small number of people who all have access to what we would consider modern energy.
 
 [01:12:39] Art Bell:  
 All right, so that percentage of people are due to die unless something happens.
