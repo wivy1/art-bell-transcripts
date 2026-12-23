@@ -139,7 +139,7 @@ Okay. Yeah, they had just been discovered and they were still being sort of scru
 Okay, we're off on Apollo missions. Yeah, we're off on a tangent here a little bit.
 
 [00:14:35] Josh Grindlay:  
-We are. Yeah, but I think Jon is denying the physical evidence. Yeah, that's the trouble with this theory. It doesn't conform to fact.
+We are. Yeah, but I think Jon is denying the physical evidence. Yeah, that's the trouble with his theory. It doesn't conform to fact.
 
 [00:14:43] Art Bell:  
 No.

@@ -1430,7 +1430,7 @@ I am sure.
 I'm open to suggestions, and I'd love that to be true, but I don't have enough evidence to believe that right now.
 
 [02:16:51] Art Bell:  
-All right, we are at the end of the program. I just have no more time. I wish I did. It just flew by, Blanche Barton. Thank you so very much. If people want to know more, you would recommend they go where?
+All right, we are at the end of the program. I just have no more time. I wish I did. It just flew by, Blanche Barton. Thank you so very much. If you people want to know more, you would recommend they go where?
 
 [02:17:04] Blanche Barton:  
 To `churchofsatan.com`. That's a wonderful portal for a lot of information there, and even about 666 and what that means to us.

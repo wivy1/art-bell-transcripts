@@ -645,7 +645,7 @@ Well, let me say I've never met a volcano I didn't like. Even Yellowstone. I fin
 Oh, that's cool. Yeah.
 
 [00:49:13] John Dvorak:  
-All of and even looking at the debris from the last major eruptions. All of that is very spectacular.
+All of and even looking at the debris from the last major eruptions. All of that all that is very spectacular.
 
 [00:49:22] Art Bell:  
 That said, if Yellowstone, if the caldera, boom, blew up, what would happen?

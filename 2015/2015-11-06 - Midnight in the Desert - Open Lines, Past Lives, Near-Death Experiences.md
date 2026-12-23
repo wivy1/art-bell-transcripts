@@ -1912,7 +1912,7 @@ With little robots.
 Yes.
 
 [01:41:18] Caller 27 (Millie):  
-And they didn't know what it was for. Well, okay. I am pretty good at doing OBEs. I can get them awake, not all the time, but if I get, it's like your guest said last night that you can't be the driver and look at the scenery at the same time.
+And they didn't know what it was for. Well, okay. I am pretty good at doing OBEs. I can do them awake, not all the time, but if I get, it's like your guest said last night that you can't be the driver and look at the scenery at the same time.
 
 [01:41:33] Art Bell:  
 Makes sense. That's right.

@@ -315,7 +315,7 @@ Yes, I'm not sure where you got Oakland, but I'm Dave.
 It just goes to show you that the caller ID is far from perfect.
 
 [00:30:57] Caller 4 (Dave):  
-Oh, okay. I kind of wondered how you knew everybody's name and location, but anyway, I called about a couple of things. First of all, I wanted to just maybe guess that the 500 years ago thing had to be the discovery of the New World by the Europeans. So you know, it would be about 500 years ago.
+Oh, okay. I did. I kind of wondered how you knew everybody's name and location, but anyway, I called about a couple of things. First of all, I wanted to just maybe guess that the 500 years ago thing had to be the discovery of the New World by the Europeans. So you know, it would be about 500 years ago.
 
 [00:31:20] Art Bell:  
 Yeah, but you know, I don't know if that really competes with finding aliens.

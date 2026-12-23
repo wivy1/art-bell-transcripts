@@ -528,7 +528,7 @@ Well, if it's a person, which is easier than a location, a physical location. If
 Yeah, I don't know if I like that.
 
 [00:51:59] Albert Taylor:  
-I recommend. Yeah, it's that's the way it is. But it's a think of it more like a guardian angel. I mean, everybody accepts the fact that it's not going to harm you in any way, and that's basically what I'm talking about. You can call it anything you want, but it's the same thing. But I recommend for beginners: stay local, do it, get better at it. Stay in the room, move around the room, touch things.
+I recommend. Yeah, it's that's the way it is. But it's a think of it more like a guardian angel. I mean, everybody accepts the fact that it's not going to harm you in any way, and that's basically what I'm talking about. You call it anything you want, but it's the same thing. But I recommend for beginners: stay local, do it, get better at it. Stay in the room, move around the room, touch things.
 
 [00:52:23] Art Bell:  
 All right,

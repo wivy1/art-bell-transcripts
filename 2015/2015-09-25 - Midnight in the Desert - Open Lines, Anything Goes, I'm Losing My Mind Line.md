@@ -624,7 +624,7 @@ It. You can hear the thought, but most of all, it will come as a complete senten
 Huh.
 
 [00:44:43] Caller 8 (Michelle):  
-And I call them, call her or whomever, and they will say, "We were just thinking about you, and we were just talking about you."
+And I call them, call her, whomever, and they will say, "We were just thinking about you, and we were just talking about you."
 
 [00:44:51] Art Bell:  
 Yes, actually, Michelle, there's a scientist doing a whole study on this right now. ESP, as it results, as it Involves getting or making calls. You know that. Yeah. I was just thinking about you, kind of deal. So that's actually being studied. But
@@ -998,7 +998,7 @@ I can understand him. I can understand him. I do have a quick question for you, 
 Yes.
 
 [00:57:31] Caller 11 (Jack):  
-Could I quote you in a research paper for one of my college courses?
+Could I quote you in a research paper for the for one of my college courses?
 
 [00:57:38] Art Bell:  
 Well, what's it about? Quoting me on about what?
