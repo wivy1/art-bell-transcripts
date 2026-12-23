@@ -1310,7 +1310,7 @@ Yes, yes, ma'am, you did.
 Okay. Yes.
 
 [01:47:29] Art Bell:  
-Look, this is radio. We're just lay it out here on the table. You can say this. You can say it.
+Look, this is radio. We'll just lay it out here on the table. You can say this. You can say it.
 
 [01:47:35] Tricia McGill:  
 All right. It's not that I was hedging the question. It is. I think the way I tried to put it was that after a certain amount of research into the dangers, the risks, everything I can find out about this drug.
@@ -1541,7 +1541,7 @@ So do I.
 Certainly wouldn't recommend it for the general public. And she certainly has a long history of you know of not using illicit substances for thrills.
 
 [02:03:59] Art Bell:  
-No, no, I'm with you all the way. Do you to this endeavor feel probably a little like those participants in Flatliners?
+No, no, I'm with you all the way. Do you two, in this endeavor, feel probably a little like those participants in Flatliners?
 
 [02:04:12] Jeffrey Long:  
 I think anybody that uses drug X under controlled circumstances is going to be. I don't think they're taking any kind of a risk of flatliners, where if your listeners aren't familiar with the movie, they actually induced some kind of cessation of heart and lung breathing and saw what happened next. That really isn't this. This drug X is not that dangerous, but it's still, you know, anytime you use a hallucinatory drug, there is always some risk. So that's, I think it's somewhat courageous for anybody that would be willing to do this in the name of science and under very tightly controlled circumstances.
