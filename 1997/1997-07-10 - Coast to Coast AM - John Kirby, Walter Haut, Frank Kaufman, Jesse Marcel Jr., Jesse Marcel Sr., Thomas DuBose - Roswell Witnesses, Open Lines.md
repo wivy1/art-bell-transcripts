@@ -101,7 +101,7 @@ Exactly.
 But they claim to have documentation indicating that this piece definitely was not of terrestrial origin. Are you familiar with that?
 
 [00:09:46] John Kirby:  
-Yes, I am. In fact, I thought that was an excellent test. Back when you first found Art's part, you and I talked on the telephone, and I follow. I did a follow-on conversation with Linda Moulton Howe, and we talked about ways that it could be identified as being exotic. And one of the ways is to look at the number of the isotope ratio inside the substance. That that indicates, you know, there's certain isotope that's usually found in the U S. In certain percentages. I'm sorry, in the world in certain percentages. But if you find vastly different percentages in the isotopic ratios in the substance, you can conclude perhaps that it isn't from here.
+Yes, I am. In fact, I thought that was an excellent test. Back when you first found Art's parts, you and I talked on the telephone, and I follow. I did a follow-on conversation with Linda Moulton Howe, and we talked about ways that it could be identified as being exotic. And one of the ways is to look at the number of the isotope ratio inside the substance. That that indicates, you know, there's certain isotope that's usually found in the U S. In certain percentages. I'm sorry, in the world in certain percentages. But if you find vastly different percentages in the isotopic ratios in the substance, you can conclude perhaps that it isn't from here.
 
 [00:10:18] Art Bell:  
 Yes,
@@ -1050,7 +1050,7 @@ Well, I think we are going to do what nobody has ever done before, going where n
 
 I am getting persistent reports of UFO sightings near Atlanta, Mr. Bell. I am an independent UFO researcher living in Atlanta, and I'm contacting you to inform you about the incredible rash of sightings in our state, particularly the city of Lagrange, which is about an hour and a half south of Atlanta, there have been documented instances of landings, low flyby sightings of crafts about 30 feet off the ground, and many other such occurrences. I thought you might want to mention this on the air, so people in that community would be encouraged to call your show and share some of what's going on with the rest of the nation. Indeed, I would very much like to hear from people in that area. This is about the second or third night that I have been receiving these kinds of reports. What's going on in Georgia? Rolling over some of the rest of the news, Joe Camel is being put out to pasture by the tobacco companies. The most startling news of the day from the CDC. Sorrowfully, not surprisingly, the CDC has confirmed the first case of transmission of HIV by kissing. CDC says they've confirmed it. The man's saliva was contaminated because his gums bled after he brushed and flossed his teeth. The CDC says interviews with the couple indicate they always had used latex condoms during intercourse, and they had ruled out any other possible path of HIV transmission. So, my, my, my! What was laughed at and scoffed at years ago now, as usual, turns out to be true. Oh, you can't, you can't have AIDS not with, not with a kiss. Well, unfortunately, yes, you can.
 
-I watched, as I have on a daily basis, the Mars, NASA news conference. It was at 12:30 Pacific today, yesterday. Now, it'll be at 12 o'clock today. CNN covers it every day, and it was pretty interesting. The Pathfinder tangled with a rock and had what they called a first, the first fender bender on Mars. And indeed, the rock Yogi sat right there, and our little friend Sojourner came up and just about began to climb it. It's quite a little, quite a little affair they've got going on Mars. And again, as you all know, I disagree with Richard on this, and I believe we are firmly on Mars, and we'll get to hear from Richard, I'm sure, soon, and we'll see what he concludes about everything that is going on. But it is remarkable. The news conferences are absolutely remarkable. The pictures, increasingly remarkable. And tomorrow, we should have a 360 degree panorama in full color. That should be something to see.
+I watched, as I have on a daily basis, the Mars, NASA news conference. It was at 12:30 Pacific today, yesterday. Now, it'll be at 12 o'clock today. CNN covers it every day, and it was pretty interesting. The Pathfinder tangled with a rock and had what they called a first, the first fender bender on Mars. And indeed, the rock Yogi sat right there, and our little friend Sojourner came up and just about began to climb it. It's quite a little, quite a little affair they've got going on on Mars. And again, as you all know, I disagree with Richard on this, and I believe we are firmly on Mars, and we'll get to hear from Richard, I'm sure, soon, and we'll see what he concludes about everything that is going on. But it is remarkable. The news conferences are absolutely remarkable. The pictures, increasingly remarkable. And tomorrow, we should have a 360 degree panorama in full color. That should be something to see.
 
 Tomorrow night, Father Malachi Martin is on, and if you have never heard Malachi, you're going to want to do that. He's really something. For now, to the phones, open lines, unscreened. Whatever you want to talk about, fair game. West of the Rockies, you're on the air.
 
@@ -2570,7 +2570,7 @@ Goes up there, goes down in, discovers a bunch of artifacts that he thought was 
 Right.
 
 [02:55:49] Caller 24:  
-Sent them to the Smithsonian. Nothing was ever said to me much about it, but if you look, I suppose on microfiche, you can get a copy. It's up on the website. It's really interesting. Can read the whole thing, but it'd take me probably twenty minutes.
+Sent them to the Smithsonian. Nothing was ever said to me much about it, but if you look, I suppose on microfiche, you can get a copy of this up on the website. It's really interesting. Can read the whole thing, but it'd take me probably twenty minutes.
 
 [02:56:04] Art Bell:  
 All right. Thank you very much for the information. Of course, I am familiar with the monster in the Grand Canyon. Everybody knows about that. First time caller line, you're on the air. Hi.
@@ -2663,7 +2663,7 @@ Fascinating.
 I'm in the middle of Howard Stern country here, but if I could only listen to one talk show, it would be the Art Bell show. Good night, Art.
 
 [02:58:57] Art Bell:  
-Thank you. Good night. Howard's all right. Howard's, Howard's all right. And you know what? I actually enjoyed his movie, and I think that I wonder how many of you saw it. It was quite good, really quite good. I don't know how much the general audience would enjoy it, but if you were either a as Howard Stern fan or be in broadcasting, I think you would enjoy it because it documented the fights he had with NBC in New York, and it was fascinating, absolutely fascinating. And anyway, so there you are. That's my comment. Wildcard line, you're on the air. Hello.
+Thank you. Good night. Howard's all right. Howard's, Howard's all right. And you know what? I actually enjoyed his movie, and I think that I wonder how many of you saw it. It was quite good, really quite good. I don't know how much the general audience would enjoy it, but if you were either A, a Howard Stern fan, or B, in broadcasting, I think you would enjoy it because it documented the fights he had with NBC in New York, and it was fascinating, absolutely fascinating. And anyway, so there you are. That's my comment. Wildcard line, you're on the air. Hello.
 
 [02:59:42] Caller 26 (Nathan):  
 Hello.
@@ -3109,7 +3109,7 @@ It has been an honor.
 So I just like to let you know that's what will be happening.
 
 [03:15:34] Art Bell:  
-All right. Thank you. There you have it, folks. 2012, they land. That's always allowed to say. That was really good the way they got them to say ain't and stuff. Very twentieth century ish. West of the Rockies, you're on the air.
+All right. Thank you. There you have it, folks. 2012, they land. That's all he's allowed to say. That was really good the way they got him to say ain't and stuff. Very twentieth century ish. West of the Rockies, you're on the air.
 
 [03:15:53] Caller 31:  
 Hey, hello. Calling from Idaho Falls. It's the Trisbiterian here, 590.
@@ -3286,7 +3286,7 @@ Well, yes and no. I mean, it depends.
 No, I think mostly yes. I mean, if there was not linear time, everything would be occurring at once, and it's already bad enough in linear time right now.
 
 [03:21:37] Caller 33:  
-You would understand though when you were young as well as when you were old, and in the middle, you would understand who you were, where you were, and where you're going.
+You would understand though when you were young as well as when you were old, and in the middle, you would understand who you were, where you are, and where you're going.
 
 [03:21:46] Art Bell:  
 Mm-hmm.
@@ -3295,7 +3295,7 @@ Mm-hmm.
 You see, your life would be more of a circle instead of a chop-chop line.
 
 [03:21:51] Art Bell:  
-A good point. I appreciate the call, sir. Thank you. We're woefully out of time. West of the Rockies, you're on the air. Hello. Going once, going twice. Yes, hello.
+That's a good point. I appreciate the call, sir. Thank you. We're woefully out of time. West of the Rockies, you're on the air. Hello. Going once, going twice. Yes, hello.
 
 [03:22:01] Caller 34 (Diane):  
 Yes, hi Art. This is Diane from California.
