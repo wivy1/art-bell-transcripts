@@ -1420,7 +1420,7 @@ Ta-ta there, Jason. All right, thanks. Yeah. Hey, that was a cheery call. This m
 Hi. I have to turn off my radio.
 
 [01:18:33] Art Bell:  
-That's true. Remember that. I have it close by because I just come to you blindly, and boom, you're on the air, and so you got to turn it down. Okay. All right.
+That's true. Remember that. I have it close by because I just come to you blindly, and boom, you're on the air, and so you've got to turn it down. Okay. All right.
 
 [01:18:41] Caller 11:  
 Okay, I called to ask you if you have ever heard of a song by the Alan Parsons Project?
@@ -1780,7 +1780,7 @@ Big one, yes.
 Yes. I was calling in to say I give you some mad props for listening to some of these people.
 
 [01:29:58] Art Bell:  
-Your what?
+You're what?
 
 [01:29:59] Caller 14 (Connor):  
 Giving you some very good praise, listening to some of these people, are dealing with them very well, and I also propose a question asking, you know, I was wondering if all these people are calling from time traveling. You seem to be a big fan of time travel, so why haven't you called yourself back?
