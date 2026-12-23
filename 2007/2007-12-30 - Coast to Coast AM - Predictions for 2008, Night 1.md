@@ -536,7 +536,7 @@ I'm in the western part, along the river and the I-40.
 Okay.
 
 [00:34:42] Caller 10 (Rick):  
-Started listening to you in '01 and on the other radio in '03. And I don't know if you're aware. I wanted to ask you: Are you aware of ABBA's movie? I know you like ABBA.
+Started listening to you in '01 and on the other radio in '03. And I don't know if you're aware. I wanted to ask you: Are you aware of the movie? I know you like ABBA.
 
 [00:34:54] Art Bell:  
 Yes, I am aware of the movie. I've seen it.
