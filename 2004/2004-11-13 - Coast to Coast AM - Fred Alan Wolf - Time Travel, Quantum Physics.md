@@ -730,7 +730,7 @@ Walk out younger.
 Walk out younger, and into a potentially completely different world. You would have no money.
 
 [01:15:56] Fred Alan Wolf:  
-The world you walk out of. See the people outside the sphere will just be saying, "What's going on inside the sphere? What's Fred doing in there?"
+The world you walk out of. See the people outside the sphere would just be saying, "What's going on inside the sphere? What's Fred doing in there?"
 
 [01:16:01] Art Bell:  
 Yeah.
@@ -1483,7 +1483,7 @@ Funny thing is, I like me best. I didn't realize that was so funny. I mean, I re
 Wow. Well, again, there's a giant buzz about it. I'm hearing from everybody about this, so it must really be something, and I've got to see it. I have yet to do it, and I would love to. So I will find a way. Now, this is a wild question for you, but if there is a single mind projecting all of these other billions of minds that are on this world and perhaps others. If the world should do the very worst and blow itself up and its existence-if we were to end our existence in the reality of multiple, even endless universes-would it matter?
 
 [02:19:11] Fred Alan Wolf:  
-What, from the point of view of what we might call Krishna or God consciousness, it would matter because you know you don't like to see something that you put a lot of heart and mind and soul into it go down the tubes.
+What, from the point of view of what we might call Krishna or God consciousness, it will matter because you know you don't like to see something that you put a lot of heart and mind and soul into it go down the tubes.
 
 [02:19:24] Art Bell:  
 Right,
