@@ -2048,7 +2048,7 @@ Okay, well, thank you so much, gentlemen, and good morning to you both.
 Thank you very much for the call and take care. First-time caller line, your turn.
 
 [03:04:18] Caller 10:  
-I just wanted- I have a kind of a two-part question, and it's related to Mars. Is that okay if I ask that question?
+I just wanted to- I have a kind of a two-part question, and it's related to Mars. Is that okay if I ask that question?
 
 [03:04:23] Art Bell:  
 Sure.
