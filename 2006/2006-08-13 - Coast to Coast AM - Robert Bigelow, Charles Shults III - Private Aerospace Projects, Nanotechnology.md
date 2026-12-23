@@ -1380,4 +1380,4 @@ All right, caller. I wish you'd been here a little bit earlier. I've got to cut 
 Well, of course, there's my Xenotech Research website that everybody's seen, and a lot of the new findings are posted there. I'm having a page put up on my site about my book very shortly, and I'm going to send you a couple of chapters to read up front because we discussed a little of that. And other than that, I'm good.
 
 [02:39:40] Art Bell:  
-All right, buddy. Thank you so much for a wonderful show. You have a wonderful week ahead, and from the other side of the world, Sir Charles. Take care, everybody else out there. Also, see you next weekend. Good night, all.
+All right, buddy. Thank you so much for a wonderful show. You have a wonderful week ahead. And from the other side of the world, Sir Charles, take care. Everybody else out there, also, see you next weekend. Good night, all.

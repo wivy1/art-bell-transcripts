@@ -42,7 +42,7 @@ Yes, that is correct.
 All right. So it has been so long. When did we talk last?
 
 [00:10:12] Ronald L. Mallett:  
-Was quite a while ago.
+It was quite a while ago.
 
 [00:10:13] Art Bell:  
 You were still like a teenager, right?
