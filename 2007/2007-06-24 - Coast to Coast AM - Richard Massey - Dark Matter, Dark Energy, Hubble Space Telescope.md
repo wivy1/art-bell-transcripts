@@ -1346,7 +1346,7 @@ Good morning, guys. Yes, Hoagie Land is in South Philadelphia.
 Okay.
 
 [02:11:24] Caller 11 (Ratman):  
-And it's famous for its sandwiches, and for being Richard C. Hoagland's cousin.
+And it's famous for its sandwiches, not for being Richard C. Hoagland's cousin.
 
 [02:11:30] Art Bell:  
 That's right.
