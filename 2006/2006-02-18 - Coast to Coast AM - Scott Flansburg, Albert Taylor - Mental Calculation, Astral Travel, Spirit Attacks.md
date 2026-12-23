@@ -164,7 +164,7 @@ And then my parents took me to the grocery store. We have a lot of kids, no mone
 Scott, do you make your living as the human calculator?
 
 [00:11:37] Scott Flansburg:  
-Yeah, I was. I got. I didn't make it to school. I never graduated. It didn't work out my senior year. I had a little personality conflict with my English teacher, and he failed me by one point on my last credit of my last day. So -
+Yeah, I was. I got. I didn't make it to school. I never graduated. I didn't work out my senior year. I had a little personality conflict with my English teacher, and he failed me by one point on my last credit of my last day. So -
 
 [00:11:51] Art Bell:  
 Figures.
@@ -464,7 +464,7 @@ Yeah, I always went into a zone. Or I mean, you know, especially when you're per
 Okay. So, would you describe what you do as you have to concentrate, or in fact, you can be, as we just mentioned, sort of doing something else and thinking about something else, or concentrating on hitting a ball and do every bit as good a job?
 
 [00:35:32] Scott Flansburg:  
-Yes, and I actually seem like I go faster because I believe the key is relaxation. And if you said to me right now, Scott, I want you to list off the chart, the elements. You know, we're going to have a long conversation. But if you said forty-two times nineteen, I'm excited to answer you. I'm in a relaxed state, and so the people that I meet aren't. They're anxious as soon as they say, "Oh, I'm going to meet the human calculator. Great, I'm going to have to think about numbers." They're anxious already. Me, I'm like great. So I'm trying to just get people to at least halfway.
+Yes, and I actually seem like I go faster because I believe the key is relaxation. And if you said to me right now, Scott, I want you to list off the charts, the elements. You know, we're going to have a long conversation. But if you said forty-two times nineteen, I'm excited to answer you. I'm in a relaxed state, and so the people that I meet aren't. They're anxious as soon as they say, "Oh, I'm going to meet the human calculator. Great, I'm going to have to think about numbers." They're anxious already. Me, I'm like great. So I'm trying to just get people to at least halfway.
 
 [00:36:05] Art Bell:  
 Gotcha. All right. Time is short, so again, if you were to send somebody to a website or recommend your book or whatever you want to do.
