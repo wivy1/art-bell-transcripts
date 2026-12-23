@@ -65,7 +65,7 @@ No, I don't do that, Paul. I don't. I don't.
 I'm glad to hear it.
 
 [00:04:15] Art Bell:  
-I don't attack people. I don't do that. That's not my style of talk radio at all. However, I do want to get to the bottom as best we can of all of this. And you and, I know, Richard have not had very many words together. In fact, I think you had not spoken ever until earlier today when Richard tells me that somehow you got his number and called him at home. Is that correct?
+I don't attack people. I don't do that. That's not my style of talk radio at all. However, I do want to get to the bottom as best we can of all of this. And you and, I know, Richard have not really had very many words together. In fact, I think you had not spoken ever until earlier today when Richard tells me that somehow you got his number and called him at home. Is that correct?
 
 [00:04:41] Paul Dore:  
 That's correct. But it’s not for want of trying, I've tried all means and he's never once tried to contact me.
@@ -272,7 +272,7 @@ Yes, I still believe that to be true.
 You still believe it to be true. So now, either Richard is or is not the hoaxer.
 
 [00:14:55] Paul Dore:  
-Right. Oh, well, one question for Richard: Has he ever had any contact with a Terry T. Rogers?
+Right. Oh, well, I've got a question for Richard: Has he ever had any contact with a Terry T. Rogers?
 
 [00:15:04] Richard C. Hoagland:  
 I've read his website.
@@ -317,7 +317,7 @@ Expose the hoaxer or whatever.
 There is.
 
 [00:16:26] Art Bell:  
-There is - all right. That's where we'll pick it up when we come back. Now at the bottom of the hour. Paul Dore in Great Britain and Richard C. Hoagland in Albuquerque, New Mexico, are my guests. You, most of you anyway, know what this is all about-the Pegasus hoax. Question mark. Exclamation point. Underlined. I don't know. I'm Art Bell. This is Coast to Coast
+There is - all right. That's where we'll pick it up when we come back. We're now at the bottom of the hour. Paul Dore in Great Britain and Richard C. Hoagland in Albuquerque, New Mexico, are my guests. You, most of you anyway, know what this is all about-the Pegasus hoax. Question mark. Exclamation point. Underlined. I don't know. I'm Art Bell. This is Coast to Coast
 
 [00:17:15] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
@@ -2556,7 +2556,7 @@ Now in some godforsaken place in the Midwest, I guess. He has been following our
 Where in the distant wilds of the Midwest are you, Michael?
 
 [01:59:29] Michael Bara:  
-Well, I really rather not say. It's the upper Midwest. It's just a matter of privacy and respect for other members of my family. That's all.
+Well, I'd really rather not say. It's the upper Midwest. It's just a matter of privacy and respect for other members of my family. That's all.
 
 [01:59:36] Art Bell:  
 Okay, that's fine. First, let us now retreat. This last hour was one of the most mysterious hours of radio that I think I've done in my life. What did you get out of that?
@@ -2956,7 +2956,7 @@ Yep.
 All right. Hold on just one second. Let me do one other thing here, and let me be sure I've got just you on the line. Okay. Are you? Let's see. No. Let's see. Where are you, Keith? Are you there?
 
 [02:27:45] Keith Rowland:  
-Now I still hear you.
+No, I still hear you.
 
 [02:27:46] Art Bell:  
 Yeah. Okay. Good.
