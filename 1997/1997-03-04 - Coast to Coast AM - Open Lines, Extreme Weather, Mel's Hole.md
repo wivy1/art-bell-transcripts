@@ -120,10 +120,10 @@ No, yeah, boom. In other words, in this same space continuum, time continuum, th
 Right, and and we could each have one, and eventually we will. It's just like the caveman. There was no way in hell he would believe he could.
 
 [00:16:07] Art Bell:  
-And then, even another sun. Let there be light. A simple statement like that, and away you go. You got a sun. If that's what you believe. West of the Rockies, you're on the air. Hi.
+And then, even another sun. Let there be light. A simple statement like that, and away you go. You got a sun. If that's what you believe. West of the Rockies, you're on the air.
 
 [00:16:19] Caller 3:  
-Hey, Art. How's it going?
+Hi. Hey, Art. How's it going?
 
 [00:16:20] Art Bell:  
 Okay. Hey,
@@ -380,10 +380,10 @@ Pretty close. I mean, did you hear the guy with the? He was doing so well. The m
 Yeah, I think he's been watching too much TV.
 
 [00:24:45] Art Bell:  
-Yeah, me too. Thank you very much. East of the Rockies, you're on the air. Hi.
+Yeah, me too. Thank you very much. East of the Rockies, you're on the air.
 
 [00:24:51] Caller 6 (Michael):  
-Hey, good morning, Art. Long time no talk to you, buddy.
+Hi. Hey, good morning, Art. Long time no talk to you, buddy.
 
 [00:24:53] Art Bell:  
 All right, where are you?
@@ -1667,7 +1667,13 @@ Hey, listen one one one thing for you. If you found out I was a member of the Tr
 Well, well, I'm a member myself, so.
 
 [01:33:53] Art Bell:  
-Oh, all right. I don't think we're allowed to love each other. All right, all right, brother. All right, brother. I gotta go. Okay. See you later. That was metaphoric, you twit. First time caller line. You're on the air. Hello.
+Oh, all right. I don't think we're allowed to love each other. All right, all right, brother. All right, brother. I gotta go.
+
+[01:33:58] Caller 26:  
+Okay. See you later.
+
+[01:34:01] Art Bell:  
+That was metaphoric, you twit. First time caller line. You're on the air. Hello.
 
 [01:34:07] Caller 27 (Carl):  
 Yeah. Hi. Or how you doing?
@@ -2603,10 +2609,10 @@ There's some disinformation going out on you, and no one can recognize it.
 Keep up the good work.
 
 [02:03:17] Art Bell:  
-Take care. There, you know, you've got to understand my sense of humor, and obviously a lot of people don't. I think it's a, I think it's a riot myself, and I feed it a little bit by simply not denying it. I mean, you know, why bother? Anybody who's going to call up and seriously ask that, I'm going to tell them, sure. You betcha. I'm going to be at the head of the line when the new world order is instituted. By the way, it'll be overnight. I'll be right there, one of the officers. They promised me an arm band and everything. West of the Rockies, you're on the air. Good morning. Yeah,
+Take care. There, you know, you've got to understand my sense of humor, and obviously a lot of people don't. I think it's a, I think it's a riot myself, and I feed it a little bit by simply not denying it. I mean, you know, why bother? Anybody who's going to call up and seriously ask that, I'm going to tell them, sure. You betcha. I'm going to be at the head of the line when the new world order is instituted. By the way, it'll be overnight. I'll be right there, one of the officers. They promised me an arm band and everything. West of the Rockies, you're on the air.
 
 [02:03:57] Caller 41:  
-Good morning.
+Good morning. Yeah, good morning.
 
 [02:03:58] Caller 41:  
 I'm not sure if I'm talking to Art or if I'm talking to his clone, but if it is a clone, you're doing an awfully good job of imitating me.
@@ -4888,10 +4894,10 @@ Wow!
 And the implications are remarkable with motors and generators and and some of these levitation devices and hey and Levitron. Look at Levitron. We'll get it up there three inches right now.
 
 [03:14:00] Art Bell:  
-I was about to say another inch. Listen,
+I was about to say another inch.
 
 [03:14:04] Caller 69 (Pat):  
-I have one last really great thing. I have some pictures here that nobody's ever seen before. They're from the 70s when my aunts and I were playing with cameras and and taking pictures and stuff, and I never really showed it to anybody except customers when I went from place to place repairing stuff.
+Listen, I have one last really great thing. I have some pictures here that nobody's ever seen before. They're from the 70s when my aunts and I were playing with cameras and and taking pictures and stuff, and I never really showed it to anybody except customers when I went from place to place repairing stuff.
 
 [03:14:21] Art Bell:  
 Yes.
@@ -4984,10 +4990,10 @@ I think reporters cannot resist hole analogies, and I understand that.
 Yeah, yeah, boy, I sure like to know what if there's anything to it. I don't know. Maybe if somebody could fly over it and get some video shots of the area. Of course, by now they'd probably have erected a building over the hole if they.
 
 [03:17:37] Art Bell:  
-I really like. I got a fax from a guy in Washington D.C. who said he's got a hole there too. Ah. Except he he keeps having things pop out of it. Dead cows, refrigerators, monofilament line. Oh God,
+I really like. I got a fax from a guy in Washington D.C. who said he's got a hole there too. Ah. Except he he keeps having things pop out of it. Dead cows, refrigerators, monofilament line.
 
 [03:17:50] Caller 70 (Dan):  
-I love your show. There's nothing like it, man. It's like every night we get to go on this big adventure, all of us together.
+Oh, God, I love your show. There's nothing like it, man. It's like every night we get to go on this big adventure, all of us together.
 
 [03:17:57] Art Bell:  
 I know, and it's never quite the same, is it?
