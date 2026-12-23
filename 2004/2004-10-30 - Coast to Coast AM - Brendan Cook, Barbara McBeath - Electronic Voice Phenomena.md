@@ -851,10 +851,10 @@ Well, then why?
 Because I'm too backwards in trying to learn how to use these newfangled gadgets.
 
 [00:54:52] Art Bell:  
-Well, I mean, when you and your husband are in watching, I don't know color television. Do you say I've had it with this and march into the bedroom and watch a black and white? Well,
+Well, I mean, when you and your husband are in watching, I don't know color television. Do you say I've had it with this and march into the bedroom and watch a black and white?
 
 [00:55:05] Barbara McBeath:  
-No, but if it's too complicated to use, I won't even try using the machine.
+Well, no, but if it's too complicated to use, I won't even try using the machine.
 
 [00:55:14] Art Bell:  
 Ah, now I think we're down to the real basics of what's going on here. Oh, that that is a real base.

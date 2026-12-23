@@ -760,7 +760,7 @@ Wow. Okay. And another thing, I heard it. I I don't know if it was related, but 
 [01:26:38] Linda S. Godfrey:  
 Yeah, I have. Although you hear the same sort of description in regard to what are thought of as Bigfoot calls too. You know, I've heard that applied to the Bigfoot. So it's hard to say when you don't see the animal the animal actually emit it. But if you go to `lindagodfrey.com`, you can find where to email me, and if you want to just send me an email report of this, I'd really appreciate it because it really might make it in a book.
 
-[01:27:04] Linda S. Godfrey:  
+[01:27:04] Caller 3:  
 Absolutely,
 
 [01:27:06] Caller 3:  

@@ -1333,10 +1333,10 @@ And so one of my friends who's online right now-I've got about ten windows going
 Well, you know, thank you, ma'am. A very good question. You know, right now they want to haul all this high-level nuclear waste out to near me.
 
 [01:47:41] Charles Ostman:  
-Yeah, I
+Yeah, I know.
 
 [01:47:41] Art Bell:  
-Know. Here in the desert.
+Here in the desert.
 
 [01:47:42] Charles Ostman:  
 I know. I I have some friends up there living area as well, and I know the whole.
@@ -1786,10 +1786,10 @@ That's exactly right.
 Anyway, caller, go ahead.
 
 [02:13:56] Caller 12:  
-Well, look, I'm really I like to make a couple comments to start off, and one of them is I think it is really very important that we use our technology to enrich the quality of our lives. I
+Well, look, I'm really I like to make a couple comments to start off, and one of them is I think it is really very important that we use our technology to enrich the quality of our lives.
 
 [02:14:11] Charles Ostman:  
-Couldn't agree more.
+I couldn't agree more.
 
 [02:14:12] Caller 12:  
 And not let it run us around. As far as Arthur's question to you about, you know, how far down the line you think that this sentient being is going to come into existence, I think probably five years back.
