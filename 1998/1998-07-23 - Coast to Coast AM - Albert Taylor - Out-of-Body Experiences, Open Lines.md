@@ -3080,7 +3080,7 @@ They're just gross.
 Okay. Okay. A little too extreme. All right, ask Whitley about that. Thank you.
 
 [03:10:14] Art Bell:  
-All right, take care. Yo, Whitley's going to be on the program Monday. Yeah, no Viagra jokes. Generally, they're just pretty gross, and so I don't allow them here. Go to somebody else's show and tell them there. Just gross. One night we may talk about Viagra, but we'll have a serious talk about it and/or other things that claim to do the same thing as one of our sponsors does. West of the Rockies, you're on the air.
+All right, take care. You know, Whitley's going to be on the program Monday. Yeah, no Viagra jokes. Generally, they're just pretty gross, and so I don't allow them here. Go to somebody else's show and tell them there. Just gross. One night we may talk about Viagra, but we'll have a serious talk about it and/or other things that claim to do the same thing as one of our sponsors does. West of the Rockies, you're on the air.
 
 [03:10:43] Caller 43 (Ed):  
 Hi. Hi, this is Ed in Alaska.
