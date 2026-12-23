@@ -170,7 +170,7 @@ George Wingfield, who is with me, has talked with Ray Santilli, who purchased th
 George.
 
 [00:23:02] George Wingfield:  
-Yeah. The photographer, the cameraman who took this footage back in 1947, supposedly, is absolutely key to this, and of course he hasn't come forward into public view. We have an idea of what he's called, but I won't give a name. We know that he's roughly 80 years old, and he lives in the United States. And two years ago, he he wanted to raise some money, and he offered this film to Mr. Santilli. The second circumstance is rather peculiar. Santilli was in the States trying to purchase early footage of Elvis Presley film, which he succeeded in doing from the very same man. And this is the story we've heard. There's a lot of verification is needed here. This is all very recent, and I haven't even seen the Elvis footage, but I'm sure that that was purchased and that is included in some segment of some video or something which they've put out.
+Yeah. The photographer, the cameraman who took this footage back in 1947, supposedly, is absolutely key to this, and of course he hasn't come forward into public view. We have an idea of what he's called, but I won't give a name. We know that he's roughly 80 years old, and he lives in the United States. And two years ago, he he wanted to raise some money, and he offered this film to Mr. Santilli. The second circumstance is rather peculiar. Santilli was in the States trying to purchase early footage of Elvis Presley film, which he succeeded in doing from the very same man. And this is the story we've heard. There's a lot of verification is needed here. This is all very recent, and I haven't even seen the Elvis footage, but I'm assured that that was purchased and that is included in some segment of some video or something which they've put out.
 
 Okay, so the cameraman, having sold the Elvis footage, which must date from about 1960, I would imagine, calls up Santilli who's still staying in his hotel near the airport, wherever this is, and says, “I've got something else which might interest you.” And he shows this footage, just actually some footage to Santilli, who is apparently amazed and says, “Well, what is all this about? I simply don't understand.”
 
@@ -606,7 +606,7 @@ There are the Brown Mountain Lights, I believe, in North Carolina, which is a fa
 But they don't seem to be related to the kind of things we're talking about here.
 
 [01:10:26] Greg Long:  
-Well, they very well may be. You know, if when I got into subject, I I wrote to the U.S. Geological Survey and I said, give me all you know about earthquake faults in the United States. I got a map that's about four feet by two and a half feet in dimensions.
+Well, they very well may be. You know, if when I got into the subject, I I wrote to the U.S. Geological Survey and I said, give me all you know about earthquake faults in the United States. I got a map that's about four feet by two and a half feet in dimensions.
 
 And the United States remarkably is very very heavily faulted. The only area of the United States that is not filled with faults is the upper Midwest portion of the United States. The Appalachians and the Eastern Seaboard are heavily faulted, and I wouldn't be surprised if some of these things that are being observed in those areas are related to earthquakes.
 
@@ -671,7 +671,7 @@ I have never seen an alien or ever. I I love your program. I got hooked on this.
 Well, I've never seen an alien either, so don't worry about it.
 
 [01:16:08] Caller 5:  
-Never seen anything. I I did one day see a small ball of light a couple miles from my home.
+I've never seen anything. I I did one day see a small ball of light a couple miles from my home.
 
 [01:16:13] Art Bell:  
 Oh.
@@ -697,7 +697,7 @@ And it was well, it looked very far away. It was a really tiny, small ball of li
 And then did it disappear, fly away, or how did it? Or did you just get tired of watching?
 
 [01:17:18] Caller 5:  
-Well, I just kept watching it. Suddenly, just it moved a little to the left, did a small triangular pattern, and then took off to the south.
+Well, I just kept watching it. Suddenly, just it moved a little to the left, did a little small triangular pattern, and then took off to the south.
 
 [01:17:27] Art Bell:  
 Took off. All right. Thank you. See, that that sounds like a craft to me. That that sounds much more like something capable of its own movement.
