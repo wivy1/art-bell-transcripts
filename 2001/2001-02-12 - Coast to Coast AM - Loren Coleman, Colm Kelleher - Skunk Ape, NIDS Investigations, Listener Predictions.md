@@ -1304,7 +1304,7 @@ Well, you know, it's an interesting story that the Project Blue Book. We just go
 Yes.
 
 [02:55:35] Colm Kelleher:  
-And what this manuscript essentially says is that Project Blue Book wasn't entirely a debunking exercise. So in his own words, he
+And what this manuscript essentially says is that Project Blue Book was an entirely a debunking exercise. So in his own words, he
 
 [02:55:46] Art Bell:  
 Admits that?
