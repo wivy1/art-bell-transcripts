@@ -2835,16 +2835,16 @@ Well, have you seen the photos? Obviously, you haven't.
 I have not been on your website yet.
 
 [02:41:19] Art Bell:  
-Well, if you if you ever get up there, get a friend to get you the photos. They can print them out, take a look. You'll agree instantly. The two guys from the pub are. They
+Well, if you if you ever get up there, get a friend to get you the photos. They can print them out, take a look. You'll agree instantly. The two guys from the pub are.
 
 [02:41:29] Caller 43:  
-Did a pretty good job, though.
+They did a pretty good job, though.
 
 [02:41:31] Art Bell:  
-Yeah, they did a great job, and
+Yeah, they did a great job.
 
 [02:41:33] Caller 43:  
-They fooled everyone. And I'm still not actually convinced that they did it. I mean, I I couldn't say for sure, could I? But now the ones in Nebraska, I haven't seen any. There are photos. There are aerial photos.
+And they fooled everyone. And I'm still not actually convinced that they did it. I mean, I I couldn't say for sure, could I? But now the ones in Nebraska, I haven't seen any. There are photos. There are aerial photos.
 
 [02:41:54] Art Bell:  
 Absolutely. Well, I don't know about aerial. We've got ground photos, and obviously, Doug and Dave would have been hard pressed to get to Nebraska. You know,

@@ -266,10 +266,10 @@ Yes, hello.
 Yeah, let me give the old Ron Brown treatment to this here radio.
 
 [00:28:45] Art Bell:  
-All right, let's
+All right.
 
 [00:28:45] Caller 5 (Kansas Corn-servative):  
-Do this. The old Kansas Corn-servative.
+Let's do this. The old Kansas Corn-servative.
 
 [00:28:47] Art Bell:  
 You're getting rid of your favorite federal radio.
@@ -392,7 +392,7 @@ Yes, sir.
 What show is this?
 
 [00:32:27] Art Bell:  
-This is Art Bell show.
+This is Art Bell's show.
 
 [00:32:28] Caller 7:  
 Art Bell, this Art.

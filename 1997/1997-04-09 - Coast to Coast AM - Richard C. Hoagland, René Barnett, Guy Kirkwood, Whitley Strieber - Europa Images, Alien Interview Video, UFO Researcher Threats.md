@@ -556,10 +556,10 @@ Yes.
 Whitley, we're going to take a little detour and come back to the the video that'll be shown Monday. But I've got something that I want you to listen to, Whitley, so that you can react to it. Okay. This is really serious stuff. Here it is, folks. Here's what happened. David John Oates got burned out. His house was burned to the ground. He was warned. He got calls. He had people who were supposedly trying to make deliveries, trying to get his address. He finally, unfortunately, gave his address to one person. His house, within hours, was burned to the ground. He escaped with his life and smoke damaged some equipment. He's living in a hotel. He doesn't have a house. Fortunately, it was a rented home, and it is was drastically uninsured. But that does not lessen the impact of what was done to David John Oates. He was burned out, folks, for what he's doing. And I think tonight we've got proof of that fact because I'm now. How many of you know Stephen Greer, Doctor Stephen Greer? Raise your hands. Thank you, Doctor Greer, is in Washington. I suspect now was at the Pentagon. Doctor Greer came on this program, and as you know, he was gathering together a group of experts, military people, other people, to prove conclusively in testimony in Washington that there really are visitors. They really are here. That UFOs are real, not the figment of somebody's imagination. One of the people that was due to go back to Washington and testify is a man named Guy Kirkwood, and I've got Guy on the line. I think Guy, are you there?
 
 [00:37:25] Guy Kirkwood:  
-Yes, I
+Yes, I am.
 
 [00:37:25] Art Bell:  
-Am. Hi, Guy. Thank you for coming on the program.
+Hi, Guy. Thank you for coming on the program.
 
 [00:37:28] Guy Kirkwood:  
 Nice to be here.
