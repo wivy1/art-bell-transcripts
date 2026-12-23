@@ -1216,7 +1216,7 @@ Oh, no question at all. No question at all.
 You have never gone back and thought, well, you know, psychologically, maybe my mind played a trick on me. I was out hunting. I wanted to find this creature. Maybe I saw what I wanted to see. None of that?
 
 [01:13:25] James McMullen:  
-Well, no, because there was what I call scanty physical evidence of where he was standing. There were no tracks because he was up on a high ground. But you could see where a very heavy weighted person animal was standing there, and it had pressed down into the grass and pressed down onto that dirt there. Okay, no, I saw him. I know what you're talking about. I have told this story to Linda Howe and a couple other people, anthropologists, and they explored that possibility. And I said, you have to understand that I even critique myself as a tracker for all these years. So it's not something that I would just look off from the tree line and see a shadow and assume that it was an unknown creature like Bigfoot. So I saw what I saw, what I saw, and I'll stick to it.
+Well, no, because there was what I call scanty physical evidence of where he was standing. There were no tracks because he was up on the high ground. But you could see where a very heavy weighted person animal was standing there, and it had pressed down into the grass and pressed down onto that dirt there. Okay, no, I saw him. I know what you're talking about. I have told this story to Linda Howe and a couple other people, anthropologists, and they explored that possibility. And I said, you have to understand that I even critique myself as a tracker for all these years. So it's not something that I would just look off from the tree line and see a shadow and assume that it was an unknown creature like Bigfoot. So I saw what I saw, what I saw, and I'll stick to it.
 
 [01:14:19] Art Bell:  
 Okay, all right, James. What is your best guess about what Bigfoot is? Is this something that has been here for a very long time, and is a physical animal just like the panther you found, or panthers, or is Bigfoot some sort of a paranormal creature that comes and goes in ways that mystify us? Or what do you- What's your best guess, James?
@@ -2239,7 +2239,7 @@ It started hitting the tree real hard.
 Huh.
 
 [02:42:40] Caller 23 (Kevin):  
-And I was like, "Oh wow!" And I was panicking. I think I might even screamed at it or something, and then it hit it again, and it hit it again, and a tree started coming over.
+And I was like, "Oh wow!" And I was panicking. I think I might have even screamed at it or something, and then it hit it again, and it hit it again, and a tree started coming over.
 
 [02:42:53] Art Bell:  
 Oh.
