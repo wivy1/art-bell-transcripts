@@ -260,7 +260,13 @@ Well, but let's not leave ozone for a second because remember this is the proble
 Well, I'm staying with the environment here, but okay. All right.
 
 [00:27:18] Richard C. Hoagland:  
-Well, well, before the break, I was going to tell you that we can do something about this. Like what? If we had the space program that we should have, and we were putting the high level industrial kinds of monies into space that we have been promised for the last thirty plus years, ever since we went to the moon and then did nothing. All right. We would now have in hand upstairs a mechanism to basically stop the problem cold.
+Well, well, before the break, I was going to tell you that we can do something about this.
+
+[00:27:21] Art Bell:  
+Like what?
+
+[00:27:22] Richard C. Hoagland:  
+If we had the space program that we should have, and we were putting the high level industrial kinds of monies into space that we have been promised for the last thirty plus years, ever since we went to the moon and then did nothing. All right. We would now have in hand upstairs a mechanism to basically stop the problem cold.
 
 [00:27:49] Art Bell:  
 How?
