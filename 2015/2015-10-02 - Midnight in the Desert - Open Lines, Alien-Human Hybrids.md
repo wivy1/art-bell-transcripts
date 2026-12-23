@@ -582,7 +582,7 @@ Anyway, so you okay?
 And he's told me things to do, and it's been, you know, working consecutively. I mean, from the business to working with my mom and aunt. I know it's my grandfather. I can feel his presence, and sometimes I can even smell his tobacco.
 
 [00:39:18] Art Bell:  
-Oh. Okay. Well, listen. What can I tell you, my friend? But hang in there, and hopefully, your granddad's a good guy. It'll be good advice, and you'll rise to the top.
+Wow. Okay. Well, listen. What can I tell you, my friend? But hang in there, and hopefully, your granddad's a good guy. It'll be good advice, and you'll rise to the top.
 
 [00:39:32] Caller 9:  
 Thank you, Art. Hey, Art, welcome back.
