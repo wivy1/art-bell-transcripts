@@ -989,7 +989,7 @@ Well, now wait a minute. The Big Bang occurred 15 billion years ago. I think.
 Right. Right. Yes.
 
 [02:12:34] Art Bell:  
-So you're saying 15 billion, 800 million years is our present look back time. How can that be? In other words, I can understand that at 15 billion years, there would be something, a quasar maybe or something that you could mark and say, okay, redshift, aha, fifteen billion years, but after that there should be nothing, nothing that you could see. How could there be if all matter? Yeah, I'm confused.
+So you're saying 15 billion, 800 million years is our present look back time. How can that be? In other words, I can understand that at 15 billion years, something, a quasar maybe or something that you could mark and say, okay, redshift, aha, fifteen billion years, but after that there should be nothing, nothing that you could see. How could there be if all matter? Yeah, I'm confused.
 
 [02:13:07] Tom Van Flandern:  
 Yeah, the answer again goes back to the nature of the theory. The big bang. This is not my idea. Now I'm explaining the conventional big bang theory as it is in astronomy.
@@ -1022,7 +1022,7 @@ Yes, that's right. Well, the Big Bang Theory makes certain specific predictions,
 Yes.
 
 [02:15:16] Tom Van Flandern:  
-And so far, that's not panning out with the observational evidence. On my website, which can be linked to from yours, I have just a quick a summary of the top ten problems with the Big Bang theory, and that's one of them. There are problems with the look back that things don't look younger necessarily as we find.
+And so far, that's not panning out with the observational evidence. On my website, which can be linked to from yours, a summary of the top ten problems with the Big Bang theory, and that's one of them. There are problems with the look back that things don't look younger necessarily as we find.
 
 [02:15:41] Art Bell:  
 All right. So, folks, you should go to my website immediately. I really mean this. And scroll on down to the guest names. You will see Dr. Van Flandern's name there. Click on that. You'll go right over to his website, which is fascinating. East of the Rockies, you're on the air with Dr. Van Flandern. Where are you, please? Hello.
@@ -1323,7 +1323,7 @@ Well, I'm going to bear that in mind.
 Space is so large, fortunately, that the probability of any one of them suffering an impact is not great, but collectively the probability of one of them suffering an impact at the time of a storm is much greater than it would be at any other time.
 
 [02:40:01] Art Bell:  
-And if it did occur, like in space, nobody would be able to hear me scream. East of the Rockies, you're on here with Dr. Tom Van Flandern. Hello.
+And if it did occur, like in space, nobody would be able to hear me scream.
 
 [02:40:08] Caller 7 (Steve):  
 Hi, Art. Steve from South Dakota.
