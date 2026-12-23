@@ -619,7 +619,7 @@ Well, when you started with your experiments, yes, and when you described this l
 Yes.
 
 [01:18:59] Richard C. Hoagland:  
-It seemed to me that it had to be linked to the hyperdimensional physics that we've worked on and researched and talked about for so many years. What is so gratifying is out of the blue to have Dean Radin send me an email saying, you know, I followed your work for several years, and do you have an HD explanation for this effect we found? So obviously, other people are looking at their data because the thing that separates this from purely linked minds are two pieces of information. One happened on September 11th, where all those 39 random number generators all over the world, in Asia, in New Zealand, and are scattered around North America, in the Middle East, in South America, all linked by the internet, began hours before the horrible tragedies we saw on television to begin to rise, to begin to increasingly become less random and more coherent. The screen went from random noise to more of a solid color, and it was an anticipation of the event.
+It seemed to me that it had to be linked to the hyperdimensional physics that we've worked on and researched and talked about for so many, so many years. What is so gratifying is out of the blue to have Dean Radin send me an email saying, you know, I followed your work for several years, and do you have an HD explanation for this effect we found? So obviously, other people are looking at their data because the thing that separates this from purely linked minds are two pieces of information. One happened on September 11th, where all those 39 random number generators all over the world, in Asia, in New Zealand, and are scattered around North America, in the Middle East, in South America, all linked by the internet, began hours before the horrible tragedies we saw on television to begin to rise, to begin to increasingly become less random and more coherent. The screen went from random noise to more of a solid color, and it was an anticipation of the event.
 
 [01:20:08] Art Bell:  
 Well, I've talked to a million people who said that they felt it coming, and I know people scoff. People scoff at that. I know, I know, but I don't, and I.
@@ -1209,7 +1209,7 @@ Because it makes everything you've done, Art, and all the topics and people that
 That's it. That really is it. You're right, and you know something, Richard. I don't have to measure it to know that it's true, but it nevertheless fascinates and comforts me to know that it can be measured. I never want for one second doubted that it was true, and I don't need the charts to believe it. But the charts are effing amazing.
 
 [02:05:37] Richard C. Hoagland:  
-Really, you know, my friend and yours, Dannion, and I are living proof that this works. But if you want graphical proof, you look at those graphs. You then look at the timing. You know, when you read the article, you'll see the incredible timing. These, you know, I can't even describe them on the air appropriately put into planning this event, taking the planes, not hijacking the planes immediately. They waited. They waited for certain time windows, so that this celestial geometry would match their diabolical intent to have the maximum leverage. You're looking at that leverage. Look at that. The size of that graph.
+They really are. You know, my friend and yours, Dannion, and I are living proof that this works. But if you want graphical proof, you look at those graphs. You then look at the timing. You know, when you read the article, you'll see the incredible timing. These, you know, I can't even describe them on the air appropriately put into planning this event, taking the planes, not hijacking the planes immediately. They waited. They waited for certain time windows, so that this celestial geometry would match their diabolical intent to have the maximum leverage. You're looking at that leverage. Look at that. The size of that graph.
 
 [02:06:23] Art Bell:  
 If you think that's leverage, and it was, but look at this whole incredible anthrax thing, Richard. And nobody would minimize the fact that one person has died and many others have been either exposed or injured in that they're now ill from this. But you know, numerically, as I said earlier, in perspective, 20,000 people a year die of flu, so
@@ -1530,7 +1530,7 @@ Well, given that a lot of the stuff under his tutelage has gone according to the
 He would have to know, Richard. He would have to know if what you say is true. Yeah, he would have to know. I agree with that.
 
 [02:30:30] Richard C. Hoagland:  
-So let me tell you what happened tonight. I got, as I said earlier, a call from one of my sources that has excellent contacts in the current administration, and so I asked them point blank. I said, "What the hell is going on with Dan Goldin?" And I hoped I would have information, specific information by airtime. Instead, it looks like everybody has been left flat-footed. There is no replacement. There is no rumor of a-
+So let me tell you what happened tonight. I got, as I said earlier, a call from one of my sources that has excellent contacts in the current administration, and so I asked him point blank. I said, "What the hell is going on with Dan Goldin?" And I hoped I would have information, specific information by airtime. Instead, it looks like everybody has been left flat-footed. There is no replacement. There is no rumor of a-
 
 [02:30:55] Art Bell:  
 Oh, you're right. I haven't heard a word about it.
@@ -1578,7 +1578,7 @@ The Van Flandern model with variations, but basically Tom's idea.
 Do you want to make a guess about what's going to happen with this mission? And it's just a guess. You want to make a guess?
 
 [02:33:07] Richard C. Hoagland:  
-Well, in the paper, we listed a bunch of things we were projecting that there is tidal evidence of it being tidally locked. No one has ever pointed that out before. That it has to have water.
+Well, in the paper, we listed a bunch of things we were projecting that there is tidal evidence of it being tidally locked. No one had ever pointed that out before. That it has to have water.
 
 [02:33:18] Art Bell:  
 Oh yes.
@@ -1599,7 +1599,7 @@ Yes, I know you've started up a rather recent communication with Arthur.
 It's been too long since we talked, and you know he's he Arthur never changes. You know, as long as I've known him, which is 30-some years, Arthur has not changed. And so we're both anticipating big things from Mars Odyssey.
 
 [02:34:09] Art Bell:  
-Well, the only thing that I could think of right now that would actually upstage the current terror news, so saturating our national media, would be something like this: to suddenly announce, yes, there was or is life on Mars. Yes, there is water. Yes, there is foliage. Whatever it is, it might come out of all this. That might just upstage what's going on right now.
+Well, the only thing that I could think of right now that would actually upstage the current terror news, so saturating our national media, would be something like this: to suddenly announce, yes, there was or is life on Mars. Yes, there is water. Yes, there is foliage. Whatever it is that might come out of all this. That might just upstage what's going on right now.
 
 [02:34:33] Richard C. Hoagland:  
 And I find it intriguing that the keeper of the secrets for ten years just resigned. And I am hoping, I am desperately hoping, that you know, as some of my compatriots told me even before the election, that if Bush was elected, we would have a new broom and an openness. And you know, I don't know whether we ever discussed this, but back when George Senior was president, and on that July 20th, another ceremonial date, in 1989, stood on the steps of the Smithsonian and announced the Moon Mars Initiative.
@@ -1863,7 +1863,7 @@ I love that line because I believe it. A wise man has the power. I believe that 
 All right, Richard, we've covered a lot of territory. If you have anything you want to get out before I start punching lines here in this last segment, get it out now.
 
 [02:51:28] Richard C. Hoagland:  
-Well, see, I think we've kind of covered the waterfront.
+Well, let's see, I think we've kind of covered the waterfront.
 
 [02:51:32] Art Bell:  
 Good. All right, good, good. We're going to lines right now, then, and let's see what people have to say about all of this. On the Wildcard line, you're on the air with Richard C. Hoagland and Art Bell. Good morning.
@@ -2181,7 +2181,7 @@ I was wondering if you know a religious fundamentalism that can't deal with just
 And I listen, I couldn't be more with you, Richard. This guy's right on the money, Brookings? We all know what, pretty much, I think, in the audience, what the Brookings report said.
 
 [03:06:50] Richard C. Hoagland:  
-Yeah, Brookings is an official report. Thirty years ago, they said if we all found out that things were not quite the way we've been told in history, we'd all freak out, and there'd be cats and dogs living together, and all other terrible things.
+Yeah, Brookings is an official report thirty years ago that said if we all found out that things were not quite the way we've been told in history, we'd all freak out, and there'd be cats and dogs living together, and all other terrible things.
 
 [03:07:00] Art Bell:  
 Yeah. All right. Well, to some degree, Richard, you've got to admit if you're looking at this completely objectively. Although there have been many calls, there's been much bravery and many calls for calm and to keep all of this in perspective, and so forth and so on. Nevertheless, the media has gone totally berserk. It has affected the psyche of the average American person. There is no argument with all of that. I mean, it's simply true. So,
