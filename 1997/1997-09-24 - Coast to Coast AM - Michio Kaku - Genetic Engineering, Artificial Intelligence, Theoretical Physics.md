@@ -2165,7 +2165,7 @@ Right? It figures.
 Uh huh. It has been a pleasure having you on the air, and I hope that we can again do it sometime.
 
 [03:09:14] Michio Kaku:  
-Okay, it's a real pleasure.
+Okay, it's been a real pleasure.
 
 [03:09:16] Art Bell:  
 Doctor, take care and good night.
