@@ -549,7 +549,7 @@ I'm calling from Minnesota.
 I'm Minnesota.
 
 [01:02:05] Caller 4:  
-Yeah, it's a wonderful state up here. We're cold and chilly.
+Yeah, wonderful state up here where it's cold and chilly.
 
 [01:02:08] Art Bell:  
 All right. Turn your radio off.
