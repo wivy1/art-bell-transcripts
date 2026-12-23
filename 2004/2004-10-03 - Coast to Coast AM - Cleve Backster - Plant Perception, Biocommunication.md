@@ -1355,7 +1355,7 @@ I don't know. These would to be sound chambers that were, you know, that where t
 All right, all right. Now we're going to stumble into one that just blows me away. Yogurt, yogurt bacteria is yogurt bacteria honestly sentient. It says here it can prioritize. Now this is really getting down the street, Cleve. Yogurt bacteria.
 
 [01:36:33] Cleve Backster:  
-The yogurt bacteria I found sort of accidentally back in New York when I worked late at night and a lot of times I'd forget to eat dinner the night before and didn't want to go out too early the next morning on the Times Square area. I had a bunch of yogurt containers with yogurt in the refrigerator in the lab.
+The yogurt bacteria I found sort of accidentally back in New York when I worked late at night and a lot of times I'd forget to eat dinner the night before and didn't want to go out too early the next morning in the Times Square area. I had a bunch of yogurt containers with yogurt in the refrigerator in the lab.
 
 [01:36:52] Art Bell:  
 Yes.
@@ -1874,7 +1874,7 @@ No, no, I don't.
 All right, good. I'd like to allow the audience to ask questions. If I, you know, your family must have thought you strange for a while, though, huh?
 
 [02:12:55] Cleve Backster:  
-Well, probably. I know that when my parents when I lived back in New Jersey, they gave me money to take a train from New Jersey down to Texas University. I had been watching too many westerns, I think. And I went down to New York. They had a little train that went from the middle of northern New Jersey to Hoboken, and then you took a ferry across to one of the big train stations. And I thought, well, this isn't going to be any fun. So I took the train money and I went up in the Bronx and I put a down payment on a motorcycle, which I'd never been on in my life. And they taught me how to you know run the thing on one of their training three wheelers.
+Well, probably. I know that when my parents when I lived back in New Jersey, they gave me money to take a train from New Jersey down to Texas University. I had been watching too many westerns, I think. When I went down to New York, they had a little train that went from the middle of northern New Jersey to Hoboken, and then you took a ferry across to one of the big train stations. And I thought, well, this isn't going to be any fun. So I took the train money and I went up in the Bronx and I put a down payment on a motorcycle, which I'd never been on in my life. And they taught me how to you know run the thing on one of their training three wheelers.
 
 [02:13:34] Art Bell:  
 Yes.
