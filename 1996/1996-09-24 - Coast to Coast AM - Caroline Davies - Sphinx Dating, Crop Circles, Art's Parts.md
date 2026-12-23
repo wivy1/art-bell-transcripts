@@ -1763,7 +1763,13 @@ But I was already aware of that, so there's something else that they're on to th
 No, I don't. And you know, I've not met Robert Bauval at all.
 
 [01:44:29] Caroline Davies:  
-I'm wondering if you know they have a conference and symposium this weekend dealing with these subject matters. That's right. I'm wondering if they're saving it for that.
+I'm wondering if you know they have a conference and symposium this weekend dealing with these subject matters.
+
+[01:44:37] Art Bell:  
+That's right.
+
+[01:44:37] Caroline Davies:  
+I'm wondering if they're saving it for that.
 
 [01:44:39] Art Bell:  
 I suppose they are, and that's probably why he wouldn't tell me. So I'll hear about it Saturday morning.
@@ -2470,8 +2476,17 @@ Exactly. All right. First time caller line, you're on the air with Caroline Davi
 [02:30:33] Caller 35:  
 Yeah.
 
+[02:30:34] Caller 35:  
+Hi.
+
 [02:30:35] Art Bell:  
-Hi. Would you turn your radio off, please? Okay. Hold on. Okay. Well, I'll hold on for a moment. Everybody should be prepared to turn off their radio right away. Are you there?
+Would you turn your radio off, please?
+
+[02:30:38] Caller 35:  
+Okay. Hold on.
+
+[02:30:39] Art Bell:  
+Okay. Well, I'll hold on for a moment. Everybody should be prepared to turn off their radio right away. Are you there?
 
 [02:30:47] Caller 35:  
 Not no more.
