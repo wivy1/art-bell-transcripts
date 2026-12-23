@@ -1441,7 +1441,10 @@ Cool idea.
 I just thought I'd run that by, Art. Thanks a lot.
 
 [02:33:01] Art Bell:  
-Thank you. That really is a cool idea, and he's absolutely right about the random nature of what would be recorded, either digitally or with an analog machine. Whether it would be audio or video, the possibility of an imprint by consciousness certainly can't be overlooked. And I wonder if that's something they've looked at at Princeton. Wow. Depend on all of you out there. First-time caller line, you're on the air. Hi.
+Thank you. That really is a cool idea, and he's absolutely right about the random nature of what would be recorded, either digitally or with an analog machine. Whether it would be audio or video, the possibility of an imprint by consciousness certainly can't be overlooked. And I wonder if that's something they've looked at at Princeton. Wow. Depend on all of you out there. First-time caller line, you're on the air.
+
+[02:33:30] Caller 33:  
+Hi.
 
 [02:33:31] Caller 33:  
 Hello.
