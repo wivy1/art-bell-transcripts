@@ -1534,7 +1534,7 @@ Yeah, I'm sure that that, but from what I've been hearing about the people who a
 Well, for God's sake, take a camera.
 
 [01:11:18] Caller 14 (Eric):  
-Well, you know, from what they, from what I understand, is, it sounds really awkward. And you know, for me, in an open mind person, I, I kind of hard, kind of find it hard to believe. But they say that they actually can sense your intentions. It's, I know it's hard to believe.
+Well, you know, from what they, from what I understand, is, this sounds really awkward. And you know, for me, in an open mind person, I, I kind of hard, kind of find it hard to believe. But they say that they actually can sense your intentions. It's, I know it's hard to believe.
 
 [01:11:36] Art Bell:  
 No, no, no, no, I don't reject that as a possibility. But maybe one of them would allow a photograph to be taken. I mean, look, possible. Look at Patterson films. So
