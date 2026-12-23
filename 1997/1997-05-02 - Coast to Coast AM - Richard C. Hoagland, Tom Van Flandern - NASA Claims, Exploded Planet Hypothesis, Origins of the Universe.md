@@ -2357,13 +2357,13 @@ I'm really nervous. Anyway, it went went on with one side of the Sphinx. If you 
 [02:56:38] Richard C. Hoagland:  
 Well, since it's our work, I have some interesting thoughts. That is the the part of the mystery of the Sphinx video where Bill and John West, whose work is actually profiled in that video, are using some of my UN presentation a few years ago, where I laid out in the in the Dag Hammarskjöld Auditorium this data we have then just acquired, where if you enhance the right-hand side of the face on Mars, it looks very feline. It looks very lion-like. The left-hand side looks very hominid or ape-like or man-like. That symbology on Mars at Cydonia is the identical symbology, man-lion image of the Sphinx in here on Earth in Egypt. Even more impressive is there's a mathematical linkage between the sighting of the Cydonia complex of face and pyramids and the sighting of the terrestrial complex face, Sphinx and pyramids. And there are other connections. So the bottom line, which was in this video, is look, there's a very important reason for rephotographing Cydonia, not the least of which is it might be pointing directly at some very important recent data points in our own history. And it also accounts for why I like cats.
 
-[02:57:57] Art Bell:  
+[02:57:56] Art Bell:  
 Wildcard line, you're on the air with Richard C. Hoagland. Hi.
 
-[02:57:58] Caller 8 (Curtis):  
+[02:57:59] Caller 8 (Curtis):  
 Hi. This is Curtis in San Diego.
 
-[02:58:02] Art Bell:  
+[02:58:01] Art Bell:  
 Hi, Curtis.
 
 [02:58:02] Caller 8 (Curtis):  
