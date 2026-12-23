@@ -386,7 +386,7 @@ Hello, Art. This is Tommy from Seattle, KVI five seventy.
 Yes, sir.
 
 [00:32:03] Caller 11 (Tommy):  
-I want to wish you and yours a long life and all the happiness you can stand.
+I want to wish you and yours long life and all the happiness you can stand.
 
 [00:32:08] Art Bell:  
 Thank you.

@@ -1128,7 +1128,7 @@ My God, that's dangerous.
 It's fun.
 
 [01:10:23] Art Bell:  
-Well, I asked you if there was danger. I mean, you've cooked up your own danger. You do that, and you're liable to end up in the water. You're liable to end up in the middle of a building or anything. A tree.
+Well, I asked you if there was danger. I mean, you've cooked up your own danger. You do that, and you're liable to end up in the water. You're liable to end up in the middle of a building or on anything, a tree.
 
 [01:10:33] Caller 9 (Paul):  
 I could wrap around anything. Yeah. So you do need to be careful.

@@ -19,7 +19,7 @@ Dr. Michio Kaku is a theoretical physicist, best-selling author, popularizer of 
 Professor Kaku, welcome back to Coast to Coast AM.
 
 [00:09:23] Michio Kaku:  
-Art, glad to be on again after all these years. Glad to be with you.
+Art, glad to be on again after all these years. Glad to hear from you.
 
 [00:09:27] Art Bell:  
 It is great to have you, and I would like to note that my wife, who is as you know Filipina, without any word from me, about an hour ago as we were eating breakfast. It is a different time over here. Mentioned to me, "Oh, I saw Dr. Kaku on the Science Fiction Channel." That's my Filipino wife. So you know, several years ago, you may recall or maybe not. I mentioned to you that I thought you were well on your way or were on your way to becoming the next Carl Sagan. You remember that?

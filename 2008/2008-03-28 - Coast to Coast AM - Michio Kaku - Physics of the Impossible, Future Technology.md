@@ -1294,7 +1294,7 @@ And that's going to focus the SETI project. You know, once we identify which pla
 Oh yes.
 
 [01:59:45] Michio Kaku:  
-We thought the Wow signal was real, but other people have looked at it and said, "Well, it could be static." You know, so we're going to have to make sure that this is not static, rather than a real signal, not just static. But I think the big story is that we're going to be able to focus our attention on a handful of stars, and have a battery of radio telescopes, to eavesdrop on conversations with these aliens. And when that happens, by the way, I think we should not try to make contact with them. We don't know their intentions, right? And I think we should just listen rather than trying to send things to them and say, "Here we are, here we are," when we don't know what their intentions are.
+We thought the Wow signal was real, but other people have looked at it and says, "Well, it could be static." You know, so we're going to have to make sure that this is not static, rather than a real signal, not just static. But I think the big story is that we're going to be able to focus our attention on a handful of stars, and have a battery of radio telescopes, to eavesdrop on conversations with these aliens. And when that happens, by the way, I think we should not try to make contact with them. We don't know their intentions, right? And I think we should just listen rather than trying to send things to them and say, "Here we are, here we are," when we don't know what their intentions are.
 
 [02:00:26] Art Bell:  
 Is it your feeling that life is probably common?

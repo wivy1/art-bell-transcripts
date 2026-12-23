@@ -1534,7 +1534,7 @@ Okay.
 You had me.
 
 [01:15:28] Caller 27:  
-No, I just I had to throw that in there as a little comedy bit there.
+No, I just I had to throw that in there, little comedy bit there.
 
 [01:15:32] Art Bell:  
 Okay.
