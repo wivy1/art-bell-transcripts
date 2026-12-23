@@ -204,7 +204,7 @@ Well, I have ached and ached for answers to these questions over all these years
 I think we can start. Certainly, we're in a much better position to ask questions, and whether or not we can get answers, obviously time will tell. But I think we're in a very good position to start the whole process. Now I should mention also that we do have our website online reporting capability. There also, in addition to the UFO hotline, people can log on to our website at `www.accessnv.com/nids`.
 
 [00:31:46] Art Bell:  
-Now that's a pretty long address for some people. We've got a link up there right now on my website. So those of you used to going to my website, you'll find it right there. It's http: forward forward all the usual stuff here, www, and then access, A-C-C-E-S-S-N-V as in Nevada all strung together dot com forward slash N as in Nancy, I-D-S, NIDS. That's the actual address, and or you can link from my site,
+Now that's a pretty long address for some people. We've got a link up there right now on my website. So for those of you used to going to my website, you'll find it right there. It's http: forward forward all the usual stuff here, www, and then access, A-C-C-E-S-S-N-V as in Nevada all strung together dot com forward slash N as in Nancy, I-D-S, NIDS. That's the actual address, and or you can link from my site,
 
 [00:32:18] Colm Kelleher:  
 And there is an online reporting form right on the website, so you can just fill that out and email it to us. And all of the details of how to do that are right on the website.
@@ -990,7 +990,7 @@ No, but we're all co-creators with God. I mean, there's a lot of things which yo
 That's right.
 
 [01:38:15] Richard Kieninger:  
-You decide on building a house. There's a whole bunch of visualization steps you go through, and then you start gathering materials and people.
+You decide on building a house. There's a whole bunch of visualization steps as you go through, and then you start gathering materials and people.
 
 [01:38:23] Art Bell:  
 You're right. That that of course is correct. And you're saying that that occurs on ascending planes as well at different levels.
@@ -2524,7 +2524,7 @@ Okay.
 Could you do that at the end?
 
 [03:09:32] Art Bell:  
-I will do that. But that it's coming very soon.
+I will do that. But it's coming very soon.
 
 [03:09:35] Caller 22:  
 Okay.
