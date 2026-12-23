@@ -1610,7 +1610,7 @@ Yeah, anything for my guest, sir?
 They're coming to get me. What do I do?
 
 [02:49:49] Art Bell:  
-Anything for my guest, sir? Ah, no. Okay, see you later. Wildcard line, you're on the air with Lloyd Pye. Good morning.
+Anything for my guests, sir? Ah, no. Okay, see you later. Wildcard line, you're on the air with Lloyd Pye. Good morning.
 
 [02:49:56] Caller 17:  
 Good morning from Los Angeles. Listen to KABC.
@@ -1682,7 +1682,7 @@ Okay, fine. I would like to ask your guest how can you assert to a scientific co
 Well, because those scholars that you're talking about, we have a saying down here. It's called they have a dog in the fight. They have a vested interest in maintaining the status quo as it is.
 
 [02:58:49] Caller 18 (Perry DeAngelis):  
-Okay, wait a minute. I have to stop you right there. Okay. So many people of your bent say that scientists have a vested interest in the status quo. That is on its face preposterous. You want to win the Nobel Prize and be a scientist? The way to do it is by knocking down theories that have been long standing with new ones, by sublating old information. To maintain the status quo as a will achieve you nothing: not money, not notoriety, not anything. That statement is preposterous.
+Okay, wait a minute. I have to stop you right there. Okay. So many people of your bent say that scientists have a vested interest in the status quo. That is on its face preposterous. You want to win the Nobel Prize and be a scientist? The way to do it is by knocking down theories that have been long standing with new ones, by sublating old information. To maintain the status quo as a scientist will achieve you nothing: not money, not notoriety, not anything. That statement is preposterous.
 
 [02:59:21] Lloyd Pye:  
 Well, it's not preposterous at all. There are any number of examples of individuals who came forward with a new theory or something really radically different, and they were not part of the scientific membership or part of the scientific fold. Not invented here, and they were absolutely ridiculed, and as long as possible until they were just overwhelmed. Their objections were just overwhelmed by the new reality. There's example. I have several examples of it in my book. Wegener's plate tectonic theory being just one of them, but it really goes on and on. And actually, sir, your statement is equally preposterous. There are any number of examples of theories that have been put forth by somebody that wasn't scientifically credible.
@@ -1715,7 +1715,7 @@ Oh no, I fully understand what you're saying, but current paradigms indeed are p
 Well, sure. I mean, scientific theories that have withstood past rigor do stand up.
 
 [03:02:46] Lloyd Pye:  
-The history of science is nothing but one long theory of, I mean, one long series rather of corrected mistakes. That's really all science is: one long series of corrected mistakes. And all I'm saying time to correct another series of mistakes that I feel are out there. Now you obviously feel differently. You're entitled to your opinion.
+The history of science is nothing but one long theory of, I mean, one long series rather of corrected mistakes. That's really all science is: one long series of corrected mistakes. And all I'm saying is it's time to correct another series of mistakes that I feel are out there. Now you obviously feel differently. You're entitled to your opinion.
 
 [03:03:07] Caller 18 (Perry DeAngelis):  
 Yes,
@@ -1895,7 +1895,7 @@ The only problem I have with your esteemed guest, Mr. Pye, and his theory is, I 
 Well, I think that's just about what he said, actually.
 
 [03:17:50] Lloyd Pye:  
-More or less, yeah, that's right. And as far as the mining the gold, they wouldn't do it on an asteroid or any lighter planet or anything like that because they needed to stay, they stay. They needed to live. So they needed an atmosphere. So that would certainly make Earth a leading candidate as far as mining it primitive. I mean, getting it in that primitive fashion of mining. And we talked about that earlier. Nobody's come up with any better way. Gold is very, very spread out in a very thin way within rocks. The ore, gold-bearing ore. Very seldom does it wash down in lumps. It flex at most, even when you placer mine it. So it's hard to get to. But the mining of ore, you just have to go out, dig out a big bunch of rocks. You have to ship them somewhere. You have to smelt them. You have to process them to get the gold out. And as far as we know, there's no better way. And maybe as far as they knew, there was no better way. That's what it appears be.
+More or less, yeah, that's right. And as far as the mining the gold, they wouldn't do it on an asteroid or any lighter planet or anything like that because they needed to stay, they stay. They needed to live. So they needed an atmosphere. So that would certainly make Earth a leading candidate as far as mining it primitive. I mean, getting it in that primitive fashion of mining. And we talked about that earlier. Nobody's come up with any better way. Gold is very, very spread out in a very thin way within rocks. The ore, gold-bearing ore. Very seldom does it wash down in lumps. It flex at most, even when you placer mine it. So it's hard to get to. But the mining of ore, you just have to go out, dig out a big bunch of rocks. You have to ship them somewhere. You have to smelt them. You have to process them to get the gold out. And as far as we know, there's no better way. And maybe as far as they knew, there was no better way. That's what it appears to be.
 
 [03:18:45] Art Bell:  
 Well, it you know I asked you a little while ago if your main premise about our origins could be correct, but that these specifics that you think are true right might not be. And I guess I asked that because your main premise to me seems wholly logical, but the details seem to be as much of a reach as anybody else's theory.
