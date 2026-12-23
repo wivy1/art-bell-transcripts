@@ -1415,7 +1415,7 @@ Yeah, well that's a great point, and the big worrisome aspect of this whole glob
 My only other comment would be that is there any chance? I mean, given the amount of data we have, can we be sure that these are all cause and effect relationships, and that we're not in fact just imposing a post hoc theory here on this? That just because certain aspects are shown at these times, these great extinctions, that they were in fact the cause and not a byproduct or an unrelated event.
 
 [02:07:18] Peter Ward:  
-Well, sure. I mean, you're absolutely correct. You can never prove anything in science. I don't think you know that well. We can disprove hypotheses, and quite often, you know, those of us speak with the greatest assurance in the world, and then bang! You know, five years later, somebody comes up with something that absolutely destroys that particular paradigm, and something new has to be built.
+Well, sure. I mean, you're absolutely correct. You can never prove anything in science. I think you know that well. We can disprove hypotheses, and quite often, you know, those of us speak with the greatest assurance in the world, and then bang! You know, five years later, somebody comes up with something that absolutely destroys that particular paradigm, and something new has to be built.
 
 [02:07:38] Art Bell:  
 Yeah, but there's so much at stake here.

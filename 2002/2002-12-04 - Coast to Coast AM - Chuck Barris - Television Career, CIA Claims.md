@@ -1463,7 +1463,7 @@ Sure do. Yeah, no, buddy. You know something? It's wrong. It's wrong for us, for
 Probably.
 
 [01:29:36] Chuck Barris:  
-Paul Newman. I read somewhere. I don't know if this is true or not. Doesn't give autographs. He just refused. And I decided that at one point I would be like Paul Newman. I would refuse to give these autographs because they just were annoying.
+Paul Newman. I read somewhere. I don't know if this is true or not. Doesn't give autographs. He just refuses. And I decided that at one point I would be like Paul Newman. I would refuse to give these autographs because they just were annoying.
 
 [01:29:49] Art Bell:  
 Yeah.
