@@ -1996,7 +1996,7 @@ And it wakes you up, and you're like, "Oh my gosh! Okay, what just happened? "
 [01:51:33] Art Bell:  
 That's very interesting. I didn't know that. Thank you very much, caller. Yeah. Okay.
 
-[01:51:39] Art Bell:  
+[01:51:39] Tish Owen:  
 Next time, push through it and see if you can actually get out because that's when the fun starts.
 
 [01:51:45] Caller 8 (Josh):  

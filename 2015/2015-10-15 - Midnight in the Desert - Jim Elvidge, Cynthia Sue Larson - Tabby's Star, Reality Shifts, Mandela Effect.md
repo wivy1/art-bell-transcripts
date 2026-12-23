@@ -832,7 +832,7 @@ Right,
 You know, I of course have no way of scientifically proving that, but I believe it.
 
 [01:29:50] Cynthia Sue Larson:  
-You can see it with dogs, and I love cats too. But they have dog shaming websites. You can't shame a dog unless it has self awareness, you know.
+We can see it with dogs, and I love cats too. But they have dog shaming websites. You can't shame a dog unless it has self awareness, you know.
 
 [01:30:00] Art Bell:  
 What? Well, you know that's a good point. How can you shame a dog unless it is aware of its own misdeed?
@@ -1565,4 +1565,4 @@ A long time ago, back when you were on the air, and I just feel that a lot of pe
 I do try. Thank you, Doctor. It's been a wonderful night. Take care, Doctor Cynthia Larson.
 
 [02:22:08] Art Bell:  
-All right. Well, what a night! That stiff drink that I know I really won't have sure doesn't sound good right now. So everybody have a great night. Tomorrow is just a fun night. I'm really tempted to continue with the Scot-Free line because I think it's really cool and not nearly enough people got through. So I'm going to think that one through a little bit and see you all tomorrow night for, well, who knows what? Open lines. Good night.
+All right. Well, what a night! That stiff drink that I know I really won't have sure does sound good right now. So everybody have a great night. Tomorrow is just a fun night. I'm really tempted to continue with the Scot-Free line because I think it's really cool and not nearly enough people got through. So I'm going to think that one through a little bit and see you all tomorrow night for, well, who knows what? Open lines. Good night.

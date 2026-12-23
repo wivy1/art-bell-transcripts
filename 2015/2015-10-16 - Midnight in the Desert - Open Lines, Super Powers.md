@@ -1000,7 +1000,7 @@ Well, no, nothing, nothing out of the ordinary. You know what I mean? I could ho
 Well, it depends on how you look at it, I guess. I love your accent.
 
 [01:03:17] Caller 16 (Artie):  
-Well, you must have Scottish relatives yourself. Do you know it?
+Well, you must have Scottish relatives yourself. Do you not?
 
 [01:03:23] Art Bell:  
 I think there is a little bit of Scottish in me. I'm mostly English, Irish, but a bit of Scottish.

@@ -99,7 +99,7 @@ And, like I said, most of the stuff we see on reality shows we can ignore. It's 
 I mean, probably we're going to shake the camera.
 
 [00:17:27] Barry E. Taff:  
-"Well, no, well, yeah, we're going to fake stuff and make people think it's real. And then when something does happen, we'll make it look like a hoax." I said, "Well, it's not me," and I walked out.
+"Well, no, well, yeah, we're going to fake stuff and make people think it's real. And then when something does happen, we'll make it look like a hoax." I said, "Well, nice to see you," and I walked out.
 
 [00:17:36] Art Bell:  
 Yes, well, there you have it. I mean, look, I interview people here. Some of them make astounding claims. Some of them are very entertaining. I let them make astounding claims. I can't disprove what they're saying, but on the other hand, I do sit here and doubt it. There are others who make claims that I understand very well may be true, and some of it, as I mentioned, I've experienced myself, and I'll have a big fight with anybody who says that's not true.

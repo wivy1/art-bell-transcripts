@@ -369,7 +369,7 @@ Okay. Thank you. And in fifty years, they've had absence of evidence. I would ju
 Brother. If I could have made that call, brother, I would have made it already. So thank you. It's a good question. It really is, and I would love to be able to make that call, but I can't any more than, well, I mean, you can, you have faith, but I can't make that call. I'm hopeful. The only way I can put it is I am hopeful. I hope there is God, and if there isn't, I sure hope there isn't a devil. Right, that's kind of in a song somewhere, isn't it? Hello there, on our first time caller line, you're on the air.
 
 [00:35:00] Caller 5 (Frank):  
-Hello, Art. This is Frank from Tennessee. I want to tell you this story right here. I was going to send you an email for your whatever you want to call it, Dead Air, Spooky Matter, or whatever you want to call it this year?
+Hello, Art. This is Frank from Tennessee. I want to tell you this story right here. I was going to send you an email for your whatever you're going to call it, Dead Air, Spooky Matter, or whatever you want to call it this year?
 
 [00:35:15] Art Bell:  
 All right, back away just a tiny bit from the phone. You're blasting away.
@@ -857,7 +857,7 @@ Amusingly enough, a pastor back home said that about homosexuals when I right be
 Yes, you can. You really can never overestimate or underestimate. I guess really the wicked nature of man.
 
 [00:56:27] Caller 9 (Michelle):  
-Yeah, and the sad part was that he was a preacher. You know, so Christian preacher. That's real Christianity for him.
+Yeah, and the sad part was that he was a preacher. You know, so Christian preacher. That's real Christianity for you there.
 
 [00:56:34] Art Bell:  
 I hope not.
