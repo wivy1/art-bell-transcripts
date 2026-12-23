@@ -1613,7 +1613,7 @@ Yeah.
 A learning curve.
 
 [01:32:33] Robert O. Dean:  
-And on top of it, many of us, you know, John Lear is an old spring chicken. I'm not sure how old John is. I turned 76. You just turned 60.
+And on top of it, many of us, you know, John Lear is no spring chicken. I'm not sure how old John is. I turned 76. You just turned 60.
 
 [01:32:42] Art Bell:  
 That's right.

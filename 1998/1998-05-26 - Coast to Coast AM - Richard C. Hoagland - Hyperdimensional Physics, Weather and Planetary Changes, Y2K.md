@@ -392,7 +392,7 @@ No, we're saying the former. It has never been a constant.
 It has never been a constant.
 
 [00:27:53] Richard C. Hoagland:  
-It is only in the current models of physics that it's been assumed to be a constant.
+It is only in the current models of physics that it's constant.
 
 [00:27:59] Art Bell:  
 So their constant is wrong.

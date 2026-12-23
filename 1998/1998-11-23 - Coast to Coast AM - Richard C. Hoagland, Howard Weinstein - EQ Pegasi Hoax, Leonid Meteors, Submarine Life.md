@@ -2044,7 +2044,7 @@ No, I mean when the cooks were qualifying, for example, they would step in and I
 [01:50:55] Art Bell:  
 All right. On that note, we've got a pause. It is the top of the hour. We'll be right back. I'm Art Bell. This is Coast to Coast AM.
 
-[01:51:52] Ross Mitchell:  
+[01:51:52] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:52:31] Art Bell:  
@@ -3181,7 +3181,7 @@ I don't think it's probably not. They're probably not happy at all. But I will t
 [02:51:08] Art Bell:  
 All right, hold it right there. We'll be right back. This is Coast to Coast AM.
 
-[02:51:58] Ross Mitchell:  
+[02:51:58] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:52:36] Art Bell:  

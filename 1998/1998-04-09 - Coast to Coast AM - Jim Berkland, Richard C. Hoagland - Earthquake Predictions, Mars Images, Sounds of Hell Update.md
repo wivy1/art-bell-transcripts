@@ -1208,7 +1208,7 @@ So I was doing what I could with what I had. And I've been predicting quakes sin
 Ah, oh my! What was your USGS when you were suspended?
 
 [01:29:09] Jim Berkland:  
-Well, see, I wasn't working with the USGS, and I was working as the county geologist as I had been for 14 years, 15 years at that time,
+Well, see, I wasn't working with the USGS, and I was working as the county geologist as I had been for years, 15 years at that time,
 
 [01:29:16] Art Bell:  
 Right? But there must have been. I guess I'm asking how the suspension manifested.
