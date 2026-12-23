@@ -1417,7 +1417,7 @@ We have gotten a few international sightings, several from South America. Regret
 Well, let me make a suggestion, Peter. Do you yet have an internet address?
 
 [01:34:25] Peter Davenport:  
-No, it's one of the things that I plan to do in the very near future as we expand. To put it simply, what I want to do, what I am dedicated to, is receiving these reports in over the telephone and through the mail, processing them and making them available in semi-raw form.
+No, it's one of the things that I plan to do in the very near future as we expand. To put it simply, Art, what I want to do, what I am dedicated to, is receiving these reports in over the telephone and through the mail, processing them and making them available in semi-raw form.
 
 We strip out names, addresses, and phone numbers, of course, to guarantee anonymity. That has been a twenty-year policy of the center, and we've adhered to it very successfully, and plan to continue the same. But we soon, within a month or two, I hope to have this information on an internet.
 
@@ -1457,7 +1457,7 @@ Also, there's a publication out there now called "You Are Becoming a Galactic Hu
 All right. Well, we've heard that from a number of other people. There are massive numbers of publications out there. Are there any that you particularly prefer, Peter?
 
 [01:36:46] Peter Davenport:  
-I've always liked the Flying Saucer Review. I don't know if it's still published. I am a member of the Mutual UFO Network, so I get the UFO Journal, UFO Magazine. I am grateful to them. They just carried a short article about us.
+I've always liked the Flying Saucer Review. I don't know if it's still published. I am a member of the Mutual UFO Network, so I got the UFO Journal, UFO Magazine. I am grateful to them. They just carried a short article about us.
 
 There are a lot of good publications, but what I prefer to read is the older books out of the '30s, '40s, and '50s, and some of the old newspaper articles. I've got about a half a dozen very interesting newspaper articles that go back a hundred years, and those are the things that I find to be tremendously interesting. The UFO phenomenon has not changed in the 20th century from what it was or has been in the past, in my opinion.
 
@@ -1476,7 +1476,7 @@ You know, that's another good question. Some people are sending us some good que
 That's my question.
 
 [01:38:18] Peter Davenport:  
-One phenomenon I have observed over the last six months is that members of local press are fascinated with this. In many cases, most cases, they love to cover it. They're calling me all the time. Members of the downtown press, the people who need hairspray to report the news, are- they can't be less interested in the subject. It is a fascinating phenomenon. I don't understand it. It's happened on a number of occasions. We've, we've tried to get some good, hard-nosed, factual information into the big-time press, and they just yawn and turn the other way. I don't understand it.
+One phenomenon I have observed over the last six months is that members of local press are fascinated with this. In many cases, most cases, they love to cover it. They're calling me all the time. Members of the downtown press, the people who need hairspray to report the news, are- they can't be less interested in this subject. It is a fascinating phenomenon. I don't understand it. It's happened on a number of occasions. We've, we've tried to get some good, hard-nosed, factual information into the big-time press, and they just yawn and turn the other way. I don't understand it.
 
 [01:38:55] Art Bell:  
 All right, east of the Rockies, you're on the air with Peter Davenport. Hi.

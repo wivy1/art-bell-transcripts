@@ -386,7 +386,7 @@ In 1977, in Illinois, of course, you have the classic case of in Lawndale, Illin
 Well, Mothman almost sounds like a comic book hero.
 
 [00:46:24] Loren Coleman:  
-Well, it was named. A copy editor in an Ohio newspaper decided that he loved the series on TV called Batman, and he came up with he came up with the name Mothman. The witnesses down there called it Big Bird or the Giant Bird.
+Well, it was named. A copy editor in an Ohio newspaper decided that he loved the series on TV called Batman, and he came up with he came up with the name Mothman. The witnesses down there called it Big Bird or Bird or the Giant Bird.
 
 [00:46:42] Art Bell:  
 Yeah, Big Bird, that's good. All right, well listen, John A. Keel is coming up next. Loren, thank you. Nice talking to you. Boy, am I glad you got through, my friend.
@@ -407,7 +407,7 @@ I have no idea how all these years I have missed the Mothman. You know, people h
 John A. Keel, arguably the world's foremost researcher into the paranormal, has traveled extensively to over forty countries, investigating the unknown for almost fifty years. His voracious curiosity manifested early. He read everything, particularly science, travel, humor, and magic. When twelve, he had one of his first brushes with the paranormal-an attic poltergeist that responded to his knocking. Ah, we'll ask about that. By the time he was fourteen, he was renting space, writing a column for the Perry Herald, publishing the school paper and contributing to magazines. Oh my! At 16, he was publishing a science fiction magazine, a fanzine actually, the Lunarite, I believe it is, and had sold a piece to the New Yorker. Wow! In the 1950s, he worked for the Department of the Army as chief of continuity and production for the American Forces Network, AFN, in Frankfurt, that's Germany. In 1952, wrote and produced the radio program " Things in the Sky" about unidentified flying objects that was heard by millions throughout Europe. Author now of 30 books since Jadoo, I guess his 1957 autobiography, Keel's groundbreaking books have been published in over 20 countries and include many of ufology's most acclaimed titles, Operation Trojan Horse, Our Haunted Planet, and The Mothman Prophecies. His incredible Mothman investigations are the subject of a major motion picture starring a Keel-inspired character played by Richard Gere. All slated to be released on January 25th. That in most time zones would be today. Keel has written articles that have appeared in many leading periodicals, including Playboy, Saga, Fate. His monthly "Beyond the Known" column is a popular Fate feature. John was recently the subject of "Secrets of the Shadow World." Oh my, what a title! A feature-length documentary, acclaimed by acclaimed director George Kuchar, who premiered it at Lincoln Center in New York City. His extensive television appearances include Johnny Carson, Jack Paar, Hugh Downs, David Letterman. Wow, this guy's been around. John, hi, welcome to the program.
 
 [00:55:14] John A. Keel:  
-Yeah, I've been up to no good for many, many years.
+Yeah, I've been up to no good for many, many years here.
 
 [00:55:18] Art Bell:  
 And how have we never before this moment connected?
@@ -1232,7 +1232,7 @@ Well, I.
 Really interested.
 
 [01:54:15] John A. Keel:  
-That was part of the growing paranoia in that period, which, of course, I give in detail in my book and in the movie, you know, but it was a very frightening period.
+That was part of the growing paranoia in that period, which, of course, I give in detail in my book and in the movie and all, but it was a very frightening period.
 
 [01:54:31] Art Bell:  
 Why do you think they've decided to make this big motion picture? And oh, by the way, have you seen it yet?
@@ -1286,7 +1286,7 @@ Well, I was going around taking telephones apart, and those days the phones you 
 Oh yes.
 
 [01:55:37] John A. Keel:  
-And with modern phones you need special tools I think to do that. That that little incident is in the movie, and many of the other things that I encountered in those days are in the movie.
+And with modern phones you need special tools I think to do that. But that little incident is in the movie, and many of the other things that I encountered in those days are in the movie.
 
 [01:55:56] Art Bell:  
 It's pretty well represented then. Obviously, of course, Hollywood always takes liberties here or there and will change something here or there. But as a general rule, it follows pretty much what you wrote. Or there's enough of what you wrote in the movie to make it a little bit more.
