@@ -113,7 +113,7 @@ Yeah, I know you say you're a mentalist, right? I said I said you were I said yo
 Well, I am not a psychic.
 
 [00:10:46] Art Bell:  
-Uh-huh. But I mean, you, you do say you're a mentalist, right?
+Uh-huh. But you, you do say you're a mentalist, right?
 
 [00:10:48] The Amazing Kreskin:  
 I'm not a psychic. I'm a mentalist, but I'm not a psychic.
