@@ -893,7 +893,7 @@ I was going to say, how close does this new discovery put us? How much closer?
 Well, by 2020, as I prophesize in my book, Visions. After interviewing several Nobel Prize winners, they think that every human on Earth will be able to have a CD-ROM with all their genes listed. Now, if we get all the centenarians and all the old people and analyze all their CD-ROMs with all their genes on it by computers we can isolate the genes that give them a healthy immune system, and a robust health and longevity.
 
 [01:40:56] Art Bell:  
-All right, Doctor. We're at the bottom of the hour. When we come back, we really do have to tackle the phones. Everybody's been waiting patiently while I've been taking up your time. I'm Art Bell. This is Coast to Coast AM. I'm Art Bell, host of Coast to Coast AM. But he asked me the other day, how come you don't get bored doing the show after all these years? Well, you see, the answer is easy. The show is spontaneous. How can I get bored? I have no idea what's coming next, either, do you? So I won't get bored, and neither will you. Join me on Coast to Coast AM right here on this radio station. The name of the show is Dreamland. The name of the host is Art Bell. As Dreamland features some really intriguing guests, take my guest this weekend for example. This weekend on Dreamland, Bernyce Barlow, author of Sacred Sites of the West, don't miss it. Of course, you can call in and participate in the Dreamland conversation right here on this
+All right, Doctor. We're at the bottom of the hour. When we come back, we really do have to tackle the phones. Everybody's been waiting patiently while I've been taking up your time. I'm Art Bell. This is Coast to Coast AM. I'm Art Bell, host of Coast to Coast AM. But he asked me the other day, how come you don't get bored doing the show after all these years? Well, you see, the answer is easy. The show is spontaneous. How can I get bored? I have no idea what's coming next, either, do you? So I won't get bored, and neither will you. Join me on Coast to Coast AM right here on this radio station. The name of the show is Dreamland. The name of the host is Art Bell. As Dreamland features some really intriguing guests, take my guest this weekend for example. This weekend on Dreamland, Bernyce Barlow, author of Sacred Sites of the West, don't miss it. Of course, you can call in and participate in the Dreamland conversation right here on this station.
 
 [01:43:07] Ross Mitchell (recording):  
 Art Bell is taking your calls on the Wildcard line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
@@ -1517,10 +1517,10 @@ Yes.
 Well, yes, you go backwards in time. You save Abraham Lincoln from being shot, but you're Abraham Lincoln. The Abraham Lincoln that existed in your universe, that Abraham Lincoln died. And what happens is the universe bifurcates, splits in half, creates two universes. The river of time forks into two rivers, not just one, and in one river, of course, is your old universe where Abraham Lincoln did, in fact, die. But you've opened up another universe where, in fact, time will permit an Abraham Lincoln that will not die at Ford's Theater. So the quantum theory allows a resolution, but the price you pay, of course, is you have a quantum leap. You have a parallel universe that then opens up, and therefore there are really no paradoxes in time travel stories. All paradoxes are resolved once you allow for the quantum principle to take over.
 
 [02:51:36] Art Bell:  
-Okay, back to our lines. First time caller line. You're on the air with Dr. Kaku. Good morning.
+Okay, back to our lines. First time caller line. You're on the air with Dr. Kaku.
 
 [02:51:43] Caller 6:  
-Good morning, gentlemen.
+Good morning. Good morning, gentlemen.
 
 [02:51:44] Art Bell:  
 Where are you, sir?
@@ -1637,10 +1637,10 @@ We would disintegrate if that were to be true. However, you know, we physicists 
 Doctor, just a speculative question. Suppose you were to discover something like that. Who would you tell?
 
 [03:02:06] Michio Kaku:  
-That's a good question. You know,
+That's a good question. You know, it is a good question.
 
 [03:02:09] Art Bell:  
-It is a good question. Think about it during the break. We'll be right back. This is Coast to Coast AM. I'm Art Bell.
+Think about it during the break. We'll be right back. This is Coast to Coast AM. I'm Art Bell.
 
 [03:03:58] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
@@ -1778,10 +1778,10 @@ Got you.
 And these are the present-day knowledge, anyway.
 
 [03:15:19] Art Bell:  
-All right. Wildcard line, you're on the air with Dr. Kaku. Hi.
+All right. Wildcard line, you're on the air with Dr. Kaku.
 
 [03:15:22] Caller 9:  
-Good morning, hi Art, hi Dr. Kaku. Yeah. All right, I got. I want to ask you a question, real quick. How many affiliates now since you got KABC?
+Hi. Good morning, hi Art, hi Dr. Kaku. Yeah. All right, I got. I want to ask you a question, real quick. How many affiliates now since you got KABC?
 
 [03:15:30] Art Bell:  
 You mean WABC?
