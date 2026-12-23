@@ -190,7 +190,7 @@ Never. No. I mean, I've seen lights in the air, and usually it's landing lights 
 Was there an unusual amount of pollution over Phoenix that night?
 
 [00:12:53] Caller 1 (David Johnson):  
-Well, I couldn't tell you that, Art. I mean, it seems like the more I fly in and out of Phoenix, the more pollution I see. But I just couldn't say that, especially at night. It's hard to judge.
+Well, I couldn't tell you that, Art. I mean, it seems like the more I fly into Phoenix, the more pollution I see. But I just couldn't say that, especially at night. It's hard to judge.
 
 [00:13:05] Art Bell:  
 All right, David, I really appreciate your coming forward, and it will encourage others to come forward. We have a lot of reports of lights, just as you have described, and why in Phoenix specifically, I don't know. But I appreciate your coming on the air.

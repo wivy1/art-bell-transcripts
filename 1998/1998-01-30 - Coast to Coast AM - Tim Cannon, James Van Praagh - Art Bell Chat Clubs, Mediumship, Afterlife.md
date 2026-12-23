@@ -479,7 +479,7 @@ Oh really?
 Oh yes.
 
 [00:34:35] Art Bell:  
-So in other words, you do then have some kind of physical presence on the other side?
+So in other words, you do then have some physical presence on the other side.
 
 [00:34:39] James Van Praagh:  
 Oh, you certainly do. And I've brought through many spirits, and I describe this person. They say, oh yes. And many times, so funny. I'd like to have some lady come through and say she's telling me about her wedding picture that you have for wedding picture. Like I'll be talking to her daughter. I'll say she looks just like she did in her wedding picture, and you know, very young, very young. So they do the.
