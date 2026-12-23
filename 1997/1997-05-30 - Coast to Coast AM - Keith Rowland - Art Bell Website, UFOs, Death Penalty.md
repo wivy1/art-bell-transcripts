@@ -788,7 +788,7 @@ And generally, you have been in a state where you stay up during the program.
 Well, yeah. My work schedule previous to even getting involved with the web page was working late into the night, as a lot of programmers like to do, and so that's how I picked up listening to you. And so it just kind of naturally developed and evolved over time. And so I'm up anyway. And now that we're doing the web page, it's pretty much I stay up the whole duration of the show the best I can. I now tape record the entire show on videotape. I have those instructions on the web page, so that if there's any particular excerpt or special call or a single special event that happens, I can go back through my tape recording and grab it and convert it to real audio and put it on the website. For example, the Area 51 call and when good old J.C. calls and things like that. It's kind of nice to go back and grab those segments and put them up on the website.
 
 [00:58:57] Art Bell:  
-All right. When we come back from the bottom of the hour, I have one more thing that I want to address that will keep us from having consistent headaches, and that is real audio. In other words, the archived programs or the ability to listen to the show live on the internet. A lot of people think that we are the ones who are in control of that, and I would like to tell the story so they know what's going on. I'll explain that when we get back, and then we will take some calls for Keith Rowland. So if you have any questions for the master of the web, Keith Rowland, call now. I'm Art Bell, and from the High Desert, you're listening to CBC.
+All right. When we come back from the bottom of the hour, I have one more thing that I want to address that will keep us from having consistent headaches, and that is real audio. In other words, the archive programs or the ability to listen to the show live on the internet. A lot of people think that we are the ones who are in control of that, and I would like to tell the story so they know what's going on. I'll explain that when we get back, and then we will take some calls for Keith Rowland. So if you have any questions for the master of the web, Keith Rowland, call now. I'm Art Bell, and from the High Desert, you're listening to CBC.
 
 [01:00:10] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -1055,7 +1055,7 @@ Keith, how you doing?
 Yeah, very good.
 
 [01:18:36] Caller 17:  
-Boy, it's wonderful to get through. I can't hardly believe that. All right, I'm listening, and I hear about this web TV concern. I'm interested in the applications of this. What do you call the real talk? The
+Boy, it's wonderful to get through. I can't hardly believe that. All right, I'm listening, and I hear about this web TV. I'm concerned. I'm interested in the applications of this. What do you call the real talk? The
 
 [01:18:52] Art Bell:  
 Web TV, or at least the one I am marketing, gives you real audio. Real audio.
@@ -1391,7 +1391,7 @@ Yes, I have two questions. With the Netscape browser, can you, with the Web TV, 
 I can tell you that yes.
 
 [01:32:36] Caller 25:  
-Oh no problem. Okay. Number two, I'm a blind person and I can't see. Is there any kind of system that the Web TV has to turn text into voice sentences?
+Oh no problem. Okay. Number two, I'm a blind person and I can't see. Is there any kind of system that the Web TV has to turn text into voice synthesis?
 
 [01:32:46] Art Bell:  
 Oh, that is a good question, and I'm not sure of the answer. Do you know Keith?
