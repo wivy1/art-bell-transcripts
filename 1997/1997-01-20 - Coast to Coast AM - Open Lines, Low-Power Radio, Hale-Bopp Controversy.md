@@ -3040,10 +3040,10 @@ I know.
 Yeah, I'm not quite done yet, but so far, damn, it's a barn burner.
 
 [02:31:56] Art Bell:  
-Yeah, it's a good book. I it's thank you. It's very neat to be included in books. Yeah, I knew I was in that book. Oh boy. I'm beginning to be included in a lot of things these days, then there was Mars Attacks. Well, you know, why do you think they attacked Pahrump? Anyway, I can take a joke. East of the Rockies, you're on the air. Hello.
+Yeah, it's a good book. I it's thank you. It's very neat to be included in books. Yeah, I knew I was in that book. Oh boy. I'm beginning to be included in a lot of things these days, then there was Mars Attacks. Well, you know, why do you think they attacked Pahrump? Anyway, I can take a joke. East of the Rockies, you're on the air.
 
 [02:32:27] Caller 44 (David):  
-Good morning, Art. This is David from Chicago.
+Hello. Good morning, Art. This is David from Chicago.
 
 [02:32:29] Art Bell:  
 Hi, David.
@@ -3361,10 +3361,10 @@ Okay.
 Subjectively, I suppose we're traveling at 99.9 tenths the speed of light.
 
 [02:45:22] Caller 47:  
-Gotcha so far.
+Gotcha so far. All right.
 
 [02:45:23] Art Bell:  
-All right. And we're in a car. All right.
+And we're in a car. All right.
 
 [02:45:27] Caller 47:  
 Okay.
