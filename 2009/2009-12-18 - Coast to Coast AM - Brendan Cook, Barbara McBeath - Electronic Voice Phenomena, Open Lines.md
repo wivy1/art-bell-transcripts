@@ -1341,7 +1341,7 @@ Okay, this is a complicated one. So listen very carefully. Number 17.
 [01:46:30] Brendan Cook (recording):  
 Okay, what was that? I know I'm not just magically picking stuff up here. Okay, I was talking to you guys perfectly, not even a few minutes ago. Hello. This is fantastic. Yeah. I'm getting your page. Okay. What was that? That kind of sounded like a kid. Okay, this ain't cool. Yeah. Okay, I'm getting your pages. Why can't you answer me? Okay, I've got your page. Can you hear me now? That I couldn't understand anything you just said. It comes in for like not even a second. And if I have to walk ten houses down, I'm gonna be upset. Okay, I'm putting this down.
 
-Seriously? I'm shutting this off. I'm great. Hopefully that wasn't worth anything.
+Seriously? Let me shut this off. I'm great. Hopefully that wasn't worth anything.
 
 [01:48:04] Unknown Speaker 22 (recording):  
 Hi.

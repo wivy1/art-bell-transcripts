@@ -1434,7 +1434,7 @@ Yeah, well, number fifteen. This was again recorded in the same building as the 
 Okay, well, an apparent sense of humor on the other side. I don't know. Number fifteen, please.
 
 [01:49:09] Brendan Cook (recording):  
-Okay, what was that? I know I'm not just magically picking stuff up here. Okay, I was talking to you guys perfectly, not even a few minutes ago. Hello. This is fantastic. Yep. I'm getting your page. Okay. What was that? That kind of sounded like a kid. Okay. This ain't cool. Yeah. Okay. I'm getting your pages. Why can't you answer me? Okay. I've got your page. Can you hear me now? That I couldn't understand anything you just said. It comes in for like not even a second. And if I have to walk 10 houses down, I'm gonna be upset. Okay, I'm putting this down. Seriously, I'm shutting this off. I'm great. Hopefully, that wasn't worth anything.
+Okay, what was that? I know I'm not just magically picking stuff up here. Okay, I was talking to you guys perfectly, not even a few minutes ago. Hello. This is fantastic. Yep. I'm getting your page. Okay. What was that? That kind of sounded like a kid. Okay. This ain't cool. Yeah. Okay. I'm getting your pages. Why can't you answer me? Okay. I've got your page. Can you hear me now? That I couldn't understand anything you just said. It comes in for like not even a second. And if I have to walk 10 houses down, I'm gonna be upset. Okay, I'm putting this down. Seriously, let me shut this off. I'm great. Hopefully, that wasn't worth anything.
 
 [01:50:40] Unknown Speaker 12 (recording):  
 Hi.

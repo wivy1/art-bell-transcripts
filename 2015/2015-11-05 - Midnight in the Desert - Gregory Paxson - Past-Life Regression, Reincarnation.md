@@ -1520,7 +1520,7 @@ It. I don't know that,
 Or maybe not.
 
 [01:34:23] Gregory Paxson:  
-I don't know. I don't know that that's true or not true.
+I don't know. I don't know that's true or not true.
 
 [01:34:25] Art Bell:  
 Yeah, there's a lot of things I fully expect you to say "I don't know" to because you can't know it all.

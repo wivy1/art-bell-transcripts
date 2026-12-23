@@ -1252,7 +1252,7 @@ Yeah. This is Patia. How are you?
 And where are you?
 
 [02:36:55] Caller 19 (Patia):  
-All right. Sorry about that. I had the speakerphone on.
+All right. Sorry about that. Had the speakerphone on.
 
 [02:36:58] Art Bell:  
 Oh, I'm glad you turned that off. Where are you?

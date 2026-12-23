@@ -1370,7 +1370,7 @@ Yes.
 And they've done that study, and it turned out people cannot. They think they can, but they.
 
 [01:44:14] Art Bell:  
-I disagree. I disagree. I disagree. I disagree. I absolutely disagree.
+I disagree. I disagree. I disagree. I disagree. Absolutely disagree.
 
 [01:44:19] Tess Gerritsen:  
 You can't. Yeah. Well, the one study I've seen showed that people, you know, didn't weren't able to distinguish when somebody was staring and when somebody was not.

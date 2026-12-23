@@ -3109,7 +3109,7 @@ Okay. Good night, sir.
 Thank you, and good night. That's prediction number 96. Let's go east of the Rockies. You're on the air. Good morning. Hello. No, west of the Rockies. You're on the air.
 
 [02:22:58] Caller 53 (Joey):  
-Hey, Art. This is Joey listening to you at a great radio station in Pahrump, Nevada, called KNYE.
+Hey, Art. This is Joey listening to you in a great radio station in Pahrump, Nevada, called KNYE.
 
 [02:23:05] Art Bell:  
 Ah, right here in Pahrump, Nevada, indeed. 95.1.

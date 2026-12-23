@@ -1161,7 +1161,7 @@ It destroyed the house. The entity had a symbol. It was a triangle, and it had a
 That's incredible. I you know I mean how do you go on living with something like that? Now I guess at this point you knew it was with you, not just the house. So it wouldn't make any difference to move.
 
 [01:07:20] Deborah Moffitt:  
-It was with us. I mean, no matter where we went. Like I said, we'd go out to dinner. We'd come home. On the kitchen table would be the name tag from the lady that waited on us. One time we went out to dinner, and my mother-in-law looked down at her plate and her meat. It had a big, like someone had taken a big bite out of her meat. So where we went, it went.
+With us, I mean, no matter where we went. Like I said, we'd go out to dinner. We'd come home. On the kitchen table would be the name tag from the lady that waited on us. One time we went out to dinner, and my mother-in-law looked down at her plate and her meat. It had a big, like someone had taken a big bite out of her meat. So where we went, it went.
 
 [01:07:40] Art Bell:  
 Well, that sure takes the fun out of a night out.

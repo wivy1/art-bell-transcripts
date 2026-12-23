@@ -1507,7 +1507,7 @@ The ancients were masters of a lost science of connection of sky and ground. As 
 Okay. Well, thank you very much from the Philippines. That is, that was sort of home. Let's go back to phone lines and say Royal Oak, I think, in Michigan. You're on midnight. Hello,
 
 [02:51:57] Caller 8:  
-Hello. Glad to be on. I'm listening to, I believe, 7490 on shortwave. It's coming in great here in Michigan.
+Hello. Glad to be on. I'm listening through, I believe, 7490 on shortwave. It's coming in great here in Michigan.
 
 [02:52:07] Art Bell:  
 Yeah, hey. Yes, that's true. We're on shortwave. We're all over the place.
