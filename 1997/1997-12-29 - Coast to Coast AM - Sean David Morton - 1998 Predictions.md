@@ -1946,13 +1946,13 @@ All right, first time caller line, you're on the air with Sean David Morton. Hel
 Art.
 
 [02:49:01] Art Bell:  
-Yes. Hi.
+Yes.
 
 [02:49:02] Caller 13:  
 Hi.
 
 [02:49:03] Art Bell:  
-Where are you, sir?
+Hi. Where are you, sir?
 
 [02:49:04] Caller 13:  
 I'm in Portland, Oregon.
@@ -2168,10 +2168,10 @@ Well, if that occurs, yeah, that's very interesting. Should that occur, I think 
 It's not going to be pretty.
 
 [03:00:10] Art Bell:  
-No. West of the Rockies, you're on the air with Sean David Morton. Hi.
+No. West of the Rockies, you're on the air with Sean David Morton.
 
 [03:00:14] Caller 19 (Larry):  
-Hi, my name is Larry. I'm calling you out of Veneta, Oregon. I listen to you on KPNW.
+Hi. Hi, my name is Larry. I'm calling you out of Veneta, Oregon. I listen to you on KPNW.
 
 [03:00:19] Art Bell:  
 Yes, sir.
