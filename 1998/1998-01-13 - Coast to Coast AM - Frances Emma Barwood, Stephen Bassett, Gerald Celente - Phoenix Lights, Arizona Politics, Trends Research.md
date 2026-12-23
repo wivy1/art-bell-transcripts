@@ -371,7 +371,7 @@ Thank you, Art. Look forward to keeping you updated on this, and I know you'll l
 You can depend on it. Thank you, Stephen. All righty. Good good night, and we will be back. I think. Director of the Trends Research Institute is the world leader in trend forecasting, he is publisher of the Trends Journal newsletter, author of the highly acclaimed new book Trends 2000, and Trend Tracking, Warner, a Warner book, which Time says is far better than Megatrends. Gerald Celente and the Trends Research Institute, Rhinebeck, New York, accurately forecast the 1997 Asian currency crisis, the '87 world stock market crash, the advent of environmental marketing, the emergence of clean foods, gourmet coffees, micro brews, corporate downsizing, and consumer down spending, the demise of the Soviet Union, the length and depth of the recession, and other major social, political, business, and consumer trends. The Institute provides businesses with commissioned research studies in over 300 trend categories. For additional information, you can order the Trends Journal newsletter, and we'll tell you how to get that as the program progresses. Flu. I have a high interest in it right now because here I am again, down, pretty far down with it, and pretty sick. And my wife, who is an asthmatic, came down with it. I think two days ago, and has been in an extremely serious asthmatic attack as a result of it. So for her, it's even more serious than it is for me. So now, we're both sick as dogs. Gerald, welcome to the program.
 
 [00:45:14] Gerald Celente:  
-Well, thank you, Art. I'm honored to be on your show.
+Well, thank you, I wanted to be on your show.
 
 [00:45:17] Art Bell:  
 Where are you in New York?
