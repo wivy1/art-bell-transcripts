@@ -301,7 +301,7 @@ Yes, and has- when I read the galleys for that book, which Richard gave to me du
 Why did- why 20 years? Why- how could it possibly take 20 years to get that together?
 
 [00:29:23] Stephen Simon:  
-Well, I'm slow for one thing. I'm a slow learner. I have a slow learning curve. There were a lot of reasons for that. Most of them were dealt with the industry and the world being ready to take the next leap. This- there have been a lot of films that have taken place for five minutes or ten minutes like that in an afterlife, and as you remember, for instance, in Heaven Can Wait, you know, it's white clouds and things like that. This entire film takes place in the afterlife experience of the main character, and being able to visualize that number one, and number two, being able to have the consciousness that an audience would be ready for it has taken a long time, and we had to find the right script, which took a while. The right writer, and we found the you know this extraordinary writer in Ron Bass who wrote this amazing script. We had to find the right director who would have the courage to take it on. There were a lot of directors over the years who were intrigued by What Dreams May Come, but when I would talk to them, they would say to me, "You know, Steve, I just don't know how to visualize it. I don't know how to do it." And Vincent Ward, who directed the film, is this extraordinary New Zealand visionary director. Came in and said, "Fellas, I know what to do. We're going to put him in his wife's paintings, and it'll be like handrails for the audience to go into the afterlife. It'll make him comfortable. It'll make them comfortable." And we said, "Vincent, that's a great idea. Can we do that?" He said, "Yeah, we can do it." And we said, "Well, do you know how, Vincent?" He said,
+Well, I'm slow for one thing. I'm a slow learner. I have a slow learning curve. There were a lot of reasons for that. Most of them dealt with the industry and the world being ready to take the next leap. This- there have been a lot of films that have taken place for five minutes or ten minutes like that in an afterlife, and as you remember, for instance, in Heaven Can Wait, you know, it's white clouds and things like that. This entire film takes place in the afterlife experience of the main character, and being able to visualize that number one, and number two, being able to have the consciousness that an audience would be ready for it has taken a long time, and we had to find the right script, which took a while. The right writer, and we found the you know this extraordinary writer in Ron Bass who wrote this amazing script. We had to find the right director who would have the courage to take it on. There were a lot of directors over the years who were intrigued by What Dreams May Come, but when I would talk to them, they would say to me, "You know, Steve, I just don't know how to visualize it. I don't know how to do it." And Vincent Ward, who directed the film, is this extraordinary New Zealand visionary director. Came in and said, "Fellas, I know what to do. We're going to put him in his wife's paintings, and it'll be like handrails for the audience to go into the afterlife. It'll make him comfortable. It'll make them comfortable." And we said, "Vincent, that's a great idea. Can we do that?" He said, "Yeah, we can do it." And we said, "Well, do you know how, Vincent?" He said,
 
 [00:30:51] Art Bell:  
 No? I wouldn't have known.
@@ -514,7 +514,7 @@ And that's why Richard thought, aha, that's a great idea for a book, and that's 
 We do.
 
 [00:50:56] Stephen Simon:  
-Because of all of the stories, of all of the things that happened. It was the thing that had the most powerful effect on us. When I say on us, on Barnet and myself. The opening weekend of the film, you know, we were very involved. As unfortunately we all get with money and grosses and how much did it gross and how we doing and what are the critics thinking?
+Because of all of the stories, of all of the things that happened. It was the thing that had the most powerful effect on us. When I say on us, on Barnet and myself. The opening weekend of the film, you know, we were very involved. As unfortunately we all get with money and grosses and how much did it gross and how are we doing and what are the critics thinking?
 
 [00:51:16] Art Bell:  
 Sure.
@@ -874,7 +874,7 @@ I'm Eric Percy, calling from Knoxville, Tennessee. But it was I saw What Dreams 
 Oh, good. Yes, I appreciate that.
 
 [01:23:53] Caller 2 (Eric Percy):  
-Yes, but the main reason why I'm calling is I'm 15. I plan to be a movie director, and I'm always reading all these how-to-make-movie books and books on movie history and about some of my favorite movies and such. And I was wondering if you could give me any guidelines or where to get started or what kind of jobs to go to to help me out or something.
+Yes, but the main reason why I'm calling is I'm 15. I plan to be a movie director, and I'm always reading all these how-to-make-movie books and books on movie history and about some of my favorite movies and such. And I was wondering if you could give me any guidelines on where to get started or what kind of jobs to go to to help me out or something.
 
 [01:24:15] Art Bell:  
 Well, there you go. What do you say to a 15-year-old who wants to be in your business?
@@ -994,7 +994,7 @@ You know, I will tell you a quick anecdote about Somewhere in Time, which you'll
 Yes.
 
 [01:32:46] Stephen Simon:  
-And she's such a terrific character, this woman. You know, it's a dramatic moment. She has, "Come back to me." The very first take of it, and it was a very tense moment because we're really starting to think. She puts the watch in Chris's hand, and she says, "Get this fixed."
+And she's such a terrific character, this woman. You know, it's a dramatic moment. She says, "Come back to me." The very first take of it, and it was a very tense moment because we're really starting to think. She puts the watch in Chris's hand, and she says, "Get this fixed."
 
 [01:33:00] Art Bell:  
 You're kidding!
@@ -1132,7 +1132,7 @@ Mr. Simon, I just want to say how much an impetus for changing my life your movi
 Okay.
 
 [01:35:49] Caller 5 (Bill):  
-It was an excellent, excellent film, and I can't tell you how many times we've had little coffee table chats here in Austin about this movie and about the implications for the fact that we come to believe we really do make our own reality, and most likely make our own afterlife. I want to ask you a couple of questions. First of all, have you ever seen Groundhog Day?
+It was an excellent, excellent film, and I can't tell you how many times we've had little coffee table chats here in Austin about this movie and about the implications for the fact that we've come to believe we really do make our own reality, and most likely make our own afterlife. I want to ask you a couple of questions. First of all, have you ever seen Groundhog Day?
 
 [01:36:09] Stephen Simon:  
 Oh sure.
@@ -1324,7 +1324,7 @@ Well, you know, again, it depends on whether or not they understand-
 What's going on.
 
 [01:51:11] Stephen Simon:  
-The grammar, the film grammar that we've just talked about. There are several people now writing. I mean, John Grisham, for instance, never tries to adapt his material, his own material. It's always writers who adapt his material, and he understands that when you adapt a novel, you adapt a novel, and you have to make certain changes within the novel. For instance, and What Dreams May Come is a good example. In the novel of What Dreams May Come, when the wife commits suicide, the children are still alive. It's a big change, and it was always an enormous problem because we always had the question of how are you going to create sympathy for a character who has a husband who's passed on and in grief commits suicide and leaves children behind?
+The grammar, the film grammar that we've just talked about. There are several people now writing. I mean, John Grisham, for instance, never tries to adapt his material, his own material. There's always writers who adapt his material, and he understands that when you adapt a novel, you adapt a novel, and you have to make certain changes within the novel. For instance, and What Dreams May Come is a good example. In the novel of What Dreams May Come, when the wife commits suicide, the children are still alive. It's a big change, and it was always an enormous problem because we always had the question of how are you going to create sympathy for a character who has a husband who's passed on and in grief commits suicide and leaves children behind?
 
 [01:51:57] Art Bell:  
 Right.
@@ -2074,7 +2074,7 @@ You must have the same problem I do. When I was on one radio station for many, m
 Yeah, it's very hard not to.
 
 [02:38:23] Art Bell:  
-I still have- no, I have to, and if I lost touch with that, I'd lose touch with my program. I don't think anybody else can do it for me. That's not how I got here, and I doubt that's how I'm going to stay here. So I still have to sort of read about all the, you know, the possible guest material and all the rest of it, and read all the nasty letters I get and the good ones, and try and decide if it's about the right combination. I still have to do it myself.
+I still have to- no, I have to, and if I lost touch with that, I'd lose touch with my program. I don't think anybody else can do it for me. That's not how I got here, and I doubt that's how I'm going to stay here. So I still have to sort of read about all the, you know, the possible guest material and all the rest of it, and read all the nasty letters I get and the good ones, and try and decide if it's about the right combination. I still have to do it myself.
 
 [02:38:49] Art Bell:  
 East of the Rockies. We don't have a lot of time. You're on the air with Stephen Simon.

@@ -473,7 +473,7 @@ Yeah, and oh, all right, I guess I had that wrong.
 Rupert Murdoch is.
 
 [00:45:52] Nancy Lieder:  
-Yeah, there we go. And if you have that person putting certain people in the positions where they're editorial and giving them the word on what can and cannot get on the news, then you've got it top down, yes.
+Yeah, there we go. And if you have that person putting certain people into positions where they're editorial and giving them the word on what can and cannot get on the news, then you've got it top down, yes.
 
 [00:46:09] Art Bell:  
 Well, then think about the Phoenix Lights for a minute. Do you suppose whoever it is who controls all this was like sitting around some big room one day, and they decided, well, you know, time for a mass sighting story. Let's pick up on that Phoenix thing that happened and roll with that tomorrow. It's like it's almost like that was done, huh?
@@ -1769,7 +1769,7 @@ All right, hold on. We're at the bottom of the hour. We'll be right back.
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:21:23] Art Bell:  
-Well, you know what? It occurred to me that this whole Planet X scenario coming in such on such short notice would make one hell of an open line topic, wouldn't it? How about we do an open line topic on this coming Friday night? I mean, what would you do? And wouldn't it be interesting to hear what people would do if they really determined this was upon us, and it won't be very long either. But it sure would make a very interesting open line topic. Maybe this coming Friday. What do you think? Yeah, the more I think about it, the more to contemplate the scenario and throw it into open lines and just see what people would do. What do you think? What kind of open line show do you think that would be, Nancy?
+Well, you know what? It occurred to me that this whole Planet X scenario coming in such on such short notice would make one hell of an open line topic, wouldn't it? How about we do an open line topic on this, this coming Friday night? I mean, what would you do? And wouldn't it be interesting to hear what people would do if they really determined this was upon us, and it won't be very long either. But it sure would make a very interesting open line topic. Maybe this coming Friday. What do you think? Yeah, the more I think about it, the more to contemplate the scenario and throw it into open lines and just see what people would do. What do you think? What kind of open line show do you think that would be, Nancy?
 
 [02:22:14] Nancy Lieder:  
 I think it would be excellent. Actually, there's so many different scenarios, so many different each is individual, and there's people who are trying to figure out how they would live, what this might mean. Houseboat living is a great one.
