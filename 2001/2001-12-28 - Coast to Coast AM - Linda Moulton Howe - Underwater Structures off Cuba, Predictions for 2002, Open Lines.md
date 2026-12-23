@@ -218,7 +218,7 @@ So after the break, we will go to another area that's equally exciting, but in a
 Sure is life after death, and the story in Lancet. That's what we're going to talk about. Linda's got another interview for you on that subject, and after interviewing Pam Reynolds, that subject is so dear and close to my heart that I'm pretty curious, very curious actually, what they've got to say. And by the way, I've got a little kind of follow up to the whole Lancet thing myself. A very interesting fact about the 18 I think who had a near-death experience, or you could call it the death experience. There's an odd fact about that 18 that I just learned today. I'm Art Bell.
 
 [00:22:11] Art Bell:  
-I don't know if you've seen these side scan sonar, but photos or renderings, but it sure does look like a city. It looks like buildings and streets. And it's first time I've seen what was described. All right, we're going to move on now. Remember the fascinating interview with Pam Reynolds. Pam Reynolds, who died, no brain waves, no neural activity, no blood in her body, no life. She was dead. They did it to clip an aneurysm. It was a remarkable interview. Remarkable. She accounted for the entire hour. She was out and gone. Well, the Lancet released an article just about the same time, and Linda Moulton Howe, coincidentally, truly it is coincidentally, happens to have an interview with somebody on that subject. It is fascinating, and she'll have that in a moment. Now, once again, with some pretty interesting stuff coming up here. It is from Colorado, Linda Moulton Howe. Linda,
+I don't know if you've seen these side scan sonar, but photos or renderings, but it sure does look like a city. It looks like buildings and streets. And it's the first time I've seen what was described. All right, we're going to move on now. Remember the fascinating interview with Pam Reynolds. Pam Reynolds, who died, no brain waves, no neural activity, no blood in her body, no life. She was dead. They did it to clip an aneurysm. It was a remarkable interview. Remarkable. She accounted for the entire hour. She was out and gone. Well, the Lancet released an article just about the same time, and Linda Moulton Howe, coincidentally, truly it is coincidentally, happens to have an interview with somebody on that subject. It is fascinating, and she'll have that in a moment. Now, once again, with some pretty interesting stuff coming up here. It is from Colorado, Linda Moulton Howe. Linda,
 
 [00:23:11] Linda Moulton Howe:  
 Thanks, Art. Well, that December 15th article you were referencing in the Lancet Medical Journal was entitled, quote, "Near-Death Experience in Survivors of Cardiac Arrest." The authors are Dutch cardiologists led by Dr. Pim van Lommel in the Division of Cardiology at the Hospital Rijnstate in Arnhem, the Netherlands. Dr. van Lommel has been a cardiologist for 25 years. He and his colleagues began their article with this statement, quote, "Some people report a near death experience known as an NDE after a life threatening crisis. We aim to establish the cause of this experience and assess factors that affected its frequency, depth, and content." Unquote. For 12 years, Dr. van Lommel and his team studied 344 patients who had cardiac arrests and were successfully resuscitated in 10 Dutch hospitals. Of those 344, 18% reported a near-death experience. The researchers concluded, quote, "Occurrence of the experience was not associated with duration of cardiac arrest or unconsciousness, medication, or fear of death before cardiac arrest." Unquote. And further, in a surprisingly firm conclusion, Dr. Van Lommel wrote, quote, "Our results show that medical factors cannot account for occurrence of NDEs, although all patients had been clinically dead, most did not have NDE. Furthermore, seriousness of the crisis was not related to occurrence or depth of the experience. If purely physiological factors resulting from cerebral anoxia" (which would be lack of blood and oxygen) "caused NDE, most of our patients should have had this experience" (because they all suffered cardiac arrest). "Patients' medication was also unrelated to the frequency of NDE." Now, one of the most extraordinary cases studied was a 43-year-old man who had cardiac arrest on a street, and here is Doctor Van Lommel to explain what happened.
@@ -739,7 +739,7 @@ Thank you very much.
 All righty, bud.
 
 [01:10:08] Art Bell:  
-Go bask in the sun or something. Waikiki. We've got to get back to the islands. It's been so many years, and I would really like to go back. I'd like to go back to Maui. I lived there for a while, and Maui is astounding, you know. And unless it has changed now, and there's fast food joints all the way down these desolate areas of Maui that they're not desolate. Desolate is the wrong word. Tropical paradise roads. Oh, I had some good times on Maui. Wildcard line, you're on the air. Hello.
+And just go bask in the sun or something. Waikiki. We've got to get back to the islands. It's been so many years, and I would really like to go back. I'd like to go back to Maui. I lived there for a while, and Maui is astounding, you know. And unless it has changed now, and there's fast food joints all the way down these desolate areas of Maui that they're not desolate. Desolate is the wrong word. Tropical paradise roads. Oh, I had some good times on Maui. Wildcard line, you're on the air. Hello.
 
 [01:10:47] Caller 4:  
 Hi, Art.
@@ -1081,7 +1081,7 @@ Pretty much all my adult life is a quick answer to your question. Okay?
 Okay.
 
 [01:24:01] Art Bell:  
-The hour is over, so I must go. I'm Art Bell. Coast to Coast AM.
+The hour is over, so I must go. I'm Art Bell. This is Coast to Coast AM.
 
 [01:26:22] Art Bell:  
 Good morning, everybody. We're doing our yearly predictions and sort of talking about some wild stuff that's going on right now. The Linda Moulton Howe report will repeat in a couple of hours, and that's one you really should listen to very, very carefully. So, all of that continues in a moment. Back into the shadows we go, and let us begin here. Wildcard line, you're on the air. Hello.
@@ -1273,7 +1273,7 @@ I better quit.
 You're liable to wipe out Westchester or something.
 
 [01:30:50] Caller 11 (Kathy):  
-I wished. I wished for a kitten. I got two weeks ago a 23-pound spaded gray cat appeared. He's still here. He's beautiful. I don't know where he came from. Nobody seems to know whose cat he is, but he's now mine. Yeah, my 23-pound kitten. 23-pound gray cat. Looks like the one in your web.
+I wished. I wished for a kitten. I got two weeks ago a 23-pound spaded gray cat appeared. He's still here. He's beautiful. I don't know where he came from. Nobody seems to know whose cat he is, but he's now mine. Yeah, my 23-pound kitten. 23-pound gray cat. Looks just like the one in your web.
 
 [01:31:10] Art Bell:  
 Your batting average.
@@ -1651,7 +1651,7 @@ The wind, the winds went the entire length of Lake Erie. Usually, they come acro
 Well, can you imagine seven feet?
 
 [01:43:47] Caller 16 (Tim):  
-I can't imagine it. Only imagine it.
+I can imagine it. Only imagine it.
 
 [01:43:51] Art Bell:  
 I mean, that's up to seven feet. That's like covering people's windows and stuff.
@@ -2104,7 +2104,7 @@ Al Gore is going to revolutionize the cheeseburger.
 Yes, it's going to be environmental friendly, and he's going to call it Slick Willie Sliders.
 
 [02:01:32] Art Bell:  
-Yeah, I knew I wasn't putting that down. I didn't even start writing. Usually these guys who have these things that turn into jokes, you know, I don't officially record them. He just blew his chance to have a real prediction. You know, usually they sucker me, and I'm writing. You know, Al Gore. This, and then I have to end up erasing it. I was onto this guy. Wildcard line, you're on the air. Hello.
+Yeah, I knew I wasn't putting that down. I didn't even start writing. Usually these guys who have these things that turn into jokes, you know, I don't officially record them. He just blew his chance to have a real prediction. You know, usually they sucker me, and I'm writing. You know, Al Gore, this and that, and then I have to end up erasing it. I was onto this guy. Wildcard line, you're on the air. Hello.
 
 [02:01:57] Caller 23:  
 Oh yes, Lord.
@@ -2113,7 +2113,7 @@ Oh yes, Lord.
 How are you?
 
 [02:01:59] Caller 23:  
-I'm not too bad. First, I have to ask you, do you write for last year's predictions? Do you write the names down with the prediction?
+I'm not too bad. First, I have to ask you, do you rate for last year's predictions? Do you write the names down with the prediction?
 
 [02:02:05] Art Bell:  
 The people's names? No, absolutely not. I'm taking them on the air, just the way you hear me taking them right now.
@@ -3178,7 +3178,7 @@ No, no, no. Don't give me the other part of it. I appreciate it. Thank you very 
 Hey, Art Bell, this is Matt in Alaska.
 
 [02:39:47] Art Bell:  
-Hello, Matt in Alaska, how you doing?
+Hello, Matt in Alaska, how are you doing?
 
 [02:39:48] Caller 38 (Matt):  
 Yeah, the weather up here in Wasilla, where I'm from. Yeah. It's been negative 15 for the last month and a half until Christmas, and then it jumped up to about 40 degrees.

@@ -338,7 +338,7 @@ All right. If somebody at home,
 It's all in your perception, though.
 
 [00:20:33] Art Bell:  
-Well, I guess. But when they say things like "drag me to hell," you know, I mean, hard to take that. No, that was a name of some stupid movie, but the point is, when they say something that really sounds evil, and you got to admit you've had a few of those, right?
+Well, I guess. But when they say things like "drag me to hell," you know, I mean, it's hard to take that. No, that was a name of some stupid movie, but the point is, when they say something that really sounds evil, and you got to admit you've had a few of those, right?
 
 [00:20:53] Brendan Cook:  
 Yeah,
@@ -934,7 +934,7 @@ One voice.
 I think that was it.
 
 [00:46:38] Art Bell:  
-That was it. You are in the company of the GIS, which officially stands for, Brendan?
+That was it. All right. Hold tight, you guys. You are in the company of the GIS, which officially stands for, Brendan?
 
 [00:46:48] Brendan Cook:  
 Ghost Investigators Society.
