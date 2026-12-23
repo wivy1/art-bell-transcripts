@@ -452,7 +452,7 @@ Last December,
 Yes, which we will actually go in a studio and put out as a video so that anybody with a VCR can see this, right? Courtesy of your friendly local neighborhood space agency. We're going to put it on the website with proper annotations and you know arrows and circles and and the appropriate analysis.
 
 [01:03:45] Art Bell:  
-Does it show?
+What does it show?
 
 [01:03:45] Richard C. Hoagland:  
 If anybody had shown this video to these people, they would have had zero doubt, Art, as you will when you see it, that if they were told that a spaceship was going to land in the backyard by the pool at 9:30 in the morning, it would be there, no question, because this video is that good. What is in the video? Objects photographed from the shuttle that are pursuing flight dynamics in Earth orbit that are absolutely violating every law Newton ever wrote.
@@ -1586,7 +1586,7 @@ When I say the background to reality. What do you think I'm talking about?
 That is no small step for Richard.
 
 [02:30:46] Richard C. Hoagland:  
-It is no small physics, of course. Why do you think it's so important that we reconnect with what Maxwell and those folks 100 years ago were trying to do? They were trying to invent this physics, reinvent it, rediscover it. And if something hadn't happened, which I'm beginning to strongly suspect was political, which was a deterrence to keep us from looking in all aspects of this set of possibilities, then we would be 100 years further down the road to gaining an upper hand in how to use this, how to create appropriate technologies that would utilize it, how to basically understand the changes that are occurring and view them in a different perspective psychologically than fearing you know. This is why I don't totally agree with your saying that everything is going to hell in a handbasket. I see an awful lot of very positive things that are breaking out. For one thing, I keep getting faxes from lots of people asking questions who never ask questions before.
+It is no small physics, of course. Why do you think it's so important that we reconnect with what Maxwell and those folks 100 years ago were trying to do? They were trying to invent this physics, reinvent it, rediscover it. And if something hadn't happened, which I'm beginning to strongly suspect was political, which was a deterrence to keep us from looking in all aspects of this set of possibilities, then we would be 100 years further down the road to gaining an upper hand in how to use this, how to create appropriate technologies that would utilize it, how to basically understand the changes that are occurring and view them in a different perspective psychologically than fearing change, you know. This is why I don't totally agree with your saying that everything is going to hell in a handbasket. I see an awful lot of very positive things that are breaking out. For one thing, I keep getting faxes from lots of people asking questions who never ask questions before.
 
 [02:31:45] Art Bell:  
 Well, you misinterpret what I say. I'm not saying everything's going to hell in a handbasket. I'm saying that events of all natures are moving faster. You'll discern that if you get to read my book.
