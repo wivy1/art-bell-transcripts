@@ -472,7 +472,7 @@ No, we found the turn, and it was beautiful.
 All right. I couldn't believe it. I didn't know this was coming, Crystal. I had no idea that you were going to bring a song, which so obviously is about this program, with you today. That really was a very well kept secret by somebody.
 
 [00:50:15] Crystal Gayle:  
-We wanted it kept secret, and you know, Mike Loudermilk, who's my guitar player, you know, we got together and started this, and it was just something we wanted to do.
+Well, we wanted it kept secret, and you know, Mike Loudermilk, who's my guitar player, you know, we got together and started this, and it was just something we wanted to do.
 
 [00:50:29] Art Bell:  
 Well, you know, I have listened to it about twenty times since you were here today, at least twenty times, and I have never heard anything that so well captures the exactly. It captures everything. It captures the place where I live, this strange desert, perfectly. It captures the mood of the show, perfectly. How did all that happen?

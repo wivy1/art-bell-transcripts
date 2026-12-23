@@ -92,7 +92,7 @@ Yes. You mean if their buddy got sucked up and dropped on a fire?
 Yeah. Yes, I do.
 
 [00:18:09] Art Bell:  
-No, I'm very well aware of what you're talking about, and that's one of those things that runs around the internet and goes round and round and round. And you never know there might be some kernel of truth to it having occurred, but my general understanding is that's an urban legend. Wildcard line, you're on the air. Good morning. Hello. Going once, going twice, gone. First time caller line, you're on the air. Yes, sir. Okay, you're going to have to speak up good and loud. Where are you?
+No, I'm very well aware of what you're talking about, and that's one of those things that runs around the internet and goes round and round and round and round. And you never know there might be some kernel of truth to it having occurred, but my general understanding is that's an urban legend. Wildcard line, you're on the air. Good morning. Hello. Going once, going twice, gone. First time caller line, you're on the air. Yes, sir. Okay, you're going to have to speak up good and loud. Where are you?
 
 [00:18:45] Caller 3:  
 I'm sorry, Art?
@@ -497,7 +497,13 @@ It's amazing because this name has come out of the blue. The Vikings have been f
 Well, I think it's cool.
 
 [00:37:31] Caller 10 (Jerry):  
-I think it is fantastic because everything the guy has touched has been a winner, and the guy's got a lot of class. If he read his books, you know, the guy's pretty sophisticated. Oh yes, and it's certainly a lot better the situation that the Vikings have here now. That's for sure. You know, the encroachment from Green Bay here has been rather disconcerting for Vikings fans.
+I think it is fantastic because everything the guy has touched has been a winner, and the guy's got a lot of class. If he read his books, you know, the guy's pretty sophisticated.
+
+[00:37:40] Art Bell:  
+Oh, yes.
+
+[00:37:41] Caller 10 (Jerry):  
+And it's certainly a lot better than the situation that the Vikings have here now. That's for sure. You know, the encroachment from Green Bay here has been rather disconcerting for Vikings fans.
 
 [00:37:51] Art Bell:  
 Yes, I'm sure. Well, I'm happy. I'm very happy for you, and I'm happy for Tom Clancy.
@@ -815,7 +821,7 @@ Yeah, yeah, and went by rapidly, and so I could see where you didn't see that, a
 Sure. Phil Klass.
 
 [01:03:34] Stanton Friedman:  
-Yeah and so you know I think it helped us on that score and my interesting comment I guess to me was that not one person who was protesting, complained about what I said or how I said it.
+Yeah and so you know I think it helped us on that score and my interesting comment I guess to me was that nobody, not one person who was protesting, complained about what I said or how I said it.
 
 [01:03:51] Art Bell:  
 No, and they wouldn't. Oh, they wouldn't. What you said was just fine, and on any other show, it would have fit right in and would have sounded absolutely proper. But you know, with fuse boxes exploding,
@@ -869,7 +875,7 @@ Well, one thing that's happening to me, and I'm pleased to announce it to your a
 You are?
 
 [01:08:49] Stanton Friedman:  
-Of a television documentary for a network show, unspecified at the moment, being done by White Wolf Pictures in Minneapolis. They've a lot of nature stuff for PBS, and I will have full control as producer. I won't be executive producer. They're the guys who worry about the money. Sure, but I'm going to be out there. What the 18th, I guess, of February. We're going to be going over. I'll spend three days talking to them, and we'll be, you know, setting down the basic parameters of what we want to say. One of the problems, you know, people can complain about this UPN show, and I'm not blaming them for complaining. It's an insult to our intelligence in many ways, but certainly the very same night there was another show on television on a different network about UFOs, which had Bob Lazar. They were a nuclear physicist. He isn't. They had Frank Kaufmann on. They said he was a sergeant at Roswell in 1947 and a member of the secret group of nine. He can talk about the saucer he saw. Of course, he wasn't a sergeant. He got out in October of '45. Loads of other shows in which there is false information. I mean, you know, the ultimate is the United States Air Force has been lying. One of the things I'll send anybody who sends me a self-addressed, number ten envelope to my post office box in beautiful Houlton, Maine. Post office box 958, Houlton, 04730-0958, is a five page review of the Air Force's fourth explanation for Roswell. You know the crash test dummy volume, The Roswell Report: Case Closed.
+Of a television documentary for a network show, unspecified at the moment, being done by White Wolf Pictures in Minneapolis. They've done a lot of nature stuff for PBS, and I will have full control as producer. I won't be executive producer. They're the guys who worry about the money. Sure, but I'm going to be out there. What the 18th, I guess, of February. We're going to be going over. I'll spend three days talking to them, and we'll be, you know, setting down the basic parameters of what we want to say. One of the problems, you know, people can complain about this UPN show, and I'm not blaming them for complaining. It's an insult to our intelligence in many ways, but certainly the very same night there was another show on television on a different network about UFOs, which had Bob Lazar. They were a nuclear physicist. He isn't. They had Frank Kaufmann on. They said he was a sergeant at Roswell in 1947 and a member of the secret group of nine. He can talk about the saucer he saw. Of course, he wasn't a sergeant. He got out in October of '45. Loads of other shows in which there is false information. I mean, you know, the ultimate is the United States Air Force has been lying. One of the things I'll send anybody who sends me a self-addressed, number ten envelope to my post office box in beautiful Houlton, Maine. Post office box 958, Houlton, 04730-0958, is a five page review of the Air Force's fourth explanation for Roswell. You know the crash test dummy volume, The Roswell Report: Case Closed.
 
 [01:10:39] Art Bell:  
 Colonel Haynes' time compression.
@@ -1754,7 +1760,7 @@ Oh, I do have a computer, and I do get lots of email every day. But I stay off t
 Sure.
 
 [02:52:22] Stanton Friedman:  
-So I there were a hundred hits, and I downloaded the first ten. And I got so mad because it was so full of I was going to respond to each and every one of these idiots, and then I decided, what a wasted time it would be. You know, if they were interested in the facts, they wouldn't have put out the garbage in the first place. I want to change the world, not one at a time. You know, do it wholesale. Go on the Art Bell show. So, partly because of that, and partly because it's been one heck of a busy time. The news group stuff that I do see. There's so much junk out there.
+So I there were a hundred hits, and I downloaded the first ten. And I got so mad because it was so full of baloney. I was going to respond to each and every one of these idiots, and then I decided, what a wasted time it would be. You know, if they were interested in the facts, they wouldn't have put out the garbage in the first place. I want to change the world, not one at a time. You know, do it wholesale. Go on the Art Bell show. So, partly because of that, and partly because it's been one heck of a busy time. The news group stuff that I do see. There's so much junk out there.
 
 [02:52:56] Art Bell:  
 I know.
@@ -2144,7 +2150,7 @@ I have serious problems there. I certainly didn't like his performance in New Me
 Oh, that was a disaster.
 
 [03:23:03] Stanton Friedman:  
-Yeah, it was, and I was there. I mean, you know, I couldn't ignore it. So I wasn't overjoyed about that, and I think Derrel has often gone beyond his I took umbrage with he and Roger were there together at the conference the last day of the Roswell business. There was a panel discussion, and they came up to join in, and I gave them a hard time about you know you didn't provide us with any information. This is silicon, this material that they were touting. You know, did you talk to any silicon manufacturers? No. What's an item of commerce? You know, that's what the whole. What do you think Pentium is built on, if you will?
+Yeah, it was, and I was there. I mean, you know, I couldn't ignore it. So I wasn't overjoyed about that, and I think Derrel has often gone beyond his data. I took umbrage with he and Roger were there together at the conference the last day of the Roswell business. There was a panel discussion, and they came up to join in, and I gave them a hard time about you know you didn't provide us with any information. This is silicon, this material that they were touting. You know, did you talk to any silicon manufacturers? No. What's an item of commerce? You know, that's what the whole. What do you think Pentium is built on, if you will?
 
 [03:23:46] Art Bell:  
 Well, what there was a claim that it had off-world properties.
