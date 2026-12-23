@@ -547,7 +547,7 @@ Just stay with me a minute. This takes a second to get there. What's really happ
 Sure.
 
 [00:57:05] Stephan A. Schwartz:  
-Today, if you're a high tech guy and you're writing program, for instance, or you're making decisions about which direction to take your little startup company, the guys who have high intuition are going to make it, and that ones who don't, don't. In fact, this is such a strong correlation. There was some research done at the New Jersey Institute of Technology by a guy named Doug Dean and another man named Mihalasky. This is about 25 years ago. Nobody followed up on this, and he found out that by asking the executives of corporations to do a simple precognitive test, that's a simple future guessing test, right?
+Today, if you're a high tech guy and you're writing program, for instance, or you're making decisions about which direction to take your little startup company, the guys who have high intuition are going to make it, and the ones who don't, don't. In fact, this is such a strong correlation. There was some research done at the New Jersey Institute of Technology by a guy named Doug Dean and another man named Mihalasky. This is about 25 years ago. Nobody followed up on this, and he found out that by asking the executives of corporations to do a simple precognitive test, that's a simple future guessing test, right?
 
 [00:57:47] Art Bell:  
 Sure.
@@ -1087,7 +1087,7 @@ I haven't thought about the stock market. You know, I don't know if I can answer
 All right. Well, then let me ask you what you have been focused on. What has grabbed your interest recently?
 
 [01:54:24] Stephan A. Schwartz:  
-What I'm really interested in is how individuals and small groups cause social change. That's mostly what I'm focused. I'm doing two things. I'm writing. I'm putting everything I know about remote viewing into these four books. I'm doing Secret Vaults of Time, Alexandria Project. Secret Vaults is about, which was the first one, is a hundred years of research of remote viewing in practical situations, done all over the world by all kinds of people, not me. The Alexandria Project is a book about a very focused project in Egypt that resulted in the discovery of Cleopatra's Palace. All that stuff I talked about last time.
+What I'm really interested in is how individuals and small groups cause social change. That's mostly what I'm focused on. I'm doing two things. I'm writing. I'm putting everything I know about remote viewing into these four books. I'm doing Secret Vaults of Time, Alexandria Project. Secret Vaults is about, which was the first one, is a hundred years of research of remote viewing in practical situations, done all over the world by all kinds of people, not me. The Alexandria Project is a book about a very focused project in Egypt that resulted in the discovery of Cleopatra's Palace. All that stuff I talked about last time.
 
 [01:55:00] Art Bell:  
 Sure, sure.
