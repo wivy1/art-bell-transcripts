@@ -605,7 +605,7 @@ This is billions of years away, so it doesn't affect any of us. Yes, eventually.
 Yeah. Doesn't that mean the dark energy is winning the battle?
 
 [01:04:35] Richard Massey:  
-Well, we're not quite sure who's winning the battle at the moment. It seems to be a very finely tuned battle that they're really competing, and we're not exactly sure. We keep getting sort of better and better measurements about which one's winning, but we're still not. The jury's still out on which one's going to win eventually, and what the universe is going to do. So, I mean, in fact, the universe had to be like that. If any one of them had been a lot stronger than the other, then the universe would have already ended. If dark if there'd been so much dark matter that it had completely dominated, it would have won very early, and the universe would have ended. It would have collapsed. If there had been loads and loads of dark energy, or that would have been really strong, then the universe would have already been torn apart. The fact that the universe has hung around for 13 billion years so far means that it's a pretty finely balanced race.
+Well, we're not quite sure who's winning the battle at the moment. It seems to be a very finely tuned battle that they're really competing, and we're not exactly sure. We keep getting sort of better and better measurements about which one's winning, but we're still not. The jury's still out on which one's going to win eventually, and what the universe is going to do. So, I mean, in fact, the universe had to be like that. If any one of them had been a lot stronger than the other, then the universe would have already ended. If dark if there'd been so much dark matter that it had completely dominated, it would have won very early, and the universe would have ended. It would have collapsed. If there had been loads and loads of dark energy, or that had been really strong, then the universe would have already been torn apart. The fact that the universe has hung around for 13 billion years so far means that it's a pretty finely balanced race.
 
 [01:05:24] Art Bell:  
 So, and yet things are moving away, right, Professor? I mean, or is that in doubt?
@@ -707,7 +707,7 @@ Yeah, who knows? What probably not? I don't know. I'm skeptical about the idea t
 Oh, are you? Why?
 
 [01:12:52] Richard Massey:  
-So there might be. There might potentially be very primitive life, or there might be very advanced life. I'd suggest, but I'm very skeptical about the idea that there'll be anything around our own level of advancement that would be sort of an interesting interaction for us.
+So there might be. There might potentially be very primitive life, or there might be very advanced life. I'd suggest, but I'm very skeptical about the idea that there would be anything around our own level of advancement that would be sort of an interesting interaction for us.
 
 [01:13:12] Art Bell:  
 Now, are you talking about this particular planet that was discovered?

@@ -194,7 +194,7 @@ And after 30 days, Ed Weiler, the associate administrator of space science, whic
 Nice letter, actually.
 
 [00:21:54] Richard C. Hoagland:  
-Nice letter, all kinds of open doors, the kind of tone we could have had.
+Nice letter, all kinds of open doors, the kind of tone we should have had.
 
 [00:21:59] Art Bell:  
 Basically, it said we are granting your request. We have taken the pictures. We have actually done it. It made it seem as though at the request of your letter-
