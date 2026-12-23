@@ -1106,7 +1106,7 @@ Listening to you on your oldest affiliate, KOH.
 You bet.
 
 [02:21:37] Caller 4 (Darren):  
-Thank you both, gentlemen, for another thought-enlarging show. But, uh, I have a question and an idea I'd like the doctor's ideas on.
+Thank you for having me on the show. But, uh, I have a question and an idea I'd like the doctor's ideas on.
 
 [02:21:52] Art Bell:  
 All right. Is your question a quick one?
