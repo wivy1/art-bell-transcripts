@@ -2037,10 +2037,10 @@ You actually have a missile room. I like a control room. Do you?
 Do I have a what?
 
 [02:29:41] Art Bell:  
-Do you have an actual control
+Do you have an actual control room?
 
 [02:29:42] Peter Davenport:  
-Room? There is a control room there, but of course all of the equipment has been taken out of it. Oh,
+There is a control room there, but of course all of the equipment has been taken out of it. Oh,
 
 [02:29:48] Art Bell:  
 Gee, you can't launch, watch, huh?

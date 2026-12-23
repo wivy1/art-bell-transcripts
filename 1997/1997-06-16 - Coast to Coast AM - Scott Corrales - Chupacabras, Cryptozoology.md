@@ -41,10 +41,10 @@ Yes, indeed. Back in 1989, this bird-or rather, a number-a very strange, fanged 
 Well, is it not true that birds are thought to be the modern ancestors of dinosaurs?
 
 [00:08:42] Scott Corrales:  
-I believe I've heard that in National Geographic somewhere. Well, I
+I believe I've heard that in National Geographic somewhere.
 
 [00:08:47] Art Bell:  
-Can tell you that some of the birds out here in the area where I live look absolutely prehistoric. I mean, they-they look like throwbacks. They're gigantic, and when they want a movie with a really evil-looking bird, they come out here to Pahrump, Nevada, where I am, and they get them. They're gigantic, and they do look evil. At any rate, you said when you began commenting that you thought it was connected to the UFO phenomenon, or you suggested that it was connected to the UFO phenomenon. By that I mean the chupacabra. But in fact, you don't really think it's connected to UFOs, do you?
+Well, I can tell you that some of the birds out here in the area where I live look absolutely prehistoric. I mean, they-they look like throwbacks. They're gigantic, and when they want a movie with a really evil-looking bird, they come out here to Pahrump, Nevada, where I am, and they get them. They're gigantic, and they do look evil. At any rate, you said when you began commenting that you thought it was connected to the UFO phenomenon, or you suggested that it was connected to the UFO phenomenon. By that I mean the chupacabra. But in fact, you don't really think it's connected to UFOs, do you?
 
 [00:09:24] Scott Corrales:  
 I've always felt that this is a strictly paranormal phenomenon, in the same way that the Mothman was, that the Lizard Man in North Carolina. It belongs to that order of manifestations. But then again, I also believe that the UFO phenomenon, far from being extraterrestrial, is also of paranormal origin.
