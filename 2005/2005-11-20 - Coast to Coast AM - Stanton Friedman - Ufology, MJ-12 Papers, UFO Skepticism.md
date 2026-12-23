@@ -218,7 +218,7 @@ Well, it's quite a sighting.
 Yeah, and I jumped in my truck and I wrote it. I wrote a note down. I thought I was going to get, you know, taken away, and I turned around and they were headed back. And -
 
 [00:38:56] Art Bell:  
-I see. You were going to sort of write a final -
+Oh, I see. You were going to sort of write a final -
 
 [00:38:58] Caller 4 (Dan):  
 Yeah.
@@ -1672,7 +1672,7 @@ You throw out the stuff that's irrelevant to what you're looking at. Are there p
 Well, that's true.
 
 [02:25:59] Stanton Friedman:  
-So you've got to sort and sift, and that's the price you pay. I mean, if I'm looking for a good absorber of neutrons, most isotopes won't qualify. Who cares if I want something that fissions? Most isotopes won't qualify. You find the ones that do, and use them. So, standard practice in science, in other words, to look for what's relevant. Police round up witnesses, and you'll find a lot of people say, "I didn't hear anything. I was listening to television, and so forth." Okay, that doesn't mean there's nobody who heard anything. It's like the basketball coach. Most people are not seven feet tall. I can absolutely guarantee you that.
+So you've got to sort and sift, and that's the price you pay. I mean, if I'm looking for a good absorber of neutrons, most isotopes won't qualify. Who cares if I want something that fissions? Most isotopes won't qualify. You find the ones that do, and use them. So, standard practice in science, in other words, to look for what's relevant. Police round up witnesses, and you'll find a lot of people say, "I didn't hear anything. I was listening to the television, and so forth." Okay, that doesn't mean there's nobody who heard anything. It's like the basketball coach. Most people are not seven feet tall. I can absolutely guarantee you that.
 
 [02:26:39] Art Bell:  
 Well, then maybe you're qualified to answer the big ones for us, or at least to offer up something in response. And the big ones are: Who are they? Do you believe? Why are they here? What are their motivations? What do they want?

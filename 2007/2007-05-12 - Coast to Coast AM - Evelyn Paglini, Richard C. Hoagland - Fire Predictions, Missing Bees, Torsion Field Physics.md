@@ -564,7 +564,7 @@ Well, there are desperate people who they really can't handle. It's that old lin
 Right?
 
 [00:42:42] Richard C. Hoagland:  
-And we're dealing in a situation where there's a rising curve of changes in every direction. I mean, you called it. I don't know how you did it. You probably have sources, but you wrote a whole book called "The Quickening," pointing toward exactly what we're looking at now and what we're going to be seeing in a rising curve as we get closer to this nodal point, this date of 2012. And there are times when I'm saying to myself, "How the heck did he know?" Because when you and I started talking about stuff, which was what 10, 15 years ago,
+And we're dealing in a situation where there's a rising curve of changes in every direction. I mean, you called it. I don't know how you did it. You probably have sources, but you wrote a whole book called "The Quickening," pointing toward exactly what we're looking at now and what we're going to be seeing in a rising curve as we get closer to this nodal point, this date of 2012. And there are times when I say to myself, "How the heck did he know?" Because when you and I started talking about stuff, which was what 10, 15 years ago,
 
 [00:43:15] Art Bell:  
 Sure.
