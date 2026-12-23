@@ -1202,10 +1202,10 @@ All right, and you usually hang out on twenty meters, right?
 Well, with respect to getting to the U.S., hanging out on twenty meters is indeed where I will be. Right, but hey, we can do that.
 
 [02:25:45] Caller 23:  
-That'd be great. Good to hear you again.
+That'd be great. Good to hear you again. All right.
 
 [02:25:48] Art Bell:  
-All right, thanks, buddy. We'll look for you on twenty meters. It is indeed possible to talk from the Philippines to the U.S. Not a piece of cake, but indeed possible. I've done it many times. West of the Rockies, you're on the air. Good morning.
+Thanks, buddy. We'll look for you on twenty meters. It is indeed possible to talk from the Philippines to the U.S. Not a piece of cake, but indeed possible. I've done it many times. West of the Rockies, you're on the air. Good morning.
 
 [02:26:02] Caller 24 (Axel):  
 Yes, good morning, Art. This is Axel calling from Reno, Nevada, and I listen to you locally on 780 KOH. But right now, I'm listening to you on my XM satellite radio, and I wanted to let you know kind of a weird occurrence. Earlier this year, we had you know how things come in threes, and you were talking about celebrity deaths. There was Don Knotts, Darren McGavin, and Dennis Weaver. They all died within like a week or two week time period. Not only that, but they all died alphabetically. And the third one that died, Dennis Weaver, made an early nineteen seventies movie called Duel. It was directed by Steven Spielberg. And if you watch that movie and listen to the first ten minutes of it, I would swear that that's your voice that he's listening to on the radio.
