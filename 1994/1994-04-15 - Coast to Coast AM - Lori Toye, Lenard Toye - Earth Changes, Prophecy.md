@@ -102,7 +102,7 @@ The dream was a very profound experience for me. It reoccurred for three months.
 Oh boy!
 
 [00:08:37] Lori Toye:  
-I remember even talking to a friend about it, and and I said, you know, this is so unusual because I keep on having this dream. And she says, well, you know, a lot of the ancient prophecies spoke about a time when the Earth would change, and I've studied them a little bit. And she says, Lori, don't worry about it. This is a good thing that's happening because this is going to be a time not only where the Earth will change, but because of that, people will change, and will have what they call a golden age. And I thought, now that's kind of interesting. But you know how everything is sort of a point of departure in life,
+I remember even talking to a friend about it, and and I said, you know, this is so unusual because I keep on having this dream. And she says, well, you know, a lot of the ancient prophecies spoke about a time when the Earth would change, and I've studied them a little bit. And she says, Lori, don't worry about it. This is a good thing that's happening because this is going to be a time not only where the Earth will change, but because of that, people will change, and we'll have what they call a golden age. And I thought, now that's kind of interesting. But you know how everything is sort of a point of departure in life,
 
 [00:09:16] Art Bell:  
 Sure.
@@ -377,7 +377,7 @@ Yes, that that NASA was trying to figure out a way to explode the asteroid befor
 [00:28:07] Art Bell:  
 Well, I know that you know I watched the news, Lori, very closely, and I would say two or maybe three times in the last three years there have been associated press stories saying astronomers just announced that we had a close call.
 
-Had past tense. In other words, they announced it after the fact, and though they had only found out about it after the fact, and that worried me.
+Had past tense. In other words, they announced it after the fact, and as though they had only found out about it after the fact, and that worried me.
 
 [00:28:35] Lori Toye:  
 Well, I think there's a lot of things going on that that we, as quote unquote the public at large, never hear, never hear what's happening in terms of what's happening with Earth changes and the potential for these tremendous changes that will literally just alter life on the planet.
@@ -1751,7 +1751,7 @@ And I really do feel that this map is a generalization of what could happen. I t
 Well, may I respectfully submit, ma'am, that that if you believe your prophecies, you ought to be living on the other side of the line.
 
 [01:47:25] Lori Toye:  
-It might be a good idea. Our our purpose and intent coming here was to live in what is known as the vortex, or the sacred city. We wanted to be here and to be part of that, and and that is why we live here.
+It might be a good idea. Our our purpose and intent in coming here was to live in what is known as the vortex, or the sacred city. We wanted to be here and to be part of that, and and that is why we live here.
 
 [01:47:40] Art Bell:  
 All right, sir.
@@ -2113,7 +2113,7 @@ And the funny thing about a world prophecy of changes, which is in effect record
 
 So whether your firm belief in Judaism says that this can't happen, it's not relevant. Whether your firm belief is that you're a Christian, or that you're a Buddhist, or you're a Hindu, or you're a Muslim. Guess what, world? There isn't any of us who will be untouched, and whatever we decide is the only way that we perceive God.
 
-God saying no. That's not the way it is. You may perceive that only roses are the flower of truth.
+God's saying no. That's not the way it is. You may perceive that only roses are the flower of truth.
 
 Someone may say only tulips are the flower of truth, but this particular prophecy leaves all governments, it leaves all religions, all spiritual paths equally touched.
 
