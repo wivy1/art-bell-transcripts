@@ -163,7 +163,7 @@ Okay, we sent say 100 scientists out to this island, and they stay there for 20 
 Well, I'll think about it for more than a second. I don't have any immediate answer for you, Dell. I'm not. I'm not sure. I'm going to have to give that a lot of thought because you're talking about travel in space as well as time, or it may be that some aspect of time travel actually would be travel in space. So I've got to get that first part worked out before I can begin to answer the details of your question. Jim in New Jersey. You're on the air.
 
 [00:34:49] Caller 5 (Jim):  
-How you doing, Art? This is Jim, longtime listener, and I'd like to ask you a question about propagation over there in Philippines on the amateur bands and wave in general. How is it over there compared to where you used to live in Nevada?
+How are you doing, Art? This is Jim, longtime listener, and I'd like to ask you a question about propagation over there in Philippines on the amateur bands and wave in general. How is it over there compared to where you used to live in Nevada?
 
 [00:35:06] Art Bell:  
 Well, as I mentioned last night on the air, it's completely opposite of North America. In other words, are you a ham?
@@ -773,7 +773,7 @@ How you doing, Art?
 I'm okay, sir.
 
 [01:30:12] Caller 16 (Dan):  
-All right. I want to tell you about an experience I had, and actually, I want to know if you've ever heard anything like this, or if any of your listeners have heard this. I'm a big skeptic when it comes to supernatural things, and I had something that kind of shook me a bit, and then I had another experience that actually opened my eyes. And what happened was back in 2002, early that year, I was laying in bed with my wife, sleep, deep, sound asleep, and I get this feeling that something is watching me, and it's not like watch, like a glance. Kind of like I'm being studied. Something's really strongly looking at me. I wake up because it's that strong, and I immediately look over into the direction of the edge of the bed, and I see the head. It's like an older lady, but the face is completely green, and I don't
+All right. I want to tell you about an experience I had, and actually, I want to know if you've ever heard anything like this, or if any of your listeners have heard this. I'm a big skeptic when it comes to supernatural things, and I had something that kind of shook me a bit, and then I had another experience that actually opened my eyes. And what happened was back in 2002, earlier that year, I was laying in bed with my wife, sleep, deep, sound asleep, and I get this feeling that something is watching me, and it's not like watch, like a glance. Kind of like I'm being studied. Something's really strongly looking at me. I wake up because it's that strong, and I immediately look over into the direction of the edge of the bed, and I see the head. It's like an older lady, but the face is completely green, and I don't
 
 [01:31:08] Art Bell:  
 Green? Did you - excuse me. Did you say green?
