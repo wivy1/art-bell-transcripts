@@ -590,10 +590,10 @@ Really good. It's really good to be able to talk to you. I've been listening to 
 Thank you.
 
 [01:08:18] Caller 9 (Lauren):  
-It's almost amazing to get through. I
+It's almost amazing to get through.
 
 [01:08:22] Art Bell:  
-Know.
+I know.
 
 [01:08:23] Caller 9 (Lauren):  
 I've been checking out your the computer pages on you in the computer lab here, and I think it's a really great show, and it's a way to keep ahead of things.
@@ -927,10 +927,10 @@ What if Art Bell, as a 99th degree Mason, told all his secrets on the air?
 Well, then he'd be dead.
 
 [01:32:17] Caller 14 (Stan):  
-Just simple as that, huh? Of
+Just simple as that, huh?
 
 [01:32:18] Art Bell:  
-Course. Every everybody above the 78th degree knows that.
+Of course. Every everybody above the 78th degree knows that.
 
 [01:32:23] Caller 14 (Stan):  
 Well, I thought that once you reached a higher degree, that you could have allies to call on from the other side that would protect you,

@@ -41,10 +41,10 @@ As well, we've got alternate links that would get us, for example, to New Jersey
 All right. Let's back up and start a square one. For people who don't know anything about solar physics or hyperdimensional physics or any physics, I'm going to try to make this as painless as possible.
 
 [00:01:24] Art Bell:  
-Okay. The
+Okay.
 
 [00:01:25] Richard C. Hoagland:  
-Sun is a star. It's almost a million miles in diameter. Eight hundred and some thousand miles across. It's very bright, and we are less than 100 million miles from the surface, 93 million miles. All right, we orbit in a period of one year. It's roughly a circular orbit. Our orbit varies by a couple of million miles, but basically we go around the sun at the same distance all year long, give or take a couple of percentage points. The sun is not a quiet star. It has activity both inside and ultimately on the surface. And regardless of what model you look to to explain why the sun shines,
+The sun is a star. It's almost a million miles in diameter. Eight hundred and some thousand miles across. It's very bright, and we are less than 100 million miles from the surface, 93 million miles. All right, we orbit in a period of one year. It's roughly a circular orbit. Our orbit varies by a couple of million miles, but basically we go around the sun at the same distance all year long, give or take a couple of percentage points. The sun is not a quiet star. It has activity both inside and ultimately on the surface. And regardless of what model you look to to explain why the sun shines,
 
 [00:02:06] Art Bell:  
 Yes,
