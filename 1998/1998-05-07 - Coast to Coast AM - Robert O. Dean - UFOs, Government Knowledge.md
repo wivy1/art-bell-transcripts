@@ -835,7 +835,7 @@ Listen, my friend, I have no doubt. I hope you will be on the air at least ten y
 [00:55:20] Art Bell:  
 Well, it may be you doing a tribute to me someday. So just bear that in mind.
 
-[00:55:26] Robert O. Dean:  
+[00:55:23] Robert O. Dean:  
 And as I jokingly told you the last time, I- I plan to go home one day, but I hadn't been planning to get up a load to go tonight.
 
 [00:55:29] Art Bell:  
