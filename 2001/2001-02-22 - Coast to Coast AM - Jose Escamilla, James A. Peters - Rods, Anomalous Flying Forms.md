@@ -1493,7 +1493,7 @@ All right, Jose. We've been making movies and television now for a long time, a 
 Right.
 
 [01:37:29] Art Bell:  
-So one thing you could do, obviously, would be to go back and research old stuff, old movies, old television. And when you do you find rods?
+So one thing you could do, obviously, would be to go back and research old stuff, old movies, old television. And when you do, do you find rods?
 
 [01:37:41] Jose Escamilla:  
 Yes, you do.
@@ -2213,7 +2213,7 @@ And also using your peripheral vision.
 Yeah, peripheral. So.
 
 [02:21:20] Art Bell:  
-All right. Well, I'm going to hope that some of the people that we're going to bring on the phones here to ask questions have seen some of these stills and the video tonight on the website. I'm going to just hope that so that we can get comments from people who have just sort of run into this tonight, and I want to get their impression. So let's go to the phones. Okay. First-time caller line. You're on the air with the Rod Guys.
+All right. Well, I'm going to hope that some of the people that we're going to bring on the phones here to ask questions have seen some of these stills and the video tonight on the website. I'm going to just hope that so that we can get comments from people who have just sort of run into this tonight, and I want to get their impressions. So let's go to the phones. Okay. First-time caller line. You're on the air with the Rod Guys.
 
 [02:21:43] Caller 6:  
 Hi, Rod Guys. How are you?
