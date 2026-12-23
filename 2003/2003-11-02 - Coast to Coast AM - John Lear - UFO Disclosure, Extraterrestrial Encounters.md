@@ -1010,10 +1010,10 @@ Listen, you know, I understand. It seems incredibly counterintuitive that somebo
 Yeah, it'd be interesting.
 
 [02:11:21] Art Bell:  
-First time caller line. You're on the air with John Lear. Hello.
+First time caller line. You're on the air with John Lear.
 
 [02:11:25] Caller 1 (Dan):  
-Hello.
+Hello. Hello.
 
 [02:11:26] Art Bell:  
 Hi. What is your first name?
@@ -1421,7 +1421,10 @@ Yeah, it's been a long. It's been a long road. Thank you very much. I guess some
 Well, thank you very much for those kind comments. I can't believe it. I thought all I was going to get was flak tonight.
 
 [02:34:32] Art Bell:  
-No, no, you never know on these lines. You really, honestly, never know, John. First time caller line. You're on the air with John Lear. Hi.
+No, no, you never know on these lines. You really, honestly, never know, John. First time caller line. You're on the air with John Lear.
+
+[02:34:39] Caller 10 (Ronnie):  
+Hi.
 
 [02:34:40] Caller 10 (Ronnie):  
 Yes. Hello. Is this the first time caller line?
