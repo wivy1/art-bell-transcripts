@@ -184,7 +184,7 @@ We missed you, hon.
 Well, here I am.
 
 [00:09:28] Caller 3 (Dee):  
-I just said I'd call and let you know I'm out here.
+I just thought I'd call and let you know I'm out here.
 
 [00:09:30] Art Bell:  
 Oh, I see. So you have nothing special to say?
@@ -475,7 +475,7 @@ And I'm listening to you on KMAJ 1440.
 Yes. Yes, sir.
 
 [00:24:26] Caller 9 (Stewart):  
-I also listened to you the other night talking to Bonnie on 3830. You were the strongest station out there.
+I also listened to you the other night talking to Bonnie on 3830. You are the strongest station out there.
 
 [00:24:33] Art Bell:  
 His chest puffs out a little bit.

@@ -362,7 +362,7 @@ In the bathroom.
 Okay. Hold on while you do that.
 
 [00:24:22] Caller 4:  
-Sorry, had to get the guy out of bed. I guess. I was just talking to you about the lights.
+Sorry, had to get the guy out of bed. I guess. I'm just talking to you about the lights.
 
 [00:24:30] Art Bell:  
 Yes, the pilot.
@@ -716,7 +716,7 @@ Unbelievable.
 Well, it provides that there can be experimentation on civilians in America, biological experimentation, and other, as long as local authorities are notified. So I don't know where the lies are. There, it's all out in the open.
 
 [00:33:34] Caller 8:  
-Well, the lies are when. Well, okay, okay. That's I understand what you're saying. I'm nervous. I'm sorry. I was wondering if you were aware of it. And-
+Well, the lies are when. Well, okay, okay. That's I understand what you're saying. I'm nervous. I'm sorry. I was wondering if you're aware of it. And-
 
 [00:33:43] Art Bell:  
 Yes.

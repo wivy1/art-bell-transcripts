@@ -584,7 +584,7 @@ Oh, that's really interesting.
 Yeah, so there are studies where people will report their dreams every day, and then of course they perish later in the day. So then they remember those. They record the dreams that the person had, but as they are dying, I don't know what they might be dreaming because it depends on the physiological condition. Yeah,
 
 [01:04:12] Art Bell:  
-Of course. Obviously, as you point out, we can't ask. All right, hold on, ladies. We'll be right back. I sleep twice every day, which makes me a day tripper. Sorry, I couldn't resist.
+Of course. Obviously, as you point out, we can't ask. Right, hold on, ladies. We'll be right back. I sleep twice every day, which makes me a day tripper. Sorry, I couldn't resist.
 
 [01:06:30] Art Bell:  
 This is my Monday, everybody. Good morning. But it's kind of not like a Monday, as in the song, because I love being here.
@@ -662,7 +662,7 @@ Absolutely.
 But you were awake. What happened was your brain slowed down to this certain kind of wave pattern, and information came in. Sort of, the mind is offline when your ordinary chattering, noisy mind is offline. That's when you can access these areas of higher knowledge.
 
 [01:13:39] Art Bell:  
-All right. Well, it's been a while since I've bored my audience with this, so let me go ahead and tell it to you two, and you can tell me what you think. Since one of you has a degree in parapsychology, I lived in Santa Barbara, California. It's a really pretty area, and I was working for a radio station there, KDB in Santa Barbara, and I would I was doing a midday show, and I came home in the evening, early evening. I lived in a garden style apartment, you know, the type where you have the large sliding glass doors that you can open to the outside to a little, you know, porch like area, and you can look out on the street. It was the case in my case, and so I came home. The curtains were drawn. I sat down to watch the evening news and began watching it, a nightly duty for me in my business. You know, you have to watch the news.
+All right. Well, it's been a while since I bored my audience with this, so let me go ahead and tell it to you two, and you can tell me what you think. Since one of you has a degree in parapsychology, I lived in Santa Barbara, California. It's a really pretty area, and I was working for a radio station there, KDB in Santa Barbara, and I would I was doing a midday show, and I came home in the evening, early evening. I lived in a garden style apartment, you know, the type where you have the large sliding glass doors that you can open to the outside to a little, you know, porch like area, and you can look out on the street. It was the case in my case, and so I came home. The curtains were drawn. I sat down to watch the evening news and began watching it, a nightly duty for me in my business. You know, you have to watch the news.
 
 [01:14:29] Katia Romanoff:  
 Right.
@@ -740,7 +740,7 @@ Yeah, you were sort of vegging out.
 But what I'm telling you is that this was no minor message. This was so overwhelming, so washing over me in such waves.
 
 [01:19:27] Katia Romanoff:  
-Yeah, I like how you used the term wave.
+Yeah, I like how you use the term waves.
 
 [01:19:30] Art Bell:  
 Yeah, well, that's the way it felt. It was stronger and stronger, and the more I ignored it, the stronger it got. You know, I actually cursed a couple of times. In fact, both times when I got up.
@@ -788,7 +788,7 @@ Well, look, I think the American Psychiatric Association says that one in four p
 Yes, and what do they term illness? You know, mental illness may be a state that's preferred. You know, in ancient scriptures, we often hear that out of the mouth of the fool. The fool is the one with the wisdom. So you know.
 
 [01:21:45] Art Bell:  
-Yeah, yeah. Well, I hadn't thought of it that way, but it may well be that the one in four are comforted by thinking of it that way.
+Yeah, yeah. Well, I haven't thought of it that way, but it may well be that the one in four are comforted by thinking of it that way.
 
 [01:21:56] Katia Romanoff:  
 Yeah.
@@ -1838,7 +1838,7 @@ Right, you might get it.
 You might get it. Well, let me ask you, ladies, this: when somebody like that lady calls up and says gives her a dream, and you say, "Well, it might mean this, or it might mean that, or it might mean something else," which is it? I mean, it might mean any of those things, and those are very different things. Would it take her coming in and lying down horizontally as you would in front of a psychiatrist and talking about lots of dreams before you really understood what it means? Is that why we get sort of a multiple? It could mean this, or it could mean that, from you.
 
 [02:22:20] Lauri Quinn Loewenberg:  
-Well, dreams are multi-layered like an onion, and the one thing that will stick out to her as we give her these options is what it means to her, whereas if someone else had that similar dream.
+Well, dreams are multi-layered like an onion, and the one thing that will stick out to her as we give her these options is what it means to her, whereas if someone else has that similar dream.
 
 [02:22:34] Art Bell:  
 In other words, you offer up three or four possibilities, and she'll jump when you hit the one that.

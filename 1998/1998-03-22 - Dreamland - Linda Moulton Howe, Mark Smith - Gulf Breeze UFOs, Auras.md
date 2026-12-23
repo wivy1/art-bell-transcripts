@@ -512,7 +512,7 @@ Okay.
 If you look at them, once you get used to seeing the energy field, you'll see a reddish ball, kind of almost like a flashing light, if you will, coming out in a half moon shape from the side of the hip, for instance, that has the problem. So, you know, you can see where there is illness in the body. If you've got a general kind of a systemic problem, the aura tends to take on a grayish or maybe a kind of a putrid greenish, grayish green color, and it will look depleted. I mean, you will look as if it's almost like the color of phlegm, it's gotten to the point where, when I teach this as I do around the world now, I've been in pretty much a lot of different places. The book's out, and they tell me, Llewellyn tells me, it's in twelve languages. They just shipped me my first copy in Indonesian, for instance.
 
 [00:47:33] Art Bell:  
-Well, I like your approach, which is scientific rather than guruish.
+Well, I liked your approach, which is scientific rather than guruish.
 
 [00:47:40] Mark Smith:  
 Right.

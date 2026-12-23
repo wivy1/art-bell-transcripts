@@ -683,7 +683,7 @@ Yeah. Yeah.
 I mean, there was a surprise and a joy at it having happened, but there was a letdown when I got back in the sense that, oh, I want to go back there again.
 
 [00:54:30] Albert Taylor:  
-Yeah, it's kind of like you know, Batman: The Ride out here. You stand in line for like you know thirty minutes, and the ride only lasts a minute. You really, it's an exciting thing, but man, it's over way too quick.
+Yeah, it's kind of like you know, Batman: The Ride out here. You stand in line for like you know thirty minutes, and the ride only lasts a minute. You really, it's an exciting thing, but then it's over way too quick.
 
 [00:54:43] Art Bell:  
 Now, are most out of body experiences fast?
@@ -767,7 +767,7 @@ Now let me ask you this, Art. Now a lot of people listen to you. I think you hav
 Oh yeah, bunch of people.
 
 [01:04:37] Albert Taylor:  
-Now, having had this experience and having heard all the fearful condemnations and things that people have said over the last two years, and knowing all this, would you want to experience it again?
+Now, having had this experience and having heard all the fearful condemnations and things that people said over the last two years, and knowing all this, would you want to experience it again?
 
 [01:04:49] Art Bell:  
 Oh yes.
@@ -3269,4 +3269,4 @@ I think it makes you appreciate it too. I know that eight-hour flight for you to
 Oh man, I smoked a cigarette. And listen, I'm smoking one now. Tell everybody good night.
 
 [03:17:28] Caller 45 (Phil):  
-Hey, thanks, Art. You've got a great show, and we're here in Central Illinois, WTAZ. Good night, everybody.
+Hey, thanks, Art. You got a great show, and we're here in Central Illinois, WTAZ. Good night, everybody.
