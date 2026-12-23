@@ -340,7 +340,7 @@ That happens too. And the research process that is used by Windbridge, for examp
 I mean, we're talking about two things here: one, being able to connect to a loved one on the other side, and two, verifying there is an another side.
 
 [00:38:05] Loyd Auerbach:  
-Well, and there is an element that one aspect that is very difficult for us to parse out, and that is that it you know if it's something for example, if something you knew-if you asked about Ramona and asked the question to the medium, and the medium gave you the answers, and you were immediately, well, that's correct. The fact that you knew the answers and you're sitting right there is a problem, because what if the medium is actually just picking it up from you? The medium might be fairly sincere and may actually believe.
+Well, and there is an element that one aspect that is very difficult for us to parse out, and that is that it you know if it's something for example, if something you knew-if you asked about Ramona and asked the questions of the medium, and the medium gave you the answers, and you were immediately, well, that's correct. The fact that you knew the answers and you're sitting right there is a problem, because what if the medium is actually just picking it up from you? The medium might be fairly sincere and may actually believe.
 
 [00:38:37] Art Bell:  
 Well, if that's the case, then you're proving that minds can be read.

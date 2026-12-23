@@ -2290,7 +2290,7 @@ By Red Sovine.
 No.
 
 [03:03:47] Caller 31 (Nate):  
-Okay. If you ever get a chance, take a listen to it. Pretty good. It's an interesting. Well, the story behind it was, I went over the road truck driver. I also trained students. One of my best friends was my student, and I was asleep in the back. And what I had, I have a CB radio in the truck, and I had a handheld CB radio that I would use to be able to sit outside and talk to him and help him back up.
+Okay. If you ever get a chance, take a listen to it. Pretty good. It's an interesting. Well, the story behind it was, I went over the road truck driver. I also trained students. One of my best friends was my student, and I was asleep in the back. And what I had, I have a CB radio in the truck, and I had a handheld CB radio that I would use to be able to stand outside and talk to him and help him back up.
 
 [03:04:10] Art Bell:  
 Right.

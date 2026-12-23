@@ -77,7 +77,7 @@ Oh yes, yes.
 That's incredible. I you know I never know who's just like you never know who's in the audience. I never know who's out there.
 
 [00:08:11] Crystal Gayle:  
-That's right. Well, we listen. Love it and it inspired that song.
+That's right. I listened. Love it and it inspired that song.
 
 [00:08:18] Art Bell:  
 Somehow I can imagine you all listening as you're on a bus or on something going from you know one gig to another.

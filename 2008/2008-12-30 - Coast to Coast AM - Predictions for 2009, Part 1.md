@@ -570,7 +570,7 @@ No, they'd go. Yeah,
 Yeah,
 
 [00:48:03] Art Bell:  
-Flying. Definitely go back up. All right, that might be the end of all. I mean, the only thing that it seems, no matter what the government has done with their stimulation of this and that, and their bailout of this and that, the fact that oil prices have just gone right back down again is the biggest stimulation of all. So, if what you just predicted should occur, it really would be more or less the end. I think, and it might not even have to be a nuke. It could just be, you know, a series of very serious terrorism in the fields there, and that might be all it would take. I that would be awful, sir. Awful lot. I appreciate your call. Thank you.
+Flying. Definitely go back up. All right, that might be the end of all. I mean, the only thing that it seems, no matter what the government has done with their stimulation of this and that, and their bailout of this and that, the fact that oil prices have just gone right back down again is the biggest stimulation of all. So, if what you just predicted should occur, it really would be more or less the end. I think, and it might not even have to be a nuke. It could just be, you know, a series of very serious terrorism in the fields there, and that might be all it would take. I that would be awful, sir. Awful. I appreciate your call. Thank you.
 
 [00:48:49] Caller 12 (Jason):  
 Thank you.

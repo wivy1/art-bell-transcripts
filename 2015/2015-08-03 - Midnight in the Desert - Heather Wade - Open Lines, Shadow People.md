@@ -2583,7 +2583,7 @@ How are you doing, Art?
 Very well.
 
 [02:31:44] Caller 30 (Dale):  
-Wow, this is awesome. I, the first time I remember talking to you, I would have been listening to you for a couple of years, and it was in 1994. And the story of the Trumbull, UFO, Trumbull, Ohio UFO, came on,
+Wow, this is awesome. I, the first time I remember talking to you, I had been listening to you for a couple of years, and it was in 1994. And the story of the Trumbull, UFO, Trumbull, Ohio UFO, came on,
 
 [02:31:59] Art Bell:  
 Sure, sure,

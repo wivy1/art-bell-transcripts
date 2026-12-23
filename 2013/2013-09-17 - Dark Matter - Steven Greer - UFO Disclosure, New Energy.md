@@ -811,7 +811,7 @@ All right, that's Dr. Steven Greer. Really, a point and click kind of guest, huh
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:37:59] Art Bell:  
-All right, everybody, there it is. Lines are open. We're going to go to unscreened open line calls. Doctor Greer was an amazing guest. I have never heard anybody able to talk the way he talks without interruption. I have this feeling that when I finally did say something and he was able to, he went and grabbed a breath or something. It was amazing. How can anybody do that? Anyway, here we go. Open lines coming up.
+All right, everybody, there it is. Lines are open. We're going to go to unscreened open line calls. Doctor Greer was an amazing guest. I have never heard anybody able to talk the way he talked without interruption, I have this feeling that when I finally did say something and he was able to, he went and grabbed a breath or something. It was amazing. How can anybody do that? Anyway, here we go. Open lines coming up.
 
 [02:38:32] Art Bell:  
 Dark Matter, you're on the air.

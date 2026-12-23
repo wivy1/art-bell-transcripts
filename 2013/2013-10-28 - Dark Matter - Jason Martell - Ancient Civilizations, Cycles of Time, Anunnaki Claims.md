@@ -1302,7 +1302,7 @@ All right.
 Does that help you?
 
 [02:44:28] Caller 10 (Benjamin):  
-I mean, I guess I've been kind of curious to know how the Egyptian pyramids are up there, also.
+I mean, I guess I've been kind of curious to know how the Egyptian pyramids were put there, also.
 
 [02:44:35] Art Bell:  
 Yeah, so are we. Thank you very much. Your best guess, Jason, about how the pyramids got there?
