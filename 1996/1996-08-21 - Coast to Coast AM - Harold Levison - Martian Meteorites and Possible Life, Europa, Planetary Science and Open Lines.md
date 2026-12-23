@@ -1087,7 +1087,7 @@ Albuquerque, New Mexico.
 All right.
 
 [01:39:42] Caller 3 (Jason):  
-My name is Jason, and I'm concerned. I actually had a question. First of all, can compression of very thick landmasses cause heating of the core?
+My name is Jason, and I was concerned, or I actually had a question. First of all, can compression of very thick landmasses cause heating of the core?
 
 [01:39:54] Art Bell:  
 Good question.
