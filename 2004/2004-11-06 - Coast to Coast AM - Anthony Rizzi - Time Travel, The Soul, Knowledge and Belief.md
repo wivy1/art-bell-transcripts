@@ -353,7 +353,7 @@ So anyway, what's up there?
 Talking the two of the ghost stories. Actual one and the second one proven.
 
 [00:41:14] Art Bell:  
-Well, sir, we- I'm not taking ghost stories at the moment. We did that last week, non-stop, and so we sort of reserve that away for, well, special occasions, Ghost to Ghost, that kind of thing. Wildcard line, you're on the air. Hello.
+Well, sir, we- I'm not taking ghost stories at the moment. We did that last week, non-stop, and so we sort of reserved that away for, well, special occasions, Ghost to Ghost, that kind of thing. Wildcard line, you're on the air. Hello.
 
 [00:41:30] Caller 7 (Bruce):  
 Yes, hi. This is Bruce. We just got cut off.
@@ -1967,7 +1967,7 @@ Thank you.
 I have two quick questions. The first deals with non-local activity and entangled particles. I'm a little bit confused as to some of the things you said. It's my understanding that non-local activity has been proven in the sense that even back in the '80s, like with the Alain Aspect experiments, where twin particles or twin photons were created, shot out a few meters of pipe. Polarizer would alter one, and the other one would be measured, and the other one would be observed to be altered immediately at the same time. And in a sense, more recently with quantum computing, just a rudimentary read of, you know, New Scientist talks about how they've actually trapped entangled particles, and manipulation of one particle affects the other. So my first question is, are you suggesting that this is a too literal of an interpretation of something that's more mathematical?
 
 [02:42:38] Anthony Rizzi:  
-Yeah, that's exactly right. I mean, what happens is that you know in the popular descriptions of the thing, the thing is reduced to what something might appear as if something in front of you might all of a sudden appear different. As if I picked up this book and slammed down the book, the book in your wherever you're standing would do the same thing. It's not that direct of an observation. It involves a mathematical interpolation. So in other words, they're not sitting there looking at the particle and they hit the particle and the other particle instantaneously moves. It involves a series of deductions based on the mathematics.
+Yeah, that's exactly right. I mean, what happens is that you know in the popular descriptions of the thing, the thing is reduced to what something might appear as if something in front of you might all of a sudden appear different. As if, if I picked up this book and slammed down the book, the book in your wherever you're standing would do the same thing. It's not that direct of an observation. It involves a mathematical interpolation. So in other words, they're not sitting there looking at the particle and they hit the particle and the other particle instantaneously moves. It involves a series of deductions based on the mathematics.
 
 [02:43:12] Caller 18:  
 Okay.
