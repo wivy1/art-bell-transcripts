@@ -1915,7 +1915,7 @@ This is Karen from Sacramento.
 Karen, you're going to have to yell at us. You're not too loud. Go ahead.
 
 [02:42:53] Caller 13 (Karen):  
-I'm sorry. Is that better?
+I'm sorry. That better?
 
 [02:42:55] Art Bell:  
 Better.
