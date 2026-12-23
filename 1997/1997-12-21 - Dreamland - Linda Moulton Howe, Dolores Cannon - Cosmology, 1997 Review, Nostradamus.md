@@ -914,10 +914,10 @@ I think that it could be boiled down to when you say it, you begin to make it so
 Well, I think that's probably true of anything, because everything has to be preceded by thought. Everything that is ever created in the world must start first with thought, with the dream, to become a reality.
 
 [01:14:59] Art Bell:  
-There you are. Good answer. All right, here we go. First time caller line. You are on the air with Dolores Cannon. Hi.
+There you are. Good answer. All right, here we go. First time caller line. You are on the air with Dolores Cannon.
 
 [01:15:05] Caller 1:  
-Hello, Mr. Bell. Hello, Miss Cannon.
+Hi. Hello, Mr. Bell. Hello, Miss Cannon.
 
 [01:15:07] Art Bell:  
 Where? Where are you, sir?
@@ -1403,10 +1403,10 @@ There is a messiah complex, but then on the other hand, one of these days, one o
 Who's to say?
 
 [01:42:17] Art Bell:  
-Yeah, who's to say? Exactly. West of the Rockies. You're on the air with Dolores Cannon. Hello.
+Yeah, who's to say? Exactly. West of the Rockies. You're on the air with Dolores Cannon.
 
 [01:42:21] Caller 8 (Suleiman):  
-Hi, Art, this evening, and Dolores. Merry Christmas and blessings to both of you.
+Hello. Hi, Art, this evening, and Dolores. Merry Christmas and blessings to both of you.
 
 [01:42:27] Art Bell:  
 Thank you.

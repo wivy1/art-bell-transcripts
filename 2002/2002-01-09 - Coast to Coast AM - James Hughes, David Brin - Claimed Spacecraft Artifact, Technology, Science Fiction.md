@@ -1947,8 +1947,12 @@ Well, no, no author is completely soured on Hollywood. They can always sweeten a
 Sure.
 
 [01:56:43] David Brin:  
-You want it to be exactly what you were trying to say. Of course.
+You want it to be exactly what you were trying to say.
 
+[01:56:46] Art Bell:  
+Of course.
+
+[01:56:46] David Brin:  
 You want it to be a huge success as a movie. You want it to be make a lot of money, and you want to be treated well by the people, the those Hollywood people. I got one out of five.
 
 [01:56:57] Art Bell:  
@@ -2455,7 +2459,7 @@ I know Richard.
 There you are. Time travel, indeed. Yes, they are not carrying it live yet, sir. So I I don't know what to tell you. It's just not happened yet.
 
 [02:33:50] Caller 6:  
-Okay. Ah, apologize. The reason I called mainly is just a just a thank you for such a quality program. For I drive a truck for a living, and I I work the night shift mostly.
+Okay. Ah, apologize. The reason I called mainly is just to, just to thank you for such a quality program. For I drive a truck for a living, and I I work the night shift mostly.
 
 [02:34:01] Art Bell:  
 Okay.
