@@ -4,7 +4,7 @@
 **Guest:** Gordon Cooper  
 **Topics:** NASA Career, UFOs  
 
-[00:00:25] Ross Mitchell:  
+[00:00:25] Ross Mitchell (recording):  
 To reach Art Bell on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. That's 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:00:43] Art Bell:  

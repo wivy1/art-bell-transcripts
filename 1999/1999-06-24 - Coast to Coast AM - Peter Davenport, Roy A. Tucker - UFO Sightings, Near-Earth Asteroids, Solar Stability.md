@@ -284,7 +284,7 @@ Having us on your show.
 [00:18:39] Art Bell:  
 All right. Take care. And when we come back, we have Mr. Owen Mitchell, who will kind of pick up the thread of what you just heard. My guest is Peter Davenport. He deals, as do I, in these kind of strange, inexplicable things. You tell me what happened to mother and son in Idaho. We'll be right back.
 
-[00:19:53] Ross Mitchell:  
+[00:19:53] Ross Mitchell (recording):  
 To reach Art Bell on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. That's 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:20:11] Art Bell:  

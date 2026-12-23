@@ -1369,7 +1369,7 @@ And some people have literally thought, and I've taken polls on this during my s
 [02:13:28] Art Bell:  
 Well, I understand that prayer is most effective when your mind is quiet. So it just may be a place you go where it's quiet. Betty, hold on. We're at a break here, so we'll pick this up on the other side. How about the rest of you? The power of prayer, answered by God, or simply inserted into the collective, the collective unconscious? We'll be back.
 
-[02:14:40] Ross Mitchell:  
+[02:14:40] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wildcard Line at 1-775-727-1295. That's 1-775-727-1295. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:14:57] Art Bell:  
