@@ -1701,7 +1701,7 @@ Frederick W. Gause, close enough.
 Hi, okay, Mr. Gause. Listen, hey Art, you know I haven't been listening tonight, so I don't know what this guy's about. You run it down for me real quick.
 
 [01:52:32] Art Bell:  
-No, we can't, sir. It's all about money. You called in the blind. We just can't take the time to update you. We've got about 11 minutes to go or less. West of the Rockies, you're on the air with Andrew Gause. Hi.
+No, we can't, sir. It's all about money. You called in the blind. We just can't take the time to update you. We got about 11 minutes to go or less. West of the Rockies, you're on the air with Andrew Gause. Hi.
 
 [01:52:43] Caller 19 (Barb):  
 Hi, Art. This is Barb in Bellevue.

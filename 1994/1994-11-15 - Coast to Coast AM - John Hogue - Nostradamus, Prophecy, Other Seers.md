@@ -1311,7 +1311,7 @@ John, are you there?
 Yep.
 
 [03:05:20] Art Bell:  
-Good. You're really up for one more hour, huh?
+Good. You really up for one more hour, huh?
 
 [03:05:22] John Hogue:  
 Oh yes. Your prophecy will be fulfilled.
