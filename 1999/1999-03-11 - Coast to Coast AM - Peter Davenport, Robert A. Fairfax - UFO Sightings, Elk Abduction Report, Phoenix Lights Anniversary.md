@@ -793,7 +793,7 @@ Ten thousand people, maybe more. Good morning, everybody. I'm Art Bell, and reme
 Why don't you take that, Bob?
 
 [01:01:48] Robert A. Fairfax:  
-Well, we got an estimate of about 350 to 400 yards.
+Well, we've got an estimate of about 350 to 400 yards.
 
 [01:01:53] Art Bell:  
 Okay.
@@ -1201,7 +1201,7 @@ No, that's right.
 It gets interesting towards the end. Here we go. It's actually in La Mirada, which I think is about 15 miles east of Los Angeles. All right. This is Sunday, the seventh of March, just four days ago. Here we go.
 
 [01:26:15] Unknown Speaker 5 (recording):  
-On the seventh of March at 5:20 in the morning, in suburban Los Angeles, my husband was leaving. He's a police motor officer to go to work. Under heavy cloud cover, he was standing in the driveway. He called me up to see. We were wondering if it was going to rain. Under the clouds was a large, yellow, round-shaped something. At first we thought it might be a planet. Realized it was under the cloud cover. We then got the binoculars, came out. As I came out, he said, "Look, a smaller portion pulled away or broke off, and at a measured pace took off in a southeasterly direction and disappeared into the clouds." After that disappeared, the larger and by this time I was looking through the binoculars. It was not a solid yellow or light as it would be with a star or a planet. Light and dark, light and dark, light and dark, and it then took off at also a measured pace and went in a northeasterly direction. We thought it might be something going to Edwards Air Force Base. There has been nothing in any of the papers or on TV. Frequently things like that are called into TV stations and they mention it on air.
+On the seventh of March at 5:20 in the morning, in suburban Los Angeles, my husband was leaving. He's a police motor officer to go to work. Under heavy cloud cover, he was standing in the driveway. He called me up to see if we were wondering if it was going to rain. Under the clouds was a large, yellow, round-shaped something. At first we thought it might be a planet. Realized it was under the cloud cover. We then got the binoculars, came out. As I came out, he said, "Look, a smaller portion pulled away or broke off, and at a measured pace took off in a southeasterly direction and disappeared into the clouds." After that disappeared, the larger and by this time I was looking through the binoculars. It was not a solid yellow or light as it would be with a star or a planet. Light and dark, light and dark, light and dark, and it then took off at also a measured pace and went in a northeasterly direction. We thought it might be something going to Edwards Air Force Base. There has been nothing in any of the papers or on TV. Frequently things like that are called into TV stations and they mention it on air.
 
 [01:27:33] Peter Davenport (recording):  
 Yeah. Yeah.
@@ -1824,7 +1824,7 @@ Yeah, I know, but they're kind of a right-wing nut type publication.
 Well, I happen to think that they've been telling the truth a lot more than the left-wing nuts out there, like Communist News Network and the others. They do show the executive orders in that publication, which are on the government's Federal Register, right in the `WhiteHouse.gov` website, and they've been incrementally moving toward FEMA as the secret government for quite some time now. But I, who's been telling us the truth?
 
 [02:14:07] Art Bell:  
-I honestly believe that both are equal misrepresentations. Both. In other words, I have never given what I read in the Spotlight much credence. Now that doesn't mean that occasionally the Spotlight doesn't get something right. But then your obvious bias was shown when you called it the Communist News Network. It's CNN, and I don't think of CNN as a Communist News Network. I think of CNN, for the most part, as one of the better news outlets in the country. Maybe not as good as I considered them to be at the beginning when they first began broadcasting, but still really excellent. So I don't think CNN is Communist, and I don't think that the Spotlight is particularly a publication that I would gravitate to. I don't think either one of those things is true, personally. East of the Rockies, you're on the air. Hi.
+I honestly believe that both are equal misrepresentations. Both. In other words, I have never given what I read in the Spotlight much credence. Now that doesn't mean that occasionally the Spotlight doesn't get something right. But then your obvious bias was shown when you call it the Communist News Network. It's CNN, and I don't think of CNN as a Communist News Network. I think of CNN, for the most part, as one of the better news outlets in the country. Maybe not as good as I considered them to be at the beginning when they first began broadcasting, but still really excellent. So I don't think CNN is Communist, and I don't think that the Spotlight is particularly a publication that I would gravitate to. I don't think either one of those things is true, personally. East of the Rockies, you're on the air. Hi.
 
 [02:15:08] Caller 9 (Marty):  
 Hello. This Art?
@@ -1845,7 +1845,7 @@ Yeah, okay, it is, though.
 All right.
 
 [02:15:21] Caller 9 (Marty):  
-What I was wanting to ask it is, them Majestic 12 files.
+Well, I was wanting to ask you, is them Majestic 12 files.
 
 [02:15:26] Art Bell:  
 Yes.
@@ -2175,7 +2175,7 @@ Yeah, it's off.
 Good.
 
 [02:29:14] Caller 14 (Dan):  
-And I was calling in regards what you said about the beginning of the show with the children.
+And I was calling in regards to what you said about the beginning of the show with the children.
 
 [02:29:20] Art Bell:  
 Yes.
@@ -2211,7 +2211,7 @@ Yeah, because we you know me and my mother believe that you know we've been with
 And you didn't die.
 
 [02:31:34] Caller 14 (Dan):  
-No, I didn't. And you know, she had a past life regression done, and the child that she had before was me. Died like at I think it was like eight years old, or you know, somewhere around there. But after I was eight, you know, kind of lost the fear of it. So and then finally, a couple weeks ago, she had that done, and she put you know, put it together that it was me before. And
+No, I didn't. And you know, she had a past life regression done, and the child that she had before was me. Died like at I think it was like eight years old, or you know, somewhere around there. But after I was eight, she, you know, kind of lost the fear of it. So and then finally, a couple weeks ago, she had that done, and she put you know, put it together that it was me before. And
 
 [02:32:00] Art Bell:  
 Well, at least there's some. I appreciate it, sir. There's some progression. In other words, this time you didn't die, if what you're saying is true. I'm going to focus on this, taking it with you for a while. How do you suppose the world, if you know, if you died, and when you died, a whole bunch of stuff disappeared, like your car, and your wallet, and your bankbook, and all your stuff, your TV and your stereo, all your stuff just disappeared. You know, when you drew your last breath, and your eyes glazed over and pupils dilated, and you, as Rush would say, assumed room temperature. If your stuff were to disappear at the same time, that really would change the world, wouldn't it? East of the Rockies, you're on the air. Hi.
