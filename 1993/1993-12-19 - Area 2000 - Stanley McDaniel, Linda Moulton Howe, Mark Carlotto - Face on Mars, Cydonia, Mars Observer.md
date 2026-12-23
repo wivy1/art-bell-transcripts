@@ -354,7 +354,7 @@ Ooh.
 There's no indication that, for example, the material piled up on the side of it where the crater would have impacted, and then there would be what they call an impact shadow behind the object. And so that's a very interesting object. But yes, there are quite a few. Most of those are outlined in Mark Carlotto's book called Martian Enigmas.
 
 [00:38:03] Art Bell:  
-Well, it probably calls for conjecture, but I'm interested. Would you think which of these two possibilities would you think more likely? An ancient civilization, some sort that was thrived at one point apparently on Mars did it, or that somebody from someplace else did it as to leave some sort of message or I'm fumbling here, but I think you understand.
+Well, it probably calls for conjecture, but I'm interested. Would you think which of these two probabilities would you think more likely? An ancient civilization, some sort that was thrived at one point apparently on Mars did it, or that somebody from someplace else did it as to leave some sort of message or I'm fumbling here, but I think you understand.
 
 [00:38:29] Stanley McDaniel:  
 Oh, Art, you just outlined the two major theories on the subject.
@@ -536,7 +536,7 @@ What about the social impact? And I love to ask this of my guests. But if someho
 Well, it's the business of science to put forward the truth, and that information would impact many scientific theories about the nature of the universe, including physics and planetary science. And so, it would be a scientific sin, if I may put it, to withhold such information. We're committed.
 
 [01:00:29] Art Bell:  
-So you wouldn't give it a really moment's thought.
+So you wouldn't give it really a moment's thought?
 
 [01:00:31] Stanley McDaniel:  
 I don't think so. I'll tell you what. There may be some negative effects, and the government could be worried that the power structure would be altered or something.
@@ -641,7 +641,7 @@ And as a result, scientists in the United States are not generally privy to, in 
 This is so frustrating. Is there, do you find any handle in NASA at all? Are there any people in NASA at all that reach out, or is the attitude fairly similar?
 
 [01:11:35] Stanley McDaniel:  
-I don't know. There's a lot of, there's some 24,000 employees in NASA. I think I have no way of knowing. I hope that some of them will see my report and will think carefully about it. But the people I have talked to or seen statements from seem to me to be impervious. So I don't think anything's going to jolt them except a rather large-scale scientific or public movement.
+I don't know. There's a lot of them. There's some 24,000 employees in NASA. I think I have no way of knowing. I hope that some of them will see my report and will think carefully about it. But the people I have talked to or seen statements from seem to me to be impervious. So I don't think anything's going to jolt them except a rather large-scale scientific or public movement.
 
 [01:12:05] Art Bell:  
 Is there anything, if you could make a wish that the public would get behind something? What would you say to the public, since you're speaking to them at the moment?
