@@ -277,7 +277,7 @@ Okay. In the summer months, another factor started to come into play. And this i
 Sure.
 
 [00:25:49] Caller 2 (Greg):  
-I was reluctant to discuss this, and the only reason I am discussing it right now is after we'd moved out, and we're living where we're living now. I asked my wife if she, you know, I didn't want her to think I was nuts, so I asked her, and she looked at me and said, "Yes, I had too," and that this is the next part of the story. At night in my wife and I's bedroom, which of course was my deceased mother-in-law's, at times my vision in the dark, I would lay awake at times, and it would start to blur. Eerie, if not demonic, type faces would appear in the dark room. They would come. It was very sharp to me, and they would fade out slowly.
+I was reluctant to discuss this, and the only reason I am discussing it right now is after we'd moved out, and we're living where we're living now. I asked my wife if she, you know, I didn't want her to think I was nuts, so I asked her, and she looked at me and said, "Yes, I had to," and that this is the next part of the story. At night in my wife and I's bedroom, which of course was my deceased mother-in-law's, at times my vision in the dark, I would lay awake at times, and it would start to blur. Eerie, if not demonic, type faces would appear in the dark room. They would come. It was very sharp to me, and they would fade out slowly.
 
 [00:26:44] Art Bell:  
 That would be enough for me.
@@ -1180,13 +1180,13 @@ Yeah, basically the new blood and the crusty old guy. And we were driving down o
 And he was gone that fast?
 
 [01:21:55] Caller 11 (Steve):  
-He was gone that fast. And we got out of the car and we checked up and down the street. And there was no blood trails. There was absolutely nothing that ever indicated he was there. And we got back in the car and we sat there quietly for a moment. And we looked at each other and we asked each other again. We said, "Hey, you know, did you see this guy?" I mean, he had to been there, right? And we both confirmed that we both saw him, and we pretty much decided not to tell anybody after that. But yeah, yeah, I was pretty convinced that that's what we saw. We were thinking maybe it was a recent murder victim or something that may have again been restless or something.
+He was gone that fast. And we got out of the car and we checked up and down the street. And there was no blood trails. There was absolutely nothing that ever indicated he was there. And we got back in the car and we sat there quietly for a moment. And we looked at each other and we asked each other again. We said, "Hey, you know, did you see this guy?" I mean, he had to have been there, right? And we both confirmed that we both saw him, and we pretty much decided not to tell anybody after that. But yeah, yeah, I was pretty convinced that that's what we saw. We were thinking maybe it was a recent murder victim or something that may have again been restless or something.
 
 [01:22:31] Art Bell:  
 And did you write a report up?
 
 [01:22:34] Caller 11 (Steve):  
-Oh no, no, no, no. We just you know we just talked about with each other, and yeah, I don't think we let it go out of the car at that time. It was just from that point on, it really was something that I've thought about occasionally, and convinced me that certainly there's something out there that we're just unaware of.
+Oh no, no, no, no. We just you know we just talked about it with each other, and yeah, I don't think we let it go out of the car at that time. It was just from that point on, it really was something that I've thought about occasionally, and convinced me that certainly there's something out there that we're just unaware of.
 
 [01:22:56] Art Bell:  
 Boy, do I appreciate the story, Steve.
@@ -1579,7 +1579,7 @@ I am in beautiful downtown Monticello, Minnesota.
 Yes, sir.
 
 [01:44:06] Caller 15:  
-Just north of the Twin Cities, and listening to you on KSTP AM 1500.
+Just north of the Twin Cities, I'm listening to you on KSTP AM 1500.
 
 [01:44:11] Art Bell:  
 I suspect KSTP goes all the way to the North Pole.
@@ -2335,7 +2335,7 @@ Nobody was around me. I was behind the curtain by myself.
 No, I know you were hearing this. Who do you think it was?
 
 [02:29:17] Caller 22 (Heidi):  
-Well, I have heard stories, but they've been just stories. You know, I thought they were stories of a girl, a long time ago, like when the school just opened, performing a play, and she, I don't know if she died, in the theater or she died, but she really liked the theater itself, so she might have kept that as a home or something, and I think it might have been her, you know, telling me that I was going to do all right.
+Well, I have heard stories, but they've been just stories. You know, I thought they were just stories of a girl, a long time ago, like when the school just opened, performing a play, and she, I don't know if she died, in the theater or she died, but she really liked the theater itself, so she might have kept that as a home or something, and I think it might have been her, you know, telling me that I was going to do all right.
 
 [02:29:45] Art Bell:  
 Right, you know, I don't want to believe that somebody like that would remain, even in a theater, even in a place they loved, eternally. I mean, Heidi, doesn't that seem to you like a hell, sort of?
