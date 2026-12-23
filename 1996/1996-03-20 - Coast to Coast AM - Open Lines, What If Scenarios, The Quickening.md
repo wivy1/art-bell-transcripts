@@ -3288,7 +3288,7 @@ My wife thinks I'm slightly deranged, but what else is new?
 My wife knows I am. So.
 
 [03:10:54] Caller 46:  
-In fact, the other night, I on Friday night listening to Richard Hoagland, they had began my morning on Friday at three thirty, and I ended it at two Saturday morning because I couldn't go to sleep listening to that. So, I'm very honored, and I'm just really taken with your show. I want to say I'm your biggest newfound fan up in the Seattle area. Actually, calling from a place called Mukilteo.
+In fact, the other night, I on Friday night listening to Richard Hoagland, I had began my morning on Friday at three thirty, and I ended it at two Saturday morning because I couldn't go to sleep listening to that. So, I'm very honored, and I'm just really taken with your show. I want to say I'm your biggest newfound fan up in the Seattle area. Actually, calling from a place called Mukilteo.
 
 [03:11:17] Art Bell:  
 Wow, I've never heard from that place.
