@@ -1005,7 +1005,7 @@ Welcome, Kerry.
 Yeah, this comes from a feeling that I've had probably since I was about 14 years old.
 
 [00:57:48] Art Bell:  
-That's kind of thing we're looking for. But how do you suddenly pin it down to the year 2005?
+That's the kind of thing we're looking for. But how do you suddenly pin it down to the year 2005?
 
 [00:57:53] Caller 14 (Kerry):  
 Well, I figure it's time. Well, first of all, the visitors or the aliens that come to this earth, they're actually this is what I've always believed. They're actually us from the future. We messed it up royally, probably in the year like 3000 or so, and they're coming back to get what they need from us now to fix what they've done.
@@ -1532,7 +1532,7 @@ Yes, hi, Art. This is Bernard.
 Yes, Bernard.
 
 [01:23:34] Caller 22 (Bernard):  
-Yes, I like to make a prediction.
+Yes, I'd like to make a prediction.
 
 [01:23:36] Art Bell:  
 Number 78 is what it shall be.
