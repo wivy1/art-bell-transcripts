@@ -1996,4 +1996,4 @@ Okay, buddy. Thanks for being here.
 Thank you.
 
 [02:53:58] Art Bell:  
-Take care. As I said, a fantastic and cautionary tale, indeed. What a weekend from the high desert. I'm Art Bell. This is Crystal Gayle. The words were for me. Good night.
+Take care. As I said, a fantastic and cautionary tale, indeed. What a weekend. From the high desert, I'm Art Bell. This is Crystal Gayle. The words were for me. Good night.
