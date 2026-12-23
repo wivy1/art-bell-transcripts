@@ -1349,7 +1349,7 @@ I understand. All right. So in the South, you go on up into Georgia and some of 
 I don't think it would go over well. I mean, you know, I'm I love living in the South. There's great people here, but part of the culture here is that they are very religious, and I don't think it would be received well if it was if that was revealed. And I think there, I don't think most places in the world it would be received very well. I mean, how would Vatican City take that?
 
 [02:58:01] Art Bell:  
-Well, there you go. It's not just the South either. I don't mean to just suggest it's the South. It's the whole Christian culture. Listen, hold tight, everybody, and we'll be right back from the high desert and the great American Southwest. This is Dark Matter raging in the night.
+Well, there you go. It's not just the South either. I don't mean to just suggest it's the South. It's the whole Christian culture. Listen, hold tight, everybody, and we'll be right back. From the high desert and the great American Southwest, this is Dark Matter raging in the night.
 
 [02:59:14] Ross Mitchell (recording):  
 Let your thoughts take a quantum leap straight to the input sensor of Dark Matter's conscious minds by dialing 855-REAL-UFO. That's 855-732-5836.
