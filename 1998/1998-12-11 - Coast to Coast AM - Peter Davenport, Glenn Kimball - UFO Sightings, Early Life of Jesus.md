@@ -1715,7 +1715,7 @@ Hey, I just wanted to thank Doctor Kimball and commend him for coming on the rad
 Thank you.
 
 [03:13:11] Caller 7:  
-But Art, as we all know, not everybody agrees with everybody. And I just, as a Christian, as a Baptist Christian, and I know that - from Alaska, so I'm sure you know of Jerry Prevo.
+But Art, as we all know, not everybody agrees with everybody. And I just, as a Christian, as a Baptist Christian, and I know that he's from Alaska, so I'm sure you know of Jerry Prevo.
 
 [03:13:24] Art Bell:  
 Yes.
