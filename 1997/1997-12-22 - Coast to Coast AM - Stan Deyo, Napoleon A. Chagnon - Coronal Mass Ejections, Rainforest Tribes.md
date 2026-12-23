@@ -518,7 +518,7 @@ Yeah. I wanted to set the record straight on it. One of the things that he was s
 Go right ahead and set it straight, sir.
 
 [00:40:20] Caller 9 (Arun):  
-Okay. First of all, I think with a lot of the topics that you have on there, it's a play on people's intelligence that people actually think that with like the topics of extraterrestrials, for instance, it's a play on anyone's intelligence. If you think that an extraterrestrial ship, like a saucer, it would be, you know, like the ships that's depicted that we see in the sightings and things of that nature. If a race of beings were coming intergalactically, it wouldn't be necessary for a ship to be in a saucer shape, which is aerodynamic. So obviously, I believe that 85% of these crafts that we're seeing have to be building here because a craft.
+Okay. First of all, I think with a lot of the topics that you have on there, it's a play on people's intelligence if people actually think that, like the topics of extraterrestrials, for instance, it's a play on anyone's intelligence. If you think that an extraterrestrial ship, like a saucer, it would be, you know, like the ships that's depicted that we see in the sightings and things of that nature. If a race of beings were coming intergalactically, it wouldn't be necessary for a ship to be in a saucer shape, which is aerodynamic. So obviously, I believe that 85% of these crafts that we're seeing have to be building here because a craft.
 
 [00:41:00] Art Bell:  
 All right, what about the other 15%?
