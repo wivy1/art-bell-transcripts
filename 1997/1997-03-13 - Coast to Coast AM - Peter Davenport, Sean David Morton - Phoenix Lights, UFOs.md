@@ -744,10 +744,10 @@ Cautionary word: There is news breaking at this hour that our president, Preside
 Actually, Randy was originally how we we met Adrain down in Miami.
 
 [01:27:00] Art Bell:  
-He introduced you. He
+He introduced you.
 
 [01:27:01] Sean David Morton:  
-Was the original contact. Yeah.
+He was the original contact. Yeah.
 
 [01:27:04] Art Bell:  
 I see. And then you've got a couple that I have not seen before, and so they're the same

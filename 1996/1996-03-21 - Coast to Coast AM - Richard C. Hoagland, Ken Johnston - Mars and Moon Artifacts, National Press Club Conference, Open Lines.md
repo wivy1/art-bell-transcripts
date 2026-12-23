@@ -76,10 +76,10 @@ Other. That's right. I don't know if anybody taped it. I didn't, but I got a lot
 See, I have not talked to Brian Lamb directly, and I would love to because I don't understand the logic. If you if you think we're silly and we're out to lunch, fine, ignore us. If you don't think we're silly and you think there's something interesting, why not put us on the air? But if you think we're silly and you still show up and you put it on tape so that there's a record of it, but you're not going to use it, that's kind of a waste of time and effort and money, isn't it?
 
 [00:07:57] Art Bell:  
-Well, I have to but wonder at a program that ran instead of what would have been you live. Something about FDR's name used in ideological arguments or some obscure something. Yeah, something like that. Anyway, you have. I
+Well, I have to but wonder at a program that ran instead of what would have been you live. Something about FDR's name used in ideological arguments or some obscure something. Yeah, something like that. Anyway, you have.
 
 [00:08:11] Richard C. Hoagland:  
-Can hear someone chuckling in the background.
+I can hear someone chuckling in the background.
 
 [00:08:13] Art Bell:  
 Well, it's true. Ken Johnston is probably the chuckler, and he's on the line with us. And Ken, you were NASA's data and photo documentation supervisor. Is that correct?
@@ -457,10 +457,10 @@ We had Australian television. We had German television. I did interviews. We wer
 Well, they were fair.
 
 [00:41:16] Art Bell:  
-Oh, they were fair. I'm glad to hear it. Well, maybe this will be enough of a spark to ignite yet more massive coverage. Ken, what's your attitude about that? Do you think NASA will begin looking hard at this now? I
+Oh, they were fair. I'm glad to hear it. Well, maybe this will be enough of a spark to ignite yet more massive coverage. Ken, what's your attitude about that? Do you think NASA will begin looking hard at this now?
 
 [00:41:31] Ken Johnston:  
-Really hope they will. I will say this though: the coverage that Fox gave, the one person that was the rebuttal, a young man wasn't even born when these pictures were taken, and he's telling me that they were all wet. I would hope they take it seriously and and come out and do the analysis. We we recorded all the steps that they've done to look at these items and look at these artifacts, and they all they have to do is just repeat the steps and answer the question: Is there something there or not?
+I really hope they will. I will say this though: the coverage that Fox gave, the one person that was the rebuttal, a young man wasn't even born when these pictures were taken, and he's telling me that they were all wet. I would hope they take it seriously and and come out and do the analysis. We we recorded all the steps that they've done to look at these items and look at these artifacts, and they all they have to do is just repeat the steps and answer the question: Is there something there or not?
 
 [00:41:56] Art Bell:  
 All right, gentlemen. I'll give you an option. I know you're both dog tired, and I I'm sure you feel the way I did after my book signing, kind of worn to a frazzle. We could either continue or we can let it go here.

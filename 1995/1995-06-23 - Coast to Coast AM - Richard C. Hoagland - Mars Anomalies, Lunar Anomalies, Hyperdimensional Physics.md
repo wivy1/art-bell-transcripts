@@ -43,10 +43,10 @@ Right.
 I did not go to Ohio State, but I wanted to get that in. But more important, it was the home, Art, of the first private SETI project, the search for extraterrestrial intelligence. There's a radio astronomer there who's been running basically in a cow pasture now turning into a golf course, a radio antenna listening out up into the dark for radio signals from somebody who might be out there, and he's been doing it very quietly with a small amount of funds for almost thirty years. So it was fitting that last year we made our first presentation on our expanding investigation of the moon and possible artifacts there at Ohio State.
 
 [00:04:51] Art Bell:  
-Well, I should say so, and my recollection is the greeting was great. I
+Well, I should say so, and my recollection is the greeting was great.
 
 [00:04:57] Richard C. Hoagland:  
-Think so. I think that is a fair assessment. You're referring, of course, to the videotape which we we made of the event and which we have made available to anybody who calls in an 800 number we have.
+I think so. I think that is a fair assessment. You're referring, of course, to the videotape which we we made of the event and which we have made available to anybody who calls in an 800 number we have.
 
 [00:05:06] Art Bell:  
 That's right. Let's, I guess, go all the way back if we can to Mars, and we'll try and encapsulate so we can come forward fairly quickly, but there are a lot of people out there, and all these radio stations we have now, and they've not heard one word you've ever said about Mars.
