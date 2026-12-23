@@ -1611,7 +1611,7 @@ It's Michael.
 Ah, yes, Michael.
 
 [02:46:38] Caller 15 (Michael):  
-Oh, okay. You are a hard person to get hold of.
+Oh, okay. You are a hard person to get a hold of.
 
 [02:46:42] Art Bell:  
 Yes.
@@ -1725,7 +1725,7 @@ Well, it was a pleasure to be here and to talk to your audience, and I hope that
 Thank you, my friend.
 
 [02:54:07] James Howard Kunstler:  
-I wish you good luck in the long emergency.
+And I wish you good luck in the long emergency.
 
 [02:54:09] Art Bell:  
 Thank you. I'll need it based on where I am. Take care.
