@@ -289,7 +289,7 @@ No, not particularly, and not in good deeds or good ways. I believe that. I mean
 Yes.
 
 [00:32:59] Caller 2 (Mike):  
-I there is a lot of things that, but that's what I'm talking about. I'm talking about mysterious ways that God can work through.
+You know, there's a lot of things that, but that's what I'm talking about. I'm talking about mysterious ways that God can work through.
 
 [00:33:08] Art Bell:  
 But that is, you know, on the other side of the coin. That's always the answer you get when it's inexplicable and
@@ -938,7 +938,7 @@ From coast to coast and worldwide on the internet, this is Coast to Coast AM wit
 [01:05:49] Art Bell:  
 Isn't it a wonderful world? And it continues to turn and turning on it with you. All of you are the people you're listening to tonight. Something you're going to want to bear very closely in mind as you travel around the spinning world. Anyway, good morning. The time traveler line is area code 775-727-1222, and I'm very serious about that. Only those that have traveled in time. If that's not you, just hang the phone up, and we'll give somebody who actually has traveled in time an opportunity to call. In the meantime, a quick break, and then we're right back.
 
-You know that commercial reminds me. Larry King owes me an interview. I went on Larry King's program for an hour, and then I made him promise that he would do an interview with me, which he never did. So, Larry, or Larry's handlers, who also, by the way, spewed out several promises in that regard, it's time to fulfill them. Now, one of these days, I'll be back filling in once again for George, no doubt, and I expect a call to the producers of this program from Larry King or his people, agreeing to do an interview. Come on, Larry, to be fun. I'd love to do a, love to interview Larry King. Turn the tables around, interview Larry King. He's been quite something over the years, hadn't he? One of the very few, by the way, that has successfully made the transition from radio to television. Most talk show hosts who try TV fall flat on their faces. Not Larry.
+You know that commercial reminds me. Larry King owes me an interview. I went on Larry King's program for an hour, and then I made him promise that he would do an interview with me, which he never did. So, Larry, or Larry's handlers, who also, by the way, spewed out several promises in that regard, it's time to fulfill them. Now, one of these days, I'll be back filling in once again for George, no doubt, and I expect a call to the producers of this program from Larry King or his people, agreeing to do an interview. Come on, Larry, it'll be fun. I'd love to do a, love to interview Larry King. Turn the tables around, interview Larry King. He's been quite something over the years, hadn't he? One of the very few, by the way, that has successfully made the transition from radio to television. Most talk show hosts who try TV fall flat on their faces. Not Larry.
 
 [01:07:33] Art Bell:  
 West of the Rockies. You are on the air. Good morning.
@@ -1121,7 +1121,7 @@ You really think that could do it, huh? I don't know. All right. Well, you know.
 Hello. Is this a first time caller?
 
 [01:16:12] Art Bell:  
-No, it isn't. It's the wild card line.
+No, it isn't. It's a wild card line.
 
 [01:16:15] Caller 12:  
 Oh, sorry.
@@ -1253,7 +1253,7 @@ Yeah, that's right.
 All right, that's all I had to say. I won't monopolize the time.
 
 [01:22:59] Art Bell:  
-All right, thank you very much. Take care. Yes, I generate electricity here, and so I actually went and I checked into it. And believe me, that is the deal. Now, in California, I'm told it's a little different, and in California, they probably have to pay you what you pay them, which seems to me to be fair. Or maybe I've got it all wrong. Maybe, as a supplier of electricity, it's only fair that they don't have to pay. From their point of view, I'm sure they don't have to pay me more than they pay other suppliers of electricity. But perhaps to them that would seem unfair. From my point of view, I ought to be able to sell it at the same rate I buy it for. But I don't know. Just it's one of those things. We really don't have time to take another call. I want to remind you that our time traveler line is open for those of you who have actually traveled in time. The real McCoy at area code 775-727-1222. That's the number 775-727-1222. If you have traveled in time. In the meantime, we'll break here at the top of the hour and come back and continue with all of this. Open lines, otherwise anything you want to talk about? Fair game on any other line, just that one single line. Hold it open, folks. For those who have actually traveled the halls of time. And come back.
+All right, thank you very much. Take care. Yes, I generate electricity here, and so I actually went and I checked into it. And believe me, that is the deal. Now, in California, I'm told it's a little different, and in California, they probably have to pay you what you pay them, which seems to me to be fair. Or maybe I've got it all wrong. Maybe, as a supplier of electricity, it's only fair that they don't have to pay. From their point of view, I'm sure they don't have to pay me more than they pay other suppliers of electricity. But perhaps to them that would seem unfair. From my point of view, I ought to be able to sell it at the same rate I buy it for. But I don't know. Just it's one of those things. And we really don't have time to take another call. I want to remind you that our time traveler line is open for those of you who have actually traveled in time. The real McCoy at area code 775-727-1222. That's the number 775-727-1222. If you have traveled in time. In the meantime, we'll break here at the top of the hour and come back and continue with all of this. Open lines, otherwise anything you want to talk about? Fair game on any other line, just that one single line. Hold it open, folks. For those who have actually traveled the halls of time. And come back.
 
 [01:25:55] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
@@ -2369,7 +2369,7 @@ And I thank you so much for meeting you. When you're here, book signing-that was
 Oh, excellent.
 
 [02:21:36] Caller 23 (Vicky):  
-Yeah. Anyway, I was wondering about the proposed movie. I guess originally it was going to be a TBS movie, Coming Global Superstorm, and then it got. I heard on your show it was going to be a bigger picture, and then because production problems or something, it was the last I heard.
+Yeah. Anyway, I was wondering about the proposed movie. I guess originally it was going to be a TBS movie, Coming Global Superstorm, and then it got. I heard on your show it was going to be a bigger picture, and then I guess production problems or something, it was the last I heard.
 
 [02:21:56] Art Bell:  
 Well, not problems. You know, the man who did Independence Day is the man doing that movie.
