@@ -1602,7 +1602,7 @@ And he he had an encounter with a being of light.
 By the way, you sound like Dannion.
 
 [01:40:22] Albert Taylor:  
-That's what you always say. And Dannion is a wonderful friend of mine, and he has helped me so much. I'm truly grateful to him because he was one of the few people that I can actually talk about this beyond just using the label " angel." We were talking about the same thing, but Dannion was very, very non-dogmatic in in his references.
+That's what you always say. And Dannion is a wonderful friend of mine, and he has helped me so much. I'm truly grateful to him because he was one of the few people that I could actually talk about this beyond just using the label " angel." We were talking about the same thing, but Dannion was very, very non-dogmatic in in his references.
 
 [01:40:43] Art Bell:  
 Let me return to my question. You are very thankful for what this angel, God, an angel, has done for you in this physical world, right?
@@ -1662,7 +1662,7 @@ A lot of reasons. If life, if
 Life way up there is good and here it's almost hell, then I mean, just figure it out for yourself. You go further down, what do you get? Real hell.
 
 [01:47:53] Albert Taylor:  
-Okay, the the one that convinces me me personally, and not and not that I try to convince anyone else because you can't do that with this kind of information. I mentioned in my book in the chapter a relative encounter, and that is because I never believed in ghosts and things like that until I started having these experiences, and then I started having experiences with an aunt of mine who died back in 1982. And I really doubted if it was if it were really her, and eventually I came to accept that it really was whatever was left of what she was, and was something else.
+Okay, the the one that convinces me me personally, and not and not that I try to convince anyone else because you can't do that with this kind of information. I mentioned in my book in the chapter a relative encounter, and that is, see, I never believed in ghosts and things like that until I started having these experiences, and then I started having experiences with an aunt of mine who died back in 1982. And I really doubted if it was if it were really her, and eventually I came to accept that it really was whatever was left of what she was, and was something else.
 
 [01:48:30] Art Bell:  
 What do you mean left of what she was?
@@ -2394,7 +2394,7 @@ A real honor. I'd like to share an experience with you.
 Fire away. Sure.
 
 [02:35:08] Caller 7:  
-And specifically, I'd like to ask Dr. Taylor. I'd like get his take on this to see if to determine whether it wasn't indeed an out of body experience or whether it was a dream. And basically, about four months ago, I had this out of body experience or whatever it was. Ironically enough, while I was listening to your show, because I tend to go to sleep to your show, so I'm in bed.
+And specifically, I'd like to ask Dr. Taylor. I'd like to get his take on this to see if to determine whether it wasn't indeed an out of body experience or whether it was a dream. And basically, about four months ago, I had this out of body experience or whatever it was. Ironically enough, while I was listening to your show, because I tend to go to sleep to your show, so I'm in bed.
 
 [02:35:34] Art Bell:  
 I get that all the time.
@@ -2490,7 +2490,7 @@ You're welcome.
 West of the Rockies, you're on the air with Dr. Albert Taylor. Hi.
 
 [02:39:14] Caller 8:  
-Hi, Al. Hi, Art. Hello. Oh, this is great. Get a make a short experience and find out what Al's take on this is. 15 months without electricity, most of the time no gas, several times no water, and house in foreclosure. Had a had an awful dream one night, and in this dream, in the upper left-hand corner, you were watching a TV screen. A person appeared, and I know who the person was, dressed in all kind of like beige, holding something in one hand and one hand outstretched towards me, and a very very beautific smile on her face. And this happened once before, but I did not validate it. This the second time I did told people about it. Four days later, I received confirmation that a loan that I had applied for came through, and my life is now back in order. I call her a watcher. Does that make sense?
+Hi, Al. Hi, Art. Hello. Oh, this is great. Get a make a short experience and find out what Al's take on this is. 15 months without electricity, most of the time no gas, several times no water, and house in foreclosure. Had a had an awful dream one night, and in this dream, in the upper left-hand corner, if you were watching a TV screen, a person appeared, and I know who the person was, dressed in all kind of like beige, holding something in one hand and one hand outstretched towards me, and a very very beautific smile on her face. And this happened once before, but I did not validate it. This the second time I did told people about it. Four days later, I received confirmation that a loan that I had applied for came through, and my life is now back in order. I call her a watcher. Does that make sense?
 
 [02:40:29] Albert Taylor:  
 Watcher guide, definitely makes sense. Each one of us has this thing that is is looking out for our well-being. Kind of like we're the kids playing in the sandbox, and the teacher is standing over the over the yard, making sure we don't hurt ourselves. Every one of us. I didn't believe it, but everybody who's had these kind of beyond the physical experiences reports a presence or some being of some sort being there.
@@ -2565,7 +2565,7 @@ Oh, hi.
 How are you, ma'am?
 
 [02:41:56] Caller 9:  
-Pretty good. It's an interesting show as usual, Art.
+Pretty good. It's been an interesting show as usual, Art.
 
 You guys have been touching on a lot of stuff that directly impacts my ever-changing worldview. Well, actually, in fact, the truth behind the entire paranormal field and the, you know, the truth behind the ET UFO phenomenon is also crucial to my worldview. But astral projection and the things that you're talking about tonight are kind of interesting to me because I've had several people close to me tell me about some things that I'm fairly skeptical of, and in particular, I've also talked to some remote viewers who ultimately didn't convince me. But you know, they said some really interesting things, but I still remain skeptical of the whole thing. but instead of getting to all that, and instead of like debating a lot of, I'm next. I come from a an ex-Protestant background, so I really I enjoyed your your joke art about how do you know you don't you're not being bamboozled by by an entity. But instead of getting into oh,
 
@@ -3316,7 +3316,7 @@ I understand.
 Sometimes they're not.
 
 [03:29:32] Art Bell:  
-And so I hear you, Albert. Another one. See.
+And so here you go, Albert. Another one. See.
 
 [03:29:34] Albert Taylor:  
 Well, you know, you got to. gotta. I have to back up to this. I'm a researcher. I'm a scientist. When when there's evidence, I look at the evidence. So far, I haven't seen any, and I'm open to evidence. I'm open to the other side. But I, after all these experiments that I've done, I have to go with what evidence I have, and I haven't seen the negative.

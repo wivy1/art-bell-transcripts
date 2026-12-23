@@ -3406,7 +3406,7 @@ Let's have it.
 Well, let me just say real quick. I've been studying this subject for a couple of years now, and I believe I might have found something that may point in what our near future may hold. I and I'm not a religious man by any means, but I study the Bible, Revelations, and I believe starting at chapter six, it describes the opening of seven seals.
 
 [02:45:02] Art Bell:  
-I know about this. Now we're going to have to shorten this up a little bit before we get to be reading the Bible here.
+I know all about this. Now we're going to have to shorten this up a little bit before we get to be reading the Bible here.
 
 [02:45:08] Caller 46 (Jacob):  
 Right. I'll try and make it real quick.

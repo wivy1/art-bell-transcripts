@@ -765,7 +765,7 @@ Right. According to string theory, our sheet of paper, we are prisoners of our s
 I was going to say, what about modulated gravity?
 
 [01:16:02] Michio Kaku:  
-Well, in my book, I actually discuss the question of what it would take in order to create holes,
+Well, in my book, I actually discussed the question of what it would take in order to create holes,
 
 [01:16:08] Art Bell:  
 Yes.
@@ -1068,7 +1068,7 @@ Yeah, and a Type One civilization would have monitors over the entire planet Ear
 Well, you say you saw that. Where did you see it?
 
 [01:34:23] Michio Kaku:  
-It's been published in Science magazine. I'll look for it and maybe I'll put it on my website. But seismologists have been able to construct the first crude picture of the inside of the Earth. Now, Type One civilization would have an accurate description of all the pressure points and where all the tectonic plates are jammed, and be able to loosen them precisely, rather than using you know witchcraft and all sorts of different kinds of you know imprecise ways of trying to locate where the pressure is building up. And of course, the pressure is building up miles, miles underneath the surface of the Earth.
+It's been published in science magazines. I'll look for it and maybe I'll put it on my website. But seismologists have been able to construct the first crude picture of the inside of the Earth. Now, Type One civilization would have an accurate description of all the pressure points and where all the tectonic plates are jammed, and be able to loosen them precisely, rather than using you know witchcraft and all sorts of different kinds of you know imprecise ways of trying to locate where the pressure is building up. And of course, the pressure is building up miles, miles underneath the surface of the Earth.
 
 [01:35:01] Art Bell:  
 Yes.
@@ -1568,7 +1568,7 @@ And we're so close.
 We're so close to making that transition, but so far.
 
 [02:21:56] Art Bell:  
-To the phones quickly. First-time caller line. You're on the air with the Professor Kaku. Hi.
+To the phones quickly. First-time caller line. You're on the air with Professor Kaku. Hi.
 
 [02:22:03] Caller 13:  
 Hi, Art and Dr. Kaku. I've enjoyed all your books immensely.
