@@ -1617,7 +1617,7 @@ Well, it's a new house, but there was an old house that was torn down before tha
 Your house was built on a place that had a prior home on it.
 
 [02:12:15] Caller 3 (Marcia):  
-Right, right. Yeah, I do have a picture where I actually took a picture of a piece of artwork on my wall, and you can kind of see like this white. Oh, almost looks like a- I don't know, a ghost or something, and then you could see little faces in there, and then it looks like a- almost like a witch with a robe on. And-
+Right, right. Yeah, I do have a picture where I actually took a picture of a piece of artwork on my wall, and you can kind of see like this white. Oh, almost looks like a- I don't know, a ghost or something, and then you can see little faces in there, and then it looks like a- almost like a witch with a robe on. And-
 
 [02:12:41] Barbara McBeath:  
 Have you done any kind of research on who lived in this prior home?

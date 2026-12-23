@@ -891,7 +891,7 @@ I am, yes. A couple of years ago, I was a co host for a small invitational meeti
 All right, and your book, The Conscious Universe, now out in paperback, I would presume pretty much across the country, or what's the deal?
 
 [02:07:28] Dean Radin:  
-I believe it's released on June 30th, but of course it could be pre-ordered anywhere, and it's the same book as the hardback, but now it's half the price.
+I believe it's released on June 30th, but of course it can be pre-ordered anywhere, and it's the same book as the hardback, but now it's half the price.
 
 [02:07:37] Art Bell:  
 All right,
