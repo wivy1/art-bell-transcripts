@@ -64,7 +64,7 @@ That's essentially correct. We have obviously we have several levels. There'll b
 Yeah, you kind of usually it's the kicker item in a local newspaper or something.
 
 [00:11:39] Colm Kelleher:  
-That's correct. We're trying to push that beyond the investigative level so that we can actually do lab analyses that are governed by the scientific method. So that eventually, what we can do is publish a report that cycles right back to the public no cost to the public. So we essentially take up all of the charges right through the investigation, right through the scientific analysis, and through the laboratory analysis. We've currently contracted close to ten nationally accredited laboratories throughout the country, so that we can pick and choose. If we want to do a chemical analysis, we can get the best of the best. If we want to do biology, if we want to do veterinary pathology, we can do that.
+That's correct. We're trying to push that beyond the investigative level so that we can actually do lab analyses that are governed by the scientific method. So that eventually, what we can do is publish a report that cycles right back to the public at no cost to the public. So we essentially take up all of the charges right through the investigation, right through the scientific analysis, and through the laboratory analysis. We've currently contracted close to ten nationally accredited laboratories throughout the country, so that we can pick and choose. If we want to do a chemical analysis, we can get the best of the best. If we want to do biology, if we want to do veterinary pathology, we can do that.
 
 [00:12:32] Art Bell:  
 So that's a hell of a commitment. That's I mean that's a financially and from every point of view to have this facility, this many phone lines, the ability to dispatch PhD level people and having labs online, boy, that's an awfully big commitment. To Colm.
@@ -2398,7 +2398,7 @@ And you take the output of the little AM radio, and you plug it into the FM tran
 How much does run?
 
 [03:06:01] Art Bell:  
-Not much. Call him, ask. Okay. Pretty cool idea, huh?
+Not much. Call them, ask. Okay. Pretty cool idea, huh?
 
 [03:06:05] Caller 20:  
 I think I've heard your commercials a few times.
