@@ -328,7 +328,7 @@ I'm in Redding, California, and I listen to KQMS.
 Close to the infamous Redding River.
 
 [00:32:02] Caller 3:  
-Yeah. Mm-hmm. Anyway, I called because I listen to your program. Have been listening to it since 1994, and I noticed that a lot of times people come on and they say things, and you have guests that say things that are absolutely indefensible and are completely untrue. And people, no one ever challenges these things. For example, you have people on that say, in regards to reincarnation, that the early church taught reincarnation.
+Yeah. Mm-hmm. Anyway, I called because I listen to your program. I've been listening to it since 1994, and I noticed that a lot of times people come on and they say things, and you have guests that say things that are absolutely indefensible and are completely untrue. And people, no one ever challenges these things. For example, you have people on that say, in regards to reincarnation, that the early church taught reincarnation.
 
 [00:32:35] Art Bell:  
 Yes.
@@ -364,7 +364,7 @@ Well, okay, they had a. The issue was up, and it was brought up by the Gnostics.
 But I mean, why would they, particularly then, and they were certainly very strict, you will admit then, why would they even consider and have a vote on something that they would consider preposterous?
 
 [00:34:00] Caller 3:  
-Well, some of the Gnostics were bringing it into the Christian churches and stating as if it was apostolic doctrine, but it was not. It was not originally taught by the apostles. There's no evidence in history for that. This is revisionist history that's going on, and there's been ample evidence to go against this. If these people check it out, but I just want to say one thing. The last guest you had on that talked about Origen. Origen did not teach it. He even condemned the idea of the transmigration of the soul when he wrote to Celsus. And your guess that it's Celtic.
+Well, some of the Gnostics were bringing it into the Christian churches and stating as if it was apostolic doctrine, but it was not. It was not originally taught by the apostles. There's no evidence in history for that. This is revisionist history that's going on, and there's been ample evidence to go against this. If these people check it out, but I just want to say one thing. The last guest you had on that talked about Origen. Origen did not teach it. He even condemned the idea of the transmigration of the soul when he wrote to Celsus. And your guest said it's Celtic.
 
 [00:34:32] Art Bell:  
 Just out of curiosity, what is your belief with regard to our soul?
@@ -856,7 +856,7 @@ But I'm ready.
 You're ready. If the Ayatollah were to give your book a read, not that he's around, but the equivalent thereof, what do you think they would say over there about you?
 
 [01:19:56] John Hogue:  
-All I can say is, if you make me a martyr, you make my book sell even more. So that's why.
+All I can say is, if you make me a martyr, you make my books sell even more. So that's why.
 
 [01:20:01] Art Bell:  
 But if you're not around to collect the royalties, what's the diff?
@@ -1090,7 +1090,7 @@ I think it's only fair that I should, if I'm going to make these strong statemen
 Now, others would say, after making statements like that, there shouldn't be any more of him.
 
 [01:45:10] John Hogue:  
-Well, you get your wish. I'm glad to give you that gift, all of you.
+Well, you'll get your wish. I'm glad to give you that gift, all of you.
 
 [01:45:13] Art Bell:  
 Well, anyway, I'm just speaking for some of them out there. I know what they're saying. That's fine. I get the emails too. So, but you see, to get to where there is mandatory population control, you're going to have a centralized control, a centralized government, and you know what that means.
@@ -1342,7 +1342,7 @@ That's okay. I've more. But even then, I mean, Jesus didn't speak so that everyb
 You're assuming that.
 
 [02:13:25] Caller 5:  
-I am, and you know what? It's an assumption. Assumption I have to live with, and I will.
+I am, and you know what? If it's an assumption. Assumption I have to live with, then I will.
 
 [02:13:30] John Hogue:  
 I understand.
@@ -1507,7 +1507,7 @@ That is the cause. I would agree with you. That's why we've got to stop it from 
 All right. Well, I don't necessarily disagree with that. There's a lot of stupidity going on. Real, real stupidity. Serious world-ending stupidity.
 
 [02:22:31] John Hogue:  
-You know what was wonderful about the thing that happened in the millennium? You know, everybody was the shadow of terrorism was hanging around us. But you know, that was the first time in history that we had this huge party, this huge positive celebration. And even though even some places canceled, the vast majority of people celebrated.
+You know what was wonderful, Art, about the thing that happened in the millennium? You know, everybody was the shadow of terrorism was hanging around us. But you know, that was the first time in history that we had this huge party, this huge positive celebration. And even though even some places canceled, the vast majority of people celebrated.
 
 [02:22:50] Art Bell:  
 Oh, absolutely.
@@ -1558,7 +1558,7 @@ Yeah.
 And so I seem to think that it's somebody from that's going to be from Turkey that might come out, as opposed to somebody from the far far east, like a Mongol, like a Genghis Khan or something, because Suleiman was called the Magnificent. And I was wondering what you thought about that. Well, then I tried to place the time of it for the seventh month because he's kind of obscure. I noticed in Nostradamus he leaves in that particular quatrain he left the word and out. He doesn't say like 1999 and seven months. He just says seven months. So it makes you wonder. Well, something might happen for seven months from this guy. I'm wondering about these contrails and chemtrails. Like I'm up in Reno here. When I was in L.A. I couldn't see it, but I've been seeing them spray in patterns. I mean, I've been taking a log now for like two months.
 
 [02:26:10] John Hogue:  
-Okay, well, well, you know, before you go too far, let's catch a few of your many interesting comments. Yeah, I mean the non mil nefs son non non nefs moi. You know that's the first line, and yeah, it's very jerky in a classic Nostradamus ellipsis game where he drops all important linking words. It leaves it open to interpretation. I pulled my hair out for 20 years dealing with that. So it does leave it open. The it's a very interesting interpretation about Suleiman. It's important for people understand that Nostradamus, when he talks about the East, there's a good chance he's also talking about the Near East because his prophecies, as far as his remote viewing is concerned, get more and more detailed the closer you get to southern France. They get more vague and less numerous when you go beyond. So that is something to consider. But it's a real minefield to try to untangle Nostradamus.
+Okay, well, well, you know, before you go too far, let's catch a few of your many interesting comments. Yeah, I mean the non mil nefs son non non nefs moi. You know that's the first line, and yeah, it's very jerky in a classic Nostradamus ellipsis game where he drops all important linking words. It leaves it open to interpretation. I pulled my hair out for 20 years dealing with that. So it does leave it open. The it's a very interesting interpretation about Suleiman. It's important for people to understand that Nostradamus, when he talks about the East, there's a good chance he's also talking about the Near East because his prophecies, as far as his remote viewing is concerned, get more and more detailed the closer you get to southern France. They get more vague and less numerous when you go beyond. So that is something to consider. But it's a real minefield to try to untangle Nostradamus.
 
 And the only way I deal with tiptoeing through that minefield without my interpretations blowing up in my face too many times, although they do anyway, is is I had to spend some time to do as best a job as I could to get into the head of Nostradamus. I had to look at his astrology. I had to look at the world he lived in, the things that were available, the kind of French that he would speak. I had to assume that just because I'm English doesn't mean that he was that interested in English variations of anything. He was very Gallic. He saw the world through France, and so I had to get into French reality, French history, the whole thing. And my theory is, you know, you have to really get rooted into his biases, get into his cadences of his weird language. You got to turn over every one of those thirty-six thousand two hundred words of his prophecies again and again and again and see them in all the variations. But also at a certain point, you just really get lost in anything there, and ultimately the higher chances you get, kind of caught in your own fluttering around in the flypaper of his obscurity.
 
@@ -1715,7 +1715,7 @@ Okay. Sure.
 Mr. Hogue, I'm one of those that I'm not throwing a stone, Christians. Okay. And Jesus loves you, and the reason that some of them get so angry is because to them Jesus is the most wonderful thing, and to me that ever lived, and he died for us. And you know how men get mad when you, or women too, when you speak ill of their mother. Well, we're even worse about Jesus than that. Are you familiar with C.S. Lewis? Is the first question. He was a friend of J.R. Tolkien, and he said, "What do you think of Jesus and who he was? You either have to believe what he said he was, and he said he was God, or you've got to believe that he was the craziest, most diabolical liar that ever lived. And where do you get all this info that you accumulate? You're believing from history and things that you've read or people that you've talked to, just like we do. Only our book is supposed to be inspired by God. Both of me. No, wait just a minute. You can't read Sumerian or probably can you? And this is where you're getting this from things you've read or things you've experienced, talking to other people. And there is a reverent fear of God. And there's somebody I'd like for you to get on. It's Hugh Ross. He's a creation physicist. Can I give you the www to get him?
 
 [02:43:04] Art Bell:  
-No, please don't. But if you can send me a phone number to reach him, and it would be instructive and interesting and even entertaining to have on with John Hogue.
+No, please don't. But if you can send me a phone number to reach him, and it would be instructive and interesting and even entertaining to have him on with John Hogue.
 
 [02:43:13] Caller 9:  
 He is so smart. I can't hardly follow him.
@@ -1778,7 +1778,7 @@ You see, the problem with the syndrome of belief is you to believe you can never
 But you have done that with Nostradamus, haven't you?
 
 [02:45:11] John Hogue:  
-And I'm the first one to admit it. And people who actually read my books know that, unlike a lot of my colleagues, I call myself on it. I'm going to write a book in the future about Nostradamus, where I will be hard on myself as I am on everybody else. That's only fair. Now, a lot of my experiences I have to correct the lady are not from what other people say. A lot of my experiences, which have kept me out of liberated from dogma, been from my personal examination of things, I first had to see how when people hurt my feelings about my religious ideas, I had to first ask myself, well, wait a minute, when this became come my feeling?
+And I'm the first one to admit it. And people who actually read my books know that, unlike a lot of my colleagues, I call myself on it. I'm going to write a book in the future about Nostradamus, where I will be hard on myself as I am on everybody else. That's only fair. Now, a lot of my experiences I have to correct the lady are not from what other people say. A lot of my experiences, which have kept me out of liberated from dogma, have been from my personal examination of things, I first had to see how when people hurt my feelings about my religious ideas, I had to first ask myself, well, wait a minute, when this became come my feeling?
 
 [02:46:00] Art Bell:  
 But didn't she ask you a pretty good question? She said,
@@ -1871,7 +1871,7 @@ John, and there it is. Show ending. Show ending. All right, listen. You can get 
 Go to your bookstores. Go to my website `hogueprophecy.com` too.
 
 [02:52:07] Art Bell:  
-Okay, 1-800-905-8367. John is always a great pleasure having you here.
+Okay, 1-800-905-8367. John, as always, a great pleasure having you here.
 
 [02:52:13] John Hogue:  
 Thanks, Art.
