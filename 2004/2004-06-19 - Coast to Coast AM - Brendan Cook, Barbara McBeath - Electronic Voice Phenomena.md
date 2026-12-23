@@ -60,7 +60,7 @@ And I could do that. I heard my father saying, "You know, don't worry, son. I'm 
 Yes.
 
 [00:26:27] Caller 1 (Jim):  
-And I think about that August. I used to leave the doors open, and one night was laying on the waterbed with my kind of face against the wall, and I felt somebody come in the room, and I just told myself, you know, I'm going to get killed because you know I got somebody that's in there and he's in my house, and I was pretty much cowering in fear. And then all of a sudden, I decided, well, I'm either going to make a throw a punch, or you know I'm just gonna sit there while this guy stabs me. So I balled up my fist and I threw, turn around and threw this punch into the air, and I heard my father's voice say, "It's me, son. I just came back to see how you were."
+And I think about that August. I used to leave the doors open, and one night I was laying on the waterbed with my kind of face against the wall, and I felt somebody come in the room, and I just told myself, you know, I'm going to get killed because you know I got somebody that's in there and he's in my house, and I was pretty much cowering in fear. And then all of a sudden, I decided, well, I'm either going to make a throw a punch, or you know I'm just gonna sit there while this guy stabs me. So I balled up my fist and I threw, turn around and threw this punch into the air, and I heard my father's voice say, "It's me, son. I just came back to see how you were."
 
 [00:27:17] Art Bell:  
 Boy,
@@ -120,7 +120,7 @@ Exactly. And if you can like see the occurrences, like they're not coincidence, 
 Was that the sound you were?
 
 [00:31:20] Caller 2 (Chris):  
-Yeah, you kind of caught me off guard. There, that was kind of creepy. There, Art, way to go. That's the one though. That is the first time I heard that. I'm like, yikes. Yes. That's interesting, but yeah, like just karma and synchronicity with things. And I got in an accident in January, wrecked my car, and I was in you know I was torn apart, didn't have a job or anything like that. All of a sudden, I've got this brand new job, brand new car, and I just I kept being positive about everything, and I'm very positive person. It's just crazy how stuff works out, and you just got to look past.
+Yeah, you kind of caught me off guard. There, that was kind of creepy. There, Art, way to go. That's the one though. That is the first time I heard that. I'm like, yikes. Yes. That's interesting, but yeah, like just karma and synchronicity with things. And I got in an accident in January, wrecked my car, and I was in you know I was torn apart, didn't have a job or anything like that. All of a sudden, I've got this brand new job, brand new car, and I just I kept being positive about everything, and I'm a very positive person. It's just crazy how stuff works out, and you just got to look past.
 
 [00:31:51] Art Bell:  
 And I don't think it is. I don't think so. I think no. I think you're onto it. You said it yourself. I didn't even have to solicit it from you. Even though something bad happened, you're a positive person. So you positive people will cause positive things to happen, and negative people will cause negative things to happen. That's just the way the world works. Usually, there can be rare cases of astounding bad luck, continuing unrelenting bad luck, but that's really very unusual. For the most part, positive people produce positive things. Negative people produce negative things. So, staying positive, your life turned around. Not a surprise. Nothing paranormal about that. East of the Rockies, you're on the air.
@@ -363,7 +363,7 @@ Thank you. It's nice to be back.
 Thank you.
 
 [00:46:11] Art Bell:  
-It's great to have you. And if the two of you will hold on, we will proceed immediately following this commercial break. You know, only in America do you get to make a statement like that. You know, we're going to talk about life, death, and we're going to come some a great way toward proving that consciousness defies physical death. And we're going to talk about ghosts right after this commercial break. Only in America. I have for years now talked with you two, and I've really, as a technical person, tried to shoot holes in what you do because what you do is fantastic, and it demands some kind of fantastic explanation. But I guess we better preface everything by telling everybody once again, you're non-profit. You don't sell stuff, right?
+It's great to have you. And if the two of you will hold on, we will proceed immediately following this commercial break. You know, only in America do you get to make a statement like that. You know, we're going to talk about life, death, and we're going to come some a great way toward proving that consciousness defies physical death. And we're going to talk about ghosts right after this commercial break. Only in America. I have for years now talked with you two, and I've really, as a technical person, tried to shoot holes in what you do because what you do is fantastic, and it demands some kind of fantastic explanation. But I guess we better preface everything by telling everybody once again, you're a non-profit. You don't sell stuff, right?
 
 [00:47:13] Barbara McBeath:  
 That's correct.
@@ -1545,7 +1545,7 @@ Isn't it a little like in the computer world, continuing to open attachments? Ev
 Yeah, exactly. It's a very good analogy, actually.
 
 [01:55:12] Art Bell:  
-Well, maybe they're like worms or viruses or something in a sense. And certainly, if they infest your house, it is not a bad analogy. All right, number nine. We going slowly here. So number nine.
+Well, maybe they're like worms or viruses or something in a sense. And certainly, if they infest your house, it is not a bad analogy. All right, number nine. We're going slowly here. So number nine.
 
 [01:55:30] Barbara McBeath:  
 Okay, we were in the same cemetery. The mosquitoes were so bad we just decided to just stay in the car and not get out because you could see these hordes of mosquitoes the size of a seagull flying around. So we were just recording in the car, and Brendan had cracked the window and lit up a cigarette. And this was in broad daylight at the time. And you're going to hear me say, speaking. I was talking about the mosquitoes, and I says, "You don't have to worry about the rear." And I was sitting behind Brendan. He was driving, and Brendan says, "All right." And I says, "I'm watching your back." And then it sounds like a woman that says, "Now we've got some."
@@ -1659,7 +1659,7 @@ I believe so. This town, this particular town, it used to be quite a big railroa
 Right.
 
 [02:00:58] Barbara McBeath:  
-And the railroad owned a lot of property. The area that I live in was owned by the railroad. There was a huge hotel up the road from us at one time. There was stagecoaches and carriages that used to take people from the railroad station up to the hotel. The history here is very rich.
+And the railroad owned a lot of property. The area that I live in was owned by the railroad. There was a huge hotel up the road from us at one time. There were stagecoaches and carriages that used to take people from the railroad station up to the hotel. The history here is very rich.
 
 [02:01:22] Art Bell:  
 Okay. All right. All right. So here it is. Number ten is.
