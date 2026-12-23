@@ -8,7 +8,7 @@
 Geography scholars, Minnesota is east of the Rockies, and you're listening to AM 1500 KSTP.
 
 [00:00:24] Art Bell:  
-From the high desert and the Great American Southwest, I bid you all good evening, and or good morning on a Saturday morning, or would this be Monday morning in replays? Hard to tell, huh? Anyway, good morning from the Tahitian and Hawaiian island chains in the west to the Caribbean and the U.S. Virgin Islands eastward, south into South America, north well to the pole, and of course worldwide on the internet. This is Coast to Coast AM. I'm Art Bell. Great to be here tonight. Richard C. Hoagland and Dr. Tom Van Flandern, and we'll be discussing no less than an argument that really, of course, in some respects, it's a response to last night's show with NASA. But it is an argument no less than that which regards our origins, the origins of the human race, the origins of our Earth, the origins of that is. So it is a very non-trivial difference that we discuss, and we're going to do all that in a very few moments. 
+From the high desert and the Great American Southwest, I bid you all good evening, and or good morning on a Saturday morning, or would this be Monday morning in replays? Hard to tell, huh? Anyway, good morning from the Tahitian and Hawaiian island chains in the west to the Caribbean and the U.S. Virgin Islands eastward, south into South America, north well to the pole, and of course worldwide on the internet. This is Coast to Coast AM. I'm Art Bell. Great to be here tonight. Richard C. Hoagland and Dr. Tom Van Flandern, and we'll be discussing no less than an argument that really, of course, in some respects, it's a response to last night's show with NASA. But it is an argument no less than that which regards our origins, the origins of the human race, the origins of our Earth, the origins of everything that is. So it is a very non-trivial difference that we discuss, and we're going to do all that in a very few moments. 
 
 First, I need to go quickly down to San Antonio, Texas, where yet another one of these chat clubs, Art Bell chat club, seems to be forming and is going to have a meeting. I think later today, San Antonio time. Who's on my line?
 
@@ -117,10 +117,10 @@ Well, according to their theory, it comes from leftovers from the huge cloud of 
 That was one idea, and it was the best they could do at the time. But a whole lot more data has come in since then that suggests that actually comets and asteroids are pretty similar objects. They're both fragments of something that broke up, and there's a lot of good evidence that something that broke up was one or more planet-sized bodies. One of which was in the inner solar system between Mars and Jupiter, where we have tens of thousands of large rocks orbiting the sun today. Another one apparently beyond the orbit of Neptune, where we're starting to discover what may possibly be another asteroid belt, often called a comet belt.
 
 [00:09:43] Art Bell:  
-So then, is an a comet that has simply finally disgorged itself of all the loose material or looser materials? Is that a fair comment?
+So then, is an asteroid a comet that has simply finally disgorged itself of all the loose material or looser materials? Is that a fair comment?
 
 [00:09:57] Tom Van Flandern:  
-Yes, that in the exploded planet hypothesis, that's right, all adults because it hasn't been they haven't been baked off by the planet being close to the sun for a long time.
+Yes, that in the exploded planet hypothesis, that's right, all adults because it hasn't been they haven't been baked off by the comet being close to the sun for a long time.
 
 [00:10:06] Art Bell:  
 All right. Well, we did learn a couple of things about Comet Hale-Bopp. One of them was all the tails it had, including one made of sodium.
@@ -2458,7 +2458,7 @@ This is Ken out in Ventura County.
 All right. Question.
 
 [03:05:01] Caller 11 (Ken):  
-And I have a comment for you, Art, and a question. What what date May was the flivver of the moon and the? Let me see me see here. Is it May eighth or May? I believe it was the eighth.
+And I have a comment for you, Art, and a question. What what date May was the sliver of the moon and the? Let me see me see here. Is it May eighth or May? I believe it was the eighth.
 
 [03:05:18] Art Bell:  
 Okay.
@@ -2556,7 +2556,7 @@ Not really in the in the sword of Orion,
 [03:09:35] Caller 14:  
 Correct? And we had two scopes out, and I was monkeying with one of them, and I told my wife to we have a refractor and a Dobson, a Betroni, and then I told her go ahead go ahead and man the refractor, and she said that as she was looking up, she said there's a star that's pulsating and it's moving. And I said no, that can't be. Now you know I don't think there's a variable or anything like that. So I was looking at it, and sure enough, it would pulsate on and off, and it was about the size of a star, and it moved west to east. We tracked it for 20 minutes. 
 
-Okay, then what was really strange was in early April we were looking at Hale-Bopp, and again we had both telescopes out, and I said I see this star again or whatever it was, and I got to looking myself because I thought man, and sure enough it was trailing behind Hale-Bopp, maybe about not very not very far at all.
+Okay, then what was really strange was in early April we were looking at Hale-Bopp, and again we had both telescopes out, and my wife said I see this star again or whatever it was, and I got to looking myself because I thought man, and sure enough it was trailing behind Hale-Bopp, maybe about not very not very far at all.
 
 [03:10:31] Art Bell:  
 Oh, here we go.
