@@ -940,7 +940,7 @@ Just a comment about David Blaine. Just to one thing, I noticed when I watched t
 Yeah, but even so, ten feet isn't much. You can clearly see if someone's standing on there. Look, here I am. I can stand on one toe. I can do that. Well, I get there. I'm on one toe. But I don't even look like I'm levitating. I look like I'm standing on one toe.
 
 [01:08:43] Caller 17:  
-Well, I don't think he will actually levitate. I think it's some optical illusion of some sort. But getting back to Linda Moulton Howe's report,
+Well, I don't think he actually levitates. I think it's some optical illusion of some sort. But getting back to Linda Moulton Howe's report,
 
 [01:08:52] Art Bell:  
 Yes, yes,
