@@ -632,7 +632,7 @@ Good. Just want to say hello to all alien shifters out there, and invite all the
 So it's a big plug for Alien Shift, whatever that is.
 
 [00:40:41] Caller 15 (David):  
-Well, we are the one of the groups we are trying to contact different races of aliens.
+Well, we are one of the groups. We are trying to contact different races of aliens.
 
 [00:40:47] Art Bell:  
 I see. Well, I wish you luck, and I'm sure people can research you on the web. East of the Rockies, you're on the air. Hello.

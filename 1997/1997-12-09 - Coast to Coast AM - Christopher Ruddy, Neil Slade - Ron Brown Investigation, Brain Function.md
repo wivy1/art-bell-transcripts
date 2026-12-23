@@ -1568,7 +1568,7 @@ Suddenly, your forward motion into your frontal lobe's fun circuits was cut off.
 Oh, you've got it, Neil. For me, it was lima beans. Have you ever considered the foul consistency of a lima bean? They're horrible. I had to. I used to have to take lima beans and eat them like you know. I couldn't have dessert, see, unless I ate them. So I had to take them like pills. I would swallow them whole with a glass of milk to get to my dessert.
 
 [01:52:21] Neil Slade:  
-Well, you know, too, if your mother said that you could never have lima beans, you probably want them every day.
+Well, you know, too, if your mother said that you could never have lima beans, you'd probably want them every day.
 
 [01:52:27] Art Bell:  
 Not a chance, Neil. Not a chance. To this very day, they are a foul vegetable from hell that I want nothing to do with. Even the thought I can see I can do some fun little work here right now, and I can image, I can think of a lima bean, I can taste its lousy consistency and its foul taste, and I can image all that right now. And I'm sure it's blowing me right back to reptilian times.
@@ -2363,10 +2363,10 @@ I'm the only one here. Yeah, it's me.
 Okay. Well, can I get for live?
 
 [02:54:46] Art Bell:  
-All right. Now, now we've got all that established. What can I do for you?
+All right. Now, now we've got all that established. What can I do for you, sir?
 
 [02:54:51] Caller 14:  
-About that. Well, anyways, I was listening to the show. Yes. And what I was like noticing is that there's a little a thought of mine that about pieces missing in the whole concept that you were talking about on making things like occur with your thoughts and stuff. And that is the doubts that we have programmed in our minds throughout our entire lives are the things that that kind of creep in.
+Sorry about that. Well, anyways, I was listening to the show. Yes. And what I was like noticing is that there's a little a thought of mine that about pieces missing in the whole concept that you were talking about on making things like occur with your thoughts and stuff. And that is the doubts that we have programmed in our minds throughout our entire lives are the things that that kind of creep in.
 
 [02:55:28] Art Bell:  
 Oh yeah. Destroy what we're working on. That's okay. Thank you. That's exactly what Neil Slade was talking about. That we are conditioned with the noise and the demands of modern society: work, marriages, families, things that go wrong, pipes to fix, the everyday things of life. That we rarely move into a mode where we can begin to develop these things. So you are exactly right. A wildcard line. You're on the air. Hello.
