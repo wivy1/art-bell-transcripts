@@ -1706,7 +1706,7 @@ Yeah. Yeah, that's true. I was being facetious, but I think you're right. Yeah.
 All right. Thank you very much, caller, and take care. First-time caller, you're on the air with Rob Riggs, close to the bottom of the hour. Hello.
 
 [01:43:41] Caller 5:  
-Hi, gentlemen. Hi. I'm from Madison, Wisconsin, and we had heard of ghost light. I guess is what you'd call it. When I was growing up in Upper Michigan, and a couple years ago, I had the chance to go up with some friends. I wanted them to show it to me, and we went and saw it. And the interesting thing about it is, just based on what you've been talking about, is this light appears over an abandoned railroad bed. And you know, a railroad bed, of course, are long and straight. Right. Oh, that's. And I have I haven't heard of any other sightings of creatures or anything like that. But this light has been known to move, and when I thought it seemed pretty stationary, right. It was changing colors and stuff.
+Hi, gentlemen. Hi. I'm from Madison, Wisconsin, and we had heard of ghost light. I guess is what you'd call it. When I was growing up in Upper Michigan, and a couple years ago, I had the chance to go up with some friends. I wanted them to show it to me, and we went and saw it. And the interesting thing about it is, just based on what you've been talking about, is this light appears over an abandoned railroad bed. And you know, a railroad bed, of course, are long and straight. Right. Oh, that's. And I have I haven't heard of any other sightings of creatures or anything like that. But this light has been known to move, and when I thought it seemed pretty stationary, but it was changing colors and stuff.
 
 [01:44:34] Art Bell:  
 Oh, that's. But the fact that it occurred on something straight like a railroad track, that's absolutely fascinating.
@@ -2095,7 +2095,7 @@ Yeah, this is George in North Hills.
 Hello.
 
 [02:01:21] Caller 10 (George):  
-I was up in Bristlecone, about maybe two months ago, and I had my dogs with me in my truck, and I was just. It was out. It was. It was about 11:30 at night. My dog started growling, and then I could feel something really big was like breathing down my back.
+I was up in Bristlecone, about maybe two months ago, and I had my dogs with me in my truck, and I was just. It was out. It was. It was probably 11:30 at night. My dog started growling, and then I could feel something really big was like breathing down my back.
 
 [02:01:45] Rob Riggs:  
 Oh man!
