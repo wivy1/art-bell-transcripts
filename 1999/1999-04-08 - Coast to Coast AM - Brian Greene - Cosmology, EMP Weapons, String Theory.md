@@ -1016,7 +1016,7 @@ Well, why would you think he would make such a- apparently definitive statement 
 Yes.
 
 [01:31:24] Art Bell:  
-So, why would Larry Krauss, I think you call him, not take into consideration that at least that possibility? In other words, multiple dimensions travel through time and space.
+So, why would Larry Krauss, I think you called him, not take into consideration that at least that possibility? In other words, multiple dimensions travel through time and space.
 
 [01:31:40] Brian Greene:  
 Well, Larry Krauss is certainly aware of these features of the fact that space can warp and potentially allow us to travel great distances in a short period of time. It's one of the central features of Star Trek and so forth. So-
@@ -1025,7 +1025,7 @@ Well, Larry Krauss is certainly aware of these features of the fact that space c
 Yeah, and he's a- By the way, he's a Star Trek fan too. So-
 
 [01:32:00] Brian Greene:  
-Right, right. And in fact, the thing that you were describing in more technical language is known as a wormhole. It's a tunnel through space that opens up and allows us to travel through space in a way that circumvents the large distances that ordinarily we'd have to travel to go from one point to another. Like-
+Right, right. And in fact, the thing that you're describing in more technical language is known as a wormhole. It's a tunnel through space that opens up and allows us to travel through space in a way that circumvents the large distances that ordinarily we'd have to travel to go from one point to another. Like-
 
 [01:32:18] Art Bell:  
 Jodie Foster.
@@ -1346,13 +1346,13 @@ Yeah. Well, I would encourage you and the listeners to actually think of these e
 Part and parcel. So different. Boy, am I having a hard time with that. There are multiple dimensions, but they are part and parcel of the dimension we're in.
 
 [01:56:49] Brian Greene:  
-That's right. Maybe I give you an analogy, which is a little easier to picture in your mind's eye.
+That's right. Maybe I'll give you an analogy, which is a little easier to picture in your mind's eye.
 
 [01:56:55] Art Bell:  
 Okay.
 
 [01:56:55] Brian Greene:  
-Imagine you take a garden hose and you unfurl the garden hose. You have a long horizontal extent of garden hose that maybe you drape over two posts, and let's imagine that you look at that garden hose from very far away. Well, from far away, it's going to look like a one-dimensional line because you're not going to be able to see the thickness of the garden hose from a distant vantage point.
+Imagine you take a garden hose and you unfurl the garden hose, so you have a long horizontal extent of garden hose that maybe you drape over two posts, and let's imagine that you look at that garden hose from very far away. Well, from far away, it's going to look like a one-dimensional line because you're not going to be able to see the thickness of the garden hose from a distant vantage point.
 
 [01:57:16] Art Bell:  
 Right.
@@ -1532,7 +1532,7 @@ Yeah, let me just say this: I think that many of us have a sense that there's mu
 That we normally call psychotic.
 
 [02:12:43] Brian Greene:  
-That's what you normally call psychotic. Quantum theory says that that's possible. Now I got to qualify that in saying the number of times you need to walk into the wall before there's a likely chance that this would happen is so enormous that you'd have to walk into the wall every second until the universe would be perhaps a million billion times older than it currently is.
+That's what you normally call psychotic, but quantum theory says that that's possible. Now I've got to qualify that in saying the number of times you need to walk into the wall before there's a likely chance that this would happen is so enormous that you'd have to walk into the wall every second until the universe would be perhaps a million billion times older than it currently is.
 
 [02:13:02] Art Bell:  
 Well-
@@ -1817,7 +1817,7 @@ So I think that that really can be a way of solving problems.
 But isn't there some sort of problem with that as far as mainstream science is concerned? As we consider our consciousness and our sleep state, unconsciousness, you know, being unconscious.
 
 [02:31:03] Brian Greene:  
-Perhaps there is, but I think many scientists are willing to accept that the unconscious mind can influence and inform the conscious mind, and therefore, why can't it also help the conscious mind resolve concrete puzzles that the conscious mind was having difficulty with during waking hours? I think that's something that's perfectly sensible.
+Perhaps there is, but I think many scientists are willing to accept that the unconscious mind can influence and inform the conscious mind, and therefore, why can't it also help the conscious mind to resolve concrete puzzles that the conscious mind was having difficulty with during waking hours? I think that's something that's perfectly sensible.
 
 [02:31:26] Art Bell:  
 Interesting. All right, here we go. First-time caller line, you're on the air with Dr. Brian Greene. Hi.
