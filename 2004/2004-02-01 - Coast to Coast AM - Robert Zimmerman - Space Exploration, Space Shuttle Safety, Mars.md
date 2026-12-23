@@ -1406,7 +1406,7 @@ Yes, but more than not, they didn't. These are really down to earth. They're jet
 Yeah, but others had marital difficulties, and I mean, there, it did manifest in a number of ways.
 
 [01:29:36] Robert Zimmerman:  
-You know, it's interesting. The marital-I'm not sure-the marital difficulties actually a reflection of the space program as much as it was a change in our culture. Because the Apollo 8 mission-that's an interesting one in this respect too. It's the only Apollo crew which all three men are still married to the same wives, all of whom were high school sweethearts, and that's an unusual thing. All the program, all the astronauts had that problem, but I think that's more reflection of our society than anything else. I'm not sure it was the space problem. What is interesting, and I learned this in my third book, Leaving Earth, in discussing long missions in space.
+You know, it's interesting. The marital-I'm not sure-the marital difficulties actually a reflection of the space program as much as it was a change in our culture. Because the Apollo 8 mission-that's an interesting one in this respect too. It's the only Apollo crew which all three men are still married to the same wives, all of whom were high school sweethearts, and that's an unusual thing. All the program, all the astronauts had that problem, but I think that's more a reflection of our society than anything else. I'm not sure it was the space problem. What is interesting, and I learned this in my third book, Leaving Earth, in discussing long missions in space.
 
 [01:30:06] Art Bell:  
 Yes,
@@ -1637,7 +1637,7 @@ Right. And so he's climbing. They've been already out about four hours, five hou
 Right.
 
 [01:52:55] Robert Zimmerman:  
-So, and plus that he had a video camera and the wires got tangled up. So his partner climbs up to help, and meanwhile the astronaut, the cosmonaut's name was Artsebarsky, he rubs his chin at the base of his faceplate, so he can get like if he tilts his head down, he can kind of like get a little area. His chin clears the window. He can see a little bit, and it takes him about it takes him about two hours to get him back inside and close the hatch, which is just in time. They really just about right over there.
+So, and plus that he had a video camera and the wires got tangled up. So his partner climbs up to help, and meanwhile the astronaut, the cosmonaut's name was Artsebarsky, he rubs his chin at the base of his faceplate, so he can get like if he tilts his head down, he can kind of like get a little area. His chin clears the window. He can see a little bit, and it takes him about it takes him about two hours to get him back inside and close the hatch, which is just in time. They really were just about right over there.
 
 [01:53:24] Art Bell:  
 Where?
@@ -2123,7 +2123,7 @@ It is, it is hot stuff, really. Welcome.
 Yeah, I'd like to ask him a few questions about some of the interviews he's given to some of the astronauts. Have they ever talked about extraterrestrials or anything of that sort?
 
 [02:25:44] Art Bell:  
-It's a fair question. I know that certainly things were seen, Robert, in space and there were reports of, oh, I don't know, two or three different pretty wild incidents, angels, and there were some wild stories. What about-
+It's a fair question. I know that certainly things were seen, Robert, in space and there were reports of, oh, I don't know, two or three different pretty wild incidents, angels, and there were some wild stories. What about it?
 
 [02:26:00] Robert Zimmerman:  
 The astronauts I've spoken to don't talk about that. They have not seen anything. I've talked to a lot of guys and gals, and they don't really report anything spectacular like that. What they do say is, you know, you do see that the things you see in space are space things which have to do like the aurora borealis. You've seen it from above, so you fly through it on the shuttle, so it looks different and it looks spectacular.
