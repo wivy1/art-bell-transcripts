@@ -172,7 +172,7 @@ Of course, yeah. Anyways, we got out there and we were attempting to follow the 
 Now I'm sure this will all ends well. That ends well, and I'm hoping this does end well. But right now is beginning to sound like a Darwin Award story. Continue, please.
 
 [00:31:15] Caller 2:  
-Right. Anyways, we tried to flank them, so we spaced out and crouched down. They appeared to be going right between us, from what I saw. It was it's hard explain. It looked like a shadow, like when you see people's shadows walking on the ground.
+Right. Anyways, we tried to flank them, so we spaced out and crouched down. They appeared to be going right between us, from what I saw. It was it's hard to explain. It looked like a shadow, like when you see people's shadows walking on the ground.
 
 [00:31:36] Art Bell:  
 Yes,
@@ -975,7 +975,7 @@ You'd really want to hear about this. This is really something good.
 Well, well, I mean, you could give me a hint here.
 
 [01:13:00] Caller 13 (Junia):  
-Well, it's a great work that has been given to mankind, but you need to be a serious seeker after truth. And from what I've been able to just gather from listening to you, intuitively, I sense that you are a seeker of the truth. And if you really want to know the answers to a lot of the questions you talk about on your program, it's in this work. It really is. I'm not a quackery. I mean, really.
+Well, it's a great work that has been given to mankind, but you need to be a serious seeker after truth. And from what I've been able to just gather from listening to you, intuitively, I sense that you are a seeker of the truth. And if you really want to know the answers to a lot of the questions you talk about on your program, it's in this work. It really is. I'm not a quacker. I mean, really.
 
 [01:13:29] Art Bell:  
 What is the work?
@@ -2297,7 +2297,7 @@ We'd do nothing but sit around, eat lima beans and peas, and scowl at each other
 Thank you very much. You have a good morning.
 
 [02:08:31] Art Bell:  
-Yeah, and very same to you. Lima beans, the foulest vegetable on earth. The texture, the smell, the very sight, the color. Everything about a lima bean is foul. Could the world be reduced to lima beans and peas and stuff like that? Not my world.
+Yeah, and the very same to you. Lima beans, the foulest vegetable on earth. The texture, the smell, the very sight, the color. Everything about a lima bean is foul. Could the world be reduced to lima beans and peas and stuff like that? Not my world.
 
 [02:10:20] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -2528,7 +2528,7 @@ Yes, Art.
 Hello.
 
 [02:22:08] Caller 33:  
-Second time in 17 years I got through. Anyway, we want to talk about this effect with regards to the Gulf Stream. I'm amazed. Right away, I thought that there must be something very active happening in the deep parts of our planet to have some kind of effect like this, and then when you mentioned, or another person on the program later mentioned the magnetic field shifting, that kind of confirmed the feeling that I had that we've got some big stuff happening deep down there.
+Second time in 17 years I got through. Anyway, we wanted to talk about this effect with regards to the Gulf Stream. I'm amazed. Right away, I thought that there must be something very active happening in the deep parts of our planet to have some kind of effect like this, and then when you mentioned, or another person on the program later mentioned the magnetic field shifting, that kind of confirmed the feeling that I had that we've got some big stuff happening deep down there.
 
 [02:22:42] Art Bell:  
 Well, now wait a minute. Our magnetic field has been oscillating, and it does normally. It's oscillated an awful lot more than normal. It really has.
