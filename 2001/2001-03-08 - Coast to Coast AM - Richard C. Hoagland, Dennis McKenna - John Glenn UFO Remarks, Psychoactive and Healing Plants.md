@@ -2024,7 +2024,7 @@ Yes,
 You know we're just getting closer and closer to a point where things are just going up, up, up, up, up, and things are just getting more complicated, and it's coming to a point at which we'll eventually, hopefully, on December 21st, 2012, enter a new era.
 
 [03:22:02] Art Bell:  
-Well, the 49th day, sir, the quickening. I got to run. Thank you very much for the call. You too. Take care. West of the Rockies, you're on the air. Good morning.
+Well, the 49th day, sir, the quickening. I've got to run. Thank you very much for the call. You too. Take care. West of the Rockies, you're on the air. Good morning.
 
 [03:22:10] Caller 16 (Andy):  
 Hello, Art. This is Andy from Clackamas, Oregon, listening to 1190 KEX.

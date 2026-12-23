@@ -563,7 +563,7 @@ But I looked to the east, maybe about oh, just 45 degrees, and I saw three black
 Triangles.
 
 [00:27:35] Caller 6:  
-And they were in the shape of a pure triangle, and they were making these incredible maneuvers, these 45-degree angle type turns and darting around, and they have no lights on them at all, and I heard no sound at all.
+And they were in the shape of a pure triangle, and they were making these incredible maneuvers, these 45-degree angle type turns and darting around, and they had no lights on them at all, and I heard no sound at all.
 
 [00:27:55] Art Bell:  
 Welcome to the club. You know, I got these guys from ABC here tonight, right? They're filming, right? And I just finished telling them in you know great detail the story, just like very nearly what you just told me.
@@ -701,7 +701,7 @@ Hey, got a sighting for you. It happened last summer.
 Oh.
 
 [00:33:16] Caller 8 (Matt):  
-Okay. I was taking my mom to the store. Went up to the stop sign, and to the left of me, we have an old college. There's a bell tower, and up above the bell tower, I kind of looked over, and something. It was huge. It was cigar-shaped. It was silver. It was so bright, the sun was hitting it.
+Okay. I was taking my mom to the store. Went up to the stop sign, and to the left of me, we have an old college, and there's a bell tower, and up above the bell tower, I kind of looked over, and something. It was huge. It was cigar-shaped. It was silver. It was so bright, the sun was hitting it.
 
 [00:33:33] Art Bell:  
 Right.
@@ -1052,7 +1052,7 @@ That's what you saw. You saw exactly what I saw.
 Yeah, it was huge.
 
 [00:42:10] Art Bell:  
-Incredible. Did you go out and tell people about it?
+That's incredible. Did you go out and tell people about it?
 
 [00:42:13] Caller 12 (Iris):  
 Yeah, I told people, but they think I'm crazy anyway, so it doesn't matter. But I know what I saw, so I'm not. No, I don't. You know, it doesn't bother me. But I know I saw something, and

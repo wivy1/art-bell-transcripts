@@ -1434,7 +1434,7 @@ Very interesting,
 People of Jewish descent, and people of Black descent. One time I was with a Black family; they had five generations with a great great grandmother over 100 years old, all of whom had experiences. It was amazing.
 
 [02:39:27] Art Bell:  
-All right, I think it. I'm sorry, caller. I cut him off by mistake. Whitley, I don't think people are going to come after you. Not not on this program. Okay,
+All right, I think it. I'm sorry, caller. I cut him off by mistake. Whitley, I don't think people are going to come in after you. Not not on this program. Okay,
 
 [02:39:39] Whitley Strieber:  
 Well I'm ready.
