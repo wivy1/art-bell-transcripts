@@ -3284,7 +3284,7 @@ Yeah, I guess so.
 In the batter's box.
 
 [02:39:30] Caller 21 (Josh and Omar):  
-Right. This the show that you had, like, I don't know, was maybe three years back. Was actually before I started listening. I just heard other you know copies of it when you replayed it with the guy. I think it was ex Area 51 employees is what you opened up the lines for.
+Right. This the show that you had, like, I don't know, it was maybe three years back. It was actually before I started listening. I just heard other you know copies of it when you replayed it with the guy. I think it was ex Area 51 employees is what you opened up the lines for.
 
 [02:39:44] Art Bell:  
 Oh, that's right. Yes, right.
