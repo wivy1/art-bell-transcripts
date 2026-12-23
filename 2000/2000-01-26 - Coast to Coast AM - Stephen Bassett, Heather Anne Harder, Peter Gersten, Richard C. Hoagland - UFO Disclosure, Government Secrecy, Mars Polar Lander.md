@@ -888,7 +888,13 @@ Well, I don't know. I mean, if you could ask a question, which you can, because 
 [01:36:19] Richard C. Hoagland:  
 Well, it's the same question that I'm going to have a major correspondent for a major newspaper, who is going to be at the press conference on the 25th, ask. Because although we are trying to arrange to be there and ask it ourselves, we may not succeed. But we this evening successfully planted the question with this major reporter who intends to ask in front of the entire press corps who are covering the premiere of the film on February 25th. So we'll have to see how this plays out, and as the next few minutes evolve, you'll see what the obvious question is. All right.
 
-The point of fact here is that this film, which is being directed by Bruce, I'm sorry, Brian De Palma, is a major sci-fi flick with $120 million behind it, produced by Disney, you know, put out forward by the by the Disney Corporation, right? Which happens also on ABC, et cetera, et cetera. I know. De Palma has never done a science fiction picture before. This is his first major sci-fi effort.
+The point of fact here is that this film, which is being directed by Bruce, I'm sorry, Brian De Palma, is a major sci-fi flick with $120 million behind it, produced by Disney, you know, put out forward by the by the Disney Corporation, right? Which happens also on ABC, et cetera, et cetera.
+
+[01:37:10] Art Bell:  
+I know.
+
+[01:37:11] Richard C. Hoagland:  
+De Palma has never done a science fiction picture before. This is his first major sci-fi effort.
 
 What is remarkable is the plot of the film. Without giving anything away, I can tell you categorically that it's basically a revisit of the most remarkable parts of Ray Bradbury's Martian Chronicles, the the plotline goes something like: NASA sends mission to Mars.
 
