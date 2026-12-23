@@ -2406,7 +2406,7 @@ It was the emotional anger inside me
 That blew out the lights. That's it. Okay, all right, all right. What do you guys think? Truth or trash?
 
 [01:22:53] Caller 21 (Sharon):  
-Oh, oh, oh! Just, I don't like it. I think it's trash, trash, trash.
+Oh, oh, oh! I just, I don't like it. I think it's trash, trash, trash.
 
 [01:23:00] Art Bell:  
 Okay, that's Sharon.

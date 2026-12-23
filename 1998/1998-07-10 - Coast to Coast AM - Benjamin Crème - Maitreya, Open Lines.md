@@ -2447,7 +2447,7 @@ Yeah.
 Well, why?
 
 [02:45:29] Caller 26 (Joseph):  
-Because seems like you're making a lot of money and stuff, going on all these cruises and trips, you know, to France and Egypt and all that stuff.
+Because it seems like you're making a lot of money and stuff, going on all these cruises and trips, you know, to France and Egypt and all that stuff.
 
 [02:45:39] Art Bell:  
 So that's why you would want to do it.
@@ -2870,7 +2870,7 @@ No.
 I mean, that's an awfully big. You know, I've done a lot of study on this guy in the last year and a half, and
 
 [02:59:00] Art Bell:  
-I don't even think we had to pay our dues. I mean, as far as I'm concerned,
+I don't even think we ought to pay our dues. I mean, as far as I'm concerned,
 
 [02:59:04] Caller 30 (Jeffrey):  
 I totally agree.
