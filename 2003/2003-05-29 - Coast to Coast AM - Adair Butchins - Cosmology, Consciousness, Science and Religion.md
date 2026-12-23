@@ -412,7 +412,7 @@ Now the Copernican principle is very interesting. It basically says that there i
 I buy that as one possibility.
 
 [00:50:15] Adair Butchins:  
-It is sometimes known as the principle of mediocrity. It was first postulated in the 16th century by a gentleman called Giordano Bruno.
+And it is sometimes known as the principle of mediocrity. It was first postulated in the 16th century by a gentleman called Giordano Bruno.
 
 [00:50:29] Art Bell:  
 You mean, so we're here as a matter of mediocrity, just simply occurring?
@@ -1241,7 +1241,7 @@ Yeah, one of the first, no doubt. Adair, hold on, please. We're at a break here 
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:07:09] Art Bell:  
-An angel's kiss in spring, not in Adair Butchins' universe, not in the summer or the fall or the winter or any other time either. No angels' kiss. Anyway, we're going to turn the phone lines over to you in a moment, and this should be very interesting. So if you'll just stay right where you are.
+An angel's kiss in spring, not in Adair Butchins' universe, not in the summer or the fall or the winter or any other time either. No angels to kiss. Anyway, we're going to turn the phone lines over to you in a moment, and this should be very interesting. So if you'll just stay right where you are.
 
 Man, this is weird. I mean, this is really weird. What we're experiencing right now, ladies and gentlemen, let me explain to you what's going on. Adair Butchins in Great Britain. I'm explaining to you at the same time. You may recall at the beginning of the program, I told you all that we are being attacked virtually by the sun right now, that our sun is throwing particles at us as a result of some really major flares. I mean, we're just having some incredible flares right now. I just looked at the A-index, which is 34. The K-index is five. We're having a major geomagnetic storm, and I told the network folks at the beginning of the program that there had been satellite dropouts on TV, and we're more of a narrow band than TV, and that we could have dropout problems on our own. And sure enough, I got a call during the break saying, " Hey, we were off for 90 seconds. We lost the satellite for 90 seconds." Then I got another call just as we came out of break saying, " Well, hey, you're off. You're not on at all." And so I said, okay, you know what? I'm going to roll some music. Let me know when we're back on, and that's what I did. And here we are back on. And I'm telling you right now that what we're experiencing, almost certainly, I just checked the uplink numbers and looked at everything, and everything's just fine. We're transmitting fine, but we're being bombarded so hard from the sun right now. And there are some who say, well, the sun's not out. How can that be? You see, the sun erupts, and then the Earth gets hit later. In other words, the sun spits, and 90 million miles later, 91 million miles later, we get hit. And we're being hit right now with this very large geomagnetic storm. So that had us off the air, and for all I know, we could come and go some more, but that's the situation. So if you noticed a discontinuity in the radio program for 90 seconds, and then as we came back, that's what's going on, folks. Certainly that's the best guess. We will notice some power interruptions, and certainly the power grids across the U.S. are being affected by what's going on right now. And as I told you at the beginning of the program, you're going to want to watch for aurora, which could appear in the night sky. Usually you're going to watch the northern skies, depending on where you are, possibly even the southern skies. Even as far south a latitude as we're in here in the desert, we were able to see blood red skies just a few years ago when we had a similar development. But to have that in the middle of cycle 23 right now is just astounding. I mean, what's going on with sun right now is absolutely astounding, and the dropouts you heard in the program are due to exactly that incredible phenomena here in the middle of the night. So let's see if Adair Butchins is still there. Are you there, Adair?
 
@@ -1438,7 +1438,7 @@ The crew from Undernet Coast to Coast chat room sends a huge hello.
 A huge hello back.
 
 [02:23:00] Caller 6:  
-Mr. Butchins, I understand the universe is expanding and that it's growing faster and faster.
+Mr. Butchins, I understand that the universe is expanding and that it's growing faster and faster.
 
 [02:23:06] Adair Butchins:  
 That is the latest observation. Yes.
@@ -1492,7 +1492,7 @@ That's right. Yes.
 Is that correct? But at the same time, you don't believe in the power of prayer.
 
 [02:27:40] Adair Butchins:  
-That's quite right. I wouldn't say I believe exact. I postulated an idea of a parallel universe, but no, I don't think any real result.
+That's quite right. I wouldn't say I believe exact. I postulated an idea of a parallel universe, but no, I don't think any real results.
 
 [02:27:53] Art Bell:  
 Oh boy, are you about to get an example? Okay, ma'am.
@@ -1660,7 +1660,7 @@ Yeah.
 And does that mean the universe is about the size of your average suburban house lot?
 
 [02:36:27] Adair Butchins:  
-Well, no. But when we get back to the Big Bang, what we're talking about now is the observable universe. And as we go back in time towards the Big Bang, that shrinks and shrinks and shrinks and becomes denser and denser. But this is the part of the universe that, in theory, we could observe. All the rest of the universe is just is still there. It's not the whole universe itself that's going shrinking down. It's that part of it that we can see. Okay. That's what people talking about the size of the universe. They mean the size of the observable universe. The observable the universe is infinite. All the whole mass of the universe, the universe will still be there.
+Well, no. But when we get back to the Big Bang, what we're talking about now is the observable universe. And as we go back in time towards the Big Bang, that shrinks and shrinks and shrinks and becomes denser and denser. But this is the part of the universe that, in theory, we could observe. All the rest of the universe is just is still there. It's not the whole universe itself that's going shrinking down. It's that part of it that we can see. Okay. That's what people talk about, the size of the universe. They mean the size of the observable universe. The observable the universe is infinite. All the whole mass of the universe, the universe will still be there.
 
 [02:37:11] Adair Butchins:  
 But it's easier to look at the size of the observable universe to be able to tell people or explain exactly what is happening.
