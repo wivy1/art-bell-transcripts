@@ -1509,10 +1509,10 @@ I'm sure they were.
 It was a finalist for their Pulitzer Prize.
 
 [02:29:53] Art Bell:  
-All right, Professor. Congratulations, and I read a little from the book so people could understand. It is so eminently digestible, not stuffed up at all, Professor. Thank you for being here, and we'll do it again soon. Take care, my friend.
+All right, Professor. Congratulations, and I read a little from the book so people could understand. It is so eminently digestible, not stuffed up at all. Professor, thank you for being here, and we'll do it again soon. Take care, my friend.
 
 [02:30:09] Michio Kaku:  
-Okay, anytime.
+Okay, anytime. Good night.
 
 [02:30:10] Art Bell:  
-Good night. That's a brilliant, brilliant man, Professor Michio Kaku, and that's about it for me tonight, folks. I'm sorry I didn't get to the calls that I had waiting. Perhaps it is as well. Please, the hour that's coming up is going to be a repeat of what I had to say about the loss of my very dear wife, and so, though there are some difficult moments in it, I would ask you, as one gentleman obviously did in Oregon, do not call the sheriff's department, please. I think I'll be okay.
+That's a brilliant, brilliant man, Professor Michio Kaku, and that's about it for me tonight, folks. I'm sorry I didn't get to the calls that I had waiting. Perhaps it is as well. Please, the hour that's coming up is going to be a repeat of what I had to say about the loss of my very dear wife, and so, though there are some difficult moments in it, I would ask you, as one gentleman obviously did in Oregon, do not call the sheriff's department, please. I think I'll be okay.

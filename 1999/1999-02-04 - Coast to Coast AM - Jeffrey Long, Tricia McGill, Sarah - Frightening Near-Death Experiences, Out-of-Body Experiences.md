@@ -127,7 +127,7 @@ Yeah, you know what's interesting, Art, is that even a few years ago, the NDE re
 Of course there are. I mean, and I've got to-of course it is. More than embarrassing. I've got to be honest with you. If I were to have an NDE negative, I'm not sure I could talk about it. I'm really, honestly, not sure I could talk about it or would talk about it.
 
 [00:13:52] Jeffrey Long:  
-Well, Art, you're absolutely right, and that's what essentially all frightening NDE experiencers have run into. First of all, I want to explain a little bit why I call it frightening instead of negative. You know, Art, words are a real problem whenever I talk about NDEs, and let me explain that. When you call an experience " quote negative" unquote, that implies that it has no value and it cannot be beneficial, but our terrifying NDEs have as great a potential for transforming people's lives as any blissful experiences. But goodness knows, Art, it takes a whole lot of courage to work them through. It's tougher than a blissful experience, believe me.
+Well, Art, you're absolutely right, and that's what essentially all frightening NDE experiencers have run into. First of all, I want to explain a little bit why I call it frightening instead of negative. You know, Art, words are a real problem whenever I talk about NDEs, and let me explain that. When you call an experience " quote negative" unquote, that implies that it has no value and it cannot be beneficial, but Art, terrifying NDEs have as great a potential for transforming people's lives as any blissful experiences. But goodness knows, Art, it takes a whole lot of courage to work them through. It's tougher than a blissful experience, believe me.
 
 [00:14:30] Art Bell:  
 Well, Dannion talked frequently of his, and one of the things that he always said, and many experiencers say, is that they experience a full life review, that they are made to feel things that they did to people, as those people felt them, and that is a frightening prospect because we are all somewhat less than perfect, me included. And I sure have hurt some people in my life. I know it, and if I had to feel what they felt from me, it would be horrifying.
@@ -1660,7 +1660,7 @@ Well, just sort of like Sarah, it's I go through it's basically like a three ste
 Are these brought on in what you think is a dream state, or did you really have a physical?
 
 [01:49:32] Caller 1 (Alan):  
-No, there has never been any physical death experience. It's all bit. It's. I don't know if it's hypnosis, like self hypnosis, or it just sort of comes on and it just happens. It's just I die, you know, and I know it's happening. And you know, some people there, you know, don't really understand it. But
+No, there has never been any physical death experience. It's all bit. It's. I don't know if it's hypnosis, like self hypnosis, or it just sort of comes on and it just happens. It's just I die, you know, and I know it's happening. And you know, some people say, you know, don't really understand it. But
 
 [01:49:55] Art Bell:  
 All right, Doctor Long, very much like yours, except with the difference that his were progressive. In other words, you pick up where you left off.
@@ -1879,7 +1879,7 @@ It's exactly what it is, Doctor Jeff Long and Doctor Tricia McGill are here. Doc
 Oh, are we back on?
 
 [02:02:06] Art Bell:  
-I don't. Are you there?
+I don't know. Are you there?
 
 [02:02:08] Tricia McGill:  
 Yeah, we're here.
@@ -2234,7 +2234,7 @@ And I was always standing up these steps, and I was like frozen. These two great
 Yep.
 
 [02:30:48] Caller 5:  
-And there was a great big like a void there. And as I'm standing there, I see this little pulse of light. And it started out real small, and as it was getting bigger, you can hear like thumps. You know what I mean? It's like not like a heartbeat, but you know it was coming. It would get bigger and bigger. And the next thing you know, it's filling the screen. I mean, this whole inlet or whatever you want to talk. And when one would speak, the stuff would come out of the screen like okay. And then when ever speak, the center would speak. These other beings around it would speak too. They were called well. It was I was told that they called the seven thunders, or the seven perfect pearls. Okay.
+And there was a great big like a void there. And as I'm standing there, I see this little pulse of light. And it started out real small, and as it was getting bigger, you can hear like thumps. You know what I mean? It's like not like a heartbeat, but you know it was coming. It would get bigger and bigger. And the next thing you know, it's filling the screen. I mean, this whole inlet or whatever you want to talk. And when one would speak, the stuff would come out of the screen like okay. And then when ever speak, the center would speak. These other beings around it would speak too. They were called well. It was I was told that they were called the seven thunders, or the seven perfect pearls. Okay.
 
 [02:31:27] Tricia McGill:  
 The what?
@@ -2483,4 +2483,4 @@ Okay. Good night.
 Good night.
 
 [02:40:16] Art Bell:  
-Night all. All right. Well, there you have it, folks. Yeah, I heard things tonight that I have never heard before. I was so compelled by Sarah's story. I guess that unfolded over a period of what about an hour and a half, two hours. I really, I've never heard anything like that in my life before, and then some of the subsequent stories as well. Probably the best show that we've done on this subject ever. Anyway, any of you who would like a copy of this program, please do not email me. Please do not fax me. I'm buried in all of that stuff. You can call 24 hours a day, 1-800-917-4278. That's 1-800-917-4278. And remember, if you're of a mind, do it. Later today, just literally hours from now, between one and four o'clock Pacific, one and four in the afternoon, Pacific time, we're going to tape Dreamland with Budd Hopkins. That's going to be another one you're not going to want to miss. So, anybody participating will then hear themselves on Sunday, and you can get it on `broadcast.com`, right through my website. One and four today, Budd Hopkins from the high desert, night all.
+Night all. All right. Well, there you have it, folks. Yeah, I heard things tonight that I have never heard before. I was so compelled by Sarah's story. I guess that unfolded over a period of what about an hour and a half, two hours. I really, I've never heard anything like that in my life before, and then some of the subsequent stories as well. Probably the best show that we've done on this subject ever. Anyway, any of you who would like a copy of this program, please do not email me. Please do not fax me. I'm buried in all of that stuff. You can call 24 hours a day, 1-800-917-4278. That's 1-800-917-4278. And remember, if you're of a mind to do it, later today, just literally hours from now, between one and four o'clock Pacific, one and four in the afternoon, Pacific time, we're going to tape Dreamland with Budd Hopkins. That's going to be another one you're not going to want to miss. So, anybody participating will then hear themselves on Sunday, and you can get it on `broadcast.com`, right through my website. One and four today, Budd Hopkins from the high desert, night all.

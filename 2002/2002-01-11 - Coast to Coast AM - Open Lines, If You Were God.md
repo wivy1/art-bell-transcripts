@@ -135,7 +135,7 @@ Ah.
 Or go farther.
 
 [00:23:06] Art Bell:  
-Somehow, I think there's a big hitch in this one, but I don't know. Space-faring cat. I'll have to think about that. Anyway, you have a question, sir?
+Somehow, I think there's a big hitch in this one, but I don't know. Spacefaring cats. I'll have to think about that. Anyway, you have a question, sir?
 
 [00:23:16] Caller 4:  
 Yes. About a year ago, you interviewed a gentleman, a self-made millionaire. I believe he made his millions from selling an invention of a type of toy. Who is going to try to launch himself into low altitude Earth space?
@@ -522,7 +522,7 @@ Glad you're through. Where are you?
 I'm in St. Augustine, Florida. My name is Kathy.
 
 [00:36:09] Art Bell:  
-Hi, Kath.
+Hi, Kathy.
 
 [00:36:09] Caller 10 (Kathy):  
 And I tell you, I do want to give a legitimate answer to your question.
@@ -624,7 +624,7 @@ Yes.
 Yes, this is Loella, and I'm listening to you on KNYE 95.1 in Pahrump.
 
 [00:38:47] Art Bell:  
-Yes. How you doing? Thank you.
+Yes. How are you doing? Thank you.
 
 [00:38:50] Caller 12 (Loella):  
 Hi. And if I were God, I would eliminate hate, greed, envy, jealousy, and hunger.
@@ -1302,7 +1302,7 @@ That is the question.
 What would you do?
 
 [01:11:29] Art Bell:  
-No, no, no, no. Do different. Yeah, do differently.
+No, no, no, no. Do differently. Yeah, do differently.
 
 [01:11:32] Caller 23 (Fritz):  
 I would speed up the whole process so we can get this fiasco we call life over with.
@@ -2562,7 +2562,7 @@ Learning how to be content with your dissatisfaction-I'm going to have to consid
 Well, can't get no satisfaction. Being human beings, we're imperfect, so we can't. There would never be any satisfaction to being perfect. That's just an illusion.
 
 [02:09:48] Art Bell:  
-Well, I know, but we always strive. And if you accept your state of dissatisfaction, you have resigned yourself to the fact that you are going to be in this condition always.
+Well, I know, but you always strive. And if you accept your state of dissatisfaction, you have resigned yourself to the fact that you are going to be in this condition always.
 
 [02:10:00] Caller 44:  
 Well, I don't know if it's necessarily an acceptance of it, but more of
