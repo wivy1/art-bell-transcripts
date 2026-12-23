@@ -1534,13 +1534,13 @@ Yeah, I mean, I would say dream on. You know, I mean, it's very real. It's very 
 [02:25:14] Art Bell:  
 Actually, that's exactly the way they feel, and they say so unabashedly. And I understand. West of the Rockies, you're on the air with Stuart Wilde. Hello.
 
-[02:25:25] Caller 4:  
+[02:25:24] Caller 4:  
 Hello.
 
 [02:25:25] Art Bell:  
 Hi there.
 
-[02:25:25] Caller 4:  
+[02:25:26] Caller 4:  
 Hi, Stuart. Your show is wonderful. I'm so so fascinated listening to you and listening to everybody calling in. My question is rather a personal one. I've been meditating quite a lot in the last, God, ever since I was maybe five or six years old. It's always come naturally to me. And as I got older, I took some classes in trance work and in you know deeper meditation techniques. And I had some extremely frightening experiences, mostly on my own actually. And they would happen before I'd go to bed. And it would be, I would be half awake and half asleep, but totally aware of my consciousness. And I would get this intense, almost painful sound in my ears, almost like a jet propeller trying to take off from my head.
 
 [02:26:26] Stuart Wilde:  
