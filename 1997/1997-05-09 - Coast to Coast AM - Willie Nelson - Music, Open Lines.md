@@ -2428,10 +2428,10 @@ I do too.
 You do too. Stay right there.
 
 [01:55:53] Willie Nelson:  
-All right.
+All right. Don't hang up.
 
 [01:55:53] Art Bell:  
-Don't hang up. No, don't hang up. We'll be right back.
+No, don't hang up. We'll be right back.
 
 [01:56:24] Art Bell:  
 That because it seems like no matter how good a person or bad a person you are, if you're public enough, there's somebody who doesn't like you enough to probably try to do you harm. And do you think about that?
