@@ -1558,7 +1558,13 @@ Oh, Millennium, yes.
 Okay, that's a heavy. And now we have a new one called Prey. I caught the first episode of that tonight. Both of these shows seem to deal with this viewer imaging type of thing that you've been talking about with some of your guests, and I was just kind of wondering if you have a comment on that.
 
 [01:30:32] Art Bell:  
-All right, let's get it. Thank you very much, Bruce. Millennium is one heavy-duty series. Yes. No question about it. And you mentioned another. Are you keeping up on these? Have you seen them? Are you?
+All right, let's get it. Thank you very much, Bruce. Millennium is one heavy-duty series.
+
+[01:30:41] Bruce Rux:  
+Yes.
+
+[01:30:42] Art Bell:  
+No question about it. And she mentioned another. Are you keeping up on these? Have you seen them? Are you?
 
 [01:30:47] Bruce Rux:  
 I keep up on them as best I can. Yeah, I don't see every episode, but I do tune in periodically. Prey I have not yet heard of. I guess it just started.
@@ -1681,7 +1687,13 @@ Well, I guess you're in the business; you know what goes on, and so on. So.
 Well, yeah, I've been on TV, and I can tell you, it really is a bore. And if that's a bore, I wonder what motion pictures are like because it's even worse. Anyway, I'm trying to reserve that line away for Hollywood. Now, I will insist that only those of you in Hollywood wishing to take on Bruce call that line area code 702-727-1222, and the higher placed you are, the better. Directors. We'd love to hear from you. Directors, producers, scriptwriters, people like that. We'll see what we get. On my Hollywood line, you're on the air. Hello.
 
 [01:35:24] Caller 10 (Scott Nourse):  
-Hi, Art. Hi. My name is Scott Nourse. I actually produced a web show some time back called Eon-4. I don't know if you were familiar with.
+Hi, Art.
+
+[01:35:25] Art Bell:  
+Hi.
+
+[01:35:25] Caller 10 (Scott Nourse):  
+My name is Scott Nourse. I actually produced a web show some time back called Eon-4. I don't know if you were familiar with.
 
 [01:35:32] Art Bell:  
 Are you in Hollywood?
@@ -1786,7 +1798,7 @@ You had lots of good luck getting material and getting.
 Oh yeah, in fact, you know, things were just falling into places. We were getting all kinds of participation from JPL and NASA. You know what surprised me?
 
 [01:40:56] Art Bell:  
-You know what? What? I get the same thing. I'm not kidding. I if I want an NASA spokesman, I get them. Whenever I want, I get. As this show has built, now
+You know what? What? I get the same thing. I'm not kidding. I if I want an NASA spokesman, I get them. Whatever I want, I get, as this show has built, now
 
 [01:41:07] Caller 10 (Scott Nourse):  
 Amazing, isn't it?
