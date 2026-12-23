@@ -491,10 +491,10 @@ In co-masonry, in masonry for men and women, as well as the more traditional mal
 How is your witchcraft greeted by the Freemasons?
 
 [00:34:39] Debbie Anderson:  
-We don't discuss it a lot. We don't discuss religion at all. Much there is broom
+We don't discuss it a lot. We don't discuss religion at all much. There is...
 
 [00:34:45] Art Bell:  
-Closet.
+Broom closet?
 
 [00:34:46] Debbie Anderson:  
 The broom? No, it's not the broom closet. No, it's known that we're witches, and as a matter of fact, I sent out an email today. Once it came up on your website that I was going to be on this evening to all the members of my lodge, saying I'm going to be on Art Bell. I'm so excited, and please, if you happen to be up at midnight, it would be great if you tuned in and listened. But we really, one of the things that makes some of some of the French order, Masonic groups different is we accept atheists with open arms as well as people who have a religious belief, and it doesn't matter what the religious belief is or the lack thereof. We're we're all brothers and sisters.

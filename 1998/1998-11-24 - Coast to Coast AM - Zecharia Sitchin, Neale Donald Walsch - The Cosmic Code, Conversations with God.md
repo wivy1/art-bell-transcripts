@@ -460,7 +460,7 @@ And it went from there.
 So that's an amazing story. So you sort of just let it be a test. You - no fancy stuff. You just put a little sheet of paper on there and said, "Here, read."
 
 [01:05:04] Neale Donald Walsch:  
-Not even a covering letter. I literally tore off the bottom of the legal pad I was writing on, stuck it into the typewritten document, and just put that in there. Read any ten pages. Neale Donald Walsch and my phone number, and that was it.
+Not even a covering letter. I literally tore off the bottom of the legal pad I was writing on, stuck it into the typewritten document, and just put that in there. Read any ten pages. N. D. Walsch and my phone number, and that was it.
 
 [01:05:23] Art Bell:  
 There is a phrase used for what some people would suggest. What you do is channeling. Is that not a fair description, or is that a fair description?
