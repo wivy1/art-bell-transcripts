@@ -626,10 +626,10 @@ No.
 Uncle Buck.
 
 [01:18:06] Art Bell:  
-I never saw Uncle Buck, so I don't. You
+I never saw Uncle Buck, so I don't know.
 
 [01:18:07] Caller 9:  
-See it. You'll see her. She's the oldest daughter.
+You see it. You'll see her. She's the oldest daughter.
 
 [01:18:12] Art Bell:  
 My, I'm sorry. I never even heard of the movie.

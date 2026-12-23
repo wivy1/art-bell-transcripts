@@ -244,10 +244,10 @@ Oh, really?
 Yeah, save it, save it for my next one.
 
 [00:33:09] Caller 2:  
-Okay. I
+Okay.
 
 [00:33:09] Art Bell:  
-Love them, as you know.
+I love them, as you know.
 
 [00:33:11] Caller 2:  
 Okay.
