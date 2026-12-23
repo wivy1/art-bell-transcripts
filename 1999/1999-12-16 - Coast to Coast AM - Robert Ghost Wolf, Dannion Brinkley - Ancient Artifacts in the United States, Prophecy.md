@@ -233,7 +233,10 @@ And so for me, when I watched it is transforming this man. And when I watched it
 I hear you, man. All right, everybody hold on, and I recommend if you want to know, if you really want to know what we're talking about here, go to my website or the `wolflodge.net` website. And all right, for those of you trying to get to the photographs, even our website, which has tremendous amount of bandwidth, is being completely bogged down right now with people trying to see the photographs, so they're loading slowly. Bear with us. You can see them on one of two websites, mine or the Ghost Wolf Lodge dot net. Is that right, Robert?
 
 [00:16:23] Robert Ghost Wolf:  
-`wolflodge.org`. O-R-G. O-R-G.
+`wolflodge.org`. O-R-G.
+
+[00:16:25] Art Bell:  
+O-R-G.
 
 [00:16:26] Art Bell:  
 Okay, thank you. Both even my site I notice is bogging down right now.
@@ -242,7 +245,10 @@ Okay, thank you. Both even my site I notice is bogging down right now.
 But they can always go to Dannion dot com and.
 
 [00:16:34] Art Bell:  
-Okay, that was another one. Okay, you don't have the photographs. He's got nice pictures of himself.
+Okay, that was another one. Okay, you don't have the photographs.
+
+[00:16:38] Robert Ghost Wolf:  
+He's got nice pictures of himself.
 
 [00:16:40] Dannion Brinkley:  
 Yeah, yeah. I mean, I got them all around. So just put me up for a moment.
@@ -1412,7 +1418,7 @@ I mean, this wasn't just something that they covered over in a scurry with rocks
 All right. First time caller line, you're on the air with Robert Ghost Wolf and Art Bell. Good morning.
 
 [01:46:51] Caller 7:  
-Yeah, Art, I really love the show. We do a great job, and thank you. And Robert, this is really interesting subject tonight.
+Yeah, Art, I really love the show. You do a great job, and thank you. And Robert, this is a really interesting subject tonight.
 
 [01:47:01] Robert Ghost Wolf:  
 Thank you.
