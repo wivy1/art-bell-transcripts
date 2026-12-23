@@ -3166,7 +3166,7 @@ Thank you very very much for the call.
 You betcha! Happy New Year.
 
 [02:24:32] Art Bell:  
-Take care. Well, I hope it's going to be a happy one. A wild card line. You're on the air.
+Take care. Well, I hope it's going to be a happy. I hope it's going to be a happy one. A wild card line. You're on the air.
 
 [02:24:39] Caller 54 (Catherine):  
 Oh hi, Art.
