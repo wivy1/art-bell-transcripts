@@ -445,7 +445,13 @@ No, I actually, what I'll do is I'll give her a case of acne, and then he doesn'
 That's just as it is. You are so bad.
 
 [00:14:57] Caller 4 (Ten):  
-You're bad. You're worse than I am. But you are the best thing in radio.
+You're bad. You're worse than I am.
+
+[00:14:59] Art Bell:  
+Hey.
+
+[00:15:00] Caller 4 (Ten):  
+But you are the best thing in radio.
 
 [00:15:01] Art Bell:  
 All right. Well, thanks for the call.
@@ -556,7 +562,7 @@ It was Horowitz emerging viruses, and I'm not sure, but yeah, you're right. I re
 It was several years ago, and I'm trying to locate either if I could get a copy of the tape, or if you can recall the book that he wrote, because I searched libraries.
 
 [00:22:38] Art Bell:  
-Okay, well, you can absolutely. Well, there's two ways to handle it. One is you can call the number, the 800 number, and get a tape. Ask for the last Dr. Horowitz.
+Okay, well, you can absolutely. Well, there's two ways to handle it. One is you can call the number, the 800 number, and get a tape. Ask for the last Dr. Horowitz guest.
 
 [00:22:48] Caller 6:  
 Are we talking about David Horowitz, right?
