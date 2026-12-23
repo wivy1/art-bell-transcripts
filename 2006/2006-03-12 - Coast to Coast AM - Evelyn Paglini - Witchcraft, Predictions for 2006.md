@@ -353,7 +353,7 @@ Son has also been licensed. His call sign's KD.
 No, no, no, no, no, no, no. Don't do that. That'll identify your location, sir.
 
 [00:22:19] Caller 6:  
-Oh, okay. And he started a program called Ham Kids to start to get youth involved. We get into the hobby, and there isn't many youth.
+Oh, okay. And he started a program called Ham Kids to start to get youth involved. We got into the hobby, and there isn't many youth.
 
 [00:22:28] Art Bell:  
 No, there isn't. There certainly are not. And my question would be, how is he doing it? What enticement, when he talks to other young people, is he using?

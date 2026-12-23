@@ -239,7 +239,7 @@ From your point of view, if you could go back in time and stop that broadcast an
 No, I don't think I would do that. If you're really worried about letting the aliens know that we're here, stopping this broadcast doesn't strike me as the right thing to do. The thing you want to stop is our television and our military radar, and there's probably going to be some opposition to stopping either one of those.
 
 [00:12:44] Art Bell:  
-Oh, FM stations too, I bet.
+Oh, FM radio stations too, I bet.
 
 [00:12:46] Seth Shostak:  
 Also, FM radio stations. So turn them all off. We'll be okay.
@@ -556,7 +556,7 @@ Okay. Let me interject one quick thing. Suppose this signal was received by some
 Yeah. Well, you have the same problem because the chances that they're in the beam now are actually smaller because they're closer and the beam is smaller.
 
 [00:31:47] Richard C. Hoagland:  
-Well, let me, you know, again, we're backing up to assumptions. Let me follow what Art just said. My theory about this, if it is real, that it has nothing to do with the signal being intercepted and returned, et cetera, et cetera. It is that someone has decided it is time to respond in an idiom that we understand, and they took the most well-known message we ever sent, the first radio SETI signal we ever sent, and they basically laid it out with modifications to describe something they want us to think about as part of an acculturation. If aliens have been wandering around, if the UFO phenomenon is representative of someone looking us over since the 1940s, if not before, then we don't have to consider that they received this out there at all. They would have been able to pick it up on the equivalent of CNN, although CNN didn't exist in 1974.
+Well, let me, you know, again, we're backing up to assumptions. Let me follow what Art just said. My theory about this, if it is real, that it has nothing to do with the signal being intercepted and returned, et cetera, et cetera. It is that someone has decided it is time to respond in an idiom that we understand, and they took the most well-known message we ever sent, the first radio SETI signal we ever sent, and they basically laid it out with modifications to describe something they want us to think about as part of an acculturation. If aliens had been wandering around, if the UFO phenomenon is representative of someone looking us over since the 1940s, if not before, then we don't have to consider that they received this out there at all. They would have been able to pick it up on the equivalent of CNN, although CNN didn't exist in 1974.
 
 [00:32:45] Art Bell:  
 And by the way, was it really on Fox, Seth?
@@ -648,7 +648,7 @@ All right. Well, let me just throw out a few things here. I mean, we're into des
 That is why they put it there, though.
 
 [00:37:36] Seth Shostak:  
-It may be. It saves the city perhaps some paint jobs, but, you know, if you found the Arecibo message sprayed on the side of a subway car in New York, you probably wouldn't leap to the conclusion that this was a message from extraterrestrials. And but I find that this grain graphics is very similar because to begin with you can only do it six months, if not even that, six months of the year, which who would want a communication mode where you had to wait until it was crop season? They always do it at night. And by the way, kind of an interesting thought. I'd be interested to hear what Richard has to say to this. The crop circles were a little bit late in showing up in Britain this year, the crop circle season, as they call it there, got started very late, and that's maybe not coincidental because the government, being afraid of foot and mouth disease, had levied large fines on anybody who was caught walking into a field because they would spread the contagion. So you know that sounds like something that the aliens were keyed into too. They didn't walk on the field.
+It may be. It saves the city perhaps some paint jobs, but, you know, if you found the Arecibo message sprayed on the side of a subway car in New York, you probably wouldn't leap to the conclusion that this was a message from extraterrestrials. And but I find that this grain graphics are very similar because to begin with you can only do it six months, if not even that, six months of the year, which who would want a communication mode where you had to wait until it was crop season? They always do it at night. And by the way, kind of an interesting thought. I'd be interested to hear what Richard has to say to this. The crop circles were a little bit late in showing up in Britain this year, the crop circle season, as they call it there, got started very late, and that's maybe not coincidental because the government, being afraid of foot and mouth disease, had levied large fines on anybody who was caught walking into a field because they would spread the contagion. So you know that sounds like something that the aliens were keyed into too. They didn't walk on the field.
 
 [00:38:42] Richard C. Hoagland:  
 Let me pick up on that. Seth has made a very interesting point, Art. In fact, Linda discussed this with O'Reilly on Fox tonight because he asked the same question.
@@ -660,7 +660,7 @@ Well, here's an interesting idea. I have actually seen the graphs which compare 
 Yes,
 
 [00:39:02] Richard C. Hoagland:  
-And it's true there are fewer total numbers of circles, but they didn't start later. There just are fewer numbers of them. Now think about this: you got a bunch of hoaxers who, you know, scramble around in the middle of the night and invade farmers' fields and make these things. Right? That's the model.
+And it's true there are fewer total numbers of circles, but they didn't start later. There just are fewer numbers of them. Now think about this: you've got a bunch of hoaxers who, you know, scramble around in the middle of the night and invade farmers' fields and make these things. Right? That's the model.
 
 [00:39:19] Art Bell:  
 Yes.
