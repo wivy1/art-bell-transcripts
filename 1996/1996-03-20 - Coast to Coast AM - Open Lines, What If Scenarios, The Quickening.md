@@ -96,10 +96,10 @@ I had Clyde.
 Clyde.
 
 [00:27:56] Caller 2:  
-Yeah. As
+Yeah.
 
 [00:27:57] Art Bell:  
-In Bonnie and Clyde.
+As in Bonnie and Clyde.
 
 [00:27:58] Caller 2:  
 As in Bonnie and Clyde.

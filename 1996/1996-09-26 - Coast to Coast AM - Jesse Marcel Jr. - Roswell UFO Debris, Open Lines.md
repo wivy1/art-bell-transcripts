@@ -443,13 +443,7 @@ Were there pieces? Now, now, I'm imagining there were quite a few GIs out there 
 Oh, certainly. As a matter of fact, you know, there was much of it that we dumped on the kitchen floor that we later jokingly thought that well, we probably my mother probably swept some of it out the back door.
 
 [00:25:51] Art Bell:  
-In other words, a few little pieces might have been left
-
-[00:25:57] Jesse Marcel Jr.:  
-From gathering
-
-[00:25:57] Art Bell:  
-Them up.
+In other words, a few little pieces might have been left from gathering them up.
 
 [00:25:58] Jesse Marcel Jr.:  
 As a matter of fact, about that time, approximately, we had laid a concrete slab in back of the kitchen door to mount a Bendix washing machine. Oh no! And we thought that well, you know, if this happened before we laid that slab, there might be some of this underneath the slab, but I later talked to my dad. He said, "No, we laid this slab after this happened." So, means that's what
