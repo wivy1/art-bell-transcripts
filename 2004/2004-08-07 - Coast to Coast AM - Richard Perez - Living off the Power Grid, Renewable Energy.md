@@ -256,7 +256,7 @@ No, I am. What I am is a spokesperson, sir, a talking head. That's what I am. Pe
 Well, do me a favor. If I can't get in tomorrow night, ask Dr. Greer about the whole DMT connection, because I really believe that that's part of the riddle. You know, McKenna said, "Hey, there's no more standing on these lonely hilltops."
 
 [00:26:06] Art Bell:  
-Well, all right. You know, for you, sir, I am going to ask Dr. Greer. Bearing in mind, this is an emergency room surgeon, right? An emergency room doctor, and so I'm gonna talk to this doctor tomorrow night in your behalf, and I'm gonna say, hey, doc, what do you think about taking some DMT and meeting up with the aliens?
+Well, all right. You know, for you, sir, I am going to ask Dr. Greer. Bearing in mind, this is an emergency room surgeon, right? An emergency room doctor, and so I'm gonna talk to this doctor tomorrow night on your behalf, and I'm gonna say, hey, doc, what do you think about taking some DMT and meeting up with the aliens?
 
 [00:26:27] Caller 4:  
 Nice, nice. Well, hey, man, I'll tell you what, you have a good one, and who's your guest tonight, anyway?
@@ -673,10 +673,10 @@ Yeah, across the inlet there.
 Really?
 
 [00:40:49] Caller 11 (Dave):  
-It erupted back in '93 and it dumped a whole bunch of ash on us there in Anchorage, but it's.
+It erupted back in '93 and it dumped a whole bunch of ash on us here in Anchorage, but it's.
 
 [00:40:55] Art Bell:  
-Oh yeah, I absolutely did hear about that. What's the latest? Are they really expecting it?
+Oh yeah, I absolutely did hear about that. What's the latest? Are they really expecting it to?
 
 [00:41:01] Caller 11 (Dave):  
 Well, it sort of quieted down. We had a lot of earthquakes. We got a big lake up there now. We never had the lake before, and it was-it's kind of-they had a picture in the paper here.
