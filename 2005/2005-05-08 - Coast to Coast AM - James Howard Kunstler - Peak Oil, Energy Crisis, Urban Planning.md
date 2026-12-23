@@ -81,7 +81,7 @@ Hi, my name's Steve in San Francisco.
 Yes.
 
 [00:24:43] Caller 2 (Steve):  
-And I heard on Democracy Now!, they reported that the oil companies, like I guess Exxon or Mobil, I'm not sure, but they were 44% profit in the past-
+And I heard on Democracy Now!, they reported that the oil companies, like I guess ExxonMobil, I'm not sure, but they were 44% profit in the past-
 
 [00:24:52] Art Bell:  
 A 44 percent profit.

@@ -710,7 +710,7 @@ Oh, in terms of disaster, some storms that man had never seen before. The effect
 You actually tried to get hold of me in Egypt when I was there.
 
 [01:11:40] Efiong Sam:  
-Oh yes, oh yes. We, you know your radio talk show is the only station we know is dedicating to the events, the stuff you talk about things that interest us, and we know this would be the best avenue for us to send this message to the entire, the whole world.
+Oh yes, oh yes. We, you know your radio talk show is the only station we know is dedicating to the events, the stuff you talk about things that interest us, and we know this will be the best avenue for us to send this message to the entire, the whole world.
 
 [01:12:02] Art Bell:  
 I guess you just missed me. I had just left Egypt when you got hold of me.
@@ -938,7 +938,7 @@ Oh, I'll probably here till December or sometime early next year, I will be goin
 Yes,
 
 [01:22:37] Efiong Sam:  
-I called him today. I talked to him and here, you see the coincidence. He's making a trip in December to Nigeria. So I told him, oh my goodness, this is you've got to see this, you've got to come to this area. You know, if he comes there, I will take him over there. I would be glad to go with him.
+I called him today. I talked to him and here, you see the coincidence. He's making a trip in December to Nigeria. So I told him, oh my goodness, this is you've got to see this, you've got to come to this area. You know, if he comes there, I will take him over there. I will be glad to go with him.
 
 [01:22:58] Art Bell:  
 Have there been any film crews that have gone to Nigeria to film this person who calls himself God?

@@ -335,7 +335,7 @@ Sure.
 But what happened was I was in, I think I was in upper division college, and I heard about Dr. Thelma Moss at UCLA and tried to get hold of her. Initially, I couldn't, but I met one of her.
 
 [00:40:23] Art Bell:  
-What age were you, now?
+What age were you then?
 
 [00:40:24] Barry Taff:  
 I was twenty, I think twenty-one.

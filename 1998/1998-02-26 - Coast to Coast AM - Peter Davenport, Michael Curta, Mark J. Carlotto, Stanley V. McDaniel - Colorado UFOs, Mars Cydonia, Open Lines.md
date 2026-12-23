@@ -1889,7 +1889,7 @@ Yeah, I just turned it on. I was getting actually I was going to go to bed early
 My words, huh?
 
 [02:31:35] Caller 15 (Michael Hemmingson):  
-Yeah, and I called my girlfriend up, and she goes, "Doesn't that sound like…" She goes, "Don't you remember that article?" And I went, "Oh, yeah, that is my writing."
+Yeah, and I called my girlfriend up, and she goes, "Isn't that something?" She goes, "Don't you remember that article?" And I went, "Oh, yeah, that is my writing."
 
 [02:31:43] Art Bell:  
 Uh huh.
