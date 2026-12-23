@@ -1560,7 +1560,7 @@ Oh. So you had quite a debate about even whether to air this, huh?
 [02:04:16] Barbara McBeath:  
 Yes, I did. It was very disturbing. I mean, it really bothered. It's bothered everybody that's heard it.
 
-[02:04:25] Barbara McBeath:  
+[02:04:25] Brendan Cook:  
 I think Roger, you know, the day that I recorded this and brought it over to play for everyone else, I mean, it almost looked like Roger was crying when he heard it. It was, I mean, just to hear it is so disturbing. Even if you, you know, we don't break it down and tell you what it says, I mean, you really can't come to any other conclusion.
 
 [02:04:44] Art Bell:  
