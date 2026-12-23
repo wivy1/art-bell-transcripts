@@ -2553,7 +2553,7 @@ Well, exactly. That's the caller's point.
 [03:26:38] Caller 20 (Dave):  
 Right. Let's consider this.
 
-[03:26:40] Art Bell:  
+[03:26:40] Mark Eastman:  
 But you cannot prove that he doesn't exist either.
 
 [03:26:43] Caller 20 (Dave):  
