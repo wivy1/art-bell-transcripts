@@ -1129,10 +1129,10 @@ We there is a well. It's a new type of techno scientific discipline where social
 All right. All right, Charles. Hold on. We're at the bottom of the hour. It is tomorrow tomorrow's world today, and you've got to kind of get in this to understand what it is he's talking about. But what he's really saying is, it's all here now. It's just learning to use it. We'll be right back.
 
 [01:38:34] Ross Mitchell (recording):  
-Toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the ZBC Radio
+Toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:38:54] Art Bell:  
-Network. Stretch your mind with us a little bit this morning. What we're talking about is a whole different world, and I'll illustrate that in a moment. All right, my guest is Charles Ostman. the The subject is nanotechnology, and first I'm going to give him a very simple question, and then I'm going to give him a question he thoroughly deserves-one I don't even understand myself. Charles,
+Stretch your mind with us a little bit this morning. What we're talking about is a whole different world, and I'll illustrate that in a moment. All right, my guest is Charles Ostman. the The subject is nanotechnology, and first I'm going to give him a very simple question, and then I'm going to give him a question he thoroughly deserves-one I don't even understand myself. Charles,
 
 [01:39:25] Charles Ostman:  
 Yeah.
