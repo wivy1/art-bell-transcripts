@@ -2023,13 +2023,13 @@ Well, Merry Christmas, both of you, and it's a great show. And I'm a faithful li
 [02:22:53] Art Bell:  
 Thank you, and take care. We might have time for one more first-time caller line. You're on the air with David Oates. Hi.
 
-[02:22:59] Caller 1 (Sam):  
+[02:22:59] Caller 14 (Sam):  
 Hi. This is Sam up in Seattle.
 
 [02:23:02] Art Bell:  
 Yes, Sam.
 
-[02:23:03] Caller 1 (Sam):  
+[02:23:03] Caller 14 (Sam):  
 I was wondering the other day you had a call. I mean, you had a program on a natural phenomenon and people who witnessed as such, and there was one guy who called and said he reported seeing satanic artifacts in a graveyard, et cetera, right? Yes. And then, God, maybe an hour later, somebody else called and warned that that that first individual, hey, don't be talking about that too much. You never know who's involved in this kind of thing. That's right. And then he said, people high up in politics and people high up in other professions, right? That what that might have been involved in the satanic worship. And I was wondering if anything in Harlot's I tuned in late. I wonder if anything in Harlot's backwards speech might have revealed any more about that, about people in prominent places, and
 
 [02:24:00] Art Bell:  
