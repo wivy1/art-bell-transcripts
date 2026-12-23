@@ -224,7 +224,7 @@ Now there are two things about his report. He goes on for another fifteen minute
 Off the front, yes.
 
 [00:30:10] Peter Davenport:  
-That was not the case in this instance. Everybody reports to us that light and sparks were streaming out the back end of these things. If somebody has a different story to tell us, we'd sure like to hear from them because we'd like to lay this one to rest once and for all.
+That was not the case in this instance. Everybody, everybody reports to us that light and sparks were streaming out the back end of these things. If somebody has a different story to tell us, we'd sure like to hear from them because we'd like to lay this one to rest once and for all.
 
 [00:30:26] Art Bell:  
 Well, so in other words, you really didn't get any useful, definitive information from NORAD, did you?
@@ -617,7 +617,7 @@ Yes, I did.
 Why don't you describe that experience for us?
 
 [01:11:29] Jamie Eagers:  
-Well, the experience started quite a few years before that. We lived on a ranch about sixty miles north, and it was the same place that you talked about the elderly couple seeing the UFO. And we seemed to see a lot of lights in the sky quite often. And so then, when I moved to town and this happened, I thought it was totally happening to me. I didn't have any idea that it was the whole town until I opened the paper up the next Thursday. We get the paper once a week. Yeah. And I was just shocked to see that it happened to you know several people in town.
+Well, the experience started quite a few years before that. We lived on a ranch about sixty miles north, and it was the same place that you talked about the elderly couple seeing the UFO. And we seemed to see a lot of lights in the sky quite often. And so then, when I moved to town and this happened, I thought it was totally happening to me. I didn't have any idea that it was the whole town until I opened the paper up the next Thursday. We get the paper once a week. Yeah. And I was just shocked to see that it happened to you know, several, several people in town.
 
 [01:11:59] Whitley Strieber:  
 And what did happen that night?
@@ -719,7 +719,7 @@ Her and her mother, and myself, and my mother.
 All right. So we've got a lot of eyewitness testimony. Right. All right. So tell us what happened.
 
 [01:19:15] Marla Hendricks:  
-Four of us. Oh, we had been up in Cody, Wyoming, to a our daughter's volleyball tournament, and we were getting ready to leave town, and this was in the middle of the afternoon, a little after two o'clock, and I called home to let my husband know that we were leaving, and we stopped at the gas station and gassed up and bought some pop and headed down the highway. And I mean, it was just a beautiful day, you know, blue sky, sunshine, and we were probably about twenty miles out of Cody. And Jamie leaned over and looked up in the sky, and she said, "Oh, look at that beautiful rainbow cloud." And I was like, "Rainbow cloud?" You know, Mom and I kind of looked at each other, and because we've always hunted and fished and you know watched the sky a lot with all the clouds and hadn't seen a rainbow cloud, so I couldn't see it driving. So I pulled over to the side of the road, and it was just beautiful. And so I knew that I had two pictures left on my camera, and so I said, you know, do you think a picture turns out if I, you know, took it? And so I opened my door and started to get out and walk to the back of the van. And Jamie said, you know, I've always thought that a rainbow cloud meant that that a UFO was hiding behind it. And I kind of just snickered, you know, thinking, yeah, right, Jamie. And I lifted my back window up at the van to shade my camera lens from the sun. And she said, wait, wait, just a minute. She said, it'll start to dissipate and we'll get to see the UFO in the middle. And so I waited a minute. It wasn't even a minute. I mean, it was seconds. And sure enough, this big fluffy cloud started dissipating, and right in the center of it appeared this disc-shaped UFO. And we were just all in amazement. And I took one picture, took my camera down, brought it back up at a 35 millimeter, took another picture, and we were just all amazed, you know, that it did what she said that it would do.
+Four of us. Oh, we had been up in Cody, Wyoming, to a our daughter's volleyball tournament, and we were getting ready to leave town, and this was in the middle of the afternoon, a little after two o'clock, and I called home to let my husband know that we were leaving, and we stopped at the gas station and gassed up and bought some pop and headed down the highway. And I mean, it was just a beautiful day, you know, blue sky, sunshine, and we were probably about twenty miles out of Cody. And Jamie leaned over and looked up in the sky, and she said, "Oh, look at that beautiful rainbow cloud." And I was like, "Rainbow cloud?" You know, Mom and I kind of looked at each other, and because we've always hunted and fished and you know watched the sky a lot with all the clouds and hadn't seen a rainbow cloud, so I couldn't see it driving. So I pulled over to the side of the road, and it was just beautiful. And so I knew that I had two pictures left on my camera, and so I said, you know, do you think a picture turns out if I, you know, took it? And so I opened my door and started to get out and walk to the back of the van. And Jamie said, you know, I've always thought that a rainbow cloud meant that that a UFO was hiding behind it. And I kind of just snickered, you know, thinking, yeah, right, Jamie. And I lifted my back window up at the van to shade my camera lens from the sun. And she said, wait, wait, just a minute. She said, it'll start to dissipate and we'll get to see the UFO in the middle. And so I waited a minute. It wasn't even a minute. I mean, it was seconds. And sure enough, this big fluffy cloud started dissipating, and right in the center of it appeared this disc-shaped UFO. And we were just all in amazement. And I took one picture, took my camera down, brought it back up. I had a 35 millimeter, took another picture, and we were just all amazed, you know, that it did what she said that it would do.
 
 [01:21:24] Art Bell:  
 Jamie, how did you know that was going to happen?
@@ -881,7 +881,7 @@ Well, you get it to me, and we'll if you can get it to me, Marla, we'll get it u
 Do you have any memory of this conversation at all, either of you?
 
 [01:34:19] Jamie Eagers:  
-I remember talking about. I remember laughing because I couldn't believe. I just remember laughing that that why did I say that and it did that. But I don't ever remember her taking a video camera of it, I don't ever.
+I remember talking about. I remember laughing because I couldn't believe. I just remember laughing that that why did I say that and it did that. But I don't ever remember her taking a video camera of it. I don't ever remember it.
 
 [01:34:31] Whitley Strieber:  
 No video.
@@ -1547,7 +1547,7 @@ And that's on the tape you're talking about, the one we're offering.
 Yes, it is. It's. I said there were some surprise videos on it, and believe me, they are a big surprise. I'm not talking. I don't. I'm not interested in little surprises. This is big surprise.
 
 [03:10:09] Art Bell:  
-All right. When we come out of the half hour here, I would like to do what we haven't done all night, and that is take some calls for you. I'm sure that there are plenty of questions that have been generated throughout. Got them.
+All right. When we come out of the half hour here, I would like to do what we haven't done all night, and that is take some calls for you. I'm sure that there are plenty of questions that have been generated throughout the day.
 
 [03:10:24] Whitley Strieber:  
 Sure. Always look forward to it.
@@ -1760,7 +1760,7 @@ Whitley, did you think really hard before deciding to release this Pure Balance 
 Yeah, I made it about a year ago, and I was all set to release it, but I then held it back because I wanted to spend some time with it and you know just leave it sitting for a while and then look at it again because I spent ten years trying to make my close encounter experience work and be a little bit more coherent and trying to answer the questions of all the people who are curious about whether or not they could get into contact in any way. Yes. And you know, I want the thing to be my best shot, and I think it is. That's why I've released it.
 
 [03:29:32] Art Bell:  
-You are the first one in all the years that I've been doing this that has ever offered something of this sort to actually promote a close encounter. If that's really what you want,
+You are the first one, the first one in all the years that I've been doing this that has ever offered something of this sort to actually promote a close encounter. If that's really what you want,
 
 [03:29:47] Whitley Strieber:  
 If that's what you want, and also to get control of it or to get out of it.
