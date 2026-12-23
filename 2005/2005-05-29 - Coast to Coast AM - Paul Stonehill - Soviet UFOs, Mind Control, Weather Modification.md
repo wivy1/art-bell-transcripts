@@ -1505,7 +1505,7 @@ All right. Hi, Paul Stonehill. It's a pleasure to speak with you. And Art, I'm s
 Thank you.
 
 [02:44:44] Caller 18:  
-On the weekends, I really am. And wait, Mr. Stonehill, it sounds like you've done a tremendous amount of work, like a lifetime of work, on this, on the UFOs. And you were talking a little bit about mind control. That was the area that I wanted to ask a question about, and somebody else sort of asked the question, but because a friend of mine who had a lot of equipment, he was a biologist and a psychologist, and he did 10% of his work in pain control. He had like in the early '90s alpha wave chambers, all kinds of much more sophisticated equipment than most people.
+On the weekends, I really am. Anyway, Mr. Stonehill, it sounds like you've done a tremendous amount of work, like a lifetime of work, on this, on the UFOs. And you were talking a little bit about mind control. That was the area that I wanted to ask a question about, and somebody else sort of asked the question, but because a friend of mine who had a lot of equipment, he was a biologist and a psychologist, and he did 10% of his work in pain control. He had like in the early '90s alpha wave chambers, all kinds of much more sophisticated equipment than most people.
 
 [02:45:29] Art Bell:  
 Okay, and your question for Paul?
