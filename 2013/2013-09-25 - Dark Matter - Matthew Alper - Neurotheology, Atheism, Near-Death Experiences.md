@@ -2046,7 +2046,7 @@ I'm just not sure what you're saying.
 Well.
 
 [03:01:38] Matthew Alper:  
-I'm not sure what you're saying. So certainly you see the chest. You see the chest stop moving up and down, and-
+So certainly you see the chest. You see the chest stop moving up and down, and-
 
 [03:01:43] Caller 10:  
 But that happened. That happened many a time. This was over 14 days. Pancreatic cancer, and so you know. But we always knew. Okay, he's there, and like I said, I'm agnostic. I really don't. But these things make me stop and go.
