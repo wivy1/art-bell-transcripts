@@ -1814,7 +1814,7 @@ Oh, okay. Here we go. Yeah, that's pretty clear. That's a man's voice, right?
 Yes.
 
 [01:50:27] Art Bell:  
-And it's clearly, I think, saying barber or bar. It couldn't be Barbara. I didn't hear that much. It sounds like yeah, it sounds like barber. Ooh, weird. Okay, and number 11.
+And it's clearly, I think, saying barber or Barb. It couldn't be Barbara. I didn't hear that much. It sounds like yeah, it sounds like barber. Ooh, weird. Okay, and number 11.
 
 [01:50:40] Barbara McBeath:  
 This was also recorded in the same hotel by Roger. You're going to hear Barry, GIS member Barry, say that's just a piece of crap my kid let me use, and you're going to hear EVP. They were walking out of the ballroom, Roger and Barry, and you're going to hear somebody call after them, "Hurry back!"
@@ -2399,7 +2399,7 @@ Are you going to wait a little longer?
 Well, yeah. Well, yeah. Well.
 
 [02:16:30] Art Bell:  
-Well, there's definite emotion behind that. That's pretty good. That's a good one. You know, but that would suggest that there's everything on the other side. We could still call the even if it's not a final destination, it's still for us the other side, right?
+Well, there's definite emotion behind that. That's pretty good. That's a good one. You know, but that, that, that would suggest that there's everything on the other side. We could still call the even if it's not a final destination, it's still for us the other side, right?
 
 [02:16:54] Barbara McBeath:  
 Yes, it is.
@@ -2801,7 +2801,7 @@ Can I tell you of one that happened to me back in the '60s? It was really scary.
 Yeah.
 
 [02:35:37] Caller 12:  
-I was taping a Beatles song, "Strawberry Fields," and while it was taping, it was just taping normal off, you know, off the radio or off whatever I was taping it from, and it said, "Let me take you down," and then suddenly the tape recording itself stopped. It sounded like, and it said, "In the water," and then it went. Let me take you down in the water, and then continue the song.
+I was taping a Beatles song, "Strawberry Fields," and while it was taping, it was just taping normal off, you know, off the radio or off whatever I was taping it from, and it said, "Let me take you down," and then suddenly the tape recording itself stopped. It sounded like, and it said, "In the water," and then it went. Let me take you down in the water, and then continued the song.
 
 [02:36:05] Art Bell:  
 Yeah, but you know, though

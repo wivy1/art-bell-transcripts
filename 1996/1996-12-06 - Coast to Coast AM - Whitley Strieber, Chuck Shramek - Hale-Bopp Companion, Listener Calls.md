@@ -292,7 +292,7 @@ Well, that was the rumors, but the the truth when I got back and talked to all t
 It's okay.
 
 [00:14:54] Chuck Shramek:  
-I'll be back on the air Tuesday morning.
+I'll be back on here Tuesday morning.
 
 [00:14:57] Art Bell:  
 All right. Well, we are glad to hear it, and we will be in contact with you regarding those photographs. Keep them safe.
@@ -805,7 +805,7 @@ Yes,
 Not very accessible, but not beyond accessible either. It's a good question, Whitley. Is there a chance you could contact him?
 
 [00:52:14] Whitley Strieber:  
-I don't think so. I've never been in contact with Arthur C. Clarke in my life. I sat beside Arthur C. Clarke during the opening of of one of his movies back in the '60s, and that's about as close as I've ever been to it.
+I don't think so. I've never been in contact with Arthur C. Clarke in my life. I sat beside Arthur C. Clarke during the opening of of one of his movies back in the '60s, and that's about as close as I've ever been to him.
 
 [00:52:31] Art Bell:  
 I see. All right. What I have sent you on the net, and let me know if it doesn't come through right, but I think it will. Whitley, is something entitled "Leaked Photo," HBS T Nineteen . Jpg. Okay. That's sitting in your mailbox for later. I think it's an astonishing photograph. Astonishing. West of the Rockies. You're on the air with Whitley Strieber and Art Bell.
@@ -898,7 +898,7 @@ We, we are going to just to reply very briefly. It oddly enough, this relates to
 Yeah, please do. Go ahead.
 
 [01:03:35] Whitley Strieber:  
-I have a book coming out on January the seventh called The Secret School, which is about recapturing the innocence of childhood and returning to it, armed with the wisdom that we've gained as adults, and as a that's called preparation for contact. It's a whole, a whole new way of looking at this experience. And all of those of us who have had childhood experiences, it's a chance to integrate those experiences into our whole, the whole structure of our lives. I mean, childhood encounter experience. With regard to the what what's going to happen, actually happen in nature, I think that the important thing is that we're going to have to face that the human population has already grown so substantially that we are going to have an incredibly profound effect on nature over the next few years. Nature is going to either have to become a managed system, or it's going to go out of control. That is flat. Period.
+I have a book coming out on January the seventh called The Secret School, which is about recapturing the innocence of childhood and returning to it, armed with the wisdom that we've gained as adults. And it's called Preparation for Contact. It's a whole, a whole new way of looking at this experience. And all of those of us who have had childhood experiences, it's a chance to integrate those experiences into our whole, the whole structure of our lives. I mean, childhood encounter experience. With regard to the what what's going to happen, actually happen in nature, I think that the important thing is that we're going to have to face that the human population has already grown so substantially that we are going to have an incredibly profound effect on nature over the next few years. Nature is going to either have to become a managed system, or it's going to go out of control. That is flat. Period.
 
 [01:04:49] Art Bell:  
 There are many things that are threatened by such a statement, as you well know.
@@ -967,7 +967,7 @@ Yes, sir. Frank from St. Louis.
 Hi, Frank.
 
 [01:07:58] Caller 13 (Frank):  
-Yes, sir. I'm a 36 year African American. So I want to let you know that you have everybody out here listening. Great. I've been taping and listening to people from Richard Holman on down, and Mr. Strieber made a comment that kind of went by earlier, saying that this may be a collective of individuals with one mind.
+Yes, sir. I'm a 36-year-old African American. So I want to let you know that you have everybody out here listening. Great. I've been taping and listening to people from Richard Holman on down, and Mr. Strieber made a comment that kind of went by earlier, saying that this may be a collective of individuals with one mind.
 
 [01:08:21] Whitley Strieber:  
 Oh
