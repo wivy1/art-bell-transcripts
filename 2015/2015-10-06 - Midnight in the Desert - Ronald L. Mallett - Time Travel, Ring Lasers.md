@@ -156,7 +156,7 @@ Well, yeah, I mean the thing is, is that when I had decided way back when I was 
 They're probably not going to be wild about you using that analogy, but yes, okay.
 
 [00:29:39] Ronald L. Mallett:  
-You know, you're practically bulletproof, and the thing is, is that by that time, when I made my breakthrough, I didn't have to fear anymore, so I was able to come out of the time travel closet without fear. But once again, since my work was rooted in Einstein's theories of relativity, that provided a sound foundation. So when I published my papers, and I should mention that the papers for physicists, when people don't realize sometimes how the publication process goes in the sciences. But when you submit a paper for publication, it doesn't just automatically get published. It goes to an anonymous referee, and they're anonymous for a reason that because they can be critical without any comeback.
+You know, you're practically bulletproof, and the thing is, is that by that time, when I made my breakthrough, I didn't have to fear anymore, so I was able to come out of the time travel closet without fear. But once again, since my work was rooted in Einstein's theories of relativity, that provided a sound foundation. So when I publish my papers, and I should mention that the papers for physicists, when people don't realize sometimes how the publication process goes in the sciences. But when you submit a paper for publication, it doesn't just automatically get published. It goes to an anonymous referee, and they're anonymous for a reason that because they can be critical without any comeback.
 
 [00:30:23] Art Bell:  
 Sure.

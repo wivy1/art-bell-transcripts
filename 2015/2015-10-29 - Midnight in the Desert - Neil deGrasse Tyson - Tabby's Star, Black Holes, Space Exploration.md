@@ -866,7 +866,7 @@ Is imagining a cube in four dimensions, in five dimensions, in you know how many
 Perhaps another dimension. Do you think it might be detectable by gravity?
 
 [01:45:41] Neil deGrasse Tyson:  
-Well, so gravity is a fascinating force because, in fact, it can. It has. I don't want to call it the power, but it has the properties of where it can emanate from our manifold, from our universe, and be felt by adjacent universes to us. So, if there's a multiverse, the different universes can, in principle, feel each other's gravity. It's significantly weaker.
+Well, so the gravity is a fascinating force because, in fact, it can. It has. I don't want to call it the power, but it has the properties of where it can emanate from our manifold, from our universe, and be felt by adjacent universes to us. So, if there's a multiverse, the different universes can, in principle, feel each other's gravity. It's significantly weaker.
 
 [01:46:10] Art Bell:  
 Right.

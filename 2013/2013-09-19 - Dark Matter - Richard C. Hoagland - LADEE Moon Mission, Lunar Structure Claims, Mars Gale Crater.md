@@ -2981,7 +2981,7 @@ It can't really compare. But I'll tell you, when I was tapped on the shoulder to
 Right,
 
 [03:03:46] Richard C. Hoagland:  
-And they flew me around, and I got to stand at the Cape, and I got to, you know, be at the foot of that huge 360 foot tall glistening monument to human genius and ingenuity, and I got to watch launch after launch, and I got to go out in boats on the night side and take pictures, and got to pal around. I mean, it's something that I will carry to my grave. It's like it happened yesterday, and I can remember all the awe and inspiration and the excitement, and it's something you cannot eliminate from your consciousness if it hasn't been said to you as a tape.
+And they flew me around, and I got to stand at the Cape, and I got to, you know, be at the foot of that huge 360 foot tall glistening monument to human genius and ingenuity, and I got to watch launch after launch, and I got to go out in boats on the night side and take pictures, and got to pal around. I mean, it's something that I will carry to my grave. It's like it happened yesterday, and I can remember all the awe and inspiration and the excitement, and it's something you cannot eliminate from your consciousness if it hasn't been fed to you as a tape.
 
 [03:04:23] Art Bell:  
 I have to agree that you know I don't know whether the minds were affected in some way or what happened, but it's odd beyond my ability to even try and explain it. Okay, for that caller, without getting to where you were going, go ahead.

@@ -1598,7 +1598,7 @@ And my husband was the original editor. He actually did it on mimeograph back in
 The Green Egg. What is that anyway? It's a publication, right?
 
 [01:32:37] Tish Owen:  
-It's a publication. It's pagan magazine. It's the oldest one.
+It's a publication. It was a magazine. It's the oldest one.
 
 [01:32:41] Caller 4 (Joy):  
 The oldest one that ever existed.

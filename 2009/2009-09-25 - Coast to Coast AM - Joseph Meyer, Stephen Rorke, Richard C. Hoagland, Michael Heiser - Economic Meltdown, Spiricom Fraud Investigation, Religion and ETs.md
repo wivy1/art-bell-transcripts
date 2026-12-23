@@ -1006,7 +1006,7 @@ Yes, yes, and many of them. Many of them, when I take the positions I'm taking, 
 Look, given my proclivities for the political side of this, which I came into the hard way, because initially I thought it would just be science, it would just be data, it would just be testing it, and I found there's this huge impediment-the elephant in the room, the 800 pound elephant that nobody wants to talk about. Although I think elephants weigh a bit more than that. It's this whatever the agenda is to keep it down on the farm. I think it goes back to Brookings. The difference between me and Mike is that Mike, I think, believes that Brookings was an honest effort to assess the state of the country in the 50s on these issues.
 
 [01:49:21] Art Bell (recording):  
-And you don't think so?
+You don't, and you don't think so?
 
 [01:49:22] Richard C. Hoagland (recording):  
 I think it was a politically spun document to seal the deal before any real evidence was in. I think that the fix was in before Brookings was ever written.

@@ -980,7 +980,7 @@ Well, it was
 The one you saw. I'm sorry.
 
 [01:20:14] Ron Morehead:  
-Well, I'd call it hair, but it's I can't tell you that. It was dark. It was a bright moon out, so it's just you see the dark figures. You don't know really what they're like. I mean, I couldn't give you a definitive description of what I saw. Just that it was very fast. It was moving between the trees. My friend got to see one at a different time that same night.
+Well, I'd call it hair, but it's I can't tell you that it was dark. There's a bright moon out, so it's just you see the dark figures. You don't know really what they're like. I mean, I couldn't give you a definitive description of what I saw. Just that it was very fast. It was moving between the trees. My friend got to see one at a different time that same night.
 
 [01:20:37] Art Bell:  
 Really?

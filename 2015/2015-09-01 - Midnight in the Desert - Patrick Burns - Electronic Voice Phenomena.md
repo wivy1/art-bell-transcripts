@@ -1337,7 +1337,7 @@ Absolutely. Yeah.
 Go ahead. Try it again.
 
 [01:39:57] Patrick Burns:  
-That's why I hear it as well. Okay. Bring it up here.
+That's how I hear it as well. Okay. Bring it up here.
 
 [01:40:10] Art Bell:  
 The one thing that you probably would think that wouldn't be needed on the other side, huh?

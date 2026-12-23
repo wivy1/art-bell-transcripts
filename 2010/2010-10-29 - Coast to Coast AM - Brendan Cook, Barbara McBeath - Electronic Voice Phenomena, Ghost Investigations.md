@@ -1503,7 +1503,7 @@ All right. Yeah, this was an old Victorian mansion, late 1800s in Utah, and it's
 Yeah, an invitation to the other side, maybe. All right, number seventeen, please.
 
 [01:54:30] Barbara McBeath (recording):  
-Are you going to be with us?
+Will you come and be with us?
 
 [01:54:32] Unknown Speaker 14 (recording):  
 Will you come and stay with us? Will you come and stay with us? Will you come and stay with us?

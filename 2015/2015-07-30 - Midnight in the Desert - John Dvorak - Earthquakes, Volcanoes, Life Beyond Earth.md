@@ -1152,7 +1152,7 @@ You work with a large telescope, as you just mentioned.
 Yes.
 
 [01:17:05] Art Bell:  
-So I've got to ask, on behalf of a lot of people out there, have you ever seen anything that just caused you to jump? I mean, something so weird or strange that you might not even talk about it normally.
+So I've got to ask, in behalf of a lot of people out there, have you ever seen anything that just caused you to jump? I mean, something so weird or strange that you might not even talk about it normally.
 
 [01:17:19] John Dvorak:  
 Oh no, I'm happy to talk about anything.
