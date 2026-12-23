@@ -1483,7 +1483,7 @@ That's correct.
 Okay.
 
 [02:12:54] George Zeiler:  
-Oh. You know he's really right that one of the things that, that we've seen is the crop circles, and ancient geometry. There's some symmetry to that, and you have to be open to viewpoints of everybody to really find the solution. You know, I don't think any of us have all the answers, and we're open to taking information from everywhere.
+Oh. You know he's really right that one of the things that, that we've seen is the crop circles, and ancient geometry. There's some symmetry to that, and you have to be open to viewpoints of everybody to really find the solution. You know, I don't think any of us have all the answers, and, and we're open to taking information from everywhere.
 
 [02:13:24] Art Bell:  
 Okay. Wildcard line, you're on the air with George Zeiler. Hi.
@@ -1666,7 +1666,7 @@ My name is Roy. I'm from Orange County, California. Yes, sir. And when I first h
 Probably a wise decision.
 
 [02:28:17] Caller 16 (Roy):  
-Yes, exactly. And I guess my question for George too would be, how many reports of this object have been seen, and we the only ones here that've seen it? Now I've seen this just on the other side of Pendleton. It was moving from I'd say Pendleton towards Area 51. Can't be honest with you.
+Yes, exactly. And I guess my question for George too would be, how many reports of this object have been seen, and are we the only ones here that've seen it? Now I've seen this just on the other side of Pendleton. It was moving from I'd say Pendleton towards Area 51. Can't be honest with you.
 
 [02:28:40] Art Bell:  
 All right, let's ask George. George, my wife and I both saw a triangular object. It came about 150 feet over our heads. It was gigantic. About 11 o'clock at night, totally silent, maybe 30 miles an hour. As I say, triangular, solid, not like a balloon which some people have suggested at all, but very solid, and just totally black. But there was almost a full moon and stars were bright and it was quiet out here and it just floated above our heads and floated on out toward Area 51, and this caller is relating something just like that. A lot of triangle reports, right?
