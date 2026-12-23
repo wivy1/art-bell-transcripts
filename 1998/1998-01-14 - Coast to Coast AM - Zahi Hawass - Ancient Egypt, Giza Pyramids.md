@@ -893,10 +893,10 @@ You know, this is good for movies, Art, but not really. When you come back to re
 Okay. East of the Rockies, you're on the air with Doctor Zahi Hawass. Where are you, please?
 
 [01:13:56] Caller 4 (Mark):  
-Oh, good morning, Art. My name is Mark, Kansas City. Kansas City.
+Oh, good morning, Art. My name is Mark, Kansas City.
 
 [01:13:59] Art Bell:  
-All right.
+Kansas City. All right.
 
 [01:14:00] Caller 4 (Mark):  
 Yes, and a question for the good doctor. Good morning.
