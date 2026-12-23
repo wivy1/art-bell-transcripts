@@ -3568,4 +3568,4 @@ The zombie prediction, sir, was the favorite for me of the night. It was the bes
 Yeah, and they're more like rabid zombies. So I wish they were the slow ones. But listen, remember, people remember: no bullets, manual weapons. They don't run out of ammo.
 
 [02:29:07] Art Bell:  
-All right. Thank you for the call. Have a good night. And you will be at number 129. It has been such a pleasure to have done now the two nights of predictions for this year that we're now in with you, and of course we will now safely seal these in the Bell family vault.
+All right. Thank you for the call. Have a good night. And you will be at number 129. It has been such a pleasure to have done now the two nights of predictions for this year that we're now in with you. And, of course, we will now safely seal these in the Bell family vault.
