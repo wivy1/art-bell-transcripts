@@ -364,7 +364,7 @@ We're going to have to be a little careful. I mean, I'm not Howard Stern. I unde
 We're professionals.
 
 [00:41:54] Art Bell:  
-We are, and so we're going to have to do this tastily, if possible. All right.
+We are, and so we're going to have to do this tastefully, if possible. All right.
 
 [00:42:00] Caller 5:  
 I handle the constant barrage of questions related to a device called the Venus II personal comfort system for men, and also another device called Sybian.
