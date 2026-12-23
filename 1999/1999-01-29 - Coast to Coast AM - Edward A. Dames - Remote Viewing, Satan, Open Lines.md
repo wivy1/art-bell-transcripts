@@ -1433,7 +1433,7 @@ At least one thing: knowledge of where they are and where they intend to meet yo
 They are.
 
 [03:05:08] Edward A. Dames:  
-They are wild ideas, but they could be very commonplace if we were, say, a hundred years or two hundred years in the future, or in another planet where people say, "Well, of course." But we can't outrun our culture and our society. This time, however, when everything breaks down, we can outrun whatever we want.
+They are wild ideas, but they could be very commonplace if we were, say, a hundred years or two hundred years in the future, or in another planet where people will say, "Well, of course." But we can't outrun our culture and our society. This time, however, when everything breaks down, we can outrun whatever we want.
 
 [03:05:30] Art Bell:  
 Well, everything
@@ -1799,7 +1799,7 @@ Oh, and see, that's what I'm saying. I fully understand that, but I've talked to
 All right, Ed.
 
 [03:55:53] Edward A. Dames:  
-That is that's my call. That's just my call. I have a fallible mind. My words that reflect my thoughts are possibly very fallible, and I that's what I said tonight. We can't trust human mind. We need better teachers, and I'm that angels are, as teachers of men, can do a whole lot better job than we did with ourselves and our children. That's one of the. That's I'm saying that mind is fallible, and that hatred is one of the key ways of separating the soul. In fact, it goes through our spirit first, and it chills the spirit, and isolates the soul, so that God can't affect the soul anymore via spirituality. It is divide and conquer. It is exactly divide and conquer on the part of Satan and his lieutenants.
+That is that's my call. It's just my call. I have a fallible mind. My words that reflect my thoughts are possibly very fallible, and I that's what I said tonight. We can't trust human mind. We need better teachers, and I'm that angels are, as teachers of men, can do a whole lot better job than we did with ourselves and our children. That's one of the. That's I'm saying that mind is fallible, and that hatred is one of the key ways of separating the soul. In fact, it goes through our spirit first, and it chills the spirit, and isolates the soul, so that God can't affect the soul anymore via spirituality. It is divide and conquer. It is exactly divide and conquer on the part of Satan and his lieutenants.
 
 [03:56:50] Art Bell:  
 You have obviously shaken a lot of people up. Here's one of them, who asks, "How would one of these entities that you've been speaking of steal your soul, or in effect tag it as a soul that eventually will be deleted?"
@@ -1907,10 +1907,10 @@ Don't know.
 Would he be problematic? I'll say. Would he be outnumbered? We might be a better
 
 [04:03:26] Edward A. Dames:  
-Idea to see if everybody prayed for the devil at the same time. That would be more interesting. Do
+Idea to see if everybody prayed for the devil at the same time. That would be more interesting, I think.
 
 [04:03:32] Caller 7 (John):  
-You think there's any tie in with the UFOs, real quick? And I'll hang up with the answer with the devil.
+Do you think there's any tie in with the UFOs, real quick? And I'll hang up with the answer with the devil.
 
 [04:03:37] Edward A. Dames:  
 Yes, I do. I think that some of the UFOs that we see are actually what I call and have for many years transcendental technologies, and there is a little bit of a tie in, yes.
@@ -1970,10 +1970,10 @@ Thank you. All right, now listen. Be calm. Take a deep breath. What is it in the
 My structure for a debate would be Major Ed Dames and Peter Gersten.
 
 [04:06:03] Art Bell:  
-Yeah, I already heard that. I heard that. Versus. You already said this. I asked you what in that book calls for a debate. What do they say in that book that calls for
+Yeah, I already heard that. I heard that. Versus. You already said this. I asked you what in that book calls for a debate. What do they say in that book that calls for a debate?
 
 [04:06:12] Caller 8:  
-A debate? We're running out of time. We're coming down. We sure are.
+Well, we're running out of time. We're coming down. We sure are.
 
 [04:06:15] Art Bell:  
 We sure are. If you don't get to it, so I'm asking you again, what is it they say that calls for?
