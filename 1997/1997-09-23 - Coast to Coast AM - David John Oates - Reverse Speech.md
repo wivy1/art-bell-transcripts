@@ -1958,10 +1958,10 @@ All right. Why don't we run the test? Do you have time?
 Yeah, we've got ten minutes. I don't know whether we'll get it in ten minutes.
 
 [01:57:54] Art Bell:  
-Oh no, no, no! It's going to take ten minutes. Really?
+Oh no, no, no! It's going to take ten minutes.
 
 [01:57:58] David John Oates:  
-Ten to one, is it not?
+Really? Ten to one, is it not?
 
 [01:58:01] Art Bell:  
 How long is the test?
