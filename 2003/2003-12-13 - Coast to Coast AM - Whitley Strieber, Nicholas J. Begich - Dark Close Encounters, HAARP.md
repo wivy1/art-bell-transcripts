@@ -395,7 +395,13 @@ Yes.
 Because you know, people are saying, "Well, we need to arm ourselves," and I'm thinking to myself, "How? How? What do we do? If this is really bad, what do we do?"
 
 [00:36:33] Art Bell:  
-Well, people don't like bad news, Whitley. I know they don't. They really don't. And if you tell them that the alien presence may well be negative, they react poorly to that, and they generally, as you found out, try and shoot the messenger.
+Well, people don't like bad news, Whitley.
+
+[00:36:37] Whitley Strieber:  
+I know they don't.
+
+[00:36:38] Art Bell:  
+They really don't. And if you tell them that the alien presence may well be negative, they react poorly to that, and they generally, as you found out, try and shoot the messenger.
 
 [00:36:49] Whitley Strieber:  
 Right. Well, I've been shot as a messenger for a long time.
