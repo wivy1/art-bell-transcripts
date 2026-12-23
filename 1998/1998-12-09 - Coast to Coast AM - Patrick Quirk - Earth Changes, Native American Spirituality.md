@@ -934,7 +934,7 @@ Hi, Art.
 Yes, sir.
 
 [01:07:17] Caller 4:  
-Yes, good. Thank you. And Speaking Wind, also, you've been sounding really good tonight. I love the message that's coming out.
+Yes, good. Thank you. And Speaking Wind, also, you've been sounding really good tonight. I love the messages coming out.
 
 [01:07:23] Patrick Quirk:  
 Thank you.

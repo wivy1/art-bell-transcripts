@@ -1251,7 +1251,7 @@ Yeah. If people will go to my website `www.artbell.com`, the one we were just ta
 Okay. Well, what we have here is a photograph that was taken back in May, the still that was taken in May. And if we look over to the left, middle part of the image, there's a disc in the middle. So let me explain the disc so people understand what they're looking at. The disc is a filter that keeps back the glare of the sun. As we're looking in the center of the disc, we're seeing a round circle, and the round circle represents the circumference of the actual physical sun. As we look to the left of that disc, we see what NASA said was a comet. They said they found a comet. So I said, "Well, where's the comet?"
 
 [01:42:38] Art Bell:  
-It still doesn't look like a comet.
+It doesn't look like a comet.
 
 [01:42:40] Robert Ghost Wolf:  
 No, it doesn't look like a comet, even this little tiny shot. And as we, if we go down to the
