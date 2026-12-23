@@ -374,7 +374,7 @@ Wait, wait a minute. There were invalid signatures on the recall petition.
 Right.
 
 [00:39:35] Art Bell:  
-In other words, signatures they could not verify as being on voter rolls. That kind of-
+In other words, signatures they could not verify as being on voter rolls. That kind of thing?
 
 [00:39:39] Frances Barwood:  
 Well, they were some were crossed out and some were not notarized, and that normally would be thrown out, but he said that our city clerk did the right thing by saying that they should not be considered. However, he was going to allow them.
