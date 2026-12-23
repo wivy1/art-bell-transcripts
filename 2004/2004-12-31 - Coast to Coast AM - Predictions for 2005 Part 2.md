@@ -2413,7 +2413,7 @@ Oh, buy your beef.
 Ban our beef.
 
 [02:05:26] Art Bell:  
-Well, you know, I just all right. We buy Canadian beef. I'll put that down. I heard a story last night that they think another Canadian cow has been isolated with mad cow disease. So I'm not sure whether that will come true, but it may well. At the same time, I think there is a deal in structure for exchanged beef once again. But there was that story. Now it didn't enter the food chain, thank goodness. But you know, that's two stories now. And how long? First-time caller line, you're on the air. Hello.
+Well, you know, I just all right. We buy Canadian beef. I'll put that down. I heard a story last night that they think another Canadian cow has been isolated with mad cow disease. So I'm not sure whether that will come true, but it may well. At the same time, I think there is a deal in structure for exchanged beef once again. But there was that story. Now it didn't enter the food chain, thank goodness. But you know, that's two stories now in how long? First-time caller line, you're on the air. Hello.
 
 [02:06:09] Caller 36:  
 Well, hello.
