@@ -1409,7 +1409,7 @@ What do you figure? About ten percent of them called me.
 No, well, it does mention also then that there's some were there. That then at that time, and basically it says that if you say that there is no Christ or Christ not God, come to her. That you join the ranks, right?
 
 [01:44:04] Art Bell:  
-I gotcha. Well, yeah, we had a full night of antichrist callers, and I mull over that program for a long time after we did it, and when you think about it was a very meaningful program. Whether or not we heard from any real Antichrist is academic. What we did here, I think, would support years of study at one of our better academic institutions in the country. Period. Maybe even a whole new Brookings report. West of the Rockies, you're on the air. Hi. Going once, twice, three times. Gone. East of the Rockies, you're on the air.
+I gotcha. Well, yeah, we had a full night of antichrist callers, and I mulled over that program for a long time after we did it, and when you think about it was a very meaningful program. Whether or not we heard from any real Antichrist is academic. What we did here, I think, would support years of study at one of our better academic institutions in the country. Period. Maybe even a whole new Brookings report. West of the Rockies, you're on the air. Hi. Going once, twice, three times. Gone. East of the Rockies, you're on the air.
 
 [01:44:56] Caller 14:  
 Good morning, Art.
