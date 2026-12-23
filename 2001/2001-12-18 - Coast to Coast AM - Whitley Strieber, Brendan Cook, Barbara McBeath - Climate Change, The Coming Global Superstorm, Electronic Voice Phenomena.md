@@ -1590,7 +1590,7 @@ Huh? Let's see what everybody out there I would vote for. I think he's saying im
 Yes, that's what I hear.
 
 [01:56:30] Art Bell:  
-All right, one last time. What do you hear? It could even be we have an important man or we have an important man. Now that I've suggested, let's try a little reverse psychology. Listen for we have an important man. We have an important man. Listen. What about it?
+All right, one last time. What do you hear? It could even be we have an important man or we have an important man. Now, now that I've suggested, let's try a little reverse psychology. Listen for we have an important man. We have an important man. Listen. What about it?
 
 [01:57:04] Brendan Cook:  
 See, I can hear the word " have" now. I can't hear " we."
@@ -1827,7 +1827,7 @@ I heard hen at the end. I heard hen at the end myself. One more time.
 Five, six, picked up, dipped, seven, eight, waving straight, nine, ten, a big fat hen.
 
 [02:14:39] Art Bell:  
-Hen, actually the hen, the sound of the hen comes over the sound of Barbara herself.
+Hen, actually the hen, the sound of the hen comes over the, over the sound of Barbara herself.
 
 [02:14:44] Brendan Cook:  
 Yes, it does. All the other in between parts are a little bit lower than Barbara.
@@ -1881,10 +1881,10 @@ Oh, I see.
 Of ghosts, it just sounds like a stereotype ghost moaning and groaning, like it's something trying to scare us. And at the very end, I don't know if you can hear it over the radio, but you can barely hear Jenny say, "Hear that?"
 
 [02:16:26] Art Bell:  
-All right, here we go. The worst one I've ever heard. Isn't that horrible? Yeah, so that's horrible. In other words, not not not. I don't react quite in the same way you do. I didn't get cheesy out of it. I just got. Oh, that's not good. Whatever it is,
+All right, here we go. Oh, that's the worst one I've ever heard. Isn't that horrible? Yeah, so that's horrible. In other words, not not not. I don't react quite in the same way you do. I didn't get cheesy out of it. I just got. Oh, that's not good. Whatever it is,
 
 [02:17:13] Barbara McBeath:  
-Cheesy.
+It sounds cheesy.
 
 [02:17:13] Art Bell:  
 Whatever it is, it's not good. Oh, not good at all. Yeah, that's a moan, all right. That's more of a that's like a death moan. I mean, that's like a you're gonna die moan. Yeah.
@@ -1899,7 +1899,7 @@ But has it ever occurred to you that that old stereotype that most myths are, yo
 Yes.
 
 [02:17:57] Art Bell:  
-One more time. Oh, you save the best for last. That one was really good. I might have to save that clip myself. Oh, jeez. All right. I want to get some. I want to get some questions from the audience in the last segment. So let's try and move on here. Number twenty one.
+One more time. Oh, you saved the best for last. That one was really good. I might have to save that clip myself. Oh, jeez. All right. I want to get some. I want to get some questions from the audience in the last segment. So let's try and move on here. Number twenty one.
 
 [02:18:45] Brendan Cook:  
 All right. Well, this was recorded by GIS member Jenny, and in this clip, this was in that same theater, and you'll hear Jenny say it's probably, and she's trying to point out where she had seen an orb on the infrared camera. Okay. She doesn't quite finish her sentence, but right after she says it's probably, you hear a young child say, "Stay with me."
