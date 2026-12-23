@@ -84,7 +84,7 @@ It's happening.
 Yeah.
 
 [00:14:20] Whitley Strieber:  
-And we have needed to plan for this for 20 years. Every and another thing. Everyone is leaping on the Bush administration. What about the Clinton administration? They didn't say anything about it. What about the previous Bush administration? What about the Reagan administration? Going on back the Carter administration, these issues were already present in the mid-'80s when I wrote my book Nature's End. Nobody cared then. Nobody anywhere in the world. The only leadership, real leadership, that has been ever shown in this area is the previous Canadian Prime Minister. And what did he come up with the Canadian Prime Minister's plan, which is a plan which individuals can carry out in their homes at no cost to industry at all, that any world leaders, if any of those presidents had come up and to the table and said, "Let's take this seriously," we wouldn't. We would have at least whether this is a cyclical event we can't prevent or not, we could have reduced our own carbon dioxide output considerably.
+And we have needed to plan for this for 20 years. Every and another thing. Everyone is leaping on the Bush administration. What about the Clinton administration? They didn't say anything about it. What about the previous Bush administration? What about the Reagan administration? Going on back the Carter administration, these issues were already present in the mid-'80s when I wrote my book Nature's End. Nobody cared then. Nobody anywhere in the world. The only leadership, real leadership, that has been ever shown in this area is the previous Canadian Prime Minister. And what did he come up with? With the Canadian Prime Minister's plan, which is a plan which individuals can carry out in their homes at no cost to industry at all, that any world leaders, if any of those presidents had come up and to the table and said, "Let's take this seriously," we wouldn't. We would have at least whether this is a cyclical event we can't prevent or not, we could have reduced our own carbon dioxide output considerably.
 
 [00:15:30] Art Bell:  
 Sure.
@@ -264,7 +264,7 @@ Yeah.
 And that was the one sighting my wife and I had. So I put our actually an artist's rendition of to scale actually of exactly what my wife and I saw. So you see our little red car, and we're there, and I'm pointing up at this thing, which is exactly what I did. This black triangle thing is everywhere right now, and what do you know about ufology of the moment? I mean, what's going on?
 
 [00:34:41] Whitley Strieber:  
-Well, I am actually involved with a couple of things that are really interesting and strange. One of them is a story that we just received from a from an Unknown Country reader in Germany, and I'm looking at it right now. This will go up on Monday, a day after tomorrow, on our site. Over Ramstein Air Force Base on January the 22nd, there was a really odd phenomenon. What it was seven pillars of light. At first, they were balls of light, and then they became pillars of light that were coming down from above. They would become fainter when clouds passed overhead, and then brighter when there were no clouds, meaning that they were coming, shining down from above.
+Well, I am actually involved with a couple of things that are really interesting and strange. One of them is a story that we just received from a from an Unknown Country reader in Germany, and I'm looking at it right now. This will go up on Monday, a day after tomorrow, on our site. Over Ramstein Air Force Base on January the 22nd, there was a really odd phenomenon. What it was, was seven pillars of light. At first, they were balls of light, and then they became pillars of light that were coming down from above. They would become fainter when clouds passed overhead, and then brighter when there were no clouds, meaning that they were coming, shining down from above.
 
 [00:35:34] Art Bell:  
 Right.
@@ -1474,7 +1474,7 @@ Is `nidsci.org`, but the NIDS email address. I would definitely encourage people
 Okay, and I apologize for probably taking your website down. Anything that gets posted up there is visited by many hundreds of thousands of people at one time, and you know the result is usually inevitable. It'll go down for a period of time, but it will live again. So keep checking the website, folks.
 
 [02:50:28] Colm Kelleher:  
-Well, that's actually a very good thing. If there's that many people out there, I think that's great.
+Well, that, that's actually a very good thing. If, if, if there's that many people out there, I think that's great.
 
 [02:50:36] Art Bell:  
 A lot of notches in our website belt. Believe me, I want to thank you, Colm, for being here. Say hi to Robert, please, for me.
