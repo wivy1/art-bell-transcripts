@@ -700,7 +700,7 @@ Indeed.
 Mm. How does one discern tomorrow's headlines?
 
 [00:45:05] Sean David Morton:  
-Well, the biggest thing about what I've been doing since 1993, and actually when I originally came on your show about 10 years ago, it was mostly when we were right at the cutting edge of Area 51, and of course this was about you know two years before X-Files and Sightings and before the whole genre. Oh yeah, and your program was so much the spur for so much of a of an awakening and enlightenment and an opening of consciousness, beginning in the 1990s and then going through the whole rest of the decade. Yeah, was the anchor for all of that. And then in I guess one of my first major national predictions that I made was the San Francisco earthquake on October seventeenth of nineteen eighty nine, and I'd actually taken a large group of people up to Mount Shasta to do a series of meditations to see if there was some way that we could avert the quake or literally drill energy into the planet to somehow soften the impact. And this is one of the first things that made national news because we were in Mount Shasta, and one of the reporters of the San Francisco Chronicle at that time.
+Well, the biggest thing about what I've been doing since 1993, and actually when I originally came on your show about 10 years ago, it was mostly when we were right at the cutting edge of Area 51, and of course this was about you know two years before X-Files and Sightings. That's before the whole genre. Oh yeah, and your program was so much the spur for so much of a of an awakening and enlightenment and an opening of consciousness, beginning in the 1990s and then going through the whole rest of the decade. Yeah, was the anchor for all of that. And then in I guess one of my first major national predictions that I made was the San Francisco earthquake on October seventeenth of nineteen eighty nine, and I'd actually taken a large group of people up to Mount Shasta to do a series of meditations to see if there was some way that we could avert the quake or literally drill energy into the planet to somehow soften the impact. And this is one of the first things that made national news because we were in Mount Shasta, and one of the reporters of the San Francisco Chronicle at that time.
 
 [00:46:07] Art Bell:  
 Were you drilling?
@@ -742,7 +742,7 @@ And I, literally, about a week and a half ago, when they finally showed that vid
 No, absolutely.
 
 [00:50:22] Sean David Morton:  
-And I didn't see it. I mean, it was the one. I recall.
+And I didn't see it. I mean, it was the one thing. I recall.
 
 [00:50:25] Art Bell:  
 I recall.
@@ -1297,7 +1297,7 @@ Yeah, because it's just I don't see how they can't not do it with all the rhetor
 Hold it, bottom of the hour. All right, Sean,
 
 [01:37:01] Sean David Morton:  
-Got a bunch of these predictions that I just want to go off in a little bit here.
+We've got a bunch of these predictions, but I just want to go off on them in a little bit here.
 
 [01:37:03] Art Bell:  
 All right, coming up. I'm Art Bell.
@@ -1910,7 +1910,7 @@ You know what? I'm not sure they're taking it either. I mean, I, this has been r
 I wanted to tell you about the.
 
 [02:29:11] Art Bell:  
-Okay, fine. I will try and get you information on that. All I can promise right now. We don't know what to do about snail mail. So you have a question?
+Okay, fine. I will try and get you information on that. That's all I can promise right now. We don't know what to do about snail mail. So you have a question?
 
 [02:29:18] Caller 16:  
 Yes, Sean. Have you ever remote viewed the Coral Castle in Florida, which was supposed to have had the secrets of the pyramids?

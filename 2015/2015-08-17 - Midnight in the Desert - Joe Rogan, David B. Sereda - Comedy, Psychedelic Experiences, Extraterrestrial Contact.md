@@ -706,7 +706,7 @@ Ah, more what I'm doing. I really enjoy doing the podcast. I really enjoyed doin
 That's exactly how I feel about what we do. It's fun. I love it, Joe Rogan. Man, thank you. And I, you know what? I may take you up. I may take you up on that offer about the tank.
 
 [00:46:45] Joe Rogan:  
-Please do the tank and the UFC anytime you want. It's an open invitation.
+Please do. The tank and the UFC, anytime you want. It's an open invitation.
 
 [00:46:49] Art Bell:  
 You got it. All right, coming up now, David Sereda. Believe it or not, kind of hate stuff. I really hate reading this. Began his career by being interviewed by me for the first time in the year 2000. He was a regular guest on the show and has been since seen on Ancient Aliens, History Channel, TLC, Fox News, CNN, Coast for the past 15 years. David B. Sereda did his first radio show appearance in the year 2000 with me on the NASA UFO phenomena, the NASA STS-75 UFOs pulse and the frequency use of pulsing by ETs.
