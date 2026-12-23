@@ -877,7 +877,7 @@ And it costs me $28 a month for this for the service. And
 Actually, it does sound like we're connected. That's amazing. What part? I'm sorry. What part of the Philippines are you in?
 
 [02:41:53] Caller 2 (James):  
-I'm in the southern section of Cebu Island.
+I'm in the southern section of Cebu, Cebu Island.
 
 [02:41:57] Art Bell:  
 Okay, Cebu.

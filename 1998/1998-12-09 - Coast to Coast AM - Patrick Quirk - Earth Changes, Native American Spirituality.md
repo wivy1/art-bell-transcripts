@@ -751,7 +751,7 @@ Ah, my name is John, and I'm talking to you from Utica, New York.
 Hi, John.
 
 [01:01:37] Caller 2 (John):  
-Hey, how are you, Art? I talked to you a few times over the years. It's been a while, but sorry you're under the weather. And we'll say a prayer for your relative.
+Hey, how are you, Art? I talked to you a few times over the years. It's been a while, but I'm sorry you're under the weather. And we'll say a prayer for your relative.
 
 [01:01:45] Art Bell:  
 Thank you.
@@ -1530,7 +1530,7 @@ This is Mike from Philadelphia.
 Yes, sir.
 
 [01:48:41] Caller 9 (Mike):  
-Art, I just want to say something real quick. Your show scares me to death.
+Art, I just want to say something new real quick. Your show scares me to death.
 
 [01:48:47] Art Bell:  
 My show scares me a lot of times, so-
@@ -1737,7 +1737,7 @@ Oh.
 Now, when you were in the theater, incidentally, once you touch one of them, then besides the gentleman who you do know and you know very well, I might add, once you touch one of those, you will be given an opportunity of standing in the theater and speaking yourself. Now, in order to remember, each night before you go to bed, say three times to yourself, "I wish to remember, I wish to be healed." And then in the morning, when you wake up, the first thing you do is stretch from your toes to your little fingers, and just say thank you for no reason, just say thank you. And the first three minutes after you get out of bed, walk in this way: little toe, big toe, heel. Set the little toe on the floor first, the big toe, then the heel. Doesn't matter what you're walking on, or if you have slippers on, or socks, or just your bare feet. But for those first three minutes, and throughout the day, you'll begin to remember bits and pieces until it all comes together.
 
 [01:56:52] Caller 11:  
-Okay. And can I ask you something? I believe that this information was for me to help others.
+Okay. And can I just ask you something? I believe that this information was for me to help others.
 
 [01:57:02] Patrick Quirk:  
 It's all to help others.
@@ -1752,7 +1752,7 @@ All of it. But first, we must glean how it can assist us or help ourselves.
 Right.
 
 [01:57:13] Patrick Quirk:  
-Right. And we understand it.
+Right. Then we understand it.
 
 [01:57:14] Caller 11:  
 And I'm not afraid of it.
@@ -2358,7 +2358,7 @@ I had a question. I have a belief that I'm from a very contrary tribe. I'm learn
 I'm not sure what you mean by contrary in his learning. What do you mean?
 
 [02:40:35] Caller 21 (Bart):  
-Were there - there were backward tribes who actually learned everything backwards? I guess is my simple way of putting that. I had always heard my great-grandfather rather than my grandfather in my teachings or learnings. And I learn things usually backwards. I was thinking about, in a sense, with Art's, with Nose Buckets' cold. You know, part of that is the anger, and the other part is that if the HAARP or HAARP changed the emotions of the people, you know, recently, then it would make sense he's angry. I know. I don't know. I know. I come from a backwards way most of the time. I heard-
+Were there - there were backward tribes who actually learned everything backwards? I guess is my simple way of putting that. I had always heard my great-grandfather rather than my grandfather in my teachings or learnings. And I learned things usually backwards. I was thinking about, in a sense, with Art's, with Nose Buckets' cold. You know, part of that is the anger, and the other part is that if the HAARP or HAARP changed the emotions of the people, you know, recently, then it would make sense he's angry. I know. I don't know. I know. I come from a backwards way most of the time. I heard-
 
 [02:41:34] Art Bell:  
 Well, you said that you learn things backwards all the way.
