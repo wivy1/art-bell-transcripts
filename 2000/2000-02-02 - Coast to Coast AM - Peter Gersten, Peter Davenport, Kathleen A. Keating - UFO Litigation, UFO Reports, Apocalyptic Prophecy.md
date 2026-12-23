@@ -360,7 +360,7 @@ I have seen The Thing so many times. I, I like the the latter version of The Thi
 Oh, I haven't seen that.
 
 [00:24:19] Art Bell:  
-Well, you haven't seen the new version of it?
+Well, you haven't seen the new version at all?
 
 [00:24:21] Peter Davenport:  
 No, I haven't.

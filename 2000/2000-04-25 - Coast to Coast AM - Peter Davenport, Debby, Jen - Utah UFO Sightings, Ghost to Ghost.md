@@ -1331,7 +1331,7 @@ Set, and I'm being honest, and set on the bed. Yes. You know, when somebody sits
 Oh yes.
 
 [01:15:27] Caller 8:  
-And they whisper, "John," and I'm like, you know, I said, "Angie," and that was my wife's name, and she didn't say nothing. I raised up fast, you know, and I was freaking out, and it was so cold in there, and I could hear scattering noises, like you know, like if somebody was running about in my room,
+And they whisper, "John," and I'm like, you know, I said, "Angie," and that was my wife's name, and she didn't say nothing. I raised up fast, you know, and I was freaking out, and it was so cold in here, and I could hear scattering noises, like you know, like if somebody was running about in my room,
 
 [01:15:46] Art Bell:  
 Yes, yes,
@@ -1508,7 +1508,7 @@ That's what makes it fun.
 Anyway, you go right ahead.
 
 [01:25:38] Caller 10 (Elizabeth):  
-Well, oh, and listen, just quickly, while you're telling that dog story,
+Well, oh, and listen, just quickly, while you were telling that dog story,
 
 [01:25:43] Art Bell:  
 Yes,

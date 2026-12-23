@@ -795,7 +795,7 @@ Yeah, the sun will be coming up soon.
 We all depend on that. All right.
 
 [02:26:30] Linda Moulton Howe:  
-But I can't think of anything that I would rather have done tonight, Art, in the fact that you're going to close a chapter on one part of your life and go on to another. Because really, it has been one of the highlights of my life to be able to talk about subjects I think that are important as long as we can in this format.
+But I can't think of anything that I would rather have done tonight, Art, in the fact that you're going to close a chapter on one part of your life and go into another. Because really, it has been one of the highlights of my life to be able to talk about subjects I think that are important as long as we can in this format.
 
 [02:26:52] Art Bell:  
 And I would hope, Linda, that you would continue to do that with Mike Siegel.

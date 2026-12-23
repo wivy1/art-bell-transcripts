@@ -176,7 +176,7 @@ The diameter of was nine feet, and what I did is I built a metal cover for the t
 Oh yeah, you'd be charged with a crime or something.
 
 [00:07:34] Mel Waters:  
-Well, well, yeah. I begin to wonder now if they would have ever been heard from again if it had gone into it.
+Well, well, yeah. I'm beginning to wonder now if they would have ever been heard from again if it had gone into it.
 
 [00:07:42] Art Bell:  
 I don't think so. You just hear a scream disappearing.

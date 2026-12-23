@@ -140,7 +140,7 @@ Well, one thing's for sure: if it's mating time, you don't want to get in the wa
 No, but I was just wondering if anybody out there, any experts, this past summer, if there's been any.
 
 [00:29:10] Art Bell:  
-All right, all right. Well, you've asked enough. They'll answer. I'm sure. Thank you very much for the call. Sure, those of you who know something about Champ and Lake Champlain would be able to answer that question. We are going to be talking about I don't know what is Bigfoot. You know, what is Bigfoot? Is Bigfoot a monster? Is Bigfoot a dimensional being? Is Bigfoot simply something that has been here all the time, or much longer than we have, and continues to exist in sort of a an interesting existence, one that is neither fully here nor fully there because of the nature of sightings and the fact that we don't have any bodies yet. West of the Rockies, you are on the air. Hello.
+All right, all right. Well, you've asked enough. They'll answer. I'm sure. Thank you very much for the call. Sure, those of you who know something about Champ in Lake Champlain would be able to answer that question. We are going to be talking about I don't know what is Bigfoot. You know, what is Bigfoot? Is Bigfoot a monster? Is Bigfoot a dimensional being? Is Bigfoot simply something that has been here all the time, or much longer than we have, and continues to exist in sort of a an interesting existence, one that is neither fully here nor fully there because of the nature of sightings and the fact that we don't have any bodies yet. West of the Rockies, you are on the air. Hello.
 
 [00:29:57] Caller 3 (Bob):  
 Yes, Art. Art.
@@ -257,7 +257,7 @@ I mean to take 15 men or so and bring them over here and keep them undercover fo
 Yes,
 
 [00:35:16] Caller 5 (Dale):  
-And he's got some people under him that are, I'd say, their IQ is above average. Wouldn't you think?
+And he's got some people under him that are, I'd say, their IQ is above average. Would you think?
 
 [00:35:22] Art Bell:  
 Perhaps so.
