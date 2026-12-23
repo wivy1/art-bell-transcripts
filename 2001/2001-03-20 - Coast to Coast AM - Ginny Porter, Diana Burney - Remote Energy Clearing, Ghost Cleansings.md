@@ -1658,7 +1658,7 @@ I mean, presumably, a coin flipping around zillions of times in the air before i
 I guess so, but you know, I never did well in statistics.
 
 [01:43:29] Art Bell:  
-Right, listen. Hold it right there, gals. We'll break at the bottom of the hour, and we'll do one more segment with these gals, and we'll do some more.
+All right, listen. Hold it right there, gals. We'll break at the bottom of the hour, and we'll do one more segment with these gals, and we'll do some more.
 
 [01:44:59] Art Bell:  
 I wish I could figure out what it is about this song that haunts me so. It's really unlike any other Presley song, any other song he ever did. Something haunting about it. Good morning.
