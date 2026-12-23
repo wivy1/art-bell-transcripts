@@ -1183,7 +1183,7 @@ I wonder if when you pass to the other side, things like chocolate or the cravin
 No, you know, I'm just hoping that food is still there in some way, shape, or form. I hope that we still have a form of chocolate, even if it's mentally getting the sense of chocolate over there.
 
 [01:48:10] Art Bell:  
-Right. Well, I hope radio's over there. You know, I'm so in love with radio. I mean, whatever it is in your life, for heaven to be heaven, as we probably all think of it, you know, exactly what you want. I mean, just paradise for you. Paradise is no single thing. It's different things to different people. So there's gotta be radio there. My point of view. Right.
+Right. Well, I hope radio's over there. You know, I'm so in love with the radio. I mean, whatever it is in your life, for heaven to be heaven, as we probably all think of it, you know, exactly what you want. I mean, just paradise for you. Paradise is no single thing. It's different things to different people. So there's gotta be radio there. My point of view. Right.
 
 [01:48:33] Loyd Auerbach:  
 Yeah. That's right.
