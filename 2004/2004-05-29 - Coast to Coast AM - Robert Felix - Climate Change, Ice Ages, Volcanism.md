@@ -838,7 +838,7 @@ Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first 
 [01:27:42] Art Bell:  
 While you're contemplating what would happen if Yellowstone let go, and lava was blown 150,000 feet or better into the air, and mostly out of the air, frankly, to the edge of space, and then came raining back down as rocks and virtually incinerated everybody in a 600-mile radius of Yellowstone. While you're contemplating that, and then of course the pain would begin from that point out. It's unimaginable anything that big. While you're contemplating that, I have contemplated a question for Robert Felix, my guest on this matter and others, in a moment.
 
-[01:28:44] Art Bell:  
+[01:28:33] Art Bell:  
 Once again, Robert Felix, and ladies and gentlemen, his book is Not by Fire but by Ice, and that book has been out how long now?
 
 [01:28:44] Robert Felix:  
