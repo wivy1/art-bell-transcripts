@@ -1393,7 +1393,7 @@ It turns out the angle doesn't have a large effect.
 Oh, interesting.
 
 [02:01:33] Harold Levison:  
-If you look at craters on the Moon, for example, go out with a pair of binoculars and look at craters on the moon.
+If you look at craters on the Moon, for example, go out with a telescope and look at craters on the moon.
 
 [02:01:39] Caller 6 (Virgil):  
 Yeah,

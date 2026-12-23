@@ -851,7 +851,7 @@ That's on Wednesday, the 19th of June, and then on Thursday, the 20th of June, I
 All right. Well, we're almost out of time.
 
 [01:55:22] Graham Hancock:  
-Yeah, I'll be doing a talk in Los Angeles as well. But my publishers would be able to give the details. They're Crown Books in New York.
+Yeah, I'll be doing a talk in Los Angeles as well. But my publishers will be able to give the details. They're Crown Books in New York.
 
 [01:55:28] Art Bell:  
 All right. Wonderful, Graham. It has been a pleasure, an absolute pleasure to have you on. I've been wanting to do it for a long time, and now it has been done.
