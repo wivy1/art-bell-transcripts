@@ -866,7 +866,7 @@ Right.
 So fast, of course, Archie had a lot to do with your program to give it the exposure, and that's of course positive because the world would never know. It took Pickford thirty years to grab up front, and here the Chupacabra comes in three years so fast. Now I'm myself going through the process of elimination, but it's very difficult from the living room to do that. Now it seems, in my opinion, there's definitely an intelligence dropping the chupacabra from country to country. And I want to ask Scott the question: Is how is it possible that it can be dropped? Is there any evidence now? Video. I mean, a lot of people have video cameras nowadays. Is there possibility they'll do set a ring of watches out with video cameras to see how these this mystery moves around? And if there's a connection with UFO, because everything points to it, but of course that's just speculation.
 
 [01:20:48] Scott Corrales:  
-You know, I believe that in January of '96, there was a project set up in Puerto Rico to somehow involve a network of night vision equipment and camcorders to be triggered at a certain time, and I'm not sure what the outcome of that project was, but certainly efforts have been made in that direction. Now, however, one of the main complaints, though, that's been echoed, I think, since the situation started, is why don't people have most of the camcorders in Puerto Rico, et cetera? And I think the main contention here is yes, people have as much access to still cameras, camcorders, what have you, but it's not a shutterbug society.
+You know, I believe that in January of '96, there was a project set up in Puerto Rico to somehow involve a network of night vision equipment and camcorders to be triggered at a certain time, and I'm not sure what the outcome of that project was, but certainly efforts have been made in that direction. Now, however, one of the main complaints, though, that's been echoed, I think, since the situation started, is why don't people have more camcorders in Puerto Rico, et cetera? And I think the main contention here is yes, people have as much access to still cameras, camcorders, what have you, but it's not a shutterbug society.
 
 [01:21:33] Art Bell:  
 Well, listen, whether it is or not, let me tell you something. I have now seen two UFOs. Both times, I kicked myself silly after seeing the things. One, particularly not very long ago here at home, I could have run in and grabbed my eight millimeter, which had a good zoom on it, and it didn't occur to me. You know why? Because when you're in the middle of something like that, you're absolutely frozen. And as much as a disc in the sky froze me, Scott, I can only imagine that to see something like the chupacabra, not only would you be, it would be fight or flight time, or you'd be frozen in place with victim tattooed on your forehead. It's hard to know which, but you'd be not inclined to reach for a camera.
@@ -1022,7 +1022,7 @@ That has often been remarked. Is this just a Spanish phenomenon, a figment of th
 Okay, but is there any cultural propensity that you could explain that that would begin to enter that area? Saying well, it is mainly a Spanish kind of thing.
 
 [01:34:51] Scott Corrales:  
-You could say that yes, as we mentioned earlier in the show, that there is a greater acceptance of the paranormal, the supernatural, in that society. Perhaps because of the African influence to deal with as well, and that the supernatural is certainly a West African thing.
+You could say that yes, as we mentioned earlier in the show, that there is a greater acceptance of the paranormal, the supernatural, in Latin society. Perhaps because of the African influence to deal with as well, and that the supernatural is certainly a West African thing.
 
 [01:35:08] Art Bell:  
 Well, we know that that UFO sightings are so common in Mexico City that people have begun to take them for granted. And just sort of going, oh, there's another one.
@@ -1331,7 +1331,7 @@ Yes, I swam through a couple of those myself, and I know that it could be anythi
 Well, it seems as though everybody, thank you, agrees they exist, and nobody agrees on where they come from, because we just don't know.
 
 [01:58:25] Scott Corrales:  
-That remains the prize-winning question: Where do they come from? But as the caller pointed out, yes, the Taíno Indians had a number of legends of certain creatures like the Mavoya, I believe, is one of the entities. And yes, there is very much a folklore background for some of these sightings. But Chupacabras itself appears to be a recent development, and I don't see it collected anywhere in the history books at any rate. Not the ones that I've had access to.
+That remains the prize-winning question: Where do they come from? But as the caller pointed out, yes, the Taíno Indians had a number of legends of certain creatures like the Mavoya, I believe, is one of the entities. And yes, there's very much a folkloric background for some of these sightings. But Chupacabras itself appears to be a recent development, and I don't see it collected anywhere in the history books at any rate. Not the ones that I've had access to.
 
 [01:59:01] Art Bell:  
 All right, West of the Rockies, you're on the air with Scott Corrales. Hi.
