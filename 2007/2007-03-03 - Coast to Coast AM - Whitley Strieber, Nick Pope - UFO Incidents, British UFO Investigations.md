@@ -363,7 +363,7 @@ Nick Pope, coming up in a moment. Nick Pope used to run the British government's
 Oh, I've got to remember this just before Nick Pope. Listen, folks, next weekend I will not be here. I'm going to be in Los Angeles, accepting an award, a lifetime achievement award from Radio & Records. It's a high honor, and so I thought I would take the weekend off. That'll occur on Saturday and Sunday, well, the same goes, and I'm not kidding. I think I'll go to Disneyland and take care uninsured Disneyland.
 
 [00:44:25] Art Bell:  
-All right, all the way to Great Britain, and Nick Pope. Nick, welcome back to the program.
+All right, all the way to Great Britain and Nick Pope. Nick, welcome back to the program.
 
 [00:44:30] Nick Pope:  
 Hi, thanks. It's great to be back.
