@@ -1785,7 +1785,7 @@ Pardon me?
 I did Redshift on George jumping out of that airplane.
 
 [01:49:22] Caller 6:  
-Yes.
+Yes, sir.
 
 [01:49:23] Richard C. Hoagland:  
 All right.
