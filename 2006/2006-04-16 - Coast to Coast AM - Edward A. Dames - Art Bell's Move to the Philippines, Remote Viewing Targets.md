@@ -209,10 +209,10 @@ I may do that eventually, but I'm going to begin with a condo for a lot of pract
 Okay. Can you tell us what the personalities are like of the people? Over all the years of Imelda Marcos and all those. I mean, if there's a disagreement, there's a disagreement.
 
 [00:26:37] Art Bell:  
-Okay. I. You know, I can try. This is what I've been trying to do: is impart to you the cultural differences, and it's not easy. You can do some reading on the net and sort of catch up on it, but it's very drastically different. They still have bridges. I went sailing under the Marcos Bridge, for example. And while he was a dictator, many people in the Philippines feel still feel that that Marcos was an okay guy, and not everything he did was bad. He created a great deal of infrastructure. For those of you who are cell phone fanatics, they're actually ahead of us over there. They've got 3G deployed all over the country, even even the most remote province you could go to, way out in the middle of nowhere. You've got 3G technology, and I guess they've done that because they sort of waited and deployed all their technology a little later than we did. We put a lot of copper up east of the Rockies. You're on the air. Hi.
+Okay. I. You know, I can try. This is what I've been trying to do: is impart to you the cultural differences, and it's not easy. You can do some reading on the net and sort of catch up on it, but it's very drastically different. They still have bridges. I went sailing under the Marcos Bridge, for example. And while he was a dictator, many people in the Philippines feel still feel that that Marcos was an okay guy, and not everything he did was bad. He created a great deal of infrastructure. For those of you who are cell phone fanatics, they're actually ahead of us over there. They've got 3G deployed all over the country, even even the most remote province you could go to, way out in the middle of nowhere. You've got 3G technology, and I guess they've done that because they sort of waited and deployed all their technology a little later than we did. We put a lot of copper up east of the Rockies. You're on the air.
 
 [00:27:34] Caller 5:  
-Hello.
+Hi. Hello.
 
 [00:27:34] Art Bell:  
 Hello.
