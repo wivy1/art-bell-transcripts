@@ -29,7 +29,7 @@ Yeah, I actually did compete in contests very similar to Eco-Challenge before I 
 I heard you won one Eco-Challenge, right? And then I think that maybe in another one you got lost or something at the end.
 
 [00:04:05] Mark Burnett:  
-No, I never actually won, but I did very well. I did have a very high finish for a number of years in a French contest similar to Eco-Challenge. It was the highest American finish I think it held for like seven years, and you know that was very successful. But on the other hand, I've also done miserably in some contests in those kind of races. I had the good and the bad, and probably learn more from failing than from succeeding.
+No, I never actually won, but I did very well. I did have a very high finish for a number of years in a French contest similar to Eco-Challenge. It was the highest American finish I think it held for like seven years, and you know that was very successful. But on the other hand, I've also done miserably in some contests in those kind of races. I had the good and the bad, and probably learned more from failing than from succeeding.
 
 [00:04:33] Art Bell:  
 That's interesting. I've watched a lot of people on your programs learn a very great deal because I've seen a lot of pain. Eco-Challenge really is an amazing program. A lot of Americans, you know, probably have just seen Survivor, and so that's all they know about. They don't know about the Eco-Challenge. They're very serious, very serious affairs, life-challenging affairs, aren't they?
@@ -101,7 +101,7 @@ It tests personality and truthfulness, sticking to it, logic, and integrity. And
 But Mark, in some cases, for example, don't you want? I don't know, insincere people, even liars, manipulators, people to really light sparks.
 
 [00:11:45] Mark Burnett:  
-No, because everybody you know will do that stuff under the right pressure. If you cast someone who is insincere and manipulating to begin with, it would almost become a caricature and be unbelievable. Instead, we just merely need to cast 16 people who are very A type, who are all leaders in their own right. Put them in a situation without enough food and put stress and $1 million at stake. All 16 of them will melt down at one point and make great TV. It's more believable taking sincere, logical people than it would be casting crazy people.
+No, because everybody you know will do that stuff under the right pressure. If you cast someone who is insincere and manipulating to begin with, it would almost become a caricature and be unbelievable. Instead, we just merely need to cast 16 people who are very A type, who are all leaders in their own right. Put them in a situation without enough food and put stress and $1 million at stake. All 16 of them will melt down at one point and make great TV, and it's more believable taking sincere, logical people than it would be casting crazy people.
 
 [00:12:26] Art Bell:  
 Yeah, take away food, add the $1 million carrot, and then just sort of see what happens. While you're slowly starving these people, that's a serious television show, and it's a different thing.
@@ -152,7 +152,7 @@ Yes, I've covered that.
 And so you know, those people would do that with or without the TV cameras. It's like climbing Everest. Eco-Challenge is clearly one of the toughest competitions in the world. It is on the par of climbing Everest, and it's worse in some ways because it's you know twelve days straight, teams of four, reliant on other people more than just yourself, and it's almost a holy grail of adventure sports.
 
 [00:16:41] Art Bell:  
-It's not the money, is it? I mean, I forget what it was. If some paltry amount of money to win Eco-Challenge, right?
+It's not the money, is it? I mean, I forget what it was. It's some paltry amount of money to win Eco-Challenge, right?
 
 [00:16:47] Mark Burnett:  
 Yeah, I mean, between a team of four, the winning team split $50,000 between the four of them. It probably cost them that to get there.
@@ -170,7 +170,7 @@ That's what they have to pay.
 It's just the race.
 
 [00:17:03] Art Bell:  
-So, then what's the rainbow at the end of the heart for these people? Is only is it only a personal rainbow? I mean, do they get to go endorse products or any? They really don't do they very often.
+So, then what's the rainbow at the end of the heart for these people? Is only is it only a personal rainbow? I mean, do they get to go endorse products or anything? They really don't do they very often.
 
 [00:17:18] Mark Burnett:  
 No, it's completely and utterly personal, and that's what makes Eco-Challenge so pure. It really is an inner quest. People are doing it because they want to do it. But the great thing is, you win, lose, or draw; succeed or fail, it tends to be a life-changing experience, and gives you some anchoring of hardship, which unfortunately in our modern lives everything's become so easy. You know, it's not like the old days of true expeditions and exploration. Eco-Challenge gives you a little taste of that, at least for a couple of weeks.
@@ -413,7 +413,7 @@ Yeah, unfortunately, I was prepared. On 9/11, when that disaster happened, I, in
 You seem to have a propensity for going to that area of the world, and you certainly like islands, and it's not hard to see why, right?
 
 [00:36:39] Mark Burnett:  
-No, it just fits the brand very well.
+No, it just fits the brand pretty well.
 
 [00:36:41] Art Bell:  
 Well, I mean, if you have an island, it's a pretty controlled situation where very nearly the TV crew for that period of time, anyway, can almost control the entire environment on that island.
@@ -497,7 +497,7 @@ Yep, I mean, yeah, I'm basically directing it.
 Well, okay then. The biggest question of all is it fun?
 
 [00:42:39] Mark Burnett:  
-I'm having a great time. I mean, I travel to great places, get paid really well, and I'm in the creative arts business just like you are. I'm having a great time.
+I'm having a great time. I mean, I travel to great places, you get paid really well, and I'm in the creative arts business just like you are. I'm having a great time.
 
 [00:42:48] Art Bell:  
 Yeah, that's the whole key to it. If it's fun, well, I can't tell you what an honor it has been to interview you. And I think that's the success to anything is having funny, having fun, and making lots of money at the same time. Mark Burnett, thank you.
@@ -1149,7 +1149,7 @@ They are being replaced. In fact, the Gillette manufacturing company announced t
 They can sense the environment. They're implanting people now. Oh yes. What is it with VeriChip or some company like that? They're implanting people now with discounts to the first 50,000 people who get implants.
 
 [01:46:31] Howard Rheingold:  
-Yes, that's right. So the generic name for this kind of environment is pervasive computing. The objects around us, the places we go, are going to have information embedded in them, and they're going to sense information about the environment. Again, I think as well as dangers, there are opportunities here. You could take your telephone and say, I just got to town. How do I get to Fifth and Main from where I am now, wherever that is, and get a little map. And by the way, what's the crime rate at Fifth and Main? What kind of businesses do they have at Fifth and Main? Yep. Or point your telephone down the street and say, Is there a good Chinese restaurant in this direction, or is there one that's recommended by Zagat's, or one that's recommended by my friends, or point it at a book in a bookstore and see. Well, what does the New York Times say about this? What does Art Bell say about this? And what does my bookstore in Iowa have to say about this? Those are all possible today. In fact, I had a remarkable experience about two weeks ago. A friend of mine had taken a. You can buy a barcode reader for about $150.
+Yes, that's right. So the generic name for this kind of environment is pervasive computing. The objects around us, the places we go, are going to have information embedded in them, and they're going to sense information about the environment. Again, I think as well as dangers, there are opportunities here. You could take your telephone and say, I just got to town. How do I get to Fifth and Main from where I am now, wherever that is, and get a little map. And by the way, what's the crime rate at Fifth and Main? What kind of businesses do they have at Fifth and Main? Yep. Or point your telephone down the street and say, Is there a good Chinese restaurant in this direction, or is there one that's recommended by Zagat's, or one that's recommended by my friends, or point it at a book in a bookstore and say, well, what does the New York Times say about this? What does Art Bell say about this? And what does my bookstore in Iowa have to say about this? Those are all possible today. In fact, I had a remarkable experience about two weeks ago. A friend of mine had taken a. You can buy a barcode reader for about $150.
 
 [01:47:47] Art Bell:  
 Yeah,
