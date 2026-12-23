@@ -698,7 +698,7 @@ Right? They've made their deal. Yeah,
 Yeah, they have willed themselves in the position they're in, and without the active role of their will to reverse that, there's nothing that can be done.
 
 [01:21:48] Art Bell:  
-Yeah. So people are always saying they see times coming of, you know, the end days, Armageddon, as it were, and frankly, looking around the world today, and maybe it's just you know my we have short lives, we don't live long, but it does seem that even in my lifetime, I have seen so much. I'm now 70, and I've seen so much of a moral and spiritual decline in the world that it does seem like the end days. Oh, I see. We had the little internet thing come up, so we can't answer that just yet.
+Yeah. So people are always saying they see times coming of, you know, the end days, Armageddon, as it were, and frankly, looking around the world today, and maybe it's just you know my we have short lives, we don't live long, but it does seem that even in my lifetime, I have seen so much. I'm now 70, and I've seen so much of a moral and spiritual decline in the world that it does seem like the end days. Oh, I see. We have the little internet thing come up, so we can't answer that just yet.
 
 [01:22:32] Art Bell:  
 There he is, Father. Did you - you heard what I said, right?
