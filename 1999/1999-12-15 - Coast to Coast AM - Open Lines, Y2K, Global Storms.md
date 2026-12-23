@@ -430,7 +430,7 @@ We're listening to on WLS radio here in Chicago.
 Right.
 
 [01:02:22] Caller 7 (Joe):  
-You know the global storms and the things you're talking about the your book and things. I just tried calling and ordering it. The lines were busy, so I'll try again.
+You know the global storms and the things you're talking about, your book and things. I just tried calling and ordering it. The lines were busy, so I'll try again.
 
 [01:02:29] Art Bell:  
 Sorry about that.
@@ -715,7 +715,7 @@ And basically I've been researching the Grays for quite some time myself. I had 
 And what have you determined?
 
 [01:18:11] Caller 11:  
-It was weird because I went to a minister here in town where I live, yes, and basically I told him I was doing some research, and I had this idea. Oh, geez, a few years ago, about three years ago, that these greys-they aren't from other planets; they're actually us, but from the future. And I did some research, and I went to a local minister here, and he was a well-educated guy. He a lot of years in school
+It was weird because I went to a minister here in town where I live, yes, and basically I told him I was doing some research, and I had this idea. Oh, geez, a few years ago, about three years ago, that these greys-they aren't from other planets; they're actually us, but from the future. And I did some research, and I went to a local minister here, and he was a well-educated guy. He had a lot of years in school
 
 [01:18:47] Art Bell:  
 For. And what did he think of your theory?
@@ -1929,7 +1929,7 @@ Thank you, Art.
 All right. Yeah, as a matter of fact, we'll do that. Now, in the first three hours of the program, we're going to intersperse that with Gordon Michael Scallion. He does not frequently come on the radio, and he has been invited by major networks and all kinds of people to come on the air New Year's Eve. But he has chosen to come on this program to do his predictions for the millennium, for what lies directly ahead. And I wonder what Gordon's going to have to say, don't you? It's been a while, and so he'll be the only guest, and he will be here for three hours, from seven to ten o'clock, our normal start time. At ten o'clock, we'll begin to take calls. Actually, we'll do that even earlier, but mostly at ten, we'll begin to take calls and find out what's really going on out there. And if you are a police officer, a fireman, a city official of some kind, we're going to be inquiring how it's going. And so it'll be kind of a as it happens by the seat of your pants. That's the way I do my radio anyway. Kind of affair. So that'll be New Year's Eve, folks. Now, quickly, who sang this one? Don't fax me. Say it now.
 
 [02:13:33] Art Bell:  
-Believe me, you listen to this song, it'll start going around and around in your mind. Just something about it. Good morning. Now here's somebody with an interesting fact. Dear Mr. Bell, our banks have convinced us they are Y2K ready, but what about our checkbooks? Ooh. What should we all do about the 19, the 19, on all of our checks? What do we do? Cross it out? What do you recommend? I don't have the slightest idea. He's right. I looked at my checkbook. It says one nine, and you fill in the blanks, right? Wow, our checkbooks are not Y2K ready. You suppose the banks are going to send us new check? They don't barely have time to do it. I assume the checks will still be good, right? Well, certainly hope so. Anyway, there you have it. Checkbooks not Y2K compliant. I never thought about that.
+Believe me, you listen to this song, it'll start going around and around in your mind. Just something about it. Good morning. Now here's somebody with an interesting fact. Dear Mr. Bell, our banks have convinced us they are Y2K ready, but what about our checkbooks? Ooh. What should we all do about the 19, the 19, on all of our checks? What do we do? Cross it out? What do you recommend? I don't have the slightest idea. He's right. I looked at my checkbook. It says one nine, and you fill in the blanks, right? Wow, our checkbooks are not Y2K ready. Do you suppose the banks are going to send us a new check? They don't barely have time to do it. I assume the checks will still be good, right? Well, certainly hope so. Anyway, there you have it. Checkbooks not Y2K compliant. I never thought about that.
 
 [02:15:18] Art Bell:  
 Well, here's another example of my probably getting in trouble. But here's a story from Associated Press entitled "NASA Hopes to Spot Lander Parachute." Now, let's think about this a little bit. Dateline San Francisco. NASA researchers are hoping the powerful camera aboard the Mars Global Surveyor will capture images showing them whether the Mars Polar Lander made it to the Red Planet. Mission controllers are going to aim the camera toward the lander's intended touchdown area on Thursday. Mission controllers say they do not expect to see the lander itself, but there is, they say, a good chance they might be able to see the parachute if it's spread out on the surface. Well, let's consider that. Fine. They'll use the global surveyor to look for the parachute. But now let's think about this a little bit, shall we? This is the same surveyor that was unable to spot gigantic things on Mars, like Cydonia, in any detail, right? Isn't that the same one? The lander is pretty small, and the parachute is pretty small, right? But yet, they think they can see it, and they can't see things a mile big, like the face, the ruins, the runway, the domes, all of those things that we wanted in good detail, and yet they're going to see a parachute. Come on, NASA, own up. Something is rotten in Houston, or wherever, Pasadena. I don't know. I just, I sort of don't buy that. We got cat box photos of Cydonia, you may recall. I mean, really horrible, horrible pictures. And they're going to find a parachute on the ground on Mars. I sure would like to interview Mr. Malin. I really would. East of the Rockies, you're on the air.
@@ -2019,7 +2019,7 @@ Yeah, talking about you guys earlier. Talking about the lake level at Lake Erie.
 Yes,
 
 [02:20:20] Caller 23 (Sean):  
-Had a thing in the Buffalo News here saying that's called a seiche. That's what it's called. It's a seiche. It's what it happens when you get constant winds across the lake.
+They had a thing in the Buffalo News here saying that's called a seiche. That's what it's called. It's a seiche. It's what it happens when you get constant winds across the lake.
 
 [02:20:35] Art Bell:  
 And it actually pushes it a couple of feet higher on one side than the other.
@@ -2571,7 +2571,7 @@ I'm not saying piston engines now.
 Burning fossil fuel, way beyond that. Well, even anti-gravity technology, I expect more out of an angel.
 
 [02:44:28] Caller 31:  
-Well, it'd be nice, but it's one way to look at it. I mean, it's right there in Ezekiel where he was visited by them. So you're like, well, that's what's the wheel upon the wheel? Then
+Well, it'd be nice, but it's one way to look at it. I mean, it's right there in Ezekiel where he was visited by him. So you're like, well, that's what's the wheel upon the wheel? Then
 
 [02:44:43] Art Bell:  
 That's well, that's one way to look at it, I suppose. But I don't think that it was designated or said to be any sort of transportation for the angels. It was seen the wheel within the wheel, whatever you think that means. But I don't think it was transport, not for angels. Angels are able to instantly think where they want to be and be there. That's my concept of an angel. An angel does not need a machine. Maybe the most an angel would have to do is like Samantha wiggle her nose.
@@ -2775,7 +2775,7 @@ Well, that was. I woke up. I heard the last hour of that show on PHT Live, and I
 Well, it was described in great detail. Your best bet now, if you have a computer, would be you know go listen to it on your computer.
 
 [02:52:28] Caller 35:  
-Yeah. I guess I'm. I'm going to have to try to down get a the archive from `Broadcast.com`.
+Yeah. I guess I'm. I'm going to have to try to get the archive from `Broadcast.com`.
 
 [02:52:33] Art Bell:  
 There you go.
