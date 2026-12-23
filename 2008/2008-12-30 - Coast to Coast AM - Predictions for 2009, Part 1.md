@@ -1247,7 +1247,7 @@ Yeah.
 Also, there's Christian Bale. Something bad there, but I also see some more flooding in the south.
 
 [01:24:09] Art Bell:  
-Well, no, wait a minute. You're giving me a lot, so I can take one prediction from you. Which would you rather have it be?
+Well, no, anyway, you're giving me a lot, so I can take one prediction from you. Which would you rather have it be?
 
 [01:24:15] Caller 23 (Robin):  
 Okay, I will. I'll take the serious one. We'll stay on that note. I don't want to, but just a lot more flooding for the south down there.

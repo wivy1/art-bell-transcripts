@@ -670,7 +670,7 @@ A giant mound near the moon's south pole appears to be a volcanic structure, unl
 My guest is Dr. Cynthia Larson, and the discussion is centered on reality shifting. That's right, reality shifting. She talks about the Mandela effect, and I certainly have been around that one myself. It's not the only example that she cites, and I'm sure or will cite. But again, I want to come back so that I can understand. You make reference to CERN, the Large Hadron Collider, and it's the question is written as though it might be responsible for these reality shifts. And is that what you believe that that actually the collisions they're doing are affecting the human psyche or whatever in some way directly?
 
 [01:15:28] Cynthia Sue Larson:  
-Right. What I'm suggesting is we've finally reached a point where more than two thirds of the physicists who are surveyed believe that you and I and every object, no matter how large, is actually in a superposition. So, like we've heard of Schrödinger's cat, that's alive and dead.
+Right. What I'm suggesting is we've finally reached a point where more than two thirds of the physicists who are surveyed believe that you and I and every object, no matter how large, is actually in a superposition. So, like you've heard of Schrödinger's cat, that's alive and dead.
 
 [01:15:47] Art Bell:  
 Yes.

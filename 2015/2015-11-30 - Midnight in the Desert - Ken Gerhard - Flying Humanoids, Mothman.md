@@ -1140,7 +1140,7 @@ You know I had a run in. I've had a few encounters with some real Sasquatches, a
 Yep.
 
 [02:12:29] Caller 12 (Kelly):  
-And yeah, we hiked out of there and he let us go. But that was just one. And if anything, you should know Ken, and you should know about Lloyd Pye. He talks about how the Sasquatch are really the hominids, and they are the missing link to us, Homo sapiens.
+And yeah, we hiked out of there and they let us go. But that was just one. And if anything, you should know Ken, and you should know about Lloyd Pye. He talks about how the Sasquatch are really the hominids, and they are the missing link to us, Homo sapiens.
 
 [02:12:50] Art Bell:  
 That's what he believes. Yes,
