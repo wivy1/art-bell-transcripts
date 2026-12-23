@@ -73,7 +73,7 @@ One of them is if you openly profess to be Anonymous and you are not Anonymous. 
 Really? Oh, we are so pleased to hear that one.
 
 [00:17:38] Caller 1:  
-No, we live in a media saturated culture and a media saturated world. If it doesn't wind up on the news, it didn't happen. Doesn't matter what it was. Somebody could let off a nuclear device, but if it wasn't on the six o'clock news, most people would have no idea.
+Well, we live in a media saturated culture and a media saturated world. If it doesn't wind up on the news, it didn't happen. Doesn't matter what it was. Somebody could let off a nuclear device, but if it wasn't on the six o'clock news, most people would have no idea.
 
 [00:17:53] Art Bell:  
 Why are you right about that?
