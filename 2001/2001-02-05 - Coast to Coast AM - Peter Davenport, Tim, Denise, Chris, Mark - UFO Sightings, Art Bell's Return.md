@@ -392,7 +392,7 @@ Yeah, I'm not surprised by that. My position is based on six and a half years of
 No, but I'll bet you they still had missing people.
 
 [00:58:31] Peter Davenport:  
-I bet they did too, Art.
+I'll bet they did too, Art.
 
 [00:58:33] Art Bell:  
 So, you know that's been going on for a long time. But I think all of this is completely, absolutely, undeniable, and that's just sort of an older case. I mean, somebody diving in a snowbank, and as you point out, you know, that's what you would think then that something was going to crash and hurt you, and you'd protect yourself from it. You wouldn't think in today's modern society with all the information flow we have. This show, notwithstanding, yeah, you'd think I'm going to be abducted or it's from somewhere else. Well, that's just as like likely. But back then, that's what you'd say.
@@ -767,7 +767,7 @@ Oh well, that's my half, a third of my livelihood.
 Yes, I understand.
 
 [01:27:53] Denise:  
-But the thing was that unless you have seen something like that, you can say, "Oh yes, I believe in that." That there are spaceships running around, but until you see one, and then you realize that so many things had happened that cannot be denied that come in a line, then you get scared, and this thing was ominous.
+But the thing was that unless you have seen something like that, you can say, "Oh yes, I believe in that." That there are spaceships running around, but until you see one, and then you realize that so many things have happened that cannot be denied that come in a line, then you get scared, and this thing was ominous.
 
 [01:28:13] Art Bell:  
 So, to all those people out there who say, "What a bunch of hogwash!" What did the two of you say?
@@ -911,7 +911,7 @@ Well, these are all classic signs of abduction, right, Peter?
 It certainly makes an experienced investigator very suspicious, and it warrants exploration. And I hope that nothing serious has happened there. A fascinating case, and boy, did they tell it well, Art. I thought our audience would like to hear it.
 
 [01:36:57] Art Bell:  
-Yep, I'm sure glad you had them, Peter. Listen, you two, thank you so much. The story for you, Tim, Denise, have you had any of this happen to you?
+Yep, I'm sure glad you have them, Peter. Listen, you two, thank you so much. The story for you, Tim, Denise, have you had any of this happen to you?
 
 [01:37:07] Denise:  
 No, sir.
