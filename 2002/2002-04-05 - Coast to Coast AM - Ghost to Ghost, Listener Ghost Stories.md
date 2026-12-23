@@ -858,7 +858,7 @@ Okay, this was right outside of south side of Albuquerque at mile marker one. 16
 [01:22:20] Art Bell:  
 163\. All right, rest area on 25. All right, I got you. All right. Well, then some other. Well, listen, we're out of time, but some other truckers, I'm sure will give mile marker 163 a try because these things tend to hang out at the same place. All right, first time caller line is restricted for Guam only. Guam.
 
-[01:27:48] Ross Mitchell:  
+[01:27:48] Ross Mitchell (recording):  
 Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:28:50] Art Bell:  

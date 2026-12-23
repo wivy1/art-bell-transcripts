@@ -1753,7 +1753,7 @@ Absolutely, and I believe that in many instances. I think if you've never heard 
 [01:44:25] Art Bell:  
 Gotcha. All right, Kathleen, hold on. We're already at the bottom of the hour. Time does fly. We'll do a little more then. Then we'll open the phone lines, and I'm sure there are many questions for you out there. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:46:03] Ross Mitchell:  
+[01:46:03] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295.
 
 [01:46:41] Art Bell:  
