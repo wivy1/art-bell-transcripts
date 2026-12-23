@@ -620,10 +620,10 @@ That's right. We were intently watching that particular area. So there you are, 
 Yeah, well, you know, don't bring me back on here for another incident like this. I mean, it's all right. I like being on the air with you, babe, but you know, not under these circumstances. I mean, you know, it's a little pressing for me.
 
 [00:40:57] Art Bell:  
-Yeah, how long ago did we see that other thing? So long ago, it would be almost
+Yeah, how long ago did we see that other thing? So long ago?
 
 [00:41:02] Ramona Bell:  
-Four years ago.
+It would be almost four years ago.
 
 [00:41:03] Art Bell:  
 Almost four years. So there you go. I'm going to soon be 52 years old, and this is the second object I've seen in my whole life. And I won't make you say your age, but I think it's only the second one you've seen.
@@ -3607,10 +3607,10 @@ Well, I wish Carl could write one more book, and then we'd know.
 Anyhow, good show.
 
 [03:25:20] Art Bell:  
-Thank you. Take care. Yeah, if Carl could write one more book, that would be the definitive work on- I mean, he's in the right place now. I presume to know. East of the Rockies, you're on the air. Hi.
+Thank you. Take care. Yeah, if Carl could write one more book, that would be the definitive work on- I mean, he's in the right place now. I presume to know. East of the Rockies, you're on the air.
 
 [03:25:32] Caller 56 (Billy):  
-Hey, Billy in Birmingham, WAPI 1070.
+Hi. Hey, Billy in Birmingham, WAPI 1070.
 
 [03:25:34] Art Bell:  
 Yes, sir.

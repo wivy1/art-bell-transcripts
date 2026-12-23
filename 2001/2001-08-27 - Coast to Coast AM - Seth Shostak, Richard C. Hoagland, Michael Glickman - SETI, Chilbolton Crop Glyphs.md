@@ -502,7 +502,13 @@ All right, which is done by Paul Vigay, who runs the Crop Circle Research Instit
 Yes.
 
 [00:27:23] Richard C. Hoagland:  
-What I found, for instance, in the second line, is the line devoted to the definition of the elements that are required for living things. Remember that was part of the key discussion, Seth, back in '74. Sure. And they listed phosphorus, oxygen, hydrogen, nitrogen, and carbon. Well, whoever did this added silicon.
+What I found, for instance, in the second line, is the line devoted to the definition of the elements that are required for living things. Remember that was part of the key discussion, Seth, back in '74?
+
+[00:27:38] Seth Shostak:  
+Sure.
+
+[00:27:39] Richard C. Hoagland:  
+And they listed phosphorus, oxygen, hydrogen, nitrogen, and carbon. Well, whoever did this added silicon.
 
 [00:27:48] Seth Shostak:  
 Right, fairly obvious.
