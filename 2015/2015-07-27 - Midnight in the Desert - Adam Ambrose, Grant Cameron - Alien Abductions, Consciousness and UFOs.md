@@ -798,7 +798,7 @@ A former state trooper from Washington said on Wednesday that he is currently in
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
 [01:26:19] Asia Bell (recording):  
-Hi, I'm Asia Bell, and it's very late, so I'm sleeping now. But you're awake, so call my daddy because he's awake too. The number is 1-952-225-5278. That's 1-952-CALL-ART.
+Hi, I'm Asia Bell, and it's very late, so I'm sleepy now. But you're awake, so call my daddy because he's awake too. The number is 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:26:36] Art Bell:  
 That's right. I'm sorry, I couldn't resist. Grant Cameron is my guest, and I've got to wonder if they came down, landed, and somehow in a worldwide way dispensed their message, the alien message of we're all one. You know, the sort of communistic message. How would Fox cover that? You've got to wonder. Well, okay, Grant. Welcome back. This really is fascinating stuff. Absolutely fascinating. There are also experiencers. I understand, who report the very same sort of thing, having been near death.
