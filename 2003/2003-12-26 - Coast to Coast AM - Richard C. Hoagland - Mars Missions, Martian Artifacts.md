@@ -323,10 +323,10 @@ Exactly, Richard.
 Have taken control.
 
 [00:20:50] Art Bell:  
-Exactly, Richard. But
+Exactly, Richard.
 
 [00:20:52] Richard C. Hoagland:  
-The first group doesn't know the second group exists, or if they do, they don't know who they are.
+But the first group doesn't know the second group exists, or if they do, they don't know who they are.
 
 [00:20:56] Art Bell:  
 Okay, fine. Hold on. We're at the bottom of the hour. What I'm trying to drive through here is that if there is a second group, it can't be a bunch of janitors. It's got to be people at a pretty high level. A to know what's in the secret archives about what's actually on Mars, and B to cobble together a plan to destroy so many spacecraft. That's where Richard and I differ. From the high desert in the middle of the night, which is where we belong. This is Coast to Coast.

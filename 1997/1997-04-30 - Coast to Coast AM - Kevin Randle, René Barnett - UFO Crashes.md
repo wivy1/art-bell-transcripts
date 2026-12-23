@@ -1395,10 +1395,10 @@ We had a bunch of very interesting revelations that came one after the other. Th
 Well, what's interesting also, if you go back to the SETI program and Frank Drake's equation about is there life on other planets in the solar in the in the galaxy in our galaxy?
 
 [01:56:53] Art Bell:  
-Yes. And
+Yes.
 
 [01:56:53] Kevin Randle:  
-It had always been we had to postulate the fact there were planets around other stars. We didn't know this for a fact. We we guessed there were because we didn't think the solar system was unique, and we had to guess about the possibility of life developing wherever it was able to develop, and that again was a guess. And so what's happened in the last year? We've discovered planets around other stars in our our our neck of the galaxy, which suggests that there are literally trillions of planets out there. And the fact that if life developed on Mars as well as on Earth, then that suggests that life will develop on any planet that is capable of supporting it. So the idea that there is intelligent life on other planets is leaped forward. I I think immensely in the last year.
+And it had always been we had to postulate the fact there were planets around other stars. We didn't know this for a fact. We we guessed there were because we didn't think the solar system was unique, and we had to guess about the possibility of life developing wherever it was able to develop, and that again was a guess. And so what's happened in the last year? We've discovered planets around other stars in our our our neck of the galaxy, which suggests that there are literally trillions of planets out there. And the fact that if life developed on Mars as well as on Earth, then that suggests that life will develop on any planet that is capable of supporting it. So the idea that there is intelligent life on other planets is leaped forward. I I think immensely in the last year.
 
 [01:57:33] Art Bell:  
 So do I. And I I wonder what's behind it. All right, listen, we are at the end of the hour, and I I can offer you two possibilities. One, you can go to sleep now, or two, you can stay for another hour. Your choice.

@@ -464,7 +464,13 @@ Or whatever, however you want to term it, okay. That could be heaven coming down
 All right, that would be great.
 
 [00:53:15] Art Bell:  
-All right. Thank you very much. She asked about Maya, a myth or Maya. As we have with the Bible, of course, there are rather specific predictions about what will occur. Did the Maya have something like that, or was it sure? And what did they suggest would occur? What do we know?
+All right. Thank you very much. She asked about Maya, a myth or Maya. As we have with the Bible, of course, there are rather specific predictions about what will occur. Did the Maya have something like that, or was it-
+
+[00:53:34] John Major Jenkins:  
+Sure.
+
+[00:53:35] Art Bell:  
+And what did they suggest would occur? What do we know?
 
 [00:53:38] John Major Jenkins:  
 Well, in the hero twin myth, in the Maya creation mythology, we go through humanity goes through a series of world ages, sort of like chapters in the story of humanity's unfolding. And at those critical nexus points between the world ages, humanity has to transform itself in order to move to the next level of development. So they cast back over a period of five world ages. Okay, so now if we remember that one world age cycle is this long count calendar, which lasts some 5,200 years, five of those equal 26,000 years, and that's the precessional cycle. So again, it's this intuition that this cycle of precession, the cycle of our changing relationship to the galactic center, is sort of the evolutionary gestation period of human spiritual unfolding.

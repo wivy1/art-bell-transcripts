@@ -704,10 +704,10 @@ All right, all right, sir. Where are you calling from?
 West Hartford, Connecticut.
 
 [01:16:44] Art Bell:  
-All right, excellent. Yes, we've got a probe going. You know about the artifacts on on Mars, John? The
+All right, excellent. Yes, we've got a probe going. You know about the artifacts on on Mars, John?
 
 [01:16:52] John Hogue:  
-Theory of them. Yes, I have the books and pictures. Yeah.
+The theory of them. Yes, I have the books and pictures. Yeah.
 
 [01:16:55] Art Bell:  
 What do you think?
