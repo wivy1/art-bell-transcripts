@@ -311,7 +311,7 @@ Yeah. I had gone to schools. I had gone to schools and it sponsored by you know 
 Well, I'm sure that it was. So you really let go. I mean, how seriously did you let go?
 
 [00:38:50] Caller 1 (Jim):  
-It was a couple of things. Actually, it wasn't just one. I. I always say I kind of laugh now. I say I chewed out the boss one too many times. I. Would let it. I would let it out, no matter who was there, who it was, I didn't play the political game. I spoke my mind, and that's just not accepted anymore.
+It was a couple events, actually. It wasn't just one. I. I always say I kind of laugh now. I say I chewed out the boss one too many times. I. Would let it. I would let it out, no matter who was there, who it was, I didn't play the political game. I spoke my mind, and that's just not accepted anymore.
 
 [00:39:11] Art Bell:  
 All right, Jim, my friend, thank you very very much for coming on the air, and hopefully we will hear from others on this.
@@ -2131,7 +2131,7 @@ So in other words, you picked up an accent without picking up Spanish.
 Well, I know the bad words.
 
 [02:15:14] Art Bell:  
-You know the words. Oh, it's a map. Do you know any good words? No, don't say them because I don't know any words, and I wouldn't know the difference, and it could be that you would say a bad word, I wouldn't know it. But actually, you do have an accent. Oh. That's very interesting, and it's just from being so close to so many, huh?
+You know the bad words? Oh, Samantha. Do you know any good words? No, don't say them because I don't know any words, and I wouldn't know the difference, and it could be that you would say a bad word, I wouldn't know it. But actually, you do have an accent. Oh. That's very interesting, and it's just from being so close to so many, huh?
 
 [02:15:36] Caller 20 (Samantha):  
 Yeah, I grew up here.
@@ -2939,7 +2939,7 @@ Oh, I know, and I've been hearing. That's what I'm saying. I've been hearing you
 [02:46:39] Art Bell:  
 Sure. Okay, yep. Yep. Thank you very much. Sure.
 
-Look, I'm telling you, not everybody in the world is a computer whiz. I mean, that's all there is to it. They're not. Not everybody is a computer whiz, and is ever going to be until computers, until the very nature of computers change. Now, I have worked hard, and I really mean I've worked hard for a couple of years, learning the IBM system first with Windows 3.1, and now with stinking Windows 95 and DOS and learned what I can about programming and you know I'm new and I still struggle and have a love hate relationship with my computers. So I do understand that not everybody out there wants to venture into this. I mean it's a fairly serious thing to begin to get into and yet the World Wide Web is extremely enticing and I can understand you would want to be on the World Wide Web. You should be. Web TV gives that opportunity. Boom and you're on. That's it. You don't have to be a rocket scientist to get on. You press one button and away you go. So I mean, there's a tiny learning curve. You have to learn to enter a website that you want to go to, and then you can put it in your favorites list. And then all you have to do is click on that, and boy, away you go. But web TV has a definite big place in the marketplace of technology. I recognize that. Even though I like my computers, I firmly recognize that web TV has a place because I don't blame you. A lot of people are intimidated by computers, and this will get you on the web just like that. East of the Rocky, in good style too. East of the Rockies, you're on the air. Good morning.
+Look, I'm telling you, not everybody in the world is a computer whiz. I mean, that's all there is to it. They're not. Not everybody is a computer whiz, and is ever going to be until computers, until the very nature of computers change. Now, I have worked hard, and I really mean I've worked hard for a couple of years, learning the IBM system first with Windows 3.1, and now with stinking Windows 95 and DOS and learned what I can about programming and you know I'm new and I still struggle and have a love hate relationship with my computers. So I do understand that not everybody out there wants to venture into this. I mean it's a fairly serious thing to begin to get into and yet the World Wide Web is extremely enticing and I can understand you would want to be on the World Wide Web. You should be. Web TV gives that opportunity. Boom and you're on. That's it. You don't have to be a rocket scientist to get on. You press one button and away you go. So I mean, there's a tiny learning curve. You have to learn to enter a website that you want to go to, and then you can put it in your favorites list. And then all you have to do is click on that, and boy, away you go. But web TV has a definite big place in the marketplace of technology. I recognize that. Even though I like my computers, I firmly recognize that web TV has a place because I don't blame you. A lot of people are intimidated by computers, and this will get you on the web just like that. East of the Rockies, in good style too. East of the Rockies, you're on the air. Good morning.
 
 [02:48:34] Caller 26 (Paul):  
 Yeah, good morning, Art. It's Paul in Philadelphia. Hi. Hi. I just wanted to say great show.
@@ -3059,7 +3059,7 @@ Yeah, sent you the fax.
 Oh, thank you very much. I appreciate that. So you're hearing us loud and clear. I'd take it.
 
 [02:52:12] Caller 28 (Tim):  
-Absolutely, sounds great. It's a lot better than listen to the skip, like everybody's been saying.
+Absolutely, sounds great. It's a lot better than listening to the skip, like everybody's been saying.
 
 [02:52:18] Art Bell:  
 How do you feature that the people of Orlando will accept the weirdness that we do at night.
