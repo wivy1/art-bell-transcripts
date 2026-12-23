@@ -212,7 +212,7 @@ Yeah.
 Yeah, I knew it. I knew it. I knew it. I knew it.
 
 [00:15:28] Scott Flansburg:  
-I can't. You know, it's consuming sometimes. People, you know, it's like everybody's blind, and I can see things, and I want to point it out to everybody and say, "Wow, look at Fibonacci in nature. Look at the prime numbers. Look at these amazing things." And people are like, "Yeah, whatever." You know, so it's tough. It's a tough sell. I mean, it's just become socially accepted to be stupid in mathematics, and I hate to use the word stupid. It's a little mean and derogatory, but it's become socially accepted to not be any good at math. But if tonight we were on the show, or and I said, hey, I sent you my press kit. Didn't you read it? You're like, hey, you know, I can't really read or write. It's no big deal though. If you were illiterate, people would look at you differently.
+I can't. You know, it's consuming sometimes. People, you know, it's like everybody's blind, and I can see things, and I want to point it out to everybody and say, "Wow, look at Fibonacci in nature. Look at the prime numbers. Look at these amazing things." And people are like, "Yeah, whatever." You know, so it's tough. It's a tough sell. I mean, it's just become socially accepted to be stupid in mathematics, and I hate to use the word stupid. It's a little mean and derogatory, but it's become socially accepted to not be any good at math. But if tonight we were on the show and I said, hey, I sent you my press kit. Didn't you read it? You're like, hey, you know, I can't really read or write. It's no big deal though. If you were illiterate, people would look at you differently.
 
 [00:16:10] Art Bell:  
 Well, sure.
