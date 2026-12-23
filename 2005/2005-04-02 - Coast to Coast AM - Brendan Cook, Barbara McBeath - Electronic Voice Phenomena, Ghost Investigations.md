@@ -2513,7 +2513,7 @@ Thank you.
 Okay. Okay.
 
 [02:48:18] Caller 12 (Laurie):  
-That sounded a bit different that time because I'm on the phone, I guess.
+I mean, That sounded a bit different that time because I'm on the phone, I guess.
 
 [02:48:22] Art Bell:  
 Really? Really?
