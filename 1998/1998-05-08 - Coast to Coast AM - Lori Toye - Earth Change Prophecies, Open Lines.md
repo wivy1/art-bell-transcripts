@@ -1733,7 +1733,7 @@ Oh, okay. All right.
 Answer is no.
 
 [02:27:25] Caller 12 (Robert):  
-All right. Well, what happened the other night? You really tickled my funny bone when you were playing that music, and then you paused when the music paused. That was so funny, I'll tell you. But you know, I started thinking after that that a tape or CDs where you with all of the different people and all of these events, placing music to it, what? Think about what that would do. Yeah, with all the listeners, you probably have sales of ten million or better.
+All right. Well, what happened the other night? You really tickled my funny bone when you were playing that music, and then you paused when the music paused. That was so funny, I'll tell you. But you know, I started thinking after that that a tape or CDs where you with all of the different people and all of these events, placing music to it, what? Think about what that would do. Yeah, with all the listeners, you'd probably have sales of ten million or better.
 
 [02:27:57] Art Bell:  
 Ah.

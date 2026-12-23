@@ -17,10 +17,10 @@ Good evening to you. You're off on a little vacation or something somewhere, or 
 I'm at a conference down near Branson, Missouri, down on the southwest corner of Missouri. A conference called the Tri-Lakes Conference, put on by the Museum of the Unexplained, not too far from the famous Branson, Missouri, just north of there. And I am one of several speakers. Stan Friedman has spoken, John Greenewald, there are just any number of speakers here, and I'm one of several. It's been a wonderful conference, and we've shared a lot of interesting information with our audience.
 
 [00:06:57] Art Bell:  
-Okay, you're going to have to speak up good and loud for me. Our phone connection is so-so.
+Okay, you're going to have to speak up good and loud for me. Our phone connection is so-so. God only knows what this telephone is like.
 
 [00:07:03] Peter Davenport:  
-God only knows what this telephone is like. Is that better?
+Is that better?
 
 [00:07:04] Art Bell:  
 No, actually, it is quite a bit better. Thank you.
@@ -161,7 +161,10 @@ So a good subjective report. All right, Jeffrey. Thank you for coming on the pro
 You're welcome.
 
 [00:18:37] Art Bell:  
-Take care. All right, Peter. There's Jeffrey, and what I picked from that was completely unbiased person, not anybody even into ufology, just a straight-on report. Yep.
+Take care. All right, Peter. There's Jeffrey, and what I picked from that was completely unbiased person, not anybody even into ufology, just a straight-on report.
+
+[00:18:51] Peter Davenport:  
+Yep.
 
 [00:18:52] Peter Davenport:  
 The most noteworthy thing, in my book, is that he did not come to a conclusion. Clearly, that is difficult or even impossible to do based on the data he has. But you'll note that he called the press. That's a good sign from the vantage point of a UFO investigator.
