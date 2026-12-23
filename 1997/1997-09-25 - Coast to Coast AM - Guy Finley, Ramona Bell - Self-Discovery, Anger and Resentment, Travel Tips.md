@@ -242,7 +242,7 @@ And the second day out, he was seasick. And the third day, the captain came up t
 Yes.
 
 [00:24:35] Guy Finley:  
-And he took the glasses off my friend, and my friend got over his seasickness. He was seeing everybody in shades of green on the ship. So his perception was actually giving him his experience on the boat, and what I'm saying is that there's something in us that perceives life one way. When we can learn to realize that this part of ourselves that looks out and sees anything, such as an attacker or anybody trying to hurt us, I'm not talking about physically attacking us, but that someone says something cruel about us, we can realize that my perception of that event is what's punishing me, not what the person did. And once I start to understand that it's my perception, and my perception is all based on my past ideas about myself, who I am, how I think I should be treated, bad experiences, good ones, all of that filters through, and I look at my present experience through this these filters, and then I fight with life to make it conform to what I think it should look like.
+And he took the glasses off my friend, and my friend got over his seasickness. He was seeing everybody in shades of green on the ship. So his perception was actually giving him his experience on the boat, and what I'm saying is that there's something in us that perceives life one way. When we can learn to realize that this part of ourselves that looks out and sees anything, such as an attacker or anybody trying to hurt us, I'm not talking about physically attacking us, but that someone says something cruel about us, we can realize that my perception of that event is what's punishing me, not what the person did. And once I start to understand that it's my perception, and my perception is all based on my past ideas about myself, who I am, how I think I should be treated, bad experiences, good ones, all of that. All of that filters through, and I look at my present experience through this these filters, and then I fight with life to make it conform to what I think it should look like.
 
 [00:25:44] Art Bell:  
 All right, let me give you an example.
@@ -586,7 +586,7 @@ He wakes up. That what I call waking up means we simply become aware of whatever
 Yes.
 
 [00:54:05] Guy Finley:  
-And we can recognize in that awareness, Art, what is forming, what's against me. Do you ever go saltwater fishing?
+And we can recognize in that awareness, Art, what is for me and what's against me. Do you ever go saltwater fishing?
 
 [00:54:13] Art Bell:  
 I have.
@@ -2415,7 +2415,7 @@ You take care.
 Thanks a lot, Art.
 
 [03:01:10] Art Bell:  
-Bye bye. All right. I am going to do a book signing. You can get The Quickening, which is on the New York Times bestseller list now, at any bookstore. And if they don't have it, they can get it. However, I will do one, one book signing, one only. So mark it on your calendar. It's going to be at Barnes & Noble, which is located at let me see, 1040 North El Camino Real. In it is Encinitas, isn't it? Yes, Encinitas, California. And we'll begin about 10 o'clock in the morning on October 25th. And it will only be one book signing. I guarantee only one. So you might mark it on your calendar if you're in an area where you can, you know, to be a Saturday, October 25th. So if you can drive, we're kind of trying to position ourselves in North County, so that LA will have an opportunity to come in, as will San Diego and perhaps points east toward Arizona. And if you can take the time on a Saturday, we'd love to have you come out. And I will endeavor to get everybody's book signed. I will certainly stay there and try as hard as I can. West of the Rockies, you're on the air. Good morning.
+Bye bye. All right. I am going to do a book signing. You can get The Quickening, which is on the New York Times bestseller list now, at any bookstore. And if they don't have it, they can get it. However, I will do one, one book signing, one only. So mark it on your calendar. It's going to be at Barnes & Noble, which is located at let me see, 1040 North El Camino Real. In it is Encinitas, isn't it? Yes, Encinitas, California. And we'll begin about 10 o'clock in the morning on October 25th. And it will only be one book signing. I guarantee only one. So you might mark it on your calendar if you're in an area where you can, you know, it'll be a Saturday, October 25th. So if you can drive, we're kind of trying to position ourselves in North County, so that LA will have an opportunity to come in, as will San Diego and perhaps points east toward Arizona. And if you can take the time on a Saturday, we'd love to have you come out. And I will endeavor to get everybody's book signed. I will certainly stay there and try as hard as I can. West of the Rockies, you're on the air. Good morning.
 
 [03:02:32] Caller 20:  
 All right. It was funny that last guy that called said that when he looked up in the sky. He said it really quickly though. But when he said he looked up in the sky, he sees Art Bell.
