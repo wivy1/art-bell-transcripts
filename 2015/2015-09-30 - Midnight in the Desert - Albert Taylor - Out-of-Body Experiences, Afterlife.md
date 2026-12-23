@@ -230,7 +230,7 @@ Well, I'm glad that you brought up NDEs because I have talked to any number of p
 Yeah, that doesn't surprise me at all. We are, you know, I think, like I said a long time ago, and a friend of mine used to say, we are the ghosts that we think we see, and things like that. We are them. So if we're the same thing, and in out of body experiences that I've had, you share a lot of emotion and not just thought energy, but you share a lot of emotion for so for someone to transition from a living body and pass through a living person, I would imagine that that's going to be a very spiritual experience. Probably not only losing the loved one, but the actual sensation is going to be life changing.
 
 [00:24:02] Art Bell:  
-Well, if you lost a loved one and felt that, you would interpret it instantly. But if you were just in everyday life and somebody passed through you in an OBE state, you might just sort of go, "Oh, that was a weird feeling," or something akin to that. In other words, there'd be no bump. There would be, though, a sensation of I don't know, a sensation. I'll try to find words for it. Dr. Taylor, hold on. We've got news.
+Well, if you lost a loved one and felt that, you would interpret it instantly. But if you were just in everyday life and somebody passed through you in an OBE state, you might just sort of go, "Oh, that was a weird feeling," or something akin to that. In other words, there'd be no bump. There would be, though, a sensation of I don't know, a sensation. I'll try to find words for it. Dr. Taylor, hold on. We've got news, a couple spots, and then lots of open territory for discussion of OBEs.
 
 [00:24:32] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft. This news is a bit old, but still, nonetheless, interesting. In April, the City Council of Columbia, Missouri, rigged a specially drawn community improvement district to pass a sales tax increase under the law. If the district had no residents to vote, the election would be decided by the tax-friendly business owners. However, the council somehow missed that college student Jen Henderson, age 23, actually lived there and had registered to vote, meaning the business owners could not vote, and that tax increase would be decided by Henderson. In late August, the council postponed the election, and at the time this article was written, it was in a quandary. As Henderson said, she's against higher taxes.
@@ -474,7 +474,7 @@ Really.
 And because you've altered it with interrupting your sleep pattern, it increases your chances of going into a lucid state rather than you're going into a deep sleep state.
 
 [00:47:33] Art Bell:  
-All right, hold it right there. I love this subject.
+All right, hold it right there. I love this subject. Dr. Albert Taylor is my guest.
 
 [00:47:38] Art Bell:  
 OBEs. Doctor Albert Taylor is my guest. We are discussing OBEs, and I hope some of you have dragged out a piece of paper and are paying attention because he's telling us how to do it. First of all, most importantly, remember. Secondly, you might set the alarm. I know that this just doesn't sound intuitive, but for two in the morning, or three in the morning, or something. When you wake up, drink something, perhaps, but don't eat, and then get into this relaxed state. Do I have it about right?
@@ -849,7 +849,7 @@ Yes, yes.
 So I was on space station. So they shared information with me. I assume they knew what it was because they shared it with me. So that wasn't my area. If I had been on the shuttle, I definitely would have brought it to the attention because we're talking about astronaut safety.
 
 [01:15:39] Art Bell:  
-All right, got it. We've got a break. We're going to open phone lines soon.
+All right, got it. We've got a break. We're going to open phone lines soon. This is Midnight in the Desert.
 
 [01:15:45] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft. Hurricane Joaquin strengthened in the Atlantic on Wednesday and is expected to become a major hurricane. The U.S. National Hurricane Center said, although not all forecast models agreed on whether it would make landfall in the United States, east coast flooding is a major possibility. Whether or not it makes landfall, the warnings came as the northeastern United States faced a pounding rainstorm that flooded streets and snarled travel from Washington to Boston. This is the third hurricane of the 2015 Atlantic season. By Wednesday night, it had intensified into a Category Three on a scale of one to five, with maximum sustained winds of 115 miles per hour. The hurricane was about 80 miles east northeast of the Central Bahamas and continues to strengthen. White House spokesman Joshua Earnest said the Federal Emergency Management Agency was monitoring the storm and preparing for a possible hit.
