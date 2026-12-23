@@ -2049,7 +2049,7 @@ I don't know what happened to him.
 The equivalent of that
 
 [02:08:38] Caller 23:  
-Ceased to come home, and he sold his house. Somebody sold his house. We never saw him.
+Ceased to come home, and they sold his house. Somebody sold his house. We never saw him.
 
 [02:08:47] Art Bell:  
 I don't know, sir. I, you know, I have to be skeptical about these kinds of claims.

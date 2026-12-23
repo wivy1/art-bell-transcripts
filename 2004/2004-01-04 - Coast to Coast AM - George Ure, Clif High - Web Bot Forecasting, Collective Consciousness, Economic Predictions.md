@@ -944,7 +944,7 @@ And so your software is related to that in in the sense that it scours the web f
 Correct. In you can think of us as kind of like the reverse of those sorts of programs that might be run by Alphabet Soup agencies who look for email to see who's saying what to whom.
 
 [00:50:07] Art Bell:  
-I think of them more as a worm, Clif.
+I think of it more as a worm, Clif.
 
 [00:50:10] Clif High:  
 Okay, our program is the is is rather instead of being a database where it stores the information. Once it's found the pages it's looking for, it merely takes, if you will, a sample, a small biopsy of that page. Biopsy. Discards the rest of the page and throws back that information to us.

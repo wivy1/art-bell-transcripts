@@ -946,7 +946,7 @@ Thank you very much, Art.
 Yes, sir.
 
 [01:33:21] Caller 13 (Tim):  
-Yeah. So, how can we be secret societies if we know who the players are and the names of the organizations?
+Yeah. So, how can they be secret societies if we know who the players are and the names of the organizations?
 
 [01:33:29] Art Bell:  
 I don't know. As I was saying, sir, I kind of gave up on it. You know, once you've been accused of being in a secret society, your options just about completely evaporate because there's certainly no point in saying, "Oh no, I'm not," because that just fuels the fire.
@@ -2074,7 +2074,7 @@ And those clocks were all 23 minutes off, and the one lady insisted because the 
 Right.
 
 [02:35:17] Caller 24 (Crystal):  
-And then a bus pulled in, and she told him he was early. But he wasn't, and he was exactly 23 minutes off. I've got it.
+And then a bus pulled in, and she told him he was early. But he wasn't, and it was exactly 23 minutes off. I've got it.
 
 [02:35:28] Caller 24 (Crystal):  
 So the entire city lost the 23 minutes.
