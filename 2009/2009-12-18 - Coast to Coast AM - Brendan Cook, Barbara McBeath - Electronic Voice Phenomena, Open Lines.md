@@ -930,7 +930,7 @@ Right?
 Yeah, yeah. And believe me, I really do not like that one.
 
 [01:17:36] Art Bell:  
-I don't like that.
+I don't.
 
 [01:17:36] Barbara McBeath:  
 I mean, there was no talking. I mean, we. I think Brendan had set his recorder down in that cemetery, and we were walking around. You, we weren't even talking there.

@@ -624,7 +624,7 @@ Cheerio.
 Okay. Take care. All right. To let's see, Skype here in North America. You're on the air. Hello.
 
 [00:41:19] Caller 5 (Jack W.):  
-This is me?
+This me?
 
 [00:41:20] Art Bell:  
 It is. Oops. Oh, I am so sorry, Jack W. Jack W. Buddy, I'm sorry. If I see you pop up again, I just did that by mistake. Maybe he's calling back. No, it's not Jack W. It's a Jack. Jack, you're on. Yeah, it is Jack W. Jack, buddy, you made it back.
