@@ -406,7 +406,7 @@ But that's intelligence by our definition.
 Yeah.
 
 [00:28:40] Art Bell:  
-Do you remember Independence Day, the movie? You remember when the aliens came down in the big ships over the city?
+Do you remember Independence Day, the movie? Do you remember when the aliens came down in the big ships over the city?
 
 [00:28:47] Neil Slade:  
 Yeah.
@@ -1126,7 +1126,7 @@ So we're going to have to hang them up anyway. You know, you've got to ask yours
 There'd be no more war.
 
 [01:07:22] Art Bell:  
-Wouldn't be time for it. All right, we're going to break here at the top of the hour. Neil Slade is my guest, and we're talking about our brains, and yes, we will get the phone lines open. One hour, one long, incredible hour. This is Coast to Coast AM.
+There wouldn't be time for it. All right, we're going to break here at the top of the hour. Neil Slade is my guest, and we're talking about our brains, and yes, we will get the phone lines open. One hour, one long, incredible hour. This is Coast to Coast AM.
 
 [01:07:44] Art Bell:  
 Ah, Neil, you realize, of course, the makers of Viagra are going to have to have you killed. Listen, somebody writes in a bit of a challenge to you, and maybe you can explain this.
@@ -1783,7 +1783,7 @@ To this parietal lobe. So there was a difference there.
 All right, fascinating. Wildcard line, you're on the air with Neil Slade. Hi.
 
 [01:35:17] Caller 5 (Frank):  
-Hi, this is Frank in Knoxville, Tennessee. How you doing tonight, guys?
+Hi, this is Frank in Knoxville, Tennessee. How are you doing tonight, guys?
 
 [01:35:21] Neil Slade:  
 Hi, Frank.
