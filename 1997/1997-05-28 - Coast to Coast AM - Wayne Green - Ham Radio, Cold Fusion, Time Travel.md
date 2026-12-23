@@ -3215,10 +3215,10 @@ Oh, you are.
 And.
 
 [02:50:44] Art Bell:  
-And what part of the country are you? And
+And what part of the country are you?
 
 [02:50:46] Caller 11:  
-I'm in Washington D.C. and Maryland, state of Maryland.
+And I'm in Washington D.C. and Maryland, state of Maryland.
 
 [02:50:51] Art Bell:  
 All right.

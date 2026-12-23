@@ -244,7 +244,7 @@ Well, they had me work second shift today instead of third.
 Everything gets weird going. You know, everything sort of grounds on Wednesday, ahead of Thanksgiving. Everything kind of about midday begins to drag to a halt. You know, business drags to a halt. Everybody goes away, and everything sort of stops. But that's why I decided to work through the holiday.
 
 [00:30:13] Caller 3:  
-Yeah, I want the call when you had that guy from the Satanist on.
+Yeah, I wanted to call when you had that guy from the Satanist on.
 
 [00:30:20] Art Bell:  
 Ah, yeah. The Church of Satan, to be specific.
