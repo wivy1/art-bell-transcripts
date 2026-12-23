@@ -668,7 +668,7 @@ Yeah.
 I was about to ask Lawrence when the dog chased the entity. Did the entity run from it or move from it?
 
 [00:34:13] Lawrence Notts:  
-The the first ones there did, but there was something came in once there. I call it. Buddy, last I call it the boss bugger, And it came into the room, and the dog was on the bed a barking, cause the dog could hear him, and the dog would go off and rip up and down through the hallway, snapping, grabbing his teeth at him. And but anyway, this one night there was something with a lot of power came there because I had the ceiling fan on, and the dog was laying on the foot of the bed with me, and and I heard something in the hallway cracking and beating around, and the dog raised up, started to barking.
+The the first ones there did, but there was something came in once there. I call it. Buddy, last I call it the boss bugger, And it came into the room, and the dog was on the bed a barking, cause the dog could hear him, and the dog was growling, ripping up and down through the hallway, snapping, grabbing his teeth at him. And but anyway, this one night there was something with a lot of power came there because I had the ceiling fan on, and the dog was laying on the foot of the bed with me, and and I heard something in the hallway cracking and beating around, and the dog raised up, started to barking.
 
 [00:34:56] Art Bell:  
 Yeah.
@@ -737,7 +737,7 @@ Lawrence, this is an important question. Have you given any consideration to whe
 Well, I mean, it means two different things.
 
 [00:38:24] Art Bell:  
-In other words, I guess you know telepathy. You might be, yeah, saying go ahead mentally, shake the bed, and it shakes the bed, but doesn't that leave leave open slightly the possibility that this power is coming emanating from you?
+In other words, I guess you know telepathy. You might be, yeah, saying go ahead mentally, shake the bed, and it shakes the bed, but does that leave leave open slightly the possibility that this power is coming emanating from you?
 
 [00:38:41] Lawrence Notts:  
 Well, it sounds like it might, but I really don't think that it is because I found one thing that two things that works on it.

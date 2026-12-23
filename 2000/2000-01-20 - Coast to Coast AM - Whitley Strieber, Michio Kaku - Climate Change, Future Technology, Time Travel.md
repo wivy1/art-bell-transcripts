@@ -377,7 +377,7 @@ So what is a mother to do? I mean, my computers are already hopelessly out of da
 Mm-hmm.
 
 [00:30:21] Art Bell:  
-I mean, hopelessly out of date. And where is that going? Is that is can that continue, Doctor? Can they really keep doubling every eighteen months, or they're going to hit a brick wall, aren't they?
+I mean, hopelessly out of date. And where is that going? Is that is can that continue, Doctor? Can they really keep doubling every eighteen months, or where are they going to hit a brick wall, aren't they?
 
 [00:30:31] Michio Kaku:  
 That's right. By twenty sixteen, twenty twenty, Silicon Valley could become a rust belt. In my book, Visions, I take I take science out to a hundred years, and by twenty twenty, you may see homeless people and slums in Silicon Valley. In fact, your glasses may recognize a humble person selling pencils on the street with a tin cup, and your glasses will say, "My God, it's Bill Gates." 

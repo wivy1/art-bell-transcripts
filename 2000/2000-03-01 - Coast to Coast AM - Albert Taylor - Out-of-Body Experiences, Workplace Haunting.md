@@ -161,7 +161,7 @@ But getting pushed in the back is really a serious thing by an invisible force. 
 Well, see, the other day I was listening to your show and you was doing ghost to ghost. I don't know if it was a replay or live.
 
 [00:26:43] Art Bell:  
-No, it was live.
+That was live.
 
 [00:26:44] Caller 1:  
 And I was trying to get a hold of you then to tell you about my ghost because this has not yet happened. But it's just something that you know I've been hearing things and I like I'll be looking into the screen of my my computer or my machine,
@@ -2836,7 +2836,7 @@ There is no astral GPS.
 No, no. But you, but you, even if you wanted to stay out and you were totally lost, you're going to be sucked back no matter what, anyway. So you don't have to worry about it because the thing about this art is, I've been doing this since I was five. I just found out about what it was nine years ago. Well,
 
 [03:04:05] Art Bell:  
-That would be reassuring to somebody, I'm sure. But if you're doing it for the first time and you're coming back and you can't find your body,
+That would be reassuring to so many, I'm sure. But if you're doing it for the first time and you're coming back and you can't find your body,
 
 [03:04:10] Albert Taylor:  
 Do not fear. And I understand that's easy to say, but don't worry, you will return because you have no choice.
@@ -3169,7 +3169,7 @@ Well,
 You know, Albert, this is the part where I say, yeah, but, a lot of people, you know, that you frequently hear the the phrase, he died peacefully in his sleep, right? Huh. Well, how do you know he died peacefully in his sleep? He was alone. Maybe he woke up and went, Oh my God! Raising terrible pain, but you never know it, and they report later he died peacefully in his sleep. What do they know? Okay, so if you're out of your body and you start having an immediate, you know, terminal condition, then then what favor is done by snapping back into that?
 
 [03:23:47] Albert Taylor:  
-I can barely answer that question, Art.
+I can really answer that question, Art.
 
 [03:23:51] Art Bell:  
 All right, then don't. I mean, it's just something to think about.

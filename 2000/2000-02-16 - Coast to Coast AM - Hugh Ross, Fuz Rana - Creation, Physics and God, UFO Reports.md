@@ -743,7 +743,7 @@ Okay, your guest, I understand, believes that God created the Earth and all the 
 Correct.
 
 [01:26:57] Caller 1 (Mark):  
-Yeah, that's Okay. One thing that's always I've had some trouble with-not necessarily that I don't believe that a greater force exists than humanity. I believe that's a distinct possibility. But one thing I haven't been able to understand: if God created all the creatures, say He created fish, right?
+Yeah, that's Okay. One thing that's always I've had some trouble with-not necessarily that I don't believe that a greater force exists in humanity. I believe that's a distinct possibility. But one thing I haven't been able to understand: if God created all the creatures, say He created fish, right?
 
 [01:27:22] Art Bell:  
 He created what?
@@ -881,7 +881,7 @@ And the today's today's situation.
 Yeah, we've written about that in a book called The Genesis Question, has just come out a few months ago and addresses these subjects. our position is that the nephilim were here; they're not here now. I mean, there are some Christians running around making the claim that the nephilim have returned. We're highly skeptical of that claim. There's no evidence. There's certainly no biblical support for that. What you find in the pages of the Bible is that the last of these nephilim disappeared at the hand of David's mighty men. So once you get past David's mighty men three thousand years ago, we no longer see the nephilim on the face of the earth.
 
 [01:38:03] Caller 3:  
-You wouldn't say that you wouldn't give any credence to to the the the flood of reports of of abductions, the the sightings, et cetera, to to possibly think that he's using the same old methods, the same ships that he that Gabriel came down with.
+You would say that you wouldn't give any credence to to the the the flood of reports of of abductions, the the sightings, et cetera, to to possibly think that he's using the same old methods, the same ships that he that Gabriel came down with.
 
 [01:38:19] Hugh Ross:  
 Don't get me wrong, I do believe that there is a Satan. I believe that he is a number of fallen angels working with him, and that these fallen angels are busy trying to supernaturally manifest themselves to peoples of the earth in a variety of ways. I think that explains that one percent residual, the UFO phenomena. I think it explains what goes on in seances and occult practices. So yes, there are supernatural beings beyond our space-time dimension that are attempting to communicate with us. On the other hand, as a pastor and as a scientist, I say that probably ninety percent of the claims I hear for some supernatural manifestation of that nature are simply psychologically induced. They're not real.

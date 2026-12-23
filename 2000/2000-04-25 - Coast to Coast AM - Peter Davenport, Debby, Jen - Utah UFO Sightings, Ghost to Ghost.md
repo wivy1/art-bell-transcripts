@@ -86,7 +86,7 @@ Oh, there was no question. No, not geese. Within the matter of a second or two, 
 What about jet planes?
 
 [00:05:11] Debby:  
-No, there were actually planes in the sky that we could see flying, and we've seen a lot of jets, and this was just too fast, and there was no noise,
+No, they were actually planes in the sky that we could see flying, and we've seen a lot of jets, and this was just too fast, and there was no noise,
 
 [00:05:24] Art Bell:  
 No noise, no noise. How about contrails?
@@ -2042,7 +2042,7 @@ That is a good thing you got your whole story in. All right, my friend. Thank yo
 You too.
 
 [01:54:18] Art Bell:  
-You take care. That was a little much. A giant arm following you about, glowing eyes, a face, and all of that in a church. And that followed the story about the nuns, spirits trapped. All of them. I'm Art Bell, and this is Coast to Coast AM, or more likely, Ghost to Ghost AM. Ghost stories all night long. That's what we're doing. So if you have a really good one up in the class you've been hearing tonight, we're all ears.
+You take care. That was a little much. A giant arm following you about, glowing eyes, a face, and all of that in a church. And that followed the story about the nuns, spirits trapped. All of this. I'm Art Bell, and this is Coast to Coast AM, or more likely, Ghost to Ghost AM. Ghost stories all night long. That's what we're doing. So if you have a really good one up in the class you've been hearing tonight, we're all ears.
 
 [01:55:29] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -2102,7 +2102,7 @@ Hi. How you doing, Art?
 Okay.
 
 [02:04:52] Caller 15:  
-About the mid to early '90s, excuse me. I was logging up here in Northern California.
+About the whole mid to early '80s, excuse me. I was logging up here in Northern California.
 
 [02:05:01] Art Bell:  
 Oh, you mean back in the days when you could actually log in California?

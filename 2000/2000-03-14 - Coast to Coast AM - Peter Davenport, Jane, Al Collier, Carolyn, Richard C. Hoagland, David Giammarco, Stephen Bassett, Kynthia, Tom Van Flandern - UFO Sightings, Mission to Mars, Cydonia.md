@@ -899,7 +899,7 @@ Well, first, my first take is that as I was sitting here listening and watching 
 It will. The numbers are going into orbit. I can't believe it. My publisher can't believe it.
 
 [01:05:56] Stephen Bassett:  
-I saw the movie. I liked the movie. I quickly recognized the weaknesses in it. It had all the hallmarks of a conflicted, very convoluted production. Yes. To sheer genius mixed in with some interesting things, but clearly it is an important movie in many respects because it's one of the only movies ever to deal with extraterrestrial phenomena and to use material which is not only part of the research effort but is still in contention and is immediately verifiable. This is a very rare thing. It hasn't happened.
+I saw the movie. I like the movie. I quickly recognize the weaknesses in it. It had all the hallmarks of a conflicted, very convoluted production. Yes. To sheer genius mixed in with some interesting things, but clearly it is an important movie in many respects because it's one of the only movies ever to deal with extraterrestrial phenomena and to use material which is not only part of the research effort but is still in contention and is immediately verifiable. This is a very rare thing. It hasn't happened.
 
 [01:06:35] Art Bell:  
 Well, if it had not been Cydonia, if it had not been the face, I don't think we'd be here tonight talking about.
@@ -1181,7 +1181,7 @@ Two days later, that was pretty stunning. Yeah, two days. By the way, it was ver
 Kynthia, have you seen the trailer with the real face on Mars?
 
 [01:36:26] Kynthia:  
-No, I'm sorry that I missed that, but I can certainly imagine how powerful it must have been.
+No, I'm sorry. Did I miss that? But I can certainly imagine how powerful it must have been.
 
 [01:36:31] Art Bell:  
 Yes, and how strange it would be that it would be released at all in connection with this particular movie.
