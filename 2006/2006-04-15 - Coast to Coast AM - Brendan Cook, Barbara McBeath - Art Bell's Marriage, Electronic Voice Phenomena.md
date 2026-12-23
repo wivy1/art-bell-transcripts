@@ -1210,7 +1210,7 @@ Do you believe he's moved on?
 I hope he has.
 
 [01:14:33] Art Bell:  
-But you have no way of knowing for sure. All right, the two of you stay right where you are from the Ghost Investigators Society, and we're about to enter an interesting territory here. I have no idea where the next voices come from, but again, it's newer technology. Well, it's actually old technology. They're using finally a condenser mic, which a would certainly indicate that we are dealing with a phenomena that's actually audible. That's what this would seem to say to me. And number two, once we're out of the mausoleum, my expectation is the voices will be somewhat clearer. We'll find out in a moment. Life is short. Take risks, guys. Welcome back.
+But you have no way of knowing for sure. All right, the two of you stay right where you are from the Ghost Investigators Society, and we're about to enter an interesting territory here. I have no idea where the next voices come from, but again, it's newer technology. Well, it's actually old technology. They're using finally a condenser mic, which a would certainly indicate that we are dealing with a phenomena that's actually audible. That's what this would seem to say to me. And number two, once we're out of the mausoleum, my expectation is the voices will be somewhat clearer. We'll find out in a moment. Life is short. Take risks. Guys, welcome back.
 
 [01:15:40] Brendan Cook:  
 Thank you.
