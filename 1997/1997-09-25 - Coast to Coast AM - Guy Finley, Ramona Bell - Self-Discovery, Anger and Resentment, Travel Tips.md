@@ -763,7 +763,13 @@ I knew you did. That was a great movie, wasn't it?
 Yes.
 
 [01:05:44] Guy Finley:  
-Because he at one point he started to leave town because the bullies were too much. Remember that? Yep. And then he realized that he'd have no life if he let them push him around.
+Because he at one point he started to leave town because the bullies were too much. Remember that?
+
+[01:05:50] Art Bell:  
+Yep.
+
+[01:05:51] Guy Finley:  
+And then he realized that he'd have no life if he let them push him around.
 
 [01:05:56] Art Bell:  
 That's right.
@@ -1203,13 +1209,25 @@ Look. You want make an experiment with me, and we'll help not only yourself but 
 I certainly do.
 
 [01:34:33] Guy Finley:  
-Crumple the paper up. I'm doing it at home right now with you. Crumple that piece of paper up if you can. Got it crumpled up. Got it crumpled up. All right. Now open your hand up and turn your hand upside down.
+Crumple the paper up. I'm doing it at home right now with you. Crumple that piece of paper up if you can. Got it crumpled up?
+
+[01:34:40] Caller 3 (Dorn):  
+Got it crumpled up.
+
+[01:34:41] Guy Finley:  
+All right. Now open your hand up and turn your hand upside down.
 
 [01:34:46] Caller 3 (Dorn):  
 And it falls out.
 
 [01:34:47] Guy Finley:  
-Falls out, doesn't it? Yeah. That's because you are in control of the paper. It's yours to do with as you want. I'm saying that when these angry or frightened or when these negative states come over us, they hold us. We cannot let them go, which proves that we are not the possessor of the state, but that the state is the possessor of ourself.
+Falls out, doesn't it?
+
+[01:34:48] Caller 3 (Dorn):  
+Yeah.
+
+[01:34:49] Guy Finley:  
+That's because you are in control of the paper. It's yours to do with as you want. I'm saying that when these angry or frightened or when these negative states come over us, they hold us. We cannot let them go, which proves that we are not the possessor of the state, but that the state is the possessor of ourself.
 
 [01:35:16] Caller 3 (Dorn):  
 Guy, I've had.
@@ -1233,7 +1251,13 @@ Metaphorically, let us assume that I am an author.
 Yes.
 
 [01:35:30] Art Bell:  
-Actually, I am. I've written two books. Yes. All right. Let us assume that I'm having some writer's block, or I'm writing stuff that I don't like.
+Actually, I am. I've written two books.
+
+[01:35:32] Guy Finley:  
+Yes.
+
+[01:35:32] Art Bell:  
+All right. Let us assume that I'm having some writer's block, or I'm writing stuff that I don't like.
 
 [01:35:38] Guy Finley:  
 Right.
