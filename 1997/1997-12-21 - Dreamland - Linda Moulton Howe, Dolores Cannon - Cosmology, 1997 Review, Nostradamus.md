@@ -626,10 +626,10 @@ What? Let us begin. What information has come from Nostradamus? What do we have 
 Okay. Do you really want to know?
 
 [00:54:15] Art Bell:  
-I really want to know. Yes. Okay.
+I really want to know. Yes.
 
 [00:54:17] Dolores Cannon:  
-One thing I think is interesting is this information came through in the late 80s, and here we are, 10 years ago. I thought the 90s were going to be a long way away because he gave us dates, names, and places that would be occurring during the 90s, and much of this has already happened. Before I could treat it kind of like a story, well, maybe it will, and maybe it won't. But then, when it began happening, that was scary because did that mean the rest of it was going to happen. The books were first printed in 1989. The first volume was, and long before the Gulf War even started. But yet, in that first book, we had the dates three different times for the beginning of the Gulf War. We had Saddam Hussein's name in anagram form, and you know all this is acting up again now. We're really it's very volatile situation over there.
+Okay. One thing I think is interesting is this information came through in the late 80s, and here we are, 10 years ago. I thought the 90s were going to be a long way away because he gave us dates, names, and places that would be occurring during the 90s, and much of this has already happened. Before I could treat it kind of like a story, well, maybe it will, and maybe it won't. But then, when it began happening, that was scary because did that mean the rest of it was going to happen. The books were first printed in 1989. The first volume was, and long before the Gulf War even started. But yet, in that first book, we had the dates three different times for the beginning of the Gulf War. We had Saddam Hussein's name in anagram form, and you know all this is acting up again now. We're really it's very volatile situation over there.
 
 [00:55:10] Art Bell:  
 Oh yes.
