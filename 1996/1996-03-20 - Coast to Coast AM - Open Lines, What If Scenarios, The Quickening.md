@@ -165,7 +165,7 @@ The size of the Earth were growing.
 What if it were growing?
 
 [00:33:00] Caller 3 (Ken):  
-Me explain how that can happen.
+Let me explain how that can happen.
 
 [00:33:02] Art Bell:  
 All right.
@@ -183,7 +183,7 @@ In effect, you can take mass and change it into energy, or you can take energy a
 Sure.
 
 [00:33:19] Caller 3 (Ken):  
-The sun burns off its mass in the form of energy, heat primarily. The Earth receives it, and the plants, trees are a good example, absorb the sun's energy, and the total mass or weight of a tree will be greater than the earthly nutrients and water and air that's been put into it. So a tree some mass from the sun. In effect,
+The sun burns off its mass in the form of energy, heat primarily. The Earth receives it, and the plants, trees are a good example, absorb the sun's energy, and the total mass or weight of a tree will be greater than the earthly nutrients and water and air that's been put into it. So a tree has some mass from the sun. In effect,
 
 [00:33:48] Art Bell:  
 Ken, that's good. You know, you're really right. In other words, there is a conversion of energy to mass going on consistently.
@@ -267,7 +267,7 @@ That's it, and and I wonder why they do it. I like you know. I think that it's p
 Mother Earth.
 
 [00:38:31] Caller 4 (Daryl):  
-That's because yes, Mother Earth is giving us a message. That's why the sea lions are eating all the salmon up here in Ballard because they're saying, Hey, look, you guys are next. And you know, my what if that I would like to bring to the table is what if we realize that to survive we must find like ecological stable sources of raw materials and eliminate all the pollution and waste. And you know what, the answer's been there all along, and you know what it is?
+That's because yes, Mother Earth is giving us a message. That's why the sea lions are eating all the salmon up here in Ballard because they're saying, Hey, look, you guys are next. And you know, my what if that I would like to bring to the table is what if we realize that to survive we must find like ecologically stable sources of raw materials and eliminate all the pollution and waste. And you know what, the answer's been there all along, and you know what it is?
 
 [00:39:02] Art Bell:  
 What?
