@@ -290,7 +290,7 @@ Yeah, I know. Thought everyone liked that. Did you see it?
 Oh yes. Oh yeah. Oh yes. We watch movies together, and I and we both, of course, loved The Sixth Sense and The Green Mile, and both of them. I mean, American Beauty. Just that must be some good movie. I really can't negatively comment because I have not seen it yet. But it's going to have to be awfully good to be better than those.
 
 [00:12:10] Caller 5 (Mark):  
-Oh yeah, I mean, I could go see the Green Mile a couple times before you know, just keep seeing it again and again, you know. Excellent.
+Oh yeah, I mean, I could go see the Green Mile a couple times before you know, just keep seeing it again and again, you know. It's excellent.
 
 [00:12:17] Art Bell:  
 Well, I watched the movie and now I'm reading the book, so I'm doing.
@@ -1078,7 +1078,7 @@ Might do that.
 Anyway, that's it's a bullet. I mean, here they are. Boom, just dumped on us like that, and they are high res, right?
 
 [00:55:19] Richard C. Hoagland:  
-They are very high res, and I've had a chance to look at some of the details, and there are exquisitely interesting and enigmatic features. And at that point, I'm going to turn this over to Tom Van Flandern because, unlike me, he's had about 24 look at these pictures, to enlarge some of the objects, to actually do sectional enhancements, and he has some news.
+They are very high res, and I've had a chance to look at some of the details, and there are exquisitely interesting and enigmatic features. And at that point, I'm going to turn this over to Tom Van Flandern because, unlike me, he's had about 24 hours to look at these pictures, to enlarge some of the objects, to actually do sectional enhancements, and he has some news.
 
 [00:55:37] Art Bell:  
 Tom, Professor, welcome to the program.
