@@ -2612,7 +2612,7 @@ All I can say is, you know, what do you think, Father? Art, Father.
 Well, what do you think?
 
 [02:41:03] Art Bell:  
-Father, I'm going to let you come in because a thousand lines have come to mind that I have appropriately squashed already, so-
+Father, I'm going to let you comment because a thousand lines have come to mind that I have appropriately squashed already, so-
 
 [02:41:09] Caller 19 (Brian):  
 And right now I'm chain smoking, thinking of your comment, Art.

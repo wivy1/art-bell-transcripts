@@ -1748,7 +1748,7 @@ Yeah.
 So there is a there is the distinct possibility of some sort of natural phenomenon. Listen, we're at the top of the hour again. I said I'd let you go, but I would really love to keep you for one last hour.
 
 [02:05:00] Seth Shostak:  
-It's okay by me, Art.
+Okay by me, Art.
 
 [02:05:01] Art Bell:  
 Is it really?
@@ -2246,7 +2246,7 @@ It's like a lighthouse.
 It's like a lighthouse. It is a tourist attraction for astronomers, so they'll be looking at it, and we'll just put our signal there on top of it, and so they'll see us by looking here. You know, that's a good idea. Maybe we should be looking in the directions of pulsars.
 
 [02:43:52] Caller 13 (Lynette):  
-Are you not already?
+You're not already.
 
 [02:43:55] Seth Shostak:  
 It hasn't been done too often. No, in fact, in my mind, there really hasn't been a systematic search in the direction of pulsars. And but it has been suggested. I think it's a good idea.
