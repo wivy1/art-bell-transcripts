@@ -239,7 +239,7 @@ It's a waste of - it's a waste of our time. In the truest sense, I mean, we've g
 What we did was almost unforgivable, and I wonder if we would do it again. In other words, if something else like it cropped up with this president or a future president, would we really allow ourselves to be diverted for that kind of period of time again?
 
 [00:35:47] Caller 3 (Andrew):  
-You got to wonder. But you know what the really interesting thing about this is too. That I saw a survey recently that says that now 90% of the American populace say they would vote for a woman, and the speculation is that somehow Monica is responsible for this. I don't understand how this plays out, but I guess they see her as a woman who I don't know. I would vote
+You've got to wonder. But you know what the really interesting thing about this is too. That I saw a survey recently that says that now 90% of the American populace say they would vote for a woman, and the speculation is that somehow Monica is responsible for this. I don't understand how this plays out, but I guess they see her as a woman who I don't know. I would vote
 
 [00:36:10] Art Bell:  
 I would vote for a woman, but I wouldn't vote for Monica.
@@ -826,7 +826,7 @@ How much work would I have to do, Doctor, to take my little 3.8 meter dish? I ca
 Right.
 
 [01:26:13] Art Bell:  
-Now, how much work do I? I've got hardline running in from the dish to the house. How much work do I have to do?
+Now, how much work do I have? I've got hardline running in from the dish to the house. How much work do I have to do?
 
 [01:26:19] H. Paul Shuch:  
 You're probably going to have to swap out the head end electronics part, and the reason is your satellite TV system is operating in the 3.7 to 4.2 gigahertz band. We don't believe that's the best frequency range for SETI. We could be wrong, and in fact, some people are using TVRO receivers, highly modified, albeit. And some people are listening in that band, and that's good because there are no wrong frequencies for SETI. There is no interplanetary band plan that anybody is adhering to, as far as we know. So
@@ -1051,7 +1051,7 @@ So it's a good band. We believe that nature might have put those markers there f
 And so the transmission, if they made one, would likely or possibly come between 1420 and 1667.
 
 [01:44:01] H. Paul Shuch:  
-We're hoping, and that's the range that we're concentrating on at first. Of course, if we guess wrong, we got to look somewhere else, and hams have always done that. You call on one frequency. If you don't get an answer, you QSY, you tune up the band, and try somewhere else.
+We're hoping, and that's the range that we're concentrating on at first. Of course, if we guess wrong, we've got to look somewhere else, and hams have always done that. You call on one frequency. If you don't get an answer, you QSY, you tune up the band, and try somewhere else.
 
 [01:44:14] Art Bell:  
 That's right.
@@ -2287,7 +2287,7 @@ Okay.
 Where are you?
 
 [03:03:53] Caller 14 (Jonathan):  
-Mr. Bell? I'm in Los Angeles.
+Hello, Mr. Bell. I'm in Los Angeles.
 
 [03:03:56] Art Bell:  
 Okay.
@@ -2617,7 +2617,7 @@ So a separate hard drive, like a secondary something.
 It'll be a whole separate server. Yes.
 
 [03:20:37] Caller 18 (Gary):  
-And finally, instructions to make. I get it on your website.
+And finally, instructions to make. Can I get it on your website?
 
 [03:20:41] H. Paul Shuch:  
 There is a tech manual on the website. There is also a tech manual available in hard copy for those who don't have access to the web. To get information about the hard copy tech manual, you can email `radio@setileague.org`. Send your postal address, and we'll give you that information.
@@ -2947,7 +2947,7 @@ Right.
 So it's complementary with our approach of trying to see in every direction at once.
 
 [03:31:03] Caller 21 (H.B.):  
-Right. I was going to mention also that those with Macs don't have to worry about the Y2K problem, because it was Y2K compliant from day one. I have another request.
+Right. I was going to mention also that those with Macs don't have to worry about the Y2K problem, because it was Y2K compliant from day one. I had another request.
 
 [03:31:12] Art Bell:  
 We will see.
