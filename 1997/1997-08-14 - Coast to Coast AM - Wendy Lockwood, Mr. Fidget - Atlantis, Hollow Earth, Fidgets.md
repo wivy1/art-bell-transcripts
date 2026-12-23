@@ -2445,10 +2445,10 @@ I'd like to ask you a question.
 Okay, sure.
 
 [02:17:47] Mr. Fidget:  
-And Now, if somebody's behavior doesn't affect you poorly, okay, it may not enrich you, but it doesn't hurt you. Doesn't
+And Now, if somebody's behavior doesn't affect you poorly, okay, it may not enrich you, but it doesn't hurt you.
 
 [02:17:58] Caller 16 (Bill):  
-Hurt me.
+Doesn't hurt me.
 
 [02:17:59] Mr. Fidget:  
 Well, what I'm saying is, how to judge somebody based on anything? You see, everybody is doing the best that they can in this world, okay. Whether

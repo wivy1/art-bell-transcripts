@@ -202,8 +202,14 @@ Your best journalistic instincts.
 [00:25:10] Phillip H. Krapf:  
 No, I don't think so.
 
-[00:25:10] Art Bell:  
-I don't think so either. I don't think so. I don't think so either. All right, bye bye. By the way, do you, from time to time, go back and visit your colleagues at the times?
+[00:25:12] Art Bell:  
+I don't think so either.
+
+[00:25:13] Phillip H. Krapf:  
+I don't think so.
+
+[00:25:13] Art Bell:  
+I don't think so either. All right, bye bye. By the way, do you, from time to time, go back and visit your colleagues at the times?
 
 [00:25:21] Phillip H. Krapf:  
 No, I haven't. I haven't. When I first retired, I did. I was. I felt like I had been kind of thrown out of the family. When you leave a when you leave a job like that, a place like that, you better know who you are, and because it's almost like a it's almost like a death in the family. All of a sudden, you find out you are no longer part of that family, and I admit I missed it, and I went back a couple of times, but I don't go back anymore. I haven't been back for, oh, let's see, probably almost four years.
