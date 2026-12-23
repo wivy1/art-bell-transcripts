@@ -2399,10 +2399,10 @@ There's going to be a place
 To keep an open mind.
 
 [02:42:13] Art Bell:  
-There's going to be a place, Bob, where the metaphysical or something in the metaphysical square on meets science, and science suddenly will say, "Oh my God, there is another side," or " Oh my God, we really now suddenly have proof to some degree of a soul, some way to prove something in the metaphysical." Who knows what it might turn out to be? But somewhere, science and metaphysical will suddenly meet. I predict it. First time caller line, you're on the air with Bob Lazar. Hello.
+There's going to be a place, Bob, where the metaphysical or something in the metaphysical square on meets science, and science suddenly will say, "Oh my God, there is another side," or " Oh my God, we really now suddenly have proof to some degree of a soul, some way to prove something in the metaphysical." Who knows what it might turn out to be? But somewhere, science and metaphysical will suddenly meet. I predict it. First time caller line, you're on the air with Bob Lazar.
 
 [02:42:43] Caller 6 (Ken):  
-Hi, this is Ken in Salt Lake, and I'm just loving your program. You guys are both wonderful.
+Hello. Hi, this is Ken in Salt Lake, and I'm just loving your program. You guys are both wonderful.
 
 [02:42:48] Art Bell:  
 Thank you.
