@@ -487,7 +487,7 @@ Those were the days.
 Uh-huh.
 
 [00:39:01] Caller 8 (Neil):  
-It was in the days of when Close Encounters was a big movie, and oh, that was right. I remember it a little differently, and I just found this document on the internet before you came on the air.
+It was in the days of when Close Encounters was a big movie, and oh, that was right. I remember it a little differently, and I just found this document on the internet before he came on the air.
 
 [00:39:12] Art Bell:  
 Mm-hmm.
