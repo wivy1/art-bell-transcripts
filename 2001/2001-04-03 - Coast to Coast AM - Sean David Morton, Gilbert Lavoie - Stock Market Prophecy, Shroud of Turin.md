@@ -1715,7 +1715,7 @@ It would be- I'll tell you what. The photographs that are being analyzed will be
 Now, so you want to wait for that? Is that what you're saying?
 
 [03:23:12] Caller 8 (Jeff):  
-I would rather. All right. You the best.
+I would rather give you the best.
 
 [03:23:15] Art Bell:  
 All right, how long are we going to be waiting?
