@@ -2032,7 +2032,7 @@ Well, I believe it very much, in my opinion. But I just remember years ago, just
 You know, I wasn't actually aware that he really said that. Quite the contrary, I always thought that he had maintained that there was a high probability of life.
 
 [02:43:09] Caller 28:  
-Well, yeah, this is probably actually this is probably 10 years ago, and I remember him saying it. I remember just like it took me aback to hear him say something like that. But you know, who knows? Just wanted your opinion. Love your show.
+Well, yeah, this is probably actually this is probably 10 years ago, and I remember him saying it. I remember just like it put me back to hear him say something like that. But you know, who knows? Just wanted your opinion. Love your show.
 
 [02:43:21] Art Bell:  
 Thank you very much.
