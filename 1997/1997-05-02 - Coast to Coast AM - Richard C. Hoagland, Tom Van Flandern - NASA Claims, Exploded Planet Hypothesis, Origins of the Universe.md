@@ -152,7 +152,7 @@ Yes, that's right
 [00:12:39] Richard C. Hoagland:  
 In Chile. In Chile, along with places like Cerro Tololo and the and the the National Astronomical Observatory of the Japanese. I mean, I was on their web page last night while I was listening to you discuss with your NASA friends, Art, what you were discussing. 
 
-And what I've been doing is compiling and synthesizing all of these little bits and pieces of electronic public snippets, flash pictures from this place and that researcher, and this observatory and that research institute, to try to gather this material together on what is being painted of what we know about this incredible thing called Hale-Bopp, the real Hale-Bopp. And the more I have been putting this together, and obviously there's there's a reason why I'm doing this. I'm going to put expanded papers or articles the one that I put on last week relating to Tom's model, and what I've been looking for is evidence to either support or refute some of the major predictions of the Van Flandern cometary satellite model. And what's so incredibly interesting and really exciting and thrilling is that the more I'm looking, the more evidence already is in hand in favor of Tom's basic thesis: comets are fragments of a former exploded planet.
+And what I've been doing is compiling and synthesizing all of these little bits and pieces of electronic public snippets, flash pictures from this place and that researcher, and this observatory and that research institute, to try to gather this material together on what is being painted of what we know about this incredible thing called Hale-Bopp, the real Hale-Bopp. And the more I have been putting this together, and obviously there's there's a reason why I'm doing this. I'm going to put expanded papers or articles on our website to follow the one that I put on last week relating to Tom's model, and what I've been looking for is evidence to either support or refute some of the major predictions of the Van Flandern cometary satellite model. And what's so incredibly interesting and really exciting and thrilling is that the more I'm looking, the more evidence already is in hand in favor of Tom's basic thesis: comets are fragments of a former exploded planet.
 
 [00:14:01] Art Bell:  
 All right. Now let's let's try and get to the basis of why you and Tom are buddies. Why is it that that Dr. Van Flandern's model is a pleasurable thing for you to contemplate, Richard? What does it confirm about what you believe, or vice versa?
@@ -2200,7 +2200,7 @@ You got another two or three weeks, but it is going fast.
 All right, Wester.
 
 [02:44:33] Richard C. Hoagland:  
-Far enough south, you should really still have a good view. About twenty degrees above the horizon, Southwest after sunset.
+If you're far enough south, you should really still have a good view. About twenty degrees above the horizon, Southwest after sunset.
 
 [02:44:38] Art Bell:  
 All right, West of the Rockies, you're on the air with Richard C. Hoagland. Hi.
