@@ -1490,7 +1490,7 @@ Right.
 That you probably there's probably life all over this all over the whole universe scattered in bio plates all over the place. So these things could actually have evolved to the point where they're extremely intelligent, even possibly as microbes.
 
 [01:56:39] James Gardner:  
-Well, that's an interesting idea that in fact that if you view a human being as a communal organism, a set of cooperating single celled organisms, which in a way it is. Yeah, you could have, and that's similar to an idea that Fred Hoyle advanced of the sort of a black cloud that there could be intelligence in the form of a of an interstellar gas cloud. We just don't know. We're just at the beginning of understanding what forms intelligence could take. So I think what the caller is suggesting is certainly an area worth investigating.
+Well, that's an interesting idea that in fact that if you view a human being as a communal organism, a set of cooperating single celled organisms, which in a way it is. Yeah, you could have, and that's similar to an idea that Fred Hoyle advanced of the sort of the black cloud that there could be intelligence in the form of a of an interstellar gas cloud. We just don't know. We're just at the beginning of understanding what forms intelligence could take. So I think what the caller is suggesting is certainly an area worth investigating.
 
 [01:57:19] Art Bell:  
 What about what's your view of we talked about germline therapy and of course we talked about Moore's law and where we're headed. Yep. Do you think which do you think is more likely to evolve first? Do you think it will be machine intelligence or awareness or whatever, or that they'll you know it'll be biological with germline therapy? In other words, where will the next leap occur? Which one do you look to?
@@ -1892,7 +1892,7 @@ Yeah, I would concur with that.
 You would.
 
 [02:29:43] James Gardner:  
-Yeah, yeah. I maybe give it another forty or fifty years just to be safe.
+Yeah, yeah. I'd maybe give it another forty or fifty years just to be safe.
 
 [02:29:47] Art Bell:  
 Little more time. Yeah. Okay, we're here at the bottom of the hour, so hold on, James. Fascinating to think about all this, isn't it? James Gardner is my guest. I'm Art Bell, and this is Coast to Coast AM, that thing that tries to make you think in the night time.
