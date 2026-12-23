@@ -221,7 +221,7 @@ No, no, no, I wouldn't go. Listen, I wouldn't go that far. Not everything is for
 Okay. Well, thank you so much, Art. It's been really an honor and a pleasure to speak with you. I've been wanting to speak with you for years.
 
 [00:34:03] Art Bell:  
-Take care, my friend, and that goes for the rest of you too. Be very cautious about what you believe, and there are many things that you will hear on this program that probably are utter garbage. And there are other nuggets and things you will hear on this program that turn out to be insightful, predictive, and far ahead of the rest of the media. So it is up to you. I've always said this: to separate the two and to make up your mind which is which. On the international line, you are on the air. Greetings.
+Take care, my friend. And that goes for the rest of you, too. Be very cautious about what you believe, and there are many things that you will hear on this program that probably are utter garbage. And there are other nuggets and things you will hear on this program that turn out to be insightful, predictive, and far ahead of the rest of the media. So it is up to you. I've always said this: to separate the two and to make up your mind which is which. On the international line, you are on the air. Greetings.
 
 [00:34:34] Caller 6 (Dan):  
 Good morning, Mister Bell.
@@ -1206,7 +1206,7 @@ Can you hear me? I'm sorry.
 Yes, I hear you.
 
 [02:38:14] Caller 16:  
-Okay. Thank you for serving. First of all, Neal Adams, I think you're absolutely fabulous. I don't know what your website is, but I'm just getting so excited to hear -
+Okay. Thank you for serving, first of all. And Neal Adams, I think you're absolutely fabulous. I don't know what your website is, but I'm just getting so excited to hear -
 
 [02:38:21] Neal Adams:  
 `nealadams.com`.
