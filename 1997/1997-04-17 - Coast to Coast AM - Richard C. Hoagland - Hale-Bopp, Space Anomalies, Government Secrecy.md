@@ -2032,10 +2032,10 @@ Well, it may be that this so-called planet-wide ocean or satellite-wide ocean th
 [03:05:30] Caller 2 (Steve):  
 Sure.
 
-[03:05:32] Caller 2 (Steve):  
+[03:05:31] Caller 2 (Steve):  
 Well, I hope to talk to you soon, and thank you, and thanks a lot, Art.
 
-[03:05:33] Art Bell:  
+[03:05:35] Art Bell:  
 Thank you, Steve. Take care. West of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
 [03:05:43] Caller 3 (Boris):  
