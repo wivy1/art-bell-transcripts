@@ -1060,7 +1060,7 @@ There was when the Antichrist came to visit.
 [01:02:42] Art Bell:  
 All right, only in America. The Antichrist came to visit. We'll tell that story briefly at the bottom of the hour, coming out of the bottom of the hour, and then we'll move forward from there. But that happened. The Antichrist actually came to visit Kathleen Keating.
 
-[01:04:09] Ross Mitchell:  
+[01:04:09] Ross Mitchell (recording):  
 First-time callers may reach Art Bell in the Kingdom of Nye at 1-775-727-1222. This is Coast to Coast AM with Art Bell.
 
 [01:04:19] Art Bell:  
@@ -2152,7 +2152,7 @@ No, no. He passed away peacefully, as far as I was, I can tell.
 [02:05:30] Art Bell:  
 As far as you were told. All right. Thank you very much. We've got a break here at the top of the hour. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:07:09] Ross Mitchell:  
+[02:07:09] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:07:38] Art Bell:  

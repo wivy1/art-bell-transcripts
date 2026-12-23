@@ -330,7 +330,7 @@ Yeah.
 [00:20:38] Art Bell:  
 And that it was like one camera. We'll get back to that in a moment. We're at the bottom of the hour, so stay right there, Brittany. Brittany Petros, who was a Big Brother house guest, is my guest right now, and we'll be right back.
 
-[00:21:47] Ross Mitchell:  
+[00:21:47] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:22:22] Art Bell:  
@@ -1008,7 +1008,7 @@ And the rules went out the door. That's for sure.
 [01:02:46] Art Bell:  
 All right, Burt, hold on. We're at the bottom of the hour. We'll take a break here and come back. Burt Kearns is my guest. His book is Tabloid Baby, and he is certainly uniquely qualified to write such a book. A Current Affair, huh? We'll talk more about that in a moment. And when the rules went out the window, and the rules, in fact, have gone out the window, of course, as you've watched TV morph over the last couple of years. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:03:44] Ross Mitchell:  
+[01:03:44] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, the wildcard line is open at 1-775-727-1295, and to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:04:53] Art Bell:  
@@ -1254,7 +1254,7 @@ Well, I always consider A Current Affair to be the glory days, the early days of
 [01:23:32] Art Bell:  
 Yeah, what does that say about- That's an incredible story. We'll pick it up right there. We're at the top of the hour. Stand by. Burt Kearns is my guest. We're talking about reality TV. I'm Art Bell, and this is Coast to Coast AM from the High Desert.
 
-[01:24:52] Ross Mitchell:  
+[01:24:52] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:25:28] Art Bell:  
@@ -2079,7 +2079,7 @@ If you'll have me, I'd love to. I'd love to stay on.
 [02:05:16] Art Bell:  
 All right, then staying on, you are stay right where you are. Tabloid Baby is the book. Burt Kearns is the author. Check it out. It's on my website right now. I'm Art Bell from the High Desert. This is Coast to Coast AM, Reality Radio.
 
-[02:06:22] Ross Mitchell:  
+[02:06:22] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:07:26] Art Bell:  
@@ -2412,7 +2412,7 @@ That in one case it was a gentleman who committed suicide when someone else ran 
 [02:26:26] Art Bell:  
 All right, we'll find out about that in a moment. Stay right there. This seems appropriate to me. See what you think. Only in America. Actually, that's not true. It's in Europe too. It's all around the world right now. It's the craze. It's reality TV.
 
-[02:27:51] Ross Mitchell:  
+[02:27:51] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:28:28] Art Bell:  
@@ -2826,7 +2826,7 @@ Good night, now. Good night, everyone.
 [02:47:13] Art Bell:  
 That's Burt Kearns, and this is a program I've been wanting to do since when I was in retirement. With so much time on my hands, my wife and I both dove into reality TV big time. We got the hook. You see the hook right there in our mouth. But we're having a lot of fun with it. All right, we'll come back and do an hour of open lines for those stations that get the final hour. And don't forget about these incredible new photographs on the website right now. `www.artbell.com`. A trucker in Salt Lake provided them, and they are wild.
 
-[02:47:59] Ross Mitchell:  
+[02:47:59] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:49:13] Art Bell:  

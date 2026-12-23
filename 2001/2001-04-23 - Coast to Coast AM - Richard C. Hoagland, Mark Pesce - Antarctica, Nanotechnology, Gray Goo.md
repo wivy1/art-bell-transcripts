@@ -847,7 +847,7 @@ You too.
 [00:39:15] Art Bell:  
 Yeah. Good night. So what's going on down south?
 
-[00:39:45] Ross Mitchell:  
+[00:39:45] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:40:57] Art Bell:  
@@ -1351,7 +1351,7 @@ Yes.
 [01:26:37] Art Bell:  
 Mark, hold on. We'll be right back to you. All right. Stay right there. The gray goo scenario. You are born. Go forth. Multiply. Take it all, baby. We'll be back.
 
-[01:27:39] Ross Mitchell:  
+[01:27:39] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:28:13] Art Bell:  
@@ -1609,7 +1609,7 @@ Indeed, they would.
 [01:49:51] Art Bell:  
 Well, how do you stop a human being from preferring that over the real world? Hold that answer. Hold that answer. We'll be right back. Weird stuff. I'm Art Bell.
 
-[01:51:44] Ross Mitchell:  
+[01:51:44] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:52:18] Art Bell:  
@@ -2185,7 +2185,7 @@ I believe so. Yes. Yes.
 [02:37:02] Art Bell:  
 That's no minor change. All right. Bottom of the hour. I'm going to try much harder to be good and get to the phones. Oh, there goes the international line. Don't forget the international line. 800-893-0903.
 
-[02:38:29] Ross Mitchell:  
+[02:38:29] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:39:04] Art Bell:  
@@ -2461,7 +2461,7 @@ And they turn pretty quickly at that. All right, then hold it right there. We'll
 [03:00:13] Art Bell:  
 Indeed, only in America. Actually, that may not be true. Wonder what the Chinese are doing right now in this area. Of course, fortunately for us, they're very socially advanced over there in communist China now, and we don't really need to worry about what they're doing with this kind of stuff, right?
 
-[03:02:15] Ross Mitchell:  
+[03:02:15] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [03:02:50] Art Bell:  
@@ -2701,7 +2701,7 @@ You know the people that have the power right now can control us. They can do th
 [03:24:12] Art Bell:  
 They'll have it first, and the people with the money will have the bots, and everybody else will have- well, they'll be in the pots, the haves and the have-nots, bot-wise, nanotechnologically speaking. I'm Art Bell. Good morning. I was just thinking. Listen to the words of this. It really defines the current social human condition on Earth almost perfectly. Are we ready for nanotechnology? Huh?
 
-[03:25:42] Ross Mitchell:  
+[03:25:42] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:26:32] Art Bell:  
