@@ -468,7 +468,7 @@ Yes, hi Art.
 Hi.
 
 [00:34:32] Caller 5:  
-There was three things real quick I want to tell you. You had just mentioned something about this Shell Oil company. This what this gentleman was saying.
+There were three things real quick I want to tell you. You had just mentioned something about this Shell Oil company. This what this gentleman was saying.
 
 [00:34:39] Art Bell:  
 The chairman of Shell. Yeah,
