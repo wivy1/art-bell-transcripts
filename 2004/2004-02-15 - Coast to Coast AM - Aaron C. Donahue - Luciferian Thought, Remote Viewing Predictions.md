@@ -452,7 +452,7 @@ I think we will.
 All right, later. Wildcard line, you're on the air.
 
 [00:37:04] Caller 8:  
-Hi. Hi. I just like to ask you one quick question. Your After Dark.
+Hi. Hi. I'd just like to ask you one quick question. Your After Dark.
 
 [00:37:09] Art Bell:  
 The After Dark newsletter.
@@ -1705,7 +1705,7 @@ Hello. Hello. Good evening, gentlemen.
 Good evening.
 
 [02:19:29] Caller 13 (Jason):  
-Is Jason from Cleveland, listening on WTAM.
+This is Jason from Cleveland, listening on WTAM.
 
 [02:19:32] Art Bell:  
 Yes, sir.
