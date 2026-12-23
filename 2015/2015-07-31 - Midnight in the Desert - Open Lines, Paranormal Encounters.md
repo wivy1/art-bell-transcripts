@@ -2584,7 +2584,7 @@ And frequently, we'd wake up at night feeling like something was tickling us. I 
 No, it's after two blue balls and a flame. You know, it's not odd.
 
 [02:10:07] Caller 23 (Trey):  
-But you can feel this sort of like malicious thing. I don't know how to describe it.
+But you could feel this sort of like malicious thing. I don't know how to describe it.
 
 [02:10:13] Art Bell:  
 Okay.
