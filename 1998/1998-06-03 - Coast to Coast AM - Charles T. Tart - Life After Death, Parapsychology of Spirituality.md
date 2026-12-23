@@ -281,7 +281,7 @@ Now, isn't that amazing?
 Yeah.
 
 [00:19:53] Art Bell:  
-We had this, so people could download it and play with it for a while. I don't think it's up there right now, but we have this software program. It is astounding. It's just astounding.
+We had this, so people could download it and play with it for a while. I don't think it's up there right now, but we had this software program. It is astounding. It's just astounding.
 
 [00:20:03] Charles T. Tart:  
 That means your mind is somehow influencing a microprocessor sitting there generating randomness.

@@ -1940,7 +1940,7 @@ Well, I've never heard anyone else make a comment about that in the Mormon Churc
 Well, there's a lot of churches that do believe that heaven is a planet, but they don't really publicize that and talk about it that much. Because you got to understand, religion has become so distorted because they, when they translated the Bible, they tried to make it into a generic deity, and they removed these references to Elohim. It appears 3,500 times in the Old Testament.
 
 [01:41:37] Caller 16 (Mary):  
-So I think they tried to take the people's personal power out of it. I think that the church was afraid that people could have a relationship with Jesus or the Lord on their own without going through the church.
+So I think they tried to take the people's personal power out of it. I think that the church was afraid that people could have a relationship with Jesus or the Lord on their own without going to the church.
 
 [01:41:53] Cynthia L. Turnage:  
 Well, that could be part of it, but my main point is that the Bible has been so twisted and warped by the translators that when you go and get one in the store, you're not getting the literal interpretation. You're getting what they want you to see. That's why I've done all this work. That's why I've dug through all this and found all what the words really mean, so I can show everybody that this is a race of beings we're talking about, not one generic deity that they've changed Elohim to God or even God's name, where it's written out as YHWH. They just obliterate that now and just put God.

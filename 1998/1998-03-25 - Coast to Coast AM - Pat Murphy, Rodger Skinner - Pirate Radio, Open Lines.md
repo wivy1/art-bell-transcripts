@@ -2380,7 +2380,7 @@ Well, yeah, of course. But you know, there's no hurry. Your organization is the 
 Well, the Association of Clandestine Radio Enthusiasts. If listeners will send me two first class stamps. We're a nonprofit, and I mean everything is done by volunteers. No one gets paid in our group.
 
 [01:55:37] Art Bell:  
-Pat, listen, we're at the top of the hour. Let's do this. We'll break for the top of the hour. I'll tell people, hey, go get pencil, paper, all that stuff. Pat will have information for you when we come back. How's that, Pat?
+Pat, listen, we're at the top of the hour. Let's do this. We'll break for the top of the hour. I'll tell people, hey, go get pencil, paper, all that stuff. Pat, we'll have information for you when we come back. How's that, Pat?
 
 [01:55:48] Pat Murphy:  
 Sounds great.
