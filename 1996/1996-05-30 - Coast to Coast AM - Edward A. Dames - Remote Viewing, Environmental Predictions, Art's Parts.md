@@ -381,7 +381,7 @@ Well, with that kind of the the difference in weight, you know, you're already t
 Right. The first easy explanation would have been it could somehow, though unlikely, be aluminum on the outside, then alloy on the inside. But they have now confirmed, nah, no alloy on the inside. It's pure aluminum, and it's double the weight it ought to be.
 
 [00:39:17] Caller 5:  
-Right. That would me to me that would already say that had to become from another planet at least. I mean, any metal from any aluminum from the Earth would have to be a certain weight all over the Earth.
+Right. That would mean, to me, that would already say that had to become from another planet at least. I mean, any metal from any aluminum from the Earth would have to be a certain weight all over the Earth.
 
 [00:39:35] Art Bell:  
 Well, I generally agree with you, and somebody who knows about isotopes-that's what Linda mentioned-needs to call me or get in touch with me. But they've confirmed that it. These are not. Have you seen the photographs?
