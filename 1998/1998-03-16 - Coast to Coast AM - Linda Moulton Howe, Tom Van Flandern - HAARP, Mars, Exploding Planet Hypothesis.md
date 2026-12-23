@@ -1013,7 +1013,7 @@ Okay, what do you think? Once you get out to 15 billion years, what do you think
 Well, in the Big Bang theory, the higher the redshift, the closer you're getting to the Big Bang. But in other theories, the higher the redshift, the more distant you are looking in the universe. Yes. In a possibly infinite universe, so how far away you're looking depends upon which theory you're using. We can't tell absolute distance. We can only use a theory. To infer the distance.
 
 [02:14:46] Art Bell:  
-Okay. There are those who would think there would be then infinity as one possibility, and another would be that if you could look back far enough, you would eventually be again looking at yourself. In other words, that it's one large circle.
+Okay. There are those who would think there would be then infinity as one possibility, and another would be that if you could look back far enough, be again looking at yourself. In other words, that it's one large circle.
 
 [02:15:02] Tom Van Flandern:  
 Yes, that's right. Well, the Big Bang Theory makes certain specific predictions, and according to the Big Bang, as we look back to these most distant objects, they should be very, very primitive, just newly formed galaxies with young stars in them.

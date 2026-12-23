@@ -817,8 +817,11 @@ A shrink. So they sent you to a shrink.
 [01:15:07] Gordon-Michael Scallion:  
 So I walk out of the building, and as I'm walking out of the building, it's really bright, and I'm aware of it, so I put my sunglasses on, and I'm looking around, and all of a sudden I see this man and this dog, and the dog I remember was an Irish setter dog, and he was throwing a frisbee for the dog, and I can remember looking at the dog and seeing all these colors around this dog, and then looking at the man and seeing colors around this man, and I'm going, I said, wow, you know, I told my throat, my voice, and now I have told my eyes because something's really wrong here. I'm seeing colors, and I would look at the palm trees, and there were some wild kind of orchids outside. I can remember just seeing patterns of lights and colors and
 
+[01:15:51] Art Bell:  
+Around living things.
+
 [01:15:52] Gordon-Michael Scallion:  
-around living things, and so, anyways, I go back and I'm feeling really despondent at this point because the only solution I have is to go see the shrink, and I'm not sure I want to do that. But you know, my voice is back to normal. Everything seems to be fine, and I'm afraid that you know I could be out. You know, a lot of times I sailed by myself, single handed. You know, if you're out several hundred miles, and you know something goes wrong, you've got to make it on your own. You know, you can call your ship-to-shore radio, but
+Around living things, and so, anyways, I go back and I'm feeling really despondent at this point because the only solution I have is to go see the shrink, and I'm not sure I want to do that. But you know, my voice is back to normal. Everything seems to be fine, and I'm afraid that you know I could be out. You know, a lot of times I sailed by myself, single handed. You know, if you're out several hundred miles, and you know something goes wrong, you've got to make it on your own. You know, you can call your ship-to-shore radio, but
 
 [01:16:27] Art Bell:  
 That's right.

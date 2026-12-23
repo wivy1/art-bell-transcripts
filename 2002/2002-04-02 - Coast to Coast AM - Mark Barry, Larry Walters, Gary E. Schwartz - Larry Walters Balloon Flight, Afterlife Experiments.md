@@ -1716,8 +1716,11 @@ Right.
 [01:50:33] Gary E. Schwartz:  
 She's getting information about the deceased loved ones of the sitter, and she includes four pieces of information, which later, upon questioning, the sitter himself doesn't know, and he then has to make other phone calls, including to Europe,
 
+[01:50:51] Art Bell:  
+In order to confirm.
+
 [01:50:53] Gary E. Schwartz:  
-in order to confirm the information that Laurie has obtained,
+In order to confirm the information that Laurie has obtained,
 
 [01:50:57] Art Bell:  
 That would do it.
