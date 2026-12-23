@@ -419,7 +419,7 @@ I especially enjoyed that overlay you had on the tourist information going to Fr
 You did. I tell you, the French are a strange people. I'm going to read little parts of that to the audience later. I think.
 
 [00:33:15] Caller 7 (Cliff):  
-If people that doesn't have a computer, I mean, they're really going to enjoy this. But anyway, Art, been a pleasure talking to you, listening to you for years. Used to be a little north of you up there in the Lowry Valley in Nevada.
+If people that doesn't have a computer, I mean, they're really going to enjoy this. But anyway, Art, been a pleasure talking to you, listening to you for years. Used to be a little north of you up there in the Lodi Valley in Nevada.
 
 [00:33:29] Art Bell:  
 Oh yes.
@@ -1112,7 +1112,7 @@ You know, I don't know. You know, I think that part of our free flowing creativi
 You're not a big fan of institutional religion.
 
 [01:57:24] James Redfield:  
-You know, my take on it is that you know the religions are here to stay, all of them. Oh yeah. That but they're reforming themselves within right now. You know, there's you know just because of the acceptance of The Celestine Prophecy, I think you could say there's evidence these religions, that they're open to a more actively spiritual infusion, so that they're talking less about doctrine and more about the actual experience of spirituality. And I think that movement's occurring in every religion. And I think that you know sooner or later, that religions and people that adhere to one religion or another are going to really say, be able to look at other religions and say, wow, those you know there's something we can learn from all these religions. And in the end, we're going to take the best of all of them, and out of that find a real common understanding of what the spiritual life truly can be in the world.
+You know, my take on it is that you know the religions are here to stay, all of them. Oh yeah. That but they're reforming themselves within right now. You know, there's you know just because of the acceptance of The Celestine Prophecy, I think you could say there's evidence across these religions that they're open to a more actively spiritual infusion, so that they're talking less about doctrine and more about the actual experience of spirituality. And I think that movement's occurring in every religion. And I think that you know sooner or later, that religions and people that adhere to one religion or another are going to really say, be able to look at other religions and say, wow, those you know there's something we can learn from all these religions. And in the end, we're going to take the best of all of them, and out of that find a real common understanding of what the spiritual life truly can be in the world.
 
 [01:58:33] Art Bell:  
 Well, listen, my friend, you have done double what you said you would do, and I sure do thank you for it. And one day I would like to have you back and do some open lines and let people ask you questions.
