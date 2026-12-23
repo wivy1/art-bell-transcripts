@@ -540,7 +540,7 @@ We got pictures a year ago. Remember when I was on the show the last time? I sai
 Oh yes, of course.
 
 [00:38:32] Richard C. Hoagland:  
-Something very peculiar happened, everybody, around that opportunity.
+Something very peculiar happened to everybody around that opportunity.
 
 [00:38:37] Art Bell:  
 What?
