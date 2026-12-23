@@ -409,7 +409,7 @@ Because I have relatives in Japan, so I guess they're in trouble then, huh?
 Well, people in Miami would be in trouble. You know, I mean, New Orleans, for example, would be in trouble even without a hurricane.
 
 [00:27:02] Caller 5 (Tim):  
-Ah, God, this is scary. Well, thank you very, very much for having me on the air.
+Ah, God, this is scary. Well, thank you very much, Art, for having me on the air.
 
 [00:27:06] Art Bell:  
 It does seem scary, doesn't it? Yeah. Thank you very much. And what's even scarier to me, or just as scary, is that. And I'm not a bush basher. Honest to God, I'm not. But the administration's attitude about what's going on with our climate, is reprehensible. I mean, it's absolutely reprehensible. I understand why they have the attitude. He's an oil guy. But, I mean, really, these headlines are getting very disturbing, very. When they begin using words like irreversible, it should be getting your attention and theirs. Instead, they're editing stuff again. Watch 60 Minutes tomorrow night. East of the Rockies, you're on the air. Hello.
