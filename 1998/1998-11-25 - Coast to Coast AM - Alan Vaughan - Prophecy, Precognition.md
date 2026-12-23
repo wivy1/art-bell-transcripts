@@ -1009,7 +1009,7 @@ All right. You remember the case of the Phoenix Lights?
 Oh, yeah.
 
 [01:17:48] Art Bell:  
-What are they called the Phoenix Lights? About two weeks prior to the Phoenix Lights, I had my entire audience stop and concentrate on something large and alien showing itself over a major American city. Two weeks later, Phoenix Lights. Voila! Interesting coincidence.
+What they called the Phoenix Lights? About two weeks prior to the Phoenix Lights, I had my entire audience stop and concentrate on something large and alien showing itself over a major American city. Two weeks later, Phoenix Lights. Voila! Interesting coincidence.
 
 [01:18:09] Alan Vaughan:  
 Interesting synchronicity.

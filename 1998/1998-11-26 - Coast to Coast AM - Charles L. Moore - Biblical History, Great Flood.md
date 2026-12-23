@@ -1906,7 +1906,7 @@ Even though Jesus said, "Be not afraid," I am sometimes-
 Primal fear.
 
 [02:03:03] Caller 12:  
-But when I'm not afraid, it's the opposite feeling, which I think is what you just described, is the feeling of great love and connection to everything.
+But when I'm not afraid, it's the opposite feeling, which I think is what you just described as the feeling of great love and connection to everything.
 
 [02:03:11] Charles L. Moore:  
 Primal fear and primal ecstasy, balanced against one another, in such a way that it is awesome, and that the ecstasy is just slightly dominant, but the fear does not go away.
