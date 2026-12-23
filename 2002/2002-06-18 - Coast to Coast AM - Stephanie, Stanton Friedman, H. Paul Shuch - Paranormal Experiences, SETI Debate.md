@@ -1505,7 +1505,7 @@ I think there may well be some form of what I would call super intelligence beca
 True. Well, I think it's safe to say, Stan, that the majority of our listeners believe in some form of supreme being, intelligent being from beyond Earth. Given that, I think we all believe in extraterrestrial intelligence, and now it's just a question of which manifestation of it we choose to study.
 
 [01:36:14] Art Bell:  
-Do you believe in the radio, or perhaps the spiritual?
+Do you believe in, do you believe in... physical, the radio, or perhaps the spiritual?
 
 [01:36:18] Art Bell:  
 Do you, Dr. Shuch, believe in God?
