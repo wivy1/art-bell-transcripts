@@ -1519,7 +1519,7 @@ Yeah.
 Yeah, it really does. Because I want more of that, and you're telling me it doesn't sell. On if it doesn't sell, it's dead.
 
 [01:54:38] Tess Gerritsen:  
-Yeah, and you know how I got started on the crime stuff is is actually I was on book tour for Gravity, and a woman stood up at a book signing and she said, "I really don't care about the space program. I want you to write about a book about write a book about a subject I am interested in." And I said, "What's that?" And she said, "Serial killers and twisted sex." And I thought a long time about that, and I thought, "Well, maybe I should give that a try." And that's how The Surgeon came about. It was serial killers and twisted sex.
+Yeah, and you know how I got started on the crime stuff is is actually I was on book tour for Gravity, and a woman stood up at a book signing and she said, "I really don't care about the space program. I want you to write a book about a subject I am interested in." And I said, "What's that?" And she said, "Serial killers and twisted sex." And I thought a long time about that, and I thought, "Well, maybe I should give that a try." And that's how The Surgeon came about. It was serial killers and twisted sex.
 
 [01:55:09] Art Bell:  
 All right, you said you described this family of cannibals in Scotland. Then you started to say something about oh, America too.
