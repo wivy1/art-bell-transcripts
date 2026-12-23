@@ -614,7 +614,7 @@ So let's do Hubble for a second.
 Yeah, good. Hubble.
 
 [00:42:33] Josh Grindlay:  
-I want to hear about Hubble. So we've got this beautiful telescope up there, except it's not above a globe. It's above this flat plane. How is it getting those gorgeous pictures? Things that we couldn't even imagine. Are those all photoshopped as well?
+I want to hear about Hubble. So we got this beautiful telescope up there, except it's not above a globe. It's above this flat plane. How is it getting those gorgeous pictures? Things that we couldn't even imagine. Are those all photoshopped as well?
 
 [00:42:45] Jon the Morgile:  
 And you know, it's amazing that science. And you can prove I can. I can prove to you that the Earth has no curvature, and I can prove to you that the Earth is stationary.

@@ -240,7 +240,7 @@ Maybe a little one.
 Okay, better technology.
 
 [00:29:01] Neil deGrasse Tyson:  
-Maybe somebody's truck. We've got trucks towing all kinds of stuff. I bet we can find one. My favorite scene in the movie Independence Day was when the alien sort of crashes in the desert and Will Smith pops the hatch, punches the alien in the face, and "Welcome to Earth."
+Maybe somebody's truck. We got trucks towing all kinds of stuff. I bet we can find one. My favorite scene in the movie Independence Day was when the alien sort of crashes in the desert and Will Smith pops the hatch, punches the alien in the face, and "Welcome to Earth."
 
 [00:29:19] Art Bell:  
 That's right. You know, actually, I think that's about what would happen in real life. Let's say

@@ -46,7 +46,7 @@ That really does it, Roswells. So, how the heck are you, Doctor Reed?
 Boy, you got a few days.
 
 [00:16:21] Art Bell:  
-I've got a few hours.
+I got a few hours.
 
 [00:16:23] Jonathan Reed:  
 I'm doing good now, and we'll get into some of those details later. But I'm doing well, and I certainly appreciate the opportunity to be back on with you.

@@ -1404,7 +1404,7 @@ This is Nathan from Nashville.
 Yes.
 
 [01:10:34] Caller 19 (Nathan):  
-Yeah. I. I mean. I guess. I. I could. I'm the son of a Quaker clerk. I grew up in the. I mean, I would have some questions for your atheist. I'm not necessarily sure I could debate with him, but I mean tonight's been quite an interesting show with, you know, you've got a bunch of people on here stating their best evidence is YouTube and stuff. It's really I haven't really heard.
+Yeah. I. I mean. I guess. I. I could. I'm the son of a Quaker clerk. I grew up in the. I mean, I would have some questions for your atheist. I'm not necessarily sure I could debate with him, but I mean tonight's been quite an interesting show with, you know, you got a bunch of people on here stating their best evidence is YouTube and stuff. It's really I haven't really heard.
 
 [01:11:00] Art Bell:  
 Well, when it actually comes right down to it, Nathan, that's about all they've got is YouTube. Now, now they might say they have their own inner inner feeling, feeling, you know, yeah, that feeling. I mean, look at Ronald. So much gut feeling that he's packing up the car, taking the wife running.

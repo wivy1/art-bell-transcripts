@@ -2979,7 +2979,7 @@ My dad and I used to listen to that. We actually listened to the archives before
 Sure, I should interview Travis again. Now his story doesn't change, you know. So it's something that you'll just hear again. But it is such a believable story.
 
 [02:34:41] Caller 31:  
-Exactly. I have a recommendation for you there, Art. If you've got a couple seconds,
+Exactly. I have a recommendation for you there, Art. If you got a couple seconds,
 
 [02:34:45] Art Bell:  
 Just a couple.

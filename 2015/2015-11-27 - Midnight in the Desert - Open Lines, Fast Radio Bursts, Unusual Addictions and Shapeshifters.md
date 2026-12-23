@@ -1932,7 +1932,7 @@ Yeah,
 That's fine. I'm actually surprised that there hasn't been a lot of people talking about the your top news stories about the first contact on the radio. That's like,
 
 [01:38:56] Art Bell:  
-Well, you know what, sir? I think number one, it takes people time to absorb this, and they go read, and we've got to figure out if it's real. It certainly sounds real. I'm familiar with that telescope. It's one of the biggies that look for this kind of thing. So, yeah, it could be real. I, you know, it's just there's a lot of reactions to this sort of thing. One of them is negative. A lot of people either get scared or they don't know what to make of it. They, it's something you've got to process.
+Well, you know what, sir? I think number one, it takes people time to absorb this, and they go read, and we've got to figure out if it's real. It certainly sounds real. I'm familiar with that telescope. It's one of the biggies that look for this kind of thing. So, yeah, it could be real. I, you know, it's just there's a lot of reactions to this sort of thing. One of them is negative. A lot of people either get scared or they don't know what to make of it. They, it's something you got to process.
 
 [01:39:30] Caller 21:  
 You know, I think it's you know, in our mythos of like you know what we try to determine what first contact would be like. It's always been like say a physical presence or like aliens just appear, and then we have to figure out if they're hostile or benevolent,

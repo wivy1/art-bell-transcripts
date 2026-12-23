@@ -486,7 +486,7 @@ Do you watch House with Hugh Laurie?
 I don't, but I've heard of it.
 
 [01:12:04] Art Bell:  
-Oh, it's one of the best shows on TV. You've got to check it out. He is a genius, you know, brilliant in diagnostic medicine. But it does seem to me that a computer programmed to accept all of the you know the various symptoms could do as much or as good a job as a human being could do, unless educated from the gut guesses really are that important.
+Oh, it's one of the best shows on TV. You got to check it out. He is a genius, you know, brilliant in diagnostic medicine. But it does seem to me that a computer programmed to accept all of the you know the various symptoms could do as much or as good a job as a human being could do, unless educated from the gut guesses really are that important.
 
 [01:12:35] Bart Kosko:  
 For medical diagnostics?

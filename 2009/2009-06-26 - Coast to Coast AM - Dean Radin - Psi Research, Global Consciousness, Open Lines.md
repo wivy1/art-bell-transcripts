@@ -145,7 +145,7 @@ I don't know why he doesn't respond to me. I don't even know why he answers the 
 He doesn't. He doesn't answer.
 
 [00:32:42] Caller 3 (K. Calcoli):  
-Yeah, but I want to talk to me or something. I'm giving him information. I offer him a UFO free of charge. I've got one right here. I give it to you if you want it. I'll mail it out to you.
+Yeah, but I want to talk to me or something. I'm giving him information. I offer him a UFO free of charge. I got one right here. I give it to you if you want it. I'll mail it out to you.
 
 [00:32:54] Art Bell:  
 A UFO free of charge?

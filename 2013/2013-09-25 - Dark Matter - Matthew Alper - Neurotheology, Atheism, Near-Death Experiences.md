@@ -2240,7 +2240,7 @@ Worth.
 Yeah, worth living.
 
 [03:15:34] Caller 12:  
-Well, but that's. I guess that's true. But you've got to have mystery. You've got to have something to drive you forward. And you know, right now, you know, I have to approach science a lot like an acolyte of a religion because I don't have a you know an atom smasher. I don't have a telescope. I can't verify anything that scientists are telling me. I have to accept by faith that these group of men that could be just like the group of men in the Vatican are telling me what the nature of reality is.
+Well, but that's. I guess that's true. But you got to have mystery. You got to have something to drive you forward. And you know, right now, you know, I have to approach science a lot like an acolyte of a religion because I don't have a you know an atom smasher. I don't have a telescope. I can't verify anything that scientists are telling me. I have to accept by faith that these group of men that could be just like the group of men in the Vatican are telling me what the nature of reality is.
 
 [03:16:04] Matthew Alper:  
 That's not true. It's not just faith because, like for instance, the phone that you're talking into right now was developed by those scientists. So they're creating real things.
