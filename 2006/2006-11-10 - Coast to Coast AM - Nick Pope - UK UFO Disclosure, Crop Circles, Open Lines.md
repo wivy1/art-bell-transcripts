@@ -1278,7 +1278,10 @@ You could be correct. Yeah, you could be correct.
 I see Canada in Afghanistan, and I think the troops are great. I support them 100. But what they're doing there, I don't know. I mean, it's a civilization that was based on warlords from day one, and just to bring in democracy and say, this is what you want right now, it's a hard sell.
 
 [02:27:17] Art Bell:  
-I agree with you. It's a hard sell, and it may not be the thing that ultimately.
+I agree with you.
+
+[02:27:18] Caller 13 (Reverend Chuck Roast):  
+It's a hard sell, and it may not be the thing that ultimately.
 
 [02:27:22] Caller 13 (Reverend Chuck Roast):  
 I'm listening on the big 640 Toronto AM, and everybody who listens on it, call in because they need to know we're there.
