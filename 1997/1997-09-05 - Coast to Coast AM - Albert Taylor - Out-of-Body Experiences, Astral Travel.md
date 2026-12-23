@@ -296,7 +296,7 @@ It's more of a spiritual belief than just you know a circus trick.
 Sure. No, believe me, I understand.
 
 [00:41:51] Albert Taylor:  
-Right. So I couldn't see just handing this over to some screenwriter who wasn't at least semi-experienced or had some kind of understanding of what this phenomena was all about. So I set out to learn about screenplays, which is this crazy thing. And I met a few actors and here and there, and it's amazing how many people came out of the woodwork to help me. And next thing I knew, I was plugging through page fifty, page a hundred, and I had written this screenplay about based on my book. But what's wonderful about this particular movie? It's not going to be just a movie. It's going to be very entertaining. It's going to be funny because if you read my book, you see how you know I have a little bit of a wacky sense of humor.
+Right. So I couldn't see just handing this over to some screenwriter who wasn't at least semi-experienced or had some kind of understanding of what this phenomenon was all about. So I set out to learn about screenplays, which is this crazy thing. And I met a few actors and here and there, and it's amazing how many people came out of the woodwork to help me. And next thing I knew, I was plugging through page fifty, page a hundred, and I had written this screenplay about based on my book. But what's wonderful about this particular movie? It's not going to be just a movie. It's going to be very entertaining. It's going to be funny because if you read my book, you see how you know I have a little bit of a wacky sense of humor.
 
 [00:42:43] Art Bell:  
 Uh huh.
@@ -747,10 +747,10 @@ I used to think that was a hoax back then. I thought, oh yeah, he hired a bunch 
 Well, I don't dismiss that at all. I've interviewed a number of very legitimate scientists, including Dr. Holland from PEAR Inc., who did a lot of the work at Princeton. And it would appear as though this sort of thing is absolutely possible. Absolutely possible. He talked a little bit about spoon bending, and he hedged a little bit, suggesting that some of it is hoax. But he said, "I did it myself." And it wasn't
 
 [01:24:52] Albert Taylor:  
-Right.
+Right. It convinced me.
 
 [01:24:53] Art Bell:  
-So convince me. It apparently is possible.
+So it apparently is possible.
 
 [01:24:56] Albert Taylor:  
 It is very, very possible. I matter of fact, the first time that I tried it after I started really thinking, well, my friends said they just believe, so I realized that my thoughts and my doubts had. I had to just dismiss all of those, and I had to forget about. Luckily, no one was there except for my dog. I had to think about. I'm just going to do this because I believe that I can. The first time that I attempted it, I carried a spoon around with me. Still, not only did I bend the spoon, but I bent it in a curly Q. So I was totally amazed that I could do this. But then the question popped into my head: Who am I, or what am I, or what are we that we can affect physical objects such as metal with our minds? And that's where I'm talking about what we're on our path and what we each of us are evolving into.
@@ -1667,7 +1667,7 @@ Yes.
 Okay. Yeah.
 
 [02:35:24] Albert Taylor:  
-So I'm not sure if a geographical location does or does not have an effect on it because I have been able to have experiences and have had students who've had experiences regardless of geographical location. So I don't really know about that part.
+So I'm not sure if a geographical location does or does not have an effect on it because I have been able to have experiences and have had students who've had experiences irregardless of geographical location. So I don't really know about that part.
 
 [02:35:39] Art Bell:  
 All right, east of the Rockies, you're on the air with Albert Taylor. Good morning.
@@ -1973,7 +1973,7 @@ Hi. It's a pleasure to talk to both of you, Albert. I love your show. Thank you.
 And we go again.
 
 [02:58:31] Caller 13 (Dan):  
-Yeah, it was very odd, and it would always appear as a silhouette or a shadow, and very ominous, very ominous. And chase me in large buildings with what appeared to be buildings, I guess, with no doors. You know, experiences like that. And then I started to realize I had, I guess, what you would call a guide, an elder Indian, Native American, came to me and basically taught me that I could be anything in my dreams that I wanted, anything I could imagine. Well, one time, this black figure is chasing me in this dream, or what I perceived to be as a dream, and it was very real. I mean, much more real feeling than any dream I've ever had. Very vivid. Yes, very, very vivid. I mean, smells, the, I mean, adrenaline was unbelievable, and the utter fear, and basically, this figure was chasing me, and it entwined me. I mean, it was shapeless at times, and totally entwined me, and I was struggling to get free, and then I realized I remembered what this older Native American had told me, and I transformed myself into a wolf, and actually overcame this dark being, and ever since I overcame this being, I have not been able to reach that point of dream awareness, and I guess overall, my question is, how could I start to, I guess, get back into that state of mind or that state of spiritual or dream awareness?
+Yeah, it was very odd, and it would always appear as a silhouette or a shadow, and very ominous, very ominous. And chase me in large buildings with what appeared to be buildings, I guess, with no doors. You know, experiences like that. And then I started to realize I had, I guess, what you would call a guide, an elder Indian, Native American, came to me and basically taught me that I could be anything in my dreams that I wanted, anything I could imagine. Well, one time, this black figure is chasing me in this dream, or what I perceived to be as a dream, and it was very real. I mean, much more real feeling than any dream I've ever had. Very vivid. Yes, very, very vivid. I mean, smells, the, I mean, adrenaline was unbelievable, and the utter fear, and basically, this figure was chasing me, and it entwined me. I mean, it was shapeless at times, and totally entwined me, and I was struggling to get free, and then I realized I remembered what this elder Native American had told me, and I transformed myself into a wolf, and actually overcame this dark being, and ever since I overcame this being, I have not been able to reach that point of dream awareness, and I guess overall, my question is, how could I start to, I guess, get back into that state of mind or that state of spiritual or dream awareness?
 
 [03:00:11] Albert Taylor:  
 Have you read very many books on the subject?
