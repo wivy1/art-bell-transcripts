@@ -642,10 +642,10 @@ Yeah.
 Anything's possible. All right, your prediction now.
 
 [00:57:54] Caller 16 (Carol):  
-My prediction, and another thing, this just came to me from the blue because I'm not necessarily a moon nut or a space. You know, it's not. I'm not an aficionado particularly, but I think there's going to be some evidence that's going to be leaked, and they're going to try to squelch it. But too many people will say, "What? I think there is a base on the moon." Now, when I talked to your call screener, I said the dark side of the moon, not the Pink Floyd, but but I think maybe what I really meant was the far side of the moon. Now I don't know. This is a base. I don't know if it's international or if it's ours, or if it's on ancient grounds-that's
+My prediction, and another thing, this just came to me from the blue because I'm not necessarily a moon nut or a space. You know, it's not. I'm not an aficionado particularly, but I think there's going to be some evidence that's going to be leaked, and they're going to try to squelch it. But too many people will say, "What? I think there is a base on the moon." Now, when I talked to your call screener, I said the dark side of the moon, not the Pink Floyd, but but I think maybe what I really meant was the far side of the moon. Now I don't know. This is a base. I don't know if it's international or if it's ours, or if it's on ancient grounds.
 
 [00:58:32] Art Bell:  
-All right. Doesn't matter. We're going to go with base on moon revealed.
+That's all right. Doesn't matter. We're going to go with base on moon revealed.
 
 [00:58:36] Caller 16 (Carol):  
 All right,
