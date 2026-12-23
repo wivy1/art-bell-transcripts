@@ -14,10 +14,10 @@ Good morning, Art.
 Good morning. All right, a lot of territory to cover, Richard. Something has happened on our sun.
 
 [00:00:17] Richard C. Hoagland:  
-Yes, and it's headed our
+Yes, and it's headed our way.
 
 [00:00:19] Art Bell:  
-Way. And it's headed our way,
+And it's headed our way,
 
 [00:00:21] Richard C. Hoagland:  
 Huh? Yes. The bad news is maybe several billion dollars worth of satellites could be damaged or made into useless junk. The good news is there's no danger to human beings or animals or pets or whatever, and there could be a rather spectacular light show in the northern skies when this stuff hits the magnetosphere of the Earth and creates the aurora borealis.

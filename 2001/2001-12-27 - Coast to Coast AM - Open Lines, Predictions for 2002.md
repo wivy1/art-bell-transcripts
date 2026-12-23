@@ -2953,4 +2953,4 @@ Well,
 And a civil war.
 
 [02:51:19] Art Bell:  
-Just imagine. From the high desert, I'm Art Bell.
+Just imagine. From the high desert, I'm Art Bell. Ta-ta.
