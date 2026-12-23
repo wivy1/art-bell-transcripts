@@ -2106,7 +2106,7 @@ Okay, you have a perspective that goes beyond the three-dimensional realm.
 Beyond any dimension.
 
 [03:29:01] Paul LaViolette:  
-Right. And that's a very valid framework, I believe. I think that ultimately, as we advance, we tend towards that state of mind.
+Right. And that's very valid, I believe. I think that ultimately, as we advance, we tend towards that state of mind.
 
 [03:29:16] Caller 15 (Joshua):  
 But is that an evolution, or is that just where we were the whole time?

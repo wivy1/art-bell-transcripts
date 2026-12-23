@@ -200,7 +200,7 @@ Yes, sir.
 How they were going to bounce the rubber ball and how this little crawler was going to go out and take pictures of the rocks and all that. It was most exciting. I hadn't heard of all the details. And then they had input from the audience, and I got up and waited to get to the microphone, and I asked about the face on Mars, and it produced general laughter amongst the experts on the stage, and of course there was a ripple effect in the audience. The laughter curtain continues, and the what's being called by some the government media complex seems to have complete control of the information we're getting.
 
 [00:18:41] Art Bell:  
-Well, you may have noticed, Jim, as I did, that the first photograph that they somehow pulled from this black strip, the one that looked like a cat box. Now that was the one that got shown to all the world on television that day. It was on the front page of newspapers. The cat box, Dan Rather proclaimed it nothing but a pile of rocks, and that is exactly the impression the great unwashed were left with. And what you're telling me is we've been hoodwinked.
+Well, you may have noticed, Jim, as I did, that the photograph that they somehow pulled from this black strip, the one that looked like a cat box. Now that was the one that got shown to all the world on television that day. It was on the front page of newspapers. The cat box, Dan Rather proclaimed it nothing but a pile of rocks, and that is exactly the impression the great unwashed were left with. And what you're telling me is we've been hoodwinked.
 
 [00:19:15] Jim Berkland:  
 I think that's absolutely true, and eventually the truth will out.

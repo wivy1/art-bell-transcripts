@@ -1390,7 +1390,7 @@ I can imagine. But you know, Art, the bottom line is, and this is my bottom line
 How long? Years?
 
 [01:53:33] Alex Collier:  
-That's a good question. I put it off ten, fifteen years.
+That's a good question. Ten, fifteen years.
 
 [01:53:35] Art Bell:  
 Really?
