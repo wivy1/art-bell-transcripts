@@ -348,7 +348,7 @@ Now it's just ordinary. You and I can do it. We're doing it now. But and it's th
 Maybe that's all right. I don't know. I, I-
 
 [00:33:45] Whitley Strieber:  
-I don't know. I mean-
+I don't know about it.
 
 [00:33:46] Art Bell:  
 That, um-
