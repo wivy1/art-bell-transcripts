@@ -1094,7 +1094,7 @@ He didn't put the name. The email address just says NASA administrator, somethin
 Well -
 
 [01:07:13] Peter Gersten:  
-The very first person I see that's telling us what it is is Richard Hoagland.
+The only person I see that's telling us what it is is Richard Hoagland.
 
 [01:07:18] Art Bell:  
 Yeah, well, gee whiz, Peter, if they if the bar association decides to proceed, it'll be at least as good as the Scopes trial.
