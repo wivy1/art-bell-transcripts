@@ -208,8 +208,11 @@ Right.
 [00:14:08] Richard C. Hoagland:  
 Well, there's basically no twinkle, so we know there's an upper limit on the atmosphere of the moon, which is like one one millionth or something of the Earth's atmosphere. Well, when Pluto a few years ago went in front of a fairly bright star,
 
+[00:14:21] Art Bell:  
+They got a good look.
+
 [00:14:22] Richard C. Hoagland:  
-they got a good look at the twinkle of the star going in and coming out, you know, ingressing and egressing.
+They got a good look at the twinkle of the star going in and coming out, you know, ingressing and egressing.
 
 [00:14:29] Art Bell:  
 And of course, a spectrally red than what Pluto is doing.
