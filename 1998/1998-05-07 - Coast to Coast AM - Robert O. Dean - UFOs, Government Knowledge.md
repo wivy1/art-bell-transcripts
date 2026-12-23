@@ -356,10 +356,10 @@ Well, there's quite there's a whole other province above us, I guess, in the for
 I understand we are about to go on in Newfoundland.
 
 [00:34:38] Caller 4 (Steve):  
-Oh, that's great! That's great. I make
+Oh, that's great! That's great. I mean...
 
 [00:34:40] Art Bell:  
-Any but even so, I believe that you are actually further east than the Caribbean Islands. Is that true?
+But even so, I believe that you are actually further east than the Caribbean Islands. Is that true?
 
 [00:34:49] Caller 4 (Steve):  
 I believe so. I think if you look on the longitude basis, that that would probably be true.

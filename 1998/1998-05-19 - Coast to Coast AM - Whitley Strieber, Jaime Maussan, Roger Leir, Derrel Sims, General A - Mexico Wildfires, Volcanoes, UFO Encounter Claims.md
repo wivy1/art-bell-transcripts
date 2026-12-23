@@ -222,7 +222,7 @@ All right.
 Thank you, thank you, Whitley.
 
 [00:34:30] Whitley Strieber:  
-You're welcome, Mahimmy.
+You're welcome, Jaime.
 
 [00:34:31] Art Bell:  
 All right, bye bye. All right, so there we are, Whitley. I wanted to take a minute at the end of all this to kind of sum up. So the fires that are affecting the U.S. widely, affecting the U.S., are a product of both this El Nino business, wildfires, and volcanism, which is setting fires. I was really surprised to hear hotspots of, my God, 200 degrees centigrade would burn anything that walked anywhere near it.
