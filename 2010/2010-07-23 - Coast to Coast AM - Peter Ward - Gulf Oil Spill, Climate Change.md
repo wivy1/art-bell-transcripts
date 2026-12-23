@@ -810,7 +810,7 @@ You know, the anti-global warming people would come at you with exactly the same
 Yeah, they can't. Here's why they can't: because if you go back, I'll take any one of them on. Let's go over the last 200 years, and then I'll take you back 10 million, 15 million, 20 million, 50 million years, and you show me, you show me anything that shows 200 or 300 parts per million increase in CO2 over the last 50 million years. Come on, show me. Pay up, pay up. You can't do it. You just can't do it.
 
 [02:10:31] Art Bell:  
-Right. But trust me, that wouldn't stop them from coming at you with the same argument. They really wouldn't.
+Right. But trust me, that wouldn't stop them from coming at you with the same argument. They really would.
 
 [02:10:40] Peter Ward:  
 Facts? You mean we're-
