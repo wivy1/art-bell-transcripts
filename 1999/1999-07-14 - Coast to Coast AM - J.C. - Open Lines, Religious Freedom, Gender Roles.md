@@ -233,10 +233,16 @@ Sensitive radio production secrets that you're continuing to slip to the Soviet 
 Do you know that it must be a good year since you were on the air?
 
 [00:07:31] J.C.:  
-That's because you will keep me from the airwaves. You are conspiring to keep me off the air, but the Lord broke through tonight and said, J.C. must get on to right this wrong which has been perpetrated against you.
+That's because you will keep me from the airwaves.
 
 [00:07:34] Art Bell:  
-I did not. J.C., to show you how full of it you are. I'm going to keep you on through the break, all right?
+I did not.
+
+[00:07:34] J.C.:  
+You are conspiring to keep me off the air, but the Lord broke through tonight and said, J.C. must get on to right this wrong which has been perpetrated against you.
+
+[00:07:42] Art Bell:  
+J.C., to show you how full of it you are. I'm going to keep you on through the break, all right?
 
 [00:07:46] J.C.:  
 Through what break?
