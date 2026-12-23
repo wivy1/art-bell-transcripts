@@ -5986,7 +5986,25 @@ I think
 Will be very popular with the younger generation. I really just have a gut feeling it is going to be.
 
 [06:05:47] Art Bell:  
-Well, Ramona might certainly do something like that, but when it comes to me and clothing, if I didn't have Ramona, I'd be wearing the same thing every day. Well, so would I if I didn't have my. Well, that's an an interesting prediction. It's number seventy-five, by the way. Oh, thank you. All right. So we'll see. Thank you, Art. All right, take care. Me. You know the pizza punch I do have. That's all over my clothing. First time caller line, you're on the air.
+Well, Ramona might certainly do something like that, but when it comes to me and clothing, if I didn't have Ramona, I'd be wearing the same thing every day.
+
+[06:05:55] Caller 53 (Barney):  
+Well, so would I if I didn't have my.
+
+[06:05:58] Art Bell:  
+Well, that's an an interesting prediction. It's number seventy-five, by the way.
+
+[06:06:02] Caller 53 (Barney):  
+Oh, thank you. All right.
+
+[06:06:04] Art Bell:  
+So we'll see.
+
+[06:06:06] Caller 53 (Barney):  
+Thank you, Art.
+
+[06:06:07] Art Bell:  
+All right, take care. Me. You know the pizza punch I do have. That's all over my clothing. First time caller line, you're on the air.
 
 [06:06:17] Caller 54:  
 Art, how you doing? Happy New Year.

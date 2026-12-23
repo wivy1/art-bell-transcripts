@@ -218,13 +218,13 @@ It's like nobody cares about life, or there are so many. There are fewer people 
 Our values have changed. You know, the the do unto others, the golden rule, has sort of been forgotten. So I think that's what's happened.
 
 [00:18:22] Art Bell:  
-It's more like do unto others for they do unto you. There
+It's more like do unto others for they do unto you.
 
 [00:18:25] Willie Nelson:  
-You
+There you go.
 
 [00:18:27] Art Bell:  
-Go. So how you know, like, how do you fit working with farmers, doing that kind of work, into the kind of schedule that you keep? And I guess, what is your schedule like anyway? You're doing a show about every day or every other day or what?
+So how you know, like, how do you fit working with farmers, doing that kind of work, into the kind of schedule that you keep? And I guess, what is your schedule like anyway? You're doing a show about every day or every other day or what?
 
 [00:18:45] Willie Nelson:  
 Well, we do a couple hundred shows a year, so we're out here a whole lot. We listen to you a lot.
@@ -260,10 +260,10 @@ Yeah, I hear you. But once in a while, once in a while, with 200 times every yea
 Oh yeah, some days it's work.
 
 [00:21:24] Art Bell:  
-Yeah, some days. Some
+Yeah, some days.
 
 [00:21:25] Willie Nelson:  
-Days it's work.
+Some days it's work.
 
 [00:21:26] Art Bell:  
 Exactly,
