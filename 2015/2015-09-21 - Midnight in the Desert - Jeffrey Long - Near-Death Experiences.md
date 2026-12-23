@@ -241,7 +241,7 @@ Well, a lot of surgeons come out of the operating room just having done somethin
 Yeah, we do have some physicians with a God complex. Run across that more than a few times in my life. Oh, good grief! Yes, and I think there's a lot of truth to that. I and my path has been very different. I in doing radiation oncology, I believe you know God is the great healer on the side of physicians that will let God be that presence.
 
 [00:46:58] Art Bell:  
-I appreciate that. Hold on, Doctor.
+I appreciate that. Hold on, Doctor. We'll be right back.
 
 [00:47:00] Art Bell:  
 Doctor Long, you quote nine lines of evidence from the book of Evidence of the Afterlife. Nine lines of evidence.
@@ -809,7 +809,7 @@ Matt. I'm very short on time, but I do want to ask you this: If you had an NDE, 
 I would say one of my friends must have been standing over me and talking into my ear when I was passed out, probably from doing drugs.
 
 [01:55:34] Art Bell:  
-All right. Everybody, hold on.
+All right. Everybody, hold on. We're at a break point. This is Midnight in the Desert. I'm Art Bell.
 
 [01:55:39] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft. From one former Cold War rival nation to another, Pope Francis will arrive in Washington from Cuba on Tuesday. Pope Francis will arrive in Washington from Cuba on Tuesday after a visit that comes at a delicate point in the island's history. Francis' U.S. trip will also include events in New York and Philadelphia. Forecasters say Tropical Storm Ida is expected to stall in the open Atlantic and is not a threat to land. The National Hurricane Center says little change is expected in the storm's strength over the next couple of days. Ida has 45-mile-an-hour winds and is centered around 915 miles east-northeast of the northern Leeward Islands. An emu had been loose and wandering around New Hampshire for more than a week. It's been caught. Maria Colby, a bird specialist who operates Wings of the Dawn Wildlife Sanctuary in Henniker, says a father and son captured the large flightless bird in Bow Sunday afternoon. The father and son used Colby's handheld net to capture the bird. The son attempted to catch the bird earlier that day, but the five-foot-tall male emu bit him and ran. Emus are among the largest birds in the world and are native to Australia. They say the bird appears to be healthy.
