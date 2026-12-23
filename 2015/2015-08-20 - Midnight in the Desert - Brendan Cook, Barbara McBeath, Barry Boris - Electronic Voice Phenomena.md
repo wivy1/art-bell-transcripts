@@ -654,7 +654,7 @@ Roger, I don't know if there is anything else.
 [00:35:35] Brendan Cook:  
 No. Yeah, I don't think Roger says anything in this.
 
-[00:35:35] Barbara McBeath:  
+[00:35:38] Barbara McBeath:  
 Roger, what had happened was Roger had his flashlight, and he says and was taking pictures with a flash, and he says, "I hope our lights don't bother you." And this voice responded.
 
 [00:35:53] Art Bell:  
