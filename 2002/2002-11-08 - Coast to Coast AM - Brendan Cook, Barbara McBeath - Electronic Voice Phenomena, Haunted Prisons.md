@@ -743,7 +743,7 @@ I mean, there's no aging.
 No aging. But there may be notice of age of time passage. That's what I'm getting at. It seems so torturous. All right, number three.
 
 [01:00:04] Barbara McBeath:  
-This is in the same Union Pacific Railroad Museum, and we've done many investigations in this location. And we were up on the second floor, which is a long. They've made it into a an art gallery, and we were standing there, and the pipes started rattling. We could audibly hear these pipes rattling. We've been there many times. We've never heard the pipes do this before or since. And I recorded this voice before the pipe started. You'll hear this voice say, "Make the pipes do it now," and then the pipes will start banging.
+This is in the same Union Pacific Railroad Museum, and we've done many investigations in this location. And we were up on the second floor, which is a long. They've made it into a an art gallery, and we were standing there, and the pipes started rattling. We could audibly hear these pipes rattling. We've been there many times. We've never heard the pipes do this before or since. And I recorded this voice before the pipes started. You'll hear this voice say, "Make the pipes do it now," and then the pipes will start banging.
 
 [01:00:47] Art Bell:  
 Here we go. You know, I don't know why you didn't just play the first part all three times with the actual banging. That's a freaky part to me. Listen, I guarantee you, if those pipes started banging like that and I was there. I'd be running. I'd be taking off a million miles an hour. That's, you know, that's a sign of. I don't know what that's a sign of, but it's not good.
@@ -1268,7 +1268,7 @@ Well, what you're going to hear right here is just screaming, and it was recorde
 Oh, all right, here it is. Oh my! You know that sounds like a very, very fast scream, like something very, extremely current is happening to you, like you're falling off something, or it does sound like that, or you're being hung. Hung. Listen again. Wait a minute, that's not it. Get on the right one, Arthur. Here we go. Very fast. Ah, that sounds like just what I said. It was. It sounds like somebody took a very fast fall. Like somebody perhaps took a very fast fall and their neck was wrung. I don't know, but that's what it sounds like, doesn't it?
 
 [01:34:03] Barbara McBeath:  
-Yes, it does. You know, that's. I mean, I know when there's activity that takes place with people, it's very frightening to them. It's not something that they're looking for, but you really have to have. I mean, I do. I feel a lot of compassion for these spirits because it must really be a hell for them.
+Yes, it really does. You know, that's. I mean, I know when there's activity that takes place with people, it's very frightening to them. It's not something that they're looking for, but you really have to have. I mean, I do. I feel a lot of compassion for these spirits because it must really be a hell for them.
 
 [01:34:25] Art Bell:  
 It really must be a hell, and you know that that would indicate that either it's a, it's an echo of time, it's an echo of what occurred, or it's that spirit living it again and again and again. That would be a hell, all right, wouldn't it?
@@ -2441,7 +2441,7 @@ That's a pretty weird question. That's pretty interesting in a lot of ways. If y
 Possible, yeah.
 
 [02:36:22] Art Bell:  
-Right. I mean, that that might be all that such a creature of that time would say or know to do, and maybe it's all on the other side.
+Right. I mean, that that might be all that such a creature of that time would say or know, or know to do, and maybe it's all on the other side.
 
 [02:36:30] Brendan Cook:  
 That's true.
