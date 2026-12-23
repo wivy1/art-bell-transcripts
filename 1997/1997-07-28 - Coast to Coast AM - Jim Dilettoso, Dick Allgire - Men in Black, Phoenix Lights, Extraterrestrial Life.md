@@ -307,7 +307,7 @@ I'll tell you what you do. I have ceased giving out web addresses on the air.
 [00:35:22] Caller 5 (Jim):  
 Oh, I know it's too long. Anyway, I wouldn't want to.
 
-[00:35:23] Art Bell:  
+[00:35:24] Art Bell:  
 But if you would email it to me,
 
 [00:35:26] Caller 5 (Jim):  
