@@ -29,7 +29,7 @@ That was disgusting. That really ruined me. And it's been a long battle ever sin
 All right. Well, how in the world? I'm curious. How in the world did you get an interest or even discover the concept of reverse speech?
 
 [00:06:43] David John Oates:  
-Well, it quite a simple story, really. I was running a halfway house for street kids in Australia in the outback, and this was back in '83. And we had an evangelist from the United States travelling through, and he was preaching that rock and roll is the devil's music, and if you play records backwards, you could hear satanic messages.
+Well, it's quite a simple story, really. I was running a halfway house for street kids in Australia in the outback, and this was back in '83. And we had an evangelist from the United States travelling through, and he was preaching that rock and roll is the devil's music, and if you play records backwards, you could hear satanic messages.
 
 [00:07:05] Art Bell:  
 Backmasking.
@@ -484,7 +484,7 @@ Yeah.
 And again, the same, the very same sound. Now, the audience ought to know when you're listening to reverse speech. Generally, you just get a bunch of gibberish that doesn't have that ethereal sound to it. And and when you stumble into a reversal, there is that ethereal sound.
 
 [00:37:49] David John Oates:  
-Correct, correct. Well, listen. Let me move on to another one in speech then, okay? You'd better hear this one. I'm just I wasn't planning planning on playing this one, but let's pull it up anyway. And oh, I just saw another one. Kids, I should play you too. But I'm just loading this file up now. This is a client. This is from a client session, and I need to say that any client sessions I play, I have full permission to play these examples, okay? And this is a client of mine who has just finished the the entire session profit, okay? And I'm and I'm asking for his reaction.
+Correct, correct. Well, listen. Let me move on to another one in speech then, okay? You'd better hear this one. I'm just I wasn't planning planning on playing this one, but let's pull it up anyway. And oh, I just saw another one. Kids, I should play you too. But I'm just loading this file up now. This is a client. This is from a client session, and I need to say that any client sessions I play, I have full permission to play these examples, okay? And this is a client of mine who has just finished the the entire session process, okay? And I'm and I'm asking for his reaction.
 
 [00:38:23] Art Bell:  
 David, wait.
@@ -1495,7 +1495,7 @@ Well, there's hundreds of them, thousands. Let's move on to Robert Tilton. I've 
 No.
 
 [01:21:32] David John Oates:  
-They really don't. And reverse speech has got a big message to say to the whole religious community. And this also addresses your question about if someone really believes what they're saying, will the reversals confirm that? That will they lie? And no, they will not. No matter how fervently you believe in something forward, the backwards is always the truth. So I've got two reversals on Robert Tilton. Here he is, forwards.
+They really don't. And reverse speech has got a big message to say to the whole religious community. And this also addresses your question about if someone really believes what they're saying, will the reversals confirm that? That will they lie? And no, they will not. No matter how fervently you believe in something forward, the backwards is always the truth. So I've got two reversals on Robert Tilton. Here he is, forwards first.
 
 [01:22:03] Robert Tilton (recording):  
 Come on, people, give me a little break. You make the decision if you're going to listen or repeat the lies of the devil, or you're going to buckle under and stay with me.
