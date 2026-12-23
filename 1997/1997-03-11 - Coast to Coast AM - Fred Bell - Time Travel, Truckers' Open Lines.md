@@ -50,7 +50,7 @@ And it's a traditional recognition. It's a thought process. You probably think, 
 That's true.
 
 [00:05:16] Fred Bell:  
-Yeah, but what happens is the whole illusion of this this form that we're into, this matter in space, you know, is taking place in a period of what we call time, so we can reference ourselves to it. If you were to imagine time as as something in space, you can imagine as like a comet, and we are in the in the nose of the comet, in the front part of the comet, and behind us is the past. So the energy of the past is trailing behind us. So the easiest thing for time travelers to do would be go into the past. There is no future on the physical plane to time. There's absolutely none at all. But if you start to realize the next level of consciousness, where humans go after they're running around on the physical plane. At the end of the day, they go to sleep and they go into a dream world, which is called the astral plane. On the astral plane, we dream about probability. We dream about things that could happen, things that have happened, and there's a whole battery or consciousness of energy there, occupying a different time. So if we were to go into the future, we would only be experiencing a series of probabilities that could happen based on what's going on in the present.
+Yeah, but what happens is the whole illusion of this this form that we're into, this matter in space, you know, is taking place in a period of what we call time, so we can reference ourselves to it. If you were to imagine time as as something in space, you can imagine it as like a comet, and we are in the in the nose of the comet, in the front part of the comet, and behind us is the past. So the energy of the past is trailing behind us. So the easiest thing for time travelers to do would be go into the past. There is no future on the physical plane to time. There's absolutely none at all. But if you start to realize the next level of consciousness, where humans go after they're running around on the physical plane. At the end of the day, they go to sleep and they go into a dream world, which is called the astral plane. On the astral plane, we dream about probability. We dream about things that could happen, things that have happened, and there's a whole battery or consciousness of energy there, occupying a different time. So if we were to go into the future, we would only be experiencing a series of probabilities that could happen based on what's going on in the present.
 
 [00:06:30] Art Bell:  
 Okay, so let me boil this down. Yeah. We live in the now, the here and now, the physical plane.
@@ -376,7 +376,7 @@ You see what I mean? But I I actually was able to do that, and it was it it caus
 Other words, there is not a future in in this timeline until we create it.
 
 [00:23:46] Fred Bell:  
-Right. Exactly. Until the whole human the bulk of humanity creates it. And the same thing I found out. I didn't go in the past, but I also found out about the past. If you were to go back, let's say, and if you were to get in a time machine and go back in the past and try to get rid of Hitler, as an example, would would that change today? No, it wouldn't, because only a small amount of energy has gone back into a reflection of of what time, you know, like the the reflection or the echo of time, and made a change back there. It would it would cause some changes in the few in the present, but very few, and not not enough that anybody would notice, because the mass consciousness of energy is right here here and now.
+Right. Exactly. Until the whole human the bulk of humanity creates it. And the same thing I found out. I didn't go in the past, but I also found out about the past. If you were to go back, let's say, and if you were to get in a time machine and go back in the past and try to get rid of Hitler, as an example, would would that change today? No, it wouldn't, because only a small amount of energy has gone back into a reflection of of what time, you know, like the the reflection or the echo of time, and made a change back there. It would it would cause some changes in the present, but very few, and not not enough that anybody would notice, because the mass consciousness of energy is right here here and now.
 
 [00:24:28] Art Bell:  
 Why why have you not tried to go to the past?
@@ -3901,7 +3901,7 @@ Listen, I'm at the bottom of the hour, and I've got I've got to scoot.
 Tell her to drink coffee.
 
 [03:04:28] Art Bell:  
-Oh, oh, I know. Thank you. Here. All right. right, take care. We'll be right back. This is CBC.
+Oh, oh, I know. Thank you, dear. All right. right, take care. We'll be right back. This is CBC.
 
 [03:05:08] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
@@ -4324,7 +4324,7 @@ I've been researching Art Al Bielek's thing.
 Yes, sir.
 
 [03:20:15] Caller 59:  
-For about a month, and I found that von Neumann algebras exist, and there's books on it. Right. Hilbert space is exists is a big deal in mathematics, and Norman Levinson wrote a book, well, a couple of books. He was a mathematician from MIT.
+For about a month, and I found that von Neumann algebras exist, and there's books on it. Right. Hilbert space exists. It's a big deal in mathematics, and Norman Levinson wrote a book, well, a couple of books. He was a mathematician from MIT.
 
 I also found out that a lot of what Tesla was doing, it still isn't understood.
 
