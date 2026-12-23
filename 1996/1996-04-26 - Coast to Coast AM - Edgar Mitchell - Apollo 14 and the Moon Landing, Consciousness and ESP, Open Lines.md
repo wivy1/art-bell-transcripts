@@ -789,7 +789,7 @@ And my question for Edgar would be about what happens in the debriefing process 
 You mean? You mean where they tell you what you can say and what you can't?
 
 [00:56:25] Caller 17 (Steve):  
-Yeah, exactly. I mean, it was always mysterious, you know. They'd pick them up out of the ocean, and then they'd be gone for a while.
+Yeah, exactly. I mean, because it was always mysterious, you know. They'd pick them up out of the ocean, and then they'd be gone for a while.
 
 [00:56:32] Art Bell:  
 Well, yes, I believe in the beginning they were doing quite a isolation period after after they came back.
@@ -864,7 +864,7 @@ I'd love to hear the answer to that one. Thank you very much. Thirty years. We d
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:04:17] Art Bell:  
-Once again, I am indeed here at the top of the hour. If all goes well, and I say if all goes well because one never knows. Doctor Edgar Mitchell is due to be here, the Apollo fourteen astronaut, guy who walked on the moon. And here's a good question from somebody out there, Art. I can imagine the gamut of emotions that one would experience as you look from the moon to your world, the one on which you experienced your childhood and life experience. All right, please ask Dr. Mitchell, what was his first emotion and question at the moment he realized out there, your vision of the moon and universe from the eyes of his youth was now at his feet. Did he ever experience sadness for the people on Earth, and if so, why? Sadness for the people on Earth. I wouldn't think that would be the emotion, but we will surely ask him. West of the Rockies, you are on the air. Top of the morning.
+Once again, I am indeed here at the top of the hour. If all goes well, and I say if all goes well because one never knows. Doctor Edgar Mitchell is due to be here, the Apollo fourteen astronaut, guy who walked on the moon. And here's a good question from somebody out there, Art. I can imagine the gamut of emotions that one would experience as you look from the moon to your world, the one on which you experienced your childhood and life experience. Art, please ask Dr. Mitchell, what was his first emotion and question at the moment he realized out there, your vision of the moon and universe from the eyes of his youth was now at his feet. Did he ever experience sadness for the people on Earth, and if so, why? Sadness for the people on Earth. I wouldn't think that would be the emotion, but we will surely ask him. West of the Rockies, you are on the air. Top of the morning.
 
 [01:05:19] Caller 19:  
 Oh, good morning.
@@ -2408,7 +2408,7 @@ Bless them, Doctor Mitchell. You in the course of the the interview there, well.
 I'm not sure that I fully understand the nature of that question. I think he's saying, do you hold the spiritual above the the scientific in terms of eventual answers?
 
 [03:15:34] Edgar Mitchell:  
-No, as a matter of fact, the thesis here is that we're in a natural universe, and that by and large it is explainable and knowable, and that if it is not, that will show up too. But so far, it seems to be explainable and knowable, and certainly what we call the spiritual is an intimate, personal part of our existence, but I don't find it Never Neverland, supernatural, anything any more hierarchically above or below. I don't use those terms above, below, and in a hierarchical sense. It just is, and it's a part of the universe that we experience. And our our hope is to understand it better.
+No, as a matter of fact, the thesis here is that we're in a natural universe, and that by and large it is explainable and knowable, and that if it is not, that will show up too. But so far, it seems to be explainable and knowable, and certainly what we call the spiritual is an intimate, personal part of our existence, but I don't find it never-never land, supernatural, anything any more hierarchically above or below. I don't use those terms above, below, and in a hierarchical sense. It just is, and it's a part of the universe that we experience. And our our hope is to understand it better.
 
 [03:16:25] Art Bell:  
 You seem to be very much in sympathy with those who suggest that if the space program is moving slower right now, that's no big deal. Let's get it together here and then worry about space later. Is that about right?
