@@ -476,7 +476,7 @@ Well, there are a lot of people who say it's a fake.
 Why? Yeah, that's what I said. Either it's a fake or it is contact.
 
 [00:50:48] Whitley Strieber:  
-It. I don't think it's a fake. I don't know who's making the crop circles, so I don't know. I mean, the genuine crop circles.
+It. I don't think it's a fake. I don't know who's making the crop circle, so I don't know. I mean, the genuine crop circles.
 
 [00:50:56] Art Bell:  
 Well, they go into some detail about this one on the Connector website, and I've put that link up. And you know, Whitley, they say in there that this one, with regard to complexity, makes last year's look like a piker. And I just and nobody really understands how individuals, zillions of them, could sneak up on a hill doing something this precisely in a very short time. It just does none of it makes any sense.
@@ -1469,7 +1469,7 @@ Oh my!
 It's Skywatch Research dot org. That's Skywatch Research dot org, and that's where you will find these letters and so forth that he's referring to.
 
 [02:07:57] Art Bell:  
-Okay, you've got all of this documentation up there, Bill?
+Okay, you've got all of this documentation up there, Bill, huh?
 
 [02:08:00] Bill Hamilton:  
 Yes, I do.
@@ -1742,7 +1742,7 @@ Linda, I saw it earlier tonight and almost blew a gasket. I mean, it was the fir
 And that code is ASCII. It's human ASCII code. Well, go to `earthfiles.com` and you can see that explanation for how it was made.
 
 [02:45:22] Art Bell:  
-All right, Linda. Thank you. Oh, thank you. Thank you, as always. And Whitley, thank you, my friend.
+All right. All right, Linda. Thank you. Oh, thank you. Thank you, as always. And Whitley, thank you, my friend.
 
 [02:45:30] Whitley Strieber:  
 Oh, my brother.
