@@ -169,7 +169,7 @@ How are you?
 Fine.
 
 [00:28:59] Caller 3 (James):  
-Still open lines, right?
+It's still open lines, right?
 
 [00:29:01] Art Bell:  
 I beg your pardon?
@@ -559,7 +559,7 @@ I got a couple things here.
 Yes.
 
 [00:40:10] Caller 6 (Andy):  
-Did you know that you're in the front page of The Oregonian in the paper?
+Did you know that you're on the front page of The Oregonian in the paper?
 
 [00:40:12] Art Bell:  
 I've been told that. Yes.
@@ -943,7 +943,7 @@ No no no lawnmowers no no not at all. Again, that takes it's that's out again. T
 Stop eating so much. Stop fishing the ocean so much.
 
 [01:22:03] John Hogue:  
-It's basically the first step. We is we have to look at what it is in us that makes us overconsume, makes us. We got to look at ourselves like
+It's basically the first step is that we have to look at what it is in us that makes us overconsume, makes us. We got to look at ourselves like
 
 [01:22:16] Art Bell:  
 Our humanity, John. Yep. We are consumers. Even people in third world countries, they may not have what we have, but they want what we have.
@@ -1021,7 +1021,7 @@ And also Matthew.
 Yes, yes.
 
 [01:32:58] John Hogue:  
-And the only problem with that argument is you don't hear the opposite argument. You don't hear what the Hittites said about Deuteronomy or the Canaanites when Moses made those statements. And you know how it is with an argument. If the only data you have is from the group that supports one side of the argument, it's little. It's you know, it may be true, it may be not true, but objectively speaking, it's a bit subjective. It's open interpretation. It may be open to a certain prophetic bias, what I like to call propaganda.
+And the only problem with that argument is you don't hear the opposite argument. You don't hear what the Hittites said about Deuteronomy or the Canaanites when Moses made those statements. And you know how it is with an argument. If the only data you have is from the group that supports one side of the argument, it's little. It's you know, it may be true, it may be not true, but objectively speaking, it's a bit subjective. It's open to interpretation. It may be open to a certain prophetic bias, what I like to call propaganda.
 
 [01:33:33] Art Bell:  
 Well, I guess that's true. What about the people who just don't care? In other words, their attitude is, well, if it's all going to end, you know, whether they happen to believe in the next life or not, there's not a damn thing I can do about it. So, you know,
@@ -1309,7 +1309,7 @@ Yeah. And there's funny, there's a lot of ancient future twists too in the futur
 Well, the communal family is already undergoing unbelievable stress with certain very telling results socially. That's happening now,
 
 [01:59:48] John Hogue:  
-And also with the nuclear family suffering like this, you also see something like 3,000 co-housing organizations across America now, as people pooling their resources together, almost tribally. I mean, tribal is a strong word to use for it, but you could see where. Give it a century, or give it even a few decades, and give with the situations going on with certain potential breakdowns of our super systems. Given that there's these negative prophecies about global civil war, there's also prophecies that counter that, saying, yeah, if there's a global breakdown, then your neighbors suddenly get you all get to know each other, you all start work together. I mean, we had an earthquake here in Seattle once. It's you know I got to know a lot of my neighbors when that happened. People often in dire emergencies, some of the best potentials come out: altruism, sacrifice, helping each other. We might have to become pioneers again, like our great grandfathers and mothers in America, because you know we won't have the systems that we just push a button and get the things. We won't be able to go down with UFC. We'll have to pool our resources and be together, and that could have very positive results for the future. Unfortunately, coming out of a dire situation, but it's there's always good that comes can come out of anything, even the worst situations.
+And also with the nuclear family suffering like this, you also see something like 3,000 co-housing organizations across America now, as people pooling their resources together, almost tribally. I mean, tribal is a strong word to use for it, but you could see where. Give it a century, or give it even a few decades, and give with the situations going on with certain potential breakdowns of our super systems. Given that there's these negative prophecies about global civil war, there's also prophecies that counter that, saying, yeah, if there's a global breakdown, then your neighbors suddenly get you all get to know each other, you all start to work together. I mean, we had an earthquake here in Seattle once. It's you know I got to know a lot of my neighbors when that happened. People often in dire emergencies, some of the best potentials come out: altruism, sacrifice, helping each other. We might have to become pioneers again, like our great grandfathers and mothers in America, because you know we won't have the systems that we just push a button and get the things. We won't be able to go down with UFC. We'll have to pool our resources and be together, and that could have very positive results for the future. Unfortunately, coming out of a dire situation, but it's there's always good that comes can come out of anything, even the worst situations.
 
 [02:01:17] Art Bell:  
 Nostradamus saw how much period of trouble before something changed.
