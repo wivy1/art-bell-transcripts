@@ -434,7 +434,7 @@ You had Keith on your show a few years back. He's a dear friend of mine out here
 I know.
 
 [00:44:26] Phil Cousineau:  
-And so the night before, he went out and he party with some friends, and he went to bed not really knowing which direction his life was going to go, but he was feeling deeply anxious about it. Well, he woke up with a start in the middle of the night, and just happened to look over at his clock, and the digital readout was 2:26:54. It was 2:26 in the morning, almost 2:27, but that was also his birthday. 2:26:54. This happening in 1984, and he had one of those great smiles that we get once in a while when you have a truth is stranger than fiction moment.
+And so the night before, he went out and he partied with some friends, and he went to bed not really knowing which direction his life was going to go, but he was feeling deeply anxious about it. Well, he woke up with a start in the middle of the night, and just happened to look over at his clock, and the digital readout was 2:26:54. It was 2:26 in the morning, almost 2:27, but that was also his birthday. 2:26:54. This happening in 1984, and he had one of those great smiles that we get once in a while when you have a truth is stranger than fiction moment.
 
 [00:45:06] Art Bell:  
 Yes.

@@ -2735,10 +2735,10 @@ Yeah, I'm.
 All right, give me your best argument.
 
 [03:11:31] Caller 45 (Douglas):  
-One thing is, is you can back out. You have ability to back out, and you can still leave your present Windows DOS configuration there, so if you're worried, there's one part possibilities right there. Is you can leave it there and not have to worry about it. You can stay there and decide what to go with. Another thing is, is for a lot of people, it is much easier use system than Windows 3.1 was. Well, I
+One thing is, is you can back out. You have ability to back out, and you can still leave your present Windows DOS configuration there, so if you're worried, there's one part possibilities right there. Is you can leave it there and not have to worry about it. You can stay there and decide what to go with. Another thing is, is for a lot of people, it is much easier use system than Windows 3.1 was.
 
 [03:11:58] Art Bell:  
-Think it is going to be easier for a lot of people, but you know that I don't care about that. Okay.
+Well, I think it is going to be easier for a lot of people, but you know that I don't care about that. Okay.
 
 [03:12:05] Caller 45 (Douglas):  
 What what do you what do what what are you? I mean,
