@@ -1346,10 +1346,10 @@ Yes, sir.
 And I had a question for your guest. I wondered if the Skycar, because I went to the website. It's `moller.com/skycar`.
 
 [01:59:02] Paul Moller:  
-Right.
+Right. `Moller.com`.
 
 [01:59:02] Caller 13:  
-`Moller.com`. And it says that our regular page is unavailable at this time. Please go back in a day or two.
+And it says that our regular page is unavailable at this time. Please go back in a day or two.
 
 [01:59:08] Paul Moller:  
 That's what they had to put that up just because of the they were afraid that that would happen. Obviously, with the popularity of Art Bell's show,
