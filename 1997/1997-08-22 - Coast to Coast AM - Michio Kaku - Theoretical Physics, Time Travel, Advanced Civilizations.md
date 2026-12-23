@@ -257,7 +257,7 @@ You see, with hyperspace, with this new theory that we're talking about, ten to 
 You bet.
 
 [00:37:50] Michio Kaku:  
-Well, again, the movie Stargate was based on the work of physicists. It's based on this theory. You know, there are all these movies, by the way, based on this theory that most people don't even know what this theory is. It's a theory beyond Einstein. It's called superstring theory, and it's a theory in ten dimensional hyperspace, which is a theory of quantum gravity. Anyway, in the movie Stargate, they find this ring which allows you to walk through it into another dimension, into someplace far away. That's actually that actually occurs. It comes from Einstein's theory. Einstein looked at black holes and thought that anyone who fell into a black hole would die because a black hole was basically a point, a dot that had infinite density.
+Well, again, the movie Stargate was based on the work of physicists. It's based on this theory. You know, there are all these movies, by the way, based on this theory that most people don't even know what this theory is. It's a theory beyond Einstein. It's called superstring theory, and it's a theory in ten dimensional hyperspace, which is a theory of quantum gravity. Anyway, in the movie Stargate, they find this ring, this ring, which allows you to walk through it into another dimension, into someplace far away. That's actually that actually occurs. It comes from Einstein's theory. Einstein looked at black holes and thought that anyone who fell into a black hole would die because a black hole was basically a point, a dot that had infinite density.
 
 [00:38:33] Art Bell:  
 Yes.
@@ -1395,7 +1395,13 @@ Well, I would have added, in this universe, we appreciate his sort of fellow ver
 I see.
 
 [02:41:19] Art Bell:  
-First-time caller line. You're on the air with Doctor Kaku. Hello. Hello. Hello. Hello. Hello. Go ahead.
+First-time caller line. You're on the air with Doctor Kaku. Hello. Hello. Hello. Hello.
+
+[02:41:25] Caller 6:  
+Hello.
+
+[02:41:26] Art Bell:  
+Go ahead.
 
 [02:41:27] Caller 6:  
 My question for the Doctor is: Has any studies been done about reflection points in the universe? Say that. Say, if you're looking yourself in the mirror, what you're actually seeing isn't that second; it's like a trillionth of a second ago. So, my question is: Is there any points in space where we can see or listen to the Earth as it was ten thousand years ago?
@@ -1692,7 +1698,7 @@ No, it's different. Our sun will not go nova or supernova. Okay, our sun is abou
 So we had better work on this gate or something else.
 
 [03:04:00] Michio Kaku:  
-Yeah, ice ages will take place. Asteroids will hit us. Comets will hit us on a scale of five billion years. The Earth itself will be eaten up by the Sun. So our destiny is to go into outer space.
+Yeah, ice ages will take place. Asteroids will hit us. Comets will hit us. On a scale of five billion years, the Earth itself will be eaten up by the Sun. So our destiny is to go into outer space.
 
 [03:04:13] Art Bell:  
 Or else.
