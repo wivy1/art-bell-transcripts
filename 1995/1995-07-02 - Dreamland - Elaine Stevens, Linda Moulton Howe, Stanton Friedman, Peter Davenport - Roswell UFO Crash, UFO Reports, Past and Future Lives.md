@@ -34,7 +34,7 @@ Well, the rumors for weeks were that yesterday we would get the GAO report final
 
 Now, my inside sources tell me it probably won't be ready until August. What's going to be in it? I don't know. Nobody else seems to know. We do know that Congressman Schiff gave specific instructions to the GAO not long ago as to what things they must cover. So whether it's going to be a little report, a big report, whether it's going to have anything useful that they might have found, I do know that the GAO stirred up a lot of government agencies about going through old records.
 
-And I know that, for example, out of the blue, I get a letter from the Army Counterintelligence, the Army Freedom of Information Act office, requests that I had made several years ago for counterintelligence corps stuff on UFOs, where I was told they had nothing. Out of the blue, oh, we did another search years later, and we found all this stuff here. You can have copies free. Nothing terribly exciting.
+And I know that, for example, out of the blue, I get a letter from the Army Counterintelligence, the Army Freedom of Information Act office, requests that I had made several years ago for counterintelligence corps stuff on UFOs, where I was told they had nothing. Out of the blue, oh, we did another search years later, and we found all this stuff here. You can have copies for you. Nothing terribly exciting.
 
 [00:07:36] Linda Moulton Howe (recording):  
 But all about flying discs?
@@ -1442,7 +1442,7 @@ Yes.
 We're very happy to pay them a lot of money to hear that.
 
 [01:35:20] Art Bell:  
-That's right. We just soak that right up. All right, Elaine, that's a good answer to the question. Stay right where you are. We'll be right back. Elaine Stevens is my guest. 
+That's right. We just soaked that right up. All right, Elaine, that's a good answer to the question. Stay right where you are. We'll be right back. Elaine Stevens is my guest. 
 
 Do you like to look over the edge? Well, most of the people who listen to this program do. And here is a publication I think you can not do without. It's called UFO Facts World Report, and it's a very hot monthly newsletter which is packed with all the info you've been looking for, the hard to get stuff on UFO sightings, encounters, abductions, everything going on. Gleaning information from around the country, around the world, UfoFax newsletter is put together by a staff of professional journalists, sent you every single month so you get the latest developments on this timely and very elusive subject. They've got an introductory price going of just $19.95 a year. You'll get access to all this information. Find out what's happening close to you and around the world. Call 1-800-830-9830. That's 1-800-830-9830. Operators are anxious to take your call with a credit card handy, twenty four hours a day, or send your check to, well, for $19.95, of course, to Box 2757, Anaheim, California, ZIP code 92814. The publisher guarantees you'll find UFO facts indispensable, or you get your money back. Everybody should advertise this way. 1-800-830-9830. 
 
