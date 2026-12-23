@@ -1175,7 +1175,7 @@ All right, now, see, I'm not as sure of that one. I'm not as sure. I, you're say
 Yes.
 
 [01:18:04] Art Bell:  
-I can't make that one out. I'm being honest with you. As easy, let me try again.
+I can't make that one out. I'm being honest with you. It's easy. Let me try again.
 
 [01:18:14] Art Bell:  
 Okay, the one word I can get out of that clearly is "come back." I do get that at the end, but I can't tell about the first part. I bet you sit around the table arguing about this stuff. Excuse me, discussing what it is you just heard all the time, especially when you get something like this.
@@ -1787,10 +1787,10 @@ And did you get anything?
 Yeah. In fact, we played one of the voices on your show a few shows back that says, "So is the dead."
 
 [01:49:24] Art Bell:  
-So is the dead. All right. Look, what I'm going to do is break here at the bottom of the hour, and when we come back, I'd like to allow the audience to ask you questions about all they've heard tonight. Okay? Alrighty. All right. Stand by, please. And that's exactly what's coming up. Your turn. You have questions about this. If you heard all this and you don't have questions, and you better check yourself for a pulse, because you may be trying to reach us from the other side. Otherwise, I expect you have questions. Coming up next, I'm Art Bell from the High Desert. This is Coast.
+So is the dead. All right. Look, what I'm going to do is break here at the bottom of the hour, and when we come back, I'd like to allow the audience to ask you questions about all they've heard tonight. Okay? Alrighty. All right. Stand by, please. And that's exactly what's coming up. Your turn. You have questions about this. If you heard all this and you don't have questions, then you better check yourself for a pulse, because you may be trying to reach us from the other side. Otherwise, I expect you have questions. Coming up next, I'm Art Bell from the High Desert. This is Coast.
 
 [01:50:28] Art Bell:  
-All right, so reminding you that horrific little Montana story that I read you a little while ago, an hour ago or so, is finally going to get up on the website here in the next five or ten minutes, very, very shortly, and it'll be there for the remainder, well, through tomorrow night, well, through tomorrow. And by the way, tomorrow will be a repeat. I'll be off tomorrow, attending to the fireworks celebration here in Pahrump, and I hope those of you close enough to come and bring sound trucks or whatever are able to do so, or just make it out here to the desert where there's going to be the biggest bang in the whole state. Oh my, it's going to be something. For the moment, we're going to go back now to to the GIS folks and begin to open the lines and let you ask questions. So, are you two ready for questions from the great public? Oh yeah. Okay. Well, then here it comes. First time caller line. You're on the air with the GIS. Hello.
+All right, so reminding you of that horrific little Montana story that I read you a little while ago, an hour ago or so, is finally going to get up on the website here in the next five or ten minutes, very, very shortly, and it'll be there for the remainder, well, through tomorrow night, well, through tomorrow. And by the way, tomorrow will be a repeat. I'll be off tomorrow, attending to the fireworks celebration here in Pahrump, and I hope those of you close enough to come and bring sound trucks or whatever are able to do so, or just make it out here to the desert where there's going to be the biggest bang in the whole state. Oh my, it's going to be something. For the moment, we're going to go back now to to the GIS folks and begin to open the lines and let you ask questions. So, are you two ready for questions from the great public? Oh yeah. Okay. Well, then here it comes. First time caller line. You're on the air with the GIS. Hello.
 
 [01:51:21] Caller 9:  
 Hello, Art.
@@ -2309,7 +2309,7 @@ I will definitely am going to do that. And you said it's Cool Edit?
 Yes, Cool Edit.
 
 [02:08:32] Caller 15 (Randy):  
-Okay, all right. Appreciate it.
+Okay, well, I appreciate it.
 
 [02:08:34] Art Bell:  
 Caller. Thank you. And folks, we are out of time again. What an incredible program you have provided. I hope you will be back again soon. I trust you'll be out there collecting and collecting, eh?

@@ -361,7 +361,7 @@ Yeah, I am certainly one who believes that if, in fact, such a remarkable series
 You bet.
 
 [00:51:33] Joseph Firmage:  
-And if that process of understanding took 50 years, it would probably still kept secret. And there are all sorts of debatable questions of whether that's the right answer or the wrong answer, but I would hope that we're all mature enough to understand that we are dealing here with a phenomenon of extraordinary significance to humanity, and it is- I've even cautioned myself more recently, more than I ever have before, to make sure that I don't throw stones at people who have worked their lives for generally the betterment of humanity. There are all sorts of problems with institutions of government. We all know them, but you know let's not throw the baby out with the bathwater here. There are enormous accomplishments that government can be very proud of.
+And if that process of understanding took 50 years, it would probably be still kept secret. And there are all sorts of debatable questions of whether that's the right answer or the wrong answer, but I would hope that we're all mature enough to understand that we are dealing here with a phenomenon of extraordinary significance to humanity, and it is- I've even cautioned myself more recently, more than I ever have before, to make sure that I don't throw stones at people who have worked their lives for generally the betterment of humanity. There are all sorts of problems with institutions of government. We all know them, but you know let's not throw the baby out with the bathwater here. There are enormous accomplishments that government can be very proud of.
 
 [00:52:26] Art Bell:  
 Well, look, I've talked with many people about this social question, and it may well be that if there was a crash, the government in not revealing it point blank in your face, did the wise and proper thing. That has to be considered that they did do the right thing.
@@ -869,7 +869,7 @@ And I was wondering, have you followed up any on Philip Corso, Colonel Philip Co
 Sir, you will never know how much I agree with you, and I- if we'd had a longer time with Joe, I would have asked him about the former colonel. I too found the colonel to be credible, and at 86 years of age, the man had no reason to be lying to us at all. I believe what he had to say.
 
 [01:49:27] Caller 3:  
-Yeah, I do too, most definitely. Have- Art, I want to ask you. Have you ever heard of Reelfoot Lake?
+Yeah, I do too, most definitely. Have- Art, I wanted to ask you. Have you ever heard of Reelfoot Lake?
 
 [01:49:34] Art Bell:  
 Of what?
