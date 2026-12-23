@@ -814,7 +814,7 @@ All right, a lot of people sit out there and say bottom of the food chain plankt
 Well, we're on the we're on the food chain too.
 
 [01:12:50] Art Bell:  
-Well, I understand that. Or the penguins. They can't find the right thing to eat. Who cares? I mean, come on. I've got to get to work tomorrow. I got things to do. Don't bother me with this. Why should I care if the plankton are disappearing?
+Well, I understand that. Or the penguins. They can't find the right thing to eat. Who cares? I mean, come on. I've got to get to work tomorrow. I've got things to do. Don't bother me with this. Why should I care if the plankton are disappearing?
 
 [01:13:03] Jim Motavalli:  
 Well, consider how much of us eat seafood, and we're used to having tuna fish sandwiches for lunch, and we like to go out and have a nice salmon dinner or swordfish or something like that.
@@ -1511,7 +1511,7 @@ Well, we did it. That's what Feeling the Heat is.
 Yeah, exactly.
 
 [02:05:28] Jim Motavalli:  
-We went all over the world. We got this information. We put it together. We are all of this stuff is based on either our own direct observation or the scientific literature. It's just that as a editor and as a reporter, I can put this in ways that you can understand it. You can follow it, which has always been a problem with the literature on climate change. It's very complex. These scientists talk to each other, and a lot of this information comes out in scientific conferences where they have their little PowerPoint displays, but that doesn't mean it reaches the public. My idea was to really get this in front of as large an audience as possible.
+We went all over the world. We got this information. We put it together. We are all of this stuff is based on either our own direct observation or the scientific literature. It's just that as an editor and as a reporter, I can put this in ways that you can understand it. You can follow it, which has always been a problem with the literature on climate change. It's very complex. These scientists talk to each other, and a lot of this information comes out in scientific conferences where they have their little PowerPoint displays, but that doesn't mean it reaches the public. My idea was to really get this in front of as large an audience as possible.
 
 [02:06:09] Art Bell:  
 Well, here's a question for you, Jim. You write for, for example, the prestigious New York Times. When you go to them with a, with a story of this magnitude, for example, is it warmly greeted by the Times, or are they, ah, what's the right word? Are they sensitive to the possible political implications of what you're saying?
@@ -1648,7 +1648,7 @@ A wild card line. You're on the air with Jim Motavalli. Hello.
 Hi, Art and Jim. I've been listening to you for years. Hey, I've got two questions. One is regarding the ozone layer that this orchestrated. I I my feeling is it might be an orchestrated hoax. This depletion of ozone. Am I on?
 
 [02:17:55] Jim Motavalli:  
-Yes, you're on, and let me just tell you that it's not an organized hoax. The holes in the ozone layer have been very, very real. They've caused large increases in skin cancer in places like Australia, New Zealand.
+Yes, you're on, and let me just tell you that it's not an organized hoax. The holes in the ozone layer have been very, very real. They've caused large increases in skin cancer in places like Australia and New Zealand.
 
 [02:18:09] Art Bell:  
 True.
@@ -2138,7 +2138,7 @@ Excuse me, but I live in Florida and we're like surrounded with water. So what I
 All right, so here's a lady who lives in Florida. Florida's an interesting case because it too is rather low land-wise with respect to the oceans, right?
 
 [02:49:40] Jim Motavalli:  
-Mm-hmm. It's very flat, very low.
+Mm-hmm. It's very flat and very low.
 
 [02:49:43] Art Bell:  
 Yeah.
