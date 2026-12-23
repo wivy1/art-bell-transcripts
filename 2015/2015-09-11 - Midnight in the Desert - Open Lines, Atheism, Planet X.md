@@ -1338,7 +1338,13 @@ I'm getting an echo. Hang on just for a second. I got to check something. It'll 
 All right.
 
 [01:07:08] Caller 18 (Lawrence):  
-Oh boy, I'm using a smartphone to do both things, and the smartphone's smarter than me. When I was a child and up to my 30s, I had lots of déjà vu, and now I still have them, but less. And in one case, I got into an argument with someone, and when it happened in real life, in the déjà vu, I had an argument. In real life, I simply didn't say the words that caused the argument. So, my theory is that you know maybe we're there's this big plan, but you have the choice to change things in that plan. It doesn't have to be a certain way. You don't have to kill your wife. You don't have to hurt anybody, or you could like you know, set land speed record. So, I just think that the future is not set. It might be a an outline, but not set.
+Oh boy, I'm using a smartphone to do both things, and the smartphone's smarter than me.
+
+[01:07:14] Art Bell:  
+Well, you've got, what, the show running? Is that what it is?
+
+[01:07:20] Caller 18 (Lawrence):  
+When I was a child and up to my 30s, I had lots of déjà vu, and now I still have them, but less. And in one case, I got into an argument with someone, and when it happened in real life, in the déjà vu, I had an argument. In real life, I simply didn't say the words that caused the argument. So, my theory is that you know maybe we're there's this big plan, but you have the choice to change things in that plan. It doesn't have to be a certain way. You don't have to kill your wife. You don't have to hurt anybody, or you could like you know, set land speed record. So, I just think that the future is not set. It might be a an outline, but not set.
 
 [01:08:05] Art Bell:  
 I don't think it's set either.
