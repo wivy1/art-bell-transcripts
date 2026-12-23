@@ -2522,4 +2522,10 @@ All right, my friend. Thank you so much.
 It's been a pleasure, as always, Art. I look forward to the next time.
 
 [02:32:59] Art Bell:  
-Good night. All right, that is Seth Shostak, and he is the SETI guy. He's really something. So that'll be it for tonight. I'm afraid the clock says we've got to go, and when it says go, it's really serious. So ta-ta.
+Good night.
+
+[02:32:59] Seth Shostak:  
+Night.
+
+[02:33:00] Art Bell:  
+All right, that is Seth Shostak, and he is the SETI guy. He's really something. So that'll be it for tonight. I'm afraid the clock says we've got to go, and when it says go, it's really serious. So ta-ta.
