@@ -1288,7 +1288,7 @@ Not offhand. Take me a second, but I recall it.
 You virtually have said tonight that you believe the world, our world as we know it, is going to end June 30th of 1999, this coming year.
 
 [01:22:06] Charles L. Moore:  
-Well, I would say that people ask me what are the chances of this happening, and I say, well, I guess just about what the chances are of everything happening, 50-50. But the point is that the fact of the coincidence of three major predictors on one date effectively causes me to have paused to think that it very likely is going to happen. Let's put it this way: I won't be a bit surprised, and as that date comes closer, I will expect to prepare myself.
+Well, I would say that people ask me what are the chances of this happening, and I say, well, I guess just about what the chances are of everything happening, 50-50. But the point is that the fact of the coincidence of three major predictors on one date effectively causes me to have pause to think that it very likely is going to happen. Let's put it this way: I won't be a bit surprised, and as that date comes closer, I will expect to prepare myself.
 
 [01:22:39] Art Bell:  
 Do you think, Father, that we will have warning of this? And when I say that, I mean not just what you're saying right now, or Graham Hancock, or the Third Secret of Fatima, but warning in a astronomical sense that some astronomer will see this thing coming toward us?
@@ -1366,7 +1366,7 @@ I had a question for you. You seem to jump between different historic and archai
 Yeah.
 
 [01:25:54] Caller 8:  
-And I want to understand-
+And I want to know, understand-
 
 [01:25:56] Art Bell:  
 Where are you, caller?
@@ -1669,7 +1669,7 @@ That's right. It is the emergence of the material from the non-material.
 Right.
 
 [01:44:09] Charles L. Moore:  
-And the thing is that emergence is pressed by an osmotic power of the Creator. This is precisely the kind of thinking that we need to do. I brought up the word shaman before. This is the ancient religion of the world. We have been shamanic for 3.5 million years. We've only been human in the sense that we are now after the gods' intervention for about 300,000. But still, the shaman is your radical priest. He's the radical, or she, is the radical person who understands from their heart the process of creation.
+And the thing is that emergence is pressed by an osmotic power of the Creator. This is precisely the kind of thinking that we need to do. And this is the - I brought up the word shaman before. This is the ancient religion of the world. We have been shamanic for 3.5 million years. We've only been human in the sense that we are now after the gods' intervention for about 300,000. But still, the shaman is your radical priest. He's the radical, or she, is the radical person who understands from their heart the process of creation.
 
 [01:44:56] Caller 10:  
 Wouldn't it be great, Art? Don't you think it would be great for the father to have a show or to explain how creation was made? It's so easy to understand.
