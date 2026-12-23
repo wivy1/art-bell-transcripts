@@ -361,7 +361,7 @@ Appropriate because Robert D. Miles, who's coming up in a moment, is an ordinary
 Hey, thanks, Art. Glad to be with you.
 
 [00:46:40] Art Bell:  
-It's you're in a place called Surprise, Arizona.
+It's, you're in a place called Surprise, Arizona?
 
 [00:46:43] Robert D. Miles:  
 That's right. It's actually on the outskirts of Phoenix.
