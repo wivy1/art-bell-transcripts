@@ -714,7 +714,7 @@ I think there were amateur radio operators that tracked the communications.
 [01:45:25] Caller 5 (Mike):  
 There were.
 
-[01:45:32] Art Bell:  
+[01:45:27] Art Bell:  
 And how many optical telescopes were capable of seeing what was going on? I'm not sure, Doctor.
 
 [01:45:33] Stephen Rorke:  
