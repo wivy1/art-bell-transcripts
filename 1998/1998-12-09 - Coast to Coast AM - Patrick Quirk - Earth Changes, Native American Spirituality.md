@@ -2481,7 +2481,7 @@ Half over with?
 That's what I got from.
 
 [02:45:13] Art Bell:  
-You were saying half the sky is red, correct?
+You were seeing half the sky as red, correct?
 
 [02:45:15] Caller 22 (Diana):  
 Right.

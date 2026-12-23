@@ -431,7 +431,7 @@ Then Jim, why don't you get the book and start? Then why don't you start by look
 Yes, I am because you have made allegations, including slanderous, against me, and I just want to know if you're for real,
 
 [00:41:59] Kal Korff:  
-Jim, if you haven't seen the book, unless you're psychic, how can you tell what's in it?
+Jim, you haven't seen the book, unless you're psychic, how can you tell what's in it?
 
 [00:42:07] Jim Dilettoso:  
 Well, I'm a good judge of character and I'm a good judge of intentions.

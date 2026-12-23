@@ -482,7 +482,7 @@ Which they'll do, so that in late March we'll be able to set up these orbital mo
 Richard suggested that the orbit is now somewhat elliptical. That it's at the low point about 150 miles, and at a high point I think about 300 miles.
 
 [00:48:30] Stanley V. McDaniel:  
-Well, actually, it's a lot more than that. It's about 73 miles at the low point.
+No, actually, it's a lot more than that. It's about 73 miles at the low point.
 
 [00:48:36] Art Bell:  
 Oh my!
