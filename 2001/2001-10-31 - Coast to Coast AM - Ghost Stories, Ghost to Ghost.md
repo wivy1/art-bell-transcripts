@@ -223,10 +223,10 @@ On the ground near the foot of the bed was a golf ball.
 Ha ha. So your granddad had been there and left a sign for you-a golf ball.
 
 [00:12:27] Caller 2 (Anthony):  
-I would either that or somebody was playing a elaborate hoax on me. But as I you know, I still have his golf clubs and I have some of his golf balls. So maybe they just happened to be in that room and I just didn't notice them when I went to bed. But it was an eerie, eerie thing. I hear you.
+I would either that or somebody was playing a elaborate hoax on me. But as I you know, I still have his golf clubs and I have some of his golf balls. So maybe they just happened to be in that room and I just didn't notice them when I went to bed. But it was an eerie, eerie thing.
 
 [00:12:49] Art Bell:  
-All right. Thank you. Yes, the covers. The covers were always refuge from. For me, it was things in the closet. To this very day, I cannot abide an open closet while I sleep. I will not go to sleep with an open closet. Because a little six-year-old Art was absolutely certain there was something in his closet, certain. And I was manic about having the closet closed. And how's this for an admission? I still am. East of the Rockies, you're on the air. Hello.
+I hear you. All right. Thank you. Yes, the covers. The covers were always refuge from. For me, it was things in the closet. To this very day, I cannot abide an open closet while I sleep. I will not go to sleep with an open closet. Because a little six-year-old Art was absolutely certain there was something in his closet, certain. And I was manic about having the closet closed. And how's this for an admission? I still am. East of the Rockies, you're on the air. Hello.
 
 [00:13:26] Caller 3 (John):  
 Hi, Art. How are you doing?
