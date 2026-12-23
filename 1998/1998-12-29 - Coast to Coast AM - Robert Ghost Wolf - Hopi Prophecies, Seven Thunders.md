@@ -1146,7 +1146,7 @@ Yeah, we get along really good, and you know, it's one of the things we have in 
 That's exactly right.
 
 [01:37:57] Caller 12 (Dan):  
-But really enjoy your show, and you know, I was sitting here rolling a tape earlier on Robert Ghost Wolf, and definitely like to say hello to Robert Ghost Wolf if he's out there, if he can hear. I don't know if I'm taking up one of the phone lines that he was on or whatever.
+But really enjoy your show, and you know, I was sitting here rolling a tape earlier on Robert Ghost Wolf, and I'd definitely like to say hello to Robert Ghost Wolf if he's out there, if he can hear. I don't know if I'm taking up one of the phone lines that he was on or whatever.
 
 [01:38:11] Art Bell:  
 Oh, he can hear you. I want to wish you both a wonderful life together, and I can't think of a better time to be doing what you're doing.
@@ -1383,7 +1383,7 @@ And just below that, we have another enhancement, which shows that this is obvio
 All right, Keith, if you could retrieve the animated GIF for us, and also you said the following image.
 
 [01:47:46] Robert Ghost Wolf:  
-Just below that on the same page, which is page four, and what he has is another enhancement of it, a larger enhancement, where we try to correct the pixelization.
+Just below that. Just below that on the same page, which is page four, and what he has is another enhancement of it, a larger enhancement, where we try to correct the pixelization.
 
 [01:47:57] Art Bell:  
 Okay, and so what you're saying is, whatever this is, it's
@@ -1482,7 +1482,7 @@ Is there.
 Is there.
 
 [01:57:09] Art Bell:  
-I'm sitting here looking at this animated GIF, and that this is one that's freaking me out because you can clearly see the stars moving as the stars would in a star field. You can see the sun staying stationary relative to the SOHO satellite, which it ought to, completely stable. And this damn thing is going back and forth. Impossible.
+I'm sitting here looking at this animated GIF, and that this is one that's freaking me out because you can see, clearly see the stars moving as the stars would in a star field. You can see the sun staying stationary relative to the SOHO satellite, which it ought to, completely stable. And this damn thing is going back and forth. Impossible.
 
 [01:57:33] Robert Ghost Wolf:  
 And again, you know what I have? What we put up here is like the pinhead of all the archives that we have observing this. I'm talking about we have footage of this thing where you can actually see it go from one field side to the other side.
@@ -2100,7 +2100,7 @@ Maybe they won't come by in a form that we expect.
 Yeah, that's very possible.
 
 [03:02:36] Robert Ghost Wolf:  
-And again, the whole thing is, how do we respond as beings? It's like if you were to go out to the desert and have a spiritual epiphany and see a spiritual entity surrounded by glowing light, how would you respond? And that's really the message behind this. Is what's happening? It's not so much fear base. It's a matter of please wake up. This is starting to happen. What are you going to do? Are you going to take responsibility for it?
+And again, the whole thing is, how do we respond as beings? It's like if you were to go out to the desert and have a spiritual epiphany and see a spiritual entity surrounded by glowing light, how would you respond? And that's really the message behind this. Is what's happening? It's not so much fear-based. It's a matter of please wake up. This is starting to happen. What are you going to do? Are you going to take responsibility for it?
 
 [03:03:10] Art Bell:  
 In the case of many, I sincerely doubt it. But that's pessimistic me. All right, stand by. We're at the bottom of the hour. My guest is Robert Ghost Wolf Métis, Native American, and he'll be right back. Stay right where you are.
