@@ -26,7 +26,7 @@ The good old Travelers Insurance Company station.
 Yeah,
 
 [00:04:55] Richard C. Hoagland:  
-And I mean, I you know whet my whistle and you know cut my teeth early on in this, and I got had a lot of friends in NASA helping at every stage until I began to open doors that you were not supposed to open, such as was there possibly ancient ruins of stuff left on Mars by either us or somebody else, and at that point, an awful lot of those doors-ninety-nine percent of them-closed because we are not supposed to know. In that huge, I mean, I've been at this now twenty, thirty years. I'm beginning to feel a little ancient, and I've seen the best, and I've seen the worst, and this is the worst. Not because we don't know what we're doing technically, but because something is wrong politically. Somebody does not want us to know. Period. End of discussion.
+And I mean, I you know whet my whistle and you know cut my teeth early on in this, and I had a lot of friends in NASA helping at every stage until I began to open doors that you were not supposed to open, such as was there possibly ancient ruins of stuff left on Mars by either us or somebody else, and at that point, an awful lot of those doors-ninety-nine percent of them-closed because we are not supposed to know. In that huge, I mean, I've been at this now twenty, thirty years. I'm beginning to feel a little ancient, and I've seen the best, and I've seen the worst, and this is the worst. Not because we don't know what we're doing technically, but because something is wrong politically. Somebody does not want us to know. Period. End of discussion.
 
 [00:05:45] Art Bell:  
 Now we're going to discuss for the next four hours details, and I've got to tell you that a lot of people, Richard, who have in the past criticized you, have written to me begging to have you on tonight, begging to have you on because they're now saying I give up. Richard must have something. This is just not mathematically coherent.
@@ -287,7 +287,7 @@ I know.
 And unfortunately, I think this is the objective. I think this rogue group, who I will hone in specifically with great detail as we go through the evening, I think their plan has been when they got what they needed from the public taxpayer program in terms of data on Mars, data on the outer solar system, data on the moon. The objective here is to kill NASA.
 
 [00:23:39] Art Bell:  
-You know, you can't rule it out. And if you go to the spacecraft that went down just before this one, the Climate Orbiter. Yep. The news has been-I could almost give you a report the way CNN or one of the networks has been doing it-coming on the heels of the embarrassing loss of the Climate Orbiter. The stupidity of reason. Yeah. The yeah yeah indeed the entire program is now being questioned. Faster, cheaper. They may end up scrapping the whole thing, which means we don't go to Mars with anything for a long time.
+You know, you can't rule it out. And if you go to the spacecraft that went down just before this one, the Climate Orbiter. Yep. The news has been-I can almost give you a report the way CNN or one of the networks has been doing it-coming on the heels of the embarrassing loss of the Climate Orbiter. The stupidity of reason. Yeah. The yeah yeah indeed the entire program is now being questioned. Faster, cheaper. They may end up scrapping the whole thing, which means we don't go to Mars with anything for a long time.
 
 [00:24:09] Richard C. Hoagland:  
 Exactly.
@@ -409,7 +409,7 @@ Well, the simplest answer, and I'm going to give you a very detailed answer beca
 Sure.
 
 [00:39:06] Richard C. Hoagland:  
-In in all the years that I've been doing this, which is more than I really would I want to count, we only could approach this theoretically. In other words, there were the what I call gold carters. You know, they said, " Look, this is this is the equivalent of a gold card for NASA. You take the the extraterrestrial life coin, you know, or card, and you play it on Capitol Hill, and you get a blank check for anything NASA ever wants to do, forever and ever and ever more. Period. End of discussion. Hoagland and colleagues, you're all crazy because if that was true, NASA would be up there beating on the doors, showing the photographs.
+In in all the years that I've been doing this, which is more than I really want to count, we only could approach this theoretically. In other words, there were the what I call gold carters. You know, they said, " Look, this is this is the equivalent of a gold card for NASA. You take the the extraterrestrial life coin, you know, or card, and you play it on Capitol Hill, and you get a blank check for anything NASA ever wants to do, forever and ever and ever more. Period. End of discussion. Hoagland and colleagues, you're all crazy because if that was true, NASA would be up there beating on the doors, showing the photographs.
 
 [00:39:40] Art Bell:  
 That's right.
@@ -896,10 +896,10 @@ And it was chosen as the first rocket site because you could launch rockets into
 Right.
 
 [01:25:59] Richard C. Hoagland:  
-The the cliche we see in the Indiana Jones movies is not a cliche. It's real. They actually sent on expeditions. I have film from the archives, eight millimeter film of an SS expedition coming back with a mule train of a hundred and forty mules loaded with crates of documents, including several monks. No, I
+The the cliche we see in the Indiana Jones movies is not a cliche. It's real. They actually sent on expeditions. I have film from the archives, eight millimeter film of an SS expedition coming back with a mule train of a hundred and forty mules loaded with crates of documents, including several monks. No.
 
 [01:26:19] Art Bell:  
-Really believe I've seen quite a bit on that. I think you're right. Yeah.
+I really believe I've seen quite a bit on that. I think you're right. Yeah.
 
 [01:26:22] Richard C. Hoagland:  
 So this is not a secret. What is astonishing, of course, given that we have found a pattern encompassing two key numbers in these ritual alignments: nineteen and a half degrees and thirty-three, over and over and over again. What is absolutely astonishing is to discover that out in that damn desert, in the middle of nowhere, when von Braun set up his test site, they they named and and numbered their launch site for the V twos launch site thirty three. It was
@@ -1697,7 +1697,7 @@ Yep.
 What you may not know is it took me two years, but through one of our aerospace contacts, we got a copy of the flight plan, the revised flight plan of STS 80, which, as you also may remember, was delayed and delayed, and was the one where the astronauts couldn't get the hatch open to go outside and play with their tools in the cargo bay.
 
 [02:10:00] Art Bell:  
-I'm going to really introduce you to somebody, Richard. I had somebody at the house, and I showed them that video. I think I told you this before. Yes, you have. And this person said, "Oh my God, I worked on that." Yep. I mean, that was the exact immediate comment.
+I'm going to really introduce you to somebody, Richard. I had somebody at the house, and I showed them that video. I think I've told you this before. Yes, you have. And this person said, "Oh my God, I worked on that." Yep. I mean, that was the exact immediate comment.
 
 [02:10:13] Richard C. Hoagland:  
 Anyway, that flight was delayed, and here's the punchline: so that all of these events took place exactly according to this flight plan on orbit one nine five. When this pattern is is realized fully realized as a as a forensic tool, we have a mechanism to nail who these guys are and what they're up to. We just have to apply it. And what I've said in in Las Vegas, and I'll say tonight on the air, is the more of you people who use Redshift and begin to look at this separately and come up with your own analyses and follow them to us through the web to Enterprise and to Lunar Anomalies and to Art, the better it is. Because ultimately, with all these eyes watching, nothing will happen that doesn't ring a bell in terms of this pattern. If the pattern is there.
