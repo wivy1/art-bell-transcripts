@@ -38,7 +38,7 @@ Well, I don't know. I don't know why. It just seemed like it come pretty easy fo
 Yeah, but I mean, there must be something in your psychological makeup. You must thought about it from time to time. Why do I do this? Why am I a gambler?
 
 [00:05:47] Amarillo Slim:  
-Sometimes it's a good thing. Sometimes today it's a bad thing. My gosh! Look what Southern Cal did that last field goal. You'd like to go spend what it cost me? I had taken 22 points on that game.
+Sometimes it's a good thing. Sometimes, and today it's a bad thing. My gosh! Look what Southern Cal did that last field goal. You'd like to go spend what it cost me? I had taken 22 points on that game.
 
 [00:06:02] Art Bell:  
 So you haven't let up at all, have you?
@@ -416,7 +416,7 @@ I just I've got I've kind of got an agreement with the ladies. If they won't do 
 Yeah, but you still haven't answered the question. Why do you think one hasn't won? What is it about a woman playing poker that's different?
 
 [00:30:16] Amarillo Slim:  
-I just don't think they've got a heart as big as a pea, and under duress, I think they'll give it up. Maybe they won't. Now wait a minute. I know a lot of good lady poker players. Huh. I know a lot of good would-be lady poker players. In fact, the best lady poker player that ever lived was a girl named Betty Carey. She hadn't been around the last few years. She went to Alaska and played, and she got herself completely rich. Now I think she's living in Montana, but she played about ten different guys in Vegas head up poker and beat every one of them. And I'm talking about top water players. I'm not talking about somebody that's running around looking for a hundred thousand to get in a game with. I'm talking about successful players. So she called me and said, "I'm ready to graduate." And I said, "What do you mean?" She said, "You're next." So I didn't disappoint her a damn bit. I went out there. In fact, she and I played right after my first tournament at the Hilton, and I treated her like a stepchild. But I knew her hand, and that's the psychology in poker. So somebody told her that I knew her hand. I mean, not by deceit or deception. I had, she had a tell on her, and I call. That's why I say there's a lot of psychology to poker.
+I just don't think they've got a heart as big as a pea, and under duress, I think they'll give it up. Maybe they won't. Now wait a minute. I know a lot of good lady poker players. Huh. I know a lot of good would-be lady poker players. In fact, the best lady poker player that ever lived was a girl named Betty Carey. She hadn't been around in the last few years. She went to Alaska and played, and she got herself completely rich. Now I think she's living in Montana, but she played about ten different guys in Vegas head up poker and beat every one of them. And I'm talking about top water players. I'm not talking about somebody that's running around looking for a hundred thousand to get in a game with. I'm talking about successful players. So she called me and said, "I'm ready to graduate." And I said, "What do you mean?" She said, "You're next." So I didn't disappoint her a damn bit. I went out there. In fact, she and I played right after my first tournament at the Hilton, and I treated her like a stepchild. But I knew her hand, and that's the psychology in poker. So somebody told her that I knew her hand. I mean, not by deceit or deception. I had, she had a tell on her, and I call. That's why I say there's a lot of psychology to poker.
 
 [00:31:38] Art Bell:  
 Yeah. Now a tell is something that somebody does. It's a giveaway, right?
@@ -518,13 +518,13 @@ No, it just creates more players. Yeah. See, I'm fairly close to that gaming ind
 Didn't happen.
 
 [00:36:34] Amarillo Slim:  
-Of Nevada's vendors, all it did was increase it.
+Of Nevada's business, all it did was increase it.
 
 [00:36:37] Art Bell:  
 Yep.
 
 [00:36:38] Amarillo Slim:  
-Because it creates new players, and now those blanket-ass Indians have opened up a casino. Everybody that's got a you-bang-em tab, has got a gambling license, and I don't think the poor old Indians are winding up with him. But there must be-I hosted opening of fourteen different Indian casinos the last two years, so they're everywhere. And I think, I really and truly think they'll break the whole world.
+Because it creates new players, and now those blanket-ass Indians have opened up a casino. Everybody that's got a you-bang-em tab, has got a gambling license, and I don't think the poor old Indians are winding up with them. But there must be-I hosted opening of fourteen different Indian casinos the last two years, so they're everywhere. And I think, I really and truly think they'll break the whole world.
 
 [00:37:02] Art Bell:  
 Do you think Las Vegas? Of course, you know Las Vegas used to be an adult playground. Now it's like Disney Vegas. I mean, it's changed. I mean, they-they used to throw around the drinks and the cigarettes, and it was just a different kind of place. And now
@@ -566,7 +566,7 @@ You're buttoning out just a little.
 Well, I said they take a third of everything. So my theory is eventually they'll have everything.
 
 [00:38:34] Amarillo Slim:  
-Well, yeah. I guess the only lawyer I've got out. No, no. I was friends with a lot of them. Your mayor and I are pretty close. I know he'd come out to the Jim Miller show and introduce me and told a bunch of lies. What a good son of a gun I was. This, that, and the other.
+Well, yeah. I guess the only lawyer I've got out. No, no. I was friends with a lot of them. Your mayor and I are pretty close. I know he'd come out to the Jim Miller show and introduced me and told a bunch of lies. What a good son of a gun I was. This, that, and the other.
 
 [00:38:50] Art Bell:  
 But what do you think is the hardest bet you've ever won?
@@ -635,7 +635,7 @@ Oh, I know. That's what I'm saying. Win and lose and how much money back and for
 Well, you couldn't. You couldn't put it in a tray.
 
 [00:42:22] Art Bell:  
-You couldn't put it in a tray. All right, listen, buddy. We got to take off. We're out of time. But it was sure a pleasure. Thanks a million.
+You couldn't put it in a tray. All right, listen, buddy. We've got to take off. We're out of time. But it was sure a pleasure. Thanks a million.
 
 [00:42:29] Amarillo Slim:  
 Talk to you later.
