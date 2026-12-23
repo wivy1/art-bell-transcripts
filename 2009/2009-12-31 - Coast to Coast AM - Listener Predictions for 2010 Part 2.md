@@ -22,7 +22,7 @@ All right. We're now going to proceed. You see, last year was fairly dismal, fra
 Art Bell. It's an honor to speak with you, sir.
 
 [00:13:42] Art Bell:  
-And you as well. What is your first name, and where are you?
+And here as well. What is your first name, and where are you?
 
 [00:13:46] Caller 1 (Marty):  
 My name is Marty, and I'm in Scottsdale, Arizona.
@@ -37,7 +37,7 @@ Yes, sir.
 Huh. That's for everybody, by the way. The instant I answer, turn your radio off, or you know, there's a delay.
 
 [00:13:59] Caller 1 (Marty):  
-You think by now I would know that?
+You'd think by now I would know that?
 
 [00:14:01] Art Bell:  
 One would think, but I know. I understand.
