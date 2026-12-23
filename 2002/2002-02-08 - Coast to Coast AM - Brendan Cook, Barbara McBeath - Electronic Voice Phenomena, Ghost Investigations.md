@@ -31,7 +31,7 @@ Yes, this is Dean calling from Tampa, Florida.
 Yes, Dean.
 
 [00:25:20] Caller 1 (Dean):  
-Just a quick note about what you were just talking about, far as the view from space. In fact, I've often thought that we should at least put a space-based telescope on the dark side of the Moon. But not only that, but put a viewing, some kind of a way that we can actually link, so we can actually get a view from maybe through the internet or through a computer, because you do truly get a different perspective of the earth.
+Just a quick note about what you were just talking about, as far as the view from space. In fact, I've often thought that we should at least put a space-based telescope on the dark side of the Moon. But not only that, but put a viewing, some kind of a way that we can actually link, so we can actually get a view from maybe through the internet or through a computer, because you do truly get a different perspective of the earth.
 
 [00:25:39] Art Bell:  
 You sure do. Have you seen this photograph?
