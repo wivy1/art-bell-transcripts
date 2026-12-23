@@ -1377,7 +1377,7 @@ You know, obviously, I mean, this sounds like something dragged out of Star Trek
 Well, yeah, I realize that, and I also realize that it's very important to get the word out, and that is the reason that I wrote the book *SafeSpace*. And
 
 [01:37:51] Art Bell:  
-Yeah, fair enough. But also, what word? I mean, what was the meat of the briefing? You were shown what?
+Yeah, fair enough. So what word? I mean, what was the meat of the briefing? You were shown what?
 
 [01:37:59] Robert D. Miles:  
 Okay, first of all, I was told a bit about the Federation, and about the. Remember that this this happened prior to Star Wars.
