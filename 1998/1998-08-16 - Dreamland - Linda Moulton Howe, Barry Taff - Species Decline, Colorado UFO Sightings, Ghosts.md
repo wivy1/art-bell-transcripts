@@ -515,7 +515,7 @@ Those of you who are wanting to call, I anticipate oh at the bottom of the hour 
 To talk with Art Bell on Dreamland from the Kingdom of Nye, from east of the Rockies dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. If you're a first time caller to Dreamland, reach Art at area code 702-727-1222. This is Dreamland with Art Bell.
 
 [01:00:48] Art Bell:  
-It is really an amazing thing that you can interview somebody as I have Dr. Taff. This being the fourth time, because he's such a fascinating person, and in the fourth interview find out so much you didn't know about the man. Absolutely remarkable, nothing short of remarkable. Dr. Taff will be right back. Well, all right. Once again, from Los Angeles, California, here is Dr. Barry Taff. Doctor, welcome back.
+It is really an amazing thing that you can interview somebody as I have Dr. Taff. This being the fourth time, because he's such a fascinating person, and in the fourth interview find out so much you didn't know about the man. Absolutely remarkable, nothing short of remarkable. Dr. Taff, we'll be right back. Well, all right. Once again, from Los Angeles, California, here is Dr. Barry Taff. Doctor, welcome back.
 
 [01:03:40] Barry Taff:  
 Pleasure to be here.
