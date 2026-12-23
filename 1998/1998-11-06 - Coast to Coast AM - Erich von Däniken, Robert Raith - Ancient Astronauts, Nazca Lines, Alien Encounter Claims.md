@@ -408,7 +408,7 @@ Precisely, this is at least what the holy texts in antiquity say, including the 
 What gods? Another question would be, why?
 
 [00:23:17] Erich von Däniken:  
-Why? That's a very good question. That's probably the most intelligent one. In my 63 years of life, I and my friends and my colleagues, in so many discussions, we have asked the same question: why? Until today, we have about 28 possible answers. One of them is the following: Let us assume that somewhere in the universe there was the first intelligent form of life. Now we could start again: how have they evolved? We don't know, but we have to start somewhere.
+Why? That's a very good question. That's probably the most intelligent one. In my 63 years of life, I and my friends and my colleagues, in so many discussions, we have asked the same question: why? Until today, we have about 28 possible answers. One of them is the following: Let us assume that somewhere in the universe there was the first intelligent form of life. Now we could start the game and ask how have they evolved? We don't know, but we have to start somewhere.
 
 [00:23:54] Art Bell:  
 Okay.

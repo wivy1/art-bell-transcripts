@@ -1616,7 +1616,7 @@ One other thing. What's a good power? You know, because I'm looking to get a tel
 Well, I'm not the good guy to ask.
 
 [02:09:24] Art Bell:  
-I mean, I just got my first one. The one I haven't even used yet. I'll tell you what I did get for it.
+I mean, I just got my first one. The one I haven't even used yet. I tell you what I did get for it.
 
 [02:09:30] Caller 18 (Stu):  
 Uh huh.

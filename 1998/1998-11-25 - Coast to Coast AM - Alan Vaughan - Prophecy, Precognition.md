@@ -241,7 +241,7 @@ But you're off now.
 Well, they had me work second shift today instead of third.
 
 [00:29:52] Art Bell:  
-Everything gets weird going. You know, everything sort of grounds on Wednesday, ahead of Thanksgiving. Everything kind of about midday begins to drag to a halt. You know, business drags to a halt. Everybody goes away, and everything sort of stops. But that's why I decided to work through the holiday.
+Everything gets weird going. You know, everything sort of grounds on Wednesday, ahead of Thanksgiving. Everything kind of about midday begins to drag to a halt. You know, business drags to a halt. Everybody goes away, and everything sort of stops. But that's why I decide to work through the holiday.
 
 [00:30:13] Caller 3:  
 Yeah, I wanted to call when you had that guy from the Satanist on.
@@ -808,7 +808,7 @@ Well, intuition is a word that I use a lot, but it includes just about everythin
 Well, that of course brings up the question about the nature of time itself.
 
 [01:00:38] Alan Vaughan:  
-Well, certainly does. You know, I've worked out a new theory. I've just published it, or just a brief description of it in the MUFON UFO Journal.
+Well, certainly does. You know, I've worked out a new theory. I've just published it, or just a brief of it in the MUFON UFO Journal.
 
 [01:00:47] Art Bell:  
 Really,
@@ -856,7 +856,7 @@ As well as our own ten-dimensional universe.
 That's it. And so our understanding of time. One has to open one's mind to begin to grapple with this. But it may be that in another universe, there simply is not linear time, as we understand it. Period.
 
 [01:03:40] Alan Vaughan:  
-Yeah. Well, many people have suggested, many scientists have suggested that our consciousness, as it were, creates time.
+Yeah. Well, many people have suggested, many scientists have suggested consciousness, as it were, creates time.
 
 [01:03:50] Art Bell:  
 All right, and
