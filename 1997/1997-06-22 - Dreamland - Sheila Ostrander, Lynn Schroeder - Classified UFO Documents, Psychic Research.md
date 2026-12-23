@@ -215,7 +215,7 @@ Oh, Brian O'Leary. Oh yes, of course.
 Yes.
 
 [00:18:41] Lynn Schroeder:  
-Well, an interesting thing about Mitchell, though, he is-he was at a meeting, which probably you know about, that went on in April, I think, with Dr. Greer from the one of the UFO groups, and they briefed a lot of people in Washington, in the Pentagon, congressional offices, etc.
+Well, an interesting thing about Mitchell, though, he is-he was at a meeting, which you probably know about, that went on in April, I think, with Dr. Greer from the one of the UFO groups, and they briefed a lot of people in Washington, in the Pentagon, congressional offices, etc.
 
 [00:18:56] Art Bell:  
 Correct.
