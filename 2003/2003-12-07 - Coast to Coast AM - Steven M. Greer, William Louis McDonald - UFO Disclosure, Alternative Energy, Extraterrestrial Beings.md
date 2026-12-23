@@ -1232,7 +1232,10 @@ Well, you've raised a good point. I mean, we really don't understand our own int
 It's my opinion that once our artificially intelligent machines are themselves functional and in use in society, we will discover that they languish or are degraded in ways, if they are not merged with a biological mind, that the biological mind provides a metaphysical something that, without whether you're human or whether you're machine, you're degraded, you're unfinished, you're unable to function.
 
 [02:16:49] Art Bell:  
-Makes us a valuable commodity. Wildcard line, you're on the air with Bill McDonald. Hello. Hello. Yes, hello.
+Makes us a valuable commodity. Wildcard line, you're on the air with Bill McDonald. Hello.
+
+[02:16:56] Caller 2 (Bob):  
+Hello. Yes, hello.
 
 [02:16:58] Caller 2 (Bob):  
 Yeah, are you talking to me?
@@ -1646,10 +1649,10 @@ That's a fascinating answer. I really appreciate it. It's actually reassuring.
 Well, that is the conclusion of my Oasis Earth book, which you know you can find at `alienufoart.com`.
 
 [02:46:40] Art Bell:  
-Okay, international line. You're on the air with Bill McDonald. Hello.
+Okay, international line. You're on the air with Bill McDonald.
 
 [02:46:44] Caller 9:  
-Yes, hello.
+Hello. Yes, hello.
 
 [02:46:45] Art Bell:  
 Hi. Don't have a lot of time here, sir. So hit us with something.
