@@ -493,7 +493,7 @@ No,
 I was going to say, don't get anywhere near me.
 
 [00:38:46] Caller 5 (Roger):  
-Yeah, I'm telling you. But as I'm telling my friends about this, my wife, my wife has a couple paper out she does in the morning. Okay, that she took over for the kids. That now they they got uninterested, and so she took him over. And I'm talking to my friends about this this thing that's happened, and I'm like, " Yeah, what do you think the odds are of that?" Blah blah. And my wife says, " You got to be kidding me!" And I was like, " No, why?" She goes, " It happens to me in the temple and the paper out all the time in town. The regular street lights in our small town of Chillicothe, population six thousand. Perhaps
+Yeah, I'm telling you. But as I'm telling my friends about this, my wife, my wife has a couple paper out she does in the morning. Okay, that she took over for the kids. That now they they got uninterested, and so she took them over. And I'm talking to my friends about this this thing that's happened, and I'm like, " Yeah, what do you think the odds are of that?" Blah blah. And my wife says, " You got to be kidding me!" And I was like, " No, why?" She goes, " It happens to me in the temple and the paper out all the time in town. The regular street lights in our small town of Chillicothe, population six thousand. Perhaps
 
 [00:39:26] Art Bell:  
 It's in the blood.
@@ -632,7 +632,7 @@ Are you near a light or something?
 Yeah, let me try this.
 
 [00:52:08] Art Bell:  
-Got a little, kind of got hum on it.
+It's got a little kind of hum on it.
 
 [00:52:10] Walter Semkiw:  
 Yeah, I don't think I can get rid of it.
@@ -885,10 +885,10 @@ Are we like marionettes?
 [01:18:28] Walter Semkiw:  
 No, but see the the whole beauty of it is we still have free will, and that's that kind of goes back to what I was saying about the whole point of earth life is it's the proof of the pudding. We have free will to act out, and and by doing so, we really see who we are.
 
-It's kind of a simple example. I mean, everybody knows the Ten Commandments, and if everybody followed the Ten Commandments, it would be a pretty nice world. But but many people
+It's kind of a simple example. I mean, everybody knows the Ten Commandments, and if everybody followed the Ten Commandments, it would be a pretty nice world. But but many people don't.
 
 [01:18:55] Art Bell:  
-Don't. I'm laughing because one night I did a survey of my audience. I don't think it's ever been done on radio before, and I asked people to call in and say, "Tell me how many of the Ten Commandments they have broken." And some people went away and reviewed the Ten Commandments, not recalling them all. But the average at the end of the day, and I had a few tens, by the way, but the average was about six at the end of the day.
+I'm laughing because one night I did a survey of my audience. I don't think it's ever been done on radio before, and I asked people to call in and say, "Tell me how many of the Ten Commandments they have broken." And some people went away and reviewed the Ten Commandments, not recalling them all. But the average at the end of the day, and I had a few tens, by the way, but the average was about six at the end of the day.
 
 [01:19:21] Walter Semkiw:  
 No, well, it's basically Earth life. We demonstrate who we are through our free will and actions, but we we still have a predetermined itinerary or life path that takes us into the karmic scenarios that we need to go into. But but once we're there, we still have free will on how we behave, and we can make the same mistakes or we can learn,
@@ -915,7 +915,7 @@ Yeah, oh well, no, it's a group of fifty that that I have, and I have portraits 
 Right.
 
 [01:22:20] Walter Semkiw:  
-They had two kids. The kids look the same. Well, then they got divorced, and the wife remarried, and she's extremely happy in her new marriage, much to the chagrin of my friend, who's the military guy.
+They had two kids. The kids looked the same. Well, then they got divorced, and the wife remarried, and she's extremely happy in her new marriage, much to the chagrin of my friend, who's the military guy.
 
 [01:22:34] Art Bell:  
 Right.
@@ -1250,7 +1250,7 @@ So, in other words, Doctor, the Pope actually boycotted the decision-making sess
 Right, and it even gets worse. It also, in the Catholic Encyclopedia, it states that the conflict between the Emperor and the Pope was so bad that the Pope suffered many civil indignities at the hands of the Emperor and almost lost his life.
 
 [01:51:43] Art Bell:  
-I'm going to tell you why I think that happened, and let's see if you agree with me or not. I think that that was basically stripped from the main body of Christianity because of control. In other words, in other words, if people actually thought they had another shot at things, and that it wasn't lights out or heaven or hell or whatever it is that we suggest in modern Christianity will occur when one passes away, then then how does a church control you without the fear of God? A very frequently used phrase. There is no real control. The only control is if you have fear for what will become of you in your one after your one lifetime?
+I'm going to tell you why I think that happened, and let's see if you agree with me or not. I think that that was basically stripped from the main body of Christianity because of control. In other words, in other words, if people actually thought they had another shot at things, and that it wasn't lights out or heaven or hell or whatever it is that we suggest in modern Christianity will occur when one passes away, then then how does a church control you without the fear of God? A very frequently used phrase. There is no real control. The only control is if you have fear for what will become of you after your one lifetime?
 
 [01:52:35] Walter Semkiw:  
 Well, I think you get an A for your analysis, and basically the what's even more convincing about that argument is the fact that it's not only been taken out of Christianity, but it's been taken out of other religions too. Reincarnation is in the Quran, and it's also in the historically Jews believed in reincarnation. All the these kind of powerhouse religions took it out for the very reason you're saying power. Yeah, because if if you accept reincarnation and karma, where every person is responsible for their actions, and they have to come back and and live through the karma that they generated.
@@ -1609,7 +1609,7 @@ First of all, I am an avid listener of you. I've been listening to you for over 
 Thank you.
 
 [02:18:43] Caller 7 (Daryl):  
-And but this is the first time I've called in. I'm at home right now, so I've had the chance, and I've been listening to you tonight. And I have a question for the doctor. Of course, the good book, and I'm not going to quote it, but Elijah was taken up in a whirlwind, and in Malachi, the book of Malachi, it says, "In the last days, before the great day of shaking, that he will send him to us again for the great day of reckoning." And I somehow seem to believe these days are coming upon us. So that would be a reincarnation, would it not?
+And but this is the first time I've called in. I'm at home right now, so I've had the chance, and I've been listening to you tonight. And I have a question for the doctor. Of course, the good book, and I'm not going to quote it, but Elijah was taken up in a whirlwind, and in Malachi, the book of Malachi, it says, "In the last days, before the great day of shaking, that he will send him to us again before the great day of reckoning." And I somehow seem to believe these days are coming upon us. So that would be a reincarnation, would it not?
 
 [02:19:20] Art Bell:  
 Well, if you if you if you've been listening to the good doctor throughout the night and you follow reincarnation, reckoning is more or less an ongoing process, okay, as opposed to a single, sudden, event. What do you have to say about that, doctor? In other words, isn't isn't reincarnation sort of an ongoing,
