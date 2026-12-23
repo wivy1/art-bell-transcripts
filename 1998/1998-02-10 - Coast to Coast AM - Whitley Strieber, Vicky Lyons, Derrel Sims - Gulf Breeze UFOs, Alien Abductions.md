@@ -1,11 +1,11 @@
 **Program:** Coast to Coast AM  
 **Date:** 1998-02-10  
 **Host:** Art Bell  
-**Guests:** Whitley Strieber, Vicky Lyons, Derrel Sims  
+**Guests:** Whitley Strieber, Vicki Lyons, Derrel Sims  
 **Topics:** Gulf Breeze UFOs, Alien Abductions  
 
 [00:00:24] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening or good morning, as the case may be, across this great land. From the Tahitian and Hawaiian island chains in the west, eastward to the Caribbean and the U.S. Virgin Islands. Good morning in St. Thomas. South into South America, north all the way to the pole, and worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. And it is great to be here this night. We have a lot to do, folks. We're going to start the hour off with Whitley Strieber and Vicky Lyons. And we've got a photograph on the internet for you that you can go look at right now. We are going to be replacing it with a higher quality photograph shortly. It is of the Gulf Breeze area, and it is of a UFO. No question about it. And we're going to get the story that goes with that photograph shortly. But make your way on up to my website right away if you are computer handy. It is `www.artbell.com`. In the next hour, we're going to talk with Derrel Sims. We heard from Derrel with Dr. Leir. Derrel didn't get to say a lot during the course of that first interview, and Derrel has been prominent in ufology, the hard, fact-gathering part of ufology, for a long time. And there are his detractors who suggest that he is not what he says he is, and we are going to disprove that tonight. If you go up and you look at Derrel Sims' name on the website, you will find just next to it that you can click on a letter from. Let's see. The is it the Department of Defense? I think it is Department of the Army, actually, Office of the Adjutant General, showing the moment when his top secret clearance, which he absolutely had, was converted, replaced, cancelled, and replaced with a secret clearance. And that letter is on the website right now. I suggest you take a look just in case you're curious. He also included a copy of his DD-214. We're not going to post that. So for Derrel Sims' critics, a moment of hard reality, which he enjoys serving up. Just one, a couple of quick notes. One, a major announcement of national significance that's going to blow your mind is going to be made Wednesday five o'clock on our brand new affiliate Las Vegas Hot Talk one and five one. It'll be the Jim and Julie show, and this is for a very very real reason. This announcement, so I would say stay tuned tomorrow at five, and tomorrow night we'll tell you what it's all about. Well, all right, now to San Antonio, Texas, the best-selling, million-selling bestseller author. We'll get it out, Whitley Strieber, Communion, so much more. Whitley, welcome to the program.
+From the high desert and the great American Southwest, I bid you all good evening or good morning, as the case may be, across this great land. From the Tahitian and Hawaiian island chains in the west, eastward to the Caribbean and the U.S. Virgin Islands. Good morning in St. Thomas. South into South America, north all the way to the pole, and worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. And it is great to be here this night. We have a lot to do, folks. We're going to start the hour off with Whitley Strieber and Vicki Lyons. And we've got a photograph on the internet for you that you can go look at right now. We are going to be replacing it with a higher quality photograph shortly. It is of the Gulf Breeze area, and it is of a UFO. No question about it. And we're going to get the story that goes with that photograph shortly. But make your way on up to my website right away if you are computer handy. It is `www.artbell.com`. In the next hour, we're going to talk with Derrel Sims. We heard from Derrel with Dr. Leir. Derrel didn't get to say a lot during the course of that first interview, and Derrel has been prominent in ufology, the hard, fact-gathering part of ufology, for a long time. And there are his detractors who suggest that he is not what he says he is, and we are going to disprove that tonight. If you go up and you look at Derrel Sims' name on the website, you will find just next to it that you can click on a letter from. Let's see. The is it the Department of Defense? I think it is Department of the Army, actually, Office of the Adjutant General, showing the moment when his top secret clearance, which he absolutely had, was converted, replaced, cancelled, and replaced with a secret clearance. And that letter is on the website right now. I suggest you take a look just in case you're curious. He also included a copy of his DD-214. We're not going to post that. So for Derrel Sims' critics, a moment of hard reality, which he enjoys serving up. Just one, a couple of quick notes. One, a major announcement of national significance that's going to blow your mind is going to be made Wednesday five o'clock on our brand new affiliate Las Vegas Hot Talk one and five one. It'll be the Jim and Julie show, and this is for a very very real reason. This announcement, so I would say stay tuned tomorrow at five, and tomorrow night we'll tell you what it's all about. Well, all right, now to San Antonio, Texas, the best-selling, million-selling bestseller author. We'll get it out, Whitley Strieber, Communion, so much more. Whitley, welcome to the program.
 
 [00:03:48] Whitley Strieber:  
 Glad to be back, Art.
@@ -152,7 +152,7 @@ We're out on the beach again, about seven thirty. We see it again. Same area, tw
 And
 
 [00:13:07] Whitley Strieber:  
-Vicky Lyons can tell us about whether or not they succeeded in triangulating this and getting its altitude and so on and so forth.
+Vicki Lyons can tell us about whether or not they succeeded in triangulating this and getting its altitude and so on and so forth.
 
 [00:13:13] Art Bell:  
 All right. Do you want me to bring her on?
@@ -161,40 +161,40 @@ All right. Do you want me to bring her on?
 Yeah, let's bring her on now and go on with the story.
 
 [00:13:17] Art Bell:  
-Vicky, hello there. Vicky. Oh, wait a minute. Let me push the button here. Got to do that. Vicky, hello.
+Vicki, hello there. Vicki. Oh, wait a minute. Let me push the button here. Got to do that. Vicki, hello.
 
-[00:13:24] Vicky Lyons:  
+[00:13:24] Vicki Lyons:  
 Hi.
 
 [00:13:24] Art Bell:  
-Hi. Oh, where are you, Vicky?
+Hi. Oh, where are you, Vicki?
 
-[00:13:26] Vicky Lyons:  
+[00:13:26] Vicki Lyons:  
 I'm in Pensacola, Florida, just three miles from Gulf Breeze.
 
 [00:13:29] Art Bell:  
 Three miles from Gulf Breeze. All right, Whitley, be my guest.
 
 [00:13:33] Whitley Strieber:  
-Okay, Vicky, let's talk about the second night.
+Okay, Vicki, let's talk about the second night.
 
-[00:13:36] Vicky Lyons:  
+[00:13:36] Vicki Lyons:  
 Okay.
 
 [00:13:37] Whitley Strieber:  
 You and the Project Awareness people, and myself and my wife, were back out on the beach. What happened?
 
-[00:13:42] Vicky Lyons:  
+[00:13:42] Vicki Lyons:  
 Right. One of the most interesting aspects of the whole thing was the fact that we went to a darker part of the beach so that we could see better, and we just barely got our chairs out on this boardwalk, and this object appeared immediately after we all gathered, and now we have two other witnesses that have come forward, having seen it in the western part of Pensacola. We have another set of witnesses that that was viewing the object the very same time that we were in northeast Pensacola, so we had a perfect triangle because we were at the beach from the south. So we had viewings from the south, the north, and the west-a perfect triangle.
 
 [00:14:25] Art Bell:  
 You had to triangulate it, actually.
 
-[00:14:27] Vicky Lyons:  
+[00:14:27] Vicki Lyons:  
 We are working on that right now. We think that our particular sighting was at the beach was probably we probably were at the longest distance away from the object. The other people seemed to be only maybe a mile or two away from the object, whereas we were the furthest away at about ten miles. And again, you have to understand too, Art, that this object that Whitley is talking about is not just an object that has suddenly appeared. This object has been around Gulf Breeze for years, and it has done some amazing things. Sometimes there are four or five of these. Sometimes other lights come out of these objects, and we've had two witness reports where there have been black discs above these red lights.
 
 [00:15:16] Whitley Strieber:  
-They have video which they have showed me of these amazing sort of flickering lighted things coming down out of the bottom of this. And I was, I must say that that later that night on about nine thirty or ten, I was being my wife and I were being taken back to the hotel by some of Vicky's friends, and the driver saw two white squares in the sky. I saw them, but only just so briefly. I could just see a sort of white blur. A moment later, something hit the top of the car hard.
+They have video which they have showed me of these amazing sort of flickering lighted things coming down out of the bottom of this. And I was, I must say that that later that night on about nine thirty or ten, I was being my wife and I were being taken back to the hotel by some of Vicki's friends, and the driver saw two white squares in the sky. I saw them, but only just so briefly. I could just see a sort of white blur. A moment later, something hit the top of the car hard.
 
 [00:15:54] Art Bell:  
 What?
@@ -202,13 +202,13 @@ What?
 [00:15:55] Whitley Strieber:  
 Wham! We stopped the car. We found nothing. There was no mark on the car, but I mean, it was really a loud noise. And I thought to myself about these things that have they've seen dropping down out of these UFOs. I wondered if we were hit by one.
 
-[00:16:13] Vicky Lyons:  
+[00:16:13] Vicki Lyons:  
 These objects can hover. They've hovered in the past too, and sometimes one of the most remarkable things that ever happened involving these lights, Art, was in March of 1992. We had a group of more than 30 witnesses out on the beach, and we wanted to do an experiment, so we shined some very bright lights up there at four or five of these objects, and they blinked back. And that was a point when I know I had the feeling like you have been talking about you and Whitley earlier, where you feel almost a change come over you. I knew there was something very unusual going on. But we've had multiples of these, and they move against the wind. They never make a sound. They're just extraordinary objects. And at times we've been lucky enough to see these objects in a ring, so that we think we're looking at an actual object with a ring of lights around it.
 
 [00:17:06] Art Bell:  
 Do either one of you have any idea why Gulf Breeze again and again and again?
 
-[00:17:13] Vicky Lyons:  
+[00:17:13] Vicki Lyons:  
 Well,
 
 [00:17:13] Whitley Strieber:  
@@ -221,13 +221,13 @@ All right,
 And I think that's what this is all about.
 
 [00:17:47] Art Bell:  
-All right, Whitley, Vicky, hold on a moment. We'll be right back to you. Once you've had your own experience, then you go from being objective to becoming an advocate because you've seen, you've been there, you know. I'm Art Bell. This is Coast to Coast AM.
+All right, Whitley, Vicki, hold on a moment. We'll be right back to you. Once you've had your own experience, then you go from being objective to becoming an advocate because you've seen, you've been there, you know. I'm Art Bell. This is Coast to Coast AM.
 
 [00:18:45] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Now, here's Art.
 
 [00:18:54] Art Bell:  
-Once again, here I am. Are we being visited? Can you believe your own eyes? I have Whitley Strieber and Vicky Lyons with me this evening in the first hour, and they've got a photograph on the website you have got to see. It was taken at Gulf Breeze. It is a daylight photograph. It is a quickly grabbed image, and we'll get an improvement from a video camera. And I don't know. You tell me. Your eyes, their photograph, their story. What do you think? All right. Once again, best-selling author Whitley Strieber, communion, so much more, and Vicky Lyons. And for the two of you, I am long past the " are they here" kind of question anymore regarding sightings. I mean, I just I that that threshold was passed a long time ago. Now we're getting more and more hard, photographic evidence of these, whatever they are. And so you've got to kind of wonder. And I guess I would ask you both, what for the ufology community and for the world in general is going to be the next step?
+Once again, here I am. Are we being visited? Can you believe your own eyes? I have Whitley Strieber and Vicki Lyons with me this evening in the first hour, and they've got a photograph on the website you have got to see. It was taken at Gulf Breeze. It is a daylight photograph. It is a quickly grabbed image, and we'll get an improvement from a video camera. And I don't know. You tell me. Your eyes, their photograph, their story. What do you think? All right. Once again, best-selling author Whitley Strieber, communion, so much more, and Vicki Lyons. And for the two of you, I am long past the " are they here" kind of question anymore regarding sightings. I mean, I just I that that threshold was passed a long time ago. Now we're getting more and more hard, photographic evidence of these, whatever they are. And so you've got to kind of wonder. And I guess I would ask you both, what for the ufology community and for the world in general is going to be the next step?
 
 [00:20:15] Whitley Strieber:  
 Well, personally, what I'm going to do, I think that there is a response of some kind to these to publicity taking place right now. In other words,
@@ -263,15 +263,15 @@ All right, let me hit you both with a question.
 All right.
 
 [00:22:30] Art Bell:  
-Generally, most of the people who have told us stories about these craft suggest that the manner of communication with them has always been telepathic, or possibly light signaling, as Vicky has talked about. And what do you think of the advisability of getting my audience together? I've done this on more than one occasion. Did it just before the Big Phoenix incident, and actually trying to have some sort of mass communication with the visitors, requesting them to show themselves.
+Generally, most of the people who have told us stories about these craft suggest that the manner of communication with them has always been telepathic, or possibly light signaling, as Vicki has talked about. And what do you think of the advisability of getting my audience together? I've done this on more than one occasion. Did it just before the Big Phoenix incident, and actually trying to have some sort of mass communication with the visitors, requesting them to show themselves.
 
-[00:23:09] Vicky Lyons:  
+[00:23:09] Vicki Lyons:  
 Art, that is exactly what we have done in Gulf Breeze several times, and it works. We decided to try that just by being very serious.
 
 [00:23:20] Art Bell:  
 Oh yes.
 
-[00:23:21] Vicky Lyons:  
+[00:23:21] Vicki Lyons:  
 By groups of us sitting and just being quiet and thinking about the fact that we felt no fear and we were ready to face whatever and that we were very interested in finding out exactly what has been happening. And that is when those groups appeared. That is when we flash the lights and they flash back. It started that way. And every time we've tried that, and I must say we haven't lately, but now we're starting again. We have had some very interesting results, and I think that is very important. And I think that is one of the next steps we have got to show that we are fearless and we are ready.
 
 [00:23:58] Art Bell:  
@@ -283,25 +283,25 @@ Well, I think we're going to do that in Gulf Breeze in March. That's one of the 
 [00:24:24] Art Bell:  
 What are you going to do? What's going to you're going to have the film?
 
-[00:24:28] Vicky Lyons:  
+[00:24:28] Vicki Lyons:  
 We have, Art. We have a big. We have one of the largest Gulf Breeze conferences, UFO conferences in the country. This is our sixth annual conference, and it will be held right in Gulf Breeze on the beach, March 20th. Whitley's been a speaker for us many times, and the only reason he isn't this time is because it was going to involve a scheduling problem with his writing a new book.
 
 [00:24:51] Whitley Strieber:  
 Let's be frank about it. I said I was too tired.
 
-[00:24:55] Vicky Lyons:  
+[00:24:55] Vicki Lyons:  
 But this is going to. We've decided that we are going to expand our sky watches. We normally have a sky watch, and the last four out of five conferences we have had sightings. So this time we have expanded, and we're going to have a sky watch every night, and we're going to do exactly what you are talking about. We're going to get our conference attendees out on the beach, volunteers, and we're going to very, very seriously sky watch and be ready for whatever happens.
 
 [00:25:23] Art Bell:  
 Well, I have the ability to gather millions of people at any single moment, and have a very serious mass communication. The last time I tried it, we had Phoenix. Actually, the last time I tried it, we had Las Vegas, and the time prior to that, we had the Phoenix appearances. And it just makes sense to me that if they communicate telepathically, a mass telepathic communication from Earth is likely to produce results.
 
-[00:25:53] Vicky Lyons:  
+[00:25:53] Vicki Lyons:  
 Well, that's exactly what we're going to be doing at the Gulf Breeze conference this year. We're going to make a big effort to do that on with on a mass level.
 
 [00:26:03] Art Bell:  
 I kind of wonder what would happen if eventually we did that and something landed and we had real first contact.
 
-[00:26:11] Vicky Lyons:  
+[00:26:11] Vicki Lyons:  
 I think it would be thrilling.
 
 [00:26:13] Whitley Strieber:  
@@ -310,7 +310,7 @@ I hope it would.
 [00:26:14] Art Bell:  
 Well, it might be. Now, if you listen to Whitley's description of the behavior of some of the visitors, you might be careful what you wish for.
 
-[00:26:23] Vicky Lyons:  
+[00:26:23] Vicki Lyons:  
 Yes, absolutely.
 
 [00:26:24] Whitley Strieber:  
@@ -328,58 +328,58 @@ Right. I think they just got their Snappy today and learned how to use it.
 [00:27:37] Whitley Strieber:  
 That's right. Well, they had it on. They had the video on pause when they did the Snappy. I see. It isn't Snappy's fault. I use Snappy all the time, right along with our top level professional equipment, which is indeed it is. Yes, it's part of our system. So I just want to say that.
 
-[00:27:55] Vicky Lyons:  
+[00:27:55] Vicki Lyons:  
 I can give you the circumstances of this sighting.
 
 [00:27:58] Art Bell:  
 All right.
 
-[00:27:59] Vicky Lyons:  
+[00:27:59] Vicki Lyons:  
 Yes. Basically we've had three UFO sightings in the daytime, and I wanted to qualify one point. These sightings were actually 30 to 40 miles west northwest of Gulf Breeze in Pensacola Beach, but still very much in the area.
 
 [00:28:16] Art Bell:  
 Right.
 
-[00:28:17] Vicky Lyons:  
+[00:28:17] Vicki Lyons:  
 But it started on the last Wednesday when I was driving to my partner's house to do some project awareness business, and I was not supposed to leave my house until 4:15, and I don't know why I changed my plans. Circumstances were very unusual, but I suddenly decided I just had to leave earlier. So I left my house at three thirty, and I was driving down I-10 heading west. And the sky was completely clear and brilliantly blue, not a cloud anywhere. And all of a sudden, I noticed through my windshield to the southwest a perfectly round silver ball. It was so silver that it looked like a sterling silver marble hanging in the sky.
 
 [00:28:55] Art Bell:  
 And
 
-[00:28:56] Vicky Lyons:  
+[00:28:56] Vicki Lyons:  
 I estimated it to be about a mile away, and it was just spectacular. It was just hanging there, and I didn't think it was moving. But it's hard to say when you're driving seventy miles an hour down an interstate. But it was so clear, the day was just brilliantly blue, not a cloud anywhere. And the amazing thing was, I was pondering pulling over and trying to get off the interstate, and just as I was looking at it and pondering leaving the interstate, this object crossed over my path so fast that the speed was absolutely indescribable. My eyes could not follow it; it was just too fast for human eyes.
 
 [00:29:31] Art Bell:  
 Well, who got the video?
 
-[00:29:33] Vicky Lyons:  
+[00:29:33] Vicki Lyons:  
 Okay, that's what I'm telling you. All right, this was on Wednesday. Okay, now on Saturday morning, a couple named Christy and Scott Edwards from Robertsdale, Alabama. That's about 40 miles west northwest of Gulf Breeze.
 
 [00:29:48] Art Bell:  
 Right.
 
-[00:29:49] Vicky Lyons:  
+[00:29:49] Vicki Lyons:  
 They have been. They are the ones that are responsible for this video that is showing on your website. That it was shown last night on Fox 10 News. Now we took this right off of the news station, we have not had an opportunity to talk with them. People are working on this, but the circumstances surrounding the video are that Christy Edwards stated that the object was very bright and very large, and not like anything else she had ever seen. It was a daylight sighting. She had two sightings Saturday morning, and again yesterday morning. And she turned this in to the Fox 10 News, and they put it on the news last night. Now we did try to contact Shannon Garrett, who is the Fox News reporter handling that story. I tried to talk to her today, and she was out sick, so I'm supposed to get to talk with her tomorrow.
 
 [00:30:40] Art Bell:  
 Okay,
 
-[00:30:40] Vicky Lyons:  
+[00:30:40] Vicki Lyons:  
 But Project Awareness staffers are pursuing this investigation, and we also have a website, and we're putting all this on there, all the updates. It's `ProjectAwareness.com`, and we'll have all this on there. But that is the video that you are actually seeing tonight. But I wanted to preface that with a description of my sighting because that is what I saw. And unfortunately, I didn't have a video camera in my car. But I was thrilled when I saw this on the news. You know, I just started jumping up and down. That's it.
 
 [00:31:11] Art Bell:  
 Of course, there's what I saw.
 
-[00:31:14] Vicky Lyons:  
+[00:31:14] Vicki Lyons:  
 Right. It was wonderful. So there have been three of these daylight sightings, and now even as of this afternoon, we've had several calls of more sightings. So I really think that what is happening right now is that Gulf Breeze is right in the middle of another major flap. They're coming in faster than we can investigate them.
 
 [00:31:33] Art Bell:  
 Wow, Whitley, you're going back to Gulf Breeze when?
 
 [00:31:38] Whitley Strieber:  
-Well, they have- Vicky, what are the dates of your conference?
+Well, they have- Vicki, what are the dates of your conference?
 
-[00:31:42] Vicky Lyons:  
+[00:31:42] Vicki Lyons:  
 The conference is March 20th through the 22nd. It's right on Pensacola Beach,
 
 [00:31:46] Whitley Strieber:  
@@ -391,7 +391,7 @@ Yes, all right.
 [00:31:49] Whitley Strieber:  
 Well, Budd Hopkins and Dave Jacobs will be there.
 
-[00:31:52] Vicky Lyons:  
+[00:31:52] Vicki Lyons:  
 Linda Howe, Linda Moulton Howe is one of our major speakers, and Jaime Maussan. We have a whole group of real fine speakers.
 
 [00:32:01] Art Bell:  
@@ -461,31 +461,31 @@ I'm not sure which answer is proper.
 If you look at the hidden history of the development of propulsion devices, and you stop and think that we're still flying around in jets, maybe we are dangerous, and maybe we're being held back in some way.
 
 [00:37:18] Art Bell:  
-Maybe, Vicky.
+Maybe, Vicki.
 
 [00:37:20] Whitley Strieber:  
 Rather be dangerous and helpless.
 
 [00:37:22] Art Bell:  
-Yeah, Vicky, I really appreciate the eyewitness testimony, and I certainly appreciate the photograph. You have no idea. Any hard evidence just adds to the whole pile and gets us a little bit closer.
+Yeah, Vicki, I really appreciate the eyewitness testimony, and I certainly appreciate the photograph. You have no idea. Any hard evidence just adds to the whole pile and gets us a little bit closer.
 
-[00:37:36] Vicky Lyons:  
+[00:37:36] Vicki Lyons:  
 Well, we'll continue to send it to you. We're trying to learn to use our new product that we bought today. And we would love to have your listeners try to join us. You know, in our attempts to make contact at the Gulf Breeze conference, we're going to be doing it every night there.
 
 [00:37:53] Art Bell:  
-All right. Well, there are many who will make their way down. We've got a scoot. We're at the end of the hour. Vicky Lyons, thank you. Whitley Strieber, you owe me a whole program.
+All right. Well, there are many who will make their way down. We've got a scoot. We're at the end of the hour. Vicki Lyons, thank you. Whitley Strieber, you owe me a whole program.
 
 [00:38:02] Whitley Strieber:  
 I'm coming back, Art.
 
 [00:38:03] Art Bell:  
-All right. Wait for it. All right. Thank you. Thank you both, and good night. There you have it. You want to see the photograph in question? It's on the website right now at `www.artbell.com`. That's the high desert that will answer. This is Coast to Coast AM.
+All right. Wait for it. All right. Thank you. Thank you both, and good night. There you have it. You want to see the photograph in question? It's on the website right now at `www.artbell.com`. That's `www.artbell.com`. From the high desert that will answer. This is Coast to Coast AM.
 
 [00:39:12] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [00:39:18] Art Bell:  
-Good morning across this great land. It is so nice to be here. I'm Art Bell. In the first hour, you heard from bestselling author Whitley Strieber, author of Communion and so much more, and Vicky Lyons in Pensacola, and they together deposited into our website Bank of Evidence a photograph of an object over the Pensacola area, a disc seen in broad daylight. It is a snappy, very quick and dirty snappy photograph taken from video. But there it is, folks. More hard evidence, along with the photographs from Mexico that are out there that you've got to see. Very, very serious evidence of visitation here on Earth. Coming up in a moment is Derrel Sims, and Derrel Sims is a man who has very serious evidence himself. Let's take a quick look at what's going on around the world in the Olympics. It might be worth noting that Canada has won a gold medal, but its recipient Ross Rebagliati of Canada apparently tested positive for marijuana after his win in the men's giant slalom Monday, and they have taken his gold medal away for testing positive for marijuana. And that you've got to sit down and think about that one a little bit. Testing positive for marijuana would not, in my opinion, give anybody an athletic edge of any kind. In fact, according to the critics, it would do just the opposite. So I wonder about his gold medal getting yanked for that. The first American medal has been won at Nagano. Jonny Moseley bumped and jumped his way to gold in the men's moguls, and that is pretty much the news from Nagano. I love the ice skating. I watch every mo. And by the way, a Chinese couple used the theme song from Dreamland to skate by. Boy, was I shocked. Iraq has the anti-aircraft missiles and other weapons to hit back against an American-led strike. The commander of the U.S. aircraft carrier said Tuesday the U.S. George Washington, one of two U.S. aircraft carriers now in the Persian Gulf, getting ready to launch warplanes if Washington should decide to use force. Now, the list of nations saying no to the U.S. is growing by the moment. The latest embarrassment: Qatar, even Qatar, saying no. Saudi Arabia saying no. Everybody is saying no, and it looks like if we go, we're going alone. Madeleine Albright and the administration are trying to spin this one as best they can, showing that we have some support, but I don't know where it is. El Nino's latest incarnation was modest by last week's standards. Did little damage in California, but there is more on the way. A moderately heavy storm followed, I guess, then by another very heavy storm. Two notes to drop on you at the beginning of the show here. I'm sorry, this is coming every day. There are tonight on CBC Radio News, that's the Canadian network, called As It Happens. We heard a segment about harp seals in Newfoundland that are leaving the sea in large numbers and heading off into the forests. Old timers say they have never seen or heard of anything like it? No one knows why these animals are leaving the ocean habitat. And then this: Beijing, China, Reuters. A warming in water temperatures, as a result of El Nino, is suspected. Underline suspected as a possible cause of rare whale beachings. Now in southern China, fishermen found nine small whales that had run aground on a beach in the South China Sea island province of Hainan last week. Of the nine whales found near the coastal town of Lending on February 2nd, three died, and the others were pulled back to sea by fishermen and authorities. And this is an area where whales just don't beach themselves. So what's going on? You tell me. In a moment, a guy who concentrates on the hard evidence, Derrel Sims. All right, now comes Derrel Sims. He has investigated the UFO phenomena for 34 years. Now listen to this. He knew about implants years prior to the surgeries. Derrel is a board-certified hypnotic anesthesiologist. That simply means he's the guy who will put you under if you need surgery, by only using hypnosis. He is a master hypnotherapist. That means he teaches and certifies people in hypnotherapy, and his specialized training techniques for investigators. He holds certificates in medical hypnotherapy and specialty areas of hypnotherapy. He is a master level at NLP or neuro-linguistic programming. That's something the vice president and Tony Robbins are interested in. As a UFO investigator, Derrel has had the distinction of speaking to 250 surgeons and doctors in an AMA sponsored program of continuing education concerning the topic medical complications of alleged human alien contact. Derrel is the discoverer of the fluorescence occasionally found on abductees. This and other discoveries led a number of doctors and scientists to you. Most of them on a private basis. Derrel brings to the table with him three years as a senior military police officer, a Korean national police officer, as well as under the Status of Forces Agreement. While he was in Korea for a year, he was a volunteer for our country in the U.S. Army. During Vietnam, he was taken out of the U.S. Army and quietly placed in the CIA for a two-year tour, Derrel worked as a part of the military contingent bodyguard to Vice President Agnew when he came to Korea in the three flying bodelos helicopters, as Derrel called them. He was an escort and guard to Mr. Richard Helms, then Director of CIA. Of course, Derrel had a top-secret clearance, and now that has been administratively removed to secret. And by the way, for those of you who do not believe that, and Derrel has his detractors, we have posted the letter from the Department of the Army, the actual letter we scanned it and put it up on the website. If you scroll down to Derrel's name and click on it, you will see it. His outstanding credentials have been verified to me prior to the interview. I've got his DD-214. As a matter of fact, he's been on the program before. He was here, as a matter of fact, last week with Dr. Roger Leir. We didn't get to hear from him a lot then. We will tonight, ladies and gentlemen. Here is Derrel Sims. Derrel, welcome to the program.
+Good morning across this great land. It is so nice to be here. I'm Art Bell. In the first hour, you heard from bestselling author Whitley Strieber, author of Communion and so much more, and Vicki Lyons in Pensacola, and they together deposited into our website Bank of Evidence a photograph of an object over the Pensacola area, a disc seen in broad daylight. It is a snappy, very quick and dirty snappy photograph taken from video. But there it is, folks. More hard evidence, along with the photographs from Mexico that are out there that you've got to see. Very, very serious evidence of visitation here on Earth. Coming up in a moment is Derrel Sims, and Derrel Sims is a man who has very serious evidence himself. Let's take a quick look at what's going on around the world in the Olympics. It might be worth noting that Canada has won a gold medal, but its recipient Ross Rebagliati of Canada apparently tested positive for marijuana after his win in the men's giant slalom Monday, and they have taken his gold medal away for testing positive for marijuana. And that you've got to sit down and think about that one a little bit. Testing positive for marijuana would not, in my opinion, give anybody an athletic edge of any kind. In fact, according to the critics, it would do just the opposite. So I wonder about his gold medal getting yanked for that. The first American medal has been won at Nagano. Jonny Moseley bumped and jumped his way to gold in the men's moguls, and that is pretty much the news from Nagano. I love the ice skating. I watch every mo. And by the way, a Chinese couple used the theme song from Dreamland to skate by. Boy, was I shocked. Iraq has the anti-aircraft missiles and other weapons to hit back against an American-led strike. The commander of the U.S. aircraft carrier said Tuesday the U.S. George Washington, one of two U.S. aircraft carriers now in the Persian Gulf, getting ready to launch warplanes if Washington should decide to use force. Now, the list of nations saying no to the U.S. is growing by the moment. The latest embarrassment: Qatar, even Qatar, saying no. Saudi Arabia saying no. Everybody is saying no, and it looks like if we go, we're going alone. Madeleine Albright and the administration are trying to spin this one as best they can, showing that we have some support, but I don't know where it is. El Nino's latest incarnation was modest by last week's standards. Did little damage in California, but there is more on the way. A moderately heavy storm followed, I guess, then by another very heavy storm. Two notes to drop on you at the beginning of the show here. I'm sorry, this is coming every day. There are tonight on CBC Radio News, that's the Canadian network, called As It Happens. We heard a segment about harp seals in Newfoundland that are leaving the sea in large numbers and heading off into the forests. Old timers say they have never seen or heard of anything like it? No one knows why these animals are leaving the ocean habitat. And then this: Beijing, China, Reuters. A warming in water temperatures, as a result of El Nino, is suspected. Underline suspected as a possible cause of rare whale beachings. Now in southern China, fishermen found nine small whales that had run aground on a beach in the South China Sea island province of Hainan last week. Of the nine whales found near the coastal town of Lending on February 2nd, three died, and the others were pulled back to sea by fishermen and authorities. And this is an area where whales just don't beach themselves. So what's going on? You tell me. In a moment, a guy who concentrates on the hard evidence, Derrel Sims. All right, now comes Derrel Sims. He has investigated the UFO phenomena for 34 years. Now listen to this. He knew about implants years prior to the surgeries. Derrel is a board-certified hypnotic anesthesiologist. That simply means he's the guy who will put you under if you need surgery, by only using hypnosis. He is a master hypnotherapist. That means he teaches and certifies people in hypnotherapy, and his specialized training techniques for investigators. He holds certificates in medical hypnotherapy and specialty areas of hypnotherapy. He is a master level at NLP or neuro-linguistic programming. That's something the vice president and Tony Robbins are interested in. As a UFO investigator, Derrel has had the distinction of speaking to 250 surgeons and doctors in an AMA sponsored program of continuing education concerning the topic medical complications of alleged human alien contact. Derrel is the discoverer of the fluorescence occasionally found on abductees. This and other discoveries led a number of doctors and scientists to you. Most of them on a private basis. Derrel brings to the table with him three years as a senior military police officer, a Korean national police officer, as well as under the Status of Forces Agreement. While he was in Korea for a year, he was a volunteer for our country in the U.S. Army. During Vietnam, he was taken out of the U.S. Army and quietly placed in the CIA for a two-year tour, Derrel worked as a part of the military contingent bodyguard to Vice President Agnew when he came to Korea in the three flying bodelos helicopters, as Derrel called them. He was an escort and guard to Mr. Richard Helms, then Director of CIA. Of course, Derrel had a top-secret clearance, and now that has been administratively removed to secret. And by the way, for those of you who do not believe that, and Derrel has his detractors, we have posted the letter from the Department of the Army, the actual letter we scanned it and put it up on the website. If you scroll down to Derrel's name and click on it, you will see it. His outstanding credentials have been verified to me prior to the interview. I've got his DD-214. As a matter of fact, he's been on the program before. He was here, as a matter of fact, last week with Dr. Roger Leir. We didn't get to hear from him a lot then. We will tonight, ladies and gentlemen. Here is Derrel Sims. Derrel, welcome to the program.
 
 [00:47:49] Derrel Sims:  
 Hello, Art.
@@ -851,7 +851,7 @@ Eight separate people on the same craft, same time,
 Same. It was. It's called the mass abduction event of 1992. It's one of my. It's a. It's a case that I'll mention a little later on in this that you'll just absolutely find astounding, but the point is that the lady is no question an abductee, but she also hallucinates, and we know that. She comes in, sits down, says, "Derrel, I'd like for you to work with me, because I've been abducted." He says, "Okay, have a seat." And she, he questions her a bit, and everything's a little dubious.
 
 [01:16:08] Art Bell:  
-Oh, that, folks, is the sound of a broken telephone line. These things occasionally occur. Interestingly, these things more frequently occur when we have a guest talking of the kinds of things you're hearing right now. Quite remarkable, I would say. So we'll pick up Derrel on the other side of the news at the top of the hour. Very suspicious.       Now, updating you on a story with regard to the Canadian who has won a gold medal and has been disqualified for the use, or let me rephrase that, disqualified for testing positive for the use of marijuana, or marijuana present in his system. We're finding now that the claim is that it was secondhand smoke, that he was in the presence of some people that were smoking marijuana. But you know, again, I want to say, why would marijuana, just as a matter of interest, pharmaceutically, why would marijuana be considered a disqualifier for a gold medal? Most people, I think, in medicine regard marijuana as kind of a lazy drug that people kind of get laid back. Certainly, it's not regarded as an athletic stimulant or a stimulant for the body. So it seems to me that Canada is really getting screwed here. I was not aware that the that a positive test for marijuana would disqualify one for a gold medal, but apparently that has occurred. One more item I would like to urge everybody, to get to my website asap. See the photograph we put up there last hour. It is a photograph of an object, an unambiguously clear object, in Pensacola, Florida. In addition, we've got the Mexican photographs up there, showing a craft passing behind a high-rise building in Mexico City. Now we are discussing, when we get him back here in a moment, if we get him back with Derrel Sims, the reality of what's going on, what these creatures are, who they are, who they aren't, what they're doing to people, and what we can expect. That's all coming up as we continue with Coast to Coast AM from the High Desert. That's exactly what this is. I'm Art Bell. Don't touch that dial.
+Oh, that, folks, is the sound of a broken telephone line. These things occasionally occur. Interestingly, these things more frequently occur when we have a guest talking of the kinds of things you're hearing right now. Quite remarkable, I would say. So we'll pick up Derrel on the other side of the news at the top of the hour. Very suspicious.       Now, updating you on a story with regard to the Canadian who has won a gold medal and has been disqualified for the use, or let me rephrase that, disqualified for testing positive for the use of marijuana, or marijuana present in his system. We're finding now that the claim is that it was secondhand smoke, that he was in the presence of some people that were smoking marijuana. But you know, again, I want to say, why would marijuana, just as a matter of interest, pharmaceutically, why would marijuana be considered a disqualifier for a gold medal? Most people, I think, in medicine regard marijuana as kind of a lazy drug that people kind of get laid back. Certainly, it's not regarded as an athletic stimulant or a stimulant for the body. So it seems to me that Canada is really getting screwed here. I was not aware that the that a positive test for marijuana would disqualify one for a gold medal, but apparently that has occurred. One more item I would like to urge everybody, everybody, to get to my website asap. See the photograph we put up there last hour. It is a photograph of an object, an unambiguously clear object, in Pensacola, Florida. In addition, we've got the Mexican photographs up there, showing a craft passing behind a high-rise building in Mexico City. Now we are discussing, when we get him back here in a moment, if we get him back with Derrel Sims, the reality of what's going on, what these creatures are, who they are, who they aren't, what they're doing to people, and what we can expect. That's all coming up as we continue with Coast to Coast AM from the High Desert. That's exactly what this is. I'm Art Bell. Don't touch that dial.
 
 [01:20:39] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
