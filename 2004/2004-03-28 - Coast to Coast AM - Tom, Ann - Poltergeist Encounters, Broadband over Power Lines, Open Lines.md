@@ -2056,7 +2056,7 @@ Okay,
 I want to interview this young lady who does the you know the fast bike rides through Chernobyl and to all those photographs and as that I'd like to interview your friend.
 
 [01:59:09] Caller 17 (Jerry):  
-Yeah, she has such experience over all these years with them. But one of the things you know that we need to be reminded of is, and I think of it here in the Northwest. You know, we love our forest. Those people are forest people, and you know the elms of Russia, and they can never go into their forest again.
+Yeah, she has such experience over all these years with them. But one of the things you know that we need to be reminded of is, and I think of it here in the Northwest. You know, we love our forests. Those people are forest people, and you know the elms of Russia, and they can never go into their forest again.
 
 [01:59:31] Art Bell:  
 I know.
