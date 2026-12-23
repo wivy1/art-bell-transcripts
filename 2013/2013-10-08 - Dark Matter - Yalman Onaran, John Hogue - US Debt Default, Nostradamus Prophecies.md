@@ -931,7 +931,7 @@ Yeah, where are all you hit and runners?
 Listen to me. If you've got, yeah, the hit and runners. I don't really want hit and run. I want somebody to come on here and say, "Look, something like they're selling." Well, all right. They're trying to sell me on the screen that oh, he's just selling his books. He's just mentioning his books again and again and again. He's mentioning his books. All right, you want to say that? Say it here. Yeah, and actually have the guts to come on here and say it. You're on the air with John Hogue. Hello.
 
 [02:23:15] Caller 5:  
-Yes, hello.
+Hello.
 
 [02:23:16] Art Bell:  
 Hi.
@@ -943,7 +943,7 @@ Is this Art? Hi, Art.
 Yes, it is. Hi.
 
 [02:23:19] Caller 5:  
-Double Roswells from the great state of Texas there.
+Double, double Roswells from the great state of Texas there.
 
 [02:23:22] Art Bell:  
 Thank you.

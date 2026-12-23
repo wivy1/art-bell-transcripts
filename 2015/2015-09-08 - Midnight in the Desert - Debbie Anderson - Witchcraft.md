@@ -1732,7 +1732,7 @@ Okay. Email. Go ahead.
 D-C-A-N-D-E-0-1 at Gmail.com. That is my business. Well, it's a general email, but I will. Please.
 
 [01:48:39] Art Bell:  
-Yeah, you know he's scrambling for a pencil or a pen, and probably just now has it. So repeat it.
+I know he's scrambling for a pencil or a pen, and probably just now has it. So repeat it.
 
 [01:48:45] Debbie Anderson:  
 D-C-A-N-D-E-0-1 at Gmail.com.
