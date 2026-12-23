@@ -461,13 +461,19 @@ Well, that might or might not be right. I don't know. That's another question we
 Yes, definitely. Well, we keep looking forward to the answers on your show.
 
 [00:39:11] Art Bell:  
-All right. Thank you very much for the call and take care. First time caller line, you're on the air. Hi.
+All right. Thank you very much for the call and take care. First time caller line, you're on the air.
 
 [00:39:17] Caller 9 (Arun):  
-Hi, Art.
+Hi. Hi, Art.
 
 [00:39:18] Art Bell:  
-Yes. Yes. Sir, turn your radio off, please. Okay. I'll wait while you do that. All right. Oh, sir. Okay. Go. Where are you, sir?
+Yes. Yes. Sir, turn your radio off, please.
+
+[00:39:22] Caller 9 (Arun):  
+Okay.
+
+[00:39:23] Art Bell:  
+I'll wait while you do that. All right. Oh, sir. Okay. Go. Where are you, sir?
 
 [00:39:27] Caller 9 (Arun):  
 I am calling from Macon, Georgia.
