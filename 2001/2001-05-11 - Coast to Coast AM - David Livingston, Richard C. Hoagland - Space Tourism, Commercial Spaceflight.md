@@ -989,7 +989,13 @@ Absolutely, and here you have the most mainstream of all scientists and professo
 Now we have a link, I think, through Art's site tonight to this report, don't we?
 
 [01:36:29] David Livingston:  
-Well, I sent it to Keith, so I know there's a link to the Space Future website where this report can be found. But I wonder if we have a link to actually. But I sent the actual link to this report to Keith too, so hopefully it can get up there. If not, maybe I can resend it if it needs to be resent during the break. It's a long URL, so it wouldn't be feasible to give it over the phone. Oh, but this is an incredible report, and for mainstream people to come out and say there's a cover up going on here and to challenge Goldin and Lori Garver and to still not get any results, even they challenge them in front of two, three hundred, four hundred people, and it doesn't make a difference. They might as well be talking to my dog.
+Well, I sent it to Keith, so I know there's a link to the Space Future website where this report can be found.
+
+[01:36:37] Art Bell:  
+But I wonder if we have a link to actually.
+
+[01:36:39] David Livingston:  
+But I sent the actual link to this report to Keith too, so hopefully it can get up there. If not, maybe I can resend it if it needs to be resent during the break. It's a long URL, so it wouldn't be feasible to give it over the phone. Oh, but this is an incredible report, and for mainstream people to come out and say there's a cover up going on here and to challenge Goldin and Lori Garver and to still not get any results, even they challenge them in front of two, three hundred, four hundred people, and it doesn't make a difference. They might as well be talking to my dog.
 
 [01:37:14] Richard C. Hoagland:  
 See, what's so interesting from my perspective is I was watching. You know, we were kind of engaged down here on Earth, Art. Remember, in the last couple of weeks,

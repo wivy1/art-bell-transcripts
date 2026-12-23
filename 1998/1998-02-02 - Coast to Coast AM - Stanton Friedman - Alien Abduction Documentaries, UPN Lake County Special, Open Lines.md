@@ -347,7 +347,10 @@ No, I found this out today too.
 There are time zones that are on the half hour.
 
 [00:30:29] Caller 7:  
-Right. Somewhere in Canada, isn't it? Like Newfoundland or something like that. Don't think so.
+Right. Somewhere in Canada, isn't it? Like Newfoundland or something like that?
+
+[00:30:33] Art Bell:  
+I don't think so.
 
 [00:30:34] Art Bell:  
 Stanton Friedman is there, and I think that he's four time zones away from the West Coast. I don't know. I'll ask him about that. I know there some time zones in the Pacific somewhere that are on the half hour.
