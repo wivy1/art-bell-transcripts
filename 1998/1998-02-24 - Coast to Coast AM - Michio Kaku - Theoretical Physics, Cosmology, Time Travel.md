@@ -203,10 +203,10 @@ All right. Well, we still don't know that we can travel faster than light. So th
 That's right. That's if you go the old-fashioned way, you know, via flying saucer or something. The new-fashioned way is via the contact mechanism that was in that movie when Jodie Foster went into that device. That's a wormhole machine.
 
 [00:23:46] Art Bell:  
-A wormhole machine. That's
+A wormhole machine.
 
 [00:23:48] Michio Kaku:  
-Right. That allows you to build a trap door in the stage of life and drill a hole in space, open up a hole, and then go someplace else. Just like the looking glass in Alice's Alice in Wonderland.
+That's right. That allows you to build a trap door in the stage of life and drill a hole in space, open up a hole, and then go someplace else. Just like the looking glass in Alice's Alice in Wonderland.
 
 [00:24:01] Art Bell:  
 So then, the premise in the movie Contact was solid.

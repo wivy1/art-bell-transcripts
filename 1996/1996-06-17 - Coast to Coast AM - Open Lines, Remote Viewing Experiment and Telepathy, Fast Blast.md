@@ -468,10 +468,10 @@ I have a lot of issues I disagree with. But would you tell us what you look like
 How How do you know that doesn't might not mean that you're not perfect?
 
 [00:36:16] Caller 6 (Gale):  
-I'm not. I
+I'm not.
 
 [00:36:17] Art Bell:  
-Mean, I could be perfect, and and the areas of disagreement that we have could merely point toward your imperfection.
+I mean, I could be perfect, and and the areas of disagreement that we have could merely point toward your imperfection.
 
 [00:36:24] Caller 6 (Gale):  
 I well, nobody on this earth is perfect, and you are just making this life on this earth tolerable.
@@ -671,10 +671,10 @@ Oh gee, I can't hardly believe that I actually got a hold of you.
 Well, it seems you have.
 
 [00:45:25] Caller 9:  
-Okay. Well, great. Well, listen, I've had so many things on my mind over the years, Art. For
+Okay. Well, great. Well, listen, I've had so many things on my mind over the years, Art. For one.
 
 [00:45:32] Art Bell:  
-One. Me too. Most of them have slipped by, though.
+Me too. Most of them have slipped by, though.
 
 [00:45:35] Caller 9:  
 Now they have. I've suffered through your cats, and I'm a veterinary technician.

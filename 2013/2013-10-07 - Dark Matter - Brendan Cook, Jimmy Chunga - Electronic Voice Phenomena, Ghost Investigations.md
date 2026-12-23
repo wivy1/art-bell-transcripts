@@ -2646,10 +2646,10 @@ Which is very rare.
 Yes, and what is really interesting is it sounded very much like your demonic samples. It was really interesting when you said that and you played some of those. And what happened was it sounded like a very large whisper.
 
 [03:01:01] Art Bell:  
-I have to excuse me, sir. I'm not an expert on cell phones, but you sound a little demonic yourself right now. Oh, connection. I
+I have to excuse me, sir. I'm not an expert on cell phones, but you sound a little demonic yourself right now. Oh, connection.
 
 [03:01:10] Caller 3 (Ernesto):  
-Forgot the voice. Hello.
+I forgot the voice. Hello.
 
 [03:01:14] Art Bell:  
 Yes.

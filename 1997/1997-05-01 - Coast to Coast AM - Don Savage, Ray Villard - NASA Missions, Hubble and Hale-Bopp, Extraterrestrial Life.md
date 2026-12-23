@@ -179,19 +179,19 @@ Those are things they suggested were you know that that we do other studies and 
 It was and is. Do you do you know of any other? You just said you don't really know of any other studies done since Brookings that would tend to confirm or refute those findings.
 
 [00:18:52] Don Savage:  
-No, other than I think that if you look at the intervening years, we've had a number of opportunities to study people, I guess, in a in a kind of a general way. And if you look back in popular culture, you know, in the 1950s, extraterrestrials were viewed at kind of with fear. They were going to come to the Earth and you know take over and burn and destroy and so forth. And that was that was a very big fear expressed in you know sci-fi movies and so
+No, other than I think that if you look at the intervening years, we've had a number of opportunities to study people, I guess, in a in a kind of a general way. And if you look back in popular culture, you know, in the 1950s, extraterrestrials were viewed at kind of with fear. They were going to come to the Earth and you know take over and burn and destroy and so forth. And that was that was a very big fear expressed in you know sci-fi movies and so forth.
 
 [00:19:33] Art Bell:  
-Forth, sure. For
+Sure.
 
 [00:19:33] Don Savage:  
-The most part, and that that has changed over the years to where we are now. I guess with ET and I mean you know there was
+For the most part, and that that has changed over the years to where we are now. I guess with ET and I mean you know there was
 
 [00:19:44] Art Bell:  
-Independence Day too. Well, I
+Independence Day too.
 
 [00:19:46] Don Savage:  
-Was going to mention that. I mean it goes all over the place.
+Well, I was going to mention that. I mean it goes all over the place.
 
 [00:19:48] Art Bell:  
 What I guess I'm asking is, does NASA and do you still embrace those, or do you embrace those aspects of the of the Brookings report, or is it now your view that all of that has changed? And should we find life, it would be accepted reasonably well.
@@ -637,10 +637,10 @@ It is. I'm Art Bell, and my guests are Don Savage and Ray Villard, both NASA per
 Yes, this is Don Savage, and let me at least give you, I guess, a true case study of what actually happened when we had the announcement of the Mars Mars fossils, or the possibility that is of Mars on life on Mars. Excuse me. It's a little early in the morning here. Sure. Starting to catch up to me, think. But that occurred last August. We had a major press conference, as you all probably recall, in which we announced the the findings that were being published in Science magazine from a team of NASA researchers. Right. That also included a number of researchers from Stanford and other institutions around the country. So it's a fairly extensive team. On that press conference, we also selected an individual not connected with the team who was skeptical of the findings and provided a counterbalance, I guess, to to to the team, saying what what it is that he felt that they needed to to prove their point.
 
 [01:26:59] Art Bell:  
-But they'd been working on that a long time, right? They
+But they'd been working on that a long time, right?
 
 [01:27:01] Don Savage:  
-Had been working on it for quite some time. At the point where they decided they were ready to publish their paper and submit it to Science Magazine, that is when the team members, who again were NASA employees and at the Johnson Space Center, determined that they needed to let the public affairs people know that they were going to do this because they obviously realized this was a big story.
+They had been working on it for quite some time. At the point where they decided they were ready to publish their paper and submit it to Science Magazine, that is when the team members, who again were NASA employees and at the Johnson Space Center, determined that they needed to let the public affairs people know that they were going to do this because they obviously realized this was a big story.
 
 [01:27:31] Art Bell:  
 So they told you at the last minute?
