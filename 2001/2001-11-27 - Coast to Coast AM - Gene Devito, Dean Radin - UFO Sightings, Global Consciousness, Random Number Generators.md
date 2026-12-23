@@ -107,7 +107,7 @@ No, well, at first you don't know because there's some bright stars out and they
 Wow, that's a star.
 
 [00:07:37] Gene DeVito:  
-You know, then the other one showed up. Then it would fade out, and then would seem to go away. And pretty soon, I saw it reappear again, which I assume was the same one, about five or ten miles to the right, and like in about two or three seconds. And then it got really bright again out there, and the second one stayed where it was, and then this one came back in again, almost to the same location, and looking at a southwesterly direction. And if you look behind, away at the end below, you can see La Jolla, which juts out, but this was above the landmass, right? And it's I'd say it was about twenty five thirty minutes it was there, and then after I took the pictures, I took a lot of pictures, and after I took the pictures,
+You know, then the other one showed up. Then it would fade out, and then would seem to go away. And pretty soon, I saw it reappear again, which I assume was the same one, about five or ten miles to the right, and like in about two or three seconds. And then it got really bright again out there, and the second one stayed where it was, and then this one came back in again, almost to the same location, and looking at a southwesterly direction. And if you look behind, away at the end below, you could see La Jolla, which juts out, but this was above the landmass, right? And it's I'd say it was about twenty five thirty minutes it was there, and then after I took the pictures, I took a lot of pictures, and after I took the pictures,
 
 [00:08:18] Art Bell:  
 You sure did. And I should tell the audience some of your description might not be there because we posted only two, three, make that three of the photos.
@@ -272,7 +272,7 @@ Well, they're clearly no sort of conventional aircraft.
 No, because helicopters and all kinds of things fly out because we're near the base too, and we're used to all that. But this was different.
 
 [00:24:22] Art Bell:  
-I really appreciate your call. Thank you, sir. And I'm wow. I'm also getting a number of fast blasts that indicate quite a number of people have seen this. Now we've really got something on our hands here, and fortunately this gentleman had a camera. And I mean, really, that is fortunate because I a couple of times now I've seen something, and on neither occasion, and I've got all kinds of cameras. Did I have the sense to go and grab a camera? In one case, I did not have a camera with me. My wife and I did not. Oh, is that too bad? And the second time, it just it was gone too quickly. We saw a UFO in a con or adjacent to a contrail that then finally flashed south. It was a disc, a glowing disc, no question about it. But to have the presence of mind to go and get, in this case, a couple of cameras, one that yielded the digital pictures we've got on my website right now, and then also to grab a 35 millimeter camera and take some high res photos that we might have tomorrow night. Well done, sir. Wildcard line, you're on the air. Good morning.
+I really appreciate your call. Thank you, sir. And I'm wow. I'm also getting a number of fast blasts that indicate quite a number of people have seen this. Now we've really got something on our hands here, and fortunately this gentleman had a camera. And I mean, really, that is fortunate because I a couple of times now I've seen something, and on neither occasion, and I've got all kinds of cameras. Did I have the sense to go and grab a camera? In one case, I did not have a camera with me. My wife and I did not. Oh, is that too bad? And the second time, it just it was gone too quickly. We saw a UFO in a con or adjacent to a contrail that then finally flashed south. It was a disc, a glowing disc, no question about it. But to have the presence of mind to go and get, in this case, a couple of cameras, one that yielded the digital pictures we've got on my website right now, and then also to grab a 35 millimeter camera and take some high res photos that we might have, might have tomorrow night. Well done, sir. Wildcard line, you're on the air. Good morning.
 
 [00:25:38] Caller 2:  
 Hello, Art.
@@ -353,7 +353,7 @@ Yeah.
 That you might have been born of a sighting.
 
 [00:27:51] Caller 2:  
-I don't know, but it was the middle desert.
+I don't know, but it was the middle of the desert.
 
 [00:27:55] Art Bell:  
 All right, sir. Well, all I can say is, as I said about Benny's fast blast from Montgomery, you cannot believe, and you can scoff, and you can laugh, and you can poke fun at people who give these kinds of reports, but then all of a sudden, it happens to you. East of the Rockies, you are on the air. Hello.
@@ -467,7 +467,7 @@ Yes.
 In other words, you saw something in solid form, I take it?
 
 [00:31:18] Caller 4:  
-Well, I was out looking in the at the meteor showers out on my balcony at 3:18 in the morning exactly. I had the presence of mind to look at the clock on my computer, and I was looking out. My wife was still on the computer, and at the corner of the eye, I saw something that looked like a V. But at first, I thought it was a flock of birds, or maybe some smoke or fog.
+Well, I was out looking in the at the meteor showers out on my balcony at 3:18 in the morning exactly. I had the presence of mind to look at the clock on my computer, and I was looking out. My wife was still on the computer, and out the corner of the eye, I saw something that looked like a V. But at first, I thought it was a flock of birds, or maybe some smoke or fog.
 
 [00:31:40] Art Bell:  
 Yeah.
@@ -1052,7 +1052,7 @@ Well, they're all connected to the internet, so they are clustered mostly in Nor
 North America and Europe.
 
 [01:06:09] Dean Radin:  
-But we also have sites in South Pacific islands, and in other places which are much have much lower population. And in fact, the because of the interest in the September 11th findings, Roger has been completely overwhelmed with requests for more information and people who want to participate in the experiment or host an egg site. And basically, within North America and large portion of Europe. He wants to put it on hold. He'd much rather begin to cover the rest of the world. So, for most of your listeners, I guess would be in North America, they're probably not so interested at this point in adding additional sites within North America.
+But we also have sites in South Pacific islands, and in other places which are much have much lower population. And in fact, the because of the interest in the September 11th findings, Roger has been completely overwhelmed with requests for more information and people who want to participate in the experiment or host an egg site. And basically, within North America and large portion of Europe. He wants to put those on hold. He'd much rather begin to cover the rest of the world. So, for most of your listeners, I guess would be in North America, they're probably not so interested at this point in adding additional sites within North America.
 
 [01:07:01] Art Bell:  
 All right. As a little further down below the words of your colleague, there is the actual. There are a series of a graph showing what happened on September 11th. How these eggs at various locations responded, or I guess the totality of it, and it is visually incredibly, incredibly impressive. I mean, they just went up off the charts. It came down off the noise level, came up off the noise level and just kept on trucking. It began. I am led to understand sometime before the event. Is that correct?
@@ -1565,7 +1565,7 @@ Sure.
 The first response is, even when you have data which appears to be good, you let it aside because we don't know how to explain it, and I'm always amazed at this because the history of science is completely littered with examples of some unexpected observation coming up. It's sitting on a shelf for a long time until somebody says, "Oh, you know what? I remember reading about that, and now it fits the current theory." So then it's dusted off and taken off the shelf. One of the horrible examples is back in the hundreds of years ago. I don't remember exactly the date, but scurvy was a serious problem on British ships, and no one knew why the sailors were beginning sick. So a clever guy came along and said, "Well, maybe they need citrus fruit." I'm not sure they knew about vitamin C at that time, but limes turned out to have enough vitamin C to prevent scurvy. That's why British sailors were known as limeys.
 
 [01:52:30] Art Bell:  
-Well, I'll be darned. I did not.
+Well, I'll be darned. I didn't know that.
 
 [01:52:34] Dean Radin:  
 Yeah, so it turned out. Well, the crews of sailors were told that you have to eat this lime whether you like it or not because it prevented scurvy. But it took seventy years before the British admirals said, "Okay, I think it's okay now that we ought to give our sailors some limes to eat." The reason they prevented it from being a something that must be done is because there wasn't any explanation. No one knew why a lime would prevent this disease, and so they simply ignored the fact, which was demonstrable. So that's one case,

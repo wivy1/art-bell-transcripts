@@ -494,7 +494,7 @@ Right now, I'm on Long Island in New York.
 Long Island, all right.
 
 [00:29:09] Caller 3:  
-Yes, I'm sitting in the Grassy Knoll right now.
+And I'm also sitting in the Grassy Knoll right now.
 
 [00:29:13] Art Bell:  
 The Grassy Knoll.
@@ -530,7 +530,7 @@ Okay, hold on, Art.
 I'll hold on. If I were to guess on this accent, I'd say it's coming from Boston or the environs of Boston. Let's find out. Where are you, sir?
 
 [00:30:11] Caller 4:  
-Well, I've been trying for months to get a hold of you. How you doing?
+Well, I've been trying for months to get a hold of you. How are you doing?
 
 [00:30:13] Art Bell:  
 I'm fine. Where are you?
@@ -590,7 +590,7 @@ Yeah, she's very helpful. Hey, Art, when you had gone to Africa.
 Yes.
 
 [00:31:30] Caller 4:  
-There was a repeat show. Oh, something about out here in East Coast Salisbury Beach. There was a photo of a UFO. You remember anything about that?
+There was a repeat show. Oh, something about out here in East Coast Salisbury Beach. There was a photo of a UFO. Do you remember anything about that?
 
 [00:31:42] Art Bell:  
 Vaguely.
@@ -1176,7 +1176,7 @@ Nationwide, people went out bought toilet paper. It was bereft on the shelves. Y
 The same rumor got started in Japan in the '70s with exactly the same result, and that's the problem. Now there's going to come the critical mass, and it's not going to take a hundred million households. It's going to take, systematically speaking, probably two million, about the size of your audience.
 
 [01:11:56] Art Bell:  
-Well, listen, we need to talk about that. My audience is somewhere between 6 and 12 million. The low estimates are 6 million. The high estimates are 12 to 15 million. So, we better be careful what we do.
+Well, listen, we need to talk about that. My audience is somewhere between 6 and 12 million. The low estimates are 6 million. The high estimates are 12 to 15 million. So, we better be careful what we do here.
 
 [01:12:12] Gary North:  
 Well, here's the thing. I'm not saying that. Oh, and understand me absolutely categorically that as of now, with wheat rotting in the fields, there's not going to be a food crisis in this country. That's why I would say you could do the experiment because it's not hurting anybody. In fact, it's good for the farmers. They need the money. They're going bankrupt.
@@ -1709,7 +1709,7 @@ I think ten years, yes, would do it. But remember, Art, we had ten years.
 I know.
 
 [02:03:26] Gary North:  
-It's the Catch-22, and there are a lot of Catch-22s in Y2K. But here's one of the obvious ones: any problem that is so scary that a manager would begin to spend millions and millions of dollars to solve that problem has come so late in the process that he didn't get started in time to fix the problem, because they'll always defer these problems until the last minute. They knew this was coming 30 years ago. They deferred it and deferred it. It's only in the final stage that you can scare a manager enough to do something, and then it's too late. Now, let me show you another. Now, I'm not. I can't prove the following. I'm not going to try to prove the following. But let me tell you, a big company, EDS, Electronic Data Systems.
+It's the Catch-22, and there are a lot of Catch-22s in Y2K. But here's one of the obvious ones: any problem that is so scary that a manager would begin to spend millions and millions of dollars to solve that problem has come so late in the process that he didn't get started in time to fix the problem, because they'll always defer these problems until the last minute. They knew this was coming 30 years ago. They deferred it and deferred it. It's only in the final stage that you can scare a manager enough to do something, and then it's too late. Now, let me show you another one. Now, I'm not. I can't prove the following. I'm not going to try to prove the following. But let me tell you, a big company, EDS, Electronic Data Systems.
 
 [02:04:14] Art Bell:  
 Absolutely, yes, sir.
