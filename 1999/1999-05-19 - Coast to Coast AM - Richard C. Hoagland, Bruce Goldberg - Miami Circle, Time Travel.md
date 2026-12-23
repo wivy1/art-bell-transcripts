@@ -2045,7 +2045,7 @@ Hi, Art. I listen to you and Doctor. I'm really enjoying all this. The last thin
 It's not ego. It's soul. Ego is the defense mechanism which don't travel. It's the soul or subconscious mind or the dark matter or shadow matter that's traveling. And by the way, theoretical models are supported by Fred Alan Wolf, Stephen Hawking, Cambridge University, et cetera. So these models, the mathematical models, have been there for years. We know that.
 
 [01:56:10] Caller 8 (Josh):  
-I have four questions. And also, if you could repeat your 1-800 number later?
+I have four questions. That is like one question. And also, if you could repeat your 1-800 number later?
 
 [01:56:18] Art Bell:  
 We'll get to that.
