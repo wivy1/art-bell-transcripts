@@ -128,7 +128,7 @@ Thank you for having me on.
 You're welcome.
 
 [00:29:32] Caller 3:  
-I like to do some time traveling right now.
+I'd like to do some time traveling right now.
 
 [00:29:34] Art Bell:  
 You would like to do some time traveling right now?
