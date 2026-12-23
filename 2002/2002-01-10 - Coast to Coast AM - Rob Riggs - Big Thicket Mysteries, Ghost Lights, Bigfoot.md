@@ -233,7 +233,7 @@ Yes, yes.
 Ah,
 
 [00:16:12] Rob Riggs:  
-Uh-huh. And this is what my research in East Texas and Louisiana has indicated to me. And it's interesting because it overlaps. And say in the case of Louisiana, it overlaps with voodoo practice among the Cajuns and the Creoles, and in Mississippi, it overlaps. I got an email today from a Choctaw Indian who talked about. He looked at my website and looked at things I was writing about, and he talked about how this was part of the shamanic practices of their witch doctors, and they knew about these things dating back to antiquity. And you'll find if you study the folklore of American Indians in the Pacific Northwest and in the Deep South, they say that these creatures are an ancient form of human being that does, in fact, avoid contact with civilization.
+Uh-huh. And this is what my research in East Texas and Louisiana has indicated to me. And it's interesting because it overlaps. And say in the case of Louisiana, it overlaps with voodoo practice among the Cajuns and the Creoles, and in Mississippi, it overlaps. I got an email today from a Choctaw Indian who talked about. He looked at my website and looked at the things I was writing about, and he talked about how this was part of the shamanic practices of their witch doctors, and they knew about these things dating back to antiquity. And you'll find if you study the folklore of American Indians in the Pacific Northwest and in the Deep South, they say that these creatures are an ancient form of human being that does, in fact, avoid contact with civilization.
 
 [00:17:15] Art Bell:  
 Well, that could be a logical thing for somebody to do. To say, "Don't want a damn thing to do with it." Here's the way we live. Not only that, but because they're so separate and reject all that is, that we are, then they would develop their own. Everything really, and they might develop in an entirely different way with different talents and abilities and senses.
@@ -290,7 +290,7 @@ Yeah,
 People still they have failed. They have failed to find any of them.
 
 [00:25:16] Art Bell:  
-A lot of people don't know that's true. That these stories have been sort of more than just stories. So much so that yeah, posses have been formed. People have gone out en masse looking for these things, and they are just gone.
+A lot of people don't know that that's true. That these stories have been sort of more than just stories. So much so that yeah, posses have been formed. People have gone out en masse looking for these things, and they are just gone.
 
 [00:25:31] Rob Riggs:  
 Right. Now, this is why, Art. You know, there's two basic schools in regard to the Bigfoot phenomenon, and that is what they call the flesh and blood, and the paranormal.
@@ -842,7 +842,7 @@ That's what I heard. That was a howling, just an indescribable howling sound. Th
 Yes,
 
 [00:55:31] Rob Riggs:  
-And she said it was common knowledge way back in the swamps, and the old people actually left food out for these things, and she said that they heard them frequently, and that there was no animal known to any of the people in the swamps that could make that sound. It was totally, you know, couldn't be duplicated by anything else. I will say this: after that experience, I have not gone back into the woods alone again.
+And she said it was common knowledge way back in the swamps, and the old people actually left food out for these things, and she said that they heard them frequently, and that there was no animal known to any of the people in the swamps that could make that sound. It was totally, you know, couldn't be duplicated by anything else. Now, I will say this: after that experience, I have not gone back into the woods alone again.
 
 [00:56:01] Art Bell:  
 I wouldn't either.
@@ -1166,7 +1166,7 @@ Okay, that he felt that there was a psychic component involved in bridging from 
 Gotcha.
 
 [01:16:59] Rob Riggs:  
-And so what might be happening in the case of these creatures is that they are able to supply that psychic component because their worldview, see, they haven't atrophied; those powers have not atrophied. Those psychic powers have not atrophied in them. In fact, they're probably fully developed. That they're able to supply that psychic component and literally create doors or passageways between these Riemann surfaces.
+And so what might be happening in the case of these creatures is that they are able to supply that psychic component because their worldview, you see, they haven't atrophied; those powers have not atrophied. Those psychic powers have not atrophied in them. In fact, they're probably fully developed. That they're able to supply that psychic component and literally create doors or passageways between these Riemann surfaces.
 
 [01:17:30] Art Bell:  
 Have you experimented at all with night vision?
@@ -1253,7 +1253,7 @@ Why not? Here's a pretty interesting question.
 Yeah, why not?
 
 [01:20:22] Art Bell:  
-If you were in the area of the formation, kind of formation you've got a photograph of, and you had the opportunity
+If you were in the area of the formation, the kind of formation you've got a photograph of, and you had the opportunity
 
 [01:20:32] Rob Riggs:  
 To jump through it?
@@ -1723,7 +1723,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618
 [01:46:58] Art Bell:  
 This is Gordon Lightfoot. I got to interview Gordon Lightfoot, and when you interview him, he is exactly like he sounds when he sings. And by that I mean when he's singing, he's singing about what happened to him. He's a pretty wild guy, Gordon Lightfoot. Anyway, Rob Riggs is my guest. We're talking about what's in the thickets, and we'll be right back.
 
-Why there really is so much in this world that we just simply don't understand, isn't there? And tonight, that's what we're talking about with Rob Riggs. Rob, welcome back.
+Boy, there really is so much in this world that we just simply don't understand, isn't there? And tonight, that's what we're talking about with Rob Riggs. Rob, welcome back.
 
 [01:47:42] Rob Riggs:  
 Thank you, sir.
