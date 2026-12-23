@@ -1613,7 +1613,7 @@ Hi, Dennis.
 [01:55:29] Caller 24 (Dennis):  
 Good evening, Kevin. Good evening. I'd like to use this opportunity. I know you're always you continually investigate this case. I was wondering if you could update us on any new information or findings since your two books and your lecture here in Portland.
 
-[01:55:56] Kevin Randle:  
+[01:55:45] Kevin Randle:  
 Well, I think one of the things we need to point out is Don Ecker from UFO Magazine found another first-hand witness, and and that tends to corroborate a lot of the material in the book, and that's an a an amazing a major find.
 
 [01:55:58] Caller 24 (Dennis):  
