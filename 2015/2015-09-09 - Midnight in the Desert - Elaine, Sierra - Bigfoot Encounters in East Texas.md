@@ -146,7 +146,7 @@ Yeah,
 He took the pie,
 
 [00:16:22] Elaine:  
-And he and I. It was up on a top of a washing machine that was sitting out back there, since then, and at that time, I was fresh from Hawaii, walking around with short shorts on, looking all suntanned and all cute back ten years ago. And you know, he tried to communicate with me, and no matter how much courage I could conjure up, it scared me, and I would run away every time I would hear his little bird-like. He would whistle and stuff like that.
+And he and I. It was up on a top of a washing machine that was sitting out back there. And since then, and at that time, I was fresh from Hawaii, walking around with short shorts on, looking all suntanned and all cute back ten years ago. And you know, he tried to communicate with me, and no matter how much courage I could conjure up, it scared me, and I would run away every time I would hear his little bird-like. He would whistle and stuff like that.
 
 [00:17:01] Art Bell:  
 Whistle, huh?
@@ -1118,7 +1118,7 @@ We just suddenly, sir, we just suddenly lost her on the line. I have no idea.
 Lost her?
 
 [01:31:40] Art Bell:  
-Yeah, we lost her. I had no idea what happened. Nothing.
+Yeah, we lost her. I have no idea what happened. Nothing.
 
 [01:31:42] Caller 7 (Max):  
 It was probably that lady from last night putting a hex on you again.
