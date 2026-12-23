@@ -284,10 +284,10 @@ Well, I think you'd really have to be prepared, you know, psychically, spiritual
 Well, the sounds and the resonances in that chamber go right off the spectrum anyway. There have been some people with actual audio gear have gone in there and measured.
 
 [00:33:55] Brad Steiger:  
-Yeah, and it's totally bizarre. But this manifested and became just so piercing in ET when, at the very end, Elliot touches right. There was kind of a. That wasn't that's what occurred in the King's Chamber, and it was just an incredible experience for everyone there. But I guess this one poor individual simply could not take it, and I guess somehow she managed to just poof from right in the middle, because we're in a circle holding hands, and, you know, suddenly she's gone. And oh, what a frightening experience. But then she had been found by this very kind native couple, their Egyptian couple, and taken home to their home for two weeks. Yeah, yeah, yeah. Yeah, it really is. It was a frightening experience.
+Yeah, and it's totally bizarre. But this manifested and became just so piercing in ET when, at the very end, Elliot touches right. There was kind of a. That wasn't that's what occurred in the King's Chamber, and it was just an incredible experience for everyone there. But I guess this one poor individual simply could not take it, and I guess somehow she managed to just poof from right in the middle, because we're in a circle holding hands, and, you know, suddenly she's gone. And oh, what a frightening experience. But then she had been found by this very kind native couple, their Egyptian couple, and taken home to their home for two weeks. Yeah, yeah, yeah. Yeah, it really is. It was a frightening experience, you know.
 
 [00:34:56] Art Bell:  
-You know, you definitely confirmed. Now, everybody should know, and everybody, particularly the group leader, tries to keep everybody together.
+You definitely confirmed. Now, everybody should know, and everybody, particularly the group leader, tries to keep everybody together.
 
 [00:35:03] Brad Steiger:  
 Mm-hmm Oh, absolutely.
@@ -1010,7 +1010,16 @@ I walked in, Brad.
 He's probably a fan.
 
 [02:04:30] Art Bell:  
-No, I walked in, and here is this giant crowd. I mean, as we walked in to the Vatican, there is this giant crowd, and we turn around and ask somebody, "What's going on?" And they said, "You mean you don't know? The Pope's coming out in five minutes." That's luck. A wild card line. You are on the air with Brad Steiger. Hi. Hello there. Hello.
+No, I walked in, and here is this giant crowd. I mean, as we walked in to the Vatican, there is this giant crowd, and we turn around and ask somebody, "What's going on?" And they said, "You mean you don't know? The Pope's coming out in five minutes." That's luck. A wild card line. You are on the air with Brad Steiger.
+
+[02:04:49] Caller 4 (Jan):  
+Hi.
+
+[02:04:50] Art Bell:  
+Hello there.
+
+[02:04:51] Caller 4 (Jan):  
+Hello.
 
 [02:04:52] Caller 4 (Jan):  
 Hello. Hi, this is Jan.
@@ -1550,7 +1559,13 @@ Yeah, that's right. That's right. That's right. West of the Rockies, you've been
 Hello.
 
 [02:51:46] Art Bell:  
-Hi. How you doing? Where are you, sir?
+Hi.
+
+[02:51:47] Caller 6 (Bob):  
+How you doing?
+
+[02:51:48] Art Bell:  
+Where are you, sir?
 
 [02:51:49] Caller 6 (Bob):  
 I'm Bob, and I'm in Las Vegas.
