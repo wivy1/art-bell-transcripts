@@ -241,7 +241,7 @@ Well, yeah, that's an example of propagandizing. He's a good propagandist.
 No propaganda. That's him. Look here now. Listen to me. Listen to me. Propaganda would be information that is not true. That's contained. That contends to be true. To be news, for example, let's say you're listening to a newscast and you get something that's clearly right or left wing to the extreme and crosses the boundary between news and opinion. Then, baby, you're getting propagandized. But if you listen to a talk show host, you're you when you turn on your radio, you're inviting in opinions. Rush doesn't hide that he has a particular point of view. It's a right wing point of view, and he doesn't mind telling you so. So he's upfront about it. If you don't like that, tune to something else. The truth will come to you when you examine enough outlets, sir. I guarantee it. So spend less time raging about how unhappy you are about Rush and tune into something else. West of the Rockies, you're on the air. Hello.
 
 [00:33:05] Caller 4:  
-Good evening, Art. I hope the cell phone connection is adequate.
+Good evening, Art. I hope this cell phone connection is adequate.
 
 [00:33:09] Art Bell:  
 I hope so. It's better than most.
