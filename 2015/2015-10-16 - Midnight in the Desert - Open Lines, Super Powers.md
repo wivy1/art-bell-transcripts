@@ -154,7 +154,7 @@ Well, again, tell everybody what station you're listening to, please.
 KLZ, Denver, Colorado. It's the second oldest station here in Denver, one of the very oldest in the country.
 
 [00:20:59] Art Bell:  
-That's the way to do it. In fact, people listening on stations-I should say this-should promote them when they get on the air. So you've done a good job.
+That's the way to do it. In fact, people listening on stations-I should say this-should promo them when they get on the air. So you've done a good job.
 
 [00:21:08] Caller 3 (Mark DM Shark):  
 Oh, you're welcome, sir. And hey, Mel, I am all over the map, boy. You want to talk about near-death experiences, ghosts, UFOs? I've encountered all kinds of things. I almost wanted to call into your supernatural line, but I don't have any. But I'm hooked in weird, psychically all over the place. So
@@ -1834,7 +1834,7 @@ We don't have a radio station locally that carries you. Yeah, as far as there's 
 Yeah, everybody should call their local station and request the show.
 
 [01:43:56] Caller 26 (Todd):  
-Oh yeah, I'm absolutely going to do that. There's one in Fort Collins, or actually Wellington, I believe, that has one.
+Oh yeah, I'm absolutely going to do that. There's one out of Fort Collins, or actually Wellington, I believe, that has one.
 
 [01:44:01] Art Bell:  
 Okay, badger them. Badger them. Say
