@@ -1848,7 +1848,13 @@ Thank you. Oh, I've got a story to tell about Ramona. After, as a matter of fact
 Great. Have a good night.
 
 [01:41:16] Art Bell:  
-All right, you take care. Yeah, I really do. I've got a story I've got to tell you all that you're just. It'll absolutely blow you away. I guarantee it. All right, I'm Art Bell, and this is the CBC Radio Network. Don't touch that
+All right.
+
+[01:41:17] Caller 9 (Tim):  
+You take care.
+
+[01:41:19] Art Bell:  
+Yeah, I really do. I've got a story I've got to tell you all that you're just. It'll absolutely blow you away. I guarantee it. All right, I'm Art Bell, and this is the CBC Radio Network. Don't touch that
 
 [01:42:10] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
@@ -2587,10 +2593,10 @@ You think so, huh? Oh
 Yeah.
 
 [02:21:52] Art Bell:  
-All right. Thank you very much for the call, Trucker Number One, West of the Rockies. You're on the air. Hello.
+All right. Thank you very much for the call, Trucker Number One, West of the Rockies. You're on the air.
 
 [02:21:58] Caller 19:  
-Yeah, hi, Art.
+Hello. Yeah, hi, Art.
 
 [02:21:59] Art Bell:  
 Hello. Are you a trucker?
@@ -2707,10 +2713,10 @@ Sure
 In their sixties and seventies, and this is what they did, and it's just totally different today.
 
 [02:26:36] Art Bell:  
-I appreciate the input, sir. Thank you. East of the Rockies, somewhere or another, you're on the air. Hi.
+I appreciate the input, sir. Thank you. East of the Rockies, somewhere or another, you're on the air.
 
 [02:26:42] Caller 22:  
-Hello.
+Hi. Hello.
 
 [02:26:43] Art Bell:  
 Hello there.
@@ -3199,10 +3205,10 @@ I understand. It's not easy to get.
 Yeah. Just wanted to say too that the trucker networks are always so boring. It's you know road conditions and trucker stuff. You know like motors and transmissions. Who cares? You know I just want to drive my truck and listen to you. You know, I can keep my my mind going.
 
 [02:39:48] Art Bell:  
-All right, my friend, I I appreciate the support. Thank you very much. First time caller line, you're on the air. Hi.
+All right, my friend, I I appreciate the support. Thank you very much. First time caller line, you're on the air.
 
 [02:39:54] Caller 38 (John):  
-Hey, Art.
+Hi. Hey, Art.
 
 [02:39:54] Art Bell:  
 Hey.
@@ -3235,10 +3241,10 @@ The truckers network, so called.
 No, no, no, no, no. There's nothing on there that'll keep you awake. At least with your your show, you know, we have something to think about, keep us awake all night, get us to our terminals.
 
 [02:40:30] Art Bell:  
-I appreciate the call, my friend. Thank you. And you truckers might call the broadcasters, the stations, you know that you listen to, and let them know what I'm proving right now. Wildcard line, you're on the air. Hi.
+I appreciate the call, my friend. Thank you. And you truckers might call the broadcasters, the stations, you know that you listen to, and let them know what I'm proving right now. Wildcard line, you're on the air.
 
 [02:40:42] Caller 39 (Mike):  
-Hello, Art.
+Hi. Hello, Art.
 
 [02:40:43] Art Bell:  
 Yes, sir.
@@ -3667,10 +3673,10 @@ I don't want to be a clone.
 You don't want to get cloned.
 
 [03:00:48] Art Bell:  
-Well, I wouldn't be a clone. I'd be cloned, wouldn't
+Well, I wouldn't be a clone. I'd be cloned, wouldn't I?
 
 [03:00:50] Caller 51:  
-I? You want to be the original.
+You want to be the original.
 
 [03:00:51] Art Bell:  
 Yeah.
