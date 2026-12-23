@@ -2388,7 +2388,7 @@ Yes, sir. It's regarding the extraterrestrial presence here on Earth.
 All right.
 
 [02:44:27] Caller 20:  
-Is there anything about underground facilities in the New Mexico area? Because when I was about 17 years of age, I was hitchhiking towards California on Highway 10 West, and sitting on my suitcase, must have been around 10 o'clock at night. The sky was extremely clear, and about some time later, a vehicle pulled up. It was a Ford Galaxie 500. You don't see too many of those anymore. And
+Is there anything about underground facilities in the New Mexico area? Because when I was about 17 years of age, I was hitchhiking towards California on Highway 10 West, and sitting on my suitcase, it must have been around 10 o'clock at night. The sky was extremely clear, and about some time later, a vehicle pulled up. It was a Ford Galaxie 500. You don't see too many of those anymore. And
 
 [02:44:56] Art Bell:  
 Okay, real real quick here, because we've got it. We're short on time. So, what would the question be?
@@ -2466,7 +2466,7 @@ Hi, Art. Great to talk to you. I have a question about Venus and the viability o
 The. And well, I would think Mars would be a more likely terraforming candidate, but it is a good question anyway, Professor.
 
 [02:48:43] David Darling:  
-Yeah, Venus is an incredibly hostile environment. You know that surface temperatures way up there. You know, you drop algae on there, you'd have fried algae before they would have chance to. But you may genetically engineer something. You know, that could survive, say, in the atmosphere, and convert it. Terraforming is going to be a reality on Mars and Venus and many other planets eventually. Whether that's a good thing or not, considering the mess we're making of our own planet,
+Yeah, Venus is an incredibly hostile environment. You know that surface temperature is way up there. You know, you drop algae on there, you'd have fried algae before they would have chance to. But you may genetically engineer something. You know, that could survive, say, in the atmosphere, and convert it. Terraforming is going to be a reality on Mars and Venus and many other planets eventually. Whether that's a good thing or not, considering the mess we're making of our own planet,
 
 [02:49:11] Art Bell:  
 Well, we may need it.
