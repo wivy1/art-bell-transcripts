@@ -692,7 +692,7 @@ Three months.
 Yeah. We don't want it to be an expedition. An expedition, expeditions are some of the expeditions that failed in the past. They operate off of boats. They're very comfortable. They go back and they dine and sleep in comfortable quarters. We don't have that kind of money, so it's not an expedition. It's a trip, and we're going to operate from shore, which is a little tricky, but we can do it. And a lot of diving is required. We've got good divers. We've got wreck divers. I'm a free diver. I've got a lot of diving experience, and we've got good salvage people.
 
 [00:41:33] Art Bell:  
-There's sharks out there.
+There's sharks out there, Ed.
 
 [00:41:35] Edward A. Dames:  
 There are reef sharks. Yes, I've got a good shark billy. I know how to take care of sharks, so you know we'll watch our backs.
@@ -1158,7 +1158,7 @@ Well, I was called Doctor Doom at the White House. In a former life.
 Yeah, yeah, a former life. I guess it is like a former life now, isn't it?
 
 [01:35:50] Edward A. Dames:  
-A long time ago.
+It was long ago.
 
 [01:35:54] Art Bell:  
 It's a strange world we live in, Ed.
@@ -1545,7 +1545,7 @@ Right. Thank you very much. Ed, hold on, we're at the top of the hour. My guest 
 Coast to Coast AM continues with Art Bell.
 
 [02:00:42] Art Bell:  
-The AMT Model 2 night vision spotting scope is night vision. Night vision is a remarkable tool. In fact, astronomers who use optic telescopes, I had the pleasure to interview one recently, and he said there are no big telescopes that don't use night vision. You know why? I'll tell you why. You'll notice right away why. When you go outside and you look up at the sky normally with your eyes, you get a little bluish perhaps, and you see two or three stars. You don't have the kind of sky I have here in the desert. You take night vision and you look at the same sky, and it's an "oh my God" kind of moment. The stars are on top of stars. That's how much difference and of course it turns earthly terrain from night into day, so you can see creatures on two legs or four legs. I got it for security, but I quickly found out night vision is just plain old-fashioned fun. A lot of difference, by the way, in night vision companies. Beware, plastic lenses, lousy optics, flawed tubes. The world is full of bad deals, and we sorted through to find the best for you. The AMT Model 2, all glass quality optics, $349.95. Price includes shipping and handling. How can you resist? Call beginning at 7:30 in the morning. 1-800-522-8863. 1-800-522-8863.
+The AMT Model 2 night vision spotting scope is night vision. Night vision is a remarkable tool. In fact, astronomers who use optic telescopes, I had the pleasure to interview one recently, and he said there are no big telescopes that don't use night vision. You know why? I'll tell you why. You'll notice right away why. When you go outside and you look up at the sky normally with your eyes, you get a little bluish perhaps, and you see two or three stars. You don't have the kind of sky I have here in the desert. You take night vision and you look at the same sky, and it's an "oh my God" kind of moment. The stars are on top of stars. That's how much difference and of course it turns earthly terrain from night into day, so you can see creatures on two legs or four legs. I got it for security, but I quickly found out night vision is just plain old-fashioned fun. There's a lot of difference, by the way, in night vision companies. Beware, plastic lenses, lousy optics, flawed tubes. The world is full of bad deals, and we sorted through to find the best for you. The AMT Model 2, all glass quality optics, $349.95. Price includes shipping and handling. How can you resist? Call beginning at 7:30 in the morning. 1-800-522-8863. 1-800-522-8863.
 
 [02:02:34] Edward A. Dames:  
 The 24-hour order line is 1-888-878-0333. And there are live operators on Monday through Friday, 9 a.m. to 9 p.m. Eastern time.
