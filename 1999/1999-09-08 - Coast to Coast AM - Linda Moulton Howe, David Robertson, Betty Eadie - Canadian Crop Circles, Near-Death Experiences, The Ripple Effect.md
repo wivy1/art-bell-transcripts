@@ -47,7 +47,7 @@ No, this has really surprised me. I never thought I'd ever see anything like thi
 And upon walking through and examining all of these physical complexities and the actual braiding and weaving and the repetitions in numbers, what kind of thought have you been left with about what intelligence made this?
 
 [00:12:59] Clynt King (recording):  
-A force that has a very high intelligence and skill, greater than anything a person would have, simply because the wheat wasn't broken. I'm just struck with wonder. Besides, like, and how incredible, incredibly beautiful it looks, yet so simple. I'm just struck by that, you know, just to see wheat laying over in a field, one strand at a time, and then to look at them all together, to show such a stunning message, so simple yet so complex.
+A force that has a very high intelligence and skill, greater than anything a person would have, simply because the wheat wasn't broken. And I'm just struck with wonder. Besides, like, and how incredible, incredibly beautiful it looks, yet so simple. I'm just struck by that, you know, just to see wheat laying over in a field, one strand at a time, and then to look at them all together, to show such a stunning message, so simple yet so complex.
 
 [00:13:45] Linda Moulton Howe (recording):  
 Do you think any human could have done that?
@@ -2467,7 +2467,7 @@ And I agree with everything Betty was saying. I know several years ago I came up
 But it probably feels like a mule kicked you.
 
 [03:35:28] Caller 12 (Dan):  
-Oh, sure it does at times. It does. At times it doesn't.
+Oh, sure it does. At times it does, and at times it doesn't.
 
 [03:35:31] Betty Eadie:  
 You see what you're saying is so absolutely true. And if you were to check your family tree, if you could even get some records, you will find that your signature is going to perfectly match with someone in your past or your great-grandfather or great-grandmother or someone you are going to perfectly match.
