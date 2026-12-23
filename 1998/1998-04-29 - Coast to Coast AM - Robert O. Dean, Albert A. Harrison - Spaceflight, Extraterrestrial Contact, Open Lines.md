@@ -746,7 +746,7 @@ And then people with certain kinds of religious beliefs. Those were the four big
 Yes.
 
 [01:11:11] Albert A. Harrison:  
-I think that first, what I'd like to point to is a number of studies suggesting that whereas this percentage may be out there, that many people would see detection of extraterrestrial intelligence as not only consistent with their religious views, but sort of very supportive of that in the sense providing further testimony, you might say, to God's power and wonder. Yes, I have heard this about people that have a very specific set of beliefs that could be challenged if life had evolved elsewhere, if where, for instance, you know, Christ might not have been. But gee whiz, you know, we can't let, in my opinion, 20% of the people shouldn't be allowed to call the tune on this.
+I think that first, what I'd like to point to is a number of studies suggesting that whereas this percentage may be out there, that many people would see detection of extraterrestrial intelligence as not only consistent with their religious views, but sort of very supportive of that in the sense providing further testimony, you might say, to God's power and wonder. Yes, we have heard this about people that have a very specific set of beliefs that could be challenged if life had evolved elsewhere, if where, for instance, you know, Christ might not have been. But gee whiz, you know, we can't let, in my opinion, 20% of the people shouldn't be allowed to call the tune on this.
 
 [01:12:04] Art Bell:  
 Well, while I agree with you, I would remind you, the American Revolution was started and succeeded with a far smaller percentage.
