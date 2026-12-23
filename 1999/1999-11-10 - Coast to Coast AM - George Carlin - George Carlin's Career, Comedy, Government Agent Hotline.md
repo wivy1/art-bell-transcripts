@@ -1816,7 +1816,13 @@ When you first started your career, I think the first album you had had some kin
 Right.
 
 [02:16:50] Art Bell:  
-Anyway, is there anything left today? Is there any censorship left today? Do you deal with that when you go on HBO? Are there things that they say? Oh. No. Really?
+Anyway, is there anything left today? Is there any censorship left today? Do you deal with that when you go on HBO? Are there things that they say? Oh.
+
+[02:16:59] George Carlin:  
+No.
+
+[02:17:00] Art Bell:  
+Really?
 
 [02:17:00] George Carlin:  
 No. First of all, I I own all of my own record albums and masters. I have made 18 records. I own them all, and I own all my 12 HBO shows. I've had a very good, solid career that's sustained very well, and I own all of these things. I am an independent contractor, and I make a show. HBO gives me a little advance, or it's not so little actually, and I make a show, and when I deliver that show, they give me the rest of the money, you know, my profit.
