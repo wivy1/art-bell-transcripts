@@ -2703,7 +2703,7 @@ Okay. A kingdom needs a king, correct?
 Ah, it does indeed. But I am not that king.
 
 [02:45:19] Caller 11 (Magic Christian):  
-Okay. Let me go on further. I once you once said maybe a knight is a round table, and then you went on to say that you had a round table.
+Okay. Let me go on further. I once you once said maybe a knight of the round table, and then you went on to say that you had a round table.
 
 [02:45:27] Art Bell:  
 That's right.
