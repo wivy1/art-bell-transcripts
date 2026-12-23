@@ -2021,10 +2021,10 @@ Excellent, excellent question. And it really latches onto something that my wife
 Yeah, but what that man really was asking was, why aren't you willing to consider all of this mythology over all these years as as bolstering the possibility that we've been visited all along?
 
 [02:02:38] David Brin:  
-Because every culture believed it, and every culture wasn't visited. Every culture believes in a golden age, and they can point to no physical evidence. It's zero. So the combination of this tends to make one believe. That's
+Because every culture believed it, and every culture wasn't visited. Every culture believes in a golden age, and they can point to no physical evidence. It's zero. So the combination of this tends to make one believe.
 
 [02:02:54] Art Bell:  
-Because they're good.
+That's because they're good.
 
 [02:02:55] David Brin:  
 Well, if they're good, fine. Then leave us alone is what I say. And and people who go to davidbrin dot com can see something else very interesting. This guy named Allen Tough at the University of Toronto figured out that there was one kind of study that hadn't been tried, and that is the notion that they or their machine emissaries might already be in the solar system, lurking and reading our internet right now.
