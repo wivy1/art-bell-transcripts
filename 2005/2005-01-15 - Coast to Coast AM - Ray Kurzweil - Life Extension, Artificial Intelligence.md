@@ -339,7 +339,7 @@ Oh, The Da Vinci Code, huh?
 Yeah, it was fascinating, and I would like to hear from him and hear where he got his information, and -
 
 [00:37:35] Art Bell:  
-Yeah, I think he'd make it - probably would make - so, you know, let me tell you something. Sometimes an author, who even one who writes a fascinating book, makes a lousy guest on the radio. This is true. They just can't talk, and but they can sure write. And then other times they make incredible guests. So we'll check them out.
+Yeah, I think he'd make it - probably would make it - so, you know, let me tell you something. Sometimes an author, who even one who writes a fascinating book, makes a lousy guest on the radio. This is true. They just can't talk, and but they can sure write. And then other times they make incredible guests. So we'll check them out.
 
 [00:37:53] Caller 7 (Leah):  
 Okay, thank you.
