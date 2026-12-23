@@ -380,7 +380,7 @@ One possibility. Now, again, we're going to mix tonight hard fact and informed s
 All right.
 
 [00:31:13] Richard C. Hoagland:  
-The facts are that we've got data unequivocally demonstrating that NASA knew that Cydonia was there before Viking got there and took the pictures that we've all come to know. The speculation is, and keep me honest on this, Art. The speculation is, how did they know? The one possible answer is that Mariner 9 was there before Viking, and it spent several years in orbit and took over a hundred thousand pictures. And it is quite likely that among those pictures, most of which nobody has had time to look at or has seen, because the files on Mariner 9 are so chaotic and so disorganized. And I know this because during our first years in the Independent Mars Investigation at SRI, we had dedicated people like John Brandenburg and Vince DePietro go to Goddard and try to get photographs from the Mariner 9 sequences to kind of corroborate some of the things we're looking at in the Viking data. And we found at that point that at the NSSDC they were hopelessly misfiled and not organized at all the way you would want them to.
+The facts are that we've got data unequivocally demonstrating that NASA knew that Cydonia was there before Viking got there and took the pictures that we've all come to know. The speculation is, and keep me honest on this, Art. The speculation is, how did they know? The one possible answer is that Mariner 9 was there before Viking, and it spent several years in orbit and took over a hundred thousand pictures. And it is quite likely that among those pictures, most of which nobody has had time to look at or has seen, because the files on Mariner 9 are so chaotic and so disorganized. And I know this because during our first years in the Independent Mars Investigation at SRI, we had dedicated people like John Brandenburg and Vince DiPietro go to Goddard and try to get photographs from the Mariner 9 sequences to kind of corroborate some of the things we're looking at in the Viking data. And we found at that point that at the NSSDC they were hopelessly misfiled and not organized at all the way you would want them to.
 
 [00:32:16] Art Bell:  
 So you're not claiming to have found Mariner 9 data.
@@ -650,7 +650,7 @@ Yeah. Let's tell them what's going on. All right. There's a rumor floating aroun
 Boris Said,
 
 [00:46:36] Art Bell:  
-Boris Said, who I spoke to, is now in Egypt. That with Zahi Hawass out of the way, says this information, the University of Florida project is going to proceed. The opening is scheduled, will proceed. Now that may be only a rumor, and I've had I don't know how many people all week long working on trying to confirm this, and they've been unable to. And that goes for you too, correct?
+Boris Said, who I spoke to, is now in Egypt. That with Zahi Hawass out of the way, says this information, the University of Florida project is going to proceed. The opening as scheduled will proceed. Now that may be only a rumor, and I've had I don't know how many people all week long working on trying to confirm this, and they've been unable to. And that goes for you too, correct?
 
 [00:47:01] Richard C. Hoagland:  
 Yep.
@@ -863,7 +863,7 @@ Well, why do we? We don't know, do we?
 Nope, not yet. But we will.
 
 [01:05:46] Art Bell:  
-All right. I clearly see where you're going, Richard. I want to redo something. You believe that we're not going to get the real thing when this this launch culminates in imagery. This launch on the sixth of November culminates in imagery. You don't think we're going to get the real thing, do you?
+All right. I clearly see where you're going, Richard. I want to read you something. You believe that we're not going to get the real thing when this this launch culminates in imagery. This launch on the sixth of November culminates in imagery. You don't think we're going to get the real thing, do you?
 
 [01:06:07] Richard C. Hoagland:  
 No, that's not quite true. I am basically taking out insurance against all possibilities. That's what good science has to do.
@@ -980,7 +980,7 @@ Not tonight. We'll do that in a week.
 Ah, Richard.
 
 [01:15:29] Richard C. Hoagland:  
-But I will lay this out. All right. That July twentieth date turns out to be important, critically important, because you see that date is connected to Osiris and Orion, the central Egyptian religious cosmology centers on this figure of Osiris. Osiris is the-he's the big guy, all right. He is the god of reincarnation, of resurrection, of coming back again and again and again, of return, all right. He is the central figure around which the entire Egyptian pantheon of gods and goddesses, everything from Isis to Bastet to Set to Nepthys to Nut to Geb, all these other personages, orbit around Osiris. July twentieth, he and his twin sister Isis, which is Sirius, the brightest star in the sky,
+But I will lay this out. All right. That July twentieth date turns out to be important, critically important, because you see that date is connected to Osiris and Orion, the central Egyptian religious cosmology centers on this figure of Osiris. Osiris is the-he's the big guy, all right. He is the god of reincarnation, of resurrection, of coming back again and again and again, of return, all right. He is the central figure around which the entire Egyptian pantheon of gods and goddesses, everything from Isis to Bastet to Set to Nephthys to Nut to Geb, all these other personages, orbit around Osiris. July twentieth, he and his twin sister Isis, which is Sirius, the brightest star in the sky,
 
 [01:16:23] Art Bell:  
 Yes,
@@ -1385,7 +1385,7 @@ It gets better and better. Let's go back to '69. Neil and Buzz land on the moon.
 Right.
 
 [01:39:25] Richard C. Hoagland:  
-All right. Now, remember, they landed long. Did you ever wonder why they landed long? You know what the story is? That when theLEM pitched over, the lunar module pitched over from the high gate position, the automatic radar control landing.
+All right. Now, remember, they landed long. Did you ever wonder why they landed long? You know what the story is? That when the LEM pitched over, the lunar module pitched over from the high gate position, the automatic radar control landing.
 
 [01:39:40] Art Bell:  
 Yes.
