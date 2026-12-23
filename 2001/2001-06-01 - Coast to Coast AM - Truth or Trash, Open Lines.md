@@ -187,7 +187,7 @@ All right. So, it's a true story, huh?
 Yeah.
 
 [00:26:27] Art Bell:  
-Well, you didn't fool him. That's one for the jury.
+Well, you didn't fool them. That's one for the jury.
 
 [00:26:29] Caller 1:  
 Understood, buddy.
@@ -2251,7 +2251,7 @@ But anyways, I put him in there, and off to jail I went to do the rest of the pa
 Okay, hold on a moment, if you can, Ed. Let's find out. Now, of course, the police radio in the background giving a certain credibility to his story sounds like a cop too, doesn't he? So let's see what you think. East of the Rockies, you are on the air. Ed's story of the capture and the bite on the noggin, truth or trash?
 
 [01:36:18] Caller 43:  
-I'm sorry, I wasn't listening because I had my radio turned off so you wouldn't holler at me.
+I'm sorry, I wasn't listening because I had my radio turned up. You were supposed to holler at me.
 
 [01:36:25] Art Bell:  
 Well, well, he told a whole story, and you were supposed to be part of a jury. So I thank you anyway for calling. West of the Rockies, you're on the air. Ed's story, truth or trash?

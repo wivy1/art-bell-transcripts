@@ -834,7 +834,7 @@ You raised the money to do it.
 Oh, absolutely. I organized this thing. There were about 45. It was filmed. The entire thing was filmed, photographed. It was. It was. When it broke, it was on all the national media. But back in '79, '80, '81.
 
 [01:26:49] Art Bell:  
-All right, Stephan, we're at the top of the hour, so we'll bite into this hard when we get back. Stephan A. Schwartz is my guest, and when we get back, we'll find out what he did, when he did it, and what it resulted in in Egypt. Even though we certainly already know, wild stuff. I'm Art Bell. This is Coast to Coast AM.
+All right, Stephan, we're at the top of the hour, so we'll bite into this hard when we get back. Stephan A. Schwartz is my guest, and when we get back, we'll find out what he did, when he did it, and what it resulted in in Egypt. Even though we sort of already know, wild stuff. I'm Art Bell. This is Coast to Coast AM.
 
 [01:29:06] Art Bell:  
 There's something very appropriate about "Year of the Cat" when you're about to talk about Egypt. Cats are very Egyptian. Look at them carefully. In fact, you don't even really have to look carefully. They're just plain very Egyptian. Egypt is a very strange place that all of you must get to if you have the time and inclination in your life. I was there and I can tell you, it's inexplicable. It's just something that you have to experience. Get your ticket. Anyway, Stephan A. Schwartz will be right back.
