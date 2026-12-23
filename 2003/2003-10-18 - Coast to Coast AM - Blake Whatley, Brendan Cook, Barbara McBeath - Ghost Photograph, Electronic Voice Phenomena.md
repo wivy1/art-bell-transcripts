@@ -17,7 +17,7 @@ That was actually I think I'm not sure if that was my laugh or if that was a pro
 Hello, Mr. Bell.
 
 [00:17:04] Art Bell:  
-Hi there. First of all, I really appreciate your sending the photograph to me. That's number one.
+Hi there. First of all, I really appreciate you sending the photograph to me. That's number one.
 
 [00:17:09] Blake Wylie:  
 Well, it's truly an honor to talk to you also.

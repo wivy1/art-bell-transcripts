@@ -478,7 +478,7 @@ Oh you've got to be kidding!
 Yeah, we had a C-130 in the air at the time. I mean, this thing, according to four, actually five separate police officers, would dwarf a C-130 and completely the wrong shape.
 
 [01:09:14] Art Bell:  
-Not even close. Not even. I was not even. Actually, you know what? I was embarrassed for Nellis. If Nellis had said, you know, we had a secret mission which may have overflown the Pahrump Valley, and that's all they had said, I'd have gone, oh, okay. But I mean, to go on and say it was a C-130, I actually got kind of embarrassed for them and angry at the same time. I was like, that's embarrassing.
+Not even close. Not even. I was not even. Actually, you know what? I was embarrassed for Nellis. If Nellis had said, you know, we had a secret mission which may have overflown the Pahrump Valley, and that's all they had said, I'd have gone, oh, okay. But I mean, to go on and say it was a C-130, I actually got kind of embarrassed for them and angry at the same time. It was like that. That's embarrassing.
 
 [01:09:44] Colm Kelleher:  
 It is kind of insulting, you know. We had one of our the investigators we sent out to Illinois was a retired member of Air Force Office of Special Investigations, and he actually gained entrance to Scott Air Force Base and was sitting in the commander's office, commander of AFOSI on Scott Air Force Base.

@@ -73,7 +73,7 @@ Florida's awesome. We go there every winter.
 Oh, you do, huh?
 
 [00:08:18] Caller 1 (John):  
-Oh, we're Canadian. Where else are we going to go?
+Oh, we're Canadian. Where else were we going to go?
 
 [00:08:20] Art Bell:  
 I have no idea. How about Cuba?
@@ -1334,7 +1334,7 @@ Okay. All right. Well, that's prediction number 82.
 Thank you.
 
 [01:05:24] Art Bell:  
-And I appreciate your having made it. Take care, and I hope it comes true. I certainly, in my lifetime, I noticed Arthur C. Clarke. I don't know if any of you have had an opportunity to see it. Sent the world a video message on the occasion of his birthday, and one of the things he said was he would like to see Earth, the people of Earth, be in contact with another civilization, another intelligence in the universe before he dies. And I certainly have the very same wish. I've talked about this a very long time now, and to see that happen would be quite a thing to observe before you pass. East of the Rockies. You're on the air. Hi,
+And I appreciate you having made it. Take care, and I hope it comes true. I certainly, in my lifetime, I noticed Arthur C. Clarke. I don't know if any of you have had an opportunity to see it. Sent the world a video message on the occasion of his birthday, and one of the things he said was he would like to see Earth, the people of Earth, be in contact with another civilization, another intelligence in the universe before he dies. And I certainly have the very same wish. I've talked about this a very long time now, and to see that happen would be quite a thing to observe before you pass. East of the Rockies. You're on the air. Hi,
 
 [01:06:08] Caller 28 (John):  
 Hi, John from the Bronx.

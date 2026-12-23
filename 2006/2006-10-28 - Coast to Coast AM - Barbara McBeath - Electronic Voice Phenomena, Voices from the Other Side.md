@@ -112,7 +112,7 @@ Top ones.
 Yeah, like your-
 
 [00:24:31] Art Bell:  
-Actually, we'll give you a website. You can go and listen yourself to what you call the top ones on our website if you wish. What we try to present on each new program are the latest ones. Some of them are chilling. Some of them not. What we're trying to do is give you an example of everything that comes through, so you can kind of begin to draw your own conclusions about the nature of the other side.
+Actually, we'll give you a website. You can go and listen yourself to what you call the top ones on their website if you wish. What we try to present on each new program are the latest ones. Some of them are chilling. Some of them not. What we're trying to do is give you an example of everything that comes through, so you can kind of begin to draw your own conclusions about the nature of the other side.
 
 [00:24:55] Caller 2 (Martin):  
 Oh, the other side, yes. All righty. Thank you, Art. I appreciate it.
