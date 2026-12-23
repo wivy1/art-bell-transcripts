@@ -1666,7 +1666,13 @@ Hi. Yeah, I was calling about the art.
 You've got me.
 
 [01:28:37] Caller 24:  
-This Yes. Yeah, this is well. I'm not going to say my name, Art.
+This is Art?
+
+[01:28:38] Art Bell:  
+Yes.
+
+[01:28:39] Caller 24:  
+Yeah, this is, well, I'm not going to say my name, Art.
 
 [01:28:42] Art Bell:  
 No.
