@@ -2626,7 +2626,7 @@ In that effect.
 So we overthrow the government and do what? I mean, you know, I mean, we have a you know a constitution. We have a bill of rights. We have various different parts of government and so forth and so on, and judiciary, and you know, all the rest of it. So, I mean, what would you replace it with? Is what I guess I'm getting at.
 
 [02:26:53] Caller 48:  
-Well, I just think that people just will you know just create their own government and let the people have their rights, and instead of being, you know, banned by the government, right? So that's my prediction.
+Well, I just think that people just will you know just create their own government and let the people have their rights, and instead of being, you know, banned by the government, right? So that's just my prediction.
 
 [02:27:18] Art Bell:  
 All right, and it'll be number 42. A little indistinct. So he thinks the government will be overthrown. You know, there's always that question of, well, you know, we're going to replace it with. I mean, messy as it is, what we have, I know it's a difficult juncture to be making this argument, but what we have still, messy as it is, has it's. I mean, it's worked. And it's in its own way, it's worked. No denying that. At least up until now, it's been pretty functional and has led us in a fairly decent direction. All of that is a very difficult argument under present circumstances. I know. West of the Rockies, you're on the air. Good morning.
