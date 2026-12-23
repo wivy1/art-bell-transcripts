@@ -970,7 +970,7 @@ No, not at all.
 Not at all.
 
 [00:57:03] Caller 1 (Randy):  
-Okay. My other question was: You're going to go public with this. What venue are you going to use to get this to the public? Were you going to use the media or newspapers?
+Okay. My other question was: You're going to go public with this. What venue are you going to use to get this to the public? Are you going to use the media or newspapers?
 
 [00:57:13] Jonathan Reed:  
 Well, we're attempting to use every venue possible that's committed to getting a positive statement out. We're not looking to make this fear-based. This is not about fear. It's about hope. It's about the new future that all of us have to embrace. The information that I have that is in the book, when people read it, will give them a great deal more to think about than what's been said at this time. There are events that are taking place in and around this show, Art's show, that are only starting now to happen. That are chronicled in the book. Art, you have the last chapter. There is a section in the last chapter that talks about answers that people need to know, and it's a list.
