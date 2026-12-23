@@ -98,7 +98,7 @@ That's the biblical interpretation, or what the Koran says. I hope I'm wrong, Ar
 It's that serious. That busy.
 
 [00:13:59] Peter Davenport:  
-It's pretty busy. It fluctuates from day to day, of course, but yesterday was very busy. This is what our listeners heard is only one report of the five reports we had. Five major reports, four of which were reporting triangular, very large triangular shaped objects. We took also another report from the state of Mississippi. Very good report from a gentleman who is a commercial pilot. He's a ham radio operator. He and his sons were standing outside at 23:12 Central Daylight Time last night, Tuesday night, and they saw a very very large object come at them.
+It's pretty busy. It fluctuates from day to day, of course, but yesterday was very busy. This is what our listeners have heard is only one report of the five reports we had. Five major reports, four of which were reporting triangular, very large triangular shaped objects. We took also another report from the state of Mississippi. Very good report from a gentleman who is a commercial pilot. He's a ham radio operator. He and his sons were standing outside at 23:12 Central Daylight Time last night, Tuesday night, and they saw a very very large object come at them.
 
 [00:14:40] Art Bell:  
 We've got time. Go ahead.
@@ -389,7 +389,7 @@ I'll look for it when-
 And then hopefully, and we're waiting to hear now, and then it will definitely be on Showtime afterwards.
 
 [00:41:51] Art Bell (recording):  
-On Showtime, right? Well, I'm not going to miss it as I don't miss a thing you do, Jane. I know you're busy, and I want to thank you. But one thing, there are a lot of people from all over the country and beyond getting ready to converge in the morning and Friday on Mackinac Island, and so you might have a word or two for them.
+On Showtime. All right. Well, I'm not going to miss it as I don't miss a thing you do, Jane. I know you're busy, and I want to thank you. But one thing, there are a lot of people from all over the country and beyond getting ready to converge in the morning and Friday on Mackinac Island, and so you might have a word or two for them.
 
 [00:42:11] Jane Seymour (recording):  
 Well, I really wish I could be with all of them. I am so upset that I didn't get to make it this year. I've sent a brief video message, so hopefully they'll put that up on the screen for everybody. And I will be there. I will find a way to get there one of these years. And I just thank you all for being supporters of Somewhere in Time. And let's see if we can't get it re-released as a feature because that would be so exciting for people to see it and to share it with this generation.
@@ -524,7 +524,7 @@ Yes, very much, sir. There was the crop circle, which I think Linda Moulton Howe
 What do you think crop circles are, Stuart?
 
 [01:02:54] Stuart Wilde:  
-Well, I don't know. I've been going there now for several years, and the best theory that anybody's come up with, and you've spoken to all the great experts, and I haven't. But you know there are so many films of these lights moving in the fields. Oh yeah. They're not vortices of wind. They're not. They're not people wandering around with planks and pieces of string and so on. Although there are certainly fake crop circles, there are definitely some kind of energy force that is pushing upon the crop. And if you walk in the crop circles, they're just bent over. They're not broken.
+Well, I don't know. I've been going there now for several years, and the best theory that anybody's come up with, and you've spoken to all the great experts, and I haven't. But you know there are so many films of these lights moving in the fields. Oh yeah. They're not vortices of wind. They're not. They're not people wandering around with planks and pieces of string and so on. Although there are certainly fake crop circles, they are definitely some kind of energy force that is pushing upon the crop. And if you walk in the crop circles, they're just bent over. They're not broken.
 
 [01:03:27] Art Bell:  
 Mm
@@ -1172,7 +1172,7 @@ Really?
 Just flat out wouldn't work. Then we go back down to the Mena House Hotel, which is at the bottom of the pyramid. Everything be working fine. Then we go back to the pyramid at six in the morning. This is before it's open for tourists, and we'd go through these all these experiments, and nothing would work again. And we did that for three days in a row, and we just quit on trying to work with the machinery. So there's a force in there, definitely without any shadow of a doubt.
 
 [01:58:31] Art Bell:  
-I was there and I had a tour. I went the same places you did, pretty much. But I was with Dr. Hawass, Zahi Hawass.
+I was there and I had a tour. I went to the same place as you did, pretty much. But I was with Dr. Hawass, Zahi Hawass.
 
 [01:58:39] Stuart Wilde:  
 Yes.
@@ -1517,7 +1517,7 @@ Yeah. Hi, Stuart. I wanted to ask you what you think you may see for the future 
 Well, I talk a lot about the death of the ego, and that's the death of this arrogant vision that says that we can expand and consume and pollute and control the planet. The planet has a mind. It has a feeling. You know, if you're familiar with the work of Lovelock, you know, it's Gaia. It has a feeling. It isn't going to allow us to carry on the way we're going. So at some point, I've got a feeling that the world will have to retract from this sort of massive hedonistic forward surging consumption come back to a more placid, you know, more organic, more natural way of living, so a correction's coming.
 
 [02:23:23] Caller 3:  
-I'll agree with you on that. If I may just ask one more quick question, you know, I've tried, I've read a lot of different things, and about this ancient technology. Do you see us discovering that, or do you think maybe like the Egyptian government will finally let us do something with discovering the pyramids and the pyramid technology? Art spoke about like the black box and all this kind of funny stuff. You have any comments on that?
+I'll agree with you on that. If I may just ask one more quick question, you know, I've tried, I've read a lot of different things, and about this ancient technology. Do you see us discovering that, or do you think maybe like the Egyptian government will finally let us do something with discovering the pyramids and the pyramid technology? Art spoke about like the black box and all this kind of funny stuff. Do you have any comments on that?
 
 [02:23:51] Stuart Wilde:  
 Well, I think so. I mean, Art and I were talking earlier on. You know, there's this trans-dimensional perception that is becoming more and more normal, and writers like myself that talk about it and that explain techniques are bringing people along to that place. I've got a feeling that the ancient knowledge isn't that far away from us, but perhaps we need more experimentation, a longer time to appraise what we already know, and then, of course, there are organisations that, you know, Art's in touch with that specialise in this transdimensional power source knowledge and so forth. And this secret knowledge is being uncovered; it isn't that secret anymore.
@@ -1541,7 +1541,7 @@ Hello.
 Hi there.
 
 [02:25:25] Caller 4:  
-Hi, Stuart. Your show is wonderful. I'm so so fascinated listening to you and listening to everybody calling in. My question is rather a personal one. I've been meditating quite a lot in the last, God, ever since I was maybe five or six years old. It's always come naturally to me. And as I got older, I took some classes in trance work and in you know deeper meditation techniques. And I had some extremely frightening experiences, mostly on my own actually. And they would happen before I'd go to bed. And it would be, I would be half awake and half asleep, but totally aware of my consciousness. And I would get this intense, almost painful sound in my ears, almost like a jet propeller trying to take off from my head.
+Hi, Stuart. Your show is wonderful. I'm just so fascinated listening to you and listening to everybody calling in. My question is rather a personal one. I've been meditating quite a lot in the last, God, ever since I was maybe five or six years old. It's always come naturally to me. And as I got older, I took some classes in trance work and in you know deeper meditation techniques. And I had some extremely frightening experiences, mostly on my own actually. And they would happen before I'd go to bed. And it would be, I would be half awake and half asleep, but totally aware of my consciousness. And I would get this intense, almost painful sound in my ears, almost like a jet propeller trying to take off from my head.
 
 [02:26:26] Stuart Wilde:  
 Right.
