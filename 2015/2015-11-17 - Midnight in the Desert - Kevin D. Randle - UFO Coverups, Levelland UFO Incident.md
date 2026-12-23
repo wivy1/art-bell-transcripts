@@ -606,7 +606,7 @@ But the thing is, when if you watch the news conference, which of course I did,
 I did too.
 
 [01:05:49] Kevin D. Randle:  
-You could see the reporters laughing at them.
+You can see the reporters laughing at them.
 
 [01:05:51] Art Bell:  
 I know.
@@ -865,7 +865,7 @@ You mean a Dyson sphere, right?
 Yeah, yes, Dyson sphere. Sorry, they had the last I had heard on them, seen it on that, is they were estimating that they had an oblate spheroid star, which was pulsing and looking rather strange, and they had graphed out some graphs indicating what they had estimated this would look like in the laboratory, compared it to the graphs seen and recorded from spatial observations. In my own personal background, is in sciences and chemistry and things like that, looking at graphs and traces of hyperons, leptons, everything.
 
 [01:35:13] Art Bell:  
-Okay, but you're not telling me anything new. I was aware of what they've got and the graphs. I've seen them. We have them up on the website. So what's new?
+Okay, but you're not telling me anything new. I was aware of what they've got and the graphs. I've seen them. We had them up on the website. So what's new?
 
 [01:35:24] Caller 1:  
 Oh, yeah, I did. I did not believe those graphs really coincided with each other. The question is: Does he believe this oblate spheroid possibility, or is it nothing but misconjecture and disinformation?
