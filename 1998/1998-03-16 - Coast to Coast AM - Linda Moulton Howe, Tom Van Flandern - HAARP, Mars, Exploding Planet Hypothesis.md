@@ -1027,22 +1027,22 @@ And so far, that's not panning out with the observational evidence. On my websit
 [02:15:41] Art Bell:  
 All right. So, folks, you should go to my website immediately. I really mean this. And scroll on down to the guest names. You will see Dr. Van Flandern's name there. Click on that. You'll go right over to his website, which is fascinating. East of the Rockies, you're on the air with Dr. Van Flandern. Where are you, please? Hello.
 
-[02:16:03] Caller 3 (Frederick Werner):  
+[02:16:03] Caller 3:  
 Hello, calling from Madison, New Hampshire.
 
 [02:16:05] Art Bell:  
 Yes, sir.
 
-[02:16:06] Caller 3 (Frederick Werner):  
-Yeah, this is, uh, Professor Frederick Werner, retired research professor of physics from Xavier University in Cincinnati.
+[02:16:06] Caller 3:  
+I'm a professor from Xavier University in Cincinnati.
 
 [02:16:10] Art Bell:  
 Yes, sir.
 
-[02:16:10] Caller 3 (Frederick Werner):  
+[02:16:10] Caller 3:  
 Oh, yes. How are you? I, I just, I thought occurred, this business about the Great Stone Face or Old Man of the Mountain in New Hampshire. I think it's just a rock formation, but
 
-[02:16:22] Caller 3 (Frederick Werner):  
+[02:16:22] Caller 3:  
 it sure does look like a human face when you look at it from just the right angle. That's just a side remark I make that people might be able to test various criteria of whether it's natural or not. by using that example. But interestingly, if you once get evolution going any way you can, however you get it going, however you get it going, then of course it can go ahead and do things if you have the time. They're utterly fantastic because it can develop and develop. Now, to some of our graduate students, oh, about three decades ago, about cosmic engineering, the idea that you take the matter around a star instead of having concentrating small planets, from that star over a much larger area, rather than letting all of most of it, all of it go by missing the small surface of little globes. And he went so far as to suggest that if you had it spread out into large spheres, so you captured most of it, then evidence that there's such were going on would be you'd have a dim heat coming off from the outside of that because the energy would be being used along the way instead of allowing most of it to fly on by. Now, if evolution works and it works anywhere, then you wouldn't disintegrate by say electromagnetic radiation by say Walsh waves, which are not subject to the effects, as Professor John Hart pointed out quite some time ago, and you would then want to communicate the choice of one in four, choice of one in four, choice of one in four business. that way. And so, if you wanted to tell somebody in some distant place how to make something, how to put together, you'd give an operational definition of the molecules by transmitting through Walsh waves, which'd be invulnerable to the Doppler shift.
 
 [02:18:20] Art Bell:  
@@ -1051,19 +1051,19 @@ Excuse me. Excuse me, Doctor Tom. Can you translate that for us?
 [02:18:27] Tom Van Flandern:  
 A little bit too much too fast.
 
-[02:18:32] Caller 3 (Frederick Werner):  
+[02:18:32] Caller 3:  
 Well, all right. The idea of cosmic engineering that those who cosmic engineer would not want to let the power, the energy being released by a star, lose it. So you'd want to spread the matter out, which was eventually available to you, maybe in the form of planets, spread it out in a very thin, uh, but wide area, uh, uh, energy absorbers and users, rather than let it go by. Now the evidence that Professor Peterson pointed out was that of such things, then you'd have the glow, the dim glow of the, uh, large sphere of these energy using, surface-using, uh, uh, operations, the cosmic engineered ones, rather than just having the matter concentrated so tiny and losing most of it, and so you might be able to see evidence that such is going on. I say if there is such going on, and evolution is going there, and you want to send the specs, so to speak, of how to do this around, uh, you would send that specs by giving operational definitions of how to make things through a choice of one in four, choice of one in four, choice of one in four. Triplets, say, and do it that way, and use Walsh waves
 
 [02:19:50] Art Bell:  
 All right, Doctor. Doctor, you've sa—
 
-[02:19:52] Caller 3 (Frederick Werner):  
+[02:19:52] Caller 3:  
 rather than sine waves because they're—
 
 [02:19:53] Art Bell:  
 Yes, Doctor. Excuse me, Doctor. You, you, Doctor.
 
-[02:19:55] Caller 3 (Frederick Werner):  
+[02:19:55] Caller 3:  
 affected by the Doppler shift.
 
 [02:19:57] Art Bell:  
