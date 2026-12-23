@@ -1516,7 +1516,7 @@ And we were just so in shock.
 And you all remember it the same way now,
 
 [01:28:02] Caller 16 (Murray):  
-Exactly, exactly. One of my friends after this quit school. I'm like, it changed their lives completely.
+Exactly, exactly. One of my friends after this quit school. I'm like, it changed our lives completely.
 
 [01:28:09] Art Bell:  
 I'm sure it would. You know, that's into a. How would you describe that? You, it's like you walked into no, because there were several of them. So a different world opened up in front of you, different creatures, different. Perhaps a different dimension. I really don't know how to describe what I just heard. That's really weird stuff. A several entities of some sort. Just a whole collage of them. Maybe that's a bevy of them. You're on the air, Ghost to Ghost AM '05. Hi.
