@@ -1968,7 +1968,7 @@ Or some way, a PO box, or some way to get in touch with you.
 All right, email. Yeah, email is Ghost Wolf at Wolf Lodge dot org. It's Ghost Wolf at Wolf Lodge dot org. And the post office address would be PO Box one zero nine six one zero nine six Spokane Washington nine nine two zero eight Spokane Washington nine nine two zero eight.
 
 [04:08:12] Caller 13 (Daniel):  
-All right. Well, for about the last few I've been working with Inner Technology. So over over about the last eight months, I've been receiving really clear visions about what I've perceived going on underneath this quickening. Like I've seen, ultimately, the creation of a sort of like neo civilization. So basically, I've been seeing like the formation of like some kind of like nonprofit organization, like whose goal would ultimately ultimately be like the creation of a sort of like global education, research, and design center for planetary management development.
+All right. Well, for about the last few years I've been working with Inner Technology. So over over about the last eight months, I've been receiving really clear visions about what I've perceived going on underneath this quickening. Like I've seen, ultimately, the creation of a sort of like neo civilization. So basically, I've been seeing like the formation of like some kind of like nonprofit organization, like whose goal would ultimately ultimately be like the creation of a sort of like global education, research, and design center for planetary management development.
 
 [04:08:49] Art Bell:  
 Wow.
@@ -2354,10 +2354,10 @@ I saw you last year here in Mesa and Arizona at the Prophecy Conference.
 Yes.
 
 [04:40:27] Caller 23 (Carol):  
-And I've got the same goosebumps and my hair standing on end is like it was then. Great
+And I've got the same goosebumps and my hair standing on the end just like it was then. It was a great
 
-[04:40:32] Robert Ghost Wolf:  
-Show!
+[04:40:32] Caller 23 (Carol):  
+show.
 
 [04:40:33] Caller 23 (Carol):  
 Yeah, it it was phenomenal. here in in Arizona, in the Valley of the Sun, there was an ancient people known as the Hohokam. Are you familiar with them?
@@ -2554,7 +2554,7 @@ I really appreciate your show. Thank you. And I I believe your name is Wolf. Gho
 Yes.
 
 [04:49:46] Caller 27 (Bill):  
-My question is, man. Okay. The quickening. The part I want to speak about the quickening. A lot of people speak has spoken about this when I was a child about the San Siqueo Bay area that falling into the ocean. Is it anything as far as the premonition that you have upon that right there?
+My question is, man. Okay. The quickening. The part I want to speak about the quickening. A lot of people speak has spoken about this when I was a child about the San Francisco Bay Area that falling into the ocean. Is it anything as far as the premonition that you have upon that right there?
 
 [04:50:04] Art Bell:  
 All right. Well, let's ask. Yeah. A lot of people talk about California cracking off, falling off, all the rest of it. Is there any a prophecy you know of that supports that, Robert?
