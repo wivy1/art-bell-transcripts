@@ -838,7 +838,19 @@ How you doing?
 You already asked that.
 
 [00:55:31] Caller 15:  
-I know. That's why I call myself a freak. Anyway, listen. I have a book from back in '86, put out by Brad Steiger. Yes. Called the True Psychic Enquirer. Right. Are you familiar with that?
+I know. That's why I call myself a freak. Anyway, listen. I have a book from back in '86, put out by Brad Steiger.
+
+[00:55:41] Art Bell:  
+Yes.
+
+[00:55:41] Caller 15:  
+Called the True Psychic Enquirer.
+
+[00:55:43] Art Bell:  
+Right.
+
+[00:55:44] Caller 15:  
+Are you familiar with that?
 
 [00:55:45] Art Bell:  
 Brad's good friend. Oh, really? I don't know that particular book. He has written like about 140 books.
