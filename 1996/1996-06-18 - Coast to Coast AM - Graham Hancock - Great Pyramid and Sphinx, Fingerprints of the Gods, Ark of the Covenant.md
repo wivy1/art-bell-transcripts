@@ -653,10 +653,10 @@ I understand. A contemporary caveat for you. Did you see a movie called Stargate
 Yes, indeed, I saw Stargate.
 
 [01:33:11] Art Bell:  
-Good. And
+Good.
 
 [01:33:12] Graham Hancock:  
-I saw the first twelve minutes of Stargate, and I which are about the only minutes of the film that are really any good.
+And I saw the first twelve minutes of Stargate, and I which are about the only minutes of the film that are really any good.
 
 [01:33:18] Art Bell:  
 And

@@ -2102,10 +2102,10 @@ So why haven't they turned out to be better friends then?
 I don't know. I don't know the answer to that. But it's inconceivable. It's why there was no science in any other culture. I mean, the Chinese and the had had you know wonderful technology achievements, but they didn't have true science.
 
 [02:39:09] Art Bell:  
-That's true. I mean, that really is true. When you look at it, none of the other world's religions
+That's true. I mean, that really is true. When you look at it, none of the other world's religions yielded science.
 
 [02:39:17] James Gardner:  
-Yielded science. None of them.
+None of them.
 
 [02:39:20] Art Bell:  
 Of course, of course. While it's not a religion, the communists did pretty well.
