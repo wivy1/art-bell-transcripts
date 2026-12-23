@@ -399,7 +399,7 @@ Okay, well, bless their hearts for having us on the air. Okay, very quickly, we'
 We're doing good. I own two homes here. I own one in Hilo and one about five miles north of Hilo, and it - we sustained a little bit of damage in both homes, just drywall cracks, things like that. A friend above me, he lives about a mile above me on the same road. He had a lot of personal property damage. In other words, things that were attached to walls, shelves, TVs flying around, things like that. So he, for some reason, his area up there got hit just a little bit harder than down here below. I'm below him.
 
 [00:39:23] Art Bell:  
-Depends a lot of times, John, on the ground beneath you. Thank you very much for the report, and Stan, we are short on time. What a day, huh?
+Depends a lot of times, John, on the ground beneath you. Thank you very much for the report. And, Stan, we are short on time. What a day, huh?
 
 [00:39:32] Stan Deyo:  
 Yes, I don't know whether they've got power enough to look at the website, but as you know, for some time Holly's had a whole thing up there on emergency preparedness for particular things like earthquake. Some very good practical suggestions there. We don't have time to say over the air, but like you know, what kind of stuff you need to put together.
@@ -408,10 +408,10 @@ Yes, I don't know whether they've got power enough to look at the website, but a
 All right, we've got a link to Stan's website. Stan, we've got to go. Thank you so very, very much on short notice for coming on the program.
 
 [00:39:58] Stan Deyo:  
-Not a problem. Good talking to you again, Art.
+Not a problem. Good talking to you again, Art. Take care.
 
 [00:40:00] Art Bell:  
-Thank you. Take care, Stan. Yeah, we sort of switched spots in the world. He was in Australia. Now here I am in the Far East, to be specific, Manila. This is Coast to Coast AM. I'm Art Bell. We'll be right back. You are indeed. Good morning, afternoon, or evening, wherever you are. We're covering breaking news right now. At about 7:07 in the morning, the Hawaiian Islands experienced a 6.6 earthquake off the main island. It's a very unusual quake in that it's not the normal tectonic shift, but rather was attributed to the weight of the volcanoes. If you can believe that on the land below the ocean, very strange earthquake with a very strange series of aftershocks following it. Now, before going to my guest Peter Ward, I'm going to very quickly because people have been kind enough to call in from the islands. I'm going to try and clear these calls, and then we will go to our guest. Wildcard Line Three. Check that. I hit four. Wildcard Line Three. You're on the air. Hello.
+Take care, Stan. Yeah, we sort of switched spots in the world. He was in Australia. Now here I am in the Far East, to be specific, Manila. This is Coast to Coast AM. I'm Art Bell. We'll be right back. You are indeed. Good morning, afternoon, or evening, wherever you are. We're covering breaking news right now. At about 7:07 in the morning, the Hawaiian Islands experienced a 6.6 earthquake off the main island. It's a very unusual quake in that it's not the normal tectonic shift, but rather was attributed to the weight of the volcanoes. If you can believe that on the land below the ocean, very strange earthquake with a very strange series of aftershocks following it. Now, before going to my guest Peter Ward, I'm going to very quickly because people have been kind enough to call in from the islands. I'm going to try and clear these calls, and then we will go to our guest. Wildcard Line Three. Check that. I hit four. Wildcard Line Three. You're on the air. Hello.
 
 [00:41:09] Caller 6 (Kelby):  
 Hi. Is this me?
