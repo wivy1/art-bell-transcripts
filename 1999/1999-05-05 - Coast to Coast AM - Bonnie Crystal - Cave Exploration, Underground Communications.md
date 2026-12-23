@@ -976,7 +976,7 @@ A great movie.
 It was a great movie, actually, in a lot of ways. But what the hell's underground? I mean, when you really get that far underground, is there- Does it begin to get hot? Does it start to get colder? Does it get wet? Does it get dry? A million questions. What's down there?
 
 [01:16:27] Bonnie Crystal:  
-Well, I have some pictures of what's down there on my website for those who want to go to it. But really, the key thing to remember is that there's all kinds of different caves, and some of them are very, very cold, and some of them are very, very hot. And some places, like when we go to volcanic caves, such as out in the Pacific, there are some islands with- which have active volcanoes on them, and we go in these caves and we go down there and they get very, very hot. And some of the ones that I've been in there, close to where the magma is flowing.
+Well, I have some pictures of what's down there on my website for those who want to go to it. But really, the key thing to remember is that there's all kinds of different caves, and some of them are very, very cold, and some of them are very, very hot. And some places, like when we go to volcanic caves, such as out in the Pacific, there are some islands with- which have active volcanoes on them, and we go in these caves and we go down there and they get very, very hot. And some of the ones that I've been in there are close to where the magma is flowing.
 
 [01:17:03] Art Bell:  
 Really?
@@ -1267,7 +1267,7 @@ It is, and it's something that has been looked at in the way of space travel and
 Do you have any sense of why that would be?
 
 [01:34:14] Bonnie Crystal:  
-I don't really know for sure. As a scientist, I can imagine that maybe it's our way of preservation of the species to be able to have a longer day, and therefore to deal with the day as being a 24-hour day. We can do the 24-hour day with more energy than we could if we were to have a 30-hour day. I'm just guessing.
+I don't really know for sure. As a scientist, I can imagine that maybe it's our way of preservation of the species to be able to have a longer day, and therefore to deal with the day as being a 24-hour day. We can do the 24-hour day with more energy than we could if we were to have a 30-hour day. It's just guessing.
 
 [01:34:46] Art Bell:  
 Boy, there is so much we don't know, and apparently so much we don't know about our own Earth. Why has there been so relatively little money spent from government agencies to NASA to whatever, to go into space, and it's not- And I love the space program. I'm certainly not against that in any way. But why hasn't there been at least something on a par with that, looking into our own Earth?
@@ -2008,7 +2008,7 @@ Don't forget life forms.
 Yeah, maybe what Bonnie has found in some of these caves if she's got some pictures of something that might resemble that kind of a scene as well.
 
 [02:18:25] Art Bell:  
-We sort of covered that a little earlier, but the answer to the question is yes. There is microbial life, and maybe a lot more. Actually, a lot more that Bonnie's already identified, way down deep here in our Earth. And so it would make sense where there is heat, where there is energy, there's probably going to be life. And so, under the surface of Europa, for example, it's probably quite likely there's some kind of life. And that's, you know, that's close in. That's near us.
+We sort of covered that a little earlier, but the answer to the question is yes. There is microbial life, and maybe a lot more. Actually, a lot more that Bonnie's already identified, way down deep here on our Earth. And so it would make sense where there is heat, where there is energy, there's probably going to be life. And so, under the surface of Europa, for example, it's probably quite likely there's some kind of life. And that's, you know, that's close in. That's near us.
 
 [02:19:02] Bonnie Crystal:  
 And if there is life up there, it's likely to be in the caves that are on those moons or planets.
@@ -2470,7 +2470,7 @@ Did you ever figure out what it was?
 We never did.
 
 [02:45:37] Art Bell:  
-Because we've had some pretty strange reports of underground hums. We have them near me. Taos, New Mexico, has had one that still remains a mystery. So serious that a friend of mine-I've told this story before-in the other side of town here, Bonnie, built a porch, and you know he sunk the two-by-fours or whatever they were into the ground to build the porch. And when he did that, the hum that he would get at night was so bad that he couldn't sleep. And so there are things that go on underground that we just don't know about, aren't there?
+Because we've had some pretty strange reports of underground hums. We have them near me. Taos, New Mexico, has had one that still remains a mystery. So serious that a friend of mine-I've told this story before, on the other side of town here, Bonnie, built a porch, and you know he sunk the two-by-fours or whatever they were into the ground to build the porch. And when he did that, the hum that he would get at night was so bad that he couldn't sleep. And so there are things that go on underground that we just don't know about, aren't there?
 
 [02:46:18] Bonnie Crystal:  
 Certainly, that's a possibility that there is something man-made that's causing this. Maybe it's something having to do with secret projects or something. I know that, for instance, you have a lot of things about Area 51 on your program, Art.
@@ -2914,7 +2914,7 @@ I couldn't really say exactly. One of the things that cavers don't give out exac
 What about here near where I am? It's a place called Crystal.
 
 [03:08:20] Bonnie Crystal:  
-Oh yeah, there's definitely caves around there, and you know some of the caves around there are actually fairly dangerous. I don't know which ones you are talking about. There are, but-
+Oh yeah, there's definitely caves around there, and you know some of the caves around there are actually fairly dangerous. I don't know which ones you were talking about there, Art. But-
 
 [03:08:32] Art Bell:  
 Well, there's one there with a seemingly bottomless pit filled with water and with a pupfish, the endangered pupfish.
