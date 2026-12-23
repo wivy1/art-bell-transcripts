@@ -2584,7 +2584,7 @@ Big ones, yeah.
 Yes, and I was wondering, at the- especially at the lower levels, do you run across many poisonous species of insect or animal life?
 
 [02:52:39] Bonnie Crystal:  
-Ah. Yes, I have. Fortunately, none of them have stung me yet. But in the tropics, where you have jungle caves, some of these jungle caves have some of the most life forms as far as crawly animals and that sort of thing. You find in this one area, like place where I was in Borneo, where there was- in the cave there were these fire centipedes.
+Ah. Yes, I have. Fortunately, none of them have stung me yet. But in the tropics, where you have jungle caves, some of these jungle caves have some of the most life forms as far as crawly animals and that sort of thing. You find in this one area, like the place where I was in Borneo, where there was- in the cave there were these fire centipedes.
 
 [02:53:13] Art Bell:  
 Fire centipedes.
