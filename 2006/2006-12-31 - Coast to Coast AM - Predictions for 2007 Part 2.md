@@ -1137,7 +1137,7 @@ Okay, there she is. That's Airyn. In a moment, back to predictions for the year 
 Art, I love your wife. She's a sweetheart, and happy, happy to her too. Bless her heart. But I wanted to say, and I'm serious in this. Not since the time of The Grapes of Wrath, you know, the John Steinbeck movie. But I see a drought, a major drought, a dust bowl from Texas all the way up into the Canadian border line, even, and people will be displaced and moved because of it. And but the flip side is where you're at, it's going to become a wetland with even new rivers.
 
 [01:24:39] Art Bell:  
-Well, my new wife, she'd enjoy that.
+Well, my new wife would she enjoy that?
 
 [01:24:42] Caller 28 (Diana):  
 Yeah. Happy New Year to you, sweetie,

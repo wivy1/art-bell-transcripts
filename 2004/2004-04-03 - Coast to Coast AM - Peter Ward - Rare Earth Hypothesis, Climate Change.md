@@ -705,7 +705,7 @@ That's what I would do geopolitically.
 There are many ways, of course, in which it can end for Earth, and one is asteroids. I mean, you can't leave them out. They did, we think, take out the dinosaurs. So, what are the odds?
 
 [01:16:36] Peter Ward:  
-Well, actually, they're pretty good. But you asked me earlier in the conversation why I had the temerity to write a book that suggests that complex life is fairly rare, and part of that is based on studies that we've done and other colleagues. We examine the galaxy as a whole, and we ask the question: Are there better and worse neighborhoods in the galaxy? And one of these relates to asteroid impact. It turns out that there are regions of the galaxy where you would have a lower asteroid impact, and regions where you'd have a much higher impact. The farther away from the center you are, the safer you are.
+Well, actually, they're pretty good. But you asked me earlier in the conversation why I had the temerity to write a book that would suggest that complex life is fairly rare, and part of that is based on studies that we've done and other colleagues. We examine the galaxy as a whole, and we ask the question: Are there better and worse neighborhoods in the galaxy? And one of these relates to asteroid impact. It turns out that there are regions of the galaxy where you would have a lower asteroid impact, and regions where you'd have a much higher impact. The farther away from the center you are, the safer you are.
 
 [01:17:11] Art Bell:  
 Well, we're quite a ways out there.
