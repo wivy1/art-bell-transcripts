@@ -115,7 +115,7 @@ Yeah, it was either a great story or it was real. It was either a great story or
 Yep.
 
 [00:32:15] Art Bell:  
-All right. Okay. Thank you very much. I approached it absolutely honestly, and so if there if it was fake, if it was somebody's made up story, it was a damn good one. But I can assure you that I approached it honestly at the time. And yes, the debunkers went to work on that. The debunkers went to work on Mel's Hole. The debunkers have gone to work. In fact, on every major story that we have reported, the debunkers take it as their personal job to find holes, make holes, or otherwise just say it cannot be. Let's go to Steve on West of the Rockies line in California.
+All right. Okay, thank you very much. I approached it absolutely honestly, and so if there if it was fake, if it was somebody's made up story, it was a damn good one. But I can assure you that I approached it honestly at the time. And yes, the debunkers went to work on that. The debunkers went to work on Mel's Hole. The debunkers have gone to work. In fact, on every major story that we have reported, the debunkers take it as their personal job to find holes, make holes, or otherwise just say it cannot be. Let's go to Steve on West of the Rockies line in California.
 
 [00:32:54] Caller 3 (Steve):  
 Hi, Art.
@@ -1286,4 +1286,4 @@ Peter, we've got we've got to stop there. We're absolutely out of time. Your spe
 Thank you very much. Bye bye.
 
 [02:38:51] Art Bell:  
-You have a good night, ladies and gentlemen. We will be back tomorrow evening with a brilliant man, and among other things, we will talk about time travel. From Manila in the typhoon-ravaged Philippines. I'm Art Bell. Good night, all.
+You have a good night. Ladies and gentlemen, we will be back tomorrow evening with a brilliant man, and among other things, we will talk about time travel. From Manila in the typhoon-ravaged Philippines. I'm Art Bell. Good night, all.
