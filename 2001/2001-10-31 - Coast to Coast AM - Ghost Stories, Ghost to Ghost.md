@@ -1210,7 +1210,13 @@ Oh yeah, that's not the end of the story.
 Okay, go ahead.
 
 [00:57:25] Caller 11 (Dave):  
-About nine months later, maybe nine to ten months later, it's beginning to be fall. You know, I live in Ohio; it was probably late summer, right? But it was fallish.
+About nine months later, maybe nine to ten months later, it's beginning to be fall. You know, I live in Ohio; it was probably late summer.
+
+[00:57:33] Art Bell:  
+Right.
+
+[00:57:34] Caller 11 (Dave):  
+But it was fallish.
 
 [00:57:35] Art Bell:  
 Yes.
@@ -1279,7 +1285,13 @@ I thought it was real.
 No, and I can't continue with the call if you don't. So.
 
 [01:01:10] Caller 12 (Alan):  
-Okay. I guess it began when I was six years old. I would swear there was something in my closet. I would watch my closet doors. Okay. I knew the exact width of that my closet door was open. Right. Okay.
+Okay. I guess it began when I was six years old. I would swear there was something in my closet. I would watch my closet doors. Okay. I knew the exact width of that my closet door was open.
+
+[01:01:26] Art Bell:  
+Right.
+
+[01:01:27] Caller 12 (Alan):  
+Okay.
 
 [01:01:27] Art Bell:  
 Right.
