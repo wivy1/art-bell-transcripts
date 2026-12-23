@@ -1897,7 +1897,7 @@ Stumbled onto it.
 Okay, east of the Rockies, you're on the air with Jim Berkland. Hello.
 
 [02:19:55] Caller 15:  
-Yes, I have four quick questions for you and your guests.
+Yes, I have four quick questions for you and your guest.
 
 [02:19:58] Art Bell:  
 Four might be too many.

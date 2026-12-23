@@ -334,7 +334,7 @@ Said that I did not know. What year did he die?
 Oh gee, what's it been now? I don't know. I'd have to look it up. It's been - it's what, three or four years ago now?
 
 [00:27:09] Caller 1:  
-Yeah, very, very intriguing man. I saw The Exorcist as a child and scared the hell out of me. And you know, you just go on and you think it's all hocus pocus. But there's something in that man in his interview. He's very believable.
+Yeah, very, very intriguing man. I saw The Exorcist as a child and scared the hell out of me. And you know, you just go on and you think it's all hocus pocus. But there's something in that man in his interview, very believable.
 
 [00:27:24] Art Bell:  
 Thank you very much. There was no hocus pocus involved in Father Malachi Martin. None at all. Let me see. Father Malachi Martin, born July 23, 1921, ordained August 15 of 1954, and passed away July 27. There you go, of 1999. So, it's been a while. He was an incredible, incredible man, definitely one of a kind. Wildcard line, you're on the air. Hi.
@@ -376,7 +376,7 @@ The symmetry won't quit because there was a moment from last night and tonight, 
 Well, maybe it is, maybe it isn't. I don't know, but I do know that the subject we're going to tackle tonight with Nick Cook, Hunt for Zero Point. You know, our planet's in trouble. Energy-wise, we're in really big trouble, and there is going to have to be something like this, if not zero point, then something like it. And maybe there is no replacement for it. Maybe that's what we must find, an energy source that is all around us. I've had some hint with the experiments that I've done here that it's every- it's very real. I don't know. I've just got hints of it. You know, I've got as you know, five acres of antenna up here, a very, very large antenna, on thirteen towers, and there is an unaccountably large amount of voltage that is always present on this antenna. On clear, calm, sunny days, you can measure that voltage as well as you can on stormy days. Measuring it on stormy days carries a significant risk with it, so I don't really do that. But even on the clean, clear, windless, cloudless days, that energy is always present, and so there's something to it all. It's Tesla-like. It's zero point. It's something. But there is definitely an energy that perhaps we can tap. Well, hopefully we can tap. East of the Rockies, you're on the air. Hi.
 
 [00:31:38] Caller 3 (Ian):  
-Yes. Hi, Art. This is Ian. I'm known also by Rahi on the World Wide Web. I want to talk about the lights there over Arizona.
+Yes. Hi, Art. This is Ian, known also by Rahi on the World Wide Web. I want to talk about the lights there over Arizona.
 
 [00:31:48] Art Bell:  
 Yes.
