@@ -1384,7 +1384,7 @@ I just- this is probably a pretty good segue. My name is Henry. I'm calling from
 Kauai, in Hawaii. Yes, sir.
 
 [01:56:02] Stephen Simon:  
-You're one of the few people listening. It's earlier than-
+You're one of the few people listening. It's earlier than us.
 
 [01:56:05] Art Bell:  
 Hold on, that was a double, Stephen.
@@ -2065,7 +2065,7 @@ And well, it is. It happened to me personally, and it's changed my life. And I k
 Well, as he has said, without we're trying not to give out phone number or even an address because they are so swamped with stuff. But if you want him to read it, I think his answer was, "You'll find a way to find him."
 
 [02:36:46] Stephen Simon:  
-That's right. You know, people have. It's not a great mystery. You know, there's not a booming film business in North Dakota, so we're not in North Dakota. It's not that difficult. No, no, no, no slight meant to North Dakota. It's not that difficult to find us if you're meant to find us. But what I would really suggest is that you try to find somebody who is a lawyer or an agent or somebody along those lines who can help you get your idea down on paper and get it organized and get it protected from copyright infringements and things like that. And then try to find the proper people read it, and if we are the proper people, you will find its way to us. I can tell you that we are developing something now that we are definitely going to make. That found its way to us by somebody who just heard about us and decided that he wanted to find us, and he did, and he sent us a script. And it took us two months to read it, and it was one of the few that we've read that we really like, and we're actually going to wind up making that film. So these things do happen. But it's-
+That's right. You know, people have. It's not a great mystery. You know, there's not a booming film business in North Dakota, so we're not in North Dakota. It's not that difficult. No, no, no, no slight meant to North Dakota. It's not that difficult to find us if you're meant to find us. But what I would really suggest is that you try to find somebody who is a lawyer or an agent or somebody along those lines who can help you get your idea down on paper and get it organized and get it protected from copyright infringements and things like that. And then try to find the proper people to read it, and if we are the proper people, you will find its way to us. I can tell you that we are developing something now that we are definitely going to make. That found its way to us by somebody who just heard about us and decided that he wanted to find us, and he did, and he sent us a script. And it took us two months to read it, and it was one of the few that we've read that we really like, and we're actually going to wind up making that film. So these things do happen. But it's-
 
 [02:37:58] Art Bell:  
 You must have the same problem I do. When I was on one radio station for many, many years, I could always read the material. I would get emails or faxes or whatever letters. I could always take care of it all myself. Now I'm on nearly 500 radio stations, and it's all overwhelming, and my wife helps as best she can. But you know what? I still have to do it myself.
