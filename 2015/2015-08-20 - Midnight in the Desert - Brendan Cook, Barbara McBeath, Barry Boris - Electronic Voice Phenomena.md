@@ -53,7 +53,7 @@ That is correct.
 Nothing special is done. We should tell you the GIS. There's a lot of new listeners. I mean, it's been years. So, the GIS is an organization of how many now?
 
 [00:08:38] Brendan Cook:  
-Ah, still the same five.
+It's still the same five.
 
 [00:08:40] Art Bell:  
 Five.
@@ -1925,8 +1925,8 @@ Actually, I was working a lot of swing shift and late shifts, so I, you know, ha
 [01:35:02] Art Bell:  
 I understand.
 
-[01:35:04] Barbara McBeath:  
-He's retired now.
+[01:35:04] Barry Boris:  
+I'm retired now.
 
 [01:35:05] Art Bell:  
 You're retired.
