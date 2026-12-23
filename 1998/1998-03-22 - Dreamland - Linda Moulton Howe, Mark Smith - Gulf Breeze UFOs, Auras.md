@@ -104,7 +104,7 @@ So it was lengthy.
 And in those ten seconds, explain that shape, which was very interesting.
 
 [00:11:30] Don Rash:  
-It was well, like a lens shaped, maybe an eye, pointed on either side, thick in the middle, traveling across the sky. I couldn't hear a thing, didn't see anything else, no airplanes, no clouds, birds. Tilted to its side, right up onto its axis, and remained at that position for a few seconds.
+It was well, like a lens shape, maybe an eye, pointed on either side, thick in the middle, traveling across the sky. I couldn't hear a thing, didn't see anything else, no airplanes, no clouds, birds. Tilted to its side, right up onto its axis, and remained at that position for a few seconds.
 
 [00:11:55] Art Bell:  
 So in other words, it was for a moment or a few seconds stable, as in hovering.
@@ -167,7 +167,7 @@ Well, when I first saw it as a when it was a big ball of light, I thought that m
 Sure.
 
 [00:15:40] Cindy Rash:  
-But then when it blinked out. Then you realized what you had, right? Because it wasn't like there was any clouds between my eyes and it just disappeared and wasn't there. And then it just started twinkling and got closer and brighter. And I don't know if we were under it or it was over us, but we were connected, and it was definitely round and it had these perimeter lights that seemed to be moving and shifting fluidly around it. Right. And there must have been because I know that bridge. There must have been at least maybe fifty, a hundred cars. Had to be. Well, I you know that had to be. It's definitely a UFO, unidentified flying object. I've never seen any planes like that.
+But then when it blinked out. Then you realized what you had, right? Because it wasn't like there was any clouds between my eyes and it. And it just disappeared and wasn't there. And then it just started twinkling and got closer and brighter. And I don't know if we were under it or it was over us, but we were connected, and it was definitely round and it had these perimeter lights that seemed to be moving and shifting fluidly around it. Right. And there must have been because I know that bridge. There must have been at least maybe fifty, a hundred cars. Had to be. Well, I you know that had to be. It's definitely a UFO, unidentified flying object. I've never seen any planes like that.
 
 [00:16:29] Art Bell:  
 Were cars slowing? Were people, other people, seemingly seeing the same thing?
@@ -1010,7 +1010,7 @@ Right.
 When I had the picture developed, one of the picture, only one of the pictures, okay. All the other pictures came out perfectly. There was like a tower of light. It's like a white flame. It was bigger at the bottom, and it went narrow up like in a smoke, kind of like a Christmas tree.
 
 [01:45:44] Mark Smith:  
-I was going to ask. It was a triangular in shape. You say it was triangular.
+I was going to ask, was it triangular in shape? You say it was triangular?
 
 [01:45:48] Caller 2:  
 Yeah, yeah. But it was really narrow. Okay, not so much like triangle, but you know, really narrow and tall.
