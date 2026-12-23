@@ -3013,7 +3013,7 @@ It's a big mistake.
 Disgusting.
 
 [03:22:36] Caller 39:  
-Well, it seems romantic, and you light candles and everything. It's a...
+Well, it seems romantic, and you like candles and everything. It's a...
 
 [03:22:39] Art Bell:  
 Yeah. It's a terrible, terrible idea.
