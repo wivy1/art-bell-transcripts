@@ -1134,7 +1134,7 @@ Thank you.
 Yeah, I wanted to know if it was possible. I know you've been bringing a lot of the good things from the past shows back again, and I'd like to know if we could possibly do a mass concentration experiment for some positive results to happen. And also, I have another comment. I have a question about what happened between you and Jimmy Church. He's claiming now that your famous phone call was a fake by a person who called in, and he's claiming that he did it as a hoax.
 
 [01:02:58] Art Bell:  
-I have no idea, Jimmy Church is. Oh, let's see. One thing at a time here. He's a guy who claimed that he had this deep association with me, sir. That I called him all the time. I listened to his show constantly, and he was filling in for me and all this kind of stuff. And it was all baloney. I had talked to him one time in my life, and one time only on the phone in a group call. That was it. But it's he. The way he sounded, the postings he was making, it was like he was part of my genetic family or something.
+I have no idea, Jimmy Church is. Oh, let's see. One thing at a time here. He's a guy who claimed that he had this deep association with me, sir. That I called him all the time. I listened to his show constantly, and he was filling in for me and all this kind of stuff. And it was all baloney. I had talked to him one time in my life, and one time only on the phone in a group call. That was it. But it's he. The way he sounded and the postings he was making, it was like he was part of my genetic family or something.
 
 [01:03:33] Caller 15 (Daniel):  
 Yeah,
