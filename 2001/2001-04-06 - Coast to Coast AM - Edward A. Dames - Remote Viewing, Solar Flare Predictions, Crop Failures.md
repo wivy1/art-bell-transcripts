@@ -59,7 +59,7 @@ OBEs.
 OBEs, yes. This thing of sleep paralysis, I get it frequently. There's a cause. It's very annoying, but not the end of the world for me. I when I'm in it, I can barely get enough control sometimes to get my covers off, shake them off, get my feet over the edge, hang my head low, like you know when you're going to faint or something. And then there's the little woozy thing.
 
 [00:17:51] Art Bell:  
-Yeah. Well, you're like me. You don't really welcome this at all. It feels like.
+Yeah. Well, see, you're like me. You don't really welcome this at all. It feels like.
 
 [00:17:55] Caller 2 (Nick):  
 Well, it comes in my case. It comes from eating fruit preserves or pie, like those cheap Hostess's things you get in the five and dime.
@@ -617,7 +617,7 @@ Cool. I'll try and be brief here. I'm just talking to you by candlelight here be
 All right, you're drifting a little here. The '87 UFO.
 
 [00:38:33] Caller 7 (Scott):  
-Yeah, yeah. It was a large metallic disc, kind of goldish around, kind of a gold goldish tint to it. Oh. And it just was huge, and there was somebody else with me when I saw it, and so I knew I wasn't just seeing something. So we I he didn't see it at first, and I say, man, you know, look north from here. Keep looking north because I just saw something. I was a corner of my eye, and it just went jamming. And we looked down there, and it just did a. It didn't need to do this. It kind of like winked or waved at us. It just kind of did a kind of a-
+Yeah, yeah. It was a large metallic disc, kind of goldish around, kind of a gold goldish tint to it. Oh. And it just was huge, and there was somebody else with me when I saw it, and so I knew I wasn't just seeing something. So we I he didn't see it at first, and I say, man, you know, look north from here. Keep looking north because I just saw something out of the corner of my eye, and it just went jamming. And we looked down there, and it just did a. It didn't need to do this. It kind of like winked or waved at us. It just kind of did a kind of a-
 
 [00:39:13] Art Bell:  
 Kind of like when a plane wiggles its wings in recognition, right? It wiggled its little sides.
