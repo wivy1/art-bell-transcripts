@@ -610,7 +610,7 @@ Hello, Mike.
 [00:27:06] Caller 8 (Mike):  
 I got a question about stem cell research. Are we going too far in our scientific endeavors?
 
-[00:27:44] Art Bell:  
+[00:27:15] Art Bell:  
 You know, Mike, I'm almost convinced that there is no such thing as too far, and you're not going to stop science. You're just not going to stop science. And science has proven to us, given every opportunity, that even if it's chancy, even if it's a button they might push or something they might do that would endanger the larger population, their egos are bigger than whatever perceived danger they've got, and they will plunge ahead and do it.
 
 [00:27:46] Caller 8 (Mike):  
