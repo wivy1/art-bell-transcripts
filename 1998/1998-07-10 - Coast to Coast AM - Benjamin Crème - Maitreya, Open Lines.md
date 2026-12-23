@@ -2870,7 +2870,7 @@ No.
 I mean, that's an awfully big. You know, I've done a lot of study on this guy in the last year and a half, and
 
 [02:59:00] Art Bell:  
-I don't even think we ought to pay our dues. I mean, as far as I'm concerned,
+I don't even think we had to pay our dues. I mean, as far as I'm concerned,
 
 [02:59:04] Caller 30 (Jeffrey):  
 I totally agree.

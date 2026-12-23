@@ -2750,7 +2750,7 @@ All right. Thank you. You bet. Take care. Now you're gonna have to give me a lit
 Good morning, Art. This is Ron in Sioux Falls. Listen to the Crystal Award-winning KWSN Sioux Falls Talk Radio with an attitude.
 
 [03:11:52] Art Bell:  
-Man, that's the way to do it.
+Yeah, and that's the way to do it.
 
 [03:11:54] Caller 37 (Ron):  
 How you doing?

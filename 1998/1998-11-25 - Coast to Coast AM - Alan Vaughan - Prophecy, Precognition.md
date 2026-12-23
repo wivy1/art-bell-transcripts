@@ -52,7 +52,7 @@ Yep, I just received it yesterday.
 And okay, good. Well, Monty.
 
 [00:25:09] Caller 1 (Monty):  
-Man, it's great.
+And it's great.
 
 [00:25:11] Art Bell:  
 It is the single most powerful AM radio ever produced. I have never seen anything like it.
