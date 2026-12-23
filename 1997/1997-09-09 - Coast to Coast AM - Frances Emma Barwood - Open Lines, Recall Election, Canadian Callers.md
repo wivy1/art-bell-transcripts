@@ -140,7 +140,7 @@ Well, that's where the Marian apparition is.
 Well, I'll tell you, I just lost my husband over the weekend, and you're a great source of comfort to me.
 
 [00:29:57] Art Bell:  
-Well, I'm glad, thank you, and I'm sorry for your loss.
+Well, I'm glad, thank you, Ann. I'm sorry for your loss.
 
 [00:30:00] Caller 3 (Ann):  
 Thank you very much. I really enjoyed hearing Al Taylor. He was very wonderful, I thought, and I have a question about your book, *The Quickening*.
@@ -530,7 +530,7 @@ Well, oh yes. Maybe, as a matter of fact, tomorrow.
 Tomorrow, maybe. Maybe tomorrow, you should go in, and when the question part comes up, when you can ask if you could possibly revisit the question of the lights over Phoenix.
 
 [00:46:08] Frances Emma Barwood:  
-Well, you know, tomorrow, and matter of fact, our regular policy session should have been today, but they cancelled it because it's election day, and next Tuesday would have been the next policy session, and those are the sessions that are on TV, and those are the ones we can ask the questions at, and that one was cancelled, so all we've got is a formal session tomorrow and a formal session next week.
+Well, you know, tomorrow, and as a matter of fact, our regular policy session should have been today, but they cancelled it because it's election day, and next Tuesday would have been the next policy session, and those are the sessions that are on TV, and those are the ones we can ask the questions at, and that one was cancelled, so all we've got is a formal session tomorrow and a formal session next week.
 
 [00:46:31] Art Bell:  
 I see.
@@ -563,7 +563,7 @@ Take care, Frances.
 Thank you.
 
 [00:48:04] Art Bell:  
-All right, that's Frances Emma Barwood victorious in the recall election, and I'm sure the ramifications of that one are going to be rattling around real hard in Phoenix talk radio tomorrow. Ah, yes. All right, back to open lines in a moment. God, that's great. Back to open lines in a second. Right now, would you like to be rich? Have you ever thought much about that? Actually, my response is not really. You know, as long as I have enough money to be comfortable, I am happy. And if the money comes, fine. You know, I'll put it somewhere. A working a nine to five regular old job is not going to get you rich. It'll let you live. Won't do much for you in retirement. But you'll get by for now. What I'm suggesting is that you begin to make some moves yourself to take care of your own situation, and Ken Roberts Company can help you do that with a course in how to trade in commodities. It works. I'm telling you, it works. Coffee beans, cattle, that kind of thing. The media has perhaps made it kind of a dirty word, commodities, but it's not. More people lose money than make it. If you want to be in the group that makes consistently makes money in commodities, then you're going to have to investigate what Ken Roberts offers. It is a course in which, as you learn, you invest on paper, and only when you know you're doing the right thing and you're going to make money, do you switch and use money. I'm flooded with faxes from people who say they've made a lot of money, and in all this time, one complaint, one complaint, and that came from a guy who frankly admitted that he probably did something different when he switched over and began using money. You know, got nervous. So this works. All they're offering here is information free. No obligation. Audio tape. Complete report explains the whole thing. The number to call is 1-888-GOLD-KRC. What's that number? 1-888. G as in gold. O as in, well, I'm not going to do all that. G O L D, gold, you know, the glittery stuff. And K R C as in Ken Roberts Company. Free call, free information. Sit down, read it, and decide for yourself. All right. In a moment, it's going to be back to open lines. Where's my GMX anyway? Where's my GMX? Supposed to be running a GMX spot right now, cheap spot, and it's gone. Gone, gone, gone. Well, look for it. In the meantime, I'll answer the phone. West of the Rockies, you're on the air. Hello. Hello there. No, you're not. East of the Rockies, you're on the air. Good morning. Hi. Hi.
+All right, that's Frances Emma Barwood victorious in the recall election, and I'm sure the ramifications of that one are going to be rattling around real hard in Phoenix talk radio tomorrow. Ah, yes. All right, back to open lines in a moment. God, that's great. Back to open lines in a second. Right now, would you like to be rich? Have you ever thought much about that? Actually, my response is not really. You know, as long as I have enough money to be comfortable, I am happy. And if the money comes, fine. You know, I'll put it somewhere. A working a nine to five regular old job is not going to get you rich. It'll let you live. Won't do much for you in retirement. But you'll get by for now. What I'm suggesting is that you begin to make some moves yourself to take care of your own situation, and Ken Roberts Company can help you do that with a course in how to trade in commodities. It works. I'm telling you, it works. Coffee beans, cattle, that kind of thing. The media has perhaps made it kind of a dirty word, commodities, but it's not. More people lose money than make it. If you want to be in the group that makes consistently makes money in commodities, then you're going to have to investigate what Ken Roberts offers. It is a course in which, as you learn, you invest on paper, and only when you know you're doing the right thing and you're going to make money, do you switch and use money. I'm flooded with faxes from people who say they've made a lot of money, and in all this time, one complaint, one complaint, and that came from a guy who frankly admitted that he probably did something different when he switched over and began using money. You know, got nervous. So this works. All they're offering here is information free. No obligation. Audio tape. Complete report explains the whole thing. The number to call is 1-888-GOLD-KRC. What's that number? 1-888. G as in gold. O as in, well, I'm not going to do all that. G O L D, gold, you know, the glittery stuff. And K R C as in Ken Roberts Company. Free call, free information. Sit down, read it, and decide for yourself. All right. In a moment, it's going to be back to open lines. Where's my GMX anyway? Where's my GMX? Supposed to be running a GMX spot right now, cheap spot, and it's gone. Gone, gone, gone. Well, I'll look for it. In the meantime, I'll answer the phone. West of the Rockies, you're on the air. Hello. Hello there. No, you're not. East of the Rockies, you're on the air. Good morning. Hi. Hi.
 
 [00:51:28] Caller 8:  
 Is this the Art Bell show?
@@ -1256,7 +1256,7 @@ North.
 Yes.
 
 [01:41:56] Caller 18 (Sandra):  
-And as I passed through Everett, I noticed some extremely bright lights that were rather low to the ground, and I watched them for quite a while. And they went from the west side of the freeway to the east side of the freeway when I blinked, and I could see them going farther down, away from me. Then, and I was kind of wondering, did anyone else see this last night, or is it just, was it just me?
+And as I passed through Everett, I noticed some extremely bright, bright lights that were rather low to the ground, and I watched them for quite a while. And they went from the west side of the freeway to the east side of the freeway when I blinked, and I could see them going farther down, away from me. Then, and I was kind of wondering, did anyone else see this last night, or is it just, was it just me?
 
 [01:42:29] Art Bell:  
 Did anybody what?
@@ -1313,7 +1313,7 @@ Good morning, Art.
 How are you?
 
 [01:43:10] Caller 19:  
-I'm fine. I'm calling from Montreal.
+I'm fine. I'm phoning from Montreal.
 
 [01:43:12] Art Bell:  
 Montreal, Canada.
@@ -1913,7 +1913,7 @@ Hello. I'm calling from Vancouver.
 Vancouver, out west. Yes, sir.
 
 [02:04:57] Caller 24:  
-First time caller, and I have a question for you. Basically, on CNN a few months ago, I heard a news about an archaeological find out in Japan, off of Okinawa.
+First time caller, and I have a question for you. Basically, on CNN a few months ago, I heard some news about an archaeological find out in Japan, off of Okinawa.
 
 [02:05:10] Art Bell:  
 You've got it. They have located what appears to be a lost civilization in the waters off Japan and Okinawa, the Ryukyu Islands, and Linda Moulton Howe is going to be reporting on that, I believe, this next week, and they've got videotape on the way.
@@ -1970,7 +1970,7 @@ All right.
 On Dreamland, right?
 
 [02:06:25] Art Bell:  
-Ah, yes, sir. Alrighty. And then on Coast as well. Yes. Oh, yes. They've located artifacts under the ocean off Okinawa, off the Ryukyu Islands, not far from Japan, and these are clear, unambiguous buildings and archaeological finds. So something was there. East of the Rockies, you're on the air. Hi.
+Ah, yes, sir. Alrighty. And then on Coast as well. Yes. Oh, yes. They've located artifacts under the ocean off Okinawa, off the Ryukyu Islands, not far from Japan, and these are clear, unambiguous buildings and archaeological finds. So something, something was there. East of the Rockies, you're on the air. Hi.
 
 [02:06:51] Caller 25 (Patrick):  
 Hey, Art. How you doing?
