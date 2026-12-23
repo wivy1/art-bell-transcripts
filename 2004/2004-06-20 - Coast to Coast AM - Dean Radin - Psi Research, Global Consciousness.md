@@ -2100,10 +2100,10 @@ No, no, no, no, no, no, no. Paranoia would be perhaps a false fear of that.
 Yeah,
 
 [02:22:29] Art Bell:  
-I'm asking you in the real world whether you have any idea or have you wondered? Do people pay attention to this work?
+I'm asking you in the real world whether you have any idea or have you wondered?
 
 [02:22:37] Dean Radin:  
-Yes.
+Do people pay attention to this work? Yes.
 
 [02:22:41] Art Bell:  
 Well, I guess I meant more like, do you think you might have been surveilled when paying attention? Surveilling?
