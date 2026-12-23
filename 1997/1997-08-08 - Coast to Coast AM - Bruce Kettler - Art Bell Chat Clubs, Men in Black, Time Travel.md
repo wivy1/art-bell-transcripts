@@ -615,7 +615,13 @@ When, well, you know, it's funny. You said earlier you were going to turn that m
 And it's on again.
 
 [00:44:38] Art Bell:  
-And it's on again. And there is a little background noise associated with the machine. Uh huh. But it's tolerable. Now, so there are Men in Black.
+And it's on again. And there is a little background noise associated with the machine.
+
+[00:44:44] Caller 5:  
+Uh huh.
+
+[00:44:45] Art Bell:  
+But it's tolerable. Now, so there are Men in Black.
 
 [00:44:49] Caller 5:  
 Yes.
@@ -1077,7 +1083,10 @@ Yes.
 To us on Earth, you might think it means nothing, but on their calendar that they're using, it mean it was the first day of a particular month that they were using on their calendar. They chose that particular time to come here and try sort of like remind people that Phoenix needs to be looked at again. And when later in time, when the correct number of decades have passed, there will be new information revealed when the government declassifies about the Paradise Valley crash of '47. People will look at this, and they'll say, "Yes, they were trying to remind us to look back at Phoenix. They're trying to get you to look at it, so you will discover the earlier stuff."
 
 [00:59:41] Art Bell:  
-Well, I'm not sure that I'm fully satisfied with that answer. Oh, there's more.
+Well, I'm not sure that I'm fully satisfied with that answer.
+
+[00:59:45] Caller 5:  
+Oh, there's more.
 
 [00:59:46] Caller 5:  
 There's much more.
@@ -1161,7 +1170,13 @@ Yes.
 They are intended for the time being. All they want you to do is just copy them all down. Whatever you do, make sure you get a record of these things in their entirety. Get them in the correct order that they appeared in. Yes. And store them somewhere to where you can get to them later.
 
 [01:04:25] Art Bell:  
-So what you're saying is, later at some point when we have enough of them stored in sequence, they'll all make sense. No. No.
+So what you're saying is, later at some point when we have enough of them stored in sequence, they'll all make sense.
+
+[01:04:31] Caller 5:  
+No.
+
+[01:04:31] Art Bell:  
+No?
 
 [01:04:32] Caller 5:  
 But when you get the information brought back from, I guess I can say it, Cydonia. You will have the ability to put it all together.
@@ -3620,10 +3635,10 @@ Bye. You have a good night too. Until the bottom of the hour break.
 Good morning, everybody. We are very close to a severe weather situation here in the Nye County area, and apparently in Las Vegas, it's already hitting. I just got the following. Hello, Art. I just wanted to let you know the weather in Las Vegas right now is wild. I live ten miles south of the Rio Hotel and normally have an outstanding view of the Strip, but right now there's so much dirt in the air that I can't see any lights from the town. The only way I can tell it's not a blackout is because I can still see the Luxor light on the sky and the clouds. I've been here a while and I've never seen this. Very odd indeed. Thanks, Leon. P.S. By the way, KXNT in Las Vegas is off the air, nothing but static, and we can see lightning flashes like crazy to the east of us from here in Nye County. So obviously, it's wild times in the desert once again, folks. Also, I was trying to keep it lighter, but I just got a newspaper headline from Anchorage, the Anchorage Daily News, the main newspaper up there, and I'm not even going to read the story right now. It just follows on the heels of so many others like it. It says dead seabirds baffle experts. Front page, Anchorage Daily News. Dead seabirds baffle experts. Warmer bearing Gulf of Alaska water is one suspect in the mysterious die-off. I'm telling you guys right now, things are changing out there, and not necessarily for the better.
 
 [02:56:28] Art Bell:  
-I'll tell you something. One of my projects, and I've been meaning to do this for about two years, and I'm not going to wait much longer. I'm going to try to figure out how to get an outside microphone, a mounted here at the house. I do my show. A lot of people don't know it because I don't mention it that frequently. I do it from home, and there are a lot of interesting things that go on here, not limited to some of the violent storms we have. And a microphone would be really neat to have. Now, since I'm on at night, it would be a little difficult to get a camera out there. I've certainly considered it, and I may do it. And I may do it, and you know, the studio cam, I could pump outside shots to the net during the day, and that's something that I may fool with. I can easily do that. But having a microphone out there would be really neat. I could just bring it up on one of the board faders when something particularly neat was going on. We have a lot of very strange aircraft that pass over. We have a lot of the power just flickered here. We have a lot of strange things, strange goings on, and it would be neat to have a microphone outside that I could just bring up and listen. Actually, then we could all listen. East of the Rockies, you're on the air. Hi.
+I'll tell you something. One of my projects, and I've been meaning to do this for about two years, and I'm not going to wait much longer. I'm going to try to figure out how to get an outside microphone, a mounted here at the house. I do my show. A lot of people don't know it because I don't mention it that frequently. I do it from home, and there are a lot of interesting things that go on here, not limited to some of the violent storms we have. And a microphone would be really neat to have. Now, since I'm on at night, it would be a little difficult to get a camera out there. I've certainly considered it, and I may do it. And I may do it, and you know, the studio cam, I could pump outside shots to the net during the day, and that's something that I may fool with. I can easily do that. But having a microphone out there would be really neat. I could just bring it up on one of the board faders when something particularly neat was going on. We have a lot of very strange aircraft that pass over. We have a lot of the power just flickered here. We have a lot of strange things, strange goings on, and it would be neat to have a microphone outside that I could just bring up and listen. Actually, then we could all listen. East of the Rockies, you're on the air.
 
 [02:57:55] Caller 27 (James):  
-Art.
+Hi. Art.
 
 [02:57:55] Art Bell:  
 Yes.
