@@ -1934,7 +1934,7 @@ It is your opportunity to get in and ask Peter Ward a question. Man, what a prog
 That's where it is.
 
 [02:14:07] Art Bell:  
-Okay, you got to plug your book once in a while, Peter. Anyway, I've got a couple of fast blasts here before we go to the phone. That I thought I'd share with you. They may or may not. One applies to you, it seemingly, and the other may apply to both. Both of us. Ernest in Calgary says, "Die, you nasty American." I'm not sure who he's referring to there. And then Steve in Tucson, Arizona says, "Mr. Ward, self-proclaimed old communist. That's in quotes there. Doesn't offer many new solutions when asked. Oil sands, new scientific methods to extract the oil without harming the environment would solve our oil supply problem. What say you, Mister SUV Fuzzy Math Ward?"
+Okay, you've got to plug your book once in a while, Peter. Anyway, I've got a couple of fast blasts here before we go to the phone. That I thought I'd share with you. They may or may not. One applies to you, it seemingly, and the other may apply to both. Both of us. Ernest in Calgary says, "Die, you nasty American." I'm not sure who he's referring to there. And then Steve in Tucson, Arizona says, "Mr. Ward, self-proclaimed old communist. That's in quotes there. Doesn't offer many new solutions when asked. Oil sands, new scientific methods to extract the oil without harming the environment would solve our oil supply problem. What say you, Mister SUV Fuzzy Math Ward?"
 
 [02:14:54] Peter Ward:  
 Yeah, oil sand takes a lot of energy to get it out. That's the problem. Is it became so expensive just because it was a huge energy sink to get the energy. That seems like counterproductive to me.
