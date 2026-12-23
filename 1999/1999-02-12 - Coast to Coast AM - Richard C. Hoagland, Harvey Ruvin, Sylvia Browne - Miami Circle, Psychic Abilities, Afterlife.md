@@ -1518,7 +1518,7 @@ You know the part that I love the most that he said. He said, "I think why I've 
 Interesting. Now I've not heard him say that, but what he has said is that there are people, maybe like this last caller, that are perfectly possessed, and by that he meant they have made some kind of mental deal with the negative force to be given what they want in this life. He said they are the rich, they are the famous, they are the politicians who have been elected. They are people that you pass on the street. He said you can pass one on the street and you can feel it and know it when you're in their presence. What do you say?
 
 [02:19:18] Sylvia Browne:  
-But see, now he's talking about what we call the dark side of things, because there are such a thing as dark entities. I don't mean color; I mean people that did separate from the light, not just one Lucifer, but you see the caller that we had just a moment ago. If he was not a good person, he would never have called in and even been afraid. You see what I mean?
+But see, now he's talking about what we call the dark side of things, because there are such a thing as dark entities. I don't mean color; I mean people that did separate from the light, not just one Lucifer, but you see the caller that we had just a moment ago. If he was not a good person, he would never have called in and even been afraid. Do you see what I mean?
 
 [02:19:38] Art Bell:  
 He was a scared person.
