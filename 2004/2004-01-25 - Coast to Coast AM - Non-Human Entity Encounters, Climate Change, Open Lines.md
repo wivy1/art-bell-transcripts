@@ -645,7 +645,7 @@ It started with a series of dreams that I started having last January. Actually,
 Twilight zone. Yeah.
 
 [00:58:11] Caller 8 (David):  
-Exactly. And the first dream was a I mean extremely vivid. I had I felt her actually come down onto the bed. I could hear the coils in the bed creak. I could feel the sheets rustle. I could actually feel her kind of wrap around me. And it wasn't malicious. There wasn't any. Yeah, I couldn't feel any ill intent. It was just warm. It was comforting. And I thought to myself, okay, this is an interesting dream. He told my friends about it. Two weeks later, I have another dream along these lines. Two weeks later, another dream starts to become a pattern. And my friends initially think, okay, maybe he's just imagining things. And two or three months later, a friend of mine came over and just spent the night. And while she actually went to get into my bed, and just as she did, she consciously she's much more in tune with energies and spirits. She actually felt her sit down on the end of the bed with her. I wasn't even in the room at the time. She, you know, she went in the sat down on the bed and felt this spirit sit down on the bed with her.
+Exactly. And the first dream was a I mean extremely vivid. I had I felt her actually come down onto the bed. I could hear the coils in the bed creak. I could feel the sheets rustle. I could actually feel her kind of wrap around me. And it wasn't malicious. There wasn't any. Yeah, I couldn't feel any ill intent. It was just warm. It was comforting. And I thought to myself, okay, this is an interesting dream. He told my friends about it. Two weeks later, I have another dream along these lines. Two weeks later, another dream. It starts to become a pattern. And my friends initially think, okay, maybe he's just imagining things. And two or three months later, a friend of mine came over and just spent the night. And while she actually went to get into my bed, and just as she did, she consciously she's much more in tune with energies and spirits. She actually felt her sit down on the end of the bed with her. I wasn't even in the room at the time. She, you know, she went in the sat down on the bed and felt this spirit sit down on the bed with her.
 
 [00:59:22] Art Bell:  
 Oh,
@@ -1263,7 +1263,7 @@ Just wanted to talk to you about your music bumpers that you use.
 Yes,
 
 [01:23:17] Caller 17 (Steve):  
-I noticed for quite a while, and I think it may be resolved. I haven't noticed it as much lately. That you were only playing on the air, we were only hearing one channel.
+I had noticed for quite a while, and I think it may be resolved. I haven't noticed it as much lately. That you were only playing on the air, we were only hearing one channel.
 
 [01:23:30] Art Bell:  
 Yeah, that's true of a few of them.
