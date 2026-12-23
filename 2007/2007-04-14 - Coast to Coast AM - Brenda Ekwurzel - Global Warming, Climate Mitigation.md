@@ -37,7 +37,7 @@ Well, you've got a very good connection. It does not sound like you're on a cell
 No, I'm not. I have my speakerphone on because I was doing something while I was waiting for you to answer.
 
 [00:14:52] Art Bell:  
-All right. Well, listen. Thank you very much for the call. It's obvious that you are not responsible for killing any bees. I wonder if it really is cell phones, and what if it was cell phones? What if the scientists are correct, and it actually is cell phones killing bees? All right. Well, I'm going to have to have the cooperation for the moment of the people in California to get these calls on the air. Let's go to our West of the Rockies line and say good evening. You're on the air.
+All right. Well, listen, thank you very much for the call. It's obvious that you are not responsible for killing any bees. I wonder if it really is cell phones, and what if it was cell phones? What if the scientists are correct, and it actually is cell phones killing bees? All right. Well, I'm going to have to have the cooperation for the moment of the people in California to get these calls on the air. Let's go to our West of the Rockies line and say good evening. You're on the air.
 
 [00:15:27] Caller 2 (Barry):  
 Hi.
@@ -814,7 +814,7 @@ Well, doctor, if you would help me with this, based on your comments just now, i
 Okay, caller, that's a good one. I'm going to have to ask you to hold it there, but I hope you feel you had your say.
 
 [02:06:58] Caller 14 (Michael):  
-I do, Art, and Thank you very much, and we'll continue to listen, even if you go back over to Vegas.
+I do, Art, and thank you very much, and we'll continue to listen, even if you go back over to Vegas.
 
 [02:07:03] Art Bell:  
 Okay, he's right. They got it totally wrong for that year, doctor.
