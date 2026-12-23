@@ -216,7 +216,7 @@ Well, not really. I mean, that's a different set of circumstances. But just in g
 Yeah, clearly. I mean, you sound pretty sure about that.
 
 [00:41:14] Jason Martell:  
-Well, you know, when we look in, for instance, Peru, you know, where the Nazca lines are, since we bring that up, we have that wonderful figure of El Astronauta carved into a mountainside, and he's kind of, you know, they're waving hi to anybody that would see him. And any of those structures in Peru, like the runways, or what really intrigued me, are actually in the foothills, some of the mountains, right in that range in Bolivia. We find very large geometric patterns, and you can't see any of these. You can't see El Astronauta or any of the Nazca figurines, as most people know, unless you're in the sky in some type of conveyance that allows you to be above the surface of the ground.
+Well, you know, when we look in, for instance, Peru, you know, where the Nazca lines are, since we bring that up, we have that wonderful figure of El Astronauta carved into a mountainside, and he's kind of, you know, there waving hi to anybody that would see him. And any of those structures in Peru, like the runways, or what really intrigued me, are actually in the foothills, some of the mountains, right in that range in Bolivia. We find very large geometric patterns, and you can't see any of these. You can't see El Astronauta or any of the Nazca figurines, as most people know, unless you're in the sky in some type of conveyance that allows you to be above the surface of the ground.
 
 [00:41:57] Art Bell:  
 Yes.
