@@ -2047,7 +2047,7 @@ Oh, I see. Okay, my mistake. But anyway, they did allude to the time travel too,
 Yeah, they had that same experience.
 
 [02:21:05] Caller 23 (Sunshine):  
-Yeah, wonderful show. Thanks for having us.
+Yeah, wonderful show. Thanks for having it.
 
 [02:21:07] Art Bell:  
 All right, thanks for making the call and good morning on the toll-free line. You're on the air with John Lear. Hello. That was it, I guess, John. On the first-time caller line, you're on the air with John Lear. Hello.

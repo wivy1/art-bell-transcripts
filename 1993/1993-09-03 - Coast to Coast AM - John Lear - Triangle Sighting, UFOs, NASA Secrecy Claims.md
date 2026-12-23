@@ -240,7 +240,7 @@ But anyway, the bottom line was this Mars Observer was going to give us some ver
 How can they dare do that, John, or even suggest they're going to do that when it is taxpayer money that puts it up there? How can they do that?
 
 [00:33:47] John Lear:  
-And so Congress started under pressure from several groups and a lot of people started saying, "Wait a minute, we paid for this. We want to see more than a dozen pictures of Mars." And it got to be such a problem for NASA, they effectually, you know, in effect said, "Well, you know, okay, then, BS. You're not going to see anything."
+And so Congress started under pressure from several groups and a lot of people started saying, "Wait a minute, we paid for this. We want to see more than a dozen pictures of Mars." And it got to be such a problem for NASA, they eventually, you know, in effect said, "Well, you know, okay, then, BS. You're not going to see anything."
 
 [00:34:11] Art Bell:  
 Yeah.

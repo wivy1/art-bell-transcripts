@@ -2811,7 +2811,7 @@ Hi. I'm talking.
 Chris, turn your radio off, please.
 
 [01:55:08] Caller 20 (Chris):  
-Oh, I'm sorry. Hang on here. I've got to jump up.
+Oh, I'm sorry. Hang on here. I got to jump up.
 
 [01:55:11] Art Bell:  
 Why is this such a problem, ladies and gentlemen?
