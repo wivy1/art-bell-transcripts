@@ -2354,7 +2354,13 @@ Cool.
 Yes.
 
 [02:46:49] Art Bell:  
-You have turned it off, right? Off. That is good.
+You have turned it off, right?
+
+[02:46:50] Caller 32 (Molly):  
+It's off.
+
+[02:46:51] Art Bell:  
+That is good.
 
 [02:46:53] Caller 32 (Molly):  
 I'm. My name is Molly, and I'm calling from Lincoln, Nebraska.
