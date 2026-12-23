@@ -29,7 +29,7 @@ Yeah.
 I take it that. Well, I shouldn't take it. What was the first indication that you had? You had that something had occurred.
 
 [00:03:02] Jesse Marcel Jr.:  
-When my dad woke me up early in the morning to show us some debris that he brought in from the field out of Roswell, yeah, he, you know, he'd left earlier that day or maybe the day before. I don't really recall now. But when he came in, he came by the house. He woke my mother and myself up to look at some metal fragments and debris that he and another fellow found out there northwest of Roswell.
+Well, my dad woke me up early in the morning to show us some debris that he brought in from the field out of Roswell, yeah, he, you know, he'd left earlier that day or maybe the day before. I don't really recall now. But when he came in, he came by the house. He woke my mother and myself up to look at some metal fragments and debris that he and another fellow found out there northwest of Roswell.
 
 [00:03:29] Art Bell:  
 Can you remember what he actually said he had found?
@@ -119,7 +119,7 @@ No. Yeah. The only thing he mentioned was the debris. Said he had picked a porti
 Mm-hmm.
 
 [00:08:06] Jesse Marcel Jr.:  
-And they were heading into the airbase with the material, and since our house was on the way to the airbase, he swung by the house to show it to my mother myself as that he considered it to be so unusual.
+And they were heading into the airbase with the material, and since our house was on the way to the airbase, he swung by the house to show it to my mother and myself, as he considered it to be so unusual.
 
 [00:08:19] Art Bell:  
 Did he want us to look at it?
@@ -2032,7 +2032,7 @@ I have not yet.
 No.
 
 [01:52:00] Art Bell:  
-I have not yet. I'm sitting on a lot of things that I could be doing, and I am not doing. Thank you. I'll tell you. I've heard in the last two days, I've heard from CBS that wants to do a story. I got a call from CBS, matter of fact, today. Strange Universe, Hard Copy. Two other major networks that I can't mention. I have heard from more networks lately. I've heard from everybody but Peter Jennings. I haven't heard from ABC. Let me put it this way: I've heard from every major network save ABC. All of them want to do something or another, and I am just-I have just not been. You know me in television. I-I don't like TV, and these TV folks can't understand that. They just don't understand it, and and I-I know how they feel. I mean, it is their medium and their baby, but I have always felt-I really have always felt-and I really still do-and you know-they really try to tempt you. I mean, we're talking money here. They try to tempt you into doing television, and I don't think it's a good idea. And of course, I've been invited to a million of the UFO conferences, and I could be jetting all across the country all the time, and I haven't done that either. So I try to stay focused on what I'm doing here. And I have this feeling that if I go and try to do, you know, it's the Peter Principle that people will eventually rise to a level of incompetency or to a job for which they are not competent. And I like doing what I do here, and so I'm hesitant to go out and do other things. Maybe I'll someday get over that. I don't know, or maybe not. Wildcard line, you're on the air. Hello.
+I have not yet. I'm sitting on a lot of things that I could be doing, and I am not doing. Thank you. I'll tell you. I've heard in the last two days, I've heard from CBS that wants to do a story. I got a call from CBS, as a matter of fact, today. Strange Universe, Hard Copy. Two other major networks that I can't mention. I have heard from more networks lately. I've heard from everybody but Peter Jennings. I haven't heard from ABC. Let me put it this way: I've heard from every major network save ABC. All of them want to do something or another, and I am just-I have just not been. You know me in television. I-I don't like TV, and these TV folks can't understand that. They just don't understand it, and and I-I know how they feel. I mean, it is their medium and their baby, but I have always felt-I really have always felt-and I really still do-and you know-they really try to tempt you. I mean, we're talking money here. They try to tempt you into doing television, and I don't think it's a good idea. And of course, I've been invited to a million of the UFO conferences, and I could be jetting all across the country all the time, and I haven't done that either. So I try to stay focused on what I'm doing here. And I have this feeling that if I go and try to do, you know, it's the Peter Principle that people will eventually rise to a level of incompetency or to a job for which they are not competent. And I like doing what I do here, and so I'm hesitant to go out and do other things. Maybe I'll someday get over that. I don't know, or maybe not. Wildcard line, you're on the air. Hello.
 
 [01:54:05] Caller 18:  
 KQMS, Southern California.
@@ -3210,7 +3210,7 @@ We've been getting the snow most of the night.
 Really?
 
 [02:47:28] Caller 33 (Tim):  
-Yeah, about four inches out there. It's not sticking to the streets. The grass looks pretty packed down. So anyway, I've got a quick. Maybe
+Yeah, about four inches out there. It's not sticking to the streets. The grass looks pretty packed down. So anyway, I've got a quick question. Maybe
 
 [02:47:38] Art Bell:  
 It'll improve Elway's game.
