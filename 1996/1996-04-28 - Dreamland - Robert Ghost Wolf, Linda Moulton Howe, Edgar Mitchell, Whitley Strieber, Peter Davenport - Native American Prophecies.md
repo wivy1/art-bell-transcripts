@@ -991,10 +991,10 @@ Better in Nevada.
 Yeah.
 
 [01:34:27] Art Bell:  
-Well, occasionally there is a bright word east of the Rockies, you're on the air with Robert Ghost Wolf. Where are you calling from, please? Hello,
+Well, occasionally there is a bright word east of the Rockies, you're on the air with Robert Ghost Wolf. Where are you calling from, please?
 
 [01:34:33] Caller 7 (Mark):  
-Art. This is Mark from Collinsville, Illinois.
+Hello, Art. This is Mark from Collinsville, Illinois.
 
 [01:34:36] Art Bell:  
 Hi, Mark.
