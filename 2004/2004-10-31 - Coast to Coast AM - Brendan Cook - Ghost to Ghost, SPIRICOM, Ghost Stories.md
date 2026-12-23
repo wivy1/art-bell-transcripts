@@ -1826,7 +1826,7 @@ Take care. East of the Rockies, you're on the air. Hi.
 Hi there. It's my first time calling, so I'm a little bit nervous.
 
 [02:40:04] Art Bell:  
-Oh, that's right. Relax. Take a deep breath and fire away. What is your first name?
+Oh, that's all right. Relax. Take a deep breath and fire away. What is your first name?
 
 [02:40:09] Caller 26 (Chet):  
 My name is Chet.
