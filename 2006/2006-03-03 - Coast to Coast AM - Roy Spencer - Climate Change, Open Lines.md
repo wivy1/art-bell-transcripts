@@ -1144,7 +1144,7 @@ No, no way, Jose.
 Okay.
 
 [01:35:44] Art Bell:  
-No, you can't cat-proof things. Thank you very much, friend. Friend of mine's got a website called `thecatsdidit.com`. I think he calls it that, and `thecatsdidit.com`. And you know, things have been disappearing. Serious disappearances have occurred here at my house. Little things, some of them not so little, some of them absolutely annoying. And once they have disappeared, once a little cat mouth has carried whatever it is away, baby, you don't see it again. Now I have nowhere, I have no idea where these things might be going, land of the lost, for all I know. But somewhere there's a collection of stuff that these cats have taken away, and I'm going to find it one day or or not. On the international line, you're on the air. Good morning.
+No, you can't cat-proof things. Thank you very much. Friend of mine's got a website called `thecatsdidit.com`, I think. I think he calls it that, and `thecatsdidit.com`. And you know, things have been disappearing. Serious disappearances have occurred here at my house. Little things, some of them not so little, some of them absolutely annoying. And once they have disappeared, once a little cat mouth has carried whatever it is away, baby, you don't see it again. Now I have nowhere, I have no idea where these things might be going, land of the lost, for all I know. But somewhere there's a collection of stuff that these cats have taken away, and I'm going to find it one day or or not. On the international line, you're on the air. Good morning.
 
 [01:36:38] Caller 7 (Oscar):  
 Hello, Art. It's Oscar. I am the son of Satan, and I have some very interesting news for you tonight, Art.
