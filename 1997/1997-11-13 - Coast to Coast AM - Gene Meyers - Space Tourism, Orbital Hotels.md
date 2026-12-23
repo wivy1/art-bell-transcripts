@@ -209,7 +209,13 @@ And then using a device that TRW developed here, called kind of a robot forklift
 Most of so then in a way, could we compare it to, for example, a lot of people have been on trains when you move from one car to the next, there's sort of a little intersection that you open one door, there's a little intersection walk through and go into the next door. Would it be like that sort of?
 
 [00:37:21] Gene Meyers:  
-Yes, it would be very much like that. Only it would be rigid instead of flexible the way they are in trains. Right. So yeah, and again, these things have all been designed that's what struck me about this whole concept when I learned about it 15 years ago. That so much work has been done on it, and it's just been, you know, pushed aside. It's been left in the file cabinets of the aerospace companies.
+Yes, it would be very much like that. Only it would be rigid instead of flexible the way they are in trains.
+
+[00:37:26] Art Bell:  
+Right.
+
+[00:37:27] Gene Meyers:  
+So yeah, and again, these things have all been designed that's what struck me about this whole concept when I learned about it 15 years ago. That so much work has been done on it, and it's just been, you know, pushed aside. It's been left in the file cabinets of the aerospace companies.
 
 [00:37:44] Art Bell:  
 What about oxygen, air? What? How would you get enough up there? How would it sustain itself? Would they grow plants? What do you envision?
