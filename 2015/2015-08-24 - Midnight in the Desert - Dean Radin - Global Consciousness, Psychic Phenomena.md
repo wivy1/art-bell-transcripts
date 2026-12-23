@@ -1337,7 +1337,7 @@ Remember, when calling Midnight in the Desert, let the phone ring until-
 [01:48:15] Art Bell:  
 No, no, no, no, no. We've got a different setup now. Let's try this one.
 
-[01:48:17] Announcer (recording):  
+[01:48:17] Ross Mitchell (recording):  
 Midnight in the Desert doesn't screen calls. We trust you, but remember, the NSA, well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:48:34] Art Bell:  

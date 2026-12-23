@@ -370,7 +370,7 @@ But, but, but, but, but, Neale. For example, I am now a broadcaster, but my earl
 Well, it's not either/or. It could be both/and.
 
 [00:55:07] Art Bell:  
-Okay. There are times now. Life is nothing but a million choices, a million forks in the road, decisions, decisions, decisions. You can make the right ones. You can make the wrong ones. And if you listen to yourself carefully, intuitively, you inevitably make the right ones. That's what I believe to be true. But I don't know that I can ascribe those correct intuitive decisions to God. How do you?
+Okay. There are times now. Life is nothing but a million choices, a million forks in the road, decisions, decisions, decisions. You make the right ones. You make the wrong ones. And if you listen to yourself carefully, intuitively, you inevitably make the right ones. That's what I believe to be true. But I don't know that I can ascribe those correct intuitive decisions to God. How do you?
 
 [00:55:38] Neale Donald Walsch:  
 I ascribe them to God, and I have no need for anyone else to use that language. And I have no need for anyone else to go there with me. I simply wrote in these books what my experience was, and the description that I have honestly given them in my construction, in my experience, in my reality, it sure feels like God to me. And so I shared it that way, honestly and openly with people, saying to them, "I have no need for you to believe this. I'm not proselytizing. I'm not trying to convince anyone of anything, but I'm sharing the experience from the for what it's worth department." And two million people have said, "Hey, this is a fascinating piece of material." It's been translated into 24 languages, and it's selling around the world.
@@ -856,7 +856,7 @@ All right. Thank you very much for the call. What an interesting answer. We are 
 Sure.
 
 [01:56:30] Art Bell:  
-All right. Then so it shall be, as it is said. Neale Donald Walsch is my guest. He has a trilogy of books, a couple of which are just absolutely going nuts on the bestseller list nationwide. And if you're listening to them, perhaps you know why. Perhaps you'll be one of the ones going out to grab one of these books, sending it further up the list. Conversations with God: An Uncommon Dialogue.
+All right. Then so it shall be, as it is said. Neale Donald Walsch is my guest. He has a trilogy of books, a couple of which are just absolutely going nuts on the bestseller list nationwide. And if you're listening to him, perhaps you know why. Perhaps you'll be one of the ones going out to grab one of these books, sending it further up the list. Conversations with God: An Uncommon Dialogue.
 
 [01:57:16] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
