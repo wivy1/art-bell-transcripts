@@ -347,7 +347,7 @@ We will get to the telephone. So hang in there. Linda Godfrey is my guest. We're
 Is he? I'm sorry. Did he say about a show? I'm. I didn't quite understand.
 
 [00:48:15] Art Bell:  
-Okay, I'm partially Lumbee Indian. I'm very interested in where you think the show Hemlock Grove’s rules. Is there a show called Hemlock Grove? I don't know.
+Okay, "I'm partially Lumbee Indian, and I'm very interested in where you think the show Hemlock Grove’s rules." Is there a show called Hemlock Grove? I don't know.
 
 [00:48:26] Linda S. Godfrey:  
 I haven't seen it. I'm sorry.
