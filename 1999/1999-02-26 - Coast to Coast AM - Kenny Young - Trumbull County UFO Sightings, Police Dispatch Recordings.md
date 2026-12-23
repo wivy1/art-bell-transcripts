@@ -818,7 +818,7 @@ Thanks a lot, Art.
 Okay. So where do you want to pick this up now? You were commenting on their attitude at the beginning of this with the calls.
 
 [00:44:33] Kenny Young:  
-Right, right. Before the break, I was just going to make brief mention. I was traveling through Clermont County, Ohio, about maybe three years ago with a fellow researcher, Charles Stewart, and we were looking into a UFO sighting in that area. And while driving at night, we saw a star. But you know, when we first saw it, of course, we were kind of misled by this, and we stopped the car and we looked at it. So this, I'm saying this just to illustrate that stars can be misidentified. I'm guilty of that. I had that happen to me once.
+Right, right. Before the break, I was just going to make a brief mention. I was traveling through Clermont County, Ohio, about maybe three years ago with a fellow researcher, Charles Stewart, and we were looking into a UFO sighting in that area. And while driving at night, we saw a star. But you know, when we first saw it, of course, we were kind of misled by this, and we stopped the car and we looked at it. So this, I'm saying this just to illustrate that stars can be misidentified. I'm guilty of that. I had that happen to me once.
 
 [00:45:10] Art Bell:  
 Me too.
@@ -3752,7 +3752,7 @@ Yes.
 Well, you don't say hello out there anyway. You say hey.
 
 [02:31:34] Caller 9:  
-Hey. I was just listening to the show. I listen from the net, and I think the video stream is very cool.
+Hey. I was just listening to the show. I listened from the net, and I think the video stream is very cool.
 
 [02:31:45] Art Bell:  
 It is totally cool. Yes.
