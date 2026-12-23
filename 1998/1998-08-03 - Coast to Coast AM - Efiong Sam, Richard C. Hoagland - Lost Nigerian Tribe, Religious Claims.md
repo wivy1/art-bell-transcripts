@@ -1004,7 +1004,7 @@ At any time, Art. And I have a lot of things I can send to you.
 Please do that. All right. And I will pursue this. I, I'll pursue it. All right.
 
 [01:26:07] Efiong Sam:  
-I'm so glad you were.
+I'm so glad you will.
 
 [01:26:09] Art Bell:  
 All right, my friend. Thank you and good night. We'll be right back.
