@@ -314,7 +314,7 @@ Never. Never. I don't go to a movie if it's started. No, I don't like to know an
 Yeah, I know. A lot of people. Anyway.
 
 [00:38:12] Caller 6:  
-Anyway, what I want to, what I want to quickly say so you get on to the callers is, thank you for running the repeat of the broadband powerline thing.
+Anyway, what I want to, what I want to quickly say so you can get on to other callers is, thank you for running the repeat of the broadband powerline thing.
 
 [00:38:20] Art Bell:  
 Oh, you're very welcome.
