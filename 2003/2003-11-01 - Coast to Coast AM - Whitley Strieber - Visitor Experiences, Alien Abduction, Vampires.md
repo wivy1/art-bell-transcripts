@@ -2066,7 +2066,13 @@ Right.
 And then Bill Mallow, brilliant scientist, an impeccable reputation, one of the great leading material scientists of the world, is at Southwest Research Institute, superb equipment, contacts out the bazoo, and he'll do anything we ask, despite the fact that the director of Southwest says to him, our CIA client takes a dim view of this UFO research, and he gives us superb help. Analyzes implants for Doctor Roger Leir, even put me in a signals acquisition laboratory to try to get a signal out of this little bugger in my ear. It was a wonderful man. Another one, Jim Furing, works with Roger Leir, a brilliant man, a tremendous scientific reputation. Both of these men dead within three months of each other. One with a cancer of the pancreas that came out of nowhere. The other, Bill Mallow, with two different kinds of leukemia at the same time. No doctor, the doctors never seen anything like it before.
 
 [02:29:14] Art Bell:  
-All right. Well, I'm just saying that, and a lot more, and it goes on. There's a lot of talk going on, Whitley. A lot of talk, kind of private right now, but there's a lot of it. All right, from the High Desert, my guest is Whitley Strieber. We will go to phones when we get back. This, of course, in the nighttime, is Coast to Coast AM. Proud to be here. I'm Art Bell.
+All right.
+
+[02:29:14] Whitley Strieber:  
+Well, I'm just saying that, and a lot more, and it goes on.
+
+[02:29:18] Art Bell:  
+There's a lot of talk going on, Whitley. A lot of talk, kind of private right now, but there's a lot of it. All right, from the High Desert, my guest is Whitley Strieber. We will go to phones when we get back. This, of course, in the nighttime, is Coast to Coast AM. Proud to be here. I'm Art Bell.
 
 [02:31:07] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
