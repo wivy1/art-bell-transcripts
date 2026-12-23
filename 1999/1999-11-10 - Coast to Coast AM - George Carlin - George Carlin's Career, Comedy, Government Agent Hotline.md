@@ -1069,7 +1069,7 @@ I see.
 But but they were both very funny. My mother, who I did have in my life as a youngster, my mother could come home from work riding the bus in New York City, and she could tell you a story that happened. Something happened on the bus, and she could do three or four voices of the people, and she'd improve everything they said, and she'd always have a punchline, a great punchline. So there's a genetic strain, and and particularly I think the Irish have have a gift to that. And so I have pretty much I couldn't help it. I found that it got me a lot of attention and approval as a as a youngster. I lived kind of a lonesome life, which I enjoyed. But
 
 [01:27:45] Art Bell:  
-What about school? I mean, were you like that in school? Because that gets you in a lot of trouble.
+What about school? I mean, were you like that in school? Because I got in a lot of trouble.
 
 [01:27:49] George Carlin:  
 Oh, sure. I was a class clown.
