@@ -503,10 +503,10 @@ We believe we're going to see in the next couple of years. We may even hear of a
 Well, I was about to ask. I mean, are we going to see the Exxon fuel cell for your house, or porta paca, or the? In other words, are the oil companies going to be the ones to do this, or is it going to be despite them?
 
 [01:04:07] Gerald Celente:  
-It's going to be despite them. It's not in their best interest to have this happen. And by the way, go beyond the oil. Either way,
+It's going to be despite them. It's not in their best interest to have this happen. And by the way, go beyond the oil.
 
 [01:04:14] Art Bell:  
-Either way, Gerald.
+Either way. Either way, Gerald.
 
 [01:04:15] Gerald Celente:  
 Exactly.
@@ -1214,7 +1214,7 @@ And they went. There was a huge boom from the northeast end of the city, which i
 Huh. I. No. No. I've got a million messages from people in Colorado about these. Yeah.
 
 [02:12:40] Caller 8 (Jackie):  
-Yeah. And this is what really took me off on it, and I kind of went. Wait a minute. In the local news media, someone from NORAD was quoted as saying they don't track this type of thing. They have no information on it.
+Yeah. And this is what really ticked me off on it, and I kind of went. Wait a minute. In the local news media, someone from NORAD was quoted as saying they don't track this type of thing. They have no information on it.
 
 [02:12:58] Art Bell:  
 Well, lucky us, huh?
