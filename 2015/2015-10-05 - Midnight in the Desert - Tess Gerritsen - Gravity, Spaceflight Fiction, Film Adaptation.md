@@ -1848,7 +1848,7 @@ I haven't. I'm going to have to find that. Is that on YouTube?
 Yes. There's several versions now. Someone quickly tried to debunk it, but there's another video where they interviewed members of the band, and this was a real thing in Russia. They're still very, very scared about it. Talk about it.
 
 [02:11:50] Art Bell:  
-How would you find it on YouTube? I'd like to see it myself. I've never heard of this.
+How would you find it on YouTube? I don't see it myself. I've never heard of this.
 
 [02:11:54] Caller 10 (John):  
 I believe if you use the keywords hybrids. Hybrids eyes beam bright when lights go out during nightclub show.
