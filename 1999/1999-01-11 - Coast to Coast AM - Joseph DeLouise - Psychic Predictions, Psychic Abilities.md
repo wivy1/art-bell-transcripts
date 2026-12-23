@@ -2077,7 +2077,7 @@ I'm doing great.
 Doing all right.
 
 [02:15:32] Joseph DeLouise:  
-Right.
+All right.
 
 [02:15:33] Art Bell:  
 All right. Well, let's see what awaits then on the phones for you.
@@ -2518,7 +2518,7 @@ No, no, no, no. This is something else.
 Or demonic voices or whatever.
 
 [02:31:23] Caller 15 (Bill):  
-Well, it it's not exactly. I know what you're talking about. This is slightly different, and so many people started having so many problems that quietly went to sleep. I always had the feeling, through the years, that you and Mister Oates were going to have a falling out based on this. And I wonder what Mister DeLouise thinks if the voices that come on the reverse playing of the tapes are in fact not related to the people that are on the forward playing of the tapes. Could be some other forces.
+Well, it it's not exactly. I know what you're talking about. This is slightly different, and so many people started having so many problems that it quietly went to sleep. I always had the feeling, through the years, that you and Mister Oates were going to have a falling out based on this. And I wonder what Mister DeLouise thinks if the voices that come on the reverse playing of the tapes are in fact not related to the people that are on the forward playing of the tapes. Could be some other forces.
 
 [02:31:53] Art Bell:  
 All right. Well, I don't know. That's a question that would be utterly outside of Joseph's realm. So sorry about that. And by the way, regarding predictions that are made after the fact, I'm not very impressed. Predictions made after the occurrence, whatever it is, really are not too impressive. In other words, predicting a falling out between two people, or predicting an airplane crash-you know, like two or three days after it happens-it's just not all that impressive to me. All right, we'll take a break here at the bottom of the hour and do one more segment. Joseph DeLouise is my guest. This is Coast to Coast AM.
@@ -2593,7 +2593,10 @@ Captain Millennium.
 That's no Master Millennium.
 
 [02:36:57] Caller 16:  
-Master Millennium. Okay.
+Master Millennium.
+
+[02:36:58] Joseph DeLouise:  
+Okay.
 
 [02:36:59] Joseph DeLouise:  
 You created it. You created.
