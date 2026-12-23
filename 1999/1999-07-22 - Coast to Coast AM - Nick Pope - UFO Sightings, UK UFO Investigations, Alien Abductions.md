@@ -985,7 +985,7 @@ And - start. A routine night. I was working third shift, and I got a call. It wa
 Right.
 
 [01:29:47] Caller 6 (Scott):  
-And it was a routine call. In fact, I never even got out of my car. It lasted maybe a minute and a half, and I left. And this was like 1:30 in the morning. My next recollection was an hour and fifty minutes later, and I'd driven through out of my jurisdiction, our jurisdiction, through another city, and just inside a third city. I don't remember doing that. What I do remember is waking up.
+And it was a routine call. In fact, I never even got out of my car. It lasted maybe a minute and a half, and I left. And this was like 1:30 in the morning. My next recollection was about an hour and fifty minutes later, and I'd driven through out of my jurisdiction, our jurisdiction, through another city, and just inside a third city. I don't remember doing that. What I do remember is waking up.
 
 [01:30:19] Art Bell:  
 You were alone in the patrol car.
