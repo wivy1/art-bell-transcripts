@@ -381,7 +381,7 @@ So then, you believe if we were to be able to open the Ark of the Covenant, some
 We didn't even have to open it; we just had to find it and to make measurements. You know that will be enough to realize that this is something which is not from this planet. Look, in old Japan, about 800 BC, the first Japanese emperor, he believed himself, or he said about himself, he was one of the sons of these gods, so he was a child of the extraterrestrial. And he said that from his father, from his heavenly father, he received a sort of mirror. And with this mirror, it was possible that he could see what happened all over the thousands of islands in the Pacific Ocean. Now, when this emperor died, this mirror was buried with him in a tomb, and this tomb still exists, and the mirror is still in there. Now, what mirror is this? The problem is you cannot go there, comparable to the Ark of the Covenant, because it's a holy place of the Shinto religion, and they do not allow to examine this mirror.
 
 [00:15:46] Art Bell:  
-You believe that these extraterrestrials who were here did more than just dig for gold and other minerals? Do you believe that they tampered with the early human beings who were here, in fact, changing our course genetically or in some other way?
+Do you believe that these extraterrestrials who were here did more than just dig for gold and other minerals? Do you believe that they tampered with the early human beings who were here, in fact, changing our course genetically or in some other way?
 
 [00:16:08] Erich von Däniken:  
 This is one of the old theories of mine, and as older I became, in the meantime I'm 63 - I'm absolutely sure about this. On the one hand, we have evolution, and evolution tried to explain everything. Of course, we came from the family tribe of ape. There is no doubt; we can prove this. But we are the only intelligent being on Earth. Now we do not have time to make a definition of intelligence, but intelligence means also religion, means curiosity, means art, means painting, means music, and so on. So we are the only intelligent being on this planet. Now evolution explains this just as coincidence. It was selection, mutation, and so on. But the old holy scriptures on Earth, and every holy scripture, the olden, they say the gods created man according their own image. Now with our today's genetic knowledge, this makes perfectly sense. Just imagine an extraterrestrial crew arrives on this planet. They realize the planet is full of life. Now they chose one most advanced form of life, which was one of our primitive forefathers, so to say, Neanderthal man. From this one, they simply take a cell, and in the cell they make a genetical change. They change the basic in the DNA. What we are doing every day. Now the cell grows in a liquid of nutrition. Now after a certain time, they plant the cell into the womb of a female of the same species. The female will give birth to a child. Of course, the child has the evolution. I mean, the bones and the skeleton and everything of the family. But because of this artificial mutation, the child has something new which the rest of the family tree doesn't. Now, as soon as you want to have a new population, you need two of them: female and male. And what happened? You land in the legend of Adam and Eve and the Garden of Eden.
@@ -444,7 +444,7 @@ That's true, at least as long as we know it from our sciences, from the astronom
 Well, we have bad ants here in the desert. Red ones. They really sting.
 
 [00:27:08] Erich von Däniken:  
-Now, does one colony of ants has contact with another colony of ants? I don't know. Does the Swiss ants have any contact with the South American ants, although there are billions and billions of them? No. If a man like me, I would go to - was ist ein Ameisenhaufen? An anthill, and I would be very charming, and I take one small ant out and put it in a little glass, and then I go in my home and put this ant on my table and I photograph it, and then because I'm a nice guy, I put the ant back in the glass. I go back to the same anthill and I push the anthill again into the other animals. Now this specific ant would run around the anthill and would say, "I was abducted by an extra-ant form of life."
+Now, does one colony of ants have contact with another colony of ants? I don't know. Does the Swiss ants have any contact with the South American ants, although there are billions and billions of them? No. If a man like me, I would go to - was ist ein Ameisenhaufen? An anthill, and I would be very charming, and I take one small ant out and put it in a little glass, and then I go in my home and put this ant on my table and I photograph it, and then because I'm a nice guy, I put the ant back in the glass. I go back to the same anthill and I push the anthill again into the other animals. Now this specific ant would run around the anthill and would say, "I was abducted by an extra-ant form of life."
 
 [00:28:03] Art Bell:  
 Yes.
@@ -558,7 +558,7 @@ As civilized beings, we will not disturb them. We will not destroy them. We will
 Well, you're very optimistic because generally, when we discover number twos and threes, we give them television, radio, guns, TNT, the ability to make roads and burn down the rainforest, and so forth.
 
 [00:42:24] Erich von Däniken:  
-Well, I hope we have learned from all this in the past that in the future we will do it in a better way because we see the result what comes out.
+Well, I hope we have learned from all this in the past, but in the future, we will do it in a better way because we see the result what comes out.
 
 [00:42:31] Art Bell:  
 Do you believe there are many, many people who believe that there has been contact and there are people being contacted now? Do you think that is wishful thinking or that it could be true?
@@ -594,7 +594,7 @@ Of course.
 I'm sure they're very curious. So, line one, first-time caller line, actually, you're on the air with Erich von Däniken. Hello.
 
 [00:44:19] Caller 1 (Dan):  
-Hi. How you doing, Art?
+Hi. How are you doing, Art?
 
 [00:44:20] Art Bell:  
 Fine.
