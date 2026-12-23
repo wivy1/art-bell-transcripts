@@ -324,7 +324,7 @@ So I was thinking, what you had Joe Nickell on the other day?
 Yes. Where are you, by the way?
 
 [00:24:17] Caller 1:  
-Oh, from Pittsburgh.
+Oh, I'm from Pittsburgh.
 
 [00:24:18] Art Bell:  
 Pittsburgh. Great. Yes, I had Joe Nickell on. Doctor Nickell, actually.
@@ -348,7 +348,7 @@ My comment on that show was, doesn't it seem weird to you? I don't know how you 
 I didn't pick him.
 
 [00:24:38] Caller 1:  
-Oh, okay. So that makes it even more so. It seems to me really strange that of the people to come on to your show, they would pick to send somebody who had never even listened to your show.
+Oh, okay. So that makes it even more so. It seems to me really strange that of the people to come on to your show, they would pick to send somebody who would never even listen to your show.
 
 [00:24:48] Art Bell:  
 I thought it strange myself.
@@ -375,7 +375,7 @@ I have nothing to say. You're absolutely correct.
 It was just - I thought maybe, you know, if I - if you had picked him, maybe you just didn't, like, know. But I mean, if they -
 
 [00:25:38] Art Bell:  
-Oh no, no, no, no, no. Listen, I - what I did, so that you and everybody else might know, the fellow who contacted me and said, "Guess what, Art? We're giving you this award from CSICOP," is the same fellow that I called when I said, "Okay, you guys want to have somebody on?" And he said, "Okay, let me find the right person, the best person be on." And so they came up with him, not me.
+Oh no, no, no, no, no. Listen, I - what I did, so that you and everybody else might know, the fellow who contacted me and said, "Guess what, Art? We're giving you this award from CSICOP," is the same fellow that I called when I said, "Okay, you guys want to have somebody on?" And he said, "Okay, let me find the right person, the best person to be on." And so they came up with him, not me.
 
 [00:26:03] Caller 1:  
 Yeah. Well, I think you did a really good job.
@@ -509,7 +509,7 @@ And because he wasn't like Harlot, to a lot of Christians they got very, very an
 Oh, I agree.
 
 [00:32:15] Art Bell:  
-So it's very intriguing.
+So it was very intriguing.
 
 [00:32:17] Caller 2 (Greg):  
 Sure. And my last question for you, Mr. Bell, what kind of response did you get by email or by fax on that interview that you had on Friday night?
