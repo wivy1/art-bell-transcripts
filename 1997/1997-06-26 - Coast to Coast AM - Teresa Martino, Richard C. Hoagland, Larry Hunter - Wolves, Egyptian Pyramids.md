@@ -128,7 +128,7 @@ Yes.
 And was ended up standing on one of the poor wolves who ran out of there real fast. But they have it's interesting, you know, how they'll dig kind of down at an angle and then kind of angle it up and dig a chamber so the water doesn't go up into their where they sleep.
 
 [00:11:13] Art Bell:  
-Oh yes, I believe turtles have a similar habitat, don't they?
+Oh, yes. Yes, yes. I believe turtles have a similar habitat, don't they?
 
 [00:11:19] Teresa Martino:  
 I think so.
@@ -806,7 +806,7 @@ Hi, how are you?
 Good. How are you?
 
 [01:00:54] Caller 1 (Spike):  
-Oh, pretty good. My name is Spike. I'm on the road here, driving a truck, and I've been picking you up on a couple different stations: 1500 out of Minneapolis, 1330 wherever that's at. Anyway, I raise wolves as well. Uh huh. And I've been at it since probably 1975. I also have a female named Mackenzie.
+Oh, pretty good. My name is Spike. I'm on the road here. I'm driving a truck, and I've been picking you up on a couple different stations: 1500 out of Minneapolis, 1330 wherever that's at. Anyway, I raise wolves as well. Uh huh. And I've been at it since probably 1975. I also have a female named Mackenzie.
 
 [01:01:15] Teresa Martino:  
 Oh, how funny!
@@ -968,7 +968,7 @@ Oh. Well, I just want to say, how many wolves do you have? Because I've just bee
 I have two and a half wolves. I have one that's a half-bred and two wolves.
 
 [01:08:17] Art Bell:  
-And she took one wolf back to the wilderness over a period of about a year. She reintroduced this wolf named McKenzie back to the wilderness, and she actually went with this wolf day by day to reintroduce it to being a wolf.
+And she took one wolf back to the wilderness over a period of about a year. She reintroduced this wolf named McKenzie back to the wilderness, and she actually went with this wolf day by day by day to reintroduce it to being a wolf.
 
 [01:08:38] Caller 4 (Colin):  
 Well, that would be kind of sad for me doing that.
@@ -1298,7 +1298,7 @@ Apparently, he sent a very strong letter to the Air Force saying you will over m
 Yeah.
 
 [01:36:42] Richard C. Hoagland:  
-Now I cannot promise that Senator McCain will join us, but I'm going to give it the old college try. So, I'm announcing that as a kind of a wild card thing tonight. I'd like to try to get him there. Francis says that she will ask, and who knows, he might show up.
+Now I cannot promise that Senator McCain will join us, but I'm going to give it the old college try. So, I'm announcing that as a kind of a wild card thing tonight. I'd like to try to get him there. Frances says that she will ask, and who knows, he might show up.
 
 [01:36:56] Art Bell:  
 All right.
@@ -1316,7 +1316,7 @@ The talk station, AM 1500, KSTP.
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:39:46] Art Bell:  
-Once again, here I am, top of the morning, everybody. My guest is Richard C. Hoagland and Company, Agent Provocateur. who just got back from Egypt, and in a moment, that's what we're going to launch. So get ready.  All right, from Carol in Mesa, Arizona, and I don't want to dwell on this because as Richard has told you, there's going to be a big confab in Phoenix. But according to Carol in Phoenix, yes, Senator McCain is indeed calling for an investigation with regard to what occurred above the city of Phoenix on March thirteenth. Continues that one of KFYI's daytime talk show hosts has been ridiculing people about all of this, including Jim Dilettoso, and calling people nitwits and so forth, and calling for people in Phoenix to get their feet back on the ground. Interesting, and I wonder how he imagines that this incident did not occur, and I wonder why whoever it is thinks that people who want to know what's going on are nitwits. That's a word that I probably would not choose to use with regard to those who want investigation of what occurred over Phoenix, or for that matter, what occurred over the skies recently of an area right next to me, Las Vegas. As a matter of fact, we had Mr. Dilettoso, who's been on CNN repeatedly on this program, along with an Arizona MoveOn member, and I rather thought the Arizona MoveOn member did not much have his act together in trying to challenge Mr. Dilettoso, but that's another story. Richard,
+Once again, here I am, top of the morning, everybody. My guest is Richard C. Hoagland and Company, Agent Provocateur. who just got back from Egypt, and in a moment, that's what we're going to launch. So get ready.  All right, from Carol in Mesa, Arizona, and I don't want to dwell on this because as Richard has told you, there's going to be a big confab in Phoenix. But according to Carol in Phoenix, yes, Senator McCain is indeed calling for an investigation with regard to what occurred above the city of Phoenix on March thirteenth. Continues that one of KFYI's daytime talk show hosts has been ridiculing people about all of this, including Jim Dilettoso, and calling people nitwits and so forth, and calling for people in Phoenix to get their feet back on the ground. Interesting, and I wonder how he imagines that this incident did not occur, and I wonder why whoever it is thinks that people who want to know what's going on are nitwits. That's a word that I probably would not choose to use with regard to those who want investigation of what occurred over Phoenix, or for that matter, what occurred over the skies recently of an area right next to me, Las Vegas. As a matter of fact, we had Mr. Dilettoso, who's been on CNN repeatedly on this program, along with an Arizona MUFON member, and I rather thought the Arizona MUFON member did not much have his act together in trying to challenge Mr. Dilettoso, but that's another story. Richard,
 
 [01:41:37] Richard C. Hoagland:  
 Yes, sir.
@@ -2417,7 +2417,7 @@ In service to it not being too late, Larry is going to be joining us in Phoenix.
 Indeed. All right, Larry. I want to thank you for. I know you're tired. I know it was a long, long plane ride from Egypt, and so I want to thank you for being here. And I'll look forward to getting that FedEx delivery from you. And Richard, as always,
 
 [03:19:57] Larry Hunter:  
-Art. Can I say one thing, real people of Egypt? Before you do this, cut me down real quick. I am.
+Art. Can I say one thing to the people of Egypt before you do this? Cut me down real quick. I am.
 
 [03:20:04] Art Bell:  
 I love you. All right, that's it, Richard. Good night.

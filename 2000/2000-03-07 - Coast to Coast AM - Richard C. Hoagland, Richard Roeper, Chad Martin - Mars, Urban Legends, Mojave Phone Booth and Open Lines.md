@@ -177,7 +177,7 @@ Oh yeah, I mean I'm sure we're putting dollars in the box office already. I'm su
 Well, I emphatically want to urge people to on Friday and across the weekend go see this film because it turns out that this is like a magical mystery tour of the monuments of Mars, and what we're going to probably think of between you and me is some kind of prize for the person who calls in, you know, in the next few days, having seen the film and spots all of the hyperdimensional Cydonia monuments of Mars, Enterprise, Hoagland, clinky-dinkies. All right, and I'm apparently buried in this.
 
 [00:12:28] Art Bell:  
-There's going to be a ton of that. I mean, that will be a contest. But here comes the clincher, folks. This is a clincher. Now, I've seen the trailer that's running for Mission to Mars, and in the trailer that I have seen, they show a face, and the face could be more said to be more closely resembling an alien gray than the face that is we all know, at Cydonia.
+There's going to be a ton of that. I mean, that will be a contest. But here comes the clincher, folks. This is a clincher. Now, I've seen the trailer that's running for Mission to Mars, and in the trailer that I've seen, they show a face, and the face could be more said to be more closely resembling an alien gray than the face that is we all know, at Cydonia.
 
 [00:12:53] Richard C. Hoagland:  
 Yeah, this was first revealed during the Super Bowl, during halftime, and it looks like a kind of a stylized alien gray. Yeah. We have it up on our website. You can link to it through Art Bell's site.
@@ -478,10 +478,10 @@ Yes.
 Has seen the light, and understands that history is bigger than NASA, and that there's going to be one heck of an interesting ending for this film, where Gary Sinise says some very remarkable things.
 
 [00:28:29] Art Bell:  
-Well, we'll just have to all look. I'll tell you something, Richard. If they tried, they couldn't do a better job of driving my audience to the theater and driving me to the theater. You got me. I what? What I first need, folks, is a copy of this trailer. Somebody MPEG-3 this sucker to me as fast as you can, please, in its entirety. Now, this is not the trailer with the gray-looking alien face. This is this one will actually show the face on Mars, the one that Richard. Well,
+Well, we'll just have to all look. I'll tell you something, Richard. If they tried, they couldn't do a better job of driving my audience to the theater and driving me to the theater. You got me. I what? What I first need, folks, is a copy of this trailer. Somebody MPEG-3 this sucker to me as fast as you can, please, in its entirety. Now, this is not the trailer with the gray-looking alien face. This is this one will actually show the face on Mars, the one that Richard.
 
 [00:29:01] Richard C. Hoagland:  
-According to Giammarco, who's seen it, and according to Mike Bara, who has his wife saw it.
+Well, according to Giammarco, who's seen it, and according to Mike Bara, who has... His wife saw it.
 
 [00:29:06] Art Bell:  
 This this trailer will have 25 years of government cover up. Got it.
