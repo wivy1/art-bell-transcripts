@@ -442,7 +442,7 @@ Really?
 Really?
 
 [00:39:35] Caller 4 (Wade):  
-No, I kind of had a theory about that.
+You know, I kind of had a theory about that.
 
 [00:39:37] Art Bell:  
 And?
@@ -852,7 +852,7 @@ I'll describe the circumstances of how they came to be. Okay. In 1980, I found o
 We'll take you out there, and then you're on your own.
 
 [01:10:16] Ellen Crystall:  
-Well, but the terminology was where the ships land. So I said, "Show me where the ships are landing," you know? And so they took us to the center of town, a farm town, and we got out of the car at 10 p.m. at night, and we're instantly surrounded by at least 20 triangle crafts, and we could see them all clearly. They were silent. I snapped away with my camera. Harry had a Leica. Harry passed away a few years ago, unfortunately. It happens when
+Well, but their terminology was where the ships land. So I said, "Show me where the ships are landing," you know? And so they took us to the center of town, a farm town, and we got out of the car at 10 p.m. at night, and we're instantly surrounded by at least 20 triangle crafts, and we could see them all clearly. They were silent. I snapped away with my camera. Harry had a Leica. Harry passed away a few years ago, unfortunately. It happens when
 
 [01:10:48] Art Bell:  
 Sorry.
@@ -3420,7 +3420,7 @@ You ever heard of the books called the Gilgamesh Scribes?
 No. Have I? I mean, it's vaguely familiar, only.
 
 [04:03:13] Caller 15 (Jason):  
-If you could find any information, I think you would be pretty much intrigued. From what little bit that I do understand, they can't even do carbon-14 tests on it. They said the book is so old, you know, it's supposedly not even written in any text that they can decipher. And there's a lot to it. It talks about like the creation of Earth, and it really upsets a lot of people who are deep into their roots in the religion.
+If you could find any information, I think you would be pretty much intrigued. From what little bit that I do understand, they can't even do carbon-14 tests on it. They say that the book is so old, you know, it's supposedly not even written in any text that they can decipher. And there's a lot to it. It talks about like the creation of Earth, and it really upsets a lot of people who are deep into their roots in the religion.
 
 [04:03:39] Art Bell:  
 So. In some movies, all they find is a badge. Anyway, I gotta go, sir. Yes, sir. Thank you. Good luck to you. Wildcard line, you're on the air. Hi.
@@ -3564,7 +3564,7 @@ There's another book that's called. I don't know if you've ever. Have you ever h
 No.
 
 [04:08:34] Caller 17 (Joe):  
-Okay. Well, they wrote a book. They both at the time were residing on a ranch. I think it's about 20 miles outside of Sedona. They didn't ever actually exactly say where they both live, but they were within a few miles of each other. But the other thing I'll mention is, if you grab, if you buy Ellen's book and you enjoy that, you might want to grab this book. It's called Merging Dimensions.
+Okay. Well, they wrote a book. They both at the time were residing on a ranch. I think it's about 20 miles outside of Sedona. They didn't ever actually exactly say where they both lived, but they were within a few miles of each other. But the only thing I'll mention is, if you grab, if you buy Ellen's book and you enjoy that, you might want to grab this book. It's called Merging Dimensions.
 
 [04:08:53] Art Bell:  
 Right. Okay.
@@ -4055,7 +4055,7 @@ You say you're looking for truth. I have a question for you.
 All right.
 
 [04:36:00] Caller 23:  
-Someone could send you a dream through prayer and fasting, a specific dream, and then that as a bona fide, would you listen to that person on truth?
+If someone could send you a dream through prayer and fasting, a specific dream, and then that as a bona fide, would you listen to that person on truth?
 
 [04:36:09] Art Bell:  
 Well, here's the problem with that. Now you're saying you could send me a dream.
