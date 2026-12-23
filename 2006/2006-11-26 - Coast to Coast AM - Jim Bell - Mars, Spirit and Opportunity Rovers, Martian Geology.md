@@ -209,7 +209,13 @@ It could be.
 I look here. Congratulations, I do to you, sir. Haven't spoken to you in quite a while. Congratulations on the birth of your new baby coming up.
 
 [00:32:28] Art Bell:  
-Well, you know it's going to be interesting because we know the exact date of conception. It was while we were in Hong Kong. It was September 15th. Wonderful city. Well, if you do the yeah, it is a wonderful city. If you do the math, the date of birth is going to be just about on my birthday, which is come on in
+Well, you know it's going to be interesting because we know the exact date of conception. It was while we were in Hong Kong. It was September 15th.
+
+[00:32:37] Caller 4 (Stephen):  
+Wonderful city.
+
+[00:32:38] Art Bell:  
+Well, if you do the yeah, it is a wonderful city. If you do the math, the date of birth is going to be just about on my birthday, which is come on in
 
 [00:32:49] Caller 4 (Stephen):  
 December.
