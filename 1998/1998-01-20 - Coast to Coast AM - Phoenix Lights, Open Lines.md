@@ -824,7 +824,10 @@ Oh, that's a good thing to think about, huh?
 What about a female head on a male body?
 
 [00:37:40] Caller 10 (Lulu):  
-Oh my! I mean, it's getting gross.
+Oh my!
+
+[00:37:41] Art Bell:  
+I mean, it's getting gross.
 
 [00:37:42] Art Bell:  
 Yeah. There's no question. In fact, I've got a really gross story here someplace about exactly this kind of thing. That's going to be buried. But I'm just getting story after story after story after story. I mean, this kind of thing is going on everywhere now. We are moving into an area with this cloning business that is really beginning to frighten me a little bit. Yeah. Here, here, check this one out. This is from United. Would it be man or mate? That's M A P E. Scientist wants to mate human creature and have mapes in the world. A mape presumably is what you would get if you crossbred a man and an ape. Creation of this hybrid by artificial mating-get this-artificial mating between humans and apes recently was proposed by Dr. Sydney William Britton, University of Virginia psychologist, said that it was scientifically possible and might help our hairy forest cousins speed up their evolution, bring them out of the woods and into civilized sidewalks.
