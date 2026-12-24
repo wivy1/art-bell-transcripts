@@ -2999,7 +2999,7 @@ All right.
 All right, then take a deep breath and relax. That hand coming out of the TV. Oh my God. This is Coast to Coast AM.
 
 [02:54:28] Art Bell:  
-Well, what an incredible program we've got going on! Paul Coulbeck is here, and he has written a book called "Granite Starship: Conversations with an Alien Concerning the Nature of the Secrets of the Universe," including. All the good love. Oh my! We've got photographs on the website. If you want to see this ship under construction, real pictures of it under construction, taken from a VHS video that that Paul took, it's on my website now. All you do is go to www.artbell.com, go to program. And then tonight's guest info, and you can see all the photographs right there. And I suggest you do it before before you say much. All
+Well, what an incredible program we've got going on! Paul Coulbeck is here, and he has written a book called "Granite Starship: Conversations with an Alien Concerning the Nature of the Secrets of the Universe," including. All the good love. Oh my! We've got photographs on the website. If you want to see this ship under construction, real pictures of it under construction, taken from a VHS video that that Paul took, it's on my website now. All you do is go to `www.artbell.com`, go to program. And then tonight's guest info, and you can see all the photographs right there. And I suggest you do it before before you say much. All
 
 [02:55:24] Art Bell:  
 right. Back now to my guest, and by the way, we're going to give out the eight hundred number for Paul Coulbeck's book in a moment. Paul, who publishes this book?
@@ -3365,7 +3365,7 @@ You might not come back.
 Might not come back, right.
 
 [03:12:28] Art Bell:  
-I've got you. All right. Hold on, Paul. We're at the bottom of the hour. Paul Coulbeck, what an incredible story this has turned out to be. The pictures are on my website at www.artbell.com. You've got to see it.
+I've got you. All right. Hold on, Paul. We're at the bottom of the hour. Paul Coulbeck, what an incredible story this has turned out to be. The pictures are on my website at `www.artbell.com`. You've got to see it.
 
 [03:14:40] Art Bell:  
 Only here will you hear about things like this, and you might have missed it. I mean, you just never know where a program's going to go. You never know, and I always think, you know, what about the new station? You know, like the station that just joined the show tonight, and in this case, tonight, it's WTNT in Washington, D.C., our nation's capital. So, you know, if there's some. Congress people and senators and so forth, just happening to tune in tonight. Or, or how about Todd Castleberry? Now, Todd Castleberry is the operations manager of WTNT, and he probably hasn't heard a lot of my show. But you would imagine the operations manager putting a new program on the air for the first time would probably sit up and and listen to what he's now delivering to his listeners, right? And I'll just bet you, Mister, I have always had this mental image of, in this case, Todd Castleberry with his head in his hands, going, “Oh my God, a granite starship! What have I done?” to hang in there, Todd. Into the night once again, and back with my guest for a final segment of what has been an amazing program, Paul Coulbeck. Paul, welcome back.

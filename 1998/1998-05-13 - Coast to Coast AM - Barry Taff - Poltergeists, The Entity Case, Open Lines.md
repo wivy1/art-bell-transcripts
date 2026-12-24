@@ -2756,7 +2756,7 @@ Well,
 it's not written anywhere. Don't shoot rockets at UFOs.
 
 [03:30:17] Art Bell:  
-Well, the way things are going, I'm sure the Indian government will fire something off at one of them, and that'll be it for us. I appreciate the call, sir, but I don't know. Remember, during Independence Day, they had to have signs up: "Please do not shoot at the saucers." And what were people in L.A. doing?Boom! Boom! Boom! Boom! Boom! Boom! Shooting at the saucers. Actually, as it turned out, they might as well have. Because they only wanted to kill us anyway. But you know, before you know what their intentions are, shooting at them as you know to start with is probably not what very well advised. Wildcard line. You're on the air.
+Well, the way things are going, I'm sure the Indian government will fire something off at one of them, and that'll be it for us. I appreciate the call, sir, but I don't know. Remember, during Independence Day, they had to have signs up: "Please do not shoot at the saucers." And what were people in L.A. doing? Boom! Boom! Boom! Boom! Boom! Boom! Shooting at the saucers. Actually, as it turned out, they might as well have. Because they only wanted to kill us anyway. But you know, before you know what their intentions are, shooting at them as you know to start with is probably not what very well advised. Wildcard line. You're on the air.
 
 [03:31:00] Caller 30 (Mike):  
 Hi, Art.

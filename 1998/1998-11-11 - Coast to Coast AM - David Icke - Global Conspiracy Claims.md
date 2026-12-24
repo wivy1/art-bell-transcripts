@@ -278,7 +278,7 @@ Is it?
 Yeah! It's not much in the literature but in letters. You get a steady stream of letters describing that color.
 
 [00:28:23] Art Bell:  
-All right! Dr Reed, are you still?You are a psychiatrist, is that correct?
+All right! Dr Reed, are you still? You are a psychiatrist, is that correct?
 
 [00:28:35] Jonathan Reed:  
 Psychologist!

@@ -1108,7 +1108,7 @@ Been delightful. Thank you.
 [01:22:13] Art Bell:  
 Take care.
 
-[01:22:21] Unknown Speaker 6:  
+[01:22:21] Unknown Speaker 5:  
 Now
 
 [01:22:54] Art Bell:  
@@ -1222,7 +1222,7 @@ Yes, certainly. They are about three and a half weeks behind schedule because of
 [01:34:37] Art Bell:  
 All right. So the answer is they're going out about three and one half weeks from now, or you're just three.
 
-[01:34:42] Unknown Speaker 7:  
+[01:34:42] Unknown Speaker 6:  
 One,
 
 [01:34:43] Edward A. Dames:  
@@ -1321,7 +1321,7 @@ I think so.
 [01:40:38] Art Bell:  
 All right, Ed. Thank you very much for coming on the show this morning.
 
-[01:40:41] Unknown Speaker 8:  
+[01:40:41] Unknown Speaker 7:  
 Okay,
 
 [01:40:41] Edward A. Dames:  
@@ -1507,7 +1507,7 @@ That contradicts what what eyewitnesses say they are seeing.
 [01:57:05] Art Bell:  
 It also makes me a little angry. You mean if there was an invasion of of our airspace in Arizona by an unknown object, they wouldn't send up an interceptor because it was nighttime?
 
-[01:57:17] Unknown Speaker 9:  
+[01:57:17] Unknown Speaker 8:  
 Well,
 
 [01:57:19] Bill Hamilton:  
@@ -1587,7 +1587,7 @@ Mary.
 [02:06:07] Art Bell:  
 Oh, it's not. It's not.
 
-[02:06:10] Unknown Speaker 10:  
+[02:06:10] Unknown Speaker 9:  
 Oh,
 
 [02:06:10] Caller 17 (Mary):  
@@ -1677,7 +1677,7 @@ We're getting those results right now.
 [02:08:43] Caller 18:  
 That's a good possibility.
 
-[02:08:44] Unknown Speaker 11:  
+[02:08:44] Unknown Speaker 10:  
 Well,
 
 [02:08:45] Art Bell:  
@@ -1806,7 +1806,7 @@ Yes, I am.
 [02:18:54] Caller 22 (Susan):  
 Hi, this is Susan calling from KGMI's 790, Bellingham, Washington.
 
-[02:18:58] Unknown Speaker 12:  
+[02:18:58] Unknown Speaker 11:  
 Now
 
 [02:18:58] Art Bell:  
@@ -2049,10 +2049,10 @@ Number two, on the opposite side, I think we need our horn, Art. After tonight, 
 [02:30:00] Art Bell:  
 Well, something is totally wrong with everything we heard tonight. Oh, it's askew. Yeah. That's the only thing I can think of to describe it. Is it, you know, askew? Well, that's another cute way of saying the quickening. Yeah, I think it works. I don't see how anybody could listen to this program, or for that matter, any other that gets into this kind of material without realizing, or even the mainstream news, without realizing that things are, as you put it, askew. And you know the most interesting thing is it's not one guest, it's everybody across the nation tonight.
 
-[02:30:42] Unknown Speaker 13:  
+[02:30:42] Unknown Speaker 12:  
 I know.
 
-[02:30:43] Unknown Speaker 14:  
+[02:30:43] Unknown Speaker 13:  
 That's what's really scary.
 
 [02:30:45] Art Bell:  
@@ -2247,7 +2247,7 @@ West. west of San Francisco, yes.
 [02:39:08] Caller 29 (Bill):  
 San Francisco. Okay. Do you think that could have been the detonated ICBM?
 
-[02:39:15] Unknown Speaker 15:  
+[02:39:15] Unknown Speaker 14:  
 I, sir.
 
 [02:39:16] Art Bell:  

@@ -2426,7 +2426,7 @@ But Budd was very anxious to be on with David. It was really a last minute thing
 Well, thanks.
 
 [02:50:16] Art Bell:  
-And so thank you, my friend, and everybody. Go check out Dreamland. It streams on the net. You can get to it at `UnknownCountry.com`. So Whitley, thanks, buddy.
+And so thank you, my friend, and everybody. Go check out Dreamland. It streams on the net. You can get to it at `unknowncountry.com`. So Whitley, thanks, buddy.
 
 [02:50:27] Whitley Strieber:  
 Thank you, bro. It's been great, and it always is, Art.
