@@ -488,7 +488,7 @@ Yeah, I had a lot of respect for Bill, and he was talking about his trip to Irel
 Uh huh.
 
 [00:43:53] Bryan Jameison:  
-And I thought, my God, if reincarnation exists, then maybe that would be the answer. So I called him when he got off the air and asked him if he knew anybody in Denver that did regressions, and he didn't. Morey had stopped doing that, Morey Bernstein. And so I decided to find somebody to do a regression. And about a week later, I was at an agency party. I was in broadcasting at that time, and I met a lady by the name of Anne Spalding from California. And somehow the subject of reincarnation came up in the course of the evening, and she said, "Well, if you're really interested," she said, "I can regress you." So we made a date. About a week later, she regressed myself and a friend of mine from Canada into two of the most boring lifetimes any two people could experience
+And I thought, my God, if reincarnation exists, then maybe that would be the answer. So I called him when he got off the air and asked him if he knew anybody in Denver that did regressions, and he didn't, or he had stopped doing that, Morey Bernstein. And so I decided to find somebody to do a regression. And about a week later, I was at an agency party. I was in broadcasting at that time, and I met a lady by the name of Anne Spalding from California. And somehow the subject of reincarnation came up in the course of the evening, and she said, "Well, if you're really interested," she said, "I can regress you." So we made a date. About a week later, she regressed myself and a friend of mine from Canada into two of the most boring lifetimes any two people could experience
 
 [00:44:37] Art Bell:  
 Using hypnotic regression?

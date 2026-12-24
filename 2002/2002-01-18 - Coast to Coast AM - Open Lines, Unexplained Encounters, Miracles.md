@@ -733,7 +733,7 @@ I was thinking about how can people complain about the economy and deficits, yet
 Well, we're consumers. What can I say? You know, we consume, we buy, we like stuff.
 
 [01:05:36] Caller 14:  
-But we'd be better off if we tried to export more than we import?
+Wouldn't we be better off if we tried to export more than we import?
 
 [01:05:41] Art Bell:  
 Oh, absolutely.
