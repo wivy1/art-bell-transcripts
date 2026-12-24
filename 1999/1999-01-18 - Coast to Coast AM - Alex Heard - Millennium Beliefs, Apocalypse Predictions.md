@@ -992,7 +992,7 @@ I noticed an "eh" there. You're not Canadian, are you?
 No, I'm from Kansas.
 
 [00:51:13] Art Bell:  
-Kan- Kansas?
+Kansas?
 
 [00:51:14] Alex Heard:  
 That's right. See, that gets more laughs than saying you're a millennialist.
