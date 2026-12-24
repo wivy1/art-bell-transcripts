@@ -672,7 +672,7 @@ Certainly. Been a pleasure being on the show, and I love listening to the show.
 [00:45:31] Art Bell:  
 Thanks, thanks, Brian. Glad to have you as a listener. Take care, and thanks by the way for recommending us to somebody, some radio station that was online looking for a late night radio program they could carry because this is it, Indeed. So there you have it, encapsulated in our first hour. A little bit of information on computers. Won't hurt you. Probably will be very, very good for you. I hope you'll take it to heart, and maybe some of you will be motivated to go on out and get a computer as a result of it. All right, we're going to break here and come back and begin to involve ourselves, ourselves, in the news of the day, and there is a very great deal of it. So keep it parked right where it is. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:46:43] Ross Mitchell:  
+[00:46:43] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [00:46:50] Art Bell:  
@@ -820,7 +820,7 @@ Sure.
 [01:04:47] Art Bell:  
 All right, then do so. Beat his fiance up. No, that sounds awful. The police did nothing, especially for a retired cop. Maybe he's right. We'll be back. This is Coast to Coast AM.
 
-[01:05:26] Ross Mitchell:  
+[01:05:26] Ross Mitchell (recording):  
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.
 
 [01:05:35] Art Bell:  
@@ -1372,7 +1372,7 @@ Thank you, Art.
 [01:25:45] Art Bell:  
 There's a man who knows a little bit about things financial, and he's warning, and he's right. And I've known this for some time. We are facing a financial crisis, and the chickens are beginning to come home to roost. And right now, we're feeding the chickens with short term grain, and pretty soon we're not going to have enough grain to feed the chickens with anymore. And when that happens, it could conceivably all come tumbling down. Yes, I know that, and I know it's getting closer, and I know the moves they're making. And you're absolutely right about the interest rates, and it's one more thing to worry about. Ebola or whatever it is, bull eye, I believe. It'd be hard to tell which gets us first, the disease or the financial destruction. We'll be back.
 
-[01:27:04] Ross Mitchell:  
+[01:27:04] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [01:27:25] Art Bell:  
@@ -1840,7 +1840,7 @@ Well, then we might as well burn the Constitution. I mean, that's the end of the
 [01:44:51] Art Bell:  
 Well, I'll tell you, sir. I interviewed. Thank you very much for the call. I interviewed Judge Bork, somebody I respect, very conservative jurist. It was his view the Second Amendment is a states' rights issue. Now you think about that a little bit. A states' rights issue. In other words, states could say, Uh huh, no guns, not here.
 
-[01:45:15] Ross Mitchell:  
+[01:45:15] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:45:47] Art Bell:  
@@ -2781,7 +2781,7 @@ A short jail term would probably do it. They'd never do it again.
 [02:25:42] Art Bell:  
 Interesting. I've never heard that proposed before. All right. Thank you very much. No returning to the scene of the original crime. Presumption being you're going to commit another. Actually, that has some merit. I don't know about a thousand miles, but it may have some merit. People tend to repeat crimes in roughly the same places. We'll be back.
 
-[02:26:27] Ross Mitchell:  
+[02:26:27] Ross Mitchell (recording):  
 Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:26:54] Art Bell:  

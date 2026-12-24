@@ -552,7 +552,7 @@ Dangerous, but it's still nice out here.
 [00:39:51] Unknown Speaker 2:  
 This is CBC.
 
-[00:40:17] Ross Mitchell:  
+[00:40:17] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:40:39] Art Bell:  
@@ -1259,7 +1259,7 @@ Music from Bruce Willis movies. That's something I've learned.
 [01:18:52] Art Bell:  
 We'll be right back.
 
-[01:19:28] Ross Mitchell:  
+[01:19:28] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:19:50] Art Bell:  
@@ -1768,7 +1768,7 @@ Oh yes.
 [01:37:50] Art Bell:  
 No, no. The the no. You've got to quit while you're ahead. Besides, I'm at a break point here. I got a break. So, I'm going to thank you for that. In your next call, you can relate. I mean, you're just not going to top that. That's all there is to it. Only here. Only with live, unscreened talk radio. This is CBC.
 
-[01:38:43] Ross Mitchell:  
+[01:38:43] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [01:39:07] Art Bell:  
@@ -2230,7 +2230,7 @@ Stay right there.
 [01:57:32] Ross Mitchell:  
 Me and Chuba will be right back.
 
-[01:58:07] Ross Mitchell:  
+[01:58:07] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:58:29] Art Bell:  
@@ -2696,7 +2696,7 @@ Thank you, thank you, thank you.
 [02:15:06] Art Bell:  
 All right, I gotta go. All right, we're out of time. Bye. All right, bye. Ha ha ha ha ha. This is in memorial of one of the best television shows ever produced. I wouldn't miss it. I watch it every single day on TV Land. My God, the acting was good in this show. No, the best television was never better than this. Ask yourself a question: Why did it go downhill from Hill Street? I'm Art Bell, and this is CBZ.
 
-[02:16:23] Ross Mitchell:  
+[02:16:23] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:16:47] Art Bell:  
@@ -3212,7 +3212,7 @@ Okay,
 [02:35:46] Art Bell:  
 It's just a lousy election year, and the two-party system is beginning to disillusion me. Have you noticed? That's why I've been keeping my mouth shut about. It depresses me, so I don't want to talk about it. There are other things in life to talk about, and this is the place we do it. This is CBC.
 
-[02:36:33] Ross Mitchell:  
+[02:36:33] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [02:36:59] Art Bell:  

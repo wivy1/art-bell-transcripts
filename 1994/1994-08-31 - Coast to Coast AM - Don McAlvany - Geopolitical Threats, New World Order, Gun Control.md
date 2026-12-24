@@ -569,7 +569,7 @@ Alternative energy. I suppose all the rest of it. Whatever you can do to become 
 [01:05:29] Unknown Speaker 2:  
 This is the -
 
-[01:05:29] Ross Mitchell:  
+[01:05:29] Ross Mitchell (recording):  
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [01:05:50] Art Bell:  

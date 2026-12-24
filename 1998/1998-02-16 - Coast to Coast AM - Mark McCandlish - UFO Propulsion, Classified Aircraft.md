@@ -4,7 +4,7 @@
 **Guest:** Mark McCandlish  
 **Topics:** UFO Propulsion, Classified Aircraft  
 
-[00:00:41] Ross Mitchell:  
+[00:00:41] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
 
 [00:00:56] Art Bell:  
@@ -664,7 +664,7 @@ I believe I could do it in less than a year, and I initially felt that I could d
 [01:25:18] Art Bell:  
 Of course I do. You're going to have to hold on. We're at a break point here. Sorry. Yeah, that's right. Hold on. Mark McCandlish is my guest. We're talking actually about anti gravity, about building an anti gravity device soon, on the cheap.
 
-[01:26:12] Ross Mitchell:  
+[01:26:12] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:26:51] Art Bell:  

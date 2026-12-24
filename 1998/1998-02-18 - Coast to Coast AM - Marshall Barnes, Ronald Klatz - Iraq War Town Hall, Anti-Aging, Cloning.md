@@ -538,7 +538,7 @@ Well, Dr. Gold is a very interesting fellow, and he has, you know, brought forth
 [00:57:49] Art Bell:  
 All right, doctor, hold tight right there. We're at the bottom of the hour, which is where we must break clockwise, and we'll be right back. My guest is Dr. Ronald Klatz, who says, Hey out there, if you can hang on another thirty years, you just might be around forever, immortality. This is Coast to Coast AM.
 
-[00:59:22] Ross Mitchell:  
+[00:59:22] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wild Card Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [00:59:39] Art Bell:  
