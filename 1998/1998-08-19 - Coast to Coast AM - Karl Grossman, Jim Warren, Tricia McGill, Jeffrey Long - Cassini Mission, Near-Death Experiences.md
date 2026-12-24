@@ -1096,7 +1096,7 @@ No, not at all. I think that's not because probably 1% to 2% of people have frig
 [01:36:48] Art Bell:  
 I got you. Hold on. Hold on, Doctor. We'll be right back.
 
-[01:37:29] Ross Mitchell:  
+[01:37:29] Ross Mitchell (recording):  
 This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:37:42] Art Bell:  

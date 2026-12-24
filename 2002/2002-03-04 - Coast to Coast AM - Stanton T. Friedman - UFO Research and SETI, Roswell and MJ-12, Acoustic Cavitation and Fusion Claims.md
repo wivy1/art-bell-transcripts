@@ -214,7 +214,7 @@ Some of them, yes, I would call them cults too.
 [00:23:09] Art Bell:  
 Okay, I mean, you're pretty charismatic, Stan. Listen, we'll be back in a moment. I'll play Seth Shostak for you, and we'll have a little debate. I'll play the devil's advocate, something I do every now and then. When I do it, I will inform you that I'm doing it. So I'm informing you, I'm going to do it here in a minute. I'm going to play the devil's advocate because I've interviewed Seth a lot. I know exactly how he thinks regarding UFOs. We'll be right back.
 
-[00:24:35] Ross Mitchell:  
+[00:24:35] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:25:11] Art Bell:  
@@ -892,7 +892,7 @@ They should learn sign language.
 [01:10:45] Art Bell:  
 All right, hold on. Stan Friedman is my guest. He's a nuclear physicist. We're discussing alien life and whether it's here or not. Right now, should I get him together with Seth Shostak? That might be an interesting program.
 
-[01:12:20] Ross Mitchell:  
+[01:12:20] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:15:33] Art Bell:  

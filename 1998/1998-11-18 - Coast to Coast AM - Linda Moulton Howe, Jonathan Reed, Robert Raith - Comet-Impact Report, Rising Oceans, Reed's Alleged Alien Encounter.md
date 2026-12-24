@@ -2817,7 +2817,7 @@ But the asphalt, as fresh as it is, is 10 inches thick, and it's real hot. And i
 [03:34:14] Tom Daniel:  
 Expected to be ready for rush hour. That's King County Road Department spokesman John Maddock. And in sports, the Seahawks lost to the Dallas Cowboys in an NFL contest yesterday. Score was 30 to 22. And that brings the Seahawks' mark to 5 and 6 for the season.  Around 11 p.m. last night, a garbage truck suffered a broken hydraulic line. That slippery fluid got spread around town. Police say stay away from the downtown area, particularly around Second Avenue. Currently in downtown Seattle, it's partly cloudy and 40. At KOMO News Talk 1000, 421-1000 or #KOMO.
 
-[03:39:11] Ross Mitchell:  
+[03:39:11] Ross Mitchell (recording):  
 This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [03:39:27] Art Bell:  
@@ -3473,7 +3473,7 @@ KOMO News Time is 3:29. Good morning, Tom Daniel here with the top local stories
 [04:36:50] Unknown Speaker 9 (recording):  
 The opinions expressed by the participants of this show do not constitute station editorials. They do not necessarily reflect the opinions of the staff, advertisers, management, or ownership of KOMO Radio. Nor are the views restricted in any way.
 
-[04:37:47] Ross Mitchell:  
+[04:37:47] Ross Mitchell (recording):  
 This is Coast to Coast AM from the Kingdom of Nye.
 
 [04:37:53] Art Bell:  
