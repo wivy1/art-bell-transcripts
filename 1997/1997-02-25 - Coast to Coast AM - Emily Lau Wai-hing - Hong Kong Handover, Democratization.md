@@ -47,7 +47,7 @@ Oh yes, I mean this is what they call the China will not kill the goose that lay
 That's right.
 
 [00:07:18] Emily Lau Wai-hing:  
-And and I I don't think China would deliberately want to kill that goose. Oh no. But that is not the most important thing to China, and that's the first thing we must understand in looking at this whole Hong Kong situation. It's not a question of killing the goose or roasting the goose or what. The question is, it's control. That's what the Chinese want to make sure they have. And of of course, in ending colonial rule, they are very proud. They say they're ending these centuries of shame of colonialism.
+And and I I don't think China would deliberately want to kill that goose. Oh no. But that is not the most important thing to China, and that's the first thing we must understand in looking at this whole Hong Kong situation. It's not a question of killing the goose or roasting the goose or what. The question is, it's control. That's what the Chinese want to make sure they have. And of course, in ending colonial rule, they are very proud. They say they're ending these centuries of shame of colonialism.
 
 [00:07:51] Art Bell:  
 Yes, I believe they have a clock in Tiananmen Square which is counting down the time until Hong Kong is returned.
@@ -77,7 +77,7 @@ Well, officially, members of the Clinton administration and even members of Cong
 Well, okay, we will come back to that. How wrong do you think it is likely to go? I mean, what is your real sense now of what China is going to do? There is a change there now in leadership. Is there any change in the political direction of China?
 
 [00:10:33] Emily Lau Wai-hing:  
-You mean in in Peking, in the leadership of Peking after the death of Deng Xiaoping?
+You mean in Peking, in the leadership of Peking after the death of Deng Xiaoping?
 
 [00:10:36] Art Bell:  
 Yes, yes.
