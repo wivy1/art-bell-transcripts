@@ -1113,7 +1113,7 @@ Yeah, and these things are not expensive anymore. When they first came out, they
 Right
 
 [01:14:36] Richard Perez:  
-Eight, twelve, fifteen dollars pop. Now eight or eight to ten dollars will buy you a five pack at your local discount store.
+Eight, twelve, fifteen dollars pop. Now $8 or $8 to $10 will buy you a five pack at your local discount store.
 
 [01:14:44] Art Bell:  
 There you go. I mean, this is going to change the world by itself. If everybody went out and bought these new bulbs, I guess we would cut our energy load by probably a third across the U.S., wouldn't we?
