@@ -2888,7 +2888,7 @@ Okay.
 [01:41:38] Art Bell:  
 Ed.
 
-[01:41:38] Caller 24 (Ed):  
+[01:41:40] Caller 24 (Ed):  
 I'll say it's true, but I'm sure it was a hallucination.
 
 [01:41:45] Art Bell:  
