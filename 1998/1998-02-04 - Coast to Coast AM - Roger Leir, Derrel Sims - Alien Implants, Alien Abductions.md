@@ -962,7 +962,7 @@ Of course, sure.
 [01:18:58] Art Bell:  
 All right, gentlemen, hold on. Dr. Leir, Derrel Sims. I'm Art Bell. This is Coast to Coast AM.
 
-[01:19:49] Ross Mitchell:  
+[01:19:49] Ross Mitchell (recording):  
 This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:19:53] Art Bell:  
@@ -1097,7 +1097,7 @@ In the terminal ward. These are 52 reports. She says that are available on publi
 [01:36:37] Art Bell:  
 All right, gentlemen, hold on right there. We are all of a sudden at the bottom of the hour. I have no idea how it occurs so quickly. Anybody wanting a copy of this program, it is a three-hour program, obviously, and you can get it by calling 1-800-917-4278. I'm getting a lot of requests for that already. 1-800-917-4278. A three-hour program on implants. Probably, no. I suspect the best ever done on the subject. I'm Art Bell. This is Coast to Coast AM.
 
-[01:37:51] Ross Mitchell:  
+[01:37:51] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [01:37:56] Art Bell:  

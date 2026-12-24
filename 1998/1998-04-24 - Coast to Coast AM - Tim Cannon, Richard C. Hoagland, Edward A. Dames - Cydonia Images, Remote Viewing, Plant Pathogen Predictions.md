@@ -463,7 +463,7 @@ As you have always said, Ed. Hold on, we're at the bottom of the hour. We will b
 [00:53:06] Unknown Speaker 2 (recording):  
 Broadcasting to twenty states and five Canadian provinces with fifty thousand watts of Twin Cities radio. You're listening to AM 1500 KSTP, St. Paul, Minneapolis. Leaping. This is Art Bell live on AM 1500 KSTP.
 
-[00:53:26] Ross Mitchell:  
+[00:53:26] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222. Now here again is Art.
 
 [00:54:03] Art Bell:  
@@ -658,7 +658,7 @@ All right, we'll talk about that and more when we come back. My guest is Major E
 [01:16:55] Unknown Speaker 1 (recording):  
 The Talk Station for KSTP.
 
-[01:17:17] Ross Mitchell:  
+[01:17:17] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wild Card Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [01:17:43] Art Bell:  

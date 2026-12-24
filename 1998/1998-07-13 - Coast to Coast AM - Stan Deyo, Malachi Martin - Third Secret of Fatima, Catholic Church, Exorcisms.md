@@ -142,7 +142,7 @@ And there resides the Pope and his officials, about four or five thousand of the
 [00:20:07] Art Bell:  
 All right, Father, hold on. We're at the bottom of the hour. When we get back, we're going to ask about a specific names. I'm Art Bell. This is Coast to Coast AM.
 
-[00:20:36] Ross Mitchell:  
+[00:20:36] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033 1-800-825-5033 west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [00:21:16] Art Bell:  

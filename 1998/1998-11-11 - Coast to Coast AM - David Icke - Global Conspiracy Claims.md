@@ -1417,7 +1417,7 @@ It's the San Diego UFO Society and the phone number is (619)299-9157 PO Box 3435
 [02:00:25] Art Bell:  
 All right! I think for tonight we have as much as the story as we can get. People can follow up with telephone calls and/or by writing. Thank you gentlemen for telling that story! Thank you for your assistance, Whitley! I will reschedule a show for all of us next week to follow up with more questions. Goodnight all!
 
-[02:01:58] Ross Mitchell:  
+[02:01:58] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:02:36] Art Bell:  
@@ -1521,7 +1521,7 @@ As late as Bill Clinton. I mean, you know, I'm not plucking this out of the air.
 [02:19:04] Art Bell:  
 All right, hold on, David. We're at the bottom of the hour, and we'll be right back. One can imagine the early connection, but today? This is Coast to Coast AM.
 
-[02:19:50] Ross Mitchell:  
+[02:19:50] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033, 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [02:20:18] Art Bell:  
@@ -1673,7 +1673,7 @@ Exactly. And if we just apply this to the UFO situation now, as we've discussed 
 [02:39:02] Art Bell:  
 All right, David, hold it there. We're at the top of the hour. When we get back, I'm going to ask you about me because I've got the largest program on radio dealing with this kind of thing, and I wonder if I'm part of it. I certainly- there's been plenty of accusation about that, and at times I've wondered, could I be a pawn? This is Coast to Coast AM. David Icke is here. We'll be right back.
 
-[02:39:31] Ross Mitchell:  
+[02:39:31] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
 
 [02:40:19] Art Bell:  
@@ -2061,7 +2061,7 @@ Before Mandela was led off Robben Island and became president, the Oppenheimer f
 [03:39:35] Art Bell:  
 All right, we can't go on forever. We've got to stop here. It's the bottom of the hour. David Icke is my guest. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[03:40:24] Ross Mitchell:  
+[03:40:24] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [03:41:03] Art Bell:  

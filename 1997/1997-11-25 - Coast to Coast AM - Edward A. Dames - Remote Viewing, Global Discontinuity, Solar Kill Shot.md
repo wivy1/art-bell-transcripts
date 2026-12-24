@@ -541,7 +541,7 @@ Yep, you too.
 [00:42:15] Art Bell:  
 Thank you. Coming up next is PSI TECH's Major Ed Dames. And finally, we are about to know what the great discontinuity is. Now, of course, we're not going to lead off the show with that, so don't expect to hear that right away. You know, I don't work that way. We are going to, for the sake of the new audience, educate them just a little bit about what remote viewing is and what it is not. At any rate, the one you've been waiting for, Major Ed Dames, next. This is Coast to Coast AM.
 
-[00:43:26] Ross Mitchell:  
+[00:43:26] Ross Mitchell (recording):  
 To fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [00:43:44] Art Bell:  
