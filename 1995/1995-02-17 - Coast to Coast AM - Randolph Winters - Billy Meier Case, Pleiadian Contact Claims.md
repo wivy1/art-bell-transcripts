@@ -348,7 +348,7 @@ They don't think of it as an entity. They think of it- because they say it is a 
 [00:26:13] Art Bell:  
 All right. On that note, we've got a break here the bottom of the hour. We'll come back and try to make sense of that. This is CBC.
 
-[00:26:19] Ross Mitchell:  
+[00:26:19] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [00:26:42] Art Bell:  
@@ -542,7 +542,7 @@ Fine. I just returned from a visit with the people down in Florida, and there's 
 [00:45:14] Art Bell:  
 All right. Well, that'll be a good place to pick it up because we'll have more radio stations joining us. All right, Randolph, stay right where you are. My guest is Randolph Winters, and fortunately, we come to you this morning with more than just conversation. We come with photographs that you are going to be able to study. I have these photographs and didn't want to do this program until they were in my hand. They are, and they are impressive. The Pleiadian connection, Billy Meier, and now new beam ship photographs. We'll be back with your calls shortly. This is CBC.
 
-[00:46:17] Ross Mitchell:  
+[00:46:17] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll-free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [00:46:39] Art Bell:  
@@ -812,7 +812,7 @@ If a new spirit comes into life, it has not lived any lifetimes yet, has no accu
 [01:05:03] Art Bell:  
 All right, Randolph, we're at the bottom of the hour. That sounds like a good break point. Stay right there, and we'll come right back to you into telephone calls now with my guest Randolph Winters. He's here talking about the Pleiadians and Billy Meier, and the new photographs of beam ships, which I have in my hot little palm, and which we will be publishing. This is CBC.
 
-[01:05:46] Ross Mitchell:  
+[01:05:46] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:05:56] Art Bell:  

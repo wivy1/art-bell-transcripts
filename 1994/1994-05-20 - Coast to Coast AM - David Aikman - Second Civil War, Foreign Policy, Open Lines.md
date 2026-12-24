@@ -248,7 +248,7 @@ Thank you.
 [00:20:12] Art Bell:  
 All right. David Aikman is my guest. He is a senior foreign correspondent for Time Magazine, so we may tap his expertise in several areas of world concern right now, and talk to him about his book, When the Almond Tree Blossoms. If you've got a question for David Aikman, I'm going to open the lines here shortly, and you're welcome to come on in, and we'll kind of intersperse all this with telephone calls. How does that sound? First-time caller line, if you've never called the program, area code 702-727-1222. The wildcard direct dial lines, area code 702-727-1295 or 1295. Finally, toll free. It's 1-800-618-8255, 1-800-618-8255. So, back with David Aikman, senior foreign correspondent for Time Magazine, in just a moment.
 
-[00:21:17] Ross Mitchell:  
+[00:21:17] Ross Mitchell (recording):  
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell, now here again is Art.
 
 [00:21:51] Art Bell:  
@@ -878,7 +878,7 @@ Well in the case of the correction of the statement I believe you were saying th
 [01:05:09] Art Bell:  
 Yes that is what he was saying we're going to have to hold the answer to that through the bottom of the hour here, so stand by, David Aikman. We'll come right back to you. And David Aikman is my guest. He indeed is a senior foreign correspondent for Time Magazine. Has written a book that we're talking about, but we're also talking about everything else. So if you wanted to ask a question of somebody in the major media, here he is, and now is the time. You're listening to Coast to Coast AM from the High Desert. I'm Art Bell. There's more to come. It's good time to connect with somebody in America's mass media. David Aikman. He'll be right back.
 
-[01:06:16] Ross Mitchell:  
+[01:06:16] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [01:06:37] Art Bell:  
@@ -1187,7 +1187,7 @@ That sounds fine.
 [01:26:33] Art Bell:  
 All right, David Aikman is my guest, senior foreign correspondent for Time Magazine. It is an unusual opportunity for you to ask a question of such a person. We'll be back with more from the High Desert.
 
-[01:27:13] Ross Mitchell:  
+[01:27:13] Ross Mitchell (recording):  
 Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [01:27:40] Art Bell:  
@@ -1548,7 +1548,7 @@ Yeah.
 [01:46:50] Art Bell:  
 Hold on. Hold it right there, David Aikman, my guest. More in a moment.
 
-[01:47:20] Ross Mitchell:  
+[01:47:20] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:47:28] Art Bell:  
@@ -1967,7 +1967,7 @@ You too.
 [02:06:36] Art Bell:  
 Bye bye. That's David Aikman, a senior correspondent for Time Magazine. It was a great pleasure to interview him. You can call and get a tape of this program, of the three-hour interview with David Aikman. The telephone number to call for that, or any other major interview we've done, or any Dreamland program, is area code 503-664-7966. Please note that number, and you can call it 24 hours a day. By the way, it's area code 503-664-7966. All right, we've got a couple of open hours of talk radio coming up next. We'll be back right after the news. Stay where you are. Freeze.
 
-[02:08:14] Ross Mitchell:  
+[02:08:14] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [02:08:35] Art Bell:  
@@ -2203,7 +2203,7 @@ Thank you.
 [02:28:19] Art Bell:  
 Bye. That was a good call. Open talk radio, cruising to the bottom of the hour now. We'll break for the local stations to do their biz, and we'll come back with more talk radio. So, grab a telephone and join us. The toll free number 1-800-618-8255.
 
-[02:29:10] Ross Mitchell:  
+[02:29:10] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:29:37] Art Bell:  
@@ -2601,7 +2601,7 @@ Bye bye.
 [02:46:51] Art Bell:  
 Thank you very much. Should have been doing that years ago. Now, there's a pretty good comment, and the night is full of those. Why don't you make one? Pick up a telephone. We'll be back to listen to it in a moment.
 
-[02:47:26] Ross Mitchell:  
+[02:47:26] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [02:47:48] Art Bell:  
@@ -3160,7 +3160,7 @@ Okay.
 [03:07:28] Art Bell:  
 Okay. All right. Stand by the both of you, and we will be back. This sounds like fun. The issue is the pardoning of Dan Rostenkowski, yay or nay, and there'll be more in a moment.
 
-[03:07:45] Ross Mitchell:  
+[03:07:45] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [03:08:12] Art Bell:  

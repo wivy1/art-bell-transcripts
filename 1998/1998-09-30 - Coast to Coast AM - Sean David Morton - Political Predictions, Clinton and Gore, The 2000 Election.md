@@ -1643,7 +1643,7 @@ All right, so if you want to see what has just been described to you, go to my w
 [02:42:49] Sean David Morton:  
 Okay, because you got some photographs, you got a biography, you've got a whole slew of really cool UFO photos, along with the explanation of the Father Crespi article that you can download. Okay, everybody's got their pencil and piece of paper out. We're doing a cruise to the Western Caribbean, although I don't think that's such a good idea anymore. But cruise to the Caribbean from April 4th to the 11th that I somehow got talked into. It's going to be the Western Caribbean, Cozumel, Playa del Carmen, and if you want to call Visions Travel,
 
-[02:43:23] Ross Mitchell:  
+[02:43:23] Ross Mitchell (recording):  
 First-time callers, call area 702-727-1222.
 
 [02:43:28] Sean David Morton:  

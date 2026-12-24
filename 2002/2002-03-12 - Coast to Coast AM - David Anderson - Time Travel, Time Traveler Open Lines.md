@@ -1023,7 +1023,7 @@ Okay.
 [00:36:56] Art Bell:  
 I've got to scoot. We are going to talk about time tonight, as we already have been, but now with an expert. I'm Art Bell, and from the High Desert, this is Coast to Coast AM.
 
-[00:37:23] Ross Mitchell:  
+[00:37:23] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:37:29] Art Bell:  
