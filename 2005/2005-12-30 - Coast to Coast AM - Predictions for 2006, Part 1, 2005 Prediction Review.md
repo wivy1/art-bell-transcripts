@@ -2395,7 +2395,7 @@ Hi. Turn your radio off, please.
 Okay.
 
 [01:45:02] Art Bell:  
-Right away. All right. Your first - Your first name is?
+Right away. All right. Your first name is?
 
 [01:45:06] Caller 45 (Chris):  
 My name is Chris.
