@@ -2033,7 +2033,7 @@ Well, there really was a day when I thought there might be something at the end 
 Right?
 
 [02:46:31] Art Bell:  
-Something, at at least something somewhat mystical, and so I chased them. I did. I chased rainbows. I admit it. I used to do that sort of thing. I used to be fascinated with weather. I still am, and so I chased rainbows. Never got to them. Thank you very much.
+Something, at at least something somewhat mystical, and so I chased them. I did. I chased rainbows. I admit it. I used to do that sort of thing. I used to be fascinated with weather. I still am, and so I chased rainbows. Never, never got to it though. Thank you very much.
 
 [02:46:48] Caller 24 (Jim):  
 Okay.
