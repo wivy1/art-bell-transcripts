@@ -203,7 +203,7 @@ All right, hold tight for just a second, Frank, and we'll be right back to you. 
 Ben Nine Five in the 702 area code. Now again, here's Art Bell.
 
 [00:29:04] Art Bell:  
-Now again, here I am. By the way, I meant to mention in my new book, The Art of Talk, there is there are a couple of the very best of Linda Moulton Howe's photographs of crop circles, very very good. The whole book is full of photographs. It's not a photo essay, but it is. There are a lot of photographs in there, and you're going to love them. Very clear, very well done. This book has truly truly exceeded my expectations, and I'm very excited to have it in my hand. I have my own problem. I just had, I pay for books too, and I just had to order 20 more myself. This is on top of the 40 books that I I got to start with. Everybody I know, and you must stop, is coming to me. I can't afford it to get a copy of the book. If you want a first edition copy, they're waiting. They're going to be gone. The deadline's Wednesday at midnight. You can order right now, but you dare not wait. The number to order The Art of Talk is 1-800-864-7991. It's open right now. 1-800-864-7991. Now we blew the trunk lines out in Fortuna, California, for the second time this weekend. If you if you want the free catalog, almost book from C. Crane Company, the the catalog, the Bible of radio, I call it. You call right now and before tomorrow, or you'll miss out. 1-800-522-8863. 1-800-522-8863. NBC reported over the weekend that there have been long-distance trunking problems to the west coast, and I'm afraid we may have been the ones. Now, one more item: GMX, GMX, GMX. It is magnetic water conditioning. It removes scaling from your pipes that otherwise will build in your system, kind of like cholesterol in your veins, eventually bringing on not the doctor but the plumber. It'll coat your water heater. It'll make white spots when you wash your car. It's terrible. You can truly get rid of it with GMX. I've got it here at the house. It works. Simple as that. It works.
+Now again, here I am. By the way, I meant to mention in my new book, The Art of Talk, there is there are a couple of the very best of Linda Moulton Howe's photographs of crop circles, very very good. The whole book is full of photographs. It's not a photo essay, but it is. There are a lot of photographs in there, and you're going to love them. Very clear, very well done. This book has truly truly exceeded my expectations, and I'm very excited to have it in my hand. I have my own problem. I just had, I pay for books too, and I just had to order 20 more myself. This is on top of the 40 books that I I got to start with. Everybody I know, and you must stop, is coming to me. I can't afford it to get a copy of the book. If you want a first edition copy, they're waiting. They're going to be gone. The deadline's Wednesday at midnight. You can order right now, but you dare not wait. The number to order The Art of Talk is 1-800-864-7991. It's open right now. 1-800-864-7991. Now we blew the trunk lines out in Fortuna, California, for the second time this weekend. If you if you want the free catalog, almost book from C. Crane Company, the catalog, the Bible of radio, I call it. You call right now and before tomorrow, or you'll miss out. 1-800-522-8863. 1-800-522-8863. NBC reported over the weekend that there have been long-distance trunking problems to the west coast, and I'm afraid we may have been the ones. Now, one more item: GMX, GMX, GMX. It is magnetic water conditioning. It removes scaling from your pipes that otherwise will build in your system, kind of like cholesterol in your veins, eventually bringing on not the doctor but the plumber. It'll coat your water heater. It'll make white spots when you wash your car. It's terrible. You can truly get rid of it with GMX. I've got it here at the house. It works. Simple as that. It works.
 
 [00:31:25] Frank Joseph:  
 This will tell us, and the anthropologists will tell us that the only people living in the Upper Great Lakes were what they call Paleo Indians or Archeo Indians, and not even many of those. These were people of an unsophisticated level. They were hunter gatherers, and their interest in copper was of only a decorative nature. They used to pick up what is known as float copper, pieces of copper left behind by the glacier.
@@ -315,7 +315,7 @@ Yeah, let me stop you right there with Noah because maybe you will have some com
 Now, we're about to open the lines here, and I'm going to let you ask Frank Joseph anything you want, and I've got a couple of questions of my own. We'll get those, and then the phone numbers to get in on the show because we're opening the lines now. First time callers, area code seven o two seven two seven one two two two. The wildcard lines, area code seven o two seven two seven one two nine five. Toll free, it's west of the Rockies, it's 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. Again, east of the Rockies. 1-800-825-5033.
 
 [00:47:25] Art Bell:  
-And now back to Frank Joseph. Frank, I had a question which I had asked you just prior to the the break about Ararat and Noah's Ark.
+And now back to Frank Joseph. Frank, I had a question which I had asked you just prior to the break about Ararat and Noah's Ark.
 
 [00:47:32] Frank Joseph:  
 Yes.
@@ -387,7 +387,7 @@ We have photographs of the stone remains of several of the structures that were 
 Holy mackerel! I can see that your book is full of such photographs. As a matter of fact, isn't it?
 
 [00:51:14] Frank Joseph:  
-Well, the the Destruction of Atlantis is the first book I wrote, but the the next one that carries those photographs is called The Lost Pyramids of Rock Lake.
+Well, the Destruction of Atlantis is the first book I wrote, but the next one that carries those photographs is called The Lost Pyramids of Rock Lake.
 
 [00:51:22] Art Bell:  
 Well, even I'm talking about Atlantis in Wisconsin.
@@ -775,7 +775,7 @@ Yes, sure. Charles has done wonderful work.
 Yes, and there were some amazing photographs in that book, underwater photographs. Yes. I'm not sure where they were taken. I think they were in the Mediterranean. I'm not sure the Caribbean somewhere.
 
 [01:17:19] Frank Joseph:  
-That's the the island that I mentioned earlier. It's called Bimini.
+That's the island that I mentioned earlier. It's called Bimini.
 
 [01:17:23] Caller 6:  
 Oh right, okay.
