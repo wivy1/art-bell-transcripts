@@ -1970,7 +1970,7 @@ I'm reminded, for as an example, there's been some remarkable footage released o
 [02:15:51] Art Bell:  
 Roy, for what happened with that, we're going to have to hold on. Stay right there. We're at the bottom of the hour, and we'll be right back.
 
-[02:16:37] Ross Mitchell:  
+[02:16:37] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:16:46] Art Bell:  

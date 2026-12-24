@@ -464,7 +464,7 @@ And I remember sitting on the floor in our laboratory, Hal Puthoff had gone to h
 [01:08:29] Art Bell:  
 All right, hold it right there. We're at the bottom of the hour, so you take a brief break. Russell Targ is my guest, and you're in for, as I said, as you can see now, a real treat tonight. Going back to the genesis of the remote viewing program, Russell Targ with Hal Puthoff, with Ingo Swann, who indeed is the father of remote viewing, and by the way lives just over the hill from me. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:10:20] Ross Mitchell:  
+[01:10:20] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:10:26] Art Bell:  
