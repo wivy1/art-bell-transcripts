@@ -1351,7 +1351,7 @@ That's right. I know. I I helped make some of that stuff. I have to confess. I w
 Wait a minute. Do you want to apologize for that?
 
 [01:48:01] Charles Ostman:  
-No, because I wasn't creating the stuff. We were trying to create the solution, and they brought the stuff to us and said, " Okay, what do you think about this?" And we go, " Well, the best solution we could come up with at the time was taking these rods and breaking them up, making little pellets out of them, and then encapsulating them in a special kind of borosilicate glass that has a glass as long as the half life of the material, and then you put these pellets of glass inside of a steel container, right, right, right, and then you bury these somewhere. Well, that's the best we could do at the time. That's twenty years ago, and that's probably the solution we're going to go with for a while. Now,
+No, because I wasn't creating the stuff. We were trying to create the solution, and they brought the stuff to us and said, "Okay, what do you think about this?" And we go, " Well, the best solution we could come up with at the time was taking these rods and breaking them up, making little pellets out of them, and then encapsulating them in a special kind of borosilicate glass that has a glass as long as the half life of the material, and then you put these pellets of glass inside of a steel container, right, right, right, and then you bury these somewhere. Well, that's the best we could do at the time. That's twenty years ago, and that's probably the solution we're going to go with for a while. Now,
 
 [01:48:37] Art Bell:  
 However, if you could manipulate at the molecular level, what could you do?

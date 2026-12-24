@@ -1777,7 +1777,7 @@ Well, we weren't talking about that. He said there was a day when you could go i
 Oh yeah,
 
 [02:48:56] Art Bell:  
-Twel—twelve-year-old. I said, " Well, in Harry Browne's world, could you do that today?" And he said, " Yes."
+Twel—twelve-year-old. I said, "Well, in Harry Browne's world, could you do that today?" And he said, "Yes."
 
 [02:49:02] Caller 20:  
 Okay, but not twelve years old. I don't think so.

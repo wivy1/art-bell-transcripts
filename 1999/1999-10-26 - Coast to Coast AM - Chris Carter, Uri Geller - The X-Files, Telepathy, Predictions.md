@@ -580,7 +580,7 @@ All right, Uri, hold it right there. We'll be right back. We've got plenty of ti
 To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255. East of the Rockies. 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:58:14] Art Bell:  
-Good morning, everybody. My guest is an Israeli, Uri Geller. He now lives in Great Britain, and he's here visiting the U.S. and I haven't even asked why yet, but he has much to tell us, and we haven't even really begun. So, I suggest you stay right where you are, and the saying goes, " Don't touch that dial." Ah, I've got so much respect for saxophone, I can't force myself to speak over it. Anyway, Uri Geller will be right back.
+Good morning, everybody. My guest is an Israeli, Uri Geller. He now lives in Great Britain, and he's here visiting the U.S. and I haven't even asked why yet, but he has much to tell us, and we haven't even really begun. So, I suggest you stay right where you are, and the saying goes, "Don't touch that dial." Ah, I've got so much respect for saxophone, I can't force myself to speak over it. Anyway, Uri Geller will be right back.
 
 [00:58:54] Art Bell:  
 Once again, Uri Geller. Uri, you said that you sat across from a man trying to influence him. There's, you know what remote viewing is, of course.
