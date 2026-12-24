@@ -1993,7 +1993,7 @@ Yes,
 and I thought that was kind of interesting because no one even mentions anything about that object, and it's just about as bright as the comet.
 
 [02:56:34] Art Bell:  
-Well, by the way, and for the audience, if you go up to my website, you will see a January 31st Hale-Bopp photo taken in a five-minute exposure, which appears to show Hale-Bopp all by itself. It is the latest photograph we've got. You below it, you can see all the other Hale-Bopp photos. All of that on my website right now. This latest photograph up there as well. It is www.artbell.com. And if you can't make it in, it's very crowded right now. If you can't make it in now, get in tomorrow and take a look. www.artbell.com. Back to the phones. West of the Rockies, you're on the air.
+Well, by the way, and for the audience, if you go up to my website, you will see a January 31st Hale-Bopp photo taken in a five-minute exposure, which appears to show Hale-Bopp all by itself. It is the latest photograph we've got. You below it, you can see all the other Hale-Bopp photos. All of that on my website right now. This latest photograph up there as well. It is `www.artbell.com`. And if you can't make it in, it's very crowded right now. If you can't make it in now, get in tomorrow and take a look. `www.artbell.com`. Back to the phones. West of the Rockies, you're on the air.
 
 [02:57:18] Caller 21:  
 Hi, how you doing, Art?
