@@ -599,7 +599,7 @@ All right, listen carefully to the numbers. We're about to open the phone lines.
 From the Kingdom of Nye. You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:55:32] Art Bell:  
-Now to Glenn Campbell, a fax from Dick in Honolulu. Glenn, great show. Please tell Glenn thanks for his great Desert Rat online newsletter. It is very well written and it's entertaining. Please ask Glenn to tell us more about is Jarod, the alleged worker, like Bob Lazar, who tells of working on the UFO simulator. Just before we do that, give out your web address for the the internet junkies out there and tell them how to get your Area 51 Viewer's Guide.
+Now to Glenn Campbell, a fax from Dick in Honolulu. Glenn, great show. Please tell Glenn thanks for his great Desert Rat online newsletter. It is very well written and it's entertaining. Please ask Glenn to tell us more about is Jarod, the alleged worker, like Bob Lazar, who tells of working on the UFO simulator. Just before we do that, give out your web address for the internet junkies out there and tell them how to get your Area 51 Viewer's Guide.
 
 [00:56:14] Glenn Campbell:  
 Okay, the the web address is I can I will give out this long address, but if anyone doesn't write it down, you can usually find my page simply by looking for any UFO page and jumping through it to find mine.
@@ -933,7 +933,7 @@ All right, Glenn, stay right there. We'll be right back to you. I have seen one.
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255 1-800-618-TALK. First time callers, area code 702-727-1222 702-727-1222 or the wildcard line at area code 702-727-1295 seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
 
 [01:15:31] Art Bell:  
-The only number we didn't give you there is the east of the Rockies number, which is 1-800-825-5033 1-800-825-5033. My guest is Glenn Campbell. He'll be back in a moment. I'm telling you, grab a pencil. I'm going to give you some important information right now. As you know, the the edition of the newsletter about to be mailed to you has in it the five incredible Roswell photographs by exclusive permission of Ray Santilli, and those are coming out here shortly, on their way to you.
+The only number we didn't give you there is the east of the Rockies number, which is 1-800-825-5033 1-800-825-5033. My guest is Glenn Campbell. He'll be back in a moment. I'm telling you, grab a pencil. I'm going to give you some important information right now. As you know, the edition of the newsletter about to be mailed to you has in it the five incredible Roswell photographs by exclusive permission of Ray Santilli, and those are coming out here shortly, on their way to you.
 
 Now, second item, the Hale-Bopp comet coming in, which I call Bebop, big thing out there beyond the orbit of Jupiter. We have got a photograph of it, and it's a beaut. It's going in the next newsletter. Actually, there are two. Glenn Campbell. Glenn, are you there?
 
@@ -1114,7 +1114,7 @@ Okay. This doesn't relate to my guest, does it?
 Not really.
 
 [01:21:48] Art Bell:  
-Okay. Well, the the earthquake did occur.
+Okay. Well, the earthquake did occur.
 
 [01:21:50] Caller 6:  
 Yeah, I'm sure it did.

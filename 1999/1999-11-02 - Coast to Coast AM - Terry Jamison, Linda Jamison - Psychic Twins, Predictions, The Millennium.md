@@ -188,7 +188,7 @@ Well, now you don't see a comet move exactly. You barely perceive a comet move i
 Okay, more like an asteroid then.
 
 [00:31:48] Art Bell:  
-You mean kind of like a a reentering piece of space junk or something like that?
+You mean kind of like a reentering piece of space junk or something like that?
 
 [00:31:52] Caller 3 (Bobby):  
 Yeah. Okay. I was wondering if any of your listeners have saw it or anything.
@@ -503,7 +503,7 @@ Yeah,
 They're lookers, authors, teachers, lecturers. Jamison Twins are truly Renaissance women. Turner Superstations featured them in the acclaimed documentary " Twin Stories," which recently aired globally. Matter of fact, they have been profiled in the 1997 Best of the Top, the 100 Top Psychics in America. They've been on Lisa. They've been on the other side. They've been on all kinds of shows, you know, worldwide, really. They entertained the Reagans at the White House, and on and on and on and on. And they are here. They're going to do some prophecy for you tonight, and we're going to talk to them about the whole concept of twins and what it's been for them, what it's been like for them. Most of us who do not have twins don't know what it's like. So I think we'll explore as best we can tonight and find out.
 
 [00:48:36] Art Bell:  
-All right. By the way, for that young man who called me with the short wave sound prior to the top of this hour, I knew it was some sort of a digital mode, but I couldn't quite identify it. I said it sounded like a, a slow packet. What it actually was is CITOR, which is an error correcting data mode, used commercially, similar to ham radio's AMTOR. And as I suggested, when I heard it, it was slow. An AMTOR is slow. It's a very slow, but very sure error correcting, digital transmission. So that's what he was hearing. All right. Now, the Jamison twins. The Jamison twins, psychic twins. Ladies, welcome to the program.
+All right. By the way, for that young man who called me with the short wave sound prior to the top of this hour, I knew it was some sort of a digital mode, but I couldn't quite identify it. I said it sounded like a slow packet. What it actually was is CITOR, which is an error correcting data mode, used commercially, similar to ham radio's AMTOR. And as I suggested, when I heard it, it was slow. An AMTOR is slow. It's a very slow, but very sure error correcting, digital transmission. So that's what he was hearing. All right. Now, the Jamison twins. The Jamison twins, psychic twins. Ladies, welcome to the program.
 
 [00:49:23] Unknown Speaker 6:  
 Thank you, Mark.
@@ -2512,7 +2512,7 @@ Not two weeks ago. A recent, a recent. Yeah, there has been the recent discovery
 But they haven't spoken of it. And then I was-I finally got one of these books on taking trips to Egypt and stuff, and I'm trying to get sponsors to see if they can help me out and get me over there. Mm-hmm. And I've been working on it for about nine months now.
 
 [02:23:12] Art Bell:  
-Well, keep at it. That's all I can say. I went to Egypt and I found it to be a really interesting place. You cannot go to Giza. You cannot go to the plateau with the pyramids and the the Sphinx and all that surrounds it without being affected. It's obvious that something very special occurred there, and you can talk about it until the cows come home. But there is something special, and there there was, I believe, as the sisters said, some kind of intervention that occurred. Wildcard line, you're on the air. Hi.
+Well, keep at it. That's all I can say. I went to Egypt and I found it to be a really interesting place. You cannot go to Giza. You cannot go to the plateau with the pyramids and the Sphinx and all that surrounds it without being affected. It's obvious that something very special occurred there, and you can talk about it until the cows come home. But there is something special, and there there was, I believe, as the sisters said, some kind of intervention that occurred. Wildcard line, you're on the air. Hi.
 
 [02:23:57] Caller 33 (Joe):  
 Hello. My name is Joe from LA.

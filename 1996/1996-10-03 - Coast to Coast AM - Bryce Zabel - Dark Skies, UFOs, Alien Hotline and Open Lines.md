@@ -2927,7 +2927,7 @@ It has. It's been quite a while.
 Yes. Well, next hour we do it. Okay. It's going to be listening. Yeah. All right. Very good. Thank you. It's going to be a unique experience for many, particularly up north in Canada. Prepare yourselves. Here we go. Beginning in this next half hour, I am going to open a special line for aliens only. Do I mean illegal aliens in this country? Not legally. No. I mean people. Loose use of the term. Term people. I mean beings from elsewhere. If you are an alien from elsewhere, this is going to be your big opportunity to call. So nobody else should call. Lay off the first-time caller line. That is now officially the alien line. If you are an alien, call area code seven o two, seven two seven one two two two next hour.
 
 [02:42:56] Ross Mitchell:  
-From the kingdom of Nye, this is coast to coast AM with Art Bell on the CBC Radio Network.
+From the kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [02:43:54] Art Bell:  
 That ought to get us started. Yes, we're going to open the alien line. Only if you are an alien should you call our alien line. Everybody else, lay off. Exclusively and aliens only. On the off chance that somebody has has come down on a on the back of a green fireball, the number to call is area code 702-727-1222. If you are but a mere earthling, don't bother calling that number. So this hour, aliens only at that number. It should be interesting. Here we go. The first attempt. On our alien line, you're on the air. Good morning.
