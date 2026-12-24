@@ -185,7 +185,7 @@ Now you're gonna love this very very first statement. This these are additional 
 You betcha.
 
 [00:27:03] Robert Morning Sky:  
-And this is a definite signal. It is spelled out very clearly in Hopi prophecy that this is exactly what would occur. Time will seem to move faster. I will again leave it to you and the listeners to to decide whether or not this is occurring.
+And this is a definite signal. It is spelled out very clearly in Hopi prophecy that this is exactly what would occur. Time will seem to move faster. I will again leave it to you and the listeners to decide whether or not this is occurring.
 
 [00:27:17] Art Bell:  
 It almost does not require comment.
@@ -362,7 +362,7 @@ Or it could be seen as one. And so, if we have a cluster, and again I spent quit
 Yes.
 
 [00:51:00] Robert Morning Sky:  
-And the the cluster model appears to satisfy or at least explain reasonably some of the anomalies of the comet Hale-Bopp.
+And the cluster model appears to satisfy or at least explain reasonably some of the anomalies of the comet Hale-Bopp.
 
 [00:51:13] Art Bell:  
 Well, it's one good theory, but sure as heck, Robert, there is something going on with that comet. Exactly the the tail is in the in the the proof is in the pudding. I mean, we've got photographs, so I don't think anybody can. Well, I guess they can if they want. At any rate, so we've got the comet, the long-tailed one, maybe, and Bahana. Bahana now, Bahana will look at us according to Hopi prophecy.
@@ -374,7 +374,7 @@ Yes, what we what the prophecy suggests is that seven seasons later, and again m
 Believe me, that will get everybody's attention if a couple of great things out there appear to head in our direction and stop.
 
 [00:53:03] Robert Morning Sky:  
-Exactly, and so at the moment I do not believe I I cannot because I do not have the the powers and the abilities and and skills that perhaps some other people that I have heard that have called into your program or contacted you, I cannot say that I see the comet Hale-Bopp as a spaceship, as a some sort of a massive mothership. I can't deny it. I won't deny it. But it appears much more likely that we have a cluster of bodies. Now, if I return to to that thought just for a moment, sure. That model does not work if the comet is composed of ice particles. In other words, if the bodies are made up of ice, this model will only work if the clusters are probably iron content, nickel iron content and can hold a gravitational charge.
+Exactly, and so at the moment I do not believe I I cannot because I do not have the the powers and the abilities and and skills that perhaps some other people that I have heard that have called into your program or contacted you, I cannot say that I see the comet Hale-Bopp as a spaceship, as a some sort of a massive mothership. I can't deny it. I won't deny it. But it appears much more likely that we have a cluster of bodies. Now, if I return to that thought just for a moment, sure. That model does not work if the comet is composed of ice particles. In other words, if the bodies are made up of ice, this model will only work if the clusters are probably iron content, nickel iron content and can hold a gravitational charge.
 
 [00:54:03] Art Bell:  
 So the magnetic effect you were talking about.
