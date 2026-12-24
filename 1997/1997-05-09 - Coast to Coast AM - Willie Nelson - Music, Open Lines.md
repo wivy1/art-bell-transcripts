@@ -849,10 +849,10 @@ Yes, sir.
 But first of all, let me just say this to you: If we lived back in the days of horses, I would have been proud to ride with you.
 
 [00:53:15] Willie Nelson:  
-Yes, sir. I hear you. Same
+Yes, sir. I hear you. Same to you.
 
-[00:53:16] Caller 3 (Robert):  
-To you. My first question, out here in California, Fresno, you know, we had Garth Brooks here. We would sure love to see you here again.
+[00:53:18] Caller 3 (Robert):  
+My first question, out here in California, Fresno, you know, we had Garth Brooks here. We would sure love to see you here again.
 
 [00:53:26] Willie Nelson:  
 Well, I'd like to come through there.
