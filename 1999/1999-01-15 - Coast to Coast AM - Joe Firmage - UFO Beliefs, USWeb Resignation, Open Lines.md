@@ -413,7 +413,7 @@ Call us toll free at 1-800-618-8255.
 [00:52:07] Joe Firmage:  
 Bluntly.
 
-[00:52:09] Ross Mitchell:  
+[00:52:09] Ross Mitchell (recording):  
 First-time callers, area 702-727-1222.
 
 [00:52:14] Art Bell:  
