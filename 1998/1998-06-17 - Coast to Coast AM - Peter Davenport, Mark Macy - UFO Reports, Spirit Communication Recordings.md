@@ -1409,7 +1409,7 @@ Oh, absolutely! I had to go over to Europe and meet with these people, talk to s
 Yeah, this research apparently has been going on big time in Europe for a long time, and not so much here. So what you're giving us is to a lot of ears out there, brand new. They never heard anything like this.
 
 [02:01:23] Mark Macy:  
-Yeah. The next one is from Germany. Another friend of mine named Fritz Malikoff. He's about my right around fifty.
+Yeah. The next one is from Germany. Another friend of mine named Fritz Malkhoff. He's about my right around fifty.
 
 [02:01:31] Art Bell:  
 Right.
@@ -1433,7 +1433,7 @@ Yeah. All the details. Yeah. Oh. So that was in German. Oh. To speak German is p
 Yeah. But it was pretty weird.
 
 [02:02:45] Mark Macy:  
-Yeah. This Keyserling, he's got a spirit group developing around Fritz Malkoff's work, and they have not quite mastered to the point where the voices come through really clearly yet. Oh.
+Yeah. This Keyserling, he's got a spirit group developing around Fritz Malkhoff's work, and they have not quite mastered to the point where the voices come through really clearly yet. Oh.
 
 [02:02:58] Art Bell:  
 That one was interesting. Yeah. I can't quite conjure in my mind. I, for example, have a voice changer, and I can produce a voice that sounds pretty weird. But I can't produce what I just heard.
@@ -1979,7 +1979,7 @@ That's. I'm sure that's true. In fact, we're told that they don't come through t
 Well, that's why I suggested a control experiment, which would be to change your number.
 
 [03:03:30] Mark Macy:  
-Well, there have been experiments along that line. In Germany, they have extremely good ability to trace calls, which we don't have in this country yet. But Fritz Malkoff, no, Adolf Homes, I guess, arranged with Deutsche Telekom to trace all telephone calls coming through this dedicated line for a period of two months or three months. And he received five paranormal phone calls in that time. When Deutsche Telekom reported to him at the end of the three months, they said he had received no telephone calls whatsoever through that line.
+Well, there have been experiments along that line. In Germany, they have extremely good ability to trace calls, which we don't have in this country yet. But Fritz Malkhoff, no, Adolf Homes, I guess, arranged with Deutsche Telekom to trace all telephone calls coming through this dedicated line for a period of two months or three months. And he received five paranormal phone calls in that time. When Deutsche Telekom reported to him at the end of the three months, they said he had received no telephone calls whatsoever through that line.
 
 [03:04:08] Art Bell:  
 That was pretty really. That is very interesting. All right, east of the Rockies, you're on the air with Mark Macy. Hi.
