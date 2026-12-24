@@ -341,10 +341,10 @@ And
 I mean, if I was a plant, I'd I don't know what I'd do. I'd kick my dirt out and die.
 
 [00:49:18] Caller 1:  
-And no, here I am with a plant now, and I'm 31 years old, still listening to like Kiss, Maiden, Marilyn Manson, what have you. But I have still
+And no, here I am with a plant now, and I'm 31 years old, still listening to like Kiss, Maiden, Marilyn Manson, what have you. But I have
 
 [00:49:27] Art Bell:  
-Killing plants, huh?
+Still killing plants, huh?
 
 [00:49:28] Caller 1:  
 No, I have so much respect for this plant. I keep the music down. It's not even in the apartment. It's outside.
