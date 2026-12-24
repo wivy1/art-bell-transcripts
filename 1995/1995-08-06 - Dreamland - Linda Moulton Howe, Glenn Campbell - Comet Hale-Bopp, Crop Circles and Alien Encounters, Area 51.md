@@ -1,6 +1,7 @@
 **Program:** Dreamland  
 **Date:** 1995-08-06  
 **Host:** Art Bell  
+**Guest:** Glenn Campbell  
 **Topics:** Comet Hale-Bopp, Crop Circles and Alien Encounters, Area 51  
 
 [00:00:00] Art Bell (recording):  
