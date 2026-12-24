@@ -2105,7 +2105,10 @@ Or extremely little, exactly right. And what I heard could be the way I heard it
 Really? Yeah. What number was that, folks?
 
 [02:38:33] Brendan Cook:  
-Seventeen. Seventeen.
+Seventeen.
+
+[02:38:34] Art Bell:  
+Seventeen?
 
 [02:38:34] Caller 7 (Jeff):  
 Seventeen. It sounded like a child's voice.
