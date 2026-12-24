@@ -1122,7 +1122,7 @@ But I think when our listeners have heard this cut, they will agree that this ca
 [01:19:39] Art Bell:  
 You got it. We'll be right back with that. I'm Art Bell. This is Coast to Coast AM.
 
-[01:20:44] Ross Mitchell:  
+[01:20:44] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [01:21:04] Art Bell:  

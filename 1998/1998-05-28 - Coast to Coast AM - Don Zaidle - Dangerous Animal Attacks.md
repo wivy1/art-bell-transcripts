@@ -4,7 +4,7 @@
 **Guest:** Don Zaidle  
 **Topic:** Dangerous Animal Attacks  
 
-[00:00:29] Ross Mitchell:  
+[00:00:29] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [00:00:53] Art Bell:  
@@ -220,7 +220,7 @@ Bambi would kill you in a heartbeat.
 [00:19:07] Art Bell:  
 Bambi would kill me. Hold on, where you are? We're at the bottom of the hour. I think he said Bambi would kill you in a heartbeat. That's what I think he said. God, it can't be true. Disney said it, so it just-it can't be true. Don Zaidle is my guest. His book, American Man-Killers. We'll be right back.
 
-[00:20:21] Ross Mitchell:  
+[00:20:21] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
 
 [00:20:36] Art Bell:  
@@ -574,7 +574,7 @@ Well,
 [00:40:12] Art Bell:  
 I was going to get a ferret. I wanted to get a ferret. Ramona didn't want a ferret. I wanted one. I thought they were cute. So they'd actually eat your child's face off. American Man-Killers is the book Don Zaidle. The guest Zaidle. There you go. I'm Art Bell. We'll be right back.
 
-[00:40:38] Ross Mitchell:  
+[00:40:38] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [00:41:20] Art Bell:  
@@ -848,7 +848,7 @@ Okay, partner.
 [01:01:47] Art Bell:  
 Right. Take care. I don't want to be eaten. If you were to make a list of ways that you could go, some of which would be quick and satisfactory, being eaten would be way, way, way down at the bottom of the list, on my list anyway. Don Zaidle is my guest. American Man-Killers. Oh, we'll have to tell you how to get that book. American Man-Killers is his book. We'll be right back. This, of course, is Coast to Coast AM. PETA, are you out there?
 
-[01:02:20] Ross Mitchell:  
+[01:02:20] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art,
 
 [01:03:38] Art Bell:  
@@ -1654,7 +1654,7 @@ All right, that's entirely up to you. You're skinning this cat. I'm just holding
 [02:00:11] Art Bell:  
 I don't skin cats. But I will certainly keep you on for another hour, Don. So stay right where you are. All right. Don Zaidle is my guest. His book is American Man-Killers. And if you want to check out my studio cam, you'll see a copy of it there. You can get an autographed copy by calling 940-748-2048. We'll be right back.
 
-[02:01:16] Ross Mitchell:  
+[02:01:16] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:01:52] Art Bell:  
