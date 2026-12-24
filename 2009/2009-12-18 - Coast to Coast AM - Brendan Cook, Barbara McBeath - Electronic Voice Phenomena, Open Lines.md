@@ -1819,7 +1819,7 @@ And then I just jumped and I just swung at the thing, and then ran and flicked t
 As a skeptic, how come you didn't just think I well, I was a bad dream?
 
 [02:28:26] Caller 9 (TJ):  
-No, because first I tried to convince myself that no, I was half asleep, but I wasn't half asleep, and I tried to find any type of scientific reason that maybe it's when you're like in a half sleep state or something would cause you to imagine. And but the freaky thing was when I went online, I just put in what had kind of happened, and then I found that there's something that they call the old hag, or they there's a term to it anyways, and they say it happens to people from all different continents, all over the world, the same, and it was somewhat dissimilar experience.
+No, because first I tried to convince myself that no, I was half asleep, but I wasn't half asleep, and I tried to find any type of scientific reason that maybe it's when you're like in a half sleep state or something would cause you to imagine. And but the freaky thing was when I went online, I just put in what had kind of happened, and then I found that there's something that they call the old hag, or they there's a term to it anyways, and they say it happens to people from all different continents, all over the world, the same, and it was somewhat the similar experience.
 
 [02:28:59] Art Bell:  
 Okay, well, listen, thank you for the call. We just don't have a lot of time left. I appreciate the call, however. Now, what about it? You two, how often is there a manifestation of that kind?

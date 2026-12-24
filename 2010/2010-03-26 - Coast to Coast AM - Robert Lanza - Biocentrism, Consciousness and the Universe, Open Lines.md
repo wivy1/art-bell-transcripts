@@ -272,7 +272,7 @@ Right. I mean, think about it. Death requires there to be time out there, someth
 But it was so heavy. Now I know people recognize him as a genius, but actually, there's a fun little story that when he, Herbert Spencer, actually, who was the great one of the great philosophers at the time, when he read his book, threw it on the ground and said he's a stupid man. And it turns out that even one of his top colleagues, when he got the manuscript that when Immanuel Kant sent it to him, got halfway through it and gave it back to him, and he said this is just too barbarous for me to read, and said I can't understand this. So the problem is that we think very superficially, and we don't we open our eyes, the world is there, and we don't really think much further than that. I mean, again, as I mentioned earlier, we're like a chipmunk or a squirrel. So I think that this is part of the problem, and I think that what we're confronted with now are new experiments that are now saying, well, you know, unless you keep ignoring the experiments, this is the way it is, and so we need to change our world view, the way we see things, and time again being this object or invisible matrix out there is just silly. It's wrong, and at some point I think you know we're going to have to accept these experiments and realize that.
 
 [00:54:14] Art Bell:  
-Well, all right. One second before the Big Bang, that is an important question because I know you're saying it isn't, but it is because we want to know if there was a hand,
+No, all right, one second before the Big Bang, that is an important question because I know you're saying it isn't, but it is because we want to know if there was a hand,
 
 [00:54:26] Robert Lanza:  
 Yeah,

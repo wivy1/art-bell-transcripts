@@ -557,7 +557,7 @@ Have you had the opportunity to, excuse the expression, play with it?
 I have. Yes. Yes. I play with it. In an experiment that I'm running now, I actually run one of these boxes in the background as a secondary measure for a mind matter interaction effect. So yeah. So I've used it. They also have a number, a couple of other products that also are based on randomness, which you can find when you go to the website.
 
 [01:13:40] Art Bell:  
-Oh my goodness! Well, I really want one. Have you seen people? Let's see. What can I ask? Have you either personally or seen others attempt to affect this? Have you used this in conjunction with other? What am I trying to ask? Have you verified that it works? I guess that's a way to ask it. I don't know.
+Oh my goodness! Well, I really want one. Have you seen people? Let's see. What can I ask? Have you either personally or seen others attempt to affect this? Have you used this in conjunction with other? What am I trying to ask? Have you verified that it works? Is that the way to ask it? I don't know.
 
 [01:14:11] Dean Radin:  
 Right. The device is based on the same original patented design that was produced by the Princeton Lab, and we've used many different kinds of random devices over the years, built by numbers of different people. All of them seem to work. And so, in other words, there's nothing magic about this particular circuit. The importance of it is that it is a truly random device, truly random hardware device, and this is that.
