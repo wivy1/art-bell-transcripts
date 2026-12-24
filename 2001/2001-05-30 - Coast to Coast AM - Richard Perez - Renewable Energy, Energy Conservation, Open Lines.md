@@ -1913,7 +1913,7 @@ Well, in which case, you're a candidate for the Midnight Special. So put in a ba
 That's great. Thank you.
 
 [02:05:31] Art Bell:  
-All right, thank you. Now you just said, 25. The appliance changes that we talked about tonight, and I suppose more, could save him 25 to 50 percent of his present electric bill. Is that correct?
+All right, thank you. Now you just said, 25. The appliance changes that we talked about tonight, and I suppose more, could save him 25% to 50% of his present electric bill. Is that correct?
 
 [02:05:44] Richard Perez:  
 That's correct.

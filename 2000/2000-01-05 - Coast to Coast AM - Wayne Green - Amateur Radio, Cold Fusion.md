@@ -3518,7 +3518,7 @@ You bet.
 It's really interesting.
 
 [03:18:51] Art Bell:  
-Appreciate it, sir, and it's available, of course, on `Amazon.com`. You can get it through my website. If you buy it at `Amazon.com`, it is 30 percent off. 30 percent off. It's a great buy, and of course, we're going to be in New York signing books next week. West of the Rockies, you're on the air. Hello.
+Appreciate it, sir, and it's available, of course, on `Amazon.com`. You can get it through my website. If you buy it at `Amazon.com`, it is 30% off. 30% off. It's a great buy, and of course, we're going to be in New York signing books next week. West of the Rockies, you're on the air. Hello.
 
 [03:19:11] Caller 31 (Dave):  
 Oh, hello, Art. A long time no see. Let me kill this.
