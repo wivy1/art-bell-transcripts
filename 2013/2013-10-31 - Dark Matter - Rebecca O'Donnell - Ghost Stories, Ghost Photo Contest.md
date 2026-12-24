@@ -367,7 +367,7 @@ Roswells, Mr. Bell.
 Thank you, sir.
 
 [00:31:44] Caller 4 (Chris):  
-I'm glad to finally get in to talk to you. Since the first time I heard you, you were talking to Mel Waters.
+I'm glad to finally get in to talk to you. Since the first time I heard you, you're talking to Mel Waters.
 
 [00:31:50] Art Bell:  
 Ah, Mel's Hole.
