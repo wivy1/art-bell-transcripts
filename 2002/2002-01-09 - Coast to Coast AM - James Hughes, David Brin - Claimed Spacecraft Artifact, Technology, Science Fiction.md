@@ -2225,7 +2225,7 @@ This is coast to coast with Art Bell
 Afternoons at three. It's the Dan Yorke Show on WPRO. Give him a week and you'll be hooked on AM six thirty WPRO.
 
 [02:18:09] Ross Mitchell (recording):  
-This is coast to coast AM with Art Bell on the Premiere Radio Network.
+This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:18:35] Art Bell:  
 It certainly is. We're taking calls for David Brin. Very, very interesting program in so many ways. Stimulating. Should make you all think out there, and I'm sure you're doing that, aren't you? So stay right where you are. There's much more ahead.

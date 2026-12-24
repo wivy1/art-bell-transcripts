@@ -7,7 +7,7 @@
 [00:00:31] Art Bell:  
 From the High Desert and the Great American Southwest. I bid you all good evening or good morning, as the case may be, and welcome to another edition, a Friday night, Saturday morning edition of Coast to Coast AM live out across this great land, across all these time zones, from Christmas Island and Tahiti and the Hawaiian Islands, east into the Caribbean, south into northern South America, and of course north to the North Pole. Fair coverage, huh? Good to be here, everybody.
 
-And we are going to take a bit of a, a turn, as I do so many times on this program. It's my feeling that talk radio should be no single thing, and, and I've conducted it that way for years and years now.
+And we are going to take a bit of a turn, as I do so many times on this program. It's my feeling that talk radio should be no single thing, and, and I've conducted it that way for years and years now.
 
 We are going to have a guest tonight. His name is Michael Brown, and he will come from the Christian perspective. He has written a book called The Final Hour. Michael is an investigative journalist. He actually broke the Love Canal story. You remember that. And now, author, I think two times over at least since then, will tell you about his books. But this should reach out and grab you.
 
@@ -446,7 +446,7 @@ Michael Brown is my guest, author of The Final Hour, and yes, we'll ask him abou
 [00:42:03] Art Bell:  
 I might add, celebrating now 150 affiliates for this particular radio program. That's 100, actually 151, and for Dreamland, the century mark, 100 affiliates now for Dreamland.
 
-Good morning, everybody. If you are just joining us at this hour, we are discussing the final hour, not of this program, but of mankind, I guess. The Final Hour. My guest is Michael Brown. He is a Catholic. He is a was a secular investigative journalist. He broke the Love Canal story. He he wrote a book on the Mafia. He's done lots and lots of secular journalistic work, and now he's writing books and reporting on spiritual events that are going on all over the world, particularly in the last and next decades. And we'll get back to him in just a moment. It is a fascinating subject, certainly, and I've got a a fax here with regard to witchcraft. We'll get to that in just a second.
+Good morning, everybody. If you are just joining us at this hour, we are discussing the final hour, not of this program, but of mankind, I guess. The Final Hour. My guest is Michael Brown. He is a Catholic. He is a was a secular investigative journalist. He broke the Love Canal story. He he wrote a book on the Mafia. He's done lots and lots of secular journalistic work, and now he's writing books and reporting on spiritual events that are going on all over the world, particularly in the last and next decades. And we'll get back to him in just a moment. It is a fascinating subject, certainly, and I've got a fax here with regard to witchcraft. We'll get to that in just a second.
 
 All right, back now to Michael in Albany, New York. Michael, are you there?
 

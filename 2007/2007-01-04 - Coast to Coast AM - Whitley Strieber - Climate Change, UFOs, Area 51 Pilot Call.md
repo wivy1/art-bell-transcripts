@@ -494,7 +494,7 @@ That's right, and we have well, like you look around the world at Australia, rig
 I watch things happen. I watch typhoons that were tropical storms one day, and super typhoons the next day. No joke.
 
 [00:55:46] Whitley Strieber:  
-That's that's not unusual. That is that sort of thing is happening all over the world. Well, I'll give you an example. The the there's an El Niño taking place in in in the Pacific right now. That is supposed to be something that will cause it to get a lot drier in the Pacific Northwest. They are saying that this is the weirdest El Niño they have ever seen because it's generating the most powerful Pineapple Express almost that they've ever ever seen, and it shouldn't be. It should doing should be doing the opposite.
+That's that's not unusual. That is that sort of thing is happening all over the world. Well, I'll give you an example. The the there's an El Niño taking place in the Pacific right now. That is supposed to be something that will cause it to get a lot drier in the Pacific Northwest. They are saying that this is the weirdest El Niño they have ever seen because it's generating the most powerful Pineapple Express almost that they've ever ever seen, and it shouldn't be. It should doing should be doing the opposite.
 
 [00:56:33] Art Bell:  
 Well, when you and I originally wrote the book, scientists were extremely divided, and there was a lot of laughing and a lot of chuckling going on at the kind of thing that we predicted. Now, in the years between the writing of the penning of that book and now, now we have a situation where nearly all of the scientists agree. There's almost unanimous opinion that that what we said is coming true. Not the superstorms yet, but the terrible global warming is now well underway, and I think there's almost no division on it anymore.
@@ -638,7 +638,7 @@ Well, you're right, Art, and it is a mess. And with, but at the same time, there
 But they're catching up.
 
 [01:16:54] Whitley Strieber:  
-They're catching up very quickly. And but there's also there's two things happening. The country is also becoming better organized. I mean, there was a time, even ten years ago, when you couldn't do anything to change things in China, but that's not true now. You you you can begin to to reach people in China, and you, they, you know, they do. The Chinese government is beginning to show some concern about the levels of pollution in that country, because you're looking there at a country that could literally break down. I mean, its whole water infrastructure could fail already. There is literally no food grown in China that would be considered fit for human consumption in the United States, because it's so full of pesticides and pollutants.
+They're catching up very quickly. And but there's also there's two things happening. The country is also becoming better organized. I mean, there was a time, even ten years ago, when you couldn't do anything to change things in China, but that's not true now. You you you can begin to reach people in China, and you, they, you know, they do. The Chinese government is beginning to show some concern about the levels of pollution in that country, because you're looking there at a country that could literally break down. I mean, its whole water infrastructure could fail already. There is literally no food grown in China that would be considered fit for human consumption in the United States, because it's so full of pesticides and pollutants.
 
 [01:17:43] Art Bell:  
 Yes.

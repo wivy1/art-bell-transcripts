@@ -185,7 +185,7 @@ Oh yeah.
 Then what in the world is the union talking about when they say the fight is over this part time business and what percentage of people have part time jobs if they're getting these kinds of benefits? What is the union talking about?
 
 [00:28:30] Caller 2 (Jeff):  
-I don't know because I'm kept in the dark. You know, it's very frustrating. It's all being done, it seems, behind closed doors in Washington, and you know, we're left out in the dark. We have a hotline that we can call periodically, you know, for an update, approximately every twelve hours, and it's just general information that's just given out. We don't really know what's going on.
+I don't know because I'm kept in the dark. You know, it's very frustrating. It's all being done, it seems, behind closed doors in Washington, and you know, we're left out in the dark. We have a hotline that we can call periodically, you know, for an update, approximately every 12 hours, and it's just general information that's just given out. We don't really know what's going on.
 
 [00:29:01] Art Bell:  
 If you had your choice, you wouldn't be on strike.
@@ -1811,7 +1811,7 @@ I understand that, and from what I understand is, I have a friend who is a perso
 Right.
 
 [02:11:58] Caller 19:  
-Hire them as drivers, and then after five to ten years, they're in management. Right. That's a great job. Granted, yes, the job is tough. It's a hard job. I mean, these people, these men and women that work for UPS during Christmas time, we're talking sixteen hours a day.
+Hire them as drivers, and then after five to ten years, they're in management. Right. That's a great job. Granted, yes, the job is tough. It's a hard job. I mean, these people, these men and women that work for UPS during Christmas time, we're talking 16 hours a day.
 
 [02:12:16] Art Bell:  
 I understand.
