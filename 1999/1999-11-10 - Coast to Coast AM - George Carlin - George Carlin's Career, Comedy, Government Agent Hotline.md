@@ -2982,10 +2982,10 @@ Yeah, and when you played, you know how it actually begins with the piano and ev
 Well, how about the way it starts?
 
 [03:24:49] Caller 17:  
-I mean. Oh, I love that. That's what I'm talking about-the way you play it. You know. I
+I mean. Oh, I love that. That's what I'm talking about-the way you play it. You know.
 
 [03:24:58] Art Bell:  
-Mean, come on, this thing rocks. Is that a dynamic intro or what? Oh,
+I mean, come on, this thing rocks. Is that a dynamic intro or what? Oh,
 
 [03:25:06] Caller 17:  
 That's that's great.
