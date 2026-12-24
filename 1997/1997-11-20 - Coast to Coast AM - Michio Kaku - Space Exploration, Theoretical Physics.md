@@ -113,7 +113,7 @@ Our own galaxy is a hundred thousand light years across, as I said before, about
 Not close.
 
 [00:18:38] Michio Kaku:  
-Most of the stars within a sphere a hundred light years across have been scanned from the planet Earth, and we see, as you pointed out, nothing. But that's only 0.1 percent, as you can tell, of the length of the galaxy. We've scanned almost nothing, nothing in comparison to the entire galaxy itself. Plus, we've looked in the wrong direction. You realize that when we scan for galaxies out there, we look for just one frequency, like on your radio dial.
+Most of the stars within a sphere a hundred light years across have been scanned from the planet Earth, and we see, as you pointed out, nothing. But that's only 0.1%, as you can tell, of the length of the galaxy. We've scanned almost nothing, nothing in comparison to the entire galaxy itself. Plus, we've looked in the wrong direction. You realize that when we scan for galaxies out there, we look for just one frequency, like on your radio dial.
 
 [00:19:05] Art Bell:  
 Sure.
@@ -800,7 +800,7 @@ In fact, Germany, Italy, Japan, Singapore, and large portions of Europe actually
 Oh yes,
 
 [01:30:17] Michio Kaku:  
-They want refrigerators. They want cars. They see these things on television and the movies, and they want them too. So, there's going to be an enormous pressure on the ozone layer if they decide to go to freon gas and have refrigerators. There's going to be enormous pressure on carbon dioxide if they decide to go to cars and an industrialized like we industrialized. The United States produces 25 percent of all the carbon dioxide emissions on the Earth. Europe produces another 25 percent, and so we have 50 percent of the world's carbon dioxide just produced by two small areas on the surface of the earth.
+They want refrigerators. They want cars. They see these things on television and the movies, and they want them too. So, there's going to be an enormous pressure on the ozone layer if they decide to go to freon gas and have refrigerators. There's going to be enormous pressure on carbon dioxide if they decide to go to cars and an industrialized like we industrialized. The United States produces 25% of all the carbon dioxide emissions on the Earth. Europe produces another 25%, and so we have 50% of the world's carbon dioxide just produced by two small areas on the surface of the earth.
 
 [01:30:54] Art Bell:  
 Okay, there is now a proposed international treaty that would begin to handle all of this on a global scale. But the argument in this country is we would be the losers, and frankly, in the beginning, we certainly would be the losers because we would be subjected to regulations that would put a real clamp on our lifestyle. And so, on what side of that political argument, in view of what you believe is going on, do you find yourself?
