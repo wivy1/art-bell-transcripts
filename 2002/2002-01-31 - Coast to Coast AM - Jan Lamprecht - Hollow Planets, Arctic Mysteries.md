@@ -834,10 +834,10 @@ Okay, wonderful.
 All right, you have a good night. Good luck answering all your email.
 
 [01:47:10] Jan Lamprecht:  
-Thank you very much, Art. It was very wonderful being on your show.
+Thank you very much, Art. It was very wonderful being on your show. Good day.
 
 [01:47:13] Art Bell:  
-Good day. Good day to you.
+Good day to you.
 
 [01:47:15] Jan Lamprecht:  
 Okay, bye.
