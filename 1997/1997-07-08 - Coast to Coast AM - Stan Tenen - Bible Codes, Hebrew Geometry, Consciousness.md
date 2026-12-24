@@ -743,7 +743,7 @@ Well, I'm having the first time I presented this material to people who later be
 Yes.
 
 [01:46:32] Stan Tenen:  
-One of the people in the room stomped out in the middle, muttering, "This is the work of the devil," and never came back. People are entitled to their opinions. I think the criticism is based on a misunderstanding of what I'm saying, but I understand that that reaction. I don't know if the person in fact heard the whole program, so maybe they missed a few of the things that I said.
+One of the people in the room stomped out in the middle, muttering, "This is the work of the devil," and never came back. People are entitled to their opinions. I think the criticism is based on a misunderstanding of what I'm saying, but I understand that that reaction. I don't know if the person who faxed heard the whole program, so maybe they missed a few of the things that I said.
 
 [01:46:55] Art Bell:  
 That may well be.
