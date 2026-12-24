@@ -195,10 +195,10 @@ The? That's right. In fact, you know, as you know, the Department of Defense ori
 That figures.
 
 [00:19:33] Michio Kaku:  
-And that's why we did not put into place all these checks and balances. People wonder where is the cop on the block on the internet? Where is the white pages? It was. It
+And that's why we did not put into place all these checks and balances. People wonder where is the cop on the block on the internet? Where is the white pages? It was.
 
 [00:19:41] Art Bell:  
-Was never designed.
+It was never designed.
 
 [00:19:43] Michio Kaku:  
 It was never designed that way.
