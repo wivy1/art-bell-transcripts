@@ -1646,7 +1646,7 @@ Now, would you imagine that to be a slow or a rather immediate process when it o
 [02:59:07] Michio Kaku:  
 It's hard to say. In the magma rock that has solidified, you know, one inch could be a million years, right? So it's hard to say how fast they've taken place, but it does seem to be rather abrupt. As you dig into volcanic rock, the poles can shift rather dramatically. As the deeper you go, the compass needle changes as you dig deeper and deeper. So not only do we have the Milankovitch cycles that we talked about, but on scales of millions of years now, we have tremendous shifts in the poles. Not to mention, of course, continental drift. You know, we are moving away from Europe at the rate at which your fingernail grows, as was pointed out by another caller. About an inch a month is the rate at which America is leaving Europe, and if you multiply that over about a hundred million years, you find out that we were once connected to Europe, and dinosaurs, of course, were alive then and could cross the land bridge between Europe and America quite easily.
 
-[03:00:28] Ross Mitchell:  
+[03:00:28] Ross Mitchell (recording):  
 From the Kingdom of Nye, across the country, around the world, and throughout the universe, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [03:00:40] Art Bell:  

@@ -1060,7 +1060,7 @@ Yes.
 [02:19:37] Art Bell:  
 Regarding the number of people who were killed. Why? Well, because they wanted people to live there without fear. So we rewrite history. All right, John, hold on. We're at the bottom of the hour. We'll be right back. One of the world's experts, acknowledged experts on Nostradamus and prophecy, John Hogue, is my guest. How about you? How you gonna sleep come the fourth, going into the fifth? Soundly, you think? You gonna party? I guess you might as well. It's one heck of a way to get rid of a headache if you get one. All right.
 
-[02:26:42] Ross Mitchell:  
+[02:26:42] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:27:11] Art Bell:  
@@ -1222,7 +1222,7 @@ My heart goes out to the family of Robert Coe, and my prayers are with him.
 [02:52:03] Dorothy McIntyre:  
 At the last minute, the Tennessee Supreme Court overruled a lower court decision, giving the go-ahead for the execution. Today marks the fifth anniversary of the Oklahoma City bombing, and a memorial is being dedicated to the victims. It's the site of the old Murrah Federal Building and honors the 168 people who lost their lives and the more than 1,000 survivors. President Clinton plans to attend today's ceremony. Philippine officials say the pilot of an Air Philippines jetliner that crashed today in the southern part of that country didn't report any problems. About 130 people were on board when the plane crashed into a coconut grove. It is believed there are no survivors. You're listening to ABC News.
 
-[02:56:59] Ross Mitchell:  
+[02:56:59] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:58:10] Art Bell:  

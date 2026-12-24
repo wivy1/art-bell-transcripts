@@ -2133,7 +2133,7 @@ Exactly. And so when the era of submarines came along, this particular silo beca
 Obsolete. I suspect that the taxpayers paid hundreds of millions of dollars just for a few months or a few years of coverage based on the rumor of a missile gap, so-called missile gap between the Soviets and the Americans.
 
 [02:33:30] Art Bell:  
-That is wild, Peter. All right, we've only got enough time for you to repeat the the address, which I'd like you to do for donations, because this is for the UFO Reporting Center, folks. It's the only one we've got. Like it.
+That is wild, Peter. All right, we've only got enough time for you to repeat the address, which I'd like you to do for donations, because this is for the UFO Reporting Center, folks. It's the only one we've got. Like it.
 
 [02:33:43] Peter Davenport:  
 I'll give the address and I'll give our phone number. The address is the National UFO Reporting Center. Next line is P.O. Box 45623. That's P.O. Box 45623. Third line is University Station, Seattle, Washington, and our zip code is 98145. Box 45623, University Station, Seattle, 98145. Our hotline number is area code 206-722-3000 for current or recent sightings only. If people would please, I'm being inundated with calls, and of course I'm going to turn the phone off tonight. So people can call me sometime tomorrow if they wish, or later on Sunday. I should say.
