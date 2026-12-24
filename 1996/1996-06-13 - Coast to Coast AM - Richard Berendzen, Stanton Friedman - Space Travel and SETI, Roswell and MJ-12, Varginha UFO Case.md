@@ -806,7 +806,7 @@ Indeed.
 And I was the anchorman. The man before me on my side was a solicitor who has worked with a lot of abductees.
 
 [01:31:24] Art Bell:  
-You mean they? You mean they didn't get Phil Class over there?
+You mean they? You mean they didn't get Phil Klass over there?
 
 [01:31:27] Stanton Friedman:  
 No, no. The opposition was a writer, a very clever writer, who also seemed to be ignorant of the facts. I presented slides for twenty minutes. Anyway, what was important is the bottom line. Only members can vote. Anybody can go to the place, but the only members can vote on the topic at hand after the debate. And it was two oh seven to one forty. Sixty percent said, "Yea, verily, Earth is being visited by intelligent."
