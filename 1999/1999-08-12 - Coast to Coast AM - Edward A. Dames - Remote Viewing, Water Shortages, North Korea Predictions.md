@@ -4,7 +4,7 @@
 **Guest:** Edward A. Dames  
 **Topics:** Remote Viewing, Water Shortages, North Korea Predictions  
 
-[00:00:22] Ross Mitchell:  
+[00:00:22] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:00:28] Art Bell:  
