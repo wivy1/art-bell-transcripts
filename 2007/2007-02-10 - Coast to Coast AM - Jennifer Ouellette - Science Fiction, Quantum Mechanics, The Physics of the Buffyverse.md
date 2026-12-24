@@ -1456,7 +1456,7 @@ You know, it's funny because I think every single one of us has had something li
 I don't call it magic. I call it precognition, and it absolutely happened. Period. It just happened. Now it's never happened again. I couldn't make it happen if I wanted to. I didn't want it to happen when it did, but it happened.
 
 [01:54:40] Jennifer Ouellette:  
-Huh. Now, I don't have an answer for that. I mean, a very good friend of mine, you know, believes that she's psychic. I would say that she's extremely intuitive and very good at reading people. But again, I mean, these are things we don't actually, you know. We these are the kinds of mysteries about how the brain works that, you know, I hope that one day we'll be able to explain.
+Huh. Now, I don't have an answer. I don't have an answer for that. I mean, a very good friend of mine, you know, believes that she's psychic. I would say that she's extremely intuitive and very good at reading people. But again, I mean, these are things we don't actually, you know. We these are the kinds of mysteries about how the brain works that, you know, I hope that one day we'll be able to explain.
 
 [01:55:05] Art Bell:  
 Well, it's not repeatable, so it's not science.
