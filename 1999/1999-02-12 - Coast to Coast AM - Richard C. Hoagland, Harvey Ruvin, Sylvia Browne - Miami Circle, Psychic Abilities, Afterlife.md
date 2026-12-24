@@ -3087,7 +3087,7 @@ Oh, absolutely, and elevating your soul to perfect and get as close to God as we
 [04:09:32] Art Bell:  
 Okay, thank you very much. That one is one I buy off on as well, Sylvia. I think that that is what's happening. Wildcard line, you're on the air with Sylvia.
 
-[04:09:43] Ross Mitchell:  
+[04:09:43] Ross Mitchell (recording):  
 First-time callers, area 702-727-1222.
 
 [04:09:49] Art Bell:  
