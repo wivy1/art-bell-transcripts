@@ -3800,10 +3800,10 @@ Too.
 Yes. And that little one doesn't sound too happy.
 
 [04:31:49] Caller 31 (Jeff):  
-I heard earlier someone called from I believe it was Columbus and said that the power was out. They
+I heard earlier someone called from I believe it was Columbus and said that the power was out.
 
 [04:31:53] Art Bell:  
-Did, yes.
+They did, yes.
 
 [04:31:54] Caller 31 (Jeff):  
 Yeah, well, around twenty after one, also here in East Point, the east side of Detroit,
