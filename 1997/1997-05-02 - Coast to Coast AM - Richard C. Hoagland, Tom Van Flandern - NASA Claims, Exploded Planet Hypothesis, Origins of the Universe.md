@@ -928,13 +928,13 @@ Well, I'm sort of saying I don't think that premise is right. That the the revie
 Oh, I
 
 [01:24:05] Art Bell:  
-See. Well, then, are you saying that NASA is such a big bureaucracy, incapable of changing in the face of new information, that they couldn't change their mind? They had
+See. Well, then, are you saying that NASA is such a big bureaucracy, incapable of changing in the face of new information, that they couldn't change their mind?
 
 [01:24:18] Tom Van Flandern:  
-Probably by this point already communicated to the winning teams who had won, and it was probably too late in the game to go back and redo it. So then we're continuing
+They had probably by this point already communicated to the winning teams who had won, and it was probably too late in the game to go back and redo it.
 
 [01:24:33] Art Bell:  
-At the at the the risk of disappointing a couple of guys who thought they had won. I mean, I'm speculating. And
+So then we're continuing at the at the the risk of disappointing a couple of guys who thought they had won. I mean, I'm speculating. And
 
 [01:24:40] Richard C. Hoagland:  
 I think
