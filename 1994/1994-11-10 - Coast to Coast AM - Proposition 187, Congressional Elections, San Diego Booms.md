@@ -699,7 +699,7 @@ Well, I guess in Arizona, like a lead balloon.
 Absolutely. Listen, great show. Enjoy it a lot, and good luck on WJTN.
 
 [00:56:22] Art Bell:  
-Okay, thank you. It's Jamestown, New York. That'll be fun. And I - that's right. I understand they - they've got - they've got quite a signal. And there are there's another New York affiliate coming. There's one in Liberal, Kansas, coming. All of this, all of this next week as we continue to expand, and we may soon be picking up a powerhouse, 50,000-watter, in the middle of the country. And I can tell you, we are picking up one in the north central part of the country. But I can't go any further into it right now. Secrets-they make me keep secrets. On the toll-free line, you're on the air. Hi.
+Okay, thank you. It's Jamestown, New York. That'll be fun. And I - that's right. I understand they've got quite a signal. And there are there's another New York affiliate coming. There's one in Liberal, Kansas, coming. All of this, all of this next week as we continue to expand, and we may soon be picking up a powerhouse, 50,000-watter, in the middle of the country. And I can tell you, we are picking up one in the north central part of the country. But I can't go any further into it right now. Secrets-they make me keep secrets. On the toll-free line, you're on the air. Hi.
 
 [00:57:02] Caller 12 (Dale):  
 Hey, Art. This is Dale from
