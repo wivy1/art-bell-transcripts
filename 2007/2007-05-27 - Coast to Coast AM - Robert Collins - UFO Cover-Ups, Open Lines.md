@@ -1785,7 +1785,7 @@ No, no, I'm not. I'm not. I'm not that way. No. no, not at all. But I do want to
 All right, thank you very much for the call, Mister President. Wildcard line, you're on the air. Hello there. Yes, it's you.
 
 [02:01:48] Caller 26:  
-Oh, that wasn't a surprise. You caught me off guard. Well, good morning.
+Oh, that was a nice surprise. You caught me off guard. Well, good morning.
 
 [02:01:52] Art Bell:  
 Good morning.

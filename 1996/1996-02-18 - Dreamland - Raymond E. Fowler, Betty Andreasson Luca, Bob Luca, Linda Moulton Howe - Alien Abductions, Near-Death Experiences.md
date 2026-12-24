@@ -336,7 +336,7 @@ As in out loud.
 [00:47:19] Betty Andreasson Luca:  
 Yes.
 
-[00:47:21] Unknown Speaker 2:  
+[00:47:21] Unknown Speaker 1:  
 Yes.
 
 [00:47:22] Art Bell:  
@@ -422,7 +422,7 @@ Okay. I have one question regarding Project HAARP. Now they're playing with the 
 [00:59:13] Art Bell:  
 I I have no idea. We spent a lot of time on that exact question Saturday morning, and I have absolutely no idea. It's not just there either. We're experimenting genetically. We're experiment. For example, there was in San Francisco recently announced after the fact a young man with AIDS was given a baboon's immune system. They tried to anyway,
 
-[00:59:38] Unknown Speaker 3:  
+[00:59:38] Unknown Speaker 2:  
 And
 
 [00:59:38] Art Bell:  
@@ -536,7 +536,7 @@ Exactly. We need to go further south or west.
 [01:08:32] Art Bell:  
 Well, you'd have you'd have to go away because they had freeze well down into Florida.
 
-[01:08:37] Unknown Speaker 1:  
+[01:08:37] Unknown Speaker 3:  
 Yeah.
 
 [01:08:37] Art Bell:  
@@ -700,7 +700,7 @@ Any chemical analysis or anything odd found there?
 [01:26:20] Linda Moulton Howe:  
 It costs money, a lot of more money, to do toxicology and chemistry, and unfortunately, no one there has any additional funds to do anything. This doctor Soto has examined the animals that people have brought to him because he's very curious. He would like to understand. When he has something, he did send some tissue to Dorado, which is a laboratory on the north side of the island. But as I understand it, no one, including Dr. Soto, has been getting reports back from Dorado. Dorado and Dorado has also sent some tissue to Roche and Ames Lab in the United States.
 
-[01:26:59] Unknown Speaker 1:  
+[01:26:59] Unknown Speaker 3:  
 Really?
 
 [01:27:00] Linda Moulton Howe:  
@@ -724,7 +724,7 @@ I would think that you would have bumped into some sort of governmental authorit
 [01:28:54] Linda Moulton Howe:  
 Yes, and the Department of Agriculture has put out its own request to certain people in the University of Puerto Rico Medical Center. There are political people like the mayors of some of the cities that have been affected. The civil defense is very involved on the island. But when you meet and talk with those people, and remembering that Puerto Rico is an island which essentially does not have many resources.
 
-[01:29:19] Unknown Speaker 1:  
+[01:29:19] Unknown Speaker 3:  
 Right.
 
 [01:29:20] Linda Moulton Howe:  
@@ -736,7 +736,7 @@ All right, Linda. We've got to pause right there. It's a good place to hold it. 
 [01:30:04] Linda Moulton Howe:  
 I know it bothers me too. And if the story that we might be dealing with beings coming from a future timeline who have a serious survival problem, and they've come back to gather genetic material from this planet to watch over this planet, whatever the scenario, then it's possible that everything that is happening is for a good and better reason than we can imagine.
 
-[01:30:31] Unknown Speaker 1:  
+[01:30:31] Unknown Speaker 3:  
 Right.
 
 [01:30:32] Linda Moulton Howe:  

@@ -1353,7 +1353,7 @@ I hear you. All right. What is the website again?
 Website is `www.com`. Excuse me, `www.hiddenmeanings.com`.
 
 [01:17:23] Art Bell:  
-`Hiddenmeanings.com`.
+`hiddenmeanings.com`.
 
 [01:17:24] Caller 2 (John):  
 Key it up now. You'll see he has Pegasus up there. His name is Bill Donahue, and he runs- actually, he runs a church dealing with this in Forked River, New Jersey. You could subscribe to his newsletter.

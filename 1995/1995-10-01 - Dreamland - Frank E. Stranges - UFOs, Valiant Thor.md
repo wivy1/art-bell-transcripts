@@ -122,7 +122,7 @@ Oh yes. Yes. Yes. This is not in my estimation from my study of angelic beings a
 Sort of, "I'm from the federation and here to help you."
 
 [00:07:35] Frank E. Stranges:  
-Yes. Do you remember that movie, not too long ago, I believe it was on Outer Limits or someone , they were giving our people a big cookbook to serve mankind?. Do you remember that?
+Yes. Do you remember that movie, not too long ago, I believe it was on Outer Limits or someone, they were giving our people a big cookbook to serve mankind?. Do you remember that?
 
 [00:07:53] Art Bell:  
 Uh, I do recall that Dr.
@@ -362,7 +362,7 @@ Well. Why were you. Uh, I guess the next question, and the one we're going to ha
 Are you there, Dr.?
 
 [00:30:04] Frank E. Stranges:  
-Yes. What is your book about? .
+Yes. What is your book about?
 
 [00:30:09] Art Bell:  
 My book is about. Well, I've been doing talk radio for about 15 years. So, it's an autobiographical thing. But it's about the behind the scenes talk radio that a lot of people have wanted to know about for a lot of years.

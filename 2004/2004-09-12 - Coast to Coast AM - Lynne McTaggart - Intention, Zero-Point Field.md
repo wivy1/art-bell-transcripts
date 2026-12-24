@@ -1120,7 +1120,7 @@ It's taking us completely away. The current view of biology is moving more and m
 Tell me about your book, The Field. How long has your book been out, and where can people get it?
 
 [01:56:48] Lynne McTaggart:  
-People can get it in bookstores, hopefully still on Amazon, and also through our website, which is `LivingTheField.com`. We have it there, and we, you know, we've gone on. I published the book in two thousand and two, and I got hundreds and thousands of letters from people all over the world saying, you know, I really believe this. So, what do I do about it?
+People can get it in bookstores, hopefully still on Amazon, and also through our website, which is `livingthefield.com`. We have it there, and we, you know, we've gone on. I published the book in two thousand and two, and I got hundreds and thousands of letters from people all over the world saying, you know, I really believe this. So, what do I do about it?
 
 [01:57:15] Art Bell:  
 Yes,
