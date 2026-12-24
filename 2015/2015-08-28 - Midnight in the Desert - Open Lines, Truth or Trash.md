@@ -2745,7 +2745,7 @@ I think that's the only thing that's going to help you. All right, let me find o
 That's correct, Art.
 
 [01:36:29] Art Bell:  
-Okay. All right. So let's do it one at a time. Sharon, blue orb story. What do you think?
+Okay. All right. So let's do it one more time. Sharon, blue orb story. What do you think?
 
 [01:36:35] Caller 21 (Sharon):  
 Frank, is it? Well, you're well spoken, well told. I'm going to say it's true.
