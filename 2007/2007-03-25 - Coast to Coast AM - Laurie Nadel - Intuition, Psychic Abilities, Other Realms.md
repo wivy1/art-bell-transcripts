@@ -148,7 +148,7 @@ What?
 I said perhaps they're fed up with the seepage.
 
 [00:22:44] Caller 3 (Brian):  
-Yeah, and I, you know, I think we're a mistake. Personally, that's my you know that's my own feeling. We've discussed that too. I don't. It's hard to realize that you're part of the problem. But I think if you were to come here to be a totally objective observer, you think we're a mistake because we're the only species knowingly wiping out every other species in our path.
+Yeah, and I, you know, I think we're a mistake. Personally, that's my you know that's my own feeling. We've discussed that too. I don't. It's hard to realize that you're part of the problem. But I think if you were to come here to be a totally objective observer, you'd think we're a mistake because we're the only species knowingly wiping out every other species in our path.
 
 [00:23:01] Art Bell:  
 It certainly is an interesting theory, my friend. That would account for why they're so interested, really, in what we're doing up here. It would account for a great deal. Could there be an entire race living within the Earth, somewhere deep within the Earth, perhaps? Sure, there could be. We can't rule it out because we really know less about the interior of the Earth than we know about the Moon. We've been to the Moon, haven't been to the interior of the Earth, right? I think that accounts to some degree for my intense interest in these very deep holes that you hear about from time to time. Anything that goes deep into the Earth, I have always found absolutely fascinating. First time caller line, you are on the air.

@@ -204,10 +204,10 @@ Oh, "Boom Boom Ba".
 By Métisse. M E T I S S E.
 
 [00:32:33] Caller 5:  
-M E
+M E T.
 
 [00:32:33] Art Bell:  
-T. M E T. Yeah.
+M E T. Yeah.
 
 [00:32:35] Caller 5:  
 I S E.
