@@ -1988,10 +1988,10 @@ They're medicating out reality.
 And that's right, and that's not the best way to handle it. By the way, I have a book called Amazing Grace that I think this lady would really enjoy reading. It would really answer a lot of questions that I perceive she had.
 
 [02:14:08] Art Bell:  
-With respect to your books, we have links to `Amazon.com` on my website. They can go immediately and click on any one of your books, and they'll be right there where they can grab it. Or obviously,
+With respect to your books, we have links to `amazon.com` on my website. They can go immediately and click on any one of your books, and they'll be right there where they can grab it. Or obviously,
 
 [02:14:20] Hal Lindsey:  
-Yeah, they're all on `Amazon.com`.
+Yeah, they're all on `amazon.com`.
 
 [02:14:22] Art Bell:  
 They're all there, and they're also, of course, in bookstores nationwide. I assume your new book is pretty well in the stores now.

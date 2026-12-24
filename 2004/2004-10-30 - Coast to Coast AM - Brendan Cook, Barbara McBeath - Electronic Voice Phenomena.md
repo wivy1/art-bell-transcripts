@@ -2565,13 +2565,13 @@ Yeah.
 [02:42:05] Barbara McBeath (recording):  
 Okay.
 
-[02:42:06] Unknown Speaker (recording):  
+[02:42:06] Unknown Speaker 5 (recording):  
 Tell your friend to run.
 
-[02:42:11] Unknown Speaker (recording):  
+[02:42:11] Unknown Speaker 5 (recording):  
 Tell your friend to run.
 
-[02:42:15] Unknown Speaker (recording):  
+[02:42:15] Unknown Speaker 5 (recording):  
 Tell your friend to run.
 
 [02:42:16] Art Bell:  
@@ -2640,13 +2640,13 @@ All right. Now this one. This was at a business in Evanston, Wyoming, and the em
 [02:45:48] Art Bell:  
 All right, I think most people are familiar with that. Here you go.
 
-[02:45:50] Unknown Speaker 5 (recording):  
+[02:45:50] Unknown Speaker 6 (recording):  
 Well, you don't really need me to stay, though, do you? Or do you want me to stay?
 
 [02:46:02] Art Bell:  
 Please stay here. It's a child's voice again. Obviously, a little more indistinct, a little harder to decipher. But I do think that's what's said.
 
-[02:46:13] Unknown Speaker 5 (recording):  
+[02:46:13] Unknown Speaker 6 (recording):  
 Well, you don't really need me to stay, though, do you? Or do you want me to stay?
 
 [02:46:24] Art Bell:  
