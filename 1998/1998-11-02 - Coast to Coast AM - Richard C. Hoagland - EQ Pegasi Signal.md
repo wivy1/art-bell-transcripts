@@ -389,7 +389,7 @@ As well as science, I turn to Jim.
 How come only guys who are retired can really speak?
 
 [00:27:09] Richard C. Hoagland:  
-You know, I was thinking that just tonight. He's actually working on his memoirs in California. Anyway, I got him to look at our site, and by the way, for anybody who wants to see this data, you go to either `ArtBell.com` or `EnterpriseMission.com`, and there are links to the site that's kind of the clearinghouse at GeoCities Cape Canaveral for this data coming in from England and from other parts of the world. So you can see the screen dumps, and you can see the plots and the press conference.
+You know, I was thinking that just tonight. He's actually working on his memoirs in California. Anyway, I got him to look at our site, and by the way, for anybody who wants to see this data, you go to either `ArtBell.com` or `enterprisemission.com`, and there are links to the site that's kind of the clearinghouse at GeoCities Cape Canaveral for this data coming in from England and from other parts of the world. So you can see the screen dumps, and you can see the plots and the press conference.
 
 [00:27:39] Art Bell:  
 Yeah, it's all on the website. Absolutely. Richard, is there any chance all this could still be a hoax?
@@ -605,7 +605,7 @@ Just because of the nuisance to other associated frequencies and national timing
 That's right.
 
 [00:37:45] Richard C. Hoagland:  
-Yeah. No, this is getting, as I said, better and better, and we'll know a lot more as of Wednesday. I strongly urge people who have computers to go to the website `EnterpriseMission.com` and read "The Implications of a Call from Pegasus." You will find data there that connects a lot of dots. It goes to a very deep pattern, and this seems to be part of a pattern. I'll give you an example. Remember how I said on Friday night that I was very curious as to the location of the signal?
+Yeah. No, this is getting, as I said, better and better, and we'll know a lot more as of Wednesday. I strongly urge people who have computers to go to the website `enterprisemission.com` and read "The Implications of a Call from Pegasus." You will find data there that connects a lot of dots. It goes to a very deep pattern, and this seems to be part of a pattern. I'll give you an example. Remember how I said on Friday night that I was very curious as to the location of the signal?
 
 [00:38:12] Art Bell:  
 Yes.
@@ -761,7 +761,7 @@ Right.
 Right.
 
 [00:48:21] Richard C. Hoagland:  
-Or `EnterpriseMission.com`.
+Or `enterprisemission.com`.
 
 [00:48:22] Art Bell:  
 Right.
