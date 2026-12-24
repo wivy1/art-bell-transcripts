@@ -1487,7 +1487,7 @@ They go, you know, QTH or something, and and turn off their transmitter for a wh
 Well, that tells you and everybody else how much of a chance our great big three-minute transmission in the seventies has.
 
 [01:44:17] Seth Shostak:  
-Well, that's right, exactly right. So what you have to hope is that there are some transmitters out there that are on long periods of time. Now that's not so unreasonable. I mean, our television transmitters, for example, and our radio stations are on twenty-four hours a day, three hundred and sixty-five days a year. But nonetheless, this has only been going on for a few decades, or you know, maybe fifty years.
+Well, that's right, exactly right. So what you have to hope is that there are some transmitters out there that are on long periods of time. Now that's not so unreasonable. I mean, our television transmitters, for example, and our radio stations are on 24 hours a day, three hundred and sixty-five days a year. But nonetheless, this has only been going on for a few decades, or you know, maybe fifty years.
 
 [01:44:40] Art Bell:  
 Oh, and okay, and then back to the movie. You remember the opening sequence was unparalleled. I still sit and marvel at it, and it's just incredible in context that opening sequence as it pans back from Earth. And so, this is an honest question for you. With our radio, and our television, and all this RF noise emanating from Earth, microwave, all of it, as you pan back, if the movie had been realistic, where would it finally have faded out to nada, nothing?

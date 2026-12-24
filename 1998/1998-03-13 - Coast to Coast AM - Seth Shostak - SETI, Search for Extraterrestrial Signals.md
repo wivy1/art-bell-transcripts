@@ -593,7 +593,7 @@ Everyone.
 Everyone. Everyone.
 
 [00:42:39] Art Bell:  
-Is this going twenty four hours a day?
+Is this going 24 hours a day?
 
 [00:42:41] Seth Shostak:  
 No, I wish it were. It's not. It goes twenty four hours a day when we're on the telescope, but you know they're in Green Bank. We can only afford to pay for about a quarter of the telescope time that's available on that antenna. So that means that every couple of months we get a couple of weeks worth of observing time.
@@ -707,7 +707,7 @@ Okay, because you know that builds up sensitivity, but then you lose all the sho
 Right.
 
 [00:51:26] Seth Shostak:  
-So okay, but if you have this signal, it's passing all these tests. Everybody gets very excited for about twenty-four hours. Then it turns out it's this satellite, which is, say, is a million miles away, has a ten-watt transmitter on board, which is more than enough to get into our system, even though we weren't pointed anywhere near its direction.
+So okay, but if you have this signal, it's passing all these tests. Everybody gets very excited for about 24 hours. Then it turns out it's this satellite, which is, say, is a million miles away, has a ten-watt transmitter on board, which is more than enough to get into our system, even though we weren't pointed anywhere near its direction.
 
 [00:51:42] Art Bell:  
 What were you reading? A data stream coming from it?
@@ -2288,7 +2288,7 @@ Well, that's yeah, fairly similar to this Nemesis hypothesis. Right. There's som
 How frequently, Seth, do you make the trip from where you are in California back to West Virginia?
 
 [02:45:39] Seth Shostak:  
-Well, it used to be a couple of times a year, Art, because of course when we're observing, you know, we would go there, but the wonders of modern technology we now can observe by remote control. Ah. So when I was observing here, what forty eight hours ago, whenever it was, I just had to walk downstairs right here in Mountain View, California, and we can do it by remote control now. So we don't go to the telescope quite as often as we used to, and while that's convenient, it's also much less romantic.
+Well, it used to be a couple of times a year, Art, because of course when we're observing, you know, we would go there, but the wonders of modern technology we now can observe by remote control. Ah. So when I was observing here, what 48 hours ago, whenever it was, I just had to walk downstairs right here in Mountain View, California, and we can do it by remote control now. So we don't go to the telescope quite as often as we used to, and while that's convenient, it's also much less romantic.
 
 [02:46:08] Art Bell:  
 Will that be possible when you get your access to Arecibo?

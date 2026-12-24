@@ -2732,7 +2732,7 @@ Again, the
 and where are they going to meet? Do you know?
 
 [02:37:26] Tim Cannon:  
-I'm not sure. I haven't been up on the website a couple days. I've been very busy, but I believe their meeting is coming up this week also. And again, if there's, I would like to say that we've got an awful large response from San Francisco and Chicago. I believe those two clubs should be popping up here in the next two to three weeks, folks. We really have to. I put them through quite a test in order to make them a coordinator. They have to have a telephone number that people can reach twenty-four hours a day, either in person or a message service. They have to have the places to meet, and I can confirm that they have to have a mailbox or at least an address where people can write and get information.
+I'm not sure. I haven't been up on the website a couple days. I've been very busy, but I believe their meeting is coming up this week also. And again, if there's, I would like to say that we've got an awful large response from San Francisco and Chicago. I believe those two clubs should be popping up here in the next two to three weeks, folks. We really have to. I put them through quite a test in order to make them a coordinator. They have to have a telephone number that people can reach 24 hours a day, either in person or a message service. They have to have the places to meet, and I can confirm that they have to have a mailbox or at least an address where people can write and get information.
 
 [02:38:06] Art Bell:  
 Did you give them a math test like the Canadians?
