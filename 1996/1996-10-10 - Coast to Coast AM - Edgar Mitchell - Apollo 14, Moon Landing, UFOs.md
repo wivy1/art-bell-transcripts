@@ -247,7 +247,7 @@ That's a toughie.
 [00:19:50] Art Bell:  
 All right, I want to talk a little bit about the speed of light, but we're here at the bottom of the hour, doctor. So hang tight. We'll be back to you. Doctor Edgar Mitchell, Apollo 14 astronaut, a man who walked on the moon, is my guest, and I do want to know more about the speed of light. By the way, late word: Madman Marcum is okay. Mike Murphy at KCMO found him for me. Sent me facts earlier today. Said the thing about the cap wasn't true. Don't know how that got in the paper. but he's okay, and the experiment continues. So I have not missed it, and Madman's still out there. We'll be right back.
 
-[00:20:53] Ross Mitchell:  
+[00:20:53] Ross Mitchell (recording):  
 Call Art Bell toll-free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:21:15] Art Bell:  
@@ -499,7 +499,7 @@ Yes, I'm aware of it. Go ahead.
 [00:40:33] Art Bell:  
 He works in hospices. He talks to people who are dying, and he tells them not to fear it. And so that that's a change, all right. That's a big change, Doctor. We're at the top of the hour, so let's break here and we'll come right back. My guest is Apollo 14 astronaut Doctor Edgar Mitchell, and we will get the lines open. So be patient with us. From the high desert, you're listening to Coast to Coast AM. I'm Art Bell. Tomorrow night, Major Ed Dames.
 
-[00:41:32] Ross Mitchell:  
+[00:41:32] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:41:56] Art Bell:  
@@ -709,7 +709,7 @@ Absolutely,
 [01:00:41] Art Bell:  
 Absolutely. That could be used for good, or it could be used, I suppose, in a negative way as well. Doctor, doctor, we're at the bottom of the hour, so I've got a break here. Stay right where you are, Doctor Edgar Mitchell, Apollo 14 astronaut, is my guest, and we will be right back.
 
-[01:01:29] Ross Mitchell:  
+[01:01:29] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:01:52] Art Bell:  
@@ -976,7 +976,7 @@ Sure.
 [01:22:06] Art Bell:  
 All right, stay right there, Doctor Edgar Mitchell, in Florida, Apollo 14 astronaut who walked on the moon, is my guest, and we're about to open the lines. Stay right where you are.
 
-[01:22:46] Ross Mitchell:  
+[01:22:46] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:23:10] Art Bell:  
@@ -1285,7 +1285,7 @@ We did quite a bit. In later later times, they've done even more. one of the bes
 [01:40:43] Art Bell:  
 Zero g. How did it affect you? Is it the feeling? I was told it was the feeling of fall. I'll tell you what. Let's hold this. We're at the bottom of the hour, so let's hold this till we come back. It's too good a question. Zero g. My guest is Dr. Edgar Mitchell, Apollo 14 astronaut. I'm Art Bell, and this is CBC.
 
-[01:42:03] Ross Mitchell:  
+[01:42:03] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network
 
 [01:42:25] Art Bell:  
@@ -1564,7 +1564,7 @@ Ah, hold hold that thought, Doctor. Right there. Hold that thought, and we'll go
 [01:59:26] Art Bell:  
 This is CBC. Stay right there.
 
-[02:00:08] Ross Mitchell:  
+[02:00:08] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:00:33] Art Bell:  
@@ -1828,7 +1828,7 @@ Yeah, I hope that's right. May not be true, but
 [02:16:45] Art Bell:  
 It may not be true. All right, doctor, hold on. We're at the bottom of the hour. We'll be right back. Doctor Edgar Mitchell, Apollo 14 astronaut, is my guest. I'm Art Bell. This is CBC. Stay right where you are.
 
-[02:17:40] Ross Mitchell:  
+[02:17:40] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:18:02] Art Bell:  
@@ -2242,7 +2242,7 @@ Thank you, sir.
 [02:36:00] Art Bell:  
 Get some sleep. Good night, doctor. Bye, bye. All right, that's Apollo 14 astronaut Dr. Edgar Mitchell, and I hope you've enjoyed it. Tomorrow night, we've got yet another hour to go. But tomorrow night, I want to remind my audience, Major Ed Dames is going to be here, and I'll give you a bit of a primer for that when we come back after the top of the hour, because it is going to be a very sobering visit tomorrow night from Major Dames. We're going to talk a great deal tomorrow night about the ecology, about our ecology, and about what's in our rather immediate future, and it's not necessarily at all good. In a lot of ways, what you have heard tonight is a pretty good setup for what's going to occur tomorrow night. If you would like a copy of tonight's show, you can get one. The number is 1-800-917-4278. Matter of fact, people get copies of this and play it in schoolrooms around the country. That's 1-800-917-4278. You're listening to the CBC, the American CBC Radio Network.
 
-[02:38:02] Ross Mitchell:  
+[02:38:02] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [02:38:26] Art Bell:  

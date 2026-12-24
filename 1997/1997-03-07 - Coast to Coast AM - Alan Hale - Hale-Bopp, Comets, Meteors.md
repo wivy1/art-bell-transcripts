@@ -232,7 +232,7 @@ Right. It was actually just a refinement of the orbit based on the data. It was 
 [00:19:00] Art Bell:  
 All right. In my lifetime, there have been a number of comets that have really been given big billing. Boy, the media just went bonkers, and this is going to be the most incredible thing you ever saw. And it poops out, and that has happened several times in my life. Hyakutake was kind of an interesting surprise, but finally we have a comet that is either meeting or exceeding the expectations, and the media, for some reason, is so silent about it, and and we'll address that bottom of the hour. That's what I want to ask you about when we come back. You remember that, folks? You remember it? It's going to be the comet of the century with these other comets, and then all of a sudden, it just sort of-it's like somebody turns the dimmer down, and it doesn't meet expectations. Well, guess what? This one does.
 
-[00:20:22] Ross Mitchell:  
+[00:20:22] Ross Mitchell (recording):  
 Call Art Bell toll free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:20:44] Art Bell:  
@@ -516,7 +516,7 @@ Yeah, it would. It would be pretty bad news for the any life forms near Earth. T
 [00:40:24] Art Bell:  
 All right, and we're a whole lot smaller than dinosaurs. Doctor, stand by. We'll be back to you. This is CBC.
 
-[00:40:59] Ross Mitchell:  
+[00:40:59] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [00:41:24] Art Bell:  
@@ -810,7 +810,7 @@ Right?
 [00:59:42] Art Bell:  
 All right, Doctor, we're at the bottom of the Earth, so we'll talk for a minute. When we come back, I'm going to ask you about that movie asteroid and the research you've done on close Earth objects. This is CBC.
 
-[01:00:27] Ross Mitchell:  
+[01:00:27] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:00:49] Art Bell:  
@@ -1062,7 +1062,7 @@ I think we'd be able to say, be able to identify a hemisphere.
 [01:18:49] Art Bell:  
 All right, very good, a hemisphere. All right, we'll be right back. Alan, Doctor Alan Hale is my guest. Stay right there.
 
-[01:19:30] Ross Mitchell:  
+[01:19:30] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:19:54] Art Bell:  
@@ -1407,7 +1407,7 @@ Absolutely.
 [01:39:36] Art Bell:  
 All right, hold on, and I promise, I promise, we'll lay into the phones when we get back. So if you have a question for Dr. Alan Hale, co-discoverer of this incredible comet coursing through the cold space above us, come now.
 
-[01:40:24] Ross Mitchell:  
+[01:40:24] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255. East of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:40:46] Art Bell:  
@@ -1908,7 +1908,7 @@ You're welcome.
 [02:00:53] Art Bell:  
 And good night. From the High Desert, folks, a very good location to view the comet. I want to thank Dr. Alan Hale for being here, and he will be back. From the High Desert, this is the CBC Radio Network.
 
-[02:01:38] Ross Mitchell:  
+[02:01:38] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:02:03] Art Bell:  
@@ -2061,7 +2061,7 @@ And found it quite educational, actually. But the other day, what struck me abou
 [02:19:44] Art Bell:  
 I'll tell you what we we've got obviously more to do than we have time to do it. So hold on through the break and I'll bring you back. All right. Okay. Thanks. All right. We will be right back.
 
-[02:21:08] Ross Mitchell:  
+[02:21:08] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
 
 [02:21:30] Art Bell:  
@@ -2555,7 +2555,7 @@ You get a quicken.
 
 I got to run. I'm Art Bell, and this is CBC.
 
-[02:37:31] Ross Mitchell:  
+[02:37:31] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:37:55] Art Bell:  
@@ -3185,7 +3185,7 @@ No.
 [02:56:48] Art Bell:  
 No. Well, it's saying that we're at a break, and I'm afraid I've got to go. So we'll get. I have to get the rest of that story later. Telepathy. Bottom of the hour, thirty to go. We'll be right back. This is the American CBC Radio Network.
 
-[02:57:59] Ross Mitchell:  
+[02:57:59] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:58:22] Art Bell:  
