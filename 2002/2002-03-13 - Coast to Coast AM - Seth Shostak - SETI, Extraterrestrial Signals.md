@@ -1401,7 +1401,7 @@ Right.
 Since you're an astronomer, I've got this story from `abcnews.com` that I would like to read just a little bit of October 7th from ABC. Astronomers may have found hints of a massive, distant, still unseen object at the edge of the solar system, perhaps a tenth planet, perhaps a failed companion star that appears to be shoving comets toward the inner solar system from an orbit three trillion miles away. Two teams of scientists, one in England, one at the University of Louisiana at Lafayette, independently report this conclusion based on the highly elliptical orbits of so-called long-period comets that originate from an icy cloud of debris far beyond Pluto. Quote: "We were driven to this by rejecting everything else we could think of." That's a quote from the University of Louisiana physicist Daniel Whitmire. Any any comments?
 
 [01:57:08] Seth Shostak:  
-Well, I think that that's a very legitimate result. Mind you, you know it's a little hard because it's very indirect to know exactly what it is that's causing these comets to to come to the inner solar system. But this is certainly a reasonable explanation. On the other hand, you know that thing's out three trillion miles away. That's the number you gave there. That's that's you know that's far out, man. I mean that's that's a half a light year away.
+Well, I think that that's a very legitimate result. Mind you, you know it's a little hard because it's very indirect to know exactly what it is that's causing these comets to come to the inner solar system. But this is certainly a reasonable explanation. On the other hand, you know that thing's out three trillion miles away. That's the number you gave there. That's that's you know that's far out, man. I mean that's that's a half a light year away.
 
 [01:57:36] Unknown Speaker 5:  
 Right.
@@ -1443,7 +1443,7 @@ Exactly, and that's what's wrong with the idea. I think it would disturb the orb
 Well, I don't know. You look at Mars, and something happened up there.
 
 [01:59:39] Seth Shostak:  
-Yeah, something happened to Mars, but you know, its orbit doesn't seem to have been radically altered, right? You know, that that sort of evidence, the the solar system has a, you know, it tells you a lot of history. And to begin with, this thing being half a light year away, I mean, we could work out how often it's going to come to the inner solar system, right? Right. It's how often is he claiming it's coming to the inner solar system? Every three thousand six hundred years,
+Yeah, something happened to Mars, but you know, its orbit doesn't seem to have been radically altered, right? You know, that that sort of evidence, the solar system has a, you know, it tells you a lot of history. And to begin with, this thing being half a light year away, I mean, we could work out how often it's going to come to the inner solar system, right? Right. It's how often is he claiming it's coming to the inner solar system? Every three thousand six hundred years,
 
 [02:00:10] Art Bell:  
 Something like that.
@@ -1548,7 +1548,7 @@ It was in the science fiction story.
 Yeah, Well. Yes. But I mean, also, and it's not all that far away, really. I mean, compared to other star systems, right?
 
 [02:06:10] Seth Shostak:  
-Well, I. You know, we should look it up. That, as I recall, I looked it up once, and I thought it was the wrong kind of star. But in any case, let's just short circuit all that, since I don't know the the number off the top of my head. But I can assure you that essentially all the stars that are decent candidates-that is to say, that they're not so big that they're going to burn up and blow up-you know, in just a few million years, which wouldn't be very good for any inhabitants. Those are the ones we've been checking out. And so, the bottom line there is, if we find the aliens, they're not going to be so close by. They're going to be at least hundreds of light years away, and maybe a thousand. But even if it's only hundreds of light years, you know, how much money would you be willing to spend to set up a transmitting station that's going to take hundreds, maybe thousands of years to get a reply? That's pretty pretty tedious.
+Well, I. You know, we should look it up. That, as I recall, I looked it up once, and I thought it was the wrong kind of star. But in any case, let's just short circuit all that, since I don't know the number off the top of my head. But I can assure you that essentially all the stars that are decent candidates-that is to say, that they're not so big that they're going to burn up and blow up-you know, in just a few million years, which wouldn't be very good for any inhabitants. Those are the ones we've been checking out. And so, the bottom line there is, if we find the aliens, they're not going to be so close by. They're going to be at least hundreds of light years away, and maybe a thousand. But even if it's only hundreds of light years, you know, how much money would you be willing to spend to set up a transmitting station that's going to take hundreds, maybe thousands of years to get a reply? That's pretty pretty tedious.
 
 [02:07:06] Art Bell:  
 Right. But I don't think Zeta Reticuli is really that far away, and I wonder if they've done any work in the southern hemisphere on on that.

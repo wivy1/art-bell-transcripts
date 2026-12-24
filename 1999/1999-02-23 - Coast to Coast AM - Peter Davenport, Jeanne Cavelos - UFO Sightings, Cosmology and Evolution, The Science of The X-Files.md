@@ -812,7 +812,7 @@ We find lots of life, and actually, scientists believe that those locations wher
 Well, then, Jeanne, it's the big question. But if life is so common and so tough and so profoundly common, then when you look out at all the stars, with now we know planets almost always seen when they can be seen to be around stars, planets now appear common. Doesn't there have to be life out there? And don't the numbers say there has to be actually quite a bit of intelligent life out there?
 
 [01:41:49] Jeanne Cavelos:  
-I think there has to be life. I don't question that anymore. We have too much evidence. It looks now like about 10 percent of stars, at least 10 percent, 10 percent have planets around them.
+I think there has to be life. I don't question that anymore. We have too much evidence. It looks now like about 10% of stars, at least 10%, 10% have planets around them.
 
 [01:42:02] Art Bell:  
 Exactly, and that number is growing every time they re-examine it.

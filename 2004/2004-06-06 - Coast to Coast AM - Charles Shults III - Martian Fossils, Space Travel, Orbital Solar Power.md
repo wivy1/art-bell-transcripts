@@ -2040,7 +2040,7 @@ No, because we need oil for other reasons. But I think that one of the problems 
 Well, where do you go from here with your research, Mars, for example, you have to. Do you have you recovered almost all you can from the rover missions, or?
 
 [02:50:45] Charles Shults III:  
-I would say I've gotten probably about 50 percent of what I can out of what they've got on their website at this point.
+I would say I've gotten probably about 50% of what I can out of what they've got on their website at this point.
 
 [02:50:51] Art Bell:  
 So there'll be more.

@@ -570,7 +570,7 @@ Well, they must have been traveling. Now, speaking of traveling,
 Yes,
 
 [01:00:29] Richard L. Thompson:  
-there's another whole category of evidence that indicates that people were not only traveling between India and Egypt, which isn't so far-fetched. I mean, they had camels in those days too. You could go from basically the Pakistan northern India area over to, to Egypt. It would have been a long trip, but it was possible.
+there's another whole category of evidence that indicates that people were not only traveling between India and Egypt, which isn't so far-fetched. I mean, they had camels in those days too. You could go from basically the Pakistan northern India area over to Egypt. It would have been a long trip, but it was possible.
 
 But there is indication of transoceanic travel, also involved with this ancient cosmological system. I can tell you that story briefly. Basically, the way it works is if you look at this system, of cosmology, as I mentioned, it talks about astronomy in geographical terms. Because as I was saying, one thing we started out with is the whole idea of the flat Earth. This cosmology has a flat Earth, but it turns out to be the solar system.
 

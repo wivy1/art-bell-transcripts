@@ -2828,7 +2828,7 @@ That's right. It would be in your house, maybe within a hundred feet of the hous
 All right. Here's somebody who says all of this is ridiculous because we've got the internet, and anybody now can put on, in effect, their own radio station on the internet. How do you address that?
 
 [02:20:43] Pat Murphy:  
-I think that's kind of short-sighted. For one thing, you can't access the internet when you're in your car. You can't, and you know, there's a lot of people who don't have access to the internet. We're talking about a, I guess, what maybe 10 percent of the population that actually has
+I think that's kind of short-sighted. For one thing, you can't access the internet when you're in your car. You can't, and you know, there's a lot of people who don't have access to the internet. We're talking about a, I guess, what maybe 10% of the population that actually has
 
 [02:21:01] Art Bell:  
 Right, and of that number, very few would likely be listening to a clandestine. Well, wouldn't be clandestine. It's perfectly all right. Radio station on the internet,
