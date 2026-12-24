@@ -503,7 +503,7 @@ Yes, it is. In fact, I've seen Bob Lazar use that same analogy with a dollar bil
 That's where I got it.
 
 [00:48:04] Marc Davenport:  
-Now there are two ways to get to the other end. You can draw a line along the length of this bill, or you can fold the bill over and then turn the power off, and you're pointed at the other end instantaneously. And we believe that that's probably how these how this is done.
+Now there are two ways to get to the other end. You can draw a line along the length of this bill, or you can fold the bill over and then turn the power off, and your and your point is at the other end instantaneously. And we believe that that's probably how these how this is done.
 
 Now a lot of people who have been contacted and claim to have been taken aboard these ships say exactly that. They say that they have been trained. They have been taught what the nature of time is, and they say that that they that the people use analogies. For instance, Leah Haley, who you may have heard of,
 
