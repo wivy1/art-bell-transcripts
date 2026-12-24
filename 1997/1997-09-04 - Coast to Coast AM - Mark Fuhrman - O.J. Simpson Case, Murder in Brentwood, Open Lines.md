@@ -397,7 +397,7 @@ You know, a lot of these guys are going. No matter what they know about this, th
 [00:46:13] Art Bell:  
 I hear you. All right, hold on. We're at the top of the hour. Rest. Grab a cup of coffee. Do whatever you want to do, and we'll be back. Mark Fuhrman, retired detective. Mark Fuhrman is my guest, not so retired, pretty active actually. And we're talking about being a cop, and yes, we'll talk about, of course, Simpson trial. His book, Murder in Brentwood. He's got another one coming. We'll have to find out about that. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:47:11] Ross Mitchell:  
+[00:47:11] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:47:39] Art Bell:  
@@ -559,7 +559,7 @@ I'm going to tell you there would have been no attorney in the world. I mean, ci
 [01:09:20] Art Bell:  
 Don't hold it right there. We're at the bottom of the hour. Relax, grab some more coffee, and we'll be right back. My guest is retired detective Mark Fuhrman. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:10:22] Ross Mitchell:  
+[01:10:22] Ross Mitchell (recording):  
 Art Bell toll-free West of the Rockies at 1-800-618-8255 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:10:44] Art Bell:  
@@ -985,7 +985,7 @@ Marcia Clark's book gives Brad Roberts one paragraph. Brad Roberts, she says, al
 [01:56:01] Art Bell:  
 All right, let's. We're at a break point here, so take care, and we'll be right back to you, Mark. Mark Fuhrman, and coming up, his take on his own partner and what his partner could have brought to the case. I'm Art Bell, and this is Coast to Coast
 
-[01:57:03] Ross Mitchell:  
+[01:57:03] Ross Mitchell (recording):  
 Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:57:35] Art Bell:  
@@ -1192,7 +1192,7 @@ Yeah, I could go another half hour.
 [02:20:13] Art Bell:  
 All right, let's do it then. Stay right there and relax, and we will continue. My guest is retired detective Mark Fuhrman.
 
-[02:20:59] Ross Mitchell:  
+[02:20:59] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:21:31] Art Bell:  

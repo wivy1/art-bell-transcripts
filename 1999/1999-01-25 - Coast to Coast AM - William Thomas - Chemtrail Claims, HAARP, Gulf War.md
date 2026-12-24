@@ -963,7 +963,7 @@ Yeah, I was just thinking, you know, if these are if they're just if the victims
 [01:31:28] Art Bell:  
 I don't know, sir. Thank you very much for the call. Just a quick email here, Art. Surely you are aware, aren't you, of the capability developed by either MI5, CIA, or KGB about 30 years ago, that was eventually made available to all three, which allowed them to inject a very small amount of a substance in a target and cause death by, in quotes, a massive heart attack. In a normal autopsy of such a victim, massive heart attack would be listed as the cause of death. If the person performing the autopsy was aware of the existence of the substance and was looking for it, it would be found. You need more than friends who will ask a lot of questions if something should happen to you or more of your friends. You need to find a pathologist who is knowledgeable about the substance and can be dispatched to participate in the autopsy. Well, there's a cheery little thought for you. Stay right where you are. We'll be right back. I think. Late at night with all of this, I really never know. Muddy waters or was it the contrail?
 
-[01:35:29] Ross Mitchell:  
+[01:35:29] Ross Mitchell (recording):  
 This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:35:38] Art Bell:  

@@ -1582,7 +1582,7 @@ All right. Thank you. I look. It's not as easy as you may think. People say, "Ge
 [01:58:37] Caller 5 (Tony):  
 Yeah,
 
-[01:58:37] Ross Mitchell:  
+[01:58:37] Ross Mitchell (recording):  
 Call the wildcard lines, area 702-727-1295.
 
 [01:58:43] Art Bell:  

@@ -1687,7 +1687,7 @@ Well, certainly there have been enough UFOs visiting in mass that if they had re
 [02:10:31] Art Bell:  
 All right, it would have happened by now. In other words, all right. I'm Art Bell. This is Coast to Coast AM.
 
-[02:10:40] Ross Mitchell:  
+[02:10:40] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [02:10:56] Art Bell:  

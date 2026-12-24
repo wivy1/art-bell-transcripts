@@ -410,7 +410,7 @@ Yeah.
 [01:00:30] Fred Meyer:  
 I told the rest of the crew about a recurring dream I'd had, which concerned one portion of our flight that night when we were approaching the fireball as it was already in the water. I had told Chris, who was at the controls, to slow the helicopter down to prevent us from flying under some debris that was still falling from the sky. And I had a picture in my mind's eye of that debris falling, and I saw that same picture over and over again, and it disturbed my sleep, kept me up for a week. Took about a week, and the dream worked its way out, and I could recognize what I was looking at in the dream. And I don't want to go into that, but at any rate, at that point, we called the FBI again, and I told them I had additional information that I thought would be helpful to them, and they sent two agents to the Public Affairs Office's house. The unit PAO was, lived in Center Moriches, right near the Coast Guard station. So they sent two agents up to talk to me. I talked to these two agents for about fifteen or twenty minutes. They took notes, and they said thank you very much and left. That was the last interview I had one-on-one with anybody in the FBI. Sometime later, probably two, about just about two weeks later, I gave a briefing to members of my own unit, the commanders of my own unit. There was an FBI agent present at that briefing. He asked no questions that I recall. Six months later, I had my first and only interview with the NTSB, and there was an FBI agent present at that meeting that lasted approximately 15 minutes, and he asked no questions then. And that's my total experience with the FBI.
 
-[01:02:48] Ross Mitchell:  
+[01:02:48] Ross Mitchell (recording):  
 Now from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [01:03:07] Art Bell:  
@@ -975,7 +975,7 @@ Oh, that missile could reach 100,000 feet.
 [01:59:20] Art Bell:  
 100,000 feet. All right, Mr. Donaldson, stand by. We're at the top of the hour. When we come back shortly, we're going to try to get the phone lines open. I'm Art Bell. This is Coast to Coast AM.
 
-[01:59:57] Ross Mitchell:  
+[01:59:57] Ross Mitchell (recording):  
 From the Kingdom of Nye, across the country, around the world, and throughout the universe, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [02:00:10] Art Bell:  
@@ -1182,7 +1182,7 @@ Now, have you thought of taking this whole scenario to one of these forensic ani
 [02:20:28] William S. Donaldson:  
 Well, yeah, but there are a few bucks involved, and I'm just a retired O-5, you know.
 
-[02:20:53] Ross Mitchell:  
+[02:20:53] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [02:20:58] Art Bell:  
@@ -1353,7 +1353,7 @@ Right. There is already a low-level investigation going on. But what they need t
 [02:38:03] Art Bell:  
 Good enough. Hold on. We'll be right back to you. This is Coast to Coast AM.
 
-[02:38:31] Ross Mitchell:  
+[02:38:31] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [02:38:36] Art Bell:  
