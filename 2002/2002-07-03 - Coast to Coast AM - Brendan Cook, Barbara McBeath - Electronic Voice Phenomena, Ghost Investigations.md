@@ -959,7 +959,7 @@ I'm going to ask this again. I know I've asked before, but I just can't resist. 
 No. No. I've been involved with this for years. I've never had an occasion where something has threatened or harmed me. I've had things happen to get my attention. I believe that it's to get my attention, but nothing has ever hurt me.
 
 [01:07:49] Art Bell:  
-By the way, Michael in Villa Park, Illinois is suggesting with regard to the mosquito that was in the air.
+By the way, Michael in Villa Park, Illinois is suggesting with regard to the mosquito that was in the ear.
 
 [01:07:55] Brendan Cook:  
 Mm-hmm.

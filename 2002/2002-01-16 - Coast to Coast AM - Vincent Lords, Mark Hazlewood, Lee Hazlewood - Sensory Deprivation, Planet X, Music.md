@@ -1826,7 +1826,7 @@ U.S. investigators say they don't think the Al Qaeda terror group was capable of
 This is Coast to Coast with Art Bell.
 
 [02:16:10] Art Bell (recording):  
-Now and you'll get two free issues, fourteen for the price of twelve. Subscribe online at ArtBell.com or call right now, 1-888-727-5505. That's 1-888-727-5505.
+Now and you'll get two free issues, fourteen for the price of twelve. Subscribe online at artbell.com or call right now, 1-888-727-5505. That's 1-888-727-5505.
 
 [02:17:14] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

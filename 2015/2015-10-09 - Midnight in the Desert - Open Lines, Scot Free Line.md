@@ -62,7 +62,7 @@ Good for an Android, I'd say. All right. Well, anyway, welcome.
 Oh, anyways, I was going to mention I was trying to be a time traveler and I was having trouble getting it with the PayPal to link up my card. I don't know what I'm doing wrong, but I heard another caller say the same thing, so I'm not sure if it's something.
 
 [00:21:35] Art Bell:  
-All right. So some people have trouble with PayPal. I don't know what it is, but usually it can be fixed by using a different email address. Okay. Also, I would try that, and if that doesn't work, I don't know what to tell you. There are instructions. If you go to `ArtBell.com`, there are instructions of what to do if you have a problem. You know, it's like one in a thousand. It does happen. I'm sorry. Okay. Being a time traveler is awesome.
+All right. So some people have trouble with PayPal. I don't know what it is, but usually it can be fixed by using a different email address. Okay. Also, I would try that, and if that doesn't work, I don't know what to tell you. There are instructions. If you go to `artbell.com`, there are instructions of what to do if you have a problem. You know, it's like one in a thousand. It does happen. I'm sorry. Okay. Being a time traveler is awesome.
 
 [00:22:08] Caller 1 (Mike):  
 Yeah, I wanted to use the wormhole, but anyways, let me tell you a story that happened at my farm. Another one. This time, this was out in the Port Burwell area. I told you before, I lived. I was a tobacco farmer.
