@@ -1009,7 +1009,7 @@ The one I saw was in Arabic. Needless to say, I did not understand what was bein
 [00:55:25] Jason Walker:  
 This is USA Radio News. Former Supreme Court Justice Byron White, dead at 84, he died in his hometown of Denver of complications from pneumonia. He was appointed to the high court by John F. Kennedy in 1962. Legal analyst Royal Oakes says that White sat before many landmark cases.
 
-[00:56:45] Legal Analyst:  
+[00:56:45] Royal Oakes:  
 Justice White is probably best known not for an opinion he authored, but one he dissented from. He was against the Roe v. Wade ruling in 1973 that said women have a constitutional right to an abortion. He opposed it then, and in subsequent years he repeatedly urged that that landmark ruling be overturned.
 
 [00:57:03] Jason Walker:  
