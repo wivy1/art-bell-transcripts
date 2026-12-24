@@ -739,7 +739,7 @@ Well, it proves to me that it's not a healthy market. If in fact the stock marke
 Exactly.
 
 [00:54:11] Andrew Gause:  
-If in fact we're looking at a fifteen-year low on the bond, then you're right. Gold should be nothing. They should be throwing it out of windows.
+If in fact we're looking at a 15-year low on the bond, then you're right. Gold should be nothing. They should be throwing it out of windows.
 
 [00:54:17] Art Bell:  
 But they're not.
@@ -1830,10 +1830,10 @@ Credit unions, generally speaking, don't create money. That's the primary differ
 Okay.
 
 [01:57:41] Andrew Gause:  
-I like credit unions only because it's honest banking. Commercial banks create money out of thin air, so they have an advantage over credit unions. I would suggest if you have money in a credit union, understand that it's tied to your neighbor's 30-year mortgage. If you don't mind having money in there for 30 years, it's a great place to put it. But if you're looking for a short-term out, you might get caught in a squeeze if a bunch of depositors start requesting their money back from a credit union and the credit union has it all loaned out in thirty-year bonds or
+I like credit unions only because it's honest banking. Commercial banks create money out of thin air, so they have an advantage over credit unions. I would suggest if you have money in a credit union, understand that it's tied to your neighbor's 30-year mortgage. If you don't mind having money in there for 30 years, it's a great place to put it. But if you're looking for a short-term out, you might get caught in a squeeze if a bunch of depositors start requesting their money back from a credit union and the credit union has it all loaned out in 30-year bonds or
 
 [01:58:10] Caller 21:  
-Thirty-year bonds, right. So what what are you saying that for a small, very small first? I own my own home. Does that matter?
+30-year bonds, right. So what what are you saying that for a small, very small first? I own my own home. Does that matter?
 
 [01:58:17] Andrew Gause:  
 That's very good. I mean, that's. I'll tell you, you're far above a lot of people these days. It used to be the American dream, and now it's almost unattainable.

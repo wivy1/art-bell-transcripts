@@ -2299,7 +2299,7 @@ Well, yeah, it's not much money not to prove what you claim is the truth. Four h
 Solid stuff. All with the top U.S. scientists and also with a battery, little cell.
 
 [02:19:15] Art Bell:  
-Okay. All right. I got you. Wild card line. You're on the air with with John Hutchison. Hi.
+Okay. All right. I got you. Wild card line. You're on the air with John Hutchison. Hi.
 
 [02:19:20] Caller 2:  
 Hi there, Art Bell.
@@ -2616,7 +2616,7 @@ Okay, well that's somebody who's a believer in what they're doing on the. Well,
 I'm like interacting with people.
 
 [02:32:27] Art Bell:  
-Well, here's a here's a person on the international line. You're on the air with with John. Where are you calling from, please?
+Well, here's a here's a person on the international line. You're on the air with John. Where are you calling from, please?
 
 [02:32:34] Caller 5 (Jeff):  
 Hello, Art. It's Jeff. I'm calling from the UK.
