@@ -237,7 +237,7 @@ And that's the. I think it's a hopeful statement rather than something that's in
 [00:22:45] Art Bell:  
 Mr. Cayce, we're going through all these things now. We're at a break point. So hold on, relax. You've got a good ten minutes. We'll be right back to you. Edgar E. Cayce, the son of Edgar Cayce, is my guest. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:23:14] Ross Mitchell:  
+[00:23:14] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [00:23:47] Art Bell:  

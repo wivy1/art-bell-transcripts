@@ -23,7 +23,7 @@ This is interesting. You remember I had a little CIA ad that mentioned remote se
 
 You remember that mirror? Well, they launched it. Ah, good evening. So, quite a night it's going to be when I come back. I'm going to tell you all about what the Russians were going to do and then said they wouldn't do because they didn't have the money. But lo and behold, folks, they've done it. They're getting ready to do a whole lot more of it. They're getting ready, actually, to turn night into day. And the first of the reflecting new little suns to go up has already been launched. They did it behind our backs while we were talking about Monica.
 
-[00:18:06] Ross Mitchell:  
+[00:18:06] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:18:45] Art Bell:  
@@ -701,7 +701,7 @@ And you find that you bring out substances which have extraterrestrial isotopic 
 [00:56:55] Art Bell:  
 All right, stop it right there. That tells me. We'll be right back.
 
-[00:57:43] Ross Mitchell:  
+[00:57:43] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [00:58:00] Art Bell:  
@@ -971,7 +971,7 @@ All right. Well, what I would like to invite my audience to do now is to head up
 [01:17:43] Art Bell:  
 Hey! Want to take a ride? Want to be careful what you wish for.
 
-[01:17:58] Ross Mitchell:  
+[01:17:58] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:18:36] Art Bell:  
@@ -1601,7 +1601,7 @@ Thank you.
 [01:57:07] Art Bell:  
 All right, June. Thank you. And when we come back, everybody, with Whitley Strieber, and with Dr. Roger Leir, for the first time without a voice changer, General A, and just wait till you get a load of his story.
 
-[01:57:56] Ross Mitchell:  
+[01:57:56] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [01:58:21] Art Bell:  
@@ -2108,7 +2108,7 @@ Great.
 [02:38:15] Art Bell:  
 All right. Thank you, General A. Without the voice changer this time. I guess they asked him, or maybe they didn't, but he did indeed go for a ride. I'm Art Bell. This is Coast to Coast AM.
 
-[02:38:42] Ross Mitchell:  
+[02:38:42] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:39:55] Art Bell:  
@@ -2420,7 +2420,7 @@ I prefer you don't. Just sort of give us a sense.
 [03:04:23] Caller 9 (Max):  
 It's basically the Omega Agency, according to the newsletter, which was from an anonymous-
 
-[03:04:30] Ross Mitchell:  
+[03:04:30] Ross Mitchell (recording):  
 Call us toll free at 1-800-618-8255.
 
 [03:04:35] Caller 9 (Max):  

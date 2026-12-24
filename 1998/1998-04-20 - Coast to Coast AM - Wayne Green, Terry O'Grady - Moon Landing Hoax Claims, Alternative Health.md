@@ -2725,7 +2725,7 @@ Yes, thank.
 [02:12:23] Art Bell:  
 All right, stand by. I'll hold you right there, and Wayne will be right back. And this is yet another song I fell in love with, as well as the gal who sings it, who I fortunately got to meet. Absolutely incredible. This is Crystal Gayle.  Good morning from the high desert. This is Coast to Coast AM.
 
-[02:14:14] Ross Mitchell:  
+[02:14:14] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:14:54] Art Bell:  
