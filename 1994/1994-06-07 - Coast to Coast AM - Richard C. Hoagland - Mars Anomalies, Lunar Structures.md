@@ -1176,13 +1176,13 @@ The things we're seeing set against that terrain are so stunning that if you're 
 Oh.
 
 [01:07:07] Richard C. Hoagland:  
-So all you have to do is do a search under Cornett.
+So all you have to do is do a search under Cornet.
 
 [01:07:10] Art Bell:  
 How is your data been received in this document?
 
 [01:07:12] Richard C. Hoagland:  
-Well, excellently. I mean, Cornett basically affirms everything we think we've got, and he that was up until what three or four weeks ago, and he had not seen the data, you know, recently up until the other night. So I had several new things that we had been working on to surprise him and surprise him we did.
+Well, excellently. I mean, Cornet basically affirms everything we think we've got, and he that was up until what three or four weeks ago, and he had not seen the data, you know, recently up until the other night. So I had several new things that we had been working on to surprise him and surprise him we did.
 
 But what he has done is to provide this independent critique with the frame numbers, and it's very important that we get people the frame numbers so they now can begin to order them from Houston, from the National Space Science Center, this National Space Science Data Center outside Washington, from the other NASA archives.
 
@@ -1683,7 +1683,7 @@ Yes.
 [01:31:05] Richard C. Hoagland:  
 Now we have all these neat seismic arrays, and we have computers, and we can do 3D tomography, kind of X-ray sonar, seismic X-ray of the interior of the Earth using this technology from the Cold War.
 
-Well, we took a few instruments, somewhat primitive. The principal investigator was a colleague of Dr. Cornett's at Lamont-Doherty, a guy named Dr. Gary Latham, who I met at CBS when I was Cronkite's science advisor back in the days of the Apollo program.
+Well, we took a few instruments, somewhat primitive. The principal investigator was a colleague of Dr. Cornet's at Lamont-Doherty, a guy named Dr. Gary Latham, who I met at CBS when I was Cronkite's science advisor back in the days of the Apollo program.
 
 [01:31:37] Art Bell:  
 Right.
@@ -4148,7 +4148,7 @@ They're not yawning, absolutely. Just the contrary.
 Any of the people that you addressed in Ohio willing to stand up and have a microphone or a camera?
 
 [03:17:56] Richard C. Hoagland:  
-Oh yes, absolutely. I mean, you ought to have Bruce Cornett on from Lamont. He's not with them now, but he was with Lamont-Doherty, Jim Erjavec, who works for the EPA. I don't think that his EPA job would preclude him from doing an interview with you, but I would wait a few days until I can get more data into their hands. It's unfair to ask a scientist to make comments when they've only seen a very few.
+Oh yes, absolutely. I mean, you ought to have Bruce Cornet on from Lamont. He's not with them now, but he was with Lamont-Doherty, Jim Erjavec, who works for the EPA. I don't think that his EPA job would preclude him from doing an interview with you, but I would wait a few days until I can get more data into their hands. It's unfair to ask a scientist to make comments when they've only seen a very few.
 
 [03:18:19] Art Bell:  
 All right. Well, this story is important enough, so when you get them the data that you feel would convince them,

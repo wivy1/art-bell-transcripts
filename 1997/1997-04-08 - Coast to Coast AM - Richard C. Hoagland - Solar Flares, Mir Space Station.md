@@ -191,7 +191,7 @@ Okay.
 That's why everybody's looking at this solar variability.
 
 [00:09:43] Art Bell:  
-All right. Explain to us there is a. I don't understand something myself, and I followed this whole thing. When I heard this afternoon, I ran to WWV and listened, and there was nothing abnormal at all. And I said, "Come on, Richard, what's going on?" And you played a six-minute John Hollomon piece from CNN on this whole thing for me. Yep. And I went, "Holy mackerel!" Now I know what sun flares are. Yes. And I couldn't find any indication on WWV, the National Bureau of Standards, that the numbers were changing, and yet they're saying this massive thing is coming our way. And I so I understand what a flare and then a consequent storm is. Yep. I don't understand, Richard, the difference between a solar flare and what they're calling a solar plasma ejection.
+All right. Explain to us there is a. I don't understand something myself, and I followed this whole thing. When I heard this afternoon, I ran to WWV and listened, and there was nothing abnormal at all. And I said, "Come on, Richard, what's going on?" And you played a six-minute John Holliman piece from CNN on this whole thing for me. Yep. And I went, "Holy mackerel!" Now I know what sun flares are. Yes. And I couldn't find any indication on WWV, the National Bureau of Standards, that the numbers were changing, and yet they're saying this massive thing is coming our way. And I so I understand what a flare and then a consequent storm is. Yep. I don't understand, Richard, the difference between a solar flare and what they're calling a solar plasma ejection.
 
 [00:10:28] Richard C. Hoagland:  
 Mm-hmm.
