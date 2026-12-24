@@ -1799,7 +1799,7 @@ Oh, it's Robert Watts as a producer.
 Oh.
 
 [02:11:58] Edgar Mitchell:  
-One of the producers, he does a marvelous job. He also did the Indiana Jones series and Star Wars trilogy. He was involved with all of that, so he's a marvelous producer that helped to do some of our work. And we're trying to do some of this work around what's coming out of this this new approach to to science and to mystical approaches.
+One of the producers, he does a marvelous job. He also did the Indiana Jones series and Star Wars trilogy. He was involved with all of that, so he's a marvelous producer that helped to do some of our work. And we're trying to do some of this work around what's coming out of this this new approach to science and to mystical approaches.
 
 [02:12:20] Art Bell:  
 Well, there there is certainly a lot suddenly happening. Your statements, those that are going to be interestingly made May seventh, which is the date your book is coming out, I know by by Gordon Cooper, on Paranormal Borderline, apparently some incredible statements coming. I don't have a full text, but the people that do have told me they're amazing statements, and a lot of people would say the things you have said, that Gordon Cooper will say, and others, are all leading up to something. That it's a slow sort of preparation. That's the way people feel, and that motion pictures are adding to that. You know, Independence Day coming up, the big movie, the whole thing. That all of this is leading to a sort of crescendo of information when there'll be some big revelation. Do you think that may be?
@@ -2148,7 +2148,7 @@ And that's right. Yeah, that's right.
 There's no reason the hand, the hand of the creator, could not have molded and started all this on its way.
 
 [02:48:21] Edgar Mitchell:  
-Yeah, exactly. It's like the the details of the Big Bang. The details that we're talking about here are so fine that they become a little bit moot. But the fact is, this is a creative, organizing, intelligent universe, and the details of its beginning we still don't quite grasp. But perhaps we will in the future.
+Yeah, exactly. It's like the details of the Big Bang. The details that we're talking about here are so fine that they become a little bit moot. But the fact is, this is a creative, organizing, intelligent universe, and the details of its beginning we still don't quite grasp. But perhaps we will in the future.
 
 [02:48:47] Art Bell:  
 Well, to the Rockies, you're on the air with Dr. Edgar Mitchell. Good evening.
