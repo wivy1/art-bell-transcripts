@@ -3018,7 +3018,13 @@ No, I just saw a very brief picture of it on television, and they just did a. It
 Oh, CNN Headline News was running a really long piece when they when it first happened. When they first got the video, and they did almost a ten minute piece on it.
 
 [03:31:50] Caller 33 (Steve):  
-Really? Yeah. Oh, this was like a thirty second at the most.
+Really?
+
+[03:31:50] Art Bell:  
+Yeah.
+
+[03:31:51] Caller 33 (Steve):  
+Oh, this was like a thirty second at the most.
 
 [03:31:53] Art Bell:  
 But what you really have to see is the high definition version that's on my website. As good as CNN's report was, we've got a much better. If you've got a good computer and monitor, much better picture up there.
