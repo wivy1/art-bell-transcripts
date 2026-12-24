@@ -449,7 +449,7 @@ Oh, I see. No, I sent you something which starts out, "Dear Art, a satellite and
 No, I just got another one, which is kind of funny. No, I did not get the one that you sent to me, unless you give me more clues.
 
 [00:43:35] Art Bell:  
-All right, well, I'll do better than that. During the break, I will get it to you. How's that? All right, all right. Hold on, Richard. We will be right back. We've got lots and lots and lots to talk about tonight. By the way, everybody, a lot of people trying to order tapes of previous programs, including Sean Martin. If you want a copy of that, or for that matter, this night's program, the number is 1-800-917-4278. That's 1-800-917-4278. And you're listening to the still independent CBC Radio Network.
+All right, well, I'll do better than that. During the break, I will get it to you. How's that? All right, all right. Hold on, Richard. We will be right back. We've got lots and lots and lots to talk about tonight. By the way, everybody, a lot of people trying to order tapes of previous programs, including Sean Morton. If you want a copy of that, or for that matter, this night's program, the number is 1-800-917-4278. That's 1-800-917-4278. And you're listening to the still independent CBC Radio Network.
 
 [00:44:33] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Well, listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222 and wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
