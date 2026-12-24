@@ -128,7 +128,7 @@ About forty percent or better. That's incredible. And so you know, many of these
 I think he believes that the climate system is more sensitive to extra CO2 than I believe it is. Probably by, I'm guessing, but let's say maybe at least a factor of two. And of course, then you've got people who think that there are these tipping points where you know the the system is really sensitive beyond some point and it warms uncontrollably. I basically do not believe in that theory. But then you know this is an area of science that we don't have perfect knowledge of, so it's almost like anything is possible.
 
 [00:14:10] Art Bell:  
-You're talking about a kind of a a feedback loop.
+You're talking about a kind of a feedback loop.
 
 [00:14:12] Roy Spencer:  
 Yes, that's exactly what it is. It's feedback because the direct warming from doubling of the CO two, and we will reach a point of doubled CO two sometime late in this century. That is compared to what the CO two concentration was in the atmosphere, let's say at the beginning of the industrial revolution.

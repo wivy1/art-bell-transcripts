@@ -230,7 +230,7 @@ You're right.
 Yeah, I know. Why?
 
 [00:43:14] Bernard Haisch:  
-Well, ninety-three percent of the members of the National Academy of Sciences reject God, but still, to their credit, the Academy did issue a statement saying that whether or not there's a purpose in the universe or a purpose for human existence or whether or not God exists, those are questions that science can't answer. Science must remain neutral about those. So that's the official position. But you're right that most scientists just don't want to have anything to do with the, the idea of a of a god that might lie behind the universe.
+Well, ninety-three percent of the members of the National Academy of Sciences reject God, but still, to their credit, the Academy did issue a statement saying that whether or not there's a purpose in the universe or a purpose for human existence or whether or not God exists, those are questions that science can't answer. Science must remain neutral about those. So that's the official position. But you're right that most scientists just don't want to have anything to do with the idea of a god that might lie behind the universe.
 
 [00:43:41] Art Bell:  
 Why?
