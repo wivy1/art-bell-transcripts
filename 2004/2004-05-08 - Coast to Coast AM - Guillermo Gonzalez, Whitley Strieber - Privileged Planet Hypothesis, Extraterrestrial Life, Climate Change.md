@@ -1854,7 +1854,7 @@ That's right.
 But still,
 
 [02:27:59] Guillermo Gonzalez:  
-Maybe there's on average one civilization per large galaxy, or every ten or a hundred galaxies. That's the possibility, given the numbers that I give in the book. Again in the book, we don't say that we're definitely alone in the universe. But another related question is why all this space? Why all these galaxies? Seems like an awful lot of waste, just for one inhabited planet.
+Maybe there's on average one civilization per large galaxy, or every ten or a hundred galaxies. That's the possibility given the numbers that are given in the book. Again in the book, we don't say that we're definitely alone in the universe. But another related question is why all this space? Why all these galaxies? Seems like an awful lot of waste, just for one inhabited planet.
 
 [02:28:27] Art Bell:  
 It does.

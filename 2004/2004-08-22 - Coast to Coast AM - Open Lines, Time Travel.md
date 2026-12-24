@@ -1444,7 +1444,7 @@ And I just wanted to let you know that I have a very strange theory. I think abo
 Well, a straight-on question: Do you believe that you have been abducted?
 
 [02:01:42] Caller 21:  
-Oh, most definitely.
+Almost definitely.
 
 [02:01:43] Art Bell:  
 I thought so.
