@@ -1162,10 +1162,10 @@ Absolutely not. I could see the object pretty good. It was circular. It had ligh
 Right.
 
 [02:32:23] Caller 10 (Jeff):  
-Most of the object. You
+Most of the object.
 
 [02:32:26] Art Bell:  
-Could you could absolutely see substance to the object. There was a great debate about whether people actually saw substance in the object or whether they were lights separated by apparently nothing.
+You could you could absolutely see substance to the object. There was a great debate about whether people actually saw substance in the object or whether they were lights separated by apparently nothing.
 
 [02:32:37] Caller 10 (Jeff):  
 No, there was definitely it was definitely solid. I mean, you couldn't see stars through it or anything like that. Uh huh. I was just you know kind of wondering why they don't look at the UFO phenomenon more seriously. Yeah, exactly. Because here they're going out in space looking for extraterrestrial life and all that, when the extraterrestrials are here.
