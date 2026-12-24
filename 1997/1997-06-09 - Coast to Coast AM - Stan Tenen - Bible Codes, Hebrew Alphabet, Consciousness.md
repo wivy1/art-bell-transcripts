@@ -640,7 +640,7 @@ This is a jaw dropper. When I first tell people, they don't really believe. You 
 [01:18:57] Art Bell:  
 Stan, hold it right there. This is CBC.
 
-[01:19:33] Ross Mitchell:  
+[01:19:33] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [01:19:38] Art Bell:  

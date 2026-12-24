@@ -496,7 +496,7 @@ And he got to paying a conscience one day, and he said, "What am I doing, buildi
 [00:41:05] Art Bell:  
 All right, we're at a break point here. We have to break, so we'll finish this and pick up on the relationship when we come back. This is Coast to Coast AM.
 
-[00:41:14] Ross Mitchell:  
+[00:41:14] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [00:41:48] Art Bell:  
