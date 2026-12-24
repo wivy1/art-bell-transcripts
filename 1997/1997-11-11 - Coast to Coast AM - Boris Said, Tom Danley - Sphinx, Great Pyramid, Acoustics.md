@@ -629,7 +629,7 @@ And he got as far as that first sarcophagus there at the second level, and that 
 I'm out of here, guys. Huh?
 
 [01:13:05] Boris Said:  
-By the way, you know, you were talking about this snappy. I'd like to add a word of praise here. My webmaster Matthew Saperow got one today, and he is, as we speak, taking images off my videotape and putting them on my website, which is, I guess, linked to yours, `MagicalEye.com`. But he is he's raving about it. He called me up today, and he said it's the most extraordinary thing he's ever used.
+By the way, you know, you were talking about this snappy. I'd like to add a word of praise here. My webmaster Matthew Saperow got one today, and he is, as we speak, taking images off my videotape and putting them on my website, which is, I guess, linked to yours, `magicaleye.com`. But he is he's raving about it. He called me up today, and he said it's the most extraordinary thing he's ever used.
 
 [01:13:25] Art Bell:  
 Oh, it is.

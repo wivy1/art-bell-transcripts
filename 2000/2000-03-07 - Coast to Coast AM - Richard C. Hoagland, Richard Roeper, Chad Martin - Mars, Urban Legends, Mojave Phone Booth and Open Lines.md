@@ -539,7 +539,7 @@ I think I'd rather stick around and write the ending myself.
 Yeah, I hear you, or interpret the ending, or whatever. But of course, you did write the book all those years ago, *The Monuments of Mars*. Which, by the way, people can still get if you want to see the original research. It's in Monuments of Mars, and how do they get that, Richard?
 
 [00:32:38] Richard C. Hoagland:  
-Well, you can do several things. You can log on to Enterprise Mission, and you just follow the links, and it will take you to ship stores, and you can get the book there. It's also distributed all over the country in major bookstores. It's on `Amazon.com`. Just log on to `Amazon.com`, and you know, type in Monuments of Mars in the search, and you'll find it. And it's apparently bumped up to some very high numbers. Amazon has something like two hundred fifty thousand titles.
+Well, you can do several things. You can log on to Enterprise Mission, and you just follow the links, and it will take you to ship stores, and you can get the book there. It's also distributed all over the country in major bookstores. It's on `amazon.com`. Just log on to `amazon.com`, and you know, type in Monuments of Mars in the search, and you'll find it. And it's apparently bumped up to some very high numbers. Amazon has something like two hundred fifty thousand titles.
 
 [00:33:03] Art Bell:  
 Oh, they do.
@@ -1805,7 +1805,7 @@ It's like they were trying to get people to believe in the whole thing.
 Exactly.
 
 [01:55:03] Art Bell:  
-So don't. I don't know what they're trying to accomplish. All right. So for the rest of all the fun and the truth about urban legends, you should get Urban Legends by Richard Roeper. You can go to my website, linked over on `Amazon.com` right now, and they sell really cheap, don't they?
+So don't. I don't know what they're trying to accomplish. All right. So for the rest of all the fun and the truth about urban legends, you should get Urban Legends by Richard Roeper. You can go to my website, linked over on `amazon.com` right now, and they sell really cheap, don't they?
 
 [01:55:19] Richard Roeper:  
 I think they got a pretty good deal on Amazon there. They do about thirty percent off.

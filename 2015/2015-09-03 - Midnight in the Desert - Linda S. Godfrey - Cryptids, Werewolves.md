@@ -602,7 +602,7 @@ I would like to add, Linda, that I found one of my listeners. They always do, bl
 Yeah. Are we on `artbell.com`?
 
 [01:15:51] Art Bell:  
-Yep. `Artbell.com`. It'd be the place. Be the first thing. It'll come up, and then you have to click on it, make it a little bit bigger.
+Yep. `artbell.com`. It'd be the place. Be the first thing. It'll come up, and then you have to click on it, make it a little bit bigger.
 
 [01:15:59] Linda S. Godfrey:  
 Mhm.

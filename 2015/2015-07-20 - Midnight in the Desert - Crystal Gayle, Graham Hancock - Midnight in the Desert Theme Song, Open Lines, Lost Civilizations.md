@@ -1561,7 +1561,7 @@ Okay, I definitely don't think the Sphinx is a dog. I think that's a mistaken id
 Really? Do you really think there may be a second?
 
 [02:55:53] Graham Hancock:  
-Oh yes, I think it's very likely that there's a second Sphinx. In fact, on the UK cover of my new book, I show two Sphinxes. The American cover is different, but the content of the book is the same in both cases. And let me ask if the audience are interested in what I've said, and if you want to help my work, please pre-order Magicians of the Gods. Just go to `GrahamHancock.com`. Go to the Magicians of the Gods page, and you'll see the possibility of pre-ordering there. You'll strengthen me. You'll strengthen my book. You'll give me a chance in the argument if you do that.
+Oh yes, I think it's very likely that there's a second Sphinx. In fact, on the UK cover of my new book, I show two Sphinxes. The American cover is different, but the content of the book is the same in both cases. And let me ask if the audience are interested in what I've said, and if you want to help my work, please pre-order Magicians of the Gods. Just go to `grahamhancock.com`. Go to the Magicians of the Gods page, and you'll see the possibility of pre-ordering there. You'll strengthen me. You'll strengthen my book. You'll give me a chance in the argument if you do that.
 
 [02:56:26] Art Bell:  
 Oh, I think there are many who will wish to do that. Very quickly, let me try Lewis on Skype. Lewis, hello there. You're on the air. It's midnight.
