@@ -1749,7 +1749,13 @@ I'm doing much better.
 Good.
 
 [01:43:51] Caller 8 (Scott):  
-I was just wondering, as far as cavemen and as far as their sense of spirituality, cavemen. Cavemen. Do you think that the cold temperatures had anything to do with the? I know that being in the womb is a very warm and comfortable feeling.
+I was just wondering, as far as cavemen and as far as their sense of spirituality.
+
+[01:44:01] Art Bell:  
+Cavemen?
+
+[01:44:02] Caller 8 (Scott):  
+Cavemen. Do you think that the cold temperatures had anything to do with the? I know that being in the womb is a very warm and comfortable feeling.
 
 [01:44:14] Art Bell:  
 And how does this relate to cavemen?
