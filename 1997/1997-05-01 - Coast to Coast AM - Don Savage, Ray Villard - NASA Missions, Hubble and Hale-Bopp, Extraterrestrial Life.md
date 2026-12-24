@@ -161,13 +161,13 @@ And they covered a wide range of things. You know, saying that they're in some p
 Sure,
 
 [00:18:13] Don Savage:  
-They're all you know, hypothesizing anything from you know this could result in world unity to you know factional fighting. Who
+They're all you know, hypothesizing anything from you know this could result in world unity to you know factional fighting. Who knows?
 
 [00:18:23] Art Bell:  
-Knows? To anarchy, right? Who
+To anarchy, right? Who knows?
 
 [00:18:24] Don Savage:  
-Knows? And they said it requires further study.
+And they said it requires further study.
 
 [00:18:27] Art Bell:  
 Ah,

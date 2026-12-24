@@ -1391,7 +1391,7 @@ No, my best book, the one that everybody says is a classic, is called Infinite S
 So that is that your personal favorite?
 
 [02:09:56] Stuart Wilde:  
-Yeah, it is in a way because it really talks about how to activate the power inside of you, how to activate the etheric body, and how to draw from nature, from the force inside of you, to sort of enliven yourself. So you know, when people say to me, like if I stop at an airport and they say, "Well, which books do it?" because of the twenty books I've written, fifteen are out. I always say, "Oh, go buy Infinite Self," and they can get that from `Amazon.com` or they can get it from `HayHouse.com`, H-A-Y `House.com`.
+Yeah, it is in a way because it really talks about how to activate the power inside of you, how to activate the etheric body, and how to draw from nature, from the force inside of you, to sort of enliven yourself. So you know, when people say to me, like if I stop at an airport and they say, "Well, which books do it?" because of the 20 books I've written, fifteen are out. I always say, "Oh, go buy Infinite Self," and they can get that from `Amazon.com` or they can get it from `HayHouse.com`, H-A-Y `House.com`.
 
 [02:10:22] Art Bell:  
 Yeah, we've got links up to just about all your books.
@@ -2063,7 +2063,7 @@ And I understand that they didn't want to reveal who these people were because t
 I believe it to be true, but I think Art would know more about it if he interviewed them.
 
 [02:54:03] Art Bell:  
-Well, I did, and you know they've got recordings on tape and all kinds of wild things. Whether I believe it or not, I don't know. But it's pretty hard research they were doing, Stuart. We're out of time. Again, your favorite book, if you've got to say, go get one of my twenty books. Would be?
+Well, I did, and you know they've got recordings on tape and all kinds of wild things. Whether I believe it or not, I don't know. But it's pretty hard research they were doing, Stuart. We're out of time. Again, your favorite book, if you've got to say, go get one of my 20 books. Would be?
 
 [02:54:23] Stuart Wilde:  
 The Infinite Self.

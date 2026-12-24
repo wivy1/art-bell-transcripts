@@ -979,10 +979,10 @@ Today's situation, exactly. exactly now that layer of call government becomes an
 So they become the new power brokers.
 
 [01:31:10] Charles Ostman:  
-They become the new power
+They become the new power brokers.
 
 [01:31:11] Art Bell:  
-Brokers. All right. Could you ask Charles, please, Art? This is by fax. If nanotech could be applied to alter basic matter and shape, for example, to produce fictionalized food replicators,
+All right. Could you ask Charles, please, Art? This is by fax. If nanotech could be applied to alter basic matter and shape, for example, to produce fictionalized food replicators,
 
 [01:31:25] Charles Ostman:  
 Yeah, right,
@@ -1117,10 +1117,10 @@ What has the value?
 Makes you sound a little like Richard, but
 
 [01:37:06] Charles Ostman:  
-Well, actually, on my business card it says strategic synergist, and I actually, when I the global futures group that I'm part of, that's what we do. People come to us from around the world, and say we have this incredibly complex problem. We didn't realize it was going to require 14 different threads of information. It's really hard
+Well, actually, on my business card it says strategic synergist, and I actually, when I the global futures group that I'm part of, that's what we do. People come to us from around the world, and say we have this incredibly complex problem. We didn't realize it was going to require 14 different threads of information.
 
 [01:37:24] Art Bell:  
-To imagine a whole room of people like you together surviving.
+It's really hard to imagine a whole room of people like you together surviving.
 
 [01:37:29] Charles Ostman:  
 We there is a well. It's a new type of techno scientific discipline where social science, economics, and ten or twelve different set of disciplines have to actually be cross correlated to come up with one contiguous information stream.

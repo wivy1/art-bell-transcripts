@@ -148,7 +148,7 @@ Thank you very much. Okay,
 Ali.
 
 [00:32:18] Art Bell:  
-Take care. Yeah. So a couple little modifications up there. I think that the the Fast Blast is particularly helpful because I don't think of all good questions, and a lot of you during the course of the event of a guest being here have the opportunity to blast one forth. And you're on the air, Coast to Coast AM, on the international line with Art Bell. Hi.
+Take care. Yeah. So a couple little modifications up there. I think that the Fast Blast is particularly helpful because I don't think of all good questions, and a lot of you during the course of the event of a guest being here have the opportunity to blast one forth. And you're on the air, Coast to Coast AM, on the international line with Art Bell. Hi.
 
 [00:32:42] Caller 3 (Jeff):  
 Hello. Yes, it's Jeff calling from the UK.
