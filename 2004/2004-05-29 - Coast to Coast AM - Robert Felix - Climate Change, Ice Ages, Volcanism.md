@@ -1226,7 +1226,7 @@ Yes, we have listeners in that area. Yes, I mean there's strange stuff going on 
 Different story there. Now, Alaska, and that gave me a problem too, Art. Is how do I explain if I'm thinking it's if we're going to an ice age? How come the permafrost in Alaska is melting?
 
 [01:55:20] Art Bell:  
-Yeah, I mean, last several years they've had trouble with the races up there, the big dog sled races. They don't have. They don't have the snow and the ice to have the race.
+Yeah, I mean, last several years they've had trouble with the races up there, the big dog sled races. They don't have the snow and the ice to have the race.
 
 [01:55:32] Robert Felix:  
 Well, what I think is happening, I think it has to do with the warming oceans. Any landmass that is close to the warming oceans, where the breezes, the warmer breezes, are blowing over them, is going to be melting. But when you go inland, Art, that's where the difference is. When you go inland, the Antarctic ice sheet is growing thicker. The Greenland ice sheet is growing thicker. Now, the Antarctic ice sheet covers something like five million square miles. The Greenland ice sheet covers another 700,000 square miles. That is twice as big as the continental United States.
@@ -1859,7 +1859,7 @@ Absolutely, it's available on Amazon. It's available at a lot of the other books
 By the time a person has fully digested your book, will there be enough evidence in there to convince them that this volcanic process is underway?
 
 [02:33:46] Robert Felix:  
-I think so. Well, naturally, I think so. But I've certainly heard-I've certainly heard from a lot of people who would agree with who do agree with it, and I've gotten good endorsements from some solid scientists that agree with it. So, yes, I believe so.
+I think so. Well, naturally, I think so. But I've certainly heard from a lot of people who would agree with who do agree with it, and I've gotten good endorsements from some solid scientists that agree with it. So, yes, I believe so.
 
 [02:34:05] Art Bell:  
 Are you going to be investing in greenhouses?
