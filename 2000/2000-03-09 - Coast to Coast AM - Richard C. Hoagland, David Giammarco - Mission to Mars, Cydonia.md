@@ -221,7 +221,7 @@ And finally, I got someone to sort of speak to me, and I believe she was in char
 What?
 
 [00:12:21] David Giammarco:  
-And I said, "Really?" And she kind of laughed a bit. She said, "No, we're not allowed to talk about the film." And I said, "So you can't give me a review, thumbs up, thumbs down, you know, kind of joking with her?" And she said, "Well," she said, " a number of people here at NASA have seen the film already." She said, "I can confirm that we did work on it, that we were consultants, we did have a hand in the making of the film."
+And I said, "Really?" And she kind of laughed a bit. She said, "No, we're not allowed to talk about the film." And I said, "So you can't give me a review, thumbs up, thumbs down, you know, kind of joking with her?" And she said, "Well," she said, "a number of people here at NASA have seen the film already." She said, "I can confirm that we did work on it, that we were consultants, we did have a hand in the making of the film."
 
 [00:12:41] Art Bell:  
 Yes.
@@ -233,7 +233,7 @@ And she said, "Other than that, I can't talk about it." and so I said, "Well, ar
 Yes.
 
 [00:12:55] David Giammarco:  
-And there was a bit of a stunned silence, and she said, " What?" And I repeated it, and she said...
+And there was a bit of a stunned silence, and she said, "What?" And I repeated it, and she said...
 
 [00:13:00] Art Bell:  
 Did you play it for her?

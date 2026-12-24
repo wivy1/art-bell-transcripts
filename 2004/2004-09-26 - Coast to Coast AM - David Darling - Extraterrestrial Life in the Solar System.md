@@ -1129,7 +1129,7 @@ No, no, I you know the sort of equipment that we're developing now, and extended
 Well, very good point.
 
 [01:09:17] Art Bell:  
-Yeah, I suppose then if there really is a federation out there somewhere, somebody's at a control point, and he go, he sees something, goes, " Damn, there's another planet. Look at that. "
+Yeah, I suppose then if there really is a federation out there somewhere, somebody's at a control point, and he go, he sees something, goes, "Damn, there's another planet. Look at that."
 
 [01:09:25] David Darling:  
 Exactly.
