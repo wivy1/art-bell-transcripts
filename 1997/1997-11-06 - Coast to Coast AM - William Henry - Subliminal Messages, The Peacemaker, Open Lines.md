@@ -860,7 +860,7 @@ Oh, beautiful question. Wherever possible, and in numerous instances, when I doc
 Ah.
 
 [01:12:59] William Henry:  
-In the Egyptian tradition, it was Thoth. He was credited as the supervisor of the construction of the pyramid in the Hall of Records, and his beloved Seshat was with him at all times, and by conjecture is assumed to return with him. In fact, she is often credited with checking his work, so she's typically the one. And this relationship appeared again in the story of Jesus and Mary Magdalene, where these two had an amazing relationship, to say the least, and it was always the interplay between the two. Now, remember, she's the one that anointed Jesus.
+In the Egyptian tradition, it was Thoth. He was credited as the supervisor of the construction of the pyramid and the Hall of Records, and his beloved Seshat was with him at all times, and by conjecture is assumed to return with him. In fact, she is often credited with checking his work, so she's typically the one. And this relationship appeared again in the story of Jesus and Mary Magdalene, where these two had an amazing relationship, to say the least, and it was always the interplay between the two. Now, remember, she's the one that anointed Jesus.
 
 [01:13:39] Art Bell:  
 Yes,
