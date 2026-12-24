@@ -1757,7 +1757,7 @@ Okay. He was a science fiction writer. He passed away a few years ago, and he wa
 Huh.
 
 [02:40:54] Caller 16 (Brad):  
-And his, you know, he felt that the the cable would be very, very stable in orbit. The only way that it could be probably brought down would be through sabotage.
+And his, you know, he felt that the cable would be very, very stable in orbit. The only way that it could be probably brought down would be through sabotage.
 
 [02:41:09] Art Bell:  
 Well, it's a good thing we don't have anything like that. And that was before the technology that's being described tonight was even applied to the idea.

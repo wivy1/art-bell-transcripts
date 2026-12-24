@@ -413,7 +413,7 @@ You do so at your own risk. I warn you that. Ha ha ha ha. Yes, it is, Bryce. Yea
 Well, I mean, you know, people can certainly, if if you can't get it any other way, you know, write to me at, and I'm bztv. At aol dot com.
 
 [00:30:27] Caller 3 (David):  
-Bztv at aol dot com, right? Got it. Okay. Secondly, well, well, in in no way am I trying to be accusatory. but I did notice some similarities between the way the hive aliens control humans and that used by Robert Heinlein in the Puppet Masters. I was wondering if you had heard from his estate in that regard.
+Bztv at aol dot com, right? Got it. Okay. Secondly, well, well, in no way am I trying to be accusatory. but I did notice some similarities between the way the hive aliens control humans and that used by Robert Heinlein in the Puppet Masters. I was wondering if you had heard from his estate in that regard.
 
 [00:30:47] Bryce Zabel:  
 You know, I haven't heard from Heinlein's estate, and and certainly, I guess the only thing I could say is that when you get into the the world of alien invasion and parasitic invaders, there are bound to be certain similarities, and it isn't so much the process of the alien taking over the human body that I think is defensible; it's what you do with it.
@@ -470,7 +470,7 @@ Hi. Yeah, this is Ed in Altadena, California. Yeah, about the Star Trek. Of cour
 Dark Skies actually came out of the mouth of my partner Brent Friedman one day. Who we it just we both kind of like two word titles, and Dark Skies just seemed to to say what we were saying. That when you looked up, they were there was reason to be fearful. Ah, the Dark Skies.
 
 [00:35:42] Caller 4 (Ed):  
-Well, we're all behind you, and you know I just started to to listen to Dark Skies, and then it
+Well, we're all behind you, and you know I just started to listen to Dark Skies, and then it
 
 [00:35:48] Art Bell:  
 Then off it went.

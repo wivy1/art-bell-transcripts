@@ -1755,8 +1755,11 @@ In other words, prepare spiritually.
 [01:50:28] Charles L. Moore:  
 Well, I wouldn't say it that way, really. You know, I know what you mean, but when I say awaken our inner shaman, I'm saying something about our capacity to deal with our unconscious world. All right, and the thing is that you know you put it in terms of the unconscious world. For instance, in dealing with this thing about the gods, there are two manners in which the gods seem to be ahead of us. One of them is technology, and the other is telepathy. Now, being ahead of us in telepathy is kind of a hundredth monkey internet idea, which is that we are all communicating with each other on this unconscious telepathic level all the time. And if we knew how to do that and bring it back and forth into our consciousness, we would be massively empowered.
 
-[01:51:26] Art Bell:  
-And I believe that. I believe that as well, Father.
+[01:51:26] Charles L. Moore:  
+And I believe that.
+
+[01:51:28] Art Bell:  
+I believe that as well, Father.
 
 [01:51:30] Caller 11:  
 Yes, I remember one question that stood out back about four years, well, six years ago now, I guess. We were discussing when you and I talked about the Kabbalah, and I remember you saying that you bring that up in your- They were pretty much ecumenical services, aren't they?
