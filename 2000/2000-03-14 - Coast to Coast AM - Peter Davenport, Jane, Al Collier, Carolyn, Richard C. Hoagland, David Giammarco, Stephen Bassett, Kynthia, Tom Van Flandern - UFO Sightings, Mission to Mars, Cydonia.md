@@ -866,7 +866,7 @@ Right.
 If you noticed on the maps where the Mars base was, it was on the southern rim of Valles Marineris, the huge canyon that stretches a quarter of the way around Mars, which is a good thousand fifteen hundred miles from Cydonia. So I got to thinking, this is information confirmation that he was pushing everybody in another direction, even at NASA, and at the last minute pulled a switcheroo. That's in fact where the money went. He shot two films, Art, two pictures, and the one we see is the one that NASA would never have wanted us to see, unless there's a contingent in NASA that secretly helped him do it. And when you go see this film, that's what I mean when I say it's a it's an amazing film, not because of what's there, but because of what's in my book compared to what's there and what's not there.
 
 [01:04:36] Art Bell:  
-And your book, by the way, is doing extremely well now, and you can pick it up on `Amazon.com` at a really cheap rate, folks 30 percent off. Richard, your book is
+And your book, by the way, is doing extremely well now, and you can pick it up on `amazon.com` at a really cheap rate, folks 30 percent off. Richard, your book is
 
 [01:04:48] Richard C. Hoagland:  
 The Monuments of Mars: A City on the Edge of Forever,
@@ -1544,7 +1544,7 @@ That's my Richard. That's my Richard.
 Remember, I'm not alone. The Disney Corporation has said exactly the same thing.
 
 [02:10:25] Art Bell:  
-All right, both of you hold on. We're at the bottom of the hour. Never to be disappointed. My guests are Richard C. Hoagland, who wrote the book on Cydonia all those years ago, which you can get, by the way, at `Amazon.com`, through his website, of course, through my website, and astronomer Dr. Thomas Van Flandern. I'm Art Bell.
+All right, both of you hold on. We're at the bottom of the hour. Never to be disappointed. My guests are Richard C. Hoagland, who wrote the book on Cydonia all those years ago, which you can get, by the way, at `amazon.com`, through his website, of course, through my website, and astronomer Dr. Thomas Van Flandern. I'm Art Bell.
 
 [02:11:12] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. Coast to Coast AM with Art Bell from the Kingdom of Nye.
