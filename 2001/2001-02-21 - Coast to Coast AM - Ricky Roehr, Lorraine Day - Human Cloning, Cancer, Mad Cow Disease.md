@@ -4,7 +4,7 @@
 **Guests:** Ricky Roehr, Lorraine Day  
 **Topics:** Human Cloning, Cancer, Mad Cow Disease  
 
-[00:00:56] Ross Mitchell:  
+[00:00:56] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:01:30] Art Bell:  
@@ -810,7 +810,7 @@ But that's right. So what I did was change my diet and I started drinking huge a
 [01:02:40] Art Bell:  
 Oh, I've got a cup right here, Doctor. Hold on, we're at the bottom of the hour. We'll be right back. I have a sip of coffee.
 
-[01:03:44] Ross Mitchell:  
+[01:03:44] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:04:43] Art Bell:  
@@ -1098,7 +1098,7 @@ No, after you're grown, after you know are totally grown, that's only for repair
 [01:22:57] Art Bell:  
 All right, Doctor. Listen, hold on. We're at the top of the hour. Rest, and we'll be right back. Doctor Lorraine Day is my guest. I'm Art Bell.
 
-[01:24:04] Ross Mitchell:  
+[01:24:04] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:24:41] Art Bell:  

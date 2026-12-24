@@ -1092,7 +1092,7 @@ Physically ill, yeah. And some cases, you get cancer in the long run.
 [01:25:21] Art Bell:  
 That's pretty rough stuff. All right, hold it right there, and we'll be right back after the news. I'm going to go take a look at that website. I suggest you do the same thing. And I suppose for those of you that don't need these kind of ideas, you might not want to be listening to this part tonight.
 
-[01:26:59] Ross Mitchell:  
+[01:26:59] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:27:38] Art Bell:  

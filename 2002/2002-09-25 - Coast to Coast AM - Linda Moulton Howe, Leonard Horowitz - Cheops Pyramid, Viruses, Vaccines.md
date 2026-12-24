@@ -469,7 +469,7 @@ So what they said we needed to do was transition into this peaceful method by ha
 [01:00:08] Art Bell:  
 All right, all right, hold it right there. We're at the bottom of the hour. Is it a loving new world order, or is it enslavement directly ahead? I'm Art Bell. This is Coast to Coast AM.
 
-[01:01:42] Ross Mitchell:  
+[01:01:42] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:02:34] Art Bell:  
