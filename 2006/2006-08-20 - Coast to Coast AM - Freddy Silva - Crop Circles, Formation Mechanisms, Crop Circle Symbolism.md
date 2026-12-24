@@ -155,7 +155,7 @@ Yes.
 And so the stuff you refer to is gold and jewels and that sort of thing?
 
 [00:31:06] Caller 4 (Bob):  
-Yeah, a few coins. Not that I haven't found any jewels on coins. We're still looking for the jewels. Trust me.
+Yeah, a few coins. Not that I have any jewels on coins. We're still looking for the jewels. Trust me.
 
 [00:31:14] Art Bell:  
 I'm sure you are. Well, much like the gold that never reached me, you know, from Ed Dames, I don't know what to say, but if you feel so inclined to send some coins and/or jewels when you come across them along my way, just send them to the network, and they'll forward them on, or not.

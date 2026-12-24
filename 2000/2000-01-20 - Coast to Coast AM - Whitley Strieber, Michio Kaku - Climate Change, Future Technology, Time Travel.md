@@ -1237,7 +1237,7 @@ The internet is unstoppable, and that's why 1984, this nightmarish vision of Big
 Yeah, well, I would worry more about ultimately not so much our the fact that we cannot stop the internet, but perhaps that eventually the internet will be in charge of us, in a kind of a sense.
 
 [01:36:50] Michio Kaku:  
-No, I don't think so. Think of the highway. You know, the interstate highway system that really helped to make America leap into the into the twentieth century with the development of interstate highway system. And now we're gradually going to be putting intelligence on the United Highway System with chips in the roads and what have you. But that doesn't mean that the highway system seizes control of America. The internet has no intelligence. A cockroach has more intelligence than the internet.
+No, I don't think so. Think of the highway. You know, the interstate highway system that really helped to make America leap into the into the 20th century with the development of interstate highway system. And now we're gradually going to be putting intelligence on the United Highway System with chips in the roads and what have you. But that doesn't mean that the highway system seizes control of America. The internet has no intelligence. A cockroach has more intelligence than the internet.
 
 [01:37:16] Art Bell:  
 The present internet,
