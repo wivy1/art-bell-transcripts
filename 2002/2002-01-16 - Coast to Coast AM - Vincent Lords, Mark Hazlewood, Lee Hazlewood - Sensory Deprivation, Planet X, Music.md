@@ -1822,7 +1822,7 @@ To the chairman and to his colleagues, our admiration of the courage that they h
 [02:13:24] Dorothy McIntyre:  
 U.S. investigators say they don't think the Al Qaeda terror group was capable of making chemical, biological, or radiological weapons, officials have been testing some suspicious-looking canisters that were found at Al Qaeda sites in Afghanistan. But they say they appear to be harmless. On this, the 11th anniversary of the Gulf War, Iraqi President Saddam Hussein says his country is prepared for and would foil any U.S. military attack on Iraq as part of the war against terrorism. Dorothy McIntyre, ABC News.
 
-[02:15:57] Announcer (recording):  
+[02:15:57] Unknown Speaker 2 (recording):  
 This is Coast to Coast with Art Bell.
 
 [02:16:10] Art Bell (recording):  

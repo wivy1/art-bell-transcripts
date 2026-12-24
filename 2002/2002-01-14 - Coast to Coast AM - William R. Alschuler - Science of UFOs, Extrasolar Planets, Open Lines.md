@@ -1413,7 +1413,13 @@ Oh, you mean the cover copy?
 Well, I meant that you know the subtitle here.
 
 [01:33:51] William R. Alschuler:  
-Subtitle? Yeah. Actually, I think my editor at Byron Preiss wrote that.
+Subtitle?
+
+[01:33:52] Art Bell:  
+Yeah.
+
+[01:33:52] William R. Alschuler:  
+Actually, I think my editor at Byron Preiss wrote that.
 
 [01:33:58] Art Bell:  
 When he wrote that and sent that to you, did you object to it, or did you say, "Well, all right"?
