@@ -105,7 +105,7 @@ The mystery has nothing. But to give the people that we hope that something can 
 Could be true.
 
 [00:43:28] Zahi Hawass (recording):  
-The people needs hope. But in my opinion, for someone who I studied every piece of sand in this area, I know there is nothing in this except a desert. This is what we do. There is no one single artifact or a piece of sand has been found in the plateau to prove the existence of Atlantis. Nothing. That's true.
+The people needs hope. But in my opinion, for someone who has studied every piece of sand in this area, I know there is nothing in this except a desert. This is what we do. There is no one single artifact or a piece of sand has been found in the plateau to prove the existence of Atlantis. Nothing. That's true.
 
 [00:43:47] Art Bell (recording):  
 Of Atlantis.

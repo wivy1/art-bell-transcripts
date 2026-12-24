@@ -1560,7 +1560,7 @@ I hope you're right. I really hope that's what happens.
 Well, I mean, if not, they'll swallow the Earth at nearly the speed of light, and we won't even see it coming. So.
 
 [01:45:25] Art Bell:  
-Yeah, it'll be over. Oh, just like that. All right, on on Skype, you are on the air with Madman. Hi. I think it's somebody named Torch. You're on the air. Hello.
+Yeah, it'll be over. Oh, just like that. All right, on Skype, you are on the air with Madman. Hi. I think it's somebody named Torch. You're on the air. Hello.
 
 [01:45:37] Caller 1 (Torch):  
 Hey, how's it going, Art? Welcome back.

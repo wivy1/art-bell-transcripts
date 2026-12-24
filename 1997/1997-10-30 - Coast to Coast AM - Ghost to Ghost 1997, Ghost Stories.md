@@ -2022,7 +2022,7 @@ Former railway worker Andrei Sawoniuk is accused of murdering five Jewish civili
 [04:00:26] Jason Walker:  
 At least 30 people have been killed in the capsizing of a boat in southern China. There were 11 survivors. In Santa Ana, California, opening arguments have begun in the so-called Good Twin, Evil Twin trial. One woman accused of plotting to kill her identical twin sister. Jason Walker with news on the USA Radio Network.
 
-[04:00:48] Ross Mitchell:  
+[04:00:48] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [04:02:24] Ross Mitchell (recording):  

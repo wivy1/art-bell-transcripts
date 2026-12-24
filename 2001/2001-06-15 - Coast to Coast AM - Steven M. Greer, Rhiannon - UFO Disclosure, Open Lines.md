@@ -1033,7 +1033,7 @@ No, no, no. I'm not guy in the oldies.
 [01:45:04] Art Bell:  
 I hear you. I'm into them too. Witness the following. We'll be right back.
 
-[01:46:41] Ross Mitchell:  
+[01:46:41] Ross Mitchell (recording):  
 Take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:47:16] Art Bell:  
@@ -2197,7 +2197,7 @@ Good night.
 [02:49:08] Art Bell:  
 Be right back.
 
-[02:50:16] Ross Mitchell:  
+[02:50:16] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:50:52] Art Bell:  
