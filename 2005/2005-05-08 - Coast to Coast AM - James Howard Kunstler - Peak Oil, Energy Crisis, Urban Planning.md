@@ -102,7 +102,7 @@ Well, then it's not working because you're obviously not oblivious, nor am I.
 Well, I saw the movie What the Bleep Do We Know? and that's got me conscious to the mind over matter control.
 
 [00:25:33] Art Bell:  
-Yes. Well, as I mentioned toward the bottom of the hour, sir, what they do is they raise the price of gas fifteen or twenty cents. We're all in a horrified mood. The economy begins to tank. Then they lower it two or three cents, and we all go yay.
+Yes. Well, as I mentioned toward the bottom of the hour, sir, what they do is they raise the price of gas 15¢ or 20¢. We're all in a horrified mood. The economy begins to tank. Then they lower it 2¢ or 3¢, and we all go yay.
 
 [00:25:47] Caller 2 (Steve):  
 That's right. They're going to level it out at $2.39 a gallon. I heard. And-
@@ -660,7 +660,7 @@ Very good for the economy.
 Well, for the economy, such as the economy was, and of course, the economy is the big question mark when you're talking about oil and oil depletion.
 
 [01:00:29] Art Bell:  
-Well, I was just on my way back from California about a week ago. Stopped in Baker, California, and the price of premium there was $3.19. I took a picture. I just put it up on the website, folks, if you want to see it. And just about $3 for even just regular gas. So though that's slightly unusual, you know we're paying a lot of money now for energy, whether it's gas or propane or whatever kind of energy you use. It's beginning to cost a lot of money, and I've noticed they raise it fifteen, twenty cents, go back two or three cents, and we all go yay, we're happy. But it's going up and up and up in stages.
+Well, I was just on my way back from California about a week ago. Stopped in Baker, California, and the price of premium there was $3.19. I took a picture. I just put it up on the website, folks, if you want to see it. And just about $3 for even just regular gas. So though that's slightly unusual, you know we're paying a lot of money now for energy, whether it's gas or propane or whatever kind of energy you use. It's beginning to cost a lot of money, and I've noticed they raise it 15¢, 20¢, go back 2¢ or 3¢, and we all go yay, we're happy. But it's going up and up and up in stages.
 
 [01:01:08] James Howard Kunstler:  
 This is what I call a ratcheting effect.

@@ -981,7 +981,7 @@ Well, it's different in a way. It's not
 As personal.
 
 [00:58:56] Willie Nelson:  
-It's not as personal and as being close up with, you know, two or three hundred people in a club.
+It's not as personal and as being close up with, you know, 200 or 300 people in a club.
 
 [00:59:02] Art Bell:  
 Yeah.

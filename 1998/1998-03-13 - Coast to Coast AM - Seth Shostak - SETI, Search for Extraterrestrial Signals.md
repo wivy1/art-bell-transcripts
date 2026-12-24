@@ -1172,10 +1172,10 @@ I am. Actually.
 Oh, you are a ham. All right, so am I. And I can remember when I was about twelve years old and got my novice license, the first one you get, and I had my first CW read code contact here, folks, and it was magic. It was magic that almost can't be described. Hearing from somebody two or three states away, it was incredible, and I still. Still feel a good portion of that magic, either when I'm operating ham radio or when I'm even on the air here, because your voice is winging its way all the way around the world, courtesy of all kinds of mediums, and it's magic, and there's some sort of adrenaline thrill to it, and I think there always will be for me, and I guess it's the same for you.
 
 [01:30:25] Seth Shostak:  
-Yeah, I think that's true. In fact, I was observing. We were on the telescope while I was on the telescope. What was it? Day before yesterday, or maybe it was yesterday morning. I'm a little bit confused at what morning we are. We're on here, but and it's you know the signal didn't come in. I was telling the engineers I was hoping was going to come in on my shift. It did not, but it's still interesting to do. It's there's still that appeal that this might be the big one. All right,
+Yeah, I think that's true. In fact, I was observing. We were on the telescope while I was on the telescope. What was it? Day before yesterday, or maybe it was yesterday morning. I'm a little bit confused at what morning we are. We're on here, but and it's you know the signal didn't come in. I was telling the engineers I was hoping was going to come in on my shift. It did not, but it's still interesting to do. It's there's still that appeal that this might be the big one.
 
 [01:30:52] Art Bell:  
-We're going to go to the phones now. I've hogged you long enough. I've got to ask you to stay good and close to that phone and yell at us because for some reason we don't have the best of connections.
+All right, we're going to go to the phones now. I've hogged you long enough. I've got to ask you to stay good and close to that phone and yell at us because for some reason we don't have the best of connections.
 
 [01:31:01] Seth Shostak:  
 Okay.
