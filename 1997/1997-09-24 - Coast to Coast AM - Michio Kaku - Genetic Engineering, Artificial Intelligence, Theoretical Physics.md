@@ -1922,10 +1922,10 @@ It's calmed down completely.
 That's good to hear. Well, anyway, do you have a question?
 
 [02:51:37] Caller 9:  
-Yes, for Mr. Okaku, for Dr. Okaku. I know that in the center of our galaxy there is a black hole. From Scientific American, I read it. That is true. How is the truth? Thank you very much. All right.
+Yes, for Mr. Okaku, for Dr. Okaku. I know that in the center of our galaxy there is a black hole. From Scientific American, I read it. That is true. How is the truth? Thank you very much.
 
 [02:51:54] Art Bell:  
-He's saying, is it true? First, there is a black hole in the center of our galaxy.
+All right. He's saying, is it true? First, there is a black hole in the center of our galaxy.
 
 [02:51:58] Michio Kaku:  
 There is great evidence that there is. The Hubble Space Telescope has now peered into the center of our galaxy, and we find gases swirling in a circle. Now, by calculating the velocity of the gas, we can calculate how much mass there is at the center, and it does obey the equation for a black hole. The equation for a black hole says the escape velocity is the speed of light. Therefore, we have indirect evidence that even in our own backyard, just 30,000 light years away, or so, at the center of our galaxy, there is in fact a black hole. So there is good evidence. It's not a hundred percent yet. People are not crowing about it yet that they bagged a black hole in the Milky Way galaxy. But the Hubble Space Telescope gives us a lot of independent checks now that there is in fact a black hole right in our own backyard. You don't have to go fifty million light years to M87 or NGC 4268. Right in our own backyard, we seem to have one of these things.
