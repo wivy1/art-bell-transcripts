@@ -1447,7 +1447,7 @@ Some people said, "Well, I don't know what he's talking about. I just came here 
 [01:36:12] Art Bell:  
 Almost there. All right. On that note, stay right there, Ed, and we'll be right back. Major Ed Dames, PSI TECH's Major Ed Dames is my guest. He was a remote viewer for our government and now in the private sector. He's in the Hawaiian Islands, on the Hawaiian Islands actually. Maybe one day in them if things don't work out. We'll be right back.
 
-[01:37:46] Ross Mitchell:  
+[01:37:46] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:38:21] Art Bell:  
@@ -1984,7 +1984,7 @@ When we get back, I'd like to talk about this pathogen that I mentioned. This cr
 [02:17:04] Art Bell:  
 A lot of people want to hear about that, and I've read a couple of stories that would seem to confirm what you've said about that as well. So hold it right there. My guest is Ed Dames. And if you've got the guts, we'll be right back.
 
-[02:18:44] Ross Mitchell:  
+[02:18:44] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:19:25] Art Bell:  

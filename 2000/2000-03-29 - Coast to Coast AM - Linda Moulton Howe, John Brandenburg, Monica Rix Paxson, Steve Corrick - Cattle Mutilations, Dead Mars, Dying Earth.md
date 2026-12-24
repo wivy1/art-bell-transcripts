@@ -985,7 +985,7 @@ If you're going to build a big face, you have to have it facing straight up beca
 [01:21:01] Art Bell:  
 Okay, you two, hold on. Absolutely fascinating stuff. Gee, would anybody lie to us in America? No. Our government? By the way, did you know that NASA had a congressional mandate to privatize space? Years ago, actually. But have they done that? No, no, no, no, no, no. We'll be right back. Dead Mars, but why is Earth dying?
 
-[01:22:37] Ross Mitchell:  
+[01:22:37] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:23:13] Art Bell:  
@@ -1657,7 +1657,7 @@ Absolutely.
 [02:01:01] Art Bell:  
 Pretty soon. Absolutely. All right, you two, hold on, stay right there. Coming up toward the top of the hour, my guests are the authors of Dead Mars, Dying Earth, Dr. John Brandenburg and Monica Rix Paxson. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[02:02:28] Ross Mitchell:  
+[02:02:28] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:03:05] Art Bell:  
@@ -2425,7 +2425,7 @@ Sure, no problem.
 [02:56:56] Art Bell:  
 I've got a break coming up, so stay where you are because I really do want to talk about this a bit. Whether it's John Searl or anybody else, all I want is a little toy, just a little toy over unity.
 
-[02:58:19] Ross Mitchell:  
+[02:58:19] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:58:57] Art Bell:  

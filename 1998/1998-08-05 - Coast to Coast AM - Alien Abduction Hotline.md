@@ -2097,7 +2097,7 @@ Temperatures have also been above the century mark. The blaze is just one of a n
 [02:46:03] Unknown Speaker 4 (recording):  
 Entertaining, stimulating, provocative. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
-[02:46:19] Ross Mitchell:  
+[02:46:19] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [02:46:35] Art Bell:  

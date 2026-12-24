@@ -106,7 +106,7 @@ Let me put it this way: let's let's not talk about the target reference number. 
 [00:18:01] Art Bell:  
 All right, hold it right there, Ed. We'll be right back to you. Bottom of the hour already. Ed Dames is my guest. It's going to be an interesting night.
 
-[00:18:38] Ross Mitchell:  
+[00:18:38] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:19:02] Art Bell:  
@@ -352,7 +352,7 @@ Well, we can get we can show a hand receipt and sign you know the scientifically
 [00:40:33] Art Bell:  
 All right, hold hold tight, Ed. We're at the top of the hour. We'll be right back. Ed Dames, Major Ed Dames is my guest. Stay right there.
 
-[00:41:15] Ross Mitchell:  
+[00:41:15] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:41:38] Art Bell:  
@@ -852,7 +852,7 @@ I think, Art, my my best guess at this juncture is, especially beginning about a
 [01:21:23] Art Bell:  
 All right, Ed, hold it right there. Major Ed Dames is my guest. This is the CBC network.
 
-[01:22:01] Ross Mitchell:  
+[01:22:01] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:22:23] Art Bell:  
@@ -1020,7 +1020,7 @@ But when you run against the student, when you run up against, now we screen our
 [01:40:57] Art Bell:  
 All right, Ed. Hold it right there. We'll be back from the high desert. This is the American CBC network.
 
-[01:41:14] Ross Mitchell:  
+[01:41:14] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:42:05] Art Bell:  
@@ -1329,7 +1329,7 @@ Everything that what that is in terms of for a professional remote viewer is eve
 [02:02:07] Art Bell:  
 Yeah, right. That wheel, I think it's mentioned. All right, Ed, hold on. We'll be back. We'll lay heavily into the phones next hour. I think you've got most of it by now, and it's not all good news by any means. I'm Art Bell. This is the American CBC Radio Network. Don't move.
 
-[02:02:59] Ross Mitchell:  
+[02:02:59] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:03:29] Art Bell:  
@@ -1641,7 +1641,7 @@ This technique is very accurate.
 [02:21:39] Art Bell:  
 All right, hold on, Ed. We'll be right back.
 
-[02:22:12] Ross Mitchell:  
+[02:22:12] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:22:36] Art Bell:  
@@ -2361,7 +2361,7 @@ I think so. Was for me. In retrospect.
 [03:01:21] Art Bell:  
 Ed, stay right where you are. We'll be right back with another half hour. This is CBC. I'm Art Bell.
 
-[03:02:38] Ross Mitchell:  
+[03:02:38] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:03:02] Art Bell:  
