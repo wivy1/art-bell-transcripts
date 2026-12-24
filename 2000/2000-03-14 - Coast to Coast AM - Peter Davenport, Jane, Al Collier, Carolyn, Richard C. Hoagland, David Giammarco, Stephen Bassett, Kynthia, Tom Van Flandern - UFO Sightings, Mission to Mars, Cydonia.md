@@ -1361,7 +1361,7 @@ Well, the movies are actually on Richard's site.
 All right, and your site again?
 
 [01:51:06] Kynthia:  
-`Kynthia.net`.
+`kynthia.net`.
 
 [01:51:07] Art Bell:  
 How do you spell that?

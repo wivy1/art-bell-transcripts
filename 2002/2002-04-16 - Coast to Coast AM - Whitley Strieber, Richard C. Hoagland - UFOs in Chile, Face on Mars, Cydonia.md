@@ -95,7 +95,7 @@ No. So this is the kind of thing that Paz will report from time to time. Quote: 
 Oh my God!
 
 [00:10:18] Whitley Strieber:  
-Now this was recent. We have, incidentally, as it's the lead story on `UnknownCountry.com` right now. It was the lead story a couple of days ago. We put it back up for your listeners tonight.
+Now this was recent. We have, incidentally, as it's the lead story on `unknowncountry.com` right now. It was the lead story a couple of days ago. We put it back up for your listeners tonight.
 
 [00:10:31] Art Bell:  
 Okay.
@@ -389,7 +389,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 It is exactly that. Good morning, everybody. At the top of the hour, Richard C. Hoagland, new pictures of Cydonia, in very important new pictures of Cydonia. I intentionally have not looked. I want to see them same time you do tonight as we engage Richard C. Hoagland at the top of the hour right now with an incredible story. We've got Whitley Strieber, and boy, I've got a couple more questions. Remarkable things going on, for example in Ecuador and you know if that kind of thing really was going on, I too would get on an airplane, no doubt about it.
 
 [00:32:16] Art Bell:  
-My webmaster Keith Rowland is on the road right now, so he didn't get a link up to Whitley's website. But if you want to see the translated story he's talking about, go to his website. It's `unknowncountry.com`. `Unknowncountry.com`, right, Whit?
+My webmaster Keith Rowland is on the road right now, so he didn't get a link up to Whitley's website. But if you want to see the translated story he's talking about, go to his website. It's `unknowncountry.com`. `unknowncountry.com`, right, Whit?
 
 [00:32:34] Whitley Strieber:  
 Yep, that's right, Art.
