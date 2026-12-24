@@ -783,7 +783,7 @@ I do, I do, but for various reasons, you know, I think the threat of us having t
 Have any of them yet constructed any tall, pale Jasons?
 
 [01:58:02] Jason Martell:  
-Now, I need to look in the bird cage a little closer. But no, not that I'm aware of. But what's interesting, Art, is that this connection that I have with my animals. Imagine how they must look at me in awe and reverence. They love me.
+No, I need to look in the bird cage a little closer. But no, not that I'm aware of. But what's interesting, Art, is that this connection that I have with my animals. Imagine how they must look at me in awe and reverence. They love me.
 
 [01:58:14] Art Bell:  
 Oh yes.
