@@ -2077,10 +2077,10 @@ Hey, Art, it's Phil in New Hampshire.
 Hi Phil.
 
 [02:43:01] Caller 15 (Phil):  
-Happy Thanksgiving. And
+Happy Thanksgiving.
 
 [02:43:02] Art Bell:  
-The same to you.
+And the same to you.
 
 [02:43:03] Caller 15 (Phil):  
 And that's about it for tonight.

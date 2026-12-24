@@ -2388,7 +2388,7 @@ Oh my goodness.
 [02:22:26] Caller 26:  
 I'm going to put on shorts and a tank top. Two questions for you if I could.
 
-[02:22:32] Unknown Speaker 5:  
+[02:22:32] Unknown Speaker 4:  
 Sure.
 
 [02:22:33] Caller 26:  
@@ -2511,7 +2511,7 @@ Hi, Charlie.
 [02:26:29] Caller 28 (Charlie the Terrible):  
 Yeah, well, your son's a moron. But here's the thing: I don't. Here's the thing: I don't understand. What kind of an egomaniac, knuckle-dragger would bring his mother on a radio talk show? I mean, but anyway, let me ask. Let me ask you a question here.
 
-[02:26:48] Unknown Speaker 6:  
+[02:26:48] Unknown Speaker 5:  
 Sure.
 
 [02:26:49] Caller 28 (Charlie the Terrible):  
@@ -2535,7 +2535,7 @@ Right. This is actually a reunion of what?
 [02:27:30] Jane Bell:  
 About ten or twelve years, something like that.
 
-[02:27:32] Unknown Speaker 7:  
+[02:27:32] Unknown Speaker 6:  
 Right.
 
 [02:27:32] Jane Bell:  
@@ -2808,7 +2808,7 @@ She's a wonderful cook. I mean, really.
 [02:35:58] Caller 35 (Ken):  
 I know it's a it's a question that's pretty far out, but it's one of those things where you know how it is though. Mother's always important, no matter what, right? Oh,
 
-[02:36:10] Unknown Speaker 8:  
+[02:36:10] Unknown Speaker 7:  
 Well,
 
 [02:36:11] Caller 35 (Ken):  
@@ -2825,7 +2825,7 @@ Oh well, you sure said it, and you can take that one to the bank. All right, tha
 
 Okay, I'm Art Bell, and I'm with my mom. That's the first time I've ever done this, and just as we go back to her, this is the Bigfoot sound, mom, that I wanted you to hear.
 
-[02:36:40] Unknown Speaker 9:  
+[02:36:40] Unknown Speaker 8:  
 Listen.
 
 [02:36:51] Art Bell:  
@@ -3354,7 +3354,7 @@ Yeah, I kind of notice that.
 [02:50:22] Art Bell:  
 Yeah, it it really is true. Actually, they are they are seasoning. Sometimes they're like some of the red peppers that I grew out here. You bite. Thank you very much for the call.
 
-[02:50:37] Unknown Speaker 10:  
+[02:50:37] Unknown Speaker 9:  
 Yeah.
 
 [02:50:38] Art Bell:  
