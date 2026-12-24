@@ -314,7 +314,7 @@ That's about it. And while he was breathing heavy and saying no, Zippy, off to t
 [00:32:50] Ross Mitchell (recording):  
 To reach Midnight in the Desert via Skype worldwide, if on a computer, please be sure to use a headphone mic and call MITD51. That's MITD51.
 
-[00:33:00] Art Bell:  
+[00:33:03] Art Bell:  
 All right, everybody. Travis Walton is here. A very rare interview, and I'm trying to cover as many details as I can and see where the movie separates from the truth and what the truth really is. This is a real story, as I mentioned before the break. Everybody involved took multiple lie detector tests, and so this, you know, it's a real thing. Listen on, I guess, at your own peril if this kind of thing scares you, and it scares me.
 
 [00:33:37] Travis Walton:  

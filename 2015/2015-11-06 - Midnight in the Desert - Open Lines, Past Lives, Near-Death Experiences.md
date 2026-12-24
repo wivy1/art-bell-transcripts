@@ -227,7 +227,7 @@ And I wanted to say hi to my buddies out there at the Midnight Fans Forum. I'm s
 [00:20:11] Art Bell:  
 Yeah, guys, that's him.
 
-[00:20:12] Caller 3 (Eric):  
+[00:20:14] Caller 3 (Eric):  
 Anyway, I'm glad you're back. Oh my God, can't say. Of course, that's probably the only time you've heard that. I don't know if this counts really as a past life, but I had a dream once, and it was one. If you have one of those dreams where you smell the smells, you feel the textures, it's almost like you've stepped into, like on a stage. It was like so realistic. I felt like I was actually there. It wasn't so much a dream state, but like I was.
 
 [00:20:47] Art Bell:  
