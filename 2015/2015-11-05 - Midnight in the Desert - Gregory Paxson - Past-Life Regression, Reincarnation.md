@@ -678,7 +678,7 @@ Okay.
 You know, if a lot of people who are sort of media oriented in past lives and that sort of thing, inevitably, you know, somebody comes back and says, "Well, you were, oh, I don't know, Henry VIII, or you were somebody inevitably famous." Well, the real truth would be, and you've done, you know, so many tens of thousands of these that more times than not, you must come back as a rather average individual, not a king or not a great conqueror or somebody famous. Right?
 
 [00:48:39] Gregory Paxson:  
-Right. You're absolutely right. Most past life progressions are stories of ordinary people doing ordinary things, and there might be some specific event that is hooked to their current problem that occurred during that ordinary life, and that's what we're after.
+Right. You're absolutely right. Most past life regressions are stories of ordinary people doing ordinary things, and there might be some specific event that is hooked to their current problem that occurred during that ordinary life, and that's what we're after.
 
 [00:48:57] Art Bell:  
 All right, good. If you'd said otherwise, we'd probably terminated the interview now.

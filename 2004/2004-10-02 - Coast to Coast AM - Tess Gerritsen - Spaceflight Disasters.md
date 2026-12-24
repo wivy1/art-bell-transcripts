@@ -2503,4 +2503,4 @@ Good night, Doctor.
 Good night.
 
 [02:52:24] Art Bell:  
-That's Doctor Tess Gerritsen, folks. Gravity is the book. I'm telling you, this one you'll never be able to put it down. It's called Gravity. `Amazon.com` or wherever you can find it. From the high desert, I'm Art Bell. You all have a wonderful night, and I will see you later on this evening. Actually, till then, ciao.
+That's Doctor Tess Gerritsen, folks. Gravity is the book. I'm telling you, this one you'll never be able to put it down. It's called Gravity. `amazon.com` or wherever you can find it. From the high desert, I'm Art Bell. You all have a wonderful night, and I will see you later on this evening. Actually, till then, ciao.

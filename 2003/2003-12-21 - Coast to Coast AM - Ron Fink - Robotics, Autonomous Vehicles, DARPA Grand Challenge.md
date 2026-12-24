@@ -3477,7 +3477,7 @@ Yes.
 Rapid Robots.
 
 [02:47:46] Ron Fink:  
-And the other one is `IRRF.org`.
+And the other one is `irrf.org`.
 
 [02:47:50] Art Bell:  
 Well, you know, you're the kind of guy who's going to be fun to have back on again because I guess this field is really moving fast, right? In more ways than one, and this race that's coming up is going to be at. In other words, it's going to be for these robot vehicles to get from point A to point B, a long distance through oh, just open land.
