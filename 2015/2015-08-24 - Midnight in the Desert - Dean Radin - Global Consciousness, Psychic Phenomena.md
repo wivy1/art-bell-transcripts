@@ -1331,7 +1331,7 @@ Well, I had my own event. One really cool precognitive, or not so cool at the ti
 [01:48:04] Art Bell:  
 I think I want to have Bob Crane on live, have him do his buffering imitation live. Wouldn't that be cool?
 
-[01:48:11] Announcer (recording):  
+[01:48:11] Unknown Speaker 1 (recording):  
 Remember, when calling Midnight in the Desert, let the phone ring until-
 
 [01:48:15] Art Bell:  
@@ -1501,7 +1501,7 @@ Dark Matter News. I'm Leo Ashcraft. Two scientists say they've discovered Atlant
 
 You never know what you're going to get when you open up a container of butter. Jan Castellano of Wildwood, Missouri, told TV station KSDK that she saw the image of Trump in her fresh tub of Earth Origins organic spread, and there is definitely a face there. It looks a little bit like SpongeBob, but possibly Trump. Take a look at the photos yourself at `DarkMatterNews.com`, and let us know if you see Trump in this tub of butter.
 
-[02:01:27] Unknown Speaker 1 (recording):  
+[02:01:27] Unknown Speaker 2 (recording):  
 Eins, zwo, drei, vier, fünf.
 
 [02:01:31] Leo Ashcraft:  

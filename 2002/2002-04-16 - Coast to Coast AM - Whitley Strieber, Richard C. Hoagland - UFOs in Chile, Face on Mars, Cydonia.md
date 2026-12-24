@@ -2789,10 +2789,10 @@ Well, if you look at Cydonia, you have these damn tetrahedrons all over the plac
 Yes,
 
 [03:10:55] Richard C. Hoagland:  
-Which I mean, there's no doubt that's a tetrahedron,
+Which I mean, there's no doubt that's a tetrahedron, right?
 
 [03:10:57] Art Bell:  
-Right? No doubt,
+No doubt,
 
 [03:10:58] Richard C. Hoagland:  
 No doubt. Yep. Okay.
