@@ -32,7 +32,7 @@ Well, I'm happy to do it. I think the even bigger problem is that nobody or very
 Oh, we'll get to that. Don't worry.
 
 [00:12:03] Edward Yourdon:  
-Yeah, the 101 explanation is fairly simple. Going back almost fifty years at this point, certainly forty years, when computers were a lot more expensive and bigger and slower than they are now, by roughly a factor of a million to one, we deliberately pulled every trick we could think of to squeeze computer programs into the least amount of storage space.
+Yeah, the 101 explanation is fairly simple. Going back almost 50 years at this point, certainly 40 years, when computers were a lot more expensive and bigger and slower than they are now, by roughly a factor of a million to one, we deliberately pulled every trick we could think of to squeeze computer programs into the least amount of storage space.
 
 [00:12:27] Art Bell:  
 This really goes back to even the punch cards, right?

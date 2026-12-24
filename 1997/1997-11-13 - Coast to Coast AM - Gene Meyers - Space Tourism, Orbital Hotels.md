@@ -1523,7 +1523,7 @@ All right, the thrusters would be the main component of any sort of evasive acti
 Hey Gene, here's an issue that people would be concerned about. We are told constantly, even though we hear about a lot of air crashes and we've had a very bad time lately, that flying remains much, much safer than driving. Right. Now, people would ask: Suppose I take a shuttle flight to the station, spend a month up there, and come back. What are my chances?
 
 [02:38:50] Gene Meyers:  
-Well, there's been you know millions of airline flights over the last fifty years or so since commercial airlines got started probably seventy five years by now.
+Well, there's been you know millions of airline flights over the last 50 years or so since commercial airlines got started probably 75 years by now.
 
 [02:38:58] Art Bell:  
 Right.

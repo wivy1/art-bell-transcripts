@@ -466,7 +466,7 @@ Well, you know, there are some understanding women out there. God bless
 Them. Yeah, indeed, God bless them. Listen, country music in general. What's happening is is country music becoming more popular? is it waning? What What do you sense is happening? Not just with you, I mean the the whole industry.
 
 [00:34:36] Willie Nelson:  
-Oh, it's growing. It's there. I have never yet met anybody who became a country music fan and then left it. So anybody who was one fifty years ago is still one today. He may not be able to turn on the radio and hear his kind of country music, but he's still a fan. And then there's the new fans who have picked up their heroes along the way. You know, from Alan Jackson, Garth Brooks, all these guys. There's millions and millions of new fans out there. So I see the country music is healthy as ever been, or healthier.
+Oh, it's growing. It's there. I have never yet met anybody who became a country music fan and then left it. So anybody who was one 50 years ago is still one today. He may not be able to turn on the radio and hear his kind of country music, but he's still a fan. And then there's the new fans who have picked up their heroes along the way. You know, from Alan Jackson, Garth Brooks, all these guys. There's millions and millions of new fans out there. So I see the country music is healthy as ever been, or healthier.
 
 [00:35:11] Art Bell:  
 So that means there's a lot of new blood coming in. In other words, there's there's another Willie Nelson out out there somewhere.
@@ -601,7 +601,7 @@ I paid them, yeah.
 Yeah. So there's your answer, wherever you are out there. Now, ask Willie what is the brand and model of guitar he plays, and when and how did he get the extra hole in the top, and can he give a recommendation for someone who wants to graduate from a cheap guitar to a good one?
 
 [00:45:15] Willie Nelson:  
-That guitar is a Martin classical guitar, and I've had it for about thirty-five years. And those guitars normally you're supposed to use a pick guard on those classical guitars, but this one-if you're going to use a pick, use a pick guard. But I didn't have a pick guard, so my my fingers just playing and playing. I guess " Whiskey River" too many times or wore a hole in that guitar, and it's just gotten bigger and bigger every year. I've had to go in there and reinforce it on the inside a couple of times, and but I don't think it affects the tone.
+That guitar is a Martin classical guitar, and I've had it for about 35 years. And those guitars normally you're supposed to use a pick guard on those classical guitars, but this one-if you're going to use a pick, use a pick guard. But I didn't have a pick guard, so my my fingers just playing and playing. I guess " Whiskey River" too many times or wore a hole in that guitar, and it's just gotten bigger and bigger every year. I've had to go in there and reinforce it on the inside a couple of times, and but I don't think it affects the tone.
 
 [00:45:56] Art Bell:  
 No, is it is it one of those things that I mean, like if all of a sudden you didn't have it, would that be real bad?

@@ -848,7 +848,7 @@ I'm surprised you didn't have a heart attack.
 Oh, that was the best, boy. I'm telling you, we had we were having fun. We were kicking a lot of butt around those days. We you know it was just wonderful.
 
 [00:50:16] Art Bell:  
-Well, okay, you know I've got. I'm going to have to try here now. You know, your shows and you. I mean, you're an icon. You're a television icon. And as with a lot of icons, it's kind of like you were forgotten for some years. In fact, I think the book you wrote went out of publication, sort of slid quietly out of publication, right? Twenty years ago. And now here, the book's back, and now it's going to be a movie. And so it's boom! All of a sudden, it's coming back, and people think a lot of things of you, Chuck. You know, good, bad, and ugly. But the one thing they would not have thought of connecting with you in any way whatsoever would be employment by the Central Intelligence Agency. Somebody said that to me, and I went, "What?" Yeah, I'll do the interview. I went, "What?" Chuck Barris, CIA, give me a break.
+Well, okay, you know I've got. I'm going to have to try here now. You know, your shows and you. I mean, you're an icon. You're a television icon. And as with a lot of icons, it's kind of like you were forgotten for some years. In fact, I think the book you wrote went out of publication, sort of slid quietly out of publication, right? 20 years ago. And now here, the book's back, and now it's going to be a movie. And so it's boom! All of a sudden, it's coming back, and people think a lot of things of you, Chuck. You know, good, bad, and ugly. But the one thing they would not have thought of connecting with you in any way whatsoever would be employment by the Central Intelligence Agency. Somebody said that to me, and I went, "What?" Yeah, I'll do the interview. I went, "What?" Chuck Barris, CIA, give me a break.
 
 [00:51:14] Chuck Barris:  
 Well, you know, I wrote "Confessions of a Dangerous Mind" at a bad time, and my all the shows were off the air, and I was holed up in a hotel here in New York, and I was really living in California. I just left town. I holed up here, and I wrote "Confessions of a Dangerous Mind," which tells the story. You know, the premise is this guy, you know, he's getting crucified for doing television shows, trying to entertain people, and meanwhile, he's getting medals and presidential citations for killing enemies of the United States of America. That's the premise of Confessions, which I wrote.
@@ -1169,13 +1169,13 @@ So you know, I'm a worrier.
 So when you wrote this book, did you worry?
 
 [01:12:01] Chuck Barris:  
-Well, you know, when I wrote the book, Confessions, which I think is, I kind of really think it's kind of good. I mean, I read it recently. I wrote it twenty years ago. I read it recently, and Jesus, I was amazed at how oh how funny it was. I mean, and entertaining. But when I wrote it, I was in some other place, and I you know, in writing the sequel, I try to get that back. But that was a different place, and at a time in my life when I felt like writing this damn book. And now I'm not there anymore, and it's a it's different.
+Well, you know, when I wrote the book, Confessions, which I think is, I kind of really think it's kind of good. I mean, I read it recently. I wrote it 20 years ago. I read it recently, and Jesus, I was amazed at how oh how funny it was. I mean, and entertaining. But when I wrote it, I was in some other place, and I you know, in writing the sequel, I try to get that back. But that was a different place, and at a time in my life when I felt like writing this damn book. And now I'm not there anymore, and it's a it's different.
 
 [01:12:47] Art Bell:  
 Were you surprised that at the time? I mean, are you surprised now? It'd be a better question that at the time it didn't do as much as it's doing now. I mean, here it is roaring back to be a movie and all the rest of it. This is wild. How do why do you think that's occurring?
 
 [01:13:01] Chuck Barris:  
-There was a review in Publishers Weekly that said twenty years later it's a classic. But it also said in that same review that it wasn't the right time and that I was enmeshed in all. Well, I'll tell you this, Art. One of the reviews back then, twenty years ago, was what can you expect talking about the book? What can you expect from the guy who gave us the Dating Game and the Newlywed Game?
+There was a review in Publishers Weekly that said twenty years later it's a classic. But it also said in that same review that it wasn't the right time and that I was enmeshed in all. Well, I'll tell you this, Art. One of the reviews back then, 20 years ago, was what can you expect talking about the book? What can you expect from the guy who gave us the Dating Game and the Newlywed Game?
 
 [01:13:25] Art Bell:  
 Yeah.

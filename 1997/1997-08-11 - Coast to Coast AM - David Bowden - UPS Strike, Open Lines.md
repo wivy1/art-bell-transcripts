@@ -1313,7 +1313,7 @@ You really need to you know have hands on training, and the company right now is
 So more of this could happen.
 
 [01:24:54] David Bowden:  
-Well, a lot more of it could happen, especially at the point that the company decides to start bringing in subcontractors, because UPS has, you know, I have some qualms with their safety record in some areas, but their driver training programs, at least when I was there, I worked for the company twenty years, was excellent. They had an excellent driver training program and emphasized safety, and used to give quarterly rides where they would ride with the employee every three or four months, and grade them, so they emphasize safety above all else, and we have actually the best safety record on the road as a group.
+Well, a lot more of it could happen, especially at the point that the company decides to start bringing in subcontractors, because UPS has, you know, I have some qualms with their safety record in some areas, but their driver training programs, at least when I was there, I worked for the company 20 years, was excellent. They had an excellent driver training program and emphasized safety, and used to give quarterly rides where they would ride with the employee every three or four months, and grade them, so they emphasize safety above all else, and we have actually the best safety record on the road as a group.
 
 [01:25:41] Art Bell:  
 All right, what do you say about the company's latest offer? There are a lot of drivers and feeder drivers and people that have called the show this night already, saying, "Look, we want to vote."

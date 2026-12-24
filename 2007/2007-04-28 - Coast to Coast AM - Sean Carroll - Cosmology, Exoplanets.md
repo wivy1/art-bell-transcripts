@@ -555,7 +555,7 @@ Well, it's the you know this is the same to cosmologists as it is to every other
 And I really did not think in my lifetime that we would make this discovery. Did you think we were that close?
 
 [00:52:07] Sean Carroll:  
-Well, I knew it always surprised me how quickly we go. I thought, you know, the first planet that was detected outside our solar system was when I had already gotten my PhD, which in my personal universe doesn't seem like that long ago. It was less than fifteen years ago.
+Well, I knew it always surprised me how quickly we go. I thought, you know, the first planet that was detected outside our solar system was when I had already gotten my PhD, which in my personal universe doesn't seem like that long ago. It was less than 15 years ago.
 
 [00:52:23] Art Bell:  
 Sure.
