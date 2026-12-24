@@ -1808,7 +1808,7 @@ All right, all right. You know, that's a wonderful question, Robert. Right. If t
 If there is such a thing as Planet X, yes, I think it could because. And you mentioned the magnetics, because magnetic reversals do occur to the same-
 
 [02:28:01] Art Bell:  
-Yeah, there are magnetic reversals.they're-they're talking about the same sort of timelines. Is that correct?
+Yeah, there are magnetic reversals. They're-they're talking about the same sort of timelines. Is that correct?
 
 [02:28:07] Robert Felix:  
 Yes, we had the now magnetic reversal or excursion where the magnetic north pole wanders south and then popped back up again.
