@@ -3219,10 +3219,10 @@ Let me finish the mailing thing just so that it's done. Yeah. All right. Let me 
 No, it is. I've got to agree. I mean, I really do agree. It's just that you got to be sure you follow through with your fidget orders if you get a lot of them.
 
 [02:51:21] Mr. Fidget:  
-I have business partners. There's people standing right here that would go to work with me making fidgets right
+I have business partners. There's people standing right here that would go to work with me making fidgets right now.
 
 [02:51:27] Art Bell:  
-Now. You mean like people that you just met?
+You mean like people that you just met?
 
 [02:51:29] Mr. Fidget:  
 No, I've actually been engaged in having a logistical manager and dealing with my fidget operation for six months now, and you know our relationship has gone through you know tides and turns, and ever since that assault thing happened a couple months ago, it's changed my mental psyche. You know, I went from being a artist who's been pushing up the hill to you know being thrown down and embarrassed and humiliated in front of a crowd of people, and that had a detrimental effect. And oh,

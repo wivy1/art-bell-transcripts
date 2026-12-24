@@ -35,7 +35,7 @@ September.
 Right.
 
 [00:05:58] Art Bell:  
-All right. Let's trace the the beginnings of how you got into the middle of all of this, anyway. First of all, let me just blankly ask you, straight out, is it true or not that our pet food is made up, at least to some degree, of our pets?
+All right. Let's trace the beginnings of how you got into the middle of all of this, anyway. First of all, let me just blankly ask you, straight out, is it true or not that our pet food is made up, at least to some degree, of our pets?
 
 [00:06:21] Ann N. Martin:  
 Yes.
@@ -997,7 +997,7 @@ No, that wasn't the renderers. We we were just trying to discourage that process
 All right. I I appreciate the call, and Ann. Hold on for a moment. We'll do another half hour of calls. Did any of you know this was going on? Apparently, those like this gentleman who have worked in such plants, no. I sure didn't. I won't sleep as well. I wonder what we can do about it. And again, I ask, if anybody out there in the press with the proper body parts would contact Ann Martin. It sounds to me like you'd have quite a story.
 
 [01:02:45] Art Bell:  
-Wonderful world, is it a wonderful world? Good morning, everybody. I'm Art Bell. My guest is Ann Martin, and she's in in Canada, actually, and she's talking to you about something that is not going on just in Canada. It's going on here. It's actually going on worldwide. We're feeding our pets to our pets. Think about it for a minute. It's cannibalism.
+Wonderful world, is it a wonderful world? Good morning, everybody. I'm Art Bell. My guest is Ann Martin, and she's in Canada, actually, and she's talking to you about something that is not going on just in Canada. It's going on here. It's actually going on worldwide. We're feeding our pets to our pets. Think about it for a minute. It's cannibalism.
 
 [01:03:31] Art Bell:  
 I'll bet you, I'll bet you, babe, even babies know that it's wrong. All right, back to this. Now, I've got an article in front of me from the Earth Island Journal by Dr. Wendell Belfield, I believe it is B E L F I E L D, and he begins the article. It's a long article, but he begins it by saying the most frequently asked question in my practice is, "Which commercial pet food do you recommend?" My standard answer is none. When the label reads meat and bone meal, that includes dogs and cats. So there's something to back you up.
