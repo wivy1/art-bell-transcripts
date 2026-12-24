@@ -1135,7 +1135,7 @@ No, no, no, no. My point is, man is the one that laid down the asphalt.
 Well, this is true, but the point is, is NOAA has regulations saying that there has to be 100 yards difference between any artificial heat source, such as an air conditioner blower or asphalt or tar from a roof, etc. That's creating an artificial bubble of heat.
 
 [02:25:34] Art Bell:  
-Right. Well, my point is that's getting more difficult to achieve all the time.
+Right. And a lot of that's getting more difficult to achieve all the time.
 
 [02:25:39] Caller 15 (Steve):  
 And nine out of ten of these weather stations have been encroached upon by airports, asphalt roadways, and other buildings going up near them, and they don't have NOAA's own regulations for being a weather station anymore.

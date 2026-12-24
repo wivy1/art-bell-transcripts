@@ -2074,7 +2074,7 @@ I have really been enjoying the show.
 Well, thank you.
 
 [02:17:39] Caller 48 (Jack):  
-And I'd like to compliment you also on your bumper music. It's just enough to kind of tickle that nostalgia in me.
+And oh, you know, I've got to compliment you also on your bumper music. It's just enough to kind of tickle that nostalgia in me.
 
 [02:17:48] Art Bell:  
 Good.
