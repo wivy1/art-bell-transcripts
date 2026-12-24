@@ -2454,7 +2454,7 @@ That's fine, sure.
 [02:56:25] Art Bell:  
 All right. It's going to take a pretty good answer, I suspect. How do you do that? How do you, how do you manipulate something you can't see? But something so important, something so small, so important that when you do manipulate it, you have a machine of creation. I can about hear that lady's answer to that right now, can't you? From the High Desert, I'm Art Bell, and this is the Independent American CBC Radio Network.
 
-[02:58:09] Ross Mitchell:  
+[02:58:09] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network?
 
 [02:58:31] Art Bell:  

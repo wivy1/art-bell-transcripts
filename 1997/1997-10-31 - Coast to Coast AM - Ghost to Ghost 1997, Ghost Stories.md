@@ -2685,7 +2685,7 @@ All right.
 [04:22:58] Art Bell:  
 All right. Yep. A lot of truckers out there. All right. Bottom of the hour stretch run coming up. This, of course, is Ghost to-
 
-[04:29:41] Ross Mitchell:  
+[04:29:41] Ross Mitchell (recording):  
 Art Bell is taking your calls in the Kingdom of Nye, from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [04:30:11] Art Bell:  

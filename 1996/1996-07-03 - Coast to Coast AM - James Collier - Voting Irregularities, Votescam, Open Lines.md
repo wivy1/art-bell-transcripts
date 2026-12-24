@@ -289,7 +289,7 @@ Okay.
 [00:19:45] Art Bell:  
 Hang tight. My guest is James Collier. His book is Votescam. Votescam: The Stealing of America. We're going to let it unwind before your ears. So stay right where you are. This is CBC.
 
-[00:20:29] Ross Mitchell:  
+[00:20:29] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:20:53] Art Bell:  
@@ -633,7 +633,7 @@ She's sick of getting it. Right.
 [00:40:48] Art Bell:  
 I know. So believe me, James. Listen, we're at the top of the hour. Hold on. We'll come back. We'll talk about the primaries. This is CBC.
 
-[00:41:24] Ross Mitchell:  
+[00:41:24] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:41:46] Art Bell:  
@@ -909,7 +909,7 @@ We have a lawsuit out right now. That's going to one of the candidates, Pat McMi
 [01:00:16] Art Bell:  
 All right, very good, James. Hold on, we'll be back to you in a moment. We're at the bottom of the hour. We're talking with James Collier. Why can't I get that right? James Collier, who authored Votescam along with Kenneth Collier, and we'll be back in a moment. This is CBC.
 
-[01:01:05] Ross Mitchell:  
+[01:01:05] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:01:29] Art Bell:  
@@ -1563,7 +1563,7 @@ And I can say that is not always true.
 [01:21:37] Art Bell:  
 All right. Listen, I'm going to ask you to hold, James. You hold. We'll continue to take calls. This is productive, and this is the CBC Radio Network.
 
-[01:22:16] Ross Mitchell:  
+[01:22:16] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:22:38] Art Bell:  
@@ -1962,7 +1962,7 @@ Lorain, Ohio.
 [01:39:52] Art Bell:  
 All right. When we come back, James, I'm going to ask you about the Russian elections, the ones that just concluded with Boris Yeltsin having angina pains and yet clearly winning. I think it was about 55, something like that. So that, when we come back, James Collier, the author of Votescam. When we return, I'm Art Bell.
 
-[01:40:49] Ross Mitchell:  
+[01:40:49] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell,
 
 [01:41:14] Art Bell:  
@@ -2443,7 +2443,7 @@ Okay.
 [01:59:46] Art Bell:  
 Thank you. That's James Collier, author of Votescam. We'll be back with Open Lines in a moment, and that should give you all something to think about. I don't know about you. I don't want to believe it. I hope it's not true. A little part of me suspects that some of it may be. We'll be back. This is CBC.
 
-[02:00:43] Ross Mitchell:  
+[02:00:43] Ross Mitchell (recording):  
 Call Art Bell toll free. west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:01:05] Art Bell:  
@@ -2552,7 +2552,7 @@ Yeah,
 [02:17:34] Art Bell:  
 Yeah, when I grew up. All right, look, we've got to cut it off there. Thank you very much. You're listening to the CBC Radio Network. We'll be right back.
 
-[02:18:12] Ross Mitchell:  
+[02:18:12] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:18:37] Art Bell:  
@@ -3039,7 +3039,7 @@ Yes, certainly is.
 [02:38:32] Art Bell:  
 I'm not all right. Well, I appreciate the call, but I'm not sure that I would that I would hunt hunt down specifically. I was never a really big Engelbert Humperdinck fan. You could say that. Actually, I would say that I was as much of a fan of Engelbert Humperdinck as I am of modern opera, which grates on my ear like somebody Running their fingernails down a down a blackboard, you know that sound, right? It's the way opera gets me, and Engelbert affected me the same way. This is CBC.
 
-[02:39:40] Ross Mitchell:  
+[02:39:40] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:40:03] Art Bell:  
@@ -3554,7 +3554,7 @@ You know what I've got? A very good old friend of mine who used to call the prog
 [02:58:15] Art Bell:  
 Morning, everybody. This is my mental get it back together song.
 
-[02:58:30] Ross Mitchell:  
+[02:58:30] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:58:54] Art Bell:  
