@@ -268,7 +268,10 @@ Well, no, I'm an avid avid science reader. I I love. Hey, I want to wish you a h
 You going to
 
 [00:31:50] Caller 3:  
-Calling you from Vermont? Have turkey and stuff later.
+Calling you from Vermont?
+
+[00:31:51] Art Bell:  
+Have turkey and stuff later?
 
 [00:31:52] Caller 3:  
 Ah, well, I know you don't like turkey, but no, I do.
