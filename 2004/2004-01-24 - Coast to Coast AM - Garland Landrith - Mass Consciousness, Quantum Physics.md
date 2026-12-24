@@ -1102,10 +1102,10 @@ Right. Actually, before the event.
 Yes, before the event.
 
 [01:12:25] Garland Landrith:  
-It was amazing. It
+It was amazing.
 
 [01:12:26] Art Bell:  
-Was amazing, and I tried to get somebody from the project itself on the air, but again, they don't really want to talk about it publicly because it might skew what they're doing, the results of what they're doing. But we're onto something really, really, really big here, so big that it's caused me pause. Now, how do you feel about the fact that I've paused?
+It was amazing, and I tried to get somebody from the project itself on the air, but again, they don't really want to talk about it publicly because it might skew what they're doing, the results of what they're doing. But we're onto something really, really, really big here, so big that it's caused me pause. Now, how do you feel about the fact that I've paused?
 
 [01:12:53] Garland Landrith:  
 Again, I think it's I have kind of mixed feelings about it. I'm kind of more pro doing it than you are. Might you might be?
