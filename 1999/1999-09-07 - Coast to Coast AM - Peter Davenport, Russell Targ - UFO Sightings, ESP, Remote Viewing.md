@@ -165,7 +165,7 @@ Yeah, we might talk about that after the break. But both I and the federal scien
 [00:22:36] Art Bell:  
 Ambiguous. Stay right there. Peter Davenport at the National UFO Reporting Center in Seattle. We'll be right back.
 
-[00:23:59] Ross Mitchell:  
+[00:23:59] Ross Mitchell (recording):  
 Art Bell is taking your calls from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:24:13] Art Bell:  
@@ -366,7 +366,7 @@ Thanks very much, Art.
 [00:46:14] Art Bell:  
 Good night, Peter. I am Art Bell, and this is Coast to Coast AM. When we come back, Russell Targ, and I think you're going to find this a particularly interesting night. Russell Targ. Incidentally, we've got quite a week coming up. Betty Eadie will be here tomorrow night, and then the following nights, Gordon Cooper, Gordo is going to be here. I'm Art Bell.
 
-[00:47:31] Ross Mitchell:  
+[00:47:31] Ross Mitchell (recording):  
 To reach Art Bell on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. That's 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:47:47] Art Bell:  
@@ -686,7 +686,7 @@ So we continued our association for another decade.
 [01:32:17] Art Bell:  
 I understand. All right, Russell, hold it right there. You've got a good break. We're at the top of the hour. Well, there is a little piece of history that I had never heard before. There was a test, and a pretty non-trivial test at that. The precise description of a Russian weapons factory. So that's what got it all started, huh? Fascinating. Russell Targ is my guest. From the high desert. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:33:34] Ross Mitchell:  
+[01:33:34] Ross Mitchell (recording):  
 Art Bell is taking your calls from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [01:33:51] Art Bell:  
