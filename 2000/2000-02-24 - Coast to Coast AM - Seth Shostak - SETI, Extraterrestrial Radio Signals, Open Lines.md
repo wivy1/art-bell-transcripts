@@ -1136,7 +1136,7 @@ Really?
 Pretty much.
 
 [01:24:29] Art Bell:  
-Well, when you were in it, it should be used, in my opinion. So, Professor, you are. All right. Well, the billion dollar the billion watt question, and that is why not put a billion watts out in front of that dish, let it go out at I don't know what the ERP would be. It'd be big, and we'd really blast a signal out there near hydrogen, where we expect to perhaps find one. Why not send a signal out? What are the What's the downside to that?
+Well, when you are, it should be used, in my opinion. So, Professor, you are. All right. Well, the billion dollar the billion watt question, and that is why not put a billion watts out in front of that dish, let it go out at I don't know what the ERP would be. It'd be big, and we'd really blast a signal out there near hydrogen, where we expect to perhaps find one. Why not send a signal out? What are the What's the downside to that?
 
 [01:25:00] Seth Shostak:  
 Well, in fact, I guess that the downside was revealed when when the very experiment you're describing was actually tried, and it was tried in 1974. They had just completed one of the many upgrades of this instrument.
