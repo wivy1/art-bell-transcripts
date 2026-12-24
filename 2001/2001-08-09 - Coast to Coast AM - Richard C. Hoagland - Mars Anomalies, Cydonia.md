@@ -1253,7 +1253,7 @@ All right, back now to Richard C. Hoagland. Richard, you're back on the air agai
 Sounds like New Mexico.
 
 [01:01:06] Art Bell:  
-Yeah, I know. You've been getting a lot of that lately, haven't you?
+Yeah, I know. We got a lot of that lately, haven't you?
 
 [01:01:09] Richard C. Hoagland:  
 Yes, it's gorgeous. It really is. One of the things I missed when I lived in San Francisco was that we never got thunderstorms. And one night, very late, oh, many, many years ago, a front rolled through across the Pacific.

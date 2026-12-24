@@ -2537,7 +2537,7 @@ Top to bottom, absolutely.
 Is it? Is it now? Did I misrepresent it, or are we presenting incontrovertible evidence?
 
 [02:39:08] Caller 8:  
-Well, I mean, obviously to you and me and 75% of your listeners out there, it's incontrovertible. But mainstream science is always going to say, you know what? We've got to look the other way to keep our tenures. That's about all they can do.
+Well, I mean, obviously to you and me and 75% of your listeners out there, it's incontrovertible. But mainstream science is always going to say, you know what? We want to look the other way to keep our tenures. That's about all they can do.
 
 [02:39:22] James A. Peters:  
 Is you know, I think to a scientist when you say you're going to bring one in a jar full of formaldehyde as being incontrovertible evidence, I mean that ultimately is the description of it.
