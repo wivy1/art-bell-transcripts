@@ -149,7 +149,7 @@ Ah, the Magic Castle is a private club for magicians that is in a beautiful Vict
 [00:22:00] Art Bell:  
 So, is- it's magicians only?
 
-[00:22:01] Todd Robbins:  
+[00:22:04] Todd Robbins:  
 Well, it's magicians and their guests. You have to know a magician member to get into the place, so it has an exclusivity quality.
 
 [00:22:11] Art Bell:  
