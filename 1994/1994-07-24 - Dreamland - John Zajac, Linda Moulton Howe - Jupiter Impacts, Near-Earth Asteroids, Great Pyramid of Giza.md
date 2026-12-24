@@ -411,10 +411,10 @@ So, so closer again, which leads us to believe that perhaps, and perhaps likely,
 [00:38:42] Art Bell:  
 Will it intensify? Oh, that that would mean that the likelihood would be numerically much greater. John, hold on, just a moment. We'll be right back to you.
 
-It seems to me it would be numerically much higher if that is true. You're saying that we may be in a period of increased frequency of these objects making close passes. It would
+It seems to me it would be numerically much higher if that is true. You're saying that we may be in a period of increased frequency of these objects making close passes.
 
 [00:39:01] John Zajac:  
-Certainly seem so. We saw no record of it till 1989. Every year since then, we've seen, you know, a high number. A high number three is a high number when you haven't seen it for hundreds of years. That the closest one was just 1993. Time, time to be paying attention.
+It would certainly seem so. We saw no record of it till 1989. Every year since then, we've seen, you know, a high number. A high number three is a high number when you haven't seen it for hundreds of years. That the closest one was just 1993. Time, time to be paying attention.
 
 However, look at the logistical problem we're talking about.
 

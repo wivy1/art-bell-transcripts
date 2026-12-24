@@ -743,7 +743,7 @@ Interesting, but coincidental.
 Exactly. What what started to make me believe that this was real when when I could identify recurring family units. So if you can imagine, well, we were going to talk about that movie, What Dreams May Come.
 
 [01:00:21] Art Bell:  
-Oh, actually, I did. I asked you to to watch What Dreams May Come and The Sixth Sense.
+Oh, actually, I did. I asked you to watch What Dreams May Come and The Sixth Sense.
 
 [01:00:27] Walter Semkiw:  
 Right, and I did.
