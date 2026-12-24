@@ -3574,7 +3574,7 @@ Trash. All right, I've got you. I'm sorry. They have trashed you, Seth. What is 
 It's trash.
 
 [02:30:09] Art Bell:  
-It's trash. The panel's back up to about fifty-fifty. I'm judging. All right, Seth. Thank you. It was a good story, anyway, and I thought it was rather well told myself. So we're going to do what we're going to do, by the way, so that you might know is we're going to do twenty minutes more of Truth or Trash. Then we're going to do Fast Blast for the last hour. Fast Blast is where you can call up and say anything you want, quick, very quick. You get to say about a sentence, maybe a paragraph, no more, and then we go on to the next call. That'll begin top o' the hour. On my Truth or Trash line, you're on the air. Hello.
+It's trash. The panel's back up to about fifty-fifty. I'm judging. All right, Seth. Thank you. It was a good story, anyway, and I thought it was rather well told myself. So we're going to do what we're going to do, by the way, so that you might know is we're going to do 20 minutes more of Truth or Trash. Then we're going to do Fast Blast for the last hour. Fast Blast is where you can call up and say anything you want, quick, very quick. You get to say about a sentence, maybe a paragraph, no more, and then we go on to the next call. That'll begin top o' the hour. On my Truth or Trash line, you're on the air. Hello.
 
 [02:30:47] Caller 99 (Ralph):  
 Hello. I got a story for Art Bell.
@@ -4727,7 +4727,7 @@ Oh, see, that's mean spirited too. East of the Rockies, you're on the air.
 Yeah, all right. When's the next time you're going to be on AOL?
 
 [03:11:30] Art Bell:  
-Well, probably in about twenty minutes. West of the Rockies, you're on the air.
+Well, probably in about 20 minutes. West of the Rockies, you're on the air.
 
 [03:11:34] Caller 211:  
 Hey, Rocky, watch me pull a chupacabra out of my head.

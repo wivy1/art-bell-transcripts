@@ -2070,7 +2070,7 @@ In other words, only after something really big has occurred.
 Something really big, but the people. I, not to be a total doomsayer, but I mean, I all I can feel is peace with the people who are left.
 
 [01:34:00] Art Bell:  
-Yeah, what's left? In a moment, we will continue one more hour. One more hour of your predictions for the year ahead. No, I did not leap more than a second. It's an hour and a half we've got left. I'm rushing things a little bit, huh? Glass of champagne. It's the only liquor I've had all year long. One glass of champagne, and I'm running thirty minutes ahead of schedule. First-time caller line. You're on the air. Hello.
+Yeah, what's left? In a moment, we will continue one more hour. One more hour of your predictions for the year ahead. No, I did not leap more than a second. It's an hour and a half we've got left. I'm rushing things a little bit, huh? Glass of champagne. It's the only liquor I've had all year long. One glass of champagne, and I'm running 30 minutes ahead of schedule. First-time caller line. You're on the air. Hello.
 
 [01:34:47] Caller 39 (Warren):  
 Hello, Art.

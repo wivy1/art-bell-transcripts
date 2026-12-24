@@ -587,10 +587,10 @@ Well, it was over Central Phoenix at that point, and was in the position where t
 Okay, and I guess that answers Richard's question. Now let me bring Richard Hoagland's question. Let me bring back Richard Motzer now, a State Field Investigator from MUFON. Richard and Jim, I have a question for the both of you.
 
 [00:58:51] Caller 1 (Richard Motzer):  
-Wait a minute, I need to my reply back to Mister Hoagland. I see.
+Wait a minute, I need to my reply back to Mister Hoagland.
 
 [00:58:54] Art Bell:  
-All right, you take issue with that?
+I see. All right, you take issue with that?
 
 [00:58:56] Caller 1 (Richard Motzer):  
 Then we have a cell phone record from the gentleman who got a call from his buddy, who is the one that's only is the only one who filmed the actual V formation flight at Fifty Sixth Street and Carefree Highway. The timestamp on that call is eight twenty eight. So that's a neat trick. That it is not over Phoenix at eight twenty-two. It since it was all at the north part of the town, how it can be in Phoenix earlier than it was at Carefree? That's an interesting thing. We have a because it's a cell phone, we have a timestamp on that.

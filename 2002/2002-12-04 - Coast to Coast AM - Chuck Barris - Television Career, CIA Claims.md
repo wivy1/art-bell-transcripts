@@ -1823,7 +1823,7 @@ Oh, no question about it. Right. Absolutely. We remember the premise of the Gong
 So every now and then they surprised you?
 
 [01:54:31] Chuck Barris:  
-Yeah but we never fixed an act I mean we took the act as it came and we said this is so bad it's got to get gonged you know and we had a rule that they could only play they could play for 45 seconds before they could get gonged. That's where the other show does thirty seconds.
+Yeah but we never fixed an act I mean we took the act as it came and we said this is so bad it's got to get gonged you know and we had a rule that they could only play they could play for 45 seconds before they could get gonged. That's where the other show does 30 seconds.
 
 [01:54:48] Art Bell:  
 30 Seconds to Fame.

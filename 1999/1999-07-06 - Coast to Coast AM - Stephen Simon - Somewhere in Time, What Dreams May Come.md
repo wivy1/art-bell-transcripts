@@ -214,7 +214,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 My guest is none other than Stephen Simon, responsible for actually two of my favorite movies of all time. Period. One of them is Somewhere in Time, and if you look on my website, on my- over on the left-hand side at `www.artbell.com`, I just took a webcam photograph of a photograph that I've got of Jane Seymour. It is the same photograph that was in the film, and it's not possible to look at that photograph without falling in love with it. I don't know. There's just something about it, and the way she looks, and the way she radiated. It's all right there. Anyway, we'll get back to all of that in a moment.
 
 [00:22:31] Art Bell:  
-Stephen Simon, and Stephen, what I've done is I've taken a photograph. I have this little webcam that takes a photograph about every minute or so of me, or less than a minute, thirty seconds perhaps. And I took a picture off my wall and took a photograph of it, so everybody can go up to my website and see it. It's the photograph with the frame that was in Somewhere in Time of Jane Seymour.
+Stephen Simon, and Stephen, what I've done is I've taken a photograph. I have this little webcam that takes a photograph about every minute or so of me, or less than a minute, 30 seconds perhaps. And I took a picture off my wall and took a photograph of it, so everybody can go up to my website and see it. It's the photograph with the frame that was in Somewhere in Time of Jane Seymour.
 
 [00:22:54] Stephen Simon:  
 Yeah, the portrait that makes- that pulls him back in time.
