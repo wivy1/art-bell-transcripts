@@ -38,7 +38,7 @@ Okay, is that better?
 Oh, much better.
 
 [00:07:18] Frances Emma Barwood:  
-Okay, you know, in the past, it's kind of been a a little war of words on different matters. I I ask a lot of hard questions that people don't ask.
+Okay, you know, in the past, it's kind of been a little war of words on different matters. I I ask a lot of hard questions that people don't ask.
 
 [00:07:30] Art Bell:  
 Well, let me stop you right there. Before we get into this specific incident, I would like to know what is your relationship generally with the rest of the city council and the mayor. In other words, is there some political animosity that preceded this?
@@ -53,7 +53,7 @@ And but there's a lot of things that you know I I find if it's things that the c
 A little friction.
 
 [00:08:31] Frances Emma Barwood:  
-But the the rest of the city council, you know, I would say that they're all, you know, they're really good, and you know, we all try to maintain a professional attitude when we're doing our job, and it's just at times.
+But the rest of the city council, you know, I would say that they're all, you know, they're really good, and you know, we all try to maintain a professional attitude when we're doing our job, and it's just at times.
 
 [00:08:45] Art Bell:  
 What what got you, Frances, to the city council? What got you in politics and motivated to begin doing things and become involved?
@@ -479,7 +479,7 @@ They would have done it. But still, the quest for knowledge alone seems to be ge
 No.
 
 [00:38:08] Art Bell:  
-You never said spaceship. But I noticed that the the Arizona Republic headlines it a probe of UFOs is grounded. Staff tells councilwoman Phoenix can't investigate UFO sightings. UFO is plastered all over the article.
+You never said spaceship. But I noticed that the Arizona Republic headlines it a probe of UFOs is grounded. Staff tells councilwoman Phoenix can't investigate UFO sightings. UFO is plastered all over the article.
 
 [00:38:29] Frances Emma Barwood:  
 I think that it's you know the old how do we sell newspapers type thing, and you know I wish that first of all the Republic did not even cover it until five days after, and I mean it was all on all the TV shows.
@@ -680,7 +680,7 @@ Are you?
 Certainly.
 
 [00:49:06] Art Bell:  
-All right. Caller, thank you and thank you for the the support. So you really want to hear from people who saw this?
+All right. Caller, thank you and thank you for the support. So you really want to hear from people who saw this?
 
 [00:49:11] Frances Emma Barwood:  
 Oh, absolutely.
