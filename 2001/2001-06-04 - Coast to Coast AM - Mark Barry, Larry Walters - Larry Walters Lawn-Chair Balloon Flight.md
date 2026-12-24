@@ -452,7 +452,7 @@ You're coming down to the San Pedro area now. But I can't promise you what they'
 [00:26:33] Larry Walters (recording):  
 Forty-four? I believe forty-four, yeah. Forty-two, I think, or forty-four.
 
-[00:26:38] Carol (recording):  
+[00:26:38] Carol Van Deusen (recording):  
 What's the distance? Okay, 42. Over. Keep talking.
 
 [00:26:43] Larry Walters (recording):  
