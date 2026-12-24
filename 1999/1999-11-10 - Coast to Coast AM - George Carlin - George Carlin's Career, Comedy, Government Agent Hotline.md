@@ -793,7 +793,7 @@ Yeah. Well.
 What kind of conspiracy could they possibly have to where your nine one one information wouldn't come up on the screen.
 
 [01:09:36] Art Bell:  
-I don't think it's a conspiracy. I think there would simply be a a glitch.
+I don't think it's a conspiracy. I think there would simply be a glitch.
 
 [01:09:43] Caller 7:  
 Do you think it's just negligence on the government's part? Because if so, you probably know as well as I do. There's very little cooperation between local governments and state governments and the federal government.
@@ -1636,7 +1636,7 @@ Ah, yeah, the light dome. Yep. Well, I'm over here under the light dome, Art, an
 Well, you get sixty-five miles away from that city, and you will see stars. You'll see the Milky Way from one side, all the way to the other side of the horizon.
 
 [01:56:44] George Carlin:  
-Well, I drive home from here every time I leave here, and I leave here four or five times a a year, and I drive back to Los Angeles, and I always stop a couple of times out in the middle of everywhere, and and take a good look. I do know about the about the the names of about sixty five stars. I I have to be up to snuff on them. Sometimes I get a little rusty, and I probably drop down to forty or so. But I love the sky. I love. I call it my backyard. I think of it as as something unchanging that I can find it from Cleveland. I can find it from Manila, and and it's regular and predictable. And I know my stars and I know my constellations. So I love it, and I know what you mean when you refer to that Milky Way.
+Well, I drive home from here every time I leave here, and I leave here four or five times a year, and I drive back to Los Angeles, and I always stop a couple of times out in the middle of everywhere, and and take a good look. I do know about the about the the names of about sixty five stars. I I have to be up to snuff on them. Sometimes I get a little rusty, and I probably drop down to forty or so. But I love the sky. I love. I call it my backyard. I think of it as as something unchanging that I can find it from Cleveland. I can find it from Manila, and and it's regular and predictable. And I know my stars and I know my constellations. So I love it, and I know what you mean when you refer to that Milky Way.
 
 [01:57:28] Art Bell:  
 Have you ever seen anything in that great sky that you cannot explain?
