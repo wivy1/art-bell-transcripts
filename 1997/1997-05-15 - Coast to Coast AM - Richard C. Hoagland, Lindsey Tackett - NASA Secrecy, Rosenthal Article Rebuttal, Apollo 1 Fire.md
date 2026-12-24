@@ -1738,10 +1738,10 @@ Carl Sagan did not. Carl Sagan believed that Kennedy was assassinated as part of
 What happened to the extraordinary evidence thing? I mean, why would he leap to that conclusion?
 
 [02:31:52] Richard C. Hoagland:  
-Because Carl didn't leap. He obviously had done his homework, and I had not. And that's what made me very suspicious of his efforts to keep us from looking at Cydonia years later. Well, Richard,
+Because Carl didn't leap. He obviously had done his homework, and I had not. And that's what made me very suspicious of his efforts to keep us from looking at Cydonia years later.
 
 [02:32:03] Art Bell:  
-He must have given you argument. If it ended, if the weekend ended on a note of dissension, he must have argued his points to you. What did he say?
+Well, Richard, he must have given you argument. If it ended, if the weekend ended on a note of dissension, he must have argued his points to you. What did he say?
 
 [02:32:12] Richard C. Hoagland:  
 You know, now this is going to sound funny, but really don't remember because to me the Kennedy to me the Kennedy thing was emotionally very wrenching. I remember where I was,
