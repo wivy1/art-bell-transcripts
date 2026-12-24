@@ -323,10 +323,10 @@ That's right. Well, how long would he have to take? I mean, he looks like Willie
 Thank you, and you take care.
 
 [00:29:28] Caller 3 (Bruce):  
-You bet. You too. Right.
+You bet. You too.
 
 [00:29:29] Art Bell:  
-I forgot to ask him if he licked his elbow. Wildcard line, you're on the air. Hello.
+Right. I forgot to ask him if he licked his elbow. Wildcard line, you're on the air. Hello.
 
 [00:29:35] Caller 4:  
 Good evening, Art.
