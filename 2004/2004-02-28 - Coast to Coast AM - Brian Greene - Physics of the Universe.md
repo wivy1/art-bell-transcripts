@@ -977,7 +977,7 @@ Well, then, is sentience, for example, merely a matter of processing speed and s
 Sure.
 
 [01:18:34] Art Bell:  
-Is that where we're going in in your opinion, or do you attach some greater equation to the the sentient part?
+Is that where we're going in your opinion, or do you attach some greater equation to the sentient part?
 
 [01:18:44] Brian Greene:  
 I don't attach a greater equation to the sentient part, but you know, many people, perhaps many of your listeners, would disagree with me.

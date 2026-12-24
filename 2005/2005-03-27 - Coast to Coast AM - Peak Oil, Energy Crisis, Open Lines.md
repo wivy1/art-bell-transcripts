@@ -1455,7 +1455,7 @@ That would probably be the only decision I could make because, to be quite hones
 You think this whole thing's real or put on?
 
 [01:42:27] Caller 18 (Larry):  
-I think pretty well put on, and the proof being, like he said, the refineries are running right now at near 100 percent capacity.
+I think pretty well put on, and the proof being, like he said, the refineries are running right now at near 100% capacity.
 
 [01:42:35] Art Bell:  
 Right.

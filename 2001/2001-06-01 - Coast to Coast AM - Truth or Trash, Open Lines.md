@@ -2281,7 +2281,7 @@ Alberta, Canada.
 Alberta, Canada. Truth or trash, sir?
 
 [01:36:52] Caller 45 (Warren):  
-I would have to say, Art, that it's absolutely, definitely, 100 percent, undoubtedly, pure, wholesome trash.
+I would have to say, Art, that it's absolutely, definitely, 100%, undoubtedly, pure, wholesome trash.
 
 [01:36:58] Art Bell:  
 Trash. All right, one and one. Thank you very much. East of the Rockies. Name and location.

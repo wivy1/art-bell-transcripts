@@ -2294,7 +2294,7 @@ Hey, howdy there, fascinating show, gentlemen.
 Thank you.
 
 [02:37:10] Caller 20:  
-I just wondered if he'd read the Celestine Prophecy and some of the research. I'm not sure whether it was fiction, fact-based, based on fict- fiction, or the reverse of where they'd have people sitting in the garden on each corner of a garden and concentrating on the plants, and they, you know, vegetable gardens and such, and they grew faster and more nutritious. And then another question was, they did some research, I'm not sure where, I read it years ago, where food was cooked with, like you say, as you're thinking about it, with, you know, nutrition for the family or love or whatever. I'm not sure how they measured the nutrition, but it was of a much higher value than food cooked just, personal, you know, no personal involvement kind of thing.
+I just wondered if he'd read the Celestine Prophecy and some of the research. I'm not sure whether it was fiction, fact-based, based on fiction, or the reverse of where they'd have people sitting in the garden on each corner of a garden and concentrating on the plants, and they, you know, vegetable gardens and such, and they grew faster and more nutritious. And then another question was, they did some research, I'm not sure where, I read it years ago, where food was cooked with, like you say, as you're thinking about it, with, you know, nutrition for the family or love or whatever. I'm not sure how they measured the nutrition, but it was of a much higher value than food cooked just, personal, you know, no personal involvement kind of thing.
 
 [02:37:58] Art Bell:  
 Okay, Cleve.

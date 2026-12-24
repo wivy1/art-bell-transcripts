@@ -1648,7 +1648,7 @@ You know, so that's not fair. And then finally, the thing on the identification-
 they pull some DNA out.
 
 [01:42:28] Caller 25:  
-Yep. You were right about that. You know, the chimp DNA and human DNA only differs by about 0.1 percent.
+Yep. You were right about that. You know, the chimp DNA and human DNA only differs by about 0.1%.
 
 [01:42:33] Art Bell:  
 That's right.
