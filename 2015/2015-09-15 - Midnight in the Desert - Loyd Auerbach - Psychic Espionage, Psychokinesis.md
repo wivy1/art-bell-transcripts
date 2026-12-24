@@ -1076,7 +1076,7 @@ Ooh, good one.
 Yep, and my email is profparanormal - that's as in Professor Paranormal - at `gmail.com`.
 
 [01:36:56] Art Bell:  
-`Mindreader.com`. I really like that one.
+`mindreader.com`. I really like that one.
 
 [01:37:00] Loyd Auerbach:  
 Yeah, buddy of mine snagged that back in the mid-'90s.
