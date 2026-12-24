@@ -1385,7 +1385,7 @@ Upstate New York.
 Definitely east.
 
 [02:31:15] Caller 9:  
-I got a few questions, but I'll try to stick to just a couple. I didn't get to hear the whole show, so I hope I'm not repeating any questions. I was wondering, did your guests go by the King James Version of the Bible or a different one?
+I got a few questions, but I'll try to stick to just a couple. I didn't get to hear the whole show, so I hope I'm not repeating any questions. I was wondering, do you go by the King James Version of the Bible or a different one?
 
 [02:31:34] Art Bell:  
 I don't think we've talked about that yet.

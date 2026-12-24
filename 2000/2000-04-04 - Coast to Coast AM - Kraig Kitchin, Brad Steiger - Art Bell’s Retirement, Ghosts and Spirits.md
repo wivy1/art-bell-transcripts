@@ -2057,7 +2057,7 @@ Yeah, I don't think we'll be able to interact, but I think it happens. There's s
 Oh, I know, I know, I know. But maybe one day physical time travel. Well, I mean, the theoretical physicists, Brad, say enough power and you could do it.
 
 [02:29:37] Brad Steiger:  
-I just don't think there will be an interaction. I think it'll be observing the past.
+I just don't think there would be an interaction. I think it'll be observing the past.
 
 [02:29:43] Art Bell:  
 Well, maybe we'll live to find out.

@@ -220,7 +220,7 @@ And I was waiting for the phone call, the doctor that scheduled the test. Right.
 Yes.
 
 [00:32:13] Caller 2 (Mary Ann):  
-He said, " No, no," he says, " I talked to the gentleman, and he said he was-he knew that you're going in for a test. He was very worried about you, and he said that he said you would be home soon. You went to the store." And I said, "No, you must get me mixed up with somebody else. I live alone." He said, "No, the man's name was Frederick, and I assumed he was your father," which was my father's name.
+He said, " No, no," he says, " I talked to the gentleman, and he said he was-he knew that you're going in for a test. He was very worried about you, and he said that he said you would be home soon. You went to the store." And I said, "No, you must have been mixed up with somebody else. I live alone." He said, "No, the man's name was Frederick, and I assumed he was your father," which was my father's name.
 
 [00:32:33] Art Bell:  
 Oh.
