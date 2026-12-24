@@ -818,7 +818,7 @@ I gave you a plug there, by the way.
 I understood. Appreciate the plug. I wish only the publisher was alive and well and still.
 
 [01:23:12] Art Bell:  
-All right. Well, to the both of you, I say again, wouldn't it be valuable somehow to get some of get some of this scrapping out of the way between researchers for the the sake of the the whole subject?
+All right. Well, to the both of you, I say again, wouldn't it be valuable somehow to get some of get some of this scrapping out of the way between researchers for the sake of the whole subject?
 
 [01:23:26] George Knapp:  
 I agree, Art, as well. And Stan and I have gone around on this a little bit. We haven't talked in a little while. I think it's generally healthy. I don't think it's healthy when there is deception or not really a fair shake given in the research.

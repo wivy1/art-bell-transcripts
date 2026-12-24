@@ -950,7 +950,7 @@ The Talmud of Jmmanuel would indicate that the Father concept was a concept fed 
 It would indicate that maybe 85 percent of what Jesus purports to say in the Gospels weren't his true sayings at all, because they were so often heretical one way or another. They had to be altered. That's why the scholarly group called the Jesus Seminar- they've come up with a similar conclusion, but they would disagree on which verses are true and which are false relative to the Talmud of Jmmanuel.
 
 [01:11:40] Art Bell:  
-Yes, I think that perhaps bothers me more than anything you've said, Professor, because I-I tend to believe it. In other words, what doesn't fit into mankind's image, or what mankind is not comfortable with, mankind tends to-to change to fit nicely into the little box that makes him comfortable, and so I'm terribly afraid that some early scholars may have done exactly that.
+Yes, I think that perhaps bothers me more than anything you've said, Professor, because I-I tend to believe it. In other words, what doesn't fit into mankind's image, or what mankind is not comfortable with, mankind tends to change to fit nicely into the little box that makes him comfortable, and so I'm terribly afraid that some early scholars may have done exactly that.
 
 [01:12:09] James W. Deardorff:  
 That's why we have this contradiction, even in the New Testament, some places mentioning God being a spirit, like in the Gospel of John, other places, like in Matthew, God is pictured as as a male, you know, on a throne and being a sort of a human and not a spirit.

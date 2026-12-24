@@ -917,7 +917,7 @@ What do you mean by settling?
 Well, in other words, moving or shifting a little.
 
 [01:14:34] Zahi Hawass:  
-No, no, no, no. You know the plateau is one hundred feet above the level of the water, and that's the reason when the Egyptian pick up a site, they pick up a site full of limestone to build the pyramid, and therefore they level the site completely before building the pyramid. They and they when they make the base of the pyramid, they cut on the solid rock, and the base become a part of the solid rock.
+No, no, no, no. You know the plateau is 100 feet above the level of the water, and that's the reason when the Egyptian pick up a site, they pick up a site full of limestone to build the pyramid, and therefore they level the site completely before building the pyramid. They and they when they make the base of the pyramid, they cut on the solid rock, and the base become a part of the solid rock.
 
 [01:15:02] Art Bell:  
 Ah, doctor, when you stand, many people don't know this because when they see photographs of the pyramids, they only see the pyramids. But if you turn around in the other direction, you see nothing but Cairo. Every place, and usually hanging over Cairo, like many major cities, there is an awful lot of dirty, polluted air. This air, many times, must reach Giza. Is it doing damage?
