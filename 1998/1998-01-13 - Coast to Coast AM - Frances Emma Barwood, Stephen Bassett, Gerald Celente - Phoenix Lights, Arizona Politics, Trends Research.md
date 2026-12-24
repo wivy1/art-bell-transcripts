@@ -1052,10 +1052,10 @@ Exactly. And by the way, I was on the Cavuto report, Fox Network, the day of the
 And 50% cheaper for us to buy.
 
 [02:05:39] Gerald Celente:  
-At some point, but it's also going to cost us our jobs. So what we're going to have is deflation. And now I know. Now they're saying, well, you know, a lot of our services are going up. Yeah, that's very true. Services are going up, but you still have to buy product. So there's a deflationary cycle of product. At the same time, we're going to begin to witness a loss of jobs. So
+At some point, but it's also going to cost us our jobs. So what we're going to have is deflation. And now I know. Now they're saying, well, you know, a lot of our services are going up. Yeah, that's very true. Services are going up, but you still have to buy product. So there's a deflationary cycle of product. At the same time, we're going to begin to witness a loss of jobs.
 
 [02:06:07] Art Bell:  
-Short-term gain, long-term pain.
+So short-term gain, long-term pain.
 
 [02:06:09] Gerald Celente:  
 Exactly.
