@@ -1356,7 +1356,7 @@ It would. It would. Why don't you write it?
 Because you're the medical novelist, and you know that that's a thread, of course, that runs through all of your books. A lot of medicine, huh?
 
 [01:43:36] Tess Gerritsen:  
-Yes, I I tend to to write about things that scare me, things either about medical ethics or certain diseases that that give me a chill.
+Yes, I I tend to write about things that scare me, things either about medical ethics or certain diseases that that give me a chill.
 
 [01:43:45] Art Bell:  
 I've noticed that. Why is that, doctor?
