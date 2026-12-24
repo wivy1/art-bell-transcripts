@@ -812,7 +812,7 @@ Well, explain that.
 Okay, well these are these are spacecraft that essentially have that essentially are are self repairing. I mean there was kind of a notion of this, a rather crude notion of this in Star Trek, with with a race of robots called the Borg, or half robot half organic. And in this case though it's in this case it's far more subtle, but it would be it would be something that would essentially be be self repairing, so that that when you go in space at speeds near the speed of light, I mean very very very small particle, I mean very very small pieces of matter, and near the speed of light are are can do tremendous damage to any craft. So consequently, you're going to have to have capabilities of of repairing yourself. You're going to have to have capabilities of generating electromagnetic fields and all these sorts of things if you're going to travel in space in a safe fashion.
 
 [01:03:14] Art Bell:  
-The the future version of the self sealing tire.
+The future version of the self sealing tire.
 
 [01:03:17] Elton Elliott:  
 Absolutely, absolutely.
@@ -1390,7 +1390,7 @@ I mean,
 I would presume.
 
 [01:40:00] Art Bell:  
-Let me even try this, Elton. How can you account for the the rapidly increasing technological revolution, the pace of it? How can you account for that when all of previous human history plotted? We have taken. There was intervention.
+Let me even try this, Elton. How can you account for the rapidly increasing technological revolution, the pace of it? How can you account for that when all of previous human history plotted? We have taken. There was intervention.
 
 [01:40:19] Elton Elliott:  
 It might be reasonable to speculate that there's there's intervention. As a matter of fact, what was it? Daniel says, "Knowledge shall be increased; men shall run to and fro." I think that's biblical. So that notion has been around for a long time, yeah. But as for specific, as for for the notion that this specific technology is it, I mean, I've I've the first major conference that was held on the West Coast, Nanocon one, which is which was February of nineteen eighty nine. I was present with a whole bunch of other people. This is about within about a year prior to that is when I first became aware of this technology and are the possibilities. And I will tell you it it had an incredible impact on me. That is just absolutely. I knew this was the future. There was an instinctive understanding there. Now, could that sort of instinctive understanding be be implanted somehow, just you know, out there in the in the ether somehow by by aliens? Who knows? And who could tell?

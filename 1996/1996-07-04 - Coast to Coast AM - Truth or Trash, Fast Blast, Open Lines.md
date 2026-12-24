@@ -4308,7 +4308,7 @@ Don't read Newsweek.
 Don't read Newsweek.
 
 [02:55:23] Caller 155:  
-Don't read the newsweek article. I read it today, and I don't need to see the movie now.
+Don't read the Newsweek article. I read it today, and I don't need to see the movie now.
 
 [02:55:26] Art Bell:  
 All right. Well, that's too bad if they gave it away. First time caller line, you're on the air.

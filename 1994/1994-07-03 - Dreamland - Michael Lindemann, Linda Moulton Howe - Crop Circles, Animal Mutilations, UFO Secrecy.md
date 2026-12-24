@@ -1786,7 +1786,7 @@ I believe we are going to gradually - we are, as I said earlier, coming of age i
 [02:13:03] Art Bell:  
 Yes, it will.
 
-On, on the toll-free line, you're on the air with Michael Lindemann. Hello, where are you calling from, please?
+On the toll-free line, you're on the air with Michael Lindemann. Hello, where are you calling from, please?
 
 [02:13:09] Caller 22:  
 Southern California.

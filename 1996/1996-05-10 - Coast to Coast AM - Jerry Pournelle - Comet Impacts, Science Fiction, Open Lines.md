@@ -2464,7 +2464,7 @@ I'm glad you are. Thank you very much for the call.
 [02:22:30] Art Bell:  
 We're going to break here at the bottom of the hour. Boy, think about it, folks. The size of an omelet one could construct with a five-foot egg. Talk about
 
-[02:23:15] Ross Mitchell:  
+[02:23:15] Ross Mitchell (recording):  
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.
 
 [02:23:23] Art Bell:  
