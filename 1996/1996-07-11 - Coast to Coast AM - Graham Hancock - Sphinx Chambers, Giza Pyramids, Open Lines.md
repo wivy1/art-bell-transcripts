@@ -2403,7 +2403,7 @@ Well, I when you know when I was thirteen, I owned two pinball machines. It was 
 Right.
 
 [03:11:19] Art Bell:  
-And I lived at that time in a place called Media, Pennsylvania. And my mom drove me to Chester, Pennsylvania, where we went to this warehouse, and she bought me my first pinball machine, which I proceeded to take apart and clean and refurbish. She claims that I bought it for twenty-five dollars, which now, as an adult, I know is total bull. It costs a lot more, and she subsidized the buy.
+And I lived at that time in a place called Media, Pennsylvania. And my mom drove me to Chester, Pennsylvania, where we went to this warehouse, and she bought me my first pinball machine, which I proceeded to take apart and clean and refurbish. She claims that I bought it for $25, which now, as an adult, I know is total bull. It costs a lot more, and she subsidized the buy.
 
 [03:11:44] Caller 34:  
 Yeah,

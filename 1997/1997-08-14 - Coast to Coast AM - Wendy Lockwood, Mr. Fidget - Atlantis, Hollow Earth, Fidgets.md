@@ -3654,7 +3654,7 @@ Uh huh.
 So I figure, well, you know.
 
 [03:04:55] Art Bell:  
-All right. Suppose somebody sent you it's a relevant question. Check a money order something for five dollars. Yeah. Who would they make it out to?
+All right. Suppose somebody sent you it's a relevant question. Check a money order something for $5. Yeah. Who would they make it out to?
 
 [03:05:04] Mr. Fidget:  
 That's a darn good question, isn't it?
