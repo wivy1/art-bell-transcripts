@@ -905,10 +905,10 @@ Mm-hmm. Okay. But
 Any any other photograph that you hit, you'll get a full screen blow up.
 
 [01:03:37] Art Bell:  
-All right. I'm to the point where I see the skulls, and it says click to the site. So I should do do that. Click to
+All right. I'm to the point where I see the skulls, and it says click to the site. So I should do do that.
 
 [01:03:44] Lloyd Pye:  
-The site. Exactly.
+Click to the site. Exactly.
 
 [01:03:46] Art Bell:  
 All right. People can perhaps follow along, and we can get a more direct link
