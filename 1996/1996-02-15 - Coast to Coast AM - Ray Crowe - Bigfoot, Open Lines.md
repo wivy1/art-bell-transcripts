@@ -18,7 +18,7 @@ Now I'm going up to Oregon, and I'm not sure where in Oregon we'll ask. A place 
 Good evening. How are you, Art?
 
 [00:06:42] Art Bell:  
-Oh, just fine. Thank you for taking the time to join us this evening, Ray, I have been desperately seeking information-good information-on on the whole Bigfoot thing. We've heard so much about it. I've even got a Bigfoot sound, a yell that purports to be Bigfoot, and I-I frankly think might be. I don't know. First of all, Ray, how did you get involved? What's the Western Bigfoot Association, and what's it all about?
+Oh, just fine. Thank you for taking the time to join us this evening, Ray, I have been desperately seeking information-good information-on the whole Bigfoot thing. We've heard so much about it. I've even got a Bigfoot sound, a yell that purports to be Bigfoot, and I-I frankly think might be. I don't know. First of all, Ray, how did you get involved? What's the Western Bigfoot Association, and what's it all about?
 
 [00:07:15] Ray Crowe:  
 Well, Western Bigfoot Society is just one of those things that popped up out of nowhere. I have a little used book shop, and one of my customers was interested in Bigfoot, and they actually got me interested in it back in the summer of '91.
@@ -30,7 +30,7 @@ Wow!
 And they took me out into the field, and right off the bat, I was finding things. As a matter of fact, so many that I thought I was being set up. But I finally came to the conclusion: no, it was just coincidental, and there was something out there doing strange things.
 
 [00:07:44] Art Bell:  
-You mean they thought you thought they they were like the the old gold prospectors that would scatter nuggets out in the field?
+You mean they thought you thought they they were like the old gold prospectors that would scatter nuggets out in the field?
 
 [00:07:51] Ray Crowe:  
 Yeah, exactly. Yeah. But the group that took me out was the kind that oh, they like to ride back and forth in their cars with their guns and things like that, and dressed in camo gear. And I'd been a naturalist most of my life, and I like to just get out and snoop around on on foot. And so I had them deliberately leave me behind, which is something if they were setting me up, they wouldn't have known about. But they weren't gone fifteen minutes before I found this had a set of Bigfoot tracks going down the side of the road, and that's when I thought I was being set up. But then again, I found a.

@@ -169,7 +169,7 @@ But Velikovsky himself, who came to his study with a great deal of prestige acad
 
 In that book, Velikovsky argued that the solar system as a whole has been unstable in historical times. Most specifically, what got Velikovsky in the worst trouble was his claim that the planet Venus, only a few thousand years ago, had coursed through the solar system as a comet-like body, and it nearly collided with the Earth on two occasions, with devastating results. Particularly because Velikovsky used ancient historical sources, astronomical texts, and mythological sources, the astronomical community and the scientific community believed that he had lost it basically, and that was the beginning of a controversy that has continued.
 
-One thing that began in the early '70s was that a number of scholars took real, well, serious interest in the Velikovsky question and began pursuing independent lines of research to to see just how solid were Velikovsky's basic ideas. That was the time that I got interested in Velikovsky. I was publishing a small journal called Pensée, and we decided to put out a special issue on the subject of Velikovsky, and the journal just exploded as a result of that, and it became a big seller around the world. It was called "Immanuel Velikovsky Reconsidered," and that led then to a total of ten issues on the subject of Velikovsky, and as a result of that, quite a group of people did begin independent research, and this is a very big subject.
+One thing that began in the early '70s was that a number of scholars took real, well, serious interest in the Velikovsky question and began pursuing independent lines of research to see just how solid were Velikovsky's basic ideas. That was the time that I got interested in Velikovsky. I was publishing a small journal called Pensée, and we decided to put out a special issue on the subject of Velikovsky, and the journal just exploded as a result of that, and it became a big seller around the world. It was called "Immanuel Velikovsky Reconsidered," and that led then to a total of ten issues on the subject of Velikovsky, and as a result of that, quite a group of people did begin independent research, and this is a very big subject.
 
 I was one who began research with a very particular interest in Velikovsky's claims about the planet Saturn in the earliest remembered times, and I and others pursued the research rather quietly for many years. Now we feel that there has been a convergence of research in just the recent years, and also very significant space age discovery that is dramatically supportive of Velikovsky's claims.
 
@@ -235,7 +235,7 @@ So that would be a distinction from the Velikovsky viewpoint, because Velikovsky
 So, in other words, outside of our own solar system, you're suggesting there could be planets that are virtual roamers and that might, at any time, enter our solar system.
 
 [00:28:02] Dave Talbott:  
-Well, you know, Art, I don't actually have any opinion on on that particular issue because I myself focused on planetary mythology, where the identities of the planets can be quite clearly and definitively established.
+Well, you know, Art, I don't actually have any opinion on that particular issue because I myself focused on planetary mythology, where the identities of the planets can be quite clearly and definitively established.
 
 So, I've looked very extensively at the ancient mythology of the planet Saturn. There's a coherent story there, and I believe that story was in fact recorded around the world, and it is a quite incredible tale.
 

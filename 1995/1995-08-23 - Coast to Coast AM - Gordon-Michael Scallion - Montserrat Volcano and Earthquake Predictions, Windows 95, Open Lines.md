@@ -2282,7 +2282,7 @@ Recognize your card, huh?
 So I would recommend that people check out beforehand that they can get Windows 95 drivers for the equipment.
 
 [02:53:55] Art Bell:  
-Well. it's it'll be interesting to see how many people have the same exact problem. They supposedly had drivers that would cover about everything that's out there. Now you may be proof they don't. Thank you, thank you very much for the the call, sir. Thanks. A little problem. I'm going to put that one down. I too have a video card that gives me 16 million colors. You know, two megs of video RAM. And I know I'm kind of being chicken, but I'm one of those who I'm so happy with what I've got now that it's hard to imagine I I could be happier. My computers are running at the moment. You know, you get very angry at them, and it has not always been this way, but they're running very well. And so there's the the old saying, "Don't fix it if it ain't broken," right? Well, it ain't broken. Nevertheless, the temptation to fix it remains. Windows 95 line, you're on the air.
+Well. it's it'll be interesting to see how many people have the same exact problem. They supposedly had drivers that would cover about everything that's out there. Now you may be proof they don't. Thank you, thank you very much for the call, sir. Thanks. A little problem. I'm going to put that one down. I too have a video card that gives me 16 million colors. You know, two megs of video RAM. And I know I'm kind of being chicken, but I'm one of those who I'm so happy with what I've got now that it's hard to imagine I I could be happier. My computers are running at the moment. You know, you get very angry at them, and it has not always been this way, but they're running very well. And so there's the old saying, "Don't fix it if it ain't broken," right? Well, it ain't broken. Nevertheless, the temptation to fix it remains. Windows 95 line, you're on the air.
 
 [02:54:59] Caller 39:  
 Hi, Art.
@@ -2312,7 +2312,7 @@ What, what, what kind of computer?
 Compaq.
 
 [02:55:12] Art Bell:  
-Oh, a, a laptop?
+Oh, a laptop?
 
 [02:55:15] Caller 39:  
 No, no, it's a regular four standing model.

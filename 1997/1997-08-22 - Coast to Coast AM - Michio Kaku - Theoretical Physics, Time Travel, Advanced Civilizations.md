@@ -966,10 +966,10 @@ Well, because of Viking, we now know what that famous M is. Now it turns out the
 I understand. I understand. I want to ask you about this. We're going to go to the phones next hour, but very quickly, very little time. The Brookings report, which virtually suggested the group most disturbed by extraterrestrial contact would be you guys, scientists.
 
 [01:57:33] Michio Kaku:  
-Well, personally, I'd be thrilled. It would be the fulfillment of a dream. But
+Well, personally, I'd be thrilled. It would be the fulfillment of a dream.
 
 [01:57:40] Art Bell:  
-It would disturb paradigms. It would turn over careers that are based on, you know, grant money that comes from certain theories being so.
+But it would disturb paradigms. It would turn over careers that are based on, you know, grant money that comes from certain theories being so.
 
 [01:57:51] Michio Kaku:  
 In some sense, yeah, but it would open up huge frontiers. I mean, they would be based on a different hydrocarbon chemistry than us. They would have a different way of looking at mathematics. The mathematics would be the same, but they would approach it differently. They would have a new way of reformulating physical laws.
