@@ -1504,7 +1504,7 @@ Lot. I appreciate your airing all this information, it's so urgent that we let p
 [01:51:01] Art Bell:  
 Thank you, my friend, Doctor Len Horowitz. We will be back. This is CBC. I'm Art Bell. If you want to hear something a little bit
 
-[01:51:39] Ross Mitchell:  
+[01:51:39] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:52:02] Art Bell:  
@@ -3322,7 +3322,7 @@ Yeah, I know. Just drew the power down a little bit. Every time the power blinks
 [02:51:29] Rodney:  
 Right.
 
-[02:51:36] Ross Mitchell:  
+[02:51:36] Ross Mitchell (recording):  
 This is the CBC Radio Network.
 
 [02:51:39] Art Bell:  

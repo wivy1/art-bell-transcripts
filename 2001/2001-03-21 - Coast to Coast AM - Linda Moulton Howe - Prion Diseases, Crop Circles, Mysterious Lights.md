@@ -70,7 +70,7 @@ Ah.
 [00:19:06] Art Bell:  
 That's the truth. Cool indeed. We've got to run. I'm Art Bell. This is Coast to Coast AM.
 
-[00:20:37] Ross Mitchell:  
+[00:20:37] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:21:10] Art Bell:  
@@ -739,7 +739,7 @@ I am convinced that there is a physical interaction with the cereal crops and gr
 [01:23:05] Art Bell:  
 All right, you'll have to. All right. That's definitive. We'll be right back.
 
-[01:24:07] Ross Mitchell:  
+[01:24:07] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:24:48] Art Bell:  
@@ -1168,7 +1168,7 @@ All right, got you. Hold on, Linda. Into the lights. Thought that'd be a good pi
 [02:27:00] Maggie (recording):  
 Wanna take a ride?
 
-[02:27:08] Ross Mitchell:  
+[02:27:08] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:27:42] Art Bell:  

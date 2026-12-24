@@ -373,7 +373,7 @@ I've been listening to you all the time. You help me make it through the night. 
 [00:39:12] Art Bell:  
 That the Antichrist would be born of our own hand. Now there's an interesting concept for you. Most people think that a clone would have a soul. Not all, mind you, but most people think a clone would have a soul. This is another subject that I am just. I think we're finally scheduling the guest that I want for this subject. But the man speculates that we would, that we will ultimately create a clone, and of course we know they're going ahead. I've got stories. They're going whether or not we pass laws is going to make a damn bit of difference. They're going ahead in cloning human beings and very quickly too. Now, wouldn't it be an ultimate irony if that man was right and that the first human born without a soul turns out to be the Antichrist? I'm not saying that's the case, or I have any reason to believe it is. But one can speculate about such things, especially if one doesn't care what he's saying. That the first one born without a soul would be the Antichrist, and that it would happen somewhere in a lab. You look like better be a cute baby too. When it began to crawl, it would walk just like a baby. Be like a regular baby. It wouldn't. It would not be a regular baby. That's what it would be. This is Coast to Coast AM, and if you'll stick around, coming up in a moment is Kevin Mitnick.
 
-[00:42:42] Ross Mitchell:  
+[00:42:42] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:43:21] Art Bell:  
@@ -1309,7 +1309,7 @@ A dimension.
 [02:05:00] Art Bell:  
 Yeah, that's one way to think about it. Hold it right there, Kevin. We'll come back and take. You mind taking calls? No, good. Hold it right there. Kevin Mitnick is my guest. I'm Art Bell from the High Desert. This, oh my, this is Coast to Coast AM in the nighttime.
 
-[02:06:02] Ross Mitchell:  
+[02:06:02] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:07:13] Art Bell:  
