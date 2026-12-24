@@ -2299,7 +2299,7 @@ That's g h o s t p I x dot com.
 Yes, correct.
 
 [02:25:14] Art Bell:  
-That's easy. `Ghostpix.com`. Now, if somebody like the lady that we just heard is having is being haunted, and they need your help, are there ways on the website? I would presume for people to contact you for help.
+That's easy. `ghostpix.com`. Now, if somebody like the lady that we just heard is having is being haunted, and they need your help, are there ways on the website? I would presume for people to contact you for help.
 
 [02:25:32] Brendan Cook:  
 Oh yeah, yeah. You can go on there and actually individually email each member of the site. You can also send a collective email to just the webmaster, and then from there it gets forwarded to every other member of the site.

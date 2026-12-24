@@ -1778,7 +1778,7 @@ Huh.
 So, using this as a means of selecting talent, at least for the card test, did not work very well, and so we're going to now try it again on the remote viewing test.
 
 [02:01:11] Art Bell:  
-When they were home in front of the monitor, relaxed, it just slowed. That's interesting. You know, I think I believe I described to you the one I've only had one incident in my whole life of precognition, and I didn't solicit it. I didn't want it. I wasn't thinking about it, and it forced itself on me, like with the strength of incoming ocean waves. I could no more resist it than the man in the moon. And, but it's never happened again. I can't bring it on at will. I'm not sure I'd want it to happen again.
+When they were home in front of the monitor, relaxed, it just flowed. That's interesting. You know, I think I believe I described to you the one I've only had one incident in my whole life of precognition, and I didn't solicit it. I didn't want it. I wasn't thinking about it, and it forced itself on me, like with the strength of incoming ocean waves. I could no more resist it than the man in the moon. And, but it's never happened again. I can't bring it on at will. I'm not sure I'd want it to happen again.
 
 [02:01:47] Dean Radin:  
 Right.

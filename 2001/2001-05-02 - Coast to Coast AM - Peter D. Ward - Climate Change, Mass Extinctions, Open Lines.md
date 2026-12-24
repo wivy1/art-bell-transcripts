@@ -2090,7 +2090,7 @@ yeah, and then you had to fly. You had to fly from LA, and all right, we'll go f
 Sounds great.
 
 [02:52:58] Art Bell:  
-Good. Stay right there, Professor Peter D. Ward is my guest. He's got books. Go get them, folks. You should want to read after hearing this. I would think Amazon.com, Rivers, Rivers of Time, Rivers in Time, actually Rivers in Time. Go get it, Amazon.com. I'm Art Bell. This is Coast to Coast to Coast to Coast AM.
+Good. Stay right there, Professor Peter D. Ward is my guest. He's got books. Go get them, folks. You should want to read after hearing this. I would think Amazon.com, Rivers, Rivers of Time, Rivers in Time, actually Rivers in Time. Go get it, `amazon.com`. I'm Art Bell. This is Coast to Coast to Coast to Coast AM.
 
 [02:55:12] Art Bell:  
 Professor Peter D. Ward, who had a rough day yesterday and has more to do today, professor of Geological Sciences at the University of Washington, Seattle, is our guest, and he'll be right back for at least another segment. Stay right where you are.

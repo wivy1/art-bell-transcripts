@@ -1611,7 +1611,7 @@ Yeah, let me.
 Into which you put all these predictions, and then they are as well as on as they are in my show. They are verified and recorded, and then later recorded as hits or misses. So
 
 [02:40:51] Sean David Morton:  
-Of course, it's then put up on the website. Actually, let me ask you a favor real quick. We've completely revamped the `DelphiAssociates.com` website.
+Of course, it's then put up on the website. Actually, let me ask you a favor real quick. We've completely revamped the `delphiassociates.com` website.
 
 [02:41:00] Art Bell:  
 Oh,
@@ -1629,7 +1629,7 @@ Yes, my webmaster actually just called me just now and said for some reason that
 Oh, what is-
 
 [02:41:13] Sean David Morton:  
-It's `www.DelphiAssociates.com`. We just put oh dozens of Adrain's or Isha the Pleiadian contactee. We put his photos up. We've also put remember several months ago. Remember I told you about that photograph of Hitler supposedly. We had a story of a lady that Hitler had supposedly escaped and was now a Catholic priest down in South America. We've got the photo up on the website now. If people want to link to that along with the entire story of this interview with Magda Stapelford, who claims that she was the number three lady in the OSS and that her father did the plastic surgery on Hitler. So we're going to put the photo up. We're actually submitting a short film to the Academy for Academy Award consideration, which is called The Last Deception, because we're going to, we're what we're trying to do is actually take get some computer experts to compare photographs of Hitler with this photo of this old man, Father Crespi, that according to a couple of these people, these stories is supposedly Adolf Hitler that he became a Catholic priest and was smuggled out of the Vatican and he wound up dying in 1993 in Cuenca, Ecuador. Very wild story, but the photo's up on the website.
+It's `www.delphiassociates.com`. We just put oh dozens of Adrain's or Isha the Pleiadian contactee. We put his photos up. We've also put remember several months ago. Remember I told you about that photograph of Hitler supposedly. We had a story of a lady that Hitler had supposedly escaped and was now a Catholic priest down in South America. We've got the photo up on the website now. If people want to link to that along with the entire story of this interview with Magda Stapelford, who claims that she was the number three lady in the OSS and that her father did the plastic surgery on Hitler. So we're going to put the photo up. We're actually submitting a short film to the Academy for Academy Award consideration, which is called The Last Deception, because we're going to, we're what we're trying to do is actually take get some computer experts to compare photographs of Hitler with this photo of this old man, Father Crespi, that according to a couple of these people, these stories is supposedly Adolf Hitler that he became a Catholic priest and was smuggled out of the Vatican and he wound up dying in 1993 in Cuenca, Ecuador. Very wild story, but the photo's up on the website.
 
 [02:42:26] Art Bell:  
 Keith must be awfully fast because it's there right now.
