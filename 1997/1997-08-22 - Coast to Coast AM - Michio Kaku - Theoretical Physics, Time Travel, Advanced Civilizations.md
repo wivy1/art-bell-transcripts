@@ -490,7 +490,7 @@ Yes.
 [01:03:00] Michio Kaku:  
 And that his father and mother says, "Well, we never had any children. Who are you?" You know, and you say, "Well, wait a minute. How can my father and mother say I was never born? Obviously, I exist." Well, that is possible in some sense if you could drill a wormhole to one of these other bubbles out there. And in fact, the physicists at MIT, several friends of mine at MIT, had done these calculations. In fact, and of course, are very careful to say that it's not for us to drill a hole between our bubble and another bubble would require energies of a Type II or Type III civilization. So, so don't believe it if some a high school kid in the basement claims that they can open up a wormhole in their garage. It's not going to happen. Okay. However, for a Type II or Type III civilization. This could be child's play, and in fact, I do believe they exist in outer space, and we've looked for them. Okay, and they may have the ability to alter the fabric of time.
 
-[01:04:13] Ross Mitchell:  
+[01:04:13] Ross Mitchell (recording):  
 Now, from the kingdom of Nye, more coast to coast AM with Art Bell. Here again is Art.
 
 [01:04:20] Art Bell:  
