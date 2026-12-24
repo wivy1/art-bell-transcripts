@@ -240,8 +240,12 @@ Well, what does it look like?
 Just looks like a rock, big rock. Oh. Should I call somebody or what do I do with it?
 
 [00:18:12] Art Bell:  
-What do you do with it? I was thinking maybe I could get some cash or something out of it.
+What do you do with it?
 
+[00:18:13] Caller 3:  
+I was thinking maybe I could get some cash or something out of it.
+
+[00:18:16] Art Bell:  
 How big is it?
 
 [00:18:17] Caller 3:  
