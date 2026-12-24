@@ -1871,7 +1871,7 @@ Very common.
 [02:30:57] Art Bell:  
 Yeah, but they're saying this almost as though they know it's going to happen. I know it's eerie to, you know, to think of it that way. But when you read these stories after stories after story, it's like it's never happened. But they're saying, hey, it's going to happen, and they think it's going to happen soon. There must be a reason that they think it's going to happen soon, Professor. Hold it right there. I mean, are they suddenly observing a lot of things jumping from species to species, or is it the experimentation we're doing in labs, putting human genes into animals and stuff like that.
 
-[02:34:09] Ross Mitchell:  
+[02:34:09] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:51] Art Bell:  

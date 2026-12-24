@@ -718,7 +718,7 @@ Or your social security number, and and people think these pieces of information
 [01:04:42] Art Bell:  
 Those are very important details, Kevin. Hold on, we're at the bottom of the hour. When you call Social Security, talk about Social Security. They want to know your mother's maiden name and a couple other things, and then they know it's you.
 
-[01:06:50] Ross Mitchell:  
+[01:06:50] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:31] Art Bell:  
