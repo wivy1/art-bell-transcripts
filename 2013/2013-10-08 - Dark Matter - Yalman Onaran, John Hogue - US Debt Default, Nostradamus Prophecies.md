@@ -913,7 +913,7 @@ Agreed, and I would say, Art, I would beg that you have this gentleman on for th
 Yes,
 
 [02:22:00] Caller 4 (Jim):  
-Let's put him to the let's put him to the test.
+Let's put him to the test.
 
 [02:22:03] Art Bell:  
 Okay, well, we'll do exactly that, and we'll also do, of course, predictions. We do that every year, John, for the coming year, predictions for the coming year, and a remarkable number of them actually turn out pretty well, frankly.
