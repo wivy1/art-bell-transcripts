@@ -1376,7 +1376,7 @@ We're talking about multiple layers, multiple levels, interior enclosures. Think
 Sure, it would make sense.
 
 [01:17:12] Richard C. Hoagland:  
-Yeah, and you see, if you have a meteor hole in one section, you don't lose the air in that section. You don't lose the air in the entire dome.
+Yeah, and you see, if you have a meteor hole in one section, you want to lose the air in that section. You don't lose the air in the entire dome.
 
 [01:17:19] Art Bell:  
 Exactly.
