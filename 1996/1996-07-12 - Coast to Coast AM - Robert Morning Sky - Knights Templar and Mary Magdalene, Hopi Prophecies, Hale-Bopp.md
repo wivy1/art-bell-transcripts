@@ -1230,10 +1230,16 @@ And my first question was, since the nearest star system we know of is 4.3 light
 All right, the old speed of light question, Robert. Care to comment?
 
 [01:51:42] Robert Morning Sky:  
-All right, simple question. My my very quick response is that obviously the speed of light and the technology that that we deem to be appropriate to the universe is all based on on earthly physics and and earthly observations. I would simply suggest that the rules which we believe apply to the universe are very very narrow and the perspective is inaccurate and the speed of light can be exceeded whether one calls it time warp. You're
+All right, simple question. My my very quick response is that obviously the speed of light and the technology that that we deem to be appropriate to the universe is all based on on earthly physics and and earthly observations. I would simply suggest that the rules which we believe apply to the universe are very very narrow and the perspective is inaccurate and the speed of light can be exceeded whether one calls it time warp.
 
 [01:52:15] Art Bell:  
-Suggesting that the rules may be localized. Oh, absolutely, absolutely. All right, west of the Rockies, you're on the air with Robert Morning Sky. Hello.
+You're suggesting that the rules may be localized.
+
+[01:52:18] Robert Morning Sky:  
+Oh, absolutely, absolutely.
+
+[01:52:20] Art Bell:  
+All right, west of the Rockies, you're on the air with Robert Morning Sky. Hello.
 
 [01:52:23] Caller 21:  
 Hello, Art.
