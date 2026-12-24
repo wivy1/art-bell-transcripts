@@ -2211,7 +2211,7 @@ Yes.
 So you you agree with Stan Deyo?
 
 [02:42:15] Dorian Weisel:  
-Oh, absolutely. We are 100 percent dependent on our coral reefs. They produce some some statistical amount, 40 percent of our oxygen or something, comes from coral reefs. Coral reefs are some of the most sensitive biological environments. It's ridiculous. They they are dependent on the ocean level being at a level. They are dependent upon all sorts of things that are disruptive. I mean, I just got I get articles. People cut out newspaper article. I get article about how we are taking cyanide and using it in the in the in like Indonesia and and and they're about there they're fishing for fish with it by spraying it on the coral reef...
+Oh, absolutely. We are 100% dependent on our coral reefs. They produce some some statistical amount, 40% of our oxygen or something, comes from coral reefs. Coral reefs are some of the most sensitive biological environments. It's ridiculous. They they are dependent on the ocean level being at a level. They are dependent upon all sorts of things that are disruptive. I mean, I just got I get articles. People cut out newspaper article. I get article about how we are taking cyanide and using it in the in the in like Indonesia and and and they're about there they're fishing for fish with it by spraying it on the coral reef...
 
 [02:42:56] Art Bell:  
 Oh, my God.

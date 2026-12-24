@@ -1094,7 +1094,7 @@ Yeah. What happened? And I posted. And I told Peter Davenport this. Does this up
 All right. I told Peter Davenport this.
 
 [01:35:57] Kal Korff:  
-Right. I didn't say I talked to him. I told him. And the internet is one way to talk. In fact, Art, I thank you for conducting this poll because it shows 70 percent, according to the chart, and 24 percent in favor of.
+Right. I didn't say I talked to him. I told him. And the internet is one way to talk. In fact, Art, I thank you for conducting this poll because it shows 70%, according to the chart, and 24% in favor of.
 
 [01:36:10] Art Bell:  
 Well, listen, the poll, first of all, is not complete until the program is. That's

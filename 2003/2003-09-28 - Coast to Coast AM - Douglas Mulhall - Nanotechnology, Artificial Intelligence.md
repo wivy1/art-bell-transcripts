@@ -1091,7 +1091,7 @@ Oh,
 Because it's the software that makes all of that happen.
 
 [01:43:22] Art Bell:  
-Absolutely, the software, the the writers of software in the world are going to be the new kings.
+Absolutely, the software, the writers of software in the world are going to be the new kings.
 
 [01:43:28] Douglas Mulhall:  
 Absolutely, and that's why the whole issue that you're you're hearing about with the software monopolies I won't mention any corporate names but everybody knows who they are are so important because the issue of intellectual property and free access to intellectual property in order to be able to develop this stuff and in order for consumers to have affordable access to it is going to become one of the biggest single issues because it's no longer going to become an issue of of the freedom to make money it's going to become a human right to be able to have access.
@@ -1685,7 +1685,7 @@ Wow. The second question is, you know, when when physicists talk about we have, 
 Well, there are also people who say that nanotechnology, when combined with computing, would enable us to have something called a quantum computer, which literally could look outside the present reality or the present dimension, if you will, like a gigantic interdimensional Google to glean information from elsewhere virtually. Have you ever heard of that, Douglas?
 
 [02:37:37] Douglas Mulhall:  
-I have heard of it, Art, but I think you know I would even defer to you on that because I, you know, quantum mechanics I don't understand. I I've heard exactly what you have spoken about, but I tend towards the more you know conceivable practical stuff that I can at least people can understand concretely. It's definitely not outside the the realm of possibility, but I am not qualified to really comment on it.
+I have heard of it, Art, but I think you know I would even defer to you on that because I, you know, quantum mechanics I don't understand. I I've heard exactly what you have spoken about, but I tend towards the more you know conceivable practical stuff that I can at least people can understand concretely. It's definitely not outside the realm of possibility, but I am not qualified to really comment on it.
 
 [02:38:08] Art Bell:  
 Well, I am. I'll stick my neck out anywhere east of the Rockies. You're on the air with Douglas Mulhall. Hi.

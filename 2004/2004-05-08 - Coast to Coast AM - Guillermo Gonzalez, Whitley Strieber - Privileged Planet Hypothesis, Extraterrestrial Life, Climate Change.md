@@ -719,7 +719,7 @@ We have many more factors.
 Yeah, you've told me about the factors, but I mean, in numbers that the average person can understand, what then are the probabilities of intelligent life out there with your calculation?
 
 [01:01:28] Guillermo Gonzalez:  
-Yeah, we don't actually put a firm number because so we give what we think is an upper limit based on very optimistic numbers for each of the factors of about 10 percent. And so just for the galaxy, we'd say there's less than a 1 percent chance of another civilization in the galaxy, just our galaxy.
+Yeah, we don't actually put a firm number because so we give what we think is an upper limit based on very optimistic numbers for each of the factors of about 10%. And so just for the galaxy, we'd say there's less than a 1% chance of another civilization in the galaxy, just our galaxy.
 
 [01:01:49] Art Bell:  
 That makes us pretty rare.
