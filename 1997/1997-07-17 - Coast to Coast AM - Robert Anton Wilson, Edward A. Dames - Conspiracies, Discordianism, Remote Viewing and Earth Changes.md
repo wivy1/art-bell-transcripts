@@ -2046,7 +2046,7 @@ They can't do that with module one. Module one is an introductory tape. It just 
 [02:17:46] Art Bell:  
 All right, and hold tight. We're at the bottom there. We'll come back and cover all that in just a moment. From the High Desert, Ed Dames is here on CBC.
 
-[02:19:31] Ross Mitchell:  
+[02:19:31] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:19:53] Art Bell:  

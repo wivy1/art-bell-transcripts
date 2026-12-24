@@ -121,7 +121,7 @@ I just don't. I just don't see that happening. I. don't know. I think it is. It'
 [00:19:41] Art Bell:  
 It's even difficult to see the game as it's underway right now, Ambassador. Because I can't, I have not yet figured out why we're doing what we're doing. That doesn't mean to say I don't support it in view of Saddam's history, but I can't figure out why we're doing it. Ambassador, stand by. Bottom of the hour break. We'll be right back. I'm Art Bell. This is Coast to Coast AM.
 
-[00:20:31] Ross Mitchell:  
+[00:20:31] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:20:55] Art Bell:  
@@ -334,7 +334,7 @@ Yes, I'll stay another half hour, roughly another half hour. All right, by me. T
 [00:41:31] Art Bell:  
 Done deal. Stay right where you are. This is CBC.
 
-[00:42:04] Ross Mitchell:  
+[00:42:04] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:42:26] Art Bell:  
@@ -604,7 +604,7 @@ Be delighted. This is a fascinating program. I think the best one ever been on.
 [01:00:23] Art Bell:  
 Thank you so much. Very kind of you. Take care, Mr. Ambassador. All right, that's Ambassador Andrew Killgore, and he was very informative indeed. Well, what's going on in Iraq is absolutely nothing short of fascinating, and I really mean that fascinating. The one question the ambassador did not seem to answer, and I don't hold that against him, because I don't think there is a cool answer to it, or a right answer to it, and that is, what are we doing? I mean, that's a really, really good question. What are we doing? What do we? What is the mission? What do we hope to accomplish? And where does it go from here? We'll consider all of that with open lines coming up next.
 
-[01:01:47] Ross Mitchell:  
+[01:01:47] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:02:12] Art Bell:  
@@ -916,7 +916,7 @@ That I don't, I don't know. I think that that would probably be good in the case
 [01:17:52] Art Bell:  
 All right. Well, listen, I've got to break it there because we're coming up on a on the top of the hour news. What about the rest of you? You think we ought to have this guy knocked off, just gone, liquidated, sand, ashes to ashes. I'm so stuck on this thing. I don't know why. I just am. I mean, listen. That's it. We'll be right back.
 
-[01:19:20] Ross Mitchell:  
+[01:19:20] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:19:42] Art Bell:  
@@ -1021,7 +1021,7 @@ All right. Well, maybe it is. Thank you very much for the call, Art. I think the
 [01:38:38] Art Bell:  
 We'll be right back.
 
-[01:39:13] Ross Mitchell:  
+[01:39:13] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:39:37] Art Bell:  
@@ -1348,7 +1348,7 @@ Year the Cubs are going to win, and I have the feeling.
 [01:58:31] Art Bell:  
 All right, thanks very much for the call. I had a very good weekend of football betting, by the way. Three out of four, not bad, huh? The only one I missed was the the Raiders. I was I was disheartened by the Raiders' performance, and I expected more out of them in their first game of the season. The other three I called, but I just I missed that Raiders game. I I just know what happened to the Raiders. Back in Oakland, they should get mean again. Not just get penalties, but get mean. This is CBC.
 
-[01:59:39] Ross Mitchell:  
+[01:59:39] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:00:01] Art Bell:  
@@ -2104,7 +2104,7 @@ Oh, he had a chance to act two or three weeks ago.
 [02:36:38] Art Bell:  
 Ah, no, no, no, Ed, he really didn't. If you want to hold on, we'll continue this. You you hold on. We'll be back. This is CBC.
 
-[02:37:18] Ross Mitchell:  
+[02:37:18] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:37:40] Art Bell:  
@@ -2374,7 +2374,7 @@ Okay, no problem.
 [02:56:38] Art Bell:  
 Thank you. You take care. Oh well, I would have said something secret and important, but we've got to break away right now. It's a plot. We'll be right back.
 
-[02:57:22] Ross Mitchell:  
+[02:57:22] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:58:19] Art Bell:  

@@ -1051,7 +1051,7 @@ Yes, and also the skeptics in the department, the people at ARP and other places
 [01:18:24] Art Bell:  
 Well, I'm sure that's true. All right, gentlemen, stand by as the story develops. My guests are Colonel Philip J. Corso and Dr. John Alexander, and they will be back. And we have a number of questions for the Colonel with regard to his now best-selling book, The Day After Roswell. So much of our technology, from night vision, to fiber optics, to irradiated food, came directly, not from our heads, but from theirs. This is CBC.
 
-[01:19:27] Ross Mitchell:  
+[01:19:27] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
 
 [01:19:49] Art Bell:  
