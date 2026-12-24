@@ -466,7 +466,7 @@ I'm hanging in.
 [00:40:58] Art Bell:  
 All right. Good. Bryce Zabel is my guest. He is the executive producer of Dark Skies. And when we come back, you can try and pull the ganglion from his head. You're listening to the CBC Radio Network.
 
-[00:41:45] Ross Mitchell:  
+[00:41:45] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255, east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:42:07] Art Bell:  
@@ -802,7 +802,7 @@ You bet.
 [01:00:57] Art Bell:  
 Mini skirts and yes, I I use music all the time, Bryce. Hold tight. We're going to use a little of it right now to get out of here. Very good. And we'll be right back. Bryce Zabel is my guest, executive producer of Dark Skies. If you have questions, we've got answers. Stay right there.
 
-[01:01:59] Ross Mitchell:  
+[01:01:59] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [01:02:24] Art Bell:  
@@ -1153,7 +1153,7 @@ Ah, sure. I'll stick around.
 [01:21:41] Art Bell:  
 Oh, excellent. All right, Bryce Zabel is my guest. We'll be right back.
 
-[01:22:16] Ross Mitchell:  
+[01:22:16] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:22:38] Art Bell:  
@@ -1510,7 +1510,7 @@ I think J.T. is terrific. I I know that I have him for a two year contract, and 
 [01:41:07] Art Bell:  
 All right, Bryce, hang tight. We'll be right back. You're all listening to the CBC Radio Network. I'm Art Bell. Don't move.
 
-[01:41:48] Ross Mitchell:  
+[01:41:48] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:42:12] Art Bell:  
@@ -2005,7 +2005,7 @@ Thanks, Art.
 [02:02:06] Art Bell:  
 Good night. Get some sleep. Bryce Zabel from Dark Skies. Our skies have been rather bright. Something, something came down. I'm Art Bell, and this is CBC.
 
-[02:02:55] Ross Mitchell:  
+[02:02:55] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033 this is the CBC Radio Network
 
 [02:03:17] Art Bell:  
@@ -2374,7 +2374,7 @@ Right.
 [02:21:18] Art Bell:  
 All right. Take care. Yes. So there you are. And again, they don't really know what it is, and the guesses range from a meteorite, big one, to a part of a asteroid, part of a or a fragment of a comet, or something re-entering the atmosphere. Meaning, of course, meaning of course that we had sent it up first. So I don't know, but something streaked into our atmosphere tonight. What do you suppose it might have been? More talk radio to come. Stay right there.
 
-[02:22:58] Ross Mitchell:  
+[02:22:58] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [02:23:22] Art Bell:  
@@ -3604,7 +3604,7 @@ Oh yeah.
 [03:02:40] Art Bell:  
 Somehow you just don't have the voice of a creator, Purvis. Purvis, the creator. All right, Purvis, you're out of here, and so am I. For this half hour, ah man, maybe we shouldn't go to the stars. We'll be right back.
 
-[03:03:57] Ross Mitchell:  
+[03:03:57] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
 
 [03:04:19] Art Bell:  

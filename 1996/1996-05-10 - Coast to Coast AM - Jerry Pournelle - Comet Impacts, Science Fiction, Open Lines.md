@@ -10,7 +10,7 @@ From the high desert and the great American Southwest, I bid you all good mornin
 [00:19:45] Unknown Speaker 1:  
 Call.
 
-[00:20:15] Ross Mitchell:  
+[00:20:15] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:20:37] Art Bell:  
@@ -463,7 +463,7 @@ All right.
 [00:40:32] Art Bell:  
 Stay right there, Doctor Jerry Pournelle, co-author with Larry Niven of Lucifer's Hammer, one of the greatest science fiction novels of all time, and we'll be right back.
 
-[00:41:15] Ross Mitchell:  
+[00:41:15] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:41:39] Art Bell:  
@@ -1270,7 +1270,7 @@ Thank you.
 [01:21:25] Art Bell:  
 That's Doctor Jerry Pournelle, and he is the author of Lucifer's Hammer, and when I tell you that it was the first science fiction book that I read, that sort of launched me into the world of science fiction and the continuing, everlasting interest that I now have, you can believe it's true. If you have not read it, though it is out of print right now, you can probably find it in a library, in a secondhand bookstore. Scrounge around, talk to your friends, get a copy of it. It is as good today, as good a read today as it was when it was brand new on the shelf. That's all I can say about it. That's of course an incredible man with an incredible. I'm glad to have had the opportunity to interview him, and we will do it again. Lucifer's Hammer, co-authored by Dr. Jerry Pournelle, who says he could take us back to the moon. He could put a colony on the moon for $2 billion, which is by a factor of many times less than it would cost NASA. We'll be right back.
 
-[01:23:03] Ross Mitchell:  
+[01:23:03] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:23:28] Art Bell:  
@@ -1561,7 +1561,7 @@ Yeah, well, that's true. That's true.
 [01:39:23] Art Bell:  
 All right, my friend, I thank you for the call and the update. So there you have it, ladies and gentlemen. There is apparently now existing, if you believe what you heard, a photograph of a chupacabra, which this caller in Mexico says drowned. Woof! Are these not strange times we live in? They really are. All right, I'm reserving away. Doggone it! Hear me. This line for people in the Virgin Islands because I know you had a 5.4 earthquake in the Caribbean. I want to hear about it. Where was it? How much shaking went on? What's going on in the Caribbean? So if you're in the U.S. Virgin Islands, call me now. Everybody else, don't call me. But if you're in the U.S. Virgin Islands, call me now at area code 702-727-1222. And one other item again. My wife chatting on America Online right now in the ParaScope section. The way you get there is just go into AOL and hit keyword, type in ParaScope, P-A-R-S-C-O-P-E. When you get to the ParaScope area, you want to go to the Grassy Knoll chat room. I wonder who thought up that name, the Grassy Knoll chat room. I love that. And there will be my wife Ramona chatting away with people answering very embarrassing questions about me, which probably will come echoing back to me on the program. Mr. Buddha Belly will be back shortly. You're listening to the American CBC Radio Network. I'm Art Bell. Stay right where you are. Freeze.
 
-[01:42:08] Ross Mitchell:  
+[01:42:08] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:42:31] Art Bell:  
@@ -2185,7 +2185,7 @@ Yeah, because I'll be going off the air.
 [02:02:23] Art Bell:  
 Well, I don't know. I would say call your radio station and say hold that sucker over because we want to see, we want to hear the Hoagland-Mitchell debate. That's going to be classic stuff coming up Wednesday at 1:00 a.m. Both parties have agreed. Dr. Edgar Mitchell and Richard C. Hoagland, look out!
 
-[02:03:11] Ross Mitchell:  
+[02:03:11] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:03:35] Art Bell:  
@@ -2827,7 +2827,7 @@ Best I can do.
 [02:40:15] Art Bell:  
 Sorry. Super chupa egg. That's pretty good, actually. Thank you very much for the call. Doctor Pournelle, who we had as a guest. I said you really ought to have an M one A one. If there really is this big five-foot egg, a turret should be pointed straight at it. When it begins to crack, you have options. You know, this is CBC. We'll be right back.
 
-[02:41:08] Ross Mitchell:  
+[02:41:08] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:41:30] Art Bell:  

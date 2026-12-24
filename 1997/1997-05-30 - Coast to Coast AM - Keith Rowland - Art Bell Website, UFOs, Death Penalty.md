@@ -211,7 +211,7 @@ Okay. At the time you went to a break and you were going to talk to this fella t
 [00:18:54] Art Bell:  
 Oh no! Look, these thank you. These objects, these things in our skies, are being seen by people all over the place, and it is becoming a daily occurrence. Isn't there something about things in our skies to watch for in the final days? Mm hmm. I believe there is. This is CBC.
 
-[00:19:57] Ross Mitchell:  
+[00:19:57] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now here again, Art Bell.
 
 [00:20:22] Art Bell:  
@@ -595,7 +595,7 @@ Yeah, I guess you're right. I'm sorry, but I had done some reading, and it was a
 [00:40:14] Art Bell:  
 I've heard of No Eyes somewhere. I've got to run. I'm here at the top of the hour, and we're going to take a break, and then we're going to bring Keith Rowland on the air. Keith Rowland is a fellow who does the magic on my website. Should be a lot of fun. There's a story to be heard here. All stems from the first of April. I'm Art Bell, and this is CBC.
 
-[00:41:08] Ross Mitchell:  
+[00:41:08] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033 this is the CBC Radio Network
 
 [00:41:30] Art Bell:  
@@ -1114,7 +1114,7 @@ Okay, thanks.
 [01:20:24] Art Bell:  
 Thank you. All right, Keith Rowland is my guest. We're talking about the website. We'll be right back.
 
-[01:21:01] Ross Mitchell:  
+[01:21:01] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
 
 [01:21:24] Art Bell:  
@@ -1513,7 +1513,7 @@ Okay, good night.
 [01:38:23] Art Bell:  
 All right, that's Keith Rowland. He's my webmaster, and let me tell you, we just answered a lot of questions for a lot of people, and probably created others. Anyway, there it is. He's the guy who does what he does-that magic up on the net. I'm Art Bell, and this is the American Independent CBC Radio Network.
 
-[01:39:23] Ross Mitchell:  
+[01:39:23] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:39:47] Art Bell:  
@@ -1939,7 +1939,7 @@ They give you kind of a runaround. So some of our listeners might want to call r
 [01:58:28] Art Bell:  
 You're right. I mean, there's no question about it. That's why we did that program. This is one of those things that goes on, not universally, but a lot of it does go on. Be aware of it. It is the truth. It wasn't presented to be sensational. It was presented so that you might know the truth, and so that you individually, if you don't want that to occur to your animal, can make other arrangements, at least as a beginning. From the High Desert, this is CBC.
 
-[01:59:40] Ross Mitchell:  
+[01:59:40] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:00:17] Art Bell:  
@@ -2197,7 +2197,7 @@ Well, we have Miramar Naval Air Station here, and I don't know if many of the li
 [02:16:15] Art Bell:  
 Well, I believe it. I believe it, and we will have Richard Sauder on the show again, and we'll talk more about that. It's a fascinating topic. By the way, one quick mention only tonight: my book is selling out now quickly, the second printing. I'm still autographing copies of the Quickening, but that process will come to an end. I don't know. I can't tell you when. Shortly, if you want a first edition autographed copy of the Quickening, I would urge you not to wait and continue to try to get through until you do. The number to call to get it is 1-800-864-7991. Let me give it again. The book is the Quickening, and you can get an autographed first edition copy by calling 1-800-864-7991, and you can call 24 hours a day, and that includes right now. If you're unable to get through or hold long enough to get your order made, all I can say is try later, and you should do it soon. I'm Art Bell, and this is CBC.
 
-[02:18:01] Ross Mitchell:  
+[02:18:01] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:18:25] Art Bell:  
@@ -2539,7 +2539,7 @@ Absolutely.
 [02:37:50] Art Bell:  
 That's how I pick my guests. You know I try to find interesting people, and if they're interesting, who cares who they are, where they're from, what their religion or skin color is? Who cares? Not me. I appreciate the call, sir. We've got a break here at the top of the hour. I'm Art Bell, and this is CBC.
 
-[02:38:38] Ross Mitchell:  
+[02:38:38] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:39:01] Art Bell:  
@@ -2947,7 +2947,7 @@ Sure, do.
 [02:56:22] Art Bell:  
 All right, stand by. We'll come right back to you from the High Desert. This is CBC.
 
-[02:57:03] Ross Mitchell:  
+[02:57:03] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:57:28] Art Bell:  

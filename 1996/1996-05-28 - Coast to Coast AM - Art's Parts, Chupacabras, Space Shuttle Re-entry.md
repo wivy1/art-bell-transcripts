@@ -9,7 +9,7 @@ From the high desert in the great American Southwest, I bid you all good evening
 [00:21:18] Ross Mitchell:  
 This is CBC.
 
-[00:21:51] Ross Mitchell:  
+[00:21:51] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:22:15] Art Bell:  
@@ -525,7 +525,7 @@ Okay, I'll hold on for a couple minutes.
 [00:43:32] Art Bell:  
 Well, it's going to have to be more than a couple, so maybe you better try calling us back. All right, since we cut you off, if you can get through again, we'll put you back on. You're listening to the CBC Radio Network.
 
-[00:43:43] Ross Mitchell:  
+[00:43:43] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:44:36] Art Bell:  
@@ -1303,7 +1303,7 @@ Well, it may be just a matter of where you live, and you know, a little bit of a
 [01:25:17] Ross Mitchell:  
 This is CBC.
 
-[01:25:48] Ross Mitchell:  
+[01:25:48] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:26:13] Art Bell:  
@@ -1877,7 +1877,7 @@ I imagine, and I would encourage any of your guests to get biological data about
 [01:44:29] Art Bell:  
 All right, sir. Thank you very much for the call. That's a good suggestion, and eventually we're going to figure out what's going on with this chupacabra thing. I don't have the answers. I don't know if the photograph on my web page is a real one. I can tell you this: it's weird. It's very, very weird, and it's scary. You know, it's just go take a look. You know, if you've got a computer, take a look. If not, we'll get it on the, get it into the newsletter, the next issue of the newsletter. At any rate, once again, the picture of the chupacabra that everybody seems to want. Even if it isn't real, it's scary as hell. You'll love it. It's `www.artbell.com`. That's my web address. You're listening to the CBC Radio Network.
 
-[01:45:52] Ross Mitchell:  
+[01:45:52] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network,
 
 [01:46:15] Art Bell:  
@@ -2777,7 +2777,7 @@ Well, they they said that the neurologist said that apparently the way it was de
 [02:23:49] Art Bell:  
 Well, that that depends on the fist, sir, that is delivering it. Thank you very much, but I don't buy into that for a second. That's bunk. There's plenty of black people out there have made 20 and 30 words a minute, so it just, it just isn't true. We'll be back. You're listening to the CBC Radio Network.
 
-[02:24:43] Ross Mitchell:  
+[02:24:43] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:25:08] Art Bell:  
@@ -3173,7 +3173,7 @@ All right, I know of nowhere where you can buy it, but listen to this, the Chupa
 [02:44:35] Unknown Speaker 1:  
 CBC.
 
-[02:45:05] Ross Mitchell:  
+[02:45:05] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:45:28] Art Bell:  
@@ -3598,7 +3598,7 @@ Huh.
 [03:03:17] Art Bell:  
 Well, sir, all right. A very interesting premise, but I actually disagree with you, and for that matter, so does Bob Dole. I've been to China. I've seen communist China, and I really have got to tell you a couple things. One is, much as we might like to lock them out, get tough, even cut off our relationship with China, we can't do that. We can't afford to do it, and I don't think any major country in the world right now can afford to do it, and if you had been to China, you would understand why. It's a tough pill to swallow politically, but I admire Bob Dole for actually going along with Bill Clinton with regard to China, because to do anything else would be insane.
 
-[03:04:30] Ross Mitchell:  
+[03:04:30] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [03:04:54] Art Bell:  

@@ -190,7 +190,7 @@ We- That we are working on, as a matter of fact. That Shoemaker interview will b
 [00:19:58] Art Bell:  
 All right, hold that thought. We'll be right back to you. Jim Forbes, senior correspondent for Strange Universe, is my guest. I'm Art Bell, and this is CBC.
 
-[00:20:51] Ross Mitchell:  
+[00:20:51] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:21:15] Art Bell:  
@@ -459,7 +459,7 @@ And we're doing a weekly space report. One, our audiences demanded it. Frankly, 
 [00:40:49] Art Bell:  
 I want to ask you about asteroids because, of course, there was just this big movie, and there's also some recent news that we just barely got missed by a real asteroid, 250,000 miles or something like that, not long ago. So, Jim, hold tight. We'll be right back, and we will get to the phones. I'm Art Bell. My guest is Strange Universe's Jim Forbes. He's their top dog correspondent. We'll be right back.
 
-[00:41:48] Ross Mitchell:  
+[00:41:48] Ross Mitchell (recording):  
 Call Art Bell toll-free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:42:10] Art Bell:  
@@ -726,7 +726,7 @@ This new asteroid thing is kind of like the latest threat.
 [01:01:20] Art Bell:  
 The yeah, I've got you, Jim. He makes a good point. We'll address it when we get back. It's the bottom of the hour, but I guess we do need an enemy, a threat, and without it, we seem directionless. I wonder what that says about us. We'll be right back from the high desert. This is the CBC Radio Network.
 
-[01:02:12] Ross Mitchell:  
+[01:02:12] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:02:37] Art Bell:  
@@ -1100,7 +1100,7 @@ Sure.
 [01:21:32] Art Bell:  
 All right, done deal. Then we'll be right back.
 
-[01:22:38] Ross Mitchell:  
+[01:22:38] Ross Mitchell (recording):  
 Call Art Bell toll-free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:23:00] Art Bell:  
@@ -1442,7 +1442,7 @@ I have not, and it is absolutely a place I need and want to go very much.
 [01:42:20] Art Bell:  
 Well, that makes the two of us. I'm just I'm compelled to go, and I am going in October, and I'm looking forward to that. All right, bottom of the hour, we'll be right back. Jim Forbes from Strange Universe is my guest. I would ask you to go and get a pen and a pencil because I want to tell you about a cruise that we're going to be taking when we get back. Very special one up to Alaska, and I haven't been here for a couple of days, as you know. I've been under weather, so we'll come back and do that in a moment. This is CBC.
 
-[01:43:21] Ross Mitchell:  
+[01:43:21] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:43:45] Art Bell:  
@@ -1812,7 +1812,7 @@ Goodbye, Jim. See you later.
 
 That's Jim Forbes from Strange Universe. I'm Art Bell, and we will be back to a couple hours of open line talk radio if I last. Stay right there.
 
-[02:03:01] Ross Mitchell:  
+[02:03:01] Ross Mitchell (recording):  
 Call Art Bell toll-free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:03:23] Art Bell:  
@@ -2163,7 +2163,7 @@ Well, you know, they should have had like people, you know, praying or praying f
 [02:20:13] Art Bell:  
 Well, they actually depicted people, Phil. I thought in a very realistic manner. They were doing what people usually do under those circumstances. I saw pictures of them carrying out television sets, and stereos, and whatever else they could glom their hands onto. Didn't you see that? They were looting. They were doing what people do under circumstances like that, Phil. They looted. Did they get down on their hands and knees and pray to God? Well, they didn't show any of that. They did show the looting, though. You can imagine that would certainly go on. Listen, everybody, don't forget we're going to Alaska. If you want to go with us, you've got to act quickly. You cannot wait. There are two numbers. East of the Rockies, call in the morning, 800-633-2732. West of the Rockies, 1-800-848-7120. This is CBC.
 
-[02:22:00] Ross Mitchell:  
+[02:22:00] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:22:24] Art Bell:  
@@ -2553,7 +2553,7 @@ This is a special little version I made up for you. Heard that the other day, an
 [02:41:05] Art Bell:  
 Anyway, we're gonna break here at the top of the hour, and I've got all kinds of Quickening-related items, things that I've been collecting during the last few days while I've been under the weather, people have been sending me those, so we'll try and get those on the air. We're going to remain with open lines the remainder of this evening. Don't forget Friday night, Saturday morning, right here. Dr. Steven Greer of CSETI is going to be my guest, and that's one you're not going to want to miss from the High Desert. This is the American CBC Radio Network. Don't touch that dial.
 
-[02:42:23] Ross Mitchell:  
+[02:42:23] Ross Mitchell (recording):  
 Call Art Bell toll-free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:42:45] Art Bell:  
@@ -3057,7 +3057,7 @@ Okay. Is there any chance to retrieve their number so I can call them?
 [02:59:58] Art Bell:  
 To retrieve the number? No, you know I don't hang on to those numbers. All you can do is order a copy of that program, and you can do that by calling 1-800-917-4278. That's 1-800-917-4278. It's good 24 hours a day.
 
-[03:00:54] Ross Mitchell:  
+[03:00:54] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:01:19] Art Bell:  

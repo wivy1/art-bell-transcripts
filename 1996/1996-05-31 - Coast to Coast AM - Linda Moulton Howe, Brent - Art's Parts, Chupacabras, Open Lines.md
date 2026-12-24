@@ -157,7 +157,7 @@ Yeah, and but it comes down to this issue of what could account for such huge de
 [00:18:13] Art Bell:  
 All right. Well, let's stop now. We had examined the exterior of it and found it to be essentially pure aluminum. And at that at that point, we had only looked at the outside. That's when you called me and said, "Hey, we want to be able to do, or can we have your permission to do a destructive test?" In other words, obviously at this point, it might have been a bad alloy. Remember, we talked about that some other metal inside that would account for this incredible weight difference. And so I authorized a destructive test. And when we come back, we'll talk about what happened. It's interesting. Stay right where you are. My guest is Linda Moulton Howe. I'm Art Bell from the Great American Southwest High Desert. This is CBC.
 
-[00:19:27] Ross Mitchell:  
+[00:19:27] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
 
 [00:19:49] Art Bell:  
@@ -357,7 +357,7 @@ Yeah.
 [00:41:08] Art Bell:  
 Man, that thing's ugly. All right, Linda, stay where you are. We'll be right back. Linda Moulton Howe is my guest. This is CBC.
 
-[00:41:47] Ross Mitchell:  
+[00:41:47] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:42:11] Art Bell:  
@@ -453,7 +453,7 @@ Yeah,
 [01:00:43] Art Bell:  
 Hold the story, Linda, and we're going to take a break, and we've got to eventually get to the phones here. I want to let people ask questions, so stay right there. We'll be right back from the High Desert. You're listening to a fascinating Coast to Coast AM. I'm Art Bell. More in a moment.
 
-[01:01:37] Ross Mitchell:  
+[01:01:37] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
 
 [01:01:58] Art Bell:  
@@ -718,7 +718,7 @@ They've got to try now some tests that could look at the crystal structure, that
 [01:21:31] Art Bell:  
 Unless the big unless. All right, hold on, Linda. We'll be right back.
 
-[01:22:06] Ross Mitchell:  
+[01:22:06] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:22:30] Art Bell:  
@@ -1026,7 +1026,7 @@ And as far as I'm concerned, as far as the the scientist who has gone back and r
 [01:41:39] Art Bell:  
 All right, Linda, time wise, we've got to hold it. Stay right there. We'll be right back.
 
-[01:42:15] Ross Mitchell:  
+[01:42:15] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:42:37] Art Bell:  
@@ -1320,7 +1320,7 @@ Take care.
 [02:02:58] Art Bell:  
 Good night.
 
-[02:03:25] Ross Mitchell:  
+[02:03:25] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:03:49] Art Bell:  
@@ -1530,7 +1530,7 @@ All right. I have your address, and in the next three or four days, Mr. Bell, I'
 [02:21:35] Art Bell:  
 Well, I'm not sure of that at all. Now you're jumping to conclusions. There are no such writings on the parts that I have, sir. And if you want to communicate with me privately, you're welcome The evidence that we have, the good, hard scientific evidence, has now been presented to you. If you were able to assimilate it, and it is very serious. It is very serious regarding these parts. So, I don't want to jump into the area of speculation about something that simply isn't. If you have some parts with some sort of writings, that's fine. But when you referred to the scientists doing the work on the parts that we have, with the dynamic results obtained so far, there are no writings, and I don't want to lead anybody to believe there are. All right, we're going to break here at the bottom of the hour, and we'll be right back. You're listening to the CBC Radio Network. I'm Art Bell. Ask me if I'm happy to have these parts, and I'll tell you, it's indeed a mixed blessing. Stay right there.
 
-[02:23:06] Ross Mitchell:  
+[02:23:06] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:23:27] Art Bell:  
@@ -1796,7 +1796,7 @@ Well, anyway, did you know that you were going to be a part of
 [02:42:58] Art Bell:  
 That? I don't know that I am. This whole thing is driving me nuts. Maybe I am. I mean, you know, who knows, sir? Maybe I am. You're absolutely right. Thank you. You're listening to the CBC Radio Network.
 
-[02:43:41] Ross Mitchell:  
+[02:43:41] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:44:05] Art Bell:  
