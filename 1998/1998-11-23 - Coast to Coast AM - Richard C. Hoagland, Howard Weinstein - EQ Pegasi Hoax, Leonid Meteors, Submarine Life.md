@@ -3007,7 +3007,7 @@ East of the Rockies, you're on the air with Howard Weinstein. Hi.
 [02:44:32] Caller 20:  
 Good morning, Art.
 
-[02:44:33] Ross Mitchell:  
+[02:44:33] Ross Mitchell (recording):  
 First-time callers, call area 702-727-1222.
 
 [02:44:39] Art Bell:  

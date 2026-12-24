@@ -1458,7 +1458,7 @@ Yeah, yeah, I'm asking you more or less like as far as you know the population n
 [01:19:10] Art Bell:  
 You're really confusing me, sir. Do you have-
 
-[01:19:12] Ross Mitchell:  
+[01:19:12] Ross Mitchell (recording):  
 First time callers call area 702-727-1222.
 
 [01:19:17] Lia Marie Danks:  
