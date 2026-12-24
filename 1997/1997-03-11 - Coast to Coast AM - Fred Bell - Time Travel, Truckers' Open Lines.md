@@ -4066,13 +4066,13 @@ Ah, pretty cool, huh?
 It is. I figured I would. I'd look at the ones that have clever names and have a look at them. And
 
 [03:13:52] Art Bell:  
-My favorite, listen, the one you got to look at is the fifty-foot cat.
+My favorite, listen, the one you got to look at is the 50-foot cat.
 
 [03:13:56] Caller 56 (Rob):  
 Oh, I never saw that one.
 
 [03:13:57] Art Bell:  
-Oh yeah, you got to look at the fifty-foot cat.
+Oh yeah, you got to look at the 50-foot cat.
 
 [03:14:00] Caller 56 (Rob):  
 Okay, I'll do that. But anyway, I go through like the first, first five or six, and I'm skipping every other one, just look at the ones with the clever names, and and everyone's good. And then I went back to you know the first ten, and and they're all great. It's amazing. give any give any thought to the year 1999, everything is going to be brown. There's going to be like no greens. It's all going to be brown, browns and grays.

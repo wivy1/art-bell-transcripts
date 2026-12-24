@@ -1003,7 +1003,7 @@ Baby.
 My guest is Dr. Carl Edward Baugh. He's a creationist, big time man, popped here along with the Earth and everything else that is six thousand years ago. Hardcore, huh? So obviously I'm going to want a lot of you on the other side, and I have feeling I wouldn't have a hard time getting that. We'll get phone lines open as soon as possible because I think it's going to be very interesting, very interesting.
 
 [01:27:35] Art Bell:  
-All right, once again, Dr. Carl Edward Baugh. Dr. Baugh, we have now a revived Hubble telescope, and you know it's our it's our deep space version that we have in orbit that is able to look back in time. You know you mentioned light and God and light and the word light and all that. They can look back. They say 15 billion years and maybe a little better better than that right now with with the newly revived telescope. At least that far, 15 billion years. Now you're maintaining that everything was was created six thousand years ago, and they're saying they can look back 15 billion years. That's a big big difference.
+All right, once again, Dr. Carl Edward Baugh. Dr. Baugh, we have now a revived Hubble telescope, and you know it's our it's our deep space version that we have in orbit that is able to look back in time. You know you mentioned light and God and light and the word light and all that. They can look back. They say 15 billion years and maybe a little better better than that right now with the newly revived telescope. At least that far, 15 billion years. Now you're maintaining that everything was was created six thousand years ago, and they're saying they can look back 15 billion years. That's a big big difference.
 
 [01:28:20] Carl Edward Baugh:  
 Yes, very interesting. Let's explore that.

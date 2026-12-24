@@ -446,7 +446,7 @@ Right.
 Not only will it be worth money, but as the economy gets in trouble, it's it'll be really worth a lot more money, or a lot more trading power, or whatever is left of an economic system when the paper money ceases to be of great value.
 
 [00:35:07] Andrew Gause:  
-That's right. Everyone knows the golden rule. That's right. Whoever has the gold makes the rules. And in a system where there's financial chaos everywhere, and people are losing their shirts to stocks and bonds and other paper-type investments, tangibles shine. And and the person who has those tangibles will be able to swoop in and take advantage of bargains. I mean, I remember in 1980, entire houses trading hands for $2,000 in silver quarters, or for a couple of twenty-dollar gold pieces.
+That's right. Everyone knows the golden rule. That's right. Whoever has the gold makes the rules. And in a system where there's financial chaos everywhere, and people are losing their shirts to stocks and bonds and other paper-type investments, tangibles shine. And and the person who has those tangibles will be able to swoop in and take advantage of bargains. I mean, I remember in 1980, entire houses trading hands for $2,000 in silver quarters, or for a couple of $20 gold pieces.
 
 These are the types of trades that you'll be able to take advantage of if you've properly positioned yourself. Now, if you're like everybody else in stocks and bonds, you'll be trying to get out with with what's left of your skin. So, take a portion of your wealth and move it over to what the Constitution says is money, and that's gold or silver coins. I publish some booklets. Are you know? I'll give them away to any of your listeners who use your name. Educate yourself, find out what's going on out there, and then take action to protect yourself.
 
@@ -2215,7 +2215,7 @@ Right.
 In terms of mail-order gold, I'm such a skeptic. How do I know, or how do I check out that I didn't get back like gold-plated lead?
 
 [02:19:01] Art Bell:  
-Well, when you buy, for example, a double eagle, which is a U.S. mint twenty-dollar gold piece,
+Well, when you buy, for example, a double eagle, which is a U.S. mint $20 gold piece,
 
 [02:19:11] Caller 26 (Tom):  
 Correct.
@@ -2236,7 +2236,7 @@ Okay. Well. All right. Well. Again, I owe you big, and I appreciate your show. I
 Thanks for the call, sir. Yes, Sir.
 
 [02:19:41] Art Bell:  
-Take care. Sure. That is when the U.S. printed real, honest-to-God gold money, twenty-dollar gold pieces, a real solid ounce of gold. Art Bell, hello again. Now here's a weird one for you. This is the crow in Wenatchee. Art, did you know I can hold my breath for four and one half minutes without having to take a breath? Swimming is one of my favorites. Now on to my point. I'm beginning to get weird visions. They're frightening me. They're not always pleasant. I saw my death, a real death, total inky blackness. Well, Cersei, you hold your breath for four and a half minutes. You're going to see inky blackness. I'm also starting to have strange experiences with electronic devices. Check this out. Lately, I've been able to say what song is going to be played on the radio before I turn it on. I've also noticed that when I don't like a show or an ad on TV, the white noise and snow becomes unbearable. This is the first time something like this has happened to me. Do you have any advice for me? Remember a girl named Carrie? This sounds like a guy named Carrie. Remember Carrie? Sir, I don't have any advice for you. I would stop holding my breath for four and a half minutes. That's as far as I'm willing to go. And people who do that tend to see inky blackness. Wildcard line, you're on the air. Hi.
+Take care. Sure. That is when the U.S. printed real, honest-to-God gold money, $20 gold pieces, a real solid ounce of gold. Art Bell, hello again. Now here's a weird one for you. This is the crow in Wenatchee. Art, did you know I can hold my breath for four and one half minutes without having to take a breath? Swimming is one of my favorites. Now on to my point. I'm beginning to get weird visions. They're frightening me. They're not always pleasant. I saw my death, a real death, total inky blackness. Well, Cersei, you hold your breath for four and a half minutes. You're going to see inky blackness. I'm also starting to have strange experiences with electronic devices. Check this out. Lately, I've been able to say what song is going to be played on the radio before I turn it on. I've also noticed that when I don't like a show or an ad on TV, the white noise and snow becomes unbearable. This is the first time something like this has happened to me. Do you have any advice for me? Remember a girl named Carrie? This sounds like a guy named Carrie. Remember Carrie? Sir, I don't have any advice for you. I would stop holding my breath for four and a half minutes. That's as far as I'm willing to go. And people who do that tend to see inky blackness. Wildcard line, you're on the air. Hi.
 
 [02:21:27] Caller 27 (Bob):  
 Good morning, Art. How are you?

@@ -919,7 +919,7 @@ Some of the other types of adventures. I mean, we just talk about the animals an
 Several of whom, no doubt, approached his girlfriend, aren't?
 
 [01:57:14] Peter von Puttkamer:  
-And and he's and he's this Swiss guy, and he's very affable, and he goes down to the Amazon tributary and plays his twenty-foot alpenhorn for us. He says, "Oh yes, you must hear my horn," you know. We go, "Oh, very nice. Of course, we'll listen to you, Mister Killer Murderer." Yeah, and then people are telling us stories. You know, when Frederick over there, he was called in to help resolve a prison uprising. He he he personally they they. There was an uprising in a local prison, and he went in with some of the Venezuelans and killed over a hundred people in a prison uprising.
+And and he's and he's this Swiss guy, and he's very affable, and he goes down to the Amazon tributary and plays his 20-foot alpenhorn for us. He says, "Oh yes, you must hear my horn," you know. We go, "Oh, very nice. Of course, we'll listen to you, Mister Killer Murderer." Yeah, and then people are telling us stories. You know, when Frederick over there, he was called in to help resolve a prison uprising. He he he personally they they. There was an uprising in a local prison, and he went in with some of the Venezuelans and killed over a hundred people in a prison uprising.
 
 [01:57:54] Art Bell:  
 Oh my God!
