@@ -1388,7 +1388,7 @@ Well, all right. Professor Ward's book is "Life as We Do Not Know It." Is that c
 Well, that's an older one. No, the one I've got out now is called "Under a Green Sky." Just came out two weeks ago.
 
 [02:03:18] Art Bell:  
-Under a Green Sky is-is that actually what we would eventually get-a green sky?
+Under a Green Sky. Is that actually what we would eventually get-a green sky?
 
 [02:03:24] Peter Ward:  
 Yeah, that title comes from again. I was talking to David Battisti, a really great modeler, and we were talking about what the future will look like in a globally warmed world. And he was telling me about up in the Arctic, things will really be different because in a globally warmed world, his calculations show the clouds will be higher than they are now, in a position that they do not exist. He said, "If you look up in the sky in the Arctic, you would never see a truly clear day." And the other deal, he said, "Look, you know, I suspect the sky would take on a greenish tint. The sun running through those very high clouds would probably subtly change the color." I mentioned this to my book editor, and they jumped all over that. They said, "You mean the sky is going to change color?" And I said, "Well, this guy thinks so." Well, they ran with it anyway. I think it's kind of fun, anyway, isn't it?
