@@ -1312,7 +1312,7 @@ Now you got to watch. Now Australia and Georgia were first settled.
 [01:34:22] Art Bell:  
 I know. I know. Maybe we could just sell them this record to the top of the hour. Send it to them on a spaceship.
 
-[01:36:30] Ross Mitchell:  
+[01:36:30] Ross Mitchell (recording):  
 Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:37:05] Art Bell:  

@@ -1310,10 +1310,10 @@ There would be no way, short of a robot that could do the opening and examinatio
 Exactly.
 
 [01:36:24] Art Bell:  
-It has never been opened. Nope.
+It has never been opened.
 
 [01:36:26] Richard C. Hoagland:  
-As far as we know, and in fact, I can sit here tonight, and I am almost certain that in fact they haven't been in there.
+Nope. As far as we know, and in fact, I can sit here tonight, and I am almost certain that in fact they haven't been in there.
 
 [01:36:32] Art Bell:  
 Okay. And

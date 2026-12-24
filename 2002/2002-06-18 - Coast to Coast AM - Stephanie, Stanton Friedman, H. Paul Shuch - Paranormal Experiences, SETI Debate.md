@@ -1679,7 +1679,7 @@ More details than you disagree with with regard to Stan?
 Oh, I'd say it's on a par.
 
 [01:52:08] Art Bell:  
-Okay, that's as close as we're going to get, I guess. So the the major differences between Stan and yourself would be
+Okay, that's as close as we're going to get, I guess. So the major differences between Stan and yourself would be
 
 [01:52:17] H. Paul Shuch:  
 In how we choose to apply our limited resources. I am schooled as a radio astronomer. I am a lifelong radio amateur. I like building antennas and receivers, and I'm good at it. And this is an area where I can physically design and experiment and test hypotheses. I don't know how to design an experiment to cause an extraterrestrial spacecraft to land in my yard, but I do know how to design an experiment to cause extraterrestrial photons to land in my yard. So that's what I concentrate on.
