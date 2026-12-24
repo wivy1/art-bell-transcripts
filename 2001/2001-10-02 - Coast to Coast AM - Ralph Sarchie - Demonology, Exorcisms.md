@@ -1804,7 +1804,7 @@ Exactly. So you would know you were in its presence. There would be no question 
 Well, you know that depends on if the spirit wants you to recognize it. Most of the time, they hide. They don't. They operate under the cover of darkness. Archbishop Fulton Sheen said the devil is most powerful when he is denied. That is one of his one of the ways that he operates, you know, in humanity. And you know, Father Martin definitely concurred with that. He said that that was one of the greatest ploys that he ever pulled off is that people actually deny his existence. So they will. They will try to hide. They won't. They don't want to prove to other people that they do exist. Because what that what is that going to do? It's going to put that person right into church.
 
 [02:17:27] Art Bell:  
-That's right, Sergeant. We're out of time. Your book is fantastic. Beware of the Night. By the way, instead of the hundreds of thousands, you're now at 164 on `Amazon.com`. I don't know how to thank you for being here tonight, and I definitely want to thank everybody in the 46th for allowing you to be here, giving you the night off.
+That's right, Sergeant. We're out of time. Your book is fantastic. Beware of the Night. By the way, instead of the hundreds of thousands, you're now at 164 on `amazon.com`. I don't know how to thank you for being here tonight, and I definitely want to thank everybody in the 46th for allowing you to be here, giving you the night off.
 
 [02:17:46] Ralph Sarchie:  
 Thanks very much, Art. It was my pleasure.
