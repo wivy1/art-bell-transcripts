@@ -1,11 +1,11 @@
 **Program:** Coast to Coast AM  
 **Date:** 1998-07-10  
 **Host:** Art Bell  
-**Guest:** Benjamin Crème  
+**Guest:** Benjamin Creme  
 **Topics:** Maitreya, Open Lines
 
 [00:00:32] Art Bell:  
-From the high desert and the Great American Southwest. I bid you all good evening, or good morning, as the case may be, depending on your time zone. From the Tahitian and Hawaiian island chains out west, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and worldwide on the ever-growing (boy, is it growing!) Internet. Hello there, I'm Art Bell, and this is Coast to Coast AM. We were going to have tonight a celebration of attaining the 400th affiliate. Can you believe it? That's right. Officially now, 400. We are going to have that celebration sometime next week, probably toward the end of next week—a Thursday, a Friday, something next week. But in case you're curious, we have done. It's the 400 mark, and we try to observe in some small but official way each century mark of affiliates. So we're going to be doing that next week. Now, also next week, Tim Cannon will be here to update the chat club, which are not fan club situation, the ever-growing chat clubs across America. So that'll be that'll also be next week at some point. We're going to speak with Benjamin Crème. He's a very interesting man who is saying now that Maitreya, brother Maitreya, is here on Earth now. Actually, here on Earth now. That Maitreya will be recognized by Christians as Christ, Jews as the Messiah, Muslims, and so forth and so on. You get the idea. In other words, the big guy is here now, and a lot of people have wanted me to have him on, and so we shall. Quite a coup actually to get him on the air. He's here in America doing a speaking tour.
+From the high desert and the Great American Southwest. I bid you all good evening, or good morning, as the case may be, depending on your time zone. From the Tahitian and Hawaiian island chains out west, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and worldwide on the ever-growing (boy, is it growing!) Internet. Hello there, I'm Art Bell, and this is Coast to Coast AM. We were going to have tonight a celebration of attaining the 400th affiliate. Can you believe it? That's right. Officially now, 400. We are going to have that celebration sometime next week, probably toward the end of next week—a Thursday, a Friday, something next week. But in case you're curious, we have done. It's the 400 mark, and we try to observe in some small but official way each century mark of affiliates. So we're going to be doing that next week. Now, also next week, Tim Cannon will be here to update the chat club, which are not fan club situation, the ever-growing chat clubs across America. So that'll be that'll also be next week at some point. We're going to speak with Benjamin Creme. He's a very interesting man who is saying now that Maitreya, brother Maitreya, is here on Earth now. Actually, here on Earth now. That Maitreya will be recognized by Christians as Christ, Jews as the Messiah, Muslims, and so forth and so on. You get the idea. In other words, the big guy is here now, and a lot of people have wanted me to have him on, and so we shall. Quite a coup actually to get him on the air. He's here in America doing a speaking tour.
 
 [00:02:49] Art Bell:  
 Listen, we're really having a cool crop circle season. There is yet another crop circle. Ah, this one appeared on July ninth. It is East Field, Alton Barnes, Wiltshire, in Great Britain. They're calling it the snowflake for obvious reasons. You're going to want to go right up to my website and take a look. These things are absolutely astounding, and you can go down the page from this one and see the other ones that have appeared in recent days. The crop circle phenomenon in Great Britain is underway, full strength. So there you are. I thought you would want to know about that. It really is quite a big deal. They're beautiful. What they mean, we still don't know. Of course, Doug Ruby thinks he knows, and I have a feeling Doug Ruby might be right. Let's see in the news. What is in the news? Well, first item in the news is the Bell's air conditioning system is once again working. You have no idea what I've been through for the last couple of days. It's like the nightmare on Elm Street, only here in Pahrump, Nevada. But all is well. This all began. I'll tell you how it happened. It all began as—as you know, we get a tremendous heat here in the desert. Matter of fact, it's been going regularly to 105 and above for the last couple of weeks. Now, I have so much electronic equipment here that when the air conditioning does—when there is a problem, the temperature immediately soars to unbelievable levels here in the studio and the another room where there's equipment, and I mean it just right up through the roof. This all began as a simple exercise. I thought, why not change a four-ton air conditioner into a five-ton air conditioner, getting additional buffering and cooling, being able to sleep more soundly in the afternoon when the sun would beat on the western part of the house. Seemed like a simple thing to do. Without laboring you with all of the details. You don't want to know, believe me. Suffice to say, you replace one thing, and then you find out you have to replace another, which necessitates the replacement of another, and another, to handle the increased volume. Anyway, it was kind of a nightmare, but it's all done now and done well, I believe, and so that's over. I hope. Knock on wood. It was really something. So that's done, and hopefully we're back without problems now. Now, in China, 234 people have just been killed By floods in China, floods in China. As a matter of fact, this year will top last year in terms of those killed in China by flood. The floods caused by torrential rains have hit 27 cities in the east and southeast since late June. Floodwaters now, listen to this, have destroyed 100,000 homes in China, leaving more than 90,000 people homeless in China. So while we're having bad weather, wetter, wetter weather, the Chinese are experiencing exactly what we are, what Europe is, what the entire world is, weather patterns worldwide have changed. You recall I had Jack Smith on the other night, the fired CNN reporter, actually producer. Second item in the news tonight: Turner apologizes for flawed report. Ted Turner apologized Friday for CNN's flawed report about U.S. troops using deadly nerve gas against Vietnam War deserters. Said, " If committing mass suicide would help, I've even given that some consideration. Nothing has upset me more, probably in my whole life." How can one person commit mass suicide? I'm not exactly sure what he means here. Maybe Ted is more than one, huh? And it finishes up. Two CNN producers were fired after the network retracted the story, and a third quit. So, my guest was one of those producers. A UN chief, Kofi Annan, warned Friday that Washington's failure to pay back dues could result in a loss of its General Assembly vote. No, you mean the U.S. could lose its vote in the UN? Annan said, "They, meaning the U.S., know the rules. They know how much is required of them, and they know how much they have to pay in order not to lose their vote." So, oh, that's neat. So, in other words, we buy our vote in the U.N. Huh? I want. How much more do you think it costs to get on the Security Council, U.N.? In other words, if you buy your way into the U.N., then do you have to pay more to be on the Security Council? Apparently so. How many of you out there vote to ante up right now? Dozens of heavily armed police waited outside a home as a man wanted for murder held his two daughters, his own daughters, hostage. Police believe Carlos Joseph Ramirez is armed with a handgun, rifle, refuses to release his two-year-old and three and one-half-year-old daughters. They can't contact him. Taking the phone off the hook, standoff continues. O.J. Simpson's lawyers. Boy, now there's a name you haven't heard in a while. Have appealed the thirty-three point five million dollar wrongful death judgment against him, arguing his civil trial was tainted by erroneous evidence. Well, if the glove fits, what I remember that if the glove fits, something about acquittal. Hong Kong's health authorities Friday announced new suspected cases in Hong Kong of this unusual baby killer virus. Fifty-five dead so far in Taiwan. An additional five suspected cases now of EV seventy-one. That's what they're calling it. which kills young children. Ev seventy one. Well, I finally heard again from Stan Deyo. And apparently, Stan is now safely moved to a new area of Australia. He has supplied me with a phone number, which does not seem to be yet working. Stan, if you're out there, call me. But Stan says things are looking tense in the earthquake volcanic area. No kidding, just ask an Alaskan. The Otis images, that's a satellite, still show an anomalous pincer of heat increase, from Japan reaching clear across to the state of Oregon. He goes on, as I said on your show, they may call this new pattern La Niña, but I think it is becoming more than simple La Niña. New Zealand's North Island is getting enough small quakes right now that I'm concerned that the its Taupo cap may be getting ready to go. Although I have deduced this might occur in the summer months down here, November through February. You've got to recall it's all upside down there, as that lake will be lower from evaporation and may release the plug on the volcano more easily. So, interesting things going on in Australia. Here's an interesting one for you. Again, dateline UN. The Islamic movement, which rules most of Afghanistan, has given the people of Afghanistan 15 days to get rid of their television sets, or see them smashed by religious police. The TV police. The TV police in Afghanistan. Videocassette recorders, videotape, and satellite dishes were also ordered to be gone, disappeared by Afghans, the Afghans minister for prevention of vice, and the promotion of virtue. Great. Television, VCRs, tapes, satellite dishes, all to be destroyed. That's my kind of place. Shh. What would I do without TV, without satellite, without the internet? I suppose they didn't add here the internet, but I bet that's true too. So it sounds like Afghanistan's really getting to be a great place to be. Now this is sent to me without a dateline, so I don't know what newspaper this appeared in. But it is. It says dateline Fort Lauderdale. Every month, and Fort Lauderdale is where a lot of ships leave. Every month for the past year, a private yacht has quietly sailed out to sea for international waters. Aboard are 25 people determined to dive peacefully into Davy Jones' locker beneath the waves. Euthanasia cruises are a new way for the terminally ill to end their suffering and relieve loved ones. unable to cope with shattered lives. God, euthanasia cruises. Privately financed, this rather bizarre venture is managed by a team of pro-Kevorkian advocates who maintain a very low profile. I bet they do. There has been no advertising, but word of mouth interest has generated. This says a waiting list of 600 in the U.S. and Canada. Weekly cruises are being planned for the summer of ' 98. Although this reporter, and I don't know who that is, was not permitted to go aboard the chartered boat. A Dr. Rogers, he would not reveal his complete identity. Is the motivating force behind this modern crusade that allows people to die on demand? As to the legality of the euthanasia cruises, Dr. Rogers says, "We provide a sensible service at low cost. There are dozens of calls daily, and then it gives a number here. I had to dial that and see what I get. Anyway, it goes on, and we are delighted to offer an innovative and humanitarian plan that circumvents the archaic laws of our land. So far, euthanasia cruises have not been challenged in the courts because they function as a covert operation, And the one-way passengers are all willing to make the trip. Euthanasia cruises. you know, it begs a million questions. One can close one's eyes and imagine the advertising for the next euthanasia cruise. First of all, you can't really call it a euthanasia cruise. I'm not exactly sure what you would call it. Maybe some of you would have an idea what the euthanasia cruise ought to be called. And then, of course, there would be the eventual advertising for it, and that conjures all kinds of disturbing visions to mind. How would you advertise a cruise like this? Natural spokesman, Kevorkian, sure. I guess.
@@ -503,415 +503,415 @@ Really?
 Yeah, I had one in Paris. Finally, damnedest thing you ever. That's another story, though. All right. Well, look, I appreciate it, sir. Thank you very much for the call. Well, okay. So Benjamin Creme is dangerous, huh? That's what one of my faxes says. I can't believe you're going to have this guy on. Where's that fax? I had to read it. Yep, here it is. So when he gets on, I'm going to read that to Benjamin Creme. See what he says. Why would he be dangerous? Why would somebody bring—bringing the message of a Messiah, whether it is true or not, on Earth now? Incidentally, why would that person be dangerous? Dangerous to whom? To whom? To somebody who might believe in it. I, you know, dangerous ideas. I don't think there are really any dangerous ideas, and so when people send me faxes like this, it makes me want to have them on the air all the more. But that's me. Okay, we'll break here at the top of the hour, and when we come back, so many of you have asked for him, Benjamin Creme, or is it Grim? We'll find that out for sure. I bet it can be either one. Anyway, stay right where you are. From the high, hot desert, though it's certainly cool and comfortable in here. Finally, I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial!
 
 [00:38:37] Art Bell:  
-Well, here I am, back from the air conditioning nightmare on Elm Street. That's what I call it. But all is now well. Coming up in just a moment is Benjamin Creme, and I have confirmed that is the way to pronounce his name. Is it's C R E M E? So Americans say “cream,” but it's not. It's “Krem,” and a gazillion people have asked me to have him on, and he's finally here in the U.S. He's from Britain and lives in Britain, but he's here, I think, on a speaking tour. And he claims Maitreya is here now. I'll tell you more about all of that in a moment. But I got a fax this last hour saying, "Dear Art, I was extremely disturbed, to say the least, to hear that you're actually letting Benjamin Creme on your show. I'd be very cautious about his message of a quote Messiah and quote. I feel he is very dangerous. This is a person who claims to be a spiritual teacher, an author of a book on this." Very dangerous, huh? It's a very dangerous guy. Well, he'll be here in a moment, and we'll see how really dangerous he is. Welcome. This is Coast to Coast AM. You know what? We're up to 400 affiliates now. We're going to have a celebration. We were thinking of having it tonight, but we're going to put it off until next week. But that's it, folks. We have made for the big 400. Isn't that incredible? So we'll have a celebration next week. Ah, let's see what else. There's any number of pieces of news that I've got to get to, but I've got this dangerous guy that we're going to get on the air here. So I've got to get to that. Drives me nuts when people call and tell me I can't have somebody on the air. It really makes me want to have them on. I think that probably says something about my personality. I don't know what. Anyway, born in Glasgow, Scotland, Benjamin Crème began studying art at an early age, developing into an accomplished painter in the modernistic style. His paintings have been exhibited in a number of prestigious galleries. Throughout the early years, Crème also studied various aspects of esoteric philosophy, in particular the teachings released in the late 1800s. He'll tell you about those. Those teachings led him to believe in the existence of masters of wisdom, a group of perfected men who are the custodians of the divine plan for our planet. It nevertheless came as a complete surprise to him when, in '59, he apparently was contacted by one of these masters. He was told, among other things, that Maitreya, the master of all masters, would return to live in the everyday world in about 20 years, and that Crème would, if he chose to, have a role in this coming. Wow! More than a decade later, in '72, Crème began a period of arduous training under his master's direction to prepare him for this coming task. In '74, he gave the first public talk on the emergence, soon giving weekly lectures in London. He is now actually, I believe, spoken all over the world. As many as 70, actually, his magazine is produced in five languages by volunteer staff and read in 70 countries. He normally resides in London with his wife and children, and now is a representative of Maitreya, a roving ambassador at large, if you will. I wonder if he's really here. Is Benjamin Crème? Benjamin, are you a dangerous guy?
+Well, here I am, back from the air conditioning nightmare on Elm Street. That's what I call it. But all is now well. Coming up in just a moment is Benjamin Creme, and I have confirmed that is the way to pronounce his name. Is it's C R E M E? So Americans say “cream,” but it's not. It's “Krem,” and a gazillion people have asked me to have him on, and he's finally here in the U.S. He's from Britain and lives in Britain, but he's here, I think, on a speaking tour. And he claims Maitreya is here now. I'll tell you more about all of that in a moment. But I got a fax this last hour saying, "Dear Art, I was extremely disturbed, to say the least, to hear that you're actually letting Benjamin Creme on your show. I'd be very cautious about his message of a quote Messiah and quote. I feel he is very dangerous. This is a person who claims to be a spiritual teacher, an author of a book on this." Very dangerous, huh? It's a very dangerous guy. Well, he'll be here in a moment, and we'll see how really dangerous he is. Welcome. This is Coast to Coast AM. You know what? We're up to 400 affiliates now. We're going to have a celebration. We were thinking of having it tonight, but we're going to put it off until next week. But that's it, folks. We have made for the big 400. Isn't that incredible? So we'll have a celebration next week. Ah, let's see what else. There's any number of pieces of news that I've got to get to, but I've got this dangerous guy that we're going to get on the air here. So I've got to get to that. Drives me nuts when people call and tell me I can't have somebody on the air. It really makes me want to have them on. I think that probably says something about my personality. I don't know what. Anyway, born in Glasgow, Scotland, Benjamin Creme began studying art at an early age, developing into an accomplished painter in the modernistic style. His paintings have been exhibited in a number of prestigious galleries. Throughout the early years, Creme also studied various aspects of esoteric philosophy, in particular the teachings released in the late 1800s. He'll tell you about those. Those teachings led him to believe in the existence of masters of wisdom, a group of perfected men who are the custodians of the divine plan for our planet. It nevertheless came as a complete surprise to him when, in '59, he apparently was contacted by one of these masters. He was told, among other things, that Maitreya, the master of all masters, would return to live in the everyday world in about 20 years, and that Creme would, if he chose to, have a role in this coming. Wow! More than a decade later, in '72, Creme began a period of arduous training under his master's direction to prepare him for this coming task. In '74, he gave the first public talk on the emergence, soon giving weekly lectures in London. He is now actually, I believe, spoken all over the world. As many as 70, actually, his magazine is produced in five languages by volunteer staff and read in 70 countries. He normally resides in London with his wife and children, and now is a representative of Maitreya, a roving ambassador at large, if you will. I wonder if he's really here. Is Benjamin Creme? Benjamin, are you a dangerous guy?
 
-[00:42:49] Benjamin Crème:  
+[00:42:49] Benjamin Creme:  
 Oh yes, I suppose I am.
 
 [00:42:51] Art Bell:  
 Are you?
 
-[00:42:52] Benjamin Crème:  
+[00:42:52] Benjamin Creme:  
 Very dangerous indeed. Because what I'm talking about is nothing less than the complete transformation of this world along better lines.
 
 [00:43:03] Art Bell:  
 Well, I could use some of that.
 
-[00:43:04] Benjamin Crème:  
+[00:43:04] Benjamin Creme:  
 Yes, indeed. So that's a very dangerous Person to be if you are talking to people who are totally encased in the values of today, and in love with the present-day structures, however evil, however insane they might be.
 
 [00:43:24] Art Bell:  
 Uh-huh. Well, evil and insane are a couple of good words, I think, that describe today in an awful lot of ways. I wrote a book. I understand you read it, or at least excerpts.
 
-[00:43:36] Benjamin Crème:  
+[00:43:36] Benjamin Creme:  
 I've been enjoying it. Yes, I've been reading it the last few days.
 
 [00:43:39] Art Bell:  
 Called The Quickening, and it unfortunately much of what I wrote a couple of years ago is now manifesting itself.
 
-[00:43:47] Benjamin Crème:  
+[00:43:47] Benjamin Creme:  
 Yes.
 
 [00:43:48] Art Bell:  
 Around the world.
 
-[00:43:49] Benjamin Crème:  
+[00:43:49] Benjamin Creme:  
 Yes, absolutely so.
 
 [00:43:51] Art Bell:  
 And perhaps, in your unique position, you could explain to me what's going on.
 
-[00:44:02] Benjamin Crème:  
+[00:44:02] Benjamin Creme:  
 Well, something quite extraordinary is going on. Nothing less than the emergence into our midst of that group of perfected men that you spoke of, the Masters of Wisdom, and the Master of all the Masters, the Lord Maitreya.
 
 [00:44:19] Art Bell:  
 Are these what others call ascended Masters?
 
-[00:44:23] Benjamin Crème:  
+[00:44:23] Benjamin Creme:  
 Well, some of them are ascended. It's a hierarchy, and there are Masters of different degrees. There are the ordinary Masters, as it were, who have taken all five of the major planetary initiations, which eventuate as a master, and then there are degrees above that of cosmic awarenesses, which make you an ascended master. But not all the masters are ascended.
 
 [00:44:57] Art Bell:  
 Take me back to when you were first contacted. It has to be, at least, it had to be at that moment, a very strange, unsettling experience for you. What happened?
 
-[00:45:11] Benjamin Crème:  
+[00:45:11] Benjamin Creme:  
 Well, a man came to me and told me that I was receiving messages, communications from the masters. I knew about the masters. I'd read about them through the Theosophical teachings, through the Alice Bailey teachings, the Agni Yoga teachings, and firmly believed in their reality, but had not the slightest expectation of any kind of contact with them.
 
 [00:45:36] Art Bell:  
 Was this a mortal man who came to you?
 
-[00:45:39] Benjamin Crème:  
+[00:45:39] Benjamin Creme:  
 Yes, absolutely.
 
 [00:45:40] Art Bell:  
 Just, I mean, knocked one day, you know, knocked on your door, or what?
 
-[00:45:44] Benjamin Crème:  
+[00:45:44] Benjamin Creme:  
 Well, I knew him in a different function, but he told me one day that I was receiving communications from the Masters, and I said, "No, I'm not." He said, "Oh, yes, you are," and I have been sent to tell you that you are. I said, "Well, I don't hear them." It is normally a telepathic rapport which they establish with their disciples." He said, "No, the messages come to you, but they just bounce off you." I said, "Why is that?" He said, "Because you're not open." Now I didn't know what that meant, because as I say, I believed in the fact of the Masters, but I wasn't thinking about them. I wasn't expecting any communications. I just believed in their existence. He said, "Don't worry, it'll come. It'll settle down." And probably because I had been alerted to the fact, within about I've forgotten now five, maybe six weeks, the first contact got through. It was the third of January, 1959, and I heard. It was as if a beam of light or energy had been focused at my head, and my consciousness was raised by several notches, and there was created a kind of inner tranquil space. All my own thoughts disappeared, and into that space was placed a message as clear as your voice over the telephone. Now, it said, "Go to if you're not London, Blackfriars Bridge, South Side, Blackheath Side," and it gave me a date. It was about three weeks ahead, 18th of January, 9:30 p.m. And I wrote this down so I wouldn't forget it.
 
 [00:47:24] Art Bell:  
 Right.
 
-[00:47:24] Benjamin Crème:  
+[00:47:24] Benjamin Creme:  
 And on the time, I went out there with, you know, quite a thrilling expectation. I didn't know what I was going to find, and I crossed the bridge down to the South Side. There was no one about. It's a very business area, South Bank of Blackfriars Bridge, at night it's pretty deserted. But there was a car waiting at the far end of the bridge, and I sidled up and sort of looked inside it. And there were some people in, whom I didn't know, but one of them was the man who had come and told me I was receiving these communications from the Masters. The whole thing started from there. The Master's voice got louder, as I might say. He told me to get a tape recorder. I got a small Grundig tape recorder, and he began to give me long dictations, which I simply mouthed aloud and recorded. And he kept doing this for about three months, he was really perfecting the telepathic rapport, and I got quicker and quicker and quicker at it. I could get it, you know, without hesitation. In the beginning, it was a bit slow, but I got very good at it and just recorded whatever he said. And then, on the sometime in March of the same year, 1959, he suddenly said, "Now, switch off the machine and kneel down." And he said, "Now, our master, Maitreya himself, has something important to tell you." And then I had the most extraordinary experience of my life to date. I was overshadowed, as it's called, by Maitreya. Some probably minuscule fragment of his consciousness entered into mine, and I was filled with the love of all the world-an extraordinary experience of total identification with everything and everybody in the world. A kind of universal experience such as I had never felt before. I was filled with this tremendous energy of love, and at the same time, it gave me a vision of how the Masters see reality. It was as if I was inside a great sphere, a white sphere of light. And what I have to say on the right side and the left side, because there weren't really sides, but just as a way of describing it, on my right side, I could see all the events of the past which had ever taken place, going back and back, sort of in fold, back and back and back into the very dawn of time, and I could see events, some of which I seemed to recognise from history in school and so on, kings and queens and battles and terrible catastrophes and various events in history, and there was a kind of thin film over everything, so it wasn't sharp, but it was quite clear nevertheless, and all in colour. And then on the other side, as it were, on my left side, I could see all the events of the future, which were simultaneously taking place, and I could see myself in the future. I could see Maitreya. I could see the masters. I could see crowds of people filled with joy, shouting and calling for Maitreya and weeping and so glad. It was extraordinary scenes. On and on into the future, and all of this was taking place simultaneously. That is how the masters see the world.
 
 [00:50:57] Art Bell:  
 What a remarkable story! Now, I'm. It's sort of impertinent, but I have to pose this question. There are many people who see visions and hear voices, and it is a rather common psychological malady. So it's a question that should be asked right away. How are you sure that you were not suffering some sort of psychological malady when all of this occurred?
 
-[00:51:27] Benjamin Crème:  
+[00:51:27] Benjamin Creme:  
 Well, I was prepared by the master. You know, this didn't happen in a kind of vacuum. This happened in response to the overshadowing by Maitreya, which had never occurred before, and was prepared in advance for me by the master, with whom I had been working daily for the three months before that time, from the beginning of January till sometime in March. So it wasn't something that just suddenly happened, and I didn't know where it was coming from. I knew very well where it was coming from.
 
 [00:51:57] Art Bell:  
 But even slowly, even in a preparatory manner, how could you be sure that what you were being told what you were seeing and hearing was real, prepared for it or not, how could you?
 
-[00:52:13] Benjamin Crème:  
+[00:52:13] Benjamin Creme:  
 Well, if I may say, put it this way: when I was first contacted by the Master, I made him prove his reality to me in dozens and dozens of ways, and he did. He made things disappear. He healed animals and birds. He healed people. He did most extraordinary things at my request to prove the validity of his being.
 
 [00:52:40] Art Bell:  
 All right, let's understand who we're speaking of here, Maitreya. Is Maitreya Jesus and Buddha and Allah and all that is worshipped on Earth now, well, no.
 
-[00:52:54] Benjamin Crème:  
+[00:52:54] Benjamin Creme:  
 Maitreya is the world teacher in that group of, from our point of view, perfected men, who are the spiritual hierarchy or spiritual esoteric hierarchy of the planet. They are the custodians of the plan of evolution for this planet. Most people, I think, imagine that evolution proceeds in a kind of haphazard way. It does not. It proceeds according to a very definite plan for the unfolding of the potential of the human race and of the subhuman races until a certain state of perfectionment of that evolutionary process is reached, and the planet will have fulfilled the plan of the heavenly man, the planetary logos, whose body of expression this planet is.
 
 [00:53:48] Art Bell:  
 Well, believe me when I tell you that right now a lot of Christians are listening, and they will of course talk of Jesus, and they will consider the. I want to say person. Is it proper to return the Messiah? You refer to Maitreya as the Messiah, correct?
 
-[00:54:11] Benjamin Crème:  
+[00:54:11] Benjamin Creme:  
 Maitreya is expected by all religious people under different names. Christians await the return of the Christ as Jesus.
 
 [00:54:19] Art Bell:  
 Right.
 
-[00:54:20] Benjamin Crème:  
+[00:54:20] Benjamin Creme:  
 Maitreya overshadowed Jesus from the baptism to the crucifixion, 2,000 years ago in Palestine, and manifested Himself as the Christ. Maitreya is the Christ in that He embodies in Himself. He is so advanced and so pure, He can actually embody, not simply channel through Himself, but embody in His own being what we call the Christ principle. So this planet has created a Christ. However unadvanced this planet is, and this is an extraordinary achievement, we, the Earth, have created a being high enough to embody the Christ principle, and that is what Maitreya is. He overshadowed Krishna and worked through Krishna. He overshadowed Shankaracharya and others, and worked through them. He overshadowed Jesus from the baptism to the crucifixion, and he showed the love aspect. The Christ aspect is the love aspect, and he is the embodiment, the Lord of love. He showed that love in a man in its perfection for the first time through Jesus.
 
 [00:55:30] Art Bell:  
 Well, Benjamin,
 
-[00:55:31] Benjamin Crème:  
+[00:55:31] Benjamin Creme:  
 Jesus is now one of his closest associates, as advanced. What you mentioned earlier, ascended masters.
 
 [00:55:41] Art Bell:  
 Well, what would you say to Christians who await the return of Christ?
 
-[00:55:45] Benjamin Crème:  
+[00:55:45] Benjamin Creme:  
 Well, they are right. They are awaiting the return of Christ. The Buddhists call him Maitreya Buddha, foretold to come now by Gautama Buddha, who said at this time would come into the world another great teacher, a Buddha like himself, by name Maitreya, who from his great spiritual stature would galvanize and inspire humanity to create a brilliant golden civilization based upon righteousness and truth.
 
 [00:56:13] Art Bell:  
 Benjamin, there's also one coming who might be called Maitreya, is going to be the Antichrist, and there are many I bet who believe that what you're talking about may be the emergence or the appearance of the Antichrist. So we'll ask you about that when we get back. And also, it is true that you believe Maitreya, as you call him, is here on Earth right now, correct?
 
-[00:56:36] Benjamin Crème:  
+[00:56:36] Benjamin Creme:  
 Right now, living in London, in
 
 [00:56:38] Art Bell:  
-Living in London. All right. Okay. We're going to break here at the bottom of the hour. Zillions of you have requested Benjamin Crème, and tonight he's here. I'm Art Bell, and this is Coast to Coast AM.
+Living in London. All right. Okay. We're going to break here at the bottom of the hour. Zillions of you have requested Benjamin Creme, and tonight he's here. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:58:47] Art Bell:  
-Good morning, everybody. Benjamin Crème is here. He has a voice that sounds strangely like Malachi Martin's, doesn't he? He's here talking about Maitreya. Maitreya, who is here on Earth now, right now, lives in London. Woof! How about that? So we'll get back to him in just a moment. All right. The same person who said Benjamin Crème is dangerous now writes, "You ask what's dangerous, Art? Why don't you ask one of your favorite guests, Malachi Martin, what he thinks about Benjamin Crème?" Well, I will, because Malachi Martin will be here Monday night. As a matter of fact, a little promo time here. Brad Steiger will be here on Dreamland Sunday, and then Malachi Martin, Father Malachi Martin, will be here on Monday night. So, let's go back now to Benjamin Crème. I think he's... Benjamin, you're in New York, aren't you?
+Good morning, everybody. Benjamin Creme is here. He has a voice that sounds strangely like Malachi Martin's, doesn't he? He's here talking about Maitreya. Maitreya, who is here on Earth now, right now, lives in London. Woof! How about that? So we'll get back to him in just a moment. All right. The same person who said Benjamin Creme is dangerous now writes, "You ask what's dangerous, Art? Why don't you ask one of your favorite guests, Malachi Martin, what he thinks about Benjamin Creme?" Well, I will, because Malachi Martin will be here Monday night. As a matter of fact, a little promo time here. Brad Steiger will be here on Dreamland Sunday, and then Malachi Martin, Father Malachi Martin, will be here on Monday night. So, let's go back now to Benjamin Creme. I think he's... Benjamin, you're in New York, aren't you?
 
-[00:59:51] Benjamin Crème:  
+[00:59:51] Benjamin Creme:  
 I'm in New York, yes.
 
 [00:59:52] Art Bell:  
 And actually, you-that is the very same place Father Malachi Martin is. He's been an advisor to a couple of popes. Remarkable man. And my faxer says why I should ask Malachi Martin about you. What do you think a Catholic priest would have to say about what you're saying?
 
-[01:00:11] Benjamin Crème:  
+[01:00:11] Benjamin Creme:  
 He would think I was talking about the devil, as you said, the Antichrist.
 
 [01:00:15] Art Bell:  
 Yes. Yes.
 
-[01:00:16] Benjamin Crème:  
+[01:00:16] Benjamin Creme:  
 Surely would.
 
 [01:00:17] Art Bell:  
 Betraya, I'm calling him.
 
-[01:00:19] Benjamin Crème:  
+[01:00:19] Benjamin Creme:  
 Yes.
 
 [01:00:20] Art Bell:  
 How do you know that you're not?
 
-[01:00:24] Benjamin Crème:  
+[01:00:24] Benjamin Creme:  
 There is a total misunderstanding of what the Antichrist is. Most Catholics, most Orthodox Christians, see the Antichrist as a man who will come before the Christ and could even be mistaken for the Christ.
 
 [01:00:42] Art Bell:  
 Right.
 
-[01:00:43] Benjamin Crème:  
+[01:00:43] Benjamin Creme:  
 Will promise, you know, the moon to humanity, but in fact he is really the devil incarnate. Nothing could be further from the truth. It is not a man. The Antichrist is an energy, a force, a destructive force which is deliberately released to break down the old order and to prepare the way for the Christ. It was, it's in Revelations of St John, as you know, that the beast 666 is unchained for a time and then chained down for a time and half a time. This refers to what we call the Antichrist energy. It's the destructive aspect of the first aspect of God, God the Father aspect of God, the will aspect in esoteric terminology. It has two phases. In its constructive, positive phase, it is the will to good. In its destructive phase, it is what we call the Antichrist. It's deliberately released to break down that which precedes the advent of the Christ. It was released in John's own day through the Emperor Nero to bring an end to the Roman dispensation to prepare the way for Christendom. It was released again in our time through Hitler, a group around him in Nazi Germany, together with a group of militarists in Japan and a further group around Mussolini in Italy. And these three powers, the Axis powers in the war with the Allies from 1939 to '45, embodied the energy we call the Antichrist. Not just their evil, but the evil of all humanity from the very beginning. By the defeat of the Axis powers by the Allies, behind whom stood Maitreya and the forces of light, the spiritual hierarchy of our planet, the masters of wisdom, and Maitreya at the head. The forces of evil on this planet are defeated, not destroyed, but defeated for the time being. So the beast has been released. Now it must be chained down for a time and half a time. That refers to the time, the age which is now opening, the age of Aquarius, as we call it.
 
 [01:03:08] Art Bell:  
 Yes.
 
-[01:03:08] Benjamin Crème:  
+[01:03:08] Benjamin Creme:  
 Which will be the next 2,350 to 500 years, plus half the succeeding age, the age of Capricorn, when the beast will be released once again. There will be another great war at that time, which will be fought out on the mental planes, and will end in a complete destruction of the forces of evil on this planet. It has been released on the astral planes for thousands of years. Over the last hundred thousand years, that war has been going on the astral planes, precipitated by Hitler and company onto the physical plane, really from 1914 to 1918, and then again from 1939 to 1945. Because from the Master's point of view, that is really one war which went underground in '18 and came up above ground again in 1939.
 
 [01:04:01] Art Bell:  
 You said that you.
 
-[01:04:02] Benjamin Crème:  
+[01:04:02] Benjamin Creme:  
 So the Antichrist is gone. It's been. It's gone. It's done its destructive work. That is the little Armageddon. The true, great Armageddon will not take place until the middle of the Age of Capricorn, in about 3,500 years from now.
 
 [01:04:19] Art Bell:  
 All right. You said that you were shown the past, and you were also shown the future.
 
-[01:04:25] Benjamin Crème:  
+[01:04:25] Benjamin Creme:  
 Yeah.
 
 [01:04:26] Art Bell:  
 Well, I'm particularly interested in the future. What can you tell us about what you saw? What lies ahead for us?
 
-[01:04:35] Benjamin Crème:  
+[01:04:35] Benjamin Creme:  
 What lies ahead for humanity if it makes the right decisions? And Maitreya is convinced that we shall make the right decisions, due to his work. That is why he's here to inspire humanity to make the right decisions, to create what will be a completely new type of world. He brings heavenly energies, and we change the world, so we have a new heaven and a new earth, as it says in the Bible. And Maitreya puts it this way: "When you see and hear me, you will realize that you have known for long the truths which I utter. Sharing and justice, brotherhood and freedom, are not new concepts. From the dawn of time, mankind has linked his aspiration to these beckoning stars. Now, my friends, shall we anchor them in the world?" These are the words of Maitreya through me, and that's what we shall do. We shall create through sharing of the world's resources for the first time on the world scale. Justice in the world, a new brotherhood, a realization of the brotherhood and sisterhood of all peoples.
 
 [01:05:47] Art Bell:  
 Well, right now, right.
 
-[01:05:48] Benjamin Crème:  
+[01:05:48] Benjamin Creme:  
 We are one family.
 
 [01:05:49] Art Bell:  
 Yes. Right now the resources in the world are severely limited, and appear to be finite, and are being used up rather quickly. So how are we going to do this sharing?
 
-[01:06:00] Benjamin Crème:  
+[01:06:00] Benjamin Creme:  
 Well, they are in fact used up by the developed one third of the world.
 
 [01:06:05] Art Bell:  
 That's correct.
 
-[01:06:06] Benjamin Crème:  
+[01:06:06] Benjamin Creme:  
 The third of the world of which we are a part uses up and wastes three quarters of the world's food and 83 percent of all other resources.
 
 [01:06:15] Art Bell:  
 Oh well,
 
-[01:06:15] Benjamin Crème:  
+[01:06:15] Benjamin Creme:  
 For example, because we have a wasteful society.
 
 [01:06:18] Art Bell:  
 Let's take oil for example, Benjamin. If we continue to use oil that we pull from the ground at current rates, in 40 to 45 years or less, all of the oil is going to be gone. Now, if one third of the world or less is using all of this oil, and the other two thirds of the world is quickly trying to become what we are, again, I ask, how do we share these resources?
 
-[01:06:50] Benjamin Crème:  
+[01:06:50] Benjamin Creme:  
 Well, we don't bother about the oil because we shall have a new technology.
 
 [01:06:54] Art Bell:  
 We shall.
 
-[01:06:54] Benjamin Crème:  
+[01:06:54] Benjamin Creme:  
 Maitreya calls it the technology of light, which will give us unlimited power for all our activities, for all industry, for heating and lighting and transport and every other aspect. We shall have unlimited energy directly from the sun itself. This is the new technology of light, which, when we share the resources of the world and guarantee justice for all people everywhere, and therefore the possibility of peace for the first time, because without justice there will never be peace, and without sharing there will never be justice. So, if we accept Maitreya's premise that we are one and that the resources of the world are given by divine providence for all of us, and share more equitably the resources of the world, create justice and create for the first time peace in the world, then that technology will become ours. We be the most powerful technology that we could imagine, cosmic in source. But without peace in the world, it would be the most dangerous technology that we could use.
 
 [01:08:04] Art Bell:  
 Well, even Christians, Benjamin, tend to take the attitude because of what they read in the Bible, that the resources are given to us to use. No problem. Go ahead and use them. That's what they are there for. That kind of attitude. That sounds a little foolish.
 
-[01:08:22] Benjamin Crème:  
+[01:08:22] Benjamin Creme:  
 I mean, we are destroying the planet by misusing the resources.
 
 [01:08:27] Art Bell:  
 All right. Well, you said that Maitreya said that we will make the right decisions. I don't see any evidence of that just yet.
 
-[01:08:34] Benjamin Crème:  
+[01:08:34] Benjamin Creme:  
 Well, according to the Masters, we are beginning to do so. According to the masters, I think it's clear. If you look at the world today, compared with even ten years ago or fifteen years ago, and Maitreya came into the world, I mean, literally into the modern world, into London in July 1977, and since that time, from behind the scenes, through certain individuals in heads of government and so on, he has been creating the conditions which we now see: the end of the Cold War, the opening up and the freeing of the states of Russia, the coming together of the two Germanys, capitalist West Germany and communist East Germany. An unthinkable thing has happened: the extraordinary transformation in South Africa, where Nelson Mandela, who for 27 years was incarcerated in prison as the head of a proscribed organisation, the ANC, is now the president of a new South Africa. Apartheid is a thing of the past. All of that is really the result of the inspiration of Maitreya. He inspired Mr. Gorbachev to come to America and to talk peace and to open up through Glasnost the Soviet Union. He came to Nelson Mandela in his prison cell and told him to write to the president for a meeting. And Nelson Mandela smiled and said, "Look, I cannot even get a meeting with the governor of the prison," and Maitreya said, "Never mind, I know that, but you write the letter, and you will see. I will do the rest."
 
 [01:10:17] Art Bell:  
 Okay, is Maitreya- Maitreya is a now physical, mortal form being who lives in London. Was Maitreya born as an infant?
 
-[01:10:27] Benjamin Crème:  
+[01:10:27] Benjamin Creme:  
 No, no. He is in a self-created body. Many of the masters appear in the self-created body, which is called the Mayavirupa, which literally means the body of illusions.
 
 [01:10:39] Art Bell:  
 So, so in other words, Maitreya then appeared in adult form. Is that in adult form?
 
-[01:10:44] Benjamin Crème:  
+[01:10:44] Benjamin Creme:  
 Yes.
 
 [01:10:45] Art Bell:  
 Okay,
 
-[01:10:45] Benjamin Crème:  
+[01:10:45] Benjamin Creme:  
 In 1977, and the ability to change that form at will, so he can be old, a young, fair, dark, a man, a woman, a child, whatever he wishes to be.
 
 [01:10:55] Art Bell:  
 Have you, in the physical, met with Maitreya in London?
 
-[01:10:59] Benjamin Crème:  
+[01:10:59] Benjamin Creme:  
 I have, but not in his real form. I have met him as a woman, a refugee woman in the train in London, with a child, and she, so-called she, asked me for some money. I gave her some money. The child, the miserable, and she went up and down the train, you know, begging.
 
 [01:11:25] Art Bell:  
 Yes.
 
-[01:11:26] Benjamin Crème:  
+[01:11:26] Benjamin Creme:  
 In the carriage where I met her, there was no one else in the carriage, so she wasn't making much money. And the child actually was the Master Jesus, and this sort of happening occurs all the time. The masters work together. Maitreya and the Master Jesus seem to be incredibly close, and they work together all the time. Sometimes one is a man, the other time the other one's a man, and so on. They change positions and change appearance, and so on.
 
 [01:11:54] Art Bell:  
 Do you realize?
 
-[01:11:55] Benjamin Crème:  
+[01:11:55] Benjamin Creme:  
 The last time I met him was in California, in Berkeley, where
 
 [01:11:58] Art Bell:  
 Yeah, Berkeley,
 
-[01:11:59] Benjamin Crème:  
+[01:11:59] Benjamin Creme:  
 California, where he appeared as a, I suppose you would say a modern-day, slightly hippie, quite casually dressed but nicely dressed man with a little bomber jacket on and a hat, and he asked me for a couple of dollars to for gas for his truck. I couldn't see any truck, so I gave him a couple of dollars, and that was Maitreya.
 
 [01:12:24] Art Bell:  
 How do you know?
 
-[01:12:24] Benjamin Crème:  
+[01:12:24] Benjamin Creme:  
 Look like Maitreya, but I see Maitreya. I see Lou.
 
 [01:12:28] Art Bell:  
 How do you know?
 
-[01:12:29] Benjamin Crème:  
+[01:12:29] Benjamin Creme:  
 Well, I'm in touch with one of the masters. I have a moment-to-moment contact with one of Maitreya's closest disciples, and through this moment-to-moment contact, I can verify any experience I have. And if Maitreya wishes to appear as a beggar man as he often does, and hundreds of people have such experiences, I could ask the master, "Was that Maitreya?" And sometimes they say, "No, it wasn't." Or, "Yes, it was." And that was the Master Jesus. I have seen the Master Jesus years ago, who came to my house in London and asked if I could give him something to eat.
 
 [01:13:10] Art Bell:  
 Do you have any idea? Do you have any idea how many toes you're stepping on with this?
 
-[01:13:15] Benjamin Crème:  
+[01:13:15] Benjamin Creme:  
 Oh, I know that. That's why I'm dangerous. You know,
 
 [01:13:18] Art Bell:  
 I'm beginning to agree with the faxes here. You are kind of dangerous.
 
-[01:13:23] Benjamin Crème:  
+[01:13:23] Benjamin Creme:  
 Well, dangerous in the sense that this upsets the conventional view of life and the future.
 
 [01:13:29] Art Bell:  
 Oh, this upsets nearly everybody.
 
-[01:13:32] Benjamin Crème:  
+[01:13:32] Benjamin Creme:  
 But it must. Times, as you know, are changing, and the changing times bring new personalities in different ways into the world. Our old conceptions of the Bible story and the Gospels and so on have to change. The people who will find it probably hardest of all to accept Maitreya are the leaders of the Christian and the Jewish organizations.
 
 [01:13:58] Art Bell:  
 Absolutely, absolutely. All right, let me try and ask you a really hard question.
 
-[01:14:01] Benjamin Crème:  
+[01:14:01] Benjamin Creme:  
 But then they had the same problem 2,000 years ago with Jesus.
 
 [01:14:04] Art Bell:  
 Yep, I know.
 
-[01:14:04] Benjamin Crème:  
+[01:14:04] Benjamin Creme:  
 Jesus was there among them, and they didn't recognize him.
 
 [01:14:06] Art Bell:  
 Look, let me ask you a tough question. You said that it was proven to you in so many ways that Maitreya was real. You saw miracles. Miracles were performed for you
 
-[01:14:17] Benjamin Crème:  
+[01:14:17] Benjamin Creme:  
 By my master.
 
 [01:14:18] Art Bell:  
 Yes. Now,
 
-[01:14:20] Benjamin Crème:  
+[01:14:20] Benjamin Creme:  
 My master is not Maitreya.
 
 [01:14:21] Art Bell:  
 Now,
 
-[01:14:21] Benjamin Crème:  
+[01:14:21] Benjamin Creme:  
 My master is a disciple of Maitreya.
 
 [01:14:23] Art Bell:  
 I understand that. I understand that, but from the point of view of those who are listening to you right now, they would ask if this is all true. Then why not request and receive for the world undeniable proof in the form of some sort of miracle that would cause people to believe as concretely as you do.
 
-[01:14:44] Benjamin Crème:  
+[01:14:44] Benjamin Creme:  
 The world today is filled with miracles. Let me just mention a few of them. Maitreya says those who search for signs will find them, but my method of manifestation is more simple. But the world is filled with signs of his presence. Take, for instance, in the Christian world, the appearances of the Madonna all over the world, the moving Madonna, the statues which literally move, which open their eyes, clasp their hands, and unclasp them, and so on, made of, you know, plaster or stone and wood and so on. The icons of Jesus which cry, the Madonnas which cry real tears, sometimes blood. This is happening by the hundreds of thousands all over the world. Now in the Eastern world, among the Hindus, we had the extraordinary milk miracle in September 1996, when for four days, the statues of Ganesha and Shiva and so on, when offered milk. Lapped up the milk, the milk literally disappeared by the millions of gallons. The milk ran dry in India. The shops shut, Parliament stopped. The streets were filled with long queues, going many of them to the temples for the first time in their lives, to watch this miraculous happening. We saw it in London in the temples in London, where the cameras were taken in the television cameras, and even the operators, the camera operators of the interviewer, would hold out the milk in a cup or a spoon to the statue, which is made of wood, which made of copper, bronze, silver, brass, and the milk literally disappeared every single time. That I think is the most widespread and the greatest type of miracle which has ever happened in the world. It was all over north, south, east, and west, wherever that puja was performed. The milk was not, of course, drunk by the statues made of brass and teak and so on.
 
 [01:17:05] Art Bell:  
 Right.
 
-[01:17:05] Benjamin Crème:  
+[01:17:05] Benjamin Creme:  
 It was made to disappear by Maitreya and a group of masters who do that kind of thing.
 
 [01:17:11] Art Bell:  
 Was it in any way announced beforehand?
 
-[01:17:14] Benjamin Crème:  
+[01:17:14] Benjamin Creme:  
 No.
 
 [01:17:15] Art Bell:  
 No.
 
-[01:17:15] Benjamin Crème:  
+[01:17:15] Benjamin Creme:  
 It suddenly happened. There is a window in Clearwater, in Florida. There is a building.
 
 [01:17:23] Art Bell:  
 I've seen it. I, in fact, I've got the photograph. I know.
 
-[01:17:25] Benjamin Crème:  
+[01:17:25] Benjamin Creme:  
 It's got a huge icon of the Madonna, 35 feet high.
 
 [01:17:30] Art Bell:  
 I know.
 
-[01:17:31] Benjamin Crème:  
+[01:17:31] Benjamin Creme:  
 In brilliant colour, and when it was damaged by vandals, the colour reasserted itself.
 
 [01:17:36] Art Bell:  
-Oh no, that's absolutely true, Benjamin. Hold on, we're at the top of the hour. The building he refers to, yes, it was vandalized, and then miraculously, the image overnight was suddenly cleared up. That is an absolutely true story. Benjamin Crème is my guest, and we're going to open phone lines when we come back, and I imagine they will be blistering. From the High Desert, this is Coast to Coast AM.
+Oh no, that's absolutely true, Benjamin. Hold on, we're at the top of the hour. The building he refers to, yes, it was vandalized, and then miraculously, the image overnight was suddenly cleared up. That is an absolutely true story. Benjamin Creme is my guest, and we're going to open phone lines when we come back, and I imagine they will be blistering. From the High Desert, this is Coast to Coast AM.
 
 [01:19:25] Art Bell:  
-Good morning. We only have a short time with Benjamin Crème. He's got an obligation later on today, actually, and he's in New York. So what we're going to do is take calls quickly, and we'll have him back at another time when he is not so incredibly pressed. Benjamin Crème says Maitreya is now alive, and Maitreya is in London, and many things are about to occur. Benjamin Crème has had this proven to his satisfaction through a series of miracles and communications, first from what I think we can call safely an ascended master, and then communication from Maitreya himself. I was being a little flippant earlier, but I still know that many of you would believe that Maitreya is instead Batrea, which is the Antichrist. But Benjamin Crème says firmly, "No, that is not the case." In a moment, we'll take calls and see what you think. And the faxes I'm getting range from the incredulous to the angry to the believing, those of you who believe, and so we'll get to phone calls in a moment. Benjamin Crème is indeed known worldwide, and for years now, I have received many requests from listeners to have him on. Unfortunately, he is in the country. Unfortunately, he's in New York, where later today, I think he's going to be giving some kind of a talk, and so his time is very limited with us this evening. Benjamin, where are you going to be later today?
+Good morning. We only have a short time with Benjamin Creme. He's got an obligation later on today, actually, and he's in New York. So what we're going to do is take calls quickly, and we'll have him back at another time when he is not so incredibly pressed. Benjamin Creme says Maitreya is now alive, and Maitreya is in London, and many things are about to occur. Benjamin Creme has had this proven to his satisfaction through a series of miracles and communications, first from what I think we can call safely an ascended master, and then communication from Maitreya himself. I was being a little flippant earlier, but I still know that many of you would believe that Maitreya is instead Batrea, which is the Antichrist. But Benjamin Creme says firmly, "No, that is not the case." In a moment, we'll take calls and see what you think. And the faxes I'm getting range from the incredulous to the angry to the believing, those of you who believe, and so we'll get to phone calls in a moment. Benjamin Creme is indeed known worldwide, and for years now, I have received many requests from listeners to have him on. Unfortunately, he is in the country. Unfortunately, he's in New York, where later today, I think he's going to be giving some kind of a talk, and so his time is very limited with us this evening. Benjamin, where are you going to be later today?
 
-[01:21:19] Benjamin Crème:  
+[01:21:19] Benjamin Creme:  
 It's a talk at the in New York at the Hotel Pennsylvania, the Skytop Ballroom, which is on Seventh Avenue, opposite the Madison Square Garden. Seventh Avenue and 33rd Street, New York City.
 
-[01:21:36] Benjamin Crème:  
+[01:21:36] Benjamin Creme:  
 And it will be a lecture on the emergence of Maitreya, the World Teacher.
 
 [01:21:41] Art Bell:  
 And so, if people want to know more, they can find out more later today.
 
-[01:21:47] Benjamin Crème:  
+[01:21:47] Benjamin Creme:  
 Yes, it's a toll-free number. They can get all the information they want about my information.
 
 [01:21:53] Art Bell:  
 All right. What is that?
 
-[01:21:54] Benjamin Crème:  
+[01:21:54] Benjamin Creme:  
 The number 888- call toll-free number 888-242-8272.
 
 [01:22:03] Art Bell:  
 8272\. All right. Let me repeat that. It's 1-888-242-8272. Is that correct?
 
-[01:22:10] Benjamin Crème:  
+[01:22:10] Benjamin Creme:  
 That's right.
 
 [01:22:11] Art Bell:  
-All right. Here comes some people. Let's see what we get. Wildcard line. You're on the air with Benjamin Crème. Hello.
+All right. Here comes some people. Let's see what we get. Wildcard line. You're on the air with Benjamin Creme. Hello.
 
 [01:22:19] Caller 4 (Shada):  
-Hello. Yes. First, I want to thank you for having Mr. Crème on.
+Hello. Yes. First, I want to thank you for having Mr. Creme on.
 
 [01:22:24] Art Bell:  
 Sure.
 
 [01:22:25] Caller 4 (Shada):  
-Secondly, I wanted to pose this question to the listeners as well as Mr. Crème.
+Secondly, I wanted to pose this question to the listeners as well as Mr. Creme.
 
 [01:22:29] Art Bell:  
 Where are you?
@@ -922,88 +922,88 @@ I'm calling from McLean, Virginia. My name is Shada Karangi. And well, I follow 
 [01:22:56] Art Bell:  
 Oh, I like that question. I really like that question. And again, Benjamin, these miracles were shown to you so that you have no doubt. You now are forced to come to us and tell us of all this without us having the benefit of the proof that you have received. So her question is really a good one. Why not let him come forward to the world and prove to us who he is?
 
-[01:23:19] Benjamin Crème:  
+[01:23:19] Benjamin Creme:  
 That's precisely what is going to happen in the very near future, for he has been ready to come forward since the end of May 1982, but he has needed an invitation from humanity to do so, so that he doesn't infringe our free will by just simply stepping into the limelight, and I, my task has been to prepare the way, to create the climate of hope, of expectancy for his coming, so that he can enter our lives without infringing our free will. But to speak to the world to any degree, he needs the modern communications, the media of the world, and the media of the world has been very reluctant to invite him forward.
 
 [01:24:05] Art Bell:  
 Well, I would do that.
 
-[01:24:06] Benjamin Crème:  
+[01:24:06] Benjamin Creme:  
 Yes, well, I'm sure you would because you're an enlightened man. But the media as a whole, over the years,
 
 [01:24:12] Art Bell:  
 Ah, to hell with them. To hell with them. Look, do you really want a good forum for him? I will give it.
 
-[01:24:23] Benjamin Crème:  
+[01:24:23] Benjamin Creme:  
 Well, very soon he has been invited by one of the major networks in this country, one of the big four, and he will appear. They have an arrangement that when he gives the time, he can appear. I think within a few days, and he has simply been waiting for an event which he predicted in 1988, with a whole series of predictions, one by one of which have come true, and this one is of a world stock market crash, which he said would begin in Japan. In 1988, the Nikkei average of Japan stood at 40,000. Within a couple of years, it had come right down to 14,000 points, and for the last couple of years, as you know, it's hovered around 14,000 to maybe 17,000 points.
 
 [01:25:17] Art Bell:  
 Yes,
 
-[01:25:17] Benjamin Crème:  
+[01:25:17] Benjamin Creme:  
 With the constant infusion of billions of yen into the economy by the Japanese government, and nothing happens. Then, last October-November, we had the collapse of the so-called Tiger economies: South Korea, Malaysia.
 
 [01:25:35] Art Bell:  
 The Asia crisis. Yes,
 
-[01:25:36] Benjamin Crème:  
+[01:25:36] Benjamin Creme:  
 The Asia crisis. Then the stock markets of the West, the Dow indexes, the FTSE in London, and the others in Europe, began to wobble and they lost hundreds of points. But in a few days they recovered.
 
 [01:25:50] Art Bell:  
 That's right.
 
-[01:25:50] Benjamin Crème:  
+[01:25:50] Benjamin Creme:  
 He's waiting until that same collapse in the East takes place in the West, and when it's obvious that it's going to do so, he will take the invitation to speak on this major network in this country and then in Japan to come forward to help to mitigate the effects of this crisis.
 
 [01:26:14] Art Bell:  
 Well, I'm disappointed. I'm disappointed. I mean, I'm glad that you've got a major network, but maybe we could do both. I mean, maybe you could appear on the major network and on my program as well.
 
-[01:26:24] Benjamin Crème:  
+[01:26:24] Benjamin Creme:  
 I will do my best now to bring it about.
 
 [01:26:28] Art Bell:  
 All right.
 
-[01:26:28] Benjamin Crème:  
+[01:26:28] Benjamin Creme:  
 It would be a difficult thing. Not that I have any power, but if I could twist the arm of my master and he twists Maitreya's, maybe it will happen.
 
 [01:26:37] Art Bell:  
 Well, you wouldn't think twisting Maitreya's arm exactly would be the phrase.
 
-[01:26:41] Benjamin Crème:  
+[01:26:41] Benjamin Creme:  
 I'm only joking.
 
 [01:26:42] Art Bell:  
-I see. All right. Okay. East of the Rockies, you're on the air with Benjamin Crème. Hello. Where are you, please?
+I see. All right. Okay. East of the Rockies, you're on the air with Benjamin Creme. Hello. Where are you, please?
 
 [01:26:47] Caller 5 (Arnold):  
-Yes, I'm Arnold, and I'm from St. Paul, and I wanted to ask Mr. Crème, does it bother him? Our two questions, actually, does it bother him that he's stating about my Master Jesus is with this other Master he's talking about, and it is ironic to me that this Maitreya, as he calls him, he's standing on the same platform as what they state to Antichrist. This ain't vile. This is what it states. I mean that he would come in doing peaceful things and then turn around after in the middle of a seven-year tribulation, three and a half years, to do do the dirt that he's going to do, and I wanted to ask him specifically: How does he feel about the delusion that the devil was sent through this man, not up front, but come in as a choirboy?
+Yes, I'm Arnold, and I'm from St. Paul, and I wanted to ask Mr. Creme, does it bother him? Our two questions, actually, does it bother him that he's stating about my Master Jesus is with this other Master he's talking about, and it is ironic to me that this Maitreya, as he calls him, he's standing on the same platform as what they state to Antichrist. This ain't vile. This is what it states. I mean that he would come in doing peaceful things and then turn around after in the middle of a seven-year tribulation, three and a half years, to do do the dirt that he's going to do, and I wanted to ask him specifically: How does he feel about the delusion that the devil was sent through this man, not up front, but come in as a choirboy?
 
 [01:27:36] Art Bell:  
 But I get what you're saying. Yeah. Okay. There you are. I told you there'd be a lot of that.
 
-[01:27:40] Benjamin Crème:  
+[01:27:40] Benjamin Creme:  
 You believe in that interpretation of your scriptures? I don't. I believe that the scriptures are real. They are prophetic and truth. But it is a question of how you interpret them. They are not meant to be taken literally. They are symbolic, and symbolically and esoterically interpreted, they show a very different picture to what your expectations, no doubt, are. But let's not try to be clever about this. The tree is known by its fruit. When you see Maitreya, when you experience his love, his wisdom, the insight, the mind which is crystal clear and can cut through to the heart of every problem and illuminate the problems for us, when you see his total, absolute compassion, I believe that you will have no difficulty in seeing him as he is, the Lord of Love. Return this time himself with Jesus and a whole group of other masters, some of whom were the disciples around Jesus in Palestine, who are now masters in their own right, and this will change your view not only of Maitreya but of the Bible interpretation which you take literally and accept as the profound truth.
 
 [01:29:01] Art Bell:  
 All right,
 
-[01:29:02] Benjamin Crème:  
+[01:29:02] Benjamin Creme:  
 I leave it to your own intuition and experience when you actually see Maitreya.
 
 [01:29:08] Art Bell:  
 All right.
 
-[01:29:08] Benjamin Crème:  
+[01:29:08] Benjamin Creme:  
 Until then, all I ask is you keep an open mind.
 
 [01:29:12] Art Bell:  
-All right. West of the Rockies, you are on the air with Benjamin Crème. Hi.
+All right. West of the Rockies, you are on the air with Benjamin Creme. Hi.
 
 [01:29:15] Caller 6 (Stephen):  
 Ah, hi. This is Stephen from Los Angeles. I did an interview with Bob Larson a few years ago as an abductee, and I have been having a lot of psychic abilities since my abduction, since I was a kid, and I've been the black sheep of the family because of my abilities. And Bob Larson asked me, quite frankly, says, "Who is the Antichrist?" And I gave him the answer of it's more of a consciousness, more than it is individual. Now he said the same thing. Your guest, Benjamin, and I'm very curious as to what is going on with abductees or people who experience things from the another realm.
 
-[01:29:57] Benjamin Crème:  
+[01:29:57] Benjamin Creme:  
 You mean the so-called abductees by UFOs?
 
 [01:30:00] Caller 6 (Stephen):  
@@ -1015,53 +1015,53 @@ Yeah, but a rose by any other name was probably still taken up and probed. So
 [01:30:12] Caller 6 (Stephen):  
 Yeah, pretty much. I just for me, it's never been a problem. It's been more of a blessing.
 
-[01:30:17] Benjamin Crème:  
+[01:30:17] Benjamin Creme:  
 Well, since I've been asked, my opinion of abductees is that there are no abductees. That the abductee phenomena is in the astral imagination of the people involved. I know about the space brothers. I know about the UFOs, and my knowledge of them and their relation to our own spiritual hierarchy is that they are totally beneficent. That they have no plans of any malicious nature for humanity. That they don't need to abduct humanity. They don't need to experiment on us. They are so much more evolved than we are. Their craft are created by thought alone, and they themselves guide them by thought alone. And so, you know, the fact of that they would take up human beings and make little experiments on them to find out this, that, about. They have known us for thousands of years. They are so far ahead of us in our technology, in our consciousness, that the very idea of abducting us is, to me, just silly.
 
 [01:31:27] Art Bell:  
 Okay.
 
-[01:31:28] Benjamin Crème:  
+[01:31:28] Benjamin Creme:  
 Simply silly. All right. People have the experience because if they see UFOs, which are seen by hundreds of thousands of people all over the world, but it sets up a kind of hysterical trigger reaction in them, excites their astral imagination, and they imagine they're being abducted. It's like a living dream, a waking dream.
 
 [01:31:50] Art Bell:  
 So then these professors at these large colleges, universities, American universities that have said they are going to study UFOs because there appears to be significant evidence worthy of study, are out to lunch and will find nothing.
 
-[01:32:08] Benjamin Crème:  
+[01:32:08] Benjamin Creme:  
 Well, they are so real. They are so real. How can one explain it? Hundreds of thousands of people yearly see and have seen since.
 
 [01:32:17] Art Bell:  
 Oh, look! There's no. I know. I know. There's no question about it. What I'm saying is, you're saying they are manifestations of thought, and so if that's true, scientists are not going to find anything.
 
-[01:32:26] Benjamin Crème:  
+[01:32:26] Benjamin Creme:  
 Oh no, I don't. No, no. Let me be clear about this. The UFOs, the unidentified flying objects, are spacecraft. They are real, but they are made of etheric matter. Now, if you have etheric vision, you can see them. And when they are seen, they simply lower the vibrational rate of the etheric matter until they come within our range of vision. It's a temporary manifestation.
 
 [01:32:50] Art Bell:  
 I see.
 
-[01:32:50] Benjamin Crème:  
+[01:32:50] Benjamin Creme:  
 And when they raise it again, they appear to disappear. They're still there, but they have disappeared from our range of vision. The Roswell incident is a specific case in part where there was a crashed UFO, deliberately crashed by a group of Martian men and women. Who five of them, one of whom survived for a time the craft, the others were killed. On whom autopsies were made, and then the bodies themselves disintegrated, as did the craft itself, because they are made of etheric matter, and so we're in a dense physical state for only a limited state length of time.
 
 [01:33:34] Art Bell:  
 So then they are real, if I understand what you're saying, but in the sense of what not in the physical sense that we understand.
 
-[01:33:42] Benjamin Crème:  
+[01:33:42] Benjamin Creme:  
 Yeah, in the physical sense, but in the subtle physical, etheric physical. See, we recognize only three three types of physical: solid physical, liquid physical, and gaseous physical.
 
 [01:33:54] Art Bell:  
 Well, the three dimensions.
 
-[01:33:55] Benjamin Crème:  
+[01:33:55] Benjamin Creme:  
 But above gas, there are four further states of physical, which are the etheric planes of matter. Each one finer as it goes up, and it is of these four finer gaseous states that the space vehicles are made.
 
 [01:34:08] Art Bell:  
 I've got it.
 
-[01:34:09] Benjamin Crème:  
+[01:34:09] Benjamin Creme:  
 That the people, for example, all the planets of our system are inhabited, but if you went to Mars or Venus or Mercury or Jupiter, you would find nobody. But they are there. If you have etheric vision, you will see them. If you don't, all you will see is a space a planet which seems to be bereft of human beings, but it is not so. Humanity are everywhere in cosmos.
 
 [01:34:38] Art Bell:  
-All right. Well, I can buy into that. East of the Rockies, you're on the air with Benjamin Crème. Hello.
+All right. Well, I can buy into that. East of the Rockies, you're on the air with Benjamin Creme. Hello.
 
 [01:34:43] Caller 7:  
 Hello, Art.
@@ -1082,19 +1082,19 @@ All right. Is this better?
 A little.
 
 [01:34:50] Caller 7:  
-Mr. Crème, these masters of wisdom, some of them are walking the earth now?
+Mr. Creme, these masters of wisdom, some of them are walking the earth now?
 
-[01:34:55] Benjamin Crème:  
+[01:34:55] Benjamin Creme:  
 Yes, indeed, there are 14 masters in some of the major cities of the world, and plus Maitreya. There's a master here in New York since 1975, one in London since 1975. Apart from Maitreya, one in Geneva, one in Darjeeling, and one in Tokyo, one in Rome. The one in Rome is the Master Jesus, who has been living there for more than seven years now, and is in charge of all the Christian churches. And one in Moscow. There's one near Los Angeles, one in Cairo, and various places around the world. Eventually, there will be about forty masters plus Maitreya.
 
 [01:35:40] Caller 7:  
 The one in New York is that Howard Stern?
 
-[01:35:44] Benjamin Crème:  
+[01:35:44] Benjamin Creme:  
 No, you don't. You don't know him. You don't know him at all. He's not a sort of well-known name.
 
 [01:35:49] Art Bell:  
-Actually, I wouldn't rule it out, caller. I appreciate your call. Thank you very much, and I, I, I wouldn't rule out anything with regard to Howard. West of the Rockies, you're on the air with Benjamin Crème.
+Actually, I wouldn't rule it out, caller. I appreciate your call. Thank you very much, and I, I, I wouldn't rule out anything with regard to Howard. West of the Rockies, you're on the air with Benjamin Creme.
 
 [01:36:01] Caller 8 (Randy):  
 Hi, Art. This is Randy at KQMS, Redding.
@@ -1111,56 +1111,56 @@ You mean without the use of electronic media?
 [01:36:17] Caller 8 (Randy):  
 Exactly.
 
-[01:36:18] Benjamin Crème:  
+[01:36:18] Benjamin Creme:  
 He doesn't need the electronic media. If he wanted to, he could—his face could appear on the television sets throughout the world simultaneously in the middle of your favourite programme.
 
 [01:36:30] Art Bell:  
 Well, then why not do it?
 
-[01:36:31] Benjamin Crème:  
+[01:36:31] Benjamin Creme:  
 But we would never do it because it would be a colossal infringement of our free will.
 
 [01:36:35] Art Bell:  
 Oh, look! The very worst that would happen is somebody misses a soap opera. Who cares?
 
-[01:36:40] Benjamin Crème:  
+[01:36:40] Benjamin Creme:  
 I have been working for 24 years publicly now, simply to create the climate in which he can do it without infringing our free will. When we ask him to come forward and make himself known on a world scale, the television networks of the world will be linked together through satellite, which are in place for this event, so that for the first time in history, the world teacher can come forward and speak directly to all people without the need for intermediaries, priests, organizations, and so on. And on that day, you will see him. On the day, what we call the day of declaration, in which he will declare himself openly as the teacher for this coming age.
 
 [01:37:28] Art Bell:  
 Well, I'm going to tell you right now. A lot of people are going to regard that as the day of the arrival of the Antichrist.
 
-[01:37:33] Benjamin Crème:  
+[01:37:33] Benjamin Creme:  
 Well, they may do, but they will find very different in a very short time. They will come round because they will recognize his goodness. They will recognize his love. They will experience it on the day of declaration as they have never done before. His love will pour through the hearts of all humanity. It will be a repetition on a world scale of what actually happened at the Pentecost 2,000 years ago on a much.
 
 [01:37:59] Art Bell:  
 All right, Benjamin. I know that you have a date today. You're going to speak in New York, as you indicated earlier, and I want to tell everybody again. More information can be garnered by calling 1-888-242-8272. Is that a 24-hour number?
 
-[01:38:15] Benjamin Crème:  
+[01:38:15] Benjamin Creme:  
 Yes, I think.
 
 [01:38:16] Art Bell:  
 All right, we'll have you back at another time, more convenient to your day, and we'll get further into this. I really want to thank you for joining the program this morning.
 
-[01:38:26] Benjamin Crème:  
+[01:38:26] Benjamin Creme:  
 It's been my pleasure.
 
 [01:38:27] Art Bell:  
 Good luck with your good luck with your talk later, and don't forget, I want him on my show.
 
-[01:38:32] Benjamin Crème:  
+[01:38:32] Benjamin Creme:  
 Oh, I'll try to raise the talk.
 
 [01:38:35] Art Bell:  
-Benjamin Crème,
+Benjamin Creme,
 
-[01:38:35] Benjamin Crème:  
+[01:38:35] Benjamin Creme:  
 Be a priority.
 
 [01:38:36] Art Bell:  
-Thank you. Take care. That's Benjamin Crème, folks. We'll be back. This is Coast to Coast AM.
+Thank you. Take care. That's Benjamin Creme, folks. We'll be back. This is Coast to Coast AM.
 
 [01:40:35] Art Bell:  
-Good morning, everybody. I'm Art Bell, and in a moment we're going to go to open lines for the remainder of the evening. We will have Benjamin Crème back at some point, and hopefully, if he can arrange it, we'll have Maitreya. Now that would really be something, wouldn't it? Anyway, a couple of items to cover with you in a second. Then we'll launch into Friday night, Saturday morning, open lines. All right. The UN is telling us that if we don't pony up the money we owe, we're going to lose our vote. Ted Turner is saying and apologizing for the story that CNN ran, and he said that if mass suicide would help, he'd commit it. And I'm a little puzzled about how Ted Turner could commit mass suicide, unless Ted is more than like one person. So I'm puzzled about that. Surely he wouldn't expect CNN employees generally to follow him, would he? I understand he's sorry about the story, but to offer mass suicide, well, that's too generous. In Afghanistan, apparently a religious movement there has given all the people of Afghanistan 15 days to get rid of all their TV sets or to see them smashed by religious police. That's right. Also, video cassette recorders, videotaped and satellite programs as well, satellite dishes. All of them are going to be gone, or they are going to be smashed by religious cops in Afghanistan. Now the world of earthquakes is upon us. As you know, we had a very serious earthquake felt in Anchorage, Kodiak, Fairbanks, Palmer, Cordova, shaking an area about 225 miles by 500 miles. That's a big earthquake. It was 6.4. There also are earthquakes just now recently. Let's see, Yucca Valley, about 20 miles north of Yucca Valley, Ocotillo Wells, California. That pretty good shaker, about 4.1. Taft, California. All over the place. I've got a list here of the recent earthquakes, and oh my goodness, aren't we active? Hemet, Ridgecrest, I could go on and on. A lot of earthquakes, a lot of volcanic action, lot going on. Now here's a story that I just I want to get out. It seems that hundreds of people have put down $50 apiece for the apparent thrill of running in front of two dozen bulls Saturday in an event patterned after the annual celebration in Pamplona, Spain. Organizers have taken steps to prevent the running of the bulls at the Oasis Ranch from becoming the mad, drunken, and sometimes deadly rampage that clogs the streets of Pamplona. The dirt road course is not so treacherous. Participants are expected to be sober. Why? And everyone is taking special care to be nice to the bulls. Well, hell yes. Why would anybody pay to run in front of a bull? About 400 people have signed up. Idiots to be chased by the bulls down a quarter mile S shaped road in the town, the Arizona state line in southeastern Nevada. Here in Nevada. Why would anybody want to run out in front of a perfectly good bull? I have never understood this in Spain, and I sure as hell don't understand it here in Nevada. Crazy, but I'll watch. It should be humorous to watch, and furthermore, if you were going to do it, why would you want to do it sober? How could you do it sober? And then just one more item. Let me reread this, okay? Brace yourself, Fort Lauderdale, Florida. Every month for the past year, the story goes, a private yacht has quietly sailed out to sea for international waters. Aboard are 25 people determined to dive peacefully into Davy Jones' locker beneath the waves. Euthanasia cruises are a new way for the terminally ill to end their suffering and relieve loved ones unable to cope with shattered lives. Privately financed, this rather bizarre venture is managed by a team of pro-Kevorkian advocates who maintain a very low profile. No advertising so far, but word of mouth has generated. Get this, folks: a list of 600 in the U.S. and Canada waiting to go. Weekly cruises, weekly, are being planned for the summer of '98. Although it says in the article, unattributed, this reporter was not permitted to go aboard the chartered boat, somebody named Doctor Rogers, probably not his real name, is the motivating force behind this modern crusade that allows people to die on demand. With regard to the legality of euthanasia cruises, the so-called Doctor Rogers says- I don't know if this is a real story. Maybe it is. "We provide a sensible service at a low cost. There are dozens of calls daily, and we're delighted to offer innovative and humanitarian plans that circumvent the archaic laws of our land." That sure sounds like Kevorkian. "Thus, our euthanasia cruises have not been challenged in the courts because they function as a covert operation, and the one-way passengers are all willing to make the trip." As I said earlier, this, of course, invites all kinds of possible comic content, which I may try to avoid. You can almost close your eyes. You can imagine the advertisement for this cruise. You can imagine the name for the cruise lines that would be doing this. It would be an international waters. I wonder, wouldn't the laws of the registry country apply? I would think so. I don't know. Crazy euthanasia get on, but you don't get off-at least not at the. Well, maybe you do. Maybe you know you walk on and you get carried off. West of the Rockies. You are on the air. Good morning. Where are you, please?
+Good morning, everybody. I'm Art Bell, and in a moment we're going to go to open lines for the remainder of the evening. We will have Benjamin Creme back at some point, and hopefully, if he can arrange it, we'll have Maitreya. Now that would really be something, wouldn't it? Anyway, a couple of items to cover with you in a second. Then we'll launch into Friday night, Saturday morning, open lines. All right. The UN is telling us that if we don't pony up the money we owe, we're going to lose our vote. Ted Turner is saying and apologizing for the story that CNN ran, and he said that if mass suicide would help, he'd commit it. And I'm a little puzzled about how Ted Turner could commit mass suicide, unless Ted is more than like one person. So I'm puzzled about that. Surely he wouldn't expect CNN employees generally to follow him, would he? I understand he's sorry about the story, but to offer mass suicide, well, that's too generous. In Afghanistan, apparently a religious movement there has given all the people of Afghanistan 15 days to get rid of all their TV sets or to see them smashed by religious police. That's right. Also, video cassette recorders, videotaped and satellite programs as well, satellite dishes. All of them are going to be gone, or they are going to be smashed by religious cops in Afghanistan. Now the world of earthquakes is upon us. As you know, we had a very serious earthquake felt in Anchorage, Kodiak, Fairbanks, Palmer, Cordova, shaking an area about 225 miles by 500 miles. That's a big earthquake. It was 6.4. There also are earthquakes just now recently. Let's see, Yucca Valley, about 20 miles north of Yucca Valley, Ocotillo Wells, California. That pretty good shaker, about 4.1. Taft, California. All over the place. I've got a list here of the recent earthquakes, and oh my goodness, aren't we active? Hemet, Ridgecrest, I could go on and on. A lot of earthquakes, a lot of volcanic action, lot going on. Now here's a story that I just I want to get out. It seems that hundreds of people have put down $50 apiece for the apparent thrill of running in front of two dozen bulls Saturday in an event patterned after the annual celebration in Pamplona, Spain. Organizers have taken steps to prevent the running of the bulls at the Oasis Ranch from becoming the mad, drunken, and sometimes deadly rampage that clogs the streets of Pamplona. The dirt road course is not so treacherous. Participants are expected to be sober. Why? And everyone is taking special care to be nice to the bulls. Well, hell yes. Why would anybody pay to run in front of a bull? About 400 people have signed up. Idiots to be chased by the bulls down a quarter mile S shaped road in the town, the Arizona state line in southeastern Nevada. Here in Nevada. Why would anybody want to run out in front of a perfectly good bull? I have never understood this in Spain, and I sure as hell don't understand it here in Nevada. Crazy, but I'll watch. It should be humorous to watch, and furthermore, if you were going to do it, why would you want to do it sober? How could you do it sober? And then just one more item. Let me reread this, okay? Brace yourself, Fort Lauderdale, Florida. Every month for the past year, the story goes, a private yacht has quietly sailed out to sea for international waters. Aboard are 25 people determined to dive peacefully into Davy Jones' locker beneath the waves. Euthanasia cruises are a new way for the terminally ill to end their suffering and relieve loved ones unable to cope with shattered lives. Privately financed, this rather bizarre venture is managed by a team of pro-Kevorkian advocates who maintain a very low profile. No advertising so far, but word of mouth has generated. Get this, folks: a list of 600 in the U.S. and Canada waiting to go. Weekly cruises, weekly, are being planned for the summer of '98. Although it says in the article, unattributed, this reporter was not permitted to go aboard the chartered boat, somebody named Doctor Rogers, probably not his real name, is the motivating force behind this modern crusade that allows people to die on demand. With regard to the legality of euthanasia cruises, the so-called Doctor Rogers says- I don't know if this is a real story. Maybe it is. "We provide a sensible service at a low cost. There are dozens of calls daily, and we're delighted to offer innovative and humanitarian plans that circumvent the archaic laws of our land." That sure sounds like Kevorkian. "Thus, our euthanasia cruises have not been challenged in the courts because they function as a covert operation, and the one-way passengers are all willing to make the trip." As I said earlier, this, of course, invites all kinds of possible comic content, which I may try to avoid. You can almost close your eyes. You can imagine the advertisement for this cruise. You can imagine the name for the cruise lines that would be doing this. It would be an international waters. I wonder, wouldn't the laws of the registry country apply? I would think so. I don't know. Crazy euthanasia get on, but you don't get off-at least not at the. Well, maybe you do. Maybe you know you walk on and you get carried off. West of the Rockies. You are on the air. Good morning. Where are you, please?
 
 [01:47:54] Caller 9 (Vance):  
 Morning, Art. Vance here in San Jose, KSFO country.
@@ -1169,13 +1169,13 @@ Morning, Art. Vance here in San Jose, KSFO country.
 Yes, sir.
 
 [01:47:59] Caller 9 (Vance):  
-I listened with very great interest to Benjamin Crème last hour and a half or whatever it was.
+I listened with very great interest to Benjamin Creme last hour and a half or whatever it was.
 
 [01:48:03] Art Bell:  
 And what did you discern? I mean, I-you should see the response I got. People either loved him or hated him, and nothing in between.
 
 [01:48:12] Caller 9 (Vance):  
-Yeah, well, it's a highly charged subject, and my personal opinion. I first ran into him when he came out with a book around 1982 or so, and I think it was Benjamin Crème in the Masters of Wisdom or something like that. I don't remember the exact title.
+Yeah, well, it's a highly charged subject, and my personal opinion. I first ran into him when he came out with a book around 1982 or so, and I think it was Benjamin Creme in the Masters of Wisdom or something like that. I don't remember the exact title.
 
 [01:48:27] Art Bell:  
 Right.
@@ -1211,7 +1211,7 @@ You know why I say that? Because Jesus basically said this world is a hopeless c
 But he did say something about trying to fit big old fat rich guys through the eye of a needle. No, that was a camel, or I don't know something like that.
 
 [01:49:47] Caller 9 (Vance):  
-Well, he sort of shunned. He believed that we should all just trust in God. You know, there's so many parts of the gospel that said, well, you know, if God takes care of a sparrow, and you know, you're more valuable than a sparrow, kind of thing. That's one thing he said. And by the way, as far as the Bible is concerned, I'm not a Bible-thumping guy. I'm sort of a spiritual guy, but I'm not a toe the line religious guy. And one of the things Jesus said in the Bible, though, that Benjamin Crème addressed was the part about the Antichrist. And there's a specific thing that I was reading tonight about what Jesus said about the Antichrist. And what he said was, if anybody says that this guy is the Christ or that is the guy is the Christ, don't believe him. If he says he's in the desert or he's in the closed room, don't believe him. He said Christ would come as the lightning in the sky, so to speak, come in the clouds. It almost sounds like an abduction, Art, but you know that's where the rapture comes from, where you come like the one would be left, one would be taken.
+Well, he sort of shunned. He believed that we should all just trust in God. You know, there's so many parts of the gospel that said, well, you know, if God takes care of a sparrow, and you know, you're more valuable than a sparrow, kind of thing. That's one thing he said. And by the way, as far as the Bible is concerned, I'm not a Bible-thumping guy. I'm sort of a spiritual guy, but I'm not a toe the line religious guy. And one of the things Jesus said in the Bible, though, that Benjamin Creme addressed was the part about the Antichrist. And there's a specific thing that I was reading tonight about what Jesus said about the Antichrist. And what he said was, if anybody says that this guy is the Christ or that is the guy is the Christ, don't believe him. If he says he's in the desert or he's in the closed room, don't believe him. He said Christ would come as the lightning in the sky, so to speak, come in the clouds. It almost sounds like an abduction, Art, but you know that's where the rapture comes from, where you come like the one would be left, one would be taken.
 
 [01:50:46] Art Bell:  
 Yeah, you're right. It sounds like an abduction. You're right.
@@ -1367,7 +1367,7 @@ Hi there. I'm not the Antichrist.
 No, no, he was. Turn your radio off, nevertheless, please.
 
 [01:54:56] Caller 11:  
-Okay, it's off. The Crème fellow. I think it's odd. I don't think any Jesus disciples had 1-888 numbers, or that he had to pay to go to hear him lecture. I mean, if his master is for real, how come he doesn't provide for him like a way of life?
+Okay, it's off. The Creme fellow. I think it's odd. I don't think any Jesus disciples had 1-888 numbers, or that he had to pay to go to hear him lecture. I mean, if his master is for real, how come he doesn't provide for him like a way of life?
 
 [01:55:13] Art Bell:  
 Well, yes, but it might be said that even the disciples of Jesus had to eat and probably live somewhere and pay rent and all that sort of thing.
@@ -1424,7 +1424,7 @@ Yes. So it's quite fascinating. Same sort of thing.
 Pardon?
 
 [01:56:43] Art Bell:  
-Same sort of thing as Benjamin Crème.
+Same sort of thing as Benjamin Creme.
 
 [01:56:45] Caller 12:  
 Well, he comments on Maitreya, but I don't think he would. Well, I mean, I know he wouldn't say that Maitreya is a good person or a good entity.
@@ -1433,7 +1433,7 @@ Well, he comments on Maitreya, but I don't think he would. Well, I mean, I know 
 Would he view Maitreya as the Antichrist?
 
 [01:57:04] Caller 12:  
-Yeah, I mean, I just reread a couple pages in his book that he talked about that, and he said that I think Crème said that he studied the teachings of Alice Bailey.
+Yeah, I mean, I just reread a couple pages in his book that he talked about that, and he said that I think Creme said that he studied the teachings of Alice Bailey.
 
 [01:57:22] Art Bell:  
 Yes.
@@ -1445,7 +1445,7 @@ Did he also say something about the Theosophical movement?
 Yes.
 
 [01:57:27] Caller 12:  
-Well, now that's interesting because he said Crème also that the Antichrist was in Nazi Germany. Now I understand that, well, at least according to Kieninger's book, Spiritual Seeker's Guidebook, that this woman Helena Blavatsky was she influenced people who were tied in with the Nazis and Hitler, and that I guess she headed the Theosophical movement, and then Alice Bailey kind of took over. She died in 1891.
+Well, now that's interesting because he said Creme also that the Antichrist was in Nazi Germany. Now I understand that, well, at least according to Kieninger's book, Spiritual Seeker's Guidebook, that this woman Helena Blavatsky was she influenced people who were tied in with the Nazis and Hitler, and that I guess she headed the Theosophical movement, and then Alice Bailey kind of took over. She died in 1891.
 
 [01:58:11] Art Bell:  
 All right. Well, that's all very interesting. I appreciate the call. You know me. I'll listen to anybody. I mean, you never know. You really never know, do you? Oh yes, I do. I read the Bible. I know exactly what the story is, and you're serving the lower powers, Art. No. Maybe. I just listen. Not really serving anybody. Well, when you put somebody like that on the air, you are. That's what I get. Should see the faxes. West of the Rockies. You're on the air. Good morning.
@@ -1565,7 +1565,7 @@ Short shrift, huh?
 Oh, they've got some other. It's full of symbolism. It says.
 
 [02:06:06] Art Bell:  
-Well, I'll tell you this: the people who are devoted to Benjamin Crème, excuse me, really are very, very devoted. I mean, they're very serious about this.
+Well, I'll tell you this: the people who are devoted to Benjamin Creme, excuse me, really are very, very devoted. I mean, they're very serious about this.
 
 [02:06:16] Caller 14:  
 I would be highly skeptical.
@@ -1715,7 +1715,7 @@ And I'm telling you, these are strange times.
 That is amazing.
 
 [02:09:18] Art Bell:  
-Hey, did you hear Benjamin Crème?
+Hey, did you hear Benjamin Creme?
 
 [02:09:20] Caller 16 (Bill):  
 No, I didn't.
@@ -1739,7 +1739,7 @@ Yeah, it was eerie. In fact.
 Well, I missed it.
 
 [02:09:31] Art Bell:  
-Okay. Well, I appreciate the call. So, tornadoes in Eastern Washington. Tornado warnings. Unbelievable. Unbelievable, and I think that our weather is going to be increasingly unbelievable. We actually have a link now to Benjamin Crème's Maitreya. Actually, I guess not Benjamin Crème's Maitreya, but that who he claims is Maitreya, a photograph. So, if you want to see what Maitreya looks like, now's your chance. Why would anybody run in front of a bull? As I said earlier, perfectly good bull. Why would anybody choose to do that? And the story here about the bull run here in Nevada is that people are going to have to be sober to do it. That seems an unreasonable requirement. West of the Rockies, you're on the air.
+Okay. Well, I appreciate the call. So, tornadoes in Eastern Washington. Tornado warnings. Unbelievable. Unbelievable, and I think that our weather is going to be increasingly unbelievable. We actually have a link now to Benjamin Creme's Maitreya. Actually, I guess not Benjamin Creme's Maitreya, but that who he claims is Maitreya, a photograph. So, if you want to see what Maitreya looks like, now's your chance. Why would anybody run in front of a bull? As I said earlier, perfectly good bull. Why would anybody choose to do that? And the story here about the bull run here in Nevada is that people are going to have to be sober to do it. That seems an unreasonable requirement. West of the Rockies, you're on the air.
 
 [02:10:31] Caller 17:  
 Hello.
@@ -1889,7 +1889,7 @@ Maybe.
 Well, you know, I mean, yeah, you just you know, thoughts of the Messiah. You know, you think you know he's done all these miracles to prove himself, and
 
 [02:15:48] Art Bell:  
-Well, but to Benjamin Crème, yes, to us, not as of yet.
+Well, but to Benjamin Creme, yes, to us, not as of yet.
 
 [02:15:53] Caller 20 (Casey):  
 Right, but you know, he did all the miracles, and then he
@@ -2936,7 +2936,7 @@ Hi. Hi, hi there. Well, looks like I made it through the break. That's good. I'm
 It's true.
 
 [03:03:55] Caller 30 (Jeffrey):  
-So, really, the main reason I called was, like I started to say, I've spent about a year and a half really digging into this whole Share International slash Benjamin Crème slash Maitreya bit.
+So, really, the main reason I called was, like I started to say, I've spent about a year and a half really digging into this whole Share International slash Benjamin Creme slash Maitreya bit.
 
 [03:04:05] Art Bell:  
 Right.
@@ -2987,7 +2987,7 @@ Okay. Well, right now we've already got about five or six links up there.
 Yeah, he's. Well, this one kind of links up UFOs, ET, crop circles, Maitreya.
 
 [03:06:37] Art Bell:  
-Well, he talked about that too. I'm sure. I'm sure you heard him. Thank you very much, sir. I appreciate it. Yeah, he's a very interesting man. Now, I understand that if you've not heard of him or if you don't know of Benjamin Crème, then to hear him suddenly, and to hear only an hour and a half in this case, you might sit there and think "crackpot city," and you might be right, or you might be wrong. Now, on my website, there's an abundance of links, and you can do some reading and see what you think. But there are many, many, many people out there, believe me, like the man you just heard, quite articulate, who follow exactly what he says, understand it, and can believe it. So there you are. Wildcard line, you're on the air. Hi.
+Well, he talked about that too. I'm sure. I'm sure you heard him. Thank you very much, sir. I appreciate it. Yeah, he's a very interesting man. Now, I understand that if you've not heard of him or if you don't know of Benjamin Creme, then to hear him suddenly, and to hear only an hour and a half in this case, you might sit there and think "crackpot city," and you might be right, or you might be wrong. Now, on my website, there's an abundance of links, and you can do some reading and see what you think. But there are many, many, many people out there, believe me, like the man you just heard, quite articulate, who follow exactly what he says, understand it, and can believe it. So there you are. Wildcard line, you're on the air. Hi.
 
 [03:07:29] Caller 31 (Ray):  
 Hey, Art.
