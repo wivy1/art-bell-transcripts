@@ -418,7 +418,7 @@ I would say parallel universes being trapped between parallel universes explains
 [00:54:24] Art Bell:  
 All right, now, Doctor, hold on. We're at the bottom of the hour. Fascinating stuff. Dr. Bruce Goldberg is my guest from Southern California. I'm Art Bell, and from an area near Dreamland. This, of course, is Dreamland.
 
-[00:54:40] Ross Mitchell:  
+[00:54:40] Ross Mitchell (recording):  
 Now more of your calls on Dreamland with Art Bell.
 
 [00:54:43] Art Bell:  
