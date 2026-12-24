@@ -169,7 +169,7 @@ My kind of guy.
 [00:19:14] Art Bell:  
 So, David, we've got a lot to talk about. Stay right where you are. It's the bottom of the hour, and we'll be right back. David Adair is my guest, and just wait till you hear where we're going. I'm Art Bell. This is CBC.
 
-[00:20:06] Ross Mitchell:  
+[00:20:06] Ross Mitchell (recording):  
 Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:20:33] Art Bell:  
@@ -721,7 +721,7 @@ It's a lot of big burn time, boy, and that's what we did.
 [01:00:38] Art Bell:  
 All right, David. The rest of it, when we come back, we're at the bottom of the hour, everybody. David Adair is my guest, and we're going to be talking about the other space program as well from the high desert near Dreamland. This is Coast to Coast AM.
 
-[01:01:29] Ross Mitchell:  
+[01:01:29] Ross Mitchell (recording):  
 Call Art Bell toll free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:01:55] Art Bell:  
@@ -997,7 +997,7 @@ So all these things came up, and I thought, I've never seen that before. I'm goi
 [01:21:54] Art Bell:  
 All right, hold that thought. We're at a very critical juncture here, so we'll be back to you after the break. David Adair is my guest, and if you want to know the hanger he's talking about, take a look at the picture. In fact, grab it. The Area 51 picture that I've got up on the web right now. Before somebody grabs it from me, you'll see the center hanger he's talking about, right hand side of the photograph. Absolutely incredible. This is CBC.
 
-[01:23:13] Ross Mitchell:  
+[01:23:13] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:23:37] Art Bell:  
@@ -1147,7 +1147,7 @@ Okay,
 [01:39:38] Art Bell:  
 Man, this is some kind of story. My guest is David Adair. He's in Area 51. You're with him right now, and I have no idea what comes next. Not at all. Absolutely incredible. I'm Art Bell from the High Desert near Dreamland. This is Coast to Coast AM. Great to be with you. More to come. Don't budge.
 
-[01:40:54] Ross Mitchell:  
+[01:40:54] Ross Mitchell (recording):  
 Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network?
 
 [01:41:16] Art Bell:  
@@ -1411,7 +1411,7 @@ Ah well, I've lived it, so it doesn't seem that big a deal to me.
 [02:00:59] Art Bell:  
 Well, it does to me. Hold on, and we'll let the audience ask questions. Holy macker! Independence Day times, dude. We'll be right back.
 
-[02:01:49] Ross Mitchell:  
+[02:01:49] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:02:39] Art Bell:  
@@ -1642,7 +1642,7 @@ Just enormous heat energy occurs when you have your atoms fusing into that arena
 [02:19:42] Art Bell:  
 All right. Listen, both of you. I've got. Let me hold you both over. All right. Both of you stay right there. Cool. Hold on. Relax. We'll be back. From the high desert. This is CBC. I'm Art Bell. David Adair is here.
 
-[02:21:21] Ross Mitchell:  
+[02:21:21] Ross Mitchell (recording):  
 Art Bell toll-free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:21:43] Art Bell:  
@@ -1999,7 +1999,7 @@ Thank you.
 [02:39:11] Art Bell:  
 I'm sure you can use it. What an incredible story! If you have questions for David Adair, we've got another hour to let you ask them. The best radio made today, anywhere in the entire world, is the Sangean ATS-909. That's just a flat statement. Now, as a matter of fact, the World Radio TV Handbook independently gave the Sangean 909 a five-star rating, and named it the best shortwave portable for 1997. Before they ever did, I did. I said I've never seen a radio of this quality, never. And it's the truth. I have never seen a radio of this quality in my life. It's a portable. It's relatively small, comparatively small. I'll say up against the 818 CS, smaller than certainly the Grundig Satellit 700, and probably closer to the size of the Sony 2010. But the important part is, it puts them all in the dirt. Performance-wise, it puts them in the dirt. And I know a lot of people sitting out there shaking their heads, saying, "Oh, come on. I've heard a 2010." Well, so have I. I've got one, and put them side by side, and the 2010, given antenna input, overloads. The 909 does not. That's construction, baby. Sensitivity, selectivity. It's the very best RDS reception on FM, down to 40 hertz resolution on sideband. It is virtually a communications radio in the body of a portable, and a high grade one at that. It is the best radio you can buy. Period. The number to call. Oh, the price. $269.95. And trust me when I tell you it's worth every single penny. The number to call in the morning is 1-800-522-8863. That's 1-800-522-8863. The C. Crane Company. Now, one other item: we may have crashed the rogue market. Keep trying. If you can't get through this morning, then by all means, tomorrow during the day, or whenever you can manage to get through, go by my web page, which is where the Area 51 photograph is: `www.artbell.com`. And there you will see the rogue market, where you can jump over, go to Talk Radio, and buy some shares. I'm in a very competitive situation over there, and I'm having more fun with this than I've had with anything in a whole long time. So, it's not real money, but you can trade it like it's real money, and you can actually buy stock in Art Bell. So I'm saying buy, buy, buy, and the sooner you get in there, the sooner, well, the more money you make because it's going nothing but straight up, like David's rockets, straight up. We'll be right back.
 
-[02:43:12] Ross Mitchell:  
+[02:43:12] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [02:43:37] Art Bell:  
@@ -2305,7 +2305,7 @@ Yeah, it's a great question,
 [03:02:14] Art Bell:  
 Aren't you? Good stuff. All right, if you want a copy of this program, 1-800-917-4278 is the number. That's 1-800-917-4278.
 
-[03:03:32] Ross Mitchell:  
+[03:03:32] Ross Mitchell (recording):  
 Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [03:03:54] Art Bell:  

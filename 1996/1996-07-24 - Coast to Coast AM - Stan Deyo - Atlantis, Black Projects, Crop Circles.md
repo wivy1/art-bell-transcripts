@@ -88,7 +88,7 @@ And there was another thing.
 [00:19:22] Art Bell:  
 All right, the other thing we'll have to hold until after the break, as as will you. Stay right there. This is CBC.
 
-[00:19:57] Ross Mitchell:  
+[00:19:57] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [00:20:21] Art Bell:  
@@ -421,7 +421,7 @@ And he says, you know what? If you don't eat this clay, dolomite, you know, calc
 [00:38:53] Art Bell:  
 All right, listen, Stan. We're up here at the top of the hour, so I'm going to put you on hold. You can go relax for about eight minutes or something, and we'll come back and do another hour. Stan Deyo, surprise from Perth, Australia. By the way, with respect to the question that that I had asked earlier, if you could ask God one question, I've got a response from Whittier, California. From Veda, Veda in Whittier says, " Dear Art, if I had a chance to ask God one question, I'd ask why He made celery low calorie and hot fudge sundaes high calorie. Seems it would have been just as easy to reverse them. She makes a good point, and it would have made life so much easier for those of us on Earth. But then again, maybe God, in His wisdom, decided that why should it be easy for them? You know they had it that way in the garden, and now they're out. So we'll reverse it. Maybe it was that way in the garden. We'll be back.
 
-[00:40:24] Ross Mitchell:  
+[00:40:24] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:40:46] Art Bell:  
@@ -696,7 +696,7 @@ Anybody take a good look at the sun lately?
 [00:59:49] Art Bell:  
 This is CBC, and we'll be right back.
 
-[01:00:46] Ross Mitchell:  
+[01:00:46] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:01:11] Art Bell:  
@@ -1029,7 +1029,7 @@ Sure.
 [01:20:39] Art Bell:  
 All right, we'll do some more then. Stan Deyo from Perth, Australia. He'll be back. We'll be back. This is CBZ.
 
-[01:21:17] Ross Mitchell:  
+[01:21:17] Ross Mitchell (recording):  
 Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:21:39] Art Bell:  
@@ -1403,7 +1403,7 @@ Well, okay.
 [01:38:23] Art Bell:  
 Well, okay. All right. It's consider it twisted. Once again, the other area I want to hear from yet is the Caribbean. So, if you're in the Caribbean, please call us at area code seven o two seven two seven one two two two. And if everybody else would please cooperate to allow them to get through from the Caribbean, seven o two seven two seven one two two two. We'll be right back.
 
-[01:39:58] Ross Mitchell:  
+[01:39:58] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:40:22] Art Bell:  
@@ -1901,7 +1901,7 @@ No problem. Been a great afternoon or evening.
 [02:00:38] Art Bell:  
 Take care. Take care, Stan. That's Stan Deyo in Perth, Australia. The unexpected. Always. This is CBC.
 
-[02:01:22] Ross Mitchell:  
+[02:01:22] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:01:44] Art Bell:  
@@ -2234,7 +2234,7 @@ Okay.
 [02:18:08] Art Bell:  
 All right. Thanks. He's onto it, really. It is a simple reverse of polarity. Not really quite so simple, but that's the idea. All right. We're going to break here at the bottom of the hour. Man, what a night this has been. Just again, goes to show you when you don't plan it, it always turns out better. That's why we don't screen calls. You're listening to the CBC Network.
 
-[02:19:10] Ross Mitchell:  
+[02:19:10] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:19:35] Art Bell:  
@@ -2774,7 +2774,7 @@ Okay. illegal narcotics. That biological and chemical warfare. That's being. Tha
 [02:38:52] Art Bell:  
 Well, that's true. so I guess, I I guess you you're not exactly living within the spirit of what I said, so I'm going to do like everybody else did and cut you off. Not because I want to cut you off, because I've got a newscast. Thank you. We'll be right back.
 
-[02:39:36] Ross Mitchell:  
+[02:39:36] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
 
 [02:39:58] Art Bell:  

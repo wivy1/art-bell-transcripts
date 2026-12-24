@@ -362,7 +362,7 @@ All right, Doctor, we've got to hold it there. We're at the top of the hour. Sta
 [00:42:36] Unknown Speaker 2:  
 Talk 102.
 
-[00:42:45] Ross Mitchell:  
+[00:42:45] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell.
 
 [00:42:55] Ross Mitchell:  

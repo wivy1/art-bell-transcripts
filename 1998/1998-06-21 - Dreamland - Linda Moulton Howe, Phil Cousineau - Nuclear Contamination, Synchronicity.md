@@ -181,7 +181,7 @@ God bless.
 [00:18:36] Art Bell:  
 And so, there you have it, folks. We'll be right back.
 
-[00:18:46] Ross Mitchell:  
+[00:18:46] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Dreamland with Art Bell.
 
 [00:19:00] Art Bell:  
