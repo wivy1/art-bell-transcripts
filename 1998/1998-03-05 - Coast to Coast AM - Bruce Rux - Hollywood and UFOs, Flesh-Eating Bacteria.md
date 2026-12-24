@@ -1879,7 +1879,7 @@ Oh, it doesn't do anything. I wouldn't suspect anything on that.
 Damn,
 
 [01:44:11] Bruce Rux:  
-You're a known figure. They would want to. It's perfectly natural. They'd want to stick you on a cameo someplace.
+You're a known figure. They would want to. It's perfectly natural. They'd want to stick you in a cameo someplace.
 
 [01:44:16] Art Bell:  
 Yeah, but a pretty big coincidence, really, in a lot of ways. I mean, MJ-12. Come on, that would be your ideal.
