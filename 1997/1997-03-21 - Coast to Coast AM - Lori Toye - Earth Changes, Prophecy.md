@@ -773,7 +773,7 @@ Something like that.
 Very much, and and I thought it was another part of the prophecies. You know, this all sort of fits in. I mean, when you kind of get the overall perspective on it. You can see how this fits in at this time. I just mentioned people are even more polarized. In the teachings, they speak about you know that we have a good side and a dark side, and if we don't face our dark side that is inside of us and begin to own that and understand that and and mold and shape that dark towards good through our choices, that that we will not then be able to move on into the new world.
 
 [01:20:42] Art Bell:  
-But the dark side is winning. I mean, if if it's a battle that can be defined as a a winner and a loser, the good and the bad.
+But the dark side is winning. I mean, if if it's a battle that can be defined as a winner and a loser, the good and the bad.
 
 [01:20:52] Lori Toye:  
 Well, they exist side by side. In the prophecies, they they call that balance. Prince Siddhartha called it the middle way. The Hopis call it to walk in balance. To understand that there is a middle way that we can walk when we understand that both of these realities are existing side by side, it lessens our suffering in this time.
@@ -1589,7 +1589,7 @@ Sure.
 Well, I know about 20 years ago, I started going to church. I'm not going to get religious on here or anything like that, but talk about prophecy and things like that. And when I was about 13, 14 years old, I got to noticing things that I'd never been taught before. We moved here from Louisville, Kentucky. Yes, sir. Okay, and I'd never heard of things about prophecy, about mark of the beast, things like that. But since the past, oh, I'd say about the past four years, my family and I, my wife, two daughters, we've become real survival-minded, I guess you could say. And I found your show working a weekend job, night times, you know. But anyway, I just want to pass on to you-you've got a great show.
 
 [02:08:36] Art Bell:  
-All right, my friend. Thank you so very much. Yeah, it's kind of odd, and in in a way, you forced me to think about it for the first time, Lori. I've heard so many prophecies that are very much like yours, knowing what's going to occur here, and yet I'm comfortable-even comfortable. I can use that word. staying where I am, knowing it's going to happen.
+All right, my friend. Thank you so very much. Yeah, it's kind of odd, and in a way, you forced me to think about it for the first time, Lori. I've heard so many prophecies that are very much like yours, knowing what's going to occur here, and yet I'm comfortable-even comfortable. I can use that word. staying where I am, knowing it's going to happen.
 
 [02:09:03] Lori Toye:  
 Yeah, because when you begin to understand the other side of the prophecy, you see how it works together. That ultimately it it will be for a greater good, and you know, as we discussed prior before, you know, about our spiritual immortality, and and the fact that you know we we could possibly be reborn again on a new earth.

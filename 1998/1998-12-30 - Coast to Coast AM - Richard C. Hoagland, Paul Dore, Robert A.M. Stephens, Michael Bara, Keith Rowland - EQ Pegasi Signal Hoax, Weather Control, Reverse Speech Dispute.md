@@ -3075,7 +3075,7 @@ That's your site.
 That's on `EnterpriseMission.com`.
 
 [02:37:19] Art Bell:  
-So if people go to `EnterpriseMission.com`, which they can do through my site, which they can do directly,
+So if people go to `enterprisemission.com`, which they can do through my site, which they can do directly,
 
 [02:37:25] Richard C. Hoagland:  
 There are two new postings on the main page.
