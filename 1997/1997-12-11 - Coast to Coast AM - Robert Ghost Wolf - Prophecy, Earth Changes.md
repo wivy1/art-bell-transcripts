@@ -386,10 +386,10 @@ Well, yes, it is very funny. And a couple things. One, people have already asked
 We're not putting that one on paper.
 
 [00:47:59] Keith Rowland:  
-I don't think I want to have those words in the search engine. Thank you very much. That's right. And I just want to thank you for all the wonderful material. It's you're a wonderful talk show host, and the guests like Robert tonight make the website very chock full of wonderful material and links to other places along the web. So it's a lot of material to work with. And
+I don't think I want to have those words in the search engine. Thank you very much. That's right. And I just want to thank you for all the wonderful material. It's you're a wonderful talk show host, and the guests like Robert tonight make the website very chock full of wonderful material and links to other places along the web. So it's a lot of material to work with.
 
 [00:48:22] Art Bell:  
-Robert, by the way, Robert Ghost Wolf's website. If you will go to the site right now, and what do they do? They scroll down to the guest area.
+And Robert, by the way, Robert Ghost Wolf's website. If you will go to the site right now, and what do they do? They scroll down to the guest area.
 
 [00:48:29] Keith Rowland:  
 Yeah, we always in whatever the guests are on for tonight. If you just control scroll down past the new items to the scheduled guests, I generally have a hot link on their names, take you over to their website, and then a few days after the show, it'll get moved over to the daily summaries area, and also on the previous guest page, so you'll always be able to track them down after the show. But for the night of the show or a couple days before, you can always hit it right there in the homepage.
