@@ -198,7 +198,7 @@ Got it.
 [00:22:22] Art Bell:  
 All right, stay right there. Robert Ghost Wolf is my guest, and we are just beginning.
 
-[00:27:44] Ross Mitchell:  
+[00:27:44] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell. Once again, here I am.
 
 [00:28:33] Art Bell:  

@@ -822,7 +822,7 @@ And thank you, Luke. We're going to take a look a little longer look at the weat
 [01:26:59] Unknown Speaker 3:  
 Now back to Dreamland with Art Bell on KOMO News One Thousand.
 
-[01:27:12] Ross Mitchell:  
+[01:27:12] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:27:42] Art Bell:  
