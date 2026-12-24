@@ -1,7 +1,7 @@
 **Program:** Coast to Coast AM  
 **Date:** 2001-03-05  
 **Host:** Art Bell  
-**Guests:** Keith, Stephen M. Sambol, Kathleen A. Keating  
+**Guests:** Keith, Steven M. Sambol, Kathleen A. Keating  
 **Topics:** Sky-Ring Photograph, Severe Weather, The Antichrist and End Times Prophecy  
 
 [00:00:20] Art Bell:  
@@ -329,165 +329,165 @@ Thanks, Keith.
 Thank you, Art.
 
 [00:12:43] Art Bell:  
-Take care. If you want to see the photographs we're talking about, they're on my website at `www.artbell.com`, and I don't, for one second, think that Keith faked these in any way. I just thought that I would ask the questions, for the benefit of those out there who are asking the questions, and I'm getting a million, a million emails about it. Well, it had to be a magic marker. Well, how do you pull that trick when the window's open? Take a look. Oh, that's appropriate for what we're about to do. I've got a meteorologist here, certified consulting meteorologist, and we'll let him tell you a little bit about his background. Stephen, welcome to the program. It's Stephen M. S-A-M-B-O-L, Sambol.
+Take care. If you want to see the photographs we're talking about, they're on my website at `www.artbell.com`, and I don't, for one second, think that Keith faked these in any way. I just thought that I would ask the questions, for the benefit of those out there who are asking the questions, and I'm getting a million, a million emails about it. Well, it had to be a magic marker. Well, how do you pull that trick when the window's open? Take a look. Oh, that's appropriate for what we're about to do. I've got a meteorologist here, certified consulting meteorologist, and we'll let him tell you a little bit about his background. Steven, welcome to the program. It's Steven M. S-A-M-B-O-L, Sambol.
 
-[00:13:31] Stephen M. Sambol:  
+[00:13:31] Steven M. Sambol:  
 Yes.
 
 [00:13:32] Art Bell:  
-Okay, Stephen. Welcome. You're in Santa Maria, California. Now I take it. Correct. Okay. Tell me a little bit about your career as a meteorologist.
+Okay, Steven. Welcome. You're in Santa Maria, California. Now I take it. Correct. Okay. Tell me a little bit about your career as a meteorologist.
 
-[00:13:41] Stephen M. Sambol:  
+[00:13:41] Steven M. Sambol:  
 Well, I started out by working for a local air pollution outfit. Did all kinds of things had to do with getting permits for power plants.
 
 [00:14:02] Art Bell:  
 Oh.
 
-[00:14:02] Stephen M. Sambol:  
+[00:14:02] Steven M. Sambol:  
 And that type of thing. And.
 
 [00:14:06] Art Bell:  
 How does a meteorologist help somebody get a permit for a power plant? As a matter of curiosity, in other words, where does your profession fit into that?
 
-[00:14:14] Stephen M. Sambol:  
+[00:14:14] Steven M. Sambol:  
 Well, what we do, what they have to show is that there will be no undesirable effects from the operation of their plant, and they do this by modeling.
 
 [00:14:24] Art Bell:  
 Oh, okay.
 
-[00:14:25] Stephen M. Sambol:  
+[00:14:25] Steven M. Sambol:  
 Someone has to oversee what they're modeling and make sure that it is a supportable piece of work.
 
 [00:14:36] Art Bell:  
 I understand, and so part of that, of course, would be the weather.
 
-[00:14:40] Stephen M. Sambol:  
+[00:14:40] Steven M. Sambol:  
 Absolutely.
 
 [00:14:41] Art Bell:  
 Yeah, sure. That makes sense. You worked at last, worked I guess at Vandenberg Air Force Base.
 
-[00:14:46] Stephen M. Sambol:  
+[00:14:46] Steven M. Sambol:  
 Right. I worked for the weather squadron at Vandenberg Air Force Base, and did that for something on the order of ten years.
 
 [00:14:54] Art Bell:  
 Ten years.
 
-[00:14:55] Stephen M. Sambol:  
+[00:14:55] Steven M. Sambol:  
 Uh huh.
 
 [00:14:55] Art Bell:  
 All right. Are you on a portable phone, per chance?
 
-[00:14:58] Stephen M. Sambol:  
+[00:14:58] Steven M. Sambol:  
 A portable phone. Yes. Yeah.
 
 [00:15:01] Art Bell:  
 Yeah, I thought so. I could hear a little. Oh. All right. So you've had a long, long career then, as a weatherman, meteorologist. Right. Man, I wonder if that works.
 
-[00:15:13] Stephen M. Sambol:  
+[00:15:13] Steven M. Sambol:  
 Also, did some radio broadcasting in New York City.
 
 [00:15:16] Art Bell:  
 In New York City?
 
-[00:15:17] Stephen M. Sambol:  
+[00:15:17] Steven M. Sambol:  
 Yeah.
 
 [00:15:17] Art Bell:  
 Huh. Really?
 
-[00:15:18] Stephen M. Sambol:  
+[00:15:18] Steven M. Sambol:  
 Yeah, for WCBS.
 
 [00:15:20] Art Bell:  
 Oh, no kidding. Boy, you really have had quite a career. All right. Well, anyway, you contacted me last week when, at the end of the week, they were talking about this incredible storm that was going to form. They thought over the Northeast, and the conditions were kind of unusual. I was saying at the end of last week, well, you know, it kind of looks like the perfect storm, except forming, basically over land or doing its most damage, over land.
 
-[00:15:51] Stephen M. Sambol:  
+[00:15:51] Steven M. Sambol:  
 Right.
 
 [00:15:52] Art Bell:  
 And you said that was not all that bad an analogy. That is the way it looked. Now, now, the late news tonight is the people, in Baltimore and Washington and Philadelphia, and even New York, are going to pretty much escape what we thought was going to be something horrible. But not the people north of that.
 
-[00:16:12] Stephen M. Sambol:  
+[00:16:12] Steven M. Sambol:  
 Right. And there is the possibility even of some blizzard conditions occurring from say East Central New York State across into the Berkshires of Massachusetts, and even down into interior Connecticut, and then spreading across portions of Vermont, New Hampshire.
 
 [00:16:31] Art Bell:  
 Why was this a particularly interesting? I mean, the meteorologists last week were saying this is what was happening was very unusual. In what way?
 
-[00:16:41] Stephen M. Sambol:  
+[00:16:41] Steven M. Sambol:  
 It's unusual because, for the most part, storms tend to move from west to east and not from east to west. And what this storm did, as I can describe, I hope, is that this storm, if you think of it as a circle, sitting over eastern Quebec.
 
 [00:17:06] Art Bell:  
 All right.
 
-[00:17:07] Stephen M. Sambol:  
+[00:17:07] Steven M. Sambol:  
 And now start that circle elongating so it becomes an oval, and still pointing towards the west. Okay, you got an oval, right?
 
 [00:17:20] Art Bell:  
 Right.
 
-[00:17:21] Stephen M. Sambol:  
+[00:17:21] Steven M. Sambol:  
 See, and now that is, in a sense, the storm actually moving backwards. But I also can be looked at as the storm sending a finger of low pressure further and further west.
 
 [00:17:36] Art Bell:  
 That really is weird. I mean, almost all weather goes west to east.
 
-[00:17:40] Stephen M. Sambol:  
+[00:17:40] Steven M. Sambol:  
 Yeah, and this is a wild one. And now, if you think of that oval that we've got that extends across eastern Quebec to say Ontario, and now if we start to rotate it, we'll rotate it counterclockwise.
 
 [00:18:01] Art Bell:  
 All right.
 
-[00:18:02] Stephen M. Sambol:  
+[00:18:02] Steven M. Sambol:  
 So if you rotate it counterclockwise enough, then that oval will no longer be pointing towards the west. It will now be pointing towards the south.
 
 [00:18:15] Art Bell:  
 The south.
 
-[00:18:16] Stephen M. Sambol:  
+[00:18:16] Steven M. Sambol:  
 Right. And at that point in time, we have another little storm system in the southern branch of the jet stream. We'll call it. And these two storms connect, and you get one powerful storm.
 
 [00:18:35] Art Bell:  
 Isn't that really what happened in the Perfect Storm? I don't know if you saw the movie or not. Yeah. You remember the weather phenomena, anyway. It was a hurricane, I think, and a cold front, or something like that, coming together.
 
-[00:18:46] Stephen M. Sambol:  
+[00:18:46] Steven M. Sambol:  
 Yeah, there was a cold front. There was a right. There was a cold front, and you had the storm, the extratropical storm, actually retrograding again, moving westward, and combining with the northward-moving Hurricane Grace.
 
 [00:19:08] Art Bell:  
 And so there are similarities then between what is happening now and what happened then.
 
-[00:19:15] Stephen M. Sambol:  
+[00:19:15] Steven M. Sambol:  
 Yeah, I think there are similarities. Uh huh.
 
 [00:19:21] Art Bell:  
 Then we've got a big storm on the west coast as well.
 
-[00:19:24] Stephen M. Sambol:  
+[00:19:24] Steven M. Sambol:  
 Mm.
 
 [00:19:24] Art Bell:  
 Flooding, all that sort of thing. Right. Do you think that something unusual is occurring with our weather?
 
-[00:19:32] Stephen M. Sambol:  
+[00:19:32] Steven M. Sambol:  
 I think the weather is getting more severe and more volatile.
 
 [00:19:38] Art Bell:  
 If you had to take a shot at why that is, why do you think that might be? Why is it becoming more volatile? I mean, to me, that's obvious. Of course, it is becoming more volatile, but why? What's changing?
 
-[00:19:50] Stephen M. Sambol:  
+[00:19:50] Steven M. Sambol:  
 Well, part of it, I now, without being able to talk to the point as well as I would like to, I would say that once you start warming up the water, then you juxtapose what used to be cool water, let's say, and now it becomes warm water.
 
 [00:20:10] Art Bell:  
 Warm water,
 
-[00:20:11] Stephen M. Sambol:  
+[00:20:11] Steven M. Sambol:  
 And then you have some cold air coming down on a jet stream, and then there's an interaction with the warm water.
 
 [00:20:19] Art Bell:  
 So in other words, warmer water, more energy.
 
-[00:20:22] Stephen M. Sambol:  
+[00:20:22] Steven M. Sambol:  
 Yeah.
 
 [00:20:23] Art Bell:  
@@ -497,37 +497,37 @@ All right. Hold on a moment. We'll be right back to you. I'm Art Bell. This is C
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:22:25] Art Bell:  
-Good morning, everybody. This is one ride we're all on together once again. Stephen M. Sambol. He is a certified consulting meteorologist, certified by the American Meteorological Society in 1987. Stephen, welcome back.
+Good morning, everybody. This is one ride we're all on together once again. Steven M. Sambol. He is a certified consulting meteorologist, certified by the American Meteorological Society in 1987. Steven, welcome back.
 
-[00:22:48] Stephen M. Sambol:  
+[00:22:48] Steven M. Sambol:  
 Nice to be back.
 
 [00:22:49] Art Bell:  
 So, with higher water temperatures, generally, you get more energy. That's certainly understandable, and that gets transferred then into the atmosphere. So that means we get stronger and stronger storms.
 
-[00:23:03] Stephen M. Sambol:  
+[00:23:03] Steven M. Sambol:  
 I think that's probably a simplified way of looking at it, but I think it serves its purpose.
 
 [00:23:10] Art Bell:  
-So I even saw. I got a quick email, Stephen, that said that the same kind of conditions are perhaps shaping up for the next weekend. That's a long way to look ahead.
+So I even saw. I got a quick email, Steven, that said that the same kind of conditions are perhaps shaping up for the next weekend. That's a long way to look ahead.
 
-[00:23:22] Stephen M. Sambol:  
+[00:23:22] Steven M. Sambol:  
 That's the frightening part. The weather seems to have a kind of memory, and once it gets into a certain kind of position, it tends to repeat that position, and sometimes it can repeat it for a month.
 
 [00:23:40] Art Bell:  
 For a month?
 
-[00:23:40] Stephen M. Sambol:  
+[00:23:40] Steven M. Sambol:  
 Or so. Sometimes longer, sometimes shorter, but we are going to have it appears now two storms once again: one on the west coast, one on the east coast.
 
 [00:23:52] Art Bell:  
 The next weekend.
 
-[00:23:55] Stephen M. Sambol:  
+[00:23:55] Steven M. Sambol:  
 Yes.
 
 [00:23:55] Art Bell:  
-This is actually getting tiresome, Stephen. Tiresome, I tell you. All right, Stephen. Listen to this. Here's somebody on the front lines right now. Even though New York and Philadelphia, the cities and the East Coast cities, a little further south, seem to have escaped, this storm has now gone north. And I've got somebody in New Hampshire on the line. His name is Jeff Koti. Jeff, are you there?
+This is actually getting tiresome, Steven. Tiresome, I tell you. All right, Steven. Listen to this. Here's somebody on the front lines right now. Even though New York and Philadelphia, the cities and the East Coast cities, a little further south, seem to have escaped, this storm has now gone north. And I've got somebody in New Hampshire on the line. His name is Jeff Koti. Jeff, are you there?
 
 [00:24:19] Caller 1 (Jeff):  
 Yes, I am, Art.
@@ -569,9 +569,9 @@ That's a lot of snow.
 Absolutely.
 
 [00:25:53] Art Bell:  
-Does that sound right to you, Stephen, in terms of a forecast? Yeah. If you're in New Hampshire, that is.
+Does that sound right to you, Steven, in terms of a forecast? Yeah. If you're in New Hampshire, that is.
 
-[00:26:00] Stephen M. Sambol:  
+[00:26:00] Steven M. Sambol:  
 Yes.
 
 [00:26:01] Art Bell:  
@@ -581,67 +581,67 @@ Okay, there you are, my friend. Yeah. Listen, Jeff, I really thank you for the r
 All right, Art.
 
 [00:26:10] Art Bell:  
-All right. Thank you. Take care. There's New Hampshire. So what we'd like to be able to do, Stephen, is call on you from time to time when we have questions about things in the weather, and I guess that's going to be more and more as we go on here.
+All right. Thank you. Take care. There's New Hampshire. So what we'd like to be able to do, Steven, is call on you from time to time when we have questions about things in the weather, and I guess that's going to be more and more as we go on here.
 
-[00:26:25] Stephen M. Sambol:  
+[00:26:25] Steven M. Sambol:  
 I think so. If there's just a couple of things I might mention, Art.
 
 [00:26:30] Art Bell:  
 Absolutely, go ahead.
 
-[00:26:31] Stephen M. Sambol:  
+[00:26:31] Steven M. Sambol:  
 Okay. Well, the storm that is up in New England right now and looks like it's getting pretty close to Nantucket Island or in the Cape Cod area. That storm will do a loopy loop,
 
 [00:26:52] Art Bell:  
 A loopy loop,
 
-[00:26:53] Stephen M. Sambol:  
+[00:26:53] Steven M. Sambol:  
 And come back towards the southwest, and it'll pass south of Long Island on Tuesday.
 
 [00:27:00] Art Bell:  
 You're kidding. You mean it'll virtually do a, yep, a circle, huh, a full circle. No kidding.
 
-[00:27:09] Stephen M. Sambol:  
+[00:27:09] Steven M. Sambol:  
 Yeah, it has to do with the development and intensification of the upper low that is associated with the low on the surface. There's an awful lot of energy in terms of strong jet wind speeds coming into that upper low, and it's causing it to be forced further and further south, and that surface low is just going to be reflecting the movement of the upper low. And the other thing that I have for you, the central pressure of the storm up in New England is now 28.99 inches.
 
 [00:27:51] Art Bell:  
 Ooh, that's low. That's low. That's low. And yeah, I can imagine the track. In other words, it's going basically from west to east, and then it's going to eventually, I guess, be going north, and then west again, then south.
 
-[00:28:06] Stephen M. Sambol:  
+[00:28:06] Steven M. Sambol:  
 Yeah.
 
 [00:28:06] Art Bell:  
 And then eventually east again.
 
-[00:28:09] Stephen M. Sambol:  
+[00:28:09] Steven M. Sambol:  
 And then, it'll go out to sea.
 
 [00:28:11] Art Bell:  
 A full circle, and then it'll go out to sea. But it's that circle business that's going to bury them up in New England, huh?
 
-[00:28:18] Stephen M. Sambol:  
+[00:28:18] Steven M. Sambol:  
 Yeah, and it's also going to increase the snowfall, which perhaps has not reached its maximum in places like the New York metropolitan area.
 
 [00:28:28] Art Bell:  
 I see. So as it swings back south again,
 
-[00:28:30] Stephen M. Sambol:  
+[00:28:30] Steven M. Sambol:  
 It's going to pull in some cold air, and it should be able to pull in some snow with it.
 
 [00:28:35] Art Bell:  
 One weird storm,
 
-[00:28:38] Stephen M. Sambol:  
+[00:28:38] Steven M. Sambol:  
 Very weird.
 
 [00:28:39] Art Bell:  
-All right. Well, listen, my friend. Thank you very much for being here, and we're going to be in touch with you whenever we need to be, if that's all right, Stephen.
+All right. Well, listen, my friend. Thank you very much for being here, and we're going to be in touch with you whenever we need to be, if that's all right, Steven.
 
-[00:28:46] Stephen M. Sambol:  
+[00:28:46] Steven M. Sambol:  
 That's great.
 
 [00:28:47] Art Bell:  
-Thanks a million. Take care. That's Stephen Sambol. He's a meteorologist, and I thought we'd just get kind of a report on the storm, such as it is. A lot of the media is saying, well, it's pooping out. It's pooping out. If you're in Philadelphia or Washington or New York City, although if you listened carefully to what Stephen just said, you may have a surprise coming yet. If it literally turns around and heads south, That's so weird. To even contemplate something like that doing that, but apparently it's going to. All right. In a moment, we'll check on some of the day's news, and there is a lot of news to talk about. Some of it, as a matter of fact, is going to relate to my guest coming at the top of the hour, Kathleen Keating. If it were a little further south, that's exactly what you'd be hearing. All right. Look at a quick look at the news. Vice President Dick Cheney, as you must know by now, is back in the hospital with chest pains, and he now has undergone surgery to reopen a partially blocked artery. No evidence that Cheney had suffered another heart attack, but you know, they always say that, and then usually I found the news about two or three days later, when everything is all right, they say, "Well, a further review of the data indicates that so and so did have a heart attack, so it wouldn't surprise me, but that that would occur again." I think that occurred last time. You'll recall. They just don't say that about public officials. Have you ever noticed that? No matter what, you never get the straight story up front. Never. Now, the other item in the news that caught my attention and kept me riveted to CNN is the shooting in a California school, in Santee, California, two people were killed, and another thirteen were injured after a 15-year-old boy, unidentified right now, opened fire in a high school bathroom. It is the nation's deadliest school attack since Columbine two years ago. San Diego County District Attorney Paul Fix identified the shooter as Charles Andrew Williams. Oh, they are identifying him now. Said that he would be charged as an adult with murder, assault with a deadly weapon, and gun possession. He'll be arraigned on Wednesday. The slain students were identified as Bryan Zuckor, 14, and Randy Gordon, 15. They said that when he did the shooting, he smiled. He smiled when he did the shooting. They said that he talked to some friends of his and indicated over the weekend that he might do something exactly like this. And then he sort of passed it off as a joke and indicated to one person, "Well, I didn't have key to where the guns were anyway." Well, obviously he did have a key or got access to them anyhow, wherever they were. And I look at this kind of action as something, almost, you know, in the every now and then with people like Kathleen Keating, who's going to be coming on, we talk about evil. Evil in the world, and whether evil is just something that we have, you know, given a name. We call it evil because it's bad, but it's not truly evil in the sense of influence of others or external influence. A real is there a real evil in the world? Well, this kind of thing that I used to call them just headshakers because I had no other way to describe these incidents. I just, I don't know what to say about it, except I lean toward thinking it represents real evil, and there's more and more and more and more of it going on in the world right now. Could that be from some sort of true external evil influence? I think so. That's one of the only things you can settle on in your brain when you begin thinking about this. What would cause a 15-year-old boy to go get guns and start shooting his schoolmates? I don't know. What do you do? You shake your head, right? That's why I call them headshakers, and so I guess with Kathleen Keating coming on tonight, that's something we should ask about. There's a lot of things I want to ask about. Do you remember we were talking on the air about the breaking down of the veil? That more things like the Salt Lake City photographs we've got up there right now, with the whatever in the hell it is up in the sky, the ring, ghosts, paranormal occurrences of all kinds, increasing. More and more reports of UFOs and alien abductions and all of these things that we don't know how to explain yet. It may well be that the veil between this world, and somewhere else-whether you want to call it the other side, as in where people go when they're dead, or you want to call it another dimension where something in parallel is going on with our world-no matter what how you want to label it. It would seem as though something is breaking down between hither and yon, and the more it breaks down, the more we see. And what happens when it breaks down all the way? Well, I don't know. Perhaps Kathleen Keating does. One more personal note: I still have the damned flu. I thought that it had let up on me, and it had sort of at the end of the week and over the weekend. My temperature became normal, and I thought, Hallelujah, the doctor has done it. And by golly, my, I was feeling better, and my temperature had gone to, in fact, even a little bit below normal, about a degree below normal. I thought, great, the antibiotics, and the flu medicine, and everything else I was taking had control of this sucker. Wrong. Tonight I noticed I'm sweating a little before I'm going on air. Right, so I just grabbed the little ear thing, electronic ear thing, took my temperature, 100 degrees again. So here I am once again, with the temperature. This flu will not let go. It's like it has tentacles, and you cut one tentacle off, and another tentacle comes around and grabs you. That's about what's happening. So, bear with me in my condition. First-time caller line, you're on the air.
+Thanks a million. Take care. That's Steven Sambol. He's a meteorologist, and I thought we'd just get kind of a report on the storm, such as it is. A lot of the media is saying, well, it's pooping out. It's pooping out. If you're in Philadelphia or Washington or New York City, although if you listened carefully to what Steven just said, you may have a surprise coming yet. If it literally turns around and heads south, That's so weird. To even contemplate something like that doing that, but apparently it's going to. All right. In a moment, we'll check on some of the day's news, and there is a lot of news to talk about. Some of it, as a matter of fact, is going to relate to my guest coming at the top of the hour, Kathleen Keating. If it were a little further south, that's exactly what you'd be hearing. All right. Look at a quick look at the news. Vice President Dick Cheney, as you must know by now, is back in the hospital with chest pains, and he now has undergone surgery to reopen a partially blocked artery. No evidence that Cheney had suffered another heart attack, but you know, they always say that, and then usually I found the news about two or three days later, when everything is all right, they say, "Well, a further review of the data indicates that so and so did have a heart attack, so it wouldn't surprise me, but that that would occur again." I think that occurred last time. You'll recall. They just don't say that about public officials. Have you ever noticed that? No matter what, you never get the straight story up front. Never. Now, the other item in the news that caught my attention and kept me riveted to CNN is the shooting in a California school, in Santee, California, two people were killed, and another thirteen were injured after a 15-year-old boy, unidentified right now, opened fire in a high school bathroom. It is the nation's deadliest school attack since Columbine two years ago. San Diego County District Attorney Paul Fix identified the shooter as Charles Andrew Williams. Oh, they are identifying him now. Said that he would be charged as an adult with murder, assault with a deadly weapon, and gun possession. He'll be arraigned on Wednesday. The slain students were identified as Bryan Zuckor, 14, and Randy Gordon, 15. They said that when he did the shooting, he smiled. He smiled when he did the shooting. They said that he talked to some friends of his and indicated over the weekend that he might do something exactly like this. And then he sort of passed it off as a joke and indicated to one person, "Well, I didn't have key to where the guns were anyway." Well, obviously he did have a key or got access to them anyhow, wherever they were. And I look at this kind of action as something, almost, you know, in the every now and then with people like Kathleen Keating, who's going to be coming on, we talk about evil. Evil in the world, and whether evil is just something that we have, you know, given a name. We call it evil because it's bad, but it's not truly evil in the sense of influence of others or external influence. A real is there a real evil in the world? Well, this kind of thing that I used to call them just headshakers because I had no other way to describe these incidents. I just, I don't know what to say about it, except I lean toward thinking it represents real evil, and there's more and more and more and more of it going on in the world right now. Could that be from some sort of true external evil influence? I think so. That's one of the only things you can settle on in your brain when you begin thinking about this. What would cause a 15-year-old boy to go get guns and start shooting his schoolmates? I don't know. What do you do? You shake your head, right? That's why I call them headshakers, and so I guess with Kathleen Keating coming on tonight, that's something we should ask about. There's a lot of things I want to ask about. Do you remember we were talking on the air about the breaking down of the veil? That more things like the Salt Lake City photographs we've got up there right now, with the whatever in the hell it is up in the sky, the ring, ghosts, paranormal occurrences of all kinds, increasing. More and more reports of UFOs and alien abductions and all of these things that we don't know how to explain yet. It may well be that the veil between this world, and somewhere else-whether you want to call it the other side, as in where people go when they're dead, or you want to call it another dimension where something in parallel is going on with our world-no matter what how you want to label it. It would seem as though something is breaking down between hither and yon, and the more it breaks down, the more we see. And what happens when it breaks down all the way? Well, I don't know. Perhaps Kathleen Keating does. One more personal note: I still have the damned flu. I thought that it had let up on me, and it had sort of at the end of the week and over the weekend. My temperature became normal, and I thought, Hallelujah, the doctor has done it. And by golly, my, I was feeling better, and my temperature had gone to, in fact, even a little bit below normal, about a degree below normal. I thought, great, the antibiotics, and the flu medicine, and everything else I was taking had control of this sucker. Wrong. Tonight I noticed I'm sweating a little before I'm going on air. Right, so I just grabbed the little ear thing, electronic ear thing, took my temperature, 100 degrees again. So here I am once again, with the temperature. This flu will not let go. It's like it has tentacles, and you cut one tentacle off, and another tentacle comes around and grabs you. That's about what's happening. So, bear with me in my condition. First-time caller line, you're on the air.
 
 [00:36:20] Caller 2 (John):  
 How you doing, Art?
