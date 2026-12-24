@@ -889,7 +889,7 @@ All right. Well, here it is.
 [01:02:45] Unknown Speaker 2 (recording):  
 Are you alone?
 
-[01:02:52] Unknown Speaker 19 (recording):  
+[01:02:52] Unknown Speaker 3 (recording):  
 *Unclear recorded comment.*
 
 [01:02:54] Unknown Speaker 2 (recording):  
@@ -937,7 +937,7 @@ I mean, this one, for example, it sounded like this was just a woman, you know, 
 [01:04:31] Unknown Speaker 2 (recording):  
 Are you alone?
 
-[01:04:37] Unknown Speaker 19 (recording):  
+[01:04:37] Unknown Speaker 3 (recording):  
 *Unclear recorded comment.*
 
 [01:04:39] Unknown Speaker 2 (recording):  
@@ -1204,7 +1204,7 @@ All right. Here it comes.
 [01:16:26] Brendan Cook (recording):  
 Damn it!
 
-[01:16:36] Unknown Speaker 3 (recording):  
+[01:16:36] Unknown Speaker 4 (recording):  
 No, no, no, no, no, no, no.
 
 [01:16:40] Art Bell:  
@@ -1234,7 +1234,7 @@ Ouch!
 [01:17:29] Brendan Cook (recording):  
 Damn it!
 
-[01:17:31] Unknown Speaker 3 (recording):  
+[01:17:31] Unknown Speaker 4 (recording):  
 [unclear] [unclear] [unclear]
 
 [01:17:37] Art Bell:  
@@ -1285,7 +1285,7 @@ One more time. Listen carefully now. I think we're going to get it. Here we go.
 [01:21:48] Barry Boris (recording):  
 Did the guards kill you, or did you kill yourself?
 
-[01:21:55] Unknown Speaker 4 (recording):  
+[01:21:55] Unknown Speaker 5 (recording):  
 [unclear: I almost had the key.] [unclear: I almost had the key.] [unclear: I almost had the key.]
 
 [01:22:04] Art Bell:  
@@ -1306,7 +1306,7 @@ Correct.
 [01:22:41] Art Bell:  
 Okay, so the EVP actually comes first. Listen carefully.
 
-[01:22:48] Unknown Speaker 5:  
+[01:22:48] Unknown Speaker 6:  
 Wow.
 
 [01:22:52] Barry Boris (recording):  
@@ -1471,7 +1471,7 @@ I mean, a scream like that would have stopped everybody cold. Here,
 [01:28:22] Barbara McBeath:  
 Here it is once again.
 
-[01:28:23] Unknown Speaker 6:  
+[01:28:23] Unknown Speaker 7:  
 Be running to see Roy.
 
 [01:28:24] Tina Hill (recording):  
@@ -1612,13 +1612,13 @@ All right, I'm going to listen again. Everybody, listen along. Is it I broke my 
 [01:33:13] Brendan Cook (recording):  
 Oh, that can't be good.
 
-[01:33:15] Unknown Speaker 7 (recording):  
+[01:33:15] Unknown Speaker 8 (recording):  
 [unclear: He] broke my neck. [unclear: He] broke my neck.
 
 [01:33:20] Art Bell:  
 Yeah.
 
-[01:33:21] Unknown Speaker 7 (recording):  
+[01:33:21] Unknown Speaker 8 (recording):  
 [unclear: He] broke my neck.
 
 [01:33:23] Art Bell:  
@@ -1834,7 +1834,7 @@ All right. Well, inevitably, you know, during the last hour of the program, we u
 [01:44:41] Brendan Cook (recording):  
 Okay. This is our second recording from the building, and we are now getting ready to leave.
 
-[01:44:50] Unknown Speaker 8 (recording):  
+[01:44:50] Unknown Speaker 9 (recording):  
 He's dead. He's dead. He's dead.
 
 [01:44:59] Art Bell:  
@@ -1857,7 +1857,7 @@ Yeah, very good point. All right, one more time.
 [01:45:33] Brendan Cook (recording):  
 Okay, this is our second recording from the building, and we are now getting ready to leave.
 
-[01:45:41] Unknown Speaker 8 (recording):  
+[01:45:41] Unknown Speaker 9 (recording):  
 It's dead.
 
 [01:45:50] Art Bell:  
@@ -2091,13 +2091,13 @@ You can. There is a deep, low voice in that recording.
 [01:59:38] Art Bell:  
 Yes, I heard it the last time. I'm going to play it again now, and everybody listen very carefully and see if you make of that what those people did.
 
-[01:59:52] Unknown Speaker 9 (recording):  
+[01:59:52] Unknown Speaker 10 (recording):  
 Help me. Help me.
 
 [01:59:55] Art Bell:  
 No, no, no, no, no, no, no, no, no, no, no, no, no. Wrong one, I think. Clearly, that was something awful. I don't know if I make a whether I make that of it or not, but it was something bad.
 
-[02:01:11] Unknown Speaker 10:  
+[02:01:11] Unknown Speaker 11:  
 Yes.
 
 [02:01:14] Art Bell:  
@@ -2124,7 +2124,7 @@ I see. I don't like that. You know, if you're just catching sort of random bits 
 [02:02:51] Brendan Cook (recording):  
 Did you scratch that lady? Why would you do that?
 
-[02:02:59] Unknown Speaker 11 (recording):  
+[02:02:59] Unknown Speaker 12 (recording):  
 [unclear: To cause her pain.] [unclear: To cause her pain.] [unclear: To cause her pain.]
 
 [02:03:04] Art Bell:  
@@ -2151,7 +2151,7 @@ Cut you. All right. Here we go.
 [02:04:19] Barbara McBeath (recording):  
 And what is transpiring here? Is it something that's fearful to you?
 
-[02:04:23] Unknown Speaker 12 (recording):  
+[02:04:23] Unknown Speaker 13 (recording):  
 Yes.
 
 [02:04:34] Art Bell:  
@@ -2166,13 +2166,13 @@ Hey, let me try listening to it that way.
 [02:04:53] Barbara McBeath (recording):  
 And what is transpiring here? Is it something that's fearful to you?
 
-[02:04:58] Unknown Speaker 12 (recording):  
+[02:04:58] Unknown Speaker 13 (recording):  
 Yes.
 
 [02:05:02] Art Bell:  
 Yeah.
 
-[02:05:06] Unknown Speaker 13:  
+[02:05:06] Unknown Speaker 14:  
 Boy,
 
 [02:05:08] Art Bell:  
@@ -2238,7 +2238,7 @@ On this one, this is at a different location. We went on an investigation. We ar
 [02:08:07] Art Bell:  
 Here we go.
 
-[02:08:09] Unknown Speaker 14 (recording):  
+[02:08:09] Unknown Speaker 15 (recording):  
 Do you want to come talk to us? Is there something you'd like us to know?
 
 [02:08:23] Art Bell:  
@@ -2262,7 +2262,7 @@ Yeah, it could be.
 [02:09:15] Art Bell:  
 Could be. All right, here it is again.
 
-[02:09:17] Unknown Speaker 14 (recording):  
+[02:09:17] Unknown Speaker 15 (recording):  
 Do you want to come talk to us? Is there something you'd like us to know?
 
 [02:09:32] Art Bell:  
@@ -2504,7 +2504,7 @@ Oh yeah. Yes, we would, but it's never been offered yet. So.
 [02:19:44] Art Bell:  
 Well, I guess it's as easy for the person to get out a recorder, listen to the program, learn how to do it, and do it themselves, right?
 
-[02:19:51] Unknown Speaker 15:  
+[02:19:51] Unknown Speaker 16:  
 Yep.
 
 [02:19:53] Art Bell:  
@@ -2513,7 +2513,7 @@ Okay. To Weatherford, Texas, and Devon, you're on with the GIS.
 [02:19:57] Caller 12 (Devon):  
 Hi. Well, I guess I'd like to start by saying I can sympathize with the other driver. I drive all night long delivering newspapers, so I kind of know what he's feeling. The recording with the woman with the broken neck. When I was listening to it, it sounded like she was asking, like, who broke her neck, as opposed to accusing.
 
-[02:20:17] Unknown Speaker 16:  
+[02:20:17] Unknown Speaker 17:  
 Oh.
 
 [02:20:21] Art Bell:  
@@ -2528,7 +2528,7 @@ Number 10. Yep. All right. While we've got this caller on the line, let's hit it
 [02:20:32] Brendan Cook (recording):  
 Oh, that can't be good.
 
-[02:20:36] Unknown Speaker 7 (recording):  
+[02:20:36] Unknown Speaker 8 (recording):  
 [unclear: He] broke my neck. [unclear: He] broke my neck. [unclear: He] broke my neck.
 
 [02:20:44] Art Bell:  
@@ -2690,7 +2690,7 @@ You'll kind of hear me burp a little bit, and then you'll hear this crash and me
 [02:28:30] Art Bell:  
 Go ahead. Let's try.
 
-[02:28:38] Unknown Speaker 20 (recording):  
+[02:28:38] Unknown Speaker 18 (recording):  
 *Noisy playback, words unclear.*
 
 [02:28:40] Caller 16 (Tanya):  
@@ -2789,7 +2789,7 @@ The majority of them are very short, maybe one word.
 [02:32:09] Art Bell:  
 Okay, so the longer ones are very unusual.
 
-[02:32:12] Unknown Speaker 17:  
+[02:32:12] Unknown Speaker 19:  
 Yeah,
 
 [02:32:13] Art Bell:  
@@ -2870,7 +2870,7 @@ That's what I wanted to know. You guys are great. Thanks so much.
 [02:34:51] Art Bell:  
 Right. Thank you. And I agree completely. I've said this a million times. I you know as tempting as it must be, because I'm sure you can use the funding.
 
-[02:35:02] Unknown Speaker 18:  
+[02:35:02] Unknown Speaker 20:  
 We could.
 
 [02:35:03] Art Bell:  

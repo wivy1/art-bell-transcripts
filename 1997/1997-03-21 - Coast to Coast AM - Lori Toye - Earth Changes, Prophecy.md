@@ -1901,7 +1901,13 @@ Well, that's prophecy to melt, and new lands will emerge off of the South Pole. 
 Okay.
 
 [02:38:10] Art Bell:  
-All right, sir. Thank you very much. Right. Thank you. Wildcard line. You're on the air with Lori Toye. Good morning.
+All right, sir.
+
+[02:38:11] Caller 17:  
+Thank you very much.
+
+[02:38:11] Art Bell:  
+Right. Thank you. Wildcard line. You're on the air with Lori Toye. Good morning.
 
 [02:38:16] Caller 18:  
 Good morning, Art.
