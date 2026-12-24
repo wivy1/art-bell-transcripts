@@ -251,7 +251,7 @@ I'm not sure I entirely agree with that contention, although I guess I have a bi
 Well, when I said that, I guess I meant I don't see it. Well, all right, you give me the name. What was the name of that big comet that pooped out?
 
 [00:22:10] Alan Hale:  
-You-you may be referring to Comet Kohoutek back in the early nineteen seventies.
+You-you may be referring to Comet Kohoutek back in the early 1970s.
 
 [00:22:14] Art Bell:  
 I certainly am.
@@ -1033,7 +1033,7 @@ Okay.
 What would happen?
 
 [01:16:45] Alan Hale:  
-We've had we actually had an occurrence of that in the early nineteen seventies. Object was probably about five meters in diameter, which wasn't all that big, really. Seems to have entered Earth's atmosphere at a very shallow angle. Kind of was passing south to north over the western United States. It got to within about sixty miles of the Earth's surface, I believe, over Montana.
+We've had we actually had an occurrence of that in the early 1970s. Object was probably about five meters in diameter, which wasn't all that big, really. Seems to have entered Earth's atmosphere at a very shallow angle. Kind of was passing south to north over the western United States. It got to within about sixty miles of the Earth's surface, I believe, over Montana.
 
 [01:17:06] Art Bell:  
 And I think they've got some video of that.

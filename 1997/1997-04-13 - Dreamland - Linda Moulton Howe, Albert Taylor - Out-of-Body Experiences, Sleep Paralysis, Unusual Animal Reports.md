@@ -1231,7 +1231,7 @@ And taking a look now at our forecast from the KOMO Weather Center. The weather 
 [01:57:57] Unknown Speaker 3:  
 Now back to Dreamland with Art Bell on KOMO News One Thousand.
 
-[01:58:16] Ross Mitchell:  
+[01:58:16] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:58:40] Art Bell:  
@@ -1650,7 +1650,7 @@ In the forecast from the KOMO Weather Center, mostly cloudy for you tonight. Als
 [02:24:51] Unknown Speaker 3:  
 Now back to Dreamland with Art Bell on KOMO News One Thousand.
 
-[02:25:16] Ross Mitchell:  
+[02:25:16] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
 
 [02:25:45] Art Bell:  

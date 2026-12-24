@@ -286,7 +286,7 @@ How much of a civilization did they have? I mean, deal with I guess the mytholog
 [00:40:29] Frank Joseph:  
 There are two excellent indications for that. One is from an ancient source, a wonderful Greek historian by the name of Hesiod, who lived about.
 
-Ecumenical council is a world council, and an ecumene is a worldwide culture. Now, what do we find to base to back up that? Well, not too long ago, Professor Charles Hapgood, who was until his death about ten years ago one of the leading cartographers of all modern times, discovered and dissected a map. Now, I'm not going to get into long parts of this, but this was an ancient map, and he found that this map had been preserved in in Turkey. It's called the Piri Reis map, and this map shows that somebody had tremendous geographical information about the coasts of America and even what Antarctica looks like underneath the ice, four thousand years before Christ. And the proof, which Doctor Hapgood came up with in his book called the "Maps of the Ancient Sea Kings," that book's about thirty years old now, has never been disputed. It has been attacked and has never been disputed.
+Ecumenical council is a world council, and an ecumene is a worldwide culture. Now, what do we find to base to back up that? Well, not too long ago, Professor Charles Hapgood, who was until his death about ten years ago one of the leading cartographers of all modern times, discovered and dissected a map. Now, I'm not going to get into long parts of this, but this was an ancient map, and he found that this map had been preserved in Turkey. It's called the Piri Reis map, and this map shows that somebody had tremendous geographical information about the coasts of America and even what Antarctica looks like underneath the ice, four thousand years before Christ. And the proof, which Doctor Hapgood came up with in his book called the "Maps of the Ancient Sea Kings," that book's about thirty years old now, has never been disputed. It has been attacked and has never been disputed.
 
 [00:41:40] Art Bell:  
 How accurate are the representations of that geography?
@@ -300,13 +300,13 @@ Well, it does, and that's a good pause point. Hang on just a second, Frank. We'l
 The inevitable question for Frank is one that before you ask it, I will. Frank, the audience is full of Christian folk, Jews, every imaginable religion, religions, based on the Bible or the Koran or whatever it is, all have certain beliefs regarding how we got here. How do you reconcile? How do you reconcile those beliefs with your theories regarding ancient civilizations?
 
 [00:43:55] Frank Joseph:  
-Well, I don't think there's any problem with that at all because in the traditions of, I go from Genesis, which talks about the the flood and Noah,
+Well, I don't think there's any problem with that at all because in the traditions of, I go from Genesis, which talks about the flood and Noah,
 
 [00:44:04] Art Bell:  
 Yes,
 
 [00:44:04] Frank Joseph:  
-Yes, and you go in the Koran, and the Koran talks about the land of Ad, A-D, and these were people who preceded all the the great culture bearers of Arabia, and who in fact inherited a lot of their ideas and their civilization from the people of Ad, who had a great palace on an island which disappeared because its people had committed a great sin against Allah in a horrible flood. Like I mentioned earlier, you have this tradition amongst virtually every people on the face of the earth, and it seems to indicate, unless you're willing to totally dismiss this as some kind of impossible coincidence, that there was in fact a worldwide event. Which I think, to answer your question, yes, it impacted the morality, the moral systems of every religion on the face of the earth. I think so because there's always a moral question involved, isn't there? For example, Noah is singled out as the last of the generous men.
+Yes, and you go in the Koran, and the Koran talks about the land of Ad, A-D, and these were people who preceded all the great culture bearers of Arabia, and who in fact inherited a lot of their ideas and their civilization from the people of Ad, who had a great palace on an island which disappeared because its people had committed a great sin against Allah in a horrible flood. Like I mentioned earlier, you have this tradition amongst virtually every people on the face of the earth, and it seems to indicate, unless you're willing to totally dismiss this as some kind of impossible coincidence, that there was in fact a worldwide event. Which I think, to answer your question, yes, it impacted the morality, the moral systems of every religion on the face of the earth. I think so because there's always a moral question involved, isn't there? For example, Noah is singled out as the last of the generous men.
 
 [00:45:05] Art Bell:  
 Yeah, let me stop you right there with Noah because maybe you will have some comment on this. We're here at the bottom of the hour, but Frank, are you aware that there are there's satellite imagery now that has people up on the side of Mount Ararat digging archaeological digs, probably uncovering. I've heard odds a hundred thousand to one that it is anything but an artificial object. In other words, they think they may have found and are digging for Noah's Ark on the south side of Mount Ararat right now. And I'd I'd like your comments on that when we come back. So hang in there, Frank. You're listening to Dreamland. For a copy of this program, the C. Crane Company. We catalog. It's about to end tomorrow morning, so if you have not yet made it through to get it and throw away, folks, it's one you keep all year. You've got to get through it at six three. One eight hundred five two two eight eight six. This Wednesday at midnight. That's it. They're changing the plate and going directly into the second printing. So, enough said, I guess. Except the number is 1-800-864-7991. 1-800-864-7991. Right now or twenty four hours a day until you can get through.
@@ -393,7 +393,7 @@ Well, the Destruction of Atlantis is the first book I wrote, but the next one th
 Well, even I'm talking about Atlantis in Wisconsin.
 
 [00:51:24] Frank Joseph:  
-Right, we have some some shots there. There's one shot of a structure underwater on top of a hill. It's a a ruined little pyramidal structure that we found only about 20 feet underwater. And to answer this lady's question, I think relates to it is that there appears to be, and I don't know the mechanism for this, there appears to have been some kind of a worldwide shift or something that put structures like this pyramids underwater. There's a lake in Japan called Lake Biwa, which has pyramidal structures twenty feet below the water. The Bimini Wall I mentioned is about nineteen or twenty feet. The structures seen off the coast of Florida are supposed to be in shallow waters. So there's even a lake in Ireland, Loch Ness, which has pyramidal structures supposedly underwater. So there's something that took place, and I think we're finding the bits and pieces of it now.
+Right, we have some some shots there. There's one shot of a structure underwater on top of a hill. It's a ruined little pyramidal structure that we found only about 20 feet underwater. And to answer this lady's question, I think relates to it is that there appears to be, and I don't know the mechanism for this, there appears to have been some kind of a worldwide shift or something that put structures like this pyramids underwater. There's a lake in Japan called Lake Biwa, which has pyramidal structures twenty feet below the water. The Bimini Wall I mentioned is about nineteen or twenty feet. The structures seen off the coast of Florida are supposed to be in shallow waters. So there's even a lake in Ireland, Loch Ness, which has pyramidal structures supposedly underwater. So there's something that took place, and I think we're finding the bits and pieces of it now.
 
 [00:52:12] Art Bell:  
 All right, west of the Rockies, you're on the air with Frank Joseph and Art Bell. Hi.
@@ -652,7 +652,7 @@ They can call any time. It's a toll free, twenty four hour number.
 1-800-777-3454. Is that right?
 
 [01:09:13] Frank Joseph:  
-That's correct. And if they do call from the the show, then we're going to give them a two dollar discount if they buy a set.
+That's correct. And if they do call from the show, then we're going to give them a two dollar discount if they buy a set.
 
 [01:09:20] Art Bell:  
 All right.
