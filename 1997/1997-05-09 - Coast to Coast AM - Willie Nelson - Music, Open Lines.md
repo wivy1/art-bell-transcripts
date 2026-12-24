@@ -2529,7 +2529,7 @@ Have a. I. I'll tell you, Willie. I've been fighting with this. I'm a radio guy,
 Yeah, I know. I know the feeling. I. There's more mystery to radio, you
 
 [01:59:06] Art Bell:  
-Know. Ah, there absolutely is, and I just every time I look at these other talk show hosts who go on television, I say, " Boy, are they making a mistake? And you know they got a good face for radio, and they should stick with it.
+Know. Ah, there absolutely is, and I just every time I look at these other talk show hosts who go on television, I say, "Boy, are they making a mistake? And you know they got a good face for radio, and they should stick with it.
 
 [01:59:22] Willie Nelson:  
 Well, yeah, but there's always temptations, especially when you get as popular as you are. They're going to be firing at you, you know, to have your own daily TV commentary show.
