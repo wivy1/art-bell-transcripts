@@ -424,7 +424,7 @@ But Computerworld magazine's Maryfran Johnson says having the information so acc
 [00:58:18] Jim Chenevey:  
 A 27-year-old Bakersfield, California woman faces felony assault and hit-and-run charges after she ran over a friend who was trying to stop her from driving drunk. Detectives say Felicia Chris ran over both her friend and a man who had come out of his house to see what all the commotion was about. Jim Chenevey, CBS News.
 
-[01:00:33] Ross Mitchell:  
+[01:00:33] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:01:08] Art Bell:  
@@ -622,7 +622,7 @@ In the next half hour, I'm going to show you 115 in 15 verses.
 [01:22:50] Art Bell:  
 All right, hold it right there, gentlemen. Mike Heiser, author of The Bible Code Myth, along with Grant Jeffrey, one of the world's leading authorities on the Bible Code, here tonight. And I'd say that who's right here is really important, wouldn't you? I'm Art Bell, and this is Coast to Coast AM.
 
-[01:27:45] Ross Mitchell:  
+[01:27:45] Ross Mitchell (recording):  
 Want to take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:28:59] Art Bell:  
@@ -1492,7 +1492,7 @@ There's been many, many scientific research studies done, and that has not been 
 [02:58:16] Jim Chenevey:  
 New census figures suggest the number of U.S. households with same-sex partners is skyrocketing. Data from just two states are in: Delaware and Vermont. But Delaware showed a 900% increase. Vermont, a more than 500% jump. Jim Chenevey, CBS News.
 
-[03:00:37] Ross Mitchell:  
+[03:00:37] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903.
 
 [03:00:51] Art Bell:  
@@ -1653,7 +1653,7 @@ Yeah.
 [03:22:32] Art Bell:  
 All right, we're at the bottom of the hour, so hold it right there.
 
-[03:28:29] Ross Mitchell:  
+[03:28:29] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:29:43] Art Bell:  

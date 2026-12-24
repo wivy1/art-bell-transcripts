@@ -1287,7 +1287,7 @@ And it begins:
 
 Well, that's it. If you want to read it, it's up on the website right now. But I thought perhaps I would read it to you. And you know, I don't know what we're going to do about the internet. I don't have a clue what we're going to do, but obviously there have got to be some sort of safeguards put in place, and all of this has got to be balanced against the First Amendment. You know, the right of people to say what they want. But when things loosely put on the internet, especially hoaxes with people's names attached to them, where it might be dangerous for such thing to appear in the mass media, when the internet and its hoaxes begin to cross into the mainstream media, then we have a problem. And I don't know exactly how we balance it all out and enforce some sort of checks in all of this. We live in strange times, indeed. And that was a sort of a prime example of what can go wrong. There's a whole lot right about the internet. God knows I use it all the time, and I'm sure a lot of you do as well. In fact, I love it. But there's a big danger. They ran into it, head on. So did I. That's kind of an update. There'll be more.
 
-[02:12:26] Ross Mitchell:  
+[02:12:26] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:12:31] Art Bell:  

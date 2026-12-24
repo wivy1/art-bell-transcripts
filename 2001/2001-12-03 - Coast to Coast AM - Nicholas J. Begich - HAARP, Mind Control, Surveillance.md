@@ -163,7 +163,7 @@ That's the truth.
 [00:18:59] Art Bell:  
 Yeah, thank you. Again, anybody out there have any thoughts on the bigger picture out there right now? I mean, think about it. Here we are involved in Afghanistan. Big brouhaha in Afghanistan, and the Middle East is blowing up. What do you think it all means? Do you think there is something big that's about to happen? Some world scale conflict that's going to break out? Are we on the verge of that, or will it all resolve itself? I'm Art Bell.
 
-[00:20:07] Ross Mitchell:  
+[00:20:07] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:20:11] Art Bell:  

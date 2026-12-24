@@ -4,7 +4,7 @@
 **Guest:** Stan Deyo  
 **Topics:** FBI Work, Propulsion and Plasma-Craft Claims, Y2K  
 
-[00:00:03] Ross Mitchell:  
+[00:00:03] Ross Mitchell (recording):  
 This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:00:07] Art Bell:  
@@ -82,7 +82,7 @@ Well, it's a two-way street. I was working on a couple of things that I needed t
 [00:16:36] Art Bell:  
 Yes. Well, as I recall, when President Clinton took office and some other presidents, I think the first two questions they had were, "Who shot Kennedy?" and "Are flying saucers real?" Now, the presidents may not have received that information. I guess you got more than some of our presidents got. Hold on, Stan. We'll be right back to you. A short first section. I can't get by that boy. He made a deal with the FBI. Made a deal with the FBI to find out about propulsion systems and what's really going on out there. In a moment, we'll ask what he found out.
 
-[00:17:35] Ross Mitchell:  
+[00:17:35] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:17:40] Art Bell:  
@@ -387,7 +387,7 @@ All right.
 [00:53:41] Art Bell:  
 And we will.
 
-[00:54:06] Ross Mitchell:  
+[00:54:06] Ross Mitchell (recording):  
 This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:55:04] Art Bell:  
@@ -740,7 +740,7 @@ All right.
 [01:33:35] Art Bell:  
 So if you're up for that, hold on, and we'll do it after the break. Stan Deyo is my guest, and we have talked about what flies in our skies extensively, Y2K, our government, contrails, gun laws, you name it. When we come back, we'll open the lines. If you have a question for Stan, time to come now.
 
-[01:34:52] Ross Mitchell:  
+[01:34:52] Ross Mitchell (recording):  
 This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:34:58] Art Bell:  
@@ -983,7 +983,7 @@ Well, we're not totally farmers. I mean, we've got six cattle coming here. That'
 [01:52:59] Art Bell:  
 All right, Stan. Hold on. Hold on. Top of the hour. We'll be right back. Stan Deyo is my guest. This is Coast to Coast AM.
 
-[01:53:11] Ross Mitchell:  
+[01:53:11] Ross Mitchell (recording):  
 This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:53:54] Art Bell:  
