@@ -1816,7 +1816,7 @@ Sometimes this thing just describes my mood. You know what I mean.
 
 I sure am in a strange business.
 
-But I do love it. Anyway, here we go again. Dear Art, as far as the power outage, if people can remember the same thing happened in the winter of '78, the day it occurred, it was raining. I remember because I was a police officer in San Diego. City went into a disaster emergency mode. The outage occurred up and down the West Coast and Canada. We were told the main transformer blew. Susan, listening to KVEG 840, Las Vegas. And yes, and then one night when I was on the air, the very same thing occurred, and it happened here. I'll never forget that. I sat in the studio at about whatever time it was, and I said, " Holy mackerel! What happened to the power?" And then the line started going, and then everything went down. On the wild card line, you're on the air. Hi.
+But I do love it. Anyway, here we go again. Dear Art, as far as the power outage, if people can remember the same thing happened in the winter of '78, the day it occurred, it was raining. I remember because I was a police officer in San Diego. City went into a disaster emergency mode. The outage occurred up and down the West Coast and Canada. We were told the main transformer blew. Susan, listening to KVEG 840, Las Vegas. And yes, and then one night when I was on the air, the very same thing occurred, and it happened here. I'll never forget that. I sat in the studio at about whatever time it was, and I said, "Holy mackerel! What happened to the power?" And then the line started going, and then everything went down. On the wild card line, you're on the air. Hi.
 
 [02:03:28] Caller 24 (Tucson John):  
 Good morning.
