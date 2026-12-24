@@ -1145,7 +1145,7 @@ Here it is.
 Are you alone?
 
 [01:11:45] Brendan Cook (recording):  
-That didn't work.
+It's acting weird.
 
 [01:11:48] Art Bell:  
 Wow.

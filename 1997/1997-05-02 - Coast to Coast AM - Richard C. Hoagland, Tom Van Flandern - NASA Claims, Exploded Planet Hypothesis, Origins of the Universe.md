@@ -2340,7 +2340,7 @@ Hi, Joe.
 I had a question for Richard about I have a video that's called The Mystery of the Sphinx, and it yeah,
 
 [02:56:14] Richard C. Hoagland:  
-Produced by Bill Cody.
+Produced by Bill Cote.
 
 [02:56:16] Caller 7 (Joe):  
 I'm really nervous. Anyway, it went went on with one side of the Sphinx. If you duplicated one side and gave it a mirror image, it looked like a man. And on the other side, a mirror image gave the the image of a of a cat. And then they compared that to the Sphinx being half cat, half man. I just wanted to know what your thoughts were on that.
