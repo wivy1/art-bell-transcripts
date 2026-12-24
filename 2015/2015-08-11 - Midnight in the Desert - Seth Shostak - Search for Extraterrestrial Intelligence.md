@@ -1106,7 +1106,7 @@ Yes.
 Yes. You know that's the hard part.
 
 [01:20:39] Art Bell:  
-It's impossible, Seth. It's just not mathematically possible. But I guarantee you it would happen.
+It's impossible, Seth. It's just not mathematically possible. But I guarantee you, it happened.
 
 [01:20:45] Art Bell:  
 All right, James. James on Skype. You're on with Seth. It's midnight. Go.

@@ -1068,10 +1068,10 @@ Okay, all right. Thank you very much. Yeah, of course. You know, this is a cool 
 Hello.
 
 [01:14:47] Art Bell:  
-Yes, thank you.
+Yes, thank you. Turn, turn, please.
 
-[01:14:48] Caller 21:  
-Turn, turn, please. It's off. I have yours, John Titor.
+[01:14:51] Caller 21:  
+It's off. I have yours, John Titor.
 
 [01:14:57] Art Bell:  
 Sorry.

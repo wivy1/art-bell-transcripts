@@ -1640,7 +1640,13 @@ Yeah, it's like a little static and a ping, kind of, and you know you're on.
 Static and a ping. Okay, that's what people can look for. Thank you.
 
 [03:06:36] Caller 12:  
-Right. Otherwise, you're just sitting there thinking that when you say hello, is it me? No, but it's not. Gotcha. Well, Art, I mean, I started following you on Facebook before you made your announcement, so I guess Facebook has a lot to do with this gig that you have now. So it's that's pretty awesome.
+Right. Otherwise, you're just sitting there thinking that when you say hello, is it me? No, but it's not.
+
+[03:06:42] Art Bell:  
+Gotcha.
+
+[03:06:44] Caller 12:  
+Well, Art, I mean, I started following you on Facebook before you made your announcement, so I guess Facebook has a lot to do with this gig that you have now. So it's that's pretty awesome.
 
 [03:06:56] Art Bell:  
 Well, in the sense that Jeremy Coleman found me on Facebook and paid five bucks to send me a message.

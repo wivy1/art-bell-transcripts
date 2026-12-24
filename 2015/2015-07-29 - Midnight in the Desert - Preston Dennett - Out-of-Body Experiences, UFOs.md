@@ -385,7 +385,7 @@ Yeah. Right.
 How cool is that?
 
 [00:29:44] Preston Dennett:  
-But you can reach a point, you know, where you don't actually feel any of this if you're vibrating at a really high frequency. But normally, when a person pops out, you know, they're still pretty low frequency, and they're trying to disorient themselves. And you try and walk through a wall, and you might bounce off of it, which has happened to me many times. You know, it took me a little bit to learn how to do it.
+But you can reach a point, you know, where you don't actually feel any of this if you're vibrating at a really high frequency. But normally, when a person pops out, you know, they're still pretty low frequency, and they're trying to just orient themselves. And you try and walk through a wall, and you might bounce off of it, which has happened to me many times. You know, it took me a little bit to learn how to do it.
 
 [00:30:01] Art Bell:  
 Well, see, that's what I'm worried about. Failure at walking through walls probably has some consequences, especially if you're really sure of yourself and you just go strutting right up to it, boom.

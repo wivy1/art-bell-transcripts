@@ -1917,7 +1917,7 @@ Okay. Frogs. Caller.
 So anyway.
 
 [02:11:23] Art Bell:  
-Go to your caller.
+Good ear. Caller.
 
 [02:11:25] Caller 7 (Cameron):  
 Yeah, I was wondering about Cascadia subduction zone. I've read a couple of things recently, effects of that, and how that would basically drop the edge of the plate because it's major. It's a major convergence zone for a couple of plates, and they say like the tsunami would wipe out clear back to like I-5 in Seattle. What would somebody standing in like between Idaho and Washington, North Idaho and the border of Washington, what would somebody feel up there in the farm hills where it's rolling and the soil is like consistency of old alluvial silt and clay?
