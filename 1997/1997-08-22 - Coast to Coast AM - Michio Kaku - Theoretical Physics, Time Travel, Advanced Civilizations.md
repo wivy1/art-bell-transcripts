@@ -815,7 +815,7 @@ Can we apply that to the Cassini launch? Those numbers?
 [01:41:48] Michio Kaku:  
 I think so. The Titan IV is going to be the booster rocket for the Cassini mission on October 6, and they're going to be a lot of people crossing their fingers and making sure they got a full tank of gasoline when that thing goes up over Cocoa Beach, because if that thing blows up, then it has a propensity to do so. One in twenty have blown up in the past. Then they're going to take their car and hit the interstates and get the hell out of there.
 
-[01:42:54] Ross Mitchell:  
+[01:42:54] Ross Mitchell (recording):  
 From the kingdom of Nye, more coast to coast AM with Art Bell. Here again is Art.
 
 [01:43:01] Art Bell:  

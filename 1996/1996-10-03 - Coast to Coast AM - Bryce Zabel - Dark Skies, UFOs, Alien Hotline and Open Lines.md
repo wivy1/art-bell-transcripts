@@ -190,7 +190,7 @@ Terrific, thanks.
 [00:19:17] Art Bell:  
 All right, stay right where you are. From the high desert on a night when green things are streaking through the high atmosphere above the West Coast, we'll be right back with Bryce.
 
-[00:20:23] Ross Mitchell:  
+[00:20:23] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:20:48] Art Bell:  
