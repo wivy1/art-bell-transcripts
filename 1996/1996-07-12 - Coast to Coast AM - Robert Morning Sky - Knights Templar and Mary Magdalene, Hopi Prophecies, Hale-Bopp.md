@@ -170,10 +170,10 @@ Correct. All right. And you mentioned the fact that they came to believe that Je
 Right.
 
 [00:20:12] Art Bell:  
-You mentioned a head. What? What do you mean by this head you were talking
+You mentioned a head. What? What do you mean by this head you were talking about?
 
 [00:20:18] Robert Morning Sky:  
-About? Well, when the Templar Knights were brought before the court in in France and essentially the Pope, one of the accusations was that they had in their possession, if not a real head, at least a symbolic head. Though at the time they were accused of actually having, what I guess would essentially be a mummified bearded head, and the Templar Knights, quite to the surprise of of many of their admirers, admitted to the fact that they did have this head in their possession. But then the accusations began to fly that that they revered the head, that they prayed to it.
+Well, when the Templar Knights were brought before the court in in France and essentially the Pope, one of the accusations was that they had in their possession, if not a real head, at least a symbolic head. Though at the time they were accused of actually having, what I guess would essentially be a mummified bearded head, and the Templar Knights, quite to the surprise of of many of their admirers, admitted to the fact that they did have this head in their possession. But then the accusations began to fly that that they revered the head, that they prayed to it.
 
 [00:21:01] Art Bell:  
 I understood. What was the head supposedly of? What?

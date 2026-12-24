@@ -2112,7 +2112,7 @@ Okay. I'm on a cell phone.
 Ah.
 
 [02:40:16] Caller 14:  
-So okay. Yeah. Actually, my question was about entanglement. From From what I'm understanding, and I don't know. I go back to the glove analogy. The glove analogy seems to be a very passive analogy, and from what I'm understanding, the way this works is that these particles tend tend to basically decide their rotational tendency at the point that you measure them, which seems to be more of an active state rather than a passive state. Now, I'm also taking that we have the capability of being able to tell that that state changes at the point that we measure it.
+So okay. Yeah. Actually, my question was about entanglement. From what I'm understanding, and I don't know. I go back to the glove analogy. The glove analogy seems to be a very passive analogy, and from what I'm understanding, the way this works is that these particles tend tend to basically decide their rotational tendency at the point that you measure them, which seems to be more of an active state rather than a passive state. Now, I'm also taking that we have the capability of being able to tell that that state changes at the point that we measure it.
 
 [02:41:07] Brian Greene:  
 Yes.
