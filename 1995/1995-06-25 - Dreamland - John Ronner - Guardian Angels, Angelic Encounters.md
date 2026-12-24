@@ -449,7 +449,7 @@ David Booth, Cincinnati office worker, had terrible nightmares ten nights in a r
 Right, sure.
 
 [00:51:01] John Ronner:  
-And unfortunately, this you know these visions are right brain phenomenon. Phenomena. The intuition comes in through the right side of our brain and doesn't give us a lot of facts, figures, and details. He had a lot of a visual detail, but not a lot of numbers and names to put on it. He didn't know it was American Airlines, and he didn't know it was a DC-10. Anyway, American Airlines had too many flights; it just couldn't pinpoint it. So the nightmares went on ten nights in a row. On the tenth night, Booth had his last nightmare. The next day, Lindsay Wagner, the actress, and her mother were about to get on board American Airlines Flight 191, taking off from Chicago's O'Hare Airport.
+And unfortunately, this you know these visions are right brain phenomenon. Phenomena. The intuition comes in through the right side of our brain and doesn't give us a lot of facts, figures, and details. He had a lot of a visual detail, but not a lot of numbers and names to put on it. He did know it was American Airlines, and he did know it was a DC-10. Anyway, American Airlines had too many flights; it just couldn't pinpoint it. So the nightmares went on ten nights in a row. On the tenth night, Booth had his last nightmare. The next day, Lindsay Wagner, the actress, and her mother were about to get on board American Airlines Flight 191, taking off from Chicago's O'Hare Airport.
 
 [00:51:36] Art Bell:  
 Right.
