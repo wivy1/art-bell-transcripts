@@ -2233,10 +2233,10 @@ No, no, that's something you have to work up.
 [02:17:07] Art Bell:  
 Taking advantage of my line here, sir. All right, thank you very much for the call, but I'm rejecting you two. See, now what's the matter with you people? 35 years old, you can't say you're immortal at 35 years old, just because you have plans to be frozen, like a steak. That's you know that's a wish and a hope. And there's something about if wishes were fishes, we'd all be casting nets, right? So at 35, you're no immortal, sir. You're just sort of trying to get in on that line. Come on, I want genuine immortals, genuine aliens. That's all I want on that line. I demand the real thing, or at least it damn well better sound real.
 
-[02:18:03] Unknown Speaker 3:  
+[02:18:03] Unknown Speaker 2:  
 Give it up, back up, give it up. Give it up, back up,
 
-[02:18:46] Unknown Speaker 4:  
+[02:18:46] Unknown Speaker 3:  
 Give it up. When you're feeling down and cold, you've got a hold.
 
 [02:19:44] Art Bell:  
@@ -2530,7 +2530,7 @@ I have no idea. I think I was. He told me number two, but I I kind of doubt that
 [02:26:04] Art Bell:  
 She may.
 
-[02:26:05] Unknown Speaker 5:  
+[02:26:05] Unknown Speaker 4:  
 She
 
 [02:26:05] Caller 20:  
@@ -3089,7 +3089,7 @@ You wanted to, but you never did.
 [02:43:32] Art Bell:  
 I never did.
 
-[02:43:32] Unknown Speaker 6:  
+[02:43:32] Unknown Speaker 5:  
 Okay,
 
 [02:43:33] Caller 27 (Tim):  
@@ -3119,7 +3119,7 @@ Yes, sir. You're on the air. Turn your radio off.
 [02:44:48] Caller 28:  
 Is off now.
 
-[02:44:49] Unknown Speaker 7:  
+[02:44:49] Unknown Speaker 6:  
 That's
 
 [02:44:50] Art Bell:  
@@ -3158,7 +3158,7 @@ So then, as a 99th degree Mason, I could I could safely become president.
 [02:45:43] Caller 28:  
 Right.
 
-[02:45:44] Unknown Speaker 8:  
+[02:45:44] Unknown Speaker 7:  
 Okay.
 
 [02:45:44] Art Bell:  
@@ -3487,19 +3487,19 @@ I have plenty of money, actually. I'll tell you all about that, also.
 [02:57:30] Art Bell:  
 Oh, cool. All right. Well, then you can definitely hold on. Stay right there. We'll be right back.
 
-[02:57:45] Unknown Speaker 9:  
+[02:57:45] Unknown Speaker 8:  
 Shadows
 
-[02:57:46] Unknown Speaker 3:  
+[02:57:46] Unknown Speaker 2:  
 Painting our faces, traces of romance in our hair. Heaven holding a half
 
-[02:57:57] Unknown Speaker 10:  
+[02:57:57] Unknown Speaker 9:  
 Moon,
 
 [02:58:54] Art Bell:  
 Well, you know she's got all the time in the world. And probably as much money as a Fed. So I take the opportunity to indulge myself a little bit. These, of course, are the Pointer Sisters, and I love them.
 
-[02:59:21] Unknown Speaker 11:  
+[02:59:21] Unknown Speaker 10:  
 I don't like this radio program.
 
 [02:59:29] Art Bell:  
@@ -3670,7 +3670,7 @@ Yeah, so that's regardless. You'll probably pass, and I'll meet you, and I'll ju
 [03:05:04] Caller 32 (Gabriella):  
 Yep, that's true. You may I may be there, but see the ones whoever these beings are, the one destroys others like us are. Can we can see each other? There's just something about the way we look to each other, or I when I see these people or whatever they are, I know instantly. I know that I have to get away, and they know that they have to come after me. So I I don't know if I'll do that now, but.
 
-[03:05:30] Unknown Speaker 12:  
+[03:05:30] Unknown Speaker 11:  
 Right.
 
 [03:05:31] Art Bell:  
@@ -3835,7 +3835,7 @@ Asking. No, no, no,
 [03:10:32] Caller 34 (Mike):  
 No,
 
-[03:10:32] Unknown Speaker 13:  
+[03:10:32] Unknown Speaker 12:  
 No,
 
 [03:10:32] Art Bell:  

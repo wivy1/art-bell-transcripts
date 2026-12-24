@@ -1082,7 +1082,7 @@ Well, he wouldn't have had to come for us, but you're right. There would have be
 All right, we are. You bet, ma'am. We're so short on time here, doctors. We are at a juncture where I always ask. I have one more hour of show, but many people have things they have to do in the morning and be up early. So I always ask whether the guests would like to stay on or head to bed for duty in the morning.
 
 [02:00:37] Fuz Rana:  
-I'm willing to to stay on.
+I'm willing to stay on.
 
 [02:00:39] Hugh Ross:  
 Yep, me too.
@@ -1147,7 +1147,7 @@ All right, let's let's ask. I mean, Matthew Alper, the gentleman I referred to, 
 There is proof. I mean, what Fuz said earlier: there's no such thing as absolute proof for anything. You know, I married my wife, for example, with less than absolute proof, but the practical evidence that she existed, I deem to be very high and substantial. Likewise, we can argue that there is substantive, scientific, and historical evidence for the existence of God that's stronger than the than my own personal existence. Well, look at that evidence and say that that is certainly adequate. Could be that Matthew simply hasn't examined the depth of the scientific and historical evidence for the God of the Bible.
 
 [02:06:41] Fuz Rana:  
-You know, something else that's important to remember too is that proofs oftentimes are very person-specific, and just because something is a good argument doesn't necessarily mean that it's someone would accept that as proof for something, even though the logic may be sound. A person may not see the logical connections in your argument; they may not understand, appreciate, or agree with the the assumptions going into your argument, or they may there may be some, if you will, psychological commitment to a certain conclusion that will keep them from accepting a proof that is offered, no matter how good the arguments are.
+You know, something else that's important to remember too is that proofs oftentimes are very person-specific, and just because something is a good argument doesn't necessarily mean that it's someone would accept that as proof for something, even though the logic may be sound. A person may not see the logical connections in your argument; they may not understand, appreciate, or agree with the assumptions going into your argument, or they may there may be some, if you will, psychological commitment to a certain conclusion that will keep them from accepting a proof that is offered, no matter how good the arguments are.
 
 [02:07:22] Hugh Ross:  
 You know, to give a good example, there are people today who believe the world is flat, and that's in spite of the physical evidence.
