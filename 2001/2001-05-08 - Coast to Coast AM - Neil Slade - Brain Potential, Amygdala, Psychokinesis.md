@@ -292,7 +292,7 @@ And you're very welcome. And I think, obviously, you feel this very same way. We
 [00:42:00] Art Bell:  
 Know why I think I like this song so much? Because it's a good comment on the general human condition right now. I think that's it. Well, so far I can't get hold of Neil Slade. I don't know where he is.
 
-[00:42:31] Ross Mitchell:  
+[00:42:31] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:08] Art Bell:  
@@ -1168,7 +1168,7 @@ And in his seminars, he teaches people, among other things, how to guide the ene
 [01:43:07] Art Bell:  
 All right. No, listen. I'm okay with your description. Now, yes, I know what a transformer does and how it does it. And so, yes, if one could direct one's nerve endings to act in effect as a transformer would, and I can imagine that could be done with your
 
-[01:44:10] Ross Mitchell:  
+[01:44:10] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:44:48] Art Bell:  

@@ -175,7 +175,7 @@ Good night.
 [00:18:17] Art Bell:  
 Good night. All right, coming up on the bottom of the hour. Yes, brand new affiliate here in Pahrump, KNYE 95.1 FM, and we're proud of it. We're little, but we're proud.
 
-[00:19:12] Ross Mitchell:  
+[00:19:12] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:19:15] Art Bell:  

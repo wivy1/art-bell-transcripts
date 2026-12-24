@@ -277,7 +277,7 @@ Look what you did to American Indian. You gave him alcohol, tobacco, and syphili
 [00:20:30] Art Bell:  
 Ah, yeah. All right, stay right where you are. Bottom of the hour, and we will be right back. David Adair, who is a real rocket scientist, is my guest this evening. Following up on the Gene Meyers show, I'm serious. At age 60, I'll have two tickets, round trip. I hope for two weeks in space. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:21:27] Ross Mitchell:  
+[00:21:27] Ross Mitchell (recording):  
 To talk with Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers to the U.S.A. Then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:21:45] Art Bell:  
@@ -1309,7 +1309,7 @@ He also let me look at this newspaper story right here on May. I want to get the
 [01:25:11] Art Bell:  
 But there he was getting off a black airplane. All right, we will pick up on the story after the top of the hour news. David T. for Tyson Adair is my guest. I'm Art Bell. This is Coast to Coast AM.
 
-[01:25:29] Ross Mitchell:  
+[01:25:29] Ross Mitchell (recording):  
 To talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
 
 [01:26:22] Art Bell:  
@@ -1903,7 +1903,7 @@ Right, and I just may give them a key to something that I really didn't want us 
 [02:04:14] Art Bell:  
 All right, David, hold it there. We're at the top of the hour. I want to come back, finish that story, and then I want to take some calls. David Adair is my guest. Ah, quite a story, huh? From the High Desert, you're listening to Coast to Coast AM.
 
-[02:05:04] Ross Mitchell:  
+[02:05:04] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033, from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:05:43] Art Bell:  

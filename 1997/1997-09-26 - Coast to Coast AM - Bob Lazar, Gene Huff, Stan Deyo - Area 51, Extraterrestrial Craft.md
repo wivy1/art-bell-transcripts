@@ -181,7 +181,7 @@ And this is Dr. Teller you're talking.
 [00:22:08] Art Bell:  
 Yes, uh huh. And developing bombs. And in fact, even today, the programs go on. I guess with the third generation of hydrogen bombs, sort of designer bombs. Professor Kaku said. Anyway, that's why I asked you about Edward Teller. Listen, everybody, hold tight. We're at the bottom of the hour, and we'll be right back. Bob Lazar and Gene Huff are my guests, and the story that you're about to hear unfold will curl your hair. I'm Art Bell. This is Coast to Coast AM.
 
-[00:23:30] Ross Mitchell:  
+[00:23:30] Ross Mitchell (recording):  
 To talk with Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers to the U.S.A., then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:23:49] Art Bell:  
@@ -481,7 +481,7 @@ Well, one of the.
 [00:46:32] Art Bell:  
 I tell you, we're coming up on a break and we'll pick up on this point when we get back. Everybody relax, it'll be a good one. Bob Lazar and Gene Huff are my guests. Belt in, it's gonna be a good one.
 
-[00:47:23] Ross Mitchell:  
+[00:47:23] Ross Mitchell (recording):  
 To talk with Art Bell from East of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now here again is Art Bell.
 
 [00:47:37] Art Bell:  
@@ -736,7 +736,7 @@ Yeah.
 [01:09:02] Art Bell:  
 All right. That's a good place to break. So relax. We'll be back shortly. The story you're hearing is a remarkable one, and we're beginning to hear new details because Bob's remembering new details. Bob Lazar and Gene Huff are my guests. The subject, Area 51, more specifically Area S4. Whereas you will hear shortly, extraterrestrial craft were back engineered. Yes, that's what Bob did. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:10:29] Ross Mitchell:  
+[01:10:29] Ross Mitchell (recording):  
 To talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
 
 [01:10:46] Art Bell:  
@@ -976,7 +976,7 @@ No, couldn't touch it. However, I did get to go on the craft one time, and this 
 [01:32:53] Art Bell:  
 All right, that's a good place to hold it. We're at the top of the hour. Take a good few moments to relax, and we'll be right back. And we will kind of recap at the top of the hour, and then you're going to hear about an extraterrestrial craft, what it looked like, what the power and propulsion systems were, how they worked, and believe me, much more. It's not Independence Day, but it's the same idea. Except in this case, it's for real. From the high desert, an area near Dreamland, this is Coast to Coast.
 
-[01:34:09] Ross Mitchell:  
+[01:34:09] Ross Mitchell (recording):  
 Art Bell is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again, here's Art.
 
 [01:34:27] Art Bell:  
@@ -1117,7 +1117,7 @@ Well, that would be fine. Yeah, I'd like to talk to him.
 [01:56:13] Art Bell:  
 All right, Stan. Thank you very much, and we'll put you two in contact. All right. Good night. All right. Good night from America, and we'll be right back with Bob Lazar and Gene Huff. This is Coast to Coast AM.
 
-[01:56:59] Ross Mitchell:  
+[01:56:59] Ross Mitchell (recording):  
 Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:57:41] Art Bell:  
@@ -1378,7 +1378,7 @@ As you walk into the craft, first of all, it's I should address a few questions 
 [02:19:46] Art Bell:  
 All right, that's a perfect place to hook them and hang them up until we come back from the news. So everybody relax, we'll be right back. All right, Bob Lazar and Gene Huff are my guests. I'm Art Bell. This is Coast to Coast AM.
 
-[02:20:59] Ross Mitchell:  
+[02:20:59] Ross Mitchell (recording):  
 Fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [02:21:19] Art Bell:  
@@ -1840,7 +1840,7 @@ What happened after that is, as you well know, living here in Southern Nevada, t
 [03:07:08] Art Bell:  
 Apparently so. All right, gentlemen, hold on. We've only got one more hour to go, and it sounds like the coffee's working. This is Coast to Coast.
 
-[03:07:48] Ross Mitchell:  
+[03:07:48] Ross Mitchell (recording):  
 Art Bell is taking your calls in the Kingdom of Nye. From east of the Rockies at 1-800-825-5033, west of the Rockies including Montana, Wyoming, Colorado, and New Mexico at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [03:08:19] Art Bell:  
