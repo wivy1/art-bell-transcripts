@@ -1559,7 +1559,7 @@ Well, well, good point. I'm not sure how much the hot stuff would come out, but 
 
 Aside from the earthquakes and the tidal waves, which would be over 300 feet high and circumvent the, the globe several times. By the way, 300-foot wave would probably climb 1,000-foot mountains without any difficulty. Aside from all of that, you know, it would certainly cause eruptions worldwide and certainly a lot of hot stuff coming out from where the impact was. But it would do other things too, like, like, like, like knock it off its axis, push it off its orbit, like create dust and debris.
 
-It, it would be - well, at the very beginning of the program was that, well, something like, you know, a catastrophe. Well, let me tell you, the world's recorded history has not only never seen one like this. It can't possibly imagine all the ramification and destruction of what we call planet Earth and our society due to it.
+It, it would be - well, at the very beginning of the program was that, well, something like, you know, a catastrophe. Well, let me tell you, the world's recorded history has never, never, never seen one like this. It can't possibly imagine all the ramification and destruction of what we call planet Earth and our society due to it.
 
 [02:00:15] Art Bell:  
 John, we're way short on time. I guess I would like to sort of wrap up by saying we didn't have enough time. Could obviously have used a couple programs more. We will have you back again, possibly on the other syndicated program as well.
