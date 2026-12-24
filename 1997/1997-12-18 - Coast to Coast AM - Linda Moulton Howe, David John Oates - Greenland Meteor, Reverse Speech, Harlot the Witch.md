@@ -1963,61 +1963,61 @@ You know, I get asked that question all the time, and you know, to be frank, I t
 [02:20:52] Art Bell:  
 East of the Rockies, you're on the air with David John Oates.
 
-[02:20:55] Caller 13:  
+[02:20:55] Caller 13 (Dylan):  
 Let me get my radio here.
 
 [02:20:57] Art Bell:  
 Get that radio. Turn that sucker off.
 
-[02:20:59] Caller 13:  
+[02:20:59] Caller 13 (Dylan):  
 This is Dylan from Lynchburg again.
 
 [02:21:00] Art Bell:  
 From where?
 
-[02:21:01] Caller 13:  
+[02:21:01] Caller 13 (Dylan):  
 Lynchburg.
 
 [02:21:02] Art Bell:  
 Lynchburg,
 
-[02:21:02] Caller 13:  
+[02:21:02] Caller 13 (Dylan):  
 Yes, sir. I called you the other night. Anyway, I had a question for David.
 
 [02:21:07] David John Oates:  
 Yes.
 
-[02:21:07] Caller 13:  
+[02:21:07] Caller 13 (Dylan):  
 I was wondering if you, well, you took a paragraph and independently had two separate people read it.
 
 [02:21:15] David John Oates:  
 Right.
 
-[02:21:16] Caller 13:  
+[02:21:16] Caller 13 (Dylan):  
 With the basic same articulation.
 
 [02:21:18] David John Oates:  
 Right.
 
-[02:21:19] Caller 13:  
+[02:21:19] Caller 13 (Dylan):  
 I wonder if you would get the same reversals from the two of them, or how would that work?
 
 [02:21:23] David John Oates:  
 Well, that's been a test that's tried many, many times. If you can articulate it as closely as you possibly can, you may get something that sounds similar. But the fact is that no two people do speak alike, and intonation is very dramatically from person to person. We've been able to get something that sounds something like the reversal after many attempts of speaking it exactly right. You know, it's interesting. I had the question was asked. That very question was asked in one of the lectures I did live on the Neil Armstrong reversal. Someone wanted me to say that publicly and reverse it, and I did. And we got a reversal out that said this is a gamble, which is exactly what I was thinking at the time. You know, I've had people who've gotten close, but generally that's the exception. And you are trying to manufacture and repeat. The fact is that no two people speak identical.
 
-[02:22:25] Caller 13:  
+[02:22:25] Caller 13 (Dylan):  
 Yeah, that's true. I also had a comment. I was kind of hoping that Harlot would be listening tonight, that she would try and get through and comment on her reversals, because I found it quite interesting, and I'm kind of interested in to see what she had to say about it.
 
 [02:22:39] Art Bell:  
 And well, maybe we can get her comment, Harlot. You know how to contact me.
 
-[02:22:45] Caller 13:  
+[02:22:45] Caller 13 (Dylan):  
 I hope she does, because I'll make for a good show. Leave it at that. All right.
 
 [02:22:48] Art Bell:  
 All right.
 
-[02:22:49] Caller 13:  
+[02:22:49] Caller 13 (Dylan):  
 Well, Merry Christmas, both of you, and it's a great show. And I'm a faithful listener, and I'll keep it up.
 
 [02:22:53] Art Bell:  

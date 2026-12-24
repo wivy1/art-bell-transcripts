@@ -2395,7 +2395,7 @@ They kept their license.
 Yeah, that really is a big victory, actually.
 
 [02:44:45] George Carlin:  
-Yeah, and it's funny they'll just carve. See, they'll just define it any way they want to get what they need, what they think they need. But it's so absurd. I mean, I just read Newsweek, and it's got a story about John McCain, and it says how he said " f blank blank blank why blank blank blank." Now there it is in plain black and white. They didn't say the two words, but it's clear what they meant, and every reader was intended to know what they meant.
+Yeah, and it's funny they'll just carve. See, they'll just define it any way they want to get what they need, what they think they need. But it's so absurd. I mean, I just read Newsweek, and it's got a story about John McCain, and it says how he said "f blank blank blank why blank blank blank." Now there it is in plain black and white. They didn't say the two words, but it's clear what they meant, and every reader was intended to know what they meant.
 
 [02:45:10] Art Bell:  
 Of course.
