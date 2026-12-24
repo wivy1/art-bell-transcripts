@@ -595,7 +595,7 @@ How to live in peace.
 [01:19:19] Art Bell:  
 I know, I know. The wars have got to stop. Hold it right there, Graham. We'll be right back. Graham Hancock is my guest, and this is Midnight in the Desert.
 
-[01:21:22] Ted Randall:  
+[01:21:22] Ted Randall (recording):  
 Broadcasting from near the banks of the Upper Cumberland River. This is WTWW, Lebanon, Tennessee, USA.
 
 [01:22:27] Art Bell:  
@@ -1233,7 +1233,7 @@ In the early hours after the tsunami, it was ham radio that was on the air savin
 [02:36:06] Leo Ashcraft (recording):  
 The world's first full head transplant could take place as soon as 2017 if the controversial plans by Italian neuroscientist Dr. Sergio Canavero come to pass. Wheelchair-bound Valery Spiridonov, who has the muscle-wasting Werdnig-Hoffmann disease, has volunteered to have his head transplanted onto a healthy body in a day-long operation. The proposed surgery is highly controversial, and its feasibility has been questioned by experts. But Dr. Canavero's plans also raise complex philosophical and ethical issues. A natural question is whether a living person with Spiridonov's head and someone else's body would be the same person as Spiridonov. If what matters to Spiridonov is mental continuity as well as having a healthy body, then it will not be possible to determine whether the surgery is successful in these terms until after the event. The impact of head transplants on our mental lives remains unknown. For Dark Matter News, I'm Leo Ashcraft.
 
-[02:38:07] Ted Randall:  
+[02:38:07] Ted Randall (recording):  
 Broadcasting from near the banks of the Upper Cumberland River, this is WTWW Lebanon, Tennessee.  USA.
 
 [02:39:35] Ross Mitchell (recording):  
