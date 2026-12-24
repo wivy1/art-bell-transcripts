@@ -1428,10 +1428,10 @@ We'll be back and we'll talk about out-of-body experiences from the high desert 
 [00:42:46] Ross Mitchell (recording):  
 The official website of Coast to Coast AM is `www.coasttocoastam.com`. In America. I don't know
 
-[00:42:54] Unknown Speaker 2:  
+[00:42:54] Unknown Speaker 1:  
 Why. I don't know
 
-[00:42:55] Unknown Speaker 1:  
+[00:42:55] Unknown Speaker 2:  
 Why.
 
 [00:44:06] Ross Mitchell (recording):  
@@ -2751,7 +2751,7 @@ Yep, yep.
 [02:20:03] William Buhlman:  
 It's like, oh my God, what was that?
 
-[02:20:05] Unknown Speaker 1:  
+[02:20:05] Unknown Speaker 2:  
 Huh.
 
 [02:20:06] William Buhlman:  

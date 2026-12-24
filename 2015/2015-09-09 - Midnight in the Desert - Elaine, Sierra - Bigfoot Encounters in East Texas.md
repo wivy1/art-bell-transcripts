@@ -421,22 +421,22 @@ Sierra, something's out here.
 [00:38:21] Unknown Speaker 1 (recording):  
 I know. Oh God, get the camera. I got it. John,
 
-[00:38:31] Unknown Speaker 3 (recording):  
+[00:38:31] Unknown Speaker 2 (recording):  
 There's
 
 [00:38:32] Unknown Speaker 1 (recording):  
 Something.
 
-[00:38:32] Unknown Speaker 3 (recording):  
+[00:38:32] Unknown Speaker 2 (recording):  
 Someone's alive. There's
 
-[00:38:33] Unknown Speaker 4 (recording):  
+[00:38:33] Unknown Speaker 3 (recording):  
 Something
 
 [00:38:33] Unknown Speaker 1 (recording):  
 Out here. Oh God, listen.
 
-[00:38:37] Unknown Speaker 5 (recording):  
+[00:38:37] Unknown Speaker 4 (recording):  
 It's a Bigfoot out in my front yard. Ah. Oh my God. Oh, oh my God,
 
 [00:38:53] Unknown Speaker 1 (recording):  
@@ -589,7 +589,7 @@ At times, I was scared so, and just like around Halloween, it picks up just like
 [00:48:36] Art Bell:  
 All right. Well, I'd like to get other recordings from you. We've got to take a break here, Sierra. You can go ahead and put your mom back on, and we'll continue in a moment. That's Sierra. Oh,
 
-[00:48:54] Unknown Speaker 6:  
+[00:48:54] Unknown Speaker 5:  
 The night
 
 [00:50:07] Ross Mitchell (recording):  
@@ -742,7 +742,7 @@ Now, with respect to calling us, here's the easy way to do it. The public number
 
 Okay, once again, Elaine's back, and that's that's what I think, Elaine. People, of course, you know, when they hear somebody like you and your son tell a story like this, Elaine, they want to rip it apart. You know, that's just the way it's the way people are. However, I personally believe your story, and the reason I believe it is because if you're going to cook it up, you'd have cooked it up in a more believable way, meaning Bigfoot wouldn't have a shirt, a human shirt, on. You'd you'd probably have photographs because there's a million of them on the internet. You could grab and say, "See here, you do have audio, you do have prints in the ground, and you've interacted with this creature now for years." So people can think what they want, I guess.
 
-[01:07:11] Unknown Speaker 7:  
+[01:07:11] Unknown Speaker 6:  
 Now
 
 [01:07:12] Art Bell:  
@@ -811,7 +811,7 @@ Well, I mean, I guess the guy who recorded them kind of compared them to maybe l
 [01:11:13] Elaine:  
 Right.
 
-[01:11:13] Unknown Speaker 8:  
+[01:11:13] Unknown Speaker 7:  
 Well.
 
 [01:11:14] Art Bell:  
@@ -1438,13 +1438,13 @@ So more people than not appear to be believing you, Elaine, and I do too. Not fo
 [01:53:14] Elaine (recording):  
 Oh, Sierra, something's out here.
 
-[01:53:14] Unknown Speaker 2 (recording):  
+[01:53:14] Unknown Speaker 8 (recording):  
 I know.
 
 [01:53:29] Unknown Speaker 9 (recording):  
 Oh
 
-[01:53:35] Unknown Speaker 7 (recording):  
+[01:53:35] Unknown Speaker 6 (recording):  
 God. Get the camera. I got it. John, something's alive. Oh
 
 [01:53:37] Unknown Speaker 10 (recording):  

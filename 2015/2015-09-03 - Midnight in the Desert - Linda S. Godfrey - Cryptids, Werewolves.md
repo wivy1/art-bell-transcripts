@@ -1450,7 +1450,7 @@ I've considered the thought that possibly they're intelligent enough that they d
 [02:12:00] Linda S. Godfrey:  
 Before,
 
-[02:12:01] Unknown Speaker 5:  
+[02:12:01] Unknown Speaker 4:  
 Yeah,
 
 [02:12:02] Unknown Speaker 2:  
@@ -1465,10 +1465,10 @@ Well, I've heard that suggested before, and there's another thing too concerning
 [02:13:22] Caller 12 (AR):  
 I was going to say, from what I saw, it was purely physical. But this thing was definitely physical, but it was as solid as the bear
 
-[02:13:30] Unknown Speaker 4:  
+[02:13:30] Unknown Speaker 5:  
 On set. Right, right. They and that. I was to say
 
-[02:13:34] Unknown Speaker 4:  
+[02:13:34] Unknown Speaker 5:  
 In it. Right.
 
 [02:13:37] Caller 12 (AR):  

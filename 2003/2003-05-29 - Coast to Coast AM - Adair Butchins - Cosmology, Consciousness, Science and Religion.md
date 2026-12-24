@@ -492,7 +492,7 @@ Is that fair?
 [00:55:04] Adair Butchins:  
 Well, yes, but I must explain that the expansion that the universe is undergoing expansion, it will eventually collapse.
 
-[00:55:15] Unknown Speaker 2:  
+[00:55:15] Unknown Speaker 1:  
 Ah,
 
 [00:55:15] Adair Butchins:  
@@ -756,7 +756,7 @@ Yes. Do you now see in the world collectively disorder on the increase?
 [01:20:50] Adair Butchins:  
 Well, in the universe, particularly, and I say just just the world and the whole universe.
 
-[01:20:55] Unknown Speaker 1:  
+[01:20:55] Unknown Speaker 2:  
 Yeah.
 
 [01:20:55] Adair Butchins:  
