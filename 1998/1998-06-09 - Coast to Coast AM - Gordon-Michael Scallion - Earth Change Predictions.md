@@ -804,7 +804,7 @@ Ah, I've never been able to do that. I have. I think I started publishing the ne
 [01:56:49] Art Bell:  
 Oh, brother! All right, hold on right there. Gordon-Michael Scallion is my guest. To get a copy of this program, the one you're hearing now, you can call 1-800-917-4278. That's 1-800-917-4278. Twenty-four hours a day. We'll take a break and be right back. This is Coast to Coast AM.
 
-See Gordon's map, and you can click on specific continents so that you can have your questions answered. If you have a computer, go to my website at `www.artbell.com`. Scroll down until you see our guest area. You'll see the name Gordon-Michael Scallion. There are several links there. Notes from the Cosmos, A Futurist's Insights into the World of Dream Prophecy and Intuition, `MatrixInstitute.com`, and then a third link, `EarthChanges.com`. Click on that, and you will get to the map. Back now to Gordon-Michael Scallion. Gordon?
+See Gordon's map, and you can click on specific continents so that you can have your questions answered. If you have a computer, go to my website at `www.artbell.com`. Scroll down until you see our guest area. You'll see the name Gordon-Michael Scallion. There are several links there. Notes from the Cosmos, A Futurist's Insights into the World of Dream Prophecy and Intuition, `matrixinstitute.com`, and then a third link, `EarthChanges.com`. Click on that, and you will get to the map. Back now to Gordon-Michael Scallion. Gordon?
 
 [01:57:56] Gordon-Michael Scallion:  
 Yes.

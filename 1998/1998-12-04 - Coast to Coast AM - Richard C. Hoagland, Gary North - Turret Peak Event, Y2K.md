@@ -1937,7 +1937,7 @@ If they want to veto it, they can veto it. And what I would tell every woman lis
 Really?
 
 [02:15:48] Gary North:  
-`Y2Kwomen.com` is, I think, the most important site in all the web universe to get families moving. Because this website's written by a woman for a woman. She's a counselor. She understands the Y2K problem. She can talk in a way that I can't talk to persuade women of what needs to be done. Because if your wife vetoes it, you're not going to get it moved. You won't get it done.
+`y2kwomen.com` is, I think, the most important site in all the web universe to get families moving. Because this website's written by a woman for a woman. She's a counselor. She understands the Y2K problem. She can talk in a way that I can't talk to persuade women of what needs to be done. Because if your wife vetoes it, you're not going to get it moved. You won't get it done.
 
 [02:16:18] Art Bell:  
 All right, Keith is listening. Keith, if you would add that link to Gary's name, I'd appreciate it. So, getting your wife to read that site would be a good idea if you're trying to impress her with what's really going to happen.
