@@ -721,7 +721,13 @@ What's that?
 I'm willing to fish in the audience and think if they see if they think you found the solution to everything.
 
 [00:41:33] Caller 12 (Steve):  
-Are you going to keep me on the line? Yeah. Okay, because I don't have my AM doesn't work. I'm out here in the middle of the ocean, and my
+Are you going to keep me on the line?
+
+[00:41:36] Art Bell:  
+Yeah.
+
+[00:41:37] Caller 12 (Steve):  
+Okay, because I don't have my AM doesn't work. I'm out here in the middle of the ocean, and my
 
 [00:41:41] Art Bell:  
 Wait a minute, wait wait a minute. You're in the middle of the ocean.
