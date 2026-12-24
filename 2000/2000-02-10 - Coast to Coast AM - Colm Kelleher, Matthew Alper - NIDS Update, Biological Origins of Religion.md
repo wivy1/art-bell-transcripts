@@ -268,10 +268,10 @@ Well, one of the things we've we we focused our first two or three years of of o
 Right.
 
 [00:30:40] Colm Kelleher:  
-And by and large, they're completely away from the cities and away from the main highways, so that may be a reason. It may be a lack of interest in publicity, where multiple generations are are experiencing these these interactions with UFOs. This
+And by and large, they're completely away from the cities and away from the main highways, so that may be a reason. It may be a lack of interest in publicity, where multiple generations are are experiencing these these interactions with UFOs.
 
 [00:31:04] Art Bell:  
-Is such a mystery.
+This is such a mystery.
 
 [00:31:05] Colm Kelleher:  
 Over over fifty years, yes.
