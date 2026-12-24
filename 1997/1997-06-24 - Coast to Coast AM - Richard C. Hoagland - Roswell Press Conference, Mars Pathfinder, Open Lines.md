@@ -1987,7 +1987,7 @@ Okay.
 Good morning, Mr. Good Positive Wednesday.
 
 [02:23:08] Art Bell:  
-Wherever that is, and wherever you are.
+Whoever that is, and wherever you are.
 
 [02:23:09] Caller 28:  
 Wouldn't you like to know?
