@@ -2521,7 +2521,7 @@ You.
 [02:26:50] Art Bell:  
 All right, stay right where you are.
 
-[02:27:14] Unknown Speaker 3:  
+[02:27:14] Unknown Speaker 2:  
 What's going on?
 
 [02:28:17] Art Bell:  
