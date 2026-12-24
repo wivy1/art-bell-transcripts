@@ -338,7 +338,7 @@ According to your standard accounts, you wouldn't have- You would just have some
 Oh, I was going to get to that. Well, are you believing then that some sort of extraterrestrial source is responsible for our creation, our placement here, and is still to this day watching over us? Is that-
 
 [00:28:05] Michael Cremo:  
-Well, I'll tell you what we're looking at. Right at the present moment, you've got three main theories of human origins. You've got number one, the Darwinian idea that we evolved from some simple one-celled creature. Yes. Yes. You could call that descent with modification, but starting with the simple things, and then gradually all the other plants and animals, and finally the human beings come. Yes. Then you have the, the standard creationist idea, which is that God pops it all into being somehow right in the beginning.
+Well, I'll tell you what we're looking at. Right at the present moment, you've got three main theories of human origins. You've got number one, the Darwinian idea that we evolved from some simple one-celled creature. Yes. Yes. You could call that descent with modification, but starting with the simple things, and then gradually all the other plants and animals, and finally the human beings come. Yes. Then you have the standard creationist idea, which is that God pops it all into being somehow right in the beginning.
 
 [00:28:46] Art Bell:  
 Right.
@@ -526,9 +526,9 @@ Of course it is. That's why, that's why I, I wrote this book. It is incredible. 
 But it is saying that all of these organizations and all of these scientists, instead of being devoted to a search for the the truth, you're charging are devoted to maintaining a cover-up.
 
 [00:50:16] Michael Cremo:  
-That's right, and this is going on in in many areas.
+That's right, and this is going on in many areas.
 
-Well, I can tell you a person that I know personally who was a victim of this kind of treatment. It's Virginia Steen-McIntyre, a geologist who was working with the U.S. Geological Survey. Now, in in the 1960s, some anthropologists went down to Mexico at a place called Hueyatlaco, which is near Puebla, which is just near Mexico City, and they uncovered some human artifacts there, some advanced stone tools. And when the anthropologists dig up something like that, they want to know how old it is. So what they do is they call in a geologist,
+Well, I can tell you a person that I know personally who was a victim of this kind of treatment. It's Virginia Steen-McIntyre, a geologist who was working with the U.S. Geological Survey. Now, in the 1960s, some anthropologists went down to Mexico at a place called Hueyatlaco, which is near Puebla, which is just near Mexico City, and they uncovered some human artifacts there, some advanced stone tools. And when the anthropologists dig up something like that, they want to know how old it is. So what they do is they call in a geologist,
 
 [00:51:02] Art Bell:  
 Right?
@@ -759,7 +759,7 @@ Oh, that show. I'm sorry. That show has already aired. It aired this past winter
 All right. It's already been on the air.
 
 [01:03:46] Michael Cremo:  
-I will mention, however, that I'm now working on a- as a consultant to- for one of the major networks for a, a television special. I can't reveal too much about it, but it'll be coming out in the fall.
+I will mention, however, that I'm now working on a- as a consultant to- for one of the major networks for a television special. I can't reveal too much about it, but it'll be coming out in the fall.
 
 [01:03:58] Caller 3 (Jack):  
 All right. Also, I want to ask quickly. I went to tell someone in my house what you were already talking about, and I came back. You mentioned about something not too bad about Dr.- Professor Mack. Is that that John Mack, the one who did alien investigations?
