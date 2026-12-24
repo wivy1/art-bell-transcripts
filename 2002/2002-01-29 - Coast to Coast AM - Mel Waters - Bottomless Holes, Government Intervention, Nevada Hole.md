@@ -2182,7 +2182,7 @@ So they are, you know, that's what you know. That's the thing there, and so we h
 [01:43:54] Art Bell:  
 Spiritual site. All right, hold it right there, Mel. Good cliffhanger point, so to speak. Sorry about that. Mel Waters is my guest, and we're beginning to hear about a second hole. Oh my goodness, right here in Nevada.
 
-[01:45:18] Ross Mitchell:  
+[01:45:18] Ross Mitchell (recording):  
 Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:45:55] Art Bell:  

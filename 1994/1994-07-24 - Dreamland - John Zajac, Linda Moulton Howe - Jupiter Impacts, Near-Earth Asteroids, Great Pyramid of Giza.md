@@ -204,7 +204,7 @@ Oh, yes.
 [00:15:56] John Zajac:  
 And with patents in many diverse areas, from chemistry to electronics, mechanics to biometrics, et cetera.
 
-So it's a wide field, but the field is because the greatest technological advancements typically happen when the astronomer is talking to the metallurgist or to the anthropologist, and, and when those seemingly unrelated scientists sit down and have dinner together and start realizing there's a common thread through their problems and put them together, then we come up with, with theories that can be later substantiated for the extinction of the dinosaurs, for instance.
+So it's a wide field, but the field is because the greatest technological advancements typically happen when the astronomer is talking to the metallurgist or to the anthropologist, and, and when those seemingly unrelated scientists sit down and have dinner together and start realizing there's a common thread through their problems and put them together, then we come up with theories that can be later substantiated for the extinction of the dinosaurs, for instance.
 
 [00:16:34] Art Bell:  
 Do you, while we're at it, do you have any thoughts? There's been a lot of talk lately, of course, about the dinosaurs because of Shoemaker-Levy 9 plowing into Jupiter and the fact that it might have happened here. Do you think they were driven extinct by some comet?
