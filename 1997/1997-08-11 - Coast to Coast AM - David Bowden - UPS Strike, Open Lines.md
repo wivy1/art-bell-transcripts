@@ -1391,7 +1391,7 @@ I might vote to go back to work, not necessarily to end negotiations, because a 
 All right, David. There are thank you. There are a lot of people like that young lady, David, who say, "Look, I've been there a couple of years. I'm not going to be there more than a couple more years. I really don't care about all of this. And if I could vote tomorrow, I'd vote to go back to work. Is that why the union probably doesn't want a vote right now?
 
 [01:34:27] David Bowden:  
-No. I well, let me just say this. You know, I was saying the same thing 20 years ago because I was in college and working part time, and I'm very sympathetic to her situation in that she feels that she probably won't make a career out of UPS. But there's the rate of pay down here in Nashville is eight dollars for loaders, unloaders, and nine dollars for or excuse me, nine dollars for sorters, and eight dollars for all others. So you have an eight nine dollar an hour rate.
+No. I well, let me just say this. You know, I was saying the same thing 20 years ago because I was in college and working part time, and I'm very sympathetic to her situation in that she feels that she probably won't make a career out of UPS. But there's the rate of pay down here in Nashville is $8 for loaders, unloaders, and $9 for or excuse me, $9 for sorters, and $8 for all others. So you have an eight nine dollar an hour rate.
 
 [01:35:03] Art Bell:  
 Right.

@@ -890,7 +890,7 @@ Diamonds. There has been a remarkable development in diamond manufacturing in th
 Really.
 
 [01:31:58] Douglas Mulhall:  
-That is that two new manufacturing methods have been announced, and for those out there who have got their diamond rings, they may not want to hear this. That are going to make diamonds a indistinguishable from the real thing, and b cost about one twentieth of what it costs now to mine diamonds. Simply to manufacture them, we're talking diamonds that will be worth anywhere that will cost anywhere from five to twenty dollars a carat to manufacture.
+That is that two new manufacturing methods have been announced, and for those out there who have got their diamond rings, they may not want to hear this. That are going to make diamonds a indistinguishable from the real thing, and b cost about one twentieth of what it costs now to mine diamonds. Simply to manufacture them, we're talking diamonds that will be worth anywhere that will cost anywhere from $5 to $20 a carat to manufacture.
 
 [01:32:30] Art Bell:  
 Five to twenty dollars a carat. You're talking about not zirconia. You're talking about oh, we're talking the real thing here. You're telling me this will be indistinguishable from a real diamond.

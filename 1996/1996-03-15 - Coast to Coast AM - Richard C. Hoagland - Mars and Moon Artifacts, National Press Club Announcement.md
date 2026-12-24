@@ -495,7 +495,7 @@ I got a call from one of our associates in Hawaii, who claimed that the local TV
 Right.
 
 [00:47:20] Richard C. Hoagland:  
-So she went out to look, and lo and behold, and on the Big Island apparently sent a camera crew, out to the the beach, and when it came over, they actually were able to get fairly decent video, which she then got on the horn and got them to copy on VHS, Super VHS for us, which she then FedExed. Do you know that it cost a hundred and fifty dollars to FedEx one day service from Hawaii?
+So she went out to look, and lo and behold, and on the Big Island apparently sent a camera crew, out to the the beach, and when it came over, they actually were able to get fairly decent video, which she then got on the horn and got them to copy on VHS, Super VHS for us, which she then FedExed. Do you know that it cost $150 to FedEx one day service from Hawaii?
 
 [00:47:54] Art Bell:  
 Boy.

@@ -452,7 +452,7 @@ Yes, and by selling the tank, in effect, to you know to this consortium that was
 Cabin
 
 [00:59:03] Gene Meyers:  
-Of the cabin itself. A ten by twenty foot cabin, with you know that was about seven and a half to eight feet tall, high. Right. Would if you were going to pay for the whole station through tourist income, would be something on the order of three thousand dollars, two to three thousand dollars per day.
+Of the cabin itself. A ten by twenty foot cabin, with you know that was about seven and a half to eight feet tall, high. Right. Would if you were going to pay for the whole station through tourist income, would be something on the order of $3,000, $2,000 to $3,000 per day.
 
 [00:59:28] Art Bell:  
 That's not much.
