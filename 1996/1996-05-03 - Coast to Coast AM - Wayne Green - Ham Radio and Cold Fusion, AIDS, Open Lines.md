@@ -136,7 +136,7 @@ Right.
 [00:19:50] Art Bell:  
 Do you think you can handle that? All right. Coming up in a moment. Why so many people think Wayne Green is out of his mind, and have thought that for years, and he may come back and prove it in a moment. This is CBC.
 
-[00:20:35] Ross Mitchell:  
+[00:20:35] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:20:57] Art Bell:  
@@ -451,7 +451,7 @@ Yes, it works, and boy does it work. And of course, yes, there were a few labs t
 [00:40:28] Art Bell:  
 To prove it didn't work. Hold that thought, Wayne. That's a good hook. It's what we call a hook, and we'll come back and talk about that right after the news. Wayne Green of 73 Magazine is my guest, and when we come back, we're going to talk about the story that fell apart that should not have, because cold fusion is real.
 
-[00:41:21] Ross Mitchell:  
+[00:41:21] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:41:45] Art Bell:  
@@ -976,7 +976,7 @@ You bet.
 [01:00:38] Art Bell:  
 All right. That when we come back. This is the CBC, the American CBC Radio Network, because we're widely heard through Canada, and we are going to shortly get the phone lines open for Wayne Crazy Man Green. But there's a lot of people throughout history who have done wonderful things that they called crazy. We'll be right
 
-[01:01:31] Ross Mitchell:  
+[01:01:31] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:01:53] Art Bell:  
@@ -1258,7 +1258,7 @@ Because I keep reading books and I say, gee, people should know about this book.
 [01:21:49] Art Bell:  
 All right, well, we'll talk about those things and get calls coming up after the break. Good morning, everybody. Rolling along with Wayne Green, editor of Seventy Three Magazine, Ham Radio Magazine, and so much more. You're listening to the American CBZ Radio Network.
 
-[01:22:42] Ross Mitchell:  
+[01:22:42] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:23:06] Art Bell:  
@@ -1732,7 +1732,7 @@ Wing tanks,
 [01:41:09] Art Bell:  
 So that she could. Wayne, hold it right there. We've got to cut away. We'll be right back.
 
-[01:41:43] Ross Mitchell:  
+[01:41:43] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:42:05] Art Bell:  
@@ -2361,7 +2361,7 @@ For example, copper. For example, silver, beryllium, boron, antimony, and so for
 [02:02:01] Art Bell:  
 All right, good Wayne. Stay right there. We'll be back to you after the break. Wayne Green is my guest, the editor of Seventy Three Magazine. If you have anything you want to ask or contribute, we are here. You're listening to the American CBZ Radio Network.
 
-[02:02:18] Ross Mitchell:  
+[02:02:18] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:03:12] Art Bell:  
@@ -2874,7 +2874,7 @@ Well, every report that I've seen says that they work well. As matter of fact, I
 [02:19:59] Art Bell:  
 All right, Wayne, we're going to have to hold it there. Stay right there. We'll be right back to you. I too use one of those machines in this house, and I can tell you it works. We'll be right back.
 
-[02:20:45] Ross Mitchell:  
+[02:20:45] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:21:07] Art Bell:  
@@ -3431,7 +3431,7 @@ Well, thank you, Art. I've had a wonderful time. Just really enjoyed it. Looking
 [02:40:44] Art Bell:  
 73s. See you later, Wayne. Wayne Green. We'll be right back. Hey, out there! Watch that cat! One more time! Hope it wasn't on your lap. Good morning, everybody. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:41:58] Ross Mitchell:  
+[02:41:58] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:42:22] Art Bell:  

@@ -15,7 +15,7 @@ And I'll tell you something else. And this Is something that I really cannot tal
 
 Turning the topic back to Oklahoma. Art, the Oklahoma verdict is in, so I suppose the death penalty is going to be a hot topic. Judging from some of your callers last week, it seems a lot of people just don't get it. The death penalty is not perfect, but it is needed. I admit there is no evidence that the presence of the death penalty is a deterrent to crime. However, with felons being released from overcrowded prisons every day, I'm glad the death penalty will indeed deter those executed from committing any further crime. My only real criticism of the death penalty is, it applies to just a few offenders. I believe that all violent crime, rape, armed robbery, etc., should be punished by the death penalty. Well, there's somebody who goes far beyond the point I would go. I don't believe that armed robbery without death involved is not and should not be punishable by death. Death, in my opinion, should be a penalty only meted out to those who have taken life. In my mind, perhaps too simplistic, too simplistically, it is a life for a life, and that is not a difficult concept for me to understand. Here's another one, Art. Although I believe Timothy McVeigh is truly guilty of this heinous crime, and am satisfied that justice was served in his case. I just can't shake the nagging feeling, tugging at the hairs on the back of my neck, that there is some part of this story that has yet to be uncovered or else revealed. Now, maybe I've just been conditioned by our government's way of revealing half truths, not to trust that we are ever being told the whole story. Pretty sad state of affairs in mind. Anyway, the question I have for my fellow strangers in the night is: Is anyone else out there feeling these same vibes? Sure, they are. And I agree with you. I think that the jury reached the appropriate conclusion based on the evidence, which was a circumstantial but massive, absolutely massive. Do I think somebody else might be involved? Yes, I do. As a matter of fact, I'm tempted to believe that more than not. And then he says, "By the way, I love the new studio cam. Can't wait to check it out live during the show. And of course, I was thrilled to see a picture of you holding my favorite cat, Comet." You know, the way it works is we're going to have this machine on unless I want privacy, and I might sometimes. We're going to have it on while I'm doing the show. However, the last picture that is taken during the night will be on there until we come back and start it up again live the next night. And so last night, Comet will not come into you know. Comet is my wild cat. I mean, really wild, feral. And he will allow me to hold him. He will allow my wife now to hold him. But if another person comes into the house, he will go under the bed, like a bolt of lightning. And so he didn't know he was on camera. And so as a last photograph, last night after Keith and myself finished all this testing, there was Comet right in front of the camera. So we had that photograph up for about 24 hours, and I would presume, if our studio cam is now working, that photograph is gone and replaced by me sitting here talking, which may not be an attraction for very long, because that's all it is. You know, I mean, this is a talk show. There are not a great many props that one can have, nor am I going to endeavor to try to have any. It'll just be me sitting here doing the show live. So there you have it. You have my feelings on the McVeigh trial. You have a suggestion of my feelings on something that I can't really talk about, and you understand, I think, how it relates to my feeling of revenge. And I don't mind calling it that. For the deaths of 268 innocent people, is it worth taking life number 269? You bet your sweet bippy it is. And I could only hope that in this particular case, it's slow and agonizing. That's my feeling. In the next half hour, we'll open the lines and see what you think.
 
-[00:19:56] Ross Mitchell:  
+[00:19:56] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:20:18] Art Bell:  
@@ -393,7 +393,7 @@ You're quite welcome.
 [00:39:33] Art Bell:  
 Ah, take care. Yeah, I didn't realize I was in thin company in agreeing with this verdict and agreeing with the, no doubt, what is going to be asked for by the federal government. That is death in this case. I'm Art Bell, and this is CBC.
 
-[00:40:23] Ross Mitchell:  
+[00:40:23] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:40:47] Art Bell:  
@@ -487,7 +487,7 @@ Yeah.
 [00:57:52] Art Bell:  
 All right. Paul Davids is my guest. He's got a movie coming out Friday. We'll tell you all about it. I'm Art Bell, and you're listening to the CBC Radio Network. Just wait till you hear what's right ahead.
 
-[00:58:44] Ross Mitchell:  
+[00:58:44] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:59:06] Art Bell:  
@@ -793,7 +793,7 @@ Extraordinary.
 [01:19:07] Art Bell:  
 Where was she, Paul? Hold on. We'll be back to you after the top of the hour. Paul Davids is my guest. And are you surprised, about Timothy? I'm Art Bell. This is CBC.
 
-[01:19:55] Ross Mitchell:  
+[01:19:55] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:20:19] Art Bell:  
@@ -1036,7 +1036,7 @@ Thank you.
 [01:37:42] Art Bell:  
 Take care. In a moment, we'll bring Paul Davids back. He's the producer and director of the movie Timothy Leary is Dead, which premieres in select cities, the big ones, this coming Friday, Friday of this week. We'll be right
 
-[01:38:32] Ross Mitchell:  
+[01:38:32] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:38:54] Art Bell:  
@@ -1276,7 +1276,7 @@ Art, thank you very much, and thanks to Carol Rosin too.
 [01:58:34] Art Bell:  
 Okay, good night. That's Paul Davids. Timothy Leary is dead. It premieres in the big cities this week, Friday. I'm Art Bell, and this, of course, is
 
-[01:59:17] Ross Mitchell:  
+[01:59:17] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:59:42] Art Bell:  
@@ -1578,7 +1578,7 @@ No, I can't. I have to go. But I'll just no matter what I tell her or what I tel
 [02:17:28] Art Bell:  
 All right, in that case, thank you, thank you both, and we will go ahead and terminate this one and do another one after the break. I'm Art Bell. This is CBC.
 
-[02:18:12] Ross Mitchell:  
+[02:18:12] Ross Mitchell (recording):  
 Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:18:45] Art Bell:  
@@ -1962,7 +1962,7 @@ I believe that I would personally take action myself.
 [02:36:44] Art Bell:  
 All right. I appreciate the call. That's called, you know what that's called? That's called the death penalty, sir. Thank you very much for the call, and thank you both for the debate. We're at the top of the hour, and we've got a break here. You just destroyed your entire argument. I said if you had an opportunity to hold him at gunpoint for the police, what would you do? And you said you'd shoot him. End of argument. I'm Art Bell from the High Desert. This is the Independent American CBC Radio Network.
 
-[02:37:39] Ross Mitchell:  
+[02:37:39] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:38:03] Art Bell:  
@@ -2264,7 +2264,7 @@ Well, I think absolutely, I would shoot him.
 [02:55:33] Art Bell:  
 You would shoot him. All right. I thank you, and at the same time, I'm sorry, but you just shot down your argument. You really did. I mean, think about it, sir. I appreciate your call and your comment, but your argument just went down in flames. This is CBC.
 
-[02:56:45] Ross Mitchell:  
+[02:56:45] Ross Mitchell (recording):  
 Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:57:06] Art Bell:  

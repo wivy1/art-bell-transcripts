@@ -391,7 +391,7 @@ And if they have another summer like they had in '95, where another tens of mill
 [00:35:39] Art Bell:  
 All right, I'm going to restrict my line east of the Rockies to North Carolina, is what I'm going to do. Stay put. You can rest for a few minutes, Rodney. If you're in North Carolina, your number is 1-800-825-5033, 1-800-825-5033. Everybody else, please hold off. This is such a giant magnitude story that we better do a little investigative reporting here, back into the state of North Carolina, where we are heard, while absolutely widely. So stay right where you are. There is more to come. This is CBC.
 
-[00:37:05] Ross Mitchell:  
+[00:37:05] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:37:28] Art Bell:  
@@ -565,7 +565,7 @@ Fish AIDS. Fish. Because they have found that you know it's hard to get human su
 [00:52:22] Art Bell:  
 All right. What did? What was determined? I remember when you were talking to Linda Moulton Howe, she asked you something about they did an experiment with this animal and human blood. They put human blood, I guess, in a petri dish or something like that. And if you'll hold on, after the bottom of the hour, we'll tell everybody what happened. And so, if you think this is not a serious problem, I suggest you stick around for a moment. The book is, and the waters turned blood. We will tell you how to get that. It's absolutely an incredible story, and everybody should know about it. Now he's been on ABC's Good Morning America, and I believe CNN. But you know, until Brokaw says it, as you all know, it just isn't true. Sit back, listen, and decide for yourself. this is CBC.
 
-[00:53:41] Ross Mitchell:  
+[00:53:41] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:54:06] Art Bell:  

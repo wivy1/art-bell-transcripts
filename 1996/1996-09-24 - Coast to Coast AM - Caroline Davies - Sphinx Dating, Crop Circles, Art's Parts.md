@@ -10,7 +10,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 [00:20:00] Art Bell:  
 This is CBC.
 
-[00:20:48] Ross Mitchell:  
+[00:20:48] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:21:12] Art Bell:  
@@ -388,7 +388,7 @@ You know, to protect the quality of the water and the fish and all that. Well, i
 [00:39:13] Art Bell:  
 All right, good, good, good hearts or bad heads-that's the name of that game. When you talk about a lot of environmentalists and when you talk about politicians, you're probably talking about bad hearts and bad heads and bad thinking, and that's why I don't talk about it all that much. All right, well, we're going to break here. We'll be right back. This is CBC. What would you promise if you were running for president? Whatever it is, it's got to be free. How about free love? Don't touch that dial.
 
-[00:40:44] Ross Mitchell:  
+[00:40:44] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:41:06] Art Bell:  
@@ -865,7 +865,7 @@ Great show.
 [01:00:39] Art Bell:  
 All right, thank you from New Jersey. I'm going to do that, and also I'm going to investigate out-of-body experiences. I mean, you could travel all kinds of cool places. For example, go to sleep, take a tour of Tahiti, the islands, grass skirts, hammocks, girls. You know, we'll be right back. This is CBC.
 
-[01:01:30] Ross Mitchell:  
+[01:01:30] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:01:54] Art Bell:  
@@ -2740,7 +2740,7 @@ Good night.
 [02:40:47] Art Bell:  
 Good night. If you want to contact Caroline, she does have a Los Angeles number, which is area code 213-580-9756. That's area code 213-580-9756. And tomorrow, or so, the next day, I don't know, soon, we're going to be telling you about the Art Bell '97 Cruise, the '97 Terror Cruise, for those who don't mind living life. We're going to be going to Egypt and the Sphinx, the Giza area. You'll be hearing about it. This is CBC.
 
-[02:41:55] Ross Mitchell:  
+[02:41:55] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:42:17] Art Bell:  
@@ -3184,7 +3184,7 @@ Mm.
 [02:59:58] Art Bell:  
 I mean, there are certain changes that look. We're talking about six years old here. We're not talking about ten or eleven or twelve or thirteen, where you might even expect prematurely some of these changes to begin to occur. But a six-year-old, and I think any reasonable person would understand that there is not the slightest, not even the slightest sexual connotation in a little peck on a cheek of one six-year-old to another. I'm telling you, this is a very, very serious deterioration socially. And if we've come to this, then trust me, we are near the end of the line. mean the end of the line.
 
-[03:01:30] Ross Mitchell:  
+[03:01:30] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:02:09] Art Bell:  

@@ -263,7 +263,7 @@ Well, in the mathematical sense, when I say means, I mean identifying.
 [00:38:34] Art Bell:  
 I get. I've got to ask you to stand by, Stan. We'll be right back. This is CBC.
 
-[00:38:59] Ross Mitchell:  
+[00:38:59] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:39:43] Art Bell:  
@@ -845,7 +845,7 @@ The email address for getting in touch with us is Meru, Arabic numeral one, just
 [01:36:05] Art Bell:  
 All right, stay right where you are. We'll be right back. There'll be more from the high desert. This is CBC. I'm Art Bell. Interesting stuff, take your breath away.
 
-[01:37:25] Ross Mitchell:  
+[01:37:25] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:38:00] Art Bell:  
