@@ -3161,7 +3161,7 @@ Thank you.
 [03:06:09] Art Bell:  
 All right. I would think it would be an individual who goes in the same direction, probably. By the way, the Sunday cat, Tinnerly, turns out that the lady had recently repotted house plants with soil from a garden. A neighbor's cat apparently had used that soil as a restroom. So every Sunday, when she watered the plants, it brought that scent out, and her cat attacked Weird, huh? That's the case of the hissy fitting kitty. We'll be back. This—
 
-[03:07:46] Ross Mitchell:  
+[03:07:46] Ross Mitchell (recording):  
 Call Art Bell toll-free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [03:08:08] Art Bell:  

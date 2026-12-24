@@ -2398,7 +2398,7 @@ I understand the compulsion. I have it in my own way too about my own things. Al
 [03:04:53] Art Bell:  
 Good morning, everybody. Cats in the cradle, or maybe the cats in the vat.
 
-[03:05:00] Ross Mitchell:  
+[03:05:00] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [03:05:21] Art Bell:  
