@@ -595,7 +595,7 @@ Yes.
 [01:06:49] Stanley McDaniel:  
 Now, Dr. Sagan had written in around 1960s, and I'm looking for here in my document trying to locate it because I actually have it quoted here in my document. But he had written that the chances of extraterrestrials visiting the solar system were one in 10,000 years, once every 10,000 years.
 
-In fact, here it is, here in 1963, Dr. Sagan wrote a paper called " Direct Contact Among Galactic Civilizations by Interstellar Spaceflight," and he concluded that on the basis of probability projections, five out of have been visited by spacefaring civilizations on an average of once every 10,000 years, and in that article, he even suggested that these visitors might have constructed bases with the remnants of them on the moon or other planets in the solar system.
+In fact, here it is, here in 1963, Dr. Sagan wrote a paper called "Direct Contact Among Galactic Civilizations by Interstellar Spaceflight," and he concluded that on the basis of probability projections, five out of have been visited by spacefaring civilizations on an average of once every 10,000 years, and in that article, he even suggested that these visitors might have constructed bases with the remnants of them on the moon or other planets in the solar system.
 
 Now, if someone as prestigious as Dr. Sagan could imagine that it is a possibility anyway that we've been visited more than once, then Dr. Malin's argument that it's very speculative and improbable is apparently at odds with this. So, even among these people, they were contradicting each other. Dr. Sagan, being someone who says that we might have been visited, and so on. It's very strange that he would then take a position ridiculing the Cydonian objects, among others.
 
