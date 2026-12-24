@@ -305,10 +305,10 @@ I hear you. All right. If we should find now, this is all way into speculation, 
 God, I can't imagine. I mean, let's face it, if it were in a language, almost certainly we wouldn't know that language unless it's some early form of hieroglyphs or something like that. I mean, nobody knows who invented the Egyptian hieroglyphs or where they stem from or whatever. So, if they're written, if they're written, we're in serious trouble because somebody's got to go around and decipher them. I would rather hope that it would be some sort of mathematical or technological something or another that would that would that would reveal itself by measure and geometry and number because that would, you know, that might not tell us a history, let's say, or a story of what there was, but it might reveal to us in in a more universal language, the language of mathematics and geometry, something of that past civilization. But from my point of view, anything that was demonstrably and and provably of that kind of antiquity would simply be what's needed to you know to blow the whole, to blow the cover, let's say, of the whole Church of Progress, which is one of my chief interests. Really, is is great if we had the actual history of Atlantis. But as far as I'm concerned, one of the most important things is simply to to blow up once and for all the arrogance of modern humanity that thinks it can get away with the stuff it's doing to the planet, the individuals and the people, and under the guise of science and scholarship.
 
 [00:38:08] Art Bell:  
-Would you then think...
+Would you then think that could be discredited?
 
 [00:38:10] John Anthony West:  
-That could be discredited. That would be a very good question.
+That would be a very good question.
 
 [00:38:11] Art Bell:  
 Well. Yes, yes, yes. But if it contained that kind of information, John, I don't know how cynical you are, but do you think it would be allowed out?
