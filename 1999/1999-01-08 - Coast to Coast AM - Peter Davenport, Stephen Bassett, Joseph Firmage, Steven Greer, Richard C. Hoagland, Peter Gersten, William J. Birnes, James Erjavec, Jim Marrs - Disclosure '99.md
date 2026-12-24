@@ -328,7 +328,7 @@ It's obviously pretty complicated setup. It's not like setting the table, but I 
 [00:37:57] Art Bell:  
 All right, Stephen, hold on. When we come back, we'll be joined by Joseph Firmage. He'll join Stephen Bassett and myself, and he's a very, very interesting man. Young, rich, and very interested in what's going on out there? MJ-12 and all that. This is Coast to Coast AM.
 
-[00:38:33] Ross Mitchell:  
+[00:38:33] Ross Mitchell (recording):  
 This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:38:49] Art Bell:  

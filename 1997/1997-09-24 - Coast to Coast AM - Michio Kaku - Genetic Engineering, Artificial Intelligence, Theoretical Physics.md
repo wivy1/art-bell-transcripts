@@ -382,7 +382,7 @@ While Nora is still packing hurricane-force winds and lots of rain, it's expecte
 [00:39:44] Unknown Speaker 2:  
 Federal investigators say they're getting closer to finding the cause of last year's crash of TWA Flight 800 off the coast of New York. CBS News reports the theory focuses on the fuel measuring system and seven tube-like probes inside the fuel tank.
 
-[00:40:00] Ross Mitchell:  
+[00:40:00] Ross Mitchell (recording):  
 This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:40:05] Art Bell:  

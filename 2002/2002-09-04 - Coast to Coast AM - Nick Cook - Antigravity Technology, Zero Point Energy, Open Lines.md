@@ -586,7 +586,7 @@ Right. There are a series of clues.
 [01:23:55] Art Bell:  
 All right, Nick, hold it, hold it right there. We're at the top of the hour, and those clues could eventually lead to all kinds of things, like time travel. That's way out there, I know. But when you get to zero point and you get to the manipulation of gravity and interdimensional sort of popping in and out, well, then you know you're almost there. You're almost at the manipulation of time. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[01:25:13] Ross Mitchell:  
+[01:25:13] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:26:15] Art Bell:  

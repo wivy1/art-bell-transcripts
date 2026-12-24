@@ -228,7 +228,7 @@ Sure, it's your nickel.
 [00:18:22] Art Bell:  
 That's my nickel. That's exactly right. It's my nickel. All right. Hold on. We'll come back to you after the break. Alone in the woods with twelve sled dogs. There are some things we can say on the radio. Listen carefully. Maybe it describes you.
 
-[00:20:31] Ross Mitchell:  
+[00:20:31] Ross Mitchell (recording):  
 You're hearing Coast to Coast AM with Art Bell. International callers may reach Art in the Kingdom of Nye by first dialing their access number to the USA, then 1-800-893-0903, 1-800-893-0903, and you may fax Art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now again, here is Art Bell.
 
 [00:21:06] Art Bell:  
@@ -1437,7 +1437,7 @@ All right, later.
 [01:18:54] Art Bell:  
 Later. This is Coast to Coast AM. I'm Art Bell. Stay right where you are.
 
-[01:20:02] Ross Mitchell:  
+[01:20:02] Ross Mitchell (recording):  
 Art Bell is taking your calls on the Wild Card Line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:20:19] Art Bell:  
@@ -2013,7 +2013,7 @@ Okay. Take care.
 [01:38:51] Art Bell:  
 Yeah. You too. That is the first phone call I've ever had in the present tense from the future. Now that really was cool. I wonder. I wonder what happens if this show should still happen to be on the air in 2018. I have to think about that one. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:39:44] Ross Mitchell:  
+[01:39:44] Ross Mitchell (recording):  
 To fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [01:40:24] Art Bell:  
@@ -2514,7 +2514,7 @@ They are not. They want the major population centers wiped out, so that the few 
 [01:56:13] Art Bell:  
 Discharge. I started getting really strange, very strange word. Discharge appeared, and I don't know. It sounded like I said that, but I don't recall ever saying any such thing. And from that moment, we went off the air and stayed off the air for quite some number of minutes. Actually, it was very interesting. The president of my network happened to be at home listening at the time, and he said, "You know," he said, "Man, what a call!" He said, "He said I understood exactly why there was dead silence. Of course, the call was cut." And he thought. He said to me, "Art, okay, that's great drama." and then the silence went on because we were off the air. Then he was saying to himself, "Art, that's alarms are going off everywhere. Automation systems are going down. Come on, Art, enough already." And as it turned out, we went off the air, and we stayed off the air for quite some minutes, and then we contact. We finally, we had no idea what had occurred. I thought my whole transmitter blew up. The uplink transmitter, satellites very reliable, never blows up. Every light in there said there was no satellite. It was not connected to a satellite. You know, we have, bit error lights and all kinds of things on the uplink here, and all of them were saying that it was talking to nothing. It's like the satellite wasn't even in the air anymore. Well, we ended up talking to GE Americom, and GE Americom, to this very date, to this day, is unable to explain what occurred, but it occurred during that phone call. If you can believe that, that's a truth. And fully one quarter of the satellite went down, which constitutes about fifty satellite channels. I have since heard of all kinds of networks that went down along with me. We established, after a few minutes, a backup system via landline, and of course got back on the air with the network. But you tell me, what are the odds of going off the air during a call of that nature? What are the odds? It's got to be millions and millions to one. So, did somebody have the technology to do that to us? Did somebody have the technology to stop somebody who was about to say something of some import? I didn't even know for a full oh I don't know sixty seconds. You know my hotline began to ring. The network said, "Hey, we're off the air," and to this day, GE Americom cannot adequately explain what occurred. They said the satellite lost Earth lock. That's what they told us. Earth lock. Only a quarter of the satellite. You would think if a satellite would lose its position with respect to Earth, that the everything two channels on the satellite would have gone down, but no, only 50 went down. So to this day, we've never really found out what happened. But you just heard the guy was on a few minutes ago. Does the technology exist to do that kind of thing to take you off like that? Oh yes, you bet it does. So, anyway, there you have it-a repeat of what occurred not long ago. Take it with a grain of salt, believe it or not. But I'll tell you this: it definitely happened. We're going to break here at the top of the hour. We'll be right back. There is more. This is Coast to Coast AM.
 
-[02:00:55] Ross Mitchell:  
+[02:00:55] Ross Mitchell (recording):  
 To talk with Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers to the U.S.A. Then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:01:15] Art Bell:  
@@ -2988,7 +2988,7 @@ All right, I am.
 [02:18:19] Art Bell:  
 Don't let go. We'll be right back.
 
-[02:19:19] Ross Mitchell:  
+[02:19:19] Ross Mitchell (recording):  
 Talk with Art Bell from East of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now here again is Art Bell.
 
 [02:19:34] Art Bell:  
@@ -3684,7 +3684,7 @@ And he said somebody wanted to communicate with you from above or whatever.
 [02:38:15] Art Bell:  
 I'm going to have to ask you to hold. Can you hold? I've got a couple things I've got to get done. Sarays, we break. In some markets we go away and turn you over to your morning show. In other markets the madness continues. From the high desert. That's right, cactus country. I am Art Bell, and this is Coast to Coast AM.
 
-[02:39:22] Ross Mitchell:  
+[02:39:22] Ross Mitchell (recording):  
 Art Bell is taking your calls in the Kingdom of Nye from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is coast to coast AM with Art Bell. Now here again is Art.
 
 [02:39:54] Art Bell:  
