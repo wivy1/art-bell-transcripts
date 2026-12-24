@@ -1,7 +1,7 @@
 **Program:** Coast to Coast AM  
 **Date:** 1999-04-02  
 **Host:** Art Bell  
-**Guest:** Glenn Kimball  
+**Guests:** Jon Voight, Glenn Kimball  
 **Topic:** Politics of the Crucifixion  
 
 [00:00:00] Art Bell:  
