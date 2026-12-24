@@ -616,7 +616,7 @@ Cheap line. All right, let's hear that laugh again. Let's try it again. Maybe th
 [00:57:23] Patrick Burns:  
 Maybe.
 
-[00:57:24] Art Bell:  
+[00:57:29] Art Bell:  
 Okay. It almost sounds to me like a false laugh.
 
 [00:57:34] Patrick Burns:  
