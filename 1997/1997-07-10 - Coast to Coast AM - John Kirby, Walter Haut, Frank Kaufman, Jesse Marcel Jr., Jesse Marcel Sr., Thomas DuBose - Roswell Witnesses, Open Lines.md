@@ -1,7 +1,7 @@
 **Program:** Coast to Coast AM  
 **Date:** 1997-07-10  
 **Host:** Art Bell  
-**Guests:** John Kirby, Walter Haut, Frank Kaufman, Jesse Marcel Jr., Jesse Marcel Sr., Thomas DuBose  
+**Guests:** John Kirby, Walter Haut, Frank Kaufmann, Jesse Marcel Jr., Jesse Marcel Sr., Thomas DuBose  
 **Topics:** Roswell Witnesses, Open Lines
 
 [00:00:30] Art Bell:  
