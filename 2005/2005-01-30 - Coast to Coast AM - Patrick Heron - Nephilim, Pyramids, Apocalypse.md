@@ -1595,10 +1595,7 @@ You're most welcome.
 It's wonderful, my friend Patrick, my brother in the faith. Keep it up, man, and may I suggest continue to mention the name of your book. You are a man of faith, major faith. Please continue to mention the name of your book.
 
 [02:39:43] Art Bell:  
-All right.
-
-[02:39:43] Art Bell:  
-All right.
+All right. All right.
 
 [02:39:44] Art Bell:  
 Patrick. Do as he asked. By all means, plug your book.
