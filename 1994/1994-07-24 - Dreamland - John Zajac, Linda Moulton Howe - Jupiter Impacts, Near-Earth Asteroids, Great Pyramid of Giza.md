@@ -212,7 +212,7 @@ Do you, while we're at it, do you have any thoughts? There's been a lot of talk 
 [00:16:48] John Zajac:  
 Actually, the evidence is overwhelming that that's exactly what took place. I was not just throwing some loose terms around.
 
-It actually came about that a very leading scientist - Nobel laureate, actually, from University of Berkeley - Alvarez, has a son. And Alvarez is in many areas of physics, very diverse by himself, now, now passed away. But he was having Thanksgiving dinner with his son, who was an anthropologist. And as they sat there, his son was saying that in, in different parts of the world, particularly in Italy, that he could find some very high levels of, of deposits of iridium and other such materials, and that that happened about the time of the extinction of the dinosaurs.
+It actually came about that a very leading scientist - Nobel laureate, actually, from University of Berkeley - Alvarez, has a son. And Alvarez is in many areas of physics, very diverse by himself, now, now passed away. But he was having Thanksgiving dinner with his son, who was an anthropologist. And as they sat there, his son was saying that in different parts of the world, particularly in Italy, that he could find some very high levels of deposits of iridium and other such materials, and that that happened about the time of the extinction of the dinosaurs.
 
 And his father says, "Wow! But do you understand that that's not popular on Earth?" He says, "Yeah, I know it's kind of rare, but what can I say? It's a half-inch-thick layer in Italy."
 
@@ -695,7 +695,7 @@ And then we could start right in and - with the pyramid as soon as we get back a
 [00:59:50] Art Bell:  
 All right, John. Very good. We will do exactly that.
 
-John Zajac is my guest, and he wants us to be cliff-hung. So cliff-hung we shall be, and we'll wait till we get back and find out about the, the Great Pyramid before it kills me. Who designed it? When was it done? Who did the work? He suggests that our long distant ancestors did, but the designer was not, was not human. The designer was not some Martian. So then, darn it, who was the designer? Perhaps he will suggest that that which we regard as a creator was a designer. We'll have to wait and see.
+John Zajac is my guest, and he wants us to be cliff-hung. So cliff-hung we shall be, and we'll wait till we get back and find out about the Great Pyramid before it kills me. Who designed it? When was it done? Who did the work? He suggests that our long distant ancestors did, but the designer was not, was not human. The designer was not some Martian. So then, darn it, who was the designer? Perhaps he will suggest that that which we regard as a creator was a designer. We'll have to wait and see.
 
 Once again, I'll quickly announce my picture now is on AOL for all of you who ask. America Online. If you go into the gallery section, just hit keyword "America Online" and go to the gallery. It's in the new files section. It's a gift photograph, computer picture, and a lot of people have asked for it. So there you go.
 
