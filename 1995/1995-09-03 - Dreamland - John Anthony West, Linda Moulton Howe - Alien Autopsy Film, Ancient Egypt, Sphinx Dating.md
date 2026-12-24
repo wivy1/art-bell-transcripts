@@ -290,7 +290,10 @@ Some of them.
 Some well, yeah, some of them eighty some odd percent. That's a pretty good batting average.
 
 [00:36:14] John Anthony West:  
-Is it really as good as that? Yeah, certainly as good as that.
+Is it really as good as that?
+
+[00:36:16] Art Bell:  
+Yeah, certainly as good as that.
 
 [00:36:17] Art Bell:  
 Yeah. And Cayce predicted it. You say it is there.
