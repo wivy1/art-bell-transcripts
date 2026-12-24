@@ -1241,10 +1241,10 @@ And so when that begins to occur, we can't see it anymore.
 We won't be able to see them. That's absolutely right. But the stars in our galaxy will never do that. I mean, until they burn out.
 
 [01:57:08] Art Bell:  
-Well, I know, but that's going to be relatively close by. All that nice full sky that we get now, the Milky Way, and all the rest of it. Exactly.
+Well, I know, but that's going to be relatively close by. All that nice full sky that we get now, the Milky Way, and all the rest of it.
 
 [01:57:14] Lawrence M. Krauss:  
-I mean, so the stars in our night sky are not moving away from us. They're trapped in our galaxy. But of course, the point is they're going to burn out anyway. So the sky will get dark in our galaxy because the stars will burn out. But in it is really amazing that in a period, in a cosmic sense, and people like me who worry about cosmic time have thought a lot about this. In fact, I you know I've written scientific papers on this that in a relatively short time frame, in the period of 10 to 100 billion years, which may sound like it's you know not worth thinking about, but in fact stars will still be burning, astronomers could still be around, civilizations much like our own could still be around 10 to 100 billion years from now because there'll be stars just like our sun burning.
+Exactly. I mean, so the stars in our night sky are not moving away from us. They're trapped in our galaxy. But of course, the point is they're going to burn out anyway. So the sky will get dark in our galaxy because the stars will burn out. But in it is really amazing that in a period, in a cosmic sense, and people like me who worry about cosmic time have thought a lot about this. In fact, I you know I've written scientific papers on this that in a relatively short time frame, in the period of 10 to 100 billion years, which may sound like it's you know not worth thinking about, but in fact stars will still be burning, astronomers could still be around, civilizations much like our own could still be around 10 to 100 billion years from now because there'll be stars just like our sun burning.
 
 [01:58:02] Art Bell:  
 Pretty optimistic.
