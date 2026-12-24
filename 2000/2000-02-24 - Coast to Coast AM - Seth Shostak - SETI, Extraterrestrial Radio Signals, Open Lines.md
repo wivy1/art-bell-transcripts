@@ -83,10 +83,10 @@ Most of most of the software actually that checks checks for Y2K, if you used it
 I was afraid of Y2Ks, but since there's been no Y2Ks, I don't think there'll be any February 29th problems.
 
 [00:16:27] Art Bell:  
-All right. Listen, I want to hear the rest of your five. so hold on. All right. All
+All right. Listen, I want to hear the rest of your five. so hold on. All right.
 
 [00:16:30] Caller 1:  
-Right, I'll hold on.
+All right, I'll hold on.
 
 [00:16:31] Art Bell:  
 All right, stay right there. I'm Art Bell.
@@ -989,10 +989,10 @@ This is one of the many arguments they have in the book.
 Okay, so yeah, there are many arguments. It would be it would be personally for me really sad to start to buy into that argument and imagine that we are all that is. I I don't know why I'd be sad, but I would be very sad if I thought that was true. So you read the book?
 
 [01:11:34] Seth Shostak:  
-I haven't got the book yet. No, we we all everybody at the institute ordered it en masse. I
+I haven't got the book yet. No, we we all everybody at the institute ordered it en masse, I think.
 
 [01:11:40] Art Bell:  
-Think. Yeah, I can imagine. I can imagine. I'm sure in some future funding hearing that book's going to come out, isn't it?
+Yeah, I can imagine. I can imagine. I'm sure in some future funding hearing that book's going to come out, isn't it?
 
 [01:11:49] Seth Shostak:  
 That that's a possibility. But you know, I mean, these arguments, to be honest, have been made in the past, and and that's the nature of science. You know, some people say yes, some people say no, but it's also the nature of science to say, look, you know, we can sit around here like like sitting around in the bars of Spain in 1491, arguing about whether there might be another continent between Europe and Japan. And that makes for an interesting discussion, and maybe you could sell a few books about it too.
