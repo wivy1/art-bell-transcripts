@@ -463,7 +463,7 @@ Internally to the ship and to anyone on the deck, the ship appeared essentially 
 [00:44:24] Art Bell:  
 Ozone. Well, Al, what I'm going to ask you when we come back in a moment, I'm going to take a quick break, is where that ship went. Stand by, right there. We'll be right back to you. Al Bielek is my guest. Wow, the Philadelphia Experiment brought back to life for you this morning. We'll find out more.
 
-[00:47:02] Ross Mitchell:  
+[00:47:02] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [00:47:05] Art Bell:  
@@ -710,7 +710,7 @@ How? Hold on.
 [01:22:54] Unknown Speaker 2:  
 This is the CBC Radio Network.
 
-[01:28:09] Ross Mitchell:  
+[01:28:09] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [01:28:14] Art Bell:  

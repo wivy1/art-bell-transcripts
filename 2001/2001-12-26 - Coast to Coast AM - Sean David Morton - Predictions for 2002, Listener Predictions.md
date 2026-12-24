@@ -834,7 +834,7 @@ Now hold on, hold on, hold on. We're at the bottom of the hour. Since you're in 
 [00:58:36] Art Bell:  
 Remind me to ask Sean. He said he won thousands of dollars already in town there using his method. We'll ask him about that.
 
-[00:58:49] Ross Mitchell:  
+[00:58:49] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:59:04] Art Bell:  
@@ -1110,7 +1110,7 @@ Well, watch Dick Cheney and watch the biggest thing is going to be Lynne Cheney.
 [01:18:36] Art Bell:  
 All right, hold it right there. We're at the top of the hour. Sean David Morton is here. I'm Art Bell from the High Desert, a little town called Pahrump. This is Coast to Coast AM.
 
-[01:18:59] Ross Mitchell:  
+[01:18:59] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell, from the Kingdom of Nye.
 
 [01:19:02] Art Bell:  
@@ -1302,7 +1302,7 @@ We've got a bunch of these predictions, but I just want to go off on them in a l
 [01:37:03] Art Bell:  
 All right, coming up. I'm Art Bell.
 
-[01:37:17] Ross Mitchell:  
+[01:37:17] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:37:21] Art Bell:  
@@ -1492,7 +1492,7 @@ Well, Arthur, there's a there is an alternative path here. I mean, there is a pa
 [01:56:49] Art Bell:  
 That is a very, very interesting concept. Hold on right there. We're at the top of the hour. In other words, if he really felt that everything he said was in concrete, then he wouldn't bother. I'm going to have to think about that a little bit. That's very interesting. In other words, one reason to be here and talk of these prophecies is perhaps to give some little spark to the side that might prevent it all. That gets me back to my original thing, which I'll ask about when we get back, and that is, if you predict something dire, and then you say, "But there's another way it could go." Well, I just I don't know. I'm Art Bell. This is Coast to Coast AM.
 
-[01:57:39] Ross Mitchell:  
+[01:57:39] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:57:42] Art Bell:  
@@ -1723,7 +1723,7 @@ Something seismic, but I don't, I can't tell. I don't know if it's seismic. I ca
 [02:19:16] Art Bell:  
 Yeah, when you know when the Twin Towers came down, that was a detectable, very detectable seismic event. So it could be either one. All right, Sean David Morton, hold on. We get right back to you and all of you on the phone. I'm Art Bell. This is Coast to Coast AM.
 
-[02:19:44] Ross Mitchell:  
+[02:19:44] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:19:49] Art Bell:  

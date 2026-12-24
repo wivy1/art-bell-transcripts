@@ -47,7 +47,7 @@ All right. Well, we'll dive into open line talk radio here in just a moment. Her
 
 And finally, if you're east of the Rocky Mountains, that's right. For a while this morning, we're going to hold our toll-free line open for anybody east of the Rocky Mountains. That number is 1-800-618-8255. Once again, if you're east of the Great Rocky Mountains, it's 1-800-618-8255. Back with a full night of talk radio next.
 
-[00:21:23] Ross Mitchell:  
+[00:21:23] Ross Mitchell (recording):  
 You're listening to the CBC Radio Network. We own the night, and now for the best in live two-way talk radio. Here's your host Art Bell.
 
 [00:21:32] Art Bell:  
@@ -483,7 +483,7 @@ Yes, yes. The other thing, you take like some hospital charges. If you turn in a
 [00:43:23] Art Bell:  
 All right, my friend, I'm going to have to hold it there. Listen on the air from Illinois, and that's one of the reasons we're getting this stupid socialized health care foisted off on us, it's because of a lot of people who are greedy out there, and to a large degree they have brought it on themselves. I've said that for a long time, and I still believe that now. We'll be back.
 
-[00:44:16] Ross Mitchell:  
+[00:44:16] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [00:44:44] Art Bell:  
@@ -687,7 +687,7 @@ Sure.
 [01:05:53] Art Bell:  
 All right, then stay put. This this is something you should pay close attention to, Representative Charles Duke from Colorado, he'll be back with you in a moment.
 
-[01:06:28] Ross Mitchell:  
+[01:06:28] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network,
 
 [01:06:50] Art Bell:  
@@ -1050,7 +1050,7 @@ I'm with you.
 [01:26:00] Art Bell:  
 You're listening to the CBC Radio Network.
 
-[01:26:24] Ross Mitchell:  
+[01:26:24] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [01:26:52] Art Bell:  
@@ -1308,7 +1308,7 @@ I do too, sir. And they also did another one in 1991, in which they said the Con
 [01:46:37] Art Bell:  
 All right, thank you, caller. We have to go, and Representative, we'll be back for a final half hour in just a moment. Okay. Stay right where you are, and it's Representative Duke from Colorado. It is an affirmation of the Tenth Amendment, kind of a declaration of some sort of independence from Colorado. We'll be back.
 
-[01:47:21] Ross Mitchell:  
+[01:47:21] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:47:29] Art Bell:  
@@ -1633,7 +1633,7 @@ Thank you,
 [02:08:08] Art Bell:  
 Representative Charles Duke from Colorado, where there's a kind of a quieter, not so quiet revolution going on. We'll be back.
 
-[02:08:40] Ross Mitchell:  
+[02:08:40] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [02:09:01] Art Bell:  
@@ -2069,7 +2069,7 @@ Sure, I'll hold.
 [02:27:15] Art Bell:  
 All right, holding you are then. Jupiter. We'll talk about it when we come back. You're listening to the CBC Radio Network.
 
-[02:27:43] Ross Mitchell:  
+[02:27:43] Ross Mitchell (recording):  
 From the Kingdom of Nye, This is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [02:27:51] Art Bell:  
@@ -2942,7 +2942,7 @@ But you're not going to tell me what to dwell on. You're not going to order me t
 
 We're going to pause here at the bottom of the hour, for for local stations, and we'll be back with more. Don't forget, we're reserving the toll-free line for Ohio.
 
-[03:06:44] Ross Mitchell:  
+[03:06:44] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Now, once again, here's Art.
 
 [03:06:58] Art Bell:  

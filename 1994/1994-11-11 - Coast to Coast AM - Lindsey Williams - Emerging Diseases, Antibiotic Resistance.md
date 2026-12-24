@@ -249,7 +249,7 @@ Worldwide.
 [00:20:55] Art Bell:  
 Huh. All right, Lindsey. Hold on. We're going to take a bottom of the hour break. You won't hear anything for a while. Don't let that bother you. Lindsey Williams is my guest. The subject: new diseases. You're listening to the CBC Radio Network.
 
-[00:21:31] Ross Mitchell:  
+[00:21:31] Ross Mitchell (recording):  
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.
 
 [00:21:35] Art Bell:  
@@ -480,7 +480,7 @@ All right.
 
 My guest is Lindsey Williams. He's here talking about new diseases and the possibility that one day we could all wake up dead. You remember that expression? Hope I don't wake up dead in the morning. Well, I hope I don't either, and I hope you don't. We'll find out how we can avoid it and talk more about it next.
 
-[00:42:53] Ross Mitchell:  
+[00:42:53] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [00:43:01] Art Bell:  
@@ -924,7 +924,7 @@ Well, that's good advice. We're going to again hold you over, Lindsey. Stay ther
 [01:23:21] Art Bell:  
 Lindsey Williams is my guest. He's talking about new diseases. We'll do another hour. This is CBC.
 
-[01:23:38] Ross Mitchell:  
+[01:23:38] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Now, once again, here's Art.
 
 [01:23:58] Art Bell:  
@@ -1236,7 +1236,7 @@ Oh, they definitely are faking it. There's no question about it, but that it's r
 
 So, our environment today has created a catastrophe, but of course there are many supplements that you can help to relieve that, and your local health food store can probably help you.
 
-[01:44:46] Ross Mitchell:  
+[01:44:46] Ross Mitchell (recording):  
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.
 
 [01:44:54] Art Bell:  
