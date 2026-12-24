@@ -2004,7 +2004,7 @@ Great, great. I'm a little nervous, so you'll have to bear with me a little bit.
 Best thing to do is take a deep breath and just relax.
 
 [02:44:55] Caller 28 (Jeff):  
-Yeah, we're not all used to being on the radio like you are. I have a ghost story that happened to me. It was back in June of 1985. A friend of mine that I grew up with had the same birthday, and I hadn't seen him for a few years. And we always tried to get together on our birthday because we had the exact same birthday. And at that time, he ended up in a little town. It was called Lake Elsinore, and I drove out there. We got together, and we went to. I asked him, you know, if there were any old abandoned houses or anything like that to visit, because that's what we did a lot of when we were growing up. And he told me there was this great one nearby, and we went by it. It was this gigantic structure, and it was left over from like the 1920s.
+Yeah, we're not all used to being on the radio like you are. I have a ghost story that happened to me. It was back in June of 1985. A friend of mine that I grew up with had the same birthday, and I hadn't seen him for a few years. And we always tried to get together on our birthday because we had the exact same birthday. And at that time, he ended up in a little town. It's called Lake Elsinore, and I drove out there. We got together, and we went to. I asked him, you know, if there were any old abandoned houses or anything like that to visit, because that's what we did a lot of when we were growing up. And he told me there was this great one nearby, and we went by it. It was this gigantic structure, and it was left over from like the 1920s.
 
 [02:45:54] Art Bell:  
 All kids love abandoned houses. I spent some time in a few.
