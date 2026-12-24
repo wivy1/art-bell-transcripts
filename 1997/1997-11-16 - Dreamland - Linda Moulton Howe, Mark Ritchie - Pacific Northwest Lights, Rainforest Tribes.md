@@ -176,7 +176,7 @@ It's a question mark.
 I had told Officer Johnson about the Tonasket reports, and he was puzzled. So was Marty Kellogg in Sandpoint, Idaho, around 9:15 p.m. Friday, about the same time that the Russian rocket fell apart. She was driving with her young son when they saw seven glowing white lights in the sky, not moving at all. Marty Kellogg.
 
 [00:09:11] Marty Kellogg (recording):  
-It wasn't something far away that was moving. It could have been an airplane. They were these huge lights in the sky, stationary, not moving.
+It wasn't something far away that was moving and could have been an airplane. They were these huge lights in the sky, stationary, not moving.
 
 [00:09:18] Linda Moulton Howe (recording):  
 Were they in a line or?

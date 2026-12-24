@@ -614,7 +614,7 @@ Well, all I can say is yes. I had some research funding from Bob, and found is t
 Yes,
 
 [01:32:24] Stanton Friedman:  
-And I can respect him for that. Remember, I worked in industry, not academia. I saw nothing sinister. He asked to be a fly on the wall, if you will, on some of my research trips as relating to Roswell. And he was, and he did not interfere. I did not feel pressure from him. I've been asked this question. Some television program asked me about these things too. So what I found is, at least when I was dealing with them, Bob had strong interests in paranormal, as you know. I was on that Dreamland show when he first funded it.
+And I can respect him for that. Remember, I worked in industry, not academia. I saw nothing sinister. He asked to be a fly on the wall, if you will, on some of my research trips as relating to Roswell. And he was, and he did not interfere. I did not feel pressure from him. I've been asked this question. Some television program asked me about these things too. So what I found is, at least when I was dealing with him, Bob had strong interests in paranormal, as you know. I was on that Dreamland show when he first funded it.
 
 [01:32:58] Art Bell:  
 Yes,
