@@ -1389,7 +1389,7 @@ Yeah, that's one type of proposal. But there's another one where we use element 
 Ah, there you go.
 
 [01:19:26] Fred Bell:  
-Yeah, element 115 is the propulsion. It see when a star, when a star collapses, you know, and and just as it it goes into a supernova, and we talked about the first one we warped the space and time, but the second we actually supernova. When we supernova, we now have a a a type of matter that you know the surface of the sun down to the size of a basketball before it blows up. That matter has a very high gravity to it because obviously it can almost warp space and time.
+Yeah, element 115 is the propulsion. It see when a star, when a star collapses, you know, and and just as it it goes into a supernova, and we talked about the first one we warped the space and time, but the second we actually supernova. When we supernova, we now have a type of matter that you know the surface of the sun down to the size of a basketball before it blows up. That matter has a very high gravity to it because obviously it can almost warp space and time.
 
 [01:19:54] Art Bell:  
 Sure.
