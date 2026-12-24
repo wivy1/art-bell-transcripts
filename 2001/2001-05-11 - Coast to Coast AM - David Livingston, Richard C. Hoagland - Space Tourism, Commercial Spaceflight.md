@@ -1229,7 +1229,7 @@ Well, I-I've actually just entered into a book deal with an agent in San Francis
 Nice title.
 
 [01:54:38] David Livingston:  
-But what we have to do is-is be credible, and so far the credibility has been lacking. It is a problem, and many of the ventures that are presented are bummers to say the least.
+But what we have to do is be credible, and so far the credibility has been lacking. It is a problem, and many of the ventures that are presented are bummers to say the least.
 
 [01:54:51] Richard C. Hoagland:  
 And this is one of the incredible abysmal failures slash hidden agendas of NASA. When I was listening to the show in the first hour, and David was going through the extraordinary hurdles that he faced in the academic community, where instead of treating him seriously, they burst into giggles when he mentioned space tourism and space entrepreneurship. Sure. Sure. That is, get this, folks. That's 20 years after human beings walked on the moon. We're not back in the Buck Rogers and Flash Gordon era. We're supposed to be. I mean, there are most of the people in our audience tonight are were actually born, Art, after human beings walked on the surface of another planet, and for there to be such isolation and insulation in the academic community that didn't even know it was possible to send tourists cost effectively into space, and that anybody wanting to come in the front door and do a dissertation on it was considered to be one step above Bozo the Clown, is an extraordinary indictment of NASA's failure to make space a part of human activity and everyday existence.
