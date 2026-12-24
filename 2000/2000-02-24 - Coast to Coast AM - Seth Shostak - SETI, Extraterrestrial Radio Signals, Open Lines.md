@@ -1253,7 +1253,7 @@ So you know, don't hold your breath on that one.
 Oh, I didn't know it was going to take that long to get there.
 
 [01:30:43] Seth Shostak:  
-Well, you see, part of the the deal here was not to get anybody upset.
+Well, you see, part of the deal here was not to get anybody upset.
 
 [01:30:49] Art Bell:  
 Well, that certainly definitely doesn't upset me.
@@ -1583,7 +1583,7 @@ But suppose they have an antenna just like the one that's right outside the wind
 Okay.
 
 [01:48:40] Seth Shostak:  
-We would be able to pick up that signal with this system that you're looking at here, if their transmitter power is ten thousand watts. And ten thousand watts is probably less power than most of the the stations that are carrying your program.
+We would be able to pick up that signal with this system that you're looking at here, if their transmitter power is ten thousand watts. And ten thousand watts is probably less power than most of the stations that are carrying your program.
 
 [01:48:51] Art Bell:  
 That's right. You're exactly right. So that's that's within reason.
@@ -1817,7 +1817,7 @@ Dot org as organization.
 Okay, Seth S E T H at SETI S E T I dot org. That's easy. Well, I'm sure you're going to get lots of mail with lots of comments. All right. Well, look, we were talking about the politics of reception. Let's finish that one up. I I just the Cold War is over, but we're worried about secrets leaking to China. China is building rockets. The what used to be the Soviet Union is looking more like the Soviet Union these days than less, that the leadership there is kind of hardcore right now. In other words, if there was a signal received, I just can't believe that we wouldn't be extremely concerned that there would not be military value in that signal. And so, before we would tell the Chinese, "Hey, guess what," or the Russians, "Hey, guess what," we would we'd take a you know little time out and we'd have a talk about it at some very high levels. Now, disabuse me of that notion.
 
 [02:06:19] Seth Shostak:  
-Well, okay, since since you challenge me to do that, there are two lines of of reasoning here. One is, first off, if if we pick up a signal here, and occasionally we do, of course, before we would claim that we had found ET, we would insist that it be verified at another radio observatory. Because after all, in the end, you know, something that might convince us could just be a bug in the software, or maybe even a prank. I mean,
+Well, okay, since since you challenge me to do that, there are two lines of reasoning here. One is, first off, if if we pick up a signal here, and occasionally we do, of course, before we would claim that we had found ET, we would insist that it be verified at another radio observatory. Because after all, in the end, you know, something that might convince us could just be a bug in the software, or maybe even a prank. I mean,
 
 [02:06:48] Art Bell:  
 Okay, fine. So then maybe England, maybe Australia, but not Beijing or Moscow.
@@ -1922,7 +1922,7 @@ Yep. Yep. We did.
 Oh man.
 
 [02:12:53] Seth Shostak:  
-Okay. So so people weren't going to the local burger places to to get something to eat. They were just
+Okay. So so people weren't going to the local burger places to get something to eat. They were just
 
 [02:12:58] Art Bell:  
 Yah.
@@ -2339,7 +2339,7 @@ Well, I would recommend first off, of course, they can go to our website and fin
 Yeah, please.
 
 [02:38:32] Seth Shostak:  
-First off, the the website is www.seti.org. Couldn't be simpler. If you type seti.org into your browser, you'll come to our website.
+First off, the website is www.seti.org. Couldn't be simpler. If you type seti.org into your browser, you'll come to our website.
 
 [02:38:43] Art Bell:  
 Got you.
