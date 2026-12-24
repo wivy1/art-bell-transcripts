@@ -480,7 +480,7 @@ That is one of the things I covered in there.
 Okay,
 
 [01:04:18] David Weatherly:  
-And in fact, if people are seeing the image of the cover of that probably on your website, they'll see that there is a shadow being on the cover of that, among some other very disturbing entities.
+And in fact, if people are seeing the image of the cover that's probably on your website, they'll see that there is a shadow being on the cover of that, among some other very disturbing entities.
 
 [01:04:31] Art Bell:  
 Really? Okay.
