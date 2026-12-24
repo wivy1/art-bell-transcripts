@@ -862,7 +862,7 @@ Very good question. Well, as I mentioned, the Mennonites are part of the larger 
 Why couldn't you argue that the automobile allows more interaction among individuals that otherwise geographically would be prevented from interacting?
 
 [01:24:42] Eric Brende:  
-Well, I think you could possibly argue that, but what first comes to mind is that you can only enlarge the radius of your mobility by diluting the quality of your interaction. You have a less intense but broader kind of interaction, and I think that's the intensity of the interaction with among neighbors, next door neighbors, that's so critical to the vitality of these communities.
+Well, I think that it can. I think you could possibly argue that, but what first comes to mind is that you can only enlarge the radius of your mobility by diluting the quality of your interaction. You have a less intense but broader kind of interaction, and I think that's the intensity of the interaction with among neighbors, next door neighbors, that's so critical to the vitality of these communities.
 
 [01:25:15] Art Bell:  
 Many groups who are radical religiously or otherwise have an attitude about women that generally is fairly prehistoric. From modern points of view, they think of women as walking one step behind, barefoot and pregnant. Is that in the Mennonite thinking?
