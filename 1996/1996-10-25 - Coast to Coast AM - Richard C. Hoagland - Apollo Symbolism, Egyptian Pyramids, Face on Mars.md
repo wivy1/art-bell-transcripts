@@ -596,7 +596,7 @@ As they probably have a perfect right to be because, as new you know colonies th
 Sure.
 
 [00:43:29] Richard C. Hoagland:  
-Which means it's very difficult to get good knowledge as to what is still down there, and it's even more difficult to get good knowledge as to what was snuck out by the French or the Germans or the British, and is wound up, you know, in Berlin or in Paris or in the Louvre or in in London in the British Museum. We know a lot of stuff left Egypt, and you know, tracking back who got what when, and what it said and what it decoded to is impossible. All you have to do in this game, and we're going to play this kind of intellectual game tonight, is lay out a possible trail, a logical trail for how people could know things that the general population does not know, particularly if they're in the business of wanting to know stuff.
+Which means it's very difficult to get good knowledge as to what is still down there, and it's even more difficult to get good knowledge as to what was snuck out by the French or the Germans or the British, and is wound up, you know, in Berlin or in Paris or in the Louvre or in London in the British Museum. We know a lot of stuff left Egypt, and you know, tracking back who got what when, and what it said and what it decoded to is impossible. All you have to do in this game, and we're going to play this kind of intellectual game tonight, is lay out a possible trail, a logical trail for how people could know things that the general population does not know, particularly if they're in the business of wanting to know stuff.
 
 [00:44:14] Art Bell:  
 All right, there are, I just I want to ask this: if there are nine chambers, let us as a working assumption, nine chambers. How many do we know for certain that we have been in? How many of that nine?
@@ -614,7 +614,7 @@ We don't know. It's all rumor. We're going to find out in the next couple of mon
 You could be thrown in a pit, and
 
 [00:44:59] Richard C. Hoagland:  
-Well, I could never be let in, and I obviously would like to be there. But in in this case, since we already now know what's going to happen, that's what science can do. It can predict what's going to happen without you ever being there. We have other people who are frankly much better at being there than I am, i.e. Egyptians who we're talking to, and they're going to report to us and perhaps even get it on on on film, on tape, what actually happens. So whether we're there or not is somewhat irrelevant. We will have a presence there when these events go down, even if politically suddenly we're persona non grata. So it's more important, I think, to tell your audience and you tonight what it is we think we've got and the connection with NASA. This is a critical thing, the exquisite connection with NASA that should not exist if this was all, it's been cracked up to be.
+Well, I could never be let in, and I obviously would like to be there. But in this case, since we already now know what's going to happen, that's what science can do. It can predict what's going to happen without you ever being there. We have other people who are frankly much better at being there than I am, i.e. Egyptians who we're talking to, and they're going to report to us and perhaps even get it on on on film, on tape, what actually happens. So whether we're there or not is somewhat irrelevant. We will have a presence there when these events go down, even if politically suddenly we're persona non grata. So it's more important, I think, to tell your audience and you tonight what it is we think we've got and the connection with NASA. This is a critical thing, the exquisite connection with NASA that should not exist if this was all, it's been cracked up to be.
 
 [00:45:46] Art Bell:  
 So you're going to blow our invitation, huh?
@@ -788,7 +788,7 @@ Richard, see if this strikes home for you. Let me stop you and read you somethin
 I guess I can go home. Sean gets it.
 
 [00:58:36] Art Bell:  
-Sean gets the the prize, huh?
+Sean gets the prize, huh?
 
 [00:58:39] Richard C. Hoagland:  
 Yep. Yeah. If we're rewarding prizes tonight, Sean goes to the head of the class. It is thunder striking. It is dumbfounding, and that's where my next sentence was going to lead. Because what we discovered, and I'm going to describe how we discovered it, and no, Sean, it is not a hoax. It is absolutely for real, and I will lay out in exquisite detail how I know. The official insignia of the NASA Apollo program, John Kennedy's program to land men on the moon before this decade is out, in that ringing declaration, is none other than the central constellation epitome of Osiris, i.e. the constellation of Orion, which is the constellation to which the Giza plateau is laid out.
