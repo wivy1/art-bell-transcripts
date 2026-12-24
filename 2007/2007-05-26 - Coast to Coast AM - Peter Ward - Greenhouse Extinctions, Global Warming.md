@@ -1697,10 +1697,10 @@ I don't know.
 That's fair comment. That's fair comment. People don't buy happy books. Professor?
 
 [02:28:29] Peter Ward:  
-They don't even buy my unhappy books. San Bernardino Strait, seven and a half miles deep. That's news to me. That's pretty deep. It
+They don't even buy my unhappy books. San Bernardino Strait, seven and a half miles deep. That's news to me. That's pretty deep.
 
 [02:28:39] Art Bell:  
-Sure is.
+It sure is.
 
 [02:28:40] Peter Ward:  
 Yep.

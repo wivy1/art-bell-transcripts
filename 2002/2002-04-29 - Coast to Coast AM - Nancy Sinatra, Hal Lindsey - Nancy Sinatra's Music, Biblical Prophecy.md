@@ -260,7 +260,7 @@ Something.
 Well, actually, in my case, it was my friend who actually I didn't know him at the time. He sent me a fax. He was at Rhino Records, and he said, "I think you should get back to work because there are a lot of us who really enjoy what you do."
 
 [00:18:28] Art Bell:  
-And how long did you and how long did you sit around and think about that before you called?
+And how long did you sit around and think about that before you called?
 
 [00:18:32] Nancy Sinatra:  
 I sat around a little bit about it because it was a little bit crazy. He said he'd have everybody there at Rhino wearing white go-go boots. You know, he scared me, so I didn't know what to think, but he's a good friend of mine now. This is eight years later. His name is Hal Lifson, and Hal actually helped bring this California album about. Plus, he got all of my old albums released on CD, which had never happened before. But I have enough material, or you wouldn't believe it. I have enough songs for another eight or ten CDs that people don't even know about these songs. They're you know.
