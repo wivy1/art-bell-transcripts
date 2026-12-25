@@ -1275,7 +1275,7 @@ Well, it takes out. I've got the ad here, and I know it's correct. It takes out 
 Huh? Interesting. I just I'm really researching this a lot because I do a lot of wilderness hiking and such, and I've been looking around at some of the different ones, and you know some of them purport to get down into the tenths of microns and and filter these same things as well as bacteria and microbes.
 
 [02:18:10] Art Bell:  
-Yeah, but when yes, but consider if you go to a tenth of a micron, then you begin taking out some things you don't want to take out. In addition, you're talking about a difference living in a one percentile range of the difference. In other words, taking out ninety nine percent for what is this thing sold for? $119 on sale right now, and then you're talking about just a very small part of one percentage difference. So taking out ninety nine percent in terms of protective value to you.
+Yeah, but when yes, but consider if you go to a tenth of a micron, then you begin taking out some things you don't want to take out. In addition, you're talking about a difference living in a one percentile range of the difference. In other words, taking out 99% for what is this thing sold for? $119 on sale right now, and then you're talking about just a very small part of one percentage difference. So taking out 99% in terms of protective value to you.
 
 [02:18:45] Caller 17 (Jerry):  
 Yeah,
