@@ -47,141 +47,141 @@ Very good.
 [00:05:32] Linda Moulton Howe:  
 And in another recent Puerto Rico attack, six sheep were found dead, and the owner said that rigor mortis never set in. According to him, the animals never stiffened up after death, which is unusual, but has been noted in some of the classic animal mutilations that I've researched in other parts of the world. And similarly, another dead animal that did not seem to stiffen at all was a pregnant heifer discovered at the Tim Howard Ranch near Klamath Falls, Oregon, on December 21st. Mr. Howard has been ranching there for about 15 years, and he has never seen a mutilated animal before. This is Mr. Howard.
 
-[00:06:12] Tim Howard:  
+[00:06:12] Tim Howard (recording):  
 She was laying on her right side. Her tongue was cut off right at the gum line. Her right, left eye was missing. Her left ear was gone. Kind of cut around in a little bit of an oval shape, and just took out like all to the bone. And then we noticed that the tits were cut off, and the back just below the tail was cut out in an oval shape, getting rid of the rectum and the female parts
 
-[00:06:45] Linda Moulton Howe:  
+[00:06:45] Linda Moulton Howe (recording):  
 Any fluid oozing from any of these cuts?
 
-[00:06:51] Tim Howard:  
+[00:06:51] Tim Howard (recording):  
 No, none. And there wasn't really. There was a little pool of blood inside the back of the cow, but not not enough to really. I mean, it could have just been from a slice or something, you know. But there was no hardly any blood at all.
 
-[00:07:05] Linda Moulton Howe:  
+[00:07:05] Linda Moulton Howe (recording):  
 All right. And was that animal? Did it have any temperature left in its skin?
 
-[00:07:10] Tim Howard:  
+[00:07:10] Tim Howard (recording):  
 Right. It was still fairly warm, and we were kind of trying to determine when it died, you know. So we checked around there, and rigor mortis or nothing hadn't set in. The the animal was still a little warm, and joints all moved and everything. The cow was bloated up, though, and stunk.
 
-[00:07:30] Linda Moulton Howe:  
+[00:07:30] Linda Moulton Howe (recording):  
 Now, as a rancher who has been around and raised cattle for a dozen or more years, what was your first reaction to the cuts themselves?
 
-[00:07:47] Tim Howard:  
+[00:07:47] Tim Howard (recording):  
 Well, they weren't. It wasn't ripped and torn. It was a fine cut, and it was you know usually when an animal gets a hold of it, they tear the hell out of things. And it was it was nice, smooth cuts, and no blood. There's usually blood everywhere when a predator gets done.
 
-[00:08:02] Linda Moulton Howe:  
+[00:08:02] Linda Moulton Howe (recording):  
 Right. Now, what was the ground like around the animal? Was it moist or dry or a little moist?
 
-[00:08:10] Tim Howard:  
+[00:08:10] Tim Howard (recording):  
 We drove in there. It's fairly cold here right now. I think yesterday at like the top was like 42 or something. And but there was still a little frost on the ground when we went in. Matter of fact, it was starting to cool off for the evening. And you could see our tire tracks when you went in, but you couldn't see nothing else around there. No other type of tracks.
 
-[00:08:32] Linda Moulton Howe:  
+[00:08:32] Linda Moulton Howe (recording):  
 What about even the cows' own tracks? Was there anything visible around it?
 
-[00:08:37] Tim Howard:  
+[00:08:37] Tim Howard (recording):  
 There was no no track of any sort there.
 
-[00:08:40] Linda Moulton Howe:  
+[00:08:40] Linda Moulton Howe (recording):  
 What did the Oregon State Police say?
 
-[00:08:43] Tim Howard:  
+[00:08:43] Tim Howard (recording):  
 Well, the first guy said he'd never seen anything like it. He you know was definitely something different than a than he'd ever seen. And then I'll tell you something else that was odd. And maybe I don't know one. Something like this happens, you start thinking maybe more than you should, but the cow was laying on her tail, and that that just doesn't happen.
 
-[00:09:06] Linda Moulton Howe:  
+[00:09:06] Linda Moulton Howe (recording):  
 The cow was lying on its tail.
 
-[00:09:08] Tim Howard:  
+[00:09:08] Tim Howard (recording):  
 Yeah, the tail was curled up underneath it, and it was lying on it. And that's you know you just a tail's kind of a balancing device for them things. And I don't know. It just seemed odd that it was. I've seen a lot of dead cows, and I've never seen them laying on their tail.
 
-[00:09:25] Linda Moulton Howe:  
+[00:09:25] Linda Moulton Howe (recording):  
 Almost as if the cow was set down in the air onto the ground at the rear and on the tail, and then the rest of the body laid down.
 
-[00:09:34] Tim Howard:  
+[00:09:34] Tim Howard (recording):  
 I could go for something like that. I could believe that. And I another thing is there's no sign of any struggle around the cow. I mean, you know, cows don't die easy, even if they're sick. they froth and kick around, and but there's no sign of nothing with this one. It's just laying there with its head downhill, and that's not very, you know, to me that's not very likely either.
 
-[00:09:56] Linda Moulton Howe:  
+[00:09:56] Linda Moulton Howe (recording):  
 Right.
 
 Now, what about where the teats were removed from the udder bag?
 
-[00:10:01] Tim Howard:  
+[00:10:01] Tim Howard (recording):  
 They were just looks like they were pinched off or cut off or something like that, and all four of them had a kind of a little black ring around them.
 
-[00:10:12] Linda Moulton Howe:  
+[00:10:12] Linda Moulton Howe (recording):  
 Again, almost as if exposed to some kind of heat.
 
-[00:10:15] Tim Howard:  
+[00:10:15] Tim Howard (recording):  
 Yeah, I would say so, and it's like with the tongue yesterday. It was kind of, it was at the base of the teeth where it had been cut off, just like if you'd followed its mouth around and cut it off.
 
-[00:10:28] Linda Moulton Howe:  
+[00:10:28] Linda Moulton Howe (recording):  
 Huh. And it was dark you find that the fact that the coyotes have not attacked this carcass is unusual?
 
-[00:10:37] Tim Howard:  
+[00:10:37] Tim Howard (recording):  
 Yeah, I'd say there's something wrong with the carcass if the coyotes won't eat it.
 
 [00:10:40] Linda Moulton Howe:  
 I asked Mr. Howard if he and his family had noticed any unusual lights or helicopter activity over his ranch, and he said that they weren't aware of any, but would start looking more at the sky. And two days after that interview, he called again, amazed at what he and his wife did see shortly after we first talked.
 
-[00:11:01] Tim Howard:  
+[00:11:01] Tim Howard (recording):  
 Last night we got ready to go to bed. It was probably I don't know, quarter to eleven or so, and she the dog was barking outside or something. There, she looked outside, and for some reason, she looked. looked up north here, and there was two or three just kind of flashing red lights. Or I wouldn't say they were red, but they were kind of an amber color. And then one of them was blink, and then the other one was blink. Well, we watched there a while and couldn't figure out what the hell would even be up there. It was, you know, it's quite a ways out. And then a little bit off to the left, there was there was another one that was just a clear kind of a flashing light. You know, it's pretty in this open sky. I mean, it couldn't get no more open than that. And then way off to the right, there was another kind of a. It was kind of a clear looking light that was kind of blinking.
 
-[00:11:52] Linda Moulton Howe:  
+[00:11:52] Linda Moulton Howe (recording):  
 So there were at least four.
 
-[00:11:53] Tim Howard:  
+[00:11:53] Tim Howard (recording):  
 Yeah, at least maybe five.
 
-[00:11:55] Linda Moulton Howe:  
+[00:11:55] Linda Moulton Howe (recording):  
 And this is a part of the sky that at this time of year you've know it, and have you ever seen lights like this there?
 
-[00:12:04] Tim Howard:  
+[00:12:04] Tim Howard (recording):  
 Never seen lights up in there anytime.
 
-[00:12:07] Linda Moulton Howe:  
+[00:12:07] Linda Moulton Howe (recording):  
 And how long did you watch them blink?
 
-[00:12:10] Tim Howard:  
+[00:12:10] Tim Howard (recording):  
 Probably ten minutes.
 
-[00:12:11] Linda Moulton Howe:  
+[00:12:11] Linda Moulton Howe (recording):  
 Then what happened?
 
-[00:12:13] Tim Howard:  
+[00:12:13] Tim Howard (recording):  
 They just stayed blinking there. We just watched and watched and watched. It all stayed the same. It did look like it was there was either another one in that pack that was two was in, or one of them was moving up and down, you know. And but I mean, it was probably it had to be probably forty fifty miles away, probably.
 
-[00:12:35] Linda Moulton Howe:  
+[00:12:35] Linda Moulton Howe (recording):  
 So you went to bed while they were still out there blinking.
 
-[00:12:38] Tim Howard:  
+[00:12:38] Tim Howard (recording):  
 Yeah.
 
-[00:12:40] Linda Moulton Howe:  
+[00:12:40] Linda Moulton Howe (recording):  
 And is this in anywhere the general direction of where you had the heifer mutilated?
 
-[00:12:46] Tim Howard:  
+[00:12:46] Tim Howard (recording):  
 No, it was no.
 
-[00:12:46] Linda Moulton Howe:  
+[00:12:46] Linda Moulton Howe (recording):  
 Uh huh.
 
-[00:12:46] Tim Howard:  
+[00:12:46] Tim Howard (recording):  
 It, well, just they were in a distance. The lights were in quite a distance.
 
-[00:12:50] Linda Moulton Howe:  
+[00:12:50] Linda Moulton Howe (recording):  
 Mm hmm. And. And the heifer was how far from your house?
 
-[00:12:56] Tim Howard:  
+[00:12:56] Tim Howard (recording):  
 Oh, probably a mile here.
 
-[00:12:57] Linda Moulton Howe:  
+[00:12:57] Linda Moulton Howe (recording):  
 Okay, but where the lights were, as far as you're concerned, was so much further. That.
 
-[00:13:03] Tim Howard:  
+[00:13:03] Tim Howard (recording):  
 Oh yeah.
 
-[00:13:03] Linda Moulton Howe:  
+[00:13:03] Linda Moulton Howe (recording):  
 But what would be over there, forty or fifty miles?
 
-[00:13:07] Tim Howard:  
+[00:13:07] Tim Howard (recording):  
 Abandoned farmland, and yeah, that's all this country is out here.
 
 [00:13:11] Linda Moulton Howe:  

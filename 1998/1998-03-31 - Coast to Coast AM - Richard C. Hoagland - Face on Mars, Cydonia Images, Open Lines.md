@@ -1790,10 +1790,10 @@ I know.
 Remember me asking the question of our friend back in New York. Was there a disproportionate cancer rate in terms of the right twelve or twenty so men that went to and from the moon?
 
 [02:51:29] Art Bell:  
-Sherry Adamack. Reason?
+Shari Adamiak. Reason?
 
 [02:51:30] Richard C. Hoagland:  
-They're in the UFO field. There is Steven Greer. There's Sherry Adamack. There's Steven Schiff. There is Bob Guccione's wife.
+They're in the UFO field. There is Steven Greer. There's Shari Adamiak. There's Steven Schiff. There is Bob Guccione's wife.
 
 [02:51:39] Art Bell:  
 That's right.

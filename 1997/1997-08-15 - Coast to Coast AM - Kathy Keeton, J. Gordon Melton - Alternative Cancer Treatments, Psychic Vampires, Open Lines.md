@@ -1174,133 +1174,139 @@ Yes, I was trying to get your pictures in on my printer, but they're not very cl
 [00:58:20] Art Bell:  
 And he hung up. I think his beautiful night may be, in part, artificially induced. And somehow, I think, sir, if you will simply get some rest and look at the pictures earlier tomorrow morning, after you've had a good rest, they will clear right up for you. West of—make that the wild card line. You're on the air. Hello.
 
-[00:58:49] Caller 13:  
+[00:58:49] Caller 13 (Martin):  
 Art.
 
 [00:58:50] Art Bell:  
 Yes, turn your radio off, please.
 
-[00:58:52] Caller 13:  
+[00:58:52] Caller 13 (Martin):  
 I'm sorry, sir. Yes, sir. I'm, uh, uh, Martin calling from Chattanooga.
 
 [00:58:56] Art Bell:  
 Yes, sir.
 
-[00:58:57] Caller 13:  
+[00:58:57] Caller 13 (Martin):  
 Yes, sir. I've been a fan of yours for quite some time.
 
 [00:58:59] Art Bell:  
 Thank you.
 
-[00:59:00] Caller 13:  
+[00:59:00] Caller 13 (Martin):  
 And, Art, you had a on your web page June the fourth. There was a UFO saw in Ringgold, Georgia.
 
 [00:59:09] Art Bell:  
 Ah, Ringgold, Georgia. Yes.
 
-[00:59:10] Caller 13:  
+[00:59:10] Caller 13 (Martin):  
 Yes, sir. And see, I'm from Chattanooga, which is just a few miles away.
 
 [00:59:14] Art Bell:  
 Right.
 
-[00:59:14] Caller 13:  
+[00:59:14] Caller 13 (Martin):  
 And I work for a police department, actually.
 
 [00:59:18] Art Bell:  
 Huh.
 
-[00:59:18] Caller 13:  
+[00:59:18] Caller 13 (Martin):  
 And I don't know if that's good or bad, but a friend of mine, we had saw a an object.
 
 [00:59:27] Art Bell:  
 It's bad. We don't talk to cops here.
 
-[00:59:29] Caller 13:  
+[00:59:29] Caller 13 (Martin):  
 I'm sorry.
 
 [00:59:31] Art Bell:  
 I'm kidding. I didn't even know you would ask that. Why do you ask that? I'm curious.
 
-[00:59:35] Caller 13:  
+[00:59:35] Caller 13 (Martin):  
 Well, you know, I don't. Yeah, it's just it's just a joke.
 
 [00:59:37] Art Bell:  
 Oh.
 
-[00:59:38] Caller 13:  
+[00:59:38] Caller 13 (Martin):  
 It’s just a joke, but—
 
 [00:59:41] Art Bell:  
 Do you like it when you give out tickets?
 
-[00:59:43] Caller 13:  
+[00:59:43] Caller 13 (Martin):  
 Tickets to what? No, I don't actually. But the only tickets I give out to is see, I work for the University of Chattanooga, actually.
 
 [00:59:51] Art Bell:  
 I see.
 
-[00:59:52] Caller 13:  
+[00:59:52] Caller 13 (Martin):  
 Yeah, and
 
 [00:59:52] Art Bell:  
 oh, okay.
 
-[00:59:53] Caller 13:  
+[00:59:53] Caller 13 (Martin):  
 Yeah, well, you know, it's not much of a police force, but you know, we try. You know, it's almost like a yeah.
 
 [00:59:58] Art Bell:  
 I was just wondering, when a policeman gives out a ticket, whether he actually has a suppressed inner satisfaction, you know, or whether he's just sort of doing his job.
 
-[01:00:09] Caller 13:  
+[01:00:09] Caller 13 (Martin):  
 Well, you know, it's ah, I don't know how to answer that actually.
 
 [01:00:13] Art Bell:  
 That's fine. You called for something entirely different. What was that?
 
-[01:00:17] Caller 13:  
-I tell you, I talked to my therapist yesterday, tomorrow, and I will tell you. Well, we you know we had seen this object, and it was it was it was a white ball, and it was incredibly close to the atmosphere. It was it was. You now,
+[01:00:17] Caller 13 (Martin):  
+I tell you, I talked to my therapist yesterday, tomorrow, and I will tell you. Well, we you know we had seen this object, and it was it was it was a white ball, and it was incredibly close to the atmosphere. It was it was.
 
 [01:00:34] Art Bell:  
-are you referring to the Ringgold object?
+You-now, are you referring to the Ringgold object?
 
-[01:00:36] Caller 13:  
+[01:00:36] Caller 13 (Martin):  
 Well, see, oh, I'm sorry, sir. It it happened during the same day. That's what you know. That's what
 
 [01:00:42] Art Bell:  
 Different object, same day, or same object, same day?
 
-[01:00:46] Caller 13:  
+[01:00:46] Caller 13 (Martin):  
 See, you know the object that you have on your web page.
 
 [01:00:50] Art Bell:  
 Yes.
 
-[01:00:50] Caller 13:  
+[01:00:50] Caller 13 (Martin):  
 See, you know everybody talked about it, especially a friend of mine.
 
 [01:00:52] Art Bell:  
 It's very clear.
 
-[01:00:54] Caller 13:  
+[01:00:54] Caller 13 (Martin):  
 Yes, sir. And it you know it's a clear. I mean, you know, on your web page, I mean, anybody can see it. Who you know, I don't know if it's still up there or not. I haven't looked your web page in a couple of days.
 
 [01:01:03] Art Bell:  
 It's there.
 
-[01:01:04] Caller 13:  
+[01:01:04] Caller 13 (Martin):  
 Okay. It’s a very crisp object. I mean, anyone can see it, and it reminds me of the object that was seen actually in Gulf Breeze, Florida.
 
 [01:01:16] Art Bell:  
-Yeah, so that is yes, I do. That is not what you saw.
+Yeah, so-
 
-[01:01:21] Caller 13:  
+[01:01:16] Caller 13 (Martin):  
+You know what I'm talking about?
+
+[01:01:17] Art Bell:  
+That is-yes, I do. That is not what you saw.
+
+[01:01:21] Caller 13 (Martin):  
 That is, but that's not you. But it's some it's not the same object, though.
 
 [01:01:25] Art Bell:  
 I'm asking, sir, you're the one who saw it. Is it the same object in the picture on the page?
 
-[01:01:31] Caller 13:  
+[01:01:31] Caller 13 (Martin):  
 Well, I mean, I'm sorry, sir. Yeah, it's it's the it's it's it's similar the same object that that a that a man had caught on in Gulf Breeze.
 
 [01:01:39] Art Bell:  

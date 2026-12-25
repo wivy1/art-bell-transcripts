@@ -2637,16 +2637,13 @@ Hi, Ari. How you doing?
 I'm doing fine.
 
 [02:33:04] Caller 42:  
-When we face God on Judgment Day, we will be judged on our sins, not our Skin color. And I believe that whites will be judged.
+When we face God on Judgment Day, we will be judged on our sins, not our skin color. And I believe that whites will be judged-
 
-[02:33:13] Caller 42:  
-Yeah,
-
-[02:33:14] Art Bell:  
-But a lot of our
+[02:33:13] Art Bell:  
+Yeah, but a lot of our-
 
 [02:33:15] Caller 42:  
-More Severely by God.
+More severely by God.
 
 [02:33:16] Art Bell:  
 All right. Well, I don't. I don't see that's judgment based on skin color, lady. Whites will be judged more harshly. Huh? One sentence out of her mouth, nobody's going to be judged on skin color, and then the next sentence is whites are going to be judged more harshly. This lady is out of the left hand world somewhere. First time, do the wild thing. It's 702-727-1295. Don't give me your. You're not allowed to use last names on the air. That's number one.

@@ -955,10 +955,10 @@ I've seen-
 Right. That answers it. When you teach a class, you're teaching human beings on an alien craft, correct?
 
 [01:04:42] Michelle LaVigne:  
-Usually,
+Usually, yes.
 
 [01:04:43] Art Bell:  
-Yes. Yes. And I take it that you are teaching them the basics of what's in your book.
+Yes. And I take it that you are teaching them the basics of what's in your book.
 
 [01:04:50] Michelle LaVigne:  
 In some cases, yes. The idea is behind coping with their abduction experiences, between getting control of their fear, getting control of their anger, how to maintain the the sense of control, how to relieve the stress and things like that. Yeah, I do teach that. Another thing that I seem to teach a lot about.

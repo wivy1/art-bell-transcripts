@@ -925,10 +925,7 @@ Yes, sir. But at the time they made the decision, that it didn't make the cut, t
 Well, I'm sort of saying I don't think that premise is right. That the the reviews were probably in months ago the decision had been made, but simply not announced.
 
 [01:24:04] Art Bell:  
-Oh, I
-
-[01:24:05] Art Bell:  
-See. Well, then, are you saying that NASA is such a big bureaucracy, incapable of changing in the face of new information, that they couldn't change their mind?
+Oh, I see. Well, then, are you saying that NASA is such a big bureaucracy, incapable of changing in the face of new information, that they couldn't change their mind?
 
 [01:24:18] Tom Van Flandern:  
 They had probably by this point already communicated to the winning teams who had won, and it was probably too late in the game to go back and redo it.
@@ -937,10 +934,7 @@ They had probably by this point already communicated to the winning teams who ha
 So then we're continuing at the at the the risk of disappointing a couple of guys who thought they had won. I mean, I'm speculating. And
 
 [01:24:40] Richard C. Hoagland:  
-I think
-
-[01:24:42] Richard C. Hoagland:  
-You're being very charitable, Tom. You're really bending over backwards to paint the most charitable view of this. Let me tell you the the facts.
+I think you're being very charitable, Tom. You're really bending over backwards to paint the most charitable view of this. Let me tell you the the facts.
 
 [01:24:50] Art Bell:  
 I'm a lot more interested in the science than I am in who gets disappointed about their project.
@@ -1840,10 +1834,7 @@ What what might make a difference is if Dan Goldin thought there was a really in
 Yes, yes.
 
 [02:26:40] Richard C. Hoagland:  
-Then
-
-[02:26:41] Richard C. Hoagland:  
-Politically, he would put more heat on Malin to make the real good effort.
+Then politically, he would put more heat on Malin to make the real good effort.
 
 [02:26:45] Art Bell:  
 Thank you. Make

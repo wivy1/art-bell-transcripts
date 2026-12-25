@@ -671,7 +671,7 @@ That's about it.
 All right. Thank you very much for the call. Well, first these smokes, they'll rip them from your hands. Then will come coffee. Surely, coffee is by definition a drug. Coffee. I I don't think coffee is food. Is it? Now I'm going by the David Kessler's definition of what a drug is. Coffee would certainly qualify, wouldn't it? It would be outside the food category, and it definitely produces changes to your body. East of the Rockies, you're on the air.
 
 [00:54:08] Caller 11 (Digger):  
-Good morning, our digger in Racine, Wisconsin.
+Good morning, Art. Digger in Racine, Wisconsin.
 
 [00:54:11] Art Bell:  
 Yes, sir.

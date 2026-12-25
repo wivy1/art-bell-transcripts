@@ -3137,7 +3137,7 @@ Hello, Art Bell.
 Hi.
 
 [03:29:34] Caller 9:  
-Actually, listening to this is kind of making me angry because you know you have had people on like Stephen Greer, Steve Bassett, Peter Gersten, so many of your guests, including Whitley Strieber, that have said, "Give us some concrete evidence." My word, you got it, gentlemen. Are are you working with any of these guys? Are these guys working with you? Are you sharing this information? If you're ever going to have anything to break this open, don't you have it now?
+Actually, listening to this is kind of making me angry because you know you have had people on like Steven Greer, Steve Bassett, Peter Gersten, so many of your guests, including Whitley Strieber, that have said, "Give us some concrete evidence." My word, you got it, gentlemen. Are are you working with any of these guys? Are these guys working with you? Are you sharing this information? If you're ever going to have anything to break this open, don't you have it now?
 
 [03:30:08] Jonathan Reed:  
 That's right. Well, we're trying to share it with the world, and unfortunately, and again, we have a problem. The problem is some organizations are not as legitimate as what they want us all to believe. Now, I won't mention any names or throw any mud.

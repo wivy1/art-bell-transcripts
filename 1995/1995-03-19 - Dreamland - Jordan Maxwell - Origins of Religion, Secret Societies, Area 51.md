@@ -90,7 +90,7 @@ Well, we were so excited, the two people with myself, and so we drove out onto t
 
 So we did, and we drove about three miles into the dirt road, and that night in particular was very overcast. It was rather windy, overcast. The clouds were moving very quickly, but- and so we were driving, as I said, about three miles into the interior of the desert, and all of a sudden I got spooked. I really, legitimately became afraid that we were somewhere we were not supposed to be. It just occurred to me, and I said, "Look, I'm going to turn around and go back because we're not supposed to be here."
 
-[00:10:02] Unknown Speaker 1:  
+[00:10:02] Art Bell:  
 Yeah.
 
 [00:10:03] Jordan Maxwell:  
@@ -522,7 +522,7 @@ I'm trying to stay middle of the road and just make the point that there are som
 
 Well, I'm talking about orders of people and fraternal orders. Why do you think it has them on the back of the $1 bill, the Novus Ordo Seclorum, or the New Order of the World?
 
-[00:48:27] Unknown Speaker 2:  
+[00:48:27] Caller 2:  
 Why?
 
 [00:48:28] Jordan Maxwell:  
@@ -859,7 +859,7 @@ Well, that's exactly right because they do have the mystery plays and skits that
 
 And if you'll remember that the ancient druids had a priesthood, the druid priest, and one of the symbols of their magic was the magic wand, like Merlin the magician.
 
-[01:13:16] Unknown Speaker 3:  
+[01:13:16] Art Bell:  
 Yes.
 
 [01:13:17] Jordan Maxwell:  

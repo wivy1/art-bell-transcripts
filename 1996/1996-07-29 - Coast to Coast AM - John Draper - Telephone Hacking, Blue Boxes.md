@@ -4270,7 +4270,7 @@ Different standard connection jacks and protocols and this and that. I know. I k
 I think that they're doing it on purpose. It's you know, so you got to keep buying all this different peripheral crap that they sell. Yeah, I'm convinced of it. Wildcard line, you're on the air with Captain Crunch. Hello.
 
 [02:49:50] Caller 32 (Jerry):  
-Hey. Good morning. My name is Jerry, and I'm in Colorado here, and I had a couple of weird questions. There was a point in time when there used to be a bunch of rumors going around that you could transmit like codes and viruses and stuff to other people by talking on the phone. Now I'm I follow rumors a bunch of. Oh, I know it's not true. Right. but my curiosity is, what? How do rumors like that get national?
+Hey. Good morning. My name is Jerry, and I'm in Colorado here, and I had a couple of weird questions. There was a point in time when there used to be a bunch of rumors going around that you could transmit like colds and viruses and stuff to other people by talking on the phone. Now I'm I follow rumors a bunch of. Oh, I know it's not true. Right. but my curiosity is, what? How do rumors like that get national?
 
 [02:50:24] Art Bell:  
 Well, because people are crazy. I mean, it's like you hear somebody sneeze on the phone. Even me, when I hear somebody sneeze, I go, you know, came back a little bit, even though it's on the phone. That's I mean, it's just dumb stuff, sir. There's nothing to it. Obviously, anybody who can catch a cold over a phone is is a psycho case. Western Rockies, you're on the air with Captain Crunch.

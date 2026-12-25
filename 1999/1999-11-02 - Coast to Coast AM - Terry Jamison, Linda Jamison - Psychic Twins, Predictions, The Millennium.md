@@ -632,10 +632,7 @@ Worked with this art, we realized that we could predict accurately for friends a
 Well, that was going to be my next question. You used the word channeling, which I've always been a little suspicious of, channeling.
 
 [00:54:43] Art Bell:  
-But
-
-[00:54:45] Art Bell:  
-It's just-it's another way of saying. In other words, I was about to ask you, where does the information coming is? Where is it coming from? You said the akashic records. What do you mean? Explain that to everybody.
+But it's just-it's another way of saying. In other words, I was about to ask you, where does the information coming is? Where is it coming from? You said the akashic records. What do you mean? Explain that to everybody.
 
 [00:54:59] Unknown Speaker 7:  
 Well, our actions and thoughts don't simply dissipate or disappear in any given lifetime. Right. They're recorded in the ethers of the universe, in what are called the akashic or etheric records. It's a band, an etheric band that surrounds the planet, and even one surrounds the galaxy, and it's a part of the spiritual being of creation. We can access it as psychics who do automatic writing. It's easiest to access through automatic writing.
@@ -1899,12 +1896,7 @@ Yeah, no, I I don't really see that as being a prominent occurrence in this comi
 However, when I close my eyes, I do see a child in your life.
 
 [02:00:08] Caller 22 (Nadine):  
-Yes,
-
-There
-
-[02:00:09] Caller 22 (Nadine):  
-Is. He just woke up.
+Yes, there is. He just woke up.
 
 [02:00:10] Art Bell:  
 All Right, thank you very much.

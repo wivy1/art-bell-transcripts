@@ -1661,10 +1661,7 @@ Yeah, but still, in all, I'm set loose. I mean, nobody's come after me yet.
 That's true.
 
 [02:40:52] Jim Marrs:  
-And I
-
-[02:40:53] Jim Marrs:  
-I wrote this book and it got published.
+And I, I wrote this book and it got published.
 
 [02:40:56] Art Bell:  
 So far.

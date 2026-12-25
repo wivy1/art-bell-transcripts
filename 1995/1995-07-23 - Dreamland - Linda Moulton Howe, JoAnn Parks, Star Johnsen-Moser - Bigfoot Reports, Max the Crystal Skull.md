@@ -495,10 +495,16 @@ I know of the ones that are made from the clear quartz, like Max, and then they 
 They say they come from the Star People.
 
 [00:39:46] Art Bell:  
-All right, the Star People. Interesting. East of the Rockies, you're on the air with JoAnn and Star. Where are you calling from, please? Whoops. Let's try again. Are you there? Hello. Hello. Yes, sir. Where are you?
+All right, the Star People. Interesting. East of the Rockies, you're on the air with JoAnn and Star. Where are you calling from, please? Whoops. Let's try again. Are you there? Hello.
+
+[00:39:59] Caller 3:  
+Hello.
+
+[00:40:00] Art Bell:  
+Yes, sir. Where are you?
 
 [00:40:01] Caller 3:  
-This Star Bell show.
+This Art Bell show, or-
 
 [00:40:03] Art Bell:  
 Yes, it is Dreamland, sir.

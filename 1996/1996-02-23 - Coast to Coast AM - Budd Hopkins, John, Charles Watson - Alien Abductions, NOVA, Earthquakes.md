@@ -1536,13 +1536,25 @@ All right. Let's, let's Let's let's hit them in order. The phone number.
 Oh, you want the phone number? The phone number is 1-800-852-2960, and it's just a single line message phone.
 
 [02:19:43] Art Bell:  
-All right. Give it again. One eight hundred. One eight hundred. Eight five two. Eight Five two. Two
+All right. Give it again. 1-800.
+
+[02:19:45] Charles Watson:  
+1-800. 852.
+
+[02:19:47] Art Bell:  
+852.
 
 [02:19:48] Charles Watson:  
-Nine six zero. Two nine six zero.
+2960.
+
+[02:19:50] Art Bell:  
+2960.
+
+[02:19:51] Charles Watson:  
+Right.
 
 [02:19:51] Art Bell:  
-Right. All right. Well, when he says timeline, I'm not exactly sure what he means. Timeline for what, sir?
+All right. Well, when he says timeline, I'm not exactly sure what he means. Timeline for what, sir?
 
 [02:19:58] Caller 5:  
 I'm sorry for the for the things. I'd heard. I think Gordon Michael Scallion had talked on a a local radio show here once before, and I was curious about the geography affected in the United States and the timeline. Is is it 1996, Is there now between ninety?

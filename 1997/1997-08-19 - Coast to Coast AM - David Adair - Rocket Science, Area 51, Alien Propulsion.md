@@ -1778,7 +1778,7 @@ And my friend looked around and he was holding his face and saying, "Like he's d
 Got out.
 
 [02:31:57] David Adair:  
-That's exactly how it got out because some of these people in that crowd, Stephen Greer lives in Asheville, North Carolina, and some of these were his neighbors, and they went over and told him. So that's how it happened. That's how it happened.
+That's exactly how it got out because some of these people in that crowd, Steven Greer lives in Asheville, North Carolina, and some of these were his neighbors, and they went over and told him. So that's how it happened. That's how it happened.
 
 [02:32:10] Art Bell:  
 I've got you. All right, first time caller line. You're on the air with David Adair. Hello.

@@ -2959,14 +2959,14 @@ Well, I just described how security works. The lowest clearance is top secret, a
 [03:01:13] Caller 39:  
 What what sort of is this? Some sort of German agency that that this security you had mentioned some name.
 
-[03:01:21] Unknown Speaker 7:  
-MJ-12.
+[03:01:21] Art Bell:  
+MJ-12?
 
 [03:01:22] Caller 39:  
-Yeah, was created
+Yeah.
 
 [03:01:23] John Lear:  
-By President Truman, and it more or less got out of hand in 1952 when President Eisenhower came in, being a military man, he gave more teeth and more power to MJ-12, and it got out of control. They ran the whole operation.
+Was created by President Truman, and it more or less got out of hand in 1952 when President Eisenhower came in, being a military man, he gave more teeth and more power to MJ-12, and it got out of control. They ran the whole operation.
 
 People who think we have a democracy, even a republic, are badly mistaken. We don't. But we hear it enough that we have a free country. You know, the bigger the lie, the more people believe it. But in fact, it's not true. MJ-12 runs the whole thing.
 
@@ -3163,7 +3163,7 @@ Final portion now. From Omaha, Nebraska, somebody wants to know, John, isn't it 
 [03:09:23] John Lear:  
 Yes. You know, they they've been several documents said that they are deceptive, and I was going to tell the previous caller that a friend of mine had seen, was looking up one morning, ready to go fly, and he saw a saucer, one twentieth the size of the moon, just go across it.
 
-[03:09:42] Unknown Speaker 8:  
+[03:09:42] Art Bell:  
 Wow.
 
 [03:09:43] John Lear:  
@@ -3175,7 +3175,7 @@ All right. Well, if you run across it, we'll do it. Matt in Portland wants to kn
 [03:10:22] John Lear:  
 Yeah, she was saying that that somebody had, you know, they have these secret vaults where they hold high level discussions that are soundproofed and monitored and swept all the time.
 
-[03:10:33] Unknown Speaker 9:  
+[03:10:33] Art Bell:  
 Sure.
 
 [03:10:34] John Lear:  

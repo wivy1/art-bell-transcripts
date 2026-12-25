@@ -1044,7 +1044,7 @@ Houston, Texas.
 Houston. All right.
 
 [01:23:43] Caller 15:  
-Hey. listen. I got a question. Did we fund? How much did spending? Did did Pro get 50 million dollars to do his to run for president?
+Hey. listen. I got a question. Did we fund? How much did spending? Did did Perot get 50 million dollars to do his to run for president?
 
 [01:23:53] Art Bell:  
 No. Not 50 million. No.

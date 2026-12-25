@@ -1011,7 +1011,7 @@ The last one that I had, it seemed to come. It was strange. There were these bei
 [01:12:40] Whitley Strieber:  
 You know, there's a very specific practice involving opening the third eye, that in that is a matter of connecting that particular part of your body to the solar plexus down in the center of your body, and it sounds to me like something happened to you along the lines that they did that, but really, really well, and you got into touch with some some some powerful energy from that.
 
-[01:13:09] Unknown Speaker 2:  
+[01:13:09] Caller 14 (Jessica):  
 Yeah,
 
 [01:13:11] Whitley Strieber:  

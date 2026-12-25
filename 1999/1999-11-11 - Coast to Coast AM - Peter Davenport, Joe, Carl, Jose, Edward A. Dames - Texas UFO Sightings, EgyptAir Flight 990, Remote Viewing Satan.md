@@ -2169,10 +2169,7 @@ No, actually, what he said, what I recall, he said was that there would be a a f
 It's now in Texas.
 
 [03:05:28] Caller 1 (Scott):  
-Weren't you talking about killing people in Africa, Major
-
-[03:05:31] Caller 1 (Scott):  
-Dames?
+Weren't you talking about killing people in Africa, Major Dames?
 
 [03:05:32] Edward A. Dames:  
 I was talking about people starving as a result of the grasses that they eat for food dying.

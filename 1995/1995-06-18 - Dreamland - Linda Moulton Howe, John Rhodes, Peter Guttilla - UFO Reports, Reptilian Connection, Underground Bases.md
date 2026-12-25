@@ -43,45 +43,45 @@ So tonight we will hear first Stephen Unzelman's recording of the turbine-soundi
 [00:06:16] Art Bell:  
 All right. Actual recordings of UFO.
 
-[00:06:53] Peter Guttilla:  
+[00:06:53] Peter Guttilla (recording):  
 No, there had been all sorts of UFO sightings in the area, and the whirring noise that was heard in the valley was heard right up to that time.
 
-[00:07:01] Linda Moulton Howe:  
+[00:07:01] Linda Moulton Howe (recording):  
 Which Steve Unzelman recorded.
 
-[00:07:04] Peter Guttilla:  
+[00:07:04] Peter Guttilla (recording):  
 Right, Steve Unzelman recorded it. His situation was interesting. He was alone, and all sorts of things were going on at the time around him, and he had absolutely no support from anyone, although his neighbors reported it, including the Willifords. Linda Williford told me at once when I got there that her folks had come to visit, and while they were driving out of there in the pitch of night, this loud whirring noise followed their car. It scared the wits out of them.
 
-[00:07:28] Linda Moulton Howe:  
+[00:07:28] Linda Moulton Howe (recording):  
 When did they start hearing the Bigfoot or Sasquatch sounds, and did she see one of the animals in and around the time that she actually recorded one?
 
-[00:07:37] Peter Guttilla:  
+[00:07:37] Peter Guttilla (recording):  
 Oh yeah, the sounds actually started, I believe, in 1977. Mrs. Williford was fairly isolated there. Her husband worked nights, and she was left alone frequently. As a matter of fact, on the full recording, you can hear her frantically dialing the telephone. She, you know, because she was trying to get connected to her neighbors across the valley to ask them if they heard anything and just to get a friendly voice. But her husband worked nights, and she was left alone there often.
 
 One night, she finally had had it. She- she- the scream was right across the road from where she lived. She lived in a little mobile home there. It was a single-wide mobile home, and she threw the door open and was standing- the creature was standing literally right across from her door, looking at her. And-
 
-[00:08:23] Linda Moulton Howe:  
+[00:08:23] Linda Moulton Howe (recording):  
 How did she describe it?
 
-[00:08:25] Peter Guttilla:  
+[00:08:25] Peter Guttilla (recording):  
 Well, she described it as kind of an auburn color, very tall, very broad. You know, typical Sasquatch, a typical Bigfoot description.
 
-[00:08:33] Linda Moulton Howe:  
+[00:08:33] Linda Moulton Howe (recording):  
 Long hair?
 
-[00:08:34] Peter Guttilla:  
+[00:08:34] Peter Guttilla (recording):  
 Oh, long. Well, actually, yeah. As a matter of fact, it was long hair, somewhat long. I mean, you know, we get reports of hair length anywhere from, you know, a foot long to just a few inches. And-
 
-[00:08:46] Linda Moulton Howe:  
+[00:08:46] Linda Moulton Howe (recording):  
 What about the face? Did she describe anything unusual about the face?
 
-[00:08:49] Peter Guttilla:  
+[00:08:49] Peter Guttilla (recording):  
 Yes, she did. This was what I found to be very interesting. The face was ape-like, but the eyes were almond-shaped, wide apart, and glowing red. And-
 
-[00:08:58] Linda Moulton Howe:  
+[00:08:58] Linda Moulton Howe (recording):  
 They were glowing red?
 
-[00:08:59] Peter Guttilla:  
+[00:08:59] Peter Guttilla (recording):  
 Glowing red, self-luminous. Now, self-luminous. Now we're not talking about reflectivity, but these were self-luminous, sort of a bioluminescence kind of thing. And this was very clear to her; she could see it clearly. Saw the eyes glowing. They moved a little bit. It stunned her. She turned on the porch light. They had a fairly bright one there, and that's when she got a pretty good look at the overall figure. Arms were long, almost to the knees. It had one arm up on a tree, I believe she told me, and it just stood there.
 
 Now, there have been mutilations in the area. As a matter of fact, Linda Williford told me about one, and there had been down fencing. Things you mentioned all had occurred there in that spot, so something definitely was going on. You could feel it in the air. I mean, it literally rippled. You know.

@@ -1435,10 +1435,7 @@ Wrong.
 They're dead wrong.
 
 [02:06:18] Walter Semkiw:  
-I
-
-[02:06:20] Walter Semkiw:  
-Mean, anybody who's really-I mean-and James Van Praagh is actually a really good example. Well, let me get like a story that I found especially compelling, and it kind of has to do also with another part of the book, which is the astrologic transits. I mean, the book covers all the reincarnation stuff.
+I mean, anybody who's really-I mean-and James Van Praagh is actually a really good example. Well, let me get like a story that I found especially compelling, and it kind of has to do also with another part of the book, which is the astrologic transits. I mean, the book covers all the reincarnation stuff.
 
 [02:06:40] Art Bell:  
 People want to know, by the way, where to get your book. `Amazon.com`, that kind of thing?
