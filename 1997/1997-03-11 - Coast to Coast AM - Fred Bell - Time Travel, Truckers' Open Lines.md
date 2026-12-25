@@ -1092,7 +1092,7 @@ And he was either going to move through time or fry himself alive.
 Yeah, that could happen.
 
 [01:04:08] Art Bell:  
-Yeah, I know, and I considered about equal possibility either way. So let's let's take a few calls, see what people have to say. First time caller line, you're on the air with Doctor Fred Bell.
+Yeah, I know, and I considered about equal possibility either way. So let's take a few calls, see what people have to say. First time caller line, you're on the air with Doctor Fred Bell.
 
 [01:04:18] Caller 1:  
 Hey, Artie, how you doing tonight?
