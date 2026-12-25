@@ -1268,7 +1268,13 @@ Okay.
 It works.
 
 [01:26:45] Art Bell:  
-All right. Well, there's something people really can try. All right. You talk with the other side. All of us. I'm right at the head of the pack. We want to know as best we can, even though the references I understand are very different. What the other side is like, what we can expect. If the average person, you know, has sinned a little bit, right? Right. Or maybe more than a little, and they're probably worried about their future and where they might be headed. But assuming they generally make it as a C student here on Earth, where are they going to go? What is it going to be like on the other side?
+All right. Well, there's something people really can try. All right. You talk with the other side. All of us. I'm right at the head of the pack. We want to know as best we can, even though the references I understand are very different. What the other side is like, what we can expect. If the average person, you know, has sinned a little bit, right?
+
+[01:27:06] James Van Praagh:  
+Right.
+
+[01:27:07] Art Bell:  
+Or maybe more than a little, and they're probably worried about their future and where they might be headed. But assuming they generally make it as a C student here on Earth, where are they going to go? What is it going to be like on the other side?
 
 [01:27:20] James Van Praagh:  
 Well, first thing, let's back up what you just said because I want to go that word by word. They worry about their future. They worry about where they're going to go. Okay. Sure. So now they're worried about where they're going to go. Let's stop that and start doing something about it right now. And how they can do something? Be conscious and be aware of their thoughts, of their feelings for other people, what they say to other people, and take responsibility for how you treat one another and how you think of one another. That's the first step. Let's say the average. I'm talking an average person. Remember, this is our schoolroom. This is the place where we learn experiences. We have lessons. We go through situations for soul growth.

@@ -407,7 +407,7 @@ That's not what I am getting in California. Not at all. The drought is just ther
 Do you have any further information at all? The Hollywood Hills, we've got that down. Now on the virus, you mentioned a virus that just scares the hell out of me. It really scares me. This is man's hand. You're talking about release of a engineered kind of virus, right?
 
 [00:32:11] Evelyn Paglini:  
-That is correct. The way I got it was it was unleashed. on the populace as a test, and it got out of hand. It's going to take quite a while for, first of all, it to be figured out what it is, and then to have some kind of an antibiotic or a defense against it.
+That is correct. The way I got it was it was unleashed on the populace as a test, and it got out of hand. It's going to take quite a while for, first of all, it to be figured out what it is, and then to have some kind of an antibiotic or a defense against it.
 
 [00:32:32] Art Bell:  
 Any idea when we'll begin to see the effects of this?

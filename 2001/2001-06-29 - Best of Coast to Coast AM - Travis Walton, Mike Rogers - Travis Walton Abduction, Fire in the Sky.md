@@ -673,7 +673,7 @@ Yeah, and that was kind of the whole moat of the town there. That that summed up
 Well, that's what made for a real wild situation in the town there for several days. In fact, ever since, really.
 
 [00:40:23] Art Bell:  
-Well, the the fellow they called Allen Dalis, the bad apple, or the bad seed, or the drifter, was he? as hot-headed as they depicted him to be in the movie?
+Well, the the fellow they called Allen Dalis, the bad apple, or the bad seed, or the drifter, was he as hot-headed as they depicted him to be in the movie?
 
 [00:40:35] Mike Rogers:  
 Yeah,

@@ -673,7 +673,13 @@ Are here. It's right here. But you, well, we can't perceive it. Just like right 
 Well, actually, I was going to ask you about that. In other words, if you were to travel to me, is that is there a way I could know you are present? Would I know you are present, or is it just one of those times? And I've had them. You've had them. Everybody's had them. Where all of a sudden a little shiver goes up your spine and you feel like you're being watched.
 
 [01:16:06] Albert Taylor:  
-Yes, in some cases, some people are sensitive enough to actually sense an astral traveler or a spirit form in the room. Some people are so sensitive that they can actually see the outline of the astral form, and some people are even more like, I mean, James Van Praag and a number of other people who actually can perceive the person exactly as they present themselves. So yes, some people have that capability.
+Yes, in some cases, some people are sensitive enough to actually sense an astral traveler or a spirit form in the room. Some people are so sensitive that they can actually see the outline of the astral form.
+
+[01:16:18] Art Bell:  
+Right.
+
+[01:16:18] Albert Taylor:  
+And some people are even more like, I mean, James Van Praagh and a number of other people who actually can perceive the person exactly as they present themselves. So yes, some people have that capability.
 
 [01:16:29] Art Bell:  
 Do you?

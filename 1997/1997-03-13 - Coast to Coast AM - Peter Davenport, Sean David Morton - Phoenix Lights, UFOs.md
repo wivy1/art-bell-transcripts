@@ -103,7 +103,13 @@ The UFO Hotline in Seattle is area code two zero six seven two two three thousan
 I didn't even know you had one.
 
 [00:19:44] Peter Davenport:  
-It's one of those easy to remember website addresses. We just started two weeks ago. Yes. It's www dot ufocenter one word ufocenter dot com, and I hope tomorrow we'll be able to put a statement on that website about what happened over Arizona tonight.
+It's one of those easy to remember website addresses. We just started two weeks ago.
+
+[00:19:49] Art Bell:  
+Yes.
+
+[00:19:49] Peter Davenport:  
+It's www.ufocenter, one word, U-F-O-C-E-N-T-E-R dot com, and I hope tomorrow we'll be able to put a statement on that website about what happened over Arizona tonight.
 
 [00:20:06] Art Bell:  
 All right, we will get a link in to www.ufocenter.com. We'll get a link in to you, and we'll look for that information to appear.

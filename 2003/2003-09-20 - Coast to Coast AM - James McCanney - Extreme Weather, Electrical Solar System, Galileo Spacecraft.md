@@ -1941,7 +1941,7 @@ More details to follow.
 I am aware of this report, sir. I've heard this information. And your point is?
 
 [02:38:09] Caller 10 (Frank):  
-And I'm just wondering. Well, it mentioned about it was causing eight DS3 circuits to fail. or lines to fail,
+And I'm just wondering. Well, it mentioned about it was causing eight DS3 circuits to fail or lines to fail,
 
 [02:38:17] Art Bell:  
 Right?

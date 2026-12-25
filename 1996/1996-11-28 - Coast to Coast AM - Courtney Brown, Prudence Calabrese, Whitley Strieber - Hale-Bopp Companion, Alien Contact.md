@@ -592,7 +592,7 @@ They are presently working on decoding it.
 Right. They they they, last I heard several days ago, they really didn't have a clue as to what what it meant. It didn't fit into any any mathematical formula that they thought of off the tops of their head.
 
 [01:00:40] Art Bell:  
-Nevertheless, Prudence, my God, with these photographs and with a signal being received. which does not appear to be ambiguous at all, and with discussion going on at the top of the astronomical community quietly, privately, it is amazing to me that this has been kept quiet until now.
+Nevertheless, Prudence, my God, with these photographs and with a signal being received, which does not appear to be ambiguous at all, and with discussion going on at the top of the astronomical community quietly, privately, it is amazing to me that this has been kept quiet until now.
 
 [01:01:03] Prudence Calabrese:  
 Oh,

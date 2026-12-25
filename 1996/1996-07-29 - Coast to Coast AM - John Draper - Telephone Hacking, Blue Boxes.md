@@ -4129,10 +4129,13 @@ Yeah. So we'll get it fixed, folks. Hang in there, and remember when you go to m
 And if you want to go directly to my website, I'm sure the well can handle all the traffic you can give it.
 
 [02:45:08] Art Bell:  
-Sure, it's www. Well, w e l l. dot com forward slash user forward slash crunch.
+Sure, it's www.well, W-E-L-L, dot com forward slash user forward slash crunch.
 
-[02:45:17] Art Bell:  
-That's correct. All right, East of the Rockies, you're on the air with Captain Crunch.
+[02:45:17] John Draper:  
+That's correct.
+
+[02:45:19] Art Bell:  
+All right, East of the Rockies, you're on the air with Captain Crunch.
 
 [02:45:21] Caller 29:  
 Hi. Hey. All right. Oh, fantastic. Hey, Captain. How you doing?
@@ -4162,7 +4165,7 @@ Well, it does. That's true. And if that's what you want, then then, sir, that is
 On, the phone just cut off. It did. Yeah, it's okay now. I didn't hear what he said. Can you repeat that, please?
 
 [02:46:07] Art Bell:  
-No, he was just saying that. as far as he was concerned, having no telephone, having no computer, having no electronics gives him peace of mind, and I understand that.
+No, he was just saying that as far as he was concerned, having no telephone, having no computer, having no electronics gives him peace of mind, and I understand that.
 
 [02:46:18] John Draper:  
 Well, let me tell you something about that. Just recently, I went to a rainbow gathering. I drove to drove to Missouri.

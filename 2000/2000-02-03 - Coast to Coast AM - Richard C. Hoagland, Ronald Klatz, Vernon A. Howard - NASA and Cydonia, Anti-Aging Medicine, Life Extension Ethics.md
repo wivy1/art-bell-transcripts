@@ -1264,7 +1264,7 @@ Well, certainly, many of the established religions are not. And once again, I th
 You're just stating a fact.
 
 [01:49:07] Vernon A. Howard:  
-Yes, I'm stating a fact that that there will be considerable social distress over these matters, and as well as the other matters that we have discussed, and that they have to be dealt with at least investigated. to to diminish the the amount of social stress and chaos that may result.
+Yes, I'm stating a fact that that there will be considerable social distress over these matters, and as well as the other matters that we have discussed, and that they have to be dealt with at least investigated to to diminish the the amount of social stress and chaos that may result.
 
 [01:49:28] Art Bell:  
 Doctor Klatz, how frequently, as you plunge forth in your research, do you stop and think about things like this?

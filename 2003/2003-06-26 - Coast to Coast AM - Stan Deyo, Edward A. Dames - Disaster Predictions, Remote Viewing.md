@@ -2064,7 +2064,7 @@ We
 Sit down on the planet here on very small margins, you know.
 
 [02:46:26] Edward A. Dames:  
-It will be like you know treating a patient with a chemo chemotherapy. or radiation therapy has some side effects: hair fall out, lethargy, that kind of thing. Okay. It's that the cure may be worse than the disease.
+It will be like you know treating a patient with a chemo chemotherapy or radiation therapy has some side effects: hair fall out, lethargy, that kind of thing. Okay. It's that the cure may be worse than the disease.
 
 [02:46:42] Art Bell:  
 Right. Wildcard line, you're on the air with Major Ed Dames. Hello.

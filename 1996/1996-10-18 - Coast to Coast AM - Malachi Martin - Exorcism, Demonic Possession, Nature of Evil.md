@@ -161,7 +161,7 @@ He did.
 Once he went into the real thing.
 
 [00:20:56] Art Bell:  
-My my question was going to be how many people. who thought they were possessed were diagnosed, in your opinion, incorrectly by psychiatrists who might tend to, because of their own prejudice, want to claim this apparent malady as as their own territory. So, how many never made it to you because they were incorrectly diagnosed?
+My my question was going to be how many people who thought they were possessed were diagnosed, in your opinion, incorrectly by psychiatrists who might tend to, because of their own prejudice, want to claim this apparent malady as as their own territory. So, how many never made it to you because they were incorrectly diagnosed?
 
 [00:21:20] Malachi Martin:  
 A very great number, especially when we come down to a thing called MPDs. It's a it's an abbreviation used by psychiatrists for multiple personality disorders. That is, you know, say, let's take the name Hilda, and Hilda says that she becomes Mary in certain occasions, then she becomes a Joan on other occasions, right? And she becomes Geraldine on third occasion. You know, multiple personality disorder, and for a long time, MPDs were simply analysed as MPDs, and then, under certain circumstances, they began to find out that it was much more than that. It was a case of demonic possession, and that has to be very carefully distinguished because you you can make a dreadful mistake and think a true MPD is possessed, or vice versa, that a person really possessed is an MPD.

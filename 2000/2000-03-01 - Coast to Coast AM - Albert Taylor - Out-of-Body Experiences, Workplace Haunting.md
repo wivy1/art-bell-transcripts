@@ -730,7 +730,7 @@ So do you think that we are now 40 years?
 Oh yes.
 
 [00:54:18] Albert Taylor:  
-Think about what some of the things that he was was talking about and or you know illustrated in his movie. We probably have some things that are very much similar to that, and this is something that a lot of people don't realize that we've had a vehicle that was capable of leaving the atmosphere and returning back to the atmosphere. for quite a long time, and the first vehicle was the X-15.
+Think about what some of the things that he was was talking about and or you know illustrated in his movie. We probably have some things that are very much similar to that, and this is something that a lot of people don't realize that we've had a vehicle that was capable of leaving the atmosphere and returning back to the atmosphere for quite a long time, and the first vehicle was the X-15.
 
 [00:54:41] Art Bell:  
 X-15, yeah.

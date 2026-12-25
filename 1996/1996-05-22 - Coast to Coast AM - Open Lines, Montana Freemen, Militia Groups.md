@@ -1707,7 +1707,7 @@ Yeah, that's been underway. That that kind of exchange for a long time. I'm all 
 Okay, I just wanted to make sure.
 
 [01:56:48] Art Bell:  
-Do you think it's a good idea? or not a good idea for the U.S. to have some kind of defense against somebody, anybody, not just the Russians, anybody, who would fire a ballistic missile at our country?
+Do you think it's a good idea or not a good idea for the U.S. to have some kind of defense against somebody, anybody, not just the Russians, anybody, who would fire a ballistic missile at our country?
 
 [01:57:01] Caller 24:  
 Oh, I I fully believe that we should be armed and ready, but I don't think we should be bringing the enemy over here.
@@ -2984,7 +2984,7 @@ I know they damn well better think it over real hard.
 So I mean, this could turn out to be an all-out battle here.
 
 [03:14:07] Art Bell:  
-I know it. That's how dangerous it is. You're absolutely right. That's why I'm going out of my way, again and again and again, to try to get these groups that would rush in with guns. to think real hard and understand what it is they're ready to lay their life down for before they lay it down,
+I know it. That's how dangerous it is. You're absolutely right. That's why I'm going out of my way, again and again and again, to try to get these groups that would rush in with guns to think real hard and understand what it is they're ready to lay their life down for before they lay it down,
 
 [03:14:25] Caller 45:  
 And I think it goes the other way around. Also, I think the government should also understand that they're not only going in and pie fighting these freemen, but are also fighting these half-crazed militia groups that are.

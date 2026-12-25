@@ -428,7 +428,13 @@ Oh, well, actually, I've got some reversals. I did quite extensive analysis on D
 I am constantly getting requests for you to reverse this person or reverse that person. Yeah. Do you have sort of a top ten list you keep of things you're going to go to work on?
 
 [00:35:20] David John Oates:  
-Well. Yeah. Probably. Let me see. Yeah. Probably top of my list is Ed Ames. Second after that is Richard Hoagland.
+Well. Yeah. Probably. Let me see. Yeah. Probably top of my list is Ed Dames.
+
+[00:35:27] Art Bell:  
+Ed Dames.
+
+[00:35:27] David John Oates:  
+Second after that is Richard Hoagland.
 
 [00:35:29] Art Bell:  
 Richard Hoagland.

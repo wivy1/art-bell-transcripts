@@ -380,7 +380,13 @@ Okay. Okay.
 And the other thing, which I was curious, and the whole reason I became a war gamer is because I always wanted to get into the most interesting places I could find. That was my entire goal of becoming a computer programmer. I always wanted to be a writer, but I wanted to write about really interesting things.
 
 [00:48:52] Art Bell:  
-But I mean, how in God's name do you get to? Maybe I shouldn't use His name in connection with all this. How do you get to be a war gamer? I mean, do you just go down and apply to the Department of Defense and say, look, you know, I'm a computer person and I really love to do war games? Yeah. How do you get there?
+But I mean, how in God's name do you get to? Maybe I shouldn't use His name in connection with all this. How do you get to be a war gamer? I mean, do you just go down and apply to the Department of Defense and say, look, you know, I'm a computer person and I really love to do war games?
+
+[00:49:06] Bonnie Ramthun:  
+Yeah.
+
+[00:49:07] Art Bell:  
+How do you get there?
 
 [00:49:08] Bonnie Ramthun:  
 Well, actually, I was working for a company that was doing some bidding work on the facility, and so they needed to hire some computer programmers in on this bid. And in every government contract, including that for the war gaming facility, you have different private companies and they bid, and they have to come up with enough of a bid, they have to show that they can do what the government contract requires them to do.

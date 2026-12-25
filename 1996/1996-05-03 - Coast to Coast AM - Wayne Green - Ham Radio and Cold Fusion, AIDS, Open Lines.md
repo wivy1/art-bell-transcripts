@@ -2941,7 +2941,7 @@ Yes, but I've got a guest.
 [02:22:24] Caller 15:  
 No. Oh, never mind the guest.
 
-Oh, I'm. I'm sorry. What I had a. I had the answer for you, Art. for that question on on the moon or why it leaves prints. Hello. Hello. Oh, the reason being is that all of the moon material is paramagnetic. If you recall.
+Oh, I'm. I'm sorry. What I had a. I had the answer for you, Art, for that question on on the moon or why it leaves prints. Hello. Hello. Oh, the reason being is that all of the moon material is paramagnetic. If you recall.
 
 [02:22:49] Art Bell:  
 I don't.

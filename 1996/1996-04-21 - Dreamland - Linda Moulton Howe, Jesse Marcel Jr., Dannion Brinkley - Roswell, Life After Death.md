@@ -681,7 +681,13 @@ I have a chance to take the hardback and offer it like if you send me $13.50, I'
 Spell it again, please.
 
 [01:09:34] Dannion Brinkley:  
-Aiken, A I K E N. Okay. South Carolina.
+Aiken, A I K E N.
+
+[01:09:36] Art Bell:  
+Okay.
+
+[01:09:37] Dannion Brinkley:  
+South Carolina.
 
 [01:09:39] Art Bell:  
 Right.

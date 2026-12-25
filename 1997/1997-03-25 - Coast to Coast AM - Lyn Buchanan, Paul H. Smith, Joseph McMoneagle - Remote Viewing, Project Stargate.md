@@ -1442,7 +1442,7 @@ I was with the CIA program in 1978 in doing some remote viewing. I didn't contin
 Well, give, give, ma'am, give enough specifics of your program so he might be able to recognize it.
 
 [02:26:13] Caller 3 (Beverly Jaegers):  
-I train in small increments in learning remote viewing, one step at a time. There are many ways to begin this, but the program I developed in the 1960s is one step at a time, very small jumps. to larger jumps. Handling colors, sealed envelopes with numbers in them to time jumps. You may be familiar with my prediction of the O-ring failure that led to Challenger. That was on, as a matter of fact, it was on A and E last month. And we have used this in the stock market.
+I train in small increments in learning remote viewing, one step at a time. There are many ways to begin this, but the program I developed in the 1960s is one step at a time, very small jumps to larger jumps. Handling colors, sealed envelopes with numbers in them to time jumps. You may be familiar with my prediction of the O-ring failure that led to Challenger. That was on, as a matter of fact, it was on A and E last month. And we have used this in the stock market.
 
 [02:26:55] Art Bell:  
 You wait a minute, please stop for a second. You're saying that you remote viewed the O-ring problem in the Challenger explosion.

@@ -1570,7 +1570,7 @@ Okay. I am associated. I'd like to give a little bit of the other side of it.
 What is the other side?
 
 [01:31:29] Caller 12:  
-Well, I'm associated. with the government, with military and the civilian side, and I'm willing to give some information if, if we have certain ground rules.
+Well, I'm associated with the government, with military and the civilian side, and I'm willing to give some information if, if we have certain ground rules.
 
 [01:31:44] Art Bell:  
 Like what?

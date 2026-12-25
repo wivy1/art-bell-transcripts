@@ -665,7 +665,13 @@ Okay, well that's I want to ask about this ridiculous solitary confinement. They
 Well, they again the government prosecutors convinced the judge that I was such a danger, even if I was in custody, that to really control me, that they would have to, you know, put me in solitary confinement. I think a lot of it had a, had to do, you know, about, you know the, you know stuff that I learned, you know stuff that I learned about, you know our government, stuff that I, you know stuff that I, you know it's kind of difficult for me because I'm not really at liberty to talk about certain things because you know to be honest with you I'm kind of you know fearful that if I were to disclose certain things you know jail might be a pleasant experience compared to you know what could happen.
 
 [01:10:14] Art Bell:  
-Really? Yes. Stuff you know stuff that's serious.
+Really?
+
+[01:10:16] Kevin Mitnick:  
+Yes.
+
+[01:10:16] Art Bell:  
+Stuff you know stuff that's serious.
 
 [01:10:19] Kevin Mitnick:  
 Yes, stuff that I've come across that I think that they would rather.

@@ -1116,7 +1116,7 @@ Art and Lynne, it's a pleasure to speak with you both.
 Thank you.
 
 [02:30:30] Caller 16 (Seth):  
-My name is Seth Inway, and what interests me is the notion that this a kind of thing is possible. Of course, this is intriguing to many of us. who want to affect our world for the better, but my question is this: If this is possible, and indeed it is, based on the evidence that has been researched and evidenced, is God the one who is the usurper of all these powers? And of course, in my view, he is-you know-the one who created all things. Are we those who should use this kind of power, or should we completely rely on him for those things that change our world and indeed ourselves.
+My name is Seth Inway, and what interests me is the notion that this a kind of thing is possible. Of course, this is intriguing to many of us who want to affect our world for the better, but my question is this: If this is possible, and indeed it is, based on the evidence that has been researched and evidenced, is God the one who is the usurper of all these powers? And of course, in my view, he is-you know-the one who created all things. Are we those who should use this kind of power, or should we completely rely on him for those things that change our world and indeed ourselves.
 
 [02:31:32] Art Bell:  
 All right. Well, that's a hot potato. All right, Lynne.

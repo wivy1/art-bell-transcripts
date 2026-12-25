@@ -1663,7 +1663,7 @@ I'd like to ask Courtney Brown a question.
 Sure.
 
 [03:18:53] Caller 5:  
-My question is: I know Joe McMoneagle. I was at Monroe Institute. for two two different weeks, I'd like to find out phone numbers on how to get hold of his Farsight Institute.
+My question is: I know Joe McMoneagle. I was at Monroe Institute for two two different weeks, I'd like to find out phone numbers on how to get hold of his Farsight Institute.
 
 [03:19:06] Art Bell:  
 Do you want to give that out, Doctor?

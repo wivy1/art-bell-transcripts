@@ -362,7 +362,7 @@ Okay, David. Last night, I don't know if you got a chance to listen late in the 
 Yes
 
 [00:27:25] Art Bell:  
-Has been destroyed. Yes, it is being replaced with a baboon in injection of baboon white white cells that would then grow into a baboon immune system for this human being. And baboons are you know immune to AIDS. Now the scientists. on ABC that were quoted on ABC last night began to say, after the fact, thank you very much, that well, yes, this could be a slight wiper, or you know, there could be a danger that there would be something released to humanity that would affect all of humanity. And I kind of sat there saying, hey, you know, somebody could have asked us before they went ahead with this. I mean, what if this should, what if it does go wrong?
+Has been destroyed. Yes, it is being replaced with a baboon in injection of baboon white white cells that would then grow into a baboon immune system for this human being. And baboons are you know immune to AIDS. Now the scientists on ABC that were quoted on ABC last night began to say, after the fact, thank you very much, that well, yes, this could be a slight wiper, or you know, there could be a danger that there would be something released to humanity that would affect all of humanity. And I kind of sat there saying, hey, you know, somebody could have asked us before they went ahead with this. I mean, what if this should, what if it does go wrong?
 
 [00:28:12] David Kagan:  
 Exactly, I agree with you 100%.

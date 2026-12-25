@@ -212,7 +212,13 @@ Right.
 It's on the World Wide Web, so it's www dot the word, all lowercase letters, air, A-I-R, followed by art, A-R-T, immediately followed by the initials N-W, meaning Northwest, and then dot com.
 
 [00:34:05] Art Bell:  
-Got it. www dot airartnw dot com. All right, got it. And we is that particular rendering up there?
+Got it.
+
+[00:34:06] Mark McCandlish:  
+www.airartnw.com.
+
+[00:34:09] Art Bell:  
+All right, got it. And we- is that particular rendering up there?
 
 [00:34:15] Mark McCandlish:  
 I don't think that it is, but I can tell you. In order to actually get to the page that includes my work, you would click onto fine art prints and then scroll down to the word McCandlish, and from that point, you should be able to find it fairly easily. But if you were to search for Aviation Week and Space Technology on the World Wide Web, there's a very good possibility that you might be actually able to pull up the page from this particular issue of Aviation Week. And I believe it was November of 1990 that this was published in.

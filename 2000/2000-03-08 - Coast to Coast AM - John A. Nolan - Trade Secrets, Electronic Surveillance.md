@@ -1700,13 +1700,19 @@ Yes, indeed. It's also available through your website, right? Through that `Amaz
 Where? What is the regular on the shelf price for your book?
 
 [01:46:56] John A. Nolan:  
-Twenty six dollars,
+$26, I think.
 
 [01:46:57] Art Bell:  
-I think. Yeah. And when you go to `Amazon.com`, how much is it?
+Yeah. And when you go to `amazon.com`, how much is it?
 
 [01:47:01] John A. Nolan:  
-Actually, right at Christmas time, they raised it up to $26. I guess it was. I guess they figured that they could make more money by not reducing the price. Really? Yeah. That made me a little bit crazy. It had been like at eighteen.
+Actually, right at Christmas time, they raised it up to $26. I guess it was. I guess they figured that they could make more money by not reducing the price.
+
+[01:47:10] Art Bell:  
+Really?
+
+[01:47:11] John A. Nolan:  
+Yeah. That made me a little bit crazy. It had been like at eighteen.
 
 [01:47:13] Art Bell:  
 Yeah. They're supposed like a 30% discount.

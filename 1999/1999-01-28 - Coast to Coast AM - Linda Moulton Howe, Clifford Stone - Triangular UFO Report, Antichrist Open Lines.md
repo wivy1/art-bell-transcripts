@@ -2098,7 +2098,13 @@ Oh, power spikes! Your own power spikes.
 Take them right out.
 
 [01:55:46] Caller 16:  
-Yeah, but look, it all ties into the www. Don six six six.
+Yeah, but look, Art, it all ties into the www.
+
+[01:55:52] Art Bell:  
+Dot?
+
+[01:55:52] Caller 16:  
+Equals six six six, you know?
 
 [01:55:53] Art Bell:  
 Yeah, that's right. The internet.

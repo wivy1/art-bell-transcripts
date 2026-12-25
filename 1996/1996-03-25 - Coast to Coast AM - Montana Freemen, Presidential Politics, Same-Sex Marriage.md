@@ -2346,7 +2346,7 @@ I know what you're saying. I'm not sure if it's true. I think it certainly is po
 
 Now, that was once true, and maybe still to some degree is, of mixed marriages. Those children, though to a much lesser degree in today's society, were once up against some pretty damn tough odds. You know, the half black child or the half brown or whatever, they were against some pretty tough odds. There's no question about it. Now society has changed. It's come a long way, baby, as the commercial says. But still, to some degree, that child has a rough time in school. That child has a rough time in life. 
 
-With regard to a homosexual marriage and the the union, and then the child that would be not produced but nurtured. in such a relationship, I would think that child would face a very difficult road. I think that is a fair statement. A wildcard line, you're on the air. Hello.
+With regard to a homosexual marriage and the the union, and then the child that would be not produced but nurtured in such a relationship, I would think that child would face a very difficult road. I think that is a fair statement. A wildcard line, you're on the air. Hello.
 
 [02:24:10] Caller 29 (Mike):  
 Hello, Art. Good morning.

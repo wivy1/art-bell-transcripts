@@ -2403,7 +2403,7 @@ Yeah, I really do. Oh, anyway, I was going to say, you know, with the glass half
 Yes.
 
 [02:22:10] Art Bell:  
-I. All right. Let me finish on the air, dear. Listen on the air. I do look at it as half empty. I admit it. But. All right. Let me finish on the air. Listen on the air. I do. I want to see how it turns out, and that goes back to the guy. I'm still not over that. The guy who wanted to have the government death clinics. You know. Euthanasia clinics. where people who have had enough can go to end it all. What do y'all think of that idea? Not too cool. Government death clinics. Doctor Kavorkian Memorial Clinic. East of the Rockies. Oh, whoops! You would have been on the air, but you're not. West of the Rockies, on the wild card line. You're on the air.
+I. All right. Let me finish on the air, dear. Listen on the air. I do look at it as half empty. I admit it. But. All right. Let me finish on the air. Listen on the air. I do. I want to see how it turns out, and that goes back to the guy. I'm still not over that. The guy who wanted to have the government death clinics. You know. Euthanasia clinics where people who have had enough can go to end it all. What do y'all think of that idea? Not too cool. Government death clinics. Doctor Kavorkian Memorial Clinic. East of the Rockies. Oh, whoops! You would have been on the air, but you're not. West of the Rockies, on the wild card line. You're on the air.
 
 [02:23:00] Caller 33:  
 Hey, I heard you calling for a weather report from Alaska.

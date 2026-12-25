@@ -794,7 +794,13 @@ I would have said that is really whacked out stuff prior to 9/11, but you know, 
 Right, and if they use nukes, you can bet the national ID is going to be rammed through. Not that a driver's license isn't valid, or not that non-citizens shouldn't have a different kind of driver's license. I firmly believe the driver's license is enough ID, but you can see where this is going.
 
 [00:51:55] Art Bell:  
-Uh-huh. I suppose from a biblical perspective, mark of the beast is down line there somewhere, right? Right. In that process.
+Uh-huh. I suppose from a biblical perspective, mark of the beast is down line there somewhere, right?
+
+[00:52:02] Kathleen Keating:  
+Right.
+
+[00:52:02] Art Bell:  
+In that process.
 
 [00:52:04] Kathleen Keating:  
 Right. The national ID. I've had a lot of questions about it. It is not the mark in itself, but it is a precursor to the mark. It's kind of getting us adjusted, and I had found something in the code that was disturbing with anthrax that the money is going to be tainted, and you can see how that's going to play into a cashless society.

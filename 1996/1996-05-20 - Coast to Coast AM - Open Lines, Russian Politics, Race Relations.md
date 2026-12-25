@@ -591,10 +591,22 @@ Not a good idea. We have enough problems, and if they happen to slip up, we're g
 I mean, they're actually doing this so they can get to the lungs of these people thought to have died of this disease and revive this virus, revive the virus, and suppose it got loose.
 
 [00:56:35] Caller 12 (Ed):  
-Ah, that's it. They, they, you know, it's going to be like the, I think it's Andromeda strain type of thing. Yeah, yeah. And also, you had Brad Stager on Saturday. I tried to reach you, but I couldn't. Sunday. Oh, Sunday. Okay. He had something in his book, one of his books, one time about the Forest of Lost Children, and that was about the Angeles Forest area here. about children that mysterious disappearances there and he said I believe something about the time warps being in the mountains here so if anybody could give me more information on it or didn't he have an address that people could write
+Ah, that's it. They, they, you know, it's going to be like the, I think it's Andromeda strain type of thing.
+
+[00:56:42] Art Bell:  
+Yeah.
+
+[00:56:43] Caller 12 (Ed):  
+Yeah. And also, you had Brad Steiger on Saturday. I tried to reach you, but I couldn't.
+
+[00:56:48] Art Bell:  
+Sunday.
+
+[00:56:49] Caller 12 (Ed):  
+Oh, Sunday. Okay. He had something in his book, one of his books, one time about the Forest of Lost Children, and that was about the Angeles Forest area here. about children that mysterious disappearances there and he said I believe something about the time warps being in the mountains here so if anybody could give me more information on it or didn't he have an address that people could write to?
 
 [00:57:17] Art Bell:  
-To Yes he did
+Yes, he did.
 
 [00:57:19] Caller 12 (Ed):  
 Yeah
@@ -1254,7 +1266,7 @@ No. What he said was, "What is your problem?".
 Oh, I see.
 
 [01:26:02] Caller 23 (Douglas):  
-So I'll tell you if you're asking what my thesis is, I'll tell you what it is. It's Darwin's theory. A hundred years ago, not only Darwin, but nearly all of his prominent contemporaries. agreed that there was a superior race, the white race, and there's scientific reasons. There's all kinds of theories. Myself, before I read this just recently, I thought there might be some reason, and it seems to me there there could be many reasons. But one of the reasons is that the people in Northern Europe had to be brighter to survive. By comparison, in Africa, where perhaps the weather doesn't change, I'm only talking about the paradigms here. One only needs to learn how to hunt to survive. In the winter you hunt, in the summer you hunt, in the spring you hunt, in the fall you hunt. By comparison, in Northern Europe. in the summer you hunt, in the winter you die, unless you're a little bit brighter than that. I think by long-term action of this sort of activity, the weak got weeded out. This is Darwin's theory: survival of the fittest. And I've studied the history of this country. There are some trends, and they are observable in the larger cities like Los Angeles.
+So I'll tell you if you're asking what my thesis is, I'll tell you what it is. It's Darwin's theory. A hundred years ago, not only Darwin, but nearly all of his prominent contemporaries agreed that there was a superior race, the white race, and there's scientific reasons. There's all kinds of theories. Myself, before I read this just recently, I thought there might be some reason, and it seems to me there there could be many reasons. But one of the reasons is that the people in Northern Europe had to be brighter to survive. By comparison, in Africa, where perhaps the weather doesn't change, I'm only talking about the paradigms here. One only needs to learn how to hunt to survive. In the winter you hunt, in the summer you hunt, in the spring you hunt, in the fall you hunt. By comparison, in Northern Europe, in the summer you hunt, in the winter you die, unless you're a little bit brighter than that. I think by long-term action of this sort of activity, the weak got weeded out. This is Darwin's theory: survival of the fittest. And I've studied the history of this country. There are some trends, and they are observable in the larger cities like Los Angeles.
 
 [01:27:31] Caller 24 (Curtis):  
 That sounds like you have a psychological problem. Sounds like you have too much time on your hands. I don't see what the problem is. First of all, I'm from Generation X. I'm young. I'm only 27, and I don't see racism. I don't see color, and I don't. You're from a different a different generation than I am, obviously, and you know you're a product of the way you were raised. But however you are an adult, you're an adult now. You're able to make a decision. You're able to know from right wrong. All

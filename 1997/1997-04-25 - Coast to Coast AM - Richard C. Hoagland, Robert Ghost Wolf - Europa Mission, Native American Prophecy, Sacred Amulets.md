@@ -1137,7 +1137,7 @@ Yes, I know.
 And they seem to be taking on their own intelligence, which is another thing that's really curious. Is most viruses are in fact mechanical in in nature. They're not organic in nature.
 
 [02:23:05] Art Bell:  
-Well, probably like most things, Robert, they have a purpose, and increasingly that purpose seems to be less friendly. to us, harder to get hold of. We're beginning to get more disease, which we cannot control with traditional methods. Simply can't control. And penicillins don't work anymore. That sort of thing. We'll be right back. We're at the bottom of the hour. My guest is Robert Ghost Wolf. I'm Art Bell.
+Well, probably like most things, Robert, they have a purpose, and increasingly that purpose seems to be less friendly to us, harder to get hold of. We're beginning to get more disease, which we cannot control with traditional methods. Simply can't control. And penicillins don't work anymore. That sort of thing. We'll be right back. We're at the bottom of the hour. My guest is Robert Ghost Wolf. I'm Art Bell.
 
 [02:29:14] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.

@@ -853,10 +853,16 @@ So the scenario I'm suggesting to you would be very secret. We would do it, and 
 You know, I look at the news, and you hear troops are withdrawing. Then you hear another country's troops are advancing, and I don't really trust any of the news I'm getting out of there right now. I don't have a clue, but certainly when they step in and say time for Americans to leave, I know for sure when they step in and say here's aircraft, Americans are ordered to leave, then flag's about to go up.
 
 [01:10:51] Edward A. Dames:  
-There's going to be a conventional war if we if if we strike a deal with India like that. You bet, that's going to be a conventional war because the Pakistanis, if they're getting ready, if they're poised to launch, let's just say, you know, extending our our logic here, our insane logic, if the Pakistanis are indeed going to launch, and we take out, we take the queen off the chessboard, they're still they're going to they'll be they'll be as angry as Pismires. Then, and they're still going to attack. Do you think
+There's going to be a conventional war if we if if we strike a deal with India like that. You bet, that's going to be a conventional war because the Pakistanis, if they're getting ready, if they're poised to launch, let's just say, you know, extending our our logic here, our insane logic, if the Pakistanis are indeed going to launch, and we take out, we take the queen off the chessboard, they're still they're going to they'll be they'll be as angry as Pismires. Then, and they're still going to attack.
 
 [01:11:21] Art Bell:  
-There'll still be a war? Yeah. Do you think it's possible that they could have a conventional war that wouldn't go nuclear? Now, there are what three wars are so deep now? If they have another war now, both sides have nuclear weapons. Could they have a war, and on both sides they'd restrain from using nuclear weapons? It doesn't seem likely, does it?
+Do you think
+
+[01:11:21] Edward A. Dames:  
+There'll still be a war.
+
+[01:11:22] Art Bell:  
+Yeah. Do you think it's possible that they could have a conventional war that wouldn't go nuclear? Now, there are what three wars are so deep now? If they have another war now, both sides have nuclear weapons. Could they have a war, and on both sides they'd restrain from using nuclear weapons? It doesn't seem likely, does it?
 
 [01:11:44] Edward A. Dames:  
 It doesn't seem likely, but who knows? Yes, it's possible. But we would still be watching. We would still be watching, especially the Pakistanis. We would in a moment they they they they started. In fact, we wouldn't wait. We would not wait under those circumstances. We would probably preempt the Pakistanis. That's my guess. We have to choose sides, and the Indians are the winners. They're

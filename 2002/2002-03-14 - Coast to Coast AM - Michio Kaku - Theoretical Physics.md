@@ -998,7 +998,7 @@ And it means that you're fully conscious, fully conscious during this process, b
 So then, kind of like the kind of like the computer in 2001, you would slowly begin singing nursery rhymes toward the end.
 
 [01:05:13] Michio Kaku:  
-Right, that was a neural network. that was gradually disconnected.
+Right, that was a neural network that was gradually disconnected.
 
 [01:05:17] Art Bell:  
 Yes, right.

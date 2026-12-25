@@ -954,7 +954,7 @@ I think the topic of the program tonight was your best day and your worst day.
 I'm getting mostly worst days.
 
 [01:55:26] Caller 20 (Stan):  
-Well, my best day was when I married my wife. and my worst day is when I lost her.
+Well, my best day was when I married my wife, and my worst day is when I lost her.
 
 [01:55:34] Art Bell:  
 I hear that.

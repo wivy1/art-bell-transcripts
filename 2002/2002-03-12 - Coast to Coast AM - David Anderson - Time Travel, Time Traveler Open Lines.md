@@ -1762,7 +1762,7 @@ Doctor. Okay, doctor. If I if I were to do that, and now we'll enter the realm o
 What would what would be seen in the chair after you left? At that rate, when you went went into the field, this I'm talking purely optical now. I'm not talking about moving into a parallel universe or anything like that. Purely optical. If we accelerated that time rate field, we would see the field become black, and essentially you disappear. You we wouldn't be able to see you. The field would have a very opaque appearance.
 
 [01:46:28] Art Bell:  
-So I would now. for all intents and purposes, not exist in this timeline.
+So I would now, for all intents and purposes, not exist in this timeline.
 
 [01:46:35] David Anderson:  
 I think I think physically you exist in this time rate, time timeline. But essentially, you move forward three years. But maybe you move forward in the three years outside of the field. Maybe only in two days inside the field. So in your time, you pass two days, and then you come out on the other end three years later.

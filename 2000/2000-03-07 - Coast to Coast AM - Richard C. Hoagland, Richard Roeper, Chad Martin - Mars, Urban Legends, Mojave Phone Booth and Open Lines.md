@@ -2858,9 +2858,13 @@ And so they're fun to have on the air. I mean, they're just you know they there'
 Huh. Oh, and one more thing here. Can you give me that web page for for Desert Chad?
 
 [02:49:27] Art Bell:  
-It's on mine. Just simply go to my website www dot com and you'll see the link right there.
+It's on mine. Just simply go to my website www.artbell.com and you'll see the link right there.
 
-Oh, and you can see the phone booth. He's got pictures of the phone booth and all kinds of cool stuff up there.
+[02:49:34] Caller 12 (Ray):  
+Oh, it's just-
+
+[02:49:34] Art Bell:  
+And you can see the phone booth. He's got pictures of the phone booth and all kinds of cool stuff up there.
 
 [02:49:38] Caller 12 (Ray):  
 Okay.

@@ -393,7 +393,7 @@ We're still not there. Anyway, David, if they threw a rock at the dinosaurs, wha
 Oh well, exactly. Yeah, I mean, you're talking about civilizations that are so. And this is another thing. This this was a headline on CNN and Popular Science the first week of September 2006, and the headline, and there I am filming my movie From Here to Andromeda, which is about this. It says, "If we destroy this planet, will science find us a new one?" And the story was all about NASA's you know quest to find another Earth-like planet in the in our corner of the galaxy, and they have now scoured two over 200 planets that they thought there might be some hope, and none of them are compared to the beauty and the organic potential for organic life as Earth does.
 
 [00:55:21] Art Bell:  
-David, are you aware of this story of the hacker in England who hacked his way into into the NASA files? Well, he claims that he found evidence. of a secret U.S. program in space.
+David, are you aware of this story of the hacker in England who hacked his way into into the NASA files? Well, he claims that he found evidence of a secret U.S. program in space.
 
 Now I have no way of knowing whether that's true or not, but what if it is? Maybe we are looking for a way out, a way for humanity to continue if the worst should occur.
 

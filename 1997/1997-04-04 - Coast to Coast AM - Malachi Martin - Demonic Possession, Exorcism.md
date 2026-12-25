@@ -1508,7 +1508,7 @@ Good question. Okay, doesn't this point out to us the fact that Lucifer can imbu
 Sounds like you may have read "Windswept House."
 
 [02:20:43] Malachi Martin:  
-And the answer is absolutely yes. You're right. Lucifer can and does. And I said to Art at an earlier exchange this morning that politicking prelates. of any kind are abhorrent to God and have nothing really to do with the salvation of Jesus. I agree with you, sir.
+And the answer is absolutely yes. You're right. Lucifer can and does. And I said to Art at an earlier exchange this morning that politicking prelates of any kind are abhorrent to God and have nothing really to do with the salvation of Jesus. I agree with you, sir.
 
 [02:21:11] Art Bell:  
 Father, I've got an article here entitled "Two Eminent Churchmen Agree."

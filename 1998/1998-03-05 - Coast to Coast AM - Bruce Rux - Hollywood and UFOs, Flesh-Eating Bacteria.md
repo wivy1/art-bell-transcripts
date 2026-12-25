@@ -2298,7 +2298,13 @@ Exactly.
 [02:01:21] Art Bell:  
 Yeah, and if they had, you wouldn't even know. Look, it's the bottom of the hour, so we're going to have to break it off here. Thank you very much. Yeah, maybe my own stuff's coming back at me. From the high desert, this is Coast to Coast AM. Don't touch that dial. We'll be right back. 
 
-What you had to say about Dark Skies, Bruce? You were saying that Bruce Zabel. Mm-hmm. You take it from there.
+What you had to say about Dark Skies, Bruce? You were saying that Bruce Zabel.
+
+[02:01:49] Bruce Rux:  
+Mm-hmm.
+
+[02:01:50] Art Bell:  
+You take it from there.
 
 [02:01:52] Bruce Rux:  
 Well, Bryce Zabel.

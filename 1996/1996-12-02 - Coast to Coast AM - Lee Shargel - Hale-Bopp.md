@@ -676,7 +676,7 @@ Okay. I'm from Duluth, Minnesota.
 Right.
 
 [00:35:45] Caller 7 (Will):  
-And I do have a doctorate in molecular genetics. I am, and this is a fact, the first person to write in black and white that was my doctoral thesis, the molecular genetic mechanism for production of variability. in the light and heavy chains of immunoglobulins. I did this in the sixties, and that's how we fight viruses and bacteria. But a number of us, a reasonable large number of we, the people, some of us occasional listeners to and participants on various radio and TV talk shows, are beginning to raise a very important question: Is all this mysterious object with Hale-Bopp,
+And I do have a doctorate in molecular genetics. I am, and this is a fact, the first person to write in black and white that was my doctoral thesis, the molecular genetic mechanism for production of variability in the light and heavy chains of immunoglobulins. I did this in the sixties, and that's how we fight viruses and bacteria. But a number of us, a reasonable large number of we, the people, some of us occasional listeners to and participants on various radio and TV talk shows, are beginning to raise a very important question: Is all this mysterious object with Hale-Bopp,
 
 [00:36:35] Art Bell:  
 Hale-Bopp? That's Hale-Bopp, sir. B O P P.

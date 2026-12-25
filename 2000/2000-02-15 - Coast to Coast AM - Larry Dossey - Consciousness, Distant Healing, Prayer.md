@@ -2044,7 +2044,7 @@ Sorry about that.
 That's right.
 
 [02:33:38] Caller 22:  
-There's those electrical wall socket testers, you know, they test the current and whatnot. Yes. I'm wondering if that's a normal thing. for it to go on when someone touches it without it being plugged in the wall.
+There's those electrical wall socket testers, you know, they test the current and whatnot. Yes. I'm wondering if that's a normal thing for it to go on when someone touches it without it being plugged in the wall.
 
 [02:33:50] Art Bell:  
 Now, you're telling me that you can turn on electric, 110 volt electric wall socket testers?

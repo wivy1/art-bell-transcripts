@@ -1893,7 +1893,7 @@ You know, it's interesting. Geophysical events are just as easy as pie. For inst
 Our own government has exactly the same difficulty. I mean, they they have called potential certainly warnings of potential strikes by terrorists that have not come to pass. Well, did they prevent something that was about to occur by exposing the fact that they knew and were ready for it, or did it just not happen? Well, who knows?
 
 [02:20:53] Edward A. Dames:  
-Yeah, and we've had instances in the in in the past where we've looked ahead. at at at events that looked pretty solid and did involve an individual, and in some cases an assassination attempt, but they weren't that they weren't solid enough to hang our hats on. This has been a real learning experience.
+Yeah, and we've had instances in the in in the past where we've looked ahead at at at events that looked pretty solid and did involve an individual, and in some cases an assassination attempt, but they weren't that they weren't solid enough to hang our hats on. This has been a real learning experience.
 
 [02:21:20] Art Bell:  
 Well, let me let me extend the. Of course, Slee will like it. Then let me extend the the question just a bit more, and that is, if you were able to determine there was going to be an assassination, could you act to change the outcome of that event? Would it? I'm asking if you can change the future.

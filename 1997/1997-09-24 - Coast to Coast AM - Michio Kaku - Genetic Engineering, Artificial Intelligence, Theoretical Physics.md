@@ -1652,7 +1652,19 @@ M kaku.
 Yeah, that little twiddle, that little curly Q thing.
 
 [02:31:08] Art Bell:  
-Right. That's www dorsai, D-O R-S-A-I, dot org. Slash.
+Right. That's www.dorsai, D-O-R-S-A-I.
+
+[02:31:14] Michio Kaku:  
+Dot org.
+
+[02:31:15] Art Bell:  
+Dot org.
+
+[02:31:16] Michio Kaku:  
+Slash.
+
+[02:31:17] Art Bell:  
+Slash.
 
 [02:31:18] Michio Kaku:  
 Then that little twiddle.

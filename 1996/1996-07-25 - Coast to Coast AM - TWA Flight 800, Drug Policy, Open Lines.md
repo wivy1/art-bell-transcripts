@@ -463,7 +463,7 @@ It certainly is. Good morning, everybody. It is very good to be here. Open lines
 Tomorrow night. Richard Hoagland, Richard C. Hoagland of the Enterprise Mission, used to be called the Mars Mission. Now it's the Enterprise Mission, and he's got a lot to tell you. Some of it is going to concern, Well, Jupiter. Well, one of Jupiter's moons, and a lot more. You know what it's like when Richard is around. Graham Hancock and others, I think, have very well indeed paved the way for what the incredible Mr. Hoagland is going to be doing tomorrow night. So that's something you definitely don't want to miss. Believe me, you don't want to miss that.
 
 [00:41:46] Art Bell:  
-The Nebraska crop circle photograph is now on my web page. You'll find it in the Linda Moulton Howe section, along with the other crop circles. There is a new and fascinating crop circle in Chehalis, Washington, and I've got a photograph of it. This one just discovered. So, crop circles everywhere. Flight 800, a continuing subject of discussion. You all should by now be aware of the events of the day. There's a very little, teeny, teeny bit of audio that they're going to try to decipher. It's a, it's a tough job. I'll tell you what, it's a tough job they face. It's a fraction of a second, and I'm going to give some of you computer users a little job yourself, trying to decipher something that I'm that I that I happen to have, and I don't want to tell you too much about it just yet. West of the Rockies, you're on the air.
+The Nebraska crop circle photograph is now on my web page. You'll find it in the Linda Howe section, along with the other crop circles. There is a new and fascinating crop circle in Chehalis, Washington, and I've got a photograph of it. This one just discovered. So, crop circles everywhere. Flight 800, a continuing subject of discussion. You all should by now be aware of the events of the day. There's a very little, teeny, teeny bit of audio that they're going to try to decipher. It's a, it's a tough job. I'll tell you what, it's a tough job they face. It's a fraction of a second, and I'm going to give some of you computer users a little job yourself, trying to decipher something that I'm that I that I happen to have, and I don't want to tell you too much about it just yet. West of the Rockies, you're on the air.
 
 [00:42:49] Caller 6 (Danny):  
 Hello, it's Danny from Clackamas, Oregon.
@@ -3132,7 +3132,7 @@ I don't.
 You really don't?
 
 [02:35:23] Art Bell:  
-No. No, no. I think if Perot runs again, if he becomes a candidate, if he wants the candidacy. of the Reform Party-he's going to get it, but he's sure as hell not going to get 19.
+No. No, no. I think if Perot runs again, if he becomes a candidate, if he wants the candidacy of the Reform Party-he's going to get it, but he's sure as hell not going to get 19.
 
 [02:35:33] Caller 40:  
 Oh, he may.

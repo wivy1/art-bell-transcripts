@@ -2342,4 +2342,4 @@ Tell them all good night, sir.
 Good night. Have a good day, everybody.
 
 [02:04:28] Art Bell:  
-Yeah, that's right. Sleep well. in the darkness, in the dark, in the cold. Sleep well from the high deserts where the cold winds are blowing. Good night.
+Yeah, that's right. Sleep well in the darkness, in the dark, in the cold. Sleep well from the high deserts where the cold winds are blowing. Good night.

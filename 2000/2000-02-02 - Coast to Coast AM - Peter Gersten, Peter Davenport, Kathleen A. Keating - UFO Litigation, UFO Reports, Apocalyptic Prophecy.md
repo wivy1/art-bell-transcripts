@@ -3358,7 +3358,7 @@ You've made your own choice. You've made it for yourself. And God is such a givi
 Why were we given these egos that we have to sublimate?
 
 [03:07:25] Kathleen A. Keating:  
-We're all given challenges one way or another. I think the egos are tainted. through living.
+We're all given challenges one way or another. I think the egos are tainted through living.
 
 [03:07:34] Art Bell:  
 First time caller line, you're on air with Kathleen Keating. Hi.

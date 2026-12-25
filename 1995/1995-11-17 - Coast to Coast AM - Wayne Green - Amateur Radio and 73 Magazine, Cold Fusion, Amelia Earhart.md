@@ -455,7 +455,7 @@ Oh, by far,
 Yeah. Yeah, sure. Had gone along with the Federal Communications Commission, or even convinced them-I'm not sure which way-to take my privileges as a general class ham and reduce them and create new classes of license. I was so angry. I was so angry, Wayne, when I came back that I used to go on twenty meters and do broadcast anti-ARRL broadcasts. I was so angry at the league, and I remain angry. Dropped my membership, and I'm still angry about that to this day. I mean, I would go make broadcasts on twenty meters. I was so
 
 [00:27:34] Wayne Green:  
-Well. That was the greatest catastrophe in the history of amateur radio, and it's interesting how it came about. They had one of the board of directors. by the name of Mort Kahn W2KR and he was a multi millionaire as a result of having sold his transmitting manufacturing company to Otis Elevator and so he sat on his yacht out in Long Island Sound and became the Hudson Division director from that position he got the the general manager of ARRL fired and right
+Well. That was the greatest catastrophe in the history of amateur radio, and it's interesting how it came about. They had one of the board of directors by the name of Mort Kahn W2KR and he was a multi millionaire as a result of having sold his transmitting manufacturing company to Otis Elevator and so he sat on his yacht out in Long Island Sound and became the Hudson Division director from that position he got the the general manager of ARRL fired and right
 
 [00:28:18] Art Bell:  
 First time callers call area 702-727-1222
@@ -1039,7 +1039,7 @@ All right,
 He didn't want to admit it because she was the most famous woman in the world.
 
 [01:12:21] Art Bell:  
-Right, I understand. All right, I have one quick technical question, and I don't want the audience to go away. It'll be very quick. Maybe you can answer this for me, Wayne. It's one I've somebody sent a fax, and I've never been able to answer this myself. I run, you know, I've got an SP 220, and I run full kill a lot here, and I'm on 75 meters a lot, Wayne. There have been times. when I have been in, you know, talking to somebody, and I've released the microphone, and I actually hear either the last half or even an entire word of my own, plus the mic click, come back at me.
+Right, I understand. All right, I have one quick technical question, and I don't want the audience to go away. It'll be very quick. Maybe you can answer this for me, Wayne. It's one I've somebody sent a fax, and I've never been able to answer this myself. I run, you know, I've got an SP 220, and I run full kill a lot here, and I'm on 75 meters a lot, Wayne. There have been times when I have been in, you know, talking to somebody, and I've released the microphone, and I actually hear either the last half or even an entire word of my own, plus the mic click, come back at me.
 
 [01:13:04] Wayne Green:  
 Yep, I can explain that.

@@ -224,7 +224,7 @@ Oh, Terence, what is your website?
 It's at Levity. It's triple w dot levity dot com, and then just click on Terence McKenna there. Levity is L E V I T Y.
 
 [00:30:39] Art Bell:  
-So it's www dot levity dot com.
+So it's www.levity.com?
 
 [00:30:44] Terence McKenna:  
 Correct.

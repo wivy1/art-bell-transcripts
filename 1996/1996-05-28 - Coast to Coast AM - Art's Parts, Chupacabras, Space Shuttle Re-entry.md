@@ -3461,7 +3461,7 @@ Huh? Yeah, negative. I mean, we haven't heard from him yet, so
 Yeah. Well, I mean, if he does, she's in Billings. It's kind of a horrible story. It's in the it's in the May twenty seven spotlight. I know it's not your favorite, but it was a sworn affidavit. Affidavit.
 
 [02:57:41] Art Bell:  
-All right. Well, thank you. Yeah, she's talking about the supposed torture. of her father, and while he was in custody, the supposed torture of her father. So, y'all, you know me. I'll interview anybody. So, if I, if there's one thing that I really do try to be, whether I agree with something or not, I try to be fair with regard to the interviews I do, and I will interview people that I radically disagree with. Believe me, West of the Rockies, you're on the air. Go. You're on the air.
+All right. Well, thank you. Yeah, she's talking about the supposed torture of her father, and while he was in custody, the supposed torture of her father. So, y'all, you know me. I'll interview anybody. So, if I, if there's one thing that I really do try to be, whether I agree with something or not, I try to be fair with regard to the interviews I do, and I will interview people that I radically disagree with. Believe me, West of the Rockies, you're on the air. Go. You're on the air.
 
 [02:58:21] Caller 54:  
 Art.
