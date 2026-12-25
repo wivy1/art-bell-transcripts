@@ -3288,7 +3288,10 @@ All right.
 Well, great show.
 
 [02:35:38] Art Bell:  
-Thank you. Take care. Yeah, I have not yet heard how it went in California. Wildcard line, you're on the air. Hi.
+Thank you. Take care. Yeah, I have not yet heard how it went in California. Wildcard line, you're on the air.
+
+[02:35:47] Caller 17 (Cyan):  
+Hi.
 
 [02:35:48] Caller 17 (Cyan):  
 Oh, Art, I'm so glad I got through. I really enjoy your show. This is Cyan from Pollock Pines.

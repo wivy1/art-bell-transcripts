@@ -968,7 +968,7 @@ A few of us at the network just want to dedicate this little song to you on this
 [01:21:26] Steve Burgess (recording):  
 Arthur, this is Steve Burgess from Affiliate Relations, and for me and all the rest of the staff here, we want to wish you a very happy birthday.
 
-[01:21:26] Chancellor Broadcasting Staff (recording):  
+[01:21:32] Chancellor Broadcasting Staff (recording):  
 Brian Saylor, Holly Marple, Arthur, Tim Austin, happy birthday to you, big guy. John Newman, Lisa Lyon, Alex Joy, Karen Eddings, Bob Just, Ann Fredenberg, Thomas West. Donna, customer service. Mike Stafford. Stephanie Smith. Vicky Eastwood. Jose Corona. Omar Corona. Marcelo Corona. Miley Reed. And here's one you haven't heard. Verlin Beard. Kathy Pear. Jennifer Bates. Jim Oaks. Yutta Stensgaard. Julian Hudson. Summer Thompson. Roger Daniels. Valerie Knight. Marvin Pangburn. You're the Sims God. David Shortreed. Alan Masters. Delaney Conrad.
 
 [01:22:14] Alan Corbeth (recording):  

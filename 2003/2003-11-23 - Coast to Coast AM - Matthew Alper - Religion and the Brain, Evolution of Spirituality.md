@@ -299,7 +299,13 @@ That would be KOH 780 from Reno, but you can also try 640 KFI in LA. They might 
 Okay, it's 640, and then the other one is FM 101.
 
 [00:38:46] Art Bell:  
-A 100.1. 100.1. 100.1 FM. Okay, give it a try.
+A 100.1.
+
+[00:38:48] Caller 4 (Kathy):  
+100.1.
+
+[00:38:49] Art Bell:  
+100.1 FM. Okay, give it a try.
 
 [00:38:51] Caller 4 (Kathy):  
 I'm going to give that a try because I'm trying like crazy to get you here on the weekends, and I'm not having any luck.

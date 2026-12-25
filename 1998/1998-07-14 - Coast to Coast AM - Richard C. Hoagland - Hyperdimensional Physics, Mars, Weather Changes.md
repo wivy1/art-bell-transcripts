@@ -961,7 +961,13 @@ Well, I'm kind of trying to be careful, and we showed it at the University of Ne
 Blows people away. I mean, it really blows people away.
 
 [01:08:50] Richard C. Hoagland:  
-Well, Whitley Strieber gave you a very accurate report. Oh, yes. He was blown away. No, when he was here, you know, when I took him to dinner,
+Well, Whitley Strieber gave you a very accurate report.
+
+[01:08:53] Art Bell:  
+Oh, yes.
+
+[01:08:54] Richard C. Hoagland:  
+He was blown away. No, when he was here, you know, when I took him to dinner,
 
 [01:08:57] Art Bell:  
 Everybody is. I was too.

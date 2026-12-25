@@ -1678,7 +1678,13 @@ Well, not what you wanted to hear, but the straight stuff. There you go, caller.
 Thank you.
 
 [02:16:58] Art Bell:  
-Good luck. Good luck, doctor. Why, I mean, I understand that times are tough. Money is tough to come by, but aren't we really going the wrong way at a time when discoveries like this are increasing? It's very exciting, and we're going the wrong way.
+Good luck.
+
+[02:17:00] Harold Levison:  
+Good luck.
+
+[02:17:01] Art Bell:  
+Doctor, why, I mean, I understand that times are tough. Money is tough to come by, but aren't we really going the wrong way at a time when discoveries like this are increasing? It's very exciting, and we're going the wrong way.
 
 [02:17:21] Harold Levison:  
 Well, I certainly think so, but I think a politician would answer, "You can only pay for certain things, and society has to decide what is more important to it." And I think that you know, astronomy, although the numbers sound large when you look at it in just you know, in terms of what our salaries are, for example, is actually a fairly small amount compared to other things in the federal budget. And I think that it, this is again my personal belief, is that it's shortsighted. That science has a lot of very does a lot of very positive things on many levels in our society, and by I'm not destroying is too strong a word, but by decreasing the scientific output, I think it has very negative long-term effects on society.
