@@ -308,7 +308,145 @@ Yes, it is.
 Play it.
 
 [00:26:30] Exorcism tape (recording):  
-One. The strongest. You're the strongest. Is that all I meant? Yeah. You're the gatekeeper. Yeah. Yeah. Father, in the name of Jesus Christ, I lift. I lift. I command you to come to attention. I lift this answer that this devil Bob gave me. I lift it up to you if he lied to me. I pray the fire of heaven on him, burning his right eye. Yeah. And I want to hear it, God. Bob. You want to tell me the truth now? Okay. You say what I tell you to say. You line up to the Holy Ghost. Do you understand me? Yes. Say aye, Bob. Say aye. To I, Bob. I, Bob. The strongest demon in her. The strongest demon in her. Attach all others. Attach all others. To me. To me. We pull all odd parts. I command a woman, Chandler, to go down. Call the demon, Bob, up now. Come on, Bob. Baba, cut those shallots out of my shirt. I pray holy water, fire around you. I thank you for your help and your function. Now, go to church. Say what I tell you to say. You understand me? Yes. Say hi, Bob. Hi, Bob. The strongest devil. The strongest devil. In her. In her. Put all others. Put all others. Under my control. Under my control. To me. To me. We put. We put all our parts together out of all of Sandra's parts. We now leave her and go to the pit. Get her! Cut your mouth, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut. Push her, let her go, go to the pit.
+One. The strongest. You're the strongest. Is that all I meant? Yeah. You're the gatekeeper. Yeah. Yeah. Father, in the name of Jesus Christ, I lift. I lift. I command you to come to attention. I lift this answer that this devil Bob gave me. I lift it up to you if he lied to me. I pray the fire of heaven on him, burning his right eye. Yeah. And I want to hear it, God. Bob. You want to tell me the truth now?
+
+[00:27:08] Caller 5 (Mike) (recording):  
+Okay. You say what I tell you to say. You line up to the Holy Ghost. Do you understand me?
+
+[00:27:13] Unknown Speaker 1 (recording):  
+Yes.
+
+[00:27:15] Caller 5 (Mike) (recording):  
+Say, "I, Bob." Say, "I, Bob."
+
+[00:27:19] Unknown Speaker 1 (recording):  
+I, Bob.
+
+[00:27:21] Caller 5 (Mike) (recording):  
+The strongest demon in her.
+
+[00:27:24] Unknown Speaker 1 (recording):  
+The strongest demon in her.
+
+[00:27:27] Caller 5 (Mike) (recording):  
+Attach all others.
+
+[00:27:29] Unknown Speaker 1 (recording):  
+Attach all others.
+
+[00:27:31] Caller 5 (Mike) (recording):  
+To me.
+
+[00:27:32] Unknown Speaker 1 (recording):  
+To me.
+
+[00:27:34] Exorcism tape (recording):  
+We pull all odd parts. I command a woman, Chandler, to go down. Call the demon, Bob, up now. Come on, Bob. Baba, cut those shallots out of my shirt. I pray holy water, fire around you. I thank you for your help and your function. Now, go to church.
+
+[00:27:56] Caller 5 (Mike) (recording):  
+Say what I tell you to say. You understand me?
+
+[00:27:58] Unknown Speaker 1 (recording):  
+Yes.
+
+[00:27:59] Caller 5 (Mike) (recording):  
+Say, "I, Bob."
+
+[00:28:00] Unknown Speaker 1 (recording):  
+I, Bob.
+
+[00:28:01] Caller 5 (Mike) (recording):  
+The strongest devil.
+
+[00:28:02] Unknown Speaker 1 (recording):  
+The strongest devil.
+
+[00:28:03] Caller 5 (Mike) (recording):  
+In her.
+
+[00:28:03] Unknown Speaker 1 (recording):  
+In her.
+
+[00:28:05] Caller 5 (Mike) (recording):  
+Put all others.
+
+[00:28:07] Unknown Speaker 1 (recording):  
+Put all others.
+
+[00:28:08] Caller 5 (Mike) (recording):  
+Under my control.
+
+[00:28:09] Unknown Speaker 1 (recording):  
+Under my control.
+
+[00:28:11] Caller 5 (Mike) (recording):  
+To me.
+
+[00:28:11] Unknown Speaker 1 (recording):  
+To me.
+
+[00:28:12] Caller 5 (Mike) (recording):  
+We put.
+
+[00:28:13] Unknown Speaker 1 (recording):  
+We put.
+
+[00:28:14] Caller 5 (Mike) (recording):  
+All our parts.
+
+[00:28:15] Unknown Speaker 1 (recording):  
+All our parts.
+
+[00:28:16] Caller 5 (Mike) (recording):  
+Together.
+
+[00:28:17] Unknown Speaker 1 (recording):  
+Together.
+
+[00:28:18] Caller 5 (Mike) (recording):  
+Out of all. Out of all.
+
+[00:28:21] Unknown Speaker 1 (recording):  
+Out of all.
+
+[00:28:22] Caller 5 (Mike) (recording):  
+Of Sandra's parts.
+
+[00:28:24] Unknown Speaker 1 (recording):  
+Of Sandra's parts.
+
+[00:28:25] Caller 5 (Mike) (recording):  
+We now leave her.
+
+[00:28:26] Unknown Speaker 1 (recording):  
+We now leave her.
+
+[00:28:28] Caller 5 (Mike) (recording):  
+And go.
+
+[00:28:28] Unknown Speaker 1 (recording):  
+And go.
+
+[00:28:29] Caller 5 (Mike) (recording):  
+To.
+
+[00:28:30] Unknown Speaker 1 (recording):  
+To.
+
+[00:28:31] Caller 5 (Mike) (recording):  
+The.
+
+[00:28:31] Unknown Speaker 1 (recording):  
+The.
+
+[00:28:32] Caller 5 (Mike) (recording):  
+Pit.
+
+[00:28:33] Unknown Speaker 1 (recording):  
+Pit.
+
+[00:28:33] Exorcism tape (recording):  
+Get her! Cut your mouth, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut, cut. Push her, let her go, go to the pit.
 
 [00:28:48] Caller 5 (Mike):  
 Did you get it?

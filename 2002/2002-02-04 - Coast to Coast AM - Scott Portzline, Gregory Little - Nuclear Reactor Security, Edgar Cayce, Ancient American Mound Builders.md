@@ -1675,15 +1675,33 @@ Hi. Hello, Doctor Little. Hi. Hi, Art. It's nice to speak to you. I'm Pat from T
 Yes, ma'am.
 
 [01:41:19] Caller 8 (Pat):  
-I'm the director of a parapsychology research center, and you really caught my attention, and I stayed up to listen to you. So, so thanks for a wonderful show, both of you. Sure. But I have a question. I've done a lot of research on the crystals, and you know, have you taken the big crystal and just rubbed them together and seen actually the light bulb go on inside?
+I'm the director of a parapsychology research center, and you really caught my attention, and I stayed up to listen to you. So, so thanks for a wonderful show, both of you.
+
+[01:41:29] Art Bell:  
+Sure.
+
+[01:41:30] Caller 8 (Pat):  
+But I have a question. I've done a lot of research on the crystals, and you know, have you taken the big crystal and just rubbed them together and seen actually the light bulb go on inside?
 
 [01:41:42] Gregory Little:  
-Mm-hmm.
+Mm-hmm. Yes. Glow.
 
-[01:41:43] Caller 8 (Pat):  
-Yes. Glow. Yes. Hello. Yes. Are you there? Yeah. I think I lost you for a minute, my mono.
+[01:41:44] Caller 8 (Pat):  
+Well, here's the -
 
-[01:41:51] Art Bell:  
+[01:41:45] Gregory Little:  
+Glow. Yeah.
+
+[01:41:45] Caller 8 (Pat):  
+Pardon? Hello?
+
+[01:41:48] Gregory Little:  
+Yes. Are you there?
+
+[01:41:49] Caller 8 (Pat):  
+Yeah. I think I lost you for a minute, and I'm on a -
+
+[01:41:52] Art Bell:  
 All right. Well, we've got you again.
 
 [01:41:54] Gregory Little:  

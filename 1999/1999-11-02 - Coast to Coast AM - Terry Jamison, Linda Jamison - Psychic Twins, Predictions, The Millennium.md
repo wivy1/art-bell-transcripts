@@ -2765,7 +2765,25 @@ Paul from Wisconsin.
 Yes. I unfortunately do not have internet, and I was wondering if you could tell me what supposedly is going to happen on November seventh, to to the best of your knowledge.
 
 [02:32:52] Art Bell:  
-All I can tell you is that there is a big rumor that something is going to fall from the sky. three somethings actually, will fall from the sky on November 7th. But as far as I know, it is only that a rumor. Okay. Does that make sense? Yeah. Yeah. Thanks a lot. All right. You bet. Take care. All right. I I can't emphasize that enough. As far as I know, it's nothing, folks, except a rumor. But it's a strong and persistent one on the internet. Do I really think it will happen? Not sure.
+All I can tell you is that there is a big rumor that something is going to fall from the sky. three somethings actually, will fall from the sky on November 7th. But as far as I know, it is only that, a rumor.
+
+[02:33:08] Caller 37 (Paul):  
+All right. Okay.
+
+[02:33:10] Art Bell:  
+Does that make sense?
+
+[02:33:11] Caller 37 (Paul):  
+Yeah. Yeah, thanks a lot.
+
+[02:33:12] Art Bell:  
+All right. You bet. Take care.
+
+[02:33:13] Caller 37 (Paul):  
+Bye.
+
+[02:33:14] Art Bell:  
+I I can't emphasize that enough. As far as I know, it's nothing, folks, except a rumor. But it's a strong and persistent one on the internet. Do I really think it will happen? Not sure.
 
 [02:35:42] Art Bell:  
 Ah, good morning, everybody. Well, from Charlotte, North Carolina, Associated Press reports that the FBI is looking into religious extremists and others fearful of Armageddon and or a new world order, who may use millennium the millennium coming as a pretext for unleashing a wave of violence. FBI says we're not overreacting, we're not pushing the panic button, but we would be remiss if the U.S. did not prepare itself for this possibility. I agree. An abridged version titled "Project MEGIDDO" was released on the FBI's website Tuesday. Many extremist individual and groups place some significance on the next millennium, and as such, it will be it will present challenges to law enforcement at many levels, said the report. The significance is based primarily upon either religious beliefs relating to the apocalypse or political beliefs relating to the new world order conspiracy theory. In quotes. So they don't believe that, do you?

@@ -800,7 +800,13 @@ He said Houston, and Houston is a very important factor in, I think.
 All right. Well, you're straying off.
 
 [01:13:16] Caller 2 (Curtis):  
-Well, are you there? Yeah. Okay.
+Well, are you there?
+
+[01:13:18] Art Bell:  
+Yeah.
+
+[01:13:19] Caller 2 (Curtis):  
+Okay.
 
 [01:13:19] Art Bell:  
 You're kind of straying away from.

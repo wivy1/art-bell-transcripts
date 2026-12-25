@@ -35,7 +35,13 @@ You know, just before you go on, something just occurred to me. If you don't say
 Yeah.
 
 [00:05:48] Art Bell:  
-Yeah. Am I right? Yeah. In other words, you've got to start it with something, and we're programmed to say how are you. And when we begin a phone call or get on the air or something like that, we're just programmed that way. You're right. And if we don't say that, Then we are forced to say what you just did.
+Yeah. Am I right?
+
+[00:05:49] Caller 1:  
+Yeah, we're programmed.
+
+[00:05:49] Art Bell:  
+In other words, you've got to start it with something, and we're programmed to say how are you. And when we begin a phone call or get on the air or something like that, we're just programmed that way. You're right. And if we don't say that, Then we are forced to say what you just did.
 
 [00:06:02] Caller 1:  
 We feel guilty.

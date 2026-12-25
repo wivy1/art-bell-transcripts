@@ -1537,7 +1537,13 @@ In Seattle, Washington.
 Seattle. All right. Yell at us a little bit.
 
 [02:08:02] Caller 8 (Lee):  
-Okay. Yeah. Can you hear me? Okay. I've got a little cold. I'm sorry.
+Okay. Yeah. Can you hear me okay?
+
+[02:08:04] Art Bell:  
+Sure.
+
+[02:08:04] Caller 8 (Lee):  
+I've got a little cold. I'm sorry.
 
 [02:08:05] Art Bell:  
 Yeah, that's better.

@@ -683,7 +683,16 @@ Taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First t
 Once again, here I am. This is why I love live talk radio so much. You're never going to guess who I've got on the line. John Bro. John Bro. John Bro. He's the man who took the photograph we've got on the website tonight. This incredible photograph. I have always been in high doubt about people. You know, people have been taking photographs. It all began in Mexico City, really, with the eclipse down there, and tens of thousands of people seeing these craft in the corona of the sun. And I've always doubted that, thinking, well, there you are with a video camera taking pictures of the corona of the sun, and you're going to get artifacts. You know, I mean, video cameras, even CCDs produce artifacts. But this photograph that John Bro sent me blew my mind. These are not artifacts. There's no question about it, and I've been hoping John would call, and he has. So with Lee and Brit Elders just back from Mexico City, I'm going to add to the mix John Bro in a moment, and I'm going to ask him about this photograph. If you want to see it, go to my website now. It's under New Items, the John Bro photograph. Take a look. For those of you without computers, I can only say get our newsletter, or stand by for the description that you're about to get. To me, these craft, whatever in the hell they are, look like.
 
 [01:10:23] Art Bell:  
-You know, somebody said they look like something out of Star Wars, and they do. They don't look like any jet aircraft. Your first inclination is to say jet, but no. Look carefully. These are not any jets I've ever seen. At any rate, all of that coming up in a moment. The San Gene 96. It's on my website now. Whatever else you do, get up there and take a look. I want your comments. But here is the man who knows about this photograph, along with Lee and Brit Elders. Lee and Brit, are you there? Yes. Yes, we're here. All right, good. What about you, Mr. Bro? Have you joined us?
+You know, somebody said they look like something out of Star Wars, and they do. They don't look like any jet aircraft. Your first inclination is to say jet, but no. Look carefully. These are not any jets I've ever seen. At any rate, all of that coming up in a moment. The San Gene 96. It's on my website now. Whatever else you do, get up there and take a look. I want your comments. But here is the man who knows about this photograph, along with Lee and Brit Elders. Lee and Brit, are you there?
+
+[01:10:59] Lee Elders:  
+Yes.
+
+[01:10:59] Brit Elders:  
+Yes, we're here.
+
+[01:11:00] Art Bell:  
+All right, good. What about you, Mr. Bro? Have you joined us?
 
 [01:11:05] John Bro Wilkie:  
 I am certainly here, sir, and it's been a long time coming. I'm quite honored, and I'm glad to talk to Lee and Brit, and I'd like to say hi to the friends at Farsight.
