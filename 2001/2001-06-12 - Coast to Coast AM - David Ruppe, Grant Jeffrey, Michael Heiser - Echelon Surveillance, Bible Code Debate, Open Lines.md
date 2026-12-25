@@ -1463,7 +1463,7 @@ CBS News. I'm Jim Chenevey. A U.S. brokered ceasefire agreement is gaining momen
 Both Israel and the Palestinians have signed on to the ceasefire, and security chiefs will meet with a CIA official today to work out a timetable for implementation. Israeli officials say the U.S. plan calls for six weeks of calm followed by confidence-building measures such as Israel lifting its blockade of the West Bank and Gaza Strip. The Palestinians are supposed to arrest Islamic militants and prevent terrorist attacks. Live in Jerusalem, I'm Robert Berger, CBS News.
 
 [02:54:14] Jim Chenevey:  
-Federal prosecutors are expected to file charges in a terror bombing five years ago that left 19 American GIs dead in Saudi Arabia. CBS News correspondent Jim Stewart has learned 13 men, most of them Saudi citizens, will be indicted in connection with the Khobar Towers attack. But Stewart says there's frustration within the FBI over the names left off the list.
+Federal prosecutors are expected to file charges in a terror bombing 5 years ago that left 19 American GIs dead in Saudi Arabia. CBS News correspondent Jim Stewart has learned 13 men, most of them Saudi citizens, will be indicted in connection with the Khobar Towers attack. But Stewart says there's frustration within the FBI over the names left off the list.
 
 [02:54:35] Jim Stewart:  
 Already, finger pointing is going on. Accusations are being made here that there's been a that the Iranians are getting a free ride. You put all that against the background of the United States desperately wanting to improve its relations with this very very powerful and oil rich country, and law enforcement agents would have you believe that in this case justice has come up a little short.

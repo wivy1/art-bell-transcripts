@@ -1799,7 +1799,7 @@ Hi.
 Art, I think you're likening this situation to the Manchurian Candidate. Maybe more prophetic than you know. I want to mention to your audience out there that there's a U.S. News and World Report article of January 24th, 1994 that may be very interesting in this regard. Mr. Sims, when did you cease work from the CIA?
 
 [02:32:06] Derrel Sims:  
-I worked for the Central Intelligence Agency, and that was I went in this in the military in 10 March 68. I got out in '71. I spent a year in Korea. I spent two years in Central Intelligence Agency from '68 to '70.
+I worked for the Central Intelligence Agency, and that was I went in this in the military in 10 March 68. I got out in '71. I spent a year in Korea. I spent 2 years in Central Intelligence Agency from '68 to '70.
 
 [02:32:21] Caller 5:  
 Okay, because this article here is titled "Cold War Guinea Pigs: The Government's Secret Experiments Using Radiation, Mind Control Chemicals, and Drugs on Its Citizens," and it goes on. The report talks about how thousands, possibly thousands, of people were worked on by the government under the theory that we needed to because of the Cold War. They were given LSD, electro shocks.

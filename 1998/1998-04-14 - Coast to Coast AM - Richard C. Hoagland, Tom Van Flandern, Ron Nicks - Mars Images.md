@@ -971,7 +971,7 @@ For a manned mission to Mars.
 Yes.
 
 [01:55:31] Richard C. Hoagland:  
-The same center which two years ago announced the rock, remember the rock?
+The same center which 2 years ago announced the rock, remember the rock?
 
 [01:55:36] Art Bell:  
 Sure.

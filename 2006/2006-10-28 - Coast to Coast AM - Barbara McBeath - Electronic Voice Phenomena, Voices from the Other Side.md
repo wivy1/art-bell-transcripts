@@ -1779,7 +1779,7 @@ Art, it's a pleasure to speak with you again, finally.
 And you, sir.
 
 [02:23:27] Caller 14 (Robert):  
-Barbara. Is it possible to record, I guess, family EVP in a place that you've never lived in before? And well, I went blind three years ago, and ever since then, I have been visited by family members, animals, you know, whatever. And I'm just curious. I mean, I don't consider them haunting. I'm just curious, though, as to whether these spirits would have followed me here to Phoenix, and whether or not it would be possible to record them if they were so inclined.
+Barbara. Is it possible to record, I guess, family EVP in a place that you've never lived in before? And well, I went blind 3 years ago, and ever since then, I have been visited by family members, animals, you know, whatever. And I'm just curious. I mean, I don't consider them haunting. I'm just curious, though, as to whether these spirits would have followed me here to Phoenix, and whether or not it would be possible to record them if they were so inclined.
 
 [02:24:10] Barbara McBeath:  
 Yes, I believe it would be. If you have family members that are attached to you or are looking over you as type of a guardian angel type of thing, I believe that that would be possible, and you might want to try that.

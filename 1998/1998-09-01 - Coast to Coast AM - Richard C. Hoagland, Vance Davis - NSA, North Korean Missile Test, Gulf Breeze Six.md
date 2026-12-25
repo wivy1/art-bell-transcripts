@@ -302,7 +302,7 @@ Down here in 104 degrees.
 104 degrees, Vance. When were you NSA?
 
 [00:16:00] Vance Davis:  
-I was went in the military in 1983 from Wichita, Kansas. Went through school and then was assigned as a Army E-4 into NSA at Fort Meade, Maryland, and that was in 1984. So 1984 until 1990, I was in or around NSA all the time, and most of the time, except for two years, I had civilian bosses. Eighteen s on up,
+I was went in the military in 1983 from Wichita, Kansas. Went through school and then was assigned as a Army E-4 into NSA at Fort Meade, Maryland, and that was in 1984. So 1984 until 1990, I was in or around NSA all the time, and most of the time, except for 2 years, I had civilian bosses. Eighteen s on up,
 
 [00:16:32] Art Bell:  
 And you were an E-4 level.

@@ -395,7 +395,7 @@ That's right. Here, it turns out that we previously were looking at the bones of
 Really?
 
 [01:07:20] Michio Kaku:  
-Now, it would be unethical, probably, to use a human-that is, a woman-to carry the embryo of a Neanderthal, but some people have suggested maybe a chimpanzee. Because the apes, of course, are very close to us genetically. We're about 98% equivalent to a chimpanzee, our closest evolutionary neighbor. And so, some people have even suggested that perhaps using an ape to gestate an egg created from Neanderthal DNA. So it's not as far-fetched as it was just five years ago. A breakthrough has been made just recently in terms of reconstructing the genome. Now, for dinosaurs, by the way, the breakthrough there is that soft tissue. This is unbelievable. Soft tissue has been extracted from like the thigh bones of T. Rexes and things.
+Now, it would be unethical, probably, to use a human-that is, a woman-to carry the embryo of a Neanderthal, but some people have suggested maybe a chimpanzee. Because the apes, of course, are very close to us genetically. We're about 98% equivalent to a chimpanzee, our closest evolutionary neighbor. And so, some people have even suggested that perhaps using an ape to gestate an egg created from Neanderthal DNA. So it's not as far-fetched as it was just 5 years ago. A breakthrough has been made just recently in terms of reconstructing the genome. Now, for dinosaurs, by the way, the breakthrough there is that soft tissue. This is unbelievable. Soft tissue has been extracted from like the thigh bones of T. Rexes and things.
 
 [01:08:08] Art Bell:  
 Really?
@@ -974,7 +974,7 @@ Probably summer of 2009. That's the latest word from Geneva, Switzerland. A real
 So you had gone over.
 
 [02:12:02] Michio Kaku:  
-I was in Geneva. I was also in Geneva filming with BBC two years ago. I touched the tube, which actually will contain the beam. I actually touched it for the TV camera.
+I was in Geneva. I was also in Geneva filming with BBC 2 years ago. I touched the tube, which actually will contain the beam. I actually touched it for the TV camera.
 
 [02:12:13] Art Bell:  
 Wow!

@@ -576,7 +576,7 @@ But I think that we're going to. We can already do it in cell culture. Okay, we 
 Really.
 
 [01:02:05] Ronald Klatz:  
-Now, being able to do that in people is a is a different animal. We're talking about getting from the laboratory into humans. Maybe another five to ten years,
+Now, being able to do that in people is a is a different animal. We're talking about getting from the laboratory into humans. Maybe another 5 to 10 years,
 
 [01:02:17] Art Bell:  
 But somebody's going to be a human experiment a lot sooner than that, right?
@@ -2133,7 +2133,7 @@ Well, okay, I'm unusual, but you know, let's face it. You know, we lived in an a
 Yes.
 
 [02:39:03] Ronald Klatz:  
-You have a family. Sure. If you live long enough, you get to retire. Then you develop two degenerative diseases. You fight those degenerative diseases and go broke in the process for the next seven to twelve years, and then you die.
+You have a family. Sure. If you live long enough, you get to retire. Then you develop two degenerative diseases. You fight those degenerative diseases and go broke in the process for the next 7 to 12 years, and then you die.
 
 [02:39:15] Art Bell:  
 Right. And

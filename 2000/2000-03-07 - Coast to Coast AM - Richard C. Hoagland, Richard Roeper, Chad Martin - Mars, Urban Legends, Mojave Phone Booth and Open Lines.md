@@ -1004,7 +1004,7 @@ Yeah, and I could never quite figure out exactly why one finally dies and then i
 The new suckers,
 
 [01:09:00] Richard Roeper:  
-Exactly, and the teachers who have been on campus longer than professors are saying, "Oh man, we heard this four years ago."
+Exactly, and the teachers who have been on campus longer than professors are saying, "Oh man, we heard this 4 years ago."
 
 [01:09:07] Art Bell:  
 Any specific examples?

@@ -1381,7 +1381,7 @@ Dr. Kosko, a lot of your concepts are over my head, and this is a college gradua
 In particular, the brain interface, the chip-neuron interface. A lot of work on it, especially in the hippocampus.
 
 [02:27:55] Caller 8 (Bart):  
-Do you foresee any hope for a person like me who is in dire need of difficult open heart surgery? Yet I'm not able to have it because of other complications. It would be too much of a strain on other parts of my body, which the heart has depleted their their ability to function correctly, like my liver. So I'm faced with this dilemma, and you and I'm looking for any. I'm casting about for some kind of hope somewhere. If I can hang on for another five or ten years and not die in between, do you see any possibility of that?
+Do you foresee any hope for a person like me who is in dire need of difficult open heart surgery? Yet I'm not able to have it because of other complications. It would be too much of a strain on other parts of my body, which the heart has depleted their their ability to function correctly, like my liver. So I'm faced with this dilemma, and you and I'm looking for any. I'm casting about for some kind of hope somewhere. If I can hang on for another 5 or 10 years and not die in between, do you see any possibility of that?
 
 [02:28:29] Art Bell:  
 Yeah, that's a very good question. A lot of people, of course, in a very similar position. So medically and with nanotechnology and any other developments that are going on, how much hope for people who can hang for another five years or so?

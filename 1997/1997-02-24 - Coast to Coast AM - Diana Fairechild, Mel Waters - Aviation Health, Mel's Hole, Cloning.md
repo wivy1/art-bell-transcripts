@@ -1344,7 +1344,7 @@ Well, the the FAA, or actually the Nuclear Regulatory Commission, changed the te
 Is anybody doing any studying on statistics of various cancers for people who professionally fly?
 
 [01:23:46] Caller 8:  
-I don't know. I kind of doubt it. The airlines really don't want the information to get out because they're afraid they're going to scare the passengers away. The FAA has had the dual mission of promoting airline travel and enforcing the regulations, so they really haven't wanted to do anything about it. was a study that was out about eight or ten years ago that where they were. It was a notice of proposed rulemaking at the FAA. I was one of the four people in the country that responded to it because of the my studies with the Geiger counter.
+I don't know. I kind of doubt it. The airlines really don't want the information to get out because they're afraid they're going to scare the passengers away. The FAA has had the dual mission of promoting airline travel and enforcing the regulations, so they really haven't wanted to do anything about it. was a study that was out about 8 or 10 years ago that where they were. It was a notice of proposed rulemaking at the FAA. I was one of the four people in the country that responded to it because of the my studies with the Geiger counter.
 
 [01:24:21] Art Bell:  
 All right, Captain. We are woefully short of time, so I'm going to have to end it there. Diana, you have been a great pleasure to have on the air. I thank you, and I hope everybody out there will take buy your book number one, which is what Jet Smart.
@@ -1611,7 +1611,7 @@ Yeah, that's someone's- I believe I haven't done the math on there. I always for
 But how long have you owned this property with a hole?
 
 [01:41:41] Mel Waters:  
-We've had the property for about four years now, and you know that the guy that had it there had been there for a long time. I believe he'd been there for over 40 years. It's very rustic. I think I might have indicated to you we do not have electricity there. We do not have phone service.
+We've had the property for about 4 years now, and you know that the guy that had it there had been there for a long time. I believe he'd been there for over 40 years. It's very rustic. I think I might have indicated to you we do not have electricity there. We do not have phone service.
 
 [01:42:00] Art Bell:  
 No, it's just raw property, right?

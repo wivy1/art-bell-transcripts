@@ -68,7 +68,7 @@ Normal, yes, it was.
 And that's where I guess with General Trudeau. In what year?
 
 [00:13:55] Philip J. Corso:  
-I joined him first. I was in Army Intelligence, and he sent me to the White House. So I stayed there for four years, and then I came back to the United States in 1960, and I really joined him in research and development.
+I joined him first. I was in Army Intelligence, and he sent me to the White House. So I stayed there for 4 years, and then I came back to the United States in 1960, and I really joined him in research and development.
 
 [00:14:08] Art Bell:  
 What did you do at the White House, Colonel?

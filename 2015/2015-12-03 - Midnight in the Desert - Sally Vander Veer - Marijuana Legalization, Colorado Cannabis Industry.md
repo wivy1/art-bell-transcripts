@@ -494,7 +494,7 @@ It's 420 friendly in their car, so a lot of great business, and several more to 
 Wow, it sounds pretty good so far. Any downside for Colorado that you'd name?
 
 [00:36:08] Sally Vander Veer:  
-Let's see. I guess I'm biased, but no. I know there are, and I'm sure you'll have callers that say, "Well, what about this and what about that?" And that's just because I don't think in those terms. But downside for Colorado? No. I mean, the eyes of the nation are on us, so we've got a lot to prove, and we've got to do it well. You know, people would say now teenagers have more access to it, when in fact, less teenagers in Colorado are smoking pot now than they did five years ago.
+Let's see. I guess I'm biased, but no. I know there are, and I'm sure you'll have callers that say, "Well, what about this and what about that?" And that's just because I don't think in those terms. But downside for Colorado? No. I mean, the eyes of the nation are on us, so we've got a lot to prove, and we've got to do it well. You know, people would say now teenagers have more access to it, when in fact, less teenagers in Colorado are smoking pot now than they did 5 years ago.
 
 [00:36:39] Art Bell:  
 Really?

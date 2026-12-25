@@ -897,7 +897,7 @@ As a matter of fact, there were phrases from my book used in that article, and j
 Oh boy!
 
 [01:10:51] Matthew Alper:  
-So what happened was one of these well known academics who I sent the book to, a day after he read it. This was four years ago. He wrote an article online about his groundbreaking new theory about humans being wired to believe in God. He just took my book and rewrote it into an article online and called it his theory because he's a big shot and he's a Ph.D. and an MD, and he very smugly claimed all of this stuff as his own.
+So what happened was one of these well known academics who I sent the book to, a day after he read it. This was 4 years ago. He wrote an article online about his groundbreaking new theory about humans being wired to believe in God. He just took my book and rewrote it into an article online and called it his theory because he's a big shot and he's a Ph.D. and an MD, and he very smugly claimed all of this stuff as his own.
 
 [01:11:21] Art Bell:  
 Yeah.
@@ -1614,7 +1614,7 @@ Yep.
 All right. Well, that makes it rare on top of everything else. Plus, you'll be recognized even if it's after you're well, you know, gone. You will be recognized as the original person thinking of this and discovering this, I mean, you will be. That's all there is to it. It can't, you know. I've seen it happen again and again and again. I mean, after people pass on, even though all their life they've suffered without recognition or monetary reward, they do get it after they're gone. Now, I realize this has drawbacks as far as you're concerned, but there should be a certain sense of satisfaction in that notion.
 
 [02:07:08] Matthew Alper:  
-Well, there is. You know, when you see your ideas on the cover of Time Magazine, you know, six years later, sure, it's satisfying. And then, you know, unfortunately, it's very disheartening when you read the article and you see all of your ideas. You see basically your life's work being restated by other people saying, "And then I had this idea, this brilliant idea that it evolved because of our awareness of death." And I spoke to the authors of that Time article, and I said, "Listen, an injustice has been served here." And I informed them what happened and how I sent this person my book four years ago.
+Well, there is. You know, when you see your ideas on the cover of Time Magazine, you know, 6 years later, sure, it's satisfying. And then, you know, unfortunately, it's very disheartening when you read the article and you see all of your ideas. You see basically your life's work being restated by other people saying, "And then I had this idea, this brilliant idea that it evolved because of our awareness of death." And I spoke to the authors of that Time article, and I said, "Listen, an injustice has been served here." And I informed them what happened and how I sent this person my book 4 years ago.
 
 [02:07:43] Art Bell:  
 Well, obviously, you sent them your book to back up what you were saying, right?

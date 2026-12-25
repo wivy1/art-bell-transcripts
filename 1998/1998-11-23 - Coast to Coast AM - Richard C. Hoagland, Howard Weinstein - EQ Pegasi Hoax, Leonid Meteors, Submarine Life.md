@@ -3146,7 +3146,7 @@ Yeah, there's many a number of enlisted men who then go the officer route after 
 You were in for how long, Howard?
 
 [02:49:37] Howard Weinstein:  
-Six years, eleven months, and twenty-one days.
+Six years, 11 months, and 21 days.
 
 [02:49:41] Art Bell:  
 What? Yeah, I used to keep track of it just like that too. What? Why did you get out?

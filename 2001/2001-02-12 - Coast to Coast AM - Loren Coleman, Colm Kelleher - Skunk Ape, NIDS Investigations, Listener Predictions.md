@@ -299,7 +299,7 @@ No, you'd probably get your tranquilizer gun. You'd bring in your animal control
 Okay, so your vote then is stun it, put it to sleep, and get it to Busch Gardens or someplace like that.
 
 [00:32:40] Loren Coleman:  
-Well, study it, and then I think you create preserves, you create reservoirs, you know, reservations of areas that you know these things exist, and then you protect them and you put laws into effect right away. It's been done with the coelacanths in Indonesia. They discovered a whole population of you know 65-million-year-old fossil, living fossil coelacanths off of Indonesia two years ago, and that whole area now is a protected area.
+Well, study it, and then I think you create preserves, you create reservoirs, you know, reservations of areas that you know these things exist, and then you protect them and you put laws into effect right away. It's been done with the coelacanths in Indonesia. They discovered a whole population of you know 65-million-year-old fossil, living fossil coelacanths off of Indonesia 2 years ago, and that whole area now is a protected area.
 
 [00:33:07] Art Bell:  
 Loren, if we were to capture one of these creatures, what might we learn?
@@ -1298,7 +1298,7 @@ Right, right,
 And that's how they ended that.
 
 [02:55:11] Colm Kelleher:  
-Well, you know, it's an interesting story that the Project Blue Book. We just got hold of the unpublished manuscript from Lieutenant Colonel Hector Quintanilla, who was, as you know, was head of Project Blue Book between 1963 and 1969, and 1969 is when it terminated. So he was there for the final six years of Project Blue Book.
+Well, you know, it's an interesting story that the Project Blue Book. We just got hold of the unpublished manuscript from Lieutenant Colonel Hector Quintanilla, who was, as you know, was head of Project Blue Book between 1963 and 1969, and 1969 is when it terminated. So he was there for the final 6 years of Project Blue Book.
 
 [02:55:34] Art Bell:  
 Yes.
@@ -1751,7 +1751,7 @@ So
 I think I'd probably get out myself.
 
 [03:11:29] Caller 6 (Reba):  
-Yeah, it was serious enough that I that yes, I moved here five years ago, and I couldn't get out fast enough, and I made sure that I was up at the 3,500 foot level when I moved.
+Yeah, it was serious enough that I that yes, I moved here 5 years ago, and I couldn't get out fast enough, and I made sure that I was up at the 3,500 foot level when I moved.
 
 [03:11:40] Art Bell:  
 And you now believe it to be very close.
@@ -1925,7 +1925,7 @@ Oh, I'm sorry, I forgot.
 You come on the air raw. You got to be ready to do your thing.
 
 [03:16:15] Caller 9 (Art):  
-All right, I'm Art, and I live up in Idaho. I used to live in Vegas, moved up here two years ago.
+All right, I'm Art, and I live up in Idaho. I used to live in Vegas, moved up here 2 years ago.
 
 [03:16:19] Art Bell:  
 Oh yes.

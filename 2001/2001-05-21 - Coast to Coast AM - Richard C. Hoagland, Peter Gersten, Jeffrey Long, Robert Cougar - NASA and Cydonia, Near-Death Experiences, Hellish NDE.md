@@ -113,7 +113,7 @@ Yes, definitely. I think we even specified the entire face. I believe only what 
 The northwestern side has been imaged so far.
 
 [00:09:54] Peter Gersten:  
-Yeah, and there was evidence that basically they had the image of the entire face, but they hadn't released it. So we asked number one, release all the images that you have that you haven't released so far of Cydonia. Number two, reimage the face. And I think there was another request also. So I didn't think they were going to respond at all. And thirty days passed, and there was no response. I returned to Sedona on Friday night, and lo and behold, I found a letter from NASA, from Dr. Weiler, the administrator for what is it, space sciences,
+Yeah, and there was evidence that basically they had the image of the entire face, but they hadn't released it. So we asked number one, release all the images that you have that you haven't released so far of Cydonia. Number two, reimage the face. And I think there was another request also. So I didn't think they were going to respond at all. And 30 days passed, and there was no response. I returned to Sedona on Friday night, and lo and behold, I found a letter from NASA, from Dr. Weiler, the administrator for what is it, space sciences,
 
 [00:10:29] Richard C. Hoagland:  
 The associate administrator for space science. He's basically one of Goldin's vice presidents.

@@ -29,7 +29,7 @@ That's not quite out yet.
 Not quite out. Was really new then, huh?
 
 [00:04:20] Brad Steiger:  
-Right. And we should also just one little thing because some of your people are saying, "Hey, I bought Guardian Angels and Spirit Guides three years ago." This is now the mass market. The little paperback size is coming out now. So that's so.
+Right. And we should also just one little thing because some of your people are saying, "Hey, I bought Guardian Angels and Spirit Guides 3 years ago." This is now the mass market. The little paperback size is coming out now. So that's so.
 
 [00:04:33] Art Bell:  
 So it was originally a hardback.
@@ -935,7 +935,7 @@ I have seen forms like that, and I am also at the same time I experience I don't
 Okay, right. That was that's interesting because I have not mentioned that usually, but that was part of it.
 
 [01:29:27] Caller 2:  
-Okay, mine started after I was in a horrific boating accident three years ago that I should have I and three other people should have been killed instantly. Okay, some reason I was spared, and it got me thinking. Why am I here? I don't know the purpose, but I knew I was here for a purpose. Whether you are raise me or raise my children, I don't know what.
+Okay, mine started after I was in a horrific boating accident 3 years ago that I should have I and three other people should have been killed instantly. Okay, some reason I was spared, and it got me thinking. Why am I here? I don't know the purpose, but I knew I was here for a purpose. Whether you are raise me or raise my children, I don't know what.
 
 [01:29:48] Art Bell:  
 All right, well that's the same thing that Gordon Michael Scallion said about the geometric patterns. Though he might not be able to relate it now, at the time that he saw them, he understood it all.

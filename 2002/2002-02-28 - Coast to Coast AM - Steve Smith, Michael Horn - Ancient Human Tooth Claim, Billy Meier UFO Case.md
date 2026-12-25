@@ -1371,7 +1371,7 @@ There are signals of a looming third world war that they say we must heed, and s
 Does it specify where this war begins?
 
 [02:04:58] Michael Horn:  
-Well, I don't think exactly. Although in a previous prediction from Meier, I believe from '78, he talks about a chain of events that NATO and the UN will be powerless to stop. It will erupt out of a conventional war, one plus one plus one, and then there's a nuclear war. Now, what they're saying here is that this war should break out. Should we not collectively wake up and say, let's do something else? It's going to go on for three years and eleven months, and then end in October of the fourth year.
+Well, I don't think exactly. Although in a previous prediction from Meier, I believe from '78, he talks about a chain of events that NATO and the UN will be powerless to stop. It will erupt out of a conventional war, one plus one plus one, and then there's a nuclear war. Now, what they're saying here is that this war should break out. Should we not collectively wake up and say, let's do something else? It's going to go on for three years and 11 months, and then end in October of the fourth year.
 
 [02:05:32] Art Bell:  
 I think that Americans don't understand how close to nuclear war we've been. CNN was running some very interesting quotes from just now released Nixon tapes earlier in the day, and Nixon had absolutely, he was absolutely ready to nuke North Vietnam. Yeah. Blow those bastards right off the face of the earth. And of all people who stopped him, Kissinger. Wasn't that weird? Stopped him, and then of course there was Cuba. People do not understand how close we've come. Of course, big concern there, not escalating Vietnam War with crazy Johnson.

@@ -458,7 +458,7 @@ Yes.
 From that point to usability, how long?
 
 [00:53:28] William R. Forstchen:  
-Five to ten years.
+5 to 10 years.
 
 [00:53:30] Art Bell:  
 Well, that's a lot of work.

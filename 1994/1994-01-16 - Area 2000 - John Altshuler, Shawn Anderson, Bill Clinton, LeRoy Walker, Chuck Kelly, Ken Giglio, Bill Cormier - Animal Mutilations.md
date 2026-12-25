@@ -188,7 +188,7 @@ Then the one for cult behavior. I am continually in the process of trying to lea
 
 But it seems to me that if cult behavior were involved in these situations, that they would have to do it very quickly, and certainly by now they would have been caught. And they never happened. They've been caught for sure that are involved in animal death and animal kills, and they have been caught.
 
-I know that in India, about a year ago, I received a call from I think it was an investigator from the world who called me about an animal mutilation in India. You know, we have various incidents of animal mutilation cases, but three years ago we found a group of people that were, in fact, I think, the cult leaders, killed these animals, caught them, arrested them, and they were going to jail.
+I know that in India, about a year ago, I received a call from I think it was an investigator from the world who called me about an animal mutilation in India. You know, we have various incidents of animal mutilation cases, but 3 years ago we found a group of people that were, in fact, I think, the cult leaders, killed these animals, caught them, arrested them, and they were going to jail.
 
 [00:23:11] Art Bell:  
 As a matter of interest, in that case, since it is documented, what manner of mutilation was there? Were you able to do that? No. It would be interesting to know if the same charged incident was by each or each. Well,

@@ -708,7 +708,7 @@ Yes, they are. And in fact, not to plug my event too much, but we're actually sp
 And and for how long then are you protected with regard to the use of that specific technology?
 
 [00:58:44] Charles Ostman:  
-Well, no, this is patent law, and I don't want to claim to be an expert in patent law, although I've certainly done my share of reading patents, but but I you know you can file a provisional patent, which lasts for a year, I believe, as a kind of a placeholder, and then you actually file which a regular patent. And I think the statute limitations. Oh gosh, I'm going to get this wrong probably. Some are seven years and some are 15 years, and I forget which the difference is.
+Well, no, this is patent law, and I don't want to claim to be an expert in patent law, although I've certainly done my share of reading patents, but but I you know you can file a provisional patent, which lasts for a year, I believe, as a kind of a placeholder, and then you actually file which a regular patent. And I think the statute limitations. Oh gosh, I'm going to get this wrong probably. Some are 7 years and some are 15 years, and I forget which the difference is.
 
 [00:59:06] Art Bell:  
 You know, there are those saying that as desperate as the world's energy situation is, these patents ought not be allowed. That all of this should be given to the world free of charge.
@@ -1332,7 +1332,7 @@ This could be a very bad thing. I am truly on your side with this, and so I'm no
 All right, with the fact in mind that China might not have all the same cautions in place that we do, how worried are you?
 
 [01:39:19] Charles Ostman:  
-I think it's something to be concerned about, not tomorrow, but maybe in five or ten years. I mean, people could start experimenting with this stuff, and we wouldn't even know it. Here's the real rub with nanotech. If I could just back away a little bit, just a larger view.
+I think it's something to be concerned about, not tomorrow, but maybe in 5 or 10 years. I mean, people could start experimenting with this stuff, and we wouldn't even know it. Here's the real rub with nanotech. If I could just back away a little bit, just a larger view.
 
 [01:39:31] Art Bell:  
 Sure.

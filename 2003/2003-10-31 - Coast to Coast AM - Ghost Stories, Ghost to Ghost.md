@@ -25,7 +25,7 @@ I'm in Arkansas.
 In Arkansas. Uh huh. And what do you? Well, fire away.
 
 [00:04:21] Caller 1 (Virginia):  
-Okay. This happened two years ago. It was the end of summer, and I had taken my nine year old son down to Galveston. The idea was to, you know, lay in the sun and relax.
+Okay. This happened 2 years ago. It was the end of summer, and I had taken my nine year old son down to Galveston. The idea was to, you know, lay in the sun and relax.
 
 [00:04:36] Art Bell:  
 Sure.
@@ -667,7 +667,7 @@ And I'm beginning to look in the New York Times, trying to find another apartmen
 I can, yes.
 
 [00:40:00] Caller 5 (Robert):  
-But had I not had this warning and not made these preparations, it would have been a far greater disaster. Now let's flash forward two years. It's 1977. At that time, I had come up in the world in terms of my career. I was running the night shift of a major ad typography studio in New York City. This is back before the days of the Macintosh and desktop publishing revolution, where it actually took skill to produce typography.
+But had I not had this warning and not made these preparations, it would have been a far greater disaster. Now let's flash forward 2 years. It's 1977. At that time, I had come up in the world in terms of my career. I was running the night shift of a major ad typography studio in New York City. This is back before the days of the Macintosh and desktop publishing revolution, where it actually took skill to produce typography.
 
 [00:40:29] Art Bell:  
 Okay, we got about a minute or so.

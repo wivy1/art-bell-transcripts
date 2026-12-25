@@ -1217,7 +1217,7 @@ Right.
 And what I tell them is this is a very exciting time for them, in that if we're going to solve these problems, it's unlike any time in history where the knowledge of the scientists and engineers is going to be essential to solving these problems. And they have to they have a great responsibility to help the world solve these problems and to do it in a way that's that makes us good stewards of the earth. And I do not see the oil companies as being the menaces that I have seen them painted as because my students are going off and working for those companies. They're a different culture, and their desire is to do is to treat the earth well and generate clean energy. And so, I think it's an incredibly exciting time for the students in this area, and I think it's a very productive place to be too. If people are looking for jobs, the energy sector is going to be a place where there's just going to be a tremendous demand for knowledgeable people.
 
 [01:33:12] Art Bell:  
-Professor, there's a group of people out there who believe that oil is endless in the sense that when you drill and you begin to run out of oil, if you just cap that well and come back in five or ten years, like the horn of plenty, it will fill back up again, and you can pump it out again.
+Professor, there's a group of people out there who believe that oil is endless in the sense that when you drill and you begin to run out of oil, if you just cap that well and come back in 5 or 10 years, like the horn of plenty, it will fill back up again, and you can pump it out again.
 
 [01:33:30] Mark Eberhart:  
 Well, they're wrong.

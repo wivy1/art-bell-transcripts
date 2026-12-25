@@ -508,7 +508,7 @@ Yes.
 Or for that matter, to the world.
 
 [00:52:35] Lindsey Williams:  
-Yes, very definitely so. Now let me go back and explain why I speak with some authority on this. Two years ago - now, I authored a book five years ago entitled "You Can Live," which put me into the alternative medicine field, and I lecture all over the country and in many other places on this subject. About two years ago, I began receiving some very strange newspaper articles, documentation from different sources of people that would send it to me, because we researchers - that's where we get most of our material - is folks that, like they do, they fax things into you.
+Yes, very definitely so. Now let me go back and explain why I speak with some authority on this. Two years ago - now, I authored a book 5 years ago entitled "You Can Live," which put me into the alternative medicine field, and I lecture all over the country and in many other places on this subject. About two years ago, I began receiving some very strange newspaper articles, documentation from different sources of people that would send it to me, because we researchers - that's where we get most of our material - is folks that, like they do, they fax things into you.
 
 [00:53:10] Art Bell:  
 Sure.
@@ -1058,7 +1058,7 @@ Well, I hope it'll stop. I really-
 We all better hope.
 
 [01:53:34] Lindsey Williams:  
-I would like to be able to say Lindsey Williams was a prophet two years ago when I was one of the first ones to have a lecture on this across the nation in public, and I'd like to say that my videotape, which we did one year ago,
+I would like to be able to say Lindsey Williams was a prophet 2 years ago when I was one of the first ones to have a lecture on this across the nation in public, and I'd like to say that my videotape, which we did one year ago,
 
 [01:53:45] Art Bell:  
 Yeah. Go ahead, get it.

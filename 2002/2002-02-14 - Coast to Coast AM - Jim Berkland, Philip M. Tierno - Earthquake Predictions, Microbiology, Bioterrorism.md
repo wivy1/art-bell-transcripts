@@ -346,7 +346,7 @@ Yeah. And so that's where the animals react.
 That was really the first thing you worked on, wasn't it? I mean, you were making predictions by watching the number of lost animals.
 
 [00:26:39] Jim Berkland:  
-No, actually, that came five years after I started using the tides.
+No, actually, that came 5 years after I started using the tides.
 
 [00:26:43] Art Bell:  
 Oh, really?

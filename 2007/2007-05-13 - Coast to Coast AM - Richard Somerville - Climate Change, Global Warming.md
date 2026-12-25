@@ -94,7 +94,7 @@ It is off.
 Oh, thought I could hear it in the background. All right, twelve signs of the zodiac.
 
 [00:22:30] Caller 3 (Dan):  
-It also happens to be the twelve months in the year, and I think it's also interesting in how the Mayan calendar should happen to expire in December of 2012. I was wondering, what do you make of it?
+It also happens to be the 12 months in the year, and I think it's also interesting in how the Mayan calendar should happen to expire in December of 2012. I was wondering, what do you make of it?
 
 [00:22:45] Art Bell:  
 Well, all right, I don't know. I think there appears here's I can only go this far. There appears to be a confluence of events centering around 2012. I never attached a great deal of importance, I guess, to the date 2012. I never thought that the Mayans stopped because it was going to be the end of time and the end of the world and all of that. However, one does have to admit there is going to be quite a few events that seem to be centered around that date. Certainly, the climate is beginning to change rapidly and may reach some kind of tipping point about then. The sun is due to be at a peak of its performance in a cycle that's said to be one of the biggest ever. About then, a number of things are coming together in that timeline, so it makes one think. East of the Rockies, you're on the air. Hi.

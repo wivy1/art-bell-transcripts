@@ -431,7 +431,7 @@ Thank you very much. Glad to be here.
 Doctor Greer, how long have you been doing all this?
 
 [00:55:08] Steven M. Greer:  
-Well, it's been nine years now. I think in August we formed CSETI in 1990, August 1990, so about 9 years.
+Well, it's been 9 years now. I think in August we formed CSETI in 1990, August 1990, so about 9 years.
 
 [00:55:15] Art Bell:  
 Nine years.

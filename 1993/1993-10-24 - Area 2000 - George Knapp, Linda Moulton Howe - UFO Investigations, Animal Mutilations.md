@@ -861,7 +861,7 @@ But there are people, you know, who
 [01:21:22] Caller 8:  
 I'm not. You know, I'm not the last face on anything.
 
-But the other thing I want to talk to you about is that I saw something two years ago down at the Salton Sea, and it was right where they have their bombing area down there. And we were out camping out there for about four or five days, and at night time we saw these two objects go through the sky so slowly, and there was no sound of an engine or anything, and we could see like the lights on them. It appeared like there were some kind of windows or something.
+But the other thing I want to talk to you about is that I saw something 2 years ago down at the Salton Sea, and it was right where they have their bombing area down there. And we were out camping out there for about four or five days, and at night time we saw these two objects go through the sky so slowly, and there was no sound of an engine or anything, and we could see like the lights on them. It appeared like there were some kind of windows or something.
 
 And you know, I saw it first, and I pointed it out to these other friends that were camping, and we watched this thing for about 15 minutes. And there was just two of them, and they just went slowly across the sky, and they were close enough where we- there was no wind, so we should have been able to hear their engines or something.
 

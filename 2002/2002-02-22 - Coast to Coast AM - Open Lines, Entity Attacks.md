@@ -211,7 +211,7 @@ Well, I thought you were going to say that quite a bit, but I wasn't delusional.
 Okay, so you're really really sure of what you saw?
 
 [00:31:43] Caller 4 (Frank):  
-Odd, I have never forgotten it. It was three years ago. I've never seen anything like it again. I hope I never do. And to confirm this a little more, a month or so later, maybe twenty something miles from that area, because I would constantly go up there and pick up loads. Yeah. Running another road in the backwoods, I heard a couple truckers yelling on the CB. Did you see that? And the other driver said, "I don't believe what I saw, but yeah, I saw it." And then I lost it. Wave with them. I came up. I saw what looked like a werewolf, but it was a dog type.
+Odd, I have never forgotten it. It was 3 years ago. I've never seen anything like it again. I hope I never do. And to confirm this a little more, a month or so later, maybe twenty something miles from that area, because I would constantly go up there and pick up loads. Yeah. Running another road in the backwoods, I heard a couple truckers yelling on the CB. Did you see that? And the other driver said, "I don't believe what I saw, but yeah, I saw it." And then I lost it. Wave with them. I came up. I saw what looked like a werewolf, but it was a dog type.
 
 [00:32:22] Art Bell:  
 A werewolf? That's what you're thinking? You saw was a werewolf?
@@ -2712,7 +2712,7 @@ I'm in California.
 Yes, ma'am.
 
 [02:20:45] Caller 28:  
-I just wanted to say that I was surfing the Citizens Band radio in a southeastern state. Oh, three years ago, I built a cabin there, and it was late at night. Couldn't sleep, so I thought, okay, I'm going to turn on the radio. You know, in some places, the CB is just like the old party line telephone.
+I just wanted to say that I was surfing the Citizens Band radio in a southeastern state. Oh, 3 years ago, I built a cabin there, and it was late at night. Couldn't sleep, so I thought, okay, I'm going to turn on the radio. You know, in some places, the CB is just like the old party line telephone.
 
 [02:21:08] Art Bell:  
 Absolutely, yeah, absolutely.

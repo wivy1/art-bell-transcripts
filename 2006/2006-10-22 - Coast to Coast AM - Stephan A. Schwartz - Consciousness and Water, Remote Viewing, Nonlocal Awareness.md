@@ -1146,7 +1146,7 @@ Hi, Art. Hi, Stephan. Hope you're having a great day. Stephan, have you ever hea
 I have heard the name and I've had a conversation once with somebody, but no, I don't have any specific knowledge about him.
 
 [02:26:24] Caller 18 (Andy):  
-Okay, briefly, what they found was that people who had various ailments of different types, who took water in whatever their respective country and treated it with these energy sticks, many of them had phenomenal healings take place where their health was restored and where doctors gave them no hope. And I hope that if you get a chance, you check that name, Johann Grander. He would be up in years right now. I don't know if he's still alive, but his energy stick was being sold in Los Angeles as recently as the last eight to ten years.
+Okay, briefly, what they found was that people who had various ailments of different types, who took water in whatever their respective country and treated it with these energy sticks, many of them had phenomenal healings take place where their health was restored and where doctors gave them no hope. And I hope that if you get a chance, you check that name, Johann Grander. He would be up in years right now. I don't know if he's still alive, but his energy stick was being sold in Los Angeles as recently as the last 8 to 10 years.
 
 [02:27:02] Art Bell:  
 Okay.

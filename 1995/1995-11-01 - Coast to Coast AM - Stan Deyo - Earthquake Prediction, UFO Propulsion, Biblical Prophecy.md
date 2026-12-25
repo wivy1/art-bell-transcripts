@@ -676,7 +676,7 @@ And I go to school.
 What would you like to do, given your druthers?
 
 [00:45:59] Caller 8 (Charlotte):  
-I don't know. I went to about a year and a half of college, and I dropped out because I wasn't sure what I wanted to do. So I decided to take some time off and think about it, and that was three years ago.
+I don't know. I went to about a year and a half of college, and I dropped out because I wasn't sure what I wanted to do. So I decided to take some time off and think about it, and that was 3 years ago.
 
 [00:46:08] Art Bell:  
 So. So you're still thinking.

@@ -1151,7 +1151,7 @@ Well, to date, over eighty, and I think that some of the latest statistics I hea
 Up to
 
 [01:34:13] Roger Leir:  
-Now, one of the other differences is that we have to realize that Roswell is going on, you know, about 60 years, and you know, 1996 to now is what about only about eight years? So we have a big difference.
+Now, one of the other differences is that we have to realize that Roswell is going on, you know, about 60 years, and you know, 1996 to now is what about only about 8 years? So we have a big difference.
 
 [01:34:29] Art Bell:  
 We sure do.

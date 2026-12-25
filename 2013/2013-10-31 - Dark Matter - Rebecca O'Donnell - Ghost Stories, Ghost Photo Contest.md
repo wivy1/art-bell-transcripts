@@ -1215,7 +1215,7 @@ Thank you. So our ghost story. We live in a house in historic Stillwater, Minnes
 Mm-hmm.
 
 [01:35:03] Caller 15 (Stella):  
-And we have pretty much had some occurrences since moved in here two years ago in April. It started with whistling, like kind of muffled whistling, not wind or pipes or anything. Believe me, I know what those sound like. It was somebody whistling a tune, and then I would start to hear like old record music playing. And I went outside to see if some kid was sitting outside out front blasting their car stereo, and nobody in sight. It was only from the house. And then things started to escalate more and more. There would be the sounds of like a glass setting down on a table, and there'd be no one home. And I was out front of our home, and there was no one inside. And I heard a knock coming from the inside the front door.
+And we have pretty much had some occurrences since moved in here 2 years ago in April. It started with whistling, like kind of muffled whistling, not wind or pipes or anything. Believe me, I know what those sound like. It was somebody whistling a tune, and then I would start to hear like old record music playing. And I went outside to see if some kid was sitting outside out front blasting their car stereo, and nobody in sight. It was only from the house. And then things started to escalate more and more. There would be the sounds of like a glass setting down on a table, and there'd be no one home. And I was out front of our home, and there was no one inside. And I heard a knock coming from the inside the front door.
 
 [01:36:01] Art Bell:  
 Yeah.

@@ -386,7 +386,7 @@ Well, I know you're not a UFO kind of guy, and you better believe it. And the au
 [00:25:41] Richard C. Hoagland:  
 I'm talking about stuff that stands still. You can kick the tires. If we ever sent the rovers and the robots back there and landed at Cydonia, the photographs and the amazing things that would come in over live TV would blow your socks off.
 
-But on the next mission back, two years ago, Mars Observer, when we and all our scientists and a lot of you guys out there tried to get NASA to go to Cydonia, orbit over with Mars Observer and take new pictures, instead of NASA saying, "Okay, that's, that's what science is, you know, hypothesis and test. We'll take the pictures. You put enough evidence together here to indicate this might be something interesting." Instead, they did everything they could, Art, to not take the pictures, to lie about the difficulty of taking the pictures, and then two days before going into orbit, the whole spacecraft disappeared. They lost it,
+But on the next mission back, 2 years ago, Mars Observer, when we and all our scientists and a lot of you guys out there tried to get NASA to go to Cydonia, orbit over with Mars Observer and take new pictures, instead of NASA saying, "Okay, that's, that's what science is, you know, hypothesis and test. We'll take the pictures. You put enough evidence together here to indicate this might be something interesting." Instead, they did everything they could, Art, to not take the pictures, to lie about the difficulty of taking the pictures, and then two days before going into orbit, the whole spacecraft disappeared. They lost it,
 
 [00:26:29] Art Bell:  
 Right?
@@ -1426,7 +1426,7 @@ And because the military was as dependent upon the shuttle to launch reconnaissa
 [01:26:43] Richard C. Hoagland:  
 So for two and a half years till the flight of Discovery, nobody was launching anything until the shuttle system got fixed.
 
-Very curious thing happened in the fall of 1988 when Mr. Shultz, our then secretary of state, was in Moscow, signing a, an agreement with the Soviets in the Reagan administration to basically collaborate and cooperate on space data. The very afternoon in '88 that that document was signed, NASA headquarters turned around and told JPL then to postpone trying to launch Mars Observer by two years, from 1990 to 1992.
+Very curious thing happened in the fall of 1988 when Mr. Shultz, our then secretary of state, was in Moscow, signing a, an agreement with the Soviets in the Reagan administration to basically collaborate and cooperate on space data. The very afternoon in '88 that that document was signed, NASA headquarters turned around and told JPL then to postpone trying to launch Mars Observer by 2 years, from 1990 to 1992.
 
 [01:27:23] Art Bell:  
 I
@@ -1458,7 +1458,7 @@ Yeah.
 [01:28:00] Richard C. Hoagland:  
 The military from the beginning had first dibs on the shuttle. In fact, a lot of NASA people think that the reason NASA is in trouble today is because it bet its soul and its grandmother on the shuttle, and the military basically designed it, but didn't pay for it. That NASA wound up paying for a shuttle designed to military specs with all kinds of very expensive things that it can do that they don't ever need. And then when push came to shove in the wake of the two-year hiatus on the Challenger, suddenly the Pentagon says, " Okay, guys, you can launch your civilian telescope."
 
-Now, that's where I get suspicious, because what this all meant was that because of the of the delay in the launching of Mars Observer, when it was launched and it got to Mars, the geometry of the Earth-Mars system was such that basically Mars was almost due to go behind the Sun as seen from Earth. Now, if it had been launched two years earlier on the original time frame in 1990, that would not have occurred.
+Now, that's where I get suspicious, because what this all meant was that because of the of the delay in the launching of Mars Observer, when it was launched and it got to Mars, the geometry of the Earth-Mars system was such that basically Mars was almost due to go behind the Sun as seen from Earth. Now, if it had been launched 2 years earlier on the original time frame in 1990, that would not have occurred.
 
 So here is what we have reconstructed, and and this is really incredibly elegant and brilliant. And I got to hand it to whoever came up with this plan. It's diabolical. It's incredible, and it worked.
 
@@ -1472,7 +1472,7 @@ Because this is what I think was done, and I've got a way to prove it. All right
 All right.
 
 [01:29:17] Richard C. Hoagland:  
-I believe that the Hubble was launched with everybody knowing in the in the top echelons there was nothing wrong, and with a deliberate decision to tell everybody that there was something wrong, so that three years later, astronauts would have to go up and fix it. You can't launch astronauts in a program as open as NASA without people knowing what they're doing. It's very difficult, all right, because there's so many eyes watching.
+I believe that the Hubble was launched with everybody knowing in the in the top echelons there was nothing wrong, and with a deliberate decision to tell everybody that there was something wrong, so that 3 years later, astronauts would have to go up and fix it. You can't launch astronauts in a program as open as NASA without people knowing what they're doing. It's very difficult, all right, because there's so many eyes watching.
 
 [01:29:44] Art Bell:  
 You're suggesting they did this to justify the manned

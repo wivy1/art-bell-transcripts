@@ -478,7 +478,7 @@ We have, and we will. We did a piece titled "Asteroids of Doom," and I just did 
 Yes.
 
 [00:45:33] Jim Forbes:  
-When it impacted Jupiter three years ago, one, it was the first time that we were actually really witnessing a collision. It was just because of Galileo and Hubble had some fascinating images of it actually hitting. And for those who don't recall the impact of that, I mean, the plume that it sent up on Jupiter was larger than the diameter of Earth.
+When it impacted Jupiter 3 years ago, one, it was the first time that we were actually really witnessing a collision. It was just because of Galileo and Hubble had some fascinating images of it actually hitting. And for those who don't recall the impact of that, I mean, the plume that it sent up on Jupiter was larger than the diameter of Earth.
 
 [00:45:58] Art Bell:  
 That's right. So that tells you what can happen. Let me ask you a question, Jim. If an asteroid was coming toward Earth on a collision course with Earth, how would Strange Universe cover it?

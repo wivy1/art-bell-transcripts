@@ -748,7 +748,7 @@ Only certain of the you know physical therapy, sports injury offices have it. Bu
 Appreciate the information, sir.
 
 [00:35:13] Caller 6:  
-Yeah, the other issue that I wanted to ask if you could ever get those four Army Intel guys that went AWOL from Germany. Was it eight to ten years ago?
+Yeah, the other issue that I wanted to ask if you could ever get those four Army Intel guys that went AWOL from Germany. Was it 8 to 10 years ago?
 
 [00:35:26] Art Bell:  
 Yeah, I interviewed them.
@@ -1616,7 +1616,7 @@ There, you said yourself that there are charlatans in the U F O field.
 Oh, yes,
 
 [01:47:31] H. Paul Shuch:  
-And there are charlatans in the SETI field as well. Certainly, in all fields, there are people who would distort their facts. We had proof of that three years ago. Last time I was on on this very show with the EQ Pegasi hoax, a claimed detection that turned out to be totally bogus.
+And there are charlatans in the SETI field as well. Certainly, in all fields, there are people who would distort their facts. We had proof of that 3 years ago. Last time I was on on this very show with the EQ Pegasi hoax, a claimed detection that turned out to be totally bogus.
 
 [01:47:46] Art Bell:  
 And while we're on the subject, either one or both of you want to comment on Planet X?

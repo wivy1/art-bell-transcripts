@@ -1549,10 +1549,10 @@ Well, you know how radio listeners are, Ed. When they hear a prediction made on 
 It's a fait accompli. It's going to happen. Yeah.
 
 [01:55:19] Art Bell:  
-Well, I'd have to say, Ed, I'd have to say it's much more likely to happen today than it was six years ago when you first began to talk about it. God, heaven knows they've got the. the weapons
+Well, I'd have to say, Ed, I'd have to say it's much more likely to happen today than it was 6 years ago when you first began to talk about it. God, heaven knows they've got the. the weapons
 
 [01:55:32] Edward A. Dames:  
-And so the event those events those classes of events are so big they're very they're quite easy to remote view they're quite easy to describe, and I think that there's one or two scenarios in which this may happen. There, the the North Koreans will up the level of nuclear blackmail by testing a nuclear weapon, and I've said that two years ago on your program. It looks like they're going to test one, and it might be open air. Believe it or not, and that may evoke a response that causes them to use a weapon in anger against U.S. forces on the on the peninsula.
+And so the event those events those classes of events are so big they're very they're quite easy to remote view they're quite easy to describe, and I think that there's one or two scenarios in which this may happen. There, the the North Koreans will up the level of nuclear blackmail by testing a nuclear weapon, and I've said that 2 years ago on your program. It looks like they're going to test one, and it might be open air. Believe it or not, and that may evoke a response that causes them to use a weapon in anger against U.S. forces on the on the peninsula.
 
 [01:56:10] Art Bell:  
 Yeah, if they tested above ground, it would evoke a response. All right,
@@ -2262,7 +2262,7 @@ Howdy.
 Howdy. I wanted to ask Mr. Dames. I believe it was the '97 show. You were talking about the importance of growing food in completely isolated settings. Do you still see it being important in the future to have pure strains of food and seeds?
 
 [02:47:19] Edward A. Dames:  
-Oh yeah, absolutely. On Art's first show on Halloween seven years ago, almost to the day, one of the things I said on that two-hour program was we are because of the vicissitudes of weather that there's going to be no more seasons, what and and we're going to be forced to grow crops. We'll we won't be able to grow crops like we used to. We're going to have to put them in environmentally controlled structures that will actually form the template for human habitats. So eventually we'll start migrating into them because the weather will change so drastically. Yes, I believe that, and we need pure strains. We don't have pure strain of seeds. Guess what? The genetically modified stuff out there-we all know our worst fears will come true.
+Oh yeah, absolutely. On Art's first show on Halloween 7 years ago, almost to the day, one of the things I said on that two-hour program was we are because of the vicissitudes of weather that there's going to be no more seasons, what and and we're going to be forced to grow crops. We'll we won't be able to grow crops like we used to. We're going to have to put them in environmentally controlled structures that will actually form the template for human habitats. So eventually we'll start migrating into them because the weather will change so drastically. Yes, I believe that, and we need pure strains. We don't have pure strain of seeds. Guess what? The genetically modified stuff out there-we all know our worst fears will come true.
 
 [02:48:06] Art Bell:  
 Ed, we're at the end of the program. Very quickly, what would you like to promo? It's got to be done quickly.

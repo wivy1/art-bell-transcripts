@@ -1054,7 +1054,7 @@ Yeah, it's serious at the moment. But as you say, tattoos now maybe not a proble
 Sure, but why choose? Why choose this moment in technological development to do it? In other words, why not, Professor Warwick? Say another five years, when the implant that you might surgically put in would be far ahead of what you are going to have done here in a month or two, whatever.
 
 [01:27:02] Kevin Warwick:  
-Well, maybe we'll have another one in five years' time. I mean, technically, we're ready to have a go for it. We've got everything in place, and I would like to have a look and find out and report, and then that will probably affect the implants that are put in place five years from now.
+Well, maybe we'll have another one in five years' time. I mean, technically, we're ready to have a go for it. We've got everything in place, and I would like to have a look and find out and report, and then that will probably affect the implants that are put in place 5 years from now.
 
 [01:27:18] Art Bell:  
 That's a very good point. First-time caller line, you are on the air with Professor Warwick in Great Britain. Hello.

@@ -219,7 +219,7 @@ Well, it's an excellent question. In fact, I've been spending the last year rewr
 Ho ho! No kidding.
 
 [00:24:02] John Hogue:  
-And it is by Element Books, and it will be distributed by Penguin. And tomorrow I embark on a five-city tour to introduce this book, and it is something I've wanted to do for these seven years because about 60% of my original manuscript, which I wrote in 1986 for Nostradamus and the Revelations, was was considered basically too hot to handle by the publisher at that time. And since that time, a lot of what I said that didn't get into that book has been more pertinent to the mid-'90s than it was in the mid-'80s. And so I have reissued all of that.
+And it is by Element Books, and it will be distributed by Penguin. And tomorrow I embark on a five-city tour to introduce this book, and it is something I've wanted to do for these 7 years because about 60% of my original manuscript, which I wrote in 1986 for Nostradamus and the Revelations, was was considered basically too hot to handle by the publisher at that time. And since that time, a lot of what I said that didn't get into that book has been more pertinent to the mid-'90s than it was in the mid-'80s. And so I have reissued all of that.
 
 [00:24:46] Art Bell:  
 Give us a little preview. That sounds too good to let go. Too hot to handle. What was too hot to handle, and what's in there that we should know about?
@@ -261,7 +261,7 @@ A lot of the prophets that I've had on this program, John, have talked about inc
 [00:28:35] John Hogue:  
 Well, in my opinion, after studying this, one of the areas that suffers from the most exaggeration in interpretation is probably Earth changes, and I do feel that we're definitely going to get some massive earthquakes and seismic activity in the next 10 years, particularly around the spring of 2000. But I think a lot of those maps, like the Scallion map and others, are actually quite, quite overexaggerated, and I doubt very much that we will see that kind of a shift of lands.
 
-I'll give you an example. One one prediction showed England sinking, southwestern England sinking into the into the Atlantic, seven years before the end of the world. Now, if one loosely attributes that to the year 2000, as many people point to, then it should have sank around 1992-93. What did happen at that time, objectively speaking, is that southwestern England experienced its heaviest rains in history.
+I'll give you an example. One one prediction showed England sinking, southwestern England sinking into the into the Atlantic, 7 years before the end of the world. Now, if one loosely attributes that to the year 2000, as many people point to, then it should have sank around 1992-93. What did happen at that time, objectively speaking, is that southwestern England experienced its heaviest rains in history.
 
 [00:29:48] Art Bell:  
 I recall that. Yes.

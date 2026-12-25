@@ -766,7 +766,7 @@ Well, but that happens all the time in the scientific community.
 All right.
 
 [01:10:06] Harold Levison:  
-Right. I mean, it's very fast. I work in a field that didn't even exist five years ago, and I'm the reason why I'm surprised is, of course, this is a biased view because I'm a scientist. But I would tend to think that scientists are the most agile. Well, maybe not be most, but a very agile group when it comes to adjusting their thinking to what we actually observe. So I'm sort of surprised about that result.
+Right. I mean, it's very fast. I work in a field that didn't even exist 5 years ago, and I'm the reason why I'm surprised is, of course, this is a biased view because I'm a scientist. But I would tend to think that scientists are the most agile. Well, maybe not be most, but a very agile group when it comes to adjusting their thinking to what we actually observe. So I'm sort of surprised about that result.
 
 [01:10:35] Art Bell:  
 All right, please ask your guest, Art, what kind of escape velocity it would take for a chunk of Mars, liquid or not, to leave that area, and how much of that velocity would remain upon reentry in the Earth's atmosphere. That would be in your category of expertise.
@@ -928,7 +928,7 @@ It's hard to extrapolate. I mean, if you would have asked somebody in 1958 wheth
 As in the announcement about the meteorite,
 
 [01:25:48] Harold Levison:  
-It's absolutely true. Or the stuff that I work on. Like I said, five years ago, what I work on wasn't even known, and I spend my entire life now studying a region of the solar system that no one knew existed five years ago. It's just it's hard to even guess what will happen in our lifetime.
+It's absolutely true. Or the stuff that I work on. Like I said, 5 years ago, what I work on wasn't even known, and I spend my entire life now studying a region of the solar system that no one knew existed five years ago. It's just it's hard to even guess what will happen in our lifetime.
 
 [01:26:10] Art Bell:  
 What region do you study?

@@ -1709,7 +1709,7 @@ I've got two quick experiences for you.
 Okay.
 
 [01:35:15] Caller 23 (Ken):  
-I found out who I am, and what I mean by that is, four years ago, this coming November, I was dying of cancer, and some friends of mine, we have been seekers of truth as you are for a long time, started off in Christianity, and we were talking about spiritual things. I walked into the bathroom, began to wash my hands-a strange place-but the whole bathroom lit up, to the point that I disappeared in the mirror, looking at my reflection.
+I found out who I am, and what I mean by that is, 4 years ago, this coming November, I was dying of cancer, and some friends of mine, we have been seekers of truth as you are for a long time, started off in Christianity, and we were talking about spiritual things. I walked into the bathroom, began to wash my hands-a strange place-but the whole bathroom lit up, to the point that I disappeared in the mirror, looking at my reflection.
 
 [01:35:52] Art Bell:  
 Wow,

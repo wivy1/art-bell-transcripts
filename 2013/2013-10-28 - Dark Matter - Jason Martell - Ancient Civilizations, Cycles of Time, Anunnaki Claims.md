@@ -585,7 +585,7 @@ Okay. All right, something that people could digest without going, "Oh my God! E
 Right. Right. Right. Yes.
 
 [01:21:32] Art Bell:  
-So you expect such an announcement? I don't know. In the next five or ten years, or sooner.
+So you expect such an announcement? I don't know. In the next 5 or 10 years, or sooner.
 
 [01:21:38] Jason Martell:  
 I would sure hope so.

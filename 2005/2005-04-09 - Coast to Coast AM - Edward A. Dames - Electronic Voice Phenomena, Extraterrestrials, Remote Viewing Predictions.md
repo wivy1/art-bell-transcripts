@@ -1270,7 +1270,7 @@ Right, right. And you know enough, but anyway, so they were they were called fas
 So there should be people out there, or have they already done it, submitting freedom of information requests for specific references to fast walkers?
 
 [02:00:40] Edward A. Dames:  
-Well, they did it because I mentioned it six years ago on your show.
+Well, they did it because I mentioned it 6 years ago on your show.
 
 [02:00:44] Edward A. Dames:  
 Huh. But there's other names too that are more contemporary that are still classified. But anyway,
@@ -1719,7 +1719,7 @@ Okay. West of the Rockies, you're on the air with Major Ed Dames. Hi,
 [02:30:01] Caller 17 (Tom):  
 Hi, Art. Hi, Ed.
 
-This is Tom in San Diego. I took your class two years ago. Think popsicles, but that class it's kind of a use it or lose it type of thing. And last time you were on the air, you mentioned that you have new ways of teaching using a method to reach coordinates and time. So I'm wondering how do how would I restart your lessons?
+This is Tom in San Diego. I took your class 2 years ago. Think popsicles, but that class it's kind of a use it or lose it type of thing. And last time you were on the air, you mentioned that you have new ways of teaching using a method to reach coordinates and time. So I'm wondering how do how would I restart your lessons?
 
 [02:30:26] Edward A. Dames:  
 The Learn RV DVDs. Go to `learnrv.com`. Look at the DVDs and all of that, and that is a heavy duty, very comprehensive review of everything from the fundamentals all the way up through the beginning of the advanced stages. Look at those and see what you need to do in terms of which single DVD you need or whether you need to review the whole set.

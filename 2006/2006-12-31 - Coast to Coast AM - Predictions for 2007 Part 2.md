@@ -1266,7 +1266,7 @@ How are you doing, Art?
 Well, sir.
 
 [01:32:12] Caller 32 (Keith):  
-Okay, great. First, two years ago, I told you I was six for six, and my on-air predictions that year was for race wars. I said, which happened in U.S., in Paris, in Australia, and that put me seven for seven. Now, Art, my prediction for last year was number thirty-three. If you have it,
+Okay, great. First, 2 years ago, I told you I was six for six, and my on-air predictions that year was for race wars. I said, which happened in U.S., in Paris, in Australia, and that put me seven for seven. Now, Art, my prediction for last year was number thirty-three. If you have it,
 
 [01:32:32] Art Bell:  
 Let me let me look. Thirty-three, huh? Let's see, thirty-three. Keith from Ontario. A female celebrity will encounter her stalkers. She is subsequently murdered.
@@ -1843,7 +1843,7 @@ Okay. Hopefully, a higher number will be better. First things first. You had a c
 Right.
 
 [02:04:22] Caller 46 (Jason):  
-So it was eight years and not 10 years for him. So my prediction this year will be that a major restaurant chain won't be around at the start of '08.
+So it was 8 years and not 10 years for him. So my prediction this year will be that a major restaurant chain won't be around at the start of '08.
 
 [02:04:35] Art Bell:  
 So, a major restaurant chain fails.

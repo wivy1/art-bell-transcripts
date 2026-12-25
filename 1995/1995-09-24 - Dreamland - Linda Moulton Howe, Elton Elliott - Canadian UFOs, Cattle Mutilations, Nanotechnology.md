@@ -176,7 +176,7 @@ What's the difference?
 Yeah, from your point of view.
 
 [00:12:52] Unknown Speaker 1 (recording):  
-Oh, there's there's no doubt in my mind, like a predator, will pull. These are real nice. These are cut so nice and carved away with a knife. For instance, like even after a few days, the hooves, the hooves on the cows, you know, they'll pull right off like they've been, you know, like just the same as if there's any horns on them. Mine never had no horns now, but two years ago I had one with horns. You could grab that horn and pull it right off, and all you had left was just the meaty part of the horn inside.
+Oh, there's there's no doubt in my mind, like a predator, will pull. These are real nice. These are cut so nice and carved away with a knife. For instance, like even after a few days, the hooves, the hooves on the cows, you know, they'll pull right off like they've been, you know, like just the same as if there's any horns on them. Mine never had no horns now, but 2 years ago I had one with horns. You could grab that horn and pull it right off, and all you had left was just the meaty part of the horn inside.
 
 [00:13:27] Linda Moulton Howe (recording):  
 Right.

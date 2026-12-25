@@ -1976,7 +1976,7 @@ Certainly, there are a lot of things that happen that we don't have any way to e
 Yes, it would be dull, and I'm sure that even you have not considered all of the possible applications/slash dangers of the manipulation of matter. Have you?
 
 [02:47:29] Wil McCarthy:  
-Well, I try, but certainly I've only been thinking about this since 1997, so that's going on six years now. I think it takes longer than that to really fully explore the possibilities.
+Well, I try, but certainly I've only been thinking about this since 1997, so that's going on 6 years now. I think it takes longer than that to really fully explore the possibilities.
 
 [02:47:43] Art Bell:  
 Very quickly, from west of the Rockies, you're on the air with Wil McCarthy. Hello.

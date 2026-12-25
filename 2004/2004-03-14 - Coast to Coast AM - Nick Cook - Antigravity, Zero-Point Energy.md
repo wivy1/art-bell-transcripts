@@ -679,7 +679,7 @@ Now, having said that, NASA funding was cut before it could complete its experim
 That's true. Have you taken any heat from your colleagues for even writing about this?
 
 [00:58:07] Nick Cook:  
-Well, yeah, of course. When I wrote this two years ago, it was really out there. I mean, none of my colleagues were writing and reporting on this stuff.
+Well, yeah, of course. When I wrote this 2 years ago, it was really out there. I mean, none of my colleagues were writing and reporting on this stuff.
 
 [00:58:16] Art Bell:  
 Right.

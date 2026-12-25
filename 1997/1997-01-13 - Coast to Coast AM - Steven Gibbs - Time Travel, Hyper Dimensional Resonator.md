@@ -1604,7 +1604,7 @@ Bodies. Oh, that's horrible. That's horrible. That is horrible. All right, here 
 Oh, geez, I think it was back in '94.
 
 [01:20:58] Art Bell:  
-'94. So they did that, you know, that three years ago.
+'94. So they did that, you know, that 3 years ago.
 
 [01:21:02] Steven Gibbs:  
 Yeah.

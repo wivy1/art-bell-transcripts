@@ -2184,7 +2184,7 @@ Oh God! Yes. Most definitely.
 Yes.
 
 [02:20:17] Harvey Wasserman:  
-Well, they said there was no meltdown. They said there was no melting of fuel. They said it a time and time again. And then nine years later, when the cameras went into the core, they found that virtually all the fuel melted.
+Well, they said there was no meltdown. They said there was no melting of fuel. They said it a time and time again. And then 9 years later, when the cameras went into the core, they found that virtually all the fuel melted.
 
 [02:20:27] Art Bell:  
 Yeah.

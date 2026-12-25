@@ -1343,7 +1343,7 @@ Yes, yes, yes. A couple of things. Are you the gentleman who built the explosive
 Pretty good, buddy. Yeah. No, I'm not the guy that built it, but I worked for the company that used to do that.
 
 [02:18:36] Caller 3:  
-Did you really? I'm wondering why. This is why I'm wondering. I talked with him, Bobby, five or ten years ago, and he wrote a book about this. He wanted build a space station using these fuel tanks that were had you know spent fuel out of them and keep them in space, put them together to build a platform for a space station and use them to manufacture things like communication crystals, bio crystals, about ten thousand different kind of metal alloys. Right. Do y'all know who I'm talking about? He worked for a company in Southern California.
+Did you really? I'm wondering why. This is why I'm wondering. I talked with him, Bobby, 5 or 10 years ago, and he wrote a book about this. He wanted build a space station using these fuel tanks that were had you know spent fuel out of them and keep them in space, put them together to build a platform for a space station and use them to manufacture things like communication crystals, bio crystals, about ten thousand different kind of metal alloys. Right. Do y'all know who I'm talking about? He worked for a company in Southern California.
 
 [02:19:12] Gene Meyers:  
 Yeah, it was a division of TRW that made airbags for cars and that sort of thing.
@@ -1481,7 +1481,7 @@ It's pretty long, and they've gotten it down now to about four. I think four or 
 As far as I know, I thought that the turnaround time was just that the shuttle has to land horizontally, then they have to take that shuttle to the assembly building, stand it upright, attach the boosters to the tank, attach the whole thing to the tank, move this, and then move it out of the assembly building to the launch pad. Just that process is what takes so much time.
 
 [02:34:12] Gene Meyers:  
-Yeah, that's one of the very time-consuming aspects of it. Another is that they literally have to pull out a lot of the guts of the shuttle and replace it on each flight because some of the original components were not designed for you know to last anywhere near 20 years. That that whole fleet was only supposed to be in operation for five to ten years, and then they were supposed to be replaced.
+Yeah, that's one of the very time-consuming aspects of it. Another is that they literally have to pull out a lot of the guts of the shuttle and replace it on each flight because some of the original components were not designed for you know to last anywhere near 20 years. That that whole fleet was only supposed to be in operation for 5 to 10 years, and then they were supposed to be replaced.
 
 [02:34:33] Art Bell:  
 So you're saying all of this could be vastly improved in a second generation, which would be about a quarter of the price.

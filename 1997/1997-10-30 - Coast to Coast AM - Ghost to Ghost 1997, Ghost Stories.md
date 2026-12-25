@@ -142,7 +142,7 @@ Hello, Art. It's a pleasure to talk to you.
 And to you, where are you, sir?
 
 [00:43:30] Caller 3 (Peter):  
-This is Peter from Lakewood, Colorado. I talked to you two years ago, and strangely enough, it was about this time.
+This is Peter from Lakewood, Colorado. I talked to you 2 years ago, and strangely enough, it was about this time.
 
 [00:43:36] Art Bell:  
 Okay.
@@ -202,7 +202,7 @@ Sure.
 Is whether what you saw really was what was left of that little boy, not gone elsewhere, but trapped here, or whether it was just some sort of weak image, some sort of barely visible, horribly repeating little loop of you know what had occurred. Until I find out the answer to that question, these kinds of stories will forever scare me, because if it was the soul of that little boy, then obviously he wasn't where he should have been.
 
 [00:49:21] Caller 3 (Peter):  
-All right, you know I have I'm you know in my 40s and I've tried to figure that one out, but I can tell you the face of that little boy, that grayish. The only other time I've seen something like that was I was volunteering in the hospital and I saw a little child who was about to pass away. He had that same grayish pallor, and if it wasn't something supernatural that the you know these black magic had produced, it definitely was that little child who's caught in that corner and maybe will be there forever. But I told you this story two years ago and you had kind of the same response and it's a one that will puzzle me for the till my grave that's for sure.
+All right, you know I have I'm you know in my 40s and I've tried to figure that one out, but I can tell you the face of that little boy, that grayish. The only other time I've seen something like that was I was volunteering in the hospital and I saw a little child who was about to pass away. He had that same grayish pallor, and if it wasn't something supernatural that the you know these black magic had produced, it definitely was that little child who's caught in that corner and maybe will be there forever. But I told you this story 2 years ago and you had kind of the same response and it's a one that will puzzle me for the till my grave that's for sure.
 
 [00:50:07] Art Bell:  
 I appreciate you telling it or in this case retelling it. Thank you, my friend.
@@ -232,7 +232,7 @@ I'm calling from Boston.
 Boston, Mass.
 
 [00:50:56] Caller 4:  
-Yes, and my story's a little less spooky than your previous caller, but it is in fact the truth. My father passed away three years ago, and I was driving from Boston, from my work to my home, on the Mass Turnpike.
+Yes, and my story's a little less spooky than your previous caller, but it is in fact the truth. My father passed away 3 years ago, and I was driving from Boston, from my work to my home, on the Mass Turnpike.
 
 [00:51:09] Art Bell:  
 Mm-hmm.
@@ -1546,7 +1546,7 @@ Hello, Art. How are you tonight? I'm. My name's Sean. I'm calling you from Kings
 Excellent. Welcome to the program. Do you have a story for us?
 
 [03:07:45] Caller 18 (Sean):  
-Oh yeah, I have a story, but it's not a not what I'd call a scary story. It's all three years ago, I bought a house in Kirkland Lake, Ontario, Canada, and my daughter, who at the time was eight months old, she was diagnosed when she was four with asthma. And one night, I'm a truck driver, and I got home from California. I just finished doing California run, and my wife, she'd left gone to work, and I put my daughter to bed, and I went to sleep myself, and I was sound asleep. And all of a sudden, it was almost as if somebody came up and gave me like a good hard shake. And I woke, and there's almost the smell of somebody had been baking in the kitchen. And I listened, and I heard my daughter there. She was having trouble breathing in the next room. So I went in and I tended to her and lay later on. Oh, I guess it'd be a week or so after that. We bought this house. It was an estate sale when we bought the house there. We bought it. I guess an old woman had lived there and passed away. And so we got furniture and that with the house, like a sideboard full of dishes and that. And my wife had arranged the dishes in the sideboard according to the way she wanted them. But we came home one day and found went into the sideboard to get some dishes out for dinner, and we found that the dishes had been rearranged in the way that I suppose that the old woman who lived in the house before us liked to have them arranged or something like that. But she was a sweet old lady. Like, just weird things happen in the house all the time.
+Oh yeah, I have a story, but it's not a not what I'd call a scary story. It's all 3 years ago, I bought a house in Kirkland Lake, Ontario, Canada, and my daughter, who at the time was eight months old, she was diagnosed when she was four with asthma. And one night, I'm a truck driver, and I got home from California. I just finished doing California run, and my wife, she'd left gone to work, and I put my daughter to bed, and I went to sleep myself, and I was sound asleep. And all of a sudden, it was almost as if somebody came up and gave me like a good hard shake. And I woke, and there's almost the smell of somebody had been baking in the kitchen. And I listened, and I heard my daughter there. She was having trouble breathing in the next room. So I went in and I tended to her and lay later on. Oh, I guess it'd be a week or so after that. We bought this house. It was an estate sale when we bought the house there. We bought it. I guess an old woman had lived there and passed away. And so we got furniture and that with the house, like a sideboard full of dishes and that. And my wife had arranged the dishes in the sideboard according to the way she wanted them. But we came home one day and found went into the sideboard to get some dishes out for dinner, and we found that the dishes had been rearranged in the way that I suppose that the old woman who lived in the house before us liked to have them arranged or something like that. But she was a sweet old lady. Like, just weird things happen in the house all the time.
 
 [03:09:35] Art Bell:  
 And you think it was that old lady, her presence remaining?
@@ -1826,7 +1826,7 @@ And then as she came towards me, she just kept on going and smiled. But as she g
 Oh, that's quite a story.
 
 [03:40:19] Caller 22:  
-And you know, and this happened. My sister died in 1961, and this happened two years ago. So it took me 34 years to let her go because we went through the residential school. And in our culture, the oldest one is to take care of the youngest one.
+And you know, and this happened. My sister died in 1961, and this happened 2 years ago. So it took me 34 years to let her go because we went through the residential school. And in our culture, the oldest one is to take care of the youngest one.
 
 [03:40:36] Art Bell:  
 Yes.

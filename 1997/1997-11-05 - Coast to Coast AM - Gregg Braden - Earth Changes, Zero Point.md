@@ -1028,7 +1028,7 @@ Right.
 Now that is quite a shocker.
 
 [01:36:27] Gregg Braden:  
-It is, and I always have to wonder when I first read that report three years ago in the tech journals, and I wondered why I didn't see it in Time magazine. You know that the implications are vast for a body of work like that, and it wasn't until we did see that in Time magazine and Newsweek in I guess it may be August 1997. Just this last few months.
+It is, and I always have to wonder when I first read that report 3 years ago in the tech journals, and I wondered why I didn't see it in Time magazine. You know that the implications are vast for a body of work like that, and it wasn't until we did see that in Time magazine and Newsweek in I guess it may be August 1997. Just this last few months.
 
 [01:36:51] Art Bell:  
 All right. One other quick little thing. We have been having a rather uncomfortable swarm of earthquakes on the border between my state, Nevada, and California.
@@ -1463,7 +1463,7 @@ Here I am. Gregg Braden is my guest. He's a former earth scientist and aerospace
 Good to be here.
 
 [02:08:29] Art Bell:  
-Several little questions. Two points from Dean in Des Moines, Iowa. One, that the magnetic field goes to zero is assumed by geophysicists because that's how they can explain what they view as a reversing magnetic field. Two, there is evidence for fast magnetic field shifts in the geologic record. One lava field in Oregon showed a magnetic field rotation in relation to the lava field. The magnetic field changed in direction at the rate of six degrees per day for a period of ten days. In other words, there was a massive lava flow that lasted at least 10 days, and the petrified magnetic field direction was changing at that rate during the flow.
+Several little questions. Two points from Dean in Des Moines, Iowa. One, that the magnetic field goes to zero is assumed by geophysicists because that's how they can explain what they view as a reversing magnetic field. Two, there is evidence for fast magnetic field shifts in the geologic record. One lava field in Oregon showed a magnetic field rotation in relation to the lava field. The magnetic field changed in direction at the rate of six degrees per day for a period of 10 days. In other words, there was a massive lava flow that lasted at least 10 days, and the petrified magnetic field direction was changing at that rate during the flow.
 
 [02:09:17] Gregg Braden:  
 The story I read that same article and I believe it happened it was six degrees per day over eight days.

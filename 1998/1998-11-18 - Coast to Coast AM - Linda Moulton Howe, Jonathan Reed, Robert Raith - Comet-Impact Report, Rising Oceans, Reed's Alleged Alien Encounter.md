@@ -1073,7 +1073,7 @@ Yeah, I was just calling in regards to you said people might not believe you tha
 Was it three weeks?
 
 [01:43:32] Jonathan Reed:  
-No, it was a total of ten days.
+No, it was a total of 10 days.
 
 [01:43:35] Caller 3:  
 Oh, I thought you said three weeks.

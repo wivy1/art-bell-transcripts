@@ -1891,7 +1891,7 @@ Can you hear me?
 I hear you.
 
 [02:30:41] Caller 15 (Chu):  
-Oh yeah. Oh, my name is Chu. I myself grew up in Taiwan, and I came to United States three years ago.
+Oh yeah. Oh, my name is Chu. I myself grew up in Taiwan, and I came to United States 3 years ago.
 
 [02:30:49] Art Bell:  
 Yes.
@@ -1909,7 +1909,7 @@ People will say that oh, in your previous life, you must have done something wro
 Yes.
 
 [02:31:14] Caller 15 (Chu):  
-And for a long time I don't believe it, and but I came to United States three years ago.
+And for a long time I don't believe it, and but I came to United States 3 years ago.
 
 [02:31:21] Art Bell:  
 And you believe that? You believe it now?

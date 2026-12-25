@@ -1384,7 +1384,7 @@ Yeah, that's someone's. I believe I haven't done the math on there. I always for
 But how long have you owned this property with a hole?
 
 [00:54:18] Mel Waters:  
-We've had the property for about four years now, and you know that the guy that had it there had been there for a long time. I believe he'd been there for over 40 years. It's very rustic. I think I might have indicated to you we do not have electricity there. We do not have phone service.
+We've had the property for about 4 years now, and you know that the guy that had it there had been there for a long time. I believe he'd been there for over 40 years. It's very rustic. I think I might have indicated to you we do not have electricity there. We do not have phone service.
 
 [00:54:37] Art Bell:  
 No, it's just raw property, right?

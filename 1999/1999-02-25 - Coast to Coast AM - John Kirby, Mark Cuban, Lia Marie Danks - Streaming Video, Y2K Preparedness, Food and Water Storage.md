@@ -1851,7 +1851,7 @@ Yeah, yeah. I talked at length with our local utilities, and we asked them if th
 That's right.
 
 [01:40:08] Lia Marie Danks:  
-And we asked them, "How long do you have coal stored for?" And they said, "Oh, 30 days." And we said, "Well, what if it goes beyond thirty days?" And they just kind of went blank. They said, "Well, we'll ship some more in via the railways." And somebody said, "Well, what if the railways aren't functioning? You know, they've taken out the electric, you know, the hand switches."
+And we asked them, "How long do you have coal stored for?" And they said, "Oh, 30 days." And we said, "Well, what if it goes beyond 30 days?" And they just kind of went blank. They said, "Well, we'll ship some more in via the railways." And somebody said, "Well, what if the railways aren't functioning? You know, they've taken out the electric, you know, the hand switches."
 
 [01:40:27] Art Bell:  
 Yes.

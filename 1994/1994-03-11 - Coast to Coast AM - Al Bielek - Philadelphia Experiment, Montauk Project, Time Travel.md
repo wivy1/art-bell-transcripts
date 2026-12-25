@@ -814,9 +814,9 @@ Correct. That was the approach at that time, and the mathematics that supported 
 Not not hands-on,
 
 [00:58:32] Al Bielek:  
-Right? Neumann was hands-on, which was a rare thing for a mathematician. He had a Ph.D. in math, and from 1926 in Europe, and came to the U.S. in 1930. Taught at Princeton for three years as an adjunct professor in the graduate school, and then was invited to join the staff in 1933 along with the other three unnamed.
+Right? Neumann was hands-on, which was a rare thing for a mathematician. He had a Ph.D. in math, and from 1926 in Europe, and came to the U.S. in 1930. Taught at Princeton for 3 years as an adjunct professor in the graduate school, and then was invited to join the staff in 1933 along with the other three unnamed.
 
-Einstein, just as a curiosity, also left Germany in 1930, but he did not go directly to the institute, and he went actually to Caltech and taught there for a number of years, three years, and was in Pasadena, California. And it's a long story how he got out of Germany. He was smuggled out by friends, the National Socialists Party did not want him to leave. They considered him a national asset. But after three years in the West Coast, he was invited to join the Institute in 1933, and he did. He was ailed to his death in 55.
+Einstein, just as a curiosity, also left Germany in 1930, but he did not go directly to the institute, and he went actually to Caltech and taught there for a number of years, 3 years, and was in Pasadena, California. And it's a long story how he got out of Germany. He was smuggled out by friends, the National Socialists Party did not want him to leave. They considered him a national asset. But after 3 years in the West Coast, he was invited to join the Institute in 1933, and he did. He was ailed to his death in 55.
 
 [00:59:27] Art Bell:  
 So you had some of the best minds in the world at that time working on the project.

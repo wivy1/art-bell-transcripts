@@ -326,7 +326,7 @@ Well, I do. I think there's something very specific to it. You know, 2012 is a f
 If that's all that happens in 2012, I'm all for it.
 
 [00:23:28] Scott Flansburg:  
-Well, and if you do the math, Art, take 2012, December 21st, 2012, and add in from that date what the Bible calls the apocalypse, the revelation, you know, the apocalypse thing. That's seven years.
+Well, and if you do the math, Art, take 2012, December 21st, 2012, and add in from that date what the Bible calls the apocalypse, the revelation, you know, the apocalypse thing. That's 7 years.
 
 [00:23:42] Art Bell:  
 Yes.

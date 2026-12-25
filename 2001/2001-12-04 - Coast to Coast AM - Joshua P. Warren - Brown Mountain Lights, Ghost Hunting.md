@@ -74,7 +74,7 @@ In fact, about five years ago, I invented a piece of equipment that adds sublimi
 Yes, but yes, but I believe there are laws with regard to broadcast.
 
 [00:15:21] Caller 1:  
-With no, what happened is about eight years or ten years ago, the FCC came out and said advertisers should not use subliminal messages unknowingly, or otherwise they're in danger of losing their license. It was never a law. It was a threat that they come out with and said.
+With no, what happened is about 8 years or 10 years ago, the FCC came out and said advertisers should not use subliminal messages unknowingly, or otherwise they're in danger of losing their license. It was never a law. It was a threat that they come out with and said.
 
 [00:15:42] Art Bell:  
 Well, when the FCC speaks, broadcasters listen. So

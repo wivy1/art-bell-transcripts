@@ -1202,7 +1202,7 @@ And
 Know New Orleans has its own problems.
 
 [01:43:33] Caller 12 (Steve):  
-Yes, in fact, I'd like to ask your guest. Several times over the past five to ten years, there's been a dead zone, and the Gulf of Mexico off the Louisiana coast.
+Yes, in fact, I'd like to ask your guest. Several times over the past 5 to 10 years, there's been a dead zone, and the Gulf of Mexico off the Louisiana coast.
 
 [01:43:45] Art Bell:  
 Yes.

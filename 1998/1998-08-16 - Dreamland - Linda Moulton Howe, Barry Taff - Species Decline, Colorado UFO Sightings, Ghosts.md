@@ -374,7 +374,7 @@ I don't know. I guess for some reason my brain was attuned to this, and I became
 All right. So there it began. She tossed you the keys. You told her what you knew, and then what?
 
 [00:42:39] Barry Taff:  
-Well, then she said, you know, would they like to run a study on me? Blah blah blah. And then she said, you want to work in the lab as a research assistant, right? Certainly, that you know sounds like it'd be fun, and you know you get to do different. You know, you've already learned some protocol in classes and in laboratories in college, and you know I was just about to enter graduate school. Well, I don't know. This was two years before I entered graduate school, was 1969. So it was a very fortunate opportunity, and I think Dr. Moss looked at me as a psychic pet.
+Well, then she said, you know, would they like to run a study on me? Blah blah blah. And then she said, you want to work in the lab as a research assistant, right? Certainly, that you know sounds like it'd be fun, and you know you get to do different. You know, you've already learned some protocol in classes and in laboratories in college, and you know I was just about to enter graduate school. Well, I don't know. This was 2 years before I entered graduate school, was 1969. So it was a very fortunate opportunity, and I think Dr. Moss looked at me as a psychic pet.
 
 [00:43:10] Art Bell:  
 A psychic pet.

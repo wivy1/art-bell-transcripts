@@ -1004,7 +1004,7 @@ Good evening or good morning. Best interview I've ever heard on Coast to Coast.
 Thank you.
 
 [02:28:44] Caller 11 (DC):  
-I'd have to say I have a quick question. I once had sight, no longer have sight. I believe I've been deemed unusable because I no longer have the visual stimuli unless necessary in some of the experiments. However, in my last visitation was three years ago. Do you think that the language of the dots and the squiggly lines can be taught to a carbon form who does not have sight?
+I'd have to say I have a quick question. I once had sight, no longer have sight. I believe I've been deemed unusable because I no longer have the visual stimuli unless necessary in some of the experiments. However, in my last visitation was 3 years ago. Do you think that the language of the dots and the squiggly lines can be taught to a carbon form who does not have sight?
 
 [02:29:13] Jim Sparks:  
 And in order to see, and or like, in order to like see, like radar, you mean, or if you can.

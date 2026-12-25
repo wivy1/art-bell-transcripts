@@ -578,7 +578,7 @@ Okay, you can call it playing the market.
 It's kind of a slang term, of course, but and I understand that you did it at a level that rises above such a saying. Did you do it well?
 
 [00:48:24] Benjamin Baruch:  
-I did it very well for my first two years. I was running money in ’95 and in ’96, and I was 5,200 basis points ahead of the S&P 500, so I was in the top 1%.
+I did it very well for my first 2 years. I was running money in ’95 and in ’96, and I was 5,200 basis points ahead of the S&P 500, so I was in the top 1%.
 
 [00:48:40] Art Bell:  
 How many?
@@ -2086,7 +2086,7 @@ Yes.
 And we became a nation of people who, who were comfortable, mortgaging our future, and we have mortgaged it to levels undreamed of. But the day of paying the piper is indeed coming, for America.
 
 [02:08:35] Art Bell:  
-Well, you know that that old question about: ask yourself, are you better off than you were four years ago?
+Well, you know that that old question about: ask yourself, are you better off than you were 4 years ago?
 
 [02:08:40] Benjamin Baruch:  
 Right.

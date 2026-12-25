@@ -158,7 +158,7 @@ Well, I've given up on doing directly because they obviously don't care. The fac
 Yeah, can you give us an update on that? Has there been any movement?
 
 [00:22:05] Richard C. Hoagland:  
-There has been no movement in the last two or three days. However, the scientist who put in his proposal is pissed that the electronic email basically ignored his request and referred back to a much earlier scientist two years ago whose proposal, in fact, was turned down. In other words, none of these people seem to be able to be straight anymore because there's too much riding on the data and the real information, and it's all become a matter of spin control and spin doctoring and manipulation, and this is called science.
+There has been no movement in the last two or three days. However, the scientist who put in his proposal is pissed that the electronic email basically ignored his request and referred back to a much earlier scientist 2 years ago whose proposal, in fact, was turned down. In other words, none of these people seem to be able to be straight anymore because there's too much riding on the data and the real information, and it's all become a matter of spin control and spin doctoring and manipulation, and this is called science.
 
 [00:22:36] Art Bell:  
 All right, you and you know as well as I do, there are reports suggesting if we discover life, it would upset every paradigm from here to Christmas.

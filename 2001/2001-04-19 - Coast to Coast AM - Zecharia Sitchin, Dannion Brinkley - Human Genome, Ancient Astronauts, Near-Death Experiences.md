@@ -1607,7 +1607,7 @@ Well, I didn't know they were going to happen, but I was shown that they were ha
 Yeah, I guess at the time you watched it, you couldn't know that you were seeing things that were going to happen.
 
 [01:53:46] Dannion Brinkley:  
-I didn't know it till five years later when Raymond called me on the phone.
+I didn't know it till 5 years later when Raymond called me on the phone.
 
 [01:53:50] Art Bell:  
 Raymond Moody.
@@ -2003,7 +2003,7 @@ Absolutely, Art. I could move objects in those early years. I mean, there are le
 Is it continuing to fade?
 
 [02:22:51] Dannion Brinkley:  
-Well, to a certain point, thank God. Now I only know 90% of everybody's business, you know, but I don't have the power of the mind skills that I had when I could move objects and I could, you know, affect electricity. These are things in the first two years, like '76 and '77. I could do. I could change and put my hand over watches and like LED watches, not like, you know, like making watches stop or start. It have to be electronic. But those things have subsided. But the intuitive thing is, since I focus so much in end-of-life care, I believe that I can teach people how to do what I do. That's what `dannion.com` is about, and that's what you allow me to talk about. I- because-
+Well, to a certain point, thank God. Now I only know 90% of everybody's business, you know, but I don't have the power of the mind skills that I had when I could move objects and I could, you know, affect electricity. These are things in the first 2 years, like '76 and '77. I could do. I could change and put my hand over watches and like LED watches, not like, you know, like making watches stop or start. It have to be electronic. But those things have subsided. But the intuitive thing is, since I focus so much in end-of-life care, I believe that I can teach people how to do what I do. That's what `dannion.com` is about, and that's what you allow me to talk about. I- because-
 
 [02:23:36] Art Bell:  
 How do you think that you can really teach people to do what you do without them having had the profound experience that you have?

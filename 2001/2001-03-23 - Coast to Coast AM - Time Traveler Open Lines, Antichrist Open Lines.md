@@ -787,7 +787,7 @@ Yes, it's not something that we notice though. It's- they don't have physical fo
 Why you?
 
 [00:52:31] Caller 6:  
-Well, I've been since late March of 1999. I've been in a psychic battle for it's almost two years now. They tell me that I'm the Hopi prophet.
+Well, I've been since late March of 1999. I've been in a psychic battle for it's almost 2 years now. They tell me that I'm the Hopi prophet.
 
 [00:52:43] Art Bell:  
 So you're fighting the computer, in essence, is that right?

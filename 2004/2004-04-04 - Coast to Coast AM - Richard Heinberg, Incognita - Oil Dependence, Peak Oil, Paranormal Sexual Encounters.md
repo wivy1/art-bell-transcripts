@@ -956,7 +956,7 @@ Yeah. Well, Americans have been told that their way of life is non-negotiable, a
 Until we have to. How soon is the "have to" part likely to occur?
 
 [01:38:17] Richard Heinberg:  
-Yeah. Well, with oil, as I was saying, probably within the next two to ten years. With natural gas, possibly much sooner than that.
+Yeah. Well, with oil, as I was saying, probably within the next 2 to 10 years. With natural gas, possibly much sooner than that.
 
 [01:38:29] Art Bell:  
 Really?
@@ -1202,7 +1202,7 @@ Yes, this is Terry.
 Hi, Terry.
 
 [02:00:32] Caller 10 (Terry):  
-I wonder, I work at San Diego State University, and we have developed a hybrid electric vehicle that we developed it three years ago, and it runs on biodiesel also, but it gets 80 miles per gallon, and it was made with off-the-shelf components.
+I wonder, I work at San Diego State University, and we have developed a hybrid electric vehicle that we developed it 3 years ago, and it runs on biodiesel also, but it gets 80 miles per gallon, and it was made with off-the-shelf components.
 
 [02:00:51] Art Bell:  
 Okay.
@@ -1214,7 +1214,7 @@ Which means that the car companies could have done this.
 Absolutely.
 
 [02:00:54] Caller 10 (Terry):  
-We built this car three years ago.
+We built this car 3 years ago.
 
 [02:00:56] Richard Heinberg:  
 Right.
@@ -1250,7 +1250,7 @@ Okay. Okay, so it's 200 horsepower electric, and it's a two-seat sports car that
 Well, I wish you certainly all the luck in the world. Why do you think that the Ford Motor Company or, I don't know, somebody of substance hasn't knocked on your door and said, "Hey"?
 
 [02:02:02] Caller 10 (Terry):  
-You know, that's the strange thing. We showed it off in Sacramento at the EVAA. It was EVAA back then, three years ago. And we had it at the Michelin Challenge. We competed in the Michelin Challenge.
+You know, that's the strange thing. We showed it off in Sacramento at the EVAA. It was EVAA back then, 3 years ago. And we had it at the Michelin Challenge. We competed in the Michelin Challenge.
 
 [02:02:16] Art Bell:  
 Well, that's quite a bit of exposure.

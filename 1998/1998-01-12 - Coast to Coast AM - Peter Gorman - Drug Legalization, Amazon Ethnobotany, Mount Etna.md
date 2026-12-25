@@ -989,7 +989,7 @@ Couple of minor points. One, the fellow's Marc Emery, and he was also somebody w
 Really?
 
 [01:39:19] Peter Gorman:  
-He nonetheless would buy 500 of them every month and make sure they got distributed. So he is somebody who is willing to put it on the line. Now he was arrested two years ago at his store after a front page story in the Wall Street Journal selling seeds and saying I'm making a mint and I'm not being touched because I pay taxes. Well, that was an embarrassment. I mean, if you're going to embarrass the police, you're going to pay the price, even if they're being nice to you.
+He nonetheless would buy 500 of them every month and make sure they got distributed. So he is somebody who is willing to put it on the line. Now he was arrested 2 years ago at his store after a front page story in the Wall Street Journal selling seeds and saying I'm making a mint and I'm not being touched because I pay taxes. Well, that was an embarrassment. I mean, if you're going to embarrass the police, you're going to pay the price, even if they're being nice to you.
 
 [01:39:44] Art Bell:  
 Right.
@@ -1364,7 +1364,7 @@ On the initial point, Massachusetts, like everywhere else in the country, with t
 Does High Times review prescription drugs like Prozac and others like that.
 
 [02:03:47] Peter Gorman:  
-We've done stories, but we don't review them in that we're not a scientific or you know we're not part of the scientific literature out there. On the other hand, for instance, if a drug, a pharmaceutical company were to suddenly say we think 44% of all the children in America are out of hand and depressed, so we're going to make chewable children's varieties, then we would certainly comment on that as a newsworthy, you know, as a newsworthy story. And I think, I mean, without naming names, there are a couple of these substances, pharmaceuticals which are being marketed very heavily to children, and whereas three years ago all of our kids seemed fairly normal, now and in the next couple of years we're going to find out that they all should be on medication for life, which is going to make some pharmaceutical company a lot of money.
+We've done stories, but we don't review them in that we're not a scientific or you know we're not part of the scientific literature out there. On the other hand, for instance, if a drug, a pharmaceutical company were to suddenly say we think 44% of all the children in America are out of hand and depressed, so we're going to make chewable children's varieties, then we would certainly comment on that as a newsworthy, you know, as a newsworthy story. And I think, I mean, without naming names, there are a couple of these substances, pharmaceuticals which are being marketed very heavily to children, and whereas 3 years ago all of our kids seemed fairly normal, now and in the next couple of years we're going to find out that they all should be on medication for life, which is going to make some pharmaceutical company a lot of money.
 
 [02:04:46] Art Bell:  
 Yep. Wildcard line, you're on the air with Peter Gorman. Hello, where are you, please?

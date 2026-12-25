@@ -19,7 +19,7 @@ And the first thing we try to find out is if the photo really is from 1947, beca
 
 The first checking was with Kodak, and Kodak was informed about the geometric year marking on the print and Kodak Hollywood replied to Ray Santilli on June 28 of this year that the original negative stock was definitely manufactured in Rochester, New York, in either 1947 or 1967. Now, to say for sure which of the two possibilities we have, you have to make a chemical analysis because in the 1950s Kodak changed the film material, the film stock, from what they had before, with the acetate propionate material, to triacetate, and we have both chemical terminology for safety, safety film, and so the important thing was to check out the original material.
 
-So Ray Santilli was willing to give a piece of the original 16-millimeter autopsy film with images on it to Bob Shell, a certified FBI phototechnical consultant. And I just got four days ago the summary, the full report by Bob Shell, and he came to the conclusion that it is definitely without a shadow of a doubt 1947 original film. And more than that, he wrote that you can use it only - you could use this type of film only for two years. So it must have been exposed between 1947 and 1949.
+So Ray Santilli was willing to give a piece of the original 16-millimeter autopsy film with images on it to Bob Shell, a certified FBI phototechnical consultant. And I just got four days ago the summary, the full report by Bob Shell, and he came to the conclusion that it is definitely without a shadow of a doubt 1947 original film. And more than that, he wrote that you can use it only - you could use this type of film only for 2 years. So it must have been exposed between 1947 and 1949.
 
 [00:05:21] Art Bell:  
 Wow!

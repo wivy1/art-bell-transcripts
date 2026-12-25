@@ -1090,7 +1090,7 @@ I convinced some friends. I'm actually my girlfriend, who's now I'm getting marr
 She's marrying you?
 
 [00:52:57] Caller 11 (Dave):  
-Yeah, this happened nine years ago.
+Yeah, this happened 9 years ago.
 
 [00:53:00] Art Bell:  
 Well, I guess if you could talk her into doing that.
@@ -1993,7 +1993,7 @@ Yeah. Yeah. Yeah, it was bad. It was really bad. It was so bad it I urinated in 
 So yeah, it would be about all you could do.
 
 [01:40:47] Caller 21 (Mark):  
-Well, you know, I was scared, but you know it. So, make a long story short, the weird thing about the whole piece of property was, you know, we were renting at the time. Let's see, I got kicked out of this place because my mom, her boyfriend, and stuff, and I left in '91 when I was 16, and it took about two years for the house to be sold by the landlord, and the guy who moved in demolished the 110-, 115-year-old house. He built a new one. And the weird thing is, is that he got married or was already married, had a kid, a baby, who coincidentally lived in right around the same area upstairs. And during that time, when he moved in, he tore down about he ripped out about 150 to 100 trees that were pretty much kind of considered sacred. These were old trees, 100, 150 years old, and it's almost as if you know there were rumors, just all kinds of scary, scary rumors going around through the town. And the baby died of cancer. His wife died of cancer. And the last thing I heard was the guy just picked up and left.
+Well, you know, I was scared, but you know it. So, make a long story short, the weird thing about the whole piece of property was, you know, we were renting at the time. Let's see, I got kicked out of this place because my mom, her boyfriend, and stuff, and I left in '91 when I was 16, and it took about 2 years for the house to be sold by the landlord, and the guy who moved in demolished the 110-, 115-year-old house. He built a new one. And the weird thing is, is that he got married or was already married, had a kid, a baby, who coincidentally lived in right around the same area upstairs. And during that time, when he moved in, he tore down about he ripped out about 150 to 100 trees that were pretty much kind of considered sacred. These were old trees, 100, 150 years old, and it's almost as if you know there were rumors, just all kinds of scary, scary rumors going around through the town. And the baby died of cancer. His wife died of cancer. And the last thing I heard was the guy just picked up and left.
 
 [01:42:01] Art Bell:  
 Wow!

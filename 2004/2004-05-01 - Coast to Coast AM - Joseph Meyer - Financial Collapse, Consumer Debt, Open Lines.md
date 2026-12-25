@@ -704,7 +704,7 @@ I think there are pockets around the country now that are starting to weaken. I 
 Oh, okay. You just mentioned jobs outsourcing, companies outsourcing jobs again. Let's talk about that for a second. What would you see done about that? In other words, this is America, land of the free, home of the brave, and the free part's really important. If you own a company making widgets and you can you find you can get your widgets made for I don't know 25% of what it would cost for that widget here, and you can get it done in China for you know a quarter or less of what it would cost here. You're going to do it, and of course they are doing it. And what do you do to prevent that?
 
 [01:01:02] Joseph Meyer:  
-Well, again, I think you have to look at the big picture. And if you go back since 1986, we've lost 15 million manufacturing jobs in the U.S. We've lost 2.7 million manufacturing jobs just in the last three years, and that's against the backdrop of interest rates being the lowest in 45 years. So companies are continuing to move offshore. When I was young, 25% of the workforce worked in manufacturing. Now we have approximately 10% of the workforce working in manufacturing. So we have literally dismantled our manufacturing base in this country.
+Well, again, I think you have to look at the big picture. And if you go back since 1986, we've lost 15 million manufacturing jobs in the U.S. We've lost 2.7 million manufacturing jobs just in the last 3 years, and that's against the backdrop of interest rates being the lowest in 45 years. So companies are continuing to move offshore. When I was young, 25% of the workforce worked in manufacturing. Now we have approximately 10% of the workforce working in manufacturing. So we have literally dismantled our manufacturing base in this country.
 
 [01:01:43] Art Bell:  
 There's something to think about. Did you say now we have one in ten working in manufacturing?
@@ -782,7 +782,7 @@ That's incredible, Joseph.
 Incredible is right on.
 
 [01:09:26] Art Bell:  
-Yes. Well, as I said, if you project and look at five years or ten years from now, where does that leave the world oil market?
+Yes. Well, as I said, if you project and look at 5 years or 10 years from now, where does that leave the world oil market?
 
 [01:09:36] Joseph Meyer:  
 I don't even want to think about it.

@@ -758,7 +758,7 @@ I don't know. Good question.
 You are the highest-ranking military defector from an intelligence organization ever from the Soviet Union. Ever, ever, ever. When did you defect? What year?
 
 [00:56:47] Stanislav Lunev:  
-In 1992, after about four years of staying in Washington D.C.
+In 1992, after about 4 years of staying in Washington D.C.
 
 [00:56:57] Art Bell:  
 Was that during the Cold War a great danger for the Soviet Union that people like yourself sent to America begin to turn native? Was that a big danger? Did that happen many others who were able to come to the West?

@@ -248,7 +248,7 @@ So,
 I think I'd probably get out myself.
 
 [00:15:09] Caller 1 (Reba) (recording):  
-It was serious. Yeah, it was serious enough that I that yes, I moved here five years ago, and I couldn't get out fast enough, and I made sure that I was up at the 3,500-foot level when I moved.
+It was serious. Yeah, it was serious enough that I that yes, I moved here 5 years ago, and I couldn't get out fast enough, and I made sure that I was up at the 3,500-foot level when I moved.
 
 [00:15:22] Art Bell (recording):  
 And you now believe it to be very close.
@@ -1443,7 +1443,7 @@ Well, I'm. I am religious. I have a spirituality. Yes, I was raised Southern Bap
 Sure.
 
 [01:43:58] Caller 6 (Melissa):  
-I mean, my mother passed away nine years ago, and I'm an only child. And I, before she died, I was like, all right, look, you really have to come back. I really, death is not going to separate us. And I have not heard from her, so I'm a little pissed. But I'd wanted to believe. Definitely, I've never had an experience like that in my life. Never.
+I mean, my mother passed away 9 years ago, and I'm an only child. And I, before she died, I was like, all right, look, you really have to come back. I really, death is not going to separate us. And I have not heard from her, so I'm a little pissed. But I'd wanted to believe. Definitely, I've never had an experience like that in my life. Never.
 
 [01:44:19] Art Bell:  
 And you're sure of what happened to you?

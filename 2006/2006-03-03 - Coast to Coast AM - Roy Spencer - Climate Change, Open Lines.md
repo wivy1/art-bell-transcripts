@@ -17,7 +17,7 @@ Hey, Art, how are you doing?
 I'm doing very well, thank you. And I'm really appreciative of this opportunity to have you on. You at one time worked for NASA, correct?
 
 [00:02:38] Roy Spencer:  
-Yes, I well, I've been working with NASA either as a contractor or as a NASA employee for the last 20 years. 14 of those years was where as a NASA employee, and then four years ago, I resigned from NASA and took a position at the local university here. But I still do all the same work that I used to do when I was a NASA employee,
+Yes, I well, I've been working with NASA either as a contractor or as a NASA employee for the last 20 years. 14 of those years was where as a NASA employee, and then 4 years ago, I resigned from NASA and took a position at the local university here. But I still do all the same work that I used to do when I was a NASA employee,
 
 [00:03:00] Art Bell:  
 mm-hmm. You, I'm sure you've followed very closely the problems Dr. Hansen has had recently. Since you did work for NASA, perhaps you can sympathize with what he's been through, or how do you feel?

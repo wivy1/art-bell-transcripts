@@ -598,7 +598,7 @@ Sure.
 I'm also an independent researcher, and I'm so happy this is getting national coverage. Canadians are so brave. Earlier he mentioned that William Wallace and his wife were ill, and I was wondering where and when that happened.
 
 [01:00:32] William Thomas:  
-It first happened two years ago when William Wallace was working on a field. He was plowing a field nearby. We're talking the mountainous rural area of Washington State.
+It first happened 2 years ago when William Wallace was working on a field. He was plowing a field nearby. We're talking the mountainous rural area of Washington State.
 
 [01:00:43] Caller 2:  
 Washington State.
@@ -691,7 +691,7 @@ Yeah, this is Rob from Olympia, Washington.
 Hi, Rob.
 
 [01:04:44] Caller 4 (Rob):  
-I was talking to people eight years ago about this spraying on the military, and I could see the contrails behind the planes, and I noticed that a lot of people were getting sick really quick. So I had a chance to run into one of the pilots in all the places, a laundromat, and I talked to him, and he told me that they did this spraying routinely to check, you know, the spray patterns over a large area. And I told a lot of people about it, and they never really believed anything. And I'm really happy that this, you know, this was coming through.
+I was talking to people 8 years ago about this spraying on the military, and I could see the contrails behind the planes, and I noticed that a lot of people were getting sick really quick. So I had a chance to run into one of the pilots in all the places, a laundromat, and I talked to him, and he told me that they did this spraying routinely to check, you know, the spray patterns over a large area. And I told a lot of people about it, and they never really believed anything. And I'm really happy that this, you know, this was coming through.
 
 [01:05:16] William Thomas:  
 What else did the pilot tell you while his laundry was washing?

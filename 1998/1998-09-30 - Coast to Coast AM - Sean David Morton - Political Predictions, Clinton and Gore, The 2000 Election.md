@@ -2668,7 +2668,7 @@ Yeah.
 Shows you what I know. Anyway, caller, go ahead.
 
 [04:49:02] Caller 17:  
-My question is, what do you see for the Denver, Colorado area in the next five to ten years? East face of the Rockies.
+My question is, what do you see for the Denver, Colorado area in the next 5 to 10 years? East face of the Rockies.
 
 [04:49:11] Sean David Morton:  
 Large amount of people. I mean, you guys are about to be inundated. You're already being inundated with a large population of people from California, from the rest of the world. There's a great prosperity consciousness that's happening right there. Denver, Boulder. The economies are going to go through the roof. You know, Denver is a very, very important place. It's, it is. Denver, in the future, that entire area is called the Plateau of Judgment. Eventually, and it's the last. I think that as the federal government is going to begin to collapse, and you're going to see what's going on with Washington D.C. and the riots that are going to come to D.C. and terrorist attacks in Washington D.C. The one big thing about Denver is that Denver is the secondary federal capital, and it's one of the reasons why they put those billions of dollars into that ridiculous airport outside of Denver.

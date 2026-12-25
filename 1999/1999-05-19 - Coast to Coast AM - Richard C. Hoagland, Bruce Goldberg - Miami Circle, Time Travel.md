@@ -1205,7 +1205,7 @@ Well, I would love to connect with him sometime. We'd have a lot to discuss over
 Connect is indeed what you would do.
 
 [01:14:25] Bruce Goldberg:  
-Let me give you an example of law here, of a personal experience I had. The best vacation I ever had in my entire life up until I moved to the West Coast was 1977. I went to Montego Bay, Jamaica. All right, and it was a lot of fun. I spent about a week there between Christmas and New Year's of 1977. And now it's eight years later, and I was in Baltimore, Maryland. And I said to myself, you know, it's cold out. I don't like this weather. I was just kind of fantasizing and saying to myself, I would really like to go to Montego Bay, but it was too late to make plans. So I said, why not use my teleportation technique? Other patients of mine have teleported. Why not me?
+Let me give you an example of law here, of a personal experience I had. The best vacation I ever had in my entire life up until I moved to the West Coast was 1977. I went to Montego Bay, Jamaica. All right, and it was a lot of fun. I spent about a week there between Christmas and New Year's of 1977. And now it's 8 years later, and I was in Baltimore, Maryland. And I said to myself, you know, it's cold out. I don't like this weather. I was just kind of fantasizing and saying to myself, I would really like to go to Montego Bay, but it was too late to make plans. So I said, why not use my teleportation technique? Other patients of mine have teleported. Why not me?
 
 [01:15:00] Art Bell:  
 Yes.

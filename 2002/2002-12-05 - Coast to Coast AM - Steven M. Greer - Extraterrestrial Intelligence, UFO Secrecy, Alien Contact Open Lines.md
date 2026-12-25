@@ -2493,7 +2493,7 @@ Good morning, Art. How are you?
 I'm okay, sir.
 
 [02:37:53] Caller 22:  
-Wonderful. I first spoke to you about five years ago in '97, and you needed corroboration on the lights over Phoenix.
+Wonderful. I first spoke to you about 5 years ago in '97, and you needed corroboration on the lights over Phoenix.
 
 [02:38:01] Art Bell:  
 Oh yes, oh my.

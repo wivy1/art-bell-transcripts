@@ -976,7 +976,7 @@ Lindsey, there's a there are a lot of doctors out there, and you as you point ou
 [01:29:24] Lindsey Williams:  
 Well, fortunately, I have been talking with many of them recently. Most of them are so afraid of the powers that be that they speak very quietly. But you're right; there are thousands of doctors out there.
 
-For instance, five years ago when I wrote my book, "You Can Live," I could not find an American doctor, or I'm sorry, an American dentist, to write the chapter in the book on mercury fillings. I had to get a Mexican doctor, a Mexican dentist, to write the chapter on mercury fillings. We're going to be rewriting the book possibly when this edition is finished, and I have a number American doctors now that are saying we would love to write that chapter for you as a doctor in America. But yet five years ago they were scared to death to do it.
+For instance, 5 years ago when I wrote my book, "You Can Live," I could not find an American doctor, or I'm sorry, an American dentist, to write the chapter in the book on mercury fillings. I had to get a Mexican doctor, a Mexican dentist, to write the chapter on mercury fillings. We're going to be rewriting the book possibly when this edition is finished, and I have a number American doctors now that are saying we would love to write that chapter for you as a doctor in America. But yet 5 years ago they were scared to death to do it.
 
 [01:30:07] Art Bell:  
 I'm glad you mentioned mercury fillings, Lindsey. I'm getting some dental work done right now, and last time or the time before, I think it was, I was at the dentist. I've got a good relationship with my dentist, and we talk about all kinds of things, political and otherwise. And so I'm sure I was getting what my dentist believed.

@@ -1427,7 +1427,7 @@ Kathy was damaged in a different way. Each of us were affected in a different wa
 Do you think she's all right with it now? Has she come to terms now with it, or is it still a bad word haunting her?
 
 [01:33:17] George Lutz:  
-When we did the special for the History Channel two years ago, and that interview was some eight hours, and she was hooked up to oxygen. She has a disorder known a breathing disorder called Valley Fever that has is quite serious, quite debilitating, and right now she's still in a form of a hospital that deals with respiratory diseases.
+When we did the special for the History Channel 2 years ago, and that interview was some eight hours, and she was hooked up to oxygen. She has a disorder known a breathing disorder called Valley Fever that has is quite serious, quite debilitating, and right now she's still in a form of a hospital that deals with respiratory diseases.
 
 [01:33:41] Art Bell:  
 Yeah, I saw the oxygen tubes.
@@ -2075,7 +2075,7 @@ Kathy and I, when we took the polygraph tests years later with Chris Gugas, one 
 George, does Kathy still talk about this or not?
 
 [02:18:05] George Lutz:  
-She did for the History Channel two years ago. Right now, even getting up is a real problem for her physically. But there is eight hours of tape that MPH has that we did that interview side by side. So I would have to say yes, of course.
+She did for the History Channel 2 years ago. Right now, even getting up is a real problem for her physically. But there is eight hours of tape that MPH has that we did that interview side by side. So I would have to say yes, of course.
 
 [02:18:25] Art Bell:  
 When the current owners of that house now say that nothing is going on, that they believe the house is clear and everything's just spiffy and okay, do you buy that?
@@ -2204,7 +2204,7 @@ No, we were on the History Channel special together, and we talked on the phone 
 We were on the Lou Gentile show.
 
 [02:31:55] Joel Martin:  
-Yes, I was on the Lou Gentile show recently as well. Yes, and as you know, I was the first reporter there that horrible night in November of 1974, and I saw one of the dead bodies, and later was questioned by the DA, and then, you know, became involved with the side of the story that called it a hoax, as you just referred to, and you know, had years and years of listening to Stephen Kaplan debate the Webbers and I'm forgive me, the Warrens about whether it was true or not. And I really have not the same opinion as Stephen Kaplan has that it was a hoax. And I don't believe that at all. What I wanted you to do, I was hopeful, was to clear up some of the questions I had because when I was there the first night in '74, I never thought the story would continue. Then five years later, I had that exclusive radio interview with Bill Weber, and he contradicted a lot of what you said, or at least you know raised doubts about it.
+Yes, I was on the Lou Gentile show recently as well. Yes, and as you know, I was the first reporter there that horrible night in November of 1974, and I saw one of the dead bodies, and later was questioned by the DA, and then, you know, became involved with the side of the story that called it a hoax, as you just referred to, and you know, had years and years of listening to Stephen Kaplan debate the Webbers and I'm forgive me, the Warrens about whether it was true or not. And I really have not the same opinion as Stephen Kaplan has that it was a hoax. And I don't believe that at all. What I wanted you to do, I was hopeful, was to clear up some of the questions I had because when I was there the first night in '74, I never thought the story would continue. Then 5 years later, I had that exclusive radio interview with Bill Weber, and he contradicted a lot of what you said, or at least you know raised doubts about it.
 
 [02:32:52] Art Bell:  
 Joel, Joel, Joel, what do you want cleared up?

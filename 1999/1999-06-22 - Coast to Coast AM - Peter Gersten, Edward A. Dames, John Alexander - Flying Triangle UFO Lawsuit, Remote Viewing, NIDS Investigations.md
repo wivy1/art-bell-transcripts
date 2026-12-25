@@ -2753,7 +2753,7 @@ It would be. I agree in terms of consciousness, in terms of the continuity of co
 Yes.
 
 [03:09:41] Edward A. Dames:  
-Has been the buzzword in the last oh eight to ten years. I agree. I absolutely agree. But I, but if you have two living organisms, in this case, in her example, living human beings, they would each possess different personalities as a function of different souls.
+Has been the buzzword in the last oh 8 to 10 years. I agree. I absolutely agree. But I, but if you have two living organisms, in this case, in her example, living human beings, they would each possess different personalities as a function of different souls.
 
 [03:10:00] Art Bell:  
 Mm-hmm. Mm-hmm.
@@ -3053,7 +3053,7 @@ We didn't mention anything about North Korea. We there's been stuff about North 
 All right, very good point. Thank you. Ed's had a lot to say about the Koreas. I believe your statement was, Ed, the next atomic weapon used in anger will be in Korea.
 
 [03:18:52] Edward A. Dames:  
-Yeah, that was two years ago, and of course that was laughable too, as laughable as the solar flare was two years ago. So it's another example when we're armed with the information, you know, the responsibility is do you put it out or not, and ethically you have to put it out. So we did.
+Yeah, that was 2 years ago, and of course that was laughable too, as laughable as the solar flare was 2 years ago. So it's another example when we're armed with the information, you know, the responsibility is do you put it out or not, and ethically you have to put it out. So we did.
 
 [03:19:07] Art Bell:  
 Yes, and do I think North Korea would be capable of using a nuclear weapon? You bet I do. Do I think they have one? Probably they do. The best information seems to be that they might have several.

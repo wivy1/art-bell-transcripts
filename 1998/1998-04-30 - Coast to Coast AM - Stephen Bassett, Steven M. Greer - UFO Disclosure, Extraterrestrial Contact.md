@@ -1754,7 +1754,7 @@ I will tell you this. This young lady may not be aware of the vicious nature of 
 I checked out his site right after the debate when he said so many days since Jim Dilettoso has refused to admit he doesn't have a degree from such and such.
 
 [02:58:50] Stephen Bassett:  
-Ma'am, Jim Dilettoso admitted that four years ago.
+Ma'am, Jim Dilettoso admitted that 4 years ago.
 
 [02:58:54] Caller 5 (Galana):  
 Then how come it took him so long to admit it on the air if he had done it already?

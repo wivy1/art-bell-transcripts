@@ -1503,7 +1503,7 @@ I'm calling from Michigan.
 All right.
 
 [01:36:52] Caller 4 (Sherry):  
-And my dad was Jack, and my girlfriend's father was Roman. They did not know each other. My girlfriend's name, her name is Fran. Her brother's name is Frank. And the two of us, I mean, the three of us all met after I met their father, Roman, who I loved dearly. He died two years ago, and my father, Jack, died three years ago. I would like to know if our fathers met, and I'd like to know if they have any messages for us, and how my father feels about me now that he died, and I'd like to know if my father and Roman are friends, okay. If it's possible, if you get anything,
+And my dad was Jack, and my girlfriend's father was Roman. They did not know each other. My girlfriend's name, her name is Fran. Her brother's name is Frank. And the two of us, I mean, the three of us all met after I met their father, Roman, who I loved dearly. He died 2 years ago, and my father, Jack, died 3 years ago. I would like to know if our fathers met, and I'd like to know if they have any messages for us, and how my father feels about me now that he died, and I'd like to know if my father and Roman are friends, okay. If it's possible, if you get anything,
 
 [01:37:37] James Van Praagh:  
 Something simple, easy like that.
@@ -2898,7 +2898,7 @@ Oh, that's wonderful.
 In Seattle, actually.
 
 [02:19:49] Caller 13 (Barbara):  
-In Seattle. I saw you two years ago at Body Mind and Spirit. Yes. It was phenomenal. With the Mustang car.
+In Seattle. I saw you 2 years ago at Body Mind and Spirit. Yes. It was phenomenal. With the Mustang car.
 
 [02:19:56] James Van Praagh:  
 No.

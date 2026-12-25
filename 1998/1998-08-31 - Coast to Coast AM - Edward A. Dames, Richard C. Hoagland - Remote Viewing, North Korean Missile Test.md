@@ -167,7 +167,7 @@ Ed, when was it that you predicted that the next nuke used in anger would be Nor
 About 10 months ago, I believe.
 
 [00:15:16] Art Bell:  
-About ten months ago, huh?
+About 10 months ago, huh?
 
 [00:15:17] Ed Dames:  
 Yes.
@@ -482,7 +482,7 @@ Just extend that idea to our country, and you'll see where we're at. That when t
 Okay, what? Yeah, I hear you. What did you say two years ago that is here today?
 
 [00:34:33] Ed Dames:  
-A global economic collapse. That is what I said two years ago in the late spring or summer of 1998.
+A global economic collapse. That is what I said 2 years ago in the late spring or summer of 1998.
 
 [00:34:41] Art Bell:  
 You're quite correct. You sure did. And you say,

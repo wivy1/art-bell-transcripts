@@ -2567,7 +2567,7 @@ I mean, obviously, listen, obviously, keeping your coils clean or doing anything
 Yeah, yeah.
 
 [02:45:09] Art Bell:  
-All right, so yeah, I sympathize with you, and of course, people should keep their coils clean and whatever, but that's such a big difference. That's not a small difference. Clean the coils. It's a you know small difference. Go and buy a new one if it's five years old, and you're paying one third to run it what you were five years ago. So, Wildcard Line, you're on the air. Hello.
+All right, so yeah, I sympathize with you, and of course, people should keep their coils clean and whatever, but that's such a big difference. That's not a small difference. Clean the coils. It's a you know small difference. Go and buy a new one if it's five years old, and you're paying one third to run it what you were 5 years ago. So, Wildcard Line, you're on the air. Hello.
 
 [02:45:37] Caller 21:  
 Yeah, Art. Good evening.

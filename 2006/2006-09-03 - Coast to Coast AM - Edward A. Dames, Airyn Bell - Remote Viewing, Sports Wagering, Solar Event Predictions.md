@@ -758,7 +758,7 @@ And you did indeed predict that kind of hell for Africa many years ago on this p
 Claviceps purpurea. It's one of the it's probably one of the twenty-seven rust fungi that will mutate, and that has already started to mutate. So you've got the let's call it an immune system, at least physiologically speaking, of plants, especially grasses, going to be suppressed by mutant genes, thanks to a few companies, and now they're going to get hit by a rust that's a super rust, and they're not going to be able to survive. Grasses are going to go, and you know, rice is a grass, wheat is a grass, corn. That's a lot of food.
 
 [01:47:38] Art Bell:  
-All right, and so we do have as perhaps as long as six to ten years before the very worst of it begins to occur. Is all life on Earth eventually, or within a decade or so, going to be gone?
+All right, and so we do have as perhaps as long as 6 to 10 years before the very worst of it begins to occur. Is all life on Earth eventually, or within a decade or so, going to be gone?
 
 [01:47:55] Edward A. Dames:  
 No, no, no. I think the old biblical scenario: two thirds of the fishes in the sea, two thirds of people. That's probably closer to what we're perceiving in ballpark figures. Two thirds.

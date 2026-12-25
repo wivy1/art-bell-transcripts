@@ -432,7 +432,7 @@ When the atmosphere really begins to heat up, and when protons start coming down
 Well, our weather clearly has been in terrible flux. I mean, just terrible flux. Any anybody can see. You don't have to be a weather guy to see that things are very much in flux.
 
 [00:36:15] Edward A. Dames:  
-We are just not going to be able to grow crops the way we have used to. I said that eight years ago on your show, and that's what it's going to come down to. Fast. We're not going to be able to grow crops the way we used to, exposed to the vicissitudes of these climate changes.
+We are just not going to be able to grow crops the way we have used to. I said that 8 years ago on your show, and that's what it's going to come down to. Fast. We're not going to be able to grow crops the way we used to, exposed to the vicissitudes of these climate changes.
 
 [00:36:31] Art Bell:  
 Okay, listen. When can I have you? It'll be two weeks, Ed, until I'm back on the air after tonight. That's my new arrangement. I do a couple Sundays a month, so two weeks from now, will we either this will have begun to have been fulfilled or already be fulfilled, or in two weeks it will not. Is that a fair statement?

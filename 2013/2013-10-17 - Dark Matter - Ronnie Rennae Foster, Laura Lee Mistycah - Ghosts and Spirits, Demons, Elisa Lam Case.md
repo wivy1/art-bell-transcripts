@@ -1178,7 +1178,7 @@ Well, this is true, and because it's an underground movement, and as soon as you
 Well, they weren't wrong about that, were they?
 
 [01:44:24] Laura Lee Mistycah:  
-No, they weren't. And you know, five years ago, nobody knew what that the 99% of the people are doing all the work, and the 1% have all the money. So it's really put it on the map, and they've done a tremendous job of changing people's perceptions and getting them to wake the heck up to what's really happening here.
+No, they weren't. And you know, 5 years ago, nobody knew what that the 99% of the people are doing all the work, and the 1% have all the money. So it's really put it on the map, and they've done a tremendous job of changing people's perceptions and getting them to wake the heck up to what's really happening here.
 
 [01:44:49] Art Bell:  
 Okay, so your answer is your own house was haunted, and that launched you into this.

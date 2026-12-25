@@ -514,7 +514,7 @@ Well, two quick comments. You know, one, I think the crisis is real. I think wha
 Seriously.
 
 [00:51:13] Caller 7 (Jim):  
-You know, I mean, the cost of having a hotel in Paris right now is 50% higher than it was, you know, two years ago.
+You know, I mean, the cost of having a hotel in Paris right now is 50% higher than it was, you know, 2 years ago.
 
 [00:51:18] Art Bell:  
 Oh, that that gets me. I stayed there. I love Paris. Oh man.

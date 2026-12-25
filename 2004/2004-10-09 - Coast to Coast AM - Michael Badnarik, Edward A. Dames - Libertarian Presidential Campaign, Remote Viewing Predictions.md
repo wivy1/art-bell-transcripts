@@ -2143,7 +2143,7 @@ I just can't comment on it.
 Yeah, I can't relate to it. However, it has been a horrific hurricane season.
 
 [02:47:12] Ed Dames:  
-Art, The Coming Global Superstorm. You said it. Whitley said it, and you guys are right. So, and I said it seven years ago that the Earth's weather is going to change so rapidly in a logarithmic scale that we will not corporately be able to grow crops the same way that we've grown them in the past. Many people will starve as a result of that, and these storms are going to get bigger and bigger. There was one of your shows when I said, "Watch for the impossible," an F5 tornado, the mother of all tornadoes, that popped right up in Iowa.
+Art, The Coming Global Superstorm. You said it. Whitley said it, and you guys are right. So, and I said it 7 years ago that the Earth's weather is going to change so rapidly in a logarithmic scale that we will not corporately be able to grow crops the same way that we've grown them in the past. Many people will starve as a result of that, and these storms are going to get bigger and bigger. There was one of your shows when I said, "Watch for the impossible," an F5 tornado, the mother of all tornadoes, that popped right up in Iowa.
 
 [02:47:44] Art Bell:  
 Well, actually, the weather-I saw the Weather Channel the other day, Ed, and they said it actually wasn't an F5. They said the final measurement showed it to be only- was it a 4? No, I'm sorry. Yeah, it was a 5. And oh, I remember, Ed. Yes, you're right. It's 5. They said somebody said it was a 6, or the rumor was out there that it had attained category 6, which is supposed to be impossible.

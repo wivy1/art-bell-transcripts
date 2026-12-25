@@ -928,7 +928,7 @@ It's the fingers on one hand are the number of people who have reliable witnesse
 But would you affirm? Can you affirm that in fact those people you can count on one hand really do exist?
 
 [01:09:42] Dean Radin:  
-I think they do, and I'm much more convinced of that now than I was even five years ago, and the reason is that, and this goes by the way across the board for any kind of psychic claim, that if somebody makes a strong claim like bending metal or moving an object,
+I think they do, and I'm much more convinced of that now than I was even 5 years ago, and the reason is that, and this goes by the way across the board for any kind of psychic claim, that if somebody makes a strong claim like bending metal or moving an object,
 
 [01:10:01] Art Bell:  
 Yes,
@@ -1341,7 +1341,7 @@ One of the things, since we have thousands of trials per day by hundreds of peop
 Interesting question. Yes.
 
 [01:32:08] Dean Radin:  
-And so we end up with a graph, and now it's been going for about thirteen hundred days, starting in August of 2000. Know, going through 9/11 and up to today, and so I was looking at this data for a completely different reason. And two weeks ago, I happened to analyze it in a way that I hadn't looked at it before, and I saw a whopping anomaly. And I didn't know at the time when I looked at it when is that you know when and date what the date is it.
+And so we end up with a graph, and now it's been going for about 1,300 days, starting in August of 2000. Know, going through 9/11 and up to today, and so I was looking at this data for a completely different reason. And two weeks ago, I happened to analyze it in a way that I hadn't looked at it before, and I saw a whopping anomaly. And I didn't know at the time when I looked at it when is that you know when and date what the date is it.
 
 [01:32:39] Art Bell:  
 Gotcha.
@@ -1365,7 +1365,7 @@ It dropped dramatically, 16 days. I mean, you know, normally with the kind of cu
 No, no, no, no. What I'm asking here is the entire period of observation. How long has this been going on now? Have you ever seen anything like it before? I'm trying to get a sense of...
 
 [01:33:37] Dean Radin:  
-Ah, so it's gone thirteen hundred days since August 2000. No, there is there is no other time of such a dramatic drop, and in fact, there's a way to statistically test how often would you see something like this by chance, and we've applied that test to this, and the odds are five thousand to one of seeing this sort of drop in this three and a half year data.
+Ah, so it's gone 1,300 days since August 2000. No, there is there is no other time of such a dramatic drop, and in fact, there's a way to statistically test how often would you see something like this by chance, and we've applied that test to this, and the odds are five thousand to one of seeing this sort of drop in this three and a half year data.
 
 [01:34:01] Art Bell:  
 All right. All right.

@@ -584,7 +584,7 @@ Yeah, and they've also been very heavily into the Canadian bond market, European
 Well, if they wanted suddenly recall or repatriate, and they they you can't certainly rule that out, they would need the cash. so they might sell bonds, sell stocks, do whatever they had to do, to get themselves back in business. You couldn't blame them for that, and they've got a hell of a lot of money here, so that could torch off a global recession or worse.
 
 [00:54:16] Peter Hadfield:  
-Yes, certainly. When I looked at this in the early 80s, and based on a study that had been done by a banker called the Tokyo Bank, they had prepared figures which showed basically a world recession resulting from this. Now I can't remember offhand the period of time, but we were looking at six years before the world could recover from that kind of a catastrophe.
+Yes, certainly. When I looked at this in the early 80s, and based on a study that had been done by a banker called the Tokyo Bank, they had prepared figures which showed basically a world recession resulting from this. Now I can't remember offhand the period of time, but we were looking at 6 years before the world could recover from that kind of a catastrophe.
 
 [00:54:38] Art Bell:  
 People don't seem to recognize the fact that we are profoundly tied to Japan economically and in fact to the rest of the world certainly to Europe as well, and a disaster of that proportion anywhere could could affect the entire world and people just somehow you know they sit comfy at home and they don't think about that.

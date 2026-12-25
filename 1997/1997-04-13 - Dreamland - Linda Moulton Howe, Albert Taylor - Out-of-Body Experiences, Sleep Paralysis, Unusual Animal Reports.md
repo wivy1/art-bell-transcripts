@@ -769,7 +769,7 @@ Uh-huh.
 Is there any horrid little possibility that when you get back or try to get back, that somebody else would be in your body?
 
 [01:19:20] Albert Taylor:  
-Well, I hear that fear all the time, and some people say yes, that will happen. But I can only tell you this: I have done it countless times all my life. First of all, I've only done it controlled up until six years ago because I didn't know what it was. But before I knew what it was, I was doing it. But not one time have I had an experience where my body wasn't available. Okay,
+Well, I hear that fear all the time, and some people say yes, that will happen. But I can only tell you this: I have done it countless times all my life. First of all, I've only done it controlled up until 6 years ago because I didn't know what it was. But before I knew what it was, I was doing it. But not one time have I had an experience where my body wasn't available. Okay,
 
 [01:19:41] Art Bell:  
 But right, so far so good. But I mean, there are cases of what we call possession. I've heard of that. Oh yes, I interviewed a Catholic priest. He assures me.

@@ -191,7 +191,7 @@ I do. Uh huh. He's the one that had complete control of the timing, the camera, 
 Well, let me pin you in the corner. You don't have to answer this. Do you think, under the circumstances, that what we got was an accidental, poor resolution and rendition of the face on Mars, or do you think that it was an intentional?
 
 [00:17:41] Jim Berkland:  
-I think was absolutely deliberate. Now, at a meeting of NASA people in the fall two years ago, as they were about to launch these Mars satellites, I went to a meeting of taxpayers. There were several hundred there to hear about all this exciting data about to be revealed to us.
+I think was absolutely deliberate. Now, at a meeting of NASA people in the fall 2 years ago, as they were about to launch these Mars satellites, I went to a meeting of taxpayers. There were several hundred there to hear about all this exciting data about to be revealed to us.
 
 [00:18:01] Art Bell:  
 Yes, sir.
@@ -1202,7 +1202,7 @@ I was yes. I was out of work for two and a half months. Cost me thousands of dol
 Right.
 
 [01:28:27] Jim Berkland:  
-So I was doing what I could with what I had. And I've been predicting quakes since 1974. The very first one I made in January 8th of 1974 happened two days later, and I predicted what's called the Thanksgiving Day quake in 1974, the first five magnitude quake in the Bay Area in about five years. I predicted it at a meeting of the USGS the night before it happened, and the next day I took my daughter to the Thanksgiving Day. It just happened while we're in the movies, and we didn't recognize the jolt because we thought it was part of the special effect, the first run of the movie Earthquake.
+So I was doing what I could with what I had. And I've been predicting quakes since 1974. The very first one I made in January 8th of 1974 happened two days later, and I predicted what's called the Thanksgiving Day quake in 1974, the first five magnitude quake in the Bay Area in about 5 years. I predicted it at a meeting of the USGS the night before it happened, and the next day I took my daughter to the Thanksgiving Day. It just happened while we're in the movies, and we didn't recognize the jolt because we thought it was part of the special effect, the first run of the movie Earthquake.
 
 [01:29:04] Art Bell:  
 Ah, oh my! What was your USGS when you were suspended?

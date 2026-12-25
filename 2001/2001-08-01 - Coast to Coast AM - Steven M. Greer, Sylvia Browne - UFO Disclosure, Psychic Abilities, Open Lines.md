@@ -293,7 +293,7 @@ Yes, I am.
 Present trends, environmental and otherwise, with minus the technology that you know they have or you know we have that we could be using, it seems like environmentally we're doomed.
 
 [00:38:16] Steven M. Greer:  
-Well, you know what's interesting about that is that that's not an incorrect analysis unless something significant happens fairly soon. Our analysis is that these new energy and propulsion systems need to be in a manufacturing base by the first quarter of 2004. Now that's less than three years away.
+Well, you know what's interesting about that is that that's not an incorrect analysis unless something significant happens fairly soon. Our analysis is that these new energy and propulsion systems need to be in a manufacturing base by the first quarter of 2004. Now that's less than 3 years away.
 
 [00:38:38] Art Bell:  
 Sure is.

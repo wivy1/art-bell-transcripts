@@ -600,13 +600,13 @@ Now, Coast to Coast and its host back in 1997 had this case before. I don't know
 Absolutely, they began to flow in here.
 
 [00:48:52] Peter Davenport:  
-Sure, hundreds of thousands of people in the Phoenix area saw those objects. Our listeners, I suspect, we have perhaps a different group of listeners than we had seven years ago. Probably more listeners.
+Sure, hundreds of thousands of people in the Phoenix area saw those objects. Our listeners, I suspect, we have perhaps a different group of listeners than we had 7 years ago. Probably more listeners.
 
 [00:49:07] Art Bell:  
 Probably more, but millions both times. I mean, a lot of listeners.
 
 [00:49:12] Peter Davenport:  
-But some people who may not have been tuned in seven years ago on the 13th of March that Thursday night. And I thought it would be very interesting to bring on to the program not just an eyewitness, but a woman who, in my opinion, one had one of the most blatant views, one of the most dramatic views of one of we don't know how many objects went over Phoenix, but several that night. She had a dramatic view of an object that came across Camelback Mountain in the north and hovered over her and her four children for approximately five minutes.
+But some people who may not have been tuned in 7 years ago on the 13th of March that Thursday night. And I thought it would be very interesting to bring on to the program not just an eyewitness, but a woman who, in my opinion, one had one of the most blatant views, one of the most dramatic views of one of we don't know how many objects went over Phoenix, but several that night. She had a dramatic view of an object that came across Camelback Mountain in the north and hovered over her and her four children for approximately five minutes.
 
 [00:49:56] Art Bell:  
 Now, might be worth mentioning the military, I believe it was, sort of debunked or tried to debunk this by talking about flares, right?
@@ -1483,7 +1483,7 @@ Well, I think I'm going to pull all the straw stops. I'm going to be honest with
 Sure.
 
 [02:14:29] Peter Davenport:  
-The 70-foot disc that went over the Bangor submarine-based nuclear weapons storage center five years ago. You and I did a program on that one night. Things like that. I think what I'm going to do is focus on those cases in which the press has intentionally, apparently, not covered really dramatic UFO events to allow these people in the Seattle Times to see how often really good news gets lost in the process.
+The 70-foot disc that went over the Bangor submarine-based nuclear weapons storage center 5 years ago. You and I did a program on that one night. Things like that. I think what I'm going to do is focus on those cases in which the press has intentionally, apparently, not covered really dramatic UFO events to allow these people in the Seattle Times to see how often really good news gets lost in the process.
 
 [02:15:01] Art Bell:  
 Yes, and do you think the Seattle Times will report on the press not reporting?

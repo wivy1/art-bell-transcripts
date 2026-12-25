@@ -42,7 +42,7 @@ Might give about 90%.
 Oh my!
 
 [00:04:56] Don McAlvany:  
-Yeah, yeah, I think it's very high. Remember, he outpolled Yeltsin in the last election. He is a radical. He is a nationalist. They say he's a fascist. They compare him with Hitler. Right. But the important thing is, he's a 100% creation of the KGB. Create- the, the KGB created him; they made him, and and so he has great power behind him. So whether it's him or another hardliner, as the chaos spreads across Russia, and it will, the hardliners are simply biding their time. They've got the KGB, they've got the Red Army, they've still got most of their arm- Well, they've got more than most of their armaments. They've got more armaments now than they did five years ago, intact. And so they're biding their time. 
+Yeah, yeah, I think it's very high. Remember, he outpolled Yeltsin in the last election. He is a radical. He is a nationalist. They say he's a fascist. They compare him with Hitler. Right. But the important thing is, he's a 100% creation of the KGB. Create- the, the KGB created him; they made him, and and so he has great power behind him. So whether it's him or another hardliner, as the chaos spreads across Russia, and it will, the hardliners are simply biding their time. They've got the KGB, they've got the Red Army, they've still got most of their arm- Well, they've got more than most of their armaments. They've got more armaments now than they did 5 years ago, intact. And so they're biding their time. 
 
 Meanwhile, they're sucking massive amounts of aid out of the West: financial aid, high-tech aid, food aid, et cetera. And the West, under interesting leaders such as Bill Clinton and others, is massively and rapidly disarming. They're letting Russia into the henhouse in Europe. Russia is to be admitted to NATO, which is just absolutely incredible. It's like letting the mafia come into the FBI. And Russia is being admitted to the European Union, and meanwhile, Russia is neutralizing its western flank. What NATO will be neutralized, the American military presence is being dismantled and pulled out of Europe. It's been going on since '88, when the INF Treaty was signed. Our troops are being diminished, and by the end of next year, probably down to a hundred thousand, as from probably three hundred fifty thousand about four or five years ago.
 
@@ -674,7 +674,7 @@ And George Bush didn't do a lot better, with the exception of the who's the blac
 So you're not anxious for a test?
 
 [01:19:28] Don McAlvany:  
-No, I don't I don't think a test is going to go good. I think I think whereas we've had a few rulings for us for our side on a number of issues in the Supreme Court over the last five or ten years, I think that is going to diminish.
+No, I don't I don't think a test is going to go good. I think I think whereas we've had a few rulings for us for our side on a number of issues in the Supreme Court over the last 5 or 10 years, I think that is going to diminish.
 
 The political left control the levers of power in this country, but they only have about 5, 6, 7, 10% of the of the population at most. Now on the other side, we've got 5 or 10% of the population, and I hope it's closer to 10, but it might be 5. Who knows? Who who who are constitutionalists? Who are traditionalists? Who are patriotics? Many of them are of the so-called hated Christian right that that the Quintanistas are attacking now. I'm a Christian. I'm a Christian conservative traditionalist, and I'm not ashamed of it. But they're attacking people like us.
 

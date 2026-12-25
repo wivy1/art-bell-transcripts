@@ -1563,7 +1563,7 @@ And I have another question, but can you answer that one first?
 Well, yeah, Poker Flat is a federally funded rocket range. It's been funded to probably in excess of a hundred million over the years, maybe quite a bit more than that now. But it's used. It also has a small phased array that's used as HIPAS. It's used in conjunction with HAARP for some of its applications, and you know, quite a bit of atmospheric climate research takes place at the University of Alaska Fairbanks and through the Geophysical Institute, as well as now a fair amount of military research.
 
 [02:43:45] Caller 9 (Chuck):  
-Okay, and also my next question is: is two years ago we had one of the strongest earthquakes in forty some years, and it was located at the fault line. The epicenter was not far from the HAARP array in the Copper River Valley. Is that just a coincidence? And if and why would they locate HAARP in an area that was so prone to earthquakes? I know there hadn't been either a long for a long time before.
+Okay, and also my next question is: is 2 years ago we had one of the strongest earthquakes in forty some years, and it was located at the fault line. The epicenter was not far from the HAARP array in the Copper River Valley. Is that just a coincidence? And if and why would they locate HAARP in an area that was so prone to earthquakes? I know there hadn't been either a long for a long time before.
 
 [02:44:09] Art Bell:  
 Well, there's a reason why they put HAARP where it is, right, Doctor?

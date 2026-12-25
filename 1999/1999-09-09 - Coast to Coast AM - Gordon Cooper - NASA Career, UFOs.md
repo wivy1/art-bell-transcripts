@@ -777,7 +777,7 @@ Mr. Cooper.
 Yeah.
 
 [00:52:53] Caller 2:  
-My grandfather was in World War II, and he was a prisoner of war. And he died six years ago. His name was Hammack. His last name was Hammack. And he expressed to me that if I ever could speak to you, that I should tell you that you are a true patriot.
+My grandfather was in World War II, and he was a prisoner of war. And he died 6 years ago. His name was Hammack. His last name was Hammack. And he expressed to me that if I ever could speak to you, that I should tell you that you are a true patriot.
 
 [00:53:28] Gordon Cooper:  
 Oh, thank you. Thank him for me.

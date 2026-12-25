@@ -557,7 +557,7 @@ That NIH or other organizations who fund their research might stop funding them 
 Of course.
 
 [01:08:49] Gary E. Schwartz:  
-So I looked at her and I said, "Okay, Linda," I said, "I will help you, but only under one circumstance, and that is we don't tell anyone." And so actually, the first two years of the research that we did it very quietly in her laboratory in Boca Raton, Florida. And then in 1995, she moved to Tucson, and that's when our research began to blossom and to become what it's become now.
+So I looked at her and I said, "Okay, Linda," I said, "I will help you, but only under one circumstance, and that is we don't tell anyone." And so actually, the first 2 years of the research that we did it very quietly in her laboratory in Boca Raton, Florida. And then in 1995, she moved to Tucson, and that's when our research began to blossom and to become what it's become now.
 
 [01:09:13] Art Bell:  
 Well, even at the beginning, Doctor, what was the nature of the research? In other words, how do you even begin to go about taking this from the theory stage, even with the replicable feedback we just talked about?

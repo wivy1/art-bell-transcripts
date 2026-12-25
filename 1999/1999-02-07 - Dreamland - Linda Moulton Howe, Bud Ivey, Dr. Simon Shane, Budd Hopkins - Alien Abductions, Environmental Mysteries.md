@@ -502,7 +502,7 @@ She's a media person, and I will just give the if anybody's interested in gettin
 All right. Well, it sounds like a good group. I'm familiar with everybody. One other issue I want to ask you about, and that's ufology itself. Right now, it's sort of tearing itself to pieces. I see fights going on now, vitriolic fights over the internet and elsewhere, as I've never seen before. It's like there are paid disinformation agents or troublemakers out there right now. I've never, in all the years I've been covering this, I've never seen it as intense as it is right now. That must mean something.
 
 [01:00:16] Budd Hopkins:  
-Well, I also, you know, I think we have to thank the internet for making all of this possible. Because you know, five years ago, before people were easily logging on, if you were angry at somebody, you more or less sat home and stewed in your own juice or wrote a letter or something.
+Well, I also, you know, I think we have to thank the internet for making all of this possible. Because you know, 5 years ago, before people were easily logging on, if you were angry at somebody, you more or less sat home and stewed in your own juice or wrote a letter or something.
 
 [01:00:36] Art Bell:  
 Sure,

@@ -385,7 +385,7 @@ Bath. I hope Bath was not a toll call to our London line.
 Probably is, but it's okay. We'll live with that, Art.
 
 [00:42:47] Art Bell:  
-All right, I'm glad to have a London line. I'm glad to have you on it. And listen, I am so sorry, Graham. Really, truly sorry about your being. You were going to be on the next night two years ago.
+All right, I'm glad to have a London line. I'm glad to have you on it. And listen, I am so sorry, Graham. Really, truly sorry about your being. You were going to be on the next night 2 years ago.
 
 [00:43:00] Graham Hancock:  
 Yeah, you stood me up, Art.

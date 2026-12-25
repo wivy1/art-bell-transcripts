@@ -1172,7 +1172,7 @@ Not many years ago, and not many years from now, maybe five, maybe less, 10 year
 Yeah, well, if you could get something to go clean it up, that's it.
 
 [01:14:07] Harold Ort:  
-Well, then we've got to get the mother-in-law or somebody to come in. But I love her. But the bottom line is, yeah, we're moving very, very fast toward a very wireless society. That I can't imagine it. The next five or ten years is going to be amazing.
+Well, then we've got to get the mother-in-law or somebody to come in. But I love her. But the bottom line is, yeah, we're moving very, very fast toward a very wireless society. That I can't imagine it. The next 5 or 10 years is going to be amazing.
 
 [01:14:25] Art Bell:  
 All right, really. You put down on a list of things that we could talk about, and I'm- this is a real hot-button issue for me. Crunch. "Solar energy is free. How to use it today?"

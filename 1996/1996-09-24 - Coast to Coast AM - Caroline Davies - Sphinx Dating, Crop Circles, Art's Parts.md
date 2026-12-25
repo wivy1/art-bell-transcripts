@@ -1664,7 +1664,7 @@ How much older?
 I could say anything from maybe 10,000 years older to beyond.
 
 [01:29:14] Caroline Davies:  
-My particular feeling about this subject is that over the past maybe five to ten years, there have been areas in different parts of the world where anthropologists, geologists, and other disciplines besides archaeologists have and Egyptologists have been going and discovering that we have actually miscalculated a lot of our history and put dates on things that weren't really accurate. And I have a feeling, maybe you know, any time from the next year to three or four, that there will be so much that's come forward in the public eye of realization that we have been miscalculating our history and who we are.
+My particular feeling about this subject is that over the past maybe 5 to 10 years, there have been areas in different parts of the world where anthropologists, geologists, and other disciplines besides archaeologists have and Egyptologists have been going and discovering that we have actually miscalculated a lot of our history and put dates on things that weren't really accurate. And I have a feeling, maybe you know, any time from the next year to three or four, that there will be so much that's come forward in the public eye of realization that we have been miscalculating our history and who we are.
 
 [01:29:58] Art Bell:  
 How could we miss it by that much?
@@ -3053,7 +3053,7 @@ I'm calling from Santa Ana.
 Santa Ana, California, Southern California. Okay.
 
 [02:54:18] Caller 46 (Jim):  
-And anyway, I wanted to talk about these round robotic space balls that have been hovering above my house for the last nine years, since 1988 till now. Space balls.
+And anyway, I wanted to talk about these round robotic space balls that have been hovering above my house for the last 9 years, since 1988 till now. Space balls.
 
 [02:54:29] Art Bell:  
 Space balls. Yes, I know.

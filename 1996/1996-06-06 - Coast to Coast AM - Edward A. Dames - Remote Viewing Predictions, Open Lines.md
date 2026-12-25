@@ -2057,7 +2057,7 @@ Okay. On this the goat sucker.
 Yes.
 
 [01:58:45] Caller 26 (Dave):  
-Okay. Have you heard anything from Australia on that? You know, they had this problem down there about five to ten years ago, and the government down there put a clamp of censorship on it.
+Okay. Have you heard anything from Australia on that? You know, they had this problem down there about 5 to 10 years ago, and the government down there put a clamp of censorship on it.
 
 [01:58:56] Art Bell:  
 How did they resolve it?

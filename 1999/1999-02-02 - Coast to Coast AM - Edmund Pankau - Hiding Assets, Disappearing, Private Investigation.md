@@ -1542,7 +1542,7 @@ All right, thank you. And that brings up a really touchy question that I'm going
 All right.
 
 [01:27:00] Art Bell:  
-If you had somebody come to you and say, "Look, Ed, as I'm sure some do, money is no object. I want to find this person. They disappeared three years ago as a witness for the federal government. They went through the protection program, and I want to find this person. Could you do that?
+If you had somebody come to you and say, "Look, Ed, as I'm sure some do, money is no object. I want to find this person. They disappeared 3 years ago as a witness for the federal government. They went through the protection program, and I want to find this person. Could you do that?
 
 [01:27:23] Edmund Pankau:  
 I probably could, but I don't. Most of my work is still working for the side with the white hats. The book I've written does more for those of us that want to disappear than anything else. But my real business isn't helping people disappear. My business is finding those that have really, you know,
@@ -2483,7 +2483,7 @@ I can see how you can use trace methods in this country, but how do you do it in
 Well, no, it's more difficult. And first off, you've got to figure out where they went. You can't just pull out the crystal ball and say, "Let me see, where did they go?" But before they went, they probably told some neighbor somewhere, "When I bug out, I'm going to go to where the sun always shines and the margaritas run all day long. Well,
 
 [02:11:17] Caller 18 (Dan):  
-I actually I do know where the last I knew this was seven years ago when he left, but he said he was going to Mexico City because he had a job down there,
+I actually I do know where the last I knew this was 7 years ago when he left, but he said he was going to Mexico City because he had a job down there,
 
 [02:11:26] Edmund Pankau:  
 Right?

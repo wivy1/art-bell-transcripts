@@ -5,7 +5,7 @@
 **Topics:** Rendlesham Forest Recording, Comets, Planetary Catastrophes  
 
 [00:00:01] Art Bell:  
-If you talk about our climate, if you discuss our climate, then that makes you political. And I guess, in the eyes of some anti-Bush, I'm not. I'm not even anti-war. Actually, I'm a libertarian, and I've been a libertarian for a long, long time now. So what I say isn't politically motivated. It never has been. Six years ago, six years ago, Whitley and I published *The Coming Global Superstorm*, and I should add that years before that, I was talking about this. Then we published the book, and that was six years ago now. so just to put it all in perspective for you. Now, how many of you got to see 60 Minutes tonight?
+If you talk about our climate, if you discuss our climate, then that makes you political. And I guess, in the eyes of some anti-Bush, I'm not. I'm not even anti-war. Actually, I'm a libertarian, and I've been a libertarian for a long, long time now. So what I say isn't politically motivated. It never has been. Six years ago, six years ago, Whitley and I published *The Coming Global Superstorm*, and I should add that years before that, I was talking about this. Then we published the book, and that was 6 years ago now. so just to put it all in perspective for you. Now, how many of you got to see 60 Minutes tonight?
 
 [00:00:57] Art Bell:  
 I asked you to watch it, so I would presume a good, probably I don't know, a healthy bunch of you got to see 60 Minutes, right? And James Hansen, the scientist who can't talk, talked sort of. It was called rewriting the science.

@@ -137,7 +137,7 @@ I mean, when I first read this, I thought this account is totally incredible. I 
 
 These poor creatures. If we believe this account, these poor creatures have travelled halfway across the galaxy, and they met with this total lack of hospitality and nothing short of utter brutality. I think that in this account it appears that two of them were actually killed by the military. The three freaks were dragged away and tied up with a rope and tape. Obviously, two of them died during this recovery operation. One of them, apparently, one of them was dead already from the crash, according to the account. And one of them lived on because a third autopsy was done.
 
-Two autopsies were done in a military hospital in Fort Worth or Dallas in July. The first three days of July of 1947, and a further autopsy was done in May 1949, which seems to indicate that at least one of these creatures lived on for nearly two years, he says. The the craft and the debris were eventually put onto a flatbed truck and moved, moved away and taken to Wright-Patterson or Wright Field, as it was then known.
+Two autopsies were done in a military hospital in Fort Worth or Dallas in July. The first three days of July of 1947, and a further autopsy was done in May 1949, which seems to indicate that at least one of these creatures lived on for nearly 2 years, he says. The the craft and the debris were eventually put onto a flatbed truck and moved, moved away and taken to Wright-Patterson or Wright Field, as it was then known.
 
 [00:16:00] Art Bell:  
 All right, listen. I want to.

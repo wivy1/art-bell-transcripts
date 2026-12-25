@@ -1175,7 +1175,7 @@ And she gasped for air. They whatever it was, let her up. And of course she was 
 But whatever it was trying to kill her.
 
 [01:55:24] Caller 14:  
-Right. Either that, or give her a stern warning or something. I don't know what it was. And she has had episodes like that since then, and that was five years ago. She claims to have been raped by something, and just all kinds of stuff.
+Right. Either that, or give her a stern warning or something. I don't know what it was. And she has had episodes like that since then, and that was 5 years ago. She claims to have been raped by something, and just all kinds of stuff.
 
 [01:55:44] Art Bell:  
 Well, as you listen to some of the other women who have called, sir, I think you'll find that's very common. Not very common if you don't bring it up, if you don't ask. But once you know somebody realizes that others are experiencing the same thing, then they're very likely to want to tell their story. So you're going to-you've already heard quite a bit like that. Actually, it's already been a very revealing evening. East of the Rockies, you're on the air. Hi.

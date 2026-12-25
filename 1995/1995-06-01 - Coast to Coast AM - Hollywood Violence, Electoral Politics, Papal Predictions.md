@@ -408,7 +408,7 @@ Also, one more thing, Art. It was a little over a year ago, probably almost two 
 Oh, it's true. I know. No, all of that is true. I think the question is more whether this is something that Bob Dole really feels as an issue, something important to him, or just something he thinks he needs to say.
 
 [00:45:43] Caller 8 (Jerry):  
-Oh, he is. He's just a classical, classic, tactical politician. I, I don't have much- I'm not too impressed by him. But I'm just I'm just marveling at the delicious irony of listening to the liberals talking today about how he has no right to say this, and they how can they defend what's going on in Hollywood, and yet Janet Reno they never gnashed their teeth two years ago when she was speaking up asking for laws.
+Oh, he is. He's just a classical, classic, tactical politician. I, I don't have much- I'm not too impressed by him. But I'm just I'm just marveling at the delicious irony of listening to the liberals talking today about how he has no right to say this, and they how can they defend what's going on in Hollywood, and yet Janet Reno they never gnashed their teeth 2 years ago when she was speaking up asking for laws.
 
 [00:46:08] Art Bell:  
 Well, I'll tell you. All right, thank you. I I'll tell you what CBS said. They observed this may be difficult for President Clinton because a lot of money and a lot of support, of course, come from Hollywood to the president. And if the right makes Hollywood a big issue, it may be that Mr. Clinton will have to sort of sidle away from his close Hollywood connections. CBS seemed to be nearly bemoaning that that possibility.

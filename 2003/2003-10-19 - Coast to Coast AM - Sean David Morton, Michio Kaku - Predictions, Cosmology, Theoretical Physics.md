@@ -1700,7 +1700,7 @@ Right?
 Haven't there? I had an aging expert on, and I, you know, it'll take your breath away. What are they discovering?
 
 [02:22:04] Michio Kaku:  
-Yeah, first of all, the human body shop is just five to ten years away, in which case organs as they get old will be able to grow them in the laboratory with stem cells, unless of course government policy pulls the rug underneath financing for this research. And beyond that horizon, within perhaps 10 to 20 years, this is all in my book, Visions.
+Yeah, first of all, the human body shop is just 5 to 10 years away, in which case organs as they get old will be able to grow them in the laboratory with stem cells, unless of course government policy pulls the rug underneath financing for this research. And beyond that horizon, within perhaps 10 to 20 years, this is all in my book, Visions.
 
 [02:22:29] Art Bell:  
 You think they'll call them body shops?

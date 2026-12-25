@@ -1916,7 +1916,7 @@ In fact, it's ironic that I you know I've been on your show now for three years.
 Yes,
 
 [02:30:28] Edward A. Dames:  
-Since October three years ago, and I talked about UFOs and what the government knew, what it didn't know, and and and there had always been the hope that someone would come out from the sanctum sanctorum and talk about these things. but then when you do, then it's a firestorm of of condemnation and accusations.
+Since October 3 years ago, and I talked about UFOs and what the government knew, what it didn't know, and and and there had always been the hope that someone would come out from the sanctum sanctorum and talk about these things. but then when you do, then it's a firestorm of of condemnation and accusations.
 
 [02:30:51] Art Bell:  
 That's correct.

@@ -310,10 +310,10 @@ Okay.
 From Hong Kong, easily. But how much time are you going to actually spend in Laos? Do you know?
 
 [00:38:51] Linda Moulton Howe:  
-Ten. That's almost ten days.
+Ten. That's almost 10 days.
 
 [00:38:53] Art Bell:  
-Ten days. And during that ten days, you can't get hold of me, can you?
+10 days. And during that 10 days, you can't get hold of me, can you?
 
 [00:38:56] Linda Moulton Howe:  
 No, we will be completely out of touch.

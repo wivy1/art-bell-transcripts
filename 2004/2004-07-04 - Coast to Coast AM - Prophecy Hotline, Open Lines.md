@@ -1477,7 +1477,7 @@ Okay, well, okay, so there's seven years left, right? So I thought, well, how ma
 Now, you could never get that on a license plate.
 
 [01:37:14] Caller 20:  
-Huh? Oh, absolutely not. No, I mean, it's just amazing how God works. He like gives you all this information in like a millisecond, and then you know you've got to sit there and try to figure it out, you know. So there was like 6,000 years. Okay, so you take 24 hours in a day, times 60 minutes in an hour, times 365 days in a year, times 6,000, and you get this huge number. Then you take and find out how many minutes are in seven years, okay? Because the days is a thousand years of the Lord.
+Huh? Oh, absolutely not. No, I mean, it's just amazing how God works. He like gives you all this information in like a millisecond, and then you know you've got to sit there and try to figure it out, you know. So there was like 6,000 years. Okay, so you take 24 hours in a day, times 60 minutes in an hour, times 365 days in a year, times 6,000, and you get this huge number. Then you take and find out how many minutes are in 7 years, okay? Because the days is a thousand years of the Lord.
 
 [01:37:45] Art Bell:  
 Where are we headed with all of this? The twelve.

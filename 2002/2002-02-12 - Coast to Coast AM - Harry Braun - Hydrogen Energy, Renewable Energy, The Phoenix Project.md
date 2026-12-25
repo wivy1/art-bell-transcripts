@@ -558,7 +558,7 @@ Yes,
 And that is all going to change probably within the next even five to ten year period. There's been so much progress in the whole area of the Human Genome Project.
 
 [00:45:19] Art Bell:  
-What do you think is going now? Five to ten years is a pretty interesting span of time. Most of us are going to make that. So, what might happen in that period?
+What do you think is going now? 5 to 10 years is a pretty interesting span of time. Most of us are going to make that. So, what might happen in that period?
 
 [00:45:27] Harry Braun:  
 Well, I think we'll usher in the designer gene era, which simply means we will be able to select with atomic precision the genetic structure that makes us up, in the same way that you change a document in a computer and then resave the document with the improved corrections that you've made. You can do the same thing with your genes.

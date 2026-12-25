@@ -61,7 +61,7 @@ So he was trying to get you and everything and I was listening and I thought you
 Well,
 
 [00:05:09] Caller 1 (Paulette):  
-But I had originally tried to call to talk about the fact that they should have teach black history in the schools year round. I mean, when we have, we're supposed to be happy in February Black History Month. So African American people contributed one month out of twelve months. I mean, it's. I'm not happy in February. I hate when February comes. It's like saying the year of the woman. You know, is that like a woman? We were women for one year. Give us credit and praise, and then forget us after that.
+But I had originally tried to call to talk about the fact that they should have teach black history in the schools year round. I mean, when we have, we're supposed to be happy in February Black History Month. So African American people contributed one month out of 12 months. I mean, it's. I'm not happy in February. I hate when February comes. It's like saying the year of the woman. You know, is that like a woman? We were women for one year. Give us credit and praise, and then forget us after that.
 
 [00:05:50] Ramona Bell:  
 All right. Well, I appreciate that call too. Well, if you want it taught all year round, then I suggest that you talk to your congressperson. Wildcard line, you're on the air.

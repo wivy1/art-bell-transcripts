@@ -497,7 +497,7 @@ Santa Rosa, KSRO. Great.
 [00:45:20] Caller 8:  
 And I will tell you a truth that I know as sure as I know my name: that ghosts and poltergeists and past life visions are all one and the same. That they're all agents of Satan.
 
-In 1989, on Thanksgiving Day, my mother-in-law died, and I hadn't spoken to her for three years because I'd had the consummate nerve of questioning her about Grandpa drinking and driving with my son in the car, and she never spoke to me again.
+In 1989, on Thanksgiving Day, my mother-in-law died, and I hadn't spoken to her for 3 years because I'd had the consummate nerve of questioning her about Grandpa drinking and driving with my son in the car, and she never spoke to me again.
 
 [00:45:48] Art Bell:  
 Ah.
@@ -2011,7 +2011,7 @@ Rocking chair. And she's blind, and she had her guide dog with her. And she reac
 How weird.
 
 [02:16:59] Caller 30 (Ray):  
-It was extremely weird. She told me this six years ago, and I still remember it.
+It was extremely weird. She told me this 6 years ago, and I still remember it.
 
 [02:17:05] Art Bell:  
 Well, these are things that stick with you, aren't they?

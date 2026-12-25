@@ -761,10 +761,10 @@ All right. Science knows that there have been in the Earth's history many pole r
 Well, poles can reverse more rapidly than people thought. They thought that they could actually reverse took you know anywhere from 1,000 to 5,000 years or so to reverse. But studies at Steens Mountain have shown that the actual field can actually move as much as six degrees a day, which means the field could be down in as little as 15 days once it starts to go.
 
 [01:02:18] Art Bell:  
-Fifteen days.
+15 days.
 
 [01:02:19] Charles Cagle:  
-Fifteen days.
+15 days.
 
 [01:02:20] Art Bell:  
 And what would we feel and know as it began to shift 6 degrees per day?

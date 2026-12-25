@@ -144,7 +144,7 @@ I think you have to separate the story into two parts. One is is Bob Lazar telli
 Right.
 
 [00:15:28] Stanton Friedman:  
-And my focus has been on Lazar right from the word go, mainly because he was- people were referring to him as a nuclear physicist, and since I am one, I constantly get asked, you know, what do you think about Lazar? Now I don't like to express an opinion until I have done some research, and as I had told George back four years ago in 1989, when I first found out about Lazar and had agreed to meet with him, although he didn't show up when I came to Las Vegas for a Mutual UFO Network symposium in the summer of '89, as I told him then, I've had enough cases where people have misrepresented their credentials that if they're going to make extraordinary claims, we better check on the people. And that's what I did once I heard about Lazar and saw him on television. He certainly comes across very well.
+And my focus has been on Lazar right from the word go, mainly because he was- people were referring to him as a nuclear physicist, and since I am one, I constantly get asked, you know, what do you think about Lazar? Now I don't like to express an opinion until I have done some research, and as I had told George back 4 years ago in 1989, when I first found out about Lazar and had agreed to meet with him, although he didn't show up when I came to Las Vegas for a Mutual UFO Network symposium in the summer of '89, as I told him then, I've had enough cases where people have misrepresented their credentials that if they're going to make extraordinary claims, we better check on the people. And that's what I did once I heard about Lazar and saw him on television. He certainly comes across very well.
 
 [00:16:21] Art Bell:  
 He does, and he seems. I am not a nuclear physicist, but to the layman, he seems very conversant with physics.
@@ -1286,7 +1286,7 @@ My pleasure.
 So hopefully someday you'll come back and we'll do it again. All right. I'm curious. Would you like the opportunity to be on the air with Bob Lazar?
 
 [01:46:26] Stanton Friedman:  
-Sure. I agreed to meet him four years ago. He wasn't there.
+Sure. I agreed to meet him 4 years ago. He wasn't there.
 
 [01:46:29] Art Bell:  
 Mm-hmm. Well, maybe we can get that on. Stanton Friedman, thank you.

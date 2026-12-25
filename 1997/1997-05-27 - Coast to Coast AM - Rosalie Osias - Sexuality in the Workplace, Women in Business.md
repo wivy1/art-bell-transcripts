@@ -1396,7 +1396,7 @@ I don't care if it's insulting to men. Who cares if I insult men? You know, I th
 Well, yeah, that's kind of a ludicrous comment because anybody who calls himself a feminist cares about those kinds of issues.
 
 [02:01:15] Rosalie Osias:  
-Well, what are we doing? We care about the issues, and you sit and debate it. But what are you doing about it? We had a China conference just two years ago. All the women ran to China. We came back from China. What did we do? We went to China. We sat there moaning and groaning that the accommodations weren't what we wanted. We came back. I didn't see anything different. I see the same shelters going up. I mean, look. You know, let's wake up, okay? Women are the ones that need the help in this country.
+Well, what are we doing? We care about the issues, and you sit and debate it. But what are you doing about it? We had a China conference just 2 years ago. All the women ran to China. We came back from China. What did we do? We went to China. We sat there moaning and groaning that the accommodations weren't what we wanted. We came back. I didn't see anything different. I see the same shelters going up. I mean, look. You know, let's wake up, okay? Women are the ones that need the help in this country.
 
 [02:01:45] Caller 12 (Catherine):  
 Well, I think we're doing a pretty good job.
@@ -1906,7 +1906,7 @@ No, it's not regional.
 You're in Long Island because you have a Long Island attitude. You have a Long Island-
 
 [02:26:56] Rosalie Osias:  
-I have a Long Island attitude. But you know, until two years ago, my main office was on Park and 32nd, if you know Manhattan.
+I have a Long Island attitude. But you know, until 2 years ago, my main office was on Park and 32nd, if you know Manhattan.
 
 [02:27:03] Art Bell:  
 Well, San Francisco is not exactly the suburbs. Come on, folks.

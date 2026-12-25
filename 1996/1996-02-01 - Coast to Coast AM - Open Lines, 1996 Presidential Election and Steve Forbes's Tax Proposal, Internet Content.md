@@ -2279,7 +2279,7 @@ I certainly will. I'm not actually leaving until September, and one of the thing
 Oh, that'd be a gift, all right.
 
 [01:48:13] Caller 23 (Matt):  
-Yeah, I studied in Russia two years ago, and I'm looking. I want to go back and see it and see some old friends.
+Yeah, I studied in Russia 2 years ago, and I'm looking. I want to go back and see it and see some old friends.
 
 [01:48:20] Art Bell:  
 Saint Well, I'm told Saint Petersburg, which is where the cruise ship is going, is beautiful-the most beautiful place you can see in Russia. But then, I'm debating whether I should get on a plane and go to Moscow. I kind of want to see Moscow. I know it's dark and sinister and scary, and the mobs there-the Russian mob-and all that. But I want to see it.

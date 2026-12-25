@@ -1252,7 +1252,7 @@ Yes.
 Yes.
 
 [02:04:19] Brian L. Weiss:  
-And it's so fascinating because the process is not so different from taking people into a past life. Remember you and I talking two years ago about this little book I had done with the CD in it that people can use and have a regression right in their home?
+And it's so fascinating because the process is not so different from taking people into a past life. Remember you and I talking 2 years ago about this little book I had done with the CD in it that people can use and have a regression right in their home?
 
 [02:04:35] Art Bell:  
 Yes.

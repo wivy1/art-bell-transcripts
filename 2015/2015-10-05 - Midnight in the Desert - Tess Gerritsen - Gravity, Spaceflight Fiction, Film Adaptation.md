@@ -1041,7 +1041,7 @@ So, from their point of view, and you know, here we're going through history, an
 No, but I can absolutely believe it is extremely active there.
 
 [01:20:24] Tess Gerritsen:  
-Right. Okay. Well, in fact, there was an eruption 70,000 years ago that caused volcanic winter for six to ten years and caused a global cooling for you know maybe a hundred years. It wiped out a lot of species, a lot of mammals, and in fact, when you look at human
+Right. Okay. Well, in fact, there was an eruption 70,000 years ago that caused volcanic winter for 6 to 10 years and caused a global cooling for you know maybe a hundred years. It wiped out a lot of species, a lot of mammals, and in fact, when you look at human
 
 [01:20:44] Art Bell:  
 Okay, right, I am familiar with that. They've got sampling and cores they've drilled that prove that.

@@ -460,7 +460,7 @@ Only if you've got enough matter in the universe to stop the expansion from the 
 [00:51:44] Art Bell:  
 In fact, though, actually, I've got an article here that I cannot explain. This appeared in National Science and Health, and in the New York Times, just the other day, February February fifteenth.
 
-The discovery two years ago that the expansion of the universe is in fact speeding up.
+The discovery 2 years ago that the expansion of the universe is in fact speeding up.
 
 [00:52:04] Hugh Ross:  
 Yes, it's been speeding up for the last six billion years.

@@ -2591,7 +2591,7 @@ I heard you on on the radio, right?
 Yes.
 
 [02:01:37] Caller 34 (Lydia):  
-Right. My son was there in Ukraine in Kiev. He was for four years in since 1990.
+Right. My son was there in Ukraine in Kiev. He was for 4 years in since 1990.
 
 [02:01:46] Art Bell:  
 So you wanted to ask about a retina problem?

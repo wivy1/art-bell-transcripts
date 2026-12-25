@@ -1413,7 +1413,7 @@ Absolutely not. I used to work for the phone company. I use voice over IP all th
 Well, it's kind of right. But again, how is it going to affect the phone companies?
 
 [02:24:42] Peter Cochrane:  
-Well, it's going to be devastating. The sad thing is that for the last nine or ten years, the phone companies knew and have known about this technology. They've experimented with this technology. They've been in a state of denial, almost like the music industry with MP3 downloads. And now that technology is upon them. Now here's an interesting and important fact: if you take the bandwidth or the number of circuits that we have available on the internet, and you compare it to the number of circuits that we have by the phone companies for making telephone calls,
+Well, it's going to be devastating. The sad thing is that for the last 9 or 10 years, the phone companies knew and have known about this technology. They've experimented with this technology. They've been in a state of denial, almost like the music industry with MP3 downloads. And now that technology is upon them. Now here's an interesting and important fact: if you take the bandwidth or the number of circuits that we have available on the internet, and you compare it to the number of circuits that we have by the phone companies for making telephone calls,
 
 [02:25:19] Art Bell:  
 Right?

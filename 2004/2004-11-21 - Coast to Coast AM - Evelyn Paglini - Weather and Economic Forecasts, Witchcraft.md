@@ -582,7 +582,7 @@ I try to stay within one year, and sometimes it will push me into 18 months or t
 So it does work for you. Then, in other words, if you only want to look at a year, for the most part, you get what you want. You don't get something 20 years away.
 
 [00:53:48] Evelyn Paglini:  
-No, what I try to do is to narrow it down because anyone can give you some future event that's five to ten years in the future, but who's ever coming to me for a consultation or a reading? They're paying for it today, so they want to know what's going to happen in their life in the next year or two.
+No, what I try to do is to narrow it down because anyone can give you some future event that's 5 to 10 years in the future, but who's ever coming to me for a consultation or a reading? They're paying for it today, so they want to know what's going to happen in their life in the next year or two.
 
 [00:54:07] Art Bell:  
 Right.
@@ -654,7 +654,7 @@ Yes, and also, and this is funny because when I was talking to certain women who
 Well, you-
 
 [00:57:26] Evelyn Paglini:  
-Fight Iran, you're going to have major trouble in Saudi Arabia, and I saw a massive buildup in our military. It will be needed in the next two years because of the fighting in the Middle East, and I feel that we are going to be in Iraq and in the Middle East for over 10 years.
+Fight Iran, you're going to have major trouble in Saudi Arabia, and I saw a massive buildup in our military. It will be needed in the next 2 years because of the fighting in the Middle East, and I feel that we are going to be in Iraq and in the Middle East for over 10 years.
 
 [00:57:50] Art Bell:  
 Any real buildup in the military beyond where we are now, and we're already freezing troops in Iraq. By freezing, I mean no, you're not going home. You're going to stay through the elections and maybe longer. You know, there's going to be the draft. I mean, any major buildup would require a draft, wouldn't it?

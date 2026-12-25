@@ -1349,7 +1349,7 @@ Near Timmendorfer
 Where is the craft? Where are what you referred to as the little guys? Where are the bodies? What did they conclude on the basis of the autopsies? I take it you got to read a not only see the film or see photographs, but read a conclusion. What did they conclude?
 
 [01:27:19] Robert O. Dean:  
-Well, the medical examiners didn't have a lot of conclusions at the time. You understand this was a military study and it was a specifically designed study, Art, for three years. When they designed it in 1961 and began this thing, it was called The Assessment and it had a subtitle of an evaluation of a possible military threat to Allied forces in Europe. And they published it, finished it in 1964, and they concluded basically that, one, the planet and the human race has apparently been under some kind of survey or study of some kind.
+Well, the medical examiners didn't have a lot of conclusions at the time. You understand this was a military study and it was a specifically designed study, Art, for 3 years. When they designed it in 1961 and began this thing, it was called The Assessment and it had a subtitle of an evaluation of a possible military threat to Allied forces in Europe. And they published it, finished it in 1964, and they concluded basically that, one, the planet and the human race has apparently been under some kind of survey or study of some kind.
 
 [01:27:57] Art Bell:  
 Yes.

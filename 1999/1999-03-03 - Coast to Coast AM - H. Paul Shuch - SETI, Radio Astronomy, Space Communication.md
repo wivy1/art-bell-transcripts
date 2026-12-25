@@ -1723,7 +1723,7 @@ And I looked at it and I agreed with them that there was something a little fish
 Boy, that's exciting! Boy, that's exciting! So in the next few years, if you grow as you hope you might grow, the chances of actually finding something go up almost logarithmically as you get thousands and thousands of stations on the air.
 
 [02:26:04] H. Paul Shuch:  
-Well, that is certainly our hope. Now, our technical advisor, Sir Arthur C. Clarke, told me when we first went online three years ago that he expected that we would have achievable, achieved, verifiable results by two thousand one. Now, Arthur, I'd like to do it, but I don't think we're going to make it. On the other hand, I'm hoping I'm wrong.
+Well, that is certainly our hope. Now, our technical advisor, Sir Arthur C. Clarke, told me when we first went online 3 years ago that he expected that we would have achievable, achieved, verifiable results by two thousand one. Now, Arthur, I'd like to do it, but I don't think we're going to make it. On the other hand, I'm hoping I'm wrong.
 
 [02:26:22] Art Bell:  
 So it could, but it. What do you think he based that on?

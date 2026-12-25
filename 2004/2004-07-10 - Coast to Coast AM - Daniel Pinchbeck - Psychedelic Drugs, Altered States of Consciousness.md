@@ -1004,7 +1004,7 @@ Definitely. No doubt about it in my mind.
 An evolutionary step, and you still, but you don't know for sure whether it's going to be a very quick event or it's going to be something that just.
 
 [01:42:56] Daniel Pinchbeck:  
-Well, it will be a very quick event because I think by 2012 we'll be in the new state of being. 2012, 2013. So I mean, it's going to have to be pretty quick. That's only eight years away, right?
+Well, it will be a very quick event because I think by 2012 we'll be in the new state of being. 2012, 2013. So I mean, it's going to have to be pretty quick. That's only 8 years away, right?
 
 [01:43:10] Art Bell:  
 And are you suggesting that the occurrence of this evolutionary event, the change of, I don't know, all these mindsets, possible as it seems, is sort of an event that's in a race with otherwise what's going to be the end of everything?

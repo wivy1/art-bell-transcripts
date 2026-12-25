@@ -33,7 +33,7 @@ Yes, I think it's been about a year.
 It's been about a year. That's right. I'm curious. Don't hold back. I'm sure that you have been watching, or at least listening to, or vaguely aware of what we're doing in Europe right now. And I thought I'd probably start out by asking you your comments.
 
 [00:12:14] Terence McKenna:  
-Well, I'm glad I listened in on your reading of your statement, so I know where you're coming from. Well, as you said, it's a complete mess. For the third time in the 20th century, the Balkans appear to be the place where Europe could potentially push itself into some kind of war nobody could foresee the end of. I read analysis of Milosevic and his regime five years ago that predicted this would be the end game, that Kosovo was where push would come to shove, and now here we are. Only a few months left in the 20th century, but time for one more atrocity, apparently.
+Well, I'm glad I listened in on your reading of your statement, so I know where you're coming from. Well, as you said, it's a complete mess. For the third time in the 20th century, the Balkans appear to be the place where Europe could potentially push itself into some kind of war nobody could foresee the end of. I read analysis of Milosevic and his regime 5 years ago that predicted this would be the end game, that Kosovo was where push would come to shove, and now here we are. Only a few months left in the 20th century, but time for one more atrocity, apparently.
 
 [00:13:01] Art Bell:  
 Apparently. And now I understand. By the way, Terence, late news: there are seven Russian warships on the way to the area, to, they say, observe. But I don't know. You get seven Russian warships, and of course the Russians are not at all happy with us. They've been rattling all kinds of sabers about this, and it really-
@@ -546,7 +546,7 @@ Well, I certainly believe it's possible to travel in the forward direction. I th
 Yes, a lot of people may not know, but IBM actually has done some very crude teleportation. They've actually moved- Can you describe what they did?
 
 [01:25:06] Terence McKenna:  
-Yeah, you're absolutely right. They moved photons in some kind of teleportation experiment. They moved them several meters at greater than the speed of light. In fact, at a travel time of zero, as far as anybody can tell, and apparently the quantum mechanical equations which allow this effect don't prohibit larger objects or even living objects. It's just a matter of scaling up the power input. Well, good lord, if we're five or ten years away from being able to teleport objects and possibly human beings, you can't even begin to imagine the sociological and political consequences of something like that.
+Yeah, you're absolutely right. They moved photons in some kind of teleportation experiment. They moved them several meters at greater than the speed of light. In fact, at a travel time of zero, as far as anybody can tell, and apparently the quantum mechanical equations which allow this effect don't prohibit larger objects or even living objects. It's just a matter of scaling up the power input. Well, good lord, if we're 5 or 10 years away from being able to teleport objects and possibly human beings, you can't even begin to imagine the sociological and political consequences of something like that.
 
 [01:25:55] Art Bell:  
 Well, it would completely change everything we know and do. Every concept we have nearly would collapse, and it would indeed be a whole new ball game, wouldn't it?

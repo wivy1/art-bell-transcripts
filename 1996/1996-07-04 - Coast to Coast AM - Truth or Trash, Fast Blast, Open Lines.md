@@ -1436,7 +1436,7 @@ I'll tell you in a minute because I saw this, and telepathically, one guy said t
 And what was the real date?
 
 [01:06:06] Caller 37 (Lance):  
-The real date was I was living in 1965. I was this was six years earlier, and the newspaper I went and bought the newspaper, and some of even the buildings weren't even there yet. So it looked like I was locked out of time or locked in another time or something.
+The real date was I was living in 1965. I was this was 6 years earlier, and the newspaper I went and bought the newspaper, and some of even the buildings weren't even there yet. So it looked like I was locked out of time or locked in another time or something.
 
 [01:06:20] Art Bell:  
 So Lance traveled from 1965 to 1959 and spent four days there,

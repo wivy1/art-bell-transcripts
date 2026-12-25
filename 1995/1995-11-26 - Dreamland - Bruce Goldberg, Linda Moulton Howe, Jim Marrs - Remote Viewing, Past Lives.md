@@ -41,7 +41,7 @@ This was one of the things they were very concerned about, and there may be othe
 All right, that was important, Linda.
 
 [00:04:01] Linda Moulton Howe:  
-Yes, one other thing to show how what a hard science in a way this is. Ingo Swann, one of the pioneers and stars of the government's program, remote viewed the planet Jupiter approximately six years before we had the Voyager pass by. Out of that actual scientific experimentation, they did learn something that Ingo Swann had in his notebooks, in which I've seen with my own eyes, that there was a small ring of debris around the planet Jupiter, and that there were various things. He commented about the electromagnetic fields of Jupiter and other things in the clouds that they did discover six years later. And it is those, it is that kind of combination of being able to verify after remote viewing, which continues to put it into the area of a harder science rather than something that is speculative.
+Yes, one other thing to show how what a hard science in a way this is. Ingo Swann, one of the pioneers and stars of the government's program, remote viewed the planet Jupiter approximately six years before we had the Voyager pass by. Out of that actual scientific experimentation, they did learn something that Ingo Swann had in his notebooks, in which I've seen with my own eyes, that there was a small ring of debris around the planet Jupiter, and that there were various things. He commented about the electromagnetic fields of Jupiter and other things in the clouds that they did discover 6 years later. And it is those, it is that kind of combination of being able to verify after remote viewing, which continues to put it into the area of a harder science rather than something that is speculative.
 
 [00:04:54] Art Bell:  
 How are we ever going to get our hands on any hard data? I assume we will not, not from the government anyway.
@@ -287,7 +287,7 @@ This was one of the things they were very concerned about, and there may be othe
 All right, that was important. Linda.
 
 [00:33:52] Linda Moulton Howe:  
-Yes, one other thing to show how what a hard science and a way this is. Ingo Swann, one of the pioneers in stars of the government's program, remote viewed the planet Jupiter approximately six years before we had the Voyager pass by. Out of that actual scientific experimentation, they did learn something that Ingo Swann had in his notebooks, in which I've seen with my own eyes that there was a small ring of debris around the planet Jupiter, and that there were various things he commented about the electromagnetic fields of Jupiter and other things in the clouds that they did discover six years later, and it is those, it is that kind of combination of being able to verify after remote viewing, which continues to put it into the area of a harder science rather than something that is speculative.
+Yes, one other thing to show how what a hard science and a way this is. Ingo Swann, one of the pioneers in stars of the government's program, remote viewed the planet Jupiter approximately six years before we had the Voyager pass by. Out of that actual scientific experimentation, they did learn something that Ingo Swann had in his notebooks, in which I've seen with my own eyes that there was a small ring of debris around the planet Jupiter, and that there were various things he commented about the electromagnetic fields of Jupiter and other things in the clouds that they did discover 6 years later, and it is those, it is that kind of combination of being able to verify after remote viewing, which continues to put it into the area of a harder science rather than something that is speculative.
 
 [00:34:45] Art Bell:  
 How are we ever going to get our hands on any hard data? I assume we will not, not from the government anyway.
@@ -789,7 +789,7 @@ Man
 Was born again.
 
 [01:10:19] Bruce Goldberg:  
-We'll find out. Just, just be patient. I'm a very patient man. I waited. Well, I started doing this in 1977. That was 23 years before the year 2000. So I can wait another five years.
+We'll find out. Just, just be patient. I'm a very patient man. I waited. Well, I started doing this in 1977. That was 23 years before the year 2000. So I can wait another 5 years.
 
 [01:10:28] Caller 6 (Bonnie):  
 Well, I have bad feelings about you. I don't like you. Well, that's

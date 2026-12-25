@@ -1213,7 +1213,7 @@ Well, I think that when the change comes, if we're not in the change already, bu
 Mm-hmm.
 
 [02:12:27] David Jacobs:  
-And consequently, it's not a one-stop event. It's a series of events that affects a person's life, whether they know it or not. They- and people who don't know it know that they lead odd lives that they are- have missing time sequences of a couple of hours and they can't account for where they were or anything about it. They know that they've seen dead people have come back to them to say goodbye after they've been dead for nine or ten years.
+And consequently, it's not a one-stop event. It's a series of events that affects a person's life, whether they know it or not. They- and people who don't know it know that they lead odd lives that they are- have missing time sequences of a couple of hours and they can't account for where they were or anything about it. They know that they've seen dead people have come back to them to say goodbye after they've been dead for 9 or 10 years.
 
 [02:12:56] Art Bell:  
 Just one quick question, Doctor. All the people out there listening right now, do you think that any of them are abductees? And if so, listening to you now, do you think they realize it? Do you think they know they're abductees? Do you think they know they're part of this bigger plan? And

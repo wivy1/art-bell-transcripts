@@ -1529,7 +1529,7 @@ How long was the course that you folks took?
 Eleven days was it? Well, a total of ten with a nine days with a one day off in the middle, making it ten.
 
 [02:22:01] Art Bell:  
-Ten days, huh? And what would you say to people out there who doubt this? Who doubt? You know, there's a lot of people who doubt. They think this is new age gobbledygook.
+10 days, huh? And what would you say to people out there who doubt this? Who doubt? You know, there's a lot of people who doubt. They think this is new age gobbledygook.
 
 [02:22:15] Caller 5 (Richard and Charles):  
 It's as old as man, and it's new because we've forgotten, and now we're again learning.

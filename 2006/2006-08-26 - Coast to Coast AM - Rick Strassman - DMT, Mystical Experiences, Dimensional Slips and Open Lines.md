@@ -1110,7 +1110,7 @@ Then I guess it is. Then I guess it is. I just have a. My name is Kyle. I'm call
 Yes, sir.
 
 [01:49:48] Caller 21 (Kyle):  
-I'm just calling to relate an experience that I had with you. I'm 26 now, and when I was about 20 years old or so, about six years ago, I was doing LSD quite often. Not every day type of thing, but once in a while for recreation. And I used to experience psychic intuition when I was under the influence of LSD,
+I'm just calling to relate an experience that I had with you. I'm 26 now, and when I was about 20 years old or so, about 6 years ago, I was doing LSD quite often. Not every day type of thing, but once in a while for recreation. And I used to experience psychic intuition when I was under the influence of LSD,
 
 [01:50:17] Art Bell:  
 You mean you could discern things that were going to happen?

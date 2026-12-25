@@ -4118,7 +4118,7 @@ Yeah, I got a couple of them for you here. A couple quickies, real quick. Ed Dam
 Correctamundo.
 
 [02:45:40] Caller 60 (Leo):  
-Can you ask him this question? I'm- I've been keeping track of him on your show ever since I found you. You've got- you're just fabulous. He's going to be gone in '98, like he said. He's leaving in two years, and his classes are sold out till '98.
+Can you ask him this question? I'm- I've been keeping track of him on your show ever since I found you. You've got- you're just fabulous. He's going to be gone in '98, like he said. He's leaving in 2 years, and his classes are sold out till '98.
 
 [02:45:59] Art Bell:  
 Right.

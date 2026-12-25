@@ -1259,7 +1259,7 @@ Well, that's the format of your show.
 But I was really I was quite serious with what I just said. I've speculated for years that if something really, really big were headed at Earth, I could imagine myself somehow see myself as outside, looking up at this thing with a mic in hand, talking this baby in, you know, telling everybody what was going on. I can just sort of see it.
 
 [01:32:53] Mark Hazlewood:  
-The format of your show has already done that. Didn't you have on a priest back in 1997 that talked about the inbound in five to ten years?
+The format of your show has already done that. Didn't you have on a priest back in 1997 that talked about the inbound in 5 to 10 years?
 
 [01:33:03] Art Bell:  
 Yes.

@@ -2345,7 +2345,7 @@ The entire gigantic area in which it's stored that makes it of a very large volu
 So, if we see an event in the Black Sea, that would be like the canary in the mine plopping over on its side.
 
 [02:41:35] Peter Ward:  
-Yeah, well, at least there's some recognition that there's a problem about this. Even five years ago, this wasn't on the radar screen, and now in the scientific journals, you see an awful lot of articles about methane. There's a tremendous realization that we've overlooked this, and perhaps someone should take a good hard look. Well, any number of someones are now doing that.
+Yeah, well, at least there's some recognition that there's a problem about this. Even 5 years ago, this wasn't on the radar screen, and now in the scientific journals, you see an awful lot of articles about methane. There's a tremendous realization that we've overlooked this, and perhaps someone should take a good hard look. Well, any number of someones are now doing that.
 
 [02:41:53] Art Bell:  
 All right, east of the Rockies, you're on the air with Peter Ward and Art Bell. Good morning.

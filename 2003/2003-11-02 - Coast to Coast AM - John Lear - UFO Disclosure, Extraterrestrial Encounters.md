@@ -944,7 +944,7 @@ No, it's not worth fighting. I don't know whether I'd go as far as to say legali
 Are you going to do any more flying, John?
 
 [02:02:09] John Lear:  
-I may do a little. I you know contract out to carry L-1011s here and there, but at sixty, you know, you're limited to what you can do. You can't fly for the airlines anymore. It's mandatory retirement, and the airline that I worked for, Kitty Hawk International, went bankrupt in May of 2000. So essentially, I've been out of work since then. It was two years until I turned 60. I had one more fling, and I say fling because it was fun. I flew an L-1011 for a Cambodian company that had a contract with Air India to take the hajjis from all over India to Saudi Arabia for the Hajj in 2001, and it was fun. I had a great crew. They were great runs. They were you know six to eight hours. We had good hotels. There was you know little or no paperwork, and it was fun. I enjoyed it. It was the last thing that I had.
+I may do a little. I you know contract out to carry L-1011s here and there, but at sixty, you know, you're limited to what you can do. You can't fly for the airlines anymore. It's mandatory retirement, and the airline that I worked for, Kitty Hawk International, went bankrupt in May of 2000. So essentially, I've been out of work since then. It was 2 years until I turned 60. I had one more fling, and I say fling because it was fun. I flew an L-1011 for a Cambodian company that had a contract with Air India to take the hajjis from all over India to Saudi Arabia for the Hajj in 2001, and it was fun. I had a great crew. They were great runs. They were you know six to eight hours. We had good hotels. There was you know little or no paperwork, and it was fun. I enjoyed it. It was the last thing that I had.
 
 [02:03:07] Art Bell:  
 Do you really miss it now?
@@ -1151,7 +1151,7 @@ Oh wait, yeah, I remember.
 All right.
 
 [02:16:47] John Lear:  
-Number one, it's my opinion that Saddam Hussein died three years ago of lymph cancer, and number two, we were tricked into that war, and that's all I'm going to say about that.
+Number one, it's my opinion that Saddam Hussein died 3 years ago of lymph cancer, and number two, we were tricked into that war, and that's all I'm going to say about that.
 
 [02:17:02] Art Bell:  
 Okay, tricked into the war. West of the Rockies, you're on the air with John Lear. Hi.
@@ -1286,7 +1286,7 @@ Okay. He wrote a very that book called "Inherit the Stars." That was all about a
 Hold on, hold on, caller. Okay, John.
 
 [02:24:58] John Lear:  
-That's possible. I wanted to comment on the pyramids. I spent two years in living in Cairo, 1981 and 1982, and in those days I was pretty well uninformed. And I remember crawling around the pyramids and looking at the absolutely enormity of them and how closely the stones fit. And that at that time I certainly believed that you know a thousand, a million Egyptians rolled them up on logs up there. And now I look back and I wondered how I could have been so stupid. You think that? I mean, it's just impossible.
+That's possible. I wanted to comment on the pyramids. I spent 2 years in living in Cairo, 1981 and 1982, and in those days I was pretty well uninformed. And I remember crawling around the pyramids and looking at the absolutely enormity of them and how closely the stones fit. And that at that time I certainly believed that you know a thousand, a million Egyptians rolled them up on logs up there. And now I look back and I wondered how I could have been so stupid. You think that? I mean, it's just impossible.
 
 [02:25:32] Caller 7 (Mike):  
 I totally agree. So you're basically telling me, after all these years of finding out that I'm just a Lilo and Stitch Experiment 626, right? And the vessel that I'm walking around in is, and I wait in line and get back and get another vessel after I'm done with this one, right?

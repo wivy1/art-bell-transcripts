@@ -1763,7 +1763,7 @@ Yeah, and then we would let's say strap on a few modules and get closer to the s
 Yes.
 
 [01:43:06] Caller 16 (Tremaine):  
-If we can go for let's say 10 years at 90% of the speed of light and come back, we would we have gone in the future in essence because only two years have passed by the time.
+If we can go for let's say 10 years at 90% of the speed of light and come back, we would we have gone in the future in essence because only 2 years have passed by the time.
 
 [01:43:17] Art Bell:  
 That's correct. We would have gone into the future. Yes.

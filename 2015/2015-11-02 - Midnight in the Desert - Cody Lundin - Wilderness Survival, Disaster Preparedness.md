@@ -1047,7 +1047,7 @@ But I'm super excited to do the Art Bell thing, you know. And whether a network 
 You bet.
 
 [01:25:09] Cody Lundin:  
-And just five or ten years ago, that's not a possibility, Art, and you know that, you know.
+And just 5 or 10 years ago, that's not a possibility, Art, and you know that, you know.
 
 [01:25:13] Art Bell:  
 No, but here's what you can do. I mean, the hell with the networks. You don't really need them. What you can do is, as you point out, just have a I don't know have a good web presence somewhere and have a subscription service to what you're going to sell and stream it, and you'll do just fine.

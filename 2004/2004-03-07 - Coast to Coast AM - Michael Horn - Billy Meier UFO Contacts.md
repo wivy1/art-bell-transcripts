@@ -19,7 +19,7 @@ Thank you, Art. A pleasure to be here.
 Hey, Michael. With a background like yours, which is kind of in you know, it's in the media for sure, but I mean, songwriter, book publishing, regenerative sit and get fit movements, that kind of thing. How do you get from there to Billy Meier?
 
 [00:04:58] Michael Horn:  
-I think I got from Billy Meier to some of those places. Well, what happened was in 1979, I had been living in L.A. for about nine years. At that point, I went into a bookstore called the Bodhi Tree, and I saw the first coffee table size picture book, if you will. It also had text, but mainly the beautiful pictures of UFOs. And ever since I was a kid, I had dreams of lights in the sky and fascination with spaceships and that type of thing, like probably many other people. So when I saw the book, it resonated. It looked like it was real. Of course, I don't base my current position on how I felt simply looking at the pictures, but they were the most astounding photographs I'd ever seen of so-called UFOs.
+I think I got from Billy Meier to some of those places. Well, what happened was in 1979, I had been living in L.A. for about 9 years. At that point, I went into a bookstore called the Bodhi Tree, and I saw the first coffee table size picture book, if you will. It also had text, but mainly the beautiful pictures of UFOs. And ever since I was a kid, I had dreams of lights in the sky and fascination with spaceships and that type of thing, like probably many other people. So when I saw the book, it resonated. It looked like it was real. Of course, I don't base my current position on how I felt simply looking at the pictures, but they were the most astounding photographs I'd ever seen of so-called UFOs.
 
 [00:05:41] Art Bell:  
 Mm-hmm. Yeah, the Billy Meier photographs, for those who have not seen them, are the most detailed, close-up, in many cases totally clear, not blurry shots of UFOs, alleged UFOs, I guess I ought to say, in the world. As simple as that. They're very, very clear photographs. So now let's go back, and if you would, just for me, for everybody, Michael, tell us the story of Billy Meier. Who is Billy Meier? How did all this happen? When? Usual what, where, when?
@@ -1071,7 +1071,7 @@ Yeah.
 No question about that. And what you're suggesting there is that it becomes a full-fledged war, essentially with Islamic countries with Islam.
 
 [01:41:01] Michael Horn:  
-Well, no. Not only remember in here they say we're going to America is going to beat down many small and great nations will lose their independence and cultural identity. They're actually saying we're going to extend this war. Now, I had this document in my hands when I was in New York, like two years ago, in 2002, before the U.S. had launched the attack. I think even on Afghanistan, right before the Afgh. I mean, here it was. They're talking about.
+Well, no. Not only remember in here they say we're going to America is going to beat down many small and great nations will lose their independence and cultural identity. They're actually saying we're going to extend this war. Now, I had this document in my hands when I was in New York, like 2 years ago, in 2002, before the U.S. had launched the attack. I think even on Afghanistan, right before the Afgh. I mean, here it was. They're talking about.
 
 [01:41:29] Art Bell:  
 Well, I don't think any American right now would be shocked at the possibility of a wider war with Islam and Islam, some Islamic countries. No. It's in the offing.

@@ -1124,13 +1124,13 @@ Well, great.
 That's Vance Davis. Thank you very much for the call. Vance, How long were you in prison?
 
 [00:50:32] Vance Davis:  
-Twenty-one days.
+21 days.
 
 [00:50:33] Art Bell:  
-Twenty-one days.
+21 days.
 
 [00:50:35] Vance Davis:  
-Twenty-one days.
+21 days.
 
 [00:50:36] Art Bell:  
 Solitary.

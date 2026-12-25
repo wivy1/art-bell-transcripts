@@ -1127,7 +1127,7 @@ That's right. That's where the book Emerging Viruses begins, is with that partic
 Right.
 
 [01:55:00] Leonard Horowitz:  
-I didn't know any of that when I began my investigation, and ultimately I then got from Strecker that document that you're speaking about, and that's where we put it up front. Here's what it says. Here's the quote from it. This is 1969 for 1970 appropriations. Quote: Over the next five to ten years, it will be possible to make a new infective microorganism, unlike anything previously, a that has the capability of causing immune suppression. End quote.
+I didn't know any of that when I began my investigation, and ultimately I then got from Strecker that document that you're speaking about, and that's where we put it up front. Here's what it says. Here's the quote from it. This is 1969 for 1970 appropriations. Quote: Over the next 5 to 10 years, it will be possible to make a new infective microorganism, unlike anything previously, a that has the capability of causing immune suppression. End quote.
 
 [01:55:34] Art Bell:  
 That's it. So they were investigating possibility of creation of something of that sort.

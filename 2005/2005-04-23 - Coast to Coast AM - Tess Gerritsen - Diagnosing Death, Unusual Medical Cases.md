@@ -1835,7 +1835,7 @@ It's going to happen.
 You're saying it too.
 
 [02:04:36] Tess Gerritsen:  
-I'm convinced it's going to happen. Who knows when? I mean, maybe not in five years or ten years or whatever. But we are going to have another flu pandemic. We have them about three times a century. And in fact, you know, the reason I'm actually terrified of this is because I've been doing research on the 1918 pandemic and saw what a truly living horror it was for people back then. And I just got a bulletin from the Harvard School of Public Health.
+I'm convinced it's going to happen. Who knows when? I mean, maybe not in 5 years or 10 years or whatever. But we are going to have another flu pandemic. We have them about three times a century. And in fact, you know, the reason I'm actually terrified of this is because I've been doing research on the 1918 pandemic and saw what a truly living horror it was for people back then. And I just got a bulletin from the Harvard School of Public Health.
 
 [02:05:06] Art Bell:  
 Oh.

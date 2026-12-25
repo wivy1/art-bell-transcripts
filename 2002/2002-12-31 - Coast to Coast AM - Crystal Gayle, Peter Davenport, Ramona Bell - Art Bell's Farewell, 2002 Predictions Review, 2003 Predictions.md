@@ -758,7 +758,7 @@ Well, yeah. Get close to the mic.
 Okay. My prediction is, Raiders are going to win the Super Bowl.
 
 [01:20:24] Art Bell:  
-Ah, Raiders are going to win the Super Bowl. God, what a game they played with Kansas City on Saturday, and man, it was pouring. It looked like a water park there. I'm going to put this down. Raiders. By the way, Raiders, Raiders, Raiders. I, two years ago, I got a Raiders cheerleaders calendar, and I really want another one. So if anybody in the Raiders organization, we're big Raiders fans here. If anybody in the Raiders organization is listening, please, please, please send me another Raiders calendar.
+Ah, Raiders are going to win the Super Bowl. God, what a game they played with Kansas City on Saturday, and man, it was pouring. It looked like a water park there. I'm going to put this down. Raiders. By the way, Raiders, Raiders, Raiders. I, 2 years ago, I got a Raiders cheerleaders calendar, and I really want another one. So if anybody in the Raiders organization, we're big Raiders fans here. If anybody in the Raiders organization is listening, please, please, please send me another Raiders calendar.
 
 [01:20:59] Ramona Bell:  
 Because I'm not a jealous type.

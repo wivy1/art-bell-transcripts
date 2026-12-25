@@ -902,7 +902,7 @@ This does not mean that you're going to be able to fly, because even if you had 
 No, he actually says that. He says he doesn't think humans could fly, but he can definitely put functional wings on a human.
 
 [01:00:37] Michio Kaku:  
-That's conceivable. I mean, if he can again suppress the immune system, B have the compatibility between neurons to be worked out. C, you would have to learn like a baby, learn like a baby how to wiggle that tail, wiggle that wing. Then, in principle, it could be possible. But again, right now, it is beyond our surgical capabilities. But five to ten years is a time frame that is, you know, sort of realistic. I think if you could overcome those hurdles that I just mentioned. Okay.
+That's conceivable. I mean, if he can again suppress the immune system, B have the compatibility between neurons to be worked out. C, you would have to learn like a baby, learn like a baby how to wiggle that tail, wiggle that wing. Then, in principle, it could be possible. But again, right now, it is beyond our surgical capabilities. But 5 to 10 years is a time frame that is, you know, sort of realistic. I think if you could overcome those hurdles that I just mentioned. Okay.
 
 [01:01:07] Art Bell:  
 So, so then it's not impossible though that that neuron pathways could could begin to form. That that was kind of basically my question.

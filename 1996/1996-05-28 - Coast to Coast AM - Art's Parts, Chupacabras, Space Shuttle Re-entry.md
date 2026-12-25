@@ -798,7 +798,7 @@ I'm calling to comment about the Israeli elections. I happen to be a Palestinian
 What do you think the Israelis are going to do?
 
 [00:57:11] Caller 14:  
-Well, I think the Israelis have started a line of policy three years ago that will basically ensure their own security and and try to keep the Palestinians as depressed as possible. That's my personal opinion. I mean, if you look at the peace process right now and at what's going on, the central areas basically-excuse me-I'm a little nervous about being on the air. The central areas are-they have no control over their external policy. The Israeli army is just around the corner. What is so strange is that the media tries to portray the Israeli withdrawal or so-called withdrawal as a withdrawal. Actually, it's a redeployment, and it's written as such. And so, I don't really think that if Peres or Netanyahu is elected, I don't think it'll make a lot of difference.
+Well, I think the Israelis have started a line of policy 3 years ago that will basically ensure their own security and and try to keep the Palestinians as depressed as possible. That's my personal opinion. I mean, if you look at the peace process right now and at what's going on, the central areas basically-excuse me-I'm a little nervous about being on the air. The central areas are-they have no control over their external policy. The Israeli army is just around the corner. What is so strange is that the media tries to portray the Israeli withdrawal or so-called withdrawal as a withdrawal. Actually, it's a redeployment, and it's written as such. And so, I don't really think that if Peres or Netanyahu is elected, I don't think it'll make a lot of difference.
 
 [00:58:03] Art Bell:  
 No,
@@ -1212,7 +1212,7 @@ No, I'm in a big room, though. Would that be doing the sound?
 Well, I guess yes. What do you want to say about Pat?
 
 [01:19:59] Caller 21:  
-Oh, I was talking about when I was in high school four years ago. I remember you talked about Pat Buchanan for a little while, and I want to ask why. Oh, okay. I want to know why. How he thinks he'd be able to get the presidency with his background that he has. When I was in high school, he came to our high school to do a speech right around election time.
+Oh, I was talking about when I was in high school 4 years ago. I remember you talked about Pat Buchanan for a little while, and I want to ask why. Oh, okay. I want to know why. How he thinks he'd be able to get the presidency with his background that he has. When I was in high school, he came to our high school to do a speech right around election time.
 
 [01:20:22] Art Bell:  
 Yes.

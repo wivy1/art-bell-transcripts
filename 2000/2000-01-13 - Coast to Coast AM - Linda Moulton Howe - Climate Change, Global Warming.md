@@ -1554,7 +1554,7 @@ AccuWeather, IonWeather has been making our weather with chemicals. It's been mo
 Why would the Italian real estate developers pick up Nazi technology to change the weather?
 
 [02:16:18] Caller 15:  
-Well, the Italian real estate developers they make the weather so that if they want a piece of, if they want a farm, if they want, see, they work like five to ten years ahead of time, and when they they want certain area to build in, and now this is all over the United States. This is not just one place. They use single engine planes spraying chemicals to make the weather. So if the farmer can't get rain, he doesn't have any. He doesn't get any crops, and so therefore he.
+Well, the Italian real estate developers they make the weather so that if they want a piece of, if they want a farm, if they want, see, they work like 5 to 10 years ahead of time, and when they they want certain area to build in, and now this is all over the United States. This is not just one place. They use single engine planes spraying chemicals to make the weather. So if the farmer can't get rain, he doesn't have any. He doesn't get any crops, and so therefore he.
 
 [02:16:50] Art Bell:  
 So

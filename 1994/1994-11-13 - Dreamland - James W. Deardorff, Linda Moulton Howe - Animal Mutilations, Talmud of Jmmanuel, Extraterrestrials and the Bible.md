@@ -31,7 +31,7 @@ That issue of camouflage and deception, which may have been what's been helping 
 Well, one thing's for sure, Linda. Any craft that would, in essence, hover in the air or be seen to be hovering in the air would, to us Earthlings, the only explanation for such a craft conventionally would be a helicopter.
 
 [00:06:43] Linda Moulton Howe:  
-Right, and it also leads to one of the most interesting contacts that I have had from our Dreamland audience. This is a man named Mike Harris from Atlanta, Georgia. He contacted me, and I did an interview that I think just goes right to the heart of the issue of camouflage and what kind of technology may be around this planet, and what our own government may know about these kinds of camouflage techniques by whatever this off planet technology is, and that our government may be experimenting with similar kinds of camouflage. And right now, I'm going to play for you a brief excerpt. This is an eyewitness testimony by Mike Harris, Atlanta, Georgia, two years ago.
+Right, and it also leads to one of the most interesting contacts that I have had from our Dreamland audience. This is a man named Mike Harris from Atlanta, Georgia. He contacted me, and I did an interview that I think just goes right to the heart of the issue of camouflage and what kind of technology may be around this planet, and what our own government may know about these kinds of camouflage techniques by whatever this off planet technology is, and that our government may be experimenting with similar kinds of camouflage. And right now, I'm going to play for you a brief excerpt. This is an eyewitness testimony by Mike Harris, Atlanta, Georgia, 2 years ago.
 
 [00:07:31] Art Bell:  
 All right.

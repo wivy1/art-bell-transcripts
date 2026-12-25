@@ -764,7 +764,7 @@ So that's in hand. Or your cell phone may
 Figures. I just bought a high definition TV this week, so I'm sure it will be totally out of date. But plasma will be like the VIC-20 by next week.
 
 [01:43:47] Bart Kosko:  
-Maybe not next week, but within five or ten years. Let's hope so.
+Maybe not next week, but within 5 or 10 years. Let's hope so.
 
 [01:43:50] Art Bell:  
 You go out and buy the latest Nano set.

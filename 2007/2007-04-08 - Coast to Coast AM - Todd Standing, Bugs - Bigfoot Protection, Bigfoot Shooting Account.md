@@ -676,7 +676,7 @@ I'm sorry. Actually, it's all your fault. Actually, you guys put up my link, Coa
 I see. All right, what? How did all of this begin for you? I've talked to a lot of Bigfoot investigators in my life, and I'm curious how it began for you.
 
 [00:43:13] Todd Standing:  
-Well, I was always the guy who said, you know, told any of my friends if you ever see a demon or a ghost, give me a call because I know I went to university. I know Harvard and Princeton. They have even the Inquirer. They have million dollar rewards for any proof of paranormal activity. And I always said, if you ever find something, give me a call because we'll be rich. And actually, what happened was three years ago, a friend of mine was going just for a hike in this Sylvanic area, and his dog was killed. And you know, he's a friend of mine. We're not into paranormal stuff at all. And you know, I believe in science and what is definitive and what I can prove.
+Well, I was always the guy who said, you know, told any of my friends if you ever see a demon or a ghost, give me a call because I know I went to university. I know Harvard and Princeton. They have even the Inquirer. They have million dollar rewards for any proof of paranormal activity. And I always said, if you ever find something, give me a call because we'll be rich. And actually, what happened was 3 years ago, a friend of mine was going just for a hike in this Sylvanic area, and his dog was killed. And you know, he's a friend of mine. We're not into paranormal stuff at all. And you know, I believe in science and what is definitive and what I can prove.
 
 [00:43:44] Art Bell:  
 Yes.

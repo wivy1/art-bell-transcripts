@@ -298,13 +298,13 @@ Osteoporosis is not caused by a lack of calcium. Osteoporosis is caused primaril
 Give me some kind of idea of timeline from the moment when those photographs were snapped with large tumor to the point where you were clear of cancer. How long?
 
 [00:31:11] Lorraine Day:  
-Ten months.
+10 months.
 
 [00:31:13] Art Bell:  
-Ten months.
+10 months.
 
 [00:31:14] Lorraine Day:  
-Ten months, and it took another ten months for me to get all of my strength back. I was-I mean, I was truly-I had nothing left. I was so close to death. One night, I was not expected to live through the night, and in fact, I knew as a physician that I was dying. My husband said, "I've got to take you to the emergency room. You can't just die here." And I said, "No, I will not go. I know what they'll do to me. I know they will get forced chemotherapy and radiation on me, and they will kill me."
+10 months, and it took another 10 months for me to get all of my strength back. I was-I mean, I was truly-I had nothing left. I was so close to death. One night, I was not expected to live through the night, and in fact, I knew as a physician that I was dying. My husband said, "I've got to take you to the emergency room. You can't just die here." And I said, "No, I will not go. I know what they'll do to me. I know they will get forced chemotherapy and radiation on me, and they will kill me."
 
 [00:31:48] Art Bell:  
 How does somebody with the amount of training you've had as a physician come so full circle like this? How does that happen, doctor?

@@ -555,7 +555,7 @@ What I've done is actually create mathematical models of that acceleration, and 
 So you did well.
 
 [00:50:50] Ray Kurzweil:  
-Right. But it's based - because it's based on a sound methodology. I mean, some things are actually hard to predict. And if you ask me, will Google stock be higher or lower in three years from now? That's very hard to predict. But if you ask me, how much will it cost to sequence a base pair of DNA, or how - what will the spatial resolution of brain scanning be in 2010? Those things turn out to be very predictable.
+Right. But it's based - because it's based on a sound methodology. I mean, some things are actually hard to predict. And if you ask me, will Google stock be higher or lower in 3 years from now? That's very hard to predict. But if you ask me, how much will it cost to sequence a base pair of DNA, or how - what will the spatial resolution of brain scanning be in 2010? Those things turn out to be very predictable.
 
 [00:51:14] Art Bell:  
 Why?

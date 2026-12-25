@@ -725,7 +725,7 @@ Well, I don't mean, but that's what I'm suggesting to you is they were assimilat
 Well, it certainly is true. We have killer bees here now.
 
 [00:50:50] Caller 9:  
-Oh yeah, this has been. This was two years ago. But the fact I was so, I had no idea what I was messing with. And when you look at the dynamics of their capacity to kill by overwhelming numbers and be right there, and then I was. But the point is that I sprayed something with this bee, and he stood there and hovered. I reached out with the can, tapped him. He fell to the ground, got up, flew off, and then it came back. And then I got in my van, and they tried to come in the window.
+Oh yeah, this has been. This was 2 years ago. But the fact I was so, I had no idea what I was messing with. And when you look at the dynamics of their capacity to kill by overwhelming numbers and be right there, and then I was. But the point is that I sprayed something with this bee, and he stood there and hovered. I reached out with the can, tapped him. He fell to the ground, got up, flew off, and then it came back. And then I got in my van, and they tried to come in the window.
 
 [00:51:20] Art Bell:  
 Well, you know what I think, sir. I think you've been assimilated. I mean, do you find, for example, when you get near a fragrant flower, that you reach down with your nose and you smell it and sort of say, "Boy, that looks good."

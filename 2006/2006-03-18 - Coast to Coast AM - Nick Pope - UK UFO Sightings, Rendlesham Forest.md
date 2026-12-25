@@ -1041,7 +1041,7 @@ No, no, no, go on, go ahead.
 [01:02:47] Nick Pope:  
 Well, I launched a full investigation. Of course, I enlisted the defence intelligence staff here in the UK who who we worked with on investigations. We we couldn't come up with anything that could explain this. We pushed it up the chain of command. Of course, it ended up on on the desk of the assistant chief of the air staff, a two star air force officer. He again had no explanation. Everyone was extremely interested but totally puzzled. But you know the interesting little postscript to this is that something about this kind of you know niggled at the back of my mind. There was something that I was struggling to remember about all this that I thought might be important. And then suddenly I remembered. It was the same night, 30th and 31st of March, but 1990, that the UFOs had famously flown over Belgium and the F-16s had been scrambled.
 
-So this thing had come back, you know, three years later on exactly the same night.
+So this thing had come back, you know, 3 years later on exactly the same night.
 
 [01:03:55] Art Bell:  
 Oh, isn't that interesting? I don't know why, but it, you know, it's certainly a coincidence. That well,

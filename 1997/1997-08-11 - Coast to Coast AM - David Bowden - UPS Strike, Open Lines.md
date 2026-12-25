@@ -1817,7 +1817,7 @@ I understand that, and from what I understand is, I have a friend who is a perso
 Right.
 
 [02:11:58] Caller 19:  
-Hire them as drivers, and then after five to ten years, they're in management. Right. That's a great job. Granted, yes, the job is tough. It's a hard job. I mean, these people, these men and women that work for UPS during Christmas time, we're talking 16 hours a day.
+Hire them as drivers, and then after 5 to 10 years, they're in management. Right. That's a great job. Granted, yes, the job is tough. It's a hard job. I mean, these people, these men and women that work for UPS during Christmas time, we're talking 16 hours a day.
 
 [02:12:16] Art Bell:  
 I understand.

@@ -1930,7 +1930,7 @@ It's not going to be a collision. It's going to be. It's like going to be when y
 Well,
 
 [02:49:08] Fred Alan Wolf:  
-There's going to be an on-ramp. You're going to get on, and you're just going to flow right into the traffic. And that's what's happening. There's a confluence going on, not a collision. And I, from what I've seen happen in the last, you know, I've been on the planet now for a while. What I'm going, what I've seen happen in the years that I've seen go by is that the confluence is rapidly flowing faster, and so I expect to see full confluence within five to ten years.
+There's going to be an on-ramp. You're going to get on, and you're just going to flow right into the traffic. And that's what's happening. There's a confluence going on, not a collision. And I, from what I've seen happen in the last, you know, I've been on the planet now for a while. What I'm going, what I've seen happen in the years that I've seen go by is that the confluence is rapidly flowing faster, and so I expect to see full confluence within 5 to 10 years.
 
 [02:49:42] Art Bell:  
 Quickening, perhaps.

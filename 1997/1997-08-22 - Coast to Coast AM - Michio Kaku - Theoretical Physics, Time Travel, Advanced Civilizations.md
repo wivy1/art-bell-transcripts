@@ -912,7 +912,7 @@ That's the leading theory. It's called the inflationary theory of the universe. 
 So even to open up the very tiniest of holes Would create more energy than we could. Would require more energy than we could possibly create presently on Earth.
 
 [01:51:05] Michio Kaku:  
-Well, a calculation was done six years ago and published in Physical Review Letters that I looked at, showing that if you use present day technology, you know, using what is called the Casimir effect, the hole you could open up would be smaller than an atom, so it would not be very practical. So the authors of this paper, coming from Caltech, were very humble. They said that with human technology today, the wormhole would be smaller than an atom, therefore useless. However, in the future, or in an intelligent Type II civilization in outer space, they could easily open up this wormhole so it was much bigger than an atom, so that whole objects could fall through that. And as I mentioned before, that paper became the basis for the movie Contact. It gave the theoretical and physical justification for the movie Contact.
+Well, a calculation was done 6 years ago and published in Physical Review Letters that I looked at, showing that if you use present day technology, you know, using what is called the Casimir effect, the hole you could open up would be smaller than an atom, so it would not be very practical. So the authors of this paper, coming from Caltech, were very humble. They said that with human technology today, the wormhole would be smaller than an atom, therefore useless. However, in the future, or in an intelligent Type II civilization in outer space, they could easily open up this wormhole so it was much bigger than an atom, so that whole objects could fall through that. And as I mentioned before, that paper became the basis for the movie Contact. It gave the theoretical and physical justification for the movie Contact.
 
 [01:51:57] Art Bell:  
 I've got to ask you this question on behalf of another guest that I have from time to time, named Richard C. Hoagland, who talks a great deal about hyperdimensional physics. And he uses the number 19.5 and refers us to 19.5 on any planet or planetary body as a point where there is a particular energy. Does any of that make any sense to you? And I'm not sure I'm presenting it properly to you.
@@ -1173,7 +1173,7 @@ First of all, the Nobel Prize in Chemistry was given to those people who worked 
 No comment.
 
 [02:19:35] Michio Kaku:  
-However, as far as the Earth is concerned, okay, the person is correct. It's still a theory. However, the United Nations two years ago released a report endorsed by two thousand meteorologists and atmospheric scientists, saying that there is enough data now. There is enough data now to warrant action. Perhaps a carbon tax. Perhaps restriction on carbon dioxide. Not a crash program, because no one is saying that is a fact. The ozone depletion is a fact, and it has been traced to CFCs, for which the Nobel Prize was given just last year in chemistry. The global warming is still a theory.
+However, as far as the Earth is concerned, okay, the person is correct. It's still a theory. However, the United Nations 2 years ago released a report endorsed by two thousand meteorologists and atmospheric scientists, saying that there is enough data now. There is enough data now to warrant action. Perhaps a carbon tax. Perhaps restriction on carbon dioxide. Not a crash program, because no one is saying that is a fact. The ozone depletion is a fact, and it has been traced to CFCs, for which the Nobel Prize was given just last year in chemistry. The global warming is still a theory.
 
 [02:20:43] Art Bell:  
 Here again is Art. With regard to the ozone, can they project how bad it's going to get before it begins to get better? I mean, children in Australia. I have a friend I talk to in Australia all the time. They are required to wear hats and be covered. And I would rather not have that happen here, and it seems like we're headed in that direction. In other words, CFCs still continue to deplete ozone. When will we turn the corner, or will we?
@@ -1326,7 +1326,7 @@ That's right. So there are all sorts of problems with energizing with solar pane
 Yes.
 
 [02:35:49] Michio Kaku:  
-All these asteroids and comets, and you know, just four years ago in 1993, we had a near miss. Two young Colorado college students saw a rock coming at us about the size of the Empire State Building. Okay, and they photographed it, and it was quite disturbing knowing that.
+All these asteroids and comets, and you know, just 4 years ago in 1993, we had a near miss. Two young Colorado college students saw a rock coming at us about the size of the Empire State Building. Okay, and they photographed it, and it was quite disturbing knowing that.
 
 [02:36:07] Art Bell:  
 Oh yeah.

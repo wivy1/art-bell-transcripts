@@ -424,7 +424,7 @@ Just in the last few days, first thing I jumped to mind was Mabus. You know, we'
 Well, you know, yeah, we've got comets right now, more and more every day, and comets portend change.
 
 [00:32:35] Caller 5 (Tim):  
-They do, and he also says that he states that he gives the word one hundred hand, thirst, hunger, which is what is going on in Palestine right now. They're cut off from food and water basically, but one hundred. If you use one hundred as he has done before, before the end of the year or after the end of the year, one hundred days would put us at April the eleventh. And with what you were saying earlier at the bottom of the hour about how these different groups are having dreams and whatnot.
+They do, and he also says that he states that he gives the word one hundred hand, thirst, hunger, which is what is going on in Palestine right now. They're cut off from food and water basically, but one hundred. If you use one hundred as he has done before, before the end of the year or after the end of the year, 100 days would put us at April the eleventh. And with what you were saying earlier at the bottom of the hour about how these different groups are having dreams and whatnot.
 
 [00:33:02] Art Bell:  
 Yes, you know because I get thousands of emails a day, and so I get to sort of monitor what's. I get to take the temperature, you know, of everybody as I read the emails, and I'm just getting a sudden rash of, oh, something's going to happen, kind of emails.
@@ -764,7 +764,7 @@ But also computers monitoring. I think there is a worry that that aspect of it. 
 Well, how do you take this news? In other words, our FDA here in America has basically said it's none of their business, and so they've said go ahead, you know. So this company is going to get to go ahead, and I guess that means everybody gets to go ahead. That it really has nothing at all to do with the FDA. Period.
 
 [00:51:58] Kevin Warwick:  
-Yeah, well, I can see quite why. If a person is willing to have something implanted, I understand it now. It's quite a simple, a relatively simple injection. Mine at that time, this is now four years ago, required a minor surgery. It wasn't particularly painful, but there was local anaesthetic involved, so it was a little bit more serious. But now technology's moved on.
+Yeah, well, I can see quite why. If a person is willing to have something implanted, I understand it now. It's quite a simple, a relatively simple injection. Mine at that time, this is now 4 years ago, required a minor surgery. It wasn't particularly painful, but there was local anaesthetic involved, so it was a little bit more serious. But now technology's moved on.
 
 [00:52:24] Art Bell:  
 By the way, how is your chip powered?

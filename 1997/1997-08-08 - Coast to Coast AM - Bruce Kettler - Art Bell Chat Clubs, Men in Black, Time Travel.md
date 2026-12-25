@@ -1401,7 +1401,7 @@ Indeed, Mr. Bell. We've spoken a few times in the past. I've never revealed what
 All right, I'll try and remember that the founder.
 
 [01:10:41] Caller 9:  
-The founder is a good way to go for now, although it may become more public in the future. Now, my time machines have a limited amount of history. They've been operating nationally and internationally for six years. They were first developed in 1991 in Colorado, and they were first distributed in Boulder.
+The founder is a good way to go for now, although it may become more public in the future. Now, my time machines have a limited amount of history. They've been operating nationally and internationally for 6 years. They were first developed in 1991 in Colorado, and they were first distributed in Boulder.
 
 [01:11:01] Art Bell:  
 Really.
@@ -3011,7 +3011,7 @@ That's that's correct.
 You swear this is true on your old whiskers?
 
 [02:21:20] Caller 21:  
-Well, hey, if it's not true, then then maybe I am a lunatic. But all I can tell you is that two years ago, I emerged from that same pool in the forest in West Virginia.
+Well, hey, if it's not true, then then maybe I am a lunatic. But all I can tell you is that 2 years ago, I emerged from that same pool in the forest in West Virginia.
 
 [02:21:36] Art Bell:  
 That's a hell of a story. I appreciate the call, sir. All right, back to the phones. And this man sent me an email. I don't know. It was a few days ago, and I put it in a stack of things that I should be thinking about and considering. It was entitled "Driving with a Corpse." His name is Dave, and he's up in Minneapolis. Dave, you're darn right. I put it in a pile of things, you know, to consider. So I'm glad I've got you on the line. I'm glad you called, Dave.
@@ -4112,7 +4112,7 @@ And what about this plant pathogen? Wouldn't that burn up in the Earth's atmosph
 Well, no. He has seen. Is like the man who saw the future. In other words, he has remote-viewed what is going to occur, and he said it is going to make it to land or disperse in the atmosphere over Africa. And it will begin in Africa. It's not what I'm saying. It's what Ed Dames has said, and will then spread to the rest of the world. I know.
 
 [03:12:16] Caller 33:  
-Yeah, we had a friend of ours discover some crop circles up in Smithfield, and this was the day after the Fourth of July. And they were on Strange Universe the other night, and you know, to me was, I don't know, I have a hard time believing that that it's not aliens. And I think all you know, I went to Cooper, Bill Cooper's seminar five years ago in '92 in San Diego, and that's when I really, really, really woke up. And I don't want to sound like I'm a goof because five years ago I told people about UFOs and they looked at me as if I was nuts. But now that the government has come out and they've lied about it and they've told the truth. I mean, it's just all these lies are accelerating so fast that the people can't they can't comprehend what's going on.
+Yeah, we had a friend of ours discover some crop circles up in Smithfield, and this was the day after the Fourth of July. And they were on Strange Universe the other night, and you know, to me was, I don't know, I have a hard time believing that that it's not aliens. And I think all you know, I went to Cooper, Bill Cooper's seminar 5 years ago in '92 in San Diego, and that's when I really, really, really woke up. And I don't want to sound like I'm a goof because 5 years ago I told people about UFOs and they looked at me as if I was nuts. But now that the government has come out and they've lied about it and they've told the truth. I mean, it's just all these lies are accelerating so fast that the people can't they can't comprehend what's going on.
 
 [03:13:04] Art Bell:  
 I agree with you, sir. So just sort of keep yourself centered. That's my advice. All right.

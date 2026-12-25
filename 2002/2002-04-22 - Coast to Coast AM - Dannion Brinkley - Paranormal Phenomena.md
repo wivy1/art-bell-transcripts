@@ -1470,7 +1470,7 @@ Well, I didn't know they were going to happen, but I was shown that they were ha
 Yeah, I guess at the time you watched it, you couldn't know that you were seeing things that were going to happen.
 
 [01:40:19] Dannion Brinkley:  
-I didn't know it till five years later when Raymond called me on the phone.
+I didn't know it till 5 years later when Raymond called me on the phone.
 
 [01:40:22] Art Bell:  
 Raymond Moody.

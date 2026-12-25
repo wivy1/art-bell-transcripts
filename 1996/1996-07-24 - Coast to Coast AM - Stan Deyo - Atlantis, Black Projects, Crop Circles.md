@@ -1482,7 +1482,7 @@ I know they do say that. The Aboriginals here talk about getting into long lines
 Well, as long as we've got you on the line in the Caribbean, are there natives in the Caribbean that claim the same sorts of powers?
 
 [01:43:27] Caller 21:  
-I'm part Carib Indian and Arawak as well, and no, no, I've never heard of anything like this at all. I mean, I went to represent my group of people at a Sundance in Big Mountain in Arizona three years ago, and this is where I got all this information. And I've never heard of any such thing.
+I'm part Carib Indian and Arawak as well, and no, no, I've never heard of anything like this at all. I mean, I went to represent my group of people at a Sundance in Big Mountain in Arizona 3 years ago, and this is where I got all this information. And I've never heard of any such thing.
 
 [01:43:58] Stan Deyo:  
 Could I just ask you a question? I hate to sound dumb, but I've heard two explanations for what a Sundance is and accomplishes. Can you tell me what what your Sundance was for?

@@ -1329,7 +1329,7 @@ Well, give me the first hundred thousand, or something.
 Yeah, all right. How did you get picked to be in the Apollo program? I guess that's a good place to begin.
 
 [01:30:22] Edgar Mitchell:  
-Well, I kind of made it my business from 1957 on. After Sputnik went up, I recognized that humans were probably right behind robots, spacecraft, and I wanted to go along. So I started working on it on my credentials in 1957, even before there were man flight much more than a dream. It took me nine years, adding to my test pilot credentials, getting a PhD from MIT, and being involved in space development with the military.
+Well, I kind of made it my business from 1957 on. After Sputnik went up, I recognized that humans were probably right behind robots, spacecraft, and I wanted to go along. So I started working on it on my credentials in 1957, even before there were man flight much more than a dream. It took me 9 years, adding to my test pilot credentials, getting a PhD from MIT, and being involved in space development with the military.
 
 [01:30:56] Art Bell:  
 So it's sort of like you had a list, or you knew what the right stuff was going to be, or was going to require, and you began fulfilling it.

@@ -812,7 +812,7 @@ Let's look at some things that I'm going to give you some elements initially, an
 Yes.
 
 [01:19:01] John Hogue:  
-Now, 40 years later, in 2000, a Democrat, Vice President, eight years in office, runs into the same disputed state in a very close election, and he does not actually step back and let things lie. He protests it. Notice that in approaching 2000 we have a JFK, a John Forbes Kerry. We had a John Fitzgerald Kennedy, forty years or so back. Now it's slightly off, but the element is still there in time. You had a Texan president, Lyndon Baines Johnson, who, on a misunderstanding and a botched intelligence report on the Gulf of Tonkin incident, gets America into Vietnam on the ground and over North Vietnam bombing.
+Now, 40 years later, in 2000, a Democrat, Vice President, 8 years in office, runs into the same disputed state in a very close election, and he does not actually step back and let things lie. He protests it. Notice that in approaching 2000 we have a JFK, a John Forbes Kerry. We had a John Fitzgerald Kennedy, forty years or so back. Now it's slightly off, but the element is still there in time. You had a Texan president, Lyndon Baines Johnson, who, on a misunderstanding and a botched intelligence report on the Gulf of Tonkin incident, gets America into Vietnam on the ground and over North Vietnam bombing.
 
 [01:20:00] Art Bell:  
 You think the Gulf of Tonkin was botched intelligence?

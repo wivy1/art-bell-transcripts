@@ -1472,7 +1472,7 @@ Yes, the oh, I have a question for your guests. Now, I was going to ask you abou
 All right, part of the information war, Charles.
 
 [02:28:46] Charles R. Smith:  
-The U.S. Air Force Red Team, based in South Carolina, ran a exercise two years ago where they were able to penetrate into the power grid of the West Coast and the entire satellite communications network for the military, and they were able to do this in 72 hours. So, if you can think of a professional team in China doing the same thing, yes, you can. I actually published the 305th and the 301st and the second division in PLA military intelligence department. That's one of the reasons why they don't like me is I happen to name names.
+The U.S. Air Force Red Team, based in South Carolina, ran a exercise 2 years ago where they were able to penetrate into the power grid of the West Coast and the entire satellite communications network for the military, and they were able to do this in 72 hours. So, if you can think of a professional team in China doing the same thing, yes, you can. I actually published the 305th and the 301st and the second division in PLA military intelligence department. That's one of the reasons why they don't like me is I happen to name names.
 
 [02:29:28] Art Bell:  
 Right. Your book Deception, I guess, is available online, right?

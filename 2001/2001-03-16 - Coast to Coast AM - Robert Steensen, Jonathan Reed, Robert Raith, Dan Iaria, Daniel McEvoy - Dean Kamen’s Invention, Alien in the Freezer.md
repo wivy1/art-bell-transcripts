@@ -2159,7 +2159,7 @@ Well, it's a considerable risk that this gentleman has come forward with this in
 Dan, we don't know too much about you. What is your background?
 
 [02:55:26] Dan Iaria:  
-My background is in mechanical engineering. I graduated from Purdue University with my bachelor's degree in 1986. A couple years later, I started my own engineering company. Had that for about eight years, and then sold that to a publicly held company.
+My background is in mechanical engineering. I graduated from Purdue University with my bachelor's degree in 1986. A couple years later, I started my own engineering company. Had that for about 8 years, and then sold that to a publicly held company.
 
 [02:55:41] Art Bell:  
 All right. Well, look, you've been a lot closer to this than any of the rest of us, so you've done a lot more investigation. Obviously, you've got documentation on the website, which we're getting a link to right now. It should be up there by now. And I just don't know how to thank you. Is there anything else, Dan, that you'd like to add?

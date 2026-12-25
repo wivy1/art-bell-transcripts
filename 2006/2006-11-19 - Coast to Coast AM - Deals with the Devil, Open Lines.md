@@ -543,7 +543,7 @@ I'm calling about the terrorist attacks and the argument used that we haven't be
 Yeah, that's right.
 
 [01:13:00] Caller 13 (Tara):  
-Well, the first time they hit us, the World Trade Center, rather, was in 1993, and it took 8 years for them to hit us again on 9/11. So the argument that it's been five years and we haven't had another attack here doesn't necessarily. I don't see where that means that us we're keeping them busy over there.
+Well, the first time they hit us, the World Trade Center, rather, was in 1993, and it took 8 years for them to hit us again on 9/11. So the argument that it's been 5 years and we haven't had another attack here doesn't necessarily. I don't see where that means that us we're keeping them busy over there.
 
 [01:13:26] Art Bell:  
 Well, it doesn't. It doesn't absolutely mean it, but certainly 9/11, the success from their point of view of 9/11, would encourage them to hit us harder with something else, perhaps a nuclear or biological weapon, something like that.

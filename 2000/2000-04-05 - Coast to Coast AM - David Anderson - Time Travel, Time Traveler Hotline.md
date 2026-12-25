@@ -977,7 +977,7 @@ That's correct. And I didn't even, honestly, I did not even recognize what I was
 And so, where did you? You're back in private life. Where did you take that research from that point, or how did you proceed from that point?
 
 [00:44:48] David Anderson:  
-Well, we probably spent. I spent probably a good part of, I would say, eight to ten years doing nothing but trying to refine that mathematical model, doing a lot of different research, a lot of different development, and I think the biggest milestone for me was I finally reached a point, I think in the early 1990s, where I realized that some types of time control technology were achievable today. And at that point, I began to fund and launch the Time Travel Research Center in 1995. Okay,
+Well, we probably spent. I spent probably a good part of, I would say, 8 to 10 years doing nothing but trying to refine that mathematical model, doing a lot of different research, a lot of different development, and I think the biggest milestone for me was I finally reached a point, I think in the early 1990s, where I realized that some types of time control technology were achievable today. And at that point, I began to fund and launch the Time Travel Research Center in 1995. Okay,
 
 [00:45:20] Art Bell:  
 You keep saying time control technology. Define for me what you mean by that.

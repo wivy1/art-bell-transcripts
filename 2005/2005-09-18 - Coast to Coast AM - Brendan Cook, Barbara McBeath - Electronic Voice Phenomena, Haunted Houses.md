@@ -152,7 +152,7 @@ And I, one of the things that had happened there, got reports that there was a n
 Well, I did hear a couple of reports, sir, of FEMA coming in and commandeering towers. In other words, taking the antenna that was on them off and putting FEMA antennas up. And every ham operator, I think, understands or should understand that in an emergency of that kind, the federal authorities can come in and commandeer your equipment. I think most of us understand that.
 
 [00:31:34] Caller 5 (Jeff):  
-Yeah, that's standard procedure. I got 29 years working with the Motorola Group out of Baton Rouge. I got laid off about three years ago. I drive a truck now, so I listen to you quite often.
+Yeah, that's standard procedure. I got 29 years working with the Motorola Group out of Baton Rouge. I got laid off about 3 years ago. I drive a truck now, so I listen to you quite often.
 
 [00:31:45] Art Bell:  
 Ah, yes, sir.

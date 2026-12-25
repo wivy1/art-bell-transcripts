@@ -2513,7 +2513,7 @@ Sit behind the desk and go outside of it every now and then.
 How do you feel? How long have you been there?
 
 [02:09:16] Caller 36:  
-See, I've been here since 1990, and before I came here, I was in mainland Japan, in this island for six years. So I've been over here for a long, long time in Japan.
+See, I've been here since 1990, and before I came here, I was in mainland Japan, in this island for 6 years. So I've been over here for a long, long time in Japan.
 
 [02:09:27] Art Bell:  
 How do you feel about coming back? I spent 10 years over there, and it got to the point for me where, if I had not come back to the States, I never would come back. It- I knew I never would come back. It really was that close. I was beginning to go native.
@@ -3634,7 +3634,7 @@ Or '95. I'm sorry. '95.
 Yeah, that's right. '95.
 
 [02:55:08] Caller 49:  
-So that would have made it two years ago.
+So that would have made it 2 years ago.
 
 [02:55:10] Art Bell:  
 That's right.

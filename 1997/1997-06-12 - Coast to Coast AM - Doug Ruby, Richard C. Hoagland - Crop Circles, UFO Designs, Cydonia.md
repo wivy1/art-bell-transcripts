@@ -355,7 +355,7 @@ All right. Well, what I'm trying to say to you is, is from now on this book we a
 Holy smokes!
 
 [00:41:15] Doug Ruby:  
-And I allude to and explain in the back what we're looking at here, at where I was at that time two years ago, what this power plant was, what was coming at me at looking at that early stage, and what I came up, what has happened is, many people I talked to said, Doug, I really love the book, I saw it slammed together about three quarters of the way through it. It took that long, but I stayed with it. But I want you, I want to see it. Show me, and I'm going. My God, you think I have a trillion dollars? But it is not going to cost that much.
+And I allude to and explain in the back what we're looking at here, at where I was at that time 2 years ago, what this power plant was, what was coming at me at looking at that early stage, and what I came up, what has happened is, many people I talked to said, Doug, I really love the book, I saw it slammed together about three quarters of the way through it. It took that long, but I stayed with it. But I want you, I want to see it. Show me, and I'm going. My God, you think I have a trillion dollars? But it is not going to cost that much.
 
 [00:41:53] Art Bell:  
 Let me make a suggestion. One thing that you could do that, one way to show people. Since you're equipped to do it, if you have a video camera, which I would bet you do, what would stop you from doing a video and then turning that into an AVI file that we could allow people to download and actually see this process underway?

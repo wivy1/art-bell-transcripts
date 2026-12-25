@@ -1506,7 +1506,7 @@ It's been a great experiment night. My guest is Richard C. Hoagland. We're talki
 Once again, to the dark, tall mountains of New Mexico in the middle of the night, and Richard C. Hoagland, Dan Goldin has resigned. Were you surprised when you heard that?
 
 [02:29:16] Richard C. Hoagland:  
-Yes, I did. Well, there was no warning. We have known that he was thinking about it. That there had been, you know, discussions that he'd been there 10 years. He'd served through three presidents. You know, George Senior, Clinton, and then George Junior. Right. In fact, he said the other day, very ironically, at his own farewell press conference, that he'd served what was it, nine months and twenty days under Senior President Bush, and nine months twenty seven days under the current President Bush, and he thought that was good bookends for a career.
+Yes, I did. Well, there was no warning. We have known that he was thinking about it. That there had been, you know, discussions that he'd been there 10 years. He'd served through three presidents. You know, George Senior, Clinton, and then George Junior. Right. In fact, he said the other day, very ironically, at his own farewell press conference, that he'd served what was it, nine months and 20 days under Senior President Bush, and nine months 27 days under the current President Bush, and he thought that was good bookends for a career.
 
 [02:29:53] Art Bell:  
 I'm not even going to ask you to comment on that. I know exactly what you think of that.

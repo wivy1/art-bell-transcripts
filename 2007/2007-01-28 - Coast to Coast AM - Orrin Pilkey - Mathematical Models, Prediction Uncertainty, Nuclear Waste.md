@@ -350,7 +350,7 @@ It's good to hear your voice. Just had a brought up what a little bit of what th
 Now let me tell you, there was a time when I would have laughed at all that. That time is not now, Pete. I kind of believe it.
 
 [00:30:14] Caller 7 (Pete):  
-Yeah, with what you've, you know, all your past interviews with the Hopi tribe, and you know, I think people are starting to realize there's a few that have taught, you know, other people how to look for things. That what happened in Indonesia two years ago with the tsunami, all the natives that fled to higher ground, just like the animals. I think people as a whole. By the way, I want to say hello to all the troops, and we love you. And you know, there's a lot of us that still know what's going on, and you know,
+Yeah, with what you've, you know, all your past interviews with the Hopi tribe, and you know, I think people are starting to realize there's a few that have taught, you know, other people how to look for things. That what happened in Indonesia 2 years ago with the tsunami, all the natives that fled to higher ground, just like the animals. I think people as a whole. By the way, I want to say hello to all the troops, and we love you. And you know, there's a lot of us that still know what's going on, and you know,
 
 [00:30:46] Art Bell:  
 You were in the service?

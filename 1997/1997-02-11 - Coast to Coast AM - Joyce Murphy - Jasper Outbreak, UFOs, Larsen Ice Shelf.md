@@ -4069,7 +4069,7 @@ And Sam Donaldson and Walter Cronkite have got wind of this, but they don't know
 Well, I don't know how he could have done that because it was originally instituted, this U.S. Code, back in the '50s, and Bill Clinton was just a political gleam in somebody's eye. So how could he have done that?
 
 [03:20:26] Caller 49 (Horace):  
-No, according to what they've been talking about, it was passed two years ago.
+No, according to what they've been talking about, it was passed 2 years ago.
 
 [03:20:33] Art Bell:  
 No.

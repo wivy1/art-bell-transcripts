@@ -86,7 +86,7 @@ Well, what happened with the property? Well, yeah, I mean, okay, we'll give you 
 Thank you, thank you, good.
 
 [00:05:01] Mel Waters:  
-Okay, basically, this was back in '97, so this was five years ago, almost. Yes. That I sent a fax to the show here, and basically, I described what I had done about this hole and how I lowered some fishing line into it because, quite frankly, for years and years and years and years and years, people were dumping stuff into the holes. I'm talking refrigerators. I'm talking dead animals. My favorite thing to toss in there was TV picture tubes. But no matter what we tossed in there, we never heard anything hit bottom.
+Okay, basically, this was back in '97, so this was 5 years ago, almost. Yes. That I sent a fax to the show here, and basically, I described what I had done about this hole and how I lowered some fishing line into it because, quite frankly, for years and years and years and years and years, people were dumping stuff into the holes. I'm talking refrigerators. I'm talking dead animals. My favorite thing to toss in there was TV picture tubes. But no matter what we tossed in there, we never heard anything hit bottom.
 
 [00:05:38] Art Bell:  
 Let me stop you for just one second, Mel. Do you have a Bible?

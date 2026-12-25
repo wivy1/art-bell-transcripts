@@ -410,7 +410,7 @@ It's called a powered lift pilot's license, but it still would be, you know, sim
 But once the sky was organized, as you put it, I would presume nothing, perhaps more complicated or just a little more complicated than a regular driver's license.
 
 [00:46:04] Paul Moller:  
-Well, I'd say less complicated because really all you got to do is know the number system so you know to put in the number that you want to get to. And again, I'm talking about you know a few years down the road, you'll be flying around in this much sooner than that, of course, because the highway system will not be fully developed for at least somewhere between five and ten years.
+Well, I'd say less complicated because really all you got to do is know the number system so you know to put in the number that you want to get to. And again, I'm talking about you know a few years down the road, you'll be flying around in this much sooner than that, of course, because the highway system will not be fully developed for at least somewhere between 5 and 10 years.
 
 [00:46:26] Art Bell:  
 Now, what would you think the normal altitude? I'm bouncing questions from the computer here again. The normal altitude, cruising altitude for the Skycar would be.

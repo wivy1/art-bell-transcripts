@@ -617,7 +617,7 @@ That's all right.
 I released. I released the the actual formula to debug this to decode it. Okay. The formula is one formula, not two. And when you when you plug it in, you realize, whoa, this guy really did do it for 11 days in a row.
 
 [00:52:40] Art Bell:  
-So you hit. You're you're claiming you hit a lottery or lotteries eleven days in a row.
+So you hit. You're you're claiming you hit a lottery or lotteries 11 days in a row.
 
 [00:52:46] Aaron C. Donahue:  
 That's correct. And recently, I did it in Japan for 10 days in a row.

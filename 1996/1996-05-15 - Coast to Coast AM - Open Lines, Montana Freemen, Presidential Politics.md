@@ -2848,7 +2848,7 @@ Yeah, this is Mike from Glendale, California, on seven ninety. K
 A B C.
 
 [02:47:17] Caller 46 (Mike):  
-Yeah, I would if I were to talk to the Freemen, I'd say. say Freemen, it's time to pack it in. You've captured some media attention. You've made your point. Now come out. You're looking at five to ten years, possibly. At least you get a big trial, book deal, some credibility, a forum for your politics. If you stay in there, you're accomplishing nothing. You're just a group of nobodies with nothing going for them. Who wants to crash bird to cover your tracks?
+Yeah, I would if I were to talk to the Freemen, I'd say. say Freemen, it's time to pack it in. You've captured some media attention. You've made your point. Now come out. You're looking at 5 to 10 years, possibly. At least you get a big trial, book deal, some credibility, a forum for your politics. If you stay in there, you're accomplishing nothing. You're just a group of nobodies with nothing going for them. Who wants to crash bird to cover your tracks?
 
 [02:47:47] Art Bell:  
 Yeah. Thanks, y'all. You know, I I generally agree with that. It's time to come out. You know what? Let's think about it for a second. Your case will be watched and followed by the patriot community. They will see to it you are not railroaded. You'll get a fair trial. Stay in there. You're risking your women, your children, your life, the possibility of a civil war. Is that what you want? I can't believe that. I don't believe that. It's gone long enough. Don't make the government do what it inevitably is going to have to do with the attendant risks to life, yours, theirs, and frankly, ours. East of the Rockies, you're on the air. Hi.

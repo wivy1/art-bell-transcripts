@@ -274,7 +274,7 @@ Oh yes, she died quite recently. She was murdered by a photographer, and the pho
 No, but well, let's see. Do I? I do remember. Anyway, it's not important. Go right ahead. All right.
 
 [00:25:16] Caller 5 (Robert):  
-Well, you see, I had met her five years previously, but I was haunted by her in 1973 when I was in the Air Force. I would be in formation. There'd be several thousand of us in formation going to tech school, and all of a sudden, the entire formation was called to a halt while all the big NCOs and officers came up to look at me, and I'm standing there wearing a cute little cheerleader outfit with pom-poms in my hand, and the airman behind me is rubbing my behind. And I, after that, my life was a living heck, and I couldn't understand it. Anyway,
+Well, you see, I had met her 5 years previously, but I was haunted by her in 1973 when I was in the Air Force. I would be in formation. There'd be several thousand of us in formation going to tech school, and all of a sudden, the entire formation was called to a halt while all the big NCOs and officers came up to look at me, and I'm standing there wearing a cute little cheerleader outfit with pom-poms in my hand, and the airman behind me is rubbing my behind. And I, after that, my life was a living heck, and I couldn't understand it. Anyway,
 
 [00:25:57] Art Bell:  
 Well, I remember boot camp real well, and people like you, if you were really in that outfit, you know, it's like you went home the next day. You're that was a ticket home, so there can't possibly be more to this story. Oh, very funny. Well, there can't be, except to say, that in boot camp, a lot of us in our minds' eyes saw cheerleaders.
@@ -862,7 +862,7 @@ Well, this has to do with the ghost because did you know Somewhere in Time was r
 Yes, it was actually down near you. Yeah, I know all about that.
 
 [01:00:40] Caller 12 (JD):  
-And that's a haunted hotel. They have a room shut down, but that's not my story. I am from Hollywood originally, and when I was about 20, I'm 34 now. This girlfriend of mine was had a very successful father who bought a mansion up in the Hollywood Hills, and it had been empty for about I don't know eight to ten years or so, whatever. And the first night he bought it, he was very excited. He told his daughter, and we went to go check it out, and it had a pool. And I'm a swimmer guy, you know, from Hollywood. Anyway, it was a really creepy pool because all the plants and everything had kind of overgrown, and it was a black bottom pool.
+And that's a haunted hotel. They have a room shut down, but that's not my story. I am from Hollywood originally, and when I was about 20, I'm 34 now. This girlfriend of mine was had a very successful father who bought a mansion up in the Hollywood Hills, and it had been empty for about I don't know 8 to 10 years or so, whatever. And the first night he bought it, he was very excited. He told his daughter, and we went to go check it out, and it had a pool. And I'm a swimmer guy, you know, from Hollywood. Anyway, it was a really creepy pool because all the plants and everything had kind of overgrown, and it was a black bottom pool.
 
 [01:01:29] Art Bell:  
 Yeah.
@@ -1042,7 +1042,7 @@ How are you tonight?
 Fine.
 
 [01:10:09] Caller 14 (Andy):  
-Good. Got a story about a glowing tombstone. Up in Michigan. Oh, it's really good. Up in Michigan, you know, each town has their little local legends. There was a story about off at 100th Street out in Byron Center. There's this little cemetery, and they say, "Well, there's a glowing tombstone in it." And I remember in high school going out here, and yeah, you'd see it glow. And through the years, it had vandals. One year, some kids took the stone. Well, the Post Farm family that maintains the yard replaced the headstone, and my friend Mark that still lives up there said every year around Halloween, there's a big attraction, a big group of people that go out there. But anyway, it only glows during a full moon on a clear night. Sounds crazy. Well, I had vacation three years ago, and when I went up there,
+Good. Got a story about a glowing tombstone. Up in Michigan. Oh, it's really good. Up in Michigan, you know, each town has their little local legends. There was a story about off at 100th Street out in Byron Center. There's this little cemetery, and they say, "Well, there's a glowing tombstone in it." And I remember in high school going out here, and yeah, you'd see it glow. And through the years, it had vandals. One year, some kids took the stone. Well, the Post Farm family that maintains the yard replaced the headstone, and my friend Mark that still lives up there said every year around Halloween, there's a big attraction, a big group of people that go out there. But anyway, it only glows during a full moon on a clear night. Sounds crazy. Well, I had vacation 3 years ago, and when I went up there,
 
 [01:10:58] Art Bell:  
 Wait a minute, wait a minute, let me understand this. They replaced the headstone?

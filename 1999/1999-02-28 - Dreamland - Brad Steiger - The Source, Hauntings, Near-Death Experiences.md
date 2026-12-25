@@ -408,7 +408,7 @@ This is Scoot on KOMO News Talk 1000. All things that fly, even the birds, are h
 Newstalk 1000. KOMO, Seattle. Fisher Broadcasting. The best news. Plus traffic every 6 minutes in the morning. On KOMO, Newstalk 1000. Seattle's news, traffic and weather station.
 
 [00:52:09] Catherine Smith:  
-From ABC News. I'm Catherine Smith, marking the end of the Persian Gulf War eight years ago today, under a light rain and an overcast sky, about 300 people gathered at Arlington National Cemetery to pay tribute to the 400 Americans who did not come home. Gulf War Commander, retired General Norman Schwarzkopf told them,
+From ABC News. I'm Catherine Smith, marking the end of the Persian Gulf War 8 years ago today, under a light rain and an overcast sky, about 300 people gathered at Arlington National Cemetery to pay tribute to the 400 Americans who did not come home. Gulf War Commander, retired General Norman Schwarzkopf told them,
 
 [00:52:32] Norman Schwarzkopf:  
 "Freedom is not a cost-free product. Freedom is bought and paid for over and over and over again."

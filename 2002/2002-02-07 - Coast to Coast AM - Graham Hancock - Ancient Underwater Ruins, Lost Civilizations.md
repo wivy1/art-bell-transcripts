@@ -831,7 +831,7 @@ All right. Well, maybe you can describe
 To answer your question, very difficult for archaeologists to accommodate themselves to this. So the first and the first thing we're going to see is several years of intense, critical focus on these finds, to see if they can be dismissed. That will be the first thing that happens.
 
 [01:28:08] Art Bell:  
-But if everybody, if it's confirmed, and we're now five or ten years later-
+But if everybody, if it's confirmed, and we're now 5 or 10 years later-
 
 [01:28:14] Graham Hancock:  
 Yeah.

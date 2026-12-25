@@ -2428,7 +2428,7 @@ Maybe we ought to call him Fastfoot.
 [02:51:59] Caller 24:  
 Yeah, but, you know, the UFO thing. You know, I think there's a relationship between the two.
 
-And a related story in 1984, which about six years later, friends of mine on the mountain, David and Wendy, they found a human hand in their in their dog pen.
+And a related story in 1984, which about 6 years later, friends of mine on the mountain, David and Wendy, they found a human hand in their in their dog pen.
 
 [02:52:19] Art Bell:  
 Bad.

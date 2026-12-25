@@ -977,7 +977,7 @@ I'm in North Central Pennsylvania, about two hours from where 93 went down.
 Yes, sir.
 
 [01:11:39] Caller 21 (Don):  
-I retired from the military in 1985, and a large focus of my last four years was toward this sort.
+I retired from the military in 1985, and a large focus of my last 4 years was toward this sort.
 
 [01:11:59] Art Bell:  
 Do the wild thing at 775-727-1295. I can't allow you to give your last name on the air. We don't allow them on the air. I'm sorry. So let's start again. Your first name is

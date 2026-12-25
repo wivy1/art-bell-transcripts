@@ -113,7 +113,7 @@ Then after I was done the Deadly Innocence investigation, I finally curiosity go
 Doctor, backtracking for just one second, I've never heard. How did Doctor Acker get infected? He
 
 [00:10:42] Leonard G. Horowitz:  
-Got infected. I believe 1985. He was had a sex partner who was HIV positive, and that sex partner, after the affair, called Doctor Acker, told him that he was HIV positive and that Doctor Acker should get tested. And Doctor Acker lived. That's one of his traits: in denial, and so he never did get tested until it was December 18, October 8, 1987, was when he first really realized. He he waited two years at least.
+Got infected. I believe 1985. He was had a sex partner who was HIV positive, and that sex partner, after the affair, called Doctor Acker, told him that he was HIV positive and that Doctor Acker should get tested. And Doctor Acker lived. That's one of his traits: in denial, and so he never did get tested until it was December 18, October 8, 1987, was when he first really realized. He he waited 2 years at least.
 
 [00:11:14] Art Bell:  
 I see. Fascinating. let's let's backtrack before we begin talking about the origin a little bit. I've got a piece of material on you here, and it says, "Sure, AIDS came from African monkeys, but what they don't tell you is what they did to the monkeys." And I was curious what that meant.
@@ -1433,7 +1433,7 @@ Good morning, Doctor Horowitz.
 Good morning.
 
 [01:47:04] Caller 9:  
-I started to say I've enjoyed this show, but that's that's kind of the wrong phrase. Yeah, the wrong phrase. I mean, it's been very enlightening, but some of the most horrifying, I guess, news that I've heard as long as I can remember. I was diagnosed in 1986 with Epstein-Barr virus. I suffered for probably about six years with so many kinds of symptoms. I mean, it is too long to go into. I was retested in 1994. Still showed symptoms of chronic mononucleosis, Epstein-Barr, and back in 86 when I was first diagnosed. I guess they didn't really know as much as they do now. It was back before it was called chronic fatigue. To my knowledge, I mean, I you know when I asked the doctor how I contracted this, he was like, "You know, well, this germ is, or this virus is present in water. It's everywhere. You know, your immune system must have just been at a low, and and it hit you." Yeah, it's
+I started to say I've enjoyed this show, but that's that's kind of the wrong phrase. Yeah, the wrong phrase. I mean, it's been very enlightening, but some of the most horrifying, I guess, news that I've heard as long as I can remember. I was diagnosed in 1986 with Epstein-Barr virus. I suffered for probably about 6 years with so many kinds of symptoms. I mean, it is too long to go into. I was retested in 1994. Still showed symptoms of chronic mononucleosis, Epstein-Barr, and back in 86 when I was first diagnosed. I guess they didn't really know as much as they do now. It was back before it was called chronic fatigue. To my knowledge, I mean, I you know when I asked the doctor how I contracted this, he was like, "You know, well, this germ is, or this virus is present in water. It's everywhere. You know, your immune system must have just been at a low, and and it hit you." Yeah, it's
 
 [01:48:11] Leonard G. Horowitz:  
 Garbage.

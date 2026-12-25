@@ -2170,7 +2170,7 @@ Well, okay. Do I have time to relate to your listeners what what my experience h
 If you can do it quickly,
 
 [02:37:02] Caller 24 (Terry):  
-Okay. I had a motorcycle accident in '81, and I fractured my L3 vertebrae, and they put hardware in, and they took them out two years later. And sometimes in the '90s, the vertebrae broke down, refractured.
+Okay. I had a motorcycle accident in '81, and I fractured my L3 vertebrae, and they put hardware in, and they took them out 2 years later. And sometimes in the '90s, the vertebrae broke down, refractured.
 
 [02:37:22] Art Bell:  
 Right.

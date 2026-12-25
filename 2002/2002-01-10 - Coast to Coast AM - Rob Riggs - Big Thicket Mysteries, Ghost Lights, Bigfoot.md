@@ -131,7 +131,7 @@ Yes, sir. The way I got started on this, Art, is that I grew up in a little town
 Right.
 
 [00:07:36] Rob Riggs:  
-And Sour Lake is within about 3 miles of the boundary of the park. And I grew up hearing the stories from the time I was about 10 years old. I remember stories about a naked, hairy, wild man having been seen in Hardin County. It was reported in the newspaper, the Kountze News, which I ultimately grew up to have my first newspaper job working for that actual paper. I remember the articles, and when I wrote the book, I went back and researched and got the articles, and they were in 1952, which, incidentally, is about six years before the Bigfoot stories became popularized in California. Nobody ever heard the term Bigfoot that far back.
+And Sour Lake is within about 3 miles of the boundary of the park. And I grew up hearing the stories from the time I was about 10 years old. I remember stories about a naked, hairy, wild man having been seen in Hardin County. It was reported in the newspaper, the Kountze News, which I ultimately grew up to have my first newspaper job working for that actual paper. I remember the articles, and when I wrote the book, I went back and researched and got the articles, and they were in 1952, which, incidentally, is about 6 years before the Bigfoot stories became popularized in California. Nobody ever heard the term Bigfoot that far back.
 
 [00:08:27] Art Bell:  
 So what they in the newspaper stories and even now you referred to this as a wild man.

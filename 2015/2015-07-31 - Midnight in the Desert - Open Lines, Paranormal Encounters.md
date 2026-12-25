@@ -678,7 +678,7 @@ Thank you. Well, that being said and done, as I say, I remember the reply that F
 Well, I don't remember him referring to a specific thing.
 
 [00:43:05] Caller 6 (Jack):  
-No, I know, I know, but vaguely, vaguely, do you recall that him that they were that he did make reference to, and you can correct me if I'm wrong, or that might be now, mind you, that they were observing something that would be of some great importance in five to ten years in the future?
+No, I know, I know, but vaguely, vaguely, do you recall that him that they were that he did make reference to, and you can correct me if I'm wrong, or that might be now, mind you, that they were observing something that would be of some great importance in 5 to 10 years in the future?
 
 [00:43:19] Art Bell:  
 No, I don't remember that detail. I remember, the Vatican was watching for something. Now I'm not sure what that something was, frankly, why?
@@ -690,7 +690,7 @@ And I can tell you this, sir. I am- you can't believe how yeah I'm calming down.
 Okay. What do you think they were looking for?
 
 [00:43:43] Caller 6 (Jack):  
-I don't necessarily know, and I'm not going to get theological or being in theology and complicate a wonderful conversation that I am enjoying myself, mind you. But what I'm trying to say, sir, is it was almost prophetic. He said within five to ten years into the future, this would be of some relevance. Okay. Well, in 2007, the Vatican had a conference with certain representatives of the Jesuit order from Mount Graham.
+I don't necessarily know, and I'm not going to get theological or being in theology and complicate a wonderful conversation that I am enjoying myself, mind you. But what I'm trying to say, sir, is it was almost prophetic. He said within 5 to 10 years into the future, this would be of some relevance. Okay. Well, in 2007, the Vatican had a conference with certain representatives of the Jesuit order from Mount Graham.
 
 [00:44:10] Art Bell:  
 Right.

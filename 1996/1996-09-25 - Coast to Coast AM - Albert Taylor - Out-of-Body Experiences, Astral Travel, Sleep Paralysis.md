@@ -613,7 +613,7 @@ You mean reincarnation?
 Yeah.
 
 [00:49:53] Albert Taylor:  
-Oh, definitely, definitely. And I didn't believe this six years ago. I didn't even believe it four years ago. But definitely through the out-of-body experience and the other non physical realities that I have experienced, it has slowly opened my mind to this. I mean, opened my understanding to what we really are. We're very we're timeless, and we and which is wonderful because if you think about it, to me, life without reincarnation is like a stage play with only one act. There just isn't enough time for character development.
+Oh, definitely, definitely. And I didn't believe this 6 years ago. I didn't even believe it 4 years ago. But definitely through the out-of-body experience and the other non physical realities that I have experienced, it has slowly opened my mind to this. I mean, opened my understanding to what we really are. We're very we're timeless, and we and which is wonderful because if you think about it, to me, life without reincarnation is like a stage play with only one act. There just isn't enough time for character development.
 
 [00:50:24] Art Bell:  
 That's a great line. All right, listen, Al, relax, take it easy. We'll come back and open up after the top of the hour.
@@ -1144,7 +1144,7 @@ No, you don't need it, and as a matter of fact, you don't need the astral body. 
 Is this you know? Normally we'd say don't try this at home. I think we're saying now this is something you can try at home. Could somebody from listening to you tonight, somebody who's been having sleep paralysis? After hearing what you've had to say and will say, could they try it based on that motivation?
 
 [01:49:38] Albert Taylor:  
-Oh yeah, definitely, definitely. My mother did it. She's at 74 years old. She did it and had a wonderful experience with her guardian angel. That's what she calls it, and she's still very very enthusiastic about it. And she's lived her whole life with this paralysis, dreading it up until four years ago. Now she loves it. So yes, if someone wake, if someone goes to sleep tonight and they find themselves in the paralysis, if you can remember not to panic and if you can remember not to try to fight your way out of it and let go and just relax and think about floating upward, I'd say 99% of the time you will have a wonderful eye-opening experience.
+Oh yeah, definitely, definitely. My mother did it. She's at 74 years old. She did it and had a wonderful experience with her guardian angel. That's what she calls it, and she's still very very enthusiastic about it. And she's lived her whole life with this paralysis, dreading it up until 4 years ago. Now she loves it. So yes, if someone wake, if someone goes to sleep tonight and they find themselves in the paralysis, if you can remember not to panic and if you can remember not to try to fight your way out of it and let go and just relax and think about floating upward, I'd say 99% of the time you will have a wonderful eye-opening experience.
 
 [01:50:18] Art Bell:  
 Will it begin the moment you consciously say, "All right, I'm gonna, I'm gonna go with it. I'm, I, I want to come up and I want to go out of my body." Is that when it will begin, or is there a further period of kind of panicked, hard breathe, paralyzed state you've got to go through before it begins?
@@ -2236,7 +2236,7 @@ Okay, that's interesting.
 You haven't lost any control. You just forgot you did.
 
 [03:39:13] Caller 11 (Christy):  
-All right. Can I ask one more question? Yes. Okay. Since then, since that happened, it scared the hell out of me, and I kept myself from having it. And that was two years ago, and I haven't had one since. But recently, I've began having the paralysis again, and I've made myself wake up because I'm scared that that's going to happen again.
+All right. Can I ask one more question? Yes. Okay. Since then, since that happened, it scared the hell out of me, and I kept myself from having it. And that was 2 years ago, and I haven't had one since. But recently, I've began having the paralysis again, and I've made myself wake up because I'm scared that that's going to happen again.
 
 [03:39:32] Albert Taylor:  
 Mm-hmm. Well, just. Are you finished?
@@ -2395,7 +2395,7 @@ Hi, Mary.
 Hi, Mary.
 
 [03:45:53] Caller 15 (Mary):  
-Hi. I want to share an experience with you that my daughter had eight years ago. She was five years old, and her father had passed away. And one morning she woke up, and she said, "Mommy, I went flying last night."
+Hi. I want to share an experience with you that my daughter had 8 years ago. She was five years old, and her father had passed away. And one morning she woke up, and she said, "Mommy, I went flying last night."
 
 [03:46:06] Caller 15 (Mary):  
 And I do this all the time, so I understood what was going on.
