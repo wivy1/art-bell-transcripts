@@ -519,7 +519,7 @@ Thank you.
 I wanted to ask you: Had you heard of a musical group called Shadowfax? Shadowfax. They kind of are similar to Cusco, but they've been around since like early '80s, I believe.
 
 [00:42:00] Art Bell:  
-No, but I'd love to hear them. If they're anything like Cusco, I'd love to hear them. Yeah. Because I've never-I've never heard anything quite like Cusco.
+No, but I'd love to hear them. If they're anything like Cusco, I'd love to hear them. Yeah. Because I've never heard anything quite like Cusco.
 
 [00:42:08] Caller 8:  
 Yeah, they were when they started out. They were pretty much just, I guess you'd call it, new age music, but they've kind of branched out more into jazz fusion and stuff like that. But their early work is a lot, you know, really reminiscent of Cusco.
