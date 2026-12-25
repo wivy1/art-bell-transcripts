@@ -1228,7 +1228,7 @@ Yes, from a theoretical standpoint, there is a kind of encryption that can't be 
 [01:46:44] Art Bell:  
 Uncrackable. All right, hold it right there. Lauren Weinstein is my guest. Only in America. Maybe not just in America anymore. Maybe it's all worldwide.
 
-[01:47:08] Ross Mitchell:  
+[01:47:08] Ross Mitchell (recording):  
 Subscribe to After Dark. Call toll free 1-888-727-5505. 727-5505. We'll see you next time. Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:06] Art Bell:  

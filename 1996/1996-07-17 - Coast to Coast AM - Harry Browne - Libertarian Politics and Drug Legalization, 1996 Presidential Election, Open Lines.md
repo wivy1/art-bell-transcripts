@@ -904,7 +904,7 @@ Exactly. Well,
 It's possible, but I wouldn't have gone through all of this the last two years and what I'm going to have to go through the next four months just to be faced down by some faceless person stepping out of a closet.
 
 [02:02:14] Art Bell:  
-Well, you're close enough to to know, probably, maybe whether such a thing really exists, such a power structure behind whoever apparently is in charge. Do you tend to dismiss that, or do you embrace that?
+Well, you're close enough to know, probably, maybe whether such a thing really exists, such a power structure behind whoever apparently is in charge. Do you tend to dismiss that, or do you embrace that?
 
 [02:02:29] Harry Browne:  
 No, I do tend to dismiss it, and I hope I don't lose a great quantity of our listeners in saying that it is the structure itself that is the conspiracy, not the people behind it. There, there are no people behind the curtain any more than the Wizard of Oz was was a real entity.

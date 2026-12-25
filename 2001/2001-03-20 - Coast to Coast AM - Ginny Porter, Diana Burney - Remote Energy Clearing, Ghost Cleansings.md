@@ -230,7 +230,13 @@ Yeah, I know. I know.
 Uh huh. But then the radio would be going off.
 
 [00:24:28] Caller 4:  
-Oh. Oh. It is you. Okay. I'm calling from Florida, and I agree with you totally about the power situation, and it really angers me. You know, we live out in the country, and we have about five acres, and right before Y2K. I called a solar company. Good for you. And had yeah, but unfortunately, to do my house would have cost me about $30,000. Yep. So it's incredibly expensive.
+Oh. Oh. It is you. Okay. I'm calling from Florida, and I agree with you totally about the power situation, and it really angers me. You know, we live out in the country, and we have about five acres, and right before Y2K. I called a solar company. Good for you. And had yeah, but unfortunately, to do my house would have cost me about $30,000.
+
+[00:24:56] Art Bell:  
+Yep.
+
+[00:24:56] Caller 4:  
+So it's incredibly expensive.
 
 [00:24:58] Art Bell:  
 Yeah, if you want to, you know, people have no idea how much power they really draw. The fact of the matter is, they draw a lot of power. That's right. And if you want to put in enough alternative energy to really take care of everything, yeah, you're spending thirty or forty grand. Well, and the average person absolutely can't do that. However, ma'am, they can do something a little less. You don't have to power your whole house. Mm-hmm. You can get a solar panel, an inverter, which will supply probably cleaner power than the electric company sends you, and you can partially subsidize what's happening at your house for a whole lot less money.

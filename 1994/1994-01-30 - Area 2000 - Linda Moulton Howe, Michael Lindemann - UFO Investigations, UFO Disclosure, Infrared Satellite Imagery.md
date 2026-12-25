@@ -491,7 +491,7 @@ It's as though every day the news tops itself with some spectacular I call them 
 In other words, the news we're almost numb, and if it were to suddenly come over the radio that the aliens have landed, I think that people would be able to take that sort of news delivered in that manner, but not not the kind of thing that you just set up, not the scenario you set up. If a gray walks through the wall, I think I'd react just the way you suggested you would.
 
 [00:42:44] Michael Lindemann:  
-Yeah, and I think, I think you're right. If it came across on the radio or the television as news, if a person were looking around and their immediate reality were unchanged, but the news was saying we got aliens on the on the White House lawn or whatever nonsense they came up with, I think there would be. I think the initial reaction would be a lot of curiosity, a lot of wonder, a lot of.
+Yeah, and I think, I think you're right. If it came across on the radio or the television as news, if a person were looking around and their immediate reality were unchanged, but the news was saying we got aliens on the White House lawn or whatever nonsense they came up with, I think there would be. I think the initial reaction would be a lot of curiosity, a lot of wonder, a lot of.
 
 [00:43:09] Art Bell:  
 Everybody'd run, turn on CNN to see it.
@@ -992,9 +992,9 @@ Yes.
 How do you think it's going to be greeted? Since it represents a lot of documentation, how's it going to be greeted in the scientific community? Do you think?
 
 [01:25:09] Michael Lindemann:  
-Well, it's interesting because one of the people that she showed it to was an eminent scientist who who took it very very seriously. He was not at all predisposed to believe this stuff, but when he looked at it, he said, "My lord, this is you know this is very impressive and it's very depressing." he said. In effect, that wasn't the exact word, but he said, "This gives me the impression of a very unfriendly universe."
+Well, it's interesting because one of the people that she showed it to was an eminent scientist who took it very very seriously. He was not at all predisposed to believe this stuff, but when he looked at it, he said, "My lord, this is you know this is very impressive and it's very depressing." he said. In effect, that wasn't the exact word, but he said, "This gives me the impression of a very unfriendly universe."
 
-And, but I think what that points up is that it it is profoundly impressive and will indeed cause people to stop and look and assess.
+And, but I think what that points up is that it is profoundly impressive and will indeed cause people to stop and look and assess.
 
 Now Linda was quite shocked, as a matter of fact, when this man, I believe, I don't want to be out of line here, but I think it was Fred Alan Wolf who did that. Linda was quite dismayed, actually, that that Dr. Wolf's assessment was that this demonstrated, you know, a kind of a malignant kind of force operating in the world.
 

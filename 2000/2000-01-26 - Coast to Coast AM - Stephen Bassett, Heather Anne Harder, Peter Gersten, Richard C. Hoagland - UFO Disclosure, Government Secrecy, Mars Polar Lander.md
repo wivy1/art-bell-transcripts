@@ -2153,7 +2153,13 @@ All right, here's
 All fits together. Now this guy had no way of knowing that Hubble was even part of our scenario.
 
 [02:50:41] Art Bell:  
-Gotcha. This is getting really intriguing. Let me continue with what this man wrote. Two, under a conspiracy scenario where a covert group had sufficient control to divert active control of the spacecraft away from the main group upon initial landing, why would the covert group not have sufficient control now to prevent the issuance of the main group of a UHF transmission command, which Richard indicates has now resulted in the reception of a second UHF signal.
+Gotcha.
+
+[02:50:42] Richard C. Hoagland:  
+This is getting really intriguing.
+
+[02:50:44] Art Bell:  
+Let me continue with what this man wrote. Two, under a conspiracy scenario where a covert group had sufficient control to divert active control of the spacecraft away from the main group upon initial landing, why would the covert group not have sufficient control now to prevent the issuance of the main group of a UHF transmission command, which Richard indicates has now resulted in the reception of a second UHF signal.
 
 [02:51:11] Richard C. Hoagland:  
 Well, we have said from all along that the only reason that the covert group has been winning is that the honest guys weren't even aware they were in the game. Right. And as soon as you, and particularly we, on your show, raise again and again the suspicion, it doesn't take much to begin to look around and ask questions. It's only when you don't even know you're being hornswoggled that you can be hornswoggled. So what I think has happened between December and now is that the good guys, the honest guys, are beginning to reassert control.
