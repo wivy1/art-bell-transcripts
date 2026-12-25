@@ -630,7 +630,7 @@ Okay, well here's the thing: the last time we had a solar minimum that looked ki
 [01:31:12] Peter Ward:  
 Yeah, it's very scary, isn't it?
 
-[01:31:14] Art Bell:  
+[01:31:13] Art Bell:  
 Yeah, it is.
 
 [01:31:14] Peter Ward:  

@@ -514,11 +514,8 @@ Well, I was compelled to call you. I was wanting to talk a little bit about the 
 [01:11:04] Art Bell:  
 All right. How are you managing to hear us? We're not on yet in Las Vegas. Pardon me.
 
-[01:11:09] Caller 9 (Terry):  
-I
-
-[01:11:10] Art Bell:  
-Was wondering how you're managing to hear us. We're not on yet in Las Vegas.
+[01:11:09] Art Bell:  
+I was wondering how you're managing to hear us. We're not on yet in Las Vegas.
 
 [01:11:13] Caller 9 (Terry):  
 Well, I borrowed this radio from my friend that is getting the signal. I don't know how he's getting it, but we're getting it. Good. He was originally from the Phoenix area.

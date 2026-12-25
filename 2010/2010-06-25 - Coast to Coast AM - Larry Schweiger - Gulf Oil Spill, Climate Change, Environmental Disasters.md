@@ -724,7 +724,7 @@ I know. I know.
 It's devastating in every sense of the word, and this helpless feeling is just really maddening. And-
 
 [02:14:04] Art Bell:  
-Okay, you know, that's a- Okay, excellent point. Larry, what does any ind- What can any individual do right now? Is there anything realistically that anybody can do? I can hear the frustration in her voice, and I share it.
+Okay, you know, that's a- Okay, excellent point. Larry, what does any- What can any individual do right now? Is there anything realistically that anybody can do? I can hear the frustration in her voice, and I share it.
 
 [02:14:22] Larry Schweiger:  
 I hear that as well, and I have to say that the you know if you look back over time, I mean I remember back in the '80s being very, very troubled by acid rain and its damage on our landscape, and we went to Senator John Heinz and others, and Senator Heinz took this up for us, but we had to marshal the public to be a part of the solution, and I'm pleased to say that we were able to get an acid rain bill passed, and today we have reduced that problem by more than 50%.
