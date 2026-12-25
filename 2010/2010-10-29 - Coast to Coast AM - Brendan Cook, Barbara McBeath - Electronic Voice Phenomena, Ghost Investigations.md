@@ -2117,7 +2117,7 @@ Perhaps a voice box connected, you know, with a preamp and a microphone or somet
 [02:36:22] Art Bell:  
 Listen, I want to thank you both for being here tonight. Our time has expired. Fortunately, we haven't yet, but our time this night has. So, thank you both.
 
-[02:36:33] Barbara McBeath:  
+[02:36:32] Barbara McBeath:  
 Thank you, Art.
 
 [02:36:33] Brendan Cook:  

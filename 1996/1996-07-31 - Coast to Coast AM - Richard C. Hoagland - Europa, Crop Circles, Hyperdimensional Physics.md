@@ -502,11 +502,8 @@ That's right. Well, I didn't say-I didn't say alien.
 [00:34:10] Richard C. Hoagland:  
 When I say ET, I'm talking about human beings who happen not to live here at the moment,
 
-[00:34:16] Art Bell:  
-But
-
 [00:34:16] Richard C. Hoagland:  
-Who are part of what used to be here, and in other parts of the solar system, in a grand golden age whose echoes we are seeing in these ruins.
+But who are part of what used to be here, and in other parts of the solar system, in a grand golden age whose echoes we are seeing in these ruins.
 
 [00:34:28] Art Bell:  
 All right, hold it right there. We'll be right back. My guest is Richard C. Hoagland.

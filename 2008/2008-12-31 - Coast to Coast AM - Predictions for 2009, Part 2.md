@@ -64,10 +64,10 @@ Yes, sir. Where are you?
 I'm in Las Vegas. Richard's my name.
 
 [00:08:50] Art Bell:  
-Oh, just over the hill. Okay.
+Oh, just over the hill.
 
 [00:08:51] Caller 2 (Richard):  
-Yes, exactly.
+Okay. Yes, exactly.
 
 [00:08:53] Art Bell:  
 Are you going to go out and brave the 37 degree weather?

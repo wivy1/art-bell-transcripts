@@ -469,11 +469,8 @@ Right. Okay.
 [00:23:39] Richard C. Hoagland:  
 They were claiming conservatively. The astrophysicist that John was talking to on CNN this afternoon said Boston. I'm thinking New York. I'm thinking you know 40, 45, you know 40 degrees around across the country. So a good swath of the country can see something interesting tomorrow night if it's clear.
 
-[00:23:57] Art Bell:  
-I
-
 [00:23:57] Richard C. Hoagland:  
-Would think.
+I would think.
 
 [00:23:58] Art Bell:  
 So it's going to be an interesting event, and you wouldn't necessarily out here in the desert sunbathe tomorrow.
@@ -730,11 +727,8 @@ Investigation.
 [00:33:07] Richard C. Hoagland:  
 And that same afternoon, we went across the street to Time Magazine to sit down with Leon Jaroff, their science editor,
 
-[00:33:15] Art Bell:  
-And
-
-[00:33:16] Richard C. Hoagland:  
-To brief him on our investigation. Jaroff subsequently wrote the most incredible hit piece on me in Time Magazine. This is like ten years ago, something like that. That's when I knew that the deck was stacked when it was not an honest level playing field that somebody had it in for even asking the wrong question.
+[00:33:15] Richard C. Hoagland:  
+And to brief him on our investigation. Jaroff subsequently wrote the most incredible hit piece on me in Time Magazine. This is like ten years ago, something like that. That's when I knew that the deck was stacked when it was not an honest level playing field that somebody had it in for even asking the wrong question.
 
 [00:33:38] Art Bell:  
 Well, Richard, I've learned something over the past two or three weeks, and it is that the American media, the large media, the networks, Time, the major newspapers, LA Times, New York Times, they have a story the way they want to tell it, and be damned the facts. The facts don't really matter. If they want to put a certain spin on a story, they simply, absolutely, without question, do it. I've just watched it happen.
@@ -764,10 +758,10 @@ It would be different. He is. We are being tarred
 By association. We are the only person other than Courtney Brown who specifically went on a limb
 
 [00:35:29] Art Bell:  
-On the Hale-Bopp thing. We
+On the Hale-Bopp thing.
 
 [00:35:29] Richard C. Hoagland:  
-Had nothing to do with spaceships and companions. In fact, I was on your show claiming.
+We had nothing to do with spaceships and companions. In fact, I was on your show claiming.
 
 [00:35:34] Art Bell:  
 Well, now to be fair, that that did

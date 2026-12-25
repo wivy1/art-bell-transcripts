@@ -3273,10 +3273,10 @@ Well, the last time, which was last year, which was literally a month after we'd
 Translation: Neil Armstrong, the first American to land on the moon, is comparing himself to a parrot. And what do parrots do, Art?
 
 [02:57:14] Art Bell:  
-They
+They repeat what they're told.
 
-[02:57:15] Richard C. Hoagland:  
-Repeat what they're told. At the end of this short speech, which is only maybe twenty, thirty lines longer, he said that there are secrets, you know, on the moon for those that can remove one of truth's protective layers.
+[02:57:19] Richard C. Hoagland:  
+At the end of this short speech, which is only maybe twenty, thirty lines longer, he said that there are secrets, you know, on the moon for those that can remove one of truth's protective layers.
 
 [02:57:32] Art Bell:  
 That's exactly right. There are

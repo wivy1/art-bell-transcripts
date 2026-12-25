@@ -390,11 +390,8 @@ All right. Well, fine. We've got it: April 2nd, 16th, 23rd, and 28th.
 [00:26:57] Louis Turi:  
 Okay, May 7th, 13th, 19th, 25th,
 
-[00:27:01] Art Bell:  
-And
-
 [00:27:02] Louis Turi:  
-June the 1st, the 10th, 22nd, and 29th.
+And June the 1st, the 10th, 22nd, and 29th.
 
 [00:27:07] Art Bell:  
 Got it.

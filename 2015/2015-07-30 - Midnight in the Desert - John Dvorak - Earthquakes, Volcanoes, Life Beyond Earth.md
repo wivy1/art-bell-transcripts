@@ -2093,7 +2093,7 @@ Good evening, Art, and good evening, Dr. Dvorak. My question is: Are you familia
 Wow. Anything to that theory, Doctor?
 
 [02:26:14] John Dvorak:  
-Well, I- it's very interesting, without a doubt. But I have to plead, I'm ignorant about it.
+Well, it's very interesting, without a doubt. But I have to plead, I'm ignorant about it.
 
 [02:26:23] Art Bell:  
 Okay. It is true that they found tropical plants, of course. For example, at the North Pole, I think.
