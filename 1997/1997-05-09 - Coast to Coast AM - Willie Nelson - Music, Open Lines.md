@@ -2149,7 +2149,7 @@ Thank you, sir. You're not a strictly religious person, are you? I mean, are you
 You? Well, no. Well, I I couldn't be in a church every Sunday. I hadn't gone to church in a long time, but I still I believe we walk around in our church every day. You know, so wherever we are, that's it.
 
 [01:45:58] Art Bell:  
-All right. That that's fair enough. When I when I come back, I want to ask you a really tough question. And so stand by and don't go to sleep and don't hang up and and we'll be right back from the high desert near Area 51, so called Dreamland. I'm Art Bell, and this is CBC
+All right. That's fair enough. When I come back, I want to ask you a really tough question. And so stand by and don't go to sleep and don't hang up and we'll be right back from the high desert near Area 51, so called Dreamland. I'm Art Bell, and this is CBC
 
 [01:46:21] Caller 21:  
 RCA going to release one of their Essential series on your sides from back then.
