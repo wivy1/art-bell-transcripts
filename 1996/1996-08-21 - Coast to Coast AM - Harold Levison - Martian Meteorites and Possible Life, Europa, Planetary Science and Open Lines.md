@@ -481,7 +481,7 @@ And matter of fact, they studied asteroids of many different ages in order to ma
 If they go back to the Antarctic, would you expect they would be able to find many, many more rocks that were from Mars?
 
 [00:36:05] Harold Levison:  
-I think that's likely. We haven't, you know, we we there haven't been that many expeditions down there, and so there's undoubtedly more sitting on the surface.
+I think that's likely. We haven't, you know, we there haven't been that many expeditions down there, and so there's undoubtedly more sitting on the surface.
 
 [00:36:19] Art Bell:  
 Again, it was it had to be a pretty big bang. I think we agree on Mars. The dinosaurs were extinguished with we think the KT event. How likely is it that something will hit Earth, and more or less erase all of our progress to date?
@@ -1186,7 +1186,7 @@ You didn't. I assume you didn't fly over Chesapeake.
 When no, to my knowledge, I did not know. I came from a different direction. Do you have a question for my guest?
 
 [01:45:08] Caller 4:  
-Yes, I do. I want to know about carbonaceous chondrites. They have organic chemicals in them, and they are meteorites or meteors that that flow around through the system. And I'd like to hear what he has to say about them. And what is the difference between this meteor that we found in the Antarctic and the carbonaceous chondrites that are commonly occur and have organic chemicals in them?
+Yes, I do. I want to know about carbonaceous chondrites. They have organic chemicals in them, and they are meteorites or meteors that flow around through the system. And I'd like to hear what he has to say about them. And what is the difference between this meteor that we found in the Antarctic and the carbonaceous chondrites that are commonly occur and have organic chemicals in them?
 
 [01:45:39] Art Bell:  
 All right.
@@ -1198,7 +1198,7 @@ Well, the fact that this meteorite has organic material in it is indeed not a ra
 How much of this microbial evidence did they actually find? How much of a quantity did they find? A great deal of it, or was it very rare within, or very plentiful?
 
 [01:47:08] Harold Levison:  
-The organic material itself, I don't remember the numbers, and it it's on the order of what's found in the asteroid belt meteorites. It's not a lot of material. It's not that you would pick this thing up and think it's a chunk of coal or something like that.
+The organic material itself, I don't remember the numbers, and it's on the order of what's found in the asteroid belt meteorites. It's not a lot of material. It's not that you would pick this thing up and think it's a chunk of coal or something like that.
 
 [01:47:25] Art Bell:  
 Right.
@@ -1999,7 +1999,7 @@ I'm out in Milwaukee here. This is Scott.
 Hi, Scott.
 
 [02:40:26] Caller 17 (Scott):  
-I was just going to ask the Doctor if if he if he himself actually had a chance to examine any pieces of the rock.
+I was just going to ask the Doctor if he himself actually had a chance to examine any pieces of the rock.
 
 [02:40:35] Harold Levison:  
 I'm not a meteoriticist, so I have seen and I've held Martian meteorites because at meetings, but I have not seen this particular Martian meteorite, and I have not done any work on it.
@@ -2308,13 +2308,13 @@ Well, I was hearing some conversation by Art Bell on the, and I.
 Well, Art. Okay, Art Bell will answer it for you. What is the question?
 
 [03:10:18] Caller 22:  
-I wanted to find out. There was no mention on the on the findings on the moon by what's that gentleman's name?
+I wanted to find out. There was no mention on the findings on the moon by what's that gentleman's name?
 
 [03:10:27] Art Bell:  
 Richard C. Hoagland.
 
 [03:10:28] Caller 22:  
-Richard C. Hoagland. Well, I holding my hand a book written 20 years ago by George Leonard, and he come up with approximately the same findings. I was wondering why his his findings were never mentioned in the with in conjunction with Richard C. Hoagland's findings.
+Richard C. Hoagland. Well, I holding my hand a book written 20 years ago by George Leonard, and he come up with approximately the same findings. I was wondering why his findings were never mentioned in the with in conjunction with Richard C. Hoagland's findings.
 
 [03:10:49] Art Bell:  
 Well, I'll tell you what, Art Bell would tell you if you were here that Richard C. Hoagland is going to be on Friday night, Saturday morning.
@@ -2479,7 +2479,7 @@ century.
 That's right.
 
 [03:20:29] Caller 24 (Frank):  
-Did you ever get that tape from Richard Hoagland, or can you make maybe a wave file for the the web?
+Did you ever get that tape from Richard Hoagland, or can you make maybe a wave file for the web?
 
 [03:20:38] Art Bell:  
 Okay. The answer is I don't have that tape, but we will. I'll try. I'll mention that to Richard. And knowing Richard, if he's got it, he'll play it for us. And from that, I can easily construct a wave file and put it up there. Sure.
@@ -2527,7 +2527,7 @@ I'm in Nagoya,
 Nagoya, Japan.
 
 [03:22:20] Caller 25 (Jason):  
-You got it. All right. Listening to you on a, on a website actually.
+You got it. All right. Listening to you on a website actually.
 
 [03:22:24] Art Bell:  
 That's where we are. All right.

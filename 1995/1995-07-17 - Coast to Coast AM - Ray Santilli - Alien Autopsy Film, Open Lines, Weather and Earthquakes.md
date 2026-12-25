@@ -950,7 +950,7 @@ Yes.
 I've been listening for about three, four months now, and I've been trying to get through to you just about every night.
 
 [01:10:05] Art Bell:  
-Where, where are you, sir?
+Where are you, sir?
 
 [01:10:06] Caller 15:  
 I'm in Reedsport, Oregon.
@@ -1280,7 +1280,7 @@ No, I don't recall it.
 Oh, okay, great.
 
 [01:19:22] Art Bell:  
-How many how many pages?
+How many pages?
 
 [01:19:25] Caller 19 (Roy):  
 Just one. A single page with a cover page.
@@ -1289,7 +1289,7 @@ Just one. A single page with a cover page.
 A matter of fact, I'm going to pick up the phone during this next break, and I'm going to call Ray Santilli in England. Must be about the right time to call him, and I'm going to see if I can line something up.
 
 [01:19:39] Caller 19 (Roy):  
-Okay, I have some some some more information on the film. I talked to a gentleman here, excuse me, out of California, who has the exclusive rights to the film for distributing it on videotape.
+Okay, I have some more information on the film. I talked to a gentleman here, excuse me, out of California, who has the exclusive rights to the film for distributing it on videotape.
 
 [01:19:52] Art Bell:  
 Yes.
@@ -1536,7 +1536,7 @@ I'm hooked on it. Been listening every night for about three months now. But one
 I frankly don't either. I- it's unimaginable to me. I mean, I was in the military, went through basic training. I can't imagine a gang member could make it through. But there you are.
 
 [01:39:02] Caller 22 (Wayne):  
-Also, I just I wonder about it because I just I think it would of be great to be to be you. Well, not to be you, but you know, I just kind of imagine you in your studio or whatever. You're there by yourself, and I was wondering if you could describe the area or what it's your surroundings there, you know, in your studio.
+Also, I just I wonder about it because I just I think it would of be great to be you. Well, not to be you, but you know, I just kind of imagine you in your studio or whatever. You're there by yourself, and I was wondering if you could describe the area or what it's your surroundings there, you know, in your studio.
 
 [01:39:24] Art Bell:  
 Well, I do the show from a hammock, and I have two Tahitian girls who wave palms and keep me cool and comfortable, and bring me fruity cocktail drinks as I do the program.
@@ -1554,7 +1554,7 @@ Well, I saw the first two, and I thought they were, they were great. And the thi
 Oh, you were disappointed.
 
 [01:39:59] Caller 22 (Wayne):  
-Well, I didn't get a very- you know, you see a really good movie, and and at the end of it, you have a good feeling, you know. And then you see a a movie that's not so good, and and sometimes you might even have a, you know, kind of a bad feeling.
+Well, I didn't get a very- you know, you see a really good movie, and at the end of it, you have a good feeling, you know. And then you see a movie that's not so good, and sometimes you might even have a, you know, kind of a bad feeling.
 
 [01:40:12] Unknown Speaker 3:  
 Yeah.
@@ -2561,7 +2561,7 @@ Ooh, well you're taking all the right steps then.
 Well, we've tried our best to keep it out the tabloids. We've tried to keep a lid on the story as much as possible, and you know we are in control of every frame, every slide, every piece of footage that's out there. So hopefully over the next few weeks we can we can get where we want to be with the film. You know, before we release it to the public.
 
 [02:34:19] Art Bell:  
-Well, in a way, I guess the the stills that got out were unauthorized. By
+Well, in a way, I guess the stills that got out were unauthorized. By
 
 [02:34:23] Ray Santilli:  
 They were unauthorized. They were stolen and scanned off the TV in France in most instances, and then winged-they winged their way around the world on our wonderful internet.
@@ -2621,7 +2621,7 @@ I appreciate that. How about taking a couple of calls?
 Yeah, okay.
 
 [02:35:23] Art Bell:  
-All right, let's, let's do it. Wildcard line, you're on the air with Ray Santilli in London. Hello?
+All right, let's do it. Wildcard line, you're on the air with Ray Santilli in London. Hello?
 
 [02:35:30] Caller 34:  
 Excuse me?
@@ -2737,7 +2737,7 @@ That's a good point. What about those kinds of programs, Ray?
 I'm actually unaware of sightings as such. However, I think it's the producer of the Encounters program that's making the special for Fox.
 
 [02:40:22] Art Bell:  
-Aha! All right, and that that again will air August eighth. Is that correct?
+Aha! All right, and that again will air August eighth. Is that correct?
 
 [02:40:27] Ray Santilli:  
 Twenty eighth.
@@ -2760,7 +2760,7 @@ I don't know. It's an interesting scenario, but it's very hard because, as menti
 How's it affected you? Now,
 
 [02:41:42] Ray Santilli:  
-It's unfortunately made our life a lot more complicated because it means that we have to. We're spending a great deal of time on it. However, you know, let's not kid anyone here, because it has a significant value, and and so that's the business that we're in.
+It's unfortunately made our life a lot more complicated because it means that we have to. We're spending a great deal of time on it. However, you know, let's not kid anyone here, because it has a significant value, and so that's the business that we're in.
 
 [02:42:01] Art Bell:  
 Yes, and I as I say, I don't blame you a bit. I can't imagine you would handle it any differently. Very quickly, west of the Rockies, you're on with Ray Santilli in London. Where are you, please?
@@ -2784,7 +2784,7 @@ Yes.
 Okay, that's
 
 [02:42:25] Ray Santilli:  
-A good question. I first saw them in the summer of 1993 at the house of the cameraman, and due to various problems, we didn't we didn't physically acquire them until December, January, or December last year, January this year.
+A good question. I first saw them in the summer of 1993 at the house of the cameraman, and due to various problems, we didn't physically acquire them until December, January, or December last year, January this year.
 
 [02:42:43] Art Bell:  
 Mm-hmm. Okay, so you've had them. You've had them for a while.
@@ -2796,7 +2796,7 @@ We've had them since. We physically had them since January.
 And did you debate how you were going to handle this? I mean, you must have spent a lot of nights wondering how to do this.
 
 [02:42:59] Ray Santilli:  
-Yes, we we brought in a good team of people. You know, I because I'm not an expert in certain subjects. The best way to handle anything is always to hire in the experts. And so the the marketing and the the entire campaign was constructed by you know the professionals that we have brought in you know to do it for us.
+Yes, we brought in a good team of people. You know, I because I'm not an expert in certain subjects. The best way to handle anything is always to hire in the experts. And so the marketing and the entire campaign was constructed by you know the professionals that we have brought in you know to do it for us.
 
 [02:43:21] Art Bell:  
 What time is it now in England, Ray?
@@ -2994,7 +2994,7 @@ All right, now what I called to ask you about is I was listening to another prog
 Oh no!
 
 [02:53:16] Caller 40 (Kip):  
-And well, you you just went off the air.
+And well, you just went off the air.
 
 [02:53:18] Art Bell:  
 I understand.
@@ -3105,7 +3105,7 @@ No, sir. That was an earlier photograph.
 All those earlier stuff.
 
 [02:56:37] Art Bell:  
-Oh yes, that's right. And I traced that one down very carefully, and and yes, had the producer of Roswell, the movie, on the program. That is not what these photographs are.
+Oh yes, that's right. And I traced that one down very carefully, and yes, had the producer of Roswell, the movie, on the program. That is not what these photographs are.
 
 [02:56:49] Caller 42 (Steve):  
 Yeah, as I downloaded the second one, and it was kind of was one with the leg kind of torn up?
@@ -3135,7 +3135,7 @@ I'm sorry, I don't.
 Okay.
 
 [02:57:17] Art Bell:  
-I know you can probably go onto the web and and do a search for Roswell and go right to it.
+I know you can probably go onto the web and do a search for Roswell and go right to it.
 
 [02:57:23] Caller 42 (Steve):  
 Oh, that's okay. Okay. The Vince Foster thing.
@@ -3237,7 +3237,7 @@ If you just happen to join us, too bad you missed a interview with Ray Santilli,
 Now I've got something I'm going to read you here from the University of Sheffield Department of Forensic Pathology, who saw and made a report on the film in just a moment. Right now, east of the Rockies, you are on the air. Good morning. Where are you, please?
 
 [03:05:11] Caller 44:  
-Well, I I kind of told you wrong. I mean, I'm in Memphis, Tennessee.
+Well, I kind of told you wrong. I mean, I'm in Memphis, Tennessee.
 
 [03:05:16] Art Bell:  
 Memphis, Tennessee. Well, all right. Memphis,
@@ -3252,7 +3252,7 @@ Way east. Yeah.
 Great. I mean, you're off the air here, so I'm flying blind again. And it was great that you got the interview in before you went off the air, off the internet.
 
 [03:05:33] Art Bell:  
-Oh, good. So you you were able to hear that in Memphis.
+Oh, good. So you were able to hear that in Memphis.
 
 [03:05:35] Caller 44:  
 Yeah, it was great.
@@ -3264,7 +3264,7 @@ Excellent.
 I appreciate the the fact that you got him on. What I was really calling about, though, is yesterday you had your little poll was that yesterday? I think it was yesterday. A poll about whether pot or whether drugs should be legal.
 
 [03:05:54] Art Bell:  
-Oh, that was actually Friday night, Saturday morning, and that show that show repeated yesterday.
+Oh, that was actually Friday night, Saturday morning, and that show repeated yesterday.
 
 [03:05:59] Caller 44:  
 Yeah, it was a repeat yesterday.

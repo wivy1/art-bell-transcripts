@@ -644,7 +644,7 @@ Right. I would say that most scientists I know would ascribe to the first god, t
 There goes your seat.
 
 [01:10:32] Art Bell:  
-There goes your seat. So, so even though you would have answered differently, you'd have lost the seat too.
+There goes your seat. So, even though you would have answered differently, you'd have lost the seat too.
 
 [01:10:38] Michio Kaku:  
 Perhaps, but I think it would resonate with certain politicians out there, who say to themselves, "Well, look, you know, different cultures have different mythologies, right? But what the common denominator to all these religions of the earth, right? The common denominator is that we see this magnificence, that the universe is so gorgeous. The universe is so interesting that it could not have been a sheer accident. It couldn't simply have been a random event that simply created the universe. So look at the religions of the world. Buddhism, for example, doesn't even believe in God at all. They believe in Nirvana, you know, never ending, no beginning, no end. The Muslim God, the Christian God, the common denominator between those gods is the fact that we have this beautiful universe of ours, this gorgeous universe. That when Adam and Eve were taken out of the Garden of Eden, they faced many hardships, but they realized that yes, there is a bountiful of animals and plants and rocks and stars. It's a gorgeous universe, and that cannot have been simply a sheer accident.

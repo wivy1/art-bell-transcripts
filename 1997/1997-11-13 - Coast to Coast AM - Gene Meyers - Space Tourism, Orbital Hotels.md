@@ -1091,7 +1091,7 @@ Oh, there you go.
 And we have a website that we've put up.
 
 [01:56:21] Art Bell:  
-I, I'll tell you what, sir. I'm, I don't allow web addresses to be given out without first checking them out. So you will have to give it to me privately.
+I'll tell you what, sir. I'm, I don't allow web addresses to be given out without first checking them out. So you will have to give it to me privately.
 
 [01:56:29] Caller 1 (Eichos):  
 All right.

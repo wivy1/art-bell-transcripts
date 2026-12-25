@@ -4235,7 +4235,7 @@ That's right.
 And the earth became, the word there that it could be translated either became or was, and everybody likes to use was, but you have to go with became. Tohu and bohu, which means desolate and in confusion, and God said, I am not the creator of confusion. Therefore, you have to since He did not create confusion. You have to go with the translation of the word that it became desolate.
 
 [04:40:36] Art Bell:  
-All right, but where do you find where do you find a description of what was prior to the creation of all that is the Book of John? And what does it say in there that that
+All right, but where do you find a description of what was prior to the creation of all that is the Book of John? And what does it say in there that that
 
 [04:40:47] Caller 24:  
 Okay? It starts out with "In the beginning was the Word," which, by the way, means frequency modulator. Say, and that was Christ's original.

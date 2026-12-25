@@ -107,7 +107,7 @@ Just empty space.
 And Grote said they became so agitated with this guy asking this question all the time that the poor guy just there was no chance in hell he was ever going to get a PhD from those guys.
 
 [00:16:22] Art Bell:  
-I see. So that's that's a very bad question for them.
+I see. So that's a very bad question for them.
 
 [00:16:25] John Kierein:  
 Yeah.
@@ -149,7 +149,7 @@ Yes.
 And and you made a very very nice correlation with the number of electrons along the line of sight. Well, about the same time that I published this, and I said, well, you know, the redshift for cosmology, the general redshift that Hubble discovered could also be due to the Compton effect. There was a paper published by Grote Reber that said that the general redshift could be due to the Compton effect, and he had an entirely different reason for thinking that. I've been worrying about quasars. It turns out Grote was the very first radio astronomer, and he was the only radio astronomer for about ten years in the 1930s to early 1940s. And he had, in more recent times, been decided to extend his astronomy measurements out to very, very long wavelengths, oh 100 to 500 meters wavelength. And he built a very large antenna down in Tasmania, which is this island south of Australia, in which he tried to make these measurements. And he found that the ionosphere opened up and created a hole there that he was able to get this this long wavelength radiation to to be measured. And he discovered that the night sky was bright up at the pole of the galaxy.
 
 [00:21:02] Art Bell:  
-All right, listen, hold hold on, we got to go on. We'll come right back to it. We've got a break here at the bottom of the hour, and we will indeed be right back. John Kierein, a physicist, back with us in a moment.
+All right, listen, hold on, we got to go on. We'll come right back to it. We've got a break here at the bottom of the hour, and we will indeed be right back. John Kierein, a physicist, back with us in a moment.
 
 [00:22:40] Art Bell:  
 John Kierein, a physicist, is with us. His degree in physics from Notre Dame. He believes he has proven and is on the way to proving that our universe was not initially begun by a Big Bang from a central point. That in fact we live in a static universe where things are more or less with respect to each other. Galaxies standing still, static, not moving. It would be a probably it's going to be very disturbing for a lot of people. We'll get back to John in just a moment, and we will try to get the telephone open for you to ask questions, because this obviously, and we'll get into some of this, has a lot of implications for a lot of people's thinking. Listen, when you get the phone number from what you're about to hear, do me a favor and write it down correctly. People are getting dyslexic out there in the late hours, and I got a fax from some poor business that has been inundated with people trying to order our watch. The last of the watches are up for grabs right now, and so take the number down, please, oh please, carefully and dial carefully, because you're disrupting other businesses. We are giving out the correct number, but some people are just getting it mixed up a little bit. So copy it down carefully.
@@ -266,10 +266,10 @@ Well, did it generate energy that they could not otherwise account for? Apparent
 Yes, it it the the voltage and the and the currents that they saw were much higher than they had expected from cutting the Earth's magnetic field.
 
 [00:41:11] Art Bell:  
-Uh huh. And that could that could only be explained by what you believe to be true.
+Uh huh. And that could only be explained by what you believe to be true.
 
 [00:41:17] John Kierein:  
-Well, that might be part of it. I'm not really sure if that's the only explanation yet, but. that that is an interesting thought. I haven't really thought about that too much, but you know that that really is.
+Well, that might be part of it. I'm not really sure if that's the only explanation yet, but. that is an interesting thought. I haven't really thought about that too much, but you know that that really is.
 
 [00:41:28] Art Bell:  
 Or if there
@@ -287,7 +287,7 @@ Well, there are some people very much interested in doing it. I think Dr. Papado
 Well, what I would like to do, if I can, is hold you over until next hour. And I'm trying to absorb a lot of what you've said, and I've probably got about half of it.
 
 [00:42:25] John Kierein:  
-Well, it's it's pretty pretty wild thinking, and it's quite controversial.
+Well, it's pretty pretty wild thinking, and it's quite controversial.
 
 [00:42:29] Art Bell:  
 Well, there's another question: How do your colleagues generally accept this?
@@ -325,7 +325,7 @@ John, are are you a creationist?
 No.
 
 [00:50:39] Art Bell:  
-You're not. Okay, you're not. Well, I just wanted to clear that up. And had you been, that would have been all right too. Let's let's take a few calls, and I'm getting a bunch of faxes too. So let's see what the people have to say. East of the Rockies, you're on the air with John Kierein. Hi, Kierein, make that.
+You're not. Okay, you're not. Well, I just wanted to clear that up. And had you been, that would have been all right too. Let's take a few calls, and I'm getting a bunch of faxes too. So let's see what the people have to say. East of the Rockies, you're on the air with John Kierein. Hi, Kierein, make that.
 
 [00:50:54] John Kierein:  
 Yeah, Kierein, John Kierein. Right.
@@ -372,7 +372,7 @@ Okay.
 I appreciate that. Thank you. West of the Rockies, you're on the air with John Kierein. Hi.
 
 [00:51:43] Caller 2 (Jennifer):  
-Oh, great, Art. This is Jennifer from Sonora, California. Yes. And I have a degree in Eastern science, very similar to the Dalai Lama. And in that, in my studies, I studied ancient Hindu astronomy, and I'm wondering if John has looked into that and studied any of that because it's very fascinating and it gives the the origin of the universe and how it started according to their teachings.
+Oh, great, Art. This is Jennifer from Sonora, California. Yes. And I have a degree in Eastern science, very similar to the Dalai Lama. And in that, in my studies, I studied ancient Hindu astronomy, and I'm wondering if John has looked into that and studied any of that because it's very fascinating and it gives the origin of the universe and how it started according to their teachings.
 
 [00:52:17] Art Bell:  
 All right. Anything, John?
@@ -450,7 +450,7 @@ The big problem.
 It's going to be tough.
 
 [00:58:09] Art Bell:  
-All right, I I appreciate your call, sir. Just another layman question for you, John.
+All right, I appreciate your call, sir. Just another layman question for you, John.
 
 [00:58:15] John Kierein:  
 Sure.
@@ -557,7 +557,7 @@ And hold tight, John. We'll be right back to you. We're at another break point h
 Great.
 
 [01:04:40] Art Bell:  
-All right. My my guest is a physicist. His name is John Kierein. He believes we live in a static universe. And we'll be right back.
+All right. My guest is a physicist. His name is John Kierein. He believes we live in a static universe. And we'll be right back.
 
 [01:06:28] Art Bell:  
 My guest is John Kierein from Arizona. He is a physicist and believes in a static universe. The redshift is wrong. The effect is wrong. We've all been misled. It's not all going away. It's just sort of with some minor movement, more or less sitting there.

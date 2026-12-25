@@ -3279,7 +3279,7 @@ Really?
 [03:07:09] Caller 52:  
 Sure it is.
 
-[03:07:10] Unknown Speaker 4:  
+[03:07:10] Unknown Speaker 3:  
 Huh.
 
 [03:07:10] Caller 52:  
@@ -3456,7 +3456,7 @@ They they set up their own bank. Oh. And then they.
 [03:14:18] Art Bell:  
 Well, in other words, in other words, look. If I set up my own bank, all right, and I I wrote a lien against some state senator, a senator I didn't like, or something like that. And you and wait a minute, let me finish. And and you came over to my house, and you did a bunch of work for me, and I paid you with this check, and you took it to your bank, and they laughed at you and said, "There's no money to pay you out of this." Now, would you feel that I did something wrong to you?
 
-[03:14:46] Unknown Speaker 5:  
+[03:14:46] Unknown Speaker 4:  
 Yeah,
 
 [03:14:46] Caller 56:  

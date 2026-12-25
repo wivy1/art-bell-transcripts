@@ -14,13 +14,13 @@ Thanks a lot, Art. I feel like my entire career has been a warm-up for appearing
 Oh no, no, no. I'm sure that What's it like, by the way, to give birth to a television series like that? I bet there's a lot of nail biting and wondering. And what was it like?
 
 [00:04:39] Bryce Zabel:  
-Well, you-I mean, you know-it is. Any TV series is hard to get on on on the air these days. It's incredibly difficult. There's a lot of hoops to jump through. And with the material that that we've got here, you can imagine there were a lot of extra added attractions to you know conspiring to keep us from getting on the air. Oh yes. And so it's been quite an interesting run. I'm sure we'll end up talking a little bit about that tonight.
+Well, you-I mean, you know-it is. Any TV series is hard to get on the air these days. It's incredibly difficult. There's a lot of hoops to jump through. And with the material that we've got here, you can imagine there were a lot of extra added attractions to you know conspiring to keep us from getting on the air. Oh yes. And so it's been quite an interesting run. I'm sure we'll end up talking a little bit about that tonight.
 
 [00:05:05] Art Bell:  
-Okay. Who who who? And well, I I don't give me names, but I mean, what kind of static did you take?
+Okay. Who who who? And well, I don't give me names, but I mean, what kind of static did you take?
 
 [00:05:14] Bryce Zabel:  
-Well, mostly it's the concept that to get on the air these days, you know, you have to have something that someone can look at and go, well, that that ought to work. And despite the success of the X-Files, I don't think that people would necessarily say, well, you know, a UFO show should just work on its own. I think we had to prove to NBC and that that we had a show that had legs. So when I say the resistance, I mean, we we've had a remarkably good run. But I mean, once you take this kind of material and you float it out there, then a lot of people want to give you their comments. And the you know, the hardest thing in any television series is to maintain a consistent vision of any kind. So that's been our biggest struggle, I think.
+Well, mostly it's the concept that to get on the air these days, you know, you have to have something that someone can look at and go, well, that ought to work. And despite the success of the X-Files, I don't think that people would necessarily say, well, you know, a UFO show should just work on its own. I think we had to prove to NBC and that we had a show that had legs. So when I say the resistance, I mean, we've had a remarkably good run. But I mean, once you take this kind of material and you float it out there, then a lot of people want to give you their comments. And the you know, the hardest thing in any television series is to maintain a consistent vision of any kind. So that's been our biggest struggle, I think.
 
 [00:05:58] Art Bell:  
 All right, if there is a vision, that vision thing that Bob Dole has so much trouble about, with respect to Dark Skies, what is the vision?
@@ -41,7 +41,7 @@ Actually, I think you're right, Bryce. Hold on one second. I want to remind the 
 Sure. although I am sure that a lot of your listeners tonight are going to call in and want to discuss what they see as inconsistencies or you know incorrect takes on things, and you know I welcome that. I mean it's a it's like any TV series. That's the thing that differentiates a TV series, I guess, from a film is that just because you put an episode on doesn't mean it's not a work in progress. So we'll be able to you know learn and continue to learn. But in answer to your question about what kind of research went into it, you know I've been reading on this subject for a number of years, like I'm sure most of your viewers, your listeners have been doing, and Brent has certainly been interested in it as well. So we started with a base. I've got a fairly large library of UFO materials and so forth, and then of course we kind of dipped our toe in some of the stuff that we're finding on the internet, and I have to admit, you know, the more you read, the more you realize you might as well just take your own crack at what you think might work, because there's so many theories and counter theories out there that you know almost anything you do is mutually inconsistent with some other theory.
 
 [00:10:05] Art Bell:  
-Was it was it an avocation for you before vocation?
+Was it an avocation for you before vocation?
 
 [00:10:09] Bryce Zabel:  
 Well, it was an interest, and I just happen to think it's a very dramatic, you know, area to work in. Also for myself, I happen to believe in the reality of the UFO phenomenon, which not a lot of people that I've run into necessarily share my beliefs. Certainly among a lot of the people that we've had to take the series out to and discuss it with, a lot of them see it simply as a dramatic creation with, you know, no bearing in reality. So, you know, Brent and I keep our own opinions, you know, closely held and try to make an entertaining show, and everybody seems to be happy.
@@ -68,7 +68,7 @@ Yeah, that was kind of a kick because at the time I gave up an anchor job in Ari
 That's right.
 
 [00:11:19] Bryce Zabel:  
-And, but all of us who started it, CNN, believed in the concept. We thought that if television could really be that global force, that maybe we could, you know, help make make things better. And I think that in retrospect, it looks like CNN's turned out to be a pretty good bet.
+And, but all of us who started it, CNN, believed in the concept. We thought that if television could really be that global force, that maybe we could, you know, help make things better. And I think that in retrospect, it looks like CNN's turned out to be a pretty good bet.
 
 [00:11:34] Art Bell:  
 Oh, it certainly has.
@@ -98,13 +98,13 @@ I got to tell you, we-that's kind of normally how you might sell a TV series. Bu
 Wait a minute, five five seasons in one book?
 
 [00:13:48] Bryce Zabel:  
-Well, you know, in the in the you know not not episode by episode and beat by beat, but you know in the general the
+Well, you know, in the you know not not episode by episode and beat by beat, but you know in the general the
 
 [00:13:56] Art Bell:  
 Chronology.
 
 [00:13:56] Bryce Zabel:  
-Yeah, the chronology was pretty strong because you know beneath Dark Skies is also a a very I think unusual concept which is that we plan to let our characters grow old and we plan to let the series move forward. So we're starting in the 60s, but our intention is by New Year's Eve 1999 to have caught up with New Year's Eve, nineteen ninety-nine, in real time.
+Yeah, the chronology was pretty strong because you know beneath Dark Skies is also a very I think unusual concept which is that we plan to let our characters grow old and we plan to let the series move forward. So we're starting in the 60s, but our intention is by New Year's Eve 1999 to have caught up with New Year's Eve, nineteen ninety-nine, in real time.
 
 [00:14:17] Art Bell:  
 Wow!
@@ -116,13 +116,13 @@ Yeah, that
 Means that is a neat idea.
 
 [00:14:20] Bryce Zabel:  
-Well, it's challenging, and it's certainly my intention to do it now. And let's let's knock on wood and hope that NBC will allow us to grow these characters.
+Well, it's challenging, and it's certainly my intention to do it now. And let's knock on wood and hope that NBC will allow us to grow these characters.
 
 [00:14:30] Art Bell:  
 That's an intriguing idea. So, is it going to be linear in time, or will it will it take jumps?
 
 [00:14:37] Bryce Zabel:  
-It's not quantum leap. We're not we're not jumping around within our time frame. We feel like what we owe the the audience is a is a reveal, and to jump around would be to have characters knowing things that sometime that they you know they didn't know before, and it would I don't think it would be as as fun for the audience to watch because I think the audience wants to figure out this big mystery about what's really going on, at the same time our characters do. So our intention is chronology.
+It's not quantum leap. We're not jumping around within our time frame. We feel like what we owe the audience is a reveal, and to jump around would be to have characters knowing things that sometime that they you know they didn't know before, and it would I don't think it would be as fun for the audience to watch because I think the audience wants to figure out this big mystery about what's really going on, at the same time our characters do. So our intention is chronology.
 
 [00:15:04] Art Bell:  
 All right. Did you receive any hostility from our government or from the Air Force or from the Navy or anybody else involved? Any serious hostility about doing this?
@@ -173,7 +173,7 @@ We reject the notion of the benevolent space brothers. I think that you're certa
 That's right,
 
 [00:17:51] Bryce Zabel:  
-Like Roy Neary did in the movie, and and our feeling, our kind of motto at Dark Skies is, "Don't get on the ship," because we just don't think it's where you want to be, and we base this on the you know the the literature that's in the movement right now that would imply to me anyway that if if you know whatever the reality of what's going on, it's it would seem that these visitors or whatever we want to call them are at the very least supremely indifferent to what we're up to. So we we think that prudence would indicate that you treat them with a certain amount of hands off status.
+Like Roy Neary did in the movie, and our feeling, our kind of motto at Dark Skies is, "Don't get on the ship," because we just don't think it's where you want to be, and we base this on the you know the literature that's in the movement right now that would imply to me anyway that if you know whatever the reality of what's going on, it's it would seem that these visitors or whatever we want to call them are at the very least supremely indifferent to what we're up to. So we think that prudence would indicate that you treat them with a certain amount of hands off status.
 
 [00:18:28] Art Bell:  
 Well, you said you believe they are not friendly little guys. Sure, based on
@@ -200,16 +200,16 @@ All right, once again, here I am. Man, what a night! You wouldn't believe what's
 It certainly is. I'm certainly curious. Although I have to ask you, who do you think this Jason character is?
 
 [00:23:22] Art Bell:  
-Well, I don't know. We're trying very hard to find out right now, and I can't confirm anything he just said. What I can confirm, though, is that this object did streak across the sky, as as you heard. There's Associated Press reports and the rest of it. So,
+Well, I don't know. We're trying very hard to find out right now, and I can't confirm anything he just said. What I can confirm, though, is that this object did streak across the sky, as you heard. There's Associated Press reports and the rest of it. So,
 
 [00:23:36] Bryce Zabel:  
-Did did his press release come on official stationery?
+Did his press release come on official stationery?
 
 [00:23:39] Art Bell:  
 No.
 
 [00:23:40] Bryce Zabel:  
-You know, the the thing that made me wonder about it is describing that it left at an alarming rate. If if written by a journalist, a journalist, that's kind of a loaded word, alarming rate. It's alarming to whom?
+You know, the thing that made me wonder about it is describing that it left at an alarming rate. If written by a journalist, a journalist, that's kind of a loaded word, alarming rate. It's alarming to whom?
 
 [00:23:50] Art Bell:  
 Well, it would be kind of thing you'd write. Yeah. Alarming rate. All right, Bryce, stand by because here is what we ran for so long here on the network, actually, I think it was about a three-week run in advertising the beginning of Dark Skies. Listen,
@@ -233,19 +233,19 @@ Sure.
 Should they have said that?
 
 [00:25:32] Bryce Zabel:  
-Well, you know, look, I can't do a five-year series about and and make it dramatically viable for everyone at networks and studios and so forth, and and make it just the truth. And besides which, what is the truth? I mean, I think you do an entire show every night trying to figure out what exactly the truth is.
+Well, you know, look, I can't do a five-year series about and make it dramatically viable for everyone at networks and studios and so forth, and make it just the truth. And besides which, what is the truth? I mean, I think you do an entire show every night trying to figure out what exactly the truth is.
 
 [00:25:52] Art Bell:  
 That's that is so yes.
 
 [00:25:53] Bryce Zabel:  
-So my feeling here's you know I think it's a good good time to stop down and and explain what it is that we feel those of us who are working as the creative team on the show as a promotional venue saying that here's the here comes the truth is a is a pretty smart idea to get people to the party, and and I don't control the NBC publicity machine as you can well imagine. Here's what my position has always been: we're doing an entertainment show. We're trying to entertain people, and the topic is unidentified flying objects. It's an alien interaction with humanity. Now, do I believe that there is some truth buried in that? Absolutely, I do. I do. I believe that Roswell was some kind of event that has yet to be explained officially. Absolutely, I do.
+So my feeling here's you know I think it's a good good time to stop down and explain what it is that we feel those of us who are working as the creative team on the show as a promotional venue saying that here's the here comes the truth is a pretty smart idea to get people to the party, and I don't control the NBC publicity machine as you can well imagine. Here's what my position has always been: we're doing an entertainment show. We're trying to entertain people, and the topic is unidentified flying objects. It's an alien interaction with humanity. Now, do I believe that there is some truth buried in that? Absolutely, I do. I do. I believe that Roswell was some kind of event that has yet to be explained officially. Absolutely, I do.
 
 [00:26:41] Art Bell:  
 You bet.
 
 [00:26:42] Bryce Zabel:  
-So I think there's a lot of core truth to some of the things we'll talk about. But am I going to argue that the the Ed Sullivan broadcast that the Beatles were on was actually messed with? Probably not. Even though I will in an episode in about three weeks.
+So I think there's a lot of core truth to some of the things we'll talk about. But am I going to argue that the Ed Sullivan broadcast that the Beatles were on was actually messed with? Probably not. Even though I will in an episode in about three weeks.
 
 [00:26:58] Art Bell:  
 Oh, you will. Yes. Can you? You probably really don't want to tell us now. By the way, Bryce, you are you a baseball fan?
@@ -308,13 +308,13 @@ Yeah, and in fact, just to show you the kind of fun we're going to have in a lat
 I see.
 
 [00:30:21] Bryce Zabel:  
-So you know, we we intend to have some fun with all this as well.
+So you know, we intend to have some fun with all this as well.
 
 [00:30:25] Art Bell:  
 How did you pick the character for Loengard?
 
 [00:30:28] Bryce Zabel:  
-Well, John Loengard is is the name of a character that I've been playing around with, putting in a UFO series since 1991. I originally thought of him as John Lone Guard, L-O-N-E, and then G-U-A-R-D. Lone Guard.
+Well, John Loengard is the name of a character that I've been playing around with, putting in a UFO series since 1991. I originally thought of him as John Lone Guard, L-O-N-E, and then G-U-A-R-D. Lone Guard.
 
 [00:30:42] Art Bell:  
 Lone Guard, I've got it.
@@ -332,7 +332,7 @@ Well, that is the you know for everyone who says, well, that's the same old thin
 Ah, how much of the show is based?
 
 [00:31:47] Bryce Zabel:  
-How much of it is based on fact? Well, it it depends, and it goes you know is is the real answer, and it goes episode by episode. I think if you watch, for example, the pilot, you'll notice that for example, Betty and Barney Hill are interviewed in the pilot by John Loengard.
+How much of it is based on fact? Well, it depends, and it goes you know is the real answer, and it goes episode by episode. I think if you watch, for example, the pilot, you'll notice that for example, Betty and Barney Hill are interviewed in the pilot by John Loengard.
 
 [00:32:02] Art Bell:  
 Right.
@@ -344,7 +344,7 @@ Did John Loengard ever actually was there a John Loengard who interviewed Betty 
 Oh yes,
 
 [00:32:12] Bryce Zabel:  
-Exactly. They were, and that's how we portrayed them. The story that Betty told, as to and Barney told, as to what happened to them that night up near Portsmouth, in the White Mountains, actually in New Hampshire. That story is lifted from, you know, their actual descriptions of what happened to them. So, depending on what particular thing we're talking about, there there's a lot of fact in there. Also, when it comes to history, to answer your your listener's question, one of the things we want to do with history is, is in so far as it is possible to stay true to things that we all know how they really went down. We want to not contradict those things, and we want the Dark Skies interpretation to be the thing that sneaks in the cracks or comes in the back door.
+Exactly. They were, and that's how we portrayed them. The story that Betty told, as to and Barney told, as to what happened to them that night up near Portsmouth, in the White Mountains, actually in New Hampshire. That story is lifted from, you know, their actual descriptions of what happened to them. So, depending on what particular thing we're talking about, there's a lot of fact in there. Also, when it comes to history, to answer your listener's question, one of the things we want to do with history is, is in so far as it is possible to stay true to things that we all know how they really went down. We want to not contradict those things, and we want the Dark Skies interpretation to be the thing that sneaks in the cracks or comes in the back door.
 
 [00:33:00] Art Bell:  
 There will be those who will charge you're muddying the waters, disinformation, taking a seed of truth and building a mountain of disinformation that's going to do damage to the to ufology.
@@ -362,13 +362,13 @@ And my feeling, and although this could change because I you know we're just get
 What made you decide to begin with Roswell, just an obvious starting point.
 
 [00:34:33] Bryce Zabel:  
-We, well, for for both Brent and I, we looked at the the sort of the situation and said that Roswell was pretty much the Rosetta Stone of the the whole UFO movement.
+We, well, for both Brent and I, we looked at the sort of the situation and said that Roswell was pretty much the Rosetta Stone of the whole UFO movement.
 
 [00:34:43] Art Bell:  
 Indeed.
 
 [00:34:44] Bryce Zabel:  
-And we happened to also believe that it's a factual event. So our our take was, if that really happened, then all kinds of other things have happened that maybe you didn't exactly hear the the truth about as as they would have you believe it. We decided to start in the 60s, though, as opposed to right after Roswell, simply because we felt that. Well, we did that for two reasons. One, that we felt the 60s represented a time when UFOs kind of got a little more respect. We stopped talking about flying saucers and we started talking about unidentified flying objects.
+And we happened to also believe that it's a factual event. So our take was, if that really happened, then all kinds of other things have happened that maybe you didn't exactly hear the truth about as they would have you believe it. We decided to start in the 60s, though, as opposed to right after Roswell, simply because we felt that. Well, we did that for two reasons. One, that we felt the 60s represented a time when UFOs kind of got a little more respect. We stopped talking about flying saucers and we started talking about unidentified flying objects.
 
 [00:35:17] Art Bell:  
 Sure,
@@ -386,7 +386,7 @@ Yeah, they're not green; they're gray.
 That's.
 
 [00:35:25] Bryce Zabel:  
-And then the other thing for the '60s-it's just one of the more colorful. It is the most colorful time frame of recent American history, so that's why we picked all that. Although your your question goes to the nature of Roswell, which we did make a very big deal about in our first standalone episode called "Moving Targets," that aired last Saturday. Mm-hmm.
+And then the other thing for the '60s-it's just one of the more colorful. It is the most colorful time frame of recent American history, so that's why we picked all that. Although your question goes to the nature of Roswell, which we did make a very big deal about in our first standalone episode called "Moving Targets," that aired last Saturday. Mm-hmm.
 
 [00:35:49] Art Bell:  
 What about what about the president who was seen in the second episode? Is there any basis in fact or
@@ -404,7 +404,7 @@ The true. Oh, you're talking about Truman
 Now. Yes. Uh huh.
 
 [00:36:05] Bryce Zabel:  
-Oh, the. I'm sorry. On the Roswell situation, what we tried to do, just for those people who are listening that that may not have seen the episode, what we did in our first full episode is we went back to Roswell and level one of Roswell may very well be that a weather balloon crashed there, and level two of Roswell may very well be that a UFO crashed there and they covered it up. Well, the Dark Skies level is level three, where we said that they had arranged a contact meeting that Harry Truman was there.
+Oh, the. I'm sorry. On the Roswell situation, what we tried to do, just for those people who are listening that may not have seen the episode, what we did in our first full episode is we went back to Roswell and level one of Roswell may very well be that a weather balloon crashed there, and level two of Roswell may very well be that a UFO crashed there and they covered it up. Well, the Dark Skies level is level three, where we said that they had arranged a contact meeting that Harry Truman was there.
 
 [00:36:35] Art Bell:  
 That's right.
@@ -425,7 +425,7 @@ Well, that's all right. You know,
 My hard feeling was, and and again, this goes to the heart of why I think there's been some misunderstanding, partly because of the promotional campaign. I think there are some people that are saying, well, you know, doggone it, that just that muddies the waters because that that's not what we believe the historical record about Roswell really suggests. And to those people, I say, I you know, I understand that. I've read I've read the same materials that you've read. Our intent is to Is to not only send up American history by giving alternative interpretations, but also to throw some changeups out there in the field of UFOs, and and the concept here is again there may be core truth to a lot of what we're talking about, but what the series is about is an alternative history, which is a is a dramatic genre of its own kind, and that I think that we're being fairly faithful to the rules of alternative history.
 
 [00:37:57] Art Bell:  
-The most successful series, Star Trek, a good example. Yes. Evolved, and I was a big Trekkie. I don't think I missed one of them. Evolved and changed, and do you do you anticipate that for Dark Skies having to evolve as a series?
+The most successful series, Star Trek, a good example. Yes. Evolved, and I was a big Trekkie. I don't think I missed one of them. Evolved and changed, and do you anticipate that for Dark Skies having to evolve as a series?
 
 [00:38:11] Art Bell:  
 Yes, absolutely.
@@ -443,19 +443,19 @@ Sure,
 Of course, and I assume that the the ganglion scene with the ganglion coming out of that guy's brain must have come to some degree from that because it did to my stomach exactly the same thing, maybe even more out of the head. Oh man!
 
 [00:39:57] Bryce Zabel:  
-Well, the ganglion, you know, there's a couple of things about the ganglion. First of all, the ganglion is as much a metaphor as a as a as a real, you know, real thing. In other words, there are some people who say, "Well, there aren't." I think one of your questions earlier was, "Look real to me." What's that?
+Well, the ganglion, you know, there's a couple of things about the ganglion. First of all, the ganglion is as much a metaphor as a real, you know, real thing. In other words, there are some people who say, "Well, there aren't." I think one of your questions earlier was, "Look real to me." What's that?
 
 [00:40:12] Art Bell:  
 I said it looked real to me.
 
 [00:40:14] Bryce Zabel:  
-Well, Todd Masters does our special effects, the the creature effects, and he's he's a pro, and he really delivered the the goods on that thing.
+Well, Todd Masters does our special effects, the creature effects, and he's a pro, and he really delivered the goods on that thing.
 
 [00:40:24] Art Bell:  
 Well, it was more than metaphorical. Something coming out of this guy's head. Well, see,
 
 [00:40:28] Bryce Zabel:  
-That's what I'm saying. I mean, what we've done in the series is is make it very real and very physical. There are other people who say, you know, really what's going on is some form of mind control or whatever. Ah. Now, my feeling to my answer to those people would would be, well, then go ahead and enjoy Dark Skies and and look at the ganglion as the metaphor for mind control if that's what you want to believe.
+That's what I'm saying. I mean, what we've done in the series is is make it very real and very physical. There are other people who say, you know, really what's going on is some form of mind control or whatever. Ah. Now, my feeling to my answer to those people would be, well, then go ahead and enjoy Dark Skies and and look at the ganglion as the metaphor for mind control if that's what you want to believe.
 
 [00:40:49] Art Bell:  
 I see. All right. Hold on, Bryce. We're going to come back and let you face your viewers.

@@ -49,7 +49,7 @@ Wrong
 Worldwide coverage everywhere else in the world, but here people were searching frantically. C-SPAN, CNN, I guess ABC did give you some coverage.
 
 [00:05:51] Richard C. Hoagland:  
-Well, the coverage is very intriguing because you're getting a lot of conflicting reports that don't square with our reports. We had, as I said, you know there were there were like fifteen to sixteen, eighteen cameras, something like that. You know you couldn't see the back because of the number of cameras. C-SPAN did show up at ten thirty. C-SPAN put in an appearance.
+Well, the coverage is very intriguing because you're getting a lot of conflicting reports that don't square with our reports. We had, as I said, you know there were like fifteen to sixteen, eighteen cameras, something like that. You know you couldn't see the back because of the number of cameras. C-SPAN did show up at ten thirty. C-SPAN put in an appearance.
 
 [00:06:12] Art Bell:  
 All right. Well, I was getting all kinds of reports about C-SPAN. C-SPAN said, "Well, we didn't cover it." Then they said, "We did cover it, but we're not going to broadcast it." This is what they were telling people.
@@ -124,7 +124,7 @@ No, no, no, no,
 No.
 
 [00:11:08] Richard C. Hoagland:  
-Okay, but but the coincidence that that's of all the you know it's like that old joke from Casablanca, of all the gin joints in all the world, The idea that Ken had placed these photographs outside NASA thirty years ago in that university, literally across the street.
+Okay, but the coincidence that that's of all the you know it's like that old joke from Casablanca, of all the gin joints in all the world, The idea that Ken had placed these photographs outside NASA thirty years ago in that university, literally across the street.
 
 [00:11:26] Ken Johnston:  
 It was just a few blocks down the street, and when I was in Oklahoma City, of course that area was cordoned off, and you couldn't drive next to it. But I was able to drive close enough that I could actually see the tragedy that had happened there, and of course the city was still in the state of shock.
@@ -217,7 +217,7 @@ Himself. Ken, I'm going to ask you to hold it there. We're breaking here at the 
 Sure is, and I have with me Richard C. Hoagland, who was a science advisor to Walter Cronkite, did some work for NASA, and for a long time has been an advocate that there's much more on the Moon and Mars than we've been told. With him tonight is Ken Johnston, who was a contractor taking care of. Actually, it was NASA's data and photo documentation supervisor by contract. And in other words, he's the guy who got all the photos, and he's with us. Back in a moment.
 
 [00:23:05] Art Bell:  
-Back now to Richard C. Hoagland and Ken Johnston. Ken, you were you were in the middle of something, so please continue.
+Back now to Richard C. Hoagland and Ken Johnston. Ken, you were in the middle of something, so please continue.
 
 [00:23:14] Ken Johnston:  
 Well, I was just explaining about whether or not I think you asked us whether we had seen any unusual features in the pictures.
@@ -304,7 +304,7 @@ Ken, would you agree with that assessment?
 Oh, absolutely. That was one of the things that the crew did: is they would take sequence shots timed to give them a stereo stereographic view of objects and the lunar surface.
 
 [00:31:07] Art Bell:  
-All right. Since you're the great expert in this area, Ken, how how can one photograph? Or I assumed wrong thing to do, of course, that one photograph would be assigned one number.
+All right. Since you're the great expert in this area, Ken, how can one photograph? Or I assumed wrong thing to do, of course, that one photograph would be assigned one number.
 
 [00:31:23] Ken Johnston:  
 Well, that that came as a surprise to me because when we would be looking for specific views of the surface, as well as where lunar rocks and things were located, even stereo pairs had sequential numbering back whenever we were getting the original data. So that was a surprise to me.
@@ -391,7 +391,7 @@ f-stop,
 Yeah, the f-stop to the point to where it it caused the sky and everything to be totally black. That's the story we were given. That's the explanation I gave up until just recently.
 
 [00:37:19] Art Bell:  
-And what what is your more recent explanation?
+And what is your more recent explanation?
 
 [00:37:23] Ken Johnston:  
 I'm going to let Richard answer that one.
