@@ -1983,7 +1983,7 @@ All right, well I really appreciate your call, sir. Thank you. `Amazon.com` has 
 Mm-hmm. Selling well there.
 
 [02:40:25] Art Bell:  
-Selling well, and I guess selling it's a good deal for people. I I tell them that I've got a book up there too, and you can get like a thirty percent discount or something.
+Selling well, and I guess selling it's a good deal for people. I tell them that I've got a book up there too, and you can get like a thirty percent discount or something.
 
 [02:40:36] Joel Rothschild:  
 Yep, they've already put it on sale. It's a brand new book, and they've got it on
