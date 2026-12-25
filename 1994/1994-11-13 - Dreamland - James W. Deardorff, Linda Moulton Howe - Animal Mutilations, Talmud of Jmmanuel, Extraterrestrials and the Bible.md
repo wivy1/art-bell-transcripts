@@ -878,7 +878,7 @@ Not in the mainstream, reputable scholars' community, you can't get them to talk
 And so, if you were to interest someone in this who is a scholar, he wouldn't be able to talk about it to his colleagues because they would call him, you know, crazy or up the wall or up the wall or, you know, something like that.
 
 [01:06:35] Art Bell:  
-Yes, at least on on the wild card line, you're on the air with Jim Deardorff. Good evening. Hello there. Hello. Yes, turn your radio off, please. Turn it off.
+Yes, at least on the wild card line, you're on the air with Jim Deardorff. Good evening. Hello there. Hello. Yes, turn your radio off, please. Turn it off.
 
 [01:06:47] Caller 4:  
 Yes.
@@ -1666,7 +1666,7 @@ Okay, we're we're way out of time, so I'm afraid I'm afraid we'll just have to i
 There's a parallel to it, and then the Talmud of Jmmanuel is a prayer to one Spirit.
 
 [01:58:50] Art Bell:  
-All right, Professor, we're out of time. I want to thank you for being on the program, and it was it was a fascinating session, and we will do this again sometime. But we're flat out of time. Gotta go.
+All right, Professor, we're out of time. I want to thank you for being on the program, and it was a fascinating session, and we will do this again sometime. But we're flat out of time. Gotta go.
 
 [01:59:02] James W. Deardorff:  
 Okay, thanks a lot, Art.

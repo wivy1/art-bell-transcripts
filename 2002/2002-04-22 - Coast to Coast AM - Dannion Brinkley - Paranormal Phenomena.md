@@ -83,7 +83,7 @@ Eric Roberts.
 Eric Roberts played you in the movie. Yeah.
 
 [00:08:38] Dannion Brinkley:  
-Yeah. And if you see it, if you can get a copy of it in Japanese, this this was on the Fox Television Network, Art, and it went probably into 70 countries. It's seen by 100 million people all over the world. And someone sent me a copy of it dubbed in Japanese, and it is it's really good to watch me speak in Japanese.
+Yeah. And if you see it, if you can get a copy of it in Japanese, this was on the Fox Television Network, Art, and it went probably into 70 countries. It's seen by 100 million people all over the world. And someone sent me a copy of it dubbed in Japanese, and it is it's really good to watch me speak in Japanese.
 
 [00:08:59] Art Bell:  
 Well, for most people, Dan, the thrill wouldn't be there. They, you know, they'd want to hear the story, and the story is really interesting. I mean, here you are growing up in a real small Southern town, and you were, well, anyway, the movie certainly made you. Who was

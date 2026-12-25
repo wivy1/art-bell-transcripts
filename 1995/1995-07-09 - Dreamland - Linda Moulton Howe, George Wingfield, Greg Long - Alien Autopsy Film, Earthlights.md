@@ -224,7 +224,7 @@ I'm looking forward to that. In fact, I want to hear it again.
 All right, I will play it again.
 
 [00:28:27] Art Bell:  
-Thank you both, and and good night.
+Thank you both, and good night.
 
 [00:28:29] Unknown Speaker 1:  
 Thank you. Thank you, Art.

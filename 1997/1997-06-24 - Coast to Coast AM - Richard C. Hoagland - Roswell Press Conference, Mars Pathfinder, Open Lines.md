@@ -3075,7 +3075,7 @@ Well, a lot of people are lazy, and they'll probably just get it because it's fr
 Well, according to Ed Dames, Courtney Brown's protocols are flawed, and according to Courtney Brown, Courtney Brown's protocols are are flawed.
 
 [03:08:02] Caller 46:  
-That's true. I was just I was just wondering if you were going to have him back on the show, and I think you should have.
+That's true. I was just wondering if you were going to have him back on the show, and I think you should have.
 
 [03:08:07] Art Bell:  
 No.

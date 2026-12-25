@@ -943,7 +943,7 @@ Right, let's talk about that for a minute, Ron. People who are in a soul state a
 I am pleased to hear that in the spirit world there is humor. If if there isn't, I'm in big trouble. I'll tell you that right now. Where do you go from here? You've written Journey of Souls. It's available now. One eight hundred the Moon is the number to get it. Are you going to write another book? Are you
 
 [01:18:21] Michael Newton:  
-Well? You know, for a long time I I said Art that I would never do another book, and and I I frankly will never. I mean, I've done my my legacy is here. I've I've written the foundational work on on what goes on between lives. What I may do is is a wrap up in the next year or two of book that that covers some of the issues that I've covered maybe here tonight on on your show in a little more detail than what I've covered in the book, but so there may be another book, but there'll never be a third one. I can tell you that.
+Well? You know, for a long time I said Art that I would never do another book, and I frankly will never. I mean, I've done my my legacy is here. I've I've written the foundational work on on what goes on between lives. What I may do is is a wrap up in the next year or two of book that that covers some of the issues that I've covered maybe here tonight on on your show in a little more detail than what I've covered in the book, but so there may be another book, but there'll never be a third one. I can tell you that.
 
 [01:18:53] Art Bell:  
 Well, I'll tell you something. I wrote a book too, and I said I will never ever write another book. It's like having a baby or something. Oh

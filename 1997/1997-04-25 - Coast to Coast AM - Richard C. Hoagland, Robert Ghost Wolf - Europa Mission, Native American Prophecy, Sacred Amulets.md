@@ -440,7 +440,7 @@ Well, then he can probably hear us.
 But if you probably, if you fax him at CNN headquarters in Atlanta.
 
 [00:46:36] Art Bell:  
-Plus you're on you're on the air right now in Atlanta.
+Plus you're on the air right now in Atlanta.
 
 [00:46:39] Richard C. Hoagland:  
 That's right, in Atlanta or anywhere in the country, call the Georgia telephone you know area code.

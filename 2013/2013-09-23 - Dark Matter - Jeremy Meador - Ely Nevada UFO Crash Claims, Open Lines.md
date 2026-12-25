@@ -1541,7 +1541,7 @@ I understand completely. Thank you. What is it? I'm sure somebody out there can 
 Yes. Can we talk about shadow people?
 
 [02:24:55] Art Bell:  
-Ah, we can indeed. Ah, turn your radio turn your radio off, please.
+Ah, we can indeed. Ah, turn your radio off, please.
 
 [02:24:59] Caller 9:  
 It doesn't always go out there. That should be off now. I believe that I was touched by a shadow person, or I should say, I believe one ruined by death.

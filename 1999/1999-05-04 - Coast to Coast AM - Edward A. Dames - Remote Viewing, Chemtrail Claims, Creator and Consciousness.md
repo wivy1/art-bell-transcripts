@@ -390,7 +390,7 @@ Well, then we all need a new life. I mean, I like my show too. I love doing this
 No, I like this life.
 
 [00:34:30] Caller 6 (Carol):  
-No, I, I disagree. I disagree. Your show is, is fantastic. Absolutely fantastic.
+No, I, I disagree. I disagree. Your show is fantastic. Absolutely fantastic.
 
 [00:34:34] Art Bell:  
 Well, I— That's fine. Thank you very much. Anything else?

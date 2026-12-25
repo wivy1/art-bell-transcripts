@@ -622,7 +622,7 @@ No, there is an address listed. In fact, they can send it either to the Mutual U
 You know what, Michael? It just might be true that if enough of these were signed and sent in, and it were actually in the hundreds of thousands or, hopefully, millions, that this administration might take note and actually use it as a reason to make an announcement.
 
 [01:04:09] Michael Lindemann:  
-It is possible, and it's very timely, too, that there's going to be an absolutely first-rate movie about Roswell on the Showtime Network on Sunday, July 31st. Now, I'm, I'm sad to say that that may cut a little bit into your audience, Art, because it's going to be broadcast, I think, during your show.
+It is possible, and it's very timely, too, that there's going to be an absolutely first-rate movie about Roswell on the Showtime Network on Sunday, July 31st. Now, I'm sad to say that that may cut a little bit into your audience, Art, because it's going to be broadcast, I think, during your show.
 
 [01:04:30] Art Bell:  
 That figures.
@@ -958,7 +958,7 @@ Oh, I see what you're getting at. Okay, I see what you're getting at.
 And information in certain science magazines kind of vindicates you that this indeed has come true.
 
 [01:22:03] Michael Lindemann:  
-Well, thank you. That's actually a rather subtle point, and I and I thank you for bringing it up. Actually, the argument is far from won. It's an extremely complicated situation. He's referring, Art, to some recent articles in Science and Nature and some other more arcane magazines from the latest research on the evolution from the species we call Homo erectus to the species we call Homo sapiens, and where indeed Homo erectus showed up around the planet, and whether or not Homo erectus evolved into Homo sapiens in one location or in several different locations, which seems rather less probable.
+Well, thank you. That's actually a rather subtle point, and I thank you for bringing it up. Actually, the argument is far from won. It's an extremely complicated situation. He's referring, Art, to some recent articles in Science and Nature and some other more arcane magazines from the latest research on the evolution from the species we call Homo erectus to the species we call Homo sapiens, and where indeed Homo erectus showed up around the planet, and whether or not Homo erectus evolved into Homo sapiens in one location or in several different locations, which seems rather less probable.
 
 And yet there is some information suggesting that Homo erectus actually migrated to various parts of the world out of Africa much earlier than previously thought, and at that stage was able then in all these independent locations eventually to show up as Homo sapiens, which would be an extraordinary thing to occur.
 
@@ -1676,7 +1676,7 @@ Do these beings exist? Well, I would say the answer is I don't know. But the rep
 [02:09:12] Art Bell:  
 They would be my least favorite. If, if you're talking about ones to meet up with, I'm not wild about reptiles anyway.
 
-On the on the toll-free line, you're on the air with Michael Lindemann. Hello.
+On the toll-free line, you're on the air with Michael Lindemann. Hello.
 
 [02:09:21] Caller 19:  
 Yes. Why should we know that aliens do actually exist?

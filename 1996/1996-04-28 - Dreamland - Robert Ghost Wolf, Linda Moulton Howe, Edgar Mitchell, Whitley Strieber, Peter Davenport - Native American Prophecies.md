@@ -970,7 +970,7 @@ It's moving that way now, Robert.
 And and the thing is, if we turn on each other, what hope is there?
 
 [01:33:05] Art Bell:  
-What hope is there? On that on that note, hold on. One thing I do know is we'll be back in a few moments. My guest is Robert Ghost Wolf. You're listening to Dreamland on a Sunday night from the High Desert. I'm Art Bell.
+What hope is there? On that note, hold on. One thing I do know is we'll be back in a few moments. My guest is Robert Ghost Wolf. You're listening to Dreamland on a Sunday night from the High Desert. I'm Art Bell.
 
 [01:33:29] Art Bell:  
 Well, this is odd. I had the fax a little while ago regarding Bexar County. That's where San Antonio, Texas, is, and that would be a logical location to hear about these creatures. If it were coming from the just a thought, San Antone. Art, can you get Robert's internet address again, please? And it's Keith. This may be my web page, Keith. So, what is your internet address?

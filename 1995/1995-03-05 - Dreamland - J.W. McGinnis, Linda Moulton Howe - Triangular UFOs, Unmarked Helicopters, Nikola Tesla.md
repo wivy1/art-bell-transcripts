@@ -750,7 +750,7 @@ Yes.
 Hi. How you doing? I'm listening to your show.
 
 [01:02:26] Art Bell:  
-Where Where are you calling from, sir?
+Where are you calling from, sir?
 
 [01:02:28] Caller 1:  
 Ohio.
