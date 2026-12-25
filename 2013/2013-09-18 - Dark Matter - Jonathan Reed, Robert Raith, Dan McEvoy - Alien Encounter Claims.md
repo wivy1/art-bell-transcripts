@@ -1387,7 +1387,7 @@ Right.
 That's where he enters the story.
 
 [01:58:25] Art Bell:  
-If we can get hold of Robert Raith briefly, I you know I don't want to keep him on the line for a long time? I just would like to, I guess, ask him what he can fill in here, what he saw, what he knows. So, so Robert would be the logical first one to get on the line, right?
+If we can get hold of Robert Raith briefly, I you know I don't want to keep him on the line for a long time? I just would like to, I guess, ask him what he can fill in here, what he saw, what he knows. So, Robert would be the logical first one to get on the line, right?
 
 [01:58:42] Jonathan Reed:  
 Absolutely, absolutely. He knows a lot. He ended up spending over a year with me just to chronicle the story, just to write the book.
