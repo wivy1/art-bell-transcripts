@@ -2224,11 +2224,8 @@ Okay. What ends up happening with web bots is is if we're running a web bot run 
 [02:33:09] George Ure:  
 Bunch of of discussions going on at places like Lymnopole, and so pieces of my post about what the web bots are predicting show up at some of these financial sites,
 
-[02:33:19] Art Bell:  
-And
-
 [02:33:20] George Ure:  
-Then we go out and sweep that same stuff. Then then then we end up getting this this feedback loop going. So we it it it's not really the kind of thing that you can put out there on a hey today here's here's the update on the web bots. You really need to.
+And then we go out and sweep that same stuff. Then then then we end up getting this this feedback loop going. So we it it it's not really the kind of thing that you can put out there on a hey today here's here's the update on the web bots. You really need to.
 
 [02:33:36] Art Bell:  
 I see your problem, and your problem is just like Princeton's problem. They are scared to death for understandable reasons, of coming on the radio and talking about what they're doing for fear that it will affect the experiment, their ongoing experiments, and I do understand that concern and fear, and that's why you don't hear a lot from them. They really are concerned about that. For you, it was a feedback problem. For them, since they, you know, it's science. They, you know, they're trying to keep their results pure. So coming on there and talking about it to millions of people could potentially pollute it.

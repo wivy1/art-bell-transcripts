@@ -1092,10 +1092,10 @@ Yeah, I think so. And again, this brilliantly orchestrated cover story that they
 [01:21:41] Art Bell:  
 No, we're going to have to hold it there, Kevin. We'll come back to that point. It does work wonders. There is no question. This is Dreamland on a Sunday evening. I'm Art Bell. More in a moment.
 
-Yes, I am. All right. Is there anything that I have neglected thus far to ask you about that really is important to get out? I
+Yes, I am. All right. Is there anything that I have neglected thus far to ask you about that really is important to get out?
 
 [01:22:11] Kevin Randle:  
-Think one of the things we need to look at is the emergent theory that what was found at Roswell, specifically on the Mac Brazel debris field, was nothing more extraordinary than a Project Mogul balloon. That seems to be the latest theory that surfaced in the last few weeks.
+I think one of the things we need to look at is the emergent theory that what was found at Roswell, specifically on the Mac Brazel debris field, was nothing more extraordinary than a Project Mogul balloon. That seems to be the latest theory that surfaced in the last few weeks.
 
 [01:22:28] Art Bell:  
 What is a Project Mogul balloon?

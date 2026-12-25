@@ -1932,7 +1932,7 @@ Absolutely, Art.
 [02:15:37] Art Bell:  
 Seth, take care, my friend.
 
-[02:15:39] Seth Shostak:  
+[02:15:38] Seth Shostak:  
 Thank you.
 
 [02:15:39] Art Bell:  

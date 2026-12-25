@@ -528,11 +528,8 @@ So somebody ought to put that photo up in front of him and say, "What about this
 [00:51:16] Richard C. Hoagland:  
 Exactly.
 
-[00:51:17] Art Bell:  
-And
-
 [00:51:17] Richard C. Hoagland:  
-Until he is confronted face to face with this photo and asked, "How can you say it's not there when it's there on official release prints that NASA sent all over the world?" And all we've done is go back to the original NASA film and simply turn up the contrast. That's all we did.
+And until he is confronted face to face with this photo and asked, "How can you say it's not there when it's there on official release prints that NASA sent all over the world?" And all we've done is go back to the original NASA film and simply turn up the contrast. That's all we did.
 
 [00:51:34] Art Bell:  
 All right. Listen to me for a second, Richard. A serious question. This is from me.
@@ -813,11 +810,8 @@ All right, ten million dollars, and and yet here's Richard C. Hoagland at a pres
 [01:10:36] Richard C. Hoagland:  
 Well, what I said, I believe, in response was that the whole premise of SETI is that there are mathematical symbols that would be coming in on radio. There be there be coded signals that would differentiate between background radio static and radio telescope and an actual ET signal, you know, toward directed toward the Earth. And what we have found in the NASA data is is geometric mathematical coded data, not in a radio way, but in pictures and photographs. And we actually have found that same data on the moon in terms of the Clementine data, which we do not have time to get into tonight. The whole point of this press conference is there's a whole perspective on the NASA experience that has been restricted from those outside of the agency,
 
-[01:11:24] Art Bell:  
-And
-
-[01:11:25] Richard C. Hoagland:  
-When you try to bring it to the ordinary press person or even the interested press person, because they don't have the background, you've got to start at square one. All right. Even with two hours, there was not enough time to present all of what we had assembled. We had really winnowed down to the best because we had to present the credentials and the credibility of our presenters,
+[01:11:24] Richard C. Hoagland:  
+And when you try to bring it to the ordinary press person or even the interested press person, because they don't have the background, you've got to start at square one. All right. Even with two hours, there was not enough time to present all of what we had assembled. We had really winnowed down to the best because we had to present the credentials and the credibility of our presenters,
 
 [01:11:47] Art Bell:  
 Of course,
@@ -2677,11 +2671,8 @@ I can imagine you were a touch tired after that.
 [03:17:40] Art Bell:  
 I was.
 
-[03:17:41] Caller 29 (London):  
-Basket
-
 [03:17:41] Art Bell:  
-Case, actually basket cases.
+Basket case, actually basket cases.
 
 [03:17:43] Caller 29 (London):  
 Yeah, yeah. Well, anyway, no, there's a couple of reasons I called. First of all, I wanted to agree with the hemp woman there. I think there's a lot of benefits to growing hemp.
