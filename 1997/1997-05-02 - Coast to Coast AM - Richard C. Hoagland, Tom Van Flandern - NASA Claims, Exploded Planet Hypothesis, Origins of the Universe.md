@@ -2006,7 +2006,7 @@ I've got you.
 In other words, Hubble could have in multiple wavelengths, and that's not including the new infrared camera they went up and just put on in February, which would allow us to penetrate the coma, sure, the scattering of light that the previous facts are on Halley was was intrigued with, and to get down to the nitty gritty. In other words, the bottom line is that Hubble was the one instrument that could have resolved several crucial scientific questions, and it was not apparently to our knowledge.
 
 [02:37:44] Art Bell:  
-All right. Well, look, I have no argument for you there, and and I think that would be a good subject for debate. On the first time caller line, you're on the air with Richard C. Hoagland. Hi.
+All right. Well, look, I have no argument for you there, and I think that would be a good subject for debate. On the first time caller line, you're on the air with Richard C. Hoagland. Hi.
 
 [02:37:54] Caller 2 (Doc):  
 Okay. This is me. Then.

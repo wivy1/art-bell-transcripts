@@ -550,7 +550,7 @@ Is- that's a little different. All right, thank you very much. So sure, that's r
 Good morning.
 
 [00:35:38] Art Bell:  
-Hi, turn your radio off and proceed. Where Where are you?
+Hi, turn your radio off and proceed. Where are you?
 
 [00:35:41] Caller 7 (T):  
 I'm in Boise, Idaho.
