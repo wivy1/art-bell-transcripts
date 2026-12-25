@@ -512,7 +512,13 @@ Well, you know, that's of course where I picked up Métisse and Boom Boom Ba fro
 I think it's actually been in three.
 
 [00:32:03] Art Bell:  
-Has it been in three? Yeah. Really, it's just the right mood for the program. This...
+Has it been in three?
+
+[00:32:04] Hank Cohen:  
+Yeah.
+
+[00:32:04] Art Bell:  
+Really, it's just the right mood for the program. This...
 
 [00:32:09] Hank Cohen:  
 Yeah, you know, it was amazing when Boom Boom Ba when we first came out. I think it was like the fifth episode or something like that. The websites went crazy. People asking, "What is that song? What is that song?" So people started posting before they even it and said, "Okay, the song is Boom Boom Ba by Metisse." And then they'd get onto the rest of it because so many people asked about that song.

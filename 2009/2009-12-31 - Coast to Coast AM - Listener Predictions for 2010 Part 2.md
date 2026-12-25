@@ -813,10 +813,16 @@ Not even if we get Bin Laden and execute him. People think there'll be closure, 
 Yes, that's the way I think so.
 
 [00:57:25] Art Bell:  
-Okay, thank you very, very much for the call. And I'm going to try and do a quick one here. Let's go to the first-time caller line. You're on the air. Well, you should be on the air. First-time caller, are you there? No. Okay. West of the Rockies. You're on the air.
+Okay, thank you very, very much for the call. And I'm going to try and do a quick one here. Let's go to the first-time caller line. You're on the air. Well, you should be on the air. First-time caller, are you there? No. Okay. West of the Rockies. You're on the air. Hi.
 
-[00:57:44] Caller 17 (Mickey):  
-Hi, hi! Happy New Year to you, Art, and I'm Mickey from Mesa, Arizona.
+[00:57:45] Caller 17 (Mickey):  
+Hi! Happy New Year to you, Art, and I'm
+
+[00:57:48] Art Bell:  
+Thank you.
+
+[00:57:48] Caller 17 (Mickey):  
+Mickey from Mesa, Arizona.
 
 [00:57:51] Art Bell:  
 You, Mickey?

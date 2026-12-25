@@ -341,19 +341,19 @@ That's what it is. I'm Art Bell. We have NASA with us in the personages of Don S
 Yes, I can hear you. Can hear me?
 
 [00:43:56] Art Bell:  
-I sure do. Let's try again and see if we can get Ray back. Ray, are you there? No. For some reason, Ray, it's like you have suddenly disappeared on us. Oh, Ray, I
+I sure do. Let's try again and see if we can get Ray back. Ray, are you there? No. For some reason, Ray, it's like you have suddenly disappeared on us.
 
 [00:44:06] Don Savage:  
-I can hear Ray on my end.
+Oh, Ray, I, I can hear Ray on my end.
 
 [00:44:09] Art Bell:  
 You're hearing Ray on your end.
 
 [00:44:10] Don Savage:  
-He is there.
+He is there, yes.
 
 [00:44:12] Art Bell:  
-Yes. Wow. Very odd. What I'm going to have to do, I guess, is to Ray. I'm going to have to try and recall you and get you back on the air. I don't know what went wrong, so we're going to redial Ray. In the meantime, Don, let me turn to you. And my question for you is, Europa. There was a Nightline show the other night, Don, in which people just from NASA were jumping up and down about water on Europa. My goodness, some people are suggesting there may be more water on Europa than there is on Earth under this ice. And I guess there is a model suggesting that volcanic venting. might provide, because of tidal forces, the possibility of life under Europa. Would you characterize that as a correct model or the possibility of a correct model?
+Wow. Very odd. What I'm going to have to do, I guess, is to Ray. I'm going to have to try and recall you and get you back on the air. I don't know what went wrong, so we're going to redial Ray. In the meantime, Don, let me turn to you. And my question for you is, Europa. There was a Nightline show the other night, Don, in which people just from NASA were jumping up and down about water on Europa. My goodness, some people are suggesting there may be more water on Europa than there is on Earth under this ice. And I guess there is a model suggesting that volcanic venting. might provide, because of tidal forces, the possibility of life under Europa. Would you characterize that as a correct model or the possibility of a correct model?
 
 [00:45:14] Don Savage:  
 Well, it's certainly an intriguing notion that they they think that based on the way they can interpret the pictures coming back from the Galileo spacecraft that that had a very close flyby of Europa. In fact, it had several of them, and we'll have several more. It looks like the ice surface on there has been moved around quite a bit and crunched up in different patterns by possibly convection, and they think in some of these areas, it looks like there may have been the result of some volcanism, as you suggested. And what you have then is two of the conditions necessary for life. You have an energy source for heat and energy, and possibly nutrients welling up if it is volcanic, coming from the interior. And you have water. And with those two conditions there, then you know what you would need is at that point is the the other necessary ingredients for life that somehow you know got started on the Earth. So it's very intriguing. It's a possibility. Some scientists have gone out on a limb and say they think that there is life there, but we have no evidence for that. But we certainly are intrigued and do want to follow up on that.
