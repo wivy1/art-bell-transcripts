@@ -359,10 +359,10 @@ I am in Las Vegas.
 Las Vegas. All right, sir. All right.
 
 [00:34:35] Caller 8:  
-I got a question. Last night I listened to another show, and there was a lady on claiming that forty percent of the Alzheimer's deaths in this country are contributed to mad cow disease, and they have not detected it. And I don't know if you had heard anything about that or not.
+I got a question. Last night I listened to another show, and there was a lady on claiming that 40% of the Alzheimer's deaths in this country are contributed to mad cow disease, and they have not detected it. And I don't know if you had heard anything about that or not.
 
 [00:34:54] Art Bell:  
-Well, it certainly is very detectable. I think that would be. I wouldn't agree with that figure. I can't authoritatively disagree with that figure. But you know, mad cow in human beings is pretty diagnosable, as far as I know, and now I don't think I buy it. Forty percent of what appears to be Alzheimer's instead mad cow disease or the human form. No, I don't buy it. Wildcard line, you're on the air. Hello.
+Well, it certainly is very detectable. I think that would be. I wouldn't agree with that figure. I can't authoritatively disagree with that figure. But you know, mad cow in human beings is pretty diagnosable, as far as I know, and now I don't think I buy it. 40% of what appears to be Alzheimer's instead mad cow disease or the human form. No, I don't buy it. Wildcard line, you're on the air. Hello.
 
 [00:35:27] Caller 9 (Adam):  
 Yeah, Art Bell.

@@ -31,7 +31,7 @@ All right, now listen to me very carefully. I'm getting a lot of phone calls. Pe
 Monster! Help me! It's coming!
 
 [00:16:22] Unknown Speaker 3 (recording):  
-Blackman and the Circle, 1959, Russian Mountains, nine dead students, the greatest unsolved mystery. And now through your contribution on `Kickstarter.com`, the truth will be revealed in The Circle, a paranormal thriller from award-winning director, based on true events. Go to `Kickstarter.com` and search The Circle and donate today. Your contribution will expose the truth about nine brutal student deaths in the Dyatlov Pass. Again, go to `Kickstarter.com`, search The Circle, make history. Jump into The Circle.
+Blackman and the Circle, 1959, Russian Mountains, nine dead students, the greatest unsolved mystery. And now through your contribution on `kickstarter.com`, the truth will be revealed in The Circle, a paranormal thriller from award-winning director, based on true events. Go to `kickstarter.com` and search The Circle and donate today. Your contribution will expose the truth about nine brutal student deaths in the Dyatlov Pass. Again, go to `kickstarter.com`, search The Circle, make history. Jump into The Circle.
 
 [00:18:07] Ross Mitchell (recording):  
 Want to take a ride? From the high desert and the great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That’s 1-952-225-5278.
@@ -2338,4 +2338,4 @@ Oh, this is bad. This is bad. Redacted. It sounds like we lost that call. Like w
 Help me! It's coming!
 
 [02:31:56] Unknown Speaker 3 (recording):  
-The Circle. 1959. Russian mountains. Nine dead students. The greatest unsolved mystery. And now, through your contribution on `Kickstarter.com`, the truth will be revealed in The Circle, a paranormal thriller from an award-winning director, based on true events. Go to `Kickstarter.com` and search The Circle and donate today. Your contribution will expose the truth about nine brutal student deaths at the Dyatlov Pass. Again, go to `Kickstarter.com`, search The Circle, make history. Jump into The Circle.
+The Circle. 1959. Russian mountains. Nine dead students. The greatest unsolved mystery. And now, through your contribution on `kickstarter.com`, the truth will be revealed in The Circle, a paranormal thriller from an award-winning director, based on true events. Go to `kickstarter.com` and search The Circle and donate today. Your contribution will expose the truth about nine brutal student deaths at the Dyatlov Pass. Again, go to `kickstarter.com`, search The Circle, make history. Jump into The Circle.

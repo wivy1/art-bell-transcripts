@@ -778,7 +778,7 @@ So there you have it. That's the latest Reuters. And then this: if you're consid
 Now, I'm going to let Lindsey Williams, my guest, recount for you the differences that he believe he believes exist between what the CDC and WHO are saying and what he knows to be the case. So there, you're caught up, Lindsey. If you would sort of recount what you know that people are not finding out elsewhere.
 
 [01:31:18] Lindsey Williams:  
-Art, the Ebola virus is the most lethal virus that medical science has ever come in contact with. Ninety percent of the people who contract it die with it. They die within three days. It's a horrible death. One medical professional described it on a radio talk show that I was on this morning as something that is worse than burning, which they say is the most painful death that a person probably can experience. And they say that Ebola is equal to it, if not worse.
+Art, the Ebola virus is the most lethal virus that medical science has ever come in contact with. 90% of the people who contract it die with it. They die within three days. It's a horrible death. One medical professional described it on a radio talk show that I was on this morning as something that is worse than burning, which they say is the most painful death that a person probably can experience. And they say that Ebola is equal to it, if not worse.
 
 [01:31:55] Art Bell:  
 And it occurs from the inside, coming out.

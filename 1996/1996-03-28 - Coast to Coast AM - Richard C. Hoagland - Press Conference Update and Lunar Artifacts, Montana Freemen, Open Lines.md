@@ -1224,7 +1224,7 @@ Now, in conjunction with that, I would like to read a couple of definitions here
 All right, read me a definition of a free man.
 
 [01:34:59] Caller 10 (recording):  
-Okay, this comes. You can go to Black's Law Dictionary or Bouvier's Law Dictionary, and it says what is a free man? One who enjoys liberty, or who is not subject to the will of another. That's first one. Second, one who enjoys or is entitled to a franchise or peculiar privilege. That's from Noah Webster's Dictionary, eighteen twenty eight.
+Okay, this comes. You can go to Black's Law Dictionary or Bouvier's Law Dictionary, and it says what is a free man? One who enjoys liberty, or who is not subject to the will of another. That's first one. Second, one who enjoys or is entitled to a franchise or peculiar privilege. That's from Noah Webster's Dictionary, 1828.
 
 [01:35:24] Art Bell (recording):  
 Which definition do you subscribe to?

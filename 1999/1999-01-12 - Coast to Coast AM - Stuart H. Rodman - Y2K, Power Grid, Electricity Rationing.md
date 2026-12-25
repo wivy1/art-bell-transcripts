@@ -1622,7 +1622,7 @@ Would that be true?
 Well, you are moving a little bit out of my area of focus. I didn't choose when I got into this to examine the nuclear issue, in the same way as I wanted to look generically at the issues confronting the grid.
 
 [01:29:20] Art Bell:  
-Now, I've heard figures that maybe ten or fourteen percent of our power comes from nuclear reactors.
+Now, I've heard figures that maybe 10 or 14% of our power comes from nuclear reactors.
 
 [01:29:27] Stuart H. Rodman:  
 I have, yes, I have seen those figures also, and there is some reference to the readiness level of the nuclear facilities in the NERC report. Although one of the reasons that I have thus far avoided tackling this issue in a comprehensive way is because the nuclear utilities are under the auspices of a separate government agency.

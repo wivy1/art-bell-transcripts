@@ -766,7 +766,7 @@ And see what you get."
 Right, and there would be others.
 
 [01:42:41] Michael Heiser:  
-Right, every letter shifts. And here's the important part: these, you know, ninety percent of the visual example I have are either things that need to go in MT or not. You know, the Masoretic text. They're not letter exchanges, as Grant was detailing and did a very good job earlier. They are things that are just not in the letter chain of the code.
+Right, every letter shifts. And here's the important part: these, you know, 90% of the visual example I have are either things that need to go in MT or not. You know, the Masoretic text. They're not letter exchanges, as Grant was detailing and did a very good job earlier. They are things that are just not in the letter chain of the code.
 
 [01:43:03] Art Bell:  
 But my point is, even if you assume the worst, and we use the British book and the American book as an example, and assume the worst with the same rate of error that we've been talking about here, you would still find areas in the book where the computer would begin to verify words.
@@ -820,7 +820,7 @@ Right. We have the Bible we have.
 Okay, and we would have a Bible, but your argument the Dead Sea Scrolls code. Your argument Dead Sea Scrolls, wherever they vary from the Masoretic text, is in fact, you know, correct and the accurate, and then the Masoretic text is wrong.
 
 [01:46:41] Michael Heiser:  
-No, no. Both texts are Masoretic. Okay, this is why when you read in books, and this is true, people aren't hoodwinking us when they say the Great Isaiah Scroll agreed 98 percent of the time with the medieval Masoretic text. Of course. That's true. Yes. That's true. Because you know why? Because they're not talking about a code. They're not talking about a letter sequence. They're talking about the proper words that convey the proper meanings.
+No, no. Both texts are Masoretic. Okay, this is why when you read in books, and this is true, people aren't hoodwinking us when they say the Great Isaiah Scroll agreed 98% of the time with the medieval Masoretic text. Of course. That's true. Yes. That's true. Because you know why? Because they're not talking about a code. They're not talking about a letter sequence. They're talking about the proper words that convey the proper meanings.
 
 [01:47:09] Grant Jeffrey:  
 I understand.

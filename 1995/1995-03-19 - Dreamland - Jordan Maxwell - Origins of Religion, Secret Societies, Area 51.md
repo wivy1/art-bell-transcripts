@@ -331,7 +331,7 @@ Well, I think that they have various motives at different times in history. We k
 However, if you don't pay your income taxes, they will find why they allow murderers back on the streets is because there is a very small percentage of 1% in the population killers.
 
 [00:34:13] Art Bell:  
-Well, as a matter of fact, I think, Jordan, the statistics show that about 7 percent of the criminals commit some incredible percentage of the the violent crime that goes on. In other words, it's a very small nucleus of very recidivistic criminals.
+Well, as a matter of fact, I think, Jordan, the statistics show that about 7% of the criminals commit some incredible percentage of the the violent crime that goes on. In other words, it's a very small nucleus of very recidivistic criminals.
 
 [00:34:29] Jordan Maxwell:  
 Yes, yes, and if you were to take them out of society, and of course the powers that be-we're talking about law enforcement and government-pretty well know with the high technology we have today, they pretty well know who they are, and most usually know where they are. Now, if they wanted to take them out of society and therefore take out this threat of violence and rape

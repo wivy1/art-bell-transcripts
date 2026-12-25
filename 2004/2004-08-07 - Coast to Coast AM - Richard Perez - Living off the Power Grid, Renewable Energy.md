@@ -1233,7 +1233,7 @@ So, you know, it's not only the appliance, but it's how you use it, where you lo
 Yeah, makes sense. Just common sense.
 
 [01:21:35] Richard Perez:  
-Yeah, common sense sort of stuff. And what we found is that we can walk into the average grid household by changing a few light bulbs, maybe even changing a few major appliances and paying a little common sense to electrical use, we can cut the electricity bill by at least twenty-five percent in a month. And with a little more care and spending a bit more money, we can cut it in half.
+Yeah, common sense sort of stuff. And what we found is that we can walk into the average grid household by changing a few light bulbs, maybe even changing a few major appliances and paying a little common sense to electrical use, we can cut the electricity bill by at least 25% in a month. And with a little more care and spending a bit more money, we can cut it in half.
 
 [01:22:03] Art Bell:  
 All right, let's take the real plunge here. Let's say that I'm the average Joe out there right now, and I want to get off the grid. I mean, I just flat want to get off the grid. That's my goal-to completely get off the grid. How much am I going to spend to do that?

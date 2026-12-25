@@ -1496,7 +1496,7 @@ It is possible under controlled conditions to produce a 95% probability of accur
 All right. Well, I was going to say I've had remote viewers on the program who say, look, Art, with a trained remote viewing crew. That means you know six or eight remote viewers who are really good. When they get a certain percentage of agreement among the remote viewers, they put it in the high nineties. Some claim a hundred percent that they just flat can't be wrong past a certain point.
 
 [01:41:24] Stephan A. Schwartz:  
-Well, I've never seen a hundred percent accuracy in anything. Certainly not, maybe an individual thing. But what I would say, and I'm willing to back this up with published papers. I mean, anybody's interested can go up to my website and get them.
+Well, I've never seen 100% accuracy in anything. Certainly not, maybe an individual thing. But what I would say, and I'm willing to back this up with published papers. I mean, anybody's interested can go up to my website and get them.
 
 [01:41:37] Art Bell:  
 Yes,

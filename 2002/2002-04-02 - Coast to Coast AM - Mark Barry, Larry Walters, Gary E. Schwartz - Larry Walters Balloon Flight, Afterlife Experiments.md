@@ -1535,7 +1535,7 @@ No, no, no, no, no, no, no. This is now where we get to the part that was the co
 Yeah, but not under these kind of controlled-
 
 [01:36:57] Gary E. Schwartz:  
-Even under these kind of controlled conditions in our laboratory, they can do this. Okay. Let me tell you the surprise. For this particular sitter, he gets good 70, 80 percent accurate. Okay. I bring the sitter back to the sequestered area, right, where they're hidden, and now I bring in sitter number four. And John says, he says, I keep hearing the song "On the Good Ship Lollipop".
+Even under these kind of controlled conditions in our laboratory, they can do this. Okay. Let me tell you the surprise. For this particular sitter, he gets good 70, 80% accurate. Okay. I bring the sitter back to the sequestered area, right, where they're hidden, and now I bring in sitter number four. And John says, he says, I keep hearing the song "On the Good Ship Lollipop".
 
 [01:37:22] Gary E. Schwartz:  
 And then he goes, "Hmm." And then he says, I'm hearing Sabrina, Sabrina, the Teenage Witch. And then he says to me, Gary, he said, "Did you bring a sitter in?" And I said, "Yes." Remember, he couldn't tell.

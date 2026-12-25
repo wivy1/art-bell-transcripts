@@ -1838,7 +1838,7 @@ By percentage, how many of these clips come from people who are under the influe
 Oh, a lot. I would say around 80%, especially the traffic stops.
 
 [01:19:06] Art Bell:  
-Eighty percent.
+80%.
 
 [01:19:07] Leland Gregory:  
 Yeah. This is just an estimate of you know from my humble opinion, but I've seen a lot of the dash cam footage, and a lot of times, you know, one of the only reasons you would pull someone over, of course, is if they were driving erratically or they had an expired tag. I had one guy. I have the audio for it. I didn't send it to you because it's just basically him screaming, but he was pulled over, and for a routine traffic stop, and the police said, "Hey, there's been a lot of problems in the area. Do mind if we look in your trunk?" And of course, the guy could have said no. You know, they didn't have probable cause,

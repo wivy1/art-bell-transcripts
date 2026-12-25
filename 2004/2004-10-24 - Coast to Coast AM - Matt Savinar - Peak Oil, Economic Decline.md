@@ -776,7 +776,7 @@ Because the thing with the horse and buggy, what people forget is that for insta
 Yes.
 
 [00:59:58] Matt Savinar:  
-Those resources, whether they came from copper or silver or whatever the resource was, though they were only available because you didn't need heavy-duty oil-powered, energy-intensive machinery to pull out copper three hundred, four hundred years ago. Copper used to come out of the mine at thirty to fifty percent purity, so you could do it. You could pull out the copper and manipulate it and build something without a lot of energy. Now the best copper mines assay out at about 0.8%. So we can't get copper. We can't get silver. We can't get steel. We can't get any of these things that we used in the 1700s and 1800s.
+Those resources, whether they came from copper or silver or whatever the resource was, though they were only available because you didn't need heavy-duty oil-powered, energy-intensive machinery to pull out copper three hundred, four hundred years ago. Copper used to come out of the mine at 30 to 50% purity, so you could do it. You could pull out the copper and manipulate it and build something without a lot of energy. Now the best copper mines assay out at about 0.8%. So we can't get copper. We can't get silver. We can't get steel. We can't get any of these things that we used in the 1700s and 1800s.
 
 [01:00:33] Art Bell:  
 So we couldn't have horses and buggies if we wanted them.
@@ -1052,7 +1052,7 @@ Turns out it's only got 20 to 40. We use 30 billion per year. Once we realized t
 Okay. Oh, Iraq.
 
 [01:22:18] Matt Savinar:  
-Away from Afghanistan, we turned to Iraq because part of one of the reasons we were in Afghanistan was a drill pipeline. Now, ANWR, according to the Department of Energy, if we drill ANWR at a lower oil prices by a whopping fifty percent. There's only enough oil in ANWR to satisfy U.S. demand for about six months. Now it'll make a lot of money for the companies that get to do the drilling, which is why you hear all of the controversy about it. But for the average person, it won't make much of a difference. Now, like I said in the first segment, we think we've got a trillion barrels left. Even if we turns out we have three trillion,
+Away from Afghanistan, we turned to Iraq because part of one of the reasons we were in Afghanistan was a drill pipeline. Now, ANWR, according to the Department of Energy, if we drill ANWR at a lower oil prices by a whopping 50%. There's only enough oil in ANWR to satisfy U.S. demand for about six months. Now it'll make a lot of money for the companies that get to do the drilling, which is why you hear all of the controversy about it. But for the average person, it won't make much of a difference. Now, like I said in the first segment, we think we've got a trillion barrels left. Even if we turns out we have three trillion,
 
 [01:22:54] Art Bell:  
 Yes,
@@ -1133,7 +1133,7 @@ Absolutely.
 The invasion, though, has gone so badly and it's been so botched that the that Iraq oil, Iraq's only producing now about I think about 50%. The number changes every day because there's pipeline attacks almost daily. They're probably I think only bringing up producing about 50%, but don't quote me on that because I haven't checked in the.
 
 [01:31:15] Art Bell:  
-You mean fifty percent of pre-war production?
+You mean 50% of pre-war production?
 
 [01:31:19] Matt Savinar:  
 I think it's fifty. You know, I can't say right off the top of my head. I'd have to go look it up. But they're at far. They're what they're pumping out right now is far less than what they're capable of pumping out. It's far less than what the Bush administration had hoped that they would be pumping out.
@@ -1649,7 +1649,7 @@ So we can't really do what we need to do without crashing the economy.
 So there would be no decision you could make that that would be, that would affect anything really. I mean, not the coming calamity.
 
 [02:14:22] Matt Savinar:  
-I mean, you could ask people to conserve, and that might buy us a couple years at best. But the problem with conservation is, as long as if let's say we were to issue, you know, engage in a massive conservation effort, and that somehow managed not to crash the economy, because to really conserve, we need to cut our consumption by right now fifty, sixty, seventy percent. You'd have auto companies going out of business, airlines going out of business, which is already happening. But let's say we could somehow conserve energy enough to bring the price of oil back down to say $40 a barrel.
+I mean, you could ask people to conserve, and that might buy us a couple years at best. But the problem with conservation is, as long as if let's say we were to issue, you know, engage in a massive conservation effort, and that somehow managed not to crash the economy, because to really conserve, we need to cut our consumption by right now 50, 60, 70%. You'd have auto companies going out of business, airlines going out of business, which is already happening. But let's say we could somehow conserve energy enough to bring the price of oil back down to say $40 a barrel.
 
 [02:14:53] Art Bell:  
 Okay.
@@ -2147,7 +2147,7 @@ But the thing we're not yet seeing, and I've been looking and I can't find, is d
 All right, all right. That's a really good question, Matt. Well, how drastic, you know, how drastic a slide, and how quick, and so forth.
 
 [02:45:33] Matt Savinar:  
-Conservatively, we'll be losing 1.5% to 3% of our supply per year. You couple that with we need conservatively 1.5% to 3% extra to feed economic growth. So that's a 3% to 6% shortfall between what we need for economic growth and what we able to pull on the ground, and that's conservatively like the report that just came out from Petroleum Review. A lot of countries are declining at a rate of 10, 15, 20 percent, and the rate of decline is picking up. Now you throw on top of that disruptions in supply due to terrorism and war and issues like that,
+Conservatively, we'll be losing 1.5% to 3% of our supply per year. You couple that with we need conservatively 1.5% to 3% extra to feed economic growth. So that's a 3% to 6% shortfall between what we need for economic growth and what we able to pull on the ground, and that's conservatively like the report that just came out from Petroleum Review. A lot of countries are declining at a rate of 10, 15, 20%, and the rate of decline is picking up. Now you throw on top of that disruptions in supply due to terrorism and war and issues like that,
 
 [02:46:02] Art Bell:  
 Sure.

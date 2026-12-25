@@ -996,7 +996,7 @@ I believe it will be larger.
 Yes, sir.
 
 [01:37:23] Caller 11:  
-Well, there was a comet in eighteen eleven, and it was supposed to be recorded to be about a million miles in diameter. Have you heard anything about that?
+Well, there was a comet in 1811, and it was supposed to be recorded to be about a million miles in diameter. Have you heard anything about that?
 
 [01:37:34] Robert Morning Sky:  
 I'm sorry, I'm ignorant of that, sir.

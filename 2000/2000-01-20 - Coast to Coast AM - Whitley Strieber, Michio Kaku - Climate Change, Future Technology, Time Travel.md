@@ -380,7 +380,7 @@ Mm-hmm.
 I mean, hopelessly out of date. And where is that going? Is that is can that continue, Doctor? Can they really keep doubling every eighteen months, or where are they going to hit a brick wall, aren't they?
 
 [00:30:31] Michio Kaku:  
-That's right. By twenty sixteen, twenty twenty, Silicon Valley could become a rust belt. In my book, Visions, I take science out to a hundred years, and by twenty twenty, you may see homeless people and slums in Silicon Valley. In fact, your glasses may recognize a humble person selling pencils on the street with a tin cup, and your glasses will say, "My God, it's Bill Gates." 
+That's right. By 2016, 2020, Silicon Valley could become a rust belt. In my book, Visions, I take science out to a hundred years, and by 2020, you may see homeless people and slums in Silicon Valley. In fact, your glasses may recognize a humble person selling pencils on the street with a tin cup, and your glasses will say, "My God, it's Bill Gates." 
 
 The point here is that Silicon cannot sustain these fantastic advances beyond about 2015, and the reason is that we'll be etching on molecules by that point. We're going to go to DNA computers, protein computers, molecular computers, quantum computers. A new generation of computers will be up for grabs.
 
@@ -1138,7 +1138,7 @@ Right, right here.
 Listen, I want to give you an opportunity. I know you have any number of books. I have in front of me "Visions." I know you have Hyperspace. You have other books. If somebody were to begin, doctor, to read, you know, a first timer, what would you recommend they would read first of your works?
 
 [01:26:16] Michio Kaku:  
-Well, I would recommend that they read Visions because that takes us twenty, fifty, hundred years into the future, and then I would recommend Beyond Einstein and Hyperspace because then we're talking about going a few thousand years into the future when we have the ability to manipulate hyperspace, and of course that's far beyond anything that we could do at the present time. So I would first start with Visions because it starts with the year twenty twenty, and then works its way up to twenty one hundred, and I've interviewed one hundred fifty of the world's top scientists for that book. That book is the most authoritative, the most scientifically valid understanding of the next century by one hundred fifty interviews with the scientists who are inventing the future. these are the people inventing the future in their laboratories, and this is their story presented in the book Visions. A thousand, of course, far beyond that.
+Well, I would recommend that they read Visions because that takes us twenty, fifty, hundred years into the future, and then I would recommend Beyond Einstein and Hyperspace because then we're talking about going a few thousand years into the future when we have the ability to manipulate hyperspace, and of course that's far beyond anything that we could do at the present time. So I would first start with Visions because it starts with the year 2020, and then works its way up to 2100, and I've interviewed one hundred fifty of the world's top scientists for that book. That book is the most authoritative, the most scientifically valid understanding of the next century by one hundred fifty interviews with the scientists who are inventing the future. these are the people inventing the future in their laboratories, and this is their story presented in the book Visions. A thousand, of course, far beyond that.
 
 [01:27:09] Art Bell:  
 A thousand scientists.

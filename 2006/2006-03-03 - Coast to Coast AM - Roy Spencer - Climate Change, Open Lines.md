@@ -1411,7 +1411,7 @@ Same effect. We are going to go into a next a very cooling cycle. Here in the So
 Right?
 
 [01:49:29] Caller 10 (Jeffrey):  
-Go back up again. So therefore, we're going to start to see a slower change by, I say, twenty fifteen, twenty fourteen in that area. You're going to start to see the cycle start to change from a very warm cycle to a very cold cycle.
+Go back up again. So therefore, we're going to start to see a slower change by, I say, 2015, 2014 in that area. You're going to start to see the cycle start to change from a very warm cycle to a very cold cycle.
 
 [01:49:49] Art Bell:  
 All right. Well, then you've answered the when part of my question. How severe do you think it will become on the warm side? We're we're

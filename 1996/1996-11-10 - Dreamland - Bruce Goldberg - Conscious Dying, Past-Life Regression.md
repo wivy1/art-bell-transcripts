@@ -1274,7 +1274,7 @@ The raccoons also stopped their activities completely. They were completely sile
 You know, the first thing that comes to my mind, and that is that, did you check to see where there was any UFO sighting that night?
 
 [01:13:35] Caller 6:  
-I didn't, sir. But again, the OBEs seem to pass into that direction occasionally, about thirty-five percent. Well, okay.
+I didn't, sir. But again, the OBEs seem to pass into that direction occasionally, about 35%. Well, okay.
 
 [01:13:43] Bruce Goldberg:  
 I I think most. You're describing something. Again, that would be one thing I would like to eliminate to make sure there wasn't any either electronic disturbance or even a UFO sighting. But let's say there wasn't. Let's say this was all your own experience of an OBE. I think most of your discomfort that you're describing was really due to the lack of knowledge of what that was. The fear of the unknown, not so much that some entity was trying to pull your body apart or to do some psychic dismemberment, which people sometimes think out of body experiences are. They're not. I think it's just simply a matter of like a little child will be afraid of the dark if he sees a monster movie. You see, the fear of the unknown.

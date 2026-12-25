@@ -1734,12 +1734,12 @@ Okay, Dean. Welcome to the program.
 [02:14:57] Caller 25 (Dean):  
 I would like to discuss a few things with you, which I think could create a reversal program in our country. I don't necessarily like the leadership of President Clinton, and I feel like we're going into a pivotal downward effect, which we could possibly hit economic chaos. I consider President Clinton having a psychological profile of incompetency, supported by a lame duck Congress that is not giving us representation, which goes along with your previous guest, Representative Duke.
 
-And I am proposing that we go with a reversal program Where we start taking care of our own in the United States, and part of that is raising the standard minimum wage to $10 an hour with no exceptions and no loopholes, and having a straight ten percent payment of the gross income.
+And I am proposing that we go with a reversal program Where we start taking care of our own in the United States, and part of that is raising the standard minimum wage to $10 an hour with no exceptions and no loopholes, and having a straight 10% payment of the gross income.
 
 With the incentive of raising the $10-an-hour minimum wage, and of course we have senators standing in the shadows of their famous brothers doing nothing, which is part of the lame duck syndrome of Congress. They are not helping this country to economize, and there are no concrete plans coming from the current administration.
 
 [02:16:29] Art Bell:  
-All right. Let's stop you there and ask you how this would occur. And I didn't understand what you meant by the ten percent. Are you talking about taxation?
+All right. Let's stop you there and ask you how this would occur. And I didn't understand what you meant by the 10%. Are you talking about taxation?
 
 [02:16:37] Caller 25 (Dean):  
 Yeah.

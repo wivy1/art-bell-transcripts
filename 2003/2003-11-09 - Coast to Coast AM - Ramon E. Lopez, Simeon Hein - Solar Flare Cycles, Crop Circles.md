@@ -121,7 +121,7 @@ That was Galaxy IV.
 Galaxy IV, thank you.
 
 [00:14:51] Ramon E. Lopez:  
-In May of 1998, yeah, it was carrying somewhere between 80 and 90 percent of the pager traffic. It was carrying all the NPR feeds. I mean, anybody who works at an NPR station remembers that day, the day that they lost their feed and they had all this dead airtime they had to fill.
+In May of 1998, yeah, it was carrying somewhere between 80 and 90% of the pager traffic. It was carrying all the NPR feeds. I mean, anybody who works at an NPR station remembers that day, the day that they lost their feed and they had all this dead airtime they had to fill.
 
 [00:15:04] Art Bell:  
 All right. Now let me hit you with a scenario and see what you say. The Earth gets hit with a large event; the magnetic field becomes compressed. But instead of just one large event, we get peppered with one after another after another large event that keeps hitting the Earth's magnetic field, battering it. What are the possibilities? Have you ever considered that?

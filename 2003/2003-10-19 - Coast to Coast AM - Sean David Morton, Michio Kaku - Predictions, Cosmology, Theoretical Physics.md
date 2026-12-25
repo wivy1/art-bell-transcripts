@@ -1676,7 +1676,7 @@ That's right. Every single glacier on the planet Earth is being affected by this
 So somewhere in the visible future, there is a point where that'll be it. I mean, it's going to be runaway. Day of reckoning.
 
 [02:20:34] Michio Kaku:  
-Yeah, we're approaching a day of reckoning, a point of no return, past which even the nations of the Earth will not be able to reverse much of the environmental damage. And like I said, it's very, it's a very sad statement to make. But most people vote their pocketbook; they don't vote long term. Most people in the United States are not aware of what's happening, and it is the United States which is producing most of these gases, twenty-five percent of these gases are coming from the United States, for example.
+Yeah, we're approaching a day of reckoning, a point of no return, past which even the nations of the Earth will not be able to reverse much of the environmental damage. And like I said, it's very, it's a very sad statement to make. But most people vote their pocketbook; they don't vote long term. Most people in the United States are not aware of what's happening, and it is the United States which is producing most of these gases, 25% of these gases are coming from the United States, for example.
 
 [02:21:03] Art Bell:  
 Which is why we're not that aware, because we're the perpetrators.

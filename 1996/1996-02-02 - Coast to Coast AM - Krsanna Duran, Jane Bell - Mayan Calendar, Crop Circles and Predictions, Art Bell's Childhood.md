@@ -420,7 +420,7 @@ At the beginning.
 Yes.
 
 [00:35:38] Krsanna Duran:  
-Now through, five thousand one hundred and twenty-five years, which was the entire duration of the calendar, at these it's it these different numbers have been constantly in change through all these years. Well, in twenty twelve, they zero out again, and all the numbers read zero, zero, zero, zero, zero again.
+Now through, five thousand one hundred and twenty-five years, which was the entire duration of the calendar, at these it's it these different numbers have been constantly in change through all these years. Well, in 2012, they zero out again, and all the numbers read zero, zero, zero, zero, zero again.
 
 [00:35:58] Art Bell:  
 So the calendar then begins again.

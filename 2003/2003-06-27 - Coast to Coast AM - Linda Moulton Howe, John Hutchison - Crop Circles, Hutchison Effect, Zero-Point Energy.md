@@ -125,7 +125,7 @@ Yes.
 And then the next day, how far away was the crop formation found?
 
 [00:20:16] Andreas Müller (recording):  
-The formation was exactly in the area where the light came from, but because the trees were in between him and the lights, he's not 100 percent sure that this came from the very same spot. But it was in 97 very similar. There was also a bunch of trees in between, but it is like yeah, one can say was it was very at least very close to the spot where the new formation had formed.
+The formation was exactly in the area where the light came from, but because the trees were in between him and the lights, he's not 100% sure that this came from the very same spot. But it was in 97 very similar. There was also a bunch of trees in between, but it is like yeah, one can say was it was very at least very close to the spot where the new formation had formed.
 
 [00:20:45] Linda Moulton Howe:  
 And as we move past the bottom of the half hour into the next segment, we will hear some more comments from England, from Belgium, and the United States on extraordinary formations there.

@@ -1084,7 +1084,7 @@ All right.
 Okay. When you stimulate the brain to induce various responses like pain, pleasure, motor functions, that doesn't automatically eliminate other sources of these responses like the non-brain stimulated responses. You can still feel pleasure, pain, other ways. I could lift your arm up, for instance, and it would move. And I would really like to ask Matthew: How does finding the God part of the brain eliminate the existence of God? The non-brain existence of God.
 
 [01:58:48] Matthew Alper:  
-Well, like I said, but it doesn't eliminate it. It just suggests. It doesn't eliminate it. Well, again, nothing can eliminate it. You know, again, I'm not saying that I know with a hundred percent certainty.
+Well, like I said, but it doesn't eliminate it. It just suggests. It doesn't eliminate it. Well, again, nothing can eliminate it. You know, again, I'm not saying that I know with 100% certainty.
 
 [01:59:00] Caller 6:  
 Thank you for saying that, Matthew.

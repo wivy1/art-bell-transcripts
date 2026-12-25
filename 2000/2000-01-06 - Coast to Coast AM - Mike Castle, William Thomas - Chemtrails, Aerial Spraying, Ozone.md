@@ -284,7 +284,7 @@ But at the same time, I think if there is enough demonstration of a better techn
 Yes, a very very long. It was like four or five pages of resume. I mean, you've done a very great deal.
 
 [00:31:24] Mike Castle:  
-Well, and I don't need a resume because I've worked for myself for an awful long time. But biological or bioremediation and cleanups. Don and I developed a process called biointegration. It's on the web, by the way. It's a very sophisticated process of cleaning these things up, and on the ground and in the water, not in the air. At least we haven't tried it there. But no, I would concur with you 100 percent. Or imagine that would the health benefits be compromiseable if they're going to be doing all this other stuff, which should be so much better for us?
+Well, and I don't need a resume because I've worked for myself for an awful long time. But biological or bioremediation and cleanups. Don and I developed a process called biointegration. It's on the web, by the way. It's a very sophisticated process of cleaning these things up, and on the ground and in the water, not in the air. At least we haven't tried it there. But no, I would concur with you 100%. Or imagine that would the health benefits be compromiseable if they're going to be doing all this other stuff, which should be so much better for us?
 
 [00:32:04] Art Bell:  
 Yes,

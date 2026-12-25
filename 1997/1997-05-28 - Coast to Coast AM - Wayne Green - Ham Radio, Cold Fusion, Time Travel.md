@@ -902,7 +902,7 @@ Run into the same phenomenon.
 That's right.
 
 [00:57:37] Wayne Green:  
-So it's almost something to think about. As I say, I've reviewed this on page three of my little guide. Another thing.
+So it's almost something to think about. As I say, I've reviewed this on page 3 of my little guide. Another thing.
 
 [00:57:45] Art Bell:  
 All right, all right. Let me stop you. Okay. Let me ask you about the ethical, moral side of it. We were talking the other night-a really interesting discussion about a horrible thing: the rendering of domestic pets for pet food. And it's horribly true. But somebody called up and said, "You know, then isn't transplantation of hearts, lungs, whatever, isn't that in almost the same way a form of cannibalism?" Well-

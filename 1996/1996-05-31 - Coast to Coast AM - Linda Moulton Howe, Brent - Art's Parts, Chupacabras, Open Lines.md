@@ -1129,7 +1129,7 @@ Mm-hmm.
 I spoke with you earlier today. I'm sorry I didn't identify who I was. I'm the one that wanted to remind your audience on our show tonight that your glimpses, Volume Two, will not be coming out on time.
 
 [01:48:00] Linda Moulton Howe:  
-Oh yes, thank you. You called about art. This is the the labor that I'm in on volume two of Glimpses of Other Realities, and a lot of people have been writing because I had hoped that I would have this book out this summer. But it's a very complex book, and it looks like now that the earliest that it will be out will be September of 1996.
+Oh yes, thank you. You called about art. This is the the labor that I'm in on volume 2 of Glimpses of Other Realities, and a lot of people have been writing because I had hoped that I would have this book out this summer. But it's a very complex book, and it looks like now that the earliest that it will be out will be September of 1996.
 
 [01:48:23] Art Bell:  
 All right.

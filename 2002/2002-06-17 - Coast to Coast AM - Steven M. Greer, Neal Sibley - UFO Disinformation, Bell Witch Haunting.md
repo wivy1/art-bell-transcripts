@@ -259,7 +259,7 @@ This has been quite of an experience. I really didn't know what I was getting in
 You may get what you wish for, huh? All right. All right. Give me a sort of a 101. I don't know why, with a name like mine, I wouldn't know the history of the Bell Witch, but fill us all in a little bit on the history of the Bell Witch.
 
 [00:48:38] Neal Sibley:  
-Okay, this this event started first began in eighteen eighteen, and the on the frontier in Middle Tennessee, and what occurred was there was a family, that was a first generation pioneer family, and they had been on this this farm for about ten fifteen ten to fifteen years, and they were considered to be a fine, upstanding Christian family and sort of the the you know pillars of the community. But one day, while John Bell was on the backside of his farm, he saw a strange looking animal that he could not identify, which was not all that unusual on the frontier, you know because you would encounter animals that you had not seen.
+Okay, this this event started first began in 1818, and the on the frontier in Middle Tennessee, and what occurred was there was a family, that was a first generation pioneer family, and they had been on this this farm for about ten fifteen ten to fifteen years, and they were considered to be a fine, upstanding Christian family and sort of the the you know pillars of the community. But one day, while John Bell was on the backside of his farm, he saw a strange looking animal that he could not identify, which was not all that unusual on the frontier, you know because you would encounter animals that you had not seen.
 
 [00:49:20] Art Bell:  
 Of course.
@@ -726,7 +726,7 @@ Right.
 Well, it did it. Right. It killed John Bell. You know that?
 
 [01:12:15] Neal Sibley:  
-He he killed him in December of eighteen twenty, and it left a few months afterwards. But it vowed it would return in seven years.
+He he killed him in December of 1820, and it left a few months afterwards. But it vowed it would return in seven years.
 
 [01:12:26] Art Bell:  
 It said it would come back.
@@ -1298,7 +1298,7 @@ All right, hold it, hold it, hold it, hold it. Right, disturbing experiences. Ye
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:45:10] Art Bell:  
-There's nothing at all imaginary about the Bell Witch, which killed eventually John Bell in December of eighteen twenty one. And there's nothing imaginary about what's going on right now because I've got some cautionary news for you. The Bell Witch, the Bell Witch isn't gone. My guest is Neal Sibley, and we're discussing the Bell Witch. Now, something happened when Neal began writing about the Bell Witch, when he began to write the screenplay about the Bell Witch, I believe he opened a door and things began to happen to him. Neal, you want to pick it up there?
+There's nothing at all imaginary about the Bell Witch, which killed eventually John Bell in December of 1821. And there's nothing imaginary about what's going on right now because I've got some cautionary news for you. The Bell Witch, the Bell Witch isn't gone. My guest is Neal Sibley, and we're discussing the Bell Witch. Now, something happened when Neal began writing about the Bell Witch, when he began to write the screenplay about the Bell Witch, I believe he opened a door and things began to happen to him. Neal, you want to pick it up there?
 
 [01:46:01] Neal Sibley:  
 Yes. What happened? I'm going to backtrack here a little bit. But when I when this was first revealed to me, and again, I had never heard of it, and it was, you know, a history book was just essentially left on my desk, and I came in and after sort of getting a feel for this story, and and when I read the the history of the Bell Witch, I knew right away that was what I was looking for.

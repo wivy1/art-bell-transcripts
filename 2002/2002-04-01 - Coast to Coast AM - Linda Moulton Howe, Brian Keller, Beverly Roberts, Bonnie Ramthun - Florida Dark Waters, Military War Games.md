@@ -467,7 +467,7 @@ Yeah.
 Uh-huh. Of the things that we are going to discuss tonight, we will talk of many things, Bonnie. How much of your work, by percentage, are you completely unable to speak about?
 
 [00:51:45] Bonnie Ramthun:  
-Very little. I would say around 10 to 15 percent, which will you know will freeze my mouth shut, and not because I'm afraid of prison. Although I am, I hear it's real cold, the food's bad. Don't want to end up there, but because those things might be of use to the enemy, and that's really you know I was so scared getting my clearances because I thought, what are they going to do? Are they going to put electrodes in my brain? Because people would come back from their clearance review, you know, and they would just be pale and shaky.
+Very little. I would say around 10 to 15%, which will you know will freeze my mouth shut, and not because I'm afraid of prison. Although I am, I hear it's real cold, the food's bad. Don't want to end up there, but because those things might be of use to the enemy, and that's really you know I was so scared getting my clearances because I thought, what are they going to do? Are they going to put electrodes in my brain? Because people would come back from their clearance review, you know, and they would just be pale and shaky.
 
 [00:52:14] Art Bell:  
 Really?

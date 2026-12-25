@@ -636,7 +636,7 @@ Well, I'm not negating that our species has changed over time, but we're still h
 Well, in that sense, you might say that evolution, natural evolution, is pushing us towards rapid extinction rather than anything superior.
 
 [01:16:09] Art Bell:  
-I, as I look around the planet, and I'm sure you see the same things, as we hear about the Arctic with 40 percent less ice, as we hear about the Antarctic with ice fields falling off into the water, as we hear about the ozone hole enlarging and more cancers and more disease, emerging diseases from the rainforest and so on. Is there a message there for all of us?
+I, as I look around the planet, and I'm sure you see the same things, as we hear about the Arctic with 40% less ice, as we hear about the Antarctic with ice fields falling off into the water, as we hear about the ozone hole enlarging and more cancers and more disease, emerging diseases from the rainforest and so on. Is there a message there for all of us?
 
 [01:16:42] Hugh Ross:  
 Well, I'd be willing to give some credibility to the ozone problem because there we got very good measurements that shows a connection between human activity, industrial activity.

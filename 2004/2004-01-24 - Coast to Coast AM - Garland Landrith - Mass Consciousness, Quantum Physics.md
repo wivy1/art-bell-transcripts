@@ -1668,7 +1668,7 @@ Yes, but they aren't found in all the what do they call it-the baby formulas. Ex
 Well, I think we all know that breastfeeding confers upon the infant special immunities, or at least that's the old wives' tale, and I don't think it's such an old wives' tale. There's truth to it, isn't there? It gives immunities and natural things that we're meant to have.
 
 [01:45:53] Garland Landrith:  
-Oh, there's a whole bunch of new research on that too. It's awesome stuff. The field of nutrition has grown incredibly, and I, in fact, as a matter of fact, you can change everything through nutrition. I can show you if I can put a person on a diet and get them out of depression, just simply by having them actually, and usually 80 percent of the time, if they just add more vegetables to their diet, they'll get out of that depression.
+Oh, there's a whole bunch of new research on that too. It's awesome stuff. The field of nutrition has grown incredibly, and I, in fact, as a matter of fact, you can change everything through nutrition. I can show you if I can put a person on a diet and get them out of depression, just simply by having them actually, and usually 80% of the time, if they just add more vegetables to their diet, they'll get out of that depression.
 
 [01:46:15] Art Bell:  
 Really?
@@ -2037,7 +2037,7 @@ Well, I wanted to get a background before I went into those because they're so f
 Oh yes.
 
 [02:13:28] Garland Landrith:  
-And what they did is they took a series. They took about four or five cities. They randomly chose one, and these were cities that had, on the average, 1,000 shells per year hitting the town over the past three years. Okay, we took one city. We taught about one percent of them to meditate, and then what happened was the next year, no shells hit that city. But meanwhile, they continued shelling the other four cities, which are about a couple miles away. They continued shelling them for the next year for about a thousand shells. You know, the same way.
+And what they did is they took a series. They took about four or five cities. They randomly chose one, and these were cities that had, on the average, 1,000 shells per year hitting the town over the past three years. Okay, we took one city. We taught about 1% of them to meditate, and then what happened was the next year, no shells hit that city. But meanwhile, they continued shelling the other four cities, which are about a couple miles away. They continued shelling them for the next year for about a thousand shells. You know, the same way.
 
 [02:14:03] Art Bell:  
 See, I had no idea any of this was going on. Well, that's not true. I knew some research was going on, but not at the levels that you've quoted tonight.

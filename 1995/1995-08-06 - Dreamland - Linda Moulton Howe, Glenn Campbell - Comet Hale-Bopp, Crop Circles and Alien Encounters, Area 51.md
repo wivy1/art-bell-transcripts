@@ -456,7 +456,7 @@ Well, I guess the my analogy would be to a distant an island kingdom that has ha
 I don't... Nothing I see indicates that the aliens are in are evil in any way, are are out to take us over. They obviously, if they had that that intention, they would have done that long ago. They would have blown us out of the solar system.
 
 [00:44:11] Art Bell:  
-Let's center back on Area 51. In your Area 51 Viewer's Guide, right on - I don't know, page one or page two. Page one, I think it says, "Warning: Freedom Ridge and White Sides are now closed." And you warn people you go up into these areas, and you're going to get arrested. Is that right?
+Let's center back on Area 51. In your Area 51 Viewer's Guide, right on - I don't know, page 1 or page 2. Page 1, I think it says, "Warning: Freedom Ridge and White Sides are now closed." And you warn people you go up into these areas, and you're going to get arrested. Is that right?
 
 [00:44:31] Glenn Campbell:  
 It's a great danger because the the border is very, very poorly marked. These, by the way, are the hills that people used to climb up to look down on on the secret base. What you saw in the distance was looked like an average Air Force base. It's not much different from Nellis, looking down on Nellis Air Force Base.

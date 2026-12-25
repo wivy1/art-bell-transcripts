@@ -2232,7 +2232,7 @@ Which could not have been more exactly right. There was no vain philosophy inter
 No, I tried not to do that.
 
 [03:17:34] Caller 20 (Kathy):  
-You did a very good job. I just want to make one quick remark on that, and that was on page two hundred at the end of that chapter, where you quote scripture from the NIV. Yep. The only part you left out was why God was going to send a deluding influence on all the people.
+You did a very good job. I just want to make one quick remark on that, and that was on page 200 at the end of that chapter, where you quote scripture from the NIV. Yep. The only part you left out was why God was going to send a deluding influence on all the people.
 
 [03:17:52] Art Bell:  
 Mm-hmm.

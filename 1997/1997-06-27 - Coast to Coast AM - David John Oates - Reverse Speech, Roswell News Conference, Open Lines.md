@@ -967,7 +967,7 @@ Without specific knowledge of what did occur at Roswell, but simply with knowled
 Yeah, he doesn't give much away in terms of what really happened, because I don't think, quite frankly, this man knows. Based on the reversals, he knows that there's some collusion going on with NASA. The first one, he knows he was given a job to do. He rode with the plan. I don't know how he specifically faked the vid, the video, but it was well. He we faked it, and it's not true. I mean, it's very bizarre. Oh, not well, bizarre. It's blatant. It's just blatant. I as I said, I don't know how they could do it. Okay, here's another exceptionally clear one. I'm not too sure what this means, but
 
 [01:24:39] John Haynes (recording):  
-This report has four main conclusions. If you have your books, turn to page three. We'll have a lesson, and
+This report has four main conclusions. If you have your books, turn to page 3. We'll have a lesson, and
 
 [01:24:46] David John Oates:  
 He simply says, "Sell the battle, sell the battle."
@@ -1234,7 +1234,7 @@ I've deleted the blank already.
 Right.
 
 [01:40:48] David John Oates:  
-These conclusions are listed in page three, as I said in the book.
+These conclusions are listed in page 3, as I said in the book.
 
 [01:40:51] John Haynes (recording):  
 Please roll the video.

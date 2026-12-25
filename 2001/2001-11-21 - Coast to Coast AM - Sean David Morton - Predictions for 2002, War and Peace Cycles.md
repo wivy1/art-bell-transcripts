@@ -1457,7 +1457,7 @@ April of 2001.
 April 2002. I'm sorry. April of 2002.
 
 [01:44:51] Sean David Morton:  
-There's some you know some heavy duty stuff going on. There's once again at the same time the market was crashing. I also saw interest rates going down to two percent, which is we've got now, and I saw unemployment going up to 6.5, which is on its way to doing. But at the same time, the market is climbing. I guess we can talk about this now. But between April and June of 2002 is going to be the steady rise in the markets. That's where it's going to really pick up and pick up stability. By December of next year, the confidence in the market will be very very high. It'll be back up into the realm of high 11,000, 12,000 or so.
+There's some you know some heavy duty stuff going on. There's once again at the same time the market was crashing. I also saw interest rates going down to 2%, which is we've got now, and I saw unemployment going up to 6.5, which is on its way to doing. But at the same time, the market is climbing. I guess we can talk about this now. But between April and June of 2002 is going to be the steady rise in the markets. That's where it's going to really pick up and pick up stability. By December of next year, the confidence in the market will be very very high. It'll be back up into the realm of high 11,000, 12,000 or so.
 
 [01:45:28] Art Bell:  
 That's the Dow. How about the Nasdaq?

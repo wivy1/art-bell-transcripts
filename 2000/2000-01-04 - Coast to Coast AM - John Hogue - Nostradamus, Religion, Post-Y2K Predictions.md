@@ -1174,7 +1174,7 @@ That's true. That could happen. But the other side of it is that in 20, 30 years
 Well, they already say that, really.
 
 [01:56:34] John Hogue:  
-But I mean, you're saying it. But I'm saying in 20 years from now, it doesn't take a prophet to see where America may be boycotted by the rest of the world because the rest of the world is trying to sort out its issues and America doesn't want to. I am hopeful that we as Americans, since we have been the leaders in the 20th century of so many wonderful things, that we will be the leaders of taking the world into a still into a prosperity, but a prosperity that's not going to destroy the future for our kids. And the way we're wasting four percent of the earth's population is using 25% of the earth's resources and making 25% of the global warming.
+But I mean, you're saying it. But I'm saying in 20 years from now, it doesn't take a prophet to see where America may be boycotted by the rest of the world because the rest of the world is trying to sort out its issues and America doesn't want to. I am hopeful that we as Americans, since we have been the leaders in the 20th century of so many wonderful things, that we will be the leaders of taking the world into a still into a prosperity, but a prosperity that's not going to destroy the future for our kids. And the way we're wasting 4% of the earth's population is using 25% of the earth's resources and making 25% of the global warming.
 
 [01:57:13] Art Bell:  
 Can't go on.

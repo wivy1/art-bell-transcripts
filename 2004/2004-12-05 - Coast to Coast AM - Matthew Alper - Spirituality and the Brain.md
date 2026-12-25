@@ -111,7 +111,7 @@ That's precisely why I said I'm upfront about it. You see, if I'm telling you I'
 Well, here's on behalf of the whole audience, I would like to ask you. Obviously, in your business, you're going to know or have some idea how much real subliminal stuff, either on broadcast or CDs or, you know, all the media that we all consume. How much is there really in there, sir? The truth.
 
 [00:27:17] Caller 1:  
-In truth, first of all, I just because I'm in the subliminal field, I don't know how many dishonest people there are out there. But just by hearsay, I would say, perhaps up to one percent of people are surreptitiously putting things on there that you're not aware of. It really does happen.
+In truth, first of all, I just because I'm in the subliminal field, I don't know how many dishonest people there are out there. But just by hearsay, I would say, perhaps up to 1% of people are surreptitiously putting things on there that you're not aware of. It really does happen.
 
 [00:27:38] Art Bell:  
 Oh, I know. I so surreptitiously, at least 1%, huh?

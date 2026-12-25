@@ -2147,7 +2147,7 @@ Are there any rules associated with time travel that cannot be spoken of?
 Well, yes, of course they won't give us the technology. Why don't they just? Well, why don't they just publish a book on how to do teleportation and go back in time? I mean, you know, this is not an episode of 3rd Rock from the Sun here.
 
 [02:02:37] Art Bell:  
-Like giving somebody in eighteen hundred TV.
+Like giving somebody in 1800 TV.
 
 [02:02:40] Bruce Goldberg:  
 Well, right. They won't blow the scientific technology. They could do that any time they want to. They don't want. It's almost like a prime directive in Star Trek here, to a degree. They will stimulate us. I mean, why don't they just give us weapons and say, okay, we're going to give you a weapon that no possible country in the world would even fantasize about doing anything to you. They won't do that. They won't disturb the balance of power, if you will. What they will do is stimulate us, because remember, they're us in the future. So it's sort of like they don't want us to cheat. You see, they won't let you cheat. They will do. For example, let me show you how time travel in the universe won't let you cheat.

@@ -277,7 +277,7 @@ Yeah, I wonder about that too. Is this just the ebb and flow of this particular,
 Well, there are many mainstream scientists now who think that that may be exactly the case. That-
 
 [00:41:44] Albert Taylor:  
-And you know what? If you look at how many species have been on this planet and that are now extinct, which like I think it's like 90 percent, then the probability is that it's exactly like that. But the one thing we don't know about ancient civilizations as much as we'd like to, but the one thing we do know is we do have capability and technologies and free will that we don't have to let it go that way if we spend time to understand how it functions.
+And you know what? If you look at how many species have been on this planet and that are now extinct, which like I think it's like 90%, then the probability is that it's exactly like that. But the one thing we don't know about ancient civilizations as much as we'd like to, but the one thing we do know is we do have capability and technologies and free will that we don't have to let it go that way if we spend time to understand how it functions.
 
 [00:42:14] Art Bell:  
 Well, there's a lot of people struggling at the cutting edge, trying to do exactly that right now.

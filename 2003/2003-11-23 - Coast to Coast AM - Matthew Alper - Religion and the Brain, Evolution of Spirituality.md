@@ -625,7 +625,7 @@ And from there on things have been evolving.
 Yes, and I just I have a problem with someone who says they're an atheist because that's almost into itself a religion, as unprovable as the other. So I mean, to me, it's possible our creator did give us the God part.
 
 [00:56:48] Matthew Alper:  
-And I can appreciate that argument that ultimately nothing is a hundred percent provable. However, generally speaking, we're a skeptical species, and the burden of proof lies in proving the existence of something. So if I'm suggesting that such an object exists, it's up to me to prove that it does, rather than for everyone else to come and prove that it doesn't. Because I could then take that argument and I could apply it to unicorns and leprechauns and flying pink dragons.
+And I can appreciate that argument that ultimately nothing is 100% provable. However, generally speaking, we're a skeptical species, and the burden of proof lies in proving the existence of something. So if I'm suggesting that such an object exists, it's up to me to prove that it does, rather than for everyone else to come and prove that it doesn't. Because I could then take that argument and I could apply it to unicorns and leprechauns and flying pink dragons.
 
 [00:57:18] Art Bell:  
 Yes.

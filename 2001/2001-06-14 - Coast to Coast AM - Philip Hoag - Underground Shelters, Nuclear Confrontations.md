@@ -893,7 +893,7 @@ I don't think that's the case with the Russian sub commanders. That may have bee
 Right. SAC is standing down.
 
 [01:00:50] Philip Hoag:  
-We have no civil defense. The Russians have built a national civil defense network capable of housing seventy percent of their civilian population. That doesn't speak about what they've built for the military for the leadership. Now we can't be too critical of the Russians trying to shelter their elite and their leadership because the United States government, although it hasn't spent a nickel,
+We have no civil defense. The Russians have built a national civil defense network capable of housing 70% of their civilian population. That doesn't speak about what they've built for the military for the leadership. Now we can't be too critical of the Russians trying to shelter their elite and their leadership because the United States government, although it hasn't spent a nickel,
 
 [01:01:21] Art Bell:  
 Would it be better, Philip, if everybody had shelters? Here in the U.S., we all had shelters, and in Russia, they all had shelters. Or would it be better if everybody on both sides had no shelters at all? Which scenario is likely to invite a war?

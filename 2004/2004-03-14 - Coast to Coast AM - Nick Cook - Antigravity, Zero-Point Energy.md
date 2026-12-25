@@ -1124,7 +1124,7 @@ On KFI, Mr. Cook expressed comment early in the show on the ASAT, the Satellite 
 Course.
 
 [02:15:00] Caller 9:  
-I've got a picture here that I kept as a souvenir when I left Hughes Aircraft, and it's an F-15 at about a 45 degree angle above about 90 percent of the atmosphere. The tail number is AF 74084, and it has an ASAT mounted on the right inboard pylon, and it's a big piece of hardware. The sucker was about 35 feet long and about a foot and a half in diameter. So if anybody wishes to deny it, hey, I've got a picture of it. It hung on the wall in my laboratory for a long time.
+I've got a picture here that I kept as a souvenir when I left Hughes Aircraft, and it's an F-15 at about a 45 degree angle above about 90% of the atmosphere. The tail number is AF 74084, and it has an ASAT mounted on the right inboard pylon, and it's a big piece of hardware. The sucker was about 35 feet long and about a foot and a half in diameter. So if anybody wishes to deny it, hey, I've got a picture of it. It hung on the wall in my laboratory for a long time.
 
 [02:15:38] Art Bell:  
 Well, the technical question was whether we had weapons in space. That's what I asked Nick. But you're saying we've got weapons that can go there plenty quick and kill satellites, right?

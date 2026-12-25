@@ -2012,7 +2012,7 @@ Well, that's a subject of my next book. After Einstein's Cosmos comes out, that 
 Incredible.
 
 [02:35:15] Michio Kaku:  
-And in Parallel Worlds, I ask that very question: if there is a multiverse, and all the data points to a multiverse. Now, the WMAP satellite came out in February with the precise age of the universe. The universe is 13.7 billion years old, plus or minus one percent. And the leading theory that fits that data is something called inflation. And inflation, in turn, is based upon a multiverse of universes, bubbles forming constantly, so that our universes coexist with other bubbles. And even as we speak, big bangs have been taking place. And then the question is, what about leaving our bubble? The WMAP satellite in February, released data that indicates that we're all going to freeze to death trillions of years from now.
+And in Parallel Worlds, I ask that very question: if there is a multiverse, and all the data points to a multiverse. Now, the WMAP satellite came out in February with the precise age of the universe. The universe is 13.7 billion years old, plus or minus 1%. And the leading theory that fits that data is something called inflation. And inflation, in turn, is based upon a multiverse of universes, bubbles forming constantly, so that our universes coexist with other bubbles. And even as we speak, big bangs have been taking place. And then the question is, what about leaving our bubble? The WMAP satellite in February, released data that indicates that we're all going to freeze to death trillions of years from now.
 
 [02:36:05] Art Bell:  
 Yes,

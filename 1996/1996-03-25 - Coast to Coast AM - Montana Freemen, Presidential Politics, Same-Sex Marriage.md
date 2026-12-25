@@ -189,7 +189,7 @@ Oh, that could easily be.
 He knows he can't get it this year, and I think he'll wind up backing Dole to remain a good Republican, hoping to get the Republican nomination in 2000, assuming Dole doesn't get elected this year.
 
 [00:35:24] Art Bell:  
-Well, there's lots of ways that things can develop. One is Buchanan makes a speech at the convention, but ends up backing Bob Dole, remaining in the party. Or he can leave the party, diminishing Bob Dole's chances of ever getting into the White House, taking probably about 15 percent, I would guess, with him, and that that would just kill Dole. The other is that Ralph Nader will run in California, well, nationally, but in California, taking California away from Clinton, giving it to Dole, and I think that if Ross Perot runs, he will take equally, but only in the single digits from both candidates. So, the the real unknowns are Buchanan, and and our friend the consumer advocate Ralph Nader.
+Well, there's lots of ways that things can develop. One is Buchanan makes a speech at the convention, but ends up backing Bob Dole, remaining in the party. Or he can leave the party, diminishing Bob Dole's chances of ever getting into the White House, taking probably about 15%, I would guess, with him, and that that would just kill Dole. The other is that Ralph Nader will run in California, well, nationally, but in California, taking California away from Clinton, giving it to Dole, and I think that if Ross Perot runs, he will take equally, but only in the single digits from both candidates. So, the the real unknowns are Buchanan, and and our friend the consumer advocate Ralph Nader.
 
 [00:36:21] Caller 4 (Edward):  
 I'll be surprised if Nader shows up very much at all. I mean, that's a personal opinion, but

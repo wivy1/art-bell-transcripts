@@ -259,7 +259,7 @@ People would get approximately a 35% pay increase every paycheck. Right. Not jus
 Right.
 
 [00:39:57] Michael Badnarik:  
-The cost of goods and services is about 20 percent of that cost. Goes to IRS regulations for the companies that have to withhold the money and stuff. So not only would people have more money in their take-home pay, the cost of goods and services would drop, and that would allow people to pay off credit cards, buy a better car, get their children a better school, and because of all this surplus money, small companies would spring up all over the place, providing goods and services to attract some of that extra capital, and the economy would just flourish almost immediately.
+The cost of goods and services is about 20% of that cost. Goes to IRS regulations for the companies that have to withhold the money and stuff. So not only would people have more money in their take-home pay, the cost of goods and services would drop, and that would allow people to pay off credit cards, buy a better car, get their children a better school, and because of all this surplus money, small companies would spring up all over the place, providing goods and services to attract some of that extra capital, and the economy would just flourish almost immediately.
 
 [00:40:37] Art Bell:  
 Well, it certainly would. I mean, if everybody had 30 percent or so more money every payday, that's there'd be a flourishing, all right. But

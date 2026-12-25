@@ -1270,7 +1270,7 @@ Well, in the future, talk about ruin. How about the soul catcher implant?
 Well, that's a big one. That's a little far off in the future.
 
 [01:35:47] Art Bell:  
-Well, it is, but not that far. Twenty twenty-five, they say it'll be all set to go, and you could literally archive your entire life. That's that's an incredible thing, and then download that life to somebody else.
+Well, it is, but not that far. 2025, they say it'll be all set to go, and you could literally archive your entire life. That's that's an incredible thing, and then download that life to somebody else.
 
 [01:36:02] Caller 20:  
 That that goes along with a movie I seen not too long ago. Oh, I forget the name of it, but it's very similar to that type of experiences.

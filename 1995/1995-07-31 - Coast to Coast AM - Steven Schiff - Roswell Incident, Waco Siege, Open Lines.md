@@ -1777,7 +1777,7 @@ What speck of truth can the public expect?
 Well, I'm beginning to think, as the congressman that I had on, that those who believe that it was murder will still think so. Those who think the government was right and Koresh was nuts, and all of it was justified, are still going to think so when it's all over, and, and I, I see this widening, sir. I see this widening gulf between the government and the people. At some point, it's going to reach a critical mass.
 
 [02:20:29] Caller 16:  
-Well, what can we expect then? The average person that sits back and you know just wants to basically do the right thing and and not be involved in any of this the the stuff that we see on CNN where it says that eighty seven percent of the the black population of this country is willing to let a murderer go just because he's black.
+Well, what can we expect then? The average person that sits back and you know just wants to basically do the right thing and and not be involved in any of this the the stuff that we see on CNN where it says that 87% of the the black population of this country is willing to let a murderer go just because he's black.
 
 [02:20:50] Art Bell:  
 Yeah, yeah. I think that America's institutions, all of them, are facing a crisis of credibility, a very, very serious one. The American people, by the day and by the incident, are becoming more cynical, and I'm telling you, sir, it's really dangerous.

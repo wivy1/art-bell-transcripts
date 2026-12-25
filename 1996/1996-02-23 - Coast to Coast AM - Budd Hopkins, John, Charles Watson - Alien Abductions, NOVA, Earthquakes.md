@@ -1236,10 +1236,10 @@ Oh, you know what I'd really like to offer is the back issue with the complete s
 Really?
 
 [02:03:05] Charles Watson:  
-Yeah. It's $3. And let me just make sure the volume it is here, so that everybody can get that down. It's volume four, number three.
+Yeah. It's $3. And let me just make sure the volume it is here, so that everybody can get that down. It's volume 4, number 3.
 
 [02:03:21] Art Bell:  
-Volume four, number three. All right. And they can also get a free example of Seismo-Watch.
+Volume 4, number 3. All right. And they can also get a free example of Seismo-Watch.
 
 [02:03:25] Charles Watson:  
 Yeah, and in that, what there is, there's an order form to get that. If you want, if you want to get a complete subscription, there's also the listing of 1995 earthquakes. I squished them down pretty small in order to get all in one page. But it's but there's a complete listing. They're separated by month and as a total, you know, by month, and for the you know April, August, right, and October were the the big months. Right.

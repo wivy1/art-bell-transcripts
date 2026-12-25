@@ -796,7 +796,7 @@ Well, from David, I have confirmation. David, thank you. He says, " Art, The Was
 
 Oh my, Art. How many times do I have to tell you, Clinton's got away with it because the bulls are running in the market. People are making money. They just don't care. James in Denver, Colorado. James, I suspect you're right. And if our interest in politics in America has been reduced to the pocketbook, and completely to the pocketbook. In other words, if I'm doing okay, I'm okay. You're okay. You can stay in the White House as long as people are making money. If that's what it's come to, then so be it. And that just reinforces my complete disconnection lately with politics. It's getting to where I hate it. I almost liked it yesterday because I thought, " Aha! You know, the truth will cometh, the people will seeeth, and Bill Clinton will goeth." But none of that has happened. 
 
-As a matter of fact, again, in case you tuned in late, the latest survey, NBC Wall Street Journal survey, shows 68 percent, damn near seven out of ten people think the Clinton administration had these FBI files to get information on political opponents. Dirt. 68 percent. However, that very same poll also shows Bill Clinton leading Bob Dole by 17 points. West of the Rockies, you're on the air.
+As a matter of fact, again, in case you tuned in late, the latest survey, NBC Wall Street Journal survey, shows 68%, damn near seven out of ten people think the Clinton administration had these FBI files to get information on political opponents. Dirt. 68%. However, that very same poll also shows Bill Clinton leading Bob Dole by 17 points. West of the Rockies, you're on the air.
 
 [01:05:20] Caller 14 (Ron):  
 Yeah. Good morning, Art.

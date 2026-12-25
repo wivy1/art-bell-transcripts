@@ -146,7 +146,7 @@ They were.
 The majority of them were. Now, there's a whole lot of problems associated with the anthrax, and they have never been able to say that the anthrax did not cause the disease. So we need to start taking care of one problem before we create another one. Now, in the L.A. Times, they made the statement that only 0.2% of the people reported any problems after receiving the anthrax vaccine. Well, I have their own study right here in front of me, which I'll be glad to make available, and it says that out of the survey that they did, and I'm talking about the Senate Veterans Committee, they had 43% of the Gulf War veterans reporting immediate side effects with anthrax.
 
 [00:14:54] Art Bell:  
-Well, take a middle figure. If 20 percent were affected, and the number was 1.4 million. Somebody out there can do the math. Seems to me that'd be an awful lot of sick folks.
+Well, take a middle figure. If 20% were affected, and the number was 1.4 million. Somebody out there can do the math. Seems to me that'd be an awful lot of sick folks.
 
 [00:15:04] Joyce Riley:  
 Yeah, but they said, yeah, exactly, absolutely. Now, where does one disease leave off and the other one begin? Now, have we been able to determine what it is? No. But when you hear about them talking about going back over there and addressing Saddam Hussein's present issues, by the way, which are his sovereignty issues and his palace, which are not by UN regulation that we can go in there. That's another thing that we have decided to put on the table, as well as the fact.
@@ -778,7 +778,7 @@ Now, in that, it got loose. It was airborne. It was deadly, and the solution to 
 Well, you know, I have a somewhat different view. I tend to be a little bit more optimistic about the human species. I think that that we are quite unlikely to destroy ourselves with our own weapons. But I think that there will be occasional disasters that cause large mortality. If you look at the spread of a major new virus in a human population, I think you can see that what happens is that a lot of people can die, but not everyone does die. The research that was done, especially by the American bioweapons experts in the 1960s showed that it's ridiculously easy to kill off half of a human population, but it's very, very difficult to zero it out to kill everybody.
 
 [01:28:46] Art Bell:  
-Everybody, I know, but for all intents and purposes, anything above 50 percent is a pretty rough road. Now, there are people. It is said, even in Africa, women, prostitutes, that are it seems immune to the AIDS virus.
+Everybody, I know, but for all intents and purposes, anything above 50% is a pretty rough road. Now, there are people. It is said, even in Africa, women, prostitutes, that are it seems immune to the AIDS virus.
 
 [01:29:03] Richard Preston:  
 Well, exactly. There will always be survivors, even with the worst biological weapons, even these superbugs that are coming out of the Russian labs. Yes, there will always be survivors, but I think we have to be very concerned about the prospects of a major biological accident originating in one of these labs or indeed, terrorists getting a hold of a military virus developed in a military program.

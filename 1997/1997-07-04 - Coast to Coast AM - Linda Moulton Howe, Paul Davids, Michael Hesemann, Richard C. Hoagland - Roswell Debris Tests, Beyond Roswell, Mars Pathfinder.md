@@ -416,7 +416,7 @@ Well, I also saw a very nice cartoon in which it showed two aliens in a saucer. 
 I love it. I love it. I mean, everybody makes jokes about it all over the world. So, I mean, the U.S. Air Force definitely did a very great contribution to comedy, and I congratulate them for it.
 
 [00:55:16] Art Bell:  
-I see. All right. So, you think that 95 percent chance it is authentic? My next question is: Do you think the cameraman, so important, is going to finally decide to come forward and tell his story.
+I see. All right. So, you think that 95% chance it is authentic? My next question is: Do you think the cameraman, so important, is going to finally decide to come forward and tell his story.
 
 [00:55:34] Michael Hesemann:  
 You know the nice Chinese proverb, and it says it is difficult to prophesy, especially the future. And I can't tell you, I just don't know. I know the situation in which he is living. He is living in a neighborhood of retired military people like him. And you know, besides of his pension, besides of whatever legal follow up, because at least you know he got a large amount of money and didn't pay the tax for it. And the real reason why he is not going public is that he didn't want his neighbors to think that he did something illegal, something wrong. He doesn't want to be isolated in the neighborhood and the community where he's living and where his friends are and everything. And this is the main reason.

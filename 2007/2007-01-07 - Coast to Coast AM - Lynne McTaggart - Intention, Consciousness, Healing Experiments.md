@@ -433,7 +433,7 @@ Yeah, Art, I have a copy of the National Geographic, April 1972.
 Yes, sir.
 
 [00:36:21] Caller 8 (Richard):  
-Talking about talking about weather, and as of that year, that the average weather damage was 11 billion per year. And in 1934, this is from that National Geographic on Mount Washington, New Hampshire. There's a naval observatory up there. They clocked winds at 231 miles per hour, straight line winds, at 6,300 feet. and grapefruit-sized hail in Coffeyville, Kansas. That was 1934. I think that was before I was born. Yes, sir. One year before. One year before. And the most rainfall in one year was in India in eighteen sixty. They had a thousand and forty-two inches in one year.
+Talking about talking about weather, and as of that year, that the average weather damage was 11 billion per year. And in 1934, this is from that National Geographic on Mount Washington, New Hampshire. There's a naval observatory up there. They clocked winds at 231 miles per hour, straight line winds, at 6,300 feet. and grapefruit-sized hail in Coffeyville, Kansas. That was 1934. I think that was before I was born. Yes, sir. One year before. One year before. And the most rainfall in one year was in India in 1860. They had a thousand and forty-two inches in one year.
 
 [00:37:05] Art Bell:  
 It's a lot of rain.

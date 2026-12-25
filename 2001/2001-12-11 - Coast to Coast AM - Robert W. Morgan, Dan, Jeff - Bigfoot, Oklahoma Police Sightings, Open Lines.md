@@ -1361,7 +1361,7 @@ Yes, I do. In fact, I sent them to you. I hope you received them.
 What are they? Explain to everybody what they are.
 
 [02:06:34] Robert W. Morgan:  
-The new CDs. I had made the Bigfoot: The Ultimate Adventure, which is an audio cassette, and it is true an adventure. It takes you into the woods and teaches you my method of coming in contact, but there you only have so much time on a 90-minute cassette. I was bombarded, so finally I came up with the Bigfoot Pocket Field Manual. It covers two CDs, and these CDs give you absolute 100 percent everything you will ever need from the beginning that you don't know anything about Bigfoot to actually putting yourself in a position. They're two CDs long, and they are available now. They just came off; they're literally hot off the press.
+The new CDs. I had made the Bigfoot: The Ultimate Adventure, which is an audio cassette, and it is true an adventure. It takes you into the woods and teaches you my method of coming in contact, but there you only have so much time on a 90-minute cassette. I was bombarded, so finally I came up with the Bigfoot Pocket Field Manual. It covers two CDs, and these CDs give you absolute 100% everything you will ever need from the beginning that you don't know anything about Bigfoot to actually putting yourself in a position. They're two CDs long, and they are available now. They just came off; they're literally hot off the press.
 
 [02:07:18] Art Bell:  
 Okay,

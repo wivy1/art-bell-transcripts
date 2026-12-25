@@ -1708,7 +1708,7 @@ I wouldn't have been able to even. Oh, you mean in just the actual?
 No no no. Let me put it this way: because you have never gone to hell doesn't mean there isn't a hell.
 
 [01:23:12] Albert Taylor:  
-Oh, I would say yes. I cannot say 100 percent there isn't, but I, and let's say let's remove my experiences out of the loop, and let's just talk about a lot of people who've had near-death experiences. Because to me, that's about as close as you can get.
+Oh, I would say yes. I cannot say 100% there isn't, but I, and let's say let's remove my experiences out of the loop, and let's just talk about a lot of people who've had near-death experiences. Because to me, that's about as close as you can get.
 
 [01:23:28] Art Bell:  
 And what is as close as you can get? We'll be right back. We've got a break. This goes out to a very special person out there, a real rat, total waste of human skin. This person knows exactly who this person is. This is for you. I can't wait for my full life review. You know where I'm going.

@@ -1863,7 +1863,7 @@ No,
 We've certainly recorded more earthquakes.
 
 [02:32:57] Art Bell:  
-Yes, Jack, we have recorded more six plus earthquakes. I could go on and on. You know, the ice at the Arctic is melting. About forty percent of it gone. The Antarctic ice shelf is breaking off. The planet is definitely the weather is undergoing a change. Europe just got smashed with two storms. The meteorologists can't even begin to explain. There's some pretty Venezuela. There's some pretty bad stuff going on right now.
+Yes, Jack, we have recorded more six plus earthquakes. I could go on and on. You know, the ice at the Arctic is melting. About 40% of it gone. The Antarctic ice shelf is breaking off. The planet is definitely the weather is undergoing a change. Europe just got smashed with two storms. The meteorologists can't even begin to explain. There's some pretty Venezuela. There's some pretty bad stuff going on right now.
 
 [02:33:22] Jack Anderson:  
 Well, this is you. You asked about the millennium. I think this is the millennium where all this is going to iron out. We're either going to have to take control of this planet and get rid of the spiritual pollution,

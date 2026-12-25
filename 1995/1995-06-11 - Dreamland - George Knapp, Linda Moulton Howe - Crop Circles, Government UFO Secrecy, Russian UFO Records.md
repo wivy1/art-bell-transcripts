@@ -696,7 +696,7 @@ And I didn't- I told my son. I said, "I'm not going to call the police. What for
 All right. Well, it's a good question, George. How many people who see things like this do you think report them? Percentage-wise, I wonder how many actually get reported to any agency.
 
 [01:02:53] George Knapp:  
-I have I have statistics on that. You know, it's a it's an odd dichotomy. 90 percent of UFO sightings are misidentifications of explainable phenomena, but it's also true that nine out of ten sightings aren't reported at all, and it's easy to understand why. If you call the police in in almost any town, and I'm a big fan of police, but if you call the police, they'll keep you on the line long enough to find out if you're crazy. But they don't take the the report seriously.
+I have I have statistics on that. You know, it's a it's an odd dichotomy. 90% of UFO sightings are misidentifications of explainable phenomena, but it's also true that nine out of ten sightings aren't reported at all, and it's easy to understand why. If you call the police in in almost any town, and I'm a big fan of police, but if you call the police, they'll keep you on the line long enough to find out if you're crazy. But they don't take the the report seriously.
 
 The same is true of the military. If you call a base like Nellis, they say we're not interested. They'll even give out a UFO hotline number to send send people down the road. It's interesting that Nellis here in Nevada has never had a UFO sighting, according to a spokesperson that I interviewed.
 

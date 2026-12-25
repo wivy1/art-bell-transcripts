@@ -89,7 +89,7 @@ Ah yes, let's talk about that. There is a obviously with the use of fossil fuels
 Well, well, the camp I'm in is the camp that suggests that we're into it already and that we have been burning enough oil to create this situation. And there are non-linear changes like El Nino, and that could precipitate diseases and a number of other, you know, just terrible things. And so, to my way of thinking, we have to stop using oil. And of course, that's going to get rid of an addiction that we have to oil. We're going to have to change our ways.
 
 [00:14:40] Art Bell:  
-Well, we've got to heat our homes. We've got to drive our cars. Our commerce depends on oil. I mean, when there was a little bit of a squeeze back in the '70s, our economy went into a tailspin. I remember interest rates approaching 20, 21 percent, whatever it was. It was horrible. So you're right. We are addicted to oil. We must have oil, or else. Now, yes,
+Well, we've got to heat our homes. We've got to drive our cars. Our commerce depends on oil. I mean, when there was a little bit of a squeeze back in the '70s, our economy went into a tailspin. I remember interest rates approaching 20, 21%, whatever it was. It was horrible. So you're right. We are addicted to oil. We must have oil, or else. Now, yes,
 
 [00:15:07] Brian O'Leary:  
 And we need alternatives. And free energy, I think, is the answer. Free energy is a concept whose time is coming. It's like the Wright brothers have already flown, but we haven't yet seen commercial applications. But it's a concept that has to do with the energy that's abundant in the universe. It's all around us. It's very abundant, and we're just beginning to find out ways of using that.

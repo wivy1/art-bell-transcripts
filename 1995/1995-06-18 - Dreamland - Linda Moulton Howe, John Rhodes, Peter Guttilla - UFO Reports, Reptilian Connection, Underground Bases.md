@@ -259,7 +259,7 @@ And that just kind of hit me as kind of funny. And I think that because of today
 And that's right.
 
 [00:25:40] John Rhodes:  
-He's done a lot of studies on this and brought a lot of information forward to the public, declaring that the United States and other countries by now have very easily been able to penetrate the Earth with these thermonuclear boring machines that literally vitrify the rock, and what's left over is about 25 percent of mass. And since it's molten lava, they compress it towards the tunnel walls, and it permeates through the tunnel walls, creating a self-lined tunnel.
+He's done a lot of studies on this and brought a lot of information forward to the public, declaring that the United States and other countries by now have very easily been able to penetrate the Earth with these thermonuclear boring machines that literally vitrify the rock, and what's left over is about 25% of mass. And since it's molten lava, they compress it towards the tunnel walls, and it permeates through the tunnel walls, creating a self-lined tunnel.
 
 This is- this is great when you look back at a lot of the old stories of people in caves and caverns. Even when you're talking about books like Etidorhpa and and other stories like Smoky God, in which people talk about the hollow Earth, these stories were coming out long before we were even aware of the technology about glass-lined tunnels. And that's exactly what the technology is available today is to leave glass-lined tunnels behind. And these people reporting them way back in the last century.
 

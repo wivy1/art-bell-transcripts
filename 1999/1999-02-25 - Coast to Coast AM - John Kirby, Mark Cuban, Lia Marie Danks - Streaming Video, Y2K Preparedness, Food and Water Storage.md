@@ -1738,10 +1738,10 @@ As you pointed out, they've got about 2% reserves. So I don't, you know, I'm sca
 Yeah, it could destroy it anyway.
 
 [01:30:31] Art Bell:  
-The financial mess that would result from even a fairly healthy portion of people going to the bank to take out money would ruin us. Now, CNN's running surveys that say about forty-six percent, I believe, of the American people plan to take extra money out of the bank for Y2K. If that happens, trail off sentence.
+The financial mess that would result from even a fairly healthy portion of people going to the bank to take out money would ruin us. Now, CNN's running surveys that say about 46%, I believe, of the American people plan to take extra money out of the bank for Y2K. If that happens, trail off sentence.
 
 [01:30:54] Lia Marie Danks:  
-Yeah, well, I've got a sentence in my book about, and this was last year, even way back then, thirty eight, thirty seven, or thirty eight percent of the financial planners interviewed were planning to remove their investments. And somebody said that's like watching the pilot of your plane heading for the door with a parachute.
+Yeah, well, I've got a sentence in my book about, and this was last year, even way back then, 38, 37, or 38% of the financial planners interviewed were planning to remove their investments. And somebody said that's like watching the pilot of your plane heading for the door with a parachute.
 
 [01:31:14] Art Bell:  
 It's exactly. Did you say 38%?

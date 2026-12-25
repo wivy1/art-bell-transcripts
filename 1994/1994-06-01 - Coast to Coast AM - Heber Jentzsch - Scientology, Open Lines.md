@@ -47,7 +47,7 @@ Well, it was interesting. We had gotten into a long-term battle based on the fac
 They felt that if psychosomatic illnesses could be resolved, in which they could by the man in the street who had now, for the first time, workable technology which dealt with the mind, it would encroach upon a very lucrative area of their control.
 
 [00:05:11] Art Bell:  
-I see. Well, to give that, Reverend, a little power, there was a study that came out the other day about people who are given pills, sugar pills, you know, that do absolutely nothing. Sixty, or I forget, perhaps seventy percent of them had a positive reaction just because they thought they were getting something that was going to cure them.
+I see. Well, to give that, Reverend, a little power, there was a study that came out the other day about people who are given pills, sugar pills, you know, that do absolutely nothing. 60, or I forget, perhaps 70% of them had a positive reaction just because they thought they were getting something that was going to cure them.
 
 [00:05:33] Heber Jentzsch:  
 Sure, and you know, it shows the power of the mind. And of course, when Dianetics came out, Mr. Hubbard discovered that the mind was composed of pictures. That people recorded things in the mind by making pictures of things. I mean, if I ask you what you had for breakfast, you probably get a picture of what you had for breakfast right there.
@@ -2648,7 +2648,7 @@ Listen, there is where the story's got to end. I'm sorry, we're up against the n
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [02:48:16] Art Bell:  
-Brace yourself; you're really going to love this one. Here's a fax from Spokane, Washington. Hi, Art. Just listen to Michael Reagan or the Michael Reagan tape from this afternoon. This is part of what he said about the U.N. tax: one tenth of one percent global tax to improve global living standards.
+Brace yourself; you're really going to love this one. Here's a fax from Spokane, Washington. Hi, Art. Just listen to Michael Reagan or the Michael Reagan tape from this afternoon. This is part of what he said about the U.N. tax: one tenth of 1% global tax to improve global living standards.
 
 Proceeds to go to the poorest countries. Income tax on the richest countries, the countries with an average of $10,000 per year or more per person would pay tax. Our American UN rep said, " We need a global safety net for the poor, a global safety net for the poor." He read much more, but would take too long to copy. Well, there it is anyway. So I guess it's true. Michael Reagan read the report on his show today. That's Diane in Spokane. KSBN.
 

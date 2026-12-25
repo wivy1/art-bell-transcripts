@@ -1211,7 +1211,7 @@ The look at the search is a process. Obviously, we want to find the pilot and th
 If the weather is favorable, they plan to return to one of the sites to continue searching Monday morning. An encouraging word for the chair for a change from the Justice Department, that the violent crime rate is down sharply.
 
 [01:55:33] Deborah Weiner:  
-It is the biggest drop in violent crime since the Justice Department survey began 24 years ago. The violent crime rate plunged more than 12 percent between 1994 and 95. The study found dramatic declines for crimes such as rape, robbery, and assault, and other offenses, theft, and household burglary. Murder was not included in the report. The Justice Department survey found the greatest decrease in violent crime took place in the nation's suburbs. One of the reasons for the drop, experts cite a baby boom generation aging past the prime years for committing crimes. Deborah Weiner, ABC News, Washington.
+It is the biggest drop in violent crime since the Justice Department survey began 24 years ago. The violent crime rate plunged more than 12% between 1994 and 95. The study found dramatic declines for crimes such as rape, robbery, and assault, and other offenses, theft, and household burglary. Murder was not included in the report. The Justice Department survey found the greatest decrease in violent crime took place in the nation's suburbs. One of the reasons for the drop, experts cite a baby boom generation aging past the prime years for committing crimes. Deborah Weiner, ABC News, Washington.
 
 [01:56:10] Joe Vaughn:  
 Pope John Paul II has returned home to the Vatican following his historic weekend visit to Warthorn, Sarajevo. This is ABC News.

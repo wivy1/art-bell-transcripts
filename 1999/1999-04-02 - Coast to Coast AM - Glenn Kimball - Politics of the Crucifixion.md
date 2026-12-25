@@ -972,7 +972,7 @@ That's true. She was a great mathematician, and she was actually considered a pr
 Very interesting, actually, and in a lot of ways, with sciences that are kind of out on the edge right now, that occurs today. People are persecuted, perhaps in different ways, academically drawn and quartered for things they suggest that challenge the present paradigms. So, not a lot has changed, has it?
 
 [01:39:41] Glenn Kimball:  
-I agree 100 percent with that. That people on the fringe of, on the outer edges of human experience are always persecuted. It takes 20 years for us to get a piece of history accepted into a history book.
+I agree 100% with that. That people on the fringe of, on the outer edges of human experience are always persecuted. It takes 20 years for us to get a piece of history accepted into a history book.
 
 [01:39:54] Art Bell:  
 And so, you know, as a result of that, fewer and fewer people go out on a limb. Stay right where you are, Glenn. We'll be right back, Doctor Kimball.

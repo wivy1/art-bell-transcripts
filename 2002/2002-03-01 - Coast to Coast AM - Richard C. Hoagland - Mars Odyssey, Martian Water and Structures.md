@@ -3197,7 +3197,7 @@ Oh, they're big. They're big. Believe me,
 Like the percentage of the United States population. Exactly. What does that add up to, as far as how few million? You know.
 
 [03:39:16] Art Bell:  
-How many would be fundamentalist enough to be disturbed by information that all we thought about ourselves is wrong? I'll bet you over twenty five percent at least.
+How many would be fundamentalist enough to be disturbed by information that all we thought about ourselves is wrong? I'll bet you over 25% at least.
 
 [03:39:29] Caller 24 (Richard):  
 Okay. That's a lot. Okay. Out of that twenty five percent, like if one was to do a reevaluation of this Brookings Institute report, like you got to ask yourself, really, what's going to happen? Like A, B, C, D, as in, how many of them would go postal? How many of them would become like tower snipers? How many of them would simply commit suicide, or how many of them would do whatever?

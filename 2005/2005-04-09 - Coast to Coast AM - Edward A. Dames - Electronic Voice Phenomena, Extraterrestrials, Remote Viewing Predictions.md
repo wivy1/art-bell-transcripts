@@ -517,7 +517,7 @@ This is on New Zealand's Central North Island.
 All right.
 
 [00:59:30] Edward A. Dames:  
-Last time it erupted in eighteen eighty six, it killed one hundred and fifty people.
+Last time it erupted in 1886, it killed one hundred and fifty people.
 
 [00:59:34] Art Bell:  
 And this time.

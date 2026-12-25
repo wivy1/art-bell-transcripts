@@ -195,7 +195,7 @@ Well, you know, a good example of this. The best thing I can relate to is that i
 Sure.
 
 [00:22:59] Bruce Goldberg:  
-So what I did was I found out that about 80 percent of these of these people showed that on the frequency they were on, that May of 1988, they came up with the same figure. May of 1988, a nuclear war began.
+So what I did was I found out that about 80% of these of these people showed that on the frequency they were on, that May of 1988, they came up with the same figure. May of 1988, a nuclear war began.
 
 Now you know I don't read the papers every day, but you know I don't remember one. In fact, the nuclear war is going on right now on a certain frequency. We're not on that frequency. That's how similar and how different they are. It's on the same. It's on the same longitude, latitude. It's on the same, shall we say, dimension, if you will, out there. Except the parallel universe that it represents, which is proven by, by the way, by quantum physics since 1957. We know about parallel universes that has been documented at Princeton University, of all places, that they are that off. Just like a radio frequency is, if you change your dial, you're a hair off. You get a different frequency. You get a different show coming in.
 
@@ -953,7 +953,7 @@ Well, the the light people represent going back literally a couple of million ye
 
 And and that is apparently one of the theories that I that I put forth in Past Lives, Future Lives, my older book, because I've had a lot of clinical evidence to support that that these people they they came here and they took over the body and instead of just playing with it, just you know experiencing it, they misused the physical body. And that originally is how the karmic cycle was created, apparently. And I've done literally hundreds and hundreds of these light people regressions over the years since I've done over thirty thousand of them. And this matter, this parent, this material comes up over and over again. The chapter in Past Lives, Future Lives called Bob and the Light People, is a perfect example of how that manifested and how this man's energy frequency vibrational rate was reduced when he entered the physical body and how he had to work his way out of it in order to perfect himself, which of course he wasn't when he saw me.
 
-And this is an example of light people regressions occur in between three to five percent of the regressions. If anybody does this a lot, they're going to have these come up, and this is the one of the explanations as as the extraterrestrial origin of all of us. So technically, none of us are purebred. We're all extraterrestrial in our energy, in our origin.
+And this is an example of light people regressions occur in between 3 to 5% of the regressions. If anybody does this a lot, they're going to have these come up, and this is the one of the explanations as as the extraterrestrial origin of all of us. So technically, none of us are purebred. We're all extraterrestrial in our energy, in our origin.
 
 [01:20:26] Art Bell:  
 Oh, all right. When somebody is possessed, remember Linda Blair. Certainly, The Exorcist is a placebo. That's right. But there there are real possessions or what seem to be real possessions. Right. What's happening? What what is that?
@@ -1346,7 +1346,7 @@ All right. What about what about talk radio, Doctor? Now you didn't mention that
 [01:43:46] Bruce Goldberg:  
 Well, I mean, you know, I wouldn't say it's demonic. I don't think the news is trying to say take your firstborn and slit its throat, you know, things like that. But but don't forget the people who write the news. If you if if you reported the news or not, you mean specifically personally you, but if the news was presented with a more shall we say equal time of positivity to negativity, then I think that would affect a lot of people.
 
-There was a recent psychological study that showed that people who did not read the paper and watched the eleven o'clock news got about about 35 percent improvement in their erotic level.
+There was a recent psychological study that showed that people who did not read the paper and watched the eleven o'clock news got about about 35% improvement in their erotic level.
 
 [01:44:16] Art Bell:  
 I believe it. I believe it. Well, unfortunately, positive things really are not news. With rare exceptions, positive things are not news.

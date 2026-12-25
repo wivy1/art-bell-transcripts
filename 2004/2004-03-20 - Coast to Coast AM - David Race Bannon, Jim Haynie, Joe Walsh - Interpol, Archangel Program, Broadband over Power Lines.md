@@ -923,7 +923,7 @@ And the Wonderland Club sting was a very positive action that worked within the 
 Oh, mistakes in trial? What?
 
 [01:45:30] David Race Bannon:  
-I mean, frequently mistakes in trial, and there are some countries that have much more lax laws about this type of crime. As a matter of fact, in Pakistan and Afghanistan until recently, and Thailand in particular, child prostitution is completely legal. Buying and selling an infant for the sex trade is within the law in those countries, and so you have an individual who can kidnap an American child. And it's estimated that 10 percent of the missing children in the United States are sold overseas for the child sex trade at about $30,000 per child. They can then take that child to a country where it's legal, and if they remain in that country, they cannot be prosecuted.
+I mean, frequently mistakes in trial, and there are some countries that have much more lax laws about this type of crime. As a matter of fact, in Pakistan and Afghanistan until recently, and Thailand in particular, child prostitution is completely legal. Buying and selling an infant for the sex trade is within the law in those countries, and so you have an individual who can kidnap an American child. And it's estimated that 10% of the missing children in the United States are sold overseas for the child sex trade at about $30,000 per child. They can then take that child to a country where it's legal, and if they remain in that country, they cannot be prosecuted.
 
 [01:46:18] Art Bell:  
 Ah, it's unthinkable.

@@ -1495,7 +1495,7 @@ Well, let's consider this. Suppose that what you're drawing on is the charge dif
 Okay.
 
 [02:25:40] Charles Shults III:  
-And suppose you set these things up everywhere and start drawing off that charge difference. What happens? Well, lightning is responsible for the health and well-being of roughly 90 percent of the plant life on our Earth. And the reason for that is when lightning discharges, it creates oxides of nitrogen, and those dissolve in rainwater and place the nitrates in the soil that plants depend on to live. So if you begin drawing off this field, let's say you're able to use it, and let's say you cease the activity of lightning, what happens to all the plants that depend on those nitrates that arrive in rain from lightning discharges?
+And suppose you set these things up everywhere and start drawing off that charge difference. What happens? Well, lightning is responsible for the health and well-being of roughly 90% of the plant life on our Earth. And the reason for that is when lightning discharges, it creates oxides of nitrogen, and those dissolve in rainwater and place the nitrates in the soil that plants depend on to live. So if you begin drawing off this field, let's say you're able to use it, and let's say you cease the activity of lightning, what happens to all the plants that depend on those nitrates that arrive in rain from lightning discharges?
 
 [02:26:16] Art Bell:  
 Well, let me tell you a little story that happened since the last time you and I spoke.

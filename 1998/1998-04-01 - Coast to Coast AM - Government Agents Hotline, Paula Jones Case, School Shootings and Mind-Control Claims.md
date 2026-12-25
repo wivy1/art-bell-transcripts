@@ -1609,7 +1609,7 @@ When the president flies back to Washington late today, he'll still have to cont
 We've been given jurisdiction to investigate whether criminal offenses were committed, and it's independent of the civil litigation. So we're going on about our work.
 
 [01:46:04] Joe Vaughn:  
-Sixty-seven percent of the 500 Americans questioned in an ABC News poll last night said Starr should end his investigation now. That poll had a four and a half point margin of error. Two people were killed by a tornado that ripped apart a farm home near Coatesville, Virginia, 25 miles north of Richmond yesterday. The twister that killed a 13-week-old infant and his mother was part of a storm system that raked states along the Atlantic Coast northward from the Carolinas to New England. The Food and Drug Administration has approved a new artificial sweetener made from all natural ingredients.
+67% of the 500 Americans questioned in an ABC News poll last night said Starr should end his investigation now. That poll had a four and a half point margin of error. Two people were killed by a tornado that ripped apart a farm home near Coatesville, Virginia, 25 miles north of Richmond yesterday. The twister that killed a 13-week-old infant and his mother was part of a storm system that raked states along the Atlantic Coast northward from the Carolinas to New England. The Food and Drug Administration has approved a new artificial sweetener made from all natural ingredients.
 
 [01:46:33] John Bascom:  
 Sucralose is the first artificial sweetener to be made from sugar. While it is 600 times sweeter than the real thing, it is not absorbed by the body, so it's calorie free. It can go into baked goods and drinks and candies, even in the sugar bowl on the table. ABC's John Bascom,

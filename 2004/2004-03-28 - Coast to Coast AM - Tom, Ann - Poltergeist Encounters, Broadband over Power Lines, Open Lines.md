@@ -104,7 +104,7 @@ Well, she's you know had a lot of the experiences right along with us. Actually,
 What do you think? Now, now, this thing followed you from one house to another. Is that?
 
 [00:07:03] Tom:  
-We, we, well, maybe. We're just not a hundred percent for sure because there was some downtime, as I'd like to call it. We went through oh, approximately a year at the other house. We were at the first house for several years, and then all the supernatural, the paranormal things started. The third year went on for about a year there. We moved and bought this house. We were here for nine months, absolutely nothing was going on. Things had seemingly returned to normal. Then, boom! It was November 19th, off the top of my head, of 2003. It all started here again, at this new location. The same kind of thing.
+We, we, well, maybe. We're just not 100% for sure because there was some downtime, as I'd like to call it. We went through oh, approximately a year at the other house. We were at the first house for several years, and then all the supernatural, the paranormal things started. The third year went on for about a year there. We moved and bought this house. We were here for nine months, absolutely nothing was going on. Things had seemingly returned to normal. Then, boom! It was November 19th, off the top of my head, of 2003. It all started here again, at this new location. The same kind of thing.
 
 [00:07:46] Art Bell:  
 And what do you think you have in your house?

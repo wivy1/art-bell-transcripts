@@ -505,13 +505,13 @@ And exactly, mine too. The the evening that I received my After Dark this month'
 Yeah. Whatever. Yeah.
 
 [00:37:13] Caller 7 (Tim):  
-And it just struck me, page three. If you look in the middle of the page, the article excerpt that they brought out and and highlighted, it says, "We just don't realize how vulnerable we are to missile attack."
+And it just struck me, page 3. If you look in the middle of the page, the article excerpt that they brought out and and highlighted, it says, "We just don't realize how vulnerable we are to missile attack."
 
 [00:37:26] Art Bell:  
 That's right.
 
 [00:37:27] Caller 7 (Tim):  
-That's page three.
+That's page 3.
 
 [00:37:28] Art Bell:  
 That's right. Well, that's my newsletter.
@@ -2485,7 +2485,7 @@ Yes,
 And I think he did a lot of positive things in supporting the families, but but I was really disappointed in his comments to the media. Number one, that he was making so many comments, but there were a couple of specific things. Being the first, being so critical of the airline, I thought it was extremely unfair, and and particularly, of course, you know the the real victims were the people on the plane and their families, but you know the employees of an airline, I'm sure, take something like this very personally.
 
 [02:06:36] Art Bell:  
-The real, as a matter of fact, about twenty five percent of those on that aircraft were TWA employees.
+The real, as a matter of fact, about 25% of those on that aircraft were TWA employees.
 
 [02:06:45] Caller 33:  
 Yeah, sure. That way, absolutely. And and you know, I I think it would be easy for him to say, well, I was doing it because I was trying to pressure them pressure them into releasing the list further. But even after they released the list, he just he just wouldn't let it go. And you know, an airline, you know, like TWA made a good point. We haven't had a crash in a long time. We're not used to dealing with these things, and you can train and train, but until you're in that situation, and you don't want to screw up, you don't want to release a name.

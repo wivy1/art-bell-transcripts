@@ -1004,7 +1004,7 @@ And you know, I hear all kinds of things. One of the things I've done is an offs
 Right.
 
 [01:21:12] Roger Leir:  
-And '47 has absolutely nothing to do with Roswell. It just happened to be that the books that I was using were printed in 1947, and the next set of statistics wasn't available till '87. And these are worldwide, and we found, I'll give you an example, things like when the child raises their head, when they can climb stairs, when they can stand, when they can talk, simple sentences. We found overall those statistics have been accelerated by 16, that's one-six, to 80 percent, and it don't make any difference whether it's in China or Israel or Russia or the U.S. or Brazil. And speaking of Brazil, there's a lot of stuff.
+And '47 has absolutely nothing to do with Roswell. It just happened to be that the books that I was using were printed in 1947, and the next set of statistics wasn't available till '87. And these are worldwide, and we found, I'll give you an example, things like when the child raises their head, when they can climb stairs, when they can stand, when they can talk, simple sentences. We found overall those statistics have been accelerated by 16, that's one-six, to 80%, and it don't make any difference whether it's in China or Israel or Russia or the U.S. or Brazil. And speaking of Brazil, there's a lot of stuff.
 
 [01:21:57] Art Bell:  
 Yeah, we're going to get Brazil, but are you're suggesting that we've got a brighter bunch on our hands?

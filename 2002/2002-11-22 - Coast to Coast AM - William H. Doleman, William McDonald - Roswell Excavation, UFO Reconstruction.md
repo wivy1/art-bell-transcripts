@@ -1730,7 +1730,7 @@ And I believe that there is vast amounts of money being illegally spent on ways 
 They are in a way, but you know what? That doesn't. It doesn't have to be carried out on farmers' cows in the middle of the field,
 
 [02:17:29] William McDonald:  
-Cattle and sheep and pigs are biologically very similar to humans, and you can prognosticate 99 percent of everything related to diseases, and the courses of diseases, their trajectory of diseases, the morphologies of diseases. If it goes a certain way on a cow or a sheep, especially a sheep or a pig, pigs are really the closest other than chimpanzees and bonobos, and there's just not enough of them to go around.
+Cattle and sheep and pigs are biologically very similar to humans, and you can prognosticate 99% of everything related to diseases, and the courses of diseases, their trajectory of diseases, the morphologies of diseases. If it goes a certain way on a cow or a sheep, especially a sheep or a pig, pigs are really the closest other than chimpanzees and bonobos, and there's just not enough of them to go around.
 
 [02:17:58] Art Bell:  
 Well, gee, Bill, of whom should I show more fear? These alien creatures who are farming us, or our own governments that are trying to figure out new and enhanced ways to kill us all?

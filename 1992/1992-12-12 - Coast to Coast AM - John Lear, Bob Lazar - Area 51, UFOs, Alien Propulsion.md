@@ -819,7 +819,7 @@ And there has been some.
 All right, we're gonna have to hold it there. Listen on the radio, we'll get you an answer. It is an interesting area, John. This business of near death or death experiences, you know, the bright light, the whole bit. So many have had it, John. Any thoughts on the matter?
 
 [01:20:35] John Lear:  
-With my personal opinion, that the soul goes on forever and ever, and that when you depart this body, there is a short time when you can see down and see what's going on before you go to wherever it is we go. Now reincarnation was something that Jesus taught, but at the first meeting of Nicaea, I think, which was in 325 AD, and then there was also a meeting in Constantinople about in 1200 AD They modified the what we call the King James version of the Bible, and they took a lot. As a matter of fact, they really took about 95 percent of what Jesus taught out of there. One of the things they took out was the idea of reincarnation. I do personally believe in that, and I believe the soul goes on and on and on. So that's the answer, or what I think the answer is to the near death experiences.
+With my personal opinion, that the soul goes on forever and ever, and that when you depart this body, there is a short time when you can see down and see what's going on before you go to wherever it is we go. Now reincarnation was something that Jesus taught, but at the first meeting of Nicaea, I think, which was in 325 AD, and then there was also a meeting in Constantinople about in 1200 AD They modified the what we call the King James version of the Bible, and they took a lot. As a matter of fact, they really took about 95% of what Jesus taught out of there. One of the things they took out was the idea of reincarnation. I do personally believe in that, and I believe the soul goes on and on and on. So that's the answer, or what I think the answer is to the near death experiences.
 
 [01:21:35] Art Bell:  
 Okay, this is going to get into the area that I was afraid of, but I can't resist. Containers, vessels-that's what we are. Possibly, containers or vessels for the human soul that we're now talking about.
@@ -1662,10 +1662,10 @@ So without the information, they tend to make some of it up, probably.
 [02:24:50] Bob Lazar:  
 Well, so some of the information has come out, especially in George Knapp's special. I, you know, that's where I essentially spilled my guts, said everything that happened to me, and kind of wanna or wanted to really leave it at that. The technical information I made a tape about for the people that really wanted to know the nitty gritty, and left it at that, and that was it. And you know, people would look through those two things, you know, everything essentially that I experienced and happened was was contained within those two things.
 
-But you know inevitably things get screwed up and a lot of hearsay and there's an awful 99.9 percent of the UFO community is are crazy. These people are just absolutely out of their minds and I really want to have nothing to do with them. And they're tied in with I mean all kinds of strange factions of groups and yeah it's really impossible to weed out any real information coming from most of these sources, these magazines and even the larger groups. So I really have to stay away from it, and that gets people upset and thinks I'm trying to, you know, hide things from them, and I'm called government agents and stuff like that. And it's, you know, the list is never ending.
+But you know inevitably things get screwed up and a lot of hearsay and there's an awful 99.9% of the UFO community is are crazy. These people are just absolutely out of their minds and I really want to have nothing to do with them. And they're tied in with I mean all kinds of strange factions of groups and yeah it's really impossible to weed out any real information coming from most of these sources, these magazines and even the larger groups. So I really have to stay away from it, and that gets people upset and thinks I'm trying to, you know, hide things from them, and I'm called government agents and stuff like that. And it's, you know, the list is never ending.
 
 [02:26:12] Art Bell:  
-99.9 percent, Bob.
+99.9%, Bob.
 
 [02:26:16] Bob Lazar:  
 Perhaps more.

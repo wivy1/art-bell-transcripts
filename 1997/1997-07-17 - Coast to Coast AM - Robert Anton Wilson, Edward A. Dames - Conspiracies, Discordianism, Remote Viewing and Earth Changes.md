@@ -626,7 +626,7 @@ But that's over a period of a couple of decades. That doesn't mean I got a milli
 How do you? How does it work for you with writing? I mean, authors all are very different. I mean, do you dream a book? Do you slowly devise a book in your mind? How do they generally manifest themselves before you sit down and actually begin?
 
 [00:52:08] Robert Anton Wilson:  
-Well, every writer is different. In my case, the beginning is always hard, and I frequently rewrite the beginning several times. Sometimes what started out at the beginning ends up around page seventy, and but as it goes along, it goes faster and faster. And sometimes I write so damn much I end up with an aching back and slow legs and bleary eyes.
+Well, every writer is different. In my case, the beginning is always hard, and I frequently rewrite the beginning several times. Sometimes what started out at the beginning ends up around page 70, and but as it goes along, it goes faster and faster. And sometimes I write so damn much I end up with an aching back and slow legs and bleary eyes.
 
 [00:52:35] Art Bell:  
 So it just it when it finally gets going, it just pours forth.

@@ -3536,7 +3536,7 @@ Well, the margin of error for my safety verse is huge. I mean,
 No, no, no, not that. The margin of error of the exact altitude you're going to reach.
 
 [03:28:27] Brian Walker:  
-Oh, it would probably be within five to ten percent. So I might make it to forty miles. I might only make it to thirty. I mean, there's a lot of unknowns because you know obviously I have not been able to conduct wind tunnel tests to know what the drag coefficient is. Right. Calculate. You know, obviously the drag as it begins and throughout the flight. Those things are things that I really can't, and quite frankly, I don't care about. I don't need to know to that precise. There again, this is not like I'm trying to put something into an exact polar orbit or an exact position in the heavens. I just want to go up and down.
+Oh, it would probably be within 5 to 10%. So I might make it to forty miles. I might only make it to thirty. I mean, there's a lot of unknowns because you know obviously I have not been able to conduct wind tunnel tests to know what the drag coefficient is. Right. Calculate. You know, obviously the drag as it begins and throughout the flight. Those things are things that I really can't, and quite frankly, I don't care about. I don't need to know to that precise. There again, this is not like I'm trying to put something into an exact polar orbit or an exact position in the heavens. I just want to go up and down.
 
 [03:29:09] Art Bell:  
 I've got you.

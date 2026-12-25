@@ -2267,10 +2267,10 @@ Okay. What I was wanting to talk about was a couple things. One last week, he ha
 Oh yes.
 
 [02:39:14] Caller 19 (Bill):  
-Yeah, and I think the guy that called you from the three thousand and from twenty thirty-eight, I believe.
+Yeah, and I think the guy that called you from the three thousand and from 2038, I believe.
 
 [02:39:18] Art Bell:  
-Yeah. Twenty sixty three is the one I recall.
+Yeah. 2063 is the one I recall.
 
 [02:39:24] Caller 19 (Bill):  
 One of the university students.
@@ -2402,7 +2402,7 @@ Well, a minute. Based on based on what?
 I was going to prefix it, that come back even to the next thousand years and the next thousand years that we're going to have, that we wouldn't be in the dark ages.
 
 [02:42:40] Art Bell:  
-All right. Thank you. Thank you. All right. Thank you. Enlightened. All right. Well, look, anything could happen, but on the one hand, you criticize those who talk about coming from the future, a couple of thousand years. Actually, not even that far. Twenty sixty three is what I recall. And you're making your own projections based on nothing that I heard for the next two thousand years. West of the Rockies, you're on the air.
+All right. Thank you. Thank you. All right. Thank you. Enlightened. All right. Well, look, anything could happen, but on the one hand, you criticize those who talk about coming from the future, a couple of thousand years. Actually, not even that far. 2063 is what I recall. And you're making your own projections based on nothing that I heard for the next two thousand years. West of the Rockies, you're on the air.
 
 [02:43:09] Caller 20 (Mark):  
 Hello, Art.

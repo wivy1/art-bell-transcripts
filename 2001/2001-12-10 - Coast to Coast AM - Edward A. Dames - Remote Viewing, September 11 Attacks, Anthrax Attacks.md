@@ -470,7 +470,7 @@ I want to add that those people are not saying remote viewing doesn't work. I un
 Well, as experts, Art, and there aren't that many experts. You can count them on one hand. That the number of experts in the United States, we have a running 20% error rate that we acknowledge as experts. 80% of our data is individuals. Nominally, 80% is correct. But when we work as a team, the mutually corroborating data in this discipline is 100%.
 
 [01:12:11] Art Bell:  
-How big a team? How big a team is required for a hundred percent?
+How big a team? How big a team is required for 100%?
 
 [01:12:15] Edward A. Dames:  
 Well, you can do it with two experts, as little as two experts. For instance, on a project we'll talk about tonight, there were two experts used. Right. But we would prefer three or four.

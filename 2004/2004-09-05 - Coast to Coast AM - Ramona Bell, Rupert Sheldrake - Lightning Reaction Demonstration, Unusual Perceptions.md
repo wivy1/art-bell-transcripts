@@ -952,7 +952,7 @@ Well, there are some cases in the psychic spying program where it wasn't. They h
 Yes, but the remote viewers claim an unusually high success rate. Now, of course, they attribute that to the very stiff protocols that they have for doing what they do, but you so you do buy into the fact that they are generally as successful as they claim for the most part.
 
 [01:53:25] Rupert Sheldrake:  
-Oh, I think so. Yes, I think the experiments are successful. But one of the things about the remote viewing programs that were funded by the U.S. government until relatively recently was that they did quite a strong pre-selection of candidates. The people who were involved in those programs, they tested lots of people and they selected only the top two or three percent for their
+Oh, I think so. Yes, I think the experiments are successful. But one of the things about the remote viewing programs that were funded by the U.S. government until relatively recently was that they did quite a strong pre-selection of candidates. The people who were involved in those programs, they tested lots of people and they selected only the top 2 or 3% for their
 
 [01:53:49] Art Bell:  
 Obviously

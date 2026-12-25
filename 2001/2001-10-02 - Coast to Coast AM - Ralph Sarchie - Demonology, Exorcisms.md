@@ -803,7 +803,7 @@ All right.
 Now you'll have the weaknesses of that particular person are attacked. Their sin becomes even worse. Bad habits lead into sin. They're starting to get these thoughts, alien thoughts. They could even become violent, uncontrollable. Starts to rip the family apart because one of the tactics of the demonic is to divide and conquer. Where you have a family with no love, it's easier to break down will, and they basically have a free rein at that point because there's nothing holding the family together. They're dysfunctional at this particular point. After that, then you'll have the stage of possession, a full possession, where the demonic spirit actually takes over that focal person, which would lead into an exorcism.
 
 [01:05:03] Art Bell:  
-You know, Father Malachi Martin told me that during the last year that he was alive, the number of possessions and demonic possessions in his area, your area, went up by 800 percent. 800 percent.
+You know, Father Malachi Martin told me that during the last year that he was alive, the number of possessions and demonic possessions in his area, your area, went up by 800%. 800%.
 
 [01:05:27] Ralph Sarchie:  
 Well, I'm sure of it because if you just look at the archdiocese of New York, we have Father James LeBar is the official exorcist for this diocese. He's also trained four other priests to become exorcists. Now, if that doesn't show you that there's a need for it, I don't know what will. The archdiocese of Chicago has just appointed an exorcist within the last few years after not having one for 160 years. Oh, the Pope had actually performed an exorcism in September of 2000 in St. Peter's Square of a woman that was possessed.

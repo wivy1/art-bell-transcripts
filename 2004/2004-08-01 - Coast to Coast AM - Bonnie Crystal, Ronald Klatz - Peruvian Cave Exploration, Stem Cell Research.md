@@ -2179,7 +2179,7 @@ Yes, there would. Stem cells would be an excellent application for that because 
 Silly Putty?
 
 [02:40:13] Ronald Klatz:  
-That will it feels it looks like Silly Putty, actually it's about that kind of consistency which will more or less stay in place and will act as a shock absorber where your old disc used to be. And it's quite effective. It's again nothing is a hundred percent cure, but there are already technologies out there that can you know more or less alleviate these problems.
+That will it feels it looks like Silly Putty, actually it's about that kind of consistency which will more or less stay in place and will act as a shock absorber where your old disc used to be. And it's quite effective. It's again nothing is a 100% cure, but there are already technologies out there that can you know more or less alleviate these problems.
 
 [02:40:33] Art Bell:  
 It's really neat to hear about the latest, and you have to wonder if you have something like this. What are the odds of getting the latest? Well, gee, you have to connect with just the right sort of doctor who's almost a scientist, staying right on the cutting edge of things, or be in. You have to read the internet,

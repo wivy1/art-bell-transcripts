@@ -414,7 +414,7 @@ And the amazing thing to me, more so than the artifacts, is how they've kept the
 
 But I also have now been seeing clues in the Lunar Science Conference papers, in the proceedings of the scientists get together every year in Houston, where they gather and present papers on the lunar studies, the rocks, and the photographs, and all that. I see lots and lots of clues that other scientists have seen some of this before and didn't know what they were seeing.
 
-I also know that some scientists had to have known what they were seeing because there's just the fingerprints of their manipulation of the rest of them away. It's like the 99 who are honest can be manipulated by the one percent who are not because the 99 believe that everybody is honest and they don't think anybody would ever lie to them in NASA and that's why this weirdness has succeeded.
+I also know that some scientists had to have known what they were seeing because there's just the fingerprints of their manipulation of the rest of them away. It's like the 99 who are honest can be manipulated by the 1% who are not because the 99 believe that everybody is honest and they don't think anybody would ever lie to them in NASA and that's why this weirdness has succeeded.
 
 [00:32:30] Art Bell:  
 Okay, that accounts for this country, but what about other governments, other countries?
@@ -2127,7 +2127,7 @@ The video will be available through our video distribution system. There's an 80
 
 You put yourself on a reservation list right now because they don't have it yet. They will in a few weeks.
 
-And just ask for volume three in the Hoagland's Mars series, which will be Hoagland's Mars, Volume Three: The Moon Mars Connection.
+And just ask for volume 3 in the Hoagland's Mars series, which will be Hoagland's Mars, Volume Three: The Moon Mars Connection.
 
 [01:54:04] Art Bell:  
 When would it be in their hands? In all probability.
@@ -3803,7 +3803,7 @@ Okay. Well, this work, of course, began with our Mars investigation, and the boo
 
 We also have a series of video briefings of NASA. Remember, we've been invited in the front door at NASA to show our Mars work now five times, the NASA Lewis presentation is on tape.
 
-The UN presentation is on tape, and our lunar work is going to be volume three of the video series, and it will be available through the eight hundred number probably within about a month.
+The UN presentation is on tape, and our lunar work is going to be volume 3 of the video series, and it will be available through the eight hundred number probably within about a month.
 
 [03:03:15] Art Bell:  
 Go ahead and give that out again.

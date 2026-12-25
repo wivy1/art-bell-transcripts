@@ -2786,7 +2786,7 @@ For instance.
 Yeah, give us a for instance. Good.
 
 [02:43:37] Caller 13:  
-For instance, would be when the FBI goes in. Oh, let's make it the DEA. When they make a seizure, this is intelligence that's gathered by recon units and the United States Marine Corps. Generally, usually 80, 90 percent of the time, they go in, leave. They give the DEA the information that they need. The DEA lands, they confiscate, and then they make the headlines. But they didn't really do the intelligence work, as I was talking about: rumor intelligence, human intelligence, electronic intelligence, signals intelligence. In Waco, for instance, the intelligence that was given to the United States Justice Department ahead of time was that Mr. Koresh could have been picking up jogging
+For instance, would be when the FBI goes in. Oh, let's make it the DEA. When they make a seizure, this is intelligence that's gathered by recon units and the United States Marine Corps. Generally, usually 80, 90% of the time, they go in, leave. They give the DEA the information that they need. The DEA lands, they confiscate, and then they make the headlines. But they didn't really do the intelligence work, as I was talking about: rumor intelligence, human intelligence, electronic intelligence, signals intelligence. In Waco, for instance, the intelligence that was given to the United States Justice Department ahead of time was that Mr. Koresh could have been picking up jogging
 
 [02:44:22] Art Bell:  
 In town.

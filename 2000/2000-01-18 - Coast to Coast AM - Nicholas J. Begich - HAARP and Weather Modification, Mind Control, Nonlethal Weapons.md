@@ -1129,7 +1129,7 @@ And it's the upside-down equation. On the one hand, the average person becomes m
 Yeah,
 
 [02:14:29] Nicholas J. Begich:  
-That's fundamentally wrong within democracies. A certain amount of information is necessary for public debate, and yes, it means that certain things get disclosed. We don't have to tell people how to build these things, but we ought to have a discussion about their merit and their use, and that's legitimate. And we've allowed the secrecy syndrome since World War II to advance to the point where it's just totally out of control. I mean, when you look at the budgets. In 1997, the Air Force equipment budget, according to the Washington Post, 40 percent of that was for black projects, projects so secret even the Congress doesn't know what they're putting the money out for.
+That's fundamentally wrong within democracies. A certain amount of information is necessary for public debate, and yes, it means that certain things get disclosed. We don't have to tell people how to build these things, but we ought to have a discussion about their merit and their use, and that's legitimate. And we've allowed the secrecy syndrome since World War II to advance to the point where it's just totally out of control. I mean, when you look at the budgets. In 1997, the Air Force equipment budget, according to the Washington Post, 40% of that was for black projects, projects so secret even the Congress doesn't know what they're putting the money out for.
 
 [02:15:07] Art Bell:  
 That's right.

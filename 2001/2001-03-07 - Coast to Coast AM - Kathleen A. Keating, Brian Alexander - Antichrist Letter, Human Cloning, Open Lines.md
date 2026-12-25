@@ -4205,7 +4205,7 @@ I know. I know. On a serious note, yes. You know, I hear you and many of your pe
 The Brookings report. Yes, the
 
 [03:25:22] Caller 40:  
-Brookings report. Since that time, though, that's been a long time ago. Every poll I have ever seen, even for Christians, says that it's not that way anymore. It's up around seventy percent believe that there are other aliens. So how do you and your guests reconcile that?
+Brookings report. Since that time, though, that's been a long time ago. Every poll I have ever seen, even for Christians, says that it's not that way anymore. It's up around 70% believe that there are other aliens. So how do you and your guests reconcile that?
 
 [03:25:38] Art Bell:  
 Well, they might say that, but if you talk to a real fundamentalist Christian, a born again Christian, and you really okay, fine, and you really get down to it, yeah, sure, aliens, fine, no problem. But if the information from the aliens was that they created us, not God, and they could prove they created us. Tell me, you wouldn't have a problem?

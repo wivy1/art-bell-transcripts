@@ -1969,13 +1969,13 @@ Absolutely, and a couple things too. If you're in Michigan, I'm actually going t
 Right?
 
 [02:46:45] Sean David Morton:  
-Specifically, the New Madrid Fault. This is where I think that even though this is where I think the Bible code is very very interesting, and I know that's come under a lot of fire recently, but the best Bible codes that we've managed to find using the Unlocking the Bible Codes CD-ROM that we have on the Delphi Associates website is when we actually put in an event like New Madrid Fault, USA, and put that code into the Bible code itself. And the best codes that we found have been codes that have repeating years. In other words, if it's predicted it happening in the past, and then we get an event in the future. Those are the best codes. So, for example, we put in New Madrid Fault, USA, and we actually got the year eighteen eleven, which was actually when the New Madrid Fault went the last time, and actually there were a couple of quakes. Actually, eighteen eleven, and
+Specifically, the New Madrid Fault. This is where I think that even though this is where I think the Bible code is very very interesting, and I know that's come under a lot of fire recently, but the best Bible codes that we've managed to find using the Unlocking the Bible Codes CD-ROM that we have on the Delphi Associates website is when we actually put in an event like New Madrid Fault, USA, and put that code into the Bible code itself. And the best codes that we found have been codes that have repeating years. In other words, if it's predicted it happening in the past, and then we get an event in the future. Those are the best codes. So, for example, we put in New Madrid Fault, USA, and we actually got the year 1811, which was actually when the New Madrid Fault went the last time, and actually there were a couple of quakes. Actually, 1811, and
 
 [02:47:33] Art Bell:  
 With regard to the future,
 
 [02:47:34] Sean David Morton:  
-Eighteen twelve, and then regards to the future, very specifically, it said that there would be two great fracturings of the New Madrid Fault in approximately two thousand ten and two thousand eleven. Things like economic collapse we put in came up with 1929 and 2005. Things we put in for Mount Rainier.
+1812, and then regards to the future, very specifically, it said that there would be two great fracturings of the New Madrid Fault in approximately two thousand ten and two thousand eleven. Things like economic collapse we put in came up with 1929 and 2005. Things we put in for Mount Rainier.
 
 [02:47:53] Art Bell:  
 So your prediction then for the stock market, Sean?

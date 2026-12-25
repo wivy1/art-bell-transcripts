@@ -1933,7 +1933,7 @@ Well, it's an old movie. You ought to go to the rental place wherever it is ther
 Okay, that's cool. Wow, absolutely amazing, you know. And I was
 
 [01:36:47] Art Bell:  
-Make us believe. Tell us something about twenty eighteen.
+Make us believe. Tell us something about 2018.
 
 [01:36:51] Caller 18:  
 I don't. I don't know. What would you? You know, I was thinking about this. It's like you know the whole FaceTime thing.

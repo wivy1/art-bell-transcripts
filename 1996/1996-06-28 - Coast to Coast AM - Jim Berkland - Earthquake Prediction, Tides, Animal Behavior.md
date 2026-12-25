@@ -762,7 +762,7 @@ Yes, there is probably a twenty-five percent chance there because they don't hav
 It's just when they get them, it's not good.
 
 [00:51:05] Jim Berkland:  
-Well, the big one in eighteen twelve was on the the day after the new moon, on December sixteenth of eighteen twelve, and that indicates the idea works there too because you don't need the ocean tides. The solid Earth moves up and down too under the gravitational stress of the sun and moon. Not the stars and planets. I don't use those at all because they have less than one thousandth the effect. Jupiter and Venus have about one thousandth the gravitational effect that the moon has.
+Well, the big one in 1812 was on the the day after the new moon, on December sixteenth of eighteen twelve, and that indicates the idea works there too because you don't need the ocean tides. The solid Earth moves up and down too under the gravitational stress of the sun and moon. Not the stars and planets. I don't use those at all because they have less than one thousandth the effect. Jupiter and Venus have about one thousandth the gravitational effect that the moon has.
 
 [00:51:37] Art Bell:  
 So then, what about these people that talk about when all the planets align? You know, that

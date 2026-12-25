@@ -235,7 +235,7 @@ I think we're we're in a revolution. We're not alone. There are other dimensions
 So then, with this book, somebody could follow all of your investigations and come to some of the same conclusions independently that you did.
 
 [00:19:31] Linda Moulton Howe:  
-Now this book, I don't know if they'll come to the same conclusions, but they will certainly be seeing as volume one. It's one of a volume two set, and I'm subtitling this "Facts and Eyewitnesses."
+Now this book, I don't know if they'll come to the same conclusions, but they will certainly be seeing as volume 1. It's one of a volume two set, and I'm subtitling this "Facts and Eyewitnesses."
 
 In this volume, everything in it is firsthand testimony, photographs, scientific investigations, lab reports, documents. But it builds up over, I think, the chapters to at least a point of view that maybe even our most ancient past is somehow very relevant to what's happening today.
 

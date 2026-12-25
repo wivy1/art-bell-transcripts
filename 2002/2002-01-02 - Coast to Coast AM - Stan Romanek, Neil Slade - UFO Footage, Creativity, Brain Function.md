@@ -1244,7 +1244,7 @@ And that's the evolutionarily most advanced part of the brain.
 And you are saying that you can use a mental technique to get your brain going in that area, really supercharge your brain, so to speak. And this is describe, please, how one thinks of and then clicks forward mentally this area to get this going.
 
 [01:11:26] Neil Slade:  
-Okay, you know, there's the saying that we only use 10 percent of our brain. What really, I mean, in a way, that's true. But what's really most accurate is we only use a very small, infinitesimally small percentage of the potential of our brain.
+Okay, you know, there's the saying that we only use 10% of our brain. What really, I mean, in a way, that's true. But what's really most accurate is we only use a very small, infinitesimally small percentage of the potential of our brain.
 
 [01:11:42] Art Bell:  
 Well, is it proven by the fact that they can operate on people removing over half the brain, and the person seems just spiffy? I mean, no real change, personality intact, the whole thing, half the brain gone.
@@ -1370,7 +1370,7 @@ Well, you're right. You're absolutely right. So you know, that's ultimately, you
 So see, I was right. Then Randi does cause wars, and lots of Randis out there altogether causing these negative things to happen.
 
 [01:17:58] Neil Slade:  
-Well, it's the accumulation of stupidity, you know. We just get people, you know, another one percent smarter. Who knows what will turn around, you know? Okay, so anyway, you've got this amygdala switch. Okay, so if you're, we can do this right now. Take all of thirty seconds to get people to click their amygdala forward. Sit so you're comfortable. Close your eyes. Imagine that you have an amygdala light switch. Just pretend it's just like the little switch on your wall, one inch inside the right temple and the left temple.
+Well, it's the accumulation of stupidity, you know. We just get people, you know, another 1% smarter. Who knows what will turn around, you know? Okay, so anyway, you've got this amygdala switch. Okay, so if you're, we can do this right now. Take all of thirty seconds to get people to click their amygdala forward. Sit so you're comfortable. Close your eyes. Imagine that you have an amygdala light switch. Just pretend it's just like the little switch on your wall, one inch inside the right temple and the left temple.
 
 [01:18:27] Art Bell:  
 Yes.

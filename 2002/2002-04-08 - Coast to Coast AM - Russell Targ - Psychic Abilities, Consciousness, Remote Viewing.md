@@ -770,7 +770,7 @@ No, no, no, no, no, not at all. Not at all. That wouldn't be good for business, 
 So in Miracles of Mind, we tell that whole involved story, and Jane goes on to describe what it takes to be a spiritual healer and how you might incorporate that into your life.
 
 [01:15:53] Art Bell:  
-Now, so it doesn't always work. In other words, there are people with cancers and other problems, you know, the go-to healers, and healers don't have a one hundred percent record. Sometimes it doesn't work, and you've got to wonder what, why it works enough of the time that I think any reasonable person can prove to themselves that it is absolutely real. But then, in those cases where it does not work, what do we say to ourselves?
+Now, so it doesn't always work. In other words, there are people with cancers and other problems, you know, the go-to healers, and healers don't have a 100% record. Sometimes it doesn't work, and you've got to wonder what, why it works enough of the time that I think any reasonable person can prove to themselves that it is absolutely real. But then, in those cases where it does not work, what do we say to ourselves?
 
 [01:16:29] Russell Targ:  
 Well, all of these psychic experiments work some of the time and don't work some of the time.

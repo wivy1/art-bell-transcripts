@@ -1349,7 +1349,7 @@ Yeah. Oh, absolutely. It goes with the territory. We again don't know whether th
 
 But just to tell you a really fascinating recent situation, Dr. David Jacobs was working with a woman who was quite petrified. She thought something was going to happen to her that night. She called him. Her husband was away. The two children were asleep. Anyway, to make a long story short, he got her to set up a video camera in the bedroom, which she had used on other occasions. Trained on the bed, and she went to sleep. There was enough light, and it was set at half speed, so it would run for eight hours. Right. She went to sleep with the children in the bed.
 
-When she woke up in the morning, there was she'd been asleep about eight hours, and there was still 25 percent of the tape unexposed, and it was still running. When she turned the tape on, it showed the image of her waking up, which she did not remember, getting out of bed and carrying each of the children away from the bedroom, so the bed was empty.
+When she woke up in the morning, there was she'd been asleep about eight hours, and there was still 25% of the tape unexposed, and it was still running. When she turned the tape on, it showed the image of her waking up, which she did not remember, getting out of bed and carrying each of the children away from the bedroom, so the bed was empty.
 
 [01:40:51] Art Bell:  
 Oh my!

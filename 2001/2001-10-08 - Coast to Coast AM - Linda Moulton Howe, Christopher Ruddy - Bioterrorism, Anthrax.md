@@ -341,7 +341,7 @@ Oh, absolutely, because that's going to be vital to having the public's confiden
 I agree with that.
 
 [00:52:53] Christopher Ruddy:  
-The minute, I mean, 90 percent of and I have flown since September 11th. I've been on four flights. I know people. I can sense they're scared. I know a lot of people that aren't flying, but if people knew that one of the pilots in the cockpit had a gun, and that someone with a gun or a box cutter could not go running in there and try to commandeer the plane, they would be. Most people would be reassured by that, but because we're so politically correct in this country, we're not taking steps that would, again, you know, most people. I have great confidence that the American people look at the heroism, Art, of these firemen in New York.
+The minute, I mean, 90% of and I have flown since September 11th. I've been on four flights. I know people. I can sense they're scared. I know a lot of people that aren't flying, but if people knew that one of the pilots in the cockpit had a gun, and that someone with a gun or a box cutter could not go running in there and try to commandeer the plane, they would be. Most people would be reassured by that, but because we're so politically correct in this country, we're not taking steps that would, again, you know, most people. I have great confidence that the American people look at the heroism, Art, of these firemen in New York.
 
 [00:53:30] Art Bell:  
 Yes,

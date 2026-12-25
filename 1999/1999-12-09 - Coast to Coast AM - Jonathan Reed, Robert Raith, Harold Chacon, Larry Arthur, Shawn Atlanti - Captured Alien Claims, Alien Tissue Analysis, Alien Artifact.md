@@ -1570,7 +1570,7 @@ And what did Eastman say to you?
 They are real. They are there's a real three dimensional object you're looking at. There's been no digital tampering of any kind.
 
 [02:11:44] Art Bell:  
-Okay, tell you what I've done, and I want to get your permission before we do it. I took the two negatives and put them side by side. I've got a good Hewlett-Packard scanner, and I I scan them, the negatives, and I increase them by 400 percent, so they'd be bigger. But I did not tamper with color or resolution or anything. I just simply scanned negatives. I didn't even know you could do it, but I did it. And I fired them off to Keith, and I told Keith, "I'm going to ask when I get back on the air if we can put that up on the website, the negatives."
+Okay, tell you what I've done, and I want to get your permission before we do it. I took the two negatives and put them side by side. I've got a good Hewlett-Packard scanner, and I I scan them, the negatives, and I increase them by 400%, so they'd be bigger. But I did not tamper with color or resolution or anything. I just simply scanned negatives. I didn't even know you could do it, but I did it. And I fired them off to Keith, and I told Keith, "I'm going to ask when I get back on the air if we can put that up on the website, the negatives."
 
 [02:12:21] Robert Raith:  
 Do it. Do it. Do it.

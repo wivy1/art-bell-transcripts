@@ -860,7 +860,7 @@ That is exactly what it is. My name is Art Bell. This is Coast to Coast AM. My g
 
 There has been an update. There is breaking news. As all of you well know, we've been closely following this hail problem around the world, beginning with reports verified of 33-pound pieces of hail falling in China. There has been a major, deadly hailstorm in Texas. The Associated Press is now reporting seven dead and major property damage. Gigantic hail falling. Gordon-Michael Scallion says it is but the beginning.
 
-You're listening to a man who's got between a 79 and 87 percent hit or accuracy record for predictions made through his prophecy. That is an established, documentable fact. Thank God, or it would be very hard to do this program.
+You're listening to a man who's got between a 79 and 87% hit or accuracy record for predictions made through his prophecy. That is an established, documentable fact. Thank God, or it would be very hard to do this program.
 
 With that as background information, Mr. Scallion has predicted a 8.0 plus earthquake for within now a narrowed area of 50 miles around Palm Springs. Sonoma County, the Bay Area of Northern California, to be hit by a magnitude 8.5 earthquake, plus or minus three. These things are predicted to occur in this year, 1995. Remember, it doesn't have to be, but according to Gordon, well, let's ask Gordon. It doesn't have to be, but how likely is this scenario beginning to become in your mind?
 
@@ -1153,7 +1153,7 @@ Underwater. Louisiana will be underwater.
 [01:49:20] Gordon-Michael Scallion:  
 Right, and the eastern portion of Arkansas, and the southeastern portion of Illinois, and the northwest portion of Indiana.
 
-About 50 percent of of Michigan actually becomes two islands. Upper Michigan and Lower Michigan is what I saw them being called in the future. The Great Lakes merge and become just one large inland sea.
+About 50% of of Michigan actually becomes two islands. Upper Michigan and Lower Michigan is what I saw them being called in the future. The Great Lakes merge and become just one large inland sea.
 
 The southeastern portion of Texas, Houston, is becomes a seaport, and it pushes it all the way back into some 50, 75 miles from San Antonio. So I give you an example down. So even even the southern portion, southeastern portion of Texas becomes.
 

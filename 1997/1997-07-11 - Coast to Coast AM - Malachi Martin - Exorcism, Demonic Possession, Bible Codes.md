@@ -767,7 +767,7 @@ So you can only exorcise those who are less than perfectly possessed.
 There is no exorcism for the perfectly possessed. None. None. Whatever. The perfectly possessed, you can give them a bottle of holy water and they'll drink it. They can handle a host, a consecrated host at mass. Well, it means nothing to them. They can look on a crucifix and say, "Oh, well, that's Romanesque and it probably is ninth century." You know, it'll mean nothing to them.
 
 [01:16:16] Art Bell:  
-Ah, you said that exorcisms in the northeast, at the very least, are up 750 to 800 percent-that's terrifying. And what does it mean to you? What's coming?
+Ah, you said that exorcisms in the northeast, at the very least, are up 750 to 800%-that's terrifying. And what does it mean to you? What's coming?
 
 [01:16:31] Malachi Martin:  
 Oh, it means, Art, not to put a tooth in it, as they say in the English. It means that the prince has a wider kingdom than he had when we started off in 1970. Anyway, that means he has a wider clientele, and therefore does. See, Art. Then I don't know if you've noticed this, but there's a certain disturbance, perturbation of mind, equilibrium, at least a certain uncertainty in people today, there wasn't 20 years, 25 years ago, 30 years ago, forty years.

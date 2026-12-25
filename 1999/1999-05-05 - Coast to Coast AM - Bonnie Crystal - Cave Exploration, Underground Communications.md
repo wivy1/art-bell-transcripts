@@ -27,7 +27,7 @@ Yeah. And so far this week, those vicious half-mile-wide tornadoes with winds ap
 Hmm.
 
 [00:05:44] Linda Moulton Howe:  
-Last week in Philadelphia, at a National Oceanographic and Atmospheric Administration lab, powerful computers were used to project current global warming trends 500 years into the future. Not because continued global warming is a guaranteed future. The computer modeling was done, explained Jerry Mahlman, who is an expert in climate modeling, because, quote, "It is almost impossible for people to think beyond 50 years," unquote. Scientists estimate that 90 percent of the warming from greenhouse gases will occur in this next century. What happens if you look further into the future with the world maintaining carbon dioxide levels as they are today?
+Last week in Philadelphia, at a National Oceanographic and Atmospheric Administration lab, powerful computers were used to project current global warming trends 500 years into the future. Not because continued global warming is a guaranteed future. The computer modeling was done, explained Jerry Mahlman, who is an expert in climate modeling, because, quote, "It is almost impossible for people to think beyond 50 years," unquote. Scientists estimate that 90% of the warming from greenhouse gases will occur in this next century. What happens if you look further into the future with the world maintaining carbon dioxide levels as they are today?
 
 [00:06:30] Art Bell:  
 Wow.

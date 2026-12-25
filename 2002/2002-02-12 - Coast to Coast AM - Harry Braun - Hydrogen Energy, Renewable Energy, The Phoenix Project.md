@@ -1813,7 +1813,7 @@ Well, I certainly think it's something that will be happening over the next twen
 Yes.
 
 [01:52:04] Harry Braun:  
-When supplies tighten worldwide, as they're going to do. And most of the analysts who look at global oil reserves have been doing this for a long time, and nobody really debates the numbers. In this country, for example, the U.S. has three percent of the known oil reserves. That's it. And our friends in the Middle East, our enemies in the Middle East, depending on how you look at it, they have most of it. And why are we enriching them at our expense?
+When supplies tighten worldwide, as they're going to do. And most of the analysts who look at global oil reserves have been doing this for a long time, and nobody really debates the numbers. In this country, for example, the U.S. has 3% of the known oil reserves. That's it. And our friends in the Middle East, our enemies in the Middle East, depending on how you look at it, they have most of it. And why are we enriching them at our expense?
 
 [01:52:33] Art Bell:  
 So you don't really, you can't really give me a number of years that we could continue to use oil at present, or even the exponential rates you're talking about of increase. How much longer could we use oil? How much is left?

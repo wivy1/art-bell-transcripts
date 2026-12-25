@@ -646,7 +646,7 @@ I was there a few years ago, and it is just beautiful.
 It's absolutely fabulous, especially when the snow starts falling. It, you know, everything's just completely snow covered, and it's not oppressively cold in at least here in Oslo because we've got the Gulf Stream coming to it. Just take a bit of the edge
 
 [00:38:02] Art Bell:  
-For the moment. You have it now. I read a story before I last left because of my back about the Gulf Stream having slowed about twenty percent in the last next number of years, and if the Gulf Stream should ever stop, do you have any idea how much trouble England and a lot of Europe, even where you are, would how much trouble you'd be, and how cold it would suddenly get?
+For the moment. You have it now. I read a story before I last left because of my back about the Gulf Stream having slowed about 20% in the last next number of years, and if the Gulf Stream should ever stop, do you have any idea how much trouble England and a lot of Europe, even where you are, would how much trouble you'd be, and how cold it would suddenly get?
 
 [00:38:28] Caller 7 (George):  
 We would be in deep doo doo.

@@ -2476,7 +2476,7 @@ All right. Before you get to that, you you are correct. I am defending the prese
 Well, okay, I have two sets of comments. The first set of comments relates to the judicial system. Who controls legislation is the first question. Realizing that 1% of the population controls 40% of the wealth, 10% controls 70% of the wealth. We know that almost all legislation in Congress and in the state legislatures are certainly not controlled by the majority of the people. Second, the law has become much more complex.
 
 [03:00:14] Art Bell:  
-Oh, you wait a minute! One thing at a time. Your argument would carry more weight if there was a disproportionately large vote allotted to those with the resources you talked about-the top one or ten percent or whatever. But in fact, everybody has one vote.
+Oh, you wait a minute! One thing at a time. Your argument would carry more weight if there was a disproportionately large vote allotted to those with the resources you talked about-the top 1 or 10% or whatever. But in fact, everybody has one vote.
 
 [03:00:29] Caller 42:  
 Except that money controls elections, and the people with the money have a greater opportunity to get their establishment candidates elected. The second point is complexity of the law. The law is so complex that a person with a high school education or even a college education cannot understand it. The cost of legal assistance is beyond most people's ability to pay, and the burden of the legal system with more and more people coming under the weight of more and more laws puts a great burden on prosecutors and the court system, which means they want quick results. All

@@ -1111,7 +1111,7 @@ I have, yes.
 Yeah, that's very similar to kuru, and that's the naturally occurring prion disease that we've been used to, and that's a rare entity. But the new Creutzfeldt-Jakob disease, or mad cow, it's actually called V, V for variant Creutzfeldt-Jakob, in that Creutzfeldt-Jakob used to be what I referred to earlier as a slow viral disease, which took maybe 20 years, 30 years to develop, to reach fruition. Whereas the new variant Creutzfeldt-Jakob, or what we commonly refer to as Mad Cow, only takes a few months or years to fully develop. And once it does, the patient invariably dies.
 
 [01:54:59] Art Bell:  
-It's almost 100 percent fatal at that point. Yes,
+It's almost 100% fatal at that point. Yes,
 
 [01:55:02] Philip M. Tierno:  
 At that point, when they express symptoms, it's fatal.

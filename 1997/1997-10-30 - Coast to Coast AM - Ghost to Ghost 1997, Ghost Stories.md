@@ -7,7 +7,7 @@
 A railway worker, Andrei Sawoniuk, is accused of killing five Jewish civilians in Nazi-controlled Belarus during 1941. Sawoniuk is alleged to have been a member of a paramilitary police squad at the time. If the trial goes ahead, witnesses are expected to be flown in from around the globe to testify. What would have been the first ever war crimes trial in Britain last year was called off when the defendant in that case was judged unfit to plead. Dominic Waghorn, USA Radio News, London.
 
 [00:00:28] Jason Walker:  
-On Wall Street, Thursday, Dow Industrials lost 125 points, closing at 7381. Again, very heavy trading. Nasdaq was down 32 points at 1517. And through the S&P, the Nikkei averages up 270 points, or nearly two percent. Jason Walker with news on the USA Radio Network.
+On Wall Street, Thursday, Dow Industrials lost 125 points, closing at 7381. Again, very heavy trading. Nasdaq was down 32 points at 1517. And through the S&P, the Nikkei averages up 270 points, or nearly 2%. Jason Walker with news on the USA Radio Network.
 
 [00:00:50] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll-free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
@@ -1528,7 +1528,7 @@ The former Philippine first lady, Imelda Marcos, has been released from a Manila
 When the toast cycle is complete, the glass door on the front of the toaster opens automatically, and the rack containing the food extends out. If food items ignite, the toaster releases the flames when the glass door opens, and the rack containing burning food automatically extends.
 
 [03:00:18] Jason Walker:  
-CPSC Director Alan Schoem. Just when you thought you'd heard of everything, now comes this. A company in Marina del Rey, California, is introducing a tablet for dogs and cats that it says will help the pets lose about three percent of their body fat in just two weeks. And the company insists that it's really no joke at all. A veterinarian says obesity is a leading health risk for pets. Jason Walker with news on the USA Radio Network.
+CPSC Director Alan Schoem. Just when you thought you'd heard of everything, now comes this. A company in Marina del Rey, California, is introducing a tablet for dogs and cats that it says will help the pets lose about 3% of their body fat in just two weeks. And the company insists that it's really no joke at all. A veterinarian says obesity is a leading health risk for pets. Jason Walker with news on the USA Radio Network.
 
 [03:00:50] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.

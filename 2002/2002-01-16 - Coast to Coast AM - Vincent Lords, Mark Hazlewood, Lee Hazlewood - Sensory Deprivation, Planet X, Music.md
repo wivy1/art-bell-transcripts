@@ -851,7 +851,7 @@ No, I have heard from someone else. It's simply hearsay that has spoken to someo
 One hour?
 
 [00:53:25] Mark Hazlewood:  
-Within one hour, the shift will take anywhere from 45 minutes to an hour. The rest of the speculation goes within six months after that. Two thirds of that third will perish because exposure to the elements and starvation. So we're looking at 10 percent of the population if this scenario does hold up. But I would suggest, you know, given all that, that there's only one in a hundred people own a computer in this world. How hard would it be if you were informed, you know, that you live on the railroad tracks. The train is coming, and you're informed how to get off the tracks and where to go to be safe. There's a lot of safe places to be,
+Within one hour, the shift will take anywhere from 45 minutes to an hour. The rest of the speculation goes within six months after that. Two thirds of that third will perish because exposure to the elements and starvation. So we're looking at 10% of the population if this scenario does hold up. But I would suggest, you know, given all that, that there's only one in a hundred people own a computer in this world. How hard would it be if you were informed, you know, that you live on the railroad tracks. The train is coming, and you're informed how to get off the tracks and where to go to be safe. There's a lot of safe places to be,
 
 [00:54:08] Art Bell:  
 Like where?

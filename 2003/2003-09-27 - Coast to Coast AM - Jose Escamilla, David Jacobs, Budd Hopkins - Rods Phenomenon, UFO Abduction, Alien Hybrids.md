@@ -1117,7 +1117,7 @@ About three hundred million, and growing.
 And that would be about the size of the population of the U.S.
 
 [02:00:09] David Jacobs:  
-Yeah, now supposing that I'm wrong by a factor of you know fifty percent or so, you're still dealing with with tremendous numbers of people, and as I said, growing all the time, which means that they have invested a tremendous amount of energy and and resources into this phenomenon. So so this is this is a a very very very important event for them, and certainly obviously for us. And this and the abduction phenomenon continues night and day, day after day, you know, year after year, and and doesn't seem to be abated, and Art, I've already forgotten the first part of your question.
+Yeah, now supposing that I'm wrong by a factor of you know 50% or so, you're still dealing with with tremendous numbers of people, and as I said, growing all the time, which means that they have invested a tremendous amount of energy and and resources into this phenomenon. So so this is this is a a very very very important event for them, and certainly obviously for us. And this and the abduction phenomenon continues night and day, day after day, you know, year after year, and and doesn't seem to be abated, and Art, I've already forgotten the first part of your question.
 
 [02:00:48] Art Bell:  
 Do you do you do you think our military is aware of this ongoing process?

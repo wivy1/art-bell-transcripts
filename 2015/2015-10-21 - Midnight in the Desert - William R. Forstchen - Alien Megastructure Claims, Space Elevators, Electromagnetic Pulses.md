@@ -254,7 +254,7 @@ You know, weight for weight.
 Yes.
 
 [00:39:33] William R. Forstchen:  
-Suddenly, Bessemer process is turning out steel at literally just a couple of dollars a ton. We're going to see the same thing happen with nanotube technology and C60 technology, it will become the building material of the twenty first century, replacing steel. Look how steel transformed the cityscapes of the world between eighteen seventy up to our current age.
+Suddenly, Bessemer process is turning out steel at literally just a couple of dollars a ton. We're going to see the same thing happen with nanotube technology and C60 technology, it will become the building material of the twenty first century, replacing steel. Look how steel transformed the cityscapes of the world between 1870 up to our current age.
 
 [00:39:58] Art Bell:  
 Okay, I vaguely understand nanotubes. I don't know what C60 is. C

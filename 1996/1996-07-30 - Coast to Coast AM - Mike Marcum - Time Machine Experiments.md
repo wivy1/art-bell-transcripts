@@ -2916,7 +2916,7 @@ No, basically I just asked them when I was going to die, and they all basically 
 What did they say?
 
 [01:47:29] Mike Marcum:  
-They said one said I was going to be eighty-seven. The other said I was going to die in twenty sixty, and basically the other one said roughly the same thing.
+They said one said I was going to be eighty-seven. The other said I was going to die in 2060, and basically the other one said roughly the same thing.
 
 [01:47:38] Art Bell:  
 So what do they know?
