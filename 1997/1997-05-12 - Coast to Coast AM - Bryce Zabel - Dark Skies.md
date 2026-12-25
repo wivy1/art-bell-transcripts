@@ -104,7 +104,7 @@ Well, if you're pulling 20 shares in Britain where they're running it consecutiv
 There, you know, I know a lot. I've had some friends today call and say, "Gee, I'm really sorry to hear what happened." And the point is, the fans and myself, we've all been expecting this. We knew this was coming weeks ago. I mean, let's face it. When someone puts you in a nine week preemption, that's pretty much you know you don't need to end of the line.
 
 [00:10:52] Bryce Zabel:  
-Yeah, I don't think you need a newspaper headline to tell you what's happening. So we've been planning all along how to how to take the show on the road. And and I have to tell you, I am quite heartened by what's going on. And I owe it all to the internet. Not only has the network situation changed, but the internet has allowed fans of television series to get together.
+Yeah, I don't think you need a newspaper headline to tell you what's happening. So we've been planning all along how to take the show on the road. And I have to tell you, I am quite heartened by what's going on. And I owe it all to the internet. Not only has the network situation changed, but the internet has allowed fans of television series to get together.
 
 [00:11:14] Art Bell:  
 Absolutely.
@@ -170,7 +170,7 @@ I'd love to be on at ten o'clock on a Monday, Tuesday, Wednesday, or Thursday ni
 No.
 
 [00:15:51] Bryce Zabel:  
-Sunday is the highest viewing night because people are getting ready for the week. Saturday is the worst because, let's face it, if if you've got a life on Saturday night, you're trying to either go out to dinner, meet friends, go to parties, see a movie,
+Sunday is the highest viewing night because people are getting ready for the week. Saturday is the worst because, let's face it, if you've got a life on Saturday night, you're trying to either go out to dinner, meet friends, go to parties, see a movie,
 
 [00:16:03] Art Bell:  
 Sure,
@@ -434,7 +434,7 @@ You know, so you you just you try to to make your your thing as distinctive as y
 No kidding. I have to confess, I'm the thing I'm going to miss is what how you're going to deal with the Star Trek fan phenomenon.
 
 [00:31:54] Art Bell:  
-Ah, good point, Bryce. Very good point. Star Trek. You may recall, sure. It debuted. It was incredible. People loved it the way they loved Dark Skies, and and then it got in trouble.
+Ah, good point, Bryce. Very good point. Star Trek. You may recall, sure. It debuted. It was incredible. People loved it the way they loved Dark Skies, and then it got in trouble.
 
 [00:32:11] Bryce Zabel:  
 Well, you know why? It's because when you play at the number one network level, they're looking for home runs. That's the game they play. So Star Trek wasn't a home run in its its run on NBC, and it and it took time to build to the phenomenon it is now. And we weren't a home run on our first season either.
