@@ -560,7 +560,7 @@ And my clients included a company pension plan, a couple of endowment foundation
 Yeah, big time.
 
 [00:47:36] Benjamin Baruch:  
-This was big time, and I was relatively new in this role. I, I had planned my entire career towards becoming a professional money manager, and
+This was big time, and I was relatively new in this role. I had planned my entire career towards becoming a professional money manager, and
 
 [00:47:49] Art Bell:  
 But that is though what you do though you take their money and you decide where to invest it right.

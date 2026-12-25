@@ -1653,7 +1653,7 @@ Oh, Dr. Stranges, yes. He came to Las Vegas not long ago, and I was going to hav
 Well, I do have a phone number where you can contact him.
 
 [01:37:23] Art Bell:  
-Well, you're- you're welcome. You can't give it to me now because I don't want to give it over the air.
+Well, you're welcome. You can't give it to me now because I don't want to give it over the air.
 
 [01:37:28] Caller 24:  
 Correct.
