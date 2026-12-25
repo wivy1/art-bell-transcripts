@@ -1949,7 +1949,7 @@ That's right.
 Not a pleasant result. And that's from that day, the Newlywed Game was outlawed on our television. But I do I had one anecdote that I wanted to share that just locked me into the Gong Show as a youth. I used to run home to watch whatever cartoon was on, and occasionally drift over the channels and catch some of the Gong Show. Loved Murray Langston. The guy was responsible for some really idiotic things I did as a child that my parents again didn't approve of. But the one day when I just said I've got to watch this screw cartoons on the Gong Show was there was I can't remember exactly the details. There was a woman in a Native American outfit of some sort with a vest and a feather I remember she was doing a dance and had literally nothing on underneath that vest she got gonged and I remember Jaye P. Morgan saying this time do it without the vest yeah well from that I mean it was now I had to watch the Gong Show every day of my life after that
 
 [02:04:09] Chuck Barris:  
-I always thought that that fans like yourself who were really loyal to our program were a little little odd yeah and not twisted a little bit but good I liked it you know but I could always tell they were just a little different than everybody else
+I always thought that fans like yourself who were really loyal to our program were a little little odd yeah and not twisted a little bit but good I liked it you know but I could always tell they were just a little different than everybody else
 
 [02:04:28] Art Bell:  
 Well West of the Rockies. You're on the air with Chuck Barris. Hello.
@@ -1967,7 +1967,7 @@ My girlfriend and I laughed so hard last time. Art asked Chuck, "Well, I think w
 Oh yes, yes, yes.
 
 [02:05:03] Caller 7:  
-Do we hear that one one more time, just for old times' sake?
+Do we hear that one more time, just for old times' sake?
 
 [02:05:07] Art Bell:  
 Not on this show, you.

@@ -749,7 +749,7 @@ Yeah. Which was quite exciting for a kid of eighteen years of age.
 Yeah, I bet it was. So, I mean, where did how did the music get in you?
 
 [00:49:32] Eric Burdon:  
-Well, the music was always there. I mean, I just felt like a lot of other people, unbeknownst at the time that the same thing was happening in Liverpool and in London and Manchester and various other places where kids were going to college and art school, and we were fed up with what we were being fed because we knew it wasn't the truth, and we, we went and we searched for our own truth, and we found it in imported music and imported movies. So I, when I was at art school at Newcastle University, I spent most of my days in the movie theater watching American movies, French movies, Italian movies.
+Well, the music was always there. I mean, I just felt like a lot of other people, unbeknownst at the time that the same thing was happening in Liverpool and in London and Manchester and various other places where kids were going to college and art school, and we were fed up with what we were being fed because we knew it wasn't the truth, and we went and we searched for our own truth, and we found it in imported music and imported movies. So I, when I was at art school at Newcastle University, I spent most of my days in the movie theater watching American movies, French movies, Italian movies.
 
 [00:50:23] Art Bell:  
 Really?

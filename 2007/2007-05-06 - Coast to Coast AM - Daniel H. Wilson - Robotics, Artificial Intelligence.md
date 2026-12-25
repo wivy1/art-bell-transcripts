@@ -385,7 +385,7 @@ Doctor Wilson, welcome to Coast to Coast AM.
 Hi, thanks for having me.
 
 [00:41:14] Art Bell:  
-It is a pleasure to have you. I'm really looking forward to this conversation. I, I'm a really big fan of robotics, artificial intelligence, and such, and you're just the right guy for all of that.
+It is a pleasure to have you. I'm really looking forward to this conversation. I'm a really big fan of robotics, artificial intelligence, and such, and you're just the right guy for all of that.
 
 [00:41:26] Daniel H. Wilson:  
 Thanks.

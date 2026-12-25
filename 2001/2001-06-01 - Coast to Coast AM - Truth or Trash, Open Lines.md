@@ -4219,7 +4219,7 @@ Art.
 Yes.
 
 [02:45:47] Caller 87:  
-Hi. I I had a couple questions for you.
+Hi. I had a couple questions for you.
 
 [02:45:50] Art Bell:  
 All right.
@@ -4237,7 +4237,7 @@ Wow, wow. Well, let us know. The other question I had for you, real quickly, a f
 Yes.
 
 [02:46:51] Caller 87:  
-And in that show, it was just a real brief thing. You, you guys were talking about SETI.
+And in that show, it was just a real brief thing. You guys were talking about SETI.
 
 [02:46:58] Art Bell:  
 Yes.

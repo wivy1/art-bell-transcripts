@@ -522,13 +522,13 @@ I wanted to ask you: Had you heard of a musical group called Shadowfax? Shadowfa
 No, but I'd love to hear them. If they're anything like Cusco, I'd love to hear them. Yeah. Because I've never-I've never heard anything quite like Cusco.
 
 [00:42:08] Caller 8:  
-Yeah, they-they were when they started out. They were pretty much just, I guess you'd call it, new age music, but they've kind of branched out more into jazz fusion and stuff like that. But their early work is a lot, you know, really reminiscent of Cusco.
+Yeah, they were when they started out. They were pretty much just, I guess you'd call it, new age music, but they've kind of branched out more into jazz fusion and stuff like that. But their early work is a lot, you know, really reminiscent of Cusco.
 
 [00:42:25] Art Bell:  
 Okay.
 
 [00:42:26] Caller 8:  
-So it, it's, uh, you know, Shadowfax, just like it sounds. You might want to try to check them out sometime.
+So it's, uh, you know, Shadowfax, just like it sounds. You might want to try to check them out sometime.
 
 [00:42:31] Art Bell:  
 I'll do it.

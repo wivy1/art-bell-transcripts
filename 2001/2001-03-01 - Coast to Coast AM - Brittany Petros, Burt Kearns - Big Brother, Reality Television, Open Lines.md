@@ -412,7 +412,7 @@ I wonder how many people at that point turned around and walked away.
 Yeah, oh, I'm sure. I'm sure a lot of people did, and so I, it was funny because I turned off the camera. I got up to leave, and I was like, "Oh God," she said five times an extensive physical, and I turned around and I said to the interviewer, "I said, okay, there's something that I haven't told you. I haven't exactly had sex yet."
 
 [00:25:43] Art Bell:  
-So, so they still they knew this then before the final final right?
+So, they still they knew this then before the final final right?
 
 [00:25:47] Brittany Petros:  
 Yeah, but it was kind of like icing on the cake, I think, because they had already liked me, they'd already taken me, they'd already seen me on camera in my interviews, and then that just shocked everybody because I don't come off as a stereotypical virgin in someone's head because I don't know.
@@ -652,7 +652,7 @@ Well, now I remember you had an opportunity to send Josh a message, and you had 
 Oh, funny!
 
 [00:37:48] Art Bell:  
-So, so then when you got out and you got to see all of this, you had an opportunity to give Josh a message, and you told him, as I recall, you could only trust- what did you say?
+So, then when you got out and you got to see all of this, you had an opportunity to give Josh a message, and you told him, as I recall, you could only trust- what did you say?
 
 [00:37:58] Brittany Petros:  
 I said, "You can for sure trust Curtis and Eddie, and I have questions about the rest."

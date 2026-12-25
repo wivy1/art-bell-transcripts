@@ -1682,7 +1682,7 @@ Knock me off the air. Mm-hmm.
 So what can I do to prove my claim here?
 
 [02:16:44] Art Bell:  
-Well, I guess you could, you could give us a little of what you gave us then, so that we could hear it and know it to be you.
+Well, I guess you could give us a little of what you gave us then, so that we could hear it and know it to be you.
 
 [02:16:55] Caller 15 (Brian):  
 Are you sure you want me to do that, Art?

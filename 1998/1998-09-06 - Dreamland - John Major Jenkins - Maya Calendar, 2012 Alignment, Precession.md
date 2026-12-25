@@ -614,7 +614,7 @@ Oh, okay.
 The cosmic mother, the cosmic father.
 
 [01:08:44] John Major Jenkins:  
-Yeah, yeah, that's a very Mayan idea, and what's in inside of that mythological interpretation, I think, is is maybe a way that we can look at this. The 2012 event might be interpreted as the cosmic orgasm at the end of the historical process, and you know it might be a lot more fun than we think.
+Yeah, yeah, that's a very Mayan idea, and what's in inside of that mythological interpretation, I think, is maybe a way that we can look at this. The 2012 event might be interpreted as the cosmic orgasm at the end of the historical process, and you know it might be a lot more fun than we think.
 
 [01:09:09] Art Bell:  
 Yeah, maybe it will. There you are, caller. Instead of death and destruction, a cosmic orgasm.
@@ -878,7 +878,7 @@ Yeah, right. It is strange that our own calendar is fomenting this millennial fe
 Well, the neat thing is, I'm 53 now, and I'm going. Most of us on Earth now, the majority of us, are going to get to see 2012. Right. We may look at it through dimmed eyes, some of us, but nevertheless, we're going to get to see 2012 if we're lucky, and we're going to get to live through this. So the old curse of living in interesting times may be dead on.
 
 [01:33:50] John Major Jenkins:  
-That is very true. That is very very true. We're in it now. I mean, the effects of this kind of alignment are so spread out that you know, like I said, fifty years on either side of 2012 might apply. But nevertheless, you know, a hundred year period in the life of the Earth is is just a nanosecond, and the for the Earth to transform itself over a period of a hundred years into something completely different is a-
+That is very true. That is very very true. We're in it now. I mean, the effects of this kind of alignment are so spread out that you know, like I said, fifty years on either side of 2012 might apply. But nevertheless, you know, a hundred year period in the life of the Earth is just a nanosecond, and the for the Earth to transform itself over a period of a hundred years into something completely different is a-
 
 [01:34:15] Art Bell:  
 Do you expect a climactic moment in 2012 of major change and then additional change fifty years out, or do you think it's just an ongoing process that moves through 2012. I'm asking you to, I know to get together.

@@ -916,7 +916,7 @@ Yeah.
 And Wall Street will be pretty much underwater, and many of the familiar landmarks, especially in Florida, are going to be underwater.
 
 [01:20:40] Art Bell:  
-Yes. So, so again, the question is: with all these wonderful things on the horizon, they look awfully far out there when you look at the pace of deteriorating climate.
+Yes. So, again, the question is: with all these wonderful things on the horizon, they look awfully far out there when you look at the pace of deteriorating climate.
 
 [01:20:51] Michio Kaku:  
 Mm-hmm. That's right. I think every climatologist underestimated the rapidity with which the seasons are changing, rapidity with which the polar regions are changing, the recession of glaciers is changing, the migration of insects is changing, the certain areas becoming more desert and extreme swings of the weather. Who would have thought that 10 years ago? All the predictions 10 years ago were much, much too conservative as we now know.

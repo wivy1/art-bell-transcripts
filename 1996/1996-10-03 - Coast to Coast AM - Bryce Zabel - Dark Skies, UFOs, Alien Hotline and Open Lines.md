@@ -2273,7 +2273,7 @@ Did they ever find out what was causing it?
 No, they took her to a doctor or something, but they didn't know what it was.
 
 [02:18:01] Art Bell:  
-All right. Well, I appreciate the information. That's true. There was, I am told by several people, a similar case. Now, let me tell you something. When I got off the air yesterday morning, I went up to the `CNN.com` site, and they had photographs, which I'm sure glad I downloaded. And they had a handful of these crystals. They they actually had a close up of a hand, and these crystals in a hand. And they also had a close up of the little girl's eye, and they showed one of the crystals actually coming out. And I downloaded both of those photographs, and they are remarkable. I saw no follow-up on the story today. None. East of the Rockies, you're on the air. Hello. Hello. Well, that's a cellular connection gone bad. I'm sorry to say. West of the Rockies, you're on the air.
+All right. Well, I appreciate the information. That's true. There was, I am told by several people, a similar case. Now, let me tell you something. When I got off the air yesterday morning, I went up to the `CNN.com` site, and they had photographs, which I'm sure glad I downloaded. And they had a handful of these crystals. They actually had a close up of a hand, and these crystals in a hand. And they also had a close up of the little girl's eye, and they showed one of the crystals actually coming out. And I downloaded both of those photographs, and they are remarkable. I saw no follow-up on the story today. None. East of the Rockies, you're on the air. Hello. Hello. Well, that's a cellular connection gone bad. I'm sorry to say. West of the Rockies, you're on the air.
 
 [02:19:00] Caller 25 (David):  
 Hi, Art. Yes. Hi, this is David. I'm in Riverside, California.
@@ -2303,7 +2303,7 @@ Ah.
 And I haven't heard anybody say anything like that.
 
 [02:19:25] Art Bell:  
-How How do you know it was simultaneous?
+How do you know it was simultaneous?
 
 [02:19:28] Caller 25 (David):  
 Because my kids were outside, and they came running in because they seen the
@@ -2438,7 +2438,7 @@ If a star were to burn up in our atmosphere, we wouldn't be having this discussi
 Yeah, I suppose not. Yeah.
 
 [02:24:49] Art Bell:  
-Well, I I appreciate the comment. How is Saskatchewan this morning?
+Well, I appreciate the comment. How is Saskatchewan this morning?
 
 [02:24:53] Caller 27:  
 Not bad. Little nice and calm, and and oh, a little cool. Maybe about thirty-two or something.
@@ -2798,7 +2798,7 @@ Too bad you missed Bryce on there tonight. Well, maybe you can hear Bryce on the
 I wanted to find out how can I? I belong to the Southern Oregon Film and Video Association. We would like to invite him to come to one of our meetings.
 
 [02:36:21] Art Bell:  
-All right. Well, then you listen on Saturday night, and and or get on the web, and you will you'll see his website there. You can jump over from mine. I think you still can. I'm not sure. And or go to the Dark Skies website and issue your invitation. First time caller line. You're on the air.
+All right. Well, then you listen on Saturday night, and or get on the web, and you will you'll see his website there. You can jump over from mine. I think you still can. I'm not sure. And or go to the Dark Skies website and issue your invitation. First time caller line. You're on the air.
 
 [02:36:43] Caller 33:  
 Hi. I had a question. I'm calling from Denver, Colorado.
@@ -2912,7 +2912,7 @@ Well, my question is, you know, how do they know?
 Well, really, it would be hard something that small for anyone to really tell.
 
 [02:40:57] Art Bell:  
-Exactly. You know, and and moreover, how do we how do we know how small it was? Well, we really don't. You know. How do we know it didn't land? Well, we don't know that
+Exactly. You know, and moreover, how do we know how small it was? Well, we really don't. You know. How do we know it didn't land? Well, we don't know that
 
 [02:41:07] Caller 35:  
 Either. There's a lot of
@@ -3080,7 +3080,7 @@ Take care. Yeah, obviously they were wrong. Simple as that. Obviously, many of y
 Yes, you are Lebtra.
 
 [02:49:22] Art Bell:  
-I I am what?
+I am what?
 
 [02:49:24] Caller 38:  
 Lebtra.
@@ -3092,7 +3092,7 @@ No, I'm Art.
 Art? Oh, I'm getting it backwards. I'm sorry, Leb. Oh,
 
 [02:49:29] Art Bell:  
-I, I think I, I get it. Yes, I see. Reverse, huh? Now
+I think I get it. Yes, I see. Reverse, huh? Now
 
 [02:49:35] Caller 38:  
 We've contacted your show because they're not talking about it on any of your major media. You have set off a beacon.
@@ -3206,7 +3206,7 @@ I'll tell you. I let me tell you. On the last cruise, we were talking about that
 Yeah.
 
 [02:52:28] Art Bell:  
-At at the you know out in the middle of the of of the Baltic,
+At the you know out in the middle of the Baltic,
 
 [02:52:32] Caller 39:  
 And
@@ -3218,7 +3218,7 @@ I never did see it, but I sure looked.
 Okay, and because I'm just wondering if that figures in here, because people are saying green.
 
 [02:52:41] Art Bell:  
-Well, I don't think so. I I understand what it is you're saying, and I think there are different phenomenon.
+Well, I don't think so. I understand what it is you're saying, and I think there are different phenomenon.
 
 [02:52:48] Caller 39:  
 Okay.
@@ -3230,7 +3230,7 @@ All right.
 Thank you.
 
 [02:52:49] Art Bell:  
-Thank you. Yes, there is said to be a green flash, just as the sun reaches the horizon when the last little blip of sun pops down below the the level of the ocean. There is a green flash, and so that lady is right. I have never seen it, though I have looked. On my alien line, you are on the air. Hello.
+Thank you. Yes, there is said to be a green flash, just as the sun reaches the horizon when the last little blip of sun pops down below the level of the ocean. There is a green flash, and so that lady is right. I have never seen it, though I have looked. On my alien line, you are on the air. Hello.
 
 [02:53:15] Caller 40 (Mike):  
 Hello, this is Mike from the Big Island of Hawaii.
@@ -3419,7 +3419,7 @@ Yeah, but the next two Saturdays it will not be on because of crummy baseball.
 Oh, okay. So I look forward to that.
 
 [02:57:28] Art Bell:  
-Unless, unless the umpires go out on strike Friday, which is the great hope.
+Unless the umpires go out on strike Friday, which is the great hope.
 
 [02:57:36] Caller 43:  
 Yeah. Well, I'm calling from St. Louis, so actually, the way things are going for us, I hope that doesn't happen. We're Contenders right now. By the way, I wanted to say that my comment this evening that the extraterrestrial-I think that humanity has a destiny in the stars in the future. But I don't think that I think that first that we have to definitely get our act together here on Earth.
@@ -3527,7 +3527,7 @@ Oh, I see.
 Yeah, and but anyway, like I say, I just I hadn't heard anything about Giant Rock, California, and everybody's calling in talking about other places being, you know, UFO capitals of the world.
 
 [03:00:58] Art Bell:  
-Well, if you had said Integratron, Integratron, I I would have known what you were talking
+Well, if you had said Integratron, Integratron, I would have known what you were talking
 
 [03:01:02] Caller 46 (Art):  
 About. Oh, okay, okay, yeah, I think it's Giant Rock. I'm not even sure if it's listed as a community, you know. But we used I used to go out there running around on motorcycles quite a bit and looked the area over and stuff. But anyway, that's that's all I wanted to say.
@@ -3545,7 +3545,7 @@ Hello. are you an alien?
 Yes.
 
 [03:01:31] Art Bell:  
-Good. Where Where are you from? Can you tell us?
+Good. Where are you from? Can you tell us?
 
 [03:01:34] Caller 47 (Purvis):  
 I am from Mars.
@@ -3578,7 +3578,7 @@ To straighten out things here on Earth. Well, you've got a big job.
 Yeah.
 
 [03:02:25] Art Bell:  
-Mm-hmm. What do you care to tell us your your alien name?
+Mm-hmm. What do you care to tell us your alien name?
 
 [03:02:29] Caller 47 (Purvis):  
 It's Purvis, but you can call me God.
@@ -3626,7 +3626,7 @@ Why are you here?
 Well, I'm here to write my philosophies about Earth and life.
 
 [03:05:39] Art Bell:  
-In other words, you're going to write about us. About your your your observations of us.
+In other words, you're going to write about us. About your observations of us.
 
 [03:05:45] Caller 48:  
 Yes, I'm only half Earther. Half my spirit comes from another planet. I I broke into the heavenly archives of my planet and fell asleep with a book on Earth on my chest under a tree. Really? And I ended up here in the body of this guy.
@@ -3647,7 +3647,7 @@ So, in other words, you're a money grubbing alien.
 No, I want to. I just want to make my books get make my books known and get off the planet. I'm not interested in a lot of money.
 
 [03:06:15] Art Bell:  
-So you you take no compensation for your books.
+So you take no compensation for your books.
 
 [03:06:18] Caller 48:  
 No, I've been copywriting my books for 20 years. I put all money into it, and I've never got a cent from it. They're all copyrighted. They're for the people after I pass away, of this planet.
