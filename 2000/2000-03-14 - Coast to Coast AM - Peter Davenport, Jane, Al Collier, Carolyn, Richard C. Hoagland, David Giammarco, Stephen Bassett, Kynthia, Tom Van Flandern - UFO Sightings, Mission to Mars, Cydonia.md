@@ -707,7 +707,13 @@ Right.
 In a very tragic way, and he is removed from the program, and only put back in when this emergency arises. In other words, the one person in the whole script that suspects that there's something really critical at Cydonia, right? Dies early in the film. David, I think Kubrick is telling us. Ah, Kubrick, De Palma is telling us reams in this movie, reams.
 
 [00:51:01] Art Bell:  
-David, the last time we spoke, you were going to write a follow-up article to the first one you had written on the movie, right? Have you done that yet? Yeah, you have. And give us a sense of what you wrote.
+David, the last time we spoke, you were going to write a follow-up article to the first one you had written on the movie, right? Have you done that yet?
+
+[00:51:11] David Giammarco:  
+Yeah.
+
+[00:51:12] Art Bell:  
+You have. And give us a sense of what you wrote.
 
 [00:51:16] David Giammarco:  
 It was basically further to what the original piece was that I'd written, delved into the issues a little bit more, brought up the fact that you know Brian or sorry Brian De Palma's brother Bruce, the research he had done with Richard, that was brought up, and just delved into the issues a little bit more, used more of the interviews that I did a couple weeks ago in L.A., and just sort of brought it all together.

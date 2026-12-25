@@ -1295,7 +1295,7 @@ You have to hold on here a second. I'm driving a truck. Getting off the freeway 
 Yes.
 
 [00:59:25] Caller 30 (RC):  
-And we we decided one day to go get some ice cream. So we we pull into this place to get some ice cream, and we're there getting our selection, and we get ours, and she looks back, and who comes into the ice cream store but Tom Selleck?
+And we decided one day to go get some ice cream. So we pull into this place to get some ice cream, and we're there getting our selection, and we get ours, and she looks back, and who comes into the ice cream store but Tom Selleck?
 
 [00:59:41] Art Bell:  
 Tom Selleck.
@@ -1723,7 +1723,7 @@ The camera. Everything of value, but left our camera. It was a fairly expensive 
 All right.
 
 [01:17:13] Caller 44 (John):  
-Anyway, we didn't think much of. Well, you know, we were surprised. We didn't think a lot of it. Came back and. reported the loss to the insurance company. Waited for the money to come, and didn't think a lot of it. And then what we did was we noticed that the camera or the the film was at the end. So we but we and we thought we'd had a few pictures left. You know, it was like on this is a 24 exposure roll. We thought, oh gosh, you know, there's sure. So we thought we're on like 14 or 15.
+Anyway, we didn't think much of. Well, you know, we were surprised. We didn't think a lot of it. Came back and. reported the loss to the insurance company. Waited for the money to come, and didn't think a lot of it. And then what we did was we noticed that the camera or the film was at the end. So we but we and we thought we'd had a few pictures left. You know, it was like on this is a 24 exposure roll. We thought, oh gosh, you know, there's sure. So we thought we're on like 14 or 15.
 
 [01:17:48] Art Bell:  
 Yeah.
@@ -2180,7 +2180,7 @@ I'm in Studio City, California.
 Studio City. All right, Eric, from the land of tinsel.
 
 [01:37:18] Caller 65 (Eric):  
-Well, it seems like we're kind of on the the celebrity thing, but well, I might as well stick with it. This is my story.
+Well, it seems like we're kind of on the celebrity thing, but well, I might as well stick with it. This is my story.
 
 [01:37:27] Art Bell:  
 All right.
@@ -2204,7 +2204,7 @@ Oh,
 Okay. So you had a long dry period. I know actors start. I want something. Okay. So do artists.
 
 [01:37:49] Caller 65 (Eric):  
-Anyway, so I've been doing various odd jobs. So I've been doing bartending with with catering companies, and they called me up and they said they needed me to work at Rod Stewart's house, but for his daughter's birthday.
+Anyway, so I've been doing various odd jobs. So I've been doing bartending with catering companies, and they called me up and they said they needed me to work at Rod Stewart's house, but for his daughter's birthday.
 
 [01:38:06] Art Bell:  
 Yes.
@@ -2258,7 +2258,7 @@ So as I fall into the pool, that's the first time I see Rod Stewart, and he come
 Did you get anything out of it?
 
 [01:40:18] Caller 65 (Eric):  
-Yeah, actually, the the story doesn't end up great because I got a call from the housing department saying that it was illegal to hand out flyers in the gated community, and please don't do this again.
+Yeah, actually, the story doesn't end up great because I got a call from the housing department saying that it was illegal to hand out flyers in the gated community, and please don't do this again.
 
 [01:40:31] Art Bell:  
 And you never ended up getting a guest house.

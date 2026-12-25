@@ -1045,7 +1045,7 @@ I mean, I mean, you could do it with oxygen. You could do it with hydrogen, or w
 All right. Somebody sent a fax here. It says, please comment on this. Reference 1986, a book apparently called Engines of Creation.
 
 [01:15:31] Elton Elliott:  
-Yes, that's that's Eric Drexler's book. That's the book that I got the the definition of nanotechnology.
+Yes, that's that's Eric Drexler's book. That's the book that I got the definition of nanotechnology.
 
 [01:15:36] Art Bell:  
 That it would be possible to, in effect, create nanotechnology machines that would quote lobotomize end quote entire populations.

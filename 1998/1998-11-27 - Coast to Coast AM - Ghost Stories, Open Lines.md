@@ -2410,7 +2410,7 @@ Yes.
 To the point it was almost flying off there. At one point, she had some tea there. She asked me to go to the kitchen and get a cup, and I went to the kitchen and opened the door. And this is no lie; she had hundreds of cockroaches crawling all through her cabinets, and she had honey in jars where she said she was catching them. And so I had enough that I didn't want any tea or anything else. I went back and we continued to play that game, but it turned into- I just felt real eerie, like the hair was standing on the back of my neck, and that it got so out of control that that triangle, little deal that we were working, would just fly off the table just about. So that was a you know pretty scary.
 
 [02:33:04] Art Bell:  
-My friend, that that would be it for me. I've got to go. We're at the top of the hour. Oh my God, we'll be back.
+My friend, that would be it for me. I've got to go. We're at the top of the hour. Oh my God, we'll be back.
 
 [02:34:19] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.

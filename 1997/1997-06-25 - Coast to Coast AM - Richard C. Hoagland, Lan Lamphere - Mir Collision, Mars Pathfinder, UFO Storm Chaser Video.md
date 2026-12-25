@@ -461,7 +461,7 @@ Good morning, I'm Art Bell. Lan Lamphere is my guest. He's a storm chaser who ca
 I would like to thank my fellow unnamed broadcaster for telling me about Lan Lamphere and what he has done. He is a storm chaser and he has taken a picture of this very bizarre object. Apparently, actually, a series video, 30 frames as he points out per second, about 49 frames, something over one second, with then estimated speed of the object of about 18,000 miles an hour crossing the screen. And so you did what a couple of grabs for video or for stills.
 
 [01:06:47] Lan Lamphere:  
-Yeah, yeah, I have a a one sixty six, Cyrix, I believe that's how you pronounce the Cyrix computer that we loaded a, or we have a video card in.
+Yeah, yeah, I have a one sixty six, Cyrix, I believe that's how you pronounce the Cyrix computer that we loaded a, or we have a video card in.
 
 [01:07:00] Art Bell:  
 Right.

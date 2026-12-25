@@ -944,7 +944,7 @@ Have you ever been in fear for your own life?
 No, but that's just me, Art. I'm getting to be old. You know, I am old.
 
 [02:10:20] Art Bell:  
-I'm getting old too. I can hear-I can hear footsteps.
+I'm getting old too. I can hear footsteps.
 
 [02:10:24] Roger Leir:  
 Yeah. Well, what the heck? I'm gonna-you know-if I'm gonna go out, I'll go out in a blaze of glory, I did. You know, one of the other radio shows one night, and I was on a cell phone talking, and I got cut off the air. When I got home, I thought my battery went dead in the phone. The dash lights dimmed in the car, and I got home, and the battery wouldn't take a charge. So I took out the battery, and it was fried.

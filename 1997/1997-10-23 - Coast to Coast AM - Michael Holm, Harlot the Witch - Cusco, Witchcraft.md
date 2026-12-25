@@ -215,7 +215,7 @@ But I just listened to the last caller, and I had a similar kind of inspiration 
 And Polynesia and all the rest of the world would be connected. Maybe sit by the sea in various places and get that Earth rhythm about it.
 
 [00:27:07] Art Bell:  
-Well, that's a very good idea. So again, the same sort of suggestion, Michael. The water, the ocean, Polynesia, that that part of the world.
+Well, that's a very good idea. So again, the same sort of suggestion, Michael. The water, the ocean, Polynesia, that part of the world.
 
 [00:27:18] Michael Holm:  
 Yeah, I mean maybe it's a logic. Maybe the audience knows the logic better than we at the moment. But since we are very attracting attracted to the dolphins, so we should consider not only the dolphins, the whole ocean, and maybe by digging down deeper into that idea, we will come up with something, some music. By the way, I, me personally, I was extremely excited. This time, I made a little travel from San Francisco to Mendocino and cut from the 101 to the 1 through the rainforest and through the, pardon me, through the redwoods. And this was a very very special moment for me. Those redwoods, they really got on me. They, I felt like in God's own cathedral. It's so beautiful, and I think this could be also something that could inspire us very much.

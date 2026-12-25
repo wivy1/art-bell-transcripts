@@ -440,7 +440,7 @@ Nine one one.
 But but not to think that I alone. What makes me think that I alone would be able to do something extraordinary?
 
 [00:31:54] Art Bell:  
-I understand. No, Sharon, I get it. But but my guest does. Thank you, Sharon. It was actually a good call. I thought she was headed down the road of either telling me she was a witch or that she had you know lethal weapons. So, but but with witchcraft, you actually can accomplish these things, and that is what I call a serious witch. And I, I've got to say, you are a serious witch. You're, you said twenty four years at it.
+I understand. No, Sharon, I get it. But but my guest does. Thank you, Sharon. It was actually a good call. I thought she was headed down the road of either telling me she was a witch or that she had you know lethal weapons. So, but but with witchcraft, you actually can accomplish these things, and that is what I call a serious witch. And I've got to say, you are a serious witch. You're, you said twenty four years at it.
 
 [00:32:22] Debbie Anderson:  
 Yes.
@@ -902,7 +902,7 @@ Most of us do believe in reincarnation. One of the ways that we differ in our ou
 Right.
 
 [01:04:55] Debbie Anderson:  
-We like it here on planet Earth. We we're not looking to get off. We're looking to learn lessons and have experiences and hopefully be better to our fellow human beings and other non-human animals. But we don't. We're happy where we are.
+We like it here on planet Earth. We're not looking to get off. We're looking to learn lessons and have experiences and hopefully be better to our fellow human beings and other non-human animals. But we don't. We're happy where we are.
 
 [01:05:17] Art Bell:  
 Is it actually possible to get off the wheel, as you put it? In other words, to not be reincarnated?
@@ -1642,7 +1642,7 @@ We thank you. I would never turn down prayer.
 I'll pray for you too, Matthew. And, Debbie, here's where we break. We'll be right back.
 
 [01:43:29] Art Bell:  
-So a lot of people obviously want to talk to Debbie. And for obvious reasons, she is the real thing. Debbie Anderson is, you know, I really don't know how to say this in the way it should be said, but she is a very highly placed witch, and I know that's-I know that's the wrong way to say it. You are way up at the top of the coven. You are conservative. You are old school, and if annoyed, probably dangerous.
+So a lot of people obviously want to talk to Debbie. And for obvious reasons, she is the real thing. Debbie Anderson is, you know, I really don't know how to say this in the way it should be said, but she is a very highly placed witch, and I know that's the wrong way to say it. You are way up at the top of the coven. You are conservative. You are old school, and if annoyed, probably dangerous.
 
 [01:44:05] Debbie Anderson:  
 Quite possibly, I try to keep it under control.

@@ -186,7 +186,7 @@ Yes,
 And as well predicting how that black hole would behave in terms of its strength in gravity, attracting other little protons and proving that that force is exactly what's holding the nucleus together, not the typical strong force described in quantum mechanics.
 
 [00:35:08] Art Bell:  
-What has- What has to be done to prove your prediction?
+What has to be done to prove your prediction?
 
 [00:35:12] Nassim Haramein:  
 Well, when I published it, what needed to be done is an accurate measurement of the radius of the proton. Which I thought, oh my God, I might, you know, I'm not, I might not be around by the time that's done, and you know, I might never see that happen. And then, unknown, unbeknownst to me, an experiment was actually being carried out in Switzerland in an accelerator to measure more precisely the radius of the proton than ever. And it was published about two months after I published my paper. And the prediction startled the, actually, the measurement startled the scientific community because it was too small to support the standard model of physics. But it was exact to my model.

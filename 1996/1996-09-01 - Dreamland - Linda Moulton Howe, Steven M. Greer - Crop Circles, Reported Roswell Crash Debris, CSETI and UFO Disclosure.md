@@ -128,7 +128,7 @@ Yes, you can see that the heads of the wheat have been pushed over, and that the
 Could you compare what you're seeing in the color tape to the Steve Alexander and the two German students' videotapes of several years back?
 
 [00:10:30] Colin Andrews (recording):  
-Yes, they look very, very similar, very similar. The spheres that we see here on this film look much, much more like the Steven Alexander film, but they're not pulsating. These, I would say, they're probably self illuminated. They do have a certain shrewness brilliance to them that would certainly give me the impression that that they are self illuminated.
+Yes, they look very, very similar, very similar. The spheres that we see here on this film look much, much more like the Steven Alexander film, but they're not pulsating. These, I would say, they're probably self illuminated. They do have a certain shrewness brilliance to them that would certainly give me the impression that they are self illuminated.
 
 [00:10:55] Linda Moulton Howe (recording):  
 But not bright lights.
@@ -136,11 +136,8 @@ But not bright lights.
 [00:10:57] Colin Andrews (recording):  
 They're not. No, they're not bright lights. They're absolutely not. They're, I would say, well, they're very. You can look at them very easily. They're not causing any flare on the camera at all.
 
-[00:11:09] Linda Moulton Howe (recording):  
-But
-
 [00:11:09] Colin Andrews (recording):  
-They're extremely clear, and I would guess that they're probably within about a hundred and fifty 150 feet of the camera itself. So, this is the best, the clearest material we've, I think, yet seen of these spheres, if they are real.
+But they're extremely clear, and I would guess that they're probably within about 150 feet of the camera itself. So, this is the best, the clearest material we've, I think, yet seen of these spheres, if they are real.
 
 [00:11:23] Linda Moulton Howe (recording):  
 Could you compare the size of them to the tramlines, for example, and just guess about how big each one of these objects is?

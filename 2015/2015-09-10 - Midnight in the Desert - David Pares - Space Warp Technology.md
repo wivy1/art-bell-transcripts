@@ -1365,7 +1365,7 @@ Of course,
 I can't afford to build the Star Trek, the Starship Enterprise. Now, other people have rendered it in picture form of the new Starship Enterprise or USS Enterprise. I can't afford to do those kind of things. I have to put my stuff into the hardware and into the software development and that. So yeah, we're we're always going at a thousand miles per hour in a sense of trying to accomplish this thing, get this thing to fruition, because we know that if if we sit to the sideline for any given amount of time, we're going to get overtaken by somebody.
 
 [02:16:31] Art Bell:  
-What is your what is your goal, Professor, by going public, by being on shows like this?
+What is your goal, Professor, by going public, by being on shows like this?
 
 [02:16:38] David Pares:  
 Well, you know, there's been a lot of discussion of how do you hide things right in public view.

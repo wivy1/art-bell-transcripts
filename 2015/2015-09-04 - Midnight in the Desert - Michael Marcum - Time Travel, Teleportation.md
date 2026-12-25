@@ -920,7 +920,7 @@ For the big test.
 Yeah.
 
 [00:52:46] Art Bell:  
-I really wanted to come out there myself. And I, I've got to be honest with you, Mike. I, I thought you were dead for a long time. I.
+I really wanted to come out there myself. And I've got to be honest with you, Mike. I, I thought you were dead for a long time. I.
 
 [00:52:57] Michael Marcum:  
 You know what? I bet, I bet, I bet the people that donated to once I ended up disappearing. But we're getting ahead of ourselves, I think.
@@ -1457,7 +1457,7 @@ So those two years, it's like they just don't exist for you, which means that yo
 Yeah, I mean, it's it's. I mean, long story short I mean as far as the time travel aspect of it is it basically works the same way as general basically relativity.
 
 [01:30:54] Art Bell:  
-All your long stories are I'm noticing short. So we we've got a good long show not that long so you can make long stories medium that'd be all right. All right hold tight Mike Madman Marcum is my guest. 18 to 20 years hey that's a two year difference between our interviews. Two years the man was gone. I'm Art Bell.
+All your long stories are I'm noticing short. So we've got a good long show not that long so you can make long stories medium that'd be all right. All right hold tight Mike Madman Marcum is my guest. 18 to 20 years hey that's a two year difference between our interviews. Two years the man was gone. I'm Art Bell.
 
 [01:31:49] Leo Ashcraft (recording):  
 Dark Matter News. I'm Leo Ashcraft.
@@ -2073,7 +2073,7 @@ A bunch of transformers sitting around. And I was going to say tracking these pe
 Yeah, of course. Of course. You know what else? You know what else is also possible, caller? That that is that somebody did know exactly what happened, and somebody came in who know knew what they were doing and took it all away.
 
 [02:13:01] Caller 9 (Dimitri):  
-Right. And then another thing I was going to ask is, whatever happened to the videotapes? I mean, I know obviously, you know, Michael doesn't know how to get a hold of any of these guys, but you know, you'd think that if something like this happened and someone got it on video, it it's bound to make its way to YouTube. I mean, I've checked all over. Okay.
+Right. And then another thing I was going to ask is, whatever happened to the videotapes? I mean, I know obviously, you know, Michael doesn't know how to get a hold of any of these guys, but you know, you'd think that if something like this happened and someone got it on video, it's bound to make its way to YouTube. I mean, I've checked all over. Okay.
 
 [02:13:20] Art Bell:  
 Well, you know, the answer to that is all that stuff. The recording of all this was done in the warehouse, so this stuff was in the warehouse, including the camcorder, right, Mike?

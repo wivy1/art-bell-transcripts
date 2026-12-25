@@ -2784,13 +2784,13 @@ It is extinguished.
 All right.
 
 [02:52:29] Caller 39:  
-Okay, Art. I'm calling to see if I can get some help from a cat expert in interpreting what my cat is is up to.
+Okay, Art. I'm calling to see if I can get some help from a cat expert in interpreting what my cat is up to.
 
 [02:52:41] Art Bell:  
 I will try.
 
 [02:52:42] Caller 39:  
-Okay. What he does is he grabs this furry toy mouse that I got him, and he runs through the place and he makes this sound like the world is is is coming to an end.
+Okay. What he does is he grabs this furry toy mouse that I got him, and he runs through the place and he makes this sound like the world is coming to an end.
 
 [02:53:00] Art Bell:  
 Mm-hmm.

@@ -192,7 +192,7 @@ Well, I disavow it relatively speaking because my my whole life has been intensi
 [00:15:16] Art Bell:  
 Oh, I know. That will fill the bulk of our.
 
-Okay, we're going to get to that. But what I want to ask you about is that magic moment. If you can remember back, way back when, when somebody notified you that you were you were actually going to go to Mars. Now, obviously, then you thought, " Hey, I'm going to go to Mars. What was that like?
+Okay, we're going to get to that. But what I want to ask you about is that magic moment. If you can remember back, way back when, when somebody notified you that you were actually going to go to Mars. Now, obviously, then you thought, " Hey, I'm going to go to Mars. What was that like?
 
 [00:15:36] Dr. Brian O'Leary:  
 Oh, it was exhilarating, and it was really quite a process to be selected too. Alan Shepard was on the interview committee, and he said, "Would you submit to a hazardous two-year journey to Mars?" And I kind of hemmed and hawed a little. I said, "Well, I think I would, but I don't know whether my wife would like it." Yes. And did you go home and ask? He liked that for an answer. So then, then he said, "You'd better want to." And I said, "Yes, yes. Okay, that's fine."
@@ -207,7 +207,7 @@ Well, you see, that of course those were the days of the right stuff. I had crew
 What about now?
 
 [00:16:24] Dr. Brian O'Leary:  
-No, it's, I see a lot of these federal agencies: NASA, the Department of Energy, the DOD, and the CIA and all these secret agencies as being more and more bureaucratic dinosaurs. They really have to do with with the realities that are unfolding around us.
+No, it's, I see a lot of these federal agencies: NASA, the Department of Energy, the DOD, and the CIA and all these secret agencies as being more and more bureaucratic dinosaurs. They really have to do with the realities that are unfolding around us.
 
 [00:16:41] Art Bell:  
 What do you think happened to our vision, Doctor? We did have a vision. I mean, Kennedy inspired it. We're going to the moon, and then we were going to go to Mars. And now, you know, we barely even can get excited about putting up a shuttle.
@@ -243,7 +243,7 @@ So at that time, given my worldview at the time, my perspectives, I well, at fir
 Are you at all privy, by the way, to any of the results you obtained in that area? I've always been very interested in psychokinesis.
 
 [00:20:02] Dr. Brian O'Leary:  
-Oh yes, yes, and in fact, you know, that's another thing in your introduction. I want to elaborate on a little bit is is that I've done a trilogy of books, and I call it my New Science trilogy. And the middle book is called The Second Coming of Science, and I devote a whole chapter to the landmark research of Robert Jahn and that's J-A-H-N. Robert Jahn and and Brenda Dunne and their colleagues at Princeton University, and their work basically, well, it started as building up a database on people's influences on random event generators. And these are electronic boxes that spit out binary numbers, zeros and ones, and they're designed to run randomly. The zeros and ones are generated like about a hundred per second randomly, and then an operator goes into the laboratory and attempts to influence the results one way or the other. And these are a number of different controlled trials where they would get results, and what they found was that virtually everybody that went into the laboratory, you don't have to be an Ingo Swann to do it. It's you and me and anybody else can actually influence the random event generator and somewhat repeatable pattern.
+Oh yes, yes, and in fact, you know, that's another thing in your introduction. I want to elaborate on a little bit is that I've done a trilogy of books, and I call it my New Science trilogy. And the middle book is called The Second Coming of Science, and I devote a whole chapter to the landmark research of Robert Jahn and that's J-A-H-N. Robert Jahn and and Brenda Dunne and their colleagues at Princeton University, and their work basically, well, it started as building up a database on people's influences on random event generators. And these are electronic boxes that spit out binary numbers, zeros and ones, and they're designed to run randomly. The zeros and ones are generated like about a hundred per second randomly, and then an operator goes into the laboratory and attempts to influence the results one way or the other. And these are a number of different controlled trials where they would get results, and what they found was that virtually everybody that went into the laboratory, you don't have to be an Ingo Swann to do it. It's you and me and anybody else can actually influence the random event generator and somewhat repeatable pattern.
 
 [00:21:14] Art Bell:  
 To what degree?
@@ -252,7 +252,7 @@ To what degree?
 That's personalized. That is matched with the person's own identity.
 
 [00:21:19] Art Bell:  
-I understand. To to what degree? What is the best they achieve?
+I understand. To what degree? What is the best they achieve?
 
 [00:21:24] Art Bell:  
 Do you know?

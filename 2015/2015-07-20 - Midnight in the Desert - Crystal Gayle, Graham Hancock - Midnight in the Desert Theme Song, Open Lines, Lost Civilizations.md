@@ -95,7 +95,7 @@ No. I have been cutting it back some. It's not quite as long, but it's hard to g
 How hard is it? I mean, that's when I saw you. It was at your ankles. Now I can't even imagine hair that long. But it's part of your trademark now. So I'm sure anybody connected with you is also saying, "No, don't cut your hair." Right?
 
 [00:09:43] Crystal Gayle:  
-You know, some have said through the years, "Cut it." Some have said no. But you know, I you know I owe my long hair to my American Indian heritage. I'm Cherokee, and it just grows so fast. And
+You know, some have said through the years, "Cut it." Some have said no. But you know I owe my long hair to my American Indian heritage. I'm Cherokee, and it just grows so fast. And
 
 [00:09:56] Art Bell:  
 I had no idea you had Cherokee.
@@ -466,7 +466,7 @@ Yeah, well, the ethical stuff, you know, is an aspect of all ancient texts. No h
 But Graham, I want to know: did the miracles really occur? Did the sea really part? All of that. I want to know, and we all do.
 
 [00:58:49] Graham Hancock:  
-Yeah, I think that what is being captured in some of these accounts, again, it comes back to this issue of a technology that we don't understand. The faint hints and traces of some system of manipulating physical matter, which is not the system that we use today, and which appears to be miraculous, but is in fact an ancient science. I think that to me, that's what it all that's what it all comes down to in the end. We're dealing with the fingerprints of an ancient science, and that this science goes back to a civilization before recorded history began. Now I have to say that at the root of it all is mystery, not history. And when we seek to explain this, we should keep an open mind to all possibilities. Another possibility that many people like is the ancient astronauts.
+Yeah, I think that what is being captured in some of these accounts, again, it comes back to this issue of a technology that we don't understand. The faint hints and traces of some system of manipulating physical matter, which is not the system that we use today, and which appears to be miraculous, but is in fact an ancient science. I think that to me, that's what it all comes down to in the end. We're dealing with the fingerprints of an ancient science, and that this science goes back to a civilization before recorded history began. Now I have to say that at the root of it all is mystery, not history. And when we seek to explain this, we should keep an open mind to all possibilities. Another possibility that many people like is the ancient astronauts.
 
 [00:59:42] Art Bell:  
 All right, hold it hold it right there. We're at a break point, and we'll be right back with Graham Hancock. I'm Art Bell.

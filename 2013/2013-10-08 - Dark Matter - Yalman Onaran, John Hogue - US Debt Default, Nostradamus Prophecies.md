@@ -988,7 +988,7 @@ Fabien. Anyways, my questions. I had two. One was if he thinks maybe Ted Cruz ha
 Third party, but a presidential. Maybe of that third party you talked about.
 
 [02:27:57] Caller 6:  
-Right, I just thought with maybe you know some of the stuff he's done lately, and just you know might put him over the top like Obama did in the previous. And then my other question was about Earth changes. Just, I'm not a big, I'm not a big believer in global warming. I think I personally think it has more to do with the way the world works to begin with. But I've always been interested in the predictions of Earth changes and leading up to the end days.
+Right, I just thought with maybe you know some of the stuff he's done lately, and just you know might put him over the top like Obama did in the previous. And then my other question was about Earth changes. Just, I'm not a big believer in global warming. I think I personally think it has more to do with the way the world works to begin with. But I've always been interested in the predictions of Earth changes and leading up to the end days.
 
 [02:28:29] John Hogue:  
 Okay, so for the first thing, yes, Cruz will definitely be a candidate, but so will Rand Paul and Marco Rubio. And for the second question, it wasn't really a question.

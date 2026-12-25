@@ -687,7 +687,7 @@ Just a couple of things. I didn't get your name.
 [00:53:14] Art Bell:  
 Mario.
 
-[00:53:16] Caller 1 (Mario):  
+[00:53:16] Seth Shostak:  
 Oh, Mario,
 
 [00:53:17] Seth Shostak:  

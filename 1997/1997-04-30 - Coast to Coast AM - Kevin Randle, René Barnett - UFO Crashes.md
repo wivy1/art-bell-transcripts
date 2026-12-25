@@ -113,7 +113,7 @@ If I might, sure. What Kenneth Arnold saw, excuse me, near Mount near Washington
 I probably should know about the Arnold, more about the Arnold incident. Has it been, in effect, buried a little bit by Roswell occurring in the same year?
 
 [00:07:25] Kevin Randle:  
-It has taken taken a back seat to the to the Roswell case because of the number of witnesses involved and the importance of the of the Roswell case, but Kenneth Arnold sighting, he's always blamed as the man who started the whole UFO phenomenon with his sighting near Mount Rainier, so he's given given credit for that. But what is what has become important is that the Arnold sighting is not stand alone. It's not a single witness sighting as we had thought when it was first reported. The Arnold seeing the object from his airplane. We've now got a witness on the ground that corroborates what he says. So now it's become multiple witness. So it's a much more powerful sighting than it than it was when when when it was first reported.
+It has taken taken a back seat to the to the Roswell case because of the number of witnesses involved and the importance of the of the Roswell case, but Kenneth Arnold sighting, he's always blamed as the man who started the whole UFO phenomenon with his sighting near Mount Rainier, so he's given given credit for that. But what is what has become important is that the Arnold sighting is not stand alone. It's not a single witness sighting as we had thought when it was first reported. The Arnold seeing the object from his airplane. We've now got a witness on the ground that corroborates what he says. So now it's become multiple witness. So it's a much more powerful sighting than it was when it was first reported.
 
 [00:08:05] Art Bell:  
 Well, a pilot sighting is interesting stuff. Anyway, I guess at that point there would not have been a lot of fear on the part of a pilot to report something like this that occurred after that time. Would that be correct, Kevin?
@@ -218,7 +218,7 @@ Ah, it is. There's René Barnett from Strange Universe and Kevin Randle and Ren�
 Actually, I think it took us a conversation of maybe just an hour or so to really come up with the top ten, and then later on we set out at Strange Universe to put them in order of importance, and then getting what was kind of difficult but made much easier with the help of Kevin was to get together some visuals for each of the of the events.
 
 [00:17:14] Art Bell:  
-Yep, I I was about to say, you are a visual medium.
+Yep, I was about to say, you are a visual medium.
 
 [00:17:19] René Barnett:  
 Absolutely.
@@ -227,7 +227,7 @@ Absolutely.
 And you've got to find visual ways to tell your story, and that's particularly difficult in the UFO field. So how did you do it?
 
 [00:17:28] René Barnett:  
-That's right. Well, as I said, with Kevin's help, Kevin had a lot of of videotape. He had some great pictures. He had some documents, and so we traveled to Kevin's place to pick some of that up and to get that on tape, and also to get Kevin to to narrate our sightings for us or our events, I should say.
+That's right. Well, as I said, with Kevin's help, Kevin had a lot of videotape. He had some great pictures. He had some documents, and so we traveled to Kevin's place to pick some of that up and to get that on tape, and also to get Kevin to to narrate our sightings for us or our events, I should say.
 
 [00:17:50] Art Bell:  
 Oh,

@@ -182,10 +182,10 @@ Yeah, `www.pyradyne.com`. I think that's right.
 All right.
 
 [00:12:52] Fred Bell:  
-Yeah. I'm not the biggest internet surfer, but I'm learning. You know. All
+Yeah. I'm not the biggest internet surfer, but I'm learning. You know.
 
 [00:12:56] Art Bell:  
-Right. On my. Okay. On my website, I take it your wife is there with you.
+All right. On my. Okay. On my website, I take it your wife is there with you.
 
 [00:13:02] Fred Bell:  
 Yeah, she's here.

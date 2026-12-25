@@ -1202,7 +1202,7 @@ Well, quite a few of them, actually. Very rarely do we actually record a voice w
 All right, onward, number eight.
 
 [01:19:12] Barbara McBeath:  
-This next voice was recorded by Barry. We had been invited to a friend's relative's home. It had been in his family for generations, and it's in a little rural area down below Salt Lake City. It's a beautiful old home. The bricks were made out of the local dirt. There, you know. I mean, it's a beautiful two-story old home, and we had we were spending the night there at the house, and no one lives in it at at this time. And we had all gone out onto the. It has several porches around the house, and we had gone out on one of the porches, and he recorded this, and it sounds like it's the voice says, "I tried to get up."
+This next voice was recorded by Barry. We had been invited to a friend's relative's home. It had been in his family for generations, and it's in a little rural area down below Salt Lake City. It's a beautiful old home. The bricks were made out of the local dirt. There, you know. I mean, it's a beautiful two-story old home, and we had we were spending the night there at the house, and no one lives in it at this time. And we had all gone out onto the. It has several porches around the house, and we had gone out on one of the porches, and he recorded this, and it sounds like it's the voice says, "I tried to get up."
 
 [01:20:03] Art Bell:  
 I tried to get up, and was there anything that prompted it? Was it interactive, or you don't think so?

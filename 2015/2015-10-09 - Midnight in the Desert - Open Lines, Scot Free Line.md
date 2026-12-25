@@ -1712,10 +1712,10 @@ Right, we don't put those on the air. But all right, thank you very much. I appr
 You're raging into the night with Midnight in the Desert. To be part of the show, please call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:36:16] Art Bell:  
-Or of course on Skype at MITD51 or outside North America MITD55. And with that in mind, let's see where we go. Let's give that prison time to set up. By the way, there has been no, as of yet, J.C. presence. So, if this show goes by without J.C. making some sort of appearance. I am going to conclude that the person doing the posting on Facebook, well, just is not working for the Lord. Let's put it that way. Oklahoma City. Hello. Hello. Going once. Yes.
+Or of course on Skype at MITD51 or outside North America MITD55. And with that in mind, let's see where we go. Let's give that prison time to set up. By the way, there has been no, as of yet, J.C. presence. So, if this show goes by without J.C. making some sort of appearance. I am going to conclude that the person doing the posting on Facebook, well, just is not working for the Lord. Let's put it that way. Oklahoma City. Hello. Hello. Going once.
 
 [01:37:06] Caller 23:  
-Hey. Hey. Thank you for taking my call, sir.
+Yes. Hey. Hey. Thank you for taking my call, sir.
 
 [01:37:09] Art Bell:  
 Yes, you bet.

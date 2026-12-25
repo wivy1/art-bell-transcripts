@@ -797,7 +797,7 @@ Do you have any wild boar or anything?
 We have boars, but I don't. They don't run around here, and I've I've never had any. You know, I've never seen any running around.
 
 [01:10:37] Caller 1 (Scott):  
-Okay. Well, I I'd like you to take a look at the Sierra sounds. The you know the chirping and the it's almost like samurai chatter, and try to see if it sounds like that. Like if you've ever heard any sounds like that.
+Okay. Well, I'd like you to take a look at the Sierra sounds. The you know the chirping and the it's almost like samurai chatter, and try to see if it sounds like that. Like if you've ever heard any sounds like that.
 
 [01:10:51] Art Bell:  
 That's a thought.
@@ -1625,7 +1625,7 @@ Behind us, any direction for me. If I heard that sound, I'd be running the other
 Well, you know, we we we we had our guns, and so we you know we worked. We weren't too scared. But what was weird was the next.
 
 [02:05:26] Art Bell:  
-Listen, I I'm up against a break. I got to run. Can you hold on?
+Listen, I'm up against a break. I got to run. Can you hold on?
 
 [02:05:30] Caller 16 (Aaron):  
 Yes. Yes.

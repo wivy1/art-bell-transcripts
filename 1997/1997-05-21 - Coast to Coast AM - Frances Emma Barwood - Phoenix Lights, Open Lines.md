@@ -11,7 +11,7 @@ From the high desert and the great American Southwest. I bid you all good evenin
 Hi, Art. How are you?
 
 [00:06:49] Art Bell:  
-I'm okay. I I think a better question is, how are you?
+I'm okay. I think a better question is, how are you?
 
 [00:06:53] Frances Emma Barwood:  
 Oh, I'm just fine.
@@ -38,7 +38,7 @@ Okay, is that better?
 Oh, much better.
 
 [00:07:18] Frances Emma Barwood:  
-Okay, you know, in the past, it's kind of been a little war of words on different matters. I I ask a lot of hard questions that people don't ask.
+Okay, you know, in the past, it's kind of been a little war of words on different matters. I ask a lot of hard questions that people don't ask.
 
 [00:07:30] Art Bell:  
 Well, let me stop you right there. Before we get into this specific incident, I would like to know what is your relationship generally with the rest of the city council and the mayor. In other words, is there some political animosity that preceded this?
@@ -119,7 +119,7 @@ Some of them do because it appeared in what they kind of call our tabloid type p
 Sure.
 
 [00:13:49] Frances Emma Barwood:  
-And there was an article that this reporter did, Tony Ortega, and you know he he found out about this letter because I was so furious I told someone who told someone who told him and then he called me, and they did quite a good article on it. And the title of it was " I've Been Had." And some of the people who are leading this opposition got that article and they called me and they said, you know, well we felt you know that it wasn't you, but you know, are you sure you didn't know about that? And I said there would be no way that I could know about it.
+And there was an article that this reporter did, Tony Ortega, and you know he found out about this letter because I was so furious I told someone who told someone who told him and then he called me, and they did quite a good article on it. And the title of it was " I've Been Had." And some of the people who are leading this opposition got that article and they called me and they said, you know, well we felt you know that it wasn't you, but you know, are you sure you didn't know about that? And I said there would be no way that I could know about it.
 
 [00:14:22] Art Bell:  
 And
@@ -203,7 +203,7 @@ And that's kind of where I'm at, and that's what gets me in some trouble too.
 Yeah, I understand. So anyway, what day in March was it that all of this began to manifest itself over the Phoenix skies, Arizona? Really?
 
 [00:17:55] Frances Emma Barwood:  
-First of all, let me tell you that I did not see it, and I'm so upset with myself because I was in a meeting, but apparently it was it was on March 13th. It was a Thursday, and apparently it was somewhere between 8:30 and 9:30. And I saw it when I got home. I I got home about 20 minutes to 10, and at the 10 o'clock news, they had it on all of the news channels with with the videos.
+First of all, let me tell you that I did not see it, and I'm so upset with myself because I was in a meeting, but apparently it was on March 13th. It was a Thursday, and apparently it was somewhere between 8:30 and 9:30. And I saw it when I got home. I I got home about 20 minutes to 10, and at the 10 o'clock news, they had it on all of the news channels with with the videos.
 
 [00:18:19] Art Bell:  
 With video, right?
@@ -924,11 +924,8 @@ Peter Davenport probably
 [01:06:55] Caller 4 (Kurt):  
 Exactly,
 
-[01:06:56] Art Bell:  
-And
-
 [01:06:56] Caller 4 (Kurt):  
-I did not know that there had been coverage on TV or anything of that sort. And what I actually saw was just a stationary five lights, and they were equal. You know what I'm saying? The equal distance. I mean, they were not moving. They were not like hovering helicopters that might tend to move sideways, up and down, or whatever.
+And I did not know that there had been coverage on TV or anything of that sort. And what I actually saw was just a stationary five lights, and they were equal. You know what I'm saying? The equal distance. I mean, they were not moving. They were not like hovering helicopters that might tend to move sideways, up and down, or whatever.
 
 [01:07:18] Art Bell:  
 Nor were they flares slowly descending.

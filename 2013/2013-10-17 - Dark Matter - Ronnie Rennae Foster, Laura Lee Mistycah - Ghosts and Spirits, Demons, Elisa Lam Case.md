@@ -1250,7 +1250,7 @@ All right, cute.
 Cute sasquatches, cute big sasquatches.
 
 [01:48:48] Ronnie Rennae Foster:  
-So we found a lot of we found a lot of stuff at that lake, and our client that had a cabin there, it was their son who was a crystal child. See, crystals are even different than the indigos. They're born telepathic, while indigos are very very sensitive. The crystals are telepathic and they're magnets for ghosts and other w s weird stuff. So he actually had an alien ghost attached to him, and I called Laura Lee for that.
+So we found a lot of stuff at that lake, and our client that had a cabin there, it was their son who was a crystal child. See, crystals are even different than the indigos. They're born telepathic, while indigos are very very sensitive. The crystals are telepathic and they're magnets for ghosts and other w s weird stuff. So he actually had an alien ghost attached to him, and I called Laura Lee for that.
 
 [01:49:29] Art Bell:  
 Right.

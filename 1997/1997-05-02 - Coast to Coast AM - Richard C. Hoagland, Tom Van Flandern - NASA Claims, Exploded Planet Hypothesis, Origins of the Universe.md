@@ -392,13 +392,13 @@ First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here ag
 Last night it was Don Savage and Ray Villard from NASA. This night it is Dr. Tom Van Flandern, who is an astronomer, PhD from Yale in 1969, and Richard C. Hoagland. Back in a moment. All right, now back to Richard C. Hoagland and Dr. Tom Van Flandern. Doctor, I have a question for you. It comes from, I believe it's Joan. Art, please ask the good doctor if light is redshifted when passing near great masses like galaxies. If this is true, could the tremendous redshifts that have been reported to be at least partly due to the mass redshifting the light light, rather than the speed of the object emitting the light, or the expansion rate of the universe, and if true, would not the Hubble constant be much lower than reported?
 
 [00:39:12] Tom Van Flandern:  
-Okay. Well, it touches on something that I think you asked your guests last night too. That's another area where NASA sort of has started to promote and grant funding for one theory, the Big Bang, the origin of the universe. When in fact there there are about six competing theories that should be on the scientific table for testing. What
+Okay. Well, it touches on something that I think you asked your guests last night too. That's another area where NASA sort of has started to promote and grant funding for one theory, the Big Bang, the origin of the universe. When in fact there are about six competing theories that should be on the scientific table for testing.
 
 [00:39:38] Art Bell:  
-Is your favorite?
+What is your favorite?
 
 [00:39:40] Tom Van Flandern:  
-The the universe, as as as I see it, is the see it, is the one I described in my own book, which is a universe that is infinite and non-expanding. But the reason that has to come from first principles and has to be have to derive it deductively. You can't just guess at these things.
+The universe, as as as I see it, is the see it, is the one I described in my own book, which is a universe that is infinite and non-expanding. But the reason that has to come from first principles and has to be have to derive it deductively. You can't just guess at these things.
 
 [00:40:02] Art Bell:  
 Infinite and non-expanding. In other words, it did not originate with Big Bang, but rather was, as we think of it, always there.
@@ -421,7 +421,7 @@ That's a little bit of a confusion of another effect, which is called gravitatio
 All right,
 
 [00:41:26] Tom Van Flandern:  
-That's that's another explanation of the redshift. The the whole point here is that astronomers all over the place have have devoted have gone over completely to the assumption that the Big Bang is the only viable interpretation. There are several others on the table. There was a table recently published that showed twenty different mechanisms that would redshift light.
+That's that's another explanation of the redshift. The whole point here is that astronomers all over the place have have devoted have gone over completely to the assumption that the Big Bang is the only viable interpretation. There are several others on the table. There was a table recently published that showed twenty different mechanisms that would redshift light.
 
 [00:41:48] Art Bell:  
 All right, I want to go now to something that, again, Tom, you would be the the one I think first answer, and then Richard also. It was probably the thing that generated more anger last night with the appearance of the data than anything else, and that is, at one time, we got data immediately when a probe went somewhere, when the men went to the moon. We got immediate information. Now, and they explained it very carefully last night. Grants and funding are given to scientists, people like yourself, Tom, and they then make a proposal to NASA, also a taxpayer organization, to send a rocket somewhere or probe somewhere or do something. NASA accepts or rejects it. If they accept it, particular science, a period of time, six months or a year, whatever it may be, to have exclusive proprietary possession of the data collected before the American public, who paid for the whole damn thing, gets to ever. You're a guy who would do that kind of thing. Do you defend that policy, or are you offended by it?
@@ -538,7 +538,7 @@ CBC, Chancellor Broadcasting Company. For the strange and unusual, it's Dreamlan
 Art Bell. Or two.
 
 [00:57:31] Tom Van Flandern:  
-I have to say, this is one of the areas where Richard and I have come to different diagnoses. All right. Do science? Compare the opinions of any two scientists, I think they're going to disagree in in several key areas, just because you judge data differently. But to me, the the explanation advanced by NASA for what was going on-the light beneath the firing of thrusters and then the turning of the spacecraft, causing the reversing of direction of particles that either were in the shadow of the vehicle or outside of it-that seemed to account for what I was seeing in those pictures. Not just account for it in some stretched way, but it seemed to be a plausible explanation to me. Well,
+I have to say, this is one of the areas where Richard and I have come to different diagnoses. All right. Do science? Compare the opinions of any two scientists, I think they're going to disagree in several key areas, just because you judge data differently. But to me, the the explanation advanced by NASA for what was going on-the light beneath the firing of thrusters and then the turning of the spacecraft, causing the reversing of direction of particles that either were in the shadow of the vehicle or outside of it-that seemed to account for what I was seeing in those pictures. Not just account for it in some stretched way, but it seemed to be a plausible explanation to me. Well,
 
 [00:58:20] Richard C. Hoagland:  
 I respect Tom's opinion, and I would say in in the defense of the data that he has not had the time to look at the. the second generation video we got out of Houston. We finally got a much better version of that sequence shot from the shuttle in September of 1991. Then has been on television, has been pervaded around the UFO community, has been actually even available on our on our UN tape. And Tom has not seen this much higher quality version, where there is a lot more interesting things going on, as apparent at casual inspection of the version which has been out there. 
@@ -1034,10 +1034,10 @@ Good morning, everybody. Dr. Van Flandern, Tom Van Flandern is my guest, along w
 It is as follows. Your guests are being deceptive. If these clowns, Baxter's words, don't want to mention Comet Halley, I will. In March of 1986, three spacecraft swung by Comet Halley, Vega One, Vega Two, and Giotto or something, G I O T T O must have been Italian. All took many images of Comet Halley's nucleus from both long range and close in. and close in. As a matter of fact, Giotto was able to resolve features on Comet Halley's nucleus down to the 200 meter level, and not one, repeat not one of the many hundreds of images taken both near and far revealed anything other than one solitary nucleus, 16 kilometers by 7.5 kilometers by 8 kilometers. I can understand Richard not wanting to mention this hard data, but your astronomer should be ashamed of himself for withholding this information from your listeners. Don't take my word for it though. In depth articles on Comet Halley flybys can be found in March 1987 issue of Sky and Telescope and the June '87 issue of Astronomy Magazine. Would you have both of these gentlemen comment on this?
 
 [01:34:37] Richard C. Hoagland:  
-Well, first of all, let me say that I appreciate this this faxer. He makes an extremely important point, and it's only because we have so much to cover, and the clock is ticking, and you wanted to cover several different subjects in moderate depth as opposed to great detail. Sure. That Tom and I have not gotten into this, but in fact, this is a pretty astonishingly interesting example of where Van Flandern, in fact, could be right. And I'll let Tom start, and then if there are any things to fill in on, I will add a couple of tidbits. But this is a very interesting case of where the exception may prove the rule. All
+Well, first of all, let me say that I appreciate this this faxer. He makes an extremely important point, and it's only because we have so much to cover, and the clock is ticking, and you wanted to cover several different subjects in moderate depth as opposed to great detail. Sure. That Tom and I have not gotten into this, but in fact, this is a pretty astonishingly interesting example of where Van Flandern, in fact, could be right. And I'll let Tom start, and then if there are any things to fill in on, I will add a couple of tidbits. But this is a very interesting case of where the exception may prove the rule.
 
 [01:35:15] Art Bell:  
-Right, Tom.
+All right, Tom.
 
 [01:35:15] Tom Van Flandern:  
 Okay. Well, the the key point that your listener was making
@@ -1371,7 +1371,7 @@ In the museum field. I taught astronomy. I was a science advisor to the network,
 Sure.
 
 [01:55:38] Richard C. Hoagland:  
-I covered the space program. I was an advisor, you know, to to NASA at Goddard. I did the history of the Orbiting Astronomical Observatory program for them. I have a deep and abiding interest, even a love. I hope I would say, in all things astronomical, which includes where we came from and what we're all doing in this place.
+I covered the space program. I was an advisor, you know, to NASA at Goddard. I did the history of the Orbiting Astronomical Observatory program for them. I have a deep and abiding interest, even a love. I hope I would say, in all things astronomical, which includes where we came from and what we're all doing in this place.
 
 [01:55:57] Art Bell:  
 Okay, but
@@ -1567,7 +1567,7 @@ NASA's Origins Program. Dan Goldin is sitting on every television show and in fr
 Oh, you're exactly right, Richard. And Doctor, hold on, we'll be right back to you. Bottom of the hour once again from the High Desert. I think we now have a reason to have a reasoned, adult scientific debate between the gentlemen you're hearing now and anybody else from NASA about what the priorities ought to be. What do you think, folks? I'm Art Bell. This is CBC.
 
 [02:12:23] Art Bell:  
-Going back now to my guests, gentlemen. I I think that based on what we've just heard, that we have a reasonable opportunity to invite NASA into a debate about both Cydonia, the amount of interest and the the compelling reason to go there and to take photographs, and Europa, and to invite them to debate. Would you be interested in doing that?
+Going back now to my guests, gentlemen. I I think that based on what we've just heard, that we have a reasonable opportunity to invite NASA into a debate about both Cydonia, the amount of interest and the compelling reason to go there and to take photographs, and Europa, and to invite them to debate. Would you be interested in doing that?
 
 [02:13:01] Richard C. Hoagland:  
 Yes, that'd be fine with me. I would. I'd be interested. The problem is you have to pick which part of NASA and what they're responsible for. The only guy who's really responsible for everything is Dan Goldin.
@@ -1881,7 +1881,7 @@ That other point. So tell us what you found out from that other point, Tom. Amer
 No, I was thinking about the well, that that would open a new issue. Just very briefly, that the the face on Mars, the scenario I just painted with it being on the equator, it also points to a possible purpose for building such a face because it would be visible from the parent planet as a as an object on the moon above in the sky. If we had that technology today, we'd probably build something like that on our moon too.
 
 [02:30:44] Art Bell:  
-I asked them last night if we were living on Mars and had an object orbiting Earth, you know, a spacecraft orbiting Earth at the same distance that one orbits Mars, and took photographs of of Giza. Would we be able to resolve sufficiently to understand that they were artificial objects at Giza? And they said no.
+I asked them last night if we were living on Mars and had an object orbiting Earth, you know, a spacecraft orbiting Earth at the same distance that one orbits Mars, and took photographs of Giza. Would we be able to resolve sufficiently to understand that they were artificial objects at Giza? And they said no.
 
 [02:31:11] Tom Van Flandern:  
 Yeah, it would of course depend on the resolution involved. But if you had the the kind of resolution available on the Mars Global Surveyor, the answer is definitely yes, because Mars Global Surveyor at high resolution is able to to it will have two thousand pixels. and that that implies that each pixel will be of the order of of a meter.
