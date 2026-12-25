@@ -2743,7 +2743,7 @@ Okay, so I suppose that you think you put in all this study time and all this, a
 You know how much taxes I
 
 [02:35:04] Caller 33 (Ben):  
-Give? I give thirty two percent of my wages go to taxes. Thirty two percent. I'm a college student. I'm single.
+Give? I give 32% of my wages go to taxes. 32%. I'm a college student. I'm single.
 
 [02:35:09] Caller 32 (Socialist from Kansas City):  
 The United States pays less amount of taxes than any of the industrialized nations in the world.
@@ -2779,7 +2779,7 @@ Is because half their money goes to taxes. Don't you understand that if they hav
 Grocery shop for a family. My tax bill isn't anything compared to what I have to spend on food.
 
 [02:36:51] Caller 33 (Ben):  
-Oh, no kidding. Neither is mine. But if I had thirty-two percent more of my money, if we didn't have any taxes, that's thirty-two percent of my money.
+Oh, no kidding. Neither is mine. But if I had 32% more of my money, if we didn't have any taxes, that's 32% of my money.
 
 [02:36:59] Caller 32 (Socialist from Kansas City):  
 How much that money that that I'm paying out for food is going to the big boys, you know, so they can live on the big house on the hill.

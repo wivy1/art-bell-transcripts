@@ -884,7 +884,7 @@ I see it coming in the next six to twelve months.
 Wow.
 
 [01:34:12] Andrew Gause:  
-On the basis of figure this out, as Ross Perot so adroitly pointed out in the campaign of ninety two, fully eighty percent of our total debt was due and payable within five years.
+On the basis of figure this out, as Ross Perot so adroitly pointed out in the campaign of ninety two, fully 80% of our total debt was due and payable within five years.
 
 [01:34:25] Art Bell:  
 Right.
@@ -1268,7 +1268,7 @@ Like they wouldn't even get up for a hundred dollars.
 Well, they may be laughing, and it may turn out that way, or they may be chasing after us, old folks, and instead of the rocking chair, we'll be seeing how far and fast our feet can take us from a very angry generation ahead.
 
 [02:03:54] Andrew Gause:  
-Good point. What was that president's budget last year showed that that generation would be paying 82 percent of their lifetime earnings in taxes.
+Good point. What was that president's budget last year showed that that generation would be paying 82% of their lifetime earnings in taxes.
 
 [02:04:03] Art Bell:  
 Wow.
@@ -1493,7 +1493,7 @@ No,
 No, no,
 
 [02:16:41] Andrew Gause:  
-Absolutely not. I mean, that's my opinion, Art. I could be wrong, but I just think that municipal bonds will suffer the same. You know, unlike stocks, bonds are all tied together with one rope. And the minute that the treasury bond yield falls, that's it. It's over. All of the other municipal bonds, corporate bonds, everything goes right along with it. Unlike the stock market, where one stock can completely collapse and the others can still continue, if there is any break in the long bond, it will drag municipal bonds, corporate bonds, just all brands of commercial paper right down the tubes with it. So I'm just not a municipal bond fan. I think anyone who buys a municipal bond at this level has to really have their head examined. You know, you're looking at six percent long rates. Thirty year money is six percent. What's inflation? Three or four percent. You know, what's your real gain there? You're almost losing money to inflation. So I would really think carefully before I tied up my money for thirty years at six percent.
+Absolutely not. I mean, that's my opinion, Art. I could be wrong, but I just think that municipal bonds will suffer the same. You know, unlike stocks, bonds are all tied together with one rope. And the minute that the treasury bond yield falls, that's it. It's over. All of the other municipal bonds, corporate bonds, everything goes right along with it. Unlike the stock market, where one stock can completely collapse and the others can still continue, if there is any break in the long bond, it will drag municipal bonds, corporate bonds, just all brands of commercial paper right down the tubes with it. So I'm just not a municipal bond fan. I think anyone who buys a municipal bond at this level has to really have their head examined. You know, you're looking at 6% long rates. Thirty year money is 6%. What's inflation? 3 or 4%. You know, what's your real gain there? You're almost losing money to inflation. So I would really think carefully before I tied up my money for thirty years at 6%.
 
 [02:17:39] Art Bell:  
 Well, let's say you had forty or fifty thousand dollars cash.

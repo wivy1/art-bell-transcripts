@@ -1421,7 +1421,7 @@ Yeah, stars.
 And we now believe that planets are a common rather than uncommon thing. Is that correct?
 
 [01:42:05] Seth Shostak:  
-Yeah, that's right. You know, common, of course, a relative term. But even in the limited searches that have been conducted so far, three percent or so of the stars looked at have planets. So if you say, well, maybe the real number is ten percent or something like that, that's still what is that? That's a thousand billion billion planetary systems in the universe. Wow. Just enough.
+Yeah, that's right. You know, common, of course, a relative term. But even in the limited searches that have been conducted so far, 3% or so of the stars looked at have planets. So if you say, well, maybe the real number is 10% or something like that, that's still what is that? That's a thousand billion billion planetary systems in the universe. Wow. Just enough.
 
 [01:42:29] Art Bell:  
 Yeah. Okay. Very quickly, first time caller line. You're on the air with Seth and Art. Hello.
@@ -1676,7 +1676,7 @@ Well, that last one's probably got me stumped, but I can maybe attack some of th
 Hale-Bopp?
 
 [02:00:11] Seth Shostak:  
-Hale-Bopp. That came from the you know pretty far out. Probably not the Oort cloud, but occasionally things will come from the Oort cloud. Now there's one more point here, and that is, it seems when you look in the historical record here on Earth that just about every thirty million years you get a big extinction of animals on the Earth. You know, sixty-five million years ago the dinos bought it, and seventy-five percent of all the other species did too.
+Hale-Bopp. That came from the you know pretty far out. Probably not the Oort cloud, but occasionally things will come from the Oort cloud. Now there's one more point here, and that is, it seems when you look in the historical record here on Earth that just about every thirty million years you get a big extinction of animals on the Earth. You know, sixty-five million years ago the dinos bought it, and 75% of all the other species did too.
 
 [02:00:33] Art Bell:  
 Right.

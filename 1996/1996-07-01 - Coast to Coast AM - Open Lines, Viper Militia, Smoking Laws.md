@@ -1683,7 +1683,7 @@ That's what I said.
 I would say it's fairly important. Yes. huh. There is apparently some sort of disease. It's a mite. Yeah, mite that is affecting them. huh. But it's mighty worrisome, in my opinion.
 
 [01:56:50] Caller 27:  
-They said they all died. Like ninety percent of them died already.
+They said they all died. Like 90% of them died already.
 
 [01:56:52] Art Bell:  
 That's what I've heard. Yes.

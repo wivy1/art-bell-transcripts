@@ -494,7 +494,7 @@ Yep.
 How? What percentage of the time is the reversal congruent with, in other words, contextually congruent with what is being said forward? What percentage of the time?
 
 [00:37:20] David John Oates:  
-It's at least 70 percent, and in actual fact, higher than that. The 70 to 80 percent. In the cases where it's not congruent, you will normally find that topic being discussed a few minutes later or a few minutes prior. So, if it's not contextual, right of those precise words, it's generally contextual throughout the whole conversation. Although there are occasions where they just come out of left field and totally throw me for a loop. You know, I have no idea what they're talking about. But at least 70 to 80 percent of the time,
+It's at least 70%, and in actual fact, higher than that. The 70 to 80%. In the cases where it's not congruent, you will normally find that topic being discussed a few minutes later or a few minutes prior. So, if it's not contextual, right of those precise words, it's generally contextual throughout the whole conversation. Although there are occasions where they just come out of left field and totally throw me for a loop. You know, I have no idea what they're talking about. But at least 70 to 80 percent of the time,
 
 [00:37:53] Art Bell:  
 All right. So 70 to 80 percent of the time, it is congruent, consistent with what's being said forward.
@@ -1223,7 +1223,7 @@ No, I. But I wasn't going to play it, but several people suggested I should, so 
 I love pain. I inflict pain on my own body, and it motivates me well.
 
 [01:29:23] David John Oates:  
-And reversal built me up. Only speaks for itself. Built me up. Built me up. Built me up. Built me up. Okay, let's just look at two more reversals. Directly connected to the Christian Church, I think. This one is she's talking about the. Oh no, this is actually one another caller who called in. We will. She's talking about the church as an entity. She doesn't agree with the 90 percent of the churches.
+And reversal built me up. Only speaks for itself. Built me up. Built me up. Built me up. Built me up. Okay, let's just look at two more reversals. Directly connected to the Christian Church, I think. This one is she's talking about the. Oh no, this is actually one another caller who called in. We will. She's talking about the church as an entity. She doesn't agree with the 90% of the churches.
 
 [01:29:58] Caller 2 (recording):  
 In an entity, the church as a central location is, how should I say this with tact. I don't agree with 90% of the so-called churches in the world today.

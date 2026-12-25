@@ -916,7 +916,7 @@ I'm gonna go get it.
 Yeah. All right. So, how many? What percentage of people in your business? Since you haven't given your last name, you can surely tell us. In this country, do you think are illegally still venting Freon, CFCs?
 
 [01:31:37] Pat:  
-At least twenty percent.
+At least 20%.
 
 [01:31:40] Art Bell:  
 Oh, great.

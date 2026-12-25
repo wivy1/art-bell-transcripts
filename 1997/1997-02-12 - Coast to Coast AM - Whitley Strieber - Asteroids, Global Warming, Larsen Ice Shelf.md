@@ -664,7 +664,7 @@ Take a trip to Bangkok, for example.
 Mexico City is even closer.
 
 [01:11:21] Art Bell:  
-There's another one. Same thing. In Bangkok, I can tell you because I was there. About forty or fifty percent of the traffic police in Bangkok have terminal lung disease because you can almost cut the air. I mean, you can cut the air, and in most third world countries now, the traffic is unimaginable. You think L.A. is bad?
+There's another one. Same thing. In Bangkok, I can tell you because I was there. About 40 or 50% of the traffic police in Bangkok have terminal lung disease because you can almost cut the air. I mean, you can cut the air, and in most third world countries now, the traffic is unimaginable. You think L.A. is bad?
 
 [01:11:48] Whitley Strieber:  
 Yes.

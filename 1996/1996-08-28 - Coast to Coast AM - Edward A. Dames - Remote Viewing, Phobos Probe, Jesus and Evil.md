@@ -845,7 +845,7 @@ I do not disagree with some of the remote viewing data in the book because I was
 Major, how many of your students, percentage wise, have become rogue students?
 
 [01:17:57] Edward A. Dames:  
-I would say percentage wise about ten percent.
+I would say percentage wise about 10%.
 
 [01:18:02] Art Bell:  
 Ten percent.

@@ -2993,7 +2993,7 @@ Well, I, you know, I believe what she is saying about all of above. I believe in
 Yeah, we're all just a big cosmic soup, isn't it?
 
 [02:37:01] Art Bell:  
-Right. All right. Well, you know, there you go. I would say on balance, Pamela, about like eighty or ninety percent support for you on the phones.
+Right. All right. Well, you know, there you go. I would say on balance, Pamela, about like 80 or 90% support for you on the phones.
 
 [02:37:10] Pamela Stonebrooke:  
 I know. Well, you know, it's amazing. You and I can never have a short conversation, can we?

@@ -292,7 +292,7 @@ Well, there is one one thing to bear in mind.
 Yes.
 
 [00:29:33] Art Bell:  
-You said since the world began, your statement, ninety-nine percent of all species are extinct, right?
+You said since the world began, your statement, 99% of all species are extinct, right?
 
 [00:29:40] Caller 4:  
 Yes. Up until this point.

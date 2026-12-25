@@ -475,7 +475,7 @@ No, raided an apartment building with with with the medical people.
 Yes, and what did they find?
 
 [00:40:00] Caller 8:  
-And they saved the taxpayers one million dollars of the three hundred adults. Two hundred were Cambodians and Hispanics, and they were working and getting welfare. They had illegal documents, and they had open warrants, and well, and generally, and the place was a squalor, so they took twelve of the children away temporarily.
+And they saved the taxpayers $1 million of the three hundred adults. Two hundred were Cambodians and Hispanics, and they were working and getting welfare. They had illegal documents, and they had open warrants, and well, and generally, and the place was a squalor, so they took twelve of the children away temporarily.
 
 [00:40:33] Art Bell:  
 Yeah, look, there's no question about it. California is on the edge of financial disaster. Financial disaster, as a result of the flood of illegal aliens, and it is not confined to California. It's all the border states. It's about what a two thousand mile border. I'm telling you, I. Why is this so hard for people to understand or grasp? If you want to approach the situation, then approach it in the manner that I have been suggesting, and that is secure the border. Which part of that do people not understand? Secure the border. You want to urge your Congressperson or senator to do something. Urge them to do their job. It is a federalized area. The border is a federal area. If you commit a crime in that border area, caught with something, you have committed a federal crime. It has nothing to do with the adjacent states, like of California. That that let me repeat again is a federal area, and we have every right to demand the federal government take action and do its job. And if it did, then police officers in Riverside County, or in El Paso, or anywhere else, wouldn't have to be chasing pickup trucks loaded with illegal aliens willing to do about any damn thing at all to stay in this country. That's the root of the problem, and it's the place where the problem can be cured. And everybody seems to be ignoring that in the rush of the controversy over what happened. West of the Rockies, you're on the air.
@@ -513,7 +513,7 @@ Well, we need certain jobs filled by illegal aliens, and the economy must have i
 In fact, those are a lot of the jobs that Americans will not repeat, will not take,
 
 [00:43:24] Caller 9:  
-Because they pay fifty cents an hour. No, let's arrest these people, put them in jail if they aren't going to pay minimum wage. In fact, we ought to give our people healthcare. Everybody ought to have healthcare if they're willing to work for a living.
+Because they pay 50¢ an hour. No, let's arrest these people, put them in jail if they aren't going to pay minimum wage. In fact, we ought to give our people healthcare. Everybody ought to have healthcare if they're willing to work for a living.
 
 [00:43:37] Art Bell:  
 Well,
@@ -897,7 +897,7 @@ Well, it's a coffee shop that has several computers tied right into the internet
 Wow!
 
 [01:14:40] Caller 13 (Chris):  
-And you know, you can just and they've got Netscape and a web browser, and you boom right up on it, and you pay like four bucks an hour. That's and I sat there for about six hours one day, just reading stuff in your web page alone.
+And you know, you can just and they've got Netscape and a web browser, and you boom right up on it, and you pay like 4 bucks an hour. That's and I sat there for about six hours one day, just reading stuff in your web page alone.
 
 [01:14:54] Art Bell:  
 I know there's a lot in there. It's I think one of the best web pages on the web. Period.
@@ -972,10 +972,10 @@ Yeah, 1200 out of San Antonio, and when they fade out, I couldn't pick you up on
 Oh, that would be right. Yes. Well, we're we're sure glad to have you. How is life in Belize? And other than staying warm, what do you do down there?
 
 [01:18:50] Caller 14 (Bob):  
-Well, I'm snowbirding, and life is nice and slow and relaxed and very peaceful, really. The bad winter up north has also been down here, so the tourist season hasn't been too good down here. But hey, I don't mind it being on a tropical paradise island, paying eight dollars a night rent.
+Well, I'm snowbirding, and life is nice and slow and relaxed and very peaceful, really. The bad winter up north has also been down here, so the tourist season hasn't been too good down here. But hey, I don't mind it being on a tropical paradise island, paying $8 a night rent.
 
 [01:19:15] Art Bell:  
-Eight dollars a night rent. So it is fairly reasonable for an American to live down there.
+$8 a night rent. So it is fairly reasonable for an American to live down there.
 
 [01:19:22] Caller 14 (Bob):  
 Yes, pensioners can survive down here pretty nicely.
@@ -1011,7 +1011,7 @@ I'm just fine. Oh, what happened to you? He dropped off. He was on cellular, and
 How much was he spending a day in Belize?
 
 [01:22:00] Art Bell:  
-He said he was staying there for eight dollars a day.
+He said he was staying there for $8 a day.
 
 [01:22:03] Caller 16:  
 I'm living in Lincoln, Nebraska, for under three.
@@ -1047,7 +1047,7 @@ Oh, you live out on the prairie,
 Like in Nebraska. I see. About as close to prairie you can get.
 
 [01:22:50] Art Bell:  
-But but do you actually live on the prairie, or do you have a little? We're right here. I see. All right. Well, no wonder it's three dollars a day. Then that must just be the little spot of prairie that somebody somebody rents you.
+But but do you actually live on the prairie, or do you have a little? We're right here. I see. All right. Well, no wonder it's $3 a day. Then that must just be the little spot of prairie that somebody somebody rents you.
 
 [01:28:48] Art Bell:  
 And I'll give out the international line one more time here. I told you, WOAI goes screaming south. 1200. I was down Mazatlán. Is about the strongest American signal you could hear. And so Belize, huh? Where the only thing people shoot at is beer cans, and people call talk shows listening to Sony Walkmans laying in a hammock. Hard to take, huh? From Motel Eight, dear Art. Since the Philippines is still controlled by the government, people are still afraid to say anything bad about it. Yeah, I know that it is true, and I probably shouldn't press that man. I'm married to a Filipino, also, but she was born and raised in the Philippines. Had to work hard to pass the citizenship tests. I think all people that graduate from high school and college have to pass the same kind of test in order to get their diploma. Even now that she is a citizen of the U.S. of A., she'll say nothing bad about the Philippine government because of her fear of harm coming to family members still in the Philippines. And that is from Honolulu, Paul in Honolulu. Thank you, Paul. I'm sure that's absolutely true, and I was sort of pushing him a little bit to get an attitude on about the base closures, Aaron. So I'm not surprised that he didn't want to comment. Not surprised at all. At any rate, we do have the international line open, and wherever it is that you are in this wide world, throughout South America, Asia, Europe, whatever, there is a way to reach us now, toll free. It will not cost you anything from your hammock, wherever. You simply get the AT&T USA direct access number for your country or the operator, one of the two, and get the AT&T operator, and have her dial 800-893-0903. That's 800-893-0903. And you know that's worth a little bit of thought. That we contend with so much here, so much violence, so much dissension, and yet you hear from a little country like Belize where the only thing shot is an occasional beer can. Why do you think that would be? Why do you think that Americans and America, civilized, industrial, with technology that, frankly, is ahead of just about all of the rest of the world, and we have so much violence. I'm sure the Unabomber would have something to say about that. West of the Rockies, you're on the air. Hi.
@@ -2120,7 +2120,7 @@ Okay, I've got another thing to say. This is Mark in Honolulu.
 Yes, Mark.
 
 [02:33:55] Caller 27 (Mark):  
-I was thinking about this thing about the border, not the beating. Just you know what you're talking about. Totally agree on putting you know some kind of surveillance and stuff up there. But I've got another idea. Yes. If citizens are really concerned about it, I'm sure there's a way to go through our legal system, or through our system, or through our representatives, to create it so that the Mexican government has to cough up about a million dollars for every illegal alien that gets caught and put back across on their side, so that they start taking a little more activity and keeping these folks where they belong in the proper order, and I'm sure that we'd be able to make it so that these folks on the other side, the government, see the importance of being able to, you know, work a little stronger on keeping their people coming through legally instead of illegally. And the thing that really gets me is we don't have this problem on our northern border.
+I was thinking about this thing about the border, not the beating. Just you know what you're talking about. Totally agree on putting you know some kind of surveillance and stuff up there. But I've got another idea. Yes. If citizens are really concerned about it, I'm sure there's a way to go through our legal system, or through our system, or through our representatives, to create it so that the Mexican government has to cough up about $1 million for every illegal alien that gets caught and put back across on their side, so that they start taking a little more activity and keeping these folks where they belong in the proper order, and I'm sure that we'd be able to make it so that these folks on the other side, the government, see the importance of being able to, you know, work a little stronger on keeping their people coming through legally instead of illegally. And the thing that really gets me is we don't have this problem on our northern border.
 
 [02:34:56] Art Bell:  
 That's because we don't have the kind of economic difference that exists between our southern.
@@ -2228,7 +2228,7 @@ I bought it at a garage sale with a D one hundred and four microphone.
 Now the CB police will get you.
 
 [02:37:25] Caller 28 (Rod):  
-Oh well, I sold it. I I bought it for like forty five bucks. Sold it some guy channel CB channel eleven for he gave me one hundred twenty five bucks for it. It kept the tuner kept. You know what happened to me was between the tuner and the.
+Oh well, I sold it. I I bought it for like 45 bucks. Sold it some guy channel CB channel eleven for he gave me 125 bucks for it. It kept the tuner kept. You know what happened to me was between the tuner and the.
 
 [02:37:40] Art Bell:  
 You had to pay a windfall tax profit on that.

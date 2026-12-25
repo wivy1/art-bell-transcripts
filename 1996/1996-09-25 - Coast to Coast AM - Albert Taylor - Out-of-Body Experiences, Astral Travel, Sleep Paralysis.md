@@ -103,7 +103,7 @@ I think that that is exactly it. And you know, when you talk about night paralys
 Oh, I know.
 
 [00:18:24] Albert Taylor:  
-See, the doctors they may be able to try to explain away why a person is paralyzed in the middle of night, but then as the OBE continues or out of extra out of body experience continues, they can't explain what's going on after that. They can't explain to me why I can I go to places that I've never been physically and identify them and list what's going on there with one hundred percent accuracy.
+See, the doctors they may be able to try to explain away why a person is paralyzed in the middle of night, but then as the OBE continues or out of extra out of body experience continues, they can't explain what's going on after that. They can't explain to me why I can I go to places that I've never been physically and identify them and list what's going on there with 100% accuracy.
 
 [00:18:46] Art Bell:  
 When did this sleep paralysis begin for you?
@@ -310,7 +310,7 @@ Okay, that's a great question that I get all the time, and they break it down to
 Well, I was thinking more like, "Might I die?"
 
 [00:34:00] Albert Taylor:  
-No, no, it has you know, and see, this is what a lot of people don't know is that ninety nine percent of us experience out of body experiences, have out of body experiences every night, but only twenty percent of us remember.
+No, no, it has you know, and see, this is what a lot of people don't know is that 99% of us experience out of body experiences, have out of body experiences every night, but only 20% of us remember.
 
 [00:34:14] Art Bell:  
 Yeah, but Al, a lot of people also die in their sleep.
@@ -871,7 +871,7 @@ Correct, correct. And you're occupying. You're still occupying the same space as
 I was lucky to have interviewed Robert before he died, and we had a long discussion about the different levels, dimensional or different levels of hierarchy. Do you agree with that aspect of his?
 
 [01:19:08] Albert Taylor:  
-One hundred percent.
+100%.
 
 [01:19:09] Art Bell:  
 You do.
@@ -913,7 +913,7 @@ Yes,
 And with regard to OBE, how do you prove it? What's your best evidence for those who are standing back right now and saying, "Oh, come on"?
 
 [01:21:50] Albert Taylor:  
-Well, my best evidence is describing physical places that I have never been physically, and describing them not with just approximate detail or sixty percent detail, but one hundred percent detail, and doing it over and over again. That, to me, no matter what you want to call it, something is occurring.
+Well, my best evidence is describing physical places that I have never been physically, and describing them not with just approximate detail or 60% detail, but 100% detail, and doing it over and over again. That, to me, no matter what you want to call it, something is occurring.
 
 [01:22:12] Art Bell:  
 You make claims that sound like those made by those who claim to be able to do remote viewing. Is there a relationship?
@@ -2095,7 +2095,7 @@ Great.
 Thank you. I have a question. I had an out of body experience about ten years ago, and I did it intentionally after reading Robert Monroe's book. And
 
 [03:20:32] Caller 10 (Don):  
-Well, I tried for about a year to have one, and you fall asleep ninety nine percent of the time.
+Well, I tried for about a year to have one, and you fall asleep 99% of the time.
 
 [03:20:36] Albert Taylor:  
 That's good. You were close.

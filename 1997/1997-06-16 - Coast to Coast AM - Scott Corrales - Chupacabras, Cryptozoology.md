@@ -2406,7 +2406,7 @@ Well, right now.
 Well, right now. Right now. I don't agree with you.
 
 [02:53:55] Art Bell:  
-Oh, fine. That's fine. The president right now said that in the last decade, interracial marriage has increased by 20 percent. Now that's going. Now that is going to have an inevitable result.
+Oh, fine. That's fine. The president right now said that in the last decade, interracial marriage has increased by 20%. Now that's going. Now that is going to have an inevitable result.
 
 [02:54:07] Caller 30:  
 The inevitable result it will pull the whites down because you see, look around you. Everything the ham radio that you love so well, and your computer, and your carpet, and your desk. Those were invented by white people, mainly white men.

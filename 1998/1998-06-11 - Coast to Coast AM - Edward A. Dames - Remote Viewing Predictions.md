@@ -680,7 +680,7 @@ I don't know, Art. If the spray hits Earth, the day side of Earth, if it's x-ray
 How sure are you?
 
 [02:39:42] Edward A. Dames:  
-One hundred percent! This was the thing that caught us by surprise, years ago. We kept seeing this event. You recall, when I first started doing your show, I said there is something out there that I call a discontinuity.
+100%! This was the thing that caught us by surprise, years ago. We kept seeing this event. You recall, when I first started doing your show, I said there is something out there that I call a discontinuity.
 
 [02:40:07] Art Bell:  
 That's right.

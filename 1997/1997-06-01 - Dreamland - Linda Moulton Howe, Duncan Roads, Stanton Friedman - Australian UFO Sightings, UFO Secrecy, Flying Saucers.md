@@ -524,7 +524,7 @@ No, I don't mind it at all. There are worse things I've been called by far, and 
 Yeah, they leave that one out generally.
 
 [01:26:22] Stanton Friedman:  
-Yeah, they do. And I've been on shows where they take polls, television shows and stuff. You know, where you call in a certain number to say yes or no to a question. And you think the government's covering up the facts about flying saucers? Ninety-two percent agreed with that.
+Yeah, they do. And I've been on shows where they take polls, television shows and stuff. You know, where you call in a certain number to say yes or no to a question. And you think the government's covering up the facts about flying saucers? 92% agreed with that.
 
 [01:26:36] Art Bell:  
 Right.

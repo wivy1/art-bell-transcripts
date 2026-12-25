@@ -1244,7 +1244,7 @@ Yeah.
 So I don't think it's a very valid, very viable notion, whichever way you look at it.
 
 [01:30:10] Caller 17:  
-Yeah. Isn't it that the these multinationals are one of the guys in the four trillion dollar debt in the first place?
+Yeah. Isn't it that the these multinationals are one of the guys in the $4 trillion debt in the first place?
 
 [01:30:16] Art Bell:  
 All right. Thank you. Is that true, David? Did the multinationals get us into debt, or did we do it all by ourselves?
@@ -3290,7 +3290,7 @@ Even a parking ticket.
 You said any. You said well, was it a bad crime?
 
 [03:12:31] Art Bell:  
-All right, for the sake of the argument, draw the line. Look, for the sake of the argument, you two, let's look at what the allegations are. There are allegations of shadow employees involving just short of a half million dollars. I mean, if these are proven, these are not exactly, sir, misdemeanors, and yet you're still in favor of a pardon.
+All right, for the sake of the argument, draw the line. Look, for the sake of the argument, you two, let's look at what the allegations are. There are allegations of shadow employees involving just short of $500,000. I mean, if these are proven, these are not exactly, sir, misdemeanors, and yet you're still in favor of a pardon.
 
 [03:12:49] Caller 44:  
 Right.
@@ -3444,7 +3444,7 @@ Hi, Art. I was just wanted to comment about that guy. I was for Rostenkowski.
 Yes.
 
 [03:18:41] Caller 50:  
-I don't see how he could even think that guy should be pardoned after doing half a million dollars in funds like that. That's crazy.
+I don't see how he could even think that guy should be pardoned after doing $500,000 in funds like that. That's crazy.
 
 [03:18:49] Art Bell:  
 Well, and that's not the only allegation. I mean, these are really big, serious allegations. And not only that caller, but Doc as well, thought was trying to make a case that he ought to be pardoned.

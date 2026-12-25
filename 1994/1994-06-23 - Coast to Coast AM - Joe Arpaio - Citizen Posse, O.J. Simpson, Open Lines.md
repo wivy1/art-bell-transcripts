@@ -2859,7 +2859,7 @@ Time magazine, as that woman was pointing out, altering the photo to make it- No
 Well, I think they've tried to prove that there is a disproportionate number of Black people that are in fact executed of those who are given the sentence, you know, and I suppose that may be true.
 
 [02:39:54] Caller 40:  
-I suppose it is, given the fact that Blacks make up what, 11 percent of the American population-
+I suppose it is, given the fact that Blacks make up what, 11% of the American population-
 
 [02:39:59] Art Bell:  
 That's roughly correct, yes.

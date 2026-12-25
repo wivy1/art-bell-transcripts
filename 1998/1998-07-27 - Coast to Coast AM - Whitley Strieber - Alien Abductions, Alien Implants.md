@@ -626,7 +626,7 @@ Well, that's my job.
 I know. I felt that earthquake. It was like so noisy. They say, "Well, you can't hear an earthquake," but this one, I thought someone was running on my rooftop.
 
 [00:32:07] Art Bell:  
-Actually, let me tell you something. Earthquakes right now are down in the last month or so by about sixty percent.
+Actually, let me tell you something. Earthquakes right now are down in the last month or so by about 60%.
 
 [00:32:15] Caller 7 (Sharon):  
 Yeah, but I feel that—I felt that hee—
@@ -1204,7 +1204,7 @@ Because we can find the fossils. The Karoo has been since that age. The Karoo ha
 Which means, though, what for us?
 
 [01:04:49] Whitley Strieber:  
-Well, what befell them, and why there was at the end of the Permian the most intense extinction that has ever been recorded? Some of these creatures survived, but the great majority of living things in the sea and on land died. 99.9 percent of all creatures living on the earth at that time died.
+Well, what befell them, and why there was at the end of the Permian the most intense extinction that has ever been recorded? Some of these creatures survived, but the great majority of living things in the sea and on land died. 99.9% of all creatures living on the earth at that time died.
 
 [01:05:17] Art Bell:  
 So then, do you theorize we have been through many extinction cycles?

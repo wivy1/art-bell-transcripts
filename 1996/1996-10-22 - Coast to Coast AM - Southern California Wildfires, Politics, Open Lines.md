@@ -846,7 +846,7 @@ Oh yeah yeah.
 All right. Thank you very much for the call. We're going to break here at the top of the hour, and we'll be right back with more. The
 
 [00:40:21] Art Bell:  
-Good morning, everybody. Good to be here. I'm Art Bell, and it's open lines tonight. Still monitoring the fire situation in Southern California, so we're not going to endeavor to have a guest this evening, just in case. And we'll sort of just let it drift and go where you want it to go. one absolutely fascinating poll taken after the first debate is as follows: Who do you consider to be more honest, Dole or Clinton? Answer: Dole, fifty percent, over fifty percent actually. Clinton, around thirty percent, or a third. Immediately following that, the second question: Who would you vote for? Answer: Dole, twenty-eight percent, less than a third. Clinton, fifty-eight percent, just about two-thirds. So in other words, he's not honest, but we're going to vote for him. Now I want you to think about that a little bit, not as it relates to the two men, as it relates to those who answered the survey. Are you still drinking tap water? Well, you deserve better. I had somebody call last hour and say something about seeing a story. I think it was in Indiana about flammable tap water. Have any of you tried put match to your water? Yikes! The following is from Pete and Kathy. This is cute. There were once two weevils. One went to the big city and became a lawyer. The other stayed home and thus became the lesser of two weevils. West Rockies, you're on the air. Hello.
+Good morning, everybody. Good to be here. I'm Art Bell, and it's open lines tonight. Still monitoring the fire situation in Southern California, so we're not going to endeavor to have a guest this evening, just in case. And we'll sort of just let it drift and go where you want it to go. one absolutely fascinating poll taken after the first debate is as follows: Who do you consider to be more honest, Dole or Clinton? Answer: Dole, 50%, over 50% actually. Clinton, around 30%, or a third. Immediately following that, the second question: Who would you vote for? Answer: Dole, 28%, less than a third. Clinton, 58%, just about two-thirds. So in other words, he's not honest, but we're going to vote for him. Now I want you to think about that a little bit, not as it relates to the two men, as it relates to those who answered the survey. Are you still drinking tap water? Well, you deserve better. I had somebody call last hour and say something about seeing a story. I think it was in Indiana about flammable tap water. Have any of you tried put match to your water? Yikes! The following is from Pete and Kathy. This is cute. There were once two weevils. One went to the big city and became a lawyer. The other stayed home and thus became the lesser of two weevils. West Rockies, you're on the air. Hello.
 
 [00:42:17] Caller 12:  
 Hello, Art Bell.
@@ -927,7 +927,7 @@ Okay. Well, it just seemed unfair to me. that they would do it to the young folk
 Well, all right. Let me try this out on you. If they were to test everybody, everybody who went to get a driver's license, how many drivers, percentage-wise, do you think would immediately be off the road?
 
 [00:44:44] Caller 12:  
-Fifty percent.
+50%.
 
 [00:44:45] Art Bell:  
 Okay, that'd lighten up some of the traffic jams, wouldn't it?
@@ -1230,7 +1230,7 @@ Is that where you are now?
 No, I'm out here in Oklahoma. Oh, Sean, they'll know who know who I am. I'll just want to say that and have him call in.
 
 [00:57:13] Art Bell:  
-Okay, Sean. Thank you. San Marcos is in pretty rough shape, actually, and the fires continue. Last I've heard, about ten percent containment. It's all going to depend on the wind, and thankfully, it has let up some. West of the Rockies, you're on the air.
+Okay, Sean. Thank you. San Marcos is in pretty rough shape, actually, and the fires continue. Last I've heard, about 10% containment. It's all going to depend on the wind, and thankfully, it has let up some. West of the Rockies, you're on the air.
 
 [00:57:31] Caller 18:  
 Hi. Hi.
@@ -2169,13 +2169,13 @@ No.
 No.
 
 [01:34:15] Art Bell:  
-One percent. Two percent.
+1%. 2%.
 
 [01:34:17] Caller 32 (Jim):  
-Maybe. Maybe probably about five percent.
+Maybe. Maybe probably about 5%.
 
 [01:34:21] Art Bell:  
-Five percent.
+5%.
 
 [01:34:21] Caller 32 (Jim):  
 That are actual. That would actually stay off the road. The rest would just drive anyways.
@@ -2337,7 +2337,7 @@ And in a truck. Anyhow, I think they should test the welfare recipients before t
 Has absolutely no bearing on my vote. I
 
 [01:45:43] Caller 35:  
-realize now that, and on on people that pay attention, but the people that just vote, you know, they say, " Well, I don't want to vote for a loser." You know, I think there's a high percentage of that, or higher, not not high over fifty percent or something like that, but you know, thirty or forty percent, which throw the election.
+realize now that, and on on people that pay attention, but the people that just vote, you know, they say, " Well, I don't want to vote for a loser." You know, I think there's a high percentage of that, or higher, not not high over 50% or something like that, but you know, 30 or 40%, which throw the election.
 
 [01:46:01] Art Bell:  
 Well, it seems to me the people know what they're voting for. You heard that survey I read a little bit earlier. Yeah,

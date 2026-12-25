@@ -1321,7 +1321,7 @@ I see.
 And he says that there, hiding in there someplace, is a great foggy mass-covered, debris-covered bolide of considerable size.
 
 [01:23:49] Art Bell:  
-Well, I do know that astronomers have categorized. I believe they claim 10 to 15 percent of what they call the Earth-crossers. They only know about 10 to 15 percent-and I also know that in the past, many, many times, the Associated Press, the main wire services, have run stories that go about like this: The Associated Press learned today that Earth had a very close call two days ago-
+Well, I do know that astronomers have categorized. I believe they claim 10 to 15% of what they call the Earth-crossers. They only know about 10 to 15%-and I also know that in the past, many, many times, the Associated Press, the main wire services, have run stories that go about like this: The Associated Press learned today that Earth had a very close call two days ago-
 
 [01:24:21] Charles L. Moore:  
 Right.

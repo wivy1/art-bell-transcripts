@@ -446,7 +446,7 @@ Well, he could have been.
 I don't know. So the military is involved, obviously.
 
 [00:43:56] Whitley Strieber:  
-Yeah, but there's a lot of private money involved there too. It's not just the military. Like for example, recently the National Reconnaissance Office was caught by Congress with a with a one billion dollar slush fund hidden.
+Yeah, but there's a lot of private money involved there too. It's not just the military. Like for example, recently the National Reconnaissance Office was caught by Congress with a with a $1 billion slush fund hidden.
 
 [00:44:09] Art Bell:  
 That's right.
@@ -731,7 +731,7 @@ Suggests that there can be warping of space time connected with that. However, w
 Yeah, who knows? That's right. I feel the same way. Yeah, who knows? And so you you think they may be tampering with forces that they have no moral, ethical right to be tampering with without our permission.
 
 [01:07:22] Whitley Strieber:  
-Without our permission, spending our money on this without this whole secret, this whole black budget, the whole thing, which is a it's a cancer that's grown up on the body of the of this American Republic, and it should be exorcised. We should we should have only a line item budget. Things that some of it can be classified, but it should be line item by line item. No more great big black hole to drop fifty billion dollars a year into.
+Without our permission, spending our money on this without this whole secret, this whole black budget, the whole thing, which is a it's a cancer that's grown up on the body of the of this American Republic, and it should be exorcised. We should we should have only a line item budget. Things that some of it can be classified, but it should be line item by line item. No more great big black hole to drop $50 billion a year into.
 
 [01:07:45] Art Bell:  
 Well, that sounds good, but it's not going to happen.
@@ -849,7 +849,7 @@ Yeah, absolutely. I think it happens all the time.
 Wow.
 
 [01:15:39] Whitley Strieber:  
-I think that it's that it that that gradually. Right now, we probably live about ninety-five percent, ninety percent on this level. But at some time in the future, we'll be living on this level, like five percent and ninety percent in other levels. There's also another interesting thing about this I referred to earlier in the interview: the the relationship between this and the near-death experience.
+I think that it's that it that that gradually. Right now, we probably live about 95%, 90% on this level. But at some time in the future, we'll be living on this level, like 5% and 90% in other levels. There's also another interesting thing about this I referred to earlier in the interview: the the relationship between this and the near-death experience.
 
 [01:16:04] Art Bell:  
 Yes.

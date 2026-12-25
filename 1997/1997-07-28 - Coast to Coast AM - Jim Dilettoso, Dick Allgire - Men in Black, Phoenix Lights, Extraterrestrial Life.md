@@ -632,7 +632,7 @@ Okay. Last Thursday night, I had a chance to see Captain Joyce Riley at one of t
 Oh yes.
 
 [00:52:23] Caller 11 (Kenneth):  
-And Joyce asked how many of 200 people. The place was packed of about 200 people. How many people listen to Art Bell? Eighty percent. How many people listen to Lou Epton and Chuck Harder? About eighty to ninety percent. So all three of you were definitely listen to. Yeah, you're definitely running head to head. You're doing a great job. I have a question. I had a chance to talk to David John Oates tonight.
+And Joyce asked how many of 200 people. The place was packed of about 200 people. How many people listen to Art Bell? 80%. How many people listen to Lou Epton and Chuck Harder? About 80 to 90%. So all three of you were definitely listen to. Yeah, you're definitely running head to head. You're doing a great job. I have a question. I had a chance to talk to David John Oates tonight.
 
 [00:52:52] Art Bell:  
 He'll be on later this week. I'm sure he told you.

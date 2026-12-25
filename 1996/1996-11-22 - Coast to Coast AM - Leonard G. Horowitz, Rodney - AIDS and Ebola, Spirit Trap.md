@@ -245,7 +245,7 @@ I agree with that. Well, actually, I agree that HIV is a co-factor. I'm less str
 Well, let me tell you what-that's what he said about AZT, that it's killing people. And he said, "Look, the immune system does, when you take AZT, show a brief spike. It shows a spike, and and you get a better count for a little while, but then it quickly goes downhill from there." And he claims that AZT is actually what's killing the people.
 
 [00:22:02] Leonard G. Horowitz:  
-I agree with that. See, but what he's not telling you, and it's just the typical government disinformation program, goes like this: you may be aware of it. Eighty percent is peppered, eighty percent truth peppered with about twenty percent lies. See, it was British poet Tennyson that said, "Lies peppered with half truths are the hardest matters to fight." And indeed, what Doctor Duesberg is saying is is eighty percent correct, not and then the other twenty percent is what he's not telling you is that he was intimately involved in the development of these types of viruses under the highly funded, largely secret Special Virus Cancer Program, which ran between 1962 and 1976.
+I agree with that. See, but what he's not telling you, and it's just the typical government disinformation program, goes like this: you may be aware of it. 80% is peppered, 80% truth peppered with about 20% lies. See, it was British poet Tennyson that said, "Lies peppered with half truths are the hardest matters to fight." And indeed, what Doctor Duesberg is saying is is 80% correct, not and then the other 20% is what he's not telling you is that he was intimately involved in the development of these types of viruses under the highly funded, largely secret Special Virus Cancer Program, which ran between 1962 and 1976.
 
 [00:22:49] Art Bell:  
 All right, AIDS is particularly devastating in Central Africa, of course.
@@ -461,7 +461,7 @@ Because based on the evidence that I write about this in Emerging Viruses, AIDS,
 You're saying that this was done in order to get funding.
 
 [00:34:34] Leonard G. Horowitz:  
-Great publicity, great publicity, and that's what you you read the media. See, as a as a media expert, behavioral science expert, you can always look for the motive in the press releases. You know that ninety five percent of the of the news that you read is based on a press release.
+Great publicity, great publicity, and that's what you you read the media. See, as a as a media expert, behavioral science expert, you can always look for the motive in the press releases. You know that 95% of the of the news that you read is based on a press release.
 
 [00:34:51] Art Bell:  
 That's a terribly serious allegation.
@@ -539,7 +539,7 @@ Thank you, appreciate it, Art.
 You bet. Now, I asked you what would happen if Ebola became airborne and got loose in a city, and you told me. Is I guess AIDS is a, it's constantly changing, on its own, isn't it?
 
 [00:39:23] Leonard G. Horowitz:  
-That's correct. It mutates about five percent, a little bit more than five percent, when it jumps from one person to another.
+That's correct. It mutates about 5%, a little bit more than 5%, when it jumps from one person to another.
 
 [00:39:30] Art Bell:  
 Every time it jumps.

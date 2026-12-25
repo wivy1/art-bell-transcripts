@@ -1109,7 +1109,7 @@ Well, I'm on a less liberal note. On a more something, maybe I can be a little c
 Oh, it's a cool idea. So, in other words, if I need some money, I could create the Bank of Art Bell and then write write checks.
 
 [01:31:20] Caller 16 (Anson):  
-Because they don't understand why, like their their farms will start to go down, the prices you know go up, whatever. They can't make enough money on their ranches, and then so they go in to get loans, and they get their loans. They default, and the government ends up taking away part of the ranches and things. And it kind of confuses them. They start to get, you know, pretty upset about this. And they, so they just, I think they get in their minds that if anybody can just make up a bank, you know, if the banks can just do this to them, then they don't have to go through those banks. They'll make up their own bank. So they decide, well, I have a bank, you know, and it's based on my potato crop this year, and this potato crop's worth about, you know, three hundred dollars. So that's how much I have in my bank, and and I can write a check out on that.
+Because they don't understand why, like their their farms will start to go down, the prices you know go up, whatever. They can't make enough money on their ranches, and then so they go in to get loans, and they get their loans. They default, and the government ends up taking away part of the ranches and things. And it kind of confuses them. They start to get, you know, pretty upset about this. And they, so they just, I think they get in their minds that if anybody can just make up a bank, you know, if the banks can just do this to them, then they don't have to go through those banks. They'll make up their own bank. So they decide, well, I have a bank, you know, and it's based on my potato crop this year, and this potato crop's worth about, you know, $300. So that's how much I have in my bank, and and I can write a check out on that.
 
 [01:31:57] Art Bell:  
 Interesting.
@@ -1550,7 +1550,7 @@ Yeah, exactly. No, and never, never, ever dreaming that this thing would get thi
 Why do you think it has?
 
 [01:53:33] Caller 20 (Murph):  
-Just like anything, how does anything get out of control? One thing leads to another. Yep. it's but but at this point, it has grown into, I believe, a volatile situation. There was a piece in a paper the other day. they had someone in Indiana, in the Midwest, somewhere, who was a licensed arms dealer, had received an order from these gentlemen For the list was was unbelievable. Hundreds and hundreds of thousands. Well, it was it was one point four million dollars worth of arms and armament. And of course, the guy did not fill the order because the money was no good. But he did report it. He was he was an honest arms dealer, and didn't want to lose his license or anything. So he first thing he did was report it. But the list was was incredible. They had it in the paper, and I wish I had it in front of me because it it had you know tens of thousands of rounds of ammunition and anti.
+Just like anything, how does anything get out of control? One thing leads to another. Yep. it's but but at this point, it has grown into, I believe, a volatile situation. There was a piece in a paper the other day. they had someone in Indiana, in the Midwest, somewhere, who was a licensed arms dealer, had received an order from these gentlemen For the list was was unbelievable. Hundreds and hundreds of thousands. Well, it was it was $1.4 million worth of arms and armament. And of course, the guy did not fill the order because the money was no good. But he did report it. He was he was an honest arms dealer, and didn't want to lose his license or anything. So he first thing he did was report it. But the list was was incredible. They had it in the paper, and I wish I had it in front of me because it it had you know tens of thousands of rounds of ammunition and anti.
 
 [01:54:33] Art Bell:  
 Okay, well the word is out they are very heavily armed.
@@ -2546,7 +2546,7 @@ All right. I'll take one right now. Okay.
 No, don't take anything. Just tell me what you're talking about. Who's trying to steal your car?
 
 [02:34:53] Caller 26:  
-They're trying to take four hundred dollars from me right now
+They're trying to take $400 from me right now
 
 [02:34:55] Art Bell:  
 From

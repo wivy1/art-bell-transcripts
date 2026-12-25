@@ -1248,7 +1248,7 @@ And he said that you would use a picture, and you would put it in between the tw
 This sounds like a radionics device.
 
 [01:01:28] Caller 6:  
-Maybe like I said, the name of the book is " Mind Machines You Can Build." Right. But with this device, they said at long distances they could, like like a you know, twenty-acre cornfield that was infested with bugs or whatever, that they would have a ninety percent kill rate just by consciously focusing on the picture.
+Maybe like I said, the name of the book is " Mind Machines You Can Build." Right. But with this device, they said at long distances they could, like like a you know, twenty-acre cornfield that was infested with bugs or whatever, that they would have a 90% kill rate just by consciously focusing on the picture.
 
 [01:01:47] Preston Nichols:  
 Yeah, this is typical radionics. Yeah.
@@ -1892,7 +1892,7 @@ All right, all right. Hold on a second. That's a good question. All I can tell y
 Well, we had an interest from the office of Senator Barry Goldwater, quite a few in the middle 80s, and I was told that they could not trace any congressional appropriations for the Montauk project. Now, I was handed a list of companies here on Long Island that all either reorganized or out of business today.
 
 [01:21:36] Preston Nichols:  
-The interesting thing to note is right after this happened, about six months to a year later, they started what they call core audits. They said they were looking for the two hundred and fifty dollar toilet seat. Why would they go ask the worker on the floor what are you working on? The only reason they ask the worker on the floor what are you working on is they're looking for hidden projects. Montauk was a hidden project.
+The interesting thing to note is right after this happened, about six months to a year later, they started what they call core audits. They said they were looking for the $250 toilet seat. Why would they go ask the worker on the floor what are you working on? The only reason they ask the worker on the floor what are you working on is they're looking for hidden projects. Montauk was a hidden project.
 
 There's rumors that the Montauk project was financed by gold smuggled from the Nazis. We really don't know. This is something that Al Bielek has suggested.
 
@@ -1952,7 +1952,7 @@ Right. You got to think of all this stuff that they're sending out into the ethe
 Well, it's true. It is true. It does.
 
 [01:25:08] Preston Nichols:  
-Yeah. That's how they get ninety-eight percent efficiencies.
+Yeah. That's how they get 98% efficiencies.
 
 [01:25:13] Art Bell:  
 Ah, you're absolutely right about that. you're absolutely right about that.
@@ -2289,7 +2289,7 @@ Well, sir, at best, it is a dispute about a rather small or significant technica
 Okay, well, I just wanted to say that. But about gun control, do they have gun control in Vancouver, Washington? And the rate of violence does not decrease with the disappearance of guns. People just turn to other forms of violence, other weapons.
 
 [01:54:23] Art Bell:  
-Well, I don't know. Is it worth pointing out? Is it really worth you know, ad nauseam? I have to point this out. But for example, look at Africa right now. There have been so far a half million people killed, and 90 percent of them have died of what?
+Well, I don't know. Is it worth pointing out? Is it really worth you know, ad nauseam? I have to point this out. But for example, look at Africa right now. There have been so far a half million people killed, and 90% of them have died of what?
 
 [01:54:43] Caller 22 (Gary):  
 Probably machetes.

@@ -3791,7 +3791,7 @@ Sure.
 Well, he he predicted that the world's going to end, starting with a plague of pathogens from Hale-Bopp in Africa.
 
 [02:43:19] Art Bell:  
-Well, that's that's not quite fair. he did not predict the world to end. He said about eighty percent of the population would be killed.
+Well, that's that's not quite fair. he did not predict the world to end. He said about 80% of the population would be killed.
 
 [02:43:26] Caller 57:  
 Well, okay.
@@ -4139,7 +4139,7 @@ Well, then why don't they put a better quality enticement together? Do you agree
 Well, it's more for the type of people that you know, basically like chicks, you know, babe, rock and roll, that kind of crap.
 
 [02:54:45] Art Bell:  
-Yeah. So, in a lot of ways, I am. I mean, Howard's very funny. I, I've always maintained that if he would just cut out about like one or two percent of the very worst stuff he does, he'd be on a lot more stations.
+Yeah. So, in a lot of ways, I am. I mean, Howard's very funny. I, I've always maintained that if he would just cut out about like 1 or 2% of the very worst stuff he does, he'd be on a lot more stations.
 
 [02:54:58] Caller 61:  
 Well, I mean, I.
@@ -4889,7 +4889,7 @@ I have two really great things to tell you about. And first, I want to tell your
 I know. People can't help it though. It's a, it's a reaction kind of thing.
 
 [03:13:14] Caller 69 (Pat):  
-I know. Maybe we can try and retrain a little bit. First thing I got for you, I sent you a fax about a scientist that had a lab technician make a mistake and misinterpreted a B, letter B, for the letter D, and put a an element in a in a particular concoction they were making, and by accident they come up with a compound that has magnetism about 125 percent more than what we've ever been able to make.
+I know. Maybe we can try and retrain a little bit. First thing I got for you, I sent you a fax about a scientist that had a lab technician make a mistake and misinterpreted a B, letter B, for the letter D, and put a an element in a in a particular concoction they were making, and by accident they come up with a compound that has magnetism about 125% more than what we've ever been able to make.
 
 [03:13:47] Art Bell:  
 Wow!

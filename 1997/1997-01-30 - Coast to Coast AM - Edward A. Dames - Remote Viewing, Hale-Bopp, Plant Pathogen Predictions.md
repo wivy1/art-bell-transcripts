@@ -790,10 +790,10 @@ No, that's not it. It's something. This pathogen appears to run its course in ab
 Do you know offhand how many of us get plowed under?
 
 [01:17:28] Ed Dames:  
-Looks like around eighty percent, possibly eighty five nominally.
+Looks like around 80%, possibly 85 nominally.
 
 [01:17:32] Art Bell:  
-Eighty to eighty five percent of the world's population.
+80 to 85% of the world's population.
 
 [01:17:35] Ed Dames:  
 That's what it's looking at.
@@ -1048,7 +1048,7 @@ All right. With regard to what's going to occur first in Africa and then worldwi
 The bottom line here, the proverbial bottom line, as far as we're concerned, is we must corporately, as as as a nation, or if we can't do that, as as small groups of people protect our food crops from the ravages of weather and disease, that's what it boils down to. And we're going to have to start thinking about the technologies, and they're not complex, but they still have to be started now to do that. Aquaculture, those kinds of things.
 
 [01:46:47] Art Bell:  
-These are steps that are going to be taken, though, to keep 15 percent of the world's population alive.
+These are steps that are going to be taken, though, to keep 15% of the world's population alive.
 
 [01:46:54] Ed Dames:  
 That's correct.
@@ -1882,7 +1882,7 @@ I don't know what those are. We have to explore those as topics. All that we kno
 Ed, with this, these videotapes, and you're just going to give it all away? Well, I guess you're not giving it away; you're selling it. But I mean, at a ridiculously low price compared to what the courses cost. To do it at home, become your own remote viewer. People will look out at this disaster. What percentage of them simply will not be able to handle it and will go over the edge?
 
 [02:31:46] Ed Dames:  
-I don't know, Art. Based upon my experience, possibly a ballpark five percent.
+I don't know, Art. Based upon my experience, possibly a ballpark 5%.
 
 [02:31:56] Art Bell:  
 That could be a lot of people.
@@ -1894,7 +1894,7 @@ Might be.
 The the efficacy of that, then? I mean, you must have considered it.
 
 [02:32:06] Ed Dames:  
-Yes, I have. But why should that five percent stop the ninety-five percent from having survival information for themselves and their family.
+Yes, I have. But why should that 5% stop the 95% from having survival information for themselves and their family.
 
 [02:32:20] Art Bell:  
 That's a good answer. Wildcard line, you're on the air with Major Ed Dames. Good evening, morning, actually. Hello.
@@ -1921,7 +1921,7 @@ To ask, Mr. Sergeant Ed.
 No, not Sergeant. That's a big demotion. He's Major Ed Dames.
 
 [02:32:40] Caller 13:  
-Major Ed Dames. When 80 percent of the population dies, now would... You guys were talking about these nuclear plants and stuff. Who would keep those up in order for the rest of the population?
+Major Ed Dames. When 80% of the population dies, now would... You guys were talking about these nuclear plants and stuff. Who would keep those up in order for the rest of the population?
 
 [02:32:54] Ed Dames:  
 Nobody. And in fact, in Bulgaria right now, they're breaking. Cooling rods are breaking. So if you can expect some mini Chernobyls any day, the the old reactors in Bulgaria and and places around
@@ -2476,7 +2476,7 @@ All right, thank you.
 And there's a lot of there are a lot of robotic or android types out there too. There's technologies, as you might guess, that are not human, but they they look human. But when you remote view them, you you perceive immediately that you're not dealing with you're dealing with a sentient machine that does not have a soul.
 
 [03:09:49] Art Bell:  
-All right, Ed. With respect to what you said earlier about the plant pathogen, ah, gosh, particularly with this late news. If all of this would come to pass, Ed, eighty-five percent to pass on, fifteen percent to linger
+All right, Ed. With respect to what you said earlier about the plant pathogen, ah, gosh, particularly with this late news. If all of this would come to pass, Ed, 85% to pass on, 15% to linger
 
 [03:10:06] Ed Dames:  
 Within about a ten-year period.

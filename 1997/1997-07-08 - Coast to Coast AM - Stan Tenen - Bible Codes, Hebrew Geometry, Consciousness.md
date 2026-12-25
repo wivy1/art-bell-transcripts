@@ -1778,7 +1778,7 @@ Hello, Art. This is Marcos, your pistol-packin’ pagan in Portland.
 Yes, sir.
 
 [03:09:05] Caller 15 (Marcos):  
-Two things. First of all, bear in mind that Mars has, I believe, only about thirty-six percent of the surface gravity of the Earth, which means that over a period of billions of years, it is entirely possible for atmospheric content contained hydrogen or any other atmospheric gas, as well as water, to boil off into space effectively. So even if you had an oceanic-sized mass of water at one point over the course of a billion, two billion years, it could very well be reduced to desert. I think simply because of the lack of gravity.
+Two things. First of all, bear in mind that Mars has, I believe, only about 36% of the surface gravity of the Earth, which means that over a period of billions of years, it is entirely possible for atmospheric content contained hydrogen or any other atmospheric gas, as well as water, to boil off into space effectively. So even if you had an oceanic-sized mass of water at one point over the course of a billion, two billion years, it could very well be reduced to desert. I think simply because of the lack of gravity.
 
 [03:09:39] Art Bell:  
 Maybe.

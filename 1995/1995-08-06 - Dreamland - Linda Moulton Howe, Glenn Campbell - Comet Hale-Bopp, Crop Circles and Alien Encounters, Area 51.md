@@ -672,13 +672,13 @@ But there is a great spectrum. There are very reliable people who I can tell aft
 Well, that was very diplomatic. Would you say fifty-fifty or
 
 [01:00:22] Glenn Campbell:  
-As I say, well, let's say there's there's two percent who are real loons,
+As I say, well, let's say there's there's 2% who are real loons,
 
 [01:00:27] Art Bell:  
 Oh, okay.
 
 [01:00:28] Glenn Campbell:  
-And 2 percent who are extremely reliable who talk with extreme precision, and everyone else fits into sort of a gray area. Good information can come from anywhere in the spectrum. You just have to be willing to filter out whatever noise that that this person is producing internally.
+And 2% who are extremely reliable who talk with extreme precision, and everyone else fits into sort of a gray area. Good information can come from anywhere in the spectrum. You just have to be willing to filter out whatever noise that that this person is producing internally.
 
 [01:00:45] Art Bell:  
 All right, now Jared, whoever Jared is. Okay,
@@ -725,10 +725,10 @@ Well, okay. Now comes the assessment of Jarod. Is it? You you learn. You talk to
 He strikes me as any old as any engineer in his seventies, who certainly has the technical ability. Like Lazar, I cannot. I have not necessarily tried to verify his educational background.
 
 [01:02:48] Art Bell:  
-Okay, but not necessarily the in the two percent of loonies. Certainly,
+Okay, but not necessarily the in the 2% of loonies. Certainly,
 
 [01:02:51] Glenn Campbell:  
-No. I would regard him as the two percent of people who are reliable.
+No. I would regard him as the 2% of people who are reliable.
 
 [01:02:55] Art Bell:  
 Well, that's that's pretty strong.

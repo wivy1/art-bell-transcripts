@@ -578,7 +578,7 @@ No,
 It is theoretical.
 
 [01:15:34] Fred Alan Wolf:  
-Well, it's theoretical, except we have this real problem with the universe right now. It's not behaving itself very well. No, it seems to be. It's gone fishing. It's gone missing. I'm like 90 percent of all the mass seems to be not there. Where the hell is it all gone?
+Well, it's theoretical, except we have this real problem with the universe right now. It's not behaving itself very well. No, it seems to be. It's gone fishing. It's gone missing. I'm like 90% of all the mass seems to be not there. Where the hell is it all gone?
 
 [01:15:50] Art Bell:  
 Yes, I've been hearing about that.

@@ -701,7 +701,7 @@ Well, they are in fact used up by the developed one third of the world.
 That's correct.
 
 [01:06:06] Benjamin Creme:  
-The third of the world of which we are a part uses up and wastes three quarters of the world's food and 83 percent of all other resources.
+The third of the world of which we are a part uses up and wastes three quarters of the world's food and 83% of all other resources.
 
 [01:06:15] Art Bell:  
 Oh well,

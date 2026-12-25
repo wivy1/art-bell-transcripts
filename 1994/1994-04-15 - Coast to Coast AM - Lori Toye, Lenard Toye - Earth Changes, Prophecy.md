@@ -1646,7 +1646,7 @@ No.
 Because what you're saying is, what you're getting, what you're getting. Aren't you afraid that you may not be getting the right answer?
 
 [01:41:50] Caller 17 (Dino):  
-I think that's a legitimate question. I mean, if if someone sends me a letter in the mail telling me that I can make a million dollars in a month, and I wish it to be good doesn't necessarily make that so. I'm going to be very skeptical about it. Yeah.
+I think that's a legitimate question. I mean, if if someone sends me a letter in the mail telling me that I can make $1 million in a month, and I wish it to be good doesn't necessarily make that so. I'm going to be very skeptical about it. Yeah.
 
 I think when you're talking about the stakes that are as high as what you're talking about, I think it's very very important that you please consider the source and question it.
 

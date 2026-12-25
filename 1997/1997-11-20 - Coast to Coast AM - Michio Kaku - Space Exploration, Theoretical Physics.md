@@ -854,7 +854,7 @@ Well, in my book, Visions, I say very bluntly that the transition from Type zero
 Short of a war that would threaten the existence of America, we're not going to bite any bullets.
 
 [01:36:55] Michio Kaku:  
-That's why I say that maybe we have a 10 percent chance of negotiating the barrier between Type Zero and Type One. Maybe a 10 percent chance, because humanity, as you pointed out, is very short-sighted, and the oil companies are very powerful. They control a lot of the media in this country.
+That's why I say that maybe we have a 10% chance of negotiating the barrier between Type Zero and Type One. Maybe a 10% chance, because humanity, as you pointed out, is very short-sighted, and the oil companies are very powerful. They control a lot of the media in this country.
 
 [01:37:11] Art Bell:  
 Now, if we are going to

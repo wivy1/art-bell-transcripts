@@ -359,7 +359,7 @@ Right, but give me a kind of a mental picture, if you would. If they had receive
 Oh, I think they would have simply said it has to be a hoax. In other words, it has to have been faked by mistakes by the radiologist. I mean, I can't think of any, there's no other way we could have said it. There's not a mistake. I mean, this is clearly a metallic object, a very precise structure. That's in one case. In the case of a child in Europe, it looks rather different. It's located in the brain. I have three different x-rays at different points of view. I deliberately did not want them to have the x-ray material because I'm reserving that for my book. I mean, I do have some rights to my own material here, to make it seem that I wasn't forthcoming with it. Well, wasn't to not forth.
 
 [00:55:27] Budd Hopkins:  
-It's a simple idea of hiring, and NOVA spent, an estimate that I've heard is that NOVA spent something between one and two million dollars to make this program. They could have afforded to hire a surgeon to examine the wounds on people's, or the plastic surgeons, or whatever, on people's bodies and correlate what they have found about the nature of the cuts with the accounts that the person remembers, what the parents remember about the wounds, and so forth. There was absolutely no investigation whatsoever.
+It's a simple idea of hiring, and NOVA spent, an estimate that I've heard is that NOVA spent something between $1 million and $2 million to make this program. They could have afforded to hire a surgeon to examine the wounds on people's, or the plastic surgeons, or whatever, on people's bodies and correlate what they have found about the nature of the cuts with the accounts that the person remembers, what the parents remember about the wounds, and so forth. There was absolutely no investigation whatsoever.
 
 [00:56:08] Art Bell:  
 All right, well, didn't they apply some expertise to the statement that these wounds appear to be the normal, everyday sort of bumps and bruises you might get? surely they offered some expert opinion saying that.
@@ -1236,7 +1236,7 @@ Oh, you know what I'd really like to offer is the back issue with the complete s
 Really?
 
 [02:03:05] Charles Watson:  
-Yeah. It's three dollars. And let me just make sure the volume it is here, so that everybody can get that down. It's volume four, number three.
+Yeah. It's $3. And let me just make sure the volume it is here, so that everybody can get that down. It's volume four, number three.
 
 [02:03:21] Art Bell:  
 Volume four, number three. All right. And they can also get a free example of Seismo-Watch.

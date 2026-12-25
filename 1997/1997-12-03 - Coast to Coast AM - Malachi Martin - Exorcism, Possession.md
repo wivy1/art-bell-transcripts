@@ -1708,7 +1708,7 @@ Because at distance, it's the jurisdiction of the bishop in which El Paso is. I 
 So there you are, Father. What chance in this modern day and age in America does somebody have of going to a diocese and getting an affirmative answer that there is an exorcism?
 
 [01:40:16] Malachi Martin:  
-There is. Oh well, in percentiles, about 33 percent.
+There is. Oh well, in percentiles, about 33%.
 
 [01:40:21] Art Bell:  
 33\.

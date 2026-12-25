@@ -632,7 +632,7 @@ It still amazes me why it didn't happen. It still amazes me, but nonetheless, it
 Now, Dannion, before we continue, is it possible? Do you think that everybody comes back with their own particular experience. In other words, there are many who have experienced your death who tell a somewhat different story. Even some who come back and tell of hell.
 
 [01:17:25] Dannion Brinkley:  
-About three percent do that.
+About 3% do that.
 
 [01:17:28] Art Bell:  
 So, is it possible that what you're describing is not universal? That it might be different for every soul?

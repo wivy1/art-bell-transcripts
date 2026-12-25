@@ -520,7 +520,7 @@ Yes. Well, as I said, there's quite a bit of literature out, and, and a lot of i
 
 I'm trying to stay middle of the road and just make the point that there are some very powerful societies that work throughout the world that we need to take our heads out of the ground and actually look at the very good possibility because we know that even in our own country, that there are parties. We call them the Democratic and Republican Party. They are, they're groups, power groups. We call- we, we even have a term special interest. And the people of the country are always at war and at odds with special interests.
 
-Well, I'm talking about orders of people and fraternal orders. Why do you think it has them on the back of the one-dollar bill, the Novus Ordo Seclorum, or the New Order of the World?
+Well, I'm talking about orders of people and fraternal orders. Why do you think it has them on the back of the $1 bill, the Novus Ordo Seclorum, or the New Order of the World?
 
 [00:48:27] Unknown Speaker 2:  
 Why?

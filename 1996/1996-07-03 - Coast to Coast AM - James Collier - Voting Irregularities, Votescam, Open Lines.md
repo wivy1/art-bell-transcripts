@@ -533,7 +533,7 @@ On tape, yeah. Wait, I got I got a punchline on it. That's why I say there's so 
 On you know, here's a question for you: On whose behalf are they doing this? Generally, the incumbents' behalf, I would presume.
 
 [00:35:29] James Collier:  
-Yes, ninety-eight percent of incumbents win in America.
+Yes, 98% of incumbents win in America.
 
 [00:35:32] Art Bell:  
 That I know that. That's why I asked. It's generally in behalf then of the incumbents,
@@ -784,7 +784,7 @@ And raise their hands or they vote on the paper ballot. So at six fifty-five in 
 Why wasn't Pat Buchanan screaming bloody murder?
 
 [00:51:18] James Collier:  
-Well, wait a minute. So anyway, what happened was: is the next day in the paper, the people noticed that ten percent of the Pat Buchanan's vote was shaved, and Dole was added three percent.
+Well, wait a minute. So anyway, what happened was: is the next day in the paper, the people noticed that 10% of the Pat Buchanan's vote was shaved, and Dole was added 3%.
 
 [00:51:30] Art Bell:  
 And
@@ -2021,10 +2021,10 @@ Well, I know North Carolina isn't, and there's no pockets.
 No, no, not asking you what
 
 [01:44:53] James Collier:  
-Is. I would say ninety percent.
+Is. I would say 90%.
 
 [01:44:57] Art Bell:  
-Ninety percent. All right. First time caller line. You're on the air with James Collier. Hello.
+90%. All right. First time caller line. You're on the air with James Collier. Hello.
 
 [01:45:01] Caller 17:  
 Yes, there was another news magazine article that if someone doesn't want to invest the $10 up front in the book, which I have read and I think is excellent, there's an article in Science News, October 30, 1993. The title is "Making Votes Count: How to Steal an Election the Modern Way."
@@ -3445,7 +3445,7 @@ Good.
 I'm a little upset. I've been walking around the last couple days. I, you, you said something about the bees and the the frogs.
 
 [02:52:50] Art Bell:  
-Ninety percent of domestic honeybees are dead. All of the wild domestic honeybees are dead.
+90% of domestic honeybees are dead. All of the wild domestic honeybees are dead.
 
 [02:52:58] Caller 39:  
 So it seems.

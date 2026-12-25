@@ -347,7 +347,7 @@ Well, this is a tumultuous state, but one thing is for sure: one, she has highes
 Really?
 
 [00:41:55] Stephen Bassett:  
-People who took the poll I don't think liked the result, so they didn't publish it. But I cannot confirm this, so this could be an urban myth, but she certainly did fine in the polls. I think even in Maricopa, she was up in the high forty percent range. So she is clearly a viable candidate. She has a clear constituency in the Republican Party, and this is a closed primary.
+People who took the poll I don't think liked the result, so they didn't publish it. But I cannot confirm this, so this could be an urban myth, but she certainly did fine in the polls. I think even in Maricopa, she was up in the high 40% range. So she is clearly a viable candidate. She has a clear constituency in the Republican Party, and this is a closed primary.
 
 [00:42:13] Art Bell:  
 You know they're going to try to stop her.
@@ -1115,7 +1115,7 @@ Do guys believe in prophets? I listen. I interview prophets. I listen to prophet
 I would say the same thing. I don't know. You know, they say in the Bible by their fruits you shall know them.
 
 [02:08:41] Art Bell:  
-In other words, they also I think declare that unless a prophet is one hundred percent accurate, that they are not to be listened to. But I don't know how you determine one hundred percent accuracy without listening. Listen, I have promised the audience. I know you have a newsletter, and you certainly have a book. Is your book available? What is the name of your book again?
+In other words, they also I think declare that unless a prophet is 100% accurate, that they are not to be listened to. But I don't know how you determine 100% accuracy without listening. Listen, I have promised the audience. I know you have a newsletter, and you certainly have a book. Is your book available? What is the name of your book again?
 
 [02:09:04] Gerald Celente:  
 The book is Trends 2000.

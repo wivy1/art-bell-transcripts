@@ -473,7 +473,7 @@ And they will not, you will not be able to operate on voice on anything but 160 
 Right.
 
 [00:30:19] Wayne Green:  
-Well, the amateur world responded by tens of thousands of hams saying, "I can't go down and take a new test. I've forgotten everything I knew, and that means I'm going to have to learn the code again." And so, tens of thousands of them put their equipment up for sale for ten cents on the dollar. The result was that within one year, over eighty-five percent of the ham distributors in the country, the radio stores went out of business. We had when I started 73 magazine in nineteen sixty. I had over eight hundred and fifty amateur radio stores carrying it on their counters. This hit in nineteen sixty three. By nineteen sixty four, I was down to one hundred and twenty five stores left in the country.
+Well, the amateur world responded by tens of thousands of hams saying, "I can't go down and take a new test. I've forgotten everything I knew, and that means I'm going to have to learn the code again." And so, tens of thousands of them put their equipment up for sale for 10¢ on the dollar. The result was that within one year, over eighty-five percent of the ham distributors in the country, the radio stores went out of business. We had when I started 73 magazine in nineteen sixty. I had over eight hundred and fifty amateur radio stores carrying it on their counters. This hit in nineteen sixty three. By nineteen sixty four, I was down to one hundred and twenty five stores left in the country.
 
 [00:31:06] Art Bell:  
 Wow!
@@ -491,7 +491,7 @@ Oh, it dropped. It dropped a lot because tens of thousands of people just gave u
 Yep.
 
 [00:31:29] Wayne Green:  
-And the sales of amateur equipment dropped 85 percent in one year.
+And the sales of amateur equipment dropped 85% in one year.
 
 [00:31:35] Art Bell:  
 Wow!
@@ -515,7 +515,7 @@ And so forth. So I fought that for a long time, and but we opened up. We made it
 Right?
 
 [00:32:13] Wayne Green:  
-And so forth and so on. By the way, you were mentioning things about bad operating and so forth, and I just started to talk about the Japanese. About ninety percent of their licensees over there are no code licensees, and they're allowed on all bands with ten watts of power.
+And so forth and so on. By the way, you were mentioning things about bad operating and so forth, and I just started to talk about the Japanese. About 90% of their licensees over there are no code licensees, and they're allowed on all bands with ten watts of power.
 
 [00:32:31] Art Bell:  
 Right.
@@ -713,7 +713,7 @@ Well, here we are six years later, and those two chaps, professors Pons and Flei
 Oh.
 
 [00:46:57] Wayne Green:  
-And Toyota came to them and said, "We will give you any amount of money you want for a laboratory anywhere in the world. Where do you want it?" And they are over in the French Riviera, with a dream laboratory, twenty-five million dollar laboratory.
+And Toyota came to them and said, "We will give you any amount of money you want for a laboratory anywhere in the world. Where do you want it?" And they are over in the French Riviera, with a dream laboratory, $25 million laboratory.
 
 [00:47:13] Art Bell:  
 Wow.
@@ -946,7 +946,7 @@ He found it took about 30 volts, 35 volts, which is just a few of these little, 
 Right?
 
 [01:04:40] Wayne Green:  
-And put a couple of contacts on the legs, and then he put a switch in there to switch the polarity back and forth so that it wouldn't polarize. And tried this on some people, and I wrote about this about a year ago, and have distributed pamphlets on how to build this little, very simple contraption. And I have had many, many reports of success of saving people's lives that had AIDS. It also seems to work on Epstein-Barr and herpes, and we don't know how much else. But as I say, it's very simple to do, and this fellow that came up with the idea has documented several hundred cures of people in the last stages of AIDS. I have not, and he has not heard of one case yet that has failed where people have used this. So I'm kind of encouraged about that, and think that this is certainly something that should be tested by medical science. And I realize that this is going to be catastrophic for the medical industry because they're looking for something that they can sell as to to cure this, looking for a a pharmaceutical that that they can sell and make millions and millions or billions of dollars, of course. And here is something that costs maybe twenty five cents per person to cure it, and that is just something that is not of great interest to the medical industry. A ham friend of mine who is the head of a research hospital in Canada is quite interested in developing and experimenting with this. And I went up there and visited him and saw his hospital, and it's a fabulous place, looks like a Hyatt Regency. And they, I believe, will be going ahead and doing some research on this. But they're not as controlled by the AMA and the pharmaceutical industry as the the FDA, as the American system is.
+And put a couple of contacts on the legs, and then he put a switch in there to switch the polarity back and forth so that it wouldn't polarize. And tried this on some people, and I wrote about this about a year ago, and have distributed pamphlets on how to build this little, very simple contraption. And I have had many, many reports of success of saving people's lives that had AIDS. It also seems to work on Epstein-Barr and herpes, and we don't know how much else. But as I say, it's very simple to do, and this fellow that came up with the idea has documented several hundred cures of people in the last stages of AIDS. I have not, and he has not heard of one case yet that has failed where people have used this. So I'm kind of encouraged about that, and think that this is certainly something that should be tested by medical science. And I realize that this is going to be catastrophic for the medical industry because they're looking for something that they can sell as to to cure this, looking for a a pharmaceutical that that they can sell and make millions and millions or billions of dollars, of course. And here is something that costs maybe 25¢ per person to cure it, and that is just something that is not of great interest to the medical industry. A ham friend of mine who is the head of a research hospital in Canada is quite interested in developing and experimenting with this. And I went up there and visited him and saw his hospital, and it's a fabulous place, looks like a Hyatt Regency. And they, I believe, will be going ahead and doing some research on this. But they're not as controlled by the AMA and the pharmaceutical industry as the the FDA, as the American system is.
 
 [01:06:48] Art Bell:  
 So then, what you're telling is, is this will be given a good test, and may or not, it is going to get a test.
@@ -1312,7 +1312,7 @@ Yes, you can order through 800-274-7373.
 Okay, and what is it they can order? Okay,
 
 [01:25:13] Wayne Green:  
-We have Wayne Green's recommended book list, which has forty nine books that you're crazy if you don't read, and that's two bucks just to cover the handling and shipping.
+We have Wayne Green's recommended book list, which has forty nine books that you're crazy if you don't read, and that's 2 bucks just to cover the handling and shipping.
 
 [01:25:24] Art Bell:  
 Right.
@@ -1330,7 +1330,7 @@ I just haven't had room to print them yet.
 Oh, okay.
 
 [01:25:52] Wayne Green:  
-I'm 32 pages ahead, and I only run four pages a month. I have a book on solutions, proposed solutions to all of our major social problems, called "Declare War," and that's $13 postpaid. And I have Wayne Green's or Uncle Wayne's adventures in world submarine adventures in World War II. The inside story of what it's like to be on a submarine on five war patrols, and almost get killed a few times. And that's seven and a half dollars for sixty-page book.
+I'm 32 pages ahead, and I only run four pages a month. I have a book on solutions, proposed solutions to all of our major social problems, called "Declare War," and that's $13 postpaid. And I have Wayne Green's or Uncle Wayne's adventures in world submarine adventures in World War II. The inside story of what it's like to be on a submarine on five war patrols, and almost get killed a few times. And that's $7.50 for sixty-page book.
 
 [01:26:29] Art Bell:  
 Okay. And
@@ -2029,7 +2029,7 @@ San Diego. Yes.
 Yeah, I was wondering what are the penalties for broadcasting without a license.
 
 [01:52:30] Wayne Green:  
-Well, that's a very a very complex situation. We've got a fellow out in California that has been broadcasting without a license and been fighting the FCC in court. They have a rule which says that it costs you five hundred dollars, I believe, a day for doing that. But this fellow has been successfully fighting the FCC on that, so we'll see what happens.
+Well, that's a very a very complex situation. We've got a fellow out in California that has been broadcasting without a license and been fighting the FCC in court. They have a rule which says that it costs you $500, I believe, a day for doing that. But this fellow has been successfully fighting the FCC on that, so we'll see what happens.
 
 [01:52:59] Art Bell:  
 Well, wouldn't it lead if if he should win ultimately? And I know he's had some victories in lower courts. I know what you're talking about, and it would lead certainly to anarchy, wouldn't it, Wayne?

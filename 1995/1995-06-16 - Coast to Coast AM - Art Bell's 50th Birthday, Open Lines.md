@@ -916,7 +916,7 @@ Well, I don't so much sympathize, but I'm going to allow me to play the devil's 
 Go ahead.
 
 [01:03:55] Caller 13 (JV):  
-Okay, if it is fair to characterize a government, now I know you're going to say, "Oh, here he goes; he is sympathetic." But, but no, I'm not. I'm going to put this in a larger historical perspective that may be a little frightening. I don't know, but let's assume for a second. Let's just ask: Is it fair to characterize a government that hands its citizens a five trillion dollar debt, and that government's on the gold standard, and the amount of gold available in the world at this time is one trillion dollars? And if that government handing its citizens a five trillion dollar debt, basically throwing open its borders, you know, and fundamentally with the debt and the push for multiculturalism.
+Okay, if it is fair to characterize a government, now I know you're going to say, "Oh, here he goes; he is sympathetic." But, but no, I'm not. I'm going to put this in a larger historical perspective that may be a little frightening. I don't know, but let's assume for a second. Let's just ask: Is it fair to characterize a government that hands its citizens a $5 trillion debt, and that government's on the gold standard, and the amount of gold available in the world at this time is $1 trillion? And if that government handing its citizens a $5 trillion debt, basically throwing open its borders, you know, and fundamentally with the debt and the push for multiculturalism.
 
 [01:04:39] Art Bell:  
 Okay, okay, okay. Whoa, whoa, whoa, whoa. We're at a break.
@@ -958,7 +958,7 @@ Okay, I want to - the reason I held you on is I want to take you back for a seco
 Trillion dollars
 
 [01:08:14] Art Bell:  
-Five trillion dollars number they're
+$5 trillion number they're
 
 [01:08:15] Caller 13 (JV):  
 Kicking around
@@ -3284,7 +3284,7 @@ Well, yeah, I realize
 The business end. You know.
 
 [02:52:50] Caller 47:  
-Oh, I got you. Well, you know, I mean, I've worked with a lot of people in the ranch and stuff, and they like eighty percent of the pornography that comes in America comes out of San Francisco, and I figure if there's any place that deserves a nuclear warhead, I mean, it's San Francisco. I mean, I like the northwest and everything. I like the trees and all.
+Oh, I got you. Well, you know, I mean, I've worked with a lot of people in the ranch and stuff, and they like 80% of the pornography that comes in America comes out of San Francisco, and I figure if there's any place that deserves a nuclear warhead, I mean, it's San Francisco. I mean, I like the northwest and everything. I like the trees and all.
 
 [02:53:11] Art Bell:  
 Now you know I'm on the air in San Francisco.

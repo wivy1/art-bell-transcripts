@@ -110,7 +110,7 @@ That would circumvent the the Fed, correct?
 Well, sure. From for that portion, but you know, I'm reading in between the lines with the Fed here, and they, I, they've actually made the following statement that we're not as concerned with the paper money supply as we are with the electronic money supply, and I can understand that because the paper money supply, like I said, it's only $500 billion, but the electronic money supply, art that's almost $5 trillion. So as long as we leave them with the power to electronically create money, I think they probably wouldn't squeal too loud if we take the notes back.
 
 [00:10:02] Art Bell:  
-All right. While we're on that subject, I recall an interesting statement by John Major in England, and he said we are in extremely dangerous economic times that literally trillions, or a trillion dollars or more, could change hands electronically across the world, flashing across the world overnight.
+All right. While we're on that subject, I recall an interesting statement by John Major in England, and he said we are in extremely dangerous economic times that literally trillions, or $1 trillion or more, could change hands electronically across the world, flashing across the world overnight.
 
 [00:10:26] Andrew Gause:  
 That's right.
@@ -131,7 +131,7 @@ Yes, that's right. Well, this increase in the debt ceiling, okay?
 Yes.
 
 [00:11:27] Andrew Gause:  
-If it would have just been proposed straight and clean, an increase in the debt ceiling to five and a half trillion, I think that would have been enough to set the world on its ear. They would have just raised their eyebrow at that. So by going through these machinations, we're able to wind up in that location with a debt ceiling increase of half a trillion dollars, and no one is any more concerned. As a matter of fact, most people are breathing a sigh of relief that we're going to come to an agreement.
+If it would have just been proposed straight and clean, an increase in the debt ceiling to five and a half trillion, I think that would have been enough to set the world on its ear. They would have just raised their eyebrow at that. So by going through these machinations, we're able to wind up in that location with a debt ceiling increase of $500 billion, and no one is any more concerned. As a matter of fact, most people are breathing a sigh of relief that we're going to come to an agreement.
 
 [00:11:54] Art Bell:  
 Well, isn't it a pay me now or pay me later thing? In other words, yeah, sure, we're going to raise the debt ceiling, and that'll put it off a while longer, assuming people go out and buy the bonds.
@@ -143,13 +143,13 @@ Well, that's right.
 And so it'll put the whole thing off. But at at some point, even a layman looking at the numbers knows that it's going to crash and burn.
 
 [00:12:14] Andrew Gause:  
-Well, it's inflationary, is what it is. What the Congress is saying to the people, what the people should understand, is that the Congress is saying we want to raise the debt ceiling to $5.5 trillion. Then We're going to print a half a trillion dollars worth of bonds,
+Well, it's inflationary, is what it is. What the Congress is saying to the people, what the people should understand, is that the Congress is saying we want to raise the debt ceiling to $5.5 trillion. Then We're going to print $500 billion worth of bonds,
 
 [00:12:28] Art Bell:  
 And
 
 [00:12:29] Andrew Gause:  
-Then the Federal Reserve, if necessary, will create a half a trillion dollars in order to buy those bonds, so that see, there's no shortage of money. There's no crowding out effect. There's actually an increase in the supply of money, and proportionately, you know, one man in a hundred can't figure it out. They can't diagnose what's going on by increasing the money supply 10%. You're going to decrease the value of the dollar by
+Then the Federal Reserve, if necessary, will create $500 billion in order to buy those bonds, so that see, there's no shortage of money. There's no crowding out effect. There's actually an increase in the supply of money, and proportionately, you know, one man in a hundred can't figure it out. They can't diagnose what's going on by increasing the money supply 10%. You're going to decrease the value of the dollar by
 
 [00:12:53] Art Bell:  
 By that same amount.
@@ -380,7 +380,7 @@ That's right. It's options. Derivatives mean.
 Can you explain it?
 
 [00:29:24] Andrew Gause:  
-Yeah, I'll try to. A derivative is something that derives its value not from the item itself, but from the right to trade that item. So that if I said to you, "All right, I'm going to give you the right to buy 100 ounces of gold from me in November for four hundred and twenty-five dollars. Even if I don't have the hundred ounces of gold, even if you have no intention of buying it, we can gamble on the price of gold.
+Yeah, I'll try to. A derivative is something that derives its value not from the item itself, but from the right to trade that item. So that if I said to you, "All right, I'm going to give you the right to buy 100 ounces of gold from me in November for $425. Even if I don't have the hundred ounces of gold, even if you have no intention of buying it, we can gamble on the price of gold.
 
 [00:29:51] Art Bell:  
 It's gambling on scenarios.
@@ -404,7 +404,7 @@ Right. The Federal Reserve Bank's Open Market Committee encourages the use of de
 They
 
 [00:31:52] Andrew Gause:  
-Are driving up the price, driving down the yield. They sell or buy derivatives of bonds. They don't want to have to actually load up on bonds. They want to be able to sell options or contracts and affect the market. And the same is true with gold. So I really believe that this entire market, developed this derivatives market, as a way to allow the big boys to manipulate the markets so that the average guy cannot figure out what's going on. If you have a sharp rise in the price of gold, everyone panics. But if through the sale of derivatives, you're able here's here's the example. Let's assume everybody tomorrow panics and starts rushing out to buy gold. Normally the price of gold would skyrocket. But if the Federal Reserve Open Market Committee can sell contracts on gold, thereby filling the demand, filling the supply and causing the price to stay stable or at least not rise so quick, then they have the whole time that that derivative or that option runs to unwind their position. And instead of the price of gold shooting up a hundred bucks overnight, it goes up a hundred bucks over three months, and nobody figures out what's going on.
+Are driving up the price, driving down the yield. They sell or buy derivatives of bonds. They don't want to have to actually load up on bonds. They want to be able to sell options or contracts and affect the market. And the same is true with gold. So I really believe that this entire market, developed this derivatives market, as a way to allow the big boys to manipulate the markets so that the average guy cannot figure out what's going on. If you have a sharp rise in the price of gold, everyone panics. But if through the sale of derivatives, you're able here's here's the example. Let's assume everybody tomorrow panics and starts rushing out to buy gold. Normally the price of gold would skyrocket. But if the Federal Reserve Open Market Committee can sell contracts on gold, thereby filling the demand, filling the supply and causing the price to stay stable or at least not rise so quick, then they have the whole time that that derivative or that option runs to unwind their position. And instead of the price of gold shooting up 100 bucks overnight, it goes up 100 bucks over three months, and nobody figures out what's going on.
 
 [00:32:59] Art Bell:  
 So you know, I picture this guy. You've seen jugglers, right?
@@ -463,7 +463,7 @@ Right, that's excellent. Well, see now there there goes your phone. They. I want
 Sure, wrote an article about it for the New England Times.
 
 [00:36:51] Art Bell:  
-What what actually is going on? They printed the hundred-dollar bills. We're all hearing.
+What what actually is going on? They printed the $100 bills. We're all hearing.
 
 [00:36:56] Andrew Gause:  
 Right.
@@ -493,7 +493,7 @@ I
 Shouldn't have done that.
 
 [00:37:38] Art Bell:  
-Well, no, that's quite right. That's that's what we're here for, and I don't mind you doing that. Just that it's going to be distracting because it's going to be going on in the background all the time, and I'm not prepared to let you go. So we've got new hundred dollar bills now. Ostensibly, our government is telling us that they are printing these bills. foil the counterfeiters, and in fact, in in the Bekaa Valley in Lebanon, it's my understanding that Iran and others are quickly printing up counterfeit U.S. dollars with what I heard were actual plates they got hold of somehow. What do you know about that?
+Well, no, that's quite right. That's that's what we're here for, and I don't mind you doing that. Just that it's going to be distracting because it's going to be going on in the background all the time, and I'm not prepared to let you go. So we've got new $100 bills now. Ostensibly, our government is telling us that they are printing these bills. foil the counterfeiters, and in fact, in in the Bekaa Valley in Lebanon, it's my understanding that Iran and others are quickly printing up counterfeit U.S. dollars with what I heard were actual plates they got hold of somehow. What do you know about that?
 
 [00:38:19] Andrew Gause:  
 Well, actually, what happened was the East German secret service Stasi back in the eighties got the engravers to do the plates, and our own Bureau of Engraving and Printing sold the Shah of Iran a printing press.
@@ -520,10 +520,10 @@ Of course, he fell out of power. The Ayatollah Khomeini came in, and the the pre
 Well, we can't. And you know, I hear rumors. I'm going to be traveling to Scandinavia and Russia in August, but I'm hearing rumors that in a lot of countries in Europe, they won't even take a $100 bill anymore. Is that true?
 
 [00:39:33] Andrew Gause:  
-That is correct. It's a very curious situation. You have Republic National Bank shipping over billions of dollars in planes out of New York in $100 bills to Russia, where I understand there's over $220 billion in $100 bills circulating there alone. And then you have the other capitals of Europe being flooded with this counterfeit money from the Bekaa Valley. So you have so much in the way of $100 bills circulating in Europe that I think that, well, they understand what's going to happen a lot better than we do. I think they're going to one day, very soon, outlaw or demonetize the old one hundred dollar bill in favor of this new one hundred dollar bill, and in doing so, they'll be able to capture like $300 billion in money without ever firing a shot.
+That is correct. It's a very curious situation. You have Republic National Bank shipping over billions of dollars in planes out of New York in $100 bills to Russia, where I understand there's over $220 billion in $100 bills circulating there alone. And then you have the other capitals of Europe being flooded with this counterfeit money from the Bekaa Valley. So you have so much in the way of $100 bills circulating in Europe that I think that, well, they understand what's going to happen a lot better than we do. I think they're going to one day, very soon, outlaw or demonetize the old $100 bill in favor of this new $100 bill, and in doing so, they'll be able to capture like $300 billion in money without ever firing a shot.
 
 [00:40:27] Art Bell:  
-They are going to introduce these new hundred dollar bills without immediately taking the old ones out, aren't they?
+They are going to introduce these new $100 bills without immediately taking the old ones out, aren't they?
 
 [00:40:34] Andrew Gause:  
 That's correct. That's what I don't understand.
@@ -904,7 +904,7 @@ There's a lot more buyers out there for one $20 gold piece in a lower grade than
 And it depends, of course, on what you are buying it for. If you expect the price of an ounce of gold to go up, and you want safe currency, as it were, of the realm. Right. You you buy a low grade gold coin. You've still got yourself an ounce gold.
 
 [01:03:06] Andrew Gause:  
-That's right. That's exactly right. And you know, with the higher grade coins, there is a place in in any larger portfolio for those things. But for the average guy, you know, the guy who just has a few hundred bucks to put away or a few thousand bucks to put away, you shouldn't ever put more than ten percent of your total coin assets into one coin. So with that in mind, if you're a guy who has a million dollars to invest, then go ahead and buy twenty or fifty thousand dollar coins. But if you're a guy with ten thousand dollars to invest, don't go over a thousand bucks on any one coin. You keep yourself liquid. You'll keep yourself close to the market, and when it comes time to sell, you won't have to worry about finding the buyer for that one rare coin that you have in your portfolio.
+That's right. That's exactly right. And you know, with the higher grade coins, there is a place in in any larger portfolio for those things. But for the average guy, you know, the guy who just has a few hundred bucks to put away or a few thousand bucks to put away, you shouldn't ever put more than ten percent of your total coin assets into one coin. So with that in mind, if you're a guy who has $1 million to invest, then go ahead and buy twenty or fifty thousand dollar coins. But if you're a guy with $10,000 to invest, don't go over 1,000 bucks on any one coin. You keep yourself liquid. You'll keep yourself close to the market, and when it comes time to sell, you won't have to worry about finding the buyer for that one rare coin that you have in your portfolio.
 
 [01:03:45] Art Bell:  
 Good enough. That's a good answer, and I very much appreciate it.
@@ -937,7 +937,7 @@ Yeah, it's the annual interest payment that's going to tell the whole story. You
 So, when you factor in all the smoke and mirrors and all the trust funds they can dip into and the manipulations and everything they can do, it's still going to come apart in that time span.
 
 [01:06:13] Andrew Gause:  
-That's right. They've just about run out of tricks, as as Secretary Rubin, honorable Secretary Rubin, pointed out. He's used every financial trick that he has. He's taken all the money that he can take, and he only has one or two options left. So he, the Secretary of the Treasury, has admitted that under current circumstances, he cannot go past February 29th. Now, you know what else do they need to tell you, folks? When the Secretary of the Treasury tells you he's already spent every dime in the Treasury, taken every bond that he can take, taken every dollar and every trust fund and replaced it with a bond, he's done everything he can do. Now we're either going to raise the debt ceiling, create more money, or we're going to default on our debt. My bet is they're going to raise the debt ceiling, create the additional money. Inflation is the answer. I'm not one of those who sees a complete financial collapse, although there is that possibility. What I see instead is a steady hyperinflation over the next seven years. So we'll all be talking about two dollar candy bars and three dollar gas and hundred thousand dollar cars, like it was you know nothing. Just like we talk about billions now, you know billions.
+That's right. They've just about run out of tricks, as as Secretary Rubin, honorable Secretary Rubin, pointed out. He's used every financial trick that he has. He's taken all the money that he can take, and he only has one or two options left. So he, the Secretary of the Treasury, has admitted that under current circumstances, he cannot go past February 29th. Now, you know what else do they need to tell you, folks? When the Secretary of the Treasury tells you he's already spent every dime in the Treasury, taken every bond that he can take, taken every dollar and every trust fund and replaced it with a bond, he's done everything he can do. Now we're either going to raise the debt ceiling, create more money, or we're going to default on our debt. My bet is they're going to raise the debt ceiling, create the additional money. Inflation is the answer. I'm not one of those who sees a complete financial collapse, although there is that possibility. What I see instead is a steady hyperinflation over the next seven years. So we'll all be talking about $2 candy bars and $3 gas and $100,000 cars, like it was you know nothing. Just like we talk about billions now, you know billions.
 
 [01:07:22] Art Bell:  
 The the days of Germany, exactly revisited,
@@ -1063,7 +1063,7 @@ Yes.
 Now you look at countries like Italy and Belgium, and they're in far worse condition than we are, and yet they they are maintaining themselves as countries. And I think that needs to be commented on. That we could probably have a few more tricks pulled out of the bag for a few more years here. Clearly, you're talking about that point when we can no longer meet the obligations on our interest payments. But I think that's a that's a ways off, is it not?
 
 [01:11:22] Andrew Gause:  
-Yes. Well, unless they if they don't raise the debt ceiling, it's a couple weeks off. If they raise the debt ceiling, yes, we can do that. But one thing that everyone seems to miss is that the one of the reasons that gives the dollar so much help is that it's a currency of choice for foreign nations? You have foreign nationals would rather hold their wealth in hundred dollar bills than in their local currency because of this difference in the inflationary rates. Some rates in in foreign countries twenty, thirty, even a hundred percent annual inflation makes more sense to hold dollars, and so that gives strength to the dollar. That gives demand to it. Additionally, you have entire economies pricing their goods in dollars. For example, oil. Anyone in the world who wants to buy oil has to convert their own currency into dollars. Again, creating demand. What my fear is is if the dollar gets weaker as from its position where it is now, and nations of the world decide not to hold their reserves in dollars and send those dollars back to the United States, that that one action alone could counteract all of these measures that have been put into place by Secretary of the Treasury and the Chairman of the Fed. So
+Yes. Well, unless they if they don't raise the debt ceiling, it's a couple weeks off. If they raise the debt ceiling, yes, we can do that. But one thing that everyone seems to miss is that the one of the reasons that gives the dollar so much help is that it's a currency of choice for foreign nations? You have foreign nationals would rather hold their wealth in $100 bills than in their local currency because of this difference in the inflationary rates. Some rates in in foreign countries twenty, thirty, even a hundred percent annual inflation makes more sense to hold dollars, and so that gives strength to the dollar. That gives demand to it. Additionally, you have entire economies pricing their goods in dollars. For example, oil. Anyone in the world who wants to buy oil has to convert their own currency into dollars. Again, creating demand. What my fear is is if the dollar gets weaker as from its position where it is now, and nations of the world decide not to hold their reserves in dollars and send those dollars back to the United States, that that one action alone could counteract all of these measures that have been put into place by Secretary of the Treasury and the Chairman of the Fed. So
 
 [01:12:30] Caller 8 (Jerry):  
 We are-there is no currency out there right now with enough liquidity to as an alternative. And this is the scenario I would like you to address. And that my theory is that is that we are seeing increasingly irrelevant nation states, and power is shifting to transnational corporations and the central banks. And as they gain more power and calling more and more shots in the world, perhaps there is sort of a electronic currency is waiting waiting in the lurks for us. And I'd like to have you comment on that.
@@ -1135,16 +1135,16 @@ And you so, in other words, as goes America, goes Japan.
 That's exactly right. The Japanese central banks and the Japanese commercial banks hold a majority of their reserves in U.S. dollars and U.S. Treasury bonds. So as the dollar goes, so goes the yen.
 
 [01:17:33] Art Bell:  
-I'll tell you, Andrew. I went to the Orient last year, Tokyo, Hong Kong, Bangkok, and and what is going on in Japan with regard to the currency exchange situation with the U.S. It was seventy-eight or nine at the time, or eighty. I can't remember. It was awful. It was. And that's when I arrived. Bought I think a beer and a couple of cokes, and it was twenty bucks.
+I'll tell you, Andrew. I went to the Orient last year, Tokyo, Hong Kong, Bangkok, and and what is going on in Japan with regard to the currency exchange situation with the U.S. It was seventy-eight or nine at the time, or eighty. I can't remember. It was awful. It was. And that's when I arrived. Bought I think a beer and a couple of cokes, and it was 20 bucks.
 
 [01:17:57] Andrew Gause:  
-That's right. Yeah, and we're not much better than that now. It's like a hundred and seven yen to the dollar now.
+That's right. Yeah, and we're not much better than that now. It's like 107 yen to the dollar now.
 
 [01:18:02] Art Bell:  
 Right.
 
 [01:18:02] Andrew Gause:  
-In nineteen eighty-five, you're looking at two hundred and forty yen to the dollar, and you know they meet in the Plaza Hotel in New York City, the G7, and they decide amongst themselves that they're going to allow the yen to fall to a hundred and seven. Wouldn't you have loved to been a fly on that wall, Art? Could you imagine the inside information that left that room, and certainly fortunes were made. As and that's really my problem with this whole system. If we would give this power back to Congress, they were going to change the value of the dollar. They would have to do it on the floor of Congress. They couldn't do it behind closed doors. What the system that they have now, Art, enables them to point to the Federal Reserve Bank and say it's all their fault. We don't have anything to do with it, and we need to make them act responsible because that's what we intend them to be.
+In nineteen eighty-five, you're looking at 240 yen to the dollar, and you know they meet in the Plaza Hotel in New York City, the G7, and they decide amongst themselves that they're going to allow the yen to fall to a hundred and seven. Wouldn't you have loved to been a fly on that wall, Art? Could you imagine the inside information that left that room, and certainly fortunes were made. As and that's really my problem with this whole system. If we would give this power back to Congress, they were going to change the value of the dollar. They would have to do it on the floor of Congress. They couldn't do it behind closed doors. What the system that they have now, Art, enables them to point to the Federal Reserve Bank and say it's all their fault. We don't have anything to do with it, and we need to make them act responsible because that's what we intend them to be.
 
 [01:18:49] Art Bell:  
 All right, back to the phones. First time caller line on the air with Andrew Gause.
@@ -1211,13 +1211,13 @@ Back now to Andrew Gause. The lines are jammed.
 My fax machine is going nuts. Everybody has questions. Here's one of them: "Dear Art, I have a theory for your guest. If the collapse of the American dollar should come, the true currency of the future would be weapons, drugs, information, and electronics. The days of paupers ransoming their gold to the nobility of the kingdom will be lost forever." And he, Steve, figures a Steve. He says at the end, "I don't remember any gold in Mad Max."
 
 [01:24:14] Andrew Gause:  
-Yeah, we are a TV economy. That's for sure. I don't see anything even resembling Mad Max, folks. I, you know what I see? Art, you and me on a rocking chair porch twenty years from now, talking about how we would work all day for a hundred dollars, and our kids down on the ground laughing at us.
+Yeah, we are a TV economy. That's for sure. I don't see anything even resembling Mad Max, folks. I, you know what I see? Art, you and me on a rocking chair porch twenty years from now, talking about how we would work all day for $100, and our kids down on the ground laughing at us.
 
 [01:24:31] Art Bell:  
 Yeah, probably.
 
 [01:24:32] Andrew Gause:  
-Like they wouldn't even get up for a hundred dollars.
+Like they wouldn't even get up for $100.
 
 [01:24:35] Art Bell:  
 Well, they may be laughing, and it may turn out that way, or they may be chasing after us, old folks. And instead of the rocking chair, we'll be seeing how far and fast our feet can take us from a very angry generation ahead.
@@ -1368,7 +1368,7 @@ How you doing?
 Yeah, great show, Art. What are my risks on Krugs? I bought a lot of them, and I'm wondering, you know, if the government came down, they'd want them. Yeah,
 
 [01:33:49] Andrew Gause:  
-That's that's your primary risk on Krugerrands, Maple Leafs. Your primary risk there, there's two. One is IRS 6045B, which says basically, if you sell me Krugerrands, I have to have your social security number and I have to report it to the Treasury. The other one would be the Trading with the Enemy Act of 1917 as amended in 1934, which simply says that any time the President can outlaw the private ownership of gold bullion. In that case, Krugerrands, Maple Leafs, all of that falls under the auspices of gold bullion. So, I mean, I would urge you to trade your Krugerrands for old circulated twenty dollar gold pieces or even low grade uncirculated twenty dollar gold pieces. The premium difference between the two, in other words, a Krugerrand is worth about four and a quarter right now, and a twenty dollar gold piece when it's worth circulated conditions worth about four seventy five. For that little bit of difference, you might as well go with the insurance. Right.
+That's that's your primary risk on Krugerrands, Maple Leafs. Your primary risk there, there's two. One is IRS 6045B, which says basically, if you sell me Krugerrands, I have to have your social security number and I have to report it to the Treasury. The other one would be the Trading with the Enemy Act of 1917 as amended in 1934, which simply says that any time the President can outlaw the private ownership of gold bullion. In that case, Krugerrands, Maple Leafs, all of that falls under the auspices of gold bullion. So, I mean, I would urge you to trade your Krugerrands for old circulated $20 gold pieces or even low grade uncirculated $20 gold pieces. The premium difference between the two, in other words, a Krugerrand is worth about four and a quarter right now, and a $20 gold piece when it's worth circulated conditions worth about four seventy five. For that little bit of difference, you might as well go with the insurance. Right.
 
 [01:34:46] Caller 13:  
 Can I ask another question, Andrew?
@@ -1431,7 +1431,7 @@ No.
 No, huh?
 
 [01:37:35] Andrew Gause:  
-No. No. No, absolutely not. I mean, that's my opinion, Art. I could be wrong, but I just think that municipal bonds will suffer the same. You know, unlike stocks, bonds are all tied together with one rope, and the minute that the Treasury bond yield falls, that's it. It's over. All of the other municipal bonds, corporate bonds, everything goes right along with it. Unlike the stock market, where one stock can completely collapse and the others can still continue, if there is any break in the long bond, it will drag municipal bonds, corporate bonds, just all brands of commercial paper right down the tubes with it. So I'm just not a municipal bond fan. I think anyone who buys a municipal bond at this level has to really have their head examined. You know, you're looking at six percent long rates. Thirty year money is six percent. What's inflation? Three or four percent. You know, what's your real gain there? You're almost losing money to inflation. So I would really think carefully before I tied up my money for thirty years at six percent.
+No. No. No, absolutely not. I mean, that's my opinion, Art. I could be wrong, but I just think that municipal bonds will suffer the same. You know, unlike stocks, bonds are all tied together with one rope, and the minute that the Treasury bond yield falls, that's it. It's over. All of the other municipal bonds, corporate bonds, everything goes right along with it. Unlike the stock market, where one stock can completely collapse and the others can still continue, if there is any break in the long bond, it will drag municipal bonds, corporate bonds, just all brands of commercial paper right down the tubes with it. So I'm just not a municipal bond fan. I think anyone who buys a municipal bond at this level has to really have their head examined. You know, you're looking at 6% long rates. Thirty year money is 6%. What's inflation? 3 or 4%. You know, what's your real gain there? You're almost losing money to inflation. So I would really think carefully before I tied up my money for thirty years at 6%.
 
 [01:38:35] Art Bell:  
 Well, let's say you had forty or fifty thousand dollars cash.
@@ -1554,7 +1554,7 @@ Sure,
 I have a friend that we argue about this all the time, and he says that if worst came to worst, you know, the United States government would just tell all their creditors to go take a hike. And my, what I'd like to know is what what would actually happen, you know, if if you allowed that as a possibility, what what would be the next things that would happen?
 
 [01:47:58] Andrew Gause:  
-Okay, well the first thing that would happen is the Social Security trust fund would be broke because the number one item in Social Security trust funds are Treasury bonds. So if the government defaults on its debt, then Social Security collapses immediately, not five years or seven years from now, but tomorrow, the next day, and then all the trust funds besides those, so all the civil service employee pensions are gone. All of the Federal Deposit Insurance Corporation insurance is gone. All of the every trust fund. Remember, 170 different ones with three trillion dollars in bonds. All of it, United States debt. So three trillion would be wiped out of the money supply. And if the government defaulted on its debt, and this is a real technical point, if it defaulted on its debt, then technically that money is wiped out. And if you wipe three trillion out of the national money supply, a depression will ensue that will just rock the foundations of this nation.
+Okay, well the first thing that would happen is the Social Security trust fund would be broke because the number one item in Social Security trust funds are Treasury bonds. So if the government defaults on its debt, then Social Security collapses immediately, not five years or seven years from now, but tomorrow, the next day, and then all the trust funds besides those, so all the civil service employee pensions are gone. All of the Federal Deposit Insurance Corporation insurance is gone. All of the every trust fund. Remember, 170 different ones with $3 trillion in bonds. All of it, United States debt. So three trillion would be wiped out of the money supply. And if the government defaulted on its debt, and this is a real technical point, if it defaulted on its debt, then technically that money is wiped out. And if you wipe three trillion out of the national money supply, a depression will ensue that will just rock the foundations of this nation.
 
 [01:48:57] Caller 16 (Tim):  
 Wow, thanks a lot.
@@ -2512,10 +2512,10 @@ Okay. All right. A couple other things here on this consumption tax.
 Yes.
 
 [02:40:19] Caller 30 (Jeremiah):  
-I really agree with the concept, but the thing that I don't get is a person who has like ten billion dollars. If they only eat at Burger King and whatever, they could really hoard a lot of money.
+I really agree with the concept, but the thing that I don't get is a person who has like $10 billion. If they only eat at Burger King and whatever, they could really hoard a lot of money.
 
 [02:40:28] Art Bell:  
-Well, sure they could, but if you had ten million dollars, Jeremiah, you probably wouldn't eat at Burger King. You prob you probably eat at nice places. You would. You would consume, Jeremiah. Oh,
+Well, sure they could, but if you had $10 million, Jeremiah, you probably wouldn't eat at Burger King. You prob you probably eat at nice places. You would. You would consume, Jeremiah. Oh,
 
 [02:40:41] Caller 30 (Jeremiah):  
 I understand. Like I said, I really agree with the concept, but you know how this is basically just a sales tax on everything, and a real big increase in that.

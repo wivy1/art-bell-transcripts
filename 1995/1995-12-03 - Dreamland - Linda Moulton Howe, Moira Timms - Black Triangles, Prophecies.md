@@ -1181,7 +1181,7 @@ In my opinion, that mankind, as we know it, has reached the point of no return i
 All right.
 
 [01:47:31] Caller 10 (Fritz):  
-Now, if only 50 percent of all the prediction come true that were given to us by all the prophets the last 500 years, the human animal, that what we are, will in the end learn to live together and respect creation and nature.
+Now, if only 50% of all the prediction come true that were given to us by all the prophets the last 500 years, the human animal, that what we are, will in the end learn to live together and respect creation and nature.
 
 [01:47:47] Art Bell:  
 All right. Thank you. That's going to have to do it, Moira. Where can people get your book?

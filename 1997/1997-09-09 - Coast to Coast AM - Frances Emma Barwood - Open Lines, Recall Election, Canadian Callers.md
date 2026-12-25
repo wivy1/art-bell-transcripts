@@ -476,7 +476,7 @@ I won.
 All right, you won. In other words, the results are now final.
 
 [00:44:01] Frances Emma Barwood:  
-That's it, and I got 47 percent. Next one got 31 percent, and the last one got somewhere around 20 percent.
+That's it, and I got 47%. Next one got 31%, and the last one got somewhere around 20%.
 
 [00:44:09] Art Bell:  
 Ooh.

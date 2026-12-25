@@ -225,7 +225,7 @@ Well, that's going to be a big story, and I hope you'll break it here.
 Yeah, sure.
 
 [00:30:50] Art Bell:  
-Ah, yeah, sure. Means a lot, John. There have been remarkable rumors, rumblings, and anger about this Mars mission, the one that just apparently, I say apparently, failed. Here we had a craft, a billion-dollar just-about craft, with no doubt very high-resolution equipment on board. I would think at least equivalent to our KH series of satellites, meaning we would have received incredible detailed photographs of Mars. And just before the orbit insertion burn, they lost contact.
+Ah, yeah, sure. Means a lot, John. There have been remarkable rumors, rumblings, and anger about this Mars mission, the one that just apparently, I say apparently, failed. Here we had a craft, a $1 billion just-about craft, with no doubt very high-resolution equipment on board. I would think at least equivalent to our KH series of satellites, meaning we would have received incredible detailed photographs of Mars. And just before the orbit insertion burn, they lost contact.
 
 It either blew up, or it transistor went belly up, or whatever their latest story is. I don't know, but I would like your whether you've. I know you've got your ear close to the ground on this kind of thing. What are you hearing?
 

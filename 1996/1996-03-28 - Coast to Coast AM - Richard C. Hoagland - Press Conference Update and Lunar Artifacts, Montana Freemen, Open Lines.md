@@ -603,7 +603,7 @@ Good night, Art.
 Good night, Richard. That's it, folks. Wanted to get you an update. I absolutely recommend you take a look at the Zond photographs on the web page now. To get to that web page, you simply go www.artbell.com. That's www. dot a r t b e l l. No spaces in there. dot com. Or in a web browser, just enter the name Art Bell, and it'll take you there. We'll be back in just a few.
 
 [00:41:51] Art Bell:  
-Hi everybody, I'm beginning to get faxes from people who have gone to their banks and they've got the new hundred-dollar bills. The new hundred dollars, a hundred-dollar bill in the U.S. has been given wide attention. However, listen to this: the former Soviet Union has responded loudest as they use U.S. currency for real commerce there, the ruble being worth less than toilet paper. And this faxer says the thing is the hundred-dollar bills now appearing in Russia are, get this, slightly different than the ones we're seeing in early releases of photos of the bills and from banks. This has the Russians scared spitless that we will soon go to a two-tiered currency. This will result from a bill currently in the House. Very, very, very, very interesting.
+Hi everybody, I'm beginning to get faxes from people who have gone to their banks and they've got the new $100 bills. The new $100, a $100 bill in the U.S. has been given wide attention. However, listen to this: the former Soviet Union has responded loudest as they use U.S. currency for real commerce there, the ruble being worth less than toilet paper. And this faxer says the thing is the $100 bills now appearing in Russia are, get this, slightly different than the ones we're seeing in early releases of photos of the bills and from banks. This has the Russians scared spitless that we will soon go to a two-tiered currency. This will result from a bill currently in the House. Very, very, very, very interesting.
 
 All right, I'm going to begin on a lighter note and go to a heavier note because if I don't do that, we'll never get any of the lighter stuff in because of what's going on, of course, in Montana. Now, first of all, I want to one more time. I'm going to say this: the telephone company has been really bending over backwards to pull out all the stops across the country, AT&T, to get us the first truly toll-free international line in the country, and they are close, very, very close. It might even be working. They have not notified us of that fact, but I want to give out the number again, and instruct anybody anywhere else in the world how to try to dial us internationally. Please try. Call your operator, or in one way or the other, get the AT&T USA Direct Access number. Dial that, and you'll get a dial tone. When you get that dial tone, dial our international 800 number and try it. It is 1-800-893-0903. Now I don't know whether you've got to put the one in front of that or not. This is all very experimental. There has never been such a thing before, and in fact there may not be now. But I would like you to give it a try. If you're anywhere in the world, dial the USA Direct AT&T USA Direct Access number, get a dial tone, and then call our 800 number, 800-893-0903. And one of these days, it's going to start working. They're going to get it. They're working on software and hardware, and who knows? One of these mornings, I'm going to be surprised.
 
@@ -1182,7 +1182,7 @@ Now, now, but let's wait a minute. Here, you're lumping taxes.
 Well, I'll tell you why. Because how do you think the roads get there?
 
 [01:33:12] Caller 10 (recording):  
-Do you do you? Well, in this state, we pay fifty-two cents a gallon for every gallon of gas or diesel fuel that we put into our automobiles. I don't know what it is in your state.
+Do you do you? Well, in this state, we pay 52¢ a gallon for every gallon of gas or diesel fuel that we put into our automobiles. I don't know what it is in your state.
 
 [01:33:23] Art Bell (recording):  
 Well, in every state, sir, and I presume in Montana, you do have interstate highways. Do you not?
@@ -1404,7 +1404,7 @@ Here's the deal, and here's the lead-in, and it's this important. Five years ago
 Yes, oh, of course.
 
 [01:44:21] Caller 11 (Richard):  
-All right. He came out of retirement, 96 years old, to write a review of that book for the Spotlight. Even though they'd already previously reviewed it, said it's a masterful analysis of the IRS code. As a result, about a year later, when my mother had to pay a large, or was told by the IRS she had to pay a large capital gains tax, meaning about forty thousand dollars, and also to the state of California, she wrote the checks. And I said, Mother, what are you doing? We've been over this already. Sorry, you're not liable for that. She stopped payment. A little too late for California. They got the check. The IRS smelled blood because they got a check that now was stop payment. So they've been after. First thing they told her was that they were had a lien on her property, knowing that in about 1986, a congressman who was interviewed, who's interviewing the IRS, came out and told the press, "Listen, they just told me they operate a 90% bluff." I called the county. No lien. False report. Next thing, they then start adding on up to finally within the last few months about 32 or so thousand dollars in penalties, et cetera, et cetera.
+All right. He came out of retirement, 96 years old, to write a review of that book for the Spotlight. Even though they'd already previously reviewed it, said it's a masterful analysis of the IRS code. As a result, about a year later, when my mother had to pay a large, or was told by the IRS she had to pay a large capital gains tax, meaning about $40,000, and also to the state of California, she wrote the checks. And I said, Mother, what are you doing? We've been over this already. Sorry, you're not liable for that. She stopped payment. A little too late for California. They got the check. The IRS smelled blood because they got a check that now was stop payment. So they've been after. First thing they told her was that they were had a lien on her property, knowing that in about 1986, a congressman who was interviewed, who's interviewing the IRS, came out and told the press, "Listen, they just told me they operate a 90% bluff." I called the county. No lien. False report. Next thing, they then start adding on up to finally within the last few months about 32 or so thousand dollars in penalties, et cetera, et cetera.
 
 [01:45:33] Art Bell:  
 Yes.
@@ -1416,7 +1416,7 @@ My brother, who is her certify or excuse me, her power of attorney.
 Yes.
 
 [01:45:39] Caller 11 (Richard):  
-Finds out does Leroy's course and serves the notice and lien, and Shepard does all the steps, and winds up by getting a warrant check for seventy two thousand seven hundred seventy seven dollars, which he sends off to them. When the manure hit the air conditioner at the beginning of this week, we're thinking, " oh, are they going to come for us?" What came instead was a letter from the IRS to my mother today saying, "We are crediting your overpayment, the extra ten dollars beyond what you owed us, to some other account." We know nothing because this is the first they've ever said it about anything. She's already stopped filing, and it's gone. These things work.
+Finds out does Leroy's course and serves the notice and lien, and Shepard does all the steps, and winds up by getting a warrant check for $72,777, which he sends off to them. When the manure hit the air conditioner at the beginning of this week, we're thinking, " oh, are they going to come for us?" What came instead was a letter from the IRS to my mother today saying, "We are crediting your overpayment, the extra $10 beyond what you owed us, to some other account." We know nothing because this is the first they've ever said it about anything. She's already stopped filing, and it's gone. These things work.
 
 [01:46:27] Art Bell:  
 Oh well, look, there may be a lot of legal maneuvering that does work. I'm not suggesting it doesn't. I really don't know, and
@@ -1524,10 +1524,10 @@ Yeah, they've literally wanted to hang, and apparently on this, how they caught 
 Yes,
 
 [01:49:32] Caller 12:  
-It was a sting operation, is what it was. They were passing bogus money orders. They probably just type them up either on a computer or something. This last one, I guess, was for. From what I understand, it was like a bogus money order for a million dollars.
+It was a sting operation, is what it was. They were passing bogus money orders. They probably just type them up either on a computer or something. This last one, I guess, was for. From what I understand, it was like a bogus money order for $1 million.
 
 [01:49:47] Art Bell:  
-Million dollars. I know they offered a million dollars in ransom if somebody would bring them. Was it your county prosecutor?
+$1 million. I know they offered $1 million in ransom if somebody would bring them. Was it your county prosecutor?
 
 [01:49:56] Caller 12:  
 Yeah, and you know, there's a lot of people they want to, and of course they've been they've issued, and this is not a common thing. They've issued warrants for the arrest because they want to arrest, try, and then hang or execute not just the county prosecutors, the district attorneys in Musselshell County, they also have threatened the sheriffs and things of that nature.
@@ -1781,7 +1781,7 @@ I asked the two people running for sheriff what their oath of office was, and th
 All right. Look, I'm going to have to break it off there. Thank you very much for the call, and we'll be back with more from Montana and the nation. You're listening to Wide Open, Unscreened, Live Talk Radio from the High Desert. I'm Art Bell.
 
 [02:04:26] Art Bell:  
-Got another good fax from Montana here. I'll read you in a moment. Good morning, everybody. It's good to be here. It is a kind of a wild night, second one in a row. Mostly talking about what's going on in Montana. Back to it in just a moment. Dear Art, this is Nick in Billings, Montana. I'm a native Montanan. I come from a ranching background, and I'm a gun owner. I grew up in eastern Montana, about 100 miles from where all this is going on, Montanans are very independent. We prize this trait in ourselves and others. I don't care if someone wants to belong to a militia. I don't care if someone wants to call himself a free man. America is a free country. They can believe whatever makes them happy. However, when their freedom begins to threaten my freedom, or my neighbors', I begin to care. This little group of free men have been threatening local officials and private citizens for over a year. They've issued their own arrest warrants for dozens of people, on film. he emphasizes that bold type. On film, their leader has stated they're authorized to shoot anyone who resists them. About a month ago, they tried to buy over a million dollars worth of weapons and ammunition. Only reason they didn't get the arms is they tried to pay for it with their make-believe money. The gun dealer preferred to be paid in real money. Your listener in Los Angeles can believe in conspiracies if he wants, but I don't want heavily armed people in my backyard who believe that they have the right to shoot anyone who disagrees with them. This is what it's all about. Sincerely, Nick in Billings, Montana, west of the Rockies, you're on the air. Hello.
+Got another good fax from Montana here. I'll read you in a moment. Good morning, everybody. It's good to be here. It is a kind of a wild night, second one in a row. Mostly talking about what's going on in Montana. Back to it in just a moment. Dear Art, this is Nick in Billings, Montana. I'm a native Montanan. I come from a ranching background, and I'm a gun owner. I grew up in eastern Montana, about 100 miles from where all this is going on, Montanans are very independent. We prize this trait in ourselves and others. I don't care if someone wants to belong to a militia. I don't care if someone wants to call himself a free man. America is a free country. They can believe whatever makes them happy. However, when their freedom begins to threaten my freedom, or my neighbors', I begin to care. This little group of free men have been threatening local officials and private citizens for over a year. They've issued their own arrest warrants for dozens of people, on film. he emphasizes that bold type. On film, their leader has stated they're authorized to shoot anyone who resists them. About a month ago, they tried to buy over $1 million worth of weapons and ammunition. Only reason they didn't get the arms is they tried to pay for it with their make-believe money. The gun dealer preferred to be paid in real money. Your listener in Los Angeles can believe in conspiracies if he wants, but I don't want heavily armed people in my backyard who believe that they have the right to shoot anyone who disagrees with them. This is what it's all about. Sincerely, Nick in Billings, Montana, west of the Rockies, you're on the air. Hello.
 
 [02:06:48] Caller 14 (Bob):  
 Yes, this is Bob from Helena, Montana, the capital. I work with constitutional law and natives of the state and everything. And I think you're using a good common approach on this. I think you should emphasize too. Last night, that Washington State militia leader said that they're not following what the militia believes in, even. And here's another little side on that. Last fall, the local police and sheriff brought in the head of the Montana militia from western Montana to advise them what to do with these freemen. He went into the freemen's area, and they absolutely do not believe in the law, as you know, state and federal. So he came out and advised the law enforcement people to cut off electricity and to get them out that way, right? And they were so upset in the Freeman that they put a warrant out on him, like they did everyone else.
@@ -1925,7 +1925,7 @@ Yes,
 Not agreeing with that. But well,
 
 [02:14:37] Art Bell:  
-On film, their leader has stated they are authorized to shoot anyone who resists them. They tried to buy a million dollars worth of weapons and ammo with a bad check.
+On film, their leader has stated they are authorized to shoot anyone who resists them. They tried to buy $1 million worth of weapons and ammo with a bad check.
 
 [02:14:48] Caller 15 (Mike):  
 Yes, I don't, I don't, I don't agree with that either. You don't, as far as bad checks go, that's wrong.
@@ -2353,7 +2353,7 @@ It says it was made in nineteen forty-seven.
 Forty-seven, really?
 
 [02:40:46] Caller 22:  
-Yeah, and I got it for a hundred dollars.
+Yeah, and I got it for $100.
 
 [02:40:48] Art Bell:  
 Well, I used to have. I used to own a couple of National transceivers. You know, transmitter and receiver. Yes. Uh huh.
@@ -2371,7 +2371,7 @@ And it's really a nice, nice little radio. That's what I'm listening to you on.
 Well, excellent. It's a good radio. It's I had it. It was the NCX series. Yes. Is that what yours is?
 
 [02:41:11] Caller 22:  
-Yeah, it's that series, but I don't think the guy realized what he had, and you know, for a hundred bucks, I had to buy it. You know, it worked. I plugged it in, and it's really got a good tone to it. It's got you can put earphones on it and everything. It's really a nice radio.
+Yeah, it's that series, but I don't think the guy realized what he had, and you know, for 100 bucks, I had to buy it. You know, it worked. I plugged it in, and it's really got a good tone to it. It's got you can put earphones on it and everything. It's really a nice radio.
 
 [02:41:28] Art Bell:  
 Well, you bring back memories to me, my friend.

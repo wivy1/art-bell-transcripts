@@ -243,7 +243,7 @@ The whole field of directed energy has, in fact, been looked at for several deca
 However, of the weapons, I'm trying to get a sense of how much you know that you can't talk about. So, of the weapons that we're able to talk about, and and considering your field of knowledge in its totality, what percentage can you not talk about?
 
 [00:29:07] John B. Alexander:  
-I would say less than five percent.
+I would say less than 5%.
 
 [00:29:11] Art Bell:  
 Less than five.

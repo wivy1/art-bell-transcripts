@@ -1249,7 +1249,7 @@ Thank you. I interview frequently, Father Malachi Martin. Mhm. You know Malachi 
 Sure.
 
 [01:52:16] Art Bell:  
-He says, Brad, and this really is frightening, that in the area that he presides over in the Northeast and New York City, and surrounding area, there is in recent years, an 800 percent increase in the amount of possession and evil. I mean, possession that actually gets to his level, 800 percent. That's a big, big increase. Too much for my taste in evil. Just very recently. How do you react to that?
+He says, Brad, and this really is frightening, that in the area that he presides over in the Northeast and New York City, and surrounding area, there is in recent years, an 800% increase in the amount of possession and evil. I mean, possession that actually gets to his level, 800%. That's a big, big increase. Too much for my taste in evil. Just very recently. How do you react to that?
 
 [01:52:52] Brad Steiger:  
 Well, you know, again, that that seems like an extraordinary high percentage. But I think a few years ago, I would have probably laughed and pooh-poohed that. And evil is only a concept. It's only a state of mind. But again, as we proceed, and even though we're cockeyed optimists, we do become pragmatic optimists, and we recognize and we learn through sometimes painful experience that evil does exist.

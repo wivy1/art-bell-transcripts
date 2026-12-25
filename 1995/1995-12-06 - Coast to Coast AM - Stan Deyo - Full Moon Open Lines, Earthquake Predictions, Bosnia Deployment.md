@@ -293,7 +293,7 @@ In Seattle. Yes, sir. This is Steve, the programmer up here, and I have a quicke
 Okay.
 
 [00:40:02] Caller 6 (Steve):  
-This was very interesting. I didn't get burned, but I guess about six hundred thousand dollars worth of people did. We had a company come up here, set up a little computer shop, and advertised the best prices in town. And turn around in about six weeks, I would guess, is how long that they were in business. Took all the deposits for the orders and then split town. I guess here a couple days ago.
+This was very interesting. I didn't get burned, but I guess about $600,000 worth of people did. We had a company come up here, set up a little computer shop, and advertised the best prices in town. And turn around in about six weeks, I would guess, is how long that they were in business. Took all the deposits for the orders and then split town. I guess here a couple days ago.
 
 [00:40:28] Art Bell:  
 Sir, that's called crime.
@@ -2371,7 +2371,7 @@ Radio Free America.
 Hey, hey.
 
 [02:37:25] Caller 39 (Radio Free America):  
-Fifty-one percent approve of Clint's handling, huh?
+51% approve of Clint's handling, huh?
 
 [02:37:28] Art Bell:  
 That's what it says.

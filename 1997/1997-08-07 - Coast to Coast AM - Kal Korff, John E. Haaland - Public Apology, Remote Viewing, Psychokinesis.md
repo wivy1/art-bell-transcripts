@@ -884,7 +884,7 @@ And the first of all, you look is it robust? Is it replicable? And is it somethi
 How replicable is it?
 
 [01:03:52] John E. Haaland:  
-Well, and that is like I said, it's a low percentage, like fifteen to thirty percent.
+Well, and that is like I said, it's a low percentage, like 15 to 30%.
 
 [01:03:58] Art Bell:  
 Well, yeah, but you're saying now, if I have it straight, I think I do now that fifteen to thirty percent of the time, you can do something that has a chance of one in a billion of occurring.
@@ -1100,7 +1100,7 @@ Well, that's another one of those big questions. That it does work, and it does 
 That's right.
 
 [01:38:24] John E. Haaland:  
-Over sixty percent by chance. That'll be and so that's where if you really look at it, you'll begin to see the impact. Now, a couple of things you'll learn right away is intention is a fickle thing. Intention can be
+Over 60% by chance. That'll be and so that's where if you really look at it, you'll begin to see the impact. Now, a couple of things you'll learn right away is intention is a fickle thing. Intention can be
 
 [01:38:41] Art Bell:  
 That's true
@@ -1346,7 +1346,7 @@ Yeah, very interesting, Doctor. Relax again. We're at the top of the hour. I wou
 1-800-825-5033. This is the CBC Radio Network.
 
 [02:03:09] Art Bell:  
-That's exactly who we are. Good morning. I'm Art Bell. My guest. My guest is an amazing man, Dr. John Haaland. He's working in areas that I've, frankly, never even imagined. The mind switch. Well, we're going to catch up with Dr. Haaland in a moment. All right. As we go back to Dr. Haaland, just a couple of faxed items. As a matter of fact, we'll just go with one right now, Dr. Haaland. To put your statement of twenty to thirty percent right out of one in a billion chance. To put this in perspective, if a person was able to win the California Super Lotto, that is one in eighteen million chance. Only one percent of the time, it would be the most publicized, investigated event of the entire century. Is that a fair comment?
+That's exactly who we are. Good morning. I'm Art Bell. My guest. My guest is an amazing man, Dr. John Haaland. He's working in areas that I've, frankly, never even imagined. The mind switch. Well, we're going to catch up with Dr. Haaland in a moment. All right. As we go back to Dr. Haaland, just a couple of faxed items. As a matter of fact, we'll just go with one right now, Dr. Haaland. To put your statement of 20 to 30% right out of one in a billion chance. To put this in perspective, if a person was able to win the California Super Lotto, that is one in eighteen million chance. Only 1% of the time, it would be the most publicized, investigated event of the entire century. Is that a fair comment?
 
 [02:04:11] John E. Haaland:  
 Yes.

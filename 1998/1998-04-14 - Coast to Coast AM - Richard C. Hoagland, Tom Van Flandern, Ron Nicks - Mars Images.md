@@ -929,7 +929,7 @@ And all that. Yes. And you asked me how confident I was.
 That's right.
 
 [01:53:59] Ron Nicks:  
-And I said, "Oh, you know, I gave you a 90 percent, something like that."
+And I said, "Oh, you know, I gave you a 90%, something like that."
 
 [01:54:03] Art Bell:  
 Sure.

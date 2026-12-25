@@ -36,7 +36,7 @@ The KGB was never dismantled in Russia. KGB has been reorganized three times in 
 What are the odds of that, by the way, of Zhirinovsky coming to power? What odds would you give it?
 
 [00:04:53] Don McAlvany:  
-Might give about 90 percent.
+Might give about 90%.
 
 [00:04:55] Art Bell:  
 Oh my!
@@ -386,7 +386,7 @@ Walk into Washington with arms. I mean-
 I agree with you, Don. But what's happening around the country? Here's what I want to finish up with. A lot of people are starting to talk about militias. A lot of people are beginning to talk about action and things that I would think would interest the ATF greatly. As they move one way, a lot of Americans are moving the other way, and there's going to be a clash.
 
 [00:48:07] Don McAlvany:  
-We're moving towards a major confrontation. Or there are a lot of people across the country that I think, for good reason, are getting very angry as they see the Constitution just torn up and thrown away. As they see seizures and forfeitures. Last year, the government seized property and assets from 250,000 Americans at 5,000 a week, over a billion dollars worth of houses, cars, businesses, real estate, bank accounts, you name it. As they see the Randy Weaver, Waco, Donald Scott type things, where the government just runs roughshod over people, and if you raise a finger in objection, they can shoot you or burn you or gas you, whatever. There are there's a lot of there's a lot of anger that is growing across the land. I am sensing it as well.
+We're moving towards a major confrontation. Or there are a lot of people across the country that I think, for good reason, are getting very angry as they see the Constitution just torn up and thrown away. As they see seizures and forfeitures. Last year, the government seized property and assets from 250,000 Americans at 5,000 a week, over $1 billion worth of houses, cars, businesses, real estate, bank accounts, you name it. As they see the Randy Weaver, Waco, Donald Scott type things, where the government just runs roughshod over people, and if you raise a finger in objection, they can shoot you or burn you or gas you, whatever. There are there's a lot of there's a lot of anger that is growing across the land. I am sensing it as well.
 
 Of course, the government knows it as well, and I think this is why they are moving so rapidly to implement the crime control bill. And I do believe that Bill Clinton hasn't signed it because he's adding a lot of other measures to it, and those those will go through when it's when the final final copy comes out. They are moving rapidly. The the black helicopters that are seen all over the country now, and I'm sure you've probably had programs and have talked about it. The-
 
@@ -545,7 +545,7 @@ Get out of debt. Get liquid as rapidly as you can. You want to reduce your debt 
 I agree.
 
 [01:02:10] Don McAlvany:  
-Avoid the bond market. You want to have probably no more than 25% of percent of your assets in real estate. There is a service which we use where you can get a good reading on your bank, S&L, or insurance company. It's - they'll give you an A, B, C, D, E, F rating, and I think it's for fifteen bucks. And if you come back C-minus, D, E, U, F, you need to get out of that bank, S&L, insurance company to a stronger institution. You can call the same eight hundred number and you can get the newsletters out, and you can get that. I would.
+Avoid the bond market. You want to have probably no more than 25% of percent of your assets in real estate. There is a service which we use where you can get a good reading on your bank, S&L, or insurance company. It's - they'll give you an A, B, C, D, E, F rating, and I think it's for 15 bucks. And if you come back C-minus, D, E, U, F, you need to get out of that bank, S&L, insurance company to a stronger institution. You can call the same eight hundred number and you can get the newsletters out, and you can get that. I would.
 
 [01:02:40] Art Bell:  
 What about hard currency, gold?

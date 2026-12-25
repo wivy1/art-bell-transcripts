@@ -1003,7 +1003,7 @@ Yeah, I support an orphanage there and in Peru. Vida, a very fine organization. 
 South Korea,
 
 [01:40:32] Dannion Brinkley:  
-Yeah, South Korea and North Korea, and that money was just created. They just invented that money from nowhere to stabilize these countries. And look where Tokyo is with 90 percent devaluation in real estate. And I write about it. This is twenty-two years ago. Yeah, here it is, just like as you see in The Quickening. Well, here it is. What do we do? Do we run to the highlands? No.
+Yeah, South Korea and North Korea, and that money was just created. They just invented that money from nowhere to stabilize these countries. And look where Tokyo is with 90% devaluation in real estate. And I write about it. This is twenty-two years ago. Yeah, here it is, just like as you see in The Quickening. Well, here it is. What do we do? Do we run to the highlands? No.
 
 [01:41:00] Art Bell:  
 If it's true, what shall we do?

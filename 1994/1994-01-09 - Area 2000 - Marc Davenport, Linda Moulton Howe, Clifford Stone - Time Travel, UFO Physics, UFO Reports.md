@@ -1007,7 +1007,7 @@ All right, Fritz, listen on the radio, please. He loves to ask everybody about t
 [01:35:16] Marc Davenport:  
 Well, I'll tell you. A lot of people who have studied Billy Meier's photographs have been baffled by how he could fake them, and I think possibly the reason for that is is maybe they aren't faked. Some some pretty high-powered photographic experts have failed to show how he could have faked these things, especially since the man only has one arm and he's you know he doesn't have you know.
 
-Steven Spielberg's people looked at these photographs and said, " Yes, we can duplicate them. It will cost about fifty thousand dollars a piece."
+Steven Spielberg's people looked at these photographs and said, " Yes, we can duplicate them. It will cost about $50,000 a piece."
 
 So if he's doing this with a Polaroid camera in one arm by himself with very little funds, then he's more of a genius than than we know. So I think that we should take a very serious look at these. I think they could well be genuine.
 

@@ -551,7 +551,7 @@ How soon?
 Now we're looking at high winds beginning in about four and a half to six years, as I mentioned last time we spoke. It'll take me, so I take about another year to complete our study, and weather changes already are beginning. As you know, a year ago they started. We're going to see bacteriological changes here quickly.
 
 [01:05:22] Art Bell:  
-Oh, you know what's interesting? You should mention that because another news story that popped up a couple of days ago on Reuters was our government has suddenly cut loose with about 250 million dollars, a quarter billion dollars, to establish 12 early warning centers for new disease around the world, Major. There's a quarter billion dollars, serious amount of money to cut loose with in times like these. Early warning centers for disease, and they're going to be looking for new stuff popping up. And I said at the time, these guys have got to know something we don't.
+Oh, you know what's interesting? You should mention that because another news story that popped up a couple of days ago on Reuters was our government has suddenly cut loose with about $250 million, $0.25 billion, to establish 12 early warning centers for new disease around the world, Major. There's $0.25 billion, serious amount of money to cut loose with in times like these. Early warning centers for disease, and they're going to be looking for new stuff popping up. And I said at the time, these guys have got to know something we don't.
 
 [01:05:57] Edward A. Dames:  
 Well, I worked with those guys, and most of them are virologists. Unfortunately, viruses get most of the money these days. But there are other things, other changes. Bacteria, people, there's a lot of species of bacteria. They they mutate a little bit faster than viruses, and we are not going to be. We as civilized industrial nations are not going to be able to keep up with the kinds of epidemics and pandemics that spring up. We're not going to be able to to produce vaccines fast enough. They're going to outrun our ability to research them, and chase them with vaccines. So we're looking at epidemics and pandemics too.
@@ -1098,7 +1098,7 @@ Yeah, they do. And not only is intensive work-wise, it changes their lives forev
 Major, do you accept anybody, or is there some sort of litmus test or test that you apply to those who would wish to take training with you?
 
 [01:50:14] Edward A. Dames:  
-There is the training. The training is expensive. It's forty-five hundred dollars, so that limits a lot of people. But our general litmus test is that a student must be diligent, competent, and patient. That's all we need.
+There is the training. The training is expensive. It's $4,500, so that limits a lot of people. But our general litmus test is that a student must be diligent, competent, and patient. That's all we need.
 
 [01:50:34] Art Bell:  
 Are there a lot of people who don't make it through?

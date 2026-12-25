@@ -161,7 +161,7 @@ Dr. John von Neumann, Ph.D. in mathematics, actually was born in Hungary and he 
 Now, I said world political stage for us at this time. This was 1943, and I think that our ships were going down one after the other, weren't they?
 
 [00:12:56] Al Bielek:  
-True. 90 percent. They were being sunk and sunk and sunk. 90 percent of our shipping was being sunk going across Atlantic.
+True. 90%. They were being sunk and sunk and sunk. 90% of our shipping was being sunk going across Atlantic.
 
 [00:13:02] Art Bell:  
 And people should try to imagine that half of all the shipping that we sent didn't make it. Torpedoes, generally, right? Now.
@@ -1403,7 +1403,7 @@ Yeah, please, please don't quote it to me.
 That there are says that there's many among them, or there will be, or they will be there, and.
 
 [01:43:46] Art Bell:  
-What do you figure? About ten percent of them called me.
+What do you figure? About 10% of them called me.
 
 [01:43:49] Caller 13 (Stephen):  
 No, well, it does mention also then that there's some were there. That then at that time, and basically it says that if you say that there is no Christ or Christ not God, come to her. That you join the ranks, right?
@@ -1964,7 +1964,7 @@ Approximately 9:20 p.m. on Wednesday evening, and I live only about a half mile 
 And what did you see on the bottom of it?
 
 [02:15:34] Unknown Speaker 2 (recording):  
-The entire bottom of the craft was glowing with a white light. It wasn't a bright light that shone down to the ground. It was more just a very bright white glow, except for the center section. There was a circular area in the center that comprised about thirty percent of the diameter of the disc, and that center section was black.
+The entire bottom of the craft was glowing with a white light. It wasn't a bright light that shone down to the ground. It was more just a very bright white glow, except for the center section. There was a circular area in the center that comprised about 30% of the diameter of the disc, and that center section was black.
 
 [02:16:08] Art Bell:  
 The center section was black. Holy mackerel!

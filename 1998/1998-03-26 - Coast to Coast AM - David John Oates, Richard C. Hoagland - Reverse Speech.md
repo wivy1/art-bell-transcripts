@@ -1999,7 +1999,7 @@ Okay, that's fine. Well, let's just.
 And I'm kind of curious whether everybody else is hearing this as I'm hearing it, or whether it's just me.
 
 [02:04:26] David John Oates:  
-Right. I heard a clear offer. If it's all for, see, this comes down to this comes down to the very clear need for total accuracy in this, and I am so conservative in my documentation. I mean, I really, really am. I would must throw out at least sixty to seventy percent of the reversals that I initially hear. I want to make absolutely sure that what I hear, I can at least stake my reputation on.
+Right. I heard a clear offer. If it's all for, see, this comes down to this comes down to the very clear need for total accuracy in this, and I am so conservative in my documentation. I mean, I really, really am. I would must throw out at least 60 to 70% of the reversals that I initially hear. I want to make absolutely sure that what I hear, I can at least stake my reputation on.
 
 [02:05:00] Art Bell:  
 Hear, hear.

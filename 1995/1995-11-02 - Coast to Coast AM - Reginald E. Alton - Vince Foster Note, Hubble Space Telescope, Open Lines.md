@@ -22,7 +22,7 @@ Now on to the news of the day. In Miami, I'm sure you've heard another school bu
 
 And NBC ran a pretty interesting piece from some fellow who said what we really need, and he pointed to the O.J. chase and all the other chases that have occurred-the low-speed and high-speed chases-that when carried live by, for example, any large market station, particularly in L.A., they have more chases than anybody else, and it's a big ratings grabber. And so the television stations send up helicopters, and we all get to see the car chase-a bird's-eye view-and it gets incredible ratings. And so this guy was on NBC saying what we need is a car chase channel, a channel devoted to nothing else but car chases, taking feeds from all over the country, wherever the current chase might be going on, and then later at night or in you know you got to cover 24 hours. I mean a car chase channel has to be a 24 hour channel, so that in slack times they could replay great chases or the greatest chases or the earlier in the day chases or whatever. You know, it would be. I'll bet it would be an instant hit.  
 
-Many years ago, before the genesis of the idea appeared anywhere else, I suggested on the air in Las Vegas, to the 13 Western states, that somebody could make a million dollars if only they would start something called the Science Fiction Channel. And I said, I just gave somebody a million dollar idea. It was about three years later. Lo and behold, along comes the Science Fiction Channel. I'm still cringing about that one. But you know, you just spill your guts here on the air, so I thought it'd be a cool idea. All the best science fiction. Now we've got it. So anyway, this one went national. I didn't do it. The Car Chase Channel. What do you folks say? Thumbs up or thumbs down? Now, before you say thumbs down, what a terrible thing to have on television. Answer truthfully. Would you watch? That's the only question that really counts. Would you watch? Because if you would watch, well, people would sponsor. I wonder what kind of sponsors you see. What would you get for a car chase channel? Tire companies, maybe. Armor-plated, bullet-resistant tires, bulletproof glass. Oh, there, that's a good one. Bulletproof glass for the rear window. I don't know. The car chase channel. I suppose the the makers of that. What do you call that thing? Put on the steering wheel so that you can't steal it. They'd probably sponsor it. Car alarm systems? They'd go for it. Cars generally involved in a chase really want to get away. You need some horsepower. You know that kind of thing. I don't know.  
+Many years ago, before the genesis of the idea appeared anywhere else, I suggested on the air in Las Vegas, to the 13 Western states, that somebody could make $1 million if only they would start something called the Science Fiction Channel. And I said, I just gave somebody a million dollar idea. It was about three years later. Lo and behold, along comes the Science Fiction Channel. I'm still cringing about that one. But you know, you just spill your guts here on the air, so I thought it'd be a cool idea. All the best science fiction. Now we've got it. So anyway, this one went national. I didn't do it. The Car Chase Channel. What do you folks say? Thumbs up or thumbs down? Now, before you say thumbs down, what a terrible thing to have on television. Answer truthfully. Would you watch? That's the only question that really counts. Would you watch? Because if you would watch, well, people would sponsor. I wonder what kind of sponsors you see. What would you get for a car chase channel? Tire companies, maybe. Armor-plated, bullet-resistant tires, bulletproof glass. Oh, there, that's a good one. Bulletproof glass for the rear window. I don't know. The car chase channel. I suppose the the makers of that. What do you call that thing? Put on the steering wheel so that you can't steal it. They'd probably sponsor it. Car alarm systems? They'd go for it. Cars generally involved in a chase really want to get away. You need some horsepower. You know that kind of thing. I don't know.  
 
 Anyway, very serious quickening news. The Philippines. Here's one to scare you. Typhoon Angela has had wind gusts to 230 miles per hour. You see, in the Pacific, these storms have a lot more ocean to go across, and so they build bigger, and it is looking as though the eye is going to pass right across the Philippines. Early Thursday, Angela was centered about 270 miles east of Manila, moving west at 12 miles an hour. And so I'm sure that it has already done it. 15,000 houses so far destroyed or damaged, and about 135,000 people were evacuated. So, can you imagine wind gusts of 230 miles an hour? Sustained winds at 180 miles an hour. That's absolutely incredible! Incredible.  
 
@@ -1195,19 +1195,19 @@ Rochester, blazing into Connecticut. Absolutely excellent.
 But of course, there is some fading, and it's discouraging.
 
 [01:20:59] Art Bell:  
-Well, one way I'll tell you what, you may remember from when you were on Kauai, I advertised something called the Select-A-Tenna. Yes. It will cut out ninety percent of the fading.
+Well, one way I'll tell you what, you may remember from when you were on Kauai, I advertised something called the Select-A-Tenna. Yes. It will cut out 90% of the fading.
 
 [01:21:11] Caller 15:  
 And it's called Selective.
 
 [01:21:13] Art Bell:  
-It's called Select-A-Tenna. It's like fifty-four dollars and something or another.
+It's called Select-A-Tenna. It's like $54 and something or another.
 
 [01:21:17] Caller 15:  
 Right.
 
 [01:21:17] Art Bell:  
-And I guarantee ninety percent of the fading will be gone. It's amazing.
+And I guarantee 90% of the fading will be gone. It's amazing.
 
 [01:21:23] Caller 15:  
 Well, that's great. I was going to ask you how I could encourage local stations or in the stations in the area to carry a program because we sure need a breath of fresh air.
@@ -1437,7 +1437,7 @@ Yes, sir.
 Ah, okay. You were talking earlier about this FBI tapping phones. I didn't catch whole deal. You kind of faded out on that. What was the deal on that now?
 
 [01:41:45] Art Bell:  
-Okay, well it's simple. They, they are seeking permission, congressionally, to be able to tap in, in major cities across the nation about one percent of the phone lines, or about one in one hundred phone conversations.
+Okay, well it's simple. They, they are seeking permission, congressionally, to be able to tap in, in major cities across the nation about 1% of the phone lines, or about one in one hundred phone conversations.
 
 [01:42:05] Caller 16 (Mark):  
 Are you sure this isn't the KGB? We're, we're moving so close to such a socialist society. It's pathetic.
@@ -2019,7 +2019,7 @@ We have finally gotten out of it as of this fall because we were chased by certa
 Huh. Now, a couple of questions. First of all, let's say those people weren't shooting at you, and you had stayed in business. How lucrative a business is wild mushroom harvesting? In other words, how much money can you make?
 
 [02:03:19] Caller 23:  
-Quite frankly, and quite honestly, in the six years we were involved, we had days where both of us brought, sold our mushrooms for over seventeen hundred dollars.
+Quite frankly, and quite honestly, in the six years we were involved, we had days where both of us brought, sold our mushrooms for over $1,700.
 
 [02:03:32] Art Bell:  
 A day?

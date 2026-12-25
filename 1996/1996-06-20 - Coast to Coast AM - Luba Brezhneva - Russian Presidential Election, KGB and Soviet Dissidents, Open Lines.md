@@ -205,13 +205,13 @@ Depends. It depends if you are wealthier, you have one lifestyle. If you are poo
 Well, let let us talk about poor because I guess there are very few, very few rich and many poor.
 
 [00:28:34] Luba Brezhneva:  
-Yes, as far as I know, we have only there about three, probably five percent of the very wealthy people.
+Yes, as far as I know, we have only there about 3, probably 5% of the very wealthy people.
 
 [00:28:43] Art Bell:  
 We'll see.
 
 [00:28:44] Luba Brezhneva:  
-And twenty, probably twenty-six or something like that, are surviving in some indifferent way. But about seventy percent of people are poor. There, Russian people are, you know, that right now are dying out. For eight newly born,
+And twenty, probably twenty-six or something like that, are surviving in some indifferent way. But about 70% of people are poor. There, Russian people are, you know, that right now are dying out. For eight newly born,
 
 [00:29:04] Art Bell:  
 I know

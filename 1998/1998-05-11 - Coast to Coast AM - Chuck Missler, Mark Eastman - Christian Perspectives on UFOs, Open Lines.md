@@ -1087,7 +1087,7 @@ Based on the understanding in 1953, they believed that the ancient atmosphere wa
 Right.
 
 [01:27:48] Mark Eastman:  
-When he did his experiment the second time, he did indeed produce the two amino acids. But, and I was taught this in college, and I was convinced, okay, if he made amino acids, then you know life can happen by chance. However, when you look at what he produced 87 percent tar. We're talking asphalt. Right. 13 percent of what he produced are carboxylic acids, roughly 13 percent carboxylic acids, which are chemicals that will poison enzymes. If Stanley Miller had drank the solution that created, he would have met his creator within six minutes because the carboxylic acids will irreversibly bind to enzymes, causing instant death.
+When he did his experiment the second time, he did indeed produce the two amino acids. But, and I was taught this in college, and I was convinced, okay, if he made amino acids, then you know life can happen by chance. However, when you look at what he produced 87% tar. We're talking asphalt. Right. 13% of what he produced are carboxylic acids, roughly 13% carboxylic acids, which are chemicals that will poison enzymes. If Stanley Miller had drank the solution that created, he would have met his creator within six minutes because the carboxylic acids will irreversibly bind to enzymes, causing instant death.
 
 [01:28:30] Art Bell:  
 Yeah, but he did nevertheless create some amino acids.
@@ -1111,13 +1111,13 @@ Now, what Stanley Miller made was equal portions-50% left and 50% right-handed a
 Yes, sir.
 
 [01:29:38] Mark Eastman:  
-But the problem is that you and me and all of the life forms on planet Earth, our amino acids are exclusively of the left-handed type. And so, if you're going to imagine, say, you're going to dip in by chance with a blindfold, and you're going to try to produce a protein, which is a string of amino acids. Every time you reach in to pull out an amino acid, you have a 50 percent chance of grabbing a left or a right-handed amino acid.
+But the problem is that you and me and all of the life forms on planet Earth, our amino acids are exclusively of the left-handed type. And so, if you're going to imagine, say, you're going to dip in by chance with a blindfold, and you're going to try to produce a protein, which is a string of amino acids. Every time you reach in to pull out an amino acid, you have a 50% chance of grabbing a left or a right-handed amino acid.
 
 [01:30:01] Art Bell:  
 Okay,
 
 [01:30:02] Mark Eastman:  
-And so it becomes a mathematical absurdity to assume that you could produce by chance a mixture of from a mixture of 50 percent left and right-handed molecules, amino acids, that you could produce a structure that is pure left-handed proteins.
+And so it becomes a mathematical absurdity to assume that you could produce by chance a mixture of from a mixture of 50% left and right-handed molecules, amino acids, that you could produce a structure that is pure left-handed proteins.
 
 [01:30:19] Chuck Missler:  
 Now, Mark, let me add one thing. You see, the right-handed ones are toxic.

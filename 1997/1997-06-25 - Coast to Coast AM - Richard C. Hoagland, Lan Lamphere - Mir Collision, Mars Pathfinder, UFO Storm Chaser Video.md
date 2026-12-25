@@ -17,7 +17,7 @@ Good morning. And you're right, it is a little tiring back here.
 Yes. Sure.
 
 [00:12:46] Richard C. Hoagland:  
-It's about 99 degrees. The humidity is 95 percent.
+It's about 99 degrees. The humidity is 95%.
 
 [00:12:48] Art Bell:  
 Oh my!
@@ -2138,7 +2138,7 @@ I could tell from your tone of voice,
 Sure,
 
 [02:50:16] Caller 21:  
-That she had no qualifications whatsoever to speak for ugly people. Well, she tried. No, no, no. She tried to foist it off that well, ugly people have to be beautiful from the inside. But let me tell you something. The CNN poll said that 56 percent of men slept with people they didn't even like. So what's inside doesn't mean diddly. Think about it. Think about it.
+That she had no qualifications whatsoever to speak for ugly people. Well, she tried. No, no, no. She tried to foist it off that well, ugly people have to be beautiful from the inside. But let me tell you something. The CNN poll said that 56% of men slept with people they didn't even like. So what's inside doesn't mean diddly. Think about it. Think about it.
 
 [02:50:42] Art Bell:  
 Well, it is of course partially true.

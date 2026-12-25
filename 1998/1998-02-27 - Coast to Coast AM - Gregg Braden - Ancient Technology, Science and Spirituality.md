@@ -665,7 +665,7 @@ Well, when we were there, it's been off limits intermittently. Depends on the po
 Right.
 
 [00:49:04] Gregg Braden:  
-He said, "Let's count the number of layers of silt on top of this." And he said, even if there were times in history where the Nile flooded twice a year, we'd be off by fifty percent. We'd still have some idea of what we're talking about. Well, when we were there in '96, they counted our twenty-two thousand layers of Nile silt on top of this temple. So if we assume one per year, one Nile flood per year, we're talking about twenty-two thousand years. If they're off by fifty percent, it's still eleven thousand years. And that kind of data, the Egyptian archaeologists, they have to look at that.
+He said, "Let's count the number of layers of silt on top of this." And he said, even if there were times in history where the Nile flooded twice a year, we'd be off by 50%. We'd still have some idea of what we're talking about. Well, when we were there in '96, they counted our twenty-two thousand layers of Nile silt on top of this temple. So if we assume one per year, one Nile flood per year, we're talking about twenty-two thousand years. If they're off by 50%, it's still eleven thousand years. And that kind of data, the Egyptian archaeologists, they have to look at that.
 
 [00:49:42] Art Bell:  
 I believe, Gregg, that it that in fact there were prior high, technologically achieving civilizations on Earth that may have come and gone many times. I believe that almost without question.
@@ -913,7 +913,7 @@ Well, in 1953, we discovered what we call our human genetic code, and we discove
 Right, that is true.
 
 [01:02:06] Gregg Braden:  
-Statistics range about 30 percent are used, about 60 percent are unused.
+Statistics range about 30% are used, about 60% are unused.
 
 [01:02:14] Art Bell:  
 I think that's right.
@@ -1231,7 +1231,7 @@ And the increased ultraviolet radiation. I mean, children in Australia are now h
 Uh-huh.
 
 [01:32:03] Art Bell:  
-We are told that there is, I forget now, five to seven percent drop across North America. There will be the scientists tell us X number of cases of glaucoma, a increase in glaucoma, skin cancer, melanoma, that sort of thing, and that would appear to be, for now at least, coming true. What do you know about all of this?
+We are told that there is, I forget now, 5 to 7% drop across North America. There will be the scientists tell us X number of cases of glaucoma, a increase in glaucoma, skin cancer, melanoma, that sort of thing, and that would appear to be, for now at least, coming true. What do you know about all of this?
 
 [01:32:26] Gregg Braden:  
 This is Art. This is a really good example of what this kind of information means. When we first began finding about the ozone breakdown in Antarctica, where it was first noted,

@@ -179,7 +179,7 @@ And they also discover, as Dustin Hoffman discovered in the movie The Graduate, 
 And so, there is-is there any way to imagine or to project how frequently one destructs versus takes the leap and makes it to type one?
 
 [00:30:13] Michio Kaku:  
-Well, I would suspect that even if, like one percent of type zero civilizations make it to type one status-a planetary civilization, a garden of Eden, really, without any racial strife and sectarian national wars-
+Well, I would suspect that even if, like 1% of type zero civilizations make it to type one status-a planetary civilization, a garden of Eden, really, without any racial strife and sectarian national wars-
 
 [00:30:30] Art Bell:  
 Do you imagine the odds to be that tall?
@@ -593,7 +593,7 @@ That's right.
 So, when you project the current rate and it continues exponentially, it might not be as many thousands of years as you're talking about, or will it be?
 
 [01:16:11] Michio Kaku:  
-It'll still be thousands of years because to reach the energy of a star, you might think would take you know millions and millions of years for our economy growing at three percent GNP, a three percent GNP rate would take millions of years to reach the power of a star. But actually, if you do the calculation on a slide rule or a calculator, you'll realize that within about 200 years, we'll obtain planetary power-you know, power to control the atmosphere, power to control earthquakes-and within about 1,000, 2,000 years after that, on an exponential scale of 3%, 3% GNP rising per year, we'll approach the capability of manipulating small stars within that period of time. Okay? So because we are growing exponentially at about 3%, we will have this capability, and you can calculate it. At what point will obtain the ability to manipulate a star? And that point is the point where we can manipulate space and time, because stars do it all the time. Stars can play with space and time, and we will have that kind of power again as we rise up this energy scale at about three percent.
+It'll still be thousands of years because to reach the energy of a star, you might think would take you know millions and millions of years for our economy growing at 3% GNP, a 3% GNP rate would take millions of years to reach the power of a star. But actually, if you do the calculation on a slide rule or a calculator, you'll realize that within about 200 years, we'll obtain planetary power-you know, power to control the atmosphere, power to control earthquakes-and within about 1,000, 2,000 years after that, on an exponential scale of 3%, 3% GNP rising per year, we'll approach the capability of manipulating small stars within that period of time. Okay? So because we are growing exponentially at about 3%, we will have this capability, and you can calculate it. At what point will obtain the ability to manipulate a star? And that point is the point where we can manipulate space and time, because stars do it all the time. Stars can play with space and time, and we will have that kind of power again as we rise up this energy scale at about three percent.
 
 [01:17:16] Art Bell:  
 All right, interesting question for you. As you look back over the last, say, fifty years, have there been, in your opinion, any unnatural jumps?

@@ -3263,7 +3263,7 @@ Uh-huh. And that'll be a big surprise to everyone.
 Well, I don't know. The Cowboys were kind of faltering, so I don't know if it would be that big of a surprise.
 
 [03:08:48] Caller 33 (USA 37 million):  
-Well, there are four winners in the Powerball, and one of them is going to give nearly 90 percent of his portion of it to charity.
+Well, there are four winners in the Powerball, and one of them is going to give nearly 90% of his portion of it to charity.
 
 [03:08:55] Art Bell:  
 No kidding. Now that is very specific. Anything else?

@@ -946,7 +946,7 @@ Yeah, very good. Just makes us keep doing it and showing that we have good inten
 As you listen to what Charles says, how much of it do you absorb?
 
 [01:28:13] Caller 3:  
-I think I can understand. Realistically, probably seventy to eighty percent, and but he really jumps ahead quite fast.
+I think I can understand. Realistically, probably 70 to 80%, and but he really jumps ahead quite fast.
 
 [01:28:21] Art Bell:  
 Uh huh. All right. Thank you very much. First time caller line. You're on the air with Charles Ostman. Hi.
@@ -1069,10 +1069,10 @@ It's really hard to understand where he's coming from and where he's going.
 Well, I think I do sort of grasp it. I like you though, am missing parts of it, but I'm smart enough to know that what I'm hearing is right. What is your understanding? Let, let me ask you, probably
 
 [01:35:26] Caller 5:  
-About ten percent.
+About 10%.
 
 [01:35:27] Art Bell:  
-All right, but I've got a college degree. That ten percent. What does that ten percent tell you? You've just heard
+All right, but I've got a college degree. That 10%. What does that 10% tell you? You've just heard
 
 [01:35:35] Caller 5:  
 Something out of this world.

@@ -3702,7 +3702,7 @@ But I think that you know, you you guys are the right wing is being and and the 
 Wait, wait, whoa, whoa, whoa. There's no distribution of wealth. We don't have. So you keep using these communist terms. We don't have, dear. We don't have a distribution. We don't have a distribution of wealth in America. We have people who earn money.
 
 [03:11:07] Caller 55:  
-Oh, we do have a distrib. It's a mass of wealth in the power of the few. Like the top ten percent control ninety percent of the wealth. Now, what does that mean? It
+Oh, we do have a distrib. It's a mass of wealth in the power of the few. Like the top 10% control 90% of the wealth. Now, what does that mean? It
 
 [03:11:17] Art Bell:  
 Means they're very successful.

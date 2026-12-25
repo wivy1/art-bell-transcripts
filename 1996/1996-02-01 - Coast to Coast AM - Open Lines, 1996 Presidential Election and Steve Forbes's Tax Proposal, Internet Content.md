@@ -1844,7 +1844,7 @@ I actually ran some figures last night to figure out the flat tax.
 Right.
 
 [01:38:15] Caller 20 (Jim):  
-I used thirteen thousand for a married couple or couple, and five thousand dollars per.
+I used thirteen thousand for a married couple or couple, and $5,000 per.
 
 [01:38:22] Art Bell:  
 Thirteen thousand total income.
@@ -1972,7 +1972,7 @@ Understand that?
 Yes.
 
 [01:40:58] Caller 20 (Jim):  
-Left thirteen thousand for a married couple and five thousand dollars per
+Left thirteen thousand for a married couple and $5,000 per
 
 [01:41:02] Art Bell:  
 Child.
@@ -1987,7 +1987,7 @@ Yes.
 And if they were single, I just used $5,000. You know, for a single person, I just they got a five thousand deduction. How? I
 
 [01:41:13] Art Bell:  
-Thought they would get a thirteen thousand dollar.
+Thought they would get a $13,000.
 
 [01:41:15] Caller 20 (Jim):  
 Pardon?
@@ -2333,7 +2333,7 @@ So I think it's a great idea. It encourages people to work. If the whole point i
 Yes, but what about the disabled?
 
 [01:55:14] Caller 24 (Gary):  
-Uh huh. Well, currently, well, disabled people aren't taxed, on as I understand it. Would would he make income received from entitlements such as Social Security? Will you will you get taxed on your Medicare? Will you get taxed on your Social Security at seventeen percent, or will that just will that be counted as an exemption? Perhaps this billion income over five thousand dollars for a single person might be taxed at seventeen percent. If that if he's talking about eliminating, yeah,
+Uh huh. Well, currently, well, disabled people aren't taxed, on as I understand it. Would would he make income received from entitlements such as Social Security? Will you will you get taxed on your Medicare? Will you get taxed on your Social Security at 17%, or will that just will that be counted as an exemption? Perhaps this billion income over $5,000 for a single person might be taxed at 17%. If that if he's talking about eliminating, yeah,
 
 [01:55:38] Art Bell:  
 I'm not sure.
@@ -2492,7 +2492,7 @@ Bill Clinton's people would be throwing a party, an absolute party.
 You think so?
 
 [02:02:05] Caller 26 (Charlie):  
-I think the thing about Bob Dole, Bob Dole can stay within 10 percent of Bill Clinton, which means if Bill Clinton makes a major mistake, Bob Dole can win.
+I think the thing about Bob Dole, Bob Dole can stay within 10% of Bill Clinton, which means if Bill Clinton makes a major mistake, Bob Dole can win.
 
 [02:02:13] Art Bell:  
 But wait a minute now, wait a minute. Bob Dole can hardly stay within 10 points of Steve Forbes.
@@ -2567,13 +2567,13 @@ Yes, you can. Look, and I'm a homeowner, and I take advantage of that every year
 Pockets like yours. Forgetting about pockets like some people are going to end up paying more taxes. And I think I mean it makes absolutely no no sense. And then you've got his own, and then you've got his own Republican people saying,
 
 [02:05:06] Art Bell:  
-Look, I'll tell you, Charlie, I'll be plain with you. I'm in the 38 percent bracket now. Okay. Huh. 17 percent looks pretty damn good to me.
+Look, I'll tell you, Charlie, I'll be plain with you. I'm in the 38% bracket now. Okay. Huh. 17% looks pretty damn good to me.
 
 [02:05:17] Caller 26 (Charlie):  
 Yeah, it looks pretty damn good to you. Unfortunately, there aren't a lot of people in the 38% bracket. There's a whole lot of people in the who make around $40,000 a year who are going to be paying more taxes under this guy. I mean, no,
 
 [02:05:31] Art Bell:  
-No, that's not true, Charlie. The average family making around forty grand would pay less, not more.
+No, that's not true, Charlie. The average family making around 40 grand would pay less, not more.
 
 [02:05:36] Caller 26 (Charlie):  
 Well, I think what I think what you have to do is you'll you'll look at the guy, Steve Forbes, and start to use common sense and realize that Bob Dole is is the better candidate.
@@ -2609,7 +2609,7 @@ Cold, I guess, huh?
 Oh man, a quick question about Forbes Flat Tax. What's the cutoff for whoever would pay taxes on the?
 
 [02:07:57] Art Bell:  
-Well, he's fond of saying a family of four would pay no tax up to thirty-six thousand dollars.
+Well, he's fond of saying a family of four would pay no tax up to $36,000.
 
 [02:08:06] Caller 27:  
 Okay, what about single males with no children?
@@ -2621,7 +2621,7 @@ I can't answer that.
 Couldn't answer that.
 
 [02:08:13] Art Bell:  
-I can't answer that. You get a standard deduction of, or no standard deduction. You pay seventeen percent. That's the whole idea, I guess, of flat tax. So you tell me. In fact, that's what I'm urging people to do. You're about to have to do your taxes, right?
+I can't answer that. You get a standard deduction of, or no standard deduction. You pay 17%. That's the whole idea, I guess, of flat tax. So you tell me. In fact, that's what I'm urging people to do. You're about to have to do your taxes, right?
 
 [02:08:25] Caller 27:  
 Well, yeah, I've already figured it out, and about any way you slice it, I'm going to save. I mean, if depending on how much you take for a personal deduction.
@@ -2687,7 +2687,7 @@ that's the thing I don't know.
 Yeah, I'm. I'm not exactly sure. There would be something. I don't know what it would be.
 
 [02:10:32] Caller 27:  
-Yeah, somebody's throwing around a figure of thirteen thousand dollars, but I. But you know, I've heard that a few times.
+Yeah, somebody's throwing around a figure of $13,000, but I. But you know, I've heard that a few times.
 
 [02:10:39] Art Bell:  
 Well, somebody else said that was for a married couple.
@@ -2699,7 +2699,7 @@ Okay,
 so I'm not sure.
 
 [02:10:43] Caller 27:  
-Okay, if this is if this is just a straight seventeen percent with no deduction, of course I'd get nailed for more than for more than what I am now. But assuming that there is some, you know, substantial, you know, deduction even for a
+Okay, if this is if this is just a straight 17% with no deduction, of course I'd get nailed for more than for more than what I am now. But assuming that there is some, you know, substantial, you know, deduction even for a
 
 [02:11:00] Art Bell:  
 single guy,
@@ -2708,7 +2708,7 @@ single guy,
 yeah, a single guy, then I, you know, I'd be saving.
 
 [02:11:04] Art Bell:  
-Well, I don't know. We'll find out. Thank you very much for the call. even though I said a few minutes ago I'm in the thirty-eight percent bracket now, I sure as hell haven't always been. And I went for most of the years of my life making around twenty grand, okay, sometimes under, sometimes more, but dipping below or jumping above twenty-eight thousand, I made for a while, in that area. So, I was not born with a silver spoon. I have not had a silver spoon lining my mouth all my life. I'm I've been a working person. I've been in radio. I've been in electronics. I've been hopping about hither and yon, and pretty much a general salaried kind of person, like most of you. I don't mind admitting I'm making a little more now. I'm in a higher bracket. I'm getting clobbered. Uncle Sam clobbers me. Seventeen percent looks good. But I'm not looking at this just for myself. it's got to look good to the guy who makes twenty grand, thirty grand, forty grand. It's got to look good to that guy. If it doesn't, if he gets hurt, then it's not going to fly. And we are going to flesh this out. I guarantee you. Now, to the man who sent the fax earlier, Jeannie says, "Art, Time Magazine says Forbes' plan will keep the earned income tax credit." So there you go. Also, this: "Dear Art, did you see the hatchet job Nightline did on Forbes last night? They had no opposing viewpoint. Totally biased against the flat tax. You know what's so amazing? Koppel had Forbes on the show the week before. Wouldn't allow him to say a word about it. Flat tax must be a good idea because the liberal media still thinks that they control public opinion and they're fighting so hard against it." I agree. You see, the tax code, as it presently is administered, is a way of affecting social behavior in this country. In other words, we manipulate people by giving certain people with certain behavior a break for this or that. We manipulate behavior with the tax code. Well, it shouldn't be that way. He goes on: "The saddest commentary on this is they actually think the current system works. What a joke! Five trillion dollars in debt and counting." That's Russell in L.A. So, I'm look. I'm not convinced. I'm still looking at this. I have always thought a flat tax, virtually eliminating the IRS, the need for all the accountants, the tax loophole people, all the rest of that, would be a good idea. And I still think it's a good idea. But if I were to find out that the guy in the middle, making twenty, thirty, forty, fifty grand, was going to get clobbered, I would be against it. Okay, even in my bracket, I would be against that idea. I just think all of you deserve, or that it deserves, a good, hard look, and we have Steve Forbes. You know, even though Dick Armey, as you well know, Dick Armey came up with the idea some time ago. Steve Forbes is the one who has brought it to the fore, made it a big national, possibly presidential issue, and we have him to thank for that. And we are going to get a good, hard, hopefully fair look at it. No thanks to certain mass media. East of the Rockies, you're on the air.
+Well, I don't know. We'll find out. Thank you very much for the call. even though I said a few minutes ago I'm in the thirty-eight percent bracket now, I sure as hell haven't always been. And I went for most of the years of my life making around 20 grand, okay, sometimes under, sometimes more, but dipping below or jumping above twenty-eight thousand, I made for a while, in that area. So, I was not born with a silver spoon. I have not had a silver spoon lining my mouth all my life. I'm I've been a working person. I've been in radio. I've been in electronics. I've been hopping about hither and yon, and pretty much a general salaried kind of person, like most of you. I don't mind admitting I'm making a little more now. I'm in a higher bracket. I'm getting clobbered. Uncle Sam clobbers me. Seventeen percent looks good. But I'm not looking at this just for myself. it's got to look good to the guy who makes 20 grand, 30 grand, 40 grand. It's got to look good to that guy. If it doesn't, if he gets hurt, then it's not going to fly. And we are going to flesh this out. I guarantee you. Now, to the man who sent the fax earlier, Jeannie says, "Art, Time Magazine says Forbes' plan will keep the earned income tax credit." So there you go. Also, this: "Dear Art, did you see the hatchet job Nightline did on Forbes last night? They had no opposing viewpoint. Totally biased against the flat tax. You know what's so amazing? Koppel had Forbes on the show the week before. Wouldn't allow him to say a word about it. Flat tax must be a good idea because the liberal media still thinks that they control public opinion and they're fighting so hard against it." I agree. You see, the tax code, as it presently is administered, is a way of affecting social behavior in this country. In other words, we manipulate people by giving certain people with certain behavior a break for this or that. We manipulate behavior with the tax code. Well, it shouldn't be that way. He goes on: "The saddest commentary on this is they actually think the current system works. What a joke! $5 trillion in debt and counting." That's Russell in L.A. So, I'm look. I'm not convinced. I'm still looking at this. I have always thought a flat tax, virtually eliminating the IRS, the need for all the accountants, the tax loophole people, all the rest of that, would be a good idea. And I still think it's a good idea. But if I were to find out that the guy in the middle, making 20, 30, 40, 50 grand, was going to get clobbered, I would be against it. Okay, even in my bracket, I would be against that idea. I just think all of you deserve, or that it deserves, a good, hard look, and we have Steve Forbes. You know, even though Dick Armey, as you well know, Dick Armey came up with the idea some time ago. Steve Forbes is the one who has brought it to the fore, made it a big national, possibly presidential issue, and we have him to thank for that. And we are going to get a good, hard, hopefully fair look at it. No thanks to certain mass media. East of the Rockies, you're on the air.
 
 [02:15:13] Caller 28 (Mark):  
 Morning, Art. This is Mark in Cheyenne.
@@ -2741,7 +2741,7 @@ Yeah, he's pretty well entrenched. But let's take me for example. Okay.
 Okay.
 
 [02:15:53] Caller 28 (Mark):  
-I make about twenty thousand dollars a year.
+I make about $20,000 a year.
 
 [02:15:55] Art Bell:  
 Okay.
@@ -2765,7 +2765,7 @@ It drives the price of housing for me up. We finally got locked into a place. I'
 Okay,
 
 [02:16:45] Caller 28 (Mark):  
-that's because my landlord is getting like six hundred and three dollars a month in a subsidy from the government.
+that's because my landlord is getting like $603 a month in a subsidy from the government.
 
 [02:16:53] Art Bell:  
 Right.
@@ -2807,7 +2807,7 @@ you know, I know that's a lot to ask.
 That's the populist approach. That's how you make your arguments.
 
 [02:17:39] Caller 28 (Mark):  
-What would really make my day is if the government stopped subsidizing all these people. In a particular trailer park that I'm living at, there are 69 trailers here, and almost half of them on housing. And no matter what place we go to, they always have the same thing. They want to keep getting the higher and higher rent. And unless you start making, and I believe it was the 1990 census that they did here in Cheyenne, the average person that's you know halfway between being poor and being rich, made fifty thousand dollars, and guess who they worked for? The government. Didn't matter if it was the city, the county, the state, or the federal. We have more government workers here than you can spit. You know, if you spit and win, you are going to hit one.
+What would really make my day is if the government stopped subsidizing all these people. In a particular trailer park that I'm living at, there are 69 trailers here, and almost half of them on housing. And no matter what place we go to, they always have the same thing. They want to keep getting the higher and higher rent. And unless you start making, and I believe it was the 1990 census that they did here in Cheyenne, the average person that's you know halfway between being poor and being rich, made $50,000, and guess who they worked for? The government. Didn't matter if it was the city, the county, the state, or the federal. We have more government workers here than you can spit. You know, if you spit and win, you are going to hit one.
 
 [02:18:28] Art Bell:  
 Okay. All right, my friend. Thank you.
@@ -3061,7 +3061,7 @@ They're saying that the cost of to produce is borrowing it to hedge itself forwa
 Right.
 
 [02:30:22] Caller 31 (Barb):  
-In the hundred-dollar denomination.
+In the $100 denomination.
 
 [02:30:23] Art Bell:  
 Right.

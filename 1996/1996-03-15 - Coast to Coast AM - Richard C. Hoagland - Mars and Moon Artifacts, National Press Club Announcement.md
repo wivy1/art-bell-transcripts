@@ -501,7 +501,7 @@ So she went out to look, and lo and behold, and on the Big Island apparently sen
 Boy.
 
 [00:47:56] Richard C. Hoagland:  
-And I said, "No way, Jose." Okay, so it took two days to get here. That's twenty bucks.
+And I said, "No way, Jose." Okay, so it took two days to get here. That's 20 bucks.
 
 [00:48:02] Art Bell:  
 Yes, that's better.
@@ -750,7 +750,7 @@ It's a tenth of an inch across. I go back to my case. Thank you. If we can see t
 Yeah.
 
 [01:04:39] Richard C. Hoagland:  
-Why did we spend two billion dollars on a Hubble space?
+Why did we spend $2 billion on a Hubble space?
 
 [01:04:41] Art Bell:  
 All right. That that really is good answer. All right. All right. So that photograph is up there, and let's remind everybody else what else is up there. This New York Times article, incredible article, saying mankind would be destroyed if we get this information is up there, and coming back to the New York Times article for a second, it seems to be missing from the New York Times archives. Is that correct?
@@ -1483,7 +1483,7 @@ Well, basically, this corroborates what we've been saying, but with only one pos
 Right.
 
 [01:52:11] Richard C. Hoagland:  
-Since we went public, the price of this data has gone up 800 percent.
+Since we went public, the price of this data has gone up 800%.
 
 [01:52:18] Art Bell:  
 Inflation.

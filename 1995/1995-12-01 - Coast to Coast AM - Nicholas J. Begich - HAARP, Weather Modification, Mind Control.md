@@ -491,13 +491,13 @@ They sold that Congress on this counter-proliferation, non-proliferation applica
 Maybe, maybe. But you know, these kind of projects seem to find a way and a route and funding somehow or another through some black project. That's
 
 [01:07:46] Nicholas J. Begich:  
-And that's true. And let's talk about that real briefly because the corporate chain on this project is really interesting when you talk about black projects. APTI was this little bitty subsidiary of ARCO, Atlantic Richfield, and and what they were was a twenty. They reported five million a year in annual sales, and yet the initial HAARP project was thirty million dollars. That was the construction contract that they won, and they won it based on the proprietary or the special patents that they owned, which were these twelve we describe in the book. What they then did is sell out that subsidiary to a company called E-Systems, which was featured in the Washington Post and 60 Minutes early this year and late last year as being one of the most secret companies in the U.S. I
+And that's true. And let's talk about that real briefly because the corporate chain on this project is really interesting when you talk about black projects. APTI was this little bitty subsidiary of ARCO, Atlantic Richfield, and and what they were was a twenty. They reported five million a year in annual sales, and yet the initial HAARP project was $30 million. That was the construction contract that they won, and they won it based on the proprietary or the special patents that they owned, which were these twelve we describe in the book. What they then did is sell out that subsidiary to a company called E-Systems, which was featured in the Washington Post and 60 Minutes early this year and late last year as being one of the most secret companies in the U.S. I
 
 [01:08:32] Art Bell:  
 Recall, yes.
 
 [01:08:33] Nicholas J. Begich:  
-It has two point one billion dollars in annual sales, most of which one point eight billion is for security agencies, CIA, NSA, military intelligence, and eight hundred million of that are black projects, so secret even the Congress doesn't know what they're for.
+It has $2.1 billion in annual sales, most of which one point eight billion is for security agencies, CIA, NSA, military intelligence, and eight hundred million of that are black projects, so secret even the Congress doesn't know what they're for.
 
 [01:08:50] Art Bell:  
 Wow!
@@ -1755,7 +1755,7 @@ That's the only only way I can put it. I'm I'm being honest with you. I can't, y
 All right, Art.
 
 [02:49:36] Art Bell:  
-All right. Talk to you later. Now. Thank you. Now, you know, before you screw up your face and go, Yeah, right, sure. I want you to think about something. The CIA, the other day, was a subject on Nightline. Just announced, they have been doing working with psychics for 20 years, to the tune of 20 million dollars. Moreover, they continue to do so right now. Now you think about that. If the CIA is willing to indulge a 20-year project, if they believe that remote viewing can be done, then to doubt there are powers of the mind that we have not yet explored or developed is very naive indeed. So I am a skeptic, but I am also very, very curious. East of the Rockies, you're on the air. Hi.
+All right. Talk to you later. Now. Thank you. Now, you know, before you screw up your face and go, Yeah, right, sure. I want you to think about something. The CIA, the other day, was a subject on Nightline. Just announced, they have been doing working with psychics for 20 years, to the tune of $20 million. Moreover, they continue to do so right now. Now you think about that. If the CIA is willing to indulge a 20-year project, if they believe that remote viewing can be done, then to doubt there are powers of the mind that we have not yet explored or developed is very naive indeed. So I am a skeptic, but I am also very, very curious. East of the Rockies, you're on the air. Hi.
 
 [02:50:37] Caller 24:  
 Good morning, Art.

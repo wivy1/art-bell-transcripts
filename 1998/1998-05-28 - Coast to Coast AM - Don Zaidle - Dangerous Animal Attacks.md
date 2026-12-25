@@ -621,7 +621,7 @@ Mm-hmm.
 He trusts me, and we've kind of bonded, but it's been two years, and this cat will never, in my opinion, be a normal cat.
 
 [00:48:52] Don Zaidle:  
-Well, normal and by normal you mean he'll never be one hundred percent domesticated.
+Well, normal and by normal you mean he'll never be 100% domesticated.
 
 [00:48:57] Art Bell:  
 That's correct.

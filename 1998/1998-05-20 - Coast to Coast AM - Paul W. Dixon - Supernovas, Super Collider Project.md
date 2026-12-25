@@ -860,7 +860,7 @@ And then when I dialed back, it gave me an out of service. I actually did that o
 Well, the no, the accelerator now has been going on for quite a number of years, and I was able to communicate with the director, John Peoples Jr., Dr. John Peoples Jr., and we were able to keep the energies at 1.8 trillion electron volts. It could conceivably have gone up to two trillion electron volts, but he-I guess-he was convinced enough by my arguments to keep it about 10% below its full energy for about 10 years now. He's been again criticized in the literature for doing that, as you would well imagine. But now, as I think, also you have mentioned the sort of general thrust of mankind is to go ahead willy-nilly the energies, and so they're now going to have some downtime, and then within a very short period of time-that's within half a year-they'll be starting up again in the, let's see, 1999, with about ten times their current energy. So moving it up then to about 20 trillion electron volts.
 
 [01:27:25] Art Bell:  
-All right. So if you were concerned enough to get him to reduce it by 10 percent, and now they are prepared to go to ten times the power.
+All right. So if you were concerned enough to get him to reduce it by 10%, and now they are prepared to go to ten times the power.
 
 [01:27:33] Paul W. Dixon:  
 That's correct.

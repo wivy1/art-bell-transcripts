@@ -1082,7 +1082,7 @@ I told after I saw, instead of four or five missing cats, I saw 27 ads in local 
 Right.
 
 [01:18:51] Jim Berkland:  
-A whole new plateau, and instead of the 20 missing dogs I'd been seeing normally, there were 58, similar to what happened in Los Angeles. So with that combination and the fact we're having the highest tidal force in three years, I couldn't contain myself and I called a newspaper reporter, and said I really am 85 percent confident we're going to have a World Series earthquake.
+A whole new plateau, and instead of the 20 missing dogs I'd been seeing normally, there were 58, similar to what happened in Los Angeles. So with that combination and the fact we're having the highest tidal force in three years, I couldn't contain myself and I called a newspaper reporter, and said I really am 85% confident we're going to have a World Series earthquake.
 
 [01:19:14] Art Bell:  
 And this was when you were a working geologist.

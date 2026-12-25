@@ -32,7 +32,7 @@ Yes, and we need to be because this problem is not getting any better. It's gett
 Well, you've got some really shocking news now. Let me ask you this: Is everything that you have previously said about Gulf War illness still operative, or does this news change what you previously thought?
 
 [00:05:41] Joyce Riley:  
-No, it does not change it. Other than I believe that we can change the percentage of the reasons why we have the Gulf War illness right now. We talked initially about biological and chemical being a certain percentage of the problem. I believe now that biological, if you include the vaccines, now to cause about seventy percent of the problems Gulf War veterans are having right now, then the remaining thirty percent would be related to depleted uranium, the chemical and biological issues.
+No, it does not change it. Other than I believe that we can change the percentage of the reasons why we have the Gulf War illness right now. We talked initially about biological and chemical being a certain percentage of the problem. I believe now that biological, if you include the vaccines, now to cause about 70% of the problems Gulf War veterans are having right now, then the remaining 30% would be related to depleted uranium, the chemical and biological issues.
 
 [00:06:12] Art Bell:  
 So about seventy percent of all the problems you believe now are biological in nature, not chemical.
@@ -104,7 +104,7 @@ Yeah, that's according to Paul Rodriguez, the Washington Times.
 I mean, you could begin burning and not be done burning until the end of next month if you had a giant pile, seven hundred thousand. My lord.
 
 [00:12:28] Joyce Riley:  
-Well, there's eighty percent of the war logs missing also from General Schwarzkopf. Now, where does eighty percent of your war logs go? Give me a break. I mean, are they missing, or are they just unaccounted for, or are they being sequestered someplace? I don't know. But for shot records to be missing is highly unusual.
+Well, there's 80% of the war logs missing also from General Schwarzkopf. Now, where does 80% of your war logs go? Give me a break. I mean, are they missing, or are they just unaccounted for, or are they being sequestered someplace? I don't know. But for shot records to be missing is highly unusual.
 
 [00:12:46] Art Bell:  
 I think they have a special government center, Joyce, where you will find those records eventually, along with the Roswell records and a million other records that were supposed to be there. But when investigation, official investigation, proceeds suddenly, why they're missing?
@@ -425,10 +425,10 @@ All right, here's another fact for you. I remember Joyce saying in a previous in
 Absolutely, not a doubt in my mind. Over eighty percent of the people that contact us at the American Gulf War Veterans Association now report having transferred the disease to at least one other person.
 
 [00:49:11] Art Bell:  
-Eighty percent.
+80%.
 
 [00:49:12] Joyce Riley:  
-Yes, eighty percent. Now let me give you a shocking factor, and let me talk about one other document here that's very important because I just came across this. I had no knowledge that this existed. I was not aware that it had ever been submitted to Senator Don Regal, but we got a copy of something called an interim report. This interim report is about 32 pages, and it was presented to Senator Don Riegle in 1993. The date on it is September 9th of 1993. In there, it states that Gulf War veterans at that time that they had interviewed 75% of them had reported that they had transferred the disease to at least one other person.
+Yes, 80%. Now let me give you a shocking factor, and let me talk about one other document here that's very important because I just came across this. I had no knowledge that this existed. I was not aware that it had ever been submitted to Senator Don Regal, but we got a copy of something called an interim report. This interim report is about 32 pages, and it was presented to Senator Don Riegle in 1993. The date on it is September 9th of 1993. In there, it states that Gulf War veterans at that time that they had interviewed 75% of them had reported that they had transferred the disease to at least one other person.
 
 [00:49:54] Art Bell:  
 All right, this I would consider critical, Joyce. 75, 80%. That's a very high figure of transmission. Now, are these transmissions, do you know, to sexual partners for the most part, or entirely, or is it fathers' servicemen who have come back, and do we have cases transmitted to children, relatives other than those who would be sexual partners? What do we see?
@@ -911,7 +911,7 @@ Well, in the United States, particularly, where people kind of have the ability 
 Sure.
 
 [01:47:02] Stan Deyo:  
-People can use an old technique to purify water, which they used in all back 2,000 years ago in the Middle East, and that is to dilute your water. And this will be fun: 40% red wine, like a you know just a claret or a claret wine will do, and you put twenty five to forty percent wine mixed with water, and that will kill all the normal waterborne bacteria,
+People can use an old technique to purify water, which they used in all back 2,000 years ago in the Middle East, and that is to dilute your water. And this will be fun: 40% red wine, like a you know just a claret or a claret wine will do, and you put 25 to 40% wine mixed with water, and that will kill all the normal waterborne bacteria,
 
 [01:47:28] Art Bell:  
 And also cause you not to worry about what's going on as much.

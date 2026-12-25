@@ -296,7 +296,7 @@ I know, but see that's the thing. It was a heartland. So there's going to be a l
 So what we saw on TV and what you saw in person
 
 [00:32:28] Marshall Barnes:  
-Was totally different. Totally different. Yeah, what you saw on TV was probably about 20 to 30 percent of what it was really like. I mean, that's basically what.
+Was totally different. Totally different. Yeah, what you saw on TV was probably about 20 to 30% of what it was really like. I mean, that's basically what.
 
 [00:32:38] Art Bell:  
 Well, it must have been pretty wild for you to pick up a cellular, I presume, or whatever, and call me right in the middle of the event.
@@ -674,7 +674,7 @@ Every day?
 Every day.
 
 [01:11:17] Art Bell:  
-Doctor, let's say that in 30 years we get to the point where we can keep people alive more or less indefinitely, or even increase lifespan by say 300 percent. Why would we want to do that?
+Doctor, let's say that in 30 years we get to the point where we can keep people alive more or less indefinitely, or even increase lifespan by say 300%. Why would we want to do that?
 
 [01:11:36] Ronald Klatz:  
 Well, that's kind of a very personal question, I suppose.
@@ -839,13 +839,13 @@ Probably not, though it's possible.
 I mean, I don't want to grow appendages.
 
 [01:27:55] Ronald Klatz:  
-No, but if you're a woman and you're postmenopausal, just this last year in the Journal of the American Medical Association was a really a landmark study that showed that women who are postmenopausal who take estrogen replacement therapy have 50 percent less incidence of degenerative diseases of aging across the board. Wow, less osteoporosis, less heart disease, less wrinkling of the skin, less problems with dryness of the mucous membranes, and even less Alzheimer's disease.
+No, but if you're a woman and you're postmenopausal, just this last year in the Journal of the American Medical Association was a really a landmark study that showed that women who are postmenopausal who take estrogen replacement therapy have 50% less incidence of degenerative diseases of aging across the board. Wow, less osteoporosis, less heart disease, less wrinkling of the skin, less problems with dryness of the mucous membranes, and even less Alzheimer's disease.
 
 [01:28:23] Art Bell:  
 Wow!
 
 [01:28:24] Ronald Klatz:  
-Not only do they have less degenerative diseases of aging by as much as 50 percent less, but they also have a longer lifespan, and so the largest study in the history of science is the 10 million women who are out there taking hormone replacement therapy right now, estrogen replacement therapy, and they're having less degenerative disease and they're living longer, and that's according to the Journal of the American Medical Association. That doesn't validate anti-aging therapies. I don't know what does.
+Not only do they have less degenerative diseases of aging by as much as 50% less, but they also have a longer lifespan, and so the largest study in the history of science is the 10 million women who are out there taking hormone replacement therapy right now, estrogen replacement therapy, and they're having less degenerative disease and they're living longer, and that's according to the Journal of the American Medical Association. That doesn't validate anti-aging therapies. I don't know what does.
 
 [01:28:56] Art Bell:  
 What about men? What about testosterone?
@@ -875,7 +875,7 @@ Okay. Well, well, I guess we don't start with human growth hormone. We probably 
 Wait a minute. Wait a minute. You're running right past that. Eat right. What does that mean?
 
 [01:30:26] Ronald Klatz:  
-Well, I eat a balanced diet. You know, try not to overeat. Make sure that your body weight is within ten percent of ideal. You don't have to get crazy and go to ideal body weight, which is very hard for most you know elderly people to achieve. But even 10% above ideal body weight is no is not an increased risk for premature death. As a matter of fact, there's some studies that say that even 20% above ideal body weight is not increased risk for premature death as long as you exercise on a regular and routine basis. Exercise is incredibly important. Exercise is probably the number one anti-aging therapy that's available to each and every one of us.
+Well, I eat a balanced diet. You know, try not to overeat. Make sure that your body weight is within 10% of ideal. You don't have to get crazy and go to ideal body weight, which is very hard for most you know elderly people to achieve. But even 10% above ideal body weight is no is not an increased risk for premature death. As a matter of fact, there's some studies that say that even 20% above ideal body weight is not increased risk for premature death as long as you exercise on a regular and routine basis. Exercise is incredibly important. Exercise is probably the number one anti-aging therapy that's available to each and every one of us.
 
 [01:31:10] Art Bell:  
 Yeah. Okay. Exercise followed by diet. And you don't have to be. A lot of people call me and we have great grand arguments about people who don't eat meat. They're vegetarians. They feel better. They say they look better. Personally, I think they look emaciated. But what? How do you come down on that? People who just eat vegetables.

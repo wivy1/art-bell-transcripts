@@ -1003,7 +1003,7 @@ Well, that day, the Times Mirror Center took a poll, and they've been following 
 Oh yeah, yeah,
 
 [00:59:27] Caller 14 (Buzz):  
-Yeah. Well, actually, there's no change from 22 percent. Let's see, it was 15 percent in '94, and it's 18 percent now of people who listen. And there's another interesting little factoid in here. It says that there are more Republicans, 18 percent to 28 percent, than Democrats, which are 12 percent to 19 percent, listen to talk radio.
+Yeah. Well, actually, there's no change from 22%. Let's see, it was 15% in '94, and it's 18% now of people who listen. And there's another interesting little factoid in here. It says that there are more Republicans, 18% to 28%, than Democrats, which are 12% to 19%, listen to talk radio.
 
 [00:59:55] Art Bell:  
 That figures.
@@ -1210,10 +1210,10 @@ I disagree with you completely. Even if it is, gold is an inappropriate investme
 It is inappropriate to put all of your money in, but so is any investment.
 
 [01:08:47] Caller 17:  
-Well, that's true. If you want to have a few gold coins to to carry around in your pocket to make you feel good, that's fine. But to to even put more than about five percent of any individual's portfolio in precious metals is just simply not a good idea.
+Well, that's true. If you want to have a few gold coins to to carry around in your pocket to make you feel good, that's fine. But to to even put more than about 5% of any individual's portfolio in precious metals is just simply not a good idea.
 
 [01:09:03] Art Bell:  
-I don't. I don't disagree with you. Five, ten percent, somewhere in there. That's about it. Just sort of a hedge. It doesn't hurt.
+I don't. I don't disagree with you. 5, 10%, somewhere in there. That's about it. Just sort of a hedge. It doesn't hurt.
 
 [01:09:11] Caller 17:  
 Okay. Well, I'm glad you agree with me. And otherwise, the conspiracy theory is not happening. And I'll tell you why.

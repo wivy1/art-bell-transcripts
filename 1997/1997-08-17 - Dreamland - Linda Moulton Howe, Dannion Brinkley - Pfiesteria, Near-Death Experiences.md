@@ -50,7 +50,7 @@ That's correct.
 And you've now lost all what appears to be all or most of the young population.
 
 [00:11:47] Rick Dove (recording):  
-Let me tell you how significant the drop is. First of all, I'm not seeing any juveniles, and I mean doesn't mean they're not out there. I just can't find them, and I'm looking where they should be. But the other thing is, in the middle of July, I was throwing a cast that into the water, and 100, 100 percent of the juveniles in the shallows were showing sores, fatal sores. Wow. In the deeper water, it was a smaller percent, and not all schools had 100 percent. Some of the schools were as low as eight percent, depending upon where I was. But in the areas where we know fishery would be very active, like between Otter Creek and Slocum Creek on the New South Shore, those fish were showing a very high percentage of sores.
+Let me tell you how significant the drop is. First of all, I'm not seeing any juveniles, and I mean doesn't mean they're not out there. I just can't find them, and I'm looking where they should be. But the other thing is, in the middle of July, I was throwing a cast that into the water, and 100, 100% of the juveniles in the shallows were showing sores, fatal sores. Wow. In the deeper water, it was a smaller percent, and not all schools had 100%. Some of the schools were as low as 8%, depending upon where I was. But in the areas where we know fishery would be very active, like between Otter Creek and Slocum Creek on the New South Shore, those fish were showing a very high percentage of sores.
 
 [00:12:27] Linda Moulton Howe (recording):  
 And now you can't find it.

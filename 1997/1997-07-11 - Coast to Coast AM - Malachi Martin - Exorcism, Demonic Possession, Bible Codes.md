@@ -656,7 +656,7 @@ Oh yes, at the present moment, it's usually directive. That is, that I'm in char
 Yes,
 
 [01:03:56] Malachi Martin:  
-I, the amount, the incidence of possession, and therefore of exorcism, has increased between 750 to 800 percent. Wow! Enormous, and this is only in the northeast corner, Art, in the northeast corner. The increases, and then the amount of covens that have sprung up, genuine covens,
+I, the amount, the incidence of possession, and therefore of exorcism, has increased between 750 to 800%. Wow! Enormous, and this is only in the northeast corner, Art, in the northeast corner. The increases, and then the amount of covens that have sprung up, genuine covens,
 
 [01:04:23] Art Bell:  
 Yes,

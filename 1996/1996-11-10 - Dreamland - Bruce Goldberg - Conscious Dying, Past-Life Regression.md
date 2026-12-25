@@ -345,7 +345,7 @@ Right. Now, let me give you an example. The near death experience. I'm referring
 Okay.
 
 [00:27:07] Bruce Goldberg:  
-Michael Seibom, as others, is a cardiologist. He's also reasonably scientifically documented. Right. Ninety five percent of their reports, across the board, and any read any research article will tell you that they're very positive. Now we deal with the gentleman by the name of Maurice Rawlings, the name you probably are familiar with,
+Michael Seibom, as others, is a cardiologist. He's also reasonably scientifically documented. Right. 95% of their reports, across the board, and any read any research article will tell you that they're very positive. Now we deal with the gentleman by the name of Maurice Rawlings, the name you probably are familiar with,
 
 [00:27:23] Art Bell:  
 Doctor Rawlings. Yes.

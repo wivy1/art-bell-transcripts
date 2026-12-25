@@ -472,7 +472,7 @@ Right. And you have been in contact significantly with Linda Howe.
 Yes, I have. I've been in long conversations with Linda.
 
 [00:45:05] Art Bell:  
-By the way, Linda will give a report this coming Sunday. But they've done a polished cross section of the the bismuth, magnesium, zinc, and I can't give you the exact figures. But the magnesium is 97 percent, 98 percent, something like that. The zinc varies from about six to seven percent, and the bismuth is pure. And with all the people we've talked to, Dan, nobody, nobody has the slightest idea what this is, how to make it, or what it would be used for. But you have some hints in that direction, don't you?
+By the way, Linda will give a report this coming Sunday. But they've done a polished cross section of the the bismuth, magnesium, zinc, and I can't give you the exact figures. But the magnesium is 97%, 98%, something like that. The zinc varies from about 6 to 7%, and the bismuth is pure. And with all the people we've talked to, Dan, nobody, nobody has the slightest idea what this is, how to make it, or what it would be used for. But you have some hints in that direction, don't you?
 
 [00:45:46] Dan:  
 Yeah, I have actually quite a few. I was involved over a seven-year period as basically a research physicist with the Air Force, and I worked out of two locations primarily, one being Wright-Patterson Air Force Base, the other one being Edwards Air Force Base. And as a part of my responsibilities, I was given quite often, or I was asked to perform quite often, reverse engineering tasks.
@@ -555,7 +555,7 @@ It had a there was a spherical radius, which means it was curved on all sides on
 So this is the kind of work you were doing, and I presume to this day you can't really divulge the specific details.
 
 [00:51:03] Dan:  
-No, I can't. About ninety-nine percent of what I do, I can't provide or discuss.
+No, I can't. About 99% of what I do, I can't provide or discuss.
 
 [00:51:08] Art Bell:  
 I understand.

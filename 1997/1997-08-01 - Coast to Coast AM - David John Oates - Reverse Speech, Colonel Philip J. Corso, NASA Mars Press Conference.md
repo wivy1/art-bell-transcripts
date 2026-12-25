@@ -77,13 +77,13 @@ Well, I try to explain it as simply as I can, and I my theory is that this is an
 All right, let me stop you there. You said usually, but not always, does it relate to what's being said forward? Now, this is a critical item for the audience to understand with regard to reverse speech. What percentage of the time, when you find reversals-that is, something intelligent, intelligible in reverse-what percentage of the time is that, or does that relate to what is said forward?
 
 [00:10:08] David John Oates:  
-It's well over eighty percent.
+It's well over 80%.
 
 [00:10:10] Art Bell:  
-Well over eighty percent. Yeah,
+Well over 80%. Yeah,
 
 [00:10:12] David John Oates:  
-Well, between seventy-it's hard to tell-but well over, yeah, I would say at least eighty percent. I've never actually, many years ago, I sat down and worked out the percentage, and I back in the mid-eighties when I was correlating all my notes, I chalked it down at seventy percent, which is what I've been stating for some time, but I believe it's I believe it to be higher than that.
+Well, between seventy-it's hard to tell-but well over, yeah, I would say at least 80%. I've never actually, many years ago, I sat down and worked out the percentage, and I back in the mid-eighties when I was correlating all my notes, I chalked it down at 70%, which is what I've been stating for some time, but I believe it's I believe it to be higher than that.
 
 [00:10:34] Art Bell:  
 All right. Well, look, that's astronomical. In other words, if reverse speech was not a real phenomenon, the times that the reverse whatever it is should be congruent with what's being said forward would probably be less than one percent.

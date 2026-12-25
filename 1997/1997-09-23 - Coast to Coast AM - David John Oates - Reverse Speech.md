@@ -1625,7 +1625,7 @@ And I think I personally, I'm leaning towards room too. And I think he's, you kn
 I think it certainly is.
 
 [01:45:34] David John Oates:  
-Let me play it one more time. Okay, you know, I mean, this is a guy who's very serious. He believes what he's saying. He's generally scared, but particularly in this next reversal, I'm going to play, which I would say, well over fifty percent of the people who emailed me also found this reversal as well.
+Let me play it one more time. Okay, you know, I mean, this is a guy who's very serious. He believes what he's saying. He's generally scared, but particularly in this next reversal, I'm going to play, which I would say, well over 50% of the people who emailed me also found this reversal as well.
 
 [01:45:58] Unknown Speaker 4 (recording):  
 They want the major population centers wiped out, so that the few that are left will be more easily controllable.

@@ -166,7 +166,7 @@ Well, I've always been more or less a buzz and advocate of that anyway. You know
 Me too. And if you have a comment, and I'll take that off the air about the Ruby Ridge movie.
 
 [00:29:52] Art Bell:  
-All right, thank you. It was, it seemed, concocted to-it's the best way to put it-not serve the purpose of engendering any sympathy for Mr. Weaver and his family. That was my take on it. Iraq now allowed to sell a billion dollars in oil every ninety days for food and medicine. It should lower gas prices here in the U.S. Oh, we'll see. Do you think the billion dollars every quarter will actually end up going for food and medicine? That's a big question. First-time caller line, you're on the air.
+All right, thank you. It was, it seemed, concocted to-it's the best way to put it-not serve the purpose of engendering any sympathy for Mr. Weaver and his family. That was my take on it. Iraq now allowed to sell $1 billion in oil every ninety days for food and medicine. It should lower gas prices here in the U.S. Oh, we'll see. Do you think the $1 billion every quarter will actually end up going for food and medicine? That's a big question. First-time caller line, you're on the air.
 
 [00:30:46] Caller 3 (Russell):  
 Hi, this is Russell Klein from South Lake Tahoe.
@@ -331,13 +331,13 @@ John from Yankton. I called you last week. I spent 16 days last year in Russia w
 Well, what do you want to tell us?
 
 [00:38:37] Caller 7 (John):  
-Well, the prices of most foods and commodities are 80 percent of what they are here.
+Well, the prices of most foods and commodities are 80% of what they are here.
 
 [00:38:43] Art Bell:  
-Hang on. Apparently, that's still nearly 100 percent more than the Russian people can afford.
+Hang on. Apparently, that's still nearly 100% more than the Russian people can afford.
 
 [00:38:49] Caller 7 (John):  
-A Russian doctor makes 40 dollars a month in equivalent, you know, in rubles.
+A Russian doctor makes $40 a month in equivalent, you know, in rubles.
 
 [00:38:53] Art Bell:  
 Yes. Well,
@@ -346,7 +346,7 @@ Yes. Well,
 My Russian friend's mother works full time at daycare. She makes 21 bucks a month, and 18 goes for rent.
 
 [00:39:00] Art Bell:  
-Well, okay, thanks. One of the doctors they showed on sixty minutes made one hundred and twenty dollars a month, and they asked him, How can you live on that? He said, The way all Russians do, barely. We'll be back.
+Well, okay, thanks. One of the doctors they showed on sixty minutes made $120 a month, and they asked him, How can you live on that? He said, The way all Russians do, barely. We'll be back.
 
 [00:39:58] Art Bell:  
 And I've got a web bulletin for you. You've got to take a look at this. I don't know if it's a hoax. It may well be. I would imagine it is. If it isn't, it's big news. If it's a hoax, it's one of the more elaborate, well done, professional hoaxes I've ever seen. Go to my web page on the net. That's `www.artbell.com`. There you will find a link at the top of the page to something called Eon-4. E O N dash four. You take a look and you tell me what you think. I took a look and it blew my mind. Here's a fax on it. "Art, Eon-4 is wild. I logged on when I saw your page this evening. The classified section is reached by an easy registration. Optional email updates available. The claim is we've sent an explorer team at the invitation of the. Well, aliens, sentience. This team has reached the vicinity of their world, but with the loss of the team leader. It's hard to know what to think of the site and its story. The line is something like a video game, but there's nothing to do but read and think." Woo. That's comment number one, and I'm sure we'll get more. Take a look. You let me know. I found it. "Hi, Art, I checked out the Eon-4 site. I don't know, but it seems like someone's sci-fi story presented in web format, and the Apple sponsorship adds to the suspicion. Still, even if it's not real, it's pretty cool. Thanks for putting it on your page, Mark, KSFO San Francisco." Again, I reflect back on two 60 minutes stories over the weekend that I thought were incredible. Finally, they're doing some good stuff again. The story on Russia was staggering. I'm going to Moscow in August, and after seeing it, I go with more trepidation than I had in the first place. That place is self is just disintegrating, actually. Now, the cruise that I'm going on is going to stop at St. Petersburg, and I'm going to go ahead and take which is beautiful. I'm going to go ahead and risk my neck and take the optional trip to Moscow because I want to see it for myself. But boy, what they had on that show over the weekend! Wonder if you saw it. Also, the Turner Diaries, and the Turner Diaries appear to be the Bible for right-wing extremists like Timothy McVeigh, there was a chapter in there about somebody who blew up a federal building, FBI building, with a fertilizer bomb by driving into the basement. This was in Washington D.C. and it parrots the, or I should say, I guess McVeigh's crime parrots this book almost chapter and verse, even down to the makeup of the fertilizer bomb. So they interviewed Dr. Pierce about his book, and basically he would like to get rid of the blacks, Jews, and Hispanics in America, and get back, in his opinion, what America has lost. I don't know what he means by that. I guess, wiped him or something. At any rate, he says America is disintegrating because of racial mixing. How many of you agree with that? Said that blacks will become rapists, thugs, and cannibals. Unbelievable guy, and this is what a lot of people are following. Did anybody happen? And this guy, by the way, is a physicist. West of the Rockies, you're on the air.
@@ -463,7 +463,7 @@ Oh yes.
 Now they say the aluminum. Now you'll have to pardon me for ignorance. I didn't take chemistry in school. That's public education for you. But if the parts are aluminum, you say that they are-they're supposed to weigh 97 milligrams, but they actually weigh 160 something.
 
 [00:48:14] Art Bell:  
-Yeah. In other words, they did initial testing and they did spectrograph, they did electron scanning microscope, and all of that, and it came back 99.9 percent, whatever it was, aluminum.
+Yeah. In other words, they did initial testing and they did spectrograph, they did electron scanning microscope, and all of that, and it came back 99.9%, whatever it was, aluminum.
 
 [00:48:27] Caller 10:  
 Right.
@@ -1473,7 +1473,7 @@ Caller,
 I disagree with that. You said individually. I think we can appreciate everyone on the spectrum individually. Everyone has the capability of of you know being intellectually superior, whatever you want to call can be superior.
 
 [01:34:33] Art Bell:  
-All right, we have now in America, I believe, about 14 percent of black population, somewhere between 10 and 14 percent, I believe. What would you say should be done with these black people?
+All right, we have now in America, I believe, about 14% of black population, somewhere between 10 and 14%, I believe. What would you say should be done with these black people?
 
 [01:34:48] Caller 23 (Douglas):  
 Well, now there's the there's the there's the rub. Ah, there is the problem that requires a solution that I can't Come up with off the tip of my tongue.
@@ -2265,7 +2265,7 @@ Would you?
 Absolutely.
 
 [02:13:31] Art Bell:  
-All right, good. It's our nickel. Hold on, I'm put you on hold. All right, let's do it again. This is what spontaneous radio, I think, is all about. Let's have ourselves another skinhead. Do we have another skinhead out there? Let me open the line for that. Area code 702-727-1222. Let's have ourselves another white supremacist, shall we? Area code 702-727-1222. And if we can get somebody else who feels that way, we'll do yet one more debate. Have you seen the new hundred dollar bills? Ugly, very ugly. But unfortunately, that's not the main problem with them. Looks as though we've got one for domestic consumption and one for international consumption. Now, why do you suppose they might do that? Oh, there's a good reason. If you do the numbers and you look at the debt, even with the deficit ostensibly cut in half, as the president would brag, we continue to mount more debt all the time. A lot of Americans don't know that. They think, why the president's really turned it around. Well, the debt's still going up, and it is gigantic. The interest on the debt will soon consume all the money that we have that we might use for anything else. Imagine that. Then what? What are we going to do? Well, a lot of people believe there's going to be a devaluation. You want to know the rest of the story about the currency change? We will send it to you for free, without obligation. Call 1-800-877-9799. That's 1-800-877-9799 North American trading. Now, let's do a little searching on the telephone here and see what we can find. Good morning, you're on the air. Hello. Hello. Yes. Yes. Are you a white supremacist?
+All right, good. It's our nickel. Hold on, I'm put you on hold. All right, let's do it again. This is what spontaneous radio, I think, is all about. Let's have ourselves another skinhead. Do we have another skinhead out there? Let me open the line for that. Area code 702-727-1222. Let's have ourselves another white supremacist, shall we? Area code 702-727-1222. And if we can get somebody else who feels that way, we'll do yet one more debate. Have you seen the new $100 bills? Ugly, very ugly. But unfortunately, that's not the main problem with them. Looks as though we've got one for domestic consumption and one for international consumption. Now, why do you suppose they might do that? Oh, there's a good reason. If you do the numbers and you look at the debt, even with the deficit ostensibly cut in half, as the president would brag, we continue to mount more debt all the time. A lot of Americans don't know that. They think, why the president's really turned it around. Well, the debt's still going up, and it is gigantic. The interest on the debt will soon consume all the money that we have that we might use for anything else. Imagine that. Then what? What are we going to do? Well, a lot of people believe there's going to be a devaluation. You want to know the rest of the story about the currency change? We will send it to you for free, without obligation. Call 1-800-877-9799. That's 1-800-877-9799 North American trading. Now, let's do a little searching on the telephone here and see what we can find. Good morning, you're on the air. Hello. Hello. Yes. Yes. Are you a white supremacist?
 
 [02:15:56] Caller 36 (Rick):  
 I am.

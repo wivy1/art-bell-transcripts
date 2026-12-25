@@ -2760,7 +2760,7 @@ That's true. I've heard their ads.
 Yeah, me too.
 
 [03:10:29] Art Bell:  
-But she had a good point. I mean, maybe she wants to sell it herself and avoid the, you know, the whatever it is, six percent. Six percent commission. Yeah. So, the internet's not a bad idea. I mean, ultimately, that's going to be a great place to go shopping.
+But she had a good point. I mean, maybe she wants to sell it herself and avoid the, you know, the whatever it is, 6%. 6% commission. Yeah. So, the internet's not a bad idea. I mean, ultimately, that's going to be a great place to go shopping.
 
 [03:10:43] Caller 30 (Robert):  
 The fellow they called the time traveler from 2012.

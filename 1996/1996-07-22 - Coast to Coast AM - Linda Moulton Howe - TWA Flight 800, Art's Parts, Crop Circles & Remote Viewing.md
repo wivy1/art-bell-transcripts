@@ -568,7 +568,7 @@ Yep. Yesterday, I drove to Washington D.C. to the hallowed Carnegie Institute, w
 All right.
 
 [00:42:51] Linda Moulton Howe (recording):  
-The magnesium in the layered material is not radically different from a natural pure magnesium metal that he used as a baseline comparison. There are three magnesium isotopes we looked at: magnesium twenty-four, which usually makes up about eighty percent of normal magnesium metal, and magnesium twenty-five and twenty-six, which often are about ten percent each. Our sample had a little more magnesium twenty-five and twenty-six, but not outside the range of the baseline magnesium metal in terms of what would be normal variation.
+The magnesium in the layered material is not radically different from a natural pure magnesium metal that he used as a baseline comparison. There are three magnesium isotopes we looked at: magnesium twenty-four, which usually makes up about 80% of normal magnesium metal, and magnesium twenty-five and twenty-six, which often are about 10% each. Our sample had a little more magnesium twenty-five and twenty-six, but not outside the range of the baseline magnesium metal in terms of what would be normal variation.
 
 [00:43:28] Unknown Speaker 3 (recording):  
 Mm-hmm.

@@ -1677,7 +1677,7 @@ That’s what I said.
 Almost seven of them are illegal aliens.
 
 [03:19:07] Art Bell:  
-I said 65 percent. That is correct.
+I said 65%. That is correct.
 
 [03:19:10] Caller 20:  
 I it's hard for me to believe that, but I think you know I could be wrong, you know. But

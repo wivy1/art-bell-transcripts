@@ -82,7 +82,7 @@ They're great games on both.
 Great games on both. Well, what's a mother to do? Is there a difference in price or quality?
 
 [00:11:14] Brian Hammerstein:  
-Well, they've gotten pretty close. There's a lot of competition now between Apple and the other companies that make the PCs that use Windows. Apple used to be more expensive, but now the Apple computers have come down. There's a particular Apple computer, a Color Classic, that they're now selling a complete system for around seven hundred dollars, which wow, seems
+Well, they've gotten pretty close. There's a lot of competition now between Apple and the other companies that make the PCs that use Windows. Apple used to be more expensive, but now the Apple computers have come down. There's a particular Apple computer, a Color Classic, that they're now selling a complete system for around $700, which wow, seems
 
 [00:11:38] Art Bell:  
 Is that a is that a basic system, Brian? In other words, do you get a modem with that, for example?
@@ -112,7 +112,7 @@ It's a 1-800-444-4345.
 All right. 1-800-444-4345.
 
 [00:14:38] Brian Hammerstein:  
-Right, and people should ask for the network service providers' packet, and they will get a list of companies all across the nation that have local phone number access that they can use. And in my case, I now have an arrangement with a local company called Connected. It's run out of a private house. In fact, this gentleman has one hundred and fifty thousand dollars worth of hardware in his basement, and he has a couple thousand people with whom he does business to connect to the internet. And I'm paying nineteen dollars and fifty cents a month, flat rate, unlimited usage.
+Right, and people should ask for the network service providers' packet, and they will get a list of companies all across the nation that have local phone number access that they can use. And in my case, I now have an arrangement with a local company called Connected. It's run out of a private house. In fact, this gentleman has $150,000 worth of hardware in his basement, and he has a couple thousand people with whom he does business to connect to the internet. And I'm paying $19.50 a month, flat rate, unlimited usage.
 
 [00:15:16] Art Bell:  
 Oh my goodness!
@@ -304,7 +304,7 @@ Then you wouldn't have the computer to use. As far as the SX/DX processor questi
 But Brian, isn't that kind of part of the creep business? And isn't a lot of it ridiculous? In other words, if I've got a computer and I can load Windows in in ten or fifteen seconds. Do I need to be able to load it in eight, or is it just some sort of perverse personal satisfaction? In other words, is there at some point is there a real reason for more speed, or is it just sort of I want to have it?
 
 [00:27:59] Brian Hammerstein:  
-Well, you know, IBM did a study a couple years ago that showed that every decrease in the response time increases the comprehension and comfort that you have with the system. So you get less tired if the system is responding more quickly. But you really have to make that decision yourself. If you're in a position to spend the extra five hundred dollars to have a faster system, then you can do it. If you only use the system occasionally, if you're just using it for word processing, if it's your first computer, you probably won't notice if you get one of the slower systems. So the the four eighty six SX twenty fives, for example, that you see being sold for around a thousand dollars would be quite adequate.
+Well, you know, IBM did a study a couple years ago that showed that every decrease in the response time increases the comprehension and comfort that you have with the system. So you get less tired if the system is responding more quickly. But you really have to make that decision yourself. If you're in a position to spend the extra $500 to have a faster system, then you can do it. If you only use the system occasionally, if you're just using it for word processing, if it's your first computer, you probably won't notice if you get one of the slower systems. So the the four eighty six SX twenty fives, for example, that you see being sold for around $1,000 would be quite adequate.
 
 [00:28:42] Art Bell:  
 They really are very fast, aren't they?
@@ -316,7 +316,7 @@ Yes.
 And he asked about again about modems. When I first got into computers, and I have sort of two levels of my life in computers. I got in the old game computer by Commodore, the Commodore C64, and I actually got into programming that, Brian. And I got a modem, and I remember paying big bucks for a three hundred baud modem, and boy, that was hot stuff. Now three hundred baud is just well, there's hardly anybody that even accepts it anymore.
 
 [00:29:13] Brian Hammerstein:  
-If you get a PC, you're really lucky because you can get those fourteen point four super fast modems. I've seen them for one hundred and fifty dollars on a card that you just slip into the back of the machine.
+If you get a PC, you're really lucky because you can get those fourteen point four super fast modems. I've seen them for $150 on a card that you just slip into the back of the machine.
 
 [00:29:25] Art Bell:  
 How did all this happen? I mean, I I paid that much or more maybe for a three hundred baud modem way back when, and now, I guess that's just technology, huh?
@@ -586,7 +586,7 @@ Huh.
 Concentrate in your local area, and then when you gather strength there, you could branch out into other regions. Sounds like a great idea.
 
 [00:42:30] Caller 7:  
-It is. People are very excited about the idea, and as as but I don't know. And it's I've been charging just three dollars a month, you know, to to list your number. You know, so so it's certainly affordable.
+It is. People are very excited about the idea, and as as but I don't know. And it's I've been charging just $3 a month, you know, to to list your number. You know, so so it's certainly affordable.
 
 [00:42:44] Art Bell:  
 Then you might make money on both ends
@@ -1247,10 +1247,10 @@ I've been there many, many times. It's. I try to do business there, but it's onc
 Well, I'm I. I spent a lot of time in Japan in the Orient myself, but many years ago, back when an American could live like a king on about five or six hundred dollars a month, that's not anymore, is it?
 
 [01:21:57] Caller 14:  
-Bowl of soup, a bowl of a cup of wonton soup in the hotel is twenty-one dollars.
+Bowl of soup, a bowl of a cup of wonton soup in the hotel is $21.
 
 [01:22:02] Art Bell:  
-Uh huh. Well, it'll be a while before I get back. Thank you. Thank you very much for the call. Take care. A bowl of soup is twenty-one dollars in the hotel. Twenty-one dollars. Yeah. Won't be vacationing in Tokyo this year. I'd I'd love to go back. I'd love to see it again. But that's ridiculous. On the first-time caller line, you're on the air.
+Uh huh. Well, it'll be a while before I get back. Thank you. Thank you very much for the call. Take care. A bowl of soup is $21 in the hotel. $21. Yeah. Won't be vacationing in Tokyo this year. I'd I'd love to go back. I'd love to see it again. But that's ridiculous. On the first-time caller line, you're on the air.
 
 [01:22:27] Caller 15:  
 Hello.
@@ -1902,7 +1902,7 @@ Yeah,
 If you can do it in Wichita, you can do it anywhere.
 
 [01:49:08] Caller 21 (Denise):  
-Well, that's absolutely right. We're you know Middle America, and if it'll if if they can get away with it here, they'll get away with it anywhere. So, and then you know, of the seventy percent on this poll, that's really upsetting.
+Well, that's absolutely right. We're you know Middle America, and if it'll if if they can get away with it here, they'll get away with it anywhere. So, and then you know, of the 70% on this poll, that's really upsetting.
 
 [01:49:20] Art Bell:  
 It is, yes.
@@ -3191,7 +3191,7 @@ Well, I, you know, what I'm saying is they're making them available to the peopl
 Well, they didn't make it available to me till I coughed up hundreds of dollars, and that's what made it available.
 
 [02:42:25] Caller 43:  
-Well, you can go down the street right now and buy a gun for fifty bucks, and turn around and kill somebody, throw the thing in the trash can.
+Well, you can go down the street right now and buy a gun for 50 bucks, and turn around and kill somebody, throw the thing in the trash can.
 
 [02:42:35] Art Bell:  
 Yeah.
@@ -3425,7 +3425,7 @@ I just don't see the logic in the liberal's argument that we need to ban these g
 Well, that's because there is no logic there.
 
 [02:54:41] Caller 48 (Keith):  
-You're right. There is no logic there. I read an FBI statistic. I believe it was that less than one tenth of one percent of all gun-related crimes are committed with assault rifles.
+You're right. There is no logic there. I read an FBI statistic. I believe it was that less than one tenth of 1% of all gun-related crimes are committed with assault rifles.
 
 [02:54:53] Art Bell:  
 That's right.

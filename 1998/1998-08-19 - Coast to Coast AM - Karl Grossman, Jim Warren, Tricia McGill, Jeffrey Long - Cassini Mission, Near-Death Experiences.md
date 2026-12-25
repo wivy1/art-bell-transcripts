@@ -140,7 +140,7 @@ And here I'm reading actually from the environmental impact statement, the offic
 Right.
 
 [00:15:12] Karl Grossman:  
-And I'm just reading from it. It's page 4-51, fuel, particle, and vapor. For all reentry cases studied, 32 to 34 percent of the plutonium fuel is expected to be released at high altitude. This isn't a fly-by accident.
+And I'm just reading from it. It's page 4-51, fuel, particle, and vapor. For all reentry cases studied, 32 to 34% of the plutonium fuel is expected to be released at high altitude. This isn't a fly-by accident.
 
 [00:15:28] Art Bell:  
 What?
@@ -152,7 +152,7 @@ Yeah.
 Now, wait a minute. Wait a minute. That's a long way from it's completely encased and nothing would get loose. It would come down intact. You're reading from the environmental impact statement that admits, asserts,
 
 [00:15:40] Karl Grossman:  
-And then even more important that the stuff stayed together as marble-sized pellets that people couldn't breathe in? Okay, that wouldn't be a serious problem. It would be a problem, but not a kind of problem. And here, as this goes on, the fraction of fuel particles released during reentry estimated to be reduced to vapor or respirable particles less than 10 microns, ranges from 66% for shallow reentries to about 20% for steep 90-degree reentries. So what they're saying is of the 72 pounds of plutonium-238 on Cassini, they're estimating that about 30 pounds would be released, and up to 30 pounds, anywhere between 20 and 66 percent, would be released as dust. In fact, slowly rain down. I speak of it raining down over months and years, and people will breathe in this stuff. I've meanwhile run this page through independent scientists, and they say, no, it isn't going to be 32 to 34 percent and 20 to 66 percent as dust. If this then hits the atmosphere on October 18th, 1999, coming in at 42,000 miles an hour, thicker than the speed of a bullet, no heat shield, it's going to be 100 percent release. I must say has isn't that a plutonium is not going to get out. You get into the documentation, you see that it will get out. The only defense NASA has, and this actually is the issue, brings us back to the issue we were talking about this evening primarily, but it covers this issue as well, is the likelihood, the probability. When I was on your show earlier before the launch, NASA was not only claiming falsely that the plutonium wouldn't be released, but was also claiming that every step of this Cassini mission was so carefully planned that, for example, a launch pad accident. As you know,
+And then even more important that the stuff stayed together as marble-sized pellets that people couldn't breathe in? Okay, that wouldn't be a serious problem. It would be a problem, but not a kind of problem. And here, as this goes on, the fraction of fuel particles released during reentry estimated to be reduced to vapor or respirable particles less than 10 microns, ranges from 66% for shallow reentries to about 20% for steep 90-degree reentries. So what they're saying is of the 72 pounds of plutonium-238 on Cassini, they're estimating that about 30 pounds would be released, and up to 30 pounds, anywhere between 20 and 66%, would be released as dust. In fact, slowly rain down. I speak of it raining down over months and years, and people will breathe in this stuff. I've meanwhile run this page through independent scientists, and they say, no, it isn't going to be 32 to 34% and 20 to 66% as dust. If this then hits the atmosphere on October 18th, 1999, coming in at 42,000 miles an hour, thicker than the speed of a bullet, no heat shield, it's going to be 100 percent release. I must say has isn't that a plutonium is not going to get out. You get into the documentation, you see that it will get out. The only defense NASA has, and this actually is the issue, brings us back to the issue we were talking about this evening primarily, but it covers this issue as well, is the likelihood, the probability. When I was on your show earlier before the launch, NASA was not only claiming falsely that the plutonium wouldn't be released, but was also claiming that every step of this Cassini mission was so carefully planned that, for example, a launch pad accident. As you know,
 
 [00:17:50] Art Bell:  
 We're coming to the bottom of the hour here. Dr. Michio Kaku agrees with you completely on these dangers, gentlemen. Hold on. We'll be right back. You haven't even heard the scary part yet. This is Coast to Coast AM.
@@ -2219,13 +2219,13 @@ All right.
 Or what would be viewed by them as hell with?
 
 [02:44:38] Art Bell:  
-No, no, no. That's a fine question, and there are two answers to it. One is yes, there are reports. I think one of you said only one or two percent, something like that.
+No, no, no. That's a fine question, and there are two answers to it. One is yes, there are reports. I think one of you said only 1 or 2%, something like that.
 
 [02:44:49] Tricia McGill:  
 Right.
 
 [02:44:50] Art Bell:  
-But there's a big factor here that has to be talked about, and that is that I would bet you ninety percent plus of those people who go to hell and back don't exactly come back and tell their family members about it, or a nurse, or a doctor, or anything else. That's just my opinion.
+But there's a big factor here that has to be talked about, and that is that I would bet you 90% plus of those people who go to hell and back don't exactly come back and tell their family members about it, or a nurse, or a doctor, or anything else. That's just my opinion.
 
 [02:45:08] Tricia McGill:  
 That's probably likely, yeah.

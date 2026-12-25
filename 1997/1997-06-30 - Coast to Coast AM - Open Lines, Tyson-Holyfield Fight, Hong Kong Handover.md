@@ -185,7 +185,7 @@ No, he didn't.
 He missed on most of them.
 
 [00:26:01] Art Bell:  
-No, he missed on as far as I know. The A ten. The A ten. He missed on that one, and that's the only one I know of. And he only guaranteed that at 80 percent, if you recall.
+No, he missed on as far as I know. The A ten. The A ten. He missed on that one, and that's the only one I know of. And he only guaranteed that at 80%, if you recall.
 
 [00:26:12] Caller 2:  
 And I think he's going to miss at the one coming up in springtime of next year.

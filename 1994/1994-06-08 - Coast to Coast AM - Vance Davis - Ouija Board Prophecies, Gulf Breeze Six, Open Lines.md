@@ -3126,7 +3126,7 @@ Okay. Now, my family was involved in this, and I can prove it to you.
 Involved how?
 
 [02:09:42] Caller 24:  
-Okay. This is how they was involved. My brother-in-law worked for the CIA. They was paid two million dollars to go over there and bring back the terrorist of the Pan Am flight. The Libyan government paid our government off twenty million. Now, the person you can talk to-do you want to know his name?
+Okay. This is how they was involved. My brother-in-law worked for the CIA. They was paid $2 million to go over there and bring back the terrorist of the Pan Am flight. The Libyan government paid our government off twenty million. Now, the person you can talk to-do you want to know his name?
 
 [02:10:10] Art Bell:  
 No, I don't want you to give it on the air. No.

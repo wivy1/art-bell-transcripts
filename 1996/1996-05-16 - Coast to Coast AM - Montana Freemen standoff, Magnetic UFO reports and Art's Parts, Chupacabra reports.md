@@ -1553,7 +1553,7 @@ Well, I guess anybody can do that, huh?
 I don't know.
 
 [01:58:27] Art Bell:  
-I mean, set up your own little law within the law, land within the land, sovereignty within the sovereignty, and say you are sovereign, and we are serving this on you because we think you did something wrong, and you owe us five million dollars, and so we're going to start writing checks on that, even though you haven't put the five million in there, and that's cool.
+I mean, set up your own little law within the law, land within the land, sovereignty within the sovereignty, and say you are sovereign, and we are serving this on you because we think you did something wrong, and you owe us $5 million, and so we're going to start writing checks on that, even though you haven't put the five million in there, and that's cool.
 
 [01:58:49] Caller 28:  
 Well, let's say the town of Pahrump served a subpoena for someone to come down, and they didn't show up. What would happen?
@@ -1793,7 +1793,7 @@ Calling from Anchorage.
 Yes, sir.
 
 [02:16:36] Caller 33:  
-You know these new hundred-dollar bills. I noticed something about them. Well, not only are they ugly-looking.
+You know these new $100 bills. I noticed something about them. Well, not only are they ugly-looking.
 
 [02:16:43] Art Bell:  
 They are ugly.
@@ -2024,7 +2024,7 @@ Nothing like that.
 Nothing. But this phenomenon of materializing and dematerializing is very, very well documented scientifically. There is a guy in India by the name Sai Baba who is materializing items every day for many years, and he's doing it in front of the scientific community every day, and it's a known fact. There's nothing unusual about it. But scientifically, we do not understand how it is done. Uri Geller was tested in UCLA by Professor Semenov, and similar events happened there. I was working at UCLA at the time, and everybody knew about it in the United States, but they just kept quiet about it.
 
 [02:26:45] Art Bell:  
-All right, sir. I thank you for the call. That's New Zealand, and it would, as a matter of fact, now that I think about it, be very interesting to hear from other parts of the country. I may have to get, as a matter of fact, I may talk to the network in the morning and get the restriction on Mexico lifted, so that we can begin hearing from different states in Mexico. Now, if you want to get through to us internationally, as that man did, the way to do it is to call the AT&T operator, or get the AT&T a USA direct access number for your country, wherever you are, and then call 800-893-0903. That's 800-893-0903. And I may seek to lift the restriction on Mexico, because I would like to be hearing from Mexico right now, and I know it's very difficult for them to get through. All right, you heard a gentleman call a little while ago about the ugly hundred dollar bills. Man, they really are ugly. These new hundreds. Wonder if they did a test. You know how you normally test product products in test markets, that kind of thing. If they tested the hundred and the public's reaction to it before they printed and issued it, I doubt it, because I've not talked to anybody who thinks this bill is worth it. Anything. It presumably is still worth something, but therein lies a problem. It may be worth less at some point, and with one bill printed domestically and another one in use internationally, it would enable them them, in quotes, to devalue the domestic currency, and that may be exactly what's going to occur.
+All right, sir. I thank you for the call. That's New Zealand, and it would, as a matter of fact, now that I think about it, be very interesting to hear from other parts of the country. I may have to get, as a matter of fact, I may talk to the network in the morning and get the restriction on Mexico lifted, so that we can begin hearing from different states in Mexico. Now, if you want to get through to us internationally, as that man did, the way to do it is to call the AT&T operator, or get the AT&T a USA direct access number for your country, wherever you are, and then call 800-893-0903. That's 800-893-0903. And I may seek to lift the restriction on Mexico, because I would like to be hearing from Mexico right now, and I know it's very difficult for them to get through. All right, you heard a gentleman call a little while ago about the ugly $100 bills. Man, they really are ugly. These new hundreds. Wonder if they did a test. You know how you normally test product products in test markets, that kind of thing. If they tested the hundred and the public's reaction to it before they printed and issued it, I doubt it, because I've not talked to anybody who thinks this bill is worth it. Anything. It presumably is still worth something, but therein lies a problem. It may be worth less at some point, and with one bill printed domestically and another one in use internationally, it would enable them them, in quotes, to devalue the domestic currency, and that may be exactly what's going to occur.
 
 [02:29:09] Art Bell:  
 First-time caller line, you're on the air. Hi.
@@ -2273,7 +2273,7 @@ Did you know there's also numerous other cases that say that the citizen is not 
 That's all well and good, but please.
 
 [02:41:56] Caller 39 (Kevin):  
-But these are points of law that they should have addressed. And under administrative law, no person, which can be, which in that case is being invoked remedially, which is going to be construed liberally, no person shall be deprived of life, liberty, or property without due process. And due process is a hearing, an open and public hearing. That's why these guys cannot be arrested without a hearing. And we all we we make all these assumptions. We make the assumptions that they wrote bad checks. Do we have any evidence of that? I happen to know what they were doing, and they weren't writing bad checks. They were what they call warrants. Okay, and and why do you think people called these banks and said, " Hey, I've got this thing here, and it's for a million dollars. What do I do with it?" And the bank would say, " Well, it's good. Go ahead and take it.
+But these are points of law that they should have addressed. And under administrative law, no person, which can be, which in that case is being invoked remedially, which is going to be construed liberally, no person shall be deprived of life, liberty, or property without due process. And due process is a hearing, an open and public hearing. That's why these guys cannot be arrested without a hearing. And we all we we make all these assumptions. We make the assumptions that they wrote bad checks. Do we have any evidence of that? I happen to know what they were doing, and they weren't writing bad checks. They were what they call warrants. Okay, and and why do you think people called these banks and said, " Hey, I've got this thing here, and it's for $1 million. What do I do with it?" And the bank would say, " Well, it's good. Go ahead and take it.
 
 [02:42:46] Caller 40 (Matt):  
 Big deal. If they're in the right, if they are truly Abiding by the law, if they are truly doing the right thing, then let them knock this stuff off. Let them come out of this. I won't use the word compound. Let them come out of their area.
@@ -2473,7 +2473,7 @@ And then raise a couple of counter arguments. Actually, I'm progressive, so I'm 
 All right. Before you get to that, you you are correct. I am defending the present system. I'm not saying it is perfect, but and nor would I say that I'm in a position to say how it would be improved. I think juries are good, generally not perfect, but a trial by your peers. I yeah, I would I like the system.
 
 [02:59:48] Caller 42:  
-Well, okay, I have two sets of comments. The first set of comments relates to the judicial system. Who controls legislation is the first question. Realizing that one percent of the population controls forty percent of the wealth, ten percent controls seventy percent of the wealth. We know that almost all legislation in Congress and in the state legislatures are certainly not controlled by the majority of the people. Second, the law has become much more complex.
+Well, okay, I have two sets of comments. The first set of comments relates to the judicial system. Who controls legislation is the first question. Realizing that 1% of the population controls 40% of the wealth, 10% controls 70% of the wealth. We know that almost all legislation in Congress and in the state legislatures are certainly not controlled by the majority of the people. Second, the law has become much more complex.
 
 [03:00:14] Art Bell:  
 Oh, you wait a minute! One thing at a time. Your argument would carry more weight if there was a disproportionately large vote allotted to those with the resources you talked about-the top one or ten percent or whatever. But in fact, everybody has one vote.

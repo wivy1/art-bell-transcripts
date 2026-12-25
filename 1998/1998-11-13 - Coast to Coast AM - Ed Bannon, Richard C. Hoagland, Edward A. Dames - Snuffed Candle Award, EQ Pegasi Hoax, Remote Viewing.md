@@ -434,7 +434,7 @@ Not be well guided. No, no. This is really strange. You know the height of bizar
 Really?
 
 [00:26:54] Richard C. Hoagland:  
-A 20 percent kill rate for the satellites.
+A 20% kill rate for the satellites.
 
 [00:26:58] Art Bell:  
 That would be devastating.
@@ -947,19 +947,19 @@ Whatever, what other euphemisms I can find, I'll use.
 So technical remote viewing, while not always accurate to the very finest detail, unless you do a whole lot of work, generally seems to have proven out to be accurate in the larger picture?
 
 [01:09:55] Edward A. Dames:  
-Without question. We, on a single session, on a single train session, you know that we teach this. Our company teaches this to the public. A single remote viewer will be 80 percent accurate the first time around, or any given 45-minute technical remote viewing session. The 20 percent inaccuracy we can work out. I'll give you an example of what I mean by 20 percent on this report that I mentioned to the sheriff's office in Jacksonville, Florida, on Maddie Rae Clifton.
+Without question. We, on a single session, on a single train session, you know that we teach this. Our company teaches this to the public. A single remote viewer will be 80% accurate the first time around, or any given 45-minute technical remote viewing session. The 20% inaccuracy we can work out. I'll give you an example of what I mean by 20% on this report that I mentioned to the sheriff's office in Jacksonville, Florida, on Maddie Rae Clifton.
 
 [01:10:25] Art Bell:  
 Right.
 
 [01:10:26] Edward A. Dames:  
-Just so she doesn't die, she will not have died in vain. I want to talk about her, the case. There wasn't a lot of time. We had, we only had time to do two sessions before we got a report out, and we put it out on the street as raw intelligence, and we knew that it would only be 80 percent correct. Now we have to be right or wrong on the child's death. We can't say- we've got to be 100 percent sure on that, Art.
+Just so she doesn't die, she will not have died in vain. I want to talk about her, the case. There wasn't a lot of time. We had, we only had time to do two sessions before we got a report out, and we put it out on the street as raw intelligence, and we knew that it would only be 80% correct. Now we have to be right or wrong on the child's death. We can't say- we've got to be 100% sure on that, Art.
 
 [01:10:52] Art Bell:  
 Right?
 
 [01:10:52] Edward A. Dames:  
-Okay, but the details, you know, the devil is in the details. We were, we're not 100 percent right on. For instance, I said in my own remote viewing work that her body is submerged, trapped beneath a metal grate or a wire grid. In fact, her body was underneath a filled water bed.
+Okay, but the details, you know, the devil is in the details. We were, we're not 100% right on. For instance, I said in my own remote viewing work that her body is submerged, trapped beneath a metal grate or a wire grid. In fact, her body was underneath a filled water bed.
 
 [01:11:13] Art Bell:  
 Yeah, I've got faxes from you to prove what you're saying.

@@ -554,7 +554,7 @@ Precisely exonerated. That's right. People, of course, they go back and revisit 
 Right.
 
 [00:47:21] Art Bell:  
-But the implication of this is that about 25 percent of the criminals charged in these kinds of cases are in jail without cause. They are innocent people. That is an amazing thing to contemplate.
+But the implication of this is that about 25% of the criminals charged in these kinds of cases are in jail without cause. They are innocent people. That is an amazing thing to contemplate.
 
 [00:47:40] Sue Kovach:  
 Right. We're sending the wrong people away.

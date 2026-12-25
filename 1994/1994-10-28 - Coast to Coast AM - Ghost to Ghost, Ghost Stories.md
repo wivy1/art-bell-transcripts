@@ -525,7 +525,7 @@ And what was going on was he was seeing another woman, who later turned out to b
 My God, how did you get through this?
 
 [00:47:29] Caller 8:  
-It's still going on. My son, he's spirited my son away, and my son became addicted to drugs. Showed up on my doorstep last October, all into the master, and sang to me, "Satan rules." And he brought with him head lice, body lice, chicken lice, and mites. And a year has gone by. I've spent three thousand dollars, and I'm still fighting these things.
+It's still going on. My son, he's spirited my son away, and my son became addicted to drugs. Showed up on my doorstep last October, all into the master, and sang to me, "Satan rules." And he brought with him head lice, body lice, chicken lice, and mites. And a year has gone by. I've spent $3,000, and I'm still fighting these things.
 
 My son has come and gone. Before he left, he said to me, "The master has plans for your life." The next day, my brake fluid was drained. Just weird things just keep happening in this house. There's an odd smell in his room of rotten oranges. I had two other people stay just for brief periods of time, and there was dead smells coming from underneath. I'm still battling this at this moment.
 

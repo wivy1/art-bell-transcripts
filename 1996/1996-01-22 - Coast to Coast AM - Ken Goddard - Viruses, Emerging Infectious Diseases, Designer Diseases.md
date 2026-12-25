@@ -1202,7 +1202,7 @@ It is worthwhile. It's exciting. I just had a couple of comments. You had that q
 Yes, sir.
 
 [01:09:31] Caller 13 (Mike):  
-From what I understand, about half of the people, maybe 55 percent, will ultimately get full-blown AIDS. About 20 to 25 percent will get the ARC. They'll eventually die along 20 year deaths. AIDS-related complexes, and then there's about 20 percent. It seems, and the numbers are going down there a little bit, but seems to be studying out at about 20 percent will carry HIV positive, but they'll be asymptomatic.
+From what I understand, about half of the people, maybe 55%, will ultimately get full-blown AIDS. About 20 to 25% will get the ARC. They'll eventually die along 20 year deaths. AIDS-related complexes, and then there's about 20%. It seems, and the numbers are going down there a little bit, but seems to be studying out at about 20% will carry HIV positive, but they'll be asymptomatic.
 
 [01:10:03] Ken Goddard:  
 Which may we need to find out why their immune systems can do that.

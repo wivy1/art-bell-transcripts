@@ -1335,7 +1335,7 @@ Yes, it It's tribal, and I would like to ask Robert Morning Sky what his opinion
 Can you respond?
 
 [01:58:57] Caller 23 (Morning Star):  
-I've researched quite a long time this subject, and I think he's absolutely one hundred percent right on.
+I've researched quite a long time this subject, and I think he's absolutely 100% right on.
 
 [01:59:07] Robert Morning Sky:  
 Yeah.

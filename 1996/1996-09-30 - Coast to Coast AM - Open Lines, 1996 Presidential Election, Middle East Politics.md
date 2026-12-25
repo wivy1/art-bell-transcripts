@@ -1306,7 +1306,7 @@ Ah, yes, sir.
 You-they stated that objects up up above and even in the room above that lost weight, possibly
 
 [01:37:05] Art Bell:  
-Up to two percent. Yes.
+Up to 2%. Yes.
 
 [01:37:07] Caller 21 (Adrian):  
 Okay, I was just going to mention something called standing columnar waves, and this-I
@@ -1941,7 +1941,7 @@ Ah, yes, they have pictures of them. You know, alive in North Africa.
 In North Africa. All right, sir. Well, I've got to run. I appreciate the call from New Orleans once again. Oh, west of the Rockies, you're on the air. Good morning.
 
 [02:10:35] Caller 30:  
-You know, I was watching those vice president debates. You know, and and I was picking up on Ross Perot a little bit of a side show like he's doing. Is like he was his vice president running mate was saying like, if he gets five percent of the of the population vote, you know, of the vote, yeah, he is going to get fifty percent funding for next for the next for the next next race or whatever. And if he gets twenty five percent, and he'll get he'll get a hundred percent funding for the next presidential race, or his party will.
+You know, I was watching those vice president debates. You know, and and I was picking up on Ross Perot a little bit of a side show like he's doing. Is like he was his vice president running mate was saying like, if he gets 5% of the of the population vote, you know, of the vote, yeah, he is going to get 50% funding for next for the next for the next next race or whatever. And if he gets 25%, and he'll get he'll get a hundred percent funding for the next presidential race, or his party will.
 
 [02:11:08] Art Bell:  
 Well, he doesn't need to worry about that. They're not going to get twenty five percent. They'll be lucky to get five.

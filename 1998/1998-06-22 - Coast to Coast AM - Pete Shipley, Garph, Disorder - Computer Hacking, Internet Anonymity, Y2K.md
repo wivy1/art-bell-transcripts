@@ -368,7 +368,7 @@ Right.
 Bad, bad, bad.
 
 [00:38:16] Caller 6 (Andy):  
-And not only that, when I got out of work tonight, working in Clearwater Beach, if you look at the street lights, you can see this like haze. And I don't know if it's coming from the fires in Mexico or here. Right. But it's a combination of the two. And then with that and the heat, I mean, the health factor, asthma has gone up 200 percent.
+And not only that, when I got out of work tonight, working in Clearwater Beach, if you look at the street lights, you can see this like haze. And I don't know if it's coming from the fires in Mexico or here. Right. But it's a combination of the two. And then with that and the heat, I mean, the health factor, asthma has gone up 200%.
 
 [00:38:35] Art Bell:  
 Yes, and in many places, people are simply being told, "Do not leave your home. Stay inside in air conditioning."
@@ -608,7 +608,7 @@ The reason I was calling you this morning was I sent a package to you there last
 What what exactly are they going to do?
 
 [00:49:25] Caller 9 (Steve):  
-Well, the target of the project they've got a number of NASA and NSF scientists, as well as other scientists from Japan, Canada, and the U.S. I guess there's about 50 of them or so. They're targeting the Arctic pack ice and how global warming is affecting melting. Each year, about 50 percent of the
+Well, the target of the project they've got a number of NASA and NSF scientists, as well as other scientists from Japan, Canada, and the U.S. I guess there's about 50 of them or so. They're targeting the Arctic pack ice and how global warming is affecting melting. Each year, about 50% of the
 
 [00:49:46] Art Bell:  
 Well, we know that most ice worldwide now is in quick retreat.
@@ -1682,7 +1682,7 @@ We're going to lose a bunch of them.
 What happened last time we lost a satellite?
 
 [01:50:10] Art Bell:  
-The 90 percent of the pagers stopped working, and a lot of other things stopped working too.
+The 90% of the pagers stopped working, and a lot of other things stopped working too.
 
 [01:50:15] Pete Shipley:  
 QED. Now let's talk about GPSs. You're familiar with these wonderful little devices? They cost 200 bucks now.
@@ -2723,7 +2723,7 @@ Good question. Well, how many of them are actually hackers? Yeah, that's the oth
 Okay.
 
 [02:49:24] Disorder:  
-Art, I'll give you a hint. Ninety percent of the people you see in news articles being arrested for hacking,
+Art, I'll give you a hint. 90% of the people you see in news articles being arrested for hacking,
 
 [02:49:29] Art Bell:  
 Yes,
@@ -4097,7 +4097,7 @@ The east side of it does back up to some homes, but those have been protected, a
 Fires have burned about 100,000 acres of land since Memorial Day, leaving much of the state in a smoky haze, with dozens of new fires breaking out every day.
 
 [03:54:37] Rick Flagg:  
-Florida's wildfires are the result of two months of desert-like conditions. The drought has wiped out 90 percent of the corn crop in North Florida. And Agriculture Commissioner Bob Crawford, says hay, peanut, cotton, watermelon, and soybean crops are taking a beating.
+Florida's wildfires are the result of two months of desert-like conditions. The drought has wiped out 90% of the corn crop in North Florida. And Agriculture Commissioner Bob Crawford, says hay, peanut, cotton, watermelon, and soybean crops are taking a beating.
 
 [03:54:49] Bob Crawford:  
 We estimate the damage at this point to be in excess of $100 million, and losses continue to mount on an hourly basis.

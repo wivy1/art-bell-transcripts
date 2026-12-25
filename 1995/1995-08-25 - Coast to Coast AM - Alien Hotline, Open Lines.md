@@ -212,7 +212,7 @@ But
 You know what? I think we've got a lot more truckers listening right here.
 
 [00:27:12] Caller 3 (Tom):  
-I think there's about a 90 percent probability, sure.
+I think there's about a 90% probability, sure.
 
 [00:27:15] Art Bell:  
 Yeah.
@@ -635,7 +635,7 @@ Outgassing.
 Right, and that the magma is apparently like just a mile and a half below surface.
 
 [00:45:36] Art Bell:  
-I know. Listen, this is getting very serious, and the people of Montserrat are being evacuated. The scientists consider an 80 percent probability of a major eruption. Mother, Mama Earth, getting ready here.
+I know. Listen, this is getting very serious, and the people of Montserrat are being evacuated. The scientists consider an 80% probability of a major eruption. Mother, Mama Earth, getting ready here.
 
 [00:45:50] Caller 8:  
 Right, and this is the place in California, Mammoth Lakes, where all the trees are dying around it
@@ -1608,7 +1608,7 @@ I would prefer they earn their money off the sweat of the brow of the machines. 
 Well, you could argue this would enrich other nations, ultimately, and be to their benefit, or you could argue that we would, as capitalists, be lousy enslavers of other people, and there would be plenty of people who would argue exactly that.
 
 [01:16:59] Caller 20 (Gary):  
-Well, you're absolutely right, and we'll have to think about it a while. But I just wanted to broach the idea. I mean, given the fact that it may come to the day when only 20 percent of the whole population of this country will turn out enough goods and services in this country to satisfy 100 percent of the wants, but who will be able to buy all the products?
+Well, you're absolutely right, and we'll have to think about it a while. But I just wanted to broach the idea. I mean, given the fact that it may come to the day when only 20% of the whole population of this country will turn out enough goods and services in this country to satisfy 100% of the wants, but who will be able to buy all the products?
 
 [01:17:19] Art Bell:  
 Truly, an intriguing question.

@@ -1898,7 +1898,7 @@ Houston, all right.
 Yeah, I have a couple quick, techie questions about what you're doing. How accurate percent wise have you determined that your method, new method of remote viewing is?
 
 [03:07:09] Edward A. Dames:  
-Technical remote viewing used by a trained remote viewer is 80 percent per session. So, using Bayesian posterior probabilities, if one remote viewer works the same target again and again and again, they can raise the likelihood that the data is accurate up to around 90 to 95 percent. When used as a team, it's always ninety-five percent or higher.
+Technical remote viewing used by a trained remote viewer is 80% per session. So, using Bayesian posterior probabilities, if one remote viewer works the same target again and again and again, they can raise the likelihood that the data is accurate up to around 90 to 95%. When used as a team, it's always 95% or higher.
 
 [03:07:34] Caller 12:  
 Wow, do you hear things, or is it just visual?

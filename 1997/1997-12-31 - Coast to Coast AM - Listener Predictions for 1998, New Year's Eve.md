@@ -130,7 +130,7 @@ Ooh. Do you think? Do you think it'll show up here?
 I don't know.
 
 [00:21:24] Art Bell:  
-I hope not. Boy, I hope not too, because the fatality is, from what I can see, probably around thirty or forty percent.
+I hope not. Boy, I hope not too, because the fatality is, from what I can see, probably around 30 or 40%.
 
 [00:21:30] Caller 2:  
 Yeah.

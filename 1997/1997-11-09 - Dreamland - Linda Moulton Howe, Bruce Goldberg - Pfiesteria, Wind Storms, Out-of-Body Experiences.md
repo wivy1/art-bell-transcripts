@@ -206,7 +206,7 @@ Two things, Linda, that he said that hit me in the face: a 270 percent increase 
 Right,
 
 [00:33:27] Art Bell:  
-And a 211 percent increase in species exhibiting disease. Now, now what he laid down the line, I thought really appropriately, was in effect we're sick of hearing that this is just more reporting going on, and that's the only reason that we're noticing this. He in essence said that's B.S. We've got a solid scientific study here.
+And a 211% increase in species exhibiting disease. Now, now what he laid down the line, I thought really appropriately, was in effect we're sick of hearing that this is just more reporting going on, and that's the only reason that we're noticing this. He in essence said that's B.S. We've got a solid scientific study here.
 
 [00:33:49] Linda Moulton Howe:  
 That's right.

@@ -67,7 +67,7 @@ But the Soviets did a different thing. They used natural psychics.
 And their success rate?
 
 [00:11:25] Courtney Brown:  
-Eighty percent. But that means they got to be fairly close to the U.S. accuracy rate. But the Soviet Union came apart, as you know, and it should be noted that their technology for doing this, for setting up a team and getting the procedures set in place that organized the highly trained natural psychics to get this eighty-five percent accuracy rate, which was no small task. Those procedures were sold to the highest bidders when the Soviet Union collapsed, and two countries bought them, and one of those is a perceived enemy of the United States that we have bombed in the past. And so, you can be guaranteed whether you hear about it in the news or not.
+80%. But that means they got to be fairly close to the U.S. accuracy rate. But the Soviet Union came apart, as you know, and it should be noted that their technology for doing this, for setting up a team and getting the procedures set in place that organized the highly trained natural psychics to get this 85% accuracy rate, which was no small task. Those procedures were sold to the highest bidders when the Soviet Union collapsed, and two countries bought them, and one of those is a perceived enemy of the United States that we have bombed in the past. And so, you can be guaranteed whether you hear about it in the news or not.
 
 [00:12:11] Art Bell:  
 Iraq.
@@ -480,7 +480,7 @@ Well, it varies as you get better at it. So when you first start it, but I shoul
 So you're saying repeatedly,
 
 [01:16:06] Courtney Brown:  
-Absolutely, 100 percent of the time. Bottom line,
+Absolutely, 100% of the time. Bottom line,
 
 [01:16:08] Art Bell:  
 100 percent of the time.
@@ -858,7 +858,7 @@ A target. Now, there's two fascinating answers to this. The first is when the U.
 Right.
 
 [01:49:37] Courtney Brown:  
-They did. They got the best natural psychics and coordinated their activities, and they developed an eighty percent accuracy rate. Now, the U.S. team in the Pentagon targeted the Soviet team, and they came. They sent a remote viewer there under highly controlled conditions. Again, the remote viewer was not told what the target was. And that it you know they did the target. The remote viewer found himself looking at a conversation between a woman who turned out to be the high-ranking commander of the Soviet unit.
+They did. They got the best natural psychics and coordinated their activities, and they developed an 80% accuracy rate. Now, the U.S. team in the Pentagon targeted the Soviet team, and they came. They sent a remote viewer there under highly controlled conditions. Again, the remote viewer was not told what the target was. And that it you know they did the target. The remote viewer found himself looking at a conversation between a woman who turned out to be the high-ranking commander of the Soviet unit.
 
 [01:50:12] Art Bell:  
 Right.

@@ -83,7 +83,7 @@ Oh yes, I'm sure they are. I'm sure they are.
 Is evil in America? Evil in the world increasing?
 
 [00:09:00] Malachi Martin:  
-Well, the only way I can answer that question without sort of sensationalism, Art, is as follows: that since 1972 or three, when the group I am associated with started, as a very quiet, discreet group, but since then, incidences and types of demonic assault have increased. First of all, the increase has been about 750 percent since that time.
+Well, the only way I can answer that question without sort of sensationalism, Art, is as follows: that since 1972 or three, when the group I am associated with started, as a very quiet, discreet group, but since then, incidences and types of demonic assault have increased. First of all, the increase has been about 750% since that time.
 
 [00:09:31] Art Bell:  
 750 percent?
@@ -143,7 +143,7 @@ There is, there is, and there's much more than is is reported in public by the m
 Well, I understand that on the one hand, with regard to the possibility of copycat crimes. However, if this really is on the increase in America now, shouldn't we know about it?
 
 [00:12:40] Malachi Martin:  
-Yes, I think we should. The incidence-it's more frequent as far as the incidence of it. If you drew a graph, you'd find an increase of over 700 percent since the early 1970s.
+Yes, I think we should. The incidence-it's more frequent as far as the incidence of it. If you drew a graph, you'd find an increase of over 700% since the early 1970s.
 
 [00:12:55] Art Bell:  
 Now, who keeps track of that? Are you the one?

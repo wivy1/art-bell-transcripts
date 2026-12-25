@@ -780,7 +780,7 @@ They're not they're not proposing that.
 What they want? But they are. They're saying they're their own sovereign nation. A sovereign nation makes its own laws.
 
 [01:06:19] Caller 8 (Bob):  
-Let me let me read you something, Steve. They've asked for a trial at common law. And Article Seven of our Constitution says, "In suits at common law, where the value in controversy shall exceed twenty dollars, the right of trial by jury shall be preserved, and no fact tried by a jury shall be otherwise re-examined in any court of the United States than according to the rules of common law."
+Let me let me read you something, Steve. They've asked for a trial at common law. And Article Seven of our Constitution says, "In suits at common law, where the value in controversy shall exceed $20, the right of trial by jury shall be preserved, and no fact tried by a jury shall be otherwise re-examined in any court of the United States than according to the rules of common law."
 
 [01:06:39] Caller 9 (Steve):  
 All right. Well, then why are these guys willing to come out and have their day in court?
@@ -840,13 +840,13 @@ Let's take a look at the mortgage. Let's just take a look at that for a minute.
 All right.
 
 [01:09:41] Caller 8 (Bob):  
-Okay. You go into a bank, and you say, I need a mortgage. I'm going to buy this house over here for one hundred fifty thousand dollars.
+Okay. You go into a bank, and you say, I need a mortgage. I'm going to buy this house over here for $150,000.
 
 [01:09:47] Caller 9 (Steve):  
 Okay, right. Yeah.
 
 [01:09:49] Caller 8 (Bob):  
-Okay. You still have the credit application, and you hand it to the banker. The banker looks at it, and in the meantime, he's got his buddy calling up the Federal Reserve, and he says, "We need to borrow one hundred fifty thousand dollars for this guy. What's the rate on that?" And the Federal Reserve says, "Oh, you're getting money right now at one point over prime." So they buy it for one point over prime, and then they loan it to you for five points over prime. Now, didn't make any money.
+Okay. You still have the credit application, and you hand it to the banker. The banker looks at it, and in the meantime, he's got his buddy calling up the Federal Reserve, and he says, "We need to borrow $150,000 for this guy. What's the rate on that?" And the Federal Reserve says, "Oh, you're getting money right now at one point over prime." So they buy it for one point over prime, and then they loan it to you for five points over prime. Now, didn't make any money.
 
 [01:10:10] Caller 9 (Steve):  
 There wouldn't be a bank for me to borrow from, though.
@@ -2457,7 +2457,7 @@ Well, it may have been. It could be that. It could be that, too. A lab mistake, 
 [02:36:08] Caller 37 (Kurt):  
 Yeah, there must be. Anyway, if you were interested, they provide buyable recordings of all their documentaries, and I'm sure you could get a copy of that. And they have different, I think they interviewed a scientist and some local natives down there and whatnot, and I'm sure they could elaborate more on the freakish mutations that are being caused down in that area.
 
-Another point I wanted to get to on the Freemen situation. I think there's, I've got an idea of how we could change the face of politics in the United States without getting extremely radical. One way being, if we could start a grassroots movement and build a lot of numbers and get some good ideology going on, some good government reform, we could hire our, we could build it up and hire our own investigative team with some top people with like-minded ideology and hire some strong lobbyists and persuade the government to allow us to, persuade them to allow us to do some investigating into the money that's being wasted by the military complex. For instance, the five hundred dollar toilet seats, et cetera.
+Another point I wanted to get to on the Freemen situation. I think there's, I've got an idea of how we could change the face of politics in the United States without getting extremely radical. One way being, if we could start a grassroots movement and build a lot of numbers and get some good ideology going on, some good government reform, we could hire our, we could build it up and hire our own investigative team with some top people with like-minded ideology and hire some strong lobbyists and persuade the government to allow us to, persuade them to allow us to do some investigating into the money that's being wasted by the military complex. For instance, the $500 toilet seats, et cetera.
 
 [02:37:30] Art Bell:  
 Well, that's, sir, there's been a lot of that that's gone on. It's just that people have ignored it. The Grace Commission is a very good example. They issued a report that documented billions of dollars in waste, not just in military but in all sectors of government. And people chose to attack Peter Grace instead of listening to what he said. We'll be back.

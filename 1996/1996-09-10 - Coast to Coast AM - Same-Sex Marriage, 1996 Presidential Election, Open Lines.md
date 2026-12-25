@@ -1132,16 +1132,16 @@ The thing on the homo, the gay thing.
 Yes.
 
 [01:36:12] Caller 17 (Italian Stallion):  
-What is the percentage? Isn't it really low in the America? Isn't it like what of the American population? What is it? Three percent.
+What is the percentage? Isn't it really low in the America? Isn't it like what of the American population? What is it? 3%.
 
 [01:36:21] Art Bell:  
 Well, they say two or three million gays.
 
 [01:36:23] Art Bell:  
-They say ten percent. And
+They say 10%. And
 
 [01:36:25] Caller 17 (Italian Stallion):  
-Yeah, ten percent. Because I believe the heterosexuals, you know, there's a whole lot more of those, and seems like to me a majority would rule, wouldn't it? Or
+Yeah, 10%. Because I believe the heterosexuals, you know, there's a whole lot more of those, and seems like to me a majority would rule, wouldn't it? Or
 
 [01:36:34] Art Bell:  
 No.

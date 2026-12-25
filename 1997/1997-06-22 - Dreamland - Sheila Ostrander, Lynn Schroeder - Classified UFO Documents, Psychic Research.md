@@ -449,7 +449,7 @@ Well, the seeds of it came from our trip to Russia. We met Dr. Georgi Lozanov in
 Sure.
 
 [00:38:57] Lynn Schroeder:  
-And this is a method of dipping into that 95 or ninety percent of yourself-that scientists always say we don't use-it works in various ways. The two keys of it are music. There's a very special kind of baroque slow music that balances the body and appears to enhance the mind. In other words, at University of Iowa, they did tests and found that with this particular type of baroque, people learned 24 percent faster, remembered, had long-term retention 26 percent better than before. It's used for all kinds of factual learning. It's now gone into business training all over the world, AT&T, IBM, that sort of stuff. But to get to your caller's question,
+And this is a method of dipping into that 95 or 90% of yourself-that scientists always say we don't use-it works in various ways. The two keys of it are music. There's a very special kind of baroque slow music that balances the body and appears to enhance the mind. In other words, at University of Iowa, they did tests and found that with this particular type of baroque, people learned 24% faster, remembered, had long-term retention 26% better than before. It's used for all kinds of factual learning. It's now gone into business training all over the world, AT&T, IBM, that sort of stuff. But to get to your caller's question,
 
 [00:39:35] Art Bell:  
 A deep state of hypnosis.

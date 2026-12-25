@@ -404,7 +404,7 @@ Yeah,
 And we could dissect it and find out about it.
 
 [00:22:34] Stan Johnson:  
-That's right. We don't. I don't believe that. Now you talk about all this other. I don't travel around too much because I cannot afford. I don't take money for a lot of stuff. I make about. I'll make about oh maybe two thousand dollars off my book I got out, but that'll be about it. I imagine because I go to seminars. I will get, if I may say so, a place that I'm going to be in June.
+That's right. We don't. I don't believe that. Now you talk about all this other. I don't travel around too much because I cannot afford. I don't take money for a lot of stuff. I make about. I'll make about oh maybe $2,000 off my book I got out, but that'll be about it. I imagine because I go to seminars. I will get, if I may say so, a place that I'm going to be in June.
 
 [00:23:02] Art Bell:  
 Oh, you're welcome to, sure.
@@ -503,7 +503,7 @@ That's a good question. If you could
 Make, because they're friends of mine, they're just like family.
 
 [00:26:51] Art Bell:  
-I know, but a million dollars is a lot of money, Stan.
+I know, but $1 million is a lot of money, Stan.
 
 [00:26:53] Stan Johnson:  
 Yeah, I'm always in love with. I love people.
@@ -644,7 +644,7 @@ Archangel Michael, Lord Michael, Lord Gabriel, Archangel Gabriel.
 What are you religious person? Are you a religious person?
 
 [00:31:35] Stan Johnson:  
-Ah, not exactly. I believe from my heart. I go from what my heart tells me. My Bible is my heart. My church is my heart. I don't go to church. I am an ordained minister, but I I do spiritual healing. So rather, I'm an instrument of it. Jesus and God gives me the power to do that. I do that. I had to be ordained because they told me psychic healing was against the law. So it cost me twenty five dollars for five councilmen and ministers to sign the papers and hand them in.
+Ah, not exactly. I believe from my heart. I go from what my heart tells me. My Bible is my heart. My church is my heart. I don't go to church. I am an ordained minister, but I I do spiritual healing. So rather, I'm an instrument of it. Jesus and God gives me the power to do that. I do that. I had to be ordained because they told me psychic healing was against the law. So it cost me $25 for five councilmen and ministers to sign the papers and hand them in.
 
 [00:32:05] Art Bell:  
 I see.
@@ -739,7 +739,7 @@ So you think it's the reward that's keeping them? It is
 Absolutely. They. I want a.
 
 [00:36:37] Art Bell:  
-A million dollars is a lot of money.
+$1 million is a lot of money.
 
 [00:36:39] Stan Johnson:  
 I want to get get some reporter, a couple reporters, go up there Sometime this year, I hope, and we'll take some pictures because they want to help the people, same as the space people out there.
@@ -1541,7 +1541,7 @@ Stan Johnson, 6059 State Highway 138 West, that's Oakland, Oregon, 97462, or the
 Yeah, I know 541. One
 
 [01:11:33] Stan Johnson:  
-459-3109, and the book is $12.50 cents,
+459-3109, and the book is $12.50,
 
 [01:11:42] Art Bell:  
 Postpaid. Okay, Stan, it has been a pleasure having you on the air, and I thank you. I didn't necessarily buy everything that Stan had to say. I must say, but we'll be back with open lines in a moment.

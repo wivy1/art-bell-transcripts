@@ -869,7 +869,7 @@ Yeah, they have approximately eleven hundred to fourteen hundred firefighters on
 Right?
 
 [01:11:51] Caller 10 (Jeff):  
-And with the weather cooperating as it has, that they do have fifteen percent of it contained. They have now come up with a estimate now of the damage, which is roughly five to six million, and that's just structures alone.
+And with the weather cooperating as it has, that they do have 15% of it contained. They have now come up with a estimate now of the damage, which is roughly five to six million, and that's just structures alone.
 
 [01:12:07] Art Bell:  
 Wow.
@@ -1571,7 +1571,7 @@ I've got it.
 Oh, you've got it.
 
 [01:39:51] Caller 20 (Sid):  
-Yeah, it cost me about three thousand bucks on that deal.
+Yeah, it cost me about 3,000 bucks on that deal.
 
 [01:39:54] Art Bell:  
 What?
@@ -1691,10 +1691,10 @@ But I would like to make a suggestion. When you have your items on the show that
 Yes.
 
 [01:45:02] Caller 21 (Igor):  
-There's a lot of us out here in Art Bell's Dreamland that don't have computers, right? And we don't have, you know, we you know we're just a little guys. That's what I'm trying to say. And it would be nice if you could find something for you know at a much more reasonable price, like you know, twenty bucks or less. Would there, you know, is that possible?
+There's a lot of us out here in Art Bell's Dreamland that don't have computers, right? And we don't have, you know, we you know we're just a little guys. That's what I'm trying to say. And it would be nice if you could find something for you know at a much more reasonable price, like you know, 20 bucks or less. Would there, you know, is that possible?
 
 [01:45:25] Art Bell:  
-Twenty bucks or less to do what?
+20 bucks or less to do what?
 
 [01:45:27] Caller 21 (Igor):  
 For some type of sponsor that you could pick up that you know.
@@ -1712,7 +1712,7 @@ Do you mean-
 You know, I don't have television.
 
 [01:45:35] Art Bell:  
-Do you mean selling stuff that costs twenty bucks or less?
+Do you mean selling stuff that costs 20 bucks or less?
 
 [01:45:39] Caller 21 (Igor):  
 I don't know, you know, if that that would be a good thing. But my point would be, you know, there's a lot of us that just have radios. I don't even have a television. I mean,
@@ -1778,7 +1778,7 @@ That would be a twenty foot jump.
 Yeah, it makes me nervous. But I just want to say that I enjoy your show, and I have checked out a lot of the stuff with your website and also the vidian and have had a lot of fun with that stuff and I really enjoy listening.
 
 [01:48:48] Art Bell:  
-Okay, my friend, thank you. Our website is and you can see the supposed picture of the chupacabra. I don't warranty it to be that. By the way, that photograph and all others are going in our newsletter. Our newsletter, okay. If you want our newsletter, just call 1-800-917-4278. If you want to hear a copy of a program with a guest, call 1-800-917-4278. It's sort of a utility number that takes care of all. And if you want to know what I'm about, I wrote a book. It's called The Art of Talk, and if you don't have it yet, I think you would enjoy it. I wrote a very blunt book, mostly because I'm getting older now and I don't give a damn, and so I said in my book exactly what I wanted to say, which got me in trouble with a lot of people, but that's okay too. You know something? The more I think about it, the more I think that guy who called a little while ago and said you should have a twenty dollar or less sponsor is right. Somebody out there should make a business out of items that are twenty dollars or less, but still cool stuff that people would want, they could advertise various things, twenty dollars or less, that are cool. Wouldn't that be a good sponsor? And call it twenty dollars or less, and advertise here. That would be fun. There is an idea for somebody, a good entrepreneur out there. The twenty dollars or less sponsor. West of the Rockies, you're on the air. Hello.
+Okay, my friend, thank you. Our website is and you can see the supposed picture of the chupacabra. I don't warranty it to be that. By the way, that photograph and all others are going in our newsletter. Our newsletter, okay. If you want our newsletter, just call 1-800-917-4278. If you want to hear a copy of a program with a guest, call 1-800-917-4278. It's sort of a utility number that takes care of all. And if you want to know what I'm about, I wrote a book. It's called The Art of Talk, and if you don't have it yet, I think you would enjoy it. I wrote a very blunt book, mostly because I'm getting older now and I don't give a damn, and so I said in my book exactly what I wanted to say, which got me in trouble with a lot of people, but that's okay too. You know something? The more I think about it, the more I think that guy who called a little while ago and said you should have a twenty dollar or less sponsor is right. Somebody out there should make a business out of items that are $20 or less, but still cool stuff that people would want, they could advertise various things, $20 or less, that are cool. Wouldn't that be a good sponsor? And call it twenty dollars or less, and advertise here. That would be fun. There is an idea for somebody, a good entrepreneur out there. The twenty dollars or less sponsor. West of the Rockies, you're on the air. Hello.
 
 [01:50:46] Caller 23:  
 Art.
@@ -2636,22 +2636,22 @@ Good morning, Art.
 Good morning.
 
 [02:23:52] Caller 36 (Chris):  
-Somebody asked at one time about Carl, or Dr. Sagan's science fiction book. The name of the book was Contact, and an idea for under twenty dollar gifts would be things like T-shirts and keychains with
+Somebody asked at one time about Carl, or Dr. Sagan's science fiction book. The name of the book was Contact, and an idea for under $20 gifts would be things like T-shirts and keychains with
 
 [02:24:06] Art Bell:  
-The twenty dollar gifts. Somebody wondered twenty dollars sponsors. That's right, and just call the company twenty bucks or less.
+The $20 gifts. Somebody wondered twenty dollars sponsors. That's right, and just call the company twenty bucks or less.
 
 [02:24:14] Caller 36 (Chris):  
 That's what I'm trying to say. T-shirts, keychains with your logo on it.
 
 [02:24:19] Art Bell:  
-Well, they already do that kind of stuff. I mean, the network does. No, we're talking general items here. General items, twenty bucks or less. Just form a company called Twenty Bucks or Less and start going out and finding the best, coolest, best buys for twenty bucks or less, and then you can be a sponsor here, and you'll make a million dollars.
+Well, they already do that kind of stuff. I mean, the network does. No, we're talking general items here. General items, 20 bucks or less. Just form a company called Twenty Bucks or Less and start going out and finding the best, coolest, best buys for 20 bucks or less, and then you can be a sponsor here, and you'll make a million dollars.
 
 [02:24:39] Caller 36 (Chris):  
 Okay. Have a good night, Art. This is Chris in Nashville, by the way.
 
 [02:24:41] Art Bell:  
-All right, Chris. Thank you. Yeah, that's the idea. Twenty bucks or less, and I think it's a good idea. Now it would have to be high volume, of course, but if you pick the right stuff, you'd really have a business on your hands, wouldn't you? See, I'm giving somebody right now. I'm giving you an idea that could change your entire future. This could be your career, twenty bucks or less, and do your advertising on radio right here. I'll do your ads for you, and we'll sell zillions of things at twenty bucks or less. Now you've got, as I said, you've got to have a lot of volume, which means that you need cool stuff to sell. But isn't that a good idea for a company? You'd be a mail order company, I guess, with a telephone response and a team of people to take calls, and you would come up with really, really cool products, right at twenty dollars or a little less. I think it's a sterling idea. Going to make somebody rich, no doubt. You watch, somebody will do it, and I'll bet you inside of six months, we'll be advertising a company called Twenty Bucks or Less. You want to bet? First-time call-in line. You're on the air. Hello.
+All right, Chris. Thank you. Yeah, that's the idea. Twenty bucks or less, and I think it's a good idea. Now it would have to be high volume, of course, but if you pick the right stuff, you'd really have a business on your hands, wouldn't you? See, I'm giving somebody right now. I'm giving you an idea that could change your entire future. This could be your career, twenty bucks or less, and do your advertising on radio right here. I'll do your ads for you, and we'll sell zillions of things at 20 bucks or less. Now you've got, as I said, you've got to have a lot of volume, which means that you need cool stuff to sell. But isn't that a good idea for a company? You'd be a mail order company, I guess, with a telephone response and a team of people to take calls, and you would come up with really, really cool products, right at $20 or a little less. I think it's a sterling idea. Going to make somebody rich, no doubt. You watch, somebody will do it, and I'll bet you inside of six months, we'll be advertising a company called Twenty Bucks or Less. You want to bet? First-time call-in line. You're on the air. Hello.
 
 [02:25:58] Caller 37:  
 Yeah, Art. You know, I think these people are a little ahead of themselves about this Antichrist thing. Let's just wait about three years and we'll see how it is then. But concerning Marge Schott, I read a story that says she's the controlling owner, she's not the sole owner of the.
@@ -2801,7 +2801,7 @@ And they said about size Miami.
 That's big.
 
 [02:32:44] Caller 39 (Scotty):  
-And right now they're estimating 40 million dollars damage.
+And right now they're estimating $40 million damage.
 
 [02:32:48] Art Bell:  
 That's expensive.

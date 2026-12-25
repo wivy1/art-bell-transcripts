@@ -75,7 +75,7 @@ Yes, there are. The first pictures are what's commonly known as the variation on
 Right.
 
 [00:05:00] Randolph Winters:  
-It's really kind of interesting that here's this man in Switzerland that has this wonderful opportunity in life to do this. And would you believe he's taking all those pictures that you've seen are all the 1,200 pictures over the years he shot them with a little forty-dollar camera that he found in a trash can.
+It's really kind of interesting that here's this man in Switzerland that has this wonderful opportunity in life to do this. And would you believe he's taking all those pictures that you've seen are all the 1,200 pictures over the years he shot them with a little $40 camera that he found in a trash can.
 
 He was poor, didn't have any money, and when they told him he's going to be able to take pictures, he's only got one arm. He had lost his arm in a bus accident. Found this camera damaged in a trash can that someone had discarded. Liked it because it has a little wheel on the back that he can advance the film.
 
@@ -139,7 +139,7 @@ And doesn't have the sophistication or the knowledge to be able to fool people a
 What kind of camera was it?
 
 [00:11:54] Randolph Winters:  
-I'm trying to remember. I think it was a Japanese camera. It was either a little Canon or something like that. I've forgotten now. It was just a little forty-dollar box camera with a winder wheel on the back and
+I'm trying to remember. I think it was a Japanese camera. It was either a little Canon or something like that. I've forgotten now. It was just a little $40 box camera with a winder wheel on the back and
 
 [00:12:07] Art Bell:  
 Thirty-five millimeter.

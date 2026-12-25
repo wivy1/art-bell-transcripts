@@ -441,7 +441,7 @@ Yeah, he didn't quite say that.
 Or he said, yeah, well, he said that there's going to be a big thing that killed a bunch of people, right?
 
 [00:32:05] Art Bell:  
-80 percent, 90 percent.
+80%, 90%.
 
 [00:32:06] Caller 7 (GW):  
 Yeah. Well, I was just wondering if that was so. If that was true, then how the time travel thing could actually like become possible?

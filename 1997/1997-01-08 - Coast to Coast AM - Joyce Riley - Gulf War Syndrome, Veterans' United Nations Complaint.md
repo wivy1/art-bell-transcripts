@@ -87,7 +87,7 @@ I can't answer that because it went to Congress. I've talked to some of the peop
 All right. What about? Here's another area that you can document: birth defects of Gulf vets and their families having children versus the regular population.
 
 [00:16:47] Joyce Riley:  
-Well, Nation magazine printed a statistic stating that 67 percent of the affected Gulf War veterans, being the sick Gulf War veterans, are now reporting a birth defect or deformity in their children. Now, 67 percent is way off the scale. That's not even debatable as to whether that would be a possibility, plausible.
+Well, Nation magazine printed a statistic stating that 67% of the affected Gulf War veterans, being the sick Gulf War veterans, are now reporting a birth defect or deformity in their children. Now, 67% is way off the scale. That's not even debatable as to whether that would be a possibility, plausible.
 
 [00:17:11] Art Bell:  
 What would the percentage figure be in the general population?
@@ -222,7 +222,7 @@ There's only a couple of places that that can be done. One of them is at a lab c
 All right. Another question for you: AIDS patients have been known to generate for the rest of the population all kinds of bronchial conditions and so forth that cannot be treated with traditional antibiotics. Is it possible that because of the AIDS connection, of the AIDS envelope gene, that what we have here is something from the Gulf War that some AIDS patients caught and then began infecting other people with.
 
 [00:39:05] Joyce Riley:  
-I don't think that's plausible. I don't think it's probable. I mean, anything is possible, but I think that there were too many people that got mycoplasma pneumonia very shortly during the war or after the war. For instance, I myself was sick within six months after the war. So we're talking about a pretty fast evolution of the disease. I can't answer that question. I don't know about all the possibilities that could exist, but we're seeing about fifty percent of the Gulf War veterans now positive for mycoplasma incognitus.
+I don't think that's plausible. I don't think it's probable. I mean, anything is possible, but I think that there were too many people that got mycoplasma pneumonia very shortly during the war or after the war. For instance, I myself was sick within six months after the war. So we're talking about a pretty fast evolution of the disease. I can't answer that question. I don't know about all the possibilities that could exist, but we're seeing about 50% of the Gulf War veterans now positive for mycoplasma incognitus.
 
 [00:39:36] Art Bell:  
 50%.

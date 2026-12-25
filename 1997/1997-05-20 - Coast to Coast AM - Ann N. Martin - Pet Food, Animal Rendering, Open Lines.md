@@ -2290,10 +2290,10 @@ Okay, your wife's in the eighth month of her of her of her
 Pregnancy. Pregnancy, yes.
 
 [02:27:39] Caller 25 (Matthew):  
-The doctor comes to you and says the baby has something. There's possibly a 40 percent chance it could kill your wife. Are you going to have an abortion or not?
+The doctor comes to you and says the baby has something. There's possibly a 40% chance it could kill your wife. Are you going to have an abortion or not?
 
 [02:27:52] Art Bell:  
-A 40 percent chance it might kill my wife.
+A 40% chance it might kill my wife.
 
 [02:27:54] Caller 25 (Matthew):  
 See, that's the problem with letting the legislators put in that kind of language. The doctor gets to decide what's lethal and what's not.
@@ -2479,7 +2479,7 @@ No, he didn't say partial birth abortion.
 Oh.
 
 [02:35:39] Art Bell:  
-He said if your wife was in the eighth month and proceed, there would be a forty percent chance of her death.
+He said if your wife was in the eighth month and proceed, there would be a 40% chance of her death.
 
 [02:35:47] Caller 27:  
 Uh huh.
@@ -2497,7 +2497,7 @@ I suppose it might be viable, or it might be that there are some conditions in w
 Well, it seems to me that if someone got a baby that is eighth in the eighth month, then you could do a C-section very easily, and that would probably be less traumatic than any abortion.
 
 [02:36:26] Art Bell:  
-Yeah, but suppose your wife had a sudden heart condition, and that she couldn't withstand there was a forty, fifty, sixty percent chance that she could not withstand the trauma of a C-section. Then what?
+Yeah, but suppose your wife had a sudden heart condition, and that she couldn't withstand there was a 40, 50, 60% chance that she could not withstand the trauma of a C-section. Then what?
 
 [02:36:40] Caller 27:  
 Well, how why would she be able to withstand the trauma of a of a partial birth abortion?

@@ -515,7 +515,7 @@ Well, the bombs, four or five hundred pounders, could very well have been jettis
 Huh.
 
 [00:46:27] Ed Dames:  
-And that is the and we put 100 probability that is 100 likelihood on the data that the pilot was dead and the plane was not intact. The as I mentioned before, the information about the location was about 70 to 80 percent, and so that was not a 100 likelihood. In other words, we would have had to work another night or another day to determine the location of the aircraft, the wreckage itself, at a hundred percent.
+And that is the and we put 100 probability that is 100 likelihood on the data that the pilot was dead and the plane was not intact. The as I mentioned before, the information about the location was about 70 to 80%, and so that was not a 100 likelihood. In other words, we would have had to work another night or another day to determine the location of the aircraft, the wreckage itself, at a hundred percent.
 
 [00:46:57] Art Bell:  
 Indeed, I recall you were saying that that the location was at about ninety percent.
@@ -623,7 +623,7 @@ It's a social experiment. It's a step in evolution. It's something we're going t
 As a matter of curiosity, Ed, in the general population, how many natural psychics do you think there may be?
 
 [00:55:43] Ed Dames:  
-Well, a natural psychic when someone when I train a person in these techniques and methods, I notice that there's about twenty percent of the individuals, the trainees, If my training my trainees represent a cross section of society, about
+Well, a natural psychic when someone when I train a person in these techniques and methods, I notice that there's about 20% of the individuals, the trainees, If my training my trainees represent a cross section of society, about
 
 [00:56:00] Art Bell:  
 Which I doubt they do.
@@ -1814,7 +1814,7 @@ Yes.
 What do you feel you got out of it? Well, no, a million questions. Why? What made you take it in the first place?
 
 [02:39:26] Caller 6 (Marion):  
-You mentioned that earlier in the program, and I fit into the twenty percent who have some psychic ability. And all my life, I've been getting into trouble with it because I, it's uncontrollable. It's unreliable. I don't know when I'm psychic. I don't know when I'm analytical. And my son was the one who heard about Ed Dames on your show.
+You mentioned that earlier in the program, and I fit into the 20% who have some psychic ability. And all my life, I've been getting into trouble with it because I, it's uncontrollable. It's unreliable. I don't know when I'm psychic. I don't know when I'm analytical. And my son was the one who heard about Ed Dames on your show.
 
 [02:39:49] Art Bell:  
 Ah.

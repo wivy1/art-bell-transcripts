@@ -1181,7 +1181,7 @@ Oh yeah, what's that like? Did you pay a hundred and sixty or something?
 Well, no, it was what was it about seventy- seventy-something dollars?
 
 [01:17:57] Caller 18:  
-Yeah, no, if you're in like Medicare or something like that, they give them to you for six bucks.
+Yeah, no, if you're in like Medicare or something like that, they give them to you for 6 bucks.
 
 [01:18:00] Art Bell:  
 Yeah, well, I'm not.
@@ -2448,7 +2448,7 @@ Sir, Coma. Yeah, XKVI. Quarter stick of dynamite. We buy dynamite out here... We
 You can get an M2000? You buy that up there?
 
 [02:17:35] Caller 36:  
-Oh yeah, twenty bucks.
+Oh yeah, 20 bucks.
 
 [02:17:37] Art Bell:  
 You're kidding?
@@ -2535,7 +2535,7 @@ Ask yourself this, sir.
 Yeah.
 
 [02:20:52] Art Bell:  
-Just for the fun of it, let's say they managed to get their tax two bucks a pack.
+Just for the fun of it, let's say they managed to get their tax 2 bucks a pack.
 
 [02:20:57] Caller 37 (Jim):  
 Okay.
@@ -2888,7 +2888,7 @@ With the ionosphere itself, from the particles from it, and go into outer space.
 [02:34:04] Art Bell:  
 Well, I guess you can expect some guys knocking on your door. Thanks for the call. I don't know if I believe that. I mean, refuel what? Ionospheric what? I don't know. You hear all the people like this say these things, but you know who really knows?
 
-Art, our local baseball team here in Seattle is giving the voters of our county an ultimatum. Either give us 268 million dollars, a one percent tax increase, for a new outdoor stadium with a retractable top, or we'll sell the team next season. Nobody likes being pushed around up here when it comes to our sports teams, especially since none of them seem to go very far, if at all, in the postseason. Tell Nintendo of Japan to go ahead and sell them. Matt in Washington.
+Art, our local baseball team here in Seattle is giving the voters of our county an ultimatum. Either give us $268 million, a one percent tax increase, for a new outdoor stadium with a retractable top, or we'll sell the team next season. Nobody likes being pushed around up here when it comes to our sports teams, especially since none of them seem to go very far, if at all, in the postseason. Tell Nintendo of Japan to go ahead and sell them. Matt in Washington.
 
 East of the Rockies, you're on the air. Hello.
 

@@ -1449,7 +1449,7 @@ I would agree with you, and for me, it certainly would not. It would not preclud
 Just because you're after the truth wherever it leads.
 
 [02:48:04] Art Bell:  
-Well, if the truth leads into an area where it would disturb somebody's serious paradigm or belief, I'm-I'm telling you, twenty percent of the people out there would go crackers.
+Well, if the truth leads into an area where it would disturb somebody's serious paradigm or belief, I'm-I'm telling you, 20% of the people out there would go crackers.
 
 [02:48:22] Caller 8 (Dale):  
 Well, I also want to ask you. My name is Dale, and I sent you a package-a video about Oklahoma. Did you receive that?
@@ -1584,7 +1584,7 @@ Right. And this actually a little bit smaller than a basketball, so it's it's a.
 How how could you know, for example, that it is not a volcanic?
 
 [02:53:09] Caller 9:  
-That you see, that's. I feel ninety-eight percent sure that it's a meteorite, and if it's not, it's something volcanic, and this is also in this book that that this reference book. I'm not positive, but I believe volcanic is is not quite as heavy and as dense.
+That you see, that's. I feel 98% sure that it's a meteorite, and if it's not, it's something volcanic, and this is also in this book that that this reference book. I'm not positive, but I believe volcanic is is not quite as heavy and as dense.
 
 [02:53:29] Art Bell:  
 Okay.

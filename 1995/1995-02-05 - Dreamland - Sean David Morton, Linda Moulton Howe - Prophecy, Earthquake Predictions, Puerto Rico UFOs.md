@@ -762,7 +762,7 @@ I don't think she was talking about the same photograph. I mean, what I'll do, A
 All right.
 
 [01:12:15] Sean David Morton:  
-I'd be happy to send any of your listeners copies of the. It's about a thirty-page report. You know, basically, if they want to send me ten bucks, that just covers my that just covers postage and handling and copying the report. And later on tonight, I'll actually fax you a copy of the a fax you a photograph of it.
+I'd be happy to send any of your listeners copies of the. It's about a thirty-page report. You know, basically, if they want to send me 10 bucks, that just covers my that just covers postage and handling and copying the report. And later on tonight, I'll actually fax you a copy of the a fax you a photograph of it.
 
 [01:12:34] Art Bell:  
 All right. I'll be able to-

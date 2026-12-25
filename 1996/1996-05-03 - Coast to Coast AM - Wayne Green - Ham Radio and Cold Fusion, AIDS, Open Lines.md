@@ -773,13 +773,13 @@ And then another thermometer outside, so you can measure the difference in tempe
 Right?
 
 [00:53:06] Wayne Green:  
-And you'll see that these stay fairly constant for a while, and then all of a sudden, the temperature in the liquid will start going up. And what happens is that the hydrogen in your water that is has the sodium in it will go into the nickel in your in your five cent piece,
+And you'll see that these stay fairly constant for a while, and then all of a sudden, the temperature in the liquid will start going up. And what happens is that the hydrogen in your water that is has the sodium in it will go into the nickel in your in your 5¢ piece,
 
 [00:53:29] Art Bell:  
 Right?
 
 [00:53:30] Wayne Green:  
-And by the time it gets up to where there's about eighty five percent of the nickel is has absorbed hydrogen, and your nickel acts like a sponge as far as that's concerned. And when you get about eighty five percent in there, all of a sudden this reaction starts taking place.
+And by the time it gets up to where there's about 85% of the nickel is has absorbed hydrogen, and your nickel acts like a sponge as far as that's concerned. And when you get about 85% in there, all of a sudden this reaction starts taking place.
 
 [00:53:48] Art Bell:  
 Wow! And it'll just
@@ -1049,7 +1049,7 @@ Okay, let me talk a little bit about this whole thing.
 All right,
 
 [01:08:27] Wayne Green:  
-I heard a couple of years ago that a fellow named Bob Beck had come up with a solution to the AIDS problem, and I had known him a little bit for several years. So I got in touch with him, and he faxed me a bunch of information, including a copy from Science News of the information that the Albert Einstein College of Medicine had discovered and announced that they had a cure for AIDS. And what they did was pass a small, a very small, electric current through the blood, and they claimed that this then prevented the white, the virus HIV virus from hooking on to the white cells, and that the virus would then die. So, they have gone ahead since then, and patented that process where they take the blood out of the arm, pass it through the electric current through it, and then put it back in the arm again. And of course, this is a way that can take six months or so to do that, and cost twenty to fifty thousand dollars in the process. It has a drawback in that the virus, whatever it is, seems to live in the lymph glands and stay there, kind of hold up in the lymph glands, and then come out after a period of years. So what Bob Beck did was said, well, now golly, if you want to pass electric current through the blood, you don't have to take it out to do that. You can just put a couple of electrodes on your arteries, and you don't want to pass electric current through the heart, so let's do it on the arteries down at the ankles, and put a small voltage on there. Takes actually about 25 volts, and this will pass the 50 microamperes of current through the blood that you want, and should clear it up. And indeed, according to the Albert Einstein Hospital, it clears up not only any virus, but any bacteria, fungus, parasites, or anything else that are living in the blood.
+I heard a couple of years ago that a fellow named Bob Beck had come up with a solution to the AIDS problem, and I had known him a little bit for several years. So I got in touch with him, and he faxed me a bunch of information, including a copy from Science News of the information that the Albert Einstein College of Medicine had discovered and announced that they had a cure for AIDS. And what they did was pass a small, a very small, electric current through the blood, and they claimed that this then prevented the white, the virus HIV virus from hooking on to the white cells, and that the virus would then die. So, they have gone ahead since then, and patented that process where they take the blood out of the arm, pass it through the electric current through it, and then put it back in the arm again. And of course, this is a way that can take six months or so to do that, and cost $20,000 to $50,000 in the process. It has a drawback in that the virus, whatever it is, seems to live in the lymph glands and stay there, kind of hold up in the lymph glands, and then come out after a period of years. So what Bob Beck did was said, well, now golly, if you want to pass electric current through the blood, you don't have to take it out to do that. You can just put a couple of electrodes on your arteries, and you don't want to pass electric current through the heart, so let's do it on the arteries down at the ankles, and put a small voltage on there. Takes actually about 25 volts, and this will pass the 50 microamperes of current through the blood that you want, and should clear it up. And indeed, according to the Albert Einstein Hospital, it clears up not only any virus, but any bacteria, fungus, parasites, or anything else that are living in the blood.
 
 [01:10:31] Art Bell:  
 That's remarkable.
@@ -1103,7 +1103,7 @@ And this was the unique thing that Bob Beck came up with, and that is he wound a
 Takes care of it.
 
 [01:15:44] Wayne Green:  
-Takes care of it, and then you use it on a few more lymph glands, and you can look in Gray's Anatomy, which is in any library and is available for about ten or eleven bucks from bookstores, to find out where all the lymph glands are. So, but Beck reported another side effect. Excuse me, side effect to this generator of the electric field. He used it on his head, and when he gave his talk at Tampa back in January, he had a full head of hair after having male pattern baldness for several years.
+Takes care of it, and then you use it on a few more lymph glands, and you can look in Gray's Anatomy, which is in any library and is available for about 10 or 11 bucks from bookstores, to find out where all the lymph glands are. So, but Beck reported another side effect. Excuse me, side effect to this generator of the electric field. He used it on his head, and when he gave his talk at Tampa back in January, he had a full head of hair after having male pattern baldness for several years.
 
 [01:16:23] Art Bell:  
 Really, it even grows hair.
@@ -1133,7 +1133,7 @@ I am is a a reporter.
 And so you're just you've got the materials. You provide schematics, that kind of thing, free of charge, I guess.
 
 [01:16:55] Wayne Green:  
-That's right. Well, there you have to buy the magazine. And oh, my AIDS booklet was free of charge, but I'm charging ten dollars now. And the reason for that is to have some money to help pay for these laboratory tests to prove these things work. And we want to build up a little fund for laboratory research on that.
+That's right. Well, there you have to buy the magazine. And oh, my AIDS booklet was free of charge, but I'm charging $10 now. And the reason for that is to have some money to help pay for these laboratory tests to prove these things work. And we want to build up a little fund for laboratory research on that.
 
 [01:17:18] Art Bell:  
 So you've got something of a track record now of people that have tried it, who are dying of AIDS and have cleared of AIDS.
@@ -1181,13 +1181,13 @@ Yep. the The unit, if you want to build it yourself out of the article in my mag
 Right.
 
 [01:19:28] Wayne Green:  
-He's selling the unit for two hundred dollars
+He's selling the unit for $200
 
 [01:19:30] Art Bell:  
 For
 
 [01:19:30] Wayne Green:  
-People that don't know which end of the soldering iron is hot, actually, any kid of eight that knows how to solder should be able to put this together. But there's a lot of people that are terrified by electronics, and he's got them going for two hundred dollars. But these are not to be used on humans; they are plant growth stimulators.
+People that don't know which end of the soldering iron is hot, actually, any kid of eight that knows how to solder should be able to put this together. But there's a lot of people that are terrified by electronics, and he's got them going for $200. But these are not to be used on humans; they are plant growth stimulators.
 
 [01:19:53] Art Bell:  
 And there's
@@ -1235,7 +1235,7 @@ Good Lord, I don't know of anything.
 Oh, there's got to be something, Wayne. Some little thing that you were going to do that didn't work.
 
 [01:21:16] Wayne Green:  
-Oh well, shoot! I guess my biggest failure, as far as that's concerned, is trusting people, and that's cost me a hundred million dollars.
+Oh well, shoot! I guess my biggest failure, as far as that's concerned, is trusting people, and that's cost me $100 million.
 
 [01:21:28] Art Bell:  
 That makes unfortunately an awful lot of sense. All right, Wayne. What we're going to do is this: come back and take phone calls from the good people out there. You up for that?
@@ -1559,7 +1559,7 @@ Right. Well, anyway, as I say, it's a fascinating book, and it convinced me. And
 That's amazing. I would love to read it myself.
 
 [01:35:35] Wayne Green:  
-Well, I have made an arrangement with a fellow, and for twenty-eight bucks, postage paid, I can send them.
+Well, I have made an arrangement with a fellow, and for 28 bucks, postage paid, I can send them.
 
 [01:35:44] Art Bell:  
 I
@@ -1736,7 +1736,7 @@ So that she could. Wayne, hold it right there. We've got to cut away. We'll be r
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:42:05] Art Bell:  
-It certainly is. Results beginning to come in. Thank you all once again, and I really mean that. Number one in Rochester, New York, WHAM. Number one in Seattle, Tacoma, Washington, KOMO. Number one in Portland, Oregon, KEX. Number one in Detroit, Michigan, WJR. Number one in Los Angeles, California, on KABC. Thank you all. Listen, we're in a chat room right now. I'm in a chat room with a whole group of people. If you want to join us, you're welcome to discussing the show and whatever comes up. All you do is go on AOL Maracon Line, check into actually go to keyword and enter the word ParaScope, P-A-R-A-S-C-O-P-E, ParaScope. And when you get inside, you want to go to a chat room called the Grassy Knoll, and you'll find a lot of people in there listening to the program and having a big discussion about it right now. So come on in. The water's fine. Wayne Green is my guest, the very controversial Wayne Green, talking about all kinds of things. Wayne, you'll be happy to hear this. Art, I'm one of the people that has experienced positive results from the electro device. After Wayne was on the last time, I sent for his information packet. I then had one of the machines built for me. was about fifty dollars. I must admit, I feel better than ever. I have more energy. I don't feel sluggish as I used to. I notice that my hair is no longer thinning as well. A cure for AIDS? I have no way of knowing, but I can say that a couple of treatments a day with this device has me feeling like a new person. Great show, Bonnie, listening in, Peckin, Illinois. How about that, Wayne?
+It certainly is. Results beginning to come in. Thank you all once again, and I really mean that. Number one in Rochester, New York, WHAM. Number one in Seattle, Tacoma, Washington, KOMO. Number one in Portland, Oregon, KEX. Number one in Detroit, Michigan, WJR. Number one in Los Angeles, California, on KABC. Thank you all. Listen, we're in a chat room right now. I'm in a chat room with a whole group of people. If you want to join us, you're welcome to discussing the show and whatever comes up. All you do is go on AOL Maracon Line, check into actually go to keyword and enter the word ParaScope, P-A-R-A-S-C-O-P-E, ParaScope. And when you get inside, you want to go to a chat room called the Grassy Knoll, and you'll find a lot of people in there listening to the program and having a big discussion about it right now. So come on in. The water's fine. Wayne Green is my guest, the very controversial Wayne Green, talking about all kinds of things. Wayne, you'll be happy to hear this. Art, I'm one of the people that has experienced positive results from the electro device. After Wayne was on the last time, I sent for his information packet. I then had one of the machines built for me. was about $50. I must admit, I feel better than ever. I have more energy. I don't feel sluggish as I used to. I notice that my hair is no longer thinning as well. A cure for AIDS? I have no way of knowing, but I can say that a couple of treatments a day with this device has me feeling like a new person. Great show, Bonnie, listening in, Peckin, Illinois. How about that, Wayne?
 
 [01:43:53] Wayne Green:  
 Very good. Now I've gotten a lot of responses like that. A lot.
@@ -3048,7 +3048,7 @@ Billion dollars.
 Pardon me.
 
 [02:26:21] Caller 16:  
-Four zero forty billion dollars.
+Four zero $40 billion.
 
 [02:26:24] Caller 16:  
 Yeah, that that makes sense to me. The money does, but I'm looking at maybe some other angles. I realize they have to justify the funds, so they're going to set up a studio somewhere and and shoot it. And I have a very open mind. I haven't decided what I believe yet. And a matter of fact, I'm getting really in my old age here, Art. You're killing me off. I thought I was a strongly convicted person, and all of a sudden I'm the. I am. I have no convictions at all. I change my mind from one minute to the next here with your show.

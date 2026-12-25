@@ -350,7 +350,7 @@ Look at Luxor. Look at what occurred in Luxor. Look at what it's done.
 Look at what occurred, and look what it did. Do you know that?
 
 [00:33:41] Art Bell:  
-I understand they're down 50 to 60 percent in tourism, and that's a catastrophe.
+I understand they're down 50 to 60% in tourism, and that's a catastrophe.
 
 [00:33:47] Dannion Brinkley:  
 80% of the money you're talking about.

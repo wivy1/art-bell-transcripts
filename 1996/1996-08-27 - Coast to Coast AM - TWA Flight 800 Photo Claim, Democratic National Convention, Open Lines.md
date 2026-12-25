@@ -2972,7 +2972,7 @@ That's why it's wrong for human beings to have to live like that.
 Yeah, but the canopy, dear, is the McDonnell Douglas and the R. J. Reynolds, and the little guys down at the bottom, the ones that are trickled upon.
 
 [03:17:20] Caller 49:  
-Trickled up. The wealth has gone up. There's been 60 percent increase in our economy. Okay,
+Trickled up. The wealth has gone up. There's been 60% increase in our economy. Okay,
 
 [03:17:28] Art Bell:  
 But the wealth

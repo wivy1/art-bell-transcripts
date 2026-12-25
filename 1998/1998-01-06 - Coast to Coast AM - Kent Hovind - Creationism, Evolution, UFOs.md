@@ -134,7 +134,7 @@ So basically, they believe the creation story as given in the Bible.
 36%.
 
 [00:17:30] Kent Hovind:  
-36% of the just average Joe Blow American citizens. The Mobile Press-Register did quite a poll in 1995, and they found that 61 percent of the population believes that the Earth is less than ten thousand years old and God made it.
+36% of the just average Joe Blow American citizens. The Mobile Press-Register did quite a poll in 1995, and they found that 61% of the population believes that the Earth is less than ten thousand years old and God made it.
 
 [00:17:43] Art Bell:  
 Okay.
@@ -218,7 +218,7 @@ Set to go.
 No caveman stage. None of that bling.
 
 [00:24:15] Kent Hovind:  
-Which means, if he was programmed to use 100 percent of his brain, which would seem to be reasonable, since we have this incredible brain, and people today use less than 10 percent of it.
+Which means, if he was programmed to use 100% of his brain, which would seem to be reasonable, since we have this incredible brain, and people today use less than 10% of it.
 
 [00:24:25] Art Bell:  
 Right.
@@ -230,7 +230,7 @@ I had students when I taught
 That used much less than that.
 
 [00:24:30] Kent Hovind:  
-If Adam used 100 percent of his brain, and came fully programmed from the hand of God, and lived 900 years,
+If Adam used 100% of his brain, and came fully programmed from the hand of God, and lived 900 years,
 
 [00:24:37] Art Bell:  
 Right?
@@ -239,7 +239,7 @@ Right?
 How much did they know back then?
 
 [00:24:40] Art Bell:  
-But if he used 100 percent of his brain, and he was so smart, what did he take the big bite of the apple for?
+But if he used 100% of his brain, and he was so smart, what did he take the big bite of the apple for?
 
 [00:24:44] Kent Hovind:  
 Well, he knew full well that Eve had been tricked, and he did that voluntarily to save Eve.

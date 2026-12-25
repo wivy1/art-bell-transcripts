@@ -978,7 +978,7 @@ I had always heard figures like sixty percent or better, sometimes better, of th
 Maybe it has something to do with the particular type of drug. Like maybe.
 
 [01:14:30] Art Bell:  
-Well, the use of crack, the use of crack in the last year is up 166 percent. Heroin by slightly less.
+Well, the use of crack, the use of crack in the last year is up 166%. Heroin by slightly less.
 
 [01:14:41] Caller 22 (Scott):  
 In what age group?

@@ -785,7 +785,7 @@ And I didn't see any need for secrecy. But you know, in retrospect, it's 20/20 h
 One, it wouldn't make any difference. Zero, zero.
 
 [01:17:59] Boris Said:  
-Now at that point, I have to tell you, we were not in this thing for the money. I mean, we'd never really been in it for the money because with the kind of work that's involved here, you could make three films. So it wasn't like we were holding out for a better deal. I didn't want to sign the contract because the film was ninety percent in the can, and I didn't see any reason to allow anybody to
+Now at that point, I have to tell you, we were not in this thing for the money. I mean, we'd never really been in it for the money because with the kind of work that's involved here, you could make three films. So it wasn't like we were holding out for a better deal. I didn't want to sign the contract because the film was 90% in the can, and I didn't see any reason to allow anybody to
 
 [01:18:26] Art Bell:  
 Take editorial content.

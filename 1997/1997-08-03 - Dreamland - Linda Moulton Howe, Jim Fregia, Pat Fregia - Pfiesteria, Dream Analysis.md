@@ -23,7 +23,7 @@ The Air Force side, right, which was without doubt a paint. What do they call it
 So here we go again.
 
 [00:08:34] Linda Moulton Howe:  
-Yeah. Now, rather than acknowledge the existence of top secret flights, the CIA claims the Air Force decided to put out false cover stories such as ice crystals and temperature inversions, and I would add the Blue Book report. The CIA report makes this statement: " Quote, over half of all UFO reports from the late 1950s through the 1960s were accounted for by manned reconnaissance flights over the United States. Unquote. But the CIA does not explain what the other 50 percent of unidentified flying objects were.
+Yeah. Now, rather than acknowledge the existence of top secret flights, the CIA claims the Air Force decided to put out false cover stories such as ice crystals and temperature inversions, and I would add the Blue Book report. The CIA report makes this statement: " Quote, over half of all UFO reports from the late 1950s through the 1960s were accounted for by manned reconnaissance flights over the United States. Unquote. But the CIA does not explain what the other 50% of unidentified flying objects were.
 
 [00:09:09] Art Bell:  
 Darn.
@@ -1553,7 +1553,7 @@ Does it happen frequently enough that if you were to dream of a plane crash and 
 Well, you know, I believe that we are destined to die when we're going to die, and if I lived my life by fear, it obviously I wouldn't live my life very well.
 
 [02:44:00] Art Bell:  
-Well, at sixty percent, I think I'd be tempted to.
+Well, at 60%, I think I'd be tempted to.
 
 [02:44:02] Caller 12 (Anna):  
 I would be tempted. I probably would seriously be tempted, depending on how strong I felt about this. I feel a different frequency with some dreams having exceptional impact, other dreams having almost, you know, just a light impact, like maybe just a warning you shouldn't fly in the future.

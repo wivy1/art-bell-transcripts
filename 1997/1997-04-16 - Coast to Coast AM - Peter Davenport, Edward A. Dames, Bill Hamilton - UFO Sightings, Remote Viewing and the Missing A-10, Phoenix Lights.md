@@ -509,7 +509,7 @@ In Wyoming?
 Yes, sir. Oh, Wyoming. All right.
 
 [00:52:07] Caller 5:  
-I called primarily. I've toured both NORAD and Peterson Air Force Base in Colorado Springs as a civilian. Right. And I would imagine that they've shown maybe ten percent of NORAD to the people that they take on the public tours.
+I called primarily. I've toured both NORAD and Peterson Air Force Base in Colorado Springs as a civilian. Right. And I would imagine that they've shown maybe 10% of NORAD to the people that they take on the public tours.
 
 [00:52:22] Art Bell:  
 Yeah, I bet that's a good guess.

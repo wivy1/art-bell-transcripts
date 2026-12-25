@@ -646,7 +646,7 @@ Oh yes.
 What percentage of the people in L.A. do you think riot?
 
 [00:30:40] Robert O. Dean:  
-Oh, for God's sake, one tenth of one percent, or even less.
+Oh, for God's sake, one tenth of 1%, or even less.
 
 [00:30:43] Art Bell:  
 Or even less.
@@ -664,7 +664,7 @@ That's difficult to say. I really don't know.
 Ah, just make a stab at the percentage of people who would be negatively affected.
 
 [00:31:01] Robert O. Dean:  
-Yes, sir. I think probably twenty five percent.
+Yes, sir. I think probably 25%.
 
 [00:31:05] Art Bell:  
 I rest my case. I mean, even from a FEMA perspective, if you look at the percentage of people who rioted in L.A. and the effect that had,
@@ -859,7 +859,7 @@ I knew it.
 Now that's true. That's a pretty impressive figure, and that's come up quite a ways over the years.
 
 [00:42:09] Art Bell:  
-But it doesn't. It still doesn't say eighty percent would be cool if they landed.
+But it doesn't. It still doesn't say 80% would be cool if they landed.
 
 [00:42:13] Robert O. Dean:  
 I understand. Let me tell you something. They're not going to land on the White House lawn tomorrow morning. They have been in our midst for a very, very long time.

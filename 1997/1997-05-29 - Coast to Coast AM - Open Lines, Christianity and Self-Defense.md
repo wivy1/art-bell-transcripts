@@ -1819,7 +1819,7 @@ Oh, probably ten thousand.
 No, more like five.
 
 [01:52:30] Caller 25 (Dan):  
-Yeah. Well, you know, the unfortunate thing is ninety-eight percent of the population, I think, has amalgam fillings.
+Yeah. Well, you know, the unfortunate thing is 98% of the population, I think, has amalgam fillings.
 
 [01:52:38] Art Bell:  
 Yep.

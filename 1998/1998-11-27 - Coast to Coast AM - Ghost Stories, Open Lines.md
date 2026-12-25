@@ -1471,7 +1471,7 @@ Yeah, she was definitely a unique animal. And even though I didn't live with my 
 No, no, not really. It happens.
 
 [01:38:01] Caller 14 (Dave):  
-In October of 1991, she developed a lump on her back that got bigger and bigger and bigger. We took her to the vet. Turned out she had an inoperable type of cancer called fibrosarcoma, with a 1 to 3 percent cure rate, which is like a death sentence.
+In October of 1991, she developed a lump on her back that got bigger and bigger and bigger. We took her to the vet. Turned out she had an inoperable type of cancer called fibrosarcoma, with a 1 to 3% cure rate, which is like a death sentence.
 
 [01:38:20] Art Bell:  
 Right.

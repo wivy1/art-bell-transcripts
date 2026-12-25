@@ -149,7 +149,7 @@ In your opinion, and what percentage, honestly, of married men do you think chea
 Boy, I don't know. I mean, that's an honest answer. I really don't know.
 
 [00:24:36] Caller 2 (Galana):  
-Could it? I mean, could it be like 85 percent? Could that really be true? People, you don't even think about.
+Could it? I mean, could it be like 85%? Could that really be true? People, you don't even think about.
 
 [00:24:44] Art Bell:  
 You mean like, for example, in their entire married life, one cheat would count?
@@ -209,7 +209,7 @@ Yes, hi, Art.
 Hello.
 
 [00:27:10] Caller 3:  
-I was just wondering if you saw the report that came down that life on Earth is killing us. That 40 percent of the deaths worldwide are caused by pollution and other environmental factors.
+I was just wondering if you saw the report that came down that life on Earth is killing us. That 40% of the deaths worldwide are caused by pollution and other environmental factors.
 
 [00:27:22] Art Bell:  
 No. Where do you see that?
@@ -218,7 +218,7 @@ No. Where do you see that?
 It's on the. It's out of Reuters, and the study comes from Cornell University.
 
 [00:27:30] Art Bell:  
-That 40- Let me get this straight. 40 percent of the deaths on Earth are directly attributable to pollution?
+That 40- Let me get this straight. 40% of the deaths on Earth are directly attributable to pollution?
 
 [00:27:38] Caller 3:  
 Pollution and other environmental factors, and climate change will make matters worse. Cornell University scientists found in a study released on Wednesday.

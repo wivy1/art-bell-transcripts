@@ -1585,7 +1585,7 @@ That's your answer, Colin.
 Well, I am pursuing it in college, as in that way. So there are certain opportunities.
 
 [01:39:54] Wayne Green:  
-Forbes magazine published an article, a very well-researched article, showing that less than two percent of the artists on the major labels ever make a nickel of royalties.
+Forbes magazine published an article, a very well-researched article, showing that less than 2% of the artists on the major labels ever make a nickel of royalties.
 
 [01:40:06] Art Bell:  
 All right, you better ask your esoteric question.
@@ -1770,7 +1770,7 @@ I have a list of these stuffs that I send out.
 Right.
 
 [01:48:58] Wayne Green:  
-And I do wish that people wouldn't ask for the list unless they really want to do something to help themselves, and because you know, by golly, eighty-eight percent of the people are not ever going to step two. And I understand that this is, you know, the result of the education. Pardon me, I used the wrong word of what you learn in school, and so forth and so on.
+And I do wish that people wouldn't ask for the list unless they really want to do something to help themselves, and because you know, by golly, 88% of the people are not ever going to step two. And I understand that this is, you know, the result of the education. Pardon me, I used the wrong word of what you learn in school, and so forth and so on.
 
 [01:49:26] Art Bell:  
 But the offer is, if they will send you a self-addressed-
@@ -3395,7 +3395,7 @@ Great.
 Australia. Something. East of the Rockies. You're on the air with Wayne Green. Hello.
 
 [03:03:30] Caller 12:  
-Yeah. Hi, Art. Hi. You made the comment a while ago. We know where the truth is. Yeah. I believe it's a sad, sad fact, but I believe the truth is in our doggone wallet. It's called money. Probably eighty five percent of what you hear is dependent on whether there could be a buck made off the profit of it or not.
+Yeah. Hi, Art. Hi. You made the comment a while ago. We know where the truth is. Yeah. I believe it's a sad, sad fact, but I believe the truth is in our doggone wallet. It's called money. Probably 85% of what you hear is dependent on whether there could be a buck made off the profit of it or not.
 
 [03:03:50] Art Bell:  
 Yeah.

@@ -2645,7 +2645,7 @@ Yes, but this has it says that somehow some chemical reaction is making the oxyg
 Yeah
 
 [03:05:32] Caller 26 (Scott):  
-Less than ten percent.
+Less than 10%.
 
 [03:05:33] Art Bell:  
 That'd do it, all right.

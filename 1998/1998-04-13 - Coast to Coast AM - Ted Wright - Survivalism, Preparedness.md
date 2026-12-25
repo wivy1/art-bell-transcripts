@@ -1574,7 +1574,7 @@ That's true, but you can clean out your milk containers and other containers, an
 Uh huh. All right.
 
 [01:53:51] Ted Wright:  
-I found it. I had a little irony while you were doing that commercial. You said your chances of success with the IRS in an audit's about fifteen percent.
+I found it. I had a little irony while you were doing that commercial. You said your chances of success with the IRS in an audit's about 15%.
 
 [01:54:00] Art Bell:  
 That's right.
@@ -1694,7 +1694,7 @@ Yes.
 All right, caller.
 
 [01:57:38] Caller 14 (Vic):  
-On a zero to fifty rads, you start developing the white blood cells are affected. From fifty to one hundred and fifty rads, the skin and white blood cells and your gastrointestinal tract, you start getting the nausea and vomiting. From one hundred and fifty to four rads affects your bone marrow. You have a three-week assumption. Death is a rate is five to 50 percent, right about there. From 400 to 800 rads, as you'll see in the chart that I'm going to send you, the bone marrow and the gastrointestinal tract is affected. You start vomiting, diarrhea. The death rate is almost 50 to 90 percent within six weeks.
+On a zero to fifty rads, you start developing the white blood cells are affected. From fifty to one hundred and fifty rads, the skin and white blood cells and your gastrointestinal tract, you start getting the nausea and vomiting. From one hundred and fifty to four rads affects your bone marrow. You have a three-week assumption. Death is a rate is 5 to 50%, right about there. From 400 to 800 rads, as you'll see in the chart that I'm going to send you, the bone marrow and the gastrointestinal tract is affected. You start vomiting, diarrhea. The death rate is almost 50 to 90% within six weeks.
 
 [01:58:14] Art Bell:  
 Well,

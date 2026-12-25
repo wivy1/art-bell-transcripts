@@ -1091,7 +1091,7 @@ Yeah! Oh yeah! I did that a lot in the beginning.
 And can you hear what's happening around you? I mean, can you hear?
 
 [01:28:39] Albert Taylor:  
-One hundred percent.
+100%.
 
 [01:28:40] Caller 13:  
 And can you, like, could you go into the ocean and see what's down in the ocean? I mean, could you have a spotlight on? Could you see lighter?

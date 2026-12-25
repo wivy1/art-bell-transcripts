@@ -71,7 +71,7 @@ That's a tough one. I would say that you would listen to the Native Americans be
 All right. Here's another hard question for you. In if you kind of look at the wide spectrum, Robert, of Native American prophecy, some of it, of course, has either already come true or not come true. And so, if we look at history, how has Native American prophecy done hit once.
 
 [00:10:30] Robert Ghost Wolf:  
-I'd say that basically Native American prophecy has anywhere from a 94 to a 97 percent accurate rate.
+I'd say that basically Native American prophecy has anywhere from a 94 to a 97% accurate rate.
 
 [00:10:39] Art Bell:  
 Wow.

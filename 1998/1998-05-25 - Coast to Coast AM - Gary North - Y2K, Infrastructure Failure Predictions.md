@@ -284,7 +284,7 @@ Now, and let's assume I really think it's going to come.
 Right.
 
 [00:28:40] Gary North:  
-Do I want to loan, for example, my money at 7 percent for a 30-year mortgage for somebody else to buy a house? If I really think there is a suspicion that the electronic records of the transaction and the bank solvency is in question, am I going to loan 30-year money at 7 percent if I really think I can't get it back because of failure of electronic impulses? So my assumption will be the one thing you can be absolutely sure of is that when the banks say you cannot get your cash out, the response of the public is going to be that I'm not putting any more in.
+Do I want to loan, for example, my money at 7% for a 30-year mortgage for somebody else to buy a house? If I really think there is a suspicion that the electronic records of the transaction and the bank solvency is in question, am I going to loan 30-year money at 7% if I really think I can't get it back because of failure of electronic impulses? So my assumption will be the one thing you can be absolutely sure of is that when the banks say you cannot get your cash out, the response of the public is going to be that I'm not putting any more in.
 
 [00:29:25] Art Bell:  
 That's true.
@@ -293,7 +293,7 @@ That's true.
 And at the same time, you will get exactly the credit card effect that you're describing. So your classic squeeze takes place. You have very high demand for loans, running the interest rates up, and you have very low desire on the part of lenders to give the institutions any extra money to make those loans.
 
 [00:29:47] Art Bell:  
-Absolutely. So the wise people will go out and borrow at 7 percent first, right?
+Absolutely. So the wise people will go out and borrow at 7% first, right?
 
 [00:29:53] Gary North:  
 First.
@@ -392,7 +392,7 @@ That's right, both forms. However, and of course, both are completely vulnerable
 I'm sure.
 
 [00:35:58] Gary North:  
-All right, the average large city, its power generation is probably coal. About 40 to 45 percent of America's power is powered by coal.
+All right, the average large city, its power generation is probably coal. About 40 to 45% of America's power is powered by coal.
 
 [00:36:11] Art Bell:  
 Right.
@@ -644,7 +644,7 @@ He is the only national figure who has really said, "Gentlemen, we have got to g
 All right. Here's what I've heard. I've heard that we are probably as far behind as we are and as doomed as we are in this problem. We are way ahead of a lot of the rest of the world. And so my question would be, if we generally get compliant, which you say we can't, but let's say we did, and the rest of the world didn't. What would happen?
 
 [01:05:17] Gary North:  
-Well, you know what would happen. It's an international economy. So we have 13,000 banks compliant. We have none, but say you get them all compliant. You've got probably 100,000 banks internationally that you're exchanging data with, and those banks go down. 80 percent of the code, or at least 78 percent estimate, Capers Jones estimate that 78 percent of the code in the world is outside the U.S. And they're not spending any money. What do you think Asia is spending? You think Indonesia's rolling up its sleeves to get this problem at this point?
+Well, you know what would happen. It's an international economy. So we have 13,000 banks compliant. We have none, but say you get them all compliant. You've got probably 100,000 banks internationally that you're exchanging data with, and those banks go down. 80% of the code, or at least 78% estimate, Capers Jones estimate that 78% of the code in the world is outside the U.S. And they're not spending any money. What do you think Asia is spending? You think Indonesia's rolling up its sleeves to get this problem at this point?
 
 [01:05:52] Art Bell:  
 No, of course not. Of course not.
@@ -686,7 +686,7 @@ The Mormons have pretty much dominated the field of stored food. I began recomme
 Right.
 
 [01:11:28] Gary North:  
-And I said, because I'd gone to the largest of the wholesalers in the Mormon stored food business, and I asked him. I said, Steve, let me ask you straight. If 10 percent of the members of the Mormon Church decided that Y2K was a reason to do what the church says it ought to do, could you meet the demand? He said, not a chance.
+And I said, because I'd gone to the largest of the wholesalers in the Mormon stored food business, and I asked him. I said, Steve, let me ask you straight. If 10% of the members of the Mormon Church decided that Y2K was a reason to do what the church says it ought to do, could you meet the demand? He said, not a chance.
 
 [01:11:48] Art Bell:  
 Really?

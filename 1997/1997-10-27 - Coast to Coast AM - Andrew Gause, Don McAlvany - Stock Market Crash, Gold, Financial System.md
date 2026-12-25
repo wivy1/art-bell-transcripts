@@ -341,7 +341,7 @@ But given the state of the economy, the economy can sustain a Dow of five or six
 And you wouldn't be afraid to buy gold now.
 
 [00:39:55] Andrew Gause:  
-I've never bought or given as strong a buy signal as I did Friday. I mean that I'm just pulling. I used to be very conservative, ten to fifteen percent of your total investment dollars. I'm telling people now, forty to sixty percent of your investment dollars that you're putting away for the long term should be in gold because this is the beginning of a gold bull market, and I really see gold peaking over $1,000 an ounce by the turn of the century. And I'm absolutely certain that the guests that you're having after me, Don McAlvany, will back me up on this.
+I've never bought or given as strong a buy signal as I did Friday. I mean that I'm just pulling. I used to be very conservative, 10 to 15% of your total investment dollars. I'm telling people now, 40 to 60% of your investment dollars that you're putting away for the long term should be in gold because this is the beginning of a gold bull market, and I really see gold peaking over $1,000 an ounce by the turn of the century. And I'm absolutely certain that the guests that you're having after me, Don McAlvany, will back me up on this.
 
 [00:40:25] Art Bell:  
 I'm sure he will.
@@ -533,7 +533,7 @@ That's right.
 And five hundred and whatever it is, fifty points represents a much smaller percentage than it did then. Should that be adjusted, or are you glad they're where they are now?
 
 [00:58:01] Andrew Gause:  
-Well, I don't think that it's going to matter much whether it's at 750 or 550. I don't think that percentage wise. Although, if I would have been the one doing the breakers, I would have made them percentage breakers instead of fixed number breakers. You know, if the market falls ten percent,
+Well, I don't think that it's going to matter much whether it's at 750 or 550. I don't think that percentage wise. Although, if I would have been the one doing the breakers, I would have made them percentage breakers instead of fixed number breakers. You know, if the market falls 10%,
 
 [00:58:15] Art Bell:  
 Sure.
@@ -1133,13 +1133,13 @@ Of course, anytime the government does massive bailouts like the bailouts of Mex
 That's right.
 
 [02:14:23] Don McAlvany:  
-They are up to their eyeballs in stocks and mutual funds. And now what you're going to have to do is you're going to have to find a way to move out of this market. It sure would have been better over the last few months. But I would rather take my losses early now than wait and let this thing cascade down over the next three to six to nine to twelve months, where you could we could have 50 percent losses, 30 percent losses, 70 percent losses, et cetera, et cetera. I believe it is time to get out. This is going to be a very, very interesting trading day. I would guess that the market will probably open down dramatically. Then they'll drive a lot of funds into the market and try to turn it. I would suspect that the plunge protection team has probably been pouring money into a lot of these foreign markets, which are a lot smaller, smaller and thinner than ours, to try to do damage control overnight because they know a lot of people like us and a lot of other people are watching these foreign markets.
+They are up to their eyeballs in stocks and mutual funds. And now what you're going to have to do is you're going to have to find a way to move out of this market. It sure would have been better over the last few months. But I would rather take my losses early now than wait and let this thing cascade down over the next three to six to nine to twelve months, where you could we could have 50% losses, 30% losses, 70% losses, et cetera, et cetera. I believe it is time to get out. This is going to be a very, very interesting trading day. I would guess that the market will probably open down dramatically. Then they'll drive a lot of funds into the market and try to turn it. I would suspect that the plunge protection team has probably been pouring money into a lot of these foreign markets, which are a lot smaller, smaller and thinner than ours, to try to do damage control overnight because they know a lot of people like us and a lot of other people are watching these foreign markets.
 
 [02:15:14] Art Bell:  
 Well, then why didn't they prevent a fourteen or sixteen point drop, whatever it is, in Hong Kong?
 
 [02:15:21] Don McAlvany:  
-They might have prevented a twenty five percent drop.
+They might have prevented a 25% drop.
 
 [02:15:23] Art Bell:  
 That's a good point.
@@ -1292,7 +1292,7 @@ Okay, I would recommend that he probably put between twenty and thirty percent o
 All right. Well, Andrew Gause before you, and now you, Don. Both of you. I remember a few years ago, we're recommending oh ten or at the most maybe fifteen percent of a portfolio in gold. Now the both of you, as a matter of fact, Andrew talked about forty percent, perhaps of a portfolio in gold.
 
 [02:40:00] Don McAlvany:  
-He's a little higher than me. We say a max of probably thirty five percent, but let me tell you something. I reserve the right to move that to sixty percent if things get bad enough. And if things get bad enough, gold could become the barter money. Gold and silver coins could become the barter money of the realm.
+He's a little higher than me. We say a max of probably 35%, but let me tell you something. I reserve the right to move that to 60% if things get bad enough. And if things get bad enough, gold could become the barter money. Gold and silver coins could become the barter money of the realm.
 
 [02:40:16] Art Bell:  
 Where would you keep them?
@@ -1328,7 +1328,7 @@ I'll be glad to. This is a monumental occasion, so I'll be glad to stay and talk
 It—oh, good, because we've got lots of those. It is indeed a monumental night, morning, and likely to be a monumental day. So hold on. Don McAlvany is my guest. We're talking about the horrid day yesterday on Wall Street, actually throughout the world, the bad night or bad day, as it were, right now that's going on in the Asian markets and what that portends for New York and all of us in the morning. This is Coast to Coast AM.
 
 [02:45:51] Art Bell:  
-Once again, here I am. I'm beginning to get bulletins now on Europe. Listen to this. Urgent, just in from the Associated Press: "Prices on the London Stock Exchange are getting hammered in the early going. The blue-chip Financial Times Stock Exchange 100-share index was off 6.7 percent at 4,518 after just a few minutes of trading. Within 30 minutes, the index was down nearly 10 percent." Once again, the London Exchange off at this moment about 10 percent does not bode well at all. The world markets are getting hammered. Back to my guest.
+Once again, here I am. I'm beginning to get bulletins now on Europe. Listen to this. Urgent, just in from the Associated Press: "Prices on the London Stock Exchange are getting hammered in the early going. The blue-chip Financial Times Stock Exchange 100-share index was off 6.7% at 4,518 after just a few minutes of trading. Within 30 minutes, the index was down nearly 10%." Once again, the London Exchange off at this moment about 10% does not bode well at all. The world markets are getting hammered. Back to my guest.
 
 [02:47:03] Art Bell:  
 All right, back now to my guest, Don McAlvany.
@@ -1454,7 +1454,7 @@ I have a comment.
 History does repeat itself.
 
 [02:57:50] Caller 12 (Marty):  
-Yeah, I have a comment for your guest that I would like to preface with five quick examples of what's happening in the economy today. Number one, according to Edward Luttwak of the Center for Strategic Studies, seventy percent of the American people today cannot afford to buy a new car. Number two, the average American household today, just to keep their noses above water, are carrying anywhere between thirty-six hundred and six thousand dollars’ worth of consumer debt.
+Yeah, I have a comment for your guest that I would like to preface with five quick examples of what's happening in the economy today. Number one, according to Edward Luttwak of the Center for Strategic Studies, 70% of the American people today cannot afford to buy a new car. Number two, the average American household today, just to keep their noses above water, are carrying anywhere between thirty-six hundred and six thousand dollars’ worth of consumer debt.
 
 [02:58:14] Art Bell:  
 That's right.

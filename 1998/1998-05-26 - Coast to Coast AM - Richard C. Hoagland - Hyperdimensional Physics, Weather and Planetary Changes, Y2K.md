@@ -917,7 +917,7 @@ Those connections are in the hyperdimensional model, absolutely accurate, and th
 Okay.
 
 [01:09:55] Richard C. Hoagland:  
-And of the total angular momentum of the whole solar system, and the planets contain the other ninety nine percent. So even though the sun appears to be very important, it's the planets in the hyperdimensional model that are driving the system.
+And of the total angular momentum of the whole solar system, and the planets contain the other 99%. So even though the sun appears to be very important, it's the planets in the hyperdimensional model that are driving the system.
 
 [01:10:14] Art Bell:  
 So what's happening in Mexico?
@@ -1001,7 +1001,7 @@ Then those are also moving in orbit around the sun. Correct. Much more slowly, r
 I must say I don't understand that, but okay. In other words, it seems to me the farther away, the less the influence.
 
 [01:18:44] Richard C. Hoagland:  
-No, it's the greater because you got to look at the total angular momentum. Remember, the sun contains one percent, and the planets ninety nine percent, and most of that is in Jupiter, which is half a billion miles from the sun.
+No, it's the greater because you got to look at the total angular momentum. Remember, the sun contains 1%, and the planets 99%, and most of that is in Jupiter, which is half a billion miles from the sun.
 
 [01:18:57] Art Bell:  
 Okay. Okay. So you're just extending that logic.

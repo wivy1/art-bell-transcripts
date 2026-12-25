@@ -921,7 +921,7 @@ What I'm giving you is knowledge on a very very slow basis. If you were to impar
 All right. Well, there we go. Now, about 30 years ago, it's a subject brought up many times on this program. There was a study done for the government called the Brookings Report, which basically suggested that exactly that the public could never, never, never handle it.
 
 [01:53:55] General A:  
-I would say 95 percent of the- I'd say higher, maybe as much as 98 percent of the public would never believe it. First of all, the stealth bomber, that was fifty years ago. When I saw the stealth bomber about thirty, thirty-five years ago, I said, "Oh my God!" And they were still flying. They were still flying the planes, the jets we have. We have nuclear-powered vehicles now.
+I would say 95% of the- I'd say higher, maybe as much as 98% of the public would never believe it. First of all, the stealth bomber, that was fifty years ago. When I saw the stealth bomber about thirty, thirty-five years ago, I said, "Oh my God!" And they were still flying. They were still flying the planes, the jets we have. We have nuclear-powered vehicles now.
 
 [01:54:20] Art Bell:  
 We do.
@@ -1233,13 +1233,13 @@ Do it more often. One of the things I'd like to say is you know the last couple 
 That's correct,
 
 [02:12:23] Caller 2 (Ken):  
-And it's four percent lower. Well, if you figure that out
+And it's 4% lower. Well, if you figure that out
 
 [02:12:26] Art Bell:  
 In just about every single category, actually,
 
 [02:12:28] Caller 2 (Ken):  
-Yes, and that means it's down to 75 percent what it was six years ago.
+Yes, and that means it's down to 75% what it was six years ago.
 
 [02:12:33] Art Bell:  
 Now there's one area where that's not true,

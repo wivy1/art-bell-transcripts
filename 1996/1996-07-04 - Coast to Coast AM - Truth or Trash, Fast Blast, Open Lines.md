@@ -257,7 +257,7 @@ Well, I'm not positive, but I've read a lot of books on aviation. I think that a
 Point. Good point. All right. All right. There you go. They have trashed your story, Marv. They say it's garbage.
 
 [00:25:30] Caller 1 (Marv):  
-Well, they're all they're wrong because it's one hundred percent absolute truth.
+Well, they're all they're wrong because it's 100% absolute truth.
 
 [00:25:34] Art Bell:  
 It is, huh?
@@ -821,7 +821,7 @@ Yes. They were experimenting because bat bombs. Yes.
 How would you make a bat bomb?
 
 [00:44:42] Caller 20 (Bill):  
-Well, see, what they were going to do is take thousands of bats, and Japan was almost about eighty percent wood and wood products, and what they were going to do is sew incendiaries into these bats and drop them from B-29s over Japanese cities.
+Well, see, what they were going to do is take thousands of bats, and Japan was almost about 80% wood and wood products, and what they were going to do is sew incendiaries into these bats and drop them from B-29s over Japanese cities.
 
 [00:44:57] Art Bell:  
 Drop bats from B-29s?
@@ -3790,7 +3790,7 @@ So it is, in fact, total trash.
 No, but there you go.
 
 [02:38:01] Art Bell:  
-All right. Thank you. He lied, and he was caught, and the panel now goes slightly over fifty percent. As a matter of fact. All right. Truth or trash line. You're on the air. Hello.
+All right. Thank you. He lied, and he was caught, and the panel now goes slightly over 50%. As a matter of fact. All right. Truth or trash line. You're on the air. Hello.
 
 [02:38:13] Caller 105 (Kendall):  
 Yes.
@@ -4431,7 +4431,7 @@ We're all going to croak eventually.
 That's true. We will. We will. We're all headed toward croptum. East of the Rockies, you're on the air.
 
 [02:59:23] Caller 168:  
-Can you explain to your listeners why approximately ninety percent of all American college professors are liberal Democrats?
+Can you explain to your listeners why approximately 90% of all American college professors are liberal Democrats?
 
 [02:59:31] Art Bell:  
 Yes, because we have a liberal educational system, and so what else would you expect? West of the Rockies, you're on the air.

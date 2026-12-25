@@ -376,7 +376,7 @@ Mm-hmm. Exactly what it sounded I'm former military myself, and I pretty well be
 You don't think he's up to it?
 
 [00:36:29] Caller 5:  
-No, not brother. Loves traveling fruit show. Also tied in was the fact that when he moved into the White House, he took a bunch of people in that have been known to be on drugs, and they're still using them. He got rid of the people in the White House that would control that problem, but his own people in that would cover up that type of a problem. And then he promptly turned around and reduced the funding for the drug enforcement agencies by eighty percent.
+No, not brother. Loves traveling fruit show. Also tied in was the fact that when he moved into the White House, he took a bunch of people in that have been known to be on drugs, and they're still using them. He got rid of the people in the White House that would control that problem, but his own people in that would cover up that type of a problem. And then he promptly turned around and reduced the funding for the drug enforcement agencies by 80%.
 
 [00:37:01] Art Bell:  
 That is correct.
@@ -568,10 +568,10 @@ Yes.
 People in your age group, what percentage do you think are using some or many drugs?
 
 [00:56:48] Caller 8:  
-Probably about 75 percent.
+Probably about 75%.
 
 [00:56:50] Art Bell:  
-75 percent.
+75%.
 
 [00:56:52] Caller 8:  
 Yes. It's gotten it's just out of control. It's way out of control. Something needs to be done.
@@ -1456,13 +1456,13 @@ We really enjoy your program, and tonight I felt absolutely compelled to call be
 Yes, Beth.
 
 [01:56:41] Caller 21 (Beth):  
-And a lot of this drug use is is not new to me. It's not news breaking. The young lady who called in earlier, I believe, from the Seattle area, and said that she thought perhaps 75 percent.
+And a lot of this drug use is is not new to me. It's not news breaking. The young lady who called in earlier, I believe, from the Seattle area, and said that she thought perhaps 75%.
 
 [01:56:56] Art Bell:  
 That's right.
 
 [01:56:57] Caller 21 (Beth):  
-Of her friends were involved drugs, and I think that's probably a modest estimate. I think we should be looking at eighty-five percent or more.
+Of her friends were involved drugs, and I think that's probably a modest estimate. I think we should be looking at 85% or more.
 
 [01:57:06] Art Bell:  
 Really.
@@ -1486,7 +1486,7 @@ Language
 Arts. Language arts. As you look out over your classroom during the day, what would your guess be with regard to how many of the people, percentage-wise, in the class are probably stoned?
 
 [01:57:33] Caller 21 (Beth):  
-My guess would be sixty percent.
+My guess would be 60%.
 
 [01:57:36] Art Bell:  
 In your class.
@@ -1609,7 +1609,7 @@ Art, consider if you will that in 1960, when the Surgeon General released his re
 Yes,
 
 [02:10:14] Caller 24 (BJ):  
-Something like 77 percent of the adult population were regular users of tobacco
+Something like 77% of the adult population were regular users of tobacco
 
 [02:10:20] Art Bell:  
 Products. That's right. Yes.

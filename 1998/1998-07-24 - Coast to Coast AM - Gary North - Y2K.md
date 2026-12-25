@@ -170,7 +170,7 @@ Ed spends a lot of time on what he calls the almost guaranteed scenario which is
 Like the power companies.
 
 [03:21:06] Gary North:  
-Like the power companies. Greenspan went public about 6 months ago, and he said, look, we can't tolerate 99 percent, it's got to be 100 percent in banking. Now he's a programmer. He's an ex-mainframe programmer. If you went to Alan Greenspan and said, Mr. Greenspan, we think you're only going to make 80 percent or 85 percent of the code goals the banking system has, what do you think would be the result. Greenspan probably would defer answering that question, because he knows what the result would be.
+Like the power companies. Greenspan went public about 6 months ago, and he said, look, we can't tolerate 99%, it's got to be 100% in banking. Now he's a programmer. He's an ex-mainframe programmer. If you went to Alan Greenspan and said, Mr. Greenspan, we think you're only going to make 80% or 85% of the code goals the banking system has, what do you think would be the result. Greenspan probably would defer answering that question, because he knows what the result would be.
 
 [03:22:16] Art Bell:  
 And responsively so at this point I guess.

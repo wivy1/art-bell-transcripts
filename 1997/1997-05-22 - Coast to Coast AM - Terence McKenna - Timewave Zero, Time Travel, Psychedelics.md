@@ -841,7 +841,7 @@ Yes, sir. Terence, sir.
 Sure.
 
 [01:36:39] Caller 2 (Robert):  
-Fascinating, sir. I'm really enjoying listening to you. I have two quick questions. The first one, for most of my life, I heard people say that everyone has dreams. I never, ever remembered, never recalled a dream. And about eight years ago, there was a scientific report that stated that there is approximately five percent of the population of people that do not have dreams. When I go to sleep, it's like a rock. And I wanted to mention that, and then I'll give you my second question. I'll listen to you.
+Fascinating, sir. I'm really enjoying listening to you. I have two quick questions. The first one, for most of my life, I heard people say that everyone has dreams. I never, ever remembered, never recalled a dream. And about eight years ago, there was a scientific report that stated that there is approximately 5% of the population of people that do not have dreams. When I go to sleep, it's like a rock. And I wanted to mention that, and then I'll give you my second question. I'll listen to you.
 
 [01:37:16] Art Bell:  
 The little slice of death.
@@ -1033,7 +1033,7 @@ Anyway, I just wanted to tell you up front, I am a professional stand-up comedia
 Oh yeah, the Alien Dreamtime,
 
 [01:51:17] Caller 5:  
-Which was very fun. And I'm also familiar with Mr. Sheldrake's writings as well. And I would say to the 25 percent dissenter faxes that you've been receiving, Art, that they are probably saying that because they're not familiar with a lot of what Mr. McKenna is saying.
+Which was very fun. And I'm also familiar with Mr. Sheldrake's writings as well. And I would say to the 25% dissenter faxes that you've been receiving, Art, that they are probably saying that because they're not familiar with a lot of what Mr. McKenna is saying.
 
 [01:51:34] Art Bell:  
 Well, and a lot of them never will be. It'll go right past them, and they hear one thing only, and they see devils, and you know that's okay.
@@ -1282,7 +1282,7 @@ Well, in Newton it's described as pure duration. In other words, perfect flatnes
 In and far out of it
 
 [02:09:52] Terence McKenna:  
-Too far in it and far out of it. So really, what it is is it's like a Fourier transform or something like that. It's a holographic matrix that is self-similar on many scales. The organization of a galaxy, the organization of an atom, these things in my theory are morphologically linked. They look that way because they are linked across scale and across space and time by an underlying architecture of the universe. You know, there's a big mystery now in cosmology, the dark matter mystery. Where is ninety percent of the matter for the galaxies to be hanging together under the laws of gravity? Ninety percent of them must be missing. Well, I say there's no missing matter. What's missing here are some laws and the laws that are missing.
+Too far in it and far out of it. So really, what it is is it's like a Fourier transform or something like that. It's a holographic matrix that is self-similar on many scales. The organization of a galaxy, the organization of an atom, these things in my theory are morphologically linked. They look that way because they are linked across scale and across space and time by an underlying architecture of the universe. You know, there's a big mystery now in cosmology, the dark matter mystery. Where is 90% of the matter for the galaxies to be hanging together under the laws of gravity? 90% of them must be missing. Well, I say there's no missing matter. What's missing here are some laws and the laws that are missing.
 
 [02:10:51] Caller 9:  
 Could it be consciousness itself?
@@ -2133,7 +2133,7 @@ Oh, any possibilities of, oh, time travel.
 Possibilities are endless. Absolutely endless.
 
 [02:55:20] Caller 26 (Phil):  
-Yes, sir. One hundred percent, I agree.
+Yes, sir. 100%, I agree.
 
 [02:55:23] Art Bell:  
 The only limiting factor is that which sits on your shoulder.

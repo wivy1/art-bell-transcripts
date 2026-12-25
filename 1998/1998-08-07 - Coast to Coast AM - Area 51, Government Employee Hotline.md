@@ -52,7 +52,7 @@ Yes, this is right.
 Cool. How did you do?
 
 [00:08:57] Caller 1:  
-Oh well, we did had about forty percent success rate the first time.
+Oh well, we did had about 40% success rate the first time.
 
 [00:09:03] Art Bell:  
 You've got to be kidding!
@@ -61,7 +61,7 @@ You've got to be kidding!
 No,
 
 [00:09:04] Art Bell:  
-That's horrible. You mean to say it was pretty sloppy? So, in other words, an enemy agent, if that's what you were, would have at least a forty percent chance of breaking in.
+That's horrible. You mean to say it was pretty sloppy? So, in other words, an enemy agent, if that's what you were, would have at least a 40% chance of breaking in.
 
 [00:09:16] Caller 1:  
 Okay, now you got to remember this was like fifteen years ago.
@@ -70,7 +70,7 @@ Okay, now you got to remember this was like fifteen years ago.
 Yes.
 
 [00:09:20] Caller 1:  
-Okay, the last time we tried, which was like five years ago, yes, we were successful about nine percent of the time. They've stepped up their security immensely. They have ground sensors, and they-you talk about your night vision scopes. Well, they got some that will probably put this one to shame.
+Okay, the last time we tried, which was like five years ago, yes, we were successful about 9% of the time. They've stepped up their security immensely. They have ground sensors, and they-you talk about your night vision scopes. Well, they got some that will probably put this one to shame.
 
 [00:09:40] Art Bell:  
 Oh, I know.

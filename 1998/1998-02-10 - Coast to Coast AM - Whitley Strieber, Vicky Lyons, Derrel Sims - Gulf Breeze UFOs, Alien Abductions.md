@@ -833,7 +833,7 @@ About 20%.
 About 20% of the cases.
 
 [01:14:56] Art Bell:  
-Now, what happens if I deduct the 10 to 15 percent that you suggested might be subject to false memory syndrome.
+Now, what happens if I deduct the 10 to 15% that you suggested might be subject to false memory syndrome.
 
 [01:15:04] Derrel Sims:  
 Well, the most important thing there is the skill of the person. This is you have to know how to weed that out. You have to be able to spot it. Let me give if I may a very quick example. My senior investigator Dale Musser, a very fine investigator, had a lady come in, and this lady is beyond question an abductee. She has been seen by eight other people on board craft at the same time in a mass abduction of eight people.
@@ -920,7 +920,7 @@ Absolutely.
 Oh, oh! I've always wondered when somebody would do that.
 
 [01:26:43] Derrel Sims:  
-Well, Art, this is to me made sense. We did three years' research. Dale Mustard, myself, my senior investigator, and as we gathered the evidence together, we did not hopscotch off of everyone else's work. We took our own 75 people and came up with our own incredible stats of up to 33% of these abductees having rare drug allergies, which only 0.08 percent of the population has.
+Well, Art, this is to me made sense. We did three years' research. Dale Mustard, myself, my senior investigator, and as we gathered the evidence together, we did not hopscotch off of everyone else's work. We took our own 75 people and came up with our own incredible stats of up to 33% of these abductees having rare drug allergies, which only 0.08% of the population has.
 
 [01:27:06] Art Bell:  
 Really,

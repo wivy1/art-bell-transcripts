@@ -662,7 +662,7 @@ Well, first of all, there's different categories. There is when you deal with th
 That's right.
 
 [01:17:30] Barry Taff:  
-Then there is the more down to earth, if we can call it that, end of this research, which says that the majority of this phenomenon, probably 98 and 99 percent of it, if not all of it, stems from the living human psyche. That virtually everything we're experiencing and investigating can be explained by some form of psychokinesis.
+Then there is the more down to earth, if we can call it that, end of this research, which says that the majority of this phenomenon, probably 98 and 99% of it, if not all of it, stems from the living human psyche. That virtually everything we're experiencing and investigating can be explained by some form of psychokinesis.
 
 [01:17:50] Art Bell:  
 See, that's where I begin to get nervous. If that's true, it's a manifestation of the living, and then that leads one more toward the conclusion that there is nothing after death,
@@ -677,7 +677,7 @@ That manifestation of a human mind.
 That it's the product of a living human psyche. That, but we occasionally get those cases where, to anyone but you know anyone but a blind man, the evidence is all compiled up on one end, and that is that something of someone is still hanging around.
 
 [01:18:58] Art Bell:  
-Okay, let's take those ninety percent and throw them away, and talk about the ten percent. In your opinion, if you document those ten percent, how conclusive is the evidence?
+Okay, let's take those 90% and throw them away, and talk about the 10%. In your opinion, if you document those 10%, how conclusive is the evidence?
 
 [01:19:12] Barry Taff:  
 Well, I'll give you an example. One of the most, in my thirty years of work, the most spectacular case, bar none, what I call the Mount Everest of my cases, took place in 1976 in the Hollywood Hills. We call it the Hollymont case, and this is in chapter one in my book. And what makes this case unique is that no one was living in the house while I was investigated initially. That no pubescent adolescent children, no emotionally troubled or disturbed adults, and that we found a body buried under the house. 1922.

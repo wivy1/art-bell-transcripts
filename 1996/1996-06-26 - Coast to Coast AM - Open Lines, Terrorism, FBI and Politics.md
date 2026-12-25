@@ -982,7 +982,7 @@ All right, sir. Let me hold it a minute. Hold it, hold it, hold it. Let's let's 
 Yeah.
 
 [01:15:59] Art Bell:  
-Sixty-eight percent of the American people think those files were grabbed by the Democrats for political gain. All right. That means the American people believe they were up to no good, right? That's
+68% of the American people think those files were grabbed by the Democrats for political gain. All right. That means the American people believe they were up to no good, right? That's
 
 [01:16:13] Caller 16 (Don):  
 Right.
@@ -1006,7 +1006,7 @@ No, no, no. Seven out of ten Americans say the Democrats were up to no good. Do 
 Yeah,
 
 [01:16:38] Art Bell:  
-You do. All right. The same poll says that President Clinton still leads Bob Dole by seventeen percent. Do you believe that?
+You do. All right. The same poll says that President Clinton still leads Bob Dole by 17%. Do you believe that?
 
 [01:16:48] Caller 16 (Don):  
 No.
@@ -1614,7 +1614,7 @@ Thank you. Tried to reach you a couple of times. You just made a comment about h
 Right.
 
 [01:52:21] Caller 25 (Jean):  
-And it seemed like the percentage was just about what you said, seventy percent. But the people were honest and would give it back.
+And it seemed like the percentage was just about what you said, 70%. But the people were honest and would give it back.
 
 [01:52:29] Art Bell:  
 Really?

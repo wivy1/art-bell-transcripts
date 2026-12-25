@@ -88,7 +88,7 @@ Right.
 [00:11:14] Linda Moulton Howe:  
 Now what they do is they take a beam of electrons and expel them down to this small site that they've got in the electron microscope's target, and they bombard the metal at that point, and they knock out some of the electrons of this unknown piece that we've got. Starting with, we're talking now about these little squares. Those electrons give off a very specific X-ray wavelength, which a computer matches to specific elements. In the case of Art's Parts, these unknown pieces, four of the pieces that they tested, which included one of the vents, included one of the squares, one of the circles, and the long thin ribbon-like piece.
 
-They found essentially that it was above ninety-nine percent aluminum, which is essentially a kind of pure aluminum. And it is stressed by scientists that the the best way to say it is above ninety-nine percent, because there could be traces of something from hands or from handling. But above ninety-nine percent is the active phrase here on these pieces.
+They found essentially that it was above 99% aluminum, which is essentially a kind of pure aluminum. And it is stressed by scientists that the the best way to say it is above 99%, because there could be traces of something from hands or from handling. But above 99% is the active phrase here on these pieces.
 
 [00:12:38] Art Bell:  
 I've heard nine nine nine nine.
@@ -212,9 +212,9 @@ Now, everybody, try to imagine in your mind a piece of cake that has many thin l
 Mm-hmm.
 
 [00:25:22] Linda Moulton Howe:  
-When he looked at the bright silver side with the EDS, the elemental composition is greater than ninety-five percent magnesium.
+When he looked at the bright silver side with the EDS, the elemental composition is greater than 95% magnesium.
 
-The other element that showed up was about one to three percent zinc mixed with that shiny magnesium. On the dark charcoal side, the EDS showed 60 percent magnesium and 40 percent bismuth. Well, when the lab prepared a polished cross section of this piece, this is what they found. And now we're going to go back into that mind of seeing this cake analogy that we're looking at of about 15 or so very thin layers. The microscope and the EDS showed layers of magnesium about 100 to 200 microns thick, glued or stuck together by a very thin and wavy film of bismuth that's only one to two microns thick.
+The other element that showed up was about 1 to 3% zinc mixed with that shiny magnesium. On the dark charcoal side, the EDS showed 60% magnesium and 40% bismuth. Well, when the lab prepared a polished cross section of this piece, this is what they found. And now we're going to go back into that mind of seeing this cake analogy that we're looking at of about 15 or so very thin layers. The microscope and the EDS showed layers of magnesium about 100 to 200 microns thick, glued or stuck together by a very thin and wavy film of bismuth that's only one to two microns thick.
 
 [00:26:22] Art Bell:  
 What is bismuth?
@@ -487,9 +487,9 @@ A couple phone calls and several faxes this afternoon. The information that Lind
 How anomalous do you? I take it you've been listening over the last hour and you communicated with her. How anomalous do you consider this, Brent?
 
 [01:03:19] Brent:  
-Well, the density of the aluminum segments that you have, I could easily see something on the order of five or ten percent variance in weight.
+Well, the density of the aluminum segments that you have, I could easily see something on the order of 5 or 10% variance in weight.
 
-But a sixty percent variance says that there's something else going on there. Now, Linda told me about the several recalibrations that they did on the various balances and scales that they used, and so they've pretty much eliminated all of the laboratory errors that I would check for first.
+But a 60% variance says that there's something else going on there. Now, Linda told me about the several recalibrations that they did on the various balances and scales that they used, and so they've pretty much eliminated all of the laboratory errors that I would check for first.
 
 [01:03:52] Art Bell:  
 Okay.
@@ -513,7 +513,7 @@ Oh, okay. Well, part of the wonders of the atomic bomb is that the materials are
 Can we do that now?
 
 [01:06:31] Brent:  
-Not that I know of. The problem is the the ability to withdraw the the heat from the material. So the best I've seen is 100 theoretical density. So, if you've got somebody that come up with a, if it turns out to be aluminum, and sixty percent greater density, you've got a process that I'm not aware of here on Earth.
+Not that I know of. The problem is the the ability to withdraw the the heat from the material. So the best I've seen is 100 theoretical density. So, if you've got somebody that come up with a, if it turns out to be aluminum, and 60% greater density, you've got a process that I'm not aware of here on Earth.
 
 Yeah,
 
@@ -608,7 +608,7 @@ Is there any way, and I presume there is not. I'll ask you both to date these ma
 Not to my knowledge.
 
 [01:13:24] Linda Moulton Howe:  
-I asked some of the metallurgists and the people who had worked with aluminum at Sandia and Alcoa that question also. And if you're dealing with a above ninety nine percent aluminum, you basically have an element that is that element, regardless where it is. But now, aluminum, in terms of the natural earth, is not found anywhere in nature ninety nine point nine nine percent.
+I asked some of the metallurgists and the people who had worked with aluminum at Sandia and Alcoa that question also. And if you're dealing with a above 99% aluminum, you basically have an element that is that element, regardless where it is. But now, aluminum, in terms of the natural earth, is not found anywhere in nature ninety nine point nine nine percent.
 
 [01:13:58] Art Bell:  
 Right.

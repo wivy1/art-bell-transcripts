@@ -16,7 +16,7 @@ And here from the the governor of California, Governor Wilson, I've got a very u
 
 Anyway, on to Bosnia. The situation is worsening. Just one day after our president seemed, underline the word "seemed," to change his mind and prepare the way for U.S. ground troops to enter Bosnia, the Serbs have now responded by promising a bloodbath if U.S. troops show up in any form, and that means even rescue operation. The the leader of the Bosnian Serbs now describes the 370 UN hostages, some chained to targets, as prisoners of war, POWs, and says if we try to rescue them, there's going to be a bloodbath. Now, our military is beginning this weekend live ammunition practice in Germany for exactly the kind of operation the Serbs promise will turn into a bloodbath. Some countries are now trying to free their hostages independently of the UN. In other words, they're bargaining. Probably France. France always does that. They'll even pay to get them out. In fact, 2,000 troops are training for the operation now in Germany. 2,000 troops are offshore. Former Secretary of State James Baker said, "I think that we're just about to embark on a very, very slippery slope without having given sufficient full consideration to the possible consequences." End quote. Boy, do I agree with that. CBS ended up by saying, "Our troops, our troops, if they do go in, will not go in as peacekeepers, but full combat soldiers ready to take on anyone who gets in their way." Now let me read you what Reuters this last hour said. The leader of the Bosnian Serbs has delivered a stern warning to the international community. He says any military effort by the United States or any other world power to free hundreds of UN hostages being held by the Serbs would result in, quote, "slaughter," end quote. The Bosnian Serbs are holding some 370 UN personnel as human shields to ward off further NATO airstrikes. His warnings came as Serb shellfire rocked the eastern Bosnian Muslim enclave of Gorazda. So there you have it. That's where the situation in Bosnia stands this morning. Not in a good place. The president in Montana this last this evening actually seemed to be turning around again and saying, "No, no, no, no, no. We're not going to put U.S. troops on the ground. There'd be a lot of people killed." I I'm losing complete track of what this president is saying and what he's doing. And I I think that's because he doesn't have any idea what he's saying and doing from day to day. It changes. So I just I have no idea what this man is about. All I can say is we've got to get him the hell out of the White House in '96, and I wish it could be earlier.
 
-O.J., the O.J. trial- I've not mentioned that a few days, but I mention it now because it's about to get interesting. Now, I've got a late report. Somebody, in fact, said, "Art, KNBC, down in Los Angeles, is reporting tonight that three of the remaining four alternate O.J. jurors are under investigation, may be removed as early as tomorrow. Huh? If this trial ends in a mistrial because the jury pool becomes less than twelve, would the next trial be ruled by the same judge, or would a different judge be appointed?" That's Linda in Metairie, Louisiana. And indeed, we know that at least two, maybe even three jurors, may be soon out, or are at least being investigated. The boring but crucial DNA portion of the trial is now over. The next witness is going to be a really weird character. This Los Angeles County coroner. You may have seen him in the pre-trial hearings. He's he's a weird character. The allegation was that he was so angry after the pre-trial hearings, he went back to the the coroner's office and pulled a gun out, and said something about dispatching some of O.J.'s attorneys or something. That's the allegation. That guy. So he'll be next on the stand, and during his testimony, the jury will no doubt see what the judge called horrible, graphic pictures of the victims at the scene. I have no problem with that, by the way. Seems to me reasonable they see the truth. Now the O.J. trial, they say, is not your average trial. The average murder trial in Los Angeles takes about two weeks. Two weeks. Simpson trial is not normal. It's abnormally. They've spent three million dollars thus far, and the worst part of it is, it may all have to happen again. Now, in fact, it's looking more and more that way, as though it's going to be a mistrial. If there is a mistrial, and and O.J. Simpson has to be retried, heaven help us all. Do you think that that Judge Ito should be the judge, or should they seek a new judge? Should he even be retried? Depends, I guess, on on how it comes down.
+O.J., the O.J. trial- I've not mentioned that a few days, but I mention it now because it's about to get interesting. Now, I've got a late report. Somebody, in fact, said, "Art, KNBC, down in Los Angeles, is reporting tonight that three of the remaining four alternate O.J. jurors are under investigation, may be removed as early as tomorrow. Huh? If this trial ends in a mistrial because the jury pool becomes less than twelve, would the next trial be ruled by the same judge, or would a different judge be appointed?" That's Linda in Metairie, Louisiana. And indeed, we know that at least two, maybe even three jurors, may be soon out, or are at least being investigated. The boring but crucial DNA portion of the trial is now over. The next witness is going to be a really weird character. This Los Angeles County coroner. You may have seen him in the pre-trial hearings. He's he's a weird character. The allegation was that he was so angry after the pre-trial hearings, he went back to the the coroner's office and pulled a gun out, and said something about dispatching some of O.J.'s attorneys or something. That's the allegation. That guy. So he'll be next on the stand, and during his testimony, the jury will no doubt see what the judge called horrible, graphic pictures of the victims at the scene. I have no problem with that, by the way. Seems to me reasonable they see the truth. Now the O.J. trial, they say, is not your average trial. The average murder trial in Los Angeles takes about two weeks. Two weeks. Simpson trial is not normal. It's abnormally. They've spent $3 million thus far, and the worst part of it is, it may all have to happen again. Now, in fact, it's looking more and more that way, as though it's going to be a mistrial. If there is a mistrial, and and O.J. Simpson has to be retried, heaven help us all. Do you think that that Judge Ito should be the judge, or should they seek a new judge? Should he even be retried? Depends, I guess, on on how it comes down.
 
 When I was in the Orient, it was in the airport, I believe, at Tokyo. Yes, in Tokyo, I met a lady who had a little bitty baby that, and she was on her way home. She had been in Ho Chi Minh City or Saigon, your preference, for a couple of months, a lot longer than she had anticipated being there. But she had this little baby, this little Vietnamese baby, and she had just adopted it, and she was as proud as could be, and you know, on her way back to the States with us. And I, I didn't say anything, of course, but I thought at the time. Now, why is this woman coming all the way to Ho Chi Minh City to adopt a child when there are so many American children that need adoption? But if you saw 48 Hours, or you saw the CBS report yesterday. Maybe that's the answer. Why? You see, American courts now, for whatever reason, have begun to take children away from parents who have adopted them years after the adoption, because the regular genetic parents have come back and gone to court. And so we hear about Baby Richard and baby so and so and baby so and so, and the stories go on and on, because the courts wrench these children away from the parents that have adopted them and give them back to the natural parents. And so you know what? Now I understand why that lady was sitting in the Tokyo airport with that Vietnamese child. And I think it's wrong. I think once an adoption has taken place, it is an adoption, and once a child is with parents for years, those are the parents. And so I don't blame that lady who was on her way back from Ho Chi Minh City with this child. I thought you might have some comments on that. It all kind of fell into place for me when I saw the reports last night on CBS about the courts coming back and taking these children away. I'll tell you something. I'm the kind of guy to be sitting there with a shotgun, loaded and ready for bear. I mean, you know, you have a child for years, and they come and try to take that child away. You'd best not get in my way. That'd be my attitude, anyway.
 
@@ -198,7 +198,7 @@ Oh, yeah, just blatantly show the gore. Yeah. But as far as what mediums to atta
 Well, yeah, but who cares about disclaimers? They just cause more people to watch it anyway. I, you know, network TV is different than movies, and the reason it's different is because it's delivered into your home free of charge, not like a cable channel that's scrambled. You got to pay for an order.
 
 [00:33:15] Caller 4:  
-Well, yeah, but when the kid comes home from school, though, it's not the same as paying five bucks to see a movie. He just turns on the TV. Yeah, exactly. I think if anything, the media should be attacking cable TV rather than going after network television.
+Well, yeah, but when the kid comes home from school, though, it's not the same as paying 5 bucks to see a movie. He just turns on the TV. Yeah, exactly. I think if anything, the media should be attacking cable TV rather than going after network television.
 
 [00:33:27] Art Bell:  
 All right, sir. Thank you. I disagree. Again, cable is something that you've got to specifically order and pay for, and the really rough stuff is on pay-per-view, and you've got to specifically order that.
@@ -1389,7 +1389,7 @@ But then on Meet the Press, he said, "Well, I don't know. I'm not going to rule 
 That's
 
 [01:59:11] Caller 25 (Joe):  
-Right. Then, oh, now I know it. I think the wheels are in motion because he went off with Rush and William Bennett down, and they had a powwow, and he talked, and Rush talked about it, and said that, "Oh, I think there's a 51 percent chance he's going to run."
+Right. Then, oh, now I know it. I think the wheels are in motion because he went off with Rush and William Bennett down, and they had a powwow, and he talked, and Rush talked about it, and said that, "Oh, I think there's a 51% chance he's going to run."
 
 [01:59:27] Art Bell:  
 Well, I think it would be the single most exciting political race of our lifetimes.
@@ -1672,7 +1672,7 @@ first of all, this guy's not the Pope, right? He's a preacher. But these people 
 You mean the person who wrote this? Well, it's purported to be Pope John Pope John
 
 [02:12:03] Caller 30 (Charles):  
-Twenty Third, right? Let me tell you something. You have people spending millions of dollars. I have an uncle who spends like three hundred dollars a month to some psychic or something trying to try to tell him the future.
+Twenty Third, right? Let me tell you something. You have people spending millions of dollars. I have an uncle who spends like $300 a month to some psychic or something trying to try to tell him the future.
 
 [02:12:14] Art Bell:  
 Yeah.
@@ -2320,7 +2320,7 @@ Yes, sir.
 Well, there's listen. There's going to be a big market at stake. Lexus and the rest of those luxury cars are big sellers in this country, and they're going to double in price. So, oh, it's going to hurt the Japanese. No question about it.
 
 [02:36:47] Caller 40:  
-Yes, because you know I'm taking a couple classes here in sociology, and you know, like like one percent of the country has got the you know we consider one percent of the country to be rich that could afford things like that and rest of the people are considered that ninety five percent are
+Yes, because you know I'm taking a couple classes here in sociology, and you know, like like 1% of the country has got the you know we consider 1% of the country to be rich that could afford things like that and rest of the people are considered that 95% are
 
 [02:37:05] Art Bell:  
 Well, I know, but that's still a lot of money, sir.
@@ -2658,10 +2658,10 @@ The U.S. Colony.
 Yeah, well, kind of get that feeling up here sometimes. We've got a 66 of our land is owned by the Fed, so.
 
 [02:54:54] Art Bell:  
-Well, look, I'm calling. I'm in Nevada. Yeah, I sympathize with you. 90 percent of our land's owned by the federal government.
+Well, look, I'm calling. I'm in Nevada. Yeah, I sympathize with you. 90% of our land's owned by the federal government.
 
 [02:55:05] Caller 46 (Rob):  
-Ouch! Well, who's got has the other 10 percent? What kind of a?
+Ouch! Well, who's got has the other 10%? What kind of a?
 
 [02:55:08] Art Bell:  
 I've got a little bit of it myself.
@@ -2670,7 +2670,7 @@ I've got a little bit of it myself.
 Oh, that's good.
 
 [02:55:12] Art Bell:  
-I, you know, I say 90 percent. I think it is way up there. It's more than more than Alaska, even.
+I, you know, I say 90%. I think it is way up there. It's more than more than Alaska, even.
 
 [02:55:17] Caller 46 (Rob):  
 Geez, that's that's pretty tough. Have you ever been up here before, Art?
@@ -3155,7 +3155,7 @@ I wanted to comment on the Baby Richard case. I-I think that what prompted from 
 Shannen, Shannen Doherty.
 
 [03:14:25] Caller 53 (Tommy):  
-Yeah, exactly. Anyway, so anyway, with that said, just I just wondered who was contributing what to what campaigns and when. Anyway, back to. It's my understanding that Time Warner contribution to the whole campaign- five grand, I think.
+Yeah, exactly. Anyway, so anyway, with that said, just I just wondered who was contributing what to what campaigns and when. Anyway, back to. It's my understanding that Time Warner contribution to the whole campaign- 5 grand, I think.
 
 [03:14:42] Art Bell:  
 I wonder if they can take it back now.

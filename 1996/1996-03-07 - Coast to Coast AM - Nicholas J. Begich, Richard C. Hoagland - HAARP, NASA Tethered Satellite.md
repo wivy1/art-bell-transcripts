@@ -681,7 +681,7 @@ It's so simple. It goes back to the Constitution. Remember, this this nation was
 Richard. Let me cut to the quick here. What is happening under our noses? Yeah, who should we bitch to? That's the question.
 
 [01:46:29] Richard C. Hoagland:  
-We have an election coming up. I wish Pat Buchanan would be addressing the real issues of this, or one of the other candidates who claims to be a populist. This is where the populism thing should really start. Yeah. All those billions and billions and billions, fifty billion dollars a year, that's being picked from your pocket and mine, and no one has any accountability.
+We have an election coming up. I wish Pat Buchanan would be addressing the real issues of this, or one of the other candidates who claims to be a populist. This is where the populism thing should really start. Yeah. All those billions and billions and billions, $50 billion a year, that's being picked from your pocket and mine, and no one has any accountability.
 
 [01:46:52] Art Bell:  
 All right, Dr. Begich.

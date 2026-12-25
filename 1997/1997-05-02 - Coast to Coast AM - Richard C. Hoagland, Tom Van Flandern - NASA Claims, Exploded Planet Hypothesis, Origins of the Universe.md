@@ -717,7 +717,7 @@ That's how big that bay is. Big. It's got stuff in it. It's got experiments. Som
 Yeah,
 
 [01:11:01] Richard C. Hoagland:  
-Is under control around of Houston. The astronauts can be totally unaware of what's going on outside because they're busy. They're doing other stuff, experiments. They keep these guys awfully busy. Actually, they're very advanced. So ninety percent of the time, the astronauts are oblivious to what's going on outside. They're not sitting up there gawking out the windows. They're very, very busy.
+Is under control around of Houston. The astronauts can be totally unaware of what's going on outside because they're busy. They're doing other stuff, experiments. They keep these guys awfully busy. Actually, they're very advanced. So 90% of the time, the astronauts are oblivious to what's going on outside. They're not sitting up there gawking out the windows. They're very, very busy.
 
 [01:11:20] Art Bell:  
 Yes.

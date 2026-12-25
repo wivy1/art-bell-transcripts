@@ -2093,7 +2093,7 @@ We came across anomalies daily, Art.
 Daily?
 
 [01:56:22] Howard Weinstein:  
-90 - 85 to 90 percent of them could be explained, or at least we could determine what they were. But there was that 10 percent that we could not determine what they were.
+90 - 85 to 90% of them could be explained, or at least we could determine what they were. But there was that 10% that we could not determine what they were.
 
 [01:56:32] Art Bell:  
 God!
@@ -2102,10 +2102,10 @@ God!
 Yes, on occasion, there were objects that we could tell were traveling. They weren't torpedoes, they weren't submarines, but we don't use the term UFO in the submarine service.
 
 [01:56:48] Art Bell:  
-So as below - as above, so below, about 10 percent, huh?
+So as below - as above, so below, about 10%, huh?
 
 [01:56:55] Howard Weinstein:  
-Yes, about 10 percent.
+Yes, about 10%.
 
 [01:56:57] Art Bell:  
 What does somebody in your position as a radioman or a sonar guy, do when he detects something like that? I mean, do you call the captain and tell him something that he's not going to believe?
@@ -2384,7 +2384,7 @@ Correct.
 If it can do that to somebody who doesn't communicate by sonar, one can only imagine. And you've - and I've got to ask: there are so many strange beachings going on now of whales and other sea mammals that if that our military might have something to do with that.
 
 [02:07:28] Howard Weinstein:  
-I would hope not, Art. But I will tell you that 99.9 percent of the time, submarines obviously are silent.
+I would hope not, Art. But I will tell you that 99.9% of the time, submarines obviously are silent.
 
 [02:07:38] Art Bell:  
 Gotcha.

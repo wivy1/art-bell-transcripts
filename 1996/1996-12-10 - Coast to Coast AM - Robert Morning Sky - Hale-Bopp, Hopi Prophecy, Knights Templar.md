@@ -917,7 +917,7 @@ Well, I think the first thing that we need to do again is we need to look at one
 How many people in modern America do you think are prepared for that?
 
 [02:11:59] Robert Morning Sky:  
-Oh. modern America, I boy, I would be hard pressed to to think. I would be pleased if it was two or three percent. Yeah, that that would be prepared.
+Oh. modern America, I boy, I would be hard pressed to to think. I would be pleased if it was 2 or 3%. Yeah, that that would be prepared.
 
 [02:12:10] Art Bell:  
 All right, let's go back to the phones. First time caller line, you're on the air with Robert Morning Sky. Good morning.

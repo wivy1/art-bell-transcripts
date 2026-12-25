@@ -1205,7 +1205,7 @@ Oh, they call it the Alaska Bird. I lived there a number of years.
 Yes, so did I.
 
 [01:42:17] Lindsey Williams:  
-Hey, great! We'll have to talk about that. And there's a village down on Katmai Bay that I think something like 50 to 60 percent of the people are showing up HIV-positive now.
+Hey, great! We'll have to talk about that. And there's a village down on Katmai Bay that I think something like 50 to 60% of the people are showing up HIV-positive now.
 
 [01:42:29] Art Bell:  
 You're being heard all over Alaska right now, Lindsey. Oh, Anchorage, Fairbanks, all the major, even minor cities in Alaska, so they can hear you up there.
@@ -1275,13 +1275,13 @@ Oh, please do! In fact, I'm asking you to copy it. One person, it was quite inte
 All right, that's that's pretty impressive. How much is the videotape?
 
 [01:47:26] Lindsey Williams:  
-The videotape is twenty-five dollars.
+The videotape is $25.
 
 [01:47:28] Art Bell:  
-Twenty-five bucks.
+25 bucks.
 
 [01:47:30] Lindsey Williams:  
-And four dollars for postage, packaging, and handling. And you can get it from the following address if you wish. Just write to Video.
+And $4 for postage, packaging, and handling. And you can get it from the following address if you wish. Just write to Video.
 
 [01:47:37] Art Bell:  
 I'll tell you, Lindsey. Is there a phone number?

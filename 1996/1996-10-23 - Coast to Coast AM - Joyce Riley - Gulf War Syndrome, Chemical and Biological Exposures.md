@@ -320,7 +320,7 @@ Yes, we do, and we have asked that the American Association of Blood Banks stop 
 Right.
 
 [00:37:02] Joyce Riley:  
-However, and I would submit to you that on February 9th of 1994, this information was passed to the Senate. It was told to the Senate Majority Leader Bob Dole. Bob Dole's wife Elizabeth controls over 50 percent of the blood donations in this country.
+However, and I would submit to you that on February 9th of 1994, this information was passed to the Senate. It was told to the Senate Majority Leader Bob Dole. Bob Dole's wife Elizabeth controls over 50% of the blood donations in this country.
 
 [00:37:20] Unknown Speaker 1:  
 Right.
@@ -809,7 +809,7 @@ I'm afraid the unfortunate answer is yes. For whatever reason, we are finding a 
 No, no, not not not yet.
 
 [01:20:15] Joyce Riley:  
-That's one thing we're finding among the the females. At least about fifty percent of them. But yes, the swollen painful joints. Yes, that definitely is a symptom of the stasis.
+That's one thing we're finding among the the females. At least about 50% of them. But yes, the swollen painful joints. Yes, that definitely is a symptom of the stasis.
 
 [01:20:25] Art Bell:  
 All right, Joyce. I hate to bring this up, but I keep seeing these these parallels to AIDS to the HIV virus because it's now thought that people can carry the HIV virus, infecting others, and yet not come down with AIDS themselves.

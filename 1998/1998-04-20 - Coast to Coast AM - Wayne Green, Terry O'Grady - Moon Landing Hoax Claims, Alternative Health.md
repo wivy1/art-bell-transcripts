@@ -512,7 +512,7 @@ Well, no. What he said was that he didn't remember his emotions when he was ther
 Yeah. Another thing that René pointed out that I thought was interesting was the number of astronauts that died strangely just before the moon trips, with five of them dying in their own planes in one year.
 
 [00:29:46] Art Bell:  
-Well, are you convinced, or is it like ninety-eight percent, ninety-nine percent,
+Well, are you convinced, or is it like 98%, 99%,
 
 [00:29:52] Wayne Green:  
 Right up in there? Yep. It would take a lot to unconvince me. I've read the books that these people have written, that the astronauts have written, and they almost don't say anything about the moon. It's all about the preparation and their lives and so forth. And they have almost nothing to say about the moon.

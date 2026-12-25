@@ -1486,13 +1486,13 @@ Yeah, yeah, Art. The models that have been created for controlling the populatio
 You absolutely do. You're correct.
 
 [02:09:22] Alex Collier:  
-Okay, now, where on the planet is 78 percent of the world's fresh drinking water?
+Okay, now, where on the planet is 78% of the world's fresh drinking water?
 
 [02:09:33] Art Bell:  
 Freshwater.
 
 [02:09:34] Alex Collier:  
-Freshwater. Where is it the most accessible right now? 78 percent of the world's drinking water. Where is it today?
+Freshwater. Where is it the most accessible right now? 78% of the world's drinking water. Where is it today?
 
 [02:09:43] Art Bell:  
 In the ground.
@@ -2551,13 +2551,13 @@ That's what they say.
 Oh. And then,
 
 [03:11:51] Art Bell:  
-Some of us, some of us, obviously nine, eight, even seven percent.
+Some of us, some of us, obviously 9, 8, even 7%.
 
 [03:11:57] Caller 21:  
-Yeah. But your teachings, well, they teach us how to use the other, what, 90 percent?
+Yeah. But your teachings, well, they teach us how to use the other, what, 90%?
 
 [03:12:07] Alex Collier:  
-I don't know. I don't know. I'm not using my 90 percent. So I don't know.
+I don't know. I don't know. I'm not using my 90%. So I don't know.
 
 [03:12:15] Caller 21:  
 Okay. Anyway, well, thank you. You're very interesting.

@@ -155,7 +155,7 @@ Yes.
 And what are the chances on all the Titan fours we've launched, how many have blown up?
 
 [00:26:18] Karl Grossman:  
-Well, it's a little under. I mean, there's been a there was Titan threes and you know through all the Titan record is oh about four percent, five percent of failure. With chemically fueled rockets, I mean, you get into that kind of failure rate of a few percent. So you know we know there's a certain risk.
+Well, it's a little under. I mean, there's been a there was Titan threes and you know through all the Titan record is oh about 4%, 5% of failure. With chemically fueled rockets, I mean, you get into that kind of failure rate of a few percent. So you know we know there's a certain risk.
 
 [00:26:38] Art Bell:  
 Okay.
@@ -1859,7 +1859,7 @@ Right.
 Oh, it's a great product, Art. Talk to you soon.
 
 [02:10:18] Art Bell:  
-All right, take care. He's using a Select-A-Tenna, and at night, the Select-A-Tenna will cut fading. You know that in-out stuff by about 90 percent. It's a remarkable product. Remarkable. It was actually invented for navigation, and then one day somebody discovered the remarkable effect it had on receiving broadcast. So it's one of those fortuitous accidents. That's how most things are invented. First time caller line, you're on the air. Hi,
+All right, take care. He's using a Select-A-Tenna, and at night, the Select-A-Tenna will cut fading. You know that in-out stuff by about 90%. It's a remarkable product. Remarkable. It was actually invented for navigation, and then one day somebody discovered the remarkable effect it had on receiving broadcast. So it's one of those fortuitous accidents. That's how most things are invented. First time caller line, you're on the air. Hi,
 
 [02:10:52] Caller 20:  
 Mr. Bell.
@@ -2180,7 +2180,7 @@ Pick up any magazine.
 Yes,
 
 [02:21:04] Caller 20:  
-People, Variety, and read names, and twenty percent of the names you'll read in Variety are vampires.
+People, Variety, and read names, and 20% of the names you'll read in Variety are vampires.
 
 [02:21:15] Art Bell:  
 Really,

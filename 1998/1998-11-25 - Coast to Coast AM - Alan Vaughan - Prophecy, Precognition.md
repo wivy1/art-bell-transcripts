@@ -2014,7 +2014,7 @@ Yeah. Well, I should point out for John, you know that I do have a track record 
 Precisely.
 
 [02:39:09] Alan Vaughan:  
-And my 1993 financial predictions published in Fate magazine were exactly on the mark. Which is not to say that what he's doing might not be really intriguing. A mathematician friend of mine has, for instance, developed a formula for predicting a group of stocks, and so far this year he's up 50 percent with his investors. So there may well be some logical ways to do this.
+And my 1993 financial predictions published in Fate magazine were exactly on the mark. Which is not to say that what he's doing might not be really intriguing. A mathematician friend of mine has, for instance, developed a formula for predicting a group of stocks, and so far this year he's up 50% with his investors. So there may well be some logical ways to do this.
 
 [02:39:44] Art Bell:  
 All right, Wildcard Line, you're on the air with Doctor Vaughan. Good morning.

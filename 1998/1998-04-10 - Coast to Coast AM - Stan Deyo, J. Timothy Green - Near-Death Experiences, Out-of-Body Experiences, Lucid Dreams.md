@@ -431,7 +431,7 @@ Right. That is the problem with that type of study, and they have studied that h
 Right,
 
 [00:52:12] J. Timothy Green:  
-It's less than one percent. But your point is very well taken: is that if you've had a very bad experience, you're probably less likely to tell anyone about it.
+It's less than 1%. But your point is very well taken: is that if you've had a very bad experience, you're probably less likely to tell anyone about it.
 
 [00:52:21] Art Bell:  
 Do you think that are there good analogies in your work? In other words, most people experience the light and the warmth and the love and the relatives and all the rest of it. Is that what we think of as heaven? Is that heaven?
@@ -470,7 +470,7 @@ Okay, then how about this? One of my best friends is Dannion Brinkley.
 Right.
 
 [00:56:23] Art Bell:  
-There are certain things that I know to be completely, absolutely, one hundred percent true about Dannion. One of them is that he has a continuing though fading psychic gift, which began most strongly after his first NDE, and still can be proven again and again today. I mean, Dannion's for real. He acquired some sort of psychic ability following the NDE.
+There are certain things that I know to be completely, absolutely, 100% true about Dannion. One of them is that he has a continuing though fading psychic gift, which began most strongly after his first NDE, and still can be proven again and again today. I mean, Dannion's for real. He acquired some sort of psychic ability following the NDE.
 
 [00:56:50] J. Timothy Green:  
 Right.

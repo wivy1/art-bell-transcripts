@@ -417,7 +417,7 @@ I've done some more back-of-the-envelope calculations. If this thing is coming a
 Yes.
 
 [00:49:06] Richard C. Hoagland:  
-Which is 3 percent the speed of light. That, by the way, is a hundred times, no, a thousand times the speed of John Glenn in orbit tonight. Okay, that's a pretty advanced technology by our current public standards, but it's primitive by interstellar standards.
+Which is 3% the speed of light. That, by the way, is a hundred times, no, a thousand times the speed of John Glenn in orbit tonight. Okay, that's a pretty advanced technology by our current public standards, but it's primitive by interstellar standards.
 
 [00:49:21] Art Bell:  
 This is near the hydrogen frequency, right?

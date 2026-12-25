@@ -2059,7 +2059,7 @@ Yes. If the majority of the honey bees or the wild bees disappear, I'm more inte
 Well, from what I understand, first of all, you know, I don't, I don't believe that this is going to be as significant as people think it's going to be.
 
 [01:51:14] Art Bell:  
-Well, if eighty percent of them are gone, and I believe that is an accurate figure, that would seem fairly serious to me.
+Well, if 80% of them are gone, and I believe that is an accurate figure, that would seem fairly serious to me.
 
 [01:51:20] Caller 35 (Rich):  
 That is serious, and I'm not saying it isn't. But like anything else, I believe that that in in nature there are cycles,

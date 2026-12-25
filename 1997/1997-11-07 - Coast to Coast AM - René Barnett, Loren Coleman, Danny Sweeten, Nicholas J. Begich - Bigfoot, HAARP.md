@@ -564,7 +564,7 @@ The power grid, the introduction of the intertie was killed, and it wasn't just 
 Okay.
 
 [01:17:35] Nicholas J. Begich:  
-So what they did is this summer they put in their own smaller system that would get them alone the power that they needed. They put in a million two to bring power from a power generation station near Glennallen, Alaska, that's running at about 20 to 25 percent of capacity right now.
+So what they did is this summer they put in their own smaller system that would get them alone the power that they needed. They put in a million two to bring power from a power generation station near Glennallen, Alaska, that's running at about 20 to 25% of capacity right now.
 
 [01:17:53] Art Bell:  
 Wow.

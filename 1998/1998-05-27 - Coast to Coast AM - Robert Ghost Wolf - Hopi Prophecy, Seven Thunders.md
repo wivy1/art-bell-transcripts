@@ -692,7 +692,7 @@ Yes. And so at that time, nobody was willing to come out. It was too dangerous. 
 Slow up a little bit. I know about everything. You know what occurred in Oregon and what's occurred. I've got a list of the school killings recently, and it's a mile long. Now, I didn't know it was going on on the reservation.
 
 [00:50:16] Robert Ghost Wolf:  
-Well, actually, for several years now, I've been working with people up in Canada, where the suicide rate of the youth up there, between the ages of 15 and 18, has been over 50 percent.
+Well, actually, for several years now, I've been working with people up in Canada, where the suicide rate of the youth up there, between the ages of 15 and 18, has been over 50%.
 
 [00:50:30] Art Bell:  
 What?
@@ -983,7 +983,7 @@ you're going to see like high tides and floods, and who knows what's going to ha
 And then in the second thunder, also you mention the ocean beginning to die, and much marine life escaping to land. Very very interesting.
 
 [01:16:36] Robert Ghost Wolf:  
-We start to see the fish dying. We start to see the oceans start to die. We see well, it wasn't called the oceans the way I heard it. It was the waters start to die, and we know now that we are in a situation where basically greater than 90 percent of the water in the Great U.S. and A is tainted. You can go to the rivers; they have to keep stocking them with fish, you know.
+We start to see the fish dying. We start to see the oceans start to die. We see well, it wasn't called the oceans the way I heard it. It was the waters start to die, and we know now that we are in a situation where basically greater than 90% of the water in the Great U.S. and A is tainted. You can go to the rivers; they have to keep stocking them with fish, you know.
 
 [01:17:01] Art Bell:  
 Yes.

@@ -395,7 +395,7 @@ Definitely. And I.
 No, no, no. I'm asking which.
 
 [00:53:22] Michael Hesemann:  
-No, I mean definitely. I lean towards the authenticity. Oh. I'm 95 percent sure it is the real thing, and I tell you why. From the very beginning, the alien autopsy photos was heavily attacked from the American UFO community.
+No, I mean definitely. I lean towards the authenticity. Oh. I'm 95% sure it is the real thing, and I tell you why. From the very beginning, the alien autopsy photos was heavily attacked from the American UFO community.
 
 [00:53:37] Art Bell:  
 Of course.
@@ -467,7 +467,7 @@ Decade, maybe two, but not four.
 Not four. All right. So then, the evidence leads toward the authenticity.
 
 [01:00:03] Michael Hesemann:  
-The other point is, we showed the film to pathologists all over the world, from the USA to Italy to Russia, everywhere, and I did not meet a single pathologist on the planet who said it is a dummy. Ninety-five percent of all pathologists say it is a biological, real life form, but not a member of the human race like you and me.
+The other point is, we showed the film to pathologists all over the world, from the USA to Italy to Russia, everywhere, and I did not meet a single pathologist on the planet who said it is a dummy. 95% of all pathologists say it is a biological, real life form, but not a member of the human race like you and me.
 
 [01:00:27] Art Bell:  
 All right.

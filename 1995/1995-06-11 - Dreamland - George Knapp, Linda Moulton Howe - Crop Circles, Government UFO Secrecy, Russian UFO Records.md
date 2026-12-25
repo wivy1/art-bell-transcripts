@@ -905,4 +905,4 @@ However, there is nothing officially on the books about any gigantic flying tria
 All right, good. We'll hold it right there, and we'll be right back.
 
 [01:12:40] Unknown Speaker 3:  
-That I was at, besides the judge and his entourage, to collect nine dollars and twenty-five cents. A two-year trespass case over nine dollars and twenty-five cents over a runaway cow. Now, Mr. Dwyer writes. After this example, people like Dick Bass describe their aches and pains in dealing with the federal government. It's wrong to mash their grievances in with the militia people and their talk of civil war. Those who want smaller government don't have to apologize. It is scandal to suggest otherwise. This is my point.
+That I was at, besides the judge and his entourage, to collect $9.25. A two-year trespass case over $9.25 over a runaway cow. Now, Mr. Dwyer writes. After this example, people like Dick Bass describe their aches and pains in dealing with the federal government. It's wrong to mash their grievances in with the militia people and their talk of civil war. Those who want smaller government don't have to apologize. It is scandal to suggest otherwise. This is my point.

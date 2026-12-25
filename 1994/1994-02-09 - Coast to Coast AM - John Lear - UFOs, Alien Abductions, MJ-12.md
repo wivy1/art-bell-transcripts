@@ -293,7 +293,7 @@ Yeah, sure.
 [00:30:45] Art Bell:  
 Sure. Ah, yeah sure. Means a lot.
 
-John, there have been remarkable rumors, rumblings, and anger about this Mars mission, the one that just apparently, I say apparently, failed. Here we had a craft, a billion dollar just about craft, with no doubt very high resolution equipment on board. I would think at least equivalent to our KH series of satellites, meaning we would have received incredible detailed photographs of Mars.
+John, there have been remarkable rumors, rumblings, and anger about this Mars mission, the one that just apparently, I say apparently, failed. Here we had a craft, a $1 billion just about craft, with no doubt very high resolution equipment on board. I would think at least equivalent to our KH series of satellites, meaning we would have received incredible detailed photographs of Mars.
 
 And just before the orbit insertion burn, they lost contact. It either blew up, or a transistor went belly up, or whatever their latest story is. I don't know, but I would like your whether you've. I know you've got your ear close to the ground on this kind of thing. What are you hearing?
 
@@ -630,10 +630,10 @@ Edmonton Alberta yes sir.
 [01:03:03] Caller 1:  
 Okay I've been very interested in this for many years because the performance the capability of some of these things seems to have been captured on film and reported by very credible credible eyewitnesses. It defies almost any explanation to apply terms like anti gravity or antimatter conversion to these things because we know about those things how these things move we don't know.
 
-But the question I would have is, are there any actual government dealings with these aliens? And if so, why would they need to send a billion dollars to Mars? And they could just maybe have our ET friends send us photographs.
+But the question I would have is, are there any actual government dealings with these aliens? And if so, why would they need to send $1 billion to Mars? And they could just maybe have our ET friends send us photographs.
 
 [01:03:40] Art Bell:  
-Well that's a legitimate question. Thank you and John what about it? In other words, if we have a close relationship with these people and some of their technology, what do we need with the billion dollars on the way to Mars?
+Well that's a legitimate question. Thank you and John what about it? In other words, if we have a close relationship with these people and some of their technology, what do we need with the $1 billion on the way to Mars?
 
 [01:03:51] John Lear:  
 In fact, we do have a close relationship, ongoing dealings with the extraterrestrials.

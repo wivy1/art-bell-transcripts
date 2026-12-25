@@ -342,7 +342,7 @@ Well, I'm terribly worried about it because I don't have an exact document on it
 
 I have a letter here from January one nineteen ninety from Channel Nine KUSA up in Denver to a couple of our folks, and he writes at the end of this something which really disturbs me. This is nineteen ninety, by the way.
 
-In case you're interested in the current Defense Department research in this field as chemical biological warfare, I'm enclosing an extra copy of the environmental impact statement for the Army Biological Defense Program. The Army is spending more than one hundred million dollars a year to experiment with and even to genetically alter some of the most dangerous pathogens known, everything from encephalitis to snake toxin. And he goes on.
+In case you're interested in the current Defense Department research in this field as chemical biological warfare, I'm enclosing an extra copy of the environmental impact statement for the Army Biological Defense Program. The Army is spending more than $100 million a year to experiment with and even to genetically alter some of the most dangerous pathogens known, everything from encephalitis to snake toxin. And he goes on.
 
 And one has to know. In other words, I am deeply grateful to what Helen O'Leary has done at the Department of Energy level to expose the past issues of radiation and what has occurred in the experimentation, much of which still has to be released and has not been released.
 
@@ -679,7 +679,7 @@ But if a person is ill and he has a physical illness, he goes to a doctor to dea
 What percentages, Reverend, of the illnesses that are out there? Do you would you guess are psychosomatic?
 
 [01:10:19] Heber Jentzsch:  
-Well, I've seen literature saying that about sixty percent to sixty five percent of the illnesses out there are psychosomatic. So that's quite an area, you see, and that explains your placebo effect.
+Well, I've seen literature saying that about 60% to 65% of the illnesses out there are psychosomatic. So that's quite an area, you see, and that explains your placebo effect.
 
 [01:10:31] Art Bell:  
 It certainly does. On the wild card line, you're on the air with Reverend Jentzsch. Hello, where are you calling from, please?
@@ -952,7 +952,7 @@ Body bag journalism is what they're calling it in Miami. In Miami, where there's
 
 Paula Jones, Paula Jones, Paula Jones sounds like it ought to be a song, doesn't it? Well, Paula Jones has decided to go on the talk show circuit, TV talk shows. Maybe we could get Paula Jones on this program. Would you like that? To tell her story, she says she's going to go out now to all the talk shows and tell her story. She, of course, is the former Arkansas state employee charging Bill Clinton with sexual harassment. You think he did it? Do you even care? That's that's big news, you know. All the surveys are showing. Survey shows the American people don't care about Paula Jones or Gennifer Flowers or who knows legions of others.
 
-Now two men, two men, mind you, have filed a federal court lawsuit in Tampa, Florida. Happened yesterday, charging Ms. Jones, or that her lawsuit, that is, interferes with Bill Clinton's contract to serve the American people. The suit seeks 27 million dollars in punitive damages from Jones. So she better she better get on TV. She better, I suppose had better get out there quickly and raise as much money as she can, for if that kind of a judgment went against her, she would owe as twenty-seven million dollars.
+Now two men, two men, mind you, have filed a federal court lawsuit in Tampa, Florida. Happened yesterday, charging Ms. Jones, or that her lawsuit, that is, interferes with Bill Clinton's contract to serve the American people. The suit seeks $27 million in punitive damages from Jones. So she better she better get on TV. She better, I suppose had better get out there quickly and raise as much money as she can, for if that kind of a judgment went against her, she would owe as $27 million.
 
 Well, Jamaica is going to act as host to us, the U.S., in order to review the claims of Haitian refugees, and so that will be the staging area, Jamaica. We will pay for the program as the Haitians continue to build their boats and get ready to go, or is it getting ready to come?
 
@@ -1087,7 +1087,7 @@ North Korea. I'd be interested to know if this becomes a global thermonuclear wa
 
 Well, Eric, I would like to say that I would go out and throw my hands up and greet the fireball like a man. But in fact, Eric, I'd probably be out scratching at the caliche in my yard, trying to see how far down I could get out quickly. It wouldn't be easy. We have caliche here, and it's like trying to dig through rock. So I'm sure the fireball would greet me with shovels full of dirt flying behind me.
 
-Here's another. Hey, Art. Consider this: more than a few Democrat apologists state the charges against Rostenkowski couldn't be true. They point out that Danny Boy passed up his chance to convert excess of a million dollars in campaign funds into personal funds. He could have well minus tax, of course. He could have done this had he retired prior to '92. Since he passed this up, he obviously is not motivated by or interested in money. Horse stuff.
+Here's another. Hey, Art. Consider this: more than a few Democrat apologists state the charges against Rostenkowski couldn't be true. They point out that Danny Boy passed up his chance to convert excess of $1 million in campaign funds into personal funds. He could have well minus tax, of course. He could have done this had he retired prior to '92. Since he passed this up, he obviously is not motivated by or interested in money. Horse stuff.
 
 The point is, these people they miss it. It's so obvious. It's silly. Take a look at just the activities he was caught doing, and it is easy to see it's more profitable for him to stay in Congress by staying in, not retiring. Danny retained the power and opportunity to steal far more than a paltry one million and fattening his pension up as well. Is this a great country or what?
 
@@ -1381,19 +1381,19 @@ Okay. Now, Art, I want to talk to you about Rostenkowski, if I may.
 You may.
 
 [02:01:17] Caller 21 (Vito):  
-You know, can you imagine that kid that gave him a thousand bucks? Can you imagine what that kid? Can you imagine what his dad is thinking right now?
+You know, can you imagine that kid that gave him 1,000 bucks? Can you imagine what that kid? Can you imagine what his dad is thinking right now?
 
 [02:01:25] Art Bell:  
 I'm not sure what you're talking about.
 
 [02:01:27] Caller 21 (Vito):  
-Remember that kid. Remember that kid sent the president a thousand dollars for the national debt.
+Remember that kid. Remember that kid sent the president $1,000 for the national debt.
 
 [02:01:32] Art Bell:  
 Yes, I do.
 
 [02:01:33] Caller 21 (Vito):  
-And you imagine what his father's saying right now to the kid? He's saying, " Well, gee, you know, well, we didn't know, and I thought that. Can you imagine a thousand bucks for like a thirteen-year-old kid? That's a lot of money.
+And you imagine what his father's saying right now to the kid? He's saying, " Well, gee, you know, well, we didn't know, and I thought that. Can you imagine 1,000 bucks for like a thirteen-year-old kid? That's a lot of money.
 
 [02:01:44] Art Bell:  
 It sure is. Oh, yes.
@@ -2547,7 +2547,7 @@ Yeah, he's going to make a big run for the White House this time, and Dan Quayle
 That's an interesting thing to contemplate.
 
 [02:44:16] Caller 34 (Bob):  
-Well, they have a three and a half million dollar war chest here. So, Pat Robertson and the religious right-that's all we need in Washington to end this country for once and for all.
+Well, they have a $3.5 million war chest here. So, Pat Robertson and the religious right-that's all we need in Washington to end this country for once and for all.
 
 [02:44:26] Art Bell:  
 Well, I'll tell you the way the pendulum do swing. It might be a logical follow-on to Bill Clinton, eh?
@@ -2650,7 +2650,7 @@ From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. much mo
 [02:48:16] Art Bell:  
 Brace yourself; you're really going to love this one. Here's a fax from Spokane, Washington. Hi, Art. Just listen to Michael Reagan or the Michael Reagan tape from this afternoon. This is part of what he said about the U.N. tax: one tenth of one percent global tax to improve global living standards.
 
-Proceeds to go to the poorest countries. Income tax on the richest countries, the countries with an average of ten thousand dollars per year or more per person would pay tax. Our American UN rep said, " We need a global safety net for the poor, a global safety net for the poor." He read much more, but would take too long to copy. Well, there it is anyway. So I guess it's true. Michael Reagan read the report on his show today. That's Diane in Spokane. KSBN.
+Proceeds to go to the poorest countries. Income tax on the richest countries, the countries with an average of $10,000 per year or more per person would pay tax. Our American UN rep said, " We need a global safety net for the poor, a global safety net for the poor." He read much more, but would take too long to copy. Well, there it is anyway. So I guess it's true. Michael Reagan read the report on his show today. That's Diane in Spokane. KSBN.
 
 [02:49:20] Art Bell:  
 Are they out of their minds? Are they absolutely out of their minds? They lost their minds. What's the matter with them? we're going to kick in part of all the money we make so that poor nations around the world can have a safety net. Huh, huh. You know, my reaction to this really wouldn't be suitable for the radio. On the wild card line, you're on the air. Hello.
@@ -3293,7 +3293,7 @@ Yeah, I'd like to talk about the staphylococcus infection.
 Yes. Okay. Good. I'm sure the lady who was just on will appreciate that.
 
 [03:12:50] Caller 42:  
-Okay. Well, it's not a mutated form. It's a common bacteria that's in the back of her. About oh, from three to ten percent of people at all times.
+Okay. Well, it's not a mutated form. It's a common bacteria that's in the back of her. About oh, from 3 to 10% of people at all times.
 
 [03:13:02] Art Bell:  
 In your in your throat. Yes. Yes,

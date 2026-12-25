@@ -1517,7 +1517,7 @@ That's the main thing. Let me give you a rare compliment. You know, it's - sure 
 Get to the damn compliment. Come on.
 
 [01:52:56] Caller 20 (Charlie Liberal):  
-At least, at least you don't spend ninety percent of your show bombarding Bill Clinton. You spend like forty percent of your show bombarding Bill Clinton, and sixty percent of your show talking about Martians building towers on the moon, but at least that's fifty-fifty. This guy basically should change his show from The Rush Limbaugh Show to the Attack Bill Clinton Show because that's all he does.
+At least, at least you don't spend 90% of your show bombarding Bill Clinton. You spend like 40% of your show bombarding Bill Clinton, and 60% of your show talking about Martians building towers on the moon, but at least that's fifty-fifty. This guy basically should change his show from The Rush Limbaugh Show to the Attack Bill Clinton Show because that's all he does.
 
 [01:53:21] Art Bell:  
 Fine, bitch, bitch, bitch. All right, but listen, Charlie, if he can have, in other words, I guess we're saying he has a right to have the Attack Bill Clinton show if that's what he wants it to be, and, and you have a right to have an Attack Art Bell show if you want it to be that way. Now, Charlie, you don't want to lose that right, do you?
@@ -1875,7 +1875,7 @@ We really aren't, tell you the truth.
 [02:13:04] Art Bell:  
 Well, that's it. And see, every time I open my alien line, what do I get? Aliens, lots of them. People claiming to be aliens, walking among us, but saying they are aliens.
 
-All right. Well, thank you very much for the call. By the way, with—get this—with regard to fax, this comes from Kinko’s of South Dakota. Kinko’s, they're a fax company, right? Art, hey friend, great idea. Art, does the Kinko’s company get any of the profits? Kinko’s South Dakota. It doesn't sound like it. In other words, this would give the people the ability to fax themselves at home for the price of a phone call. And, and you know the point I was making earlier is exactly right. You think about it-a one-minute telephone call, you can send a one-page fax in 15 seconds. 15 seconds. You can either write it out in handwriting, or you can type it out on a typewriter, or type it out on a computer and put it into a fax machine, and in 15 seconds you've sent a whole page, and you can do that for about 13 cents a minute. So figure it out for yourself. What's the cost of a stamp? How long does it take to get there? End of argument. First-time caller line. You're on the air. Hello.
+All right. Well, thank you very much for the call. By the way, with—get this—with regard to fax, this comes from Kinko’s of South Dakota. Kinko’s, they're a fax company, right? Art, hey friend, great idea. Art, does the Kinko’s company get any of the profits? Kinko’s South Dakota. It doesn't sound like it. In other words, this would give the people the ability to fax themselves at home for the price of a phone call. And, and you know the point I was making earlier is exactly right. You think about it-a one-minute telephone call, you can send a one-page fax in 15 seconds. 15 seconds. You can either write it out in handwriting, or you can type it out on a typewriter, or type it out on a computer and put it into a fax machine, and in 15 seconds you've sent a whole page, and you can do that for about 13¢ a minute. So figure it out for yourself. What's the cost of a stamp? How long does it take to get there? End of argument. First-time caller line. You're on the air. Hello.
 
 [02:14:30] Caller 26 (Richard):  
 Hello, Art.
@@ -1908,28 +1908,28 @@ Well, I agree with you there.
 It's it's as dead as as George Washington.
 
 [02:15:01] Caller 26 (Richard):  
-Well, that's good. But you know, my suggestion is they tax everybody on everything on a sin tax on cigarettes and property tax. Why don't they put a tax by the people on sports events? Our biggest revenue that we got in the whole United States is sports event. Started out in junior high, tax them one quarter per ticket, okay, and then high school, fifty cents per ticket, college and junior college, seventy-five cents per ticket.
+Well, that's good. But you know, my suggestion is they tax everybody on everything on a sin tax on cigarettes and property tax. Why don't they put a tax by the people on sports events? Our biggest revenue that we got in the whole United States is sports event. Started out in junior high, tax them one quarter per ticket, okay, and then high school, 50¢ per ticket, college and junior college, 75¢ per ticket.
 
 [02:15:34] Art Bell:  
 And why don't we tax the institutions that have the teams per touchdown, per goal, per basket, and so on?
 
 [02:15:41] Caller 26 (Richard):  
-Well, I mean, you know, and then for the pros and the semi-pros, and then let the people pay their tickets. You know, one deal. It only cost them for a pro game if for a family of six or four, you know, kids and two adults, it costs them six dollars more. And if they can afford to go to a pro game,
+Well, I mean, you know, and then for the pros and the semi-pros, and then let the people pay their tickets. You know, one deal. It only cost them for a pro game if for a family of six or four, you know, kids and two adults, it costs them $6 more. And if they can afford to go to a pro game,
 
 [02:16:00] Art Bell:  
 Tell me something. How much would it cost a family of four or six to go to a pro game before your tax is applied?
 
 [02:16:09] Caller 26 (Richard):  
-Yeah, well, it probably cost about. Well, I went to the Mariners game. It cost me ten dollars to go to the game to sit in the stand to see Griffey, and it was well worth the money to spend ten dollars.
+Yeah, well, it probably cost about. Well, I went to the Mariners game. It cost me $10 to go to the game to sit in the stand to see Griffey, and it was well worth the money to spend $10.
 
 [02:16:23] Art Bell:  
-So we're talking about individual. We're talking about we're talking about sixty dollars, at least sixty dollars for a family.
+So we're talking about individual. We're talking about we're talking about $60, at least $60 for a family.
 
 [02:16:29] Caller 26 (Richard):  
 Right, that's for the tickets.
 
 [02:16:30] Art Bell:  
-Oh man! All right, thank you. Oh, I'd really pay sixty dollars to go to a baseball game. Oh, I'd just fork that right out, and so your tax would really help, sir. So the price of attendance at live sporting events is already up out of sight, and he wants to add on a tax to that. Pretty soon they're going to build stadiums, and they will not come. On the toll free line, you're on the air. Hello.
+Oh man! All right, thank you. Oh, I'd really pay $60 to go to a baseball game. Oh, I'd just fork that right out, and so your tax would really help, sir. So the price of attendance at live sporting events is already up out of sight, and he wants to add on a tax to that. Pretty soon they're going to build stadiums, and they will not come. On the toll free line, you're on the air. Hello.
 
 [02:17:04] Caller 27:  
 Ah yes, let me get my radio down, please.

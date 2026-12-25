@@ -500,7 +500,7 @@ Do you have any sense of what percentage of the population will be left after th
 I don't know, Art, and and the masters never spoke about that in the prophecies. I guess it would be conjecture at this point. I would imagine a very small percentage with the types of changes that are prophesied.
 
 [00:49:13] Art Bell:  
-Ed Dames, you didn't hear Ed Dames' program. It's obvious. He suggests about fifteen percent may be left.
+Ed Dames, you didn't hear Ed Dames' program. It's obvious. He suggests about 15% may be left.
 
 [00:49:22] Lori Toye:  
 That sounds about right. I I would suspect around ten, ten to twenty percent.

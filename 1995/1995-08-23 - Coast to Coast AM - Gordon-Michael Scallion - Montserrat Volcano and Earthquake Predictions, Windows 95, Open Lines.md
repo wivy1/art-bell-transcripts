@@ -166,7 +166,7 @@ Mm-hmm.
 Only Gordon knows that one. Mm. I don't know. I don't know enough about Gordon's abilities, but I do know that God allows us to take our next breath. He it's in His hands whether we live or die, and in fact.
 
 [00:31:16] Art Bell:  
-Well, that was the question. You see, whether really it's in God's hands every breath we take, or whether in some sense it's in our own hands. Or whether, or you could mix the two and say, "Well, God is within." In other words, I believe, and I do believe this. As you know, we use a very small portion of our brain. We understand very, very little about our brain. It is a wondrous organism that makes the most powerful computer on Earth look like a piece of junk, like a rock. The brain's complexity and ability to a process information is staggering scientifically. So it makes sense to me, just all the sense in the world, that our brain, the most wonderful computer ever conceived, still not understood, can do things that we are not fully aware of. What, what do we use? Ten percent, fifteen percent at best. Ten percent is what I think I've heard of our brain. Well, what is that other ninety percent there for? Is it something we once used? Are we are we using less? Are we beginning slowly to use more? You know, I don't. That's a very curious question. Actually, east of the Rockies, you're on the air.
+Well, that was the question. You see, whether really it's in God's hands every breath we take, or whether in some sense it's in our own hands. Or whether, or you could mix the two and say, "Well, God is within." In other words, I believe, and I do believe this. As you know, we use a very small portion of our brain. We understand very, very little about our brain. It is a wondrous organism that makes the most powerful computer on Earth look like a piece of junk, like a rock. The brain's complexity and ability to a process information is staggering scientifically. So it makes sense to me, just all the sense in the world, that our brain, the most wonderful computer ever conceived, still not understood, can do things that we are not fully aware of. What, what do we use? 10%, 15% at best. 10% is what I think I've heard of our brain. Well, what is that other 90% there for? Is it something we once used? Are we are we using less? Are we beginning slowly to use more? You know, I don't. That's a very curious question. Actually, east of the Rockies, you're on the air.
 
 [00:32:47] Caller 4 (Marcia):  
 Hi, Art. Hello. My name is Marcia, and I'm calling from Milwaukee, Wisconsin.
@@ -330,7 +330,7 @@ Right.
 And what what are they reporting back there?
 
 [00:49:13] Caller 7:  
-Well, so far Montserrat is a volcanic island, and lately they've been having disturbances, and they are moving. They're getting ready. They are at hand and ready. If anything, I think there's an 80 percent chance.
+Well, so far Montserrat is a volcanic island, and lately they've been having disturbances, and they are moving. They're getting ready. They are at hand and ready. If anything, I think there's an 80% chance.
 
 [00:49:30] Art Bell:  
 An 80 percent chance of?
@@ -348,10 +348,10 @@ Not, not, not, not really. I haven't really been following up, but the last I di
 Yes,
 
 [00:50:23] Caller 7:  
-That there is an eighty percent chance,
+That there is an 80% chance,
 
 [00:50:26] Art Bell:  
-An eighty percent chance of an eruption, and I know there's also been some apparent earthquake activity recently on some other very important islands there in the Caribbean. So, do you folks have the feeling that something's getting ready to pop?
+An 80% chance of an eruption, and I know there's also been some apparent earthquake activity recently on some other very important islands there in the Caribbean. So, do you folks have the feeling that something's getting ready to pop?
 
 [00:50:45] Caller 7:  
 Well, right now throughout the whole Caribbean, you mean?
@@ -1689,7 +1689,7 @@ but I mean, I don't even know. By the time I get to be 89 years old, I don't eve
 Well, what about now?
 
 [02:29:12] Art Bell:  
-But if I had a—look, look. Look. If I was single, you know, I'm I'm I'm I'm trying to set up a situation here. I'm not saying—how could you conclude from that that I would run out and cheat on my wife? That isn't what I said. I said that I thought the guy with a billion dollars and the 26-year-old had every right to do that, and he wasn't out cheating on his wife. He just had a hell of a lot of money, and did you see that twenty-six-year-old down in Texas? Ooh, ten on a scale. And so what? The guy. So what? That's what I'm saying.
+But if I had a—look, look. Look. If I was single, you know, I'm I'm I'm I'm trying to set up a situation here. I'm not saying—how could you conclude from that that I would run out and cheat on my wife? That isn't what I said. I said that I thought the guy with $1 billion and the 26-year-old had every right to do that, and he wasn't out cheating on his wife. He just had a hell of a lot of money, and did you see that twenty-six-year-old down in Texas? Ooh, ten on a scale. And so what? The guy. So what? That's what I'm saying.
 
 [02:29:48] Caller 29 (Crystal):  
 Well, why not? You know, why not someone his own age? Why not some woman eighty-nine or something?
@@ -1707,7 +1707,7 @@ And so, what's wrong with what he did?
 Well, I mean, yeah, you know, in some ways, what the point you're making is does have some validity in that. You know, he was using her probably for her body, but then again, she. In the same
 
 [02:30:10] Art Bell:  
-light, dear, that Charlie might consider you, despite the age difference. I mean, I mean, come on. The guy had a billion dollars. He wanted a twenty-six-year-old. She wanted him. It was a match. It was a match. It was a match. It was a match made at the central bank. Come on.
+light, dear, that Charlie might consider you, despite the age difference. I mean, I mean, come on. The guy had $1 billion. He wanted a twenty-six-year-old. She wanted him. It was a match. It was a match. It was a match. It was a match made at the central bank. Come on.
 
 [02:30:31] Caller 29 (Crystal):  
 Oh, come on! She was using him for his money. Look,
@@ -1845,7 +1845,7 @@ Well, he mentioned. He mentioned. Excuse me. He he mentioned the adjacency to to
 Well, I'll do a little more checking on it. Pull out my localized maps and see what I can find out.
 
 [02:35:19] Art Bell:  
-All right. Thank you. And in addition, and I don't have it now in front of me. There is volcanic activity, Dogonit. Yeah, Montserrat. Montserrat. I don't need to find it. That's that's what it was. Montserrat has, according to USGS and a lot of the others, an 80 percent chance of erupting shortly, and they are presently evacuating. West of the Rockies, you're on the air.
+All right. Thank you. And in addition, and I don't have it now in front of me. There is volcanic activity, Dogonit. Yeah, Montserrat. Montserrat. I don't need to find it. That's that's what it was. Montserrat has, according to USGS and a lot of the others, an 80% chance of erupting shortly, and they are presently evacuating. West of the Rockies, you're on the air.
 
 [02:35:52] Caller 31:  
 Good morning, Art. I'm calling from Kansas City, Missouri.
@@ -2019,7 +2019,7 @@ In in many counties here. Uh huh. So why not have the government go into prostit
 Yeah.
 
 [02:44:32] Art Bell:  
-Gee, about twenty, thirty, forty percent each time a trick is turned in behalf of the government, and we could reduce the debt even more.
+Gee, about 20, 30, 40% each time a trick is turned in behalf of the government, and we could reduce the debt even more.
 
 [02:44:43] Caller 34 (Robert):  
 I mean, I just don't see any, you know, need. I don't see. I think I personally think that the.
@@ -2816,7 +2816,7 @@ Yes.
 Yes.
 
 [03:15:38] Caller 46 (Chris):  
-I had just recently read. I think in Discover magazine, you said something about you believe we only use ten percent of our brain.
+I had just recently read. I think in Discover magazine, you said something about you believe we only use 10% of our brain.
 
 [03:15:45] Art Bell:  
 Whatever it is,
@@ -2843,7 +2843,7 @@ Well, that's news to me. Certainly news to me. And when did they manage to map t
 That well, you got me there.
 
 [03:16:37] Art Bell:  
-Okay. Well, I had to get you somewhere. All right, thank you. I don't know if that's true or not. Some of the rest of you may want to comment. Do we use a hundred percent of our brain? I don't think so. All traditional science that I've heard of all my life indicated something like ten percent. Now maybe that's wrong. West of the Rockies, you're on the air.
+Okay. Well, I had to get you somewhere. All right, thank you. I don't know if that's true or not. Some of the rest of you may want to comment. Do we use a hundred percent of our brain? I don't think so. All traditional science that I've heard of all my life indicated something like 10%. Now maybe that's wrong. West of the Rockies, you're on the air.
 
 [03:16:56] Caller 47 (Coma Vic):  
 This is Coma Vic in Kennewick.

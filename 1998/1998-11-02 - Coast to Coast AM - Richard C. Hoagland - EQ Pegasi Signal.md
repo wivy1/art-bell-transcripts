@@ -83,7 +83,7 @@ About 2%.
 2% the speed of light?
 
 [00:09:31] Richard C. Hoagland:  
-Yeah, two percent. In other words, 186,000 miles a second is the speed of light. 4,000 miles a second, you know, would cross the continent of North America and change in about one second.
+Yeah, 2%. In other words, 186,000 miles a second is the speed of light. 4,000 miles a second, you know, would cross the continent of North America and change in about one second.
 
 [00:09:40] Art Bell:  
 Right.

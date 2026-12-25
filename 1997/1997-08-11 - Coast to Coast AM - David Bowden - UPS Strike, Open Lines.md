@@ -650,7 +650,7 @@ Right.
 You know we would be in that same situation at that time. So I would rather have a vote and show them that we really are behind this thing.
 
 [00:52:13] Caller 3:  
-I agree. If ninety five percent voted strike, then there shouldn't be any scared. I mean, there shouldn't be any problem if the people do not want the contract.
+I agree. If 95% voted strike, then there shouldn't be any scared. I mean, there shouldn't be any problem if the people do not want the contract.
 
 [00:52:24] Art Bell:  
 All right. So the advice you would both give your union is go ahead and let there be a vote. Then you come from a position of strength.
@@ -959,7 +959,7 @@ And I got a I think I got the reason why the union don't want to vote on this co
 All right. What do you think it is?
 
 [01:05:17] Caller 10:  
-Yeah. What it is is that most of the teamsters are part timers. I think it's like sixty five percent part timers. And out of that sixty five percent, I think maybe ninety.
+Yeah. What it is is that most of the teamsters are part timers. I think it's like 65% part timers. And out of that 65%, I think maybe ninety.
 
 [01:05:36] Art Bell:  
 You said you think maybe ninety.
@@ -974,7 +974,7 @@ Okay, it sounds like he's got he's okay busy.
 Yeah, I'm here.
 
 [01:05:44] Art Bell:  
-All right. All right. Okay. You said out of that sixty five percent.
+All right. All right. Okay. You said out of that 65%.
 
 [01:05:48] Caller 10:  
 Yeah, I think in about ninety percent of that sixty are part timers who only been there maybe a couple years and only plan on being there a couple of more years. So what the company wants is those people to vote on these contracts which don't apply to them. I see. Because they will not be there.
@@ -1841,7 +1841,7 @@ Really think UPS would go broke, though?
 Well, I just said it may not
 
 [02:13:07] Caller 19:  
-Eighty percent of the packages.
+80% of the packages.
 
 [02:13:08] Art Bell:  
 Yeah, I said it may not apply to UPS.

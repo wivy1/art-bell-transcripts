@@ -1351,7 +1351,7 @@ I I do, and I recall getting an awful lot of calls too. Now, what does that say 
 Yeah, I guess we have egos,
 
 [01:26:21] Art Bell:  
-Don't we? and in addition, fifty, what was it, fifty eight percent of all men report having had sex with a woman that they actively dislike. Have you ever had sex with a woman you don't like?
+Don't we? and in addition, fifty, what was it, 58% of all men report having had sex with a woman that they actively dislike. Have you ever had sex with a woman you don't like?
 
 [01:26:32] Caller 29:  
 I don't want to talk about it.
@@ -2852,7 +2852,7 @@ Yeah, absolutely. And if I if I can tell a little story that my physics, my unde
 Fire away.
 
 [02:39:32] Caller 51:  
-And you may have already heard it, so stop me if you've heard it. But say that you have a test tube with full of nutrients, and you have like one percent is filled with bacteria, and say each minute the number of bacteria doubles, and it uses up the nutrients, and it you know the bacteria they produce all these waste products and stuff, and I forget the exact time. Well, it depends on how big your test tube is, but say every minute it doubles. After a certain number of minutes, then you've got ten percent of the test tube is filled up with bacteria, and you've only got ninety percent of nutrients left.
+And you may have already heard it, so stop me if you've heard it. But say that you have a test tube with full of nutrients, and you have like 1% is filled with bacteria, and say each minute the number of bacteria doubles, and it uses up the nutrients, and it you know the bacteria they produce all these waste products and stuff, and I forget the exact time. Well, it depends on how big your test tube is, but say every minute it doubles. After a certain number of minutes, then you've got 10% of the test tube is filled up with bacteria, and you've only got ninety percent of nutrients left.
 
 [02:40:15] Art Bell:  
 Yeah, I hear where you're going.
@@ -3803,7 +3803,7 @@ Ah, this is Mike. Ah, L.A.
 Yes, Mike.
 
 [03:18:41] Caller 67 (Mike):  
-Yeah, just my view is, I hear you. I think about fifty percent of your program is irregular, and fifty percent is non-UFO, non-scientific stuff or science fiction, I should say. So I really listen for the non-UFO stuff.
+Yeah, just my view is, I hear you. I think about 50% of your program is irregular, and 50% is non-UFO, non-scientific stuff or science fiction, I should say. So I really listen for the non-UFO stuff.
 
 [03:18:58] Art Bell:  
 Okay.

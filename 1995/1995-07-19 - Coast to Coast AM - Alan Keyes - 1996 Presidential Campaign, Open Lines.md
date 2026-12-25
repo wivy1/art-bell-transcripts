@@ -178,7 +178,7 @@ That's not true. The only way they reach that figure is by including as pro-choi
 Okay, but
 
 [00:14:57] Alan Keyes:  
-They are pro-lifers who disagree with me on a couple of points, but they are still in principle pro-life Americans. Right. And when you count them as pro-life, over fifty percent of the American people are pro-life.
+They are pro-lifers who disagree with me on a couple of points, but they are still in principle pro-life Americans. Right. And when you count them as pro-life, over 50% of the American people are pro-life.
 
 [00:15:10] Art Bell:  
 All right. But but would they not? Would that not, two, that full two-thirds number be realized when people looked at your very strict definition of pro-life?
@@ -1220,7 +1220,7 @@ What about those people, right, Charlie? Why don't you want a champion of rights
 All men are created equal. Why don't you name one segment in American society where the where the minorities outnumber the white people in that segment? And I'd be glad to address it.
 
 [01:48:12] Caller 9 (DJ):  
-If you look, if you look at someone happens to be less than fifty percent, does not qualify them for a minority status.
+If you look, if you look at someone happens to be less than 50%, does not qualify them for a minority status.
 
 [01:48:18] Caller 8 (Charles):  
 If you look at every single law enforcement agency, and I've done this in Southern California,
@@ -2494,7 +2494,7 @@ Sure.
 [02:49:24] Caller 28 (George):  
 And a lot of it happened because there was a Cold War with Russia and the federal government put up a lot of money to subsidize these people, so that we could sell wheat to Russia to have them dependent upon this country for their food supply.
 
-And the consequence was that some of these people overspent, which is a normal human characteristic when you have good times. Wheat went to five dollars a bushel, and no one ever thought it ever go that high. And so, when the subsidies were taken off, the heavy loans and mortgages against the farm tried to be foreclosed, and the sheriff would come out to try to collect the property. And all-
+And the consequence was that some of these people overspent, which is a normal human characteristic when you have good times. Wheat went to $5 a bushel, and no one ever thought it ever go that high. And so, when the subsidies were taken off, the heavy loans and mortgages against the farm tried to be foreclosed, and the sheriff would come out to try to collect the property. And all-
 
 [02:50:04] Art Bell:  
 So, what was the result of this? I mean, was there a gigantic clash?

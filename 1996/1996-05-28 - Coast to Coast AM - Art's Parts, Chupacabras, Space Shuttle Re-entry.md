@@ -708,7 +708,7 @@ I'm not active LDS.
 I knew that'd be a good guess.
 
 [00:52:03] Caller 11 (Mark):  
-You know, even like building these temples and stuff that cost millions of dollars, and like 27 million dollars, and they're only available to church members. You know, they're not available to the general society, and they are very expensive and opulent. You know.
+You know, even like building these temples and stuff that cost millions of dollars, and like $27 million, and they're only available to church members. You know, they're not available to the general society, and they are very expensive and opulent. You know.
 
 [00:52:21] Art Bell:  
 All right. Well, I guess that is worth chewing over. In other words, the churches with this tax benefit build great empires to God, and they are only accessible to members of the church, or is that true? In Colorado, thousands of people have signed a petition to get on the ballot a measure that would cause churches to begin to have to pay taxes, property taxes, just like all the rest of us. Now, it would lower my property tax if churches had to pay if they join the crowd. But then again, the other side of the argument is churches do a lot of beneficial work. They feed the homeless, house them. Maybe there are waiting lists to get on or help. I'm sure that is true. But gee, folks, are you sure you want to pass that particular chore on to the government? Because that is what's going to occur if the churches can no longer do it. It's going to go to the government. It's going to be more power in the hands of the government that y'all say you don't like so much. East of the Rockies, you're on the air. Hello.
@@ -1475,7 +1475,7 @@ You don't care.
 Well, what I'm saying is, it's not really a question of how much you're paying. If a church needs a tax deduction to do charitable work, what kind of a church is it?
 
 [01:31:50] Art Bell:  
-All right. Well, you already said that. Thank you very much for the call. It is a church that has enjoyed that tax break forever, really. Look, I'm not. Yes, I am. I am on the side of the churches, and I think this break should continue because I can clearly see what would occur if it did not. I know there's a lot of resentment out there among the non-religious people, about churches getting this break. But I mean, think it over, folks. Get past your resentment for a moment and consider what is going to happen if we begin taxing churches. They're not going to be able to help out as many people. We're going to have a lot more homeless. The chore then will fall to the government, which, of course, is going to gladly do it with your tax dollars. Now, if you think that the churches are bloated bureaucracy that wastes a lot of money in the help they give, they're doing it on a local level. Just wait till you see what happens when it gets to a federal level. about ten cents on the dollar if you're lucky. East of the Rockies, you're on the air.
+All right. Well, you already said that. Thank you very much for the call. It is a church that has enjoyed that tax break forever, really. Look, I'm not. Yes, I am. I am on the side of the churches, and I think this break should continue because I can clearly see what would occur if it did not. I know there's a lot of resentment out there among the non-religious people, about churches getting this break. But I mean, think it over, folks. Get past your resentment for a moment and consider what is going to happen if we begin taxing churches. They're not going to be able to help out as many people. We're going to have a lot more homeless. The chore then will fall to the government, which, of course, is going to gladly do it with your tax dollars. Now, if you think that the churches are bloated bureaucracy that wastes a lot of money in the help they give, they're doing it on a local level. Just wait till you see what happens when it gets to a federal level. about 10¢ on the dollar if you're lucky. East of the Rockies, you're on the air.
 
 [01:33:06] Caller 25 (TTC):  
 Hi, Art. This is TTC on the IRC.
@@ -1535,7 +1535,7 @@ It's THC. It's THC.
 Yeah. Uh huh. Here in Lexington, this Friday they've got a bunch of industrialists who are going to learn about it and stuff like that. And I just want your viewpoint on, like, I think this is what my viewpoint is. I think that the government is really conservative, which they should be, because personally, our society is not ready for for legalization of marijuana, but there to me, there's no reason not to use this industrial hemp.
 
 [01:34:37] Art Bell:  
-Well, I couldn't agree more, and I reference frequently a Wall Street Journal article about three or four years ago that concluded after a study that the legalization of hemp would add about half a trillion dollars to the U.S. economy per year. That's a lot of money. That's five hundred billion dollars. That's a lot of money. East of the Rockies, you're on the air. Good morning.
+Well, I couldn't agree more, and I reference frequently a Wall Street Journal article about three or four years ago that concluded after a study that the legalization of hemp would add about $0.5 trillion to the U.S. economy per year. That's a lot of money. That's $500 billion. That's a lot of money. East of the Rockies, you're on the air. Good morning.
 
 [01:35:12] Caller 27:  
 Morning.
@@ -1920,7 +1920,7 @@ And Cheikh Anta Diop has a book called... He's an anthropologist. I don't know i
 I can already tell you if that caller was here, he would say it doesn't count, and for exactly that reason.
 
 [01:47:12] Caller 31:  
-Yeah, no, but his book is called "The African Origin of Civilization", and he took melanin samples from most of the Egyptian pharaonic Egyptian mummies and found ninety percent melanin in most of the mummies' skin. And as you know, most European or people of European descent don't have that much melanin in their skin.
+Yeah, no, but his book is called "The African Origin of Civilization", and he took melanin samples from most of the Egyptian pharaonic Egyptian mummies and found 90% melanin in most of the mummies' skin. And as you know, most European or people of European descent don't have that much melanin in their skin.
 
 [01:47:36] Art Bell:  
 Correct.
@@ -3117,7 +3117,7 @@ They only do it if it's profitable to them, sir.
 How is it profitable?
 
 [02:41:25] Caller 48:  
-For every fifty bucks you borrow, you have to pay back two hundred bucks.
+For every 50 bucks you borrow, you have to pay back 200 bucks.
 
 [02:41:29] Art Bell:  
 Really?
@@ -3138,7 +3138,7 @@ Well,
 Ask anybody out there that's tried it.
 
 [02:41:44] Art Bell:  
-All right. thanks. well, we'll put in perspective what you said. Now, some of what you said may be true. But as a general rule, churches, I am certain, do not force you to pay back two hundred dollars for every fifty they give you an assistance. I simply, you're correct. I don't believe that. And as you mentioned, it does not matter that I do not believe it to you. I sense that you have a grudge against churches. You sound like you do, like you've got a big chip on your shoulder. That's what it sounds like to me. Now I could be wrong, and and you could be partially correct. I'm sure there is some dirty money, dirty dealings that churches do, but for the most part, I maintain they will do a more efficient job with the money in the private sector than government could ever hope to do, and if we take the money from the churches in taxation, what is God's treasure becoming Caesar's due? We're going to be sorry, very, very sorry. First-time caller line, you're on the air.
+All right. thanks. well, we'll put in perspective what you said. Now, some of what you said may be true. But as a general rule, churches, I am certain, do not force you to pay back $200 for every fifty they give you an assistance. I simply, you're correct. I don't believe that. And as you mentioned, it does not matter that I do not believe it to you. I sense that you have a grudge against churches. You sound like you do, like you've got a big chip on your shoulder. That's what it sounds like to me. Now I could be wrong, and and you could be partially correct. I'm sure there is some dirty money, dirty dealings that churches do, but for the most part, I maintain they will do a more efficient job with the money in the private sector than government could ever hope to do, and if we take the money from the churches in taxation, what is God's treasure becoming Caesar's due? We're going to be sorry, very, very sorry. First-time caller line, you're on the air.
 
 [02:43:00] Caller 49 (Richie):  
 Hey, Art, this is Richie in KABC Country.
@@ -3793,7 +3793,7 @@ It would ensure the black vote. Clinton is coming down in New Orleans supposedly
 Is he?
 
 [03:12:49] Caller 59:  
-He needs that black vote. New Orleans is about sixty-five percent black now.
+He needs that black vote. New Orleans is about 65% black now.
 
 [03:12:54] Art Bell:  
 Do you think they would? Well, that's that's a little much for even me to imagine they would do that for the vote.
@@ -3837,7 +3837,7 @@ No, no, I'll be outside. I sent you an article out of the Oregonian last Friday.
 Yes.
 
 [03:13:41] Caller 60 (Lance):  
-And what they basically said was that it's ninety percent hype. You know, it's down in Mexico and everything, because the article said that the doctors that examined the mutilated animals down there said that there was blood in the system, and they believe that it was a pack of wild dogs. But
+And what they basically said was that it's 90% hype. You know, it's down in Mexico and everything, because the article said that the doctors that examined the mutilated animals down there said that there was blood in the system, and they believe that it was a pack of wild dogs. But
 
 [03:14:05] Art Bell:  
 Yeah, I know. I saw that story too.

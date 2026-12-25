@@ -358,7 +358,7 @@ Would- yes, the best information we have, and again, this is very speculative ba
 Really?
 
 [00:29:36] Kevin Randle:  
-As you know, what, 90 percent of the state of Nevada is government territory.
+As you know, what, 90% of the state of Nevada is government territory.
 
 [00:29:39] Art Bell:  
 Oh, we well know that.
@@ -769,7 +769,7 @@ Give us that number one more time, please.
 How much is it?
 
 [01:01:48] Kevin Randle:  
-It's $19.95, and I think there's $2 shipping and handling for ordering it that way. If you go to the bookstore, you might be able to count them out of a 10 percent discount or something like that. But it's $19.95.
+It's $19.95, and I think there's $2 shipping and handling for ordering it that way. If you go to the bookstore, you might be able to count them out of a 10% discount or something like that. But it's $19.95.
 
 [01:01:59] Art Bell:  
 All right, very good. Back to the telephones now. Kevin Randle, the author of The Truth About the UFO Crash at Roswell, on the wild card line. You're on the air. Hello. Hello there.
@@ -1292,7 +1292,7 @@ The property owner has been very cooperative, but the one problem we ran into is
 Oh.
 
 [01:36:43] Kevin Randle:  
-It cost the property owner 50,000 dollars.
+It cost the property owner $50,000.
 
 [01:36:45] Art Bell:  
 Of course.

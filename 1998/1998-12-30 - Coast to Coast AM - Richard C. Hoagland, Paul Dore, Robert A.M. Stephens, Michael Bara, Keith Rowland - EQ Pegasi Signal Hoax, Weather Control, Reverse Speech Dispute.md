@@ -1939,19 +1939,19 @@ No, no, I'm talking about is being exposed to the online UFO culture when I was 
 Yes,
 
 [01:30:49] Robert A.M. Stephens:  
-I would have to concur 100 percent with whomever that is.
+I would have to concur 100% with whomever that is.
 
 [01:30:54] Art Bell:  
 Concur?
 
 [01:30:55] Robert A.M. Stephens:  
-I concur 100 percent.
+I concur 100%.
 
 [01:30:57] Art Bell:  
 In what sense?
 
 [01:30:58] Robert A.M. Stephens:  
-I agree 100 percent.
+I agree 100%.
 
 [01:30:59] Art Bell:  
 You agree with what?

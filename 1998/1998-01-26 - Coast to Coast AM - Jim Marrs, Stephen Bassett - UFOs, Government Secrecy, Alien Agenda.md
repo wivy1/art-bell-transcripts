@@ -1013,7 +1013,7 @@ Kind of second-class citizens.
 That's right.
 
 [02:03:48] Jim Marrs:  
-Well, Art, let me just put it this way: Doesn't about 90 percent of us have to deal with that in our lifetime anyway?
+Well, Art, let me just put it this way: Doesn't about 90% of us have to deal with that in our lifetime anyway?
 
 [02:03:56] Art Bell:  
 Yes, of course. Yes, we do.

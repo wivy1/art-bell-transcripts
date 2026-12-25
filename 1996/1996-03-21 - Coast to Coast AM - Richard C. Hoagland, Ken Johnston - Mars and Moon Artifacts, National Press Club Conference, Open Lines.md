@@ -37,7 +37,7 @@ I am looking at the Capitol Dome of the United States Capitol, in the in the cen
 Wow.
 
 [00:05:14] Richard C. Hoagland:  
-We had, we had, I had a live conversation with a producer afterward. They were so excited by the photographs. They were so entranced by the analysis. They were so in tune with the historical aspect of what we are proposing and what has to happen now. And in this country, it's as if it did not happen. And we're the ones that spent guys twenty billion dollars to go to the moon.
+We had, we had, I had a live conversation with a producer afterward. They were so excited by the photographs. They were so entranced by the analysis. They were so in tune with the historical aspect of what we are proposing and what has to happen now. And in this country, it's as if it did not happen. And we're the ones that spent guys $20 billion to go to the moon.
 
 [00:05:39] Art Bell:  
 Oh, you're absolutely right. Now,
@@ -793,7 +793,7 @@ Yes, sir.
 Where the next day I was to check it back out and show it to the rank and file engineers and scientists at at Johnson Space Center. While we were viewing it the second time, and several of my friends were sitting next to me, I was telling them, "You can't believe what we saw on the backside of the Moon. Wait until you see this view." And as we were approaching the same crater, and we went past the crater. There was nothing there. I stopped the camera, took the film out to examine it, to see if anything had been cut out, and there was no evidence of anything being cut out. I told the audience that we were having technical difficulties, put it back in, and finished that afternoon. I ran to Dr. Page at the Lunar Receiving Laboratory and asked him what had happened to the lights and the the outgassing steam we saw, and he kind of grinned, gave a little twinkle in the chuckle. He says there were no lights. There's nothing there, and he walked away. And we were so busy, I didn't get a chance to question him again.
 
 [01:09:52] Art Bell:  
-See, this is the kind of thing that it seems to me they cannot ignore. Now, during the news conference, Sarah McClendon, I'm well familiar with Sarah, White House reporter, apparently was there, and she asked who constructed these artifacts. Another journalist is wondering why the SETI program appears to be searching for extraterrestrial life, yet ignores this data. That's a damn good question. Spending what, a hundred million dollars? Was SETI or something?
+See, this is the kind of thing that it seems to me they cannot ignore. Now, during the news conference, Sarah McClendon, I'm well familiar with Sarah, White House reporter, apparently was there, and she asked who constructed these artifacts. Another journalist is wondering why the SETI program appears to be searching for extraterrestrial life, yet ignores this data. That's a damn good question. Spending what, $100 million? Was SETI or something?
 
 [01:10:20] Richard C. Hoagland:  
 No, not really. It's not that much.
@@ -805,7 +805,7 @@ Whatever, ten million.
 It's more like ten million.
 
 [01:10:24] Art Bell:  
-All right, ten million dollars, and yet here's Richard C. Hoagland at a press conference with people like Ken Johnston and engineers and others, and they ignore it.
+All right, $10 million, and yet here's Richard C. Hoagland at a press conference with people like Ken Johnston and engineers and others, and they ignore it.
 
 [01:10:36] Richard C. Hoagland:  
 Well, what I said, I believe, in response was that the whole premise of SETI is that there are mathematical symbols that would be coming in on radio. There be there be coded signals that would differentiate between background radio static and radio telescope and an actual ET signal, you know, toward directed toward the Earth. And what we have found in the NASA data is is geometric mathematical coded data, not in a radio way, but in pictures and photographs. And we actually have found that same data on the moon in terms of the Clementine data, which we do not have time to get into tonight. The whole point of this press conference is there's a whole perspective on the NASA experience that has been restricted from those outside of the agency,
@@ -2684,7 +2684,7 @@ Basket case, actually basket cases.
 Yeah, yeah. Well, anyway, no, there's a couple of reasons I called. First of all, I wanted to agree with the hemp woman there. I think there's a lot of benefits to growing hemp.
 
 [03:17:57] Art Bell:  
-Well, there actually are, and the Wall Street Journal has estimated there'd be a half trillion dollars injected into the economy every year from it.
+Well, there actually are, and the Wall Street Journal has estimated there'd be $500 billion injected into the economy every year from it.
 
 [03:18:04] Caller 29 (London):  
 Yeah, right. And and you know besides the medicinal purposes and fuel generating purposes, there's a million. There's you know there's there's countless. But on the gun control issue, I understand you're a pro pro gun.

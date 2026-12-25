@@ -333,7 +333,7 @@ All right.
 What I'm saying is, I think it's a, it's a great prop, and I support it 100%. But do you think the government is actually going to take these people and deport them back? I don't think we have the manpower, the money, the resources, and I think we really -
 
 [00:36:49] Art Bell:  
-All right, all right. Thank you. Look, we don't have the money, the manpower, the resources. Right now, having them here is costing three, upwards of $4 billion. So what are you talking about? We don't have the resources. If we took half a billion dollars and put it into border enforcement, into ejecting those who are not here legally, half a billion, I say, we would end up saving conservatively $3 billion. So I don't know what you're talking about. What we can't afford is to let it continue the way it's going right now. That's what we can't afford.
+All right, all right. Thank you. Look, we don't have the money, the manpower, the resources. Right now, having them here is costing three, upwards of $4 billion. So what are you talking about? We don't have the resources. If we took $500 million and put it into border enforcement, into ejecting those who are not here legally, half a billion, I say, we would end up saving conservatively $3 billion. So I don't know what you're talking about. What we can't afford is to let it continue the way it's going right now. That's what we can't afford.
 
 On the first time caller line, you're on the air. Hi.
 
@@ -735,7 +735,7 @@ Of course they are.
 You know, but these these are semi-automatic rifles that have been legal for over a hundred years. I mean, Teddy Roosevelt hunted with one in 1910.
 
 [00:58:06] Art Bell:  
-Did you hear the survey I read in the first hour? It it said it asked the American people who should be making policy right now, high level policy in this country, Congress or the president. Fifty-five percent of the people responded Congress. Only thirty percent of the people said the president.
+Did you hear the survey I read in the first hour? It it said it asked the American people who should be making policy right now, high level policy in this country, Congress or the president. 55% of the people responded Congress. Only 30% of the people said the president.
 
 [00:58:28] Caller 12 (Dale):  
 Yeah, well that's that's good news.
@@ -1900,9 +1900,9 @@ Yes. Huh.
 And
 
 [01:56:23] Art Bell:  
-Well, we are having you know a very large problem with forgery of hundred dollar bills. This is a story they've been keeping kind of under wraps.
+Well, we are having you know a very large problem with forgery of $100 bills. This is a story they've been keeping kind of under wraps.
 
-It's leaked out a couple of times, but in the Bekaa Valley of Lebanon, southern Lebanon, they are, and perhaps in Iran as well, it's thought, knocking out high quality forgeries of hundred dollar bills. So we're going to have to do something.
+It's leaked out a couple of times, but in the Bekaa Valley of Lebanon, southern Lebanon, they are, and perhaps in Iran as well, it's thought, knocking out high quality forgeries of $100 bills. So we're going to have to do something.
 
 [01:56:49] Caller 32 (Richard):  
 Yeah, that's that's what he mentions too. But then he he and Ron Paul, Ron Paul is another you know former congressman from Texas who just puts out a a report too, and he's been on that team for a long time. When he was in Congress, he was on the committee that had to do with the banking committee about the money, and there were well plans for new money.
@@ -2594,7 +2594,7 @@ Yeah, I'm calling from Seattle.
 Yes, sir.
 
 [02:31:25] Caller 44:  
-And I just wanted to clarify the callers had mentioned about these ten dollars, twenty dollars bills.
+And I just wanted to clarify the callers had mentioned about these $10, $20 bills.
 
 [02:31:31] Art Bell:  
 Yes.
@@ -3571,19 +3571,19 @@ And I think that's the attitude: this elitist, self-serving, self-centered attit
 Even in the races where incumbent Democrat annoying incumbents went back, the races were much closer. Oh yeah, the message is, believe me, unmistakable, absolutely unmistakable with what we did do and what we almost did. I know they've got the message.
 
 [03:05:55] Caller 57 (Dave):  
-Well, the funny thing here is that Bill Clay had the postal or headed the postal committee, the Postal Service Oversight Committee, and last year a company that a relative of his has an interest in bought a building for four million dollars, and two hours later sold the Postal Service for twelve million dollars.
+Well, the funny thing here is that Bill Clay had the postal or headed the postal committee, the Postal Service Oversight Committee, and last year a company that a relative of his has an interest in bought a building for $4 million, and two hours later sold the Postal Service for $12 million.
 
 [03:06:12] Art Bell:  
 And
 
 [03:06:13] Caller 57 (Dave):  
-Allegedly for expansion of the Postal Service, then they put another couple of million dollars in through shell companies rehabbing the place. And then in yesterday morning's paper, the Postal Service is now selling the building, and they anticipate a ten million dollar loss in the selling of-sale of the building after it's been-
+Allegedly for expansion of the Postal Service, then they put another couple of million dollars in through shell companies rehabbing the place. And then in yesterday morning's paper, the Postal Service is now selling the building, and they anticipate a $10 million loss in the selling of-sale of the building after it's been-
 
 [03:06:30] Art Bell:  
 Refurbished. So, in other words, you get them coming and going.
 
 [03:06:33] Caller 57 (Dave):  
-Yeah, and now you try to understand why twenty nine cents stamp, and you still can't get mail delivered in less than twenty four days.
+Yeah, and now you try to understand why 29¢ stamp, and you still can't get mail delivered in less than twenty four days.
 
 [03:06:40] Art Bell:  
 Yeah, well, fax, fax is coming on strong, sir. Okay, doc. Thanks for the call.
@@ -3990,7 +3990,7 @@ No, I'm sorry, I'm not.
 [03:22:27] Caller 63:  
 To me, I had-he was-I think he leaves the ninth district here. Norm Dicks is my congress, but I mean, they elected guy over Mike Kreidler that-I mean, he's never-he's never had a paycheck in his life. Twenty-nine years old. Not that-that's a disclaimer. But I just couldn't understand it.
 
-I mean, you know, Art, what scares me the most-and me and you have agreed on one out of ten things-and but what scares me the most is somebody that's like me. I've never made more than fifty. I've always made more than twenty-five thousand dollars a year. I just get the feeling now. You know, are these guys my leaders now too? Am I included in this? Like, if I lose my job, is there going to be unemployment? If I lose a leg or an arm, is there going to be workman's comp?
+I mean, you know, Art, what scares me the most-and me and you have agreed on one out of ten things-and but what scares me the most is somebody that's like me. I've never made more than fifty. I've always made more than $25,000 a year. I just get the feeling now. You know, are these guys my leaders now too? Am I included in this? Like, if I lose my job, is there going to be unemployment? If I lose a leg or an arm, is there going to be workman's comp?
 
 [03:23:07] Art Bell:  
 Oh, I think so.
@@ -4070,7 +4070,7 @@ Okay. Just not much to it. It's titanium.
 Okay.
 
 [03:25:27] Caller 64:  
-And another real funny little thing around the picture, like Hamilton on a ten-dollar bill. Yeah. It used to be a little line around there. Now it says USA backwards, and then it says USA forwards.
+And another real funny little thing around the picture, like Hamilton on a $10 bill. Yeah. It used to be a little line around there. Now it says USA backwards, and then it says USA forwards.
 
 [03:25:40] Art Bell:  
 Yeah.

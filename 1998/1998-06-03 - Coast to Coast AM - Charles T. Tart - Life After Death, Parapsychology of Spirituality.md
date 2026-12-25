@@ -236,7 +236,7 @@ Ah, you set the schedule ahead of time before you start the experiment. We say w
 So do I. I have one here.
 
 [00:16:41] Charles T. Tart:  
-Yeah, I mean here you've got something. Let's say it flashes a green light and a red light, and it's set up with the equivalent of electronic coin flippers. So these things flash on and off, and about fifty percent of the time each one lights. And somebody says make the green one come on more. You get effects, you know. You get, instead of 50%, you get 52–48, something.
+Yeah, I mean here you've got something. Let's say it flashes a green light and a red light, and it's set up with the equivalent of electronic coin flippers. So these things flash on and off, and about 50% of the time each one lights. And somebody says make the green one come on more. You get effects, you know. You get, instead of 50%, you get 52–48, something.
 
 [00:16:59] Art Bell:  
 Oh, I'll tell you about the one I've got in a minute. We're at the bottom of the hour, and we'll be right back. Dr. Charles Tart is my guest, and we are going to talk of many things that many people laugh at, but he doesn't. Telepathy, clairvoyance, precognition, psychokinesis-the ability to move things with your mind, affect things with your mind. Did you know we have those abilities? We do. I wonder if they're newly acquired or very old. This is Coast to Coast. Well, all right. Once again, here is Doctor Charles Tart. Doctor, I have something called Shape Changer. I imagine you know what it is. It's a software program.

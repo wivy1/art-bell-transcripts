@@ -98,7 +98,7 @@ And of course he sent me for a sonogram, and they sent me for a CAT scan. And wh
 Oh, it's everybody's nightmare. You know, I guess they sit you down, and what did they tell you?
 
 [00:08:16] Kathy Keeton:  
-They said that I had about between three to six weeks to live, and that perhaps chemo would give me a twenty percent chance recovery.
+They said that I had about between three to six weeks to live, and that perhaps chemo would give me a 20% chance recovery.
 
 [00:08:27] Art Bell:  
 Meaning,
@@ -110,13 +110,13 @@ Wasn't good enough for me.
 Meaning
 
 [00:08:30] Kathy Keeton:  
-Twenty percent. Not knowing what you know, the tortures that you go through with chemo.
+20%. Not knowing what you know, the tortures that you go through with chemo.
 
 [00:08:34] Art Bell:  
 I know.
 
 [00:08:34] Kathy Keeton:  
-And knowing how useless it is, essentially, and a twenty-five percent of people die from the chemo.
+And knowing how useless it is, essentially, and a 25% of people die from the chemo.
 
 [00:08:39] Art Bell:  
 Right.
@@ -125,10 +125,10 @@ Right.
 I wasn't going to do that.
 
 [00:08:40] Art Bell:  
-So a twenty percent chance of remission-is that what they were talking about?
+So a 20% chance of remission-is that what they were talking about?
 
 [00:08:44] Kathy Keeton:  
-Yes, that's. I mean, that's. Hydrazine gave me a sixty-five percent chance.
+Yes, that's. I mean, that's. Hydrazine gave me a 65% chance.
 
 [00:08:49] Art Bell:  
 Now you had printed articles for how long on hydrazine?
@@ -737,10 +737,10 @@ Well, let's check that one out.
 Ether and a million other things that people are talking about.
 
 [00:33:20] Kathy Keeton:  
-Well, as soon as I get what I want with hydrazine, I'll concentrate on the rest. But in the meantime, I want the one that costs three bucks a week. Out there. That has got a sixty-five percent cure rate, and has been the subject of seventy-six tests already. All of them successful.
+Well, as soon as I get what I want with hydrazine, I'll concentrate on the rest. But in the meantime, I want the one that costs three bucks a week. Out there. That has got a 65% cure rate, and has been the subject of seventy-six tests already. All of them successful.
 
 [00:33:34] Art Bell:  
-A sixty-five percent cure
+A 65% cure
 
 [00:33:37] Kathy Keeton:  
 Rate against all kinds of cancer.
@@ -755,7 +755,7 @@ Amazing, isn't it?
 Yes, it is amazing.
 
 [00:33:45] Kathy Keeton:  
-A million people a year are going to die of cancer by the year two thousand, and just think of being able to save more than half. By the way, that number of sixty-five percent comes from studies on hydrazine that were done over a seventeen-year period in Russia.
+A million people a year are going to die of cancer by the year two thousand, and just think of being able to save more than half. By the way, that number of 65% comes from studies on hydrazine that were done over a seventeen-year period in Russia.
 
 [00:34:05] Art Bell:  
 Where do people get hydrazine sulfate?
@@ -974,7 +974,7 @@ Okay, I have severe allergies. Three and a half years ago, I've had it for almos
 Yes,
 
 [00:40:49] Caller 9 (Mark):  
-It was a nineteen-page report. It kills hydrogen peroxide, thirty-five percent food grade is pure. It kills viruses two thousand times faster than paracetamol.
+It was a nineteen-page report. It kills hydrogen peroxide, 35% food grade is pure. It kills viruses two thousand times faster than paracetamol.
 
 [00:41:05] Art Bell:  
 All right, thank you, Kathy. We're at the end of the hour. You're well.
@@ -3946,7 +3946,7 @@ Oh, I didn't hear her mention that.
 Well, well, I yes, I did. I talked to her about Sylvia Claire Sylvia. I'm sorry, and she said yes. And I said, be honest with me. If you thought you could live, would you know, go and be a vampire? And she said yes.
 
 [02:55:07] Caller 34 (Michael):  
-Well, yeah, it seems like there would be something to it. I'm sure it's 97 percent of it's just a myth and whatnot, but maybe it's like there would be something that you know, life force. You know, to use a pretty general term.
+Well, yeah, it seems like there would be something to it. I'm sure it's 97% of it's just a myth and whatnot, but maybe it's like there would be something that you know, life force. You know, to use a pretty general term.
 
 [02:55:19] Art Bell:  
 Well, this vampire hunter, he sounded real too.

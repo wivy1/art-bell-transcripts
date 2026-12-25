@@ -1249,7 +1249,7 @@ Maybe this does explain it. Here's the fax that just came. I just have this terr
 
 And here, let me set you a little more on edge. Listen to this from Gary. Art just returned from Mammoth Mountain in the Sierra Nevada Mountains, where I was doing some fly fishing. Now, near the base of the mountain, there are many spots where the Forest Service has closed campgrounds and hiking trails due to large amounts of carbon dioxide gas leaking out of the ground. The quantity of gas is so large that trees are dying, and hikers can become asphyxiated. Is this ancient volcano ready to blow? The rangers were very tight-lipped when I questioned them. Can any listeners out there help? Great show, Gary. Thanks, Gary. Just what I needed to read.
 
-There's a big debate going on about prayer in school, and the chief of police in Los Angeles is suing. This is a very interesting story. The chief of police in Los Angeles, Willie Williams, is suing the city of Los Angeles, suing his employers for ten million dollars. He claims the city defamed his character by leaking a story about receiving a free room in Las Vegas. In other words, I guess he believes that somebody in the city council or somebody in city government leaked this and then leaked the story, and then it was printed in LA and it defamed his character. When it turns out, I am told that his wife's level of gambling entitled him to the free room. There are, you know, the high rollers in Las Vegas get free rooms. They do that all the time. They comps called comp. And so the city council apparently, the way I understand it, retracted it somehow or another. But now he will sue the city, and the question is, can you sue the city you're working for and serve that city at the same time? I wonder if that's what he intends to do. So to the telephones, and let's see what we've got out there. East of the Rockies, you're on the air. Hi.
+There's a big debate going on about prayer in school, and the chief of police in Los Angeles is suing. This is a very interesting story. The chief of police in Los Angeles, Willie Williams, is suing the city of Los Angeles, suing his employers for $10 million. He claims the city defamed his character by leaking a story about receiving a free room in Las Vegas. In other words, I guess he believes that somebody in the city council or somebody in city government leaked this and then leaked the story, and then it was printed in LA and it defamed his character. When it turns out, I am told that his wife's level of gambling entitled him to the free room. There are, you know, the high rollers in Las Vegas get free rooms. They do that all the time. They comps called comp. And so the city council apparently, the way I understand it, retracted it somehow or another. But now he will sue the city, and the question is, can you sue the city you're working for and serve that city at the same time? I wonder if that's what he intends to do. So to the telephones, and let's see what we've got out there. East of the Rockies, you're on the air. Hi.
 
 [01:45:40] Caller 10:  
 Good morning, Art.
@@ -1678,7 +1678,7 @@ but he's you know soliciting free tickets. He had his aide, Officer Jerry Hallin
 Well, all right. Well, okay, then, you know, but how many cops do you see go in and have free lunches, huh?
 
 [02:16:09] Caller 16 (Rich):  
-Well, the report on the radio is 85 percent of the police department is against this chief.
+Well, the report on the radio is 85% of the police department is against this chief.
 
 [02:16:15] Art Bell:  
 Well, that may be. That may be.
@@ -1864,7 +1864,7 @@ Does that cheer you up, really?
 It does. It does.
 
 [02:32:41] Art Bell:  
-Well, whatever does it for you, sir. Thank you very much for the call. You know, if you've been around for a while in politics, you know what conventions are like. And it is either going to be-I think it's going to be Bob Dole. But now you want to be depressed again. Survey says that Colin Powell could beat Bill Clinton by a much bigger margin than could Bob Dole, who is, by the way, in a statistical tie with Colin Powell for the nomination. Colin Powell would beat Bill Clinton right now, 48 to 33 percent. Imagine that. And if you really want something to worry about, check this out. Over 70 percent of the American people say they don't really know very much about Colin Powell, but they're ready to make him president. We are doomed. Doomed. I tell you, I'll be in a better mood tomorrow.
+Well, whatever does it for you, sir. Thank you very much for the call. You know, if you've been around for a while in politics, you know what conventions are like. And it is either going to be-I think it's going to be Bob Dole. But now you want to be depressed again. Survey says that Colin Powell could beat Bill Clinton by a much bigger margin than could Bob Dole, who is, by the way, in a statistical tie with Colin Powell for the nomination. Colin Powell would beat Bill Clinton right now, 48 to 33%. Imagine that. And if you really want something to worry about, check this out. Over 70% of the American people say they don't really know very much about Colin Powell, but they're ready to make him president. We are doomed. Doomed. I tell you, I'll be in a better mood tomorrow.
 
 [02:33:46] Art Bell:  
 West of the Rockies, you're on the air. Hi.

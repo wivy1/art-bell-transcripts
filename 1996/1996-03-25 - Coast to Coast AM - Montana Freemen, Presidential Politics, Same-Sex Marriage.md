@@ -336,7 +336,7 @@ It's not estrogen, but oestrogen.
 Okay.
 
 [00:49:26] Caller 6 (Denise):  
-At any rate, as soon as I've got four dollars to send you two more, I'll do it again. Okay. Other point, you saw that pretty picture from Phoenix on the nice auroral display.
+At any rate, as soon as I've got $4 to send you two more, I'll do it again. Okay. Other point, you saw that pretty picture from Phoenix on the nice auroral display.
 
 [00:49:37] Art Bell:  
 I sure did.

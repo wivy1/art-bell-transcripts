@@ -74,7 +74,7 @@ Yes, there are out in my valley, John. I see some mighty strange stuff. All righ
 No, I forgot to watch. What was on?
 
 [00:14:36] Art Bell:  
-Sightings last night. Did a little segment on angels, and I hate starting on this so early, but they commissioned the Gallup poll people to do a poll and ask the American people how many by percentage believe in angels. This will surprise you. 65 percent of the American people, according to Gallup, believe in angels.
+Sightings last night. Did a little segment on angels, and I hate starting on this so early, but they commissioned the Gallup poll people to do a poll and ask the American people how many by percentage believe in angels. This will surprise you. 65% of the American people, according to Gallup, believe in angels.
 
 [00:15:04] John Lear:  
 About that,
@@ -251,7 +251,7 @@ Here is the number.
 It's 1-800-638-1066. You can call it right now. 1-800-638-1066. Or here in Las Vegas, Good Times Travel that represents the incredibly efficient Princess Cruise Lines. That's how I thought of them on the trip. 878-8900 878-8900. And back now to John Lear. John, for the first time, as I was saying, they apparently have confirmed, or as much as they're able, the existence of a black hole.
 
 [00:31:33] John Lear:  
-Now that the black hole is that hole into which at least a hundred billion dollars worth of defense budget is dumped, and the opening for this hole is in the center of the Nevada test site. It's called Area 51. I know all about that.
+Now that the black hole is that hole into which at least $100 billion worth of defense budget is dumped, and the opening for this hole is in the center of the Nevada test site. It's called Area 51. I know all about that.
 
 [00:31:47] Art Bell:  
 Yeah, so Al, that probably qualifies as one that's even more documentable. But they actually have discovered this black hole, and I was just wondering-not that you probably would know-but I was asked earlier tonight if you could get through it. What is likely on the other side of a black hole, John?
@@ -1945,7 +1945,7 @@ Ah, may have may have had access to some information, but now George wasn't that
 Yes, I have that show on tape. It was really something, really something. All right, just one more very quick interruption, gentlemen. I'll be right back to you. Stay right there. My guests are John Lear and Bob Lazar. And if you've been with us and you well understand the nature of the discussion, if not, then stay tuned.
 
 [02:50:11] Unknown Speaker 6:  
-If you own a gun or want to have the right to do so, your rights are under attack like never before. If you don't stand up for your rights today, I warn you, you won't have those rights tomorrow. That's why I urge if they need you to get a pencil, because in just a minute I'm going to give you a toll-free number to call so you can join the Citizens Committee for the Right to Keep and Bear Arms. As a member of the Citizens Committee, you receive a membership card, a monthly newsletter, plus legislative action alerts aimed at protecting your gun rights. Membership costs only fifteen dollars, a small price to pay to protect your right to keep and bear arms. It's so important that you join today. If you call now, I'll make sure that you get the 168-page special edition of the Gun Rights Fact Book free. Call 1-800-452-9100. Join today. Call now and get your membership card, monthly newsletter, plus legislative action alert and free book. Membership is only fifteen dollars. And remember, the call and book are free. 800-452-9100. You can use Visa or Mastercard. Call now. It's time to stand up and be counted. 1-800-452-9100.
+If you own a gun or want to have the right to do so, your rights are under attack like never before. If you don't stand up for your rights today, I warn you, you won't have those rights tomorrow. That's why I urge if they need you to get a pencil, because in just a minute I'm going to give you a toll-free number to call so you can join the Citizens Committee for the Right to Keep and Bear Arms. As a member of the Citizens Committee, you receive a membership card, a monthly newsletter, plus legislative action alerts aimed at protecting your gun rights. Membership costs only $15, a small price to pay to protect your right to keep and bear arms. It's so important that you join today. If you call now, I'll make sure that you get the 168-page special edition of the Gun Rights Fact Book free. Call 1-800-452-9100. Join today. Call now and get your membership card, monthly newsletter, plus legislative action alert and free book. Membership is only $15. And remember, the call and book are free. 800-452-9100. You can use Visa or Mastercard. Call now. It's time to stand up and be counted. 1-800-452-9100.
 
 [02:51:08] Unknown Speaker 1:  
 From Jackie Gaughan's downtown. This is KDWN Las
@@ -2167,7 +2167,7 @@ Well, again, this is no phenomenal technology. The conversion is very similar to
 
 The tricky part is storing it. Most hydrogen cars have stored it in a liquid form, which is very dangerous, explosive, and it's cryogenic. It's very cold and it boils off, and you can only be stored at a certain density. Other people have stored it in gas form, which is a less density, requires more stops to refill. Again, it's dangerous.
 
-There's another way to do it, and that's to chemically store it in a material called a hydride, and this is a substance that acts like a sponge. A sponge soaks up water. A hydride is a chemical that soaks up hydrogen, and once it's locked into it chemically, it's virtually non-flammable. You can get a car carrying a tank full of gas would be much more dangerous. And the way you get it out is you use either the exhaust or radiator water to warm the hydride and evolve the hydrogen. The only problem here was that these hydrides, or the amount of hydride I used in one in my car, it's reusable. You can refill it with hydrogen, and so on. Ran about fifteen thousand dollars.
+There's another way to do it, and that's to chemically store it in a material called a hydride, and this is a substance that acts like a sponge. A sponge soaks up water. A hydride is a chemical that soaks up hydrogen, and once it's locked into it chemically, it's virtually non-flammable. You can get a car carrying a tank full of gas would be much more dangerous. And the way you get it out is you use either the exhaust or radiator water to warm the hydride and evolve the hydrogen. The only problem here was that these hydrides, or the amount of hydride I used in one in my car, it's reusable. You can refill it with hydrogen, and so on. Ran about $15,000.
 
 [03:09:16] Art Bell:  
 Oh,
@@ -2212,7 +2212,7 @@ Well, I'm glad you asked that because I just pulled that out, thinking that some
 Okay.
 
 [03:10:26] John Lear:  
-And what it says is, anyone who sees it and approaches a UFO and is able to touch the object may be liable for a five thousand dollar fine and or a year in prison if he or she does not submit to detention.
+And what it says is, anyone who sees it and approaches a UFO and is able to touch the object may be liable for a $5,000 fine and or a year in prison if he or she does not submit to detention.
 
 [03:10:41] Art Bell:  
 Wait a minute. Have you been fined, Bob?
@@ -2223,7 +2223,7 @@ No, I've never heard of this before. What are you reading this from, John?
 [03:10:47] John Lear:  
 From the Code of Federal Regulations, 14 CFR 1211. It's has to do with touching UFOs. And it says what if you have touched a UFO? Yeah.
 
-Anybody who sees or approaches a UFO or touches the object may be liable for a five thousand dollar fine and or a year in prison if he or she does not submit to detention.
+Anybody who sees or approaches a UFO or touches the object may be liable for a $5,000 fine and or a year in prison if he or she does not submit to detention.
 
 [03:11:08] Art Bell:  
 See Bob, just like submit it to detention. I was going to say just one more insult.

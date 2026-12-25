@@ -551,7 +551,7 @@ These the aliens. They slid me back into my body.
 Like a banana back into a banana peel.
 
 [01:01:06] Caller 9:  
-You betcha. I'm I. I know people will say I'm a coup. People will say this can't be happening, but I am one hundred percent sure that I am not my body. This has just got to be a house.
+You betcha. I'm I. I know people will say I'm a coup. People will say this can't be happening, but I am 100% sure that I am not my body. This has just got to be a house.
 
 [01:01:19] Art Bell:  
 Well, how do you know that it was aliens and not angels?
@@ -667,7 +667,7 @@ Oh no, that's that. No, I'll tell you right now that is absolutely true, and mos
 Well, it wouldn't be anything to do with the fact that the new American dollars are going to be foreign exchange dollars, going be 40% guaranteed on gold, and American domestic is only going to be what script?
 
 [01:09:54] Art Bell:  
-Well, what you might do, you could do me a big, big favor. Can you lay your can you lay your hands on a hundred dollar bill?
+Well, what you might do, you could do me a big, big favor. Can you lay your can you lay your hands on a $100 bill?
 
 [01:10:06] Caller 10 (Bob):  
 New one?
@@ -679,7 +679,7 @@ Yeah.
 Ah
 
 [01:10:11] Art Bell:  
-No. That's too bad because what we're hearing is the Russians are very concerned, and they're saying the new hundred dollar bill is different than the new domestic hundred dollar bill. And I wanted to talk somebody outside the country who would be able to tell me.
+No. That's too bad because what we're hearing is the Russians are very concerned, and they're saying the new $100 bill is different than the new domestic $100 bill. And I wanted to talk somebody outside the country who would be able to tell me.
 
 [01:10:28] Caller 10 (Bob):  
 Well, I'm going here probably before the end of the month. I'm going to be transferring some money over to American money, but I would suspect I'm going to get greenbacks instead of the new ones. But if if that be the case, I get the new stuff, I'll surely give you a call from Houston.
@@ -2011,7 +2011,7 @@ So, like I suggest, we got it too good over here. That's why people don't mind g
 Well, I think it's you don't know what you got when you got it if you've never if you've never had an example of what it's really like to be without.
 
 [02:06:54] Caller 26:  
-And I don't think a guy should get like thirty thousand dollars a game for sitting when he doesn't stand up for the national anthem. And nobody, I think, should make more than the president makes.
+And I don't think a guy should get like $30,000 a game for sitting when he doesn't stand up for the national anthem. And nobody, I think, should make more than the president makes.
 
 [02:07:06] Art Bell:  
 Really?
@@ -2896,7 +2896,7 @@ Yes, it is. Our Federal Reserve is totally unnecessary. How come we don't just p
 All right.
 
 [02:44:03] Caller 37 (Rita):  
-How can we sell thousand dollar bills to the Federal Reserve for two and a half cents and then create a bond to back the borrowing of that money back again when we made it initially? How come we just don't issue debt-free money?
+How can we sell $1,000 bills to the Federal Reserve for 2.5¢ and then create a bond to back the borrowing of that money back again when we made it initially? How come we just don't issue debt-free money?
 
 [02:44:16] Art Bell:  
 All right. Well, thank you. I've heard this story a million times, and you are welcome to follow that trail if you wish. But before you get too wrapped up in watching the videos that I know you're watching and reading the books that I know you're reading, I suggest you check with a good bona fide tax person, not a government tax person, not the IRS, just a good bona fide tax accountant, and tell them your story and see what they say about your chances of getting away with it. West of the Rockies, you're on the air. Good morning.
@@ -2974,7 +2974,7 @@ That they would be so much better off. You wouldn't have to hassle with the gove
 No, there's lots of good legal ways to do it. Go buy iris.
 
 [02:48:21] Caller 39 (Kenny):  
-Exactly. Exactly. I'll tell you, three years ago, three years ago, I went from a forty thousand dollars job down to a twenty thousand dollars job, and I I looked into. I got an accountant to start doing my taxes.
+Exactly. Exactly. I'll tell you, three years ago, three years ago, I went from a $40,000 job down to a $20,000 job, and I I looked into. I got an accountant to start doing my taxes.
 
 [02:48:34] Art Bell:  
 Right.

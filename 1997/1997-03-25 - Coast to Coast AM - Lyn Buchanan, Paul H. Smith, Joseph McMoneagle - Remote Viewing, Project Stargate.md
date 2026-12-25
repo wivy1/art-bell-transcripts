@@ -131,10 +131,10 @@ I I'm glad you ask it that way because I've been doing an extended experiment on
 Ah.
 
 [00:20:37] Lyn Buchanan:  
-And right now I'm at 68.3 percent.
+And right now I'm at 68.3%.
 
 [00:20:42] Art Bell:  
-As compared to the average Joe's fifty percent. Fifty percent. All right, gentlemen, hold tight. We're at the bottom of the hour. Three former Stargate Project Stargate remote viewers: Lyn Buchanan, Joe McMoneagle, and Paul Smith. A rare gathering, and right here…
+As compared to the average Joe's 50%. 50%. All right, gentlemen, hold tight. We're at the bottom of the hour. Three former Stargate Project Stargate remote viewers: Lyn Buchanan, Joe McMoneagle, and Paul Smith. A rare gathering, and right here…
 
 [00:22:37] Art Bell:  
 Three gentlemen, all involved in the U.S. military, in Project Stargate, a remote viewing project that your tax dollars paid for. All three now retired. The project declassified, and they're talking. We'll get right back to them.
@@ -170,16 +170,16 @@ Yes.
 And the project, when I took over the database, I saw that there were there was some work called binary work, where they were doing exactly that, and it had been an experiment. And the continually highest scorer in it was a person named Joe McMoneagle, who even one time scored 100% on on 52 cards. Wow. I was very very impressed. I should someday reach that.
 
 [00:24:47] Art Bell:  
-Did you say 100 percent?
+Did you say 100%?
 
 [00:24:50] Lyn Buchanan:  
-There was one instance in the database where he got 100 percent correct.
+There was one instance in the database where he got 100% correct.
 
 [00:24:55] Art Bell:  
 So it can be done.
 
 [00:24:56] Joseph McMoneagle:  
-One one. This is Joe. I I'd like to say something about the accuracy. I I've been working for over 13 years with the cognitive sciences lab in California. That that's the original founders of the original research in remote viewing, and we we have collected statistics on on dozens of remote viewers, what I would call world class remote viewers. Generally speaking, on an average, a very good remote viewer can be expected to make contact with a target site about 60 to 65 percent of the time, and out of the information they provide, the the accuracy of the information will run anywhere from 35 to 88 percent. Now, there there are times when a good remote viewer will get 100 percent or near 100 percent quality remote viewing, but those are extremely rare. And when someone establishes their their sort of history over a long period of time, say 10 to 19 years, that that's the kind of percentages you can expect.
+One one. This is Joe. I I'd like to say something about the accuracy. I I've been working for over 13 years with the cognitive sciences lab in California. That that's the original founders of the original research in remote viewing, and we we have collected statistics on on dozens of remote viewers, what I would call world class remote viewers. Generally speaking, on an average, a very good remote viewer can be expected to make contact with a target site about 60 to 65% of the time, and out of the information they provide, the the accuracy of the information will run anywhere from 35 to 88%. Now, there there are times when a good remote viewer will get 100% or near 100% quality remote viewing, but those are extremely rare. And when someone establishes their their sort of history over a long period of time, say 10 to 19 years, that that's the kind of percentages you can expect.
 
 [00:25:59] Art Bell:  
 Are those percentages increased with a team?
@@ -713,7 +713,7 @@ Yes, of course.
 I would have to say about
 
 [01:22:02] Art Bell:  
-Ninety-five percent of it. Oh my God, really?
+95% of it. Oh my God, really?
 
 [01:22:03] Joseph McMoneagle:  
 Absolutely.
@@ -1277,13 +1277,13 @@ I really love your show. I'm calling from Seattle.
 Yes, ma'am.
 
 [02:15:37] Caller 1:  
-Mr. Buchanan, a while back, not too long ago, Major Ed Dames was on the Art Bell show, and some of the things he said really caused me great concern because, according to him, some of the things that are coming up with the Earth is like 80 percent of us is going to pretty much be, well, saying good night.
+Mr. Buchanan, a while back, not too long ago, Major Ed Dames was on the Art Bell show, and some of the things he said really caused me great concern because, according to him, some of the things that are coming up with the Earth is like 80% of us is going to pretty much be, well, saying good night.
 
 [02:15:57] Art Bell:  
 85 actually.
 
 [02:15:59] Caller 1:  
-Actually. Eighty-five percent. Thank you, Art. And one-he was talking about a plant pathogen, and that it's something intelligent attached, a cylindrical shape to Hale-Bopp. Do you have any comments on that?
+Actually. 85%. Thank you, Art. And one-he was talking about a plant pathogen, and that it's something intelligent attached, a cylindrical shape to Hale-Bopp. Do you have any comments on that?
 
 [02:16:13] Lyn Buchanan:  
 Oh, I have one comment. The nature of remote viewing is that you tend to see what you want to see.

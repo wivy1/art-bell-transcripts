@@ -695,7 +695,7 @@ No, I really do not believe you can go faster than the speed of light. Einstein'
 Mm-hmm.
 
 [01:12:36] Richard Berendzen:  
-And now you want to push it to 60 percent. You've got to put in an enormous amount of energy.
+And now you want to push it to 60%. You've got to put in an enormous amount of energy.
 
 [01:12:40] Art Bell:  
 Huh.
@@ -773,19 +773,19 @@ I think that would be a catastrophic thing to do. There are some people who used
 Is there sufficient reason, sufficient risk or reason to believe that something like this may well occur to proceed and to justify the expenditure, obviously, of a lot of money to prepare for it?
 
 [01:18:15] Richard Berendzen:  
-Well, actually, it's not a lot of money, Art. For a rather modest amount of money, certainly by federal standards, we're talking about a million dollars, two million, three million dollars a year. And one of your commercials a minute ago was talking about the federal debt.
+Well, actually, it's not a lot of money, Art. For a rather modest amount of money, certainly by federal standards, we're talking about $1 million, 2 million, $3 million a year. And one of your commercials a minute ago was talking about the federal debt.
 
 [01:18:29] Art Bell:  
 That's right.
 
 [01:18:29] Richard Berendzen:  
-It's increasing in a billion dollars every, whatever it was, week or two.
+It's increasing in $1 billion every, whatever it was, week or two.
 
 [01:18:33] Art Bell:  
 That's right.
 
 [01:18:33] Richard Berendzen:  
-Well, a million dollars is a very piddly amount of money, and we're talking about an annual expenditure. Is the threat great? Well, NASA conducted a rather elaborate study a couple of years ago and concluded, getting ready for this one, that your likelihood of dying by a comet or asteroid impact is greater than your likelihood of dying by electrocution.
+Well, $1 million is a very piddly amount of money, and we're talking about an annual expenditure. Is the threat great? Well, NASA conducted a rather elaborate study a couple of years ago and concluded, getting ready for this one, that your likelihood of dying by a comet or asteroid impact is greater than your likelihood of dying by electrocution.
 
 [01:18:55] Art Bell:  
 Oh, my. All right, listen, Doctor, you've given me two hours. I'm going to ask for one more. Give me one more hour, and I will forever bless you. What do you say?
@@ -884,7 +884,7 @@ Oh, I think that's true. I mean, I don't know whether he's unfriendly, but he ce
 Unidentified.
 
 [01:27:37] Richard Berendzen:  
-Unidentified, indeed. But ninety, ninety-five percent of them end up being explained, and now there's a residual five or ten percent, which some people want to explain in terms of extraterrestrials coming to visit us. But my personal hunch is that fully a hundred percent are explicable in terms of natural, normal terrestrial phenomena of one sort or another.
+Unidentified, indeed. But 90, 95% of them end up being explained, and now there's a residual 5 or 10%, which some people want to explain in terms of extraterrestrials coming to visit us. But my personal hunch is that fully a hundred percent are explicable in terms of natural, normal terrestrial phenomena of one sort or another.
 
 [01:28:02] Art Bell:  
 If we are being watched, and there is always that possibility that we are being observed by some group, I think if I were up there observing and looking at the social structure down here presently, I wouldn't land.
@@ -1408,7 +1408,7 @@ Began looking for other witnesses after meeting with Major Marcel. While the Enq
 That's right. But in your best estimation, the evidence leans heavily, heavily, toward the fact that it did occur.
 
 [02:15:16] Stanton Friedman:  
-Well, more than heavily. When you look at all the testimony, and people are attacking now the Air Force. Would you believe that one of the Air Force guys who wrote that was involved in that? It's fifty-two dollars if you want the report. Incidentally, GPO has to make a buck or two.
+Well, more than heavily. When you look at all the testimony, and people are attacking now the Air Force. Would you believe that one of the Air Force guys who wrote that was involved in that? It's $52 if you want the report. Incidentally, GPO has to make a buck or two.
 
 [02:15:33] Art Bell:  
 Sure. It's
@@ -1528,7 +1528,7 @@ Well, yeah, and one thing I should stress here, and a lot of people may not real
 That's right.
 
 [02:30:17] Stanton Friedman:  
-A couple of years ago, a colleague and I thought we would have access to some pieces of material. Okay, I've been down this road, so we lined up a lab, an outstanding testing lab in Southern California, which does forensic testing. In other words, for example, if an airplane crashes, was it a failure of something? In which case, millions of dollars could ride on the analysis of that. Was it failure of an electronic component? Again, you've got to really do first-class forensic testing that can stand up in a court of law with the other lawyers hitting at you, so you really got to know your stuff. We lined up such a lab. We were hoping to get access to a piece of material, very lightweight, supposedly bendable material that you couldn't scratch with a knife and stuff. About a few inches square, okay. We felt that in order to get that analysis done properly, obviously depending on what happens the first time, the second time, what tests you run without destroying the material, good idea, you know. That we would probably it would probably cost about twenty thousand dollars,
+A couple of years ago, a colleague and I thought we would have access to some pieces of material. Okay, I've been down this road, so we lined up a lab, an outstanding testing lab in Southern California, which does forensic testing. In other words, for example, if an airplane crashes, was it a failure of something? In which case, millions of dollars could ride on the analysis of that. Was it failure of an electronic component? Again, you've got to really do first-class forensic testing that can stand up in a court of law with the other lawyers hitting at you, so you really got to know your stuff. We lined up such a lab. We were hoping to get access to a piece of material, very lightweight, supposedly bendable material that you couldn't scratch with a knife and stuff. About a few inches square, okay. We felt that in order to get that analysis done properly, obviously depending on what happens the first time, the second time, what tests you run without destroying the material, good idea, you know. That we would probably it would probably cost about $20,000,
 
 [02:31:26] Art Bell:  
 Right,
@@ -1944,7 +1944,7 @@ And Barnett had shot some of the early footage in Cleveland, Ohio, in the mid 50
 Sounds great.
 
 [03:02:58] Stanton Friedman:  
-Now, actually, though, the filming was done for a man named Bill Randle, who at that time was the first disc jockey outside the South to play Elvis stuff. He worked out in both New York and Cleveland. Frenetic life. He's now a lawyer, incidentally, three hundred bucks an hour, and didn't like wasting his time on the phone with people like me who aren't going to pay. But here's the kicker: Jack Barnett was indeed a well known motion picture photographer, a cinematographer. Was an officer in the union. However, two big kickers. He was never in the military. He was a war correspondent, but not in the military, and he died in 1967. And I managed to get a copy of his death certificate. And so, Mr. Santelli certainly never bought anything from Mr. Barnett in the 90s. Then he gave the name. Well, that was a cover name. It was Jack Barrett, and he was in the military, but got out in 45 and was not a motion picture cameraman. The next name was Jack Bennett, and I'm waiting for Garrett Gannett, et cetera. I was told in our first conversation, within a week of when this big noise started in England, that you could clearly see Harry Truman in the film.
+Now, actually, though, the filming was done for a man named Bill Randle, who at that time was the first disc jockey outside the South to play Elvis stuff. He worked out in both New York and Cleveland. Frenetic life. He's now a lawyer, incidentally, 300 bucks an hour, and didn't like wasting his time on the phone with people like me who aren't going to pay. But here's the kicker: Jack Barnett was indeed a well known motion picture photographer, a cinematographer. Was an officer in the union. However, two big kickers. He was never in the military. He was a war correspondent, but not in the military, and he died in 1967. And I managed to get a copy of his death certificate. And so, Mr. Santelli certainly never bought anything from Mr. Barnett in the 90s. Then he gave the name. Well, that was a cover name. It was Jack Barrett, and he was in the military, but got out in 45 and was not a motion picture cameraman. The next name was Jack Bennett, and I'm waiting for Garrett Gannett, et cetera. I was told in our first conversation, within a week of when this big noise started in England, that you could clearly see Harry Truman in the film.
 
 [03:04:10] Art Bell:  
 That's right.

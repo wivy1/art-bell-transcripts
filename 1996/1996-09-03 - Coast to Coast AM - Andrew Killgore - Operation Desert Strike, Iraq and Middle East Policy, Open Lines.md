@@ -32,7 +32,7 @@ Had to act.
 All right. Now, what what portion of it put you right out on a branch here already? What what portion of it, percentage wise, would you think political, and what portion military necessity?
 
 [00:08:57] Andrew Killgore:  
-Oh, I'd say at least probably. sixty percent political, I would guess. I I don't
+Oh, I'd say at least probably. 60% political, I would guess. I I don't
 
 [00:09:06] Art Bell:  
 I

@@ -15,7 +15,7 @@ There is concern tonight that an emergency summit meeting may be the only thing 
 
 In Central Africa, real trouble. Rwanda and Burundi, I believe it is Burundi. The presidents of both those countries were killed in what was thought to be a rocket attack, shooting down their airplane. The BBC this morning is reporting thousands of bodies. Let me repeat that: thousands of bodies. There are 255 American civilians there. We may need to evacuate them. President Clinton is calling the situation serious, and so between Central Africa and South Africa, on the verge of a civil war, I just don't know what we're going to do, or what we should do. But it seems to me this is one place we absolutely cannot become involved. But of course I'm wrong, and we can, and you know it.
 
-Now, strangely, I talked to you last week about my mail, the mail I receive from a lot of you. In my estimation, some of it gets tampered with. Sometimes I suppose it is innocently ripped open, sometimes perhaps not so innocently. There were a hundred and seventy-one billion pieces of mail last year, every year delivered by the U.S. Post Office. That's a lot, and so I suppose the assault on the mail or the fraud is, by the numbers, small. But cash, credit cards, food stamps, greeting cards-all of these are targets of thieves inside and outside the post office. And 20/20 last night, and it almost sent little shivers up my spine. Showed video pictures of postal employees ripping open letters, looking for cash, credit cards, anything else that might be sent through the mail. Of course, everybody knows don't send cash through the mail, but people do it. They put a twenty-dollar bill in for a son or daughter, for this or that or more.
+Now, strangely, I talked to you last week about my mail, the mail I receive from a lot of you. In my estimation, some of it gets tampered with. Sometimes I suppose it is innocently ripped open, sometimes perhaps not so innocently. There were a hundred and seventy-one billion pieces of mail last year, every year delivered by the U.S. Post Office. That's a lot, and so I suppose the assault on the mail or the fraud is, by the numbers, small. But cash, credit cards, food stamps, greeting cards-all of these are targets of thieves inside and outside the post office. And 20/20 last night, and it almost sent little shivers up my spine. Showed video pictures of postal employees ripping open letters, looking for cash, credit cards, anything else that might be sent through the mail. Of course, everybody knows don't send cash through the mail, but people do it. They put a $20 bill in for a son or daughter, for this or that or more.
 
 There were six thousand eight hundred arrests last year, people tampering with the mail. One in five of that number, unfortunately, work for the post office. There are twenty-two thousand complaints every year of stolen food stamps, and there are even reports. I'm sorry to say, of postal employees, delivery people, who are, I guess, sick or lazy or whatever it is, sick of delivering the mail, instead of delivering the mail, just taking it and dumping it in the dumpster.
 
@@ -126,7 +126,7 @@ Very. I see that in our state of Missouri, and you know, all we're doing is gett
 And so, you think he'll be reelected?
 
 [00:26:03] Caller 1:  
-Well, I don't know. This liberalism seems to be really catching fire. You know, I'm a conservative like you are, and I I've always voted a straight Republican ticket. I'm a conservative person, you know, but who knows? You know, if the country elects somebody with only forty-three percent of the electoral votes, you know, I guess you know anything can happen, don't you agree? Or
+Well, I don't know. This liberalism seems to be really catching fire. You know, I'm a conservative like you are, and I I've always voted a straight Republican ticket. I'm a conservative person, you know, but who knows? You know, if the country elects somebody with only 43% of the electoral votes, you know, I guess you know anything can happen, don't you agree? Or
 
 [00:26:25] Art Bell:  
 Anything can happen is exactly right. All right, I've got to take off. Thanks a million for the call.
@@ -167,7 +167,7 @@ Well, what do you have to say about this story? I mean, it sounds pretty bad.
 Well, I'm not sure, but at the end fall or every four years a contract comes up, and it seems like we get a lot of bad publicity every time that we have a contract coming up. Plus, I know that there's like 700,000 people. That's about the size of the city of Pittsburgh, I guess, that work for the post office. There's going to be a few bad people in there.
 
 [00:28:19] Art Bell:  
-No doubt about it. But boy, they had some pretty awful pictures. You know, pillaging mail, pulling stuff out of envelopes, twenty dollar bills sent to kids, that kind of thing.
+No doubt about it. But boy, they had some pretty awful pictures. You know, pillaging mail, pulling stuff out of envelopes, $20 bills sent to kids, that kind of thing.
 
 [00:28:27] Caller 2:  
 Yeah, I didn't see the. I didn't see this evening. I wish I would have caught it, but
@@ -1201,7 +1201,7 @@ Oh, I know you do. I and and I don't mean to cast aspersions on the on the India
 That's a very good point, caller. And so then, in effect, representative, they're doing in a way what you're also trying to do. But in answering his question, you suggested that they would be better integrated into the larger society, and the reservations would disappear.
 
 [01:39:49] Charles Duke:  
-Well, I sure think so, but that's my own personal view. I don't know that others would agree with me. It might be interesting to to hear how your listeners feel about that. But right now, the Indians are completely exempt from any regulation by the state. Once a state adopts gambling, then the Indian reservations may put in gambling to any extent they choose. So we have limited stakes gambling here in Colorado, five dollar limit, that kind of thing. But the Indians are not restricted in that regard. Further, they don't have to pay any of the normal taxes that that we would place on gambling, they're exempt from those taxes, and so they they come back and it and it has a downside in that they place demands on the infrastructure from highways and and sewer systems and that sort of thing that the activity creates, and they want state taxpayers to pick up the charges for those, but they're not willing to come back and and pay any of this. And the other part of it is, in many cases, I know in some cases here in Colorado, these are not Indians running these gambling casinos. They have contracted that out.
+Well, I sure think so, but that's my own personal view. I don't know that others would agree with me. It might be interesting to to hear how your listeners feel about that. But right now, the Indians are completely exempt from any regulation by the state. Once a state adopts gambling, then the Indian reservations may put in gambling to any extent they choose. So we have limited stakes gambling here in Colorado, $5 limit, that kind of thing. But the Indians are not restricted in that regard. Further, they don't have to pay any of the normal taxes that that we would place on gambling, they're exempt from those taxes, and so they they come back and it and it has a downside in that they place demands on the infrastructure from highways and and sewer systems and that sort of thing that the activity creates, and they want state taxpayers to pick up the charges for those, but they're not willing to come back and and pay any of this. And the other part of it is, in many cases, I know in some cases here in Colorado, these are not Indians running these gambling casinos. They have contracted that out.
 
 [01:41:04] Art Bell:  
 That's true.
@@ -1745,7 +1745,7 @@ All right. Let's stop you there and ask you how this would occur. And I didn't u
 Yeah.
 
 [02:16:38] Art Bell:  
-So you'd want a ten percent flat tax, and you want a ten dollar basic minimum wage.
+So you'd want a 10% flat tax, and you want a $10 basic minimum wage.
 
 [02:16:43] Caller 25 (Dean):  
 Yes.
@@ -1975,7 +1975,7 @@ I'm very excited about Representative Duke's plan here.
 It is exciting, and I you know I think he's doing a very brave thing. Absolutely. Braver than perhaps he knows.
 
 [02:24:46] Caller 28 (George):  
-I agree 100 percent, and it's just so exciting to see somebody finally trying to take back our country.
+I agree 100%, and it's just so exciting to see somebody finally trying to take back our country.
 
 [02:24:52] Art Bell:  
 Well, maybe it'll work. Maybe not. It depends. I think to a large degree on the Supreme Court. It depends on the reaction in Washington. It's going to be a fascinating story to follow.

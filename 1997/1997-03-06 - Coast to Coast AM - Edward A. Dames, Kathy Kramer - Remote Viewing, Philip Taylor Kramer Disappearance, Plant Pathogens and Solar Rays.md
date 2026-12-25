@@ -1231,7 +1231,7 @@ Okay. Because I don't know. I think I might have a clue for you. If you're Remot
 You're welcome. So in other words, you're just turning this technology loose. That's correct, Ed. And what people do with it is what people will do with it. There are good and bad people out there. Are you at all concerned about what what may occur? I mean, that many people out there in the plane remote viewing. I think I asked you this earlier, but are there not possible consequences to to that?
 
 [02:09:29] Edward A. Dames:  
-I just I can only hark back. I can only look at my own experience and and witness what this has done to and for me, and and to and for others around me. and I think that it is 95 percent positive nominally and 5 percent negative.
+I just I can only hark back. I can only look at my own experience and and witness what this has done to and for me, and and to and for others around me. and I think that it is 95% positive nominally and 5% negative.
 
 [02:09:54] Art Bell:  
 In your training, in your remote viewing training there at PSI TECH, in with regard to the number of people that you have trained, have you turned people down?
@@ -2430,7 +2430,7 @@ I see.
 So all right. Well, listen. You say you're. I'm confusing you, but you're not easily confused, are you, Art?
 
 [03:17:20] Art Bell:  
-Not normally. But you know, it's been a long night. I mean, path things, and eighty percent of us. You know, long, long nights are. Long.
+Not normally. But you know, it's been a long night. I mean, path things, and 80% of us. You know, long, long nights are. Long.
 
 [03:17:27] Caller 22 (Rog):  
 First of all, I'll be real quick. I hear the music coming. I'm just too excited. I'm out here, and I'm doing my walk, and I see this star that's real fuzzy. And I'm thinking that. I'm thinking that's a fuzzy star.

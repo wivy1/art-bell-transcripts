@@ -1531,7 +1531,7 @@ Well, you know, I was beginning to buy into that scenario myself, that Ken Hambl
 Yes, sir.
 
 [02:14:01] Art Bell:  
-But if a roughly equal number of white churches and black churches have been burned in the South, and you consider that the black population is about between ten and maybe fourteen percent per capita, there's an awful lot more black churches burning than white.
+But if a roughly equal number of white churches and black churches have been burned in the South, and you consider that the black population is about between 10 and maybe 14% per capita, there's an awful lot more black churches burning than white.
 
 [02:14:20] Caller 24:  
 Oh, I agree. I think it's regardless. It's totally totally wrong. Period. But it was it's just something that has not been mentioned very much that they are also. I think a couple of days ago, what fifty-one, twenty-six black and twenty-five white.
@@ -1954,7 +1954,7 @@ and the
 Reason you have me. A real, a real crystal ball.
 
 [02:31:03] Caller 31:  
-I know. I'm jealous. I'm insanely jealous. You said it cost about four hundred dollars.
+I know. I'm jealous. I'm insanely jealous. You said it cost about $400.
 
 [02:31:07] Art Bell:  
 And I can't even. Yeah, it was really funny. Bob bought it for me. Bob Crane,
@@ -1966,7 +1966,7 @@ And he thought he got his currency all wrong.
 Mm-hmm.
 
 [02:31:17] Art Bell:  
-And he thought that it was about forty bucks.
+And he thought that it was about 40 bucks.
 
 [02:31:20] Caller 31:  
 No.
@@ -2536,7 +2536,7 @@ This is Bill from Salt Lake City.
 Hi, Bill.
 
 [02:57:48] Caller 39 (Bill):  
-I don't know whether it's a coincidence or President Clinton is listening to Major Dames, but he said in his little 19-minute episode that we will be suffering from epidemics and pandemics because of the bacterial problem that is being created, and that the poison control center and other laboratories won't be able to handle the problem. Now, President Clinton has allocated 250 million dollars to build 12 centers for early warning of disease.
+I don't know whether it's a coincidence or President Clinton is listening to Major Dames, but he said in his little 19-minute episode that we will be suffering from epidemics and pandemics because of the bacterial problem that is being created, and that the poison control center and other laboratories won't be able to handle the problem. Now, President Clinton has allocated $250 million to build 12 centers for early warning of disease.
 
 [02:58:32] Art Bell:  
 A disease, yes.

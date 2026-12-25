@@ -49,7 +49,7 @@ In, in the ’70s, I was living in Florida, and my, my real-world job at that ti
 You mean it just stopped?
 
 [00:04:26] Gordon-Michael Scallion:  
-It just stopped right in, right in the middle of a presentation. It was about a quarter-of-a-million-dollar presentation.
+It just stopped right in, right in the middle of a presentation. It was about a $250,000 presentation.
 
 [00:04:32] Art Bell:  
 Oh my!
@@ -901,7 +901,7 @@ Therefore, even a moderate quake turns turns into a devastating social phenomeno
 As regards a quake of the magnitude Scallion is talking about, there is no real precedent in in modern times for the kind of devastation that could occur.
 
 [01:30:51] Art Bell:  
-Well, that's why we have people in groups like the 2020 Group. If you were to project, just project based on a tragedy of that magnitude, what would you think? Let's concentrate on this country now. The Japanese, interestingly, because of their culture, I suppose, reacted in a very different way. Flashlights that cost twelve dollars before the earthquake cost twelve dollars after the earthquake, because people would be ashamed to do anything else. There was no looting. There was no problem. Here, you just can't imagine that, can you?
+Well, that's why we have people in groups like the 2020 Group. If you were to project, just project based on a tragedy of that magnitude, what would you think? Let's concentrate on this country now. The Japanese, interestingly, because of their culture, I suppose, reacted in a very different way. Flashlights that cost $12 before the earthquake cost $12 after the earthquake, because people would be ashamed to do anything else. There was no looting. There was no problem. Here, you just can't imagine that, can you?
 
 [01:31:26] Michael Lindemann:  
 You know, I I'm I think I can imagine it, Art, and I think there will be a little of, or there will be some of both kinds of behavior. There will be people who find themselves in a situation where where it's easy pickings, and there will be lots of other people who look around, as they did in the Northridge quake, as they did in the aftermath of the Hurricane Andrew thing. They looked around and they said, "Hey, my neighbors have lost everything.

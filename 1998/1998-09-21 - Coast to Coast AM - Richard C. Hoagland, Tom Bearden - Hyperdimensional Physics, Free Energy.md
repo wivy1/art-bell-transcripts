@@ -1081,7 +1081,7 @@ Now later in the morning, you know, probably the next hour, we're going to talk 
 Yes.
 
 [01:05:39] Richard C. Hoagland:  
-And the NORAD alert that 20 percent of the 500 satellites we depend on for our life and our economy and our almost existence now are going to go down. They're going to be killed by little tiny flecks of dust moving at 30, 40, 50 miles per second.
+And the NORAD alert that 20% of the 500 satellites we depend on for our life and our economy and our almost existence now are going to go down. They're going to be killed by little tiny flecks of dust moving at 30, 40, 50 miles per second.
 
 [01:05:55] Art Bell:  
 I guess 1998 and '99 are due to be the
@@ -1093,7 +1093,7 @@ You got it.
 The big years.
 
 [01:06:01] Richard C. Hoagland:  
-November 17th. I mean we're looking at a major global economic meltdown if 20 percent of the satellites get killed upstairs.
+November 17th. I mean we're looking at a major global economic meltdown if 20% of the satellites get killed upstairs.
 
 [01:06:08] Art Bell:  
 Is that really likely to occur?

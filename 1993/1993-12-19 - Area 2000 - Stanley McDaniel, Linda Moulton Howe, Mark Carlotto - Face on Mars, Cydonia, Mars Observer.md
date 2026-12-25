@@ -736,7 +736,7 @@ All right, back then to the Mars Observer very quickly.
 By the way, I don't think it could, with all of its power, I don't think it could give us what the Mars Observer would have given us.
 
 [01:19:52] Art Bell:  
-Correct. Back to the observer for a second. Another thing I heard that puzzled me greatly was they early on when they had this failure, they suggested to the public, you may recall that a transistor, which had given them problems and been reason for a previous failure, was thought to be what was wrong, And something clicked when I heard that. I said to myself, a multi-million-dollar spacecraft or satellite, and if they've already had one failure and they knew it was one specific transistor, what are the odds they would send a billion-dollar instrument up with the same problem? I mean that's just scientific ignorance.
+Correct. Back to the observer for a second. Another thing I heard that puzzled me greatly was they early on when they had this failure, they suggested to the public, you may recall that a transistor, which had given them problems and been reason for a previous failure, was thought to be what was wrong, And something clicked when I heard that. I said to myself, a multi-million-dollar spacecraft or satellite, and if they've already had one failure and they knew it was one specific transistor, what are the odds they would send a $1 billion instrument up with the same problem? I mean that's just scientific ignorance.
 
 [01:20:38] Stanley McDaniel:  
 What happened to the Challenger? This is a terrible situation. We would assume there would be so many backups and redundancies. Of course, the thing has to you do have to look at the weight. But yeah, that does seem very strange.
@@ -808,7 +808,7 @@ My understanding now is that NASA has apparently dropped the idea of trying to g
 [01:26:14] Art Bell:  
 Well, I'm not a great believer in conspiracies, but it sure does look like NASA doesn't want to go to Mars, and it looks like when they were on their way to Mars, they didn't really want to be, and one can conjecture that they made a choice late not to. And I just something smells fishy with this whole business.
 
-But one has to ask, and I will, Professor, if they were concerned about what was there or public revelation of what was there, then why launch a billion dollar spacecraft that you're going to have to end up turning off or taking away from the public as as they did? In other words, it was bad PR. It was a bad move. And if you didn't want to go to Mars, then why launch?
+But one has to ask, and I will, Professor, if they were concerned about what was there or public revelation of what was there, then why launch a $1 billion spacecraft that you're going to have to end up turning off or taking away from the public as as they did? In other words, it was bad PR. It was a bad move. And if you didn't want to go to Mars, then why launch?
 
 [01:27:03] Stanley McDaniel:  
 Yeah, it could be that they really wanted to find out what was there. That they have very deep suspicions themselves, even though they're not letting us know that. And that their purpose in sending it up was just to do what we wanted them to do, namely find out. But but they weren't going to let us know. And in fact, that's one of the reasons that one might think the mission is ongoing secretly. Is that now they may be finding out what they needed to know.
@@ -1050,13 +1050,13 @@ Hello.
 Hello.
 
 [01:43:27] Caller 6:  
-Yeah, Art. You asked a question earlier that was real interesting. You said, "Why would they send a billion-dollar project into space knowing there was a problem with it?" Were you talking about the Mars Observer?
+Yeah, Art. You asked a question earlier that was real interesting. You said, "Why would they send a $1 billion project into space knowing there was a problem with it?" Were you talking about the Mars Observer?
 
 [01:43:38] Art Bell:  
 That is correct.
 
 [01:43:39] Caller 6:  
-Maybe it wasn't a billion-dollar project. It could have just been an empty can. If NASA's as compartmentalized as it's supposed to be, there might not have been anything in there, and they could have diverted the funds somewhere else to some other technology.
+Maybe it wasn't a $1 billion project. It could have just been an empty can. If NASA's as compartmentalized as it's supposed to be, there might not have been anything in there, and they could have diverted the funds somewhere else to some other technology.
 
 [01:43:53] Art Bell:  
 Well, that's a lot of conjecture. It's as your conjecture is as good as anybody else's.

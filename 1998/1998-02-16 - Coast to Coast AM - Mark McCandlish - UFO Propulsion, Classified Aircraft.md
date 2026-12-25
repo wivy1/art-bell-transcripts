@@ -59,7 +59,7 @@ Well, the general estimate that I've heard from a number of my sources indicates
 Thirty years. Yeah. Thirty years. I can barely imagine, in my wildest imagination, what thirty years would do aircraft design. Maybe you can't imagine. Maybe you know.
 
 [00:17:19] Mark McCandlish:  
-Well, you know, you have to understand that there are a lot of compartmentalizations that occur within the Defense Department. Different companies, different programs, different experiments, and when you get various committees that come together and say, "Gee, you know, we've got this great project over here that's yielded fifty percent more lift out of the same kind of wing as we were using on an F-106 in 1973, and it reduces the drag on the aircraft by twenty percent.
+Well, you know, you have to understand that there are a lot of compartmentalizations that occur within the Defense Department. Different companies, different programs, different experiments, and when you get various committees that come together and say, "Gee, you know, we've got this great project over here that's yielded 50% more lift out of the same kind of wing as we were using on an F-106 in 1973, and it reduces the drag on the aircraft by 20%.
 
 [00:17:48] Art Bell:  
 Wow,
@@ -563,7 +563,7 @@ The net effect was they were seeing about a two and a half percent reduction in 
 Do you believe that you have the materials that you would need to actually construct a working model of a propulsion system that would defy gravity?
 
 [01:15:56] Mark McCandlish:  
-Well, actually, as it turns out, this kind of goes back to Art's Parts. You may remember Linda Moulton Howe's discussion about this laminated material that was made up of 200 micron thin layers of a magnesium zinc alloy that was 97 percent magnesium and three percent zinc.
+Well, actually, as it turns out, this kind of goes back to Art's Parts. You may remember Linda Moulton Howe's discussion about this laminated material that was made up of 200 micron thin layers of a magnesium zinc alloy that was 97% magnesium and 3% zinc.
 
 [01:16:17] Art Bell:  
 Of course,
