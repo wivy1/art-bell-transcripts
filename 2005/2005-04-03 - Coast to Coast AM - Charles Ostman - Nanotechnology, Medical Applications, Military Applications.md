@@ -933,10 +933,10 @@ Much like I'd like a much more precise answer. I I've got I've got a one year wa
 It might last forever. Just depends on how how often you have to charge it and how how severe the discharge process is.
 
 [01:14:40] Art Bell:  
-Well, for one thing, I don't charge watch batteries. I throw them away. Well,
+Well, for one thing, I don't charge watch batteries. I throw them away.
 
 [01:14:43] Charles Ostman:  
-I understand that, and perhaps I'm using a somewhat bad analogy. I was referring more to a car battery, actually.
+Well, I understand that, and perhaps I'm using a somewhat bad analogy. I was referring more to a car battery, actually.
 
 [01:14:48] Art Bell:  
 Okay.
@@ -954,10 +954,10 @@ The weight would be much smaller. You could recharge the battery many, many time
 How far away from that might we be?
 
 [01:15:23] Charles Ostman:  
-I would say realistically five to seven years, roughly. And again, it's especially in cars, and this may be a difficult answer, but to try to implement any kind of a major change in an automotive assembly line process, it takes about ten years to go from prototype to field test to market survey to eventually. No,
+I would say realistically five to seven years, roughly. And again, it's especially in cars, and this may be a difficult answer, but to try to implement any kind of a major change in an automotive assembly line process, it takes about ten years to go from prototype to field test to market survey to eventually-
 
 [01:15:42] Art Bell:  
-I think I was asking about how far the battery itself-the creation of a nanotechnological battery.
+No, I think I was asking about how far the battery itself-the creation of a nanotechnological battery.
 
 [01:15:50] Charles Ostman:  
 There are several companies working on them as we speak. I'm probably going to be a little bit hesitant to give you an exact answer, but I would say, from what I can understand, probably about five to seven years when you start seeing commercial prototypes.
@@ -1014,10 +1014,10 @@ And that goes back about two or three years, as far as I know.
 Two or three years.
 
 [01:18:42] Charles Ostman:  
-The first prototypes that I read
+The first prototypes that I read about.
 
 [01:18:44] Art Bell:  
-About. Well, I you see, you just know the military would not just be interested in something like that. They would be fanatically.
+Well, I you see, you just know the military would not just be interested in something like that. They would be fanatically.
 
 [01:18:53] Charles Ostman:  
 Oh, they're they're funding it big time. In fact, there's something at MIT called the Soldier of the Future Project, which it's on public domain, so you can download the website yourself. But basically, the the tip of the iceberg of this kind of stuff you can find there. Examples of it, and I in fact personally have spoken at a number of sort of DARPA related conferences, and they ask specific questions about certain areas, and I've given answers. But I mean, there's a lot of this going on. I think the Homeland Security concept being presented to the general public may hasten actually a lot of this stuff getting out to the general world, which I think would be a good thing. I mean, in terms of things that can detect biohazards, smart clothing that can be protective, and you know things of that nature. I can see this moving in the fast path pretty quickly.
@@ -1032,10 +1032,10 @@ Well, that's a that's a tricky question, and I will try to answer it to the best
 So, Black Project money really is a scientist's best friend.
 
 [01:20:25] Charles Ostman:  
-In a sense, yes. And look, I'm not pro-military exactly, but I do understand the requirement, and I can sort of understand the justification. So, there's as well
+In a sense, yes. And look, I'm not pro-military exactly, but I do understand the requirement, and I can sort of understand the justification. So, there's-
 
 [01:20:34] Art Bell:  
-As the facts of life.
+As well as the facts of life.
 
 [01:20:36] Charles Ostman:  
 It's the facts of life that is true.
@@ -1242,10 +1242,10 @@ Maybe not the whole aircraft, but certain key components. If you knew what chemi
 Well, it wouldn't take many key components to.
 
 [01:34:42] Charles Ostman:  
-That's exactly right. The more complex system, the more fragile it becomes. That's exactly right. And so imagine now, especially organic materials, the rubbers and the plastics and all these special materials for the gaskets and all that kind
+That's exactly right. The more complex system, the more fragile it becomes. That's exactly right. And so imagine now, especially organic materials, the rubbers and the plastics and all these special materials for the gaskets and all that kind of thing.
 
 [01:34:55] Art Bell:  
-Of thing. Of course.
+Of course.
 
 [01:34:55] Charles Ostman:  
 If you let loose the right kind of sort of quasi-viral component, like nano devices, I'll just throw it out as a word, that could instantaneously begin to dissolve these or break these things down to the point where they rupture or fail. Yes, that would be exactly the target goal. The problem with this idea is, I'm sure many people are thinking is well, wait a second. That may sound good for a theoretical battlefield concept, but what if the stuff sort of gets loose or just
@@ -1281,10 +1281,16 @@ Yeah.
 Very sad and very telling example of a failure sort. Okay, so evolutionary challenge.
 
 [01:37:13] Art Bell:  
-So we've established what what they're doing over there right now. They they surely are not going to be particularly careful if they start. What's China doing with nanotechnology? And they're doing
+So we've established what what they're doing over there right now. They they surely are not going to be particularly careful if they start. What's China doing with nanotechnology? Anything?
 
 [01:37:24] Charles Ostman:  
-A lot. Oh, a lot. They're spending big money on this, and in fact, you know, I live right just down the street from the University of California in Berkeley, and I can tell you, just from personal knowledge, I would say probably 15% of the population there, at least if not more, is from Asia, and the vast majority of these students are in you know chemistry, physics, and sort of different tangential areas of nanotechnology. And if you look at the publications of papers, if you look at the technical documents that come on the various trade journals and scientific journals, an ever increasing number coming right out of China or certainly out of Chinese nationals, who of course will go back to China once they finish their education here,
+They're doing a lot.
+
+[01:37:25] Art Bell:  
+Oh, a lot.
+
+[01:37:26] Charles Ostman:  
+They're spending big money on this, and in fact, you know, I live right just down the street from the University of California in Berkeley, and I can tell you, just from personal knowledge, I would say probably 15% of the population there, at least if not more, is from Asia, and the vast majority of these students are in you know chemistry, physics, and sort of different tangential areas of nanotechnology. And if you look at the publications of papers, if you look at the technical documents that come on the various trade journals and scientific journals, an ever increasing number coming right out of China or certainly out of Chinese nationals, who of course will go back to China once they finish their education here,
 
 [01:38:00] Art Bell:  
 And
@@ -1332,10 +1338,10 @@ I think it's something to be concerned about, not tomorrow, but maybe in five or
 Sure.
 
 [01:39:32] Charles Ostman:  
-If you look at, for instance, the nuclear threat, which is all when I was engaged in Star Wars projects myself personally, that was the big deal. We were afraid of incoming, you know, rockets from Russia, that kind
+If you look at, for instance, the nuclear threat, which is all when I was engaged in Star Wars projects myself personally, that was the big deal. We were afraid of incoming, you know, rockets from Russia, that kind of thing.
 
 [01:39:42] Art Bell:  
-Of thing. Yes.
+Yes.
 
 [01:39:43] Charles Ostman:  
 So we were designing particle beams and lasers and that kind of stuff to deal with it. Okay, fine. At least there was a kind of a simpler world. We knew what the enemy was. We knew what they were going to do. We had some ways to kind of wrap it.
@@ -1356,10 +1362,16 @@ I agree with you, Art. I think there's a lot. I mean, we we can only guess that.
 I mean, it's not like we had it all down pat before we went to war with Iraq.
 
 [01:40:26] Charles Ostman:  
-I agree with you, Art. I we're on the same page, and that and that's a good metaphor to suggest how far off our intelligence really can be, and there we were going for something kind of simple, you know, big chemistry, big nuclear, that kind of stuff. This new generation of stuff could literally be hidden away anywhere, and so this is going to be a very difficult thing to keep track of. I
+I agree with you, Art. I we're on the same page, and that and that's a good metaphor to suggest how far off our intelligence really can be, and there we were going for something kind of simple, you know, big chemistry, big nuclear, that kind of stuff. This new generation of stuff could literally be hidden away anywhere, and so this is going to be a very difficult thing to keep track of. I agree.
 
 [01:40:46] Art Bell:  
-Agree. Yes, nanotechnology is something that can be done in a little lab way underground. Absolutely, and it doesn't radiate that I know of.
+Yes, nanotechnology is something that can be done in a little lab way underground.
+
+[01:40:52] Charles Ostman:  
+Absolutely.
+
+[01:40:53] Art Bell:  
+And it doesn't radiate that I know of.
 
 [01:40:55] Charles Ostman:  
 Correct. You're correct. That's right.
@@ -1371,10 +1383,16 @@ So there's no real way to trace it as as we might nuclear devices.
 Exactly right. That was that was the point I was trying to make, and you said that very well.
 
 [01:41:04] Art Bell:  
-All right. The first thing you talked about was selective disassembly, or no? it was the second thing. I'm sorry. What was the
+All right. The first thing you talked about was selective disassembly, or no? it was the second thing. I'm sorry. What was the first thing?
 
 [01:41:09] Charles Ostman:  
-First? From proteomic targeting is the other one. What is that? Okay. Well, this is more of a nanobiology world, but the two sort of overlap, and proteomic targeting. This is one of those interesting examples where it could be a spectacular medical breakthrough. It could be a horrible weapon. It both come at the same time. So here's how this really works. And in fact, oddly enough, just to give you some background, I spoke with Dr. Ken Alibek, who I think you've had on your show before. He was the supreme director of bio weapon development for the Soviet Union before he defected in '94, and he wrote a book called Biohazard, which goes into great detail about the Soviet program at the time. But to kind of give a background, the original theme of biowarfare was to create horrible microbes that could do awful things, basically by modifying existing microbes that would be released into the general population. Proteomic targeting says that you make a much more selective microorganism that goes for some specific genetic traits.
+Proteomic targeting is the other one.
+
+[01:41:11] Art Bell:  
+What is that?
+
+[01:41:12] Charles Ostman:  
+Okay. Well, this is more of a nanobiology world, but the two sort of overlap, and proteomic targeting. This is one of those interesting examples where it could be a spectacular medical breakthrough. It could be a horrible weapon. It both come at the same time. So here's how this really works. And in fact, oddly enough, just to give you some background, I spoke with Dr. Ken Alibek, who I think you've had on your show before. He was the supreme director of bio weapon development for the Soviet Union before he defected in '94, and he wrote a book called Biohazard, which goes into great detail about the Soviet program at the time. But to kind of give a background, the original theme of biowarfare was to create horrible microbes that could do awful things, basically by modifying existing microbes that would be released into the general population. Proteomic targeting says that you make a much more selective microorganism that goes for some specific genetic traits.
 
 [01:42:03] Art Bell:  
 For example,
@@ -1835,10 +1853,10 @@ Well, let me try a different a different approach. One of the areas that I think
 Wait, back up.
 
 [02:09:29] Charles Ostman:  
-Okay, I'm
+Okay, I'm sorry.
 
 [02:09:30] Art Bell:  
-Sorry. A fellow who has a chip in his brain. We're talking about something now.
+A fellow who has a chip in his brain. We're talking about something now.
 
 [02:09:35] Charles Ostman:  
 Yes, yeah, it's in the daily news. Now this has been going for years. He's just the most recent version of this that's been publicly talked about.
@@ -1868,10 +1886,10 @@ Really?
 Yeah, absolutely.
 
 [02:10:10] Art Bell:  
-Well, if he can do that, then why can't a fighter pilot control when to fire a Hellfire missile? As
+Well, if he can do that, then why can't a fighter pilot control when to fire a Hellfire missile?
 
 [02:10:17] Charles Ostman:  
-In, as in the film Firefox. You're right on the right path. In fact, Wright-Patterson Air Force Base. I'm not kidding at all. Was trying this back in the late 80s, and I can explain more about that if you wish.
+As in, as in the film Firefox. You're right on the right path. In fact, Wright-Patterson Air Force Base. I'm not kidding at all. Was trying this back in the late 80s, and I can explain more about that if you wish.
 
 [02:10:26] Art Bell:  
 You're telling me? All right, hold on, Charles. We're at the top of the hour. Why not? Huh? A pilot sitting with well, what does he even need a heads-up display for? That's just in front of his brain. And he goes Fox One. Before you can even, or just as quickly as you can think it, or as quickly as he can think it, and it's all over. I'm Art Bell.
@@ -1973,13 +1991,13 @@ Okay. Hey, thank you, Art, for letting me come on your show here, Charles. I bel
 As for Tesla, no, I understand. As for Nikola Tesla, I think Tesla was right on the mark, and I think that he was horribly mistreated. His records were seized by the government, and a lot of controversy exists about what he had done or not done. Is a huge potentialness as a kind of a quick snapshot of that. You know, you recall when the space shuttle had the tether experiment; they towed a large line a couple miles long behind the space shuttle, and they collected so much electricity they were astonished. They was way beyond what they expected. In fact, the line kind of blew up because it had too much current.
 
 [02:22:23] Art Bell:  
-They
+Mm-hmm.
 
 [02:22:24] Charles Ostman:  
-Canceled the program. I
+They canceled the program. Hmm. I wonder why.
 
 [02:22:26] Art Bell:  
-Wonder why. Yes, I do too. Everybody, including myself, sat straight up, eyes wide open, when that happened, and said, "Oh my God!" But on the other side, as you point out, gosh, they canceled the program. They didn't give it another thought, publicly.
+I wonder why. Yes, I do too. Everybody, including myself, sat straight up, eyes wide open, when that happened, and said, "Oh my God!" But on the other side, as you point out, gosh, they canceled the program. They didn't give it another thought, publicly.
 
 [02:22:43] Charles Ostman:  
 Well, you know, Art, in your own experience with your giant thirteen tower array, or how many towers you have there, and you were getting all this voltage that you couldn't understand, I think you tapped into something interesting, and I would just let it hang at that. That there's a lot to be said for this yet to be publicly made available.
@@ -2048,10 +2066,10 @@ Hear, hear,
 And of course that would be the ultimate target goal. Now, how close are we to this? Obviously, depends on the kind of surgery and the kind of operation, but certainly people are talking about it. And a lot of the companies who are kind of migrating this direction, I'm just going to throw a guess out there: maybe 10, 12 years from that, you might see something along these lines that would begin to appear. All right,
 
 [02:26:27] Art Bell:  
-Let me give you a good one. I mentioned cracked ribs. To get a bypass, baby, they crack your ribs. Oh, I
+Let me give you a good one. I mentioned cracked ribs. To get a bypass, baby, they crack your ribs.
 
 [02:26:34] Charles Ostman:  
-Believe you, sir.
+Oh, I believe you, sir.
 
 [02:26:34] Art Bell:  
 Okay, so bypass is done because arteries or whatever are plugged up.
@@ -2087,10 +2105,10 @@ Assist with, for example, body temperature regulation in environments, in place 
 Well, I'm not sure I can address that question, but I would like to address a sort of a parallel area of interest that I'm personally fascinated by, and that is the use of consciousness as a instrument of influence.
 
 [02:28:09] Art Bell:  
-Elizabeth
+Hmm.
 
 [02:28:10] Charles Ostman:  
-Targ, as you probably know, recently passed away, which is very sad. But she was a medical doctor and PhD who spent many years of her life researching this exact phenomenon in a very technical kind of way. She's the daughter of Russell Targ, who's quite well known as well.
+Elizabeth Targ, as you probably know, recently passed away, which is very sad. But she was a medical doctor and PhD who spent many years of her life researching this exact phenomenon in a very technical kind of way. She's the daughter of Russell Targ, who's quite well known as well.
 
 [02:28:22] Art Bell:  
 Of course.
@@ -2177,19 +2195,19 @@ Oh well, bingo.
 Well, and by that I mean by hackers and by not only by hackers and how that might be involved because, but also by nature, be it massive power storms and referencing your show on climate change and all that, and if magnetism might have a part to play in that.
 
 [02:30:28] Art Bell:  
-All right. Well, we're all over the place. Let's go back to where you began. Could we get something from nanotechnology that would be, I don't know, like a, I don't know, a housefly, something as small as a housefly? I'm
+All right. Well, we're all over the place. Let's go back to where you began. Could we get something from nanotechnology that would be, I don't know, like a, I don't know, a housefly, something as small as a housefly?
 
 [02:30:42] Charles Ostman:  
-Not making this up. I swear this is true. There actually is a product RoboFly. I'm not kidding.
+Art, I'm not making this up. I swear this is true. There actually is a product RoboFly. I'm not kidding.
 
 [02:30:46] Art Bell:  
 RoboFly.
 
 [02:30:47] Charles Ostman:  
-Correct. So the the well, I'm now stepping to some gray zones. I
+Correct. So the the well, I'm now stepping to some gray zones I probably shouldn't go into.
 
 [02:30:52] Art Bell:  
-Probably should go into. Oh no! Go right ahead.
+Oh no! Go right ahead.
 
 [02:30:54] Charles Ostman:  
 Well, okay. This is what's been published. I'll just put it that way. The Army Department of the Army, particularly, was very interested in mimicking biological behavior in creating kind of like artificial bugs, you know, flying things. And their earlier versions were like a large dragonfly, so they could fly around. It would have sensors. They would pick up things like biological things, for instance, that we but also have other kinds of detectors. And here at UC Berkeley, there was the RoboFly project, so like a smaller version of this. Now it got taken away and sent to Southern California, and I won't necessarily go into where it's gone to.
@@ -2419,13 +2437,13 @@ Okay. So nanotechnology that does make sense. I mean, it would make a stronger, 
 Hopefully not. But yes, the whole idea of having a material that would hold up under the bombardment of nuclear fission over time-that's exactly what you're looking for.
 
 [02:44:50] Art Bell:  
-Because I I know they've they've dumped these containers out the back of trucks. They've had train collisions, but they have not yet encountered an angry woman in high heels. No
+Because I I know they've they've dumped these containers out the back of trucks. They've had train collisions, but they have not yet encountered an angry woman in high heels.
 
 [02:45:00] Charles Ostman:  
-Comment. West
+No comment.
 
 [02:45:01] Art Bell:  
-Of the Rockies, you're on the air with Charles Ostman.
+West of the Rockies, you're on the air with Charles Ostman.
 
 [02:45:04] Caller 26 (Charles):  
 Yes, I'm Charles on Kauai.
@@ -2545,28 +2563,28 @@ Okay, here I go. My name is Charles also. [unclear] calling from Miami, six ten.
 Yes.
 
 [02:48:59] Caller 28 (Charles):  
-These nano tubes, nano things that they could take a molecule
+These nano tubes, nano things that they could take a molecule apart?
 
 [02:49:04] Charles Ostman:  
-Apart. In some cases, yes. In fact, if you look at biology, that's what biology does all the time, and all we're trying to do is, in a sense, replicate a small portion of that process.
+In some cases, yes. In fact, if you look at biology, that's what biology does all the time, and all we're trying to do is, in a sense, replicate a small portion of that process.
 
 [02:49:13] Caller 28 (Charles):  
 What I'm thinking is maybe they could get all this radioactive material and change it into platinum and gold.
 
 [02:49:20] Charles Ostman:  
-I have a story for you, and you'll appreciate this. In 1976, at Lawrence Laboratory, we changed lead into gold. I'm not making this up. This really happened. However, there's a small caveat. In order to do this, we had to accelerate. Well, it's a long story, but we had to use a combination of a linear accelerator and a cyclotron to to pre-accelerate particles so we could sort of smash open the nuclei of the lead particle or lead atoms to make them into gold. The problem with that process is that the energy expended was about thirty thousand dollars per gram, or roughly there. However, however, if one went to a superconductive acceleration platform, which is very much in the possibility of today's world, there could come a time where you really could reconstruct elements to suit a desired goal. And certainly, not maybe not so much gold. That's a sort of a class by itself, but other materials which are much rarer, specialized metals that are used for all kinds of alloys and so forth. Excuse me. Could there be a way? I mean, right now our only choice is to dig holes in the ground and smelt metal, and that's kind of a damaging process, and it's also very limited. If we think oil is a problem, wait until we run out of other more precious materials like vanadium or cobalt, etc., which is very important for a number of reasons. So, could we, in a sense, fabricate these elements
+I have a story for you, and you'll appreciate this. In 1976, at Lawrence Laboratory, we changed lead into gold. I'm not making this up. This really happened. However, there's a small caveat. In order to do this, we had to accelerate. Well, it's a long story, but we had to use a combination of a linear accelerator and a cyclotron to to pre-accelerate particles so we could sort of smash open the nuclei of the lead particle or lead atoms to make them into gold. The problem with that process is that the energy expended was about thirty thousand dollars per gram, or roughly there. However, however, if one went to a superconductive acceleration platform, which is very much in the possibility of today's world, there could come a time where you really could reconstruct elements to suit a desired goal. And certainly, not maybe not so much gold. That's a sort of a class by itself, but other materials which are much rarer, specialized metals that are used for all kinds of alloys and so forth. Excuse me. Could there be a way? I mean, right now our only choice is to dig holes in the ground and smelt metal, and that's kind of a damaging process, and it's also very limited. If we think oil is a problem, wait until we run out of other more precious materials like vanadium or cobalt, etc., which is very important for a number of reasons. So, could we, in a sense, fabricate these elements-
 
 [02:50:32] Art Bell:  
-By
+All right.
 
 [02:50:33] Charles Ostman:  
-Manipulating the nuclei of atoms? Yes, we could.
+By manipulating the nuclei of atoms? Yes, we could.
 
 [02:50:35] Art Bell:  
-If we could get the
+Apparently so.
 
 [02:50:36] Charles Ostman:  
-Energy cost down. That's exactly right.
+If we could get the energy cost down. That's exactly right.
 
 [02:50:38] Art Bell:  
 Charles, let me ask you kind of an overall question, and I-I was sort of joking at the bottom of the hour, but it's really not a joke. If-if I want an absolute honest guess here, across the private sector and across the government sector, what percentage of nanotechnology development is public information versus secret information.
@@ -2575,22 +2593,22 @@ Charles, let me ask you kind of an overall question, and I-I was sort of joking 
 Boy, that's a tough question. I'm trying to give you an honest answer. I'm not sure I have one exactly, but I would say.
 
 [02:51:10] Art Bell:  
-A guess. That's what I'm asking. Probably half and
+A guess. That's what I'm asking. An honest guess.
 
 [02:51:12] Charles Ostman:  
-Half, roughly.
+Probably half and half, roughly.
 
 [02:51:13] Art Bell:  
 Half and half.
 
 [02:51:14] Charles Ostman:  
-Yeah, I would
+Yeah, I would say roughly.
 
 [02:51:15] Art Bell:  
-Say roughly. Very generous, actually. That's
+Very generous, actually.
 
 [02:51:16] Charles Ostman:  
-Just my guess. That's just a guess.
+That's just my guess. That's just a guess.
 
 [02:51:19] Art Bell:  
 All right, international line. You're on the air with Charles Ostman. Hello. Hello. Hello.
@@ -2616,17 +2634,11 @@ Charles, we're running out of time, but I've got one final question: Is there an
 [02:52:45] Charles Ostman:  
 Wow. Well, I would think that on the sort of dark side, if you want to call it that,
 
-[02:52:52] Caller 30:  
-The
+[02:52:52] Art Bell:  
+Oh.
 
 [02:52:52] Charles Ostman:  
-Whole HAARP idea-if we could, I want
-
-[02:52:56] Caller 30:  
-To
-
-[02:52:56] Charles Ostman:  
-Say this carefully-if one dramatically changed the power density of these transmitters, oh, all kinds of things could happen, and that could be a good or a bad thing.
+The whole HAARP idea-if we could, I want to say this carefully-if one dramatically changed the power density of these transmitters, oh, all kinds of things could happen, and that could be a good or a bad thing.
 
 [02:53:06] Art Bell:  
 Are you admitting that you understand that HAARP is being used for climate modification? I would say I'll

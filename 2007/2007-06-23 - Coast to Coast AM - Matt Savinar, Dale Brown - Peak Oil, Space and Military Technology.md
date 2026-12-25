@@ -865,7 +865,7 @@ Second, he's going to have a little bit of trouble golfing in thirty foot of sno
 [02:09:06] Dale Brown:  
 Just just three weeks ago we had two inches of snow up here.
 
-[02:09:09] Unknown Speaker 1:  
+[02:09:09] Dale Brown:  
 Crazy.
 
 [02:09:13] Caller 1 (Bruce):  

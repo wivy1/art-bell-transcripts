@@ -1624,10 +1624,10 @@ They actually said that to you.
 Those were the exact, those were almost verbatim the exact words they said. You know, we could find a drug lab on this property if you get my drift. You know, very easily.
 
 [01:07:48] Art Bell:  
-All right, Mel. Let's take a few calls, see if anybody has any ideas. I- this one has me stumped. East of the Rockies, you're on the air with Mel.
+All right, Mel. Let's take a few calls, see if anybody has any ideas. I- this one has me stumped. East of the Rockies, you're on the air with Mel. Hello. Hello there.
 
-[01:07:56] Caller 12 (Robert):  
-Hello. Hello there. Yes, this is Robert in Milwaukee.
+[01:07:59] Caller 12 (Robert):  
+Yes, this is Robert in Milwaukee.
 
 [01:08:03] Art Bell:  
 Hi, Robert.

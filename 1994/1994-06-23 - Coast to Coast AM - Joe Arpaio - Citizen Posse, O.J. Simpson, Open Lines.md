@@ -819,7 +819,13 @@ Well, wait a minute. I turned the mayor down. I turned the mayor down because he
 Now the mayor really wants my help. I'm on the 35th Avenue. I call it the 35th Parallel. One side is Phoenix, the other side is the county. If she wants my help, she asked me to come down to Van Buren to clean up the prostitutes. I'm willing to go east and clean up the gangs. So-
 
 [00:49:23] Caller 10 (Gary):  
-See, I was misinformed then because the paper didn't. That's right. They didn't tell the story that you had to have a deputy with a posse, right?
+See, I was misinformed then because the paper didn't.
+
+[00:49:27] Joe Arpaio:  
+That's right.
+
+[00:49:27] Caller 10 (Gary):  
+They didn't tell the story that you had to have a deputy with a posse, right?
 
 [00:49:32] Joe Arpaio:  
 Although the papers sometimes mislead the public.
@@ -1388,7 +1394,13 @@ Hey, this is Mike. I'm listening in New Orleans.
 Hi, Mike.
 
 [01:34:17] Caller 20 (Mike):  
-I was talking to a lieutenant with the New Orleans Police Department tonight. Right. He has a theory about what happened with O.J. He thinks that somebody was following that guy around, you know, like he had some kind of lover or something.
+I was talking to a lieutenant with the New Orleans Police Department tonight.
+
+[01:34:21] Art Bell:  
+Right.
+
+[01:34:22] Caller 20 (Mike):  
+He has a theory about what happened with O.J. He thinks that somebody was following that guy around, you know, like he had some kind of lover or something.
 
 [01:34:32] Art Bell:  
 You mean, you mean following Goldman around?
@@ -2243,7 +2255,13 @@ Yes, sir. Yes.
 Well, I was- just last night you asked the question if you thought a celebrity could be convicted or condemned to the death sentence, and didn't you state that you didn't think a celebrity could be?
 
 [02:09:20] Art Bell:  
-Well, CNN asked that question during a Crossfire: could we actually execute a celebrity? Right. At first, I thought- that's right, I did, and then I started thinking about it, and the answer might be, no, we can't.
+Well, CNN asked that question during a Crossfire: could we actually execute a celebrity?
+
+[02:09:26] Caller 32 (The Human Catalyst):  
+Right.
+
+[02:09:26] Art Bell:  
+At first, I thought- that's right, I did, and then I started thinking about it, and the answer might be, no, we can't.
 
 [02:09:33] Caller 32 (The Human Catalyst):  
 So wouldn't that- I mean, that's not my main thing against the death penalty, but as a liberal, of course, I'm 100% against it. Oh. But wouldn't that argue that if you can't execute a celebrity, then why should anyone else be able to be executed?

@@ -176,10 +176,10 @@ Well, fine. Let's hear it. Everybody wants to know. Telstar 401, a major geosync
 Well, it didn't break, and it didn't get hit by a meteoroid. It was decommissioned. It was not decommissioned by anybody that we know. And so when we when we find things like that, very enigmatic and extremely interesting. In this case, I hate to use the word. I'm loath to use it, but it was a UFO that decommissioned Telstar 401. And what my company does for living is to put together all of the science, engineering, and technical data that allowed that to happen. And so we recreate the event, the way, and we establish how the satellite was decommissioned, exactly what happened, and what the perpetrators in this case
 
 [00:27:14] Art Bell:  
-Were. They were they angry at the Fox programming carried on it? I
+Were. They were they angry at the Fox programming carried on it?
 
 [00:27:18] Ed Dames:  
-Don't know. We actually did not look. We were so surprised that there was a an ovoid vehicle or ovoid object that was associated with decommissioning. It was an artificial object that was actually alien. We were so surprised that we just stopped and we'll pick it up another
+I don't know. We actually did not look. We were so surprised that there was a an ovoid vehicle or ovoid object that was associated with decommissioning. It was an artificial object that was actually alien. We were so surprised that we just stopped and we'll pick it up another
 
 [00:27:35] Art Bell:  
 Day. Decommissioned. When you say decommissioned,
@@ -308,13 +308,13 @@ When did when did you do this one?
 Oh, we did this back last year in October, and we presented the results at an international UFO conference in Dusseldorf, Germany.
 
 [00:37:23] Art Bell:  
-Well, somehow the news didn't make it here. I'm
+Well, somehow the news didn't make it here.
 
 [00:37:26] Ed Dames:  
-Sorry about
+I'm sorry about that.
 
 [00:37:26] Art Bell:  
-That. I don't recall you're mentioning it.
+I don't recall you're mentioning it.
 
 [00:37:28] Ed Dames:  
 I'll I'll put the I'll put the work up. I'll have Joni Dourif put the work up on the website so people can see exactly how that hoax was perpetrated.
@@ -1942,10 +1942,10 @@ Yes.
 The workers that go to work in those plants there are very low salary, and sometimes they don't get paid at all. So you can imagine what maintenance is like, or preventative maintenance maintenance on reactors in Bulgaria, when people don't show up for work. There is no maintenance, much less operation. They're going to go, and you're going to have a number of mini Chernobyls. so lots of uninhabitable regions. We have problems here too that that aren't talked about in America.
 
 [02:33:54] Art Bell:  
-Yes, I
+Yes, I know.
 
 [02:33:54] Ed Dames:  
-Know. The Navy dumps old reactor cores in the Salmon River. The Lost River sinks, and the Lost River sinks. The plumes of radioactivity seep down into the Salmon River, so the Salmon River has become hot since oh since 1950. The Salmon River flows into the Columbia. The Columbia flows past Hanford. So if you're a child growing up along the Columbia River, you might expect some thyroid problems. Let me tell
+The Navy dumps old reactor cores in the Salmon River. The Lost River sinks, and the Lost River sinks. The plumes of radioactivity seep down into the Salmon River, so the Salmon River has become hot since oh since 1950. The Salmon River flows into the Columbia. The Columbia flows past Hanford. So if you're a child growing up along the Columbia River, you might expect some thyroid problems. Let me tell
 
 [02:34:24] Art Bell:  
 You, anybody who really does study what's going on with the environment right now? Really, even a shallow look and doesn't end up angry, red faced, angry is not paying attention. First time caller line, you're on the air with Ed Dames. Hi.

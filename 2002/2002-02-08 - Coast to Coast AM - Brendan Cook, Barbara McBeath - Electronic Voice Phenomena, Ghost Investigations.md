@@ -1729,10 +1729,10 @@ Habit is it? Is that how you would now describe it? A habit?
 No, it's a it's really serious research, and we would love to have the opportunity to go to some locations around the world that have reported haunting activity, some of the most haunted ones that are known. But since we are funding ourselves, we probably will not ever have a chance to. But you know, it's a serious research for us, and we put in as much time into this as we do our regular jobs.
 
 [02:11:24] Art Bell:  
-I believe me, I understand. If not more, no doubt, because I'm sure you do it on weekends too. All right, I'd like to go to the phones. We haven't had a chance to allow enough people to ask you enough questions about all of this. It is fascinating work or hobby. First time caller on the line. You're on the air with Brendan Cook and Barbara McBeath.
+I believe me, I understand. If not more, no doubt, because I'm sure you do it on weekends too. All right, I'd like to go to the phones. We haven't had a chance to allow enough people to ask you enough questions about all of this. It is fascinating work or hobby. First time caller on the line. You're on the air with Brendan Cook and Barbara McBeath. Hi.
 
 [02:11:43] Caller 7:  
-Hi. Hi. How you doing?
+Hi. How you doing?
 
 [02:11:44] Art Bell:  
 Okay. Where are you, sir?
@@ -2347,7 +2347,13 @@ Yes, exactly.
 Sure. Okay. Very good. East of the Rockies, you're on the air with the GIS Group. Hello.
 
 [02:47:22] Caller 18 (Lawrence):  
-Hello. Hello. Yes, my name is Lawrence from Austin, Texas.
+Hello.
+
+[02:47:23] Art Bell:  
+Hello.
+
+[02:47:23] Caller 18 (Lawrence):  
+Yes, my name is Lawrence from Austin, Texas.
 
 [02:47:26] Art Bell:  
 Yes, sir.

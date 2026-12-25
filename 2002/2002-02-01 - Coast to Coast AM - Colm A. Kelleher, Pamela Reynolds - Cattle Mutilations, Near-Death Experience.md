@@ -2936,7 +2936,13 @@ Mm-hmm.
 Okay, Keith, are you listening? `pamreynolds.com`. If you'd get that link up, please. Okay, to the phones very quickly. Wildcard line, you're on the air with Pam Reynolds. Hi.
 
 [02:40:13] Caller 5 (Stephanie) (recording):  
-Hello. Hello. Hi.
+Hello.
+
+[02:40:14] Art Bell (recording):  
+Hello.
+
+[02:40:15] Caller 5 (Stephanie) (recording):  
+Hi.
 
 [02:40:15] Art Bell (recording):  
 Yes, ma'am.

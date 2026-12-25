@@ -2527,7 +2527,13 @@ You never heard of that before, though, huh?
 No, other than I do recall looking at my sisters several times when I was younger and noticed absolute demonic looks in their eyes. It was usually followed by my getting clobbered by one of them. Yeah, but at times they looked a little demonic. First time caller line, you're on the air. Hello.
 
 [02:30:13] Caller 33 (Jeff):  
-Hello. Hello. Hi, Art.
+Hello.
+
+[02:30:13] Art Bell:  
+Hello.
+
+[02:30:13] Caller 33 (Jeff):  
+Hi, Art.
 
 [02:30:14] Art Bell:  
 Hi, sir.
@@ -2641,7 +2647,13 @@ Thanks a lot, Art.
 Take care. A triple axle loaded truck runs right over you, and you sort of get up and dust yourself off. That's amazing. Well, Wildcard Line, you're on the air. Hello.
 
 [02:36:41] Caller 35:  
-Hello. Hello. Let's see. Well, I have a few. When I was little, like when I was like three months old, and then when I was about a year, I was really sick, and they told my parents, you know, say goodbye. This is the last time you'll see her, because they thought I was going to die. And then.
+Hello.
+
+[02:36:41] Art Bell:  
+Hello.
+
+[02:36:43] Caller 35:  
+Let's see. Well, I have a few. When I was little, like when I was like three months old, and then when I was about a year, I was really sick, and they told my parents, you know, say goodbye. This is the last time you'll see her, because they thought I was going to die. And then.
 
 [02:36:57] Art Bell:  
 What was killing you?

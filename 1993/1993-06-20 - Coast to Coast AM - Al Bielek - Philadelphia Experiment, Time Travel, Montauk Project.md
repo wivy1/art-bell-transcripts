@@ -556,13 +556,13 @@ They opted for one more test, like the first test in 1940 that was successful. A
 So at that point, the Navy washed the hands of the whole project. Said we're scrapping it. Put the normal equipment on board the Eldridge, reactivated for war service. That was done. This was war service during '44 and '45. Sometime in '46, we put in mothballs, and remained there until 1951. I think it was '51 or '52 when it was turned over the Greek Navy as part of the group that was ships turned over to the Greek Navy by President Truman. It was renamed the Leon, and believe it or not, that ship is still in service in the Greek Navy today. We've had feedback on it in the last two months.
 
 [01:06:43] Art Bell:  
-That's an astounding story.
+That's an astounding story. So now, if I can.
 
-[01:06:46] Al Bielek:  
-So now, if I can.
+[01:06:47] Al Bielek:  
+What happened?
 
-[01:06:47] Art Bell:  
-What happened? That's right. What happened? You were on board. Where'd that ship go?
+[01:06:48] Art Bell:  
+That's right. What happened? You were on board. Where'd that ship go?
 
 [01:06:51] Al Bielek:  
 What happened to us? That is Duncan and I.

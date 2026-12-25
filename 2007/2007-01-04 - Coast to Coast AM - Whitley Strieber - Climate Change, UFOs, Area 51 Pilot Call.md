@@ -1141,7 +1141,7 @@ Plane.
 [02:27:10] Caller 13 (Stan):  
 Yeah, and they have all cardboard. Yeah, well, Navy, but they have all kinds of electronics for you know detecting stuff.
 
-[02:27:18] Unknown Speaker 1:  
+[02:27:18] Whitley Strieber:  
 Right.
 
 [02:27:18] Caller 13 (Stan):  

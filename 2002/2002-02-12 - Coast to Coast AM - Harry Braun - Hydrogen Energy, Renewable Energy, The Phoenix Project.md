@@ -315,10 +315,10 @@ Right.
 And I stopped, and it hit me, and it just-it was from the inside out. I just turned like to an iceberg, and it-it moved through me, and when it left me, you just there was the hair stood up all over my body. It was something else.
 
 [00:27:30] Art Bell:  
-Oh, better you than me. I very much appreciate the story, sir. I don't know. Entities moving through you. I don't know for sure that represents exactly what we just heard. It could be he walked into a room and there were entities there, and he could have hit a cold room. That you know, there are cold rooms, but I'm not sure how you would really know an entity had moved through you unless you had some visualization of it. Otherwise, how can you be sure of the effect? It could have been an effect on you that did not involve something moving through you. The idea of an entity moving through me gives me the GBS. East of the Rockies, you're on the air.
+Oh, better you than me. I very much appreciate the story, sir. I don't know. Entities moving through you. I don't know for sure that represents exactly what we just heard. It could be he walked into a room and there were entities there, and he could have hit a cold room. That you know, there are cold rooms, but I'm not sure how you would really know an entity had moved through you unless you had some visualization of it. Otherwise, how can you be sure of the effect? It could have been an effect on you that did not involve something moving through you. The idea of an entity moving through me gives me the GBS. East of the Rockies, you're on the air. Hello. Hello.
 
-[00:28:16] Caller 6 (Chris):  
-Hello. Hello. Yeah. Hello.
+[00:28:18] Caller 6 (Chris):  
+Yeah. Hello.
 
 [00:28:19] Art Bell:  
 Hi. Turn your radio off, please.
@@ -1875,7 +1875,13 @@ Or the military costs, and if we have a fair accounting system, and only the Con
 All right, all right. I want to turn you over to the audience now, West of the Rockies. Hello there. Turn your radio off, please. You're on the air with Harry Braun. Hello.
 
 [01:59:03] Caller 10 (James):  
-Hello. Yes, sir. I didn't know which line I was on.
+Hello.
+
+[01:59:04] Art Bell:  
+Yes, sir.
+
+[01:59:05] Caller 10 (James):  
+I didn't know which line I was on.
 
 [01:59:07] Art Bell:  
 Well, now you know it's you.
@@ -1917,7 +1923,13 @@ It's an easy deal for banks to do. The wind machines... It's not like financing 
 Well, if the banks will go for it, then again, I think you're probably on to something here. First-time caller line, you're on the air with Harry Braun. Hello.
 
 [02:03:07] Caller 11:  
-Hello. Hello. Hi. How are you doing?
+Hello.
+
+[02:03:07] Art Bell:  
+Hello.
+
+[02:03:08] Caller 11:  
+Hi. How are you doing?
 
 [02:03:08] Art Bell:  
 Okay.

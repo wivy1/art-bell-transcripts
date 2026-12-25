@@ -1944,13 +1944,13 @@ That's the one, all right.
 Okay, now he said that guy you had on there didn't know what he was talking about. That, that person that you mentioned tonight.
 
 [01:42:13] Art Bell:  
-March.
+Mark?
 
 [01:42:14] Caller 30:  
-I
+I don't remember.
 
 [01:42:15] Art Bell:  
-Don't. Mark, Mark McCandlish.
+Mark, Mark McCandlish?
 
 [01:42:16] Caller 30:  
 Yeah, McCandlish.
@@ -2993,10 +2993,10 @@ We had a beautiful February, but March has come in like a lamb. We'll see. We'll
 Well, maybe, maybe we'll clone March, and you'll have March and April.
 
 [02:17:21] Caller 45:  
-Well, I'd rather clone February. Anyhow, you you really like do you do
+Well, I'd rather clone February. Anyhow-
 
 [02:17:26] Art Bell:  
-You like the very cold weather?
+You you really like, do you do you like the very cold weather?
 
 [02:17:28] Caller 45:  
 As a matter of fact, I don't mind it cold. I just hate it when it goes up and down and up and down. One day it's minus thirty, next day it's minus sixty, next day it's plus two, and you find out your body can't figure out what temperature it is, and I get sick. I'd rather have it like minus forty all winter.
@@ -3062,10 +3062,10 @@ Or heart? Well, I asked that very question of my Loyola-I can't say that Loyola 
 But here's a future ad. Years 2002, the Art Bell, the Art Bell show. Absolutely fresh organs. You got. Grown of your very own. That's right. Grown in our lab in Southern Kentucky, stored fresh for you until you need a fresh organ of choice.
 
 [02:19:52] Art Bell:  
-That's
+That's right.
 
 [02:19:53] Caller 45:  
-Right. For only $100,000 plus shipping to the hospital of your choice.
+For only $100,000 plus shipping to the hospital of your choice.
 
 [02:19:57] Art Bell:  
 Next day.

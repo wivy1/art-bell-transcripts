@@ -191,7 +191,7 @@ Yes. How does that happen? Well, how independent can all these media outlets be 
 [00:34:47] Art Bell:  
 Yeah.
 
-[00:34:48] Unknown Speaker 1:  
+[00:34:48] Steven M. Greer:  
 Yeah.
 
 [00:34:48] Art Bell:  

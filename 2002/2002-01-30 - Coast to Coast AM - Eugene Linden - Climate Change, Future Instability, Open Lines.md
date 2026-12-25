@@ -170,10 +170,10 @@ You're welcome.
 Thanks for cheering me up. You know, I really suspect, for various reasons, that I won't take you through right now for your own safety. That is probably true. It is probably true, but there is no alternative to wearing headphones when you do this job. You have to wear headphones. Tough. Job related, whatever.
 
 [00:25:18] Art Bell:  
-East of the Rockies, you're on the air.
+East of the Rockies, you're on the air. Hello.
 
 [00:25:22] Caller 2 (Tyler):  
-Hello. Hello, Art.
+Hello, Art.
 
 [00:25:23] Art Bell:  
 Yes, hi.
@@ -242,10 +242,10 @@ Yeah, it's very true. The branches are falling so rapidly that you go outside an
 I would imagine so. Sure, the weight of the ice would bring them down. I've seen that happen. But it's not so much that that can happen because that's normal, but that it happens where it happens, when it happens, is the key to all of this. As a matter of fact, the guest that I've got coming on tonight is going to talk about this stuff. He's Eugene Linden, and this is exactly the kind of trail we're going to go down. What's going on with the climate, and we'll see what Eugene Linden's take on it is. In fact, he can talk about all kinds of things. The climate will be one of them. Animal intelligence is going to be another one. So it's going to be very, very, very interesting.
 
 [00:27:24] Art Bell:  
-West of the Rockies, you are on the air.
+West of the Rockies, you are on the air. Hello.
 
 [00:27:26] Caller 3 (Bruce):  
-Hello. Hello, Art.
+Hello, Art.
 
 [00:27:27] Art Bell:  
 Hi.

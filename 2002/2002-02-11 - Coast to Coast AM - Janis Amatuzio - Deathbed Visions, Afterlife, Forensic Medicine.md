@@ -1264,7 +1264,13 @@ Those really are. There's certainly more than meets the eye here, isn't there? Y
 Yes, we are. First-time caller line, you're on the air with Dr. Janis Amatuzio.
 
 [02:08:38] Caller 8 (David):  
-Hello. Hello. Hi. This is David in Devore, California.
+Hello.
+
+[02:08:39] Art Bell:  
+Hello.
+
+[02:08:39] Caller 8 (David):  
+Hi. This is David in Devore, California.
 
 [02:08:42] Art Bell:  
 Hi, David.

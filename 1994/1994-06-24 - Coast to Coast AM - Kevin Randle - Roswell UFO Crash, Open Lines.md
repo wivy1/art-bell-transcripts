@@ -3005,10 +3005,10 @@ That's right, and if it goes through, then his crime, his crime bill is not goin
 I I hope not. And can I- just thought of something. Can you imagine the fit he must have with Stephanopoulos like he normally has over this?
 
 [03:07:59] Art Bell:  
-Yes. Yeah.
+Yes. Yeah, I imagine he's lashing or even caning Stephanopoulos on, on a regular basis for all of this.
 
-[03:08:01] Caller 41 (Jose):  
-I imagine he's lashing or even caning Stephanopoulos on, on a regular basis for all of this. Oh, gosh, that's funny.
+[03:08:09] Caller 41 (Jose):  
+Oh, gosh, that's funny.
 
 [03:08:10] Art Bell:  
 Did you hear what, what he said? What the big guy said yesterday? Yeah.

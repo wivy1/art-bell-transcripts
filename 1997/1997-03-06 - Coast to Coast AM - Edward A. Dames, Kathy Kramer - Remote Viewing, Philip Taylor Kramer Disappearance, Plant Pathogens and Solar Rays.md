@@ -850,10 +850,10 @@ And that's why we're running into this problem.
 How hard are you working on it?
 
 [01:38:04] Edward A. Dames:  
-Well, not as much as we will be working much harder, very fast, because we've solved this survival this food problem. We've identified the food source, and we're very happy about that. So now, we after we we promulgate that information and give it to whoever wants it. You know, for free, by the way. There's no newsletter that you have to buy. We're posting on our website, and we we provide it to anyone that wants. I'm
+Well, not as much as we will be working much harder, very fast, because we've solved this survival this food problem. We've identified the food source, and we're very happy about that. So now, we after we we promulgate that information and give it to whoever wants it. You know, for free, by the way. There's no newsletter that you have to buy. We're posting on our website, and we we provide it to anyone that wants.
 
 [01:38:30] Art Bell:  
-Sorry. What is the name of that algae again?
+I'm sorry. What is the name of that algae again?
 
 [01:38:32] Edward A. Dames:  
 It is a green algae. I'll be talking a lot about it. And this particular one is is called Chlorella.
@@ -1558,10 +1558,10 @@ No, you're putting words in my mouth. I just allow me to finish what I'm saying.
 Please do.
 
 [02:25:48] Caller 10:  
-This is spelled out in great detail in a book called Defrauding America, written by Rodney Stich, who was a former investigator. I
+This is spelled out in great detail in a book called Defrauding America, written by Rodney Stich, who was a former investigator.
 
 [02:25:56] Art Bell:  
-Know. I know about Mr. Stich. Yes.
+I know. I know about Mr. Stich. Yes.
 
 [02:25:58] Caller 10:  
 Would you have him on your show? Art?
@@ -1600,10 +1600,10 @@ Hello, this is PJ from Denver, Colorado.
 PJ, you're going to have to speak up good and loud for us.
 
 [02:27:07] Caller 11 (PJ):  
-Sure, Ed. Thanks for coming on, and please keep on coming on because you challenge people to think. I'm Catholic, and there are a couple of Catholic prophecies that say one from Medjugorje, Croatia, and one from Garabandal, Spain, which says there's going to be a major spiritual event in which mankind will feel this change throughout throughout the world and inside of each man, and that there is going to be a permanent sign left either in Garabandal, Spain, where people can come to see this change. And my question is, could this remote viewing that you're seeing of this phenomenal change be the same thing that these visionaries in Medjugorje and Garabandal are predicting? I, I
+Sure, Ed. Thanks for coming on, and please keep on coming on because you challenge people to think. I'm Catholic, and there are a couple of Catholic prophecies that say one from Medjugorje, Croatia, and one from Garabandal, Spain, which says there's going to be a major spiritual event in which mankind will feel this change throughout throughout the world and inside of each man, and that there is going to be a permanent sign left either in Garabandal, Spain, where people can come to see this change. And my question is, could this remote viewing that you're seeing of this phenomenal change be the same thing that these visionaries in Medjugorje and Garabandal are predicting?
 
 [02:27:54] Edward A. Dames:  
-Am not directly or indirectly familiar with. I know about the events in Medjugorje, but I'm not familiar with the one in Spain. And all I can say is that that is close to anything that I know right now, because I just don't know how to put my finger on this. It is a permanent change. It is immediate. It's felt globally, and that's as good a call as as any.
+I, I am not directly or indirectly familiar with. I know about the events in Medjugorje, but I'm not familiar with the one in Spain. And all I can say is that that is close to anything that I know right now, because I just don't know how to put my finger on this. It is a permanent change. It is immediate. It's felt globally, and that's as good a call as as any.
 
 [02:28:18] Art Bell:  
 All right, let me hit you with one close to that, Ed, and that is, biblical scholars would be familiar with the term wormwood, which is something that would poison a substantial portion of the earth, would it be unreasonable to compare your cylindrical object headed toward Earth to wormwood?

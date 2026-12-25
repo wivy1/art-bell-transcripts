@@ -1136,7 +1136,13 @@ It certainly is. Good morning, everybody, and thank you, Brien Marie in San Fran
 On the toll-free line, you're on the air. Good morning.
 
 [01:06:31] Caller 16:  
-Art? Yes, Mr. Bell. Hi.
+Art?
+
+[01:06:31] Art Bell:  
+Yes.
+
+[01:06:32] Caller 16:  
+Mr. Bell. Hi.
 
 [01:06:34] Art Bell:  
 Hello.
@@ -1210,7 +1216,13 @@ They do, flying through the air. And I'm used to seeing, like, normal military-c
 Why?
 
 [01:09:05] Caller 16:  
-Why? Yeah. Well-
+Why?
+
+[01:09:06] Art Bell:  
+Yeah.
+
+[01:09:07] Caller 16:  
+Well-
 
 [01:09:08] Art Bell:  
 I mean, flat black is- Have you ever thought about it? It's great at night.

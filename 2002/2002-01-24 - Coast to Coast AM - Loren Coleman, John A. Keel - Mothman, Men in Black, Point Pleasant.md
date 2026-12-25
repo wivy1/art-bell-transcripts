@@ -32,7 +32,13 @@ I'll tell you to me when you listen to those words. There, the Doors are singing
 We've got to say, advertising really works. You know, they've really been promoting Rose Red. We've got an ad running here all the time now. Rose Red, Rose Red. It's on the front of TV Guide, and I've got to say it works. I now have made up my mind. I have to see Rose Red, Stephen King's big blowout scary thing on TV. I'm going to see it for sure. So there you are. Advertising works. Even sitting here listening to my own ads, it works. It finally made me want to see this. I saw it on TV Guide, and I thought, finally, oh, you know, this does sound weird. So I guess I'll watch Rose Red. And I almost even believe the IRS loves me. I don't know if I'm there yet. East of the Rockies, you're on the air. Hello.
 
 [00:29:52] Caller 1:  
-Hello. Hello. Mark, I was listening to Mark Hazlewood the other night about the Tenth Planet.
+Hello.
+
+[00:29:52] Art Bell:  
+Hello.
+
+[00:29:53] Caller 1:  
+Mark, I was listening to Mark Hazlewood the other night about the Tenth Planet.
 
 [00:29:59] Art Bell:  
 The Tenth Planet, yes.
@@ -2189,7 +2195,13 @@ My guest is the author of The Mothman Prophecies, John A. Keel. If you have a qu
 As I said, the advertising works, and I'm obviously going to see that movie, as I am going to see the Mothman prophecies. Once again, here is John A. Keel. It is now going on five o'clock back in New York, a man whose blood has been drained by doing interview after interview has spent nearly three hours with us now, and soon the sun will be coming up where you are, John. Oh, they've got a lot of you know. Anyway, here we go. Better not say that. First time caller line, you're on the air with John A. Keel. Hello.
 
 [02:51:17] Caller 8:  
-Hi. Hi. Hi. Yeah, I have sort of a question, I guess, for your guest tonight.
+Hi.
+
+[02:51:18] Art Bell:  
+Hi.
+
+[02:51:18] Caller 8:  
+Hi. Yeah, I have sort of a question, I guess, for your guest tonight.
 
 [02:51:22] Art Bell:  
 All right.

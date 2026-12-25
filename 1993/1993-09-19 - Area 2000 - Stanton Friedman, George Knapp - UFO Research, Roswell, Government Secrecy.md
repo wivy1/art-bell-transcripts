@@ -1073,7 +1073,13 @@ I don't understand that. Why do you say that?
 Because theoretically, you can't go past.
 
 [01:37:26] Stanton Friedman:  
-I don't understand that. Huh? I don't understand that. If you're coming from 37 light years away and you're capable of getting close to the speed of light, it doesn't take that long to get here.
+I don't understand that.
+
+[01:37:28] Caller 8:  
+Huh?
+
+[01:37:29] Stanton Friedman:  
+I don't understand that. If you're coming from 37 light years away and you're capable of getting close to the speed of light, it doesn't take that long to get here.
 
 [01:37:37] Caller 8:  
 But all you can do is shrink time down to a minute fraction. But still, any amount of time, by the nature of time, they still have to be in the future.

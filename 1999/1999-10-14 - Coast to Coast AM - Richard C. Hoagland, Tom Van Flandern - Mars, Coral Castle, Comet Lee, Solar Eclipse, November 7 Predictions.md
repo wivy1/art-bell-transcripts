@@ -212,7 +212,7 @@ Is that possible, Tom? In your opinion?
 Yes, to a certain degree. But, uh.
 
 [03:14:27] Richard C. Hoagland:  
-Then it is not beyond the realm of possibility that the conventional civilian community would not know of these objects, and the insiders in the Pent, in the military, would have a line. In that vein, Stephen Greer, who has been on your show many times, and who I know very well.
+Then it is not beyond the realm of possibility that the conventional civilian community would not know of these objects, and the insiders in the Pent, in the military, would have a line. In that vein, Steven Greer, who has been on your show many times, and who I know very well.
 
 [03:14:47] Art Bell:  
 Yes.
@@ -230,8 +230,8 @@ And he gave you a very tentative positive response.
 I know.
 
 [03:15:06] Richard C. Hoagland:  
-I found out a few days ago from a correspondent who called me from Rome, that Stephen and Robert Dean were at a conference in Rome earlier this year in April, about a month after my heart attack. So I was not paying attention at that point to anything. And apparently, Stephen Greer, in the open conference said there were three objects headed this way, obviously from his Pentagon contacts. Now my question to everyone, and to Stephen, and to you, is why didn't he tell you this the other night? Why didn't he tell me when I met with him in San Francisco, and why hasn't he talked about this openly in any conference in this country?
+I found out a few days ago from a correspondent who called me from Rome, that Steven and Robert Dean were at a conference in Rome earlier this year in April, about a month after my heart attack. So I was not paying attention at that point to anything. And apparently, Steven Greer, in the open conference said there were three objects headed this way, obviously from his Pentagon contacts. Now my question to everyone, and to Steven, and to you, is why didn't he tell you this the other night? Why didn't he tell me when I met with him in San Francisco, and why hasn't he talked about this openly in any conference in this country?
 
 [03:15:53] Art Bell:  
-All right. We'll let all that hang in the air and we'll let Stephen answer it. By the way, switching topics again because we can't go any further with this. I mean, not really, not until we get some substantive answers and we vet this gentleman who we've been talking to.
+All right. We'll let all that hang in the air and we'll let Steven answer it. By the way, switching topics again because we can't go any further with this. I mean, not really, not until we get some substantive answers and we vet this gentleman who we've been talking to.
 

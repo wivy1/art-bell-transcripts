@@ -955,7 +955,13 @@ All right.
 A lot of people in Phoenix obviously have discovered the fact that we are here. Hello there, on the wild card line, you're on the air.
 
 [00:47:39] Caller 14:  
-Art Bell. Yes. Hi. What time is it there?
+Art Bell?
+
+[00:47:40] Art Bell:  
+Yes.
+
+[00:47:40] Caller 14:  
+Hi. What time is it there?
 
 [00:47:42] Art Bell:  
 What time is it here? It's ten after one in the morning on the West Coast.
@@ -1120,7 +1126,13 @@ Second. All right, listen on the air, please. Secondhand smoking, secondhand smo
 
 Because of his campaign promise to cut the budget, remember the budget deficit. Ronald Reagan formed the Grace Commission back in the early 1980s. The commission's task was to uncover government waste at every level to report back to the president and Congress on how to cut spending. Well, they did that. The Grace Commission discovered that taxpayers' money was going for everything from $436 hammers to funding a study to find out the average length of airline stewardesses' noses. Why would they want to know the average length of an airline stewardess's nose?
 
-On the toll-free line, you're on the air. Hello? You're wasting money by not talking. We're waiting. Hello? Yes, hello. You are there.
+On the toll-free line, you're on the air. Hello? You're wasting money by not talking. We're waiting.
+
+[00:58:34] Caller 17:  
+Hello?
+
+[00:58:35] Art Bell:  
+Yes, hello. You are there.
 
 [00:58:37] Caller 17:  
 Hello, Art.
@@ -3942,7 +3954,13 @@ I think it sounds wonderful. Anyway, could I also speak to Dreamland?
 Yes, sure.
 
 [02:43:21] Caller 51 (Greta):  
-Okay, I heard your Dreamland last night. Yes. And a week ago.
+Okay, I heard your Dreamland last night.
+
+[02:43:24] Art Bell:  
+Yes.
+
+[02:43:24] Caller 51 (Greta):  
+And a week ago.
 
 [02:43:26] Art Bell:  
 Yes.

@@ -1310,7 +1310,13 @@ Yeah, I understand. I think the thing that's really striking about this is where
 Oh, there's a good point.
 
 [01:23:56] Caller 15:  
-Where's Pat Schroeder? Yes. Where's our lovely Patty Murray up here from Seattle?
+Where's Pat Schroeder?
+
+[01:23:57] Art Bell:  
+Yes.
+
+[01:23:58] Caller 15:  
+Where's our lovely Patty Murray up here from Seattle?
 
 [01:24:01] Art Bell:  
 Now there, you've got a wonderful point. Wonderful point. Where's NOW? Why isn't NOW outraged? Look at Bob Packwood saying things like, "In the fish rots from the head down."
@@ -1881,7 +1887,13 @@ I wanted to talk about the gun control on the so-called assault weapon ban.
 Right.
 
 [01:47:52] Caller 21 (Denise):  
-And everybody's saying that these weapons are made to kill people and not for hunting. Right. And unfortunately, I think that's exactly the point. According to the framers of the Constitution, that we have weapons that are able to protect us from tyranny, and I think too that we need to look at this not as a gun rights issue, but as a constitutional.
+And everybody's saying that these weapons are made to kill people and not for hunting.
+
+[01:47:57] Art Bell:  
+Right.
+
+[01:47:57] Caller 21 (Denise):  
+And unfortunately, I think that's exactly the point. According to the framers of the Constitution, that we have weapons that are able to protect us from tyranny, and I think too that we need to look at this not as a gun rights issue, but as a constitutional.
 
 [01:48:13] Unknown Speaker 5:  
 No,
@@ -2676,7 +2688,19 @@ Incredible. What needs absolutely incredible? Yeah, yeah. I was mesmerized. I wa
 
 The reason I called, I was trying to get through for that debate. I boy, you know, I the thing that kind of bugged me about the argument is all they were arguing about is well, you shouldn't ban them because the clips. You shouldn't ban them because of this. Well, what about the reasons? I think what's more important is the reasons why we need these guns. And everybody keeps saying you don't need them, you don't need them.
 
-But I think if anybody took a little bit of time to study a little bit of history beyond just this country, because we all know that this country is a baby; it's only two hundred years old. Right. You know, and you look at the world and go back five hundred, a thousand years. This been a crazy place for a long time. That's right. And anybody that thinks that we don't need to be armed as a citizenry to take care of ourselves in the event that some crazy thing and it's going to happen.
+But I think if anybody took a little bit of time to study a little bit of history beyond just this country, because we all know that this country is a baby; it's only two hundred years old.
+
+[02:19:50] Art Bell:  
+Right.
+
+[02:19:50] Caller 34 (James):  
+You know, and you look at the world and go back five hundred, a thousand years. This been a crazy place for a long time.
+
+[02:19:55] Art Bell:  
+That's right.
+
+[02:19:56] Caller 34 (James):  
+And anybody that thinks that we don't need to be armed as a citizenry to take care of ourselves in the event that some crazy thing and it's going to happen.
 
 [02:20:04] Art Bell:  
 Boy, are you right? And even Wayne LaPierre, somebody that I respect, even though I'm angry because he hasn't come on the program. When he argues this, he talks about hunting. He talks about shooting competition. He talks about all kinds of things, and he hardly ever mentions the Second Amendment right.
@@ -4040,13 +4064,25 @@ Oh, definitely,
 Sure. All right, thank you very much, sir. I agree, it is conceivable. Of course, it is. It could be brought on by any number of things, even a march on Washington. Wildcard line, you're on the air. Hello.
 
 [03:18:33] Caller 57 (Charles):  
-Hi. Hi. Talking to me, Charles.
+Hi.
+
+[03:18:33] Art Bell:  
+Hi.
+
+[03:18:33] Caller 57 (Charles):  
+Talking to me, Charles.
 
 [03:18:34] Art Bell:  
 Yes, Charles.
 
 [03:18:35] Caller 57 (Charles):  
-Great. Couple points during that interesting debate. One of the people said that there was nothing to fear from the government about, or they made a point. What do they have to fear about these taking these guns away? Right. When the government starts taking things away from people, that is instant cause to fear.
+Great. Couple points during that interesting debate. One of the people said that there was nothing to fear from the government about, or they made a point. What do they have to fear about these taking these guns away?
+
+[03:18:50] Art Bell:  
+Right.
+
+[03:18:51] Caller 57 (Charles):  
+When the government starts taking things away from people, that is instant cause to fear.
 
 [03:18:56] Art Bell:  
 It is. Yes.

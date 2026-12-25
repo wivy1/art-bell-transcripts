@@ -1079,10 +1079,10 @@ I mean, I've read, I've never seen it, nor have I investigated it. But I've read
 Well, in the case he mentioned of the radio station in Tennessee, I interviewed the manager of that station, and they had to end up, by the way, moving the radio station. Some really odd things happened, and there were electromagnetic pulses that destroyed the phone equipment, all almost all the electronic equipment of the station and some adjacent businesses. Birds were actually brought out of midair, George, which were burned to a crisp. I mean, we had pictures of birds with their wings mostly burned off that just virtually fell out of the clear sky when this pulse hit, and that's what he was talking about. So, so birds, very interesting. West of the Rockies, you're on the air with George Zeiler. Hi.
 
 [01:45:56] Caller 10:  
-Hello. Hello.
+Hello.
 
 [01:45:56] Art Bell:  
-Where are you?
+Hello. Where are you?
 
 [01:45:57] Caller 10:  
 I'm in Apple Valley.

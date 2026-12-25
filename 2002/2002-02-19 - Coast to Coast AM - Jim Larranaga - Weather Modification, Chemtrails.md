@@ -928,7 +928,13 @@ Sure.
 It'd be very very interesting to what to see what they think of all of this right now. Let's find out. First-time caller line, you're on the air with Jim Larranaga. Hi.
 
 [01:38:21] Caller 6:  
-Hello. Hello. Hi. Two things. I'm calling from Winnipeg.
+Hello.
+
+[01:38:21] Art Bell:  
+Hello.
+
+[01:38:22] Caller 6:  
+Hi. Two things. I'm calling from Winnipeg.
 
 [01:38:25] Art Bell:  
 Yes, sir.
@@ -979,10 +985,10 @@ They're busily denying all of that.
 Yeah, but you know, so I think there is some impact. I don't know how one would measure that, especially with regard to the weather. But I think humans can only take so much of that kind of radiation. When I was a kid, they first came out with microwave ovens. They said, "Don't stand in front of it." You know, it was the kind thing you put in your kitchen, but you couldn't stand in front of it. And maybe the technology is better today, and you can stand in front of them. But I think those things all give off, and we as humans eventually it's going to have an impact on us.
 
 [01:42:33] Art Bell:  
-Well, we know that non-smoking cancer-related deaths are up by hundreds of percent for both men and women in the last thirty years. It might be the ozone depletion; it might be some other environmental factor. We have no way of knowing, but cancer rates are up by hundreds of percent. That's nothing to sneeze at. Wildcard line, you're on the air with Art Bell and Jim Larranaga.
+Well, we know that non-smoking cancer-related deaths are up by hundreds of percent for both men and women in the last thirty years. It might be the ozone depletion; it might be some other environmental factor. We have no way of knowing, but cancer rates are up by hundreds of percent. That's nothing to sneeze at. Wildcard line, you're on the air with Art Bell and Jim Larranaga. Hi.
 
 [01:42:59] Caller 7:  
-Hi. Hello, Art.
+Hello, Art.
 
 [01:43:00] Art Bell:  
 Yes, sir.
@@ -1264,7 +1270,13 @@ I believe it. It feels that way here too.
 Okay, west of the Rockies, you're on the air with Jim Larranaga. Hi.
 
 [02:00:55] Caller 11:  
-Hello. Hello. Hey, how's it going?
+Hello.
+
+[02:00:55] Art Bell:  
+Hello.
+
+[02:00:56] Caller 11:  
+Hey, how's it going?
 
 [02:00:57] Art Bell:  
 Okay, sir.
@@ -1678,7 +1690,13 @@ Of course not. They didn't under MKUltra. They're not going to follow it then. T
 All right, sir. I appreciate the call and the observation. Thank you. First time caller line. You're on the air with Jim Larranaga and Art Bell. Good morning.
 
 [02:28:15] Caller 20:  
-Hi. Hi. I'm I live near Battle Creek, Michigan.
+Hi.
+
+[02:28:16] Art Bell:  
+Hi.
+
+[02:28:16] Caller 20:  
+I'm I live near Battle Creek, Michigan.
 
 [02:28:20] Art Bell:  
 Okay.

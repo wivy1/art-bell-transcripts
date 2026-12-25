@@ -2441,7 +2441,13 @@ Yeah, I just well, that may be, that may be, but I think what we will hear about
 I welcome the truth. Yes, whatever it is. Right. First time caller line, you're on the air with Michael C. Luckman. Hi.
 
 [02:39:51] Caller 21:  
-Hi. Hello. Hello. Yeah, I just want to address something. The two of you, indirectly, directly, I would say, called that guy a crackpot and a nut that said he was from Mars because you never addressed it.
+Hi. Hello.
+
+[02:39:52] Art Bell:  
+Hello.
+
+[02:39:53] Caller 21:  
+Yeah, I just want to address something. The two of you, indirectly, directly, I would say, called that guy a crackpot and a nut that said he was from Mars because you never addressed it.
 
 [02:40:08] Art Bell:  
 No, no, actually, we didn't. I said, you mean in the sense that you are a relative of, or they, you are relative of Martians, which is the way we began the program. I actually, as one of the first things I said, I think to Michael, do you mean that we are descended from Martians? He said yes. He said yes. So no.
@@ -2561,10 +2567,10 @@ I was wondering if he thought there was any connection between Sirius, the star,
 Well, I don't know. I mean, I'm familiar with somewhat with The Sirius Mystery, the book, and the Dogon tribe and stuff, but I just have no idea.
 
 [02:43:10] Art Bell:  
-Too much of a connection to try to make right now. Anyway, west of the Rockies, you're on the air with Michael C. Luckman.
+Too much of a connection to try to make right now. Anyway, west of the Rockies, you're on the air with Michael C. Luckman. Hello.
 
 [02:43:16] Caller 24 (Arnie):  
-Hello. Hello, Art.
+Hello, Art.
 
 [02:43:18] Art Bell:  
 Yes, sir.

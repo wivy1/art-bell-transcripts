@@ -1179,7 +1179,19 @@ The American government said, "No, do you?"
 And did they really? Did they come back and say, "No, we don't. Do you?"
 
 [01:11:51] Nick Pope:  
-Yeah. Oh. This was the interesting thing. Wow. The reason they were asking, of course, is because in places like Hudson Valley, they'd had sightings of these things as well. They were asking. They took the opportunity to ask if the Royal Air Force had had such a craft, and we just smiled and said, "Well, we wish we did."
+Yeah.
+
+[01:11:52] Art Bell:  
+Oh.
+
+[01:11:52] Nick Pope:  
+This was the interesting thing.
+
+[01:11:54] Art Bell:  
+Wow.
+
+[01:11:54] Nick Pope:  
+The reason they were asking, of course, is because in places like Hudson Valley, they'd had sightings of these things as well. They were asking. They took the opportunity to ask if the Royal Air Force had had such a craft, and we just smiled and said, "Well, we wish we did."
 
 [01:12:15] Art Bell:  
 Is that exchange public anywhere?
@@ -1212,10 +1224,10 @@ I don't think so. Having seen it personally, I do believe that the odds are very
 Yeah.
 
 [01:13:41] Art Bell:  
-And I laughed and laughed and laughed. I flew in C-130s, and of course, if it were that far over your head, it would rattle your teeth with the noise. Yeah,
+And I laughed and laughed and laughed. I flew in C-130s, and of course, if it were that far over your head, it would rattle your teeth with the noise.
 
 [01:13:48] Nick Pope:  
-Quiet.
+Yeah, quiet.
 
 [01:13:49] Art Bell:  
 Ha ha. And but that's what they said. It was a C-130 on a secret mission, Nick. That's embarrassing.

@@ -1103,10 +1103,16 @@ Well, listen, thank you so very much for your call. Maybe, maybe there are peopl
 
 Dr. Tenner taken away by unintended consequences. Hence we're in open lines, which is just fine. I've got an awful lot of information. Here's a story about a defendant who's claiming that his clone shot a youth, a 15-year-old youth. He didn't do it. He says his clone did it, and he claims that he was cloned when he was in the military. I'm serious. I'll have more in a moment. From Ottawa, Ohio, in another day of bizarre testimony, a Putnam County sheriff's deputy recounted how Marvin Martin II told him it was his clone, not him, who killed 15-year-old Charles Breckler. Now, listen to this. Deputy Harry Berger told the court he met with Mr. Martin and his parents several times between May 9th, when young Breckler was shot to death, and August 2nd, when Martin was arrested. Deputy said Mr. Martin claimed that he had been cloned three times when he was in the army, and that he and the clones were part of a death squad. Mr. Martin, 32 years of age now, of Continental, went on trial last week in Putnam County Common Pleas Court on charges of aggravated murder and aggravating menacing stemming from a December 2000 incident, which he allegedly fired a shot at Linda Breckler, the victim's mother, outside her home. He faces the death penalty if convicted of aggravated murder, and he is claiming that our military, the U.S. government, when he was in service, cloned him, and that there are two others of him out there, and that one of them obviously did this because he didn't.
 
-Now I have said for a very long time that I think we have already cloned. I think it's kind of a duh. Somebody somewhere has cloned experimentally, military, private lab somewhere working with a black budget. I don't know, but I'm certain. You know, in the death squad thing, would our military be interested in cloning for the purpose of creating the perfect universal soldier that could do wet work a very proficiently? Sure, they would. You know, our military, any military. Was that done in this particular case? Who knows? But that is his defense. That is his claim. That one of the clones the U.S. military created did this murder. He didn't. Wildcard line, you're on the air.
+Now I have said for a very long time that I think we have already cloned. I think it's kind of a duh. Somebody somewhere has cloned experimentally, military, private lab somewhere working with a black budget. I don't know, but I'm certain. You know, in the death squad thing, would our military be interested in cloning for the purpose of creating the perfect universal soldier that could do wet work a very proficiently? Sure, they would. You know, our military, any military. Was that done in this particular case? Who knows? But that is his defense. That is his claim. That one of the clones the U.S. military created did this murder. He didn't. Wildcard line, you're on the air. Hi.
 
 [01:24:16] Caller 5:  
-Hi. Hi. Hello. How you doing?
+Hi.
+
+[01:24:17] Art Bell:  
+Hello.
+
+[01:24:18] Caller 5:  
+How you doing?
 
 [01:24:19] Art Bell:  
 I'm doing.
@@ -1966,7 +1972,19 @@ Thank you very much.
 Take care. Wildcard line, you're on the air. Hello.
 
 [02:01:53] Caller 16:  
-Hello. Hello. Yeah, I just had two quick comments to make. Okay. Regarding the military man claiming that a clone committed a crime.
+Hello.
+
+[02:01:54] Art Bell:  
+Hello.
+
+[02:01:55] Caller 16:  
+Yeah, I just had two quick comments to make.
+
+[02:01:58] Art Bell:  
+Okay.
+
+[02:01:59] Caller 16:  
+Regarding the military man claiming that a clone committed a crime.
 
 [02:02:04] Art Bell:  
 Ah yes.

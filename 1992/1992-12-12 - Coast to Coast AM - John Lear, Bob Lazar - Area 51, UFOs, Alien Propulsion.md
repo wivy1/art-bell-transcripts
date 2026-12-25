@@ -2542,7 +2542,13 @@ No, is there not? No, see, how did you hear all that, John? Tell them what you k
 You know, it's just theory that supposedly the aliens refer to us in containers. Now, if by saying containers they mean that we contain the soul, then obviously they are doing experiments with the soul. And when you die, supposedly they collect the soul and they put it in another container. And I don't know that to be true.
 
 [03:28:43] Caller 27:  
-Well, see, I mean, I did hear you say that. I just is there anything I can read about that? I did.
+Well, see, I mean, I did hear you say that. I just is there anything I can read about that?
+
+[03:28:47] John Lear:  
+Pardon?
+
+[03:28:48] Caller 27:  
+I did.
 
 [03:28:49] Art Bell:  
 Is there anybody who's written anything good about this, John?
@@ -2575,10 +2581,10 @@ The other question was, is there any? I know this is all speculation and stuff. 
 I don't. I don't know anything about that.
 
 [03:29:25] Caller 27:  
-You never heard anybody talk about that? Right.
+You never heard anybody talk about that?
 
 [03:29:26] Art Bell:  
-Nor have I. Is that it, sir?
+Right. Nor have I. Is that it, sir?
 
 [03:29:28] Caller 27:  
 Yeah. Thanks.

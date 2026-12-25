@@ -569,10 +569,10 @@ Yeah, let me again go through with you. why you're willing? In other words, it i
 Well, there have been many threats against nuclear plants already, including the World Trade Center terrorist who trained 30 miles from Three Mile Island and threatened to attack nuclear targets with 150 suicide soldiers. They did a nighttime mock assault on an electrical substation at their training camp. The FBI knew about this within three weeks of the intrusion at Three Mile Island. The World Trade Center was bombed. The FBI did not contact Three Mile Island about the proximity of the training camp. Had they done so, as I requested, I wish that they had activated the contingency plan for truck bomb attacks, which the NRC required plants to come up with. Excuse me, wasn't a requirement. It was a suggestion in a generic letter that each plant should develop a contingency plan for truck bomb attacks. And when I found out about the training camp, I immediately called the NRC's Emergency Response Center and requested that they took all my information about the FBI raid on the camp, which took place in June of 1993, and they called me back 90 minutes later to state that the the information I had given them was accurate.
 
 [01:01:44] Art Bell:  
-Scott, I'd like to get phone lines open here shortly, but I would like to ask you a couple of things. One is what you know about Chernobyl. I've heard so many rumors. 60 Minutes did a really frightening program on what's going on inside that sarcophagus they've built over Chernobyl. What's going on there? Do you know? I
+Scott, I'd like to get phone lines open here shortly, but I would like to ask you a couple of things. One is what you know about Chernobyl. I've heard so many rumors. 60 Minutes did a really frightening program on what's going on inside that sarcophagus they've built over Chernobyl. What's going on there? Do you know?
 
 [01:02:29] Scott Portzline:  
-Don't know a great deal about it, but there's definitely a danger of the fuel melting and heating up and catching on fire and more releases. They're having troubles with the dust blowing out of the sarcophagus, and unfortunately, the Ukrainian government continues to hold this over our heads, asking us for more money. And they promise to shut down the other Chernobyl reactors. We give them money, then they reopen the reactors. And a friend of mine just did visit Chernobyl, and also a doctor from Penn State University visited Chernobyl, and she set off a radiation alarm when she came back to the United States. So it's a dangerous place to be.
+I don't know a great deal about it, but there's definitely a danger of the fuel melting and heating up and catching on fire and more releases. They're having troubles with the dust blowing out of the sarcophagus, and unfortunately, the Ukrainian government continues to hold this over our heads, asking us for more money. And they promise to shut down the other Chernobyl reactors. We give them money, then they reopen the reactors. And a friend of mine just did visit Chernobyl, and also a doctor from Penn State University visited Chernobyl, and she set off a radiation alarm when she came back to the United States. So it's a dangerous place to be.
 
 [01:03:14] Art Bell:  
 All right, not a good place to be, and something awful could still occur there. I'm much more concerned, though, about right here at home. Here's somebody who says, "Please ask your guests to comment on the following. It almost appears at times like our government seems to purposely allow these terrible things to occur in order to support crackdowns, which of course could result in calls for temporary, but never to be rescinded, infringements of our constitutional rights."
@@ -668,10 +668,10 @@ And I would like to talk about the Trojan nuclear power plant here that has been
 Ah, Pete, you're a real old hand at this. Turn your radio off, please.
 
 [01:10:59] Caller 4 (Pete):  
-Yeah, I'm sorry, my remote decided to die. The Trojan nuclear power plant was decommissioned a few years ago because of cracks in their fueling tubes, and they're now planning on taking the whole reactor, filling it with foam concrete and then shipping it by barge up to Hanford. Well, what I'm worried about is the fact that there's still almost certainly spent fuel rods in a cooling pool at the Trojan site that are ostensibly going to stay there because there's no site yet selected to ship any fuel rods to. Do
+Yeah, I'm sorry, my remote decided to die. The Trojan nuclear power plant was decommissioned a few years ago because of cracks in their fueling tubes, and they're now planning on taking the whole reactor, filling it with foam concrete and then shipping it by barge up to Hanford. Well, what I'm worried about is the fact that there's still almost certainly spent fuel rods in a cooling pool at the Trojan site that are ostensibly going to stay there because there's no site yet selected to ship any fuel rods to.
 
 [01:11:35] Art Bell:  
-You know what he's talking about?
+Do you know what he's talking about?
 
 [01:11:37] Scott Portzline:  
 Yeah, he's correct. The Yucca Mountain is not ready. The nuclear industry is the only industry that was allowed to build the house before they could design the outhouse. In other words, they couldn't come up with an explanation for what to do with the waste. And the spent fuel is very dirty and much more highly radioactive than brand new fuel units. There's been crashes of trucks carrying new fuel, and just last week there was a crash in Minnesota carrying a radioactive turbine diaphragm. And or no, that that was actually the blade from the turbine crashed right into a bridge. The crash that happened with the new fuel, the driver didn't even have a driver, a valid driver's license. So, I followed a just the last year I followed a truck hauling nuclear waste down Route 81 through Harrisburg in a 55 mile an hour zone, doing 72 miles per hour. Got all the license number on the cab, the trailer, everything I could get. Stopped a sheriff, reported it to the sheriff that he needs to catch up with this trucker and bring it in, reported it to the NRC and Department of Transportation. Never did find anybody who followed up on it.
@@ -1552,13 +1552,13 @@ Well, there she is. Hello.
 Hey, you know, you're not kidding about that telescope. They don't sneeze.
 
 [02:16:41] Art Bell:  
-That's
+That's right.
 
 [02:16:42] Caller 29:  
-Right. You're gone. That's
+You're gone.
 
 [02:16:43] Art Bell:  
-Right.
+That's right.
 
 [02:16:44] Caller 29:  
 I really hated that. That's why I gave it up. Really? Well, you know, I kept fumbling around in the dark. I would trip over my tripod, and and it was awful.

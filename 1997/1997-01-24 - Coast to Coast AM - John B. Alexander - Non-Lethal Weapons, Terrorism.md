@@ -1505,10 +1505,10 @@ And presumably, if that was a weapon of choice, you wouldn't have pilots subject
 No, you know what. And the problem with epilepsy is once triggered, is it's likely to continue. You have later episodes.
 
 [02:43:44] Art Bell:  
-I see. First, yeah, I
+I see. First-
 
 [02:43:45] John B. Alexander:  
-Don't want a pilot. I want to fly with a pilot who's epileptic.
+Yeah, I don't want a pilot. I want to fly with a pilot who's epileptic.
 
 [02:43:48] Art Bell:  
 Two of us. First time caller line. You're on the air with Doctor Alexander. Hello.

@@ -449,10 +449,10 @@ You were trying to get something.
 I think I was pushing away something.
 
 [00:30:04] Art Bell:  
-Okay. And
+Okay.
 
 [00:30:05] Caller 7:  
-What I was hoping is that you might be able to give me some ideas, or that your listeners might be able to help me, because I'm still suffering from this. My my muscle is totally pulled.
+And what I was hoping is that you might be able to give me some ideas, or that your listeners might be able to help me, because I'm still suffering from this. My my muscle is totally pulled.
 
 [00:30:17] Art Bell:  
 Well, you need a dream interpreter.
@@ -557,10 +557,10 @@ Exactly what I mean.
 After all, I did was throwing my my darn shoulder out of whack.
 
 [00:32:37] Art Bell:  
-That's that's really wild. It's
+That's that's really wild.
 
 [00:32:38] Caller 7:  
-Almost it's all it was almost as bad as actually I think I almost dislocated my shoulder.
+It's almost it's all it was almost as bad as actually I think I almost dislocated my shoulder.
 
 [00:32:44] Art Bell:  
 Nice. Well, as I was saying, I saw somebody earlier yesterday dislocate their shoulder, but they were in the NFL. Hey, what about that Green Bay? At least something to be happy about. International line, you're on the air. Where are you calling from, please?
@@ -680,10 +680,10 @@ No,
 You're not?
 
 [00:35:38] Caller 9:  
-I have. I have. I am not confirming or denying. In fact, I am very far from the Pacific right now. All I'm saying is, if you could just have your. If
+I have. I have. I am not confirming or denying. In fact, I am very far from the Pacific right now. All I'm saying is, if you could just have your-
 
 [00:35:49] Art Bell:  
-It would be true, you don't want it really out, right?
+If it would be true, you don't want it really out, right?
 
 [00:35:54] Caller 9:  
 Exactly.
@@ -878,10 +878,10 @@ Exactly. All right.
 So we began exchanging correspondence, and in July of 2001, Clif's web bot predicted a major world-changing event would occur.
 
 [00:47:43] Art Bell:  
-Web bot. Web
+Web bot.
 
 [00:47:44] George Ure:  
-Bots. Yeah, Clif, better explain.
+Web bots. Yeah, Clif, better explain.
 
 [00:47:46] Art Bell:  
 Yeah, all right. We better bring Clif in. Clif, hello.
@@ -1103,10 +1103,10 @@ When you have a big depression like the 30s, you you repudiate a lot of debt, an
 Yes.
 
 [01:00:28] George Ure:  
-And gets restructured, and and that's that got Clif thinking. Gee, there's there's more to this technology than picking the all time high of Microsoft within three
+And gets restructured, and and that's that got Clif thinking. Gee, there's there's more to this technology than picking the all time high of Microsoft within three weeks.
 
 [01:00:41] Art Bell:  
-Weeks. Well, okay, it's completely understandable why you two started down the path you did, and how you got together, and so I see how this has occurred. Well, this is the way a great deal of science happens. You know, they start out looking for one thing or at one thing, and stumble into something much, much bigger. When was it? When you had the aha moment when you said, " Hey, look at this! We've got a whole lot more here than you know the requested Microsoft information or whatever company you're looking at. We've got a whole lot more. What the hell is this? When was that?
+Well, okay, it's completely understandable why you two started down the path you did, and how you got together, and so I see how this has occurred. Well, this is the way a great deal of science happens. You know, they start out looking for one thing or at one thing, and stumble into something much, much bigger. When was it? When you had the aha moment when you said, " Hey, look at this! We've got a whole lot more here than you know the requested Microsoft information or whatever company you're looking at. We've got a whole lot more. What the hell is this? When was that?
 
 [01:01:20] Clif High:  
 That was really in June. Some things started changing.
@@ -1175,10 +1175,10 @@ Yeah.
 And so it becomes hard to pick out a specific, if you will.
 
 [01:11:40] Art Bell:  
-Okay. But even a general. I mean, how did you first discern the
+Okay. But even a general. I mean, how did you first discern-
 
 [01:11:47] Clif High:  
-Scary part? Was the very first thing I saw when I went on into the data set was that the core of it was the set of words that I had chosen previously to represent basically the moneyed interests of the planet-that is to say, how currency flows, et cetera-because that, of course, is an element of confidence, which is an element of economic indications.
+The scary part was the very first thing I saw when I went on into the data set was that the core of it was the set of words that I had chosen previously to represent basically the moneyed interests of the planet-that is to say, how currency flows, et cetera-because that, of course, is an element of confidence, which is an element of economic indications.
 
 [01:12:14] Art Bell:  
 Absolutely, yes.
@@ -1595,10 +1595,10 @@ Let me ask a question about the Chinese source code, if I could.
 Sure.
 
 [01:36:16] Art Bell:  
-Was there any way at all to decipher any aspect of that Chinese code? And if you sure it was
+Was there any way at all to decipher any aspect of that Chinese code? And if you-
 
 [01:36:23] Clif High:  
-Written in straight C.
+Sure, it was written in straight C.
 
 [01:36:24] Art Bell:  
 Yeah, and if you were able to, how similar an approach were you able to discern they were taking with regard to what you do?
@@ -1652,10 +1652,10 @@ And then the onslaught, I guess, huh? Correct. Was it your view that they were t
 No, that was not my that's not my opinion. I think that what they were attempting to do was to probe and see exactly what I was doing. It's relatively rare to encounter other intelligent agents on the net and to be able to see that your source code, for instance, in this case, was taken. So they must have been rather startled, just as I was, and so I think they were just more curious as to well, what's this guy doing?
 
 [01:41:17] Art Bell:  
-Yeah, I can imagine so. So you think the attacks then were aimed at? They were
+Yeah, I can imagine so. So you think the attacks then were aimed at-
 
 [01:41:22] Clif High:  
-Cracks. They were not
+They were cracks. They were not
 
 [01:41:23] Art Bell:  
 Cracks. They were trying to get information from your computer.
@@ -1664,10 +1664,10 @@ Cracks. They were trying to get information from your computer.
 Correct.
 
 [01:41:27] Art Bell:  
-These weren't like so they weren't like I'm sorry, like denial service attacks or anything like
+These weren't like so they weren't like I'm sorry, like denial service attacks or anything like that.
 
 [01:41:32] Clif High:  
-That. Oh, correct. There was nothing at all like that. They were attempting to probe and get in on specific IP ports. And see, I run for for a time. I was interested in doing security work, and I made a honeypot out of Prolog. And a honeypot is a thing that monitors your ports and pretends to be a particular operating system to sort of invite them in to see what they're going to attempt to do. So I could sit there and watch some of their attacks initially until I got bored with it.
+Oh, correct. There was nothing at all like that. They were attempting to probe and get in on specific IP ports. And see, I run for for a time. I was interested in doing security work, and I made a honeypot out of Prolog. And a honeypot is a thing that monitors your ports and pretends to be a particular operating system to sort of invite them in to see what they're going to attempt to do. So I could sit there and watch some of their attacks initially until I got bored with it.
 
 [01:41:54] Art Bell:  
 Well, what did their attacks? So their attacks told you that it was all an attempt to crack.
@@ -1922,10 +1922,10 @@ Might that not be part of the of the shorter economic cycle, George?
 Sure, sure, absolutely, absolutely. But but on the on on the longer timescale, one of the concerns we've had in the web bots outputs has been that they keep seeming to indicate that from November 2003 forward, and this goes back to some of our 2001 runs. There was some question about the relevance of the U.S. Fed and and the future of the overall global economy, and that's kind of worrisome stuff, especially now that since November the the decline of the dollar has picked up speed.
 
 [02:00:54] Art Bell:  
-It
+It has.
 
 [02:00:54] George Ure:  
-Has. I'm just just noticing, you know, you you had the thing from that gold group. We've had the price of gold trading just here in the the time your show's been on. We're only a buck twenty away from four twenty gold.
+I'm just just noticing, you know, you you had the thing from that gold group. We've had the price of gold trading just here in the the time your show's been on. We're only a buck twenty away from four twenty gold.
 
 [02:01:09] Art Bell:  
 Wow.

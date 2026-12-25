@@ -1051,7 +1051,13 @@ All right, thank you, Colin. It is true, Doctor. Here in the desert, we have a v
 Right.
 
 [01:37:04] Art Bell:  
-And some of it, of course, may be U.S. government. Who knows? Yes. But there are a disproportionate number of sightings. Wildcard line three. Good evening. You're on the air with Doctor Sprinkle. Where are you calling from?
+And some of it, of course, may be U.S. government. Who knows?
+
+[01:37:08] Leo Sprinkle:  
+Yes.
+
+[01:37:08] Art Bell:  
+But there are a disproportionate number of sightings. Wildcard line three. Good evening. You're on the air with Doctor Sprinkle. Where are you calling from?
 
 [01:37:15] Caller 3 (Fritz):  
 Good evening. This is Fritz from Los Angeles.
