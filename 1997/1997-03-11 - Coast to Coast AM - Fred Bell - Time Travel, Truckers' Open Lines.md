@@ -4318,7 +4318,7 @@ Well, what you do is you call up and you politely request it.
 Okay.
 
 [03:19:48] Art Bell:  
-And radio stations are responsive to people who call them and act nicely and just make a nice request. And usually, what you want to try to do is get through to the program director or the manager. Okay. And and just ask nicely.
+And radio stations are responsive to people who call them and act nicely and just make a nice request. And usually, what you want to try to do is get through to the program director or the manager. Okay. And just ask nicely.
 
 [03:20:05] Caller 58 (Brian):  
 All right. Thank you very much, Art.
@@ -4440,7 +4440,7 @@ There you are.
 But let me tell you one thing. I'll give you my opinion about Mister Bell. I think he's more convincing than Steve Gibbs. Do you agree or disagree with me?
 
 [03:23:40] Art Bell:  
-I am still considering Doctor Bell. I thought he was fascinating, and and so I'm sorry I can't be. You know, I'm thinking it over, so I can't be pinned down more than that right now. But I will render up to you my opinion. I am very thoughtful about Doctor Bell, and I do not dismiss him easily. And we may have him back. You know, it's one of those things that you listen and you digest and you you try and decide not easily. West of the Rockies, you're on the air. Hi.
+I am still considering Doctor Bell. I thought he was fascinating, and so I'm sorry I can't be. You know, I'm thinking it over, so I can't be pinned down more than that right now. But I will render up to you my opinion. I am very thoughtful about Doctor Bell, and I do not dismiss him easily. And we may have him back. You know, it's one of those things that you listen and you digest and you try and decide not easily. West of the Rockies, you're on the air. Hi.
 
 [03:24:20] Caller 61 (Italian Stallion):  
 Hi. This is the Italian Stallion.
