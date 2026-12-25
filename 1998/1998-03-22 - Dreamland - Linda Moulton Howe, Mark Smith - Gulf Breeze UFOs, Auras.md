@@ -767,7 +767,7 @@ To talk with Art Bell on Dreamland from the Kingdom of Nye, from east of the Roc
 It is, and my guest is Mark Smith. If you have questions for him, those are the numbers, and we're about to jump into the phones this hour, we'll get back to Mark in a moment. We're talking about auras. Now, back to Mark Smith. And if you have tried the experiment during the break and would love to and would like to report what you found, we'd love to hear from you. If you have questions about auras or anything else we've discussed this night, we'd love to hear from you. And we're about to go to the phones. Just a couple of questions for Mark. Mark, let's see if I can get you in trouble. Okay. And then I'll try and sell a few books for you because you've made a lot of sense to me. First of all, do animals have auras? Are you able to see an enhanced aura around, say, a dog or a cat?
 
 [01:22:43] Mark Smith:  
-Dogs and cats are kind of tough subjects. When they're still enough so that you can actually look at the aura, they tend to be their energy tends to drop, and it's a little bit more difficult to see. You can see the field. Seeing colors on animals is is a little bit tougher.
+Dogs and cats are kind of tough subjects. When they're still enough so that you can actually look at the aura, they tend to be their energy tends to drop, and it's a little bit more difficult to see. You can see the field. Seeing colors on animals is a little bit tougher.
 
 [01:22:59] Art Bell:  
 Do they have more of an aura than my desk?
@@ -875,10 +875,10 @@ That is a very good possibility. When you get when you're about to get ill, the 
 Now, what you discern in the simple test you gave us as the auric color, if somebody actually manages to see color, is not in any way influenced by the color of the garment they have on.
 
 [01:35:04] Mark Smith:  
-Color of clothing is unimportant. What the clothing is. Well,
+Color of clothing is unimportant. What the clothing is.
 
 [01:35:07] Art Bell:  
-That destroys. That destroys the argument of those who will say you're just mixing your peripheral vision and seeing a blur, and you're seeing some color left over from it. If that were true, then you would see a blurring in your peripheral vision of the color they were wearing, wouldn't you?
+Well, that destroys. That destroys the argument of those who will say you're just mixing your peripheral vision and seeing a blur, and you're seeing some color left over from it. If that were true, then you would see a blurring in your peripheral vision of the color they were wearing, wouldn't you?
 
 [01:35:28] Mark Smith:  
 Yeah, the color has nothing to do with it. In fact, that's a test I also do in the classes I teach. I usually wear a neutral color, tan or a light, almost straw-colored jacket. And if someone is wearing a really bright color when they come up to the front and we take a look at them, I will. First of all, we'll take a look at them with their red or bright green or bright yellow shirt on, and ninety percent of the time, the color in the aura does not match the color that they're wearing. Certainly, if they're wearing red, almost nobody has red in their aura, unless they've got an illness. But anyway, I take the jacket then and drape it across the front of them so that it blocks out the color, and it does not change our perception of the color that they emanate.

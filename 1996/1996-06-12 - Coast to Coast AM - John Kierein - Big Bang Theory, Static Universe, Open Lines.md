@@ -2029,7 +2029,7 @@ Yes, I'm calling about Major Dames and his predictions and everything.
 Yes.
 
 [02:34:06] Caller 32:  
-Yes. After I'd heard him a couple of weeks ago, I pulled out an old book of mine. It reminded me a lot of what he said. You might be interested in it. It's called Phoenix Rising by Mary Summerain.
+Yes. After I'd heard him a couple of weeks ago, I pulled out an old book of mine. It reminded me a lot of what he said. You might be interested in it. It's called Phoenix Rising by Mary Summer Rain.
 
 [02:34:18] Art Bell:  
 Sounds like I'd like it.
@@ -2059,7 +2059,7 @@ Right, I understand that, but it sounds like quit
 Trying to scare me.
 
 [02:35:18] Caller 32:  
-Yeah, yeah, aren't I? I would suggest that you read this book and try and get Mary Summerine on Dreamland. She she talks about all this kind of stuff.
+Yeah, yeah, aren't I? I would suggest that you read this book and try and get Mary Summer Rain on Dreamland. She she talks about all this kind of stuff.
 
 [02:35:27] Art Bell:  
 Do you know how to get hold of her?

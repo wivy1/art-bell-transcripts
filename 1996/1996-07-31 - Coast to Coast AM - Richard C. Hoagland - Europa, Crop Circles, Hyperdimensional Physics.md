@@ -264,10 +264,10 @@ No, that's right. No, it's understandable, actually, that they would, or that mi
 See, this was in the nature, and because I know Bruce, and we've had many, many conversations, I'm not really telling you the tales out of school here, because he has left the United States. Bruce DePalma is no longer on American soil. he does not feel safe here. He has gone halfway around the world, and I am in touch with him from time to time. And I think he hears your show by means of tape or something.
 
 [00:18:09] Art Bell:  
-There are many who listen that way. And
+There are many who listen that way.
 
 [00:18:11] Richard C. Hoagland:  
-He was involved in our tethered satellite discussion.
+And he was involved in our tethered satellite discussion.
 
 [00:18:14] Art Bell:  
 Uh huh. Standales in Australia, Arthur C. Clarke's in Sri Lanka. A lot of people of science, Richard, have picked up sticks and gone elsewhere. Why is that?

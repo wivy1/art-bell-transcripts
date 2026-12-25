@@ -3407,10 +3407,10 @@ Well then, fine, help them. But I mean, but we're not. But there will always be 
 But we're not helping them. I mean, how many? I forget what the stat was, but it was this huge percentage of like homeless people are severely mentally ill.
 
 [03:46:49] Art Bell:  
-Yep, and those we have a responsibility. But
+Yep, and those we have a responsibility.
 
 [03:46:52] Caller 27 (Brandi):  
-We're not meeting that responsibility, and we're talking about spending billions of dollars to go look at the moon. And I mean, I'm totally, completely, horribly interested. Ever since I was a kid, you know, the whole astronaut when I was a kid. Thanks. Yep. But this just eats me up.
+But we're not meeting that responsibility, and we're talking about spending billions of dollars to go look at the moon. And I mean, I'm totally, completely, horribly interested. Ever since I was a kid, you know, the whole astronaut when I was a kid. Thanks. Yep. But this just eats me up.
 
 [03:47:05] Art Bell:  
 Well, we're a big country. I think we can walk and chew gum same time.
