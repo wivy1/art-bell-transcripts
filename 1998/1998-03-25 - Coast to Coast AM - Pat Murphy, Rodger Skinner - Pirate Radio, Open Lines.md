@@ -2834,7 +2834,7 @@ Right, and of that number, very few would likely be listening to a clandestine. 
 Which brings me to my question for you, Art. What does that shirt say? Will you do it?
 
 [02:21:16] Art Bell:  
-I'll tell you what I'll do. I'll I'll take a good clear shot of it, and I'll let you and everybody. You're watching me, obviously, on the studio.
+I'll tell you what I'll do. I'll take a good clear shot of it, and I'll let you and everybody. You're watching me, obviously, on the studio.
 
 [02:21:23] Pat Murphy:  
 I'm watching you on the internet.

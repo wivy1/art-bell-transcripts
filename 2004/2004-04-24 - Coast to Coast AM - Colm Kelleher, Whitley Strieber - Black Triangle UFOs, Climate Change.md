@@ -1483,7 +1483,7 @@ A lot of notches in our website belt. Believe me, I want to thank you, Colm, for
 Yes, I will indeed. I know that he. I think next time you're in Las Vegas, you should look him up.
 
 [02:50:50] Art Bell:  
-I know he's, he's looking for me. Colm, thank you.
+I know he's looking for me. Colm, thank you.
 
 [02:50:54] Colm Kelleher:  
 Thank you very much, Art.

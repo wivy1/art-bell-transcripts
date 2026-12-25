@@ -1568,7 +1568,7 @@ No, I'm just you know.
 Hey, this is my dime, buddy. You're supposed to be listening to me, not staring at the spoon.
 
 [03:30:21] Art Bell:  
-It's it's. I try to keep it on the line. It costs you more money that way.
+It's. I try to keep it on the line. It costs you more money that way.
 
 [03:30:25] Caller 7:  
 You're pretty good at it too.

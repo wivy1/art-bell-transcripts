@@ -565,7 +565,7 @@ No,
 Because we'd be idiotically recycling or rendering them right back into. My God, this is awful.
 
 [00:39:45] Ann N. Martin:  
-Yes, it it's it just that's what I said. There's there's no end to it. It just goes on and on. And to write this book, it had there had to be a cutoff point somewhere. And yet, daily I'm getting more and more information. It it just goes on.
+Yes, it it's it just that's what I said. There's no end to it. It just goes on and on. And to write this book, it had there had to be a cutoff point somewhere. And yet, daily I'm getting more and more information. It just goes on.
 
 [00:40:04] Art Bell:  
 Well, Ann, you better get more than information. You better get protection.

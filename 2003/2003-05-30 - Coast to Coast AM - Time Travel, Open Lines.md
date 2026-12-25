@@ -2006,7 +2006,7 @@ And I poured the powder on the steps.
 That's right.
 
 [02:04:37] Caller 20 (Dan):  
-I got myself into it. Art, it has been a pleasure talking to you. I don't want to take up too much time, and I just think you have a great show. And I'm, I'm sorry you're not on every night. And George is great.
+I got myself into it. Art, it has been a pleasure talking to you. I don't want to take up too much time, and I just think you have a great show. And I'm sorry you're not on every night. And George is great.
 
 [02:04:47] Art Bell:  
 Good luck to you.

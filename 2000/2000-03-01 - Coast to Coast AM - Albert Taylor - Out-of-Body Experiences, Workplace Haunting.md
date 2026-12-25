@@ -931,7 +931,7 @@ That's true.
 And there's a genetic or there's a molecular change.
 
 [01:02:53] Art Bell:  
-That's that's also true. Hold on.
+That's also true. Hold on.
 
 [01:03:00] Art Bell:  
 Boy, you ask about somebody's background, and sometimes you get a lot more than you bargained for. So they could turn somebody then into a French fry from orbit. That would certainly change a battle, wouldn't it?
