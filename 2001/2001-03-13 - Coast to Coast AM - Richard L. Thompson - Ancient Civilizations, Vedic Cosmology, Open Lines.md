@@ -1751,7 +1751,7 @@ I have not had him on.
 I believe he's fairly well known, and it is... it's considered a fictional book, but Ishmael is... But his theories are amazing.
 
 [02:20:46] Art Bell:  
-Well, there are many works that are, that are said to be fiction for various protections. I know all about that.
+Well, there are many works that are said to be fiction for various protections. I know all about that.
 
 [02:20:53] Caller 9:  
 Exactly.

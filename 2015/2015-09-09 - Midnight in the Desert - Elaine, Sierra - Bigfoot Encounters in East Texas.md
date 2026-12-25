@@ -311,7 +311,7 @@ Yeah, I have a short clip here that I'm going to play, and I had to edit it beca
 Yes.
 
 [00:27:12] Art Bell:  
-How does that How does that feel? I guess it makes you want to move, of course.
+How does that feel? I guess it makes you want to move, of course.
 
 [00:27:17] Elaine:  
 Yeah, it does. But until the time comes for us to move, we're stuck here.

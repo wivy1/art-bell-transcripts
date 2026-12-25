@@ -98,10 +98,10 @@ All right. Well, we'll see what we can do. I don't know whether they generally g
 Art, I can't believe I got through on the first try. This is Robin from Nebraska.
 
 [00:31:14] Art Bell:  
-How are you? I'm fine.
+How are you?
 
 [00:31:15] Caller 2 (Robin):  
-I am sorry to say I did not see that tonight.
+I'm fine. I am sorry to say I did not see that tonight.
 
 [00:31:20] Art Bell:  
 Well, most people would not, if it was on at noontime.

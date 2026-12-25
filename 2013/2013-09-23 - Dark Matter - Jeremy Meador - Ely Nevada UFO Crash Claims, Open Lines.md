@@ -2204,7 +2204,7 @@ Okay. All right. There we go.
 Okay.
 
 [03:09:16] Caller 21:  
-Okay. First, I'd like to say, first time caller, and I really enjoy your show. I've listened to it off and on for years. Finally, I have finally I have a satellite radio, and I can hear you clearly now instead of the AM stuff.
+Okay. First, I'd like to say, first time caller, and I really enjoy your show. I've listened to it off and on for years. Finally, I have a satellite radio, and I can hear you clearly now instead of the AM stuff.
 
 [03:09:37] Art Bell:  
 Isn't that nice?

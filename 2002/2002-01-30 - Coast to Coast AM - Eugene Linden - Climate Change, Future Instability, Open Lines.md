@@ -781,7 +781,7 @@ Well, in the North Atlantic, what happens is that through evaporation, it gives 
 Really big.
 
 [00:56:35] Eugene Linden:  
-Really, really big. This is global scale. And if what happens is if you have a warming period, you get a lot of melting. And this is again, you know, this is not nailed down, but this is a theory. And that melting puts a lot of fresh water, a layer of fresh water, on top of the, on top of the salt water. So you have less saltiness. What happens is the water doesn't sink. That sinking water is the tractor. It's like a conveyor belt. That's the tractor that pulls warm water north in the Gulf Stream.
+Really, really big. This is global scale. And if what happens is if you have a warming period, you get a lot of melting. And this is again, you know, this is not nailed down, but this is a theory. And that melting puts a lot of fresh water, a layer of fresh water, on top of the salt water. So you have less saltiness. What happens is the water doesn't sink. That sinking water is the tractor. It's like a conveyor belt. That's the tractor that pulls warm water north in the Gulf Stream.
 
 [00:57:11] Art Bell:  
 I see.

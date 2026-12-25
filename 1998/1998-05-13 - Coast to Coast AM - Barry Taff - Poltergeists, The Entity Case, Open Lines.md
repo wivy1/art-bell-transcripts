@@ -326,10 +326,10 @@ Top choice.
 Have you ever interviewed Maury Terry?
 
 [00:36:52] Art Bell:  
-No, I don't even know who he is. Who is he? He's
+No, I don't even know who he is. Who is he?
 
 [00:36:54] Caller 5:  
-An author and reporter. He wrote a book called The Ultimate Evil. You ever heard that?
+He's an author and reporter. He wrote a book called The Ultimate Evil. You ever heard that?
 
 [00:37:03] Art Bell:  
 Sounds good. So far, The Ultimate Evil.

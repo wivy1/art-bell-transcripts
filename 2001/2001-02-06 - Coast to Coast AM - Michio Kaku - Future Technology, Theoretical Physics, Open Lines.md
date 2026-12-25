@@ -797,7 +797,7 @@ Really,
 Even your toilet will be smart and monitor all your bodily fluids.
 
 [00:54:49] Art Bell:  
-I don't know if I don't know if I want a smart toilet.
+I don't know if I want a smart toilet.
 
 [00:54:52] Michio Kaku:  
 But anyway, in my book, *Visions*, which became a bestseller partly because of my being on your show, I think my book *Visions* takes us 20, 30, 40 years into the future when computers become essentially the size of dust particles, and when we have computers.

@@ -1106,7 +1106,7 @@ I think
 You've sold me on the idea that a
 
 [01:16:45] Robert O. Dean:  
-CBS guy who's interested in the bottom line could recognize if he just looks at the market to see what's been going on with Stargate, Star Trek, all the rest of that, that the subject is is a matter of great interest to the typical American.
+CBS guy who's interested in the bottom line could recognize if he just looks at the market to see what's been going on with Stargate, Star Trek, all the rest of that, that the subject is a matter of great interest to the typical American.
 
 [01:17:00] Art Bell:  
 Okay, again, let me stop you. You've sold me.
@@ -1574,7 +1574,7 @@ Two of them were enlisted men. One was an NCO, and the other was an officer. And
 Wow.
 
 [01:44:32] Robert O. Dean:  
-Listen, this story is is not that unusual, Art. These things have happened. If you don't allow, don't mind. I would hope you would allow me to make a brief promo of my own.
+Listen, this story is not that unusual, Art. These things have happened. If you don't allow, don't mind. I would hope you would allow me to make a brief promo of my own.
 
 [01:44:42] Art Bell:  
 Of course.

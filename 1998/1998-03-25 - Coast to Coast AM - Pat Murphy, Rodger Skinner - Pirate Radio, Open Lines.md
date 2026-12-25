@@ -122,7 +122,7 @@ He was. He was the same way in person as he was on the air.
 He was a character.
 
 [00:05:55] Art Bell:  
-Yes, he. A character is putting it mildly. Thank you. Yeah, sure. Yeah, Wolf. Well, I did a. I was honored to do a show with Wolfman many years ago up in Anchorage. He he did a short little stint where he was going into syndication, and KENI was going to pick up his syndicated show. So he flew up to Alaska, and we did a show together. Together, it was a riot, absolutely a riot. Wolfman did have something about as thick as a big city, New York City phone book or LA phone book, and it had all his favorite expressions in it. And so when he'd enter the studio, he'd come in with this mass of stuff and these phone book sized renditions of his favorite sayings, and sit down and God, the guy was a blast.
+Yes, he. A character is putting it mildly. Thank you. Yeah, sure. Yeah, Wolf. Well, I did a. I was honored to do a show with Wolfman many years ago up in Anchorage. He did a short little stint where he was going into syndication, and KENI was going to pick up his syndicated show. So he flew up to Alaska, and we did a show together. Together, it was a riot, absolutely a riot. Wolfman did have something about as thick as a big city, New York City phone book or LA phone book, and it had all his favorite expressions in it. And so when he'd enter the studio, he'd come in with this mass of stuff and these phone book sized renditions of his favorite sayings, and sit down and God, the guy was a blast.
 
 All right, back now to Rodger. Are you there, Rodger?
 
@@ -352,7 +352,7 @@ Well, I've been around too long. I don't think so either. But do you? Have you s
 But yes.
 
 [00:19:51] Art Bell:  
-But okay. But but you asked a question, and no, you're not going to put them out of business. But are they going to fight it tooth and nail? You're damn right they are.
+But okay. But you asked a question, and no, you're not going to put them out of business. But are they going to fight it tooth and nail? You're damn right they are.
 
 [00:20:01] Rodger Skinner:  
 Well, there's a lot of people, you know, are going to fight it. There's a lot of people that want it. Chairman Kennard wants it. Some of the other commissioners, I understand, want it.
@@ -1835,7 +1835,7 @@ You can't talk about that.
 I'm sure I can't. I'm sure I'd get busted somehow. Are you generally as president of this association and as a commercial broadcaster? Are you in support? Actually, in support of people who violate the law and broadcast on FM or whatever.
 
 [01:29:22] Pat Murphy:  
-Well, no, I just simply enjoy listening and logging what's going on. It is a phenomena that I think that the government has, and they have never in the history of this country understood that people seek and will will be drawn to freedom and freedom of speech. And to me, it does seem a bit hypocritical, if you will, that the government wants to license the electromagnetic spectrum. It's kind of like saying you have to pay for sunlight. It's not something that I think the government can ultimately control. They control it with threats, but on the other hand,
+Well, no, I just simply enjoy listening and logging what's going on. It is a phenomena that I think that the government has, and they have never in the history of this country understood that people seek and will be drawn to freedom and freedom of speech. And to me, it does seem a bit hypocritical, if you will, that the government wants to license the electromagnetic spectrum. It's kind of like saying you have to pay for sunlight. It's not something that I think the government can ultimately control. They control it with threats, but on the other hand,
 
 [01:30:03] Art Bell:  
 Yeah, but yes and no. I mean, you said you've got a twenty thousand watt station.
@@ -1949,7 +1949,7 @@ That's right.
 I'm going to have fits with some guy who's doing nothing but broadcasting music without commercials. I'm going to have fits because how do I compete against them?
 
 [01:33:19] Pat Murphy:  
-Good point. We would compete against them with better programming. But but you are correct. I mean, getting down to the property rights of the spectrum, and I think that's the way it probably should be dealt with. You're right. That he has seized control of a frequency that he has no right to. But I do think using U.S. marshals and SWAT teams is a bit of an overkill.
+Good point. We would compete against them with better programming. But you are correct. I mean, getting down to the property rights of the spectrum, and I think that's the way it probably should be dealt with. You're right. That he has seized control of a frequency that he has no right to. But I do think using U.S. marshals and SWAT teams is a bit of an overkill.
 
 [01:33:40] Art Bell:  
 Overkill. Well, they do that like the you know the IRS makes examples out of people,
@@ -2411,7 +2411,7 @@ I know. I know. We knew where they were frequency wise. You know, in those days,
 Sure.
 
 [01:57:38] Art Bell:  
-And and they'd talk to you.
+And they'd talk to you.
 
 [01:57:40] Pat Murphy:  
 Well, we know they're still they're still there, pretty much on the same frequencies.

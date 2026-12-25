@@ -1725,7 +1725,7 @@ Yeah, I know.
 That's the area you're talking about, there, right?
 
 [02:10:12] Dorian Weisel:  
-Well, you you have to understand you you live in the in the Cascade Range. That your network is in the Cascade Range, essentially, the lower part of it, but it's still the Cascade Range. And what drives that?
+Well, you you have to understand you you live in the Cascade Range. That your network is in the Cascade Range, essentially, the lower part of it, but it's still the Cascade Range. And what drives that?
 
 [02:10:24] Art Bell:  
 All right, look, we're at the we're at the top of the hour. I think I get the picture. So today we'll be back with Dorian next hour. Stay right where you are.

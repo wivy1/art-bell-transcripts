@@ -547,7 +547,7 @@ Yeah, definitely with an external mic.
 So now beginning to use a laptop, in other words, going directly to hard drive, right?
 
 [00:57:31] Brendan Cook:  
-And there's no reason not to. And I believe in one of the tracks you hear me talking about the benefits of using the laptop because essentially you've got a you know 60 or 80 or 80 gigabyte hard drive.
+And there's no reason not to. And I believe in one of the tracks you hear me talking about the benefits of using the laptop because essentially you've got a you know 60 or 80 gigabyte hard drive.
 
 [00:57:43] Art Bell:  
 Absolutely.

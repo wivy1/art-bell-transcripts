@@ -381,7 +381,7 @@ Well, it's steamboat time, as Mark Twain said. For those who have just joined ou
 Did you meet, and why do you have an association?
 
 [00:45:09] Richard C. Hoagland:  
-Well, Ken, unbeknownst to me, and me unbeknownst to him, were kind of colleagues in spirit and in fact during the Apollo mission. I was an advisor to Walter Cronkite, as you've said. I was basically in charge of covering, of creating simulations for the for the missions. I wrote a very important addition to the Grumman press book. The Grumman Aircraft Corporation actually built the lunar module, and while I was writing the addition to the lunar section on the Grumman press book, Ken Johnston was one of four Grumman engineers who were basically, how would you call yourselves? Grounded astronauts, Ken.
+Well, Ken, unbeknownst to me, and me unbeknownst to him, were kind of colleagues in spirit and in fact during the Apollo mission. I was an advisor to Walter Cronkite, as you've said. I was basically in charge of covering, of creating simulations for the missions. I wrote a very important addition to the Grumman press book. The Grumman Aircraft Corporation actually built the lunar module, and while I was writing the addition to the lunar section on the Grumman press book, Ken Johnston was one of four Grumman engineers who were basically, how would you call yourselves? Grounded astronauts, Ken.
 
 [00:45:50] Ken Johnston:  
 Well, it's been referred to that. We were called consultant pilots, test pilots for NASA on the lunar module, worked for Grumman.

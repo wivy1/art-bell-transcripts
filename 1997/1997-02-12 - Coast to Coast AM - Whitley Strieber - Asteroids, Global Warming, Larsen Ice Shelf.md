@@ -571,7 +571,7 @@ And there has been very little response. There was an Earth Summit conference in
 You know, interestingly, Whitley, there was there is presently a new regulation being contemplated by the EPA that would shut down lawnmowers and people out doing barbecues and all that sort of thing. In other words, really getting strict. But what they're saying is, look, we're not living up to the present regulations we have. There's absolutely no point in piling on new regulations that nobody's going to abide by anyway. It's ridiculous lawmaking, feel-good lawmaking, because we're not going to change. And if we're not going to change, then what's coming is inevitable, isn't it?
 
 [01:01:37] Whitley Strieber:  
-If snow melts and things like the collapse of the of the of this ice shelf cause a decline in the salinity of the ocean, it is going to change ocean currents dramatically, and we're going to lose a lot of crop-growing areas as well as possibly have situations occur, as has happened many times in the past in Earth's history, where there are sudden changes in the in the climate, especially in the northern latitudes that render areas that are now inhabited uninhabitable.
+If snow melts and things like the collapse of the of the of this ice shelf cause a decline in the salinity of the ocean, it is going to change ocean currents dramatically, and we're going to lose a lot of crop-growing areas as well as possibly have situations occur, as has happened many times in the past in Earth's history, where there are sudden changes in the climate, especially in the northern latitudes that render areas that are now inhabited uninhabitable.
 
 [01:02:18] Art Bell:  
 Well, heaven knows we're not seeing any climate change, are we?

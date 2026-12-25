@@ -703,7 +703,7 @@ That we don't tend to, and now I'm getting a little bit out of my depth, but fro
 Yeah.
 
 [01:24:18] Ted Bryant:  
-We do see lots of meteorite impact craters. The general theory would be a gradualist one that Mars just slowly lost its atmosphere, and the processes were such that the CO2 cooled and froze into the ice caps, and the water went with it. I think something with that explanation. Something's missing. It may be that the gradualist approach is what happened, but if you if you're talking about 1,500 foot depth of water over the whole planet being locked up under the
+We do see lots of meteorite impact craters. The general theory would be a gradualist one that Mars just slowly lost its atmosphere, and the processes were such that the CO2 cooled and froze into the ice caps, and the water went with it. I think something with that explanation. Something's missing. It may be that the gradualist approach is what happened, but if you're talking about 1,500 foot depth of water over the whole planet being locked up under the
 
 [01:24:53] Art Bell:  
 Yeah.

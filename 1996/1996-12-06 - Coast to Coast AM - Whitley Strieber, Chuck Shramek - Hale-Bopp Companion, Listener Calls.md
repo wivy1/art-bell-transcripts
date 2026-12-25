@@ -139,7 +139,7 @@ And indeed, on re-imaging, it was right.
 I could hardly find it.
 
 [00:07:03] Whitley Strieber:  
-Chuck, let me ask you this: was the com? Was there enough? Is there enough cometary motion in these pictures for the for the perspective against the starfield to have changed at all?
+Chuck, let me ask you this: was the com? Was there enough? Is there enough cometary motion in these pictures for the perspective against the starfield to have changed at all?
 
 [00:07:16] Chuck Shramek:  
 I've I've thought of that and just done some rough figures in my head. It's it probably only moved a couple of pixels, and I don't think it would be anything definitive, but it might show up.
@@ -217,7 +217,7 @@ Now I have to tell you that to any astronomer who's participating in this and wh
 Well, and then there's even more evidence. Again, the so-called Hale-Bopp eyes that are on the Hale-Bopp site itself. I to best my knowledge, have not been explained. Chuck, what about you?
 
 [00:11:19] Chuck Shramek:  
-No, I've I've not heard it, and you know that was one of the first thoughts that went through my mind when I saw that thing there, because I was aware of that Hale-Bopp Eyes picture for several months. In fact, I had a link from my page to the to the site page,
+No, I've I've not heard it, and you know that was one of the first thoughts that went through my mind when I saw that thing there, because I was aware of that Hale-Bopp Eyes picture for several months. In fact, I had a link from my page to the site page,
 
 [00:11:35] Art Bell:  
 And it it shows an object every bit as bright. Maybe you're a better judge of this than I am. I'm just a layman, but I look at it, and to me, it looks like two objects of equal size and brightness.
@@ -739,7 +739,7 @@ Yeah, I meant to comment on that. I I agree with that.
 Yeah, I just I think that I think I've been interested in this as Hoagland says, the anomalous phenomenology, now since junior high school. I'm 40 years old, and I think a few more weeks or even months won't hurt. The comet's got what five months before we'll see it. I think we have a little while to wait.
 
 [00:48:59] Whitley Strieber:  
-Well, we'll begin to be able to see the comet with the naked eye rather easily in February. It'll be visible in the in the morning twilight in in January on the low on the eastern horizon.
+Well, we'll begin to be able to see the comet with the naked eye rather easily in February. It'll be visible in the morning twilight in in January on the low on the eastern horizon.
 
 [00:49:13] Art Bell:  
 But sadly, we've got this period of blackout when it's going to be very frustrating.
@@ -1048,7 +1048,7 @@ That'll get attention. East of the Rockies. You're on the air with Whitley Strie
 Hi Art. Hi Whitley. How's it going? Yeah, I'm calling from Canada. Yes, sir. I just like to touch on a point. The astronomer you guys are talking about that is releasing this information. If something were to happen that his career be discredited, or you know what, you know, you understand what I'm saying? Yeah, sure. Don't you think? Come April, when this thing is passing, that it's going to be so huge, everyone's just going to look up the night sky and there it is? Well, I'm sure you'd be able to see it with the naked eye. It's
 
 [01:15:53] Whitley Strieber:  
-Not clear that the Hale-Bopp comet is going to be that big. Remember, it's going to be very far away. We'll know by about January the fifteenth if you can see the comet with a tail with the naked eye on the on the eastern horizon, about twelve degrees above the eastern horizon, about an hour before dawn by January the fifteenth, then you will be able to see it with the naked eye through April.
+Not clear that the Hale-Bopp comet is going to be that big. Remember, it's going to be very far away. We'll know by about January the fifteenth if you can see the comet with a tail with the naked eye on the eastern horizon, about twelve degrees above the eastern horizon, about an hour before dawn by January the fifteenth, then you will be able to see it with the naked eye through April.
 
 [01:16:17] Caller 16:  
 Yeah, because we're not sure how far behind or away this.

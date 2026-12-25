@@ -730,10 +730,10 @@ Okay. Are you familiar with the electromagnetic energy spectrum?
 I certainly am.
 
 [00:53:01] Gregory Little:  
-Okay. Most people aren't. They think that if you can't see something, that it must be in another dimension. And I've had that discussion with lots of UFO believers. And just because you can't see something, doesn't mean there's something there, like the radio waves around us. But anyway, that's
+Okay. Most people aren't. They think that if you can't see something, that it must be in another dimension. And I've had that discussion with lots of UFO believers. And just because you can't see something, doesn't mean there's something there, like the radio waves around us. But anyway.
 
 [00:53:17] Art Bell:  
-Right. Actually, if radio and television waves were visible, it would be like dodging it all the time.
+That's right. Actually, if radio and television waves were visible, it would be like dodging it all the time.
 
 [00:53:24] Gregory Little:  
 Yeah, we'd be actually we'd be in we'd be blind.

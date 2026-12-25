@@ -2474,7 +2474,7 @@ Yeah.
 First of all, it was you know somehow the pictures got out onto the internet worldwide. A few of the still photographs, and people said, "Aha, look at that curly phone cord." Well, they didn't have a curly phone cord in 1945, but that's not true, is it? They did.
 
 [02:27:22] Ray Santilli:  
-Yeah, and when the when the stills were first released, there was a great deal of fuss about the about the telephone that was in the the picture, and then I think someone traced the cord down to 1939.
+Yeah, and when the when the stills were first released, there was a great deal of fuss about the telephone that was in the the picture, and then I think someone traced the cord down to 1939.
 
 You know, there was the thing. The things about this film that seems to have bothered most people. Firstly, that the creatures are all female. That seems to have upset quite a few people.
 
@@ -2497,7 +2497,7 @@ So when I first saw the stills, Ray, I was shocked, and I was-I guess-I was very
 Yeah, maybe. I mean, you know, it's an interesting thing because you know you look at these creatures, and they are obviously very, very muscly. I mean, they've got very well-developed muscle tone. And you know, if these creatures are out there abducting people or whatever, you can-you'd understand why people wouldn't be able to move once they they're in the grip of one of these people. I mean, you know, it's a very, it's just a very curious looking creature. Yeah, I don't know. I mean, there are many descriptions about what these creatures should look like, and I just don't know where this sits amongst them all because I'm not an expert on the subject. It's just a, it just is a very strange piece of film.
 
 [02:29:27] Art Bell:  
-All right, what about the clock in the in the film? There were questions, I believe, about the clock as well.
+All right, what about the clock in the film? There were questions, I believe, about the clock as well.
 
 [02:29:33] Ray Santilli:  
 Yeah, I, you know, to be honest, I can't. I'm not an expert on clocks or telephones. The only thing I can tell you is that the, you know, the footage comes from 1947 as far as as far as we're aware, and therefore everything on it has to be 1947.

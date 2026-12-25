@@ -481,7 +481,7 @@ Now again, here I am. Michael Lindemann is my guest. He's from the 2020 Group, w
 Michael, a couple of things that I want to cover with you. You have a current project going on. What was it? You told me about it, and I'm terribly sorry. I've forgotten.
 
 [00:52:11] Michael Lindemann:  
-Are you referring to the, to the computer project?
+Are you referring to the computer project?
 
 [00:52:13] Art Bell:  
 No, no, no, no. Just previous to that, you had mentioned a project by name.
@@ -505,7 +505,7 @@ Oh, no, no, you and I - I was talking about "Coming of Age in the Cosmic Neighbo
 That's right.
 
 [00:52:33] Michael Lindemann:  
-There we go. I'm sorry. You, you got me a little bit confused there. "Coming of Age in the Cosmic Neighborhood" is actually the name of a, of a lecture that I am going to be giving in several places around the Southwest during the month of July.
+There we go. I'm sorry. You, you got me a little bit confused there. "Coming of Age in the Cosmic Neighborhood" is actually the name of a lecture that I am going to be giving in several places around the Southwest during the month of July.
 
 [00:52:49] Art Bell:  
 All right. Where are you going to be, and what is it all about?
@@ -1558,7 +1558,7 @@ I have a question. Your partner Ralph Steiner in a radio show on the Pacifica st
 [02:00:36] Michael Lindemann:  
 Well, if it were happening, I would say that would be a very cover-uppable kind of fact, okay? Now I can't say it's happening, but I will say that certainly the United States has built enormous underground bases. Whether there are aliens in them or not remains to be seen.
 
-However, I would like to point out a new book that will not necessarily be well known to your, to your listening audience, but I think is very important. It's called Taken, and it's subtitled Inside the Alien-Human Abduction Agenda. It is by a woman named Karla Turner, and by the way, Art, Karla would make a fine guest for a future show. Karla is a Ph.D. professor, herself an abductee, as is her husband. She has written a book about eight people, six of whom believe there were human beings working in some cooperative fashion with alien abductors. This, of course, is an extraordinary claim. But Karla is no fool.
+However, I would like to point out a new book that will not necessarily be well known to your listening audience, but I think is very important. It's called Taken, and it's subtitled Inside the Alien-Human Abduction Agenda. It is by a woman named Karla Turner, and by the way, Art, Karla would make a fine guest for a future show. Karla is a Ph.D. professor, herself an abductee, as is her husband. She has written a book about eight people, six of whom believe there were human beings working in some cooperative fashion with alien abductors. This, of course, is an extraordinary claim. But Karla is no fool.
 
 [02:01:36] Art Bell:  
 Michael, can you get me contact information?

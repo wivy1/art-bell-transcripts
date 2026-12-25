@@ -364,7 +364,7 @@ David, this other trailer in mind, do you think two endings have been written fo
 It's possible. I'm not saying it's for sure, but it's possible. I mean, it has happened before where we've seen a film two, three weeks before it's due for release, and based on the critical response to a screening, they will change the ending, or they will change certain certain portions of the film, or they will shorten it, or you know that sort of thing. So it has happened where, in that three week window before release, they can change a movie.
 
 [00:21:10] Art Bell:  
-Could it could it be, with that said, that that they were so concerned with the reaction to the screenings that they have changed the ending? And we won't find out till tomorrow.
+Could it be, with that said, that that they were so concerned with the reaction to the screenings that they have changed the ending? And we won't find out till tomorrow.
 
 [00:21:27] David Giammarco:  
 You know what? What I think the critics were having a problem with in the film wasn't so much the ideas in the film. It was, I think, some of the character development was a little clunky, was a little shallow. There was you know clunky dialogue. It was that sort of thing.

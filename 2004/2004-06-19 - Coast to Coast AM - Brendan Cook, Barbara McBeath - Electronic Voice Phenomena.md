@@ -1785,7 +1785,7 @@ It's in it.
 In what?
 
 [02:06:20] Art Bell:  
-Oh, that's no good at all. That's in your. That's in your house, Barbara.
+Oh, that's no good at all. That's in your house, Barbara.
 
 [02:06:25] Barbara McBeath:  
 Yes.

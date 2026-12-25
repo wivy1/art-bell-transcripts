@@ -164,7 +164,7 @@ And after that, Paul Hoversten, who was the science editor for USA Today, appare
 No, not necessarily. Mine says, let's see, Cydonia Face to be image FaceTime while Sojourner is set to crawl around the floor of an ancient channel that scientists believe once carried liquid water. The Mars Global Surveyor is going to map the planet from a polar orbit that will take it over most points on the surface 26 times during a 687-day Martian year. That is going to include the so-called face on Mars, touted in the tabloids as evidence of a past Martian civilization that NASA is trying to cover up. Arden Albee, Global Surveyor project scientist, says the project plans to alert the vocal face on Mars lobby (read Richard C. Hoagland and Company) whenever imagery from the region where the face was spotted is coming up, and post that imagery on the internet as soon as it is collected. Quote, "We think we have done all the things that we can possibly do in the framework of this mission to try to address this question of the face on Mars." End quote.
 
 [00:13:02] Richard C. Hoagland:  
-Okay, this is the statement by Goldin, and the and the spokesperson there is Arden Albee, who is the project scientist for the for the mission.
+Okay, this is the statement by Goldin, and the spokesperson there is Arden Albee, who is the project scientist for the mission.
 
 [00:13:09] Art Bell:  
 This was the article ten twenty one ninety six.
@@ -1124,7 +1124,7 @@ Now we were told, as you know, part of our our briefings with Cronkite, that the
 Makes sense. Okay.
 
 [01:27:04] Richard C. Hoagland:  
-So, I factored in all the known data, and I picked as my source an impeccable authority. There is a geologist named Donald Wilhelms, who was one of the high-level geologists at the U.S. Geological Survey, who's written a brilliant tour de force of the scientific aspect of the Apollo missions to the moon. It's called "To a Rocky Moon," published by the University of Arizona Press. Pub date is '94, I think. It's available now in trade paperback. It's got a beautiful silver cover with an Apollo 17 image of the Taurus-Littrow region on the on the cover. I recommend strongly. Anybody interested in this, go out and get this book. Find this book, because in this book is a very careful and detailed chronology of the involvement of science and geology with the lunar process, moving through the unmanned missions, the Rangers, the Surveyors, the Lunar Orbiters, and then through Apollo and then into the post-Apollo phase. It's a meticulous step by step, with copious footnotes and a highly documented chronology of how we did it.
+So, I factored in all the known data, and I picked as my source an impeccable authority. There is a geologist named Donald Wilhelms, who was one of the high-level geologists at the U.S. Geological Survey, who's written a brilliant tour de force of the scientific aspect of the Apollo missions to the moon. It's called "To a Rocky Moon," published by the University of Arizona Press. Pub date is '94, I think. It's available now in trade paperback. It's got a beautiful silver cover with an Apollo 17 image of the Taurus-Littrow region on the cover. I recommend strongly. Anybody interested in this, go out and get this book. Find this book, because in this book is a very careful and detailed chronology of the involvement of science and geology with the lunar process, moving through the unmanned missions, the Rangers, the Surveyors, the Lunar Orbiters, and then through Apollo and then into the post-Apollo phase. It's a meticulous step by step, with copious footnotes and a highly documented chronology of how we did it.
 
 [01:28:14] Art Bell:  
 Less than a minute.
@@ -1340,7 +1340,7 @@ I do.
 So when I told Boris, my dear friend Boris Said, and John, not John, Joe Schor, that the fix was in because I showed them this data. You know they're on their own tonight, and they have not called me from Egypt, and it's because they are involved in something so much bigger than they ever imagined they'd be involved
 
 [01:37:46] Art Bell:  
-In. Is it true that Boris Said? Can you confirm that he is in Egypt now with a with a Fox Television camera?
+In. Is it true that Boris Said? Can you confirm that he is in Egypt now with a Fox Television camera?
 
 [01:37:54] Richard C. Hoagland:  
 He called me from the airport on route. That's how I told you I was going to get a call from him. I know he's there tonight.

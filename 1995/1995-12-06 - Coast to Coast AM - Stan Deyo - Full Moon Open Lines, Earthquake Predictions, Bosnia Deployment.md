@@ -2056,7 +2056,7 @@ They
 Got a good article in Scientific American this month on Pacific Northwest and the tectonics and earthquakes. They also have an article on hill bopping there too for your.
 
 [02:22:55] Art Bell:  
-It is true that a lot of a lot of regular science is beginning to talk about earth movement.
+It is true that a lot of regular science is beginning to talk about earth movement.
 
 [02:23:03] Caller 32:  
 Yeah. Well, in relation to the size of the earthquakes that they have in what they call Cascadia, the Cascade Range.

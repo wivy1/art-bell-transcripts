@@ -1394,10 +1394,10 @@ Yeah. Yeah.
 All right, hold on. You good for one more hour?
 
 [01:59:16] Joel Rothschild:  
-Sure. All
+Sure.
 
 [01:59:16] Art Bell:  
-Right. Well, the phones are stacked, so we'll do one more hour. I'm Art Bell. We'll be right back.
+All right. Well, the phones are stacked, so we'll do one more hour. I'm Art Bell. We'll be right back.
 
 [02:00:07] Unknown Speaker 2:  
 Dreams.

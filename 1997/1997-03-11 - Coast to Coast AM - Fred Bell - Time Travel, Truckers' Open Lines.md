@@ -50,7 +50,7 @@ And it's a traditional recognition. It's a thought process. You probably think, 
 That's true.
 
 [00:05:16] Fred Bell:  
-Yeah, but what happens is the whole illusion of this this form that we're into, this matter in space, you know, is taking place in a period of what we call time, so we can reference ourselves to it. If you were to imagine time as as something in space, you can imagine it as like a comet, and we are in the in the nose of the comet, in the front part of the comet, and behind us is the past. So the energy of the past is trailing behind us. So the easiest thing for time travelers to do would be go into the past. There is no future on the physical plane to time. There's absolutely none at all. But if you start to realize the next level of consciousness, where humans go after they're running around on the physical plane. At the end of the day, they go to sleep and they go into a dream world, which is called the astral plane. On the astral plane, we dream about probability. We dream about things that could happen, things that have happened, and there's a whole battery or consciousness of energy there, occupying a different time. So if we were to go into the future, we would only be experiencing a series of probabilities that could happen based on what's going on in the present.
+Yeah, but what happens is the whole illusion of this this form that we're into, this matter in space, you know, is taking place in a period of what we call time, so we can reference ourselves to it. If you were to imagine time as as something in space, you can imagine it as like a comet, and we are in the nose of the comet, in the front part of the comet, and behind us is the past. So the energy of the past is trailing behind us. So the easiest thing for time travelers to do would be go into the past. There is no future on the physical plane to time. There's absolutely none at all. But if you start to realize the next level of consciousness, where humans go after they're running around on the physical plane. At the end of the day, they go to sleep and they go into a dream world, which is called the astral plane. On the astral plane, we dream about probability. We dream about things that could happen, things that have happened, and there's a whole battery or consciousness of energy there, occupying a different time. So if we were to go into the future, we would only be experiencing a series of probabilities that could happen based on what's going on in the present.
 
 [00:06:30] Art Bell:  
 Okay, so let me boil this down. Yeah. We live in the now, the here and now, the physical plane.
@@ -2626,7 +2626,13 @@ It is. You know I hear a lot of these trucker shows begging for calls. Well, I'm
 Morning.
 
 [02:24:22] Art Bell:  
-How are you? Where are you? Oklahoma. Oklahoma, somewhere, huh?
+How are you? Where are you?
+
+[02:24:24] Caller 20:  
+Oklahoma.
+
+[02:24:25] Art Bell:  
+Oklahoma, somewhere, huh?
 
 [02:24:27] Caller 20:  
 Yeah, south of Oklahoma City.

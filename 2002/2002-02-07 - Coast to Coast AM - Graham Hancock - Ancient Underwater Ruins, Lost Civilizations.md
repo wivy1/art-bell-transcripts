@@ -756,7 +756,7 @@ Absolutely, yes. The Cabo San Antonio, very interesting. Yeah.
 You must feel somewhat vindicated.
 
 [01:20:12] Graham Hancock:  
-I think it's too early to go around feeling vindicated. But what I feel is that the basic proposition that I've put forward, which is that there was a higher level of civilization, perhaps much higher than we've expected, way back in the ice age, and that an urban city dwelling culture, a culture that had reached that level, was destroyed by the rising sea levels at the end of the ice age, and that we're going to find the remains of it underwater. That seems to be that seems to be being supported by evidence at the moment. But we need to do a whole lot more work on these places, and there's a lot of bridges to cross yet. But it's looking good.
+I think it's too early to go around feeling vindicated. But what I feel is that the basic proposition that I've put forward, which is that there was a higher level of civilization, perhaps much higher than we've expected, way back in the ice age, and that an urban city dwelling culture, a culture that had reached that level, was destroyed by the rising sea levels at the end of the ice age, and that we're going to find the remains of it underwater. That seems to be being supported by evidence at the moment. But we need to do a whole lot more work on these places, and there's a lot of bridges to cross yet. But it's looking good.
 
 [01:20:53] Art Bell:  
 All right. Well, we're all hearing about Cuba, and we're waiting for information on that. What can you tell us about what's been found off the coast of India?
@@ -1254,7 +1254,7 @@ Yeah.
 So you know, this may not be just one place. You're certainly investigating one area of the world.
 
 [02:10:19] Graham Hancock:  
-I'm confident that it's a worldwide that it's a worldwide problem.
+I'm confident that it's a worldwide problem.
 
 [02:10:23] Art Bell:  
 I mean, look at the coast of Japan, for example.

@@ -1941,7 +1941,7 @@ Yeah, yeah, yeah. I mean, I would, but like I said, basically, you know what? Th
 If well, I look. I know that the stuff was there. I know that and
 
 [02:07:01] Michael Marcum:  
-When I actually, well, yeah, when I actually went back there, I was I actually stayed there for stayed there for a week. But yeah, believe it or not, the week I was there, I didn't actually think to go to the courthouse. To
+When I actually, well, yeah, when I actually went back there, I was I actually stayed there for a week. But yeah, believe it or not, the week I was there, I didn't actually think to go to the courthouse. To
 
 [02:07:11] Art Bell:  
 Do you mean that you stayed in the warehouse for a week when you went back?

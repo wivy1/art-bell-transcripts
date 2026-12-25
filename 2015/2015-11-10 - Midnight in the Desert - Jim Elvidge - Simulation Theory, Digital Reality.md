@@ -1331,7 +1331,7 @@ Like the Gaia hypothesis?
 Right. Exactly.
 
 [02:15:12] Jim Elvidge:  
-Yeah, and I, you know, actually, I don't discount that. I mean, I think the Earth is an evolving organism, and if you try to pin down what life really is, you know, things like fire exhibit what you know the five characteristics of life. And I don't think fire really is life, but the Earth seems to react. It seems to, you know, have a you know have a you know a breathing kind of apparatus, and you know, very well might have consciousness. I don't totally discount that.
+Yeah, and I, you know, actually, I don't discount that. I mean, I think the Earth is an evolving organism, and if you try to pin down what life really is, you know, things like fire exhibit what you know the five characteristics of life. And I don't think fire really is life, but the Earth seems to react. It seems to, you know, have a breathing kind of apparatus, and you know, very well might have consciousness. I don't totally discount that.
 
 [02:15:46] Art Bell:  
 Okay, to the phones. You're on the air with Jim. Hello, hello. Go ahead.

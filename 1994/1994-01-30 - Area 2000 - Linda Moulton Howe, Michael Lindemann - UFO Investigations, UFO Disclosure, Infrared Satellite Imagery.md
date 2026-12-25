@@ -491,7 +491,7 @@ It's as though every day the news tops itself with some spectacular I call them 
 In other words, the news we're almost numb, and if it were to suddenly come over the radio that the aliens have landed, I think that people would be able to take that sort of news delivered in that manner, but not not the kind of thing that you just set up, not the scenario you set up. If a gray walks through the wall, I think I'd react just the way you suggested you would.
 
 [00:42:44] Michael Lindemann:  
-Yeah, and I think, I think you're right. If it came across on the on the on the radio or the television as news, if a person were looking around and their immediate reality were unchanged, but the news was saying we got aliens on the on the White House lawn or whatever nonsense they came up with, I think there would be. I think the initial reaction would be a lot of curiosity, a lot of wonder, a lot of.
+Yeah, and I think, I think you're right. If it came across on the radio or the television as news, if a person were looking around and their immediate reality were unchanged, but the news was saying we got aliens on the on the White House lawn or whatever nonsense they came up with, I think there would be. I think the initial reaction would be a lot of curiosity, a lot of wonder, a lot of.
 
 [00:43:09] Art Bell:  
 Everybody'd run, turn on CNN to see it.

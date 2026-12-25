@@ -354,7 +354,7 @@ The Earth is acting as a capacitor. The Earth is charged now. It has all of this
 Sure. In 1943, by what regulation or law did the FBI seize all of this stuff?
 
 [00:32:19] J.W. McGinnis:  
-Well, this is what is strange about it, Art. I've been working on a on a book, and I probably won't be finished on it for a couple of years yet. But I've I've pretty well read everything that everybody has had to say about them, and for the most part, all of the literature seems to be pretty good. But I do think there's some areas where there is some weakness, and I hope to fill them up.
+Well, this is what is strange about it, Art. I've been working on a book, and I probably won't be finished on it for a couple of years yet. But I've I've pretty well read everything that everybody has had to say about them, and for the most part, all of the literature seems to be pretty good. But I do think there's some areas where there is some weakness, and I hope to fill them up.
 
 [00:32:41] Art Bell:  
 Back to Mr. J.W. McGinnis, president of the International Tesla Society. So, Mr. McGinnis, let me ask you. You've studied this more thoroughly than any of us have. Do you do you believe that he did this?
@@ -642,7 +642,7 @@ What is the form of energy, Mr. McGinnis?
 [00:54:27] J.W. McGinnis:  
 Well, let me tell you my experience. I changed my mind because I harped on this and I said, "Hey, this is- you know, I feel people are just getting a little carried away." In fact, I was very critical of Tom Bearden, who first wrote about it.
 
-But I was in Tucson, Arizona. I was at a at a welder auditorium there, and I was giving a lecture. And then following the lecture, I had this fellow that just you know he just kept asking me and asking me to sit down and listen to him, listen to him. And I was almost annoyed with him. And he said, "Well, damn it!" He said, "What do I have to do to get your attention?" And I asked him if he was a member, and he became a member immediately. And then he showed me this device, Art. It was about the size of a cigar box.
+But I was in Tucson, Arizona. I was at a welder auditorium there, and I was giving a lecture. And then following the lecture, I had this fellow that just you know he just kept asking me and asking me to sit down and listen to him, listen to him. And I was almost annoyed with him. And he said, "Well, damn it!" He said, "What do I have to do to get your attention?" And I asked him if he was a member, and he became a member immediately. And then he showed me this device, Art. It was about the size of a cigar box.
 
 [00:55:10] Art Bell:  
 Hold it. This is a good hook. We're going to hold you right there. We're at the bottom of the hour. This this object was the size of a cigar box, he said. Ah, but what was in the box? This is how we hold you through the breaks. And here comes one right now. You're listening to Dreamland. This is CBC.

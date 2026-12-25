@@ -220,7 +220,7 @@ Yeah.
 I guess I would like to get into the predictive area now. There are things you would like to warn people about. What's ahead?
 
 [00:21:47] Gordon-Michael Scallion:  
-Okay. Before I begin, I'd like to preface it by by indicating that one of the jobs of a futurist is to present their visions with the understanding that they're not always correct. They're not a hundred percent. I see my role much as a as a weather person. I see things coming. I can warn. I was a sailor when I was in Florida. I always listened to the, to weather reports because if there was going to be a storm or hurricane blowing or a spout or something, I wanted to know about it so that I could prepare for it.
+Okay. Before I begin, I'd like to preface it by by indicating that one of the jobs of a futurist is to present their visions with the understanding that they're not always correct. They're not a hundred percent. I see my role much as a weather person. I see things coming. I can warn. I was a sailor when I was in Florida. I always listened to the, to weather reports because if there was going to be a storm or hurricane blowing or a spout or something, I wanted to know about it so that I could prepare for it.
 
 [00:22:26] Art Bell:  
 Sure.
@@ -1252,7 +1252,7 @@ Okay, then okay, Michael. Then the and this is important to me. The extreme is r
 [01:56:49] Michael Lindemann:  
 Yes, you are. You are right, and we have to be very careful because, having said, we see a tendency toward more extreme. For example, we see a tendency toward higher mean global temperatures. Only a few tenths of a degree, but it is there. We have to ask ourselves: Is this within natural variation? Because there are cycles. They run a long period of time. They do not necessarily mean we're heading for you know global catastrophe. These cycles have a way of turning around. The planet is highly absorptive of these of these changes. So we don't know yet whether this really points to disaster.
 
-But we have to say if, for example, human behavior is contributing as it may be to the so-called global warming effect, and there are people who say that's not really happening. I happen to think it is, Art. But it's up for grabs. We don't have proof. Okay, so we have to just say, well, okay. How does the data fall today? In my book, the data says we are contributing to the to the changing climate toward more extreme, and we should behave ourselves in a way that would ameliorate that. That's what I would say.
+But we have to say if, for example, human behavior is contributing as it may be to the so-called global warming effect, and there are people who say that's not really happening. I happen to think it is, Art. But it's up for grabs. We don't have proof. Okay, so we have to just say, well, okay. How does the data fall today? In my book, the data says we are contributing to the changing climate toward more extreme, and we should behave ourselves in a way that would ameliorate that. That's what I would say.
 
 [01:57:54] Art Bell:  
 All right, Michael. Time is so short. For one, we're going to book you for an entire show shortly.

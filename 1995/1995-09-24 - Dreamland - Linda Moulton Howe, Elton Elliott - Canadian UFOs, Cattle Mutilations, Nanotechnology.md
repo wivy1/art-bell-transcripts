@@ -749,7 +749,7 @@ Yes.
 I now a computer stores data in the binary code on a disk or on hard drive or whatever. And you're talking about downloading information from a human brain. And what I'm missing here is where has it ever been proven that that information is stored in the brain in hard form like that? Well, this is exactly what cells don't have. Yes or no binary code thing.
 
 [00:58:27] Elton Elliott:  
-This is exactly my concern. This is exactly my concern. When I said that a that a photograph of a sunset is not a sunset. It's an image of something. And and absolutely that absolutely our minds don't necessarily operate on on off switches. And of course on the other hand with the new work in in DNA computers, and if you really want to look at it, which which don't operate on on off but operate off of the the four amino acid bases that's in DNA. If you look at DNA, DNA is in a sense the computer that runs our bodies. So our bodies do operate on different processes.
+This is exactly my concern. This is exactly my concern. When I said that a photograph of a sunset is not a sunset. It's an image of something. And and absolutely that absolutely our minds don't necessarily operate on on off switches. And of course on the other hand with the new work in in DNA computers, and if you really want to look at it, which which don't operate on on off but operate off of the the four amino acid bases that's in DNA. If you look at DNA, DNA is in a sense the computer that runs our bodies. So our bodies do operate on different processes.
 
 [00:59:01] Caller 7:  
 It runs a frog's body.

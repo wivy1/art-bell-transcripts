@@ -215,7 +215,7 @@ Yes.
 And you're not very impressed with what we've been seeing.
 
 [00:18:41] Art Bell:  
-No, I'm trying to. I'm trying to be honest. What I see so far are rocks.
+No, I'm trying to be honest. What I see so far are rocks.
 
 [00:18:46] Caller 5:  
 I was just wondering, what did you expect to see, or like, what? I mean, because.
