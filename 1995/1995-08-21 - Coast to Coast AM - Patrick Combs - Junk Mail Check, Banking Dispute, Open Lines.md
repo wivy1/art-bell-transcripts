@@ -1769,7 +1769,7 @@ If they push it that far, I would doubt. I believe the bank has a bigger legal s
 By a lawyer or two. All very interesting. You're just one of those people who have done one of those things that it will be at least in your life a footnote. Look, I'm giving you a chance to plug your book. You've spent two hours with me, and that's above and beyond the call of duty out in your time zone. It was the NBC story that caught my attention last night, so I could not resist. So, plug your book.
 
 [02:08:03] Patrick Combs:  
-Art, my book is called Major in Success. It it's about being successful in your career and in your life. And the highest compliment that I keep receiving since it's been published is people write to me every week about my book, and what they say is, I read the whole thing cover to cover without putting it down. It's the first book I've ever done that on. And you know, when I published that book, I fully expected that it might fall into the category that all books do, which 90% of books aren't read.
+Art, my book is called Major in Success. It's about being successful in your career and in your life. And the highest compliment that I keep receiving since it's been published is people write to me every week about my book, and what they say is, I read the whole thing cover to cover without putting it down. It's the first book I've ever done that on. And you know, when I published that book, I fully expected that it might fall into the category that all books do, which 90% of books aren't read.
 
 [02:08:30] Art Bell:  
 Right.
@@ -1781,7 +1781,7 @@ People read the whole thing, and it only takes a couple hours. But at the end, t
 All right. So how do they get your book? Where is it?
 
 [02:08:52] Patrick Combs:  
-It's in bookstores. It's in all major bookstores. All right. I have had the finest time on on your show, and I want to compliment you from the bottom of my heart that I wanted, I wanted serious treatment of this subject, exactly the way you made it happen. I wanted people to to get to exercise their right to to morals and values about this.
+It's in bookstores. It's in all major bookstores. All right. I have had the finest time on your show, and I want to compliment you from the bottom of my heart that I wanted, I wanted serious treatment of this subject, exactly the way you made it happen. I wanted people to to get to exercise their right to to morals and values about this.
 
 [02:09:18] Art Bell:  
 And you have them. Those who have accused you of not having them, I think, have been unfair to you. It is the way people are, though, and you have acknowledged you have no moral right nor claim on the money. However, there are some principles, and it just seems to me that what you're asking is not unreasonable. That they deal with you on a human basis, that they restore your account. That's it. You don't want part of the money, you don't want a pound of flesh. You just want reasonable treatment, and I'll bet you that you'll get it. I'll bet you, perhaps as a result of this show. I mean, I'm sure there's a bunch of bank people listening to this right now, and listening to you. And my guess is that's what they'll do when you get back. When do you go back to San Francisco?
