@@ -398,7 +398,13 @@ And we're asking for guidance. My cell phone rings. We pick it up. It's this guy
 Thank you, and take care. Oh my goodness, I wouldn't like that one bit. Somebody walks up to you and makes a comment out of nowhere, leaves the name John, and then somebody who would have absolutely no way of knowing your cell phone number calls you up, just offhandedly one day about Dreamland. Very weird. Wildcard line, you're on the air. Good
 
 [00:39:00] Caller 5 (Tony):  
-Good morning. How you doing, Art? Okay. You know, I was listening to Peter Davenport a second ago. I didn't catch the top of the program, but did he mention? Because I saw something out in the jacuzzi last night, about three forty-eight in the morning. It was about fourteen gray circular discs moving at a.
+Good morning. How you doing, Art?
+
+[00:39:01] Art Bell:  
+Okay.
+
+[00:39:02] Caller 5 (Tony):  
+You know, I was listening to Peter Davenport a second ago. I didn't catch the top of the program, but did he mention? Because I saw something out in the jacuzzi last night, about three forty-eight in the morning. It was about fourteen gray circular discs moving at a.
 
 [00:39:18] Art Bell:  
 All right. Well, you need to call Peter Davenport.
