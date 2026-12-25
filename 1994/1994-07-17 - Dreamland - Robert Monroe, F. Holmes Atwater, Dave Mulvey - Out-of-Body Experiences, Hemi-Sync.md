@@ -737,7 +737,7 @@ Yes.
 Yes, sir. Again, it sure is a pleasure to have you on here.
 
 [01:05:12] Robert Monroe:  
-Well, it's fun for me because I can I can open up a lot of things and don't have to be nearly so formal. But remember, radio is my old business.
+Well, it's fun for me because I can open up a lot of things and don't have to be nearly so formal. But remember, radio is my old business.
 
 [01:05:21] Art Bell:  
 Oh, it's a wonder. I love radio, Mr. Monroe. Somebody just sent me a fax, and they're asking about two things. One, in your travels, have you? Do you have any insight on two questions? One is, have you ever met with a being or met a being that is not human?
