@@ -2953,7 +2953,10 @@ Well, a cloaking device is very simply a device used when you wish to make your 
 Mm-hmm. I heard over in Atlantic, it disappeared for two seconds and reappeared. Mm-hmm. So.
 
 [02:12:42] Art Bell:  
-Well, it's Klingon technology. from Star Trek.
+Well, it's Klingon technology.
+
+[02:12:44] Caller 38 (Chris):  
+From Star Trek?
 
 [02:12:46] Caller 38 (Chris):  
 Well, it is.

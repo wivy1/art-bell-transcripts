@@ -3852,7 +3852,13 @@ And you are now?
 I'm almost 40.
 
 [03:47:54] Art Bell:  
-And you're almost 40. So at 20 at 26, you saw yourself. in a dream, in a dream, as forty,
+And you're almost 40. So at 20 at 26, you saw yourself.
+
+[03:47:59] Caller 37:  
+In a dream.
+
+[03:48:00] Art Bell:  
+In a dream, as forty,
 
 [03:48:03] Caller 37:  
 As forty,

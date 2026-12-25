@@ -835,7 +835,13 @@ I wouldn't want to, but you know what, Art? The important thing isn't what I wou
 Yeah.
 
 [01:10:00] Caller 11 (Scott):  
-So it doesn't matter what the you know when I'm saying I'm hearing the callers say yes or no, but you know if half the country is going to kill the other half, well the other half has to kill them to protect them. You know what I mean? Yes. And and so and that's why Art. The bottom line is yes.
+So it doesn't matter what the you know when I'm saying I'm hearing the callers say yes or no, but you know if half the country is going to kill the other half, well the other half has to kill them to protect them. You know what I mean?
+
+[01:10:14] Art Bell:  
+Yes.
+
+[01:10:15] Caller 11 (Scott):  
+And and so and that's why Art. The bottom line is yes.
 
 [01:10:18] Art Bell:  
 I got it. It's yes. That's how. Look, that's why I'm asking the question. And it's I understand it's not an easy question to answer, but I think I am getting honest answers, and so, no matter whether it's some great conspiracy or it's really an oil shortage or both, as he said, when it finally gets down to it, it's going to be the Mad Max world that everybody feared, and you're going to be drawn into it whether you like it or not. Was his point? Even he, if he should be of the half that wasn't intending to be violent, he would have to end up being in self-defense. Wildcard line, you're on the air.

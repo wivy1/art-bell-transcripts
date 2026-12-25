@@ -2471,7 +2471,7 @@ It is ours.
 We'll just call you his latest flame. Sorry, couldn't resist.
 
 [03:36:59] Clarissa Douglas:  
-From ABC News, I'm Clarissa Douglas. A TV station in Honolulu reports the sixteen civilians aboard the USS Greeneville last Friday, when the submarine surfaced under a Japanese fishing boat, were all major donors to a fund to restore the USS Missouri. The Navy confirms the tour was organized by retired Admiral Richard Macke, a former commander of U.S. Pacific Forces. He was forced into retirement in nineteen ninety after he made an insensitive comment about the rape of an Okinawan girl by American servicemen, the Coast Guard is suspending the search for the nine Japanese missing and presumed dead in the collision.
+From ABC News, I'm Clarissa Douglas. A TV station in Honolulu reports the sixteen civilians aboard the USS Greeneville last Friday, when the submarine surfaced under a Japanese fishing boat, were all major donors to a fund to restore the USS Missouri. The Navy confirms the tour was organized by retired Admiral Richard Macke, a former commander of U.S. Pacific Forces. He was forced into retirement in nineteen ninety-six after he made an insensitive comment about the rape of an Okinawan girl by American servicemen, the Coast Guard is suspending the search for the nine Japanese missing and presumed dead in the collision.
 
 [03:37:41] Joseph McClelland:  
 This was the most thorough search effort we have ever conducted.
