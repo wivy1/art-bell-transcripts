@@ -208,7 +208,7 @@ Oh, north of Toronto. Okay. I
 I listen to you on several different stations. Cleveland and sometimes I get you out of Toronto. I actually get you better on the Cleveland station than.
 
 [00:29:49] Art Bell:  
-Some nights, some night, you you might just for fun, go bottom of the dial to the top of the dial and tell me how many you can hear it on.
+Some nights, some night, you might just for fun, go bottom of the dial to the top of the dial and tell me how many you can hear it on.
 
 [00:30:00] Caller 2 (Larry):  
 Three different stations. I get you. I can't recall offhand.
@@ -319,7 +319,7 @@ Got a question and a request for a particular guest you might like to have on.
 Sure.
 
 [00:32:27] Caller 3 (John):  
-So, you read an article a couple weeks ago about the sun's solar wind ceasing for a period of time, and I I looked all over the internet.
+So, you read an article a couple weeks ago about the sun's solar wind ceasing for a period of time, and I looked all over the internet.
 
 [00:32:37] Art Bell:  
 Flat stopped.
@@ -331,7 +331,7 @@ Where can I find that information on the internet? I've looked at the NASA, SOHO
 Go to a newspaper website that carries the Associated Press and do a search on solar winds or solar wind, and you will find it quite quickly. It was a wire service story.
 
 [00:33:02] Caller 3 (John):  
-Okay, thank you. And and the guest, a guy that was on your affiliate here in Atlanta a few months back, had just written a book called " *Not by Fire but by Ice*."
+Okay, thank you. And the guest, a guy that was on your affiliate here in Atlanta a few months back, had just written a book called " *Not by Fire but by Ice*."
 
 [00:33:14] Art Bell:  
 That's right. Oh, I've interviewed him.
@@ -367,7 +367,7 @@ He's convinced that within the next twenty years, and it will happen overnight.
 Yeah. Well, that's the contention of my book. A coming global superstorm, that it will occur overnight. You see that the this this global warming thing sort of creeps and creeps and creeps like a rubber band stretching, and then boom! All of a sudden, it snaps, and we get a climate change. And you know we know that's occurred before, as I've said on the various interviews. We've got the woolly mammoths with the green stuff in their mouths. Now they were instantly frozen and in their bellies undigested, so they obviously were instantly frozen. The only other possible explanation scientists try to give because they can't explain it is well they must have fallen down in some sort of giant ice crack or something, but that doesn't explain a how the green stuff was growing on the ice, and it doesn't explain why there were not broken bones in the woolly mammoth's body. It didn't fall down; it got frozen instantly. Otherwise, there's no way in hell that green stuff could still be viable.
 
 [00:34:48] Caller 3 (John):  
-Yeah, you know, I tuned in about ten minutes into the interview, and he was talking about. He said, " Imagine back-to-back storms like Hurricane Mitch hitting hitting an Arctic front, and realize and realizing that an inch of precipitation, when it's frozen, creates a foot of snow, and and realizing that Hurricane Mitch dropped forty inches of precipitation in some parts of
+Yeah, you know, I tuned in about ten minutes into the interview, and he was talking about. He said, " Imagine back-to-back storms like Hurricane Mitch hitting hitting an Arctic front, and realize and realizing that an inch of precipitation, when it's frozen, creates a foot of snow, and realizing that Hurricane Mitch dropped forty inches of precipitation in some parts of
 
 [00:35:14] Art Bell:  
 That's right.
@@ -460,7 +460,7 @@ Sure.
 And that's why that's warmer. And if anything happens to change that North Atlantic Drift, then there is the possibility that Europe could become cooler. No one knows for certain, but there are signs of things happening, and this is part of the reason why the NOAA and the UK Meteorological Office put together this extraordinary, unprecedented letter. And they say, in fact, scientists now say they cannot explain this unusual warmth that has been happening at 0.35 degrees Fahrenheit per decade, without including the effects of both human-generated greenhouse gases and aerosols. The critical point is that we continue to see confirmation of the long-term warming trend, and that our climate is now changing rapidly. Our new data and understanding now point to the critical situation we face. To slow future change, we must take action soon. At the same time, because of our past and ongoing activities, we must learn to live with the likely consequences of more extreme weather, rising sea levels, changing precipitation patterns, ecological and agricultural dislocations, and the increased spread of human disease. Unquote.
 
 [00:50:21] Art Bell:  
-That's what I think we're going to have to do, Linda. I'm pretty pragmatic about this, and you know, on the one hand, yeah, you know, maybe if we suddenly stopped emitting greenhouse gases and stopped thinning the ozone and all the rest of it, maybe it would change something. But I'm not even convinced of that. I think there are large natural cycles, and that we are now exacerbating that with human activity. And and I'm pretty pragmatic about this, Linda. People are not going to give up their cars. That's all there is to it. In fact, in the rest of the world, they want cars. Well,
+That's what I think we're going to have to do, Linda. I'm pretty pragmatic about this, and you know, on the one hand, yeah, you know, maybe if we suddenly stopped emitting greenhouse gases and stopped thinning the ozone and all the rest of it, maybe it would change something. But I'm not even convinced of that. I think there are large natural cycles, and that we are now exacerbating that with human activity. And I'm pretty pragmatic about this, Linda. People are not going to give up their cars. That's all there is to it. In fact, in the rest of the world, they want cars. Well,
 
 [00:50:55] Linda Moulton Howe:  
 Last week I talked with Dr. James Baker, administrator of NOAA in Washington D.C., who was the co-signer on that letter with Peter Ewins, who is the CEO of the United Kingdom Meteorological Office in London.
@@ -1344,7 +1344,7 @@ Trying to do business in Moscow.
 The mafia just runs everything over there. Yep. They just death threats the whole nine yards. I mean this.
 
 [02:08:46] Art Bell:  
-No, you're absolutely right, and and that is liable to bring about a demand for the Iron Hand to return. I mean, there's a lot of
+No, you're absolutely right, and that is liable to bring about a demand for the Iron Hand to return. I mean, there's a lot of
 
 [02:08:55] Caller 11 (Steve):  
 Yeah
@@ -1428,7 +1428,7 @@ Two items tonight, if I
 Can. Okay.
 
 [02:11:28] Caller 13 (Sammy):  
-Item one. I'm glad you mentioned the three-day wait on the problems with the satellites on the on the the scanning and the problems with that.
+Item one. I'm glad you mentioned the three-day wait on the problems with the satellites on the scanning and the problems with that.
 
 [02:11:39] Art Bell:  
 Wasn't that amazing? I mean, that in itself is amazing. That they they of course did not tell us that until now. Number one. Number two. Even more serious, in my estimation, is the fact that five to seven hours every day, the Russians are unable to monitor whether we have launched an ICBM.
@@ -1440,7 +1440,7 @@ Good point. But what I think is really critical is you mentioned the point that 
 Yes.
 
 [02:12:11] Caller 13 (Sammy):  
-He he he told it as the head lead story on on his newscast. But then he brought in the the reporter from the Chicago Tribune, who was going to do the story in the Chicago Tribune the next morning.
+He told it as the head lead story on his newscast. But then he brought in the reporter from the Chicago Tribune, who was going to do the story in the Chicago Tribune the next morning.
 
 [02:12:22] Art Bell:  
 Yes.
@@ -1611,7 +1611,7 @@ The beer?
 Yeah. Wait, you're going to put this baby up and put it on the cam if if you've got a chance. But it's great. It's a fantastic picture.
 
 [02:18:40] Art Bell:  
-All right, my friend. Thank you. I I will accept and look at any posters, but all of them must compete for wall space with my Raiders cheerleaders poster. Actually, calendar. It has one cheerleader per month, and it's signed, "Love so and so." To Art, "Love so and so." Now, I don't know. Grazer, all right, they're all right,
+All right, my friend. Thank you. I will accept and look at any posters, but all of them must compete for wall space with my Raiders cheerleaders poster. Actually, calendar. It has one cheerleader per month, and it's signed, "Love so and so." To Art, "Love so and so." Now, I don't know. Grazer, all right, they're all right,
 
 [02:19:10] Art Bell:  
 But there are no Raiders cheerleader. I'll tell you that right now. I'm Art Bell. We'll be right back.
@@ -1701,7 +1701,7 @@ But at this time in the future. But I wanted to ask you.
 I personally considered it a big honor to live to the year 2000. Well,
 
 [02:27:27] Caller 17:  
-Yeah, I I didn't disagree with you on that. That is a big honor. Let me ask you. I found something that you might be interested in in a Esquire magazine. Strangely enough.
+Yeah, I didn't disagree with you on that. That is a big honor. Let me ask you. I found something that you might be interested in in a Esquire magazine. Strangely enough.
 
 [02:27:38] Art Bell:  
 Okay.
@@ -1791,7 +1791,7 @@ There you go.
 I called you during the hurricane we had come through here.
 
 [02:32:50] Art Bell:  
-Oh, I I remember indeed what a report you gave.
+Oh, I remember indeed what a report you gave.
 
 [02:32:54] Caller 19 (Ron):  
 Six cats, my girlfriend, and a dog, and we all survived it.
@@ -1974,7 +1974,7 @@ Ah!
 In fact, I said it really on the air. I'm sure you heard it. Mm-hmm. And I said, "Come on, let's let's let's get into this a little bit." I mean, I know he's I know the way, for example, he feels about global warming, and I wanted to get into that with him, but they wanted
 
 [02:40:48] Caller 22 (John):  
-All things considered. It was it was it was a confrontational and and an interesting appearance.
+All things considered. It was a confrontational and an interesting appearance.
 
 [02:40:54] Art Bell:  
 That's what I thought too. I appreciate your call, sir.

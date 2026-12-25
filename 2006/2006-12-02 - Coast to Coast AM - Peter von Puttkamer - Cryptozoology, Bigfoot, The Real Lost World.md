@@ -542,7 +542,7 @@ That's great. Now again, I don't want you to give things away here.
 Yeah.
 
 [01:22:57] Art Bell:  
-But did did did you find? Did you find? Any hands on evidence? Now, obviously, you did interviews with indigenous folks.
+But did you find? Did you find? Any hands on evidence? Now, obviously, you did interviews with indigenous folks.
 
 [01:23:08] Peter von Puttkamer:  
 Yes.
@@ -551,7 +551,7 @@ Yes.
 I'm sure heard all kinds of stories, but did you see anything? That you can talk about?
 
 [01:23:14] Peter von Puttkamer:  
-Well, I just want to yes, we did, but it was unexpected, and and it and it may lead us to clues about life on other planets.
+Well, I just want to yes, we did, but it was unexpected, and it may lead us to clues about life on other planets.
 
 [01:23:28] Art Bell:  
 What?
@@ -978,7 +978,7 @@ Oh, I think I've seen them all actually.
 Yeah, and and you know Wallace Beery was in the first one, and Willis O'Brien, who did all the effects for King Kong, cut his teeth on the Lost World. That's where they worked out all the claymation, all the stop motion, and what was so fascinating is so seven eight years later he does King Kong because you know the Lost World was the granddaddy of all of them, and it's really fascinating. Arthur Conan Doyle was a friend of Harry Houdini's, and they took The Lost World and they presented it to a group of magicians in New York. And they he defied them to figure out how they did it, and the magicians just could not figure this out because this is the first time anyone had seen huge dinosaurs depicted on screen with people walking in the foreground and shooting at them and being chased by them. And and you know, by today's Jurassic Park standards, it's pretty primitive. But you can certainly see how people would have been blown away by this.
 
 [02:05:50] Art Bell:  
-Well, Peter, as they say, this one's in the can. So what what do you imagine to do next? Are you gonna stick with this genre? Do you have something else planned that you can talk about?
+Well, Peter, as they say, this one's in the can. So what do you imagine to do next? Are you gonna stick with this genre? Do you have something else planned that you can talk about?
 
 [02:06:03] Peter von Puttkamer:  
 I'm working on a doc. I was back in the Amazon this year. I'm working on another slightly different documentary, but it's pretty be pretty fascinating. It's a story of the greatest botanist explorer of the 20th century, Richard Evans Schultes, and among his 2,000 plant discoveries were several well known hallucinogens, beginning in the 30s, 40s, and 50s. And it's an adventure tale in the footsteps of Richard Schultes and how what happened to the West when these sacred plants of indigenous peoples that were used very specifically in ceremony ended up hitting the West and impacting our culture, and how the jungle discoveries of Richard Schultes led to the psychedelic era.
@@ -1062,7 +1062,7 @@ He told me that his grandmother used to take them out in the woods, and he swear
 Well, as do many people, so many people have heard. Go ahead, Peter.
 
 [02:14:21] Peter von Puttkamer:  
-What what what did it sound like?
+What did it sound like?
 
 [02:14:23] Caller 7 (Karen):  
 The closest thing I could come to, and it doesn't even sound like it, would be a cougar. But I've heard cougar. It's like kind of between a woman's high screech and a cougar. I-it's just-it was just awesome.
@@ -1241,7 +1241,7 @@ And and you know these aren't like you know limestone sinkholes and water or som
 Oh yes,
 
 [02:34:50] Peter von Puttkamer:  
-And and so you know, cryptozoology isn't just about Jersey devils and chupacabras. It's about you know living, existing, breathing creatures.
+And so you know, cryptozoology isn't just about Jersey devils and chupacabras. It's about you know living, existing, breathing creatures.
 
 [02:35:02] Art Bell:  
 That's right,

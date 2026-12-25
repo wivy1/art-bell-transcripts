@@ -815,7 +815,7 @@ That's a very good point. I've often wondered about that myself. Doesn't the ene
 Yeah, and just not more than a day later. It wasn't like two weeks later. It was a couple days, but but the simple calculation is that the energy of evaporation, and of course the ocean is slightly cooler when that hurricane passes, and that's because this air is rushing over it, sucking off the warmer water, so it leaves it cooler. But that's not the energy that drives the hurricane. We're talking, you know, as far as energy equation, there's no balance at all. Nowhere near the energy to provide that hurricane with the energy it needs to be a hurricane.
 
 [01:21:35] Art Bell:  
-Does the fact that the physics involved is is as you suggest, and not as traditional meteorologists suggest account for the lack of accuracy of their predictions. In other words, they've never been able to get science right of weather. Now I know it's going to irritate the hell out of a lot of people, but I mean they they really haven't. They get it wrong a lot.
+Does the fact that the physics involved is as you suggest, and not as traditional meteorologists suggest account for the lack of accuracy of their predictions. In other words, they've never been able to get science right of weather. Now I know it's going to irritate the hell out of a lot of people, but I mean they really haven't. They get it wrong a lot.
 
 [01:22:01] James McCanney:  
 Right.
@@ -1070,7 +1070,7 @@ Well, it's too phenomenal, and as I recall, I'm trying to think if they had a se
 Anyway, if that kind of energy hit us, and there is an effect, despite the magnetic field being present, there is such a large effect on our weather and so forth. Then it accounts for an awful lot of recent activity, doesn't it?
 
 [01:39:29] James McCanney:  
-Great, and and absolutely, we have been very much affected by stronger weather. I believe it was the World Weather Organization, and I forget the exact name of it, but this past year, and they made made a blanket statement, like you say, there there has just been a tremendous increase in weather activity, and it's unexplainable in terms of standard meteorological.
+Great, and absolutely, we have been very much affected by stronger weather. I believe it was the World Weather Organization, and I forget the exact name of it, but this past year, and they made a blanket statement, like you say, there there has just been a tremendous increase in weather activity, and it's unexplainable in terms of standard meteorological.
 
 [01:39:54] Art Bell:  
 The World Meteorological Association, something like that, a normally very staid organization that would never lend itself to radical statements, just flat came out and said it, baby, is going to get it's bad and it's going to get worse.
@@ -1079,7 +1079,7 @@ The World Meteorological Association, something like that, a normally very staid
 Right, right.
 
 [01:40:11] Art Bell:  
-And and so what are they basing that on? Because they're using traditional meteorological knowledge and physics to explain. Well, they can't explain it, but that's what they'd be using versus what you believe to be true, right?
+And so what are they basing that on? Because they're using traditional meteorological knowledge and physics to explain. Well, they can't explain it, but that's what they'd be using versus what you believe to be true, right?
 
 [01:40:27] James McCanney:  
 Right, right. But it's interesting that this past spring, in April, someone-and I'm not sure if it was defense or if it was NASA or who exactly-put these satellites up. But it came out as an announcement: two large, much bigger than SOHO, much more sophisticated satellites. A pair of them were sent up to monitor. Their sole purpose was to monitor the solar energy in every aspect, and they wanted two of them because they wanted a pair of eyes, so to speak. To, to when flares came out, that was one of the problems with SOHO, is that when a flare came out, you couldn't-you had one point of view, so you couldn't tell if it was coming at us or going away or whatever. But with the new pair, they would be able to tell this and much with better instruments, modern instruments measure the solar conditions, and we have not heard anything out of these two satellites. But they obviously sent them up there because they believe the solar energy is way above normal.
@@ -1235,7 +1235,7 @@ The tourist industry.
 Well, it might. And now, now also, I note on your materials that I got to look at. You also apparently have commented. You actually have a pamphlet entitled *Surviving Planet X Passage*. Well, there were some strange folks who thought who gave us dates for the passage of Planet X, and well, it didn't didn't happen. Correct. Basically, it didn't happen. So you've obviously looked into the Planet X phenomena and have some opinion about it. Do you do you have any comment on that or?
 
 [01:56:36] James McCanney:  
-Yes. Oh, absolutely. Yeah. And and there again, when when I realized even as as we approached that May fifteenth date, and I had said all along, because I do my own observing as an astronomer, amateur astronomer, there was nothing coming in from there, and pictures were coming up on the internet, and I was looking and was well, I don't know what they're seeing, but I'm not seeing it.
+Yes. Oh, absolutely. Yeah. And there again, when I realized even as we approached that May fifteenth date, and I had said all along, because I do my own observing as an astronomer, amateur astronomer, there was nothing coming in from there, and pictures were coming up on the internet, and I was looking and was well, I don't know what they're seeing, but I'm not seeing it.
 
 [01:57:01] Art Bell:  
 Oh, they were seeing lens flares and all kinds of crap. I looked at some of the pictures, and I didn't see anything other than a lens flare. And they were trying to say it was some kind of body, and it was all being hidden. And it was that was baloney. Anyway,
@@ -1468,7 +1468,7 @@ Wait a minute! Wait a minute! You're saying they've lied to us before about cras
 Well, I'll give an example of one that was very much on the record. James Farquhar, who is a specialist at taking satellites and moving them into new orbits, took a satellite that was known as the ISEE-3, which is a very unknown solar observation satellite. It crossed between the magnetosphere and the open solar wind for years and monitored at Goddard Space Flight Center by a number of physicists, not very well known except people like me who may have just followed it, you know. But at any rate, as that satellite was nearing the end of its useful life, they decided to send it out. This was 1986. They sent it out to a comet called Giacobini-Zinner, and they renamed it the ICE, ICE-3, after ice. And it actually was the first satellite to reach a comet. So this technique of winding a satellite around planets and using gravitational boost to get it out of there and off to someplace more interesting is well known. When the CONTOUR mission of last July 4th took off from, yeah about a year ago 2002 July 4th there was a big fanfare and a mission was to go out and visit three comets and mysteriously on the initial burn it seemed to not appear when it came out the other side of the earth and NASA looked and said oh there's some streaks over there by the moon that must be it see you later bye and well I never bought that story
 
 [02:15:23] Art Bell:  
-Okay, what, what is it that you buy then? In other words, for example, the Galileo, what do you think they might what do you speculate they might do with it other than crash it into Jupiter
+Okay, what is it that you buy then? In other words, for example, the Galileo, what do you think they might what do you speculate they might do with it other than crash it into Jupiter
 
 [02:15:36] James McCanney:  
 Well there is a probe that will it was designed to crash into Jupiter's upper atmosphere crash is probably not a good word because it's just a very thin atmosphere up there. But at any rate, there are two disks on Galileo. I think there's two, possibly one, that was designed to actually go down into the atmosphere as part of the probe. And what I think they would do to answer that part of the question is send it down into the southern hemisphere, where possibly something that I suspect is down there and very difficult to see. Now, when new large comets come into the solar system, way way out there, they break the initial capacitor out there, and they form a very loose bound cloud around them, and they they're very difficult to see.

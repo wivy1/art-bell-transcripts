@@ -221,7 +221,7 @@ Right. Ken, of course, is kind of orbiting around watching this, as are many oth
 Well, I am just not clear, Richard, on how she was selling this as something that was disturbing the press. That's bull.
 
 [00:27:39] Ken Johnston:  
-Well, Richard asked that question, and he asked specifically, "Who is it bothering?" And she said, "Well, members of the press." And he says, "Well, you know, get me someone that it's bothering," and and she couldn't.
+Well, Richard asked that question, and he asked specifically, "Who is it bothering?" And she said, "Well, members of the press." And he says, "Well, you know, get me someone that it's bothering," and she couldn't.
 
 [00:27:52] Richard C. Hoagland:  
 So she went in this little shack. It was more like a like a almost was a vine covered cottage. It was a natural paneled glass in control room where the NASA people and the Air Force people would gather.
@@ -310,7 +310,7 @@ And and excitement that just started to come up in everyone. I know it did in me
 No, I can understand how the press, after the event, after the thing is finally gone, becomes a small dot and then is finally gone. Suddenly, their attention would turn toward what it's going to do, and Richard and Ken would represent a definite hook, an angle for anybody in the press with regard to something beyond the physicality of the launch. And so I understand how they would turn their attention suddenly to Richard.
 
 [00:35:18] Dana:  
-Yeah, I really think if they, we wouldn't have had the Richard wouldn't have had his poster and information there that they probably would have just filmed it and then left and gone to the press conference and it it would not have had the impact that it did with the press definitely.
+Yeah, I really think if they, we wouldn't have had the Richard wouldn't have had his poster and information there that they probably would have just filmed it and then left and gone to the press conference and it would not have had the impact that it did with the press definitely.
 
 [00:35:35] Art Bell:  
 What about you, Dana? What impact did all this have on you to make you get on a train and go all the way from Albuquerque to the Cape? What in the world was so strong? What was the pull for you, Dana?
@@ -398,7 +398,7 @@ Well, that's exactly right. I had one of my friends at Boeing had told me about 
 All right, you headed the data and photo control department for a period of time. You had these photographs at home, Ken.
 
 [00:48:34] Ken Johnston:  
-Well, I it's interesting. Back in those days, when when NASA would complete a mission, they would have a lot of extra copies of pictures made and make them available to the rank and file people working out at the Johnson Space Center.
+Well, I it's interesting. Back in those days, when NASA would complete a mission, they would have a lot of extra copies of pictures made and make them available to the rank and file people working out at the Johnson Space Center.
 
 [00:48:47] Ken Johnston:  
 Huh. In my capacity, I would have to have four complete sets of all the pictures, orbital pictures as well as lunar surface pictures. And needless to say, at one point in time, I was told to destroy all of them, just get rid of them, and just keep one set and what they would keep as a master set. And I just couldn't see doing that.
@@ -407,7 +407,7 @@ Huh. In my capacity, I would have to have four complete sets of all the pictures
 Why would they? Excuse me, Ken. Why would they tell you to destroy them?
 
 [00:49:11] Ken Johnston:  
-Well, it didn't seem totally well. It did seem kind of strange to me at the time. I wouldn't done what I did. That had followed about a month or two after a particular situation had come up where I had been out to show the 60 millimeters frequent camera film of of the Apollo 14 mission,
+Well, it didn't seem totally well. It did seem kind of strange to me at the time. I wouldn't done what I did. That had followed about a month or two after a particular situation had come up where I had been out to show the 60 millimeters frequent camera film of the Apollo 14 mission,
 
 [00:49:31] Art Bell:  
 Right?
@@ -416,7 +416,7 @@ Right?
 And it was during that showing for Dr. Thornton Page, who was the chief scientist, chief astronomer for the space program there. And it was during that showing that on the backside of the moon, as the command module was coming around, filming that there was a particular crater that had a cluster of about five or six really bright lights on in the shadow portion of it, and looked like a column of steam plume or something like that coming up. And Dr. Page had me stop the camera, and I was using what they call a film camera, analysis sequence camera, like a stop and go frame by frame and zoom in and out. Sure. Sure. He turned to his other about nine other astronomers, scientists, and kind of said, " But isn't that interesting?" They all kind of chuckled and laughed, kind of like an inside joke, and I was told to complete the showing and then check the film back into the NASA photo laboratory, which I did. The next day, I had to check the same film out and show it to the rest of the rank and file at the main assembly building we had at JSC. And I was excited, telling the guys, " You can't believe what's on the backside of the moon. It was it was coming up at that phase of it, and then we came up in a crater and clicked right on by. I checked the film, and there were no cuts or splices. It was exactly what it. You're telling me that same shot wasn't there? That's exactly right. Oh my God! It vanished. It vanished. The only way they could have done it is that they would have had to cut out that section and then duplicated the film so that it looked absolutely pristine. Overnight. Overnight. twenty-four hours.
 
 [00:51:01] Art Bell:  
-Oh, it was on the phone. That's incredible. See that that just underscores everything that Richard says. And I, you know, I want to believe that NASA is honest. But after you hear this sort of thing, it's really hard. It's hard to believe. But and then then when did this order to destroy? I mean I I can't believe what the justification could be for destroying archives of film.
+Oh, it was on the phone. That's incredible. See that that just underscores everything that Richard says. And I, you know, I want to believe that NASA is honest. But after you hear this sort of thing, it's really hard. It's hard to believe. But and then when did this order to destroy? I mean I I can't believe what the justification could be for destroying archives of film.
 
 [00:51:26] Richard C. Hoagland:  
 Let me interrupt for a second. Yeah. Before I went with Cronkite, before I became a NASA consultant, long before, you know, I met Ken Johnston or was interested in any of this stuff. This is the ten, twenty, thirty years ago. I was in the museum field art. I was curator of astronomy and space science at the Museum of Science in Springfield, Massachusetts, I kind of cut my eye teeth on science at the museum level. Later, I was the assistant director of the Gengras Science Center, which was a big natural history museum in West Hartford, Connecticut. And then I went on to be head of special projects at Hayden Planetarium in New York City. And in each of those three capacities, if NASA people had come to us and said, "We've got some film we want to get rid of. Would you take it off our hands?" 
@@ -455,7 +455,7 @@ That's incredible. And Ken, again, there is no question about the fact that you 
 That's correct.
 
 [00:55:44] Richard C. Hoagland:  
-Gone. That's correct. Now what's important is that the gentleman that he's referring to, Dr. Thornton Page, who I knew and worked with at the same in the same time frame for separate reasons, but Thornton Page and I were friends. Dr. Page was a member of of the original Robertson Panel.
+Gone. That's correct. Now what's important is that the gentleman that he's referring to, Dr. Thornton Page, who I knew and worked with at the same in the same time frame for separate reasons, but Thornton Page and I were friends. Dr. Page was a member of the original Robertson Panel.
 
 [00:56:02] Art Bell:  
 All right, hold it there. We'll come back to this, Richard. That just blows me away. Look, if you can't believe them once, then in my opinion, that lays a foundation for why you shouldn't believe them twice. We'll be right back.
@@ -1032,7 +1032,7 @@ Yeah, and I'm looking forward to looking at the material on the on the Enterpris
 It will be probably posted by Keith Rowland tomorrow night. Alrighty. Alright, good.
 
 [01:51:21] Art Bell:  
-Tomorrow night, huh? What what actually is going to be up there, Richard?
+Tomorrow night, huh? What actually is going to be up there, Richard?
 
 [01:51:24] Richard C. Hoagland:  
 We have a very careful narrative linking all of the material up through the first landing, with source documentation, the books, the memos, the flight plans, the emblematic material, the celestial patterns. It will all be there, and there'll be additional material in the libraries, you know, to to back up what's going to be in this one continuous narrative, with a lot of illustrations, because the web is very visual.
@@ -1164,7 +1164,7 @@ That's what I said on CBN.
 Good enough. And even having said that on CBN, Richard, they still didn't want to air it?
 
 [01:55:30] Richard C. Hoagland:  
-Well, no, I don't know actually whether the piece ever ran. I have a copy of the tape. I know the piece that the the reporter produced. In fact, let me correct that. I do know that it ran. I know that after Robertson saw it, that's when his displeasure was exemplified, and that's
+Well, no, I don't know actually whether the piece ever ran. I have a copy of the tape. I know the piece that the reporter produced. In fact, let me correct that. I do know that it ran. I know that after Robertson saw it, that's when his displeasure was exemplified, and that's
 
 [01:55:49] Art Bell:  
 When he said no more. Exactly. All right, east of the Rockies, you're on the air with Richard C. Hoagland. Hi. Hello. Going once, twice, gone. West of the Rockies, you're on the air with Richard C. Hoagland. Hello. Yes,

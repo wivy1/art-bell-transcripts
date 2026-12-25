@@ -32,13 +32,13 @@ Well, may you live in interesting times.
 Well, I don't know if that's a curse. I, you know, some days it is. Some days
 
 [00:02:31] Richard C. Hoagland:  
-That's how the Chinese termed it. Yeah. And I think it's because at a time when that, I don't know whether it was Confucius or somewhat later, but for most of human history, at least the human history that we have been given, the normal state of affairs was nothing changed. And if things changed, they usually changed for the worse. So the the concept that if you lived in interesting changing times, it was a curse, was because most changes were of an ill variety,
+That's how the Chinese termed it. Yeah. And I think it's because at a time when that, I don't know whether it was Confucius or somewhat later, but for most of human history, at least the human history that we have been given, the normal state of affairs was nothing changed. And if things changed, they usually changed for the worse. So the concept that if you lived in interesting changing times, it was a curse, was because most changes were of an ill variety,
 
 [00:03:02] Art Bell:  
 Negative nature.
 
 [00:03:03] Richard C. Hoagland:  
-In this case, I I really don't know whether these changes bode ill or good for us. Considering if the status quo has not been good for us, I think changes at least got a fifty-fifty shot of you know boding better for us. So I'm encouraged by the developments, particularly the fact that you're going to get a chance to talk to Dr. Mitchell directly tomorrow night, which I have been unable to achieve. And obviously, I have a couple of questions I would like to pass along for you to ask him.
+In this case, I really don't know whether these changes bode ill or good for us. Considering if the status quo has not been good for us, I think changes at least got a fifty-fifty shot of you know boding better for us. So I'm encouraged by the developments, particularly the fact that you're going to get a chance to talk to Dr. Mitchell directly tomorrow night, which I have been unable to achieve. And obviously, I have a couple of questions I would like to pass along for you to ask him.
 
 [00:03:34] Art Bell:  
 I thought you might.
@@ -374,7 +374,7 @@ Well, I mean that is highly speculative. He claimed on Michael Jackson that in f
 Doesn't look it.
 
 [00:42:59] Richard C. Hoagland:  
-Well, but he is. You know, he's not. He's not saying anything. He's saying, in fact, he is in good health. he is. Carl is a very bright person. I can say that because I've known him a long time. I have been pained that he does not look at this data and been honest and forthcoming. When when McDaniel did his report, his voluminous report,
+Well, but he is. You know, he's not. He's not saying anything. He's saying, in fact, he is in good health. he is. Carl is a very bright person. I can say that because I've known him a long time. I have been pained that he does not look at this data and been honest and forthcoming. When McDaniel did his report, his voluminous report,
 
 [00:43:21] Art Bell:  
 Yes,
@@ -582,7 +582,7 @@ Who have have done yeoman service in accommodating our our guest privileges on y
 Yes, Keith is good at that.
 
 [00:52:18] Richard C. Hoagland:  
-They are superb. I I cannot say enough nice things about Keith Rowland and and Myron. They also, by the way, tonight acknowledged on on our website that it's my birthday tonight.
+They are superb. I cannot say enough nice things about Keith Rowland and Myron. They also, by the way, tonight acknowledged on our website that it's my birthday tonight.
 
 [00:52:30] Art Bell:  
 Happy birthday!
@@ -612,7 +612,7 @@ Anyway, I don't think I'm going to tell you after that.
 Fine.
 
 [00:53:00] Richard C. Hoagland:  
-Anyway, I'm old enough to have been Walter Cronkite's science advisor. Think about that. Anyway, so we were talking back and forth, and and we have reached an agreement where Myron and Keith will operate and maintain the Enterprise Mission website. And it is officially launched tonight.
+Anyway, I'm old enough to have been Walter Cronkite's science advisor. Think about that. Anyway, so we were talking back and forth, and we have reached an agreement where Myron and Keith will operate and maintain the Enterprise Mission website. And it is officially launched tonight.
 
 [00:53:22] Art Bell:  
 Tonight
@@ -630,7 +630,7 @@ And in the next you know a few days, we're going to add a lot more interesting t
 Yes.
 
 [00:54:14] Richard C. Hoagland:  
-How people on the web can can see the same thing. I am determined. This web is going to be useful for educating people on how to look at this data because the data is there. If people aren't seeing it, it's because they don't even know how to begin to look. They're expecting McDonald's.
+How people on the web can see the same thing. I am determined. This web is going to be useful for educating people on how to look at this data because the data is there. If people aren't seeing it, it's because they don't even know how to begin to look. They're expecting McDonald's.
 
 [00:54:30] Art Bell:  
 All right, they'll people. It's not
@@ -709,7 +709,7 @@ This is CBC.
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:59:03] Art Bell:  
-Raging through the night time with live talk radio, and you can thank the radio station you're listening to right now, instead of recycling, regurgitating, relentlessly old repeats of stuff that happened in some other time. So, good morning. Back to Richard in a moment. Richard, here is yet another young man in Memphis, Tennessee, asking ye shall receive. What is your your first name, please?
+Raging through the night time with live talk radio, and you can thank the radio station you're listening to right now, instead of recycling, regurgitating, relentlessly old repeats of stuff that happened in some other time. So, good morning. Back to Richard in a moment. Richard, here is yet another young man in Memphis, Tennessee, asking ye shall receive. What is your first name, please?
 
 [00:59:30] Caller 2 (Charles):  
 Charles.
@@ -1230,7 +1230,7 @@ Yes. And we've made progress. The trend curve is for more freedom, not less. The
 Absolutely correct.
 
 [01:27:44] Richard C. Hoagland:  
-And here we are. and we stood in Washington, and and in the full withering fire of the Washington Post. All right, we basically said, okay, guys, this is what's out there. And within days, Carl Sagan is saying on ABC that Hoagland might be right about Mars. And Ed Mitchell is saying the government's been hiding UFOs for fifty years.
+And here we are. and we stood in Washington, and in the full withering fire of the Washington Post. All right, we basically said, okay, guys, this is what's out there. And within days, Carl Sagan is saying on ABC that Hoagland might be right about Mars. And Ed Mitchell is saying the government's been hiding UFOs for fifty years.
 
 [01:28:04] Art Bell:  
 I know.
@@ -1272,7 +1272,7 @@ And my assistant Kerry Clark and my editor of the Martian Horizons, which by the
 Yes,
 
 [01:30:00] Richard C. Hoagland:  
-It's somewhat archaic to have a journal called Martian Horizons. So we're thinking of changing the name, maybe Planetary Horizons or something like that. Anyway, Susan and Kerry were in attendance. I was supposed to go to this dinner and sit on the front row table and listen to Maggie Thatcher talk about the 21st century. And unfortunately, I was ill, so they they represented the Enterprise mission in my absence. They carried a tape recorder with them.
+It's somewhat archaic to have a journal called Martian Horizons. So we're thinking of changing the name, maybe Planetary Horizons or something like that. Anyway, Susan and Kerry were in attendance. I was supposed to go to this dinner and sit on the front row table and listen to Maggie Thatcher talk about the 21st century. And unfortunately, I was ill, so they represented the Enterprise mission in my absence. They carried a tape recorder with them.
 
 [01:30:25] Art Bell:  
 Yes.
@@ -1406,7 +1406,7 @@ We're going to be asking you about tetrahedral physics and you know reaction of 
 I'm right here.
 
 [01:37:19] Art Bell:  
-All right. You are the very person, are you not, who called the Michael Jackson show when when was that? You tell me.
+All right. You are the very person, are you not, who called the Michael Jackson show when was that? You tell me.
 
 [01:37:29] Caller 3 (Aaron):  
 That was roughly last weekend or Monday or so. I am a little groggy when I had made that call. I had just woken up. I work at night shift at the LAX airport.

@@ -26,7 +26,7 @@ Well, I've been doing a little bit of detective work because the question is thi
 Or could it be both?
 
 [00:03:37] Whitley Strieber:  
-Well, it could be both. But the the actual truth is that the technologies that we're using now have been in place for quite a while, they're not all that new. The particular Air Force telescope that's being used by by JPL now to has been being used by JPL to track near near Earth asteroids for the past year is a technology that's been in in use since since I think the late 80s. So it's definitely not not new.
+Well, it could be both. But the actual truth is that the technologies that we're using now have been in place for quite a while, they're not all that new. The particular Air Force telescope that's being used by JPL now to has been being used by JPL to track near Earth asteroids for the past year is a technology that's been in use since I think the late 80s. So it's definitely not new.
 
 [00:04:11] Art Bell:  
 It's not new. Now, so then, what is new? Our concern, or are we actually, as you pointed out, moving into an area, and we do move. Everything is moving. Where there's simply thousands of years ago, where there was many strikes, there were many strikes on the Earth, the Moon. I mean, look at the Moon; it's a mess. Are we moving back into this? And if we are, could it be that suddenly there will be many Earth-crossing asteroids that we ought to worry about?

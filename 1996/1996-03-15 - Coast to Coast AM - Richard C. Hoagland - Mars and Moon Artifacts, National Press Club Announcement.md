@@ -259,7 +259,7 @@ Well, I think so because not only do we have the photographs, but for the first 
 What kind of people are going to be there?
 
 [00:22:56] Richard C. Hoagland:  
-These are people who were at NASA, who were part of the the Apollo experience, who have firsthand knowledge of briefing of the astronauts, of return of data and samples and photographs. One of the individuals who is a we are embargoing all the names until next week because I don't want any untoward pressure brought to bear on these.
+These are people who were at NASA, who were part of the Apollo experience, who have firsthand knowledge of briefing of the astronauts, of return of data and samples and photographs. One of the individuals who is a we are embargoing all the names until next week because I don't want any untoward pressure brought to bear on these.
 
 [00:23:18] Art Bell:  
 Oh, that's entirely proper, I think. But
@@ -289,7 +289,7 @@ Let me let me we we can easily get scattered. So let me close this thought. We n
 All right, I I can understand how all of this in the beginning happened. Without there are certain things I too can't say on the air, Richard. And I've had some people come to visit me on a couple of subjects that don't relate to this, but official type government stuff. And I you know I can't talk about it. And they told me I can't talk about it, and I I respect that. It's sort of a this is a national security kind of thing, and we've got to ask your cooperation. And I cooperated. Now again, it doesn't relate to this. So before everybody starts faxing me like crazy, but it is a national security thing. And and frankly, you got a couple guys sitting here in suits, you know, from a unnamed big agency, and you you you cooperate, Richard. I mean, if you're a good American, you cooperate. Now, we're down line from this thing with you with the the NASA business a long way, and it may be that people have had second thoughts and people, for their own reasons, have decided it's time. But I'll tell you, that's a very brave thing to do.
 
 [00:27:30] Richard C. Hoagland:  
-Well, I think well, not to take away from the courage and integrity of the individuals who are going to be standing up there with us on on Thursday, the fact is that I think they and many others are seeing the handwriting on the wall. It is only a matter of time before this comes out. The data which we have marshaled, the data we have put together, the the comprehensive, different missions, different lighting, different geometry, is overwhelming. Any rational person who sets aside their preconception that this can't be real, and simply looks at the evidence,
+Well, I think well, not to take away from the courage and integrity of the individuals who are going to be standing up there with us on Thursday, the fact is that I think they and many others are seeing the handwriting on the wall. It is only a matter of time before this comes out. The data which we have marshaled, the data we have put together, the comprehensive, different missions, different lighting, different geometry, is overwhelming. Any rational person who sets aside their preconception that this can't be real, and simply looks at the evidence,
 
 [00:28:06] Art Bell:  
 Is overwhelming.
@@ -495,7 +495,7 @@ I got a call from one of our associates in Hawaii, who claimed that the local TV
 Right.
 
 [00:47:20] Richard C. Hoagland:  
-So she went out to look, and lo and behold, and on the Big Island apparently sent a camera crew, out to the the beach, and when it came over, they actually were able to get fairly decent video, which she then got on the horn and got them to copy on VHS, Super VHS for us, which she then FedExed. Do you know that it cost $150 to FedEx one day service from Hawaii?
+So she went out to look, and lo and behold, and on the Big Island apparently sent a camera crew, out to the beach, and when it came over, they actually were able to get fairly decent video, which she then got on the horn and got them to copy on VHS, Super VHS for us, which she then FedExed. Do you know that it cost $150 to FedEx one day service from Hawaii?
 
 [00:47:54] Art Bell:  
 Boy.
@@ -660,7 +660,7 @@ And they're absolutely correct. So what we have to demand is if anybody shows up
 Well, they wouldn't come to me. They'd come to my web page, people, or the Internet. I don't know how they'd get it done, but. All right. This: "Dear Art, think of what the Brookings study is intimating. In other words, that we humans are such big egotists that the knowledge of civilizations other than our own is simply too big for us to handle." Wow. Frank, KABC in LA.
 
 [00:56:31] Richard C. Hoagland:  
-Yeah, well, that's absolutely true. That's exactly what they they thought of it, and that's what they still think, and that's why we can't let them get away with it any longer. And that's why these folks that are willing to stand up there with us, who remember, are inside NASA people who worked hand in glove with the crews, the astronauts, the flight directors, who were responsible for data, for dissemination of data to scientists around the world, who handled the photographs, who were told to destroy these photographs, and because their conscience was so pained.
+Yeah, well, that's absolutely true. That's exactly what they thought of it, and that's what they still think, and that's why we can't let them get away with it any longer. And that's why these folks that are willing to stand up there with us, who remember, are inside NASA people who worked hand in glove with the crews, the astronauts, the flight directors, who were responsible for data, for dissemination of data to scientists around the world, who handled the photographs, who were told to destroy these photographs, and because their conscience was so pained.
 
 [00:57:00] Art Bell:  
 Yes,
@@ -879,7 +879,7 @@ I'm certain of it.
 Yes.
 
 [01:08:20] Art Bell:  
-Of course, it, it, it challenges the entire paradigm, religious-
+Of course, it challenges the entire paradigm, religious-
 
 [01:08:24] Richard C. Hoagland:  
 And the paradigm don't want to be challenged.
@@ -1140,7 +1140,7 @@ Well, because it was the thirty years and all that.
 Oh, I see. Come on, folks.
 
 [01:26:40] Richard C. Hoagland:  
-That's right. It's a moveable feast, and it is going to be a feast. All right. Let me let me get to the specifics for a second here. But but someone sent in some fax questions. We're getting faxes here as well.
+That's right. It's a moveable feast, and it is going to be a feast. All right. Let me get to the specifics for a second here. But someone sent in some fax questions. We're getting faxes here as well.
 
 [01:26:52] Art Bell:  
 Of course.
@@ -1293,7 +1293,7 @@ And if it does, you know, how do we get it?
 Right.
 
 [01:39:01] Richard C. Hoagland:  
-And I've put my minions. You know my my helpers, the folks that are out there, which have been incredibly helpful to us, and they came up with it. So let me give you the story. It's kind of interesting.
+And I've put my minions. You know my helpers, the folks that are out there, which have been incredibly helpful to us, and they came up with it. So let me give you the story. It's kind of interesting.
 
 [01:39:11] Art Bell:  
 Sure.
@@ -1359,7 +1359,7 @@ So we have friends in Washington, on Capitol Hill, who are, how should I say, ai
 Yes,
 
 [01:45:23] Richard C. Hoagland:  
-Who are quietly working with this project. I call one of them, who has been very dedicated, and and you know was right there, and I said, would you help me track this down? He says, oh, I'll call over to the Senate Library. A friend over there owes me a favor anyway. Within an hour, he had gone to the archives downstairs on Capitol Hill in the Senate Library, and found in the microfiche the actual reproduction of this New York Times article.
+Who are quietly working with this project. I call one of them, who has been very dedicated, and you know was right there, and I said, would you help me track this down? He says, oh, I'll call over to the Senate Library. A friend over there owes me a favor anyway. Within an hour, he had gone to the archives downstairs on Capitol Hill in the Senate Library, and found in the microfiche the actual reproduction of this New York Times article.
 
 [01:45:53] Art Bell:  
 And so that's how you got it.
@@ -1427,7 +1427,7 @@ He's published the headline thirty years ago. Actually, it was his father who pu
 That's wonderful.
 
 [01:48:50] Richard C. Hoagland:  
-Would that be a a leaping to a conclusion here?
+Would that be a leaping to a conclusion here?
 
 [01:48:53] Art Bell:  
 Well, it might be a little bit of a leap because we can't. We don't know for sure. We don't know, of course. I think it might be a logical speculation.
@@ -1659,7 +1659,7 @@ Well,
 I mean, we're not handing out gilt-edged invitations.
 
 [02:07:09] Art Bell:  
-What about the the quality of the persons that you're going to have telling their story for the first time?
+What about the quality of the persons that you're going to have telling their story for the first time?
 
 [02:07:18] Richard C. Hoagland:  
 Well, the key thing here is we have NASA insiders who had key, very responsible positions within the agency, working with the astronauts, working with the lunar data, working with Apollo, who are standing up and saying this is what was going on?
@@ -1680,7 +1680,7 @@ So we are we are covering the full spectrum. If Carl wants to show up, he is mor
 I doubt that he will.
 
 [02:08:03] Richard C. Hoagland:  
-Carl made a decision years ago, and now again, I'm speculating, but I've known him pretty well over the years, and I think I can, you know, say this with some modicum of you know veracity. I believe Carl believes the negative side of the human condition-that he is an elitist, that he really thinks that we'll all go crazy if we find out that we're not the the brightest guys on the block. I think Carl underestimates the human condition by about ten thousand orders of magnitude.
+Carl made a decision years ago, and now again, I'm speculating, but I've known him pretty well over the years, and I think I can, you know, say this with some modicum of you know veracity. I believe Carl believes the negative side of the human condition-that he is an elitist, that he really thinks that we'll all go crazy if we find out that we're not the brightest guys on the block. I think Carl underestimates the human condition by about ten thousand orders of magnitude.
 
 [02:08:34] Art Bell:  
 Well, you may be overrating it by some, Richard. I mean, the people listening to this program, me, yes, I think we could handle it, but we don't represent the totality of the population. And
@@ -1716,7 +1716,7 @@ I am in L. A.
 Okay.
 
 [02:09:08] Caller 2:  
-Got a question for you, Richard. any of the astronauts that were privy to any of this information with the murals and and any of the other evidence, are any of them willing to come forward, or you know, did they see the information in a light that where they could actually step up and be credible people?
+Got a question for you, Richard. any of the astronauts that were privy to any of this information with the murals and any of the other evidence, are any of them willing to come forward, or you know, did they see the information in a light that where they could actually step up and be credible people?
 
 [02:09:31] Art Bell:  
 Good question. I know Armstrong has made statements that should curl your hair a little bit. Other than that, Richard.
@@ -1818,7 +1818,7 @@ Okay.
 Anyway, let me thank Jan Eller who sent me a fax this evening, and yes, I want to. I want her to keep sending us stuff because we need to know what's going on with HAARP.
 
 [02:13:00] Caller 4:  
-Yeah. The question regarding what you have mentioned before with the Mars missions and and things that have been observed on Mars, it's conceivable, I would say, that maybe our past civilizations have gone further and beyond and have come back. And was there any correlation or things that were similar, and with what you found in Mars photographs, and what has been reported to have been found on the Moon.
+Yeah. The question regarding what you have mentioned before with the Mars missions and things that have been observed on Mars, it's conceivable, I would say, that maybe our past civilizations have gone further and beyond and have come back. And was there any correlation or things that were similar, and with what you found in Mars photographs, and what has been reported to have been found on the Moon.
 
 [02:13:36] Richard C. Hoagland:  
 Yes, numerically, geometrically, mathematically, it all is converging. And in the Clementine report that we wrote and published last, you know, several months ago, we list the specifics. So if you want to get a copy of the Clementine document, you just fax us here at the Mars mission, and we'll let you know how to get it.

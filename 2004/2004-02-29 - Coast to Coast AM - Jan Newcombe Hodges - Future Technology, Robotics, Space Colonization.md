@@ -698,7 +698,7 @@ Yeah,
 Runs a little bit more, stops, charges up. We're a long ways from where we should be.
 
 [00:53:06] Art Bell:  
-We sure are. And and you think that's all because of big companies, huh?
+We sure are. And you think that's all because of big companies, huh?
 
 [00:53:11] Jan Newcombe Hodges:  
 Yes, I do. I was involved in that deeply.
@@ -841,7 +841,7 @@ Okay, I think I'm with you now. So so for whatever element the plate is made of,
 Correct.
 
 [00:56:49] Art Bell:  
-Can, can you give me an example?
+Can you give me an example?
 
 [00:56:51] Jan Newcombe Hodges:  
 Okay.
@@ -2262,7 +2262,7 @@ Well, aren't you something to find out about? How long have you been doing this 
 Since about '95.
 
 [02:05:28] Art Bell:  
-You you sound like we're getting into an area where there are secrets.
+You sound like we're getting into an area where there are secrets.
 
 [02:05:36] Jan Newcombe Hodges:  
 Yes.
@@ -3146,7 +3146,7 @@ Track down Bin Laden. Well, unfortunately, he didn't take one of those little de
 Never stand him.
 
 [02:47:34] Art Bell:  
-Yeah, yeah. So I, I don't know about that. Wildcard Line. You're on the air with Jan Hodges. Hello.
+Yeah, yeah. So I don't know about that. Wildcard Line. You're on the air with Jan Hodges. Hello.
 
 [02:47:39] Caller 23:  
 How you doing?
