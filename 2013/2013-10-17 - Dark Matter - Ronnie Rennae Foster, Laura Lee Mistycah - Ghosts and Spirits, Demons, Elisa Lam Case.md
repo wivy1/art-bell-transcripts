@@ -79,7 +79,7 @@ We were booked for October 29th.
 Oh, way out to the 29th.
 
 [00:14:25] Ronnie Rennae Foster:  
-Way out to the 29th, and their producer had called to see if we could do two hours instead of one because the last four years they gave us one hour, and now they were going to, yeah, they were going to increase us to two hours, and we were pretty happy about that.
+Way out to the 29th, and their producer had called to see if we could do two hours instead of one because the last four years they gave us one hour, and now they were going to increase us to two hours, and we were pretty happy about that.
 
 [00:14:44] Art Bell:  
 Well, good.

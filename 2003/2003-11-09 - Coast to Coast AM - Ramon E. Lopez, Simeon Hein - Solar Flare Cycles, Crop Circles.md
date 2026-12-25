@@ -732,7 +732,7 @@ Well, it's kind of like a show, but it's something that he could demonstrate tha
 Really?
 
 [01:00:23] Simeon Hein:  
-Yes, I could feel the. I could feel the electricity, and actually, having spoken to a colleague of mine in Boulder, Colorado, Lorraine Moeller, she told me that she knew of someone that could also do this in Boulder, but he was again very secret about it because too many people had expressed resistance to it. But she said, "Oh, I know all about that. I've seen someone do that too." So apparently, there are people that could do it, and in fact, Uri Geller, you know, they tested him extensively at Stanford.
+Yes, I could feel the electricity, and actually, having spoken to a colleague of mine in Boulder, Colorado, Lorraine Moeller, she told me that she knew of someone that could also do this in Boulder, but he was again very secret about it because too many people had expressed resistance to it. But she said, "Oh, I know all about that. I've seen someone do that too." So apparently, there are people that could do it, and in fact, Uri Geller, you know, they tested him extensively at Stanford.
 
 [01:00:47] Art Bell:  
 Oh, I know.

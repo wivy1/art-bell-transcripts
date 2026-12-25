@@ -328,7 +328,7 @@ Or digital. Oh, congratulations! You finally made the jump, huh?
 Well, only because I can't find a good micro cassette.
 
 [00:41:25] Art Bell:  
-I see. Well, there was a big. I know there was a big debate between yourself and Brendan about the advocacy of using digital recording, but it appears as though digital recording works just fine, number one.
+I see. Well, I know there was a big debate between yourself and Brendan about the advocacy of using digital recording, but it appears as though digital recording works just fine, number one.
 
 [00:41:40] Barbara McBeath:  
 It does work, and it's very clear. It's a lot clearer than the tapes.

@@ -785,10 +785,10 @@ All right, Richard, hold it right there. We're at the top of the hour. I would l
 Yeah, it is unless you understand how these things work. And this takes me back where I wanted to go, which is the history of this and why we know we're dealing with factual data and a factual evidentiary trail, and not just speculation. The modern space programs of all nations trace themselves back to exactly where art.
 
 [01:14:56] Art Bell:  
-Okay. Can can we do anything about that ringing in the background? That's the
+Okay. Can can we do anything about that ringing in the background?
 
 [01:15:00] Richard C. Hoagland:  
-Fax machine.
+That's the fax machine.
 
 [01:15:01] Art Bell:  
 There's no way to shut off the ringer.

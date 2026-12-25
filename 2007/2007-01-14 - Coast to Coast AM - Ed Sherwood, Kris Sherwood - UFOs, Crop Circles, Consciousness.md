@@ -775,7 +775,7 @@ Yeah, eventually he came out. He had a graphics business and revealed that he ac
 Yes, yeah, I'd like to say as soon as I saw it, because I've worked in animation. That's my day job, and I've been a Clio judge for computer animation, and I could tell immediately that it was computer animation when I studied the footage and stated so publicly in 1997.
 
 [01:46:27] Art Bell:  
-Okay, let me ask you too. What what percentage of crop circles, in your opinion, are the real McCoy versus man-made?
+Okay, let me ask you too. What percentage of crop circles, in your opinion, are the real McCoy versus man-made?
 
 [01:46:36] Ed Sherwood:  
 Okay, if you were to collect together all of the known reports of all formations from every country going back many decades,

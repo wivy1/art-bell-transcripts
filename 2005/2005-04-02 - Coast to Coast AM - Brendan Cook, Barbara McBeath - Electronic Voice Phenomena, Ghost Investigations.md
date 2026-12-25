@@ -787,7 +787,7 @@ True. True. True.
 There's so much there.
 
 [01:13:26] Art Bell:  
-All right. All right. We should get to it. That's what we're here for. But I thought I think a lot of these questions were important. They're things that people need to know. The credibility of your group, I think, is very high, and I haven't found any holes in what you do. So I'm up for it. Let's rock. What What are we going to begin with tonight?
+All right. All right. We should get to it. That's what we're here for. But I thought I think a lot of these questions were important. They're things that people need to know. The credibility of your group, I think, is very high, and I haven't found any holes in what you do. So I'm up for it. Let's rock. What are we going to begin with tonight?
 
 [01:13:50] Brendan Cook:  
 All right. Well, I should first mention that what we have done, and we did this the last show, we have on our website posted a link to these EVPs. So people, as we play them on the show, they can go to our website, click on the Coast to Coast April 2nd 2005 link, and listen to these EVPs again if they think they heard something different or just want to hear them again.
@@ -1003,7 +1003,7 @@ It comes up with exactly the same thing.
 Exactly, they all say this is exactly what's being said.
 
 [01:24:14] Art Bell:  
-How how do you do this? Once you've captured the various voices, do you then sort of have a meeting where everybody sits around and you play them and try and come to a group conclusion, or how how is it decided on?
+How do you do this? Once you've captured the various voices, do you then sort of have a meeting where everybody sits around and you play them and try and come to a group conclusion, or how is it decided on?
 
 [01:24:26] Brendan Cook:  
 That's exactly what we do.
@@ -1204,7 +1204,7 @@ Well, it's something that I think recently we have really started noticing, and 
 One, one other item: the American public, the world's public that are listening to this should know that you're not the only ones who have done this. This goes back to the very beginning of electronic voice transmission, right?
 
 [01:35:34] Brendan Cook:  
-Oh yes, yes. There, there have been people since you can record sounds. There has been people that have tried this, and people that have tried to go so much farther than, you know, than what we have done.
+Oh yes, yes. There have been people since you can record sounds. There has been people that have tried this, and people that have tried to go so much farther than, you know, than what we have done.
 
 [01:35:46] Art Bell:  
 For example, the work of George Meek.

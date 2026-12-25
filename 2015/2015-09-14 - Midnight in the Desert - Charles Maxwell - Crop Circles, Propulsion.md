@@ -284,7 +284,7 @@ It applies to the crop, yes. But you could, I mean, theoretically, you could, yo
 Well, then it's been woefully overdone. We've six and a half billion people on the planet.
 
 [00:38:25] Charles Maxwell:  
-Yeah, yeah, exactly. But that's why it's so interesting. You see, if we can, if we can find something that gives us an edge, where perhaps we can grow crops for you know easier, we can guarantee we can make some dent in the in the growing food.
+Yeah, yeah, exactly. But that's why it's so interesting. You see, if we can find something that gives us an edge, where perhaps we can grow crops for you know easier, we can guarantee we can make some dent in the in the growing food.
 
 [00:38:40] Art Bell:  
 We're going to need it.

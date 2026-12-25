@@ -893,7 +893,7 @@ Right and run away, but I'm not going to do that.
 We talked about her earlier. She's not really wild at all about public speaking, folks. That's the deal.
 
 [01:14:28] Morgan Spence:  
-Right, exactly. And so I'm definitely convinced that just because something is our natural reaction doesn't mean that it's something that- that serves us in today's society.
+Right, exactly. And so I'm definitely convinced that just because something is our natural reaction doesn't mean that it's something that serves us in today's society.
 
 [01:14:39] Art Bell:  
 So you don't think they're demons?

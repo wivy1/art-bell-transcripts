@@ -371,7 +371,7 @@ Including our submarines. We're down over a mile in the water, and you know the 
 Okay. There's a six-month moratorium now on drilling in the Gulf. Do you? And certainly a court fight going on right now about it. Do you? Do you support that moratorium, or how do you? How do you feel about it at this point? I know it's really magnifying the disaster for the people who are in the industry and the jobs that are lost and all the rest of it. So, where do you stand on the moratorium?
 
 [01:11:56] Larry Schweiger:  
-Well, we supported the president's call for a moratorium until we could understand what we're doing here, you know, there's been a lot of, you know, a lot of applications. In fact, there are applications pending right now for wells almost twice the depth of the current well. So it doesn't make a lot of sense to us to, you know, to go back to deep water drilling until we understand what we did wrong here. You know, it would be like a particular aircraft having a mechanical that causes it to crash, and then you know allow other planes to take off without knowing what caused the first plane to crash. I mean, we-
+Well, we supported the president's call for a moratorium until we could understand what we're doing here, you know, there's been a lot of applications. In fact, there are applications pending right now for wells almost twice the depth of the current well. So it doesn't make a lot of sense to us to, you know, to go back to deep water drilling until we understand what we did wrong here. You know, it would be like a particular aircraft having a mechanical that causes it to crash, and then you know allow other planes to take off without knowing what caused the first plane to crash. I mean, we-
 
 [01:12:36] Art Bell:  
 Sure.

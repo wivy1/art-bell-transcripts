@@ -1604,7 +1604,7 @@ And how stressful it is to land on one of those, as compared to how stressful it
 Uh-huh.
 
 [01:12:57] Marilyn Schlitz:  
-Yes. And then combine that- that very pragmatic, rational scientist who was able and confident enough in Western scientific technology to take him to the moon and to come back, and to realize that's not the full story, and that really reality may be something much more complex than just the physical.
+Yes. And then combine that very pragmatic, rational scientist who was able and confident enough in Western scientific technology to take him to the moon and to come back, and to realize that's not the full story, and that really reality may be something much more complex than just the physical.
 
 [01:13:20] Art Bell:  
 Well, here's one thing for us all to consider: the kind of man that Edgar Mitchell is now would not have been allowed on an Apollo mission. I mean, if he had expressed his views, as we've heard them in the years since, I doubt he would have gone on that mission in the first place.

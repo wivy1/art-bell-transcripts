@@ -1779,7 +1779,7 @@ You know, that's what I'm saying.
 And by God, we might be able to justify a Mars mission.
 
 [01:58:18] Michael C. Luckman:  
-Yes, that's my feeling on it. Definitely, my feeling on it. Now, Tom- Tom Van Flandern does sort of feels the opposite, it seems, but this is my gut feeling on it.
+Yes, that's my feeling on it. Definitely, my feeling on it. Now, Tom Van Flandern does sort of feels the opposite, it seems, but this is my gut feeling on it.
 
 [01:58:29] Art Bell:  
 In other words, Tom feels that the photographs will once and for all put this away as hogwash.
@@ -2243,7 +2243,7 @@ Good morning, Michael.
 Hi.
 
 [02:31:16] Caller 16 (Dave):  
-I don't know if you if you've touched on this at all tonight. I only catch the last two hours of your show where I am. My name is Dave. I'm originally from Mars, and I listen to you guys on the radio.
+I don't know if you've touched on this at all tonight. I only catch the last two hours of your show where I am. My name is Dave. I'm originally from Mars, and I listen to you guys on the radio.
 
 [02:31:25] Art Bell:  
 You're originally from where?

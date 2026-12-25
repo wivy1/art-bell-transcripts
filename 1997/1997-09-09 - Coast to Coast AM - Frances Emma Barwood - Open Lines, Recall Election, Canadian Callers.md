@@ -1529,7 +1529,13 @@ Yes, I would think.
 Well, I think what I got from it was that he wanted his area to split off too, but I'm not sure.
 
 [01:51:18] Caller 21:  
-I think everybody lives on their own island in Canada. It's what you call a mosaic. Now you know what a mosaic is, right? Of course. When you look, it's a bunch of little colors, and there's all these pockets of people, whether they're in Nova Scotia or in or out west, or. So he was just a
+I think everybody lives on their own island in Canada. It's what you call a mosaic. Now you know what a mosaic is, right?
+
+[01:51:23] Art Bell:  
+Of course.
+
+[01:51:24] Caller 21:  
+When you look, it's a bunch of little colors, and there's all these pockets of people, whether they're in Nova Scotia or in or out west, or. So he was just a
 
 [01:51:38] Art Bell:  
 He was a pocket person.

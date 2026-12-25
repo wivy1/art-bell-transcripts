@@ -224,7 +224,13 @@ All right, trash, trash, trash. All right, thank you very much. There is one who
 Yeah, hi, Art. I'll tell you the way he told that story. It sounded very believable to me. I haven't been in the Air Force or around planes too much, but it sounded very believable to me.
 
 [00:24:29] Art Bell:  
-It did. He told it well, didn't he? Yes, very well. All right, good. Thank you very much. I appreciate that. West of the Rockies, Marv's story. Truth or trash? I'll say truth. Oh, you're going to say truth. All right, one more truth, and Marv, Marv wins. East of the Rockies, you're on the air. Where are you calling from, please?
+It did. He told it well, didn't he?
+
+[00:24:29] Caller 3:  
+Yes, very well.
+
+[00:24:30] Art Bell:  
+All right, good. Thank you very much. I appreciate that. West of the Rockies, Marv's story. Truth or trash? I'll say truth. Oh, you're going to say truth. All right, one more truth, and Marv, Marv wins. East of the Rockies, you're on the air. Where are you calling from, please?
 
 [00:24:46] Caller 4 (Herman):  
 Hi, Art. This is Herman from Weeping Water, Nebraska.

@@ -635,7 +635,7 @@ Oh my God! I can't even imagine bringing a camera crew, twenty, and then what, f
 No, we had a medic along. We were we were very mindful of that. We were lucky in that it didn't rain. It rains. It's incredible. You know, it's called the mother of all waters for a reason. And if you were to hit that mountain on a deluge day, I mean, it's just a part of it's just a clay face. So as you're scrambling up a steep slope. You'd be dealing with slippery red clay, and you're you'd be all over that mountain.
 
 [01:33:06] Art Bell:  
-How how long did it take you to go from the forest canopy cover to the top?
+How long did it take you to go from the forest canopy cover to the top?
 
 [01:33:14] Peter von Puttkamer:  
 It took us a week.
@@ -701,7 +701,7 @@ I really want to see this. Do you know what time it's due to air on Animal Plane
 Yes, I believe it's eight o'clock. It's in prime time Sunday Showcase on Animal Planet.
 
 [01:38:56] Art Bell:  
-How how long is it? Is it one hour? Two hours?
+How long is it? Is it one hour? Two hours?
 
 [01:38:58] Peter von Puttkamer:  
 No, it's a two hour special.

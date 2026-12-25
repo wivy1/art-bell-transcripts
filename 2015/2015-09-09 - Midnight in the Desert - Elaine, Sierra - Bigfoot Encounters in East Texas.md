@@ -557,7 +557,7 @@ Eating fruit.
 Or yeah, like plums, wild plums we have down here, grow by the river.
 
 [00:46:14] Art Bell:  
-And apparently, according to your according to your mom, pie.
+And apparently, according to your mom, pie.
 
 [00:46:18] Sierra:  
 Yeah, and of course, over the years, yeah, what he takes without a trace, there's nothing ever left.
@@ -755,7 +755,7 @@ We interact by? He'll leave his scat, and I'll I have a plastic planter, and I'l
 What do you say to people who say she's just making all this up?
 
 [01:08:19] Elaine:  
-I don't say anything to them. You know, I'm not trying to, you know, I'm not trying to convince them of anything. I'm just telling them how I have to live here with these creatures, and it's been like this ever since we moved here.
+I don't say anything to them. You know, I'm not trying to convince them of anything. I'm just telling them how I have to live here with these creatures, and it's been like this ever since we moved here.
 
 [01:08:36] Art Bell:  
 I really appreciate your candor. On Skype, I think it's Scott. Hello, Scott.

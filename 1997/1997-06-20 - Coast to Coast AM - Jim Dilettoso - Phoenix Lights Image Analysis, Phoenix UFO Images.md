@@ -374,10 +374,10 @@ I do.
 And my product has been featured in such publications as Radio Electronics in the Scottsdale Airplane Review. Interesting enough, in my also being able to do digital as well as analog imaging, my mentor happens to be your guest tonight, Jim Dilettoso.
 
 [00:43:06] Art Bell:  
-And you two were could be described at one time as close and friends. Is that true on both
+And you two were could be described at one time as close and friends. Is that true on both sides?
 
 [00:43:13] Caller 1 (Richard Motzer):  
-Sides? Well, I would say yes. I, Mr. Dilettoso, had taken some unnecessary heat from our Texas headquarters on the Billy Meier case.
+Well, I would say yes. I, Mr. Dilettoso, had taken some unnecessary heat from our Texas headquarters on the Billy Meier case.
 
 [00:43:23] Art Bell:  
 Meaning, move on.

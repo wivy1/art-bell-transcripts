@@ -1061,7 +1061,7 @@ Is because of the water, the warm water of the Gulf Stream.
 Thank you. The currents, right? The North
 
 [01:19:20] Michio Kaku:  
-Atlantic current, up up Canada, up to Greenland, and into England. And if that if that ocean current is disrupted, because of the of the changes in the weather of the Earth, that means you could freeze a large parts of Europe and create a mini ice age.
+Atlantic current, up up Canada, up to Greenland, and into England. And if that if that ocean current is disrupted, because of the changes in the weather of the Earth, that means you could freeze a large parts of Europe and create a mini ice age.
 
 [01:19:38] Art Bell:  
 Exactly. In other words, if you took, for example, all of the ice at the Arctic and began to add this cold fresh water to the salt water, why there's no telling what might happen.

@@ -650,7 +650,7 @@ One, of course, has to wonder whether some little artifact might have been left 
 In no square does now.
 
 [00:36:33] Art Bell:  
-Yeah, that's right. Well, I'm tempted to dip to the phone lines, let people ask a couple of questions of you. I really, really want to thank you for staying up. I know it's. I guess you you had a long day today, and doctors have long days. Period. So you've got a number coming tomorrow.
+Yeah, that's right. Well, I'm tempted to dip to the phone lines, let people ask a couple of questions of you. I really, really want to thank you for staying up. I know it's. I guess you had a long day today, and doctors have long days. Period. So you've got a number coming tomorrow.
 
 [00:36:51] Jesse Marcel Jr.:  
 Yeah, it's gonna be kind of dragging after a while.
@@ -851,7 +851,7 @@ Yes, sir.
 Could you tell me more about Newt Gingrich? I didn't catch anything about that.
 
 [01:02:04] Art Bell:  
-Well, he is accused, and it's not all out in the public right now, of maybe making some bad tax moves with regard to a course that he held, and they are investigating that, and apparently more because they're going to expand the investigation. So that's about all I know. There are tax questions, and the the network coverage I saw last night on NBC seemed to feel it was really big trouble for Newt Gingrich. I don't know. I would say that right now. I don't
+Well, he is accused, and it's not all out in the public right now, of maybe making some bad tax moves with regard to a course that he held, and they are investigating that, and apparently more because they're going to expand the investigation. So that's about all I know. There are tax questions, and the network coverage I saw last night on NBC seemed to feel it was really big trouble for Newt Gingrich. I don't know. I would say that right now. I don't
 
 [01:02:39] Caller 3 (John):  
 Know. With all the trouble that Clinton's been in,
@@ -2358,10 +2358,10 @@ This is Paul from Green Bay.
 Yes, sir.
 
 [02:06:07] Caller 22 (Paul):  
-Yeah, how are you doing
+Yeah, how are you doing tonight?
 
 [02:06:08] Art Bell:  
-Tonight? Fine.
+Fine.
 
 [02:06:09] Caller 22 (Paul):  
 Yeah, I wanted to help you out with a couple of things you've been talking about for the past few days.

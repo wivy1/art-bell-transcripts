@@ -1293,7 +1293,7 @@ There is one more theory of life that I need to ask the professor about, and the
 Yep.
 
 [01:50:44] Art Bell:  
-All right. There, there is one other possibility with respect to the comings and goings, or not so, of life. Is it not possible that life, although perhaps fairly common, simply a does away with itself, or is done away with on a regularly scheduled basis, and by that I mean the discovery and implementation of Element 92, perhaps at the top of the list, followed by our own proliferation, and it's we're certainly doing that, and then of course rocks. So I mean any of the above really could make life not only tenuous but rather cyclical.
+All right. There is one other possibility with respect to the comings and goings, or not so, of life. Is it not possible that life, although perhaps fairly common, simply a does away with itself, or is done away with on a regularly scheduled basis, and by that I mean the discovery and implementation of Element 92, perhaps at the top of the list, followed by our own proliferation, and it's we're certainly doing that, and then of course rocks. So I mean any of the above really could make life not only tenuous but rather cyclical.
 
 [01:51:29] Guillermo Gonzalez:  
 Yeah. So if life civilizations have a tendency to annihilate themselves shortly after they reach a certain level of technology, I think that's a position that Carl Sagan toyed with for a while. At least expressed it in his Cosmos series. Civilizations may not last very long. That's the last factor in the Drake equation. By the way, is the lifetime of the civilization to figure out what's the probability of having a radio communicating civilization in the galaxy at any given time.

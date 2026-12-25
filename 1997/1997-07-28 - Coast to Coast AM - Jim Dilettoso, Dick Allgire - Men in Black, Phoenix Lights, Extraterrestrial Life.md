@@ -995,7 +995,10 @@ That's it. Off, off, off. And where are you?
 I'm calling from Atlanta.
 
 [01:08:53] Art Bell:  
-Atlanta, Georgia. Yes, sir. Have you GST? Yes, sir. Planet Radio.
+Atlanta, Georgia. Yes, sir. Have you GST?
+
+[01:08:56] Caller 19:  
+Yes, sir. Planet Radio.
 
 [01:08:59] Caller 19:  
 You know it.

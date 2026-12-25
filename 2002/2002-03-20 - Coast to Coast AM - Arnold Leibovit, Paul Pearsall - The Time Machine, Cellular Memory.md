@@ -74,7 +74,7 @@ Well, that's wonderful. It was a tough decision, Art. I actually didn't want to 
 Not a time to lose your money.
 
 [00:11:10] Arnold Leibovit:  
-Right. And she was a little concerned, and and I and I came up with the idea of maybe doing a sequel, which I played around with for quite a while.
+Right. And she was a little concerned, and I came up with the idea of maybe doing a sequel, which I played around with for quite a while.
 
 [00:11:19] Art Bell:  
 Really?
@@ -92,7 +92,7 @@ Well, certainly the three books would have been answered, and I think that was d
 Yes.
 
 [00:11:56] Arnold Leibovit:  
-The Eloi and the Morlock need further explanation, and the travails and travels of the time traveler need further exploration. It's an infinite idea because if you if you really think about it, he only landed one place on the planet, and you've got a whole planet. You know,
+The Eloi and the Morlock need further explanation, and the travails and travels of the time traveler need further exploration. It's an infinite idea because if you really think about it, he only landed one place on the planet, and you've got a whole planet. You know,
 
 [00:12:20] Art Bell:  
 You're absolutely right. I mean, it could go literally on and on. It could be Star Wars, really.

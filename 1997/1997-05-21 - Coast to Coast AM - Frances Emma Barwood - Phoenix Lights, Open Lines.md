@@ -3000,11 +3000,8 @@ That was. I don't know. I you know I don't even know what to make of that guy. I
 [03:02:33] Caller 29 (Super Dave):  
 Oh yeah, I was listening to it totally.
 
-[03:02:35] Art Bell:  
-So
-
 [03:02:35] Caller 29 (Super Dave):  
-He points the finger just a little too much.
+So he points the finger just a little too much.
 
 [03:02:38] Art Bell:  
 Yeah, and you know, like he was really coming after me tonight. He knows how I feel about cats, and so that was really a low blow. I thought.

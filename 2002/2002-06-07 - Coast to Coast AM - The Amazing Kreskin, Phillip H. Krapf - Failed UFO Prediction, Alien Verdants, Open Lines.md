@@ -155,7 +155,7 @@ Yeah, you can finish.
 Well, I'd like to just I'd like to finish. Sixty people saw something. No, no, it was thousands of people
 
 [00:12:12] Art Bell:  
-On TV. You mean you mean on TV?
+On TV. You mean on TV?
 
 [00:12:14] The Amazing Kreskin:  
 But I'd like to finish.
@@ -595,7 +595,7 @@ Right.
 You have to presume a large number did not, and that might might tell something about our odds. I mean, is it one in in five that gets in, and four four four or five blowing themselves up? Well, they
 
 [00:48:41] Phillip H. Krapf:  
-Didn't give they didn't give me any any figures like that, but they they did say I think, if I remember, and it's in the book. If I remember, there's about 200 species right now that are currently isolated, who have the capability of going into space. If I if I recall, I'd have to go back and look at my notes.
+Didn't give they didn't give me any any figures like that, but they they did say I think, if I remember, and it's in the book. If I remember, there's about 200 species right now that are currently isolated, who have the capability of going into space. If I recall, I'd have to go back and look at my notes.
 
 [00:49:02] Art Bell:  
 Maybe quarantined would be a good word.
@@ -871,7 +871,7 @@ The other the other thing is I don't know if you're a Star Trek devotee or not. 
 Oh, I've watched it since its first come on since ' sixty-six.
 
 [01:09:49] Art Bell:  
-Well, there are there are many who believe that space can, in effect, be folded. You know, like just imagine you take a sheet of paper. A lot of modern physicists believe this. Take a sheet of paper, right? And if if an ant gets on one side of the paper and you just hold the paper out straight, and the ant has to crawl all the way along across the paper to get one one side to the other, it takes him a long time. But but if you if you fold that paper together, then all he does is jump from one side to the next. Yeah, and you've really gone essentially all that distance.
+Well, there are many who believe that space can, in effect, be folded. You know, like just imagine you take a sheet of paper. A lot of modern physicists believe this. Take a sheet of paper, right? And if if an ant gets on one side of the paper and you just hold the paper out straight, and the ant has to crawl all the way along across the paper to get one one side to the other, it takes him a long time. But but if you fold that paper together, then all he does is jump from one side to the next. Yeah, and you've really gone essentially all that distance.
 
 [01:10:23] Caller 1:  
 Well, if that can be done,
