@@ -2309,7 +2309,7 @@ Well, you'd be another celebrity I've met if you'd come out here. They had Scott
 Well, you know that's all. That's all I am is just an average person.
 
 [02:46:30] Caller 21 (Steve):  
-Yeah, you know, the first time I heard you, I had a picture in my mind. The very first time I heard you, I thought, here's a little old guy. He's probably sixty five years old. He's, you know, you get a picture of somebody in your mind on the radio.
+Yeah, you know, the first time I heard you, I had a picture in my mind. The very first time I heard you, I thought, here's a little old guy. He's probably 65 years old. He's, you know, you get a picture of somebody in your mind on the radio.
 
 [02:46:42] Art Bell:  
 Yes.

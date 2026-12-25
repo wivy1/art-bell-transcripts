@@ -188,7 +188,7 @@ But one thing about I'm an old ex Air Force type, about your age. It's sort of l
 Ah, thank you.
 
 [00:29:58] Caller 3 (Rex):  
-Really sympathetic sort of thing there. Listen, I am agnostic at best about things, but my wife is a devout Catholic. And when I first mentioned, I listened to you off and on and throughout the years since about '94, and I'd missed the original Rod presentations. But when I on this latest flap, I caught him caught your discussion, and I related it to my wife, and she said she's a nurse, and she said, "Well, you know, they're everywhere as you describe, right in the sea, in the air, some large, some small, some inside the house, some as short as four inches."
+Really sympathetic sort of thing there. Listen, I am agnostic at best about things, but my wife is a devout Catholic. And when I first mentioned, I listened to you off and on and throughout the years since about '94, and I'd missed the original Rod presentations. But when I on this latest flap, I caught him caught your discussion, and I related it to my wife, and she said she's a nurse, and she said, "Well, you know, they're everywhere as you describe, right in the sea, in the air, some large, some small, some inside the house, some as short as 4 inches."
 
 [00:30:35] Art Bell:  
 They sure as heck are.

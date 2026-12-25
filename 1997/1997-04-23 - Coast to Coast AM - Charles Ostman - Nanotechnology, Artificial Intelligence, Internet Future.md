@@ -1234,7 +1234,7 @@ The one thing I can start with is saying it's not going to be a one thing. I mea
 So in other words, we're going to be like slowly boiling frogs. The technology is going to come, and we're going to accept it as it comes.
 
 [01:44:06] Charles Ostman:  
-That's correct. All right, and there will always be a three-tiered system, sort of with the same political model offered before, only the technology model, right now you have the consumer level stuff that you and I or anyone can have. Clicking a button, buy. You have the military level, which is like supposedly it's always been around ten to twelve years out from where the consumer level is. Then above that you have the sort of the black level, which is stuff that only a few key people really know about and is fed under extremely controlled conditions to certain key.
+That's correct. All right, and there will always be a three-tiered system, sort of with the same political model offered before, only the technology model, right now you have the consumer level stuff that you and I or anyone can have. Clicking a button, buy. You have the military level, which is like supposedly it's always been around 10 to 12 years out from where the consumer level is. Then above that you have the sort of the black level, which is stuff that only a few key people really know about and is fed under extremely controlled conditions to certain key.
 
 [01:44:35] Art Bell:  
 Yeah, they're the ones that I'm worried about. First time caller line, you're on the air with Charles Ostman. Hi. I can barely hear you, sir.
@@ -1624,7 +1624,7 @@ Bottomless pit, sir.
 Bottomless pit, and they're they've certainly been working on this, and we can only guess and wonder how far down the road they are.
 
 [02:04:21] Charles Ostman:  
-Well, this was the model I was trying to come up with a little while ago, and again, because of you know, I'm working on convergence. You're working on quickening. You know, I'm looking at knowledge space or function space, and you're looking at time space. The reason both of which are being compressed, and therefore, the traditional orthogonal models of this three-layered process, where you have the consumer-grade technology followed by ten to twelve years out from there, you've got this military domain, then ten to twelve years from that, you've got this so black domain. Well, that timeline may still do the same, but the complexity of functionality may exactly go up.
+Well, this was the model I was trying to come up with a little while ago, and again, because of you know, I'm working on convergence. You're working on quickening. You know, I'm looking at knowledge space or function space, and you're looking at time space. The reason both of which are being compressed, and therefore, the traditional orthogonal models of this three-layered process, where you have the consumer-grade technology followed by 10 to 12 years out from there, you've got this military domain, then ten to twelve years from that, you've got this so black domain. Well, that timeline may still do the same, but the complexity of functionality may exactly go up.
 
 [02:04:55] Art Bell:  
 Yes, sir. Well, what's going to happen though, Charles? Is there is going to be a war? Because we're talking here about control.

@@ -815,7 +815,7 @@ If there is a nuclear or a chemical attack or any accident, the worst thing you 
 All right. What would you recommend?
 
 [00:57:01] Ted Wright:  
-Well, most of the modern houses don't lend themselves to safe rooms like the Israelis have. The rooms are too large, so we need to have a have in my book my backyard survival shelter, which is completely airtight. We need to have a room like this that we can go to and be prepared to be there in the event of a nuclear accident, for example, for at least 15 days, because airborne pollution such as came from Chernobyl is very highly charged atomic particles, but they dispense quite quickly within ten or fifteen days.
+Well, most of the modern houses don't lend themselves to safe rooms like the Israelis have. The rooms are too large, so we need to have a have in my book my backyard survival shelter, which is completely airtight. We need to have a room like this that we can go to and be prepared to be there in the event of a nuclear accident, for example, for at least 15 days, because airborne pollution such as came from Chernobyl is very highly charged atomic particles, but they dispense quite quickly within 10 or 15 days.
 
 [00:57:39] Art Bell:  
 So if you could last 15 days, you could live.
@@ -3311,7 +3311,7 @@ I was just I was kidding. I just saw it. As a matter of fact, it was not that go
 Movie where the Dalai Lama in that movie, which is the current Dalai Lama, was interested in making movies.
 
 [02:59:59] Art Bell:  
-He yeah. Oh well, he was interested in watching movies, and I suppose ultimately he would have loved to have made one. He must be about sixty years old now.
+He yeah. Oh well, he was interested in watching movies, and I suppose ultimately he would have loved to have made one. He must be about 60 years old now.
 
 [03:00:07] Caller 34 (Sianna):  
 Yes, he's a. I was he. He looked on Larry King to be about fifty-five, and he was such a sweet, sweet man. I just adored him.

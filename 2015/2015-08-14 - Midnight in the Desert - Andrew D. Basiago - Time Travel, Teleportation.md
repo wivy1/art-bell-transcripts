@@ -533,7 +533,7 @@ Well, I first did a jump via the chronovisor array that was at the General Manuf
 Right,
 
 [01:16:43] Andrew D. Basiago:  
-And it was very hot. And I was walking up this hill. I started to just explore up the trail, and when I got to the crest line, I looked in this grassy valley over on my right, and there were two huge long necked dinosaurs that were chomping on what looked like blades of grass that were let's say twenty feet tall. And then I just was thunderstruck at what I was looking at, and then everything around me began to fade like a chalk painting on a sidewalk in Paris. What was that movie? I think Mary Poppins depicted something like that. But everything just all the color around me just started to fade, and then I experienced about 90 seconds of being enshrouded in this field of supercharged particles called scintillation, and then I would see the other children popping into view as black body emanations at first, an elbow, a kneecap, an arm, a leg, a head, and then all of the scintillation would stop, almost like a visual pattern when you have a migraine. Kind of the shimmer would go away, and there we were back in fall of 1970.
+And it was very hot. And I was walking up this hill. I started to just explore up the trail, and when I got to the crest line, I looked in this grassy valley over on my right, and there were two huge long necked dinosaurs that were chomping on what looked like blades of grass that were let's say 20 feet tall. And then I just was thunderstruck at what I was looking at, and then everything around me began to fade like a chalk painting on a sidewalk in Paris. What was that movie? I think Mary Poppins depicted something like that. But everything just all the color around me just started to fade, and then I experienced about 90 seconds of being enshrouded in this field of supercharged particles called scintillation, and then I would see the other children popping into view as black body emanations at first, an elbow, a kneecap, an arm, a leg, a head, and then all of the scintillation would stop, almost like a visual pattern when you have a migraine. Kind of the shimmer would go away, and there we were back in fall of 1970.
 
 [01:17:52] Art Bell:  
 So in New Jersey in linear time, you were probably there. How long?
@@ -711,7 +711,7 @@ Now, before each technical activity, there would be an acclimation. We would be 
 Right.
 
 [01:40:42] Andrew D. Basiago:  
-Okay. We run in as a group of noisy fifth graders by fall of '71, and the young technician, about twenty five years of age, bearing a striking resemblance to you as a young man, Art, said, "Would you tell these children to shut the blank up?" Now,
+Okay. We run in as a group of noisy fifth graders by fall of '71, and the young technician, about 25 years of age, bearing a striking resemblance to you as a young man, Art, said, "Would you tell these children to shut the blank up?" Now,
 
 [01:41:01] Art Bell:  
 All right.

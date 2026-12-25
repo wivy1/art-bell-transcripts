@@ -1760,7 +1760,7 @@ Yes. In fact, I'm familiar with them.
 Okay.
 
 [01:47:07] Caller 15:  
-My mother and father had a congregation going in my living room when I was born, and basically, I've been touched since I was about, well, before I was born, but in the flesh since I was ten years old, and I've been studying for well over 35 years, and I was wondering, you know, without much of an autobiography thing here, you had mentioned, Doctor Evelyn, that you're having trouble finding equals. I believe that, and I really sympathize with you.
+My mother and father had a congregation going in my living room when I was born, and basically, I've been touched since I was about, well, before I was born, but in the flesh since I was 10 years old, and I've been studying for well over 35 years, and I was wondering, you know, without much of an autobiography thing here, you had mentioned, Doctor Evelyn, that you're having trouble finding equals. I believe that, and I really sympathize with you.
 
 [01:47:42] Evelyn Paglini:  
 Well, it's just I won't go after anyone unless I can sharpen my claws, and they at least are going to give me a fight. I will not go after someone who does not have the same power. I will not go after an innocent. I can't. I'll defend an innocent against anyone who's using their power against an innocent? Oh, let me hear about it. Oh, bless your heart. Okay, because then I know what magic is really all about. Yeah, I have no qualms.

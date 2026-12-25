@@ -1322,7 +1322,7 @@ So, so it has nothing to do with the government, sir.
 Right.
 
 [02:07:48] Art Bell:  
-It's being in effect given to channeled through some seventy year old woman. And I don't know where. How do you figure the government fits into that?
+It's being in effect given to channeled through some 70-year-old woman. And I don't know where. How do you figure the government fits into that?
 
 [02:07:59] Caller 13 (Dan):  
 Well, I don't. I'm just saying that the reports indicate that there has been meetings between aliens and the U.S. government.

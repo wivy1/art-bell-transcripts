@@ -780,7 +780,7 @@ I mean, a woman can't scream the screeching sound, the way this thing screamed, 
 All right, I take it the thicket was low enough so that when this creature stood up all the way, it was standing high enough so they could get a shot at it.
 
 [00:56:46] Caller 11 (Bugs):  
-Right, right. It's probably a plum thicket. I'm imagining probably five, six foot tall, and something to that extent. Well, it dropped and didn't make no more sounds, and I got closer, and I seen it wasn't breathing, so I knew it was. Yeah, I knew it was gone. And about another probably ten foot on the other side of it, I seen the other one laying there. And so it took all three of us to drag them out. They were that heavy. And then when we examined them, we got scared because the the organs, everything, it was just like a human body with hair on it.
+Right, right. It's probably a plum thicket. I'm imagining probably 5, 6 foot tall, and something to that extent. Well, it dropped and didn't make no more sounds, and I got closer, and I seen it wasn't breathing, so I knew it was. Yeah, I knew it was gone. And about another probably 10 foot on the other side of it, I seen the other one laying there. And so it took all three of us to drag them out. They were that heavy. And then when we examined them, we got scared because the the organs, everything, it was just like a human body with hair on it.
 
 [00:57:23] Art Bell:  
 Oh, that was going to be my question. It was covered with hair.

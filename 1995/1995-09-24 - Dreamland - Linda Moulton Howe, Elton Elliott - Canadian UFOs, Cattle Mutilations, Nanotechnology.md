@@ -50,7 +50,7 @@ I walked out there and checked my cows and got to the end of the corral, and the
 What did you see?
 
 [00:07:33] Unknown Speaker 1 (recording):  
-It was about a quarter of a mile away. It was kind of greenish, looked like in a saucer shape, and it was. It looked like it was sitting maybe about two feet off the ground. It wasn't really embedded into the into the grass and debris down there. It was just kind of maybe lifted up about three feet off the ground, something like that. And I just stared at it, and of course the hair in the back of your neck kind of stands up, and it gives you a funny feeling. And I had a flashlight. I never even lit the flashlight because I thought, well, I didn't want to be seen. I just wanted to watch. And then I made some kind of a remark like, "What in the hell do you bastards want?" or something like that from me, eh? You know, I said, real loud, eh? And I just watched it, and there was I seen two figures, two little figures come around on each side of it, like you know, from the glare from it from the machine, you could see these two figures in front. It was, you know, like, it was dark, eh? What
+It was about a quarter of a mile away. It was kind of greenish, looked like in a saucer shape, and it was. It looked like it was sitting maybe about 2 feet off the ground. It wasn't really embedded into the into the grass and debris down there. It was just kind of maybe lifted up about 3 feet off the ground, something like that. And I just stared at it, and of course the hair in the back of your neck kind of stands up, and it gives you a funny feeling. And I had a flashlight. I never even lit the flashlight because I thought, well, I didn't want to be seen. I just wanted to watch. And then I made some kind of a remark like, "What in the hell do you bastards want?" or something like that from me, eh? You know, I said, real loud, eh? And I just watched it, and there was I seen two figures, two little figures come around on each side of it, like you know, from the glare from it from the machine, you could see these two figures in front. It was, you know, like, it was dark, eh? What
 
 [00:08:37] Linda Moulton Howe (recording):  
 Did they look like?
@@ -443,7 +443,7 @@ Exactly. This will, this it will put us in a constant state of repair, and this 
 All right. On that note, hold on. We'll come right back to you if you have not been hooked yet, then you are not hookable and should go away and listen to a music program someplace. Elton T. Elliott, back in a moment.
 
 [00:33:52] Art Bell:  
-Now let's see if I've got this right. If we're lucky, we'll have nanotechnology in thirty or forty years. If we're unlucky, we'll have it in ten years. Now, Elton,
+Now let's see if I've got this right. If we're lucky, we'll have nanotechnology in 30 or 40 years. If we're unlucky, we'll have it in ten years. Now, Elton,
 
 [00:34:03] Elton Elliott:  
 Yes,

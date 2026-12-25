@@ -1182,7 +1182,7 @@ It's XM baby, and we're very serious. To call Art Bell, please manipulate your c
 [02:04:56] Art Bell:  
 By the way, speaking to somebody fairly high up earlier in the day in XM, they said that all of you have been somewhat unexpected. In other words, the turnout here has been over the top and way more than what they thought it would be. So now you know if that has contributed to some of the server problems and some of the rest of it. There you go.
 
-And all kinds of new stuff at artbell.com. Make sure you take a visit. Man, there are some really good stories up there, including the hydrogen bombs dropped on North Carolina. The real story is up there, and it's amazing to me that our government can do something 50 years ago like that, and then think, well, it's okay. Fifty, you know, once 50 years has passed, the fact that they dropped a couple of hydrogen bombs that came within three volts of blowing up the whole East Coast, it's okay to tell that after 50 years. Makes you wonder what we're going to hear 50 years from now. Matthew, welcome back.
+And all kinds of new stuff at artbell.com. Make sure you take a visit. Man, there are some really good stories up there, including the hydrogen bombs dropped on North Carolina. The real story is up there, and it's amazing to me that our government can do something 50 years ago like that, and then think, well, it's okay. Fifty, you know, once 50 years has passed, the fact that they dropped a couple of hydrogen bombs that came within 3 volts of blowing up the whole East Coast, it's okay to tell that after 50 years. Makes you wonder what we're going to hear 50 years from now. Matthew, welcome back.
 
 [02:06:11] Matthew Alper:  
 Thanks for having me back.

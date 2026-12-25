@@ -2050,7 +2050,7 @@ You know who this is.
 No.
 
 [01:41:47] Caller 27:  
-This is not the Antichrist, but this is the Anti-Antichrist, and my number is nine nine nine, and many people know it. Well, I was called as an eleven-year-old boy.
+This is not the Antichrist, but this is the Anti-Antichrist, and my number is nine nine nine, and many people know it. Well, I was called as an 11-year-old boy.
 
 [01:41:57] Art Bell:  
 Don't you have it turned upside down? Everybody else thinks it's six and six and six.
@@ -4306,7 +4306,7 @@ Yeah, basically. Well, it's how long? How long? Basically, any person of our fac
 How long have you known this?
 
 [02:54:58] Caller 47:  
-Oh, I've known this since I was about oh ten years old when I started getting past life memories of living on other worlds.
+Oh, I've known this since I was about oh 10 years old when I started getting past life memories of living on other worlds.
 
 [02:55:05] Art Bell:  
 And doing what?

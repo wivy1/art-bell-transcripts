@@ -343,7 +343,7 @@ And it was, like lapping at the ground like there was a pool of liquid there, or
 Yeah.
 
 [00:19:14] Caller 2 (Eric):  
-And I was immediately I was jarred by this because I thought, oh, there's some weird black dog in my room, you know, and you know I got in the house somehow. So immediately I shot back up into my body and I turned on the light and there was no dog there and there was no liquid on the ground either. So, you know, I didn't really know what to make of that. But when I sold that house a few years later, my neighbor, she's about an eighty-year-old woman. She's very nice. She lived there next door to my house for about 50 years.
+And I was immediately I was jarred by this because I thought, oh, there's some weird black dog in my room, you know, and you know I got in the house somehow. So immediately I shot back up into my body and I turned on the light and there was no dog there and there was no liquid on the ground either. So, you know, I didn't really know what to make of that. But when I sold that house a few years later, my neighbor, she's about an 80-year-old woman. She's very nice. She lived there next door to my house for about 50 years.
 
 [00:19:44] Art Bell:  
 Yes,
@@ -1564,7 +1564,7 @@ Yes. And coincidentally, I just happened to be passing a real old cemetery right
 Yeah.
 
 [01:33:44] Caller 15 (Darrell):  
-So anyway, all I can say is that all of a sudden I just got this intense feeling. Like the only way I can describe it is like if you were a little pocket transistor radio and you had the antenna up and you touched your antenna to the transmitter, just like the ultimate hum overload, squeal, feedback, whatever. And the hair stood up on the back of my neck. And I guess I let off the gas and grabbed the steering wheel. I'm not really conscious of that at that point. And I'm only like five miles from home. I should have been home in like five minutes.
+So anyway, all I can say is that all of a sudden I just got this intense feeling. Like the only way I can describe it is like if you were a little pocket transistor radio and you had the antenna up and you touched your antenna to the transmitter, just like the ultimate hum overload, squeal, feedback, whatever. And the hair stood up on the back of my neck. And I guess I let off the gas and grabbed the steering wheel. I'm not really conscious of that at that point. And I'm only like 5 miles from home. I should have been home in like five minutes.
 
 [01:34:18] Art Bell:  
 Yeah.
@@ -1864,7 +1864,7 @@ It really is. It takes a lot out of you.
 You bet.
 
 [01:51:09] Caller 19 (Bob):  
-I had a niece at the time; she was five. An older niece at the time; she was thirteen. And my sister lives down there. We were all at his bedside. I was holding his left hand. My mother was holding his right hand. And the others were gathered around. And when he took his last breath, I said, "He is gone." And the youngest one, the five-year-old, ran out of the room, hysterical. He's dead. He's dead. I sent the older child out to calm her down, and my mother left the room, trying to calm down the young child. And my sister and I were just in the room alone, and she was just you know crying hysterically. And just then, and not even maybe 30 seconds after he had passed, I noticed what looked like smoke coming from his chest, but it was more formed. It was probably I would say about three inches long and about an inch wide, and it floated, not dissipating at all, until it hit the door of the bedroom, which was probably about eight foot away from the bed, and once it hit the door, it just dissipated.
+I had a niece at the time; she was five. An older niece at the time; she was thirteen. And my sister lives down there. We were all at his bedside. I was holding his left hand. My mother was holding his right hand. And the others were gathered around. And when he took his last breath, I said, "He is gone." And the youngest one, the five-year-old, ran out of the room, hysterical. He's dead. He's dead. I sent the older child out to calm her down, and my mother left the room, trying to calm down the young child. And my sister and I were just in the room alone, and she was just you know crying hysterically. And just then, and not even maybe 30 seconds after he had passed, I noticed what looked like smoke coming from his chest, but it was more formed. It was probably I would say about 3 inches long and about an inch wide, and it floated, not dissipating at all, until it hit the door of the bedroom, which was probably about eight foot away from the bed, and once it hit the door, it just dissipated.
 
 [01:52:37] Art Bell:  
 When I mean, how? What was it like seeing something like that? I mean, that would freeze me. I think it would freeze me in fear.

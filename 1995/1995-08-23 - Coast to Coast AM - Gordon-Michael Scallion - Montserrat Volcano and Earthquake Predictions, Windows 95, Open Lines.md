@@ -1689,7 +1689,7 @@ but I mean, I don't even know. By the time I get to be 89 years old, I don't eve
 Well, what about now?
 
 [02:29:12] Art Bell:  
-But if I had a—look, look. Look. If I was single, you know, I'm I'm I'm I'm trying to set up a situation here. I'm not saying—how could you conclude from that that I would run out and cheat on my wife? That isn't what I said. I said that I thought the guy with $1 billion and the 26-year-old had every right to do that, and he wasn't out cheating on his wife. He just had a hell of a lot of money, and did you see that twenty-six-year-old down in Texas? Ooh, ten on a scale. And so what? The guy. So what? That's what I'm saying.
+But if I had a—look, look. Look. If I was single, you know, I'm I'm I'm I'm trying to set up a situation here. I'm not saying—how could you conclude from that that I would run out and cheat on my wife? That isn't what I said. I said that I thought the guy with $1 billion and the 26-year-old had every right to do that, and he wasn't out cheating on his wife. He just had a hell of a lot of money, and did you see that 26-year-old down in Texas? Ooh, ten on a scale. And so what? The guy. So what? That's what I'm saying.
 
 [02:29:48] Caller 29 (Crystal):  
 Well, why not? You know, why not someone his own age? Why not some woman eighty-nine or something?

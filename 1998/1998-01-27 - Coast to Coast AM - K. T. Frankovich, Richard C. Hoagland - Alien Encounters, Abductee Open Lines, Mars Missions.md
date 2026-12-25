@@ -737,7 +737,7 @@ It was just a sense you had.
 Right. It was just looking at this face and staring at it. It struck me that I was looking at a male,
 
 [00:36:47] Art Bell:  
-A male of some kind. All right, Katie, hold on. It is Katie Frankovich in Florida, and you're hearing about an encounter, quite well documented, as a matter of fact, and never told before. Four nine, obviously a gray. This is Coast to Coast AM. What appeared to be a male creature, about four feet nine inches tall, a typical gray, in the middle of a lime grove. Her two hundred pound attack dogs lie down, put their heads down on their paws, and sort of go into a dog catatonic state. And so that's where we'll pick it up. And here you are staring at this incredible creature, Katie, observing it as you would, I guess, a wild animal.
+A male of some kind. All right, Katie, hold on. It is Katie Frankovich in Florida, and you're hearing about an encounter, quite well documented, as a matter of fact, and never told before. Four nine, obviously a gray. This is Coast to Coast AM. What appeared to be a male creature, about 4 feet 9 inches tall, a typical gray, in the middle of a lime grove. Her 200 pound attack dogs lie down, put their heads down on their paws, and sort of go into a dog catatonic state. And so that's where we'll pick it up. And here you are staring at this incredible creature, Katie, observing it as you would, I guess, a wild animal.
 
 [00:37:36] K. T. Frankovich:  
 Yes.

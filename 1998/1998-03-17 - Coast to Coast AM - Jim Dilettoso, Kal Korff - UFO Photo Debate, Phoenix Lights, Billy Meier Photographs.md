@@ -251,7 +251,7 @@ What I was referring to, Jim, and I think you know this, is if you analyze a pho
 We're part of a team. I am a member of a team, and Jim, five members of the team spent many, many, many hundreds of days at the location.
 
 [00:28:28] Kal Korff:  
-That's not the same as going there, Jim. Also, if you had gone to these locations, you would know that some of them are not where the books say they are. So whatever data you got was wrong, and the only way you can know is to go over there and see it yourself. The Meier case is over twenty years old. You've never gone to Switzerland, and if you had saved as little as $100 a month during this entire time, you could have gone there back and forth many times. But you never have.
+That's not the same as going there, Jim. Also, if you had gone to these locations, you would know that some of them are not where the books say they are. So whatever data you got was wrong, and the only way you can know is to go over there and see it yourself. The Meier case is over 20 years old. You've never gone to Switzerland, and if you had saved as little as $100 a month during this entire time, you could have gone there back and forth many times. But you never have.
 
 [00:28:54] Jim Dilettoso:  
 I felt very confident that Lee and Brit Elders, Tom Welch, Wendell Stevens, and others going there as the lead members of the team that I was on were more than qualified to do the things that you alone went and did, and I commend your effort,

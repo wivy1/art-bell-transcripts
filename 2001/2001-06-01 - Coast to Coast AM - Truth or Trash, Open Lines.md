@@ -3274,7 +3274,7 @@ The ring part was not true.
 But you could really, honest to God, you could pass something as large as a silver dollar.
 
 [02:06:58] Caller 70 (Vic):  
-I did that when I was ten years old.
+I did that when I was 10 years old.
 
 [02:07:01] Art Bell:  
 That's astounding, Vic.

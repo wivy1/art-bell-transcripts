@@ -2510,7 +2510,7 @@ No, no. She's the only one that has that.
 She,
 
 [02:13:42] Caller 27:  
-She, she's ten years old. She's half bald, on her top of her head.
+She, she's 10 years old. She's half bald, on her top of her head.
 
 [02:13:49] Art Bell:  
 Holy smokes!
@@ -3830,7 +3830,7 @@ I was calling first of all to share with you a cute little chupacabra story that
 Oh, I know San Antonio.
 
 [03:08:32] Caller 37 (Donna):  
-Oh yeah, and there was a kid out there in one of my classes. This was about four or five years ago when the chupacabra craze started kicking on in South Texas, and we were talking about it. And this little ten-year-old kid was telling me he called it something else, but he was talking about yeah, they caught a chupacabra in Bandera, but he picked the locks with his claws and he got away.
+Oh yeah, and there was a kid out there in one of my classes. This was about four or five years ago when the chupacabra craze started kicking on in South Texas, and we were talking about it. And this little 10-year-old kid was telling me he called it something else, but he was talking about yeah, they caught a chupacabra in Bandera, but he picked the locks with his claws and he got away.
 
 [03:08:52] Art Bell:  
 Uh huh.

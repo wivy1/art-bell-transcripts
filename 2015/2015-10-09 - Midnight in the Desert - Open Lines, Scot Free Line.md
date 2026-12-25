@@ -1685,7 +1685,7 @@ We went in on a snowy night, and thought we could slip in and slip out, and we g
 Were you running?
 
 [01:32:20] Caller 22 (Paul):  
-Youthful, we were jogging, and snow about eight inches deep. We got our little dumb young heads together and said, somehow they know where we're at, and maybe it's body heat. And there was a small building that was actually how we got on was through this private property, this farm, just a stupid farm gate, and that's that was the hole in their security. And we got in this building because there were animals in the building, and I'm sitting there, and I mean, we figured we're done, we figured we're toast. I mean, you know, they're going to take us out and shoot us. We're going to spend the rest of our life in Leavenworth. I mean, we had to give up because everywhere we moved, I mean, we even let the snow drift over us, and they got on us again.
+Youthful, we were jogging, and snow about 8 inches deep. We got our little dumb young heads together and said, somehow they know where we're at, and maybe it's body heat. And there was a small building that was actually how we got on was through this private property, this farm, just a stupid farm gate, and that's that was the hole in their security. And we got in this building because there were animals in the building, and I'm sitting there, and I mean, we figured we're done, we figured we're toast. I mean, you know, they're going to take us out and shoot us. We're going to spend the rest of our life in Leavenworth. I mean, we had to give up because everywhere we moved, I mean, we even let the snow drift over us, and they got on us again.
 
 [01:33:13] Art Bell:  
 So somehow you got inside, you hid among the cows, and your body heat was the same as theirs.
@@ -2765,7 +2765,7 @@ Well, how old are you now?
 Twenty-two.
 
 [02:20:50] Art Bell:  
-Twenty-two. Just the right age. Well, yeah, I know. I mean, usually if it's a movie and it's a good-looking young twenty-two-year-old girl. She's about to be torn to shreds, pieces.
+Twenty-two. Just the right age. Well, yeah, I know. I mean, usually if it's a movie and it's a good-looking young 22-year-old girl. She's about to be torn to shreds, pieces.
 
 [02:21:08] Caller 34 (Adriana):  
 Oh, well, I actually joined that paranormal group.

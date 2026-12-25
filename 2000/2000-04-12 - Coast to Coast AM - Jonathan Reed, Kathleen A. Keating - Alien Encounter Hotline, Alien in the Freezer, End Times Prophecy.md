@@ -104,7 +104,7 @@ Yes, it had the shape of a like a outline of a like a body, but you couldn't see
 So after screaming for a while, was it running? Or, I mean, what did you? What do you do?
 
 [00:08:17] Caller 1 (Diane):  
-Well, we were both in the hallway. I was holding my son. I we both. This happened in just seconds. I'd say at the most fifteen to twenty seconds.
+Well, we were both in the hallway. I was holding my son. I we both. This happened in just seconds. I'd say at the most 15 to 20 seconds.
 
 [00:08:30] Art Bell:  
 Yes.

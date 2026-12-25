@@ -316,7 +316,7 @@ You've got to get up to my web page. We've got a major report for you there on w
 A bit of a challenge from Sean in Yucca Valley for you. Welcome back, John. Okay. Listen to this. Art, the discovery of the cosmic microwave background radiation and confirmation of the blackbody nature of its spectrum, have presented overwhelming evidence for an initial hot and dense phase of the universe. Cosmologies that do not include the Big Bang have not produced any plausible alternative interpretation of the background radiation. Does John also believe in a flat Earth or that the moon is made of green cheese? Is he currently working on a prototype for a water-powered car or a perpetual motion machine? I bet if you dig deeper, Art, you will find an anti-evolutionary, fundamentalist Christian motivation for John's pseudoscience. Pretty rough.
 
 [00:49:55] John Kierein:  
-Well, you know, he He's a big bang creationist, as far as I'm concerned. You talk about the Christian beliefs and that sort of stuff. I guess you know these creationist people who think that the the universe was created in a big bang, or they they treat it as a religion, and they won't really look at the facts. If you know the three degree Kelvin background, when you extend it out to these long wavelengths that Reber's been measuring, is not three degrees at all, but it's fifty million degrees. And I don't know how he explains that. He only wants to look in a very narrow part of the spectrum, in the in the mic in the microwave centimeter wavelengths.
+Well, you know, he He's a big bang creationist, as far as I'm concerned. You talk about the Christian beliefs and that sort of stuff. I guess you know these creationist people who think that the the universe was created in a big bang, or they they treat it as a religion, and they won't really look at the facts. If you know the 3 degree Kelvin background, when you extend it out to these long wavelengths that Reber's been measuring, is not 3 degrees at all, but it's 50,000,000 degrees. And I don't know how he explains that. He only wants to look in a very narrow part of the spectrum, in the in the mic in the microwave centimeter wavelengths.
 
 [00:50:36] Art Bell:  
 John, are are you a creationist?
@@ -3021,7 +3021,7 @@ Would would
 Run With him because of the money problem, you know.
 
 [03:22:40] Art Bell:  
-Listen, my dear, my program is over, and it has been a long time since I've had anybody eighty years old take the honors. Do you know what the honors are?
+Listen, my dear, my program is over, and it has been a long time since I've had anybody 80 years old take the honors. Do you know what the honors are?
 
 [03:22:50] Caller 47:  
 Yes.

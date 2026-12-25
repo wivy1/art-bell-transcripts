@@ -42,7 +42,7 @@ All right, let me start at the beginning so I can get some predicate here for pe
 That was Superman's paper.
 
 [00:07:03] James Collier:  
-That was Superman. He ended up getting sued, as a matter of fact, by DC Comics to knock it off. We did go to court with them in New York City, but that's another story. And so Dell thought it was a good idea that Ken would go back to Miami and run as a Democrat in the primary against Claude Pepper, who was the father of Social Security, seventy-year-old man, and ran unopposed mainly in Miami. And we wouldn't spend a nickel. What would the poorest guy in America be able to do if he was charismatic, and spoke at every church breakfast, shook every hand, and did all the street work required out there? And on election night, three minutes after the polls closed, September 3rd, 1970, at seven o'h three, the CBS affiliate down there called perfect vote percentages of two hundred and fifty candidates, and they were a hundred percent correct. And then 20 minutes later, the NBC affiliate called perfect vote percentages, the same numbers exactly, but they added the digital total that each candidate would get,
+That was Superman. He ended up getting sued, as a matter of fact, by DC Comics to knock it off. We did go to court with them in New York City, but that's another story. And so Dell thought it was a good idea that Ken would go back to Miami and run as a Democrat in the primary against Claude Pepper, who was the father of Social Security, 70-year-old man, and ran unopposed mainly in Miami. And we wouldn't spend a nickel. What would the poorest guy in America be able to do if he was charismatic, and spoke at every church breakfast, shook every hand, and did all the street work required out there? And on election night, three minutes after the polls closed, September 3rd, 1970, at seven o'h three, the CBS affiliate down there called perfect vote percentages of two hundred and fifty candidates, and they were a hundred percent correct. And then 20 minutes later, the NBC affiliate called perfect vote percentages, the same numbers exactly, but they added the digital total that each candidate would get,
 
 [00:08:07] Art Bell:  
 And
@@ -2541,7 +2541,7 @@ And that is not from a conservative group. That is the liberals. They're the one
 Yeah.
 
 [02:16:57] Caller 26 (John):  
-And the IRS is completely out of control. Look at our school systems. I could probably list a thousand things, and how even liberals can look in the mirror and say what they believe is has any credibility is is beyond my wildest imagination, and at eighteen years old, I I registered to vote as a Democrat, and it wasn't until I officially changed parties that when Clinton ran for president.
+And the IRS is completely out of control. Look at our school systems. I could probably list a thousand things, and how even liberals can look in the mirror and say what they believe is has any credibility is is beyond my wildest imagination, and at 18 years old, I I registered to vote as a Democrat, and it wasn't until I officially changed parties that when Clinton ran for president.
 
 [02:17:32] Art Bell:  
 When when you grew up.
@@ -2710,7 +2710,7 @@ And it's unfortunate. I've been discussing this with my colleague. I don't think
 How do they, how do they treat drugs in Germany?
 
 [02:23:29] Caller 28:  
-In Germany, the law is just in the process of changing. A year and a half or so ago, the German Supreme Court struck down the laws making use and possession of marijuana for personal use illegal, and thus they left it up to the individual German states to determine what is an acceptable amount. Later on, another court in one of the northern states, issued a ruling that said that the allowable personal amount would be four kilograms, which which is about eight pounds. That's quite a lot. That scandalized everybody. And mostly, what the situation is is that until ten grams of marijuana, nothing happens to
+In Germany, the law is just in the process of changing. A year and a half or so ago, the German Supreme Court struck down the laws making use and possession of marijuana for personal use illegal, and thus they left it up to the individual German states to determine what is an acceptable amount. Later on, another court in one of the northern states, issued a ruling that said that the allowable personal amount would be 4 kilograms, which which is about 8 pounds. That's quite a lot. That scandalized everybody. And mostly, what the situation is is that until 10 grams of marijuana, nothing happens to
 
 [02:24:20] Art Bell:  
 You. All right. Well, look, I'm going to have to run, but I that's fine. Sincerely appreciate your call. Sure. You've got our international number. Call anytime.
@@ -3424,10 +3424,10 @@ Hi, Art. Good morning. I haven't heard you do an update lately on Art's Parts, a
 More serious all the time. There's going to be a big update on them this Sunday on Dreamland. All right. They're undergoing some very significant testing at the moment.
 
 [02:51:42] Caller 38:  
-Okay. Very good. Well, we'll listen in for
+Okay. Very good. Well, we'll listen in for that.
 
 [02:51:44] Art Bell:  
-That. All right. Thank you. All of the rare metals people, all of the scientists, everybody who's looked at it on the web page, and they've been pointing scientists to the web page. All of the testing they have done. There is nothing like what we've got. Nothing anywhere. Nobody has made it. Nobody knows how to make it. Nobody knows exactly what it would be used for, except that it has anti-gravitic properties or power-gathering properties. It's very serious. Very serious, and I can't really tell you right now about all of the testing. We don't want to give it away for some very important reasons, but that's where it is. You'll hear more this Sunday. West of the Rockies, you're on the air.
+All right. Thank you. All of the rare metals people, all of the scientists, everybody who's looked at it on the web page, and they've been pointing scientists to the web page. All of the testing they have done. There is nothing like what we've got. Nothing anywhere. Nobody has made it. Nobody knows how to make it. Nobody knows exactly what it would be used for, except that it has anti-gravitic properties or power-gathering properties. It's very serious. Very serious, and I can't really tell you right now about all of the testing. We don't want to give it away for some very important reasons, but that's where it is. You'll hear more this Sunday. West of the Rockies, you're on the air.
 
 [02:52:36] Caller 39:  
 Art Bell.

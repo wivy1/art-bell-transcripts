@@ -809,7 +809,7 @@ Right. She's awake, and the head is.
 Is she seeing the green head?
 
 [01:32:13] Caller 16 (Dan):  
-She did not see it. So in my mind, I'm thinking. First, I knew I saw it, and I'm convinced. As a year or two passed, I'm thinking I dreamed it. I know I dreamed it. I might have been in that state of half-consciousness until this happened. Last year, a friend of mine gives me a call, and he's almost a lifelong friend. We went to school together, and we just had a random conversation. And then he says this to me. He goes, Dan, I've never told anyone this. Back when I was ten years old, he said, I know my dad's house was haunted. He said, back when I was ten years old, I got this real strong feeling while I was asleep that something was watching me. I wake up and I look over and I see the green head of an old lady watching me, and that did it.
+She did not see it. So in my mind, I'm thinking. First, I knew I saw it, and I'm convinced. As a year or two passed, I'm thinking I dreamed it. I know I dreamed it. I might have been in that state of half-consciousness until this happened. Last year, a friend of mine gives me a call, and he's almost a lifelong friend. We went to school together, and we just had a random conversation. And then he says this to me. He goes, Dan, I've never told anyone this. Back when I was 10 years old, he said, I know my dad's house was haunted. He said, back when I was 10 years old, I got this real strong feeling while I was asleep that something was watching me. I wake up and I look over and I see the green head of an old lady watching me, and that did it.
 
 [01:33:06] Art Bell:  
 I'm sure it did.

@@ -38,7 +38,7 @@ Well, it has. You know, it was at first. I went through a a week there of nobody
 I know the feeling, Chuck. I I was in that position about 10 years ago, very unexpectedly, and I did not know it took courage. I I didn't know that would be needed. It was very surprising to me at the time.
 
 [00:01:00] Chuck Shramek:  
-Yeah, and like you, Whitley, I have a son, eighteen years old now, and
+Yeah, and like you, Whitley, I have a son, 18 years old now, and
 
 [00:01:07] Whitley Strieber:  
 Yeah,

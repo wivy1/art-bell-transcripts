@@ -975,7 +975,7 @@ Okay. Well, that that's the big question mark. Now what? What's the best scheme?
 Would it work?
 
 [01:55:25] Seth Shostak:  
-Well, most you know it depends, but probably not to begin with. You know, nuking a rock five miles in diameter-it probably doesn't do that much to the rock, really. It doesn't. And if it did, if you did the Bruce Willis approach and you dug a hole in the thing and then you dropped the bomb in and tried to blow it apart, all you've done is you know you've changed an artillery shell into buckshot, and the buckshot might be just as dangerous as the shell. I mean, it's all still moving toward you. It's all still aimed at you. It's just lots of little rocks, and that might be even worse. So
+Well, most you know it depends, but probably not to begin with. You know, nuking a rock 5 miles in diameter-it probably doesn't do that much to the rock, really. It doesn't. And if it did, if you did the Bruce Willis approach and you dug a hole in the thing and then you dropped the bomb in and tried to blow it apart, all you've done is you know you've changed an artillery shell into buckshot, and the buckshot might be just as dangerous as the shell. I mean, it's all still moving toward you. It's all still aimed at you. It's just lots of little rocks, and that might be even worse. So
 
 [01:55:55] Art Bell:  
 Okay, so that wouldn't change the trajectory.

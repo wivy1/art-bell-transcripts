@@ -471,7 +471,7 @@ Well, bluntly honest, I would hope that it is. Realistically, there's no reason 
 Is that typical of what occurs when somebody's caught with a substantial substantial amount of marijuana?
 
 [00:57:11] Chris Conrad:  
-The scariest thing of all, Art, is it's completely arbitrary. It depends what the prosecutor decides to charge you with. For example, if you get caught with two ounces of marijuana in California, one ounce is is just a ticketable offense. If you have two ounces, they can say it's for your personal use. Then it's a misdemeanor. If you have two ounces, they say intent to sell, then you can lose everything. If they say this, you're part of a conspiracy, then you can be charged with the guy who drove the boat from Colombia up here. You might be get charged with fourteen tons of marijuana for your two ounces, and in that case, then they can really destroy your life.
+The scariest thing of all, Art, is it's completely arbitrary. It depends what the prosecutor decides to charge you with. For example, if you get caught with 2 ounces of marijuana in California, 1 ounce is is just a ticketable offense. If you have 2 ounces, they can say it's for your personal use. Then it's a misdemeanor. If you have 2 ounces, they say intent to sell, then you can lose everything. If they say this, you're part of a conspiracy, then you can be charged with the guy who drove the boat from Colombia up here. You might be get charged with 14 tons of marijuana for your 2 ounces, and in that case, then they can really destroy your life.
 
 [00:57:48] Art Bell:  
 So that allows it to be political.

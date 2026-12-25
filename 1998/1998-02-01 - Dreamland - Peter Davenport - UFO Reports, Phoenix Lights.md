@@ -26,7 +26,7 @@ I was on Interstate 95, right around Green Cove Springs, Florida, which is betwe
 Wow.
 
 [00:01:49] Peter Davenport:  
-That was within the last 10 days. And the one thing not illustrated in this cut, I talked with this gentleman for about fifteen or twenty minutes, and he described in fine detail some of his impressions of what was going on. There was a tractor trailer behind his car on Interstate 95. Probably he estimates about ten car lengths behind him, and his impression was that tractor trailer locked up his brakes. There must be some truck driver out there somewhere in the United States who probably was witness to this incident. And if anybody's listening and knows that truck driver, we'd sure like to talk to him.
+That was within the last 10 days. And the one thing not illustrated in this cut, I talked with this gentleman for about 15 or 20 minutes, and he described in fine detail some of his impressions of what was going on. There was a tractor trailer behind his car on Interstate 95. Probably he estimates about ten car lengths behind him, and his impression was that tractor trailer locked up his brakes. There must be some truck driver out there somewhere in the United States who probably was witness to this incident. And if anybody's listening and knows that truck driver, we'd sure like to talk to him.
 
 [00:02:25] Art Bell:  
 We sure would. By the way, I should point out for those who are used to listening to Linda Moulton Howe in this segment, Linda Moulton Howe is down with a serious case of the flu and has been since last Monday with a temperature of about 102. The same thing I went through, and so that accounts for Linda's absence this evening. And as a matter of fact, your presence, Peter, sure happy to have you here.
@@ -994,7 +994,7 @@ It would be interesting to have some of the control tower tapes.
 Yes.
 
 [01:04:53] Art Bell:  
-That would run simultaneously with this as well. No question about it. I mean, that man watched these objects well for how long? For about thirty or forty minutes, we sat here and we listened to the fellow say, "Look, there they are. Oh my God, look at them. There, there. Now there's four of them, and they would go, and then they would suddenly reappear, miles and miles and miles farther on,
+That would run simultaneously with this as well. No question about it. I mean, that man watched these objects well for how long? For about 30 or 40 minutes, we sat here and we listened to the fellow say, "Look, there they are. Oh my God, look at them. There, there. Now there's four of them, and they would go, and then they would suddenly reappear, miles and miles and miles farther on,
 
 [01:05:16] Peter Davenport:  
 They could cover tens of miles apparently in a very very short period of time. A couple brief stories. One, our center here, my predecessor Robert Gribble played a significant role in alerting people out in Michigan as to what was going on. They had taken one call, and Bob Gribble quickly called the state director of Michigan, who in turn I believe alerted the National Weather Service rather than the FAA. The FAA does not have much discretionary radar, is my understanding, but the National Weather Service does. They can turn on a radar and direct it or focus it in any direction.

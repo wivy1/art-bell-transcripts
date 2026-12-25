@@ -319,7 +319,7 @@ I don't either. I don't have an advanced degree in, in, in the hard sciences. I'
 So there's no way to know for you to comment on what would occur should this layer not be repaired or continued?
 
 [00:41:40] Richard Sauder:  
-Well, I know that radioactive isotopes, especially long-lived, long-lived variety, are very poisonous, and you wouldn't want them in your in your immediate environment. So, if indeed this is the case, and there is a- if you, if you will- a layer of some sort or a band of some sort of highly radioactive particles, which were put there twenty or thirty years ago by the high-altitude nuclear explosion set off by the Pentagon, and if that's slowly coming closer to the Earth's surface, where it could circulate in the atmosphere and conceivably be breathed by us and get into our drinking water and into the plants that that we consume for food, then that could be a major public health crisis.
+Well, I know that radioactive isotopes, especially long-lived, long-lived variety, are very poisonous, and you wouldn't want them in your in your immediate environment. So, if indeed this is the case, and there is a- if you, if you will- a layer of some sort or a band of some sort of highly radioactive particles, which were put there 20 or 30 years ago by the high-altitude nuclear explosion set off by the Pentagon, and if that's slowly coming closer to the Earth's surface, where it could circulate in the atmosphere and conceivably be breathed by us and get into our drinking water and into the plants that that we consume for food, then that could be a major public health crisis.
 
 [00:42:28] Art Bell:  
 It absolutely would be, and you are the first one I have ever heard mention this as one of-
@@ -438,7 +438,7 @@ Oh, I can now divulge the absolute truth of this. In my previous previous lifeti
 I see.
 
 [00:53:23] Richard Sauder:  
-I think that's preposterous. Clearly, I assume Linda Moulton Howe was either a small child at the time, also, or not born. Yes, yes, yes. I think she's about my age. I'm forty years old.
+I think that's preposterous. Clearly, I assume Linda Moulton Howe was either a small child at the time, also, or not born. Yes, yes, yes. I think she's about my age. I'm 40 years old.
 
 [00:53:34] Unknown Speaker 3:  
 Huh.

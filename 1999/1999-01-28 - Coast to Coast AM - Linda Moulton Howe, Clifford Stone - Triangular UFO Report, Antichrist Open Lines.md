@@ -297,7 +297,7 @@ Yep, I've decided to try to help him in that regard. And another thing, as you a
 Yes,
 
 [00:30:16] Linda Moulton Howe:  
-Looking out through the rear window, and started counting. And they were estimating at the 80 miles an hour they were driving, and the length of time that it took the object from the nose point to the back to go across their car. That their math figured that it was about two miles long, and that squared with the real estate couple that were up on the hill looking down over a development that they were just laying out the grids of the streets, and they knew exactly that the grids were 1.8 miles long. And when the huge triangle went over near their house, they said, as far as they could tell, it was exactly as long as those grids in that street, which would be 1.8 miles. This is that's even immensely more enormous than what Clifford Stone and his military colleagues saw back in 1989, when a thousand feet on the side may have been the most enormous thing anyone had seen back then.
+Looking out through the rear window, and started counting. And they were estimating at the 80 miles an hour they were driving, and the length of time that it took the object from the nose point to the back to go across their car. That their math figured that it was about 2 miles long, and that squared with the real estate couple that were up on the hill looking down over a development that they were just laying out the grids of the streets, and they knew exactly that the grids were 1.8 miles long. And when the huge triangle went over near their house, they said, as far as they could tell, it was exactly as long as those grids in that street, which would be 1.8 miles. This is that's even immensely more enormous than what Clifford Stone and his military colleagues saw back in 1989, when a thousand feet on the side may have been the most enormous thing anyone had seen back then.
 
 [00:31:16] Art Bell:  
 Remarkable. All right, give us your fax number so people can get in touch with you and a mailing address.
@@ -321,10 +321,10 @@ Okay.
 The Associated Press headline is: Dying blackbirds rain down on North Louisiana town, Mer Rouge. Thousands of blackbirds are dying in North Louisiana. Nobody seems to know why. For the past several weeks, Wanda and Daniel Hudson of Morehouse Parish enjoyed watching tens of thousands of blackbirds flying over their house toward Mer Rouge each morning. Each afternoon, they watched them fly back. Then Monday, the blackbirds began dropping from the sky into yards and ditches where they staggered, faltered. Many making their way out to Louisiana 425. The dead and dying birds have been littering their yard and a five-mile stretch of nearby homes and highways ever since.
 
 [00:36:35] Linda Moulton Howe:  
-Good heavens! Five miles of birds dropping?
+Good heavens! 5 miles of birds dropping?
 
 [00:36:38] Art Bell:  
-Yes, ma'am. Yes, ma'am. At five miles, Mrs. Hudson said it's really pitiful. They're coming onto our yard and dying. It takes them a while to die. It's obviously a slow, painful death. They called the State Department of Wildlife. Nobody seems to know why they're dying. But Linda, it's by the thousands.
+Yes, ma'am. Yes, ma'am. At 5 miles, Mrs. Hudson said it's really pitiful. They're coming onto our yard and dying. It takes them a while to die. It's obviously a slow, painful death. They called the State Department of Wildlife. Nobody seems to know why they're dying. But Linda, it's by the thousands.
 
 [00:36:55] Linda Moulton Howe:  
 Gosh, if you'll fax that to me, yes, I'll try to have an update for Monday night, which is February first on Coast to Coast AM again, and I'll also have an update with astronomers about the age of the universe, the Great Wall and strings of galaxies, gamma bursts, black and white holes, and why Pluto might be both a comet and a planet.

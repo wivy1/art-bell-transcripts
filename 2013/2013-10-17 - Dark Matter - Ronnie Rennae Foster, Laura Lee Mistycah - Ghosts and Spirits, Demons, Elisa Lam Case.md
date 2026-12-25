@@ -2611,7 +2611,7 @@ I threw a cup at Jesus. I was seven. They were bold at seven. So it just it didn
 Backup for Jesus? You know, you're lucky you didn't get vaporized.
 
 [03:20:15] Caller 12 (Mike):  
-Well, I used to pray every night for angels to come to the house and stand at my windows and my doors and on the roof. I used to blanket the house with angels, you know, and then I see this vision, and I'm like, okay. So I'm screaming at the top of my lungs for my brothers. I'm three feet away from the door where they're at, and I'm screaming at the top of my head. I hear them talking, and nothing. Not a you know what's going on. So I was like, you know what, this is too much for me. So
+Well, I used to pray every night for angels to come to the house and stand at my windows and my doors and on the roof. I used to blanket the house with angels, you know, and then I see this vision, and I'm like, okay. So I'm screaming at the top of my lungs for my brothers. I'm 3 feet away from the door where they're at, and I'm screaming at the top of my head. I hear them talking, and nothing. Not a you know what's going on. So I was like, you know what, this is too much for me. So
 
 [03:20:45] Art Bell:  
 All right, we've got to wind this up quickly, so we're out of time.

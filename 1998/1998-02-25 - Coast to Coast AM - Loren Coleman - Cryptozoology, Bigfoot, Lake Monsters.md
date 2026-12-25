@@ -891,7 +891,7 @@ Yeah, well, I think that these creatures are great artists of camouflage, and it
 All right, east of the Rockies, you're on the air with Loren Coleman. Hi.
 
 [01:03:13] Caller 3:  
-Hi, hi, Doctor Coleman. It's nice to speak to you again, Doctor Coleman. In the '70s, I worked for a research lab, and we used to get wild rhesus monkeys from South Africa to do research on. And my job was to handle the animals, to take them out of the cage for different types of tests and things. And during the courses that I had to take to be an animal handler, I was informed that there are ten times a wild monkey is ten times stronger than a man. Now, one of these monkeys would weigh about twenty-five pounds, and that makes them about a two hundred and fifty pounds strong person. And when I tried taking him out of the cage with double thick leather gloves, it was showed to me by the by a twenty-five pound monkey how very strong they can be.
+Hi, hi, Doctor Coleman. It's nice to speak to you again, Doctor Coleman. In the '70s, I worked for a research lab, and we used to get wild rhesus monkeys from South Africa to do research on. And my job was to handle the animals, to take them out of the cage for different types of tests and things. And during the courses that I had to take to be an animal handler, I was informed that there are ten times a wild monkey is ten times stronger than a man. Now, one of these monkeys would weigh about 25 pounds, and that makes them about a two hundred and fifty pounds strong person. And when I tried taking him out of the cage with double thick leather gloves, it was showed to me by the by a 25 pound monkey how very strong they can be.
 
 [01:04:12] Loren Coleman:  
 Right.
@@ -1424,7 +1424,7 @@ Oh, I see. All right.
 I got you. All right.
 
 [01:34:51] Caller 12 (Martha):  
-Okay. So I went outside and, not knowing what people look like, I picked berries. And these were what I think they are vegetarians, and these were plum bushes, wild plum bushes. And at that time there was hardly any food. I'm seventy-seven. That's when I was about ten years old.
+Okay. So I went outside and, not knowing what people look like, I picked berries. And these were what I think they are vegetarians, and these were plum bushes, wild plum bushes. And at that time there was hardly any food. I'm seventy-seven. That's when I was about 10 years old.
 
 [01:35:17] Art Bell:  
 Yes, ma'am.
@@ -1450,7 +1450,7 @@ Absolutely no, absolutely not. My son thinks that too. And I also have something
 All right. Well, that would be the subject of another call. Now that's a remarkable story, Doctor. Have you heard others like that?
 
 [01:38:23] Loren Coleman:  
-Well, I think if we take all of the abuse, which is kind of noise, you know, if we take all of that away, and it's an important element and variable to look at and wonder about this woman and her fantasy worlds and things like that. But looking at the whole idea that ten year olds in the Pacific Northwest, it's very interesting that there's lots and lots of reports of kids between six and ten years old seeing these creatures and these creatures not being afraid of them, almost as if they know there's no threat from children,
+Well, I think if we take all of the abuse, which is kind of noise, you know, if we take all of that away, and it's an important element and variable to look at and wonder about this woman and her fantasy worlds and things like that. But looking at the whole idea that 10-year-olds in the Pacific Northwest, it's very interesting that there's lots and lots of reports of kids between six and ten years old seeing these creatures and these creatures not being afraid of them, almost as if they know there's no threat from children,
 
 [01:39:02] Art Bell:  
 And I almost felt like I was listening to the old lady talk about the Titanic in the movie.

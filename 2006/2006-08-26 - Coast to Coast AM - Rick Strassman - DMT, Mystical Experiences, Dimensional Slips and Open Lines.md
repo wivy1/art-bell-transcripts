@@ -792,7 +792,7 @@ I've heard you mention that it is an attractive thing, and I hope you have no pr
 Well, I hope not too.
 
 [01:22:04] Caller 13:  
-One more quick question. Last year, or earlier this year, you were talking with a woman that was out in the middle of the ocean. I believe you said she was like seventy-one years old.
+One more quick question. Last year, or earlier this year, you were talking with a woman that was out in the middle of the ocean. I believe you said she was like 71 years old.
 
 [01:22:16] Art Bell:  
 Oh, that's right.

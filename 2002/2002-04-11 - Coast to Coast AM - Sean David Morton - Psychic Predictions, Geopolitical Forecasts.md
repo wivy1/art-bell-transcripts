@@ -1280,7 +1280,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Folks, there's a fast-developing story about a drought across all of North America-a really serious drought. Declared emergencies already in some areas. The Antarctic is breaking off in large chunks. The Navy is talking about a new sea at the North Pole. The weather is turning pretty weird indeed, and that would seem a good subject to take up next with Sean, where he sees the weather headed. Well, I'll tell you, every single like right now, I'm beginning to print an article called Hawaii's Wake. Scientists have discovered something nearly invisible that straddles the vast Pacific Ocean. Just breaking news now, and so I'm going to have to get that for you. But every day, every day now, we're getting stories about what's going on with the environment. There really is an extremely serious drought beginning to take hold in North America, and I don't know about the rest of the world, but very serious here. And of course, as I mentioned, you know the melting that's going on all over the place. The tundra in Alaska is melting. We're these are strange times, Sean, weather-wise, and it's really worth asking somebody like yourself where we're going.
 
 [01:56:20] Sean David Morton:  
-Well, there was just a news story recently about the American Eskimo elders, the Athabascans in Alaska, who were saying that it is getting something like well, ten degrees warmer there.
+Well, there was just a news story recently about the American Eskimo elders, the Athabascans in Alaska, who were saying that it is getting something like well, 10 degrees warmer there.
 
 [01:56:34] Art Bell:  
 Yeah.
@@ -1466,7 +1466,7 @@ These two things. The thing that I believe is going to happen in May is that the
 So that is your feeling, perhaps, that the two vials of this deviant smallpox get let loose.
 
 [02:11:29] Sean David Morton:  
-Possibly, but something-it's bigger than that, though. It can't just be those two strains because that would only-the problem with that was-is that the is that this smallpox only affects children. It affects older people and children under the age of ten. And of course, if you had an outbreak of smallpox like that, the government would then swing in to forced vaccinations and.
+Possibly, but something-it's bigger than that, though. It can't just be those two strains because that would only-the problem with that was-is that the is that this smallpox only affects children. It affects older people and children under the age of 10. And of course, if you had an outbreak of smallpox like that, the government would then swing in to forced vaccinations and.
 
 [02:11:49] Art Bell:  
 Well, you know, the other day there was a story. Our government issued a story that said there is now enough smallpox vaccine to vaccinate everybody in the country, and they've been really boring in on this smallpox thing, and you just have to know that they know something. I mean, they're not doing all this on spec. They,
@@ -1592,7 +1592,7 @@ Exactly. That's exactly what I believe they're doing with California.
 So they're protecting us, but right now we're at war with Afghanistan, and they're causing earthquakes there.
 
 [02:21:43] Sean David Morton:  
-Well, if you look at, for example, the Northridge quake, all the energy from the Northridge quake was building on the San Andreas fault in Palmdale, directly underneath Edwards Air Force Base, and of course there's a gigantic top secret Northridge facility in that same area called the Ant Hill, and it was all building there. And the Northridge quake jumped in the opposite direction of the plate movement. It completely mystified everybody as to why the epicenter of the Northridge quake was a 9.3, and yet two miles away it's a five, and then it dives into the mountains and it's a four.
+Well, if you look at, for example, the Northridge quake, all the energy from the Northridge quake was building on the San Andreas fault in Palmdale, directly underneath Edwards Air Force Base, and of course there's a gigantic top secret Northridge facility in that same area called the Ant Hill, and it was all building there. And the Northridge quake jumped in the opposite direction of the plate movement. It completely mystified everybody as to why the epicenter of the Northridge quake was a 9.3, and yet 2 miles away it's a five, and then it dives into the mountains and it's a four.
 
 [02:22:11] Art Bell:  
 Do you think all initiated with the use of Tesla technology?
@@ -1640,7 +1640,7 @@ You know, chasing these little bouncy discs up and down that you know you'd see 
 Well, maybe when you're done with my interview, you'll be doing their interview.
 
 [02:26:44] Sean David Morton:  
-Well, yes. The idea being is that you know all this technology is not for the Middle East. It's not for any war we're fighting now. They're holding back all this stuff because every military source that I talk to says that this is all technology that's to be used in maybe ten, fifteen years, but against the Chinese in some sort of, you know, gigantic megillah that's in essence Armageddon, and that their biggest fear is right now that China will take over Siberia, primarily to maybe even buy it from the Russians, but take just walk into Siberia to fuel their country, which then puts them two miles away from the United States across the Bering Straits, and that there would be some sort of massive Chinese invasion of the U.S. sometime in 2015.
+Well, yes. The idea being is that you know all this technology is not for the Middle East. It's not for any war we're fighting now. They're holding back all this stuff because every military source that I talk to says that this is all technology that's to be used in maybe ten, fifteen years, but against the Chinese in some sort of, you know, gigantic megillah that's in essence Armageddon, and that their biggest fear is right now that China will take over Siberia, primarily to maybe even buy it from the Russians, but take just walk into Siberia to fuel their country, which then puts them 2 miles away from the United States across the Bering Straits, and that there would be some sort of massive Chinese invasion of the U.S. sometime in 2015.
 
 [02:27:29] Art Bell:  
 So let me tonight. I want to let you plug your newsletter.

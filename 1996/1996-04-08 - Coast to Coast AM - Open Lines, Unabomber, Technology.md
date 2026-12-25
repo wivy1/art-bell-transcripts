@@ -2349,7 +2349,7 @@ No, the statement says they should keep it under wraps. What was the name of tha
 Oh, you mean that civilization would be, destroyed by knowledge of a superior alien race?
 
 [02:19:20] Caller 30 (John):  
-Yeah. Well, I I just want to say, first of all, things almost forty years old. Things have changed a little bit. Not only would a flying saucer have to land, or. CNN would have to cover it in full, and you know there'd have to be a lot of covers for people to believe it as well.
+Yeah. Well, I I just want to say, first of all, things almost 40 years old. Things have changed a little bit. Not only would a flying saucer have to land, or. CNN would have to cover it in full, and you know there'd have to be a lot of covers for people to believe it as well.
 
 [02:19:39] Art Bell:  
 That's probably true. And even even then, look, sir, CNN, well, it wasn't around then. All the networks covered man's going to the moon. Remember that?

@@ -1160,7 +1160,7 @@ Right. I think the way to see that is to refer to the humans as a biomachine, an
 Well, we'll get to those inevitably, but what a jump from what we're discussing right now to a day, how far away? When you might actually be able to, in effect, and when you talk about digital immortality, I'm assuming that you're contemplating the possibility of downloading the contents of a human brain, either into a machine or another human being.
 
 [00:58:07] Bart Kosko:  
-That's right. First off, I would use- to get the preposition- I'd use "uploading." But we would upload from a brain, which is a computer made of three pounds of meat, to a different kind of brain made of a more durable material. Think of it as your brain playing musical tunes right now on a very classical and sloppy instrument, and shooting that over to a synthesizer, something that can play far more, play the same music, play it in different ways, and it doesn't need sleep or blood sugar.
+That's right. First off, I would use- to get the preposition- I'd use "uploading." But we would upload from a brain, which is a computer made of 3 pounds of meat, to a different kind of brain made of a more durable material. Think of it as your brain playing musical tunes right now on a very classical and sloppy instrument, and shooting that over to a synthesizer, something that can play far more, play the same music, play it in different ways, and it doesn't need sleep or blood sugar.
 
 [00:58:33] Art Bell:  
 Right.
@@ -1595,7 +1595,7 @@ Oh, you don't. All right, the Raelians probably are going to be the first. Oh ye
 I'm sorry. I do know. Yes,
 
 [01:32:28] Art Bell:  
-They're going to be the first to clone a little ten-year-old girl. Correct. They actually believe that it's going to be possible and soon to clone, and then use the process you're talking about to replace the brain of the clone with the present brain of the needy person. We'll put it that way.
+They're going to be the first to clone a little 10-year-old girl. Correct. They actually believe that it's going to be possible and soon to clone, and then use the process you're talking about to replace the brain of the clone with the present brain of the needy person. We'll put it that way.
 
 [01:32:53] Bart Kosko:  
 I think they've got some pretty good odds on the first act and very bad odds on the second. And I would point out though, what they're really talking about is just another form of reproduction. You know, people have all kinds of silly ideas about sex as it is. This is really no different than that, and I think the argument for having children to replace to give children to infertile couples, you know, is a compelling one. And you'll see that being the innering edge of the wedge here.
@@ -1676,7 +1676,7 @@ Brains are remarkably plastic. That's by the way a reason to be careful what you
 How would I find my satisfaction, my emotion? Would I turn from the physical, ultimately, as I was in the machine, to the pure intellectual, finding my happiness, my joy, my satisfaction in the completion of some problem that was put to me? In other words, how would I? How would I?
 
 [01:39:41] Bart Kosko:  
-I think you're envisioning a world of sterile Mr. Spocks walking around. My answer to that is: think about you and I are living in computers right now. Again, they're just sloppy computers made of three pounds of meat. They have the bizarre property of needing sleep. A bump on the head screws them up.
+I think you're envisioning a world of sterile Mr. Spocks walking around. My answer to that is: think about you and I are living in computers right now. Again, they're just sloppy computers made of 3 pounds of meat. They have the bizarre property of needing sleep. A bump on the head screws them up.
 
 [01:39:55] Art Bell:  
 Yes.
@@ -2525,7 +2525,7 @@ But to your point, though, Art, whether you would have your old capabilities. Re
 Isn't that going to be concurrently possible, or even possible, before the uploading of a brain? That is to say, growing a new arm, leg, liver, heart, individual organs.
 
 [02:44:13] Bart Kosko:  
-I think for transplant it will, Art, but you know if you lose your arm and want to see it kind of grow back, first it's three inches long and it grows out to the full size. I think that will take longer, and just because information is so efficient, and working with matter and flesh is so relatively inefficient, that I would bet on the information technology happening first.
+I think for transplant it will, Art, but you know if you lose your arm and want to see it kind of grow back, first it's 3 inches long and it grows out to the full size. I think that will take longer, and just because information is so efficient, and working with matter and flesh is so relatively inefficient, that I would bet on the information technology happening first.
 
 [02:44:33] Art Bell:  
 All right, east of the Rockies, you're on the air with Professor Kosko. Good morning.

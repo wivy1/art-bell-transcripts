@@ -32,7 +32,7 @@ I don't know whether I broke him long enough for that or not.
 Were the two of you close, Edgar?
 
 [00:04:45] Edgar Evans Cayce:  
-The whole family was very close, Art. Dad was a very ordinary person in everyday life. I mean, he loved to work in the garden. He liked to fish. He liked to play games. He was a very good carpenter. He used to repair shelves and doors, and he built a garage at one house we lived in. It was just those thirty to forty minutes once or twice a day when he was able to put himself into a self-induced hypnotic trance. All intents and purposes, he'd go to sleep.
+The whole family was very close, Art. Dad was a very ordinary person in everyday life. I mean, he loved to work in the garden. He liked to fish. He liked to play games. He was a very good carpenter. He used to repair shelves and doors, and he built a garage at one house we lived in. It was just those 30 to 40 minutes once or twice a day when he was able to put himself into a self-induced hypnotic trance. All intents and purposes, he'd go to sleep.
 
 [00:05:17] Art Bell:  
 How did all that? How did it begin for him? How did he, if you know, how did he even realize that he had this?
@@ -80,7 +80,7 @@ Hypnotism was a sort of new fad then, and somebody suggested that why don't you 
 About what year would all that have been?
 
 [00:08:53] Edgar Evans Cayce:  
-Well, this was way before my time. Is when he's about twenty years old. It was back in the early or the late 1800s in Kentucky.
+Well, this was way before my time. Is when he's about 20 years old. It was back in the early or the late 1800s in Kentucky.
 
 [00:09:00] Art Bell:  
 The power of healing is one that I believe in very strongly, and that's a remarkable story. Coughed up blood, and he regained his power of speech. In other words, he cured himself.
@@ -604,7 +604,7 @@ Exact issue. And when my brother was burned with some flashlight powder, he bega
 Mr. Cayce, is there anybody in today's world, in the modern world, that you would consider to be the equivalent of your father?
 
 [00:55:56] Edgar Evans Cayce:  
-Hugh Lynn went all over the world studying psychics and meeting them, and we never, he never found one that was as accurate as Cayce was over his longer period. There are many people in this country and all over the world that have varying degrees of psychic ability, but I don't know anyone who has the track record of Edgar Cayce. I mean, he gave thousands of readings over a period of twenty or thirty years, and we have the records of them there. I mean, people can come down there; the library is open. It's free. You can come and look at the readings and look at the reports and see what he said. And we're not trying to hide anything. In fact, we're trying to make it available for you.
+Hugh Lynn went all over the world studying psychics and meeting them, and we never, he never found one that was as accurate as Cayce was over his longer period. There are many people in this country and all over the world that have varying degrees of psychic ability, but I don't know anyone who has the track record of Edgar Cayce. I mean, he gave thousands of readings over a period of 20 or 30 years, and we have the records of them there. I mean, people can come down there; the library is open. It's free. You can come and look at the readings and look at the reports and see what he said. And we're not trying to hide anything. In fact, we're trying to make it available for you.
 
 [00:56:32] Art Bell:  
 But Mr. Cayce, still today, then your father's power, where it came from, why he had it, we know how he used it. But all the rest, we don't know any more today than we did the day he did the first reading.

@@ -1092,7 +1092,7 @@ They float, drift. They're working right now, 2 miles beneath your feet and mine
 Oh yes.
 
 [01:43:21] Howard Bloom:  
-Three miles below those trenches, they are eating granite right now. They are basically saying to us, "Hey, you know, we have one sextillion cubic meters of raw stuff on this planet. So if you silly earthlings, if you silly humans, think that you have tapped out this planet, that you have used the resources of this planet up, what foolish, foolish creatures you are! Because there is one quintillion cubic meters of stuff just waiting to be transformed in one way or another. And if you don't do it, we're already doing it."
+3 miles below those trenches, they are eating granite right now. They are basically saying to us, "Hey, you know, we have one sextillion cubic meters of raw stuff on this planet. So if you silly earthlings, if you silly humans, think that you have tapped out this planet, that you have used the resources of this planet up, what foolish, foolish creatures you are! Because there is one quintillion cubic meters of stuff just waiting to be transformed in one way or another. And if you don't do it, we're already doing it."
 
 [01:43:54] Art Bell:  
 What do you mean when you say the age of the tornado tamers?

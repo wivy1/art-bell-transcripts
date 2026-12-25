@@ -537,10 +537,10 @@ You do?
 Yes.
 
 [00:53:56] Art Bell:  
-Where? Where, Ed? Where is that plutonium? Two tons of plutonium. That's a lot of plutonium. That's-
+Where? Where, Ed? Where is that plutonium? 2 tons of plutonium. That's a lot of plutonium. That's-
 
 [00:54:02] Edward A. Dames:  
-Yes, it's unaccounted for. It's probably not two tons. Less than that, unaccounted for plutonium. I took this up at Los Alamos National Lab with an individual a number of years ago and told them we have a problem. Here's the problem. What you are seeing as unaccounted for plutonium. Do you know where that is? And it happens to be in another country. Now the route that it took to get to the other country is what is very controversial and something that I cannot talk about.
+Yes, it's unaccounted for. It's probably not 2 tons. Less than that, unaccounted for plutonium. I took this up at Los Alamos National Lab with an individual a number of years ago and told them we have a problem. Here's the problem. What you are seeing as unaccounted for plutonium. Do you know where that is? And it happens to be in another country. Now the route that it took to get to the other country is what is very controversial and something that I cannot talk about.
 
 [00:54:31] Art Bell:  
 Oh, great! So it's not even in our country.

@@ -149,7 +149,7 @@ Well, that's why I had them on the air.
 Yeah.
 
 [00:25:02] Art Bell:  
-But it still, I appreciate it, but it does not answer the question. I accept your first as one possibility, but I mean, you take somebody who had a very, very bad life, was an abysmal little bastard, and he goes to Crystal Cities and sees people with beards and white gowns, and is given a look at the future. And you take somebody who's been very, very good, was bicycling her way home after doing volunteer work at the church, gets hit, knocks sixty feet, and goes straight to hell without passing go. If you ever get a chance to listen to Sarah's NDE, it's really worth listening to, and it's still up on my website. Check it out. It'll give you. I'm very somehow enamored of this word phrase lately. Chicken skin. It definitely will give you that. First time caller line. You're on the air. Hi.
+But it still, I appreciate it, but it does not answer the question. I accept your first as one possibility, but I mean, you take somebody who had a very, very bad life, was an abysmal little bastard, and he goes to Crystal Cities and sees people with beards and white gowns, and is given a look at the future. And you take somebody who's been very, very good, was bicycling her way home after doing volunteer work at the church, gets hit, knocks 60 feet, and goes straight to hell without passing go. If you ever get a chance to listen to Sarah's NDE, it's really worth listening to, and it's still up on my website. Check it out. It'll give you. I'm very somehow enamored of this word phrase lately. Chicken skin. It definitely will give you that. First time caller line. You're on the air. Hi.
 
 [00:26:01] Caller 3:  
 I guess. I mean. All right. I'm sorry. How are you this evening?

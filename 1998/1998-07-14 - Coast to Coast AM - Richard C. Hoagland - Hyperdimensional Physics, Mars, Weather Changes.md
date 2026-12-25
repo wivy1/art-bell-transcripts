@@ -1445,7 +1445,7 @@ Yep,
 Then that is the first little baby step toward eventually, possibly even eliminating gravity or going to a negative state in which one could turn it around, turn the beat around so to speak, and you would have a vehicle that would operate using gravity, virtually anti-gravity. Yes.
 
 [01:36:53] Richard C. Hoagland:  
-The anti-gravity, and what my thinking is, and what we're going to talk about at the Barwood dinner is that what the public NASA guys, the honest part of the system, are now beginning to duplicate, is what the black projects have been doing very successfully for probably the last ten or twenty years.
+The anti-gravity, and what my thinking is, and what we're going to talk about at the Barwood dinner is that what the public NASA guys, the honest part of the system, are now beginning to duplicate, is what the black projects have been doing very successfully for probably the last 10 or 20 years.
 
 [01:37:08] Art Bell:  
 I can buy into that one. I think I had one of those things fly over my head. All right, we're going to pause here at the top of the hour, and when we come back in those markets in which we come back, which are many, we are going to take calls. So if you have a question for Richard C. Hoagland, now is a good time to pick up the phone and begin to dial. You know the numbers. I'm Art Bell, and this is Coast to Coast AM.
@@ -1854,7 +1854,7 @@ All righty. My name's Roy. I'm up here in Fallon right now. I'm a truck driver.
 Yes, sir.
 
 [01:59:44] Caller 6 (Roy):  
-And Richard. Good morning. When I was up there, I used to run flatbed quite a lot up north, and I ran up over into the Pasco Kennewick area of Washington, and I ran in a compression chamber door that I'd picked up in California. I took this up to a laser technology station up there that was three miles square, has three miles four different ways, and they said that they were setting one up there, one up over in Europe, one over in Japan, and these were all laser beams that was going to check the gravitational pull from the planets and shifts in planets and stuff like that, and see if it done anything on Earth. And if all of these matched at the same time, it showed gravitational pull. Are you aware of this?
+And Richard. Good morning. When I was up there, I used to run flatbed quite a lot up north, and I ran up over into the Pasco Kennewick area of Washington, and I ran in a compression chamber door that I'd picked up in California. I took this up to a laser technology station up there that was 3 miles square, has 3 miles four different ways, and they said that they were setting one up there, one up over in Europe, one over in Japan, and these were all laser beams that was going to check the gravitational pull from the planets and shifts in planets and stuff like that, and see if it done anything on Earth. And if all of these matched at the same time, it showed gravitational pull. Are you aware of this?
 
 [02:00:43] Richard C. Hoagland:  
 I'm aware of it in theory. I didn't know exactly where the stations were, or what where we are with that.

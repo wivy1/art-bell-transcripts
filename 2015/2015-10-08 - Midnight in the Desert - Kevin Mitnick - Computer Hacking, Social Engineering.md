@@ -44,7 +44,7 @@ Oh wow! I didn't realize it's been that long. Great to be back on your show agai
 Thank you, and it's kind of nice because no matter where you are, whether you get a radio station locally or not, you can get us. You know we're on the internet worldwide. All right. So your infamous background, how you got started, how you got stopped. Well,
 
 [00:10:43] Kevin Mitnick:  
-Actually, like how I got started with computer hacking was for my love of magic. So when I was a young boy around ten years old, I used to ride my bicycle over to the magic store, and I always wanted to know how the magicians, or actually, or there weren't magicians; they were kind of sales magicians, would actually do their magic tricks, right? And I just love doing this stuff and amazing my friends. And when I met when I went to when I was in high school, I met this other kid in high school who could actually work magic with a telephone, and he could do all these tricks, like he can get you know my unlisted number. He could add what they called custom calling features to my phone. And back in those days, it was like three-way calling, call waiting, call forwarding. He could just do anything, and I was just like, I was just you know wowed, and I just wanted to learn how I can do what he did because it was so cool at the time. And this was a this was what they called phone freaking.
+Actually, like how I got started with computer hacking was for my love of magic. So when I was a young boy around 10 years old, I used to ride my bicycle over to the magic store, and I always wanted to know how the magicians, or actually, or there weren't magicians; they were kind of sales magicians, would actually do their magic tricks, right? And I just love doing this stuff and amazing my friends. And when I met when I went to when I was in high school, I met this other kid in high school who could actually work magic with a telephone, and he could do all these tricks, like he can get you know my unlisted number. He could add what they called custom calling features to my phone. And back in those days, it was like three-way calling, call waiting, call forwarding. He could just do anything, and I was just like, I was just you know wowed, and I just wanted to learn how I can do what he did because it was so cool at the time. And this was a this was what they called phone freaking.
 
 [00:11:38] Art Bell:  
 Right.
@@ -128,7 +128,7 @@ Yeah, yeah, for yeah, for quite some time. You know, I think at least over a dec
 Right?
 
 [00:15:43] Kevin Mitnick:  
-So I mean, so kind of like overtook my life for a little bit, and then I met this other kid in high school that knew about all the things I could do with the phone, and I was also in amateur radio at the time. So when I was like thirteen years old, I passed my general test, and I was always fascinated with the ability to use a thing called an auto patch. And I know you know what that
+So I mean, so kind of like overtook my life for a little bit, and then I met this other kid in high school that knew about all the things I could do with the phone, and I was also in amateur radio at the time. So when I was like 13 years old, I passed my general test, and I was always fascinated with the ability to use a thing called an auto patch. And I know you know what that
 
 [00:16:06] Art Bell:  
 I do, and we'll tell the audience. But Kevin, let me I forgot to announce in my opening. This will be news for you, and pretty warm news. You're are you still have? Oh no, they took your ticket, huh?

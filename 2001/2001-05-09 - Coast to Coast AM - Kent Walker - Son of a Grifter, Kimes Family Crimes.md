@@ -1439,7 +1439,7 @@ You know, I have no apologies to make for that. You know, we talk about all the 
 Yeah, I don't think anybody would expect apologies for it, no matter what happens.
 
 [01:44:13] Kent Walker:  
-Well, the thing is, now having everything I said, I've said, she was a very fun mom to have. I had birthday parties that would be the envy of any kid. We share a story in the book where when I was ten years old, I got beat up by a thirteen-year-old.
+Well, the thing is, now having everything I said, I've said, she was a very fun mom to have. I had birthday parties that would be the envy of any kid. We share a story in the book where when I was 10 years old, I got beat up by a thirteen-year-old.
 
 [01:44:29] Art Bell:  
 Uh huh.
@@ -1673,7 +1673,7 @@ Yes.
 The looks you talked about that she had earlier fade as they do with all of us.
 
 [02:01:21] Kent Walker:  
-Right. Although I will say, at sixty, she didn't look sixty. She looked. She looked. She was a sexy sixty-year-old.
+Right. Although I will say, at sixty, she didn't look sixty. She looked. She looked. She was a sexy 60-year-old.
 
 [02:01:27] Art Bell:  
 I understand.
@@ -2093,7 +2093,7 @@ That's how it is, and you don't stop loving them. And I've had a couple friends 
 What did you see in your brother that's different from what you saw in your mom?
 
 [02:38:24] Kent Walker:  
-Honestly, a bigger intensity. Now, after what I just said, I'm not going to be hypocritical. Kenny brought more danger with mom. He was the way he grew up. He was also put in that state of being infallible. Everyone else was vultures after him, and just marks and stuff. That he was above everybody else. But he was also very intense. I think he brought more danger. I think he made my mother more dangerous, and he also had more ideas. I think the violence escalated because of him, and it just started when he was about ten years old.
+Honestly, a bigger intensity. Now, after what I just said, I'm not going to be hypocritical. Kenny brought more danger with mom. He was the way he grew up. He was also put in that state of being infallible. Everyone else was vultures after him, and just marks and stuff. That he was above everybody else. But he was also very intense. I think he brought more danger. I think he made my mother more dangerous, and he also had more ideas. I think the violence escalated because of him, and it just started when he was about 10 years old.
 
 [02:39:06] Art Bell:  
 So then, your mom didn't really orchestrate all of it, did she?

@@ -737,7 +737,7 @@ Well, alrighty, let's look at present trends, current events, and present trends
 Well, trends and statistics can kind of operate on a level of abstraction that is removed from an individual esoteric experience and individual growth, but to answer your question, yeah, you know these projections of population growth, and certainly I think that our civilization is founded upon the control of oil resources, and I think that's got to end pretty soon here.
 
 [01:23:35] Art Bell:  
-At present levels of usage, it is said we have about forty or forty-five years, basically, of oil left, and then there better be something else. Right, or you could say we've got plenty of oil to get us where we need to go. You could look at it that way. In other words, there will still be oil in 2012 left. Not much, but some.
+At present levels of usage, it is said we have about 40 or 45 years, basically, of oil left, and then there better be something else. Right, or you could say we've got plenty of oil to get us where we need to go. You could look at it that way. In other words, there will still be oil in 2012 left. Not much, but some.
 
 [01:24:00] John Major Jenkins:  
 Assumption being that it doesn't matter what happens after that.

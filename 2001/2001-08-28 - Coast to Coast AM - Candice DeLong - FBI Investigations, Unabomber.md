@@ -839,7 +839,7 @@ I have no evidence that he didn't.
 Why did you even want to go into the FBI?
 
 [00:46:20] Candice DeLong:  
-Well, Art, I had been a psychiatric nurse for almost a decade, and I had spent most of my nursing career in maximum security, and I had eventually become head nurse of a major metropolitan psychiatric hospital. At one, and you know, psych nursing's pretty draining, very stressful job. And in 1978, I met an FBI agent, and he introduced. We became friends, and he introduced me to his partner one day, and his partner was a little teeny gal, about five feet tall, hundred pounds, hair down to her waist, really cool suede boots.
+Well, Art, I had been a psychiatric nurse for almost a decade, and I had spent most of my nursing career in maximum security, and I had eventually become head nurse of a major metropolitan psychiatric hospital. At one, and you know, psych nursing's pretty draining, very stressful job. And in 1978, I met an FBI agent, and he introduced. We became friends, and he introduced me to his partner one day, and his partner was a little teeny gal, about 5 feet tall, hundred pounds, hair down to her waist, really cool suede boots.
 
 [00:46:53] Art Bell:  
 Man, were you jealous?
@@ -1979,7 +1979,7 @@ Yeah.
 Yeah.
 
 [01:54:36] Candice DeLong:  
-Now, so somebody said to me on one of, but Miss DeLong, that leaves a full 24% are being killed by serial killers. No. No, the other 24% are women who are at a convenience store at the wrong time when somebody comes in and starts shooting. Women that are in a bank robbery when someone starts shooting. A little girl, or you know, an eighteen-year-old girl walking home from high school, and she's caught in the crossfire of a gang shootout.
+Now, so somebody said to me on one of, but Miss DeLong, that leaves a full 24% are being killed by serial killers. No. No, the other 24% are women who are at a convenience store at the wrong time when somebody comes in and starts shooting. Women that are in a bank robbery when someone starts shooting. A little girl, or you know, an 18-year-old girl walking home from high school, and she's caught in the crossfire of a gang shootout.
 
 [01:55:04] Art Bell:  
 Why do you say women? Why isn't it equally possible that a man in the wrong place at the wrong time in a convenience store?

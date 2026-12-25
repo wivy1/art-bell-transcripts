@@ -1130,7 +1130,7 @@ They're just like everybody else. They're physical humans, and our three, and ou
 Right
 
 [01:56:01] Courtney Brown:  
-By the time you're fifty five you start thinking about backing out right by the time you're sixty or sixty five you're out of there you cannot run a galaxy with a professional lifespan of fifteen to twenty years the government of the galaxy is on the other side of existence. It's not on the physical side only. Most of it's on the other side where you don't die.
+By the time you're fifty five you start thinking about backing out right by the time you're sixty or sixty five you're out of there you cannot run a galaxy with a professional lifespan of 15 to 20 years the government of the galaxy is on the other side of existence. It's not on the physical side only. Most of it's on the other side where you don't die.
 
 [01:56:22] Art Bell:  
 Even if you look at the physical, doctor, have you ever seen a map showing where we are now and where the real action is? We're way out in the suburbs. The Earth is in our system is is way out. I mean, we're really rural. Listen, hold on, doctor. We're going to come back to you. Professor Courtney Brown is my guest, and there are some real Earth-shattering events occurring this morning. So stick with us if you're able. You're listening to the American CBC Radio Network.

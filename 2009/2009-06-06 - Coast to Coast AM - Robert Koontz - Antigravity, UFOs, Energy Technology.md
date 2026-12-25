@@ -700,7 +700,7 @@ That's right.
 I listen to him, but he does. He there's a lack of technical information that would indicate to me that there is something nefarious. I mean, so I my guess is that HAARP is fairly benign. It has, I believe, military applications. But so does free energy. So does almost anything. So I would say, my guess is that HAARP is fairly benign. These people that think that people HAARP is controlling their thoughts and things like that, I think they're mistaken.
 
 [01:46:01] Art Bell:  
-All right, let's move on to something else. As you know, I'm a ham radio operator, and in the course of wanting to put up the biggest antenna the world ever saw for an amateur, anyway, I put up 13 towers and a very, very, very great deal of wire. It's a double loop, and it's gigantic. It's spread out over five acres. Now I have demonstrated to person after person after person that on a clear day,
+All right, let's move on to something else. As you know, I'm a ham radio operator, and in the course of wanting to put up the biggest antenna the world ever saw for an amateur, anyway, I put up 13 towers and a very, very, very great deal of wire. It's a double loop, and it's gigantic. It's spread out over 5 acres. Now I have demonstrated to person after person after person that on a clear day,
 
 [01:46:35] Robert Koontz:  
 A submarine communications kind of antenna.

@@ -76,7 +76,7 @@ Pardon me.
 How old was this somebody?
 
 [00:25:47] Caller 1 (Teresa):  
-This gentleman was about. What he looked like, he was about forty years of age.
+This gentleman was about. What he looked like, he was about 40 years of age.
 
 [00:25:51] Art Bell:  
 Forty years of age, and you had to go show him how to pump gas.
@@ -988,7 +988,7 @@ Right. That he should be worried. I wish him luck. I, you know, I they were talk
 I heard a story that you saw apparently some junked rocket being trucked out of Edwards Air Force Base, and did you really like stop the driver and pay him off and take it home? Or
 
 [01:14:30] Ky Michaelson:  
-That's the one I had on my roof of my house. And what the interesting part of that is, I always thought it was a Phoenix missile, and actually it was off of the SR-71, which is the fastest plane that we built, and it was capable of going over well over three thousand miles an hour. They also had another plane that was just like it. It was made to carry this this rocket, and that rocket is the one that was coming out of Edwards Air Force Base. I tracked the guy down. I chased him down. I reached my pocket. I pulled 275 bucks, $300, whatever. We covered it up, brought it down a dirt road, covered up with cardboard, a bunch of tumbleweed. I went back to Los Angeles, picked up my race car trailer, and brought it back. I wrapped it up in cardboard and sent it home on Western Airlines. Well, can you imagine what happened if I did that?
+That's the one I had on my roof of my house. And what the interesting part of that is, I always thought it was a Phoenix missile, and actually it was off of the SR-71, which is the fastest plane that we built, and it was capable of going over well over 3,000 miles an hour. They also had another plane that was just like it. It was made to carry this this rocket, and that rocket is the one that was coming out of Edwards Air Force Base. I tracked the guy down. I chased him down. I reached my pocket. I pulled 275 bucks, $300, whatever. We covered it up, brought it down a dirt road, covered up with cardboard, a bunch of tumbleweed. I went back to Los Angeles, picked up my race car trailer, and brought it back. I wrapped it up in cardboard and sent it home on Western Airlines. Well, can you imagine what happened if I did that?
 
 [01:15:16] Art Bell:  
 Oh, yeah, yeah, sure. No, wait a minute. What was this trucker going to do with the rocket?

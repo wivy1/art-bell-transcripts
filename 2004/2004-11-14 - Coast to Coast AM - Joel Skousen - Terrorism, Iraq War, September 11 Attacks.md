@@ -910,7 +910,7 @@ We know that there were hijackers. For example, you know, even though the FAA ha
 Do you believe the 9/11 Commission report in its finality was a complete whitewash of what happened?
 
 [01:17:51] Joel Skousen:  
-I think it was about a 50 to 60% whitewash. It did tell many correct things, but it carefully omitted the weightier evidence that would point to the things the government needs to tell us about that they aren't, like vectoring the F-16s to Flight 93 and shooting it down. I mean, New Hampshire air traffic controller testified that he vectored them to. We knew there were F-16s there. The engine was found six miles from the crash site.
+I think it was about a 50 to 60% whitewash. It did tell many correct things, but it carefully omitted the weightier evidence that would point to the things the government needs to tell us about that they aren't, like vectoring the F-16s to Flight 93 and shooting it down. I mean, New Hampshire air traffic controller testified that he vectored them to. We knew there were F-16s there. The engine was found 6 miles from the crash site.
 
 [01:18:17] Art Bell:  
 Well, there were two stories. One story was the heroics of the passengers of Flight 93, and the other story, told more quietly behind the scenes, is that it was shot down. You're saying it was shot down?

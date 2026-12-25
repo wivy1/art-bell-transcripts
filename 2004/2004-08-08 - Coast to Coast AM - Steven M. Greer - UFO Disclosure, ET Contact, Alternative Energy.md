@@ -1876,7 +1876,7 @@ Well, I think that they can get hold of me best through `disclosureproject.org`,
 Have you taken stills and video of the contacts you've had?
 
 [02:34:40] Steven M. Greer:  
-Yes, we have a number of video. In fact, we have a wonderful videotape of a very large triangular formation that came over Mount Shasta. In fact, a few years ago, and we have these from a number of places. When we were in Florida and Pensacola, we had four of these objects appear. Three of them made a triangular formation and signaled with us for fifteen or twenty minutes, maybe longer. So we do have these things from around the world, and more importantly, we have some wonderful participants and witnesses who have been present during these events, and it's really a wonderful thing to see,
+Yes, we have a number of video. In fact, we have a wonderful videotape of a very large triangular formation that came over Mount Shasta. In fact, a few years ago, and we have these from a number of places. When we were in Florida and Pensacola, we had four of these objects appear. Three of them made a triangular formation and signaled with us for 15 or 20 minutes, maybe longer. So we do have these things from around the world, and more importantly, we have some wonderful participants and witnesses who have been present during these events, and it's really a wonderful thing to see,
 
 [02:35:17] Art Bell:  
 Doctor. I start I began to ask you this before, but I really want to pin it down. You say signal with you, and my question was, have you had anything that went, beyond signaling anything that imparted information that you could tell us about in any way at all?

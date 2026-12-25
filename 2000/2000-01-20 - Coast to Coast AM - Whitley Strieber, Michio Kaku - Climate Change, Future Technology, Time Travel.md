@@ -529,7 +529,7 @@ Okay, that's step one. Right, but
 Step two, the doctor will give you a shot in the arm, not to cure, you know, measles or chickenpox, but to cure cystic fibrosis, to cure Tay-Sachs for Jews, to cure sickle cell anemia for African Americans, and we'll be able to cure many genetic diseases within about twenty years.
 
 [00:40:43] Art Bell:  
-And then eventually, we will cure old age, right? As a matter of fact, I have a aging. I have a Dr. Klatz that I've interviewed, and he said, "Look, if you if you can hang on for about another thirty-five or forty years, he thinks there will be an answer that will allow the cessation or even the reversal of the aging process."
+And then eventually, we will cure old age, right? As a matter of fact, I have a aging. I have a Dr. Klatz that I've interviewed, and he said, "Look, if you if you can hang on for about another 35 or 40 years, he thinks there will be an answer that will allow the cessation or even the reversal of the aging process."
 
 [00:41:06] Michio Kaku:  
 That's right. You know, already we can double the lifespan of many animals. We can double their lifespan. Already, just about four months ago, a mouse was genetically bred for the first time in history to live 35% longer.
@@ -615,7 +615,7 @@ That's true, isn't it? Right,
 And so the point is that we crave human companionship, and we'll have toys just like we've always had toys. But we're social animals. We'll be able to meet other social animals much better on the internet.
 
 [00:48:25] Art Bell:  
-Well, that was really a good answer because Hugh Hefner could have gone on forever having heaven knows twenty-one year olds all he wanted, and yet he chose to have a human companion. So you have a good point there. All right, let's turn from this for a second because there have been some really, really, really interesting stories breaking in the news lately, and that's the first thing that caused me to think I wanted to bring you back on. They're talking now about the discovery of lone drifter black holes. That's right. And the concept is incredible. Black holes that don't stay in the same place, but they sort of waltz around. They move around. And how can that be? How can that be?
+Well, that was really a good answer because Hugh Hefner could have gone on forever having heaven knows 21-year-olds all he wanted, and yet he chose to have a human companion. So you have a good point there. All right, let's turn from this for a second because there have been some really, really, really interesting stories breaking in the news lately, and that's the first thing that caused me to think I wanted to bring you back on. They're talking now about the discovery of lone drifter black holes. That's right. And the concept is incredible. Black holes that don't stay in the same place, but they sort of waltz around. They move around. And how can that be? How can that be?
 
 [00:49:09] Michio Kaku:  
 That's right. This sent shock waves in Atlanta last week at the 195th meeting of the American Astronomical Society. There were several blockbuster announcements made at that conference. 
@@ -1243,7 +1243,7 @@ No, I don't think so. Think of the highway. You know, the interstate highway sys
 The present internet,
 
 [01:37:17] Michio Kaku:  
-Right? And in the future, we'll gradually start to put some intelligence on the internet. These are called intelligent agents, and we'll gradually begin to put intelligent agents on the internet that will act like our butler, act like our personal secretary, okay? But the internet itself will have no collective intelligence. It'll just be a highway for us to use, okay? The real intelligence will be intelligent agents that become our secretaries, our personal assistants that tell us when the stock market is going up and down. Even as it goes up and down, we'll have these intelligent agents probably within ten to fifteen years, okay?
+Right? And in the future, we'll gradually start to put some intelligence on the internet. These are called intelligent agents, and we'll gradually begin to put intelligent agents on the internet that will act like our butler, act like our personal secretary, okay? But the internet itself will have no collective intelligence. It'll just be a highway for us to use, okay? The real intelligence will be intelligent agents that become our secretaries, our personal assistants that tell us when the stock market is going up and down. Even as it goes up and down, we'll have these intelligent agents probably within 10 to 15 years, okay?
 
 [01:37:52] Art Bell:  
 That's not long.

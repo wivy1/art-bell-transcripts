@@ -640,7 +640,7 @@ So in a formal study we did at SRI, where Ingo had to describe a binary test, de
 Oh yes,
 
 [01:44:28] Russell Targ:  
-And all this stuff is published in archive journals. So, the things that we did that were remarkable with Joe or Ingo, for example, Ingo was once asked to describe what was happening at a particular site, not today, but four days from today, and it turned out to be a Chinese atomic bomb test, which we of course didn't know. And Ingo went on to see call for colored pencils because what he wanted to draw with a beautiful, colorful pyrotechnic display that was going to be seen four days from now, and it turned out the CIA could tell from that that the bomb test they were interested in in China would take place, but would fail because what Ingo saw was what you get from burning uranium and not from an atomic bomb. So Ingo was able to cast his attention ten thousand miles to the west and four days into the future, and very accurately describe what was going to happen there at that time.
+And all this stuff is published in archive journals. So, the things that we did that were remarkable with Joe or Ingo, for example, Ingo was once asked to describe what was happening at a particular site, not today, but four days from today, and it turned out to be a Chinese atomic bomb test, which we of course didn't know. And Ingo went on to see call for colored pencils because what he wanted to draw with a beautiful, colorful pyrotechnic display that was going to be seen four days from now, and it turned out the CIA could tell from that that the bomb test they were interested in in China would take place, but would fail because what Ingo saw was what you get from burning uranium and not from an atomic bomb. So Ingo was able to cast his attention 10,000 miles to the west and four days into the future, and very accurately describe what was going to happen there at that time.
 
 [01:45:37] Art Bell:  
 All right, modern physics. Modern physics. I'm very interested, Russell. What modern physics? I think is kind of drifting toward this whole non-local aspect of things.
@@ -736,7 +736,7 @@ His other interests?
 Yeah. What did he do besides work at Lockheed?
 
 [01:58:46] Caller 8:  
-He worked two jobs and pushed, pushed, pushed, pushed. Workaholic. All that whole group of friends of his all worked at this second job as well. That's and I worked with them as a youth, fourteen years old. I am fifty now. That's why I knew all of them. We all carpooled together. I saw them always, two three times a week, weekends. We worked at the sports arena at the L.A. Coliseum.
+He worked two jobs and pushed, pushed, pushed, pushed. Workaholic. All that whole group of friends of his all worked at this second job as well. That's and I worked with them as a youth, 14 years old. I am fifty now. That's why I knew all of them. We all carpooled together. I saw them always, two three times a week, weekends. We worked at the sports arena at the L.A. Coliseum.
 
 [01:59:10] Art Bell:  
 Why do you think he survived? Why do you think he survived, caller, when others did not? Why?

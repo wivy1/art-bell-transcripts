@@ -2001,7 +2001,7 @@ Yeah, I want to make a comment about the oil fields. That's that's a mis misname
 All right, James, what about that as an alternative, you don't buy that, do you?
 
 [02:40:32] James McCanney:  
-No, no, I do not. The the fact that, for example, we have coal deposits three miles underground soaked with oil tells you that Earth has gone undergone some tremendous changes, and this is the type of thing that led people like Ignatius Donnelly, who grew up in the coal fields of Pennsylvania, to consider alternative sources for both the coal and the.
+No, no, I do not. The the fact that, for example, we have coal deposits 3 miles underground soaked with oil tells you that Earth has gone undergone some tremendous changes, and this is the type of thing that led people like Ignatius Donnelly, who grew up in the coal fields of Pennsylvania, to consider alternative sources for both the coal and the.
 
 [02:40:59] Art Bell:  
 All right, but here's the part I don't get. I heard your theory about how the oil got here. Okay, fine, but how does it get underground, pressurized, and all that? How does it get from a comet into our atmosphere and then underground?

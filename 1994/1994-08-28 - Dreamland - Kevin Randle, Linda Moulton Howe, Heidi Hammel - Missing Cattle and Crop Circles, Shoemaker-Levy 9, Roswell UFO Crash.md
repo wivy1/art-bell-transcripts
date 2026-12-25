@@ -50,7 +50,7 @@ And I'm beginning to feel from the letters I'm getting from the Dreamland audien
 
 And in this case, too, animal disappearances have been reported in other regions of the United States and Canada, even England, over the past couple of decades, earlier this year in 1994, 200 dogs were reported missing from backyards in northern Georgia, and several hundred cats have disappeared from Falls Church, Virginia, Plano, Texas, parts of California, and Canada. Canada just in the past few years. And the intriguing question is: Could any of these animals have been lifted up in beams of light, as reported in some of the animal mutilation and UFO abduction cases? I don't know how we would prove it, but the question remains since there have been eyewitnesses to seeing animals lifted up in beams of light.
 
-Since last weekend's Dreamland, when I interviewed investigator Gail Staehlin about two more mutilations in Angel Fire, New Mexico, east of Taos, there were three more odd animal deaths in northern New Mexico. Last Friday, rancher Max Cordova near Estanora discovered two of his ten-year-old cows dead, with tongues cut out deep in the throat, udders removed, and clean bloodless circles in the rectums cored out. That makes seven such similar cattle mutilations in the Taos, New Mexico area just since May. And in three of those, pathologist Dr. John Altshuler found evidence of high heat at the incision lines, hot enough to cook the hemoglobin.
+Since last weekend's Dreamland, when I interviewed investigator Gail Staehlin about two more mutilations in Angel Fire, New Mexico, east of Taos, there were three more odd animal deaths in northern New Mexico. Last Friday, rancher Max Cordova near Estanora discovered two of his 10-year-old cows dead, with tongues cut out deep in the throat, udders removed, and clean bloodless circles in the rectums cored out. That makes seven such similar cattle mutilations in the Taos, New Mexico area just since May. And in three of those, pathologist Dr. John Altshuler found evidence of high heat at the incision lines, hot enough to cook the hemoglobin.
 
 [00:05:07] Art Bell:  
 What?
@@ -1463,7 +1463,7 @@ I'd like to ask him, [unclear] stand to be corrected, in 1967 and 1968, or maybe
 Uh, no, I have not.
 
 [01:47:21] Caller 20:  
-Okay, well then, then it's not worth bringing up. I'm also a private investigator. Been an investigator for about thirty six or thirty seven years, okay? And I was just going to bring up some questions on some of the things that they had there on the UFO that was supposedly, uh, landing there.
+Okay, well then, then it's not worth bringing up. I'm also a private investigator. Been an investigator for about 36 or 37 years, okay? And I was just going to bring up some questions on some of the things that they had there on the UFO that was supposedly, uh, landing there.
 
 [01:47:42] Art Bell:  
 All right. Well, since we're not familiar with that particular incident, sir, I'm sorry. Right now, we can't follow up on it, but we may have a guest who can shortly. Hello there, on the Wildcard line, you're on the air with Kevin Randle.

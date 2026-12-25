@@ -2033,7 +2033,7 @@ You need to do some research then into the scalar technology.
 Now, well, we're talking masses- massive amounts of energy.
 
 [02:20:15] Scott Stevens:  
-Yeah, we are talking chimneys venting this energy in Siberia, and the chimneys-I mean-you leave the trail, the condensation trail to vent this power that run ninety miles long. And this weaponry has been in progress in development since the forties. They the basically the Russians have been-they have spent the equivalent of seven Manhattan Projects developing this program in concurrent or concurrently with the nuclear program that we've run and they matched as well.
+Yeah, we are talking chimneys venting this energy in Siberia, and the chimneys-I mean-you leave the trail, the condensation trail to vent this power that run 90 miles long. And this weaponry has been in progress in development since the forties. They the basically the Russians have been-they have spent the equivalent of seven Manhattan Projects developing this program in concurrent or concurrently with the nuclear program that we've run and they matched as well.
 
 [02:20:49] Art Bell:  
 Okay, I first of all agree that these squares and oblongs we see these totally unnatural slams in weather or effects in weather. It would seem to me that unless there's seeding going on, and you know that was well pointed out, that could produce, I suppose, that kind of effect. But we know that seeding wasn't going on in these particular cases, or at least not publicly announced seeding.
@@ -2600,7 +2600,7 @@ And I listen to Oklahoma City to get the weather reports all the time down there
 Right?
 
 [02:48:02] Caller 11 (HB):  
-All right, on channel I believe it was channel 9. Who the weather man would be Gary England, and this was last winter. Well, there was a storm coming. It had just about gotten to the California coast. So he said the storm will reach Oklahoma, and he said the heaviest amounts will be around Enid and Medford. Medford's a town about forty miles from Enid. And I thought, well, the guy's got to be insane. That's 1,500 miles away. It doesn't make any sense.
+All right, on channel I believe it was channel 9. Who the weather man would be Gary England, and this was last winter. Well, there was a storm coming. It had just about gotten to the California coast. So he said the storm will reach Oklahoma, and he said the heaviest amounts will be around Enid and Medford. Medford's a town about 40 miles from Enid. And I thought, well, the guy's got to be insane. That's 1,500 miles away. It doesn't make any sense.
 
 [02:48:33] Scott Stevens:  
 And now you can't do that. And one of the things possibility you just can't forecast. The models may tell you that's where that the bullseye of the snow or the precip is going to be, but I'm to the point now where I just don't trust it. I mean, the storm can be on the doorstep, and I'm still uncertain as to whether it will arrive. Hence, the square stamped out across the state, where the clouds have just been voided, and it really adds an uncomfortable amount of uncertainty that people count on us. I mean, these are life and death situations sometimes, and they count on us to provide them with accurate, truthful information.

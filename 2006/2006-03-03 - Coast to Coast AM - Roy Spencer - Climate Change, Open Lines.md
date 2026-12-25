@@ -98,7 +98,7 @@ Oh, there sure are.
 So what? How much is it going to warm in the future? What are we going to be using for fuels in thirty or forty years, with technological process? And even, or progress. But even if we don't have any technological progress that can get us past fossil fuels in the next fifty years, what can we do about it anyway? If you get into the policy and look at alternative fuels and the direction humanity is going, especially to developing parts of the world like India and China, I just don't see any way to keep from having this upward trend in increasing carbon dioxide concentration in the atmosphere.
 
 [00:11:09] Art Bell:  
-I'm afraid I'm with you. I've been to China and took the tour into Shenzhen and then on up into Canton, and this was years ago, Doctor, and it scared the hell out of me. I passed forty miles of factories on both sides of the road. I mean, it was unbelievable, and that was years ago. So,
+I'm afraid I'm with you. I've been to China and took the tour into Shenzhen and then on up into Canton, and this was years ago, Doctor, and it scared the hell out of me. I passed 40 miles of factories on both sides of the road. I mean, it was unbelievable, and that was years ago. So,
 
 [00:11:29] Roy Spencer:  
 Yeah, well, they're going through their industrial revolution that you know we went through a hundred years ago.

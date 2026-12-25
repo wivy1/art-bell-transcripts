@@ -1085,7 +1085,7 @@ Were you aware of this coverage, William?
 Yes, that involves Mr. William Wallace, who we spoke about on our last show, Art, and to my knowledge, this is the first mainstream media coverage.
 
 [01:42:57] Caller 3 (Mike):  
-Yes, Senator Bob Morton from that area is doing some letter writing now to find out what he can. We had the contrails over us about a year ago. It was about it was on a Saturday evening or all through the day. They had made the checkerboard up in the sky, and that evening we were going into town, full moon out, and they were still there. And after that, we came down with the bronchitis, and the mechanic at work did, and various other friends of mine did. But that stayed up for about a day and a half in the air. But it was a huge checkerboard. It must have covered twenty miles square at least. But anyway, there sounds like they are trying to find out what's going on in this part of the country. Anyway, and hopefully more people out there will too.
+Yes, Senator Bob Morton from that area is doing some letter writing now to find out what he can. We had the contrails over us about a year ago. It was about it was on a Saturday evening or all through the day. They had made the checkerboard up in the sky, and that evening we were going into town, full moon out, and they were still there. And after that, we came down with the bronchitis, and the mechanic at work did, and various other friends of mine did. But that stayed up for about a day and a half in the air. But it was a huge checkerboard. It must have covered 20 miles square at least. But anyway, there sounds like they are trying to find out what's going on in this part of the country. Anyway, and hopefully more people out there will too.
 
 [01:43:49] Art Bell:  
 Wow.
@@ -1916,7 +1916,7 @@ Thank you very much.
 Thank you, Dan. Good morning. East of the Rockies, you're on the air with William Thomas. Hi.
 
 [02:40:48] Caller 16:  
-Hi. I used to live just two miles from an air force base, directly under the flight path that they would come in on when they were landing, usually, and sometimes when they were taking off. And I've had arthritis since I was in my 20s, and I've had constant chest infections and pneumonia and stuff since I was in my teens. Think that might be connected to this ethylene dibromide or something.
+Hi. I used to live just 2 miles from an air force base, directly under the flight path that they would come in on when they were landing, usually, and sometimes when they were taking off. And I've had arthritis since I was in my 20s, and I've had constant chest infections and pneumonia and stuff since I was in my teens. Think that might be connected to this ethylene dibromide or something.
 
 [02:41:13] William Thomas:  
 I think it very possibly could be. And as I mentioned earlier, people living around air force bases are exposed to groundwater contamination from jet fuel spills and a degreasing agent that has infiltrated groundwater supplies in many American cities and communities around air bases.

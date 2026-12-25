@@ -80,7 +80,7 @@ Yes,
 And so I just felt there was like an evil spirit in the statue, and then on a few other occasions, I was scared to death. So we just we threw it out, not in front of our building, but we walked a few blocks down. You know.
 
 [00:06:37] Art Bell:  
-All right, you're you're now thirty six years old, huh?
+All right, you're you're now 36 years old, huh?
 
 [00:06:40] Stephanie:  
 Right.
@@ -155,7 +155,7 @@ And she says they were flying all around the room. So our cat Boo, he was in the
 Uh huh.
 
 [00:09:15] Stephanie:  
-And then he was, his ears went back, which is he doesn't do, you know, he don't act like that. And he was chased, like he was chasing something. And then she said Boo scratched one of the aliens, and then all of them disappeared. And so, and then on Father's Day, which was two days later, I put my daughter to bed around ten o'clock, and me and my fourteen-year-old son decided to go down and watch some TV because we weren't tired. So then we came up around eleven fifteen, we went to sleep. Right. In about 10 minutes, my son starts to yell to me that his bed was shaking.
+And then he was, his ears went back, which is he doesn't do, you know, he don't act like that. And he was chased, like he was chasing something. And then she said Boo scratched one of the aliens, and then all of them disappeared. And so, and then on Father's Day, which was two days later, I put my daughter to bed around ten o'clock, and me and my 14-year-old son decided to go down and watch some TV because we weren't tired. So then we came up around eleven fifteen, we went to sleep. Right. In about 10 minutes, my son starts to yell to me that his bed was shaking.
 
 [00:09:48] Art Bell:  
 His bed shaking.

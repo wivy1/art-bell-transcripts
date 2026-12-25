@@ -192,7 +192,7 @@ Yep.
 And worse, and worse.
 
 [00:13:21] Daryl Smith:  
-Yes, exactly. When you first get off the highway, the road's not too bad. About for the first two to three miles, we saw that evening two other vehicles. One was a just a standard car, and then the other was a another four by four, and they were basically coming in the opposite direction. And from for about the first two or three miles, it's not too bad. But as you start getting deeper and deeper into the forest, it starts getting more severe. Well, at approximately twelve that evening, we arrived at Forest Road 44, and Forest Road 44 is the road that you turn off of Bloody Basin in order to get to Turret Peak.
+Yes, exactly. When you first get off the highway, the road's not too bad. About for the first 2 to 3 miles, we saw that evening two other vehicles. One was a just a standard car, and then the other was a another four by four, and they were basically coming in the opposite direction. And from for about the first 2 or 3 miles, it's not too bad. But as you start getting deeper and deeper into the forest, it starts getting more severe. Well, at approximately twelve that evening, we arrived at Forest Road 44, and Forest Road 44 is the road that you turn off of Bloody Basin in order to get to Turret Peak.
 
 [00:14:02] Art Bell:  
 All right.
@@ -462,7 +462,7 @@ Yeah, me, I'm pretty much back to normal. My voice is not 100% there, but I'm ba
 I understand that according to some doctors' reports, you very nearly died?
 
 [00:30:45] Daryl Smith:  
-When we were walking on our way back, the temperatures is from what we found out. The temperatures actually got as low as in the teens. And I told Kevin as we were walking because we that evening in our kind of like jaunt away from the truck. Our we walked a total of twelve miles that night. And that was not like twelve miles walking through the suburbs, twelve miles walking through the mountains, and we walked from approximately at 2:30 in the morning until 8:30 that morning when we found some ranchers that actually saw us walking down the trail.
+When we were walking on our way back, the temperatures is from what we found out. The temperatures actually got as low as in the teens. And I told Kevin as we were walking because we that evening in our kind of like jaunt away from the truck. Our we walked a total of 12 miles that night. And that was not like 12 miles walking through the suburbs, 12 miles walking through the mountains, and we walked from approximately at 2:30 in the morning until 8:30 that morning when we found some ranchers that actually saw us walking down the trail.
 
 [00:31:28] Richard C. Hoagland:  
 At Horseshoe Ranch on Bloody Basin Road.

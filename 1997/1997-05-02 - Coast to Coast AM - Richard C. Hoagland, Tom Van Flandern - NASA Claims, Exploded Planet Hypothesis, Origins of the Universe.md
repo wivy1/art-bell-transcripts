@@ -2556,7 +2556,7 @@ Yes, it did.
 Over what period of time?
 
 [03:10:49] Caller 14:  
-Just a matter of maybe twenty or thirty seconds.
+Just a matter of maybe 20 or 30 seconds.
 
 [03:10:51] Richard C. Hoagland:  
 Oh, well, then it wasn't a variable star. I mean, variable stars can't vary on that short timescale.

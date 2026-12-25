@@ -3365,7 +3365,7 @@ He was in a parking lot, getting out of a low-slung car of some kind, and he he 
 How could he know that if time was distorted?
 
 [02:23:06] Caller 43:  
-Well, he he was saying that what seemed to be fifteen or twenty seconds.
+Well, he he was saying that what seemed to be 15 or 20 seconds.
 
 [02:23:12] Art Bell:  
 Oh, I see.
@@ -3818,7 +3818,7 @@ Yeah. Anyway, great show, fabulous, and I got to get back off so I can get back 
 All right, take your east of the Rockies. You're on the air. Hello. Hi, Oklahoma.
 
 [02:42:31] Caller 50:  
-I was thinking about that. It was a shame about Doctor Morning Sky. I got one of his tapes and I really enjoyed it, but I thought it was something similar like wise people getting harmed like that and then other types of people, like they had a Japanese American or national, and his thirteen-year-old daughter, and they were laying prey for him and shot him in San Diego. And it was the guy that had the answer to Alzheimer's disease.
+I was thinking about that. It was a shame about Doctor Morning Sky. I got one of his tapes and I really enjoyed it, but I thought it was something similar like wise people getting harmed like that and then other types of people, like they had a Japanese American or national, and his 13-year-old daughter, and they were laying prey for him and shot him in San Diego. And it was the guy that had the answer to Alzheimer's disease.
 
 [02:42:58] Art Bell:  
 Alzheimer's.

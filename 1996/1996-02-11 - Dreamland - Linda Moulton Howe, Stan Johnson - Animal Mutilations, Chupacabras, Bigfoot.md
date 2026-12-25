@@ -452,7 +452,7 @@ Well, if you see them, they have been several people run and hurt themselves. Th
 Yeah, I can understand that.
 
 [00:23:57] Stan Johnson:  
-Well, there was a guy not long ago, man, about. fifty-two years old, had a heart attack. Back up here in the mountains, not too far from where I live. Cause when stepped out in the path, him and his boy, fourteen-year-old boy, not the Sasquatch boy, but this guy was hiking, and this guy had the man had heart attack. The Sasquatch told the boy to go down, ask him if he had a radio in his their pickup about a quarter of a mile away, and he said yes. He said go call the paramedics. Just like that, I'll keep him alive till you get get back. The paramedics, two of them, they said they seen him there, and he said he's all yours. He's still alive, and he took off and just vanished because he went into another dimension.
+Well, there was a guy not long ago, man, about. fifty-two years old, had a heart attack. Back up here in the mountains, not too far from where I live. Cause when stepped out in the path, him and his boy, 14-year-old boy, not the Sasquatch boy, but this guy was hiking, and this guy had the man had heart attack. The Sasquatch told the boy to go down, ask him if he had a radio in his their pickup about a quarter of a mile away, and he said yes. He said go call the paramedics. Just like that, I'll keep him alive till you get get back. The paramedics, two of them, they said they seen him there, and he said he's all yours. He's still alive, and he took off and just vanished because he went into another dimension.
 
 [00:24:44] Art Bell:  
 So their lives, the lives that you're talking about, they have being married with children, all the rest of it.
@@ -1886,7 +1886,7 @@ Yeah, I know. That was great. I know. Actually, in its own way, it was classic.
 I think a lot of his problem, like you said, he only has a seventh degree or seventh degree, seventh grade education, and I think that gave him a lot of trouble. He wasn't very
 
 [01:30:48] Art Bell:  
-Well. That's right, but then again, on the other hand, he's eighty years old. He lives out in the woods in backwoods Oregon.
+Well. That's right, but then again, on the other hand, he's 80 years old. He lives out in the woods in backwoods Oregon.
 
 [01:30:57] Caller 19:  
 Right.

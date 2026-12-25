@@ -62,7 +62,7 @@ Well, I went around about things. I guess you would say happened right for me. T
 Really,
 
 [00:08:58] Merle Haggard:  
-Robert Duvall is producing and Billy Bob Thornton and Epperson are doing the script writing, and it's going to be a you know a full blown major motion picture of my life or a period of my life. And I guess if you could paint a picture of a guy that was supposed to be a country artist, it would things happen to me that didn't happen to President Lincoln. You know, it was like it was all forethought out. If you believe in predestination, it's it proves itself almost every day to me. I my father passed away when I was nine, and I had an older brother and sister, but they were already busy with their lives, so it left me with a an older mother. And I was it wasn't long from nine until about eleven, and I felt out of place, and I started leaving home when I was that young. I started riding freight trains, and I eventually got into trouble and wound up in San Quentin when I was nineteen years old.
+Robert Duvall is producing and Billy Bob Thornton and Epperson are doing the script writing, and it's going to be a you know a full blown major motion picture of my life or a period of my life. And I guess if you could paint a picture of a guy that was supposed to be a country artist, it would things happen to me that didn't happen to President Lincoln. You know, it was like it was all forethought out. If you believe in predestination, it's it proves itself almost every day to me. I my father passed away when I was nine, and I had an older brother and sister, but they were already busy with their lives, so it left me with a an older mother. And I was it wasn't long from nine until about eleven, and I felt out of place, and I started leaving home when I was that young. I started riding freight trains, and I eventually got into trouble and wound up in San Quentin when I was 19 years old.
 
 [00:10:15] Art Bell:  
 Nineteen,
@@ -98,13 +98,13 @@ Well, that's what I thought. And the reason they sent me there was because I'd r
 Of course, then you're learning, of course, from somebody who obviously didn't succeed.
 
 [00:13:30] Merle Haggard:  
-That's right. I was in there beside people who were actual real criminals, and here was this young boy, under sixteen years old, in Los Angeles County Jail, listening to these guys talk about how to pass bad checks, how to hotwire cars, and how to break into safes and things of that nature. And I've always been a kind of a guy that I needed a lot of money. I have I've never been able to hold on to money, and I was fortunate that when I came out of prison, you know, jumping ahead with the story, I had a lot of God-given talent with the music, and I came out
+That's right. I was in there beside people who were actual real criminals, and here was this young boy, under 16 years old, in Los Angeles County Jail, listening to these guys talk about how to pass bad checks, how to hotwire cars, and how to break into safes and things of that nature. And I've always been a kind of a guy that I needed a lot of money. I have I've never been able to hold on to money, and I was fortunate that when I came out of prison, you know, jumping ahead with the story, I had a lot of God-given talent with the music, and I came out
 
 [00:14:20] Art Bell:  
 And where'd that come from? I mean, you say it came from God, but
 
 [00:14:23] Merle Haggard:  
-Well, it's from my father. My father was a very talented musically, and my mother was a writer. She was the penmanship champion of the state of Oklahoma when she was sixteen years old.
+Well, it's from my father. My father was a very talented musically, and my mother was a writer. She was the penmanship champion of the state of Oklahoma when she was 16 years old.
 
 [00:14:36] Art Bell:  
 Wow!
@@ -116,7 +116,7 @@ So I got some writing from her, and I got some music from my dad, and then all t
 Do you remember making any conscious decision? You know, sitting in jail, saying, "Not again," or did it happen a different way? I mean, did you just sort of get lucky?
 
 [00:15:24] Merle Haggard:  
-And well, when I yeah, I kind of jumped ahead on you there. I went to San Quentin, and I thought it was a joke. I thought, here I am, nineteen years old, I got in there, I knew two three guys, we played guitars, and I didn't worry about getting out. And back in those days, they didn't have a definite sentence; they would give you like Six months to fifteen years. That was my sentence. That meant that you could get out in maybe eighteen months or a year, two years, or you could be there the full time, and
+And well, when I yeah, I kind of jumped ahead on you there. I went to San Quentin, and I thought it was a joke. I thought, here I am, 19 years old, I got in there, I knew two three guys, we played guitars, and I didn't worry about getting out. And back in those days, they didn't have a definite sentence; they would give you like Six months to fifteen years. That was my sentence. That meant that you could get out in maybe eighteen months or a year, two years, or you could be there the full time, and
 
 [00:15:55] Art Bell:  
 Depending on how you behaved, I guess, huh?
@@ -134,7 +134,7 @@ And but when I woke up in the hole and realized what was that, I made a turnarou
 And you could have been. You probably could have been in another timeline. You could have been. You know, some other. I believe there may be different timelines, and if there are, you could have made a different decision, go a whole different way.
 
 [00:16:44] Merle Haggard:  
-That's right. And I did make a decision to come out and do everything I could. I never was afraid of work. I came out and went to work as an electrician for my brother. I was twenty-two years old, and I started playing four nights a week in a little bar in Bakersfield. And for $10 a night, and that was 1960. And then one thing led to another. By 1962, I was in Las Vegas working the best country band on the West Coast, Wynn Stewart. I worked there on East Fremont back in Las Vegas, which is a little town.
+That's right. And I did make a decision to come out and do everything I could. I never was afraid of work. I came out and went to work as an electrician for my brother. I was 22 years old, and I started playing four nights a week in a little bar in Bakersfield. And for $10 a night, and that was 1960. And then one thing led to another. By 1962, I was in Las Vegas working the best country band on the West Coast, Wynn Stewart. I worked there on East Fremont back in Las Vegas, which is a little town.
 
 [00:17:23] Art Bell:  
 Yeah, that's when I lived there. It was about one hundred and fifty thousand. It's a million people.

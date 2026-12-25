@@ -365,7 +365,7 @@ Well, and I'm not an expert on AIDS, please, and I don't want to hold myself out
 Right,
 
 [00:39:13] Joyce Riley:  
-We need to start thinking in terms of the fact that maybe it was accelerated in some form or fashion. Later on, we're going to be talking about a DARPA project. I'm not ready to talk about it today, but a Defense Advanced Research Project, which we believe plays into this also. There's a lot more to the story than just we received a shot and now people have squalene. There's a lot more to this. The issue is that these people probably are going to suffer from something that in the next ten to fifteen years is going to take an awful lot of lives.
+We need to start thinking in terms of the fact that maybe it was accelerated in some form or fashion. Later on, we're going to be talking about a DARPA project. I'm not ready to talk about it today, but a Defense Advanced Research Project, which we believe plays into this also. There's a lot more to the story than just we received a shot and now people have squalene. There's a lot more to this. The issue is that these people probably are going to suffer from something that in the next 10 to 15 years is going to take an awful lot of lives.
 
 [00:39:46] Art Bell:  
 Squalene then is an agent to speed up effects.

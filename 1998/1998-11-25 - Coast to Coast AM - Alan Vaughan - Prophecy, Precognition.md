@@ -694,7 +694,7 @@ Yes, I've been.
 When did all this begin for you?
 
 [00:53:21] Alan Vaughan:  
-Oh, I was about age thirty.
+Oh, I was about age 30.
 
 [00:53:22] Art Bell:  
 About thirty. As a skeptic, are you familiar with this? You must be. The CSICOP people?

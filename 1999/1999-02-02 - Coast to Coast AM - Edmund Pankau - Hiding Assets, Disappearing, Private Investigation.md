@@ -2513,7 +2513,7 @@ It's a pleasure. Glad to be back.
 A lot of fun. Listen, I meant to ask you a half hour ago about Y2K. So let me do it now. We are either facing this gigantic computer crash and depression, or we're facing something that's going to be a paper tiger and be nothing, or something in between. What's your best guess?
 
 [02:13:49] Edmund Pankau:  
-I think it's going to be somewhere in between. There's going to be some places that will experience some real problems, but I think the majority of our real important services are going to come through this okay. But just in case, I have a new home on five acres with my own propane tank, my own well, and I'm going to be prepared.
+I think it's going to be somewhere in between. There's going to be some places that will experience some real problems, but I think the majority of our real important services are going to come through this okay. But just in case, I have a new home on 5 acres with my own propane tank, my own well, and I'm going to be prepared.
 
 [02:14:12] Art Bell:  
 So in other words, you obviously put your money where your thought pattern was, and

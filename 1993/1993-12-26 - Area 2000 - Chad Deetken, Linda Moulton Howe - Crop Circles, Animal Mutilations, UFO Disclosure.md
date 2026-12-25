@@ -351,7 +351,7 @@ Wow, that's fascinating. Did anybody work with do any sort of autopsy or look at
 [00:51:26] Chad Deetken:  
 Not on this one. Because by the time we found out, it was too late to do a laboratory analysis. But from that case, a farmer phoned me and said that in 1989 he had had a similar case, and this is the only other one we know of of a dead porcupine found in a crop circle. He didn't know at the time that it was a crop circle. He called the police. He suspected it was some sort of satanic ritual that occurred in his field.
 
-He called the RCMP. They took tissue samples from the porcupine or the remains of the porcupine. It was mostly a blackened area about three feet by three feet. The only thing that was left of the porcupine were the quills and the bones. It was completely blackened in sort of a soot, covered in sort of a soot. The stalks of wheat were unaffected. It was only the animal itself.
+He called the RCMP. They took tissue samples from the porcupine or the remains of the porcupine. It was mostly a blackened area about 3 feet by 3 feet. The only thing that was left of the porcupine were the quills and the bones. It was completely blackened in sort of a soot, covered in sort of a soot. The stalks of wheat were unaffected. It was only the animal itself.
 
 They sent some samples off to laboratory to find out if there was any burning involved, as from a fire, because they did suspect it was satanic worship. The lab report came back and it was negative, and unfortunately they didn't do any more testing on it than that because.
 
@@ -744,7 +744,7 @@ But I understand that there is a very finely focused, finely tuned technology in
 All right, thank you. All right, well, that would divert us entirely from where we are to talk about the Bobby Ray Inman business. So let's just focus, Chad, if we can, on his question to you, and that is the Star Wars technology aspect. How hard did you look at that?
 
 [01:22:12] Chad Deetken:  
-Well, it's difficult to deal with the unknown. First of all, we have literally several hundred miles to cover, even though that most of these crop formations are happening in a relatively small area, say thirty miles, thirty miles circular area. It's difficult to cover all the fields and to get the instrumentation in there.
+Well, it's difficult to deal with the unknown. First of all, we have literally several hundred miles to cover, even though that most of these crop formations are happening in a relatively small area, say 30 miles, 30 miles circular area. It's difficult to cover all the fields and to get the instrumentation in there.
 
 But I would just say again that since crop circles were known before 1970, the late 1970s, we have some cases, including in Canada. It's hard to imagine that this sort of technology, even if it exists today, which I highly doubt, and most of us doubt this, that it would have existed back then.
 

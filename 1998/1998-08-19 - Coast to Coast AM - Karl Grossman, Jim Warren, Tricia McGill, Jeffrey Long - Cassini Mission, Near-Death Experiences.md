@@ -1019,7 +1019,7 @@ Yeah, those are some very interesting questions. I think part of what we're doin
 All right, here's a controversial question for you. The world is full, and again, I think your phone is now dying, Doctor.
 
 [01:28:40] Jeffrey Long:  
-Oh, it'll, it'll. I'm sorry about this beep. It'll be good for another fifteen or twenty minutes.
+Oh, it'll, it'll. I'm sorry about this beep. It'll be good for another 15 or 20 minutes.
 
 [01:28:44] Art Bell:  
 I see. There are lots of people who seem to report the exact same thing. Is it reasonably then is reasonable scientifically to conclude, yet, that, based on the evidence Tricia was talking about earlier, based on what you know, that there really is a life after death, some sort of existence, some sort of passage of energy that continues.

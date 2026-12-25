@@ -2531,7 +2531,7 @@ Okay, both of you. I'm sorry, I've got to interrupt. Think about that one. We'll
 Sure.
 
 [02:45:32] Art Bell:  
-Let me ask you a little bit about your constitution. For seventy six years old, I'd like to know how you do it.
+Let me ask you a little bit about your constitution. For 76 years old, I'd like to know how you do it.
 
 [02:45:39] Malachi Martin:  
 It's not. First of all, I like doing it. That's a lot.

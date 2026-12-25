@@ -122,7 +122,7 @@ Well, my wife does work for a local university here, and you know we've been tal
 Have you ever thought of winding it all back up again?
 
 [00:07:56] Mel Waters:  
-Well, when I let out the first 1,500 yards of line, I reeled all of that back in, and I wanted to know if I had hit water down there because I thought that's a lot of that's a lot of feet. You bet. It's forty-five hundred feet of line. Did I hit water? So I did. What I did is I sent down a roll of lifesavers.
+Well, when I let out the first 1,500 yards of line, I reeled all of that back in, and I wanted to know if I had hit water down there because I thought that's a lot of that's a lot of feet. You bet. It's 4,500 feet of line. Did I hit water? So I did. What I did is I sent down a roll of lifesavers.
 
 [00:08:24] Art Bell:  
 Lifesavers.
@@ -1979,7 +1979,7 @@ I mean, a woman can't scream the screaling sound, the way this thing screamed, a
 All right, I take it the thicket was low enough so that when this creature stood up all the way, it was standing high enough so they could get a shot at it.
 
 [01:40:47] Caller 14 (Bugs):  
-Right, right. They're probably a plum thicket. I'm adding probably five, six foot tall, and something to that extent. Well, it dropped and didn't make no more sounds, and I got closer, and I think it wasn't breathing, so it was. I knew it was gone. And about another probably ten foot on the other side of it, I think the other one lay in there. And so, it took all three of us to drag them out. They were that heavy. And then when we examined them, we got scared because the organs, everything, it was just like a human body with hair on it.
+Right, right. They're probably a plum thicket. I'm adding probably 5, 6 foot tall, and something to that extent. Well, it dropped and didn't make no more sounds, and I got closer, and I think it wasn't breathing, so it was. I knew it was gone. And about another probably 10 foot on the other side of it, I think the other one lay in there. And so, it took all three of us to drag them out. They were that heavy. And then when we examined them, we got scared because the organs, everything, it was just like a human body with hair on it.
 
 [01:41:24] Art Bell:  
 Oh, that was going to be my question. It was covered with hair, right?
@@ -2129,7 +2129,7 @@ I will tell you this much, Art: the day I die, I will have a map where it's at.
 Well, maybe we.
 
 [01:50:13] Caller 14 (Bugs):  
-I'm fifty-one years old now, so it's not gonna last forever.
+I'm 51 years old now, so it's not gonna last forever.
 
 [01:50:18] Art Bell:  
 All right, sir. I've got to take off. Thank you very much, Bugs.

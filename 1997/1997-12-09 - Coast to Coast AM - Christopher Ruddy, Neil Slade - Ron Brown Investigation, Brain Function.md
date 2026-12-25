@@ -2462,7 +2462,7 @@ I live right in between two great lakes in a little place called Lewiston, New Y
 Right.
 
 [02:58:23] Caller 16:  
-All my life, I grew up in Niagara Falls. I live out here in a suburb now, and I have led a very interesting life. Both my parents died by the time I was ten years old. Come from a very large family that's extremely dysfunctional, but intuitively psychic, incredibly. We get this from my mother's side of the family.
+All my life, I grew up in Niagara Falls. I live out here in a suburb now, and I have led a very interesting life. Both my parents died by the time I was 10 years old. Come from a very large family that's extremely dysfunctional, but intuitively psychic, incredibly. We get this from my mother's side of the family.
 
 [02:58:40] Art Bell:  
 Well, it seems like a lot of dysfunctional people are psychic.

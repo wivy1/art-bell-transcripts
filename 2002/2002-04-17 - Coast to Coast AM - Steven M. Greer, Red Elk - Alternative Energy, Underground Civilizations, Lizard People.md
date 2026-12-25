@@ -476,7 +476,7 @@ Well whatever they're going for,
 Yeah,
 
 [01:13:07] Red Elk:  
-If they happen to be digging above one of these caves, these are enormous caves, and especially the ones directly below us, they sometimes range six and eight, six hundred and eight hundred miles long, two and three hundred miles wide, and in some places, almost three miles high.
+If they happen to be digging above one of these caves, these are enormous caves, and especially the ones directly below us, they sometimes range six and eight, six hundred and eight hundred miles long, two and three hundred miles wide, and in some places, almost 3 miles high.
 
 [01:13:35] Art Bell:  
 All right. Here's something. Here's something I had happen on my program that I would like to ask you about. I had a man call that said, in essence, that all holes in excess of 10,000 feet are classified. And he said that were he to give me any more information on the air, it would compromise U.S. security. So I said, fine, send me an email. He never did. Still, it sticks in my mind that he said that, and I wonder if you think there might be anything to that.

@@ -46,7 +46,7 @@ And that's great.
 Thank you. So, if you would, Jose, how did you stumble into what we call rods?
 
 [00:04:35] Jose Escamilla:  
-Okay, back in 1994, March 5th, 1994, I was in Roswell, New Mexico, visiting my mom and my sister, who still reside there. I originally grew up in Roswell, and I've lived in Los Angeles for 20 years, worked in the entertainment business as a film and video editor. And you know, after the Northridge earthquake, I went home to see my mom and my little sister. You know, and March 5th, 1994, I get a phone call from Midway, New Mexico, which is nine miles south of Roswell, and they tell me there's UFO activity out there. So I bring the video camera and I film 16 minutes of what I thought would be the only UFO experience I'd ever have. And you know, being a film and video editor, I can tell you that when - I mean, I saw the UFOs there in the first place, you know, with a naked eye.
+Okay, back in 1994, March 5th, 1994, I was in Roswell, New Mexico, visiting my mom and my sister, who still reside there. I originally grew up in Roswell, and I've lived in Los Angeles for 20 years, worked in the entertainment business as a film and video editor. And you know, after the Northridge earthquake, I went home to see my mom and my little sister. You know, and March 5th, 1994, I get a phone call from Midway, New Mexico, which is 9 miles south of Roswell, and they tell me there's UFO activity out there. So I bring the video camera and I film 16 minutes of what I thought would be the only UFO experience I'd ever have. And you know, being a film and video editor, I can tell you that when - I mean, I saw the UFOs there in the first place, you know, with a naked eye.
 
 [00:05:18] Art Bell:  
 Right.

@@ -1718,7 +1718,7 @@ Good. Long time no talk, to sir. Mr. Ghost Wolf, my concern happens to deal with
 That's why he's not telling anybody right now where it is.
 
 [02:00:04] Caller 14 (Marcus):  
-I think that is an excellent first step. But is there anything further that can be done to make sure that this does not get buried under eight thousand tons of debris?
+I think that is an excellent first step. But is there anything further that can be done to make sure that this does not get buried under 8,000 tons of debris?
 
 [02:00:12] Robert Ghost Wolf:  
 The only thing that I can answer that with is a long time ago, I spoke to an Indian grandfather who was me, and he was bringing a lot of people down to watch the ceremony. And I said, " Why are you doing this, grandfather?" And he said, " Because if I do this, then they will think Indian, and we won't go extinct. If they understand that what we're doing is not a game, and that it is as important and as incredible as what they do, then that way will not become extinct. And I think that in this situation, and I've had many conversations with Dannion about this because I was very concerned about bringing it out, which is one of the reasons why I didn't say anything for so many months. Because there's not just one, there's several of these sites. You

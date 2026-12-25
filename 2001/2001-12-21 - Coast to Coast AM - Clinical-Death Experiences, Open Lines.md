@@ -265,7 +265,7 @@ Must be you're here for some special reason.
 Yeah, you think I should find out what it is before I die?
 
 [00:44:23] Art Bell:  
-Well, I think we'll all try to work on that one. All right, my friend. Thank you. All right. Yeah. Oh, that's an incredible story. Oh, that's an incredible story. You know, now that I think back on it, and I know there'll be a million sixteen-year-olds who will hate my guts for this, but I'm not so sure sixteen-year-olds ought to be able to drive. I remember when I was sixteen, and I just I don't know for the life of me how insurance companies, even at the rates they charge, can insure sixteen-year-olds. I mean, there's no absolute in this world, of course, but as a general rule, sixteen-year-olds-I don't know-they just, you know, when you give them that license, you're counting down the seconds until the first car wreck, and there's going to be a first car wreck, almost inevitably. There's going to be a car wreck, usually not life-threatening, but generally pretty metal-twisting, and it's just going to happen. That's all there is to it. They don't think to look both ways. There is some maturity that, of course, maybe everybody just has to go through that to eventually get to be a good driver. I don't know. I just know that I remember myself at sixteen, and I just-if I was an insurance company-I'd say, hey, forget it. We'll insure the older ones. West of the Rockies, you're on the air. Good morning.
+Well, I think we'll all try to work on that one. All right, my friend. Thank you. All right. Yeah. Oh, that's an incredible story. Oh, that's an incredible story. You know, now that I think back on it, and I know there'll be a million sixteen-year-olds who will hate my guts for this, but I'm not so sure 16-year-olds ought to be able to drive. I remember when I was sixteen, and I just I don't know for the life of me how insurance companies, even at the rates they charge, can insure 16-year-olds. I mean, there's no absolute in this world, of course, but as a general rule, sixteen-year-olds-I don't know-they just, you know, when you give them that license, you're counting down the seconds until the first car wreck, and there's going to be a first car wreck, almost inevitably. There's going to be a car wreck, usually not life-threatening, but generally pretty metal-twisting, and it's just going to happen. That's all there is to it. They don't think to look both ways. There is some maturity that, of course, maybe everybody just has to go through that to eventually get to be a good driver. I don't know. I just know that I remember myself at sixteen, and I just-if I was an insurance company-I'd say, hey, forget it. We'll insure the older ones. West of the Rockies, you're on the air. Good morning.
 
 [00:45:52] Caller 4 (Ben):  
 Good morning.
@@ -301,7 +301,7 @@ Right, Ben. Just lie on this gurney, and what we're going to do is we're going t
 Uh-huh.
 
 [00:46:58] Art Bell:  
-And you are going to try and record your experiences, and then after about thirty or forty seconds, we're going to hit you with the paddles again, try to bring you back, Ben.
+And you are going to try and record your experiences, and then after about 30 or 40 seconds, we're going to hit you with the paddles again, try to bring you back, Ben.
 
 [00:47:11] Caller 4 (Ben):  
 Mm-hmm.

@@ -1337,7 +1337,7 @@ Uh-huh. And it begins to spin quite rapidly. I take-
 Oh.
 
 [01:33:43] Brian Walker:  
-And that at 70 miles an hour, I'll put six Gs at the seat, and actually, this thing is really nicely balanced. When you hang it from the center point, it's with my weight on board. It's perfectly balanced. Of course, if you change it by two pounds, it begins to tip. But what I want to do is the launch of the rocket will be vertically accelerating for 90 seconds, and I'll experience a variety of G loadings. So I'm going to simulate in that little capsule in the centrifuge the same G forces over the same period of time that I'm going to encounter in the rocket.
+And that at 70 miles an hour, I'll put six Gs at the seat, and actually, this thing is really nicely balanced. When you hang it from the center point, it's with my weight on board. It's perfectly balanced. Of course, if you change it by 2 pounds, it begins to tip. But what I want to do is the launch of the rocket will be vertically accelerating for 90 seconds, and I'll experience a variety of G loadings. So I'm going to simulate in that little capsule in the centrifuge the same G forces over the same period of time that I'm going to encounter in the rocket.
 
 [01:34:20] Art Bell:  
 Logical, sure.

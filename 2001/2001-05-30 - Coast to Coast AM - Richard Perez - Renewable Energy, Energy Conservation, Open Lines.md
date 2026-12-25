@@ -1325,7 +1325,7 @@ None.
 None.
 
 [01:23:19] Art Bell:  
-Well, I guess I better get to getting one of those too. You know, almost everything you've named tonight-my my washer, my dryer-they're ten years old. My refrigerator is ten years old. I don't heat water in the manner you described, and I guess I'm going to be a batch heater. And most solar distributors sell these things?
+Well, I guess I better get to getting one of those too. You know, almost everything you've named tonight-my my washer, my dryer-they're 10 years old. My refrigerator is ten years old. I don't heat water in the manner you described, and I guess I'm going to be a batch heater. And most solar distributors sell these things?
 
 [01:23:45] Richard Perez:  
 Oh yes, oh yes. It's a specialized thing. In the solar world, we have two distinct groups: the solar electric people and the solar thermal people.
@@ -1499,7 +1499,7 @@ So I'm going to be doing it backwards here, but I'm going to do it nevertheless.
 Well, when you do that, just think of all the electricity you're going to have left over. I mean, you're going to be able to put an air conditioner in.
 
 [01:36:59] Art Bell:  
-Well, there's another issue. Air conditioners are interesting here where I live. They are essential to life. It gets so hot here. Now, we're prepared for that. We have the appropriate air conditioning, but the air conditioning here is measured in tons, and you better have, if you live where I live and want to be comfortable, about five tons of it. That's a lot of electric current.
+Well, there's another issue. Air conditioners are interesting here where I live. They are essential to life. It gets so hot here. Now, we're prepared for that. We have the appropriate air conditioning, but the air conditioning here is measured in tons, and you better have, if you live where I live and want to be comfortable, about 5 tons of it. That's a lot of electric current.
 
 [01:37:27] Richard Perez:  
 That's a lot of electric current. It can be done on solar. We can do anything on solar. We can smelt aluminum. We can melt a Buick.
@@ -1757,13 +1757,13 @@ All right. Well, there's an example of what you were talking about, Richard. Wha
 Well, we're locked into this grid mentality that energy is something that is delivered to the house on pipes and wires, and that's the way we've always done it. And you know, it would cost another few thousand dollars on the house to put in the solar hot water, and we're just not going to do that. We're going to put in the fancy kitchen cabinets instead, and let the user worry about the utility bill. And the folks buying these homes, by and large, are unaware of these technologies. What can be done? How much it costs? How effective they are? And that's our job at Home Power, making folks aware of what can be done.
 
 [01:59:51] Art Bell:  
-Okay, let me ask you about a pretty controversial one. I'm not sure whether what I've heard about this is really true or not, but here it is. Again, I live in the desert where it gets just oppressively hot, and you must have air conditioning. However, I have heard that down in the ground, not very far, maybe only three feet into the ground, year round, no matter what, it maintains a constant temperature of I've heard something like 57 degrees, or maybe it's more than that. I don't know, something like that. How far down in the ground do you have to go before you reach a stable year-round temperature?
+Okay, let me ask you about a pretty controversial one. I'm not sure whether what I've heard about this is really true or not, but here it is. Again, I live in the desert where it gets just oppressively hot, and you must have air conditioning. However, I have heard that down in the ground, not very far, maybe only 3 feet into the ground, year round, no matter what, it maintains a constant temperature of I've heard something like 57 degrees, or maybe it's more than that. I don't know, something like that. How far down in the ground do you have to go before you reach a stable year-round temperature?
 
 [02:00:32] Richard Perez:  
-It's about 54 degrees, and you have to go down six feet.
+It's about 54 degrees, and you have to go down 6 feet.
 
 [02:00:35] Art Bell:  
-Six feet, 54 degrees. Now think about that, folks. 54 degrees. You wouldn't have to heat very much, would you? No, and you certainly wouldn't have to- 54 degrees. You wouldn't have to cool at all. Is that right?
+6 feet, 54 degrees. Now think about that, folks. 54 degrees. You wouldn't have to heat very much, would you? No, and you certainly wouldn't have to- 54 degrees. You wouldn't have to cool at all. Is that right?
 
 [02:00:51] Richard Perez:  
 Well, that's partially right. The trick is getting the heat from the home into the ground and dissipating it. And there's a device called a ground-coupled heat pump, which is a, you know, most of the heat pumps you see around are air coupled. They sit out in the backyard and they either dissipate heat into the air or you know take heat out of the air. Right. The ground is a much better place to do this. These are gaining in popularity. They're, to my way of thinking, the most efficient way of using electricity.
@@ -2873,7 +2873,7 @@ they had a house in Byers, Colorado.
 I'm very interested. Actually, that is the temperature that I prefer, 70.
 
 [03:01:12] Caller 28:  
-Me too. And I will share this with you because I think it's very significant for a lot of people, you know, so that they can maintain their energy and comfort. Okay. what it is, you create an earth-bermed house, and it's about three stories. And they use what they call the prairie dog principle, which means that you create a tunnel underneath the top level, and it's like a culvert, and it comes out in an L shape, so it comes level with the house. And they used an envelope principle, which in essence creates like an airlock from your front door into an inner door. And they had the whole south side solar glass, and in the bottom was a swimming pool, and it kept the house continuous at seventy degrees, winter and summer, by using you know the earth's atmosphere.
+Me too. And I will share this with you because I think it's very significant for a lot of people, you know, so that they can maintain their energy and comfort. Okay. what it is, you create an earth-bermed house, and it's about three stories. And they use what they call the prairie dog principle, which means that you create a tunnel underneath the top level, and it's like a culvert, and it comes out in an L shape, so it comes level with the house. And they used an envelope principle, which in essence creates like an airlock from your front door into an inner door. And they had the whole south side solar glass, and in the bottom was a swimming pool, and it kept the house continuous at 70 degrees, winter and summer, by using you know the earth's atmosphere.
 
 [03:02:18] Art Bell:  
 So in other words, the temperature of the earth propagated through the swimming pool into the house.

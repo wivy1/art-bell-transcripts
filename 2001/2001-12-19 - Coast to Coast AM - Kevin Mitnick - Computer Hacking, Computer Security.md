@@ -404,7 +404,7 @@ Thirty-eight.
 Thirty-eight.
 
 [00:47:58] Kevin Mitnick:  
-I was involved. I started in computer systems and telephones when I was sixteen years old, and I just developed a fascination for technology, and I wanted to explore technology to the nth degree.
+I was involved. I started in computer systems and telephones when I was 16 years old, and I just developed a fascination for technology, and I wanted to explore technology to the nth degree.
 
 [00:48:11] Art Bell:  
 Were you a geek?
@@ -488,7 +488,7 @@ And then we were scared to go back because we're you know we figured oh they mig
 So, in other words, you just picked up the manuals and boldly walked out with them in plain view.
 
 [00:54:11] Kevin Mitnick:  
-I think the security guard even helped us carry them to the car. And here, you know, here I was, seventeen years old. I didn't have any type of identity. It was the company was a Pacific Bell and or Pacific Telephone at the time. They that doesn't exist anymore.
+I think the security guard even helped us carry them to the car. And here, you know, here I was, 17 years old. I didn't have any type of identity. It was the company was a Pacific Bell and or Pacific Telephone at the time. They that doesn't exist anymore.
 
 [00:54:29] Art Bell:  
 Well, that's something they would like to. It seems to me, if they did exist, they would want to address right away. I mean, the security guards are not supposed to help you carry their manuals to the car.
@@ -2138,7 +2138,7 @@ Well, I got to tell you something, Art. I
 Is this stupid, isn't it, Kevin? Huh?
 
 [02:44:34] Kevin Mitnick:  
-Well, back in my phone phreaking days, back in the early eighties, the phone company was so perturbed that they actually and don't forget, I was living with my mom. You know, she was you know raising young kid. I was like sixteen years old. The phone company actually removed the service for our home for a year.
+Well, back in my phone phreaking days, back in the early eighties, the phone company was so perturbed that they actually and don't forget, I was living with my mom. You know, she was you know raising young kid. I was like 16 years old. The phone company actually removed the service for our home for a year.
 
 [02:44:52] Art Bell:  
 What?

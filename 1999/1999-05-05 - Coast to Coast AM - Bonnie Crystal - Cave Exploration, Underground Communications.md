@@ -51,7 +51,7 @@ And New Jersey could have the ocean all the way to the Garden State Parkway, and
 And that's what's feeding these storms, the theory goes.
 
 [00:07:18] Linda Moulton Howe:  
-That is right. This is one of the hypotheses, and it's been in computer projections for several years. And if the carbon dioxide increased and quadrupled in this coming century, oceans would rise, the computer shows, more than six feet, and water would advance inland for at least another quarter of a mile. Mahlman said, quote, "Exactly where the Earth will end up will depend upon the choices society makes during these next hundred years. What is certain is that climate change is coming. There is no question about that. We are only arguing about when and how much," unquote.
+That is right. This is one of the hypotheses, and it's been in computer projections for several years. And if the carbon dioxide increased and quadrupled in this coming century, oceans would rise, the computer shows, more than 6 feet, and water would advance inland for at least another quarter of a mile. Mahlman said, quote, "Exactly where the Earth will end up will depend upon the choices society makes during these next hundred years. What is certain is that climate change is coming. There is no question about that. We are only arguing about when and how much," unquote.
 
 [00:07:58] Art Bell:  
 Mm-hmm. Mm-hmm.
@@ -243,7 +243,7 @@ Which is nearly 2 miles deep at its deepest.
 That's right.
 
 [00:23:24] Linda Moulton Howe (recording):  
-How did that ever occur? Did it- How do you get two miles of ice?
+How did that ever occur? Did it- How do you get 2 miles of ice?
 
 [00:23:29] Ted Scambos (recording):  
 Lots and lots of cold, snowy winters. Actually, mostly the cold. The amount of snowfall in the Antarctic is remarkably low. But, of course, it accumulates year after year with almost no melting in the interior of the continent. Only the perimeter of the Antarctic ever experiences melting, and that, in general, only for a few days in midsummer. In the interior, even though the accumulation may only be a few centimeters of water every year in the form of snow, it's been accumulating for a hundred thousand years, and so you get thousands of meters of ice built up.
@@ -646,7 +646,7 @@ So you're a caver, and now you said something to me on the air on 75 meters that
 Yeah.
 
 [00:53:22] Art Bell:  
-You said you're going to go down 10,000 feet. Now, excuse me, but I didn't know anybody went down 10,000 feet. My God, that's almost two miles down into the earth. How in the hell can you go down that far? And what's down there? And all that stuff.
+You said you're going to go down 10,000 feet. Now, excuse me, but I didn't know anybody went down 10,000 feet. My God, that's almost 2 miles down into the earth. How in the hell can you go down that far? And what's down there? And all that stuff.
 
 [00:53:44] Bonnie Crystal:  
 Well, you know, cavers have been doing this for quite a number of years, and there's a lot of history of caving that goes from just very small caves to more and more exploring the depths of the deepest caves in the world. And some caves are very, very long. You know, you have the Mammoth Cave system there in Kentucky, and that's 355 miles long. So you enter and you can travel for 355 miles, staying underground. Of course, maybe that's not directly in one direction. It maybe winds and goes down and branches out, and you know, go through these passages that are maybe barely able to fit the size of your body through it, to huge subway tunnel-sized passages, and enormous grottos and passages that- chambers that are just big enough to fit the Astrodome in. So there's all these sorts of caves around the world, and what cavers do, and what I do as an exploration speleologist, is to go and try to find caves that no one has been in before, or passages that no one has gone through before in a cave.

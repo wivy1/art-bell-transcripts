@@ -548,7 +548,7 @@ Well, the Allen Telescope Array is for radio, so it's antennas. Now, as I say, i
 From a personal point of view, Seth, do you think that the signal, when it comes, if we assume it's going to come, will come by light and not radio? Have you made that transition?
 
 [00:56:57] Seth Shostak:  
-Well, I think that you know, looking at the way we send information around here on Earth, you know, we've always assumed in the SETI community it's going to be a radio signal because you know it's what you see in the movies, if nothing else. And but it's also the case that we developed radio technology first, right? Marconi's a hundred years ago. Well, lasers and the idea of using optical fibers and communicating by light - that's only fifty years old.
+Well, I think that you know, looking at the way we send information around here on Earth, you know, we've always assumed in the SETI community it's going to be a radio signal because you know it's what you see in the movies, if nothing else. And but it's also the case that we developed radio technology first, right? Marconi's a hundred years ago. Well, lasers and the idea of using optical fibers and communicating by light - that's only 50 years old.
 
 [00:57:26] Art Bell:  
 Right?
@@ -782,7 +782,7 @@ Well, there are geosynchronous satellites. Yes. We don't actually have much trou
 Right.
 
 [01:15:21] Seth Shostak:  
-So that's one spot in the sky you can say, "Hey, look, something up there is not going to change in frequency, but it's also not going to move with the stars." It's easy to rule out because you know the stars are wheeling around, but these guys are staying fixed. They're like giant telephone poles, you know, with transmitters on the tops of them. Okay. So they're not a problem. But the other satellites, the kind that you know are doing surveillance and so forth, they're producing high-resolution pictures of enemy countries and things like that. They're you know they're going around about once every 90 minutes, so they move overhead in about ten or fifteen minutes, and that means that the signals from them are changing frequency pretty fast because of something called the Doppler shift.
+So that's one spot in the sky you can say, "Hey, look, something up there is not going to change in frequency, but it's also not going to move with the stars." It's easy to rule out because you know the stars are wheeling around, but these guys are staying fixed. They're like giant telephone poles, you know, with transmitters on the tops of them. Okay. So they're not a problem. But the other satellites, the kind that you know are doing surveillance and so forth, they're producing high-resolution pictures of enemy countries and things like that. They're you know they're going around about once every 90 minutes, so they move overhead in about 10 or 15 minutes, and that means that the signals from them are changing frequency pretty fast because of something called the Doppler shift.
 
 [01:16:05] Art Bell:  
 Right.

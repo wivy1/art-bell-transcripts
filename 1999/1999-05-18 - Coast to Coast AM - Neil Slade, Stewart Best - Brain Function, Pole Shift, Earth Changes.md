@@ -1312,7 +1312,7 @@ That's right. No, no, no. Now that you said mushroom cloud, I remember that. You
 And we're going to see a lot of strange, strange things from now on. It's like those reports. Now, some of them may be plasma balls, but obviously some may be U.S. military ops, or some may be what we're calling UFOs. Whatever their source.
 
 [01:27:23] Art Bell:  
-Here's one for you. Yesterday, Mount Baker snow- the fall for this year, broke the world's record. I say world's record by four inches. The total now is 1,124 inches this year. Yes, Art, the snow is still falling today, repeating a world's record in snowfall. Surprise you?
+Here's one for you. Yesterday, Mount Baker snow- the fall for this year, broke the world's record. I say world's record by 4 inches. The total now is 1,124 inches this year. Yes, Art, the snow is still falling today, repeating a world's record in snowfall. Surprise you?
 
 [01:27:49] Stewart Best:  
 Not at all. In fact, a friend of mine lived by Mount Rainier, and he said they have- the geologists up there have grave worries now because of the snow and the way it's operating. That if it breaks loose, there's going to be like 750 feet or 1,000 feet of snow just peel off the mountain and go into the valleys. A cataclysmic snowslide.

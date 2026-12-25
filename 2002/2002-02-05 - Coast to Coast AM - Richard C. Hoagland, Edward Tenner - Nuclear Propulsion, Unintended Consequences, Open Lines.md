@@ -2251,7 +2251,7 @@ One of those. But I wanted to share one story of mine about UFO.
 A UFO. Yeah.
 
 [02:14:58] Caller 20 (Ulysses):  
-And I was watching Roswell Conspiracies, and I understood that they transported some materials from Roswell to Texas. I used to live in Fort Worth, Texas, and I do believe I saw a government-made UFO. I was about twelve years old.
+And I was watching Roswell Conspiracies, and I understood that they transported some materials from Roswell to Texas. I used to live in Fort Worth, Texas, and I do believe I saw a government-made UFO. I was about 12 years old.
 
 [02:15:18] Art Bell:  
 How old are you now?

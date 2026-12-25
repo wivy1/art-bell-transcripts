@@ -46,7 +46,7 @@ Sioux nation.
 Yeah.
 
 [00:05:30] Art Bell:  
-All right, chief. You were given the pipe, the sacred white buffalo calf pipe, at twelve years old. Why? Why were you given that at twelve?
+All right, chief. You were given the pipe, the sacred white buffalo calf pipe, at 12 years old. Why? Why were you given that at twelve?
 
 [00:05:43] Arvol Looking Horse:  
 The pipe was like passed down through generations, and in our way, we believe in our ceremonies and we believe in our dreams and visions. So that's how that came about. When my grandmother Lucy Looking Horse was the keeper at the time, and when she journeyed into the spirit world, 1966, I was the next person because she had a dream that I would be the next keeper, and it skipped my father. My father's name is Stanley Looking Horse, and then that's how that came to be.

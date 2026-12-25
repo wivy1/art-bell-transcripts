@@ -1163,13 +1163,13 @@ Can
 You? Can you? Before we get to that, tell us what kind of tests were done on the material.
 
 [01:27:39] Linda Moulton Howe (recording):  
-Yes, they. You gave him ten pieces, And the ten pieces broke down into five small, what turn out to be. This is very interesting. They are perfect squares. They have been measured, and they are exactly six millimeters by six millimeters square, and less than one millimeter thick. And every one of those five little squares weighs exactly one hundred sixty milligrams each.
+Yes, they. You gave him ten pieces, And the ten pieces broke down into five small, what turn out to be. This is very interesting. They are perfect squares. They have been measured, and they are exactly 6 millimeters by 6 millimeters square, and less than 1 millimeter thick. And every one of those five little squares weighs exactly 160 milligrams each.
 
 [01:28:16] Art Bell (recording):  
 How likely is that? Because the the pieces I gave you, Linda, were not all shaped the same. I gave you some circles, I think, some oblongs, and some squares.
 
 [01:28:27] Linda Moulton Howe (recording):  
-That's right. The five squares are exactly perfect squares, and they exactly weigh 160 milligrams each, and they are machined. The edges of each one of those little squares, when they looked at, and this comes to your question, he used a scanning electron microscope, which is used with the scanning electron microscope is used with the energy dispersive spectroscopy. Now, what this all means, these big words, is that they have the ability now with scanning electron microscope to take something. Let's say this is six millimeters wide, which is just a little bit over a quarter of an inch, and they can go down to the surface, and they can keep going down and down. They get down to one to two microns. And to show you how small that is, if you could take and isolate a single blood cell out of your bloodstream, it would be about seven microns in diameter. A blood cell. They're going down to one to two microns, which is about a third the size of a blood cell. To take a look at things on these artifacts that you sent, and when they get to a place that they're interested in, or various places, they then can ratchet change into a particular kind of switch, which is the energy dispersive spectroscopy, and when you find out what you want to measure, and you're on a spot, this will determine exactly what elements are there. Well, when they did this on the five little squares, on the two ellipticals, which also were six millimeters wide.
+That's right. The five squares are exactly perfect squares, and they exactly weigh 160 milligrams each, and they are machined. The edges of each one of those little squares, when they looked at, and this comes to your question, he used a scanning electron microscope, which is used with the scanning electron microscope is used with the energy dispersive spectroscopy. Now, what this all means, these big words, is that they have the ability now with scanning electron microscope to take something. Let's say this is 6 millimeters wide, which is just a little bit over a quarter of an inch, and they can go down to the surface, and they can keep going down and down. They get down to 1 to 2 microns. And to show you how small that is, if you could take and isolate a single blood cell out of your bloodstream, it would be about 7 microns in diameter. A blood cell. They're going down to 1 to 2 microns, which is about a third the size of a blood cell. To take a look at things on these artifacts that you sent, and when they get to a place that they're interested in, or various places, they then can ratchet change into a particular kind of switch, which is the energy dispersive spectroscopy, and when you find out what you want to measure, and you're on a spot, this will determine exactly what elements are there. Well, when they did this on the five little squares, on the two ellipticals, which also were 6 millimeters wide.
 
 [01:30:17] Art Bell (recording):  
 Linda, I'm going to ask you to hold on for just just a moment. Do Linda Moulton Howe and the continuing report on the Roswell materials that I've had my possession for some time now. Linda, are you there?
@@ -1181,7 +1181,7 @@ Yes, I hear you.
 All right. So we were on the smaller pieces, and you said they weighed 160 grams each.
 
 [01:30:39] Linda Moulton Howe (recording):  
-Yeah, the five, and out of the ten pieces that you sent, eight of the ten had a common denominator of each being six millimeters wide. So there were five that were perfectly square. There were two elliptical that were six millimeters by eight millimeters, and the circle was six millimeters in diameter. So six millimeter seemed to be a constant at least in some of these dimensions. Now on the we'll call it the the very thin blade, it measured exactly ten inches by one point five inches, which the scientists thought was unusual that anything would end up in even inches, which is a terrestrial measurement. That could be that it was sawed off from something that's unknown. He thought that was strange that it should measure so exactly, and the last piece is the approximately two and three eighths inches by one and fifteen sixteenths inches, not square, almost square. We'll call it the vent. It is a this small, very very thin object with very thin slits throughout it.
+Yeah, the five, and out of the ten pieces that you sent, eight of the ten had a common denominator of each being 6 millimeters wide. So there were five that were perfectly square. There were two elliptical that were 6 millimeters by 8 millimeters, and the circle was 6 millimeters in diameter. So 6 millimeter seemed to be a constant at least in some of these dimensions. Now on the we'll call it the the very thin blade, it measured exactly 10 inches by 1.5 inches, which the scientists thought was unusual that anything would end up in even inches, which is a terrestrial measurement. That could be that it was sawed off from something that's unknown. He thought that was strange that it should measure so exactly, and the last piece is the approximately two and three eighths inches by one and fifteen sixteenths inches, not square, almost square. We'll call it the vent. It is a this small, very very thin object with very thin slits throughout it.
 
 [01:31:53] Art Bell (recording):  
 Yes.
@@ -2146,7 +2146,7 @@ They said that another eighteen-year or eighteen-month-old baby got killed by a 
 What?
 
 [02:25:41] Caller 46 (Sean):  
-The ten-year-old babysitter is charged for it. Getting charged for it.
+The 10-year-old babysitter is charged for it. Getting charged for it.
 
 [02:25:46] Art Bell:  
 Where was this?
@@ -2604,7 +2604,7 @@ This is Diane from KABC.
 Hi, Diane. How are you?
 
 [02:40:08] Caller 54 (Diane):  
-Okay. I just wanted to say that story is true about the little eighteen-month-old girl getting beaten by the ten-year-old.
+Okay. I just wanted to say that story is true about the little eighteen-month-old girl getting beaten by the 10-year-old.
 
 [02:40:14] Art Bell:  
 Oh no.

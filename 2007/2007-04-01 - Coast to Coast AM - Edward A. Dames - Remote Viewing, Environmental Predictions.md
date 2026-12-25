@@ -264,7 +264,7 @@ Yeah.
 You know, it's for some reason or another. I have in my mind that if a reptilian creature managed to come all the way to Earth from wherever, you know, light years, hundreds perhaps of light years away. It wouldn't have to be rummaging through trash cans for whatever it could find for sustenance or, what have you. But one never knows. Perhaps it came slithering up from under the earth-a likely spot, I guess, for something with scales. First time caller line, you are on the air. Hello.
 
 [00:27:23] Caller 6:  
-Art Bell. Several weeks ago, Linda Moulton Howe with George Noory, and you and I had the same thought about the chemtrails affecting the honeybees, and I'm glad to see that you concur. I wondered in the Idaho Observer the article you were talking about if they mentioned that they found barium in the chemtrails, and believe it or not, I've been listening to you since I was about ten years old, and I'm now 21 years old in college, and this is my first time being able to speak to you, and it is an honor and a pleasure, sir.
+Art Bell. Several weeks ago, Linda Moulton Howe with George Noory, and you and I had the same thought about the chemtrails affecting the honeybees, and I'm glad to see that you concur. I wondered in the Idaho Observer the article you were talking about if they mentioned that they found barium in the chemtrails, and believe it or not, I've been listening to you since I was about 10 years old, and I'm now 21 years old in college, and this is my first time being able to speak to you, and it is an honor and a pleasure, sir.
 
 [00:27:54] Art Bell:  
 Well, congratulations. Now, you know that what I said about the honeybees and chemtrails is pure speculation. That's all it is.

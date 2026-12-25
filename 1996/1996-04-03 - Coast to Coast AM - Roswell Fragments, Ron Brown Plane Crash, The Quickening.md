@@ -1350,7 +1350,7 @@ Huh. That that's what I'm currently working on, and another problem, for that ma
 Well, if you were to get the the larger model working, would you take a flight in it, or would you you and your wife both take a flight in it?
 
 [01:38:47] Caller 19 (Scott):  
-That's something we can't even really discuss at this point, you know, because right now I'm looking at twenty or thirty years down the road.
+That's something we can't even really discuss at this point, you know, because right now I'm looking at 20 or 30 years down the road.
 
 [01:38:55] Art Bell:  
 Or, or do you think you'd send a monkey or something, some animal first?
@@ -2000,7 +2000,7 @@ I'm great. I love your show.
 Thank you.
 
 [02:30:57] Caller 26 (Marilyn):  
-Thanks. My husband is an alien, British, and he's been here since he was ten years old. So he had a green card, and he got drafted into Vietnam, and he had three Purple Hearts. And he was thinking that maybe the answer to the alien situation might be to reinstate the draft.
+Thanks. My husband is an alien, British, and he's been here since he was 10 years old. So he had a green card, and he got drafted into Vietnam, and he had three Purple Hearts. And he was thinking that maybe the answer to the alien situation might be to reinstate the draft.
 
 [02:31:17] Art Bell:  
 Put them all in the army.

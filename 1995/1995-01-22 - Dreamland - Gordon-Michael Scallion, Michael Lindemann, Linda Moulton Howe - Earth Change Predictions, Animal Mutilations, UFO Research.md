@@ -258,7 +258,7 @@ And I'm not going to read them. I'll I'll allow you to to go ahead and give us t
 [00:23:56] Gordon-Michael Scallion:  
 Okay. Probably would be helpful is to is to get an overview, view of the year first, like a little capsule. 1995 is going to be perhaps the most dynamic year. It's obviously already started that way from a geophysical point of view, but there's a lot more dynamics coming this year.
 
-In the fourteen or fifteen years that I've been seeing visions, the ones that I saw in December, which is the ones that I published in January, were so vivid, so clear, and, and there's some - it's not all gloom and doom. There's some very positive things that are going to happen this year.
+In the 14 or 15 years that I've been seeing visions, the ones that I saw in December, which is the ones that I published in January, were so vivid, so clear, and, and there's some - it's not all gloom and doom. There's some very positive things that are going to happen this year.
 
 The things that are going to happen that people need to know about is that the the weather patterns that we've been seeing - this erratic weather patterns.
 

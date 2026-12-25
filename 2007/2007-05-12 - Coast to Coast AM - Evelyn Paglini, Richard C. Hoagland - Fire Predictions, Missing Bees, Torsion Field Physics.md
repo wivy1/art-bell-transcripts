@@ -1563,7 +1563,7 @@ Hi, 640 AM. Richard, do you think this is the canaries with the precursor for an
 Well, remember that was just an idea that Art threw out a couple hours ago. We have no data that the bees are migrating anywhere. We haven't had a set of calls from Canada saying, "Wait a minute, what are all these bees doing coming across the border without their passports?"
 
 [02:13:27] Art Bell:  
-While that is true, Richard, it is reasonable, I suppose, to speculate that if we're going to see Chicago go up ten degrees, and that process is actually underway right now, it may well be that an insect, a very sensitive insect, might detect this prior to our beginning to sweat about it.
+While that is true, Richard, it is reasonable, I suppose, to speculate that if we're going to see Chicago go up 10 degrees, and that process is actually underway right now, it may well be that an insect, a very sensitive insect, might detect this prior to our beginning to sweat about it.
 
 [02:13:47] Richard C. Hoagland:  
 The problem with that whole model is this started in November 2006, and in November it's getting pretty cold in North America. So it wasn't when it's getting to be summer; it's when it was getting colder. And instead of going north, you'd expect they would go south. And no, there's been no reports of migrations. They just disappear, and I think it's because they can't find their way back, and then they die individually. I mean, again, do the numbers spread out even millions of bees over a few square miles?

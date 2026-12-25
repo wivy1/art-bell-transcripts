@@ -1196,7 +1196,7 @@ Well, there was a little bits of gibberish in between,
 But I mean, generally that was all together. You didn't patch that.
 
 [01:16:37] David John Oates:  
-No, oh no, this is no, this is exactly straight backwards. That's not patched together. That's what I call a cluster. When I say reversals occur once every ten seconds or so, that's an average. And but generally the way you'll find them is three or four will be together in a batch or what I call clusters. It's part of the theory I teach of how to interpret clusters. And then you'll get a gap of fifteen or twenty seconds, and then you'll get another cluster. And you can actually track them when you draw it out. You can they go in and out, very similar to sound waves going in and out, and I think it's the unconscious influence rises to the surface. You'll get a batch of information, then it goes down, and like the tides of and of the ocean is a very good good good analogy.
+No, oh no, this is no, this is exactly straight backwards. That's not patched together. That's what I call a cluster. When I say reversals occur once every ten seconds or so, that's an average. And but generally the way you'll find them is three or four will be together in a batch or what I call clusters. It's part of the theory I teach of how to interpret clusters. And then you'll get a gap of 15 or 20 seconds, and then you'll get another cluster. And you can actually track them when you draw it out. You can they go in and out, very similar to sound waves going in and out, and I think it's the unconscious influence rises to the surface. You'll get a batch of information, then it goes down, and like the tides of and of the ocean is a very good good good analogy.
 
 [01:17:27] Art Bell:  
 Okay,

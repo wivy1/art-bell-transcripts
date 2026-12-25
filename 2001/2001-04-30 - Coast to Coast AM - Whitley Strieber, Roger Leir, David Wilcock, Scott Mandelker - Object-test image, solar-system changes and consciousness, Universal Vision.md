@@ -1985,7 +1985,7 @@ The only thing we can do, as people who are trying to uplift humanity- and you'r
 Right.
 
 [02:39:43] David Wilcock:  
-"Or am I more than my physical body?" So when you get to that point, which is like the gravity well for timelines, the only thing that matters is how far somebody has come with their soul development. But at that point, you know, time is linear in the sense that when you hit that point, you can't turn back. This energy comes out of the sun, kind of like the coronal mass ejection that missed us recently. You know, when the final one hits us, let's not forget that in 1989 we had one that was 300% less powerful than the one that just went by, and that deviated the Earth's magnetic field by eight degrees, and it collapsed the Canadian power grid.
+"Or am I more than my physical body?" So when you get to that point, which is like the gravity well for timelines, the only thing that matters is how far somebody has come with their soul development. But at that point, you know, time is linear in the sense that when you hit that point, you can't turn back. This energy comes out of the sun, kind of like the coronal mass ejection that missed us recently. You know, when the final one hits us, let's not forget that in 1989 we had one that was 300% less powerful than the one that just went by, and that deviated the Earth's magnetic field by 8 degrees, and it collapsed the Canadian power grid.
 
 [02:40:25] Art Bell:  
 Yes.

@@ -580,7 +580,7 @@ And I believe that I was called when I was six years old to serve the Lord.
 Okay.
 
 [00:41:52] Caller 12 (Sharon):  
-I'm now sixty years old.
+I'm now 60 years old.
 
 [00:41:55] Art Bell:  
 And how have you done?

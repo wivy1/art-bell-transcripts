@@ -1004,7 +1004,7 @@ Now, there are a number of reasons, and one is, as you just said, maybe the pers
 Boy, I'll tell you, Dianne. I can underscore that one for you. I've been in this grief process now a little bit over a month, and I've never felt anything like it in my whole life. It's actually, it's not just mental; it's physical. My God, physical things happen to you when you grieve really hard. I mean, your vision will blur. Weird things happen to you in this process. It of course, the mind has great control over the body. We all know that, and believe me, in a situation like that, kind of serious grieving, your mind or something imposes physical problems on you as a result of it losing weight, just all kinds of things.
 
 [01:13:33] Dianne Arcangel:  
-Absolutely. Art. In fact, I wrote about that in Life After Loss. The minute we get the message that our loved one has died, there is a chemical release in the brain that circulates through our entire body. Really, it's the same thing as a physical hit. The people ask me all the time, "Can you help me? Can you give me advice?" I'm not an advice giver. The number one thing I do say, though, is you must drink at least eight ounces of water every hour.
+Absolutely. Art. In fact, I wrote about that in Life After Loss. The minute we get the message that our loved one has died, there is a chemical release in the brain that circulates through our entire body. Really, it's the same thing as a physical hit. The people ask me all the time, "Can you help me? Can you give me advice?" I'm not an advice giver. The number one thing I do say, though, is you must drink at least 8 ounces of water every hour.
 
 [01:14:04] Art Bell:  
 Every hour, 8 ounces.

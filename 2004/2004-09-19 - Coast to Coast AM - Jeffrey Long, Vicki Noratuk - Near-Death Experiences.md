@@ -1403,7 +1403,7 @@ How something could be built without nails, and I knew that he was a carpenter, 
 Yeah, good question. Did you get the answer?
 
 [01:42:13] Vicki Noratuk:  
-Yes, I knew it then. I didn't bring the knowledge back with me, but I remember having it. And I told him that I didn't want to leave him, and I didn't want to leave the knowledge. But he told me that I would have it again someday when I came back, when it was my time. But that this was not my time. Then he said, "First, watch this," and he showed me a review of my entire life from my birth up until the car crash when I was twenty-two years old. And in that, I experienced not only my own emotions but everyone else's.
+Yes, I knew it then. I didn't bring the knowledge back with me, but I remember having it. And I told him that I didn't want to leave him, and I didn't want to leave the knowledge. But he told me that I would have it again someday when I came back, when it was my time. But that this was not my time. Then he said, "First, watch this," and he showed me a review of my entire life from my birth up until the car crash when I was 22 years old. And in that, I experienced not only my own emotions but everyone else's.
 
 [01:42:48] Art Bell:  
 Yes, I've heard this.

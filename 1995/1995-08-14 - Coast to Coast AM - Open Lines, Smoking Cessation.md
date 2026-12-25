@@ -137,7 +137,7 @@ No, actually, I can't remember. Not that great. But anyway, you had a twenty-one
 Yes.
 
 [00:26:25] Caller 2 (Sean):  
-Well, I'm twenty-five years old and a military brat, and I used to live in Japan for three and a half years.
+Well, I'm 25 years old and a military brat, and I used to live in Japan for three and a half years.
 
 [00:26:31] Art Bell:  
 Right.
@@ -1219,7 +1219,7 @@ But let's see. Gosh, there's something.
 I you know I wonder. I vacillate. I mean, I want to quit, and but then do I really?
 
 [01:19:24] Caller 18:  
-Yeah, this is true. I think everybody does deep down, but it's just one. I see. I was the person in my family. They never expected to smoke. I mean, everybody in my family smoked. I'm the middle. My sister started smoking at like nine, which was horrible. And I mean, it was. I was the kid that when we went on car rides, you couldn't smoke in the car. I would just get clogged up. "So he's never going to smoke. We don't have to worry about him." But about the age of sixteen, when I first experienced my first few beers, it became a little easier.
+Yeah, this is true. I think everybody does deep down, but it's just one. I see. I was the person in my family. They never expected to smoke. I mean, everybody in my family smoked. I'm the middle. My sister started smoking at like nine, which was horrible. And I mean, it was. I was the kid that when we went on car rides, you couldn't smoke in the car. I would just get clogged up. "So he's never going to smoke. We don't have to worry about him." But about the age of 16, when I first experienced my first few beers, it became a little easier.
 
 [01:19:59] Art Bell:  
 Well, eventually, I think all smokers are going to be ethnically cleansed.
@@ -1879,7 +1879,7 @@ And there, I had a lot to say.
 But I mean, well, then I guess to get a little deep, I don't mean to insult your integrity or anything, but I really want to kind of get a feel as to how you feel about the whole trial in general. I mean, myself, I think it was absolute garbage, and I mean, if people are to believe this, I mean that's just an absolute insult from this total- totalitarianism-headed government. And I just can't believe what they're putting on us. I mean, it's just all around us- from Waco to Watergate to Whitewater. I mean, just it's everywhere, and I'm appalled at this. But I really respect the show, and I just- I want to hear-
 
 [01:49:57] Art Bell:  
-Well, as I said, sir, I had a lot to say when the judge levied the penalties. You don't recall the way it occurred. The day of the judgment, the final judge supposedly the final judgment in the Waco trials, the penalty was not going to be that harsh. It was days after that, with some kind of cooked charge, that the judge rendered what was it, twenty or thirty years, in prison for them. So it was cooked, and I complained bitterly about it then and now, but not immediately at the day of the trial. You've got to recall the chronology. First-time caller line, you're on the air. No, you're not. You are but a click in the night. East of the Rockies. You're on the air.
+Well, as I said, sir, I had a lot to say when the judge levied the penalties. You don't recall the way it occurred. The day of the judgment, the final judge supposedly the final judgment in the Waco trials, the penalty was not going to be that harsh. It was days after that, with some kind of cooked charge, that the judge rendered what was it, 20 or 30 years, in prison for them. So it was cooked, and I complained bitterly about it then and now, but not immediately at the day of the trial. You've got to recall the chronology. First-time caller line, you're on the air. No, you're not. You are but a click in the night. East of the Rockies. You're on the air.
 
 [01:50:48] Caller 29 (Janet):  
 Hi. Good morning, Art.
@@ -3022,7 +3022,7 @@ He saw. He saw.
 Wow.
 
 [02:38:44] Caller 42:  
-Now he's in his 90s, and I'm asking him about it with all the recent flap. Nobody was more pragmatic than my father. I mean, he was he was an agnostic. He was a scientist. He did not believe in little green men from Mars, quote, unquote. These beings were non-human. He said they were the size of twelve-year-olds. He said they were asexual. He believed they were clones.
+Now he's in his 90s, and I'm asking him about it with all the recent flap. Nobody was more pragmatic than my father. I mean, he was he was an agnostic. He was a scientist. He did not believe in little green men from Mars, quote, unquote. These beings were non-human. He said they were the size of 12-year-olds. He said they were asexual. He believed they were clones.
 
 [02:39:14] Art Bell:  
 Boy, that's an awful lot like the photos we've got. I've got to run, ma'am. Thank you very much for the call.

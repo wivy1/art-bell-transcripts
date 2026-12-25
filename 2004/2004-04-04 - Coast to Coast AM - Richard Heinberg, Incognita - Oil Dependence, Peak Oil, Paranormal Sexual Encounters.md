@@ -326,7 +326,7 @@ I want to know how I can get a copy of your new book.
 I don't have a new book. What do you mean, new book? Well,
 
 [00:33:10] Caller 4 (Jeff):  
-Wait a minute. Let me. The art of antennas. You know, where you have the texts that have arcs from and sparks from their Achilles' heels, ten feet in the air, and what you're doing with that, and how you can bring hams back to the youth.
+Wait a minute. Let me. The art of antennas. You know, where you have the texts that have arcs from and sparks from their Achilles' heels, 10 feet in the air, and what you're doing with that, and how you can bring hams back to the youth.
 
 [00:33:23] Art Bell:  
 Right. What I'm going to do is I'm going to I'm not going to write a book. Thank you very much. I've got four of those under my belt. Well, I may write another one someday. If I do, I'll give you a hint. It's going to be about time travel. I'm pretty hot on that. But with regard to the antenna, I'm going to put up a website, the old `artbell.com` URL I retain, and I'm going to put something fairly comprehensive up there as soon as I find the right person to host it for me. I don't know anything about HTML. I'm fairly computer savvy, actually, but I've never, you know, bothered to learn about HTML, and I'm not sure I want to. So, I'm waiting until I get the right offer, and then I'll put up a website. International line, you're on the air. Hi. Hello. Hi. Hello.

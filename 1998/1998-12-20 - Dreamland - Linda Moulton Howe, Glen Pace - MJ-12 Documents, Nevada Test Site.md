@@ -62,7 +62,7 @@ This is about 1952. And so the next day it come out in the newspaper that this w
 Did you ever see anything there that was a crash?
 
 [00:08:31] Glen Pace (recording):  
-We didn't see the crash, no. They had already taken it away. So, then I got married, I got in the music business and got married and was working in Albuquerque for Limbaugh Aerial Photography and a friend of mine named Rufus Layne Baughn III, which I have also tried to find in the last fifteen or twenty years and I can't find Rufus anywhere. You'll understand why I want to find him in a little bit. Through a friend of his, he got an interview with LRL photography department.
+We didn't see the crash, no. They had already taken it away. So, then I got married, I got in the music business and got married and was working in Albuquerque for Limbaugh Aerial Photography and a friend of mine named Rufus Layne Baughn III, which I have also tried to find in the last 15 or 20 years and I can't find Rufus anywhere. You'll understand why I want to find him in a little bit. Through a friend of his, he got an interview with LRL photography department.
 
 [00:09:07] Linda Moulton Howe (recording):  
 Livermore Research Labs?

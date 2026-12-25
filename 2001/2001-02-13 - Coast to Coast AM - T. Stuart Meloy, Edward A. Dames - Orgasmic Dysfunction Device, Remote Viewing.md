@@ -353,7 +353,7 @@ When she wasn't improved from her pain, and she'd done well before. We knew the 
 Aha.
 
 [00:26:47] T. Stuart Meloy:  
-And she was very cagey about undergoing that, and I'd say it took about twenty to thirty minutes before finally grasped that oh, there's some other kind of stimulation. She wasn't really willing to give that up either.
+And she was very cagey about undergoing that, and I'd say it took about 20 to 30 minutes before finally grasped that oh, there's some other kind of stimulation. She wasn't really willing to give that up either.
 
 [00:26:59] Art Bell:  
 I see. Wouldn't you want a second set of electrodes?

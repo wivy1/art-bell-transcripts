@@ -165,7 +165,7 @@ Yeah, I had no idea.
 You get there and then what?
 
 [00:25:15] Greg Williams:  
-Well, we went on about an hour or two trip up the mountains, and then they found a. They split us up. I never saw the cab driver or my friend. His name was Remy. Never saw them during the first eleven or twelve days that I was there.
+Well, we went on about an hour or two trip up the mountains, and then they found a. They split us up. I never saw the cab driver or my friend. His name was Remy. Never saw them during the first 11 or 12 days that I was there.
 
 [00:25:32] Art Bell:  
 How long were you there altogether?
@@ -441,7 +441,7 @@ A lot I'm leaving out, but just the gist of it is that was the last time I saw h
 Even a fourth ain't bad.
 
 [00:47:25] Caller 1 (Kate):  
-Even a fourth ain't bad. And so I was being a you know a smart person. I won't say that on the air, but I said, "Did this creature like strawberry milkshakes?" Like we all heard about. And his face softened as though he was remembering a memory that actually made him happy. And he blinked once. And my zinger, you know, we all have our intuition. Well, I call mine my zinger, and my zinger went off, and I knew this man was there. I knew he was telling the truth, and I knew this man was scared. I never saw him again after that day. To get the story going, during this next six months, various animals were found out in Inyokern, which is west of China Lake by about excuse me about eight miles.
+Even a fourth ain't bad. And so I was being a you know a smart person. I won't say that on the air, but I said, "Did this creature like strawberry milkshakes?" Like we all heard about. And his face softened as though he was remembering a memory that actually made him happy. And he blinked once. And my zinger, you know, we all have our intuition. Well, I call mine my zinger, and my zinger went off, and I knew this man was there. I knew he was telling the truth, and I knew this man was scared. I never saw him again after that day. To get the story going, during this next six months, various animals were found out in Inyokern, which is west of China Lake by about excuse me about 8 miles.
 
 [00:48:21] Art Bell:  
 Yes.
@@ -687,7 +687,7 @@ Yeah.
 And you were how old?
 
 [01:01:47] Caller 2:  
-I was twenty-four. Wait, twenty. I guess it's more than ten years. I was about twenty-six years old.
+I was twenty-four. Wait, twenty. I guess it's more than ten years. I was about 26 years old.
 
 [01:01:55] Art Bell:  
 Twenty-six years old. And what was your condition that you were ready to make a deal?
@@ -1008,7 +1008,7 @@ Yes, I wasn't even conscious of missing time because I never felt so alive and e
 And so you think on the one hand you saw what you wanted to see, you wanted something like this to happen, but you maintain that it was very real, nevertheless.
 
 [01:17:17] Caller 3 (Bill):  
-Yes. In other words, I had always wished I was seeing a UFO, never realizing. And this was on a cloud. This was on the day there wasn't a cloud in the sky. So the next day, 9:30 in the morning, we're heading back. You know, we joked around about aliens cutting this thing down, half believing, half joking. You know. So when we're heading back to New York City, my brother and his wife were in our own car. We had a CB hookup between us. We were five miles outside of the town of Parsons in West Virginia on Route 19, heading north, going back to New York, Long Island.
+Yes. In other words, I had always wished I was seeing a UFO, never realizing. And this was on a cloud. This was on the day there wasn't a cloud in the sky. So the next day, 9:30 in the morning, we're heading back. You know, we joked around about aliens cutting this thing down, half believing, half joking. You know. So when we're heading back to New York City, my brother and his wife were in our own car. We had a CB hookup between us. We were 5 miles outside of the town of Parsons in West Virginia on Route 19, heading north, going back to New York, Long Island.
 
 [01:17:55] Art Bell:  
 Yes.
@@ -1032,7 +1032,7 @@ And I could tell it was spinning from the turning of the clouds, like a storm ri
 Okay, we're kind of short on time here, so -
 
 [01:19:52] Caller 3 (Bill):  
-Okay. And so my brother had binoculars. He said he saw leading windows on the side. What happened is we continue on our trip. We go into Maryland, nineteen. I look to my right. I see this little pea shaped thing coming again, and all of a sudden it increased to the size of a golf ball, and I noticed it didn't have a 3D look to it, and if you draw a circle like five feet in diameter, it was shimmering. So I said to myself, "This is like a projected image, a manipulated image." So I get out of the car. I have the camcorder. I turn to my left and I'm looking at a UFO across the road, the size of a VW. It was a metallic brown. I could see dark windows on it, and I couldn't tell if it was spinning.
+Okay. And so my brother had binoculars. He said he saw leading windows on the side. What happened is we continue on our trip. We go into Maryland, nineteen. I look to my right. I see this little pea shaped thing coming again, and all of a sudden it increased to the size of a golf ball, and I noticed it didn't have a 3D look to it, and if you draw a circle like 5 feet in diameter, it was shimmering. So I said to myself, "This is like a projected image, a manipulated image." So I get out of the car. I have the camcorder. I turn to my left and I'm looking at a UFO across the road, the size of a VW. It was a metallic brown. I could see dark windows on it, and I couldn't tell if it was spinning.
 
 [01:20:41] Art Bell:  
 Well, that's pretty close up. So you got this on film?
@@ -2859,7 +2859,7 @@ I made it at the young age and went through satanic sacraments to lock it in. An
 How old were you? Wait a minute! How old were you when you made your deal?
 
 [02:52:02] Caller 19:  
-The first time that they came out, I was under the age of twelve.
+The first time that they came out, I was under the age of 12.
 
 [02:52:08] Art Bell:  
 Under the age of twelve-that's a little early. Maybe even not legally old enough to.
@@ -2868,13 +2868,13 @@ Under the age of twelve-that's a little early. Maybe even not legally old enough
 Not man's law, sir. God's law. At the age of 12, the agreements that you make between God and or the devil gives you a trend.
 
 [02:52:23] Art Bell:  
-Oh, is that really the age of consent? As far as God and the devil are concerned, twelve years old, and boom-you can make a deal.
+Oh, is that really the age of consent? As far as God and the devil are concerned, 12 years old, and boom-you can make a deal.
 
 [02:52:30] Caller 19:  
 The age of reckoning.
 
 [02:52:31] Art Bell:  
-The age of reckoning. Twelve years of age. Wow! I would have thought quite a bit older. I mean, there are some twelve-year-olds that, yes, might be able to be legitimately making a deal with one of the two of them, but most twelve-year-olds, no.
+The age of reckoning. Twelve years of age. Wow! I would have thought quite a bit older. I mean, there are some 12-year-olds that, yes, might be able to be legitimately making a deal with one of the two of them, but most 12-year-olds, no.
 
 [02:52:43] Caller 19:  
 Well, about 100 years ago, a man was being married at the age of 12, too. So-

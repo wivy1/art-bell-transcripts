@@ -2195,7 +2195,7 @@ Oh, wait a minute. War on drugs. War on drugs. Let me tell you about war on drug
 No, tell me what your point is, Dirk. We only have a few minutes here. What's your point? Yeah, I do. I do agree, Dirk.
 
 [01:47:50] Caller 20 (Dirk):  
-I'm trying to make a point here. Please. War on drugs. Okay. You got a woman that saves $1,200 to take her children to the mouse house in Florida. She's driving along 95 in Georgia. She may be going three miles over the limit. State trooper pulls her over, openly searches her, doesn't have a warrant, searches her, searches her car, finds $1,200 cash. She tells them they're going to the mouse house for their vacation. The children say, "Yeah, yeah, we're going to see Mickey." The cop takes her money, leaves her and the children standing on the side of the road, and confiscates her car. War on drugs. She's going to Florida to buy drugs.
+I'm trying to make a point here. Please. War on drugs. Okay. You got a woman that saves $1,200 to take her children to the mouse house in Florida. She's driving along 95 in Georgia. She may be going 3 miles over the limit. State trooper pulls her over, openly searches her, doesn't have a warrant, searches her, searches her car, finds $1,200 cash. She tells them they're going to the mouse house for their vacation. The children say, "Yeah, yeah, we're going to see Mickey." The cop takes her money, leaves her and the children standing on the side of the road, and confiscates her car. War on drugs. She's going to Florida to buy drugs.
 
 [01:48:33] Art Bell:  
 What does that have to do?

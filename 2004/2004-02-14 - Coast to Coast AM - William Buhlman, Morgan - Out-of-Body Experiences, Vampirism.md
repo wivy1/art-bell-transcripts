@@ -579,7 +579,7 @@ This part of the show, listen online with Streamlink. Log on to `coasttocoastam.
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:30] Art Bell:  
-Even though I've been having a little fun with Morgan, Morgan is a to read from his email again a blood-drinking, casket-sleeping vampire. And you know, in the first half hour of calling Morgan, I began to get the idea that no, Morgan isn't kidding. He really is this. He's got plans to be buried five feet down with a little straw going up to take air, so he can really get the feel of the dirt. Anyway, Morgan's vampire, and we'll be right back with him.
+Even though I've been having a little fun with Morgan, Morgan is a to read from his email again a blood-drinking, casket-sleeping vampire. And you know, in the first half hour of calling Morgan, I began to get the idea that no, Morgan isn't kidding. He really is this. He's got plans to be buried 5 feet down with a little straw going up to take air, so he can really get the feel of the dirt. Anyway, Morgan's vampire, and we'll be right back with him.
 
 [00:24:12] Art Bell:  
 Once again, Morgan. All right, Morgan.

@@ -131,7 +131,7 @@ You just felt strange, yeah. in all the time, how long ago did that occur now?
 This has been probably oh, I'd say about ten, twelve years ago.
 
 [00:04:57] Art Bell:  
-Ten or twelve years ago, and in all the time since then, nothing has occurred to you further to explain how you lost three days.
+10 or 12 years ago, and in all the time since then, nothing has occurred to you further to explain how you lost three days.
 
 [00:05:08] Robert Bodell:  
 No, it's a total mystery.
@@ -1043,7 +1043,7 @@ Okay. I'm calling from L.A.
 Much better.
 
 [01:08:54] Caller 8:  
-About ten or fifteen minutes ago, someone called in about these these five or six saboteurs that landed.
+About 10 or 15 minutes ago, someone called in about these these five or six saboteurs that landed.
 
 [01:09:01] Art Bell:  
 Yes.

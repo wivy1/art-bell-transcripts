@@ -465,7 +465,7 @@ Hey Art, this is Chris in Tennessee.
 Hey Chris.
 
 [00:30:11] Caller 11 (Chris):  
-Hey, I just wanted to respond to the caller who was asking about the salvia. I believe that salvia divinorum is an actually naturally occurring a plant that the most potent psychedelic, naturally occurring psychedelic on Earth, and my Mayans, I think, in the Mexicans have used it the shamans for centuries, and I would relate it to like a DMT experience. It's kind of short lived, but very potent. You know, ten or fifteen minutes.
+Hey, I just wanted to respond to the caller who was asking about the salvia. I believe that salvia divinorum is an actually naturally occurring a plant that the most potent psychedelic, naturally occurring psychedelic on Earth, and my Mayans, I think, in the Mexicans have used it the shamans for centuries, and I would relate it to like a DMT experience. It's kind of short lived, but very potent. You know, 10 or 15 minutes.
 
 [00:30:44] Art Bell:  
 Is it, as he suggested, legal to sell over the counter now?

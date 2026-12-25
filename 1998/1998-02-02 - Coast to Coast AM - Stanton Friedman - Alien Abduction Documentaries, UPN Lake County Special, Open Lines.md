@@ -1400,7 +1400,7 @@ Now, if we put anywhere near that effort into sort of a grand jury on UFOs, we'd
 Well, if you were to try to blow the lid off of all of this, Stan, how would you do it? You talk about the cosmic conspiracy.
 
 [02:11:48] Stanton Friedman:  
-Cosmic. But the fact that there's a new Executive Order 12958 that makes it harder to keep old stuff classified, stuff more than twenty five years old, unless the agencies will all be declassified. More than twenty-five years old, and April of two thousand. I know it is a week. Would you believe? And you know, so I'm an optimist on that. What I would do would be to go through the old stuff, hire a group of people to do it. You know, the Washington Post was using. I'm told 16 people full time when they blew the lid off the political Watergate, going through financial records, phone call lists. You know, all that sort of stuff. Well, we're dealing with the same thing. I was going to say last year, but in 1996, 195 million pages were declassified.
+Cosmic. But the fact that there's a new Executive Order 12958 that makes it harder to keep old stuff classified, stuff more than 25 years old, unless the agencies will all be declassified. More than 25 years old, and April of two thousand. I know it is a week. Would you believe? And you know, so I'm an optimist on that. What I would do would be to go through the old stuff, hire a group of people to do it. You know, the Washington Post was using. I'm told 16 people full time when they blew the lid off the political Watergate, going through financial records, phone call lists. You know, all that sort of stuff. Well, we're dealing with the same thing. I was going to say last year, but in 1996, 195 million pages were declassified.
 
 [02:12:37] Art Bell:  
 Wow.
@@ -1919,7 +1919,7 @@ Okay, thanks.
 Take care. This really is getting serious, Stan. There is something changing with regard to our climate. I don't think there's any question about it anymore.
 
 [02:57:30] Stanton Friedman:  
-Yeah, the jet stream is in a different place, and you know what we talk about is hundred-year events, you know, or five hundred-year floods or whatever. Right. The ice storm back here in Quebec and in Maine and New York and so forth. The maple trees, everybody lost their maple trees. You know where they tap them for maple syrup, right? We were talking thousands of trees, and six inches of ice enough to knock down to over what do you call just metal strips and building a big tower, and the lines go across. Loads of them, because it was so much ice. We're talking six inches.
+Yeah, the jet stream is in a different place, and you know what we talk about is hundred-year events, you know, or five hundred-year floods or whatever. Right. The ice storm back here in Quebec and in Maine and New York and so forth. The maple trees, everybody lost their maple trees. You know where they tap them for maple syrup, right? We were talking thousands of trees, and 6 inches of ice enough to knock down to over what do you call just metal strips and building a big tower, and the lines go across. Loads of them, because it was so much ice. We're talking 6 inches.
 
 [02:58:13] Art Bell:  
 Well, I had, and had is the proper way to put it. An affiliate in Quebec, their tower iced up and came down on top of itself, and we're now on a different affiliate temporarily in Quebec. So the damage was just stupendous, things are really changing. It's frightening. Wildcard line, you're on the air with Stanton Friedman.

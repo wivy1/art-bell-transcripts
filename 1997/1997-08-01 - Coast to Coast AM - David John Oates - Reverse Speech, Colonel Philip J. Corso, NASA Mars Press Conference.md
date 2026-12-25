@@ -482,7 +482,7 @@ Right.
 Babbling baby talk.
 
 [00:36:49] David John Oates:  
-Yeah, and I'm very close to my kids. I know people probably don't know. I've got twin daughters, and they are now ten years old. I've raised them by myself since they were three years of age. So we have a very close bond. Actually, quite fascinating. They're completely opposite from each other. One is tall and skinny and brunette, and the other is short and plump and blonde.
+Yeah, and I'm very close to my kids. I know people probably don't know. I've got twin daughters, and they are now 10 years old. I've raised them by myself since they were three years of age. So we have a very close bond. Actually, quite fascinating. They're completely opposite from each other. One is tall and skinny and brunette, and the other is short and plump and blonde.
 
 [00:37:15] Art Bell:  
 Really?

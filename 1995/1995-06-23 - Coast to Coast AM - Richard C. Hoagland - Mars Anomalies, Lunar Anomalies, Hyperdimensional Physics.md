@@ -2904,13 +2904,13 @@ But there is now overwhelming evidence. I mean, every new picture, every new com
 All right. So now that brings us to Clementine. They did the mission. Yep. It was a sort of a budget mission. But well,
 
 [02:37:23] Richard C. Hoagland:  
-Before we leap to Clementine, let me let me finish off with NASA because we had in the '60s unmanned missions. We looked at a lot of that data, and overwhelmingly, from Surveyor, Lunar Orbiter, and those missions, this stuff is there. Then we come to Apollo. Now, you asked me earlier, how do I know that somebody was hiding this? Because if we had sent Apollo in the blind, my friend, we would have killed all those astronauts. You can't orbit sixty miles up amid structures that are sixty miles tall and not get killed. You crash unless you know where they are.
+Before we leap to Clementine, let me let me finish off with NASA because we had in the '60s unmanned missions. We looked at a lot of that data, and overwhelmingly, from Surveyor, Lunar Orbiter, and those missions, this stuff is there. Then we come to Apollo. Now, you asked me earlier, how do I know that somebody was hiding this? Because if we had sent Apollo in the blind, my friend, we would have killed all those astronauts. You can't orbit 60 miles up amid structures that are 60 miles tall and not get killed. You crash unless you know where they are.
 
 [02:37:55] Art Bell:  
 You crash.
 
 [02:37:56] Richard C. Hoagland:  
-Yes. You crash. Now, in the Lunar Module pictures that we have now from Apollo 10, they were down at ten miles. We're seeing stuff around the Lunar Module in the photographs at ten miles. I was able to show some laser data from Clementine applied to the Apollo imagery over Sinus Medii from Apollo 10 that shows this stuff sticking up in front of the command of the lunar module orbit at the orbit of the lunar module. So when Tom Stafford and Gene Cernan on the open radio loop said back in May 1969, as I stood on the floor of the studio at CBS next to Walter Cronkite, and he said over the live air-to-ground, "Boy, we're really down among them."
+Yes. You crash. Now, in the Lunar Module pictures that we have now from Apollo 10, they were down at 10 miles. We're seeing stuff around the Lunar Module in the photographs at 10 miles. I was able to show some laser data from Clementine applied to the Apollo imagery over Sinus Medii from Apollo 10 that shows this stuff sticking up in front of the command of the lunar module orbit at the orbit of the lunar module. So when Tom Stafford and Gene Cernan on the open radio loop said back in May 1969, as I stood on the floor of the studio at CBS next to Walter Cronkite, and he said over the live air-to-ground, "Boy, we're really down among them."
 
 [02:38:37] Art Bell:  
 Yep.

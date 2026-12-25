@@ -656,7 +656,7 @@ No, no, it's gone. It's completely gone.
 How old are you?
 
 [00:54:56] Gabriel:  
-At this particular moment, I am just below the age of twenty-five.
+At this particular moment, I am just below the age of 25.
 
 [00:55:02] Art Bell:  
 How long have you been doing the kind of work you do?

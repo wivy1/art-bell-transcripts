@@ -937,7 +937,7 @@ And I just stayed at it and stayed at it until I finally accomplished something.
 I take it for you. This probably began as a child. Most people who are inventors are doers of different things, and so it must have started as a child. I mean, I'm sure you were ripping stuff apart as a kid, weren't you?
 
 [00:59:11] Tom Kasmer:  
-I had an uncle who had all sorts of goodies in his basement, clocks and radios and all that sort of thing. I would talk him out of something and carry it to my mother's house, about three miles away. And I would go out, go out and back in the chicken coop, which was no longer occupied by the chickens. And I had my lab set up
+I had an uncle who had all sorts of goodies in his basement, clocks and radios and all that sort of thing. I would talk him out of something and carry it to my mother's house, about 3 miles away. And I would go out, go out and back in the chicken coop, which was no longer occupied by the chickens. And I had my lab set up
 
 [00:59:32] Art Bell:  
 On. I would work on. Your lab, huh? Really? No, no large explosions and craters. No,
@@ -1957,7 +1957,7 @@ Not a bit. Not a bit. Hey, you're talking about nine eleven.
 Yes.
 
 [01:56:39] Caller 12 (Mark):  
-I'm forty years old, okay? And a buddy of mine he's sixty two. And 104.7 here ran a really good tribute for nine eleven. It was hard to listen to. Was that good?
+I'm 40 years old, okay? And a buddy of mine he's sixty two. And 104.7 here ran a really good tribute for nine eleven. It was hard to listen to. Was that good?
 
 [01:56:54] Art Bell:  
 Yeah.

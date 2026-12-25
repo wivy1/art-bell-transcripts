@@ -440,7 +440,7 @@ This is Olin in Culver City, California.
 Hello, Olin.
 
 [00:35:10] Caller 9 (Olin):  
-Hello there. If the solar mass ejections cannot go through five feet of dirt, but the mass ejections are reducing the Earth's magnetic field. Then perhaps the orbiting charged particles in the Van Allen belts are getting blown away, and the Van Allen belts are what's generating the magnetic field. So I think that if it's true that our shields are being blown down each time a mass ejection hits them,
+Hello there. If the solar mass ejections cannot go through 5 feet of dirt, but the mass ejections are reducing the Earth's magnetic field. Then perhaps the orbiting charged particles in the Van Allen belts are getting blown away, and the Van Allen belts are what's generating the magnetic field. So I think that if it's true that our shields are being blown down each time a mass ejection hits them,
 
 [00:35:41] Art Bell:  
 Well, now I'm not sure that's fair. Right now our shields are doing just spiffy. I mean, they do get compressed a little when they get hit by a CME, but they rebound like a rubber ball. So so far so good. You know, this is just one of those things where it could happen if we had a tremendous number just battering it again and again and again. We're not there right now, so don't sweat it.

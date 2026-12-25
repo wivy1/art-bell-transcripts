@@ -350,7 +350,7 @@ Other people in the in the encounter experience have had this. He talks about it
 Same vision, different words.
 
 [00:35:23] Whitley Strieber:  
-Same vision, different words. We're we're coming. We're we're getting somewhere, and I am not at all pessimistic about the human race. I think that the old the old car is going to shake and rattle a lot in the next twenty five or thirty years. But this is a case of someone being born here, not somebody dying.
+Same vision, different words. We're we're coming. We're we're getting somewhere, and I am not at all pessimistic about the human race. I think that the old the old car is going to shake and rattle a lot in the next 25 or 30 years. But this is a case of someone being born here, not somebody dying.
 
 [00:35:46] Art Bell:  
 Well, having said all that, there are people like Scallion, as you know, who predict earth changes that they too say could be very positive out on the other end. But along the way, all that shaking is going to cause a lot of human misery. So. Well,
@@ -578,7 +578,7 @@ Well, I met him a few weeks ago, and he turns out to be really brilliant. Oh man
 That's right.
 
 [00:52:29] Whitley Strieber:  
-That that the the methodology by which the pyramid of Giza was built is unknown. That the means by which the sarcophagus in that pyramid was was hollowed out, they used a drill press with an eight ton weight to core that sarcophagus. We've got the cores. The angle of declension on those cores indicates the presence of an eight ton drill press. There's a big problem with that. This was this was an early Iron Age thing. They did not know how to make any any kind of metal that could withstand an eight ton press against granite.
+That that the the methodology by which the pyramid of Giza was built is unknown. That the means by which the sarcophagus in that pyramid was was hollowed out, they used a drill press with an 8 ton weight to core that sarcophagus. We've got the cores. The angle of declension on those cores indicates the presence of an 8 ton drill press. There's a big problem with that. This was this was an early Iron Age thing. They did not know how to make any any kind of metal that could withstand an 8 ton press against granite.
 
 [00:53:08] Art Bell:  
 So really, a lot of what he says underscores a lot of what you're saying, and vice versa. Oh

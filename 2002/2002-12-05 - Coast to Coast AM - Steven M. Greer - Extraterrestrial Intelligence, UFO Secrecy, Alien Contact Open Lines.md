@@ -982,7 +982,7 @@ All right. I hope you're feeling better.
 Yes, sir.
 
 [01:29:31] Caller 8:  
-That's great. Yes, I definitely had contact, and when this was, as a matter of fact, started when I was young, when I was about ten years old. But the most recent contact that really meant the most to me was in 1974, between the years of 1974 and 1979.
+That's great. Yes, I definitely had contact, and when this was, as a matter of fact, started when I was young, when I was about 10 years old. But the most recent contact that really meant the most to me was in 1974, between the years of 1974 and 1979.
 
 [01:29:53] Art Bell:  
 Huh.
@@ -1036,7 +1036,7 @@ Actually, what happened was I was getting ready to play. We were playing outside
 How do you know it was extraterrestrial?
 
 [01:31:52] Caller 8:  
-How do you know? Well, because okay, all right, here it is, and I'll send you a drawing of this thing because it was, and I've studied biology and zoology and everything too. The little thing, about two inches long, landed on my hand and looked at me with a porpoise kind of a face, and it looked like a cross between a lizard and an insect, and didn't have any wings, and it had eight legs. Each of its eight legs had a little frog finger, like on the end of its leg, and here's this little thing. At first, I thought it was a dragonfly or a butterfly. I was looking at it out of my peripheral vision. Okay, then I looked at it, and it was sitting on my thumb. This is-I swear to God, this is the truth. Looking at me, and it had a beautiful opalescent color all over its whole body. It was about 15 different colors at the same time. Had a porpoise-like face with a benevolent little eye. Looked at me and smiled. I swear to God, looked at me with one eye and then the other. Because imagine, like a head, like a porpoise. A little.
+How do you know? Well, because okay, all right, here it is, and I'll send you a drawing of this thing because it was, and I've studied biology and zoology and everything too. The little thing, about 2 inches long, landed on my hand and looked at me with a porpoise kind of a face, and it looked like a cross between a lizard and an insect, and didn't have any wings, and it had eight legs. Each of its eight legs had a little frog finger, like on the end of its leg, and here's this little thing. At first, I thought it was a dragonfly or a butterfly. I was looking at it out of my peripheral vision. Okay, then I looked at it, and it was sitting on my thumb. This is-I swear to God, this is the truth. Looking at me, and it had a beautiful opalescent color all over its whole body. It was about 15 different colors at the same time. Had a porpoise-like face with a benevolent little eye. Looked at me and smiled. I swear to God, looked at me with one eye and then the other. Because imagine, like a head, like a porpoise. A little.
 
 [01:32:43] Art Bell:  
 This is a little tiny thing, then.

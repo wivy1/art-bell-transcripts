@@ -2111,7 +2111,7 @@ Well, Hawass is part of a larger picture.
 And you think Hawass is connected to our country and that our country has been using Hawass to obtain material that's been driving the NASA agenda?
 
 [02:47:40] Richard C. Hoagland:  
-Remember, we have gotten this pattern going back thirty or forty years. We find a stunning Egyptian pattern in a NASA space program where it should not exist.
+Remember, we have gotten this pattern going back 30 or 40 years. We find a stunning Egyptian pattern in a NASA space program where it should not exist.
 
 [02:47:53] Larry Hunter:  
 Well, one of my sources informed me that of the items that were in the room that Hawass seems to always say is not there.

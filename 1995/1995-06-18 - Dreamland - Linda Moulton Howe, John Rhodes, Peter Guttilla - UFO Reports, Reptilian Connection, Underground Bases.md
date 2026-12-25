@@ -984,7 +984,7 @@ But I believe all religions must, as a basic tenet, have a past history and a fu
 Right, absolutely, for us for us to have hope.
 
 [01:28:46] Art Bell:  
-Indeed, John. Hold on, just one moment. We'll be right back to you. Okay, I- John, I'm telling you, we're getting- I've got so many faxes here, I could never get to them all. Here is one that says, “Reptilian experience by a ten-year-old. The following abduction experience by my ten-year-old son had Greys showing my son reptilians.” Now there's much too much. This is from Maui, Hawaii, and there's much too much for me to go into here. But with all of this contact and all of this interest, John, I'm going to ask that you again please give out the telephone number and address, would you?
+Indeed, John. Hold on, just one moment. We'll be right back to you. Okay, I- John, I'm telling you, we're getting- I've got so many faxes here, I could never get to them all. Here is one that says, “Reptilian experience by a ten-year-old. The following abduction experience by my 10-year-old son had Greys showing my son reptilians.” Now there's much too much. This is from Maui, Hawaii, and there's much too much for me to go into here. But with all of this contact and all of this interest, John, I'm going to ask that you again please give out the telephone number and address, would you?
 
 [01:29:29] John Rhodes:  
 Absolutely, I welcome anybody to send material to me and/or just send that $10 and I'll money order a check and I'll send them a package of material.
@@ -1071,7 +1071,7 @@ Great. Okay.
 All the way out to Maui, Hawaii. You're on the air with John Rhodes. How are you doing?
 
 [01:36:41] Caller 3:  
-Hi, John. Thank you very much for the excellent information, and Art, thanks for a great program. I just wanted to mention that initially when I was listening to your show tonight, I was- my guard was up and I started resisting the potential of having any connection with reptiles, but then I remembered an experience that my ten-year-old son had just a couple years ago, and I'll quote him on it. He first of all had experience an alien abduction experience that described Greys, entities with oval dark eyes, did not blink, etc. But what it is important is these entities showed Joshua, quote, “bad aliens” that had dark skin with many small bumps on them like a reptile, and the key point is the aliens said they did not fight them with weapons or try to destroy them, but they kept them at bay with their minds.
+Hi, John. Thank you very much for the excellent information, and Art, thanks for a great program. I just wanted to mention that initially when I was listening to your show tonight, I was- my guard was up and I started resisting the potential of having any connection with reptiles, but then I remembered an experience that my 10-year-old son had just a couple years ago, and I'll quote him on it. He first of all had experience an alien abduction experience that described Greys, entities with oval dark eyes, did not blink, etc. But what it is important is these entities showed Joshua, quote, “bad aliens” that had dark skin with many small bumps on them like a reptile, and the key point is the aliens said they did not fight them with weapons or try to destroy them, but they kept them at bay with their minds.
 
 My question is, has there been any other reports that reptilians are hostile, or are they more benevolent and friendly toward the human race?
 
@@ -1292,9 +1292,9 @@ Yes, I have a friend of mine. I read a book once about underground caverns and s
 Right.
 
 [01:50:21] Caller 7:  
-And he said that with his brake lights, he's seen these two creatures. He said they were about four foot tall or something like that. He said they ran across one side of the road. He said they were like in this farmer's field, and he said they ran in like a kind of hobbling fashion. And he said they jumped, you know, across the road over to these weeds on the other side toward the cave. And he said, you know, with the brake lights, he could see them, you know.
+And he said that with his brake lights, he's seen these two creatures. He said they were about 4 foot tall or something like that. He said they ran across one side of the road. He said they were like in this farmer's field, and he said they ran in like a kind of hobbling fashion. And he said they jumped, you know, across the road over to these weeds on the other side toward the cave. And he said, you know, with the brake lights, he could see them, you know.
 
-And he said that one of them stuck his head up through the weeds, you know, looking at him. And he said it was only like forty feet away. And he said it had a large head and had large black eyes. So he said he jumped up and took off running, you know, and left the car there, you know.
+And he said that one of them stuck his head up through the weeds, you know, looking at him. And he said it was only like 40 feet away. And he said it had a large head and had large black eyes. So he said he jumped up and took off running, you know, and left the car there, you know.
 
 [01:51:03] Art Bell:  
 I think I would too.

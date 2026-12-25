@@ -86,7 +86,7 @@ Yeah, both headed eastbound towards the east coast, different destinations, hund
 So that thing was really moving.
 
 [00:12:49] Peter Davenport:  
-It must have been. The interesting thing, this gentleman, I asked him whether, and you heard this in his statement. I asked him whether he could cover it with his thumbnail held at arm's length, and he said no way. He said it was as big as my fist held at arm's length. That is ten degrees of arc subtended, and the object appeared to be large to the crews of both aircraft. So it was at least 40 or 50 miles from each aircraft, and it appeared large, and it covered about 20 degrees, maybe 30 degrees from their vantage point, about one minute.
+It must have been. The interesting thing, this gentleman, I asked him whether, and you heard this in his statement. I asked him whether he could cover it with his thumbnail held at arm's length, and he said no way. He said it was as big as my fist held at arm's length. That is 10 degrees of arc subtended, and the object appeared to be large to the crews of both aircraft. So it was at least 40 or 50 miles from each aircraft, and it appeared large, and it covered about 20 degrees, maybe 30 degrees from their vantage point, about one minute.
 
 [00:13:30] Art Bell:  
 Why, it's not that frequently you get two commercial crews reporting something as serious as that. People better sit back and think about what's going on here. I said this to you, I think, earlier today, and you said the amount of reports I'm getting. You said, Art, I think these may be the last days, is of what I think you said, Peter.

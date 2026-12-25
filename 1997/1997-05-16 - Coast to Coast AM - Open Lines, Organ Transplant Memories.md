@@ -894,7 +894,7 @@ So I've heard. So, so then, let's say that what you're telling us is true. What 
 I wasn't thinking so much of the ethics. Well, personal morality, personal convictions. I've not explored it.
 
 [01:07:26] Art Bell:  
-Well, hopefully, this teenage boy is now not stuck inside this fifty-seven-year-old woman. As long as that's not the case, I guess it'd be all right, huh?
+Well, hopefully, this teenage boy is now not stuck inside this 57-year-old woman. As long as that's not the case, I guess it'd be all right, huh?
 
 [01:07:38] Caller 12 (Barbara):  
 Well, I don't know. She has his energy. That's a plus.
@@ -2079,7 +2079,7 @@ With the baby. But but but the baby did not live. You'll recall
 About 17 days, I think.
 
 [02:07:30] Art Bell:  
-Yeah, not long. Certainly not enough to know what we know about this fifty-seven-year-old lady.
+Yeah, not long. Certainly not enough to know what we know about this 57-year-old lady.
 
 [02:07:37] Caller 27 (Juanita):  
 Yeah, and then of course the man with AIDS-they replaced his blood totally with
@@ -2202,7 +2202,7 @@ Change in. Well, she was very overweight.
 That's disgusting.
 
 [02:12:05] Caller 27 (Juanita):  
-But she did live another ten or fifteen years with it.
+But she did live another 10 or 15 years with it.
 
 [02:12:09] Art Bell:  
 Did she tend to sort of? Well, I hate to use the word.

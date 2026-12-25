@@ -47,7 +47,7 @@ Oh yes.
 And you don't have any control over it either.
 
 [00:06:58] David John Oates:  
-No, you have no control over it. Well, you have no control over the content of it. You can actually control the frequency of it. It's interesting to note that the more left brain one becomes in their speech, the more they can drop out any emotional content at all. The reversals drop off fairly substantially to you know where on average they're once every ten seconds they'll drop down to maybe once every forty five or sixty seconds.
+No, you have no control over it. Well, you have no control over the content of it. You can actually control the frequency of it. It's interesting to note that the more left brain one becomes in their speech, the more they can drop out any emotional content at all. The reversals drop off fairly substantially to you know where on average they're once every ten seconds they'll drop down to maybe once every 45 or 60 seconds.
 
 [00:07:25] Art Bell:  
 So reverse speech is like a gigantic magungus truth teller.

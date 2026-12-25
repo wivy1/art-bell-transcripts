@@ -1284,7 +1284,7 @@ Well, it's not dangerous because the tail of a comet is better than any vacuum w
 Yes, I saw a Discovery special, and they described exactly what would occur if a large comet hit Earth, and they showed the Earth ultimately becoming a ball of fire, nearly as hot as the surface of the Sun, and all life being extinguished, except the theory went, perhaps life at some depth in the Earth that would live through the heat of, you know, be in just the right place so that the surface heat wouldn't kill them, and the heat center of the Earth wouldn't kill them, and this thin little layer of microbial life would emerge eventually when the planet cooled to once again start life on Earth. Does that make sense?
 
 [02:14:55] Michio Kaku:  
-That's right. That may have been what killed off the trilobites. You realize that the comet or meteor that wiped out the dinosaurs was probably only six miles across, approximately.
+That's right. That may have been what killed off the trilobites. You realize that the comet or meteor that wiped out the dinosaurs was probably only 6 miles across, approximately.
 
 [02:15:07] Art Bell:  
 Yes.

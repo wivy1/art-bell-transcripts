@@ -690,7 +690,7 @@ That's pronounced JAY-rod.
 JAY-rod, I'm sorry.
 
 [01:00:51] Glenn Campbell:  
-First time. This is a former government worker who I've reported on in my Desert Rat newsletter. He is seventy years old. He claims to have worked in essentially the same type of program that another aspect of the same program that Lazar was supposedly involved with.
+First time. This is a former government worker who I've reported on in my Desert Rat newsletter. He is 70 years old. He claims to have worked in essentially the same type of program that another aspect of the same program that Lazar was supposedly involved with.
 
 [01:01:12] Art Bell:  
 Well, now this is really important. I had never heard this, and this is cooperation, then, for Lazar? Do their story? How well do their stories mesh?

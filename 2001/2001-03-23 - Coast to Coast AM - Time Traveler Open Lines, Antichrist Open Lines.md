@@ -2071,7 +2071,7 @@ However, I only coasted two or three yards. There seemed to be a force pushing m
 Oh yes.
 
 [01:40:02] Caller 15:  
-I felt that sensation. It wasn't unpleasant, but I also felt that something was happening, and I remember thinking at the time, not out loud. My friend, he was, he did have some CIA type work. He suffered one head wound too many. A nice guy, but I mean, not particularly sharp. And I was thinking of all the people I have with me at this time. I've got him with. Anyway, what happened was the car stops? I estimate I maybe proceeded about six inches. Net distance gained. I try to start it. The car would not start. So this, to make a long story short, it went on for hours. The car did not stop. Finally, I was going to roll the turn the car around, roll it down the hill to Tecopa Hot Springs where I had a base.
+I felt that sensation. It wasn't unpleasant, but I also felt that something was happening, and I remember thinking at the time, not out loud. My friend, he was, he did have some CIA type work. He suffered one head wound too many. A nice guy, but I mean, not particularly sharp. And I was thinking of all the people I have with me at this time. I've got him with. Anyway, what happened was the car stops? I estimate I maybe proceeded about 6 inches. Net distance gained. I try to start it. The car would not start. So this, to make a long story short, it went on for hours. The car did not stop. Finally, I was going to roll the turn the car around, roll it down the hill to Tecopa Hot Springs where I had a base.
 
 [01:40:55] Art Bell:  
 Yeah.

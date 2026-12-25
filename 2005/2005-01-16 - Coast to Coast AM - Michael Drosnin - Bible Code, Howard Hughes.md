@@ -830,7 +830,7 @@ He bribed presidents with bundles of $100 bills. Oh, Howard Hughes was in his la
 I was going to press you for that, but there it is.
 
 [01:34:31] Michael Drosnin:  
-They decided that they did not want to find the truth about themselves. The CIA, the FBI, the Pentagon. So they were terrified of the mess they would be in if they actually tracked down the burglars and got hold of Howard Hughes's secrets, because then they would be legally obligated to prosecute the president. They would be legally obligated to prosecute themselves. So they decided in secret never to really look for the burglars at all. That is why I was able to do what they could not do because I decided to actually look. Okay. Now it took me six months, but I knew after three phone calls that something was terribly wrong because I made the three calls I would have made the first day I went to work at the Washington Post when I was twenty years old. I called the three people anyone investigating that break-in would have had to call, just to start looking into it. And those people had never been contacted by anyone. That's what got me going.
+They decided that they did not want to find the truth about themselves. The CIA, the FBI, the Pentagon. So they were terrified of the mess they would be in if they actually tracked down the burglars and got hold of Howard Hughes's secrets, because then they would be legally obligated to prosecute the president. They would be legally obligated to prosecute themselves. So they decided in secret never to really look for the burglars at all. That is why I was able to do what they could not do because I decided to actually look. Okay. Now it took me six months, but I knew after three phone calls that something was terribly wrong because I made the three calls I would have made the first day I went to work at the Washington Post when I was 20 years old. I called the three people anyone investigating that break-in would have had to call, just to start looking into it. And those people had never been contacted by anyone. That's what got me going.
 
 [01:36:03] Art Bell:  
 So, do you name these people?
@@ -1364,7 +1364,7 @@ And that poured out. That was like a goose that laid the golden eggs.
 So Howard had some gold eggs when he arrived.
 
 [02:04:37] Michael Drosnin:  
-Absolutely, he's orphaned at the age of 18. His father dies. His mother had died two years earlier, when he was sixteen. And at eighteen years old, Howard is at once abandoned in the world, an orphan, and a multimillionaire. He always could do exactly what he wanted to, and one of the few people who were allowed in his presence during that last twenty-year period, one of six people, all of them Mormons, because Howard decided that only Mormons were pure enough, clean enough to come into his presence.
+Absolutely, he's orphaned at the age of 18. His father dies. His mother had died two years earlier, when he was sixteen. And at 18 years old, Howard is at once abandoned in the world, an orphan, and a multimillionaire. He always could do exactly what he wanted to, and one of the few people who were allowed in his presence during that last twenty-year period, one of six people, all of them Mormons, because Howard decided that only Mormons were pure enough, clean enough to come into his presence.
 
 [02:05:17] Art Bell:  
 My God!

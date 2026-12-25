@@ -2335,7 +2335,7 @@ Is this Art Bell?
 Yes, it is.
 
 [02:23:31] Caller 42:  
-All right. I wanted to take you away for a minute from all that's been going on. What is going on in this country? You don't believe in conspiracies, but I'm seventy-two years old and I've been following-
+All right. I wanted to take you away for a minute from all that's been going on. What is going on in this country? You don't believe in conspiracies, but I'm 72 years old and I've been following-
 
 [02:23:44] Art Bell:  
 Sir, I don't. I don't reach out and grab as an answer to any mystery or puzzle that I see automatically a conspiracy theory. I look for the obvious first. It's a basic principle of science.

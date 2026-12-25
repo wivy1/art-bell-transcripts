@@ -316,7 +316,7 @@ Oh, sure.
 People could just go into a lab and design their kids. How far along do you see that down the road? Or or
 
 [00:14:52] Ken Goddard:  
-Do we want to to open that kind of Pandora's box at all? Looking at at the way things are progressing, you know, something in the neighborhood of ten to fifteen years is probably realistic. Is it
+Do we want to to open that kind of Pandora's box at all? Looking at at the way things are progressing, you know, something in the neighborhood of 10 to 15 years is probably realistic. Is it
 
 [00:15:06] Art Bell:  
 Really?

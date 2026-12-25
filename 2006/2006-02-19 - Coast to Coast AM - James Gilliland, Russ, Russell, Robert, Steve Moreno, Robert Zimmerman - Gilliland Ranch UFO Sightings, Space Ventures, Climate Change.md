@@ -1594,7 +1594,7 @@ I'm sorry. Oh, Mr. Zimmerman. Are you familiar with the Greenland ice sheet alti
 Yes, I was mentioning that earlier on. I actually was looking at the actual data earlier this evening out of curiosity.
 
 [02:05:48] Caller 8:  
-Well, at the above 1,500 meters, the ice sheet has actually gotten thicker by six centimeters per year in the last over those nine years.
+Well, at the above 1,500 meters, the ice sheet has actually gotten thicker by 6 centimeters per year in the last over those nine years.
 
 [02:05:57] Robert Zimmerman:  
 Yeah, if you look at the data closely. Large areas of Greenland have actually gotten thicker. Large areas, large areas have gotten thinner. There are some areas right on the edge of the eastern coast of Greenland that have dropped in thickness precipitously. But those are small areas. Overall, the balance is to quote the scientist is in the negative. It's been it's shrunk more than it's grown.

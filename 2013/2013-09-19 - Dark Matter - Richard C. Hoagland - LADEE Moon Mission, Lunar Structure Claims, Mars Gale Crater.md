@@ -294,7 +294,7 @@ And above the brilliant beading along the horizon, and you see those little jagg
 Sure,
 
 [00:20:36] Richard C. Hoagland:  
-Those are rock shadows. The horizon here is around two miles away, because you're on the moon. The moon is smaller than the Earth. On the Earth, the horizon is roughly 30 miles away. If you're six foot high, and the lunar camera was on Surveyor at about a six foot elevation, human size, and then above that brilliant beading was all this light? Now they had expected if they took time exposures because these cameras actually could take a time exposure, and they could record stars down to about sixth magnitude, which is about the dimmest star that a human eye can see in a good dark place like a desert or on the ocean.
+Those are rock shadows. The horizon here is around 2 miles away, because you're on the moon. The moon is smaller than the Earth. On the Earth, the horizon is roughly 30 miles away. If you're six foot high, and the lunar camera was on Surveyor at about a six foot elevation, human size, and then above that brilliant beading was all this light? Now they had expected if they took time exposures because these cameras actually could take a time exposure, and they could record stars down to about sixth magnitude, which is about the dimmest star that a human eye can see in a good dark place like a desert or on the ocean.
 
 [00:21:19] Art Bell:  
 I can see stars in the shot. Yeah, sure.
@@ -987,7 +987,7 @@ Well, on a long-term basis, it can have effects on the lunar surface. So, from a
 Yes.
 
 [00:56:33] Richard C. Hoagland:  
-And this is now taken not after sunset. This is taken in broad daylight. And what we've done is we've suppressed the light on the lunar surface, which is already overexposed, and we brightened up the vacuum black lunar sky above the horizon to bring up the faint scattering of light from the ragged fragments of this shattered dome. Actually, a small, tiny piece of it. You're not seeing. You're just. You're so close. You're seeing just a tiny portion. Like if you were, well, think of a huge structure like the Superdome, and you're standing two feet away from the wall. That's what you're seeing. You're seeing a tiny portion of a much more vast structure, which under one sixth lunar gravity could rise miles into the sky.
+And this is now taken not after sunset. This is taken in broad daylight. And what we've done is we've suppressed the light on the lunar surface, which is already overexposed, and we brightened up the vacuum black lunar sky above the horizon to bring up the faint scattering of light from the ragged fragments of this shattered dome. Actually, a small, tiny piece of it. You're not seeing. You're just. You're so close. You're seeing just a tiny portion. Like if you were, well, think of a huge structure like the Superdome, and you're standing 2 feet away from the wall. That's what you're seeing. You're seeing a tiny portion of a much more vast structure, which under one sixth lunar gravity could rise miles into the sky.
 
 [00:57:22] Art Bell:  
 Somebody's objecting.

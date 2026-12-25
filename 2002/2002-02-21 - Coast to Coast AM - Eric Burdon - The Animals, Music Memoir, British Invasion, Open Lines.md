@@ -743,7 +743,7 @@ So for a short time, I was a roadie for a wrestler.
 A roadie for a wrestler.
 
 [00:49:20] Eric Burdon:  
-Yeah. Which was quite exciting for a kid of eighteen years of age.
+Yeah. Which was quite exciting for a kid of 18 years of age.
 
 [00:49:25] Art Bell:  
 Yeah, I bet it was. So, I mean, where did how did the music get in you?

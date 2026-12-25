@@ -363,7 +363,7 @@ Yes, and it doesn't wander too far afield. For instance, from the Edgar Cayce pr
 That's correct.
 
 [01:14:21] Kevin Ryerson:  
-Before our sciences about magnetic fields were even developed. In fact, if anything, you can trace the roots of his prophecies. Some of which was most famous about the Earth flipping on its axis or the wobble in the Earth's axis continuing. It was not only the Earth's physical position shifting six degrees. It was specific references to the Earth's magnetic field that he was also addressing. This has roots in classical prophecies and predictions with Cayce, and was considered one of the key precursors as to when we'd be entering into these times that we're conversing on now.
+Before our sciences about magnetic fields were even developed. In fact, if anything, you can trace the roots of his prophecies. Some of which was most famous about the Earth flipping on its axis or the wobble in the Earth's axis continuing. It was not only the Earth's physical position shifting 6 degrees. It was specific references to the Earth's magnetic field that he was also addressing. This has roots in classical prophecies and predictions with Cayce, and was considered one of the key precursors as to when we'd be entering into these times that we're conversing on now.
 
 [01:14:59] Art Bell:  
 Is it your sense that we are close?
@@ -375,7 +375,7 @@ I think that we are, Art. And to me, the thing that fascinates me about this is 
 Is there in your opinion, Kevin, really any significance to 2000? I mean, other certainly when you consider the computer problems that may lie ahead, there's no question about it. But otherwise, the year 2000 is just another day. Really, it's just there have been shifts in the calendar through the ages, and I don't think January 1st, 2000, the world is going to end. Even though people march up and down the street with signs saying so, is just another day, really, or is there some spiritual significance to it aside from Y2 K?
 
 [01:16:32] Kevin Ryerson:  
-It's with Y2K, you just have a classic, you have a classic botch of humanity trying to rob Peter to pay Paul, trying to save a little bit of extra byte on computers that then in turn just you know grows out like when you have that sixteenth inch of a carpet when you lay it down, all of a sudden you got four feet going up the other side of the wall.
+It's with Y2K, you just have a classic, you have a classic botch of humanity trying to rob Peter to pay Paul, trying to save a little bit of extra byte on computers that then in turn just you know grows out like when you have that sixteenth inch of a carpet when you lay it down, all of a sudden you got 4 feet going up the other side of the wall.
 
 [01:16:55] Art Bell:  
 Sure.
@@ -435,7 +435,7 @@ Yes, you know, he's a great storyteller. I mean, you know, he's you know, he loo
 Oh, he's hard to follow. I chased him around Giza myself and almost had my own heart attack. Now, watching that little gal and others chase him around was kind of humorous. Reminded me of when I was there. You're right. He's kind of an Indiana Jones kind of guy. But I'll tell you this: if he made this is my own personal belief, he'd really take me on for it. But if he made a discovery of really earth-shattering significance. Trust me, it wouldn't be on Fox.
 
 [01:20:53] Kevin Ryerson:  
-I would have to agree because the very tunnel that he spoke of that remained unexcavated, that he kind of courteously acknowledged, you know, when being challenged, the fact that everything that he has discovered that he's speaking of as his greatest discoveries and his greatest adventures was described in intimate detail by Edgar Cayce some fifty or seventy five years before.
+I would have to agree because the very tunnel that he spoke of that remained unexcavated, that he kind of courteously acknowledged, you know, when being challenged, the fact that everything that he has discovered that he's speaking of as his greatest discoveries and his greatest adventures was described in intimate detail by Edgar Cayce some 50 or 75 years before.
 
 [01:21:15] Art Bell:  
 That's right.

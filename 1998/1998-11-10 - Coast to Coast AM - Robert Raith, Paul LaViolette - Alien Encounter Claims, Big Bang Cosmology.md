@@ -612,7 +612,7 @@ Well, when I was young, I was just curious about nature. Also, my parents were s
 I think it is. Yes. So, from as early as you can recall, with parents who were themselves in science, you wanted to go in this direction?
 
 [00:54:19] Paul LaViolette:  
-Right. Yeah, I guess from a very young age. In fact, when I was about ten years old, I remember making a wish. You know, I was trying to think if there was one thing I could wish for, what would it be? And I was eliminating various things, and finally, I decided it would be to know everything there is to know in the universe. And somehow, I felt that wish was answered. I just felt that somebody was listening at that time, and you have to be careful what you wish for. Because it seems, as a result, I've been on this trek for ever since that time.
+Right. Yeah, I guess from a very young age. In fact, when I was about 10 years old, I remember making a wish. You know, I was trying to think if there was one thing I could wish for, what would it be? And I was eliminating various things, and finally, I decided it would be to know everything there is to know in the universe. And somehow, I felt that wish was answered. I just felt that somebody was listening at that time, and you have to be careful what you wish for. Because it seems, as a result, I've been on this trek for ever since that time.
 
 [00:55:00] Art Bell:  
 How much of - these are just general questions to begin with. We're going to get very specific, but how much of what science believes about our origins and/or what religion and mythology would teach us do you think is wrong?

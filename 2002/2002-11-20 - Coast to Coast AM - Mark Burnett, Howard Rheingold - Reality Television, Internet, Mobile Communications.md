@@ -1245,7 +1245,7 @@ Yes,
 Right in front of us, and we just we had another war with Iraq, of course, Desert Storm, and during Desert Storm, we really did an interesting thing with computers. As I understand it, we introduced virus into the Iraqi anti-air defense system that screwed it up completely, so they were just firing blanks, basically. Well, not really, but they were firing without computer-assisted direction at our planes because we screwed up their whole computer system, and that was some time ago. We've come a long way since then.
 
 [01:57:52] Howard Rheingold:  
-Oh yes, and it's not only we, but and it's not only other states, but fourteen-year-old kids in Bulgaria have come up with viruses. There's this Klez worm.
+Oh yes, and it's not only we, but and it's not only other states, but 14-year-old kids in Bulgaria have come up with viruses. There's this Klez worm.
 
 [01:58:05] Art Bell:  
 Oh, viruses!

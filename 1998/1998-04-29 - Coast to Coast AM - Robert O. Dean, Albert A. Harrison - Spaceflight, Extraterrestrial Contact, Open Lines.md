@@ -581,7 +581,7 @@ Well, what he suggests in his book, The Physics of Immortality, is that it would
 Are we getting close to the ability to do that? The speed of microprocessors, even available to the public, of course, is going nuts. The amount of storage is going nuts, and eventually, we are going to be able to. It seems to me approach, possibly even approach, sentience.
 
 [00:50:35] Albert A. Harrison:  
-He. It may be that we're. If I remember correctly, Dr. Tipler estimated that this would occur within the next twenty to fifty years. It's quite possible that we would have the immense computer capacity. I have some philosophical problems with the idea that computer emulations of people are essentially people themselves and almost indistinguishable from the real thing. But it is. It is an interesting point, and it is one thing that's been suggested to try to deal with some of the problems of traveling through high radiation areas.
+He. It may be that we're. If I remember correctly, Dr. Tipler estimated that this would occur within the next 20 to 50 years. It's quite possible that we would have the immense computer capacity. I have some philosophical problems with the idea that computer emulations of people are essentially people themselves and almost indistinguishable from the real thing. But it is. It is an interesting point, and it is one thing that's been suggested to try to deal with some of the problems of traveling through high radiation areas.
 
 [00:51:08] Art Bell:  
 All right. Well, the people who have had people in space for longer than anybody else, of course, are the Russians with Mir. And I have heard there have been problems with cosmonauts who have been up there for months and months and months. What are the major problems with keeping a human in space? Do our muscles atrophy? What begins to happen to us?
@@ -1571,7 +1571,7 @@ You ran it up the academic.
 I ran it up the academic flagpole, and I have received minimal flack on it. I know there's that there are a couple of people who giggle, but that's a definite minority. I've been delighted.
 
 [02:33:46] Art Bell:  
-Well, that in itself may be a very very interesting point. I mean, it really is because I think ten or twenty years ago,
+Well, that in itself may be a very very interesting point. I mean, it really is because I think 10 or 20 years ago,
 
 [02:33:56] Albert A. Harrison:  
 Absolutely, absolutely, and particularly on a campus like this, no, could not have gotten away with it. And I've been shocked actually that by the degree of tolerance and interest.

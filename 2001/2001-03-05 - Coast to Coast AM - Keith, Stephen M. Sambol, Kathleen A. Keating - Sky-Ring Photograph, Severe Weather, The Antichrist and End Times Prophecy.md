@@ -560,7 +560,7 @@ Yes.
 So it's really cooking. What are they telling you locally about the storm now?
 
 [00:25:16] Caller 1 (Jeff):  
-Well, what they've said it didn't come together as quickly as they thought. It was kind of like a broken up. There was a lot of energy there. They were a little bit worried that the energy wouldn't come together, but it really has now, and the storm is stalled off Cape Cod, so they're talking all snow all tonight, all day tomorrow, winding down as light snow probably Wednesday. So if we're seeing snow falling at the rate of about two inches an hour right now, and that's going to go up to they say three to four inches an hour during its heaviest times.
+Well, what they've said it didn't come together as quickly as they thought. It was kind of like a broken up. There was a lot of energy there. They were a little bit worried that the energy wouldn't come together, but it really has now, and the storm is stalled off Cape Cod, so they're talking all snow all tonight, all day tomorrow, winding down as light snow probably Wednesday. So if we're seeing snow falling at the rate of about 2 inches an hour right now, and that's going to go up to they say three to four inches an hour during its heaviest times.
 
 [00:25:52] Art Bell:  
 That's a lot of snow.
@@ -2987,7 +2987,7 @@ All right, good enough, Kathleen. Hold on, stay right there. We're going to do o
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:49:57] Art Bell:  
-I wonder if we woke up in the morning and we found New York under, say, I don't know, six feet of snow. If that would be the same thing? No, probably not. She said New York would actually disappear. Back now to Kathleen Keating. That noise seems appropriate for so many programs, and this one especially. Kathleen, if you're ready, we'll take some more calls.
+I wonder if we woke up in the morning and we found New York under, say, I don't know, 6 feet of snow. If that would be the same thing? No, probably not. She said New York would actually disappear. Back now to Kathleen Keating. That noise seems appropriate for so many programs, and this one especially. Kathleen, if you're ready, we'll take some more calls.
 
 [02:50:22] Kathleen A. Keating:  
 You bet.

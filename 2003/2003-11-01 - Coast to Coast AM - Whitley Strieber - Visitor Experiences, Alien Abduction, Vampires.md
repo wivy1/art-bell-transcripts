@@ -992,7 +992,7 @@ You don't get out of a car at night without being sure there are no bears or any
 Oh.
 
 [01:12:09] Whitley Strieber:  
-And yeah, and they didn't look like any animal she'd ever seen before. She didn't know what in the world they were, and they were not far away. They were quite close, and they both saw them. And they immediately, she said, "My God, we've got to get back in the car. Get back in the car." And they couldn't move right. They but they seemed you know they struggled they worked they got back in the car and they drove home. And when they got home, they discovered that they had made a note. She had happened to notice the time as they were getting out of the car. It was like 12:10, and it was like thirty or forty minutes had passed without any explanation whatsoever as to what happened during that time. They had had on the way home this immense light over the car. They got home, and then they had very difficult, troubled sleep that night.
+And yeah, and they didn't look like any animal she'd ever seen before. She didn't know what in the world they were, and they were not far away. They were quite close, and they both saw them. And they immediately, she said, "My God, we've got to get back in the car. Get back in the car." And they couldn't move right. They but they seemed you know they struggled they worked they got back in the car and they drove home. And when they got home, they discovered that they had made a note. She had happened to notice the time as they were getting out of the car. It was like 12:10, and it was like 30 or 40 minutes had passed without any explanation whatsoever as to what happened during that time. They had had on the way home this immense light over the car. They got home, and then they had very difficult, troubled sleep that night.
 
 [01:13:13] Art Bell:  
 They had been abducted.
@@ -1610,7 +1610,7 @@ And the feelings I had recently when it hit me that this had to have been real b
 Well, Whitley, was it revealed through the hypnosis? Could a person from that make a judgment about how much actual linear time went by or occurred between the moment when you were abducted and the moment when you were returned? Was there any way that a person might listen to what went on and make a judgment about the linear time?
 
 [01:59:31] Whitley Strieber:  
-Don Klein and I actually talked about that afterwards, back when he still thought it was a crime. In other words, he thought I was that he was dealing with a man who had been gang raped or something by some people that had gotten into his house. Yes, you know initially, and we were talking in terms of about ten or fifteen minutes. That was what he was thinking.
+Don Klein and I actually talked about that afterwards, back when he still thought it was a crime. In other words, he thought I was that he was dealing with a man who had been gang raped or something by some people that had gotten into his house. Yes, you know initially, and we were talking in terms of about 10 or 15 minutes. That was what he was thinking.
 
 [01:59:56] Art Bell:  
 Interesting,

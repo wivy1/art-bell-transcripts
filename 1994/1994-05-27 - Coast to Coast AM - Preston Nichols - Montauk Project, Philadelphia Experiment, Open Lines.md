@@ -1248,7 +1248,7 @@ And he said that you would use a picture, and you would put it in between the tw
 This sounds like a radionics device.
 
 [01:01:28] Caller 6:  
-Maybe like I said, the name of the book is " Mind Machines You Can Build." Right. But with this device, they said at long distances they could, like like a you know, twenty-acre cornfield that was infested with bugs or whatever, that they would have a 90% kill rate just by consciously focusing on the picture.
+Maybe like I said, the name of the book is " Mind Machines You Can Build." Right. But with this device, they said at long distances they could, like like a you know, 20-acre cornfield that was infested with bugs or whatever, that they would have a 90% kill rate just by consciously focusing on the picture.
 
 [01:01:47] Preston Nichols:  
 Yeah, this is typical radionics. Yeah.

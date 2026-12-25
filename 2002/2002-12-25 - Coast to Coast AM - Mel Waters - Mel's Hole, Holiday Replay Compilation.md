@@ -830,7 +830,7 @@ There is someone in possession of the property. Yes.
 So if a person were to go to this property, they would be halted or stopped before they could go on and make any sort of investigation or whatever, right?
 
 [00:35:08] Mel Waters:  
-I'm going to assume a number of things since I have not actually gone anywhere within five miles of the property. Since then, that there's a chain link fence around it. There's probably a sign that says "Agricultural Research, Do Not Enter" or something like that. That's what I'm going to assume. Okay. Okay. I'm also going to assume that what it looked like when I owned it, or had it in my possession, doesn't look like it now. I will also clue everybody into one thing. Art, are you familiar with the TerraServer?
+I'm going to assume a number of things since I have not actually gone anywhere within 5 miles of the property. Since then, that there's a chain link fence around it. There's probably a sign that says "Agricultural Research, Do Not Enter" or something like that. That's what I'm going to assume. Okay. Okay. I'm also going to assume that what it looked like when I owned it, or had it in my possession, doesn't look like it now. I will also clue everybody into one thing. Art, are you familiar with the TerraServer?
 
 [00:35:45] Art Bell:  
 No. Yes, that's

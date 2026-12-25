@@ -1065,7 +1065,7 @@ Yes.
 [01:32:11] John Lear:  
 And what that was was they put a rock in an anechoic chamber, and gave it a pulse like 'hello', and the rock absorbed the vibrations. And by measuring the vibrations, about a half a second later, measuring the vibrations, they could pull out the word 'hello'. 
 
-Well, in twenty-five or thirty years later, what they have now is a means to beam into a room and pulling off measuring the vibrations that have been given, you know, any of the crystal structure like glass or windows or any like that, and pull out a conversation that was held seven days ago.
+Well, in 25 or 30 years later, what they have now is a means to beam into a room and pulling off measuring the vibrations that have been given, you know, any of the crystal structure like glass or windows or any like that, and pull out a conversation that was held seven days ago.
 
 [01:32:45] Art Bell:  
 Wow, wow, that's some technology. On our east of the Rockies line, you're on the air with John Lear. Good morning.

@@ -1925,7 +1925,7 @@ You're right. Anybody could do it, but I'd rather not give it out.
 No, I'm not. But you're talking about the biological effects. Yes. And it seems like you were thinking vertically. And I was wondering if maybe on men, the circulation going upward might help baldness, even because it seems like they don't have circulation on top, and that's why they go bald.
 
 [03:12:55] Gene Meyers:  
-That's there's some real striking physical benefits that that it would come from long term stays in orbit. I know that John Glenn, who's now seventy five years old, is trying very hard to get NASA to send him up.
+That's there's some real striking physical benefits that that it would come from long term stays in orbit. I know that John Glenn, who's now 75 years old, is trying very hard to get NASA to send him up.
 
 [03:13:08] Art Bell:  
 That's right.

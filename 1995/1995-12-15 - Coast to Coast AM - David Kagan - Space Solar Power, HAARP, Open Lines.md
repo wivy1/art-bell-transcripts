@@ -602,7 +602,7 @@ This quick.
 Oh,
 
 [00:49:49] David Kagan:  
-This rapidly. So yes, the microwave beam from space could be used as a devastating terrestrial weapon. If you can picture this, the microwave beam diameter at the Earth's surface would be approximately eight miles in diameter-the diameter of the Rectenna, as a matter of fact. This is no mere coincidence. If you can picture the satellite microwave beam strafing a city eight miles in diameter, this beam would be traveling, infecting a region that size. People caught in the beam would experience the symptoms I just described within 30 seconds. They would die, and naturally, this would be a extremely efficient weapon against population centers.
+This rapidly. So yes, the microwave beam from space could be used as a devastating terrestrial weapon. If you can picture this, the microwave beam diameter at the Earth's surface would be approximately 8 miles in diameter-the diameter of the Rectenna, as a matter of fact. This is no mere coincidence. If you can picture the satellite microwave beam strafing a city 8 miles in diameter, this beam would be traveling, infecting a region that size. People caught in the beam would experience the symptoms I just described within 30 seconds. They would die, and naturally, this would be a extremely efficient weapon against population centers.
 
 [00:50:42] Art Bell:  
 Boy, it sure would.
@@ -1226,7 +1226,7 @@ Yes.
 But when you're trying to blaze this thing through the atmosphere, then then all kinds of things come into play.
 
 [01:38:54] David Kagan:  
-Correct. Atmospheric attenuation and loss of signal through something very simply called the inverse square law in physics. These all come to play to decrease the efficiency of a space to Earth transmission beam of microwaves. However, the only way to get around this these natural barriers is what the U.S. is considering and will be building an enormous version of this these the point to point microwave generation in space. An enormous version, the one we're talking about tonight, three miles wide, six miles long.
+Correct. Atmospheric attenuation and loss of signal through something very simply called the inverse square law in physics. These all come to play to decrease the efficiency of a space to Earth transmission beam of microwaves. However, the only way to get around this these natural barriers is what the U.S. is considering and will be building an enormous version of this these the point to point microwave generation in space. An enormous version, the one we're talking about tonight, 3 miles wide, six miles long.
 
 [01:39:31] Art Bell:  
 Okay. The the only other law I know of that comes to play here is one that I've been familiar with ever since I began playing with electronics, and that's that was written by a guy named Murphy.

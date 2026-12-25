@@ -2314,7 +2314,7 @@ Okay, thank you for having me.
 Take care.
 
 [02:03:55] Art Bell:  
-Here is a fax from Ryan. “Dear Art,” I get a lot of like a lot of faxes like these. “I'm fourteen years old, and I listen to your program almost every night. I'd call in, but I think that what I would say would be ignored because of my youth. I love your web page and your program. My only question is, when are you going to have the vampire line open? A big fan, Ryan. By the way, I'm in Baton Rouge, Louisiana. Listen on WJBO, 1150 AM.” Tonight is your night, Ryan. Here it comes. What is normally the first time caller line is hereby canceled, and I am now converting this to my vampire line. Not psychic vampires, but we're talking about the undead, those who actually drink blood, animal or human, and who claim to be immortal-that is, after all, the goal of vampirism, isn't it? So, with a good doctor, a man of the cloth, not afraid to investigate such things, why should I be? So there you have it. We will have open lines with one exception, and that is vampires only-real, immortal, blood-sucking vampires only.
+Here is a fax from Ryan. “Dear Art,” I get a lot of like a lot of faxes like these. “I'm 14 years old, and I listen to your program almost every night. I'd call in, but I think that what I would say would be ignored because of my youth. I love your web page and your program. My only question is, when are you going to have the vampire line open? A big fan, Ryan. By the way, I'm in Baton Rouge, Louisiana. Listen on WJBO, 1150 AM.” Tonight is your night, Ryan. Here it comes. What is normally the first time caller line is hereby canceled, and I am now converting this to my vampire line. Not psychic vampires, but we're talking about the undead, those who actually drink blood, animal or human, and who claim to be immortal-that is, after all, the goal of vampirism, isn't it? So, with a good doctor, a man of the cloth, not afraid to investigate such things, why should I be? So there you have it. We will have open lines with one exception, and that is vampires only-real, immortal, blood-sucking vampires only.
 
 [02:05:39] Art Bell:  
 At area code 702-727-1222. We'll see if we can dredge up a good vampire, or should I say, dig up good vampire. So the vampire line is now officially open. Everybody else calling for any reason other than claiming to be a vampire should immediately hang up.
@@ -4168,7 +4168,7 @@ It was an exchange of blood, sir.
 It usually is. And physiologically, how old are you?
 
 [03:03:50] Caller 37:  
-I am physiologically thirty years old.
+I am physiologically 30 years old.
 
 [03:03:52] Art Bell:  
 And how many years do you, in fact, think you've been here?

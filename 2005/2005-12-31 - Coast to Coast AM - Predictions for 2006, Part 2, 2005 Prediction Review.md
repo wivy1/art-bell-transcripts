@@ -1887,7 +1887,7 @@ I am too. People have been calling me all day over this. My other prediction for
 Very common area for earthquakes.
 
 [01:25:05] Caller 34 (Mike):  
-Yes, sir. But the one that's not common is the third one. It's the big one, and that's going to be either in the Napa County area of Napa or Vallejo, or centered right in between there. It's going to be over eight points on the Richter scale. But that's where everybody makes their mistake. It's not the size of the Richter scale, sir. I was there for the big one in '89. It's the length of the earthquake. This one's going to last approximately thirty to forty-five seconds. I'm telling everybody that I know there, my relatives, my friends, get out, get out now. It's going to be bad. Solano, Napa, Sonoma, Humboldt, and in the south area, if they can sell their stuff and get out, it's going to be bad, sir.
+Yes, sir. But the one that's not common is the third one. It's the big one, and that's going to be either in the Napa County area of Napa or Vallejo, or centered right in between there. It's going to be over eight points on the Richter scale. But that's where everybody makes their mistake. It's not the size of the Richter scale, sir. I was there for the big one in '89. It's the length of the earthquake. This one's going to last approximately 30 to 45 seconds. I'm telling everybody that I know there, my relatives, my friends, get out, get out now. It's going to be bad. Solano, Napa, Sonoma, Humboldt, and in the south area, if they can sell their stuff and get out, it's going to be bad, sir.
 
 [01:25:46] Art Bell:  
 All right.

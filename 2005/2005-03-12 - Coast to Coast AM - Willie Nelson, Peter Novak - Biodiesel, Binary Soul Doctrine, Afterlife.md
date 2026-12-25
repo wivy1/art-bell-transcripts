@@ -64,7 +64,7 @@ Well, it beats the usual diesel smell because you know it can't be that healthy,
 Plus, Willie, I'm sure it's self perpetuating. As you tool on down the highway, smelling like a French fry, probably 15 cars behind you get hungry.
 
 [00:14:32] Willie Nelson:  
-Well, you know, I told you that story. You know about you know when I was accepting a environmental award in L.A. a few weeks ago, and I was telling them that me and my wife have automobiles that are environmentally friendly that runs on biodiesel. And I said the other night I pulled my car in the garage and closed the door, left the motor running, went to sleep, woke up the next morning, I'd gained five pounds. It is that safe.
+Well, you know, I told you that story. You know about you know when I was accepting a environmental award in L.A. a few weeks ago, and I was telling them that me and my wife have automobiles that are environmentally friendly that runs on biodiesel. And I said the other night I pulled my car in the garage and closed the door, left the motor running, went to sleep, woke up the next morning, I'd gained 5 pounds. It is that safe.
 
 [00:15:04] Art Bell:  
 Other than the 5 pounds, that's a true story?

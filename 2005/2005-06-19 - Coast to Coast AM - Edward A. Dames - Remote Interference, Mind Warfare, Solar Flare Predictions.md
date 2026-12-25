@@ -214,7 +214,7 @@ I know it's a hard thing to go through,
 Like losing a child.
 
 [00:22:34] Caller 4:  
-Oh yeah, I just lost a little sixteen-year-old dog that I've had since I was eleven years old, not long ago.
+Oh yeah, I just lost a little 16-year-old dog that I've had since I was 11 years old, not long ago.
 
 [00:22:40] Art Bell:  
 Only pet owners can understand this, and others scoff. But you know, it is. It's like losing a child. It's part one. You know, Abby was one of our family. End of story. Anyway, what's up?

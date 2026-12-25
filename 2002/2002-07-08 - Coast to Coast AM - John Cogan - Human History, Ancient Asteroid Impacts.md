@@ -869,7 +869,7 @@ Okay, what do you think happened?
 Oh man, that impact was probably just as good as the one 10,500 years ago, it affected the whole world in many ways. Volcanism it probably shifted the crust of the Earth a little bit. It might have caused it to tilt a little bit. That's what wiped out all the woolly mammoths. They were picked up and moved right up toward the pole, 1,500 miles, and they froze instantly. And they're still there, and we can eat them today, showing how fast they were moved. It had to be a catastrophe that was quick.
 
 [01:24:33] Art Bell:  
-I'm told that if we had warning of something, you know, six miles in diameter, something of that size or larger, that we wouldn't be able to do anything about it anyway. We might be able to do something about a relatively small object, but something that size, modern man, even with all our space shuttles and rocketry and the rest of it, and even the hydrogen bomb we have, none of it would save us if something was on the way. Do you believe that to be?
+I'm told that if we had warning of something, you know, 6 miles in diameter, something of that size or larger, that we wouldn't be able to do anything about it anyway. We might be able to do something about a relatively small object, but something that size, modern man, even with all our space shuttles and rocketry and the rest of it, and even the hydrogen bomb we have, none of it would save us if something was on the way. Do you believe that to be?
 
 [01:25:05] John Cogan:  
 I have to say I think that's right. Yeah, I don't know what we could do. If it's coming at you at 43,000 miles an hour,
@@ -1195,7 +1195,7 @@ There's something coming. You can feel it, right? I think we all can.
 I'm going to ask John a little bit about the new world order. He's got a question here that he wants to be asked, which says, "Why is the new world or the new order correct?" Maybe he doesn't mean new world order, new order, or is that a synonym for new world order? Maybe not.
 
 [01:50:18] Art Bell:  
-My guest is John Cogan, who says that 10,500 years ago, a big rock six miles or better crashed into Earth, sort of hitting a reset button, changing everything. Mid Atlantic, 24 degrees north latitude, 61 degrees west longitude. It's an interesting theory. I think he thinks it's a lot more than that. We're going to ask him a couple questions about old order thinking and new order thinking, whatever that means. We're about to find out. And then we're going to open phone lines, and I'm going to let you ask questions as you will. If you see a hole in his theory, well, you'd want to be dialing about now, I imagine.
+My guest is John Cogan, who says that 10,500 years ago, a big rock 6 miles or better crashed into Earth, sort of hitting a reset button, changing everything. Mid Atlantic, 24 degrees north latitude, 61 degrees west longitude. It's an interesting theory. I think he thinks it's a lot more than that. We're going to ask him a couple questions about old order thinking and new order thinking, whatever that means. We're about to find out. And then we're going to open phone lines, and I'm going to let you ask questions as you will. If you see a hole in his theory, well, you'd want to be dialing about now, I imagine.
 
 [01:51:52] Art Bell:  
 Right. Well, I was having fun with him. I guess you refer to old order thinking, John, as the traditional scientific view of how man has progressed here on Earth and geologic history and all the rest of that. That's old order.
@@ -1618,7 +1618,7 @@ There was debris fields in North America, some I believe 500 to 600 miles away f
 Okay. And oh yeah, it would be there for sure. As far as I know now, that crater is quite large and is circular, which indicates that the bolide was coming straight down, more or less. It wasn't at an angle, whereas this one was, and now I don't know your measurements, but actually the crater out there in the ocean is very large. It's 70 miles wide. That's
 
 [02:16:38] Caller 12:  
-Well again an impactor of again the size you're talking, some six miles traveling at you know thousands of miles would make it would create again create a crater like over well again if it was like Chicxulub, you're looking at like some 180 kilometer crater.
+Well again an impactor of again the size you're talking, some 6 miles traveling at you know thousands of miles would make it would create again create a crater like over well again if it was like Chicxulub, you're looking at like some 180 kilometer crater.
 
 [02:16:59] John Cogan:  
 Well, and again, divide that by you know six tenths of that, and you've got miles, and so you're talking about 100 miles crater. And the crater that is on the bathymetric maps out there in the Atlantic is almost that. It is 24,000 feet deep. It's
@@ -1792,7 +1792,7 @@ It is kind of like that.
 A major meteor impact would show in the ridge height, wouldn't it?
 
 [02:24:23] John Cogan:  
-Yes, it does, and it does seem like there is a gradient from the up by the North Pole down toward where this impact occurred, and the ocean gets deeper as you come down, indicating that there was more volcanism down there that took more of the magma up into the air, and that that is why that there is a sinking of the ocean floor in that direction. And you're right. And yes, there's all sorts of evidence that the Mid-Atlantic Ridge sunk in this area of North Africa, up by Europe, and so on and so forth, up to the amount of about 10,000 feet or two miles. And there is thought that the Azores Island is Atlantis. That the Azores area of the Mid-Atlantic Ridge...
+Yes, it does, and it does seem like there is a gradient from the up by the North Pole down toward where this impact occurred, and the ocean gets deeper as you come down, indicating that there was more volcanism down there that took more of the magma up into the air, and that that is why that there is a sinking of the ocean floor in that direction. And you're right. And yes, there's all sorts of evidence that the Mid-Atlantic Ridge sunk in this area of North Africa, up by Europe, and so on and so forth, up to the amount of about 10,000 feet or 2 miles. And there is thought that the Azores Island is Atlantis. That the Azores area of the Mid-Atlantic Ridge...
 
 [02:25:15] Art Bell:  
 Is what's left sticking up?

@@ -71,7 +71,7 @@ Well, we had another vessel from NOAA's Atlantic Oceanographic and Meteorologica
 So it is still covering a large area.
 
 [00:17:15] Brian Keller (recording):  
-That's correct. The underwater visibility is typically less than two feet in this kind of pea soupy appearing water. The divers that I've spoken to have experienced no adverse effects other than the limited visibility in the water. Again, there are areas where the bottom community appeared healthy and okay despite being immersed in this what appears to be very concentrated plankton bloom.
+That's correct. The underwater visibility is typically less than 2 feet in this kind of pea soupy appearing water. The divers that I've spoken to have experienced no adverse effects other than the limited visibility in the water. Again, there are areas where the bottom community appeared healthy and okay despite being immersed in this what appears to be very concentrated plankton bloom.
 
 [00:17:49] Linda Moulton Howe (recording):  
 What is it about a bloom of something like a plant that naturally exists in the ocean that can become so dense that it can cause destruction of coral and destruction of sponges, and what makes that become a potential threat in the future?

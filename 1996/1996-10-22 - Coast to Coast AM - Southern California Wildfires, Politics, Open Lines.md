@@ -1659,7 +1659,7 @@ Okay, and just one thing: when you had the two candidates from the the other par
 Yes.
 
 [01:14:36] Caller 24:  
-Thing that I'm scared about that, this guy gets in here. If he, if they have their way, you can imagine, the the sweatshops, thirteen year old girls working twelve hour shifts. A lot of safety features will go out the window. Let alone legalizing drugs, which I think is crazy.
+Thing that I'm scared about that, this guy gets in here. If he, if they have their way, you can imagine, the the sweatshops, 13-year-old girls working twelve hour shifts. A lot of safety features will go out the window. Let alone legalizing drugs, which I think is crazy.
 
 [01:14:54] Art Bell:  
 I we have
@@ -3639,7 +3639,7 @@ Yeah, yeah.
 And then to have somebody of the the church on who I just it stopped me cold, and I just I thought I don't even need to call attention to this. They're all getting it.
 
 [02:37:29] Caller 51 (Mike):  
-Well, I tell you what, Art. Hey, I've turned fifty years old August first, and I don't know whether this comes with getting older or what, but I know that something has changed in my life just in the last four or five years. I think when you get older, you get more spiritual.
+Well, I tell you what, Art. Hey, I've turned 50 years old August first, and I don't know whether this comes with getting older or what, but I know that something has changed in my life just in the last four or five years. I think when you get older, you get more spiritual.
 
 [02:37:42] Art Bell:  
 Mm-hmm.
@@ -3777,7 +3777,7 @@ He would be chewing up and spitting out not only the liberal media,
 But Rittmeister, you don't. He didn't win. Bob Dole won.
 
 [02:44:28] Caller 52 (Rittmeister Gerhard) (recording):  
-Well, that's why we have to vote for Bob Dole, okay, it's like going up on top of a mountain and pointing your hands in two opposite directions. On one hand, you have a mountain range fifty miles to the left, and you look to your right fifty miles, and you'll see Las Vegas. Even though those two things that you're pointing at are a hundred miles apart, you know, the hands that are pointing at them are relatively close together.
+Well, that's why we have to vote for Bob Dole, okay, it's like going up on top of a mountain and pointing your hands in two opposite directions. On one hand, you have a mountain range 50 miles to the left, and you look to your right 50 miles, and you'll see Las Vegas. Even though those two things that you're pointing at are a hundred miles apart, you know, the hands that are pointing at them are relatively close together.
 
 [02:44:57] Art Bell (recording):  
 Rittmeister, the way I think about it is, it's like going up to the top of a mountain to use your analogy.
@@ -4197,16 +4197,16 @@ Okay. Well, I I do have another one for you, but you wouldn't trust me, would yo
 No. No.
 
 [03:03:29] Caller 58 (recording):  
-This one was told by my my sweet seventy six year old mom.
+This one was told by my my sweet 76-year-old mom.
 
 [03:03:34] Art Bell (recording):  
-Yeah, sure. Yeah, I bet. Yeah, your sweet seventy six year old. So
+Yeah, sure. Yeah, I bet. Yeah, your sweet 76-year-old. So
 
 [03:03:37] Caller 58 (recording):  
 We keep listening right now. So hi, mom. I love you, and we'll continue to keep listening to you. Have a good night, Art.
 
 [03:03:44] Art Bell (recording):  
-See you later, my sweet seventy-six-year-old mom. Ha! What a lead-in. Burned once, twice shy, dear. East of the Rockies, you're on the air. Hello.
+See you later, my sweet 76-year-old mom. Ha! What a lead-in. Burned once, twice shy, dear. East of the Rockies, you're on the air. Hello.
 
 [03:03:54] Caller 59 (recording):  
 Yes, I got a comment about that smoky thing in Maryland.

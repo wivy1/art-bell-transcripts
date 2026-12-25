@@ -612,7 +612,7 @@ Fundamentally.
 Fundamentally changing?
 
 [01:13:20] Joe Firmage:  
-Fundamentally. In fact, it got to the point that by age twenty one, I would say it's safe to say that for all intellectual intents and purposes, I was an atheist, or at least seriously agnostic, because what I saw in evidence around me from the world of science was so beautifully constructed, a gem that we call a cosmos, that surely this was more real than the you know the these seemingly heavily laden concepts of moralistic religions.
+Fundamentally. In fact, it got to the point that by age 21, I would say it's safe to say that for all intellectual intents and purposes, I was an atheist, or at least seriously agnostic, because what I saw in evidence around me from the world of science was so beautifully constructed, a gem that we call a cosmos, that surely this was more real than the you know the these seemingly heavily laden concepts of moralistic religions.
 
 [01:14:02] Art Bell:  
 Wow.

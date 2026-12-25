@@ -393,7 +393,7 @@ I have a question about the Chilbolton Chilbolton crop circles. The last I heard
 All right, speak up real loudly, too, Doug, if you can.
 
 [00:36:50] Caller 10 (Doug):  
-And the electrical engineer found these concentric concentric circles. When he stepped inside of them, there were eighty volts of static electricity coming up. Then nine one one happened, and I haven't heard anything more about the crop circles. I'm wondering if I missed the story. Is there any more news on that?
+And the electrical engineer found these concentric concentric circles. When he stepped inside of them, there were 80 volts of static electricity coming up. Then nine one one happened, and I haven't heard anything more about the crop circles. I'm wondering if I missed the story. Is there any more news on that?
 
 [00:37:08] George Noory:  
 I don't think there is any more news. I have not heard anything either, other than those first reports that you did. I would I would be very curious, though, to get your impression on crop circles. You know, Linda Moulton Howe is a great reporter, and you know she has done some tremendous investigative work about crop circles. I'd like your take on it. Do you think these? What kind of phenomena do you think it is, or do you think it's all man-made?
@@ -544,7 +544,7 @@ That was wasn't anything but radioactive. But going back to the original story, 
 Well, I was going to say they were not sure what they had there.
 
 [00:57:12] Eugene Mallove:  
-They weren't absolutely sure, and they made that clear in their in their paper that came out. It was a complicated story how this all came about. There was another university, Brigham Young, that was forty five miles away, and due to some unfortunate aspects of how they when they sought some funding from the Department of Energy, there was a review process, and the two groups got to know each other. There was jealousy involved, and there were suspicions involved. Professor Stephen Jones at Brigham Young University wanted to go out and disclose this whole discovery and his work, which was similar but not related to the heat that they were getting out, and it was a bad a bad scene.
+They weren't absolutely sure, and they made that clear in their in their paper that came out. It was a complicated story how this all came about. There was another university, Brigham Young, that was 45 miles away, and due to some unfortunate aspects of how they when they sought some funding from the Department of Energy, there was a review process, and the two groups got to know each other. There was jealousy involved, and there were suspicions involved. Professor Stephen Jones at Brigham Young University wanted to go out and disclose this whole discovery and his work, which was similar but not related to the heat that they were getting out, and it was a bad a bad scene.
 
 So this forced the public disclosure about 18 months before doctors Pons and Fleischmann really wanted to go public. So in other words, it was indeed a premature discovery because a premature announcement because they really didn't want to announce it. They felt it was nuclear. Jones felt his setup, his cell was was a nuclear kind of thing, producing only neutrons, no heat.
 
@@ -598,7 +598,7 @@ Right?
 What is that called? What kind of water is that?
 
 [01:01:52] Eugene Mallove:  
-That's ordinary. That's that's what we call that. You'd normally say that's ordinary water, but it has in it a tiny amount of heavy water. All water has heavy water in it. One sixty-seven hundredth, one over sixty-seven hundred, approximately. That fraction of water is heavy water, and it has that heavy hydrogen in it. And when you fuse that hydrogen in cold fusion. You get helium, and that helium, when you produce that, that's a non-toxic pollutant. It's the same kind of, of you wouldn't call it a pollutant. It's a non-toxic product. That helium is the same type of helium that you have in a kid's balloon. So the process produces a product which is of no negative consequence, and that amount of heavy water in that ordinary one gallon of gasoline, one gallon of water, pardon me, from from your brook pond or ocean, has enough heavy hydrogen in it such that when you fuse it to helium, you do get three hundred gallons of gasoline energy equivalent in terms of heat, not radiation.
+That's ordinary. That's that's what we call that. You'd normally say that's ordinary water, but it has in it a tiny amount of heavy water. All water has heavy water in it. One sixty-seven hundredth, one over sixty-seven hundred, approximately. That fraction of water is heavy water, and it has that heavy hydrogen in it. And when you fuse that hydrogen in cold fusion. You get helium, and that helium, when you produce that, that's a non-toxic pollutant. It's the same kind of, of you wouldn't call it a pollutant. It's a non-toxic product. That helium is the same type of helium that you have in a kid's balloon. So the process produces a product which is of no negative consequence, and that amount of heavy water in that ordinary one gallon of gasoline, one gallon of water, pardon me, from from your brook pond or ocean, has enough heavy hydrogen in it such that when you fuse it to helium, you do get 300 gallons of gasoline energy equivalent in terms of heat, not radiation.
 
 [01:03:02] George Noory:  
 That's incredible.
@@ -960,7 +960,7 @@ Could you get electrocuted if you touched this little apparatus?
 [01:43:45] Eugene Mallove:  
 No, not at all. It's very safe. What Dr. Case is working toward right at the moment is enhancing his process and making it, trying to make it self-sustained. I think that will be a big turning point when you can regularly make a cold fusion cell such as he has self-sustained. In other words, enough heat will be generated such that you won't have to supply any heat after it starts. It will self heat, as it were, much as a fire would do. Okay, a fire is self sustaining in the sense that you strike a match and you start a fire, and combustibles occur. But it kind of goes by itself as long as it's got fuel to burn.
 
-Exactly. Well, the same thing could happen in, and has happened actually, in several cold fusion reactions. There was one that a company called Clean Energy Technology had. They fell on hard times, unfortunately, and in fact, recently their CEO died. But neither here nor there. They had a cell that had twenty watts being put out, and they turned the input power off, and it stayed hot by itself for quite a while.
+Exactly. Well, the same thing could happen in, and has happened actually, in several cold fusion reactions. There was one that a company called Clean Energy Technology had. They fell on hard times, unfortunately, and in fact, recently their CEO died. But neither here nor there. They had a cell that had 20 watts being put out, and they turned the input power off, and it stayed hot by itself for quite a while.
 
 [01:45:02] George Noory:  
 That's pretty good. Let's go to some of the phone calls, okay? A lot of people want to talk with you about this fascinating cold fusion, this alternative energy. I'd like to see it in operation right now. To tell you the truth, first time caller, Mountain View, California. James, you're on Coast to Coast. Hi, James.
@@ -2383,7 +2383,7 @@ No, that's not true either.
 I bet he shoots that one down too.
 
 [03:46:01] Eugene Mallove:  
-Not after not after 1989 and what Pons and Fleischmann did. There are now small fusion reactors that are producing cold fusion, fusion of heavy hydrogen to helium, which has been detected and measured with no corresponding deadly radiation. That's happening. We have a cell in our laboratory that we've worked on for a year. That is, we put in acoustic energy into heavy water, which has heavy hydrogen in it, and we get out a rather significant excess heat signal. One experiment, we had eight solid excess heat watts coming out, twenty watts going in, twenty-eight or so going out, nineteen in, twenty-eight out, and very high signal-to-noise ratio.
+Not after not after 1989 and what Pons and Fleischmann did. There are now small fusion reactors that are producing cold fusion, fusion of heavy hydrogen to helium, which has been detected and measured with no corresponding deadly radiation. That's happening. We have a cell in our laboratory that we've worked on for a year. That is, we put in acoustic energy into heavy water, which has heavy hydrogen in it, and we get out a rather significant excess heat signal. One experiment, we had eight solid excess heat watts coming out, 20 watts going in, twenty-eight or so going out, nineteen in, twenty-eight out, and very high signal-to-noise ratio.
 
 No doubt about it. We didn't measure helium. We don't aren't equipped for it. But I bet your dollars to donuts, if we sample the gas and we eventually will in experiments, we'd find helium.
 

@@ -2372,7 +2372,7 @@ Yeah, I think that what happened really kind of proved that the soul of America,
 It was kind of a it was kind of a soul revival.
 
 [02:23:36] Caller 41 (Wade):  
-Yeah, I think it's been pretty fractured in the last ten or twenty years.
+Yeah, I think it's been pretty fractured in the last 10 or 20 years.
 
 [02:23:39] Art Bell:  
 No question about it.

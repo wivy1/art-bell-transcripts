@@ -244,7 +244,7 @@ And if you fire it, as you see the airplane rising,
 Right,
 
 [00:31:47] Caller 3 (Doug):  
-the airplane doesn't have a chance, and it would strike it in the belly, below the cabin, in front of the fuel tank, where the radar and the IFF transponders are. And six pounds, six and a half pounds of PETN and cyclonite will bring down anything.
+the airplane doesn't have a chance, and it would strike it in the belly, below the cabin, in front of the fuel tank, where the radar and the IFF transponders are. And six pounds, 6.5 pounds of PETN and cyclonite will bring down anything.
 
 [00:32:04] Art Bell:  
 Yeah,
@@ -469,7 +469,7 @@ Well, I think that's the way to get back. Is they will make tobacco illegal.
 Decriminalization is a different thing.
 
 [00:49:42] Caller 6:  
-Well, you see what I'm saying. This way, by making tobacco illegal, everyone's going to cry out, and they say, "Oh, they'll say okay if you therefore then make marijuana, you know, legal." And this is, I think, this whole thing is where they put the emphasis on a drug is a drug is a drug. I think it's mind altering, and to me, that's the difference. And I don't know. He just makes me mad doing something like that. It just makes you furious because there seems to be more and more controls over our lives. Where I don't know about you, but the last two days, hearing that Girl Scouts cannot sing the national anthem without paying a fee, hearing that we're going up in here in Sacramento, they're going to clamp down on driving cars that are over ten years old are going to get crushed, and hearing now this thing about cigarettes, you think, please, people, you know, figure out who is the party that believes in you know this overwhelming government control.
+Well, you see what I'm saying. This way, by making tobacco illegal, everyone's going to cry out, and they say, "Oh, they'll say okay if you therefore then make marijuana, you know, legal." And this is, I think, this whole thing is where they put the emphasis on a drug is a drug is a drug. I think it's mind altering, and to me, that's the difference. And I don't know. He just makes me mad doing something like that. It just makes you furious because there seems to be more and more controls over our lives. Where I don't know about you, but the last two days, hearing that Girl Scouts cannot sing the national anthem without paying a fee, hearing that we're going up in here in Sacramento, they're going to clamp down on driving cars that are over 10 years old are going to get crushed, and hearing now this thing about cigarettes, you think, please, people, you know, figure out who is the party that believes in you know this overwhelming government control.
 
 [00:50:46] Art Bell:  
 All right. Well, thank you, Yom. There is more control. There is no question about that. I think that if they think they can come into your driveway and take your car and crush it on the spot. That they are out of their minds. Now that may be an exaggeration of the smog two thing. I don't know. I'm trying to put that together. I've heard both sides. There was a, as you know, big demonstration and a lot of noise made by a couple of stations, one of them my affiliates in the San Francisco area, for good cause. And then a big demonstration against this smog two business. I find it hard to believe that it could really happen. I really do because they're going to go up a lot of driveways, crush a lot of cars, and they're going to meet a lot of really unhappy people in the process. I mean, I just can't imagine that occurring without a lot of people getting hurt, because that would be my response. You come on my property to crush my car, and you had better be ready for a fight. You know, a serious fight. So I just I find it hard to believe that there are a lot of things proposed, but to take 50 to 60% of the cars off the road. I don't think so. I think they will bite off more than they can chew. East of the Rockies, you're on the air. Hello.
@@ -589,7 +589,7 @@ I think I'm not sure exactly.
 In other words, why is it suddenly so in again?
 
 [00:57:20] Caller 8:  
-Yeah, I think they don't see. I think a lot of the people using the drugs don't have anybody to look at who has been using the drugs for about ten years or fifteen years or so and see how degenerated they've become by using these drugs.
+Yeah, I think they don't see. I think a lot of the people using the drugs don't have anybody to look at who has been using the drugs for about 10 years or 15 years or so and see how degenerated they've become by using these drugs.
 
 [00:57:36] Art Bell:  
 So our memories are woefully short.

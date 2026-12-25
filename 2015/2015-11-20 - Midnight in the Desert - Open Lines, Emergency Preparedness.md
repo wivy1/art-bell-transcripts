@@ -1414,7 +1414,7 @@ If you could do that,
 I could go.
 
 [01:34:53] Art Bell:  
-If you could do that, sorry, if you could do that, what would you tell your twenty-year-old self?
+If you could do that, sorry, if you could do that, what would you tell your 20-year-old self?
 
 [01:35:00] Caller 17 (Tom):  
 You know, I would say you know study harder. I would say quit goofing around with you know this stuff and that stuff. But you know, there's also

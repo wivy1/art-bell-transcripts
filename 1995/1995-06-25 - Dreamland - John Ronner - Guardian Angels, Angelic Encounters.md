@@ -199,7 +199,7 @@ Helping us.
 Angels.
 
 [00:20:06] John Ronner:  
-Angels. Yes, I think. Well, what came to my mind when you were talking about that was the fact that I think that our world is in flux, and we clearly see signs of that. I think even the materialists would concede that. We've got a technological revolution. We've gone from Kitty Hawk to Voyager in about seventy or eighty years.
+Angels. Yes, I think. Well, what came to my mind when you were talking about that was the fact that I think that our world is in flux, and we clearly see signs of that. I think even the materialists would concede that. We've got a technological revolution. We've gone from Kitty Hawk to Voyager in about 70 or 80 years.
 
 [00:20:21] Art Bell:  
 Exactly.

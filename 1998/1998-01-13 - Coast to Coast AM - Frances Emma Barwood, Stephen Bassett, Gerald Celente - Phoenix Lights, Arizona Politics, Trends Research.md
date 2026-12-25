@@ -494,7 +494,7 @@ I saw that demonstration on ABC's Good Morning America. It was incredible.
 Exactly. And do you know that the people from Infinite Energy Magazine had alerted the scientific press of the scientific science the science journalists of the major press to tell them that that was going to be on, and nobody picked up on it. Just think, Art, what this will mean to the oil industry.
 
 [01:03:04] Art Bell:  
-Well, I am thinking about that, and my next question is: Will we have this amazing discovery prior to or following our running out of fossil fuels? My understanding is, at present rates of usage, we've got about forty or forty-five years of fossil fuels left. After that, we better have Patterson fuel cells.
+Well, I am thinking about that, and my next question is: Will we have this amazing discovery prior to or following our running out of fossil fuels? My understanding is, at present rates of usage, we've got about 40 or 45 years of fossil fuels left. After that, we better have Patterson fuel cells.
 
 [01:03:25] Gerald Celente:  
 We believe we're going to see in the next couple of years. We may even hear of announcements of hot water heaters within the next two years. So this is on the doorstep, and nobody's going to stop it. You know, just as Edison didn't need General Electric or Bell didn't need AT&T. All of these scientists working out there, they don't need the major oil companies.

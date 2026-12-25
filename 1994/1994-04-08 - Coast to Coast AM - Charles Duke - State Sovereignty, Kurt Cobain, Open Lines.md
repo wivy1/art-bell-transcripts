@@ -2282,7 +2282,7 @@ Well, I know five other states where that that same legislation is pending.
 Yes, he indicated there are a number of states. He's had inquiries from, I believe, as many as forty states.
 
 [02:37:51] Caller 31 (Bill):  
-I woke my twenty three year old son up and told him about it, and he says, "You know, you're crazy." I had CNN on and didn't hear anything about it, and I told him, "I says, well, the vote was just been counted, and
+I woke my 23-year-old son up and told him about it, and he says, "You know, you're crazy." I had CNN on and didn't hear anything about it, and I told him, "I says, well, the vote was just been counted, and
 
 [02:38:01] Art Bell:  
 Oh no, it's real.

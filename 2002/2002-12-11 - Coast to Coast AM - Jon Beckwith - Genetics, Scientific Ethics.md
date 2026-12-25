@@ -1127,7 +1127,7 @@ How? Oh, I see. However, there have been a number of tests, Professor, actually 
 Yeah. No. In terms of biological weapons research, there certainly are. I think now well known, well accepted, you know, evidence that these experiments were done in various places, including. Are you from California yourself?
 
 [02:19:28] Art Bell:  
-Well, I'm. I'm in Nevada. Nevada, eight miles from California.
+Well, I'm. I'm in Nevada. Nevada, 8 miles from California.
 
 [02:19:33] Jon Beckwith:  
 Oh, your biological weapons research there. Anyway, both in Utah and California, but there were experiments in San Francisco where, unbeknownst to the people there, there were bacteria released to see what how much they'd spread, et cetera, with the potential dangers that people weren't aware of. And these have come out, I believe, because records were finally released under the Freedom of Information Act to discover this. So there certainly have been times, and it's not ancient history by any means, where at some level in our government and at some level of scientific experimentation, people went ahead and did things that unbeknownst to the people, that had potential dangers. We also know about experimentation with LSD, with what the impact on people was, where people were given LSD and they didn't know they're being given LSD, and sometimes serious consequences.

@@ -644,7 +644,7 @@ Right,
 Number one, huh?
 
 [00:49:16] Hal Lindsey:  
-Yes, I was forty years old.
+Yes, I was 40 years old.
 
 [00:49:18] Art Bell:  
 What is the idea of The Late Great Planet Earth? That indicates it's all over, sort of.

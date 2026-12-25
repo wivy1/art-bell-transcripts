@@ -1122,7 +1122,7 @@ Yes, Rostenkowski. What about him?
 [01:49:46] Caller 16 (Martin):  
 Well, it's going on today with the congressman, which is taking all these gifts and presents and stuff. It's a common thing. What happened? It's happening today with the congressman we have in office.
 
-The only point I want to make about this is that they're going back 20 years. You see, there is no statute limitations. In other words, someone can bring up a charge. some, and this is happening throughout the whole public, I guess. Fifteen or twenty years ago, somebody is going to bring up some kind of charge against you, and I don't really think that that's fair. That they should set some kind of.
+The only point I want to make about this is that they're going back 20 years. You see, there is no statute limitations. In other words, someone can bring up a charge. some, and this is happening throughout the whole public, I guess. 15 or 20 years ago, somebody is going to bring up some kind of charge against you, and I don't really think that that's fair. That they should set some kind of.
 
 [01:50:31] Art Bell:  
 Well, some of what they're charging Rostenkowski with is very current. It's not all back twenty years. A lot of it's very current, sir.

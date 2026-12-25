@@ -64,7 +64,7 @@ Well, they have suggested that schools will be open tomorrow in Manhattan, that 
 Sure.
 
 [00:08:38] Kraig Kitchin:  
-But even in hushed tones, you can hear people around Manhattan who are not necessarily ready to go back to do business or to because it's such a superficial, almost callous-like disrespect you know for what has gone on. Literally less than two miles away, where we just know that there are potentially thousands of people buried under the rubble of almost four thousand or four million square feet of office space that has just crumbled in front of us today.
+But even in hushed tones, you can hear people around Manhattan who are not necessarily ready to go back to do business or to because it's such a superficial, almost callous-like disrespect you know for what has gone on. Literally less than 2 miles away, where we just know that there are potentially thousands of people buried under the rubble of almost four thousand or four million square feet of office space that has just crumbled in front of us today.
 
 [00:09:07] Art Bell:  
 The president seemed to suggest, at the core of his message, perhaps, and that's where they're taking this from, that we can't be defeated by terrorism and will not be defeated by terrorism. You know, steel and concrete may be, but we are not, and so people from that may be taking the message that they should pick up and continue. Kraig, I can't thank you enough for coming on the air. I just I wanted to get some sense since you were right there in the middle of it all, what the city was like tonight, and you gave that to me.

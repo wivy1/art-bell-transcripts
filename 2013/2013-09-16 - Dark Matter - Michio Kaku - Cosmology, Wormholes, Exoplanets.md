@@ -239,7 +239,7 @@ Wow. So it's causing a national crisis. You know, that's the third largest econo
 All right, on behalf of my wife and others, I want to ask this: I when it happened, when Fukushima happened, I was in the Philippines. You know, we were worried to death. Oh, the radiation's going to come this way. Of course, it went toward the U.S. instead, because that's where the prevailing winds, I guess, take it. Now, here's my question: They're pouring all of this water on the reactors to keep them from further, I guess, meltdown, and this water is running off. They're trying to capture it as best they can, but they're not doing a really good job. A lot of it's leaking into the Pacific Ocean.
 
 [00:51:04] Michio Kaku:  
-That's right. Tepco, the utility, has now admitted that they bungled the cleanup operation. Three hundred tons worth of radioactive water, we think, have spilled into the outside environment and probably into the Pacific Ocean. The Korean government is now threatening not to purchase any more fish from Japan because of this crisis. This is going to escalate as a consequence of this. And Tepco, unfortunately, is sort of like you know the three Stooges operating a nuclear power plant-Moe, Larry, and Curly-chasing each other around the control room, hitting each other over the head. We have a bunch of incompetence running that nuclear power plant. I think that eventually the government's going to have to take over and do what Gorbachev did back in 1986, and that is call out the military. It was a military operation that finally got the Chernobyl under control, and I think the Japanese government may have to do something similar. Admit that the utility is totally outclassed, outgunned, and they should perhaps bring in the military.
+That's right. Tepco, the utility, has now admitted that they bungled the cleanup operation. 300 tons worth of radioactive water, we think, have spilled into the outside environment and probably into the Pacific Ocean. The Korean government is now threatening not to purchase any more fish from Japan because of this crisis. This is going to escalate as a consequence of this. And Tepco, unfortunately, is sort of like you know the three Stooges operating a nuclear power plant-Moe, Larry, and Curly-chasing each other around the control room, hitting each other over the head. We have a bunch of incompetence running that nuclear power plant. I think that eventually the government's going to have to take over and do what Gorbachev did back in 1986, and that is call out the military. It was a military operation that finally got the Chernobyl under control, and I think the Japanese government may have to do something similar. Admit that the utility is totally outclassed, outgunned, and they should perhaps bring in the military.
 
 [00:52:10] Art Bell:  
 Wow, self defense forces or U.S. military?
@@ -1052,7 +1052,7 @@ But apparently, NASA will bypass the moon. The Chinese will be on the moon aroun
 Well, I would say that ultimately it would be to our advantage on Earth to begin to place humans, wouldn't it, on other planets? Difficult as it may be, just in case.
 
 [02:13:00] Michio Kaku:  
-Yeah, I think we should be a two-planet species. Carl Sagan mentioned that a two-planet species, because you know we have everything in one basket-that is the Earth-and one one dinosaur-killing asteroid, six miles across, can wipe out all life as we know it. Yes. And so, yeah, we need a backup-a backup, you know, humanity 2.0. And so, colonizing Mars is a difficult process. It would take decades to centuries, but you know you got to start somewhere. So Mars is is one possibility. And
+Yeah, I think we should be a two-planet species. Carl Sagan mentioned that a two-planet species, because you know we have everything in one basket-that is the Earth-and one one dinosaur-killing asteroid, 6 miles across, can wipe out all life as we know it. Yes. And so, yeah, we need a backup-a backup, you know, humanity 2.0. And so, colonizing Mars is a difficult process. It would take decades to centuries, but you know you got to start somewhere. So Mars is is one possibility. And
 
 [02:13:37] Art Bell:  
 Well, they're always talking about you know. Yesterday we had this close call with an asteroid.
@@ -1760,7 +1760,7 @@ Ah, well, it's substantially more than that. That's when I started listening to 
 That's a lot of miles.
 
 [03:11:39] Caller 14:  
-That's a lot of miles. I'm well. I'm well past the three million mile mark, and still going strong at fifty five years old.
+That's a lot of miles. I'm well. I'm well past the three million mile mark, and still going strong at 55 years old.
 
 [03:11:48] Art Bell:  
 That's really something. I you know I often thought, thank you, when I was oh I don't know what's the right word younger I guess that's the right word that I'd love to be an over-the-road trucker. Absolutely, would love it. I mean, just being out there with your own thoughts, and radio, and whatever. I think it'd be cool.

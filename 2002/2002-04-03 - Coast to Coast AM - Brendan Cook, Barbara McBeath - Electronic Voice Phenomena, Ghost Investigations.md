@@ -320,7 +320,7 @@ Anyways, I called about that fish that you got up on your website.
 Oh, you know, he put it up, calling it funny fish, and I guess that's what the person in the email called it. But there's nothing very funny about it in a lot of ways, it's kind of sick. I mean, it's like one head and two bodies.
 
 [00:35:18] Caller 3 (Patrick):  
-Yeah, it's a mutation of a northern pike. I live right on the Mississippi River. Been fishing it for ever since I've been ten years old.
+Yeah, it's a mutation of a northern pike. I live right on the Mississippi River. Been fishing it for ever since I've been 10 years old.
 
 [00:35:26] Art Bell:  
 Well, you know, if I caught something like that, you know, I'd probably throw my whole rod and reel back in the water.

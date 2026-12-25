@@ -1211,7 +1211,7 @@ You know, if you had to turn, I told you, if you had to turn your light on for s
 Right. Were you all firemen, or were there any civilians with you?
 
 [01:39:16] Richard Picciotto:  
-Not. There was one civilian. This one. Well, I'll get- I'll get into that too. There was one civilian. This sixty-year-old woman from Brooklyn, Josephine, who she worked on the 83rd floor. She worked her way down from the 83rd, but she had bad legs, and she was exhausted. And then there was one Port Authority police officer who was with us also.
+Not. There was one civilian. This one. Well, I'll get- I'll get into that too. There was one civilian. This 60-year-old woman from Brooklyn, Josephine, who she worked on the 83rd floor. She worked her way down from the 83rd, but she had bad legs, and she was exhausted. And then there was one Port Authority police officer who was with us also.
 
 [01:39:38] Art Bell:  
 So then, just one civilian, really?

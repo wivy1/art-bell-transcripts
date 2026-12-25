@@ -89,7 +89,7 @@ Then we got cow's head in the mail, and we immediately stuck it into. We've got 
 Fresh meat,
 
 [00:10:18] Colm Kelleher:  
-Fresh meat, if possible. Yep. So that the first thing we did was we contacted a forensic scientist from out of town. He's actually from Texas. We did a lot of consultation with him, and it ended up that he flew into town, and we spent ten to twelve hours in a laboratory we have here, going through that animal's head, sampling the animal once it had begun to thaw at this stage, and then we sampled it. We just published a report on our website detailing what we found in that animal, and I think it's probably a first in animal mutilation for several reasons in animal mutilation research, but it is one of over a dozen cases that have happened.
+Fresh meat, if possible. Yep. So that the first thing we did was we contacted a forensic scientist from out of town. He's actually from Texas. We did a lot of consultation with him, and it ended up that he flew into town, and we spent 10 to 12 hours in a laboratory we have here, going through that animal's head, sampling the animal once it had begun to thaw at this stage, and then we sampled it. We just published a report on our website detailing what we found in that animal, and I think it's probably a first in animal mutilation for several reasons in animal mutilation research, but it is one of over a dozen cases that have happened.
 
 [00:11:09] Art Bell:  
 I understand there's been many more. Now, can you give us a brief overview of what's in that article? What did you find?

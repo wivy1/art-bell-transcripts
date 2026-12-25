@@ -23,7 +23,7 @@ Thanks, Art, and I am still haunted by what happened a week ago on Sunday night,
 Where were you?
 
 [00:06:06] Linda Moulton Howe:  
-I was in the Ozark National Forest of Northwest Arkansas with eight other people who had driven out there from the Eureka Springs Earth Mysteries Conference, and there was no moon. The sky was absolutely clear and vivid with stars. We were there to look for the mysterious lights that have long been reported in the Piney River Valley, ten miles north of Dover, which is about an hour northwest of Little Rock.
+I was in the Ozark National Forest of Northwest Arkansas with eight other people who had driven out there from the Eureka Springs Earth Mysteries Conference, and there was no moon. The sky was absolutely clear and vivid with stars. We were there to look for the mysterious lights that have long been reported in the Piney River Valley, 10 miles north of Dover, which is about an hour northwest of Little Rock.
 
 Four of us were at one end of a long wall above the valley, and four more witnesses were at the other end of the wall. I was staring down into the dark valley, looking for light activity, when I heard pilot and flight mechanic Bob Martin's voice from the furthest group say, "Oh my God!"
 
@@ -1136,7 +1136,7 @@ Yes.
 Okay. Here's a police officer in the United Kingdom, whose name is a police constable Dave Toon.
 
 [01:37:54] Dave Toon (recording):  
-When I lowered the binoculars and turned to my right, about ten yards to my right was this big black cat, and I could see that it was about the size of a small fox, certainly two to three times bigger than a household cat. It turned, looked at me, and then ran off. But as it ran, it ran in a loping sort of movement, keeping its head very, very still and very low to the ground, which again is reminiscent of large black cats, such as panthers and that type of animal.
+When I lowered the binoculars and turned to my right, about 10 yards to my right was this big black cat, and I could see that it was about the size of a small fox, certainly two to three times bigger than a household cat. It turned, looked at me, and then ran off. But as it ran, it ran in a loping sort of movement, keeping its head very, very still and very low to the ground, which again is reminiscent of large black cats, such as panthers and that type of animal.
 
 [01:38:24] Art Bell:  
 All right, so there you have a police officer down in the United Kingdom. Very interesting. And then there's a, I guess yet, well, no, there is not. That was the same cut. I see. Okay, so we're going to move from there to chupacabras in a second. But these phantom cats, do they? So they disappear. They just poof.
@@ -1571,7 +1571,7 @@ Absolutely.
 Very very serious stories. I mean, seen again and again and again and again. So, and now in modern times, we're even seeing more of them, of these monster like things in the very deep.
 
 [02:20:29] Peter von Puttkamer:  
-Well, let me just tell you another thing about this creature that it was. There was a series of coincidental things that happened on this that were quite remarkable for me. Now we interviewed this lady that Terry Osland, who you heard first, her encounter with this creature. It was she was walking her dog and she came down to the beach and this animal was on the beach, thirty to forty feet long. The neck was up fifteen feet in the air, staring at her.
+Well, let me just tell you another thing about this creature that it was. There was a series of coincidental things that happened on this that were quite remarkable for me. Now we interviewed this lady that Terry Osland, who you heard first, her encounter with this creature. It was she was walking her dog and she came down to the beach and this animal was on the beach, thirty to forty feet long. The neck was up 15 feet in the air, staring at her.
 
 And.
 
@@ -1856,7 +1856,7 @@ There was a schoolteacher, Neil. His family was like something like Harry and th
 Well, in this country, Peter, people paint Bigfoot as gigantic, extremely strong, but very shy, avoiding man almost every opportunity it gets. And then when it does have interaction with man, it's very friendly. It's generally very friendly. But this doesn't sound friendly at all.
 
 [02:40:50] Peter von Puttkamer:  
-No, the juvenile versions of them. They that's the one Neil saw. They talking about an animal about six feet high. That they decided they it liked to play hide and seek with them, and it would come by. They'd leave food out for it. It would take the food. I mean, you should. I saw the areas. I mean, they're talking about you know huge, you know trees and bushes have been pushed out of the way. It's not something sort of a person jogging down a trail would do. So they're talking about something that leaves a big footprint on the land, so to speak. It when it moves, it just crashes and moves everything out of the way. And our Yowie hunters have had incidents where they've had rocks thrown at them.
+No, the juvenile versions of them. They that's the one Neil saw. They talking about an animal about 6 feet high. That they decided they it liked to play hide and seek with them, and it would come by. They'd leave food out for it. It would take the food. I mean, you should. I saw the areas. I mean, they're talking about you know huge, you know trees and bushes have been pushed out of the way. It's not something sort of a person jogging down a trail would do. So they're talking about something that leaves a big footprint on the land, so to speak. It when it moves, it just crashes and moves everything out of the way. And our Yowie hunters have had incidents where they've had rocks thrown at them.
 
 [02:41:38] Art Bell:  
 That's typical of Bigfoot as well.

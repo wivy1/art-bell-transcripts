@@ -698,7 +698,7 @@ All right. Well, he's here.
 I'm- I'm happy to have his input. How did you discover rods, Jose?
 
 [00:53:36] Jose Escamilla:  
-Well, right after the Northridge earthquake, I went back to Roswell, New Mexico. I grew up in New Mexico and grew up in Roswell, and I went back home to see my mom after the Northridge earthquake occurred here. And on March 5th, 1994, I had a UFO encounter. I videotaped 16 minutes of video that were shot about nine miles south of Roswell near the airbase, the former Walker Air Force Base. And after that, I went back on the 19th of March and was kind of just doing a little pseudo documentary of what I documented on the 5th of March. And on March 19th, I saw something that you know that flew right over me in the viewfinder. I saw it, and you can hear me say, "That's an insect. That's a bird. That's an insect." Well, when I looked at the stuff in slow motion, you know, as an editor, I looked for things. Especially in those days, I was looking for UFOs. I saw this thing. It looked like a snake came from across the road and flew right over me, and it was what I thought was a misfilmed insect.
+Well, right after the Northridge earthquake, I went back to Roswell, New Mexico. I grew up in New Mexico and grew up in Roswell, and I went back home to see my mom after the Northridge earthquake occurred here. And on March 5th, 1994, I had a UFO encounter. I videotaped 16 minutes of video that were shot about 9 miles south of Roswell near the airbase, the former Walker Air Force Base. And after that, I went back on the 19th of March and was kind of just doing a little pseudo documentary of what I documented on the 5th of March. And on March 19th, I saw something that you know that flew right over me in the viewfinder. I saw it, and you can hear me say, "That's an insect. That's a bird. That's an insect." Well, when I looked at the stuff in slow motion, you know, as an editor, I looked for things. Especially in those days, I was looking for UFOs. I saw this thing. It looked like a snake came from across the road and flew right over me, and it was what I thought was a misfilmed insect.
 
 [00:54:29] Art Bell:  
 All right. Now you saw this in the viewfinder. Mm-hmm. That's kind of interesting. You saw it in and you were using what kind of camera?
@@ -1031,7 +1031,7 @@ How does that go to suggesting, though, that a rod has actual mass?
 Well, the mass of the rod. I mean, you have to figure. You know, if the sunlight can if the shadow can overshadow most of the torso, you know, it's definitely got mass. I mean, we've got footage of them going in the ocean and they fall in, they leave a bubble trail.
 
 [01:11:40] Art Bell:  
-If it's that big, if it's four feet long, let's say. Mm. This is so so convincing. Then how can we not see it? In other words, how can we not see it with normal vision? Now, I can see them in the manner occasionally that I talked about, but that's sort of a out of the corner of your eye. Did I really see that kind of thing? I know that's what I'm seeing, but what if it's that big? How are our eyes not able to see it, but a camera can?
+If it's that big, if it's 4 feet long, let's say. Mm. This is so so convincing. Then how can we not see it? In other words, how can we not see it with normal vision? Now, I can see them in the manner occasionally that I talked about, but that's sort of a out of the corner of your eye. Did I really see that kind of thing? I know that's what I'm seeing, but what if it's that big? How are our eyes not able to see it, but a camera can?
 
 [01:12:12] Jose Escamilla:  
 Well, our brain cancels out a lot of stuff. You know, we're not looking for this. You know, I've seen them. I've seen big ones, man. I mean, and they're big. You know, I've seen them with a naked eye. It's just that I'm used to seeing them.
@@ -1292,7 +1292,7 @@ That's amazing.
 Yeah, it's amazing. There's, it looks like a Mexican man, I guess.
 
 [01:27:26] Jose Escamilla:  
-Right, well, it is. It's a little ten year old mariachi kid, man.
+Right, well, it is. It's a little 10-year-old mariachi kid, man.
 
 [01:27:30] Art Bell:  
 Is that right?
@@ -2027,7 +2027,7 @@ Right.
 How might we go about catching a rod? That would be the next step.
 
 [02:14:00] Jose Escamilla:  
-Okay, I was at the cave two and a half weeks ago in Mexico, and I saw two of them with the naked eye, and they were going so slow, I could have mistaken them for birds, but they weren't birds. They were actually rods. And I tell you, Art, if I would have had one of these nets, on you know, like a swimming pool net that you clean your garbage out of a swimming pool. Yes, a skimmer, you know, ten feet long. I could have swooped one up. They were that close, but they were, you know, you've got to know this cave. It's like a steep drop, 1,250 feet down, but they were right there, man, in front of me, and I saw them with a naked eye. And they were going slow enough for once. They weren't going zipping by real fast. I saw the undulations. I saw the length of those. They were maybe about a foot long. I could have nabbed one or two of them.
+Okay, I was at the cave two and a half weeks ago in Mexico, and I saw two of them with the naked eye, and they were going so slow, I could have mistaken them for birds, but they weren't birds. They were actually rods. And I tell you, Art, if I would have had one of these nets, on you know, like a swimming pool net that you clean your garbage out of a swimming pool. Yes, a skimmer, you know, 10 feet long. I could have swooped one up. They were that close, but they were, you know, you've got to know this cave. It's like a steep drop, 1,250 feet down, but they were right there, man, in front of me, and I saw them with a naked eye. And they were going slow enough for once. They weren't going zipping by real fast. I saw the undulations. I saw the length of those. They were maybe about a foot long. I could have nabbed one or two of them.
 
 [02:14:43] Art Bell:  
 Has anybody ever seen a rod motionless?
@@ -2330,10 +2330,10 @@ Yes,
 But those have been basically of the same size and stature. But you know, you could be exhibiting a playing activity as a youth or training of some way. The mind just goes and goes where you could talk about it, but rods of various sizes are pretty common. We had thought earlier that rods could might have been very big, but there's just physical limitations of that to kind of bring it down to a certain size.
 
 [02:27:09] Art Bell:  
-Well, four feet is pretty big.
+Well, 4 feet is pretty big.
 
 [02:27:11] James A. Peters:  
-Four feet is huge. I mean, that's to me that's you're reaching at the very limits of credibility there. You know, when you start talking about something that big, that fast, and moving it, but again, that might be one thing about the cave is that it's such a remote environment. Until just very recently, only the local natives. I mean, it was wasn't discovered until the early 60s by scientists, and so it's left undisturbed. And maybe that's one place where the larger rods are allowed to.
+4 feet is huge. I mean, that's to me that's you're reaching at the very limits of credibility there. You know, when you start talking about something that big, that fast, and moving it, but again, that might be one thing about the cave is that it's such a remote environment. Until just very recently, only the local natives. I mean, it was wasn't discovered until the early 60s by scientists, and so it's left undisturbed. And maybe that's one place where the larger rods are allowed to.
 
 [02:27:39] Art Bell:  
 Like you grow big fish in certain areas.

@@ -2731,7 +2731,7 @@ Yeah, that's right. That's that's the reason.
 Irritating. You think they go more than? I mean, if somebody tries to call your number, there's no way. Well, I got through, but there's usually no way.
 
 [04:40:35] Art Bell:  
-Here's the way I let me tell you how I look at it. All right, believe it or not, even though this is not going to satisfy you, it's the truth. If you're out there dialing and dialing and dialing and trying to get through, your odds of making it through are just as good the way I do it as if I were to, for example, have some call screener who took all the calls and put them on hold, and I just took one after another, and somebody was on hold for thirty or forty five minutes. Right. Your odds are exactly as good.
+Here's the way I let me tell you how I look at it. All right, believe it or not, even though this is not going to satisfy you, it's the truth. If you're out there dialing and dialing and dialing and trying to get through, your odds of making it through are just as good the way I do it as if I were to, for example, have some call screener who took all the calls and put them on hold, and I just took one after another, and somebody was on hold for 30 or 45 minutes. Right. Your odds are exactly as good.
 
 [04:41:04] Caller 23 (Dave):  
 Sure, sure, because I spent 35 minutes at least trying to call you.

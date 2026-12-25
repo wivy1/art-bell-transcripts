@@ -44,7 +44,7 @@ Yes, and he is in a major Midwestern university. He has been helping me and seve
 All right, can you can you before we get to that, tell us what kind of tests were done on the material?
 
 [00:02:36] Linda Moulton Howe (recording):  
-Yes, you gave him ten pieces, and the ten pieces broke down into five small, turn out to be—this is very interesting. They are perfect squares. They've been measured, and they are exactly six millimeters by six millimeters square and less than one millimeter thick, and every one of those five little squares weighs exactly 160 milligrams each.
+Yes, you gave him ten pieces, and the ten pieces broke down into five small, turn out to be—this is very interesting. They are perfect squares. They've been measured, and they are exactly 6 millimeters by 6 millimeters square and less than 1 millimeter thick, and every one of those five little squares weighs exactly 160 milligrams each.
 
 [00:03:14] Art Bell (recording):  
 How likely is that? Because the pieces I gave you, Linda, were not all shaped the same. I gave you some circles, I think, some oblongs, and some squares.
@@ -62,7 +62,7 @@ Squares, and they exactly weigh 160 milligrams each, and they are machined. The 
 And
 
 [00:04:12] Linda Moulton Howe (recording):  
-They can go down to the surface, and they can keep going down and down, and get down to one to two microns. And to show you how small that is, if you could take and isolate a single blood cell out of your blood stream, it would be about seven microns in diameter. A blood cell. They're going down to one to two microns, which is about a third the size of a blood cell. To take a look at things on these artifacts that you sent, and when they get to a place that they're interested in, or various places, they then can a ratchet change into a particular kind of a switch, which is the energy dispersive spectroscopy. And when you find out what you want to measure, you're on a spot. This will determine exactly what elements are there. Well, when they did this on the five little squares, on the two ellipticals, which also were six millimeters wide.
+They can go down to the surface, and they can keep going down and down, and get down to 1 to 2 microns. And to show you how small that is, if you could take and isolate a single blood cell out of your blood stream, it would be about 7 microns in diameter. A blood cell. They're going down to 1 to 2 microns, which is about a third the size of a blood cell. To take a look at things on these artifacts that you sent, and when they get to a place that they're interested in, or various places, they then can a ratchet change into a particular kind of a switch, which is the energy dispersive spectroscopy. And when you find out what you want to measure, you're on a spot. This will determine exactly what elements are there. Well, when they did this on the five little squares, on the two ellipticals, which also were 6 millimeters wide.
 
 [00:05:15] Art Bell (recording):  
 I'm going to ask you to hold on for just just a moment, if you would, and we'll be right back to you. We are at the half hour mark, folks. Linda, are you there?
@@ -74,7 +74,7 @@ Yes, I hear you.
 All right. So we were on the smaller pieces, and you said they weighed 160 grams each.
 
 [00:05:33] Linda Moulton Howe (recording):  
-Yeah, the five, and out of the ten pieces that you sent, eight of the ten had a common denominator of each being six millimeters wide. So there were five that were perfectly square. There were two elliptical that were six millimeters by eight millimeters, and the circle was six millimeters in diameter. So six millimeter seemed to be a constant at least in some of these dimensions. Now, on the we'll call it the very thin blade, it measured exactly 10 inches by 1.5 inches, which the scientists thought was unusual. That anything would end up in even inches, which is a terrestrial measurement. That could be that it was sawn off from something that's unknown. He thought that was strange that it should measure so exactly. The last piece is a approximately two and three eighths inches by one and fifteen sixteenths inches, not square, almost square. We'll call it the vent. It is a it's small, very very thin object. very thin slit throughout it.
+Yeah, the five, and out of the ten pieces that you sent, eight of the ten had a common denominator of each being 6 millimeters wide. So there were five that were perfectly square. There were two elliptical that were 6 millimeters by 8 millimeters, and the circle was 6 millimeters in diameter. So 6 millimeter seemed to be a constant at least in some of these dimensions. Now, on the we'll call it the very thin blade, it measured exactly 10 inches by 1.5 inches, which the scientists thought was unusual. That anything would end up in even inches, which is a terrestrial measurement. That could be that it was sawn off from something that's unknown. He thought that was strange that it should measure so exactly. The last piece is a approximately two and three eighths inches by one and fifteen sixteenths inches, not square, almost square. We'll call it the vent. It is a it's small, very very thin object. very thin slit throughout it.
 
 [00:06:48] Art Bell (recording):  
 Yes.
@@ -131,7 +131,7 @@ A type of crinkly thing that would regain its shape.
 And and he said he told me in that interview that he never personally crinkled them up. His father told him that. He never did it himself, but he said that he did handle the material. He saw for himself those fuchsia-colored symbols in these little three-eighths of an inch wide, little beams that were so light and have been compared in other research to balsa wood, looking like sort of a silvery, coppery color, but being compared to balsa wood. Again, all of that is quite different from this aluminum, aluminum, aluminum.
 
 [00:15:21] Linda Moulton Howe:  
-Okay, for round two, one of the packages that I received was from Mr. Edward Stork of Denver, Pennsylvania, who has studied on his own a lot about metallurgy, and he called me to say that a piece of 99% pure aluminum, exactly six millimeters by six millimeters by one millimeter, would have to weigh ninety-seven milligrams, not the one hundred sixty milligrams that the university scientists found for each of the five little squares.
+Okay, for round two, one of the packages that I received was from Mr. Edward Stork of Denver, Pennsylvania, who has studied on his own a lot about metallurgy, and he called me to say that a piece of 99% pure aluminum, exactly 6 millimeters by 6 millimeters by 1 millimeter, would have to weigh 97 milligrams, not the 160 milligrams that the university scientists found for each of the five little squares.
 
 [00:15:55] Art Bell:  
 No, they they did photography. They did the electron scanning microscope and all the rest on the little piece on the outside of it, and found nothing. As you said, aluminum, aluminum, aluminum. Right. And so that should weigh a ninety-seven. And instead,

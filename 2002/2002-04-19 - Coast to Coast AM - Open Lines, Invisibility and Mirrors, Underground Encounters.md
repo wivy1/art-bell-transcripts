@@ -1760,7 +1760,7 @@ You know they have the mirrors.
 Yeah, of course.
 
 [01:50:25] Caller 22 (Trace):  
-Well, I was sitting there. I was about twelve years old, and of course, you know, at that age, you're looking at what you can do to your hair and all of that kind of thing. And then all of a sudden, it's like I felt this change in energy. It was very strange, and it really kind of frightened me.
+Well, I was sitting there. I was about 12 years old, and of course, you know, at that age, you're looking at what you can do to your hair and all of that kind of thing. And then all of a sudden, it's like I felt this change in energy. It was very strange, and it really kind of frightened me.
 
 [01:50:44] Art Bell:  
 Twelve-year-old girls have a lot of energy.

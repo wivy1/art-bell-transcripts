@@ -415,7 +415,7 @@ They have this wonderful thing they like to do with me. They wake me up in the m
 All right, Michelle, hold tight. When we come back, I want you to describe the beings themselves. That's that's very valuable, and as as descriptive as you can be about them. We'll be right back. Aren't you?
 
 [00:28:58] Michelle LaVigne:  
-Well, I would say that the small ones average from probably about the height of a doorknob. That's like three feet or so to maybe close, maybe a little bit up to four feet or so around there. And the taller ones who are who are noticeably thinner thinner, and I think they're even a little bit longer than the shorter ones. Tend to maybe go from like four, four and a half feet. I've seen them probably up to about five feet. I'm five four, so I'm just sort of judging by my own height.
+Well, I would say that the small ones average from probably about the height of a doorknob. That's like 3 feet or so to maybe close, maybe a little bit up to 4 feet or so around there. And the taller ones who are who are noticeably thinner thinner, and I think they're even a little bit longer than the shorter ones. Tend to maybe go from like four, four and a half feet. I've seen them probably up to about 5 feet. I'm five four, so I'm just sort of judging by my own height.
 
 [00:29:31] Art Bell:  
 Okay. Gosh. So they come in all kinds of varieties and sizes.
@@ -1429,7 +1429,7 @@ You know, I get it. I get this a lot. A lot of that, sure.
 Yeah, I want to go. I want the experience. And now that we've added the sex to it, I imagine we're going to have. Well, anyway.
 
 [01:29:58] Michelle LaVigne:  
-But generally, I get it from fifteen-year-olds when I'm watching Star Trek. To
+But generally, I get it from 15-year-olds when I'm watching Star Trek. To
 
 [01:30:01] Art Bell:  
 Be honest

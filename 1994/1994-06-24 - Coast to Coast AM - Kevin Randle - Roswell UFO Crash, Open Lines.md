@@ -1345,7 +1345,7 @@ How you doing? I got a little story to relate, if I may.
 It's going to have to be a little one.
 
 [01:25:16] Caller 19:  
-Okay. Four boys. We were ten years old, 1962. We were we were camping out. We were all watching the stars, counting shooting stars, and a ball of fire shot across right over the top of us, going horizontal.
+Okay. Four boys. We were 10 years old, 1962. We were we were camping out. We were all watching the stars, counting shooting stars, and a ball of fire shot across right over the top of us, going horizontal.
 
 We thought it was you know really crazy, but over the years I've decided that it wasn't a flying saucer, but it was something that was statically controlled. It made it it made a noise like a oh like a a razor or something. It made noise and left a little trail.
 
@@ -1707,7 +1707,7 @@ Well, it's, it's interesting. It's, it's kind of scary. There are a number of pe
 Well, I thought a lot of what the president had to say yesterday was very chilling indeed, because it feels like a precursor to either regulation or legislation that would attempt to silence such critics.
 
 [02:02:42] Caller 22 (Otis):  
-Uh-huh. Well, you know what is amazing to me? Him being the president of the United States, if anybody has the ability to get his word and his message out, it's this man. And you know, I mean, who is he to, to start going off and putting down on talk show hosts? This is a free country - where it used to be. I'm not so sure if my generation is going to have much of a free country in the next ten to twenty years, or even in the next couple.
+Uh-huh. Well, you know what is amazing to me? Him being the president of the United States, if anybody has the ability to get his word and his message out, it's this man. And you know, I mean, who is he to, to start going off and putting down on talk show hosts? This is a free country - where it used to be. I'm not so sure if my generation is going to have much of a free country in the next 10 to 20 years, or even in the next couple.
 
 [02:03:12] Art Bell:  
 Yeah,
@@ -1724,7 +1724,7 @@ Thank you.
 [02:03:18] Art Bell:  
 I wonder about the same thing, and I asked that almost that very question in a different form yesterday morning.
 
-In another thirty or fifty years, as we all look back at America's history, on roughly what date do you think we will conclude that American individualism, American basic freedoms, as described in the Bill of Rights, basically began to disappear? What sort of historical judgment would you make about that? A lot of people said in the '70s, Art.
+In another 30 or 50 years, as we all look back at America's history, on roughly what date do you think we will conclude that American individualism, American basic freedoms, as described in the Bill of Rights, basically began to disappear? What sort of historical judgment would you make about that? A lot of people said in the '70s, Art.
 
 On the wild card line, you're on the air. Hello.
 

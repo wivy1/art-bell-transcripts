@@ -1619,7 +1619,7 @@ That's certainly the one that's the scariest to me when I think about the ramifi
 And so it will replace the polygraph, of course?
 
 [02:21:50] Lauren Weinstein:  
-Oh, if those if the brain fingerprinting systems pan out, I'm sure they'll replace polygraphs. Now the question is going to be, how are they going to be? How are these systems going to be controlled? Are employers going to be able to use it? Can they sit you down and say, look, we're missing five gallons of paint from the stockroom. Are you the one that took it? I mean, it's going to be like Captain Queeg on The Caine Mutiny, trying to find the missing strawberries. Are they going to wheel out the brain scanner willy-nilly without appropriate legal controls on it? It would change the world.
+Oh, if those if the brain fingerprinting systems pan out, I'm sure they'll replace polygraphs. Now the question is going to be, how are they going to be? How are these systems going to be controlled? Are employers going to be able to use it? Can they sit you down and say, look, we're missing 5 gallons of paint from the stockroom. Are you the one that took it? I mean, it's going to be like Captain Queeg on The Caine Mutiny, trying to find the missing strawberries. Are they going to wheel out the brain scanner willy-nilly without appropriate legal controls on it? It would change the world.
 
 [02:22:23] Art Bell:  
 Let's back up a little bit in biometric identification. For example, in a lot of modern movies, you see people required to stare into a machine, and the machine reads their iris or their eyeball or whatever it does.

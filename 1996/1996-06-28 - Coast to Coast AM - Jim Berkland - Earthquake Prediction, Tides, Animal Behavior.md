@@ -191,7 +191,7 @@ Yep.
 And so you knew this quake was coming somehow.
 
 [00:13:20] Jim Berkland:  
-Oh yes. Well, we had the highest tidal force in three years on October 14th, 1989. We had the full moon and the closest approach of the moon in three years, only three hours apart. And the exact same thing happened back in 1865 on October 4th and October 8th of 1865. A seven magnitude quake hit the San Andreas Fault near Loma Prieta. And so, with the same conditions developing, I could see the probabilities were there at the start of the year, and I issued a little pamphlet saying that between the 14th and 21st, there was an 80% chance that there would be a three and a half to six magnitude quake, or five and a half magnitude at the top. And then just before that critical period, Instead of seeing four or five missing cats in the paper, there were twenty-seven. I mean, it was a whole different universe looking in there. Instead of you know a three-inch column of lost and found, it was a twelve inches long.
+Oh yes. Well, we had the highest tidal force in three years on October 14th, 1989. We had the full moon and the closest approach of the moon in three years, only three hours apart. And the exact same thing happened back in 1865 on October 4th and October 8th of 1865. A seven magnitude quake hit the San Andreas Fault near Loma Prieta. And so, with the same conditions developing, I could see the probabilities were there at the start of the year, and I issued a little pamphlet saying that between the 14th and 21st, there was an 80% chance that there would be a three and a half to six magnitude quake, or five and a half magnitude at the top. And then just before that critical period, Instead of seeing four or five missing cats in the paper, there were twenty-seven. I mean, it was a whole different universe looking in there. Instead of you know a 3-inch column of lost and found, it was a twelve inches long.
 
 [00:14:16] Art Bell:  
 Hey, these are cats that disappear. Just to dwell on this for a second, what about cats that are house cats that cannot disappear? Do people notice differences in their behavior?
@@ -575,7 +575,7 @@ And I had tickets for the next day for my son and I, and we got to go what 10 da
 How close are we, do you think, to what everybody calls the big one for California?
 
 [00:35:32] Jim Berkland:  
-Well, for Northern California, I think we're twenty or thirty years away. The last major quake on the Loma Prieta area was 1865, and it took 41 years before the big one. But in Southern California, they are for far more overdue. Their last big one was 1857, another 50 years further back in time. And and that when that earthquake occurred, it was on the day of the full moon, January 9th, 1857. And the ground moved 30 feet. That's why I say I'd like not to be straddling the fault line.
+Well, for Northern California, I think we're 20 or 30 years away. The last major quake on the Loma Prieta area was 1865, and it took 41 years before the big one. But in Southern California, they are for far more overdue. Their last big one was 1857, another 50 years further back in time. And and that when that earthquake occurred, it was on the day of the full moon, January 9th, 1857. And the ground moved 30 feet. That's why I say I'd like not to be straddling the fault line.
 
 [00:36:09] Art Bell:  
 30 feet.
@@ -2534,9 +2534,9 @@ Well, most likely, it's not going to be over a five.
 Okay.
 
 [02:41:36] Jim Berkland:  
-And see, we most Most people are going to survive anyway. You just you just don't want to take unusual chances. San Jose did quite well, really, in the Loma Prieta quake. We had no debt, and there were some locally poorly situated houses that had a lot of shaking. Our house here, we lost about two feet out of the swimming pool.
+And see, we most Most people are going to survive anyway. You just you just don't want to take unusual chances. San Jose did quite well, really, in the Loma Prieta quake. We had no debt, and there were some locally poorly situated houses that had a lot of shaking. Our house here, we lost about 2 feet out of the swimming pool.
 
-We're not going to worry about that now because we filled it in after the kids grew up, and we have a lawn on top where the pool was, so we're not going to have any more water sloshing out. There was a water polo team at West Valley College that ball got swept up on the bank as the big seiche wave shook out about ten feet of water. They were much closer to the fault. Half of them hung onto the hurricane fence there, and the other half said, " Surfs up and jump back in the pool to share in the sloshing."
+We're not going to worry about that now because we filled it in after the kids grew up, and we have a lawn on top where the pool was, so we're not going to have any more water sloshing out. There was a water polo team at West Valley College that ball got swept up on the bank as the big seiche wave shook out about 10 feet of water. They were much closer to the fault. Half of them hung onto the hurricane fence there, and the other half said, " Surfs up and jump back in the pool to share in the sloshing."
 
 [02:42:30] Caller 16:  
 I'm not sure you're being much comforted.

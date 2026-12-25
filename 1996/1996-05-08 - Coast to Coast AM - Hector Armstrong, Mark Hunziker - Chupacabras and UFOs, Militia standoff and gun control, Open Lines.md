@@ -2882,7 +2882,7 @@ Don't you even compare.
 Let me tell you... Let me tell you something.
 
 [02:40:04] Caller 27 (Jay):  
-That is a totally different story, sir. When it comes to a child who is innocent, who is under ten years old, is being raped and slaughtered by a man, I am not raping and slaughtering anybody under ten years old.
+That is a totally different story, sir. When it comes to a child who is innocent, who is under 10 years old, is being raped and slaughtered by a man, I am not raping and slaughtering anybody under 10 years old.
 
 [02:40:15] Caller 29 (Charlie):  
 No, you're just going out...

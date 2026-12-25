@@ -422,7 +422,7 @@ Not knowing what you know. I was spending so much time and money on this project
 All right. Before we proceed, let me ask you, what would you say now is your projected date for launch?
 
 [00:50:51] Brian Walker:  
-Okay. Well, what I've done is I've gone kind of backed up a bit, and I've been working on a rocket that's one half the size, carries about one twentieth the fuel load, and the rocket itself is one half size. And it's I basically wanted to test the features that I'm planning to use on the full size rocket. This test rocket is designed to go to about 15,000 feet, and it's on a mobile launcher. It's a 16 foot trailer, and it uses a air catapult to actually initiate the launch. It'll accelerate the rocket to 30 miles an hour in eight feet, and that gives me you know immediate stability. I'm going to be doing test launches on that late spring, early summer, and my goal is to do three test launches on the empty, and then ride it up the fourth time to an altitude of 15,000 feet, and then I'll skydive from it. It's designed that I won't come down in the rocket. I'll come out of the rocket
+Okay. Well, what I've done is I've gone kind of backed up a bit, and I've been working on a rocket that's one half the size, carries about one twentieth the fuel load, and the rocket itself is one half size. And it's I basically wanted to test the features that I'm planning to use on the full size rocket. This test rocket is designed to go to about 15,000 feet, and it's on a mobile launcher. It's a 16 foot trailer, and it uses a air catapult to actually initiate the launch. It'll accelerate the rocket to 30 miles an hour in 8 feet, and that gives me you know immediate stability. I'm going to be doing test launches on that late spring, early summer, and my goal is to do three test launches on the empty, and then ride it up the fourth time to an altitude of 15,000 feet, and then I'll skydive from it. It's designed that I won't come down in the rocket. I'll come out of the rocket
 
 [00:51:46] Art Bell:  
 And skydive back to Earth.
@@ -1190,7 +1190,7 @@ Out of air very quickly, and but there again, like for instance, when I was in t
 Yep.
 
 [01:35:17] Brian Walker:  
-But that's why I have the spacesuit. Now, the length of time, of course, that I could survive in the spacesuit depends on the life support system it's connected to. Since this flight will only be about in duration fifteen to twenty minutes long, the amount of air supply and the life support system that the spacesuit's hooked to has to only be a very short duration.
+But that's why I have the spacesuit. Now, the length of time, of course, that I could survive in the spacesuit depends on the life support system it's connected to. Since this flight will only be about in duration 15 to 20 minutes long, the amount of air supply and the life support system that the spacesuit's hooked to has to only be a very short duration.
 
 [01:35:38] Art Bell:  
 Tell me something. What will the view be like at 30 miles? You must know what it'll look like, Russ.

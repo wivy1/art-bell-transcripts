@@ -440,7 +440,7 @@ Yeah. And I don't wish to come down too hard on him personally. It's the policy 
 Fine. Let's do the setup.
 
 [00:49:14] Peter Davenport:  
-Yeah. The first cut is going to introduce our listeners to the first sighting of this object. Again, it took place on Wednesday, the 22nd of April, at about 9:20 or 9:22 p.m. This is a young fellow, age sixteen, who was driving with his mother up about 20 miles north of Seattle. They saw an object that at first appeared to be stationary. Then it grew a tail. It dropped down vertically and then it streaked to the south southwest, which, by the way, is in the direction of Bangor Bay. Let's listen to this first cut. It's about 60 seconds long or so. All right.
+Yeah. The first cut is going to introduce our listeners to the first sighting of this object. Again, it took place on Wednesday, the 22nd of April, at about 9:20 or 9:22 p.m. This is a young fellow, age 16, who was driving with his mother up about 20 miles north of Seattle. They saw an object that at first appeared to be stationary. Then it grew a tail. It dropped down vertically and then it streaked to the south southwest, which, by the way, is in the direction of Bangor Bay. Let's listen to this first cut. It's about 60 seconds long or so. All right.
 
 [00:49:51] Art Bell:  
 All right. Here we go.
@@ -629,7 +629,7 @@ I have a short story that pertains to what he had to report. I think he said tha
 Basically, that they don't. That that, and the reason they don't, I think he said, was because of the proximity of the commercial airport that they're overflown all the time or something.
 
 [01:03:40] Peter Davenport:  
-Well, that sort of caused me to perk up my ears because just about two months ago, I was talking to a gentleman here in Seattle who owns a Russian-made hydrofoil boat, about twenty feet long, about six or eight feet wide. The Soviets brought a whole bunch of them to Vancouver, B.C., for the 1986 Expo. And when they closed down the Expo, the Soviets just sold about twenty of them here in the Northwest. They're used up in San Juan County among the islands for high-speed commuters and so on and so forth. This gentleman was telling me how, just a couple years ago, he was flying by the Bangor submarine facility in his Russian hydrofoil at about 60 or 70 knots, and he and his friend decided they ought to pull a little bit closer to the submarine base just to take a look.
+Well, that sort of caused me to perk up my ears because just about two months ago, I was talking to a gentleman here in Seattle who owns a Russian-made hydrofoil boat, about 20 feet long, about 6 or 8 feet wide. The Soviets brought a whole bunch of them to Vancouver, B.C., for the 1986 Expo. And when they closed down the Expo, the Soviets just sold about twenty of them here in the Northwest. They're used up in San Juan County among the islands for high-speed commuters and so on and so forth. This gentleman was telling me how, just a couple years ago, he was flying by the Bangor submarine facility in his Russian hydrofoil at about 60 or 70 knots, and he and his friend decided they ought to pull a little bit closer to the submarine base just to take a look.
 
 [01:04:30] Art Bell:  
 Yes.
@@ -1739,7 +1739,7 @@ Ah, but I think it was probably Strange Nature's or something.
 Okay.
 
 [01:54:50] Caller 17 (Wolf):  
-And it was talking about when I got into it, I thought they were talking about wolves taking a child, about ten years old, and I finally found out that this was happened around seventy.
+And it was talking about when I got into it, I thought they were talking about wolves taking a child, about 10 years old, and I finally found out that this was happened around seventy.
 
 [01:55:03] Art Bell:  
 In fact, this has happened. Yes.
@@ -1757,7 +1757,7 @@ Well, they in about I guess it was seventy six some young. No, well, birds
 Bagging little bundles of babies. That's horrible.
 
 [01:55:33] Caller 17 (Wolf):  
-No, no, no, no, no. Now listen, this kid who apparently was ten years old at the time, and he let out a scream, and his father thought a wolf had grabbed him, and he went running, and this kid was being apparently being trying to be lifted off the ground by this thing. A ten-year-old. A ten-year-old kid. Well,
+No, no, no, no, no. Now listen, this kid who apparently was 10 years old at the time, and he let out a scream, and his father thought a wolf had grabbed him, and he went running, and this kid was being apparently being trying to be lifted off the ground by this thing. A ten-year-old. A ten-year-old kid. Well,
 
 [01:55:52] Art Bell:  
 That's even worse.

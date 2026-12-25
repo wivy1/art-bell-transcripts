@@ -339,7 +339,7 @@ Well, I'm sure you're correct, but I've taken a look at it, and it is, I guess i
 Well, I say again, you have to define censorship. There's some material that probably needs to be controlled. I mean, we don't want people doing the equivalent of yelling fire in a crowded movie theater, right? On the other hand, you do have the problem of deciding who's going to make those decisions, who's going to be in control, and that's a very big issue right now. I mean, people don't realize one of the things that a lot of people don't realize is a battle going on right now is over who's going to control the internet in terms of whether it's going to be the phone companies and the cable companies, or whether it's going to be the people who are providing internet services.
 
 [00:54:54] Art Bell:  
-All right. Well, we'll get to that, and that's I know a very, very large issue. But I mean, if you go to some sort of pornographic site in America, you will get inevitably a little page that will pop up and say, "Do you warranty that you're eighteen years of age?" Well, obviously, any eleven or twelve year old is going to go, "Of course I do." Click, and they're going to move on. That's obviously -
+All right. Well, we'll get to that, and that's I know a very, very large issue. But I mean, if you go to some sort of pornographic site in America, you will get inevitably a little page that will pop up and say, "Do you warranty that you're 18 years of age?" Well, obviously, any eleven or twelve year old is going to go, "Of course I do." Click, and they're going to move on. That's obviously -
 
 [00:55:18] Lauren Weinstein:  
 It looks silly, doesn't it? I know.

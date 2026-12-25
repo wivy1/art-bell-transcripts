@@ -377,7 +377,7 @@ Really?
 I think there's a great deal of money invested in the old petroleum technology, and they don't want us developing any better technologies, cheaper, more efficient, less polluting, until they've got the last penny out of the last drop of oil.
 
 [00:37:25] Art Bell:  
-Well, it's my understanding that at present levels of usage, we've got about forty or forty-five years left of fossil fuels,
+Well, it's my understanding that at present levels of usage, we've got about 40 or 45 years left of fossil fuels,
 
 [00:37:33] Robert Anton Wilson:  
 And I think they want to make sure we spend every penny for the whole forty-five years before they let us develop any better technologies.

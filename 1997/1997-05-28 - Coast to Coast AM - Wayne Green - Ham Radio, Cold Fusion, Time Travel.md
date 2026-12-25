@@ -821,7 +821,7 @@ Until what? Until one day, one of these things becomes self aware. Now, enough s
 But we don't know what awareness is yet. We know that individual cells have awareness, and but we don't understand it.
 
 [00:54:54] Art Bell:  
-Do you hear the story about the fifty-seven-year-old lady who got the heart and lungs of a teenage boy?
+Do you hear the story about the 57-year-old lady who got the heart and lungs of a teenage boy?
 
 [00:55:01] Wayne Green:  
 Mm-hmm.
@@ -872,7 +872,7 @@ With the work of Cleve Backster.
 Yes.
 
 [00:56:22] Wayne Green:  
-Well, I called Cleve and I said, you know, this book is twenty years old. What in the heck have you been doing lately? And he says, well, you won't believe it. And I said, well, try me. He said, well, you want to call O'Leary and talk with him, and you've had him on. And-
+Well, I called Cleve and I said, you know, this book is 20 years old. What in the heck have you been doing lately? And he says, well, you won't believe it. And I said, well, try me. He said, well, you want to call O'Leary and talk with him, and you've had him on. And-
 
 [00:56:37] Art Bell:  
 Brian O'Leary?
@@ -3266,7 +3266,7 @@ And I'm in Washington D.C. and Maryland, state of Maryland.
 All right.
 
 [02:50:53] Caller 11:  
-It's interesting to listen to your discussion. Let me address two things as far as the root canal issue is concerned. First of all, the fact that the major chamber of the canal be filled properly, I think that's something that every endodontist or a person that does a root canal strives to do. But that doesn't seem to be the issue that's involved with the fact that the root that the dead tooth can harbor bacteria and viruses and other things that the immune system can't engage. The physics or the physical properties of a tooth, as I think was pointed out, is that it's catacombed with multiple lateral canals and not major lateral canals, but each it looks as if it's if you look at it in cross section, it looks like a piece of dead coral, where the canal where the odontoblast, which is where the live cell that was inside the root at one time and now is dead, occupies a certain diameter. That diameter is around ten to twelve microns, and it becomes a dead hole or it becomes a space. The bacteria and viruses, as we know, are much less than one to two to three microns in diameter.
+It's interesting to listen to your discussion. Let me address two things as far as the root canal issue is concerned. First of all, the fact that the major chamber of the canal be filled properly, I think that's something that every endodontist or a person that does a root canal strives to do. But that doesn't seem to be the issue that's involved with the fact that the root that the dead tooth can harbor bacteria and viruses and other things that the immune system can't engage. The physics or the physical properties of a tooth, as I think was pointed out, is that it's catacombed with multiple lateral canals and not major lateral canals, but each it looks as if it's if you look at it in cross section, it looks like a piece of dead coral, where the canal where the odontoblast, which is where the live cell that was inside the root at one time and now is dead, occupies a certain diameter. That diameter is around 10 to 12 microns, and it becomes a dead hole or it becomes a space. The bacteria and viruses, as we know, are much less than 1 to 2 to 3 microns in diameter.
 
 [02:52:32] Art Bell:  
 All right, you're beginning to break up a little on us. I take it you do root canals, don't you?
@@ -3767,7 +3767,7 @@ I listen in the daytime. I listen to that program. Their daytime health informat
 Right.
 
 [03:17:13] Caller 17 (Lawrence):  
-They had people calling with success stories. One lady years ago, when she became a teenager at fourteen, had straight A's and her grades started failing, and one thing led to another. She could hardly make it through college, and come to find out, it was a filling she received with about the age of fourteen. But several people called in and told success stories about having fillings removed. And other people called in and identified the fact that when they find the AMA ADA American Dental Association finds out that fillings are being removed, they revoke their dental license.
+They had people calling with success stories. One lady years ago, when she became a teenager at fourteen, had straight A's and her grades started failing, and one thing led to another. She could hardly make it through college, and come to find out, it was a filling she received with about the age of 14. But several people called in and told success stories about having fillings removed. And other people called in and identified the fact that when they find the AMA ADA American Dental Association finds out that fillings are being removed, they revoke their dental license.
 
 [03:17:55] Wayne Green:  
 Is that right? Oh, they've revoked Doctor Huggins in Colorado Springs, who's the one of the leaders in this. But he's got a list of dentists that you can go to. Oh, what? Who secretly have the amalgam removed?

@@ -477,7 +477,7 @@ Explain a Baghdad battery.
 Yes, they found about a dozen of these in ancient in southern Iraq that date back to times of Sumer and such, 2,500, 3,000 BC, and essentially it's a clay pot about 6 inches tall, with a copper lining and an iron rod down the center, and we've scientifically known for sure that it creates an electrical charge when we introduce any weak acidic acid.
 
 [01:07:44] Art Bell:  
-Yeah, and probably four volts would have been achievable, and so that's what you used.
+Yeah, and probably 4 volts would have been achievable, and so that's what you used.
 
 [01:07:49] Jason Martell:  
 Exactly, and I, you know, show those sometimes when I give a lecture. I connect the battery to the bulb and you know and display that. So those are interesting pieces of artifacts and things that we can demonstrate. But you know, as I was mentioning, the astronomical alignments and some of these things. So in Dendera, they also have a zodiacal relief that shows all of the constellations, you know, above Giza, but they show a view of the sky that's thousands of years earlier than 2,500 BC. So it almost seems like the Egyptian culture at 2,500 BC was well aware of this large cycle of time, and referenced that thousands of years before they were there, they were in a much better state, closer to the golden age, and so they recorded this by showing the positions of the stars as to what they would have been, let's say, at 10,500 BC.

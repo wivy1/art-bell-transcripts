@@ -1297,7 +1297,7 @@ In the sense that if precognition is real, and if it- if we can perceive events 
 And my belief is that, and this is from the remote viewing work and some of the other research we did, that all of time's information is contained in all of space. So each, all parts, all sections of space contain all information of all space and all time. The same way, if you take a little piece of a hologram, it recreates the whole. Not the events, but the information that makes up all of space and all of time is contained in each section of space and time.
 
 [01:55:20] Art Bell:  
-Somebody once described it to me this way. See if you like this. Imagine a highway, and you're in one car, and five miles ahead of you or ten miles ahead of you, there's another car and a truck and blah blah blah on down the line. Well, in that car at ground level, you can only see to the immediate horizon. You don't know there's a car and a truck five and ten miles ahead of you. But if you were in a helicopter, you would see your car plus all the others way out ahead, sort of in a timeline.
+Somebody once described it to me this way. See if you like this. Imagine a highway, and you're in one car, and 5 miles ahead of you or 10 miles ahead of you, there's another car and a truck and blah blah blah on down the line. Well, in that car at ground level, you can only see to the immediate horizon. You don't know there's a car and a truck 5 and 10 miles ahead of you. But if you were in a helicopter, you would see your car plus all the others way out ahead, sort of in a timeline.
 
 [01:55:52] Barry Taff:  
 But see, that's linear.

@@ -908,7 +908,7 @@ Bryce, with your experience in network television, how many shows are proposed t
 It's a it's a shocking amount that they develop every every year. First of all, you know there's there's ten thousand members of the Writers Guild for just for an example, and and a lot of them are TV writers and trying to pitch shows to the network. the network, you know, hears thousands of pitches. There's no single network, but all the networks hear thousands of pitches out of which they may decide to, you know, develop scripts for several hundred. Out of which they may, you know, well, they actually they might develop more scripts than that. But I mean, it's a winnowing process, and it's one hoop after another. And to actually get a show on the air is very very difficult. And and so you know, when once you you get one on, you want to do everything you can to keep it on. That's for sure.
 
 [01:08:01] Art Bell:  
-See, that's good. You just stopped a bunch of eighteen year olds from packing from your earlier statement.
+See, that's good. You just stopped a bunch of 18-year-olds from packing from your earlier statement.
 
 [01:08:06] Bryce Zabel:  
 Well, first of all, you know, you sort of have to get in the club to be one of the people that they want to sort of trust, you know, writing a pilot for for a TV series because it's a very it's a it requires a whole list of skills that are are learned skills about what it takes to meet these these crushing deadlines and to keep the thing on and the networks are investing so and sort of the studios investing so much money in in television especially our television can we can't afford to take too many chances.

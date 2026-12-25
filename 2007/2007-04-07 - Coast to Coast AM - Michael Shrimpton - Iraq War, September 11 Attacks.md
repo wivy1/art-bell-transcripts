@@ -602,7 +602,7 @@ Michael, two questions. You would know this. First one for sure. Are our UCAVs u
 Not at the moment, but I know the Americans are working on some slightly better UCAVs. But I will give a slightly guarded answer to that. I'm well aware of some very good work being done by some very nice people, Lockheed Martin and elsewhere. Is it secret? Is it secret? It's not. It's not. It's not secret. But I wouldn't want to discuss an open program. What I know about latest developments in UCAVs, but we are headed towards giving UCAVs unmanned combat aerial vehicles considerably greater.
 
 [02:03:54] Caller 10 (Eric):  
-Reason I ask. Reason I ask this first question is because a lot of people, myself included, believe it was a cruise missile that hit the Pentagon. You can't take a loaded 757 down from altitude and be six feet off the grass of the Pentagon for hundreds of feet and then hit between the first and second floor.
+Reason I ask. Reason I ask this first question is because a lot of people, myself included, believe it was a cruise missile that hit the Pentagon. You can't take a loaded 757 down from altitude and be 6 feet off the grass of the Pentagon for hundreds of feet and then hit between the first and second floor.
 
 [02:04:14] Michael Shrimpton:  
 You can.
@@ -626,10 +626,10 @@ Where?
 Next question.
 
 [02:05:10] Caller 10 (Eric):  
-Where was the plane in Shanksville, Pennsylvania? That we saw a crater. CNN showed up with a camera crew, and they said, "Not a piece of luggage, shrapnel, a body was found." It's being told now that debris was found eight miles away. This sounds to me like the plane was shot down, be it by a Hornet or a UCAV, and then another projectile was put into the ground where our cameras went to.
+Where was the plane in Shanksville, Pennsylvania? That we saw a crater. CNN showed up with a camera crew, and they said, "Not a piece of luggage, shrapnel, a body was found." It's being told now that debris was found 8 miles away. This sounds to me like the plane was shot down, be it by a Hornet or a UCAV, and then another projectile was put into the ground where our cameras went to.
 
 [02:05:38] Michael Shrimpton:  
-No, with respect, that's a conspiracy theory that just won't wash. Wreckage was not found eight miles away, eight miles by road. Yeah, more like a mile and a half in terms of downstream of the accident site. That was a high-speed impact by the 757 going into the ground. There's no question that that was United 93, and the Shanksville is the resting place of the good folks on 93, who included some very brave passengers who took control of that plane and gave their lives in the process. There is no doubt whatsoever that United 93 happened, pretty much as the 9/11 Commission described. That part of the 9/11 Commission report is 110 accurate. I think a lot of people get confused with respect by airline accident sites. Would usually happen. Most airline accidents happen on approach, on takeoff, at fairly low speeds. This was a high-speed impact into the ground, and that crater, that very, very small crater, is pretty much what we would expect to find given the speed and the probable angle of impact.
+No, with respect, that's a conspiracy theory that just won't wash. Wreckage was not found 8 miles away, eight miles by road. Yeah, more like a mile and a half in terms of downstream of the accident site. That was a high-speed impact by the 757 going into the ground. There's no question that that was United 93, and the Shanksville is the resting place of the good folks on 93, who included some very brave passengers who took control of that plane and gave their lives in the process. There is no doubt whatsoever that United 93 happened, pretty much as the 9/11 Commission described. That part of the 9/11 Commission report is 110 accurate. I think a lot of people get confused with respect by airline accident sites. Would usually happen. Most airline accidents happen on approach, on takeoff, at fairly low speeds. This was a high-speed impact into the ground, and that crater, that very, very small crater, is pretty much what we would expect to find given the speed and the probable angle of impact.
 
 [02:06:46] Art Bell:  
 All right, this is interesting. On the international line from Kiev in Ukraine, here is Chris for Michael Shrimpton.

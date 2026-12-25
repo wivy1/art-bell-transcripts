@@ -224,7 +224,7 @@ It was in transit.
 All right.
 
 [00:27:56] Philip J. Corso:  
-I'll tell you how I do that. Now I went in and I picked up the tarp, and I saw this body. Of course, I turned a little bit. At first, I thought it was a young, you know, baby or something. Then I got a little bit turned, like you do in combat. You know, when something like that happens, your stomach gets upset, but you recover fast. And I told the sergeant, " Sergeant, get out of here because since the raid, I don't want you in trouble. Go out to your post, and I'll be out in a second. I put the tarp back down. Tarp. Now this only lasted ten or fifteen seconds.
+I'll tell you how I do that. Now I went in and I picked up the tarp, and I saw this body. Of course, I turned a little bit. At first, I thought it was a young, you know, baby or something. Then I got a little bit turned, like you do in combat. You know, when something like that happens, your stomach gets upset, but you recover fast. And I told the sergeant, " Sergeant, get out of here because since the raid, I don't want you in trouble. Go out to your post, and I'll be out in a second. I put the tarp back down. Tarp. Now this only lasted 10 or 15 seconds.
 
 [00:28:28] Art Bell:  
 And what do you recall seeing? You say you saw a body, Colonel.
@@ -269,7 +269,7 @@ July.
 Because I went to Fort Riley, Kansas. I was stationed out there for garrison duty. We had an intelligence aggressive force we were setting up, for the military, and we were writing courses for intelligence. And I joined the Department non-resident instruction at Fort Riley, Kansas.
 
 [00:29:44] Art Bell:  
-All right. Since you're an eyewitness to this, and you're now eighty-two years old, is that correct?
+All right. Since you're an eyewitness to this, and you're now 82 years old, is that correct?
 
 [00:29:49] Philip J. Corso:  
 Eighty-two.
@@ -491,7 +491,7 @@ Yes, they were. I testified in front of the House Committee and the Senate Commi
 What do you think happened to those men, Colonel?
 
 [00:43:16] Philip J. Corso:  
-I told President Eisenhower what happened. For example, at Panmunjom, I was on a two-star delegation, and I was on the ground when the boys were being exchanged. A Korean colonel we had, telling civilians told him there was 500 sick and wounded ten miles from Panmunjom. I wrote this up. Well, then our prisoners came through, and those boys told me that they saw those boys there. They were sick and wounded, pretty badly sick and pretty badly wounded. So I wrote up a presentation, and the chief delegate took it up at Panmunjom. The Chinese general broke a pencil in half when he heard this. Now none of those boys came back, and they were all dead. They all were died, and this was ten miles. Yet I told the Senate committee for this. You know they didn't ask me one question about it.
+I told President Eisenhower what happened. For example, at Panmunjom, I was on a two-star delegation, and I was on the ground when the boys were being exchanged. A Korean colonel we had, telling civilians told him there was 500 sick and wounded 10 miles from Panmunjom. I wrote this up. Well, then our prisoners came through, and those boys told me that they saw those boys there. They were sick and wounded, pretty badly sick and pretty badly wounded. So I wrote up a presentation, and the chief delegate took it up at Panmunjom. The Chinese general broke a pencil in half when he heard this. Now none of those boys came back, and they were all dead. They all were died, and this was 10 miles. Yet I told the Senate committee for this. You know they didn't ask me one question about it.
 
 [00:44:14] Art Bell:  
 Well, maybe they didn't want to know.
@@ -2263,7 +2263,7 @@ Yeah. So I think then the government's going. I think that they're going at a wr
 How old are you?
 
 [02:39:55] Caller 11:  
-I am twenty years old.
+I am 20 years old.
 
 [02:39:57] Art Bell:  
 Twenty. So you really don't remember a lot of the Reagan administration, do you?

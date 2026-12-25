@@ -608,7 +608,7 @@ Which is pretty astonishing.
 It is. Yes.
 
 [00:36:21] Richard C. Hoagland:  
-So we're in the next ten days or fifteen days or whatever. We're going to got to go through a process of distilling the best five sites.
+So we're in the next 10 days or 15 days or whatever. We're going to got to go through a process of distilling the best five sites.
 
 [00:36:29] Art Bell:  
 All right. I think the answer to this then is people should at their leisure read these letters. Your letter to NASA, their response. Your second letter. I guess that's the way it goes. So we'll get the link up for you to do that, folks. And if you feel motivated by this, and you should, then I guess you could go ahead and get hold of Senator McCain.

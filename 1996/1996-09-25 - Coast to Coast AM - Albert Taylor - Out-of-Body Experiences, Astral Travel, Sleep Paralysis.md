@@ -298,7 +298,7 @@ Yes, I do. I teach a weekly class every Thursday at twelve twelve Lincoln Boulev
 Really?
 
 [00:33:15] Albert Taylor:  
-And you know what's interesting about this is that it has nothing to do with your age. I mean, my six year old son experiences it, and my seventy four year old mother experiences it. And what's interesting about my seventy four year old mother, she's had this paralysis practically all her life too. But only about four years ago, I shared with her what was going on, and she used some of the techniques that I listed in my book. And the very first time she tried it, she had an out of body experience, a wonderful one.
+And you know what's interesting about this is that it has nothing to do with your age. I mean, my six year old son experiences it, and my 74-year-old mother experiences it. And what's interesting about my 74-year-old mother, she's had this paralysis practically all her life too. But only about four years ago, I shared with her what was going on, and she used some of the techniques that I listed in my book. And the very first time she tried it, she had an out of body experience, a wonderful one.
 
 [00:33:42] Art Bell:  
 All right, let's start with this. Are there any dangers?
@@ -1144,7 +1144,7 @@ No, you don't need it, and as a matter of fact, you don't need the astral body. 
 Is this you know? Normally we'd say don't try this at home. I think we're saying now this is something you can try at home. Could somebody from listening to you tonight, somebody who's been having sleep paralysis? After hearing what you've had to say and will say, could they try it based on that motivation?
 
 [01:49:38] Albert Taylor:  
-Oh yeah, definitely, definitely. My mother did it. She's at seventy-four years old. She did it and had a wonderful experience with her guardian angel. That's what she calls it, and she's still very very enthusiastic about it. And she's lived her whole life with this paralysis, dreading it up until four years ago. Now she loves it. So yes, if someone wake, if someone goes to sleep tonight and they find themselves in the paralysis, if you can remember not to panic and if you can remember not to try to fight your way out of it and let go and just relax and think about floating upward, I'd say 99% of the time you will have a wonderful eye-opening experience.
+Oh yeah, definitely, definitely. My mother did it. She's at 74 years old. She did it and had a wonderful experience with her guardian angel. That's what she calls it, and she's still very very enthusiastic about it. And she's lived her whole life with this paralysis, dreading it up until four years ago. Now she loves it. So yes, if someone wake, if someone goes to sleep tonight and they find themselves in the paralysis, if you can remember not to panic and if you can remember not to try to fight your way out of it and let go and just relax and think about floating upward, I'd say 99% of the time you will have a wonderful eye-opening experience.
 
 [01:50:18] Art Bell:  
 Will it begin the moment you consciously say, "All right, I'm gonna, I'm gonna go with it. I'm, I, I want to come up and I want to go out of my body." Is that when it will begin, or is there a further period of kind of panicked, hard breathe, paralyzed state you've got to go through before it begins?
@@ -2467,7 +2467,7 @@ Yeah, it's going to go on. But you, but you're having something that your little
 All right, we're almost out of time, Al. But maybe one more wild card line. You're on the air with Al Taylor. Hi.
 
 [03:49:06] Caller 16 (Richard):  
-Hello, Art. Richard in Kelso. I was hoping Mr. Taylor could explain what happened to me. I was having a vivid dream one night a couple years ago. I was dreaming I was at my old house where I grew up, ten miles away. I woke up. I was wide awake, and yet I was paralyzed. I couldn't move. I tried to yell into my wife. She couldn't. I mean, I couldn't get anything out. So I blinked my eyes, and suddenly I was back at my old house, ten miles away. I was still conscious that I was paralyzed, and I blinked my eyes, and I was back in my bedroom. I still couldn't move. I blinked my eyes again. I was back at the old house, ten miles away.
+Hello, Art. Richard in Kelso. I was hoping Mr. Taylor could explain what happened to me. I was having a vivid dream one night a couple years ago. I was dreaming I was at my old house where I grew up, 10 miles away. I woke up. I was wide awake, and yet I was paralyzed. I couldn't move. I tried to yell into my wife. She couldn't. I mean, I couldn't get anything out. So I blinked my eyes, and suddenly I was back at my old house, 10 miles away. I was still conscious that I was paralyzed, and I blinked my eyes, and I was back in my bedroom. I still couldn't move. I blinked my eyes again. I was back at the old house, 10 miles away.
 
 [03:49:48] Albert Taylor:  
 Wow!

@@ -799,7 +799,7 @@ They're all gone.
 Yeah. Well, there's two or three big players, and they're being over. I talked to my guy that makes stuff for me over there, and he said that the demand, the Siberian ivory, the people from mainland China know it, they're buying it, and it's driven the price just out of sight. And he said, and it is just like Ralph was just saying, the demand is not outside the country; it's the people in China that are making money now that want a piece of jade and nice ivory carving. And so, is there is the hope for somebody in the United States to do business with just raw material like what I deal in?
 
 [01:42:17] Ralph Sawyer:  
-Well, certainly that's what happens. Is that countries like Canada and the United States that do have raw materials will be able to sell to China. On the other hand, that's kind of low down on the value added chain. It doesn't do a lot for keeping our people in work, and that's one of the things that troubles me about the situation in America with all the electronics factories going to China. They also find that all the support engineers and the research and developments going to China, and even a couple of my classmates from IT who were big players in the IT game, you know, they're the age of sixty. They're sitting around on their hands, unemployed right now. So, how much of that can the United States afford to lose to China? And you're going to see a lot of the innovation occurring in China. So, these are points where our lead that we've historically enjoyed innovation, industrial base, realization, etc., etc., is being eroded or you know given away deliberately in some cases, and that will take kind of turn us back to being a nation of raw material suppliers.
+Well, certainly that's what happens. Is that countries like Canada and the United States that do have raw materials will be able to sell to China. On the other hand, that's kind of low down on the value added chain. It doesn't do a lot for keeping our people in work, and that's one of the things that troubles me about the situation in America with all the electronics factories going to China. They also find that all the support engineers and the research and developments going to China, and even a couple of my classmates from IT who were big players in the IT game, you know, they're the age of 60. They're sitting around on their hands, unemployed right now. So, how much of that can the United States afford to lose to China? And you're going to see a lot of the innovation occurring in China. So, these are points where our lead that we've historically enjoyed innovation, industrial base, realization, etc., etc., is being eroded or you know given away deliberately in some cases, and that will take kind of turn us back to being a nation of raw material suppliers.
 
 [01:43:24] Art Bell:  
 Yes, Ralph. Let's say I'm a businessman, an American businessman, and I make a widget, whatever, and I'm preparing to open a plant up in mainland China. How would you advise me?
@@ -1191,7 +1191,7 @@ Yeah, so nobody else can be doing it but me.
 Yeah, but the part where it heats up without being plugged in.
 
 [02:10:10] Caller 22:  
-Oh, that's the odd part about it. Yeah, it has heated up without being plugged in. I know there is forty-five years old this toaster.
+Oh, that's the odd part about it. Yeah, it has heated up without being plugged in. I know there is 45 years old this toaster.
 
 [02:10:18] Art Bell:  
 Boy, it must have been made in America, huh?

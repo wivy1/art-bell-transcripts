@@ -83,7 +83,7 @@ Yeah. And however, I don't advise people to come in to see a therapist with the 
 Right.
 
 [00:13:10] Allan Botkin:  
-I strongly advise that therapists see people for at least three sessions. The first session needs to be devoted to really getting a good understanding of the client, the subject, and you need to get a good history and find out what it is you're getting into, and also to take some time to explain to the subject the IADC procedure and what their responsibilities are going to be once we get into it, and so on. So by the time they come back for the second session, they have a real good idea of what's up and how the thing works. The IADC procedure itself, like you know, only really takes a few minutes, and these experiences really don't last that long. I would say on the average, they only last fifteen to thirty seconds.
+I strongly advise that therapists see people for at least three sessions. The first session needs to be devoted to really getting a good understanding of the client, the subject, and you need to get a good history and find out what it is you're getting into, and also to take some time to explain to the subject the IADC procedure and what their responsibilities are going to be once we get into it, and so on. So by the time they come back for the second session, they have a real good idea of what's up and how the thing works. The IADC procedure itself, like you know, only really takes a few minutes, and these experiences really don't last that long. I would say on the average, they only last 15 to 30 seconds.
 
 [00:14:08] George Noory:  
 Almost like a dream, I would guess.

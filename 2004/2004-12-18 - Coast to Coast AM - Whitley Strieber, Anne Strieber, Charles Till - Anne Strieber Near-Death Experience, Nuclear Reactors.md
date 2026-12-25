@@ -602,7 +602,7 @@ Save us? Yeah, it'd be an endless source of electricity. Famously, electricity t
 Well, in that way, though, the world's people understood the power involved.
 
 [00:48:23] Charles Till:  
-Yes, the I think very early the understanding of what the potential was was correctly publicized. You know, the first time that I had was conscious of it, I was eleven years old. And in school, I gave a little talk on the benefits of nuclear power, which, by the way, I cribbed out of the Saturday Evening Post, and I was most worried about whether I'd memorized it properly than anything else. But still, it gives an idea of the sort of popularity of it at the time. Later on, when I'd gone into engineering and then into physics, it was the in a sense idealistic. One had a chance to do something important.
+Yes, the I think very early the understanding of what the potential was was correctly publicized. You know, the first time that I had was conscious of it, I was 11 years old. And in school, I gave a little talk on the benefits of nuclear power, which, by the way, I cribbed out of the Saturday Evening Post, and I was most worried about whether I'd memorized it properly than anything else. But still, it gives an idea of the sort of popularity of it at the time. Later on, when I'd gone into engineering and then into physics, it was the in a sense idealistic. One had a chance to do something important.
 
 [00:49:20] Art Bell:  
 Oh, that's important, all right, very important. So you helped put together the Canada's first nuclear reactor? Is that correct?

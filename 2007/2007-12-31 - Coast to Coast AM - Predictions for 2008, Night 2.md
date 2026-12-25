@@ -2942,7 +2942,7 @@ I don't know what it was. This is what happened. I was sitting. I was dreaming, 
 Yes.
 
 [02:26:14] Caller 62 (Robert):  
-I felt static electricity going through my body. My hair was standing up. My arms were, the hair on my arms was standing up. And about 10 seconds later, a huge wind just blew everything apart. And I never remember my dreams, and I don't have detailed dreams. But that happened, and it killed me. I'm about fifty miles, let me see, east of Sherman Oaks, and it's either something atomic weapon was airbursted. You know, it's bigger than terrorist terrorism. This thing was either something from space or massive, maybe a Russian atomic weapon or Chinese something made.
+I felt static electricity going through my body. My hair was standing up. My arms were, the hair on my arms was standing up. And about 10 seconds later, a huge wind just blew everything apart. And I never remember my dreams, and I don't have detailed dreams. But that happened, and it killed me. I'm about 50 miles, let me see, east of Sherman Oaks, and it's either something atomic weapon was airbursted. You know, it's bigger than terrorist terrorism. This thing was either something from space or massive, maybe a Russian atomic weapon or Chinese something made.
 
 [02:26:46] Art Bell:  
 All right. Well, the reason I might have sounded less than fully excited about what the caller said is because he said, you know, the meteor or the object that's supposed to hit Mars is going to be deflected and hit California instead, and it just didn't sound possible to me. It could well be something else, but I wouldn't think something that just misses Mars would hit Earth.

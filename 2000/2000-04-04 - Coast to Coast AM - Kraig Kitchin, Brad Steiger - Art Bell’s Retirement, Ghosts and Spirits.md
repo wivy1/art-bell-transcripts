@@ -1991,13 +1991,13 @@ So anyway, I had an experience several years ago. It was in '94, and I don't kno
 Right.
 
 [02:23:25] Caller 12 (Jennifer):  
-And we went into the house. His house is actually, when you enter the house, this is in Chicago. His house was his apartment. When you enter the house, you walk straight into the kitchen, and then from the kitchen, you're straight into the little one-bedroom part of the-not one-bedroom, but studio part of the apartment. But it was very long, and there was one window by his where his couch was and the chair. I think it was just maybe two chairs. Then the wall goes with no windows all the way to the other end. I mean, it must be about seven feet and then at the very end of that, there was that's where his bed was, but there was no window. There was only one window in the entire apartment.
+And we went into the house. His house is actually, when you enter the house, this is in Chicago. His house was his apartment. When you enter the house, you walk straight into the kitchen, and then from the kitchen, you're straight into the little one-bedroom part of the-not one-bedroom, but studio part of the apartment. But it was very long, and there was one window by his where his couch was and the chair. I think it was just maybe two chairs. Then the wall goes with no windows all the way to the other end. I mean, it must be about 7 feet and then at the very end of that, there was that's where his bed was, but there was no window. There was only one window in the entire apartment.
 
 [02:24:07] Art Bell:  
 Okay, we don't have a lot of time now.
 
 [02:24:09] Caller 12 (Jennifer):  
-Yeah, excuse me. Okay, so anyway, we were having sex at one point, and I was on top. Okay, and there was and I don't think it was raining anymore. And all I know was at one point I looked down at his face. There's all this light on his face, like hot white light on his face, and he's shaking and he's just looking crazy. And I looked to one side of me without really turning my head. I just turned my eyes, and there was this white light, a hot white blue light like electricity, shining off my body about six inches.
+Yeah, excuse me. Okay, so anyway, we were having sex at one point, and I was on top. Okay, and there was and I don't think it was raining anymore. And all I know was at one point I looked down at his face. There's all this light on his face, like hot white light on his face, and he's shaking and he's just looking crazy. And I looked to one side of me without really turning my head. I just turned my eyes, and there was this white light, a hot white blue light like electricity, shining off my body about 6 inches.
 
 [02:24:42] Art Bell:  
 Oh, my God!

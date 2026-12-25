@@ -1546,7 +1546,7 @@ But before that, I got a quick one-liner I just heard on CB radio-a lawyer line,
 Yes,
 
 [01:54:28] Caller 27:  
-Five thousand to Croatia, and three thousand to Hungary. I thought that was significant because it's the first time in thirty or forty years that American, you know, NATO forces have been allowed in the former communist country. It's true, and I was startled, and then so that that equals twenty eight thousand, and then yesterday.
+Five thousand to Croatia, and three thousand to Hungary. I thought that was significant because it's the first time in 30 or 40 years that American, you know, NATO forces have been allowed in the former communist country. It's true, and I was startled, and then so that that equals twenty eight thousand, and then yesterday.
 
 [01:54:47] Art Bell:  
 Oh, include the carriers off the coast.

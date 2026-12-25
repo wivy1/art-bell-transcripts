@@ -176,7 +176,7 @@ And so therefore, you're. This is like when people before they go to bed at nigh
 Know. Well, I only mention the chemicals, the coffee and the nicotine, because I think they produce a very shallow sleep that's kind of in and out in that weird little area between wakefulness and and sleep.
 
 [00:17:02] Bruce Goldberg:  
-But also, if you had, for example, if you had say six hours of sleep rather than two hours, you find a big difference because oh yeah, yeah, by the time you get most of your REMs are actually piled up in the latter part of the sleep cycle, not the beginning. So really, you only get maybe fifteen to twenty minutes of REMs. If that out of that, which is not enough to to emotionally cleanse you, and that's why you'll be more hyper, more uptight, and more just you know depersonalized, so to speak.
+But also, if you had, for example, if you had say six hours of sleep rather than two hours, you find a big difference because oh yeah, yeah, by the time you get most of your REMs are actually piled up in the latter part of the sleep cycle, not the beginning. So really, you only get maybe 15 to 20 minutes of REMs. If that out of that, which is not enough to to emotionally cleanse you, and that's why you'll be more hyper, more uptight, and more just you know depersonalized, so to speak.
 
 [00:17:25] Art Bell:  
 I'm a serious type A, as you are. And so that's you know that also contributes to it. And I

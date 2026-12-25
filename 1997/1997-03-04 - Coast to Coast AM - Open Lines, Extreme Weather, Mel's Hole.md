@@ -1017,7 +1017,7 @@ This guy called in. His name is Mark McCandlish.
 Oh, from Mark McCandlish. All right, thank you. Yes, we've had Mark on as a guest, but I have never seen a list that would allow you. I talked to Mark about this as a matter of fact. That would allow you to invest in the Aurora. I've heard this from Mark and from others, but I have never heard the government admit anywhere that the Aurora even exists. So I would very much like to see that paper. It may exist. It may. East of the Rockies, you're on the air. Hi.
 
 [00:48:42] Caller 13:  
-Hi, Art. Hey, that song on the radio that guy in North Dakota on I ninety four is listening to is probably that Peter Frampton song. It goes on for like ten or fifteen minutes. That's why we're fifteen twenty miles. And also since you've got so many truckers out there, you should have a trucker cell phone. It's really hard to get you sitting here
+Hi, Art. Hey, that song on the radio that guy in North Dakota on I ninety four is listening to is probably that Peter Frampton song. It goes on for like 10 or 15 minutes. That's why we're fifteen twenty miles. And also since you've got so many truckers out there, you should have a trucker cell phone. It's really hard to get you sitting here
 
 [00:49:05] Art Bell:  
 Hitting. I know, I know, I know. But if you've got a good redial, you can sit there punching that like everybody else.

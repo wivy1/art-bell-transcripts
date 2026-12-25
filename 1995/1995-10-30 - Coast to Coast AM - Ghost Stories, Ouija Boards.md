@@ -1158,9 +1158,9 @@ So everything kind of chilled out a while, and I'd say about five minutes passed
 Sure.
 
 [01:29:48] Caller 12:  
-And also, her older brother, the one like that was older than the one that had died. So I just followed, just you know, because I don't know. It's kind of like one of those little horror movies, I guess. You want to know what's going on, so I followed him into the room, and she's like pointing to these these I guess they're cupboards or whatever, but they're kind of like sliding doors above the bed, and they're about about six feet up in the air. And she's like, "He wants us to open those."
+And also, her older brother, the one like that was older than the one that had died. So I just followed, just you know, because I don't know. It's kind of like one of those little horror movies, I guess. You want to know what's going on, so I followed him into the room, and she's like pointing to these these I guess they're cupboards or whatever, but they're kind of like sliding doors above the bed, and they're about about 6 feet up in the air. And she's like, "He wants us to open those."
 
-So my friend goes over to open it, and he can't make it budge. He cannot make this little door to this cupboard slide over. So he asks me to help him, and I get up there, and I'm not a little guy. I'm about 200 pounds and about six foot.
+So my friend goes over to open it, and he can't make it budge. He cannot make this little door to this cupboard slide over. So he asks me to help him, and I get up there, and I'm not a little guy. I'm about 200 pounds and about 6 foot.
 
 [01:30:34] Art Bell:  
 Right.
@@ -3086,7 +3086,7 @@ This is Dan from Fairbanks.
 Yes, Dan.
 
 [03:01:47] Caller 33 (Dan):  
-I was about eighteen, just graduated from high school, and this girl and I were playing with the Ouija board one night, and didn't think much of it. And I went home and woke up the next morning, and I had a big antique Chinese mirror that sat on my dresser. It was oh, probably three foot by four foot, probably weighed about sixty or seventy pounds. Mm-hmm.
+I was about eighteen, just graduated from high school, and this girl and I were playing with the Ouija board one night, and didn't think much of it. And I went home and woke up the next morning, and I had a big antique Chinese mirror that sat on my dresser. It was oh, probably 3 foot by 4 foot, probably weighed about 60 or 70 pounds. Mm-hmm.
 
 [03:02:13] Caller 33 (Dan):  
 I woke up. This mirror was sitting right at the foot of my bed on the floor, face down. I didn't think much of it, except that I had a bunch of model cars that I had collected and built, and bottles of cologne and stuff sitting on top of my dresser, and nothing had been disturbed. Which meant that for this mirror to get where it was, it would have had to been lifted up off of the dresser, over everything that was on the dresser, moved about two feet from the dresser, turned at a 90 degree angle, and laid face down on the floor. Well, and that next night we played with the Ouija board again. Went home, went to bed early in the morning, about two or three o'clock in the morning. I hear this big, loud crash. I wake up. The mirror is in the same position on the floor, in the same exact spot, with the mirror broken into a hundred or so little pieces, and everything on the dresser was laying all over the floor.

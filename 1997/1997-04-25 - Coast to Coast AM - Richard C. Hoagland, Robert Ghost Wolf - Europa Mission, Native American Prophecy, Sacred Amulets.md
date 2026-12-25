@@ -140,7 +140,7 @@ Let me tell you why I think they know. Galileo has been in orbit now what a year
 I haven't seen one.
 
 [00:20:45] Richard C. Hoagland:  
-Exactly. Well, if you go to the web and you look on the Galileo page, you can count them on two hands. And they've taken thousands of pictures, Art. And when they flew within three hundred and sixty-three miles of Europa, which by the way is tetrahedral, That's a whole other discussion. You have seen none of the really, really super, super close-ups. The photographs that were shown on April ninth at the press conference were from 7,000 miles away. What do you think the real close pictures show?
+Exactly. Well, if you go to the web and you look on the Galileo page, you can count them on two hands. And they've taken thousands of pictures, Art. And when they flew within 363 miles of Europa, which by the way is tetrahedral, That's a whole other discussion. You have seen none of the really, really super, super close-ups. The photographs that were shown on April ninth at the press conference were from 7,000 miles away. What do you think the real close pictures show?
 
 [00:21:15] Art Bell:  
 They haven't. We don't know.

@@ -140,7 +140,7 @@ Yes. Hi, Art. This is Bill in West Hartford, Connecticut.
 So, what do you have for us, Bill?
 
 [00:14:17] Caller 2 (Bill):  
-I have a fantastic idea for a great ratings grabber for your show, and that is, how about a show for, let's say, for about ten or twenty minutes, with me debating the caller JC on religion.
+I have a fantastic idea for a great ratings grabber for your show, and that is, how about a show for, let's say, for about 10 or 20 minutes, with me debating the caller JC on religion.
 
 [00:14:30] Art Bell:  
 Now, why do you think that your half of the, you know, actually, you might be right. You might be right.
@@ -761,7 +761,7 @@ So I don't put a lot of credence in that. And also religions, I think they're th
 Can you remember, James, the very first time that you had a communication and realized what it was?
 
 [00:43:42] James Van Praagh:  
-You know, I when I was a child, I used to see spirit all the time. I used to see colors around people. You know, which now of course are the auras, lights around them. I used to see forms around people. I thought every child could do that. Every child could see things and feel things and hear things. And I, the weird thing is, I would know things about people as soon as they walked into a room. One of the things I talk about in my new book, Heaven and Earth, what I talk about in there, as a child, about ten years old, I was going to a store. It was like a delicatessen back in New York, and I remember with some friends of mine, they were waiting outside for me, and I was going out the door, and this man pushed it inward. He was coming in, and as soon as I saw this man, I felt a terrible, terrible feeling, and I saw gray color all around this man with gray mixed with black, and very dark, and I felt horrible. And two days later, we read in the paper that this man had robbed that delicatessen that day. That was one of the first experiences. So,
+You know, I when I was a child, I used to see spirit all the time. I used to see colors around people. You know, which now of course are the auras, lights around them. I used to see forms around people. I thought every child could do that. Every child could see things and feel things and hear things. And I, the weird thing is, I would know things about people as soon as they walked into a room. One of the things I talk about in my new book, Heaven and Earth, what I talk about in there, as a child, about 10 years old, I was going to a store. It was like a delicatessen back in New York, and I remember with some friends of mine, they were waiting outside for me, and I was going out the door, and this man pushed it inward. He was coming in, and as soon as I saw this man, I felt a terrible, terrible feeling, and I saw gray color all around this man with gray mixed with black, and very dark, and I felt horrible. And two days later, we read in the paper that this man had robbed that delicatessen that day. That was one of the first experiences. So,
 
 [00:44:38] Art Bell:  
 But he didn't get killed, right?

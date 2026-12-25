@@ -62,7 +62,7 @@ The yes, the American Media is. That's where the Enquirer and the Sun are both p
 Excuse me, Linda. You said he worked in the mail room.
 
 [00:16:53] Linda Moulton Howe:  
-Yes, this the seventy-three-year-old, the second case, worked in the mail room of the same building.
+Yes, this the 73-year-old, the second case, worked in the mail room of the same building.
 
 [00:16:59] Art Bell:  
 It sure, I sure would lead me to suspect that somebody opened a piece of mail with something in it.
@@ -101,7 +101,7 @@ It is not just all that easy to grow up the anthrax organism and to put it in th
 And that is back to Saddam Hussein in Iraq and Russian research prior to the change from the Soviet Union to Russia.
 
 [00:23:11] Donald Henderson (recording):  
-That is correct. We know for a fact that the Russians were turning out anthrax spores in tons and ton quantities. Even had an accident when one of the plants that was making anthrax in this form leaked from the plant, and somewhere around 100 people died, as much as three miles away. And it was just a minute amount of these anthrax spores that escaped. The Iraqis had a very extensive operation producing anthrax. What we suspect is is that there are a number of other countries that have this capacity, including to produce like anthrax in this form, including such as North Korea, Iran, Syria, Libya, so that it is not just Iraq and Russia.
+That is correct. We know for a fact that the Russians were turning out anthrax spores in tons and ton quantities. Even had an accident when one of the plants that was making anthrax in this form leaked from the plant, and somewhere around 100 people died, as much as 3 miles away. And it was just a minute amount of these anthrax spores that escaped. The Iraqis had a very extensive operation producing anthrax. What we suspect is is that there are a number of other countries that have this capacity, including to produce like anthrax in this form, including such as North Korea, Iran, Syria, Libya, so that it is not just Iraq and Russia.
 
 [00:24:08] Linda Moulton Howe (recording):  
 Could you please explain what the problems are in distribution by planes or by sprays and subways, or what have you? In your studies now on this bioterrorism threat, concluded about the difficulties or the ease of distributing anthrax and smallpox.

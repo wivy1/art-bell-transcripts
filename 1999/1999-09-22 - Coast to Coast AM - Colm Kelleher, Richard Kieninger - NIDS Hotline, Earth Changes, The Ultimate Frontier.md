@@ -573,7 +573,7 @@ There are other stages higher than that. Those, let's say that the higher beings
 How do you know that the Brotherhood or brotherhoods have the real overall answer? In other words, how do you know that, as opposed to any other organization or group which claims to have the answers? Why do you think these brotherhoods are the real McCoy?
 
 [01:06:44] Richard Kieninger:  
-Well, there's such consistency in all of the things that that tie together. That eventually convinced me. Now I have to admit, you know, when I was first taught all this stuff, when I was like twelve years old, I really didn't know how to evaluate all of it-the information that they gave me or things that which I tested. And by the time I was about thirty years old, I began to understand that I really had something that was valuable.
+Well, there's such consistency in all of the things that that tie together. That eventually convinced me. Now I have to admit, you know, when I was first taught all this stuff, when I was like 12 years old, I really didn't know how to evaluate all of it-the information that they gave me or things that which I tested. And by the time I was about 30 years old, I began to understand that I really had something that was valuable.
 
 [01:07:15] Art Bell:  
 Well, how did these people come to you? I mean, is it just one of those things where you're walking home from school one day and a stranger approaches you, or somebody appears in your room, or what?

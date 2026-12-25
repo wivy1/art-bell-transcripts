@@ -48,7 +48,7 @@ Pardon me.
 How old was this somebody?
 
 [00:21:58] Caller 1 (Teresa):  
-This gentleman was about - what he looked like, he was about forty years of age.
+This gentleman was about - what he looked like, he was about 40 years of age.
 
 [00:22:02] Art Bell:  
 Forty years of age, and you had to go show him how to pump gas.

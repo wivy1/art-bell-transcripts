@@ -203,7 +203,7 @@ It's strange you should mention that. I just got a brand new pair of progressive
 Exactly, and the same. That's how we see everything. All those everything around us is numbers, and most of us just block it out. We wear dark sunglasses, so we don't have to think about it. But it invades every part of our life and being. It's just the way it is, and for us to block it all the time isn't healthy either. So I really feel like a way to just feel comfortable with numbers in everyday life and not have that anxiety is a huge step for us.
 
 [00:14:56] Art Bell:  
-Have you ever tried to block it? In other words, I would think that with the way you are, numbers would be in some ways a burden because you'd be seeing them constantly, doing math constantly. I remember learning the Morse code. It was when I was a youngster, thirteen years old, and I. But still, to this very day, I tap out the Morse code when I see billboards and signs. And so, what about you?
+Have you ever tried to block it? In other words, I would think that with the way you are, numbers would be in some ways a burden because you'd be seeing them constantly, doing math constantly. I remember learning the Morse code. It was when I was a youngster, 13 years old, and I. But still, to this very day, I tap out the Morse code when I see billboards and signs. And so, what about you?
 
 [00:15:25] Scott Flansburg:  
 Yeah.

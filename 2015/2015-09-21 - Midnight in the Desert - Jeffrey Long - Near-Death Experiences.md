@@ -858,7 +858,7 @@ I just want to share an experience I had when I was five years old. I was having
 Huh.
 
 [02:02:22] Caller 9 (Jo):  
-And age five, flash forward to age eighteen, I'm in medical assistant school, and the first time I was handed a pair of forceps, needle forceps, I was like, "Bingo, snap!" That's what I saw, and it's, I don't know that anything happened during the surgery, but it was such a strange experience. I really felt like I was inside looking at the moment.
+And age five, flash forward to age 18, I'm in medical assistant school, and the first time I was handed a pair of forceps, needle forceps, I was like, "Bingo, snap!" That's what I saw, and it's, I don't know that anything happened during the surgery, but it was such a strange experience. I really felt like I was inside looking at the moment.
 
 [02:02:48] Art Bell:  
 Yeah, let me make really sure that I get this because it's pretty incredible. You're telling me that you were looking from inside your throat out of your own mouth and saw a doctor at five years of age wearing spectacles?

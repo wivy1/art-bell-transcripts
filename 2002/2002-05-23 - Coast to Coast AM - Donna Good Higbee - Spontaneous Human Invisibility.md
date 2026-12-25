@@ -1622,7 +1622,7 @@ So you're you've got a very different theory about why it's happening than does 
 Yeah, yeah. At least for the involuntaries.
 
 [02:26:13] Donna Good Higbee:  
-Okay, you realize the involuntary only lasts usually from ten to twenty minutes, and then they're back.
+Okay, you realize the involuntary only lasts usually from 10 to 20 minutes, and then they're back.
 
 [02:26:20] Art Bell:  
 Caller and Donna, hold on. Very very interesting. Human invisibility. What do you think? There's so much we don't know about all of this, but we're finding out what's known tonight.

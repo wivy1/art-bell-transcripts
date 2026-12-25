@@ -63,7 +63,7 @@ But quickly, I wanted to tell you, you're exactly right about putting out a call
 Oh yeah.
 
 [00:24:31] Caller 1 (Joy):  
-I had a cat who is she's about eighteen years old now.
+I had a cat who is she's about 18 years old now.
 
 [00:24:35] Art Bell:  
 Mm-hmm.

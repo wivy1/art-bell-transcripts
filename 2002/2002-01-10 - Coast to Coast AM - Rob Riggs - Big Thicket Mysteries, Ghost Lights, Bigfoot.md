@@ -131,7 +131,7 @@ Yes, sir. The way I got started on this, Art, is that I grew up in a little town
 Right.
 
 [00:07:36] Rob Riggs:  
-And Sour Lake is within about three miles of the boundary of the park. And I grew up hearing the stories from the time I was about ten years old. I remember stories about a naked, hairy, wild man having been seen in Hardin County. It was reported in the newspaper, the Kountze News, which I ultimately grew up to have my first newspaper job working for that actual paper. I remember the articles, and when I wrote the book, I went back and researched and got the articles, and they were in 1952, which, incidentally, is about six years before the Bigfoot stories became popularized in California. Nobody ever heard the term Bigfoot that far back.
+And Sour Lake is within about 3 miles of the boundary of the park. And I grew up hearing the stories from the time I was about 10 years old. I remember stories about a naked, hairy, wild man having been seen in Hardin County. It was reported in the newspaper, the Kountze News, which I ultimately grew up to have my first newspaper job working for that actual paper. I remember the articles, and when I wrote the book, I went back and researched and got the articles, and they were in 1952, which, incidentally, is about six years before the Bigfoot stories became popularized in California. Nobody ever heard the term Bigfoot that far back.
 
 [00:08:27] Art Bell:  
 So what they in the newspaper stories and even now you referred to this as a wild man.
@@ -161,7 +161,7 @@ Well, that's one possibility of what we may be dealing with here, but the it I t
 Okay.
 
 [00:10:41] Rob Riggs:  
-There is another description, which is more like what you're talking about. People have described it as being appearing like a primitive-looking Indian. Now, I tell you something that there was a tribe of Indians that lived on the Texas Gulf Coast, from about Corpus Christi, which is around about the middle coast, up to about the Galveston Island, that was called the Karankawas. They were anthropologists consider them to have been probably the most primitive Indians that lived in the United States. Some people think that they may actually have been a primitive form of man; that they may not have been Homo sapiens sapiens. Their average height of the male warriors was reputed to have been over seven feet tall.
+There is another description, which is more like what you're talking about. People have described it as being appearing like a primitive-looking Indian. Now, I tell you something that there was a tribe of Indians that lived on the Texas Gulf Coast, from about Corpus Christi, which is around about the middle coast, up to about the Galveston Island, that was called the Karankawas. They were anthropologists consider them to have been probably the most primitive Indians that lived in the United States. Some people think that they may actually have been a primitive form of man; that they may not have been Homo sapiens sapiens. Their average height of the male warriors was reputed to have been over 7 feet tall.
 
 [00:11:36] Art Bell:  
 Mm.
@@ -197,7 +197,7 @@ Right.
 Instead of considering that we have an important find here that may be a link, they don't want to think about that, so they just they put it up on the shelf. Pretty crazy, huh?
 
 [00:13:26] Rob Riggs:  
-Yep. Well, now what I was going to say about these Karankawas is that, and many now. If you can imagine a male warrior Karankawa, seven feet tall, he's got black hair down past his waist. He's wearing animal skins, and they were known to have covered their bodies with mud to keep off and alligator or shark oil to keep off the mosquitoes in the marshes. If you can imagine that you're in the woods in dim light and shadow, and you were to come across one of those, it would look like he was covered with hair.
+Yep. Well, now what I was going to say about these Karankawas is that, and many now. If you can imagine a male warrior Karankawa, 7 feet tall, he's got black hair down past his waist. He's wearing animal skins, and they were known to have covered their bodies with mud to keep off and alligator or shark oil to keep off the mosquitoes in the marshes. If you can imagine that you're in the woods in dim light and shadow, and you were to come across one of those, it would look like he was covered with hair.
 
 [00:14:02] Art Bell:  
 Well,
@@ -752,7 +752,7 @@ What phrase?
 Thousand points.
 
 [00:50:02] Rob Riggs:  
-I don't know, but the point is, the light can manifest in different ways, or at least, or you could say this: then there may be phases of the same manifestation of the same, you know, phenomenon, or they could be different phenomena. They could be different things, all of which are luminous. Now, here's an interesting thing about Bragg Road. Bragg Road is almost perfectly straight. It's about eight miles long, and it's almost exactly oriented to north and south.
+I don't know, but the point is, the light can manifest in different ways, or at least, or you could say this: then there may be phases of the same manifestation of the same, you know, phenomenon, or they could be different phenomena. They could be different things, all of which are luminous. Now, here's an interesting thing about Bragg Road. Bragg Road is almost perfectly straight. It's about 8 miles long, and it's almost exactly oriented to north and south.
 
 [00:50:37] Art Bell:  
 It almost has total thicket cover too. I mean, yes, yeah, it does. You know, if there were no lights, no creatures, nothing at night, it would be one freaky, scary road to go down.
@@ -2023,7 +2023,7 @@ Art, we wanted to invite you down.
 Well, we've been looking to take some road trips, so maybe, maybe. But you were actually there tonight, huh, sir?
 
 [01:59:05] Caller 9:  
-Yes. I really didn't. When we drove down it, coming off the farm road, we went about six miles down and turned around, and there was a truck that passed once and twice, but there was no vehicles when it was coming back out, and there was we did see way up ahead a flash of light go across the road, real quick. Right. Then about I would say about four or five minutes later, another light came back across the other way. Now I couldn't tell how far ahead of it was of us it was, but that's all that I had saw.
+Yes. I really didn't. When we drove down it, coming off the farm road, we went about 6 miles down and turned around, and there was a truck that passed once and twice, but there was no vehicles when it was coming back out, and there was we did see way up ahead a flash of light go across the road, real quick. Right. Then about I would say about four or five minutes later, another light came back across the other way. Now I couldn't tell how far ahead of it was of us it was, but that's all that I had saw.
 
 [01:59:44] Art Bell:  
 Well, that'll do. And you were listening to the show.

@@ -1354,7 +1354,7 @@ Because then it would help me also.
 All right, it's a good question. If somebody thinks they have a very strong ability, like that young lady, should she go be? Would it be a good thing to go and get tested, Professor?
 
 [02:40:06] Rupert Sheldrake:  
-Well, it depends on the kind of ability. I mean, certainly finding things is a really interesting ability, and that's something that would be fairly easy to test. If I lived in San Diego, I'd you know offer to run some tests myself. I live in London, England, so I'm six thousand miles away, so I can't really. Well, I think it's yes. I think it is a good idea to be tested. The only thing is that scientific tests are often rather unimaginative and flat-footed, and you know they may seem not true to the phenomenon. But I think finding lost objects is a clear you know we're dealing with a clear phenomenon. You're right or you're wrong. The object is or is not where it is.
+Well, it depends on the kind of ability. I mean, certainly finding things is a really interesting ability, and that's something that would be fairly easy to test. If I lived in San Diego, I'd you know offer to run some tests myself. I live in London, England, so I'm 6,000 miles away, so I can't really. Well, I think it's yes. I think it is a good idea to be tested. The only thing is that scientific tests are often rather unimaginative and flat-footed, and you know they may seem not true to the phenomenon. But I think finding lost objects is a clear you know we're dealing with a clear phenomenon. You're right or you're wrong. The object is or is not where it is.
 
 [02:40:50] Art Bell:  
 That's right.

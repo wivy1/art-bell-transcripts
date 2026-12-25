@@ -2470,7 +2470,7 @@ And this thing happened a lot when I was little. I remember when I was about eig
 Yes.
 
 [03:44:44] Caller 25 (Cynthia):  
-A couple times kids would disappear and the whole neighborhood would be searching all about for them. And then somebody would say, "Go go up to the back by the mangrove," and they'd go there and they would find the kids in the water and they would be so disoriented. The doctors wouldn't know like what what's wrong with the kids, and they'd be talking a lot of nonsense. This happened to two little boys well in my class, and my sister. This thing that happened to her when she disappeared to this day, she's very childlike. I don't mean I'm past forty years old.
+A couple times kids would disappear and the whole neighborhood would be searching all about for them. And then somebody would say, "Go go up to the back by the mangrove," and they'd go there and they would find the kids in the water and they would be so disoriented. The doctors wouldn't know like what what's wrong with the kids, and they'd be talking a lot of nonsense. This happened to two little boys well in my class, and my sister. This thing that happened to her when she disappeared to this day, she's very childlike. I don't mean I'm past 40 years old.
 
 [03:45:19] Art Bell:  
 Well,

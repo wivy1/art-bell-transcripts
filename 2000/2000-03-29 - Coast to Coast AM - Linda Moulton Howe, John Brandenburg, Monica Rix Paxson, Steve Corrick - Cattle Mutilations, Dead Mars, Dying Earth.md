@@ -2081,7 +2081,7 @@ Yeah. Absolutely.
 You know.
 
 [02:31:01] Steve Corrick:  
-Of course, we offer another scenario, which is that the oceans may release massive amounts of carbon dioxide, which can do a couple things. One is it can cause an increased warming for a long, long time. Actually, after we published the book, when Monica and John were in England, there was a story that came out in Science News that said that 55 million years ago, what they described in this their headline is a global burp released enough methane into the atmosphere that it increased the temperatures on Earth by five to seven degrees centigrade for 140,000 years, just like that. Well, there you are. Methane released all of a sudden; it's twelve degrees Fahrenheit warmer on the planet than it was before the methane release.
+Of course, we offer another scenario, which is that the oceans may release massive amounts of carbon dioxide, which can do a couple things. One is it can cause an increased warming for a long, long time. Actually, after we published the book, when Monica and John were in England, there was a story that came out in Science News that said that 55 million years ago, what they described in this their headline is a global burp released enough methane into the atmosphere that it increased the temperatures on Earth by five to seven degrees centigrade for 140,000 years, just like that. Well, there you are. Methane released all of a sudden; it's 12 degrees Fahrenheit warmer on the planet than it was before the methane release.
 
 [02:31:45] Art Bell:  
 Well, there is the energy that Matt Lauer could not imagine.

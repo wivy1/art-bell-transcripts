@@ -1186,7 +1186,7 @@ Oh.
 Its mouth was full of them, and I could see its tongue, and I could see it breathing, and it just kept getting closer to my face, its face closer to my face, and it got to within very slowly, within about 4 inches of my face, and I couldn't stand it anymore. I had to do something, even though it hadn't made an aggressive move towards me.
 
 [01:19:08] Art Bell:  
-Well, that's what I call aggressive. It's four inches from you. Is really in your space.
+Well, that's what I call aggressive. It's 4 inches from you. Is really in your space.
 
 [01:19:13] Caller 12:  
 It was in my face, and it was so real. So I turned to my friend. Finally, I was able to move out of sheer panic, and I turned to see if he was witnessing this thing too. And he was just riveted to me, and he said, "What is wrong with you? You're white as a sheet." And I knew he hadn't seen it, so I turned back again, and it was gone. And you know, later I realized what it was. And you're going to just think this is just so bizarre. It was. It was a silver baboon.
@@ -1945,7 +1945,7 @@ So I go back and fully expecting, Art, fully expecting that this being was going
 Yeah, oh yeah.
 
 [01:59:16] Caller 18:  
-We come down. I said, "Okay, I'm not going to be up above. I don't want to be like one-upmanship. Me up here, you down there." So I noisily came around, like I was stomping for a snake. Came down and was on the level. Walked down the side of the red rocks. There, came around and I was facing nothing more than this most beautiful woman sitting in the lotus position. And she was again had all the colors that surrounded the creek at that time. We walked up, and the guy started rattling. He was nervous, of course, and he said, "We just wanted to talk with you, you know." And I just looked at him and gave like this. And she welcomed us to sit down in the most peaceful, angelic, most beautiful, serene voice. So we sat down, cross-legged in front of her, just as if you were sitting two feet away.
+We come down. I said, "Okay, I'm not going to be up above. I don't want to be like one-upmanship. Me up here, you down there." So I noisily came around, like I was stomping for a snake. Came down and was on the level. Walked down the side of the red rocks. There, came around and I was facing nothing more than this most beautiful woman sitting in the lotus position. And she was again had all the colors that surrounded the creek at that time. We walked up, and the guy started rattling. He was nervous, of course, and he said, "We just wanted to talk with you, you know." And I just looked at him and gave like this. And she welcomed us to sit down in the most peaceful, angelic, most beautiful, serene voice. So we sat down, cross-legged in front of her, just as if you were sitting 2 feet away.
 
 [02:00:11] Art Bell:  
 Yes.

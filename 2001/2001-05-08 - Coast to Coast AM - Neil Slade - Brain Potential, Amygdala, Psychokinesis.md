@@ -392,7 +392,7 @@ Yeah,
 There are going to be people listening to this program buying tickets to Borneo.
 
 [00:52:55] Neil Slade:  
-Well, you know, I just spoke with the with Lawrence Blair on the phone a couple hours ago. Yes, I called him in Bali, and he lives actually about thirty miles from me here, and I'm in Boulder, Colorado. And I talked with his producer, and I called Lawrence, and I wanted to get some more, you know, details that I didn't yet have on this doctor. And he's now he recently he's working on a new book and a movie about this particular individual who is absolutely remarkable. He recently had scientists we're talking about, you know, hard nosed scientists from the European community come and check the guy out and make sure there were no tricks, right, and that he that this was not sleight of hand. And he told me about some of the things that Dynamo Jack was doing in the presidents in the presence of the scientists.
+Well, you know, I just spoke with the with Lawrence Blair on the phone a couple hours ago. Yes, I called him in Bali, and he lives actually about 30 miles from me here, and I'm in Boulder, Colorado. And I talked with his producer, and I called Lawrence, and I wanted to get some more, you know, details that I didn't yet have on this doctor. And he's now he recently he's working on a new book and a movie about this particular individual who is absolutely remarkable. He recently had scientists we're talking about, you know, hard nosed scientists from the European community come and check the guy out and make sure there were no tricks, right, and that he that this was not sleight of hand. And he told me about some of the things that Dynamo Jack was doing in the presidents in the presence of the scientists.
 
 [00:53:55] Art Bell:  
 So they call him Dynamo Jack.
@@ -1016,13 +1016,13 @@ Absolutely correct. Yeah.
 Okay. However, you can take the second brain in the belly and separate it from the brain, and it will still continue to function on its own.
 
 [01:32:30] Art Bell:  
-That is interesting. Additionally, there is the very famous story of the lady who received the transplant from the eighteen-year-old boy. Middle-aged lady, heart and lungs. She got.
+That is interesting. Additionally, there is the very famous story of the lady who received the transplant from the 18-year-old boy. Middle-aged lady, heart and lungs. She got.
 
 [01:32:43] Neil Slade:  
 Yes.
 
 [01:32:43] Art Bell:  
-And as you know, she woke up with the wants of an eighteen-year-old boy, and actually ended up dreaming the donor's name, which was a secret. And this came right after she received the heart and lungs of this eighteen-year-old. It's an amazing story, and it's absolutely true.
+And as you know, she woke up with the wants of an 18-year-old boy, and actually ended up dreaming the donor's name, which was a secret. And this came right after she received the heart and lungs of this 18-year-old. It's an amazing story, and it's absolutely true.
 
 [01:33:06] Neil Slade:  
 I'm familiar with the story, and I remember she had a craving for it was either beer or Kentucky Fried Chicken or yeah, all the things that he liked that she couldn't explain that she didn't like.
@@ -1283,7 +1283,7 @@ Right, and you put it on the middle of the lawn. You turn on the faucet, and wit
 Oh, yes.
 
 [01:56:41] Neil Slade:  
-Right, and you kind of make it loose, and it covers a very wide area. Now, most of the time, most of us, this is how we're using our mind, brain energy. Okay. We have one little sprinkler head hole, and it's going over here, and that's the brain energy that we use to wash our car, then we've got another little hole that's pointing over here to Monday night football, and then we've got another little hole that's pointed over to doing our video computer game, and so our brain force mind energy is scattered in a hundred a thousand different directions all at once. We flit from activity to activity, and what we get is we get a sort of a gentle force that's accomplishing all the things that we accomplish in our life. But let's say we were to slowly eliminate those holes one by one, or tape up or plug up the holes. What happens to that gentle force? It's kind of like when you turn the nozzle on that hose, you know, turn the end of the nozzle thing, and you bring the spray, the gentle spray, so it's focusing on a more narrow and narrow and narrower beam. And suddenly, what was a gentle spray that was covering the whole lawn is now become a very powerful single beam of water energy that will reach across the street, or that we can wash the windows thirty feet away from, or we can move, you know, rocks out of the garden with this very powerful force. What we've done is we've taken all these multitude of forces and we've narrowed it down to a single beam. In the same way that a transformer steps up a current by eliminating the scatter and focusing on one thing, we get a much more powerful force. And this is what the process of focusing the mind, either through a meditation or an abstract imagery exercise, does. You remove all of these scattered thoughts and you bring it to one thought.
+Right, and you kind of make it loose, and it covers a very wide area. Now, most of the time, most of us, this is how we're using our mind, brain energy. Okay. We have one little sprinkler head hole, and it's going over here, and that's the brain energy that we use to wash our car, then we've got another little hole that's pointing over here to Monday night football, and then we've got another little hole that's pointed over to doing our video computer game, and so our brain force mind energy is scattered in a hundred a thousand different directions all at once. We flit from activity to activity, and what we get is we get a sort of a gentle force that's accomplishing all the things that we accomplish in our life. But let's say we were to slowly eliminate those holes one by one, or tape up or plug up the holes. What happens to that gentle force? It's kind of like when you turn the nozzle on that hose, you know, turn the end of the nozzle thing, and you bring the spray, the gentle spray, so it's focusing on a more narrow and narrow and narrower beam. And suddenly, what was a gentle spray that was covering the whole lawn is now become a very powerful single beam of water energy that will reach across the street, or that we can wash the windows 30 feet away from, or we can move, you know, rocks out of the garden with this very powerful force. What we've done is we've taken all these multitude of forces and we've narrowed it down to a single beam. In the same way that a transformer steps up a current by eliminating the scatter and focusing on one thing, we get a much more powerful force. And this is what the process of focusing the mind, either through a meditation or an abstract imagery exercise, does. You remove all of these scattered thoughts and you bring it to one thought.
 
 [01:59:14] Art Bell:  
 Focus.
@@ -1625,7 +1625,7 @@ People say weird. They say they click their amygdala forward, and all of a sudde
 Could have been it could have been absolute coincidence, but that was pretty neat. If you listen back to the audio and you listen very carefully, I think you'll hear the radio go off in the background. That was really weird. I'm sorry. Okay, so we're tickling.
 
 [02:19:09] Neil Slade:  
-Well, that was a good demonstration. Well, it's weird. There's a lot of things that that that we're surrounded with. Where the balance of something being on or off things are they're sort of teetering, and just the slightest change in the environment will sort of like be like the straw that breaks the camel's back, it'll be the thing that switches the squelch on on your radio, or it'll be the thing that vaporizes the cloud. You know our cloud-busting exercise, where you know all the water molecules that are ten thousand feet up, they're right on the verge of condensing, and all it takes is a little bit of projection, a little push of this micro current.
+Well, that was a good demonstration. Well, it's weird. There's a lot of things that that that we're surrounded with. Where the balance of something being on or off things are they're sort of teetering, and just the slightest change in the environment will sort of like be like the straw that breaks the camel's back, it'll be the thing that switches the squelch on on your radio, or it'll be the thing that vaporizes the cloud. You know our cloud-busting exercise, where you know all the water molecules that are 10,000 feet up, they're right on the verge of condensing, and all it takes is a little bit of projection, a little push of this micro current.
 
 [02:19:54] Art Bell:  
 You can do it. I mean, a million people will confirm it. You can go outside, get in a lawn chair on a sort of a partly cloudy day, pick out. See, I know the drill on this one. Pick out a little wispy cloud or a cloud, and concentrate on it. Concentrate on forming a hole in the cloud, or your choice, causing the cloud to disappear altogether, and just keep working on it, and it'll you will be you'll be shocked, really, really shocked, because you can blow a hole in a cloud. It's called cloud busting, and it really can be done. I've had zillions of emails from people who have tried this after hearing the show, and they all come back and say, "Oh my God, it works!"
@@ -2036,7 +2036,7 @@ Yeah.
 That I did, and that I haven't done for quite a while. Another thought I've had is there is said to be a collective consciousness, right?
 
 [02:50:17] Neil Slade:  
-Like what the sixteen-year-old kid clicked into?
+Like what the 16-year-old kid clicked into?
 
 [02:50:19] Art Bell:  
 Yeah, yeah, yeah. Exactly. There is said to be that, right?

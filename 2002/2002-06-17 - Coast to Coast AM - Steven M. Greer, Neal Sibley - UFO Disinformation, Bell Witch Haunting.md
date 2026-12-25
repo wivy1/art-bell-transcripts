@@ -642,7 +642,7 @@ She was a daughter.
 She was a daughter.
 
 [01:08:21] Neal Sibley:  
-And she was about twelve years old when this thing first occurred. But it began to be nice to her. But Betsy would not respond to it. I mean, she you know once she had been attacked by this thing, you didn't want to talk to it.
+And she was about 12 years old when this thing first occurred. But it began to be nice to her. But Betsy would not respond to it. I mean, she you know once she had been attacked by this thing, you didn't want to talk to it.
 
 [01:08:31] Art Bell:  
 Uh huh.
@@ -1664,7 +1664,7 @@ Yep, yep, yep.
 And it's just like a voice spoke to me. The Holy Spirit just spoke to me just as before, telling me about the book that I needed, and said, "You don't need to go there. You're crossing a border. You know, you're trivializing the demon." And and I understand now what I was doing. You know, I'm taking the the you know the the edge off of this, and I can't believe I did this, but I said, "Loosen up, let's have fun with this." Well, a short time later, my tire went flat, and of course, you know, tires go flat. So I'm not, you know, this doesn't concern me at the time. I'm not getting paranoid.
 
 [02:03:16] Neal Sibley:  
-The next day, I go to pick up the tire, and the man at the tire shop, I mean, this man is all shook up. He's like, "I've been in this business for 20 years. I've seen it all." And he goes into this long story about how things can end up in tires. He said, "But what happened, what you have, is physically impossible to happen." He said, "I want to know how you did this." He hands me a ratchet extension, six inches long, half inch ratchet extension that's inside the tire.
+The next day, I go to pick up the tire, and the man at the tire shop, I mean, this man is all shook up. He's like, "I've been in this business for 20 years. I've seen it all." And he goes into this long story about how things can end up in tires. He said, "But what happened, what you have, is physically impossible to happen." He said, "I want to know how you did this." He hands me a ratchet extension, 6 inches long, half inch ratchet extension that's inside the tire.
 
 [02:03:45] Art Bell:  
 That was inside the tire.

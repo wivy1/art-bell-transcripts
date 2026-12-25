@@ -484,13 +484,13 @@ My response to everyone that writes me on the UFO phenomena, in a case in point,
 You've been at this 38 years, including this latest Pennsylvania case. What is the best physical evidence that you've found, collected, or even seen?
 
 [01:22:39] Derrel Sims:  
-The best physical evidence that I've enjoyed, and is some of the physical evidence we find on the abductees, or in this case, in the Pennsylvania case, we actually found in their home. Oh. They actually had a print of a large hand, which I put on. It's on your website, as a matter of fact, and under my presentation there tonight, it shows a whole series of handprints on the wall there, and we actually removed the sheetrock because it had a suet material, oily-like material to the huge handprint. Now, I have very large hands, and those fingers are about nearly four inches longer than mine.
+The best physical evidence that I've enjoyed, and is some of the physical evidence we find on the abductees, or in this case, in the Pennsylvania case, we actually found in their home. Oh. They actually had a print of a large hand, which I put on. It's on your website, as a matter of fact, and under my presentation there tonight, it shows a whole series of handprints on the wall there, and we actually removed the sheetrock because it had a suet material, oily-like material to the huge handprint. Now, I have very large hands, and those fingers are about nearly 4 inches longer than mine.
 
 [01:23:27] Art Bell:  
-Yeah, I'm looking at it right now. You say four inches larger than yours.
+Yeah, I'm looking at it right now. You say 4 inches larger than yours.
 
 [01:23:32] Derrel Sims:  
-If when they're stretched out, they're curled down. They're longer than mine, even though they're curled down. If you straighten them out, they're about four inches longer. They're very, very similar to the young man I saw on your website. A young man that had a handprint across his chest, and I wrote him about his event, and I said, "I want you to look at this hand that I'm going to put up there tonight." I said, "The reason I'm asking you to do this is because it's very similar to the same size of the hand that's on your chest." And I said -
+If when they're stretched out, they're curled down. They're longer than mine, even though they're curled down. If you straighten them out, they're about 4 inches longer. They're very, very similar to the young man I saw on your website. A young man that had a handprint across his chest, and I wrote him about his event, and I said, "I want you to look at this hand that I'm going to put up there tonight." I said, "The reason I'm asking you to do this is because it's very similar to the same size of the hand that's on your chest." And I said -
 
 [01:24:05] Art Bell:  
 Yeah, it's very hard in this photograph that you've supplied, and I'm looking at it right now to make out the scale, the size, the actual size.

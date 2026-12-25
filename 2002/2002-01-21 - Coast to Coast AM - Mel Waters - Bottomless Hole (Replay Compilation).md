@@ -1891,7 +1891,7 @@ You know, the observations I made was my dogs and other people's dogs. You know,
 You know what, Mel? I once was on a trip with my family going. We used to go to Florida, drive Florida in the winter, and we once got near a slaughterhouse, and one of our stops, and man, I had a golden retriever, and that golden wouldn't get anywhere. He did same thing. He dug his feet in, and I don't care how you'd pull, he wouldn't get it. He could smell the death.
 
 [01:19:42] Mel Waters:  
-Well, I when I was in college, I had a brought from school a human skull and brought it home, put on the coffee table. My cat walked into the room, and he saw that thing, and the cat literally jumped backwards about eight feet.
+Well, I when I was in college, I had a brought from school a human skull and brought it home, put on the coffee table. My cat walked into the room, and he saw that thing, and the cat literally jumped backwards about 8 feet.
 
 [01:19:56] Art Bell:  
 I bet.
@@ -2820,7 +2820,7 @@ Oh yeah, cows. I used to love. One of my favorite things to chuck in there was l
 If you and it was big enough so you could drop it. In other words, the hole. I take it for as far as one could see or hear, went straight down. It must have.
 
 [02:03:20] Mel Waters:  
-I would if I would hold something over like towards the center of the hole. I couldn't go all the way to the center because you know going by nine feet across, that's more than four and a half feet across. But sure, if I held something out like the size of a picture tube, you know, 19-inch picture tube from an old TV set and drop that in there, I would never hear it hit anything. It would just fall
+I would if I would hold something over like towards the center of the hole. I couldn't go all the way to the center because you know going by 9 feet across, that's more than four and a half feet across. But sure, if I held something out like the size of a picture tube, you know, 19-inch picture tube from an old TV set and drop that in there, I would never hear it hit anything. It would just fall
 
 [02:03:43] Art Bell:  
 And fall and fall and fall,
@@ -3339,7 +3339,7 @@ Innocently.
 Innocently, that's right, absolutely innocently. And then it was like the next day or a couple of days or how long was it?
 
 [02:25:00] Mel Waters:  
-It was like it was you know I talked the day I sent you the fax and then I you know I sent the fax and I believe you read the fax that evening and then I went out to the property just to think oh good grief I'm gonna have a bunch of people down there you know Yep. And so I went out there and then I came back home. I was living I wasn't living at the property there because well our dwelling unit there got caved in from the snowstorm there you know some of these little tin shacks here don't hold up too when you got two feet of snow on top. So we moved. You know, I'd rented an apartment in Ellensburg, and so you know I went back to the apartment that night, and that's when I talked to you. I don't remember.
+It was like it was you know I talked the day I sent you the fax and then I you know I sent the fax and I believe you read the fax that evening and then I went out to the property just to think oh good grief I'm gonna have a bunch of people down there you know Yep. And so I went out there and then I came back home. I was living I wasn't living at the property there because well our dwelling unit there got caved in from the snowstorm there you know some of these little tin shacks here don't hold up too when you got 2 feet of snow on top. So we moved. You know, I'd rented an apartment in Ellensburg, and so you know I went back to the apartment that night, and that's when I talked to you. I don't remember.
 
 [02:25:42] Art Bell:  
 All right, and then it was a day or two or whatever. You went back. You went back to the property.

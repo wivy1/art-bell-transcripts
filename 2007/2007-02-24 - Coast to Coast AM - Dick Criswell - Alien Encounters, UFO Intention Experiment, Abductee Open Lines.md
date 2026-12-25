@@ -1388,7 +1388,7 @@ Well, the first time I didn't know what you know I've never been on drugs. I don
 Yeah.
 
 [01:41:40] Caller 20:  
-I had pretty much forgotten the first one, except what they told me. So this just brought back a lot of fresh memories, and actually, it did somewhat ease the despondency and the pain I was going through after losing a person, of course, living with an eighteen-year-old.
+I had pretty much forgotten the first one, except what they told me. So this just brought back a lot of fresh memories, and actually, it did somewhat ease the despondency and the pain I was going through after losing a person, of course, living with an 18-year-old.
 
 [01:42:04] Art Bell:  
 So I guess in a way, caller, you've got to ask yourself if it was your brain concocting something in a situation that you know you couldn't deal with.

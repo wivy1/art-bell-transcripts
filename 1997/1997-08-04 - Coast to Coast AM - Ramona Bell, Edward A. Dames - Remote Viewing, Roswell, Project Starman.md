@@ -1250,7 +1250,7 @@ A pulsar or a quasar.
 Yeah,
 
 [02:02:32] Ed Dames:  
-But you need to know where you are locally. That's good enough to get you within a ballpark of, oh, let's say maybe twenty or thirty years,
+But you need to know where you are locally. That's good enough to get you within a ballpark of, oh, let's say maybe 20 or 30 years,
 
 [02:02:40] Art Bell:  
 Okay,

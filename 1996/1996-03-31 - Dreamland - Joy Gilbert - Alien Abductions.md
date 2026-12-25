@@ -1449,7 +1449,7 @@ I want to say, Art, I love your show.
 Thank you.
 
 [01:26:38] Caller 10 (David):  
-And I want to ask Joy a question. I heard on Nancy earlier from Seattle say she had an experience of a figure walking in front of her room when she was a young child. I myself, at the age of four, saw almost probably the same figure walking in front of my bedroom up until age ten.
+And I want to ask Joy a question. I heard on Nancy earlier from Seattle say she had an experience of a figure walking in front of her room when she was a young child. I myself, at the age of four, saw almost probably the same figure walking in front of my bedroom up until age 10.
 
 [01:26:56] Art Bell:  
 Right.

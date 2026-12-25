@@ -98,13 +98,13 @@ The overwhelming majority of them are much, much smaller than a grain of sand. O
 All right. All right. Do you want to go ahead with that audio report? Yeah.
 
 [00:11:51] Peter Davenport:  
-Is there enough time? Let me play just about twenty or thirty seconds of what was reported to us just about two and a half hours ago by this young woman out in Colorado Springs, regarding what she had to say, and I don't know how long it goes. Art, it's unedited.
+Is there enough time? Let me play just about 20 or 30 seconds of what was reported to us just about two and a half hours ago by this young woman out in Colorado Springs, regarding what she had to say, and I don't know how long it goes. Art, it's unedited.
 
 [00:12:05] Art Bell:  
 That's all right.
 
 [00:12:05] Peter Davenport:  
-About twenty or thirty seconds is what I think we'll play here.
+About 20 or 30 seconds is what I think we'll play here.
 
 [00:12:08] Art Bell:  
 That's fine. Go ahead.
@@ -3053,7 +3053,7 @@ Yeah, but it was.
 Would you? Would you? I'm sorry. I'm sorry. Would you get
 
 [03:15:22] Caller 22 (Chris):  
-over the whole stretch? It was in the billions, but that was over like twenty or thirty years. That's including the colony that would eventually come up.
+over the whole stretch? It was in the billions, but that was over like 20 or 30 years. That's including the colony that would eventually come up.
 
 [03:15:29] Art Bell:  
 All right, all right. Well, I appreciate the call, and I'll check into it. Can you imagine, though, getting on a suppose you had a million dollar Mars trip? Would you get on a million dollar Mars rocket? Remember, 18 months, food, water, oxygen, exercise. Faster, better, cheaper. Is one thing, but that's really pushing it. Wildcard line, you're on the air.

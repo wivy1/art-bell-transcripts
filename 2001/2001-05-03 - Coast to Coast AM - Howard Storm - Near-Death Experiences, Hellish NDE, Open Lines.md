@@ -536,7 +536,7 @@ Yeah, and I just had the most intense pain in the center of my abdomen. I didn't
 And he was able to figure that out right on the spot, huh?
 
 [00:53:41] Howard Storm:  
-Yeah, it was very evident to him. And they put me in an ambulance and took me probably eight miles or so across Paris to an emergency hospital, right? Where I was taken into, examined by two doctors in the emergency room, and X-rayed, and the situation was explained to me that this was a fairly grave situation, and that if they attended to it right away, if I had surgery immediately, that I would be in the hospital for three or four weeks, and I would have maybe four weeks of recovery, and I'd be all better. And if we didn't do the surgery right away, I would die very soon.
+Yeah, it was very evident to him. And they put me in an ambulance and took me probably 8 miles or so across Paris to an emergency hospital, right? Where I was taken into, examined by two doctors in the emergency room, and X-rayed, and the situation was explained to me that this was a fairly grave situation, and that if they attended to it right away, if I had surgery immediately, that I would be in the hospital for three or four weeks, and I would have maybe four weeks of recovery, and I'd be all better. And if we didn't do the surgery right away, I would die very soon.
 
 [00:54:24] Art Bell:  
 Wow!

@@ -2765,7 +2765,7 @@ I would like to point out that on some of these psychometrists who help police d
 Yes.
 
 [03:47:14] Caller 36:  
-That they experience a similar knowledge about the person who they're talking about. And particular, one was involved in ten-year-old black girl that died back in the early '80s from a sexual rape attack and murder. And this lady, who was in her at least near 60s, came in and helped the police define who it was that committed this crime.
+That they experience a similar knowledge about the person who they're talking about. And particular, one was involved in 10-year-old black girl that died back in the early '80s from a sexual rape attack and murder. And this lady, who was in her at least near 60s, came in and helped the police define who it was that committed this crime.
 
 Now she was alive 40 years before this black child was born, and exist coexisted at the same 10 years she lived, and then 10 years later she is defining how this murder happened.
 

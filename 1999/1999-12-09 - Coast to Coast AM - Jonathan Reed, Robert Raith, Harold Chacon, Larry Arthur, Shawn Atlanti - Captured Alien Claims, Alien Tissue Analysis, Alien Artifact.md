@@ -604,7 +604,7 @@ Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 
 It is indeed my guests, Doctor Jonathan Reed, Robert Raith, and Doctor Harold Chacon, a microbiologist. And once again, so that you know, reading from what was sent to me, Doctor Chacon is a degreed microbiologist, graduating with honors from Catholic University of Puerto Rico with a BS, Master's program certificate in the field of microbiology, biomedical research and cell immunology, biochemistry and zoology. Currently studying and residing here in the U.S. And I'm not going to run my commercial break now. We're going to go directly back to our guests and Doctor. If you would continue, please. The tissue sample you said was not had similarities to, but was in fact not human.
 
 [01:06:57] Harold Chacon:  
-Not human. Okay. It was about three millimeters in thickness, very very fibrous consistency, and the surface was kind of light grayish brown. Really. Extremely transparent, much more transparent than human skin, much more.
+Not human. Okay. It was about 3 millimeters in thickness, very very fibrous consistency, and the surface was kind of light grayish brown. Really. Extremely transparent, much more transparent than human skin, much more.
 
 [01:07:16] Art Bell:  
 Okay.

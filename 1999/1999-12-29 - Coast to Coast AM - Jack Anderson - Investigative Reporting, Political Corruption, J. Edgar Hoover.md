@@ -516,7 +516,7 @@ Well, I was young enough to be bolder than I probably would be today. I've got o
 You stayed a lot longer than you planned to stay, didn't you?
 
 [00:57:21] Jack Anderson:  
-Yeah, I guess I would have been about thirty years old then.
+Yeah, I guess I would have been about 30 years old then.
 
 [00:57:30] Art Bell:  
 Yep, that's about the time when you're young enough, you're foolish enough. In retrospect, boy, I'll tell you, I don't know whether I would have done that. I mean, you had to worry that somebody in the middle of the night was going to show up, and you were going to end up out of windows or something like that.
@@ -1665,7 +1665,7 @@ We have developed in this country a politically elite, and this is in this class
 Well, Jack, if you were thirty years old today, what would you be doing?
 
 [02:16:53] Jack Anderson:  
-Boy, that's. I would like to think I would do again what I did when I was thirty years old, but I'm not too sure I could get away with it.
+Boy, that's. I would like to think I would do again what I did when I was 30 years old, but I'm not too sure I could get away with it.
 
 [02:17:06] Art Bell:  
 And live through it?

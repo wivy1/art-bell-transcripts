@@ -653,7 +653,7 @@ Oh, I'm sorry. Yeah, I'm in San Diego, California. This happened in a small town
 Here we go again. So paralyzed, virtually, both you and your mother.
 
 [01:23:51] Caller 6:  
-Yes, and it had it was we didn't see anything. I mean, there was nothing visible that we saw, and it seemed like forever, but it was probably actually only for maybe fifteen or twenty seconds.
+Yes, and it had it was we didn't see anything. I mean, there was nothing visible that we saw, and it seemed like forever, but it was probably actually only for maybe 15 or 20 seconds.
 
 [01:24:04] Art Bell:  
 That can seem like forever.

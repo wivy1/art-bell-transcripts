@@ -491,7 +491,7 @@ They don't want to admit that they're subject to tornadoes.
 Oh, actually, you're dead right. I believe you're dead right. It sure. I've seen lots of pictures of terrible tornadoes in the Midwest, and what I saw in Southern California looked just like that.
 
 [00:45:13] Jim Berkland:  
-Mm-hmm. Well, when I was coming back to interview for the county job in Santa Clara County, I had been teaching for a year at Appalachian State University in North Carolina, and when I came back through Atlanta to get to drive back up to North Carolina, the cabby said, "Well, we just had a strange windstorm. It was about 200 yards wide and about three miles long. That wrecked a lot of houses in the outskirts of Atlanta. It looked like a tornado, but they're not calling it that."
+Mm-hmm. Well, when I was coming back to interview for the county job in Santa Clara County, I had been teaching for a year at Appalachian State University in North Carolina, and when I came back through Atlanta to get to drive back up to North Carolina, the cabby said, "Well, we just had a strange windstorm. It was about 200 yards wide and about 3 miles long. That wrecked a lot of houses in the outskirts of Atlanta. It looked like a tornado, but they're not calling it that."
 
 [00:45:43] Art Bell:  
 There's been a lot of that in our weather lately. Call it what you will-a microburst. Well, Jornie, I guess you could actually say of a tornado. Well, it's a microburst.

@@ -986,7 +986,7 @@ Yeah, ambassador. These are the very important people. Then there's a secondary 
 White paper.
 
 [01:09:27] Phillip H. Krapf:  
-To just kind of give a general overview of what the people can expect as the process of contact begins to take place and then does take place over the next ten to twelve years.
+To just kind of give a general overview of what the people can expect as the process of contact begins to take place and then does take place over the next 10 to 12 years.
 
 [01:09:39] Art Bell:  
 All right. Can you describe? Do you know the process that is going to continue because it is already underway. Obviously, you're here. So, what is going to unfold over the next ten to twelve or fifteen years? How's it going to happen?

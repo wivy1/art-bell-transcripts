@@ -2814,7 +2814,7 @@ Hi, Art. I wanted to say I saw you on TBS the other night. It was super because 
 Most people say to me, "You don't look anything like I pictured you."
 
 [02:29:29] Caller 18 (Marcia):  
-No, I tell you what. I told my husband, my eighteen-year-old son, and my best girlfriend what you look like before the TV show was on.
+No, I tell you what. I told my husband, my 18-year-old son, and my best girlfriend what you look like before the TV show was on.
 
 [02:29:37] Art Bell:  
 Well, that's pretty impressive.
@@ -3909,7 +3909,7 @@ Real good, and thank you for.
 Why would you drive 40 miles?
 
 [03:12:22] Caller 27 (Perry):  
-Well, it was really interesting, and this gentleman, Mr. Fidget, here is a very interesting person. We're standing in a parking lot, as you well know, in the middle of the night at four to three in the morning. And I have my twelve-year-old boy with me. It was his idea, by the way. We're parked up top of my. And he said, "Dad, come on, let's go see Mr. Fidget." Yeah, can you say hello to my real question? Second, come here. His name's
+Well, it was really interesting, and this gentleman, Mr. Fidget, here is a very interesting person. We're standing in a parking lot, as you well know, in the middle of the night at four to three in the morning. And I have my 12-year-old boy with me. It was his idea, by the way. We're parked up top of my. And he said, "Dad, come on, let's go see Mr. Fidget." Yeah, can you say hello to my real question? Second, come here. His name's
 
 [03:12:48] Art Bell:  
 Markey. Markey, all right. All right. Hi, Markey. How are you doing?

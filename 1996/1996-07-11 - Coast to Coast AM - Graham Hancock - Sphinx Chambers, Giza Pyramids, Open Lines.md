@@ -500,7 +500,7 @@ A couple of things bothered me. I was wondering why these shafts were aligned on
 All right, well, hold that one. Let's tackle that one. Yeah, it is interesting.
 
 [01:09:21] Graham Hancock:  
-Let's tackle that one first. The shafts were never intended as sighting instruments on stars. The two shafts from the upper chamber, which cut all the way through the body of the monument and exit on the outside of the monument, the southern shaft of the upper chamber targeted the lowest of the three stars of Orion's belt in 2500 BC. But it was never intended as a sighting instrument by which that star could be seen. As a matter of fact, the shaft first goes in horizontally for about eight feet before rising at the forty-five degree angle that that targets it, like the barrel of a gun on that star. So there's a what is intended here is a symbolic connection with the star, not a not any kind of sighting instrument. And secondly, in terms of hidden chambers, the most inviting shafts are the northern and southern shafts of the lower chamber, which Egyptologists, on no good basis, like to call the Queen's Chamber.
+Let's tackle that one first. The shafts were never intended as sighting instruments on stars. The two shafts from the upper chamber, which cut all the way through the body of the monument and exit on the outside of the monument, the southern shaft of the upper chamber targeted the lowest of the three stars of Orion's belt in 2500 BC. But it was never intended as a sighting instrument by which that star could be seen. As a matter of fact, the shaft first goes in horizontally for about 8 feet before rising at the 45 degree angle that that targets it, like the barrel of a gun on that star. So there's a what is intended here is a symbolic connection with the star, not a not any kind of sighting instrument. And secondly, in terms of hidden chambers, the most inviting shafts are the northern and southern shafts of the lower chamber, which Egyptologists, on no good basis, like to call the Queen's Chamber.
 
 [01:10:22] Caller 4 (Ken):  
 Right.
@@ -1006,7 +1006,7 @@ I am in Portland, Oregon.
 Okay.
 
 [01:57:24] Caller 13:  
-And I had a question for Mr. Hancock, and that is, is my now ten year old son will be travelling with his grandmother November of ninety seven with John Anthony West.
+And I had a question for Mr. Hancock, and that is, is my now 10-year-old son will be travelling with his grandmother November of ninety seven with John Anthony West.
 
 [01:57:37] Graham Hancock:  
 Oh, wonderful! They're going to go to Egypt with John.
@@ -1027,7 +1027,7 @@ What you read in textbooks is definitely not what the history of Egypt is about.
 Right, I'm really glad I had the opportunity to get through because I had a question about some of your books and wondering how technical are they.
 
 [01:58:41] Graham Hancock:  
-Well, I find I give many talks, public talks at bookshops and in and at conferences, and I find that many young people attend those talks, and I frequently got through to people of under ten years of age, and it the new book, *The Message of the Sphinx*, does contain technical information concerning astronomy, but it's all backed up with very very clear diagrams which help the more difficult ideas to be understood, and I would say for you know for all of us, the sooner we start doing the work, the better. As you know, I've always say never expect it to be easy, and the younger we start on the journey of discovery, the better. Definitely, you know, I don't, I don't. I'm not trying to sell my books on the air, but unfortunately, there are very few books around which you look at Egypt from what I think is the true point of view. And I would urge your son to have a look at *The Message of the Sphinx*. Have a look at *Fingerprints of the Gods*. Have a look also at *The Orion Mystery*.
+Well, I find I give many talks, public talks at bookshops and in and at conferences, and I find that many young people attend those talks, and I frequently got through to people of under 10 years of age, and it the new book, *The Message of the Sphinx*, does contain technical information concerning astronomy, but it's all backed up with very very clear diagrams which help the more difficult ideas to be understood, and I would say for you know for all of us, the sooner we start doing the work, the better. As you know, I've always say never expect it to be easy, and the younger we start on the journey of discovery, the better. Definitely, you know, I don't, I don't. I'm not trying to sell my books on the air, but unfortunately, there are very few books around which you look at Egypt from what I think is the true point of view. And I would urge your son to have a look at *The Message of the Sphinx*. Have a look at *Fingerprints of the Gods*. Have a look also at *The Orion Mystery*.
 
 [01:59:48] Caller 13:  
 The Orion Mystery-that was the other one. I couldn't remember the name.

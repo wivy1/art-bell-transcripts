@@ -52,7 +52,7 @@ Wait, what? Disappeared into your chest? Is that what you said? Disappeared into
 Yes.
 
 [00:22:06] Art Bell:  
-Oh my God! All right, all right. Okay. So now you've got this sixteen-year-old girl inside of you, huh?
+Oh my God! All right, all right. Okay. So now you've got this 16-year-old girl inside of you, huh?
 
 [00:22:12] Caller 1:  
 Well, I don't think it was really a sixteen-year-old girl, but it-it she jumped up, spun around.
@@ -238,7 +238,7 @@ Well, I'm appreciative. Thank you. Thank you very much.
 And it was an honor talking to you.
 
 [00:32:56] Art Bell:  
-Take care. All right. Well, there Something moving at sixty miles an hour, no tail, appearing human with a giant muscle structure. What would that sound like to you? You think werewolves are real? More and more people do, and they think, and a lot of people think these, whatever they are, is obviously slip in from some other dimension, which is certainly absolutely plausible that these things would come from another dimension, whatever they are, and then occasionally just slip out again. What was it? They were called the other night, elementals. Elementals, the very lowest form in another dimension. Elementals, kind of like that name. East of the Rockies, you are on the air. Good morning. Hello. Hello. Yes, turn your radio off, please. Turn the radio off. Always number one. Turn your radio off, and then tell me from once you call.
+Take care. All right. Well, there Something moving at 60 miles an hour, no tail, appearing human with a giant muscle structure. What would that sound like to you? You think werewolves are real? More and more people do, and they think, and a lot of people think these, whatever they are, is obviously slip in from some other dimension, which is certainly absolutely plausible that these things would come from another dimension, whatever they are, and then occasionally just slip out again. What was it? They were called the other night, elementals. Elementals, the very lowest form in another dimension. Elementals, kind of like that name. East of the Rockies, you are on the air. Good morning. Hello. Hello. Yes, turn your radio off, please. Turn the radio off. Always number one. Turn your radio off, and then tell me from once you call.
 
 [00:34:05] Caller 5 (Dustin):  
 Yes, sir.

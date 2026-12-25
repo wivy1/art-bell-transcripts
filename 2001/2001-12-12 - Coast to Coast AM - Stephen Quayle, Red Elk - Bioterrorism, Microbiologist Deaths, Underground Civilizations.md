@@ -1922,7 +1922,7 @@ It is your whole name. Okay.
 That is my whole name.
 
 [02:14:59] Caller 2 (Carol):  
-I was just curious. I thought it was your last name. Thought maybe you were someone I knew from a long time ago, a little ten-year-old Indian boy when I was ten.
+I was just curious. I thought it was your last name. Thought maybe you were someone I knew from a long time ago, a little 10-year-old Indian boy when I was ten.
 
 [02:15:09] Art Bell:  
 Apparently not.

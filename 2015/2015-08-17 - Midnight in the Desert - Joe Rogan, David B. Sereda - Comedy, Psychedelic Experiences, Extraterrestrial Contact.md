@@ -806,7 +806,7 @@ Well, I can see how consciousness will get involved in this, maybe, but you know
 Right.
 
 [00:57:09] Art Bell:  
-And it'll do it reliably if you do a flip here, flop there, and you can separate these by thousands of miles, five feet, or you could take one to the moon, and they would be flipping and flopping in unison, in apparent, I say apparent communication with each other at much greater than the speed of light. In fact, immeasurably fast, and we have no clue how that's happening. There has to be a communication. There has to be a communication going on, or how can one flip and the other know to flop?
+And it'll do it reliably if you do a flip here, flop there, and you can separate these by thousands of miles, 5 feet, or you could take one to the moon, and they would be flipping and flopping in unison, in apparent, I say apparent communication with each other at much greater than the speed of light. In fact, immeasurably fast, and we have no clue how that's happening. There has to be a communication. There has to be a communication going on, or how can one flip and the other know to flop?
 
 [00:57:48] David B. Sereda:  
 Exactly that. That's exactly it. It's called action at a distance, and it's faster than light. It's instantaneous, but it's not relying on the electromagnetic spectrum or radio waves to communicate.

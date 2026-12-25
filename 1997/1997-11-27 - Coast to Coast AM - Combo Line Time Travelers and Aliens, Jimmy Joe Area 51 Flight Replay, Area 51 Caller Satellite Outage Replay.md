@@ -115,7 +115,7 @@ Well, I something happened to me when I was fourteen.
 There you go.
 
 [00:14:46] Caller 2 (Jessie):  
-And I even now, like I said, I'm thirty-eight years old. I still live out in the bush, but I have a problem to the point where I can't go outside at night to get firewood to put in my stove, and my house is heated with wood, and
+And I even now, like I said, I'm 38 years old. I still live out in the bush, but I have a problem to the point where I can't go outside at night to get firewood to put in my stove, and my house is heated with wood, and
 
 [00:15:01] Art Bell:  
 Why not?
@@ -1528,7 +1528,7 @@ You haven't seen anything yet, and this is a pivotal point in history right now.
 Oh boy!
 
 [01:24:52] Caller 15 (John):  
-And I'm not calling to frighten listeners, but there will be a major major event in the next thirty to sixty days.
+And I'm not calling to frighten listeners, but there will be a major major event in the next 30 to 60 days.
 
 [01:25:09] Art Bell:  
 Now, let me probe a little bit. Would you advise me against a trip to Jerusalem or Tel Aviv in the next say month?
@@ -1576,7 +1576,7 @@ Is new. It is clean. It is a wonderful place to live.
 Oh.
 
 [01:26:24] Caller 15 (John):  
-Lifespan of most males is roughly ninety-five years old. The few females that we have.
+Lifespan of most males is roughly 95 years old. The few females that we have.
 
 [01:26:37] Art Bell:  
 Oh no.
@@ -2758,7 +2758,7 @@ Well, the Ku band is a very sharp narrow beam width, and that's the nature of Ku
 Well, no, I wouldn't. I wouldn't. I wouldn't. I'd say that that it's a pretty rare event that would happen. And for them, how long did it take them to get control of it again?
 
 [02:12:43] Art Bell:  
-About thirty or forty-five minutes, somewhere between thirty and forty-five minutes.
+About 30 or 45 minutes, somewhere between 30 and 45 minutes.
 
 [02:12:48] Caller 23:  
 Well, it shouldn't take them that long because the control uplink is is not directional, and that as directional as is that, and it should only take them a few minutes. Literally, literally a minute or two. It take them. It takes more time to figure out that you're off the air than it does to correct the problem.

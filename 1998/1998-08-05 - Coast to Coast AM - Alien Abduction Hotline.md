@@ -25,7 +25,7 @@ Yeah. We get abducted up here, also, apparently.
 Well, I- look, it's a worldwide phenomenon.
 
 [00:07:40] Caller 1:  
-Yes. I this started when I was about five years old. I'm sixty-one years old now, and my first experience was about when I was five years old.
+Yes. I this started when I was about five years old. I'm 61 years old now, and my first experience was about when I was five years old.
 
 [00:07:51] Art Bell:  
 Really?
@@ -1843,7 +1843,7 @@ Yeah, felt like it felt like some sort of like a very very thin catheter, very t
 Jabbed.
 
 [02:25:06] Caller 18:  
-It was jabbed into my stomach, and at the same time, they removed semen. They brought me. I climax. They took this material out of me, and it was over in a matter of fifteen seconds. I it was over, and then all of a sudden, I tried to scream. My mouth was gagged. I could barely. I couldn't make anything audible happen. When I woke, when I came out of this, which was within fifteen to twenty seconds, I looked around and there was nobody in the room at all. But what I found out is that the cells in the stomach lining are perfect for cloning because they're undifferentiated. They're called epithelial cells, I think.
+It was jabbed into my stomach, and at the same time, they removed semen. They brought me. I climax. They took this material out of me, and it was over in a matter of fifteen seconds. I it was over, and then all of a sudden, I tried to scream. My mouth was gagged. I could barely. I couldn't make anything audible happen. When I woke, when I came out of this, which was within 15 to 20 seconds, I looked around and there was nobody in the room at all. But what I found out is that the cells in the stomach lining are perfect for cloning because they're undifferentiated. They're called epithelial cells, I think.
 
 [02:25:52] Art Bell:  
 So, in other words, you believe somebody or somebody has have cloned you?
@@ -2356,7 +2356,7 @@ To my knowledge, humans are animals, sir.
 That's correct.
 
 [03:00:23] Caller 22:  
-Humans, I would say, at least a hundred. Throughout the course of my life, I am now thirty-one years old. Animals in the thousands. I could, I couldn't even begin to fathom how many animals I have, quote unquote, sacrificed in the name of men.
+Humans, I would say, at least a hundred. Throughout the course of my life, I am now 31 years old. Animals in the thousands. I could, I couldn't even begin to fathom how many animals I have, quote unquote, sacrificed in the name of men.
 
 [03:00:44] Art Bell:  
 That much killing is a full time job.

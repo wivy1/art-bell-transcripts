@@ -414,7 +414,7 @@ No, but my my children. My oldest one's 26, and my younger one is 22. Second, 22
 Oh.
 
 [00:30:49] Sherry:  
-And the twenty-two-year-old is the one that came into our room and slept on the floor that night. That he was pinned, but he had absolutely no clue because I never mentioned this to him at all until that night when he was attacked. Then we told him what had been happening.
+And the 22-year-old is the one that came into our room and slept on the floor that night. That he was pinned, but he had absolutely no clue because I never mentioned this to him at all until that night when he was attacked. Then we told him what had been happening.
 
 [00:31:09] Art Bell:  
 Well, it sounds like sometimes it was. You say it tucked you in, for example.
@@ -767,7 +767,7 @@ I dug it like it's two and a half feet around by 3 feet
 That's a big hole.
 
 [00:42:01] Ken:  
-Yeah, and it's filled back in. And so I called. She called me on her lunch break, and I asked her if she filled the hole in, and she said no. And I talked to Wendy, and Wendy said no. And it's like, okay, nobody filled the hole in. How did it get filled in? So, then I had that was like a Thursday night. Yeah. Harry was going to come over on Friday, couldn't make it until the following day on Saturday, so he came over with his dog, which the dog did an alert out by the tree, but it was a real mild one, but it wasn't in the same spot. It was about three feet away.
+Yeah, and it's filled back in. And so I called. She called me on her lunch break, and I asked her if she filled the hole in, and she said no. And I talked to Wendy, and Wendy said no. And it's like, okay, nobody filled the hole in. How did it get filled in? So, then I had that was like a Thursday night. Yeah. Harry was going to come over on Friday, couldn't make it until the following day on Saturday, so he came over with his dog, which the dog did an alert out by the tree, but it was a real mild one, but it wasn't in the same spot. It was about 3 feet away.
 
 [00:42:36] Art Bell:  
 From where you had to. Right
@@ -2364,7 +2364,7 @@ And I I art I was so flipped I could not reach out and touch that doorknob and s
 And he's going to go catch the bat.
 
 [02:03:10] Caller 10 (David):  
-Yes, he did. He brought it downstairs about five ten minutes later. I was sitting at the kitchen table, ramrod upright. I mean, I wasn't moving. He said, "I'm going to release it out in the backyard." My brother loves animals. He said, "Come on along." I said, "There's no way." And he said, "Well, it's more afraid of you are than a bit. It's an old wives' tale about them landing in your hair, which I knew." I went out there, tipped the he tipped the bag over. I was standing back about fifteen feet. Well, first it was upright; the bat wouldn't leave. Then he tipped the bag over in the grass, and the bat. I guess it's got little claws on its wings or something. He was telling me you have to be really careful of them because their their bones are so fragile; you'll break them.
+Yes, he did. He brought it downstairs about five ten minutes later. I was sitting at the kitchen table, ramrod upright. I mean, I wasn't moving. He said, "I'm going to release it out in the backyard." My brother loves animals. He said, "Come on along." I said, "There's no way." And he said, "Well, it's more afraid of you are than a bit. It's an old wives' tale about them landing in your hair, which I knew." I went out there, tipped the he tipped the bag over. I was standing back about 15 feet. Well, first it was upright; the bat wouldn't leave. Then he tipped the bag over in the grass, and the bat. I guess it's got little claws on its wings or something. He was telling me you have to be really careful of them because their their bones are so fragile; you'll break them.
 
 [02:03:46] Art Bell:  
 Right.

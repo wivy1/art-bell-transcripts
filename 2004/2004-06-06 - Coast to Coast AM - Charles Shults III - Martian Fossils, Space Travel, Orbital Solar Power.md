@@ -1085,7 +1085,7 @@ Oh yes.
 And second, they have a head. In many cases, it's called the pedipalp, and it is a oh, it's different shapes. Many of them are rounded, somewhat horseshoe shaped, or lozenge-shaped. But they have each a unique, and for each species, different shape of head. Many of them could roll up into a ball, just like a pill bug or a roly-poly that any kid is familiar with. And so, in times of stress, that was how they would respond. Now, the bulk of the trilobites that we have found have been rolled up, as if they were subjected to some sort of a shock, such as being dumped out of the water or something. And some of them are clearly simply plastered on the surface of a rock and then worn away, and so it really depends on how familiar you are with a lot of these things because some of them are difficult to see unless you're familiar with fossils.
 
 [01:40:42] Art Bell:  
-No, I'm not big on trilobites for sure. It says apparent size three millimeters. Is that based on the known distance from the camera or what?
+No, I'm not big on trilobites for sure. It says apparent size 3 millimeters. Is that based on the known distance from the camera or what?
 
 [01:40:52] Charles Shults III:  
 That's based on the image field. They publish the specifications for the imager on the NASA website, right? And it says the field of view is so many millimeters or so many centimeters wide. And so based on the size of the image field, you make a measuring stick and then you see how big the elements are inside it. Or you can even count pixels. We know the frame is 1,024 pixels wide, right? And if something is so many pixels wide, then that dictates a certain size.

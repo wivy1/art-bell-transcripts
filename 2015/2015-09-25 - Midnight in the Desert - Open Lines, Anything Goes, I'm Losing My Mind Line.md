@@ -716,7 +716,7 @@ Oh, definitely. I've got a story I've been wanting to tell you for years, and it
 Okay.
 
 [00:47:42] Caller 9:  
-And it's absolutely true. And I don't have any pictures or anything, but it happened in 1978, and it was one of them real quiet, dark nights. And we're driving home from the lake, and the parents are in the front, and the kids are in the back, and I'm the twenty year old, you know, with the holding the kids while they're sleeping.
+And it's absolutely true. And I don't have any pictures or anything, but it happened in 1978, and it was one of them real quiet, dark nights. And we're driving home from the lake, and the parents are in the front, and the kids are in the back, and I'm the 20-year-old, you know, with the holding the kids while they're sleeping.
 
 [00:48:04] Art Bell:  
 Okay.

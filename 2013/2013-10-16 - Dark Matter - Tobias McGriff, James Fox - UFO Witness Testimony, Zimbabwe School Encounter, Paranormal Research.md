@@ -786,7 +786,7 @@ Absolutely, we had elves working on it all night, and we were at the it was yeah
 How unusual! Thank you so much, Tobias and James. Back to Socorro, and you were about to describe what the witnesses said about the creatures.
 
 [02:08:55] James Fox:  
-Yes, so it was Lonnie Zamora, Officer Lonnie Zamora. He said that they had jumpsuits, like tight-fitting jumpsuits, white, and they had no hair. They slightly larger heads, but he didn't see them really well. But they looked like children, spindly, short, and the reason why he knew their size because they were standing right next to a bush, and they knew exactly the height of the bush because he went and measured the height of the bush, and they were just, I think, below that height of the bush, so they were about just under four feet tall, spindly, with tight-fitting white jumpsuits on and nothing from the neck up, and no hair.
+Yes, so it was Lonnie Zamora, Officer Lonnie Zamora. He said that they had jumpsuits, like tight-fitting jumpsuits, white, and they had no hair. They slightly larger heads, but he didn't see them really well. But they looked like children, spindly, short, and the reason why he knew their size because they were standing right next to a bush, and they knew exactly the height of the bush because he went and measured the height of the bush, and they were just, I think, below that height of the bush, so they were about just under 4 feet tall, spindly, with tight-fitting white jumpsuits on and nothing from the neck up, and no hair.
 
 [02:09:45] Art Bell:  
 You know, I'm going to leave this to the audience as they hear this. If this isn't causing alarm bells to go off in your mind, ooh, that sounds familiar. Then I don't know.

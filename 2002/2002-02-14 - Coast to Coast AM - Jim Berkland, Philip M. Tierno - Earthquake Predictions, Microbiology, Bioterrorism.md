@@ -149,7 +149,7 @@ And of course, they need high power, very low frequency to communicate with them
 Right.
 
 [00:12:49] Jim Berkland:  
-And so they were looking for optimum times for these communications because things like BART, like and streetcars and things like that, and large dynamos of various kinds, cause interference with communication. So they're looking for windows of time, quiet windows. So they were monitoring in the quiet area up on the Santa Cruz Mountains. Well, the station that he had, coincidentally, was only about three miles from the epicenter of the Loma Prieta quake. And about a month before the quake, his background levels suddenly jumped up about twice. Still very low levels, but they were about twice what they had been.
+And so they were looking for optimum times for these communications because things like BART, like and streetcars and things like that, and large dynamos of various kinds, cause interference with communication. So they're looking for windows of time, quiet windows. So they were monitoring in the quiet area up on the Santa Cruz Mountains. Well, the station that he had, coincidentally, was only about 3 miles from the epicenter of the Loma Prieta quake. And about a month before the quake, his background levels suddenly jumped up about twice. Still very low levels, but they were about twice what they had been.
 
 [00:13:28] Art Bell:  
 And what frequencies were they monitoring, again?

@@ -980,7 +980,7 @@ Exactly. So that enables him to then go in safely with no pressure on the brain.
 What was your age then?
 
 [00:53:03] Pamela Reynolds:  
-I was thirty-five years old.
+I was 35 years old.
 
 [00:53:05] Art Bell:  
 Oh God, thirty-five.

@@ -236,7 +236,7 @@ I just tell him the dog ate the spark plug wires out of my truck or something.
 Well, anyway, you have what for Whitley?
 
 [00:29:18] Caller 2 (Jessie):  
-I have something floating around in behind my left ear that showed up when I was twenty years old after I had had an hour and a half of missing time, and I want to know how do I find out if it's an implant.
+I have something floating around in behind my left ear that showed up when I was 20 years old after I had had an hour and a half of missing time, and I want to know how do I find out if it's an implant.
 
 [00:29:29] Art Bell:  
 Well, you talk to Whitley, and he points you toward a doctor who will take a look at it, or you go to your local doctor and have an X-ray or an MRI or something.

@@ -503,7 +503,7 @@ In 1989, on Thanksgiving Day, my mother-in-law died, and I hadn't spoken to her 
 Ah.
 
 [00:45:50] Caller 8:  
-And the next day, my husband arrived home, and he had been with her at the moment of her death. And she thrown back the blankets as if to leave, and she was clad with morphine. And he and I stood outside on the sidewalk and watched this cloud about fifty feet long and forty feet wide, just about the height of the telephone poles. It was brown, dirty mist, and we watched it dissipate in front of our eyes. And I made a joke, and I said, "Maybe that's your mother's spirit."
+And the next day, my husband arrived home, and he had been with her at the moment of her death. And she thrown back the blankets as if to leave, and she was clad with morphine. And he and I stood outside on the sidewalk and watched this cloud about 50 feet long and 40 feet wide, just about the height of the telephone poles. It was brown, dirty mist, and we watched it dissipate in front of our eyes. And I made a joke, and I said, "Maybe that's your mother's spirit."
 
 And about a week later, his father reported that some things were turned around on the mantelpiece, and a spot on the windowsill where she placed a glass refused to dry. And we thought, "Well, he drinks a lot. You know, this can't be true."
 
@@ -936,7 +936,7 @@ It was a Sunday night. I worked the graveyard shift and got done getting ready f
 
 I started getting that strange feeling again that someone was watching me. This time I turned around quickly and again saw someone run back down the hall. At this point I was getting scared. I ran out of the apartment, went to work. Later called my roommate, told him what happened. He told me I was cracked. The next day seemed fairly normal.
 
-I went to bed around noon. About seven that night, I was awakened by the sound of a girl crying. It was dark in my room, but I could see the living room lights from under the door. I thought to myself, my roommate and his girlfriend had gotten into a fight. I lay there for a while, and the crying continued. The more I listened, I could tell that the crying wasn't coming from the living room. So I sat up in bed, and there was a girl sitting on the chair in my bedroom. She was about sixteen years old, wearing a blue dress from the late 1800s, long blonde hair, and crying. When I asked her who she was and what was wrong, she looked at me with a frightened look, stood up, and disappeared right into the wall. I came running out of the bedroom. My roommate was sitting quietly watching TV. I told him what had just happened. He, of course, didn't see or hear any of it. Didn't believe me. Never saw the girl again. To this day, I have no explanation as to what happened.
+I went to bed around noon. About seven that night, I was awakened by the sound of a girl crying. It was dark in my room, but I could see the living room lights from under the door. I thought to myself, my roommate and his girlfriend had gotten into a fight. I lay there for a while, and the crying continued. The more I listened, I could tell that the crying wasn't coming from the living room. So I sat up in bed, and there was a girl sitting on the chair in my bedroom. She was about 16 years old, wearing a blue dress from the late 1800s, long blonde hair, and crying. When I asked her who she was and what was wrong, she looked at me with a frightened look, stood up, and disappeared right into the wall. I came running out of the bedroom. My roommate was sitting quietly watching TV. I told him what had just happened. He, of course, didn't see or hear any of it. Didn't believe me. Never saw the girl again. To this day, I have no explanation as to what happened.
 
 That's from Pat in Scottsdale, Arizona. Listening to KFYI. Thanks, Pat. That's a hair curler.
 
@@ -2050,9 +2050,9 @@ I found myself standing in front of a stone wall that was about 2 feet high. Wha
 Oh, wow!
 
 [02:19:47] Caller 31 (Rick):  
-Okay, I stepped over it. I walked- I don't know- maybe thirty feet into the cemetery. I stopped and I looked down. The moonlight, or the streetlight, or whatever was illuminating it.
+Okay, I stepped over it. I walked- I don't know- maybe 30 feet into the cemetery. I stopped and I looked down. The moonlight, or the streetlight, or whatever was illuminating it.
 
-I stopped and looked down at a headstone. I remember the woman's name was Mary. The date of death was 1936. And I looked at it and I realized that the headstone was shattered. I looked up while I was trying to, you know, gather what this all meant, and I saw her again, probably about twenty to twenty-five yards away from me, moving across the cemetery from the right to the left, and this time she just faded away. And that was about the time- I don't know- I started looking around. I realized that all the headstones were smashed, all of them vandalized. I was consumed with this incredible fear, panic.
+I stopped and looked down at a headstone. I remember the woman's name was Mary. The date of death was 1936. And I looked at it and I realized that the headstone was shattered. I looked up while I was trying to, you know, gather what this all meant, and I saw her again, probably about 20 to 25 yards away from me, moving across the cemetery from the right to the left, and this time she just faded away. And that was about the time- I don't know- I started looking around. I realized that all the headstones were smashed, all of them vandalized. I was consumed with this incredible fear, panic.
 
 [02:20:45] Art Bell:  
 Yes.
@@ -3062,7 +3062,7 @@ Of course.
 [03:22:15] Caller 48:  
 And they ran straight like a rabbit across our yard, and then across the cul-de-sac into the lot across from us. It was an all-wooded area, and they were back in the woods for maybe 10, 20 seconds, and they started hightailing it back to the house. And you know, I'm not that brave, but I'm brave enough to get a flashlight and walk around and see what you know in the woods across the street from my house.
 
-As I walked across the yard, my sister and my mom, they weren't going to go with me. The dogs followed me to the end of our yard, and wouldn't go across the street with me. I walked across the street. I guess I'd been maybe five or ten feet into the woods across from our house when my sister just screamed, just bloody murder. And I turned to look at her, and when I did that, she said, “Just run, run back to the house.” And I did. I ran as fast as I could. And when I got back to the house, I said, “What was the deal?” And she said, “Just turn around, real slow, and look out in those woods,” and right where I had been, maybe five or ten feet from where I had been standing, there were these two red glowing eyes.
+As I walked across the yard, my sister and my mom, they weren't going to go with me. The dogs followed me to the end of our yard, and wouldn't go across the street with me. I walked across the street. I guess I'd been maybe 5 or 10 feet into the woods across from our house when my sister just screamed, just bloody murder. And I turned to look at her, and when I did that, she said, “Just run, run back to the house.” And I did. I ran as fast as I could. And when I got back to the house, I said, “What was the deal?” And she said, “Just turn around, real slow, and look out in those woods,” and right where I had been, maybe 5 or 10 feet from where I had been standing, there were these two red glowing eyes.
 
 [03:23:23] Art Bell:  
 Oh my God!

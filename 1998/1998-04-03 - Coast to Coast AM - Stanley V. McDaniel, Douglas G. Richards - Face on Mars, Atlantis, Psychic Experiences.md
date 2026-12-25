@@ -911,7 +911,7 @@ There may, in fact, have been quite a few rather advanced civilizations. The rea
 Well, you've been down there looking for remains. What have you found, if anything?
 
 [01:56:34] Douglas G. Richards:  
-Well, what I've found, we've done a couple things. There's one site that's become quite controversial that always comes up, which has become known as the Road Site. And the reason it's controversial is that one of Cayce's predictions was that Atlantis would rise in 1968, and some pilots flying around in small planes saw this very unusual underwater formation in about 10 feet of water near Bimini that appeared to be a huge pavement made of big blocks about the size, say twelve by twelve foot blocks, and so divers went out and confirmed that indeed that's exactly what this thing looked like. It looked like a great big road under the water, going on for about sixteen hundred feet.
+Well, what I've found, we've done a couple things. There's one site that's become quite controversial that always comes up, which has become known as the Road Site. And the reason it's controversial is that one of Cayce's predictions was that Atlantis would rise in 1968, and some pilots flying around in small planes saw this very unusual underwater formation in about 10 feet of water near Bimini that appeared to be a huge pavement made of big blocks about the size, say 12 by 12 foot blocks, and so divers went out and confirmed that indeed that's exactly what this thing looked like. It looked like a great big road under the water, going on for about 1,600 feet.
 
 [01:57:11] Art Bell:  
 Was that in 1968?

@@ -1112,7 +1112,7 @@ And his wife is a dispatcher, and she knew that they weren't going to be able to
 That's right.
 
 [01:42:36] Holly Deyo:  
-You could, if you were a resident, you could leave the premises, but you were not allowed in. And Kathy, being a dispatcher, when she finally tried to get back into her home was stopped four times in a space of two miles. So it's good, good, good planning to have. Whether it's summer or winter or whatever, it's very good planning to have your 72-hour packs in your car.
+You could, if you were a resident, you could leave the premises, but you were not allowed in. And Kathy, being a dispatcher, when she finally tried to get back into her home was stopped four times in a space of 2 miles. So it's good, good, good planning to have. Whether it's summer or winter or whatever, it's very good planning to have your 72-hour packs in your car.
 
 [01:43:00] Art Bell:  
 And you really can't depend on authorities because they will, if necessary, impose martial law. There are plans well in place for all of that, and whether or not they will then see to it that your needs are cared for, I think is highly suspect. But they will indeed, as was just pointed out, keep you in your home. So if you're not prepared, then you're not prepared.

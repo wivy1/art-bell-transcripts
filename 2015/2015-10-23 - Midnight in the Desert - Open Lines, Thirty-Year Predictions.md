@@ -1363,7 +1363,7 @@ Okay. Well, welcome to the show.
 Yes, sir. Yeah, I got a prediction whether it might come through or not. Well, you know, people have been talking about. Well, they're already out there, especially in your neck of the woods. Maybe not so much, but these self-driving Google cars in California, Nevada.
 
 [01:22:59] Art Bell:  
-Yeah, I saw actually saw a demo of one the other day. The driver on the freeway let go of the wheel gingerly. He still had his hand like six inches at the most away, but by God, that thing went down the freeway straight and narrow.
+Yeah, I saw actually saw a demo of one the other day. The driver on the freeway let go of the wheel gingerly. He still had his hand like 6 inches at the most away, but by God, that thing went down the freeway straight and narrow.
 
 [01:23:14] Caller 17 (Lino):  
 Holy smokes! Wow. Anyway, my prediction is whether it comes through or not. Maybe not necessarily in 30 years. Maybe less. I'd like to see. I'm a big Knight Rider fan, going back to the '80s.

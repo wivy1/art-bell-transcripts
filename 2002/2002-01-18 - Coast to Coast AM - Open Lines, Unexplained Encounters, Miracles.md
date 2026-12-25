@@ -1573,7 +1573,7 @@ And from what I could tell, when I walked into this hangar type room, was an old
 Sure,
 
 [01:48:45] Caller 29 (Jerry):  
-And it was stuffy smell. It was very. I mean, this is an amazingly vivid dream, and the room. It seemed like it had been years since it had been occupied, and inside this 50 by 50 foot room was at least a 30 foot diameter UFO, and it was 10 to 12 feet high at the center. It was kind of aluminum colored, and the opening. It was very distinct. It had a maybe a sixteenth of a pie type cut opening, and as I walked into this hangar type storage area, I got to walk up and touch it, and it was a smooth, amazing aluminum feeling type surface. Well, because of the lighting in this hangar, you could only see so far into the interior of the ship. And in this dream, I could see the interior being only five feet tall, a very unremarkable flat panel type interior that was a dark gray material. And at the center, some sort of column that came up off the floor. And in the center of this column, sitting on top was some type of research type book. It was an old ledger type book with a bluish gray surface. You know, kind of something you'd see probably in the '40s or '50s.
+And it was stuffy smell. It was very. I mean, this is an amazingly vivid dream, and the room. It seemed like it had been years since it had been occupied, and inside this 50 by 50 foot room was at least a 30 foot diameter UFO, and it was 10 to 12 feet high at the center. It was kind of aluminum colored, and the opening. It was very distinct. It had a maybe a sixteenth of a pie type cut opening, and as I walked into this hangar type storage area, I got to walk up and touch it, and it was a smooth, amazing aluminum feeling type surface. Well, because of the lighting in this hangar, you could only see so far into the interior of the ship. And in this dream, I could see the interior being only 5 feet tall, a very unremarkable flat panel type interior that was a dark gray material. And at the center, some sort of column that came up off the floor. And in the center of this column, sitting on top was some type of research type book. It was an old ledger type book with a bluish gray surface. You know, kind of something you'd see probably in the '40s or '50s.
 
 [01:50:08] Art Bell:  
 Right.
@@ -2281,7 +2281,7 @@ I have a new category of circumstances. I'd like to put out to your audience, if
 Sure.
 
 [02:26:52] Caller 40 (Tom):  
-I have a story that took place back in 1969. The memory of it is so vivid that I could almost count the rocks on the road. I was on my way to work. I was twenty years old. I was late. I was driving an Austin Healey and going way too fast. And I went through a red light. And there was a there was I'll never forget this. It was a 1963 Ford Squire. You know those great big yellow jobs with the wood fake wood trim on them.
+I have a story that took place back in 1969. The memory of it is so vivid that I could almost count the rocks on the road. I was on my way to work. I was 20 years old. I was late. I was driving an Austin Healey and going way too fast. And I went through a red light. And there was a there was I'll never forget this. It was a 1963 Ford Squire. You know those great big yellow jobs with the wood fake wood trim on them.
 
 [02:27:22] Art Bell:  
 I sure do. Okay,

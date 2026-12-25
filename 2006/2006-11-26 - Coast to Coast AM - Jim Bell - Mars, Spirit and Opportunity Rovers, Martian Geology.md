@@ -990,7 +990,7 @@ Yeah, that's John Seattle.
 Hi, John.
 
 [02:08:58] Caller 7 (John):  
-I have a question here to lead off with. Do you think that a man could exist for ten or fifteen minutes on the surface of Mars with nothing but an oxygen bottle?
+I have a question here to lead off with. Do you think that a man could exist for 10 or 15 minutes on the surface of Mars with nothing but an oxygen bottle?
 
 [02:09:12] Jim Bell:  
 Well, that's a good question, John. I don't know. I sort of doubt it because the pressure is very low. It's not a vacuum, but it's only about 1% of the atmospheric pressure on the Earth. And so you know, the human body and your organs and your skin and all that you know assumes a certain needs a certain kind of pressure to maintain its shape and function, and your lungs and all that. So I think maybe a few seconds, but not minutes. But I'm not a doctor. I'm not a you know I'm not a biologist or a doctor, so I'm probably not qualified to give a you know real physiological answer. I'm just guessing.

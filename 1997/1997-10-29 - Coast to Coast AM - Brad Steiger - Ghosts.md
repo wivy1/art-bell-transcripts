@@ -356,7 +356,7 @@ No, no, no. I announced to the Bible department. Went to a parochial school agai
 I too believe that, Brad. NDE. When did you have a near death?
 
 [00:45:12] Brad Steiger:  
-The small town in which I lived, all my friends, everyone had been told. I suppose I was not clinically dead, but talking to the doctor who treated me, who is now nearly ninety years old, remembering, I mean he again said I was as good as. So I got the body.
+The small town in which I lived, all my friends, everyone had been told. I suppose I was not clinically dead, but talking to the doctor who treated me, who is now nearly 90 years old, remembering, I mean he again said I was as good as. So I got the body.
 
 [00:45:34] Art Bell:  
 What everybody's going to want to know? What had happened to you? You've got to recall, and I think I recall this story before on many many many new affiliates. Right, many people will not have heard this, so.
@@ -404,7 +404,7 @@ Well, it seemed like it to me. It seemed like there were it was a little communi
 It may well be that heaven for all of us is a very different place. It would almost have to be.
 
 [00:51:47] Brad Steiger:  
-We may take our own conceptions and desires. But I regained consciousness. Then I was in a Roman Catholic hospital, and I remember the child in the room with me was sensed that I had been there. And they asked me, at eleven years old, with my head completely covered with bandages and just a little piece for me to speak, to tell those parents where their little girl was going, and that it was a beautiful place. Yes, I began my ministry in that hospital room at age 11, comforting the parents as they sat by the bedside of their dying daughter. This they seemed very conversant, and I hadn't said that much. They just seemed to sense that I had been there and back.
+We may take our own conceptions and desires. But I regained consciousness. Then I was in a Roman Catholic hospital, and I remember the child in the room with me was sensed that I had been there. And they asked me, at 11 years old, with my head completely covered with bandages and just a little piece for me to speak, to tell those parents where their little girl was going, and that it was a beautiful place. Yes, I began my ministry in that hospital room at age 11, comforting the parents as they sat by the bedside of their dying daughter. This they seemed very conversant, and I hadn't said that much. They just seemed to sense that I had been there and back.
 
 [00:52:44] Art Bell:  
 Wow. What I mean is, the nuns obviously deal with this kind of thing pretty basic, so they must have known that you knew.
@@ -1271,7 +1271,7 @@ Mm-hmm.
 But what I did, what I found interesting was I was aware also that I was brain dead, and I was communicating that I was aware that I was brain dead.
 
 [02:17:08] Brad Steiger:  
-Yeah, because I was looking down on this battered, bloody little eleven-year-old boy when I was floating up there, and was aware that you know he probably wasn't going to make it.
+Yeah, because I was looking down on this battered, bloody little 11-year-old boy when I was floating up there, and was aware that you know he probably wasn't going to make it.
 
 [02:17:17] Caller 4 (Jan):  
 Right, and so I specifically communicated that I wanted to come back, but that I also wanted my brain back.
@@ -1736,7 +1736,7 @@ Oh, I just bet I call. I did have a question for him. By the way, I'm calling fr
 Yes, sir. Mm-hmm.
 
 [03:05:03] Caller 9:  
-I live in a really old house built in 1857. Mm-hmm. The guy who built the house settled the town, and what I understood, took two Indian wives. Mm-hmm. And legend has it, I guess you'd say that he murdered them both in the house. And I mean, it's the spooky old house kind of thing. But it's always had that you know someone's watching you air about it. And I have friends you know that are three hundred pounds of testosterone that won't come in the house at night. And you know myself, I'm over three hundred pounds, and I just get spooked about this house. But what I was wondering is, I mean, have you ever heard of anything in the way of a spirit protecting its own house?
+I live in a really old house built in 1857. Mm-hmm. The guy who built the house settled the town, and what I understood, took two Indian wives. Mm-hmm. And legend has it, I guess you'd say that he murdered them both in the house. And I mean, it's the spooky old house kind of thing. But it's always had that you know someone's watching you air about it. And I have friends you know that are three hundred pounds of testosterone that won't come in the house at night. And you know myself, I'm over 300 pounds, and I just get spooked about this house. But what I was wondering is, I mean, have you ever heard of anything in the way of a spirit protecting its own house?
 
 [03:05:47] Brad Steiger:  
 Oh yes, there are spirits that haunt people. There are spirits that haunt houses, and there are more haunted places, believe me, than there are haunted people. The atmosphere, as we said, somehow we don't understand it yet, my friend. But these impressions are ingrained; they become imbued into the environment. And people of the proper sensitivity, and just because you're a macho guy, that doesn't mean on one level you're very sensitive and susceptible to the energies around you. So yes, it's the place more often than not that has the haunting. Yeah.

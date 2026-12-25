@@ -73,7 +73,7 @@ Mhm.
 What are those seven days like, Chris?
 
 [00:08:41] Chris Moneymaker:  
-They're absolute terrible. I mean, it's sitting there for twelve hours to fourteen hours a day. On the top, you know, always thinking. You can't. If you lose concentration once, you could go broke. So you're always having to pay attention. You can't ever take a break, and you get mentally and physically drained after about three or four days of doing that.
+They're absolute terrible. I mean, it's sitting there for 12 hours to 14 hours a day. On the top, you know, always thinking. You can't. If you lose concentration once, you could go broke. So you're always having to pay attention. You can't ever take a break, and you get mentally and physically drained after about three or four days of doing that.
 
 [00:09:00] Art Bell:  
 Texas Hold'em is a game where you can lose it all on one hand, right?

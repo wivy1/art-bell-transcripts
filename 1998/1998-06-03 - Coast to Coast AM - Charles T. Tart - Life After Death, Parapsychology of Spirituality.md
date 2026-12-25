@@ -86,13 +86,13 @@ Yeah.
 So, so then, how long would somebody who had a pretty wild dream in real time seem to be in that dream?
 
 [00:08:32] Charles T. Tart:  
-Well, if you look at these stage one rapid eye movement brainwave periods, they happen roughly every 90 minutes after you fall asleep. The first one may be five to ten minutes. They get progressively longer till the last one may be thirty or forty minutes, something like that. Sometimes people feel as if the dream took a lot longer, but if you try to get a very specific description from them of exactly what they experienced and acted it out, you'll probably find it was about the length of that stage one period. But there were gaps in there where they feel like a long time passed, but they can't actually recall any specifics.
+Well, if you look at these stage one rapid eye movement brainwave periods, they happen roughly every 90 minutes after you fall asleep. The first one may be five to ten minutes. They get progressively longer till the last one may be 30 or 40 minutes, something like that. Sometimes people feel as if the dream took a lot longer, but if you try to get a very specific description from them of exactly what they experienced and acted it out, you'll probably find it was about the length of that stage one period. But there were gaps in there where they feel like a long time passed, but they can't actually recall any specifics.
 
 [00:09:05] Art Bell:  
 Well, can you give me an actual time? In other words, is there even an average in a measured dream, a REM state? A dream would last roughly how long?
 
 [00:09:16] Charles T. Tart:  
-Again, it depends on the time of the night. You know, five to ten minutes for that first one that starts 90 minutes in, but by the last one of the night, it may last thirty to forty minutes. So you can have a good long dream.
+Again, it depends on the time of the night. You know, five to ten minutes for that first one that starts 90 minutes in, but by the last one of the night, it may last 30 to 40 minutes. So you can have a good long dream.
 
 [00:09:26] Art Bell:  
 Yeah.

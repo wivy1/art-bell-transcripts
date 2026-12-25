@@ -181,7 +181,7 @@ Yeah, that's not really. That's certainly an impressive credential. I was in the
 Yeah. Before you sort of disavow that, though. Well, you know what I'm interested.
 
 [00:15:06] Dr. Brian O'Leary:  
-Well, I disavow it relatively speaking because my my whole life has been intensive research over the last ten to fifteen years on the paranormal UFOs, free energy, and stuff.
+Well, I disavow it relatively speaking because my my whole life has been intensive research over the last 10 to 15 years on the paranormal UFOs, free energy, and stuff.
 
 [00:15:16] Art Bell:  
 Oh, I know. That will fill the bulk of our.

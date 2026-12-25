@@ -1347,7 +1347,7 @@ And it was, it was, it's not a, you know, it's a crime against the people of the
 How much investigation? How many hours do you think you put in on this so far, Mike?
 
 [01:43:28] Mike:  
-Easily, easily, twelve to eighteen hours a day since about the third day of the bombing.
+Easily, easily, 12 to 18 hours a day since about the third day of the bombing.
 
 [01:43:34] Art Bell:  
 Has Jayna been with you through most of it, or have you been on your own a lot?

@@ -182,7 +182,7 @@ Right.
 Okay. Yeah. All right. So here's this line out last line, hard to decipher, but I take it you managed to decipher the line.
 
 [00:27:34] William S. Donaldson:  
-Right. And well, once you realize that it's a valid data line, and it is the last second recorded of startling because, for instance, here's what it tells you: the aircraft was climbing out, and I did a little look at the previous ten or fifteen seconds. It was climbing about 22 and a half feet per second. The airplane was-
+Right. And well, once you realize that it's a valid data line, and it is the last second recorded of startling because, for instance, here's what it tells you: the aircraft was climbing out, and I did a little look at the previous 10 or 15 seconds. It was climbing about 22 and a half feet per second. The airplane was-
 
 [00:28:01] Art Bell:  
 Right.

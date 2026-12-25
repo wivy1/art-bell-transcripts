@@ -633,7 +633,7 @@ No, I don't think the organization. I've been in. I've been in contact with the 
 And
 
 [00:54:28] Dan:  
-Finally, that quit about ten or eleven years ago, and so I felt that maybe it had finally gone away. But it's one of those things that I don't think it ever goes away.
+Finally, that quit about 10 or 11 years ago, and so I felt that maybe it had finally gone away. But it's one of those things that I don't think it ever goes away.
 
 [00:54:41] Art Bell:  
 Huh. When you say lifting body, can you can you give us any more than that? Lifting body, lifting body.

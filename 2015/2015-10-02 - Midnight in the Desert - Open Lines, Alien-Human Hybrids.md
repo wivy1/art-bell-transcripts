@@ -1272,7 +1272,7 @@ So.
 Was that, in your opinion, Mel's Hole?
 
 [01:11:07] Caller 18 (Aaron):  
-I don't know. It's really strange on Google Earth. It's like this area is like all like plowed in a circular pattern, and there's like a hole like in the middle. And measuring it on Google Earth, it's about nine feet in diameter, like Mel said. So you know, I went out there and just you know took a picture from the road. I didn't want to trespass on.
+I don't know. It's really strange on Google Earth. It's like this area is like all like plowed in a circular pattern, and there's like a hole like in the middle. And measuring it on Google Earth, it's about 9 feet in diameter, like Mel said. So you know, I went out there and just you know took a picture from the road. I didn't want to trespass on.
 
 [01:11:36] Art Bell:  
 All right. Well, look. Keep me informed, and if you do any investigation, please contact me right away. That's all I can say. And I do know a little more, but I don't want to talk out of school here. Outside the country, Jaffe, I believe it is. Hello.

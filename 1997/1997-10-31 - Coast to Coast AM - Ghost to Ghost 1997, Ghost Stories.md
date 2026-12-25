@@ -100,10 +100,10 @@ Well, of course, I'm six years old. How would I know what? I still don't know to
 But you must have been a bad six-year-old. A bad. You must have really done something terrible.
 
 [00:21:35] Caller 2 (Samuel):  
-No, I was a bad twenty-year-old. I was a good six-year-old.
+No, I was a bad 20-year-old. I was a good six-year-old.
 
 [00:21:38] Art Bell:  
-All right, thank you very much for the call. Well, a bad twenty-year. Yeah, we were all bad twenty-year-olds, weren't we? Know, just you know, there's some way somehow that I suppose I have to hope that God judges people at a later age, and that may want to be one of the bad things about dying at 20. I mean, think back to in your own life, you know, you'd have died at 20 and gone through a full life review, short as it would have been at that. At the age of 20, you would look a whole lot different than you would at 40, 50, 60, 70 years old. Think about it. Wild Card Line, you're on the air.
+All right, thank you very much for the call. Well, a bad twenty-year. Yeah, we were all bad 20-year-olds, weren't we? Know, just you know, there's some way somehow that I suppose I have to hope that God judges people at a later age, and that may want to be one of the bad things about dying at 20. I mean, think back to in your own life, you know, you'd have died at 20 and gone through a full life review, short as it would have been at that. At the age of 20, you would look a whole lot different than you would at 40, 50, 60, 70 years old. Think about it. Wild Card Line, you're on the air.
 
 [00:22:25] Caller 3:  
 Hi, how you doing?
@@ -979,7 +979,7 @@ You lose whole towns, you know, like states, you know, towns, pieces of highway.
 Yeah, I drive. I drive a little Geo Metro, and it's just us Metro people really like hearing that about the giant eighteen wheelers. Anyway, go ahead with your story.
 
 [01:44:17] Caller 12:  
-Okay. When I was twelve years old, my father died, and we were very. I was born raised in a very rural area, and we were very very poor. And I had wondered, after my father died, you know, how we were going to do things. He was sixty seven years old when I was born, so they can give you some idea of his age. And Dad always wore overalls and the old A type undershirts. Oh yes, and he always wore a felt hat and smoked Prince Albert cigarettes. And I woke up one night, which you know a lot of people say that it was you know due to the fact that my father had passed away and all this, and I was wide awake, and my father was standing at the foot of the bed, and he always called me Bubba, and he said, Bubba, said, "Don't worry about it." He said, "You know, everything will be all right." And ever since that time, I've never felt really scared of being around certain things. But I had rented a house in the northeastern part of Memphis. Oh, this had been about four or five years ago, and I had a roommate. And I would be gone for anywhere from a week to two weeks, and I'd come back home, and he'd tell me about these strange things that happened in the house while I was gone. And I came home one time, and he was gone. He was gone. He was gone. He decided to leave. So I was at the house for, I reckon, a month or two by myself. And I was dating a woman that had a key to the house. I was in the shower one night taking shower. The doors locked. There's burglar bars on the windows. There's burglar bars on the doors.
+Okay. When I was 12 years old, my father died, and we were very. I was born raised in a very rural area, and we were very very poor. And I had wondered, after my father died, you know, how we were going to do things. He was 67 years old when I was born, so they can give you some idea of his age. And Dad always wore overalls and the old A type undershirts. Oh yes, and he always wore a felt hat and smoked Prince Albert cigarettes. And I woke up one night, which you know a lot of people say that it was you know due to the fact that my father had passed away and all this, and I was wide awake, and my father was standing at the foot of the bed, and he always called me Bubba, and he said, Bubba, said, "Don't worry about it." He said, "You know, everything will be all right." And ever since that time, I've never felt really scared of being around certain things. But I had rented a house in the northeastern part of Memphis. Oh, this had been about four or five years ago, and I had a roommate. And I would be gone for anywhere from a week to two weeks, and I'd come back home, and he'd tell me about these strange things that happened in the house while I was gone. And I came home one time, and he was gone. He was gone. He was gone. He decided to leave. So I was at the house for, I reckon, a month or two by myself. And I was dating a woman that had a key to the house. I was in the shower one night taking shower. The doors locked. There's burglar bars on the windows. There's burglar bars on the doors.
 
 [01:45:56] Art Bell:  
 Right.
@@ -1363,7 +1363,7 @@ And we're in, like I said, we're in Denham Springs now. I've been here five year
 So you've got Charlie back again.
 
 [02:18:51] Caller 15:  
-I got him back. I got eleven-year-old daughter now.
+I got him back. I got 11-year-old daughter now.
 
 [02:18:53] Art Bell:  
 Was this your wife's first marriage?
@@ -1381,7 +1381,7 @@ No, that's just the name I picked out of the air. I don't get where even got it 
 All right.
 
 [02:19:04] Caller 15:  
-Think some TV program. But I have eleven-year-old daughter now. Just I found out today. That's why I called you. Is let's see. What I found out Friday, Tuesday night she was taking a bath, my daughter, and something grabbed her on the shoulder and actually left a mark on her shoulder.
+Think some TV program. But I have 11-year-old daughter now. Just I found out today. That's why I called you. Is let's see. What I found out Friday, Tuesday night she was taking a bath, my daughter, and something grabbed her on the shoulder and actually left a mark on her shoulder.
 
 [02:19:22] Art Bell:  
 Oh my!

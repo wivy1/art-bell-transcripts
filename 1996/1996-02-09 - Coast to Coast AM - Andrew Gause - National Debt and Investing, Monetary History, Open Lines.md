@@ -269,7 +269,7 @@ Exactly, and that's the way our forefathers intended. In other words, okay, you'
 Sure,
 
 [00:19:12] Andrew Gause:  
-They don't have a voice in it, and the political implications of creating that debt are not felt for ten or twenty years.
+They don't have a voice in it, and the political implications of creating that debt are not felt for 10 or 20 years.
 
 [00:19:19] Art Bell:  
 All right. So in other words, that's going on. Realistically, even though you might like it to occur, there is not going to be a change. We are going to obviously go on as we are. Now, that's

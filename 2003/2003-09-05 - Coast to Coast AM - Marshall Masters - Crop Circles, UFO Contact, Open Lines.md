@@ -1028,7 +1028,7 @@ Yes. After it swooped down over College Square, just right in the heart of town,
 Well, whatever it was you saw, is there any doubt in your mind at all that this was a craft from elsewhere?
 
 [01:13:38] Caller 8:  
-It appeared to be so with me. Yeah, it it was it was a very had a very high shine. Even fifty feet up in the air, I could see myself in the reflection. And yeah, that's that's a very high shine. And I did see myself in the reflection, even though it did zoom off very quickly. I'm just wondering why I didn't have any lights. Probably did, and and they weren't on. So I thought I'd let you know.
+It appeared to be so with me. Yeah, it it was it was a very had a very high shine. Even 50 feet up in the air, I could see myself in the reflection. And yeah, that's that's a very high shine. And I did see myself in the reflection, even though it did zoom off very quickly. I'm just wondering why I didn't have any lights. Probably did, and and they weren't on. So I thought I'd let you know.
 
 [01:14:11] Art Bell:  
 Well, that's that's a very close contact indeed. I appreciate the call and the report. You know, it would be so easy to scoff at this kind of thing until you've had the experience yourself, and I have. And and once you have, you're just you're changed forever, and you it's just you can't scoff at people. You've got to imagine some of these reports may be made up, but not most of them. West of the Rockies, you're on the air. Hello.
@@ -1058,7 +1058,7 @@ Well, it is an odd name.
 But
 
 [01:15:20] Caller 9 (Olin):  
-We've been having heavy rain and heavy snow, and I think that the seawater level is going down because the global warming is evaporating the water into clouds, which are raining down in torrents and flooding land areas that had have never been flooded before. Now Robert Felix said that in the winter time the snow will fall to nine feet deep and cover houses, and when people open their garage door in the Northeast, there'll be a wall of snow there.
+We've been having heavy rain and heavy snow, and I think that the seawater level is going down because the global warming is evaporating the water into clouds, which are raining down in torrents and flooding land areas that had have never been flooded before. Now Robert Felix said that in the winter time the snow will fall to 9 feet deep and cover houses, and when people open their garage door in the Northeast, there'll be a wall of snow there.
 
 [01:15:53] Art Bell:  
 You know, nothing would surprise me based on the weather the world has experienced in the last year or so. Nothing coming up this winter would surprise me. I really mean that nothing, including some sort of disaster in Europe.
@@ -1771,7 +1771,7 @@ That's correct. Back in 1969, shortly before the Apollo 11 moon launch, I was on
 Sure.
 
 [01:49:26] Caller 20 (Gary):  
-And my buddy and I were in a. We had 22 scouts attending, and it was approximately two o'clock in the morning. And my buddy and I were lying in a two-man tent, telling dirty cow jokes. I remember that vividly. And an object approached out of the east, headed due west. At first, we thought it was a small aircraft because of the fact that we had a small private airport five miles due west of us. And but it seemed unusual that a small airplane would be landing that time of evening. Usually, most of the smaller aircraft would land during the day. The object then, all of a sudden, approached us rapidly, and it got within 50 feet of us. It was hovering silently. it had lights rotating its around its outer rim, rotating rapidly in opposing directions.
+And my buddy and I were in a. We had 22 scouts attending, and it was approximately two o'clock in the morning. And my buddy and I were lying in a two-man tent, telling dirty cow jokes. I remember that vividly. And an object approached out of the east, headed due west. At first, we thought it was a small aircraft because of the fact that we had a small private airport 5 miles due west of us. And but it seemed unusual that a small airplane would be landing that time of evening. Usually, most of the smaller aircraft would land during the day. The object then, all of a sudden, approached us rapidly, and it got within 50 feet of us. It was hovering silently. it had lights rotating its around its outer rim, rotating rapidly in opposing directions.
 
 [01:50:25] Art Bell:  
 How big was this?
@@ -1807,7 +1807,7 @@ This happened in Gaithersburg, Maryland.
 Okay.
 
 [01:52:37] Caller 20 (Gary):  
-I noticed a wobbly, wavy ripple effect, like water, and all of a sudden, a elongated opening appeared in the lower section of the craft, and a very bright, white, intense light came out of it. And then, a larger opening then appeared, and then a very small ramp elongated out of the craft to the ground. Immediately, and from my 30 years of research since that encounter, I can honestly say that the occupant that departed the craft was a typical gray, very short, large head, dark eyes. Approached us and stopped within ten feet of us, and then I also noticed two other humanoid forms on each side of the doorway peering out, and they appeared to be wearing jumpsuits. they had long hair. I couldn't distinguish the color. It was pretty dark, even though they were in the white, very bright white light. But anyway, the occupant of the craft basically immediately gave me, I imagine, telepathically because I didn't see its mouth move, and its mouth was no more than a slit. Gave me an equation. and then immediately, I would say within 30 seconds, panicked and turned and literally ran back into the craft. And according to the people that are investigating my cases currently,
+I noticed a wobbly, wavy ripple effect, like water, and all of a sudden, a elongated opening appeared in the lower section of the craft, and a very bright, white, intense light came out of it. And then, a larger opening then appeared, and then a very small ramp elongated out of the craft to the ground. Immediately, and from my 30 years of research since that encounter, I can honestly say that the occupant that departed the craft was a typical gray, very short, large head, dark eyes. Approached us and stopped within 10 feet of us, and then I also noticed two other humanoid forms on each side of the doorway peering out, and they appeared to be wearing jumpsuits. they had long hair. I couldn't distinguish the color. It was pretty dark, even though they were in the white, very bright white light. But anyway, the occupant of the craft basically immediately gave me, I imagine, telepathically because I didn't see its mouth move, and its mouth was no more than a slit. Gave me an equation. and then immediately, I would say within 30 seconds, panicked and turned and literally ran back into the craft. And according to the people that are investigating my cases currently,
 
 [01:54:23] Art Bell:  
 You've got the

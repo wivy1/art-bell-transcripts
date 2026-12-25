@@ -398,10 +398,10 @@ Yeah, I have a few more cuts here that are particularly interesting. The next on
 All right.
 
 [00:30:14] Unknown Speaker 3 (recording):  
-Northern California, just south of Mount Shasta. At 9:30, I was looking up outside of my truck. I'm a driver. I saw a bunch of diagonal line of white dots with a long trail of golden, fiery color straight up in the sky, heading north to south. It had a leader in front of it with the same tail behind it. I counted for 15 seconds before it got out of sight. It did not dissipate at all. The color was bright until it was out of sight. With my arm at a distance, it was about three inches between my thumb and forefinger.
+Northern California, just south of Mount Shasta. At 9:30, I was looking up outside of my truck. I'm a driver. I saw a bunch of diagonal line of white dots with a long trail of golden, fiery color straight up in the sky, heading north to south. It had a leader in front of it with the same tail behind it. I counted for 15 seconds before it got out of sight. It did not dissipate at all. The color was bright until it was out of sight. With my arm at a distance, it was about 3 inches between my thumb and forefinger.
 
 [00:30:50] Peter Davenport:  
-Three inches between thumb and forefinger. That's-
+3 inches between thumb and forefinger. That's-
 
 [00:30:52] Art Bell:  
 Pretty big.
@@ -428,7 +428,7 @@ I think he meant 9:30.
 Yeah.
 
 [00:32:02] Peter Davenport:  
-But that is the only report we have of a single object breaking into multiple objects. Interestingly, this is very similar to a number of reports we received of that dramatic event on the fifteenth of August over New Mexico. We are still collecting very, very interesting data on what happened there, and we have a number of people who report, like one of the early witnesses whom we had on that first program, Jake from Aztec. You may recall he described how the object just sort of blew into a bunch of streaks of light. We just received another interesting report similar to his from Bosque, New Mexico, about twenty-five miles south of Albuquerque. So, what is happening tonight has some parallels to what happened over New Mexico on the fifteenth of August. I have no idea what's going on tonight, Art, but-
+But that is the only report we have of a single object breaking into multiple objects. Interestingly, this is very similar to a number of reports we received of that dramatic event on the fifteenth of August over New Mexico. We are still collecting very, very interesting data on what happened there, and we have a number of people who report, like one of the early witnesses whom we had on that first program, Jake from Aztec. You may recall he described how the object just sort of blew into a bunch of streaks of light. We just received another interesting report similar to his from Bosque, New Mexico, about 25 miles south of Albuquerque. So, what is happening tonight has some parallels to what happened over New Mexico on the fifteenth of August. I have no idea what's going on tonight, Art, but-
 
 [00:32:55] Art Bell:  
 Well, that was what I was about to ask you, Peter. Is this report at all consistent with what a meteor could be? In other words, could a meteor or a group of meteors or even space junk remain for a minute or two minutes in sight?
@@ -893,7 +893,7 @@ This was in the vicinity of Elsinore, Utah. They said that it was about two hour
 So they've got impact.
 
 [01:13:37] Peter Davenport:  
-Yeah. Now I have about a minute cut of this gentleman reporting this. However, about ten to twelve minutes ago, they were out smoking, and one of the objects came over and did a U-turn and went streaking off.
+Yeah. Now I have about a minute cut of this gentleman reporting this. However, about 10 to 12 minutes ago, they were out smoking, and one of the objects came over and did a U-turn and went streaking off.
 
 [01:13:51] Art Bell:  
 What?

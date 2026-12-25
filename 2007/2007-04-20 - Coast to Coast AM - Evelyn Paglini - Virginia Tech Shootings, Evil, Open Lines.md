@@ -287,7 +287,7 @@ What if I told you that's not over with? But there's going to be a contaminant f
 And you feel this is coming within this year?
 
 [00:38:58] Evelyn Paglini:  
-Within this year, yeah, twelve to fifteen months.
+Within this year, yeah, 12 to 15 months.
 
 [00:39:01] Art Bell:  
 Is there any way, Evelyn? I talk to remote viewers all the time, and the one thing they have a very difficult time with is timelines. Very difficult time. You know, they see things, but they can't pin down when they're going to happen. How is it with you?
@@ -1277,7 +1277,7 @@ And my name's Pete.
 Okay, Pete. Go right ahead.
 
 [02:13:07] Caller 29 (Pete):  
-I was just thinking about how you think. I think society has got a little thicker since all the shooting things. Because I was looking back in my memory of when I went through a typhoon when I was about ten years old in Canada, and how we helped share each other's gas stoves on the city block.
+I was just thinking about how you think. I think society has got a little thicker since all the shooting things. Because I was looking back in my memory of when I went through a typhoon when I was about 10 years old in Canada, and how we helped share each other's gas stoves on the city block.
 
 [02:13:28] Art Bell:  
 To the best of my knowledge, you don't have typhoons in Canada. There could be a hurricane. Occasionally, they make it up there.

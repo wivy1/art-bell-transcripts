@@ -67,7 +67,7 @@ All right, can we go back to basics for a second? Here we've got this long tethe
 Yeah. Do the two of you agree that the length of the tether would lend itself to the acceptance of or the receiving of something from HAARP?
 
 [00:10:12] Richard C. Hoagland:  
-Oh, unquestionably. It is a thirteen-mile-long tuned resonator. If you irradiate it, let's break in any time you want. But if you if you irradiate this thing, bang away in what's called the F layer of the ionosphere, moving around the Earth every 90 minutes at roughly seventeen miles an hour, if you irradiate it from a transmitter anywhere on the Earth with the appropriate frequency that matches the impedance and the size of the antenna,
+Oh, unquestionably. It is a 13-mile-long tuned resonator. If you irradiate it, let's break in any time you want. But if you if you irradiate this thing, bang away in what's called the F layer of the ionosphere, moving around the Earth every 90 minutes at roughly seventeen miles an hour, if you irradiate it from a transmitter anywhere on the Earth with the appropriate frequency that matches the impedance and the size of the antenna,
 
 [00:10:43] Art Bell:  
 Right,

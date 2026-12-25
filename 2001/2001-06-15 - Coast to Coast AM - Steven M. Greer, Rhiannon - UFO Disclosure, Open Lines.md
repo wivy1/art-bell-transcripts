@@ -830,7 +830,7 @@ Well, there's one lady. She's a grown woman now. She was little at the time she 
 Right.
 
 [01:37:04] Caller 4 (Roy):  
-The rest of the family was, and she even told about looking down through a scope affair in the bottom of the ship at their camp where they had the woods camp, and she could manipulate buttons and make it look further away or closer. There was other buttons that she could push would make different beams of light shoot out from the ship, and the aliens were over seven feet tall, taller than her father, and he was six foot six, and they were all covered with scales. They had big yellow eyes, and I've got an artist that's going to reproduce that as much as possible.
+The rest of the family was, and she even told about looking down through a scope affair in the bottom of the ship at their camp where they had the woods camp, and she could manipulate buttons and make it look further away or closer. There was other buttons that she could push would make different beams of light shoot out from the ship, and the aliens were over 7 feet tall, taller than her father, and he was six foot six, and they were all covered with scales. They had big yellow eyes, and I've got an artist that's going to reproduce that as much as possible.
 
 [01:37:37] Art Bell:  
 So you're going to write a book about it all, huh?

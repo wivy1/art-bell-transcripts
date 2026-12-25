@@ -92,7 +92,7 @@ That's right, and that's how we're going to get in trouble again. I think when t
 What left the market yesterday in terms of money? About a half trillion.
 
 [00:15:20] Andrew Gause:  
-Yeah. If you look at the flows for the last 14 weeks, now I'm not a stock market expert. I'm an expert in currency and finance. But if you look at the last 14 weeks, you've been averaging about $7.1 billion a week in money coming into the stock market. Last week it was a negative $100 million, and I'm sure that now the flow of funds will reverse and you'll start seeing anywhere from $4 to $7 billion a week going out of the market, averaged, of course, over the next fourteen or fifteen weeks.
+Yeah. If you look at the flows for the last 14 weeks, now I'm not a stock market expert. I'm an expert in currency and finance. But if you look at the last 14 weeks, you've been averaging about $7.1 billion a week in money coming into the stock market. Last week it was a negative $100 million, and I'm sure that now the flow of funds will reverse and you'll start seeing anywhere from $4 to $7 billion a week going out of the market, averaged, of course, over the next 14 or 15 weeks.
 
 [00:15:49] Art Bell:  
 Where is the money going?

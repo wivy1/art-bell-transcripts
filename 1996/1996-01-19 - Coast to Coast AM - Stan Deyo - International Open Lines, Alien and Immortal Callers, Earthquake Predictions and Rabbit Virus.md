@@ -2501,7 +2501,7 @@ I was working security there at the Losers Lounge. And comes this girl with her 
 Wow.
 
 [02:25:36] Caller 20:  
-She had an escort that was about twenty-five years old.
+She had an escort that was about 25 years old.
 
 [02:25:39] Art Bell:  
 How How old are you now?

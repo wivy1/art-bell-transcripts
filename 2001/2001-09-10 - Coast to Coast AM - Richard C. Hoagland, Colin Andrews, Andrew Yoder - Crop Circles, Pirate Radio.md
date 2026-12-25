@@ -5,7 +5,7 @@
 **Topics:** Crop Circles, Pirate Radio  
 
 [00:00:19] Art Bell:  
-From the High Desert and the Great American Southwest. Happy to all, good evening, good morning, good afternoon, wherever you may be and whatever your condition of the darkness or lightness may be. I'm Art Bell and this is Coast to Coast AM, literally sweeping around the world now, welcoming KBUL in Billings, Montana, where we take a big jump from the power we had to 970 on the dial and five kilowatts full time. That's KBUL Billings, Montana. 970 on the dial. We're sitting over there right now. Five big kilowatts. You'll hear that coming from a long ways away.
+From the High Desert and the Great American Southwest. Happy to all, good evening, good morning, good afternoon, wherever you may be and whatever your condition of the darkness or lightness may be. I'm Art Bell and this is Coast to Coast AM, literally sweeping around the world now, welcoming KBUL in Billings, Montana, where we take a big jump from the power we had to 970 on the dial and 5 kilowatts full time. That's KBUL Billings, Montana. 970 on the dial. We're sitting over there right now. Five big kilowatts. You'll hear that coming from a long ways away.
 
 All right, I think that it's the biggest story of the year. I was going to come on and say biggest alternative story of the year, but not really. I think it's just plain the biggest story of the year. The mainstream media is missing it. Well, I'm not, and I'm not letting go of it. It's the Chilbolton crop glyphs, if you want to call them that, crop circles, but really more glyphs. Briefly in 1974, SETI, the search for extraterrestrial intelligence, sent out a signal, which when digitally converted, appears to be a sort of a glyph, if you will, and we sent that signal out with trillions of watts going into deep space, you know, in hopes that somebody would receive it and answer in some ways, in some way or ways. Well, in a crop field in Great Britain a few weeks ago, now a couple of weeks ago, I guess, two crop circles appeared. One a face, unmistakably a face. They're on my website right now, and the other, very apparently, an answer to the signal sent out from Arecibo in 1974.
 
@@ -875,7 +875,7 @@ So long time ago, you began. What got you interested in? How did you get your fi
 Yeah, the first time I really listened to shortwave radio was at a friend's house, and his dad had refurbished an old World War II radio, and we used to listen to all different kinds of things on that.
 
 [01:04:58] Art Bell:  
-Now my grandma had one of those things that stood about five feet tall, and it had AM and, of course, it had shortwave bands. And I would spend hours when I went to my grandma's house. That's all I did. I sat in front of that radio and listened and listened. And oh God, I listened, trying to imagine what it was I was hearing all these strange stations. Of course, commercial broadcasting, but so much more that I couldn't identify. That's really what got me going.
+Now my grandma had one of those things that stood about 5 feet tall, and it had AM and, of course, it had shortwave bands. And I would spend hours when I went to my grandma's house. That's all I did. I sat in front of that radio and listened and listened. And oh God, I listened, trying to imagine what it was I was hearing all these strange stations. Of course, commercial broadcasting, but so much more that I couldn't identify. That's really what got me going.
 
 [01:05:24] Andrew Yoder:  
 Yeah, it's a lot of fun to just to sit around and listen to all the different strange sounds on shortwave.
@@ -1477,7 +1477,7 @@ No, they were announcing a mail drop address, a real mail drop address. That tim
 Oh my
 
 [01:50:10] Andrew Yoder:  
-And hours. I think they said they were averaging around thirty or forty hours a week. That was through the mid-'70s when I don't think the FCC was really paying a whole lot of attention to shortwave pirating at all.
+And hours. I think they said they were averaging around 30 or 40 hours a week. That was through the mid-'70s when I don't think the FCC was really paying a whole lot of attention to shortwave pirating at all.
 
 [01:50:23] Art Bell:  
 I ran into something, and I've been a ham a long time, and I'd never heard it with all my shortwave listening. I have no idea why. I ran into a number station. I don't know about a year ago, and I went on the air with it here, and I gave out the frequency and what it was. It was clear as a bell. A woman with a very clear, distinct, crisp British accent was just sitting there, hour after hour, reading. It sounded like this: 24, 36, 72, 17, 43. Just reading numbers for hours on end. I was fascinated. I wondered what the hell is this, and I later found out it was some kind of spy station. They're called number stations, right? What's that all about?

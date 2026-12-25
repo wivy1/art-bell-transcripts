@@ -866,7 +866,7 @@ Yeah, well, we in fact at that particular juncture, I had talked about the trans
 Yeah, so it could have been either one, really.
 
 [01:29:43] Jack Shulman:  
-Yeah, so we have these three suspects: the story on our website, the transcapacitor, the fax that's in my possession, or the robbery of about twenty-seven cents worth of change in the honor bar in our lobby, which I doubted. I doubt the last one, Art. In any event, I mean, it was really, really strange. I mean, very valuable, $10,000, $20,000 computers. Things you could literally walked out with laptop computers with fifteen inch, fourteen inch screens. You know, hard drives. Things you could have just walked into office and walked out of. Walked out of the offices with were left behind.
+Yeah, so we have these three suspects: the story on our website, the transcapacitor, the fax that's in my possession, or the robbery of about twenty-seven cents worth of change in the honor bar in our lobby, which I doubted. I doubt the last one, Art. In any event, I mean, it was really, really strange. I mean, very valuable, $10,000, $20,000 computers. Things you could literally walked out with laptop computers with 15 inch, 14 inch screens. You know, hard drives. Things you could have just walked into office and walked out of. Walked out of the offices with were left behind.
 
 [01:30:15] Art Bell:  
 All right. So it's obvious they're not there to rob you.

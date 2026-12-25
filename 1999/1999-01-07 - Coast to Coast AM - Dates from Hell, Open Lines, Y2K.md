@@ -2923,7 +2923,7 @@ It's absolutely beautiful. I saw the picture.
 Which one?
 
 [02:09:01] Caller 33 (Phyllis):  
-The twenty year old.
+The 20-year-old.
 
 [02:09:02] Art Bell:  
 Oh, of Ramona.

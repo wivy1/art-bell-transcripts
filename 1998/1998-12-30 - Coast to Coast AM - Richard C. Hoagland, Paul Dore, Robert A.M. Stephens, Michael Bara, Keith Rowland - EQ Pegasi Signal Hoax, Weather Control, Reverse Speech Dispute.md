@@ -2103,7 +2103,7 @@ Huh. Ask me why.
 Now that why? Okay, why?
 
 [01:40:53] Robert A.M. Stephens:  
-Because he puts on NEXRAD imagery, but he does not put on NEXRAD means Next Generation. They're having all kind of trouble with it, but he does not, or any of the sites mentioned, put on the original twenty years of radar data. The twenty year old radar data that's been in place since 1954, say, it shows no rings, but NEXRAD does, and NEXRAD's in trouble.
+Because he puts on NEXRAD imagery, but he does not put on NEXRAD means Next Generation. They're having all kind of trouble with it, but he does not, or any of the sites mentioned, put on the original twenty years of radar data. The 20-year-old radar data that's been in place since 1954, say, it shows no rings, but NEXRAD does, and NEXRAD's in trouble.
 
 [01:41:17] Art Bell:  
 And you're saying that NEXRAD is just simply faulty, and that's why we're seeing these rings.

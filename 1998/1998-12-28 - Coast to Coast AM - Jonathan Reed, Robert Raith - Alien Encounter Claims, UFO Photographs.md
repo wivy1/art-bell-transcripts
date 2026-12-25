@@ -442,7 +442,7 @@ And then again, I tried. I actually hit it with my hand as if to move it, like t
 All right. Time-wise, how much time did you spend in the area of the obelisk?
 
 [00:27:49] Jonathan Reed:  
-At that point, probably about ten or fifteen minutes.
+At that point, probably about 10 or 15 minutes.
 
 [00:27:54] Art Bell:  
 At which point, I take it you returned to the area of the creature that you had hit.
@@ -1516,7 +1516,7 @@ Hi, thank you for taking my call. Good evening, gentlemen. How are you?
 Good. Thank you.
 
 [01:21:59] Caller 8:  
-Well, you answered my question. I was going to say about the government. What was the point? It's already out. I suppose they don't want any more to get out. But I think it's really kind of too late. And my second comment was, I definitely believe the doctor because those are the little wrinkly guys that have been visiting me since I was ten years old. They come to my room, and I saw them as recently as about eight months ago. About actually more like almost a year now. And I bet you a buck that there's a lot of people out there who have seen them, you know, in sort of that half sleep, not to the extent that the doctor has at all, that I know of. But I bet you there's a lot of people out there and they're just not talking.
+Well, you answered my question. I was going to say about the government. What was the point? It's already out. I suppose they don't want any more to get out. But I think it's really kind of too late. And my second comment was, I definitely believe the doctor because those are the little wrinkly guys that have been visiting me since I was 10 years old. They come to my room, and I saw them as recently as about eight months ago. About actually more like almost a year now. And I bet you a buck that there's a lot of people out there who have seen them, you know, in sort of that half sleep, not to the extent that the doctor has at all, that I know of. But I bet you there's a lot of people out there and they're just not talking.
 
 [01:22:36] Jonathan Reed:  
 I know that you're right. I know that there are a lot of people that have seen these, and tremendous amounts of people that either are afraid to come forward because they will be called crazy,
@@ -2884,7 +2884,7 @@ I've got two questions, if that's okay.
 Sure.
 
 [02:11:14] Caller 26 (Jerry):  
-First, I was wondering. You know, you had mentioned the doctor had mentioned earlier that he had his friend Gary, I believe his name was his parents. He was still in touch with his parents, and this would also relate to his girlfriend or the eighteen-year-old, whoever was involved. There must be some other people that are wondering about their disappearance. So, there should probably be a missing persons report filed with the police department, wouldn't there?
+First, I was wondering. You know, you had mentioned the doctor had mentioned earlier that he had his friend Gary, I believe his name was his parents. He was still in touch with his parents, and this would also relate to his girlfriend or the 18-year-old, whoever was involved. There must be some other people that are wondering about their disappearance. So, there should probably be a missing persons report filed with the police department, wouldn't there?
 
 [02:11:48] Jonathan Reed:  
 There has been.

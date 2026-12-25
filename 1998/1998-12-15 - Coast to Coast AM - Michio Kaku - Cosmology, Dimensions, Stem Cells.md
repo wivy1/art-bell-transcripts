@@ -324,7 +324,7 @@ But the answer was you have to jump 25,000 miles per hour to reach the moon.
 Right.
 
 [00:29:34] Michio Kaku:  
-And what did they have in England in the 1600s? They had horses and carriages that went 5 miles per hour. So he must have cried, realizing that he had a theory, an equation one inch long, that would allow him to predict what it would take to manipulate gravity to reach the moon. He couldn't imagine that one day we would have rocket ships. Well, today we physicists feel like Newton. We have a theory, a theory of ten dimensions, which would allow us to manipulate space, allow us to play with space and time, like the Q, perhaps.
+And what did they have in England in the 1600s? They had horses and carriages that went 5 miles per hour. So he must have cried, realizing that he had a theory, an equation 1 inch long, that would allow him to predict what it would take to manipulate gravity to reach the moon. He couldn't imagine that one day we would have rocket ships. Well, today we physicists feel like Newton. We have a theory, a theory of ten dimensions, which would allow us to manipulate space, allow us to play with space and time, like the Q, perhaps.
 
 [00:30:07] Art Bell:  
 Do you?

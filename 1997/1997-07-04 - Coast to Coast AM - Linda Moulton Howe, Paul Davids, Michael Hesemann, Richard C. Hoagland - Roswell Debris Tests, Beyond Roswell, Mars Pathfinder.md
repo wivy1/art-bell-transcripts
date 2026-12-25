@@ -1562,7 +1562,7 @@ Is of a much more primitive and, in a weird way, convincing nature. That the tec
 I absolutely agree with you on that point, and that's the horrifying thought. The horrifying thought,
 
 [02:28:14] Richard C. Hoagland:  
-Against the backdrop of the politics of the last thirty-five to forty years.
+Against the backdrop of the politics of the last 35 to 40 years.
 
 [02:28:19] Art Bell:  
 All right, I promise the audience. East of the Rockies, you're on the air with Richard C. Hoagland. Hello.

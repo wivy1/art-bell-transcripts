@@ -3251,7 +3251,7 @@ This this is not- Now, Art, this is not knowledge I came to directly. This is so
 And the final person left the country.
 
 [02:32:45] Caller 22 (Dave):  
-Well, they decided to retire, and they were thirty-four years old.
+Well, they decided to retire, and they were 34 years old.
 
 [02:32:51] Art Bell:  
 Ooh.
@@ -3743,7 +3743,13 @@ Yes.
 Right. And I've been trying to get in touch with you. Every I tried, you know, on the computer, everything. I couldn't get through.
 
 [03:00:15] Art Bell:  
-Okay, but you've got to understand that this line is for that special group of people. Oh, I'm sorry. People, so I'm going to have to leave you. Okay.
+Okay, but you've got to understand that this line is for that special group
+
+[03:00:18] Caller 28:  
+Oh, I'm sorry.
+
+[03:00:19] Art Bell:  
+of people, so I'm going to have to leave you, okay?
 
 [03:00:21] Caller 28:  
 Well, does anyway? Could I give you a number to contact me, Beth?
@@ -3755,7 +3761,13 @@ Well, it's like you know, you can email me, or fax me, or snail mail me, or what
 Okay, I can. Yeah, okay, you can snail mail then.
 
 [03:00:38] Art Bell:  
-All right. Good. Thank you. Yep. You bet. Take care. Yeah, that's a special line. Just tonight only. Men in black. Boy, we've had a lot of those. In fact, a shockingly high number of those. And while I was ready to dismiss the men in black with a chuckle. I'm not sure that I am. Don't forget, I'm going to be on TV Sunday, and it'll be a rare appearance because you're not going to see me on TV for the most part anymore. I've sort of sworn off TV, but CNN was here a couple of months ago. This was two months ago, and they filmed a show we did late at night here in the studio on why people distrust government. Would have been easier to do one on who trusted government anymore, but it was very revealing, and it sort of fit into what they were doing. So they tell me it's going to be on WTBS this coming Sunday, August 10th at 7 o'clock Pacific. Right in the middle of Dreamland. So run, you know, set a video cassette tape to run. It will be repeated at 11:50 p.m. Pacific time. And I will remind people on Sunday that it is on at the risk of competing with myself. Shh. First time caller line, actual utility line. You're on the air. Hello.
+All right. Good, good enough.
+
+[03:00:39] Caller 28:  
+Okay. Thank you, Art.
+
+[03:00:40] Art Bell:  
+Yep. You bet. Take care. Yeah, that's a special line. Just tonight only. Men in black. Boy, we've had a lot of those. In fact, a shockingly high number of those. And while I was ready to dismiss the men in black with a chuckle. I'm not sure that I am. Don't forget, I'm going to be on TV Sunday, and it'll be a rare appearance because you're not going to see me on TV for the most part anymore. I've sort of sworn off TV, but CNN was here a couple of months ago. This was two months ago, and they filmed a show we did late at night here in the studio on why people distrust government. Would have been easier to do one on who trusted government anymore, but it was very revealing, and it sort of fit into what they were doing. So they tell me it's going to be on WTBS this coming Sunday, August 10th at 7 o'clock Pacific. Right in the middle of Dreamland. So run, you know, set a video cassette tape to run. It will be repeated at 11:50 p.m. Pacific time. And I will remind people on Sunday that it is on at the risk of competing with myself. Shh. First time caller line, actual utility line. You're on the air. Hello.
 
 [03:02:14] Caller 29:  
 Hello.

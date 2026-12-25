@@ -2249,7 +2249,7 @@ Brought her inside, and we had you know sit around for a few minutes. I'm checki
 Of course.
 
 [02:20:38] Caller 12 (Avery):  
-And the same thing. I was telling you, I was come back from the jazz festival tonight. We had our annual jazz festival, and driving back down the same freeway heading toward my home, we spotted some lights again tonight in the area, real low, and we're you know ten miles or so from any airports or military bases, and this was you know ground level, probably 50, 60 feet above the ground, and you could see them coming up Highway 80, you know, going back toward my home. So it's kind of one of those things that just seems kind of weird. Now all of a sudden, I mean, I've been here seven years, and all of a sudden we're getting all these sightings, and you know, I'm still kind of blown away on exactly what happened that night.
+And the same thing. I was telling you, I was come back from the jazz festival tonight. We had our annual jazz festival, and driving back down the same freeway heading toward my home, we spotted some lights again tonight in the area, real low, and we're you know 10 miles or so from any airports or military bases, and this was you know ground level, probably 50, 60 feet above the ground, and you could see them coming up Highway 80, you know, going back toward my home. So it's kind of one of those things that just seems kind of weird. Now all of a sudden, I mean, I've been here seven years, and all of a sudden we're getting all these sightings, and you know, I'm still kind of blown away on exactly what happened that night.
 
 [02:21:10] Art Bell:  
 You know, I would say you should contact NIDS.

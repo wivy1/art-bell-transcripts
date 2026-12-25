@@ -182,7 +182,7 @@ This is John in Atlanta.
 Yes, sir.
 
 [00:38:38] Caller 3 (John):  
-Yeah, I remember those gas lines very well. I was just a kid. I was about ten years old at the time, and I clearly remember thinking, "Am I going to have to grow up?" You know, looking at this. I mean, lines a half a mile long waiting for gas. I mean, yeah, it was ridiculous.
+Yeah, I remember those gas lines very well. I was just a kid. I was about 10 years old at the time, and I clearly remember thinking, "Am I going to have to grow up?" You know, looking at this. I mean, lines a half a mile long waiting for gas. I mean, yeah, it was ridiculous.
 
 [00:38:55] Art Bell:  
 Don't think it couldn't happen again in an instant.

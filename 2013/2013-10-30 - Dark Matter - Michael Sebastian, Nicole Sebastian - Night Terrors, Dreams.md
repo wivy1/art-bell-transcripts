@@ -1130,7 +1130,7 @@ You might want to put that off. I you know went on a lighter than you know a han
 But it's one way to, the dream will impart a feeling that we bring back as the real deal, and that person at that point has that knowingness within them that that was what they were looking for. That's the assurance. You know how can we know in this life? That's as good as it gets. Or another example, which is one other thing we're going to talk about, and that is prophecy, and it's rather interesting because people say, "Well, how do I know that dreams are any more than just a dream?" Like that's your mother said, "Oh, it's just a dream. Don't worry about it." Well, if we journal our dreams, if we track them, if we jot them down, and start writing them down when we wake up, we will find. Here's something for your listeners: we will find that the majority, the majority of our dreams, are absolutely prophetic, and it's pretty stunning. And the only way to know it is because we forget the dreams if we don't jot them down. When we jot them down, in a week, if we go back, or two weeks, we look at our dreams. We'll go, oh my God, that happened three days later. That happened a week later, and we experience a breakthrough at that point. It's like dreams are prophetic. I've just realized it, and that alone gives us insight to the significance and importance and guidance, really, of dreams.
 
 [02:10:51] Art Bell:  
-So, if I fall asleep and I'm young, and I fall asleep and I dream of something with really big, glowing red eyes and teeth that are about three inches long each, with a long snout coming at me. And Mom says, "Oh, honey, it's just a dream." I should be wary because red eyes are on the way?
+So, if I fall asleep and I'm young, and I fall asleep and I dream of something with really big, glowing red eyes and teeth that are about 3 inches long each, with a long snout coming at me. And Mom says, "Oh, honey, it's just a dream." I should be wary because red eyes are on the way?
 
 [02:11:16] Michael Sebastian:  
 Because the next night or five days down the way, you may be watching a scary movie, and guess what? There is that monster from the dream, and you'll go, "Oh my God, there it is!"
@@ -2071,7 +2071,7 @@ The collective awaits your input. Come to us before we are forced to come to you
 Gotta love it. And here comes Dave, who sent me a wormhole message. And Dave says, "For me, dreams are free entertainment, good or bad. Must say, I love the bad ones." I'd be the first person I've heard say that. He actually enjoys the bad dreams. Are there people like that that you guys encounter?
 
 [03:22:20] Nicole Sebastian:  
-I was working with an eleven-year-old today, and that's exactly what he said.
+I was working with an 11-year-old today, and that's exactly what he said.
 
 [03:22:24] Art Bell:  
 Really?

@@ -101,7 +101,7 @@ Four eleven. Okay. How big when when this thing was standing erect? If it went f
 Well, he was about ten or twelve feet away from me, and he was so big that when he kept going up taller and taller, I definitely knew it wasn't a regular thing. And I would say over ten, over eight feet tall.
 
 [00:14:12] Art Bell:  
-Over eight feet. Can you describe him beyond that? Did you have the million candle power on him?
+Over 8 feet. Can you describe him beyond that? Did you have the million candle power on him?
 
 [00:14:19] Elaine:  
 No, my son had took that, but there was a moon out, and he's light colored, and I could see him from the moon reflecting on him. And he had a big head, and it didn't seem to have much of a neck. He just went from his big head down to his wide shoulders, and he stood there with his arms hanging down, and he just stood there and looked at me for a while. It was a few seconds, you know, probably 10 or 15 seconds, and then he turned and sprinted off towards the darkness, towards the north, and the dogs started barking. The horses across the way started running.
@@ -1508,7 +1508,7 @@ One question I have is, she keeps referring to the creature as he. I would like 
 I ask the same question, Elaine.
 
 [01:55:45] Elaine:  
-Well, I believe it's a male because of the sound of his voice and the strength in his voice. And I've heard a female holler, and they have a more high pitched scream. I mean, not scream, but holler to their voice. One night there was one that started at sunset, and directly north they started hollering. It wasn't like this scream that you just heard, but it was more of a oh that kind of thing. And then about you know three miles to the right, maybe a thirty forty degree angle, another one answered it back. And then another one which it screamed, and then about three more miles away, another one answered. So it was almost a complete circle of Bigfoots answering each other at sunset.
+Well, I believe it's a male because of the sound of his voice and the strength in his voice. And I've heard a female holler, and they have a more high pitched scream. I mean, not scream, but holler to their voice. One night there was one that started at sunset, and directly north they started hollering. It wasn't like this scream that you just heard, but it was more of a oh that kind of thing. And then about you know 3 miles to the right, maybe a thirty forty degree angle, another one answered it back. And then another one which it screamed, and then about three more miles away, another one answered. So it was almost a complete circle of Bigfoots answering each other at sunset.
 
 [01:56:43] Caller 15 (Ray):  
 Okay, I have one more question for you, Elaine. At any time when you've had a close encounter with this creature, have you felt that in any way, shape, or form it has tried to communicate with you either verbally or telepath-telepathically?

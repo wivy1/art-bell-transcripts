@@ -1316,7 +1316,7 @@ Well, first of all, it was a the boy was it was a boy that did the shooting.
 Uh-huh.
 
 [01:37:19] Caller 7 (Jake):  
-He was fourteen years old.
+He was 14 years old.
 
 [01:37:21] Art Bell:  
 Four fourteen years old.
@@ -2533,7 +2533,7 @@ I really think he could answer that better. You know, I haven't, I haven't seen 
 Right. This is actually a reunion of what?
 
 [02:27:30] Jane Bell:  
-About ten or twelve years, something like that.
+About 10 or 12 years, something like that.
 
 [02:27:32] Unknown Speaker 6:  
 Right.

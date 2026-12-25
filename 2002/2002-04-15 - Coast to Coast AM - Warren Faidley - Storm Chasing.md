@@ -95,7 +95,7 @@ Give it a yeah. Give it a try. Yeah, you're in a locked-in valley. That's why.
 All right, sir. Okay, well, I love your show.
 
 [00:15:55] Art Bell:  
-Thanks. Thank you very much for the call and take care. Incidentally, there is. I think you're going to be real surprised about this. There is a there's a new squid. I mean, this is a really big squid. I've got a link up on the website right now. It says a new type of large squid, reaching up to 23 feet. That's seven meters long, has been spotted in the deep waters of several ocean basins, including, what rather, according to a report published in the December 21st, 2001 issue of Journal Science, the open ocean covers more than two-thirds of the Earth's surface, yet scientists know very little about its inhabitants. In fact, the squids were seen eight times within a few years at similar depths in the Gulf of Mexico, the Atlantic, the Indian, and Pacific Oceans. That indicates how little we must know about life in the Earth's largest ecosystem. Now, there are two videos available. There is one still photograph of this squid, so it says it's not as though we're telling you stories here. Go to my website, `artbell.com`. Click on What's New. Go in the up direction instead of down. You'll see updated news and other websites. You click on that, and then new giant deep-sea squid. Click on that, and they've got some videos of it and still photographs, and it's absolutely astounding. I mean, this thing is an absolute monster. That's all you can say about it. It is a sea monster. So go take a look at a sea monster if you would like. I think you'll find it just an amazing sight that's in our ocean and we had no idea that it was. Okay, let me clear that line, and let's go here for a second. Wildcard line, you're on the air. Hello.
+Thanks. Thank you very much for the call and take care. Incidentally, there is. I think you're going to be real surprised about this. There is a there's a new squid. I mean, this is a really big squid. I've got a link up on the website right now. It says a new type of large squid, reaching up to 23 feet. That's 7 meters long, has been spotted in the deep waters of several ocean basins, including, what rather, according to a report published in the December 21st, 2001 issue of Journal Science, the open ocean covers more than two-thirds of the Earth's surface, yet scientists know very little about its inhabitants. In fact, the squids were seen eight times within a few years at similar depths in the Gulf of Mexico, the Atlantic, the Indian, and Pacific Oceans. That indicates how little we must know about life in the Earth's largest ecosystem. Now, there are two videos available. There is one still photograph of this squid, so it says it's not as though we're telling you stories here. Go to my website, `artbell.com`. Click on What's New. Go in the up direction instead of down. You'll see updated news and other websites. You click on that, and then new giant deep-sea squid. Click on that, and they've got some videos of it and still photographs, and it's absolutely astounding. I mean, this thing is an absolute monster. That's all you can say about it. It is a sea monster. So go take a look at a sea monster if you would like. I think you'll find it just an amazing sight that's in our ocean and we had no idea that it was. Okay, let me clear that line, and let's go here for a second. Wildcard line, you're on the air. Hello.
 
 [00:17:57] Caller 2:  
 How you doing, Art?
@@ -1256,7 +1256,7 @@ And
 You actually had an NDE?
 
 [01:23:04] Warren Faidley:  
-Actually had that, and I can remember it to this day. And of course, at twelve years old, there's not much, but there was a little significant, you know, fast moving little movie that everyone talks about. And to this day I can vividly remember it. I
+Actually had that, and I can remember it to this day. And of course, at 12 years old, there's not much, but there was a little significant, you know, fast moving little movie that everyone talks about. And to this day I can vividly remember it. I
 
 [01:23:18] Art Bell:  
 Listen. Hold on, we're at the bottom of the hour. This is all about storm chasing. Warren Faidley is my guest. I'm Art Bell.
@@ -1616,7 +1616,7 @@ Right, the downdraft and move out across the ground. Or of course, if you're fly
 These microbursts are visible on some types of radar.
 
 [02:05:42] Warren Faidley:  
-It depends. You know, I suppose you could adjust a Doppler type radar to pick something like that up. But generally, they're not. Now there are special radars that are used around airports to detect these things. And I should note too that generally, when you're talking about microbursts, you're talking about a very small, concentrated area, usually somewhere less than, say, three miles in area. So it's a very, very small area, and they don't last that long. They're very, you know, they usually last less than five minutes. But again, if you're in a plane or if you're on the ground near one, they can do quite a bit of damage.
+It depends. You know, I suppose you could adjust a Doppler type radar to pick something like that up. But generally, they're not. Now there are special radars that are used around airports to detect these things. And I should note too that generally, when you're talking about microbursts, you're talking about a very small, concentrated area, usually somewhere less than, say, 3 miles in area. So it's a very, very small area, and they don't last that long. They're very, you know, they usually last less than five minutes. But again, if you're in a plane or if you're on the ground near one, they can do quite a bit of damage.
 
 [02:06:17] Art Bell:  
 Here's Sheila in Arlington, Texas, who says, "Mr. Bell, in May of '99, Oklahoma City tornado F5. Asked if he was there. It's the highest storm winds ever recorded. It felt like your insides were being sucked out. Your eyeballs too. We went through it."
@@ -2204,7 +2204,7 @@ Arafat pursues a goal of policide, the destruction of a state, by employing the 
 Nine Chinese sailors surrendering in Honolulu. They disappeared April third from a Waikiki hotel after they were rescued from a damaged refueling tanker. An INS spokesman won't say if those sailors are now seeking asylum. This is USA Radio News. The calendar says April, but in parts of the Midwest, Monday it felt more like June or July. Readings in the upper eighties to low nineties were common, but it is temporary.
 
 [02:56:39] Joe Venuti:  
-We still at least got probably about another twenty-four to thirty-six hours across the Upper Midwest as we have a front and a cold front moving through parts of the Northern Rockies, and that's going to tone things down a bit by the middle to the end of the week.
+We still at least got probably about another 24 to 36 hours across the Upper Midwest as we have a front and a cold front moving through parts of the Northern Rockies, and that's going to tone things down a bit by the middle to the end of the week.
 
 [02:56:52] Jason Walker:  
 Weather Services International meteorologist Joe Venuti, who offers a warning: a lot of that high readings in the seventies in the Upper Peninsula of Michigan means the snow there is rapidly melting, and there is a possibility of flooding. Jefferson County, Colorado District Attorney Dave Thomas announces his findings Wednesday in the re-investigation of Columbine victim Daniel Rohrbough's death, the allegations he was killed possibly by a police officer. Former Supreme Court Justice Byron White has died of pneumonia. 84-year-old had retired in 1993. This is USA Radio News. The lawmaker who's held up the border security bill for months says he's sure that legislation will pass the Senate despite his objections. More on that story from USA's Jon Decker.
@@ -2390,7 +2390,7 @@ There we go. But yeah, when the antennas, you know, a lot of times, believe it o
 Uh-huh.
 
 [03:16:00] Warren Faidley:  
-And these guys jumped about you know two feet off the ground.
+And these guys jumped about you know 2 feet off the ground.
 
 [03:16:02] Art Bell:  
 Of course. So when something you know normally I've got like a 100-foot tower here at the house, and I've got 175 feet on each side of the tower coming off 100 feet for low band work. And of course, if you don't have that insulated, when there's a lot of wind, you get incredible voltages. But or in a thunderstorm, it gets really mean. I mean, you get big arcs that appear in the antenna tuner to ground. But gee whiz, for two-meter antenna to be taking a charge like that, you're in a very dangerous area.
@@ -2705,7 +2705,7 @@ West to east, directly west to east, right across the city.
 A wonderful question. It's occurred also in Colorado where it has taken trees right down to the ground. Oh yeah, these weird corridors of wind. What are those, Warren?
 
 [03:41:43] Warren Faidley:  
-Well, it depends. You know, the it depends on what kind of winds you're talking about. This winds from like you had today, which aren't necessarily associated with a convective type storm system, that are more associated with a low pressure system, are winds that are associated with a storm. You know, there's all kinds of complexities involved. In again, we were talking earlier about the microbursts being very narrow. You know, maybe less than three miles in width. It just depends on the type of storm or what's generating those winds. And I don't know specifically what he was referring to.
+Well, it depends. You know, the it depends on what kind of winds you're talking about. This winds from like you had today, which aren't necessarily associated with a convective type storm system, that are more associated with a low pressure system, are winds that are associated with a storm. You know, there's all kinds of complexities involved. In again, we were talking earlier about the microbursts being very narrow. You know, maybe less than 3 miles in width. It just depends on the type of storm or what's generating those winds. And I don't know specifically what he was referring to.
 
 [03:42:17] Art Bell:  
 Well, I've seen meteorologists say the jet stream touched down. That has been happening, hasn't it?

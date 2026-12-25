@@ -635,7 +635,7 @@ To the extent of our own humility, we can experience its height. The whole key h
 What I would also like to do is open the lines, if we could. I want to see if they are grasping this in the final hour. I do believe that we've grasped the key of what you're trying to talk about, and so we may get some good, intelligent questions. What you're talking about is very, very exciting. You must have been jumping up and down when you realized what you had fallen into.
 
 [01:18:40] Stan Tenen:  
-This is a jaw dropper. When I first tell people, they don't really believe. You know. It's like another cute story. And I sit down an Orthodox rabbi who really doesn't want to hear about science or, you know, anything outside of the Talmud. And at the end of ten or fifteen minutes, it's like, you mean this really could be true?
+This is a jaw dropper. When I first tell people, they don't really believe. You know. It's like another cute story. And I sit down an Orthodox rabbi who really doesn't want to hear about science or, you know, anything outside of the Talmud. And at the end of 10 or 15 minutes, it's like, you mean this really could be true?
 
 [01:18:57] Art Bell:  
 Stan, hold it right there. This is CBC.

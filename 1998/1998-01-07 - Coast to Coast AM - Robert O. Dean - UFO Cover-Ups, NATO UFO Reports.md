@@ -1416,7 +1416,7 @@ Well, Art, we meandered into this area about 15 to 20 years ago. It's nothing ne
 You know what? I don't doubt it. I don't doubt it. I've said for a long time this has been going on in labs, secret labs. You can just bet on it.
 
 [01:17:15] Robert O. Dean:  
-It's like aircraft development. We don't know about a plane until it's already been flying for fifteen to twenty years. It's the same thing with this human genome project. We've been testing and coming up with answers for a hell of a long time, and none of that information has been released. This thing with that sheep? Would they call it Dolly or something?
+It's like aircraft development. We don't know about a plane until it's already been flying for 15 to 20 years. It's the same thing with this human genome project. We've been testing and coming up with answers for a hell of a long time, and none of that information has been released. This thing with that sheep? Would they call it Dolly or something?
 
 [01:17:38] Art Bell:  
 Yeah, Dolly.

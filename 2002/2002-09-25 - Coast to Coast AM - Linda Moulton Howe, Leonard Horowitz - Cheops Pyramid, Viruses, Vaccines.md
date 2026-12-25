@@ -1028,7 +1028,7 @@ Did he really say that?
 He doesn't want to lose his license.
 
 [01:48:01] Caller 3:  
-Another factor is: two months ago, we had a dog. He was fine. He was 18.5 pounds. We wanted; he was a Westie. We wanted to go to Canada. He got shots. Within two months, he was dead from cancer. And this dog walked with me five miles a day.
+Another factor is: two months ago, we had a dog. He was fine. He was 18.5 pounds. We wanted; he was a Westie. We wanted to go to Canada. He got shots. Within two months, he was dead from cancer. And this dog walked with me 5 miles a day.
 
 [01:48:17] Leonard Horowitz:  
 You know, it's not unusual at all when you read the book Emerging Viruses: AIDS and Ebola. You come to the conclusion, and you see the documentation that all the polio vaccines, for example, and Doctor Hilleman, who is- his background is incredible. He's the world's leading vaccine developer. He tells you that the yellow fever vaccines were full of leukemia viruses that they were sending out. That the polio vaccines we now know were loaded with SV40, simian virus 40, the 40th monkey virus ever discovered. It caused cancer in virtually every animal it was injected into. The fact of the matter is, from Salk through Sabin's vaccines, from the mid-'50s through the, they say, 1960s, early '60s, they started to clean it up. False, wrong, continued through even the early 1990s. We were injecting as many as 100 simian monkey cancer viruses per dose of the FDA-approved oral polio vaccine in those little sugar tablets we all took.

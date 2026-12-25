@@ -1536,7 +1536,7 @@ Bad programming. Look, just like some people are born with great programming, th
 You know, the implication of that, though, is a little unsettling, also, because it implies that we're all essentially marionettes, with every string being pulled by the area of our brain that's functioning perfectly normally, but we're all just going through life, doing what?
 
 [02:02:02] Matthew Alper:  
-Let me let's take someone like you know an extreme example of genetic you know genetic talent. Let's take a Michael Jordan. How much say did he have in that he was going to be born to be seven feet tall and have the agility of an eagle? You know, these are things we're born with gifts, and some of us are born with deficiencies, and we had no say in that matter. We had no say into what era we were going to be born, to what culture, whether we were going to be born short, tall, male, female, talented, or you know, with Down syndrome.
+Let me let's take someone like you know an extreme example of genetic you know genetic talent. Let's take a Michael Jordan. How much say did he have in that he was going to be born to be 7 feet tall and have the agility of an eagle? You know, these are things we're born with gifts, and some of us are born with deficiencies, and we had no say in that matter. We had no say into what era we were going to be born, to what culture, whether we were going to be born short, tall, male, female, talented, or you know, with Down syndrome.
 
 [02:02:41] Art Bell:  
 Yes,

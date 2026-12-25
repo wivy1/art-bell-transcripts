@@ -123,7 +123,7 @@ How do you believe the definition of freedom has been corrupted?
 [00:10:22] Alan Keyes:  
 Well, you know, freedom is defined in the Declaration of Independence as based on the idea that unalienable rights come from God, and if your rights come from God, then they must be respected out of respect for God's authority, and they must be exercised in a way which also preserves and respects that authority. So, the understanding of freedom is naturally tempered with a sense of respect and responsibility towards the authority from which they come. Freedom and responsibility therefore go hand in hand.
 
-In the last twenty or thirty years, we've redefined that. Freedom has been defined in terms of will and choice and convenience and and self-gratification, with no sense at all that there are any constraints or responsibilities that go along with it. And that is, I think, epitomized in the doctrine of abortion, where freedom is defined in such a way that you need respect not even the basic principles of freedom itself, and that in the end ends up being self-destructive, and so freedom is defined in such a way that it can be exercised so as to destroy its own premises, and that means that it comes to an end.
+In the last 20 or 30 years, we've redefined that. Freedom has been defined in terms of will and choice and convenience and and self-gratification, with no sense at all that there are any constraints or responsibilities that go along with it. And that is, I think, epitomized in the doctrine of abortion, where freedom is defined in such a way that you need respect not even the basic principles of freedom itself, and that in the end ends up being self-destructive, and so freedom is defined in such a way that it can be exercised so as to destroy its own premises, and that means that it comes to an end.
 
 [00:11:24] Art Bell:  
 Let's see how pro, really pro-life you are. You know, the big test, of course, is always rape. If a 16-year-old girl is raped, no abortion, Ambassador?
@@ -350,7 +350,7 @@ You've probably got better information than I do, and you can jump away from thi
 Well, I don't know that I have any better information than you do. I kind of doubt it, but I would say that my impression is that nothing that comes out in the Waco hearings is going to damage the president. I think what comes out in the Waco hearings ought to seriously damage Janet Reno, but then what has already come out should have resulted in her resignation. I think in terms of Whitewater, there - my guess is that the direct Whitewater things are not going to -
 
 [00:30:54] Art Bell:  
-All right, Ambassador. Before we before we get too much into Whitewater, I recall that after Waco, and you'll of course recall, Janet Reno said, "We're doing this. We're going to do this for the children." And then it was done. The children that did survive were then later interviewed by psychiatrists who said they were not abused. And yet, yesterday in the Waco hearings, here came a now fourteen-year-old who claimed Koresh had sex with her when she was ten. Now, I presume you saw or heard about that testimony.
+All right, Ambassador. Before we before we get too much into Whitewater, I recall that after Waco, and you'll of course recall, Janet Reno said, "We're doing this. We're going to do this for the children." And then it was done. The children that did survive were then later interviewed by psychiatrists who said they were not abused. And yet, yesterday in the Waco hearings, here came a now 14-year-old who claimed Koresh had sex with her when she was ten. Now, I presume you saw or heard about that testimony.
 
 [00:31:29] Alan Keyes:  
 I certainly did. I didn't see the testimony. I heard about it. My wife watched it, and I talked to her just earlier this evening, as I was out doing my campaigning thing.
@@ -864,7 +864,7 @@ Bosnia is deteriorating quickly. Another safe zone has fallen, not confirmed by 
 
 The president on affirmative action wants it both ways. Says there ought not be quotas, preferences, reverse discrimination. But at the same time, says that why our slogan should be, well, what was it he said? We should have a simple slogan: mend it, but don't end it. Well, how do you have affirmative action without having quotas? Without having preferences? Affirmative action, by its very nature, has to have them, or it is nothing. If you're not giving a preference based on a past discrimination of some kind, then what are you doing? So, I don't know what the president meant, but people clapped.
 
-Waco, the hearings are going on. Now, I'm going to say this again: it was a brilliant move on the part of the government. But still, I thought it was true, undeniably true. Fourteen-year-old girl got up on the stand yesterday. Stand - well, she came to the hearings and said when she was ten, Koresh had sex with her. Gave very graphic description and doesn't justify what they did to the children and the adults at Waco. But boy, I'll tell you what, it sure does color my impression of Koresh because I had recalled that Janet Reno said it was for the children that children had been molested, and then the children that came out and survived Waco and that were examined by psychiatrists were said not to have been molested, and yet here was a young gal saying indeed she was at ten. So I wonder where in Koresh's religious philosophy it enables him to have ten-year-olds and such. You know, it colors my impression of Koresh.
+Waco, the hearings are going on. Now, I'm going to say this again: it was a brilliant move on the part of the government. But still, I thought it was true, undeniably true. Fourteen-year-old girl got up on the stand yesterday. Stand - well, she came to the hearings and said when she was ten, Koresh had sex with her. Gave very graphic description and doesn't justify what they did to the children and the adults at Waco. But boy, I'll tell you what, it sure does color my impression of Koresh because I had recalled that Janet Reno said it was for the children that children had been molested, and then the children that came out and survived Waco and that were examined by psychiatrists were said not to have been molested, and yet here was a young gal saying indeed she was at ten. So I wonder where in Koresh's religious philosophy it enables him to have 10-year-olds and such. You know, it colors my impression of Koresh.
 
 O.J. Simpson trial goes on and on and on and on. The tow truck driver, who the day before said he towed the Bronco to the impound yard, didn't see any blood. Yesterday, got back up on the stand, said, "Well, I might not have seen it because I didn't have my glasses on, and I don't see too well with my glasses." And I was sitting there thinking, "Well, then, why is he a tow truck? You know, what's he doing out there towing anyway?"
 
@@ -1983,7 +1983,7 @@ Well, that's a fair assessment, and yours. I I don't know if I agree with it.
 Thank you, Mike.
 
 [02:26:27] Art Bell:  
-Thank you, sir. And you know, I don't know if I agree with that or not. It seems to me the probability of a little fourteen-year-old talking about a rape at ten. You know, I'm sure she was coached. Everybody is going to give congressional testimony, nearly, is coached one way or the other about what to expect, how to approach it, and so forth and so on. And so would you be if you had to go testify in front of Congress. That doesn't make the story false, nor does it make it true.
+Thank you, sir. And you know, I don't know if I agree with that or not. It seems to me the probability of a little 14-year-old talking about a rape at ten. You know, I'm sure she was coached. Everybody is going to give congressional testimony, nearly, is coached one way or the other about what to expect, how to approach it, and so forth and so on. And so would you be if you had to go testify in front of Congress. That doesn't make the story false, nor does it make it true.
 
 But while I watched it, it affected me, and it affected the way I think about Koresh, because I'll say it again. Previously, despite what Janet Reno's had to say, the testimony really was that Janet Reno was full of it, and there was not child molestation, that sort of thing, going on. Well, maybe there was, and no matter how you look at it, you've got to you've got to admit they made some points. Not in justification of going in there with gas and killing everybody. Doesn't justify that, but it justifies concern, if true.
 
@@ -2536,7 +2536,7 @@ It's, I believe, as we say, within the boundary of the law.
 Well, it's yes, it is, but I'll tell you, it's gray area. All right, so anyway, what's on your mind?
 
 [02:51:57] Caller 29:  
-I want to talk about this fourteen-year-old girl and and her situation of making the accusation against David Koresh.
+I want to talk about this 14-year-old girl and and her situation of making the accusation against David Koresh.
 
 [02:52:08] Art Bell:  
 Yes, huh.

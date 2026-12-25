@@ -1447,7 +1447,7 @@ I was watching them cut holes, and they and they used a a form of a laser. Is th
 But that implies a technological civilization that did not exist, and that implies that there have been previous civilizations on this very Earth, really, that have come and gone. Yes? No?
 
 [02:16:15] Gordon-Michael Scallion:  
-Yeah. For me, you know, and I have a technical background, so I tend to look at things a little differently. And and when if you if you go into that pyramid, and I was there, I wondered. I actually wondered how many Egyptologists actually have gone inside and spent the kind of time I did inside of the Great Pyramid because if you went to the the Grand Gallery there and observed the magnificence of this gallery, thirty feet high, stones weighing up to fifty tons, polished, perfectly straight, you can see the you can see tracks that have been cut and grooved in the thing. Perfect.
+Yeah. For me, you know, and I have a technical background, so I tend to look at things a little differently. And and when if you if you go into that pyramid, and I was there, I wondered. I actually wondered how many Egyptologists actually have gone inside and spent the kind of time I did inside of the Great Pyramid because if you went to the the Grand Gallery there and observed the magnificence of this gallery, 30 feet high, stones weighing up to 50 tons, polished, perfectly straight, you can see the you can see tracks that have been cut and grooved in the thing. Perfect.
 
 I mean, everything is is perfect. And you you look at this thing and you say, there is. I mean, we could not construct that today. The Japanese tried to do a scale model there right on the plateau and gave up.
 

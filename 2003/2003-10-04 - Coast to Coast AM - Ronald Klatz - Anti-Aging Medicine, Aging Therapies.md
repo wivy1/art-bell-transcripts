@@ -404,7 +404,7 @@ By about two and a half years every decade, and so and this is not decreasing. T
 Oeppen,
 
 [00:51:56] Ronald Klatz:  
-You know, published this in Science about two years ago, and quite startling to the gerontologic establishment that's been poo-pooing anti-aging medicine since we got started. But the reality is, is that you know, in the year 1900 in the United States, life expectancy was only 47 years of age. Well, today it's 77 years of age in the U.S. and increasing every year. It at you know, at the time of the Roman Empire, life expectancy was only about 30 years of age at the time. You know, if you believe in the fossil record, I know everybody doesn't. But if you go back to cavemen, life expectancy was only about-or forget cavemen. You know, go back to the time of Christ. Life expectancy was only, you know, twenty-five years of age.
+You know, published this in Science about two years ago, and quite startling to the gerontologic establishment that's been poo-pooing anti-aging medicine since we got started. But the reality is, is that you know, in the year 1900 in the United States, life expectancy was only 47 years of age. Well, today it's 77 years of age in the U.S. and increasing every year. It at you know, at the time of the Roman Empire, life expectancy was only about 30 years of age at the time. You know, if you believe in the fossil record, I know everybody doesn't. But if you go back to cavemen, life expectancy was only about-or forget cavemen. You know, go back to the time of Christ. Life expectancy was only, you know, 25 years of age.
 
 [00:52:47] Art Bell:  
 All right. Well, then, why? In other words, is it science? Is it the fact that we have defeated some disease? We have mitigated some other disease. We we have science and inoculations and modern medicine. And is that what's done it, or is there something else at work?
@@ -704,7 +704,7 @@ And just palliative care, gerontologists, at least old line, old school gerontol
 And you're also telling me, Doctor, aren't you, that there's a chance, or even today, we have the technology available to not just perhaps arrest the process or slow it down, but to actually reverse to
 
 [01:14:17] Ronald Klatz:  
-Reverse certain forms of it today, but in the future, I believe we're going to be able to reverse perhaps the whole thing, or at least put it on hold. My view of anti-aging will be that within the next thirty years or so, we'll have the technology to stop aging at about age fifty-five or sixty, and you'll be able to go on like that, so that you won't be able to really tell much difference between a healthy and athletic hundred and five-year-old versus a you know couch potato fifty-five-year-old.
+Reverse certain forms of it today, but in the future, I believe we're going to be able to reverse perhaps the whole thing, or at least put it on hold. My view of anti-aging will be that within the next thirty years or so, we'll have the technology to stop aging at about age fifty-five or sixty, and you'll be able to go on like that, so that you won't be able to really tell much difference between a healthy and athletic hundred and five-year-old versus a you know couch potato 55-year-old.
 
 [01:14:51] Art Bell:  
 You know, this is probably a stupid question, but there have been stories and fiction throughout you know all of mankind's ability to write about such things of magic elixirs of things that people may have once discovered of people who may have lived much longer than they let on that sort of thing that there might be a secret thing that people in Hollywood who can afford it consume I don't know you know a million rumors out there
@@ -976,7 +976,7 @@ But when I got started talking about life expectancies of a hundred years of age
 Okay.
 
 [01:30:43] Ronald Klatz:  
-Today, living to be a hundred is no big deal. There's eighty thousand Americans age one hundred and above in the United States. There's one point nine million Americans over the age of sixty-five, and the fastest growing segment of our population is eighty-five. So talking about a hundred years of ages doesn't raise any eyebrows anymore. So now I have to talk about people living to be one hundred and twenty to one hundred and fifty.
+Today, living to be a hundred is no big deal. There's eighty thousand Americans age one hundred and above in the United States. There's one point nine million Americans over the age of 65, and the fastest growing segment of our population is eighty-five. So talking about a hundred years of ages doesn't raise any eyebrows anymore. So now I have to talk about people living to be one hundred and twenty to one hundred and fifty.
 
 [01:31:05] Art Bell:  
 Well, if you could, if you could live, I mean, it is one of the points that you sent me. You mentioned the five thousand year mark. If you could live to be five thousand years old, doctor, then you could potentially, it seems, be immortal. Yes, immortal. I mean, five thousand, five million. Once you've lived that far beyond what we can live now, what's the diff?
@@ -1708,7 +1708,7 @@ We could clip off ten years right now.
 Can you really?
 
 [02:18:07] Ronald Klatz:  
-Yes, we. Maybe I don't know what kind of shape you're in, Art, because we never met in the flesh. We've had wonderful conversations, but on average, if I look at the average anti-aging medicine patient, which is a male about age sixty-five, who's usually very successful financially and in other ways, but has kind of abused themselves physically.
+Yes, we. Maybe I don't know what kind of shape you're in, Art, because we never met in the flesh. We've had wonderful conversations, but on average, if I look at the average anti-aging medicine patient, which is a male about age 65, who's usually very successful financially and in other ways, but has kind of abused themselves physically.
 
 [02:18:28] Art Bell:  
 Yes, I'd be in that category.

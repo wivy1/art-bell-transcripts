@@ -3872,7 +3872,7 @@ This is Brad from Jackson, Missouri.
 Hi, Brad.
 
 [03:17:29] Caller 45 (Brad):  
-Hey, I was wondering if you saw a commercial that I saw on Sunday. It's a McDonald's commercial involving a looks to be about fifteen-year-old kid and a cat. Did he see that?
+Hey, I was wondering if you saw a commercial that I saw on Sunday. It's a McDonald's commercial involving a looks to be about 15-year-old kid and a cat. Did he see that?
 
 [03:17:41] Art Bell:  
 Not yet. I don't recognize it yet. I don't. I don't watch a whole lot of commercial TV. I watch the news, and hardly anything else on commercial TV. Otherwise, I watch the movie channels.

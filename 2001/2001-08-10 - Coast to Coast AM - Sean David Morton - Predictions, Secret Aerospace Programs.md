@@ -584,7 +584,7 @@ I think there's going to be less of them this year, though. I think it's just go
 Indeed, there are some people moving off a Pacific island right now that is sinking, or actually, I guess more accurately, the water is rising.
 
 [01:43:12] Sean David Morton:  
-Well, think about this: in the next, in just the next five to ten years, if you're looking at the world water levels rising by, let's say, conservatively, let's say they rise by two feet. I mean, that puts the entire state of Florida, or should I say, most of the state of Florida, pretty much underwater. Pretty much, the whole center part of the state is anywhere from three to six feet below sea level. The idea here being is that as sunspots begin to increase, that is going to increase these savage summers that we've been having. But remember too that the winters are going to start to get shorter, but much colder, which is exactly what we've also been seeing.
+Well, think about this: in the next, in just the next five to ten years, if you're looking at the world water levels rising by, let's say, conservatively, let's say they rise by 2 feet. I mean, that puts the entire state of Florida, or should I say, most of the state of Florida, pretty much underwater. Pretty much, the whole center part of the state is anywhere from three to six feet below sea level. The idea here being is that as sunspots begin to increase, that is going to increase these savage summers that we've been having. But remember too that the winters are going to start to get shorter, but much colder, which is exactly what we've also been seeing.
 
 [01:43:51] Art Bell:  
 Yeah, you've got some sort of prediction, don't you, about a very cold, super cold winter

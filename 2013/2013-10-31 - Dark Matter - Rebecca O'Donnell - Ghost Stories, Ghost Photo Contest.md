@@ -1974,7 +1974,7 @@ I had to make her a bed next to my bed because she just was hysterical. She was 
 Yes.
 
 [02:42:50] Caller 27 (Marty):  
-I pulled up there, and the lady got her baby, and she got out, and you know this lady's hysterical. She doesn't know what to do, and she's scared too. And I told her, whatever you do, don't keep the baby from him. It might make whatever it is mad. You know, and then it could really, if it's playing with the baby and not bothering it. Anyway, she got out, and all of a sudden, my ten-year-old granddaughter started kicking the back of the passenger seat. She was screaming like she somebody was stabbing her. She said, "Go, grandma, go! He's coming out the bathroom window." It's a it was a two-story, and I said, "Oh my God!" And she said, she just was screaming hysterical. Grandma, go, go, go! So and I flew out of there.
+I pulled up there, and the lady got her baby, and she got out, and you know this lady's hysterical. She doesn't know what to do, and she's scared too. And I told her, whatever you do, don't keep the baby from him. It might make whatever it is mad. You know, and then it could really, if it's playing with the baby and not bothering it. Anyway, she got out, and all of a sudden, my 10-year-old granddaughter started kicking the back of the passenger seat. She was screaming like she somebody was stabbing her. She said, "Go, grandma, go! He's coming out the bathroom window." It's a it was a two-story, and I said, "Oh my God!" And she said, she just was screaming hysterical. Grandma, go, go, go! So and I flew out of there.
 
 [02:43:35] Art Bell:  
 You saw nothing.
@@ -2133,7 +2133,7 @@ And I want to give a shout out to the BellGab people who I'm very loosely affili
 Right,
 
 [03:01:58] Caller 31 (Phil):  
-I moved to this really painfully small town called Allerton, which was literally out in the middle of nowhere. And it's a fairly short story. I was laying in bed, sleeping, minding my own business, and out of dead sleep, and I don't like to get up in the mornings. So this had to be some be something for me. Somebody's tugging on my foot, and I thought, "Oh, what's this?" And it was my friend David saying goodbye. And when I when this happened, I just kind of wrote it off as you know pizza the night before. But I was curious, so I you know got up and got ready to go to work, turn on the radio, and there's the news story that my friend David had died in a car accident about three miles south of where I was.
+I moved to this really painfully small town called Allerton, which was literally out in the middle of nowhere. And it's a fairly short story. I was laying in bed, sleeping, minding my own business, and out of dead sleep, and I don't like to get up in the mornings. So this had to be some be something for me. Somebody's tugging on my foot, and I thought, "Oh, what's this?" And it was my friend David saying goodbye. And when I when this happened, I just kind of wrote it off as you know pizza the night before. But I was curious, so I you know got up and got ready to go to work, turn on the radio, and there's the news story that my friend David had died in a car accident about 3 miles south of where I was.
 
 [03:02:54] Art Bell:  
 Good Lord.

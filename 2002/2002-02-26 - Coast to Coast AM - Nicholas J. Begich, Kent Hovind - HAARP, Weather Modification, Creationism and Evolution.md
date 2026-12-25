@@ -26,7 +26,7 @@ But it but it's only a fraction of its designed full power capacity. And this su
 It would be a good guess on your part that because of the war in Afghanistan, what may follow in Iraq or God knows where, that they are going to sort of put the pedal to the metal in the development of HAARP and taking it to full power, right?
 
 [00:07:02] Nicholas J. Begich:  
-Yeah, and even right now at the power that it's at, if it's modulated in a correct way, you can create these secondaries by manipulating the energy in the ionosphere, this area above the Earth's surface, beginning about thirty miles, and that's essentially what the whole thing is designed to do. So even though it is not you know full power in terms of its eventual design you know specification, it does have quite a bit of power now because one of the things that's known is you can create a number of effects with the existing system that, you know, that certainly take it a long way, you know, to creating either weather effects or other communication interference or even tomography effects, the kinds of things that MSNBC was actually talking about.
+Yeah, and even right now at the power that it's at, if it's modulated in a correct way, you can create these secondaries by manipulating the energy in the ionosphere, this area above the Earth's surface, beginning about 30 miles, and that's essentially what the whole thing is designed to do. So even though it is not you know full power in terms of its eventual design you know specification, it does have quite a bit of power now because one of the things that's known is you can create a number of effects with the existing system that, you know, that certainly take it a long way, you know, to creating either weather effects or other communication interference or even tomography effects, the kinds of things that MSNBC was actually talking about.
 
 [00:07:43] Art Bell:  
 Have they done studies, Doctor, on how they think HAARP might or might not affect the weather? What the guesses are?
@@ -383,7 +383,7 @@ If it stinks, you shouldn't be bringing it up because those are 10-kilowatt tran
 But isn't it interesting though that they might not understand their antenna pattern? The only you see that almost has to be because they're rushing to this company, trying to get these high altitude barium things so they can actually see what the pattern is. That means that they don't know what it is.
 
 [00:36:39] Caller 3:  
-They don't know. No, that's pretty scary. What you found out from that? Yeah, I think so. And the thing is we already know. I'll tell you something that was really weird. And I live on the Oregon coast here at Coos Bay. It'll be two weeks this coming Thursday. We had some winds out here and a little rain and all that. And all of a sudden, I live about three miles out of town. All of a sudden, I hear this whoom whoom whoom. And I've got some 110-, 120-foot trees out in the front, and they were bending like I've never seen them bend. And the Coast Guard was plotting the draft coming from the ocean at 125 miles an hour. And I had a about a five foot tree.
+They don't know. No, that's pretty scary. What you found out from that? Yeah, I think so. And the thing is we already know. I'll tell you something that was really weird. And I live on the Oregon coast here at Coos Bay. It'll be two weeks this coming Thursday. We had some winds out here and a little rain and all that. And all of a sudden, I live about 3 miles out of town. All of a sudden, I hear this whoom whoom whoom. And I've got some 110-, 120-foot trees out in the front, and they were bending like I've never seen them bend. And the Coast Guard was plotting the draft coming from the ocean at 125 miles an hour. And I had a about a five foot tree.
 
 [00:37:22] Art Bell:  
 I heard this from a couple of people, and I found it really hard to believe.
@@ -1235,7 +1235,7 @@ And they developed very slowly. When they're 18 years old, they still look like 
 Yeah, you're right about the bones in the face continuing to grow. They do seem to do that. You're right.
 
 [01:24:36] Kent Hovind:  
-I mean, try a hat that you had when you were twenty years old, see if you can get it on. You know, you'll find it won't fit.
+I mean, try a hat that you had when you were 20 years old, see if you can get it on. You know, you'll find it won't fit.
 
 [01:24:41] Art Bell:  
 No, no, no.

@@ -158,7 +158,7 @@ And when he talks about the Air Force's scientific research backwards, he says, 
 Quite clear.
 
 [00:10:17] David John Oates:  
-Quite clear. And as I say, this is literally how it works. So short, sharp sentences, normally four, five, six words in length. Sometimes they can get lengthy. I've had them up to ten or twelve words of clarity. And once every ten or fifteen seconds, it's just really an amazing phenomenon.
+Quite clear. And as I say, this is literally how it works. So short, sharp sentences, normally four, five, six words in length. Sometimes they can get lengthy. I've had them up to ten or twelve words of clarity. And once every 10 or 15 seconds, it's just really an amazing phenomenon.
 
 [00:10:40] Art Bell:  
 Also a dangerous one. Your house has been burned down.

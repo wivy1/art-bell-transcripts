@@ -376,7 +376,7 @@ Yes, yes. The tests are the. If you want to start at the beginning, first of all
 Okay, but once all of that is gone,
 
 [00:22:13] Malachi Martin:  
-And then you make an appointment for your exorcism, and it actually at once you start into something like that formally, having arranged everything in the usual way, and I can describe that in a few sentences to you. Within ten minutes or twenty minutes, you know if you're dealing with possession.
+And then you make an appointment for your exorcism, and it actually at once you start into something like that formally, having arranged everything in the usual way, and I can describe that in a few sentences to you. Within 10 minutes or 20 minutes, you know if you're dealing with possession.
 
 [00:22:36] Art Bell:  
 That quick.

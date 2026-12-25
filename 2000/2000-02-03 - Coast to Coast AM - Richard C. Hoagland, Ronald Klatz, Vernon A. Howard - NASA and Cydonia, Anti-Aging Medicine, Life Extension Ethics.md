@@ -587,7 +587,7 @@ Just, just follow me for this train of thought for a second.
 Yes.
 
 [00:50:49] Ronald Klatz:  
-If you can accept the the the popularly held notion in this fossil record that that man in one form or another has been around for 3.2 million years, well, for 3.1 million of those years, life expectancy for mankind was only about twenty years of age. Our, you know, our cousins the Neanderthals and Neanderthals and caveman and early man rarely lived beyond the age of twenty-five or twenty-six. As a matter of fact, the oldest bones that have been excavated from Neanderthal graveyards were was a woman at age 46.
+If you can accept the the the popularly held notion in this fossil record that that man in one form or another has been around for 3.2 million years, well, for 3.1 million of those years, life expectancy for mankind was only about 20 years of age. Our, you know, our cousins the Neanderthals and Neanderthals and caveman and early man rarely lived beyond the age of twenty-five or twenty-six. As a matter of fact, the oldest bones that have been excavated from Neanderthal graveyards were was a woman at age 46.
 
 [00:51:25] Art Bell:  
 Okay, but they were exposed to the elements. They oh, they killed each other. They. I mean, there's a million reasons why they died early.
@@ -1971,7 +1971,7 @@ Well, my dog was a was an experiment in progress, I suppose. I mean, I didn't I 
 Really?
 
 [02:51:13] Ronald Klatz:  
-Oh yes, and he went strong until age sixteen.
+Oh yes, and he went strong until age 16.
 
 [02:51:17] Art Bell:  
 Until when finally got him?
@@ -2416,7 +2416,7 @@ Well, I don't know how to respond other than the belief that as people gain more
 Well, we're actually trained against that. I mean, we we are absolutely mind conditioned against that. We are trained to be productivity is everything, but climbing socially and financially, it's everything.
 
 [03:19:06] Ronald Klatz:  
-Yes, but there will come a time in a not too distant future where there will be a large segment of our population, which I believe will be called the leisure class, and these people will be people who have worked their who have worked there twenty years and are looking forward not to another ten or fifteen years of disease and disability and finally death, as the golden years are today, but will be looking forward to another fifty years of youthful productive lifespan, and they won't necessarily have to spend it in the workplace. It won't be necessary. They'll have the opportunity to go back to college or to explore new avenues or self mastery, and that's the I think the bright future and the hope of anti aging medicine. I'm hoping that you're wrong, Art, and that this this utopian vision is achievable.
+Yes, but there will come a time in a not too distant future where there will be a large segment of our population, which I believe will be called the leisure class, and these people will be people who have worked their who have worked there twenty years and are looking forward not to another 10 or 15 years of disease and disability and finally death, as the golden years are today, but will be looking forward to another fifty years of youthful productive lifespan, and they won't necessarily have to spend it in the workplace. It won't be necessary. They'll have the opportunity to go back to college or to explore new avenues or self mastery, and that's the I think the bright future and the hope of anti aging medicine. I'm hoping that you're wrong, Art, and that this this utopian vision is achievable.
 
 [03:19:56] Art Bell:  
 All right, west of the Rockies, without a lot of time, you're on the air with Doctor Klatz and Doctor Howard. Hello,

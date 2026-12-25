@@ -1305,7 +1305,7 @@ Exactly. Remember when Ronald Reagan? Most people think it's UFOs, which it coul
 I remember. Oh yes.
 
 [02:00:11] Caller 9 (Robert):  
-Maybe that had something to do with the microbes or something. And real quick about the weather, I have a roommate here where I live, and I wake up at the same time every in the morning, like three or four in the morning. Right. It's cold, and one time I wake up, my roommate's yelling. He goes, God is yelling. I go, What's wrong with you? He goes, It's freezing cold. And I go, Yeah, I noticed that. I wake up three in the morning. It's freezing cold all of a sudden, and then 15 minutes later, it's warm again. I'm like, We're going what the hell? We losing our minds? And I went outside, and it was cold, and then it changed like thirty degrees, got warmer. There's like this hot and cold pockets everywhere.
+Maybe that had something to do with the microbes or something. And real quick about the weather, I have a roommate here where I live, and I wake up at the same time every in the morning, like three or four in the morning. Right. It's cold, and one time I wake up, my roommate's yelling. He goes, God is yelling. I go, What's wrong with you? He goes, It's freezing cold. And I go, Yeah, I noticed that. I wake up three in the morning. It's freezing cold all of a sudden, and then 15 minutes later, it's warm again. I'm like, We're going what the hell? We losing our minds? And I went outside, and it was cold, and then it changed like 30 degrees, got warmer. There's like this hot and cold pockets everywhere.
 
 [02:00:45] Art Bell:  
 Yeah, I hear that. All right, listen, I've got to run.

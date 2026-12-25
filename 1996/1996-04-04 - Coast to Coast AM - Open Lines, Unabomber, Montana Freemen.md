@@ -485,7 +485,7 @@ My name's Lyle. I'm calling from San Diego.
 Hi, Lyle.
 
 [00:51:01] Caller 8 (Lyle):  
-I'm listening to you on a little thirty-year-old transistor-looking radio, General Electric.
+I'm listening to you on a little 30-year-old transistor-looking radio, General Electric.
 
 [00:51:06] Art Bell:  
 You are, huh?

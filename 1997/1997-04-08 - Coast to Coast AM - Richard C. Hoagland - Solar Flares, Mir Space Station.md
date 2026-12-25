@@ -98,7 +98,7 @@ Makes sense. Around
 Sure,
 
 [00:04:32] Richard C. Hoagland:  
-33 days. So the sun, right away from looking at these ancient observations, hundreds of years old, turned out not to be a solid structure, because obviously a solid structure could not twist so that the poles were going around slower than the equator. We were looking, it turned out from these observations with early telescopes, at a gaseous surface. Now we know that gaseous surface, which is half a million miles from the center, at about 6,000 degrees centigrade, or probably 10,000, 11,000 degrees Fahrenheit, is is basically what transmits the energy across space to us, created in the center of the sun by unknown reactions, presumably fusion, in the mainstream model, and in a more interesting fashion in our own model. All right, these spots that we see on the surface that astronomers have been looking at now for hundreds and hundreds of years. Then, about two or three hundred years after the telescope was invented, someone realized that they were regular, that they came and went in a period. They appear to come and go in a period of about eleven or twelve years.
+33 days. So the sun, right away from looking at these ancient observations, hundreds of years old, turned out not to be a solid structure, because obviously a solid structure could not twist so that the poles were going around slower than the equator. We were looking, it turned out from these observations with early telescopes, at a gaseous surface. Now we know that gaseous surface, which is half a million miles from the center, at about 6,000 degrees centigrade, or probably 10,000, 11,000 degrees Fahrenheit, is is basically what transmits the energy across space to us, created in the center of the sun by unknown reactions, presumably fusion, in the mainstream model, and in a more interesting fashion in our own model. All right, these spots that we see on the surface that astronomers have been looking at now for hundreds and hundreds of years. Then, about two or three hundred years after the telescope was invented, someone realized that they were regular, that they came and went in a period. They appear to come and go in a period of about 11 or 12 years.
 
 [00:05:44] Art Bell:  
 The solar cycle.
@@ -236,7 +236,7 @@ We have known.
 Is headed the blob straight at Earth.
 
 [00:12:11] Richard C. Hoagland:  
-No, no, it's not. No, it's not. No, no. If you were above the solar system, you know, in a spaceship hovering above the north pole of the sun, which is almost the north pole of the solar system because the sun is only tilted by 7 degrees as a rotating sphere of gas. Yes. To the plane of the median orbits of all the planets, you would see the sun rotating majestically every twenty-seven plus a number of odd days, or twenty-seven point something days. That's at the equator. If the sun ejects something near the equator, nineteen and a half degrees, is pretty near the equator.
+No, no, it's not. No, it's not. No, no. If you were above the solar system, you know, in a spaceship hovering above the north pole of the sun, which is almost the north pole of the solar system because the sun is only tilted by 7 degrees as a rotating sphere of gas. Yes. To the plane of the median orbits of all the planets, you would see the sun rotating majestically every twenty-seven plus a number of odd days, or twenty-seven point something days. That's at the equator. If the sun ejects something near the equator, 19.5 degrees, is pretty near the equator.
 
 [00:12:47] Art Bell:  
 Right.

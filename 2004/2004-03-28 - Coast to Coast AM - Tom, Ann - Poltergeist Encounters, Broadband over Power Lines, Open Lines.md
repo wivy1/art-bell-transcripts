@@ -68,7 +68,7 @@ Yeah. Well, like a towel they hung up in the main bathroom. Next morning, it's i
 Oh.
 
 [00:05:03] Tom:  
-An artificial rose under my wife's pillow that came from a vase in another part of the house. My twenty-five-year-old son being kicked in the middle of the night and nobody was there.
+An artificial rose under my wife's pillow that came from a vase in another part of the house. My 25-year-old son being kicked in the middle of the night and nobody was there.
 
 [00:05:15] Art Bell:  
 Oh, all right. So it's yourself, your wife, your son?
@@ -1918,7 +1918,7 @@ And they looked natural, unless you were just looking because their fingers were
 Made for a piano.
 
 [01:52:44] Caller 15 (Marty):  
-Yes, and she asked me if you know if she could teach me something a little easier. What did I know that you know the words to that she could play for me? And I told her "Somewhere Over the Rainbow". And so she taught me how to play that song with just in a few minutes. And then she started. I asked her about her fingers. Of course, being you know ten years old, you think you can ask people anything.
+Yes, and she asked me if you know if she could teach me something a little easier. What did I know that you know the words to that she could play for me? And I told her "Somewhere Over the Rainbow". And so she taught me how to play that song with just in a few minutes. And then she started. I asked her about her fingers. Of course, being you know 10 years old, you think you can ask people anything.
 
 [01:53:13] Art Bell:  
 Yeah,

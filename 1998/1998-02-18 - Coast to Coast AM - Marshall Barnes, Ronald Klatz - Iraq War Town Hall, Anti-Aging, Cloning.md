@@ -758,7 +758,7 @@ All right, Doctor Ronald Klatz is my guest. He is recognized our nation's leadin
 For Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [01:20:31] Art Bell:  
-And my guest is Dr. Ronald Klatz, recognized as the world's leading authority on the science of anti-aging. He says make it another twenty or thirty years, and we may get to the point where we can make you virtually immortal. And that's what we've been talking about. And before we leave that, I do have a couple of other questions, and then we're going to talk about cloning.              All right, back now to Dr. Ronald Klatz near Chicago, an interesting place lately for science and medicine. Dr. Somebody rightly faxes me and says, "Look, before you leave, the whole concept of stopping aging and immortality, you've got one area you've really got to cover, and that is we've got to make it through the next twenty or thirty years to get to that point, and so it's important to ask you what vitamins we should be taking, what type and quantity of minerals we should be taking, what kind of quality of hormones, quantities like DHEA, aspirin. In other words, Doctor, what can we do to get through the next 20 or 30 years necessary to get to this wonderful genetic explosion of immortality?
+And my guest is Dr. Ronald Klatz, recognized as the world's leading authority on the science of anti-aging. He says make it another 20 or 30 years, and we may get to the point where we can make you virtually immortal. And that's what we've been talking about. And before we leave that, I do have a couple of other questions, and then we're going to talk about cloning.              All right, back now to Dr. Ronald Klatz near Chicago, an interesting place lately for science and medicine. Dr. Somebody rightly faxes me and says, "Look, before you leave, the whole concept of stopping aging and immortality, you've got one area you've really got to cover, and that is we've got to make it through the next 20 or 30 years to get to that point, and so it's important to ask you what vitamins we should be taking, what type and quantity of minerals we should be taking, what kind of quality of hormones, quantities like DHEA, aspirin. In other words, Doctor, what can we do to get through the next 20 or 30 years necessary to get to this wonderful genetic explosion of immortality?
 
 [01:24:26] Ronald Klatz:  
 Okay, all right, you ready?
@@ -968,7 +968,7 @@ All right.
 There is, you know, it comes down to again, it's you've got to be careful what you read and who you believe. And there is certainly a lobby by the smoking industry on behalf of smokers, but there's a much stronger lobby against cigarette smoking. And you can tell that simply by the tilt and the spin of the media that's out there. I'm not defending cigarette smoking. I don't encourage anyone to smoke, but I am certainly in favor of honesty and scientific truth. And maybe the risks have been overstated to some extent.
 
 [01:36:01] Art Bell:  
-All right, so we're talking therapy, hormone therapy. We're talking about exercise, diet. We're talking about minerals. What other elements would go into surviving, say, twenty or thirty years?
+All right, so we're talking therapy, hormone therapy. We're talking about exercise, diet. We're talking about minerals. What other elements would go into surviving, say, 20 or 30 years?
 
 [01:36:18] Ronald Klatz:  
 Well, important minerals that we're finding again are deficient in the American diet are both magnesium and potassium. Magnesium is important for heart action. It's important for action of the enzyme systems of the body. And you know, supplementing with magnesium and calcium and potassium can be very helpful for people with heart disease or people in general. I think the what we're finding with anti-aging therapeutics is that when we look at individuals, no two people are the same. We're all as different biochemically as are our fingerprints. And so the optimal anti-aging program for you are would be entirely different than the optimal anti-aging program for me or for your neighbor or for the guy down the street. And so what we're doing with anti-aging medicine is we're doing a thing called the biomarker biomatrix analysis. And what it is is it's a battery of several hundred different biochemical tests that look at each person individually and try and design a program that's unique and addresses each of their deficiencies, both hormonal, nutritional, biochemical and the risk factors.
@@ -1088,7 +1088,7 @@ That's true.
 And when you look at why they have huge families, it's because their children die young, and they need to have a lot of children to care for themselves in their old age because there are no social support system.
 
 [01:51:32] Art Bell:  
-All right. Well, then digest this question. Assuming that we reach in twenty or thirty years virtual immortality, we will still have third world nations, the Bangladeshes, parts of India, and I really could go on and on and on. I've seen a lot of the third world.
+All right. Well, then digest this question. Assuming that we reach in 20 or 30 years virtual immortality, we will still have third world nations, the Bangladeshes, parts of India, and I really could go on and on and on. I've seen a lot of the third world.
 
 [01:51:50] Ronald Klatz:  
 Yeah.
@@ -1757,7 +1757,7 @@ Okay, here's another social question for you. We are quickly mapping the human g
 Yeah.
 
 [02:39:56] Art Bell:  
-So we're going to have twenty or thirty years, Doctor, where insurance companies are going to know everything they want to know about you.
+So we're going to have 20 or 30 years, Doctor, where insurance companies are going to know everything they want to know about you.
 
 [02:40:05] Ronald Klatz:  
 Oh, don't they already?
@@ -2159,7 +2159,7 @@ Well, the most important hormone associated with the pineal gland is melatonin. 
 Right.
 
 [03:06:16] Ronald Klatz:  
-And as people get older, their levels of melatonin drop significantly. As a matter of fact, your melatonin levels are highest naturally when you're about eight years old. And if you've ever seen children who are asleep, they sleep like the dead. You can't wake them up. You yell at them. You shake them. They're still sleeping, incredibly deeply. And as we get a little older, we don't sleep as deeply. And as we get older still, we sleep very ineffectually. And many people over the age of fifty have sleep disturbances to a large extent because of the lack of melatonin. When you give melatonin to elderly people who have sleep disturbances, an interesting thing happens: they start sleeping very naturally and very much more youthfully. And sleep is an incredibly important part of maintaining health and well-being.
+And as people get older, their levels of melatonin drop significantly. As a matter of fact, your melatonin levels are highest naturally when you're about eight years old. And if you've ever seen children who are asleep, they sleep like the dead. You can't wake them up. You yell at them. You shake them. They're still sleeping, incredibly deeply. And as we get a little older, we don't sleep as deeply. And as we get older still, we sleep very ineffectually. And many people over the age of 50 have sleep disturbances to a large extent because of the lack of melatonin. When you give melatonin to elderly people who have sleep disturbances, an interesting thing happens: they start sleeping very naturally and very much more youthfully. And sleep is an incredibly important part of maintaining health and well-being.
 
 [03:07:02] Caller 9 (Dan):  
 Also, one last question: I believe there was a hormone-I call it hormone-but it's used for dwarfism.
@@ -2348,7 +2348,13 @@ That is an argument against democracy in favor of a republic, which we are suppo
 All right. Well, you'd never know it from Columbus yesterday. West of the Rockies, you're on the air with Dr. Klatz. Good morning.
 
 [03:18:18] Caller 11:  
-Hello, Art. Hi. Is it still from Sacramento?
+Hello, Art.
+
+[03:18:19] Art Bell:  
+Hi.
+
+[03:18:20] Caller 11:  
+Is it still from Sacramento?
 
 [03:18:21] Art Bell:  
 Sacramento, yes, sir.

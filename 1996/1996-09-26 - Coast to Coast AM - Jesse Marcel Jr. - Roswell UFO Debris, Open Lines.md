@@ -17,10 +17,10 @@ Good morning.
 Good morning, Doctor. I'm, you know, I've heard myth about you and Roswell. I've seen movies and I've read books, but I've never talked to you about it. I've never heard it from you, and so I guess I would like to find. How old were you when all this occurred?
 
 [00:02:42] Jesse Marcel Jr.:  
-Well, you know, I was almost twelve years old. This was in July of 1947. I was eleven then. I was twelve in August, so pretty close to being twelve.
+Well, you know, I was almost 12 years old. This was in July of 1947. I was eleven then. I was twelve in August, so pretty close to being twelve.
 
 [00:02:51] Art Bell:  
-So about twelve years old.
+So about 12 years old.
 
 [00:02:52] Jesse Marcel Jr.:  
 Yeah.
@@ -1474,13 +1474,13 @@ I'm here.
 Okay, what do you know about this place?
 
 [01:31:17] Stu:  
-Okay, pretty much. The other fact you read was, is it a very slight man from Latvia, where he came from? He was like about maybe five foot two, weighed about one hundred and five pounds, and he built this house for his supposedly sweetheart, and the whole thing is carved out of solid slabs of coral.
+Okay, pretty much. The other fact you read was, is it a very slight man from Latvia, where he came from? He was like about maybe five foot two, weighed about 105 pounds, and he built this house for his supposedly sweetheart, and the whole thing is carved out of solid slabs of coral.
 
 [01:31:35] Art Bell:  
 Coral.
 
 [01:31:35] Stu:  
-And there's a two-story structure there, which is built out of solid slabs of coral. And there's a fence around the property, which are made of the walls of the fence are made of slabs of coral. And if you go outside the perimeter, you can see where the slabs of coral were lifted up out of the ground, like they were laid back down. They would fill the hole completely, but it's unimaginable how it was hewn out of a solid chunk of coral. And in this fence wall, there is a, I guess, a piece of coral maybe about four feet wide by about six or eight feet high With A spindle going through it. And it's so perfectly balanced that you could just push it with your finger, and it'll spin around like revolving, a revolving door. There's all sorts of astrological shapes carved out of coral, mounted on the walls.
+And there's a two-story structure there, which is built out of solid slabs of coral. And there's a fence around the property, which are made of the walls of the fence are made of slabs of coral. And if you go outside the perimeter, you can see where the slabs of coral were lifted up out of the ground, like they were laid back down. They would fill the hole completely, but it's unimaginable how it was hewn out of a solid chunk of coral. And in this fence wall, there is a, I guess, a piece of coral maybe about 4 feet wide by about 6 or 8 feet high With A spindle going through it. And it's so perfectly balanced that you could just push it with your finger, and it'll spin around like revolving, a revolving door. There's all sorts of astrological shapes carved out of coral, mounted on the walls.
 
 [01:32:22] Art Bell:  
 And this thing, these stones weigh tons.
@@ -3030,7 +3030,7 @@ This family lives pretty much out in the country, and this incident started abou
 Okay.
 
 [02:40:25] Caller 31 (Corky):  
-The father was awakened by a sound which it sounded like animals scurrying around the roof, and he got up, went and looked out, saw nothing, went back to bed, and about 4:30 a.m. he heard it again and went and looked, and he described an entity which the newspaper does not describe that was standing on his deck looking back at him, and there was a small white light about the size of a baseball floating around his yard about four feet off the ground, and it seemed to be chasing this entity. He also noticed, looking out through his backyard, he said about two miles away and perhaps 500 feet off the ground, there was a larger yellow light, which at one time was emitting red rays.
+The father was awakened by a sound which it sounded like animals scurrying around the roof, and he got up, went and looked out, saw nothing, went back to bed, and about 4:30 a.m. he heard it again and went and looked, and he described an entity which the newspaper does not describe that was standing on his deck looking back at him, and there was a small white light about the size of a baseball floating around his yard about 4 feet off the ground, and it seemed to be chasing this entity. He also noticed, looking out through his backyard, he said about 2 miles away and perhaps 500 feet off the ground, there was a larger yellow light, which at one time was emitting red rays.
 
 [02:41:21] Art Bell:  
 Did he describe the entity?

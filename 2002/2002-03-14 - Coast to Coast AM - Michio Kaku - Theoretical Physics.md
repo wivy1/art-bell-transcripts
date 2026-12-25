@@ -98,7 +98,7 @@ They're probably dead planets. When we go into outer space in the future and vis
 When the When the Berlin Wall came down and the Soviet Union collapsed, we all went hooray, you know, and they moved the the doomsday clock back many minutes, and we thought it was all over. Well, gee, just the other day, the Bulletin of Atomic Scientists moved the clock forward an unprecedented two minutes in reaction to the 911 affair, what's going on in the Middle East, the war in Afghanistan, and the whole mess. So in this race right now, it seems like we've just taken about two steps to the rear.
 
 [00:11:06] Michio Kaku:  
-That's right. We're talking about the proliferation of nuclear weapons and nuclear materials. Nuclear materials are proliferating every which way. A lot of it from the former Soviet Union. There, for example, 4.4 pounds of highly enriched uranium that are missing from the Russian stockpile, and no matter how many times we ask the Russians to account for all their enriched uranium, there's four pounds of unaccounted-for enriched uranium that's missing.
+That's right. We're talking about the proliferation of nuclear weapons and nuclear materials. Nuclear materials are proliferating every which way. A lot of it from the former Soviet Union. There, for example, 4.4 pounds of highly enriched uranium that are missing from the Russian stockpile, and no matter how many times we ask the Russians to account for all their enriched uranium, there's 4 pounds of unaccounted-for enriched uranium that's missing.
 
 [00:11:32] Art Bell:  
 4 pounds. 4 pounds.
