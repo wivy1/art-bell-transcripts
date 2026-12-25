@@ -1450,7 +1450,7 @@ Yeah. I mean, we just sort of came from nowhere, as it were. I mean, certainly c
 Yes
 
 [01:40:07] David Darling:  
-Fantastic. So yeah, I mean, that-that's one possibility that you've got sort of some. Well, this is kind of like the 2001 scenario, isn't it, where you get the black monolith that passes on some kind of. But you know, it has been suggested by one pretty mainstream scientist, Paul Davies, who's at the Australian University, that you know there's a lot of our DNA that doesn't seem to do a whole lot. It's called junk DNA, and it's just there. You know, and he says, well, that would be a great place, a great place to put a message. You know, you can store a heck of a lot of information in DNA. I mean, enough to all the instructions for a human being.
+Fantastic. So yeah, I mean, that's one possibility that you've got sort of some. Well, this is kind of like the 2001 scenario, isn't it, where you get the black monolith that passes on some kind of. But you know, it has been suggested by one pretty mainstream scientist, Paul Davies, who's at the Australian University, that you know there's a lot of our DNA that doesn't seem to do a whole lot. It's called junk DNA, and it's just there. You know, and he says, well, that would be a great place, a great place to put a message. You know, you can store a heck of a lot of information in DNA. I mean, enough to all the instructions for a human being.
 
 [01:40:46] Art Bell:  
 Oh, brother, we've already got the Bible code, you know, and so now they're going to start looking at the DNA, and they're going to find heaven knows what.
@@ -1492,7 +1492,7 @@ Well, it could be like a series of instructions because it may be that all techn
 Maybe it'll just say, "If you can read this, you're dead."
 
 [01:43:32] David Darling:  
-Yeah, exactly. That that would be.
+Yeah, exactly. That would be.
 
 [01:43:38] Art Bell:  
 I don't know why I'm laughing. I don't know. I have no idea why I'm laughing. I'm sorry.

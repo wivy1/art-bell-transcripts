@@ -2995,7 +2995,7 @@ Right. But at least they'll be able to do that to deduct the thing from charity.
 [02:45:02] Art Bell:  
 Well, I doubt they're going to get around to taxing churches at all, frankly, despite what you may have heard. Although, I think there is some constitutional basis for that argument. I don't want it to happen, but I consider it certainly possible. What a mess that would be.
 
-[02:46:11] Unknown Speaker 8:  
+[02:46:11] Unknown Speaker 7:  
 Up.
 
 [02:47:07] Art Bell:  
@@ -3446,7 +3446,7 @@ But as a general rule, I believe that it is our life, your life, my life, and I 
 
 I've got more on this in a moment.
 
-[03:07:51] Unknown Speaker 9:  
+[03:07:51] Unknown Speaker 8:  
 Watson.
 
 [03:08:13] Art Bell:  
@@ -3527,7 +3527,7 @@ That's what he claims. Yes.
 [03:16:40] Caller 44 (Gary):  
 So would that make you a farmer or rancher?
 
-[03:16:42] Unknown Speaker 10:  
+[03:16:42] Unknown Speaker 9:  
 Ha ha.
 
 [03:16:43] Art Bell:  
@@ -3637,7 +3637,7 @@ Well, because
 [03:21:27] Caller 45:  
 We're afraid of the beef.
 
-[03:21:28] Unknown Speaker 11:  
+[03:21:28] Unknown Speaker 10:  
 Thank
 
 [03:21:30] Art Bell:  

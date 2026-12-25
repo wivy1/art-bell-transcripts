@@ -574,7 +574,7 @@ Hi.
 Oh, hi, Art. Let me turn off my radio.
 
 [00:53:31] Art Bell:  
-That's a good. Yes. Where Where are you?
+That's a good. Yes. Where are you?
 
 [00:53:33] Caller 10:  
 I'm in Portland, Oregon. All right. Yeah, I've got several points that I wanted to hit if I could, real quick, if I could hit them. First off, regarding Dole's lousy performance in campaigning in general, as well as today, and and also regarding what's being piled on Clinton and his apparently surviving it. Yes. Yeah, I agree with that last fax that you read. It almost makes you want to believe in conspiracies. It looks to me as if Dole has known that he's going to lose right from the outset. As for what the reason is for that, I think there's more than rumor and innuendo that might point out why. You know, what was the new Aldrich book and all of the controversies surrounding that? People seem to be just getting used to a lot of you know gossip that can't quite be. That's right. It

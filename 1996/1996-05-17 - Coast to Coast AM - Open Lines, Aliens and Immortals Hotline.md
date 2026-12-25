@@ -853,7 +853,7 @@ Well, we're out ahead in a lot of things.
 Oh, you certainly are. That's why I like it. You're cutting edge.
 
 [00:53:13] Art Bell:  
-But that's okay. You know, I mean, when I when when we get them on the air, and we do them, people go, "There goes Bell again, cracked as can be." And then about a week or two weeks later, it hits the mainstream press, and people go, "Oh..."
+But that's okay. You know, I mean, when I when we get them on the air, and we do them, people go, "There goes Bell again, cracked as can be." And then about a week or two weeks later, it hits the mainstream press, and people go, "Oh..."
 
 [00:53:25] Caller 13 (Pete):  
 Oh yeah, like Tom Leica, he really cracked me up with a with a meteor, with a comet. I had two things I wanted to to make a statement about. Yes, your parts of the alleged UFO you received. Have you thought about carbon dating?
@@ -1003,7 +1003,7 @@ How are you?
 Fine. How are you?
 
 [01:00:11] Art Bell:  
-Great. Where Where are you calling from?
+Great. Where are you calling from?
 
 [01:00:13] Caller 15 (Laurie):  
 This is Laurie. I'm calling from Olathe, Kansas.
@@ -1752,7 +1752,7 @@ I have got you.
 Well, that's for you. You pronounce it correctly. This is for all you other people out there. But hey, I got a Chupatina sighting.
 
 [01:38:52] Art Bell:  
-Call toll free 1-800-618-8255. Yeah. Well, you you know I won't air that kind of thing, so why do you bother?
+Call toll free 1-800-618-8255. Yeah. Well, you know I won't air that kind of thing, so why do you bother?
 
 [01:39:02] Caller 26 (War Dancer 492):  
 Oh no, I mean just just take be a psychophant.

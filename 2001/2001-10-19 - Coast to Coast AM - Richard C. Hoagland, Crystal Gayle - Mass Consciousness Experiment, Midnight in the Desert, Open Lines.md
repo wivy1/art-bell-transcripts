@@ -2392,7 +2392,7 @@ But I'm also riveted and fascinated at the same time.
 Right. So I just thought I'd throw that out there and see what you thought about that theory.
 
 [02:45:28] Art Bell:  
-I-I appreciate it.
+I appreciate it.
 
 [02:45:30] Caller 34 (Tony):  
 Okay.
