@@ -736,10 +736,10 @@ Art, are you looking, by the way, at the?
 Yes, I have a question. Sure, Rick in Washington, Illinois. Please let the audience know that Hebrew is read from right to left.
 
 [01:40:44] Michael Heiser:  
-That is correct. Correct. Okay.
+That is correct. Correct.
 
 [01:40:47] Art Bell:  
-I just people who are going to the page, I think, should understand that.
+Okay. I just people who are going to the page, I think, should understand that.
 
 [01:40:52] Michael Heiser:  
 The same scribes who wrote the great- who copied the Great Isaiah Scroll used the same spelling conventions as the one who did Isaiah B, which is far less complete. Isaiah, the great Isaiah scroll, is the one that I took the example from, and that is within the Masoretic tradition. Well, is your contention that we're not talking about different text families? We're not talking about word disagreements between text families. We're talking about letter differences, which is crucial for the code. And I think that the Dead Sea Scrolls, particularly this example, is completely undermining the point.
@@ -1409,7 +1409,7 @@ That's the most difficult example.
 How does the Dead Sea Scroll Jeremiah manuscript compare with the Septuagint?
 
 [02:48:03] Michael Heiser:  
-Most of the time, this is a generalization. Now, most of the time, the Dead Sea Scroll material agrees with the Septuagint. Okay, you know, obviously, I just said most of the time. For instance, in Isaiah 53, though, I think the Masoretic text, where it disagrees with the Septuagint, I would, you know, go with the Masoretic readings on on just text critical study principles. But this is a generalization. Most of the time, the Septuagint will side with the Dead Sea Scroll material, and there are places in Samuel that were complete gibberish, you know, in the Masoretic text, and people had to guess, you know, what the meanings were, and then when the Dead Sea Scrolls were found, they validated the Septuagint readings, and new and translators were able to, you know, put that in and produce better translations. And you know, I kidded a while ago about there being too many English translations. Actually, this is a worthwhile work because people are just struggling with this, and Bible believers are really trying to make the best effort possible to produce the most accurate text in terms of meaning that they possibly can. And these guys are committed. Some of them devote their whole lives to this.
+Most of the time, this is a generalization. Now, most of the time, the Dead Sea Scroll material agrees with the Septuagint. Okay, you know, obviously, I just said most of the time. For instance, in Isaiah 53, though, I think the Masoretic text, where it disagrees with the Septuagint, I would, you know, go with the Masoretic readings on just text critical study principles. But this is a generalization. Most of the time, the Septuagint will side with the Dead Sea Scroll material, and there are places in Samuel that were complete gibberish, you know, in the Masoretic text, and people had to guess, you know, what the meanings were, and then when the Dead Sea Scrolls were found, they validated the Septuagint readings, and new and translators were able to, you know, put that in and produce better translations. And you know, I kidded a while ago about there being too many English translations. Actually, this is a worthwhile work because people are just struggling with this, and Bible believers are really trying to make the best effort possible to produce the most accurate text in terms of meaning that they possibly can. And these guys are committed. Some of them devote their whole lives to this.
 
 [02:49:13] Art Bell:  
 Gentlemen, I have a question, and that is as follows: You said that the Bible originates from the inspired word of God received by perhaps several many, right? Forty some guy. Yeah, forty. All right. Yeah. I you know I get letters in the mail all the time, and email that purports to be the inspired word of God. Laugh as you will.

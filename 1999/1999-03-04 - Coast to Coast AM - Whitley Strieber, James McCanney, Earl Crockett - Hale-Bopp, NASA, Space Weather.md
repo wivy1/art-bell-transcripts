@@ -221,7 +221,7 @@ The first answer is yes.
 Yes, yes. That if we were to become aware of what was around the sun right now, NASA would virtually crumble one scandal after another about suppressed information. You agree with that statement?
 
 [00:14:19] James McCanney:  
-Oh, absolutely. And in fact, I, I'm amazed they've kept the bottle on this long. They have kept the cork on this one for 20 years.
+Oh, absolutely. And in fact, I'm amazed they've kept the bottle on this long. They have kept the cork on this one for 20 years.
 
 [00:14:27] Art Bell:  
 Kept the cork on what, guys? Yeah. Now we were discussing comets, but let's get- cut to the chase here. Kept the cork on what?

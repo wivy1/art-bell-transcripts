@@ -35,7 +35,7 @@ In other words, so you're going to nail it right down to the exact time, the day
 And I'm going to nail it in the morning, in the morning here in Las Vegas.
 
 [00:04:48] Art Bell:  
-Is this going to is is this going to be a daytime or nighttime site? I mean,
+Is this going to be a daytime or nighttime site? I mean,
 
 [00:04:53] The Amazing Kreskin:  
 Nighttime. That's the concern.

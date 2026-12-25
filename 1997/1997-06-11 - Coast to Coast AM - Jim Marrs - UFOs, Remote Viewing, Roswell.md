@@ -1660,11 +1660,14 @@ Yeah, but still, in all, I'm set loose. I mean, nobody's come after me yet.
 [02:40:52] Jim Marrs:  
 That's true.
 
-[02:40:52] Art Bell:  
+[02:40:52] Jim Marrs:  
 And I
 
 [02:40:53] Jim Marrs:  
-I wrote this book and it got published so far,
+I wrote this book and it got published.
+
+[02:40:56] Art Bell:  
+So far.
 
 [02:40:58] Art Bell:  
 And yet the mass media, as led by the networks and I'll say it, the Associated Press.

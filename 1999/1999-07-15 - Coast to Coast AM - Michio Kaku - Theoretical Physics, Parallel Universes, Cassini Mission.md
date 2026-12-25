@@ -542,7 +542,7 @@ Yet you're saying it's possible that before our time, our bubble could burst.
 Well, not burst, but it could recollapse. However, the latest data shows that it's not recollapsing; it's accelerating. It's going even faster toward near absolute zero.
 
 [00:39:43] Art Bell:  
-Is is that good or bad?
+Is that good or bad?
 
 [00:39:45] Michio Kaku:  
 That's bad because it means that it's going to be very cold in the future. But like I say, if there are these threads, wormholes, tubes, like a subway system, that allows you to connect between these different holes, then ultimately, the unified field theory will be our lifeboat. It'll be our lifeboat by which we will simply leave our physical universe to another one which is warmer. Now, of course, this is all in theory, but the theory does allow for the possibility that intelligent life does not have to die when the universe dies.

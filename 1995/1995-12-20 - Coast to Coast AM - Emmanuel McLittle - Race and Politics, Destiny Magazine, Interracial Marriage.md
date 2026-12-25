@@ -928,7 +928,7 @@ Well, that's what I, you see.
 The East is full of people.
 
 [01:19:22] Art Bell:  
-You you see though, I'm running the show.
+You see though, I'm running the show.
 
 [01:19:24] Emmanuel McLittle:  
 You're
@@ -937,7 +937,7 @@ You're
 The one looking. I'm not looking.
 
 [01:19:26] Art Bell:  
-You're you're absolutely right. I'm running the show, and so I'm seeking people from Detroit, not for what you call contrast, but I thought rather to let you talk with the people from the exact same area that you came from, so that for what I presume to be the same reason that you publish Destiny Magazine,
+You're absolutely right. I'm running the show, and so I'm seeking people from Detroit, not for what you call contrast, but I thought rather to let you talk with the people from the exact same area that you came from, so that for what I presume to be the same reason that you publish Destiny Magazine,
 
 [01:19:48] Emmanuel McLittle:  
 Which is in every state of the union.

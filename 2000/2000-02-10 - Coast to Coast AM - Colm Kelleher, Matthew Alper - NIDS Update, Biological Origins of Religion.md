@@ -1134,10 +1134,10 @@ Right.
 Not real.
 
 [01:38:37] Matthew Alper:  
-A misperception, an inherited misperception. All
+A misperception, an inherited misperception.
 
 [01:38:40] Art Bell:  
-Right.
+All right.
 
 [01:41:22] Art Bell:  
 Matthew Alper is here with hard logic, and you know I would think that anybody who is a religious person, deeply religious, would not be afraid of what Matthew is saying. In fact, would read it, digest it, and come back at it with the same kind of logic that he expresses in his arguments. Those who are not afraid would do that. I realize that that that may cut out a large percentage of the population, but that's that's what I think people who are not afraid would do. Wouldn't you? Okay, Matthew Alper's book is called The God Part of the Brain, and if you are angry and you don't buy the book, then you're chicken. You know that's really what I think. I think that the real thinking people out there, the real people who would test what they think they believe, would read this book. You can get it now, finally, at `Amazon.com` and in you know the major bookstores and stuff like that. `Amazon.com` is a good deal because they give you thirty percent off, and you should buy quickly from them because I don't know how long they're going to be around. They're going to go broke given those kind of prices. You can also get my book, by the way, The Coming Global Superstorm in the same place at the same discount. That's Art Bell, me, and Whitley Strieber. That's another book you should read. Now I have a rule on my program. I've had it for 14 years of doing this program. People calling are not allowed to quote scripture. That's a hard, fast rule on this program. However, I'm the host of this program, and I can break it. And I have, on occasion, done so, and I'm about to do it again, for Matthew's sake. So, here it comes, Matthew. You ready?
@@ -1518,10 +1518,10 @@ He was singing about what he wanted, you know, and that's exactly what Marx want
 Yes, I'm a strict Darwinist.
 
 [02:12:07] Caller 2:  
-Are you aware of the many credentialed scientists who are attacking Darwinism on scientific ground? For instance, Dembski and Michael Denton, and particularly Michael Behe. Have you read those books, Darwin's Black Box? Have you read it, sir? There
+Are you aware of the many credentialed scientists who are attacking Darwinism on scientific ground? For instance, Dembski and Michael Denton, and particularly Michael Behe. Have you read those books, Darwin's Black Box? Have you read it, sir?
 
 [02:12:22] Matthew Alper:  
-Are there are so many scientists out there who are whose ideas are adulterated by their spiritual function. As a matter of fact, while we took the last commercial break, a friend of mine faxed me a letter showing me an article from Scientific American, which which said that of 90 percent of scientists, of I mean, of scientists that were polled, 90 percent were shown to believe in a higher power. Ten percent were atheists. In the article, it said reflected basically the standard of any human population.
+There are there are so many scientists out there who are whose ideas are adulterated by their spiritual function. As a matter of fact, while we took the last commercial break, a friend of mine faxed me a letter showing me an article from Scientific American, which which said that of 90 percent of scientists, of I mean, of scientists that were polled, 90 percent were shown to believe in a higher power. Ten percent were atheists. In the article, it said reflected basically the standard of any human population.
 
 [02:12:56] Caller 2:  
 Well, that's true. But I asked you if if you do believe that Michael Behe wrote that book on religious grounds? Actually, it's very it's very scientific and factual. Have you read it, sir?

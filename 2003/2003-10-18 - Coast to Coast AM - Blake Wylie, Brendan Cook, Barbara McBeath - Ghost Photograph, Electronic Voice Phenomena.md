@@ -26,10 +26,10 @@ Well, it's truly an honor to talk to you also.
 I thank you. Now tell me about this photograph.
 
 [00:17:16] Blake Wylie:  
-Well, this photograph was given to me by a couple of friends of mine. They have a relative, an elderly lady. She's in her 80s. She gets around
+Well, this photograph was given to me by a couple of friends of mine. They have a relative, an elderly lady. She's in her 80s. She gets around essentially.
 
 [00:17:31] Art Bell:  
-Essentially. So, in other words, it came from the fam- from a family member.
+So, in other words, it came from a family member.
 
 [00:17:34] Blake Wylie:  
 Yes, that's correct.

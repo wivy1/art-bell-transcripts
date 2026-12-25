@@ -266,10 +266,10 @@ Okay,
 It would provide a reflection.
 
 [00:35:33] Art Bell:  
-It sure would. It sure would. I've got
+It sure would. It sure would. I've got it.
 
 [00:35:35] Peter Davenport:  
-It. And we would listen for that reflected signal. It would be very weak, but you, as a ham,
+And we would listen for that reflected signal. It would be very weak, but you, as a ham,
 
 [00:35:42] Art Bell:  
 Oh yes, I get it.

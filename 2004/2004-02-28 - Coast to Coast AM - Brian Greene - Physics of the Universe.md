@@ -156,10 +156,10 @@ And I was just wondering if you had heard anything about an asteroid that's supp
 Passed between the Earth and the Moon.
 
 [00:31:18] Caller 4 (Sean):  
-Yeah, that's what the news
+Yeah, that's what the news says.
 
 [00:31:19] Art Bell:  
-Says. As as in missing Earth.
+As in missing Earth.
 
 [00:31:22] Caller 4 (Sean):  
 They don't know. I vaguely not certain on it.
@@ -573,7 +573,7 @@ Huh? We have a little noise on this phone line, Doctor. Are you hearing that?
 I am, in fact, yes.
 
 [00:48:58] Art Bell:  
-You know what? Let me let me redial you.
+You know what? Let me redial you.
 
 [00:49:02] Brian Greene:  
 Okay.
@@ -1442,7 +1442,7 @@ Yes. I would agree with that.
 You would?
 
 [01:57:33] Brian Greene:  
-There are there are some wonderful experiments that go back to Einstein himself.
+There are some wonderful experiments that go back to Einstein himself.
 
 [01:57:38] Art Bell:  
 Well, why without a wormhole or some something else that you, as a physicist, could explain, can this be?
@@ -1591,7 +1591,7 @@ Yes,
 I am willing to be proven wrong.
 
 [02:04:35] Art Bell:  
-Have you have you attempted to inquire enough to prove yourself wrong?
+Have you attempted to inquire enough to prove yourself wrong?
 
 [02:04:40] Brian Greene:  
 Not myself. But there are people who I trust who have. For instance, maybe a fellow who you don't like very much, but the Amazing Randi.

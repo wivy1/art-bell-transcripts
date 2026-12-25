@@ -1461,7 +1461,7 @@ All right.
 Thank you very much.
 
 [01:22:04] Art Bell:  
-Thank you, Ann, and and good night. Thanks for staying up so late.
+Thank you, Ann, and good night. Thanks for staying up so late.
 
 [01:22:07] Ann N. Martin:  
 That's all right.

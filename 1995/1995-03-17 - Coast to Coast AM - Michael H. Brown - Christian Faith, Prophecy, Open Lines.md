@@ -198,10 +198,10 @@ This time I was told to say, "Vanish," and, and I, you know, I woke up. I rememb
 And I think it was the very next day I went to see a sister of mine, and- in Stamford, Connecticut, and my mother had been by there recently visiting. And she said, "Ma left you something. I'm staring at it right now." I said, "What's that?" And she went upstairs in her condominium and came back down with a statue of the Archangel Michael. And that was kind of at the beginning of my conversion. I started to- going to church again quick.
 
 [00:17:47] Art Bell:  
-I see. I can understand that. My gosh, what an experience. It, it- I'm recalling, Michael, and again, I'm not Catholic, but the beginning of the the genre of the movies was The Exorcist. No movie ever scared me as much as The Exorcist, and I guess it was because it involved the church and it all seemed so very real. So I've got a question for you: Do those things go on?
+I see. I can understand that. My gosh, what an experience. It, it- I'm recalling, Michael, and again, I'm not Catholic, but the beginning of the genre of the movies was The Exorcist. No movie ever scared me as much as The Exorcist, and I guess it was because it involved the church and it all seemed so very real. So I've got a question for you: Do those things go on?
 
 [00:18:19] Michael H. Brown:  
-Yes, yes, but with greater frequency than the movie indicates, and with better success. There are definitely cases of- there are many, many thousands of cases of demonic possession, but most of the cases, of course, are not quite as as dramatic as that. But there are. I have talked to priests, including one from Los Angeles area, who who have been involved in exorcisms that are that are literally, literally as dramatic as some of the parts of the of the movie.
+Yes, yes, but with greater frequency than the movie indicates, and with better success. There are definitely cases of- there are many, many thousands of cases of demonic possession, but most of the cases, of course, are not quite as as dramatic as that. But there are. I have talked to priests, including one from Los Angeles area, who who have been involved in exorcisms that are that are literally, literally as dramatic as some of the parts of the movie.
 
 Not that the head twists around in the back, and not that there's pea soup flying across your movie screen, but certainly physical manifestations of levitation and just tremendously, in some cases, gruesome phenomena that occurs. But like I said, they get rid of these spirits, whereas the movie kind of displayed the devil is more powerful than the force of good.
 
@@ -266,7 +266,7 @@ Well, a lot of people cling to it, Michael.
 [00:26:16] Michael H. Brown:  
 I know they do, and I I wouldn't cling to any dates, but I and that goes for any realm. I don't believe too much in radiocarbon dating anymore.
 
-I saw a case. I went to interview Richard Leakey, who's probably the foremost fossil hunter in history, and and indeed one of the major scientists on the face of the planet Earth. And he had a famous discovery called Skull 1470 that made the cover of Time magazine. And then a short while later, he said, "Oops, we were off by a few hundred thousand years or so." And of course, that didn't make the cover of Time magazine.
+I saw a case. I went to interview Richard Leakey, who's probably the foremost fossil hunter in history, and indeed one of the major scientists on the face of the planet Earth. And he had a famous discovery called Skull 1470 that made the cover of Time magazine. And then a short while later, he said, "Oops, we were off by a few hundred thousand years or so." And of course, that didn't make the cover of Time magazine.
 
 But I I'm very skeptical when they try to say something is 1,000,000 years old or 200,000 years old.
 
@@ -288,7 +288,7 @@ And just a lot of bizarre events going on that I think are leading up to some ty
 All right, what what does The Final Hour mean?
 
 [00:28:17] Michael H. Brown:  
-The Final Hour is, talks about the final hour of of our era, and what I say in the book, I report on various prophecies from around the world, a lot of them coming from the Catholic realm, including apparitions and alleged apparitions of the Virgin Mary.
+The Final Hour is, talks about the final hour of our era, and what I say in the book, I report on various prophecies from around the world, a lot of them coming from the Catholic realm, including apparitions and alleged apparitions of the Virgin Mary.
 
 [00:28:38] Art Bell:  
 That's right.

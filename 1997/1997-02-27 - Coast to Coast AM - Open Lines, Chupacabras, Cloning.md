@@ -1130,7 +1130,7 @@ Is this Art?
 [01:28:22] Art Bell:  
 Yes.
 
-I'm. I'm the only one here.
+I'm the only one here.
 
 [01:28:25] Caller 15:  
 Are you kidding me?

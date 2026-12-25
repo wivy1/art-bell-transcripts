@@ -684,7 +684,7 @@ All right, thank you.
 Here I am. Just quick question. Couple quick questions for Ted. Ted, what is your relationship with your local bishop or local Catholic community?
 
 [01:05:30] Ted Flynn:  
-One, we just happen to have a a magazine that is printed quarterly. They know we're here, but you know, we're one. We're in a county with about seven hundred thousand people.
+One, we just happen to have a magazine that is printed quarterly. They know we're here, but you know, we're one. We're in a county with about seven hundred thousand people.
 
 [01:05:44] Caller 4 (Richard):  
 Are you- are you in the mainstream Roman Catholic Church, or you in one of the fringe groups?
@@ -805,7 +805,7 @@ It's the quickening.
 That's exactly what. It's the birth pangs of Matthew 24. The birth pangs before the second coming. It's the birth pangs.
 
 [01:14:26] Art Bell:  
-Ted, we've got to go. I I don't know how to thank you. It's eerie, what you've had to say in in view of many of the people that I've had on this program from all callings. I'm telling you, what you're saying is eerie. Ted, it's been a pleasure. I hope I hope you sell a billion books. Thank you very much, and we'll have you back again, Ted.
+Ted, we've got to go. I I don't know how to thank you. It's eerie, what you've had to say in view of many of the people that I've had on this program from all callings. I'm telling you, what you're saying is eerie. Ted, it's been a pleasure. I hope I hope you sell a billion books. Thank you very much, and we'll have you back again, Ted.
 
 [01:14:52] Ted Flynn:  
 Well, listen, thank you very much. I enjoyed it.

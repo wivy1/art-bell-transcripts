@@ -398,7 +398,7 @@ Well, number one, sir, it was the Air Force, not the Army.
 Well, the Air Force. I'm just excited. You know what I'm saying? That I even got through. I've been calling for months and months. You know.
 
 [00:42:54] Art Bell:  
-Well, I, you know, why they would do the whole thing? Thank you. That was so dumb. I can't possibly answer it for you. But I can tell you that that it was one of the funniest things I ever saw. We'll be right back.
+Well, I, you know, why they would do the whole thing? Thank you. That was so dumb. I can't possibly answer it for you. But I can tell you that it was one of the funniest things I ever saw. We'll be right back.
 
 [00:44:54] Art Bell:  
 What do you think we're talking about? We're talking about the Air Force's news conference. Poor Colonel Haynes sent out to do the impossible Mission and Roswell in general, as you might imagine, I had a guest scheduled, but it would have been a disservice to have her on when so many of you out there would want to talk about the weirdness of the day. And man, it was weird. Anybody out there see the news conference? I, yo yo yo, in Atlanta. Anybody listening at CNN? I want permission to replay the entire news conference on the air. I think the audience has a right to hear it. It occurred midday, and I think either CNN should reschedule that news conference for tonight. As a matter of fact, you know what? I should monitor CNN just in case they do exactly that, and it is possible that they will. So I'm going to do exactly that. I'm going to monitor CNN, see what it is that they're doing. Maybe they will choose to replay it. Anyway, coming up in a moment, it's going to be mainly open lines. But I've got Richard C. Hoagland on the line. He saw the news conference. He's got some news on Pathfinder, and there's a lot of interesting stuff going on down there in Phoenix. So we'll get an update in a moment.
@@ -1235,7 +1235,7 @@ Really '90s.
 Really '90s. Yeah, I mean the time we're in now.
 
 [01:43:32] Caller 17:  
-Well, like you said, that that press conference, from what you said, would have been a great one.
+Well, like you said, that press conference, from what you said, would have been a great one.
 
 [01:43:38] Art Bell:  
 Gee,
@@ -1642,7 +1642,7 @@ Mm-hmm.
 Good signal.
 
 [02:06:56] Art Bell:  
-Well, twenty is all right. Trouble with twenty meters is it's so damn crowded, and I'm kind of hanging out for when 15 and 10 begin to open back up. That's ham talk about frequencies. So, one of these days, when things get better on the higher bands, you'll see me up there. I used to favor 10 meters a lot, and I'm waiting for it to open back up again. All right. So that that news conference is now underway on C-SPAN 2. At the very least, you've got to get there and roll a tape. It is historic. Trust me, you'll want to keep it. West of the Rockies, you're on the air.
+Well, twenty is all right. Trouble with twenty meters is it's so damn crowded, and I'm kind of hanging out for when 15 and 10 begin to open back up. That's ham talk about frequencies. So, one of these days, when things get better on the higher bands, you'll see me up there. I used to favor 10 meters a lot, and I'm waiting for it to open back up again. All right. So that news conference is now underway on C-SPAN 2. At the very least, you've got to get there and roll a tape. It is historic. Trust me, you'll want to keep it. West of the Rockies, you're on the air.
 
 [02:07:34] Caller 25 (Juanita):  
 Hi, Art. It's Juanita from North Vancouver, British Columbia.

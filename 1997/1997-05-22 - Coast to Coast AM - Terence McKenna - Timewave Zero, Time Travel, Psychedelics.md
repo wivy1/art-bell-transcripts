@@ -200,10 +200,10 @@ I do.
 I didn't know when I calculated this date that it was the same end date as the Mayan calendar to the day.
 
 [00:27:09] Art Bell:  
-Oh my! Let me ask you this, Terence. What did you input to your database for this computer program? In other words, what did
+Oh my! Let me ask you this, Terence. What did you input to your database for this computer program?
 
 [00:27:22] Terence McKenna:  
-I start with?
+In other words, what did I start with?
 
 [00:27:23] Art Bell:  
 Yeah, yeah, yes.

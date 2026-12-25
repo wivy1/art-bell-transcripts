@@ -1762,7 +1762,7 @@ And if I well, does it really? In other words, if I were to bring you Kobe beef,
 Of course not. Animals have rights, and animals have inherent interests, and animals, like human beings, deserve not to be eaten. The reality is that, you know, going back to the concept of democracy that I started on earlier, it's a concept of the social contract. Again, you have the right to swing your fist, but that right is limited. You have limits on your rights wherever they conflict with the rights of others to be free from, for example, being hit by your fist. And what we're saying is that animals also have a right to be free from exploitation at the hands of human beings, and that includes slaughterhouses, and that includes factory farms, and circuses, and rodeos, and laboratories. We extend this basic right to all human beings, and we should also be extending this basic right to all beings who have interests, and certainly at the very least, we know that biologically, physiologically, mammals, birds, and fish all have biologically and physiologically the same pain response mechanisms that human beings do, and they therefore have the same right not to be eaten.
 
 [01:48:00] Art Bell:  
-So you- You don't even eat fish?
+So you don't even eat fish?
 
 [01:48:03] Bruce Friedrich:  
 No, no, fish don't scream out in pain.

@@ -1500,7 +1500,7 @@ So, you kind of connected.
 He seems to be a Doogie Howser of physics. He started. What did he say? Fourteen. Yeah.
 
 [01:32:28] Art Bell:  
-Yeah, very, very interesting person, and and I'm going to be a while digesting this, and I may well have him back on the air again. I've got to think about it.
+Yeah, very, very interesting person, and I'm going to be a while digesting this, and I may well have him back on the air again. I've got to think about it.
 
 [01:32:36] Caller 7:  
 Nice to have him for a relative.
@@ -1548,7 +1548,7 @@ Yeah, yeah, yeah. That figures.
 Oh, what do you mean, "that figures"?
 
 [01:34:17] Art Bell:  
-Well, I I mean it figures. You like people who are pretty far out, and I I kind of do too. But I'm going to remain thoughtful about the doctor for a while.
+Well, I I mean it figures. You like people who are pretty far out, and I kind of do too. But I'm going to remain thoughtful about the doctor for a while.
 
 [01:34:27] Caller 8:  
 So much to say.
@@ -1644,7 +1644,7 @@ I love that song.
 Well, dance around.
 
 [01:35:46] Art Bell:  
-Yeah, I I can sort of picture you dancing to this actually.
+Yeah, I can sort of picture you dancing to this actually.
 
 [01:35:51] Caller 8:  
 I do.
@@ -1779,7 +1779,7 @@ As not easily discernible, or as crazy.
 He didn't sound crazy at all, Art. Really, a little maybe on the fringe, but we've heard that before.
 
 [01:39:07] Art Bell:  
-Well, I live on the fringe. I I don't have a problem with that.
+Well, I live on the fringe. I don't have a problem with that.
 
 [01:39:10] Caller 9 (Tim):  
 Yeah, but I I hope you give him give him another try here. I hope we hear from him again and

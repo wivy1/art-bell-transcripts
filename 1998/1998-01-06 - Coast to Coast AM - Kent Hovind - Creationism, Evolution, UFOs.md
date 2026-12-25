@@ -443,7 +443,7 @@ No, that's right. It doesn't.
 Evolution does not become scientific by association. It's true. It's thoroughly mixed in our curriculum, and that's the fault of the educators in the last hundred years who've allowed this to happen. But that still doesn't make it science. They might want it to be, and they might loudly proclaim that it is. But all they're, you know, telling the lie long enough and loud enough and often enough, like Hitler said, you know, might make the people believe it, but it doesn't make it true.
 
 [00:38:16] Art Bell:  
-What should be presented to our high school students? Creation as a theory, evolution as a theory, creation as the way it really happened, evolution. I mean, how should it be presented? What, what, what sort of? If you were in a position to lay down the curriculum yourself, how would it be laid out?
+What should be presented to our high school students? Creation as a theory, evolution as a theory, creation as the way it really happened, evolution. I mean, how should it be presented? What sort of? If you were in a position to lay down the curriculum yourself, how would it be laid out?
 
 [00:38:39] Kent Hovind:  
 Well, I guess I would examine a much bigger question first. You know, should we even have public schools? Well, if you start there, the problem is solved. According to the Tenth Amendment to our Constitution, they shouldn't even exist. Every state should run their own schools.

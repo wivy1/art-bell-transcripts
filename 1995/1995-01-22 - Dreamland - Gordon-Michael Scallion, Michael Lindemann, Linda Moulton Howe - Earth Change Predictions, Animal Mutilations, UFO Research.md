@@ -792,7 +792,7 @@ Yeah.
 And it's a risky business, don't you know? And invites a lot of ridicule, and I get it, and I let it just sort of drop off of me. I I don't mind it. I'm willing to take the heat because I think this is a very very important. These are important areas to investigate. It's an important part of our humanity, and I won't turn my back on it. And I know you have not.
 
 [01:21:30] Michael Lindemann:  
-Well, I know you won't turn your back on it. I commend you totally for the the amount of attention you've given it and the platform you give people like Linda Moulton Howe and myself and others to to talk about this. I mean, the reach of your program is certainly a testament not only to your own dedication but also to the fact that out there in the world there are lots of people, Art, who already have made up their mind this is important. That's the good part. That's the good sign.
+Well, I know you won't turn your back on it. I commend you totally for the the amount of attention you've given it and the platform you give people like Linda Moulton Howe and myself and others to talk about this. I mean, the reach of your program is certainly a testament not only to your own dedication but also to the fact that out there in the world there are lots of people, Art, who already have made up their mind this is important. That's the good part. That's the good sign.
 
 But on the other side, there are people taking risks. More and more people taking risks, and some of them run afoul of of you know the sort of the status quo, the the inertia that says this is still nonsense. Leave it alone; it'll go away. We have an example.
 
