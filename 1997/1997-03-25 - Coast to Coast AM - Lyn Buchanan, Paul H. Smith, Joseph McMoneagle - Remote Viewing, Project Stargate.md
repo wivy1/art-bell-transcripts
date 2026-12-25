@@ -1106,7 +1106,7 @@ Not yet. Although I do plan to have a website up fairly soon.
 So
 
 [02:06:25] Paul H. Smith:  
-There is some information on Lyn's website about my my company, but that's about the extent of it right now.
+There is some information on Lyn's website about my company, but that's about the extent of it right now.
 
 [02:06:31] Lyn Buchanan:  
 And Paul is beginning to teach too, so he may want to give people his his number where he can be contacted. Or,

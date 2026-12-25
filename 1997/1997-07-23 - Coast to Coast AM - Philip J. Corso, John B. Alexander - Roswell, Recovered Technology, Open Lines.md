@@ -2905,7 +2905,7 @@ I must have it.
 Priority mail. Yeah. Anyway, want to say good morning to you and enjoy all your shows and
 
 [03:20:30] Art Bell:  
-Thank you. What what you're actually going to get to do is what we call the honors.
+Thank you. What you're actually going to get to do is what we call the honors.
 
 [03:20:34] Caller 24 (Richard):  
 I get the honors tonight.
