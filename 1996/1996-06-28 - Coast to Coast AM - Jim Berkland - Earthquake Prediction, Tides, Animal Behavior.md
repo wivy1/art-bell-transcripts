@@ -2953,7 +2953,7 @@ All right, Jim, hold on. Jim Berkland is my guest. He'll be right back.
 None other like it. Wide open talk radio in the middle of the night that is not your granddad's talk radio. I guess that's one way to put it. Well, you wanted Jim Berkland, so we have had a Jim Berkland fiesta tonight is what we've had. Jim, you've really been a trooper to stay with us this long. Do you normally stay up late at night?
 
 [03:00:22] Jim Berkland:  
-Yes, but and then usually I go to sleep with an earplug in my ear to tune to your your program.
+Yes, but and then usually I go to sleep with an earplug in my ear to tune to your program.
 
 [03:00:29] Art Bell:  
 Oh, you do. So you're a listener. Well, that's cool. Listen, here's something from down in San Diego. An observation. This afternoon, I was down at the beach at La Jolla, San Diego area, very exclusive, I might add, and witnessed several sea lions coming in close to the beach, which was crowded with people. One seal came up out of the water amidst a group of people, stayed on the sand even after the children and adults formed a ring around it. The seal's behavior was very odd, very out of place, and I've not seen this occurring here before. Even though I've been around these coastal waters all my life, also there were no gulls flying in the area. Oh, it was a notable absence. Also very curious. Is this a possible precursor to the big one? Kurt in Encinitas.
@@ -3418,4 +3418,4 @@ All right, my friend, that's it. We're out of time. Jim Berkland, what a pleasur
 Good night, America.
 
 [03:20:36] Art Bell:  
-Oh boy, you you are a listener, Jim. Good night, thank you. That's Jim Berkland. I'm Art Bell. This is Coast to Coast AM. Thank you all. Good night, America.
+Oh boy, you are a listener, Jim. Good night, thank you. That's Jim Berkland. I'm Art Bell. This is Coast to Coast AM. Thank you all. Good night, America.
