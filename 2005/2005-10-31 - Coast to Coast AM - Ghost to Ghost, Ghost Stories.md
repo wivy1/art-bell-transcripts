@@ -1423,7 +1423,7 @@ That's right. I believe the last show was Star Trek, and then they would do that
 Okay, so I remember all that. Yes,
 
 [01:23:12] Caller 16 (Murray):  
-Yeah, those old days. So white noise had come on through the little television. It was probably a fourteen inch TV.
+Yeah, those old days. So white noise had come on through the little television. It was probably a 14-inch TV.
 
 [01:23:19] Art Bell:  
 That's right.

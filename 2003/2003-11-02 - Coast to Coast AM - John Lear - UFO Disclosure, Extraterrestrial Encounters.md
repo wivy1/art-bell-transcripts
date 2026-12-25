@@ -254,7 +254,7 @@ How close were you allowed to get?
 About 10 miles.
 
 [00:36:27] Art Bell:  
-10 miles. So you were how far inside that ten mile point?
+10 miles. So you were how far inside that 10-mile point?
 
 [00:36:32] John Lear:  
 I think we were about 10 miles away. We hadn't even come near the security gate. That's way up in the you know in the ridge there.

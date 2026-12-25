@@ -3190,7 +3190,7 @@ Hi, this is Kurt from San Diego.
 Hi, Kurt.
 
 [03:11:31] Caller 47 (Kurt):  
-I think a lot of times when you hang up on us, it's like because of the seven second delay or whatever. You probably do say thanks for the call, but we only hear you cut us off.
+I think a lot of times when you hang up on us, it's like because of the 7-second delay or whatever. You probably do say thanks for the call, but we only hear you cut us off.
 
 [03:11:41] Art Bell:  
 That may be.

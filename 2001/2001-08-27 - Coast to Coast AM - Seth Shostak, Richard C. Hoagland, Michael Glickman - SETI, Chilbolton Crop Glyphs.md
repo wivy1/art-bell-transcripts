@@ -32,7 +32,7 @@ Well, it actually is mostly used for receiving, but it isn't the case that this 
 Was it that transmitter they used to send this signal?
 
 [00:02:24] Seth Shostak:  
-It was. They didn't bring in a special transmitter just for this three minute little demonstration.
+It was. They didn't bring in a special transmitter just for this 3-minute little demonstration.
 
 [00:02:28] Art Bell:  
 Uh huh.

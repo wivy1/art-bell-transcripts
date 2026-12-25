@@ -2464,7 +2464,7 @@ Oh yeah, there's- In fact, the original line is still down there. I have just be
 How much weight is on it?
 
 [02:49:53] Mel Waters:  
-There's a one pound weight at the bottom of it.
+There's a 1-pound weight at the bottom of it.
 
 [02:49:55] Art Bell:  
 One pound weight.

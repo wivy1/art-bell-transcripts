@@ -536,7 +536,7 @@ Oh, you know we use those words kind of glibly, time travel. But one of the craz
 
 So if you want to go to Zeta Reticuli, 37 light years away, at 99.9% of the speed of light, it would only take 20 months pilot time.
 
-Now, if you crank up the engine and go, you know, put her in sixth gear and go 99.99% of the speed of light, it will only take six months pilot time.
+Now, if you crank up the engine and go, you know, put her in sixth gear and go 99.99% of the speed of light, it will only take 6 months pilot time.
 
 [01:00:11] Art Bell:  
 Now, does that does that include acceleration and deceleration?

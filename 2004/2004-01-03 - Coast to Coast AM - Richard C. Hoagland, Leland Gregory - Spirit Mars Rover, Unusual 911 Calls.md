@@ -2495,7 +2495,7 @@ Number twelve. I don't really know how to explain this one, other than it's an a
 Oh.
 
 [01:46:59] Leland Gregory:  
-And if you do think about, if you are thinking about getting a five foot python as a gift, listen to this video, this audio clip first.
+And if you do think about, if you are thinking about getting a 5-foot python as a gift, listen to this video, this audio clip first.
 
 [01:47:07] Art Bell:  
 There we go.

@@ -4078,7 +4078,7 @@ Hello, this is Larry from the Midwest. Hello.
 Hello.
 
 [02:48:13] Caller 162 (Larry):  
-If you come down to Arkansas, you'll win one of these free gifts: a new car, a new house, a big screen TV, or a 35 millimeter camera.
+If you come down to Arkansas, you'll win one of these free gifts: a new car, a new house, a big screen TV, or a 35-millimeter camera.
 
 [02:48:23] Art Bell:  
 That's an invitation. Wild card line, you're on the air.

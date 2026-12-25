@@ -433,13 +433,13 @@ Okay. Now if you take
 We have so much time, so you've got to rush.
 
 [00:39:02] Caller 5:  
-Yes, you stick it in a one foot pyramid.
+Yes, you stick it in a 1-foot pyramid.
 
 [00:39:05] Art Bell:  
-In a one foot pyramid, yes.
+In a 1-foot pyramid, yes.
 
 [00:39:05] Caller 5:  
-In a one foot pyramid, one third the distance of the height of the pyramid.
+In a 1-foot pyramid, one third the distance of the height of the pyramid.
 
 [00:39:09] Art Bell:  
 Yeah.

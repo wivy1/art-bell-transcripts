@@ -1043,7 +1043,7 @@ John, can you hold on? I don't want you to get started and then cut off. So
 Okay,
 
 [01:35:44] Art Bell:  
-I'm going to hold you through this two minute break, and we'll come back and let you ask your question. All right.
+I'm going to hold you through this 2-minute break, and we'll come back and let you ask your question. All right.
 
 [01:35:50] Caller 2 (John):  
 That'll be great.
@@ -1055,7 +1055,7 @@ All right. Yeah. Terribly sorry. You know, I don't want somebody to get ten word
 Gentlemen, you're back, and so is John. Thank you for waiting, John. Fire away.
 
 [01:36:36] Caller 2 (John):  
-Yes, sir. Art Bell. I'm about a 20 year listener to the Art Bell Show from the old days.
+Yes, sir. Art Bell. I'm about a 20-year listener to the Art Bell Show from the old days.
 
 [01:36:42] Art Bell:  
 Thank you.

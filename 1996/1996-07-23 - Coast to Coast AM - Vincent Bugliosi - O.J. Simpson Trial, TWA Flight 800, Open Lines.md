@@ -61,7 +61,7 @@ No, he didn't say framed. No, no, absolutely not. No, no. Dominick is partly tru
 So they were afraid of it.
 
 [00:08:08] Vincent Bugliosi:  
-Well, yeah, but but but for the wrong reasons. In the suicide note, Simpson denies guilt too. Also, the 32 minute interrogation of Simpson the day after the murders.
+Well, yeah, but but but for the wrong reasons. In the suicide note, Simpson denies guilt too. Also, the 32-minute interrogation of Simpson the day after the murders.
 
 [00:08:19] Art Bell:  
 Right.

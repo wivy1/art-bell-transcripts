@@ -568,7 +568,7 @@ They want absolutely no publicity. That's part of the reason I'm pleased to have
 Yes, you were both there.
 
 [00:46:38] Peter Davenport:  
-Because it is very difficult to believe. If you would permit me, I would like to play about a 77 second cut.
+Because it is very difficult to believe. If you would permit me, I would like to play about a 77-second cut.
 
 [00:46:48] Art Bell:  
 Absolutely.

@@ -474,7 +474,7 @@ Hi, this is Michael. I'm calling from East Boston, Massachusetts.
 Uh-huh.
 
 [00:46:47] Caller 7 (Michael):  
-I get you on the 50,000 watt power station on WRKO up here.
+I get you on the 50,000-watt power station on WRKO up here.
 
 [00:46:52] George Noory:  
 Oh, it's a great. That entire region's out there is great.

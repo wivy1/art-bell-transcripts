@@ -1812,7 +1812,7 @@ Well, I'm doing great. Actually, I got a chance to meet you at T Town Lakeside a
 Yes.
 
 [02:54:02] Caller 16 (Rudy):  
-Yeah, and I I was listening, and all of a sudden you popped in, and and I realized that seven second delay is pretty significant.
+Yeah, and I I was listening, and all of a sudden you popped in, and and I realized that 7-second delay is pretty significant.
 
 [02:54:09] Art Bell:  
 It's seven seconds, yes.

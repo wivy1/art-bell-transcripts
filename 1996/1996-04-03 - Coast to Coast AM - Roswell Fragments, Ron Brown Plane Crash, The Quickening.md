@@ -2231,7 +2231,7 @@ Oh, I used to. I had a you know what a buddy base is?
 Yes.
 
 [02:37:15] Caller 28 (Rod):  
-I used to have one of those fifty watt kickers.
+I used to have one of those 50-watt kickers.
 
 [02:37:19] Art Bell:  
 Huh.

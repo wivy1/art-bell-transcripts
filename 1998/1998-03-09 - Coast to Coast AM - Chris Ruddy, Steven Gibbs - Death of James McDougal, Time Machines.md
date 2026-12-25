@@ -818,7 +818,7 @@ Well, yeah, the dial step it up a little bit.
 Yeah, to this electromagnet, and that will produce a hell of a magnetic field. There's no question about it. A serious magnetic field.
 
 [00:57:25] Steven Gibbs:  
-Yeah, it's an eight meter electromagnetic field.
+Yeah, it's an 8-meter electromagnetic field.
 
 [00:57:28] Art Bell:  
 Is it really?

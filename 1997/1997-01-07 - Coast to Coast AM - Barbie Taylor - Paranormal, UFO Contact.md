@@ -1622,7 +1622,7 @@ I mean, I just got my first one. The one I haven't even used yet. I tell you wha
 Uh huh.
 
 [02:09:30] Art Bell:  
-I got an adapter for my 35 millimeter camera.
+I got an adapter for my 35-millimeter camera.
 
 [02:09:34] Caller 18 (Stu):  
 Oh.

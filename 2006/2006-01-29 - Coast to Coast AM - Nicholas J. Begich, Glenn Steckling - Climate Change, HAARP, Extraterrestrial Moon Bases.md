@@ -1284,13 +1284,13 @@ Glenn. This is Al, Phoenix, Arizona.
 Oh, Al, good to talk to you.
 
 [02:01:29] Caller 2 (Al):  
-Hi. Just a comment for your listening audience. I have a 10 inch telescope with an Astrovid video camera on the eyepiece.
+Hi. Just a comment for your listening audience. I have a 10-inch telescope with an Astrovid video camera on the eyepiece.
 
 [02:01:40] Art Bell:  
 Are you the guy that?
 
 [02:01:41] Caller 2 (Al):  
-No. The signal goes to a 27 inch television.
+No. The signal goes to a 27-inch television.
 
 [02:01:46] Art Bell:  
 Yes.

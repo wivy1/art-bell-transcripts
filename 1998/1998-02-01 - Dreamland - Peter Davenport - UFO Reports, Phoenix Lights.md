@@ -541,7 +541,7 @@ Okay, that was at a real high hill.
 Mhm.
 
 [00:32:18] Unknown Speaker 8 (recording):  
-Right on the county line there. It was like at a 45 degree angle to the ground.
+Right on the county line there. It was like at a 45-degree angle to the ground.
 
 [00:32:23] Unknown Speaker 4 (recording):  
 Uh huh.

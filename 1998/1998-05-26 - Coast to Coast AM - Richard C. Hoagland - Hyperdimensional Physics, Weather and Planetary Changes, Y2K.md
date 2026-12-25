@@ -314,7 +314,7 @@ All right, fine. And they're claiming that El Nino is the cause. Well, that pale
 Sure.
 
 [00:22:05] Richard C. Hoagland:  
-This is really important. The hyperdimensional model, and if you want me, I will give a one minute summary about why how we got to this model of physics.
+This is really important. The hyperdimensional model, and if you want me, I will give a 1-minute summary about why how we got to this model of physics.
 
 [00:22:14] Art Bell:  
 All right, I'm timing you. Begin now.

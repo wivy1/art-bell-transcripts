@@ -918,7 +918,7 @@ Yeah, it was on TV.
 What did it look like?
 
 [01:37:53] Caller 12:  
-It looked horrible. Had a great big Tyrannosaurus Rex type head and a 20 foot spine.
+It looked horrible. Had a great big Tyrannosaurus Rex type head and a 20-foot spine.
 
 [01:38:01] Art Bell:  
 They said it looked kind of like a dragon.

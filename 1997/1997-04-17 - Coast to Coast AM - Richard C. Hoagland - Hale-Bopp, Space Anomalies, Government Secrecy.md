@@ -827,7 +827,7 @@ Well, it's not only believed, but we know that there's a 50 second delay.
 Right.
 
 [01:31:59] Richard C. Hoagland:  
-You operate on what? A seven second delay?
+You operate on what? A 7-second delay?
 
 [01:32:01] Art Bell:  
 Yes, I do.

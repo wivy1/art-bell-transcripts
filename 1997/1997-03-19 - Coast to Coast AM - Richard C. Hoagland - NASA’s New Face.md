@@ -899,7 +899,7 @@ Yeah, Mr. Cooper, when he rose above the signal to noise. First of all, Bill's b
 Okay,
 
 [01:18:39] Richard C. Hoagland:  
-Ostensibly a document then surfaces decades later on a piece of film given to Jaime Shandera, right? The 35 millimeter cassette of film.
+Ostensibly a document then surfaces decades later on a piece of film given to Jaime Shandera, right? The 35-millimeter cassette of film.
 
 [01:18:50] Art Bell:  
 Yes, sir.
@@ -1118,7 +1118,7 @@ Six separate objects, and it's far from the sun. It's not going to reach perihel
 Okay, you're not going Courtney on me, are you?
 
 [01:38:44] Richard C. Hoagland:  
-I'm just telling you what this astronomer was able to photograph with a 16 inch telescope.
+I'm just telling you what this astronomer was able to photograph with a 16-inch telescope.
 
 [01:38:49] Art Bell:  
 What astronomer?

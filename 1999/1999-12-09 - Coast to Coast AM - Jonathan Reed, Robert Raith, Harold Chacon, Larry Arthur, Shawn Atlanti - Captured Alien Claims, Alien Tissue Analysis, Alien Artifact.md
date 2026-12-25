@@ -1666,7 +1666,7 @@ So you have no idea the function of this object?
 Not completely, not definitely not at that time.
 
 [02:22:25] Art Bell:  
-All right, you had the presence of mind. You had a 35 millimeter camera with you, and you had a video, a camcorder, with you, right?
+All right, you had the presence of mind. You had a 35-millimeter camera with you, and you had a video, a camcorder, with you, right?
 
 [02:22:35] Jonathan Reed:  
 Yeah.

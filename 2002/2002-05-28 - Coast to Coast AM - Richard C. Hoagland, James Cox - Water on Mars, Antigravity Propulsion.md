@@ -119,7 +119,7 @@ Very, very, very low concentration of hydrogen. Remember, we're presuming they'r
 Yeah.
 
 [00:03:35] Richard C. Hoagland:  
-Right. And then on each edge, the way this map runs, the 180 degree parts are at the each edge.
+Right. And then on each edge, the way this map runs, the 180-degree parts are at the each edge.
 
 [00:03:41] Art Bell:  
 Yes.

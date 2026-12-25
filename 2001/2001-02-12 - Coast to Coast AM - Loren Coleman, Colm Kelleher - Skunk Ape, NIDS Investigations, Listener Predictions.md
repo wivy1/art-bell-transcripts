@@ -1709,7 +1709,7 @@ Yep.
 And you think you would escape there?
 
 [03:10:01] Caller 6 (Reba):  
-And I'm all the way up on the 3,500 foot level.
+And I'm all the way up on the 3,500-foot level.
 
 [03:10:03] Art Bell:  
 So you honestly made a decision to leave the Seattle area because you were worried about an earthquake?

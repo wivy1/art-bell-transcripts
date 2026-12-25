@@ -325,7 +325,7 @@ Are they the ones also with the lights behind them?
 Yes.
 
 [00:36:13] Art Bell:  
-Well, when they're down at the two foot level, it seems to me you could see what makes a light.
+Well, when they're down at the 2-foot level, it seems to me you could see what makes a light.
 
 [00:36:17] Caller 4:  
 Well, that's what I. I know, but I can't.

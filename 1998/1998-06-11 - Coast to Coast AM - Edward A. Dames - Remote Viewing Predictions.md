@@ -1442,7 +1442,7 @@ Ya.
 I come from a very unusual family, Ed. My first cousin and my playmate, when I was young, every day playmate, was Freddy. Well, when Freddy grew up he became a very, very, very controversial character. He held seminars. He was called a 'cult', by some. He made people millionaires by what he taught. He called himself, at one time, Rama, so hence the cult thing attached to him. My cousin, several months ago, Ed, was found dead outside his multi-million dollar mansion on Long Island. He had, seemingly, fallen, crashed through wood on the porch and fallen into the lake. He was found that way, dead. Now, there are many rumors going on about my cousin, many things written. Some people think drugs were involved. The police, I think, are officially leaning toward ruling it to be suicide. Now, there are many in my family who don't think it was a suicide. He had many enemies and would remote viewing be able to tell the manner of his death or just that he was dead?
 
 [04:32:04] Edward A. Dames:  
-Piece of cake. We can do the whole thing. It's really a piece of cake, in fact, there are Module II students, who have been practicing this more than four months, who can do something like that. That's all taught in the course. That's really easy stuff, Art.
+Piece of cake. We can do the whole thing. It's really a piece of cake, in fact, there are Module II students, who have been practicing this more than 4 months, who can do something like that. That's all taught in the course. That's really easy stuff, Art.
 
 [04:32:35] Art Bell:  
 Well, it's a selfish thing because, you know, I grew up with Freddy and then we went very different paths.

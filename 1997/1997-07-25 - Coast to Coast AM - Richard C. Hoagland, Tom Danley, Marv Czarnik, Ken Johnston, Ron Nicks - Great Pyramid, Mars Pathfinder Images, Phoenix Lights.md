@@ -2585,7 +2585,7 @@ First of all, I just wanted to mention to you it's kind of a coincidental day, J
 Oh, really?
 
 [03:14:23] Caller 11:  
-Yeah. They have 18 months, 20 days long, and then there's five days left over, which they call Vabs, which are like a cleansing period.
+Yeah. They have 18 months, 20 days long, and then there's 5 days left over, which they call Vabs, which are like a cleansing period.
 
 [03:14:32] Richard C. Hoagland:  
 Okay.

@@ -552,7 +552,7 @@ Well, the opportunity came and went, and there was nothing. I remember on June 2
 Yes.
 
 [00:38:49] Richard C. Hoagland:  
-We now have four images of Cydonia on the record. Well, we waited and waited and waited after the 27th of August, and nothing happened. But two days after the opportunity, after the celestial mechanics opportunity,
+We now have four images of Cydonia on the record. Well, we waited and waited and waited after the 27th of August, and nothing happened. But 2 days after the opportunity, after the celestial mechanics opportunity,
 
 [00:39:04] Art Bell:  
 Right?

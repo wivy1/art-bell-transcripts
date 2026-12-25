@@ -229,7 +229,7 @@ I'm not blonde.
 All right, then it makes it easier for you.
 
 [00:45:57] Caller 3:  
-Okay. There's this group of blondes go into this bar. A bunch of them go over into a corner and sit down at this table, and one of them goes to the bar and says, "I need your best champagne and enough goblets for all of us." And they take it over to the table. They pop the corks and they're all standing around yelling, "Fifty-one days, yeah, fifty-one days."
+Okay. There's this group of blondes go into this bar. A bunch of them go over into a corner and sit down at this table, and one of them goes to the bar and says, "I need your best champagne and enough goblets for all of us." And they take it over to the table. They pop the corks and they're all standing around yelling, "51 days, yeah, 51 days."
 
 [00:46:20] Art Bell:  
 No.

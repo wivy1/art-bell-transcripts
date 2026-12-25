@@ -1193,7 +1193,7 @@ I know.
 It took 11 days to get to-
 
 [01:37:12] Sylvia Browne:  
-Uh huh. Actually, they say it took six days, but they couldn't print it yet.
+Uh huh. Actually, they say it took 6 days, but they couldn't print it yet.
 
 [01:37:16] Art Bell:  
 Good lord, Sylvia. I don't know that I've seen that occur before.

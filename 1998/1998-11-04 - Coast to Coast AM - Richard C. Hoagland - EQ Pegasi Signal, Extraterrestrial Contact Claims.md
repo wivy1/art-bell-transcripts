@@ -165,7 +165,7 @@ No, no, no, this was Harvard.
 Harvard. Oh, that's right. There you are, Harvard. Thank you.
 
 [00:15:50] Richard C. Hoagland:  
-The 80 foot dish at Harvard.
+The 80-foot dish at Harvard.
 
 [00:15:52] Art Bell:  
 And they found nothing but a few anomalies,

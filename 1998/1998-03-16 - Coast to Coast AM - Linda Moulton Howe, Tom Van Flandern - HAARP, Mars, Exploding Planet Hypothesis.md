@@ -1323,7 +1323,7 @@ Yes, Doctor Van Flandern, you mentioned that the face might have been located at
 Yes, that's right.
 
 [02:40:21] Caller 7 (Steve):  
-We do have somewhat of an artifact analog on our own moon, and that's the 16 mile crater Ukert that reflects an equilateral triangle.
+We do have somewhat of an artifact analog on our own moon, and that's the 16-mile crater Ukert that reflects an equilateral triangle.
 
 [02:40:29] Tom Van Flandern:  
 Yes,

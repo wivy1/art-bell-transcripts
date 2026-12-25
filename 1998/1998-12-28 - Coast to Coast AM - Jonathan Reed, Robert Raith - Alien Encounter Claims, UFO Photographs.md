@@ -2137,7 +2137,7 @@ Oh, I see. All right. That answers that. We asked you what kind of cameras you h
 Yes.
 
 [01:49:23] Art Bell:  
-A Nikon camcorder, and you didn't say that. You said you had an eight millimeter camcorder.
+A Nikon camcorder, and you didn't say that. You said you had an 8-millimeter camcorder.
 
 [01:49:30] Jonathan Reed:  
 It's an eight millimeter straight eight, but it is made by Nikon.
@@ -2170,7 +2170,7 @@ Not the high eight.
 Hi8, right.
 
 [01:49:45] Jonathan Reed:  
-And the 35 millimeter camera was an older Nikon camera.
+And the 35-millimeter camera was an older Nikon camera.
 
 [01:49:49] Art Bell:  
 Okay, good enough. Cleared that up.

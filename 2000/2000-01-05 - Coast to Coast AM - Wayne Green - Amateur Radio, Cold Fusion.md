@@ -692,13 +692,13 @@ Well, me too.
 Yeah,
 
 [01:11:46] Wayne Green:  
-I'm on a 200 acre farm up here in New Hampshire, and I can do anything I want.
+I'm on a 200-acre farm up here in New Hampshire, and I can do anything I want.
 
 [01:11:49] Art Bell:  
 Well, there you are, boy. I bet you have a lot of antennas, huh? 200 acres. That's a farm.
 
 [01:11:54] Wayne Green:  
-I may have a better one. The cell people want to put a 200 foot tower in back of my house.
+I may have a better one. The cell people want to put a 200-foot tower in back of my house.
 
 [01:12:00] Art Bell:  
 Oh, you're kidding!
@@ -719,7 +719,7 @@ What a deal!
 Right,
 
 [01:12:10] Art Bell:  
-A 200 foot tower.
+A 200-foot tower.
 
 [01:12:11] Wayne Green:  
 Right.
@@ -728,7 +728,7 @@ Right.
 Boy, am I jealous! And I suppose who climbs it?
 
 [01:12:19] Wayne Green:  
-Oh, I don't have any trouble climbing a 200 foot tower.
+Oh, I don't have any trouble climbing a 200-foot tower.
 
 [01:12:23] Art Bell:  
 Oh, you're 77, Wayne, aren't you?

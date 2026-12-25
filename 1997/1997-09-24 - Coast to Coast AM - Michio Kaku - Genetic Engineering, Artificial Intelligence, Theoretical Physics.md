@@ -1595,7 +1595,7 @@ Magnetic, gravity, and static. For instance, I work in a polymer lab, and I can 
 Right.
 
 [02:28:44] Caller 5 (Tony):  
-I can turn that bag upside down, and by the force of gravity, in that 30 pound bag, the pellets will fall out onto a tray.
+I can turn that bag upside down, and by the force of gravity, in that 30-pound bag, the pellets will fall out onto a tray.
 
 [02:28:55] Michio Kaku:  
 Right.

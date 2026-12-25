@@ -200,7 +200,7 @@ It would melt. You know, it's old fisherman's trick. So that's what I did. You k
 Sure, giant.
 
 [00:09:06] Mel Waters:  
-So you know, basically, I started lowering the stuff down there on a one pound lead weight into the hole.
+So you know, basically, I started lowering the stuff down there on a 1-pound lead weight into the hole.
 
 [00:09:12] Art Bell:  
 By the way, did you have any help, or were you doing this all by yourself?

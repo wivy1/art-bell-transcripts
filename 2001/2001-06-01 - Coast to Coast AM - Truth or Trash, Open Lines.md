@@ -5476,7 +5476,7 @@ Good evening, Art Bell.
 Good evening.
 
 [03:30:52] Caller 103 (John):  
-Calling. This is John calling from Lincoln City, Oregon, right on the 45 degree line.
+Calling. This is John calling from Lincoln City, Oregon, right on the 45-degree line.
 
 [03:30:57] Art Bell:  
 Yes, sir.

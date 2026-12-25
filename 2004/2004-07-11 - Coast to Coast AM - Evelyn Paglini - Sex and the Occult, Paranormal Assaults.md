@@ -141,7 +141,7 @@ This is Stephen. Listen to you on WDAK in Columbus, Georgia.
 Yes, sir.
 
 [00:29:01] Caller 3 (Stephen):  
-I've got a cream Persian sitting on my desk, getting involved with my paperwork. I've got a little small, seven and a half week Chihuahua and a ninety pound Chow on the other side.
+I've got a cream Persian sitting on my desk, getting involved with my paperwork. I've got a little small, seven and a half week Chihuahua and a 90-pound Chow on the other side.
 
 [00:29:12] Art Bell:  
 Oh, gee.

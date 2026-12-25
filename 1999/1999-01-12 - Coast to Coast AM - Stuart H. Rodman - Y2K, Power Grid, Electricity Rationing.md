@@ -2423,7 +2423,7 @@ I'd just like to say I'm not an electrical employee, but my father is. I'm Sean 
 Yes, sir.
 
 [02:18:01] Caller 14 (Sean):  
-And he has bought himself a 5,000 watt generator.
+And he has bought himself a 5,000-watt generator.
 
 [02:18:05] Art Bell:  
 Uh huh.

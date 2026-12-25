@@ -812,7 +812,7 @@ A nuclear suitcase bomb could technically take out approximately square mile wit
 Sounds about right.
 
 [01:21:06] Sean David Morton:  
-Whereas something pumped up with red mercury would take out a three mile radius with a kill factor of two hundred and fifty to five hundred thousand.
+Whereas something pumped up with red mercury would take out a 3-mile radius with a kill factor of two hundred and fifty to five hundred thousand.
 
 [01:21:14] Art Bell:  
 Well, that's a big change.

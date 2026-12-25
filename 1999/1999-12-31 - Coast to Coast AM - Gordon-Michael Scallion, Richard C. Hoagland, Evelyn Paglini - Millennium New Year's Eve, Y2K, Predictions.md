@@ -5657,7 +5657,7 @@ I got two things for you. One's a cat story. I think you'll get a kick out of.
 All right.
 
 [05:46:55] Caller 49 (Chris):  
-My parents picked up a 15 pound tom cat. An outdoor cat.
+My parents picked up a 15-pound tom cat. An outdoor cat.
 
 [05:47:00] Art Bell:  
 Right.

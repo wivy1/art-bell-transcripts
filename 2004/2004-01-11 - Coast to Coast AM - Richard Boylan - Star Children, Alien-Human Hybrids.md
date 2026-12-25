@@ -1133,7 +1133,7 @@ Well, yes, I think it's STS-48, that famous videotape that the astronaut shot fr
 I believe you're referring to that item NASA calls a hunk of ice.
 
 [01:45:32] Richard Boylan:  
-Yeah, well, very interesting piece of ice that suddenly does a 90 degree turn and accelerate.
+Yeah, well, very interesting piece of ice that suddenly does a 90-degree turn and accelerate.
 
 [01:45:38] Art Bell:  
 It is indeed.

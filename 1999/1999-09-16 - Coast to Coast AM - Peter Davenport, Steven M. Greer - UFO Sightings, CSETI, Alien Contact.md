@@ -1652,7 +1652,7 @@ How do you change two hundred and fifty, actually sixty million hearts?
 Who? I got it right.
 
 [03:32:53] Art Bell:  
-A five mile meteor.
+A 5-mile meteor.
 
 [03:32:56] Caller 7:  
 That's right.

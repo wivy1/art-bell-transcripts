@@ -2232,7 +2232,7 @@ On your Coral Castle. Yes. Remember the old series, In Search of Leonard Nimoy?
 Sure.
 
 [02:00:55] Caller 20 (Jeff):  
-They had a special on this, a thirty minute program on this.
+They had a special on this, a 30-minute program on this.
 
 [02:00:58] Art Bell:  
 Right.

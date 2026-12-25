@@ -83,7 +83,7 @@ Oh yeah, there's, in fact, the original line is still down there. I have just be
 How much weight is on it?
 
 [00:04:36] Mel Waters:  
-There's a one pound weight at the bottom of it.
+There's a 1-pound weight at the bottom of it.
 
 [00:04:38] Art Bell:  
 One pound weight.
@@ -1061,7 +1061,7 @@ Okay, a hole.
 Yeah. Thank you.
 
 [00:35:29] Caller 11 (Conrad):  
-All right. If he started out with a one pound weight and he starts adding fish line to it,
+All right. If he started out with a 1-pound weight and he starts adding fish line to it,
 
 [00:35:36] Art Bell:  
 Right.

@@ -419,7 +419,7 @@ So you met this man at the Pentagon?
 Right.
 
 [00:32:35] Art Bell:  
-And, you had about a 30 minute chat with him?
+And, you had about a 30-minute chat with him?
 
 [00:32:42] Frank E. Stranges:  
 Yes.
