@@ -917,7 +917,7 @@ All right. No guarantees because it might be booked, but I'm going to hope not, 
 Well, we actually touched upon it earlier when you were talking about the fear of death. Zero is the void, and throughout history, humans have had a lot of trouble dealing with the void. Zero is a number that has the power of infinity. Zero and infinity are actually very similar numbers, and so you've got the infinite and the void wrapped up in the same creature. And the Greeks refused to believe that zero was a number. The Italians banned it in the Renaissance. People nowadays-I mean-you'll still see people think that zero is not a number. It's-we don't know how to deal with it. It destroys computers. The book opens-
 
 [02:18:39] Art Bell:  
-Is that-is that kind of like black is not a color?
+Is that kind of like black is not a color?
 
 [02:18:41] Charles Seife:  
 Yeah. Yeah. Well, it's-it's the idea that instead of thinking of it as a number, which it is, it's a number. It's even. It's between negative one and one, which are both numbers. It's not a hole in the number line. But people say, you know, zero is just not a number. It just doesn't exist. If you look at the top of your keyboard, I mean, it starts with a one and goes to zero. A zero is past nine. It's not a normal place. It's like it's a different object.

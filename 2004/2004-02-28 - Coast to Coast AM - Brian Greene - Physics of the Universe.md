@@ -1427,7 +1427,7 @@ That you can prove,
 That I can see, that I can reproduce in the laboratory.
 
 [01:56:15] Art Bell:  
-Mm-hmm. Okay, now let's jump to IBM for a second. They did make some remarkable-I thought it was remarkable-discovery about I forget whether it was a molecule of light or a molecule, some something or another that was in two places at one one time. Right?
+Mm-hmm. Okay, now let's jump to IBM for a second. They did make some remarkable-I thought it was remarkable-discovery about I forget whether it was a molecule of light or a molecule, some something or another that was in two places at one time. Right?
 
 [01:56:33] Brian Greene:  
 Yeah, there is a feature of quantum mechanics, which again is weird, but it's weird in a way that we can test and reproduce, so we believe it. That in essence does say that particles can, in a very well-defined sense, be two places at once. Because when I said before that there's a 30% chance of it being here and a 40% chance of it being there, in a sense, it really is at both locations. And it's only when you perform the measurement of where it is that it somehow snaps out of this quantum haze of being in both locations and decides or chooses to be at one location. That is one of the features of quantum theory.
@@ -2199,7 +2199,7 @@ Actually, they've got a program that has computers which they call eggs, lovingl
 Okay.
 
 [02:49:57] Art Bell:  
-That all report back to you know one one computer that puts it all together.
+That all report back to you know one computer that puts it all together.
 
 [02:50:01] Brian Greene:  
 Yes.

@@ -1124,10 +1124,10 @@ Sorry.
 Sorry about that. I could read it.
 
 [01:37:06] Caller 10 (Tim):  
-Oh, that's okay. That's fine. Did
+Oh, that's okay. That's fine.
 
 [01:37:08] Art Bell:  
-You send that?
+Did you send that?
 
 [01:37:08] Caller 10 (Tim):  
 I sent eight faxes, but I'm not sure that's the proper one that you should have.

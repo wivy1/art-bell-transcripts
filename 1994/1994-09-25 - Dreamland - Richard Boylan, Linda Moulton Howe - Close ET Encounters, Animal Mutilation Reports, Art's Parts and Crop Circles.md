@@ -997,7 +997,7 @@ Yeah. Well, as far as sharing, yes, the U.S. and Canada are strong partners. I w
 In terms of cooperation, I think we're going to see a breakout well beyond the U.S. As the, as the global aspects of the ET presence become known, it'll be quite clear that the only appropriate response to the ET ambassadors is going to be a group that can speak for Earth and not just make it an American event. And I think we will see a demand by all the countries of the world that a, a worldwide representative group engage the ETs in dialogue.
 
 [01:47:45] Art Bell:  
-Doctor, you, you haven't plugged your books, and I'm going to make you do it.
+Doctor, you haven't plugged your books, and I'm going to make you do it.
 
 [01:47:50] Richard Boylan:  
 Okay.
@@ -1015,7 +1015,7 @@ Well, three books, and this is old info: extraterrestrial contact and human resp
 Yeah, that's ninety-two out of print now. Superseded by my newest book, Close Extraterrestrial Encounters. This is mainly about my research with ET encounters and and what the ETs have done and said with people. The newest book is called Labored Journey to the Stars. That's just out this year and available from me. And if I may, Art, just give a phone number.
 
 [01:48:25] Art Bell:  
-You you may.
+You may.
 
 [01:48:26] Richard Boylan:  
 If people want to get either that book or Close Extraterrestrial Encounters, Labored Journey to the Stars, or Close Extraterrestrial Encounters. You can call for an order at area 916-455-0120, and we'll be happy to-

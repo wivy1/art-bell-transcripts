@@ -1346,7 +1346,7 @@ And I'd like to take this opportunity to really thank you very much for all the 
 John, you will be remembered.
 
 [01:53:52] Art Bell:  
-Thank you. I, I live on limbs. John Rhodes, we'll have you back. Thanks for being here.
+Thank you. I live on limbs. John Rhodes, we'll have you back. Thanks for being here.
 
 [01:53:56] John Rhodes:  
 Thank you very much, Art.

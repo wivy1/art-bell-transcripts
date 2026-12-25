@@ -305,10 +305,10 @@ Were they? Well, they came. They came on and said that I was exaggerating the fe
 When I saw this letter and I went through the page after page of signatures, I was reminded of the first time I stood in front of the wall, the Vietnam Memorial. Look at all those names.
 
 [00:30:47] Art Bell:  
-Oh my God! I Well, Good Morning America is pretty good. CNN is pretty good. But you know, until then, rather Tom Brokaw and companies say it on the evening news with a big in-depth story, it doesn't sink in. I
+Oh my God! I Well, Good Morning America is pretty good. CNN is pretty good. But you know, until then, rather Tom Brokaw and companies say it on the evening news with a big in-depth story, it doesn't sink in.
 
 [00:31:04] Rodney Barker:  
-Know. Well, that's why I'm so glad to be on your show because even the New York Times science section two weeks ago had an article about it. But this is getting out in a fragmentary way, and the opportunity to appear on shows like yours and reach a whole other audience is important.
+I know. Well, that's why I'm so glad to be on your show because even the New York Times science section two weeks ago had an article about it. But this is getting out in a fragmentary way, and the opportunity to appear on shows like yours and reach a whole other audience is important.
 
 [00:31:20] Art Bell:  
 I understand the economic impact for North Carolina of what you're saying, Rodney. You bet. I'm sure you do too. But I guess we're apparently we're not telling the people of North Carolina anything. Is there a campaign going on in North Carolina, in some agencies, in your opinion, to keep this story minimized?

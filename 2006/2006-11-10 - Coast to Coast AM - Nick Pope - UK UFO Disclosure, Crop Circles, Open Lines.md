@@ -1254,7 +1254,7 @@ You think so?
 I have a feeling. I'm not going to say who it is because I don't want to out him. But I've heard him almost crack a couple of times. He's very good, but he's not perfect. But the question I have for you is: What constitutes a win in the Middle East, in Iraq, and Iran, and all that? How do you know?
 
 [02:26:02] Art Bell:  
-That's a good. That's a very good. That's a very good question. What constitutes a win? I think that Iraq settling into anything at all with any sort of permanency, even if it's not what we call a democracy, but anything less than an Islamic state that you know trains people to blow things up and to kill us would be a win.
+That's a very good question. What constitutes a win? I think that Iraq settling into anything at all with any sort of permanency, even if it's not what we call a democracy, but anything less than an Islamic state that you know trains people to blow things up and to kill us would be a win.
 
 [02:26:26] Caller 13 (Reverend Chuck Roast):  
 And how do you think that's going to happen?

@@ -1301,10 +1301,10 @@ Yeah.
 All right, good. Ready to go? All right. We've suddenly got a little bit of hum on the telephone.
 
 [02:32:44] Pat Fregia:  
-That changed phones. Maybe go back to the
+That changed phones. Maybe go back to the other.
 
 [02:32:46] Art Bell:  
-Other. Yep. Think we better go back to the other one, whatever the other one is. How is that? Ah, infinitely better. Okay. How about that? Ah, that's quite all right. East of the Rockies, you're on the air with the Dream Team. Where are you calling from, please?
+Yep. Think we better go back to the other one, whatever the other one is. How is that? Ah, infinitely better. Okay. How about that? Ah, that's quite all right. East of the Rockies, you're on the air with the Dream Team. Where are you calling from, please?
 
 [02:33:00] Caller 9:  
 Ah, yeah, Charlotte area.

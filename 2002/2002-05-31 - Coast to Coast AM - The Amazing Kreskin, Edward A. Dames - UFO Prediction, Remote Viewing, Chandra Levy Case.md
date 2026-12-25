@@ -251,7 +251,7 @@ Oh, you're talking about the number of craft.
 You would have him on when he felt something coming.
 
 [00:21:55] Art Bell:  
-Yeah, yeah, and that's exactly what he did. He came on when he said he's now discerned the date and the time this is going to happen. So it's appropriate that he come back, and but that's even though he didn't give us the date and time, which he could have. He obviously wants to have a meeting to announce this, but you know, all things considered, he still got to say it's a pretty cojones filled prediction, especially when you get down to naming the date and the time, even even though he didn't name it here, in a pretty close in. I mean, probably now closer than the end of June, because originally it was either in May or June, right? So it's now almost June. The timeline is closing in, but but to name the the exact date and time. huh. wildcard line, you're on the air. Hello.
+Yeah, yeah, and that's exactly what he did. He came on when he said he's now discerned the date and the time this is going to happen. So it's appropriate that he come back, and but that's even though he didn't give us the date and time, which he could have. He obviously wants to have a meeting to announce this, but you know, all things considered, he still got to say it's a pretty cojones filled prediction, especially when you get down to naming the date and the time, even even though he didn't name it here, in a pretty close in. I mean, probably now closer than the end of June, because originally it was either in May or June, right? So it's now almost June. The timeline is closing in, but but to name the exact date and time. huh. wildcard line, you're on the air. Hello.
 
 [00:22:55] Caller 2:  
 Hello, Art.

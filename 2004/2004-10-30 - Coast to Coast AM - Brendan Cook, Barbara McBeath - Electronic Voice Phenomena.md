@@ -39,7 +39,7 @@ Yes.
 I have to get two updates from you. How's the Bob Lazar situation going? And also, do you remember David Cerrito was on?
 
 [00:15:05] Art Bell:  
-Well, okay, one one thing at a time. Bob's fine. I talked to Bob, I think about two weeks ago, and all was well with him. I don't have any further update for you. I mean, Bob is somebody who tells the same story again and again and again. He doesn't vary. It doesn't get bigger. There's nothing really new to tell.
+Well, okay, one thing at a time. Bob's fine. I talked to Bob, I think about two weeks ago, and all was well with him. I don't have any further update for you. I mean, Bob is somebody who tells the same story again and again and again. He doesn't vary. It doesn't get bigger. There's nothing really new to tell.
 
 [00:15:25] Caller 1 (Aaron):  
 Well, I thought his computer got nailed by the some SWAT team or something.

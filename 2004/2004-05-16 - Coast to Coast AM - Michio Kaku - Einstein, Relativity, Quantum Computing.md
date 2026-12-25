@@ -278,7 +278,7 @@ Yes, sir. West Virginia.
 West Virginia. Okay. What's up? Okay, okay, Paul. Hold on, slow down, Paul. You're on the air, so whatever you wanted to say, go ahead.
 
 [00:36:44] Caller 6 (Paul):  
-Yeah, I was just wondering if you ever read a book called Beyond the Paradigm from Troy Frank Stahl.
+Yeah, I was just wondering if you ever read a book called Beyond the Paradigm from Troy Frank Stallard.
 
 [00:36:49] Art Bell:  
 No, I think you did call earlier before the show, and I told you I had not read that.

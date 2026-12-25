@@ -783,7 +783,7 @@ All right, all right, you've got me there.
 I'm just saying the all these things made me question me. I had to say, well, wait a minute. One of two things: I'm either going crazy, or there might be some validity to this,
 
 [00:54:46] Art Bell:  
-And you- you considered the crazy part?
+And you considered the crazy part?
 
 [00:54:48] Albert Taylor:  
 Oh, definitely, I considered that first because I went. The first thing I thought, because I never believed in ghosts and all that stuff.

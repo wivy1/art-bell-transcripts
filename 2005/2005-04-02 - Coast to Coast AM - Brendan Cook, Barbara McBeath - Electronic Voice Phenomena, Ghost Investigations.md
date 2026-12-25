@@ -1201,7 +1201,7 @@ That's a new one. I hadn't heard that.
 Well, it's something that I think recently we have really started noticing, and it's you know, not with every voice, but there's quite a majority that you can hear a click right before the voice comes in.
 
 [01:35:22] Art Bell:  
-One, one other item: the American public, the world's public that are listening to this should know that you're not the only ones who have done this. This goes back to the very beginning of electronic voice transmission, right?
+One other item: the American public, the world's public that are listening to this should know that you're not the only ones who have done this. This goes back to the very beginning of electronic voice transmission, right?
 
 [01:35:34] Brendan Cook:  
 Oh yes, yes. There have been people since you can record sounds. There has been people that have tried this, and people that have tried to go so much farther than, you know, than what we have done.

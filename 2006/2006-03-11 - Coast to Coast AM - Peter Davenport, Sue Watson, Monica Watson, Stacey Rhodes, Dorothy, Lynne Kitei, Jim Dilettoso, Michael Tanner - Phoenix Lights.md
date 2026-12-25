@@ -317,7 +317,7 @@ Hi, Joey.
 Ah, well, I hope you don't decide to retire again, because well, I've missed you for a long time.
 
 [00:30:20] Art Bell:  
-No, it's not going to be that. But I'm going to I'm going to do something rather radical. I'll leave it at that. Don't worry, I'm not retiring.
+No, it's not going to be that. But I'm going to do something rather radical. I'll leave it at that. Don't worry, I'm not retiring.
 
 [00:30:30] Caller 6 (Joey):  
 Anyway, I I have a question. What do you think it would take for for society to collapse? Like like if terrorists started like picking off people in small little towns, you think that would do it, or
@@ -812,7 +812,7 @@ And we yeah and it was - if it was moving, it was moving extremely slowly.
 Right.
 
 [00:55:05] Monica Watson:  
-And at that point we were just awestruck to be honest with you and we just could not figure out what in the world what kind of craft could be that large because it took up so much of the sky and as like you had asked me before you couldn't see through it you couldn't see you couldn't see sky past it like through the lights.
+And at that point we were just awestruck to be honest with you and we just could not figure out what in the world what kind of craft could be that large because it took up so much of the sky and as like you had asked me before you couldn't see through it you couldn't see sky past it like through the lights.
 
 [00:55:26] Art Bell:  
 Sue, do you corroborate that? Would your impression be that it was a craft that there was something solid between the lights?
@@ -1673,7 +1673,7 @@ But let me back up or rise above, so to say, and look at the bigger picture that
 Would you agree with that, Peter? That what we had in Phoenix was a demonstration. That's an interesting word.
 
 [01:58:48] Peter Davenport:  
-Yeah, I have considered that in years past. It it's clear to me that the objects that went over Phoenix were not of man's manufacture. I feel very comfortable in going that far. Whether it was a purposeful demonstration or not? In order to answer that, having been born in Missouri, I'd want to talk to the occupants of those craft. Fortunately, I didn't have the opportunity to do that.
+Yeah, I have considered that in years past. It's clear to me that the objects that went over Phoenix were not of man's manufacture. I feel very comfortable in going that far. Whether it was a purposeful demonstration or not? In order to answer that, having been born in Missouri, I'd want to talk to the occupants of those craft. Fortunately, I didn't have the opportunity to do that.
 
 [01:59:15] Art Bell:  
 Well,

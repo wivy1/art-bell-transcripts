@@ -1724,10 +1724,10 @@ Hi.
 Good morning, Art. Good morning, Major. Good morning. I was wondering if you had ever checked into biblical prophecies of the future, and also I'm not or HAARP either one of those, and one more, and I'll get off the line. Art does every around New Year's Eve predictions for the future year, and then he opens them up the next year.
 
 [02:23:38] Art Bell:  
-That's right. So
+That's right.
 
 [02:23:38] Caller 21:  
-We've got about four more months. I've been kind of keeping track after listening to shows. It's remarkable how many hits we're going to have this year, and I'm wondering if people's psyche or psychic ability, their natural psychic ability, is coming around because a lot of these predictions these folks made last New Year's Eve were really off the wall, and by God, they're coming true.
+So we've got about four more months. I've been kind of keeping track after listening to shows. It's remarkable how many hits we're going to have this year, and I'm wondering if people's psyche or psychic ability, their natural psychic ability, is coming around because a lot of these predictions these folks made last New Year's Eve were really off the wall, and by God, they're coming true.
 
 [02:23:58] Art Bell:  
 You're absolutely correct, caller. I've been meaning to comment on that myself. Let's take them one at a time. Biblical prophecy, Major, have you ever sort of tracked the Bible?
