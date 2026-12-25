@@ -795,7 +795,7 @@ Oh yes.
 Going to be one of my predictions, but I changed it. You know what? It just when when I heard it that announcer say, "From the Kingdom of Nye again," I hadn't heard any other show before that. But when I heard him say that, I realized you were back in the United States, and you know what? I am so happy for you that you have found happiness after such tragedy, but it just wasn't the same. Listening.
 
 [01:09:07] Art Bell:  
-That's what everybody's saying. It wasn't the same, but but you know what? Doing the show over there, it really was the same.
+That's what everybody's saying. It wasn't the same, but you know what? Doing the show over there, it really was the same.
 
 [01:09:12] Caller 20 (Dave):  
 Yeah.
