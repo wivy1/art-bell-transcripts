@@ -1674,7 +1674,7 @@ And then we have outside geologists who are going to be there to discuss why the
 Yes, indeed.
 
 [02:07:53] Richard C. Hoagland:  
-So we are we are covering the full spectrum. If Carl wants to show up, he is more than welcome. I doubt that he will.
+So we are covering the full spectrum. If Carl wants to show up, he is more than welcome. I doubt that he will.
 
 [02:08:02] Art Bell:  
 I doubt that he will.

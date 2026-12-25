@@ -1248,7 +1248,7 @@ You still got it on. If you don't turn that radio off, I'm going to have
 To lead line. Okay, I was just listening the other day. The Christian that called you, and the reason the Christians try to talk to you with scripture is so that you'll understand what the Bible means. Well,
 
 [02:00:21] Art Bell:  
-That's fine, but that that is one of my ground rules on this program.
+That's fine, but that is one of my ground rules on this program.
 
 [02:00:24] Caller 4 (Leonard's little sister):  
 I know, I know. I love to hear you talk about the cats, and I think you're a wild and witty guy. But there's connections between Richard C. Hoagland, what he's saying about space,

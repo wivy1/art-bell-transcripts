@@ -926,7 +926,7 @@ Yeah.
 Okay, that's cool. Well, then that's a good station to be on. Big one, fifty thousand. Oh yeah,
 
 [01:31:04] Caller 8 (Michelle):  
-it's it's great. It's coming in nice and clear, and I'm really happy that you know because I knew that you were saying that you were gonna possibly be on that station, and I was just waiting for that that moment because every other channel fades out when you're listening to—
+it's great. It's coming in nice and clear, and I'm really happy that you know because I knew that you were saying that you were gonna possibly be on that station, and I was just waiting for that moment because every other channel fades out when you're listening to—
 
 [01:31:20] Art Bell:  
 How do you think the people of Orlando will react to this program?
@@ -1019,7 +1019,7 @@ Oh, you're really in no man's land, huh? Yeah. Well, we probably need a station 
 Oh, that would be great.
 
 [01:34:04] Art Bell:  
-Well, the way to do that is, you know, the way to do it, and and everybody can listen to this is, you know, find a talk station in your area that you think the show would be good for.
+Well, the way to do that is, you know, the way to do it, and everybody can listen to this is, you know, find a talk station in your area that you think the show would be good for.
 
 [01:34:16] Caller 9:  
 I think it would be great.
@@ -1220,7 +1220,7 @@ Well, Orlando can listen to such a wide variety of people. I mean, you know, we 
 Yeah, but are they are they this weird? Probably, probably. I don't,
 
 [01:39:25] Caller 11:  
-I don't really think the program is weird. I, I, I think it's very entertaining.
+I don't really think the program is weird. I think it's very entertaining.
 
 [01:39:31] Art Bell:  
 You don't think it's weird? I'm doing something wrong then. Usually, that's the word that comes to mind. and worse.
@@ -1259,7 +1259,7 @@ Art, you are right. The quality of your picture is exceptional. Also, Ramona loo
 Oh, I'm sorry.
 
 [01:42:52] Art Bell:  
-That's that's one of our laws. Plus, you must turn off your radio too.
+That's one of our laws. Plus, you must turn off your radio too.
 
 [01:42:55] Caller 12:  
 I. There we go.
