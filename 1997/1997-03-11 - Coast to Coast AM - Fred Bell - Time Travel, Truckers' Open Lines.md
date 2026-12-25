@@ -110,7 +110,7 @@ Can you hear me a little bit better now?
 I think so.
 
 [00:09:46] Fred Bell:  
-Okay, I switched phones. Same line, but different different instruments. A newer phone.
+Okay, I switched phones. Same line, but different instruments. A newer phone.
 
 [00:09:50] Art Bell:  
 Okay, I think it's a bit better.
