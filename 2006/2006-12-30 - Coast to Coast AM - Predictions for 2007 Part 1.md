@@ -142,7 +142,7 @@ My opinion.
 And it's a it's a pleasure speaking with you tonight.
 
 [00:23:49] Art Bell:  
-Okay. Okay, your your prediction, so that you might remember, is number four. All right.
+Okay. Okay, your prediction, so that you might remember, is number four. All right.
 
 [00:23:57] Caller 4 (Mark):  
 And I will be listening next year. I'll be looking forward to it.

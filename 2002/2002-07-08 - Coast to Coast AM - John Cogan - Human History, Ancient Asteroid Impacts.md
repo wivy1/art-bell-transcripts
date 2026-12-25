@@ -656,7 +656,7 @@ Oh no, no, not me, Art.
 You do not?
 
 [01:11:58] John Cogan:  
-No, no, I, I was, I think whoever mentioned my name together with underwater cities was just more or less saying kind of like you and I are now that they're there and they will be found and we've already found an awful lot of evidence of them.
+No, no, I was, I think whoever mentioned my name together with underwater cities was just more or less saying kind of like you and I are now that they're there and they will be found and we've already found an awful lot of evidence of them.
 
 [01:12:14] Art Bell:  
 All right, good. I thought you meant actually living underwater.
@@ -1270,7 +1270,7 @@ Yeah, and then there's another date that I also looked up, and it's 7 Ahau 3 Pop
 All right. Well, all right. Let's go to John now. John, does any of that make any sense to you? I mean, you're saying the Mayan calendar began when the asteroid hit. From your point of view, that's 10,500. He's talking millions of years, and that the Mayan calendar goes back millions of years.
 
 [01:55:05] John Cogan:  
-Yeah. Well, Melvin, I compliment you on finding that book and so on. That that's a good one. I have not run across that. I would say that starting the Mayan calendar really means that's the day of its that you start a mathematical count forward, and you can also start a mathematical count backward. All calendars are that way. Like the Gregorian calendar, we either have AD or BC, and Mayans have the same thing. And there are many other calendars, the Jewish calendar.
+Yeah. Well, Melvin, I compliment you on finding that book and so on. That's a good one. I have not run across that. I would say that starting the Mayan calendar really means that's the day of its that you start a mathematical count forward, and you can also start a mathematical count backward. All calendars are that way. Like the Gregorian calendar, we either have AD or BC, and Mayans have the same thing. And there are many other calendars, the Jewish calendar.
 
 [01:55:39] Art Bell:  
 I see. So, in other words, you're saying, sure, you can do it. You can count forward or back.

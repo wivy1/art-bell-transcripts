@@ -2771,7 +2771,7 @@ These are great stories,
 But and I always felt that that we use a part of the brain that I almost think it was sort of de-evolved from times when we needed, like, say, agoraphobia. When you were in a tribe, you basically needed to stay inside, or you would be killed. Or even the need to fit in. Today we have such a desire to fit in with our peers. Well, if you didn't fit in with the tribe, you would be an outcast, and you would starve and die. I and we take so much what happens with animals for granted, from the simple to the complex. Like even I noticed when my cat gave birth to kittens, it knew how to take care of them and it ate the placenta. And I started thinking all these animals and even some like bugs that can turn themselves into leaves, make them look just like it. Well, it seems to me that maybe we've lost some ability of the brain to you know even maybe that's how we communicated telepathically because we didn't have the ability for speech. And so it seems to me that a lot of these things are very ordinary and everybody has the capacity for unconscious foreknowledge and we're just being able to talk about it more without feeling silly, or you know. And so, can I just add one more little story in?
 
 [02:41:23] Art Bell:  
-One, one more little quick story.
+One more little quick story.
 
 [02:41:24] Caller 14:  
 Okay, just my brother had been going through a hard time, so he and he didn't have any relationships. So my mother and I sat down and we said, okay, we've got to pull somebody from the ether for him. And we got specific with her hair color, etc. And we, he's married now, and he's been, you know, he met somebody, and she was almost like the exact person that we described.

@@ -1148,7 +1148,7 @@ You sure are. It's the nine three five. Yes, if one wishes to know the specifics
 So they're close to between 300 and 400 pages. I will tell you in volume two, I have maps about the shift of the world, what continents will be left. We have gone into every possibility and probability you can imagine.
 
 [01:27:29] Art Bell:  
-All right, then the main number, folks. If you want to get your hands now, it's going to be hard to get through. So keep trying is is the operative word here. 1-800-935-0045, and they've got a chance of actually speaking with you. I take it.
+All right, then the main number, folks. If you want to get your hands now, it's going to be hard to get through. So keep trying is the operative word here. 1-800-935-0045, and they've got a chance of actually speaking with you. I take it.
 
 [01:27:47] Dolores Cannon:  
 Well, after we're off the air, but my daughter runs my office, and she'll probably be answering it after it gets late.

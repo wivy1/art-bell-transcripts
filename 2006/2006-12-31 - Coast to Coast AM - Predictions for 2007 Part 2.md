@@ -2203,7 +2203,7 @@ Well, okay. As long as at least some one quarter of it is psychic, I'll record i
 Okay.
 
 [02:25:41] Art Bell:  
-Okay. Thank you, and and good luck, and good luck, I guess, to Baltimore as well. Let's go to San Diego and say, Yo, Chris, you're on the air.
+Okay. Thank you, and good luck, and good luck, I guess, to Baltimore as well. Let's go to San Diego and say, Yo, Chris, you're on the air.
 
 [02:25:51] Caller 53 (Chris):  
 Hello, Art. Happy New Year.
