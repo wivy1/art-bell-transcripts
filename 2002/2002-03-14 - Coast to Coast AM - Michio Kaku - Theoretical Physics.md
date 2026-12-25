@@ -530,7 +530,7 @@ By the way, I thought we were not supposed to go to Europa. Oh no, that was a mo
 Yeah,
 
 [00:35:44] Art Bell:  
-That was a movie. And so, so, but what about consciousness, Doctor? As we approach such a level with a computer, and it begins to approach the thinking capacity of a human brain. I don't know that we we know sufficient amounts about consciousness to be sure that we are not suddenly getting into the you know into the God business, the creation business, that we create something with a consciousness. Yes.
+That was a movie. And so, but what about consciousness, Doctor? As we approach such a level with a computer, and it begins to approach the thinking capacity of a human brain. I don't know that we know sufficient amounts about consciousness to be sure that we are not suddenly getting into the you know into the God business, the creation business, that we create something with a consciousness. Yes.
 
 [00:36:18] Michio Kaku:  
 Well, we're talking at minimum about 50 years in the future. Okay, so we're not thinking about putting anyone out of business anytime soon.
@@ -545,7 +545,7 @@ However, on a 50 year time span, when DNA, laser, and optical and and quantum co
 Yes.
 
 [00:36:44] Michio Kaku:  
-Not every animal, for example, is aware of its surroundings. Monkeys are, porpoises are. You put a mirror in front of a porpoise, and the porpoise will preen itself in front of a mirror. You put a mirror in front of a bug or an octopus, and they want to eat it rather than than than preen themselves in front of a mirror. So not every animal has self-awareness. Okay.
+Not every animal, for example, is aware of its surroundings. Monkeys are, porpoises are. You put a mirror in front of a porpoise, and the porpoise will preen itself in front of a mirror. You put a mirror in front of a bug or an octopus, and they want to eat it rather than preen themselves in front of a mirror. So not every animal has self-awareness. Okay.
 
 [00:37:07] Unknown Speaker 3:  
 Right.
@@ -689,7 +689,7 @@ That's why your email has all these headers at the beginning explaining to you w
 That's right. Yes.
 
 [00:45:17] Michio Kaku:  
-Now then the question is if the internet becomes like a membrane, a membrane, a spherical membrane surrounding the earth, okay, and this membrane has billions of computers. I mean every human would have maybe a few hundred computers on their bodies and their glasses and their jewelry hooked up to the internet. We're talking about literally billions of of cells basically hooked up on this membrane. This membrane called the surface of the planet Earth. Right.
+Now then the question is if the internet becomes like a membrane, a membrane, a spherical membrane surrounding the earth, okay, and this membrane has billions of computers. I mean every human would have maybe a few hundred computers on their bodies and their glasses and their jewelry hooked up to the internet. We're talking about literally billions of cells basically hooked up on this membrane. This membrane called the surface of the planet Earth. Right.
 
 [00:45:44] Art Bell:  
 Right.

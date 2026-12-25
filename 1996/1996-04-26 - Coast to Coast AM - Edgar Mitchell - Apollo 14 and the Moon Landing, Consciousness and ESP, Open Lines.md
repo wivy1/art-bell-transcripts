@@ -2023,7 +2023,7 @@ But the Lovelock Gaia hypothesis that everything is interconnected and interrela
 Closer to the Native American model,
 
 [02:34:09] Edgar Mitchell:  
-It's very close to the Native American model and virtually all of the early models. Yeah, and and I think we will find it very productive if we continue to develop that model of the interconnectedness of things and how everything relates to each other, and the fact that these effects take place is hardly disputable. It is the meaning or the interpretation that is in question here.
+It's very close to the Native American model and virtually all of the early models. Yeah, and I think we will find it very productive if we continue to develop that model of the interconnectedness of things and how everything relates to each other, and the fact that these effects take place is hardly disputable. It is the meaning or the interpretation that is in question here.
 
 [02:34:41] Art Bell:  
 All right, fascinating. Do you think, given the direction that you see and I see, we're headed toward a good outcome or without change a catastrophic outcome?
@@ -2103,10 +2103,10 @@ Olof Jonsson.
 Yes. Well. Olof is indeed the one that knew about it. He was involved. That's quite true, and he also let the press know, and that got it all out in the public. That's right.
 
 [02:44:39] Caller 26 (Mary):  
-Oh, there you are, man. He was listening to you this morning when you came on, and he he was hoping that he could talk to you.
+Oh, there you are, man. He was listening to you this morning when you came on, and he was hoping that he could talk to you.
 
 [02:44:48] Art Bell:  
-Well, if he can get through, he can talk to Doctor Mitchell. Would you would you have words for him? Have you had words for him regarding his letting the press know about it?
+Well, if he can get through, he can talk to Doctor Mitchell. Would you have words for him? Have you had words for him regarding his letting the press know about it?
 
 [02:44:57] Edgar Mitchell:  
 Oh well, it was. We'd hope that that wouldn't happen. It did cause a few difficulties in keeping this within the scientific genre instead of a sensational, sensational genre. And but we did publish, you know. Dr. Rhine published the results, and everything works out the way it's supposed to. So I can't be too frustrated with Olof on that regard. But it would have been helpful if we'd announced it in a little more measured way.
@@ -2210,7 +2210,7 @@ Sure.
 It's two dimensional and three dimensional, and it turns out that the brain constructs its images much in the same way holograms are constructed, and it also turns out this may be nature's way of creating its coherence, its resonance, this interconnectedness we're talking about. Now we're getting a little heavy for a early morning show, but that's probably going to be my next book as we try to explain this in lay terms.
 
 [02:53:16] Art Bell:  
-Fascinating. Okay, we are the sum total of our experiences and maybe more. We are now entering an age where all kinds of memory and computer tricks are possible, and storage and speed or increasing of CPUs, will the day not come when information may be exchanged between biological entities and machines, or or at least I guess what we call machines now may become part biological themselves.
+Fascinating. Okay, we are the sum total of our experiences and maybe more. We are now entering an age where all kinds of memory and computer tricks are possible, and storage and speed or increasing of CPUs, will the day not come when information may be exchanged between biological entities and machines, or at least I guess what we call machines now may become part biological themselves.
 
 [02:53:44] Edgar Mitchell:  
 Well, I kind of question that, and this is a central point, so you can't be too adamant about it. But it's the fact that the inner experience of a silicon chip is probably quite different than the inner experience of a carbon based brain. So it's not likely that we will have androids that are very good humans. is it because of this subtle difference in non-locality or inner experience, which goes to our intuition, our ESP, etc., etc., all of which we humans experience because of the particular nature of our carbon-based mind, brain, spirit, if you will, which is somewhat different than a silicon silicon entity.
@@ -2231,7 +2231,7 @@ Key word.
 Yes.
 
 [02:55:04] Edgar Mitchell:  
-You just hit the key word, Art. Yes. Awareness, and this is what I describe in my book. That awareness is a fundamental attribute of nature, of the matter in nature. That if you start to examine awareness closely, as we we in science used to think, that it is a product of our evolved energetic molecules, it turns out you just can't get there from here. That awareness has to be indigenous to nature itself. Now our mentality, our ability to think, to reason, to reflect, to be self-aware-yeah, that's probably due to our evolutionary path. But awareness itself probably is not-at least that's the thesis I put forth.
+You just hit the key word, Art. Yes. Awareness, and this is what I describe in my book. That awareness is a fundamental attribute of nature, of the matter in nature. That if you start to examine awareness closely, as we in science used to think, that it is a product of our evolved energetic molecules, it turns out you just can't get there from here. That awareness has to be indigenous to nature itself. Now our mentality, our ability to think, to reason, to reflect, to be self-aware-yeah, that's probably due to our evolutionary path. But awareness itself probably is not-at least that's the thesis I put forth.
 
 [02:55:55] Art Bell:  
 Fascinating. So you-you think we, in all probability, will not actually get to awareness, and if we do, then we're getting toward the core of it all. And I have to wonder if we should even be there.
@@ -2303,7 +2303,7 @@ I bet it does.
 And that is precisely what got me on this whole path of that I've been on for the last twenty-five years. What is it that's taking place? Why is it that we experience this?
 
 [03:06:48] Art Bell:  
-All right, where where are you calling from, sir?
+All right, where are you calling from, sir?
 
 [03:06:50] Caller 29:  
 Alamo, California.
@@ -2312,7 +2312,7 @@ Alamo, California.
 All right, excellent. Thank you very much. And Dr. Mitchell, how much can you see now with the kind of mission you were on? How much detail, when you're in orbit, can you see on the Earth? You said you saw the forests burning.
 
 [03:07:10] Edgar Mitchell:  
-Well, no, you can see that. It depends on how far out you are, of course. If you are at the distance of the Moon, well, you can see the continents, provided they're not obscured by cloud cloud cover. You can see the deserts, the reddish color of the deserts, the green of the great jungles, and so forth, the blue of the water. Detail is a little more difficult to perceive, but if you get in closer, of course, then you can see magnificent detail from 100 miles up, and with our modern surveillance devices, you can read license plates from space, as you probably know.
+Well, no, you can see that. It depends on how far out you are, of course. If you are at the distance of the Moon, well, you can see the continents, provided they're not obscured by cloud cover. You can see the deserts, the reddish color of the deserts, the green of the great jungles, and so forth, the blue of the water. Detail is a little more difficult to perceive, but if you get in closer, of course, then you can see magnificent detail from 100 miles up, and with our modern surveillance devices, you can read license plates from space, as you probably know.
 
 [03:07:50] Art Bell:  
 Yes, I do. The whole series, the KH series of satellites, I do believe they can look down and read license plates. A little unnerving. All right, wild card line. You're on the air with Doctor Edgar Mitchell. Good morning.
@@ -2384,7 +2384,7 @@ And they were present here on Earth. But what they did was give us clues as to h
 What is the best theory about how the Moon was formed? Was it from Earth? There are people who feel it was early on from Earth.
 
 [03:12:20] Edgar Mitchell:  
-I will, I will, going to have to beg off a little bit. I haven't read the most recent literature, but they were formed at about the same time, early in the process, and apparently from the same giant mix. And but were, I'm maybe a little tentative here. I believe that they have had a long, long history of separate as being independent entities, but they have been may have been in conjunction at one time. There's one theory, and I'm a little confused here because I haven't studied it in quite a number of years, there was one theory that the great part of the Pacific Ocean is a place where, like Siamese twins, they were separated at one point. Indeed, I'm not sure whether that theory is held up or not. But and I'll have to beg off without reading the the more most recent literature.
+I will, I will, going to have to beg off a little bit. I haven't read the most recent literature, but they were formed at about the same time, early in the process, and apparently from the same giant mix. And but were, I'm maybe a little tentative here. I believe that they have had a long, long history of separate as being independent entities, but they have been may have been in conjunction at one time. There's one theory, and I'm a little confused here because I haven't studied it in quite a number of years, there was one theory that the great part of the Pacific Ocean is a place where, like Siamese twins, they were separated at one point. Indeed, I'm not sure whether that theory is held up or not. But and I'll have to beg off without reading the more most recent literature.
 
 [03:13:16] Art Bell:  
 All right, dear Art, please ask Dr. Mitchell about crop circles. What's his opinion? That's something I know you know, Linda Moulton Howe. As a matter of fact, I think she interviewed you for this coming Dreamland this Sunday. What do you think about these crop circles? They are odd. Any theories?
@@ -2503,10 +2503,10 @@ The what, please?
 The Army, Air Force, or Navy?
 
 [03:21:09] Edgar Mitchell:  
-I don't know that those records are are in either of those repositories anymore. People have been trying to do this for years, and it's in the literature. They tried the Freedom of Information Act to get it. We get back documents that are blacked out mostly. So I don't know that that is the right approach. You use the Freedom of Information Act and go after the information, and we're really not going to get any more information until there's a general amnesty or release of classification on these particular documents.
+I don't know that those records are in either of those repositories anymore. People have been trying to do this for years, and it's in the literature. They tried the Freedom of Information Act to get it. We get back documents that are blacked out mostly. So I don't know that that is the right approach. You use the Freedom of Information Act and go after the information, and we're really not going to get any more information until there's a general amnesty or release of classification on these particular documents.
 
 [03:21:45] Art Bell:  
-Well, as you know, Doctor, ma'am, hold on a sec. They they really did come out with fairly recent information saying, "Well, we lied. It really wasn't a balloon." The true story is it was a different kind of balloon.
+Well, as you know, Doctor, ma'am, hold on a sec. They really did come out with fairly recent information saying, "Well, we lied. It really wasn't a balloon." The true story is it was a different kind of balloon.
 
 [03:22:00] Edgar Mitchell:  
 Yeah, right.
@@ -2685,7 +2685,7 @@ Well, we conditioned because some folks had had inner ear vertigo, disorientatio
 Boy, did you enter all this with any trepidation or great thought about it before you did it, or was it just plunge ahead? Hell yes, I want to do this.
 
 [03:34:03] Edgar Mitchell:  
-Well, my my goal had been set for since 1957, as I explained earlier, and I think most of our class we where there were 19 of us selected in 1966. Most of our class had the feeling, “You mean we get paid for doing this? This is wonderful.”
+Well, my goal had been set for since 1957, as I explained earlier, and I think most of our class we where there were 19 of us selected in 1966. Most of our class had the feeling, “You mean we get paid for doing this? This is wonderful.”
 
 [03:34:25] Art Bell:  
 Yes, I know that feeling.

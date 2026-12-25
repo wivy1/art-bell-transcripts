@@ -46,7 +46,7 @@ I did not go to Ohio State, but I wanted to get that in. But more important, it 
 Well, I should say so, and my recollection is the greeting was great.
 
 [00:04:57] Richard C. Hoagland:  
-I think so. I think that is a fair assessment. You're referring, of course, to the videotape which we we made of the event and which we have made available to anybody who calls in an 800 number we have.
+I think so. I think that is a fair assessment. You're referring, of course, to the videotape which we made of the event and which we have made available to anybody who calls in an 800 number we have.
 
 [00:05:06] Art Bell:  
 That's right. Let's, I guess, go all the way back if we can to Mars, and we'll try and encapsulate so we can come forward fairly quickly, but there are a lot of people out there, and all these radio stations we have now, and they've not heard one word you've ever said about Mars.
@@ -95,7 +95,7 @@ If there has been management of information, if there has been censorship, if th
 Most of those people deserve medals because of the long hours, the dedication, the unstinting efforts, the enormous resources that they bring to their job every day without pay, without overtime, because they believed in the dream. And part of my reason for doing shows like yours over and over again is because they and all the rest of us have been cheated by the fact that they were not told what we had found on the Moon and Mars, as well as all the rest of us, and that, of course, we have to correct.
 
 [00:08:57] Art Bell:  
-All right, tell me this. Having said that about the employees, how could it could it really be that nobody at NASA knows essentially what you know, or has concluded what you have concluded, or can you not say that?
+All right, tell me this. Having said that about the employees, how could it really be that nobody at NASA knows essentially what you know, or has concluded what you have concluded, or can you not say that?
 
 [00:09:14] Richard C. Hoagland:  
 It's an excellent question, Art, and because I try to stick with evidence and data, let me let me give you some evidence. And we're we're really starting at the back end of the story now because we have much more evidence now that data on the moon, on the structures on the moon, has been withheld than we do on Mars. Mars is still a kind of open question. It's like, did anybody really know, except long after the fact? In terms of the moon, it is clear now, from our three years of inquiry, which we laid out at Ohio State last year, that someone, based on the unmanned robotic probes that were sent to the moon in the early and mid-'60s, before the astronauts went, had to have looked at and analyzed and discovered what was on those pictures, and then directed the specific Apollo missions to acquire key data in such a way that a) there would be new information, and b) the astronauts would not kill themselves.
@@ -125,7 +125,7 @@ I'll stop there for a second.
 Okay.
 
 [00:10:32] Art Bell:  
-This this is what I mean to ask. You you suggest that there is a small kernel of people, perhaps at the very top, that know these things.
+This is what I mean to ask. You suggest that there is a small kernel of people, perhaps at the very top, that know these things.
 
 [00:10:40] Richard C. Hoagland:  
 Yep.
@@ -172,7 +172,7 @@ One-third, one-third our gravity.
 Okay, about a third our gravity.
 
 [00:13:51] Richard C. Hoagland:  
-And the and the size of the planet is about half the size of Earth.
+And the size of the planet is about half the size of Earth.
 
 [00:13:55] Art Bell:  
 Wouldn't that require quite a bit of retrofire fuel to keep from crashing instead of landing?
@@ -215,7 +215,7 @@ Well, somebody's going to ask. They're going to say, "All right, you've determin
 Among other."
 
 [00:16:41] Art Bell:  
-And and then they're going to say, "This guy's a crackpot. Hyperdimensional physics. Come on." So come on, what is it?
+And then they're going to say, "This guy's a crackpot. Hyperdimensional physics. Come on." So come on, what is it?
 
 [00:16:49] Richard C. Hoagland:  
 Let's not anticipate them until they say that.
@@ -384,7 +384,7 @@ But the fact is that the face on Mars, which is 1,500 feet high, bilaterally sym
 Well, I know you're not a UFO kind of guy, and you better believe it. And the audience ought to know that too. But you are talking, after all, about an intelligence that at least at one time existed on Mars.
 
 [00:25:41] Richard C. Hoagland:  
-I'm talking about stuff that stands still. You can kick the tires. If we ever sent the the rovers and the robots back there and landed at Cydonia, the photographs and the amazing things that would come in over live TV would blow your socks off.
+I'm talking about stuff that stands still. You can kick the tires. If we ever sent the rovers and the robots back there and landed at Cydonia, the photographs and the amazing things that would come in over live TV would blow your socks off.
 
 But on the next mission back, two years ago, Mars Observer, when we and all our scientists and a lot of you guys out there tried to get NASA to go to Cydonia, orbit over with Mars Observer and take new pictures, instead of NASA saying, "Okay, that's, that's what science is, you know, hypothesis and test. We'll take the pictures. You put enough evidence together here to indicate this might be something interesting." Instead, they did everything they could, Art, to not take the pictures, to lie about the difficulty of taking the pictures, and then two days before going into orbit, the whole spacecraft disappeared. They lost it,
 
@@ -404,7 +404,7 @@ Because if you lock the photos in a drawer or in a computer for six months with 
 Photo touch or whatever.
 
 [00:26:50] Art Bell:  
-Absolutely. What's always surprised me, and it is true, Mars is full of a lot of very uninteresting topography, and so if you had something that that was at least controversial, and interesting, they would go back there first, not not not at all, but first. And and they didn't. They didn't want to.
+Absolutely. What's always surprised me, and it is true, Mars is full of a lot of very uninteresting topography, and so if you had something that was at least controversial, and interesting, they would go back there first, not not not at all, but first. And they didn't. They didn't want to.
 
 [00:27:13] Richard C. Hoagland:  
 Which gives credence to the suspicion that maybe there's a hidden agenda. Maybe there are people in NASA who know that this is not kooky and crazy, but in fact is real, and for reasons that we can of course speculate about freely, they don't want the American people or the rest of the world to know that there were ruins on Mars because- And you may fill in the blanks.
@@ -469,7 +469,7 @@ They waited 14 hours to let us know, and I said to one reporter, "Were they wait
 NASA JPL had told reporters gathered in California within minutes of each of these glitches. On this particular glitch, when it disappeared, they waited, and they waited, and they waited. They waited 14 hours until exactly when the interview and the debate between me and Bevan French on ABC ended. And then NASA, when their man came off very badly because he couldn't answer the question, "Why not take the pictures of Cydonia and show these guys are are crazy if they're crazy?" When that interview ended, when that debate ended, that's when NASA said, "Oh, by the way, guys, we lost Mars Observer last night, 14 hours ago."
 
 [00:32:54] Art Bell:  
-And so you you were on the show making the case that
+And so you were on the show making the case that
 
 [00:32:57] Richard C. Hoagland:  
 We had a right to find out from live television with no censoring, with new photography. If this hypothesis will stand the test of science, the test of time, which is simply take the damn pictures. Like I said that, and Bevan French temporized and said, "What pictures?"
@@ -481,7 +481,7 @@ Why were they saying they wouldn't? In other words, again, with so much topograp
 Well, they basically said that you could not base a valid scientific hypothesis on two pictures at two sun angles, and that we were all arguing over tricks of light and shadow, and there were much more important scientific things to be done with the taxpayer money.
 
 [00:33:41] Art Bell:  
-Really, really, like like what?
+Really, really, like what?
 
 [00:33:45] Richard C. Hoagland:  
 Well, take pictures of those boring things that you're talking about.
@@ -506,7 +506,7 @@ And if I'm if I'm flying over L.A., all right, to use an use an analogy, in a sa
 Right.
 
 [00:34:44] Richard C. Hoagland:  
-And I'm aiming for, you know, you know, City Hall. Remember City Hall in in The Day the Earth Did Not- The Earth Is Still.
+And I'm aiming for, you know, you know, City Hall. Remember City Hall in The Day the Earth Did Not- The Earth Is Still.
 
 [00:34:52] Art Bell:  
 Yes, of course.
@@ -555,7 +555,7 @@ Did it really?
 No.
 
 [00:36:32] Art Bell:  
-I I remember asking you that a long time ago, and you said you gave me the same answer, and you said you thought that spacecraft still was up there taking photographs.
+I remember asking you that a long time ago, and you said you gave me the same answer, and you said you thought that spacecraft still was up there taking photographs.
 
 [00:36:40] Richard C. Hoagland:  
 We have figured out how they did it.
@@ -572,7 +572,7 @@ I laid this out for our audience in L.A. because, as you know, I've recently don
 Yes.
 
 [00:36:56] Richard C. Hoagland:  
-And everyone was quite impressed. And in fact, I asked for a show of hands as to whether people felt that we had put together a circumstantial case. It's, it's amazing now how much of this depends on circumstantial evidence.
+And everyone was quite impressed. And in fact, I asked for a show of hands as to whether people felt that we had put together a circumstantial case. It's amazing now how much of this depends on circumstantial evidence.
 
 We have no eyewitnesses in the O.J. trial, but we're going to hang a man on circumstantial evidence. Well, I've got enough circumstantial evidence to hang somebody in NASA for basically lying to the American people that Mars Observer disappeared. And when we have the time later this morning, we will lay out the evidence and let your audience decide if we have figured it out.
 

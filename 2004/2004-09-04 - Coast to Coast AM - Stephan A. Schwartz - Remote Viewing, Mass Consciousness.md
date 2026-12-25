@@ -2366,7 +2366,7 @@ No, they're into making money. Slot machines produce a fixed amount. They tweak 
 There are laws, though. I mean, the gaming commission keeps them on their toes, and
 
 [02:39:01] Stephan A. Schwartz:  
-That's right. They-they like the laws. They make more money. You know, it's like the same thing happened to Las Vegas. Is that's happening in Russia now? The guys who may have started out bogus, they-they figured out that it was easier and cheaper and more profitable to be straight.
+That's right. They like the laws. They make more money. You know, it's like the same thing happened to Las Vegas. Is that's happening in Russia now? The guys who may have started out bogus, they figured out that it was easier and cheaper and more profitable to be straight.
 
 [02:39:18] Art Bell:  
 Yeah, yeah,

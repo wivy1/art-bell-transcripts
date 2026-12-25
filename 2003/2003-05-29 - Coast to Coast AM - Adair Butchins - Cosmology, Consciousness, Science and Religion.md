@@ -110,7 +110,7 @@ Man, I'm telling you right now, this is just all right. Let's ask you, assuming 
 Right.
 
 [00:30:43] Art Bell:  
-And there shouldn't be that much inductance to provide that much coupling to have anywhere near what we're seeing here. Assuming, assuming just for a second that it's not that, then what do you think it could be?
+And there shouldn't be that much inductance to provide that much coupling to have anywhere near what we're seeing here. Assuming just for a second that it's not that, then what do you think it could be?
 
 [00:30:54] Caller 1:  
 The obvious first idea is that you're actually picking up static from wind, but I from what you said, they don't.
@@ -568,7 +568,7 @@ Is the fact that there are very very special factors in the universe that seem t
 I thought it was mediocre.
 
 [01:02:07] Adair Butchins:  
-The life is common, but you could not get life in the universe unless certain conditions were fulfilled. There, there has to be certain. One has to have carbon made in the center of stars, because without carbon, there is no life. Now, the many of the laws of physics make life possible under the right conditions.
+The life is common, but you could not get life in the universe unless certain conditions were fulfilled. There has to be certain. One has to have carbon made in the center of stars, because without carbon, there is no life. Now, the many of the laws of physics make life possible under the right conditions.
 
 [01:02:36] Art Bell:  
 Yes.
@@ -628,7 +628,7 @@ Yeah. Sure.
 And we happen to be living in one of them.
 
 [01:09:45] Art Bell:  
-Yes, and and but but we just look around us and we say, "Holy mackerel! Everything had to be exactly so, or we wouldn't be here." Well, right.
+Yes, and but we just look around us and we say, "Holy mackerel! Everything had to be exactly so, or we wouldn't be here." Well, right.
 
 [01:09:53] Adair Butchins:  
 Yes.

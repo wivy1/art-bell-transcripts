@@ -2183,7 +2183,7 @@ Yeah. Yeah. That-that's ten percent of a large number is is still a large number
 It would.
 
 [02:27:23] Seth Shostak:  
-So the fact that ten percent of them are not explained, you know, you could say, "Well, that that that somehow proves aliens," but I don't think it does. I think that maybe to just to be very succinct in an answer to Larry, I I personally don't think that the evidence is there that they're visiting us. But the advantage of this experiment is that we don't claim success yet. We haven't had success yet. But if we do claim success,
+So the fact that ten percent of them are not explained, you know, you could say, "Well, that that that somehow proves aliens," but I don't think it does. I think that maybe to just to be very succinct in an answer to Larry, I personally don't think that the evidence is there that they're visiting us. But the advantage of this experiment is that we don't claim success yet. We haven't had success yet. But if we do claim success,
 
 [02:27:49] Art Bell:  
 It'll be the big one.
@@ -2192,7 +2192,7 @@ It'll be the big one.
 But but more than that, more than that, you can check it out for yourself, or anybody with a big antenna can go check it out, and there are a lot of big antennas around. So it isn't one of those things that it's a matter of well, your interpretation versus my interpretation, or you know, it's like a scientific experiment. If you claim success, immediately ten other teams will run out into the field and check it out and prove you're right or wrong.
 
 [02:28:13] Art Bell:  
-But really, really though, some scientists are in the exact same position with respect to ufology as you are with listening for the big one, you know, the signal. There's quite a bit of, or at least some conventional science that's beginning to say, look, these reports cumulatively deserve scientific study. And I'm sure you're aware of that that report out of out of Europe. It was out of Europe some months ago or a year ago, and legitimate study. In other words, there are things that are simply inexplicable, and so science should devote a little of its attention to seeing if there might be something here.
+But really, really though, some scientists are in the exact same position with respect to ufology as you are with listening for the big one, you know, the signal. There's quite a bit of, or at least some conventional science that's beginning to say, look, these reports cumulatively deserve scientific study. And I'm sure you're aware of that report out of Europe. It was out of Europe some months ago or a year ago, and legitimate study. In other words, there are things that are simply inexplicable, and so science should devote a little of its attention to seeing if there might be something here.
 
 [02:28:58] Seth Shostak:  
 Well, in principle, there's nothing wrong with that. Actually, I mean, it would be you know pretty pigheaded to say you know let's let's just ignore it all. That's that's not the way science works either.
@@ -2255,7 +2255,7 @@ Right. Well, exactly. That's that's the next point, and there I'm afraid you got
 And I am willing to do that. In fact, it it is demanded that you do that. Perhaps even as the first, most likely option. But the problem here is that if that's true, then again we have a really, really big secret that we're keeping really well.
 
 [02:34:00] Seth Shostak:  
-Well, let let me ask this. I mean, it's not my my task here to ask the questions.
+Well, let me ask this. I mean, it's not my task here to ask the questions.
 
 [02:34:04] Art Bell:  
 No, you can ask whatever you want.
@@ -2312,7 +2312,7 @@ You bet.
 Okay, and and so yeah, that could happen, and and maybe that has happened, and maybe we're being reported on. But you know, what does that tell us? I mean,
 
 [02:36:35] Art Bell:  
-All right, that's as far. That's good. That's as far as I've heard you go. Listen, SETI is not funded by our government, as you pointed out, thanks in part to the actions of my senator here in Nevada. So, it it operates, I guess, on donations from what industry, individuals. How do you guys eat?
+All right, that's as far. That's good. That's as far as I've heard you go. Listen, SETI is not funded by our government, as you pointed out, thanks in part to the actions of my senator here in Nevada. So, it operates, I guess, on donations from what industry, individuals. How do you guys eat?
 
 [02:36:58] Seth Shostak:  
 Right. Well, down here, rather carefully, because a lot of bones in the chicken. But in fact, the Institute SETI activities are funded by indeed private donations, and they're almost all not almost all, are individual donations. In other words, they're not from corporations in general. They're from individuals, people who just think that this is an interesting thing to do. Because after all, you know, a hundred years ago we could have been having this conversation about whether there's somebody up there in space looking down on us, but we wouldn't be having it on the radio. We wouldn't have had the technology to do that.
@@ -2327,7 +2327,7 @@ And so this is a special moment in time, the first moment in time in the whole h
 Sure.
 
 [02:37:51] Seth Shostak:  
-So, you know, they they say it's worth a little bit of money. The government isn't funding this, and so they, they make donations to the SETI Institute to to help us do this experiment.
+So, you know, they say it's worth a little bit of money. The government isn't funding this, and so they make donations to the SETI Institute to help us do this experiment.
 
 [02:38:01] Art Bell:  
 Seth, I think it's worth a lot of money, and I I think that if we can talk anybody out there into leaving you their estate, or just sending you ten bucks or whatever it is, I really really really would like to get an address where people could make a donation.
@@ -2366,7 +2366,7 @@ All right. So, all donations, obviously, are welcome, right?
 That's that's for sure.
 
 [02:39:36] Art Bell:  
-I I think the work you're doing is so important that if I you know I might put you in my will. I'm serious about that. It's that important. For all the arguments that I've given you, you know, if your if what you're doing turns out to be a success, Seth, then everything that mankind knows and thinks, and hopes and dreams, changes. It all it all becomes. There's some new reality. There's some. I think it would change the world. I think it would change socially the entire world and what we all believe. It's that big a deal. So you'll have my support, Seth. Listen. Are you good for one last hour?
+I think the work you're doing is so important that if I you know I might put you in my will. I'm serious about that. It's that important. For all the arguments that I've given you, you know, if your if what you're doing turns out to be a success, Seth, then everything that mankind knows and thinks, and hopes and dreams, changes. It all it all becomes. There's some new reality. There's some. I think it would change the world. I think it would change socially the entire world and what we all believe. It's that big a deal. So you'll have my support, Seth. Listen. Are you good for one last hour?
 
 [02:40:25] Seth Shostak:  
 I am, and you know one thing we might want to talk about. It's up to you, Art. But and the callers, of course, is exactly what the impact might be. We really haven't gotten around to that, other than whether the word would get out if we were to find a signal.
@@ -2543,7 +2543,7 @@ Yep.
 Kind of an interesting message. Or you don't figure it out. You know, it's it's sort of like picking up the, you know, a Neanderthal picking up somebody's modem. The Neanderthal will never figure that out. Okay, but you can imagine now that all these bits are coming in, and people are recording all these bits, and they're being spread around the world so that people can all work on them. Or, you know, if your scenario is correct, maybe they're not being spread around the world. But anyhow, there are all these bits coming in, and if you can figure them out, then things really change because now you're getting information from a very advanced civilization. It's not going to be like in the movies, where the civilization is always more or less at our level of understanding. They'll be way ahead of us. So then they, you know, they can tell you all sorts of interesting stuff, and you know, maybe you can short circuit 100,000 years of history or something. That's one possibility, and clearly that's an interesting one.
 
 [02:54:00] Art Bell:  
-It's it's almost impossible to contemplate. And have there been any studies done on, you know, even just those first years when you really didn't know all that much? In a lot of ways, that might be a more a wilder time because everything's possible at that point, and how the institutions would would react, and that's what makes me ask you all these questions about the one area where we disagree, because I think the guys had come in on you, but
+It's it's almost impossible to contemplate. And have there been any studies done on, you know, even just those first years when you really didn't know all that much? In a lot of ways, that might be a more a wilder time because everything's possible at that point, and how the institutions would react, and that's what makes me ask you all these questions about the one area where we disagree, because I think the guys had come in on you, but
 
 [02:54:35] Seth Shostak:  
 well,
@@ -2552,7 +2552,7 @@ well,
 I know you say not, I just I think they would.
 
 [02:54:38] Seth Shostak:  
-Well, that that would obviously if if if he had that sort of cover up, which as I've said, I don't think would happen. In fact, I don't think it could happen. But you know, let's let's say that it did happen, it would still be very perplexing for the people who were stuck with all these bits.
+Well, that that would obviously if if if he had that sort of cover up, which as I've said, I don't think would happen. In fact, I don't think it could happen. But you know, let's say that it did happen, it would still be very perplexing for the people who were stuck with all these bits.
 
 [02:54:52] Art Bell:  
 Yeah, sure would.
@@ -2690,7 +2690,7 @@ All right, all right. Back to these people waiting on the line, and they have be
 Hello.
 
 [03:08:42] Art Bell:  
-Hello. Where are where are you, sir? Indianapolis area. Okay. David. Yes, David.
+Hello. Where are you, sir? Indianapolis area. Okay. David. Yes, David.
 
 [03:08:48] Caller 8 (David):  
 Wouldn't it be? I got a question. If is noise from the galactic center any type of a problem? Is life in the galactic center?
@@ -2840,7 +2840,7 @@ A security thing?
 It's just humans. Well, you know, security is not a big deal here, but normally they don't allow people to come into the observing rooms, you know, simply because of problems with staffing and so forth. There's a big visitor center here. They get thousands and thousands of visitors a week. So.
 
 [03:16:26] Art Bell:  
-So you're you're you're kind of like the Boulder Dam tour.
+So you're kind of like the Boulder Dam tour.
 
 [03:16:29] Seth Shostak:  
 Exactly. That's right. It's closer to Boulder Dam than Area 51, I suspect.
@@ -2885,7 +2885,7 @@ I do.
 I can't believe it. I know. All right. All right. Yeah. Yeah. I think that's a very good point, Seth. He makes that, like much of what NASA has done, the results may not be exactly those sought after or intended as the mission statement, but you get a lot of interesting sort of sidebar benefits that sometimes do really interesting things in society and help out. You learn things.
 
 [03:17:54] Seth Shostak:  
-Yeah. No doubt about that. Well, that's the lesson of basic research in almost any field that you do basic research mostly out of curiosity. The scientists aren't thinking so much of what practical import this might have, you know. And they do a little bit of basic research and discover, for example, radio waves, and it turns out that has enormous practical benefit. The same with a lot of stuff that NASA has done; it has practical benefits or even unforeseen scientific benefits. So the caller is absolutely right. It may be that the big payoff from SETI is is the discovery of some, you know, fantastic new natural phenomenon. I mean, that could happen too. So you'd never know. You do the experiment, you think you know what you're going to find, but you often find something you didn't expect.
+Yeah. No doubt about that. Well, that's the lesson of basic research in almost any field that you do basic research mostly out of curiosity. The scientists aren't thinking so much of what practical import this might have, you know. And they do a little bit of basic research and discover, for example, radio waves, and it turns out that has enormous practical benefit. The same with a lot of stuff that NASA has done; it has practical benefits or even unforeseen scientific benefits. So the caller is absolutely right. It may be that the big payoff from SETI is the discovery of some, you know, fantastic new natural phenomenon. I mean, that could happen too. So you'd never know. You do the experiment, you think you know what you're going to find, but you often find something you didn't expect.
 
 [03:18:39] Art Bell:  
 What was that?
@@ -2894,13 +2894,13 @@ What was that?
 I think that was at your end, not at mine.
 
 [03:18:43] Art Bell:  
-Yeah, it was. I can't let you make all the sounds. Well, you know, these shows they go so quickly, and there's so much. How long are you going to be down there? I'm down here for another week. For about another week, huh? Another week. How many times a year are you down there? Twice. Twice a year for what? A couple of weeks each time? Typically two three weeks. What What actually takes you down there? Are you reviewing what's being done? What work are you doing when you're there?
+Yeah, it was. I can't let you make all the sounds. Well, you know, these shows they go so quickly, and there's so much. How long are you going to be down there? I'm down here for another week. For about another week, huh? Another week. How many times a year are you down there? Twice. Twice a year for what? A couple of weeks each time? Typically two three weeks. What actually takes you down there? Are you reviewing what's being done? What work are you doing when you're there?
 
 [03:19:14] Seth Shostak:  
-Well, my my principal job when I'm here is to be, you know, one of the observers. I actually sit at the telescope. Usually, my shift is from six to midnight, and then we have a second shift from midnight to six a.m. And you sit here and you know watch what's going on. It's pretty much automated, but in the case of the signal, of course, you need human intervention.
+Well, my principal job when I'm here is to be, you know, one of the observers. I actually sit at the telescope. Usually, my shift is from six to midnight, and then we have a second shift from midnight to six a.m. And you sit here and you know watch what's going on. It's pretty much automated, but in the case of the signal, of course, you need human intervention.
 
 [03:19:35] Art Bell:  
-You bet. By the way, what what time is it now in Puerto Rico?
+You bet. By the way, what time is it now in Puerto Rico?
 
 [03:19:38] Seth Shostak:  
 Well, it's almost 7:00 a.m.
@@ -2915,7 +2915,7 @@ It's four hours. We're out in the Atlantic a bit.
 My my, God! It has been such a pleasure having you on, and we must do this again. But having you on the webcam has been particularly neat. We thought of that at the last moment. Had you thought of that prior to this interview?
 
 [03:20:00] Seth Shostak:  
-Well, we had actually. I talked to the guys who helped put this thing together back in California this afternoon, and I I asked them. I said, “Do you think I ought to mention to Art that we had this webcam?” I didn't realize you'd already figured it out.
+Well, we had actually. I talked to the guys who helped put this thing together back in California this afternoon, and I asked them. I said, “Do you think I ought to mention to Art that we had this webcam?” I didn't realize you'd already figured it out.
 
 [03:20:13] Art Bell:  
 My webmaster did.

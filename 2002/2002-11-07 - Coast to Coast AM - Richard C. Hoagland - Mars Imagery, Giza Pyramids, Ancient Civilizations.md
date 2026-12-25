@@ -2083,7 +2083,7 @@ I've heard. I've seen sketches. It's pretty weird.
 Yeah, it is weird.
 
 [01:56:36] Richard C. Hoagland:  
-Given that this stuff's been sitting there, you know, available to tourists and anybody else for literally thousands of years, the idea that the keeper of the flame in the 21st century would be building a wall to guard access to the pyramids-what, what more can happen to them?
+Given that this stuff's been sitting there, you know, available to tourists and anybody else for literally thousands of years, the idea that the keeper of the flame in the 21st century would be building a wall to guard access to the pyramids-what more can happen to them?
 
 [01:56:54] Art Bell:  
 I don't know. His political stock over there has been rising quickly.

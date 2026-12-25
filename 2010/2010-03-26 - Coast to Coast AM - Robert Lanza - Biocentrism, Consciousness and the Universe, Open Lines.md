@@ -600,7 +600,7 @@ Hi.
 It's nice talking with you, and it's so exciting. You have a wonderful guest tonight, and you know we know who was there before the Big Bang. God was there, you know.
 
 [01:46:38] Art Bell:  
-I guess that's what I was driving. Yeah, I was driving at that. I mean, there has to be there has to be a consciousness. He said it again and again and again. Without consciousness, there is nothing. Well, there was nothing, and then there was something. So there had to be a consciousness involved. Now, whose would that be?
+I guess that's what I was driving. Yeah, I was driving at that. I mean, there has to be a consciousness. He said it again and again and again. Without consciousness, there is nothing. Well, there was nothing, and then there was something. So there had to be a consciousness involved. Now, whose would that be?
 
 [01:46:57] Caller 4:  
 Well, I understand because two of my brothers have their doctorate in physics. So we've got, you know, I've been listening to this all my life. But what I think is that consciousness has no boundaries.
