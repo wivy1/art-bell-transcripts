@@ -2405,7 +2405,7 @@ Number one. Why don't?
 Yeah, this is Richard in Tennessee, Spring Hill.
 
 [01:58:58] Art Bell:  
-Where- where are you?
+Where are you?
 
 [01:58:59] Caller 6 (Richard):  
 Spring Hill, Tennessee, where the Saturns are built.

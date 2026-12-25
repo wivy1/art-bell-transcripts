@@ -1257,7 +1257,7 @@ All right. So people who saw this, or people who want to at least support the ef
 That's true. And I'll try to get back to everybody. It may take me a little while, but I do eventually get back to everybody.
 
 [01:21:29] Art Bell:  
-Well, you're a courageous lady. I wish you well. And listen, Frances, the minute you need some help, you call me up, and and I'll get you on the air.
+Well, you're a courageous lady. I wish you well. And listen, Frances, the minute you need some help, you call me up, and I'll get you on the air.
 
 [01:21:40] Frances Emma Barwood:  
 Okay.
@@ -2905,7 +2905,7 @@ Well, I've just got a word. There's been a couple of earthquakes. The V-A-N-U-A-
 No problem.
 
 [02:59:16] Art Bell:  
-So they ran a TV thing on me there in Sacramento. What, what was the the angle?
+So they ran a TV thing on me there in Sacramento. What was the angle?
 
 [02:59:25] Caller 28 (Bob):  
 Really, they just kind of talked about you, you know, how you like to take callers and explore, you know, the unknown, you know, Bigfoot and UFOs and stuff. When they also interviewed your wife.

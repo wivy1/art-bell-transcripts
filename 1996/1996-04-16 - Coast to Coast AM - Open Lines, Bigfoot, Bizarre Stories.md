@@ -1170,7 +1170,7 @@ Call toll free 1-800-618-8255. No, no, no, no. You're not allowed to use your la
 Oh, I'm not. Oh.
 
 [01:15:35] Art Bell:  
-So I I just had to take all that out. So let's let's start again. Your name is Joe?
+So I just had to take all that out. So let's start again. Your name is Joe?
 
 [01:15:39] Caller 15 (Joe):  
 Yeah.
@@ -1218,7 +1218,7 @@ Hi, Paul.
 And I'd like to read you something here.
 
 [01:16:36] Art Bell:  
-Read me, please. Don't. What What is it concern?
+Read me, please. Don't. What is it concern?
 
 [01:16:39] Caller 16 (Paul):  
 Oh, well, it's civil rights.
@@ -1666,7 +1666,7 @@ and it's like a roll of the dice. I mean, if the DNA comes back as human, then y
 Yeah, so I would, I would, I understand what Bugs says with all the incredulity in your audience, and you know, if I were Bugs, I might pull out too. And if I were you, I don't, I think I might respect his request to hold off on replaying the interview. And
 
 [01:42:58] Art Bell:  
-well, I've got to respect what I promised on a professional level, and that that I will. Now, with regard to the replay of the interview, once it's public domain, I, I, I don't know, but he's made a request, and so I've got to think about that, and I will.
+well, I've got to respect what I promised on a professional level, and that I will. Now, with regard to the replay of the interview, once it's public domain, I don't know, but he's made a request, and so I've got to think about that, and I will.
 
 [01:43:14] Caller 25:  
 Tough call. Okay, thanks a lot.
@@ -1981,7 +1981,7 @@ No.
 I'm thinking of you. Play it sometimes when somebody says something really serious.
 
 [01:57:51] Art Bell:  
-No, I, I, I can't say that I can pluck the name of that based on your description out of the air. No.
+No, I can't say that I can pluck the name of that based on your description out of the air. No.
 
 [01:57:56] Caller 31 (Joseph):  
 Oh, okay. The movie recommendation, by the way, it's a pleasure speaking you for the first time. Is a movie called Jacob's Ladder. You'd really like that.
@@ -2379,7 +2379,7 @@ Hello.
 I hate to sound like a parrot, but you are one hard guy to get hold of.
 
 [02:19:39] Art Bell:  
-Well, I'm glad you made it. Where where are you?
+Well, I'm glad you made it. Where are you?
 
 [02:19:41] Caller 37:  
 I'm in Cheyenne, Wyoming.
@@ -2858,7 +2858,7 @@ All right. You've got your radio on, don't you?
 Hang on, I'm going to turn it down.
 
 [02:52:54] Art Bell:  
-Yeah, thank you. Look, I I don't want to have to tell people to do that. When you get on the air, turn it down, turn it off automatically. All right, go ahead, sir.
+Yeah, thank you. Look, I don't want to have to tell people to do that. When you get on the air, turn it down, turn it off automatically. All right, go ahead, sir.
 
 [02:53:02] Caller 44:  
 He just seemed real genuine, and his voice almost trembled.

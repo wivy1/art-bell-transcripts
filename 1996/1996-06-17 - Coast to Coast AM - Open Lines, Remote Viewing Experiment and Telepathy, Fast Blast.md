@@ -115,7 +115,7 @@ Thank you.
 Just call and wish happy birthday. And I think that I got your watch the other day. I thought it was a real good watch.
 
 [00:26:17] Art Bell:  
-Yeah. By the way, the the watches, by the way, are almost gone.
+Yeah. By the way, the watches, by the way, are almost gone.
 
 [00:26:21] Caller 2:  
 I ordered the very first day
@@ -357,7 +357,7 @@ Brent in Washington. What's on your mind, Brent?
 Hey, I wanted to thank you for some very interesting radio last week.
 
 [00:34:42] Art Bell:  
-Glad you enjoyed it. You you don't want to miss Graham Hancock tomorrow night.
+Glad you enjoyed it. You don't want to miss Graham Hancock tomorrow night.
 
 [00:34:45] Caller 5 (Brent):  
 Okay, I think I was the one that started that because I was asking about Hale-Bopp, and then all of a sudden you brought all these people on your show.
@@ -662,7 +662,7 @@ Hello. Hello.
 I'm calling Art Bell.
 
 [00:45:17] Art Bell:  
-Well, you you have Art Bell. That's me.
+Well, you have Art Bell. That's me.
 
 [00:45:20] Caller 9:  
 Oh gee, I can't hardly believe that I actually got a hold of you.
@@ -1387,7 +1387,7 @@ The first
 Ring was. I got off. Yes, I got the AT and T number off your web page and the international number, and that's my first dial when I got you. Are you able
 
 [01:14:22] Art Bell:  
-To get the the web
+To get the web
 
 [01:14:23] Caller 18 (Salim):  
 Over there? Oh yeah.
@@ -1678,7 +1678,7 @@ He certainly did. It's very scary. I hope that half the scary things that you di
 Thank you, my friend.
 
 [01:24:46] Art Bell:  
-And by the way, if you want a copy of the Major Dames's interview, which everybody is wanting, or the the one previous to it, the previous night, you can get copies of shows that I do, interview programs. Maybe tomorrow night's Graham Hancock interview. We'll be back.
+And by the way, if you want a copy of the Major Dames's interview, which everybody is wanting, or the one previous to it, the previous night, you can get copies of shows that I do, interview programs. Maybe tomorrow night's Graham Hancock interview. We'll be back.
 
 [01:26:37] Art Bell:  
 Good morning everybody. I'm Art Bell, and we're roaring through the night. I just spent the better part of that newscast, the better part of it, concentrating on my remote viewing target. We're providing you with a remote viewing target. We're trying another remote viewing experiment. Still hyped up because of Major Dames's appearance here, and so I've got an item that I brought into the room. that nobody could guess in a million years, unless you really can see it. And what I suggest is you draw it or send me email. Fax it to me. My fax number is area code seven zero two seven two seven eight four nine nine. Draw what you think you see. Seven zero two seven two seven eight four nine nine. If anybody hits this, then there is no doubt about it. Remote viewing is real. Or send me email at the artbell at aol dot com. Artbell at aol dot com. And as much as I'm able during the show, I'm glancing over and really boring in and concentrating on this object. So email or fax if you can. Otherwise, the news of the day: ValuJet flies no more. The FAA shut them down at midnight. I guess that was Eastern time. And there's something about this that really bothers me. All of a sudden, ValuJet is not airworthy after they have checked after the fact of the crash. I remember the day after the crash, FAA said ValuJet has met all safety qualifications; they are safe to fly.
@@ -3287,7 +3287,7 @@ No, I'm not. East of the Rockies, you're on the air. West of the Rockies, you're
 Hi, Art. [unclear] from L.A. The other day, I saw in our news here that 14 tourists in Scotland saw the Loch Ness monster and confirmed it for about five minutes. Why didn't any of them have a camera?
 
 [02:27:26] Art Bell:  
-It's a it's a a good question. I also heard that same news. Fifteen people saw the Loch Ness monster. Wildcard line, you're on the air.
+It's a good question. I also heard that same news. Fifteen people saw the Loch Ness monster. Wildcard line, you're on the air.
 
 [02:27:32] Caller 93 (Kiwi):  
 This is Kiwi at Honolulu. How you doing? Just one point, everybody. The Bible is a very nice story, but don't take it so seriously. Also, watch A and E biography on A and E.
@@ -3335,7 +3335,7 @@ Thanks, Bryn. That's so Bryn. West of the Rockies, you're on the air.
 Hey, in Denver, we just had Graham Hancock here, and he he had a great speech there. But I wanted to say when you get him in there, you know, he he overlooked the fact that the Sphinx is obviously a combination of Virgo and Leo. It did not begin in Leo. It began in Virgo.
 
 [02:29:00] Art Bell:  
-All right, we'll ask him about that. First time caller line. Call us toll free at 1-800-618-8255. That's terrible. That's I I can't hear that. Wildcard line, you're on the air.
+All right, we'll ask him about that. First time caller line. Call us toll free at 1-800-618-8255. That's terrible. That's I can't hear that. Wildcard line, you're on the air.
 
 [02:29:15] Caller 99:  
 Hi Art.
@@ -4387,7 +4387,7 @@ All right.
 Well, my my dog, I thought he brought home a chupacabra. I was all excited. This thing was just a bloody mess, but I thought it was a chupacabra. And a couple days later, my next door neighbor came over, and he's missing his pet snake. So we go out to the doghouse, and Art, it wasn't a chupacabra. It was a chewed up cobra.
 
 [02:58:18] Art Bell:  
-Chewed up cobra. All right, thank you. It's Fast Blast, is is like everything else, I guess. Once you get it started, you can't get it stopped. East of the Rockies, you're on the air. Hello.
+Chewed up cobra. All right, thank you. It's Fast Blast, is like everything else, I guess. Once you get it started, you can't get it stopped. East of the Rockies, you're on the air. Hello.
 
 [02:58:30] Caller 187 (Gene):  
 Yes. Hi, Art. I was wondering if you and Major Dames could come up with some kind of a test where we can see-not see, but hear on the radio-that what he says is actually true. Because what he says, I give it a confidence factor of about nine point five out of ten. I mean, when I hear it over the radio, However, I'd like to before I take his his put down forty five hundred dollars to take his course. I'd like to make sure that what he what he is saying is he can actually do.
@@ -4993,7 +4993,7 @@ What about use?
 Ah, boy, I don't know that it's used really well. Has a low melting point, and they're useful in electrical fuses and boilers. And I'm just not really sure. That's just might have something to do with the metal. Maybe the metal doesn't shrink. Alloy doesn't.
 
 [03:15:50] Art Bell:  
-If, if you get the opportunity, do you have a computer?
+If you get the opportunity, do you have a computer?
 
 [03:15:53] Caller 199 (Scott):  
 Sure.

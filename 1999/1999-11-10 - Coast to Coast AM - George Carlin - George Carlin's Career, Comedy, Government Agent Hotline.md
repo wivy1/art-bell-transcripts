@@ -991,7 +991,7 @@ Quite well, thank you. I-
 You do cut it kind of closely on your show.
 
 [01:25:00] Art Bell:  
-Oh man, I'll tell you. I I called Bally's, and they are very protective of you, George. I got a lady who said, "Well, I can't do that. Let me get my supervisor." Really? Yeah, they should get a supervisor, and they well, we don't know if we can do that. We'll have to screen that call.
+Oh man, I'll tell you. I called Bally's, and they are very protective of you, George. I got a lady who said, "Well, I can't do that. Let me get my supervisor." Really? Yeah, they should get a supervisor, and they well, we don't know if we can do that. We'll have to screen that call.
 
 [01:25:14] George Carlin:  
 Oh, yeah.
@@ -1315,7 +1315,7 @@ There is a big price to pay.
 Sure,
 
 [01:41:09] Art Bell:  
-For for being famous, isn't there?
+For being famous, isn't there?
 
 [01:41:11] George Carlin:  
 There is, and at the same time, may I point out? Because I'm a pretty positive with all that stuff I said about disasters and the end of the world.
@@ -1858,7 +1858,7 @@ How did you feel about the cross from doing albums to television? That's a big j
 Well, all during my album career, and before that, when I had an earlier surge of popularity as a straight kind of a stand-up, you know, suit and tie, short hair, I had a wonderful career in the 60s of being what you'd call a mainstream comedian. I did all the big variety shows. I did 25 Merv Griffin's and about 30 Mike Douglas's and 11 Ed Sullivan's. So I had a career before my hair got long and I got more personal with my comedy. But I, I always did television, and all, all I ever wanted from TV. There are two ways I do television. One is to go on Letterman or go on the Leno show, and in exchange for my coming on, just like any movie star or any you know kind of a actress or a band leader, I come on and I give them a little marquee value, and they give me a chance to plug whatever I'm plugging. So that's one way of doing television. And in those cases, I don't try to change their rules. I'm not there to be controversial. I'm there for a commercial bargain I'm striking.
 
 [02:20:29] Art Bell:  
-So you you save the controversy for the albums or the HBOs.
+So you save the controversy for the albums or the HBOs.
 
 [02:20:32] George Carlin:  
 Yeah, HBO is my real art, you know, and I refer to it as art, even though that's your first name, Art. I know it sounds pretentious sometimes for a comedian to use the word art. It is entertainment first, but there's an artistic process on. It's a writing job, and you are interpreting the world through your own prism. So that's an artistic process. And I go to HBO just to show pictures of what I do. It's really essentially nothing but my theater act shown in your home, the same way a baseball game is. The baseball game happens in the stadium, but they show them at home unchanged. That's what I do for HBO.
@@ -2098,7 +2098,7 @@ That's right.
 So it was a good station, and I had a very lucky childhood. I got to plan my own life and live it out, and I consider myself a very lucky man. And I've worked hard for it too, but that's genetic, you know. Working hard is not something you decide. It's something that comes to you because you kind of feel like you ought to do it.
 
 [02:33:49] Art Bell:  
-I I always knew too exactly what I was going to do. Radio all the way, and it's been that all my life. And but but there are so many people out there who are, I don't know, they're they have no idea what they want to do. Yeah. You talk to the kids, and like I don't know.
+I always knew too exactly what I was going to do. Radio all the way, and it's been that all my life. And but there are so many people out there who are, I don't know, they're they have no idea what they want to do. Yeah. You talk to the kids, and like I don't know.
 
 [02:34:03] George Carlin:  
 Well, they don't have an overriding interest, or an overriding talent, or an overriding goal, or art form that you know kind of drives them. Something that takes over.
@@ -2431,7 +2431,7 @@ Oh, you obviously do.
 Sure, we all do. We all have many facets, and that's what I tell sometimes. That when I did that show, people would say, "Well, well, how can you do that?" And I'd say, "Well, use it as a learning tool for your child to show them that people have more than one facet. People are not all monochromatic; they have different aspects to them. And I have this aspect as well as the one you know, the profane one."
 
 [02:47:44] Art Bell:  
-But you can walk that line so well. I I guess that's just a part of being good at what you do. Have you seen the movie The Sixth Sense yet?
+But you can walk that line so well. I guess that's just a part of being good at what you do. Have you seen the movie The Sixth Sense yet?
 
 [02:47:55] George Carlin:  
 No, you know something. I watched it in a hotel and fell asleep in the middle of it. Not because it was bad, but because it was late. I know the movie that you're talking about.
@@ -3129,19 +3129,19 @@ You know, you don't. You know what I heard?
 What?
 
 [03:31:59] Art Bell:  
-I heard that that it meant nothing. They they actually said, it meant nothing, and that it was supposed to be interpretive.
+I heard that that it meant nothing. They actually said, it meant nothing, and that it was supposed to be interpretive.
 
 [03:32:08] Caller 18:  
 As nothing? No, no, no, no. Oh, you
 
 [03:32:11] Art Bell:  
-Were supposed to. In other words, the ear of the listener. You know, whatever you you were to listen to it and assign your own meaning to it, kind of like an impressionistic painting.
+Were supposed to. In other words, the ear of the listener. You know, whatever you were to listen to it and assign your own meaning to it, kind of like an impressionistic painting.
 
 [03:32:22] Caller 18:  
 I see. Well, that makes sense. The sound of silence.
 
 [03:32:26] Art Bell:  
-Well, I've definitely attached lots of meaning to that. Anyway, listen. The program appears to be over. I'm out of time. Where where are you, by the way?
+Well, I've definitely attached lots of meaning to that. Anyway, listen. The program appears to be over. I'm out of time. Where are you, by the way?
 
 [03:32:35] Caller 18:  
 I'm in Arcadia.

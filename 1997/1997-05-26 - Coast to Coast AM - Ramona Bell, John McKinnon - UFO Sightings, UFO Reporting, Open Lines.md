@@ -2847,7 +2847,7 @@ For 330 some odd pages, you're a fast reader.
 I think it was 375, something like that.
 
 [02:33:48] Art Bell:  
-Well, it's sitting in the other room. It's three. I think it's- it's three. Well, I'll go look.
+Well, it's sitting in the other room. It's three. I think it's three. Well, I'll go look.
 
 [02:33:54] Caller 41 (Mark):  
 It's, but it was a great book. I enjoyed it tremendously. I have three friends at work that want to borrow it from me, and I told them, 'Buy your own.' I'm afraid I won't get it back. Number two, I told my father about you. By the way, my name is Mark, and I'm in West Hollywood.
