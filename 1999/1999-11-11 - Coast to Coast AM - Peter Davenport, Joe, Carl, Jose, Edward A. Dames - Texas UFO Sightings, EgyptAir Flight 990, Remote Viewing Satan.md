@@ -53,10 +53,66 @@ He prefers the covert name Joe tonight. Air traffic controller, let me play the 
 I think everybody will understand that. But understand, this is folks over the Dallas-Fort Worth area, and so I would take it that Dallas Fort Worth has a control area, a specific control area like most major airports have.
 
 [00:09:55] Peter Davenport:  
-They have a center, and this is what was reported to them on the morning of the 26th of October. Here we go. All right.
+They have a center, and this is what was reported to them on the morning of the 26th of October. Here we go.
 
-[00:10:00] Recorded Dallas-Fort Worth Radio Traffic:  
-We've got a series of three very bright lights. It appeared at our 11 o'clock, and we don't know the distance, but 11 o'clock and three lights out there. I think probably at this maybe 20 miles or so. There's a formation of airplanes flying out there. I don't see no danger. I'm not showing you anything. I used to tell people I was watching UFO reporters, but honestly, I've never seen anything like that before. We just saw 11 o'clock for I don't know how far. It could be maybe 1,500 miles away, but I see very bright lights. It looks like they went out left time. And then the lights appeared, and then it disappeared. Anyway, you look for that out there or something like that, where everybody could have their lights on doing a reshoe or something like that well there are refueling tracks out there but we don't have anybody in them right now i would tell about that until 314 i'm showing some uh primary targets but that's probably just uh some kind of uh anomaly i don't believe there's any aircraft down there about actually about 11 12 o'clock maybe 10 miles hey what uh i'm not losing it the copilot and i both saw it and something like that? Well, there are refueling tracks out there but we don't have anybody in them right now. I would talk about that. And Delta three fourteen, I'm showing some interesting primary targets, but that's probably just some kind of anomaly. I don't believe there's any aircraft down there about actually eleven twelve o'clock maybe ten miles. Hey, what? I'm not losing it. Both Bob and I both saw it, and I don't know what to tell you. It was very odd. Hey, what do you want me to help you see it again? We don't see any strobes or anything. The lights were far enough apart that it leads me to believe that the airplanes were closer than sort of. And usually after the headlights turn away or the landing lights turn away, you can see strobes or something, but we don't see anything out there. You said it was a plane, isn't it, or approximately a flight of three that you've seen? A flight of flight of three, and at first glance I would would have thought it was a heavy fueling operation. But generally, they don't happen this time of the morning. And if it was a heavy fueling operation and those airplanes were in formation or they were in stacked airplanes, the lights were far enough apart that it would lead me to believe that even in a root formation, or even a water formation, they would be closer to us. Delta 314 roger. Approximately what altitude were they at? I'd say about our altitude, uh, half plus or minus a double thousand feet. Delta 314 roger. I would definitely know if anybody can altitude us there. Well, I'd say 92 with the flight level 370. Yeah, 92, we'll listen to that, roger. Uh, that's, uh, three miles to that side, Pat. So it looks like something on the other side, north of Dallas there. We're gonna have to find another flight about 80 miles away, sir. was 92 when you lost us, huh? 14,
+[00:10:00] Art Bell:  
+All right.
+
+[00:10:03] Captain Carl (recording):  
+This is gonna sound a little weird, but we just got a series of three very bright lights. It appeared at our 11 o'clock, and we don't know the distance, but 11 o'clock and pretty far out there. I think probably at this maybe 20 miles or so. Is there a formation of airplanes flying out there?
+
+[00:10:22] Unknown Speaker 1 (recording):  
+Delta 314, no, sir, I'm not showing anything.
+
+[00:10:25] Captain Carl (recording):  
+I hate to sound like one of those wacky UFO reporters, but honest to God, I've never seen anything like that before. We just saw 11 o'clock for I don't know how far. It could be maybe 50, 100 miles away, but three very bright lights. It looked like they were in a left turn. And then the lights appeared, and then it disappeared. Is there any fueling track out there or something like that where everybody could have their lights on doing a refuel or something like that?
+
+[00:10:51] Unknown Speaker 1 (recording):  
+Well, there are refueling tracks out there, but we don't have anybody in them right now. I would know about that.
+
+And Delta 314, I'm showing some interesting primary targets, but that's probably just some kind of anomaly. I don't believe there's any aircraft down there about, actually about 11, 12 o'clock, maybe 10 miles.
+
+[00:11:09] Captain Carl (recording):  
+Tell you what, I'm not losing it. The copilot and I both saw it, and I don't know what to tell you. It was very odd.
+
+[00:11:19] Unknown Speaker 1 (recording):  
+314, let me know if you see it again.
+
+[00:11:21] Captain Carl (recording):  
+And we don't see any strobes or anything. Usually when you have somebody... The lights were far enough apart that it leads me to believe that the airplanes were closer than further. And usually after the headlights turn away or the landing lights turn away, you can see strobes or something, but we don't see anything out there.
+
+[00:11:39] Unknown Speaker 1 (recording):  
+You said it was three of them, and they were approximately... You said it looked like a flight of three, is that what you're saying?
+
+[00:11:44] Captain Carl (recording):  
+A flight of three, and at first glance I would have thought it was, you know, an air refueling operation. But generally, they don't happen this time of the morning. And if it was an air refueling operation and those airplanes were in formation, or if they were in fact airplanes, the lights were far enough apart that it would lead me to believe that even in a root formation, or even a wider formation, they would be closer to us.
+
+[00:12:11] Unknown Speaker 1 (recording):  
+And Delta 314, roger. And approximately what altitude were they at?
+
+[00:12:15] Captain Carl (recording):  
+I'd say about our altitude, you know, plus or minus a couple thousand feet.
+
+[00:12:20] Unknown Speaker 1 (recording):  
+Delta 314, roger. I would definitely know of anybody in your altitude there.
+
+[00:12:24] Unknown Speaker 2 (recording):  
+Fort Worth Center, United 92 with you, flight level 370.
+
+[00:12:27] Unknown Speaker 1 (recording):  
+United 92, Fort Worth Center, roger.
+
+[00:12:31] Unknown Speaker 2 (recording):  
+Saw a series of about three lights about five minutes ago. It looks like something on the other side, north of Dallas there. We're gonna have to find another flight about 80 miles away, sir.
+
+[00:12:39] Unknown Speaker 1 (recording):  
+Okay, it was United 92 and you also saw it?
+
+[00:12:42] Unknown Speaker 2 (recording):  
+Yes.
+
+[00:12:44] Unknown Speaker 1 (recording):  
+314, you got some corroboration now.
 
 [00:12:46] Peter Davenport:  
 They have some corroboration now.
@@ -202,7 +258,7 @@ Yeah.
 [00:18:02] Art Bell:  
 All right. What I'd like to do is ask you and Peter to hold on for a moment. We'll take a break here at the bottom of the hour. I know we are running a little late, and we're going to do that in this instance because I want to be sure to get it all, all the information on the air for you. I'm Art Bell. This is Coast to Coast AM.
 
-[00:18:42] Unknown Speaker 1:  
+[00:18:42] Unknown Speaker 3:  
 All right, let's go. We'll be right back.
 
 [00:19:36] Ross Mitchell (recording):  
@@ -373,13 +429,13 @@ This incident to sort of fill in the gaps. The first tape I played was just the 
 [00:30:35] Art Bell:  
 Good.
 
-[00:30:35] Unknown Speaker 2 (recording):  
+[00:30:35] Unknown Speaker 4 (recording):  
 Slightly southwest of Frankton, Missouri, a massive contrail and target. It says a puff of smoke with a puff of smoke to east, thought it was a missile. The second aircraft, this number at 37,000 feet, reported the same traffic on TCAS, but no visual. Position of second aircraft was approaching 270 or 250 radial and 20 miles off of an intersection down there called Welz. Pilots were pretty, pretty energetic, shall we say, about their their discussion. And of course, that's all on tape here at the center.
 
 [00:31:18] Peter Davenport (recording):  
 If they got it on TCAS, the object must have had a transponder.
 
-[00:31:21] Unknown Speaker 2 (recording):  
+[00:31:21] Unknown Speaker 4 (recording):  
 Well, see, that's what I said. And the controller selected his all primary to try to see if he could track it primary, and he was getting no return of any sort near these aircraft that were at the visual on this airplane, object whatever it was. He said that in fact the one airplane came back to his frequency after he was given another frequency and said, "I hope you don't think we're we're goofy about this and breathing funny oxygen." But he said we definitely, everybody in the airplane saw this, and the guy said, "Well, no, that other pilot indicated he'd seen it as well."
 
 [00:31:57] Peter Davenport:  
@@ -403,43 +459,43 @@ So it was close to both of them. Now something like that has got to shake the he
 [00:32:59] Peter Davenport:  
 Apparently, the crews thought this was a significant event. So he used the word energetic. Energetic was the description. I think I would be energetic too. The object looked like a missile. I don't know what that means. Of course, there are many different types of missiles. But in these few remaining minutes before the top of the hour, right? Let me go to about a minute and forty-second long cut. This is what the air traffic controller actually had to report to us. He is the gentleman who actually talked to the two flight crews this morning. This is what he had to report about the incident. So here we go.
 
-[00:33:39] Unknown Speaker 3 (recording):  
+[00:33:39] Unknown Speaker 5 (recording):  
 Well, I was working the sector, and this Learjet asked if I had any traffic out ahead for him, and I said no. So I've got something about thousand feet below coming right at me, you know. And I said there's no traffic in the area, and he said looked like a missile coming at him. And I asked if anybody else in the area there's another aircraft in the area. I didn't see anything, and he also said that he thought he saw something too, but he thought it was a little bit lower than that. And it all happened kind of fast, and that was about it. There was no traffic in the area other than those two aircraft, and at 39 and 37 thousand feet, and that was about it.
 
 [00:34:24] Peter Davenport (recording):  
 And the object was just below him, huh?
 
-[00:34:26] Unknown Speaker 3 (recording):  
+[00:34:26] Unknown Speaker 5 (recording):  
 Well, the aircraft 39 thousand feet said it was about thousand feet below him, and you know he didn't know what it was. He said he kept looking for it on TCAS, you know, they had that onboard radar, and he said it never would pick it up. That's what he asked me, and that was about it.
 
 [00:34:41] Peter Davenport (recording):  
 So they couldn't pick it up on TCAS.
 
-[00:34:43] Unknown Speaker 3 (recording):  
+[00:34:43] Unknown Speaker 5 (recording):  
 No, huh?
 
 [00:34:43] Peter Davenport (recording):  
 That suggests either the object didn't have a transponder or it was turned off, I gather. Is that the case?
 
-[00:34:48] Unknown Speaker 3 (recording):  
+[00:34:48] Unknown Speaker 5 (recording):  
 Well, I would guess so. I would, yeah, that's what I would presume.
 
 [00:34:51] Peter Davenport (recording):  
 I presume he checked radar. Was any? Is there anything?
 
-[00:34:54] Unknown Speaker 3 (recording):  
+[00:34:54] Unknown Speaker 5 (recording):  
 Yeah, I did. No, I. In fact, we have a where we can pick up targets without transponders, and I couldn't pick anything up in the area. I put. Yeah, said that you know one guy that first talked to me, you know, he's he's pretty excited about it, he's kind of shook up about it.
 
 [00:35:07] Peter Davenport (recording):  
 Yeah,
 
-[00:35:07] Unknown Speaker 3 (recording):  
+[00:35:07] Unknown Speaker 5 (recording):  
 And you know we went on, we shifted to another frequency. You know he, you know they're going along pretty fast, and he calls back up on my frequency about two seven or eight minutes after it happened, and you know you can tell he's still concerned, asking about you know was there a military operating area there?
 
 [00:35:23] Peter Davenport (recording):  
 Yeah,
 
-[00:35:23] Unknown Speaker 3 (recording):  
+[00:35:23] Unknown Speaker 5 (recording):  
 You know wouldn't know what it was, and he you know gets talking about it. He said they just can't couldn't quit. You know he was pretty shook up about it. Sound like I don't know for you know I'm wondering what it was. You know he'd never seen anything like it before under the cruiser.
 
 [00:35:37] Peter Davenport:  
@@ -499,10 +555,66 @@ All right. For those in Chicago who have just joined us, I would like them to ha
 [00:41:54] Peter Davenport:  
 It's loaded and ready to go. Again, this is what two flight crews had to report to Fort Worth Center that Tuesday morning, what they saw at their altitude. Here we go, two minutes, 40 seconds long, about.
 
-[00:42:07] Recorded Dallas-Fort Worth Radio Traffic:  
-We just got a series of three very bright lights. Uh, it appeared at our 11 o'clock, and we don't know the distance, but 11 o'clock, and it's pretty far out there. I'd say probably in the best, maybe 20 miles or so. Is there a formation of airplanes tonight out there? You know, people are getting down to the bottom. I don't think so. It makes it sound like one of those wacky UFO reporters, but, uh, I don't of the U.F.O. reporters, but honestly, I've never seen anything like that before. We just saw eleven o'clock for no knows how far. It could be maybe fifty, hundred miles away, but three very bright lights. Looks like It looked like they went out left time, and then the lights appeared, and then it disappeared. Is there any fueling track out there or something like that where everybody could have their lights on during a refuel or something like that? Well, there are refueling tracks out there, but we don't have anybody in them right now. I would tell about that. there are refueling tracks out there, but we don't have anybody in them right now. I would doubt that. And just 3:14, I'm seeing some jamming primary targets, but that's probably just some kind of a anomaly. I don't believe it's just yet. We have to go about 11, 12 o'clock, maybe 10 miles. It was. I'm not losing it. Both out and I both saw it, and I was to tell you, it was very odd. We're looking on the altitude again, and now we don't see any probes or anything. Usually when you have somebody, the lights are far usually only on the committee. The lights were far enough apart that it leads me to believe that the airplanes were closer than further. And usually after the headlights turn away or the landing lights turn away, the agency strobes or something, but we don't see anything out there. tractor plans, the lights were far enough apart that it would lead me to believe that even in a loose formation or even a wider formation, they would be closer to us. You don't think we're seeing? to get some corroboration here. Got some corroboration now.
+[00:42:07] Captain Carl (recording):  
+This is gonna sound a little weird, but we just got a series of three very bright lights. Uh, it appeared at our 11 o'clock, and we don't know the distance, but 11 o'clock, and it's pretty far out there. I'd say probably in the best, maybe 20 miles or so. Is there a formation of airplanes tonight out there?
 
-[00:44:47] Peter Davenport:  
+[00:42:27] Unknown Speaker 1 (recording):  
+Delta 314, no, sir, I'm not showing anything.
+
+[00:42:29] Captain Carl (recording):  
+I hate to sound like one of those wacky UFO reporters, but honest to God, I've never seen anything like that before. We just saw eleven o'clock for no knows how far. It could be maybe fifty, hundred miles away, but three very bright lights. It looked like they were in a left turn. And then the lights appeared, and then it disappeared. Is there any fueling track out there or something like that where everybody could have their lights on doing a refuel or something like that?
+
+[00:42:55] Unknown Speaker 1 (recording):  
+Well, there are refueling tracks out there, but we don't have anybody in them right now. I would know about that.
+
+And Delta 314, I'm showing some jamming primary targets, but that's probably just some kind of anomaly. I don't believe there's any aircraft out there about, actually about 11, 12 o'clock, maybe 10 miles.
+
+[00:43:13] Captain Carl (recording):  
+Tell you what, I'm not losing it. The copilot and I both saw it, and I don't know what to tell you. It was very odd.
+
+[00:43:23] Unknown Speaker 1 (recording):  
+314, let me know if you see it again.
+
+[00:43:25] Captain Carl (recording):  
+And we don't see any strobes or anything. Usually when you have somebody... The lights were far enough apart that it leads me to believe that the airplanes were closer than further. And usually after the headlights turn away or the landing lights turn away, you can see strobes or something, but we don't see anything out there.
+
+[00:43:43] Unknown Speaker 1 (recording):  
+You said it was three of them, and they were approximately... You said it looked like a flight of three, is that what you're saying?
+
+[00:43:48] Captain Carl (recording):  
+A flight of three, and at first glance I would have thought it was, you know, an air refueling operation. But generally, they don't happen this time of the morning. And if it was an air refueling operation and those airplanes were in formation, or if they were in fact airplanes, the lights were far enough apart that it would lead me to believe that even in a loose formation, or even a wider formation, they would be closer to us.
+
+[00:44:15] Unknown Speaker 1 (recording):  
+And Delta 314, roger. And approximately what altitude were they at?
+
+[00:44:19] Captain Carl (recording):  
+I'd say about our altitude, you know, plus or minus a couple thousand feet.
+
+[00:44:24] Unknown Speaker 1 (recording):  
+Delta 314, roger. I would definitely know of anybody in your altitude there.
+
+[00:44:28] Unknown Speaker 2 (recording):  
+Fort Worth Center, United 92 with you, flight level 370.
+
+[00:44:31] Unknown Speaker 1 (recording):  
+United 92, Fort Worth Center, roger.
+
+[00:44:35] Unknown Speaker 2 (recording):  
+Saw a series of about three lights about five minutes ago. It looked like on the other side, north of Dallas there... It looked like about 80 miles away, sir.
+
+[00:44:43] Unknown Speaker 1 (recording):  
+Okay, it was United 92 and you also saw it?
+
+[00:44:46] Unknown Speaker 2 (recording):  
+Yes.
+
+[00:44:48] Unknown Speaker 1 (recording):  
+314, you got some corroboration now.
+
+[00:44:51] Peter Davenport:  
+Got some corroboration now.
+
+[00:44:52] Art Bell:  
 All right.
 
 [00:44:53] Art Bell:  
@@ -1176,7 +1288,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, 
 [01:38:03] Art Bell:  
 Did you know this song was recently voted the greatest song of all time?
 
-[01:38:14] Unknown Speaker 4:  
+[01:38:14] Unknown Speaker 6:  
 [unclear: have]
 
 [01:38:15] Art Bell:  

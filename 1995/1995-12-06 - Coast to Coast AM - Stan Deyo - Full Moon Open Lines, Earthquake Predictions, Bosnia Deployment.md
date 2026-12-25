@@ -1174,10 +1174,16 @@ Well, hi, Art. How are you doing?
 I'm okay.
 
 [01:39:57] Caller 22:  
-Now, I was reviewing a tape by Stan Dale.
+Now, I was reviewing a tape by Stan D-
 
 [01:40:04] Art Bell:  
-Dale. Yes, sir.
+Deyo.
+
+[01:40:05] Caller 22:  
+Deyo?
+
+[01:40:05] Art Bell:  
+Yes, sir.
 
 [01:40:06] Caller 22:  
 The first time you talked to him.
@@ -1747,10 +1753,10 @@ Technology,
 No matter how stealthy they tried to make the B two, sir, it is seen on radar. So that's what I meant when I said it didn't fully work, and there have been a lot of tests with the B two, and it has not been able. But then, on the other hand, I haven't seen one. How about the rest of you? Have any of you seen any B twos? So maybe maybe it does work. Maybe they don't have the same kind of stealth system. System, maybe they've got the Klingons' cloaking system. Okay, here are two contrasting faxes on the Michael New thing. Dear Art Bell, you pompous realist! How dare you bring into the Michael New discussion military law and the duty of an enlisted man? Don't you realize that in the modern world, the feelings and desires of the individual supersede the unfair rules that society imposes upon us? Why, the next thing you know, you'll be advocating self-sacrifice for a higher ideal. Shame on you! That's from Martin in Alameda. And then this Art, you keep saying we just don't get it about Michael New. Guess we must be stupid out here. I think we do. He did not follow an order, and yes, he should be court-martialed. But he knew, no pun intended, I'm sure, that under those circumstances, he challenged U.N. authority versus our constitutional authority. I think your initial statement is: should we be discussing? Is he a hero, Joe at KCMO? No, Joe. I don't think so. Not my estimation. I, to me, somebody who disobeys a lawful order is not a hero. Now I realize, to some who would call themselves and do patriots, it is a very patriotic, proper thing to do. But if you want to argue Constitution, then you've got to understand that under the Constitution, we can make treaties and they are the supreme law of the land. And if you want to change some, you change the treaty. You don't say no, sir. I'm not going to do that. We'll be right back.
 
 [02:04:24] Art Bell:  
-I just got a fax from Tony, who said, "Do not read on the air, please." And so I'm not going to. It is about Stan Deyo. Tony had just spoken with Stan Deyo down in Australia, way down under in Perth, Australia. So I believe in going straight to the source. And since Tony doesn't want me to tell what Stan wants to say, I'm going to let Stan say it for himself. I've got Stan from Perth, Australia, on the line. First, I want to read, and I know he's listening, the Scallion fax that I've got. Here it is, Stan. "Dear Art, as you are aware, Japan's Kuril Islands were hit with a magnitude 8.0 earthquake this week. This is the first of four events I have predicted for the time frame beginning December of 95. See the Earth Changes report in March of 95. It signals the beginning of my third four quake scenario for 1995. Events will now progress quickly. On Friday, December 8, 1995, I will be releasing a press and media update to this prophecy, including potential events I see occurring in the U.S. as part of this scenario. I promise to keep you informed on any updates, and I will send you the latest release on Friday, the eighth at 9 a.m. Eastern. I regret my health is such that I cannot appear on your program due to its late airtime. Five years of visions has taken its toll. I can, if you wish, discuss this update for up to an hour with you on the phone at 10 a.m. or 2 p.m. Eastern time on the eighth, which, if appropriate for you and your listeners, could be rebroadcast on your Friday or Saturday evening. In other words, Friday night, Saturday morning. I do not wish to alarm anyone, but I sense we are very close to major geological events occurring in the U.S. and elsewhere. Since both of my earlier four-quake scenarios have occurred in sequence and on time, I can only assume the potential now exists that the complete four quake scenario, which has just begun, may now occur. Even if the percentage of such an event occurring is low, I would still feel that everyone in high risk areas should be prepared, no different than a hurricane warning. I pray the visions I'm seeing are wrong. Should it turn out to be so, those who prepared will be better prepared for when it does occur. The scientific community and myself are no longer so far apart in our predictions. The only difference between us is the time frame and extent of damage. Sincerely, Gordon Michael." Well, that's the prophecy end of it. The guy who watches the thermal areas of the Earth is on the line with me from Perth, Australia. Yo, Stan, it's Artichoke here. Are you there? Are you there? Are you
+I just got a fax from Tony, who said, "Do not read on the air, please." And so I'm not going to. It is about Stan Deyo. Tony had just spoken with Stan Deyo down in Australia, way down under in Perth, Australia. So I believe in going straight to the source. And since Tony doesn't want me to tell what Stan wants to say, I'm going to let Stan say it for himself. I've got Stan from Perth, Australia, on the line. First, I want to read, and I know he's listening, the Scallion fax that I've got. Here it is, Stan. "Dear Art, as you are aware, Japan's Kuril Islands were hit with a magnitude 8.0 earthquake this week. This is the first of four events I have predicted for the time frame beginning December of 95. See the Earth Changes report in March of 95. It signals the beginning of my third four quake scenario for 1995. Events will now progress quickly. On Friday, December 8, 1995, I will be releasing a press and media update to this prophecy, including potential events I see occurring in the U.S. as part of this scenario. I promise to keep you informed on any updates, and I will send you the latest release on Friday, the eighth at 9 a.m. Eastern. I regret my health is such that I cannot appear on your program due to its late airtime. Five years of visions has taken its toll. I can, if you wish, discuss this update for up to an hour with you on the phone at 10 a.m. or 2 p.m. Eastern time on the eighth, which, if appropriate for you and your listeners, could be rebroadcast on your Friday or Saturday evening. In other words, Friday night, Saturday morning. I do not wish to alarm anyone, but I sense we are very close to major geological events occurring in the U.S. and elsewhere. Since both of my earlier four-quake scenarios have occurred in sequence and on time, I can only assume the potential now exists that the complete four quake scenario, which has just begun, may now occur. Even if the percentage of such an event occurring is low, I would still feel that everyone in high risk areas should be prepared, no different than a hurricane warning. I pray the visions I'm seeing are wrong. Should it turn out to be so, those who prepared will be better prepared for when it does occur. The scientific community and myself are no longer so far apart in our predictions. The only difference between us is the time frame and extent of damage. Sincerely, Gordon Michael." Well, that's the prophecy end of it. The guy who watches the thermal areas of the Earth is on the line with me from Perth, Australia. Yo, Stan, it's Artichoke here. Are you there? Are you there?
 
 [02:07:46] Stan Deyo:  
-Going?
+How are you going?
 
 [02:07:47] Art Bell:  
 I'm. I'm going. Fairly well. Hold on one sec, Stan. I want to put you somewhere else. Let me put you over here. Okay. Do you have us?
@@ -1765,10 +1771,16 @@ Okay. Okay. Good.
 You're coming in clear now.
 
 [02:07:57] Art Bell:  
-Good. Did you hear the facts?
+Good. Did you hear the fax?
 
 [02:07:59] Stan Deyo:  
-Yeah. Wow. You know, I sent you a fax what about a week ago, but just before the Cure Isles went to say that things in several areas look pretty bad. Yes, you did. Time about 40% of them have converted to action. like Gordon Michael, I I try to say to folks, look, if you're in one of the areas that I say look out, you got about a one in three, one in four, maybe better chance that it will actually hit in the next four days. Be prepared. That's the best I can do. But what I've come across here in the last few days since I made that announcement is some information from a guy. I'll have to fax it to you later about what people should do before an earthquake or volcano occurs in their area, what people should do during one in various buildings or locations that they might be in, and what people should do after the the disaster if they survive it.
+Yeah. Wow. You know, I sent you a fax what about a week ago, but just before the Kurils went, to say that things in several areas look pretty bad.
+
+[02:08:11] Art Bell:  
+Yes, you did.
+
+[02:08:12] Stan Deyo:  
+Since that time, about 40% of them have converted to action. like Gordon Michael, I I try to say to folks, look, if you're in one of the areas that I say look out, you got about a one in three, one in four, maybe better chance that it will actually hit in the next four days. Be prepared. That's the best I can do. But what I've come across here in the last few days since I made that announcement is some information from a guy. I'll have to fax it to you later about what people should do before an earthquake or volcano occurs in their area, what people should do during one in various buildings or locations that they might be in, and what people should do after the the disaster if they survive it.
 
 [02:08:54] Art Bell:  
 Right.
@@ -2332,7 +2344,7 @@ Yeah.
 And it's not like after a war we can go in resupply something down a country road. So I had to redo my thinking up here in Reno for for what's happening. But I thought I'd let you know. I was able to pick up KOH clear out there in the Pacific.
 
 [02:35:51] Art Bell:  
-Did you hear Stan Dale from Australia?
+Did you hear Stan Deyo from Australia?
 
 [02:35:54] Caller 37:  
 Oh yeah, I caught part of that the last time I was back here in Reno.
@@ -2341,13 +2353,7 @@ Oh yeah, I caught part of that the last time I was back here in Reno.
 No, no, This last hour.
 
 [02:36:01] Caller 37:  
-Oh no, I didn't, sir.
-
-[02:36:02] Art Bell:  
-I
-
-[02:36:02] Caller 37:  
-Just got in and I just came through the door.
+Oh no, I didn't, sir. I just got in and I just came through the door.
 
 [02:36:04] Art Bell:  
 I see. All right. Thank you very much for the call. And it is certainly true. You know, if you can wangle your way up into a cockpit and get to the radio, the moment you're up in the air and leaving Japan, particularly just prior to dawn, you would be able to hear West Coast signals. No doubt about it. Radio is really cool. If you get a good radio, like an eight one eight CS or something like that, and get a good antenna out there, you can hear radio from all over the world. East of the Rockies, you're on the air.
