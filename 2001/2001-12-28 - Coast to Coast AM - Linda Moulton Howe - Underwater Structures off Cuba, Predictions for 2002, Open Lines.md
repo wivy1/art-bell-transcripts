@@ -1630,7 +1630,13 @@ Oh, you are.
 And in my front lawn is three inches of snow.
 
 [01:43:08] Art Bell:  
-So you have a snow lawn, really? Yes. That's that. But that's how much snow again?
+So you have a snow lawn, really?
+
+[01:43:10] Caller 16 (Tim):  
+Yes.
+
+[01:43:14] Art Bell:  
+That's that. But that's how much snow again?
 
 [01:43:17] Caller 16 (Tim):  
 Three inches.

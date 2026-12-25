@@ -460,7 +460,7 @@ All right, again, where is it? How do people get in? What do they have to cough 
 Well, it says here they have to cough up 15 bucks, and for that you get all three of us talking about our research, and it's at the Red Lion Lloyd Center in downtown Portland, Oregon. And for ticket information in this area, they can call 224-8499.
 
 [00:40:12] Art Bell:  
-All right, wanted to get that in for sure. Appreciate that. I, I guess what I'd like to do shortly is turn it over to the audience and let them ask you some hard questions.
+All right, wanted to get that in for sure. Appreciate that. I guess what I'd like to do shortly is turn it over to the audience and let them ask you some hard questions.
 
 You obviously have done a lot of research. It's a pretty good-sized book you've got here, Kevin. No question about it. And there's a lot of documentation in here. Have you had a colleague, a scientific colleague, sit down, read this book, and give you a good evaluation of it? I mean, do they come away saying, "Oh my God, it really happened at Roswell"? Or what do people come up with?
 
@@ -3143,7 +3143,7 @@ Sounds like it. On the fairness doctrine, doesn't it work? It wouldn't put you o
 [03:11:41] Art Bell:  
 Well, yeah, it depends on how it's applied. It might put me off the air. It might put a lot of people off the air.
 
-It basically would require that if one point of view is consistently or repetitively aired, that an equal opposing voice would, would have to be provided.
+It basically would require that if one point of view is consistently or repetitively aired, that an equal opposing voice would have to be provided.
 
 Now, the end effect of that for the licensees of the radio stations would be that there would be so much they would have to do that it would be easier for them in the end and cheaper for them to just throw up their arms and say, "We give up."
 

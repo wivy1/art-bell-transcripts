@@ -1664,7 +1664,7 @@ I mean, with as much as we put into doing this, and you know, maintaining the we
 What can come of this, Brendan? Where can this go? I mean, okay, let's take the working assumption; it's real. Where can this go? Can we develop an ongoing talk, a relationship with the other side? Can we begin understanding, breaking down the barriers between here and the other side, or is it always going to be at a distance like this? You know, just getting little snatches and pieces.
 
 [01:59:33] Barbara McBeath:  
-You see, and that's the problem because I mean, you've got well, you know, it -
+You see, and that's the problem because I mean, you've got well, you know,
 
 [01:59:41] Barbara McBeath:  
 It might be very different ten years from now as the technology develops, where whole conversations can be taking place.

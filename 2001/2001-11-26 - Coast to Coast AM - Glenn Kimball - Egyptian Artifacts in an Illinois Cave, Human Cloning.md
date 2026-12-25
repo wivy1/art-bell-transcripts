@@ -155,8 +155,20 @@ Well, the registration.
 [00:17:42] Caller 2:  
 I miss it. There are places.
 
-[00:17:45] Art Bell:  
-Registration information is right there. Where? Let's see. I'm on my own website. Here, here, here. To this info. Wait a minute here. I haven't even looked myself. So what do I know? Let's see under. I would think program, and then live streaming. Oh yeah, okay, live streaming audio, right? Right. And there's a when you click on live streaming audio, then there's something very bold that says click here to subscribe. Now I'm not a computer genius, but I would think that click here to subscribe is probably a clue.
+[00:17:43] Art Bell:  
+Registration information is right there.
+
+[00:17:45] Caller 2:  
+Where?
+
+[00:17:47] Art Bell:  
+Let's see. I'm on my own website. Here, here, here. To this info. Wait a minute here. I haven't even looked myself. So what do I know? Let's see under. I would think program, and then live streaming. Oh yeah, okay, live streaming audio, right?
+
+[00:18:05] Caller 2:  
+Right.
+
+[00:18:06] Art Bell:  
+And there's a when you click on live streaming audio, then there's something very bold that says click here to subscribe. Now I'm not a computer genius, but I would think that click here to subscribe is probably a clue.
 
 [00:18:23] Caller 2:  
 The After Dark place is where I went, and it said click here to subscribe.

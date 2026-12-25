@@ -937,8 +937,11 @@ All right, now just so you know, Richard, I'm in Nevada, right?
 [01:08:54] Richard C. Hoagland:  
 Yep. You can hear the background anyway. So I.
 
-[01:08:57] Art Bell:  
-You hear all that? Yep. That's 770.
+[01:08:57] Richard C. Hoagland:  
+You hear all that?
+
+[01:08:58] Art Bell:  
+Yep. That's 770.
 
 [01:09:00] Richard C. Hoagland:  
 Amazing.

@@ -1688,7 +1688,13 @@ Saying make the pipes do it now. Apparently, as in talking to another EVP or
 That's what it sounds like to me.
 
 [02:16:12] Art Bell:  
-So we might imagine here we've got a couple of ghosties, we'll call them, who are thinking of making trouble, or, you know, trying to- I mean, that's one sure sign of haunting, what happens to the pipes, right? So there were a couple of ghosts sitting around trying to decide how they were going to cause mischief, they might sound just like this, right? Yes. Listen. All right. So that's. Well.
+So we might imagine here we've got a couple of ghosties, we'll call them, who are thinking of making trouble, or, you know, trying to- I mean, that's one sure sign of haunting, what happens to the pipes, right? So there were a couple of ghosts sitting around trying to decide how they were going to cause mischief, they might sound just like this, right?
+
+[02:16:35] Barbara McBeath:  
+Yes.
+
+[02:16:36] Art Bell:  
+Listen. All right. So that's. Well.
 
 [02:16:57] Barbara McBeath:  
 This place is really.

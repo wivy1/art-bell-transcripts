@@ -243,10 +243,10 @@ Eh? So he claims, and he says that that's also presented some major problems for
 Fine, so maybe I'll start calling them the stuck up tall guys. The stuck up tall guys,
 
 [00:35:32] Sean David Morton:  
-Exactly. From outer
+Exactly. From outer space.
 
 [00:35:34] Art Bell:  
-Space. Anyway, they are absolutely incredible photographs. All right, photograph number two, taken in '95, again by the same plianting contact. Yep. The interesting thing here is, first of all, am I seeing many UFOs in this, or am I seeing one in travel? I can't quite figure that out. No,
+Anyway, they are absolutely incredible photographs. All right, photograph number two, taken in '95, again by the same plianting contact. Yep. The interesting thing here is, first of all, am I seeing many UFOs in this, or am I seeing one in travel? I can't quite figure that out. No,
 
 [00:35:58] Sean David Morton:  
 There's there's actually there's four in the photograph, and those four ships actually are each ship is a different design. You'll actually see that the first two crafts that you saw in the first photograph are the crafts on the right and the left, and then another very well. There's another variation, and then actually the most interesting craft is the one that's on the far left. Now, when these he lived or he just moved just recently, but he lived on the top story of a condo off a golf course in Miami Beach, and these Pleiadian crafts would literally open the invisibility screens long enough for him to take these photographs. And in that particular particular photo, what you see across the photo is he's crouching down, taking the photograph up through the railing of his patio in order to get these four ships in perspective. Now he's got dozens of photographs of whole V-shaped flankses of ships. That well, he's actually got this on video as well of a fleet of craft, and then a helicopter starts coming in. His his house is just ringed by these weird black helicopters that keep coming around every time he's having a contact, and then you can see the phases of this whole flanks of ships actually just disappearing right before your eyes. We did a piece on Adrain for Strange Universe, and one of the most fascinating pieces of video footage that we had was of an actual craft where the invisibility field turns on right in front of you, and the craft literally disappears right before your eyes. So what you're seeing in that photo is you're seeing four different phases of Pleiadian technology. Now the one on the far left, and the reason it's the most interesting is that he says that that sort of short, stumpy craft was actually built apparently by the Germans in the 1910s and 20s. All
@@ -324,7 +324,10 @@ It's true
 That it's just been it's been difficult to just touch base. So I didn't mean to say it that way.
 
 [00:42:43] Art Bell:  
-Okay. Well, look. these incredible photographs, two of them. Now there is a third photograph on my website tonight. This one appears to be a plasma ship. Is that fair? Yes.
+Okay. Well, look. these incredible photographs, two of them. Now there is a third photograph on my website tonight. This one appears to be a plasma ship. Is that fair?
+
+[00:42:57] Sean David Morton:  
+Yes.
 
 [00:42:59] Sean David Morton:  
 Fascinating case. I met Carlos Diaz about six months ago, and Carlos, gosh, as far as the scientific community is concerned in Mexico, Carlos Diaz is presenting some of the finest physical evidence that we've ever seen. Well,
@@ -483,10 +486,10 @@ There's a the only space that I can tell you that's in front of the Sphinx is th
 What happens, by the way, if you get caught doing that?
 
 [00:57:54] Sean David Morton:  
-Well, we did get caught, but you know, you know, you just you give them a little baksheesh and they let you go. But there's a there's an area at the back of the Sphinx that's been cleared out. There's literally a hole right at sort of the sphincter of the Sphinx, right where the tail is. That goes down about twelve feet, and this area has been cleared out because they've placed new steel reinforcing beams in the back of the new brickwork that they've just done at the back of the Sphinx. Right. In the front of the Sphinx, in between the paws, there's a there's a hole. I mean, it's not a chamber. It's a it's a hole that's about four feet by about six feet, and it's simply made up with a you know there's like a grate there and it's just all stuff that they it's basically a hole that was made when they were doing the restoration on the
+Well, we did get caught, but you know, you know, you just you give them a little baksheesh and they let you go. But there's a there's an area at the back of the Sphinx that's been cleared out. There's literally a hole right at sort of the sphincter of the Sphinx, right where the tail is. That goes down about twelve feet, and this area has been cleared out because they've placed new steel reinforcing beams in the back of the new brickwork that they've just done at the back of the Sphinx. Right. In the front of the Sphinx, in between the paws, there's a there's a hole. I mean, it's not a chamber. It's a it's a hole that's about four feet by about six feet, and it's simply made up with a you know there's like a grate there and it's just all stuff that they it's basically a hole that was made when they were doing the restoration on the paws. That's it.
 
 [00:58:40] Art Bell:  
-Paws. That's it. Right. I've got some very or had highly detailed. I'm sure there's still there pictures of the Sphinx and in front between the paws it looks like you know there should be a sign that says under construction or something. Right.
+Right. I've got some very or had highly detailed. I'm sure there's still there pictures of the Sphinx and in front between the paws it looks like you know there should be a sign that says under construction or something. Right.
 
 [00:58:53] Sean David Morton:  
 Well, there's there's a there's a scaffolding all along the left side of the Sphinx that they're working in the back.
@@ -495,10 +498,10 @@ Well, there's there's a there's a scaffolding all along the left side of the Sph
 Right. Right.
 
 [00:58:58] Sean David Morton:  
-And then right between the paws it's just a you know it's just a hole. All
+And then right between the paws it's just a you know it's just a hole.
 
 [00:59:01] Art Bell:  
-Right. Now how do we know they found what's the chamber business? Five chambers under the Sphinx.
+All right. Now how do we know they found what's the chamber business? Five chambers under the Sphinx.
 
 [00:59:08] Sean David Morton:  
 Well, as far as far as the chambering goes, supposedly the Japanese did, and they're not sharing information with anyone, so that's why I'm saying supposedly, the Japanese did a series of soundings around the area and did find some chambers underneath there. Now, as far as the drilling goes, they did hit something to the east of the plateau on three separate occasions, and there is something very very hard about I'd say about thirty feet down.

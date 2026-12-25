@@ -736,11 +736,8 @@ Well, you should hate the phone company.
 [01:03:15] Caller 12 (Nomad):  
 You know, I got cut off. I got cut off twice.
 
-[01:03:19] Art Bell:  
-And
-
 [01:03:19] Caller 12 (Nomad):  
-I remember about a couple of weeks ago. You, you hit the button. You said the wildcard line, and it cut me right off. I was really mad.
+And I remember about a couple of weeks ago. You, you hit the button. You said the wildcard line, and it cut me right off. I was really mad.
 
 [01:03:31] Art Bell:  
 Well, you know, I just don't know what to tell you about that. I made my best shot with the phone company. They won't change. My name's Bell. It doesn't matter. They don't care. So, what can I tell you, sir?
