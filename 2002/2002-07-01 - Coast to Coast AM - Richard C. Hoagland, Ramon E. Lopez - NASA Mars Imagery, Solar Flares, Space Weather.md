@@ -229,7 +229,7 @@ And if it dies, we want to know why.
 [00:18:27] Richard C. Hoagland:  
 And to maintain attitude control through January 2004.
 
-[00:18:30] Unknown Speaker 1:  
+[00:18:30] Art Bell:  
 Right.
 
 [00:18:31] Richard C. Hoagland:  
@@ -334,7 +334,7 @@ No kidding.
 [00:26:28] Richard C. Hoagland:  
 So I, he's the head science guy for Mars Exploration at headquarters. So I gently refreshed his memory and specified it was Dr. Roger Gibbs, project manager at JPL of Odyssey, who that night in open forum said they had been taken. I gave him the date, the event, the time, the person who asked the question, and he then promised, with Peter as my witness, to immediately send Christensen, who is the principal investigator of the THEMIS camera,
 
-[00:26:56] Unknown Speaker 2:  
+[00:26:56] Art Bell:  
 Right,
 
 [00:26:56] Richard C. Hoagland:  
@@ -352,13 +352,13 @@ Right?
 [00:27:59] Richard C. Hoagland:  
 Which is carrying an incredible multiple-use German framing camera. The difference between the cameras that are on these spacecraft and the framing camera.
 
-[00:28:09] Unknown Speaker 3:  
+[00:28:09] Art Bell:  
 Right.
 
 [00:28:09] Richard C. Hoagland:  
 The framing camera takes one picture, snap. The whole thing is there.
 
-[00:28:13] Unknown Speaker 4:  
+[00:28:13] Art Bell:  
 Right.
 
 [00:28:13] Richard C. Hoagland:  
@@ -394,7 +394,7 @@ Yeah,
 [00:30:08] Richard C. Hoagland:  
 I have some reason to be cautiously optimistic. Now we built into this dialogue points where both of us have to come across with things on the table, real stuff, action items.
 
-[00:30:21] Unknown Speaker 2:  
+[00:30:21] Art Bell:  
 Yes.
 
 [00:30:21] Richard C. Hoagland:  
@@ -652,7 +652,7 @@ It actually went off scale?
 [00:51:44] Ramon E. Lopez:  
 Yeah.
 
-[00:51:45] Unknown Speaker 5:  
+[00:51:45] Art Bell:  
 Huh.
 
 [00:51:46] Ramon E. Lopez:  
@@ -1042,7 +1042,7 @@ Yes.
 [01:23:34] Art Bell:  
 That would have been some big bang. All right.
 
-[01:23:36] Unknown Speaker 6:  
+[01:23:36] Ramon E. Lopez:  
 Yes.
 
 [01:23:37] Art Bell:  
@@ -1157,16 +1157,13 @@ No, I didn't. But the Martian ice caps do go through phases where they really sh
 Now, wouldn't that relate back to the sun, perhaps?
 
 [01:34:28] Ramon E. Lopez:  
-Yes and no. I mean, it's just the Martian seasons. The Martian seasons are more accentuated than ours, but I don't think it's because of any significant change in the sun. Well,
+Yes and no. I mean, it's just the Martian seasons. The Martian seasons are more accentuated than ours, but I don't think it's because of any significant change in the sun.
 
 [01:34:40] Art Bell:  
-That's what the story seemed to attribute it to, and I thought, gee whiz, if there you know that much change is going to occur on Mars, what's going to happen here? They didn't mention that in the story. So
+Well, that's what the story seemed to attribute it to, and I thought, gee whiz, if there you know that much change is going to occur on Mars, what's going to happen here? They didn't mention that in the story. So
 
-[01:34:48] Unknown Speaker 7:  
-Yeah,
-
-[01:34:49] Ramon E. Lopez:  
-I think it's just the normal seasonal changes on Mars. I don't know that anybody has any evidence for any significant global warming on Mars.
+[01:34:48] Ramon E. Lopez:  
+Yeah, I think it's just the normal seasonal changes on Mars. I don't know that anybody has any evidence for any significant global warming on Mars.
 
 [01:34:57] Art Bell:  
 Mm-hmm. A lot of people, in fact, more than ought to be, are using cell phones now. I mentioned to you, I'm a ham operator. A very interesting thing occurred the other day. I just built a new antenna that I put in my RV when I was on vacation. I spent most of my time with this antenna, and and I got to build this monstrous antenna on top of my RV, and I sat in my driveway in the RV, in the RV, talking to this guy in Belfast, Northern Ireland, at high noon here. Incredibly good conditions on 21 megahertz, courtesy of the sun, of course, and the way it was affecting the ionosphere that day. Next day it was deader than a doornail. I mean, just deader than a doornail, and it was just a C flare, but this C flare was this long, drawn-out C flare. I've never seen anything quite like it. Usually, you know, you look at a graph and it's up and down, pretty sharply up and down. But this C flare just continued and kept on going and going and going, and it really apparently affected the ionosphere. So even people, not just hams, but people using cell phones can have effects from a really bad day from the sun, can't they?
@@ -1852,7 +1849,7 @@ Eight minutes. Well, the thing goes off in the sun, and we don't know that it's 
 [02:32:26] Art Bell:  
 Ah, okay, very interesting. So a day or two. Well, what we've noticed is that Hams, that is, that from you know you see that event as it occurs on the Sun, and you can actually then watch the chart on the internet start up. That's that's really interesting. But then two or three days later, the ionosphere begins to absorb, and all of a sudden, signals aren't going anywhere anymore in the short wave spectrum.
 
-[02:32:53] Unknown Speaker 8:  
+[02:32:53] Ramon E. Lopez:  
 Mm-hmm.
 
 [02:32:54] Art Bell:  
@@ -1861,11 +1858,8 @@ Ah, very interesting. In fact, as you're listening, it can just suddenly go dead
 [02:33:49] Ramon E. Lopez:  
 Mm-hmm. Yeah, yeah, that that makes perfect sense because the ionosphere does get disturbed by these magnetic storms, and then it doesn't can't be used as you described it as a nice mirror type of surface to bounce radio signals off and to increase your range. And it's not only just the bouncing of radio signals; it's any radio signal that's got to go through the ionosphere can be distorted. So, for example, if you depend on GPS, you may have some trouble getting a GPS lock during one of these periods of ionospheric disturbance because the scintillation of the radio signals through the ionosphere are making it difficult to get a good fix.
 
-[02:34:31] Unknown Speaker 9:  
-Well,
-
 [02:34:31] Art Bell:  
-Then, aren't we kind of making an interesting transition? Isn't humanity making an interesting transition in the sense that early man frequently worshipped the sun? Then we moved away from all of that as we became civilized. Now, now, we're in even passing the industrial age into the information age, and in our future, the sun is going to be more important the way it once was.
+Well, then, aren't we kind of making an interesting transition? Isn't humanity making an interesting transition in the sense that early man frequently worshipped the sun? Then we moved away from all of that as we became civilized. Now, now, we're in even passing the industrial age into the information age, and in our future, the sun is going to be more important the way it once was.
 
 [02:35:01] Ramon E. Lopez:  
 Oh, absolutely! The sun is going to be more important to our daily lives because we are wrapping ourselves up in so much technology. You know, for the past 150 years, humans have been using electricity and magnetism magnetism for all kinds of things, and as soon as we started doing that, we started running into space weather, because the telegraphs back in the 1800s they were vulnerable to space weather events,
@@ -1895,9 +1889,12 @@ I never thought about that.
 So oil companies also pay attention to space weather forecasts, and they are monitoring their pipelines, and they'll bias the voltages and try to keep currents from running through those pipes, because if you do have current running through the pipe, then you get like electroplating in reverse. You get corrosion, and the lifetime of the pipes drops dramatically.
 
 [02:36:11] Art Bell:  
-Oh, isn't that interesting? You know, I'd heard about all the rest of it, but never oil pipelines. But that, you know, on reflection, that makes absolute sense. Of course. Yeah.
+Oh, isn't that interesting? You know, I'd heard about all the rest of it, but never oil pipelines. But that, you know, on reflection, that makes absolute sense. Of course.
 
-[02:36:19] Unknown Speaker 10:  
+[02:36:19] Ramon E. Lopez:  
+Yeah.
+
+[02:36:19] Art Bell:  
 Wow.
 
 [02:36:20] Ramon E. Lopez:  

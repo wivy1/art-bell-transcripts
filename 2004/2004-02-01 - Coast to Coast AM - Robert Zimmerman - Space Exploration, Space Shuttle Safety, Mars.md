@@ -1346,7 +1346,13 @@ Yes, absolutely. Yes. And at the end of that year was the Apollo 8 mission, whic
 Yes,
 
 [01:21:00] Robert Zimmerman:  
-I think shook up the world and the United States, especially in terms of exploration, because it made us kind of like almost afraid of exploration again, because it didn't look like a very inviting place. And I think that shook us up. It also made us. They took the first Earthrise picture, the first time human beings saw the Earth rise above the horizon of another world. And it's ironic that it didn't really, to them, their eyes, it didn't rise above the horizon. It actually came out from right to left because they were orbiting a planet world. Robert, they weren't on the surface of the planet.
+I think shook up the world and the United States, especially in terms of exploration, because it made us kind of like almost afraid of exploration again, because it didn't look like a very inviting place. And I think that shook us up. It also made us. They took the first Earthrise picture, the first time human beings saw the Earth rise above the horizon of another world. And it's ironic that it didn't really, to them, their eyes, it didn't rise above the horizon. It actually came out from right to left because they were orbiting a planet world.
+
+[01:21:28] Art Bell:  
+Robert.
+
+[01:21:29] Robert Zimmerman:  
+They weren't on the surface of the planet.
 
 [01:21:30] Art Bell:  
 Robert, wouldn't you think that of the first men who would go and leave Earth actually and go to the moon, that there would be some moments of intense reflection and going right down to your very roots and thinking about all the cosmic questions we don't consider much of the time. I mean, it would force you into that kind of thing, wouldn't it?

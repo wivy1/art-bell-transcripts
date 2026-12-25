@@ -272,10 +272,7 @@ I think you know the scientists I deal with. There's a tremendous interest to wa
 Was the last repair or replacement of module mission to Hubble a complete success?
 
 [00:30:17] Ray Villard:  
-Yes, we're
-
-[00:30:19] Ray Villard:  
-In very good shape. All the instruments, electronics are working well. There have been some problems with the infrared camera, but those look like they're getting better, and we hope to have some pictures out in a few weeks.
+Yes, we're in very good shape. All the instruments, electronics are working well. There have been some problems with the infrared camera, but those look like they're getting better, and we hope to have some pictures out in a few weeks.
 
 [00:30:35] Art Bell:  
 Well, we're all looking forward to that. A lot of people feel that NASA at its beginnings is not the NASA NASA of today. That in the beginning of the very beginnings of NASA, there was there was a lot more openness than there is today. For example, with regard to the photographs that come in, at one time they used to come in in real time. And now I refer to photography or imaging coming back from the shuttle or from our probes. And these days, we hear stories that there is a proprietary period of time. For example, with probes that are sent out, where scientists are able to view this and have the data all to themselves for some period of time, six months or whatever, before it's released to the public. Is that a change?
@@ -458,15 +455,16 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 Once again, here I am. Good morning. There are millions of Americans who have cellular phone out there. From NASA, Don Savage and Ray Villard will be right back. Do you three pure call right now? One eight hundred three one three P U R E. Back now to my guests, Don Savage and Ray Villard, let us return to the subject of the face on Mars. To most Americans, they look at it and they say, "Boy, that looks like a face." And it seems like it is intended to be seen from at the very least Mars orbit or with our telescopes like Hubble. I don't know what we can see. I guess we can't resolve Ray. That would be a good question for you. Can Hubble resolve the Cydonia region to any effect?
 
 [01:04:19] Ray Villard:  
-No, this
+No, this, this feature that that looks like a face, I believe, is about a mile across.
 
-[01:04:20] Ray Villard:  
-This feature that that looks like a face, I believe, is about a mile across.
+[01:04:25] Art Bell:  
+Okay.
 
-Okay, and it's way below Hubble's resolution. We're the resolution we have is good for sort of global monitoring of Mars and sort of looking
+[01:04:25] Ray Villard:  
+And it's way below Hubble's resolution. We're the resolution we have is good for sort of global monitoring of Mars and sort of looking at Mars as a weather satellite would look at Earth.
 
 [01:04:35] Art Bell:  
-At Mars as a weather satellite would look at Earth. Okay, but we do have a mission headed back that way, and it seems like NASA has been hedging a lot about whether or not we're going to be able to image the Cydonia region once again. Now, as I mentioned before the break, Daniel Goldin suggested in a public forum not long ago that yes, the public's interest in the face on Mars may affect an attempt to reimage it in this in the coming missions. Would you say that's accurate?
+Okay, but we do have a mission headed back that way, and it seems like NASA has been hedging a lot about whether or not we're going to be able to image the Cydonia region once again. Now, as I mentioned before the break, Daniel Goldin suggested in a public forum not long ago that yes, the public's interest in the face on Mars may affect an attempt to reimage it in this in the coming missions. Would you say that's accurate?
 
 [01:05:08] Don Savage:  
 Yeah, let me say that. You know, I don't know that we've been hedging exactly. What we're saying is we're going to make every effort to do that, to image those, and also to to make the images available to you know both ahead of time to tell people that we're going to be imaging this area as the spacecraft goes into orbit. It sweeps up the the line, I guess, the meridian, and images everything under its its path as it opens the camera shutter and it just takes you know kind of a strip of an image, feeding that back to Earth.
@@ -931,19 +929,10 @@ Yes.
 And I was just thinking that with with all these bands and firearms and stuff, you know, some of those people out there with guns don't scare me as much as the people with explosives, because they're the ones that are, you know, really way out there. They're going to be in possession of of something like that.
 
 [02:17:47] Art Bell:  
-I hear you. I can't think of anything that more concerns me right now. Thank you. And I guess I'll roll over this again with respect to what's going on down in Texas. With respect to the now, I guess, more than rumor that militias are headed in that direction. With all of the explosives being found, we are entering a very, very dangerous time in this country, and everything is
-
-[02:18:17] Art Bell:  
-At risk.
+I hear you. I can't think of anything that more concerns me right now. Thank you. And I guess I'll roll over this again with respect to what's going on down in Texas. With respect to the now, I guess, more than rumor that militias are headed in that direction. With all of the explosives being found, we are entering a very, very dangerous time in this country, and everything is at risk.
 
 [02:18:19] Art Bell:  
-And what I fear is a cycle of violence beginning that will have this country eventually reduced to what I would what I call the Belfast model or the Sarajevo model, where people are afraid that a bomb is going to go off near them or a bullet is going to pass through them as they do nothing more than walk down the street, ladies and gentlemen. That is the danger that we face right now in this country. The cynical, the building cynicism that our government is our enemy. If we continue along this path, we will destroy ourselves. If we conclude the gun and the bomb are the only solutions to our problems, we are going to destroy ourselves. We are a strong country, and in the past we have faced threats from the outside with great courage and determination, and have prevailed. one threat that really does hold the possibility of destroying all that we know and love about our nation. I don't
-
-[02:19:43] Art Bell:  
-Know if it can be stopped. You tell
-
-[02:19:44] Art Bell:  
-Me. Wildcard line, you're on the air. Good morning.
+And what I fear is a cycle of violence beginning that will have this country eventually reduced to what I would what I call the Belfast model or the Sarajevo model, where people are afraid that a bomb is going to go off near them or a bullet is going to pass through them as they do nothing more than walk down the street, ladies and gentlemen. That is the danger that we face right now in this country. The cynical, the building cynicism that our government is our enemy. If we continue along this path, we will destroy ourselves. If we conclude the gun and the bomb are the only solutions to our problems, we are going to destroy ourselves. We are a strong country, and in the past we have faced threats from the outside with great courage and determination, and have prevailed. one threat that really does hold the possibility of destroying all that we know and love about our nation. I don't know if it can be stopped. You tell me. Wildcard line, you're on the air. Good morning.
 
 [02:19:47] Caller 5 (Martin):  
 Hey, Art. This Martin in Oceanside, and I was listening to the NASA interviews.
@@ -1183,10 +1172,7 @@ Hi, Jerry.
 Art, I have a question for you and the guy we're talking not too long ago about your flight where you got sick and you said something about you took some certain vitamins or something.
 
 [02:35:24] Art Bell:  
-No, I took colloidal silver. It's called and I took it for many weeks prior to the flight. I took it while I was in Mexico and I had been led to believe that I was more or less bulletproof from
-
-[02:35:39] Art Bell:  
-Viruses.
+No, I took colloidal silver. It's called and I took it for many weeks prior to the flight. I took it while I was in Mexico and I had been led to believe that I was more or less bulletproof from viruses.
 
 [02:35:39] Caller 11 (Jerry):  
 Okay, and can you give your address over the air before the beginning of the hour?
@@ -1474,16 +1460,16 @@ Yes, sir.
 And on this system, the the sound of the engines is apparent. Well, the slightest split seconds before and after he starts every word. There's a.
 
 [02:42:28] Art Bell:  
-I know. I know. I I also heard that, and you're the first one to call public attention to it. But I heard that too, and of course I'm sitting here with headphones on and really hearing the original thing.
+I know. I know. I I also heard that, and you're the first one to call public attention to it. But I heard that too, and of course I'm sitting here with headphones on and really hearing the original thing, so-
 
 [02:42:38] Caller 15 (Jess):  
-So.
+Mm-hmm.
 
-[02:42:39] Caller 15 (Jess):  
-I also heard that. I
+[02:42:39] Art Bell:  
+I also heard that.
 
 [02:42:41] Caller 15 (Jess):  
-Thought that that was the most the credibility lending factor his voice. There was something that you know seemed a little staged. But when he said, "Hang on, we're going to this turn here," and you could hear, you know, actually almost feel the the engines pulling to the right or the left, whichever way.
+I thought that that was the most the credibility lending factor about it. His voice, there was something that you know seemed a little staged. But when he said, "Hang on, we're going to this turn here," and you could hear, you know, actually almost feel the the engines pulling to the right or the left, whichever way.
 
 [02:42:57] Art Bell:  
 Well, there was also one other thing that I would like to note for the technical people out there, and that is that I heard what seemed to be a squelch system in his audio. In other words, do you notice? Well,
@@ -1514,10 +1500,7 @@ And doesn't mean it's real,
 [02:43:37] Caller 15 (Jess):  
 But
 
-No. But but if if everybody could hear it, like we've probably heard it, they they may change their ideas if they think it's they're convinced it's a hoax. I'm not convinced it's a hoax. the some of those engines, a split second before and after every word, quite a bit of credibility in my opinion, especially in
-
-[02:43:57] Caller 15 (Jess):  
-Surround.
+No. But but if if everybody could hear it, like we've probably heard it, they they may change their ideas if they think it's they're convinced it's a hoax. I'm not convinced it's a hoax. the some of those engines, a split second before and after every word, quite a bit of credibility in my opinion, especially in surround.
 
 [02:43:57] Art Bell:  
 Well, especially in surround, huh? All right, thank you very much. Of course, it would have to be. You wouldn't have real surround because we're not providing real stereo. You know, we could do that technically. We have the ability to transmit in stereo from here from here through the uplinks to the radio stations, and we have a significant number of FM stations out there. We may do that one day. I'm always trying to figure out what would be the point. Well, the bumper music would all come out in stereo, and you could always take callers and put them on one channel and the talk host on the other, or if you had a debate going, talk host in the middle, one caller on one side, the other caller on the other side, or maybe that's just a dumb fun idea. I don't know. West of the Rockies, you're on the air. Good morning.
@@ -1529,22 +1512,13 @@ Morning, Art. This is Chris up in Fairbanks, Alaska.
 Yes, sir.
 
 [02:44:52] Caller 16 (Chris):  
-I was wondering. I called yesterday and asked if you've got the package, but you said he had it checked. I was the one that sent you that UFO. Basically, how to build
+I was wondering. I called yesterday and asked if you've got the package, but you said he had it checked. I was the one that sent you that UFO. Basically, how to build one?
 
 [02:45:00] Art Bell:  
-One? How to
-
-[02:45:00] Caller 16 (Chris):  
-Build a
-
-[02:45:01] Art Bell:  
-UFO?
+How to build a UFO?
 
 [02:45:02] Caller 16 (Chris):  
-Yeah, I
-
-[02:45:03] Caller 16 (Chris):  
-Gave you a little perpetual motion machine.
+Yeah, I gave you a little perpetual motion machine.
 
 [02:45:05] Art Bell:  
 Well, no, I don't have that yet.
@@ -1600,10 +1574,7 @@ Well, why not? I think the people of Fairbanks would get a big kick out of it. O
 But we're right now. We're taking a careful voice print of everything you say.
 
 [02:46:02] Caller 16 (Chris):  
-Oh, okay. So the voice
-
-[02:46:03] Caller 16 (Chris):  
-Scrambler is it working? This isn't my real voice. You don't think that, do you?
+Oh, okay. So the voice scrambler, is it working? This isn't my real voice. You don't think that, do you?
 
 [02:46:08] Art Bell:  
 Ah, so in other words, you're saying that you are scrambling your voice?

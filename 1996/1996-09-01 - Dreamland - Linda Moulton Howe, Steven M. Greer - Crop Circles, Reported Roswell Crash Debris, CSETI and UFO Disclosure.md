@@ -37,49 +37,49 @@ Microns, okay. Just a minute. Sometimes, okay. Here we go.
 [00:03:39] Art Bell:  
 All right.
 
-[00:03:40] Larry Callis:  
+[00:03:40] Larry Callis (recording):  
 They're on the order of one thousandths of an inch thick.
 
-[00:03:44] Linda Moulton Howe:  
+[00:03:44] Linda Moulton Howe (recording):  
 How many microns might that be?
 
-[00:03:46] Larry Callis:  
+[00:03:46] Larry Callis (recording):  
 That's 25 microns.
 
-[00:03:47] Linda Moulton Howe:  
+[00:03:47] Linda Moulton Howe (recording):  
 So each layer was approximately 25 microns thick of one of copper and then one of silver and then one of copper like that.
 
-[00:03:55] Larry Callis:  
+[00:03:55] Larry Callis (recording):  
 Right.
 
-[00:03:56] Linda Moulton Howe:  
+[00:03:56] Linda Moulton Howe (recording):  
 This is really thin. It's very
 
-[00:03:57] Larry Callis:  
+[00:03:57] Larry Callis (recording):  
 Thin,
 
-[00:03:58] Linda Moulton Howe:  
+[00:03:58] Linda Moulton Howe (recording):  
 Yes. And to be made up of 19 alternating layers in one thin piece and eight alternating layers in another thin piece. Had you or anyone else who had worked on this in the lab encountered these kind of alternating layers like this before?
 
-[00:04:15] Larry Callis:  
+[00:04:15] Larry Callis (recording):  
 Not really, no.
 
-[00:04:17] Linda Moulton Howe:  
+[00:04:17] Linda Moulton Howe (recording):  
 Does anybody have any idea about its construction and what its use might be?
 
-[00:04:23] Larry Callis:  
+[00:04:23] Larry Callis (recording):  
 Well, nobody that I've talked to, but I mean, we haven't done an extensive search or anything, you know.
 
-[00:04:29] Linda Moulton Howe:  
+[00:04:29] Linda Moulton Howe (recording):  
 Did anybody in the lab have any ideas what it might have been made to do?
 
-[00:04:35] Larry Callis:  
+[00:04:35] Larry Callis (recording):  
 No, but as I say, I haven't really talked to that many people because, really, I mean, this was not part of our you know our original agreement. I mean, we just sort of noticed this and decided to take a look at it. But
 
-[00:04:50] Linda Moulton Howe:  
+[00:04:50] Linda Moulton Howe (recording):  
 Well, it becomes relevant to a certain degree now that we've got pieces of bismuth and magnesium about twenty to twenty five layers of one to four microns, ranging up to one hundred to two hundred microns. The magnesium layer is thicker, and the bismuth is very thin, and it alternates in the pieces that we've got.
 
-[00:05:13] Larry Callis:  
+[00:05:13] Larry Callis (recording):  
 Well, it's very unusual, I would say. So, but I don't, I don't really know the explanation. There's no one test that will tell you if something is extraterrestrial. I mean, there's no one's ever, you know, came up with some sort of cookbook recipe for saying whether something's extraterrestrial. The isotopic ratios has the the best chance of actually proving something is extraterrestrial. However, if it, if it, if the ratios come out normal, then you know it's just one piece of the puzzle. You don't really know that much more.
 
 [00:05:50] Linda Moulton Howe:  

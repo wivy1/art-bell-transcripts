@@ -1466,10 +1466,10 @@ Yeah.
 Okay, but basically, was the eye like that?
 
 [02:00:40] Ellen Crystall:  
-It wasn't tilted. It wasn't tilted up. It was
+It wasn't tilted. It wasn't tilted up. It was-
 
-[02:00:46] Ellen Crystall:  
-more, more horizontal.
+[02:00:46] Art Bell:  
+More, more horizontal.
 
 [02:00:47] Ellen Crystall:  
 Right, right. But the yeah, the pupil was thin.

@@ -1936,13 +1936,13 @@ Yes, sir.
 KXGO. And I was thinking that maybe we do come back and forth in between other animals. It's really scary to think of. Who wants to be an animal?
 
 [02:38:14] Art Bell:  
-I tend to think not. I I kind of tend to agree with the doctor, and I think that the progression is upward, and upward in spiritualism, upward in karma, upward in every way you can imagine. And I have you not seen animals, sir, that are very animal-like. I mean, that simplifies the you know what I'm saying. But I mean, they're very animal-like, and other animals that some come so close to human in behavior and personality
+I tend to think not. I I kind of tend to agree with the doctor, and I think that the progression is upward, and upward in spiritualism, upward in karma, upward in every way you can imagine. And I have you not seen animals, sir, that are very animal-like. I mean, that simplifies the you know what I'm saying. But I mean, they're very animal-like, and other animals that some come so close to human in behavior and personality-
+
+[02:38:46] Caller 13 (Robert):  
+Exactly.
 
 [02:38:46] Art Bell:  
-that
-
-[02:38:47] Art Bell:  
-they're on that track.
+That they're on that track.
 
 [02:38:48] Caller 13 (Robert):  
 The scariest thing. You know what made me think that is that a neighbor that passed away, and a week after that, this is really odd. A little kitten came out of nowhere, and it went up to me and it stared at me. I looked at its eyes. It gave me a creepy feeling. Looked like I mean, it had that kind of like human. Yeah, it followed me.

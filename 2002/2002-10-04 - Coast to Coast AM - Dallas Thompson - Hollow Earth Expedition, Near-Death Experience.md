@@ -2219,7 +2219,13 @@ Was that, Art?
 Were they cast down? Were the Nephilim cast down, or are these were those aliens?
 
 [01:40:53] Dallas Thompson:  
-Actually, I perceive this is when I see the aliens. I see them as a holographic perception that's projected, and the source of it is in a whole another subject. They can take any form they want. The Nephilim are basically fit into the angel hierarchy, as far as beings. It's the Anunnaki and Nephilim have to do with Mars. They have to do with the Moon. They have to do with our planet. I think all planets are hive. My tribe does as well. Dallas, I actually have satellite photos of all the planets, and you got to see those too.
+Actually, I perceive this is when I see the aliens. I see them as a holographic perception that's projected, and the source of it is in a whole another subject. They can take any form they want. The Nephilim are basically fit into the angel hierarchy, as far as beings. It's the Anunnaki and Nephilim have to do with Mars. They have to do with the Moon. They have to do with our planet. I think all planets are hive. My tribe does as well.
+
+[01:41:33] Art Bell:  
+Dallas.
+
+[01:41:33] Dallas Thompson:  
+I actually have satellite photos of all the planets, and you got to see those too.
 
 [01:41:37] Art Bell:  
 Dallas, when my producers interviewed you, did you explain all this to them?

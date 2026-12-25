@@ -682,7 +682,13 @@ Well, actually, I was I was pre-screened by several people before I even met Joh
 Oh, bad.
 
 [00:46:17] Michelle LaVigne:  
-I was screened by my the MUFON director of my state. I was screened by one of John's associates three times, with tape, which were all taped and sent to John, and eventually, I had an interview with John. And during that interview was when he decided that we should probably work on a regression. He had asked me to bring a list of maybe three or four questions that I had that he could probably hit on during the regression, and I brought him a list of fifty-one. So I was a little anxious at that time. But I'd like to go back to your question about how do I know that I'm not crazy? Sure. There are there are physical things that happen dramatically. Wake up in someone else's clothing. I've had times where I've gone to bed. It is a joke in my family. I write my name whenever I have a nice nightgown that I want to keep. I write my name on the tag. You know, I know it sounds silly, but I have had times where I have gone to bed in my clothing that I've owned and woken up the next morning with something that I've never seen in my life.
+I was screened by my the MUFON director of my state. I was screened by one of John's associates three times, with tape, which were all taped and sent to John, and eventually, I had an interview with John. And during that interview was when he decided that we should probably work on a regression. He had asked me to bring a list of maybe three or four questions that I had that he could probably hit on during the regression, and I brought him a list of fifty-one. So I was a little anxious at that time. But I'd like to go back to your question about how do I know that I'm not crazy?
+
+[00:46:56] Art Bell:  
+Sure.
+
+[00:46:57] Michelle LaVigne:  
+There are there are physical things that happen dramatically. Wake up in someone else's clothing. I've had times where I've gone to bed. It is a joke in my family. I write my name whenever I have a nice nightgown that I want to keep. I write my name on the tag. You know, I know it sounds silly, but I have had times where I have gone to bed in my clothing that I've owned and woken up the next morning with something that I've never seen in my life.
 
 [00:47:21] Art Bell:  
 It would be very disturbing.
@@ -1008,8 +1014,17 @@ Or whether the time spent there was relevant to the time spent away.
 [01:08:41] Michelle LaVigne:  
 That's a very good point. Often the time isn't relevant to the time spent away. Other times, when I was a child, I was I had missing time where my parents had actually called the police looking for me and a cousin of mine and a cousin's friend who had all gone to play together. The three of us. We were playing in the backyard of this cousin's friend. It was morning. It was about ten in the morning. We were playing. We were playing, rolling around the grass and sitting there. And I remember hearing silence. And I know that sounds strange, but just it was just got so silent that it made your ears feel funny. Looking up and seeing this silvery craft coming towards us. And next thing you know, I'm looking at a dark night sky, and it had been it was past eight thirty that night, and we had been gone the whole time.
 
-[01:09:25] Caller 4:  
-All right, caller. Okay, would you do me? would you do me a favor? Yeah. Okay, and this is this is not necessarily a credibility question, but then again, it may be. This is how everybody takes it. But would you hum the A above high C?
+[01:09:25] Art Bell:  
+All right, caller.
+
+[01:09:26] Caller 4:  
+Okay, would you do me? would you do me a favor?
+
+[01:09:29] Art Bell:  
+Yeah.
+
+[01:09:30] Caller 4:  
+Okay, and this is this is not necessarily a credibility question, but then again, it may be. This is how everybody takes it. But would you hum the A above high C?
 
 [01:09:39] Art Bell:  
 All right.

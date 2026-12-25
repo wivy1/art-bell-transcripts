@@ -458,7 +458,13 @@ How much salt could you stuff in your pockets, folks? Remember those little pack
 Hey, Richard.
 
 [00:26:03] Richard C. Hoagland:  
-It's got to be a cover code. Richard, you'd like me to decode it for you?
+It's got to be a cover code.
+
+[00:26:06] Art Bell:  
+Richard.
+
+[00:26:06] Richard C. Hoagland:  
+You'd like me to decode it for you?
 
 [00:26:07] Art Bell:  
 Richard.

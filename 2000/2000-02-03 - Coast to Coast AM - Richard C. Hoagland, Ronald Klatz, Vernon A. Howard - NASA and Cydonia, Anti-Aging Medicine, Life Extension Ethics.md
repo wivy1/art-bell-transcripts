@@ -518,10 +518,10 @@ Coming tonight with him is Dr. Vernon A. Howard, who's got a doctorate in the ph
 Thank you.
 
 [00:44:08] Art Bell:  
-Since this is not television, and we cannot pan back and forth, so the audience knows who they're listening to, Dr. Klatz. say something.
+Since this is not television, and we cannot pan back and forth, so the audience knows who they're listening to, Dr. Klatz, say something.
 
 [00:44:18] Ronald Klatz:  
-Hi, Dr. Klatz. Here, it's good to be on your show again, Art. It's always a pleasure.
+Hi, Dr. Klatz here. It's good to be on your show again, Art. It's always a pleasure.
 
 [00:44:22] Art Bell:  
 And now, for voice identification purposes, Dr. Howard.

@@ -1344,8 +1344,11 @@ Right.
 [02:06:55] Caller 13 (Chris):  
 And yeah, actually related to exactly what you were just talking about. You read the story about the sea lanes being up in the Arctic.
 
+[02:07:07] Art Bell:  
+Jim?
+
 [02:07:07] Jim Larranaga:  
-Jim, I missed that. What was that?
+I missed that. What was that?
 
 [02:07:08] Caller 13 (Chris):  
 Yeah, I'm sorry. My phone was cutting out. You still there?

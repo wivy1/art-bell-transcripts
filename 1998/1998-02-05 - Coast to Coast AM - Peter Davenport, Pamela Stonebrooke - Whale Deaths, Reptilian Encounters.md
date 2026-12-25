@@ -674,13 +674,16 @@ But I would presume that when you described for the person who did this, very go
 Now, it reminded me of a tattooed being,
 
 [01:05:22] Pamela Stonebrooke:  
-totally tattooed
-
-[01:05:23] Pamela Stonebrooke:  
-with a snake type.
+Totally tattooed with a snake type, you know.
 
 [01:05:24] Art Bell:  
-You know, when you touched that skin, did you feel the individual scales? No idea. So you're saying the whole thing felt smooth.
+When you touched that skin, did you feel the individual scales?
+
+[01:05:34] Pamela Stonebrooke:  
+No, I didn't.
+
+[01:05:35] Art Bell:  
+So you're saying the whole thing felt smooth.
 
 [01:05:36] Pamela Stonebrooke:  
 Well, have you ever held a snake?

@@ -409,16 +409,16 @@ And he's about to return. He's writing an article that will soon be posted, I wo
 Richard more vocal?
 
 [00:37:04] Peter Gersten:  
-Well, as far as
+Well, as far as criticism is concerned,
 
-[00:37:06] Peter Gersten:  
-criticism is concerned,
+[00:37:07] Art Bell:  
+I see.
 
 [00:37:07] Peter Gersten:  
 He used to avoid responding.
 
 [00:37:09] Art Bell:  
-I know.
+I know. I know.
 
 [00:37:10] Peter Gersten:  
 I admire that in him because I couldn't do it, and you can't do it. So he did it, but I think he's going to come a little forward and try to respond to some of the attacks, especially the attack that his heart attack was a sham and a fraud.

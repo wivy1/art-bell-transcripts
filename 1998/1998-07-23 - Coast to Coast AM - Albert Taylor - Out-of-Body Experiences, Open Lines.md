@@ -514,11 +514,11 @@ The Penrose triangle.
 [00:35:56] Caller 9 (Eric):  
 The Penrose triangle. Yes.
 
-[00:35:57] Caller 9 (Eric):  
-Okay. And
+[00:35:57] Art Bell:  
+Okay.
 
 [00:35:58] Caller 9 (Eric):  
-M. C. Escher, the Dutch artist. Are you familiar with him?
+And M. C. Escher, the Dutch artist. Are you familiar with him?
 
 [00:36:04] Art Bell:  
 No, and I don't have time to become familiar with him because we're coming up on the top of the hour. I appreciate the call. By the way, he began the call by saying, "How's your dash?" And if you've ever looked at a tombstone, you'll notice it gives the name and a year and the dash and then the year of death. The dash refers to that period of life, as in now. How's your dash? We'll be right back.
