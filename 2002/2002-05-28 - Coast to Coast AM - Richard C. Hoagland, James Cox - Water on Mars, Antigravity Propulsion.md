@@ -872,7 +872,7 @@ Well, I do is I build something called a mechanical oscillator, which is just a 
 How big is this physically?
 
 [00:44:17] James Cox:  
-The one that I'm using for my backpack testing is molded lead masses about one and a half pounds each. Oh, they have a ninety degree pie shape arc pie shape about 90 degrees of width and a radius of about 3 inches.
+The one that I'm using for my backpack testing is molded lead masses about one and a half pounds each. Oh, they have a 90-degree pie shape arc pie shape about 90 degrees of width and a radius of about 3 inches.
 
 [00:44:35] Art Bell:  
 And you turn these with some force, right?
@@ -2024,7 +2024,7 @@ And what I wanted to do for the readers tonight because I am
 I have listeners, listeners.
 
 [01:44:30] James Cox:  
-Excuse me, the readers to my website. Yeah, there you go. Is what I'm proposing to do is to put together a package that would have a video, a forty-five minute video that summarizes all my test data.
+Excuse me, the readers to my website. Yeah, there you go. Is what I'm proposing to do is to put together a package that would have a video, a 45-minute video that summarizes all my test data.
 
 [01:44:47] Art Bell:  
 That would be great.
@@ -2372,7 +2372,7 @@ I haven't got sustained levitation because that takes six units. I'm working tow
 But you did say
 
 [02:00:05] James Cox:  
-People do tend to assume that I'm like a rocket producing continuous thrust. But it's a 60 degree pulse. It does levitate during the pulse. When that pulse come up, it is off the ground. Wow. But like I said, you need six of those pulses over 360 degrees to sustain the levitation.
+People do tend to assume that I'm like a rocket producing continuous thrust. But it's a 60-degree pulse. It does levitate during the pulse. When that pulse come up, it is off the ground. Wow. But like I said, you need six of those pulses over 360 degrees to sustain the levitation.
 
 [02:00:24] Art Bell:  
 As in the Dean machine.

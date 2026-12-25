@@ -718,7 +718,7 @@ Well, what happened was is that in order to work the energy of Northern Californ
 Oh, I know.
 
 [00:46:50] Sean David Morton:  
-Which then operates the vortex. But my prediction was that there would be a massive earthquake in the 7.0 range within a 60 mile radius of San Francisco the last two weeks of October of 1989, and that was one of my first major hits. And since then, since writing a manuscript for a conference back in 1992, September 17th, called The Millennium Factor, and it was actually in that manuscript that I did everything from predict not only Clinton's election but Ross Perot reentering the presidential race, the exact percentage that Ross Perot would get.
+Which then operates the vortex. But my prediction was that there would be a massive earthquake in the 7.0 range within a 60-mile radius of San Francisco the last two weeks of October of 1989, and that was one of my first major hits. And since then, since writing a manuscript for a conference back in 1992, September 17th, called The Millennium Factor, and it was actually in that manuscript that I did everything from predict not only Clinton's election but Ross Perot reentering the presidential race, the exact percentage that Ross Perot would get.
 
 [00:47:26] Art Bell:  
 Oh, I know you did. You hit all that on the nose.
@@ -1391,7 +1391,7 @@ So there's going to be another big brouhaha in the central part of Nevada about,
 Well then good. How's it going to get here?
 
 [01:44:26] Sean David Morton:  
-Ha ha ha. Exactly. So physical achievements: the four minute mile was broken 12 years ago. K2 was climbed for the first time. The first balloon crossing of the Atlantic. So lots of sports records this year at the Salt Lake City Olympics. I think lots of endurance records as well. Let's talk about the economy a little bit because I see the economy actually amping up in the next year. I think that also means the NFC wins the Super Bowl. So you can pretty much see that you know I think it's going to be the Rams and the Raiders with the Rams winning the Super Bowl, which is I think, a given now.
+Ha ha ha. Exactly. So physical achievements: the 4-minute mile was broken 12 years ago. K2 was climbed for the first time. The first balloon crossing of the Atlantic. So lots of sports records this year at the Salt Lake City Olympics. I think lots of endurance records as well. Let's talk about the economy a little bit because I see the economy actually amping up in the next year. I think that also means the NFC wins the Super Bowl. So you can pretty much see that you know I think it's going to be the Rams and the Raiders with the Rams winning the Super Bowl, which is I think, a given now.
 
 [01:45:01] Art Bell:  
 You're ignoring Pittsburgh and all

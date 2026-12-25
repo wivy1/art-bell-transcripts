@@ -668,7 +668,7 @@ October this year.
 That's you told me that's right. So what did they eventually do? Just all take off, or was there some encounter beyond that?
 
 [01:24:06] Caller 8 (Joseph):  
-Well, the no, no other encounter. They played out there for about 20 minutes. The three little ones, they'd go to come into one, and then they'd split off and they'd do their 90 degree angle turns and shooting around out there. And the big one, he just sat out there, didn't do anything but set. And so I went through the rest of the house trying to get everybody else that they lived on the island there. I tried to get them to get up and see these UFOs. Nobody even get out bed because they said it happens all the time. The fishermen see that all the time, so they weren't even interested in getting up and seeing it.
+Well, the no, no other encounter. They played out there for about 20 minutes. The three little ones, they'd go to come into one, and then they'd split off and they'd do their 90-degree angle turns and shooting around out there. And the big one, he just sat out there, didn't do anything but set. And so I went through the rest of the house trying to get everybody else that they lived on the island there. I tried to get them to get up and see these UFOs. Nobody even get out bed because they said it happens all the time. The fishermen see that all the time, so they weren't even interested in getting up and seeing it.
 
 [01:24:44] Art Bell:  
 Isn't that something?

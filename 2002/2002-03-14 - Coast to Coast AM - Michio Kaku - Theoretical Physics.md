@@ -536,7 +536,7 @@ Well, we're talking at minimum about 50 years in the future. Okay, so we're not 
 Uh-huh.
 
 [00:36:27] Michio Kaku:  
-Okay. However, on a 50 year time span, when DNA, laser, and optical and and quantum computers start to kick in, then we're going to have to ask those very hard questions about what does it mean to be aware of yourself, to be aware of your surroundings.
+Okay. However, on a 50-year time span, when DNA, laser, and optical and and quantum computers start to kick in, then we're going to have to ask those very hard questions about what does it mean to be aware of yourself, to be aware of your surroundings.
 
 [00:36:44] Art Bell:  
 Yes.

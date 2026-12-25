@@ -2814,7 +2814,7 @@ is, and maybe it's another sign of the times.
 Yeah, I'm looking forward to the show tomorrow night too. This this was just incredible. I'm glad you're not on Saturday nights, or I would not have a social life whatsoever.
 
 [03:17:20] Art Bell:  
-Thanks for the call. Thanks, Art. Take care. If you would like a copy of tonight's program, and I know a lot of you are going to. It is a three-hour program. Three hours. You can order it by calling 1-800-917-4278. That's 1-800-917-4278. It did what Nightline did, but went oohs so much farther. Wildcard line, you're on the air. Hi.
+Thanks for the call. Thanks, Art. Take care. If you would like a copy of tonight's program, and I know a lot of you are going to. It is a three-hour program. 3 hours. You can order it by calling 1-800-917-4278. That's 1-800-917-4278. It did what Nightline did, but went oohs so much farther. Wildcard line, you're on the air. Hi.
 
 [03:17:54] Caller 33:  
 Hello, Art. KABC, Los Angeles.

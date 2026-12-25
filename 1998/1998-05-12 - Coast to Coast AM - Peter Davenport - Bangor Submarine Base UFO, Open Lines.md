@@ -497,7 +497,7 @@ We've got the time. Go ahead.
 Here we go.
 
 [00:52:28] Unknown Speaker 1 (recording):  
-Okay. It was approximately 9:20 p.m. on Wednesday evening, and I live oh about a half mile from the Bangor submarine base. I was looking out a second-floor bedroom window towards the base when I noticed a circular disc-shaped object approximately three-quarter mile from my house. It was also about 300 feet above the ground, about 200 feet above the tree line. The object appeared to be 50 to 60 feet long, and was moving from a north to south direction towards the center of the Bangor submarine base. It was circular, but it was tilted at about. It seemed to be tilted at about a 35 degree angle, with the bottom towards me. And because of that tilt, there was a slight oval shape to it.
+Okay. It was approximately 9:20 p.m. on Wednesday evening, and I live oh about a half mile from the Bangor submarine base. I was looking out a second-floor bedroom window towards the base when I noticed a circular disc-shaped object approximately three-quarter mile from my house. It was also about 300 feet above the ground, about 200 feet above the tree line. The object appeared to be 50 to 60 feet long, and was moving from a north to south direction towards the center of the Bangor submarine base. It was circular, but it was tilted at about. It seemed to be tilted at about a 35-degree angle, with the bottom towards me. And because of that tilt, there was a slight oval shape to it.
 
 [00:53:41] Peter Davenport (recording):  
 And what did you see on the bottom of it?

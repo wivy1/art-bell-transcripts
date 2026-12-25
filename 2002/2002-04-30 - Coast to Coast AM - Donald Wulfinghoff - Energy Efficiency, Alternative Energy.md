@@ -794,7 +794,7 @@ The horizontal fields. That whole business of the ground source heat pump is a g
 Huh.
 
 [01:14:58] Donald Wulfinghoff:  
-If you go down 12 feet, you get 55 degrees. Right. But you can't cut a 12 foot trench, 3 inches wide, into the ground. It'll collapse. Right. There's no practical way to do that.
+If you go down 12 feet, you get 55 degrees. Right. But you can't cut a 12-foot trench, 3 inches wide, into the ground. It'll collapse. Right. There's no practical way to do that.
 
 [01:15:09] Art Bell:  
 Right.

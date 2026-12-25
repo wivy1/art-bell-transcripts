@@ -1315,7 +1315,7 @@ And also with the nuclear family suffering like this, you also see something lik
 Nostradamus saw how much period of trouble before something changed.
 
 [02:01:24] John Hogue:  
-27 to 30 years. He talks about a twenty-seven year war of the third Antichrist.
+27 to 30 years. He talks about a 27-year war of the third Antichrist.
 
 [02:01:30] Art Bell:  
 Twenty-seven years of war.

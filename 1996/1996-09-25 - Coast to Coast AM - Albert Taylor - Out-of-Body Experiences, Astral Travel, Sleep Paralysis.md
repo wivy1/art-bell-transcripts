@@ -298,7 +298,7 @@ Yes, I do. I teach a weekly class every Thursday at twelve twelve Lincoln Boulev
 Really?
 
 [00:33:15] Albert Taylor:  
-And you know what's interesting about this is that it has nothing to do with your age. I mean, my six year old son experiences it, and my 74-year-old mother experiences it. And what's interesting about my 74-year-old mother, she's had this paralysis practically all her life too. But only about four years ago, I shared with her what was going on, and she used some of the techniques that I listed in my book. And the very first time she tried it, she had an out of body experience, a wonderful one.
+And you know what's interesting about this is that it has nothing to do with your age. I mean, my 6-year-old son experiences it, and my 74-year-old mother experiences it. And what's interesting about my 74-year-old mother, she's had this paralysis practically all her life too. But only about four years ago, I shared with her what was going on, and she used some of the techniques that I listed in my book. And the very first time she tried it, she had an out of body experience, a wonderful one.
 
 [00:33:42] Art Bell:  
 All right, let's start with this. Are there any dangers?

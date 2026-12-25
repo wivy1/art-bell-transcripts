@@ -687,4 +687,4 @@ Well, I'll have my friends call your friends.
 All right, Michael Glickman, who has been there all year, is an expert on these and runs into every one that appears, I think, is going to be on next hour or next half hour. Maybe he can explain that.
 
 [00:39:51] Richard C. Hoagland:  
-Well, he has a 20 year database and I think it'll be very interesting to see what he says about that particular thing. Because what struck me about the graphs is the total number was reduced. Seth is correct. But they didn't start later. They just were reduced in number, which means you basically got a filter that separates the hoaxes from the quote real ones.
+Well, he has a 20-year database and I think it'll be very interesting to see what he says about that particular thing. Because what struck me about the graphs is the total number was reduced. Seth is correct. But they didn't start later. They just were reduced in number, which means you basically got a filter that separates the hoaxes from the quote real ones.
