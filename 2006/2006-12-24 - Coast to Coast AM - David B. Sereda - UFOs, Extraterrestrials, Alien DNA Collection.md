@@ -323,7 +323,7 @@ Yes, there are many theories. There are many theories, but some basic change is 
 Well, from here to Andromeda, it kind of starts where Al Gore leaves us off, you know, in his movie, An Inconvenient Truth. I mean, we're really looking at. In fact, I was just filming at the Santa Monica conference for alternative energy vehicles, and it was amazing who was on the speaker list. There was James Woolsey, former head of the CIA, supporting Al Gore's movie and saying we have to get off foreign oil. I mean, James Woolsey, and beside him another lecturer by Terry Tamminen, who was Governor Schwarzenegger's head of the Environmental Protection Agency, California, slamming the oil companies and saying they were buying up patents on breakthroughs in batteries and shelving them, batteries that would improve the range on electric vehicles, vehicles that you can recharge with your solar panels and drive for three hundred miles. They were buying up those patents. They also bought up a chain of biodiesel gas stations, and there, there he was. I mean, he renounced his role as head of EPA, wrote a book, you know. It's called "Lives per Gallon," and there he is, slamming the oil companies. So to see big names like that up there was really interesting.
 
 [00:45:18] Art Bell:  
-I guess I guess you didn't get an opportunity to hear the first hour of tonight's show either, did you?
+I guess you didn't get an opportunity to hear the first hour of tonight's show either, did you?
 
 [00:45:22] David B. Sereda:  
 No, I didn't. I wanted to, but my brother was was busy trying to…
