@@ -613,10 +613,10 @@ So you think our government is building surveillance craft inside what would app
 I've read some articles about things like that. That yeah, they're developing that to use supposedly against our enemies.
 
 [00:37:32] Art Bell:  
-Wow, that's pretty neat. But
+Wow, that's pretty neat.
 
 [00:37:36] Caller 12:  
-I have a garden and I see all kinds of bugs and birds and things, and it's like nothing I've seen before. And it was too big to be a dragonfly, but that's probably what it most closely resembled. And I wanted to call in a couple of weeks ago when you had the
+But I have a garden and I see all kinds of bugs and birds and things, and it's like nothing I've seen before. And it was too big to be a dragonfly, but that's probably what it most closely resembled. And I wanted to call in a couple of weeks ago when you had the
 
 [00:37:49] Art Bell:  
 You really think it was a government bug?

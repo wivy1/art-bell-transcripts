@@ -16,7 +16,7 @@ It is indeed. And I wasn't sure where my mic was there for a second. Hi everybod
 [00:01:23] Art Bell:  
 Coming up shortly, Linda Moulton Howe, and then Dr. Chet Snow back from France. We kind of get him once a year as he comes back from France, on past and future life progression and possibility of multiple lives.
 
-A couple of other items. I would like to give out my World Wide Web address. It is a simple one, unlike many others. It is `www.artbell.com` forward slash art forward slash. That's it. Lot simpler than most of them. That's www standing for World Wide Web. `Artbell.com` forward slash art forward slash. And I also want to thank the gentlemen who have that page up. It is one of the best pages on the web, and it gets constant attention.
+A couple of other items. I would like to give out my World Wide Web address. It is a simple one, unlike many others. It is `www.artbell.com` forward slash art forward slash. That's it. Lot simpler than most of them. That's www standing for World Wide Web. `artbell.com` forward slash art forward slash. And I also want to thank the gentlemen who have that page up. It is one of the best pages on the web, and it gets constant attention.
 
 Also, the absolutely astounding pictures from Hubble. We have got what we think are the two best ones of all the ones sent to me, and they are on our bulletin board, entitled Star One dot GIF and Star Three dot GIF. When you get into our bulletin board, you simply hit J space eleven and go to the section that says Hubble. You will find them in there, Star One dot GIF and Star Three dot GIF, and they really are worth having. If you have a inkjet or laserjet printer, you can print them, and they are then a frameable quality. Creation at work.
 

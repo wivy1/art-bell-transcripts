@@ -1872,10 +1872,10 @@ Yes,
 For her,
 
 [02:11:31] Art Bell:  
-Yes. And
+Yes.
 
 [02:11:32] Caller 19:  
-I was wondering if there's anything that you could recommend that would be better than that for UFOs and Area 51 and anything better than the Robert Morgan interview, the Bigfoot Hunter interview, I believe.
+And I was wondering if there's anything that you could recommend that would be better than that for UFOs and Area 51 and anything better than the Robert Morgan interview, the Bigfoot Hunter interview, I believe.
 
 [02:11:48] Art Bell:  
 I I think the I think that the the Bugs interview was tops. I mean, it doesn't get any better than that. You've heard the Bugs.

@@ -2280,10 +2280,10 @@ The veil of civilization is very thin, very thin, and it's about three days and 
 Exactly.
 
 [02:22:48] Art Bell:  
-That's true. And
+That's true.
 
 [02:22:49] Caller 36 (Sandra):  
-There was something else I wanted to mention if we have a moment.
+And there was something else I wanted to mention if we have a moment.
 
 [02:22:51] Art Bell:  
 Sure.

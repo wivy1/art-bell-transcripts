@@ -911,10 +911,10 @@ They're making yeah. Well, originally ticking off NASA. NASA is kind of like acc
 Yes.
 
 [01:07:37] Robert Zimmerman:  
-However, Space Adventures is more linked with an international community. So last week they signed a deal that involved not just the Russians. They announced a deal that didn't just involve the Russians, it also involve involved the United Arab Emirates. Really fascinating combination of money and power. And
+However, Space Adventures is more linked with an international community. So last week they signed a deal that involved not just the Russians. They announced a deal that didn't just involve the Russians, it also involve involved the United Arab Emirates. Really fascinating combination of money and power.
 
 [01:07:56] Art Bell:  
-The deal.
+And the deal.
 
 [01:07:57] Robert Zimmerman:  
 Say again.
