@@ -135,10 +135,7 @@ I know that in at Wright-Patterson Air Force had, and I have to assume it's stil
 Do you remember what he said?
 
 [00:17:06] Barry Goldwater (recording):  
-I
-
-[00:17:07] Barry Goldwater (recording):  
-Can't repeat it.
+I can't repeat it.
 
 [00:17:08] Mike Murphy (recording):  
 He said,

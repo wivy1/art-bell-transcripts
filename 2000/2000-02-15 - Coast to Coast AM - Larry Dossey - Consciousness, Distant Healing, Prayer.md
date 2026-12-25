@@ -401,9 +401,15 @@ Yes, I think that's right on target, and I think this gets even more interesting
 Sure
 
 [00:48:54] Larry Dossey:  
-Of that in action? There was a lovely survey that was published in a journal called Pediatric Pulmonology about three or four years ago by researchers in the disease called SIDS. S I D S. Sudden Infant Death Syndrome. Right. So the baby is just found dead in the crib the next morning for no apparent reason.
+Of that in action? There was a lovely survey that was published in a journal called Pediatric Pulmonology about three or four years ago by researchers in the disease called SIDS. S I D S. Sudden Infant Death Syndrome.
 
-[00:49:13] Unknown Speaker 1:  
+[00:49:09] Art Bell:  
+Right.
+
+[00:49:09] Larry Dossey:  
+So the baby is just found dead in the crib the next morning for no apparent reason.
+
+[00:49:13] Art Bell:  
 Right.
 
 [00:49:14] Larry Dossey:  

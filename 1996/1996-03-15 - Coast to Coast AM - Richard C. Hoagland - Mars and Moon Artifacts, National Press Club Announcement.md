@@ -1232,7 +1232,7 @@ Right.
 [01:33:59] Richard C. Hoagland:  
 If anything were to happen, if anybody were to try to shut this down, if anybody really starts making noises that these people, you know, are not who they claim to be and are not telling the truth, then a lot of people in Washington and the press corps who are kind of ho hum, bored, bored, bored, oh, cynical, cynical, cynical.
 
-[01:34:15] Unknown Speaker 1:  
+[01:34:15] Art Bell:  
 Yeah.
 
 [01:34:16] Richard C. Hoagland:  
@@ -1940,7 +1940,7 @@ All right.
 [02:19:07] Richard C. Hoagland:  
 The whole idea of code names is to keep it secret.
 
-[02:19:10] Unknown Speaker 2:  
+[02:19:10] Art Bell:  
 Naturally.
 
 [02:19:10] Richard C. Hoagland:  

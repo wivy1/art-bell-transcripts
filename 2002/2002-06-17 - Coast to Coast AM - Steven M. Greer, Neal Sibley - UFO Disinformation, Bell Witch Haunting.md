@@ -932,7 +932,7 @@ I'm sure.
 [01:20:29] Neal Sibley:  
 They say they went out of the house like a covey of quail. This was this was, I don't know why at that point you would think, you know, that nothing would surprise them. Now, but probably one of the most interesting things it did though was it had total knowledge. It could tell you everything in the past, future, and then present. It also could read your mind. And during the original four year haunting, it would go to church and it would tell on everybody.
 
-[01:20:51] Unknown Speaker 1:  
+[01:20:51] Art Bell:  
 What?
 
 [01:20:51] Neal Sibley:  

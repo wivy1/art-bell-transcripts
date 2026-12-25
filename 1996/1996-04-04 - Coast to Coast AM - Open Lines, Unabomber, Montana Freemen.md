@@ -680,19 +680,13 @@ Alleged Unabomber, yes. The signs are very powerful that he may be the one, and 
 Well, I have an interesting story in my life. Years about I don't know, fifteen twenty years ago. I had a girlfriend who eventually ended up being murdered.
 
 [01:07:59] Art Bell:  
-Oh
-
-[01:08:00] Art Bell:  
-Boy!
+Oh boy!
 
 [01:08:00] Caller 11 (Craig):  
 And I remember at the time I was fairly young. I was like eighth grade. I remember my oldest brother,
 
 [01:08:09] Caller 11 (Craig):  
-Who
-
-[01:08:10] Caller 11 (Craig):  
-Has been diagnosed as a schizophrenic.
+Who has been diagnosed as a schizophrenic.
 
 [01:08:12] Art Bell:  
 Yes,

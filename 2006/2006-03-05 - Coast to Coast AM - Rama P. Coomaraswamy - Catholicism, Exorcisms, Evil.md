@@ -1714,7 +1714,7 @@ I would rather doubt it.
 [01:54:03] Art Bell:  
 Okay, we all know that the Catholic Church maintains extensive archives below the Vatican. Is that true?
 
-[01:54:14] Unknown Speaker 3:  
+[01:54:14] Rama P. Coomaraswamy:  
 Mm-hmm.
 
 [01:54:15] Art Bell:  

@@ -1669,10 +1669,7 @@ This is Dave the Exeter in Honolulu, Hawaii.
 Yes, sir.
 
 [01:40:24] Caller 10 (Dave):  
-Hello
-
-[01:40:25] Caller 10 (Dave):  
-There.
+Hello there.
 
 [01:40:25] Wayne Green:  
 Hi. The skin diving out there is super. I dived all six islands just recently.

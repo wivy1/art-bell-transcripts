@@ -3486,10 +3486,7 @@ Lafayette, Indiana.
 All right.
 
 [02:48:19] Caller 26:  
-I wanted to ask you a question about
-
-[02:48:20] Caller 26:  
-Your geo metros.
+I wanted to ask you a question about your Geo Metros.
 
 [02:48:21] Art Bell:  
 All right.

@@ -2197,10 +2197,7 @@ Weapons technology for citizens.
 Yeah, yeah. Go ahead.
 
 [03:19:06] Caller 26 (Wolf):  
-Talk to
-
-[03:19:06] Caller 26:  
-me. Weapons technology for citizens.
+Talk to me. Weapons technology for citizens.
 
 [03:19:09] Art Bell:  
 Yup. You got to spin that so it sounds good.

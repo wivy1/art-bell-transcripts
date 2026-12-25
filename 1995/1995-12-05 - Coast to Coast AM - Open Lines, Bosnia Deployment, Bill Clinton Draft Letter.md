@@ -1026,13 +1026,7 @@ It was on the wire service.
 Uh huh. No, I didn't, and I really cannot imagine that's what it would mean because it would be contradictory to everything we just tried to accomplish and just did accomplish with GATT with regard to intellectual rights. So it makes no sense.
 
 [01:20:09] Caller 16:  
-This
-
-[01:20:10] Caller 16:  
-Clinton, there hasn't made any sense since
-
-[01:20:12] Caller 16:  
-He's been in in office.
+This Clinton, there hasn't made any sense since he's been in in office.
 
 [01:20:14] Art Bell:  
 Well, that's a different argument.

@@ -734,10 +734,13 @@ And so that's what man started in doing, and became a hunter-gatherer. But with 
 All right. So really, you know, this is traditional evolution. You're talking about here, and I'm curious why you agree with the traditional evolutionists and then depart from mainstream science with what you think occurred 10,500 years ago. I mean, that's where you suddenly take off.
 
 [01:15:25] John Cogan:  
-That's right. But, Art, it's just one of those things. In all immodesty, I have to say I'm right, and Harvard, Yale, Princeton, Stanford, and all the rest
+That's right. But, Art, it's just one of those things. In all immodesty, I have to say I'm right, and Harvard, Yale, Princeton, Stanford, and all the rest-
+
+[01:15:35] Art Bell:  
+Are wrong.
 
 [01:15:36] John Cogan:  
-are wrong. And I don't hesitate to say that because evidence keeps pouring in that what I say is right, and evidence keeps pouring in that what they say is wrong.
+Are wrong. And I don't hesitate to say that because evidence keeps pouring in that what I say is right, and evidence keeps pouring in that what they say is wrong.
 
 [01:15:48] Art Bell:  
 All right. Well, the asteroid happened. Let's talk about that. It happened. We got smaller, dumber. How did we then come to dominate Earth? I mean, we were really pushed back. I mean, how did man recover?

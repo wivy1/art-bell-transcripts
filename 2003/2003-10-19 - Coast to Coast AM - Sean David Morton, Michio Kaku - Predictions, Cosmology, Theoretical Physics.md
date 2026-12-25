@@ -578,10 +578,13 @@ But it does mean that all intelligent life in the universe is doomed to freeze t
 One.
 
 [01:07:51] Michio Kaku:  
-One. I think there's only one way to escape the inevitability that all intelligent life in the universe
+One. I think there's only one way to escape the inevitability that all intelligent life in the universe-
+
+[01:07:58] Art Bell:  
+Is doomed.
 
 [01:07:59] Michio Kaku:  
-is doomed.
+Is doomed.
 
 [01:07:59] Art Bell:  
 And that would be?

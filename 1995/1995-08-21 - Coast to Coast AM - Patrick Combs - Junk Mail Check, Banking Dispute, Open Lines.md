@@ -1381,10 +1381,13 @@ I am not trying to keep this money. I'm trying to point out to people though tha
 Patrick, let's say I'm a bank vice president, and I'm going to get in touch with you. What's it going to take, bottom line, for you to give me my money back?
 
 [01:47:04] Patrick Combs:  
-We are going to go to lunch. We're going to go without lawyers because it's a friendly lunch
+We are going to go to lunch. We're going to go without lawyers because it's a friendly lunch-
+
+[01:47:09] Art Bell:  
+Mm-hmm.
 
 [01:47:10] Patrick Combs:  
-with two respectable people who are who are trying. See, the last thing I think our country needs is more lawsuits. The last thing I want to do is give people an example of another reason to sue. I would like to publicly give people an example of a reason not to sue and a way to de-escalate problems. And all it would take is sitting down at lunch. And I want to speak first, and I want to say, you know, I know that ethically and morally, I didn't do anything. I mean, that I didn't do anything to earn the money, and I like to have money that I earned. And I would like to hear the vice president of the bank say, you know, we don't, you know, we we legally lost the money, or we legally at least jeopardized our jeopardized our having money. We missed the midnight deadline. You're right. You know, there is such thing as a midnight deadline that we're supposed to follow, and
+With two respectable people who are who are trying. See, the last thing I think our country needs is more lawsuits. The last thing I want to do is give people an example of another reason to sue. I would like to publicly give people an example of a reason not to sue and a way to de-escalate problems. And all it would take is sitting down at lunch. And I want to speak first, and I want to say, you know, I know that ethically and morally, I didn't do anything. I mean, that I didn't do anything to earn the money, and I like to have money that I earned. And I would like to hear the vice president of the bank say, you know, we don't, you know, we we legally lost the money, or we legally at least jeopardized our jeopardized our having money. We missed the midnight deadline. You're right. You know, there is such thing as a midnight deadline that we're supposed to follow, and
 
 [01:48:01] Patrick Combs:  
 And I would give the money back.

@@ -975,10 +975,7 @@ But no, no, nope. I'll do a lot of things, but I won't sell mine or anyone else'
 Serious faith.
 
 [01:09:19] Caller 19 (John):  
-Well, you know, I mean, you know, I think sometimes good things happen. But I'm the kind of person that there was a movie out where, you know, some guy will
-
-[01:09:29] Caller 19 (John):  
-come to a couple with this box with a button on it. And if you push the button, you became a millionaire. But then someone else in the world died.
+Well, you know, I mean, you know, I think sometimes good things happen. But I'm the kind of person that there was a movie out where, you know, some guy will come to a couple with this box with a button on it. And if you push the button, you became a millionaire. But then someone else in the world died.
 
 [01:09:35] Art Bell:  
 Died. That's right.

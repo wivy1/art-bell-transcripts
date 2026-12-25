@@ -2487,10 +2487,7 @@ I called another talk show over the weekend, and I asked to talk about Art Bell.
 Who was it?
 
 [03:25:51] Caller 22:  
-I really don't know. I can't remember the talk show, but evidently it wasn't too popular. I called back and
-
-[03:25:57] Caller 22:  
-asked—
+I really don't know. I can't remember the talk show, but evidently it wasn't too popular. I called back and asked—
 
 [03:25:59] Caller 22:  
 Excuse me, I asked him if I could talk about aliens, and they said, "No, call Art Bell up," and they hung up on me. I can't believe how rude some people can be.

@@ -365,10 +365,10 @@ Huh.
 The best. By the way, do you still favor? Do you favor? Do you have favorite? AT and T still your favorite?
 
 [00:35:25] John Draper:  
-No, I don't use AT
+No, I don't use AT&T.
 
 [00:35:28] Art Bell:  
-And T. You don't use AT and T? No.
+You don't use AT and T? No.
 
 [00:35:29] John Draper:  
 You know why?
@@ -3676,10 +3676,7 @@ Yeah. I thank you for the call. There is. Are you, Captain? Are you aware there 
 I haven't really heard of this.
 
 [02:32:10] John Draper:  
-I wouldn't
-
-[02:32:11] John Draper:  
-Be surprised.
+I wouldn't be surprised.
 
 [02:32:12] Art Bell:  
 I know about something you don't, then. I wouldn't know. I
@@ -3796,13 +3793,7 @@ All good.
 Where are you?
 
 [02:34:55] Caller 26 (Dave):  
-I'm in the Royal Kong Valley. My
-
-[02:34:57] Caller 26 (Dave):  
-Name's
-
-[02:34:58] Caller 26 (Dave):  
-Dave.
+I'm in the Royal Kong Valley. My name's Dave.
 
 [02:34:59] Art Bell:  
 Hi, Dave.
@@ -4279,13 +4270,7 @@ Different standard connection jacks and protocols and this and that. I know. I k
 I think that they're doing it on purpose. It's you know, so you got to keep buying all this different peripheral crap that they sell. Yeah, I'm convinced of it. Wildcard line, you're on the air with Captain Crunch. Hello.
 
 [02:49:50] Caller 32 (Jerry):  
-Hey. Good morning. My name is Jerry, and I'm in
-
-[02:49:51] Caller 32 (Jerry):  
-Colorado here, and I had a
-
-[02:49:52] Caller 32 (Jerry):  
-Couple of weird questions. There was a point in time when there used to be a bunch of rumors going around that you could transmit like codes and viruses and stuff to other people by talking on the phone. Now I'm I follow rumors a bunch of. Oh, I know it's not true. Right. but my curiosity is, what? How do rumors like that get national?
+Hey. Good morning. My name is Jerry, and I'm in Colorado here, and I had a couple of weird questions. There was a point in time when there used to be a bunch of rumors going around that you could transmit like codes and viruses and stuff to other people by talking on the phone. Now I'm I follow rumors a bunch of. Oh, I know it's not true. Right. but my curiosity is, what? How do rumors like that get national?
 
 [02:50:24] Art Bell:  
 Well, because people are crazy. I mean, it's like you hear somebody sneeze on the phone. Even me, when I hear somebody sneeze, I go, you know, came back a little bit, even though it's on the phone. That's I mean, it's just dumb stuff, sir. There's nothing to it. Obviously, anybody who can catch a cold over a phone is is a psycho case. Western Rockies, you're on the air with Captain Crunch.

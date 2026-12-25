@@ -994,11 +994,11 @@ Oh, the whole second half?
 [01:21:42] Brendan Cook:  
 The whole second half, the entire hour of it.
 
-[01:21:44] Brendan Cook:  
-There's now
+[01:21:44] Art Bell:  
+God bless you.
 
-[01:21:45] Brendan Cook:  
-two hours of Spiricom on our website.
+[01:21:44] Brendan Cook:  
+There's now two hours of Spiricom on our website.
 
 [01:21:47] Art Bell:  
 All right, Spiricom. George Meek. These were incredible experiments in which they talked real time to spirits on the other side, and the spirits actually gave them electronic design in order to improve the machine used to communicate with the other side. It was incredible what went on, and you've got the second hour up there.

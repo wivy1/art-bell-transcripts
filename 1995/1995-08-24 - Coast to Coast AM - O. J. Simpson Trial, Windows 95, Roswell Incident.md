@@ -590,10 +590,7 @@ Is this art?
 Call the Wild Card Lines, area 702-727-1295. sir, you just hit a touch tone.
 
 [01:17:49] Caller 9:  
-I'm
-
-[01:17:50] Caller 9:  
-Sorry,
+I'm sorry.
 
 [01:17:50] Art Bell:  
 I've got a request. You don't do that again.

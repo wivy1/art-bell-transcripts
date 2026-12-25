@@ -651,7 +651,7 @@ Yeah, you may. Sure.
 [00:58:28] Ken Johnston:  
 Okay. The same thing is that we discussed how to present this material, and because it's kind of a progressive process, because when you first look at it, you say, oh, well, that's the moon. I mean, we've been looking at the moon for thousands of years
 
-[00:58:40] Unknown Speaker 1:  
+[00:58:40] Art Bell:  
 Yes.
 
 [00:58:41] Ken Johnston:  

@@ -949,10 +949,7 @@ Far as the gender makeup goes, yes, I've taught classes with mixed genders in th
 Okay.
 
 [01:04:34] Michelle LaVigne:  
-I've
-
-[01:04:35] Michelle LaVigne:  
-Seen.
+I've seen-
 
 [01:04:35] Art Bell:  
 Right. That answers it. When you teach a class, you're teaching human beings on an alien craft, correct?

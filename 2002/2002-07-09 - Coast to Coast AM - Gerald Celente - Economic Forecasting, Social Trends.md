@@ -861,7 +861,7 @@ Yeah, probably.
 [01:06:40] Gerald Celente:  
 In the sense that stocks are still trading about 40 times P/E ratio when you know the common thing is around 14.
 
-[01:06:48] Unknown Speaker 1:  
+[01:06:48] Art Bell:  
 Right.
 
 [01:06:49] Gerald Celente:  
