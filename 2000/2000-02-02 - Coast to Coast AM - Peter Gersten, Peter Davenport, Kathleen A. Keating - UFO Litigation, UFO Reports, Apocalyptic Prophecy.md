@@ -2957,7 +2957,7 @@ It is. My guest is Kathleen Keating, and I bet you didn't see this one coming, d
 Oh, I love it, Art. It's a great opportunity, and I've got to thank you for having me on the show.
 
 [02:51:01] Art Bell:  
-Oh, you bet! I hope you sell a lot of books, and I-I trust you will. When will the book be available to those who order now?
+Oh, you bet! I hope you sell a lot of books, and I trust you will. When will the book be available to those who order now?
 
 [02:51:08] Kathleen A. Keating:  
 As I think, April. I'm not can't. Don't quote me on that, but I think April. If not sooner, they're putting a rush on this. They really are.

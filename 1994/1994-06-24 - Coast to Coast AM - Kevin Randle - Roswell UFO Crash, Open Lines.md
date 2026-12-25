@@ -1850,7 +1850,7 @@ Hello, Mr. Bell.
 Hello.
 
 [02:12:01] Caller 25 (Bob):  
-This is Bo- Bob, radio off, in Tacoma, Washington.
+This is Bob, radio off, in Tacoma, Washington.
 
 [02:12:04] Art Bell:  
 Yes.
