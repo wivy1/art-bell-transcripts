@@ -3071,7 +3071,7 @@ All right. Please ask Travis and Mike if their book is going to be available in 
 Well, I've been interested in doing that. I there's nothing solid yet, but I'd like to see that happen.
 
 [03:20:00] Art Bell:  
-All right. As both of you reflect on all the years now that have passed and the wonderful book you've written, boy, it really is a good book. I mean, I I've been talking to people who have read the book, and the reviews are just absolutely spectacular. Was it a lot of work? How did you decide to write the book? I mean, after the movie, what got you guys to the point where you wanted to put all this down on paper?
+All right. As both of you reflect on all the years now that have passed and the wonderful book you've written, boy, it really is a good book. I mean, I've been talking to people who have read the book, and the reviews are just absolutely spectacular. Was it a lot of work? How did you decide to write the book? I mean, after the movie, what got you guys to the point where you wanted to put all this down on paper?
 
 [03:20:25] Travis Walton:  
 Well, I think one of the major motivating factors was the movie itself. A lot of misconceptions were created here. You know, the whole reason I finally agreed to do a movie, and for years I, you know, declined these kind of offers.
