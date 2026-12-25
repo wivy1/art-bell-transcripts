@@ -1945,7 +1945,13 @@ Right.
 [02:56:24] Jim Marrs:  
 The thing where you read it cover to cover and look you in the eye and say, "Oh, there's nothing happening," then they're a better man than me.
 
-[02:56:30] Art Bell:  
+[02:56:30] Jim Marrs:  
+Yeah, you can order a copy of Alien Agenda by calling 800-905-8367.
+
+[02:56:43] Art Bell:  
+All right, give it one more time.
+
+[02:56:49] Art Bell:  
 It has been a pleasure having you.
 
 [02:56:51] Jim Marrs:  
