@@ -356,7 +356,7 @@ Yeah, that's a scary thing to consider. This might, in fact, be a situation in w
 It's a little daunting. In fact, you can look at it as completely daunting. In other words, that in effect, the entire cycle ends. Life as we know it, our life, all life ends, and then at some point begins again. It could be that, couldn't it?
 
 [00:42:46] John Major Jenkins:  
-Right, it could be. But I like to think of, you know, this basically boils down to the question of whether the world and the cosmos and life is is malevolent or benevolent, or let's say, is God a wrathful deity or is is God? You know, it's those two kind of things.
+Right, it could be. But I like to think of, you know, this basically boils down to the question of whether the world and the cosmos and life is malevolent or benevolent, or let's say, is God a wrathful deity or is is God? You know, it's those two kind of things.
 
 [00:43:12] Art Bell:  
 Well, maybe the creator is neither one. Maybe the whole process of creation and destruction is simply a process, neither good nor bad, but a process. I guess that's a little cold. That's kind of a cold way of looking at it, huh?
@@ -650,7 +650,7 @@ Yeah, he challenges some of the.
 You bet.
 
 [01:11:09] John Major Jenkins:  
-The pre, the imagery around that, yeah, yeah. But I think that he's brilliant, and he's also got a great B.S. meter, and he doesn't suffer fools gladly. And I think that you know he is is saying something very you know for him to say that in his foreword that my book is a revolutionary work of discovery and synthesis. I think that's a very honorable thing to say. I have gone to great pains to make this a very well documented argument, and I don't really you know fall into talking about you know ancient astronauts for one. That's an interesting thing with the Maya material. You know, you look at these carvings and it seems like they're taking journeys into outer space. Well, in a sense, that's true.
+The pre, the imagery around that, yeah, yeah. But I think that he's brilliant, and he's also got a great B.S. meter, and he doesn't suffer fools gladly. And I think that you know he is saying something very you know for him to say that in his foreword that my book is a revolutionary work of discovery and synthesis. I think that's a very honorable thing to say. I have gone to great pains to make this a very well documented argument, and I don't really you know fall into talking about you know ancient astronauts for one. That's an interesting thing with the Maya material. You know, you look at these carvings and it seems like they're taking journeys into outer space. Well, in a sense, that's true.
 
 [01:11:59] Art Bell:  
 Okay. Well, he Well, he talks about a. Terence talks about a zero point, virtually a zero point. Is that 2012?

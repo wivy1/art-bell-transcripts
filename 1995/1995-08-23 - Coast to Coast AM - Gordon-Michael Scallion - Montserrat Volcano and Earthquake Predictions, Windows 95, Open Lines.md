@@ -2303,7 +2303,7 @@ What kind of -
 No problems at all.
 
 [02:55:08] Art Bell:  
-What, what, what kind of computer?
+What kind of computer?
 
 [02:55:11] Caller 39:  
 Compaq.

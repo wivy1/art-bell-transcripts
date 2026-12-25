@@ -1188,7 +1188,7 @@ Right.
 And maybe this magnetic activity is similar in a way. In other words, a tornado of strange magnetic flux begins to occur, manifests for whatever period of time, and then is suddenly and as quickly gone.
 
 [01:46:12] Barry Taff:  
-Well, perturbations can last for long periods of time, but they they they vacillate, they they they fluctuate. It's not continuous. So, depending on what causes them and their intensity or magnitude, will determine, and of course how widespread it is, will determine the the the amount of psychokinetic manifestations you get, but we're talking about the the really macroscopic stuff, the poltergeist, not the little tiny stuff people have done in laboratories. It's a very big difference between the two.
+Well, perturbations can last for long periods of time, but they vacillate, they fluctuate. It's not continuous. So, depending on what causes them and their intensity or magnitude, will determine, and of course how widespread it is, will determine the amount of psychokinetic manifestations you get, but we're talking about the really macroscopic stuff, the poltergeist, not the little tiny stuff people have done in laboratories. It's a very big difference between the two.
 
 [01:46:43] Art Bell:  
 Are there particular hotspots that you're aware of on Earth?

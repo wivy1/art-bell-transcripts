@@ -2394,7 +2394,7 @@ I don't. I don't see it. McCain is trying to do something about it. If he became
 Well, I think presidents, when they run, have one thing they believe, and you know, a lot of them start out very well, and then, you know, kind of like all politicians, once they're in the White House, there are certain realities. Somebody probably sits them down and lays out certain realities, and I guess I believe that.
 
 [03:19:27] Jack Anderson:  
-Oh yeah, that that that happens to each one. There's no question about that. That that does happen, and they are led to believe that politics as usual is a reality. I contend that it is not. I contend that the American people are the sovereigns. The government belongs to them. And
+Oh yeah, that happens to each one. There's no question about that. That does happen, and they are led to believe that politics as usual is a reality. I contend that it is not. I contend that the American people are the sovereigns. The government belongs to them. And
 
 [03:19:53] Art Bell:  
 I hope so.

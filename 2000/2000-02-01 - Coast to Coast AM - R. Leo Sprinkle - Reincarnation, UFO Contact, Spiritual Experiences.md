@@ -119,7 +119,7 @@ And so this is the kind of experience that any UFO investigator will have over a
 All right. Well, you're a professor in counseling psychology. That's where your PhD is. So let me ask you this: If there was general knowledge, professor, about our astronauts, by our astronauts, that indeed these things that we see on occasional shuttle mission videos and so forth and so on, these things really are going on, and they all know it and they can't talk about it. The history of our astronauts is a rather interesting one, full of life difficulties, psychological problems, drinking problems. Is it possible that they are holding information that they are forced to hold, and that it's affecting their lives in a very, very negative way?
 
 [00:15:57] R. Leo Sprinkle:  
-I would think so. Yes, that seems to be true of any anybody who has a dark secret, whether it's of the UFOs or anything else. I I would agree with the view that sooner or later, the the attempt to cover up information results in difficulty for the individual, and also represents what sociologists would see as moral or problems of the kind of morality as well as the sense of morale within the society, and that's where I think that the last few years, the the Cold War difficulties, I think, is a indication that we all, as a society, know underneath that E.T.s are here, but we are reluctant to let ourselves consciously be aware of it. And I think that's one reason why we experience some of the social difficulties.
+I would think so. Yes, that seems to be true of any anybody who has a dark secret, whether it's of the UFOs or anything else. I I would agree with the view that sooner or later, the attempt to cover up information results in difficulty for the individual, and also represents what sociologists would see as moral or problems of the kind of morality as well as the sense of morale within the society, and that's where I think that the last few years, the the Cold War difficulties, I think, is a indication that we all, as a society, know underneath that E.T.s are here, but we are reluctant to let ourselves consciously be aware of it. And I think that's one reason why we experience some of the social difficulties.
 
 [00:16:55] Art Bell:  
 Even Neil Armstrong, who seems quite well grounded, at a Christmas party at the White House, made some really intriguing statements that were obviously designed to try and get you to look between the lines while still staying over on the safe side of not really blowing it. Just sort of intriguing. You got to read between the lines of what I'm saying here, folks. Kind of statement.
@@ -290,7 +290,7 @@ Until right in 500. Well, the there was a council that was supposed to meet with
 Wouldn't that be an expected act of government? to cast that out. In other words, if there's reincarnation, then there is not the control of the fear of God and the burning pit of hell and all the rest of that. Right.
 
 [00:36:55] R. Leo Sprinkle:  
-If we can come back again and again to deal with our errors and to learn more, well, then we are much more confident. We are much power, more powerful as a soul. Whereas if we are taught that we have to listen to Big Daddy or Big Brother in order to get information, well, then we have a different attitude about ourselves. And so now it seems as if the the urge for freedom around the world, politically, that France and the U.S. and others have helped to establish. I think now there's an intellectual freedom that's growing around the planet too.
+If we can come back again and again to deal with our errors and to learn more, well, then we are much more confident. We are much power, more powerful as a soul. Whereas if we are taught that we have to listen to Big Daddy or Big Brother in order to get information, well, then we have a different attitude about ourselves. And so now it seems as if the urge for freedom around the world, politically, that France and the U.S. and others have helped to establish. I think now there's an intellectual freedom that's growing around the planet too.
 
 [00:37:33] Art Bell:  
 Do you think that there could be in the Western world social acceptance of multiple lives?
@@ -317,7 +317,7 @@ Doctor, hold on. We'll be right back. We're going to break here at the top of th
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:40:21] Art Bell:  
-You know the the movie we were talking about that I have so much respect for. That was for Carl Sagan's Contact. That's where that bumper came from. Remember that in the movie? Want to take a ride? I couldn't resist. Professor Leo Sprinkle, we'll be right back. Once again, Professor Leo Sprinkle, Doctor, did you get a chance to see the Sixth Sense?
+You know the movie we were talking about that I have so much respect for. That was for Carl Sagan's Contact. That's where that bumper came from. Remember that in the movie? Want to take a ride? I couldn't resist. Professor Leo Sprinkle, we'll be right back. Once again, Professor Leo Sprinkle, Doctor, did you get a chance to see the Sixth Sense?
 
 [00:40:53] R. Leo Sprinkle:  
 No, I haven't seen the movie. I've heard about it.
@@ -329,7 +329,7 @@ You, you should go and see that really soon. Believe me. I
 Understand. It's a good one.
 
 [00:41:03] Art Bell:  
-Yeah, it's a good one. Did you hear the the little commercial that just ran about seeing people who are dead?
+Yeah, it's a good one. Did you hear the little commercial that just ran about seeing people who are dead?
 
 [00:41:09] R. Leo Sprinkle:  
 Yes, I've seen the TV announcement. I haven't seen the program.
@@ -523,7 +523,7 @@ I'm not sure if I understand the question in terms of if people could, people do
 But he's being he's being very very literal here. He's saying, "Look, if I can't remember it consciously, if I can't remember the mistake I made last time consciously, what the hell good is it?"
 
 [01:03:26] R. Leo Sprinkle:  
-Yeah, and I'll give give a point of view, and perhaps the listener will learn something from it. Perhaps not. There are many people I've worked with who say they can't recall even even in practices such as past life exploration. After all, if a person wants to explore past lives, well, how are you going to do it without exploring past lives? The memory is the issue, and there are a lot of psychologists and psychiatrists who have a lot of information about the experimental tests of memory and what is good memory and what is false memory and so forth. And so, with all of these controversies, I don't know if my comment will do much. But the the point of view that I would like to express is that people, in my opinion, will go through an experience over and over and over. The educational model says, if I don't like math in the third grade, I may not like math in the sixth grade, I may not like math in the ninth grade, but I'm going to get math over and over and over until I either drop out of school and say to hell with it, or until I say I'm going to deal with mathematics. That's
+Yeah, and I'll give give a point of view, and perhaps the listener will learn something from it. Perhaps not. There are many people I've worked with who say they can't recall even even in practices such as past life exploration. After all, if a person wants to explore past lives, well, how are you going to do it without exploring past lives? The memory is the issue, and there are a lot of psychologists and psychiatrists who have a lot of information about the experimental tests of memory and what is good memory and what is false memory and so forth. And so, with all of these controversies, I don't know if my comment will do much. But the point of view that I would like to express is that people, in my opinion, will go through an experience over and over and over. The educational model says, if I don't like math in the third grade, I may not like math in the sixth grade, I may not like math in the ninth grade, but I'm going to get math over and over and over until I either drop out of school and say to hell with it, or until I say I'm going to deal with mathematics. That's
 
 [01:04:39] Art Bell:  
 That's a depressing thought, actually.
@@ -577,7 +577,7 @@ Oh, it's
 It's powerful. It absolutely worked, and so then, would you think it would be true that many minds, concentrating on some result or influence, are more powerful than a single mind at that attempt?
 
 [01:10:29] R. Leo Sprinkle:  
-Yes, Aron and Aron's book, *The Maharishi Effect*, shows the results of studies that were done in terms of crime prevention and in terms of other social effects. So, the the caller who saying that things are getting worse. Well, Socrates said that society was going to the dogs, and so we hear that in the Bible too.
+Yes, Aron and Aron's book, *The Maharishi Effect*, shows the results of studies that were done in terms of crime prevention and in terms of other social effects. So, the caller who saying that things are getting worse. Well, Socrates said that society was going to the dogs, and so we hear that in the Bible too.
 
 [01:10:53] Art Bell:  
 Yes,

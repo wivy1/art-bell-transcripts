@@ -620,7 +620,7 @@ Sixth one. Mm hmm. It all began when people would call me up at the phone and sa
 Right. Correct. Correct. One hundred percent.
 
 [00:46:57] Art Bell:  
-Well, I have listened academically, and been fascinated by the whole prospect, and I've heard caller after caller say they have done it. And of course, I have never done it. I've had the initial stages a couple of times of this buzzing and humming and feeling of being paralyzed, but I was jerked back. And then I went. I went on vacation to Paris. Took my wife to Paris. We love that city, despite what some people think of the French. It's a beautiful city, very romantic. And there we were in this very nice hotel, and I can't tell you whether I was asleep or not. I'm really not sure as I think back on it now.
+Well, I have listened academically, and been fascinated by the whole prospect, and I've heard caller after caller say they have done it. And of course, I have never done it. I've had the initial stages a couple of times of this buzzing and humming and feeling of being paralyzed, but I was jerked back. And then I went on vacation to Paris. Took my wife to Paris. We love that city, despite what some people think of the French. It's a beautiful city, very romantic. And there we were in this very nice hotel, and I can't tell you whether I was asleep or not. I'm really not sure as I think back on it now.
 
 [00:47:47] Albert Taylor:  
 Well, your body was asleep.

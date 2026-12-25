@@ -34,7 +34,7 @@ No, it's really internal. Internal.
 I guess Friday nights were having a rough time of it anyway, weren't they?
 
 [00:06:29] Chris Carter:  
-Yeah, it's a tough night of television. Even though that's where the X-Files started originally and built an audience, but it's a tough night because people the number of viewers is is low. So even if you are a winner on Friday nights, you wind up in the big tally, somewhere in the middle of the pack, even with winning scores. So it's a tough night of television. It can be a great night of television, but you really, really have to work to build an audience there.
+Yeah, it's a tough night of television. Even though that's where the X-Files started originally and built an audience, but it's a tough night because people the number of viewers is low. So even if you are a winner on Friday nights, you wind up in the big tally, somewhere in the middle of the pack, even with winning scores. So it's a tough night of television. It can be a great night of television, but you really, really have to work to build an audience there.
 
 [00:06:58] Art Bell:  
 Boy, though, I tell you, with your track record, it just-it wouldn't make-it doesn't make sense to me that they would just arbitrarily so quickly cancel it. It's just very strange. You're working on a second X-Files movie, are you?
@@ -871,7 +871,7 @@ Okay, here goes, Art. But we all must remember this is a light-hearted experimen
 All right, all right, call right now. You know what the numbers are, folks. But may I ask you why it works? Why does it work?
 
 [01:22:24] Uri Geller:  
-I, you see, Art, I wish I knew. I can tell you one thing. Yes, there are a few watches that you shake them or you warm them and all that. They will start ticking for a few minutes and stop. But I had thousands and thousands of reports from around the world from people who told me that they took their watches and pocket watches and clocks to watchmakers many times, and the watchmakers sent them home. They forget it. There's a broken part. It'll never work. Just keep it as a sentimental memento. I believe that when we say one, two, three work, we do unleash an energy, and we visualize the watch working. And somehow, I don't know the technicality of it, but somehow that energy penetrates the watch and fixes it. It's that simple, and it's actually quite amazing because some of the reaction is is just staggering from people. So now, if your phone lines are, we're not busy from before.
+I, you see, Art, I wish I knew. I can tell you one thing. Yes, there are a few watches that you shake them or you warm them and all that. They will start ticking for a few minutes and stop. But I had thousands and thousands of reports from around the world from people who told me that they took their watches and pocket watches and clocks to watchmakers many times, and the watchmakers sent them home. They forget it. There's a broken part. It'll never work. Just keep it as a sentimental memento. I believe that when we say one, two, three work, we do unleash an energy, and we visualize the watch working. And somehow, I don't know the technicality of it, but somehow that energy penetrates the watch and fixes it. It's that simple, and it's actually quite amazing because some of the reaction is just staggering from people. So now, if your phone lines are, we're not busy from before.
 
 [01:23:29] Art Bell:  
 Oh, don't worry about that.
@@ -1273,10 +1273,10 @@ I'm El Granada, California. It's probably about 22, 23 miles south of San Franci
 Wow, that's amazing. That's great. You see, you see, Art. With nothing else, I save a lot of money to people. It doesn't have to take his car to be fixed, you know, and so many thousands of watches are ticking now. So I bet that the watchmaker associations are really going to be upset at me.
 
 [01:42:52] Art Bell:  
-I bet they are. Well, listen, you know, people have said this to me: Are you ever going to take the next step? And when I mean the next step, fixing watches is one thing. Bending spoons is is something else again. Moving things through the air is very interesting, but what about our real problems in the world? Our social issues, our environment. In other words, are you tempted at all to go beyond? To begin to tackle some of the very difficult issues in the world.
+I bet they are. Well, listen, you know, people have said this to me: Are you ever going to take the next step? And when I mean the next step, fixing watches is one thing. Bending spoons is something else again. Moving things through the air is very interesting, but what about our real problems in the world? Our social issues, our environment. In other words, are you tempted at all to go beyond? To begin to tackle some of the very difficult issues in the world.
 
 [01:43:29] Uri Geller:  
-Well, look, Art. What I've demonstrated tonight is is is actually you asked me to do it. I don't do it anymore because it is rather trivial, but it is astonishing and fascinating because it proves that the power of the mind really works.
+Well, look, Art. What I've demonstrated tonight is actually you asked me to do it. I don't do it anymore because it is rather trivial, but it is astonishing and fascinating because it proves that the power of the mind really works.
 
 [01:43:43] Art Bell:  
 Yeah, but it means more. I mean, it means that more could be done.
@@ -1288,7 +1288,7 @@ Yes, yes. Well, I am doing a lot of interesting work that I cannot talk about. Y
 Could you affect the outcome of an election?
 
 [01:44:16] Uri Geller:  
-Well, believe me, I've been asked to do that, and I refuse because that-that is-that is not me. That would not be fair. But I do work where I gel people together.
+Well, believe me, I've been asked to do that, and I refuse because that is not me. That would not be fair. But I do work where I gel people together.
 
 [01:44:29] Art Bell:  
 Yes, but I didn't ask you. Would you? I said, could you?
@@ -1429,7 +1429,7 @@ Do you believe that something big around the corner, something big is coming? Do
 Yes, yes, I do, and I think something very positive and mega is coming towards us. Something good, something wonderful, and I hope that we are will be ready to accept that.
 
 [01:54:25] Art Bell:  
-Well, I hope it's something good. I hope it's something wonderful. All I know is it's something big and it's coming. I hope your optimism is is justified. Listen, we're coming to the top of the hour, okay? And I've got a million calls, and we can either continue for another hour if you're awake, or it's up to you. I always ask.
+Well, I hope it's something good. I hope it's something wonderful. All I know is it's something big and it's coming. I hope your optimism is justified. Listen, we're coming to the top of the hour, okay? And I've got a million calls, and we can either continue for another hour if you're awake, or it's up to you. I always ask.
 
 [01:54:44] Uri Geller:  
 Oh, I'll tell you what, because I've admired you, I'm going to stay with you for another hour. Good. Then I'm going to go to sleep. So I'm with you for another hour. I love being with you, and I love being with your listeners.

@@ -595,7 +595,7 @@ Really, you too, huh?
 Yeah.
 
 [00:37:42] Art Bell:  
-I'm enjoying this adventure. You know, the one I'm having now. I'm not ready to to start another until I finish this one. And the final chapter in my book may have been written, but not in my life.
+I'm enjoying this adventure. You know, the one I'm having now. I'm not ready to start another until I finish this one. And the final chapter in my book may have been written, but not in my life.
 
 [00:37:53] Caller 6:  
 Yeah, yeah. I keep hearing about your book, and I've been wanting to. I'm waiting.
@@ -853,13 +853,13 @@ A final note: if you live in a high risk area, it is better to be prepared. If t
 All right, now, Dorian, you are caught up. There it was-a sort of a fast bulletin from Scallion. And what I would like to do is find out generally whether you agree with that assessment.
 
 [00:58:36] Dorian Weisel:  
-Well, that's that's hard to place. My my business really is not in the in the futuristic, but in in trying to articulate what information about currently what's going on and let individuals draw their own conclusions.
+Well, that's that's hard to place. My my business really is not in the in the futuristic, but in trying to articulate what information about currently what's going on and let individuals draw their own conclusions.
 
 [00:58:51] Art Bell:  
 All right.
 
 [00:58:52] Dorian Weisel:  
-What what is going on is a very elaborate, dramatic story that you know is told by the Earth. And if scientists were only savvy in telling the story, everyone would be totally attracted to what they have to say. But they really are just being scientists, and we really should be very appreciative of that in itself. In any event, the the scientists that have spent a good portion of their time looking at the lower portion of what we call the San Andreas Fault put out a notice a couple years back actually spelling out the potential for minimally a 7.5 if not moving into the lower eight point eight point two and point three they published reports talking about an area that is running through the San Bernardino San Bernardino Mountains and specifically spoke about an area called with a town called Wrightwood and this was information was published just after an earthquake that occurred that we all refer to as the Landers earthquake.
+What what is going on is a very elaborate, dramatic story that you know is told by the Earth. And if scientists were only savvy in telling the story, everyone would be totally attracted to what they have to say. But they really are just being scientists, and we really should be very appreciative of that in itself. In any event, the scientists that have spent a good portion of their time looking at the lower portion of what we call the San Andreas Fault put out a notice a couple years back actually spelling out the potential for minimally a 7.5 if not moving into the lower eight point eight point two and point three they published reports talking about an area that is running through the San Bernardino San Bernardino Mountains and specifically spoke about an area called with a town called Wrightwood and this was information was published just after an earthquake that occurred that we all refer to as the Landers earthquake.
 
 [00:59:54] Art Bell:  
 Right.
@@ -1405,7 +1405,7 @@ Hi, Greg.
 I'd like to ask actually several different things, but they relate to a seven-planet conjunction that begins on November 22nd and would actually run through Thanksgiving Day as well. Are seismologists looking at this as possibly a key trigger?
 
 [01:46:26] Dorian Weisel:  
-I don't know of any that are. No. I don't know of any that that cross over in such a dramatic way in in the disciplines that they study.
+I don't know of any that are. No. I don't know of any that that cross over in such a dramatic way in the disciplines that they study.
 
 [01:46:36] Art Bell:  
 Then don't forget the twelve planet conjunction coming up after two thousand. So no, they generally don't, sir. What what is your next question?
@@ -1848,7 +1848,7 @@ I've been trying to get the other book, Kilauea, the Newest Land on Earth, and I
 Well, I might suggest that what you would want to do is contact my distributor for that book, which is Island Heritage in Hawaii, and they actually have a one eight hundred number.
 
 [02:15:47] Art Bell:  
-Yeah, I guess so. It sounds like you began in in your field the way I began in mine. I went down to a radio station, just hung around, bugged them until they finally said, "Hey, kid, come here."
+Yeah, I guess so. It sounds like you began in your field the way I began in mine. I went down to a radio station, just hung around, bugged them until they finally said, "Hey, kid, come here."
 
 [02:15:57] Dorian Weisel:  
 You were in love, right?
@@ -2247,7 +2247,7 @@ One, that number will get you another book, which is called Kilauea, the Newest 
 Well, how do they get the latest?
 
 [02:43:47] Dorian Weisel:  
-And the latest book is distributed by Chronicle Books, and they can go to their local bookstore for that. Chronicle Books is it distributes that book worldwide, whereas the the Newest Land on Earth is only distributed in.
+And the latest book is distributed by Chronicle Books, and they can go to their local bookstore for that. Chronicle Books is it distributes that book worldwide, whereas the Newest Land on Earth is only distributed in.
 
 [02:43:59] Art Bell:  
 All right. So in other words, I could I could go to B. Dalton and say I want Fire on the Mountain.
@@ -2332,7 +2332,7 @@ No, not really. I think what you have is a whole bunch of facets of something, a
 
 Their motivation has not been in the long term these these earth sciences that we're talking about this this discipline they they weren't formed I don't believe for that they were formed to map the mineralogy the the resources of our country to define what we can do and can't do where the oil is specifically where the gold is these these are things that our government was participating in and subsidized and since we've had such things as Mount St. Helens I mean we have a thing called CVO or Cascades Volcano Observatory that came into existence money was released by our government to fund such a thing because Mount St. Helens blew up that isn't a long term overview of how to run a government that's that's a reactionary thing but it got them into the groove of running observatories.
 
-The Hawaiian Volcano Observatory is unique in that it was started privately in 1912. It was started with private donated funds, and it was taken over in the 40s by the USGS. But the the whole real calling of studying volcanoes is an individual one, and you would look at the people who do it as individuals who found a way to get subsidized for the rest of their life to do something they want to do, and they're paying the piper.
+The Hawaiian Volcano Observatory is unique in that it was started privately in 1912. It was started with private donated funds, and it was taken over in the 40s by the USGS. But the whole real calling of studying volcanoes is an individual one, and you would look at the people who do it as individuals who found a way to get subsidized for the rest of their life to do something they want to do, and they're paying the piper.
 
 [02:47:43] Art Bell:  
 Is there is there in your view any way to prevent the coming Earth changes?
@@ -2443,7 +2443,7 @@ Uh huh.
 Absolutely, you'll get much further in life.
 
 [02:53:46] Art Bell:  
-We are at the end of the interview and- and the show. So from about a quarter mile away from the crater of Kilauea, Dorian, you're the one tonight to get the honor, and you know what the honor is.
+We are at the end of the interview and the show. So from about a quarter mile away from the crater of Kilauea, Dorian, you're the one tonight to get the honor, and you know what the honor is.
 
 [02:54:02] Dorian Weisel:  
 Well, you know I can't get it out of my mind, so I'm going to say aloha and God bless you all.

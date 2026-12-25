@@ -142,11 +142,8 @@ Two autopsies were done in a military hospital in Fort Worth or Dallas in July. 
 [00:16:00] Art Bell:  
 All right, listen. I want to.
 
-[00:16:01] George Wingfield:  
-I
-
-[00:16:02] Art Bell:  
-Want to stop you both right now, and I want to... I'm going to put you on hold for a moment. This is too important to leave. I have some things I must get done.
+[00:16:01] Art Bell:  
+I want to stop you both right now, and I want to... I'm going to put you on hold for a moment. This is too important to leave. I have some things I must get done.
 
 [00:16:09] Unknown Speaker 1:  
 Okay.
@@ -244,9 +241,9 @@ That's my profession. Yes, I'm actually called a powwow bum. I attend quite a fe
 Before we move on, I take it you are or have become familiar with the the autopsies that we just talked about.
 
 [00:25:03] Robert Morning Sky:  
-Actually, yes, and I am absolutely fascinated because if you'll allow me a moment to, to describe where I have just returned from, which I think may surprise you and some of your listeners.
+Actually, yes, and I am absolutely fascinated because if you'll allow me a moment to describe where I have just returned from, which I think may surprise you and some of your listeners.
 
-Let me first correct a misinterpretation here. I am not an elder of the Hopi Nation. I would not be presumptuous enough to claim that I am in fact have been given honorary status as an elder in Australia from the Aborigines. So I do not want to mislead your listeners, nor cause any disrespect to to my people in the Hopi Nation. All right.
+Let me first correct a misinterpretation here. I am not an elder of the Hopi Nation. I would not be presumptuous enough to claim that I am in fact have been given honorary status as an elder in Australia from the Aborigines. So I do not want to mislead your listeners, nor cause any disrespect to my people in the Hopi Nation. All right.
 
 I have just returned from an area called the Canyonlands in Utah. And actually, what has happened is that approximately two years ago, while on a vision quest with some individuals, I was instructing them and guiding them through the process. We entered the Canyonlands of Utah. I don't want to get real specific, but while we were there, we discovered some walls with some ancient glyphs attributed to the Anasazi, and one of the most remarkable walls is one that in fact shows footprints, and it tells a story about six-toed ancient ones. And the implication, obviously, if they have six toes, is if they that they have six fingers on their hand. Yes. Yes. And so, obviously, this ties in quite well with, with what is happening with this tape.
 
@@ -637,7 +634,7 @@ I have been very fortunate that I have been invited up to Seattle and Yelm, and 
 Go ahead, give it give it on the air.
 
 [01:30:06] Robert Morning Sky:  
-The contact number is in care of the Terra Project. It's area code six zero two nine nine six six three two four. They can call that number. We can mail out the schedule. We are booked between here and the early part of next year. They can also get information on a book and some other information that we that we are publishing. And again, we're simply trying to present a story that is most certainly based in Native America, and but I believe applies to the contemporary. I do not choose to try to persuade anyone, but simply tell a story. Hopefully, it fits in with what they see is going on around them.
+The contact number is in care of the Terra Project. It's area code six zero two nine nine six six three two four. They can call that number. We can mail out the schedule. We are booked between here and the early part of next year. They can also get information on a book and some other information that we are publishing. And again, we're simply trying to present a story that is most certainly based in Native America, and but I believe applies to the contemporary. I do not choose to try to persuade anyone, but simply tell a story. Hopefully, it fits in with what they see is going on around them.
 
 [01:30:57] Art Bell:  
 All right, you've written-I guess I'd call it a white paper. I don't know what you'd call it. It's called the Terra Papers. That's what you talk about. And how could a person get hold of that?
@@ -779,7 +776,7 @@ Yeah, the rest of the story. Good good question.
 [01:36:52] Robert Morning Sky:  
 Thank you. Yes, I mean the the purpose of my spending this this year in going to the public and telling the story is that I think it's the timing is crucial. It is part of the the ending of the cycle. The the relationship was rather odd in that the star being in communicating, and it's a long story and how it occurred, but in communicating with my grandfather and the other five, essentially began to describe what I would call the warrior discipline, disciplines, the warrior ways of of beings in the stars, and what my grandfather and his friends discovered was that many of the Native American warrior ways, for example, the use of a vision quest, the use of something as simple as a feather, some of the techniques that were used in war were in fact born in the stars. And for my grandfather and the others, this was confirmation that all of the the ancient legends that we were born in the stars and that our ways came down to us from the stars, was confirmation to them.
 
-Now, if you then turn around and look at this being who my grandfather and the others in in called the star elder out of respect for his wisdom, and certainly that he came from the stars, the Star Elder, the being, found himself in a primitive society. He found himself in a savage world. Now, if you were to land in the center of the deepest, darkest jungle, and suddenly these primitives walk up to you and using stones they begin to play this little game called Nintendo, certainly you're going to be astonished that where did you get this and how did you know? So there was there was surprise on both ends because a star being sees primitives practicing star ways, and primitives see a star being confirming that their ways, in fact, are born in the stars.
+Now, if you then turn around and look at this being who my grandfather and the others in in called the star elder out of respect for his wisdom, and certainly that he came from the stars, the Star Elder, the being, found himself in a primitive society. He found himself in a savage world. Now, if you were to land in the center of the deepest, darkest jungle, and suddenly these primitives walk up to you and using stones they begin to play this little game called Nintendo, certainly you're going to be astonished that where did you get this and how did you know? So there was surprise on both ends because a star being sees primitives practicing star ways, and primitives see a star being confirming that their ways, in fact, are born in the stars.
 
 [01:38:58] Art Bell:  
 All right. Well, we don't have a lot of time. So what became of the creature?

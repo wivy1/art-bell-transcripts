@@ -204,7 +204,7 @@ Oh, yes.
 [00:15:56] John Zajac:  
 And with patents in many diverse areas, from chemistry to electronics, mechanics to biometrics, et cetera.
 
-So it's a wide field, but the field is because the greatest technological advancements typically happen when the astronomer is talking to the metallurgist or to the anthropologist, and, and when those seemingly unrelated scientists sit down and have dinner together and start realizing there's a common thread through their problems and put them together, then we come up with theories that can be later substantiated for the extinction of the dinosaurs, for instance.
+So it's a wide field, but the field is because the greatest technological advancements typically happen when the astronomer is talking to the metallurgist or to the anthropologist, and when those seemingly unrelated scientists sit down and have dinner together and start realizing there's a common thread through their problems and put them together, then we come up with theories that can be later substantiated for the extinction of the dinosaurs, for instance.
 
 [00:16:34] Art Bell:  
 Do you, while we're at it, do you have any thoughts? There's been a lot of talk lately, of course, about the dinosaurs because of Shoemaker-Levy 9 plowing into Jupiter and the fact that it might have happened here. Do you think they were driven extinct by some comet?
@@ -220,13 +220,13 @@ And his father says, "Wow! But do you understand that that's not popular on Eart
 Right.
 
 [00:17:46] John Zajac:  
-He says, "Well, that's only really found in asteroids, and what you should do is check on other continents and see if it coincides and if the layer is there as well, if it also took place at the time of the, the great extinction." Which, by the way, extinctions have happened many times in Earth's history. And sure enough, it turns out that this layer is global. And knowing the thickness of the layer, they could measure what they would anticipate the size of the impact to be. In other words, the, the size of the mass coming in from space.
+He says, "Well, that's only really found in asteroids, and what you should do is check on other continents and see if it coincides and if the layer is there as well, if it also took place at the time of the, the great extinction." Which, by the way, extinctions have happened many times in Earth's history. And sure enough, it turns out that this layer is global. And knowing the thickness of the layer, they could measure what they would anticipate the size of the impact to be. In other words, the size of the mass coming in from space.
 
 [00:18:17] Art Bell:  
 Certainly.
 
 [00:18:17] John Zajac:  
-And it, it turns out to be somewhere in the order of about three-plus miles in diameter, which fits very nicely with, with lots of things.
+And it, it turns out to be somewhere in the order of about three-plus miles in diameter, which fits very nicely with lots of things.
 
 They also could go backwards and check the frequency of great extinctions, which happens, oh, every 35 million years or so, which leads to a theory that there is a black, dark companion to the Sun, about a thousand times out further than Jupiter, perhaps that makes an elliptical path, and once every tens of millions of years comes in close enough to cause a gravitational tug, if you will, through what we would call our expanded solar system.
 
@@ -258,7 +258,7 @@ Well, we, we're talking about a delicate balance here, and there's one underlyin
 
 And with relation to that, we were talking about the Oort Belt and the fact that there are 100 billion - that's with the B - pieces of space junk sitting out there in a very delicate balance. We'll use that term a few times through this discussion, I think - where these pieces are as far out at the very edge of our solar system as possible, held in place by the extremely weak forces of the pull of gravity of the rest of the galaxies and the pull of gravity of our Sun. That is, you know, being out there a thousand times out further than Pluto, you've got to know that those forces are extremely weak. Therefore, small forces could indeed cause a disruption in that balance and cause some of that space junk to fall in towards the Sun. And of course, the Earth is in the path of some of that debris heading in towards the Sun.
 
-The, the evidence for such is rather amazing. We tend to be comfortable about things and say, "Well, yeah, in the early solar system there was lots of impacts caused upon the planet, evidenced by just looking at the Moon."
+The evidence for such is rather amazing. We tend to be comfortable about things and say, "Well, yeah, in the early solar system there was lots of impacts caused upon the planet, evidenced by just looking at the Moon."
 
 [00:23:09] Art Bell:  
 Sure.
@@ -308,7 +308,7 @@ If something the size of a half of - five-mile diameter struck the Earth, we wou
 Big bang. Of course, of course, it would be concentrated in one location versus a nuclear exchange being in many, many, many, or almost all locations.
 
 [00:26:15] John Zajac:  
-Well, that may or may not be true completely. And as we've just seen, the gravitational pull of Jupiter broke apart the, the comet that smacked into it. We might see fragmentation or companion parts as well.
+Well, that may or may not be true completely. And as we've just seen, the gravitational pull of Jupiter broke apart the comet that smacked into it. We might see fragmentation or companion parts as well.
 
 It has been - two thoughts come to mind in this regard. It has been pretty much shown by - now that we've seen this, this comet break up - that if we look at the Moon and other places, that many of the impact craters are in straight lines, which pretty much says that it's multi-, multiple impact.
 
@@ -320,7 +320,7 @@ Well, you know, one blast would be enough to do it, but we might not have the lu
 
 You know, here on planet Earth, it's kind of interesting. People have looked at the farm - at the Farmers' Almanac for years and said, "Gee, isn't it funny? They, they have a whole bunch of things which kind of tend to make sense that come true." And one of them is, is that a severe winter always has an early snowfall. But that's not coincidence. That's absolute fact. And the reason why is, is when the first snow, snow falls, the white area reflects 97% of the sunlight coming in, guaranteeing the temperatures directly after snowfall to be cooler than they would have been if there wasn't the snowfall, causing additional precipitation in the form of snow, causing additional sunlight to be reflected, therefore causing the winter to be more severe.
 
-In fact, scientists have recently put together reasons why we have colder winters, or some - one of the reasons for having some colder winters, and it's got to do with whether or not the first snowfall takes place on the northern or the southern slopes of the Tibetan Mountains. They say, "Now, wait a minute. That's for sure the other side of the globe. What's going on?" Right. Well, what happens is, is that with the first snowfall, just as we've mentioned, additional sunlight's reflected, causing a, a colder region. Hot and cold cause high and low pressure areas, and as the jet stream smacks into the Tibetan Mountains, it needs to make a choice whether to go over the - you know, go up and around the north or down around the south. However, when it moves around the Tibetan Mountains, it sets up a pattern which tends - I use the word "tends" here carefully - which tends to encourage either northern or southern movement of the jet stream around the rest of the hemisphere. Therefore, the first snowfall in Tibet can very much affect what, what we see in terms of, of our winter, because our weather patterns are very much controlled by the jet stream.
+In fact, scientists have recently put together reasons why we have colder winters, or some - one of the reasons for having some colder winters, and it's got to do with whether or not the first snowfall takes place on the northern or the southern slopes of the Tibetan Mountains. They say, "Now, wait a minute. That's for sure the other side of the globe. What's going on?" Right. Well, what happens is, is that with the first snowfall, just as we've mentioned, additional sunlight's reflected, causing a, a colder region. Hot and cold cause high and low pressure areas, and as the jet stream smacks into the Tibetan Mountains, it needs to make a choice whether to go over the - you know, go up and around the north or down around the south. However, when it moves around the Tibetan Mountains, it sets up a pattern which tends - I use the word "tends" here carefully - which tends to encourage either northern or southern movement of the jet stream around the rest of the hemisphere. Therefore, the first snowfall in Tibet can very much affect what, what we see in terms of our winter, because our weather patterns are very much controlled by the jet stream.
 
 In fact, when we look at the weather patterns we've had lately with droughts and, and so forth, we see that it's really because the jet streams are not where they - we typically want to, to find them. Our droughts in California have been caused because the jet stream has been about 400 miles too far north. It's been raining buckets up in Washington, Oregon, but California has been having Mexican weather and has been very, very dry, causing a six-year drought and mandatory water rationing, cutback of, of agriculture and so forth in, in California, the most productive area in the country, by the way, for, for produce. We produce more - more produce is produced in, in California. And by produce, we're talking about fruits and vegetables, not particularly wheat, than any place else in the country. But many of the orchards have been forced to, to literally have their trees die for lack of water and so forth because of our long drought.
 
@@ -768,9 +768,9 @@ But coincidences happen.
 Right? Okay.
 
 [01:05:49] John Zajac:  
-An interesting coincidence, while we're talking about the Great Pyramid and its height, is that modern science, using new techniques from, from satellites, have been able to pretty accurately measure the heights of all the mountains and so forth, and if we take the average land mass of, of Earth, and this is not insignificant to me, but if we take the average land height of, of the Earth, the Himalayas being high and Florida being low, sure, we find that the average height of land on Earth is 554 feet tall, same height as the Great Pyramid. But of course, coincidences do happen.
+An interesting coincidence, while we're talking about the Great Pyramid and its height, is that modern science, using new techniques from, from satellites, have been able to pretty accurately measure the heights of all the mountains and so forth, and if we take the average land mass of Earth, and this is not insignificant to me, but if we take the average land height of the Earth, the Himalayas being high and Florida being low, sure, we find that the average height of land on Earth is 554 feet tall, same height as the Great Pyramid. But of course, coincidences do happen.
 
-Here, perhaps, is one that's a bit harder to understand. If we took a picture of the globe- when I say picture, I mean if we actually went to the globe or took a, a split picture of the globe, one that does not distort land masses- and we decided to find the longest land parallel, that's to say, a line parallel to the equator that would go through the longest land line, we would find that that line would go through the southern tip of America, the northern tip of Africa and Asia, and right smack dab through the Great Pyramid.
+Here, perhaps, is one that's a bit harder to understand. If we took a picture of the globe- when I say picture, I mean if we actually went to the globe or took a split picture of the globe, one that does not distort land masses- and we decided to find the longest land parallel, that's to say, a line parallel to the equator that would go through the longest land line, we would find that that line would go through the southern tip of America, the northern tip of Africa and Asia, and right smack dab through the Great Pyramid.
 
 Coincidentally, if we took the longest land meridian, we'd find it to go through Europe and Asia and Africa and Antarctica. And guess what?
 
@@ -784,7 +784,7 @@ Right through the Great Pyramid. Now, there's only one place on Earth that those
 All right. Would, would these facts, John, give, give a poor investigator any clue as to the why of the Great Pyramid? In other words, as you look at these things, these- this coincidence of lines that you've drawn, would it give us any clue as to the why of the pyramid?
 
 [01:08:31] John Zajac:  
-No, but it would- it certainly indicate that someone knew something about the Earth in, in detail that only modern science knows, in terms of center of landmass, height of landmass, etc.
+No, but it would- it certainly indicate that someone knew something about the Earth in detail that only modern science knows, in terms of center of landmass, height of landmass, etc.
 
 [01:08:43] Art Bell:  
 Sure, sure.
@@ -818,11 +818,11 @@ Well, indeed that's true, but I think the Great Pyramid is probably still one of
 I'm sure.
 
 [01:10:34] John Zajac:  
-In any case, the, the stone under the casing stones were just fieldstone, and they were cut with the precision of the people of the time with the tools of the people of the time. And you might say, "Well, that's remarkable or it's nice, but it's not overwhelmingly spectacular." Let me go further.
+In any case, the stone under the casing stones were just fieldstone, and they were cut with the precision of the people of the time with the tools of the people of the time. And you might say, "Well, that's remarkable or it's nice, but it's not overwhelmingly spectacular." Let me go further.
 
 By the way, just so we don't lose track of those stones, when the Arabs found the means to topple these stones from the Great Pyramid, they ended up building many of the great mosques of the Middle East and several cities for, for shahs and, and others. Kind of interesting, and maybe we'll get to that later. But I doubt it. But dealing with the stones that were stolen. However, as they toppled these down, they would fracture and break some of them, many of them along the way, 20 tons apiece.
 
-But beneath the rubble, there were still some casing stones left, and it's those casing stones, the very bottom row, that are pictured in the book and are shown. And after 4,600 years, you can look at these and see their incredible flatness and straightness at 20 tons apiece. In fact, without computer enhancement, you can't see the separation between the stones. They have just five thousandths of an inch of space between them. Five thousandths - that's roughly about the thickness of a piece of tinfoil, I guess, between them. But the, the space was put there on purpose. The space was put there with a precision of better than two thousandths. Now, five thousandths is the thickness of a hair from my beard. Okay, so we're talking here in, in relative terms. The thickness of a human hair is the space between the stones, but that space was precise within a thousandth or two, and was put there to accommodate a white glue to keep the pyramid from absorbing water.
+But beneath the rubble, there were still some casing stones left, and it's those casing stones, the very bottom row, that are pictured in the book and are shown. And after 4,600 years, you can look at these and see their incredible flatness and straightness at 20 tons apiece. In fact, without computer enhancement, you can't see the separation between the stones. They have just five thousandths of an inch of space between them. Five thousandths - that's roughly about the thickness of a piece of tinfoil, I guess, between them. But the space was put there on purpose. The space was put there with a precision of better than two thousandths. Now, five thousandths is the thickness of a hair from my beard. Okay, so we're talking here in relative terms. The thickness of a human hair is the space between the stones, but that space was precise within a thousandth or two, and was put there to accommodate a white glue to keep the pyramid from absorbing water.
 
 That glue, 4,600 years old, is basically as strong as the stones it's gluing together. Cracks do start, start at the- in some stones, but stop at the glue. It is still watertight. You know, Elmer's would go nuts for this stuff. I don't know about you. When I was a kid, my soles of my shoes would always fall off. I'd glue them back on. The first puddle, they were off again. Certainly, the shuttle scientists would love to have a glue to keep tiles on their spacecraft.
 
@@ -868,7 +868,7 @@ No, I didn't know that.
 [01:14:50] John Zajac:  
 Yeah, the U.S. Bureau of Standards will list the British inch as 25.399978 millimeters, and the American inch is equal to 25.400508 inches. I'm sorry, millimeters. It's not a lot, and it's, it's accurate for the first three or four decimal- three or four significant digits. But in fact, only to the third, it changes. It's only accurate till the third. In fact, it's only accurate for the first two digits. The third digit's already off, but it's not off by a lot.
 
-The, the point being is, is that even when you try to copy things precisely, as America did trying to copy the British inch, and we set up a standard for it, the platinum bar held in temperature and humidity and so forth, there are slight errors to it.
+The point being is, is that even when you try to copy things precisely, as America did trying to copy the British inch, and we set up a standard for it, the platinum bar held in temperature and humidity and so forth, there are slight errors to it.
 
 [01:15:30] Art Bell:  
 Okay.

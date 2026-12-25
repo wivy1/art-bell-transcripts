@@ -47,7 +47,7 @@ All right. Can you can you before we get to that tell us what kind of tests were
 Yes. The you gave him ten pieces, and the ten pieces broke down into five small what turn out to be. This is very interesting. They are perfect squares. They've been measured, and they are exactly six millimeters by six millimeters square and less than one millimeter thick, and every one of those five little squares weighs exactly 160 milligrams each.
 
 [00:03:14] Art Bell:  
-How likely is that? Because the the pieces I gave you, Linda, were not all shaped the same. I gave you some circles, I think, some oblongs, and some squares.
+How likely is that? Because the pieces I gave you, Linda, were not all shaped the same. I gave you some circles, I think, some oblongs, and some squares.
 
 [00:03:24] Linda Moulton Howe:  
 That's right. The five squares are exactly perfect squares, and they exactly weigh 160 milligrams each, and they are machined. The edges of each one of those little squares. When they looked at, and this comes to your question, he used an scanning electron microscope, which is used with the scanning electron microscope is used with the energy dispersive spectroscopy. Now, what this all means, these big words, is that they have the ability now with scanning electron microscope to take something. Let's say this is six millimeters wide, which is just a little bit over a quarter of an inch,
@@ -68,7 +68,7 @@ Yes, I hear you.
 Yeah. All right. So we were on the smaller pieces, and you said they weighed 160 grams each.
 
 [00:05:33] Linda Moulton Howe:  
-Yeah, the five. And out of the ten pieces that you sent, eight of the ten had a common denominator of each being six millimeters wide. So there were five that were perfectly square. There were two elliptical that were six millimeters by eight millimeters, and the circle was six millimeters in diameter. So six millimeter seemed to be a constant at least in some of these dimensions, now on the, we'll call it the, the very thin blade, it measured exactly 10 inches by 1.5 inches, which the scientists thought was unusual that anything would end up in even inches, which is a terrestrial measurement. That could be that it was sawed off from something that's unknown. He thought that was strange that it should measure so exactly.
+Yeah, the five. And out of the ten pieces that you sent, eight of the ten had a common denominator of each being six millimeters wide. So there were five that were perfectly square. There were two elliptical that were six millimeters by eight millimeters, and the circle was six millimeters in diameter. So six millimeter seemed to be a constant at least in some of these dimensions, now on the, we'll call it the very thin blade, it measured exactly 10 inches by 1.5 inches, which the scientists thought was unusual that anything would end up in even inches, which is a terrestrial measurement. That could be that it was sawed off from something that's unknown. He thought that was strange that it should measure so exactly.
 
 [00:06:26] Art Bell:  
 And

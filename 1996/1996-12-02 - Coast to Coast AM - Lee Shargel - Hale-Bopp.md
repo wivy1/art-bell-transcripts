@@ -145,7 +145,7 @@ Yes.
 Oh, I've never seen it.
 
 [00:08:22] Lee Shargel:  
-What they're seeing is the tail passing over that object. Now, another important thing to consider, and everybody's talking about this ice that's been recently found on on the moon.
+What they're seeing is the tail passing over that object. Now, another important thing to consider, and everybody's talking about this ice that's been recently found on the moon.
 
 [00:08:32] Art Bell:  
 Yeah, that's right. It's going to be remember going to be the source of a news conference by the Pentagon.
@@ -328,7 +328,7 @@ There are a lot of people listening to this right now who are going to say, "Dr.
 We don't have enough time for me to go into how I know it. Suffice to say, it doesn't matter if people believe it or not. The the proof will it will prove itself. I'm not going to prove it.
 
 [00:17:00] Art Bell:  
-Well, I must say the the photographs of the companion, the object, whatever the hell it is out there, seem rather clear. And you claim you've got.
+Well, I must say the photographs of the companion, the object, whatever the hell it is out there, seem rather clear. And you claim you've got.
 
 [00:17:10] Lee Shargel:  
 I have 17 of them. It's very clear.
@@ -391,7 +391,7 @@ Oh, so if a person wanted your book right now.
 If they wanted it right now, they can get a a. The publisher is printing five thousand special editions that will be available through direct mail before they go to the bookstores, and they can get it by calling the publisher at 1-888-ORDERIT. O-R-D-E-R-I-T.
 
 [00:24:23] Art Bell:  
-Oh, that's a good number. 1-888-ORDERIT, huh? And the the title of your book is?
+Oh, that's a good number. 1-888-ORDERIT, huh? And the title of your book is?
 
 [00:24:30] Lee Shargel:  
 *Voice in the Mirror: The Final Apocalypse*.

@@ -281,7 +281,7 @@ Just from the sources that I've talked to, I know there is documentation. There'
 I know who you're talking about.
 
 [00:51:15] James Gilliland:  
-Yeah, I don't know why his name is slipping my mind right now, but we've had him up here at a conference, and and he showed all kinds of documentation. That's kind of not my forte. I'm more into documenting the UFOs themselves and the ongoing contact here.
+Yeah, I don't know why his name is slipping my mind right now, but we've had him up here at a conference, and he showed all kinds of documentation. That's kind of not my forte. I'm more into documenting the UFOs themselves and the ongoing contact here.
 
 [00:51:33] Art Bell:  
 Boy, you sure as hell have done that. I mean, witness after witness after witness. The last time I had you on the program, you totally blew me away. Your introduction, you know, when you're a minister and a visionary and author of a couple of books, it's a little foofooey to me, you know, kind of. Maybe that's the wrong way to put it, foofooey, but you know, it kind of new agey. Let me put it that way. But you're really into the hardware side of this. I mean, the actual sightings, and you put together witnesses who absolutely confirm. I mean, I think we've had what? How many witnesses have you brought forth that have have absolutely right down the line confirmed what you have said?
@@ -1254,7 +1254,7 @@ Okay, thanks, and I hope that James is right that the higher energies went out h
 I hope that's not true, James.
 
 [02:29:48] James Gilliland:  
-Yeah, it sounds like an incredible science fiction movie, you know. But no, I don't think that's going to be the scenario. There has been influences. There has been throughout history, you know, there there has been negative encounters all the way back to biblical days, where they did pit one group against another, and and there were some pretty tyrannical things going on with some very unevolved ETs, you might say. But that that that scenario is playing itself out, and it we're pretty much coming to the end of that, and hopefully that'll all be folded in on itself pretty soon here.
+Yeah, it sounds like an incredible science fiction movie, you know. But no, I don't think that's going to be the scenario. There has been influences. There has been throughout history, you know, there there has been negative encounters all the way back to biblical days, where they did pit one group against another, and there were some pretty tyrannical things going on with some very unevolved ETs, you might say. But that scenario is playing itself out, and it we're pretty much coming to the end of that, and hopefully that'll all be folded in on itself pretty soon here.
 
 [02:30:26] Art Bell:  
 I hope you're right. On the international line, you're on the air with James Gilliland. Where are you calling from, please?

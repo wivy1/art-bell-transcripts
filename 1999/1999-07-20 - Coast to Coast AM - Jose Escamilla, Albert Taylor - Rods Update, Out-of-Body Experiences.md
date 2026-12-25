@@ -127,7 +127,7 @@ Right.
 What the hell? We haven't gone off the planet, save circling it in the shuttle at low altitude. We've been staying home for 30 years since we did it. Why? What's going on?
 
 [00:31:02] Albert Taylor:  
-Right. Well, it's multifaceted. A lot of things happen. Right after Apollo 11 landed, you know, we in America somehow lose interest in flights that aren't the first one, and especially toward Apollo 17, a lot of people weren't- They had to even- They had to beg to get on the challen- the television stations just to get airplay because a lot of people weren't even interested anymore.
+Right. Well, it's multifaceted. A lot of things happen. Right after Apollo 11 landed, you know, we in America somehow lose interest in flights that aren't the first one, and especially toward Apollo 17, a lot of people weren't- They had to even- They had to beg to get on the television stations just to get airplay because a lot of people weren't even interested anymore.
 
 [00:31:29] Art Bell:  
 Yeah, I do remember that. As a matter of fact, how interest fell off because-
@@ -2482,7 +2482,7 @@ That's right.
 And it was almost impossible to stop. The Big Bang. I'm not sure. You know.
 
 [02:49:30] Art Bell:  
-You know, I read. I read that same book.
+You know, I read that same book.
 
 [02:49:32] Albert Taylor:  
 Yeah, it was a fascinating book, wasn't it?

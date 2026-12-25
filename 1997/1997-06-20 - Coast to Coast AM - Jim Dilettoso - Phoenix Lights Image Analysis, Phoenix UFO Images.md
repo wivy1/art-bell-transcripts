@@ -659,13 +659,13 @@ Don't interrupt me. Let me finish.
 Wait a minute, Richard. Now that is fair. Is there or is there not a movie deal? He's saying there is not.
 
 [01:03:42] Caller 1 (Richard Motzer):  
-There, I have from actually other people that he's involved with saying that I have an audio tape interview with Dr. L. And the thing is that that that footage is the thing that closely matches the actual flying V formation. By the way, Jim, all you have to do is ask us for that footage. You don't have to make a model. We have the real thing. All you got to do is ask us for a copy. If you have any professional recording equipment in your facility, because when we made the appointment for me to transfer that, we had to dig up an old U-matic three-quarter inch. We had no professional equipment in house to take an SVHS transfer. No, we had digital video DVC equipment that would not lock up to your equipment. Richard is not have absolute
+There, I have from actually other people that he's involved with saying that I have an audio tape interview with Dr. L. And the thing is that that footage is the thing that closely matches the actual flying V formation. By the way, Jim, all you have to do is ask us for that footage. You don't have to make a model. We have the real thing. All you got to do is ask us for a copy. If you have any professional recording equipment in your facility, because when we made the appointment for me to transfer that, we had to dig up an old U-matic three-quarter inch. We had no professional equipment in house to take an SVHS transfer. No, we had digital video DVC equipment that would not lock up to your equipment. Richard is not have absolute
 
 [01:04:31] Jim Dilettoso:  
-Top of the line, latest digital video recording equipment that would
+Top of the line, latest digital video recording equipment that would not lock to Richard's deck.
 
 [01:04:37] Caller 1 (Richard Motzer):  
-Not lock to Richard's deck. And but you know we produced all the video for Strange Universe off of my deck. It's strange, isn't it? But anyway, it was just a matter that all the equipment without a house he had to change my motivation.
+And but you know we produced all the video for Strange Universe off of my deck. It's strange, isn't it? But anyway, it was just a matter that all the equipment without a house he had to change my motivation.
 
 [01:04:49] Art Bell:  
 Gentlemen, this is deteriorating to something really silly.

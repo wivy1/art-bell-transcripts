@@ -413,7 +413,7 @@ Correct.
 How did that happen, and when?
 
 [00:26:48] Matthew Moneymaker:  
-Well, I founded the organization back in 1995, and pulled in the the best and most active field researchers and scientists who are concerned with with this subject and concerned that it's not being documented adequately, so we set up an organization to do that and to coordinate field activities where there seem to be good potential to get documentation.
+Well, I founded the organization back in 1995, and pulled in the best and most active field researchers and scientists who are concerned with this subject and concerned that it's not being documented adequately, so we set up an organization to do that and to coordinate field activities where there seem to be good potential to get documentation.
 
 [00:27:15] Art Bell:  
 Have you seen a Bigfoot yourself?
@@ -431,16 +431,16 @@ Well, you're a very smart guy, very perceptive.
 All right, all right. You heard, you heard witness X here a few minutes ago. Simple guy, simple life, remote location, doesn't even have television. Not interested really in any sort of 15 minutes of fame. You heard what he just described. What do you think he saw?
 
 [00:28:23] Matthew Moneymaker:  
-Well, it's we we go through a process to try and determine which scenarios are the most likely in a given case, and in this case, obviously we have a few to choose from. One that he didn't see anything, or I mean, he saw something that was his own imagination, or two, he saw something that was not a Bigfoot, but gave him a a good impression of being one.
+Well, it's we we go through a process to try and determine which scenarios are the most likely in a given case, and in this case, obviously we have a few to choose from. One that he didn't see anything, or I mean, he saw something that was his own imagination, or two, he saw something that was not a Bigfoot, but gave him a good impression of being one.
 
 [00:28:46] Art Bell:  
 What is it that does that? By the way,
 
 [00:28:49] Matthew Moneymaker:  
-Usually it's bears or people, and but it's usually they're usually in in less favorable conditions than the one that he was in when he had his sighting. In other words, usually they're further away, or they happen out of the you know corner of someone's eye, or they see it very briefly.
+Usually it's bears or people, and but it's usually they're usually in less favorable conditions than the one that he was in when he had his sighting. In other words, usually they're further away, or they happen out of the you know corner of someone's eye, or they see it very briefly.
 
 [00:29:11] Art Bell:  
-No, that seemed a very clear view. If I if I heard him correctly, for for the instant it occurred, it was very good, and in the light and close,
+No, that seemed a very clear view. If I if I heard him correctly, for the instant it occurred, it was very good, and in the light and close,
 
 [00:29:21] Matthew Moneymaker:  
 It did, and that's what leads me to think that it probably wasn't a misidentification, and that it seems unlikely, let's say, that it would be anything other than exactly what he was describing.
@@ -461,7 +461,7 @@ Well, we think from looking from being involved in this for many years and speak
 Yes,
 
 [00:30:55] Matthew Moneymaker:  
-The witnesses indicated something that had the the posture of an upright walking primate, like a human. In other words, if you were to look at it from a great distance, you would think you were looking at literally a hair covered person.
+The witnesses indicated something that had the posture of an upright walking primate, like a human. In other words, if you were to look at it from a great distance, you would think you were looking at literally a hair covered person.
 
 [00:31:09] Art Bell:  
 Right.
@@ -2074,7 +2074,13 @@ Well, not not not here. You don't hear me chatting much about that.
 No, of course not. You've written your book, which is just astounding.
 
 [02:43:18] Art Bell:  
-Not oh, you my book? Yes. The weather, yes.
+Not oh, you my book?
+
+[02:43:20] Caller 2 (John):  
+Yes.
+
+[02:43:21] Art Bell:  
+The weather, yes.
 
 [02:43:22] Caller 2 (John):  
 Yes. Now on this matter,

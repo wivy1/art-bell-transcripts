@@ -918,7 +918,7 @@ Taken care of, all right.
 And I then went over. I I took a short, very short ride on a maybe three floors on an elevator. Stepped out into a walkway, which led into a large circular craft. Although it was more, I
 
 [01:13:41] Art Bell:  
-Wasn't. No, wait a minute. So you go in LaGuardia, you go to a a boarding ramp. Is that accurate?
+Wasn't. No, wait a minute. So you go in LaGuardia, you go to a boarding ramp. Is that accurate?
 
 [01:13:50] Robert D. Miles:  
 Well, it it was more like a walkway. I guess we could call it a ramp, but you had this.
@@ -1173,7 +1173,7 @@ Oh. So.
 They were like just moving.
 
 [01:22:46] Art Bell:  
-So then it may two to three minutes of of what you consider to be our time, linear time. A lot could have happened in that two to three minutes.
+So then it may two to three minutes of what you consider to be our time, linear time. A lot could have happened in that two to three minutes.
 
 [01:22:55] Robert D. Miles:  
 Absolutely, I think there's an experiential difference in time. There's there's a there's some kind of a time dilation or or warp. You know, I don't want to use the word warp, but I don't know what else to use. It's definitely a compressed. There's a whole change in time thing that that we can talk about. We talk about how long the experience actually took.
@@ -1188,7 +1188,7 @@ I I believe that they meant Earth time, Jupiter time, and one other time. But I 
 Yeah. Yeah.
 
 [01:23:52] Robert D. Miles:  
-That you know that I didn't take time to to try to understand it, Art.
+That you know that I didn't take time to try to understand it, Art.
 
 [01:23:57] Art Bell:  
 No, that's fair enough. So in two to three minutes of linear time, you were landing.
@@ -1203,7 +1203,7 @@ Do you actually remember any process of? Well, you felt no acceleration, so you 
 No, I didn't. I actually was looking around the cabin area, and and the attendant came, you know, came back towards me, and she said, "We'll be landing and disembarking, and you'll be met as you disembark from the craft."
 
 [01:24:37] Art Bell:  
-That's a very good place to hold everybody up. So relax, Robert. You're doing fine. The the ability to describe in as much detail as I've pushed him for so far, this kind of thing is absolutely incredible. I mean, this happens to people, folks. What you're hearing about actually happens to people. They are taken sometimes. They go willingly sometimes, not so willingly. At any rate, we'll explore what happened to Robert Miles in depth and in detail. You're going to the briefing, in fact, shortly.
+That's a very good place to hold everybody up. So relax, Robert. You're doing fine. The ability to describe in as much detail as I've pushed him for so far, this kind of thing is absolutely incredible. I mean, this happens to people, folks. What you're hearing about actually happens to people. They are taken sometimes. They go willingly sometimes, not so willingly. At any rate, we'll explore what happened to Robert Miles in depth and in detail. You're going to the briefing, in fact, shortly.
 
 [01:26:31] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.

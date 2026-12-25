@@ -2743,7 +2743,7 @@ And it will be called ageism or youth rights, similar to the anti-discrimination
 Well, this was kind of like a previous caller who suggested that the baby boomers, now getting around 60 years of age, will rise up and, well, seize power.
 
 [01:59:22] Caller 51 (DJ):  
-Kind of a coincidence, but my take is is a little bit to the opposite of that. I mean, the youth rights movement, I think, will likely generate historic divisions in our culture.
+Kind of a coincidence, but my take is a little bit to the opposite of that. I mean, the youth rights movement, I think, will likely generate historic divisions in our culture.
 
 [01:59:33] Art Bell:  
 So I can expect to maybe get a nose ring and have to wear baggy pants here.

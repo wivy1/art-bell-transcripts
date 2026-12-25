@@ -850,7 +850,7 @@ Can I do that?
 Yeah, absolutely.
 
 [01:15:43] Art Bell:  
-Sort of just do it as we go. In, in New Jersey, of all places, what is it we're about to hear?
+Sort of just do it as we go. In New Jersey, of all places, what is it we're about to hear?
 
 [01:15:50] Peter von Puttkamer:  
 You know what? I'm not entirely sure, but I suspect it's one of the hunts.
@@ -2852,7 +2852,7 @@ Oh, well, it's fun. I mean, I watch a lot of movies myself.
 Me too.
 
 [03:48:02] Jason Walton:  
-It's something that I've always been interested in-the the mysterious aspect of it all, with animals and the unknown earth and all that. It's great stuff. It's great stuff, and of course legends and sea serpents and all that. For the etchings and all this, and then to have to actually be talking to someone who's describing that-it's the most fascinating thing I've ever been a part of.
+It's something that I've always been interested in-the mysterious aspect of it all, with animals and the unknown earth and all that. It's great stuff. It's great stuff, and of course legends and sea serpents and all that. For the etchings and all this, and then to have to actually be talking to someone who's describing that-it's the most fascinating thing I've ever been a part of.
 
 [03:48:26] Art Bell:  
 Gentlemen, is there any place on Earth that doesn't have monsters? I mean, we have plenty of them in this country, but I mean, do either one of you know of any place on Earth that doesn't have legends and reports of monsters?

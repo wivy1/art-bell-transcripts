@@ -354,7 +354,7 @@ That's right.
 You know, it's somewhat reminiscent of that classic, classic UFO film from the early fifties. I think fifty-one. You, I was raised on it. You probably remember it well. Entitled The Thing.
 
 [00:24:10] Art Bell:  
-I have seen The Thing so many times. I, I like the the latter version of The Thing. They really did a very, very good job.
+I have seen The Thing so many times. I, I like the latter version of The Thing. They really did a very, very good job.
 
 [00:24:17] Peter Davenport:  
 Oh, I haven't seen that.
@@ -627,7 +627,7 @@ I really tossed that around. I intimated to you some experiences that I've had b
 It is. It's a really good question. I, you know, if you present people with information that seems there's no holes in it, it's going to happen.
 
 [00:45:04] Kathleen A. Keating:  
-Well, let me ask you a question, Art. Prophecy, as it is, is is kind of a a nebulous thing.
+Well, let me ask you a question, Art. Prophecy, as it is, is is kind of a nebulous thing.
 
 [00:45:11] Art Bell:  
 It is.
@@ -734,7 +734,7 @@ And the prophets, the modern day prophets, are referring to our time that's left
 That's right.
 
 [00:50:12] Kathleen A. Keating:  
-And there's a reason for this, and apparently God has sped things up, according to some of the prophets. And there's a, I have a calculation in my book, which is really too complex to get into here, but we actually are losing time, so many minutes per month. By by the end of the year, we've just lost it all. So that tasks that you thought you could do in a normal amount of time are taking you twice as long to do.
+And there's a reason for this, and apparently God has sped things up, according to some of the prophets. And there's a, I have a calculation in my book, which is really too complex to get into here, but we actually are losing time, so many minutes per month. By the end of the year, we've just lost it all. So that tasks that you thought you could do in a normal amount of time are taking you twice as long to do.
 
 [00:50:40] Art Bell:  
 So then we could think of time accelerating while we're moving at about the same pace, and we're getting less less done.
@@ -845,7 +845,7 @@ And that is.
 They're expecting, not only the deadly UFO invasion, quote unquote, but some solar cataclysm that's going to be thrust upon the Earth very soon now.
 
 [00:55:42] Art Bell:  
-But wouldn't the Church's position, Kathleen, be that a return of of God would not be marked by oh I don't know things coming from space, whether they'd be errant rocks, bolides, spaceships, or anything else? That God would have His own way of coming; would have nothing to do with something you could see through a telescope. Hold hold the answer to that. We're at the top or bottom of the hour. We'll be right back. I'm Art Bell, and you're listening to Coast to Coast AM. My guest is Kathleen Keating.
+But wouldn't the Church's position, Kathleen, be that a return of God would not be marked by oh I don't know things coming from space, whether they'd be errant rocks, bolides, spaceships, or anything else? That God would have His own way of coming; would have nothing to do with something you could see through a telescope. Hold hold the answer to that. We're at the top or bottom of the hour. We'll be right back. I'm Art Bell, and you're listening to Coast to Coast AM. My guest is Kathleen Keating.
 
 [00:57:07] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -1186,7 +1186,7 @@ Right.
 Called the threat by Dr. Jacobs, and last night the professor took him on and felt that that was just a matter of perception-that they in fact are interested. Most of them are interested in our welfare, but you think they're demonic.
 
 [01:11:54] Kathleen A. Keating:  
-I'm not the only one. There are a lot of theologians that believe that the Bible seems to support that, in the fact that the the first few layers of the heavens above us are filled with demons that we cannot see as of yet, but that's going to change. That's due to change very soon.
+I'm not the only one. There are a lot of theologians that believe that the Bible seems to support that, in the fact that the first few layers of the heavens above us are filled with demons that we cannot see as of yet, but that's going to change. That's due to change very soon.
 
 [01:12:15] Art Bell:  
 You mean that which is not visible to us now will suddenly be visible?
@@ -1270,7 +1270,7 @@ All right, all right, Kathleen, hold it right there. We are at the top of an hou
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:16:49] Art Bell:  
-Good morning. I probably should have issued this earlier, but I feel compelled to do so now. What you're listening to tonight is religious prophecy, and it's pretty scary stuff. So if this kind of thing drives you into feeling very disturbed, you might not want to listen. If you have small children around, even though you shouldn't at this hour, you might not want to have them listen. Having said that, we will continue in a moment. Kathleen Keating is my guest. Stay right there. All right, I've said this before, and I want to say it again. I am not a prophet. I am a talk show host. That's all I am. Don't think of me as anything more. I'm a talk show host. However, based on what I've been able to see, years ago I wrote a book called The Quickening. It got on the New York Times bestseller list. It was about our world today, and when I say today, I mean though it was written several years ago, today. that everything is speeding up toward an event that was the the core story of the quickening, and you can still get that book, by the way. It details our social behavior, our environmental problems, our business situation, our world government. It details every aspect of human endeavor these days, just about, and explains to you that we are going through a process of a quickening, time in effect speeding up. 
+Good morning. I probably should have issued this earlier, but I feel compelled to do so now. What you're listening to tonight is religious prophecy, and it's pretty scary stuff. So if this kind of thing drives you into feeling very disturbed, you might not want to listen. If you have small children around, even though you shouldn't at this hour, you might not want to have them listen. Having said that, we will continue in a moment. Kathleen Keating is my guest. Stay right there. All right, I've said this before, and I want to say it again. I am not a prophet. I am a talk show host. That's all I am. Don't think of me as anything more. I'm a talk show host. However, based on what I've been able to see, years ago I wrote a book called The Quickening. It got on the New York Times bestseller list. It was about our world today, and when I say today, I mean though it was written several years ago, today. that everything is speeding up toward an event that was the core story of the quickening, and you can still get that book, by the way. It details our social behavior, our environmental problems, our business situation, our world government. It details every aspect of human endeavor these days, just about, and explains to you that we are going through a process of a quickening, time in effect speeding up. 
 
 Years later, just recently, I wrote another book with Whitley Strieber called The Coming Global Superstorm, and it's on the New York Times bestseller list right now. By the way, number 15, I think they said. I haven't looked, but it details what we believe is occurring with the obvious now weather changes that are occurring on Earth. I mean, we are having very serious climatic change. There's no question about it. Just about everybody knows that now. The arguments have stopped. They're calling it different things, but everybody knows the climate is changing. So, I'm not a prophet. I'm just a talk show host. But these two books would seem to be coming back to me, both in what Father Malachi Martin says said, and what Ms. Keating is saying right now. So I don't know about that, Kathleen. It's just it kind of freaks me out a little bit in a way. You know, I wrote those books, and it seems to be coming back to me.
 
@@ -1457,7 +1457,7 @@ Really?
 [01:28:52] Kathleen A. Keating:  
 Yeah, really. This this guy was sent to seminary so that he would become a priest and work at the destruction of the church within. And obviously, there were 1,024 people ahead of him doing the same thing. He was given a number, and I'm sure that there were dozens of more priests put in after him. But he was. had worked years and years and years at reforming the mass, the language of the mass. He wrote many encyclicals. He was instrumental in Vatican II, and he was in a car accident, a serious car accident, with when he was on the verge of forming Vatican III, which is going to be the final total change of dogma in the Catholic Church, and I still expect to see it. But this man was in an automobile accident, and his manuscript of everything that he had done to undermine the Catholic Church and the Catholic people was in that car. And a nurse got a hold of it, who took care of him before he died, and she published it. And her name's Marie Carré. A R R E, and it is just an eye opener. 
 
-The man talked about the changes in the church, taking the tabernacles out of the sacristy and moving them to a less known place, the destruction of the altar, is moving another altar in that looks more like a table, telling people they don't need to go to confession, they don't need the sacraments. That you know, God understands. And what they were doing, he and the communists that were involved in this, was to take the the holiness and the reverence for God out, so that it was more like, do what you want to do. If you don't want to go to mass on Sunday, pick another day of the week. It's good to be out in the country on Sunday doing other things.
+The man talked about the changes in the church, taking the tabernacles out of the sacristy and moving them to a less known place, the destruction of the altar, is moving another altar in that looks more like a table, telling people they don't need to go to confession, they don't need the sacraments. That you know, God understands. And what they were doing, he and the communists that were involved in this, was to take the holiness and the reverence for God out, so that it was more like, do what you want to do. If you don't want to go to mass on Sunday, pick another day of the week. It's good to be out in the country on Sunday doing other things.
 
 [01:30:45] Art Bell:  
 Know, Father Martin feared he might be killed.
@@ -1567,7 +1567,7 @@ Yes
 Yes
 
 [01:36:33] Kathleen A. Keating:  
-Is meant to become more frequent, more more catastrophic, more storms, more devastation, and the point is to put us on our knees to ask God for help. nobody's doing it. You have a handful of people here and there that, oh, thank God, I I made it through, and that's great. But we all need to turn back to God. We all need to to realize that our very breath is because He allows it.
+Is meant to become more frequent, more more catastrophic, more storms, more devastation, and the point is to put us on our knees to ask God for help. nobody's doing it. You have a handful of people here and there that, oh, thank God, I I made it through, and that's great. But we all need to turn back to God. We all need to realize that our very breath is because He allows it.
 
 [01:37:00] Art Bell:  
 Okay. It says there will appear a giant cross in the sky.

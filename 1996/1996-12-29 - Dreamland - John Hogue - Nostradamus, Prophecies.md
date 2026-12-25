@@ -131,7 +131,7 @@ I'm in Seattle.
 Oh, you're in Seattle. I'm hearing stories about snow piled up as it never has been.
 
 [00:18:17] John Hogue:  
-I've never seen it this way. People who live their lifetimes heard. First, yesterday we're talking about the 50 years ago, now people are saying we've never reported it. I mean, we had like two feet of snow. It's there the the freeways are rivers because we also had about an inch and a half to two inches that has nowhere to go, so it's floating on top of the snow.
+I've never seen it this way. People who live their lifetimes heard. First, yesterday we're talking about the 50 years ago, now people are saying we've never reported it. I mean, we had like two feet of snow. It's there the freeways are rivers because we also had about an inch and a half to two inches that has nowhere to go, so it's floating on top of the snow.
 
 [00:18:34] Art Bell:  
 And I guess a new one's coming in, so it's just it's ridiculous. All right, John, hold on. We're at the top of the hour, and we will talk about the seven final deadly.
@@ -453,7 +453,7 @@ Yes, in fact, it's the it is the special cyber fully illustrated version. I crea
 All right.
 
 [00:56:52] John Hogue:  
-And the book you mentioned earlier, Nostradamus: The Complete Prophecies, is not going to be out until April. April, April. I just I just finished it two days ago.
+And the book you mentioned earlier, Nostradamus: The Complete Prophecies, is not going to be out until April. April, April. I just finished it two days ago.
 
 [00:57:02] Art Bell:  
 Two days ago. All right.
@@ -479,7 +479,7 @@ Yes, I thought it would be fair to have the person of the apocalypse, be two men
 You know, all of those four horses are either at a full gallop right now, or the riders are saddling up.
 
 [01:00:44] John Hogue:  
-Yes, and then the most important issue is the horse they all ride, the motive force that makes these four dimensions of prophetic unconsciousness, prophetic antichrist, if you will, come into our world. And that breed of horse that they ride is what I call a nightmare unconscious, and that is the lack of humanity in us. You know, we sometimes seem to be, as we said before, machines, animals that talk, as the Suleiman Dede, the Sufi mystic, used to call it. And the thing to understand is this unconsciousness. To understand why we are unconscious? Why this runs our lives? I mean, to go back to your idea of time, you know, we of course need language and and we need labels to function in this world. We always will, right? But the way we're trained is we start identifying with these labels to the point that we're ready to go to war for little pieces of cloth on sticks, you know, your religion versus someone else's religion. And it's just amazing how how over time we have allowed ourselves to be completely identified with our labels rather than use them.
+Yes, and then the most important issue is the horse they all ride, the motive force that makes these four dimensions of prophetic unconsciousness, prophetic antichrist, if you will, come into our world. And that breed of horse that they ride is what I call a nightmare unconscious, and that is the lack of humanity in us. You know, we sometimes seem to be, as we said before, machines, animals that talk, as the Suleiman Dede, the Sufi mystic, used to call it. And the thing to understand is this unconsciousness. To understand why we are unconscious? Why this runs our lives? I mean, to go back to your idea of time, you know, we of course need language and we need labels to function in this world. We always will, right? But the way we're trained is we start identifying with these labels to the point that we're ready to go to war for little pieces of cloth on sticks, you know, your religion versus someone else's religion. And it's just amazing how how over time we have allowed ourselves to be completely identified with our labels rather than use them.
 
 [01:02:12] Art Bell:  
 Here's here's Larry in Abilene, Kansas. Larry writes, it may disturb and/or surprise you to know just how many people out there now would support, even look forward to, a civil war in this country. I fit into this category, but let me make it clear, I'm not a war monger or an insurrectionist by nature. Everything's out of control. Our government, our citizenry. I'm ready. Let's go to war.
@@ -704,7 +704,7 @@ All right, all right, sir. Where are you calling from?
 West Hartford, Connecticut.
 
 [01:16:44] Art Bell:  
-All right, excellent. Yes, we've got a probe going. You know about the artifacts on on Mars, John?
+All right, excellent. Yes, we've got a probe going. You know about the artifacts on Mars, John?
 
 [01:16:52] John Hogue:  
 The theory of them. Yes, I have the books and pictures. Yeah.

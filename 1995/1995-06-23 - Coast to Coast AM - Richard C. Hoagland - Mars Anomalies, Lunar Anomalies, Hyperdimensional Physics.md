@@ -141,7 +141,7 @@ If the folks at the top are not telling the folks below them on the pyramid the 
 Now, how can I say that with absolute certainty? Because we have now had ex-NASA employees, and we're going to talk about a couple tonight, anonymously. We're not going to give names, who have come to us, have looked at our data, and have said, "Holy, whatever. You're right. Not only is this stuff real, but at the time I was doing so and so and so and so, and I was instructed to do so and so and so and so, and I never questioned why. But now I understand."
 
 [00:12:12] Art Bell:  
-Aha! Well, that is interesting. All right, but but again, let me drag you back to Mars, and let's see if we can just get it out quickly. What's on Mars that is anomalous? What's on Mars other than red dust or whatever else?
+Aha! Well, that is interesting. All right, but again, let me drag you back to Mars, and let's see if we can just get it out quickly. What's on Mars that is anomalous? What's on Mars other than red dust or whatever else?
 
 [00:12:29] Richard C. Hoagland:  
 Let me let me set the scene.
@@ -157,7 +157,7 @@ It was NASA's first and last official search for life on Mars. It came in the en
 It was a brilliant technological achievement. Four unmanned spacecraft, two landers about the size of VWs, and two orbiters about twice as big with windmill-shaped solar panels orbiting overhead, a thousand miles above the sands of Mars. The missions lasted about four or five years total. The landers landed at two spots on the planet, separated equivalently, Moscow and Mexico City in terms of their latitudes and their respective positions on opposite sides of the planet Mars.
 
 [00:13:38] Art Bell:  
-I have a dumb question, and and I don't remember. Something the size of a Volkswagen is a pretty good size.
+I have a dumb question, and I don't remember. Something the size of a Volkswagen is a pretty good size.
 
 [00:13:44] Richard C. Hoagland:  
 Yeah, right.

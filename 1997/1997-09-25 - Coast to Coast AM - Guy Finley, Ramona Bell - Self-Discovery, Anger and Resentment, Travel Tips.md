@@ -116,7 +116,7 @@ I know that's true, and yet, and if you'll examine this with me, Art, I think we
 All right. What exactly is the intimate enemy?
 
 [00:14:13] Guy Finley:  
-Well, in this instance, what we're describing, and Art, I beg of you when I go too far afield, you jerk on my collar here. Nothing that we that we'll talk about or that I'm going to say isn't self-evident.
+Well, in this instance, what we're describing, and Art, I beg of you when I go too far afield, you jerk on my collar here. Nothing that we'll talk about or that I'm going to say isn't self-evident.
 
 [00:14:30] Art Bell:  
 Okay.
@@ -209,7 +209,7 @@ That's correct. Yes, and I feel very much in control of mine. And what I'm sayin
 No, I'm saying that I think that it's possible for a man to see that when he is in the grip of anger or any state like that, that it feels to him at the moment as though he's in control. But a little self-examination would show that it is the negative state that has the command at the moment, and so he's not really in charge of his life even though.
 
 [00:22:45] Art Bell:  
-Yes, but it's not. Yes, but Guy, it's not a an unreal negative state that I'm in. In other words, if somebody has wronged me in some way, I don't like people who lie. I don't like people who steal. I don't like people who break faith with me. When they do,
+Yes, but it's not. Yes, but Guy, it's not an unreal negative state that I'm in. In other words, if somebody has wronged me in some way, I don't like people who lie. I don't like people who steal. I don't like people who break faith with me. When they do,
 
 [00:23:05] Guy Finley:  
 Agreed.
@@ -218,7 +218,7 @@ Agreed.
 When they do, I react.
 
 [00:23:09] Guy Finley:  
-I understand exactly what you're saying, and I agree. I don't. Those are all very distasteful characteristics in human beings, but when we respond, Art, with a an angry or hostile state ourselves towards people that have done that, number one, we think that we're going to teach them a lesson, which we don't. We don't teach people lessons. All that happens, look, Art. There is something in us that convinces us when we're angry or frightened or anxious that if we will do what it tells us to do, that we will be free of that feeling that we have of having been wronged. Can I get? Can I tell you a quick story?
+I understand exactly what you're saying, and I agree. I don't. Those are all very distasteful characteristics in human beings, but when we respond, Art, with an angry or hostile state ourselves towards people that have done that, number one, we think that we're going to teach them a lesson, which we don't. We don't teach people lessons. All that happens, look, Art. There is something in us that convinces us when we're angry or frightened or anxious that if we will do what it tells us to do, that we will be free of that feeling that we have of having been wronged. Can I get? Can I tell you a quick story?
 
 [00:23:57] Art Bell:  
 Sure.
@@ -514,7 +514,7 @@ Okay. Now I'm with you until we get to the drive the other guy in the ground. Wh
 That's capitalism, Guy.
 
 [00:48:50] Guy Finley:  
-I know, I know. But what I'm saying here is is spiritualism is much deeper than capitalism.
+I know, I know. But what I'm saying here is spiritualism is much deeper than capitalism.
 
 [00:48:57] Art Bell:  
 Well, I when I drive him into the ground, business wise, I will feel a great spiritual uplifting.

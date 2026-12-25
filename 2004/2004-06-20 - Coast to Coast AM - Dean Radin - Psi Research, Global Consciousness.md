@@ -1425,7 +1425,7 @@ And so as we just learned recently from the 9/11 Commission that it looks like s
 Right.
 
 [01:36:44] Dean Radin:  
-And I mean, this is all high speculation, of course. But I'm wondering whether some aspect of many people somehow got that, and they were sensing that something bad was coming up. So one of the implications of this is, in the in the Global Consciousness Project, we saw an effect that a couple of hours before the events unfolded. It's sort of interesting, but a couple hours may not be enough time for anybody to do anything about it. Now, with this, we we're using human beings in a sense, not as random number generators, but as detectors of something.
+And I mean, this is all high speculation, of course. But I'm wondering whether some aspect of many people somehow got that, and they were sensing that something bad was coming up. So one of the implications of this is, in the in the Global Consciousness Project, we saw an effect that a couple of hours before the events unfolded. It's sort of interesting, but a couple hours may not be enough time for anybody to do anything about it. Now, with this, we're using human beings in a sense, not as random number generators, but as detectors of something.
 
 [01:37:21] Art Bell:  
 Right.

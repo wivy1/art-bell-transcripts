@@ -74,7 +74,7 @@ Yeah, I was wrong. It was thousands.
 Yeah, but you know, you said it was all over at ten, fifteen, or twenty somewhere in there.
 
 [00:09:27] The Amazing Kreskin:  
-I said I had to leave because the the documentary people needed to interview me, so I said my participation here is all over. Not everybody left.
+I said I had to leave because the documentary people needed to interview me, so I said my participation here is all over. Not everybody left.
 
 [00:09:38] Art Bell:  
 Let's. You sent me a press release today, or your people did.
@@ -352,7 +352,7 @@ Well, you know, I can only speak for the one species that I've come in contact w
 Save our butts.
 
 [00:30:40] Phillip H. Krapf:  
-And that's not that's really not why they've come. If you if you really read the book carefully, I mean, yeah, they're compassionate and they're generous and they're moral and ethical and they'd like to give us a hand up and welcome us, you know, into the intergalactic federation. They're trying to establish diplomatic relations, but when you come right down to it, what you get is a a species that's looking out for number one. Well, that's a little harsh. It's self-interest. They don't want an aggressive, warlike species going into space that would threaten the peace or threaten, you know, their planet, our planetary neighbors.
+And that's not that's really not why they've come. If you if you really read the book carefully, I mean, yeah, they're compassionate and they're generous and they're moral and ethical and they'd like to give us a hand up and welcome us, you know, into the intergalactic federation. They're trying to establish diplomatic relations, but when you come right down to it, what you get is a species that's looking out for number one. Well, that's a little harsh. It's self-interest. They don't want an aggressive, warlike species going into space that would threaten the peace or threaten, you know, their planet, our planetary neighbors.
 
 [00:31:17] Art Bell:  
 Well, if they're looking down on us generally, I mean, not just the immediate threat of the India-Pakistan war, but nuclear proliferation generally.
@@ -418,7 +418,7 @@ I don't think there's any. I don't think there's any any doubt about that. And a
 Oh, really?
 
 [00:35:29] Phillip H. Krapf:  
-Oh, yeah. From and I don't remember. I was talking to my publisher the other day. We were discussing this, and I said I don't remember if I put it in the book. I know I had it in my notes, but we had a discussion on this one time where they take a a real, real long view of people's religions. They have great respect for people's religions, and they themselves are religious, and they do not get involved in make any judgments whatsoever on how people worship, and I think if I remember the discussion, that one of the reasons they don't interfere is that they feel that God has a plan for every species, and that they they don't know what that plan is. They don't know what God's plan is. Let's say for the humans, whether we're supposed to, you know.
+Oh, yeah. From and I don't remember. I was talking to my publisher the other day. We were discussing this, and I said I don't remember if I put it in the book. I know I had it in my notes, but we had a discussion on this one time where they take a real, real long view of people's religions. They have great respect for people's religions, and they themselves are religious, and they do not get involved in make any judgments whatsoever on how people worship, and I think if I remember the discussion, that one of the reasons they don't interfere is that they feel that God has a plan for every species, and that they they don't know what that plan is. They don't know what God's plan is. Let's say for the humans, whether we're supposed to, you know.
 
 [00:36:33] Art Bell:  
 You cannot imagine how interesting that is. You're suggesting they they believe in a creative force.
@@ -484,7 +484,7 @@ Yeah, if we didn't incinerate ourselves and we got through this thing and we evo
 Listen.
 
 [00:40:26] Phillip H. Krapf:  
-Well, listen. Not just listen, but to to implement it. I guess.
+Well, listen. Not just listen, but to implement it. I guess.
 
 [00:40:30] Art Bell:  
 All right, on that thought, hold it for a moment. It is the top of the hour. We'll break and bring Phillip Krapf back for one more segment. I'm Art Bell from the High Desert. This is Coast to Coast AM.
@@ -502,7 +502,7 @@ Ah, good morning, everybody. How are you? My guest right now is Phillip Krapf, a
 Oh, thanks, Art.
 
 [00:43:18] Art Bell:  
-So you know, just so there are going to be some people out there that tonight, because of the new new affiliates and whatever, are hearing you for the the first time. Give us a real quick version of the original contact with Phil Krapf, the retired L.A. Times newspaper guy, huh? What happened? Just the real quick one.
+So you know, just so there are going to be some people out there that tonight, because of the new new affiliates and whatever, are hearing you for the first time. Give us a real quick version of the original contact with Phil Krapf, the retired L.A. Times newspaper guy, huh? What happened? Just the real quick one.
 
 [00:43:38] Phillip H. Krapf:  
 A real short version.
@@ -529,7 +529,7 @@ Yeah. Well, from my bedroom.
 Bedroom. Okay.
 
 [00:44:10] Phillip H. Krapf:  
-Right. And I was actually thought I was there for an examination, but because that's what most people reported. that they were there for. By the way, the only difference between me, or one of the few differences between me and most other people, is that I simply happen to have written about my experiences. Most most most other people haven't written books about their experiences, so there are thousands of others also. But anyway, I was found out. I was recruited to to help do a supporting role in an effort to establish diplomatic relations between aliens. That this species of aliens and us, and us, and the reason that they're doing that, they are now choosing now to do that is that this is this is the way they work. When they when a species is on the verge of going into deep space, it's at that point that they they make contact and they establish diplomatic relations. If they can, if they can't, then the the species doesn't go into space. They keep them isolated.
+Right. And I was actually thought I was there for an examination, but because that's what most people reported. that they were there for. By the way, the only difference between me, or one of the few differences between me and most other people, is that I simply happen to have written about my experiences. Most most most other people haven't written books about their experiences, so there are thousands of others also. But anyway, I was found out. I was recruited to help do a supporting role in an effort to establish diplomatic relations between aliens. That this species of aliens and us, and us, and the reason that they're doing that, they are now choosing now to do that is that this is this is the way they work. When they when a species is on the verge of going into deep space, it's at that point that they they make contact and they establish diplomatic relations. If they can, if they can't, then the the species doesn't go into space. They keep them isolated.
 
 [00:45:14] Art Bell:  
 Yeah, I think that's a very very very important piece of background in view of the message you know that we we just heard in the last half hour.
@@ -562,7 +562,7 @@ Not not true. Not true.
 Not prophecy. They simply said, basically reaffirmed what they were implied before. That look, if you people are going to get involved in this sort of thing, we're gonna we're just gonna pull away.
 
 [00:46:13] Art Bell:  
-Do you think that there is any chance that they would conclude that we are not indeed indeed not fit to be in space, deep space, and as we began as we would begin to take steps to go to deep space, after they've made their decision. They would have to physically, in some manner, prevent us from from leaving our little contaminated island here.
+Do you think that there is any chance that they would conclude that we are not indeed indeed not fit to be in space, deep space, and as we began as we would begin to take steps to go to deep space, after they've made their decision. They would have to physically, in some manner, prevent us from leaving our little contaminated island here.
 
 [00:46:42] Phillip H. Krapf:  
 Well, that's. I think they made that pretty clear. That's exactly what they do. They say if the species is going to pose a threat, if it's going to take weapons into space, if it's going to pose a threat to its interplanetary neighbors, it could pose a threat. That they simply don't allow it. Now they don't involve. They don't use weapons themselves, and they don't get involved in violence, and they don't hurt people. But they have ways of setting setting science back several hundred years if they have to. They they can do it. They they've demonstrated it to me. Well, at least told me how they how they did it, and it sounded it sounded reasonable. Yeah, I don't. Yeah, quite frankly, I don't think we're going into deep space unless we we pass muster and we do establish the diplomatic relations and we're accepted into the intergalactic community of of enlightened beings. And even then, there's a probationary
@@ -649,7 +649,7 @@ Well, I think yeah, I think they probably figured into it. Yeah, yeah. But they 
 What was this message, Phil? Yeah. A direct communiqué, do you think, to the ambassadors? In other words, giving them the or was that just for domestic total consumption. Do you think the ambassadors received specific instructions different from this?
 
 [00:53:26] Phillip H. Krapf:  
-I just can't say. I do know that they probably are more in contact with the aliens than I am. I got that indication before that they have more. You see, I've had difficulty in I've tried to establish communications and have not been very successful. And and when they want me to have information, somehow they seem to get it to me, and that's what has occurred in this in this situation here. Information has gotten to me. So there's as I say, there's this tenuous conduit that has kind of opened up, but I'm not actually exploiting it by saying, okay, I got I got the line open, you know. Now, quick, get in a whole bunch of questions and start, you know, engaging them in conversation and everything else. I I don't want to push it, so I just kind of wait because I know that the the conduit is open right now, tenuously. I don't expect it to last much longer, and and this this information came to me along that line, you know. So.
+I just can't say. I do know that they probably are more in contact with the aliens than I am. I got that indication before that they have more. You see, I've had difficulty in I've tried to establish communications and have not been very successful. And and when they want me to have information, somehow they seem to get it to me, and that's what has occurred in this in this situation here. Information has gotten to me. So there's as I say, there's this tenuous conduit that has kind of opened up, but I'm not actually exploiting it by saying, okay, I got I got the line open, you know. Now, quick, get in a whole bunch of questions and start, you know, engaging them in conversation and everything else. I I don't want to push it, so I just kind of wait because I know that the conduit is open right now, tenuously. I don't expect it to last much longer, and and this this information came to me along that line, you know. So.
 
 [00:54:35] Art Bell:  
 So this would be a rather sad event for the human race. Not only what would occur here on Earth, but the loss of the opportunity for contact now. Who knows? In their time, they might not come by for a few thousand or a million more years.

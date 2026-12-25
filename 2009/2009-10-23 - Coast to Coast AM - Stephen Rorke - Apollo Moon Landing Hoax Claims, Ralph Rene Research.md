@@ -265,7 +265,7 @@ Right.
 And we would also leave behind the reduction of intensity due to pollen, dust, humidity, and the thick layer of air itself. And so, quite in contrast, you know, we've got Rene Collins saying, you know, gee, we don't see them, but then we write about seeing them.
 
 [00:56:17] Art Bell:  
-I, I'm sorry. Who was answering that in what we just heard?
+I'm sorry. Who was answering that in what we just heard?
 
 [00:56:21] Stephen Rorke:  
 That was Armstrong and Collins. Armstrong first, Collins second.

@@ -218,7 +218,7 @@ Well, that's not only do I see one coming, but all the way back in 1994, and thi
 Yes.
 
 [00:27:03] Sean David Morton:  
-With something like the Bible code, and with my now having access to these some of the best experts in the world on this, the man who literally discovered it, we I can then call them and say, "All right, look, if I'm seeing this, because here's the problem: the right hand side of the brain, which is what gets the intuition, looks down the time stream, if you will, because of the nature of the fact that it's not constrained by time itself, it's very difficult for that part of the brain to actually tell time to get a time frame for an event. So when you can actually put a word or phrase or an event into the code, and then it comes out with a reasonable sentence that gives you a Hebraic year for when something is is going to happen, it's pretty stunning.
+With something like the Bible code, and with my now having access to these some of the best experts in the world on this, the man who literally discovered it, we I can then call them and say, "All right, look, if I'm seeing this, because here's the problem: the right hand side of the brain, which is what gets the intuition, looks down the time stream, if you will, because of the nature of the fact that it's not constrained by time itself, it's very difficult for that part of the brain to actually tell time to get a time frame for an event. So when you can actually put a word or phrase or an event into the code, and then it comes out with a reasonable sentence that gives you a Hebraic year for when something is going to happen, it's pretty stunning.
 
 [00:27:42] Art Bell:  
 All right, and so you see a biologic attack. You think smallpox on both New York and Israel,

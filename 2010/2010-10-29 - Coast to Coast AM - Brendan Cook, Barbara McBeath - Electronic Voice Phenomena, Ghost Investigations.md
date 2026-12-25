@@ -324,7 +324,7 @@ Yeah, yeah, I believe that's very well put.
 Could that be a kind of a purgatory?
 
 [00:30:34] Barbara McBeath:  
-Yes, very much. I-I would think it would be a real hell on earth being stuck here.
+Yes, very much. I would think it would be a real hell on earth being stuck here.
 
 [00:30:40] Brendan Cook:  
 And I, you know, I've always kind of wondered that if that is, you know, really the Christian version of purgatory, is that what we're recording? Then again, that's something I just-I don't know how you'd ever be able to answer that.

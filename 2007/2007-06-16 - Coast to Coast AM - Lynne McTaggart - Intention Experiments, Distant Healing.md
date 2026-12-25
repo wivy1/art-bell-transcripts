@@ -554,7 +554,7 @@ I take nothing away from what you're saying. I think what you're saying has meri
 And that's the reason why I mentioned it because someone explained to me recently that analog can record more information than digital can at this time, and so you got me thinking about what I do with my living, and I just wanted to know what your opinion was because I know that you've been around analog for so many years, and I'd like to know, are do you, is there, are there digital recordings that you enjoy?
 
 [00:39:19] Art Bell:  
-Yes, but but but they're at a much higher bit rate. What I what I'm trying to explain is that, for example, on a cell phone, the bit rate is so damn low because the space available for each phone conversation is so small, yeah, and the companies are so damn stingy with their bandwidth that it all sounds like crap.
+Yes, but they're at a much higher bit rate. What I what I'm trying to explain is that, for example, on a cell phone, the bit rate is so damn low because the space available for each phone conversation is so small, yeah, and the companies are so damn stingy with their bandwidth that it all sounds like crap.
 
 [00:39:38] Caller 8:  
 Yeah, I never like being on the cell phone too much, even though I'm on it every day because it seems so impersonal. I just the amount of information that you can hear alone is just so minimal. It's hard for me to have a real conversation on something unless I hear some kind of body in the actual conversation.
@@ -638,13 +638,13 @@ Right.
 And we had the meditators send intention in a zigzag effect. You know, ten minutes on, ten minutes off, and the scientists did not know when we were sending intention. It was over a six-hour period. We sent intention two of those six hours.
 
 [00:51:53] Art Bell:  
-Now, again, let me understand the the algae, the person, they were all stressed in one way or the other, and and so they gave off more of this measurable light.
+Now, again, let me understand the the algae, the person, they were all stressed in one way or the other, and so they gave off more of this measurable light.
 
 [00:52:06] Lynne McTaggart:  
 Exactly, and our intention was to lower it.
 
 [00:52:10] Art Bell:  
-To lower it. In other words, to to calm the plants or people.
+To lower it. In other words, to calm the plants or people.
 
 [00:52:15] Lynne McTaggart:  
 Exactly, exactly. Now, I have to say, Popp was very, very, very skeptical that this was going to work. He kept saying to me, "Listen, Lynne, this is a little bit strange," and so we did our intention. And as I say, they didn't know when we were sending it. And afterward, when he did all his calculations, and remember, his equipment can count it photon by photon, he found that there was a significant effect on all four targets. And he was he was blown away. And in fact, one of his scientists, who's been studying the effect of a healer in a room doing healing, found that it was a very similar effect in what happened to the light. That the light had changed in these all of these living things very similarly to the light, the kind of change that occurs when a healer is sending healing.
@@ -683,7 +683,7 @@ What he found, what he said, was there was a significant difference, and that th
 Okay, that's pretty remarkable.
 
 [00:56:11] Lynne McTaggart:  
-It was pretty remarkable when you think about. You know, we were 300 miles away, but then we decided we wanted to do this on a bigger scale, and that's really been the point of the intention experiments to try to to to to and to also take it out of the idea of experienced meditators. I had people who meditated for five years or more who were working with me, and so I wanted to look much more at, as I say, the threshold effect and real you know targets outside of of algae, and also looking at you know sort of working up.
+It was pretty remarkable when you think about. You know, we were 300 miles away, but then we decided we wanted to do this on a bigger scale, and that's really been the point of the intention experiments to try to to to to and to also take it out of the idea of experienced meditators. I had people who meditated for five years or more who were working with me, and so I wanted to look much more at, as I say, the threshold effect and real you know targets outside of algae, and also looking at you know sort of working up.
 
 [00:56:48] Art Bell:  
 Lynne, we are talking about the quantum world here, right?
@@ -713,7 +713,7 @@ Yeah, you don't know, and that's why we have to test it, and that's why I'm tryi
 Okay. Well, I presume you went on from algae.
 
 [00:58:53] Lynne McTaggart:  
-We went on from algae. I mean, we've gone up a step, and we. I decided to work with another lab. I mean, one of the things with our intention experiments is we don't want to just stay with one lab. We've got four or five scientists, you know. But besides Dr. Popp, Gary Schwartz, Dean Radin, Rupert Sheldrake, the biologist, Konstantin, Konstantin Korotkov, the physicist in Russia, and we're going to be using different labs and different targets, so that we, you know, we we get a sense that this is working and it's not just the anomalous results of one lab. But the next thing we started to do was I talked to Dr. Gary Schwartz, and he
+We went on from algae. I mean, we've gone up a step, and we. I decided to work with another lab. I mean, one of the things with our intention experiments is we don't want to just stay with one lab. We've got four or five scientists, you know. But besides Dr. Popp, Gary Schwartz, Dean Radin, Rupert Sheldrake, the biologist, Konstantin, Konstantin Korotkov, the physicist in Russia, and we're going to be using different labs and different targets, so that we, you know, we get a sense that this is working and it's not just the anomalous results of one lab. But the next thing we started to do was I talked to Dr. Gary Schwartz, and he
 
 [00:59:33] Art Bell:  
 Tell you what, hold that, hold that. We're at the bottom of the hour already. By the way, I was very sorry to hear PEAR at Princeton closed doors, but I guess they did as much as they could do. Lynne McTaggart, hold tight. We're talking this night about intention, maybe one of the most powerful, if not the most powerful, force in the world. Here I am, Lynne McTaggart, all the way from London, England. Her book is The Intention Experiment: Using Your Thoughts to Change Your Life and the World. Maybe that is what can be done with intention, and maybe we better hope so. Her experiment was what did she say, three or four hundred miles away in Germany. I I don't think distance is a factor, but that's an awfully good question one we'll ask in a moment. Well, all right. Lynne was about to describe the next experiment, but before that, you mentioned three hundred miles. Lynne, is there any indication at all that the number of miles, the distance, makes any difference at all?

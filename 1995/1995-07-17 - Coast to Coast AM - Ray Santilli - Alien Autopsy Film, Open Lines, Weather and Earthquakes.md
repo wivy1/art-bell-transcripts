@@ -1636,10 +1636,10 @@ Yeah.
 Anyway, what's on your mind?
 
 [01:44:03] Caller 23 (Christopher):  
-Okay, about a week ago when I called you, you were asking about how the roads up here don't heave in the wintertime. Well, we were
+Okay, about a week ago when I called you, you were asking about how the roads up here don't heave in the wintertime.
 
 [01:44:13] Art Bell:  
-Talking about the fact that the Alcan Highway, what used to be called the Alcan- Do they still call it the Alcan?
+Well, we were talking about the fact that the Alcan Highway, what used to be called the Alcan- Do they still call it the Alcan?
 
 [01:44:20] Caller 23 (Christopher):  
 No, they call it the Alaska Highway.

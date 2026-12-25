@@ -164,10 +164,10 @@ I'm sorry, seemed to be so bright, unaccountably bright, outgassing like crazy, 
 No, they really weren't quite saying that. The comet was definitely very active and very bright. In fact, unprecedentedly bright for a comet at that distance. Although we do occasionally see comets that have outbursts, which blow off material for some for reasons which we don't entirely understand yet. At that distance, there's there's one comet that travels around the sun in almost circular orbit between Jupiter and Saturn, and usually is a very dim object. But every once in a while, every once or twice a year or so, blows off material, brightens up for two or three weeks, and then fades kind of fades around again until six or eight months later when it blows again. So there was some thought that comet was actually something like this. Tom and I just happened to spy this thing when it was going through such an outburst like that, and of course it turns out it wasn't. The comet continued to brighten from that point. It didn't didn't fade away.
 
 [00:14:12] Art Bell:  
-So then we don't really fully understand the the physics behind what can cause that kind of an outburst that far away from an energy source that could cause it, huh?
+So then we don't really fully understand the physics behind what can cause that kind of an outburst that far away from an energy source that could cause it, huh?
 
 [00:14:23] Alan Hale:  
-Well, we, I mean, there there clearly are packets of volatile materials underneath the surfaces of these dirty snowballs, as it were. There was some question for a little while as to what was driving all this activity. We knew knew it couldn't be water. We know the the main constituent of a comet nucleus is water, and we're definitely too far out at that point part of the solar system for water to start sublimating. So there we had there was a question for a month or two exactly what was causing all the activity. Once some people were able to observe this with the appropriate radio telescopes, they're able to see the signatures of carbon monoxide, and carbon monoxide will sublimate at the temp the temperatures at which the comet was experiencing at that time.
+Well, we, I mean, there there clearly are packets of volatile materials underneath the surfaces of these dirty snowballs, as it were. There was some question for a little while as to what was driving all this activity. We knew knew it couldn't be water. We know the main constituent of a comet nucleus is water, and we're definitely too far out at that point part of the solar system for water to start sublimating. So there we had there was a question for a month or two exactly what was causing all the activity. Once some people were able to observe this with the appropriate radio telescopes, they're able to see the signatures of carbon monoxide, and carbon monoxide will sublimate at the temp the temperatures at which the comet was experiencing at that time.
 
 [00:15:03] Art Bell:  
 Ah,
@@ -197,7 +197,7 @@ The best guess we have right now. This was taken with Hubble Space Telescope ima
 Early on, early on when the comet was first discovered, they were coming up with some pretty big figures. I recall, over a hundred miles in diameter, and that still really could be.
 
 [00:16:44] Alan Hale:  
-Probably not. the I think the the Hubble data that we got from the fall of '95 that I was just referring to suggests an upper limit of about 70 kilometers.
+Probably not. the I think the Hubble data that we got from the fall of '95 that I was just referring to suggests an upper limit of about 70 kilometers.
 
 [00:16:54] Art Bell:  
 70 kilometers, still a big piece of ice.
@@ -284,7 +284,7 @@ Oh yes, there is.
 The comet is closest to the Earth on March 22nd and closest to the Sun on April 1st, which means that theoretically speaking, the comet should be brightest right around the end of this month, beginning of April.
 
 [00:23:56] Art Bell:  
-Which is the more important date: the the proximity to Earth or the proximity to the Sun.
+Which is the more important date: the proximity to Earth or the proximity to the Sun.
 
 [00:24:02] Alan Hale:  
 I don't really think there's either that's really more important than the other.
@@ -355,7 +355,7 @@ Yes, I'm seeing two tails myself.
 Oh, you are.
 
 [00:27:49] Alan Hale:  
-Yes, the tails are made of different substances. the The one tail is made of ionized gas. As the comet gets closer to the sun, the solar wind starts to ionize some of the molecules that are being blown off the nucleus. The solar wind blows that back, so you're seeing ions. It's kind of, in a way, it's almost like a neon sign that you're seeing, except different chemicals, different molecules. And that is the tail. It it's the dimmer of the tail, at least to the to the eye. It's the one that's kind of hangs straight. It's the one that's to the north, or if you're in the northern hemisphere, it's the one that's on the the left side and hanging straight.
+Yes, the tails are made of different substances. the The one tail is made of ionized gas. As the comet gets closer to the sun, the solar wind starts to ionize some of the molecules that are being blown off the nucleus. The solar wind blows that back, so you're seeing ions. It's kind of, in a way, it's almost like a neon sign that you're seeing, except different chemicals, different molecules. And that is the tail. It it's the dimmer of the tail, at least to the eye. It's the one that's kind of hangs straight. It's the one that's to the north, or if you're in the northern hemisphere, it's the one that's on the left side and hanging straight.
 
 [00:28:24] Art Bell:  
 Mm-hmm.
@@ -412,19 +412,19 @@ Yeah, there's that one that I call the lava lamp image. That's a real gorgeous i
 It really is. And is that what it is-the formation, the actual birth of stars? Do you believe that's what we're seeing?
 
 [00:34:37] Alan Hale:  
-Yes, it is what we're seeing. I mean, of course, the the star formation process is something which takes place over a period of tens of millions of years, and of course, we're here-you know-our existence rate is a very tiny fraction of that.
+Yes, it is what we're seeing. I mean, of course, the star formation process is something which takes place over a period of tens of millions of years, and of course, we're here-you know-our existence rate is a very tiny fraction of that.
 
 [00:34:50] Art Bell:  
 Yes.
 
 [00:34:51] Alan Hale:  
-So, and if we if we were able to come back and look at that exact same part of the sky five million years from now, we would see it looking quite a bit different. We'd see stars there that we don't really see right now because those stars will have formed, will started to blow some of their dust envelopes away, and so on. I mean, this again, this is a a process which, on our human timescales, takes an enormously long amount of time, although on an astronomical timescale, it's actually not that long.
+So, and if we if we were able to come back and look at that exact same part of the sky five million years from now, we would see it looking quite a bit different. We'd see stars there that we don't really see right now because those stars will have formed, will started to blow some of their dust envelopes away, and so on. I mean, this again, this is a process which, on our human timescales, takes an enormously long amount of time, although on an astronomical timescale, it's actually not that long.
 
 [00:35:19] Art Bell:  
-Doctor, in the universe, do you think it more likely that life is prolific or non-existent on on the scale that we have it here on Earth?
+Doctor, in the universe, do you think it more likely that life is prolific or non-existent on the scale that we have it here on Earth?
 
 [00:35:29] Alan Hale:  
-Okay, in a way, this is a matter of opinion because we have we have a sample of one to work with.
+Okay, in a way, this is a matter of opinion because we have a sample of one to work with.
 
 [00:35:34] Art Bell:  
 Yes.
@@ -442,7 +442,7 @@ Oh, that idea has been batted around occasionally. I don't think there's a lot o
 Right.
 
 [00:37:02] Alan Hale:  
-We know that the Earth has a fair amount of water, and we know that the Earth was formed by the the colliding of these chunks that I was referring to a few minutes ago over a period of tens to hundreds of millions of years. And of course, during millions of years, but that have elapsed since its formation, we know that comets have hit it, and the comets have delivered water. They must have delivered water since that's what they're made of to the Earth, so it is very possible that at least some amount of the Earth's water that we have right now is due to cometary impacts over its history.
+We know that the Earth has a fair amount of water, and we know that the Earth was formed by the colliding of these chunks that I was referring to a few minutes ago over a period of tens to hundreds of millions of years. And of course, during millions of years, but that have elapsed since its formation, we know that comets have hit it, and the comets have delivered water. They must have delivered water since that's what they're made of to the Earth, so it is very possible that at least some amount of the Earth's water that we have right now is due to cometary impacts over its history.
 
 [00:37:39] Art Bell:  
 Is there any other way you can imagine that there what there there appears to be water on the Moon?
@@ -1174,7 +1174,7 @@ Yeah, and the comet will be in the evening sky, although fairly low. But the oth
 Right.
 
 [01:26:18] Alan Hale:  
-Everything, but here we'll get a brief respite while the the moon is in eclipse.
+Everything, but here we'll get a brief respite while the moon is in eclipse.
 
 [01:26:22] Art Bell:  
 So it'll be a doubly good reason to go out and take a look, see.
@@ -1354,7 +1354,7 @@ I can do that right now while we're talking. So.
 All right. you know, you sort of stopped when you got toward the end there, and you said, "I wrote about what this comment means to me." So that sounds like an awfully good question. Phones, I'm coming to you in a second. Hold tight. The question is, Doctor. You know, on a personal level, what what does this mean to you?
 
 [01:35:59] Alan Hale:  
-It's given me a chance to to actually make a career out of science. I guess if I could put it in a nutshell. I think we talked about this a little bit earlier. That I was one of those who was inspired by Apollo and so on to go pursue a career in science. And there were quite a few of us in our generation that were inspired to do just that. And so we went through all the the rigors of college and majoring in one of the sciences and going through graduate school. And let me tell you, graduate school is no picnic. It's a definitely a lot of work.
+It's given me a chance to actually make a career out of science. I guess if I could put it in a nutshell. I think we talked about this a little bit earlier. That I was one of those who was inspired by Apollo and so on to go pursue a career in science. And there were quite a few of us in our generation that were inspired to do just that. And so we went through all the rigors of college and majoring in one of the sciences and going through graduate school. And let me tell you, graduate school is no picnic. It's a definitely a lot of work.
 
 [01:36:33] Art Bell:  
 If if this turns out to be your legacy, and we'll all end up with some sort of legacy, whatever we're remembered for, it wouldn't be that bad, would it?
@@ -1387,7 +1387,7 @@ Well, here let me tell you my situation. I've been in electronics, microwave all
 Somewhat. I mean, I can only offer a perspective on astronomy. I guess astronomy is actually one place where the the amateur, as it were, can make contributions. I mean, we do have CCDs available these days, and there are actually quite a few amateur astronomers are making quite a few good contributions and discoveries. I can't really speak from for some of the other sciences.
 
 [01:39:08] Art Bell:  
-So you would encourage somebody to become an amateur astronomer, but not not necessarily pursue a a full career in in science.
+So you would encourage somebody to become an amateur astronomer, but not not necessarily pursue a full career in science.
 
 [01:39:15] Alan Hale:  
 I would love to be able to do that, but with the employment prospects currently being what they are, no, I cannot.
@@ -1399,7 +1399,7 @@ God, that's sad.
 Yeah, so that's kind of why I went and formed this organization. To I wanted to have a career in science, and by golly, I'm going to have one one way or another.
 
 [01:39:32] Art Bell:  
-Well, so in in a lot of ways, you've got a lot to thank this comet for.
+Well, so in a lot of ways, you've got a lot to thank this comet for.
 
 [01:39:36] Alan Hale:  
 Absolutely.
@@ -1588,7 +1588,7 @@ For space research.
 For space research. Is there a web page involved?
 
 [01:50:40] Alan Hale:  
-We are just putting one together. I actually have a colleague of mine in Memphis who has put up a a very temporary one. It's very much under construction right now.
+We are just putting one together. I actually have a colleague of mine in Memphis who has put up a very temporary one. It's very much under construction right now.
 
 [01:50:50] Art Bell:  
 Okay.
@@ -1642,7 +1642,7 @@ Thirty or forty seconds. You start getting much longer than that. You start to g
 All right. Well, oh, that's a really good tip. All right. First,
 
 [01:52:09] Alan Hale:  
-If I may, in in my book, I've got some examples of some comet photographs I've taken that way.
+If I may, in my book, I've got some examples of some comet photographs I've taken that way.
 
 [01:52:14] Art Bell:  
 Okay.

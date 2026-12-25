@@ -28,7 +28,7 @@ Really? Is it going to be? You say somebody now? Is it going to be a shuttle? Do
 I would, my prediction is, it's just going to be an individual on a spacewalk working on something. I don't know if it's going to be NASA in particular or one of the organizations that's involved with NASA. But my prediction is that there's going to be somebody that is going to have some sort of accident. They're either let go, drifted away from the space station, read Read it out. They recover them. I don't know, but that's that's my prediction.
 
 [00:14:19] Art Bell:  
-All right. It is now officially recorded as prediction number one. NASA loses somebody. All right. Thank you very much for the call and and take care. That's an interesting way to begin. And I guess that certainly is possible. I know the astronauts wear kind of little backpacks, and if they were to drift away from the shuttle, unless it was too far and too fast, they could get back. But there would be a million ways to die in space, where, as they say, nobody can hear you scream. Wild card line, Billy in California, you are on the air.
+All right. It is now officially recorded as prediction number one. NASA loses somebody. All right. Thank you very much for the call and take care. That's an interesting way to begin. And I guess that certainly is possible. I know the astronauts wear kind of little backpacks, and if they were to drift away from the shuttle, unless it was too far and too fast, they could get back. But there would be a million ways to die in space, where, as they say, nobody can hear you scream. Wild card line, Billy in California, you are on the air.
 
 [00:15:03] Caller 2 (Billy):  
 Hello, Art. You know when you-I got tears coming my eyes when you told the story about the little cat. I had known that an earthquake was going to hit the Philippines and was going to black everything out before it happened.
@@ -975,7 +975,7 @@ Are you sure that you don't own swampland in Florida and you're trying to drive 
 I haven't purchased it yet. I'm buying real estate in San Antonio because it's dirt cheap. But swampland in Florida is unfortunately owned by parks mostly. But if someone knows how to do it, I'd certainly like to profit from it. Also, submarines will go out to the seas and harness energy that way too.
 
 [01:24:28] Art Bell:  
-No, no, no, no. That's another prediction. I can only take one. Drew, thank you very much for the call and and take care. That's that's a rule. One prediction per caller. Well, price of oil probably will go back up. I don't know that swampland will go up. Wasn't there an old joke about swampland in Florida, some sort? First time caller line, Jason in the High Desert. Hi.
+No, no, no, no. That's another prediction. I can only take one. Drew, thank you very much for the call and take care. That's a rule. One prediction per caller. Well, price of oil probably will go back up. I don't know that swampland will go up. Wasn't there an old joke about swampland in Florida, some sort? First time caller line, Jason in the High Desert. Hi.
 
 [01:24:55] Caller 25 (Jason):  
 Hi, Art. Can you hear me? Okay.
