@@ -338,7 +338,13 @@ Yeah, that's what I'm hearing. It's pretty awful what's going on down there, and
 If we just had some palm trees, you could think you were in sunny Southern California.
 
 [00:30:28] Art Bell:  
-Thanks for the call. You mean smoggy Southern California? Yeah. Weird. West of the Rockies, you're on the air. Hi.
+Thanks for the call. You mean smoggy Southern California?
+
+[00:30:31] Caller 5 (Kansas Corn-servative):  
+Yeah.
+
+[00:30:33] Art Bell:  
+Weird. West of the Rockies, you're on the air. Hi.
 
 [00:30:38] Caller 6:  
 Hi. Hey, why don't we put Steve Benson down that hole?

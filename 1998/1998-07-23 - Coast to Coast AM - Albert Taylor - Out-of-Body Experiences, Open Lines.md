@@ -1442,7 +1442,19 @@ Like sleep patterns.
 Yeah, yeah. To interrupt it, right? To break it up into two parts, so that you sleep four hours, wake up, and then stay up for maybe two hours, then sleep an additional four. What that does is that brings you back to consciousness, so that when you go back to sleep, the body will quickly fall asleep. Generally, if you do relaxation or something like that, and the consciousness has a better chance of sticking around and being conscious instead of drifting off into a REM state. So that's the one I recommend most often is the interrupted sleep technique because I get a lot of feedback where people are able to achieve an out of body experience from it from because of it.
 
 [01:48:06] Caller 18 (Sam):  
-I see. Well, I was I'm just totally fascinated by this. I'm it. I was wondering, have you ever experienced the as you hear you've probably heard so many times the light at the end of the tunnel type? Oh yeah. Oh, you have. Oh yeah. Okay.
+I see. Well, I was I'm just totally fascinated by this. I'm it. I was wondering, have you ever experienced the as you hear you've probably heard so many times the light at the end of the tunnel type?
+
+[01:48:20] Albert Taylor:  
+Oh yeah.
+
+[01:48:20] Caller 18 (Sam):  
+Oh, you have.
+
+[01:48:21] Albert Taylor:  
+Oh yeah.
+
+[01:48:22] Caller 18 (Sam):  
+Okay.
 
 [01:48:22] Albert Taylor:  
 Oh yeah, and that's see that that's something that really goes you know, and people ask what how do you know the difference between this and a dream and things like that, right? Right. And how do you know that's as dead as you get and things like that? Well, the thing is, is that through the out of body experience, you can have encounters with the light that these that people who have near death experiences talk about. You can matter of fact, not just an encounter. You can actually understand who and what that light really is.
