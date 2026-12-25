@@ -2707,7 +2707,7 @@ And
 All right, the only point I was trying to prove is that truckers are not stereotyped, and because you present something called a truckers network doesn't automatically mean truckers are going to go and listen to it.
 
 [02:26:16] Caller 21 (Lonnie):  
-No, that's ridiculous. You know, most of these people that put these these networks together are ex-truckers, probably themselves, and you know they're from a different age. Most of your truck stops are owned by ex-truckers who are you know
+No, that's ridiculous. You know, most of these people that put these networks together are ex-truckers, probably themselves, and you know they're from a different age. Most of your truck stops are owned by ex-truckers who are you know
 
 [02:26:30] Art Bell:  
 Sure
@@ -2854,13 +2854,13 @@ And the time passes quickly.
 Yes, it does.
 
 [02:30:28] Art Bell:  
-Uh huh. I I hear you. When I've done a lot of cross country driving and talk radio has kept me company, so I know.
+Uh huh. I hear you. When I've done a lot of cross country driving and talk radio has kept me company, so I know.
 
 [02:30:35] Caller 25:  
 Yeah.
 
 [02:30:35] Art Bell:  
-It's just that you know these these truckers networks are trying to sell the broadcasting industry on the fact that because they put a truckers network on, that's what the truckers are going to listen to.
+It's just that you know these truckers networks are trying to sell the broadcasting industry on the fact that because they put a truckers network on, that's what the truckers are going to listen to.
 
 [02:30:47] Caller 25:  
 No,
