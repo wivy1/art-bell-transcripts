@@ -1124,7 +1124,7 @@ Oh.
 That was taken in 1967. Yes. And is a view out of an airplane cockpit window.
 
 [01:16:34] Art Bell:  
-Would you Would you turn down your radio, please?
+Would you turn down your radio, please?
 
 [01:16:36] Caller 23:  
 Okay.
@@ -1209,13 +1209,13 @@ And like I said, I called and I talked, and she she was vehement about it. This
 Well, she is wrong.
 
 [01:19:28] Caller 24:  
-Thank you, thank you. Also, that the oh yeah, the the unsolved mysteries had the Chupacabra goat sucker thing on again there tonight.
+Thank you, thank you. Also, that the oh yeah, the unsolved mysteries had the Chupacabra goat sucker thing on again there tonight.
 
 [01:19:38] Art Bell:  
 That's right. What did you think?
 
 [01:19:40] Caller 24:  
-Well, actually, I'm not. I wouldn't be surprised. You know, with the with all the footage I've seen, I'm going on 40 years old here, and with all the footage I've seen and this and that with the with the Yeti, the the Sasquatch, the I have the Pleistocene sort theory of the Loch Ness, the the giant squids, etc. I have no problem with that. We've got things far beyond to be concerned about that. But the new movie coming out. Matter of fact, you mentioned someone asked you a while back your favorite science fiction movies. I'm sure you have seen the The Day the Earth Stood Still, 1951. Long
+Well, actually, I'm not. I wouldn't be surprised. You know, with the with all the footage I've seen, I'm going on 40 years old here, and with all the footage I've seen and this and that with the Yeti, the Sasquatch, the I have the Pleistocene sort theory of the Loch Ness, the giant squids, etc. I have no problem with that. We've got things far beyond to be concerned about that. But the new movie coming out. Matter of fact, you mentioned someone asked you a while back your favorite science fiction movies. I'm sure you have seen the The Day the Earth Stood Still, 1951. Long
 
 [01:20:18] Art Bell:  
 Ago.
@@ -1242,7 +1242,7 @@ Everything you're going to see in Independence Day, sir, is absolutely true.
 Oh, let's see. Well, okay, yeah. Matter of fact, a couple of questions there for the Doctor Mitchell. There, if he comes.
 
 [01:20:51] Art Bell:  
-Yes, let's let's try that.
+Yes, let's try that.
 
 [01:20:53] Caller 24:  
 Is it the well the Nazca Plain in Peru? That seems rather obvious.
@@ -1251,7 +1251,7 @@ Is it the well the Nazca Plain in Peru? That seems rather obvious.
 The what?
 
 [01:21:00] Caller 24:  
-The Nazca Plain in Peru, with all the the lines and the.
+The Nazca Plain in Peru, with all the lines and the.
 
 [01:21:04] Art Bell:  
 Oh yes, yes, yes, yes.
@@ -1281,7 +1281,7 @@ Hi, I'd like to talk to you about the Brookings report.
 Okay.
 
 [01:26:00] Caller 25 (Mike):  
-I have a problem with with your view in that we wouldn't be able to handle it, or at least the majority of people in the United States wouldn't be able to handle it.
+I have a problem with your view in that we wouldn't be able to handle it, or at least the majority of people in the United States wouldn't be able to handle it.
 
 [01:26:11] Art Bell:  
 Well, I didn't say that they couldn't. I said some people clearly would not be able to handle it. Do you challenge that?
@@ -1338,10 +1338,10 @@ All right. Well, most people today, because all of this occurred so long ago, ha
 That's true.
 
 [01:31:30] Art Bell:  
-Of course. And would would you say, to the best of your knowledge, that Apollo 13, minus a little bit of dramatic license, was fairly correct?
+Of course. And would you say, to the best of your knowledge, that Apollo 13, minus a little bit of dramatic license, was fairly correct?
 
 [01:31:39] Edgar Mitchell:  
-Oh yes, there was very little dramatic license in Apollo in the movie Apollo 13. Yet they did a marvelous job of keeping it right on track and very, very true to true to actually what happened.
+Oh yes, there was very little dramatic license in Apollo in the movie Apollo 13. Yet they did a marvelous job of keeping it right on track and very, very true to actually what happened.
 
 [01:31:53] Art Bell:  
 All right, bearing that in mind, and with a lot of people who've seen 13, the movie, going on 14 must have been a bit of even though I'm sure by then you were all locked into it and ready. Still, in the back of your mind, with Apollo 13 just having occurred, you must have worried that a similar thing could have occurred.
@@ -1470,7 +1470,7 @@ A lot of people thought the early Apollo missions might, you know, when the LM c
 Well, there was a great deal of moon dust. It just turned out it was, it compacted very nicely, and the big pads we had on the on the bottom of the of the struts cushioned it very nicely, and we didn't sink in.
 
 [01:40:37] Art Bell:  
-All right. Let me try this one on you. It's a fax. I have several. Regarding your appearance on Dateline, NBC's Dateline, a few minutes into the interview, if you had missed it, you would have missed the commentator's remark that Dr. Mitchell returned from the moon with a couple of secrets. So, if he's unable or unwilling to corroborate Richard C. Hoagland's work-and we'll get to that later-I'd like to know if it's true that there are some secrets. Is there-is there anything, any secret that that you learned that you still are unable to discuss?
+All right. Let me try this one on you. It's a fax. I have several. Regarding your appearance on Dateline, NBC's Dateline, a few minutes into the interview, if you had missed it, you would have missed the commentator's remark that Dr. Mitchell returned from the moon with a couple of secrets. So, if he's unable or unwilling to corroborate Richard C. Hoagland's work-and we'll get to that later-I'd like to know if it's true that there are some secrets. Is there-is there anything, any secret that you learned that you still are unable to discuss?
 
 [01:41:10] Edgar Mitchell:  
 Absolutely not. No, the secrets he was referring to was a little teaser for the fact that I did that ESP experiment, telepathy experiment. But there, I have no classified information or Information I can't talk about. Talked about everything I know to talk about regarding the flight.
@@ -1640,13 +1640,13 @@ It's energy that's all around us,
 All around us, everywhere, and is the fundamental fluctuation that's left over. If you were to reduce space to well, space is zero degrees Celsius. It's the quantum fluctuations that remain at zero degrees Celsius. Or you can also say it's the source of the Big Bang. It was there, and the Big Bang arose out of the zero point field.
 
 [01:58:26] Art Bell:  
-Does it seem likely to you, Doctor, that a that the Big Bang is the is the correct theory?
+Does it seem likely to you, Doctor, that a that the Big Bang is the correct theory?
 
 [01:58:35] Edgar Mitchell:  
 Well, all the evidence it gets stronger and stronger and stronger the more you look at it. That there's something like the Big Bang. The problem is not with the Big Bang itself; it's with what happens in the first few nanoseconds of the event, and defining precisely what happens at each instant. And they're narrowing in on that. But something close to the way the current standard description of the Big Bang did take place.
 
 [01:59:03] Art Bell:  
-If if it's the Big Bang or some modification of the Big Bang, then doesn't it follow that if Roswell really occurred, if there really was a crash at Roswell, or there have been others, or there are others to visit, that any materials gathered would likely, frankly, be very much like the materials we have here on Earth. In other words, all Material sourced from a common,
+If it's the Big Bang or some modification of the Big Bang, then doesn't it follow that if Roswell really occurred, if there really was a crash at Roswell, or there have been others, or there are others to visit, that any materials gathered would likely, frankly, be very much like the materials we have here on Earth. In other words, all Material sourced from a common,
 
 [01:59:29] Edgar Mitchell:  
 The the in my own book, I discuss this at considerable length. What really comes out of it is that the Big Bang tells us that all matter is interconnected in some way, and this comes out of an experiment only twelve years ago called the Aspect experiment, or more formally Bell's theorem, which has been tested and proven to be correct. That matter once in connection or correlated with each other remains correlated in some sense, and I trace this up to being responsible for what we experience as our inner experience. Non-locality is the correct term, and we experience our ESP, our intuition, our creativity, as a result of that very fundamental physical relationship that that exists in nature, and it's always existed in nature, and it's responsible for us having our inner experience the way we have them.
@@ -1712,7 +1712,7 @@ I would have thought there would have been at least some private secret code wor
 Nope. It was considered, as far as I'm concerned, considered such a remote event that it wasn't even discussed. Now, did any of us individually think about it? Sure, and say, well, that would have been curious. That would have been nice.
 
 [02:08:16] Art Bell:  
-All right, you've got a very, very unusual offer for everybody, and you're going to be inundated. Your book, The Way of the Explorer. You're willing to actually Autograph, autograph versions for people, and even dedicate them. Is that correct?
+All right, you've got a very, very unusual offer for everybody, and you're going to be inundated. Your book, The Way of the Explorer. You're willing to actually autograph versions for people, and even dedicate them. Is that correct?
 
 [02:08:33] Edgar Mitchell:  
 Sure, sure.
@@ -1721,7 +1721,7 @@ Sure, sure.
 Really?
 
 [02:08:34] Edgar Mitchell:  
-Give me their name. The name I'll dedicate to the person that that sends me sends the money in.
+Give me their name. The name I'll dedicate to the person that sends me sends the money in.
 
 [02:08:41] Art Bell:  
 All right, it's thirty-five bucks, right?
@@ -1769,7 +1769,7 @@ Sitchin. Zech Sitchin. Thank you. That says, well, maybe they intervened along t
 Ah, interesting.
 
 [02:11:01] Edgar Mitchell:  
-By by the way, you know, we're also considering doing quite a bit of film work with us. I'm associated with North Tower Films out in California.
+By the way, you know, we're also considering doing quite a bit of film work with us. I'm associated with North Tower Films out in California.
 
 [02:11:12] Art Bell:  
 Really?
@@ -1799,7 +1799,7 @@ Oh, it's Robert Watts as a producer.
 Oh.
 
 [02:11:58] Edgar Mitchell:  
-One of the producers, he does a marvelous job. He also did the Indiana Jones series and Star Wars trilogy. He was involved with all of that, so he's a marvelous producer that helped to do some of our work. And we're trying to do some of this work around what's coming out of this this new approach to science and to mystical approaches.
+One of the producers, he does a marvelous job. He also did the Indiana Jones series and Star Wars trilogy. He was involved with all of that, so he's a marvelous producer that helped to do some of our work. And we're trying to do some of this work around what's coming out of this new approach to science and to mystical approaches.
 
 [02:12:20] Art Bell:  
 Well, there there is certainly a lot suddenly happening. Your statements, those that are going to be interestingly made May seventh, which is the date your book is coming out, I know by by Gordon Cooper, on Paranormal Borderline, apparently some incredible statements coming. I don't have a full text, but the people that do have told me they're amazing statements, and a lot of people would say the things you have said, that Gordon Cooper will say, and others, are all leading up to something. That it's a slow sort of preparation. That's the way people feel, and that motion pictures are adding to that. You know, Independence Day coming up, the big movie, the whole thing. That all of this is leading to a sort of crescendo of information when there'll be some big revelation. Do you think that may be?
@@ -1844,7 +1844,7 @@ It certainly causes you to become far to ask questions in a different way, and m
 A lot of people have asked this, and I've always wanted to. A lot of people, doctor, who went to space, went to the moon, or even in the early Mercury program, have had terribly troubling lives: broken marriages, drug or alcohol problems, just generally have had trouble. But I would guess, and this is just my guess, that that's true of a lot of test pilots too. People who live on the edge, one way or the other, is that the answer to you?
 
 [02:19:44] Edgar Mitchell:  
-That's largely true. I think the the NASA program itself, in the early days, we had very high family problems just because of the intensity, the dedication. This idea of going to the moon back in the '60s was so exciting, and people were so dedicated that the men and women, mostly men in those days, focused on their jobs, and families came second. And that's just not the way you keep a family together. And as a result, we had our casualties. And I think the timbre of the times, as we see in American society in general these times, that we're undergoing a transition, and it has been very difficult on the families themselves. But it's just a part of the times, I believe, and the intensity of this very marvelous program we were a part of.
+That's largely true. I think the NASA program itself, in the early days, we had very high family problems just because of the intensity, the dedication. This idea of going to the moon back in the '60s was so exciting, and people were so dedicated that the men and women, mostly men in those days, focused on their jobs, and families came second. And that's just not the way you keep a family together. And as a result, we had our casualties. And I think the timbre of the times, as we see in American society in general these times, that we're undergoing a transition, and it has been very difficult on the families themselves. But it's just a part of the times, I believe, and the intensity of this very marvelous program we were a part of.
 
 [02:20:40] Art Bell:  
 I want to dispel another rumor, or it's actually more than that. Flying around on the internet, this great new information resource we have, there are all these texts. There are a lot of texts of supposed astronaut communications intercepted by amateur radio operators during blackout times about things they saw, most amazing things.
@@ -1862,10 +1862,10 @@ Well, I can't without analyzing them individually. I can't say they're all balon
 Mm-hmm. You and Gordon Cooper and others are probably considered within the astronaut corps to be kind of out on the edge yourself. Are you not?
 
 [02:21:23] Edgar Mitchell:  
-In in some ways, yeah.
+In some ways, yeah.
 
 [02:21:27] Art Bell:  
-Do you do you expect others to come forward and say the kind of things that you've been saying?
+Do you expect others to come forward and say the kind of things that you've been saying?
 
 [02:21:32] Edgar Mitchell:  
 Well, they have been. Some of them have, perhaps a little more guardedly. I've kind of made it my business for the last quite a few years to look very carefully, very critically at many of these frontier concepts to see what validity they had, and we're finding many of them have a certain amount of validity. And as they have validity, you start to find ways to bring them into the body of our knowledge, and when you're a pioneer in that way, as I try to be, yes, you invite criticism. You invite the wise nods and the shaking of heads and so forth. Yes, but that just goes with the territory of being an explorer.
@@ -1877,13 +1877,13 @@ It does. Neil Armstrong is a good example. I can't give you the exact quote, but
 Yeah, and that's quite true.
 
 [02:22:29] Art Bell:  
-Well, that implies that implies a knowledge, though, that he has, that he can't quite fully, or is not willing to quite fully articulate. Sort of a tease.
+Well, that implies a knowledge, though, that he has, that he can't quite fully, or is not willing to quite fully articulate. Sort of a tease.
 
 [02:22:40] Edgar Mitchell:  
 It's probably more not quite able to articulate. I have had exactly that same problem of trying to explain what is the ineffable, and that that has always been the problem between science and our mystical experience. Science wants things precise, well defined, and with exquisite precision. But most of our human experience doesn't have that precision. It has. It's what we feel. It is our reaction to an environment, and there aren't words to properly describe it. If it were, then it wouldn't be such a mystical experience.
 
 [02:23:27] Art Bell:  
-All right. Well, you you have had the ultimate physical experience, the science experience of going to the moon. Do you think the ultimate answers that man seeks are going to be found in the hard sciences, or do you think that we will have to turn inward to find those answers?
+All right. Well, you have had the ultimate physical experience, the science experience of going to the moon. Do you think the ultimate answers that man seeks are going to be found in the hard sciences, or do you think that we will have to turn inward to find those answers?
 
 [02:23:42] Edgar Mitchell:  
 Science has to modify itself, and it's all centered around one concept. It's the first person experience. Each one of us lives in our skin. Each one of us has an inner experience. That's the only experience we have. Science is concerned with describing that from the third person or objective point of view, and unfortunately, you cannot describe all first person point of view from the third person point of view. That is where science breaks down, and the the religious, our cultural, our subjective experience is all that each of us really has. That is the basis of our existence, and bringing science into understanding how to better deal with the personal, subjective inner experience is what my studies have all been about, and that is really where the dividing line is here.
@@ -1970,7 +1970,7 @@ Yep. And you see this illustrates what I'm talking about in our evolutionary pat
 All right, there are many who have prophets, people who claim to see. You mentioned earthquakes. Gordon Michael Scallion, he's a fellow I work with, brilliant guy. Others who see great earth changes coming, great great earthquakes coming, and indeed I look at our society right now. We're dealing with the story this morning of a six-year-old who may have or is alleged to have planned the murder of a 30-day-old child. This sort of thing, events socially, economically, politically, seem to be in rapid deterioration and events appear to be quickening. Geologic events as well. Have you looked at that?
 
 [02:30:17] Edgar Mitchell:  
-Well, yes, I have, and I describe part of this in the book. I don't know that geologic events are accelerating, but certainly, well, in the sense that weather events, if they're influenced by the ozone layer, if they're influenced by the the global warming, the greenhouse effect, those can be traced to human activity. And if we can trace it to human activity, then yes, it's accelerating because every measure of human activity has a period of doubling now that is less than a human lifetime, and it's the first time that's happened in all human history.
+Well, yes, I have, and I describe part of this in the book. I don't know that geologic events are accelerating, but certainly, well, in the sense that weather events, if they're influenced by the ozone layer, if they're influenced by the global warming, the greenhouse effect, those can be traced to human activity. And if we can trace it to human activity, then yes, it's accelerating because every measure of human activity has a period of doubling now that is less than a human lifetime, and it's the first time that's happened in all human history.
 
 [02:30:53] Art Bell:  
 Exactly.
@@ -1979,7 +1979,7 @@ Exactly.
 So it's bringing. It's what I'm saying, it's bringing all of these events are coming under human control, and it's because we're so numerous, our technology is so powerful, and it requires us now to rethink this whole issue of who are we, how did we get here, what's our future, where are we going, why and how.
 
 [02:31:15] Art Bell:  
-Well, whether you believe in a creator or you believe that our Earth is reacting to what is being done to it, there are a lot of people who believe, and I may be one of them, that the Earth is in fact, in some way, maybe perhaps just some natural way, reacting to to our presence or the changes we're bringing to Earth.
+Well, whether you believe in a creator or you believe that our Earth is reacting to what is being done to it, there are a lot of people who believe, and I may be one of them, that the Earth is in fact, in some way, maybe perhaps just some natural way, reacting to our presence or the changes we're bringing to Earth.
 
 [02:31:36] Edgar Mitchell:  
 Well, I happen to be one of them too.
@@ -2011,7 +2011,7 @@ So we should be watching these indicator species, these - very, very carefully, 
 As we take down the forests, the rainforest, and as we venture into places we've never been before, we seem to be getting more ebolas, more mad cow diseases, more viruses that we can't explain and can't deal with. More of the same thing, Doctor.
 
 [02:33:31] Edgar Mitchell:  
-More of the same thing. Nature has a way, and I think my model that I present in this book goes a long way toward helping us understand how this takes place. And essentially, nature is an an evolving intelligent organism. We don't think of it as an organism due to our scientific history. We think of it as inanimate particles.
+More of the same thing. Nature has a way, and I think my model that I present in this book goes a long way toward helping us understand how this takes place. And essentially, nature is an evolving intelligent organism. We don't think of it as an organism due to our scientific history. We think of it as inanimate particles.
 
 [02:33:55] Art Bell:  
 That's right.

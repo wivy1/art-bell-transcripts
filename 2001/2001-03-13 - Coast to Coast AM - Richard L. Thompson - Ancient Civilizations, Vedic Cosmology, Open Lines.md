@@ -505,7 +505,7 @@ Oh yes.
 Well, Schwaller de Lubicz was the person who first pointed out the erosion marks on the Sphinx, and John Anthony West picked up on that and, of course, investigated it further. So, Schwaller de Lubicz lived in Egypt for a long time, and he made lots of measurements of the different monuments there. And he's written extensively on that subject. But basically, what he found was that the units of measurement were, as others have also claimed, based on accurate earth measurements.
 
 [00:53:36] Art Bell:  
-Oh, okay. Let's nail that one down. You say here the Egyptians not only knew the diameter of the Earth, but they also knew the magnitude of the Earth's equatorial bulge, which is not easy to measure even today. I mean, how, in God's name, I guess I'll say that, could they, could they possibly have known the diameter of the Earth? How could the Egyptians possibly have known? There's no way they could have known, and yet you're saying they knew.
+Oh, okay. Let's nail that one down. You say here the Egyptians not only knew the diameter of the Earth, but they also knew the magnitude of the Earth's equatorial bulge, which is not easy to measure even today. I mean, how, in God's name, I guess I'll say that, could they possibly have known the diameter of the Earth? How could the Egyptians possibly have known? There's no way they could have known, and yet you're saying they knew.
 
 [00:54:09] Richard L. Thompson:  
 Well, the just to say why would you say that they knew? Well, I'll give you an example from Schwaller de Lubicz. This illustrates the kind of thing that you're dealing with. So he was measuring this temple at Luxor, as a matter of fact. Okay, there's this big room inside the temple, oriented north south. So you measure the northern wall of the temple, and you find that it's 12 fathoms. Now a fathom, of course that's the English word for it. In terms of body parts, if you stretch your arms out, that's the distance from one fingertip to the other. But again, that had an exact definition. It turns out that the fathom is 1/1,000 of a minute of latitude. So, using modern figures for latitude, and taking 1/1,000 of that for the fathom, you find that the northern wall of the- of this room in the temple is 12 fathoms, and the southern wall, the length is 12 fathoms.
@@ -803,7 +803,7 @@ That is good. I mean, it really-that's absolutely true. You could not have talke
 No, and now we have outlets for talking about it, such as your show.
 
 [01:19:26] Art Bell:  
-We do. That's true. Although I, I, it's been a little strange here lately, frankly. But yes, we do have outlets to talk about this sort of thing. So, what you really are saying is that everything we thought might be true about, about how man progressed might be all wet, all wrong.
+We do. That's true. Although I, it's been a little strange here lately, frankly. But yes, we do have outlets to talk about this sort of thing. So, what you really are saying is that everything we thought might be true about how man progressed might be all wet, all wrong.
 
 [01:19:49] Richard L. Thompson:  
 Well, there might be a few things to learn about it. Let me mention another far-out story.
@@ -1131,7 +1131,7 @@ Right for his chariot.
 Yeah.
 
 [01:41:32] Richard L. Thompson:  
-So, so also there's literature on flying machines.
+So also there's literature on flying machines.
 
 [01:41:37] Art Bell:  
 Uh huh.
@@ -1405,7 +1405,7 @@ Yeah. Well, he had this made. It's a metal alloy which turns out it absorbs ligh
 I was going to say, kind of like the F-117 technology.
 
 [02:02:31] Richard L. Thompson:  
-Yeah. So, so this is rather interesting. So, okay, the story then is you have this guy coming out of nowhere, reciting all this stuff which sounds totally fantastic, and then an engineer studies it, translates it, finds formulas for alloys that really work, and give you know metals that have unusual properties as described in the text. So-
+Yeah. So this is rather interesting. So, okay, the story then is you have this guy coming out of nowhere, reciting all this stuff which sounds totally fantastic, and then an engineer studies it, translates it, finds formulas for alloys that really work, and give you know metals that have unusual properties as described in the text. So-
 
 [02:03:00] Art Bell:  
 Yeah, that sends chills down my spine actually to listen to that.
@@ -1837,7 +1837,7 @@ I don't have a clue either.
 We talk in Celsius, not Fahrenheit.
 
 [02:23:09] Art Bell:  
-I know, I know, I understand, and I really should know. I have a conversion chart somewhere, but not in front of me. So that shows to go you. Here, here we are. We're all glued to Fahrenheit here, and you all are glued to Celsius there. And we both have charts in front of us. But hot,
+I know, I know, I understand, and I really should know. I have a conversion chart somewhere, but not in front of me. So that shows to go you. Here we are. We're all glued to Fahrenheit here, and you all are glued to Celsius there. And we both have charts in front of us. But hot,
 
 [02:23:25] Caller 10:  
 Yeah, yeah, very hot. And in actual fact, it's still hot now down here in Victoria, which is sort of strange because this time of year it should be cooling down.
@@ -1964,7 +1964,7 @@ Well, maybe we're headed right back there.
 It's a great possibility we are. But you've not got a doctorate yet, honorary doctorate yet, Art?
 
 [02:32:02] Art Bell:  
-Actually, actually, I do. But I, I mean, they're honorary, so.
+Actually, actually, I do. But I mean, they're honorary, so.
 
 [02:32:05] Caller 13:  
 Yeah, well, it's just great, Liz. You've had a great lineup this week, and just great topic. Maybe someday you can get someone on and maybe could explain a little bit more in depth about that theory of the Earth, and basically I believe that a lot of the technology that we can't find here on Earth ground are basically under the ocean at depths that are basically we can't get exploration on it.

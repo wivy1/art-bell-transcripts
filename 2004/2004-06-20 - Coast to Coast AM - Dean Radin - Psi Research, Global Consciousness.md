@@ -109,7 +109,7 @@ Well, I suppose it's inevitable, but it was only a partial exchange. We didn't t
 Oh no, the Earth is not destined to die like that.
 
 [00:14:29] Art Bell:  
-All right, all right. Well, that's a that's a good peek into the future, I guess. How does it feel to be an angel?
+All right, all right. Well, that's a good peek into the future, I guess. How does it feel to be an angel?
 
 [00:14:37] Caller 1 (Daniel):  
 It feels great, except that no one believes you if you try telling them.
@@ -1260,7 +1260,7 @@ All right. Stay right there. My guest is Dean Radin, and to some degree, we are 
 To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:50] Art Bell:  
-Back when I was probably some degree recklessly experimenting with this newfound power, if that's what you want to call it,I remember, I remember calling it the law of unintended consequences. But Dean Radin said it very elegantly. Being on an airplane, remember that? Trying to spoon bend and then thinking about the aircraft wing. You know, if the plane had gone down, there simply would have been an intensive FAA investigation, which probably would have ended with a sentence like structural failure or something, but that would have been deemed absurd. So that's a much more elegant way of explaining the whole thing. The law of unintended consequences-that certainly would have been one. I believe we were just about to get something something even more fantastic, Dean.
+Back when I was probably some degree recklessly experimenting with this newfound power, if that's what you want to call it,I remember, I remember calling it the law of unintended consequences. But Dean Radin said it very elegantly. Being on an airplane, remember that? Trying to spoon bend and then thinking about the aircraft wing. You know, if the plane had gone down, there simply would have been an intensive FAA investigation, which probably would have ended with a sentence like structural failure or something, but that would have been deemed absurd. So that's a much more elegant way of explaining the whole thing. The law of unintended consequences-that certainly would have been one. I believe we were just about to get something even more fantastic, Dean.
 
 [01:28:59] Dean Radin:  
 Yes. In August of 2000, I launched a website called GotPsi.com, in which we have a suite of psi games, little games that people can take to see if they might be psychic.
@@ -1356,7 +1356,7 @@ Huh. You're talking about the percentage of good hits you're getting just tanked
 Two weeks before 9/11, and I have a picture of this on the Noetics website.
 
 [01:33:09] Art Bell:  
-Over what period of time are we are we judging this? You know this little slice that you're talking about. What's the totality of the period of time you've examined?
+Over what period of time are we judging this? You know this little slice that you're talking about. What's the totality of the period of time you've examined?
 
 [01:33:20] Dean Radin:  
 It dropped dramatically, sixteen days. I mean, you know, normally with the kind of curve we're talking about.

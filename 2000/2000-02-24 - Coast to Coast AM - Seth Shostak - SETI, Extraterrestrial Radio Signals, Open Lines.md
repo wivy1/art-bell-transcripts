@@ -986,7 +986,7 @@ So
 This is one of the many arguments they have in the book.
 
 [01:11:15] Art Bell:  
-Okay, so yeah, there are many arguments. It would be it would be personally for me really sad to start to buy into that argument and imagine that we are all that is. I I don't know why I'd be sad, but I would be very sad if I thought that was true. So you read the book?
+Okay, so yeah, there are many arguments. It would be personally for me really sad to start to buy into that argument and imagine that we are all that is. I I don't know why I'd be sad, but I would be very sad if I thought that was true. So you read the book?
 
 [01:11:34] Seth Shostak:  
 I haven't got the book yet. No, we we all everybody at the institute ordered it en masse, I think.
@@ -1007,7 +1007,7 @@ But in the end, somebody ought to build the ships and do the experiment, and tha
 And that experiment is
 
 [01:12:32] Seth Shostak:  
-To look for the signal, because it's really impossible to prove that we're alone. I mean, I don't know how you would do that. How could you possibly prove we're alone in the universe? But what you can prove is that we're not alone. that we have company, and so that's what SETI's really all about. Sure, it's a long shot, and maybe, maybe there are reasons to think that we're the smartest things in the universe. I know a lot of my neighbors would would agree to that. But in fact, you know, it's the purpose of SETI to prove that that's not true by by finding that intelligent life isn't extremely rare.
+To look for the signal, because it's really impossible to prove that we're alone. I mean, I don't know how you would do that. How could you possibly prove we're alone in the universe? But what you can prove is that we're not alone. that we have company, and so that's what SETI's really all about. Sure, it's a long shot, and maybe, maybe there are reasons to think that we're the smartest things in the universe. I know a lot of my neighbors would agree to that. But in fact, you know, it's the purpose of SETI to prove that that's not true by finding that intelligent life isn't extremely rare.
 
 [01:13:07] Art Bell:  
 How much of what is to be surveyed has legitimately been surveyed? Can you attach a percentage to how much of again the only way I can phrase it is what could be surveyed has been surveyed?
@@ -1109,7 +1109,7 @@ Well, then in 1980, I think it was either 80 or 81. This this woman who was sitt
 So you began working for SETI, not at the top, but no doubt, I don't know, rebooting computers or something.
 
 [01:23:59] Seth Shostak:  
-Well, no, it wasn't quite that low on the, on the food chain.
+Well, no, it wasn't quite that low on the food chain.
 
 [01:24:02] Art Bell:  
 True. Your educational background is roughly what? What did you graduate from?
@@ -1367,7 +1367,7 @@ So now two thousand years have gone by, and my personal interest in the project 
 Yes.
 
 [01:35:27] Seth Shostak:  
-And who knows what the funding will be like? So nobody's interested in winning the Nobel Prize two thousand years from now, of course. So that's another reason it's not done. And then there's a third thought, and it's a bit more philosophical. So I don't know how how this is going to strike you, but it's that look. We've had radio for roughly a hundred years.
+And who knows what the funding will be like? So nobody's interested in winning the Nobel Prize two thousand years from now, of course. So that's another reason it's not done. And then there's a third thought, and it's a bit more philosophical. So I don't know how this is going to strike you, but it's that look. We've had radio for roughly a hundred years.
 
 [01:35:48] Art Bell:  
 Yes.
@@ -1436,7 +1436,7 @@ Yeah. Now I hear you. What you're saying about 10 meters and it sounds like the 
 And how often is it that you go to a party like that and nobody talks because they've all made this kind of deal? So, you know, it may be the case, but remember, unlike, unlike in in, Jill just passed me a note here. Wait a minute, transmitting makes no sense unless you're prepared to do it forever. Well, that's that's another point, but we'll get on that in a moment. I just think that there are probably lots of good reasons why you might want to transmit that we haven't even thought of.
 
 [01:42:31] Art Bell:  
-May I please ask your your partner's name again?
+May I please ask your partner's name again?
 
 [01:42:34] Seth Shostak:  
 It's Jill Tarter.
@@ -1466,7 +1466,7 @@ Wow. All right. Well, she
 Jill has, I believe, done more SETI observing than any other humanoid.
 
 [01:43:10] Art Bell:  
-So, well, please tell Jill it's a real honor to even be talking to you, with her her being next to you.
+So, well, please tell Jill it's a real honor to even be talking to you, with her being next to you.
 
 [01:43:19] Seth Shostak:  
 Okay, I'll tell her that. Because it's a real honor, Jill, that you're in this thing with me. It's obviously an honor for me, but
@@ -1499,7 +1499,7 @@ Well, the the only signals that really make it into space are the kind of the hi
 That's right.
 
 [01:45:27] Seth Shostak:  
-And you know, everybody knows we we started television broadcasting seriously in the 1940s.
+And you know, everybody knows we started television broadcasting seriously in the 1940s.
 
 [01:45:33] Art Bell:  
 40s.
@@ -1559,7 +1559,7 @@ broadcast of the Olympics in Berlin to get to these aliens, and for their signal
 And so there was Hitler.
 
 [01:47:39] Seth Shostak:  
-Yes, exactly. Well, that now, mind you, maybe the aliens are judging us by by Lucy or perhaps Mr. Ed. I don't know.
+Yes, exactly. Well, that now, mind you, maybe the aliens are judging us by Lucy or perhaps Mr. Ed. I don't know.
 
 [01:47:48] Art Bell:  
 Then we're going to be wiped out.
@@ -1592,7 +1592,7 @@ That's right. You're exactly right. So that's that's within reason.
 It is within reason. That's that's why this experiment is interesting. In fact. Yeah. It's not so hard to send signals from one star to the next.
 
 [01:49:03] Art Bell:  
-All right. So then the criticism that what what you're doing, is simply impossible, is not valid criticism, is it?
+All right. So then the criticism that what you're doing, is simply impossible, is not valid criticism, is it?
 
 [01:49:12] Seth Shostak:  
 Well, I certainly don't think so. I don't certainly not on that basis. The criticism usually isn't with the the technology. The criticism usually is of the kind that we were discussing in the last hour. Things like, well, how many planets are out there that are kind of like the Earth, or how many of those kinds of planets would have life, or even more controversial. Just because you have life, are you going to cook up intelligent life that's going to build radio transmitters? That's that's you know a pretty unanswered question, and we don't have a lot of insight into that. It happened here, but you know keep in mind if the dinosaurs hadn't been wiped out 65 million years ago, there'd still be dinosaurs in Puerto Rico and not people.
@@ -1619,7 +1619,7 @@ Well, yeah, it's an interesting possibility. Now, we're sounders. I mean, indeed
 Correct.
 
 [01:52:06] Seth Shostak:  
-And you know, get somewhere in a in a in a great hurry. Now the trouble is that the calculations suggest that, although you know you might be able to do this on paper, if you try to do it for real, yes, the amount of energy required is absolutely enormous
+And you know, get somewhere in a great hurry. Now the trouble is that the calculations suggest that, although you know you might be able to do this on paper, if you try to do it for real, yes, the amount of energy required is absolutely enormous
 
 [01:52:24] Art Bell:  
 And unattainable right now.
@@ -1766,13 +1766,13 @@ Well, sure.
 And and that means that anybody else with an antenna can go find it too.
 
 [01:59:32] Art Bell:  
-Well, if they know where to look, I mean, you've been looking for a long time. Unless it were the big thumper that that Jodie found. Darn it! It's the top of the hour again. So hold on, Doctor, Professor. We'll be right back. Professor Seth Shostak from SETI, actually at Arecibo right now, is my guest, and there's lots more to do.
+Well, if they know where to look, I mean, you've been looking for a long time. Unless it were the big thumper that Jodie found. Darn it! It's the top of the hour again. So hold on, Doctor, Professor. We'll be right back. Professor Seth Shostak from SETI, actually at Arecibo right now, is my guest, and there's lots more to do.
 
 [02:02:00] Art Bell:  
 There is never going to be another ABBA, never. You know they recently turned down $1 billion. That's right, with a B, $1 billion to go on a world tour, and I think, frankly, wisely so, because they wouldn't sound like this, they wouldn't look the way they did, they wouldn't be ABBA, except in name. What an incredible group! Anyway, my guest is the Honorable Professor Seth Shostak, and he's actually down at Arecibo, and we've got webcams up right now. Well, that's kind of interesting. I can see Seth taking a break. Scott looks like cup of coffee in his hand and walking away from one of the computer consoles, and in the other photograph, I can see actually two people, Seth and I guess Jodie. Actually, Jill Tarter. Now we're talking about politics of reception, and I'll clarify that in a moment. We'll talk more about it coming right up. Don't touch that. All right, back now to Puerto Rico, all the way to Puerto Rico, and Professor Shostak, Seth. I want to take a moment to compliment. You know, you see an awful lot of webcams out there across the world now, and 99% of them look awful, and they don't have the right lighting, and they're not sharp, and or and or they're you know just unsatisfactory. But I must say, yours is spectacular. Somebody really went to a lot of trouble to get that that webcam set up just right.
 
 [02:03:46] Seth Shostak:  
-Well, I hope they're listening, Art. There are a couple of engineers connected with the project who indeed set everything up with with the the framing and you know well all the technical things that have to be done. And actually, if you were here in the control room where you could look up at the ceiling, you would see that I've put up pieces of paper sort of taped to the the lighting fixtures here in order to improve the lighting somewhat to make the photography look a little bit better. So we've tried.
+Well, I hope they're listening, Art. There are a couple of engineers connected with the project who indeed set everything up with the framing and you know well all the technical things that have to be done. And actually, if you were here in the control room where you could look up at the ceiling, you would see that I've put up pieces of paper sort of taped to the lighting fixtures here in order to improve the lighting somewhat to make the photography look a little bit better. So we've tried.
 
 [02:04:14] Art Bell:  
 Now there is a little creature extending from the top of a computer directly above your head in one of the photographs. What is that?
@@ -1817,7 +1817,7 @@ Dot org as organization.
 Okay, Seth S E T H at SETI S E T I dot org. That's easy. Well, I'm sure you're going to get lots of mail with lots of comments. All right. Well, look, we were talking about the politics of reception. Let's finish that one up. I I just the Cold War is over, but we're worried about secrets leaking to China. China is building rockets. The what used to be the Soviet Union is looking more like the Soviet Union these days than less, that the leadership there is kind of hardcore right now. In other words, if there was a signal received, I just can't believe that we wouldn't be extremely concerned that there would not be military value in that signal. And so, before we would tell the Chinese, "Hey, guess what," or the Russians, "Hey, guess what," we would we'd take a you know little time out and we'd have a talk about it at some very high levels. Now, disabuse me of that notion.
 
 [02:06:19] Seth Shostak:  
-Well, okay, since since you challenge me to do that, there are two lines of reasoning here. One is, first off, if if we pick up a signal here, and occasionally we do, of course, before we would claim that we had found ET, we would insist that it be verified at another radio observatory. Because after all, in the end, you know, something that might convince us could just be a bug in the software, or maybe even a prank. I mean,
+Well, okay, since you challenge me to do that, there are two lines of reasoning here. One is, first off, if if we pick up a signal here, and occasionally we do, of course, before we would claim that we had found ET, we would insist that it be verified at another radio observatory. Because after all, in the end, you know, something that might convince us could just be a bug in the software, or maybe even a prank. I mean,
 
 [02:06:48] Art Bell:  
 Okay, fine. So then maybe England, maybe Australia, but not Beijing or Moscow.
@@ -1871,7 +1871,7 @@ Well, it's an interesting idea, Art, but you know the thing is we've got to conv
 Well, let me give you an example of how it could be done. Washington decides it doesn't want this story to have legs, so it calls the British government and the Australian government, which make a few quick calls to the astronomers in question, and threaten all their funding. You will keep this quiet for a while, and all your funding is at stake.
 
 [02:09:38] Seth Shostak:  
-Well, it wouldn't worry us, of course, we're privately funded. But I don't think that I honestly don't think that would work. I think that if I were, say, at the observatory down in Australia, and I've been there, of course, and you know, there are like a hundred people at the observatory. Now they're all getting excited. They've all been you know emailing their their friends and relatives, and now somebody comes in from Canberra and says, "Sorry guys, we got to put the lid on this. It's either that or your job."
+Well, it wouldn't worry us, of course, we're privately funded. But I don't think that I honestly don't think that would work. I think that if I were, say, at the observatory down in Australia, and I've been there, of course, and you know, there are like a hundred people at the observatory. Now they're all getting excited. They've all been you know emailing their friends and relatives, and now somebody comes in from Canberra and says, "Sorry guys, we got to put the lid on this. It's either that or your job."
 
 [02:10:08] Art Bell:  
 Mm-hmm.
@@ -2048,10 +2048,10 @@ So that that's the way you feature it would occur.
 I think what'll happen is, yeah, if you ask me how it's going to happen. Now, mind you, this is a personal opinion, so you know, take it for what it's worth. But it it it's clear to me that because it takes a long time to really confirm a signal, it's going to take you know, on the order of a couple of days, because that's the amount of time it takes to get somebody at another observatory to stop what they're doing and check it out, and then confirm it. And you've always got this problem that, you know, maybe for twelve hours a day you can't see the star system because the Earth is rotating and all that. So, it's going to take a few days before you're sure. And during those few days, you're going to get more and more confident that this is the big one.
 
 [02:17:21] Art Bell:  
-All right. If I got my normal email message saying SETI's got a hit, and I called you in the middle of the night, and you weren't yet ready to talk about it, you had not yet confirmed it. Would you tell me, yes, we've got something. No, we haven't quite confirmed it, but we're all real excited. Or would you would you say, listen, Art, call me in a couple of days, or I'll call you, or something like that.
+All right. If I got my normal email message saying SETI's got a hit, and I called you in the middle of the night, and you weren't yet ready to talk about it, you had not yet confirmed it. Would you tell me, yes, we've got something. No, we haven't quite confirmed it, but we're all real excited. Or would you say, listen, Art, call me in a couple of days, or I'll call you, or something like that.
 
 [02:17:49] Seth Shostak:  
-Yeah, well, that was exactly the problem I had when the New York Times called. Actually, you know, should should I just tell them, sorry, we haven't got anything, or should I just be honest about it?
+Yeah, well, that was exactly the problem I had when the New York Times called. Actually, you know, should I just tell them, sorry, we haven't got anything, or should I just be honest about it?
 
 [02:17:57] Art Bell:  
 Huh.
@@ -2078,7 +2078,7 @@ All right, hold on, Seth. We'll be right back to you. Seth Shostak is my guest, 
 Indeed, Kingdom of Nye to Puerto Rico to Arecibo, where Professor Shostak is right now. He's our guest, and he has the SETI project, the search for extraterrestrial intelligence. And I know you have questions because it's all lit up like a Christmas tree. So we'll get to it straight away. All right. Once again, not only can you hear, but you can see Seth, Professor Seth Shostak, in Puerto Rico, because there are two live webcams operating right now that give you refreshed views about every two minutes. Actually, in the control room at Arecibo, very exciting. The last time we tried this, a hurricane came along, and Seth had to pack up and run away before we could get very far. In fact, that that hurricane was really bearing down on you, wasn't it?
 
 [02:21:19] Seth Shostak:  
-It was. That was Hurricane Georges, and it it actually did a bit of damage up here.
+It was. That was Hurricane Georges, and it actually did a bit of damage up here.
 
 [02:21:23] Art Bell:  
 And so you packed your bags and got on a airplane and beat it out. I guess
@@ -2099,7 +2099,7 @@ Yes, Seth and Art. This is Larry in Waterloo, Iowa, on KCNZ.
 Hello, Larry.
 
 [02:21:46] Caller 6 (Larry):  
-Hi. And I just got off work a half an hour ago and and got the website up and looked first and then had to shut it down to call. We just have one line here.
+Hi. And I just got off work a half an hour ago and got the website up and looked first and then had to shut it down to call. We just have one line here.
 
 [02:21:54] Art Bell:  
 I see.
@@ -2111,7 +2111,7 @@ Kind of primitive, you know. Anyway, a couple of points. Maybe we have already s
 Well, that's that's the eternal question that we get when we do this show, and it's irresistible. And a lot of people, Seth, there's an attorney right now named Peter Gersten, who is in the middle of a lawsuit with the Department of Defense on these triangular craft that have been observed. And to be honest, Seth, there are. I know you cringe around the subject of UFOs, but man, I'll tell you, they have detected and seen all kinds of things, going across the Atlantic, fast walkers as they call them, all these unaccountable craft that seem to be traveling in our atmosphere and at impossible speeds, and I might add, turning at impossible angles and all that sort of thing. So inevitably, people often say, "Look, they're already here. What are you looking for?"
 
 [02:23:16] Seth Shostak:  
-Right. Well, first, first off, just a technical point. I I don't know if it's possible for you to turn up the gain on what I hear because you're about five by three at this end, and that's okay with your voice, but I I can really hardly hear the callers.
+Right. Well, first, first off, just a technical point. I I don't know if it's possible for you to turn up the gain on what I hear because you're about five by three at this end, and that's okay with your voice, but I can really hardly hear the callers.
 
 [02:23:30] Art Bell:  
 Oh, actually, it's not possible.

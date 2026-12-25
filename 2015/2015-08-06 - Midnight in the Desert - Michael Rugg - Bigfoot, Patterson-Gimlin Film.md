@@ -1228,7 +1228,7 @@ I was calling tonight because it's an interesting show.
 Oh yes.
 
 [01:37:01] Caller 3 (Brian):  
-I'm enjoying it, and I wanted to say that George Lucas actually believed in Yeti and Sasquatch, Bigfoot. In Episode Five, he had a Yeti dragging Luke off into a cave, and Sasquatch made an appearance in every one of his shows. You would know him as Chewbacca. You know, so, so George Lucas really believed in this himself, and there's a lot of famous people out there that believe in it, as well as a lot of people that you know, like myself and yourself. I enjoyed the show, and I just want to make a shout out to my brother Billy. I'm on the show, bro. This is great, Art. It was awesome being on with you. Thank you for taking my call and good luck, buddy.
+I'm enjoying it, and I wanted to say that George Lucas actually believed in Yeti and Sasquatch, Bigfoot. In Episode Five, he had a Yeti dragging Luke off into a cave, and Sasquatch made an appearance in every one of his shows. You would know him as Chewbacca. You know, so, George Lucas really believed in this himself, and there's a lot of famous people out there that believe in it, as well as a lot of people that you know, like myself and yourself. I enjoyed the show, and I just want to make a shout out to my brother Billy. I'm on the show, bro. This is great, Art. It was awesome being on with you. Thank you for taking my call and good luck, buddy.
 
 [01:37:52] Art Bell:  
 My first trucker. Thank you. Thank you very much. And I want to note, that not only is the quality of the audio that we get, no matter who it would be, even a trucker, as you just heard, going down the highway, but the intellectual quality of the callers is also really off the charts. So thank you all.

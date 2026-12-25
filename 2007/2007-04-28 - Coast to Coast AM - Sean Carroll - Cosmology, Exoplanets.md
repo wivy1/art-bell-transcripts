@@ -94,7 +94,7 @@ I kind of recall that.
 Yeah. Yeah. Okay. Well, that's important, of course, but and this is sort of going into some fuzzy areas that haven't been well calculated out, you could say.
 
 [00:23:16] Art Bell:  
-Well, now, now I asked you during the break to think of a way you could explain it so everybody would understand.
+Well, now I asked you during the break to think of a way you could explain it so everybody would understand.
 
 [00:23:21] Caller 1 (Clark):  
 Right. Okay.

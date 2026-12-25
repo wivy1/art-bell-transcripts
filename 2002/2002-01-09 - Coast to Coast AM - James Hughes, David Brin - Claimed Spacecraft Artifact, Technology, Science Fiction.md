@@ -565,7 +565,7 @@ That's A R T, B E L L, all lowercase at mindspring. dot com.
 Okay.
 
 [00:28:20] Art Bell:  
-And and then when you do, I'll put it up on the website.
+And then when you do, I'll put it up on the website.
 
 [00:28:23] Paul:  
 Okay.
@@ -625,7 +625,7 @@ Are you already independently wealthy?
 No, I'm not. I I no, I have. I'm not independent. No, no, I'm not.
 
 [00:31:23] Art Bell:  
-No. So, but this would so this would be a a sudden change in your lifestyle.
+No. So, but this would so this would be a sudden change in your lifestyle.
 
 [00:31:29] James Hughes:  
 Oh yes, but I I think up ideas a lot of ideas and could help the country. I believe.
@@ -826,7 +826,7 @@ Yes, beautiful KOGO.
 All right. So, you've got quite a history. You've been writing for how many years?
 
 [00:43:57] David Brin:  
-Oh, off and on since I was a kid, but it was a hobby. And I always advise bright young aspiring writers to keep it a hobby. If if they were meant to become writers, it'll it'll eventually take over.
+Oh, off and on since I was a kid, but it was a hobby. And I always advise bright young aspiring writers to keep it a hobby. If they were meant to become writers, it'll eventually take over.
 
 [00:44:10] Art Bell:  
 It is. It's something though that more people, I take it, starve at than do well at.
@@ -871,10 +871,10 @@ Only you can write it. You don't have to write it in some sort of mysterious way
 I try to make my novels as accessible as possible, so people can enjoy them.
 
 [00:46:07] Art Bell:  
-So this this comes under the category then of near future,
+So this comes under the category then of near future,
 
 [00:46:11] David Brin:  
-Intermediate intermediate future, where there's where there's one big change in our world, and the big change is, well, look look at it this way. The last couple of generations, the last three generations, Americans have have made ancient dreams come true. Our ancestors dreamed of being able to go places fast and conveniently.
+Intermediate future, where there's one big change in our world, and the big change is, well, look look at it this way. The last couple of generations, the last three generations, Americans have made ancient dreams come true. Our ancestors dreamed of being able to go places fast and conveniently.
 
 [00:46:31] Art Bell:  
 Right.
@@ -910,7 +910,7 @@ They're good for one day, and their only hope of continuing to survive is before
 So they have a they have a volatile memory then.
 
 [00:47:48] David Brin:  
-That's right. And at the end of the day, you simply download the golem's memory. Well, you've been in two places, or or three, or four.
+That's right. And at the end of the day, you simply download the golem's memory. Well, you've been in two places, or three, or four.
 
 [00:47:56] Art Bell:  
 Does the does the resulting short-term memory have self-awareness.
@@ -955,7 +955,7 @@ Of course. You don't need to have any imagination.
 Well, yes, the large busted young teenager goes to the basement, of course.
 
 [00:50:04] David Brin:  
-Yes, and and the fundamental rule in Hollywood movies today is thou shalt never show any Americans with any brains or any American institution's functioning,
+Yes, and the fundamental rule in Hollywood movies today is thou shalt never show any Americans with any brains or any American institution's functioning,
 
 [00:50:16] Art Bell:  
 And she's usually undressed just prior to being dismembered.
@@ -1009,7 +1009,7 @@ This was around. Well, I started the novel in eighty eight.
 Well, banner ads shouldn't have been too hard to imagine.
 
 [00:52:03] David Brin:  
-Well, no, it shouldn't have been. I I guess I was naive. But the thing is, you see, ask science fiction authors to brag about their predictions, and you know what we're really good at?
+Well, no, it shouldn't have been. I guess I was naive. But the thing is, you see, ask science fiction authors to brag about their predictions, and you know what we're really good at?
 
 [00:52:13] Art Bell:  
 What
@@ -1027,7 +1027,7 @@ That's right. For instance, Dr. Strangelove and On the Beach, scaring people int
 You know, I just saw On the Beach. They're running it now. I think is it Showtime. I'm not sure. Whoever it is running it is running it now, and I just happened to catch it the other day. That end scene, you may recall, when they give the baby the injection, they take two pills, and they all go away right at the very end.
 
 [00:53:06] David Brin:  
-That that scary, horrifying view of a possible future, or Soylent Green, or or the best of all the self-preventing prophecies, George Orwell's 1984, which armed us all with not only the vocabulary "Big Brother" and you know watch out for telescreens that only look one way, which I think we'll talk about later when we talk about transparency. The but also just basically girding us ourselves as as citizens to never let that particular failure mode happen, and we won't.
+That that scary, horrifying view of a possible future, or Soylent Green, or the best of all the self-preventing prophecies, George Orwell's 1984, which armed us all with not only the vocabulary "Big Brother" and you know watch out for telescreens that only look one way, which I think we'll talk about later when we talk about transparency. The but also just basically girding us ourselves as citizens to never let that particular failure mode happen, and we won't.
 
 [00:53:48] Art Bell:  
 Ah, you know I I hate to just jump to it, but you mentioned to it and I mentioned it, so it occurs to me I have webcams all over the place. I have them all around me, and I use them. You know, I turn them on when I want to smile at the camera and tell the audience, "Yo!" And there's a webcam photo that'll stay up there for 24 hours, or I can change it every minute. But you know, when it's off, it's off, and I relax. I heard the other day that it's possible to get inside somebody else's computer, and if they have a webcam hooked up to their computer, once you're in, you can turn it on and watch them, and they'll never even know you turned it on. They're sitting a thousand miles away, watching everything you do.
@@ -1467,7 +1467,7 @@ Just very rare, not common.
 Well, it pretty much has to be. For one thing, take a look at time. There is about two billion years, a window of about two billion years, during which the Earth had an oxygen atmosphere and life in the oceans, and yet, and and nobody on the planet who would object to a colony. I mean, we've only been around for half a million years. That's that's two billion years during which anybody who came along would have found a beautiful, virgin world and could have put an industrial civilization here. We would see signs of that in the rocks. There's absolutely no trace of anything like that. And during those two billion years, or during the first one and a half billion of those,
 
 [01:29:37] Art Bell:  
-But how do you know we we are considered an idyllic atmosphere by somebody who may live on a planet that has life based on an entirely different, you know, not not like ours at all?
+But how do you know we are considered an idyllic atmosphere by somebody who may live on a planet that has life based on an entirely different, you know, not not like ours at all?
 
 [01:29:51] David Brin:  
 Well, actually, the oxygen atmosphere, the the chlorophyll way of of building up sugars, the
@@ -1602,7 +1602,7 @@ Flying saucer or anything like that?
 Nothing like it.
 
 [01:36:54] Art Bell:  
-And you generally, as you say, you're even more conservative than Seth, who also, by the way, doesn't believe we're being visited right now. So you you really share that point of view, but you're even more conservative than Seth by a bit, huh?
+And you generally, as you say, you're even more conservative than Seth, who also, by the way, doesn't believe we're being visited right now. So you really share that point of view, but you're even more conservative than Seth by a bit, huh?
 
 [01:37:11] David Brin:  
 Well, I I wouldn't call myself too conservative in that regard. After all, I write stories that are considered to be at the hard cutting edge scientifically.
@@ -1752,13 +1752,13 @@ Go on.
 Well, actually, I just told you why they like him when I when I made the analogy to the Air Force presentation.
 
 [01:45:24] David Brin:  
-Well, perhaps I I know the guy to be very very smart.
+Well, perhaps I know the guy to be very very smart.
 
 [01:45:28] Art Bell:  
-Well, of course he's a bright guy, but he takes off on some on some tangents that that have those who would believe smirking.
+Well, of course he's a bright guy, but he takes off on some tangents that have those who would believe smirking.
 
 [01:45:37] David Brin:  
-Well, that may very well be, Art, but here's the here's the quandary that both Phil and guys like I face. If you do investigate one of these cases and you and you work your way through it and work your way through it and work your way through it and solve it, in the end, the guys you're talking to will say, "Oh, fine, here's another."
+Well, that may very well be, Art, but here's the quandary that both Phil and guys like I face. If you do investigate one of these cases and you work your way through it and work your way through it and work your way through it and solve it, in the end, the guys you're talking to will say, "Oh, fine, here's another."
 
 [01:46:00] Art Bell:  
 Oh sure.
@@ -1941,7 +1941,7 @@ We're up to 5 megapixels now, so those UFOs are going to really have to get out 
 All right, David. Before we go to the phones, I really want to ask you about this because it was in a list of questions that they had you prepare, I guess, to do the show. The thing about the postman, your experience with the Postman movie. I would like to ask why you are. Are you soured on Hollywood, and if so, why?
 
 [01:56:25] David Brin:  
-Well, no, no author is completely soured on Hollywood. They can always sweeten a deal with money. As far as the Postman is concerned, you know, when they make a movie of one of your books, you you want five things. You want it to at least be morally related to your to what you were trying to say.
+Well, no, no author is completely soured on Hollywood. They can always sweeten a deal with money. As far as the Postman is concerned, you know, when they make a movie of one of your books, you want five things. You want it to at least be morally related to your to what you were trying to say.
 
 [01:56:42] Art Bell:  
 Sure.
@@ -2018,7 +2018,7 @@ As far as your comments on the UFO situation and as to whether or not we're bein
 Excellent, excellent question. And it really latches onto something that my wife noticed one day when she picked up a a book, Whitley Strieber's book on aliens, and it had one of these greys on it. And she said, "Huh." When I just glanced at this out the corner of my eye, I thought it was about elves. And it suddenly occurred to me that that's exactly what they are. They fit exactly the same profile: meddlesome, long-fingered creatures that sneak in and snatch people and give them something exciting in exchange for a viscerally fearful experience. That's exactly what happened at the rim of the firelight. Only our ancestors always glimpsed these people just beyond the fire at the mouth of the cave. Then, when they had towns, it was always the the woods nearby that they warned the children not to go into. Today, Cub Scouts go running through the same woods with flashlights, and middle class Americans go up into the Himalayas screaming Yeti, Yeti. So I decided to write a story called Those Eyes, which is the one that I cribbed for my little taunting rant. And you can download it from `davidbrin.com`. And Art in particular should will get a giggle out of it because it's about a late night talk show host, and it's the notion that that every culture has these myths for a reason, and that is grandpas. Grandpas can be counted on to be curmudgeons and say that things were better when they were kids. Every previous civilization believed in the look backward notion towards a golden age that there was a golden age from which we fell because of arrogance or because of some sin or something. We're the first civilization in all of human history that has reversed the direction to which we look to a golden age, and science fiction is part of this. We tend to see a golden age as something that we will eventually, with hard work and goodwill, build for our grandchildren, or maybe that they'll build, having learned from our mistakes. It's a sea change. It's a total change in our direction.
 
 [02:02:23] Art Bell:  
-Yeah, but what that man really was asking was, why aren't you willing to consider all of this mythology over all these years as as bolstering the possibility that we've been visited all along?
+Yeah, but what that man really was asking was, why aren't you willing to consider all of this mythology over all these years as bolstering the possibility that we've been visited all along?
 
 [02:02:38] David Brin:  
 Because every culture believed it, and every culture wasn't visited. Every culture believes in a golden age, and they can point to no physical evidence. It's zero. So the combination of this tends to make one believe.
@@ -2027,7 +2027,7 @@ Because every culture believed it, and every culture wasn't visited. Every cultu
 That's because they're good.
 
 [02:02:55] David Brin:  
-Well, if they're good, fine. Then leave us alone is what I say. And and people who go to davidbrin dot com can see something else very interesting. This guy named Allen Tough at the University of Toronto figured out that there was one kind of study that hadn't been tried, and that is the notion that they or their machine emissaries might already be in the solar system, lurking and reading our internet right now.
+Well, if they're good, fine. Then leave us alone is what I say. And people who go to davidbrin dot com can see something else very interesting. This guy named Allen Tough at the University of Toronto figured out that there was one kind of study that hadn't been tried, and that is the notion that they or their machine emissaries might already be in the solar system, lurking and reading our internet right now.
 
 [02:03:21] Art Bell:  
 Absolutely.
@@ -2054,7 +2054,7 @@ And one of them has to be that some of these sightings are real. I mean, one of 
 I've never denied that. I have never said.
 
 [02:04:59] Art Bell:  
-Well, well, you sort of said, but but they can all be just explained away.
+Well, well, you sort of said, but they can all be just explained away.
 
 [02:05:03] David Brin:  
 No, I never said that. I never said that. What I said was that I'm willing to concede that a certain fraction of these might be little silver guys in spaceships. But isn't it funny how they're always at the edge of vision and their behavior is always what we would call deeply despicable.
@@ -2102,7 +2102,7 @@ Mm-hmm. It's a good question. I mean, after all, David, you did take apart the w
 Well, no, I didn't. I didn't say that I believed it, but what I say is that it's much more plausible that instead of three generations, that you might get ten or fifteen years of a small number of engineers saying, "This is dangerous stuff. We don't want the Russians to have it, or the Chinese, or somebody else. Or this is dangerous stuff. We don't want people burning their fingers with it till we figure out how to keep it from exploding in our faces." That I consider to be much more plausible. I didn't say that I believe that UFOs are strange ships over Area 51, but your story art is highly plausible. I've heard several like that, and I would find it thrilling to suddenly find out that we can get past this awful, awful drudgery of having to put things on top of these gigantic, horrible Roman candles.
 
 [02:08:34] Art Bell:  
-Yes. Well, if if you had been in my place and you had seen this, would it have made any sort of attitude adjustment? Do you think in the way your presentation is unfolding tonight?
+Yes. Well, if you had been in my place and you had seen this, would it have made any sort of attitude adjustment? Do you think in the way your presentation is unfolding tonight?
 
 [02:08:48] David Brin:  
 I am open-minded enough to say that your own testimony about this has has tweaked my opinions. I have probably after this evening notched up a couple of notches. My belief that there's stuff going on in area that there is some very interesting new developments waiting to come out of Area 51. I urge all engineers and scientists within hearing range of this to always consider whether or not this is the year to blow the whistle on whatever secret you've got, because the rest of us will defend you. We're out here. Art Bell will drum up the public opinion. So that all leads into what I talk about in the transparent society, where the only secrets that that can be kept or should be kept are temporary ones, not ones that stand in the way of governments or corporations or anybody being held accountable.
@@ -2156,7 +2156,7 @@ Well, it might be that I know it under a different name, but...
 No, no, no, no. Bentwaters is correct. You know, it would. We really can't take the time right now to to lay out the whole Bentwaters affair for him. We just can't do it. But there were people like the Lieutenant Colonel that he spoke of. They had this close encounter in the woods. I mean, with beings and the whole ball of wax and witnesses and the Lieutenant Colonel and all the rest of it. And it's a very famous case. It's a
 
 [02:12:30] David Brin:  
-Look. The thing that I can do in this short time is, and the thing that I can do with both my fiction and the nonfiction is not to answer specifics, but to try to provoke looking at things from a different angle. Here's another. Here's a metaphor that I think may help. Take a look at the movie E.T. Now you are you are manipulated throughout that movie to worry about the dark government because the music is set that way. But when you finally meet the guy with the keys, he's Elliot grown up. He's the guy qualified to make contact.
+Look. The thing that I can do in this short time is, and the thing that I can do with both my fiction and the nonfiction is not to answer specifics, but to try to provoke looking at things from a different angle. Here's another. Here's a metaphor that I think may help. Take a look at the movie E.T. Now you are manipulated throughout that movie to worry about the dark government because the music is set that way. But when you finally meet the guy with the keys, he's Elliot grown up. He's the guy qualified to make contact.
 
 [02:13:03] Art Bell:  
 Right.
@@ -2285,7 +2285,7 @@ Yes.
 Say, huh? Another two thousand years. I'd have to go back to school a few times, I guess. Trade in the old body. Sounds good. Thanks. Women, except for the women who work at Home Depot, women universally say, God, I hope not.
 
 [02:25:30] Art Bell:  
-Why why the difference in those at Home Depot?
+Why the difference in those at Home Depot?
 
 [02:25:33] David Brin:  
 This is very very interesting because it's one of the few cases in which I'm rendered completely speechless. I have no theory to explain why men and women give this different answer. I'm at a loss.
@@ -2456,7 +2456,7 @@ Yes, it's time travel.
 I know Richard.
 
 [02:33:40] Art Bell:  
-There you are. Time travel, indeed. Yes, they are not carrying it live yet, sir. So I I don't know what to tell you. It's just not happened yet.
+There you are. Time travel, indeed. Yes, they are not carrying it live yet, sir. So I don't know what to tell you. It's just not happened yet.
 
 [02:33:50] Caller 6:  
 Okay. Ah, apologize. The reason I called mainly is just to thank you for such a quality program. For I drive a truck for a living, and I work the night shift mostly.

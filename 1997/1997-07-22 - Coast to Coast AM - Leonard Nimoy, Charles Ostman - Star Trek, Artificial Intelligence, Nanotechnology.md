@@ -35,19 +35,19 @@ Yeah. Oh, yeah. I think so. I think he served a great hunger, absolutely. Yeah. 
 Well, that's right. How do you feel, by the way, about the role itself? You'll be Mr. Spock, of course, forever. Do you ever get resentful of that?
 
 [00:04:38] Leonard Nimoy:  
-No, I'm very comfortable with it. That's why the last book that I wrote, I Am Spock, is is titled the way it is. I've really come full circle with it. I'm totally comfortable.
+No, I'm very comfortable with it. That's why the last book that I wrote, I Am Spock, is titled the way it is. I've really come full circle with it. I'm totally comfortable.
 
 [00:04:48] Art Bell:  
 Do you think that Gene Roddenberry would approve of the repeat direction and usage of original characters that have been now exhaustively repeated in you know so many other knockoffs?
 
 [00:05:01] Leonard Nimoy:  
-Well, I don't think Gene had any problem with perpetuating Star Trek. I think he would always enjoy the idea of the success of the franchise. But I do think that that he would be at least interested in seeing that the thematic ideas were strong. That's what Star Trek really is about when it's at its best: is the thematic ideas. It should be great entertainment, great adventure, but it should be about something.
+Well, I don't think Gene had any problem with perpetuating Star Trek. I think he would always enjoy the idea of the success of the franchise. But I do think that he would be at least interested in seeing that the thematic ideas were strong. That's what Star Trek really is about when it's at its best: is the thematic ideas. It should be great entertainment, great adventure, but it should be about something.
 
 [00:05:31] Art Bell:  
 Yes, and Star Trek always was. Is it moving away from that slowly? The knockoffs.
 
 [00:05:38] Leonard Nimoy:  
-Well, you know, I've got to be honest with you. I don't watch enough of it to pass judgment. I feel very good about what we did. I feel very good about the TV shows and the movies that I was involved with. I've seen generations, and I've seen Contact, and I'm not really sure that that they are stories that that I would have set out to do as major motion pictures.
+Well, you know, I've got to be honest with you. I don't watch enough of it to pass judgment. I feel very good about what we did. I feel very good about the TV shows and the movies that I was involved with. I've seen generations, and I've seen Contact, and I'm not really sure that they are stories that I would have set out to do as major motion pictures.
 
 [00:06:00] Art Bell:  
 So your reaction to Contact was not?
@@ -119,7 +119,7 @@ I had a tough time with it. I had a tough time with it. I took the job because, 
 Yes,
 
 [00:11:44] Leonard Nimoy:  
-It was ambiguous enough that that a writer could pick up that idea and
+It was ambiguous enough that a writer could pick up that idea and
 
 [00:11:48] Art Bell:  
 Remember there might be another.
@@ -1253,7 +1253,7 @@ Now I have not yet seen Contact. Leonard Nimoy was not all that excited about it
 I thought it was fantastic. It took going and seeing it twice. Actually, I had to go back. It seemed like there was so much there, and I really wanted to read. You know, what message are they trying to get across?
 
 [01:22:59] Art Bell:  
-Everybody is telling me that that you that they have gone back to see it twice, and I have not yet seen it.
+Everybody is telling me that you that they have gone back to see it twice, and I have not yet seen it.
 
 [01:23:05] Caller 13 (Cyrus):  
 Well, I understood your dilemma having to drive 120 miles.

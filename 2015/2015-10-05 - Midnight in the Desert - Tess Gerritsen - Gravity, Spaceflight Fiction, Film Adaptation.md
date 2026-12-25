@@ -584,7 +584,7 @@ You can't. You really can't. You know, my contract was very, very good. My contr
 Right.
 
 [00:44:45] Tess Gerritsen:  
-Right. I mean, it's in there. There is a definite transfer clause in there that that whoever takes over New Line was supposed to take over the obligations, but apparently this judge did not think that was true.
+Right. I mean, it's in there. There is a definite transfer clause in there that whoever takes over New Line was supposed to take over the obligations, but apparently this judge did not think that was true.
 
 [00:44:58] Art Bell:  
 Ah.
