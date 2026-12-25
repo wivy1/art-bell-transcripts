@@ -380,10 +380,10 @@ You're down in L A. somewhere, right?
 In Santa Monica.
 
 [00:46:56] Art Bell:  
-Santa Monica. All right. Not everybody thinks you're celebrated. They used on our website. We had the world's most celebrated hacker. I
+Santa Monica. All right. Not everybody thinks you're celebrated. They used on our website. We had the world's most celebrated hacker.
 
 [00:47:08] Kevin Mitnick:  
-Didn't write that copy.
+I didn't write that copy.
 
 [00:47:09] Art Bell:  
 Oh, I know. I'm sure someone else did. Anyway, Roy from North Little Rock, Arkansas. he read that. He said, "Hey, Art, what gives this thief the right to be on your show? Hackers are the lowest form of criminal, along with capital offenders. If I had my way, he'd still be in prison doing hard labor, and he'd never get out." Okay, got the ultra conservative listener,
@@ -425,10 +425,10 @@ So you might have said something like that.
 I might have.
 
 [00:49:52] Art Bell:  
-Yeah. I
+Yeah.
 
 [00:49:52] Kevin Mitnick:  
-Remember it was kind of interesting because when I was in North Carolina, I was initially arrested around Valentine's Day of 1995.
+I remember it was kind of interesting because when I was in North Carolina, I was initially arrested around Valentine's Day of 1995.
 
 [00:50:00] Art Bell:  
 Yeah, we should be clear. The audience should be clear on what you did and how you got arrested. So yeah, you've told it a million times, but a lot of people, you know, tonight will not have heard. So let's tell it.
@@ -485,13 +485,13 @@ You're given a lot of attaboys. Unlike you do this today, you probably end up yo
 Of what
 
 [00:53:08] Kevin Mitnick:  
-Of certain operating systems like certain like Solaris and SunOS that was developed by Sun Microsystems, VMS that was developed by DEC, and I moved a copy of the source code to to some computers over at USC in Los Angeles, so I could scour through the code to look for holes or vulnerabilities that have been patched and and some that you know might have not been identified by the developers. What
+Of certain operating systems like certain like Solaris and SunOS that was developed by Sun Microsystems, VMS that was developed by DEC, and I moved a copy of the source code to to some computers over at USC in Los Angeles, so I could scour through the code to look for holes or vulnerabilities that have been patched and and some that you know might have not been identified by the developers.
 
 [00:53:37] Art Bell:  
-What do you think would happen to you in China if you did something like
+What- What do you think would happen to you in China if you did something like that?
 
 [00:53:40] Kevin Mitnick:  
-That? You'd probably get the death penalty in China for anything these days.
+You'd probably get the death penalty in China for anything these days.
 
 [00:53:44] Art Bell:  
 Absolutely, yeah. For anything, straight into your head. Stole the source code, that'd be it. You'd be
@@ -683,13 +683,13 @@ Exactly.
 How cool is that?
 
 [01:02:23] Kevin Mitnick:  
-Exactly, and they're trying to make this cross cross platform. So you imagine you're at `Amazon.com`, and you you know you you eventually end up one day on like `BarnesandNoble.com` or whatever. But you know maybe they can now do direct marketing towards you. You
+Exactly, and they're trying to make this cross cross platform. So you imagine you're at `Amazon.com`, and you you know you you eventually end up one day on like `BarnesandNoble.com` or whatever. But you know maybe they can now do direct marketing towards you. You know,
 
 [01:02:36] Art Bell:  
-Know, wow!
+Wow!
 
 [01:02:37] Kevin Mitnick:  
-Offer marketing and advertising, and what?
+All for marketing and advertising, and what?
 
 [01:02:39] Art Bell:  
 All right, well, that's fairly mundane. I mean, that's that's not too bad. But you also have the feeling that these data miners or keystroke things or whatever could be a lot more malignant in in their intent.
@@ -815,10 +815,10 @@ Well, we all know about that. Yeah,
 Right.
 
 [01:13:45] Art Bell:  
-Oh, jeez. So, but to actually get to somebody's money, it seems like it just wouldn't be that easy. It couldn't be that easy. Just your mother's maiden name. There'd have to be a. That's
+Oh, jeez. So, but to actually get to somebody's money, it seems like it just wouldn't be that easy. It couldn't be that easy. Just your mother's maiden name. There'd have to be a- Well, there's-
 
 [01:14:00] Kevin Mitnick:  
-Also security number, which also there's there's sites out there, primarily for private investigators and underwriters, that pretty much anybody can get an account at by filling out the appropriate paperwork, and then you can basically pull the person's social security number and date of birth, and you have the mother's maiden name. And it's quite simple for identity thieves to get extensions of credit in your name. Somebody stole my identity and opened up a cellular phone account in Denver and ran up you know hundreds of dollars worth of long distance calls, and then I got the bill for it. It took me a little you know I had to prove it wasn't me, which was very time consuming. But at the end of the day, I didn't have to pay the bill because it simply wasn't me.
+Social Security number, which also there's there's sites out there, primarily for private investigators and underwriters, that pretty much anybody can get an account at by filling out the appropriate paperwork, and then you can basically pull the person's social security number and date of birth, and you have the mother's maiden name. And it's quite simple for identity thieves to get extensions of credit in your name. Somebody stole my identity and opened up a cellular phone account in Denver and ran up you know hundreds of dollars worth of long distance calls, and then I got the bill for it. It took me a little you know I had to prove it wasn't me, which was very time consuming. But at the end of the day, I didn't have to pay the bill because it simply wasn't me.
 
 [01:14:45] Art Bell:  
 God, but it costs you a lot of money to prove it wasn't you.
@@ -839,10 +839,10 @@ Normally, however, in most cases I've heard of, the bank or the institution does
 To the issuers, the card issuers, but but at the end of the day, we're all paying for it because that's why they're charging us higher interest rates, right? So I mean, so everybody is paying for the thievery that's going on. But actually, the first, you know, the first line, the the first line of the attack is going to be the issuer. Okay. In the instance of credit cards,
 
 [01:16:03] Art Bell:  
-How severe is it? I wonder how much money they're having to pony up every year to pay off, you know, the frauds and things. Well, you
+How severe is it? I wonder how much money they're having to pony up every year to pay off, you know, the frauds and things.
 
 [01:16:11] Kevin Mitnick:  
-Know what's interesting? I was just at a at an event in New York. I spoke at an event, and and the heads of a lot of the major major credit card companies were there.
+Well, you know what's interesting? I was just at a at an event in New York. I spoke at an event, and and the heads of a lot of the major major credit card companies were there.
 
 [01:16:22] Art Bell:  
 Right.
@@ -956,10 +956,10 @@ The receptionist knows that only employees are supposed to be in that conference
 Sure.
 
 [01:22:34] Kevin Mitnick:  
-Finds it's a live jack behind the company's firewall. Person plants a wireless access point about the wireless access point being a device that fits about the size in the palm of your hand. Plugs in the wireless access point into this Ethernet jack. Puts a note on the wireless access point: "Please do not remove." Information security department, and then from the parking lot with a directional antenna. Of
+Finds it's a live jack behind the company's firewall. Person plants a wireless access point about the wireless access point being a device that fits about the size in the palm of your hand. Plugs in the wireless access point into this Ethernet jack. Puts a note on the wireless access point: "Please do not remove." Information security department, and then from the parking lot with a directional antenna, of course.
 
 [01:22:58] Art Bell:  
-Course,
+Of course.
 
 [01:22:59] Kevin Mitnick:  
 The bad guy has complete access to the company from the parking lot over radio.
@@ -989,10 +989,10 @@ It's grifting.
 Well, grifting is more- No, grifting. When you look at grifting, Art, it's more of you're grifting for cash. You're basically conning people out of money.
 
 [01:23:23] Art Bell:  
-Well, hey, baby, what you just described ends up in the same place. It's a modern grift. That's
+Well, hey, baby, what you just described ends up in the same place. It's a modern grift. That's what it is.
 
 [01:23:30] Kevin Mitnick:  
-What it is. Well, I I think the definitions are different. This social engineering is where the bad guy or the hacker is getting access to company information or company resources by manipulate by influencing people and using and exploiting technical vulnerability.
+Well, I I think the definitions are different. This social engineering is where the bad guy or the hacker is getting access to company information or company resources by manipulate by influencing people and using and exploiting technical vulnerability.
 
 [01:23:47] Art Bell:  
 A rose by any other name, it's still a grift. All right. So anyway, I I get the picture. I get how it's done, and that's pretty awful.
@@ -1190,10 +1190,10 @@ And be into the corporate network. So you could follow these steps through.
 Is there
 
 [01:37:08] Kevin Mitnick:  
-How dangerous it
+How dangerous it is.
 
 [01:37:10] Art Bell:  
-Is? Is there any way to be safe?
+Is there any way to be safe?
 
 [01:37:13] Kevin Mitnick:  
 No. Well, I take that back. There's a way you could. There's things. There's countermeasures you can do to raise the bar to mitigate the risk to an acceptable level. But there's no such thing as 100% security.
@@ -1220,10 +1220,10 @@ I would say about a hundred
 That's a lot
 
 [01:37:42] Kevin Mitnick:  
-Yeah and I've been doing this a short time because remember I had these restrictions regarding technology when I was on supervised release that's
+Yeah and I've been doing this a short time because remember I had these restrictions regarding technology when I was on supervised release.
 
 [01:37:51] Art Bell:  
-Right they wouldn't let you anywhere near a computer
+Oh, that's right. They wouldn't let you anywhere near a computer.
 
 [01:37:54] Kevin Mitnick:  
 Right they wouldn't let me anything near a transistor really if it had solid state you know I had to get permission to use it was it was quite it was quite interesting because again the the government played me up as such a threat you know that I could start a world war by whistling into a telephone that scared the you know the
@@ -1394,13 +1394,13 @@ Well, not not necessarily. But they they know my name. But they basically employ
 You didn't need to.
 
 [01:53:14] Kevin Mitnick:  
-Right. exactly. The
+Right. Exactly.
 
 [01:53:15] Art Bell:  
-Government did your PR. The
+The government did your PR campaign.
 
 [01:53:17] Kevin Mitnick:  
-Government did the PR campaign, which I absolutely had no control of, and and a lot of people know my name today because of it. But I rather be known today based on my my my knowledge and my skills rather than based on that I was a you know a hacker of the of you know a hacker of a decade ago.
+The government did the PR campaign, which I absolutely had no control of, and and a lot of people know my name today because of it. But I rather be known today based on my my my knowledge and my skills rather than based on that I was a you know a hacker of the of you know a hacker of a decade ago.
 
 [01:53:37] Art Bell:  
 Yeah, but you know it, and I know it, Kevin. On your tombstone, if they were telling the truth, they'd say Kevin the Hacker Mitnick. I mean, people get typecast, and you definitely are

@@ -207,11 +207,8 @@ That's one subject I don't even want to touch.
 [00:25:20] Art Bell:  
 Okay.
 
-[00:25:22] Unknown Speaker 1:  
-Okay.
-
-[00:25:23] Caller 4 (Brett):  
-Okay. Oh, I know what I wanted to talk about was that our Ohio State Buckeyes won the Rose Bowl today for the first time in 23 years, and everybody in Ohio here is really proud of them.
+[00:25:22] Caller 4 (Brett):  
+Okay. Okay. Oh, I know what I wanted to talk about was that our Ohio State Buckeyes won the Rose Bowl today for the first time in 23 years, and everybody in Ohio here is really proud of them.
 
 [00:25:36] Art Bell:  
 Congratulations!
@@ -1708,10 +1705,7 @@ Guess who's coming to dinner?
 I love you so much. I really do.
 
 [01:28:01] Art Bell:  
-All right, my dear. Thank you very much for the call and hang loose in Redding. Ah.
-
-[01:28:10] Unknown Speaker 2:  
-Ah.
+All right, my dear. Thank you very much for the call and hang loose in Redding. Ah. Ah.
 
 [01:28:11] Art Bell:  
 There are some things just too good not to take advantage of. Wildcard line, you're on the air. Hello.
@@ -2952,7 +2946,7 @@ And that's what? What do you think? You know, I've thought this to be one of the
 [01:58:27] Caller 40 (John):  
 Well, I was thinking, What they ought to do, if the vote is no confidence, the state of Arizona should, like, enact a law, I guess, to say that any law enforcement authority at the federal level that they would not recognize that individual's authority to arrest or detain citizens of Arizona.
 
-[01:58:52] Unknown Speaker 3:  
+[01:58:52] Art Bell:  
 Huh.
 
 [01:58:53] Caller 40 (John):  
@@ -3355,10 +3349,7 @@ All right. Well, thank you.
 Thank you, Art.
 
 [02:13:44] Art Bell:  
-Take care. Well, looks like we may have crashed this room. It says error 444. Network connection closed. Disconnected. Network connection closed.
-
-[02:13:55] Unknown Speaker 4:  
-Ha ha ha ha ha ha ha ha.
+Take care. Well, looks like we may have crashed this room. It says error 444. Network connection closed. Disconnected. Network connection closed. Ha ha ha ha ha ha ha ha.
 
 [02:14:00] Art Bell:  
 Ah well, I guess we found out what the limit of that room was. West of the Rockies, you're on the air. Hello.
@@ -3774,7 +3765,7 @@ You've heard it before?
 [02:23:05] Caller 46:  
 Yes. It was a couple years ago. A friend of mine and I were driving around, and we heard it all of a sudden broadcast on the air, and we were freaked out by it, and it's you know it counts down.
 
-[02:23:19] Unknown Speaker 5:  
+[02:23:19] Art Bell:  
 Yep.
 
 [02:23:20] Caller 46:  
@@ -3957,7 +3948,7 @@ Hi, Chris.
 [02:31:52] Caller 49 (Chris):  
 And there was the guy who called earlier about the dreams.
 
-[02:31:56] Unknown Speaker 6:  
+[02:31:56] Art Bell:  
 Yes.
 
 [02:31:57] Caller 49 (Chris):  
@@ -4041,7 +4032,7 @@ Right.
 [02:34:11] Caller 50 (John):  
 And she was supposed to come in July 4th, and I was kind of paranoid about it.
 
-[02:34:16] Unknown Speaker 7:  
+[02:34:16] Art Bell:  
 Ah.
 
 [02:34:17] Caller 50 (John):  
@@ -4065,13 +4056,13 @@ You know what? Now I'm beginning to remember. I- yes, I remember the seismologis
 [02:35:54] Caller 51:  
 Hey, Art. Three quick points, if I may, with more ultraviolet and X-rays reaching the upper atmosphere due to the thinning ozone layer.
 
-[02:36:04] Unknown Speaker 8:  
+[02:36:04] Art Bell:  
 Yes.
 
 [02:36:05] Caller 51:  
 I think we can expect more meteorological commotions as the ocean water heats up and the air rises and more cold air comes in, bringing rain and snow, as we're getting here in the winter. But the approach of not only rogue comets and asteroids, of which it's estimated there are over 30 trillion throughout the Milky Way,
 
-[02:36:28] Unknown Speaker 9:  
+[02:36:28] Art Bell:  
 Yep,
 
 [02:36:28] Caller 51:  

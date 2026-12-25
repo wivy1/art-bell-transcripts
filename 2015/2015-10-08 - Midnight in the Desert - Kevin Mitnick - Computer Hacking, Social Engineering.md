@@ -62,19 +62,19 @@ That's all it is. But maybe painted a different color than you know evade the co
 Yeah, I've interviewed Draper a number of times, by the way.
 
 [00:12:57] Kevin Mitnick:  
-Oh, you have? Oh, sure,
+Oh, you have?
 
-[00:12:59] Art Bell:  
-Yeah.
+[00:12:58] Art Bell:  
+Oh, sure, yeah.
 
 [00:12:59] Kevin Mitnick:  
-He's actually living in Vegas now, if you believe that. But in any event, so so are
+He's actually living in Vegas now, if you believe that. But in any event, so-
 
 [00:13:05] Art Bell:  
-A lot of people absconding from the law. Not that he is, but wait
+So are a lot of people absconding from the law. Not that he is, but-
 
 [00:13:12] Kevin Mitnick:  
-A second, I live there too.
+Wait a second, I live there too.
 
 [00:13:14] Art Bell:  
 Well,
@@ -95,10 +95,10 @@ I should notify you, buddy. I'm sorry to interrupt, but you're dropping a packet
 That's the hotel I'm in. I'm sorry.
 
 [00:13:48] Art Bell:  
-That's all right. I just thought I'd let. Or somebody's
+That's all right. I just thought I'd let you know.
 
-[00:13:50] Kevin Mitnick:  
-Hacking the connection. There you go. I'll speak slower. No, so so in any event, so Jobs had the idea. Hey, let's sell these at Berkeley's campus and you know make some money. And that was the actual initial funding for the Apple One board. So, kind of Apple computers started from this from dabbling in phone freaking, if you will. So it's quite an interesting story. In fact, there's going to be a new Steve Jobs movie. I think out Friday here in the states,
+[00:13:49] Kevin Mitnick:  
+Or somebody's hacking the connection. There you go. I'll speak slower. No, so so in any event, so Jobs had the idea. Hey, let's sell these at Berkeley's campus and you know make some money. And that was the actual initial funding for the Apple One board. So, kind of Apple computers started from this from dabbling in phone freaking, if you will. So it's quite an interesting story. In fact, there's going to be a new Steve Jobs movie. I think out Friday here in the states,
 
 [00:14:16] Art Bell:  
 Right?
@@ -149,10 +149,10 @@ Right?
 And you know, a higher lawyer.
 
 [00:16:29] Art Bell:  
-You got it
+You got it back?
 
 [00:16:30] Kevin Mitnick:  
-Back, and yeah, they basically the FCC the they had a hearing to see if I was rehabilitated enough to have my amateur radio ticket back, and they gave it back. So I still have it. Unfortunately, I haven't had time to use it, but I still have the ticket.
+And yeah, they basically the FCC the they had a hearing to see if I was rehabilitated enough to have my amateur radio ticket back, and they gave it back. So I still have it. Unfortunately, I haven't had time to use it, but I still have the ticket.
 
 [00:16:44] Art Bell:  
 All right. Well, guess what? It was announced today that the Heathkit company is back in business.
@@ -260,10 +260,10 @@ But so when I was in high school, this other kid said, "Hey, Kevin, you know, yo
 What kind of grade did you get?
 
 [00:24:31] Kevin Mitnick:  
-Well, I got an A. But the funny thing is, all
+Well, I got an A. But the funny thing is-
 
 [00:24:36] Art Bell:  
-Right, all right, hold it right there. We're at a break. We're hold it. We're at a break. We have to do these breaks.
+All right, all right, hold it right there. We're at a break. We're hold it. We're at a break. We have to do these breaks.
 
 [00:24:41] Amy Martin:  
 Dark Matter Network News. I'm Amy Martin. A report from the Royal Institute of International Affairs claims that information security at world nuclear facilities may be severely lacking. The lead author of the report outlined on October 5th that she didn't expect to find as many vulnerabilities as she did. She says the nuclear industry is not mature at all when it comes to cybersecurity. It's barely starting to deal with the issue. She also admits, for me, the really scary scenario is when a well-financed terrorist group like ISIS meets a hacker for hire company like the kind seen in Russia that may be extremely sophisticated and not have a lot of ethics. We need to address the cybersecurity vulnerabilities in the nuclear sector immediately. In the past, nuclear facilities have been vulnerable to worms such as the 2010 Stuxnet infiltration of Iran's nuclear facilities, as well as a 2003 Slammer worm, which brought down reactor core safety data in a nuclear power plant in Ohio. In 2014, hackers also stole the blueprints to two nuclear reactors in Korea, demanding money from companies as they threatened to release the data in a public exploit. Scientists have sequenced DNA from ancient human genomes for the first time. A 4,500-year-old skeleton found in Ethiopia was sequenced from preserved genetic materials in the bones surrounding the inner ear. The subject is said to be of a population of Neolithic hunter-gatherers that migrated to the continent from both Europe and Asia, according to the journal Science, the DNA reaches deep into the continent, spreading even to groups considered isolated, such as the Khoisan of South Africa and pygmies of the Congo. In an announcement this morning, scientists with NASA's New Horizons mission have confirmed blue skies and water ice on Pluto. Scientists speculate that the blue haze surrounding Pluto might actually be caused by a scattering of light from red and gray particles. Check out these photographs and more on `nasa.gov`. A woman in China reported to her doctor because she felt that she was cursed by evil spirits after hearing a recurring scratching sound accompanied by severe headaches. The woman was treated with painkillers and released, but the noises and pain continued to persist. The symptoms first started after a hike with her boyfriend. After praying at a temple, and medicines didn't seem to help, she returned to her physician, who this time noticed something quite strange. The woman's inner ear was covered with a thick web-like substance. That's when the physician discovered that the 25-year-old had a spider living in her ear. After subduing the arachnid with anesthetics, the physician was able to exorcise the small eight-legged demon living in her ear canal. This has been Amy Martin with Dark Matter Network News.
@@ -308,10 +308,10 @@ Yeah, it was just way too easy.
 All right. So at some point between the phone freaking and the hacking and high school, at some point there you turned the corner with computers. How did that happen?
 
 [00:29:40] Kevin Mitnick:  
-What do you mean by turn the corner? You mean turn
+What do you mean by turn the corner? You mean-
 
 [00:29:42] Art Bell:  
-The corner? In other words, from phone freaking and messing around in school, you somehow then graduated to I don't know bigger and more dangerous things.
+Turn the corner. In other words, from phone freaking and messing around in school, you somehow then graduated to I don't know bigger and more dangerous things.
 
 [00:29:53] Kevin Mitnick:  
 Oh yeah. Well, you know, I start you know started more hacking into the phone company because at the time I was definitely interested in phone phreaking. Then I took the ability of learning about computer systems to breach Pacific Bell and General Telephones computer networks and gain control of you know what you know phone company switches, if you will. So basically, had the ability to do anything with anybody's phone service in you know in California at the time, California, Nevada, and that's kind of what. And we did it not really for any you know not any malicious purposes. It was more for pulling pranks, like changing what they call the line class code in a switch on a phone number. What that did is change the type of service. So you know we'd go in and change you know our friends' home phones to pay phones. Yeah. So every time they'd make a call, say please deposit you know twenty five cents to the point of you know, changing their service to a prison phone, so they could only make collect calls.
@@ -341,10 +341,10 @@ Let's stop here. How did the f How did the FBI get on to you?
 Well, one of the guys that was kind of hacking with me got upset with me, and he basically called the FBI and told them what I was doing. So it was basically
 
 [00:32:42] Art Bell:  
-You were ratted out. I
+You were ratted out.
 
 [00:32:43] Kevin Mitnick:  
-Was doing at the time, and so he acted as an informant and basically told them what you know told them what's going on.
+I was doing at the time, and so he acted as an informant and basically told them what you know told them what's going on.
 
 [00:32:50] Art Bell:  
 So you were ratted out.
@@ -440,16 +440,16 @@ Didn't matter. And so I was held in what they called a hole in the Metropolitan 
 Wait a minute. What were the actual charges?
 
 [00:36:18] Kevin Mitnick:  
-Possession of unauthorized access devices. So I had access codes to be able to dial into MCI, which was a long distance carrier, and then hacking into DEC, Digital Equipment Corporation, and getting access to source code of one of their security tools that acted as an automated hacker because I wanted to learn how the tool worked. So well, that's fairly
+Possession of unauthorized access devices. So I had access codes to be able to dial into MCI, which was a long distance carrier, and then hacking into DEC, Digital Equipment Corporation, and getting access to source code of one of their security tools that acted as an automated hacker because I wanted to learn how the tool worked. So-
 
 [00:36:41] Art Bell:  
-Serious, actually.
+Well, that's fairly serious, actually.
 
 [00:36:42] Kevin Mitnick:  
-Anyway, there were serious charges, but so so so in any event, you know, later on, I you know, after about a year, I was able to get out of there because before
+Anyway, there were serious charges, but so so so in any event, you know, later on, I you know, after about a year, I was able to get out of there because-
 
 [00:36:51] Art Bell:  
-We even leave, before we even leave this, what's it like to spend a year in solitary?
+Before we even leave, before we even leave this, what's it like to spend a year in solitary?
 
 [00:36:58] Kevin Mitnick:  
 It was pretty tough. Can you imagine? You know, like all your listeners going into their bathroom, you know, in their home and shutting the door behind them and not leaving for a year. Now, mind you, they allowed you to shower for you know three times a week. They let you go into this recreational area that wasn't so much bigger, you know, one hour a day.
@@ -644,13 +644,19 @@ Yeah, yeah, they were still after me. So I kind of figured it out kind of quickl
 Listen, I'm sorry to stop you. You're a little bit distorted now. I don't know whether you're speaking loudly and far from the mic, or you need to adjust the volume or something. But this time you began to get a little distorted, like you were hitting it too hard.
 
 [00:48:35] Kevin Mitnick:  
-Sorry about that. How's it now? Is
+Sorry about that. How's it now? Is that good?
 
 [00:48:37] Art Bell:  
-That good? Yes, better. Okay, better. Maybe
+Yes, better.
+
+[00:48:38] Kevin Mitnick:  
+Okay.
+
+[00:48:39] Art Bell:  
+Better.
 
 [00:48:39] Kevin Mitnick:  
-I was just getting too excited.
+Maybe I was just getting too excited.
 
 [00:48:40] Art Bell:  
 Yeah. Anyway, I oh I understand. And so they sent this guy sort of make friends with you and see if he could get you
@@ -671,7 +677,13 @@ Sure.
 I put it over at a friend's house. And then, because I was such a smartass at the time, I decided to go over to the local donut shop and I bought an assorted dozen donuts. And I wrote with a sharpie on the box " FBI donuts." I stick it in the refrigerator, and then on a piece of paper outside the refrigerator with a magnet, I put FBI donuts inside, like with the Intel logo. How you say Intel inside or whatever? I made FBI donuts inside. So they actually raided me the next morning at six a.m. At six a.m., they you know they were trying to the key into my door, but I opened it, and all these federal agents, you know, storming into my apartment in my small one bedroom apartment, and the only thing they found were the FBI donuts. They were pretty pissed. So this is another reason why the government, I think, came down on me quite hard, is because I was such a smartass. And
 
 [00:53:08] Art Bell:  
-Well, okay, I mean, okay, so they obviously, or did they arrest you on the spot? And if so, what for? For? No, they didn't. Okay.
+Well, okay, I mean, okay, so they obviously, or did they arrest you on the spot? And if so, what for?
+
+[00:53:14] Kevin Mitnick:  
+No, they didn't.
+
+[00:53:14] Art Bell:  
+No, they didn't. Okay.
 
 [00:53:16] Kevin Mitnick:  
 No, they have no evidence that I was doing anything. You know, they had no concrete evidence.
@@ -683,10 +695,10 @@ All right, but after FBI doings, they hated your guts even more.
 I think so.
 
 [00:53:25] Art Bell:  
-Yeah, I
+Yeah.
 
 [00:53:25] Kevin Mitnick:  
-Think I ruffled a few feathers.
+I think I ruffled a few feathers.
 
 [00:53:27] Art Bell:  
 All right, so then how did they eventually get you?
@@ -695,7 +707,13 @@ All right, so then how did they eventually get you?
 Well, eventually, you know, you fast forward. I'm, you know, I lived in Denver, Colorado, as working for a law firm, and then I left there and went to Seattle and worked as a help desk analyst at a hospital there, and then eventually, well, what happened in Seattle? I was nearly caught.
 
 [00:53:47] Art Bell:  
-Back away a little more from the mic. Okay, getting very excited. Okay.
+Back away a little more from the mic.
+
+[00:53:49] Kevin Mitnick:  
+Okay.
+
+[00:53:49] Art Bell:  
+Getting very excited. Okay.
 
 [00:53:52] Kevin Mitnick:  
 So I was living in Seattle and I was almost apprehended there, and I was able to get away before they knew that it was Kevin Mitnick, and that's again a longer story.

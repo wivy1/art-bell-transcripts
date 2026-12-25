@@ -3910,10 +3910,10 @@ Yeah. Trying to a lot of people think that.
 You're trying to dispel it because you don't want the your pub the public to believe what I'm saying right now.
 
 [02:39:06] Art Bell:  
-Because I'm a deceiver would have to be the you
+Because I'm a deceiver would have to be the-
 
 [02:39:09] Caller 41:  
-would have to be if you were. But I don't believe you are because you've expressed that you're libertarian unless you're real tricky. All the way around, which I don't believe. I guess if you was, you know, with Satan, you'd be as tricky as they get. But you know, I like you, Art. I'm not gonna diss you at all. I really do. I like you a lot.
+You would have to be if you were. But I don't believe you are because you've expressed that you're libertarian unless you're real tricky. All the way around, which I don't believe. I guess if you was, you know, with Satan, you'd be as tricky as they get. But you know, I like you, Art. I'm not gonna diss you at all. I really do. I like you a lot.
 
 [02:39:25] Art Bell:  
 I'm out of time. Listen. I—I gotta go. I gotta go. I gotta go. I gotta go.

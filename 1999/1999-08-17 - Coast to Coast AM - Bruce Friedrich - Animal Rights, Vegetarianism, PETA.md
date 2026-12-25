@@ -3859,10 +3859,10 @@ I work all by my lonesome self.
 You do an amazing job. Is there nothing that I can do? I want to be.
 
 [03:32:18] Art Bell:  
-There really isn't. If there was any, anything at all, I noticed that a lot of these other talk show hosts have, you know, people that help them out and interns and that kind of thing. I wouldn't know what to do with somebody. Honest to God, if I if I thought you could help, I would I would absolutely have responded,
+There really isn't. If there was any, anything at all, I noticed that a lot of these other talk show hosts have, you know, people that help them out and interns and that kind of thing. I wouldn't know what to do with somebody. Honest to God, if I if I thought you could help, I would I would absolutely have responded.
 
 [03:32:40] Caller 24 (Steve):  
-sir. I would polish your shoes. I will polish your webcam. I will do anything. I want to be close to the presence. You keep me alive.
+Sir, I would polish your shoes. I will polish your webcam. I will do anything. I want to be close to the presence. You keep me alive.
 
 [03:32:48] Art Bell:  
 I well

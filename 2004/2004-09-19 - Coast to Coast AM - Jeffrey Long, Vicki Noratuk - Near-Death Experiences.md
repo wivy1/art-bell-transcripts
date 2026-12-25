@@ -1231,8 +1231,8 @@ Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first 
 [01:28:31] Art Bell:  
 It is an amazing night underway. Doctor Jeffrey Long, who's a radiation oncologist, has brought us Vicki Noratuk, blind since birth. She's never seen a thing until she died. At least died for about four minutes, and we're right in the middle of listening to what occurred during that period of time. Stay right there. Once again, Doctor Jeffrey Long and Vicki Noratuk, you two, welcome back.
 
-[01:29:17] Unknown Speaker 2:  
-Thank you,
+[01:29:17] Vicki Noratuk:  
+Thank you.
 
 [01:29:18] Art Bell:  
 Vicki. Just a quick one here, and it's another one of these sort of questions that I guess maybe all of us wonder about. But could you ask your guest, please, Art? For me, this is Doctor Nothing in Eugene, Oregon. How seeing for the first time translated to her other senses? In other words, for example, the fabric and bulk of a nurse's coat, as compared to something only felt before or imagined. Was there any of that kind of detail in the early stages when you realized you suddenly had sight?
@@ -2122,7 +2122,7 @@ Right.
 [02:39:46] Caller 14 (Sharon):  
 And in the recovery room, I was out of my body, up in the corner, watching them work on my body.
 
-[02:39:58] Unknown Speaker 3:  
+[02:39:58] Art Bell:  
 Wow!
 
 [02:39:59] Caller 14 (Sharon):  

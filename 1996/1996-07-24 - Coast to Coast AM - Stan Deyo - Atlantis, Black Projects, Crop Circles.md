@@ -664,10 +664,16 @@ So
 We have to have the sunlight. What I'm trying to get to is this: there is growing concern, very much so, about the stability of the output of our sun. It is increasing. It is a variable energy output star now. It's been upgraded. Now we are reasonably certain from ancient writings and from Nostradamus as well that there will be a time when we see a double sun, whether it be from cloud occlusion or dust or smoke, or whether it actually be the sun itself, the phase state changing, where we have a core that's brighter than the outer shell and it looks like to. I don't know. We do know that the energy is picking up from the sun, and this could very well increase our global warming. We think it has already, and cause tremendous weather storms. Now you know for a fact that we've had a 10% increase in natural disasters over the last twelve months. And if you look at your weather right now across the United States, the tornadoes, the rainstorms, the hailstorms, this is not normal. We're having a lot more than we normally get.
 
 [00:56:18] Art Bell:  
-That certainly is true with respect to the United States. Now you're in Australia, so maybe you can tell us: is this a worldwide phenomenon, as you would imagine it would be, or is it? Yes.
+That certainly is true with respect to the United States. Now you're in Australia, so maybe you can tell us: is this a worldwide phenomenon, as you would imagine it would be, or is it?
+
+[00:56:30] Stan Deyo:  
+Yes.
+
+[00:56:31] Art Bell:  
+Yes?
 
 [00:56:31] Stan Deyo:  
-Yes. Yes. Yes. We've had we've had very unusual weather. We've just come through a bout of electric storms here in the West, where we hardly ever have this kind of stuff. The eastern states have had near flooding in Queensland and New South Wales; those are states. Tremendous rains over the last few months. We've had crop damage, and we've had drought-stricken areas. We've just had tremendous reversals of climate, and that's just our country. I mean, in India, they've had tremendous flooding and hurricanes this year. Where else? I haven't checked on Africa. I'm sure we've got problems over there. But it is-it is not just a U.S. phenomenon. It is widespread.
+Yes. Yes. We've had we've had very unusual weather. We've just come through a bout of electric storms here in the West, where we hardly ever have this kind of stuff. The eastern states have had near flooding in Queensland and New South Wales; those are states. Tremendous rains over the last few months. We've had crop damage, and we've had drought-stricken areas. We've just had tremendous reversals of climate, and that's just our country. I mean, in India, they've had tremendous flooding and hurricanes this year. Where else? I haven't checked on Africa. I'm sure we've got problems over there. But it is-it is not just a U.S. phenomenon. It is widespread.
 
 [00:57:07] Art Bell:  
 Well, let me tell you how serious it is in the U.S. Through our farm belt, there were reports on our networks, here, Stan, that our farm belt is in the process-get this-of turning into a desert. Now, if the American farm belt turns into a desert, we've got problems.

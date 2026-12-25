@@ -5632,13 +5632,13 @@ Yep. At this, let's see. At this time of night, ah, there would be. At this time
 Well, we got about three hours of sun today.
 
 [05:46:30] Art Bell:  
-Three hours of sun,
+Three hours of sun, huh?
 
 [05:46:31] Caller 49 (Chris):  
-Huh? And I'm giving it the benefit of the doubt. I don't
+And I'm giving it the benefit of the doubt. I don't know if it was the sun or the moon.
 
-[05:46:34] Art Bell:  
-Know if it was the sun or the moon. Well, as I recall, the sun kind of comes up to the horizon and then quickly goes down.
+[05:46:36] Art Bell:  
+Well, as I recall, the sun kind of comes up to the horizon and then quickly goes down.
 
 [05:46:42] Caller 49 (Chris):  
 That's pretty much what it does. It waves as it passes by.
@@ -5665,10 +5665,10 @@ And that's about.
 Yeah.
 
 [05:46:51] Caller 49 (Chris):  
-I got two things for you. One's a cat story. I think you'll get a kick out of. All
+I got two things for you. One's a cat story. I think you'll get a kick out of.
 
 [05:46:54] Art Bell:  
-Right.
+All right.
 
 [05:46:55] Caller 49 (Chris):  
 My parents picked up a 15 pound tom cat. An outdoor cat.
@@ -6206,13 +6206,22 @@ A cup of tea. Yeah.
 Have a good one, Art.
 
 [06:14:38] Art Bell:  
-Right, you two. First time caller line, you're on the air. Yeah, Art. Yes.
+Right, you too. First time caller line, you're on the air.
+
+[06:14:43] Caller 59 (Ron):  
+Yeah, Art?
+
+[06:14:43] Art Bell:  
+Yes.
 
 [06:14:44] Caller 59 (Ron):  
 This is Ron from Deadman Lake, Alaska.
 
 [06:14:48] Art Bell:  
-Hi, Ron. Hi.
+Hi, Ron.
+
+[06:14:48] Caller 59 (Ron):  
+Hi.
 
 [06:14:49] Art Bell:  
 Boy, now there's a name, Deadman Lake.

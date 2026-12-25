@@ -1441,10 +1441,10 @@ Oh, that's me.
 That's you.
 
 [02:58:22] Caller 7 (Anna):  
-Hi. Where Where
+Hi.
 
 [02:58:23] Art Bell:  
-are you, dear?
+Where- where are you, dear?
 
 [02:58:24] Caller 7 (Anna):  
 Anna, and I'm in Ithaca, New York.

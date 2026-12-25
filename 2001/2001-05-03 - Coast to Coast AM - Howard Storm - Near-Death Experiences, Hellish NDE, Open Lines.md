@@ -1964,13 +1964,13 @@ Okay, all right then.
 It was horrible.
 
 [02:44:48] Caller 19 (Dave):  
-Okay,
+Okay.
 
 [02:44:49] Art Bell:  
-all right, all right,
+All right?
 
 [02:44:50] Caller 19 (Dave):  
-sir.
+All right, sir.
 
 [02:44:50] Art Bell:  
 All right, thank you. East of the Rockies, you're on the air.

@@ -1213,13 +1213,19 @@ And they're still showing that thing somewhere.
 Right. I just wanted you to maybe comment about that experience beyond the residual checks.
 
 [01:20:53] Caller 11 (Jeff):  
-The experience of it. Yeah. Number one.
+The experience of it.
+
+[01:20:56] Art Bell:  
+Yeah.
 
 [01:20:56] Caller 11 (Jeff):  
-And
+Number one.
+
+[01:20:57] Art Bell:  
+Yeah.
 
 [01:20:57] Caller 11 (Jeff):  
-my second question. I'll listen off the air.
+And my second question. I'll listen off the air.
 
 [01:20:59] Unknown Speaker 1:  
 Huh.

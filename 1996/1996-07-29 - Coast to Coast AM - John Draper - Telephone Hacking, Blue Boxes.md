@@ -638,10 +638,10 @@ I'm not going to. Do you hear that, guys? He's not going to. You have truly give
 Absolutely, without a doubt.
 
 [00:44:39] Art Bell:  
-Absolutely, without a doubt. All right. So anyway, here's the blue box. This sucker will allow you to access satellites, all kinds of things, right? Right.
+Absolutely, without a doubt. All right. So anyway, here's the blue box. This sucker will allow you to access satellites, all kinds of things, right?
 
 [00:44:49] John Draper:  
-So I get a call. Actually, I get a call from this guy, Ron Rosenbaum, who was working on an article for Esquire magazine.
+Right. So I get a call. Actually, I get a call from this guy, Ron Rosenbaum, who was working on an article for Esquire magazine.
 
 [00:45:00] Art Bell:  
 Oh,

@@ -2412,10 +2412,10 @@ Imagine anonymous minds projecting. West of the Rockies, you're on the air with 
 You know, this is Gary calling from KIDO in Idaho.
 
 [03:12:24] Art Bell:  
-Yes,
+Yes, sir.
 
 [03:12:24] Caller 13 (Gary):  
-sir. And my question was, Dr. Mishlove, you said that there was the Bible itself didn't say that it was the only word of God or the only way. And in the Bible, it said that Christ says that He is the light, and through Him only we can reach salvation. Do you think that possibly some of these, some of this is confused with translations and editing over the many years of different translations, and why it may appear that's true, but really isn't?
+And my question was, Dr. Mishlove, you said that there was the Bible itself didn't say that it was the only word of God or the only way. And in the Bible, it said that Christ says that He is the light, and through Him only we can reach salvation. Do you think that possibly some of these, some of this is confused with translations and editing over the many years of different translations, and why it may appear that's true, but really isn't?
 
 [03:12:54] Jeffrey Mishlove:  
 Well, actually, I'm not really certain. I was thinking primarily of what the Torah or the Old Testament.

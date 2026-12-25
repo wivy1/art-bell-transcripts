@@ -323,10 +323,16 @@ Yes. And the reason is, I don't think our government or any of our foreign polic
 All right. Well, I appreciate your call, but their actions may preclude any possibility of their generally winning the public's approval. And by that, I mean the so-called Freemen have taken actions that I think have already pretty much condemned them in the eyes of the public and precluded support, even from militia groups around the country. I think everybody stood back from this one, took a fair look at what was going on, and said, " Hey, this is not Waco. This is not Ruby Ridge. This is a very different situation, and I and I I do believe that people listen to a couple or three days of calls that we took the pains to get here from people in Montana trying to find out the unscreened truth for you about you know what's going on there, and I think it had an effect on our international line. You're on the air. Good morning.
 
 [00:39:24] Caller 6 (Miss Yang):  
-Good morning. This is no, I should say good afternoon. This is Miss Yang calling
+Good morning. This is no, I should say good afternoon. This is Miss Yang calling from Shenzhen, China.
 
 [00:39:30] Art Bell:  
-From Shenzhen, China. From Shenzhen? Yes. Hello. From Shenzhen, China.
+From Shenzhen?
+
+[00:39:31] Caller 6 (Miss Yang):  
+Hello.
+
+[00:39:32] Art Bell:  
+Yes. Hello. From Shenzhen, China.
 
 [00:39:34] Caller 6 (Miss Yang):  
 Yes.

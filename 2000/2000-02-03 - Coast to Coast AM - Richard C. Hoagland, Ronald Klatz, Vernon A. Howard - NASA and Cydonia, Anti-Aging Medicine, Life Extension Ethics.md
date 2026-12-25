@@ -1651,10 +1651,10 @@ Well, he said that he didn't. He was concerned about he's equating a fertilized 
 He doesn't want any birth control.
 
 [02:15:09] Ronald Klatz:  
-Well, that's probably true. And
+Well, that's probably true.
 
 [02:15:13] Art Bell:  
-that's that's where.
+And that's that's where.
 
 [02:15:14] Ronald Klatz:  
 Well, then we're going to have to leave the planet, and hopefully, you know, your your Mr. Hoagland and others of his bent are going to have to

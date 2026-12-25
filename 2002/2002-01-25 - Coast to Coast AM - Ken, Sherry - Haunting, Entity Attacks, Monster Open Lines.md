@@ -1538,10 +1538,10 @@ To be going out and digging. I mean, bones are one thing, but digging up essenti
 I don't know. Yeah, I do. I do have some mixed feelings, but I think it's fascinating. And I believe in the creator, and I think that it's not going to go any is further than than he'll he'll put a stop to it. I think if it, I don't know, but yeah, we could talk all night. I had I had a real interesting experience. I'll tell you about here. Two weeks ago, well maybe a little longer now. We have a daughter who we adopted. Who she's seven, and this this really shook me up. But we came home from church. It was at night, and I ran across the road to check the mail. My wife was sitting in the van, and she started running. A car came flying by, and I screamed. And something that we couldn't see grabbed her by the neck and jerked her back.
 
 [01:25:10] Art Bell:  
-You saw that you saw that happen,
+You saw that, you saw that happen, sir?
 
 [01:25:12] Caller 2 (Chuck):  
-Sir. Right in front of our eyes, my wife just this happened. I don't know. It's been a few weeks ago, and it was just the guy was flying down the road.
+Right in front of our eyes, my wife just this happened. I don't know. It's been a few weeks ago, and it was just the guy was flying down the road.
 
 [01:25:21] Art Bell:  
 And you saw her move as if by a totally unseen force.

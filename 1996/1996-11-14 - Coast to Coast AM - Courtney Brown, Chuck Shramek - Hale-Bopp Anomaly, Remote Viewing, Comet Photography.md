@@ -1583,10 +1583,10 @@ It's reinforced. I can't get that word. I'll have to call him up and find out wh
 Bunker-like.
 
 [02:48:20] Courtney Brown:  
-Yeah, it's bunker-like. It's this is just a perception that he had. Doctor,
+Yeah, it's bunker-like. It's this is just a perception that he had.
 
 [02:48:25] Art Bell:  
-If you would stay close to your phone, please.
+Doctor, if you would stay close to your phone, please.
 
 [02:48:27] Courtney Brown:  
 Oh yeah, this is just a perception that he had. I'm sorry, Art.

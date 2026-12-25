@@ -2842,17 +2842,14 @@ Angel kisses. Is that what mommy told you?
 [02:43:49] Caller 27 (Leslie):  
 No, actually, just people on the street.
 
-[02:43:53] Unknown Speaker 1:  
-Thank
-
 [02:43:57] Art Bell:  
 Thank you, dear. I gotta go.
 
 [02:43:59] Caller 27 (Leslie):  
-Okay,
+Okay, thanks.
 
 [02:43:59] Art Bell:  
-thanks. See you later. Wildcard line, you're on the air. Hello.
+See you later. Wildcard line, you're on the air. Hello.
 
 [02:44:05] Caller 28:  
 Wildcard, let me turn off my ATS.
@@ -3995,10 +3992,10 @@ Great. That's great. One more thing.
 Yes.
 
 [03:23:11] Caller 44:  
-I was just dreaming to close up your show with the Italian coster coster stuff.
+I was just dreaming to close up your show with the Italian Coast to Coast and stuff.
 
-[03:23:17] Unknown Speaker 1:  
-Well,
+[03:23:17] Art Bell:  
+Well, I—
 
 [03:23:18] Caller 44:  
 I'll try. I'll try one of these days. You know, to get hold of you and do the coster. I think it sounds beautiful. You know.

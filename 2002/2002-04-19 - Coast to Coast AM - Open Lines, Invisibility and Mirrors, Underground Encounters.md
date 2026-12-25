@@ -1099,19 +1099,19 @@ Now, this gentleman is is claiming that he has invisibility powers. That's
 Right. Yes, yes, yes, yes, yes. I do. That's right. And and by God, he got by all of the the Secret Service, and they don't have the they didn't have a clue how he did it, and he claimed he was invisible. You're absolutely right. He's done that with not just this president, but I believe several others.
 
 [01:17:59] Caller 11 (Tom):  
-Yes, that's what I was going to get to next. He also did it with President Clinton. Now, think about it. If this guy didn't have this power, then I mean, he got through the first time. You would think they'd be watching for him again, right? Wouldn't he be on that list of possibility, a
+Yes, that's what I was going to get to next. He also did it with President Clinton. Now, think about it. If this guy didn't have this power, then I mean, he got through the first time. You would think they'd be watching for him again, right? Wouldn't he be on that list of possibility,
 
 [01:18:18] Art Bell:  
-Danger
+Big, big time.
 
 [01:18:19] Caller 11 (Tom):  
-To the president?
+A danger to the president?
 
 [01:18:20] Art Bell:  
-Big time,
+Big time, sir.
 
 [01:18:22] Caller 11 (Tom):  
-Sir. So how is it that he does it a second time?
+So how is it that he does it a second time?
 
 [01:18:27] Caller 11 (Tom):  
 There we go with a documented point. I mean, we got video and cameras everywhere. It'd be amazing to to really sit back and look at the video and see when he actually appeared. I mean, it's got to be a bump right then and there.
@@ -1213,10 +1213,7 @@ From Scotland.
 You are the first caller from Scotland. Where are you, please?
 
 [01:24:05] Caller 13 (recording):  
-I'm in
-
-[01:24:06] Caller 13 (recording):  
-Madrid, Spain.
+I'm in Madrid, Spain.
 
 [01:24:07] Art Bell (recording):  
 In Madrid, Spain. On the international line, you're on the air. Hello.
@@ -1287,10 +1284,7 @@ Uh huh. Who do you think you've reached?
 I have no idea. So who?
 
 [01:26:33] Art Bell (recording):  
-Well, you you you
-
-[01:26:34] Art Bell (recording):  
-Wanted what kind of pizza?
+Well, you you you wanted what kind of pizza?
 
 [01:26:36] Caller 18 (recording):  
 Oh, I don't want any pizza. No thanks.
@@ -2139,16 +2133,13 @@ Especially one of my daughters. We tried it together, and she said she could see
 So
 
 [02:19:19] Caller 26:  
-We can see each other change, as we said, across from each other, about three foot. We can stare into each other's face and see different people through.
+We can see each other change, as we said, across from each other, about three foot. We can stare into each other's face and see different people come through.
 
 [02:19:31] Art Bell:  
-What
+Boy, is that odd.
 
 [02:19:32] Caller 26:  
-The faces change. So
-
-[02:19:33] Caller 26:  
-I'm not so sure about the mirror being the key to to going into the infinite reality.
+Watch the faces change. So I'm not so sure about the mirror being the key to to going into the infinite reality.
 
 [02:19:41] Art Bell:  
 Well, I hate to use this analogy because people will jump all over it, but maybe it's like the Ouija board. In other words, the Ouija board is not in it of itself any special magic key to communication with the other side. However, the intent that you place behind what you're doing when you play with Ouija board may be.

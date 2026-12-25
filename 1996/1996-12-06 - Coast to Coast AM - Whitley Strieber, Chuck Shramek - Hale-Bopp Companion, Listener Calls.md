@@ -1006,10 +1006,16 @@ I was wondering for Whitley more about visitations. So we're we're actually off 
 Well, it has always been absolutely out of my control until the past about two years and three years, and it's become much more in my control now. And it now they show up in the context of responding to specific needs and questions that are articulated in one way or another by me, and they don't show up at other times in my life, at least very rarely. Like for example, in 1994, I probably had 50 or 60 encounters. in 1996. So far, I've had four, and each one of them has been extremely conscious and has started when I was awake. It's been very, very different from the way it was in the past. It's much less automatic and arbitrary. It's gradually focusing into a relationship, slowly but surely, and it's beginning to be functional as a relationship.
 
 [01:11:45] Caller 14 (Jessica):  
-The last one that I had, it seemed to come. It was strange. There were these beings that like the leader or something. I was kind of confused at the time, but seemed to be the leader, and they had me sort of levitated, and they took this metal, like pyramid type, shaped thing, and they took it from like the third eye and went down my body, and then I don't really remember anything after that. But I know that like a week and a half after that, I was like totally high. Yeah. I mean, and I had so much energy, I couldn't believe it. And well,
+The last one that I had, it seemed to come. It was strange. There were these beings that like the leader or something. I was kind of confused at the time, but seemed to be the leader, and they had me sort of levitated, and they took this metal, like pyramid type, shaped thing, and they took it from like the third eye and went down my body, and then I don't really remember anything after that. But I know that like a week and a half after that, I was like totally high.
+
+[01:12:36] Whitley Strieber:  
+Yeah.
+
+[01:12:36] Caller 14 (Jessica):  
+I mean, and I had so much energy, I couldn't believe it. And
 
 [01:12:40] Whitley Strieber:  
-You know, there's a very specific practice involving opening the third eye, that in that is a matter of connecting that particular part of your body to the solar plexus down in the center of your body, and it sounds to me like something happened to you along the lines that they did that, but really, really well, and you got into touch with some some some powerful energy from that.
+Well, you know, there's a very specific practice involving opening the third eye, that in that is a matter of connecting that particular part of your body to the solar plexus down in the center of your body, and it sounds to me like something happened to you along the lines that they did that, but really, really well, and you got into touch with some some some powerful energy from that.
 
 [01:13:09] Caller 14 (Jessica):  
 Yeah,

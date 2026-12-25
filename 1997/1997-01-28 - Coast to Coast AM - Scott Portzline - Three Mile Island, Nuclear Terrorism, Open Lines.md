@@ -1120,7 +1120,19 @@ Okay. I'm concerned with, in fact, I'm part of a task force that's investigating
 Not familiar with that. I know who would be. The Nuclear Information Resource Services in Washington D.C. And you can get to them through a link on my page.
 
 [01:42:48] Caller 14:  
-Okay, but we're doing-we are the task force who's doing the investigation. We just, in fact, we just met with a committee today. Oh, great! We have an ongoing investigation right now. Well, what do you know? Quite a bit. There, and and there has been heavy leakage out there. In fact, a test was conducted by Greenpeace during this last summer, and there was news release at the end of October regarding their findings.
+Okay, but we're doing-we are the task force who's doing the investigation. We just, in fact, we just met with a committee today.
+
+[01:42:55] Scott Portzline:  
+Oh, great!
+
+[01:42:55] Caller 14:  
+We have an ongoing investigation right now.
+
+[01:42:57] Art Bell:  
+Well, what do you know?
+
+[01:42:59] Caller 14:  
+Quite a bit. There, and and there has been heavy leakage out there. In fact, a test was conducted by Greenpeace during this last summer, and there was news release at the end of October regarding their findings.
 
 [01:43:14] Scott Portzline:  
 Is that a military reactor?

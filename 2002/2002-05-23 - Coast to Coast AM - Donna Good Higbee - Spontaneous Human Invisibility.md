@@ -826,11 +826,11 @@ I did, I did. That fits in perfectly. A helium sun, I think, might appear that w
 [01:29:27] Art Bell:  
 Yeah, I know.
 
-[01:29:28] Art Bell:  
-And now
+[01:29:28] Donna Good Higbee:  
+Well-
 
-[01:29:29] Art Bell:  
-I'll get a million emails about it.
+[01:29:28] Art Bell:  
+And now I'll get a million emails about it.
 
 [01:29:32] Donna Good Higbee:  
 Okay, so we did establish that though that the geomagnetics is going towards zero, and the Schumann resonance, which is the electromagnetic frequencies of the Earth, is rising.

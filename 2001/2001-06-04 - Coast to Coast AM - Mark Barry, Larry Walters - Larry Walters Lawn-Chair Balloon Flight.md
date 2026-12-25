@@ -582,10 +582,7 @@ Say again the name of the airport?
 Torrance. Torrance Airport.
 
 [00:31:48] Unknown Speaker 1 (recording):  
-Roger, that's Torrance. Sir, can you give me the direction of your drift
-
-[00:31:58] Unknown Speaker 1 (recording):  
-In the winds aloft? Over.
+Roger, that's Torrance. Sir, can you give me the direction of your drift in the winds aloft? Over.
 
 [00:32:03] Larry Walters (recording):  
 This is KLW-91602, [unclear].

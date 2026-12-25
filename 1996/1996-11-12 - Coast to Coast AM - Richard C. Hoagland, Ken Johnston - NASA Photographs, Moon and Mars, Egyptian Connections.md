@@ -1214,16 +1214,16 @@ And now the previous caller who kind of you know snippily seemed to be challengi
 No, obviously.
 
 [01:57:46] Richard C. Hoagland:  
-Because what I'm what I'm saying is that the Masonic tradition. Remember, the United States of America was founded by Mason. Richard,
+Because what I'm what I'm saying is that the Masonic tradition. Remember, the United States of America was founded by Mason.
 
 [01:57:57] Art Bell:  
-You've got to remember that people on the radio in the middle of the night half hear things and take them many times the wrong way or leap on them to forward their own agenda of dislike.
+Richard, you've got to remember that people on the radio in the middle of the night half hear things and take them many times the wrong way or leap on them to forward their own agenda of dislike.
 
 [01:58:09] Richard C. Hoagland:  
-If you are a real American, meaning someone who believes in equality of opportunity, freedom of inquiry, the Bill of Rights, the Constitution, kind of hold a soft spot in your heart for Thomas Jefferson and all those guys. Sure. Then you are extolling in public what the Masonic tradition in private is teaching. What is interesting is that Kennedy apparently was seeking to extend that identical philosophy and and protocol as part of a technological outreach program to our nearest planetary neighbor, to bring back information that could expand this concept of a democratic republic under under law under God. And something happened. And what we're trying to figure out, since it's clear now that that was the intent, and the participants are all part of the brotherhood who made this incredible miracle take place and happen. We got to figure out what went wrong. We have to make it go right again, and the only way that's going to happen is if a lot of people in this country get involved and demand to know the truth. Good enough.
+If you are a real American, meaning someone who believes in equality of opportunity, freedom of inquiry, the Bill of Rights, the Constitution, kind of hold a soft spot in your heart for Thomas Jefferson and all those guys. Sure. Then you are extolling in public what the Masonic tradition in private is teaching. What is interesting is that Kennedy apparently was seeking to extend that identical philosophy and and protocol as part of a technological outreach program to our nearest planetary neighbor, to bring back information that could expand this concept of a democratic republic under under law under God. And something happened. And what we're trying to figure out, since it's clear now that that was the intent, and the participants are all part of the brotherhood who made this incredible miracle take place and happen. We got to figure out what went wrong. We have to make it go right again, and the only way that's going to happen is if a lot of people in this country get involved and demand to know the truth.
 
 [01:59:25] Art Bell:  
-East of the Rockies, you're on the air with Richard C. Hoagland. Hi.
+Good enough. East of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
 [01:59:29] Caller 10 (Steve):  
 Hi, Art. Richard, Steve from South Dakota.

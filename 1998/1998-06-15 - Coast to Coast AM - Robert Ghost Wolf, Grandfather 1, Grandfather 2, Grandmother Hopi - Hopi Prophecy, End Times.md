@@ -34,31 +34,31 @@ Dr. Vinogradov:
 [00:02:41] Anatoly Vinogradov (recording):  
 In this data, no seismic events in our region.
 
-[00:02:46] Linda Moulton Howe:  
+[00:02:46] Linda Moulton Howe (recording):  
 No seismic events?
 
 [00:02:48] Anatoly Vinogradov (recording):  
 NO seismic events in our region!
 
-[00:02:51] Linda Moulton Howe:  
+[00:02:51] Linda Moulton Howe (recording):  
 There has never been an 8.4.
 
 [00:02:54] Anatoly Vinogradov (recording):  
 NEVER BEEN during the last 300 years!
 
-[00:02:58] Linda Moulton Howe:  
+[00:02:58] Linda Moulton Howe (recording):  
 In the last 300 years, there has not been ANY 8.4 seismic events?
 
 [00:03:05] Anatoly Vinogradov (recording):  
 No! It was the wrong data.
 
-[00:03:08] Linda Moulton Howe:  
+[00:03:08] Linda Moulton Howe (recording):  
 The wrong data? Well, thank you, Dr. Vinogradov. It is very strange why this report was put on the Internet by the CDIDC, and you're saying that nothing happened.
 
 [00:03:24] Anatoly Vinogradov (recording):  
 Nothing happened! I was very surprised for which this data was appear. I really checked carefully all our directory. No event. There are coordinates which are immediately in this message, approximately 10 km from my office.
 
-[00:03:46] Linda Moulton Howe:  
+[00:03:46] Linda Moulton Howe (recording):  
 It's 10 km from your office?
 
 [00:03:50] Anatoly Vinogradov (recording):  
@@ -70,7 +70,7 @@ Ok, I also learned that the IDC has changed its web site server and phone number
 [00:04:25] Phil (recording):  
 First of all, I apologize for any mechanical problems you might have had in accessing our web site. We have had a few software glitches, as well as hardware troubles in the past few weeks, which hopefully we have rectified. Today we're switching over to a new server machine, which should resolve a lot of this. As far as the 8.4 event, that is a miscalculation. It's automated processing. The system constructs these "event solutions," based on just a few station detectors early on. Within on hour of event origin, you have an event solution. Sometimes it can erroneously pull in a station whose contribution, through the magnitude calculation, might be somewhat in error. This is what happened. It IS a real event, but it's not quite located there and certainly less than 4.0.
 
-[00:05:46] Linda Moulton Howe:  
+[00:05:46] Linda Moulton Howe (recording):  
 And if you're getting seismic data that is in error, 8.4 instead of 4.0, what does that say about the system?
 
 [00:05:58] Phil (recording):  
@@ -82,67 +82,67 @@ So, what DID IDC measure on the Russian Kola Peninsula? The Director of the IDC 
 [00:06:36] Robert North (recording):  
 What happened in the Kola Peninsula is that there was a very small event that was located at only one station. It was a very small measure, 2.5. I would imagine given that area that it is most likely a mine blast or something like that. There are a lot of mines in that area.
 
-[00:07:04] Linda Moulton Howe:  
+[00:07:04] Linda Moulton Howe (recording):  
 Uh-huh.
 
 [00:07:04] Robert North (recording):  
 And, it was a glitch in the data, so it had a very large amplitude which translated to a very large magnitude, which gave us the 8.4.
 
-[00:07:18] Linda Moulton Howe:  
+[00:07:18] Linda Moulton Howe (recording):  
 Ok, there has been information on the Internet that there was some kind of a radiation release monitored by Spain's Nuclear Security Council. It was released yesterday announcing that a steel mill called Acerinos somehow releases radioactive material into the atmosphere. They're suggesting that it was at the end of May. Do you have any information about this?
 
 [00:07:47] Robert North (recording):  
 Well, we have seen those press reports. We collect data from an international network of radio-nuclide monitoring stations, and three of those sites are in Europe. Apparently we have a record of radioactivity well above background levels at one of those stations. We have one in Germany, that was picked up only 4 or 5, well, we're analyzing data from 4 or 5 days ago.
 
-[00:08:19] Linda Moulton Howe:  
+[00:08:19] Linda Moulton Howe (recording):  
 And, where would this radiation, well above background levels, be coming from over Switzerland, France, Germany and so forth?
 
 [00:08:28] Robert North (recording):  
 Uhhhh, we do not know.
 
-[00:08:31] Linda Moulton Howe:  
+[00:08:31] Linda Moulton Howe (recording):  
 Well, if YOU do not know, who does?
 
 [00:08:35] Robert North (recording):  
 Well, what-what will have to be done to track down the source of this is for all the information to be collected, from the various countries to be collected, and for the knowledge of the weather to be applied to it, so we can see when it was picked up at different sites in Europe to find out where it could have come from.
 
-[00:09:07] Linda Moulton Howe:  
+[00:09:07] Linda Moulton Howe (recording):  
 Uh, well, you ARE officially the Center for Monitoring Research, now, in association with the Disarmament Agreement, and I'm puzzled about why you wouldn't know where the radiation in Europe would be coming from.
 
 [00:09:24] Robert North (recording):  
 We ARE the official data center for the Conference for the Test Ban Treaty. What we are doing is developing a prototype of the system that will be set up in Vienna to monitor the treaty. So, we are developing the techniques and testing it with data from all around the world.
 
-[00:09:49] Linda Moulton Howe:  
+[00:09:49] Linda Moulton Howe (recording):  
 And it doesn't completely work yet?
 
 [00:09:52] Robert North (recording):  
 No.
 
-[00:09:53] Linda Moulton Howe:  
+[00:09:53] Linda Moulton Howe (recording):  
 That's why that 8.4 anomaly in the Kola Peninsula on June 6?
 
 [00:09:59] Robert North (recording):  
 That, uh, that's right.
 
-[00:10:01] Linda Moulton Howe:  
+[00:10:01] Linda Moulton Howe (recording):  
 Ok, so that was an example that it didn't work.
 
 [00:10:06] Robert North (recording):  
 It's still a prototype system and it's still being tested.
 
-[00:10:10] Linda Moulton Howe:  
+[00:10:10] Linda Moulton Howe (recording):  
 Ok, but right now there ARE these measurements of 1,000 times background radiation, and I've been told that it's cesium-137 that has been reported and you usually associate that with nuclear waste and core meltdowns and things like that. Where would cesium-137 be coming from?
 
 [00:10:32] Robert North (recording):  
 It's, it's something that is normally associated with releases from nuclear power plants.
 
-[00:10:39] Linda Moulton Howe:  
+[00:10:39] Linda Moulton Howe (recording):  
 And, would it suggest, if it's in the atmosphere floating over parts of Europe, that there has been some kind of nuclear accident?
 
 [00:10:50] Robert North (recording):  
 Uh, that's, that's a possibility. There's still lots of cesium-137 floating around Europe from Chernobyl, still being detected 10 years later. It sounds, though, like this is something new.
 
-[00:11:04] Linda Moulton Howe:  
+[00:11:04] Linda Moulton Howe (recording):  
 And, did I understand today, on June 15, that you are saying that you don't have any idea where the source of this is?
 
 [00:11:16] Robert North (recording):  
@@ -151,37 +151,37 @@ No, we do not.
 [00:11:18] Art Bell:  
 Oh, brother.
 
-[00:11:19] Linda Moulton Howe:  
+[00:11:19] Linda Moulton Howe (recording):  
 What kind of communications do you have in Europe trying to find out where the source might be now?
 
 [00:11:28] Robert North (recording):  
 Uh, that's not our task.
 
-[00:11:31] Linda Moulton Howe:  
+[00:11:31] Linda Moulton Howe (recording):  
 Whose IS it?
 
 [00:11:32] Robert North (recording):  
 I would imagine the various countries in Europe between them will be trying to find out who is responsible for this.
 
-[00:11:42] Linda Moulton Howe:  
+[00:11:42] Linda Moulton Howe (recording):  
 Uh, but are you monitoring this kind of radiation spread?
 
 [00:11:47] Robert North (recording):  
 No.
 
-[00:11:48] Linda Moulton Howe:  
+[00:11:48] Linda Moulton Howe (recording):  
 You're only concentrating on seismic events?
 
 [00:11:51] Robert North (recording):  
 No, no, no, we, we, we collect data from a network of radio-nuclide observatories as well. Once we have this information, then it will be published on our web page. We can't make any speculation to where this, where this might have come from.
 
-[00:12:12] Linda Moulton Howe:  
+[00:12:12] Linda Moulton Howe (recording):  
 But, would you guys be doing investigation with people in Europe to TRY to come up with information to report?
 
 [00:12:22] Robert North (recording):  
 Uh, we may be asked to do that, however we haven't been asked to do so, yet.
 
-[00:12:30] Linda Moulton Howe:  
+[00:12:30] Linda Moulton Howe (recording):  
 Has there been any educated guess from anyone you know about what the source might be?
 
 [00:12:38] Robert North (recording):  

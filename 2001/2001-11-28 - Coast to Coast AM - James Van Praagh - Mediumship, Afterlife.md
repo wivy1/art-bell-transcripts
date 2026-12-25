@@ -196,8 +196,8 @@ Sure.
 [00:16:35] Caller 3 (Frank):  
 The Baylis clock with the
 
-[00:16:39] Caller 3 (Frank):  
-Clockwork generator,
+[00:16:39] Art Bell:  
+Clockwork generator.
 
 [00:16:40] Caller 3 (Frank):  
 Generator radio. My son gave me one for my birthday, and I love it. And it's not as good as the CC radio for different things.

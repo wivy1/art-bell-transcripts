@@ -718,7 +718,7 @@ But in the end, Peter, it would be a political decision at the top, right?
 [01:15:11] Peter Hadfield:  
 This is the worrying thing, and as you know only too well, political decisions are motivated by politics.
 
-[01:15:19] Unknown Speaker 1:  
+[01:15:19] Art Bell:  
 Yes.
 
 [01:15:19] Peter Hadfield:  
@@ -733,7 +733,7 @@ All right.
 [01:15:45] Art Bell:  
 Peter, hold on. We're going to break here again at the top of the hour. Wrestle a little bit. We'll be right back to you. Peter Hadfield, who I'm sure you've heard on ABC and read in local papers and national papers, is my guest. He's in Tokyo, Japan.
 
-[01:16:16] Unknown Speaker 2:  
+[01:16:16] Unknown Speaker 1:  
 [unclear: When you]
 
 [01:17:09] Ross Mitchell (recording):  
@@ -830,12 +830,12 @@ Right. So let's try it. Bear in mind, folks, there is a delay between here and J
 Peter Art. How do you do? Tim from Cold Lake, Canada. My favorite subject: earthquakes. I've been listening to Art Bell for four years, and got turned on to all the links on earthquake sites, and I've been monitoring them closely the last four years, and just amazed at the frequency of activity that's been going on in the last, well, maybe three, four months, and especially Japan, that region, that's just like it's filling the charts with all these small ones and the occasional larger one. You were talking earlier, Peter, about subduction and subversion zones.
 
 [01:28:43] Peter Hadfield:  
-Yeah, subduction zone.
+Yeah, subduction zone, that's right.
 
 [01:28:44] Caller 1 (Tim):  
-That's right, subduction. Okay, I was born and raised in Vancouver Island, and that's that's another one. As a matter of fact, 300 years ago, Japan's rice crop was totally taken out one bright morning when a tsunami rolled in from the west coast United States and British Columbia that suffered a major earthquake. That snapped large trees. All the big trees on the west coast snapped them off at levels of four or five feet high. There's a documentary now that's out by the Canadian Broadcasting Corporation. The Witness Program. It's called Vancouver.
+Subduction. Okay, I was born and raised in Vancouver Island, and that's that's another one. As a matter of fact, 300 years ago, Japan's rice crop was totally taken out one bright morning when a tsunami rolled in from the west coast United States and British Columbia that suffered a major earthquake. That snapped large trees. All the big trees on the west coast snapped them off at levels of four or five feet high. There's a documentary now that's out by the Canadian Broadcasting Corporation. The Witness Program. It's called Vancouver.
 
-[01:29:16] Unknown Speaker 3:  
+[01:29:16] Peter Hadfield:  
 I don't know it. What's it called?
 
 [01:29:17] Caller 1 (Tim):  
@@ -1500,7 +1500,7 @@ To reach Art Bell on the toll free international line, call your AT&T operator a
 [02:35:48] Art Bell:  
 I think I like this song because it's so uplifting. Just to listen to it is uplifting. Good morning, everybody. I'm Art Bell.
 
-[02:35:57] Unknown Speaker 2:  
+[02:35:57] Unknown Speaker 1:  
 [unclear: Yeah.]
 
 [02:36:11] Art Bell:  

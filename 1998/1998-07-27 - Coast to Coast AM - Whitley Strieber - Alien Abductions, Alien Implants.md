@@ -398,10 +398,10 @@ She a blonde?
 Yes. Real one. And while I went to get the mail, and by the time I came back, she had the light on and the music coming out of it. So anybody can do this here. It's a wonderful thing.
 
 [00:26:41] Art Bell:  
-That's right. But
+That's right.
 
 [00:26:41] Caller 5 (Earl):  
-getting back to the the thing with the, it frightened me, and therefore I took these actions, which I did a few the radio and a few other things, and then I got a hold of myself and said, Earl, take some action here.
+But getting back to the the thing with the, it frightened me, and therefore I took these actions, which I did a few the radio and a few other things, and then I got a hold of myself and said, Earl, take some action here.
 
 [00:27:00] Art Bell:  
 are just-you're right, Earl. These are just basic things that everybody should do. You should be prepared. Obviously, the power is something that could go off, whether it's Y2K or whatever else it is-hurricanes, rotten weather. We're having plenty of that across the U.S. Any of it, any of it can happen, and anybody who doesn't do basic preparation is out of their mind. On the wild card line, you're on the air. Good morning.

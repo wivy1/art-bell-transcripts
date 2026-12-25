@@ -2910,7 +2910,13 @@ Kind of like Doug and Dave with the crop circles.
 Yeah, you can't be all over the world and you know at the same time. It's impossible.
 
 [03:33:54] Art Bell:  
-All right, first time caller line, you're on the air with Ellen. Hello. Hello. Hello. Yes, it's you.
+All right, first time caller line, you're on the air with Ellen. Hello. Hello?
+
+[03:34:01] Caller 13 (Robert):  
+Hello.
+
+[03:34:02] Art Bell:  
+Yes, it's you.
 
 [03:34:04] Caller 13 (Robert):  
 Yes. My name is Robert.

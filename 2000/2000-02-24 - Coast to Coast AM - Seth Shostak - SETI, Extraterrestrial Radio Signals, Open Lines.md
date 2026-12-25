@@ -176,10 +176,10 @@ So it's like triple witching.
 I suppose so.
 
 [00:22:06] Art Bell:  
-I
+I think I finally got it.
 
 [00:22:08] Caller 1:  
-Think 1996 was conventional.
+So 1996 was conventional.
 
 [00:22:10] Art Bell:  
 Yep.
@@ -187,17 +187,17 @@ Yep.
 [00:22:11] Caller 1:  
 1900 was a multiple of 100, so there was no leap day in 1900.
 
-[00:22:16] Caller 1:  
-And
+[00:22:16] Art Bell:  
+Mm-hmm.
 
-[00:22:17] Caller 1:  
-Even though 2000 is a multiple of 100, because 2000 is a multiple of 400. Yep.
+[00:22:16] Caller 1:  
+And even though 2000 is a multiple of 100, because 2000 is a multiple of 400-
 
 [00:22:23] Art Bell:  
-It's
+Yep.
 
 [00:22:24] Caller 1:  
-Just the regular.
+It's just the regular.
 
 [00:22:25] Art Bell:  
 I actually have it.
@@ -2621,10 +2621,10 @@ And what what what does that mean when I hear that beep?
 Well, there are various things that it means. Normally, it just means that it's going to the next observation. It also beeps at you when there's something interesting going on, which occasionally happens here. Believe it or not.
 
 [03:01:02] Art Bell:  
-Does it go beep beep beep beep
+Does it go beep beep beep beep beep?
 
 [03:01:04] Seth Shostak:  
-beep? No, I think that would drive everybody nuts.
+No, I think that would drive everybody nuts.
 
 [03:01:06] Art Bell:  
 So it's just one beep?

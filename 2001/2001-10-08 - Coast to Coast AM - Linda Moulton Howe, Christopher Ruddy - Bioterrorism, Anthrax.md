@@ -94,61 +94,61 @@ Yes, it's really the whole thing is odd. All right, Linda, hold on. We'll be rig
 [00:20:24] Linda Moulton Howe:  
 All right, Art. Thanks. Thursday, I was in New York at Ground Zero with an attorney who represents police and fire people there, and the odor alone was overwhelming. It's a mixture of burning tires, burning electrical cord, and flesh, and the it stings the eyes, it stings the nose, the throat, into the lungs, and probably one of the most dominant conversations, whether we were walking on the street or moving at Ground Zero, where there were officials, and they had high nozzle sprayers that were spraying the tires of all of the cars that were going and leaving Ground Zero. The question everywhere was, "This air is so acrid. How bad is it?" And there were these machines measuring the air quality in a lot of buildings. You could hear the ratatat of the same kinds of machines. And on everybody's subtitle was, "And could terrorists do something in this air that would then end up poisoning people?" Well, this is on everybody's minds. It's on the front covers of Time and Newsweek, and now the anthrax cases. And I went into an in-depth conversation with Dr. Henderson about anthrax, about smallpox, and the controversy about whether or not it is easy to spray these kinds of biological microbes from the air or through mechanical devices. And here we begin with Dr. Henderson. All right.
 
-[00:22:16] Donald Henderson:  
+[00:22:16] Donald Henderson (recording):  
 It is not just all that easy to grow up the anthrax organism and to put it in the right kind of form, and then to distribute it. On the other hand, let's recall that the people who flew the airplanes into the International Trade Center didn't make airplanes. They, I'm sure, they didn't know how to build airplanes. They captured the airplanes. Could they go and buy anthrax spores? Well, there are a lot of countries, a number of countries, that have the ability to make anthrax in the form that it could be used.
 
-[00:23:01] Linda Moulton Howe:  
+[00:23:01] Linda Moulton Howe (recording):  
 And that is back to Saddam Hussein in Iraq and Russian research prior to the change from the Soviet Union to Russia.
 
-[00:23:11] Donald Henderson:  
+[00:23:11] Donald Henderson (recording):  
 That is correct. We know for a fact that the Russians were turning out anthrax spores in tons and ton quantities. Even had an accident when one of the plants that was making anthrax in this form leaked from the plant, and somewhere around 100 people died, as much as three miles away. And it was just a minute amount of these anthrax spores that escaped. The Iraqis had a very extensive operation producing anthrax. What we suspect is is that there are a number of other countries that have this capacity, including to produce like anthrax in this form, including such as North Korea, Iran, Syria, Libya, so that it is not just Iraq and Russia.
 
-[00:24:08] Linda Moulton Howe:  
+[00:24:08] Linda Moulton Howe (recording):  
 Could you please explain what the problems are in distribution by planes or by sprays and subways, or what have you? In your studies now on this bioterrorism threat, concluded about the difficulties or the ease of distributing anthrax and smallpox.
 
-[00:24:27] Donald Henderson:  
+[00:24:27] Donald Henderson (recording):  
 Well, the trick is to put up what we call an aerosol. When you dust your roses, you have a powder there, right?
 
-[00:24:37] Linda Moulton Howe:  
+[00:24:37] Linda Moulton Howe (recording):  
 Right.
 
-[00:24:39] Donald Henderson:  
+[00:24:39] Donald Henderson (recording):  
 The organism that that's used is about the same size as anthrax, and you just sort of-it's a very fine powder, and it drifts out over the roses. There are various ways by which you can, once you have it in powder form, that it can be distributed. And what we know that we talk about the crop dusters, and people say, well, it's very large particles. They don't normally spray with fine particles that drifts away. True, but you can change the adjustments on your aerators. It's not difficult to do. It just change a couple of nozzles. It's quite simple.
 
-[00:25:24] Linda Moulton Howe:  
+[00:25:24] Linda Moulton Howe (recording):  
 And if terrorists got a spray plane with this right dry powdery anthrax, and distributed it, let's say, over the city of New York. What is the worst case that could happen?
 
-[00:25:40] Donald Henderson:  
+[00:25:40] Donald Henderson (recording):  
 There are several problems that have to be solved, and it can't really answer that question easily. First of all, you've got to wind, and if the wind is very still, it's not going to go anywhere. If the wind is too strong, it's going to blow it away, and it's not going to settle as you'd like it to settle. If it's done with a bright sunshine, the sunshine itself may kill off the organisms.
 
-[00:26:11] Linda Moulton Howe:  
+[00:26:11] Linda Moulton Howe (recording):  
 Oh, really?
 
-[00:26:12] Donald Henderson:  
+[00:26:12] Donald Henderson (recording):  
 Yeah, yeah.
 
-[00:26:13] Linda Moulton Howe:  
+[00:26:13] Linda Moulton Howe (recording):  
 The UV light could kill an aerosol of anthrax.
 
-[00:26:18] Donald Henderson:  
+[00:26:18] Donald Henderson (recording):  
 Yes.
 
-[00:26:18] Linda Moulton Howe:  
+[00:26:18] Linda Moulton Howe (recording):  
 And could it kill an aerosol of smallpox?
 
-[00:26:21] Donald Henderson:  
+[00:26:21] Donald Henderson (recording):  
 Yes, it could.
 
-[00:26:24] Linda Moulton Howe:  
+[00:26:24] Linda Moulton Howe (recording):  
 So daytime distribution might not work, but nighttime distribution might.
 
-[00:26:30] Donald Henderson:  
+[00:26:30] Donald Henderson (recording):  
 Exactly.
 
-[00:26:31] Linda Moulton Howe:  
+[00:26:31] Linda Moulton Howe (recording):  
 Well, on the issue of smallpox, since we have a generation that has not been vaccinated against smallpox, and we've already had demonstrated that the Osama bin Laden and Taliban advocate dying in the sacrifice for their cause, all they would have to do would be to infect some of their people with smallpox here in this country, and have them walk around, and it is highly contagious, and it could end up starting something that could keep spreading from throughout one entire generation.
 
-[00:27:14] Donald Henderson:  
+[00:27:14] Donald Henderson (recording):  
 Let us say you have a patient who is sick with and has the rash. What you want to do is find out who has been in contact with him since he first became sick, and then you would immediately want to vaccinate those individuals and their household contacts. Smallpox vaccine is quite unique in a way that many people don't realize. Smallpox vaccine will protect, even though it's given two to three days after you've been exposed. You may be exposed to an individual, may even have inhaled the virus, but if you're vaccinated within two to three days after that, you are still protected. With most vaccines, you have to be protected well beforehand, but this is different. And even when it's given four to five days later, it has a major influence in avoiding a fatal outcome.
 
 [00:28:23] Linda Moulton Howe:  
@@ -163,31 +163,31 @@ These microscopic droplets of oil are layered with detergent and suspended in a 
 [00:30:02] Art Bell:  
 All right, here we go. Kills the bad guys.
 
-[00:30:07] Ted Annis:  
+[00:30:07] Ted Annis (recording):  
 Doctor Baker's material took top honors, and it was the only material, by the way, that was not toxic, and not caustic, and not corrosive. So you can actually drink this material. You can put it on your skin, and you're okay.
 
-[00:30:23] Linda Moulton Howe:  
+[00:30:23] Linda Moulton Howe (recording):  
 What was the Army's reaction to the fact that this basically oily water substance could be so effective and be non toxic at the same time?
 
-[00:30:33] Ted Annis:  
+[00:30:33] Ted Annis (recording):  
 They were very pleased, and they were very happy with this result. The part of the Department of Defense known as DARPA, which funded this research, was extremely pleased. This is a big DARPA success. They funded this research at the University of Michigan. Doctor Baker discovered this material or invented this material, and it's regarded as quite a success. This material can be loosely described as a salad dressing that kills anthrax, and people are skeptical when they hear that, including people in the military. Despite the military's own data.
 
-[00:31:10] Linda Moulton Howe:  
+[00:31:10] Linda Moulton Howe (recording):  
 Well, you would think that everybody would be enthusiastically embracing this now because the from the last time I talked with Doctor Baker, it was very clear that this material could be sprayed on children, animals, plants, and people without harm, and yet blow up viruses and bacteria.
 
-[00:31:28] Ted Annis:  
+[00:31:28] Ted Annis (recording):  
 Exactly. We are seeing some signs of interest from the Department of Defense and from our government. We hope they embrace this enthusiastically. Haven't yet, quite frankly. I'm expecting that to happen, and I'm waiting for them to call and have us come to Washington and sit down and talk about how we get this out into the field and out into the population within six months.
 
-[00:31:57] Linda Moulton Howe:  
+[00:31:57] Linda Moulton Howe (recording):  
 Well, if the Army already knows that it works in tests and works the best, why would it not already be front and center and being distributed throughout the country?
 
-[00:32:07] Ted Annis:  
+[00:32:07] Ted Annis (recording):  
 Very interesting question. I don't know. I it isn't for lack of our talking to different people in the Department of Defense, the only thing I can tell you at this point is that the only timetable I had seen prior to Terrible Tuesday from the Army was a timetable that would put this material or some material, some biodefense material, in the hands of the soldiers by 2006. Now, of course, after Terrible Tuesday, this is clearly going to be accelerated.
 
-[00:32:44] Linda Moulton Howe:  
+[00:32:44] Linda Moulton Howe (recording):  
 Well, and how do you accelerate it if people are still not calling you to Washington?
 
-[00:32:49] Ted Annis:  
+[00:32:49] Ted Annis (recording):  
 That's a very good question. Heaven forbid, but if there is an anthrax attack at this moment or within the next couple of weeks, there is a darn thing we can do because we cannot get this material approved, manufactured, and distributed that quickly.
 
 [00:33:10] Linda Moulton Howe:  

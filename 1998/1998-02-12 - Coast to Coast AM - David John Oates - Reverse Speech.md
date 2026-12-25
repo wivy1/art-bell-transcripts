@@ -2072,7 +2072,13 @@ No, no, no, not with ten thousand monkeys in a million years.
 The argument just doesn't wash. It really doesn't. Here's some from a casual conversation with a friend of mine, a good friend, as you can tell from the reversal. He's talking about some photographs he wants to show me, which incidentally are up on my website. I just put some new photographs of myself up on the site this week, so you can go to the site and have a look at them. And this is actually what this conversation is talking about-the new photographs that are now up on the website.
 
 [01:54:48] Unknown Speaker 3 (recording):  
-I want to do them better, and they were just friends for him. I do. I was hoping to Kremlin Act. Yeah. Well, I have it there. I'll give it to you.
+I want to do them better, and they were just friends for him.
+
+[01:54:51] David John Oates (recording):  
+I do. I was hoping to grab one, act—
+
+[01:54:53] Unknown Speaker 3 (recording):  
+Yeah. Well, I have it there. I'll give it to you.
 
 [01:54:57] David John Oates:  
 And the reversal says, "Please to be your friend." Please to be my friend.

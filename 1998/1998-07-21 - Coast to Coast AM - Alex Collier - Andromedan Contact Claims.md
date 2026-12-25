@@ -241,10 +241,10 @@ I like the name of the goofball who thought this up in the first place. I think 
 I doubt he'd care. Anybody with the egotistical fortitude to do something like this without having an international conference about it isn't going to give two whits about your email.
 
 [00:24:07] Caller 4 (Jessie):  
-But you know the thing about it that really gets me is that if they do this, and I am not convinced that they have the ability to do, but if they do it, who's going to complain? Everybody's going to go, " Oh, geez, this is a really bad idea," and do nothing
+But you know the thing about it that really gets me is that if they do this, and I am not convinced that they have the ability to do, but if they do it, who's going to complain? Everybody's going to go, " Oh, geez, this is a really bad idea," and do nothing about it.
 
 [00:24:19] Art Bell:  
-about it. I'm going to raise hell. I'm going to raise hell. As a matter of fact, if we have appropriate Star Wars weapons, we had to shoot the damn thing out of the sky.
+I'm going to raise hell. I'm going to raise hell. As a matter of fact, if we have appropriate Star Wars weapons, we had to shoot the damn thing out of the sky.
 
 [00:24:26] Caller 4 (Jessie):  
 Actually, I was just thinking about that. Do we have a shotgun big enough to blow a hole in the middle of the damn thing?
@@ -535,10 +535,10 @@ And you could carry your car on that ship, and that would dock at Freeport, and 
 Mm-hmm.
 
 [00:34:42] Caller 8 (John):  
-And you unloaded your car onto another ship because there's a law you can't go from one port in the USA to another if you're a foreign registered, you know
+And you unloaded your car onto another ship because there's a law you can't go from one port in the USA to another if you're a foreign registered, you know, ship.
 
 [00:34:49] Art Bell:  
-ship. That is correct. Yes.
+That is correct. Yes.
 
 [00:34:51] Caller 8 (John):  
 Well, this ship was completely the we were on it in January and its first was a brand new one. Its first trip was in October, and during it would go by Cape Hatteras in the winter. Now this is you know think of the winter time. The storms are terrible. The whole front of the ship was crumpled like you would crumple a tin can.

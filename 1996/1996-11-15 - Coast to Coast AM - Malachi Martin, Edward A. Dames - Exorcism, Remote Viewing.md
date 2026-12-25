@@ -907,13 +907,13 @@ Useless eaters, little babies and old guys like me. But I say that is a joke. Th
 Certainly.
 
 [01:27:31] Malachi Martin:  
-So that's the difficulty. But he, the people say no. So they say we need somebody who is more receptive. Secondly, then within the Church itself, we do need. I think today the modern mind does say it would be better if a priest had the option of celibacy or the option of marriage, and then thirdly, there is the the phenomenon of our age. One of the big phenomena is the rise of women as such. Feminism in the good and the bad sense, because there's a good and a bad sense to everything. And the fact is, why shouldn't women be ordained priests? Why should it be all male? Does priesthood depend on testicles? Pardon my language, but that's briefly the argument that comes down. Is biology destiny in this matter? So they say that we need some, we need a forward-looking man who will be young enough and perceptive enough to start moving on these fronts, because in that case then we can collaborate with the vast movement outside by very powerful and flourishing men and organizations for the control of food and the better nourishment. For the awful figures today, for the malnutrition, and I forget the actual figures, but it's frightening. You might have children that are suffering malnutrition. So the pressure on him is great for that. He has refused so far, obviously because he hasn't resigned. I do feel that the pressure has been so great on him, and his health now is so precarious that it is now fifty-fifty. By the way, I'm not a betting man, as I said so before. I lost a few dollars on the Yankees. My betting is not exactly blessed by God. But I do feel that it is now fifty-fifty percent possible that within one calendar year, we would have another pope. He may resign or he may die because his health is precarious. He has Parkinson's disease. There's no doubt about that. And by the way, it is accompanied by episodic dementia in its early stages. But again, I'm not authoritative in this matter. But I'm told this. He has also an osteoporosis. He breaks things easily if he falls or hits against things. And then he has been operated for cancer. Father,
+So that's the difficulty. But he, the people say no. So they say we need somebody who is more receptive. Secondly, then within the Church itself, we do need. I think today the modern mind does say it would be better if a priest had the option of celibacy or the option of marriage, and then thirdly, there is the the phenomenon of our age. One of the big phenomena is the rise of women as such. Feminism in the good and the bad sense, because there's a good and a bad sense to everything. And the fact is, why shouldn't women be ordained priests? Why should it be all male? Does priesthood depend on testicles? Pardon my language, but that's briefly the argument that comes down. Is biology destiny in this matter? So they say that we need some, we need a forward-looking man who will be young enough and perceptive enough to start moving on these fronts, because in that case then we can collaborate with the vast movement outside by very powerful and flourishing men and organizations for the control of food and the better nourishment. For the awful figures today, for the malnutrition, and I forget the actual figures, but it's frightening. You might have children that are suffering malnutrition. So the pressure on him is great for that. He has refused so far, obviously because he hasn't resigned. I do feel that the pressure has been so great on him, and his health now is so precarious that it is now fifty-fifty. By the way, I'm not a betting man, as I said so before. I lost a few dollars on the Yankees. My betting is not exactly blessed by God. But I do feel that it is now fifty-fifty percent possible that within one calendar year, we would have another pope. He may resign or he may die because his health is precarious. He has Parkinson's disease. There's no doubt about that. And by the way, it is accompanied by episodic dementia in its early stages. But again, I'm not authoritative in this matter. But I'm told this. He has also an osteoporosis. He breaks things easily if he falls or hits against things. And then he has been operated for cancer.
 
 [01:29:45] Art Bell:  
-What you're talking about is sort of a papal version of a living will. That's
+Father, what you're talking about is sort of a papal version of a living will.
 
 [01:29:49] Malachi Martin:  
-Right.
+That's right.
 
 [01:29:50] Art Bell:  
 That's really what it is. And you say he will not sign it himself.
@@ -2440,7 +2440,7 @@ Oh, just one thing. Don't cut me off. I have one more thing to say. All right. B
 [02:43:31] Malachi Martin:  
 Okay. So, so Lucifer is is the chief angel, and his sign is the scorpion.
 
-[02:43:35] Unknown Speaker 13:  
+[02:43:35] Caller 13 (Joe):  
 Uh huh.
 
 [02:43:35] Malachi Martin:  
@@ -2488,19 +2488,13 @@ Yes. Well, I understand that there's, according to the reading of them, there's 
 That, but the prophecies don't exclude the fact that there might be popes in between. That's the that's again the hazardous character of predictions like this.
 
 [02:44:49] Caller 14 (Joan):  
-Ah
-
-[02:44:49] Unknown Speaker 14:  
-Ha.
+Ah ha.
 
 [02:44:50] Malachi Martin:  
 It doesn't mean there couldn't be two more popes, three more popes in between. But the last two popes will be called Gloria Olivae and Petrus Romanus.
 
 [02:44:58] Caller 14 (Joan):  
-Ah
-
-[02:44:59] Unknown Speaker 15:  
-Ha.
+Ah ha.
 
 [02:44:59] Malachi Martin:  
 We don't know in between, unfortunately. That's the the terrible thing about oracles and predictions, that they they tell you a lot, but they leave you puzzled.
@@ -2586,7 +2580,7 @@ No.
 [02:48:11] Malachi Martin:  
 But the implication is that these Catholic times are coming to an end.
 
-[02:48:15] Unknown Speaker 12:  
+[02:48:15] Caller 14 (Joan):  
 Yeah.
 
 [02:48:15] Malachi Martin:  

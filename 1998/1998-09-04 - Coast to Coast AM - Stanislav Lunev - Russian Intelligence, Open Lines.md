@@ -1946,10 +1946,10 @@ Oh, really? But the thing is, the dreams are getting a lot more like the hurrica
 The what?
 
 [03:03:29] Caller 15 (Brian):  
-From Wichita. Oh
+From Wichita.
 
 [03:03:30] Art Bell:  
-yes.
+Oh yes.
 
 [03:03:31] Caller 15 (Brian):  
 I dreamt about that about eight months ago.

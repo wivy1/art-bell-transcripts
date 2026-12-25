@@ -2138,10 +2138,10 @@ Okay, I'll do that to you. Give me your fax number, please.
 It's area code 775, 727-8499.
 
 [02:55:10] Caller 19:  
-Great, I'll do
+Great, I'll do that.
 
 [02:55:11] Art Bell:  
-that. Now, how did you come upon these, please?
+Now, how did you come upon these, please?
 
 [02:55:14] Caller 19:  
 I have an employee who works for me who divulged this to me, and I said, " You're kidding." And she, she has no interest whatsoever in these photographs, and showed some to me.
@@ -2156,10 +2156,10 @@ Through her deceased husband, who was going, who was an investigator for the mil
 Yes.
 
 [02:55:40] Caller 19:  
-And they're quite startling, and I wanted, I wanted to show you a couple of them. All
+And they're quite startling, and I wanted, I wanted to show you a couple of them.
 
 [02:55:46] Art Bell:  
-right.
+All right.
 
 [02:55:46] Caller 19:  
 It's it's unbelievable.
@@ -2402,16 +2402,28 @@ Yeah, that's all I actually wanted to say in the first place.
 I see. All right.
 
 [03:05:54] Caller 22:  
-Yeah, the Vatican's poisoning
+Yeah, the Vatican's poisoning him.
 
 [03:05:59] Art Bell:  
-him. You think so, huh?
+You think so, huh?
 
 [03:06:02] Caller 22:  
 Yeah, I think so. The
 
 [03:06:03] Art Bell:  
-well, it wouldn't take very much poison to kill a man that frail. So I don't know. That's what he wanted to say in the first place. That's interesting. I don't know. I don't think he's going to be around very much longer. That he is here now is in itself a miracle. A first-time caller line. You're on the air. Hello. Hello. Hello. Yes. Turn your radio off, please. Yes. Good. Good.
+well, it wouldn't take very much poison to kill a man that frail. So I don't know. That's what he wanted to say in the first place. That's interesting. I don't know. I don't think he's going to be around very much longer. That he is here now is in itself a miracle. A first-time caller line. You're on the air. Hello. Hello.
+
+[03:06:25] Caller 23 (Don):  
+Hello.
+
+[03:06:26] Art Bell:  
+Yes. Turn your radio off, please.
+
+[03:06:28] Caller 23 (Don):  
+Yes.
+
+[03:06:29] Art Bell:  
+Good. Good.
 
 [03:06:30] Caller 23 (Don):  
 Ah, my name is Don, and I listen to you on eight forty KXNT
@@ -2675,10 +2687,10 @@ For months, huh? Yeah. Have you got a good air horn on that thing?
 Yeah, pretty good.
 
 [03:14:29] Art Bell:  
-Let's hear it. Oh, that is a good one. We're
+Let's hear it. Oh, that is a good one.
 
 [03:14:35] Caller 26:  
-we're in middle of Central Oregon right now on our way to Portland.
+We're we're in middle of Central Oregon right now on our way to Portland.
 
 [03:14:39] Art Bell:  
 All right, my friend. Thank you.
@@ -2789,10 +2801,16 @@ Yes, turn your radio off, please.
 Okay.
 
 [03:16:21] Art Bell:  
-And have that inscribed on my tombstone. Turn your radio off. Sorry. That's all right. Ha
+And have that inscribed on my tombstone. Turn your radio off.
+
+[03:16:24] Caller 28:  
+Sorry.
+
+[03:16:25] Art Bell:  
+That's all right. Ha ha ha ha.
 
 [03:16:32] Caller 28:  
-ha ha ha. Been trying so long, I didn't know that I'd get through.
+Been trying so long, I didn't know that I'd get through.
 
 [03:16:35] Art Bell:  
 Well, you're through. I mean, you're not totally through. You're on the air, and you're really just beginning. So.

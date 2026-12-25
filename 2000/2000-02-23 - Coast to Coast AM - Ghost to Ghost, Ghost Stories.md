@@ -1241,19 +1241,19 @@ He looks at me. Goes well. Actually, goes nobody really goes by that graveyard a
 No, I think I've got the picture, sir.
 
 [01:17:40] Caller 1 (Dean):  
-Yeah, and have someone die
+Yeah, and-
 
-[01:17:43] Art Bell:  
-At
+[01:17:41] Art Bell:  
+Yikes.
 
-[01:17:43] Caller 1 (Dean):  
-A graveyard-that's kind
+[01:17:42] Caller 1 (Dean):  
+Have someone die at a graveyard-that's kind of-
 
 [01:17:45] Art Bell:  
-Of. Yeah. Gotcha. Thank you,
+Yeah. Gotcha. Thank you.
 
 [01:17:47] Caller 1 (Dean):  
-Sir.
+Thank you, sir.
 
 [01:17:48] Art Bell:  
 Good night. Clarity.

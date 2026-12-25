@@ -1046,10 +1046,10 @@ Seems to die whenever there is a lot of heat on him.
 I see.
 
 [01:35:09] Joyce Riley:  
-And he has died under eight feet of concrete right now in London for burial for religious purposes, so it is said. However, there are reports of him being spotted throughout the world. But I will say that this is a very important part of this whole story, which we haven't gotten into, because the chemicals are a very real issue, as well as the fact that Ishan Barbuti and the United States government had full knowledge of all of this, and much more about this is going to be coming out in the near future. Joyce,
+And he has died under eight feet of concrete right now in London for burial for religious purposes, so it is said. However, there are reports of him being spotted throughout the world. But I will say that this is a very important part of this whole story, which we haven't gotten into, because the chemicals are a very real issue, as well as the fact that Ishan Barbuti and the United States government had full knowledge of all of this, and much more about this is going to be coming out in the near future.
 
 [01:35:38] Art Bell:  
-How could it be held secret or away from the mainstream press that 67% of the sick Gulf War veterans have are beginning to have children with severe deformities? How could that be hidden?
+Joyce, how could it be held secret or away from the mainstream press that 67% of the sick Gulf War veterans have are beginning to have children with severe deformities? How could that be hidden?
 
 [01:35:51] Joyce Riley:  
 Well, just like fifteen thousand can die, and no one knows that because they are told, "Oh, well, people just have birth defects." Now, here is the tragedy of this,

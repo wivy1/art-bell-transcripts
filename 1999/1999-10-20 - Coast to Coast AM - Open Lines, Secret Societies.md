@@ -914,7 +914,13 @@ Well, we're at the bottom of the hour. We'll be right back. Remember this one? I
 We're talking about secret societies. Somebody just sent me this. Secret society students face life for killing a friend in a wood. A member of a college secret society that fed on horror videos and S.A.S. films was convicted of murder yesterday after a court was told that he and an accomplice took a fellow member to a wooded area and stabbed him, burned and buried his dismembered body. Russell Crookes, 17 years of age, described as a dominant member of the Brotherhood, ha, the Brotherhood, a society of four students at Hadlow Agricultural College near Tonbridge, Kent, was lured into a wood near the college at night by Neil Sayers and Graham Wallis, who then murdered him in a method I just described. And so there you have it. More of a secret society. Some of them apparently rather dark in nature. All right, secret societies, hurricanes in the Caribbean, and then whatever else you want to talk about. It's all up for grabs this morning. On our secret society line, you are on the air.
 
 [01:01:22] Caller 7:  
-Sir. Yes. I'm a member of the Order of the Eastern Star, which the closest thing I can liken it to is the women's auxiliary of the masons. Now you have been asking.
+Sir?
+
+[01:01:23] Art Bell:  
+Yes.
+
+[01:01:24] Caller 7:  
+I'm a member of the Order of the Eastern Star, which the closest thing I can liken it to is the women's auxiliary of the masons. Now you have been asking.
 
 [01:01:36] Art Bell:  
 Now let me get the name straight. The Order of the Eastern Star, is that correct?

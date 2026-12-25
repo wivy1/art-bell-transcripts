@@ -3514,10 +3514,7 @@ Incredibly, a five-year-old girl has been caught at JFK Airport with more than a
 Anomalous line, I guess we'll call it. Possessed or timeline, whatever. You're on the air.
 
 [04:26:36] Caller 28 (Elvis Presley) (recording):  
-Hello, this is this is this is
-
-[04:26:37] Caller 28 (Elvis Presley) (recording):  
-Elvis Presley.
+Hello, this is this is this is Elvis Presley.
 
 [04:26:40] Art Bell (recording):  
 This is Elvis Presley.

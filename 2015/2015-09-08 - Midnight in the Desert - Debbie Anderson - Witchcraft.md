@@ -616,11 +616,8 @@ A sweet bunch. Gosh, not not with some of the witches I know. We are we are a go
 [00:44:06] Art Bell:  
 Who love your mother.
 
-[00:44:07] Unknown Speaker 2:  
-Right?
-
-[00:44:08] Debbie Anderson:  
-We love our mother, Mother Earth.
+[00:44:07] Debbie Anderson:  
+Right? We love our mother, Mother Earth.
 
 [00:44:09] Art Bell:  
 Mother Earth. Okay.
@@ -1229,18 +1226,21 @@ Number one, there a person is not is can be charged with first degree murder. Th
 True, but
 
 [01:25:39] Debbie Anderson:  
-I have no
+I have no problem.
 
 [01:25:40] Caller 7:  
-Problem if you knew the person had had taken a life.
+If you knew the person had had taken a life.
 
 [01:25:45] Art Bell:  
 This is always a terrible question for an attorney. Let me ask you, Debbie. Would you say that you have more ethics as a witch than you do as an attorney?
 
-[01:25:58] Unknown Speaker 3:  
+[01:26:01] Debbie Anderson:  
 Wow.
 
-[01:25:59] Debbie Anderson:  
+[01:26:01] Caller 7:  
+I do have one more question.
+
+[01:26:05] Debbie Anderson:  
 I think they're different ethics. I think that both are very pure in what they are. My ethics as an attorney are to especially in the one of the reasons that I chose to practice in the District of Columbia is the word zealously. Our ethics are to defend our clients zealously, and I find that personally very important.
 
 [01:26:33] Art Bell:  

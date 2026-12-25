@@ -1626,10 +1626,10 @@ I'm doing okay. Where are you?
 I'm in San Francisco, California. This is Chris calling you.
 
 [02:46:43] Art Bell:  
-Yes,
+Yes, sir.
 
 [02:46:44] Caller 9 (Chris):  
-sir. I have a question. I'm not what you call a smart man, but I was asking to want to ask the good doctor. Hey, ever seen the movie Star Wars before?
+I have a question. I'm not what you call a smart man, but I was asking to want to ask the good doctor. Hey, ever seen the movie Star Wars before?
 
 [02:46:51] Paul LaViolette:  
 Yes.

@@ -364,11 +364,8 @@ Well, I trust Hoagland on a lot of that, and I say it's more of a belief than pr
 [00:47:58] Art Bell:  
 All right. I'm normally you know very much on your side of the argument, and I've certainly read story after story after story. Scientists believe this, or did previously believe this, and now have found the following to be true. And inevitably, it's a story about global heating or pollution or you know dead areas of the ocean or God knows what. It's been awful lately. But I'm going to give you. I want you to just sit back and listen to this. It's kind of the other side of the story, and I want you to respond to it, Michael. Here it is. "Art, in response to your Saturday, July 22nd, talk in the first hour about global weather changes and how the Earth is its warmest in 400 years, chew on this for a minute. The generally accepted age for the Earth and the rest of the solar system is about 4.5 billion... 4.55 billion years, plus or minus about 1%. With that perspective, this means that 400 years is equivalent to 0.000000099% of its total current lifespan. There are 2.65 billion seconds in a 75-year-old lifespan." That's interesting. 2.65 billion seconds. "So some simple math equates this 400-year span to about 262.5 seconds, or about 4.5 minutes of an average American's lifespan. Can you imagine complaining that it's the hottest it's been in the last 4.5 minutes? An analogy: you just got hired for a job, and four and a half minutes after you got there, someone says, 'Hey, you've started the untimely demise of the company.' I apologize, Art, but this kind of thinking really needs to be revisited and put in the perspective of scientific reality." In other words, he's saying if you look at the entire lifespan of our globe, when we say it's the hottest it's been in the last whatever, we're talking about four and a half minutes of the Earth's time.
 
-[00:50:03] Unknown Speaker 1:  
-Mm-hmm.
-
-[00:50:04] Micheal Sunanda:  
-Yeah. Well, I hear those kinds of arguments. That was a little bit more detailed, and I call it scientese.
+[00:50:03] Micheal Sunanda:  
+Mm-hmm. Yeah. Well, I hear those kinds of arguments. That was a little bit more detailed, and I call it scientese.
 
 [00:50:11] Art Bell:  
 Scientese?

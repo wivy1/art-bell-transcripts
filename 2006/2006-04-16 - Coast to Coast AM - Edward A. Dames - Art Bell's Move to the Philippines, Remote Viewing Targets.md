@@ -976,8 +976,8 @@ Okay. So the workshops. How do people get involved? What does it cost? All that 
 [01:17:17] Edward A. Dames:  
 The workshop, my next workshop for beginners, if you want to learn how to remote view from me and my team of professionals, is in Las Vegas on the 20th and the 21st of May, a weekend. And you can call the number that I will give you to enroll for that. It's the same number that if you would like to learn more about remote viewing, you can do that by going to my website, and that's `learnrv.com`. And you'll see that I have a set of DVDs, and that's the premier set training, teaching RV set in the world.
 
-[01:17:48] Unknown Speaker 1:  
-Huh.
+[01:17:48] Art Bell:  
+Uh-huh.
 
 [01:17:49] Edward A. Dames:  
 That's for you. Can order that online, or you can call a toll free number that's manned 24 hours a day, and that number is 1-866-607-8439.

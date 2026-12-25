@@ -655,7 +655,13 @@ The? If I might ask, what is the currency that you use in Belize?
 Belizean currency is their own currency. It's I think it's kind of attached to the American greenback. I'm not sure because they're like we are. They're in a deficit spending too.
 
 [01:09:03] Art Bell:  
-Oh, they are, huh? Yeah. Well, you say so. You're getting a better exchange rate now for the dollar to Belize currency.
+Oh, they are, huh?
+
+[01:09:05] Caller 10 (Bob):  
+Yeah.
+
+[01:09:06] Art Bell:  
+Well, you say so. You're getting a better exchange rate now for the dollar to Belize currency.
 
 [01:09:13] Caller 10 (Bob):  
 No, I'm getting a better. I would get a better exchange rate if I had travelers checks than greenbacks.
