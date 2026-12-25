@@ -395,7 +395,7 @@ Yes.
 And we're asking for guidance. My cell phone rings. We pick it up. It's this guy John calling me to let me know that Dreamland is on. I had never heard of Dreamland. So anyway, taking a minute of your time. We love you. Thank you for letting me vent. And by the way, it's so cool talking to you.
 
 [00:38:30] Art Bell:  
-Thank you, and take care. Oh my goodness, I wouldn't like that one bit. Somebody walks up to you and makes a comment out of nowhere, leaves the name John, and then somebody who would have absolutely no way of knowing your cell phone number calls you up, just offhandedly one day about Dreamland. Very weird. Wildcard line, you're on the air. Good
+Thank you, and take care. Oh my goodness, I wouldn't like that one bit. Somebody walks up to you and makes a comment out of nowhere, leaves the name John, and then somebody who would have absolutely no way of knowing your cell phone number calls you up, just offhandedly one day about Dreamland. Very weird. Wildcard line, you're on the air. Good morning.
 
 [00:39:00] Caller 5 (Tony):  
 Good morning. How you doing, Art?
