@@ -16,91 +16,91 @@ What has several civilians in Alaska worry about, though, especially those resid
 [00:02:46] Art Bell:  
 Okay, here comes a report, folks.
 
-[00:02:50] Clare Zickuhr:  
+[00:02:50] Clare Zickuhr (recording):  
 But in a congressional budget request, the Senate subcommittee report noted that they wanted to increase the the money that they'd fund for HAARP in '96, and the reason was so that they could allow earth-penetrating tomography over most of the northern hemisphere. In effect, turning it into a powerful X-ray machine capable of scanning regions, looking for hidden tunnels and stuff like that.
 
-[00:03:21] Linda Moulton Howe:  
+[00:03:21] Linda Moulton Howe (recording):  
 Over all of the North American hemisphere.
 
-[00:03:26] Clare Zickuhr:  
+[00:03:26] Clare Zickuhr (recording):  
 You see how bizarre some of this starts to sound.
 
-[00:03:28] Linda Moulton Howe:  
+[00:03:28] Linda Moulton Howe (recording):  
 My lord, and have you seen this with your own eyes?
 
-[00:03:32] Clare Zickuhr:  
+[00:03:32] Clare Zickuhr (recording):  
 Yes, yes. I'll send you that too.
 
-[00:03:35] Linda Moulton Howe:  
+[00:03:35] Linda Moulton Howe (recording):  
 Well, and you understand that tomography means being able to somehow see underneath the surface of the ground.
 
-[00:03:45] Clare Zickuhr:  
+[00:03:45] Clare Zickuhr (recording):  
 That's all I mean. That's the only way I relate to that word, right?
 
-[00:03:50] Linda Moulton Howe:  
+[00:03:50] Linda Moulton Howe (recording):  
 And what
 
-[00:03:51] Clare Zickuhr:  
+[00:03:51] Clare Zickuhr (recording):  
 Would happen for you and I, lay people, you know, X-raying would be the the thing we would relate to that's similar. Although I'm sure this isn't radiation rays like a gamma ray.
 
-[00:04:02] Linda Moulton Howe:  
+[00:04:02] Linda Moulton Howe (recording):  
 Well, has any of the congressional discussion on this project, HAARP, discussed the impact of these strong electromagnetic focused beams bounced back or whatever on biological systems?
 
-[00:04:17] Clare Zickuhr:  
+[00:04:17] Clare Zickuhr (recording):  
 I have not found anything in the congressional stuff anywhere. We can barely get any of our elected legislators here to admit they know anything about it. Yet I'm somewhere in the neighborhood of 80 to 90% certain that Ted Stevens is getting some military monies for Alaska through this, and that's that may be as much as he knows. I'm not sure.
 
-[00:04:47] Linda Moulton Howe:  
+[00:04:47] Linda Moulton Howe (recording):  
 But in the last 12 months or so, you have not gotten any kind of straightforward, articulated explanation for what HAARP's whole agenda is.
 
-[00:04:57] Clare Zickuhr:  
+[00:04:57] Clare Zickuhr (recording):  
 Correct. Correct. We the best we've gotten is a February 1990 document that we generally refer to as the RFP document. It's the one that describes the kinds of things that are in the Earth Island article.
 
-[00:05:12] Linda Moulton Howe:  
+[00:05:12] Linda Moulton Howe (recording):  
 And RFP stands for?
 
-[00:05:13] Clare Zickuhr:  
+[00:05:13] Clare Zickuhr (recording):  
 Request for a proposal. would be what what I would go out to the various people that might try to build this thing. It would be the meeting where they all got together and you know they picked some bidders and. And who? The bidders to do that kind of thing.
 
-[00:05:28] Linda Moulton Howe:  
+[00:05:28] Linda Moulton Howe (recording):  
 Who wrote that RFP and held the meeting?
 
-[00:05:31] Clare Zickuhr:  
+[00:05:31] Clare Zickuhr (recording):  
 Air Force and Navy.
 
-[00:05:32] Linda Moulton Howe:  
+[00:05:32] Linda Moulton Howe (recording):  
 So it's an Air Force Navy sponsored project.
 
-[00:05:37] Clare Zickuhr:  
+[00:05:37] Clare Zickuhr (recording):  
 Yeah.
 
-[00:05:39] Linda Moulton Howe:  
+[00:05:39] Linda Moulton Howe (recording):  
 And.
 
-[00:05:40] Clare Zickuhr:  
+[00:05:40] Clare Zickuhr (recording):  
 Phillips Labs, Geophysical Labs at Hanford is the main control point that we've been able to ascertain. There's some among us that believe Los Alamos may be the real control point, but we're. I I can almost see that connection if you talk about Los Alamos relative you could easily construe this to be one of. Then, then I connect. But they've carefully avoided ever calling this a weapon. All it would disrupt is communications, according to the way they've laid it out. So, the fact that you might be able to do more than that, you might be able to knock missiles out of the sky. Like if you dig through the Eastlund patents, you know, you start getting into that kind of scenario.
 
-[00:06:33] Linda Moulton Howe:  
+[00:06:33] Linda Moulton Howe (recording):  
 Okay, that it could be used to knock things out of the sky.
 
-[00:06:36] Clare Zickuhr:  
+[00:06:36] Clare Zickuhr (recording):  
 Yeah.
 
-[00:06:38] Linda Moulton Howe:  
+[00:06:38] Linda Moulton Howe (recording):  
 And was this transmitter in your Alaska area built in one year between last spring and
 
-[00:06:45] Clare Zickuhr:  
+[00:06:45] Clare Zickuhr (recording):  
 Yes, the the antenna field. They started leveling that a year ago. You know, laying in gravel pad, flattening it, and all that sort of thing. The antenna substructures. I drove by them in August and took a sneak drive in there and looked at it. And when I was up that direction on vacation, and I have since seen air photos in a local news magazine from that area of more or less completed antenna field where they've got the actual crossed dipoles out there now.
 
-[00:07:25] Linda Moulton Howe:  
+[00:07:25] Linda Moulton Howe (recording):  
 Now, how could they build all of this unless they were on some kind of land to begin with, without.
 
-[00:07:32] Clare Zickuhr:  
+[00:07:32] Clare Zickuhr (recording):  
 They are. They are. That's an old over-the-horizon radar site that got shut down when you know the Berlin Wall came down. Now, truly, this project, in every way, shape, and form that I understand what it's doing, has Star Wars written all over it. You know, truly, you could have used a device very similar to this to project power into space to maybe power a giant laser beam to knock something else out. You know, there's the concepts of getting the energy up there. Seems fairly simple.
 
-[00:08:13] Linda Moulton Howe:  
+[00:08:13] Linda Moulton Howe (recording):  
 So this may have been a continuation of an SDI project, but renamed and reconfigured because we are supposed to be out of a cold war.
 
-[00:08:21] Clare Zickuhr:  
+[00:08:21] Clare Zickuhr (recording):  
 Got it.
 
 [00:08:24] Art Bell:  

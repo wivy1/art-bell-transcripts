@@ -10,73 +10,73 @@ Which might help explain the government's policy of silence about UFOs, and that
 [00:01:01] Art Bell:  
 Good morning.
 
-[00:01:05] Robert Salas:  
+[00:01:05] Robert Salas (recording):  
 About five to fifteen minutes later, he called back and this time he was very frightened, very agitated. Said there was a UFO hovering right outside the front gate. It was silent. It was glowing red and appeared to be saucer-shaped. Below, said it was a bit hazy. It was just a bright red glow.
 
-[00:01:37] Robert Salas:  
+[00:01:37] Robert Salas (recording):  
 Huh. And he he wanted to know what to do. He was frightened. I think I recall telling him to make sure the outer fence was secure with with guards. But I couldn't think of anything else to do. I mean, I was kind of in shock myself that he would he would tell me this, and and the way he told it, like I said, he was very frightened and agitated. huh. About that time, he said that he had to go because one of the guards had been injured had been injured and hung up abruptly.
 
-[00:02:20] Linda Moulton Howe:  
+[00:02:20] Linda Moulton Howe (recording):  
 Was the implication that the object had somehow injured the guard?
 
-[00:02:25] Robert Salas:  
+[00:02:25] Robert Salas (recording):  
 Well, that's the first thing that came to my mind. Later on, I talked to him about it after I was relieved that the guard had been injured in some way, either trying to approach the object or avoid the object. About that time, our missiles started shutting down, and when that happens, we get a lot of bells going off and lights on our panels. So.
 
-[00:02:57] Linda Moulton Howe:  
+[00:02:57] Linda Moulton Howe (recording):  
 And all the missiles were shutting down.
 
-[00:02:58] Robert Salas:  
+[00:02:58] Robert Salas (recording):  
 Well. my recollection was that most of our missiles shut down. The
 
-[00:03:06] Linda Moulton Howe:  
+[00:03:06] Linda Moulton Howe (recording):  
 Implication was that there was some connection between this red UFO at the gate and an electronic and electromagnetic interruption with the missiles.
 
-[00:03:17] Robert Salas:  
+[00:03:17] Robert Salas (recording):  
 Yes, there was some. So this was very unusual. We reported it. We we got got maintenance crews to go out there, and while we're still down there, before we were relieved, we got another call from another flight, and this was Echo Flight. That the same thing had happened at their flight, and all of their missiles shut down. All ten missiles of their ten missiles shut down.
 
-[00:03:45] Linda Moulton Howe:  
+[00:03:45] Linda Moulton Howe (recording):  
 This on the same day, March 16th, 1967? Yes. So you're saying that maybe at least five in your command, and ten and another, so for a total of at least fifteen missiles went down.
 
-[00:03:57] Robert Salas:  
+[00:03:57] Robert Salas (recording):  
 Yes. That Air Force has been on record, and I've got copies of what they have stated that no UFO incident has ever had any impact on the national security of the United States. And that that is false. That is false. Absolutely. And this was a statement made by the Air Force in 1969. This happened in 1967.
 
-[00:04:28] Linda Moulton Howe:  
+[00:04:28] Linda Moulton Howe (recording):  
 Well, why do you think they chose a policy of lying about it?
 
-[00:04:35] Robert Salas:  
+[00:04:35] Robert Salas (recording):  
 Well, that's that's a good question, and I think I I can't answer it. I'd like to have the the government answer. I'd like to have the Air Force answer why they're covering these incidents up, and because I think the public has a right to know. Right. They have a right to know that there's very strange and unexplained things that have happened involving UFOs, which are obviously not of this planet.
 
-[00:05:13] Linda Moulton Howe:  
+[00:05:13] Linda Moulton Howe (recording):  
 And the manufacturer of the missiles? did they go over them, and and did they have any explanation for how this could have
 
-[00:05:21] Robert Salas:  
+[00:05:21] Robert Salas (recording):  
 Happened? No, we we've been able to contact two of the engineers who have to be have worked for Boeing at the time that investigated this incident, and they both told us that they were never able to determine the cause, definitive cause. The Air Force considered this a very critical incident. I have one of the documents we received under FOI request. I believe it was Fifteenth Air Force Headquarters to to Boeing asking for assistance in doing. evaluation, and they said this was a to use the words document was very a cause of grave concern to to the Air Force, and I don't think they would use that terminology if they had any ideas as to how this could have happened.
 
-[00:06:19] Linda Moulton Howe:  
+[00:06:19] Linda Moulton Howe (recording):  
 And has the military of the United States accepted that as a benign warning, or has there been an effort to be at conflict with this present?
 
-[00:06:31] Robert Salas:  
+[00:06:31] Robert Salas (recording):  
 Well,
 
-[00:06:34] Robert Salas:  
+[00:06:34] Robert Salas (recording):  
 I have no way of knowing what what the military is thinking about this. All I can say is that our government has has made an effort to to get rid of nuclear weapons on a worldwide basis, and I salute them for that and all the other countries that have cooperated in in reducing the presence of nuclear weapons and nuclear testing. I think that's a worthy effort that we have to continue.
 
-[00:07:07] Linda Moulton Howe:  
+[00:07:07] Linda Moulton Howe (recording):  
 Right, and you've come forward on this because another person had filed Freedom of Information Act request on this incident.
 
-[00:07:19] Robert Salas:  
+[00:07:19] Robert Salas (recording):  
 Right,
 
-[00:07:19] Linda Moulton Howe:  
+[00:07:19] Linda Moulton Howe (recording):  
 Came up with some information. Right, and now you would like to see if there are others who were there at Malmstrom in 1967.
 
-[00:07:28] Robert Salas:  
+[00:07:28] Robert Salas (recording):  
 Oh yes. Oh. regard to my flight, I know there were at least three guards upstairs and then other guards out in the field that saw UFOs. At the Echo Flight, there were also guards and maintenance personnel that saw UFOs over the Echo Flight launch facilities. And I have, to this date, been unable to locate any of those individuals. So, if there's anybody out there that was present on March 16, 1967, and saw UFOs over any of these facilities, at Malmstrom Air Force. At Malmstrom Air Force Base, I'd sure like to hear from them.
 
-[00:08:14] Linda Moulton Howe:  
+[00:08:14] Linda Moulton Howe (recording):  
 And how should they contact you? They
 
-[00:08:17] Robert Salas:  
+[00:08:17] Robert Salas (recording):  
 Can write to me, Robert Salas, S A L A S at P O Box five two seven two one, Bellevue, B E L L E V U E, Washington nine eight zero one five dash two seven two one.
 
 [00:08:35] Linda Moulton Howe:  

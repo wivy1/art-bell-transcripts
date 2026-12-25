@@ -3029,10 +3029,10 @@ my my pressing company. Yes, pressing for a free world.
 Right,
 
 [02:56:01] Paul Coulbeck:  
-and I'm working through the University of Toronto fulfillment. University of Toronto Press fulfillment to have my book. So they're
+and I'm working through the University of Toronto fulfillment. University of Toronto Press fulfillment to have my book.
 
 [02:56:15] Art Bell:  
-the ones that ship it out.
+So they're the ones that ship it out.
 
 [02:56:16] Paul Coulbeck:  
 They're the ones that ship it out. The University of Toronto. Yeah,
@@ -3119,10 +3119,10 @@ Okay. My brother was abducted, and he was taken up and given plans for a very si
 wait, wait, wait, wait, wait. Are you saying that you built virtually the same engine from plans that are out there?
 
 [02:58:01] Caller 15 (Daniel):  
-The plans are in the crop circles, Art. Art, you can find these plans anywhere in the world. Anybody can find these plans, Art. I ask your guest. These plans are given to us. They've been given to us for years. Now I actually found a lot of these plans in the crop circles. Before
+The plans are in the crop circles, Art. Art, you can find these plans anywhere in the world. Anybody can find these plans, Art. I ask your guest. These plans are given to us. They've been given to us for years. Now I actually found a lot of these plans in the crop circles.
 
 [02:58:21] Art Bell:  
-you proceed, there you heard this man describe the kind of engine that it is. You heard it, right?
+Before you proceed, there you heard this man describe the kind of engine that it is. You heard it, right?
 
 [02:58:26] Caller 15 (Daniel):  
 Yes.
@@ -3131,10 +3131,10 @@ Yes.
 And you're saying that what you built, wherever you claim to have gotten your information from crop circles, was the same engine.
 
 [02:58:34] Caller 15 (Daniel):  
-Absolutely the same engine, Art. And
+Absolutely the same engine, Art.
 
 [02:58:35] Art Bell:  
-and your engine blew up.
+And and your engine blew up.
 
 [02:58:37] Caller 15 (Daniel):  
 Well, it did. And now we built a different one, and it's got different clutches and brakes in it. Because when we let this sucker go the first the first time down near the Carlsbad Caverns, this sucker went so fast that nothing could sustain that amount of heat and friction. And so we had to build clutches and a brake system in here so that this thing couldn't go at its own free rein.
@@ -3161,10 +3161,10 @@ And it's done. It's done by there. There are three balls basically in the bottom
 Absolutely.
 
 [02:59:25] Paul Coulbeck:  
-And that's and you have to. The more vibration it creates, the more interdimensional doors it opens, and the more effects it starts to create. And it well, it if oh that's
+And that's and you have to. The more vibration it creates, the more interdimensional doors it opens, and the more effects it starts to create. And it well, it if-
 
 [02:59:39] Art Bell:  
-amazing.
+Oh that's amazing.
 
 [02:59:40] Paul Coulbeck:  
 Yeah, to go on its own, it'll it'll it'll explode.
@@ -3308,13 +3308,31 @@ I want to I want to send you one.
 Oh, I look forward to that. Monday through Friday, 8:30 to 5 o'clock Eastern time. Call 1-800-565-9523. That's 1-800-565-9523. And I presume when you call that number, is it a service, or are you calling the University of Toronto?
 
 [03:08:34] Paul Coulbeck:  
-You're calling the University of Toronto Press. That's who will answer the phone. University of Toronto Press. All right. Tell them you want the Granite Starship, and they take it from there.
+You're calling the University of Toronto Press. That's who will answer the phone. University of Toronto Press.
+
+[03:08:39] Art Bell:  
+All right.
+
+[03:08:39] Paul Coulbeck:  
+Tell them you want the Granite Starship, and they take it from there.
 
 [03:08:45] Art Bell:  
-All right, wild card line really quick and everything. Yep. All right, wild card line. You're on the air with Paul Coulbeck. Hi. Hi, OBB. That's me. All right. I
+All right, wild card line-
+
+[03:08:47] Paul Coulbeck:  
+Really quick and everything.
+
+[03:08:48] Art Bell:  
+Yep. All right, wild card line. You're on the air with Paul Coulbeck. Hi.
+
+[03:08:52] Caller 17:  
+Hi, OBB.
+
+[03:08:53] Art Bell:  
+That's me. All right.
 
 [03:08:54] Caller 17:  
-thought so. I tell you, I got a real quick question, and I got a answer. I think that might cure up a lot of this. I used to have a friend back Kansas City that rented a complete granite warehouse. The floor was all granite, and I didn't understand it, but he disassembled the archway to the place and set him up in a in a pattern of six. And he was, I don't know what he was doing. I tell you, he told me that it was a just an experiment to see if we could make move the dark matter, which basically endless its time, and he wanted to see if he could move it. And we realized that things were shifting and shaping in different attitudes in the room. And that's about the last I seen it. Oh well, no, I tell you, I went back in, and we had a table that basically disintegrated, and then parts of it came back. We wasn't too sure what had happened, but I couldn't tell you exactly what's going on with that. But what he explained to me, it's like a color wheel. Now we break dark matter down. If like you're tuning, you remember the old color wheel tuners or the old harmonic tuners. Is what we're doing is using these electromagnetics that stimulate that dark matter and breaks them into patterns, our waves. So it's like taking your hand in front of a TV and you get tracers.
+I thought so. I tell you, I got a real quick question, and I got a answer. I think that might cure up a lot of this. I used to have a friend back Kansas City that rented a complete granite warehouse. The floor was all granite, and I didn't understand it, but he disassembled the archway to the place and set him up in a in a pattern of six. And he was, I don't know what he was doing. I tell you, he told me that it was a just an experiment to see if we could make move the dark matter, which basically endless its time, and he wanted to see if he could move it. And we realized that things were shifting and shaping in different attitudes in the room. And that's about the last I seen it. Oh well, no, I tell you, I went back in, and we had a table that basically disintegrated, and then parts of it came back. We wasn't too sure what had happened, but I couldn't tell you exactly what's going on with that. But what he explained to me, it's like a color wheel. Now we break dark matter down. If like you're tuning, you remember the old color wheel tuners or the old harmonic tuners. Is what we're doing is using these electromagnetics that stimulate that dark matter and breaks them into patterns, our waves. So it's like taking your hand in front of a TV and you get tracers.
 
 [03:10:31] Art Bell:  
 Yeah, that sounds right. Actually, what you're describing sounds correct.
@@ -3338,13 +3356,19 @@ Yeah, it's a bad consequence. I'm not sure.
 Have you heard any?
 
 [03:11:35] Paul Coulbeck:  
-And if they did leave, did they get back? I mean, and
+And if they did leave, did they get back? I mean,
 
 [03:11:41] Art Bell:  
-if they did, if they did leave, do they even want to come back? They
+And if they did, if they did leave, do they even want to come back?
 
 [03:11:44] Paul Coulbeck:  
-want to come back. Yeah, that's right. Once they get out there and maybe run into some somebody out there. Yep. Would they want to come? Yeah.
+They want to come back. Yeah, that's right. Once they get out there and maybe run into some somebody out there.
+
+[03:11:51] Art Bell:  
+Yep.
+
+[03:11:52] Paul Coulbeck:  
+Would they want to come? Yeah.
 
 [03:11:52] Art Bell:  
 Yeah, yeah. Are there any? Are there even any rumors since the details of the basic design of this engine has been known for a while, even though we've never seen pictures like this? But anyway, are there any rumors out there, Paul, about anybody who has successfully run the engine?
@@ -3431,10 +3455,10 @@ Okay, yeah. Let's see. I just wanted to ask Paul. I find this extremely believab
 That's correct.
 
 [03:18:29] Caller 19:  
-Yeah. Okay. Fantastic. Good. And have you ever heard of Zecharia Sitchin and read any of his works? He speaks of a planet that will come through approximately every thirty-six thousand years that does a lot of havoc on our universe, and that might be something that would also tie you. It sounds
+Yeah. Okay. Fantastic. Good. And have you ever heard of Zecharia Sitchin and read any of his works? He speaks of a planet that will come through approximately every thirty-six thousand years that does a lot of havoc on our universe, and that might be something that would also tie you.
 
 [03:18:51] Art Bell:  
-very Sitchin, doesn't it? Yeah.
+It sounds very Sitchin, doesn't it? Yeah.
 
 [03:18:52] Caller 19:  
 And another person that hit my mind was Father
@@ -3500,13 +3524,7 @@ Well—
 Could be.
 
 [03:23:00] Caller 20 (Bob):  
-What I wanted to say is that we, after I received that, I started thinking about ways of doing things with magnetics that didn't quite fall along the lines of what he was doing, but maybe using that as a turning it into an electrical problem
-
-[03:23:23] Paul Coulbeck:  
-and then
-
-[03:23:25] Caller 20 (Bob):  
-transmitting with it. And Art, I believe I talked to you a couple of years ago when you had Wayne Green on about that magnetic wave antenna.
+What I wanted to say is that we, after I received that, I started thinking about ways of doing things with magnetics that didn't quite fall along the lines of what he was doing, but maybe using that as a turning it into an electrical problem and then transmitting with it. And Art, I believe I talked to you a couple of years ago when you had Wayne Green on about that magnetic wave antenna.
 
 [03:23:35] Art Bell:  
 Oh yeah, yeah, I recall very well. Yes, of course. Wayne would come back and tell that story, and I'm sure he will.
@@ -3620,10 +3638,10 @@ And the ZIP?
 89041.
 
 [03:26:45] Caller 21:  
-Okay. And I want to ask. And and you really
+Okay. And I want to ask.
 
 [03:26:49] Art Bell:  
-you really know how to spell Pahrump, right?
+And and you really you really know how to spell Pahrump, right?
 
 [03:26:51] Caller 21:  
 Yes, I do. P-A-H-R-U-M-P.
@@ -3638,10 +3656,10 @@ Yes, I do. I know that flower buds just appeared in their home, and they would a
 Are you aware of this story, Paul?
 
 [03:27:25] Paul Coulbeck:  
-Yes, I am. The miracle leaves, I call
+Yes, I am. The miracle leaves, I call them.
 
 [03:27:28] Art Bell:  
-them. You want to tell that story? Thank you, ma'am. Please tell the story.
+You want to tell that story? Thank you, ma'am. Please tell the story.
 
 [03:27:34] Paul Coulbeck:  
 Shortly after he had been abducted, and he had, I believe, he had moved to Ontario. The aliens visited him again,
@@ -3686,10 +3704,10 @@ And they walked right by him as if he wasn't there. They walked in to see his wi
 She's multiple handicapped. That's right. You said she was disabled,
 
 [03:28:58] Paul Coulbeck:  
-and to hear her speak, you can't understand her. They went into her room and began speaking with her and told her that they were there to see her, and they did something where she spoke normally. They
+and to hear her speak, you can't understand her. They went into her room and began speaking with her and told her that they were there to see her, and they did something where she spoke normally. They just-
 
 [03:29:22] Art Bell:  
-just oh, that would be a miracle by our standards.
+Oh, that would be a miracle by our standards.
 
 [03:29:25] Paul Coulbeck:  
 Cleared up her speech entirely, and they gave her this blessing of these little, like little conifer leaves. That I've held them in my hands. She has a few of them left. People came and took most of them, but she has a few left, and it's still green. It's like it's fresh.
@@ -3743,10 +3761,10 @@ Yes.
 Did you look at the crop picture below that that was found beside it? It's on near
 
 [03:32:02] Art Bell:  
-Stonehenge. Yeah, you're right. No, it's
+Stonehenge. Yeah, you're right. No,
 
 [03:32:05] Caller 22 (Julie):  
-telling us what it is. Do you see the circles? And they come off, and they go round, and they go up.
+It's telling us what it is. Do you see the circles? And they come off, and they go round, and they go up.
 
 [03:32:13] Art Bell:  
 I'm with you.
