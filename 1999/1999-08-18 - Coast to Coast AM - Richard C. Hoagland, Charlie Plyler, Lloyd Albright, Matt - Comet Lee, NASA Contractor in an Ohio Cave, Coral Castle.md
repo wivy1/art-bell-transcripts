@@ -1198,7 +1198,13 @@ Oh, isn't that interesting? 50 millivolts-that's a pretty big signal.
 Of course, that's relative. That's relative with the amplification equipment I'm using.
 
 [01:16:05] Art Bell:  
-Yep, yep, yep, yep. Well, now other people can listen as well. Anyway, in an email that I saw, Charlie, you had postulated that if your model is correct, as Richard would put it, if this is a Doppler shift you're observing, then between the I think it was the 11th and the 12th-is that right? The 11th and the 12th? Yes, the object would have decelerated in excess of 600,000 miles per hour. Is that accurate?
+Yep, yep, yep, yep. Well, now other people can listen as well. Anyway, in an email that I saw, Charlie, you had postulated that if your model is correct, as Richard would put it, if this is a Doppler shift you're observing, then between the I think it was the 11th and the 12th-is that right? The 11th and the 12th?
+
+[01:16:29] Charlie Plyler:  
+Yes.
+
+[01:16:30] Art Bell:  
+The object would have decelerated in excess of 600,000 miles per hour. Is that accurate?
 
 [01:16:37] Charlie Plyler:  
 Those are not my figures. I couldn't tell you right off top of my head.

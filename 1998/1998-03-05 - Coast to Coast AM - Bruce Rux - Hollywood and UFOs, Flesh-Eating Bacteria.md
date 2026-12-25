@@ -1828,10 +1828,25 @@ That's next on my list. As a matter of fact, I'll probably see it this week or a
 Very intense, and if you read the credits at the end, there is thanks to the Young Masons in Australia.
 
 [01:42:53] Art Bell:  
-Is that right? Yeah. All right. Thank you very much for the call, Bruce. Did you ever see a series called Dark Skies? Ran on NBC. Yes.
+Is that right?
+
+[01:42:55] Caller 11 (Jay):  
+Yeah.
+
+[01:42:56] Art Bell:  
+All right. Thank you very much for the call. Bruce, did you ever see a series called Dark Skies? Ran on NBC.
+
+[01:43:06] Bruce Rux:  
+Yes.
 
 [01:43:07] Bruce Rux:  
-Straight disinformation. Straight disinformation. That stuff came straight from Bill Cooper. You're familiar with William Cooper?
+Straight disinformation.
+
+[01:43:08] Art Bell:  
+Straight disinformation.
+
+[01:43:09] Bruce Rux:  
+That stuff came straight from Bill Cooper. You're familiar with William Cooper?
 
 [01:43:12] Art Bell:  
 Oh yes, of course.

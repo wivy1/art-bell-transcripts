@@ -1304,10 +1304,16 @@ Yes.
 So we would be referred to as the gods, but there's all this referral to the white bearded gods that came that brought this technology that came from the stars or came from the east. You know, there's not enough time in the program to go into it in detail now, but to hit the highlights of it. And this not only exists there; it exists with the Hopi, and it exists with the ancient writings that are still intact. Unfortunately, the Puean, the mound builders, are not here to carry on their knowledge, but that knowledge is written. And the symbolisms that we're looking at in many of those situations are multicultural. I mean, you can see the same symbol in Israel. You can see the same symbol in Egypt. You see the same symbol in Nigeria.
 
 [01:40:18] Art Bell:  
-I know they're startling. Robert, hold on. We're at the top of the hour. I want to tell the audience tomorrow night. You've asked for it, so you get it. Rollye James will be here again tomorrow night. I'm Art Bell. Stay right where you are. AM 840. Here's a fax for you that did get through. What does Robert think about Native American fighting going on now in the courts to stop anyone from doing any more testing or further digging at the Kennewick Man site, how can we prove that pre-Columbian visitors really did come here if we can't investigate and test the hypothesis and discoveries? It's from Cambridge, Massachusetts. Well, that's like a
+I know they're startling. Robert, hold on. We're at the top of the hour. I want to tell the audience tomorrow night. You've asked for it, so you get it. Rollye James will be here again tomorrow night. I'm Art Bell. Stay right where you are. AM 840. Here's a fax for you that did get through. What does Robert think about Native American fighting going on now in the courts to stop anyone from doing any more testing or further digging at the Kennewick Man site, how can we prove that pre-Columbian visitors really did come here if we can't investigate and test the hypothesis and discoveries? It's from Cambridge, Massachusetts.
 
-[01:41:34] Robert Ghost Wolf:  
-Paradoxical dilemma, isn't it? Yes. It's We have to study these things. We have this hunger that lives inside of us to find out who we are and where we came from and how we got here and what we are made of. I think that the main argument is from my side of the line as an individual who's very intimately involved in this in my life, is that these sites have to be preserved? They can't just be looted, and I think that's been the history of it. It's been a history for 500 years here in this hemisphere, and pretty much the rest of the world. I think that we have to keep them contained, and that we have to make this information available to everyone because everyone has the right to know.
+[01:41:32] Robert Ghost Wolf:  
+Well, that's like a paradoxical dilemma, isn't it?
+
+[01:41:36] Art Bell:  
+Yes.
+
+[01:41:37] Robert Ghost Wolf:  
+It's We have to study these things. We have this hunger that lives inside of us to find out who we are and where we came from and how we got here and what we are made of. I think that the main argument is from my side of the line as an individual who's very intimately involved in this in my life, is that these sites have to be preserved? They can't just be looted, and I think that's been the history of it. It's been a history for 500 years here in this hemisphere, and pretty much the rest of the world. I think that we have to keep them contained, and that we have to make this information available to everyone because everyone has the right to know.
 
 [01:42:28] Art Bell:  
 Well, if everyone knew where it was right now, number one, it would be looted, as you just pointed out. But number two, wouldn't there likely be indigenous peoples, or our own government, or any number of organizations that would attempt to it cold.

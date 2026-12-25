@@ -23,7 +23,13 @@ Oh, I certainly know the people over at Strange Universe. Very good people. That
 I know. Right after they did mine.
 
 [00:01:08] Art Bell:  
-Ah, really? Yeah. But most of the principals, you know, the people who are working there, are off to good and better things now.
+Ah, really?
+
+[00:01:09] Cynthia L. Turnage:  
+Yeah.
+
+[00:01:10] Art Bell:  
+But most of the principals, you know, the people who are working there, are off to good and better things now.
 
 [00:01:16] Cynthia L. Turnage:  
 You know Arthur Maturo, then, huh? He's the one that recruited me for the show.
@@ -2279,7 +2285,19 @@ All right. Let's go here. Wildcard line. You're on the air with Cynthia Turnage.
 Yeah. Art, it's Herb. I live in Mesa, where we don't have to change our clocks.
 
 [01:57:05] Art Bell:  
-Is that right? Yeah. What is it? In Mesa, Arizona, you don't change your clocks. Nope. Oh, that's right. All of Arizona, you don't change your clocks. Yeah. That's right. You guys are the correct ones, and we're all out to lunch. We should join you.
+Is that right?
+
+[01:57:06] Caller 22 (Herb):  
+Yeah.
+
+[01:57:08] Art Bell:  
+What is it? In Mesa, Arizona, you don't change your clocks.
+
+[01:57:10] Caller 22 (Herb):  
+Nope.
+
+[01:57:11] Art Bell:  
+Oh, that's right. All of Arizona, you don't change your clocks. Yeah. That's right. You guys are the correct ones, and we're all out to lunch. We should join you.
 
 [01:57:19] Caller 22 (Herb):  
 Well, when the sun doesn't, you know, go drastically one way or the other. Anyway, well, it could be, you know, you say that these people that all the ones that are different, it could be that they, you know, they come out at night.
