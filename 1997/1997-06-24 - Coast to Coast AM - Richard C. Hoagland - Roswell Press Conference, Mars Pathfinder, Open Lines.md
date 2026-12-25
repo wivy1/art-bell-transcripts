@@ -2352,7 +2352,7 @@ Yeah.
 And?
 
 [02:38:56] Caller 33:  
-And I think that it's just a big, total lie. You're totally one hundred percent correct. I have a question though. Do you know if David Oates guy is that his name? Is he going to do any reverse speech on this guy?
+And I think that it's just a big, total lie. You're totally 100% correct. I have a question though. Do you know if David Oates guy is that his name? Is he going to do any reverse speech on this guy?
 
 [02:39:08] Art Bell:  
 We will set him to work on.
@@ -3369,10 +3369,10 @@ Right. I saw that, and I just thought that are they? Do they think that are they
 That is an arrogant thought. Period.
 
 [03:19:58] Caller 51 (Jeannie):  
-Right. I just can't understand why they think that, and oh, more than fifty percent of the people say that they believe that there's UFOs.
+Right. I just can't understand why they think that, and oh, more than 50% of the people say that they believe that there's UFOs.
 
 [03:20:07] Art Bell:  
-Actually, about eighty percent of the people believe the government is withholding information about contact with aliens.
+Actually, about 80% of the people believe the government is withholding information about contact with aliens.
 
 [03:20:16] Caller 51 (Jeannie):  
 Right, right. But and like in the last fifty years, we've had more inventions and everything
@@ -3489,7 +3489,7 @@ Have you seen the article in Popular Mechanics from Roswell?
 No, there was one on Area 51.
 
 [03:24:49] Caller 54:  
-Okay. this last month, there's one on Roswell.
+Okay. This last month, there's one on Roswell.
 
 [03:24:53] Art Bell:  
 No, I missed that.

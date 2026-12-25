@@ -341,7 +341,7 @@ That's what it is. I'm Art Bell. We have NASA with us in the personages of Don S
 Yes, I can hear you. Can hear me?
 
 [00:43:56] Art Bell:  
-I sure do. Let's try again and see if we can get Ray back. Ray, are you there? No. for some reason, Ray, it's like you have suddenly disappeared on us. Oh, Ray, I
+I sure do. Let's try again and see if we can get Ray back. Ray, are you there? No. For some reason, Ray, it's like you have suddenly disappeared on us. Oh, Ray, I
 
 [00:44:06] Don Savage:  
 I can hear Ray on my end.

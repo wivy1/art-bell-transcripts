@@ -1335,7 +1335,7 @@ Shot in the head, and they'll be showing
 Your bloody body on television on Fox News, an hour later.
 
 [01:56:17] Art Bell:  
-That's why. Well, not everybody robs banks. About eighty percent, I think, get caught. Oh, really? Maybe even a little better. But you, why not conclude? Take your best shot. It's dirt to dirt. So what's the difference? A few years here and there. I'm going to live the high life. I'm going to hit a bank, take a lot of money, and go live the high life. And there will be no repercussion because I'm going to be dirt.
+That's why. Well, not everybody robs banks. About 80%, I think, get caught. Oh, really? Maybe even a little better. But you, why not conclude? Take your best shot. It's dirt to dirt. So what's the difference? A few years here and there. I'm going to live the high life. I'm going to hit a bank, take a lot of money, and go live the high life. And there will be no repercussion because I'm going to be dirt.
 
 [01:56:42] Matthew Alper:  
 Well, there there won't be eternal repercussion, no. And you know, again, it's part of the reason that this impulse was planted in us.
@@ -1521,7 +1521,7 @@ Yes, I'm a strict Darwinist.
 Are you aware of the many credentialed scientists who are attacking Darwinism on scientific ground? For instance, Dembski and Michael Denton, and particularly Michael Behe. Have you read those books, Darwin's Black Box? Have you read it, sir?
 
 [02:12:22] Matthew Alper:  
-There are there are so many scientists out there who are whose ideas are adulterated by their spiritual function. As a matter of fact, while we took the last commercial break, a friend of mine faxed me a letter showing me an article from Scientific American, which which said that of 90 percent of scientists, of I mean, of scientists that were polled, 90 percent were shown to believe in a higher power. Ten percent were atheists. In the article, it said reflected basically the standard of any human population.
+There are there are so many scientists out there who are whose ideas are adulterated by their spiritual function. As a matter of fact, while we took the last commercial break, a friend of mine faxed me a letter showing me an article from Scientific American, which which said that of 90% of scientists, of I mean, of scientists that were polled, 90% were shown to believe in a higher power. 10% were atheists. In the article, it said reflected basically the standard of any human population.
 
 [02:12:56] Caller 2:  
 Well, that's true. But I asked you if if you do believe that Michael Behe wrote that book on religious grounds? Actually, it's very it's very scientific and factual. Have you read it, sir?
@@ -1731,7 +1731,7 @@ Okay, is that the end of the letter?
 It is.
 
 [02:25:25] Matthew Alper:  
-Okay, this is true. This is proof. I mean, I cannot say with a hundred percent certainty that there is no God. All I can say is that this points to the possibility that one might not exist, and it's really just our programming that makes us believe in one. However, I also believe that the burden of proof should be in proving that something does exist, not in that it doesn't, which is an absurdity. Someone could tell me right now, prove that you know invisible three-headed unicorns don't exist.
+Okay, this is true. This is proof. I mean, I cannot say with 100% certainty that there is no God. All I can say is that this points to the possibility that one might not exist, and it's really just our programming that makes us believe in one. However, I also believe that the burden of proof should be in proving that something does exist, not in that it doesn't, which is an absurdity. Someone could tell me right now, prove that you know invisible three-headed unicorns don't exist.
 
 [02:25:55] Art Bell:  
 Actually, I lied to you. It's not quite the end of the letter. In parentheses at the bottom, it says he has a stimulating premise.

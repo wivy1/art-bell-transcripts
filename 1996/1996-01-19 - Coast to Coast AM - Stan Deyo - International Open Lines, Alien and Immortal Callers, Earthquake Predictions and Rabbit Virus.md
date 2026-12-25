@@ -17,7 +17,7 @@ Big story on NBC about the baby boomers, and I always pay attention to these bec
 Now, you want to talk about intriguing, speculating, speculative, inviting news? This is it. The Galileo probe survived in Jupiter's atmosphere for one hour, but in that hour, we got a hell of a lot of data, And apparently, the scientists have already interpreted much of this data. And what NBC said is that NASA says the information from Galileo that we have gathered about Jupiter's atmosphere may force-I'm quoting now-may force a reevaluation of how the solar system was formed. Oh, that's a very nontrivial thing to say. I wonder how far out on a limb they're going to go. But the information is that hot. It may force a reevaluation of how the solar system was formed in the first place. The information is due to be released tomorrow. So, what do you think? What do you think they might have discovered on Jupiter? An intriguing planet, anyway. That would lead us away from our present scientific ideas of the formation of the universe. Now, this is a very, very non-trivial thing for them to come out and say something that strong. What do you think they mean? There was no big bang. There was no solid mass and void, and then explosion. And what do they mean? A more trivial aspect of the formation of the universe-nothing really trivial about it, in an awful lot of ways. So, so I don't know. But I think we'll stop there. And I've got some more. I've got Bosnia seems on track for now. Spring, I believe, will tell the tale. If there's going to be trouble in Bosnia, it will not come for the most part until the spring. Anyway, I think I'll get the phone lines open.
 
 [00:16:23] Art Bell:  
-I am. I am so intrigued, as you could well imagine, by this kind of drop in by NBC about the Jupiter probe Galileo having gathered information so startling that it may force a reevaluation of how the entire solar system was formed. You ever wonder how wrong we might have it? I know what it says in the Bible, but I have always felt that the hand of God may well have been absolutely involved in the beginning of the process that we call creation and what seems to be a specific creation by the hand of God may be a non-specific creation. In other words, we're not gods. We don't know. And His hand-that's that's why I don't find these two theories of evolution and creation to be so much at odds with each other. I mean, who is to say that God didn't say, "All right, let there be," and then the process of nature, even with nature to some degree having in effect a free will, the process began. The creation began, and maybe God didn't tend every little tiny detail. He just sort of said, "Let the games begin," as it were, Anyway, this is the kind of story that you know I love. So, if you would like to get your two cents worth in, you're welcome to do so. Let me give you the official version of the numbers. And next hour, I'm going to open up a DX line for an hour, an international line, and it'll be kind of fun to see where we are heard. Anyway, right now, if you are a first time caller to the program, the number is area code 702-727-1222. The wildcard lines, area code seven two, seven two seven one two nine five seven zero two seven two seven twelve ninety five. Naturally, there is a free way for you to call in. West of the Rockies, it's 1-800-618-8255. 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. 1-800-825-5033. Also, Paul Niskanen will be here in about an hour and a half to talk about briefly talk about the cruise we're going to take. He's the guy who plans these things, and he is brilliant at what he does. I've got coming after the bottom of the hour here a very special announcement about a guest that I've got coming up Monday, that I think a lot of you knew that I was working on, and I have found somebody who is going to be more than suitable. Monday's program is Monday night, Tuesday morning is going to be a knockdown, drag out, and that's the tease I'll give you right now. In a minute, when we come back, I'll tell you all about him.
+I am. I am so intrigued, as you could well imagine, by this kind of drop in by NBC about the Jupiter probe Galileo having gathered information so startling that it may force a reevaluation of how the entire solar system was formed. You ever wonder how wrong we might have it? I know what it says in the Bible, but I have always felt that the hand of God may well have been absolutely involved in the beginning of the process that we call creation and what seems to be a specific creation by the hand of God may be a non-specific creation. In other words, we're not gods. We don't know. And His hand-that's that's why I don't find these two theories of evolution and creation to be so much at odds with each other. I mean, who is to say that God didn't say, "All right, let there be," and then the process of nature, even with nature to some degree having in effect a free will, the process began. The creation began, and maybe God didn't tend every little tiny detail. He just sort of said, "Let the games begin," as it were, Anyway, this is the kind of story that you know I love. So, if you would like to get your two cents worth in, you're welcome to do so. Let me give you the official version of the numbers. And next hour, I'm going to open up a DX line for an hour, an international line, and it'll be kind of fun to see where we are heard. Anyway, right now, if you are a first time caller to the program, the number is area code 702-727-1222. The wildcard lines, area code 702-727-1295, 702-727-1295. Naturally, there is a free way for you to call in. West of the Rockies, it's 1-800-618-8255. 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. 1-800-825-5033. Also, Paul Niskanen will be here in about an hour and a half to talk about briefly talk about the cruise we're going to take. He's the guy who plans these things, and he is brilliant at what he does. I've got coming after the bottom of the hour here a very special announcement about a guest that I've got coming up Monday, that I think a lot of you knew that I was working on, and I have found somebody who is going to be more than suitable. Monday's program is Monday night, Tuesday morning is going to be a knockdown, drag out, and that's the tease I'll give you right now. In a minute, when we come back, I'll tell you all about him.
 
 [00:21:39] Art Bell:  
 Top of the morning to, to you! It's good to be here. It's a Friday night, Saturday morning, or Sunday night, Monday morning, depending on when you're hearing this, and that's kind of a cool thing too. You can call on this program, and then I guess listen to your own call on Sunday night, Monday morning in many areas. Now, listen.
@@ -899,7 +899,7 @@ Yeah, and I got that Zenith Trans-Oceanic radio.
 Oh, you've got one.
 
 [01:11:49] Caller 8:  
-Yeah, I bought it for fifty dollars at a garage sale about six years ago.
+Yeah, I bought it for $50 at a garage sale about six years ago.
 
 [01:11:53] Art Bell:  
 Is it the tube or transistor model?
@@ -1718,25 +1718,25 @@ Nine a.m. Pacific Coast Time. All right. Give the three numbers, Paul.
 The number to focus on for the is 800-848-7120.
 
 [01:49:51] Art Bell:  
-Okay, that's the Eastern Time Zones are one eight hundred eight four eight seven one two zero. If you're in the Central or Mountain time zones,
+Okay, that's the Eastern Time Zones are 1-800-848-7120. If you're in the Central or Mountain time zones,
 
 [01:50:01] Paul Niskanen:  
 eight hundred six two.
 
 [01:50:04] Art Bell:  
-No, no, no! I've got it here. It's eight. You've got it. Yeah, it's eight hundred six three three, two seven three two.
+No, no, no! I've got it here. It's eight. You've got it. Yeah, it's 800-633-2732.
 
 [01:50:11] Paul Niskanen:  
 Thank you.
 
 [01:50:11] Art Bell:  
-You bet. Central Mountain time zones, eight hundred six three three two seven three two. Pacific time zones, and that would include Alaska and Hawaii. Correct?
+You bet. Central Mountain time zones, 800-633-2732. Pacific time zones, and that would include Alaska and Hawaii. Correct?
 
 [01:50:22] Paul Niskanen:  
 Of course.
 
 [01:50:24] Art Bell:  
-All right. You all call 1-800-624-7779. That's 1-800-624-7779, and this is the only time we do what we've done just now and explain the trip. So, please, folks, get through this weekend and get this brochure on the way,And I presume, Paul, you'll be with us.
+All right. You all call 1-800-624-7779. That's 1-800-624-7779, and this is the only time we do what we've done just now and explain the trip. So, please, folks, get through this weekend and get this brochure on the way, and I presume, Paul, you'll be with us.
 
 [01:50:47] Paul Niskanen:  
 I'm planning on it. I wouldn't miss it, Art.
@@ -1769,7 +1769,7 @@ All right.
 Take care, and I'll give those numbers one more time right now. Uh, it is the only time that we bring Paul on and let, you know, once a year when we're gonna do the trip. This is the big 1996 cruise to Scandinavia and Russia. If you're in the eastern time zones, it's 1-800-848-7120, 1-800-848-7120. Central and mountain time zones, 1-800-633-2732, 1-800-633-2732. If you're in the Pacific time zone, including Alaska and Hawaii, 1-800-624-7779, 1-800-624-7779.
 
 [01:52:01] Art Bell:  
-We would love to have you come along. Doesn't it, and, and it's a good deal too, because of course of the massive bookings we do, we get a better price. So there you've got it. That's the trip. Now here's what I'm going to do. Until the top of this hour, I'm going to continue to take international calls at area code seven o two seven two seven one two two two. That's area code seven o two seven two seven one two two two. So if you're way out there, either in the Pacific somewhere, or in South America, that's what we're focusing on, or in Europe. Call us right now at area code in America at area code seven zero two seven two seven one two two two, and then at the top of the hour, we'll do the alien line. All right, back now to our international line, and here we go. You're on the air. Can you hear me?
+We would love to have you come along. Doesn't it, and, and it's a good deal too, because of course of the massive bookings we do, we get a better price. So there you've got it. That's the trip. Now here's what I'm going to do. Until the top of this hour, I'm going to continue to take international calls at area code 702-727-1222. That's area code 702-727-1222. So if you're way out there, either in the Pacific somewhere, or in South America, that's what we're focusing on, or in Europe. Call us right now at area code in America at area code 702-727-1222, and then at the top of the hour, we'll do the alien line. All right, back now to our international line, and here we go. You're on the air. Can you hear me?
 
 [01:53:11] Caller 11:  
 Yes, I can hear you.
@@ -1826,7 +1826,7 @@ To run out of the hotel to turn the cars on.
 I was very very lucky, and I got an opportunity to fly the Concorde to Paris. And when it took off from Las Vegas, it also knocked a whole bunch of people right up against the fence. My friend, I want to ask you something. I'm going, as you just may have heard, we're going to be in London in August. And if you had one thing, just one day in London, what would you say that we should be sure to go go and see?
 
 [01:55:20] Caller 11:  
-Oh, you can see the Tower of London itself, where you can see the Crown Jewels. You can go to Buckingham Palace, to Trafalgar Square. You can you can get a bus or a sightseeing tour, and it goes all round London for about oh five pounds, which would be about seven dollars fifty cents.
+Oh, you can see the Tower of London itself, where you can see the Crown Jewels. You can go to Buckingham Palace, to Trafalgar Square. You can you can get a bus or a sightseeing tour, and it goes all round London for about oh £5, which would be about $7.50.
 
 [01:55:44] Art Bell:  
 That's wonderful. And listen, my friend, thank you and thank you for your very sharp listening abilities. Okay. Take care. That's London, England, on our international line. Cool. You see, isn't this amazing? I always thought if I tried this, there would be a tremendous response, and frankly, it's much greater than than I even thought.
@@ -3075,7 +3075,7 @@ This afternoon at let's see, it was 10.4 degrees south and 78.8 degrees west, 35
 Nevertheless, it it bears listening. Watching.
 
 [02:43:19] Art Bell:  
-Yes, sir. I I would say it sure does. that's not good. So,
+Yes, sir. I I would say it sure does. That's not good. So,
 
 [02:43:24] Caller 27 (Tim):  
 Quick question. Years ago, did you ever interview Vladimir Pozner?
@@ -3147,7 +3147,13 @@ We've heard that. We've heard the same thing.
 And that's why the other is my stop. Also, my other thing was a historical tidbit. You being a Mason and all, I heard that the only two U.S. presidents that weren't Masons were Kennedy and Lincoln.
 
 [02:45:33] Art Bell:  
-Really? Yeah. And they, of course, were shot.
+Really?
+
+[02:45:34] Caller 28:  
+Yeah.
+
+[02:45:34] Art Bell:  
+And they, of course, were shot.
 
 [02:45:36] Caller 28:  
 Correct.
@@ -3423,7 +3429,7 @@ Oh, wonderful, female.
 Yes.
 
 [02:55:44] Art Bell:  
-How are you? are you an alien or an immortal?
+How are you? Are you an alien or an immortal?
 
 [02:55:46] Caller 32 (Gabriella):  
 I am an immortal woman. Maybe you can help me actually figure it out. I am a proxy, and I will be a hundred years old, two thousand two.
@@ -3617,7 +3623,13 @@ Will you will you marry again?
 It it I don't as far as the wealth as far as my money is concerned, no. but if I'm it's hard to say. It's very painful to have to go through seeing.
 
 [03:03:37] Art Bell:  
-So now do you do you get do you are you now at the point where you avoid relationships? Exactly. Really?
+So now do you do you get do you are you now at the point where you avoid relationships?
+
+[03:03:42] Caller 32 (Gabriella):  
+Exactly.
+
+[03:03:43] Art Bell:  
+Really?
 
 [03:03:44] Caller 32 (Gabriella):  
 Yes.
@@ -3893,7 +3905,13 @@ And then the story goes on that you had these little boxes. Now, do you have six
 Yes, I do.
 
 [03:11:58] Art Bell:  
-You do? Yep. How do you manage? I mean, don't people notice that?
+You do?
+
+[03:11:59] Caller 35:  
+Yep.
+
+[03:12:00] Art Bell:  
+How do you manage? I mean, don't people notice that?
 
 [03:12:02] Caller 35:  
 No, I can tuck one under, in like in my gloves.
@@ -4037,7 +4055,7 @@ Okay, it's no more than three pages. That's the maximum.
 It's only two, so.
 
 [03:15:23] Art Bell:  
-All right. Area code seven zero two. Seven two seven. Eight four nine nine.
+All right. Area code 702-727-8499.
 
 [03:15:32] Caller 36:  
 Thank you. Have a good weekend.
@@ -4094,7 +4112,7 @@ And he told me that I was immortal, and I asked my mom what that meant, and she 
 A mall immortal.
 
 [03:17:29] Caller 37 (Don):  
-Well. that's just where that happened, Art.
+Well. That's just where that happened, Art.
 
 [03:17:36] Art Bell:  
 Well, have you ceased aging?

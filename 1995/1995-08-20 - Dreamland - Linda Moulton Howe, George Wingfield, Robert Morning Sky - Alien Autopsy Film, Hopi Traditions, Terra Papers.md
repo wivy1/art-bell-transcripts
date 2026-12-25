@@ -25,7 +25,7 @@ So is this clear tonight?
 Clear as a bell.
 
 [00:02:12] Linda Moulton Howe:  
-All right. Well, I want to say to our new Missouri listeners that the fourth annual Midwest UFO Conference in Springfield, Missouri, is on September ninth and tenth, and there is a number for tickets. This has been a wonderful conference. Susan Bedell has been an organizer there for the last three or four years, and if it's, if we can, I'd like to give a phone number for people who could contact Susan Bedell because I think this is a very good conference worth attending. It's area code four one seven eight eight two six eight four seven in Springfield, Missouri, and that will be September ninth and tenth, and it's good to know we've got another station in Missouri.
+All right. Well, I want to say to our new Missouri listeners that the fourth annual Midwest UFO Conference in Springfield, Missouri, is on September ninth and tenth, and there is a number for tickets. This has been a wonderful conference. Susan Bedell has been an organizer there for the last three or four years, and if it's, if we can, I'd like to give a phone number for people who could contact Susan Bedell because I think this is a very good conference worth attending. It's area code 417-882-6847 in Springfield, Missouri, and that will be September ninth and tenth, and it's good to know we've got another station in Missouri.
 
 [00:03:03] Art Bell:  
 Yes, it is, Linda. Where are you in England, actually?
@@ -123,7 +123,7 @@ And what is it that the cameraman himself has released as his own story about ho
 [00:10:12] George Wingfield:  
 Well, let me just run roughly through the cameraman's story, and I'll put a few quotations in here because I have the words in front of me. The cameraman was in the military from 1942 to 1952. Despite having polio as a child, he managed to join the army, Army Air Force, as a cameraman. He worked exclusively as cameraman in intelligence capacity, and he had top secret clearance. He filmed such things as part of the Manhattan Project and the testing of the Trinity Site in New Mexico.
 
-On July, on June the second, 1947, he was ordered by General MacMillan to take part in a special project, which was to film a crash that had occurred in New Mexico, and he was to go directly to it. He flew from Andrews Air Force Base near Washington with 16 other officers. He flew to Wright Field, where he picked up more men and more equipment, and he then flew on in a C-54 to Roswell, New Mexico. Immediately they got there, they put all the equipment in trucks and they drove out into the desert. And they drove for several hours towards Socorro, passing by the Apache Indian reservation on the way. They then drove from Socorro towards Magdalena, and they turned ten miles south on a dirt road until they got to a dry lake bed.
+On July, on June the 2nd, 1947, he was ordered by General MacMillan to take part in a special project, which was to film a crash that had occurred in New Mexico, and he was to go directly to it. He flew from Andrews Air Force Base near Washington with 16 other officers. He flew to Wright Field, where he picked up more men and more equipment, and he then flew on in a C-54 to Roswell, New Mexico. Immediately they got there, they put all the equipment in trucks and they drove out into the desert. And they drove for several hours towards Socorro, passing by the Apache Indian reservation on the way. They then drove from Socorro towards Magdalena, and they turned ten miles south on a dirt road until they got to a dry lake bed.
 
 This area was completely cordoned off by the military, and despite, despite a command he received from General Tui in Washington D.C. in addition to General McMillan, saying that this was the crash of a Soviet spy plane, it was quite obvious this was not a spy plane, according to his account. There was a large disc on its back, and there was heat still radiating from the ground around it. There were debris and some with hieroglyphs on, scattered in the area. There were strange beings, which he described as freaks, lying beside the craft.
 
@@ -168,7 +168,7 @@ And before you do, George, I just want to make clear to our Dreamland listeners,
 And it's also important now to note that the cameraman himself is placing the location of the crash retrieval that he was involved in filming parts and the autopsies near Socorro and not the Brazel Ranch in near Roswell, which raises the possibility that we're dealing with two different crashes or more and different bodies. And George, I'd like you to address that confusion as well.
 
 [00:20:36] George Wingfield:  
-Well, this is very confusing. But the, the crash the cameraman refers to occurred on June the first, 1947, and we believe that whatever crash the Brazel Ranch crashed a bit later than that, possibly mid June, possibly even July the third, which has come to be about the July the second or third, the established date in the literature. But these could have been two entirely separate incidents. That I simply don't know.
+Well, this is very confusing. But the, the crash the cameraman refers to occurred on June the 1st, 1947, and we believe that whatever crash the Brazel Ranch crashed a bit later than that, possibly mid June, possibly even July the third, which has come to be about the July the second or third, the established date in the literature. But these could have been two entirely separate incidents. That I simply don't know.
 
 [00:21:00] Art Bell:  
 All right, I have one more question. Then we've got to get out of here. It is the following: You have seen the film. The American public has not yet seen the film when it is broadcast in America. And Linda, maybe you'll be qualified to speak on this, or both of you. How is it going to, in your opinion, affect the American public?
@@ -255,7 +255,7 @@ One other area that I know that you've looked into is crop circles. Now Linda Mo
 [00:28:22] Robert Morning Sky:  
 Most of my information has come, believe it or not, from a gentleman named Colin Andrews, who I met in Australia, yes. A few years ago, I was not familiar with his work. I didn't know who he was, and we began to. He showed me some photographs, and we began to go over them, and I was fascinated because many of the symbols are very very akin to some of the ancient Hopi and the ancient Pueblo Indian glyphs.
 
-I'm going to go out on a limb here, and I'm going to suggest that in fact the glyphs that excuse me the crop circles that have appeared in the last few years, at least those that I'm familiar with, that these crop circles are intended not so much to define or specifically spell out. either a word or a mathematical formula. Though certainly, I'm convinced that, that the mathematics is there. But I believe that virtually everyone who looks at a photograph has some sort of an inner feeling that they recognize it. That there is something there, and I believe I'm going to suggest that these crop circles are intended to evoke ancient memories. I believe that we are being sent signals designed to try to wake us up to our distant past.
+I'm going to go out on a limb here, and I'm going to suggest that in fact the glyphs that excuse me the crop circles that have appeared in the last few years, at least those that I'm familiar with, that these crop circles are intended not so much to define or specifically spell out either a word or a mathematical formula. Though certainly, I'm convinced that, that the mathematics is there. But I believe that virtually everyone who looks at a photograph has some sort of an inner feeling that they recognize it. That there is something there, and I believe I'm going to suggest that these crop circles are intended to evoke ancient memories. I believe that we are being sent signals designed to try to wake us up to our distant past.
 
 Certainly, some of the the crop circles appear to be coming from Mother Earth herself, and I'm not going to say that this is a written language she's trying to express. These are outbursts of internal energy, essentially trying to warn we inhabitants that she's in pain, that she's having some difficulty. But by and large, the the very elaborate designs I have seen, I really do believe, are intended to evoke memories, to make us remember, or at least try to get us to remember that which we have forgotten.
 
@@ -634,7 +634,7 @@ I have been very fortunate that I have been invited up to Seattle and Yelm, and 
 Go ahead, give it give it on the air.
 
 [01:30:06] Robert Morning Sky:  
-The contact number is in care of the Terra Project. It's area code six zero two nine nine six six three two four. They can call that number. We can mail out the schedule. We are booked between here and the early part of next year. They can also get information on a book and some other information that we are publishing. And again, we're simply trying to present a story that is most certainly based in Native America, and but I believe applies to the contemporary. I do not choose to try to persuade anyone, but simply tell a story. Hopefully, it fits in with what they see is going on around them.
+The contact number is in care of the Terra Project. It's area code 602-996-6324. They can call that number. We can mail out the schedule. We are booked between here and the early part of next year. They can also get information on a book and some other information that we are publishing. And again, we're simply trying to present a story that is most certainly based in Native America, and but I believe applies to the contemporary. I do not choose to try to persuade anyone, but simply tell a story. Hopefully, it fits in with what they see is going on around them.
 
 [01:30:57] Art Bell:  
 All right, you've written-I guess I'd call it a white paper. I don't know what you'd call it. It's called the Terra Papers. That's what you talk about. And how could a person get hold of that?
@@ -646,10 +646,10 @@ They can contact contact us through that number, and we would be happy to send t
 All right, is there is there a cost associated with it?
 
 [01:31:25] Robert Morning Sky:  
-We're asking the essentially our cost to get this out is ten dollars for the Terra Papers, and that's put into put into additional research. And we actually take people out into the field for them to see the glyphs, for them to see the circles, and we ask them simply to witness and then allow them to make a judgment call.
+We're asking the essentially our cost to get this out is $10 for the Terra Papers, and that's put into put into additional research. And we actually take people out into the field for them to see the glyphs, for them to see the circles, and we ask them simply to witness and then allow them to make a judgment call.
 
 [01:31:50] Art Bell:  
-All right, and that that number is area code six zero two nine nine six six three two four. Now, should they call during the day business hours or twenty four hours?
+All right, and that that number is area code 602-996-6324. Now, should they call during the day business hours or twenty four hours?
 
 [01:32:04] Robert Morning Sky:  
 The phone does function during normal business hours. Should they call after hours, and if there's one of the researchers in the office, they will answer. If not, there is a message machine. They can leave their name and number. We will get in touch with them, or if they leave their address, we will send them the information.
@@ -808,13 +808,13 @@ What DNA does is encodes for certain proteins that have specific biological effe
 Professor Robbins's technique would raise the level of these proteins in arthritic joints by inserting DNA that continuously produces the proteins, thus eliminating the need for drug therapy. Pulse of the Planet is presented by DuPont to recognize the role of research and technology in our daily lives,
 
 [01:52:35] Unknown Speaker 4:  
-Mike and Diane were living the American dream, enjoying family life until unexpectedly Diane died. Since she had paid Social Security, her children now get monthly benefits. While nothing can replace their mother, Social Security can help replace her income. To find out more about how Social Security is helping three million kids pursue their dreams, call one eight hundred seven seven two one two one three. Ask for the booklet Basic Facts about Social Security for the times that count. Count on Social Security.
+Mike and Diane were living the American dream, enjoying family life until unexpectedly Diane died. Since she had paid Social Security, her children now get monthly benefits. While nothing can replace their mother, Social Security can help replace her income. To find out more about how Social Security is helping three million kids pursue their dreams, call 1-800-772-1213. Ask for the booklet Basic Facts about Social Security for the times that count. Count on Social Security.
 
 [01:53:09] Robert Morning Sky:  
 Because in fact, the madness that you mentioned earlier will come to an end. But I also have to say that my heart it hurts, it pains to think that there will be those because they refuse to look around them, they cover their eyes with blinders, are not going to be able to see what is going on. And I can only suggest that the the comet, the eclipse, and and what is going to occur between now and its appearance, I would suggest that we just let it speak for itself. And and if it if it doesn't seem to speak with a thunder, I would be surprised.
 
 [01:53:48] Art Bell:  
-Here's one other fact seems relevant. Art, would you please ask your guest if he is aware of Terence McKenna's Time Wave? is a map of time derived from the Chinese I Ching or Book of Changes, and claims the end of time to be December twenty first, twenty twelve. From Pam and Jeff in Eugene, Oregon.
+Here's one other fact seems relevant. Art, would you please ask your guest if he is aware of Terence McKenna's Time Wave? is a map of time derived from the Chinese I Ching or Book of Changes, and claims the end of time to be December 21st, 2012. From Pam and Jeff in Eugene, Oregon.
 
 [01:54:15] Art Bell:  
 Thank you.

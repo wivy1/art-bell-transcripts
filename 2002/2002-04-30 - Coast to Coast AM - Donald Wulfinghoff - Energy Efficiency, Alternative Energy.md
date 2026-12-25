@@ -1670,7 +1670,7 @@ Yeah, they've gone to much. They've found much larger sizes as being economical.
 I don't know whether utilities are required to buy wind generation first, but now as they were, but before it was a total disaster because utilities were forced to buy it. They had to charge the customer. Customer had to eat it all.
 
 [02:13:15] Donald Wulfinghoff:  
-Yeah, as I said, about seventy percent at the present time, about seventy percent of all wind generation in the United States is the result of a mandate, not the result of economic analysis.
+Yeah, as I said, about 70% at the present time, about 70% of all wind generation in the United States is the result of a mandate, not the result of economic analysis.
 
 [02:13:24] Art Bell:  
 And you're not against the concept of additional mandates reinstating them and beginning to move again because we're not moving right now.

@@ -80,7 +80,7 @@ Yes, it is over human beings. The teaching is that once upon a time God envisage
 Doctor, when did you be? How old were you when you became a priest?
 
 [00:14:37] Malachi Martin:  
-I was thirty-three. Thirty-three. Thirty-three, and it it that was in nineteen fifty-four.
+I was thirty-three. Thirty-three. Thirty-three, and it it that was in 1954.
 
 [00:14:45] Art Bell:  
 And when did you first encounter, as a young priest? How did you encounter anybody who was possessed? I know you have done. How many exorcisms have you done?
@@ -128,13 +128,13 @@ And funny faces and funny things happening. That and you finally, when you ratio
 Of those that have gone past the medical doctor and the psychiatrists, yes. What percentage would you say turn out to be actual cases of possession?
 
 [00:20:04] Malachi Martin:  
-My experience would say about eighty percent.
+My experience would say about 80%.
 
 [00:20:10] Art Bell:  
-Eighty percent?
+80%?
 
 [00:20:11] Malachi Martin:  
-Eighty percent. Eighty percent.
+80%. 80%.
 
 [00:20:13] Art Bell:  
 Then I would. Then I would also ask. You said examined by two psychiatrists who do not necessarily believe in God.
@@ -392,7 +392,7 @@ Psychiatry. This I gave him a code name of Hammond. That's not his real name, bu
 Doctor, how frequently do you think psychiatrists who are treating patients, or what percentage of their patients, might indeed, instead of suffering psychiatric problems, be suffering some form of...
 
 [00:47:51] Malachi Martin:  
-Well over fifty percent of the the cases I have observed. Well over fifty percent are really possessed by demons, and of course nothing can be done about it. They're diagnosed as schizophrenic, or as MPDs, or as whatever. And there's no succor for them. There is no succor or help for them at all.
+Well over 50% of the the cases I have observed. Well over 50% are really possessed by demons, and of course nothing can be done about it. They're diagnosed as schizophrenic, or as MPDs, or as whatever. And there's no succor for them. There is no succor or help for them at all.
 
 [00:48:13] Art Bell:  
 When you have done your job, and when we come back from the top of the hour, we'll talk about what an actual exorcism is like. I guess I want to know. But when you have done your job,
@@ -422,7 +422,7 @@ That's right. They're punished, and that's why in the Gospels, for instance, you
 Yes.
 
 [00:49:41] Malachi Martin:  
-And he and they rushed over the precipice into the water and drowned themselves. They could possess something. There's a sort of relief, a temporary relief, in not being condemned purely and simply to suffer in hell. And therefore they want they want something to inhabit. And Christ himself said that, and Saint Paul says, and Saint Peter and a lot of things in the New Testament say that the devil goes around seeking whom he may devour, like a lion, whom he may possess. And I must tell you that the increase, the enormous increase, about eight hundred percent over what it used to be, in our small area, because it's only a small area we do, the northeast corner, and it is a huge increase. And here's one more thing to say, Art, which may sort of provoke a whole stream of questions. Possession of the real diabolic kind is generational.
+And he and they rushed over the precipice into the water and drowned themselves. They could possess something. There's a sort of relief, a temporary relief, in not being condemned purely and simply to suffer in hell. And therefore they want they want something to inhabit. And Christ himself said that, and Saint Paul says, and Saint Peter and a lot of things in the New Testament say that the devil goes around seeking whom he may devour, like a lion, whom he may possess. And I must tell you that the increase, the enormous increase, about 800% over what it used to be, in our small area, because it's only a small area we do, the northeast corner, and it is a huge increase. And here's one more thing to say, Art, which may sort of provoke a whole stream of questions. Possession of the real diabolic kind is generational.
 
 [00:50:40] Art Bell:  
 Generational.
@@ -440,7 +440,7 @@ It's passed on by training, and it's a dreadful thing when somebody comes in, wi
 All right, doctor, hold it right there. Relax. You've got eight or nine minutes. I need eight or nine minutes after this, and we'll be right back. And when we come back, we will ask you about that, and we will ask you about an actual exorcism. Doctor Malachi Martin is my guest. I think I'm glad we're taking a break. We're going to do that right now. We'll be back with more. You're listening to the American CBC Radio Network.
 
 [01:00:57] Art Bell:  
-My guest is Doctor Malachi Martin. I'll tell you more about him in a moment. For those of you just joining, for many many years as a Catholic priest, he did exorcisms, real ones. He says there has been an 800 percent increase in recent years in exorcisms. That's in the northeast part of the country. He says our environmental problems, social problems, are catching up with us rapidly. He agrees in substance with what many of my other guests have said. This is not going to be easy to digest for you this morning, so kind of set yourself up for it and get ready. And we'll get back to it in just a moment. Would you like to feel ten years younger in ten weeks? Now there's proof. The effects of aging can be slowed down and even reversed with HGH, human growth hormone. For some time now, you've heard me talk about the incredible age reversing benefits of HGH. Well, according to thousands of articles, higher HGH levels can help you look and feel younger. That's why I take Ultimate HGH, a natural formula to help boost my body's own production of HGH. If your goal is to help improve energy, stamina, lose unwanted fat, diminish wrinkles, enhance memory, immune function, and vision, then Ultimate HGH is for you too. Why let Mother Nature get the best of you? Call today and order Ultimate HGH. And when you order two bottles of Ultimate HGH, you get the third absolutely free. About thirty-three dollars a month. Now that's a tremendous savings off the typical one hundred dollars a month for comparable products. Plus, with your order, you'll receive a free book on HGH, a twenty-dollar value, absolutely free. So call my good friends at Great American Products and order Ultimate HGH today at 1-800-557-4627. That's 1-800-557-4627. 1-800-557-4627. The best radio in the world. If you can afford it, you know. If you can, if you've got the money, then we have the best radio in the world. The CC Radio Plus, hands down, run away, no contest. Best radio in the world. One hundred and fifty nine dollars and ninety five cents, which is a cutesy way of saying one hundred and sixty bucks. It's a lot of money for a radio. This is a lot of radio. It's like the last radio you'll have to buy. It's AM, and the AM reception is unparalleled. You will hear stations other radios don't even know exist. FM, also of course, superb TV audio, weather radio, NOAA weather, NOAA weather Alert. The entire radio is designed to render human speech, particularly so that talk shows are coming in with particular clarity. But you know, it's so much more than that. It's got a digital clock built in with an alarm, a lighted dial, a sleep timer, simple one button memory, very intuitive radio all the way down the line. Power cord is included, or if you want to use it on batteries, it'll go 250 hours on four D cell batteries. To me, this is different, but the modern equivalent of the transoceanic. Remember that great old radio by Zenith? I mean, this thing is incredible, absolutely incredible. So if you want the best, here is where you buy it. C. Crane Company. Call them in the morning at 6:30 a.m., 9:30 back east at 1-800-522-8863. That's 1-800-522-8863.
+My guest is Doctor Malachi Martin. I'll tell you more about him in a moment. For those of you just joining, for many many years as a Catholic priest, he did exorcisms, real ones. He says there has been an 800 percent increase in recent years in exorcisms. That's in the northeast part of the country. He says our environmental problems, social problems, are catching up with us rapidly. He agrees in substance with what many of my other guests have said. This is not going to be easy to digest for you this morning, so kind of set yourself up for it and get ready. And we'll get back to it in just a moment. Would you like to feel ten years younger in ten weeks? Now there's proof. The effects of aging can be slowed down and even reversed with HGH, human growth hormone. For some time now, you've heard me talk about the incredible age reversing benefits of HGH. Well, according to thousands of articles, higher HGH levels can help you look and feel younger. That's why I take Ultimate HGH, a natural formula to help boost my body's own production of HGH. If your goal is to help improve energy, stamina, lose unwanted fat, diminish wrinkles, enhance memory, immune function, and vision, then Ultimate HGH is for you too. Why let Mother Nature get the best of you? Call today and order Ultimate HGH. And when you order two bottles of Ultimate HGH, you get the third absolutely free. About $33 a month. Now that's a tremendous savings off the typical $100 a month for comparable products. Plus, with your order, you'll receive a free book on HGH, a $20 value, absolutely free. So call my good friends at Great American Products and order Ultimate HGH today at 1-800-557-4627. That's 1-800-557-4627. 1-800-557-4627. The best radio in the world. If you can afford it, you know. If you can, if you've got the money, then we have the best radio in the world. The CC Radio Plus, hands down, run away, no contest. Best radio in the world. $159.95, which is a cutesy way of saying 160 bucks. It's a lot of money for a radio. This is a lot of radio. It's like the last radio you'll have to buy. It's AM, and the AM reception is unparalleled. You will hear stations other radios don't even know exist. FM, also of course, superb TV audio, weather radio, NOAA weather, NOAA weather Alert. The entire radio is designed to render human speech, particularly so that talk shows are coming in with particular clarity. But you know, it's so much more than that. It's got a digital clock built in with an alarm, a lighted dial, a sleep timer, simple one button memory, very intuitive radio all the way down the line. Power cord is included, or if you want to use it on batteries, it'll go 250 hours on four D cell batteries. To me, this is different, but the modern equivalent of the transoceanic. Remember that great old radio by Zenith? I mean, this thing is incredible, absolutely incredible. So if you want the best, here is where you buy it. C. Crane Company. Call them in the morning at 6:30 a.m., 9:30 back east at 1-800-522-8863. That's 1-800-522-8863.
 
 [01:04:37] Ross Mitchell (recording):  
 For your subscription to the After Dark newsletter, call now 1-888-727-5505. That's 1-888-727-5505.
@@ -1177,10 +1177,10 @@ That's right, and you're saying, "The door is open. Please come in, whoever you 
 Then there are spiritual seances of the same kind, channeling, waiting for the spirits to talk. Oh, they talk.
 
 [02:21:48] Art Bell:  
-Doctor, we talked about earlier the quickening. You talked about an increase in possession or exorcisms of eight hundred percent. Eight hundred percent. In how many? In what? In what span of time have we seen this increase?
+Doctor, we talked about earlier the quickening. You talked about an increase in possession or exorcisms of 800%. 800%. In how many? In what? In what span of time have we seen this increase?
 
 [02:22:05] Malachi Martin:  
-Since about nineteen sixty-nine to nineteen eighty-nine, in that time, it's a funny thing. A lot of things have happened in that time in the world and in the Church of Rome, my church, about which I've just written that book, Windswept House. and it's all a lot of it is negative. There's a lot of negativity, and and there's been a lot of bloodshed in that time, by the way, and there's been a lot of environmental damage, and surely Lucifer, who wants the death of the human race, will use any means, especially radiation, to destroy human hopes and human life.
+Since about 1969 to 1989, in that time, it's a funny thing. A lot of things have happened in that time in the world and in the Church of Rome, my church, about which I've just written that book, Windswept House. and it's all a lot of it is negative. There's a lot of negativity, and and there's been a lot of bloodshed in that time, by the way, and there's been a lot of environmental damage, and surely Lucifer, who wants the death of the human race, will use any means, especially radiation, to destroy human hopes and human life.
 
 [02:22:52] Art Bell:  
 Ah, when when we come back after the bottom of this hour, I would like to ask you whether we are approaching the final days. I want to ask you about the rapture.
@@ -1819,7 +1819,7 @@ I've only gone through with a psychiatrist. I've only gone through two mental in
 Yes, sir.
 
 [03:16:29] Malachi Martin:  
-And over fifty percent are obviously possessed in those two places.
+And over 50% are obviously possessed in those two places.
 
 [03:16:34] Art Bell:  
 So then, even in the case of a child like this lady's child, you would recommend, based on what you heard, that perhaps she sees somebody like yourself.
@@ -1873,7 +1873,7 @@ Pedophilia.
 Yes,
 
 [03:19:05] Malachi Martin:  
-There have. There's no doubt about it. There is a plague of pedophilia. Now, by the way, look out. There are 55,000 something, 55,000 priests in the dioceses of America, and of that, of that amount of 55,000, about approximately 2 to 4% have been found guilty of pedophilia. Have been pedophiliacs. It's still too much. and there's no Darabul. There's been a plague, and it's been worsened because of the policy of bishops to cover things up. Whereas, if you find a pedophile priest or layman, you go to the nearest precinct and report him. In my book, yes, but they didn't do that. They covered it up, and they transferred the man to another parish with more little boys and little girls to be violated, and therefore they have had a very severe amount of trouble. And by the way, since 1985, the church in America has spent well over 500 or 600 million dollars in out-of-court settlements.
+There have. There's no doubt about it. There is a plague of pedophilia. Now, by the way, look out. There are 55,000 something, 55,000 priests in the dioceses of America, and of that, of that amount of 55,000, about approximately 2 to 4% have been found guilty of pedophilia. Have been pedophiliacs. It's still too much. and there's no Darabul. There's been a plague, and it's been worsened because of the policy of bishops to cover things up. Whereas, if you find a pedophile priest or layman, you go to the nearest precinct and report him. In my book, yes, but they didn't do that. They covered it up, and they transferred the man to another parish with more little boys and little girls to be violated, and therefore they have had a very severe amount of trouble. And by the way, since 1985, the church in America has spent well over $500 million or $600 million in out-of-court settlements.
 
 [03:20:03] Art Bell:  
 Oh my!
@@ -3178,7 +3178,7 @@ MPDs, as we call them.
 Yes.
 
 [04:20:25] Malachi Martin:  
-I'll tell you, the experience I've had working with psychiatrists is that the cases we've come across, over 50 percent are not what's traditionally called MPDs. They are a question of multiple demonic possession.
+I'll tell you, the experience I've had working with psychiatrists is that the cases we've come across, over 50% are not what's traditionally called MPDs. They are a question of multiple demonic possession.
 
 [04:20:43] Caller 17:  
 And how would that be determined, which-
@@ -3211,7 +3211,7 @@ Yes.
 Very hard to know. It seems to be. Is it that it's becoming more open, more flaunting? We don't know, but certainly the incidents are much more, much more frequent nowadays. And you never know. It's very hard to know.
 
 [04:22:13] Art Bell:  
-You put that together with an 800 percent increase in the Northeast, where you are, in exorcisms.
+You put that together with an 800% increase in the Northeast, where you are, in exorcisms.
 
 [04:22:19] Malachi Martin:  
 Yes, there does seem there's a special influence. Now I should, but it's not relevant, perhaps, but I should tell you the attitude of the Roman Catholic Church for a long time has been that this is especially- It's a time of history, specially, in which Satan, Lucifer, has special liberty, which will end with the year 2000. But it's a part of inner Catholic lore, that.

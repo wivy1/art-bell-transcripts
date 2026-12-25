@@ -234,7 +234,7 @@ Well, we have a big business worldwide in the silicon chip industry. And what ma
 More conductive. Yes.
 
 [00:25:11] J.W. McGinnis:  
-Okay. Now, the earth itself is comprised of about ninety-eight percent silica. So the earth itself becomes a very, very highly conductive medium, far more than what copper is itself. And when we would start to exchange these large volumes of electricity that Tesla had talked about, you would be having electricity transported very, very economically right through the Earth's crust itself.
+Okay. Now, the earth itself is comprised of about 98% silica. So the earth itself becomes a very, very highly conductive medium, far more than what copper is itself. And when we would start to exchange these large volumes of electricity that Tesla had talked about, you would be having electricity transported very, very economically right through the Earth's crust itself.
 
 [00:25:38] Art Bell:  
 Through the- well, you're suggesting it would be an efficient-

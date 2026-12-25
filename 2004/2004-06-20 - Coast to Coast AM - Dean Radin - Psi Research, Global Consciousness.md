@@ -746,13 +746,13 @@ And just to give you an example from skeptics who read the preface, they come aw
 Well, in the middle, then there must be some group of generally open-minded people that you could attempt to impress with what you consider to be facts or things that would convince one that at least some of this certainly is true.
 
 [00:53:46] Dean Radin:  
-Right. So the middle section is around 60 percent of the population.
+Right. So the middle section is around 60% of the population.
 
 [00:53:51] Art Bell:  
 That's quite a few.
 
 [00:53:52] Dean Radin:  
-Which is fortunate, but that does mean that there's 40 percent which we really can't push at all. And so for the 60 percent, it depends a lot on whether I'm talking to a popular audience or a scientific audience. For the scientists, I typically try to get an hour or so, and I present data, one screen after another in a PowerPoint show that shows results of experiments that have been replicated many times by people for the last fifty years.
+Which is fortunate, but that does mean that there's 40% which we really can't push at all. And so for the 60%, it depends a lot on whether I'm talking to a popular audience or a scientific audience. For the scientists, I typically try to get an hour or so, and I present data, one screen after another in a PowerPoint show that shows results of experiments that have been replicated many times by people for the last fifty years.
 
 [00:54:21] Art Bell:  
 And once men of hard science have seen this, what kind of reaction do you get?
@@ -1260,7 +1260,7 @@ All right. Stay right there. My guest is Dean Radin, and to some degree, we are 
 To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:50] Art Bell:  
-Back when I was probably some degree recklessly experimenting with this newfound power, if that's what you want to call it,I remember, I remember calling it the law of unintended consequences. But Dean Radin said it very elegantly. Being on an airplane, remember that? Trying to spoon bend and then thinking about the aircraft wing. You know, if the plane had gone down, there simply would have been an intensive FAA investigation, which probably would have ended with a sentence like structural failure or something, but that would have been deemed absurd. So that's a much more elegant way of explaining the whole thing. The law of unintended consequences-that certainly would have been one. I believe we were just about to get something even more fantastic, Dean.
+Back when I was probably some degree recklessly experimenting with this newfound power, if that's what you want to call it, I remember, I remember calling it the law of unintended consequences. But Dean Radin said it very elegantly. Being on an airplane, remember that? Trying to spoon bend and then thinking about the aircraft wing. You know, if the plane had gone down, there simply would have been an intensive FAA investigation, which probably would have ended with a sentence like structural failure or something, but that would have been deemed absurd. So that's a much more elegant way of explaining the whole thing. The law of unintended consequences-that certainly would have been one. I believe we were just about to get something even more fantastic, Dean.
 
 [01:28:59] Dean Radin:  
 Yes. In August of 2000, I launched a website called gotpsi.com, in which we have a suite of psi games, little games that people can take to see if they might be psychic.

@@ -65,7 +65,7 @@ Yeah, I know. Well, if this is the only way I know to make this contact in terms
 Fast, yes.
 
 [00:06:58] Linda Moulton Howe:  
-The number would be area code two one five four nine one nine eight four zero, and I will talk with people, and we will see if there is some formation that does occur someplace. We will try to work with Dr. Levengood to get plants to him, and so I would be the contact point.
+The number would be area code 215-491-9840, and I will talk with people, and we will see if there is some formation that does occur someplace. We will try to work with Dr. Levengood to get plants to him, and so I would be the contact point.
 
 [00:07:22] Art Bell:  
 Okay, Linda, but there are a lot of people listening, and so you better qualify it. The only calls you want are ones that are connected to crop circles?
@@ -74,7 +74,7 @@ Okay, Linda, but there are a lot of people listening, and so you better qualify 
 Crop circles, and I suppose if somebody also it would in their area have heard about some recent mutilation since they are occurring in a variety of isolated parts of the country right now, I certainly could take a call on that too.
 
 [00:07:46] Art Bell:  
-All right, with those being the parameters, area code two one five four nine one nine eight four zero Linda Moulton Howe. Okay, Linda.
+All right, with those being the parameters, area code 215-491-9840 Linda Moulton Howe. Okay, Linda.
 
 [00:07:54] Linda Moulton Howe:  
 Now I'd like to share with you a portion of a conversation with farmer Dennis Clayborn, who lives in Garnett, Kansas. He found one of his cows mutilated with the classic bloodless excisions of ear, eye, tongue, genitals, and rectum. The first was August 31st. The second was a young heifer, a little over a year old, found on June 21st in his farm in Garnett, Kansas. And when we pick up this particular part of the interview, I'm asking him about the comparison between the two mutilations on his farm.

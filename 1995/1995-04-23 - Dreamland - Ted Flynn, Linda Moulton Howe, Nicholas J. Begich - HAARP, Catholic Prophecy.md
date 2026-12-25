@@ -63,7 +63,7 @@ And that was the lab that Heckscher at Hanscom Air Force Base and Phillips Labor
 [00:06:08] Nick Begich:  
 Correct. And what happened is APTI was a nothing organization. The only thing they owned is a couple of government grants, twelve patents, and that's it. They never made a profit. And yet they come in and they and they show in the record that their annual sales, whatever that means, was five million a year.
 
-And yet they come in, they compete against Raytheon, one of the biggest companies in the world, and Penn State for this contract to construct HAARP, and they win the contract, which at the first phase was twenty-five million dollars, and a second phase estimated at one hundred and fifty million dollars. So how does a five million dollar company out of nowhere come in and grab this size government contract? The only way they can do it is if they have proprietary information of such a nature that that's what the government wants developed, and the only way they're going to get it developed is to bring these guys on board. Which were the patents? Which were the patents?
+And yet they come in, they compete against Raytheon, one of the biggest companies in the world, and Penn State for this contract to construct HAARP, and they win the contract, which at the first phase was $25 million, and a second phase estimated at $150 million. So how does a $5 million company out of nowhere come in and grab this size government contract? The only way they can do it is if they have proprietary information of such a nature that that's what the government wants developed, and the only way they're going to get it developed is to bring these guys on board. Which were the patents? Which were the patents?
 
 And so Apti swings into the game. They get they get through. You know, they were looking for a way to generate huge amounts of power because Arco Power Technologies, mother company Arco, owns trillions of cubic feet of natural gas on the North Slope of Alaska, which most of these patents cite as the ideal location for the construction of these particular kinds of facilities. So they get the contract. They go into the first phase. They they get to the near the completion of the first phase, and E-Systems comes in and buys them out. This was June 10th, 1994, according to the New York Times article that we were able to find on the subject.
 
@@ -71,7 +71,7 @@ And so Apti swings into the game. They get they get through. You know, they were
 And could you please explain E Systems?
 
 [00:07:44] Nick Begich:  
-E-Systems does 2.1 billion dollars in annual sales. 1.8 billion dollars, according to an article in the Washington Post in October of '94. 1.8 billion is for NSA, CIA, and military security organizations. Of that, 800 million are black projects, projects so secret, not even the Congress knows what they're for, but they're funding them. So E-Systems, and they were recently in February, were featured on 60 Minutes as one of these, you know, super secret, quiet companies that nobody hears anything about-that are huge amounts of taxpayer money being plowed into programs. I mean, the company was founded to provide CIA a vehicle to work work through to develop technologies, and they and they developed this huge, huge base to work from.
+E-Systems does $2.1 billion in annual sales. $1.8 billion, according to an article in the Washington Post in October of '94. 1.8 billion is for NSA, CIA, and military security organizations. Of that, 800 million are black projects, projects so secret, not even the Congress knows what they're for, but they're funding them. So E-Systems, and they were recently in February, were featured on 60 Minutes as one of these, you know, super secret, quiet companies that nobody hears anything about-that are huge amounts of taxpayer money being plowed into programs. I mean, the company was founded to provide CIA a vehicle to work work through to develop technologies, and they and they developed this huge, huge base to work from.
 
 And then what happened? April 3rd of this year, Raytheon, who at the time was 52 on the Fortune 500 list, a huge, huge military contractor, most of their profits derived from military contracts for missile systems, bought E-Systems out, lock, stock, and barrel for 41 percent over the currently traded market price on the stock. So essentially, they APTI, this little anomalous company, gets absorbed by this huge company, E-Systems, that gets absorbed by an even larger alligator, Raytheon, and now you've got APTI's measly twelve patents buried in the midst of thousands of patents and huge government projects. And yet, what does Raytheon gain by this? Is a huge, huge jump in technology here for weapons systems, for weapon systems, defense systems, based on those patents that APTI owns. Absolutely.
 
@@ -413,7 +413,7 @@ Stage is totally set.
 Yeah,
 
 [00:45:24] Ted Flynn:  
-The you know we could get into any country. I was just in Canada a month ago. As a nation, the Canadians have twice the debt per capita as as we do in the United States. Now they're very, very small. Yes, but I guess about ninety percent of them are within about a hundred miles of the U.S. border.
+The you know we could get into any country. I was just in Canada a month ago. As a nation, the Canadians have twice the debt per capita as as we do in the United States. Now they're very, very small. Yes, but I guess about 90% of them are within about a hundred miles of the U.S. border.
 
 Now, if you want to take a look at Mexico, where we just gave through the IMF and government guarantees and loans about $20 billion. If we gave Mexico $20 billion tomorrow morning, they'll need another $50 billion by dinner.
 
@@ -766,7 +766,7 @@ Well, it is. Ted, I'm going to make you say it. How do they? The name of your bo
 [01:09:50] Ted Flynn:  
 There is an organization who is the distributor, who is actually right next to me in the building. But it's an organization called Signs of the Times. That is actually the name also of their quarterly magazine. It's actually one that my wife runs and she prints on a quarterly basis, and it's about 65, 70 pages per quarter of an essence, trying to stay up with a lot of this phenomena around the world.
 
-The name of the organization is Signs of the Times. It's 109 Executive Drive, Suite D, as in David, Sterling, Virginia, 20166, with the phone being area code 703, 742-3939, and the fax. The last four digits are 0808. So again, that signs of the times. 109 Executive Drive, Suite D, Sterling, Virginia, 20166, 742-3939.
+The name of the organization is Signs of the Times. It's 109 Executive Drive, Suite D, as in David, Sterling, Virginia, 20166, with the phone being area code 703-742-3939, and the fax. The last four digits are 0808. So again, that signs of the times. 109 Executive Drive, Suite D, Sterling, Virginia, 20166, 742-3939.
 
 [01:11:00] Art Bell:  
 All right. Now, is when is that telephone manned?
@@ -815,7 +815,7 @@ Take care.
 
 A couple of final notes as we as we go away here, and they are the following. We have we have a service available that I'd like you to utilize. Whether it is to order our newsletter, to order a program that we've done here. For example, you can now order Ted Flynn's program, the one you just heard. You can order any program that we've done on Dreamland simply by making a telephone call at this same number. You may also order our newsletter. It's called After Dark, and it is fabulous. So, to order a program or to order the newsletter, please call 1-800-917-4278, 24 hours a day, including right now, 1-800-917-4278.
 
-And to repeat an earlier note, all of those photographs, about fourteen of them now, including, by the way, a photograph of the studio from which I'm now broadcasting, are all GIF files available at the following phone number, area code 702, 727-1709. It is a computer bulletin board, so obviously you've got to have a computer and a modem to participate. Area code 702, this good 24 hours a day, 702-727-1709. Put in your name and such. When you get to the main menu, hit J space 11, and it will all be there in front of you.
+And to repeat an earlier note, all of those photographs, about fourteen of them now, including, by the way, a photograph of the studio from which I'm now broadcasting, are all GIF files available at the following phone number, area code 702-727-1709. It is a computer bulletin board, so obviously you've got to have a computer and a modem to participate. Area code 702, this good 24 hours a day, 702-727-1709. Put in your name and such. When you get to the main menu, hit J space 11, and it will all be there in front of you.
 
 I want to thank you all in behalf of everybody that makes Dreamland possible. Thank you, and from the high desert, good night.
 

@@ -3419,7 +3419,7 @@ Okay, take care. You're in Canada, right?
 Yes.
 
 [03:24:15] Art Bell:  
-Okay, take care. I've been baited before, and I'll be baited again. I simply present things here that you will not hear elsewhere. And they, for example, tonight. Tonight actually is a very excellent example. You may have heard me being baited. You may have heard a complete falsehood, or you've got to allow that little tiny possibility that what you heard is absolutely accurate. Can you reject it 100 percent? Oh yes, I can, Art, because I know how it's going to happen. Well, that's fine. Wildcard line, you're on the air. Hi.
+Okay, take care. I've been baited before, and I'll be baited again. I simply present things here that you will not hear elsewhere. And they, for example, tonight. Tonight actually is a very excellent example. You may have heard me being baited. You may have heard a complete falsehood, or you've got to allow that little tiny possibility that what you heard is absolutely accurate. Can you reject it 100%? Oh yes, I can, Art, because I know how it's going to happen. Well, that's fine. Wildcard line, you're on the air. Hi.
 
 [03:25:02] Caller 36:  
 Hi, Art. This is a little belated. I listened to you on KSFO, and I just wanted to congratulate you on beating KGO.

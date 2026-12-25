@@ -432,7 +432,7 @@ Yeah, and actually, my book came out before we had those corrections available i
 About 50-50. Some do, and some could be construed as being suspicious elements.
 
 [00:35:24] Art Bell:  
-I see. Well, okay, we're still dealing with a document. At least ninety-five percent of a document, even if you erase the changes that were made, which purports that what we believe to have been Jesus was, in fact, not all human, correct?
+I see. Well, okay, we're still dealing with a document. At least 95% of a document, even if you erase the changes that were made, which purports that what we believe to have been Jesus was, in fact, not all human, correct?
 
 [00:35:43] James W. Deardorff:  
 Yeah, half alien from aliens who came from the Pleiades.

@@ -64,7 +64,7 @@ Yeah, was on the Gulf Coast of Florida, and everything about it was wonderful.
 And you were you were in business. I mean, you were a regular business. What kind what kind of work?
 
 [00:02:46] Gordon-Michael Scallion:  
-The business was consulting, but my my background is electronics, and so I acted in the sense of helping people design satellite uplink systems and video systems, educational applications. So most of it was technical in nature, and it was also showing people how they can use video, which was just starting to come in in a large way at that time. How they could use it for educational purposes. So it was it was perhaps fifty percent technical, and the other fifty percent was just finding applications for the technology.
+The business was consulting, but my my background is electronics, and so I acted in the sense of helping people design satellite uplink systems and video systems, educational applications. So most of it was technical in nature, and it was also showing people how they can use video, which was just starting to come in in a large way at that time. How they could use it for educational purposes. So it was it was perhaps 50% technical, and the other 50% was just finding applications for the technology.
 
 [00:03:24] Art Bell:  
 Fascinating.
@@ -78,7 +78,7 @@ Sure, real world job, and in that regard, our lives, your life, and my life have
 [00:03:54] Gordon-Michael Scallion:  
 It began at a at a meeting. I used to work very very hard for short periods of time, trying to put together packages for schools in particular. This one was a school, and then the package would make me enough money where I could afford to then just go sailing for six months. So I would I would work around the clock very hard for three to four months, and then then go sailing for as long as the money would last me.
 
-And in the process of a presentation, and the deal was a was well over a quarter of a million dollars of sales, of which a very large percentage would have gone to me.
+And in the process of a presentation, and the deal was a was well over $250,000 of sales, of which a very large percentage would have gone to me.
 
 [00:04:37] Art Bell:  
 And I and and so it's important that people understand. Here you were in right in the middle of something that would have made you a lot of money, put you back sailing where you wanted to be for a long time. So your motivation would have been to finish it big time.
@@ -1203,7 +1203,7 @@ Yeah.
 Gordon, I've got to do this. Hawaii. What do you see for the islands?
 
 [01:54:38] Gordon-Michael Scallion:  
-A a lot of volcanism, which is is it's natural for that part of the world. Correct. But I see clearly at least 25 percent of that landmass giving way to the sea. The biggest problem I see there is the huge tsunamis that I have seen being being hit multiple times. I think six to seven times, if I remember correctly.
+A a lot of volcanism, which is is it's natural for that part of the world. Correct. But I see clearly at least 25% of that landmass giving way to the sea. The biggest problem I see there is the huge tsunamis that I have seen being being hit multiple times. I think six to seven times, if I remember correctly.
 
 [01:55:07] Art Bell:  
 In other words, as these West Coast changes occur, obviously,
@@ -1466,7 +1466,7 @@ Do you? Can you? Can excuse me. Can you tell us where?
 [02:18:44] Gordon-Michael Scallion:  
 I don't know. The only thing I saw in the vision is that I was on the other side of the Rockies. In fact, I was at the foothills of the Rockies, looking east. So the only thing that I that I knew from the vision was that it was somewhere east of the Rockies.
 
-[02:18:57] Unknown Speaker 2:  
+[02:18:57] Art Bell:  
 Okay.
 
 [02:18:59] Gordon-Michael Scallion:  

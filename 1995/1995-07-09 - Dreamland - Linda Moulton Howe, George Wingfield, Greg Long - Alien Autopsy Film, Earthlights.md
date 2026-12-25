@@ -130,7 +130,7 @@ Okay, that's right.
 All right. Well, that removes one large one. Plus, we've got to imagine that it could be authentic film, and Mr. Santilli could be playing it for all it's worth, and frankly, an awful lot of people, if they had their hands on that film, would play it for all it's worth. So that doesn't surprise me.
 
 [00:16:40] George Wingfield:  
-No. Well, he certainly has played it for all it's worth. I mean, he's got deals going now with Channel 4 Television in Britain, and he's going to be showing a documentary which includes much of the footage in Britain and France, Germany, and Italy. And I think he's quite pleased. He is in quite a good position financially now as regards what he paid out initially on the film, which is reported to be a hundred thousand bucks. But at the same time, he is approaching experts to get their verification about some things on this. He's certainly approaching experts. I mean, he doesn't seem to be afraid of the experts. He says, "Okay, I can't be 100% certain it's genuine, but I'm going to put it in front of the appropriate experts who can authenticate it and to verify that we are dealing with the right thing."
+No. Well, he certainly has played it for all it's worth. I mean, he's got deals going now with Channel 4 Television in Britain, and he's going to be showing a documentary which includes much of the footage in Britain and France, Germany, and Italy. And I think he's quite pleased. He is in quite a good position financially now as regards what he paid out initially on the film, which is reported to be 100,000 bucks. But at the same time, he is approaching experts to get their verification about some things on this. He's certainly approaching experts. I mean, he doesn't seem to be afraid of the experts. He says, "Okay, I can't be 100% certain it's genuine, but I'm going to put it in front of the appropriate experts who can authenticate it and to verify that we are dealing with the right thing."
 
 [00:17:26] Art Bell:  
 All right, you two. Now, the big question: What about those photographs? Are they proprietary? Is there a chance you could get them to us? Could they appear on the internet? Is there any way people can see them?
@@ -574,7 +574,7 @@ But I'm looking for data, and I'm sure there's people out there who have observe
 That's right.
 
 [01:08:05] Greg Long:  
-My address is P. O. Box eight one nine, Philomath, Oregon, and that spells P H I L O M A T H, Philomath, Oregon, nine seven three seven zero. I repeat it one more time. P O Box eight one nine, Philomath, Oregon, spelled P H I L O M A T H, Oregon nine seven three seven zero. My phone number is area five zero three nine two nine three five five seven. I'll repeat it one last time. Area five zero three nine two nine three five five seven.
+My address is P. O. Box eight one nine, Philomath, Oregon, and that spells P H I L O M A T H, Philomath, Oregon, nine seven three seven zero. I repeat it one more time. P O Box eight one nine, Philomath, Oregon, spelled P H I L O M A T H, Oregon nine seven three seven zero. My phone number is area 503-929-3557. I'll repeat it one last time. Area 503-929-3557.
 
 [01:08:55] Art Bell:  
 All right, well that ought to do it. Good luck. I hope you like being on the phone.
@@ -722,7 +722,7 @@ All right, good. Thank you. Greg Long is my guest. He'll be back in just a momen
 
 Next week on Dreamland, Doctor James Lewis, author of the new *Encyclopedia of Afterlife Beliefs and Phenomena*, that should be very interesting. Next week on Dreamland.
 
-Don't forget our bulletin board number, area code seven zero two seven two seven one seven zero nine. Twenty four hours a day.
+Don't forget our bulletin board number, area code 702-727-1709. Twenty four hours a day.
 
 [01:19:57] Unknown Speaker 3 (recording):  
 Talk is cheap, so get your money's worth. We're Talk 102.
@@ -730,7 +730,7 @@ Talk is cheap, so get your money's worth. We're Talk 102.
 [Bumper music]
 
 [01:22:03] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 1-800-618-TALK. First time callers, area code 702-727-1222 702-727-1222 or the wildcard line at area code 702-727-1295 seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 1-800-618-TALK. First time callers, area code 702-727-1222 702-727-1222 or the wildcard line at area code 702-727-1295, 727-1295 in the seven zero two area code. Now again, here's Art Bell.
 
 [01:22:34] Art Bell:  
 Thank you and welcome back. Greg Long is my guest. For nineteen years, he's been researching balls of light, and it's almost hard for me to imagine somebody spending that number of years on it, and yet so many have seen them. So many of you have seen them that I well maybe I can understand it. At any rate, back to him and a bunch of faxes here in a moment.
@@ -757,7 +757,7 @@ Yeah, that's right. Yeah, we'd have to know what the weather conditions were at 
 [01:26:03] Art Bell:  
 All right, another one. I've been listening to your guest Greg tonight, and it reminds me of a recent experience which may not be related. About two months ago, I had a photograph taken of my aura, which showed, interestingly enough, an orange ball of light above my aura. The photographer stated, so he's got this photograph and is willing to supply it. He may upload it to my bulletin board service.
 
-I hope so, which is open 24 hours a day. Don't remove your face, Pete. He says he's going to remove his face. That would take away from it. It's area code seven zero two seven two seven one seven zero nine. Open 24 hours a day.
+I hope so, which is open 24 hours a day. Don't remove your face, Pete. He says he's going to remove his face. That would take away from it. It's area code 702-727-1709. Open 24 hours a day.
 
 So you're also welcome, by the way, Greg. Are you on computers in the Internet, that sort of thing?
 
@@ -975,7 +975,7 @@ In that case, it is a classic UFO.
 Good enough. Greg Long, give me your phone number very quickly one time.
 
 [01:44:10] Greg Long:  
-Okay, it's area five zero three nine two nine, three five five seven.
+Okay, it's area 503-929-3557.
 
 [01:44:18] Art Bell:  
 It has been a pleasure having you on the program. Thank you, Greg.

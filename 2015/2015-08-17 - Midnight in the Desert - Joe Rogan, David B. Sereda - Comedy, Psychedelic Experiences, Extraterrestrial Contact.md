@@ -50,7 +50,7 @@ I sort of. I don't know what that was about. It was probably just they had saved
 What was it like, you know? Everybody was going to want me to ask this for you to watch these poor people facing, you know, like Central American biting, scratching, eating furry, gushy things, carrying them with their mouth and then drinking a blender full of them or something like that. How was that?
 
 [00:04:04] Joe Rogan:  
-It was as bizarre for me being there, being the host of it, as it was for anybody to watch it. Ninety percent of the time, I would show up at work and I just I'd be just shaking my head, going, "I can't believe this is a real show." It was very, very strange. As a matter of fact, the reason why I was willing to do it in the first place was because I was convinced that it was going to be something that was only on the air for a couple episodes, and then I would have material to make fun of. I just thought it was something completely ridiculous. I'm like, there's no way this is going to stay on television. And then 148 episodes later.
+It was as bizarre for me being there, being the host of it, as it was for anybody to watch it. 90% of the time, I would show up at work and I just I'd be just shaking my head, going, "I can't believe this is a real show." It was very, very strange. As a matter of fact, the reason why I was willing to do it in the first place was because I was convinced that it was going to be something that was only on the air for a couple episodes, and then I would have material to make fun of. I just thought it was something completely ridiculous. I'm like, there's no way this is going to stay on television. And then 148 episodes later.
 
 [00:04:35] Art Bell:  
 Yeah, that's right. Which brings me to this. With those kinds of shows, you kind of have to keep topping yourself a little bit, right?
@@ -80,7 +80,7 @@ And anything can happen when you have a bull involved, as we've seen. I don't kn
 Yeah, I know, but I think that's sort of the Earth evening things out. These people don't belong running in front of bulls anyway.
 
 [00:05:46] Joe Rogan:  
-I'm with you a hundred percent.
+I'm with you 100%.
 
 [00:05:48] Art Bell:  
 Kind of a cleansing. All right, so now you have this podcast, and I've heard that you do some paranormal occasionally? You do sort of everything, right?
@@ -331,13 +331,13 @@ Yeah, but they're not always comedy. See, my podcast is very confusing. Like, it
 So is the UFC real?
 
 [00:30:03] Joe Rogan:  
-Oh, it's a hundred percent real. Yeah,
+Oh, it's 100% real. Yeah,
 
 [00:30:04] Art Bell:  
-Hundred percent real, huh?
+100% real, huh?
 
 [00:30:05] Joe Rogan:  
-One hundred percent.
+100%.
 
 [00:30:06] Art Bell:  
 Whereas regular wrestling,

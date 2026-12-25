@@ -553,7 +553,7 @@ Good morning, Art. This is Wade. Wade, Sarasota, Florida, Sarasota, WKXY.
 Ah, yes.
 
 [01:01:41] Caller 11 (Wade):  
-Ah, my my, Odyssey began March sixth, nineteen ninety six, in New Orleans, at a place called the Dungeon.
+Ah, my my, Odyssey began March 6th, 1996, in New Orleans, at a place called the Dungeon.
 
 [01:01:51] Art Bell:  
 That's where you met somebody, I take it.
@@ -694,7 +694,7 @@ When you die, that electromagnetic field is released from your vessel. Housed wi
 Well, what what we're asking here, obviously, is and and I appreciate that definition. I I don't necessarily disbelieve that. But are you able to interfere with that transition, and in effect, take that energy or that essence from a person?
 
 [01:11:37] Caller 12:  
-Absolutely, one hundred percent. You can actually feed on this energy. It is a massive energy. It affects computer systems. It affects electrical circuitry. It affects the photoelectric cells in streetlights. It affects psychological behavior in humans.
+Absolutely, 100%. You can actually feed on this energy. It is a massive energy. It affects computer systems. It affects electrical circuitry. It affects the photoelectric cells in streetlights. It affects psychological behavior in humans.
 
 [01:11:57] Art Bell:  
 Do you regard yourself as evil, you you mentioned darkness, the the darkness, evil.
@@ -1165,7 +1165,7 @@ Yes, I am.
 Okay, let's hear your story, Van.
 
 [01:33:13] Caller 16:  
-Well, I became a vampire on June eighth, nineteen sixty six. I was approximately twenty five years old at the time.
+Well, I became a vampire on June 8th, 1966. I was approximately twenty five years old at the time.
 
 [01:33:19] Art Bell:  
 June
@@ -1216,7 +1216,7 @@ The and if you feed on their emotions, if you feed on their being, that is not e
 I suppose it could be considered evil, but you leave them whole,
 
 [01:35:46] Art Bell:  
-Also. All right. Back on June eighth, nineteen sixty six, did this woman tell you what she was doing?
+Also. All right. Back on June 8th, 1966, did this woman tell you what she was doing?
 
 [01:35:53] Caller 16:  
 In a roundabout way, yes. She did not come right out and say it.
@@ -1312,7 +1312,7 @@ All right. Well, listen. I appreciate the confirmation, sir, and I thank you for
 Good morning, Mr. Bell. Good morning. You wanted to speak to a vampire? That's right. A real one. That's correct. You're talking to one. Name's Peter. I have been a vampire since October 21st, 1927.
 
 [01:38:59] Art Bell:  
-Wait a minute. October twenty first, nineteen twenty seven.
+Wait a minute. October 21st, 1927.
 
 [01:39:04] Caller 18 (Peter):  
 Exactly.
@@ -2260,10 +2260,10 @@ Okay. I mean, you've got to be to be on this line. How long have you been a vamp
 Seventy-five.
 
 [02:20:36] Art Bell:  
-Yeah. Nineteen seventy-five? Or seventy-five years?
+Yeah. 1975? Or seventy-five years?
 
 [02:20:39] Caller 30 (Job):  
-Yeah. No, nineteen seventy-five.
+Yeah. No, 1975.
 
 [02:20:41] Art Bell:  
 And how were you initiated?

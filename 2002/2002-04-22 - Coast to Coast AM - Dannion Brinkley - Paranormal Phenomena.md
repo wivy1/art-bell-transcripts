@@ -3187,7 +3187,7 @@ When I was trying to come out of it, and it would happen, and some of the times 
 Yeah,
 
 [03:38:21] Dannion Brinkley:  
-So I couldn't interpret a lot of them. I can see things that I did that I could change now as I interpret it 25 years later. But I will stick with the 15 percent that I missed. I missed a date.
+So I couldn't interpret a lot of them. I can see things that I did that I could change now as I interpret it 25 years later. But I will stick with the 15% that I missed. I missed a date.
 
 [03:38:32] Dannion Brinkley:  
 Hey,
@@ -3199,7 +3199,7 @@ Yeah,
 Like when I was talking about the Syrians and the Chinese. Right. Well, they built the AWACS airplane and they're developing a what's called an 802C surface-to-air missile, which is probably as deadly as the the finest you know launchable weapons or conventional close-range weapons, battle theater weapons. They got the best of it, and they were using the technology from the Israelis. It was reported.
 
 [03:39:01] Caller 23:  
-Well, I'll tell you what about that 15 percent. I'll tell you what. What you're seeing now, what we're seeing before our eyes now. I think that 15 percent. You're going to have a hundred percent hit because it's just really when you look at it, it's all coming to fruition. So, do you see shortly ahead of us a real big bump before things get better? If you.
+Well, I'll tell you what about that 15%. I'll tell you what. What you're seeing now, what we're seeing before our eyes now. I think that 15%. You're going to have a 100% hit because it's just really when you look at it, it's all coming to fruition. So, do you see shortly ahead of us a real big bump before things get better? If you.
 
 [03:39:20] Dannion Brinkley:  
 Oh man! Listen. By the time 2004 comes here, what we have right now.

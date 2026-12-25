@@ -94,7 +94,7 @@ Bye-bye. That's Bob C. Crane in Taipei, Taiwan, and I'm sort of jealous. It'd be
 [00:10:08] Art Bell:  
 Last night we devoted, I would say, the greater part of the entire program to what's going on in Montana, and incredibly, it has moved to the top of the news calendar today with a vengeance. As a matter of fact, NBC did the first 10 or 12 minutes of their entire evening newscast on the standoff now in Montana. It consumed the first good 10 minutes, and here's why. Let me quote NBC in their evening news. Quote, "Tonight the standoff between federal agents and a militia group." Check that out. "A militia group called the Freemen continues, and today an NBC camera crew was caught in the middle. What appeared to be members of that militia confiscated a camera and videotape at gunpoint. Nobody was hurt, but the situation, which has been festering for months, is moving to a new and possibly more dangerous level. The Freemen are heavily armed, and outspoken about their hatred for all recognized legal forms of authority - local, state, and federal." End quote. NBC suggested the Freemen had some pretty hefty shotguns with them, and their words appeared prepared to use them. NBC reports the following: This will clear something up. Ten to twelve people are believed to be inside the compound, including, they believe, women and children. I repeat, including, according to NBC, women and children. Tonight, or beginning this last evening, there began to be what are called rolling roadblocks. Now, that's I guess not where they, you know, throw something up across the road and stop you. It's where they roll up behind you, I suppose, and tell you you ought not be there. However, cars have been seen driving by. Local residents in Montana, in the area, are divided, but the great majority seem very happy that the FBI is finally there and prepared to do something.
 
-Now the Freemen have been creating, according to NBC, havoc for two years. The local prosecutor there, believe this or not, has been threatened, including a million-dollar bounty if somebody will bring him in to the Freemen for trial on their property in what they consider to be their sovereign nation. I guess within a nation. It is not known yet whether negotiations with the FBI have begun. They've got a sign up at the edge of their property that says Justus Township. Then there's a little picture of a hangman's noose there, and it says no trespassing. This means you. There is presently a news blackout over the whole thing. Janet Reno says the FBI will not storm the compound, but will wait them out. 
+Now the Freemen have been creating, according to NBC, havoc for two years. The local prosecutor there, believe this or not, has been threatened, including a $1 million bounty if somebody will bring him in to the Freemen for trial on their property in what they consider to be their sovereign nation. I guess within a nation. It is not known yet whether negotiations with the FBI have begun. They've got a sign up at the edge of their property that says Justus Township. Then there's a little picture of a hangman's noose there, and it says no trespassing. This means you. There is presently a news blackout over the whole thing. Janet Reno says the FBI will not storm the compound, but will wait them out. 
 
 Now, this is the same language that I recall prior to Waco. We'll wait. I think the guy said the FBI spokesman on the scene till hell freezes over. Is that what he said? And I thought they were going to, but as you recall, they didn't. 
 
@@ -254,7 +254,7 @@ Now, now, but let's wait a minute here. You're lumping taxes.
 Well, I'll tell you why. Because how do you think the roads get there?
 
 [00:30:07] Caller 1:  
-Do you? Well, in this state, we pay 52 cents a gallon for every gallon of gas or diesel fuel that we put into our automobiles. I don't know what it is in your state.
+Do you? Well, in this state, we pay 52¢ a gallon for every gallon of gas or diesel fuel that we put into our automobiles. I don't know what it is in your state.
 
 [00:30:18] Art Bell:  
 Well, in every state, sir, and I presume in Montana, you do have interstate highways, do you not?
@@ -1042,7 +1042,7 @@ Maybe just been a little too tolerant.
 Yeah. Now, I've kind of been keeping up on this Freeman thing because I'm close enough to it, and I just think that you know people, most people I talked to, just you know thought these guys were kooks from the beginning, and you know like many people say that I think they're glad the feds are here.
 
 [01:34:33] Art Bell:  
-Good. I appreciate the call, sir. Thank you. And I want to follow up. And one of the reasons I'm doing this is because I just got a fax from Texas here a little while ago, and they said, "Well, the militias down here in Texas are packing up and getting ready to go to Montana, to be damn sure that the Feds don't have - that we don't have another Waco or another Ruby Ridge." Don't do it. Before you raise the banner and start the march, you better sit down and listen to this talk program. You better listen to the people in Montana, because that aspect of the reporting seems correct thus far. There's not a lot of sympathy at all for what they're doing. In fact, there's a lot of fear up there, and the people of Montana seem damn glad to have the feds there, and finally something going on. And NBC said that these Freemen have been literally scaring the people, holding them in a state of terror in that particular area, issuing million-dollar bounties on people to be brought to the sovereign land of Justus, J-U-S-T-U-S, where they might be tried. That sort of thing. You be careful about the banners you pick up out there. You sit down and you listen before you move. Engage brain, please, before picking up gun. 
+Good. I appreciate the call, sir. Thank you. And I want to follow up. And one of the reasons I'm doing this is because I just got a fax from Texas here a little while ago, and they said, "Well, the militias down here in Texas are packing up and getting ready to go to Montana, to be damn sure that the Feds don't have - that we don't have another Waco or another Ruby Ridge." Don't do it. Before you raise the banner and start the march, you better sit down and listen to this talk program. You better listen to the people in Montana, because that aspect of the reporting seems correct thus far. There's not a lot of sympathy at all for what they're doing. In fact, there's a lot of fear up there, and the people of Montana seem damn glad to have the feds there, and finally something going on. And NBC said that these Freemen have been literally scaring the people, holding them in a state of terror in that particular area, issuing $1 million bounties on people to be brought to the sovereign land of Justus, J-U-S-T-U-S, where they might be tried. That sort of thing. You be careful about the banners you pick up out there. You sit down and you listen before you move. Engage brain, please, before picking up gun. 
 
 Wildcard line. You're on the air. Hi.
 
@@ -1328,7 +1328,7 @@ Oh, all right, Art. Thank you for your time, sir.
 [01:54:11] Art Bell:  
 Thank you for your call. Glad to give my fax number. And while I'm at it, let me tell you: do not send any more than three pages, because my fax machine, intentionally, for my own protection and that of the forests of America, digests everything into memory before it prints. And if it is in receipt of more than three pages, it erases it and never prints it, and I never see it. So you know, people call me up and say, "Oh, didn't you get my fax?" And I'll say, "Well, what was it about?" I'll say, "No." And I'll say, "Well, then, how many pages was it?" "It was 21." Well, my fax machine won't print that. So do not send, including cover, any more than three pages, or it just never prints. But my fax number is area code 702-727-8499, 702-727-8499. 
 
-Then this, "Art, I wonder. I wonder, wonder if the million-dollar bounty the Freemen are offering is paid by one of their certified checks, or maybe it's in the form of goods valued at one million. In other words, TV cameras and stuff like that." Wildcard line. You're on the air.
+Then this, "Art, I wonder. I wonder, wonder if the $1 million bounty the Freemen are offering is paid by one of their certified checks, or maybe it's in the form of goods valued at one million. In other words, TV cameras and stuff like that." Wildcard line. You're on the air.
 
 [01:55:39] Caller 12 (Mark):  
 Thank you very much. Hold on, let me turn off my radio.
@@ -1460,10 +1460,10 @@ To throw away his license? Say, "I don't need a license to operate on the roads.
 Wait a minute. A license is only for a taxi cab.
 
 [02:00:29] Art Bell:  
-No, wait a minute. Wait a minute. To issue million-dollar rewards for public officials?
+No, wait a minute. Wait a minute. To issue $1 million rewards for public officials?
 
 [02:00:35] Caller 12 (Mark):  
-If you have a lien against the government for $100 million, why can't you put out a million-dollar reward?
+If you have a lien against the government for $100 million, why can't you put out a $1 million reward?
 
 [02:00:41] Art Bell:  
 Yeah, you're just like the guy that he talked about writing out writs on the back of napkins. Have a good night, sir. This is really dangerous. You got a lot of people around with attitudes like this fellow, and you've got a very dangerous situation. But I thought interestingly, the bottom line was you're going to rush to the rabble. No, they can handle their own situation. Let them write their own writs. I'll be my own writ writer. Shh. First-time caller line. You're on the air. Hello. Hello. Yes, sir. You're on the air.
@@ -2573,7 +2573,7 @@ No, I think obviously you don't think they're screwed up. You, you, you came on 
 No, no, I don't agree. I don't agree with what they're doing at all. I'm just saying that that obviously somebody's not getting through to them, and they don't believe they don't that they're they're losing their faith and what they believe America is all about, and I think that
 
 [02:56:32] Art Bell:  
-America, sir, is about relative freedom. America is about opportunity. America is not about holding up with as many guns as you can grab, and keeping the bank and the feds and the IRS away. And when opportunity strikes, running out to the street and surrounding an NBC news crew and taking a fifty thousand dollar camera-that is not what it's about. And if that's what it's come to be about, and we will cloak all this with the claim that the government is oppressive and coming to get me, then baby, we've had it. We've had it. If that's what people think America's about, Then not only do they not understand the Constitution, they don't understand the basic whole precept concept of what America's all about at all. East of the Rockies, you're on the air.
+America, sir, is about relative freedom. America is about opportunity. America is not about holding up with as many guns as you can grab, and keeping the bank and the feds and the IRS away. And when opportunity strikes, running out to the street and surrounding an NBC news crew and taking a $50,000 camera-that is not what it's about. And if that's what it's come to be about, and we will cloak all this with the claim that the government is oppressive and coming to get me, then baby, we've had it. We've had it. If that's what people think America's about, Then not only do they not understand the Constitution, they don't understand the basic whole precept concept of what America's all about at all. East of the Rockies, you're on the air.
 
 [02:57:23] Caller 26 (Randy):  
 Hello.
@@ -2603,7 +2603,7 @@ you know,
 the FBI is really not getting involved And until they were called in, and you know they should just surrender, just give up.
 
 [02:58:06] Art Bell:  
-All right, sir. Thank you. Well, they're not going to do that. And you're you're right about one thing: the local people beg them to come in, beg them to come in. When you begin to have lawlessness, to the degree that it's been demonstrated, that went on in this little area of Montana, where you're issuing warrants, you're going to try a public official for treason. You know, Charlie was absolutely right about it this time. Issue million dollar rewards, which you can't pay anyway unless you wrote a million dollar bad check against a million-dollar lien of judgment that you yourself created against the U.S. government, or some what a bunch of baloney. West of the Rockies, you're on the air. Hello.
+All right, sir. Thank you. Well, they're not going to do that. And you're you're right about one thing: the local people beg them to come in, beg them to come in. When you begin to have lawlessness, to the degree that it's been demonstrated, that went on in this little area of Montana, where you're issuing warrants, you're going to try a public official for treason. You know, Charlie was absolutely right about it this time. Issue $1 million rewards, which you can't pay anyway unless you wrote a $1 million bad check against a $1 million lien of judgment that you yourself created against the U.S. government, or some what a bunch of baloney. West of the Rockies, you're on the air. Hello.
 
 [02:58:57] Caller 27:  
 How you doing?
@@ -2819,7 +2819,7 @@ Yeah, I have. I have. I now, like I said, I don't know the full details of what 
 Sure.
 
 [03:11:27] Caller 30:  
-The reason that I think there is some voter fraud, especially in Arizona, is about six thirty our time out here in the Pacific. They interrupted Larry King to say that Pat Buchanan and Steve Forbes were battled in a neck-to-neck race, but they were sure of one thing: that Bob Dole would finish third. Now, as I was leaving my house at eight o'clock, they had Pat Buchanan at thirty-four percent, Steve Forbes at thirty-one percent, and Bob Dole at twenty-six percent.
+The reason that I think there is some voter fraud, especially in Arizona, is about six thirty our time out here in the Pacific. They interrupted Larry King to say that Pat Buchanan and Steve Forbes were battled in a neck-to-neck race, but they were sure of one thing: that Bob Dole would finish third. Now, as I was leaving my house at eight o'clock, they had Pat Buchanan at 34%, Steve Forbes at 31%, and Bob Dole at 26%.
 
 [03:12:04] Art Bell:  
 Yeah.
@@ -2927,7 +2927,7 @@ Okay hey you know on this Freeman thing and I think it shows a lot of and let me
 Who's wait a minute now? We've got guys here issuing warrants and rewards for publicly elected officials to be captured so they can be tried out at somebody's farm, and that's following somebody into a political or philosophical Armageddon. Where are you coming from?
 
 [03:16:21] Caller 32:  
-Well, where I'm coming from is is that I see this as as a couple of the other callers have have noted that I see this as a trend towards frustration in our in our government. I mean you know our our politicians represent about a personality type that represents maybe ten percent of our population.
+Well, where I'm coming from is is that I see this as as a couple of the other callers have have noted that I see this as a trend towards frustration in our in our government. I mean you know our our politicians represent about a personality type that represents maybe 10% of our population.
 
 [03:16:41] Art Bell:  
 What exactly—
@@ -3113,7 +3113,7 @@ Hi, Art.
 Hello.
 
 [03:22:53] Caller 36:  
-I'm happy to hear you on, and I think you've been putting on a pretty good show tonight with all the radicalism that's been going on. You've been a leveling force. And one thing is you got to notice is that you know people want to label you know Charlie's a result of the kind of actions you hear on the other side because there's such radicalism there, and all you've been hearing tonight is extremism, and you're the you're the only one that's been riding so so-called the fence,And very logically because number one militias are concerned with keeping order. Ah, these guys. Number one, would you militia people want someone driving around with your daughter without a driver's license?
+I'm happy to hear you on, and I think you've been putting on a pretty good show tonight with all the radicalism that's been going on. You've been a leveling force. And one thing is you got to notice is that you know people want to label you know Charlie's a result of the kind of actions you hear on the other side because there's such radicalism there, and all you've been hearing tonight is extremism, and you're the you're the only one that's been riding so so-called the fence, and very logically because number one militias are concerned with keeping order. Ah, these guys. Number one, would you militia people want someone driving around with your daughter without a driver's license?
 
 [03:23:34] Art Bell:  
 Militias are not

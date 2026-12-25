@@ -1336,7 +1336,7 @@ Hemp for victory, huh?
 Yeah, for ropes and for a lot of products, you know, oils and sure. And probably would not have been able to win the Second World War without the plant. It was not too long after that that they figured out how to make it into fiber, which was as good as cotton. Well, I've said this a number of
 
 [01:14:16] Art Bell:  
-Times. The Wall Street Journal a couple of years ago ran an article saying that legalizing hemp in its various forms would add about a half trillion dollars to the tax base in America-a half a trillion dollars per year.
+Times. The Wall Street Journal a couple of years ago ran an article saying that legalizing hemp in its various forms would add about $500 billion to the tax base in America-$500 billion per year.
 
 [01:14:34] Caller 20:  
 That's a lot of money. I think that we deserve that tax dollars, and I don't think that the police deserve to be able to take people's homes in lieu of it, and then no, our cities fighting.
@@ -1510,7 +1510,7 @@ No, I don't. Right now, there is so much difference, like with Quebec.
 Yeah. Oh, yes.
 
 [01:23:51] Caller 22 (Chris):  
-And almost fifty percent of people in Quebec want to leave our country.
+And almost 50% of people in Quebec want to leave our country.
 
 [01:23:58] Art Bell:  
 I'm afraid that I'm beginning to believe that it is going to occur.
@@ -2679,7 +2679,7 @@ Hello, Art. This Gary in St. Joseph, Missouri.
 Yes, sir. I
 
 [02:32:04] Caller 39 (Gary):  
-Got a couple of things. First, is it did something happen, or is it just me with this new hundred dollar bill? Came out in February.
+Got a couple of things. First, is it did something happen, or is it just me with this new $100 bill? Came out in February.
 
 [02:32:14] Art Bell:  
 Yes.

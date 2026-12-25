@@ -56,7 +56,7 @@ No, no, no, no. No doctorates. Anyway, Doctor, are you are you pleased with the 
 No, no. Life has been good to me. God has been good to me. No, no. I I would not. I would leave it as it is. I might change a little thing here. You know, when you look at the old machine, you change a nut and put a little oil into this crank and power up that little flywheel. And but the overall machinery has served its purpose. I think, in my human judgment, God be my judge.
 
 [00:07:24] Art Bell:  
-All right. Well, I have a lot of new listeners in Chicago and. sadly, in Chicago, Cardinal Joseph Bernardin has passed away.
+All right. Well, I have a lot of new listeners in Chicago and sadly, in Chicago, Cardinal Joseph Bernardin has passed away.
 
 [00:07:35] Malachi Martin:  
 Yes,
@@ -1138,7 +1138,7 @@ Please do. The battle with the flesh stopped from the last nail is put in your c
 I'm sure that's correct.
 
 [01:44:07] Malachi Martin:  
-Yeah, I know it. I know it that way. Now, difficulty or easement in this matter is. on the one hand subjective and on the other hand objective. It's subjective in the sense that a lot goes into it: your early background, your nature, your character, the examples you've had around you, your early habits, the way you're trained. For instance, let me tell you this much: that in Ireland of my day, I became a Jesuit at the age of 18. I never dated anybody. I never went to a dance in my life. We had no such thing as co-education at all. We had separation of the sexes, and it was we didn't look on it as separation of the sexes. It was the the natural way we all behaved. It was the ambient in which we lived. We had parties at Christmas and Easter and birthdays in which we all. were present, male and female, the young boys and young girls. But there was a regimentation or a rule of life then, which governed everything: the clothes you wore, and the way you looked, and the way you touched. And of course, we were naughty at times. There's no doubt about that. And there was masturbation, of course. There was mutual petting when our parents weren't looking, and things like that. But nothing grave, and nothing sustained, and certainly nothing permanent at all. It was a different thing completely. Now, has it been easy? Oh, as I'm 76, you know, and I must tell you that the early part of my life there were struggles. There's no doubt about that. Thank God they ended as they did. About the age of sixty-five or seventy, things cleared up in the sense that it became easier to be reflective about it. Not because I lost interest in in in in the male and female aspects of life, but because other things came in that fascinated me more readily. And
+Yeah, I know it. I know it that way. Now, difficulty or easement in this matter is on the one hand subjective and on the other hand objective. It's subjective in the sense that a lot goes into it: your early background, your nature, your character, the examples you've had around you, your early habits, the way you're trained. For instance, let me tell you this much: that in Ireland of my day, I became a Jesuit at the age of 18. I never dated anybody. I never went to a dance in my life. We had no such thing as co-education at all. We had separation of the sexes, and it was we didn't look on it as separation of the sexes. It was the the natural way we all behaved. It was the ambient in which we lived. We had parties at Christmas and Easter and birthdays in which we all were present, male and female, the young boys and young girls. But there was a regimentation or a rule of life then, which governed everything: the clothes you wore, and the way you looked, and the way you touched. And of course, we were naughty at times. There's no doubt about that. And there was masturbation, of course. There was mutual petting when our parents weren't looking, and things like that. But nothing grave, and nothing sustained, and certainly nothing permanent at all. It was a different thing completely. Now, has it been easy? Oh, as I'm 76, you know, and I must tell you that the early part of my life there were struggles. There's no doubt about that. Thank God they ended as they did. About the age of sixty-five or seventy, things cleared up in the sense that it became easier to be reflective about it. Not because I lost interest in in in in the male and female aspects of life, but because other things came in that fascinated me more readily. And
 
 [01:46:09] Art Bell:  
 You, nevertheless, remember the days of struggle.
@@ -2282,13 +2282,10 @@ All right. So there you go.
 East Tremont Avenue.
 
 [02:39:23] Art Bell:  
-East of the Rockies. You're on the air with Father Martin.
-
-[02:39:26] Malachi Martin:  
-Hi. Hi, Art.
+East of the Rockies. You're on the air with Father Martin. Hi.
 
 [02:39:26] Caller 11:  
-I'm calling from New Orleans.
+Hi, Art. I'm calling from New Orleans.
 
 [02:39:28] Art Bell:  
 Yes, sir.

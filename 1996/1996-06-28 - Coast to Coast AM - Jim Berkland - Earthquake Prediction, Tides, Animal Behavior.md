@@ -167,7 +167,7 @@ Yes.
 Well, that's not very impressive.
 
 [00:12:47] Jim Berkland:  
-Well, it's pretty sad. In fact, their most prominent one was the Parkfield experiment, in which they had a ninety-five percent chance.
+Well, it's pretty sad. In fact, their most prominent one was the Parkfield experiment, in which they had a 95% chance.
 
 [00:12:54] Art Bell:  
 I remember that. What a flop!
@@ -386,7 +386,7 @@ Mm-hmm. Oh, yes.
 And and others who do it and do it fairly reliably. What over the years would you say you can document your accuracy rating to be?
 
 [00:25:57] Jim Berkland:  
-At least 75 percent. Back in 1985, it was as high as 83 percent, and then people kind of said, "Well, Jim, you're only giving us four, five, or six seismic windows per year, and I want to plan this trip or plan washing in the upper windows of my two-story apartment or something. What's happening next month?" So I began to give the best window for each month, and so I don't just deal with the cream at the top. I deal with the best window of each month, and that has made my average drop.
+At least 75%. Back in 1985, it was as high as 83%, and then people kind of said, "Well, Jim, you're only giving us four, five, or six seismic windows per year, and I want to plan this trip or plan washing in the upper windows of my two-story apartment or something. What's happening next month?" So I began to give the best window for each month, and so I don't just deal with the cream at the top. I deal with the best window of each month, and that has made my average drop.
 
 [00:26:33] Art Bell:  
 However, we happen to be at the cream of the crop.
@@ -673,13 +673,13 @@ Yes.
 Even if it's one with a high probability, it is. And how how probable, by the way, you said that was part of the prediction. How probable are the earthquakes that you're predicting to come in this window?
 
 [00:40:41] Jim Berkland:  
-Well, this window it gets the highest rating that I've ever gone. Eighty-five percent. I did that with the Loma Prieta earthquake, also.
+Well, this window it gets the highest rating that I've ever gone. 85%. I did that with the Loma Prieta earthquake, also.
 
 [00:40:47] Art Bell:  
-Really, eighty-five percent.
+Really, 85%.
 
 [00:40:49] Jim Berkland:  
-Eighty-five percent, because here we have the highest tides of the year. We have also the animals doing weird things. We're getting these people reports. My magnetic stress indicators are have been showing strange behavior in the last few days after being stable for several weeks.
+85%, because here we have the highest tides of the year. We have also the animals doing weird things. We're getting these people reports. My magnetic stress indicators are have been showing strange behavior in the last few days after being stable for several weeks.
 
 [00:41:06] Art Bell:  
 Really.
@@ -750,13 +750,13 @@ And the missing cats are 16, and just five days ago they were at nine. So this 1
 All right. Well, this is with high confidence. You're saying that on the West Coast, even if we don't get the big one that's going to occur somewhere in the Ring of Fire, it's going to be boom, boom, boom.
 
 [00:49:27] Jim Berkland:  
-Yes. I had a call from Tacoma that the Tacoma paper classified section had 38 missing pets, and just about five days ago was down at 15. So something drove the animals out, and everyone's going to have a beautiful object lesson wherever you live in the country and wherever you celebrate the Fourth of July, because you may not have any quakes around, but if you have the noise and excitement of the Fourth of July, you'll find your dogs going bonkers, and they will go running blindly away, sometimes out into the traffic or up into the hills, and may run twenty or thirty miles, and you may never see them again, or you may find them at the pound, or you may find that some neighbor has come across them, and you, some small percentage of people that lose their pets, will spend the thirty or forty dollars required to get an ad in the newspaper, and so when you actually see the missing pets go from, say, a total of thirty to to ninety or a hundred, you're looking at ninety or a hundred thousand.
+Yes. I had a call from Tacoma that the Tacoma paper classified section had 38 missing pets, and just about five days ago was down at 15. So something drove the animals out, and everyone's going to have a beautiful object lesson wherever you live in the country and wherever you celebrate the Fourth of July, because you may not have any quakes around, but if you have the noise and excitement of the Fourth of July, you'll find your dogs going bonkers, and they will go running blindly away, sometimes out into the traffic or up into the hills, and may run twenty or thirty miles, and you may never see them again, or you may find them at the pound, or you may find that some neighbor has come across them, and you, some small percentage of people that lose their pets, will spend the $30 or $40 required to get an ad in the newspaper, and so when you actually see the missing pets go from, say, a total of thirty to to ninety or a hundred, you're looking at ninety or a hundred thousand.
 
 [00:50:31] Art Bell:  
 Absolutely, absolutely, yeah, absolutely correct. Yes. All right, you've got to remember we've got listeners coast to coast and way beyond, Alaskans. all across Alaska were heard, even in the Midwest. Here's the fax, Duard. Please ask Mr. Berkland. Does he see any possibility of this particular quake window through the eighth of July affecting the central U.S., the New Madrid Fault, and so forth?
 
 [00:50:55] Jim Berkland:  
-Yes, there is probably a twenty-five percent chance there because they don't have as many quakes as we get here.
+Yes, there is probably a 25% chance there because they don't have as many quakes as we get here.
 
 [00:51:03] Art Bell:  
 It's just when they get them, it's not good.
@@ -1035,7 +1035,7 @@ Mm-hmm.
 So, yeah, it's a good idea to be skeptical no matter what the source of information. I usually hope that people are skeptical about what I'm saying, but then wait and see what happens.
 
 [01:10:15] Art Bell:  
-But again, for what you are predicting the boom, boom, boom along the west coast, that is you're predicting that with about an 85 percent probability of occurring.
+But again, for what you are predicting the boom, boom, boom along the west coast, that is you're predicting that with about an 85% probability of occurring.
 
 [01:10:24] Jim Berkland:  
 Yeah,
@@ -1767,7 +1767,7 @@ Getting closer to the
 Birds. Look, I I've got to stop both of you right now, and I've got to tell you, Jim, this is the truth. Yesterday, I don't know why I walked outside. I built this new little spa room out back, and I walked outside, and there was a bird just sitting there next to the concrete, newly poured concrete, and I walked up to the bird, and I fully expected to get up and fly away. It didn't didn't fly away, and I reached down, I said, "Hi, little bird." Sounds dumb, I know, but that's what I said. Hi, little bird, and he didn't budge, but I could see he was alive. Jim, I reached down and I petted the bird. I petted the bird, and he just looked up at me. And I finally, I finally, I carried him over to another area. I thought I put him near one of our bushes, and eventually, I sat there and watched. There was nothing wrong with this bird. He flew away, but why would a wild bird allow you to come up and pet him?
 
 [01:57:40] Jim Berkland:  
-Well, that's the kind of reaction that you read about in the book " When the Snakes Awake" by Helmut Tributsch. Now, this is the Bible when it comes to bioseismic effects, and I just anybody can get hold of that in the library, and I hope they reprint it in soft cover. It was only about a ten dollar book. He could not publish in this country because they said it's full of anecdotes, a bunch of old wives' tales. So he published in his native German. It was so good that the Massachusetts Institute of Technology Press translated it and made it available to us. And it is fantastic. And it explains, you know, about the magnetic field changes and the earthquake fogs, earthquake lights, earthquake sounds. All of these things are real, and they were totally discredited by, you know, high science for many years. The fellow that called in from Colorado may or may not know about the controversy in the early 60s, 1962. Colorado began to shake with over 700 earthquakes over the next five years.
+Well, that's the kind of reaction that you read about in the book " When the Snakes Awake" by Helmut Tributsch. Now, this is the Bible when it comes to bioseismic effects, and I just anybody can get hold of that in the library, and I hope they reprint it in soft cover. It was only about a $10 book. He could not publish in this country because they said it's full of anecdotes, a bunch of old wives' tales. So he published in his native German. It was so good that the Massachusetts Institute of Technology Press translated it and made it available to us. And it is fantastic. And it explains, you know, about the magnetic field changes and the earthquake fogs, earthquake lights, earthquake sounds. All of these things are real, and they were totally discredited by, you know, high science for many years. The fellow that called in from Colorado may or may not know about the controversy in the early 60s, 1962. Colorado began to shake with over 700 earthquakes over the next five years.
 
 [01:58:41] Art Bell:  
 Yes.
@@ -1878,7 +1878,7 @@ Yes, and I unsolved mysteries came out and interviewed me about that.
 Well, they did?
 
 [02:03:33] Jim Berkland:  
-Yes, and I told them I didn't put any credence in it. I gave it less than one half of one percent chance of happening, and they didn't want to hear that. And I got left on the cutting room floor.
+Yes, and I told them I didn't put any credence in it. I gave it less than one half of 1% chance of happening, and they didn't want to hear that. And I got left on the cutting room floor.
 
 [02:03:43] Art Bell:  
 Uh huh. Well, those things happen when you're not saying what they want to hear.
@@ -1988,7 +1988,7 @@ yeah,
 wouldn't you have to sit down and think pretty hard about it before you?
 
 [02:10:24] Jim Berkland:  
-Well, see, that's exactly what happened in the case of the Loma Prieta quake. Early on in January, I said that period of October fourteenth to twenty-first had an eighty-five percent chance of a three-point-five to five-point-five. And then, as all of the animals begin to disappear and the springs begin to change the temperature, and the deer were clustering around the homes and all these missing animals.
+Well, see, that's exactly what happened in the case of the Loma Prieta quake. Early on in January, I said that period of October fourteenth to twenty-first had an 85% chance of a three-point-five to five-point-five. And then, as all of the animals begin to disappear and the springs begin to change the temperature, and the deer were clustering around the homes and all these missing animals.
 
 [02:10:48] Art Bell:  
 Yes.
@@ -2018,7 +2018,7 @@ Oh yes, definitely. You have to be. In fact, there was a lady here after the qua
 Yeah.
 
 [02:11:48] Jim Berkland:  
-She did, and she had it packed away when her whole china cabinet toppled over, and what she would have lost six thousand dollars worth of crystal and china, and she told that to the reporter, and she said, "I don't care whether he reads chicken entrails. He's been accurate too often for me to ignore him."
+She did, and she had it packed away when her whole china cabinet toppled over, and what she would have lost $6,000 worth of crystal and china, and she told that to the reporter, and she said, "I don't care whether he reads chicken entrails. He's been accurate too often for me to ignore him."
 
 [02:12:03] Art Bell:  
 I know that's the way a lot of Californians feel about it. But if you if you if you saw an eight point quake coming, say for L.A., the truth is, you really couldn't publicize that.
@@ -2033,7 +2033,7 @@ Yes.
 And then I pulled out of my pocket that day's clipping from the L.A. Times showing 57 missing dogs, about the second high total I'd ever seen. Well, my seismic window had three days to run, and I said, "I'm afraid that Los Angeles is going to experience a 5 plus in the next three days." With that statement, it was like an electric current went around the room, and a fellow in the back got up and walked out the door, and I never saw him again. But ten days later, I got a letter from New York: “Jim, congratulations on another hit. I didn't want to share in it. I checked out of the hotel and took the first plane back home.” And what hit was three days later the Upland quake of about 5.6, 30 miles from where I was giving the talk.
 
 [02:13:14] Art Bell:  
-People need to understand that are just tuning in this morning. You are predicting with an 85 percent assurance that there are going to be three earthquakes,
+People need to understand that are just tuning in this morning. You are predicting with an 85% assurance that there are going to be three earthquakes,
 
 [02:13:22] Jim Berkland:  
 at least three.
@@ -2201,7 +2201,7 @@ Yep.
 and one of the the theories that Dr. Goodman put forth was that earthquakes happened around the globe in a reciprocal fashion. In other words, when we had something happen in Japan, a short time later, essentially on the other side of the globe, perhaps Europe or Africa, something would happen, and then next thing you knew, something in Siberia would happen, and then it would jump back over to the other side, and something would happen in the United States. And and I'm sure I'm not doing the man justice in explaining it this way, but that was that's the core of what I remember. I was wondering if you subscribe to that or saw any substantiation to that in your research.
 
 [02:23:53] Jim Berkland:  
-Well, the problem is with the Ring of Fire having eighty percent of our major quakes and happening about once a month. You're always bouncing around the Ring of Fire, and you can always say, "Aha, that one was a result of this one."
+Well, the problem is with the Ring of Fire having 80% of our major quakes and happening about once a month. You're always bouncing around the Ring of Fire, and you can always say, "Aha, that one was a result of this one."
 
 [02:24:08] Art Bell:  
 Yeah,
@@ -2656,7 +2656,7 @@ Yeah, he talked me into going back to Wyoming to the Cody Conference a couple ye
 Huh.
 
 [02:45:21] Jim Berkland:  
-And I, about 90 percent convinced, it's not natural. It's about the size and shape of Earth's Ayers Rock in in Australia, and in the forties there was a Japanese architect who suggested we make a giant face staring up for extraterrestrials to have a look. You know, somebody here,
+And I, about 90% convinced, it's not natural. It's about the size and shape of Earth's Ayers Rock in in Australia, and in the forties there was a Japanese architect who suggested we make a giant face staring up for extraterrestrials to have a look. You know, somebody here,
 
 [02:45:40] Art Bell:  
 Yes,
@@ -2734,7 +2734,7 @@ Well, number one, I won't ask about the names of those authors, but first of all
 Oh, yes.
 
 [02:49:31] Caller 19:  
-And you said 25 percent chance, but did you say no prediction for the magnitude?
+And you said 25% chance, but did you say no prediction for the magnitude?
 
 [02:49:39] Jim Berkland:  
 Oh, probably a three magnitude, three to four.
@@ -3394,7 +3394,7 @@ So.
 And this is early in the window is the preferred time, and I'm really expecting to hear about a number of events.
 
 [03:19:20] Art Bell:  
-A number of events. All right. So, so that we're clear, we're at the end of the program. The window is between now and the sixth of July, during that time, you said you expect, with an eighty-five percent reliability factor, there will be three earthquakes. Give it to us again, real quick.
+A number of events. All right. So, so that we're clear, we're at the end of the program. The window is between now and the sixth of July, during that time, you said you expect, with an 85% reliability factor, there will be three earthquakes. Give it to us again, real quick.
 
 [03:19:35] Jim Berkland:  
 Three and a half to six magnitude quake in the San Jose, Los Angeles, and Seattle areas, and a major quake, a seven, around the Ring of Fire,
