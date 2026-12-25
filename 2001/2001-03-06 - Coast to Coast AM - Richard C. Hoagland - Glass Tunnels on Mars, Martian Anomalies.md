@@ -880,7 +880,10 @@ So when he talks about life on Mars, and he talks about the fact that you know t
 Okay, on my way.
 
 [00:48:19] Richard C. Hoagland:  
-And just click on that and let it load. All right.
+And just click on that and let it load.
+
+[00:48:21] Art Bell:  
+All right.
 
 [00:48:22] Art Bell:  
 Well, which one?

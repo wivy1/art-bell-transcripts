@@ -1555,7 +1555,13 @@ Or that we didn't go?
 No, that we did go.
 
 [01:42:22] Art Bell:  
-That we did go? Yeah. Well, the photographic evidence, the television that we all watched. That's it. Okay. That's it. The photographs, the television. I don't know what else.
+That we did go? Yeah. Well, the photographic evidence, the television that we all watched.
+
+[01:42:31] Marcus Allen:  
+That's it.
+
+[01:42:32] Art Bell:  
+Okay. That's it. The photographs, the television. I don't know what else.
 
 [01:42:37] Marcus Allen:  
 The moon rocks.

@@ -449,7 +449,7 @@ There you go.
 I'm unleaded myself.
 
 [00:40:19] Art Bell:  
-So you're going to continue your your monitoring of this situation. There's no way, obviously, to get the messages that were either erased or prevented. So we're going to have to wonder what would have been said.
+So you're going to continue your monitoring of this situation. There's no way, obviously, to get the messages that were either erased or prevented. So we're going to have to wonder what would have been said.
 
 [00:40:33] Marshall Masters:  
 Yes, and also I'm concerned that there won't be another crop-circle season in England next year.
@@ -500,7 +500,7 @@ You are indeed.
 I was wondering
 
 [00:46:55] Art Bell:  
-Where Where are you?
+Where are you?
 
 [00:46:56] Caller 1:  
 Oh, in Detroit.
@@ -572,7 +572,7 @@ Oh, I know. Whether it's Native Americans, whether it's people who just are clai
 What bothers me, Art, is I mean, maybe you can see this too, and we will definitely find out where our president stands this Sunday. But the American people, not just American people, the people of the world, the crop circle phenomenon does bother me when you see something like that just ending, and a gentleman on saying that is it. Yeah, it kind of tells you that's a signal.
 
 [00:50:14] Art Bell:  
-Is or the message ended, and we we didn't get the last graph. You know,
+Is or the message ended, and we didn't get the last graph. You know,
 
 [00:50:19] Caller 2 (Lido):  
 Art. I think the next message is not going to be so much a message. It's just going to be this is it.
@@ -947,10 +947,10 @@ Why? Thank you.
 And I just wanted to make some comments about tonight's guest caller. I mean, the guy you had interviewed earlier.
 
 [01:09:03] Art Bell:  
-Oh yes, sure. And
+Oh yes.
 
 [01:09:06] Caller 7:  
-I think that I would probably fall in line with one of those individuals who'd probably, you know, be found in the fossil record. Unfortunately.
+Sure. And I think that I would probably fall in line with one of those individuals who'd probably, you know, be found in the fossil record. Unfortunately.
 
 [01:09:14] Art Bell:  
 In other words, you don't think you're going to make it through the change, whatever it is.
@@ -965,7 +965,7 @@ You're you're a Christian with a retro twist.
 Well, I look at the UFO enigma phenomenon and all that, with a little bit of a different, you know, a different point of view than the other JCs. Yeah.
 
 [01:09:51] Art Bell:  
-What what is your point of view?
+What is your point of view?
 
 [01:09:53] Caller 7:  
 Well, I believe that it's a real phenomenon. They exist, and there are beings that exist out there. But I wouldn't just go, you know, quietly into the night and and embrace, totally embrace them if they're so advanced and well, technologically advanced and otherwise. Then

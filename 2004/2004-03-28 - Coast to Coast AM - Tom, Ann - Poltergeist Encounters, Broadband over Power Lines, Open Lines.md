@@ -2659,7 +2659,7 @@ You did.
 I did.
 
 [02:27:23] Art Bell:  
-When-when did this occur?
+When did this occur?
 
 [02:27:25] Caller 27 (Ann):  
 This occurred on my birthday in 1993. I was very restless that day, and my husband and I had been arguing, and there was just a really strange feeling in the air. And I had gone in on my-in our bedroom and sat down on the edge of the bed and Was I don't know if somebody

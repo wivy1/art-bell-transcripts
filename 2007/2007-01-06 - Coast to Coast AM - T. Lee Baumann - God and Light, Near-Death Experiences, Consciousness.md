@@ -827,7 +827,7 @@ Well, now please understand, I didn't say it was seeded. I just said that was a 
 Well, okay.
 
 [01:27:05] T. Lee Baumann:  
-I mean, I just I I try to keep an open mind. I don't rule out anything that we cannot disprove, and I don't think we can disprove that.
+I mean, I just try to keep an open mind. I don't rule out anything that we cannot disprove, and I don't think we can disprove that.
 
 [01:27:14] Art Bell:  
 But you can you take can you take part of it and say I believe this, and then sort of reject or not fully embrace other parts of it.
