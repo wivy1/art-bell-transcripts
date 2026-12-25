@@ -4430,7 +4430,13 @@ Eat quarter pounders.
 I know. I love you, Art.
 
 [03:00:33] Art Bell:  
-Thanks. Bye. I'll see you later. We do grow artichokes, Angie. They grow like crazy. West of the Rockies, you're on the air. Hi.
+Thanks.
+
+[03:00:33] Caller 63 (Chris):  
+Bye.
+
+[03:00:34] Art Bell:  
+I'll see you later. We do grow artichokes, Angie. They grow like crazy. West of the Rockies, you're on the air. Hi.
 
 [03:00:40] Caller 64:  
 Hello, Art Bell.

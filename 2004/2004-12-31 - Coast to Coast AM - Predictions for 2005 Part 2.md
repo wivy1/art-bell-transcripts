@@ -669,7 +669,10 @@ Yes, Dan.
 Big fan. It's an honor to talk to you.
 
 [00:42:10] Art Bell:  
-Well, thank you. Thank you.
+Well, thank you.
+
+[00:42:11] Caller 9 (Dan):  
+Thank you.
 
 [00:42:12] Caller 9 (Dan):  
 I got a prediction for you. I predict that in the year 2005, an anti-communist group in North Korea will unseat the dictator Kim Jong Il.

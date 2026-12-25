@@ -20,10 +20,10 @@ Oh, this is a terrible cell phone call. Oh yeah, well, you know how that is. No,
 Oh hell, Bell, Art. How you doing?
 
 [00:15:44] Art Bell:  
-You have something very quickly. Go ahead. Yes.
+You have something very quickly. Go ahead.
 
 [00:15:46] Caller 1:  
-Well, a few things I have to say. That's that. It's in San Antonio, Texas, that you're referring to about the kids. Yes. And I'm a parapsychologist. Well, I'm parapsychologist, not I'm psychic, and I do a lot of things like that. And I've got other pictures that I've had that I went there myself, and you can actually see the fingers.
+Yes. Well, a few things I have to say. That's that. It's in San Antonio, Texas, that you're referring to about the kids. Yes. And I'm a parapsychologist. Well, I'm parapsychologist, not I'm psychic, and I do a lot of things like that. And I've got other pictures that I've had that I went there myself, and you can actually see the fingers.
 
 [00:16:08] Art Bell:  
 Oh yes.

@@ -2442,10 +2442,10 @@ Well, thank you for the time.
 Take care, Deb.
 
 [02:40:34] Caller 19 (Deb):  
-Oh, you too. Bye bye. Bye.
+Oh, you too. Bye bye.
 
 [02:40:35] Art Bell:  
-All right. Well. So then. Is it an entity that was attached to those books? Could some of those books just have been inherently evil in some manner? A cold thing that would eventually reach up and grip your neck. Ah, I don't blame her. I would have burned them too. East of the Rockies, you're on the air. Hi.
+Bye. All right. Well. So then. Is it an entity that was attached to those books? Could some of those books just have been inherently evil in some manner? A cold thing that would eventually reach up and grip your neck. Ah, I don't blame her. I would have burned them too. East of the Rockies, you're on the air. Hi.
 
 [02:41:03] Caller 20 (Jeff):  
 Hi, Art. How are you?

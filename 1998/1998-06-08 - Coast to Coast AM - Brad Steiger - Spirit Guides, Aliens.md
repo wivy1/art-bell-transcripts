@@ -1695,8 +1695,11 @@ All right. Good. Well, at least your phone hung in there.
 [02:29:30] Caller 10:  
 It did. Thank you, gentlemen.
 
-[02:29:31] Art Bell:  
-Take care. Thank you. I'm sorry I didn't come straight back to you. East of the Rockies. You're on the air with Art Bell and Brad Steiger. Hello.
+[02:29:31] Brad Steiger:  
+Take care. Thank you.
+
+[02:29:33] Art Bell:  
+I'm sorry I didn't come straight back to you. East of the Rockies. You're on the air with Art Bell and Brad Steiger. Hello.
 
 [02:29:38] Caller 14:  
 How you doing?

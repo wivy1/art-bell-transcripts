@@ -1623,10 +1623,10 @@ Well, thank you very much, and the very same to you. It should be a good holiday
 You bet, Art.
 
 [02:00:22] Art Bell:  
-Okay, take care. All right.
+Okay, take care.
 
 [02:00:23] Caller 19 (Sully):  
-Good night.
+All right. Good night.
 
 [02:00:24] Art Bell:  
 All right. What he's talking about, you may not have heard. It's pretty wild, actually. Let me see if I can get just a little piece of it here. I think that I can. This is ZZ Top, and they are on tour right now. As a matter of fact. Listen to the voice of the person introducing them.

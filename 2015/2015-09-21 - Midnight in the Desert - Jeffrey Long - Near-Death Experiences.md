@@ -666,7 +666,13 @@ Oh, you know that's interesting because we do have some near-death experiencers 
 All right. Thank you very much.
 
 [01:35:56] Art Bell:  
-Right. Thank you very much. Thank you. And take care. To the phone. Hello there.
+Right. Thank you very much.
+
+[01:35:57] Caller 3 (Carl):  
+Thank you.
+
+[01:35:58] Art Bell:  
+And take care. To the phone. Hello there.
 
 [01:36:02] Caller 4 (Tom):  
 Hey, Art, it's Tom from Florida.

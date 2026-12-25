@@ -2687,7 +2687,13 @@ What rockets do?
 Yeah.
 
 [02:26:22] Art Bell:  
-All right, sir. Thank you. Okay. Take care. Yeah, it was quite a shot. East of the Rockies, you're on the air.
+All right, sir.
+
+[02:26:23] Caller 14 (Jeff):  
+Thank you. Okay.
+
+[02:26:23] Art Bell:  
+Take care. Yeah, it was quite a shot. East of the Rockies, you're on the air.
 
 [02:26:27] Caller 15 (Bruce):  
 Hi.

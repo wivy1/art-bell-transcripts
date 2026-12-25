@@ -3282,7 +3282,13 @@ Do you know, I have not talked to Richard. My guess would be he's pooped. Usuall
 Okay.
 
 [02:35:37] Art Bell:  
-All right. Well, great show. Thank you. Take care. Yeah, I have not yet heard how it went in California. Wildcard line, you're on the air. Hi.
+All right.
+
+[02:35:37] Caller 16:  
+Well, great show.
+
+[02:35:38] Art Bell:  
+Thank you. Take care. Yeah, I have not yet heard how it went in California. Wildcard line, you're on the air. Hi.
 
 [02:35:48] Caller 17 (Cyan):  
 Oh, Art, I'm so glad I got through. I really enjoy your show. This is Cyan from Pollock Pines.

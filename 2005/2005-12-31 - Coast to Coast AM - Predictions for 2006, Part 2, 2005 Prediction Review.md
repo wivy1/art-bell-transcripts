@@ -2634,7 +2634,13 @@ Oh, and the very same to you.
 Thank you.
 
 [01:52:20] Art Bell:  
-Take care. Bye bye. International line, you're on the air. Hello. Hello there.
+Take care.
+
+[01:52:21] Caller 48 (Sean):  
+Bye bye.
+
+[01:52:21] Art Bell:  
+International line, you're on the air. Hello. Hello there.
 
 [01:52:26] Caller 49 (Andy):  
 Hello.

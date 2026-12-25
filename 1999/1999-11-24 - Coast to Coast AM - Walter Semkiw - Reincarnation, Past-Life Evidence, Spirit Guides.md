@@ -414,7 +414,13 @@ Well, maybe somebody in Canada will be kind enough to ship me a copy. I'd really
 Yeah, it was a good good little movie.
 
 [00:35:44] Art Bell:  
-All right, friend. Thanks. Thank you very much, and take care. True story. First time caller line, you're on the air. Hello.
+All right, friend.
+
+[00:35:45] Caller 4 (Eric):  
+Thanks.
+
+[00:35:45] Art Bell:  
+Thank you very much, and take care. True story. First time caller line, you're on the air. Hello.
 
 [00:35:50] Caller 5 (Roger):  
 Yes. This is Roger of Chillicothe, Illinois.

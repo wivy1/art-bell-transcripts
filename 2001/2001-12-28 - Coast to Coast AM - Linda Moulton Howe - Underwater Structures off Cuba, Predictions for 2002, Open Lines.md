@@ -3334,7 +3334,10 @@ I'm the only one here, sir. It's the only possibility. Only can reach me.
 Oh my God! Okay, how are you, Art Bell?
 
 [02:44:10] Art Bell:  
-Okay, now turn. Make sure your radio's off and go ahead. Yes.
+Okay, now turn. Make sure your radio's off and go ahead.
+
+[02:44:13] Caller 40:  
+Yes.
 
 [02:44:14] Caller 40:  
 Yeah. Let me roll my windows up so nobody will bother me here.

@@ -331,10 +331,10 @@ Congratulations, sweetheart.
 Thank you.
 
 [00:33:24] Caller 8:  
-Bye
+Bye. Bye.
 
-[00:33:24] Art Bell:  
-Bye. Take care. Wildcard line, you're on the air. Good morning.
+[00:33:25] Art Bell:  
+Take care. Wildcard line, you're on the air. Good morning.
 
 [00:33:28] Caller 9:  
 Hi, Art.

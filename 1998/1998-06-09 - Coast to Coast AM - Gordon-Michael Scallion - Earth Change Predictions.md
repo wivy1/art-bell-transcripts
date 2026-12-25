@@ -890,8 +890,11 @@ All right, caller.
 [02:06:41] Caller 3:  
 Thank you.
 
-[02:06:42] Art Bell:  
-Thank you. Take care. West of the Rockies, you're on the air with Gordon-Michael Scallion. Hi.
+[02:06:42] Gordon-Michael Scallion:  
+Thank you.
+
+[02:06:43] Art Bell:  
+Take care. West of the Rockies, you're on the air with Gordon-Michael Scallion. Hi.
 
 [02:06:47] Caller 4:  
 Good morning.

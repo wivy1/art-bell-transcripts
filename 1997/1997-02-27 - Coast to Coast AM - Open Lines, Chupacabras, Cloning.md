@@ -325,7 +325,13 @@ All right. Okay.
 Love your show.
 
 [00:36:19] Art Bell:  
-Thank you. Thank you. Bye. Wild card line, you're on the air. Good morning.
+Thank you.
+
+[00:36:19] Caller 5 (James):  
+Thank you.
+
+[00:36:20] Art Bell:  
+Bye. Wild card line, you're on the air. Good morning.
 
 [00:36:25] Caller 6 (Derek):  
 Hey, how you doing?

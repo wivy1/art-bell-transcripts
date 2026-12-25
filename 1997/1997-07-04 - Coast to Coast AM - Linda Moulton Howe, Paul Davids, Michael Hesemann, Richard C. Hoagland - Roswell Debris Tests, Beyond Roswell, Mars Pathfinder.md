@@ -1613,7 +1613,10 @@ Everything else unwinds.
 And so you're looking at a spider web of deception, where they've gotten in deeper and deeper, and now it's literally the point of no return. They can't go back. Those that have been fooling us cannot become honest because they simply have passed the point of no return.
 
 [02:30:37] Art Bell:  
-All right, Wildcard Line, you're on the air with Richard C. Hoagland. Hi.
+All right, Wildcard Line, you're on the air with Richard C. Hoagland.
+
+[02:30:39] Caller 3:  
+Hi.
 
 [02:30:40] Caller 3:  
 Yes, hi. I agree with you, Richard C. Hoagland, 100 percent this reason, I don't think you're really paying as much attention as you should to the deaths. Now it seemed that that happened in England, that they had a real weird stretch of murders of high what physicists in their science project. Back in the 1980s. Right. And these deaths, if you stop and think about it, why would they happen unless they were going to cover up something? And I think that just as this major was it Major Danes can stand right there in front of you and lie, and the majority of people believe him. Let's face it.
@@ -1781,7 +1784,10 @@ But I mean, there is, of course, a political, gigantic political aspect to all t
 No, he was on the phone. Remember, they were going to the auditorium to von Karman to wait for the phone call.
 
 [02:40:34] Art Bell:  
-No, I know, but I mean, he the vice president had to have been in the area because no, no, no, no, he was. Goldin was going to go talk to him on the phone. Okay, Washington. All right, I see. All right, west of the Rockies, you're on the air with Richard C. Hoagland. Hi.
+No, I know, but I mean, he the vice president had to have been in the area because no, no, no, no, he was. Goldin was going to go talk to him on the phone. Okay, Washington. All right, I see. All right, west of the Rockies, you're on the air with Richard C. Hoagland.
+
+[02:40:44] Caller 4:  
+Hi.
 
 [02:40:46] Caller 4:  
 Hi, I got a question for Richard.
@@ -1850,10 +1856,10 @@ In other words, then we will get photographs from a fixed location. You got it.
 No stereo and no digital taking revealed.
 
 [02:43:20] Art Bell:  
-Yep. Well, they think they're going to be able to correct it, but they let's watch it carefully. Well, so we shall. East of the Rockies, you're on the air with Richard Hoagland. Hello.
+Yep. Well, they think they're going to be able to correct it, but they let's watch it carefully. Well, so we shall. East of the Rockies, you're on the air with Richard Hoagland.
 
 [02:43:30] Caller 7:  
-Yes, hello. I have two questions for Richard Hoagland.
+Hello. Yes, hello. I have two questions for Richard Hoagland.
 
 [02:43:33] Art Bell:  
 All right.

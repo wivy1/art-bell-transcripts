@@ -1859,7 +1859,13 @@ Yeah, I mean, and there's been two executive officers in the past two years that
 All right. This nice lady had asked two of her three questions. You're back on, ma'am. You have another one for us?
 
 [02:35:59] Caller 17:  
-Yes, I have one more if you don't mind. Thank you. Thank you. My last question was regarding our freedoms as Americans. We see them slowly dissipating, and especially with this airport thing this week, where they started pulling ordinary Americans out of line. We go through all these searches already, and now they're asking to pat people down. And if you refuse, you're not going to be allowed to fly. My question was: Do you see this getting worse? Us losing our freedoms more, or do you see eventually ordinary Americans just saying enough is enough?
+Yes, I have one more if you don't mind. Thank you.
+
+[02:36:01] Sean David Morton:  
+Thank you.
+
+[02:36:02] Caller 17:  
+My last question was regarding our freedoms as Americans. We see them slowly dissipating, and especially with this airport thing this week, where they started pulling ordinary Americans out of line. We go through all these searches already, and now they're asking to pat people down. And if you refuse, you're not going to be allowed to fly. My question was: Do you see this getting worse? Us losing our freedoms more, or do you see eventually ordinary Americans just saying enough is enough?
 
 [02:36:34] Art Bell:  
 Oh, good, good, good. Number three.

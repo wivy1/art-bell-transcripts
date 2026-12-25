@@ -3490,7 +3490,19 @@ The latest on KFOR is that they have run a film, or excuse me, a story purported
 Okay, and also one more point on the- are we going to get more pictures? I said you see, we're going to have pictures from the Roswell, and so that's good. That's going to be the next issue.
 
 [03:20:24] Art Bell:  
-Yes, sir. Next issue of the newsletter. Great. All right. Thanks a lot. Thank you. I will modem those up to the publisher hours from now. They are remarkable. Absolutely remarkable. West of the Rockies, you're on the air.
+Yes, sir. Next issue of the newsletter.
+
+[03:20:26] Caller 48 (Andrew):  
+Great.
+
+[03:20:26] Art Bell:  
+All right.
+
+[03:20:27] Caller 48 (Andrew):  
+Thanks a lot.
+
+[03:20:27] Art Bell:  
+Thank you. I will modem those up to the publisher hours from now. They are remarkable. Absolutely remarkable. West of the Rockies, you're on the air.
 
 [03:21:27] Caller 49 (Mitch):  
 How are you, Art?
