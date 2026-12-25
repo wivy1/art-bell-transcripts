@@ -5111,7 +5111,13 @@ All right, you're coming along. You're coming along with us.
 Yes, sir. I was on the Hong Kong trip last year too.
 
 [03:21:54] Art Bell:  
-All right, we're looking forward to seeing you. Bye, bye, Art. Take care. West of the Rockies, you're on the air.
+All right, we're looking forward to seeing you.
+
+[03:21:56] Caller 263:  
+Bye, bye, Art.
+
+[03:21:57] Art Bell:  
+Take care. West of the Rockies, you're on the air.
 
 [03:22:00] Caller 264:  
 A while back, guy, you said that everyone has the right to choose to interact and associate with whomever they want.
