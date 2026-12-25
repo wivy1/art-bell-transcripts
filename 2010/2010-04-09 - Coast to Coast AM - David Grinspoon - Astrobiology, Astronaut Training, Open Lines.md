@@ -517,7 +517,7 @@ Well, I've seen a few things in my life that I would classify as UFOs. You know,
 Entity, interesting. Okay.
 
 [01:35:05] David Grinspoon:  
-And one time I was in California when I was much more recently when I was a postdoc and I was on the beach and I don't know. I saw some very strange craft fly overhead that I had never seen photographs of, or seen described, or you know. And it just seemed it seemed like a weird contraption. It didn't necessarily seem alien, but it was something I didn't know what it was. It was you know, it seemed like some sort of a drone contraption.
+And one time I was in California when I was much more recently when I was a postdoc and I was on the beach and I don't know. I saw some very strange craft fly overhead that I had never seen photographs of, or seen described, or you know. And it just seemed like a weird contraption. It didn't necessarily seem alien, but it was something I didn't know what it was. It was you know, it seemed like some sort of a drone contraption.
 
 [01:35:38] Art Bell:  
 A drone contraption. Okay.

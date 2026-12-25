@@ -644,7 +644,7 @@ I'm sure, and I've heard arguments that was a big mistake, and maybe it was, but
 Did the stress testing tell us how sick the banks are?
 
 [01:38:06] Bart Kosko:  
-Yeah, it was supposed to. I never got enough facts on that. I must say I didn't spend all my time looking at it. But I you would hope that it would, but it's not clear, Art.
+Yeah, it was supposed to. I never got enough facts on that. I must say I didn't spend all my time looking at it. But you would hope that it would, but it's not clear, Art.
 
 [01:38:17] Art Bell:  
 No, it's not clear is right. All right, we're at yet another break point here, Professor. Fascinating stuff, no question. So sit tight. From Manila in the Philippines, here in Southeast Asia, on Heroes Day in the Philippines, I'm Art Bell, and of course you're listening to the show that owns the night. This is Coast to Coast AM. Stay right where you are.

@@ -1450,7 +1450,7 @@ Wow! All right, the final one that we've got before we go to open lines again re
 Should be. It looks like a long one, and it should be very interesting. Tell me about it, Brendan.
 
 [01:54:35] Brendan Cook:  
-Yeah, this one. It's again in the same house, and this was this one freaked me out. I did not like this. What you're going to hear is, and again, I'm the only one in the house. You're going to hear footsteps coming from upstairs. The it's a two level house. I was on the bottom, and then there's an upstairs area. This house was probably, what, 120 years old, Barb, somewhere around there?
+Yeah, this one. It's again in the same house, and this one freaked me out. I did not like this. What you're going to hear is, and again, I'm the only one in the house. You're going to hear footsteps coming from upstairs. It's a two level house. I was on the bottom, and then there's an upstairs area. This house was probably, what, 120 years old, Barb, somewhere around there?
 
 [01:54:58] Barbara McBeath:  
 Yeah, and it's very small.
