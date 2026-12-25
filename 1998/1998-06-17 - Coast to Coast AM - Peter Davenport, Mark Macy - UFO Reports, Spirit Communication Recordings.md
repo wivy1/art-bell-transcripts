@@ -2183,7 +2183,13 @@ And he, what was telepathically for the first time in my life was experiencing t
 All right, we appreciate the call, sir. Thank you. Somebody in contact with an entity. We've got a link up now, so those of you who are used to going to my website can now do so and simply scroll down to the guest area and the name Mark Macy, and click on the link there, and you will go over and be able to do some more reading on the subject.
 
 [03:27:07] Mark Macy:  
-Yeah, we also have an 800 number if people wanted to. Oh, you do get some of our books and things like that.
+Yeah, we also have an 800 number if people wanted to
+
+[03:27:10] Art Bell:  
+Oh, you do?
+
+[03:27:11] Mark Macy:  
+get some of our books and things like that.
 
 [03:27:14] Art Bell:  
 All right, 1-800.
@@ -2192,10 +2198,16 @@ All right, 1-800.
 It's actually 888.
 
 [03:27:17] Art Bell:  
-Oh, 888-564.
+Oh, 888.
 
-[03:27:20] Mark Macy:  
-Right. 7540.
+[03:27:18] Mark Macy:  
+564.
+
+[03:27:20] Art Bell:  
+Right.
+
+[03:27:21] Mark Macy:  
+7540.
 
 [03:27:23] Art Bell:  
 7540\.

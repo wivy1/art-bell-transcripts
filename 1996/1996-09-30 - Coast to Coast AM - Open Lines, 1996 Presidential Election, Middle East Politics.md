@@ -2970,7 +2970,7 @@ I might just see what my Levitron will do, so I can show it to my brother up in 
 It'll levitate, is what it'll do.
 
 [02:42:44] Caller 43 (Ed):  
-And one of the things that I wanted to mention too, I definitely agree with Richard Oakland that I think that's going to be an exciting experience. And I thought that Graham was off off base by trying to wait for the United Nations to go in there.
+And one of the things that I wanted to mention too, I definitely agree with Richard Hoagland that I think that's going to be an exciting experience. And I thought that Graham was off off base by trying to wait for the United Nations to go in there.
 
 [02:43:00] Art Bell:  
 Well, you know, I think that he reconsidered his position because I guess you heard my announcement, didn't you?

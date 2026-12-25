@@ -371,7 +371,7 @@ Well, that's what I was going to ask. Is this really such a spiffy idea?
 I don't know if it is or not, but I do know this: it's going to happen as sure as you're breathing air, and it's inevitable, and you will not stop it. It's already on a cannonball roll, and it's just a matter of time.
 
 [00:32:34] Art Bell:  
-Yeah. Well, the air you just talked about, though, is getting marginal in a lot of places, and if there was a logical artificial intelligence, and I've had this conversation with other people, it might logically, eventually. As a matter of fact, I talked to Charles Osman, who believes there will be AI first, probably in effect, born on the internet.
+Yeah. Well, the air you just talked about, though, is getting marginal in a lot of places, and if there was a logical artificial intelligence, and I've had this conversation with other people, it might logically, eventually. As a matter of fact, I talked to Charles Ostman, who believes there will be AI first, probably in effect, born on the internet.
 
 [00:32:55] David Adair:  
 It's possible. I think it's more. It's going to originate out of either the big academia labs like Georgia Tech, where I live, where they're working on the computers for its Star Wars systems,

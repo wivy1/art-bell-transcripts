@@ -1039,13 +1039,13 @@ And that it is in the process now of shifting.
 Yes.
 
 [01:11:22] Art Bell:  
-And is that is that similar to
+And is that is that similar to what?
 
 [01:11:25] Larry Wilson:  
-What? Yes. Well, this is what the this is what
+Yes. Well, this is what the this is what the-
 
 [01:11:27] Art Bell:  
-The. It drives me nuts.
+It drives me nuts.
 
 [01:11:28] Larry Wilson:  
 The seismologists have concluded as a result, and and they have evidence of it now. The first earthquake in recorded history that has moved the entire hemisphere happened last year. It happened down in Colombia, South America. It was about four hundred and fifty miles deep, and it was felt all the way into Canada.

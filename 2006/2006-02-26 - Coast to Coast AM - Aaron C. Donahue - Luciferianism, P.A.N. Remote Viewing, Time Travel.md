@@ -1078,7 +1078,7 @@ Hardcore.
 [01:24:19] Aaron C. Donahue:  
 Yes. And so anyone that messes with us tries to steal from us, or we use black magic to defend ourselves rightfully. If you use black magic on a righteous person, it won't work. Actually, there are mushrooms out there, or collateral damage.
 
-[01:24:35] Unknown Speaker 1:  
+[01:24:35] Art Bell:  
 Yes.
 
 [01:24:35] Aaron C. Donahue:  
@@ -1249,8 +1249,8 @@ You know, it is interesting. I had Father Malachi Martin on. He had great reserv
 [01:37:04] Aaron C. Donahue:  
 Yes, most people believe that they're programmed to believe demonic possession is this thing where you spit and your head spins backwards. You do horrible things. Crucifixes. That's incorrect.
 
-[01:37:13] Unknown Speaker 2:  
-Yeah,
+[01:37:13] Art Bell:  
+Yeah.
 
 [01:37:13] Aaron C. Donahue:  
 That's Hollywood. That's wrong. Demonic possession is very, very subtle. In fact, one third of the human race right now is being possessed and being integrated. These spirit forces are learning to use the nervous systems of one third of the human race.
@@ -1486,11 +1486,8 @@ No such thing as fate, Art. It's all about choices, and we have to take responsi
 [01:53:12] Art Bell:  
 All right. David from Rio Rancho, you know, I get these little computer blasts as we go on. Says, "Hey, Art, listen carefully to your guest. He's attempting to use mind manipulation techniques to assert himself on the audience, or even you, Art. Be careful." Well, duh, David. Yes, I'm very well aware of that. As I hear it, I know what he's trying to do, and he knows what he's trying to do. And would you really expect anything less? Welcome back, Aaron.
 
-[01:53:39] Unknown Speaker 3:  
-Welcome,
-
-[01:53:40] Aaron C. Donahue:  
-NLP. It's no secret that I do employ the use of neuro-linguistic programming and other technologies.
+[01:53:39] Aaron C. Donahue:  
+Welcome. NLP. It's no secret that I do employ the use of neuro-linguistic programming and other technologies.
 
 [01:53:48] Art Bell:  
 All right, the audience, of course, at this point in the show, generally gets to ask somebody like yourself a question. Now, this should be an interesting experience for you, Aaron. What do you expect?
@@ -1960,7 +1957,7 @@ Okay. East of the Rockies, you're on the air with Aaron Donahue.
 [02:19:10] Caller 17 (Kevin):  
 Good good evening, Art. I met met you in New York, and I'm. My name is Kevin, and I hear you on 1110 WBT, and wonderful guest, Mr. Donahue. Two questions for you.
 
-[02:19:19] Unknown Speaker 4:  
+[02:19:19] Aaron C. Donahue:  
 Sure.
 
 [02:19:20] Caller 17 (Kevin):  
@@ -2114,10 +2111,7 @@ Oh well, I'll tell you. Originally, they were born-again Christians, and hidden 
 So you you you reprogrammed your born-again Christian parents in five minutes.
 
 [02:24:12] Aaron C. Donahue:  
-I can do it to anyone in five minutes.
-
-[02:24:14] Unknown Speaker 5:  
-Yes.
+I can do it to anyone in five minutes. Yes.
 
 [02:24:15] Art Bell:  
 We have five minutes.

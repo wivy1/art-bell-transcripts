@@ -1946,16 +1946,10 @@ Yeah, I know that. So, so answer the question: Why? Why not here?
 The question is, or the problem, I think, is that the and this goes again with my philosophy about what the overall purpose of this, these government controllers is? They have a target here that they want to paint black, and that's the conservative, right-wing, fundamentalist Christians. They're reserving terrorism here for the kind they manufacture in the name of the right wing, and that's why they're telling the other leftist terrorists outside the U.S. to stay off. Remember, those leftist terrorists are still controlled by Soviet bloc and other governments that are feeding them all their supplies, so they are beholden to them. There's only one reason why they're not coming here, and that's because someone who's controlling them saying this is off limits, and the rest of the world is not off limits. They're able to carry out terrorism against Israel and against our embassies in Africa, but I'm convinced that all of the infiltration the government agents are doing with provocative agents, attempting to get right-wing individuals to do terrorist acts here, means that they want to make sure that Americans focus on right-wing terrorism and not leftist terrorism.
 
 [02:25:54] Art Bell:  
-Fascinating. All right, a lot of people are going to be bugging me about how to get your book, so let's give them that number one more time. Your publisher's number is 1-800-2
+Fascinating. All right, a lot of people are going to be bugging me about how to get your book, so let's give them that number one more time. Your publisher's number is 1-800.
 
 [02:26:05] Joel Skousen:  
-92
-
-[02:26:07] Art Bell:  
-28
-
-[02:26:08] Joel Skousen:  
-31
+292-2831.
 
 [02:26:09] Art Bell:  
 2831\. The title of your book is

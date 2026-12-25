@@ -589,22 +589,28 @@ Well, I don't know if it was that wonderful. I don't have your biography here, s
 Okay, I'm an old military person. I joined the Air Force early at 17. I've always been interested in things that flew. So I became a crew chief on the Lockheed U-2 when I was 18 years old. I crewed the U-2, flew a lot of missions. We supported a lot of missions over Russia at the time.
 
 [00:50:28] Art Bell:  
-You crewed the U-2. Oh yeah. What does that mean? You that
+You crewed the U-2.
+
+[00:50:30] Albert Taylor:  
+Oh yeah.
+
+[00:50:30] Art Bell:  
+What does that mean? You-
 
 [00:50:31] Albert Taylor:  
-means I was responsible for everything that had to do with making that plane available for the pilot when he arrived, and for it to support its mission, and then when it returned for it to be back in service as quickly as possible.
+That means I was responsible for everything that had to do with making that plane available for the pilot when he arrived, and for it to support its mission, and then when it returned for it to be back in service as quickly as possible.
 
 [00:50:45] Art Bell:  
-Did you? You crew
+Did you? You-
 
 [00:50:46] Albert Taylor:  
-chief.
+Crew chief. Crew chief.
 
 [00:50:47] Art Bell:  
-Crew chief. You didn't crew Francis Gary Powers' airplane. Oh
+You didn't crew Francis Gary Powers' airplane.
 
 [00:50:51] Albert Taylor:  
-God! All right, I'm not that old. I worked Francis Gary Powers. He flew in an A model U-2. An A model. I worked on the R models, which is a lot later generation, and the C models, which was we. I didn't. I did that in the late seventies.
+Oh God! All right, I'm not that old. I worked Francis Gary Powers. He flew in an A model U-2. An A model. I worked on the R models, which is a lot later generation, and the C models, which was we. I didn't. I did that in the late seventies.
 
 [00:51:06] Art Bell:  
 Okay.
@@ -616,10 +622,10 @@ And my experience with the U-2s, I quit. I got out. Of course, I went to college
 Skunk Works.
 
 [00:51:21] Albert Taylor:  
-That was a wonderful experience. That was back in the late seventies. I couldn't tell anybody about it. And
+That was a wonderful experience. That was back in the late seventies. I couldn't tell anybody about it.
 
 [00:51:27] Art Bell:  
-you were working on the F-117.
+And you were working on the F-117.
 
 [00:51:28] Albert Taylor:  
 Oh yeah,
@@ -640,10 +646,10 @@ I worked in the avionics bay is kind of-it's called an E-bay-and I had to do wit
 Wow! I say again, pretty neat. Well, I've heard a number of things about, of course, the F-117. I guess is effective from a stealthy point of view, but I've heard a lot of things about the B two, which uses essentially the same technology, and I'm told that a lot of older radars, they see B B two's just fine. Is that true?
 
 [00:52:31] Albert Taylor:  
-I would say probably no. It's not true. It's
+I would say probably no. It's not true.
 
 [00:52:34] Art Bell:  
-not true.
+It's not true.
 
 [00:52:35] Albert Taylor:  
 The radar, the cross section and the signature of the B two, I think, is that of a hummingbird or smaller.
@@ -655,10 +661,10 @@ Really?
 Oh yeah, definitely. It's extremely tiny.
 
 [00:52:45] Art Bell:  
-Well, that must be some giant urban myth floating
+Well, that must be some giant urban myth floating around.
 
 [00:52:47] Albert Taylor:  
-around. Yeah, oh, definitely. And the cross section of the stealth fighter, I think, I can't remember exactly, but it's not very large. I mean, maybe like a big seagull or a toaster or something, but it's not very large at all.
+Yeah, oh, definitely. And the cross section of the stealth fighter, I think, I can't remember exactly, but it's not very large. I mean, maybe like a big seagull or a toaster or something, but it's not very large at all.
 
 [00:52:58] Art Bell:  
 As big as a seagull or a toaster?
@@ -667,10 +673,10 @@ As big as a seagull or a toaster?
 Yeah, not very large at all.
 
 [00:53:01] Art Bell:  
-That's like not being
+That's like not being there at all.
 
 [00:53:02] Albert Taylor:  
-there at all. Now think about this. Now with that small of a signature, and then you use electronic warfare; you pretty much can't tell what's going on. That's why these stealth fighters were able to go into Iraq and target their their targets, destroy them, and and leave before the Iraqis even had a chance to fire at them.
+Now think about this. Now with that small of a signature, and then you use electronic warfare; you pretty much can't tell what's going on. That's why these stealth fighters were able to go into Iraq and target their their targets, destroy them, and and leave before the Iraqis even had a chance to fire at them.
 
 [00:53:22] Art Bell:  
 Sure.
@@ -694,13 +700,13 @@ late seventies, and yeah, late seventies.
 Well, if they were doing that then, then what do you think they're doing now?
 
 [00:53:45] Albert Taylor:  
-Oh, oh, Art, incredible things. Back when I was on the stealth program, we knew we were forty years into the future for anybody else, any other countries, countries to even develop the technology, and that was in the sense meaning
+Oh, oh, Art, incredible things. Back when I was on the stealth program, we knew we were forty years into the future for anybody else, any other countries, countries to even develop the technology, and that was in the sense-
 
 [00:53:59] Art Bell:  
-what you were working on. Yes,
+Meaning what you were working on.
 
 [00:54:00] Albert Taylor:  
-exactly. So we had a vehicle that was 40 years and more advanced than any of anyone else.
+Yes, exactly. So we had a vehicle that was 40 years and more advanced than any of anyone else.
 
 [00:54:07] Art Bell:  
 So do you think that we are now 40 years?
@@ -826,10 +832,10 @@ Yeah, I still wonder that.
 Hardcore aeronautics and all the interesting stuff you were doing to out of body experiences.
 
 [00:58:59] Albert Taylor:  
-Right, and you know, I that's the thing. I planned my career, my my aerospace
+Right, and you know, I that's the thing. I planned my career, my my aerospace career.
 
 [00:59:06] Art Bell:  
-career. The only commonality is flying.
+The only commonality is flying.
 
 [00:59:10] Albert Taylor:  
 Yes,
@@ -844,25 +850,37 @@ And the flying was in me since I've been five years old because I've been flying
 You were in SDI.
 
 [00:59:36] Albert Taylor:  
-Oh yeah, definitely, definitely. That was so much fun. It was so great working on things that I never dreamed we had that kind of technology. Well, then
+Oh yeah, definitely, definitely. That was so much fun. It was so great working on things that I never dreamed we had that kind of technology.
 
 [00:59:46] Art Bell:  
-again, then again, I mean, my whole audience would like to know, obviously, if we could do that, then what are we doing
+Well, then again, then again, I mean, my whole audience would like to know, obviously, if we could do that, then what are we doing now?
 
 [00:59:54] Albert Taylor:  
-now? And that's you know the sky's the limit now. I mean that's very true because I worked on SDI back in the late eighties or in the mid eighties.
+And that's you know the sky's the limit now. I mean that's very true because I worked on SDI back in the late eighties or in the mid eighties.
 
 [01:00:05] Art Bell:  
-Yes, I know that was
+Yes, I know.
 
 [01:00:06] Albert Taylor:  
-you know what fifteen years ago. That's right. You know, believe me, our technology when we when what's really interesting about technology is you can you can refine a certain configuration as much as you possibly can, like a transistor kind of thing, and then all of a sudden there's a breakthrough, and that breakthrough kicks you into a whole new ball game where everything you worked on previous to then becomes obsolete, which you well know. Well, in the last fifteen years, I would imagine we've had a lot of breakthroughs, a lot of them, and a lot of them we probably won't hear about for the next forty to fifty years, at least. Can
+That was you know what fifteen years ago.
+
+[01:00:09] Art Bell:  
+That's right.
+
+[01:00:10] Albert Taylor:  
+You know, believe me, our technology when we when what's really interesting about technology is you can you can refine a certain configuration as much as you possibly can, like a transistor kind of thing, and then all of a sudden there's a breakthrough, and that breakthrough kicks you into a whole new ball game where everything you worked on previous to then becomes obsolete, which you well know. Well, in the last fifteen years, I would imagine we've had a lot of breakthroughs, a lot of them, and a lot of them we probably won't hear about for the next forty to fifty years, at least.
 
 [01:00:47] Art Bell:  
-you are you constricted from talking about any more detail?
+Can you are you constricted from talking about any more detail?
 
 [01:00:56] Albert Taylor:  
-I can talk about SDIs to a certain degree. Of course, I did have to sign something, you know, and I am I have to I will be responsible for the rest of my life, I guess, for what they've allowed me to see and share and work on. But yeah, I can talk about some of the things. I was an engineer on the. I can talk about now because it's been in Popular Mechanics, I think, on boost surveillance and tracking system satellite. What is it again? This is called boost surveillance and tracking system.
+I can talk about SDIs to a certain degree. Of course, I did have to sign something, you know, and I am I have to I will be responsible for the rest of my life, I guess, for what they've allowed me to see and share and work on. But yeah, I can talk about some of the things. I was an engineer on the. I can talk about now because it's been in Popular Mechanics, I think, on boost surveillance and tracking system satellite.
+
+[01:01:23] Art Bell:  
+What is it again?
+
+[01:01:24] Albert Taylor:  
+This is called boost surveillance and tracking system.
 
 [01:01:26] Art Bell:  
 In other words, detecting ICBMs in the boost phase of
@@ -871,10 +889,10 @@ In other words, detecting ICBMs in the boost phase of
 during the launch phase.
 
 [01:01:33] Art Bell:  
-Yeah. And
+Yeah.
 
 [01:01:34] Albert Taylor:  
-what it would do is it would develop a profile based on what it observed.
+And what it would do is it would develop a profile based on what it observed.
 
 [01:01:40] Art Bell:  
 Right.
@@ -913,10 +931,10 @@ Well then, okay. Well, if we have things that could mow the lawn from orbit, geo
 Right.
 
 [01:02:28] Art Bell:  
-Then you could really easily make say. Offensive
+Then you could really easily make say.
 
 [01:02:34] Albert Taylor:  
-weapon.
+Offensive weapon.
 
 [01:02:35] Art Bell:  
 No. No, I was going to say crop circle. You mow the lawn.
@@ -973,10 +991,10 @@ Right, but what I would really like to hear about is what could be done. You sai
 Well, well, no. I think it would probably be fairly wide, maybe approximately five feet or more.
 
 [01:06:16] Art Bell:  
-That's pretty. It would probably
+That's pretty.
 
 [01:06:18] Albert Taylor:  
-vaporize whatever it touched.
+It would probably vaporize whatever it touched.
 
 [01:06:20] Art Bell:  
 Vaporize.
@@ -1000,16 +1018,16 @@ I'm going to fax it to you.
 You have a drawing of one of these.
 
 [01:06:49] Albert Taylor:  
-Oh yeah. Oh yeah. Definitely. And I'm going to fax it to you. I got to dig through my stuff though, but I'll
+Oh yeah. Oh yeah. Definitely. And I'm going to fax it to you. I got to dig through my stuff though, but I'll definitely.
 
 [01:06:54] Art Bell:  
-definitely. Is this your your drawing?
+Is this your your drawing?
 
 [01:06:56] Albert Taylor:  
-No, no, it's not my drawing. It's
+No, no, it's not my drawing.
 
 [01:06:57] Art Bell:  
-not your drawing.
+It's not your drawing.
 
 [01:06:58] Albert Taylor:  
 No, not my drawing. But it is a drawing of a particle beam satellite, a weapon for that. And it's only the reason I can send it to you because it was a what do you call a proposal. It wasn't actually developed and I mean actually you know put into orbit, so it was one of many designs. So I at least at least doesn't really reveal very much.
@@ -1033,10 +1051,10 @@ I live close enough, Albert, to be able to listen to them on my scanner.
 Oh, awesome!
 
 [01:08:01] Art Bell:  
-Not that you hear anything, especially you hear the security people and stuff like that. But I mean, I can, I can, and then you can hear some odd signals that you don't know what are. But a lot of the output of your production, your work, was tested right over here, wasn't
+Not that you hear anything, especially you hear the security people and stuff like that. But I mean, I can, I can, and then you can hear some odd signals that you don't know what are. But a lot of the output of your production, your work, was tested right over here, wasn't it?
 
 [01:08:19] Albert Taylor:  
-it? probably there and a few other places. Yes.
+Probably there and a few other places. Yes.
 
 [01:08:24] Art Bell:  
 How many? Somebody sent me email the other day, or a fax, or something, and said, " You know, it's called Area 51. Is it reasonable to ask where and if there are 50 other areas?"
@@ -1045,10 +1063,10 @@ How many? Somebody sent me email the other day, or a fax, or something, and said
 Fifty.
 
 [01:08:39] Art Bell:  
-Well, I mean, if if we've got Area 51, how did it get
+Well, I mean, if if we've got Area 51, how did it get to be Area 51?
 
 [01:08:42] Albert Taylor:  
-to be Area 51? Well, you mean the
+Well, you mean the
 
 [01:08:44] Art Bell:  
 Well, yeah. I mean, there must be an Area 50 and Area 49?

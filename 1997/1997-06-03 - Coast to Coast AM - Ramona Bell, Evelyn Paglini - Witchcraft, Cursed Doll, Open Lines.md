@@ -911,10 +911,10 @@ have you been? You know, do you from time to time drive around? I mean, where ca
 Well, I'm at home, and
 
 [01:30:53] Art Bell:  
-well, no, I know that. I but
+well, no, I know that. I-
 
 [01:30:54] Caller 8 (Michelle):  
-yeah, when you drive around, when you ride around, you can hear it pretty much all over.
+But yeah, when you drive around, when you ride around, you can hear it pretty much all over.
 
 [01:30:58] Art Bell:  
 Pretty much all over.
@@ -923,10 +923,10 @@ Pretty much all over.
 Yeah.
 
 [01:31:00] Art Bell:  
-Okay, that's cool. Well, then that's a good station to be on. Big one, fifty thousand. Oh yeah,
+Okay, that's cool. Well, then that's a good station to be on. Big one, fifty thousand watts.
 
 [01:31:04] Caller 8 (Michelle):  
-it's great. It's coming in nice and clear, and I'm really happy that you know because I knew that you were saying that you were gonna possibly be on that station, and I was just waiting for that moment because every other channel fades out when you're listening to—
+Oh yeah, it's great. It's coming in nice and clear, and I'm really happy that you know because I knew that you were saying that you were gonna possibly be on that station, and I was just waiting for that moment because every other channel fades out when you're listening to—
 
 [01:31:20] Art Bell:  
 How do you think the people of Orlando will react to this program?
@@ -1028,10 +1028,10 @@ I think it would be great.
 Everybody. Somebody, some somebody who's suffering all night with repeats or boring crap, and tell them to give us a call.
 
 [01:34:24] Caller 9:  
-Okay, okay. Can I give them the same number that I called here? No,
+Okay, okay. Can I give them the same number that I called here?
 
 [01:34:28] Art Bell:  
-no, no, no, no, no, no, no.
+No, no, no, no, no, no, no, no.
 
 [01:34:30] Caller 9:  
 How do I have them call you?
@@ -1058,10 +1058,10 @@ Okay.
 God, I hope that's right. I'm sure it is. I'm sure it is. I think I gave you the right number. So, for that kind of deal, you know, where you're trying to get the program on, 1-541-664-8829.
 
 [01:35:04] Caller 9:  
-Right. Yeah. Because, like I say, I sit there and I try to listen in on what's going on because I'm really interested in some of the things that my father tells me about is going on the show and. And
+Right. Yeah. Because, like I say, I sit there and I try to listen in on what's going on because I'm really interested in some of the things that my father tells me about is going on the show and-
 
 [01:35:13] Art Bell:  
-it always fades out at the wrong time, huh?
+And it always fades out at the wrong time, huh?
 
 [01:35:15] Caller 9:  
 Oh yeah, yeah, it does. Yeah, it definitely does.
@@ -1082,13 +1082,13 @@ Yeah, it does. It really does. Every once in a while, it's it's taken me three w
 Well, I'm glad you did, my friend, and good luck. Maybe we'll be coming to Pensacola soon.
 
 [01:35:40] Caller 9:  
-Hopefully,
+Hopefully.
 
 [01:35:41] Art Bell:  
-I'll call
+All right.
 
 [01:35:41] Caller 9:  
-and I'll try to do my best to see if I can get him to call.
+I'll call and I'll try to do my best to see if I can get him to call.
 
 [01:35:44] Art Bell:  
 All right, take care. He got so that was Florida, but technically that that wasn't a WWNZ person. East of the Rockies, you're on the air. Hello.
@@ -1118,16 +1118,16 @@ No. Well,
 now I'm holding. Now, see, now you're not listening because I'm holding this line open for WWNZ people in Orlando, Florida.
 
 [01:36:15] Caller 10:  
-Oh, gee, I'm sorry. Oh,
+Oh, gee, I'm sorry. I'm sorry.
 
 [01:36:16] Art Bell:  
-it's all right. No,
+Oh, it's all right.
 
 [01:36:18] Caller 10:  
-no,
+Well-
 
 [01:36:18] Art Bell:  
-I've I've got to leave the line. Call me after the hour. Thank you. See, that's that's hard to hold a line open when you've got so many affiliates. Now it really is hard to do, but I try. "Art, yes, I was able to see about four different shots of Ramona, but I was not able to see the cover of your book. There was a server error at the time. I guess everybody tried to see it at the same time. The camera's great idea. Hope you keep doing it." Bruce in Denver. All right, Bruce. I will hold up Mike the copy of my book again for you, okay? And hopefully this time you'll get it in good shape. Let's see. It's about to snap a picture here, so I will try and hold it up, and we'll see if you can get it. Two, one, zero, and it snaps and sends the picture. And I'll try and do that a couple more times. East of the Rockies, you're on the air. Good morning.
+No, no, I've I've got to leave the line. Call me after the hour. Thank you. See, that's that's hard to hold a line open when you've got so many affiliates. Now it really is hard to do, but I try. "Art, yes, I was able to see about four different shots of Ramona, but I was not able to see the cover of your book. There was a server error at the time. I guess everybody tried to see it at the same time. The camera's great idea. Hope you keep doing it." Bruce in Denver. All right, Bruce. I will hold up Mike the copy of my book again for you, okay? And hopefully this time you'll get it in good shape. Let's see. It's about to snap a picture here, so I will try and hold it up, and we'll see if you can get it. Two, one, zero, and it snaps and sends the picture. And I'll try and do that a couple more times. East of the Rockies, you're on the air. Good morning.
 
 [01:37:19] Caller 11:  
 Yes, hi. Good morning. Hi. I'm calling about your new radio show for the Orlando area.

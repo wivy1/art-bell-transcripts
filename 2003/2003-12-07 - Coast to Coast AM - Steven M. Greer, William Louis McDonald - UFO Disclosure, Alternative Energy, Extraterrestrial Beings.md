@@ -1718,7 +1718,13 @@ Actually, I have a question. I was wondering, as far as abductees are concerned.
 All right. With regard to
 
 [02:48:09] William Louis McDonald:  
-They follow family lineages, Art. Yes. Everybody's research suggests that the vast majority of abductions are bloodlines, multiple generation bloodlines, parents, grandparents, and children, and with occasional arbitrary grabs. Also, the evidence seems to suggest that people in places like Mexico, Brazil, Latin America, Malaysia, the mixed heritage persons, which are technically the deeper end of the gene pool, are the ones that are getting grabbed more than folks that are closer to being 100%, or well, nobody's 100%.
+They follow family lineages, Art.
+
+[02:48:11] Art Bell:  
+Yes.
+
+[02:48:11] William Louis McDonald:  
+Everybody's research suggests that the vast majority of abductions are bloodlines, multiple generation bloodlines, parents, grandparents, and children, and with occasional arbitrary grabs. Also, the evidence seems to suggest that people in places like Mexico, Brazil, Latin America, Malaysia, the mixed heritage persons, which are technically the deeper end of the gene pool, are the ones that are getting grabbed more than folks that are closer to being 100%, or well, nobody's 100%.
 
 [02:48:48] Art Bell:  
 Listen, Bill, we're at the end of the program.

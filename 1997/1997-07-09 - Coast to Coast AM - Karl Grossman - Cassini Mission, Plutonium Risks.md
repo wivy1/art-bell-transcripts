@@ -632,13 +632,7 @@ Area code 702.
 Uh huh.
 
 [01:09:36] Art Bell:  
-Seven two seven eight four
-
-[01:09:38] Caller 3 (Chris):  
-Nine
-
-[01:09:39] Art Bell:  
-Nine.
+727-8499.
 
 [01:09:41] Caller 3 (Chris):  
 702-727-8499.
@@ -1388,13 +1382,13 @@ Okay, it is. Are you ready?
 Yes.
 
 [01:51:44] Art Bell:  
-Area code seven o two seven eight four
+Area code 702.
 
-[01:51:49] Caller 13 (Chris):  
-Nine
+[01:51:46] Caller 13 (Chris):  
+Uh huh.
 
-[01:51:50] Art Bell:  
-Nine
+[01:51:47] Art Bell:  
+727-8499.
 
 [01:51:51] Caller 13 (Chris):  
 702-727-8499.

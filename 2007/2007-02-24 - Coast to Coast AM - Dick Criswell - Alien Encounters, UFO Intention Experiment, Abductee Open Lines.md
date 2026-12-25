@@ -941,7 +941,7 @@ Go right ahead.
 Okay. It is 3, 317 area code, 796-7530, and they can reach me that way.
 
 [01:14:29] Art Bell:  
-Oh, by all means, give that again. 317-79
+Oh, by all means, give that again. 317-796.
 
 [01:14:32] Dick Criswell:  
 6-7530.

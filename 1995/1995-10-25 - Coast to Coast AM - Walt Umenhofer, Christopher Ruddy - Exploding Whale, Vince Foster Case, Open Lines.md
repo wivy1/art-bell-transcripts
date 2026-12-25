@@ -1431,7 +1431,13 @@ And I know this is going to be seen as Art Bell or Chris Ruddy or both, you know
 No, it's not about that at all. I understand it's not about that at all. But but we, you know, we as unpleasant and as distasteful as it is, if it is something that needs to be dealt with, it is something that needs to be dealt with.
 
 [01:55:08] Art Bell:  
-Well, Americans have got to sit down and have a conversation. I think after something like this, with themselves, and say, are we still Americans, really? Do we are we still the country we once were? Do we still pursue the truth, or do we not care anymore? Yeah. And I guess we'll find out by finding out how many people call up the Associated Press at area code two o two seven seven six ninety four hundred and demand they give this the attention, the attention it deserves. That's all. That's all anybody's asking right now.
+Well, Americans have got to sit down and have a conversation. I think after something like this, with themselves, and say, are we still Americans, really? Do we are we still the country we once were? Do we still pursue the truth, or do we not care anymore?
+
+[01:55:28] Caller 14:  
+Yeah.
+
+[01:55:28] Art Bell:  
+And I guess we'll find out by finding out how many people call up the Associated Press at area code two o two seven seven six ninety four hundred and demand they give this the attention, the attention it deserves. That's all. That's all anybody's asking right now.
 
 [01:55:50] Caller 14:  
 You're doing a good job, Art.

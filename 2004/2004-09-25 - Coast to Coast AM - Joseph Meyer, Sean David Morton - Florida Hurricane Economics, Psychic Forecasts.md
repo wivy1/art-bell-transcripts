@@ -903,10 +903,7 @@ Well, it sure is one I didn't know about. I didn't know we'd been knocked off ou
 Well, when they printed it in most of the major newspapers, it was just one of those concepts that was too big for people to kind of handle. What the RAND Corporation found, and this is what I think you find the most interesting, is that when they built this huge and you know in the think tank right on in Santa Monica, you know, right off the 10 freeway there, they built this huge scale model of the planet that had the magnetic fields and magma and the whole thing. And what happened was is that when true north and magnetic north met, they actually found that their model of the Earth actually wobbled over on its side, approximately 60% of the time. The other 40% of the time, the north-south magnetic poles flipped. In other words, the whole model didn't flip over, but the north-south magnetic poles actually flipped.
 
 [01:01:51] Art Bell:  
-Right.
-
-[01:01:51] Unknown Speaker 1:  
-Right.
+Right. Right.
 
 [01:01:51] Sean David Morton:  
 And that was in forty percent of that. Now, the military was considering keeping all this top secret. Look magazine got a hold of it. It then appeared in a number of magazines across the United States, and it was just one of those things that was like at first they thought they had to classify it, but people just kind of felt, oh well, you know, if the Earth's going to flip over, what can I really do about it? And it was just one of those things that was just too big for them. But the biggest thing they were worried about, and this was the most interesting thing in their projections, was is that between approximately 2005 and 2012, that the space between the poles, in other words, it would move slowly at first, five, ten miles per year, they felt, and then it would begin to increase, fifteen, twenty, twenty-five, thirty, get faster and faster and faster. And their projected time frame for massive weather occurrences, winds, and this possible electromagnetic pole shift, possible complete polar shift, was between the years of 2012 and approximately 2014. And if you actually look at the Great Pyramid of Giza, and we're going to talk hopefully a lot about that tonight, the Great Pyramid of Giza, of course, the ending of the Mayan calendar, December 21st of 2012. You look at all of these social, political, economic, and geologic cycles that are all coming to a head. They all seem to come to a head once again in that same time frame of 2012 to approximately 2014 or so, which was when, as I said back in the 60s, when the military was projecting that there may be this, you know, that there may be this massive polar flip, and this would be preceded by all kinds of, you know, horrifically freak weather.
@@ -1206,7 +1203,7 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 [01:28:59] Art Bell:  
 Music has great power, and I use it to set the mood. Actually, for myself, my guest is a very controversial psychic. You know him well, Sean David Morton, controversial psychic. I think that's probably a good name. If a psychic is right a lot of times, or even most of the times. They get to be very controversial, and they sure get enemies. But that's the nature of that job. You don't do that job without getting a lot of enemies, and Sean has them. However, on the other side of the coin, from my mouth, you hear this. He's had a lot of things that he's flat hit dead on. So there's that side of it too, and that's I guess what makes him so controversial. He'll be right back.
 
-[01:29:48] Unknown Speaker 2:  
+[01:29:48] Unknown Speaker 1:  
 Hey.
 
 [01:30:07] Art Bell:  
@@ -1963,13 +1960,25 @@ Right,
 Sean, anything on that?
 
 [02:46:24] Sean David Morton:  
-Absolutely, and a couple things too. If you're in Michigan, I'm actually going to be in Farmington, Michigan, for the Farmington Funny Film Festival up there, my movie that I wrote and directed, my comedy Joe Killionaire, is going to be showing there, and also in Erie, Pennsylvania, on October eighth, and then Farmington, the Farmington Film Festival on the ninth. So I'm actually going to be in that area,
+Absolutely, and a couple things too. If you're in Michigan, I'm actually going to be in Farmington, Michigan, for the Farmington Funny Film Festival up there, my movie that I wrote and directed, my comedy Joe Killionaire, is going to be showing there, and also in Erie, Pennsylvania, on October eighth, and then Farmington, the Farmington Film Festival on the ninth.
 
-[02:46:44] Unknown Speaker 3:  
-Right?
+[02:46:43] Art Bell:  
+Okay.
+
+[02:46:43] Sean David Morton:  
+So I'm actually going to be in that area.
+
+[02:46:44] Art Bell:  
+All right.
 
 [02:46:45] Sean David Morton:  
-Specifically, the New Madrid Fault. This is where I think that even though this is where I think the Bible code is very very interesting, and I know that's come under a lot of fire recently, but the best Bible codes that we've managed to find using the Unlocking the Bible Codes CD-ROM that we have on the Delphi Associates website is when we actually put in an event like New Madrid Fault, USA, and put that code into the Bible code itself. And the best codes that we found have been codes that have repeating years. In other words, if it's predicted it happening in the past, and then we get an event in the future. Those are the best codes. So, for example, we put in New Madrid Fault, USA, and we actually got the year 1811, which was actually when the New Madrid Fault went the last time, and actually there were a couple of quakes. Actually, 1811, and
+Specifically, the New Madrid Fault.
+
+[02:46:46] Art Bell:  
+Yes.
+
+[02:46:46] Sean David Morton:  
+This is where I think that even though this is where I think the Bible code is very very interesting, and I know that's come under a lot of fire recently, but the best Bible codes that we've managed to find using the Unlocking the Bible Codes CD-ROM that we have on the Delphi Associates website is when we actually put in an event like New Madrid Fault, USA, and put that code into the Bible code itself. And the best codes that we found have been codes that have repeating years. In other words, if it's predicted it happening in the past, and then we get an event in the future. Those are the best codes. So, for example, we put in New Madrid Fault, USA, and we actually got the year 1811, which was actually when the New Madrid Fault went the last time, and actually there were a couple of quakes. Actually, 1811, and
 
 [02:47:33] Art Bell:  
 With regard to the future,

@@ -740,7 +740,13 @@ The real Cydonia images,
 Yes. Yeah, that's right. So, without with NASA not wanting to comment, this whole thing.
 
 [00:53:30] Richard C. Hoagland:  
-There is some new news on this front, Art. Yes. David today talked with his colleague at the Washington Times, who lived a couple doors down from Dan Goldin.
+There is some new news on this front, Art.
+
+[00:53:32] Art Bell:  
+Yes.
+
+[00:53:32] Richard C. Hoagland:  
+David today talked with his colleague at the Washington Times, who lived a couple doors down from Dan Goldin.
 
 [00:53:38] Art Bell:  
 Yes.

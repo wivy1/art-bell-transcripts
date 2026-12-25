@@ -2822,7 +2822,7 @@ Right. Right.
 That's all drug related, right?
 
 [02:46:22] Candice DeLong:  
-Yes, and something like over 50% of the prisoners brought into Cook County Jail in Chicago were tested, and I think it was something like 64 of them committed the crime when they were either high on drugs or alcohol. Don't ask me if I think we should legalize. Well, I do not think we should legalize drugs. I do not.
+Yes, and something like over 50% of the prisoners brought into Cook County Jail in Chicago were tested, and I think it was something like 64% of them committed the crime when they were either high on drugs or alcohol. Don't ask me if I think we should legalize. Well, I do not think we should legalize drugs. I do not.
 
 [02:46:45] Art Bell:  
 No change in our drug laws at all. Tougher if anything.

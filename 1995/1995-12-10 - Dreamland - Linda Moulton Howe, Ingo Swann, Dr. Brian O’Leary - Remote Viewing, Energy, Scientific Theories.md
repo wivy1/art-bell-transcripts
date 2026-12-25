@@ -123,7 +123,7 @@ And you encountered the disks and and into this issue of a non-human intelligenc
 [00:11:07] Ingo Swann (recording):  
 Well, this complicates this particular issue. I'll only say that I know we are not alone.
 
-[00:11:14] Unknown Speaker 2:  
+[00:11:14] Unknown Speaker 2 (recording):  
 Right.
 
 [00:11:15] Linda Moulton Howe:  

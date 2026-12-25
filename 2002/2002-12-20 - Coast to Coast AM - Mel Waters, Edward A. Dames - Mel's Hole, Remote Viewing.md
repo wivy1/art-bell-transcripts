@@ -961,7 +961,13 @@ Well, I've gone from feature films now with Ben Kingsley and Aaron Eckhart and C
 It's really cool. I mean, that does look like the front of a really cool new comic book. Listen, can I run something by you before we even dive into where we're going? Email I just got, dear Art. Very sad you're leaving Coast to Coast. Also relieved that you will have Major Dames back on the program before the new year. Two questions. One, Major Dames discussed the remote viewing of a killer blight that induced gangrene within the joints of all those who ate it. Gangrene so severe the arms and legs fell off the individuals who ate the crops afflicted with the blight. Now, two weeks after you interviewed the major, I read a Tacoma News Tribune or maybe Seattle Times article, the Associated Press story of a woman scientist who developed bio weapons for Saddam. Among the strains, blight and gangrene were mentioned within the same paragraph. Please ask the major if the gangrene killer blight that was remote viewed is actually a strain developed by our or perhaps Iraq's military.
 
 [00:50:56] Edward A. Dames:  
-Want to answer that now, Art? Sure. Okay. The blight, no, blight is an anti-crop weapon, an offensive biological weapon. I was this country's biological warfare case officer for many years as a science and technology case officer, and biological warfare was my assignment. So I helped write some of the national intelligence estimates that went to the president and the national security council on biological warfare.
+Want to answer that now, Art?
+
+[00:50:58] Art Bell:  
+Sure.
+
+[00:50:59] Edward A. Dames:  
+Okay. The blight, no, blight is an anti-crop weapon, an offensive biological weapon. I was this country's biological warfare case officer for many years as a science and technology case officer, and biological warfare was my assignment. So I helped write some of the national intelligence estimates that went to the president and the national security council on biological warfare.
 
 [00:51:24] Art Bell:  
 Well, then I'm going to have a lot to ask you about.

@@ -743,10 +743,13 @@ Oh, absolutely. It just depends on the size and density of your beam. If we use 
 Right.
 
 [01:03:29] Charles Shults III:  
-The sunlight falling on something that size is equivalent to something like 85 billion watts, or 85
+The sunlight falling on something that size is equivalent to something like 85 billion watts, or 85 gigawatts.
 
-[01:03:40] Charles Shults III:  
-gigawatts. And if we were to convert that from sunlight into electricity, and we got let's say 70% of that as useful electrical power. Now we're talking at almost 60 gigawatts of power, and that could be beamed down in the form of laser light and collected at the ground. And if ultimately the end, we only got 80% of that recovered, and that's a high figure. It may be considerably less. We'd be talking about 47 gigawatts.
+[01:03:41] Art Bell:  
+Gigawatts.
+
+[01:03:41] Charles Shults III:  
+And if we were to convert that from sunlight into electricity, and we got let's say 70% of that as useful electrical power. Now we're talking at almost 60 gigawatts of power, and that could be beamed down in the form of laser light and collected at the ground. And if ultimately the end, we only got 80% of that recovered, and that's a high figure. It may be considerably less. We'd be talking about 47 gigawatts.
 
 [01:04:05] Art Bell:  
 All right. Now hold it right there, and we're going to come right back to this. This is so fascinating. As he points out, if you've been to the gas station lately, well, you know the importance of what we're discussing right now. Why not collect it in space and send it back to Earth from the high desert in the middle of the night? I'm Art Bell.

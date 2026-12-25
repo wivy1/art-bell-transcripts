@@ -1916,19 +1916,19 @@ And we must emphasize this is in his office in Washington. It's not his personal
 Right.
 
 [02:35:26] Richard C. Hoagland:  
-Two zero two area code three five eight
+202 area code, 358.
 
 [02:35:30] Art Bell:  
-Three five
+358.
 
 [02:35:30] Richard C. Hoagland:  
-Eight two eight one zero
+2810.
 
 [02:35:32] Art Bell:  
-Two eight one zero
+2810.
 
 [02:35:34] Richard C. Hoagland:  
-Two zero two three five eight two eight one zero.
+202-358-2810.
 
 [02:35:38] Art Bell:  
 All right. What I would like to do this hour, if I can, Richard, is you know we rarely get enough time to do telephones, so I'd like to do some fast questions and answers if you can.

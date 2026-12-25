@@ -4208,7 +4208,7 @@ Well, you know, let me try to defend Carl for a second here.
 All right.
 
 [03:19:50] Richard C. Hoagland:  
-Carl and I were good friends. I stayed at his house. He went on some of the ship cruises I arranged in my you know multifarious career. I organized seminars at sea on the QE2 and on the Stad Amsterdam, and we've shared a number of things over the years together.
+Carl and I were good friends. I stayed at his house. He went on some of the ship cruises I arranged in my you know multifarious career. I organized seminars at sea on the QE2 and on the Statendam, and we've shared a number of things over the years together.
 
 And I certainly care as much as he does about the future of the space program and the future of this country.
 

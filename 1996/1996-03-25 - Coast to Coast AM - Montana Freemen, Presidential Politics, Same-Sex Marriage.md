@@ -1639,22 +1639,22 @@ The Do you know the number?
 No, I don't.
 
 [01:50:46] Art Bell:  
-Okay. Do you want to know
+Okay. Do you want to know it?
 
 [01:50:47] Caller 20 (Scott):  
-It? I sure would.
+I sure would.
 
 [01:50:48] Art Bell:  
 1-800-917-4278.
 
 [01:50:54] Caller 20 (Scott):  
-Four two seven
+4278.
 
 [01:50:55] Art Bell:  
-Eight.
+Yep.
 
 [01:50:56] Caller 20 (Scott):  
-Yep. All right. I'm in a situation here as a divorced noncustodial parent, I'm here in Spokane, Washington, and my four-year-old and my 19-month-old daughter are back with their mother and grandmother in in Ohio. There's no basis, as far as communication goes, for being able to reason with a with these two ladies because they they cannot comprehend that children need a father and a mother. The conversations that you've had on tonight, because I'm an insomniac, don't sleep too much, so I listen to you.
+All right. I'm in a situation here as a divorced noncustodial parent, I'm here in Spokane, Washington, and my four-year-old and my 19-month-old daughter are back with their mother and grandmother in in Ohio. There's no basis, as far as communication goes, for being able to reason with a with these two ladies because they they cannot comprehend that children need a father and a mother. The conversations that you've had on tonight, because I'm an insomniac, don't sleep too much, so I listen to you.
 
 [01:51:39] Art Bell:  
 Right.

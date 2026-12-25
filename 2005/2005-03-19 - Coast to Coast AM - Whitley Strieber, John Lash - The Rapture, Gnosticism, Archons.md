@@ -1276,7 +1276,13 @@ People have it with their pets. I mean, there are extraordinary stories. We now 
 Well, but then again, it is not so bad that we would be described as puppets on strings, even though perhaps at times it would seem that way. You're saying that we have all these different freedoms and emotions and passions and drives and goals that we try and achieve that are separate and much beyond their ability to even understand, much less intervene in.
 
 [02:00:31] John Lash:  
-That's right. That's right. When it comes to understanding the actual complexity of the human mind and how we are goal-driven and how we can envision and create things through imagination and intention, they're rather like donkeys trying to figure out a grand piano, and the other thing I think, if I you know if I had to sum up the whole essence of what the Gnostics are saying about the archons, in one sentence, in four words, I would say the archons are delusional, and those who become enmeshed with them become delusional. And you know the word archon is used in as I've said in a special way in these Gnostic texts, but it was a very common word in the Greco-Latin world. John, yeah.
+That's right. That's right. When it comes to understanding the actual complexity of the human mind and how we are goal-driven and how we can envision and create things through imagination and intention, they're rather like donkeys trying to figure out a grand piano, and the other thing I think, if I you know if I had to sum up the whole essence of what the Gnostics are saying about the archons, in one sentence, in four words, I would say the archons are delusional, and those who become enmeshed with them become delusional. And you know the word archon is used in as I've said in a special way in these Gnostic texts, but it was a very common word in the Greco-Latin world.
+
+[02:01:17] Art Bell:  
+John.
+
+[02:01:18] John Lash:  
+Yeah.
 
 [02:01:19] Art Bell:  
 Based on what you just said, then would you agree that perhaps a large percentage of those who are in mental institutions around the world are so affected?

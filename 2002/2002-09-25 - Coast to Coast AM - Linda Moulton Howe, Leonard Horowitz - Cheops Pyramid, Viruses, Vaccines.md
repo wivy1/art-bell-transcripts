@@ -1064,10 +1064,10 @@ By the way, how bad is it now in Africa?
 I was there about eight months ago, and I was just horrified. I was in the ghetto of Kenya, and there were 65 to 70% of the population there of 1.2 million that were being treated by one a wonderful physician who came there to volunteer from Australia. 65% to 70% of the population were either HIV positive or had AIDS.
 
 [01:50:56] Art Bell:  
-Oh my God! 65 to 75 percent
+Oh my God! 65 to 70-
 
 [01:51:00] Leonard Horowitz:  
-Of 1.2 million treated by one doctor.
+65% of 1.2 million treated by one doctor.
 
 [01:51:03] Art Bell:  
 People here have a hard time grasping those kind of numbers.

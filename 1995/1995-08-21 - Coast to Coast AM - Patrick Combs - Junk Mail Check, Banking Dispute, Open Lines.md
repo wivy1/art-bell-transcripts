@@ -161,7 +161,13 @@ I
 Just saw on our eleven o'clock news broadcast that story, and they said that it was 33 days after he drew the money out is when the bank tried to get the money back.
 
 [00:38:03] Art Bell:  
-I would say pretty pathetic on First Interstate's part, wouldn't you? Yes. I mean, forget for. I mean, what happened to the teller who deposited this check? I'll tell you. I put my own valid checks in for deposit, but forgot to sign them, and they catch it every time. And wouldn't you think you'd look hard if you're a teller? I mean, how many how many days does a teller see a $95,000 check in an ATM period?
+I would say pretty pathetic on First Interstate's part, wouldn't you?
+
+[00:38:07] Caller 4 (John):  
+Yes.
+
+[00:38:08] Art Bell:  
+I mean, forget for. I mean, what happened to the teller who deposited this check? I'll tell you. I put my own valid checks in for deposit, but forgot to sign them, and they catch it every time. And wouldn't you think you'd look hard if you're a teller? I mean, how many how many days does a teller see a $95,000 check in an ATM period?
 
 [00:38:31] Caller 4 (John):  
 I would imagine not too often. Yeah. The other thing is, they also said that the law is on his side because the bank waited too long; they didn't catch the the mistake in time.
@@ -366,7 +372,19 @@ What was the act of fraud? Now you didn't. You didn't sign the check, did you?
 No, I didn't.
 
 [00:51:19] Art Bell:  
-All you did was drop it in there. You filled out one of those little envelopes, ATM envelopes. Yes, I did. Drop sucker in there, right? Yes. That's it.
+All you did was drop it in there. You filled out one of those little envelopes, ATM envelopes.
+
+[00:51:25] Patrick Combs:  
+Yes, I did.
+
+[00:51:25] Art Bell:  
+Drop sucker in there, right?
+
+[00:51:27] Patrick Combs:  
+Yes.
+
+[00:51:27] Art Bell:  
+That's it?
 
 [00:51:28] Patrick Combs:  
 Yes.
@@ -903,7 +921,13 @@ Yeah,
 I mean those laws, things like the midnight deadline, are laid down for a reason. And I really, as much as I want to give the money back, I also think, well, what are the laws for then? Because we don't do our money system based on ethics. We do it based on laws.
 
 [01:19:37] Art Bell:  
-Right. So are the laws only enforceable when they're on the bank side? Right. Is a good question. Hold on one second.
+Right. So are the laws only enforceable when they're on the bank side?
+
+[01:19:41] Patrick Combs:  
+Right.
+
+[01:19:41] Art Bell:  
+Is a good question. Hold on one second.
 
 [01:19:44] Patrick Combs:  
 Why aren't people questioning the bank's ethics? Like, hey, you know, Patrick legally got a claim to the money, and banks, you know, banks depend on those laws for their profit.

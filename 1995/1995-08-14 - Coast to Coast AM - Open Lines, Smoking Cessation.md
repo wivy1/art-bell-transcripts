@@ -567,10 +567,10 @@ Yeah, you're right. It doesn't. But just wanted to ask you about that.
 So I guess they finally got him to the point. "Well, do you feel okay now? Are you okay? Are you ready? All right, now it's time to die."
 
 [00:50:41] Caller 8:  
-Yeah.
+Yeah. Can you believe that?
 
-[00:50:42] Art Bell:  
-Can you believe that? No. Thank you very much for the call.
+[00:50:43] Art Bell:  
+No. Thank you very much for the call.
 
 And then there was this earlier, and it seems to have been confirmed by another listener. Art, I heard at 7:00 a.m. today that in an early-morning routine traffic stop in Lansing, Michigan, they found six men in black clothes in a van loaded with dynamite. They were not the Michigan militia, the report stated. Betty, Salem, Oregon. Thank you, Betty. Six guys dressed in black with dynamite. Now, what do you think they were up to? Wildcard line, you're on the air.
 
@@ -970,10 +970,10 @@ Well, that's the sign of a grateful cat, sir. Yes. The problem I'm having is tha
 Now she's a lover. She'll- she'll come up and she'll- she'll actually hug you. It's a dog on a single saw. Climb up and hug you around the neck. She will purr. She loves human beings. She even loves him. She tries to lick him. He bites her. It's really pathetic, and obviously he is spoiled. And I don't know whether he's- you know, he's got to work this out. It's a big psychological problem. East of the Rockies, you're on the air. Good morning.
 
 [01:10:49] Caller 16:  
-Good morning, hi.
+Good morning, hi. How are you doing?
 
 [01:10:51] Art Bell:  
-How are you doing? Okay.
+Okay.
 
 [01:10:51] Caller 16:  
 The air phone line- they're all busy. It's really hard to get through.

@@ -254,10 +254,7 @@ All right, I'll see you there.
 Thank you very much.
 
 [00:33:09] Art Bell:  
-Take care. All right, yeah, that'll be interesting. All right, can you imagine, Dr. Zahi Hawass, who is like, is a really nice guy, but he's kind of like a human time bomb, with a very short fuse as well. Dannion Brinkley, Graham Hancock, Robert Bauval, Dr. Ed Krupp, maybe others, and I will, haha, I'm going to try to arbitrate all of this. That should be very interesting. East of the Rockies, you're on the air. Good morning.
-
-[00:33:44] Unknown Speaker 1:  
-Hello.
+Take care. All right, yeah, that'll be interesting. All right, can you imagine, Dr. Zahi Hawass, who is like, is a really nice guy, but he's kind of like a human time bomb, with a very short fuse as well. Dannion Brinkley, Graham Hancock, Robert Bauval, Dr. Ed Krupp, maybe others, and I will, haha, I'm going to try to arbitrate all of this. That should be very interesting. East of the Rockies, you're on the air. Good morning. Hello?
 
 [00:33:45] Art Bell:  
 Goodbye. West of the Rockies, you're on the air. Good morning.

@@ -2209,10 +2209,16 @@ Huh. Uh-huh. But that something may have hit in Canada.
 Oh, okay.
 
 [01:42:11] Art Bell:  
-I so something happened. Who knows? Yeah. All right. I'm
+I so something happened. Who knows?
+
+[01:42:13] Caller 25 (Kim):  
+Yeah.
+
+[01:42:14] Art Bell:  
+All right.
 
 [01:42:14] Caller 25 (Kim):  
-Curious to see how it turns out. Anyway.
+I'm curious to see how it turns out. Anyway.
 
 [01:42:16] Art Bell:  
 Me too. Thanks. Very, very curious.
@@ -2628,10 +2634,10 @@ Did they really say "ain't" on Vega Six?
 Well, no, I kind of picked that up here. I'm kind of on vacation this week. See.
 
 [01:56:59] Art Bell:  
-You mean vacation from Vega Six, or vacation from a job here on Earth? No,
+You mean vacation from Vega Six, or vacation from a job here on Earth?
 
 [01:57:04] Caller 28:  
-I have a job here, but, but I decide take a little time off and do some golfing.
+No, I have a job here, but, but I decide take a little time off and do some golfing.
 
 [01:57:10] Art Bell:  
 Golfing.

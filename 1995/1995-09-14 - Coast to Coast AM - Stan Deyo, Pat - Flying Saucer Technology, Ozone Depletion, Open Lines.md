@@ -1472,7 +1472,13 @@ Thank you, my friend. That's why I'm doing it. That's why I'm doing it because t
 Good morning.
 
 [02:20:51] Caller 20:  
-Art? Yes, the ozone problem. There's a lot of facts they don't tell you, and if you know them and you got common sense, you out. I disagree with a lot of these people, even that fax you read. Ozone is has a half life of 45 minutes. It's being created all the time by the sun and oxygen. The reason we have the ozone over the North Pole. You lived in Alaska, isn't it dark quite quite a few months of the year there?
+Art?
+
+[02:20:52] Art Bell:  
+Yes.
+
+[02:20:53] Caller 20:  
+The ozone problem. There's a lot of facts they don't tell you, and if you know them and you got common sense, you out. I disagree with a lot of these people, even that fax you read. Ozone is has a half life of 45 minutes. It's being created all the time by the sun and oxygen. The reason we have the ozone over the North Pole. You lived in Alaska, isn't it dark quite quite a few months of the year there?
 
 [02:21:28] Art Bell:  
 Absolutely.
@@ -1643,10 +1649,10 @@ You know what I've heard about this?
 Right. Those are the guys that did the hoax a few years ago when they ran a story that some kid in Minnesota hacked up his parents with an axe while listening to one of their songs and got Rolling Stone and all these major mass media to believe it.
 
 [02:31:23] Art Bell:  
-Well, are these are these the people that are running some of my show or what are they doing? Right.
+Well, are these are these the people that are running some of my show or what are they doing?
 
 [02:31:28] Caller 22:  
-Well, what they did tonight was on the alien autopsy. It was called autopsy part one, three and a half hours, and I only caught the last hour. What they did is take all kind of major mass media about the autopsies. Clips of you interviewing Santilli on the air, clips of you with Bob Shell, and the guy calls in and says, "Marsh, remember that guy? Martians? You guys are crazy. Why don't you grow up?" And you, yeah, it was that repeating again and again, and stuff from the actual show and stuff that was on other radio stations that I, you know, I don't know the source of, and kind of multiple sources kind of going at once, and different elements repeating and so on and so forth to kind of hash out the reality of it, the mythology around it, and so forth. You were a big part of it, and it was kind of interesting to just kind of tune away from you for a minute, go to KPFA, and there you were again. You know, it was like I didn't even miss you or something. So,
+Right. Well, what they did tonight was on the alien autopsy. It was called autopsy part one, three and a half hours, and I only caught the last hour. What they did is take all kind of major mass media about the autopsies. Clips of you interviewing Santilli on the air, clips of you with Bob Shell, and the guy calls in and says, "Marsh, remember that guy? Martians? You guys are crazy. Why don't you grow up?" And you, yeah, it was that repeating again and again, and stuff from the actual show and stuff that was on other radio stations that I, you know, I don't know the source of, and kind of multiple sources kind of going at once, and different elements repeating and so on and so forth to kind of hash out the reality of it, the mythology around it, and so forth. You were a big part of it, and it was kind of interesting to just kind of tune away from you for a minute, go to KPFA, and there you were again. You know, it was like I didn't even miss you or something. So,
 
 [02:32:18] Art Bell:  
 Well, they're a bunch of pirates.

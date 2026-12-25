@@ -786,7 +786,7 @@ Yes.
 So you go down in line and you get a whole series of readings, but the things were highly instrumented, so they were reading practically every square inch of it. So then, what they did is they decided, well, you know, we got this freak field here, this field here, this field here. Why don't we put coils? Why don't we now go ahead and put coils on the board and and make these coils behave in the same way as these readings we were getting during the during the trial?
 
 [00:46:19] Art Bell:  
-Yes. Well, I had Al Bellik on, and he talked to us about the coils.
+Yes. Well, I had Al Bielek on, and he talked to us about the coils.
 
 [00:46:24] Fred Bell:  
 Yeah.
@@ -1224,7 +1224,7 @@ Yeah.
 Yeah. And if you were to read the book, the Philadelphia Experiment by Let's see, William Moore and I forget the other guy's name right now, but anyway, it's out currently in paperback. It has been for a few years, and they go into some detail about this. I, for one, when I first heard of it, thought it was you know so much science fiction. It was a few lines in a book by Vincent H. Gaddis back in the the '60s, and I thought you know. No,
 
 [01:10:12] Art Bell:  
-No, no. I, you know, I've vacillated back and forth too about the Philadelphia Experiment. However, I've had too many people describe the essence of what the Philadelphia Experiment was, beginning with Al Bellik, and winding through people who describe different propulsion. propulsion machines, and then people who, like yourself, Doctor Bell, who talk about time shifting, or time travel, or whatever you want to call it,
+No, no. I, you know, I've vacillated back and forth too about the Philadelphia Experiment. However, I've had too many people describe the essence of what the Philadelphia Experiment was, beginning with Al Bielek, and winding through people who describe different propulsion. propulsion machines, and then people who, like yourself, Doctor Bell, who talk about time shifting, or time travel, or whatever you want to call it,
 
 [01:10:41] Caller 3 (Chris):  
 Right?

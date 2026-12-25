@@ -1421,7 +1421,13 @@ No pun intended.
 You have a word or two to say about, and before I go on, you know where else they've detected mad deer? Apparently in Colorado, is this whole class of mad deer, mad sheep, mad cow? It's all the same thing. It's eventually going to do away with our meat. Is that what it is?
 
 [01:50:10] Edward A. Dames:  
-I'm not saying it's the same thing, and it's a moot point. The point is moot because, in terms of us as professional remote viewers looking ahead, all the meat's gone, Art. Yeah. There's no meat.
+I'm not saying it's the same thing, and it's a moot point. The point is moot because, in terms of us as professional remote viewers looking ahead, all the meat's gone, Art.
+
+[01:50:21] Art Bell:  
+Yeah.
+
+[01:50:21] Edward A. Dames:  
+There's no meat.
 
 [01:50:22] Art Bell:  
 Well, there was a day-

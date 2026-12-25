@@ -446,16 +446,22 @@ I'm in Boise.
 Boise, Idaho. Okay, all right, go ahead.
 
 [00:54:38] Caller 2:  
-Yeah, I made a statement earlier about the Egyptians not keeping track of history, and I think that was an inaccurate statement because it was either the first or second Caesar, and they did hieroglyphs on, and one of the hieroglyph pictorial about him going up into the heavens aboard a spaceship. I want to know if he heard of this or who.
+Yeah, I made a statement earlier about the Egyptians not keeping track of history, and I think that was an inaccurate statement because it was either the first or second Caesar, and they did hieroglyphs on, and one of the hieroglyph pictorial about him going up into the heavens aboard a spaceship. I want to know if he heard of this or-
 
 [00:55:02] John Anthony West:  
-Wait a minute, wait. The first or the second Caesar?
+Who? Wait a minute, wait. The first or the second Caesar?
 
-[00:55:06] Art Bell:  
+[00:55:06] Caller 2:  
 Yeah.
 
 [00:55:07] John Anthony West:  
-Now went up into the heavens in a spaceship? Yeah. No, wait, hold on. One, if it's the first or the second Caesar, we're talking about Egypt. I mean, there's almost no Egypt left because under the Romans, there's no independent Egypt that the civilization of Egypt was still going on.
+Now went up into the heavens in a spaceship?
+
+[00:55:10] Caller 2:  
+Yeah.
+
+[00:55:11] John Anthony West:  
+No, wait, hold on. One, if it's the first or the second Caesar, we're talking about Egypt. I mean, there's almost no Egypt left because under the Romans, there's no independent Egypt that the civilization of Egypt was still going on.
 
 [00:55:27] Caller 2:  
 No, maybe it was the pharaoh then.

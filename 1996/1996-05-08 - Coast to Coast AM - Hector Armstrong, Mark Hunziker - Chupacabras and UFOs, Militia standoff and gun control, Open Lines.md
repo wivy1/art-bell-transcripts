@@ -80,7 +80,13 @@ Which is very interesting indeed.
 It is, and it seems to be spreading quickly. If you had to make a guess, or maybe I'd ask you, Tito, what is the best guess about where this thing comes from?
 
 [00:10:17] Hector Armstrong:  
-The best guess? Yeah. That's very hard to say. I mean, theories. People have been sending me theories ever since I put the webpage on, and they range from very out there to very mainstream explanations. I would hesitate to hazard a guess. But basically, the consensus, if there is any, seems to be that this is something that is not native to the Earth. I mean, however strange that sounds, I think regarding everything that's been going on, that's our best bet. And then if we go from there, then I mean, then we go from there. But this is definitely something that hasn't been seen before, and everything about it, even its attacks, the way it does this, samples that have been collected of the creature itself point to something that hasn't been seen that is not native to the Earth.
+The best guess?
+
+[00:10:18] Art Bell:  
+Yeah.
+
+[00:10:19] Hector Armstrong:  
+That's very hard to say. I mean, theories. People have been sending me theories ever since I put the webpage on, and they range from very out there to very mainstream explanations. I would hesitate to hazard a guess. But basically, the consensus, if there is any, seems to be that this is something that is not native to the Earth. I mean, however strange that sounds, I think regarding everything that's been going on, that's our best bet. And then if we go from there, then I mean, then we go from there. But this is definitely something that hasn't been seen before, and everything about it, even its attacks, the way it does this, samples that have been collected of the creature itself point to something that hasn't been seen that is not native to the Earth.
 
 [00:11:20] Art Bell:  
 Not native to the Earth.

@@ -494,10 +494,10 @@ What- What do you think would happen to you in China if you did something like t
 You'd probably get the death penalty in China for anything these days.
 
 [00:53:44] Art Bell:  
-Absolutely, yeah. For anything, straight into your head. Stole the source code, that'd be it. You'd be
+Absolutely, yeah. For anything, straight into your head. Stole the source code, that'd be it. You'd be dead.
 
 [00:53:51] Kevin Mitnick:  
-Dead. Yeah. So that's what I did. So so what I did is I stole the copy of the source code for different operating systems and cell phones for the purpose of identifying vulnerabilities, and then that's what led me into a lot of hot water. And then because of, I had a case in 1988 where a federal prosecutor had told a judge that that I could start a nuclear war by simply whistling into the telephone. I think the guy was watching too many reruns of WarGames.
+Yeah. Yeah. So that's what I did. So so what I did is I stole the copy of the source code for different operating systems and cell phones for the purpose of identifying vulnerabilities, and then that's what led me into a lot of hot water. And then because of, I had a case in 1988 where a federal prosecutor had told a judge that that I could start a nuclear war by simply whistling into the telephone. I think the guy was watching too many reruns of WarGames.
 
 [00:54:18] Art Bell:  
 Perhaps so.
@@ -1877,19 +1877,19 @@ Okay, I don't think so. I don't think they would have deliberately made Explorer
 Plus, Explorer is a very derogatory term, sir. Your second question.
 
 [02:16:26] Caller 7 (TJ):  
-And my second question was: I use System Suite five 5.0, and they have a pretty good firewall. Do you know anything about that? System, you're
+And my second question was: I use System Suite five 5.0, and they have a pretty good firewall. Do you know anything about that?
 
 [02:16:35] Kevin Mitnick:  
-Talking about Norton.
+System- you're talking about Norton?
 
 [02:16:36] Caller 7 (TJ):  
 No, it's called System Suite.
 
 [02:16:38] Kevin Mitnick:  
-System Suite. Okay, because I know Norton has something that, like Norton Security Suite. So I'm not familiar with that. No, I'm not. I'm only familiar with maybe five or six personal firewalls. That's not one of them. All
+System Suite. Okay, because I know Norton has something that, like Norton Security Suite. So I'm not familiar with that. No, I'm not. I'm only familiar with maybe five or six personal firewalls. That's not one of them.
 
 [02:16:53] Caller 7 (TJ):  
-Right. Thanks, gentlemen.
+All right. Thanks, gentlemen.
 
 [02:16:55] Art Bell:  
 You're very welcome. Have a good morning, Wildcard Line. You're on the air with Kevin Mitnick. Good morning.
@@ -2120,10 +2120,10 @@ Okay.
 Well, that's why they call it fraud because it is. It's grifting. It's fraud. I mean, speaking plain, that's what it is.
 
 [02:25:15] Caller 10:  
-Okay. And I don't know how long, but so for me, how do I mean? Because I have like a, I've got a credit card out there. So would I be vulnerable for this? If
+Okay. And I don't know how long, but so for me, how do I mean? Because I have like a, I've got a credit card out there. So would I be vulnerable for this?
 
 [02:25:24] Kevin Mitnick:  
-You use your credit card, like over the internet?
+If you use your credit card, like over the internet?
 
 [02:25:25] Caller 10:  
 No, no, no. I have an account with a credit card company.
@@ -2195,13 +2195,13 @@ That's what I don't. You know, actually, I did sign up for internet banking, and
 You did, huh?
 
 [02:28:54] Kevin Mitnick:  
-Yeah, I did. I did read the whole thing, you know. So that's one thing I have to go back and do when I have time. But yeah, I
+Yeah, I did. I did read the whole thing, you know. So that's one thing I have to go back and do when I have time. But yeah.
 
 [02:29:00] Art Bell:  
-Would really like to know. I get
+I would really like to know that.
 
 [02:29:02] Kevin Mitnick:  
-My lawyer to do it instead because you know it's just like pages and pages full of legal jargon that I really didn't want to read.
+I get my lawyer to do it instead because you know it's just like pages and pages full of legal jargon that I really didn't want to read.
 
 [02:29:09] Art Bell:  
 I hear you. All right, international line, you're on the air with Kevin Mitnick. Hi.
@@ -2372,22 +2372,40 @@ Yes.
 Yeah, I remember a couple news stories where they actually lost the drives, and the FBI was searching for them. It was, it was. I don't know whatever happened in those cases, but it was quite interesting.
 
 [02:40:26] Art Bell:  
-East of the Rockies, you're on the air with Kevin Mitnick. Hi. Hello. Hello. Do you have a question? How you
+East of the Rockies, you're on the air with Kevin Mitnick. Hi.
+
+[02:40:29] Caller 15:  
+Hello.
+
+[02:40:30] Art Bell:  
+Hello. Do you have a question?
 
 [02:40:32] Caller 15:  
-Doing, Art?
+Yeah, how you doing, Art?
 
 [02:40:33] Art Bell:  
-I'm
+I'm fine.
 
 [02:40:33] Caller 15:  
-Fine. And hello, Kevin. Hey. Good. Good morning. Yeah, I recently had a problem with my computer because the AOL security firewall disabled my Windows firewall, and when I tried to install Service Pack Two, it crashed my operating system. Now I got to do a remote clean install.
+And hello, Kevin.
+
+[02:40:35] Kevin Mitnick:  
+Hey. Good. Good morning.
+
+[02:40:38] Caller 15:  
+Yeah, I recently had a problem with my computer because the AOL security firewall disabled my Windows firewall, and when I tried to install Service Pack Two, it crashed my operating system. Now I got to do a remote clean install.
 
 [02:40:57] Art Bell:  
-All right. That that in itself, sir, is a wonderful question. Service Pack Two. There are rumors out there, Kevin, that Service Pack Two caused problems for people. But then, most of the people I talked to didn't have a problem at all. Right. It went in just fine. The
+All right. That that in itself, sir, is a wonderful question. Service Pack Two. There are rumors out there, Kevin, that Service Pack Two caused problems for people. But then, most of the people I talked to didn't have a problem at all.
+
+[02:41:11] Kevin Mitnick:  
+Right.
+
+[02:41:12] Art Bell:  
+It went in just fine.
 
 [02:41:14] Kevin Mitnick:  
-Issues were compatibility issues with other with other software that the consumer used, and the compatibility issues. But a lot a lot of those issues have been largely worked out.
+The issues were compatibility issues with other with other software that the consumer used, and the compatibility issues. But a lot a lot of those issues have been largely worked out.
 
 [02:41:26] Art Bell:  
 Ah, so was it wise to wait a while before putting in Service Pack two?
@@ -2417,25 +2435,37 @@ Morning, Art. Looking for from LA.
 Yes, sir.
 
 [02:43:26] Caller 16:  
-Hi, hi, Kevin. How are you? Hi. How are you? Hi, thank you. I got a question. I'm a a Mac user, and my question is: you know, I have my security updated. I have 10.3.8 and everything.
+Hi, hi, Kevin. How are you?
 
-[02:43:41] Art Bell:  
-I can't hear you
+[02:43:29] Kevin Mitnick:  
+Hi. How are you?
 
-[02:43:42] Caller 16:  
-Too
+[02:43:30] Caller 16:  
+Fine, thank you. I got a question. I'm a a Mac user, and my question is: you know, I have my security updated. I have 10.3.8 and everything.
+
+[02:43:41] Kevin Mitnick:  
+I can't hear you too well.
 
 [02:43:42] Art Bell:  
-Well. Yeah, I can't hear you too well either. You've got. I'm sorry. You're a Mac user, and you've got your security updated.
+Yeah, I can't hear you too well either. You've got-
+
+[02:43:44] Caller 16:  
+I'm sorry.
+
+[02:43:45] Art Bell:  
+You're a Mac user, and you've got your security updated.
 
 [02:43:47] Caller 16:  
-Yep, and my operating system's updated and everything, and everything coming in is fine. But if when I use my credit card, is it secure, or is there a way that I could make sure that you know when I hit the return key that my information is still secure from my? I
+Yep, and my operating system's updated and everything, and everything coming in is fine. But if when I use my credit card, is it secure, or is there a way that I could make sure that you know when I hit the return key that my information is still secure from my-
 
 [02:44:05] Kevin Mitnick:  
-Mean, are you are you talking about using your credit card over a browser? Yeah,
+I mean, are you are you talking about using your credit card over a browser?
+
+[02:44:08] Art Bell:  
+Yeah. That's right.
 
 [02:44:08] Caller 16:  
-That's right.
+Yes.
 
 [02:44:09] Art Bell:  
 Yes.

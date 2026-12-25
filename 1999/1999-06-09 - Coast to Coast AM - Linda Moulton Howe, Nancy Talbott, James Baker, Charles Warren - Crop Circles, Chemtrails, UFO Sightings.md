@@ -129,7 +129,7 @@ Doctor Baker.
 [00:21:05] Dr. James Baker (recording):  
 All right. Well, let me give you a specific scenario that's been actually in the news. Now they held a mock attack in one of the subway stations in New York City, and the one was that both materials, such as the train, the station, and individuals, were exposed. Currently, the only way to decontaminate is to use very high concentrations of formaldehyde and bleach, which number one are very destructive to material, probably ruin any type of paint or other type device in the area, and obviously are very toxic to human beings. So there's no real way to decontaminate the area safely, and to decontaminate the people safely. This material can be used in a number of ways. You can actually - it kills up to a dilution of one to one hundred, and at one to one hundred it literally looks like skim milk and has about the same consistency. And you could put it in a sprayer type device and literally just spray down the whole station, the whole car, and within an hour or two, you know, you could even spray it again. But within an hour or two, about 99.9% of the spores have been killed.
 
-[00:22:34] Linda Moulton Howe:  
+[00:22:34] Linda Moulton Howe (recording):  
 All of the anthrax spores will have exploded from this oily water?
 
 [00:22:39] Dr. James Baker (recording):  

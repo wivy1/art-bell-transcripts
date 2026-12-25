@@ -2834,7 +2834,7 @@ I do sort of vaguely remember it now that you bring up Mexico.
 And those at the exact time that in the news all that time they were talking about balancing the budget.
 
 [03:13:58] Art Bell:  
-Really? Well, I probably would have about as much luck balancing boxes as they have had with the budget. I don't know what they're talking about. What they ought to be talking about is not balancing the budget, but reducing the debt. That's something that because we don't have Ross Pro. See here we go. You're getting me into politics because we don't have other people in this debate. They didn't even touch on the debt. Everybody, the president, Bob Dole, the vice presidential candidates, all of them avoided talking about the debt.
+Really? Well, I probably would have about as much luck balancing boxes as they have had with the budget. I don't know what they're talking about. What they ought to be talking about is not balancing the budget, but reducing the debt. That's something that because we don't have Ross Perot. See here we go. You're getting me into politics because we don't have other people in this debate. They didn't even touch on the debt. Everybody, the president, Bob Dole, the vice presidential candidates, all of them avoided talking about the debt.
 
 [03:14:31] Caller 29 (Martin):  
 Well, I like I like Gingrich.

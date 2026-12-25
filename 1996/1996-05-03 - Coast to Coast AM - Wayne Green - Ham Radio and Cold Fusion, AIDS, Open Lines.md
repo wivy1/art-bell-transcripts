@@ -2056,7 +2056,13 @@ Right. Would that have any effect on Howard Stern and Bababooey? On
 Who?
 
 [01:51:25] Art Bell:  
-Oh, it's a Howard Stern thing. Hey, hey, listen, listen, listen! While you're on Howard Stern out there, you're calling from New York, right? Right. Yeah. Number one. Number one. Number one. Number one. Number one. Number one.
+Oh, it's a Howard Stern thing. Hey, hey, listen, listen, listen! While you're on Howard Stern out there, you're calling from New York, right?
+
+[01:51:34] Caller 5:  
+Right.
+
+[01:51:35] Art Bell:  
+Yeah. Number one. Number one. Number one. Number one. Number one. Number one.
 
 [01:51:39] Caller 5:  
 Hey, Art, at least we're listening.
@@ -2287,13 +2293,31 @@ Yeah.
 This has got to be a conversation that people can listen to, and that means you talk, then Wayne talks, then you talk. You turn down your radio, and Wayne, you go ahead, and then we'll let him respond.
 
 [01:58:50] Wayne Green:  
-Okay, I really didn't want to get into a technical conversation on twin new on Cooper pairs and so forth because this is something that I've just had to learn recently, and I don't think this will be of much interest. Getting into a technical thing, I say, for goodness' sakes, read the magazine which has articles by the top scientists in the world on this. Okay, my turn. And find out what's going on rather than just. going by the negative things that came out as a result of the business contacts.
+Okay, I really didn't want to get into a technical conversation on twin new on Cooper pairs and so forth because this is something that I've just had to learn recently, and I don't think this will be of much interest. Getting into a technical thing, I say, for goodness' sakes, read the magazine which has articles by the top scientists in the world on this.
+
+[01:59:12] Caller 9:  
+Okay, my turn.
+
+[01:59:12] Wayne Green:  
+And find out what's going on rather than just. going by the negative things that came out as a result of the business contacts.
 
 [01:59:22] Art Bell:  
 All right, caller.
 
 [01:59:23] Caller 9:  
-Okay, okay. Here's the thing. I don't think that your magazine is credible because I remember in the late '70s. But you haven't read it. No, it's my turn. I let you talk. You let me talk. When I was in the late '70s, I saw this antenna theory come out in Lyndon LaRouche's Fusion magazine. Do you think that's a credible magazine? No. Okay. Well, that's where this theory first came out of this antenna theory for AIDS. And now you're saying that col you know col fusion's going down the same road. You can't duplicate the experiments of Pons and Fleischmann. No one has been able to do it.
+Okay, okay. Here's the thing. I don't think that your magazine is credible because I remember in the late '70s.
+
+[01:59:32] Wayne Green:  
+But you haven't read it.
+
+[01:59:33] Caller 9:  
+No, it's my turn. I let you talk. You let me talk. When I was in the late '70s, I saw this antenna theory come out in Lyndon LaRouche's Fusion magazine. Do you think that's a credible magazine?
+
+[01:59:45] Wayne Green:  
+No.
+
+[01:59:46] Caller 9:  
+Okay. Well, that's where this theory first came out of this antenna theory for AIDS. And now you're saying that col you know col fusion's going down the same road. You can't duplicate the experiments of Pons and Fleischmann. No one has been able to do it.
 
 [02:00:00] Wayne Green:  
 You're wrong.
@@ -3645,10 +3669,28 @@ Yes.
 Hey, listen. This is Ian. in in Banning, California. Yes, two things. I can't get your. I want to get you on KVEG. The KABC doesn't come in here worth a hoot. Is any other station out in Palm Springs?
 
 [02:51:12] Art Bell:  
-Sure. I believe you've got an FM station in the Palm Springs area. Yeah. WZ, right? Yeah. How about that?
+Sure. I believe you've got an FM station in the Palm Springs area.
+
+[02:51:18] Caller 28 (Ian):  
+Yeah.
+
+[02:51:18] Art Bell:  
+WZ, right?
+
+[02:51:20] Caller 28 (Ian):  
+Yeah.
+
+[02:51:20] Art Bell:  
+How about that?
 
 [02:51:21] Caller 28 (Ian):  
-Does that carry you? Yes. Okay, I'll give it a try. Hey, another thing. In all fairness, Wayne Green calling. Basically, Neil Armstrong, a liar. How don't you have Neil Armstrong on your program?
+Does that carry you?
+
+[02:51:22] Art Bell:  
+Yes.
+
+[02:51:23] Caller 28 (Ian):  
+Okay, I'll give it a try. Hey, another thing. In all fairness, Wayne Green calling. Basically, Neil Armstrong, a liar. How don't you have Neil Armstrong on your program?
 
 [02:51:33] Art Bell:  
 I'd love to.

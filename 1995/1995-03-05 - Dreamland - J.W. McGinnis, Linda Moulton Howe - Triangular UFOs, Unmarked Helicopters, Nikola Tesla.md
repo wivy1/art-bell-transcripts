@@ -1004,14 +1004,20 @@ One is is to enroll somebody as a member. Have your credit card handy, or to app
 [01:17:23] Art Bell:  
 All right, so it's 1-800-3
 
-[01:17:26] J.W. McGinnis:  
-Nine
+[01:17:25] J.W. McGinnis:  
+397.
 
 [01:17:26] Art Bell:  
-Seven 397-0137. Zero
+397-0137.
 
 [01:17:29] J.W. McGinnis:  
-One three seven. Correct. All right. So just call. Be patient with us. We expect a lot of people to be contacting us. We'll get back to them as soon as possible.
+0137. Correct.
+
+[01:17:32] Art Bell:  
+All right.
+
+[01:17:32] J.W. McGinnis:  
+If they'll just call, be patient with us. We expect a lot of people to be contacting us. We'll get back to them as soon as possible.
 
 [01:17:39] Art Bell:  
 All right. Is that during business hours or 24 hours?

@@ -1747,7 +1747,19 @@ I don't know about that.
 Yeah, but anyway, that's another theory on the comet. It's not going to be a fatal thing. But you know, you were talking about.
 
 [02:07:07] Art Bell:  
-Well, now I assure you, ma'am. Mhm. Being knocked out of orbit would be fatal. Oh. Oh yes.
+Well, now I assure you, ma'am.
+
+[02:07:08] Caller 24:  
+Mhm.
+
+[02:07:09] Art Bell:  
+Being knocked out of orbit would be fatal.
+
+[02:07:12] Caller 24:  
+Oh.
+
+[02:07:13] Art Bell:  
+Oh yes.
 
 [02:07:13] Caller 24:  
 Would it actually be fatal? I mean, would we crash somewhere? I mean, just in the universe,

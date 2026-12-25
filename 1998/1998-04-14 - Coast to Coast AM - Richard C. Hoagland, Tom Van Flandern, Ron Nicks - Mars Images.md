@@ -1568,7 +1568,13 @@ Hello. Morning, Art and Richard. Richard, I'm a bit psychic, and I'd like to fax
 Sure, give out your fax number. Good idea, Richard.
 
 [02:37:44] Richard C. Hoagland:  
-Oh, thank you, Art. Area code 505. Okay. 771-0820.
+Oh, thank you, Art. Area code 505.
+
+[02:37:49] Art Bell:  
+Okay.
+
+[02:37:50] Richard C. Hoagland:  
+771-0820.
 
 [02:37:53] Art Bell:  
 Zero eight what?

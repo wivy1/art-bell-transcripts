@@ -2661,7 +2661,13 @@ Anyway, what's on your mind?
 Well, one of the main differences between the Mexican population and the American population, as far as formatting a revolution is concerned, is that
 
 [02:55:25] Art Bell:  
-You didn't call earlier, did you? No. No. Sounds like an extension of my earlier call.
+You didn't call earlier, did you?
+
+[02:55:26] Caller 30 (Old Joe):  
+No.
+
+[02:55:27] Art Bell:  
+No? Sounds like an extension of my earlier call.
 
 [02:55:30] Art Bell:  
 And so the difference is

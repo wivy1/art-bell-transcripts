@@ -1085,7 +1085,13 @@ But you know, so I understand that oath of silence thing, and I think that they'
 I don't expect Doctor Mitchell to come on this morning and say, you know, Richard C. Hoagland's right. We didn't tell you about the twenty mile high structures. You know, we just sort of left it out at the time, and I don't expect to hear that.
 
 [01:13:55] Caller 22 (CJ):  
-Oh, right. I understand that, and that that comes along with my what if. I want people to imagine this now. Tomorrow, a UFO, a nice large one, lands at the UN, and they walk inside and they talk for two hours, and the whole time, all the world's got TV cameras. You know, CNN and everybody else has got their TV cameras there. What do you imagine the percentage of people that would just go absolutely bonkers and think their life is over, and you know, the world would just be in a total uproar? Yeah. So I think you know you're right when you say you don't think that they're ready. The Brookings report is probably right.
+Oh, right. I understand that, and that that comes along with my what if. I want people to imagine this now. Tomorrow, a UFO, a nice large one, lands at the UN, and they walk inside and they talk for two hours, and the whole time, all the world's got TV cameras. You know, CNN and everybody else has got their TV cameras there. What do you imagine the percentage of people that would just go absolutely bonkers and think their life is over, and you know, the world would just be in a total uproar?
+
+[01:14:23] Art Bell:  
+Yeah.
+
+[01:14:23] Caller 22 (CJ):  
+So I think you know you're right when you say you don't think that they're ready. The Brookings report is probably right.
 
 [01:14:29] Art Bell:  
 Sure it is.

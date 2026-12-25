@@ -607,7 +607,7 @@ You don't have to answer any of these. I'm just I'm trying to get to the bottom 
 [00:36:44] Ken:  
 Right. Well, I started getting really frustrated about it. Is how I was ended up reacting, which is it's kind of weird because since we've gotten out of there and we've been sitting there talking about it, it's like you know I knew what was going on, but something wasn't letting me deal with it the way that I should have.
 
-[00:37:05] Unknown Speaker 1:  
+[00:37:05] Art Bell:  
 Huh.
 
 [00:37:06] Ken:  
@@ -773,10 +773,7 @@ Yeah, and it's filled back in. And so I called. She called me on her lunch break
 From where you had to. Right
 
 [00:42:38] Ken:  
-From where I had dog. It did
-
-[00:42:39] Unknown Speaker 2:  
-It.
+From where I had dug. It did it.
 
 [00:42:39] Art Bell:  
 Ken, hold on. We're at the top of the hour. Just stay right where you are. Oh, this is one for the books. One from Oregon, Ken and Sherry. I'm Art Bell. This is Coast to Coast AM in the nighttime.
@@ -878,13 +875,16 @@ Oh yes, that was my thoughts. I come down there, and she just freaks and goes ru
 You had told her about the room and the dog and all the rest of it.
 
 [00:49:45] Ken:  
-She was there.
-
-[00:49:45] Unknown Speaker 3:  
-What happened?
+She was there when it happened.
 
 [00:49:45] Art Bell:  
-Oh, she was there. So she knew about all this,
+Oh, she was there.
+
+[00:49:47] Ken:  
+Yeah.
+
+[00:49:47] Art Bell:  
+So she knew about all this,
 
 [00:49:48] Ken:  
 Right? Exactly.
@@ -892,11 +892,8 @@ Right? Exactly.
 [00:49:49] Art Bell:  
 So she knew something was in that room or under,
 
-[00:49:53] Unknown Speaker 4:  
-Right,
-
 [00:49:53] Ken:  
-Or something's you know been there for some time, or that's with a power or whatever it is there that's coming from, or you know, I don't know, but whatever it is, it's bad. It's pure evil. It's death.
+Right, or something's you know been there for some time, or that's with a power or whatever it is there that's coming from, or you know, I don't know, but whatever it is, it's bad. It's pure evil. It's death.
 
 [00:50:03] Art Bell:  
 So you find her with a shovel in her hand, saying she's going to get it.
@@ -1051,17 +1048,14 @@ So, at what point did you two say, "That's it"? That must have been the point.
 [00:56:53] Ken:  
 Well, this this is anyway. So I, that was later. Well, actually, the next day or later that night. That that was it, because I look out out there and there was no nothing there. And I turn around and she's back pedaling towards the windows,
 
-[00:57:10] Unknown Speaker 5:  
+[00:57:10] Art Bell:  
 Right?
 
 [00:57:11] Ken:  
 Trying to find some security, get her back up against something. And I, you know, run in there and I grab her. Come on! And I look out the door and it's clear still. And it's like, come on, Sherry! And down the stairs we went, and we ran out of the house. So we're standing out there in the driveway, just trembling, shaking. And I'm like, oh, my wallet, my keys are on the dresser in the bedroom. Great, you know, that means I got to go back in the house.
 
 [00:57:30] Art Bell:  
-Yeah,
-
-[00:57:30] Unknown Speaker 6:  
-Yep.
+Yeah, yep.
 
 [00:57:31] Ken:  
 So we just kind of hung out there for a little bit and went back in, and normal. It was like nothing going on, you know.
@@ -1134,7 +1128,7 @@ Right,
 [00:59:53] Ken:  
 And we went to bed that night, and the activity moved from downstairs up to our room, Sherry went to sleep at like 11:30, and I laid there till 3:30 watching this stuff. And I go, I got to go to sleep, and I'm looking. It's like almost four o'clock, and because I got to get up and go to work. So I lay in there on my side, and I close my eyes. And the next thing I know, the comforter is just sucked around me, and I'm rolled over flat on my back like I'm in a mummy bag. You know, one of them zip-up sleeping bags that you can't hardly move in.
 
-[01:00:23] Unknown Speaker 7:  
+[01:00:23] Art Bell:  
 Right.
 
 [01:00:24] Ken:  
@@ -1364,13 +1358,10 @@ Why would anybody want that?
 Well, evidently, there's this is this has hasn't come out yet. And you mentioned a little bit about this these cells that they're getting out of bones?
 
 [01:15:45] Art Bell:  
-Ah, human stem cells that would appear to be able to reproduce every single organ in your body. That's
-
-[01:15:53] Unknown Speaker 8:  
-That's.
+Ah, human stem cells that would appear to be able to reproduce every single organ in your body from this.
 
 [01:15:53] Caller 2 (Chuck):  
-This is another scientist on the east coast that's doing the same thing. It's along the same lines, and I had never heard them before the, and I these guys that were doing the video wouldn't tell me anything about it, but my friend, the collector, said they're calling spore cells, and they're extremely microscopic.
+That's, that's, this is another scientist on the east coast that's doing the same thing. It's along the same lines, and I had never heard them before the, and I these guys that were doing the video wouldn't tell me anything about it, but my friend, the collector, said they're calling spore cells, and they're extremely microscopic.
 
 [01:16:12] Art Bell:  
 So what do you think they were trying to do? Reproduce this?
@@ -1438,11 +1429,8 @@ Can you can you tell me where this lab was?
 [01:19:56] Caller 2 (Chuck):  
 It's in Massachusetts.
 
-[01:19:57] Unknown Speaker 9:  
-Massachusetts,
-
-[01:19:58] Art Bell:  
-All right.
+[01:19:57] Art Bell:  
+Massachusetts, all right.
 
 [01:19:59] Caller 2 (Chuck):  
 And
@@ -1451,13 +1439,10 @@ And
 I knew this kind of stuff was going on in labs privately around the world. I knew, right?
 
 [01:20:04] Caller 2 (Chuck):  
-And this this guy, you know, I I talked to his secretary, and he's a professor, and and really what he's involved in his-he's a real bigwig professor, and he-it doesn't sound like this is something he's doing on the side. Like you say, it's-it's not a-he's not a full-time researcher. It evidently this guy and his brother involved in
-
-[01:20:27] Unknown Speaker 10:  
-It. So
+And this this guy, you know, I I talked to his secretary, and he's a professor, and and really what he's involved in his-he's a real bigwig professor, and he-it doesn't sound like this is something he's doing on the side. Like you say, it's-it's not a-he's not a full-time researcher. It evidently this guy and his brother involved in it.
 
 [01:20:28] Art Bell:  
-This this was a good money-making venture for you.
+So this this was a good money-making venture for you.
 
 [01:20:31] Caller 2 (Chuck):  
 Well, I-I had the time of my life because I carved bone and ivory, and I-I got some just tons of neat material to work. And I did. I made it. I made a no. I made a couple thousand dollars, and I got some really good contacts. But I got word of mouth from my friend who is the fossil collector that they there were some the meat had been frozen and thawed, but they were able to inside one of the bones get some of these spore cells and cultivate them. So I just thought it was kind of going along. I tried to call you a couple times when you were talking about cloning, but
@@ -1520,16 +1505,13 @@ But the they have found evidence in Russia, like on Wrangel Island, three thousa
 I know, but I know, but Christ was, you know, just right two 2002. Right, so you're talking about 20,000 years, and it was still maybe a blink in cosmic time. But I'm telling you, 20,000 years evolutionary, and in terms of the world's history as we know it, say since Christ, gosh, folks, that's a pretty ancient animal and a pretty modern world. And why do I always think something like this is going to go
 
 [01:23:39] Caller 2 (Chuck):  
-Wrong? Well, it could. It very well could. And you know, I believe that the reason that these animals aren't here anymore is because of man. And I, I, you know, I, I look at it from a Christian perspective that the man that Earth was designed and and very and it was so much more complex and beautiful. And because of of what man has done to it by not taking care of the environment and not following the the rule book, things have gotten the way they are, and we're continuing to lose species, and you know we're really really messing things
+Wrong? Well, it could. It very well could. And you know, I believe that the reason that these animals aren't here anymore is because of man. And I, I, you know, I, I look at it from a Christian perspective that the man that Earth was designed and and very and it was so much more complex and beautiful. And because of of what man has done to it by not taking care of the environment and not following the the rule book, things have gotten the way they are, and we're continuing to lose species, and you know we're really really messing things up.
 
 [01:24:10] Art Bell:  
-Up. Still, doesn't it slightly give you the heebie-jeebies?
+Still, doesn't it slightly give you the heebie-jeebies?
 
-[01:24:13] Unknown Speaker 11:  
-It
-
-[01:24:14] Caller 2 (Chuck):  
-Does. To be honest with you, art.
+[01:24:13] Caller 2 (Chuck):  
+It does. To be honest with you, Art.
 
 [01:24:15] Art Bell:  
 To be going out and digging. I mean, bones are one thing, but digging up essentially fresh meat from twenty thousand years ago and sending it to a scientist in Massachusetts.
@@ -2495,19 +2477,16 @@ Yes.
 I've been listening to talk shows for many, many years, but I got turned on to you. I was channel searching a couple of weeks back, and you played "Some Velvet Morning". It knocked me out.
 
 [02:14:55] Art Bell:  
-Oh, that song has knocked me out since I've heard it again. Yes. By the way, be sure your radio's off all the way, please. Okay,
+Oh, that song has knocked me out since I've heard it again. Yes. By the way, be sure your radio's off all the way, please.
 
 [02:15:01] Caller 12 (Dave):  
-It's about thirty feet away. Is it?
+Okay, it's about thirty feet away. Is it?
 
-[02:15:03] Unknown Speaker 12:  
-I
-
-[02:15:04] Art Bell:  
-Will. Is
+[02:15:03] Art Bell:  
+I will.
 
 [02:15:04] Caller 12 (Dave):  
-This better?
+Is this better?
 
 [02:15:05] Art Bell:  
 No, don't do that.
@@ -2776,19 +2755,16 @@ To an atheist.
 To an atheist. Because
 
 [02:28:25] Art Bell:  
-Well, I'll ask. Lack
+Well, I'll ask.
 
 [02:28:26] Caller 13 (Shane):  
-Of belief. Yeah, no, I
+Lack of belief.
 
 [02:28:27] Art Bell:  
-Understand.
+Yeah, no, I understand.
 
-[02:28:27] Unknown Speaker 13:  
-You know,
-
-[02:28:28] Caller 13 (Shane):  
-Sour the milk or whatever.
+[02:28:27] Caller 13 (Shane):  
+You know, sour the milk or whatever.
 
 [02:28:29] Art Bell:  
 I got you. All right, Thank you very much. Do these things happen to atheists? Oh, yes, I think so. How they react? It is an interesting question, and perhaps an atheist out there who's had something like this happen would be willing to comment. That would be intriguing to hear, wouldn't it? West of the Rockies, you're on the air. Hello.

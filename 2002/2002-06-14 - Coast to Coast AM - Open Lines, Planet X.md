@@ -1846,13 +1846,13 @@ Is that me?
 That's you.
 
 [01:56:08] Caller 26:  
-Oh gosh! It's him. It's him, Stephen. He's here. Hey. You're on the air. No kidding. I listen to 710 out of Kansas City.
+Oh gosh! It's him. It's him, Stephen. He's here. Hey. You're on the air. No kidding. I listen to 710 out of Kansas City. AM.
 
 [01:56:19] Art Bell:  
-AM KCMO,
+KCMO, yeah.
 
 [01:56:20] Caller 26:  
-Yeah. Yeah, Mike Murphy thing. Only I don't get to hear him all that often because I'm a night worker now.
+Yeah, Mike Murphy thing. Only I don't get to hear him all that often because I'm a night worker now.
 
 [01:56:25] Art Bell:  
 Yeah, well, once you become a night person, if you take to it, then you'll be a night person for the rest of your life.

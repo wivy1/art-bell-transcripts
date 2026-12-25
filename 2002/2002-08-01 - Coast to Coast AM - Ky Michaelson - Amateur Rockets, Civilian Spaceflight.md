@@ -1875,28 +1875,40 @@ Do any of them ask if you've been psychologically profiled? No. No. Have you bee
 No, I'm scared to know.
 
 [02:15:29] Art Bell:  
-You know, I would think. Well, anyway, let's go to the line and see what people do ask. West of the Rock, or West of the Rockies. You're on the air with Ky Michaelson. Hello. Yeah.
+You know, I would think. Well, anyway, let's go to the line and see what people do ask. West of the Rock, or West of the Rockies. You're on the air with Ky Michaelson. Hello.
 
 [02:15:38] Caller 5:  
-Hi,
+Yeah, hi, gentlemen.
 
 [02:15:39] Art Bell:  
-Gentlemen. Boy, what am I hearing going in the background there?
+Boy, what am I hearing going in the background there?
 
 [02:15:42] Caller 5:  
-Is
+Is it me?
 
 [02:15:42] Art Bell:  
-It me? Yeah. Something sounds like a big engine running in the background. Oh, that's
+Yeah. Something sounds like a big engine running in the background.
 
 [02:15:46] Caller 5:  
-Weird. I hear that too. Kind of a gun. I'm on a Sanyo, you know, the digital you guys sold. It was really good. Uh huh. That better? No. I'm moving.
+Oh, that's weird. I hear that too. Kind of a gun. I'm on a Sanyo, you know, the digital you guys sold. It was really good.
+
+[02:15:54] Art Bell:  
+Uh huh.
+
+[02:15:55] Caller 5:  
+That better?
+
+[02:15:56] Art Bell:  
+No.
+
+[02:15:56] Caller 5:  
+I'm moving.
 
 [02:15:57] Art Bell:  
-No, it sounds like. Anyway, go ahead,
+No, it sounds like. Anyway, go ahead, sir.
 
 [02:16:00] Caller 5:  
-Sir. Gee whiz, I'm sorry. yeah, I was wondering if we were going to have a bicentennial visit again over the Capitol, and I guess it turns out we did. Because they were just saying that 50 years, you know, it was years ago that we had all those sightings over
+Gee whiz, I'm sorry. yeah, I was wondering if we were going to have a bicentennial visit again over the Capitol, and I guess it turns out we did. Because they were just saying that 50 years, you know, it was years ago that we had all those sightings over
 
 [02:16:14] Art Bell:  
 The Capitol. Yeah, you're talking about the recent attempt at interception by the F-16s, yes? Absolutely.

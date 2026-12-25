@@ -2726,10 +2726,16 @@ Yes. Hello, Art. This is Richard, and I'm calling from Tucson, Arizona.
 Yes, sir.
 
 [02:26:03] Caller 6 (Richard):  
-And I've got a few questions for Mr. Green and a comment on time travel. All right. I would like to go ahead and
+And I've got a few questions for Mr. Green and a comment on time travel.
+
+[02:26:09] Art Bell:  
+All right.
+
+[02:26:09] Caller 6 (Richard):  
+And I would like to go ahead and-
 
 [02:26:11] Art Bell:  
-we'll start asking.
+Well, start asking.
 
 [02:26:12] Caller 6 (Richard):  
 Ask my questions, then talk about my time travel, and just throw that out and
@@ -2879,10 +2885,10 @@ Yeah.
 So there's a lot of interesting thinking going on out there. Then the other side is
 
 [02:32:48] Wayne Green:  
-your doctor won't
+Your doctor won't tell you about it.
 
 [02:32:48] Art Bell:  
-tell you about it. No, but look, in the traditional medical field, they are beginning to make progress with regard to AIDS. People have stopped dying in the numbers they were dying in America, where people can afford this soup of stuff that does seem to combat the virus. Do you have any comment on that? I know you're not a big friend of the traditional medical establishment, but they have made gains.
+No, but look, in the traditional medical field, they are beginning to make progress with regard to AIDS. People have stopped dying in the numbers they were dying in America, where people can afford this soup of stuff that does seem to combat the virus. Do you have any comment on that? I know you're not a big friend of the traditional medical establishment, but they have made gains.
 
 [02:33:16] Wayne Green:  
 No, I'm not a big fan of it, and I'm not sure that they've made so many gains as the virus or whatever it is has not spread anywhere near as fast as they were predicting.
@@ -2924,16 +2930,16 @@ That's right. That's because the manufacturers do not want to have stormtroopers
 Yeah.
 
 [02:34:28] Wayne Green:  
-That the FDA is put there for using
+That the FDA is put there for using things that work.
 
 [02:34:31] Art Bell:  
-things that work. No, he's right about this, ma'am. In other words, if they called it what they really mean it to be called, they would be called a false claim, and the stormtroopers would come in. I mean, hell, they're raiding vitamin stores now.
+No, he's right about this, ma'am. In other words, if they called it what they really mean it to be called, they would be called a false claim, and the stormtroopers would come in. I mean, hell, they're raiding vitamin stores now.
 
 [02:34:46] Caller 8:  
-Was that how you got yours? I just, I just got. You
+Was that how you got yours? I just, I just got-
 
 [02:34:50] Wayne Green:  
-need, you need to read some of the books and my guide, which go into that.
+You need, you need to read some of the books and my guide, which go into that.
 
 [02:34:54] Caller 8:  
 Well, I didn't get a how-to book like Art said. He got a book saying.

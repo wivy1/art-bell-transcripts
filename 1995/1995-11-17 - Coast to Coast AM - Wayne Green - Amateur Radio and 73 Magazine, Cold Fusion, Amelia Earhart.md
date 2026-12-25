@@ -2059,16 +2059,16 @@ Okay, six zero three.
 Right.
 
 [01:53:44] Wayne Green:  
-Five eight eight.
+588.
 
 [01:53:45] Art Bell:  
-Five eight
+588.
 
 [01:53:47] Wayne Green:  
-Eight. Three two zero five.
+3205.
 
 [01:53:48] Art Bell:  
-Three two zero five. Get ready.
+3205. Get ready.
 
 [01:53:50] Wayne Green:  
 That's my one at home, my personal number.

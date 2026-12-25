@@ -1128,7 +1128,13 @@ Wow. I think I'm having trouble with my phone. I didn't catch all that.
 No.
 
 [01:11:12] Albert Taylor:  
-I can tell you this, Art. Yeah. Voyeurism, watching someone undress, is a little bit different than astral sex. Astral sex is a sharing of energies and emotions and feelings, and it definitely does happen. And it just it happens generally to the beginner traveler, the novice.
+I can tell you this, Art.
+
+[01:11:16] Art Bell:  
+Yeah.
+
+[01:11:18] Albert Taylor:  
+Voyeurism, watching someone undress, is a little bit different than astral sex. Astral sex is a sharing of energies and emotions and feelings, and it definitely does happen. And it just it happens generally to the beginner traveler, the novice.
 
 [01:11:37] Art Bell:  
 So it's entirely possible. What she just wrote there is a dead flat truth?

@@ -853,10 +853,10 @@ Go ahead.
 Okay, it's 1-800-243-1438
 
 [01:48:43] Art Bell:  
-One four
+1438.
 
 [01:48:43] Michael Heiser:  
-Three eight. If you go to Amazon, you're going to pay double. That's nice for me, but it's not nice for you.
+If you go to Amazon, you're going to pay double. That's nice for me, but it's not nice for you.
 
 [01:48:47] Art Bell:  
 Right. If you go up to the website, The Bible Code Myth.

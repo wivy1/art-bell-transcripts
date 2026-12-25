@@ -14,7 +14,13 @@ It is, and I'm Art Bell. Hi, everybody. It is Sunday once again, and here we are
 Well, hi, Art, and welcome to more new stations. I'm glad to hear Dreamland is expanding, and glad to hear the accolade in Arizona.
 
 [00:03:18] Art Bell:  
-Yeah, isn't that something? Yeah. Best all best talk show award, and I believe that it was the first time that that award was ever given to an outside show or a syndicated program. So we're pretty proud of it.
+Yeah, isn't that something?
+
+[00:03:19] Linda Moulton Howe:  
+Yeah.
+
+[00:03:20] Art Bell:  
+Best all best talk show award, and I believe that it was the first time that that award was ever given to an outside show or a syndicated program. So we're pretty proud of it.
 
 [00:03:31] Linda Moulton Howe:  
 Well, it's great, and you know, last week on Dreamland, as we keep trying to stay at the edge of stories that are breaking on several fronts, ranging from
@@ -545,10 +551,10 @@ May be. It may be possible. It may be possible to create something like that. Th
 That's right.
 
 [00:44:31] Elton Elliott:  
-And some of his comments and some of the comments the viewers made about life and how special it is. And the question is, can we we create life? If you mean, could we create something that is small on the order of a virus or a bacteria? No.
+And some of his comments and some of the comments the viewers made about life and how special it is. And the question is, can we we create life? If you mean, could we create something that is small on the order of a virus or a bacteria?
 
-[00:44:50] Art Bell:  
-I don't mean that.
+[00:44:48] Art Bell:  
+No. I don't mean that.
 
 [00:44:50] Elton Elliott:  
 You don't mean that.
