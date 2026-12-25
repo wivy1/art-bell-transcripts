@@ -2262,7 +2262,7 @@ Yeah, that's why I listen to it. I lived in Las Vegas for a while. Anyway, have 
 Ah, yes, I have.
 
 [02:03:04] Caller 37 (Sheldon):  
-Okay. is that a pretty good radio show to listen to?
+Okay. Is that a pretty good radio show to listen to?
 
 [02:03:07] Art Bell:  
 That I don't know. I've heard of the show. I've never heard it.
@@ -2322,7 +2322,7 @@ Yeah, art.
 Yes, that's me.
 
 [02:04:21] Caller 38:  
-Yeah. you were just talking about people who work nights.
+Yeah. You were just talking about people who work nights.
 
 [02:04:25] Art Bell:  
 A little bit. Yes. Where are you?

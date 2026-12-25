@@ -1227,7 +1227,7 @@ Hello.
 Hi.
 
 [01:59:47] Caller 4 (Leonard's little sister):  
-Hi. this is Leonard's little sister, and
+Hi. This is Leonard's little sister, and
 
 [01:59:53] Art Bell:  
 This is Leonard's little sister.

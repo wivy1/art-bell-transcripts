@@ -1835,13 +1835,13 @@ Well, but they wouldn't be. That's just it, though. They wouldn't be human being
 Well, I'm afraid that we would then have to talk about what would they be. I'm not sure they wouldn't be human beings. I think that we would recognize that if they were not human beings, they were sufficiently close that we would, as a same moral philosophy, they have an interest. Namely, their interest is not to be treated in ways that we would treat subhumans that we have created in ways to be subservient, which is to say, we would want to give them the same rights that we have.
 
 [02:30:07] Art Bell:  
-Well, at what percentage of human full human DNA do your moral objections begin? Considering that there's two percent difference between the highest primate and humans,
+Well, at what percentage of human full human DNA do your moral objections begin? Considering that there's 2% difference between the highest primate and humans,
 
 [02:30:22] Ronald Munson:  
 I have no answer to the question. And indeed, I would say that we still have we still haven't dealt with the problems of our neighboring species, which some people say are sibling species like the chimps.
 
 [02:30:39] Art Bell:  
-Well, yeah, we but we lose to us. Yes, that there's advocates, but, Professor, they are used in all kinds of medical experiments, with just a two percent difference.
+Well, yeah, we but we lose to us. Yes, that there's advocates, but, Professor, they are used in all kinds of medical experiments, with just a 2% difference.
 
 [02:30:53] Ronald Munson:  
 Not so much anymore, I'm pleased to say. And it may well be, goes back to a principle of yours, it may be that they are not used so much anymore, not because they are almost sibling species, but because they are so expensive. Well, I think this might be a case, though, in which what is right turns out to be also what is prudent, and what is prudent turns out to be what is right.

@@ -1510,7 +1510,7 @@ The reason I say this is because I know you're very skeptical about what's his n
 Oh yes.
 
 [02:37:11] Caller 19 (Phil):  
-Even aside of him, it is very important to have the cynics to drive to the truth. Me being one of them, yet I have quote unquote people tell me ESP because I can guess the numbers out of their head from one to a hundred with a rate of about eighty percent hit, and yet, I am not a believer. I'm still waiting for facts to come in on my own self. Never minding that on Uri Geller, not being able to do it because there was a video camera. Well, he had done this on TV in front of many cameras with many people watching him under many circumstances.
+Even aside of him, it is very important to have the cynics to drive to the truth. Me being one of them, yet I have quote unquote people tell me ESP because I can guess the numbers out of their head from one to a hundred with a rate of about 80% hit, and yet, I am not a believer. I'm still waiting for facts to come in on my own self. Never minding that on Uri Geller, not being able to do it because there was a video camera. Well, he had done this on TV in front of many cameras with many people watching him under many circumstances.
 
 [02:37:54] Art Bell:  
 Yeah, but I'm not sure that the Tonight Show, for example, is the same as a laboratory with a video camera pointed at you for scientific documentation. It's not the same thing. I don't know. There's a lot of controversy about Uri Geller, isn't there, Lynne?

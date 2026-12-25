@@ -215,10 +215,10 @@ Yeah, that explains a lot of it. And then, if you eliminate those people who are
 Sure.
 
 [00:26:54] Peter Davenport:  
-My suspicion, Art, is that as well known as our center is, as long as we've been here, 25 years, we are capturing probably a very, very small percentage of one percent of all of the UFO sightings that take place. Not only over our country, but they're taking place, of course, around the world. People say, "Well, there are a lot of reports on your website." Indeed, that's correct. When you multiply that by a hundred or a thousand or ten thousand, that'll give people some rough idea of how many UFOs or strange events, let's call them for now, are being witnessed all across the United States.
+My suspicion, Art, is that as well known as our center is, as long as we've been here, 25 years, we are capturing probably a very, very small percentage of 1% of all of the UFO sightings that take place. Not only over our country, but they're taking place, of course, around the world. People say, "Well, there are a lot of reports on your website." Indeed, that's correct. When you multiply that by a hundred or a thousand or ten thousand, that'll give people some rough idea of how many UFOs or strange events, let's call them for now, are being witnessed all across the United States.
 
 [00:27:37] Art Bell:  
-Well, that kind of statistic also works, for example, in talk radio, where we know that less than one tenth of one percent of a talk audience ever, in their lifetime, will pick up a telephone and call a talk show.
+Well, that kind of statistic also works, for example, in talk radio, where we know that less than one tenth of 1% of a talk audience ever, in their lifetime, will pick up a telephone and call a talk show.
 
 [00:27:52] Peter Davenport:  
 Yeah,

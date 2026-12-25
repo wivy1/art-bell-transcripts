@@ -3149,7 +3149,7 @@ It's called "The Oh of Pleasure".
 "Oh of Pleasure".
 
 [03:19:56] Art Bell:  
-Okay. Yes. huh.
+Okay. Yes. Huh.
 
 [03:19:57] Caller 40:  
 Who does it?

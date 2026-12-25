@@ -1815,7 +1815,7 @@ Whitley Strieber.
 Thank you. But he ought to keep hers.
 
 [01:38:06] Art Bell:  
-Well, he's yeah, he's thinking about having it removed. where is yours?
+Well, he's yeah, he's thinking about having it removed. Where is yours?
 
 [01:38:11] Caller 29 (Nancy):  
 It's in my head.
@@ -2661,7 +2661,13 @@ Good night, Art.
 Good night. First-time caller line, you're on the air. Hello. What have been? Wild card line, you're on the air. Good morning.
 
 [02:05:38] Caller 42:  
-Hi. Good morning, Art. I have a couple of questions about cloning, but first of all, I think it's pretty obvious how much the Trilateral Commission paid you. How much? It's not very much money, but you couldn't resist the symbolic significance. $666,000.
+Hi. Good morning, Art. I have a couple of questions about cloning, but first of all, I think it's pretty obvious how much the Trilateral Commission paid you.
+
+[02:05:45] Art Bell:  
+How much?
+
+[02:05:46] Caller 42:  
+It's not very much money, but you couldn't resist the symbolic significance. $666,000.
 
 [02:05:51] Art Bell:  
 Of course, sir. You've hit it right on the head.
@@ -4121,7 +4127,7 @@ I take it you're a you're a stern fan, right?
 Yeah, straight.
 
 [02:54:14] Art Bell:  
-All right. do you? I saw the trailer the other night where he stands there getting hit by the frisbee.
+All right. Do you? I saw the trailer the other night where he stands there getting hit by the frisbee.
 
 [02:54:21] Caller 61:  
 Yeah.

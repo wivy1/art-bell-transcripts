@@ -1013,7 +1013,7 @@ Okay.
 That's a new one.
 
 [01:08:59] Mark Hazlewood:  
-Okay. Mid-'70s, there was starting of an increase of volcanism and seismic activity. Between the mid-'70s and now, that has increased 500 percent. There's a history of the worst approach changes starting seven years prior to the passing. At the end of '95, suddenly deep quakes jumped up and started to double worldwide. That had a domino effect, and now it's upwards of 7.0 earthquakes and above that have significantly increased just in the last two years.
+Okay. Mid-'70s, there was starting of an increase of volcanism and seismic activity. Between the mid-'70s and now, that has increased 500%. There's a history of the worst approach changes starting seven years prior to the passing. At the end of '95, suddenly deep quakes jumped up and started to double worldwide. That had a domino effect, and now it's upwards of 7.0 earthquakes and above that have significantly increased just in the last two years.
 
 [01:09:43] Art Bell:  
 Deep quakes are interesting. There was one down off the coast of South America a few years ago. It was really, really interesting. It was like 800 and something miles deep. That's really deep, and it was felt all the way across North America. You know, I mean, that's incredible. One of the deepest quakes ever recorded. I'm remembering that.

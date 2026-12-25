@@ -797,7 +797,7 @@ Oh, I absolutely do. In fact, longtime listeners may recall the very earliest pa
 Yeah,
 
 [01:00:00] Jeffrey Long:  
-There were beings and there were monsters and there were they seemed to be harming other people and it was just horrible the sounds and the sights. She was floating above this, looking down on this, were very dramatic. Art, frightening near death experiences happen about fifteen percent of the time. Some of the most horrific things that I've ever read in my life are from that very very very small percentage of people that have hellish near death experiences. But there's more to it than that. Even the near death experiencers over time will come to process their experience and actually grow spiritually themselves. That's an interesting topic and perhaps if we have some time to go into that a little bit further, we could explain that.
+There were beings and there were monsters and there were they seemed to be harming other people and it was just horrible the sounds and the sights. She was floating above this, looking down on this, were very dramatic. Art, frightening near death experiences happen about 15% of the time. Some of the most horrific things that I've ever read in my life are from that very very very small percentage of people that have hellish near death experiences. But there's more to it than that. Even the near death experiencers over time will come to process their experience and actually grow spiritually themselves. That's an interesting topic and perhaps if we have some time to go into that a little bit further, we could explain that.
 
 [01:00:42] Art Bell:  
 In a high percentage of the cases of those who face hell, they do change their lives.
@@ -1940,7 +1940,7 @@ Yeah, but most of them aren't going to share that immediately because I mean the
 Ultimately, whenever we hear about it, doctor, how often, how frequently does a full life experience, you know, the movie of your life unrolling before you, like here it is, baby, your life, this is your life.
 
 [02:23:34] Jeffrey Long:  
-That's a so-called life review. Vicki had a very detailed life review where she saw everything from the moment of her birth to the time of accident, and then further sensed what everybody else was sensing and feeling that interacted with her. Those are among the most detailed of life reviews. Those are relatively uncommon, probably in the ten or twenty percent range. Most life reviews that I've seen involve just seeing images of your life. There can be often moving at a very very rapid pace, and that's a more typical life review. But it's often the highlights of the life that you lived.
+That's a so-called life review. Vicki had a very detailed life review where she saw everything from the moment of her birth to the time of accident, and then further sensed what everybody else was sensing and feeling that interacted with her. Those are among the most detailed of life reviews. Those are relatively uncommon, probably in the 10 or 20% range. Most life reviews that I've seen involve just seeing images of your life. There can be often moving at a very very rapid pace, and that's a more typical life review. But it's often the highlights of the life that you lived.
 
 [02:24:10] Art Bell:  
 Highlights would be good.

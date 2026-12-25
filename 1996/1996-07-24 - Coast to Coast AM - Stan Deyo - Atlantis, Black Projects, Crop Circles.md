@@ -470,7 +470,7 @@ And there's a lot of things I've learned since then that you know I've either du
 Stan. Can you tell me what speeds they're capable of?
 
 [00:45:43] Stan Deyo:  
-Well, the fastest ones. are capable of incredible, apparently instantaneous accelerations from stop to say 100,000 feet in 11 seconds. That'd be like going 20 miles in 11 seconds from dead stop.
+Well, the fastest ones are capable of incredible, apparently instantaneous accelerations from stop to say 100,000 feet in 11 seconds. That'd be like going 20 miles in 11 seconds from dead stop.
 
 [00:46:02] Art Bell:  
 Wow!
@@ -500,7 +500,7 @@ Yeah, I had a question for both you and Stan. But I'll do Stan's first. Stan.
 Yes, Jason.
 
 [00:47:00] Caller 6 (Jason):  
-Let's see. over here where I'm living at, we're sitting basically on the New Madrid Fault.
+Let's see. Over here where I'm living at, we're sitting basically on the New Madrid Fault.
 
 [00:47:07] Stan Deyo:  
 Ah, yes.

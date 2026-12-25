@@ -666,7 +666,7 @@ Well, they probably are.
 Then why?
 
 [01:13:47] Bryan Sykes:  
-They certainly have been. They certainly have been in the past, and that's how, because I, my research team, has been looking at Y chromosomes distributed throughout the world, and we see very clearly particular Y chromosomes that have done really extraordinarily well, and they're by and large, well, always in so far, linked back to historical figures who have not necessarily been as cruel and unpleasant as Genghis Khan, but certainly associated very strongly with wealth and power. And the best examples, I suppose, of those are the chiefs of Scottish clans. Well, we've done some work and linked back, for example, amongst the Macdonalds. 20 percent of people called Macdonald are related directly to the founder of the clan. Again, living about the same time as Genghis Khan.
+They certainly have been. They certainly have been in the past, and that's how, because I, my research team, has been looking at Y chromosomes distributed throughout the world, and we see very clearly particular Y chromosomes that have done really extraordinarily well, and they're by and large, well, always in so far, linked back to historical figures who have not necessarily been as cruel and unpleasant as Genghis Khan, but certainly associated very strongly with wealth and power. And the best examples, I suppose, of those are the chiefs of Scottish clans. Well, we've done some work and linked back, for example, amongst the Macdonalds. 20% of people called Macdonald are related directly to the founder of the clan. Again, living about the same time as Genghis Khan.
 
 [01:14:43] Art Bell:  
 Isn't that something?

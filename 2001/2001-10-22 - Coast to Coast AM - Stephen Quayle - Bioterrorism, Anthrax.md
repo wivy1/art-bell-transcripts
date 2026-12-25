@@ -629,7 +629,7 @@ Yeah, let me quote what I would say. This is I would say the man who spent the l
 It is. Let me ask you this: If we are attacked in some major way with smallpox, what would happen? What should we expect?
 
 [01:09:55] Stephen Quayle:  
-Well, first of all, smallpox. You know, first of all, you've got to say: Is it a current strain of smallpox or a genetically altered strain of smallpox? No, no. You know, the bottom line is under the best of circumstances, 35 percent mortality rate with just the regular strain of smallpox. There's no. By the way, there are no drugs. There's no chemotherapy or anything. You basically have to isolate the patient, and there's not enough hospital beds. There's not enough doctors or nurses. See, this is the thing too. I think that the CDC has been very delinquent in not informing doctors and getting them prepared and up to speed for this eventuality and potentiality, even years ago.
+Well, first of all, smallpox. You know, first of all, you've got to say: Is it a current strain of smallpox or a genetically altered strain of smallpox? No, no. You know, the bottom line is under the best of circumstances, 35% mortality rate with just the regular strain of smallpox. There's no. By the way, there are no drugs. There's no chemotherapy or anything. You basically have to isolate the patient, and there's not enough hospital beds. There's not enough doctors or nurses. See, this is the thing too. I think that the CDC has been very delinquent in not informing doctors and getting them prepared and up to speed for this eventuality and potentiality, even years ago.
 
 [01:10:36] Art Bell:  
 Well, would smallpox be transmissible once released?

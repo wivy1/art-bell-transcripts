@@ -5798,19 +5798,52 @@ Listen! I have sources. You wouldn't believe that. Okay, I'm fixed up there.
 But anyway, my prediction is that you will double your finances due to winnings?
 
 [05:51:54] Art Bell:  
-Winnings? I just lost a hundred dollars.
+Winnings?
+
+[05:51:56] Caller 50:  
+Yep.
+
+[05:51:56] Art Bell:  
+I just lost $100.
 
 [05:51:58] Caller 50:  
-No, I mean I mean like a good gamble. Good gamble. A good gamble. A good gamble.
+No, I mean I mean like a good gamble. Good gamble.
+
+[05:52:07] Art Bell:  
+For a good gamble?
+
+[05:52:08] Caller 50:  
+A good gamble.
 
 [05:52:09] Art Bell:  
-All right. Well, I've been known to gamble, not not the type of gambling that goes on here in Nevada, but other kinds of gambling.
+All right. Well, I've been known to gamble, not not the type of gambling that goes on here in Nevada, but-
+
+[05:52:15] Caller 50:  
+Right.
+
+[05:52:16] Art Bell:  
+Other kinds of gambling. So-
 
 [05:52:17] Caller 50:  
-So, well, thank you. It's better than ending up in the hospital. That's one I had
+Hmm.
 
-[05:52:21] Caller 50:  
-Earlier. And by the way, my daughter, the one that that referred you to the the like, what was it now? She referred you to the desert rat. Oh yes. As as to you living in the desert, she assumed that you had like dunebuggies and stuff.
+[05:52:18] Art Bell:  
+Well, thank you. It's better than-
+
+[05:52:19] Caller 50:  
+Well-
+
+[05:52:19] Art Bell:  
+Ending up in the hospital. That's one I had earlier.
+
+[05:52:22] Caller 50:  
+And by the way, my daughter, the one that that referred you to the the like, what was it now? She referred you to the desert rat.
+
+[05:52:38] Art Bell:  
+Oh yes.
+
+[05:52:39] Caller 50:  
+As as to you living in the desert, she assumed that you had like dunebuggies and stuff.
 
 [05:52:46] Caller 50:  
 She laughed. She she quite frankly laughed a lot about the fact that you were going to send this Daryl guy from from the TV station home. That's what she was telling all her friends. She says he could kick a toolbox clear across the floor, and and he was going to send this guy home.

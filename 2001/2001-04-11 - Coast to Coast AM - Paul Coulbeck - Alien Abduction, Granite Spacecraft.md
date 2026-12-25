@@ -3620,7 +3620,7 @@ And the ZIP?
 89041.
 
 [03:26:45] Caller 21:  
-Okay. and I want to ask. And and you really
+Okay. And I want to ask. And and you really
 
 [03:26:49] Art Bell:  
 you really know how to spell Pahrump, right?

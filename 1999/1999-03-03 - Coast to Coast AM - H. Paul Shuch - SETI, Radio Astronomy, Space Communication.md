@@ -613,7 +613,7 @@ Thank you, Art. Before the break, we were talking about Project Phoenix, which w
 And of course, Phoenix, the symbol of rising from the ashes.
 
 [01:08:07] H. Paul Shuch:  
-Yes, it was beautiful symbolism. The name I think was very aptly chosen by our friends in California. The limitation to this wonderful science is when you do a targeted search, you're looking at only specific individual stars with very high gain, very narrow beam width antennas, and that means that if you guess wrong, if you're looking at a star and there's another star right next door with signals emanating from it, you'll miss those signals. That's inevitable. So you go through your list and you hope you picked right, and when you're done, when they're done with their list of a thousand stars, they will have looked with great sensitivity at one millionth of one percent of all the good candidate stars in our galaxy alone.
+Yes, it was beautiful symbolism. The name I think was very aptly chosen by our friends in California. The limitation to this wonderful science is when you do a targeted search, you're looking at only specific individual stars with very high gain, very narrow beam width antennas, and that means that if you guess wrong, if you're looking at a star and there's another star right next door with signals emanating from it, you'll miss those signals. That's inevitable. So you go through your list and you hope you picked right, and when you're done, when they're done with their list of a thousand stars, they will have looked with great sensitivity at one millionth of 1% of all the good candidate stars in our galaxy alone.
 
 [01:08:52] Art Bell:  
 Wow, one millionth of one percent?

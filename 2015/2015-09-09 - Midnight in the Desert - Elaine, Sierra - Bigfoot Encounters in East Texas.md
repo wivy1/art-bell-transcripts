@@ -902,7 +902,7 @@ Are they far from you?
 They were probably about not even two miles away.
 
 [01:16:14] Art Bell:  
-Not even two miles. Wow. broken bones, huh?
+Not even two miles. Wow. Broken bones, huh?
 
 [01:16:19] Sierra:  
 Mm-hmm.

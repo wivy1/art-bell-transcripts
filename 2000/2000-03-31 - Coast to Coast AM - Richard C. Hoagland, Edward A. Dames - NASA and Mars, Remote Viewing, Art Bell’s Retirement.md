@@ -238,7 +238,7 @@ We will pursue. I'm just setting the stage here because then, after the Mars Cli
 Yeah,
 
 [00:19:33] Richard C. Hoagland:  
-The person who has been absolutely in NASA's corner one thousand percent and tells all of us out here, me included, you know you're all crazy. There's nothing going on. You're just seeing things, et cetera, et cetera. Suddenly, Oberg writes for a major wire service a story attacking NASA for not only knowing that there was a problem with the Mars Polar Lander before it got to Mars, but covering it up.
+The person who has been absolutely in NASA's corner 1,000% and tells all of us out here, me included, you know you're all crazy. There's nothing going on. You're just seeing things, et cetera, et cetera. Suddenly, Oberg writes for a major wire service a story attacking NASA for not only knowing that there was a problem with the Mars Polar Lander before it got to Mars, but covering it up.
 
 [00:19:59] Art Bell:  
 Yeah, very serious charge. And of course, from Oberg, who had been such a defender of NASA to be saying that, it's just astounding. So, y'all, any reasonable person out there listening right now has got to factor what you just heard in? How could he write such a story? How could there be such a big turnaround from Oberg? How?
@@ -1300,7 +1300,7 @@ Yeah, I had a question concerning, like, excuse me, a little nervous. What the q
 Good question. All right, eh?
 
 [02:29:45] Ed Dames:  
-It's a two part answer. They're naturals. People have natural ability if they learn the very rigorous structure well. They do exceedingly well. They can produce in this way. They produce about material, descriptive information about a target in a given amount of time as someone like me, for instance, who is not naturally psychic, but just very good in terms of the skill. But if they don't rein in their ego, or if they start bending the rules, bending the rigor, then they can slide back into the sixty percent from the ninety to the sixty percentile in terms of accuracy of information. So the rigor has to be there, and if you're naturally talented, that's good too.
+It's a two part answer. They're naturals. People have natural ability if they learn the very rigorous structure well. They do exceedingly well. They can produce in this way. They produce about material, descriptive information about a target in a given amount of time as someone like me, for instance, who is not naturally psychic, but just very good in terms of the skill. But if they don't rein in their ego, or if they start bending the rules, bending the rigor, then they can slide back into the 60% from the ninety to the sixty percentile in terms of accuracy of information. So the rigor has to be there, and if you're naturally talented, that's good too.
 
 [02:30:33] Art Bell:  
 All right, wildcard line, you're on the air with Major Ed Dames. Good morning.

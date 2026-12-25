@@ -113,7 +113,7 @@ It is. Well, scientists think that bacteria has been around for a long time in a
 Over the last year, we've seen an alarming increase in the amount of disease amongst reef-building corals. For instance, of 160 stations that we're surveying annually, in 1996 there were 25 stations with disease, and in 1997 there were 94, which is a 276% increase in the number of locations exhibiting disease in the Florida Keys. One of the things that involved in this study is that I feel privileged in being able to take data in a way that will actually give the scientific community and the lay public the real facts about what is happening. That's why these numbers are so frightening, because there's no way to dismiss them and say, oh, they're just arm waving scientists, or to dismiss them by saying, well, the only reason you saw an increase in diseases is because you're more aware of them now. That's not what happened. We took the data in a way that precluded observational bias, and after we did that, and after we worked so hard, those were the hard numbers that we came up with
 
 [00:20:16] Linda Moulton Howe (recording):  
-Over a 270 percent increase.
+Over a 270% increase.
 
 [00:20:19] James Porter (recording):  
 Well, and that's in the number of places exhibiting disease. You know, the numbers that you I haven't given you yet are about the number of species exhibiting disease are equally frightening. In 1996, we were only finding nine of 44 species exhibiting disease, but by 1997, there are 28 species of the 44 that we're monitoring. That's a 211% increase in the number of species exhibiting disease.
@@ -200,7 +200,7 @@ Yes, a lot of college generation students whom I teach are quite cynical and ups
 And that last sentence, I think, is in a sense an answer to your first question. Are that even scientists now are very seriously worried that we are on a path of increasing extinctions. And as Dr. Porter told me that in a normal healthy coral reef, there are at least 3,000 species of marine life that are dependent upon the coral for protection and for all of the things that the coral reefs provide as a kind of community. If the reef changes from an environment that's dominated by corals to one that's dominated by algae, for example, we would expect that fully two thirds of those species, that would be 2,000 of those species, would disappear. And there was a veterinarian at the University of Florida named Elliott Jacobson, who said about the mysterious tumors that have been killing all of these sea turtles all over the world faster than they are born. Now, this quote, he said, there's some worldwide problems going on, and how to tie it all together is not easy, but there seems to be a common denominator. And I think we've just heard from a man, Dr. Porter, who is addressing part of the problem from the standpoint of water, but he himself said that he thought that as we're looking into the future, in which he would agree that there seems to be scientific data to support that global weather is changing and perhaps in a permanent way. Perhaps we are in a permanent warming trend.
 
 [00:33:18] Art Bell:  
-Two things, Linda, that he said that hit me in the face: a 270 percent increase in disease of species at reporting locations,
+Two things, Linda, that he said that hit me in the face: a 270% increase in disease of species at reporting locations,
 
 [00:33:26] Linda Moulton Howe:  
 Right,

@@ -2060,7 +2060,7 @@ I I've written books about time and prophecy, because if we can predict the futu
 Right?
 
 [02:39:48] John A. Keel:  
-And that's a baffling problem. And I think someday the scientists are going to tackle that one, because the future has to be out there in some form, whether it's electronically or whatever. But the you know 15 percent of the population have the psychic ability to foretell the future. And by all logic, it's impossible unless the future exists.
+And that's a baffling problem. And I think someday the scientists are going to tackle that one, because the future has to be out there in some form, whether it's electronically or whatever. But the you know 15% of the population have the psychic ability to foretell the future. And by all logic, it's impossible unless the future exists.
 
 [02:40:18] Art Bell:  
 I have had one absolute premonition. Absolute premonition. It occurred immediately after I had it, and that's it. Only one. Never been back since. No matter how hard I try, I can't repeat it. It just happened. So you've got to be right about time. I mean, it's one of two things. It's either out there fixed, and is simply going to happen no matter what, or we're sort of marionettes on strings, you know, acting out the whole thing down here. I don't know. It's it is puzzling to contemplate, isn't it?

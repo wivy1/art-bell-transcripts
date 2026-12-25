@@ -2537,4 +2537,4 @@ Oh no. The faster, the better.
 Well, I don't know.
 
 [02:33:03] Art Bell:  
-Listen, NR. Listen, we gotta go. say good night, America. Good night, America. From the high desert. Good night, America.
+Listen, NR. Listen, we gotta go. Say good night, America. Good night, America. From the high desert. Good night, America.

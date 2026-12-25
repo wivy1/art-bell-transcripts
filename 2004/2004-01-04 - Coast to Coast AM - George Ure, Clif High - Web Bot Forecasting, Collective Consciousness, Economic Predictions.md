@@ -155,7 +155,7 @@ I had a sighting along with my sister and brother of six UFOs. Now, interesting.
 Oh, that's a biggie.
 
 [00:13:27] Caller 2 (Russ):  
-How gravity works. how to repel gravity.
+How gravity works. How to repel gravity.
 
 [00:13:32] Art Bell:  
 This is all very large.

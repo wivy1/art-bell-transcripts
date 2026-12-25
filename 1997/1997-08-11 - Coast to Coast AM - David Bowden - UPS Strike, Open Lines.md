@@ -833,16 +833,22 @@ The pay.
 Yeah.
 
 [01:01:38] Art Bell:  
-Which begins? What is the beginning scale? Is it? Are these colors we've had correct? About eight dollars and some odd.
+Which begins? What is the beginning scale? Is it? Are these callers we've had correct? About $8 and some odd?
 
 [01:01:45] Caller 8 (Byron P. Moore):  
-It depends on which area you're in. In my region, it's $8. Some regions, I heard, it was $9.
+It depends on which area you're in.
+
+[01:01:47] Art Bell:  
+Mm-hmm.
+
+[01:01:48] Caller 8 (Byron P. Moore):  
+In my region, it's $8. Some regions, I heard, it was $9.
 
 [01:01:55] Art Bell:  
-And with about a fifty cent per year raise.
+And with about a 50¢ per year raise, something like that?
 
 [01:01:58] Caller 8 (Byron P. Moore):  
-Yeah, fifty cents or fifty-five cent per year.
+Yeah, 50¢ or 55¢ per year.
 
 [01:02:00] Art Bell:  
 Mm-hmm. One of the big issues for the union, aside from a raise from the for the part-timers, there's also the pension, right?

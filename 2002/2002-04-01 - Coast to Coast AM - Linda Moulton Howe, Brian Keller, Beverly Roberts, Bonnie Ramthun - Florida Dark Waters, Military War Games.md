@@ -2276,7 +2276,7 @@ March 9th, in the front page of the San Francisco Chronicle, there was a article
 Yeah, I took one of those.
 
 [02:31:03] Caller 5:  
-Okay, all right. Oh, I'm so sorry, man. I understand. They do understand to know where the territories are, but the potential, if you look at the article and give it any veracity, and a pretty good, you know, Fred Hutchinson Cancer Center and University of Texas said that 42 to 43 percent of up to 30 million people vaccinated in that time period would potentially have non-Hodgkin's lymphoma. Now, if that's about 12.9 million people potentially, if that doesn't play into the same scenario from just possibly our own blunder, I don't know what else I wanted. If your guest was-
+Okay, all right. Oh, I'm so sorry, man. I understand. They do understand to know where the territories are, but the potential, if you look at the article and give it any veracity, and a pretty good, you know, Fred Hutchinson Cancer Center and University of Texas said that 42 to 43% of up to 30 million people vaccinated in that time period would potentially have non-Hodgkin's lymphoma. Now, if that's about 12.9 million people potentially, if that doesn't play into the same scenario from just possibly our own blunder, I don't know what else I wanted. If your guest was-
 
 [02:31:40] Art Bell:  
 All right, well, let me convert that unhappy little scenario to a question, Bonnie. When you play war games, usually you're dealing with intentional acts,

@@ -1715,7 +1715,7 @@ Yeah, just on the other side of Phoenix. Street sign in between us.
 Down there in Viper Country.
 
 [01:57:43] Caller 28 (Larry):  
-Yeah. hey, they kind of lucked out on that
+Yeah. Hey, they kind of lucked out on that
 
 [01:57:46] Art Bell:  
 One.
@@ -2397,7 +2397,7 @@ Yeah.
 Well, you're on the air.
 
 [02:22:17] Caller 41:  
-Cool. yeah, it's true that you can't smoke in public places.
+Cool. Yeah, it's true that you can't smoke in public places.
 
 [02:22:22] Art Bell:  
 Does that mean the sidewalk?

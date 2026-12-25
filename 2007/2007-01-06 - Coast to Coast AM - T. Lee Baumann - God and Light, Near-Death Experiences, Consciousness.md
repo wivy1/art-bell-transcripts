@@ -585,7 +585,7 @@ It really is, and what you're saying to us is that light operates outside of the
 It does. It does. It's an incredible concept, but that's what actual physics and scientific experiments have proven.
 
 [01:01:14] Art Bell:  
-All right, you mentioned Dr. Raymond Moody. I've interviewed Raymond Moody probably a couple dozen times over the years. He's an incredible guy. have you personally ever experienced anything that you would consider to be really in the other than that patient you told me about, for example, anything that would be in the in the paranormal or supernatural arena?
+All right, you mentioned Dr. Raymond Moody. I've interviewed Raymond Moody probably a couple dozen times over the years. He's an incredible guy. Have you personally ever experienced anything that you would consider to be really in the other than that patient you told me about, for example, anything that would be in the in the paranormal or supernatural arena?
 
 [01:01:40] T. Lee Baumann:  
 Myself personally,
@@ -956,7 +956,7 @@ Well, in a certain perspective, I definitely. In fact, I feel there's no doubt, 
 Fire away.
 
 [01:35:00] T. Lee Baumann:  
-If first of all, you have to understand that time slows or even stops at light speed, and you have to accept that fact. If you accept that, then it's been shown, and Einstein actually did did studies on it, where he would show you know how fast you would have to travel for time to slow certain amounts. And what he actually came up with was what he calls his traveling twin paradox, which I'm sure many of your listeners are familiar with. And what that shows is that let's assume you have a pair of twins. Twin A is going to be doing the traveling. Twin B remains on Earth. So Twin A takes off, and let's assume he's traveling at like eighty eight zero percent the speed of light, which is pretty fast, but it's not the speed of light. Twin A travels to a distant star and returns, and what we find is that when Twin A has returned, he or she is years younger than Twin B, who has remained on Earth.
+If first of all, you have to understand that time slows or even stops at light speed, and you have to accept that fact. If you accept that, then it's been shown, and Einstein actually did did studies on it, where he would show you know how fast you would have to travel for time to slow certain amounts. And what he actually came up with was what he calls his traveling twin paradox, which I'm sure many of your listeners are familiar with. And what that shows is that let's assume you have a pair of twins. Twin A is going to be doing the traveling. Twin B remains on Earth. So Twin A takes off, and let's assume he's traveling at like 80, 80% the speed of light, which is pretty fast, but it's not the speed of light. Twin A travels to a distant star and returns, and what we find is that when Twin A has returned, he or she is years younger than Twin B, who has remained on Earth.
 
 [01:36:20] Art Bell:  
 Right.

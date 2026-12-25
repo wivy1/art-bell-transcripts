@@ -1425,7 +1425,7 @@ Can malfunction and begins to have these experiences, which explain away the maj
 Possibly that's true. The human brain is an incredible machine. In fact, it is the most complicated structure. Technical research admits it's the most complicated structure in the entire universe. 100 billion brain cells, each having an average of 50,000 neuron connections to other brain cells. In fact, evolutionary theory really runs amuck here because if we learn something new every second and assimilated that with what we already know, it would take over three million years to use up our brain capacity. Now, according to evolutionary theory, we evolve what we need. Well, if we're only going to live to be a hundred five or ten, why would we evolve a brain that could go on for a minimum of three million years? Well,
 
 [02:05:07] Art Bell:  
-They say we only use what ten percent.
+They say we only use what 10%.
 
 [02:05:09] Carl Edward Baugh:  
 Oh, 8%.

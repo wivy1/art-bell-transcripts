@@ -1940,7 +1940,7 @@ No, it's not. It's one of the things that I took after all this happened, when t
 Of course.
 
 [02:35:45] Jonathan Reed:  
-Which I have done. what do you want me to begin?
+Which I have done. What do you want me to begin?
 
 [02:35:51] Art Bell:  
 Well, I I guess I would like to know what results.
@@ -2012,7 +2012,7 @@ Well, it's never been cataloged any of those symbols, and it has been looked at 
 Yes, I have them.
 
 [02:38:07] Jonathan Reed:  
-I have one small one that sits alone by itself. is a very similar shape to the obelisk craft. that symbol has been found in Mexico, in Egypt, and in China. That symbol is very similar to the Ra symbol in the Egyptian hieroglyphs, which translates into many meanings. It means the letter R. It also means the the meaning of an exit or an entrance, or a communication from one point to another,
+I have one small one that sits alone by itself. is a very similar shape to the obelisk craft. That symbol has been found in Mexico, in Egypt, and in China. That symbol is very similar to the Ra symbol in the Egyptian hieroglyphs, which translates into many meanings. It means the letter R. It also means the the meaning of an exit or an entrance, or a communication from one point to another,
 
 [02:38:44] Art Bell:  
 Or a door,

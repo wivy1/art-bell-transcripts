@@ -1709,7 +1709,7 @@ And it is that non-mirroring, and if I have a higher resolution in the center, j
 Right.
 
 [02:14:23] Gregg Braden:  
-I would be willing to bet on a higher resolution image. The ones that came back to us, if there are changes, the changes are going to be in that cytosine, which is the fifth base that we don't hear about so often. That we find up to six percent of in at birth, and then as we begin to lose that, that's when we begin to go into the aging process and in the breakdown of the bodily functions. So this message may be saying we've got everything we need the moment we come into this world, and again it's asking us to look back at ourselves again, as so many other glyphs have.
+I would be willing to bet on a higher resolution image. The ones that came back to us, if there are changes, the changes are going to be in that cytosine, which is the fifth base that we don't hear about so often. That we find up to 6% of in at birth, and then as we begin to lose that, that's when we begin to go into the aging process and in the breakdown of the bodily functions. So this message may be saying we've got everything we need the moment we come into this world, and again it's asking us to look back at ourselves again, as so many other glyphs have.
 
 [02:15:00] Art Bell:  
 All right, Carol in Council Bluffs, Iowa. I'm looking at my computer. Asks, does all this have implications for the underlying laws of magic and how feng shui works? You are, in other words, attached to all your possessions by energy.

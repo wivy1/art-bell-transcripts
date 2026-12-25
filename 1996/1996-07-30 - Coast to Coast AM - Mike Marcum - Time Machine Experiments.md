@@ -272,7 +272,7 @@ Yeah.
 But I'm sure they're still mad at me. I think they got a lot less than I did. I think they just got a couple years probation.
 
 [00:11:33] Art Bell:  
-Well, a couple years probation. What did they? let's see. How can I put this? what did you tell them that you were doing? I mean, did you tell them this is going to be five-finger discount, or did you say we're we're
+Well, a couple years probation. What did they? Let's see. How can I put this? What did you tell them that you were doing? I mean, did you tell them this is going to be five-finger discount, or did you say we're we're
 
 [00:11:51] Mike Marcum:  
 Well, actually, what I told them was I went ahead and bought these things from St. Joe Light Tower.

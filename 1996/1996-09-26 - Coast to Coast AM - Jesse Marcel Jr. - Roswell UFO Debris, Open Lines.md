@@ -110,7 +110,7 @@ Huh.
 It didn't seem to be layered or anything like that.
 
 [00:07:33] Art Bell:  
-Okay. your dad then must have sort of told you the story about what he found. did did he only tell you about debris, or was there ever mention of more? What would be considered to be a craft or anything more?
+Okay. Your dad then must have sort of told you the story about what he found. Did did he only tell you about debris, or was there ever mention of more? What would be considered to be a craft or anything more?
 
 [00:07:51] Jesse Marcel Jr.:  
 No. Yeah. The only thing he mentioned was the debris. Said he had picked a portion of this material up with another gentleman out there, and actually it was a friend of our family. I think his name was Cabot at that time.

@@ -1964,7 +1964,7 @@ Yeah, that seems to be, you know, the typical kind of muttonhead American idea. 
 All right, Richard. Do we have Richard? Do we then anticipate some sort of food for fuel war?
 
 [02:44:01] Richard Heinberg:  
-Well, that's not outside the range of possibility. What's actually happening right now is that the U.S. adventure in Iraq has alienated, in fact, many of the Arab oil producing nations, and as we spoke about earlier, China is increasing its oil imports dramatically, over 30 percent in one year. So actually, China and the U.S. are in competition for OPEC oil to a much greater degree right now. Actually,
+Well, that's not outside the range of possibility. What's actually happening right now is that the U.S. adventure in Iraq has alienated, in fact, many of the Arab oil producing nations, and as we spoke about earlier, China is increasing its oil imports dramatically, over 30% in one year. So actually, China and the U.S. are in competition for OPEC oil to a much greater degree right now. Actually,
 
 [02:44:36] Art Bell:  
 Richard, wouldn't it scare the neighboring nations to a degree? I mean, it would do a lot of things. Our invasion of Iraq probably has scared the hell out of quite a few countries. There, Syria and Iran come to mind immediately. Shouldn't they? Should they be worried?

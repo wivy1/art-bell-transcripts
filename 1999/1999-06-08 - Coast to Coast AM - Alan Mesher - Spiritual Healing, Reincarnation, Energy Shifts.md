@@ -1063,7 +1063,7 @@ Untouchable. Yeah.
 Well, I don't know that I have the perfect explanation for it too, but it just is that way. Some people, you just can't help, you know, and that's just the way it is. And I can't explain it much more beyond that, Art. I wish I could enlighten you and myself, will give you a really great answer, but I can't at this point.
 
 [01:41:49] Art Bell:  
-Isn't it a terrible responsibility you have? I mean, when people listen to something like they're listening to tonight, I just can't tell you. My own dad has a cancer, malignant melanoma cancer, and he's going through hell with it. And these are things that I guess await a lot of us and millions of people out there, and here you are saying that in ninety percent or better of the cases, you can have a positive effect or even cure these people.
+Isn't it a terrible responsibility you have? I mean, when people listen to something like they're listening to tonight, I just can't tell you. My own dad has a cancer, malignant melanoma cancer, and he's going through hell with it. And these are things that I guess await a lot of us and millions of people out there, and here you are saying that in 90% or better of the cases, you can have a positive effect or even cure these people.
 
 [01:42:21] Alan Mesher:  
 Right.

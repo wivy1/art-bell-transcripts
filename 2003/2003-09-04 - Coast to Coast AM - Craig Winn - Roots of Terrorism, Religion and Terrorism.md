@@ -929,7 +929,7 @@ So I was talking about the oil money. The reason I'm talking about the oil money
 Yeah, sure. Always.
 
 [01:37:04] Craig Winn:  
-And and if we were to immediately stop the billion dollars a day that funds these manufacturing facilities, we would starve the machine to death. And there's only one way to do that, and unfortunately has to be done militarily because we've made too many bad choices as a nation, and we don't have the 10 to 20 years that it's going to take to wean ourselves off this dependence, and so we have to recognize that in the 1960s, 100 percent of the oil facilities that exist in the Islamic world were stolen from American citizens. They were all public companies owned by Americans. They were stolen, and the American government did nothing. If we, as a nation, I know this doesn't sound nice, stolen as we as a nation don't don't take those facilities back.
+And and if we were to immediately stop the billion dollars a day that funds these manufacturing facilities, we would starve the machine to death. And there's only one way to do that, and unfortunately has to be done militarily because we've made too many bad choices as a nation, and we don't have the 10 to 20 years that it's going to take to wean ourselves off this dependence, and so we have to recognize that in the 1960s, 100% of the oil facilities that exist in the Islamic world were stolen from American citizens. They were all public companies owned by Americans. They were stolen, and the American government did nothing. If we, as a nation, I know this doesn't sound nice, stolen as we as a nation don't don't take those facilities back.
 
 [01:37:51] Art Bell:  
 Yeah,

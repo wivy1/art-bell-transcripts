@@ -1248,7 +1248,7 @@ However, ma'am, you're at the top of the food chain. So obviously, if animals ar
 I was thinking, like hot dogs and things like that.
 
 [01:13:15] Art Bell:  
-Well, mostly you don't want to know what are in hot dogs. No, but I I don't think that that even approaches what we're talking about here. Awful as it might be, I I remember you can. And there's another question for you, Ann. what about even with hot dogs? I think awful as they may be, they or they're forced to list in many cases the ingredients that are used.
+Well, mostly you don't want to know what are in hot dogs. No, but I I don't think that that even approaches what we're talking about here. Awful as it might be, I I remember you can. And there's another question for you, Ann. What about even with hot dogs? I think awful as they may be, they or they're forced to list in many cases the ingredients that are used.
 
 [01:13:40] Ann N. Martin:  
 Right

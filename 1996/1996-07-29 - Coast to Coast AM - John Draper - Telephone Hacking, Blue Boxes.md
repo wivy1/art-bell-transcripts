@@ -1232,7 +1232,7 @@ Tapes of me, tapes of me making calls when I was present to the two one one conf
 Even worse. So they they had you.
 
 [01:04:04] John Draper:  
-Yeah, pretty much. what happened later was I was offered a deal.
+Yeah, pretty much. What happened later was I was offered a deal.
 
 [01:04:11] Art Bell:  
 A deal.
@@ -4872,7 +4872,7 @@ Standard? A standard 28.8 modem.
 17\. Yep. Yep. I've
 
 [03:12:42] Art Bell:  
-Got it. It's working. I've got it here now. pretty good.
+Got it. It's working. I've got it here now. Pretty good.
 
 [03:12:46] John Draper:  
 Yeah, I know. How big is the picture?

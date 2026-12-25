@@ -3060,7 +3060,7 @@ Oh, really?
 Yes.
 
 [03:16:02] Art Bell:  
-All right. my fax number. Are you prepared?
+All right. My fax number. Are you prepared?
 
 [03:16:04] Caller 25:  
 Yes, sir.

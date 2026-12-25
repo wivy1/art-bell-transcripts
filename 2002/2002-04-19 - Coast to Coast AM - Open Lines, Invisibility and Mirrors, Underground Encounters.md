@@ -2895,7 +2895,7 @@ Palestinians accuse Israel of staging a massacre at Jenin, killing hundreds of i
 The UN Security Council has voted unanimously for a resolution to send a fact-finding mission to the Jenin Palestinian refugee camp. The resolution welcomes the initiative by UN Secretary General Kofi Annan to send a fact-finding team to Jenin following Israel's military incursion, which has now ended. Hours before, a UN spokesman said Israeli Foreign Minister Shimon Peres called Kofi Annan, saying Israel would welcome such a mission. Connie Lawn, USA Radio News, Washington.
 
 [02:55:16] Pete Combs:  
-Now all of this, as the head of the World Bank warns about the crumbling Palestinian economy. James Wolfensohn says the Palestinian output of goods and services has dropped fifty percent. USA Radio News.
+Now all of this, as the head of the World Bank warns about the crumbling Palestinian economy. James Wolfensohn says the Palestinian output of goods and services has dropped 50%. USA Radio News.
 
 [02:56:29] Pete Combs:  
 A warning from Attorney General John Ashcroft to banks from Maine to Virginia: Be on the lookout for a possible terror attack.
@@ -3711,7 +3711,7 @@ Boy, that takes that takes real, a real gigantic, monstrous con. He's.
 Well, I was a crazy skier back in those days, so it was fun. You know.
 
 [03:42:33] Art Bell:  
-Yeah, you know, if you were to do something like that these days, you would be interviewed for hours by the FBI, CIA. Yeah. Oh, listen. do you think?
+Yeah, you know, if you were to do something like that these days, you would be interviewed for hours by the FBI, CIA. Yeah. Oh, listen. Do you think?
 
 [03:42:46] Caller 35:  
 What's that? I'm sorry.

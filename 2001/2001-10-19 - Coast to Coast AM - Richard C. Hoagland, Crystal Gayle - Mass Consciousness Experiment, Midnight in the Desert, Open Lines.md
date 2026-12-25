@@ -2053,7 +2053,7 @@ That's right.
 And that could easily be.
 
 [02:29:55] Caller 31 (Nancy):  
-Well, I know it sounds really impossible, but some shamans, there are a few people in the world that can actually see this happening, and you know we only use 10 percent of our brain, and they have trained the higher brain to be able to see that phenomenon. So it can really be used for good purposes.
+Well, I know it sounds really impossible, but some shamans, there are a few people in the world that can actually see this happening, and you know we only use 10% of our brain, and they have trained the higher brain to be able to see that phenomenon. So it can really be used for good purposes.
 
 [02:30:18] Art Bell:  
 Well, somebody pointed that exact thing out earlier, and they really are right. I mean, we know what the scientists would say about this. Oh, come on, do it again, do it again, do it again, and I don't know how many agains there would have to be for us to prove it to them, and they would scoff. But you're right. We only use 10% of our brain, and do those same scientists know what we do with the other 90%? No, no, no, no.

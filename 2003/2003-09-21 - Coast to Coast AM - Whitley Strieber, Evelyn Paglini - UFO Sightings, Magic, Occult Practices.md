@@ -372,7 +372,7 @@ Look, who is numero uno in terms of secrecy? Them, they hide, they conceal. On t
 Yeah, I'm well aware. Right middle of New York City, but that certainly is the exception. It's almost always otherwise in isolated locations. Almost always.
 
 [00:34:55] Whitley Strieber:  
-Because they obviously want this to be secret, and they, in order to do it in a place like New York City, they have to work harder to keep people from noticing it. And in the country, they don't have to work as hard. So you know, they don't announce themselves. They do what they do on their own. They put these little implants in people, and I mean, you know, we found one implant that we tested here in San Antonio at Southwest Research and at the University of Texas, made of iron, ninety-nine percent pure iron, perfectly ordinary on that in that sense. Put this little sucker in a X-ray diffraction machine.
+Because they obviously want this to be secret, and they, in order to do it in a place like New York City, they have to work harder to keep people from noticing it. And in the country, they don't have to work as hard. So you know, they don't announce themselves. They do what they do on their own. They put these little implants in people, and I mean, you know, we found one implant that we tested here in San Antonio at Southwest Research and at the University of Texas, made of iron, 99% pure iron, perfectly ordinary on that in that sense. Put this little sucker in a X-ray diffraction machine.
 
 [00:35:35] Art Bell:  
 Yes.
@@ -548,7 +548,7 @@ It's a natural thing. It's as natural as the wind and the sun and the earth and 
 And it's in our DNA and it's in our soul.
 
 [00:49:28] Art Bell:  
-Why? why then? Well, I guess I know the answer to my own question. I was going to say, why then do we burn practitioners of it at stakes? Well, or we did at one time, and now we do it socially if we don't do it in actual practice. People like you, or you know,
+Why? Why then? Well, I guess I know the answer to my own question. I was going to say, why then do we burn practitioners of it at stakes? Well, or we did at one time, and now we do it socially if we don't do it in actual practice. People like you, or you know,
 
 [00:49:47] Evelyn Paglini:  
 Fear of the unknown, fear of the power of the unknown.
@@ -2619,7 +2619,7 @@ They can be and have been, yes. And there are some who are proficient enough to 
 Really?
 
 [02:47:14] Evelyn Paglini:  
-Yes. very much so.
+Yes. Very much so.
 
 [02:47:17] Art Bell:  
 But the poor celebrities, unaware, completely unaware.

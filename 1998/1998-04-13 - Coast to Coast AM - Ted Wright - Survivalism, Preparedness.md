@@ -2012,7 +2012,7 @@ Yeah, how many people? I mean, you take a CEO of a everyday company or just a ja
 they? Well, I don't know if that's totally fair. I mean, even in the Reagan administration, the Bush administration, there were a lot of people who ended up copping to felonies. Now, when you're talking about government, there's a lot of felons, you know, in any administration. Let's face it. Well, maybe that should be a warning sign. but the truth is, there's a lot of crooks in government.
 
 [02:18:27] Caller 19:  
-Well, it's true. what was the other thing I wanted to ask you about? yeah, also with Falakai or
+Well, it's true. What was the other thing I wanted to ask you about? yeah, also with Falakai or
 
 [02:18:34] Art Bell:  
 Malachi Martin.

@@ -366,7 +366,7 @@ Well, you haven't seen the new version at all?
 No, I haven't.
 
 [00:24:21] Art Bell:  
-Oh, oh, it's superb. huh. Absolutely superb. Go rent it.
+Oh, oh, it's superb. Huh. Absolutely superb. Go rent it.
 
 [00:24:25] Peter Davenport:  
 I will make a point of it. You bet I will.

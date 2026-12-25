@@ -1297,7 +1297,7 @@ Well, you know, in the long run, honey, we are not going to beat a religion the 
 It's a different war.
 
 [01:11:35] Art Bell:  
-So some kind of meeting of the minds at some point, and that's where we disagree. I think is critical. So yes, thank you very much. I agree a hundred percent. We ran communism out of money. Our system just clobbered theirs in every way possible until they finally threw up their hands and took down that wall. You're not going to do that with a religion, particularly a growing, strong religion like Islam, you're just not going to do it. So, some sort of summit at some point. Again, for me, it would be after we dispatch to their maker those who have done this. But then, at that point, not a bad idea, really. East of the Rockies, you're on the air.
+So some kind of meeting of the minds at some point, and that's where we disagree. I think is critical. So yes, thank you very much. I agree 100%. We ran communism out of money. Our system just clobbered theirs in every way possible until they finally threw up their hands and took down that wall. You're not going to do that with a religion, particularly a growing, strong religion like Islam, you're just not going to do it. So, some sort of summit at some point. Again, for me, it would be after we dispatch to their maker those who have done this. But then, at that point, not a bad idea, really. East of the Rockies, you're on the air.
 
 [01:12:17] Caller 21 (Eric):  
 Hi, Art. This is Eric from Potomac, listening on TNT, the nation's capital.

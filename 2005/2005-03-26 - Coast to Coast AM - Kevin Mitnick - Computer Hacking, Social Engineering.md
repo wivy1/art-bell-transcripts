@@ -479,7 +479,7 @@ Oh yeah, like if you came up with clever, innovative stuff like back in the '70s
 And
 
 [00:52:36] Kevin Mitnick:  
-You're given a lot of attaboys. Unlike you do this today, you probably end up you know expelled from school. So in any event, in fact, most of the security professionals today are ninety ninety five percent of them were you know hackers in the past. But in any in in in any event, what had happened is to make a long story short, is I was really interested in becoming the best at circumventing security vulnerabilities, and I made some regrettable and stupid decisions, and I targeted the source code of and source code is like the original programming instructions
+You're given a lot of attaboys. Unlike you do this today, you probably end up you know expelled from school. So in any event, in fact, most of the security professionals today are 90, 95% of them were you know hackers in the past. But in any in in in any event, what had happened is to make a long story short, is I was really interested in becoming the best at circumventing security vulnerabilities, and I made some regrettable and stupid decisions, and I targeted the source code of and source code is like the original programming instructions
 
 [00:53:08] Art Bell:  
 Of what
@@ -779,13 +779,19 @@ No, don't listen.
 Yes.
 
 [01:12:06] Art Bell:  
-You've already scared the hell out of me. Every day, I get no less than about twenty messages that say, "You've been approved for a sixty thousand dollar mortgage." Yeah, or something just like that.
+You've already scared the hell out of me. Every day, I get no less than about twenty messages that say, "You've been approved for a $60,000 mortgage."
+
+[01:12:16] Kevin Mitnick:  
+Yeah.
+
+[01:12:18] Art Bell:  
+Or something just like that.
 
 [01:12:19] Kevin Mitnick:  
-Yeah, I get those all the time
+Yeah, I get those all the time too.
 
 [01:12:20] Art Bell:  
-Too. But that's not what you're talking about, is it?
+But that's not what you're talking about, is it?
 
 [01:12:22] Kevin Mitnick:  
 No, not not the spam. We're talking about you know information, and I mean, and why I give this information out, like what I was going to give you. I won't give the site unless you want me to. But there are certain sites out there that have birth records, like for Kentucky, Texas, and California. And on every birth record is obviously the mother's maiden name. So anyone with the on the internet for free, can go look up anybody's mother's maiden name, like in California.

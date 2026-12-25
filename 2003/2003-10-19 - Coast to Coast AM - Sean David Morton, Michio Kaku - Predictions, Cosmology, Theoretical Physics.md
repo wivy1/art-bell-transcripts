@@ -422,7 +422,7 @@ That's right, plus or minus 2%. Now all the myths all the dead end alleys that w
 Well, I remember hearing 15 billion years bandied about, right?
 
 [00:48:59] Michio Kaku:  
-Yeah, but that's wrong. We now know the exact number to within two percent, 13.7. All the text, every textbook is now going to be revised this year because of the WMAP satellite, which is orbiting the Earth right now. That is the age of the universe, which is consistent now with all the discoveries that we know about stars. It used to be kind of embarrassing because we used to think that stars were about maybe twelve, thirteen billion years old, the oldest stars, but that the universe was only maybe ten billion years old, and so how can a mother be younger than their daughter? Right, so this is a problem.
+Yeah, but that's wrong. We now know the exact number to within 2%, 13.7. All the text, every textbook is now going to be revised this year because of the WMAP satellite, which is orbiting the Earth right now. That is the age of the universe, which is consistent now with all the discoveries that we know about stars. It used to be kind of embarrassing because we used to think that stars were about maybe twelve, thirteen billion years old, the oldest stars, but that the universe was only maybe ten billion years old, and so how can a mother be younger than their daughter? Right, so this is a problem.
 
 [00:49:33] Art Bell:  
 So then, Professor, if we were out, if we could magically get out to that 13.7-billion-year mark, and then magically pass it, where would we be?

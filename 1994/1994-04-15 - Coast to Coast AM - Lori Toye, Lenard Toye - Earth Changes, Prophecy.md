@@ -1631,7 +1631,7 @@ That's not what you're saying. In your prophecies, are not good.
 [01:41:22] Lori Toye:  
 When good things happen, good things happen in your life. I've had only good things happen as a result of doing this work.
 
-Only good things. what you're talking about is fear.
+Only good things. What you're talking about is fear.
 
 [01:41:37] Caller 17 (Dino):  
 I'm not afraid.

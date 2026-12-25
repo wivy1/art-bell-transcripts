@@ -1411,7 +1411,7 @@ Yes,
 Yes, this would disturb people, and I think that is stupid to do that. On the other hand, if you say, "Look, they're here," there's no evidence of a threat, and we need to figure out how to interface with them in a way that redounds to the benefit of humanity. This is something that is possible. We can do this. CSETI is doing it. Let me tell you what happened tonight on Mount Shasta.
 
 [01:32:48] Art Bell:  
-Unless okay, in a moment, but unless it really is a threat, there are those in our community ufology who believe that they're not warm fuzzy guys that they may be a threat, and that should be addressed. I mean, most of these abduction stories and the rest of it don't sound too damn friendly. So that's at least got to be a 50 percent possibility, doesn't it?
+Unless okay, in a moment, but unless it really is a threat, there are those in our community ufology who believe that they're not warm fuzzy guys that they may be a threat, and that should be addressed. I mean, most of these abduction stories and the rest of it don't sound too damn friendly. So that's at least got to be a 50% possibility, doesn't it?
 
 [01:33:09] Steven M. Greer:  
 Well, no, it isn't a 50% possibility. It's an infinitesimally small possibility.

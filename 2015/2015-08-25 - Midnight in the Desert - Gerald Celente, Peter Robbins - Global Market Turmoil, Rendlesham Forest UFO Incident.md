@@ -142,7 +142,7 @@ Well, yeah, that's an old-fashioned idea. You put money in the bank today, you k
 Exactly, you get nothing back.
 
 [00:15:20] Art Bell:  
-Well, you get minus. I mean, they give you a quarter of a percent, but you know the bank fees take that and more.
+Well, you get minus. I mean, they give you 0.25%, but you know the bank fees take that and more.
 
 [00:15:25] Gerald Celente:  
 So what happened? All of this cheap money created the bubbles for the equity market. These are facts. This isn't speculation. It's not a conspiracy theory. It's a fact that you're looking at merger and acquisition activity because you're borrowing money for nothing at levels now that are surpassing all-time records. If they stay on track for the rest of this year, you're looking at the stock buybacks. That major companies borrow money for nothing, they buy back their stock and they drive up the prices. They didn't only do it in America. They have a different name over there in Japan. We'll call it Abenomics. Go back to China after the panic of '08. They dumped in trillions to boost their economy.

@@ -1637,7 +1637,7 @@ Well, they didn't. You know, as a single parent, and you know, living in a major
 You think that's a good idea?
 
 [01:34:39] Candice DeLong:  
-Yeah. I think some of our rules and regulations are a little ridiculous, and I talk about that in my book. Not just because I got caught moonlighting as a nurse. Hey, I broke the rules, and I you know I paid the price for it. But there are agents in the bureau who are not making cases and not whipping enough whipping up enough adrenaline for themselves, and so they sit around and they file ridiculous complaints on other agents, and they all have to be investigated, and this costs taxpayers time and money. And so some of them, I think, are ridiculous, and probably 60 percent, I'm told, are bogus.
+Yeah. I think some of our rules and regulations are a little ridiculous, and I talk about that in my book. Not just because I got caught moonlighting as a nurse. Hey, I broke the rules, and I you know I paid the price for it. But there are agents in the bureau who are not making cases and not whipping enough whipping up enough adrenaline for themselves, and so they sit around and they file ridiculous complaints on other agents, and they all have to be investigated, and this costs taxpayers time and money. And so some of them, I think, are ridiculous, and probably 60%, I'm told, are bogus.
 
 [01:35:16] Art Bell:  
 One of my closest friends in life has been a man named John Pye. Candice, he spent 20 plus in the FBI and retired. And you know, we had a lot of conversations. John and I talked a lot, and he complained endlessly about the politics in the FBI.

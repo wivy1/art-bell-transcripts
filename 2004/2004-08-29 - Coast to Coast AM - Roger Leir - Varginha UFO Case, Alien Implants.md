@@ -806,7 +806,7 @@ And looking at the SEM, scanning electron microscopy, and looking at the ratio o
 Huh. Nickel is one prime thing they look for, is it not, in determining the nickel content in determining if we've got a meteorite on our hands or not?
 
 [01:08:51] Roger Leir:  
-Exactly, and there's a certain ratio to nickel to iron that must be to determine if it is definitely a meteorite, and it's usually pretty specific across the board. Also, when looking at you know isotopic ratios and things, when things are mined here on Earth, the isotopic ratios are relatively the same. When they're about two percent, but looking at stuff that comes from elsewhere, asteroids and what we've brought back from the Moon and Martian samples and so on, the isotopic ratios can be extremely different.
+Exactly, and there's a certain ratio to nickel to iron that must be to determine if it is definitely a meteorite, and it's usually pretty specific across the board. Also, when looking at you know isotopic ratios and things, when things are mined here on Earth, the isotopic ratios are relatively the same. When they're about 2%, but looking at stuff that comes from elsewhere, asteroids and what we've brought back from the Moon and Martian samples and so on, the isotopic ratios can be extremely different.
 
 [01:09:25] Art Bell:  
 Doctor, is it your view that when you remove these, whatever they are, that their function, whatever it was, stops?

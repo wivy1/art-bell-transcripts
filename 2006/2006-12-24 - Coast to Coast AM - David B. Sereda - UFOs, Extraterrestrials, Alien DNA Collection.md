@@ -1200,7 +1200,7 @@ Wow!
 Stole the water out of the mountains?
 
 [02:23:40] Caller 16 (April):  
-Yes. you know how when you can see water evaporate,
+Yes. You know how when you can see water evaporate,
 
 [02:23:44] David B. Sereda:  
 Yeah,

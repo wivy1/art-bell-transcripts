@@ -2154,7 +2154,7 @@ Oh, okay, okay. Yeah, I'm in northern Colorado. one thing I was wondering, you w
 Well, I played the tape. Yes.
 
 [01:55:56] Caller 37:  
-Okay. Yeah. you're talking about about the the metal and stuff that you had on there. do you know where that? I mean, who sent it to you, or did you just get it anonymously?
+Okay. Yeah. You're talking about about the the metal and stuff that you had on there. Do you know where that? I mean, who sent it to you, or did you just get it anonymously?
 
 [01:56:05] Art Bell:  
 It was anonymously delivered from Charleston, South Carolina.
@@ -2402,7 +2402,7 @@ Are you going? Are you going to Moscow?
 I'll be going through Moscow. I work in Siberia.
 
 [02:04:51] Art Bell:  
-Oh boy. yeah. It's eight hundred.
+Oh boy. Yeah. It's eight hundred.
 
 [02:04:55] Caller 42 (Robert):  
 Okay.

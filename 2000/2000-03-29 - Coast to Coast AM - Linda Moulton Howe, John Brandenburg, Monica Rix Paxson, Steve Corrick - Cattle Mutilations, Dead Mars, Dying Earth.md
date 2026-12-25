@@ -1040,7 +1040,7 @@ Oh yes, yes, yes. That was within the last what week and a half, something like 
 Right, yeah, that came out, and these are not good signs.
 
 [01:28:31] Monica Rix Paxson:  
-You know, when I began to do this research, Art, and I spent you know a couple of years actually reading scientific journals and papers and seeing what science had been done in this area. And when I started out, I thought, well, you know, there are people, there are scientists that say global warming is a problem, and there are scientists that say it isn't, and it's kind of fifty-fifty. Now that I've done the work, I can tell you that 95 to 98 percent of mainstream scientists say that global warming is a problem, and that the time to do something about it is now.
+You know, when I began to do this research, Art, and I spent you know a couple of years actually reading scientific journals and papers and seeing what science had been done in this area. And when I started out, I thought, well, you know, there are people, there are scientists that say global warming is a problem, and there are scientists that say it isn't, and it's kind of fifty-fifty. Now that I've done the work, I can tell you that 95 to 98% of mainstream scientists say that global warming is a problem, and that the time to do something about it is now.
 
 [01:29:10] Art Bell:  
 Also, the chief climatologist here in the U.S. and Britain issued an unprecedented statement, suggesting that rapid climate change is upon us. Are you aware of that?

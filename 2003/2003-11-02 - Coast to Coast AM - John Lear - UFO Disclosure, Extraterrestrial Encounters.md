@@ -32,7 +32,7 @@ Well, it's a very sensitive subject, and I told you I was hesitant to talk about
 That's why I'm bringing it up first.
 
 [00:11:55] John Lear:  
-But whoever concocted 9/11, and it certainly wasn't Osama bin Laden. They had two objectives. One was to polarize American opinion against Arab Muslims, and number two was to get the U.S. to trick the U.S. essentially to get Osama out of Afghanistan because Osama, as bad as he was, he was shutting down all the heroin poppy fields and was causing a disastrous monetary loss to the illegal drug industry. And last year, which was a year after we went into Afghanistan, National Geographic did a special on TV that ran for several months and documented the 500 percent increase in drugs flowing out of Afghanistan after we went in there and eliminated Osama.
+But whoever concocted 9/11, and it certainly wasn't Osama bin Laden. They had two objectives. One was to polarize American opinion against Arab Muslims, and number two was to get the U.S. to trick the U.S. essentially to get Osama out of Afghanistan because Osama, as bad as he was, he was shutting down all the heroin poppy fields and was causing a disastrous monetary loss to the illegal drug industry. And last year, which was a year after we went into Afghanistan, National Geographic did a special on TV that ran for several months and documented the 500% increase in drugs flowing out of Afghanistan after we went in there and eliminated Osama.
 
 [00:12:46] Art Bell:  
 They actually did. I recall that. I remember that report. So you're sort of charging that we went in there after Osama to rescue the drug trade.

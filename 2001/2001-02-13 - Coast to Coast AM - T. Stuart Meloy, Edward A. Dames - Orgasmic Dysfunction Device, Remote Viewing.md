@@ -86,7 +86,7 @@ Correct. Generally, what we do as a first step after you know after we do a hist
 What percentage of people, as a matter of interest, are helped by this?
 
 [00:06:28] T. Stuart Meloy:  
-Generally around 70 to 80 percent. You have to be extremely careful in your patient selection, though, because there's some people that you're just not going to be able to help. Sometimes it's for psychological reasons. Sometimes it's just because you can't match the Stimulation pattern to the pain pattern.
+Generally around 70 to 80%. You have to be extremely careful in your patient selection, though, because there's some people that you're just not going to be able to help. Sometimes it's for psychological reasons. Sometimes it's just because you can't match the Stimulation pattern to the pain pattern.
 
 [00:06:48] Art Bell:  
 Since you deal with pain, I have a completely unrelated question to ask you. It may be a tough one. You don't have to answer it. Go ahead. I have a lot of friends who have passed away of cancer and other extremely painful things. And there's a big controversy in America about medication. In other words, when somebody truly is in a very great deal of pain, are doctors in America, in your opinion, undermedicating people who really need the help?

@@ -1582,7 +1582,7 @@ Well, it's not so much what he said. I mean, you know, the things that he said, 
 Well, again, I would like to know what did he say.
 
 [01:46:25] Caller 22:  
-Well, just a minute. I got my notes. let me see.
+Well, just a minute. I got my notes. Let me see.
 
 [01:46:32] Art Bell:  
 When Scallion speaks,

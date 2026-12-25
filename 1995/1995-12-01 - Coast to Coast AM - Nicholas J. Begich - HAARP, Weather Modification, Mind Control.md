@@ -1638,7 +1638,7 @@ Yeah, yeah, yeah. Oh yeah, I got to tell you, it's a pleasure being on here. fir
 See, it can happen.
 
 [02:44:43] Caller 22 (Steve):  
-Yeah, anything can happen. about your book.
+Yeah, anything can happen. About your book.
 
 [02:44:46] Art Bell:  
 Oh yes.

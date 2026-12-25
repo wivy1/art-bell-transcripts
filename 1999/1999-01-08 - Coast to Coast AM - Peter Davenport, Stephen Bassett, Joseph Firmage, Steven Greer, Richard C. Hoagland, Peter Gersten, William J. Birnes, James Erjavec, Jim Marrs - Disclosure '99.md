@@ -302,7 +302,7 @@ Okay, let's assume the president does not get convicted, and that he's back as p
 Absolutely, we have a very. First of all, understand, we just we're having a president impeached. The last year has been some lost time, but it wasn't like we took a nap or went to Bimini. A president was impeached. It's a major event. It's only happened one time before, and the situation the president is going to be in when he survives, and I think he will. This process is going to be unique. We've got a man who has had, in many respects, a spectacular presidency.
 
 [00:35:18] Art Bell:  
-As a matter of fact, as a matter of fact, there's a synchronicity. His approval rating right now, since he's been impeached, is about 75 percent, and that's not very far off from the number of people nationally who believe UFOs are real.
+As a matter of fact, as a matter of fact, there's a synchronicity. His approval rating right now, since he's been impeached, is about 75%, and that's not very far off from the number of people nationally who believe UFOs are real.
 
 [00:35:33] Stephen Bassett:  
 I like that, Art. I'm going to steal that from you. May I? Thank you.

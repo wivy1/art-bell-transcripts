@@ -2981,7 +2981,7 @@ Have you ever heard back from the guy who was building the time machine?
 Which guy?
 
 [03:06:32] Caller 31:  
-Ah, I can't remember his name. he was using what was he using? Those transformers.
+Ah, I can't remember his name. He was using what was he using? Those transformers.
 
 [03:06:42] Art Bell:  
 Oh, that guy.

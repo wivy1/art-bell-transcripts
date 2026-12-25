@@ -1610,7 +1610,7 @@ They're fairly common. Well, in one experience I ran into, this individual was i
 Well, that would be kind of a hell, wouldn't it?
 
 [02:07:44] Jeffrey Long:  
-That's a form of hell. So that's another fairly common type of theme that I see in the frightening near-death experiences, and it's very frightening when people come through this and you know feel that they've been totally disconnected, and they really come through an experience like this, basically asking questions. Well, what is there? How are we really all connected? How do I really fit in? And so that's the kind of questions that these type of experiencers have to answer in their own lives when this happens. Those are the three types of frightening near-death experiences. Again, about 15 percent or so, as best we can tell, of near-death experiences being frightening like this.
+That's a form of hell. So that's another fairly common type of theme that I see in the frightening near-death experiences, and it's very frightening when people come through this and you know feel that they've been totally disconnected, and they really come through an experience like this, basically asking questions. Well, what is there? How are we really all connected? How do I really fit in? And so that's the kind of questions that these type of experiencers have to answer in their own lives when this happens. Those are the three types of frightening near-death experiences. Again, about 15% or so, as best we can tell, of near-death experiences being frightening like this.
 
 [02:08:20] Art Bell:  
 All right, doctor. Well, we've got a link to your website. I want to thank you for being here tonight and for bringing Cougar to us.

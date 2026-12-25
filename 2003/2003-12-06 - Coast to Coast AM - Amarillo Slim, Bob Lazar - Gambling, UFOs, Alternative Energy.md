@@ -1505,7 +1505,7 @@ Very much so. I mean, wouldn't you pay between $4,500 and $6,000 to have your ca
 Well, I've always wanted to know: Would I need to do that? Would hydrogen give me the same equal amount of horsepower? Would I be happy with a hydrogen fuel?
 
 [01:45:46] Bob Lazar:  
-You get a little less, you know. For instance, in a larger engine, in fact, that's the reason we converted the Corvette was a lot of these alternate fuel cars. You see little Ford Escorts and these little tiny motors, and it leaves everybody wondering, well, can't you power something substantial? So we purposely did a large V8 engine, and yeah, it still lights up the tires and you know screams away. There's a little loss in horsepower, but in a large engine, you're not going to detect a 10 percent loss in horsepower.
+You get a little less, you know. For instance, in a larger engine, in fact, that's the reason we converted the Corvette was a lot of these alternate fuel cars. You see little Ford Escorts and these little tiny motors, and it leaves everybody wondering, well, can't you power something substantial? So we purposely did a large V8 engine, and yeah, it still lights up the tires and you know screams away. There's a little loss in horsepower, but in a large engine, you're not going to detect a 10% loss in horsepower.
 
 [01:46:17] Art Bell:  
 But you're still having a lot of fun, though. I mean, it's enough horsepower that that generally most people are going to be happy campers.

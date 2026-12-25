@@ -875,7 +875,7 @@ No kidding.
 Yeah, that's when our team is going in. We don't have access to the area until Memorial Day, and so we can't get in there until then. So we we we're scheduled the first week of June to go in.
 
 [01:09:14] Art Bell:  
-All right. where to now? We've got so much to talk about.
+All right. Where to now? We've got so much to talk about.
 
 [01:09:20] Edward A. Dames:  
 I'd like to talk about L'Oiseau blanc, and of course, this a very very important project about the next crop circle. But L'Oiseau blanc is our flagship project, and I know I'd like to say a few words about that.

@@ -910,7 +910,7 @@ We know that there were hijackers. For example, you know, even though the FAA ha
 Do you believe the 9/11 Commission report in its finality was a complete whitewash of what happened?
 
 [01:17:51] Joel Skousen:  
-I think it was about a 50 to 60 percent whitewash. It did tell many correct things, but it carefully omitted the weightier evidence that would point to the things the government needs to tell us about that they aren't, like vectoring the F-16s to Flight 93 and shooting it down. I mean, New Hampshire air traffic controller testified that he vectored them to. We knew there were F-16s there. The engine was found six miles from the crash site.
+I think it was about a 50 to 60% whitewash. It did tell many correct things, but it carefully omitted the weightier evidence that would point to the things the government needs to tell us about that they aren't, like vectoring the F-16s to Flight 93 and shooting it down. I mean, New Hampshire air traffic controller testified that he vectored them to. We knew there were F-16s there. The engine was found six miles from the crash site.
 
 [01:18:17] Art Bell:  
 Well, there were two stories. One story was the heroics of the passengers of Flight 93, and the other story, told more quietly behind the scenes, is that it was shot down. You're saying it was shot down?
@@ -1573,7 +1573,7 @@ I'm saying that because this exit polling was done by the same companies, it's v
 Yeah, that's right. That's right. But it depends on where you ask. For example, if you ask in New York City, well, you know, you're going to get a lot of Kerry votes.
 
 [02:08:03] Joel Skousen:  
-Absolutely. But what I'm saying is, is that there were a lot of Kerry voters all across the United States. The exit polls were in line, within one percent of the actual outcome in all states except five swing votes, and all of a sudden that they, there was this wide divergence, and so something was skewed there very strongly. There's a lot of other specific evidence about Diebold that indicates that this is a company that has, you know, violated its trust with various state governments in terms of its software.
+Absolutely. But what I'm saying is, is that there were a lot of Kerry voters all across the United States. The exit polls were in line, within 1% of the actual outcome in all states except five swing votes, and all of a sudden that they, there was this wide divergence, and so something was skewed there very strongly. There's a lot of other specific evidence about Diebold that indicates that this is a company that has, you know, violated its trust with various state governments in terms of its software.
 
 [02:08:35] Art Bell:  
 Hold on, Joel. We're at the top of the hour. Now we're talking about the election.
@@ -2173,7 +2173,7 @@ One is just going back to this exit polling business.
 No. Yes.
 
 [02:46:02] Caller 25:  
-Yes, it's a simple yes and no. Who did you vote for? But there's also a third element that he didn't mention. That a lot of people, the people that did not want to give an opinion or reveal who they voted for, they had a formula that broke it down. Whereas one towards President Bush and nine towards Kerry through some formula through history, so that really skewed the whole thing. I mean, look at Pennsylvania. They had Kerry up by 80 percent, 80-20 on that first exit. Also, that was bogus. Now the other two quick points on the World Trade Center. It was going through a transition period. It was under the Port Authority control, and it had just been transferred to a private owner, literally days before that. So that week before when it was blacked out at night, they were going through serious maintenance and inspection.
+Yes, it's a simple yes and no. Who did you vote for? But there's also a third element that he didn't mention. That a lot of people, the people that did not want to give an opinion or reveal who they voted for, they had a formula that broke it down. Whereas one towards President Bush and nine towards Kerry through some formula through history, so that really skewed the whole thing. I mean, look at Pennsylvania. They had Kerry up by 80%, 80-20 on that first exit. Also, that was bogus. Now the other two quick points on the World Trade Center. It was going through a transition period. It was under the Port Authority control, and it had just been transferred to a private owner, literally days before that. So that week before when it was blacked out at night, they were going through serious maintenance and inspection.
 
 [02:47:05] Art Bell:  
 All right.

@@ -524,7 +524,7 @@ All right, a big event. You've talked about a nuclear device being used by the N
 Use of a nuclear weapon, yes. On this and globally, yes. In anger, will be by by the North
 
 [01:08:44] Art Bell:  
-Koreans. The North Koreans. is there any update on what's going on with North Korea?
+Koreans. The North Koreans. Is there any update on what's going on with North Korea?
 
 [01:08:49] Edward A. Dames:  
 No, not from PsiTech. Not from PsiTech. North Korea is lining up missiles. I mean, they're putting them on on transporter erector launchers, and there's at least six out there right now. Six of them? Mm-hmm. With nuclear devices? No, no, no. So six of them,

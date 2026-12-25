@@ -1825,7 +1825,7 @@ Okay, well that's my point.
 All right.
 
 [01:54:55] Art Bell:  
-Yeah, very interesting. Thank you very much. Yeah, the photograph. I hope ABC doesn't yell at us. They probably won't. I mean, it's good publicity, right? Look at this photograph. How to look at the photograph, everybody? We can't see the photograph. Go to `artbell.com`. What's new? And the first item there is David Blaine levitation photo. The second item is the beginning of the orb collection. People sending orb photographs, and the third is ghost in Indonesia. And the ghost in Indonesia. Oh my my my! It's going to be one of the top one percent ghost photographs we've ever received. I reject, as I said last night, about 99.9% of them, and send on to Keith the ones that I consider to be particularly interesting. Some just fairly interesting. This one, high interest. East of the Rockies, you're on the air.
+Yeah, very interesting. Thank you very much. Yeah, the photograph. I hope ABC doesn't yell at us. They probably won't. I mean, it's good publicity, right? Look at this photograph. How to look at the photograph, everybody? We can't see the photograph. Go to `artbell.com`. What's new? And the first item there is David Blaine levitation photo. The second item is the beginning of the orb collection. People sending orb photographs, and the third is ghost in Indonesia. And the ghost in Indonesia. Oh my my my! It's going to be one of the top 1% ghost photographs we've ever received. I reject, as I said last night, about 99.9% of them, and send on to Keith the ones that I consider to be particularly interesting. Some just fairly interesting. This one, high interest. East of the Rockies, you're on the air.
 
 [01:55:51] Caller 27 (John):  
 Hi. Hi, Art.

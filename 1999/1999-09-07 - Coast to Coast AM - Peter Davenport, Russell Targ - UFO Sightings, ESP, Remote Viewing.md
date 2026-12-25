@@ -259,7 +259,7 @@ That's what we got from Memphis. And-
 Well, again, you know, Peter, it doesn't. It does not surprise me, and I'll tell you why, because I really, over the years now, I have become convinced that people don't look at the sky. I know that sounds strange, but it's absolutely true. It's like the big thing that occurred on the West Coast last week. Yeah, seen by quite a few, but not as many as should have seen it, considering there are millions and millions. I'd have seen it, except I was inside.
 
 [00:37:36] Peter Davenport:  
-Yeah. My suspicion is probably thousands of people did see it. We got probably, I would say, roughly three dozen reports on that, underscoring our longstanding belief that only a minor fraction of one percent of the people who see something bother to report it or even know where to report it.
+Yeah. My suspicion is probably thousands of people did see it. We got probably, I would say, roughly three dozen reports on that, underscoring our longstanding belief that only a minor fraction of 1% of the people who see something bother to report it or even know where to report it.
 
 [00:37:53] Art Bell:  
 I'm sure that's correct.

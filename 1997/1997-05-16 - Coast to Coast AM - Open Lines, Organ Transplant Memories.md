@@ -3622,7 +3622,7 @@ This is what the people here gave me as their telephone there, and of course I. 
 That's right.
 
 [03:10:27] Caller 40 (Josie):  
-They had a thing on Nightline. did you are you realize about the Mir subsidies?
+They had a thing on Nightline. Did you are you realize about the Mir subsidies?
 
 [03:10:31] Art Bell:  
 Yes,

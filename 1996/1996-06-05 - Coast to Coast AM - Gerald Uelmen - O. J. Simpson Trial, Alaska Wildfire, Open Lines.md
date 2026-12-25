@@ -2328,7 +2328,7 @@ Hello, Art.
 Hello.
 
 [02:45:25] Caller 36:  
-Hi. yes, from San Mateo,
+Hi. Yes, from San Mateo,
 
 [02:45:29] Art Bell:  
 California. Talking, sir. Sir, you're going to have to talk into your phone.

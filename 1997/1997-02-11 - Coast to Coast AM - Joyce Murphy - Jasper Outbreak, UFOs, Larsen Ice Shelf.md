@@ -1231,7 +1231,7 @@ Yeah. So, but there is a- you can- you don't hear that satanic thing about UFOs 
 I understand what they say. Is that typical that man of the people that you talk to in Mexico?
 
 [01:11:55] Joyce Murphy:  
-Yes, and I love the Mexican people. They're so real. why couldn't these be angels instead of demons?
+Yes, and I love the Mexican people. They're so real. Why couldn't these be angels instead of demons?
 
 [01:12:03] Art Bell:  
 Well, they could. I guess they could.

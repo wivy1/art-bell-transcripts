@@ -249,7 +249,7 @@ You've had a lot of requests for radio and television interviews, haven't you?
 I've been on just right now, makes over four four hundred and fifty six talk shows in the last eight nine years.
 
 [00:17:10] Art Bell:  
-Wow. why do you think they picked you, Stan?
+Wow. Why do you think they picked you, Stan?
 
 [00:17:16] Stan Johnson:  
 I haven't any idea. I asked that question. They said because you're you, you will never change. I'm an old retired logger and rancher. I'm 80 years old. I still get around good because I have help from upstairs. And I so therefore, and I go in if I need help. I go into another dimension, fifth dimension.

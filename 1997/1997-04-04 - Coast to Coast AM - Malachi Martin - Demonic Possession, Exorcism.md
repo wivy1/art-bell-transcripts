@@ -1412,7 +1412,7 @@ That's nature, and our bodies do. Now there's a thing called the supernatural, a
 Remote viewing,
 
 [02:16:18] Malachi Martin:  
-Remote viewing, channeling. Some of them have teleport; they actually can transfer themselves bodily. Now, these powers. are remnants. Those who have them, like, for instance, Edmund Casey, is an outstanding example,
+Remote viewing, channeling. Some of them have teleport; they actually can transfer themselves bodily. Now, these powers are remnants. Those who have them, like, for instance, Edmund Casey, is an outstanding example,
 
 [02:16:39] Art Bell:  
 Right?

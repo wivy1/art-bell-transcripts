@@ -1268,7 +1268,7 @@ A hydrogen bomb has three layers to it. Okay. I know this because many of my fri
 Right.
 
 [01:42:06] Michio Kaku:  
-That ignites a casing of lithium deuteride. Lithium deuteride has hydrogen in it, and that creates a hydrogen bomb. And then there's a blanket of uranium surrounding that, which is energized by the hydrogen bomb, and that gives you a kick, a 50 percent greater kick in the intensity of the bomb. A neutron bomb has the third layer missing. It's a stripped-down hydrogen bomb. Therefore, most of its radiation is not in the form of heat or blast. Most of the energy is in the form of neutrons, which can go right through you. Okay, and a neutron bomb therefore blankets an area with neutrons, which kill organic material. It goes through your DNA, disrupts the chromosomes, creates free radicals, creates all sorts of cellular mischief, and kills you. But property-
+That ignites a casing of lithium deuteride. Lithium deuteride has hydrogen in it, and that creates a hydrogen bomb. And then there's a blanket of uranium surrounding that, which is energized by the hydrogen bomb, and that gives you a kick, a 50% greater kick in the intensity of the bomb. A neutron bomb has the third layer missing. It's a stripped-down hydrogen bomb. Therefore, most of its radiation is not in the form of heat or blast. Most of the energy is in the form of neutrons, which can go right through you. Okay, and a neutron bomb therefore blankets an area with neutrons, which kill organic material. It goes through your DNA, disrupts the chromosomes, creates free radicals, creates all sorts of cellular mischief, and kills you. But property-
 
 [01:43:06] Art Bell:  
 Quickly?

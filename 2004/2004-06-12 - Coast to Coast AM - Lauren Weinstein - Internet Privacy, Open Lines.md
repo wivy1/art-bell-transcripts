@@ -555,7 +555,7 @@ Yeah, it happens.
 I mean, it's got all this has to be happening for some monetary reason. Always follow the money, right?
 
 [00:53:29] Lauren Weinstein:  
-Yeah, well, I mean, the attitude that the people take is that even if a fraction of one percent of recipients will bite on these things, if you send out enough of them and you saturate the universe with them enough, just that little percentage is going to add up, and that's where the money comes from. Now the 419 scams, the Nigeria stuff you were talking about, that's kind of interesting because unlike most spams you see, most of the 419s have actual live human beings behind them. Those aren't generally automated.
+Yeah, well, I mean, the attitude that the people take is that even if a fraction of 1% of recipients will bite on these things, if you send out enough of them and you saturate the universe with them enough, just that little percentage is going to add up, and that's where the money comes from. Now the 419 scams, the Nigeria stuff you were talking about, that's kind of interesting because unlike most spams you see, most of the 419s have actual live human beings behind them. Those aren't generally automated.
 
 [00:54:01] Art Bell:  
 Why? Why has this? Why Nigeria, for example, out of all the places it could be coming from, that would be more likely accepted for by somebody? Why Nigeria?

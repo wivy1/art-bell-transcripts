@@ -328,7 +328,7 @@ Where in the Bible does it explain a large triangular craft moving without sound
 No, but it talks about the technology that we're going to come into that explains that. You know, I mean, if you look at Einstein's theory and whatever, I mean, that opened up a whole new physics. You know, and I believe that mankind, you know, especially the government, Have come a long ways in this type of technology. Now, if it came from extraterrestrials, maybe it could. Yeah, I don't disregard that there are, you know, extraterrestrials.
 
 [00:55:20] Art Bell:  
-Well, I can assure you, you are not your average born again, because I have talked to many, and they think it is of the devil. Anything of that sort that cannot be explained is of the devil. That is a general view. It's not an absolute view. Nothing is ever one hundred percent, but high nineties at least.
+Well, I can assure you, you are not your average born again, because I have talked to many, and they think it is of the devil. Anything of that sort that cannot be explained is of the devil. That is a general view. It's not an absolute view. Nothing is ever 100%, but high nineties at least.
 
 [00:55:41] Art Bell:  
 East of the Rockies, you're on the air. Hi.

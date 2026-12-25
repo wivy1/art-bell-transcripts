@@ -1914,7 +1914,7 @@ Yes, sir. And I'd like to comment on the libertarian candidate you had on the ot
 Harry Browne.
 
 [02:23:29] Caller 23:  
-Yes, sir. his SDI plan. Mm-hmm. That he said he would like to put on.
+Yes, sir. His SDI plan. Mm-hmm. That he said he would like to put on.
 
 [02:23:35] Art Bell:  
 He's dead right about that.

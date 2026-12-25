@@ -2144,7 +2144,7 @@ Oh, you're kidding!
 You lost about about 40 to 45 pounds of fat, muscle, and various things on my whole left side.
 
 [01:29:48] Art Bell:  
-What? How? where to start? where? How did you get this? Was it a cut? Was it a?
+What? How? Where to start? Where? How did you get this? Was it a cut? Was it a?
 
 [01:29:55] Caller 13 (Mike):  
 I had an infected hair follicle in my groin area that got into my lymph system. I had five different bugs in there, some of which were aerobic and some of which were anaerobic. So they'd kill one set of bugs and the other set of bugs would start feeding on that, plus the muscle and what have you.

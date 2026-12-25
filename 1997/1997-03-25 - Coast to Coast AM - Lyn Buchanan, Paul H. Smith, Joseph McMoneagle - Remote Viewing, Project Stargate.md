@@ -2017,7 +2017,7 @@ Well, I guess some yes, yes, sir. But some would contend, Lyn, that not all drug
 Yes, and I think the like I say, I think the medical experiments did some of this, but I know that we didn't. I know that my own preference is, I want a remote view with it being me that does it. I hear you. I am very opposed to drugs and especially to anyone you know doing drugs while remote viewing. I just wouldn't trust the results.
 
 [03:07:07] Art Bell:  
-All right, East of the Rockies, you're on the air with Lyn Buchanan. where are you, please?
+All right, East of the Rockies, you're on the air with Lyn Buchanan. Where are you, please?
 
 [03:07:12] Caller 12 (Nancy):  
 This is Nancy from Northwest Indiana.

@@ -875,7 +875,7 @@ In other words, one of them.
 One of them.
 
 [01:13:44] Art Bell:  
-Oh, all right. wonderful. Wonderful.
+Oh, all right. Wonderful. Wonderful.
 
 [01:13:48] Caller 13:  
 Not, not really.
@@ -1313,7 +1313,7 @@ So in other words, they are unto themselves the law.
 Yes, they are. So they.
 
 [01:40:29] Art Bell:  
-Baloney. baloney.
+Baloney. Baloney.
 
 [01:40:30] Caller 19:  
 So

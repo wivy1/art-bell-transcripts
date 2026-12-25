@@ -2336,7 +2336,7 @@ I hope. I hope he does. I certainly hope he does because I'd like some more info
 Yes.
 
 [03:08:36] Caller 39 (Ken):  
-It's just weird. my brother who studied for the ministry says this thing is a is is a demon.
+It's just weird. My brother who studied for the ministry says this thing is a is is a demon.
 
 [03:08:43] Art Bell:  
 No, maybe it is.

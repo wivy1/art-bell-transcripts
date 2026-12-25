@@ -337,7 +337,7 @@ It is, and my guest is Doctor Fred Bell, and he'll be back in a moment. We've go
 Hi.
 
 [00:22:07] Art Bell:  
-Okay. time travel.
+Okay. Time travel.
 
 [00:22:09] Fred Bell:  
 Right.
@@ -3673,7 +3673,7 @@ Hi. Good morning to you.
 Good morning.
 
 [03:00:38] Caller 51:  
-You're one busy pilgrim this morning. why don't you clone yourself so you can get all these calls?
+You're one busy pilgrim this morning. Why don't you clone yourself so you can get all these calls?
 
 [03:00:44] Art Bell:  
 I don't want to be a clone.

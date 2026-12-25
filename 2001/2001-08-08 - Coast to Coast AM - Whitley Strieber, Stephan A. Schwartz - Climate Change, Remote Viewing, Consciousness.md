@@ -940,7 +940,7 @@ That's right. You sound just like the guest in my first hour, Whitley Strieber. 
 Oh yeah, I mean, if you really want to get into really freaky stuff, pull down the. Oh, I'm terribly. It's going to crash these poor guys. Oh dear, I shouldn't do this. The July 1999 American Scientist. There is a piece about ice coring and climate change that really is one of the best things written. And I know these people are going to hate me, but anyway, it's the truth. It's real stuff. What is really scary is that we now have evidence that the shift from an interglacial to a glacial period may occur in as little as 40 years and might be as small as ten. And if you think about what moving the Earth into a glacial period would be like, I mean, there I've seen models where 40% of the human race gets wiped out. To say nothing of thousands of species.
 
 [01:39:22] Art Bell:  
-Forty percent of the human race.
+40% of the human race.
 
 [01:39:24] Stephan A. Schwartz:  
 I mean, this is big time stuff over a very short space of time.

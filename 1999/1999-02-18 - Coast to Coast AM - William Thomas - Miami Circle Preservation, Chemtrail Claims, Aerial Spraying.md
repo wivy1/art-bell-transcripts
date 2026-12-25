@@ -794,7 +794,7 @@ Boy, I butchered that pronunciation.
 What is that?
 
 [01:20:16] William Thomas:  
-It is an extremely common bacterial pathogen that accounts for 10 percent of infections in hospitals. It's a little critter, Art, that is extremely underline, extremely resistant to antibiotics. Everyone I have interviewed says that antibiotics are of no use on their illness. I've got this lead from an Unsolved Mysteries program done a few years ago when they took some of this cobwebby goop, I believe it was Everett, Washington, and I've been in touch with some of the police officers involved in this.
+It is an extremely common bacterial pathogen that accounts for 10% of infections in hospitals. It's a little critter, Art, that is extremely underline, extremely resistant to antibiotics. Everyone I have interviewed says that antibiotics are of no use on their illness. I've got this lead from an Unsolved Mysteries program done a few years ago when they took some of this cobwebby goop, I believe it was Everett, Washington, and I've been in touch with some of the police officers involved in this.
 
 [01:20:56] Art Bell:  
 Now, everybody, we should back up just a little bit. From these contrails, particularly the worrisome ones, we noted frequently on the last program and not yet on this one, that a spiderwebby type material seems to fall from the sky and then quickly dissipate. Is that correct?

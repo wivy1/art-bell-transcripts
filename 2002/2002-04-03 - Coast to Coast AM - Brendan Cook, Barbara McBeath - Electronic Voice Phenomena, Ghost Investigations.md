@@ -1580,7 +1580,7 @@ Yes, and that's what we've heard. You know, from the many times that we've playe
 Yeah. Okay. Well, here, you know, it was I to me it was pretty obvious that it was the bad word, one of the bad seven bad words. Probably you can only say it at this time of the morning. Actually, you can do that legally, but I don't do it unless it's in a context. And this is clearly in a context. And I'm going to play it again. But I want to ask you how often? Because obviously we don't do this frequently on radio, you know. Allow this kind of language, or could be interpreted to be kind of language. That'll keep me on the edge here to go out over the air. So, how often do you get bad language included in EVPs?
 
 [02:04:45] Brendan Cook:  
-Not a whole lot. I mean, we do get it, but maybe fifteen percent of the time. I mean,
+Not a whole lot. I mean, we do get it, but maybe 15% of the time. I mean,
 
 [02:04:51] Barbara McBeath:  
 I'd be surprised if it's even that much.

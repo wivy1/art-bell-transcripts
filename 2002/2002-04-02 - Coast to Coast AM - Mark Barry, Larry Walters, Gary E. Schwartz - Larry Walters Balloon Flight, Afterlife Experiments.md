@@ -1924,7 +1924,7 @@ You're sitting down. Okay. I met a family, a physician and his wife, and they ha
 Right. Right. Of course.
 
 [02:03:05] Gary E. Schwartz:  
-I then passed the email from Janet, from Susy, from these deceased people onto the doctor. And this doctor went through the material, and he emailed me back. Literally, I mean, I got on email a half hour before your show was to begin, and lo and behold, there was his email. And his email started off with a title that said something to the effect that Janet and Susy were more accurate than his tax accountant. And he went out to describe all the information that Janet had written in her email that precisely described his father, his deceased father, and other details about their deceased relatives. And I would say, does the accuracy, if I was scoring it from what he described, was probably close to 90 percent.
+I then passed the email from Janet, from Susy, from these deceased people onto the doctor. And this doctor went through the material, and he emailed me back. Literally, I mean, I got on email a half hour before your show was to begin, and lo and behold, there was his email. And his email started off with a title that said something to the effect that Janet and Susy were more accurate than his tax accountant. And he went out to describe all the information that Janet had written in her email that precisely described his father, his deceased father, and other details about their deceased relatives. And I would say, does the accuracy, if I was scoring it from what he described, was probably close to 90%.
 
 [02:04:02] Art Bell:  
 Holy smokes!

@@ -1814,7 +1814,7 @@ Well, that's what science is-it's systematic, and it's not that it looks like a 
 Does to me.
 
 [02:11:30] Richard C. Hoagland:  
-Well, but it's not that-that's that's the beginning. That's not the end. All right, that's what got gets you interested. What's got me interested? But what really convinced me-you know-and I have no qualm in saying that I am 99.999 percent certain that there were ancient Martians on Mars tonight-is the geometry and the mathematics of the site. Remember, it was Sagan who said that intelligent life on Earth first manifests itself in the geometric regularity of its construction.
+Well, but it's not that-that's that's the beginning. That's not the end. All right, that's what got gets you interested. What's got me interested? But what really convinced me-you know-and I have no qualm in saying that I am 99.999% certain that there were ancient Martians on Mars tonight-is the geometry and the mathematics of the site. Remember, it was Sagan who said that intelligent life on Earth first manifests itself in the geometric regularity of its construction.
 
 [02:12:02] Art Bell:  
 It's so hard, though, to convince. You know, it gets down to the math, and you've got to understand the math. And when you understand the math, I understand the crystal clarity that comes to you. But the average person in the audience, if you look, if you can figure a way to explain this to people so that they are actually going to understand it, have at it, Richard.

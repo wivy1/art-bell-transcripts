@@ -1852,7 +1852,7 @@ Really?
 Yes.
 
 [02:19:35] Art Bell:  
-After record rainfall. Okay. and it's gonna be all across the Midwest.
+After record rainfall. Okay. And it's gonna be all across the Midwest.
 
 [02:19:41] Caller 43 (John):  
 Yes.

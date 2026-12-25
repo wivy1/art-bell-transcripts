@@ -2170,7 +2170,7 @@ So greed.
 I, you know, I love your show. Bye bye.
 
 [02:32:04] Art Bell:  
-I'll see you later. Thank you. Not, not really greed. It's just business. They do. They take between forty-five and fifty-five percent of any book sale. Did you know that? I bet you didn't know that. But actually, that is not the reason. The real reason is that I wrote it for you all. I wrote my book for the people who listen to this program, not for the great unwashed general public. And this is exactly how I wanted to do it. No cheap paperback version. The book is absolutely the highest quality you can imagine. I'm proud of that, and I think you will enjoy it. I think you'll like it. there's a gal named Sue, a gal named Sue that has been trying to get Vidian working for a couple of months. She had a particularly difficult problem, and apparently, reading here, it looks as though it was a Windows problem. Good old Windows. She reran the setup, and whatever it was, it wasn't there as there now, and it works. Cool. That'll about do it for this hour. In many time zones, we'll be back with more in a moment. So stick around, be informed, freeze.
+I'll see you later. Thank you. Not, not really greed. It's just business. They do. They take between 45 and 55% of any book sale. Did you know that? I bet you didn't know that. But actually, that is not the reason. The real reason is that I wrote it for you all. I wrote my book for the people who listen to this program, not for the great unwashed general public. And this is exactly how I wanted to do it. No cheap paperback version. The book is absolutely the highest quality you can imagine. I'm proud of that, and I think you will enjoy it. I think you'll like it. there's a gal named Sue, a gal named Sue that has been trying to get Vidian working for a couple of months. She had a particularly difficult problem, and apparently, reading here, it looks as though it was a Windows problem. Good old Windows. She reran the setup, and whatever it was, it wasn't there as there now, and it works. Cool. That'll about do it for this hour. In many time zones, we'll be back with more in a moment. So stick around, be informed, freeze.
 
 [02:34:31] Art Bell:  
 Good morning, everybody, and welcome back. You know what I think we're going to do? I think we're going to make this a double bump. That one's to get you in a good mood. And this one is for the story I've got for you right now. You're not going to believe this. This is. This is a story I just got. The government is preparing to consider in England ordering that all 11 million cattle in Britain should be slaughtered in a final bid to wipe out mad cow disease, according to the health secretary. There, can you believe it? They're really worried over there. The wholesale slaughter is, he said, one of the options that is now open. The dramatic move in the nationwide BSE scare came a day after the government admitted there is a link between, get this, mad cow disease and CJD, and confirmed it was now known that 10 people were suffering from a new strain of the brain disease. All 11 million cattle-they're considering killing every last holy mackerel.
@@ -2893,7 +2893,7 @@ All right. You didn't even laugh at my. Of course, people outside wouldn't know 
 Oh.
 
 [02:58:33] Art Bell:  
-Oh. all right. Well, we'll see if we can get some Henderson help.
+Oh. All right. Well, we'll see if we can get some Henderson help.
 
 [02:58:36] Caller 41:  
 Okay, thanks.

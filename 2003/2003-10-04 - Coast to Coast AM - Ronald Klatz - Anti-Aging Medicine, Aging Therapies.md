@@ -272,7 +272,7 @@ Hi. Hey, I'm Tom. I'm one of your truck driving buddies going through Fort Worth
 Yes, sir.
 
 [00:41:14] Caller 6 (Tom):  
-Yeah, I just wondered. what's the frequency of your radio station?
+Yeah, I just wondered. What's the frequency of your radio station?
 
 [00:41:19] Art Bell:  
 Ah, you mean the one here in Pahrump, Nevada?

@@ -1576,7 +1576,7 @@ I have a few more questions. Is that okay if I go really fast?
 Well, let's hear them.
 
 [01:57:34] Caller 24 (Bonnie):  
-Okay. how do how would twenty three moons affect the planet, and how small would the moons need to be, or how large the planet to keep the gravity about the same as Earth?
+Okay. How do how would twenty three moons affect the planet, and how small would the moons need to be, or how large the planet to keep the gravity about the same as Earth?
 
 [01:57:44] Art Bell:  
 Where do you get these questions?

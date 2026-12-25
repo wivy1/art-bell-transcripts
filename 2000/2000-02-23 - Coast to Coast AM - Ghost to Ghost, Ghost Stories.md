@@ -376,7 +376,7 @@ It's actually ghost to ghost AM with Art Bell, and that's all we're doing all ni
 Morning, Art.
 
 [00:41:14] Art Bell:  
-Hi. where are you?
+Hi. Where are you?
 
 [00:41:17] Caller 3 (Corey):  
 I am right now in commute between Nashville and Knoxville, Tennessee.
@@ -927,7 +927,7 @@ Yeah, had she known? Excuse me. Had she? How many years prior had her grand? You
 Her grandma
 
 [01:03:44] Art Bell:  
-Had died. sorry.
+Had died. Sorry.
 
 [01:03:45] Caller 7 (Ken):  
 About a year and a half before.

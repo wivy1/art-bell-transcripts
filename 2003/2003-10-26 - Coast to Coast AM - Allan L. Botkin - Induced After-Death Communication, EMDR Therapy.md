@@ -749,7 +749,7 @@ Well, I started believing it was real when actually the only formal study I did 
 Really?
 
 [00:56:55] Allan L. Botkin:  
-After their experience, 94 percent of them were absolutely convinced that they had actually communicated with the dead. So, there is something very, very convincing about the experiences.
+After their experience, 94% of them were absolutely convinced that they had actually communicated with the dead. So, there is something very, very convincing about the experiences.
 
 [00:57:07] Art Bell:  
 Okay, here's something that bothers me. Since I think I'm a believer, and I think you are too, apparently. So, I read that scientists are able to produce in the human brain, with electrodes attached in the right way, dispensing the right amount of current to the right neurons. I really don't know about all of that, but they're able to produce in a human subject a near-death experience: the tunnel, the relative, the relatives there, the friends, the white, soothing, wonderful light, the whole ball of wax. They're able to induce that scientifically, and that makes me scratch my head a little. What about you?
@@ -827,7 +827,7 @@ Significant things just move much quicker. And when we first started doing EMDR 
 This is really fascinating stuff. We just don't understand enough about our brains yet, do we?
 
 [01:02:33] Allan L. Botkin:  
-No. Well, yeah. One of my favorite sayings is a Thomas Edison, which is, "We don't know a millionth of one percent about anything." And I think we're just in this area with NDE and ADC research, and some of this information, you know, has relevance to questions humankind has had all along. You know, I think we're really just now just getting started, really taking a look at what's going on in the brain, what's going on, you know, with different systems.
+No. Well, yeah. One of my favorite sayings is a Thomas Edison, which is, "We don't know a millionth of 1% about anything." And I think we're just in this area with NDE and ADC research, and some of this information, you know, has relevance to questions humankind has had all along. You know, I think we're really just now just getting started, really taking a look at what's going on in the brain, what's going on, you know, with different systems.
 
 [01:03:07] Art Bell:  
 Are most are a lot of doctors now beginning to leave the physiological explanation and beginning to join you in believing, either quietly or publicly, that something really is going on beyond the physical.

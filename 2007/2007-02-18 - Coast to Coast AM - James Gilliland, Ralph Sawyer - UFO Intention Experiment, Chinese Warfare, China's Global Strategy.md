@@ -877,7 +877,7 @@ Okay, John in Colorado, you're on with Ralph.
 Hey Art. Hey Ralph, I was just wondering how much of our federal trade deficit, or how much of our total debts, has China purchased or absorbed?
 
 [01:52:38] Ralph Sawyer:  
-Well, I've seen some estimates that you know in the significant twenty thirty percent. I'm not sure how these numbers are determined, and again, I'm a military expert. I'm not an expert in economics. I'm afraid I can't really give you an accurate answer here.
+Well, I've seen some estimates that you know in the significant 20, 30%. I'm not sure how these numbers are determined, and again, I'm a military expert. I'm not an expert in economics. I'm afraid I can't really give you an accurate answer here.
 
 [01:52:57] Art Bell:  
 Okay, and from a military point of view, you're kind of on the negative side. You think that this is going to there's going to be a military conflict.

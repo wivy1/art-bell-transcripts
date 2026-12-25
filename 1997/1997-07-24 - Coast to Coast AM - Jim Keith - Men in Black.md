@@ -329,7 +329,7 @@ Well, I've got an old-fashioned phone here. You see, that's the problem. You kno
 Okay.
 
 [00:40:33] Art Bell:  
-Fourteen dollars and how much?
+$14 and how much?
 
 [00:40:35] Jim Keith:  
 $14.95.

@@ -764,7 +764,7 @@ And on top of that,
 But there are consequences, by the way.
 
 [00:49:39] Robert Zimmerman:  
-Oh, there are definitely consequences. I mean, I talk about that at great length. You've got the bone density issue; you lose about one half a percent of bone density per month. But the Russians are very convinced that with certain medicine and exercise, they can keep that loss of bone density in the weight-bearing bones to that rate, if not less. And they have missions to prove it.
+Oh, there are definitely consequences. I mean, I talk about that at great length. You've got the bone density issue; you lose about 0.5% of bone density per month. But the Russians are very convinced that with certain medicine and exercise, they can keep that loss of bone density in the weight-bearing bones to that rate, if not less. And they have missions to prove it.
 
 [00:50:03] Art Bell:  
 Or come up with artificial gravity.
@@ -1793,7 +1793,7 @@ A good deal of it has been, but a lot of it has not, and for perfectly legitimat
 Right?
 
 [02:21:00] Robert Zimmerman:  
-And so I spoke to him for three and a half days, and he says one of the big problems, the biggest problem about long-term weightlessness, is the bone density loss. I mentioned it earlier in the show. Well, Polyakov says that he has worked out the exercises and equipment to reduce the bone density loss to less than a half a percent a month, which makes it possible to get to Mars. You know, he tells you a lot of the specifics, but he then says, you know, you want to, I will be glad to be a consultant to NASA and tell them the rest. And I think that's perfectly reasonable. You know, he's earned the right to say, you want my knowledge, you pay for it. And so a great deal they have told us because we insisted if we're going to work with them, but a lot of the details they have not. And then there's a cultural thing. A lot of people at NASA and Americans in general have a certain arrogance and contempt for the Russians, which is not called for. And I've seen this repeatedly from NASA people, how they just do not take what the Russians have done seriously.
+And so I spoke to him for three and a half days, and he says one of the big problems, the biggest problem about long-term weightlessness, is the bone density loss. I mentioned it earlier in the show. Well, Polyakov says that he has worked out the exercises and equipment to reduce the bone density loss to less than 0.5% a month, which makes it possible to get to Mars. You know, he tells you a lot of the specifics, but he then says, you know, you want to, I will be glad to be a consultant to NASA and tell them the rest. And I think that's perfectly reasonable. You know, he's earned the right to say, you want my knowledge, you pay for it. And so a great deal they have told us because we insisted if we're going to work with them, but a lot of the details they have not. And then there's a cultural thing. A lot of people at NASA and Americans in general have a certain arrogance and contempt for the Russians, which is not called for. And I've seen this repeatedly from NASA people, how they just do not take what the Russians have done seriously.
 
 [02:22:02] Art Bell:  
 All right.

@@ -214,7 +214,7 @@ Hi. Is this coast to coast?
 Yes, it is. Ghost to ghost.
 
 [00:23:40] Caller 5:  
-Oh, there we go. Yeah. huh. I've got a cat story. Cat ghost story.
+Oh, there we go. Yeah. Huh. I've got a cat story. Cat ghost story.
 
 [00:23:45] Art Bell:  
 All right.

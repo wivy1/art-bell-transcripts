@@ -551,7 +551,7 @@ Other kinds of topics, you know, are- qualify for that category.
 Do you think that remote viewing- did you make- come to any conclusions personally? Do you think it is a valid discipline?
 
 [00:50:38] Robert Bigelow:  
-Oh, I really do. Yes, yes. I've performed a couple of trial experiments myself, which are is not enough data to prove whether or not I can perform. But other people have had decades of experience with this. As we know, the CIA finally divulged or was forced to divulge that they had sponsored a program for 20 years at an average of $1 million a year to explore that. I know a couple of remote viewers that have very high batting averages of accuracy of performance, and I have engaged those people experimentally from time to time. And in one case, one gentleman's performance is about 30 or 35 percent accuracy, and-
+Oh, I really do. Yes, yes. I've performed a couple of trial experiments myself, which are is not enough data to prove whether or not I can perform. But other people have had decades of experience with this. As we know, the CIA finally divulged or was forced to divulge that they had sponsored a program for 20 years at an average of $1 million a year to explore that. I know a couple of remote viewers that have very high batting averages of accuracy of performance, and I have engaged those people experimentally from time to time. And in one case, one gentleman's performance is about 30 or 35% accuracy, and-
 
 [00:51:33] Art Bell:  
 In describing specific things, right?
@@ -1022,7 +1022,7 @@ That's right.
 Where would it go?
 
 [01:36:26] Robert Bigelow:  
-Well, the simplest thing to move it to a location. You- the choices- the aerospace community up to this point has said, well, we know there's a market for parabolic flights. We know there is a market for orbital flights. All of our experience at this point in time are in zero-g environments, but those are not user-friendly environments. There's a lot of unappetizing things that are connected with zero-g environments. We're saying we want to create a gravity environment, perhaps 40 percent gravity environment. The person would go through a pre-orientation, an orientation program that's prior to the launch that may last 7 to 10 days. That would be a lot of fun all by itself. By the way, that would be a lot of fun to-
+Well, the simplest thing to move it to a location. You- the choices- the aerospace community up to this point has said, well, we know there's a market for parabolic flights. We know there is a market for orbital flights. All of our experience at this point in time are in zero-g environments, but those are not user-friendly environments. There's a lot of unappetizing things that are connected with zero-g environments. We're saying we want to create a gravity environment, perhaps 40% gravity environment. The person would go through a pre-orientation, an orientation program that's prior to the launch that may last 7 to 10 days. That would be a lot of fun all by itself. By the way, that would be a lot of fun to-
 
 [01:37:19] Art Bell:  
 Almost like space camp.

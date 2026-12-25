@@ -1886,7 +1886,7 @@ Good morning, Art. Thanks for taking my call and trying to get through. I just g
 Oh, you did?
 
 [03:17:15] Caller 18:  
-Yeah, I'm so excited. the question I've been wanting to ask for quite a long time.
+Yeah, I'm so excited. The question I've been wanting to ask for quite a long time.
 
 [03:17:21] Art Bell:  
 Yes.

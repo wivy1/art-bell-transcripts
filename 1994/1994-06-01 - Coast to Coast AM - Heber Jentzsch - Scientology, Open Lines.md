@@ -543,7 +543,7 @@ And finally, the point that he brought up was that somehow he was having problem
 
 Certainly, in the 60 Minutes show, and I've seen other affidavits and documents showing that his sexual assaults on his own children were rather extensive, and I would imagine still punishable by law. So that's Mr. Erhard's problem. It's unfortunate that he lived that kind of a life, but last time I heard, he was in Moscow, and I don't know where he is now, present time.
 
-But Scientology is Scientology, and it is something which works 100 percent when it's applied properly, and that's why it is a technology. Altering it makes it less effective, and then it's not scientific.
+But Scientology is Scientology, and it is something which works 100% when it's applied properly, and that's why it is a technology. Altering it makes it less effective, and then it's not scientific.
 
 [01:01:33] Art Bell:  
 All right. On the wild card line, you're on the air with Reverend Jentzsch, or you would have been on the wild card line. You are on the air with Reverend Jentzsch. Where are you calling from, please?

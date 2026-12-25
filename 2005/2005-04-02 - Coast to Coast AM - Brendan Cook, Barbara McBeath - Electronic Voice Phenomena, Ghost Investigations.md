@@ -1861,7 +1861,7 @@ How come?
 Your guess would be as good as mine.
 
 [02:22:45] Art Bell:  
-God, this is the whole thing is so full of guesses. what do you recommend to people who are going to go out and try this on their own?
+God, this is the whole thing is so full of guesses. What do you recommend to people who are going to go out and try this on their own?
 
 [02:22:59] Brendan Cook:  
 First of all, I would recommend that when you go out there, have the mentality that these are people. Don't go out being afraid that you know these are demonic forces that are going to possess you and things like that. I mean, it's simply-it's not the case.

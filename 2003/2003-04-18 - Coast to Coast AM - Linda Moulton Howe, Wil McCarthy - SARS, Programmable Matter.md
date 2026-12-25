@@ -231,7 +231,7 @@ Well, that is what they are trying to do now. And remember, they didn't get that
 Some are using the word pandemic with SARS. Is that over the top, Linda, or is that possible?
 
 [00:41:30] Linda Moulton Howe:  
-No, all of the doctors in the last month that I've talked to, they're cautious. But what they say is the way this is spreading. Even though it is not as contagious as the influenzas, and for example, the swine flu pandemic that ended up killing more than 20 million people on the planet, they don't see anything like that happening with SARS. The mortality rate is only about four percent on the average. But what they are seeing are a continual increase in cases, and a point that you made at the top of the show is that there is some suggestion that it might mutate a little bit. I asked Dr. Osterhaus about that today. He said that there is no hard evidence yet.
+No, all of the doctors in the last month that I've talked to, they're cautious. But what they say is the way this is spreading. Even though it is not as contagious as the influenzas, and for example, the swine flu pandemic that ended up killing more than 20 million people on the planet, they don't see anything like that happening with SARS. The mortality rate is only about 4% on the average. But what they are seeing are a continual increase in cases, and a point that you made at the top of the show is that there is some suggestion that it might mutate a little bit. I asked Dr. Osterhaus about that today. He said that there is no hard evidence yet.
 
 [00:42:24] Art Bell:  
 Linda, we're running out of time.

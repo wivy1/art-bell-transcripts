@@ -3633,7 +3633,7 @@ Right?
 They know that they are facing what may be the death and maybe even what's called these death extinction spaces in the ocean, off the southern tip of Florida. And he and other scientists at first thought that it might be transitory. He told me that he now is very worried that this is not something that's transitory, that it might be related to several environmental factors that might be everything from increased UV light to fungus and other contaminants in the water that once upon a time did not kill off and make the coral sick like it is, but that there is something, as he said, there is something in the water. There is perhaps a combination of things, and now the immune systems of the coral are being affected in such a way that they are getting sick and dying from things that might have been there before. But here's another part of the story that is so strange: they still are not certain exactly what they're dealing with. They have been trying to come to a focus on whether it is a specific kind of virus or bacteria, or chemical or contaminant, and they feel now that they're dealing with perhaps as many as 14 different kinds of assaults coming from all of those categories, and that is what is shaking up the scientists that are studying this because they've got a wide range of coral that are being attacked. It's like many, many of the species of coral with what appears to be 14 variations in terms of the disease and the attack.
 
 [04:54:38] Art Bell:  
-And in some cases, as much as 70 percent dying off already. Now, this will-
+And in some cases, as much as 70% dying off already. Now, this will-
 
 [04:54:42] Linda Moulton Howe:  
 And worldwide, the problem is terrible.

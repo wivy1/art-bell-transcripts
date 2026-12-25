@@ -473,7 +473,7 @@ Well, and that's exactly what has happened historically over time. When you don'
 So you wouldn't even know it was happening to?
 
 [01:15:39] Nick Begich:  
-Exactly. In fact, the Chinese article that we were talking about being recently released under that Freedom Information Act request talks about an infrasound weapon specifically designed, going back to weapons testing of the '60s and 1970s, that was able to create debilitating effects on humans, including the sense of hysteria and panic, and this could be created by creating a signal from a remote location and generating it into the battlefield environment or carrying it on, say, a radio broadcast, as what was reported to have happened in the Gulf War. The idea of non-lethal weapons. Another thing to remember is the definition, according to some of the people on the military side, is a weapon that kills less than 25 percent of the time. By that definition,
+Exactly. In fact, the Chinese article that we were talking about being recently released under that Freedom Information Act request talks about an infrasound weapon specifically designed, going back to weapons testing of the '60s and 1970s, that was able to create debilitating effects on humans, including the sense of hysteria and panic, and this could be created by creating a signal from a remote location and generating it into the battlefield environment or carrying it on, say, a radio broadcast, as what was reported to have happened in the Gulf War. The idea of non-lethal weapons. Another thing to remember is the definition, according to some of the people on the military side, is a weapon that kills less than 25% of the time. By that definition,
 
 [01:16:28] Art Bell:  
 That's their definition of non-lethal.

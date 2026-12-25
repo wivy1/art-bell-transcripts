@@ -1034,7 +1034,7 @@ There's a layer of clay around the world at that borderline
 65 million years ago.
 
 [01:40:07] Robert Felix:  
-That's correct. That layer of clay is about a quarter inch thick, in some areas thicker, and it has iridium in it. Now, some people think that entire layer of clay is iridium, but no. What it is is ten parts per billion is iridium, and it turns out that many some of today's volcanoes, some on the island of Reunion, some in Hawaii have fifty percent of that amount of iridium, even in their emissions today. So I believe that that iridium came from massive volcanic activity.
+That's correct. That layer of clay is about a quarter inch thick, in some areas thicker, and it has iridium in it. Now, some people think that entire layer of clay is iridium, but no. What it is is ten parts per billion is iridium, and it turns out that many some of today's volcanoes, some on the island of Reunion, some in Hawaii have 50% of that amount of iridium, even in their emissions today. So I believe that that iridium came from massive volcanic activity.
 
 [01:40:43] Art Bell:  
 So I'm going. Or I suppose also an asteroid strike could initiate. I'm not. Look, I'm no expert on this, but if you slammed something gigantic into the Earth and penetrated the Earth to a great degree, couldn't you begin a chain of seismic events and maybe even volcanic activity?

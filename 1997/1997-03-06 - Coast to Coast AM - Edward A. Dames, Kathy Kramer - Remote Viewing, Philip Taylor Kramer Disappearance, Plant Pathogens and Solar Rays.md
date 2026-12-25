@@ -283,7 +283,7 @@ Kathy, let me.
 No matter what I hear, it always hits me emotionally.
 
 [00:28:10] Art Bell:  
-I understand. Let me ask you this way, Kathy. Without, you know, Ed said there were some other things involved that would be better not talked about on the radio. would you agree with that?
+I understand. Let me ask you this way, Kathy. Without, you know, Ed said there were some other things involved that would be better not talked about on the radio. Would you agree with that?
 
 [00:28:23] Kathy Kramer:  
 Yeah. If if we're going to catch, you know, that's one of the things. You know, I want to know if if someone did this to my brother, I want to know, and and I want them as as as Major Dames said, I want them brought to to justice.

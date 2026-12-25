@@ -2672,7 +2672,7 @@ There you go. That's awesome. Yeah, that was a great experience. The body has th
 Right.
 
 [02:53:45] Albert Taylor:  
-And three hours is tops because I've tried longer, but the body keeps. It has this recall thing where it pulls you back, no matter if you want to stay out or not. But you don't have to worry about being trapped outside. when you see the body, it's almost like a vacuum cleaner. It just sucks you right back in.
+And three hours is tops because I've tried longer, but the body keeps. It has this recall thing where it pulls you back, no matter if you want to stay out or not. But you don't have to worry about being trapped outside. When you see the body, it's almost like a vacuum cleaner. It just sucks you right back in.
 
 [02:54:03] Caller 10:  
 It did, and I tried to find it, but what was strange, I did not see a silver cord that so many people talk about.

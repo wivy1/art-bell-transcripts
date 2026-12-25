@@ -1355,7 +1355,7 @@ yeah,
 absolutely. Good, good, spacious, comfortable rooms, private facilities, spacious closet space, all of the extras that you would expect.
 
 [01:31:51] Art Bell:  
-How many people typically? what is the maximum capacity? I assume it is.
+How many people typically? What is the maximum capacity? I assume it is.
 
 [01:31:57] Paul Niskanen:  
 Well, this is a pretty big ship, and yet Art it only holds right around 1,200 people. This ship, if it were with other lines, would probably hold 1,600 to 2,000 people. But this one is geared right at 1,200.
@@ -2189,13 +2189,13 @@ All right. Well, then I have to disqualify you immediately. People, people, only
 Yeah. Hi. Well, I'm an immortal, not an alien.
 
 [02:15:47] Art Bell:  
-Oh, that's fine. Well, no, it's a slash immortal line, and I'm glad to have an immortal finally. would you care to tell us what region of the country you're in?
+Oh, that's fine. Well, no, it's a slash immortal line, and I'm glad to have an immortal finally. Would you care to tell us what region of the country you're in?
 
 [02:15:58] Caller 18:  
 Yes, I'm in California.
 
 [02:16:00] Art Bell:  
-California, immortal in California. There's living hell. how long have you been alive?
+California, immortal in California. There's living hell. How long have you been alive?
 
 [02:16:09] Caller 18:  
 Only 35 years, so far.

@@ -795,7 +795,7 @@ The problem has grown worse, according to the experts, because lockers were phas
 It's critical because these are youngsters; their spines are still growing, and it also causes a tilt in their gait, which can also exacerbate the situation and lead to long-term back problems.
 
 [00:56:57] Don Andrews:  
-The American Academy of Pediatrics recommends children carrying no more than fifteen percent of their body weight in a backpack, and say the backpack should be worn properly to avoid injury. The California legislation will be heard by a committee this Wednesday. Don Andrews, Sacramento.
+The American Academy of Pediatrics recommends children carrying no more than 15% of their body weight in a backpack, and say the backpack should be worn properly to avoid injury. The California legislation will be heard by a committee this Wednesday. Don Andrews, Sacramento.
 
 [00:57:09] Jason Walker:  
 Researchers say using antibiotics on farm livestock may cause humans to resist those drugs much sooner. Scientists say as much as 70% of all antibiotics produced in America today are fed to healthy livestock in order for growth production. This is USA Radio News.

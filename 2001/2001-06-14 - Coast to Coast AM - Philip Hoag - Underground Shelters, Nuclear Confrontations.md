@@ -1019,7 +1019,7 @@ That's true.
 And but anyhow, Art, jumping back to we didn't quite finish up what we were talking about the MAD doctrine, the fact that you know it really is mad. It's insane to think that you would allow your enemy to hold your civilian population as a hostage, as a nuclear hostage, and that's what we agreed to, and then they reneged on the deal, and we never did anything to protect our civilian population.
 
 [01:12:45] Art Bell:  
-Meaning, they went ahead and they built shelters for as many as seventy percent of their people, and we haven't. Right.
+Meaning, they went ahead and they built shelters for as many as 70% of their people, and we haven't. Right.
 
 [01:12:54] Philip Hoag:  
 Right. And of course, you know we the government of the United States has gone to great extents to in the perpetuation of government program to build facilities and regional FEMA command posts. They're all hardened. You've got Mount Weather.

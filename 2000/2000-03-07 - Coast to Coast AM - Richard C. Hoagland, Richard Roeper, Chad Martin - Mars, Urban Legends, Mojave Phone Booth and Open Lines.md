@@ -2196,7 +2196,7 @@ I'm at home now. I'm in
 Concord, California. Concord, California.
 
 [02:15:25] Chad Martin:  
-All right. yeah.
+All right. Yeah.
 
 [02:15:27] Art Bell:  
 Right. How often do you pack up and?

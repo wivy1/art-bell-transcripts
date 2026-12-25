@@ -3068,7 +3068,7 @@ Hello.
 Hi. Is this Art Bell show correct?
 
 [03:16:01] Art Bell:  
-Correct. Yes. of course. I'm the only one here.
+Correct. Yes. Of course. I'm the only one here.
 
 [03:16:05] Caller 23:  
 You're Art Bell.

@@ -1404,7 +1404,7 @@ My radio's off.
 Where Where are you coming from?
 
 [02:06:43] Caller 1:  
-San Diego, California. a long way away.
+San Diego, California. A long way away.
 
 [02:06:46] Art Bell:  
 Okay, absolutely, all right.

@@ -1956,7 +1956,7 @@ What one guy?
 Who was the guy you had on earlier tonight?
 
 [03:03:20] Art Bell:  
-Earlier tonight. earlier tonight.
+Earlier tonight. Earlier tonight.
 
 [03:03:23] Caller 18 (Brian):  
 Yeah.

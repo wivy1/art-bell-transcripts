@@ -2114,7 +2114,7 @@ Doesn't seem to be working.
 I wonder, Matthew, this is something to wonder about too. If we had an antisocial person who I don't know killed somebody's family member, you know, now there is punishment. There is revenge. Would getting somebody reprogrammed, even if you were absolutely assured they would never do such thing again, satisfy the need for vengeance, the need for the satisfaction on the part of the victims or the victim's family of some resolution, of some justice dealt? Would the reprogramming really serve that up?
 
 [02:39:58] Matthew Alper:  
-Well, I mean, if we were truly understanding creatures, it should. Because by the same logic, you know, we could pose the question: Let's say a child is born, an infant, and we've done a brain scan and we've done a genetic scan, and we know that that person has a 99.9 percent chance of growing to one day being a criminal.
+Well, I mean, if we were truly understanding creatures, it should. Because by the same logic, you know, we could pose the question: Let's say a child is born, an infant, and we've done a brain scan and we've done a genetic scan, and we know that that person has a 99.9% chance of growing to one day being a criminal.
 
 [02:40:21] Art Bell:  
 Yeah, yeah, but

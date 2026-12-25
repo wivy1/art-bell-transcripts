@@ -1168,7 +1168,7 @@ Well, the nature of the strike itself, the word "conventional" has been bandied 
 Frank, what good is any terrorist act unless you claim credible credit for having done it and tell the world why? Otherwise, what cause have you forwarded?
 
 [01:36:45] Frank Jones:  
-Well, they are still in the they're still in the mode of sitting back and doing their damage assessment. They have achieved their objectives, and if I can pass any salt on to the individuals that say, well, this is just the first strike and it's going to continue, this type of action against United States fits very typical jihad type of MOs. They have achieved their objectives. You know, of course, it's clear from the number of airliners hijacked and the targets that were engaged that if you just want to boil it down to simple percentages, they were 75 percent successful. Their-
+Well, they are still in the they're still in the mode of sitting back and doing their damage assessment. They have achieved their objectives, and if I can pass any salt on to the individuals that say, well, this is just the first strike and it's going to continue, this type of action against United States fits very typical jihad type of MOs. They have achieved their objectives. You know, of course, it's clear from the number of airliners hijacked and the targets that were engaged that if you just want to boil it down to simple percentages, they were 75% successful. Their-
 
 [01:37:28] Art Bell:  
 Then there is no agenda or objective beyond the terror itself?
@@ -1950,7 +1950,7 @@ I was listening to your show on the way home, and all these people-you you know,
 That's about all that's flying right now, right?
 
 [02:40:02] Caller 35 (Jake):  
-And I also want to say I have a nephew who is in the Marines. He is a Marine Security Services in Seattle, at a Navy base there, and we're behind our soldiers 110 percent. And another caller is saying the young people don't understand what's going on. Well, I'm 35, and I have a seven-year-old who today, when he came home, was crying because he didn't want his cousin going to war, which really, I hadn't had a chance to sit down and talk to him before then, but until after he got home. So I think our young people, even a seven-year-old, knows what's going on, and that a battle is a war. It may be imminent in a very near future, and so.
+And I also want to say I have a nephew who is in the Marines. He is a Marine Security Services in Seattle, at a Navy base there, and we're behind our soldiers 110%. And another caller is saying the young people don't understand what's going on. Well, I'm 35, and I have a seven-year-old who today, when he came home, was crying because he didn't want his cousin going to war, which really, I hadn't had a chance to sit down and talk to him before then, but until after he got home. So I think our young people, even a seven-year-old, knows what's going on, and that a battle is a war. It may be imminent in a very near future, and so.
 
 [02:40:49] Art Bell:  
 I've been trying in my mind to imagine how this might happen. We are not as the terrorists are. We don't kill innocent people. We don't bomb cities, right?

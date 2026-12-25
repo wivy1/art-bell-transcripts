@@ -1661,7 +1661,7 @@ Hi, Art. Listen, I'm a longtime listener, huge fan.
 Ah, thank you.
 
 [01:54:38] Caller 29:  
-I want to say a few things. First of all, God bless America. I can't say that loud enough and strongly enough, our country has been attacked, and this is just an incredible and terrible thing that has happened. I also want to say that you are a true patriot. I've listened to you over the years. I agree 1,000 percent with what you're saying. That last caller was completely insane. It doesn't even I can't even imagine how someone can feel.
+I want to say a few things. First of all, God bless America. I can't say that loud enough and strongly enough, our country has been attacked, and this is just an incredible and terrible thing that has happened. I also want to say that you are a true patriot. I've listened to you over the years. I agree 1,000% with what you're saying. That last caller was completely insane. It doesn't even I can't even imagine how someone can feel.
 
 [01:55:10] Art Bell:  
 Trust me when I tell you when I tell you trust me that more people will be saying this as time goes on. Now that attention will turn from the specific act that was done, and the horror and the shock. It's. They're going to talk. You're going to hear more and more of this kind of stuff. It's Israel.

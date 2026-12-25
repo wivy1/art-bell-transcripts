@@ -1394,7 +1394,7 @@ Yes, hi. Roger from Chicago.
 Hello, Roger.
 
 [01:46:23] Caller 6 (Roger):  
-I have the impression through scientific research that the only difference between present day and an ice age is four degrees overall average Earth's temperature. is that correct?
+I have the impression through scientific research that the only difference between present day and an ice age is four degrees overall average Earth's temperature. Is that correct?
 
 [01:46:36] Lori Toye:  
 Boy, I don't know. I I wouldn't know how to answer that.
