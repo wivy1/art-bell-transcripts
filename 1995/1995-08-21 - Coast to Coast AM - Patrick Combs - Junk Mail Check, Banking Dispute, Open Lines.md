@@ -899,11 +899,8 @@ Well, yeah, I mean it could have said ninety five thousand or so.
 [01:19:21] Patrick Combs:  
 Yeah,
 
-[01:19:22] Art Bell:  
-I
-
 [01:19:22] Patrick Combs:  
-Mean those laws, things like the midnight deadline, are laid down for a reason. And I really, as much as I want to give the money back, I also think, well, what are the laws for then? Because we don't do our money system based on ethics. We do it based on laws.
+I mean those laws, things like the midnight deadline, are laid down for a reason. And I really, as much as I want to give the money back, I also think, well, what are the laws for then? Because we don't do our money system based on ethics. We do it based on laws.
 
 [01:19:37] Art Bell:  
 Right. So are the laws only enforceable when they're on the bank side? Right. Is a good question. Hold on one second.
@@ -2130,11 +2127,8 @@ Would would you?
 [02:29:09] Caller 24:  
 Would I?
 
-[02:29:09] Art Bell:  
-I
-
 [02:29:10] Caller 24:  
-Would be too scared to spend any of it, and I think he is too. That's why.
+I would be too scared to spend any of it, and I think he is too. That's why.
 
 [02:29:14] Art Bell:  
 Oh, he hasn't. No, now he went out and he got a bank. What do you call it? A not a money order, but a cashier's check in that amount, and put it in a safety deposit box. In fact, one of First Interstate's own.

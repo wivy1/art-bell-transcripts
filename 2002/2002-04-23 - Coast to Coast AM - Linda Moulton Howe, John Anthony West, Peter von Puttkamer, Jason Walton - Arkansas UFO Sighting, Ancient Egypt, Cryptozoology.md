@@ -1882,13 +1882,13 @@ Well,
 You ever wonder about that? I mean, after all, you do go out, so you may eventually encounter.
 
 [02:43:54] Peter von Puttkamer:  
-I mean, I've shot wildlife and I've shot some dangerous animals, and I, you know, I was just down in Mexican caves looking for blind cave tarantulas. So I've been in, I've been in some fairly dangerous and tricky situations. Let's
+I mean, I've shot wildlife and I've shot some dangerous animals, and I, you know, I was just down in Mexican caves looking for blind cave tarantulas. So I've been in, I've been in some fairly dangerous and tricky situations.
 
 [02:44:10] Art Bell:  
-Roll over that again. You were just in Mexico in caves looking for what? It's
+Let's roll over that again. You were just in Mexico in caves looking for what?
 
 [02:44:14] Peter von Puttkamer:  
-For an Animal Planet show I'm directing called Spidermania.
+It's for an Animal Planet show I'm directing called Spidermania.
 
 [02:44:17] Art Bell:  
 Yes.
@@ -2648,10 +2648,10 @@ Right.
 Holy mackerel!
 
 [03:33:30] Peter von Puttkamer:  
-So someone emailed that to me tonight, just tonight, and asked me if I knew anything about it. And now I have talked to one person up here who's a bit of a crypto specialist, and he felt that this was actually a hoax, but I haven't actually. I don't know how it was hoaxed, or those guys are those are guys in costumes. I
+So someone emailed that to me tonight, just tonight, and asked me if I knew anything about it. And now I have talked to one person up here who's a bit of a crypto specialist, and he felt that this was actually a hoax, but I haven't actually. I don't know how it was hoaxed, or those guys are those are guys in costumes.
 
 [03:33:53] Art Bell:  
-Agree with you. I if that's a hoax, that's something. Yeah, we'll have it up, folks. I'm not sure where. In just a moment, I'll let you know as soon as just as soon as Keith gets it up, which would be a matter of a couple of minutes, I would guess. In the meantime, we've got somebody we want to bring on, with Peter, and we should have probably done it a little earlier. I'm terribly sorry about that, Jason Walton. Welcome to the program.
+I agree with you. I if that's a hoax, that's something. Yeah, we'll have it up, folks. I'm not sure where. In just a moment, I'll let you know as soon as just as soon as Keith gets it up, which would be a matter of a couple of minutes, I would guess. In the meantime, we've got somebody we want to bring on, with Peter, and we should have probably done it a little earlier. I'm terribly sorry about that, Jason Walton. Welcome to the program.
 
 [03:34:26] Jason Walton:  
 Hello, how you doing?

@@ -1793,11 +1793,8 @@ And that's the end of any creativity. So I think they are filling a gap in that 
 [01:25:43] Art Bell:  
 It's a good question. The very nature of piracy suggests they are not interested in the traditional path to a license, or you might suggest that they would get a license if it was economically feasible. In other words, one of the reasons that some people are doing this is because right now to get a commercial broadcast license, well, you could probably tell me how much do you have to spend.
 
-[01:26:08] Pat Murphy:  
-You know,
-
-[01:26:09] Art Bell:  
-From the time you have the idea until the thing goes on the air.
+[01:26:08] Art Bell:  
+You know, from the time you have the idea until the thing goes on the air.
 
 [01:26:12] Pat Murphy:  
 We just built a station here, a twenty thousand watt station, where we started from scratch. We cleared the land, we built the towers, right from right from the ground up, and it's cost about $850,000. And well, I haven't seen the lawyer's bill for last week.
