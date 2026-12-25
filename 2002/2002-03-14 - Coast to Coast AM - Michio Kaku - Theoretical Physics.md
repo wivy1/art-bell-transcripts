@@ -307,14 +307,11 @@ And you can do that with an ordinary polarizer you buy at a drugstore.
 [00:22:14] Art Bell:  
 Okay.
 
-[00:22:14] Unknown Speaker 1:  
-Okay.
-
-[00:22:15] Michio Kaku:  
-Now Einstein said, "Now wait a minute. This violates my theory, relativity." Said Einstein, "Nothing can go faster than the speed of light. This would be a disaster. The universe would collapse." Said Einstein. Well, this experiment was done at in Paris in the early 1960s, and sure enough, the world is non-local. Okay, now the question is: Can you send the Wall Street Journal this way? Can you send Morse code this way? Because of course, Morse code is did it it da da da did it it right. That's right.
+[00:22:14] Michio Kaku:  
+Okay. Now Einstein said, "Now wait a minute. This violates my theory, relativity." Said Einstein, "Nothing can go faster than the speed of light. This would be a disaster. The universe would collapse." Said Einstein. Well, this experiment was done at in Paris in the early 1960s, and sure enough, the world is non-local. Okay, now the question is: Can you send the Wall Street Journal this way? Can you send Morse code this way? Because of course, Morse code is did it it da da da did it it right?
 
 [00:22:46] Art Bell:  
-Yes.
+That's right. Yes.
 
 [00:22:47] Michio Kaku:  
 Can you send up down up down information faster than the speed of light to the other side of the universe? Okay, that probably is not possible.
@@ -535,11 +532,11 @@ That was a movie. And so, but what about consciousness, Doctor? As we approach s
 [00:36:18] Michio Kaku:  
 Well, we're talking at minimum about 50 years in the future. Okay, so we're not thinking about putting anyone out of business anytime soon.
 
-[00:36:27] Unknown Speaker 2:  
-Okay.
+[00:36:27] Art Bell:  
+Uh-huh.
 
-[00:36:28] Michio Kaku:  
-However, on a 50 year time span, when DNA, laser, and optical and and quantum computers start to kick in, then we're going to have to ask those very hard questions about what does it mean to be aware of yourself, to be aware of your surroundings.
+[00:36:27] Michio Kaku:  
+Okay. However, on a 50 year time span, when DNA, laser, and optical and and quantum computers start to kick in, then we're going to have to ask those very hard questions about what does it mean to be aware of yourself, to be aware of your surroundings.
 
 [00:36:44] Art Bell:  
 Yes.
@@ -547,11 +544,23 @@ Yes.
 [00:36:44] Michio Kaku:  
 Not every animal, for example, is aware of its surroundings. Monkeys are, porpoises are. You put a mirror in front of a porpoise, and the porpoise will preen itself in front of a mirror. You put a mirror in front of a bug or an octopus, and they want to eat it rather than preen themselves in front of a mirror. So not every animal has self-awareness. Okay.
 
-[00:37:07] Unknown Speaker 3:  
+[00:37:07] Art Bell:  
 Right.
 
 [00:37:07] Michio Kaku:  
-And the question is, do computers have self-awareness? And the answer at the present time is no. Not yet. Aware of who I am, where am I, what am I doing here? Computers don't ask that question yet, right?
+And the question is, do computers have self-awareness? And the answer at the present time is no.
+
+[00:37:12] Art Bell:  
+Not yet.
+
+[00:37:13] Michio Kaku:  
+Aware of who I am, where am I, what am I doing here?
+
+[00:37:16] Art Bell:  
+Not yet.
+
+[00:37:16] Michio Kaku:  
+Computers don't ask that question yet, right?
 
 [00:37:18] Art Bell:  
 Not yet.
@@ -589,7 +598,7 @@ Well, so then isn't building a computer that is inherently more intelligent, thi
 [00:39:28] Michio Kaku:  
 Potentially so. Right now, of course, they have the intelligence of bugs, so we don't have too much to worry about.
 
-[00:39:33] Unknown Speaker 3:  
+[00:39:33] Art Bell:  
 Right.
 
 [00:39:33] Michio Kaku:  
@@ -625,7 +634,7 @@ Right.
 [00:40:49] Michio Kaku:  
 These are called emergent phenomena, phenomena that just by themselves spring into existence.
 
-[00:40:54] Unknown Speaker 3:  
+[00:40:54] Art Bell:  
 Right.
 
 [00:40:54] Michio Kaku:  
@@ -796,11 +805,8 @@ Oh, send me email then, and just...
 [00:53:44] Art Bell:  
 I would be glad to do that. But I mean, you must admit that's very interesting when you're talking about a non-locality, non-local universe that there could be an anticipatory rise prior to an event of that sort. Would suggest all kinds of interesting things about time and.
 
-[00:54:00] Unknown Speaker 4:  
-Right.
-
-[00:54:01] Michio Kaku:  
-Well, you see, at the quantum level, things like this are commonplace. At at our level, at the macroscopic level, we know we're big, quite compared to atoms. It's quite rare. It's probabilistically extremely small. But at the atomic level, things like this happen all the time. Like you really don't know the state of an electron until you look at it.
+[00:54:00] Michio Kaku:  
+Right. Well, you see, at the quantum level, things like this are commonplace. At at our level, at the macroscopic level, we know we're big, quite compared to atoms. It's quite rare. It's probabilistically extremely small. But at the atomic level, things like this happen all the time. Like you really don't know the state of an electron until you look at it.
 
 [00:54:21] Art Bell:  
 I'll tell you what. Let's make this easy. I know that you have a public email address that you give out, right?

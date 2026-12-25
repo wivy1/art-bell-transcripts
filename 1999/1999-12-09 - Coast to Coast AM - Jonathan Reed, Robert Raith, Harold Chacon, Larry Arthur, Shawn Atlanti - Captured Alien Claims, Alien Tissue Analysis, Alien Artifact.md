@@ -2255,10 +2255,7 @@ The door.
 Yep.
 
 [02:46:32] Jonathan Reed:  
-So
-
-[02:46:33] Jonathan Reed:  
-I popped the lid open, and this thing sat up and screamed at me, and I just lost it. I just totally lost control of myself, and I slammed the lid and I ran in the house as fast as I could.
+So I popped the lid open, and this thing sat up and screamed at me, and I just lost it. I just totally lost control of myself, and I slammed the lid and I ran in the house as fast as I could.
 
 [02:46:49] Art Bell:  
 Oh my God! It screamed at you.

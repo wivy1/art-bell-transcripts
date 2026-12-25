@@ -1349,15 +1349,10 @@ Well, listen.
 It will slowly degrade. I suppose if they're going to.
 
 [02:44:52] Art Bell:  
-If something really weird happens there, like a giant snowstorm, you call me
+If something really weird happens there, like a giant snowstorm, you call me for sure.
 
 [02:44:57] Caller 4:  
-For sure.
-
-Oh, all right. It is
-
-[02:44:59] Caller 4:  
-In the realm of possibility. We're having a terrible drought here, two years in a row, here in the desert. Yes, well, we haven't had enough rain to generate to germinate annual seeds. I know the desert usually blooms in the winter, just like the winter rains you have there.
+Oh, all right. It is in the realm of possibility. We're having a terrible drought here, two years in a row, here in the desert. Yes, well, we haven't had enough rain to generate to germinate annual seeds. I know the desert usually blooms in the winter, just like the winter rains you have there.
 
 [02:45:12] Art Bell:  
 I know the world's weather, sir. Without question, is in the middle of a change. I don't think anybody's arguing about that one anymore. Yeah.
@@ -1750,13 +1745,7 @@ Hours. I see.
 Well, that's what the Russians think has gone on, and what's interesting is the weekend of the same conclusion from a totally different route. Last year, we were quietly looking at this in terms of our good old you know computer program Redshift, and we discovered that the clock, the absolute clock, had to do with the positioning of the star Sirius, critical in the Egyptian mythology, on the meridian at Eze at midnight as the century changed.
 
 [03:09:11] Art Bell:  
-And so that I don't break into
-
-[03:09:13] Art Bell:  
-tears,
-
-[03:09:14] Art Bell:  
-Your prediction is?
+And so that I don't break into tears, your prediction is?
 
 [03:09:14] Richard C. Hoagland:  
 The next year between 2000 and 2001 when the real millennium transitions. All kinds of absolutely extraordinary revelations are going to come falling out of the closet, and they began tonight with this overtly hyperdimensional tetrahedral sphere lowered, representing the star Sirius in Times Square to kick it
@@ -2741,13 +2730,13 @@ But I think you know, it's just because of the amount of traffic.
 Yeah.
 
 [03:53:35] Art Bell:  
-I
+I would suppose. All right. Well, listen. Thank you, and happy New Year to you.
 
-[03:53:36] Art Bell:  
-Would suppose. All right. Well, listen. Thank you, and happy New Year to you.
+[03:53:40] Caller 18 (Mark):  
+Happy New Year.
 
 [03:53:41] Art Bell:  
-Happy New Year. Take care. I'm trying to hold that line open for anywhere in Europe, Asia, Africa. Wouldn't it be fun to hear from Africa? I wonder if they could get through. Somebody in Africa, give it a try. Now the number is. You call the AT&T. You get the AT&T operator. It's a free call, no matter where you are in the world. It's 800-893-0903. 800-893-0903. West of the Rockies, you're on the air.
+Take care. I'm trying to hold that line open for anywhere in Europe, Asia, Africa. Wouldn't it be fun to hear from Africa? I wonder if they could get through. Somebody in Africa, give it a try. Now the number is. You call the AT&T. You get the AT&T operator. It's a free call, no matter where you are in the world. It's 800-893-0903. 800-893-0903. West of the Rockies, you're on the air.
 
 [03:54:17] Caller 19 (Lance):  
 Hi, Art. This is Lance from Salmon Falls, Oregon.
@@ -3329,16 +3318,13 @@ Though. But it's probably not Y2K related.
 You know, I've watched CNN since 5:00 a.m. this morning, so I sound a little tired. It's because I've been up all day. But everything, every glitch that's gone wrong, they said, and it's not Y2K compliant.
 
 [04:17:03] Art Bell:  
-I
-
-[04:17:04] Art Bell:  
-Know, related. Yeah, that's right. I know.
+I know, related. Yeah, that's right. I know.
 
 [04:17:06] Caller 26 (Chris):  
-Right,
+Right, related.
 
 [04:17:07] Art Bell:  
-Related. Including some pretty big power outages too. Yeah,
+Including some pretty big power outages too. Yeah,
 
 [04:17:09] Caller 26 (Chris):  
 That's what I've heard. That I've been hearing about.
@@ -6148,13 +6134,10 @@ You find it? As a matter of fact, he's a former KGB spy. Do you do you find it s
 Well, a lot of these things are done when there's something else taking up all the news headlines, like Y2K and New Year's Eve. So whatever did happen got buried in the Y2K New Year's Eve celebration.
 
 [06:12:33] Art Bell:  
-Well, it did. You're right, but in a way, it also it scared the hell out of me. I mean, here I was the night before, and the millennium was just breaking when Yeltsin went on TV and resigned, and do you think he resigned or was resigned? Well, I think that
+Well, it did. You're right, but in a way, it also it scared the hell out of me. I mean, here I was the night before, and the millennium was just breaking when Yeltsin went on TV and resigned, and do you think he resigned or was resigned?
 
 [06:12:53] Caller 57 (Olan):  
-He
-
-[06:12:54] Caller 57 (Olan):  
-Was resigned because they need to win that war in Chechnya and get those oil fields. And if if we're going to have a new world order next year, we need a younger, more energetic leader of the Soviet Union. I mean, we're not going to have a new world order.
+Well, I think that he was resigned because they need to win that war in Chechnya and get those oil fields. And if if we're going to have a new world order next year, we need a younger, more energetic leader of the Soviet Union. I mean, we're not going to have a new world order.
 
 [06:13:11] Art Bell:  
 Well, I hope not. I think you're right about Chechnya, but I don't think you're right about the new world order. Well, thank you very much for. Nevertheless, your your prediction is registered number seventy-eight.

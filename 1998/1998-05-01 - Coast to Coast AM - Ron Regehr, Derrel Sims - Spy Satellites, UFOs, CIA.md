@@ -454,10 +454,10 @@ I get the picture.
 And his buddy said, "You see the car?" He goes, "Sure." We used to hunt here together. He goes, "Come back to the house." They went back to his house and he got a little briefcase out of his trunk.
 
 [00:29:03] Art Bell:  
-Yeah. And
+Yeah.
 
 [00:29:04] Caller 6 (Bruno):  
-plugged the darn thing right into the AC.
+And plugged the darn thing right into the AC.
 
 [00:29:07] Art Bell:  
 Yeah.

@@ -2044,10 +2044,10 @@ Love is a commitment, not an emotion.
 Right. And so God created beings with the capacity to love or to and to serve Him or to reject Him. And those that choose to love and serve Him, He realizes because they have the capacity not to love him, that the choice of love is therefore meaningful, and the same in human relationships.
 
 [02:43:30] Art Bell:  
-Well, I recognize that as straight-out Christian perspective, but there are then then of course the question is raised: What about all of these other religions that don't look at it the same way that embrace reincarnation? As a matter of fact, Christianity is indeed a minority in the world religion-wise. It's one of the big ones, but it's not the biggest. That's
+Well, I recognize that as straight-out Christian perspective, but there are then then of course the question is raised: What about all of these other religions that don't look at it the same way that embrace reincarnation? As a matter of fact, Christianity is indeed a minority in the world religion-wise. It's one of the big ones, but it's not the biggest.
 
 [02:43:58] Chuck Missler:  
-true, and he warned us about that. That's you know, narrow is the gate. You got the broad gate, you got the wrong gate.
+That's true, and he warned us about that. That's you know, narrow is the gate. You got the broad gate, you got the wrong gate.
 
 [02:44:05] Art Bell:  
 Well, yes, but if the message came from Jesus, then why was it selectively given?

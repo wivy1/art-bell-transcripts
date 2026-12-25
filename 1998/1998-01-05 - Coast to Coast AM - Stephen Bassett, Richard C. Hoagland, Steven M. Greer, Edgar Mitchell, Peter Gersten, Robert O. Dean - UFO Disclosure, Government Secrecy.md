@@ -1399,10 +1399,10 @@ Is that right?
 I'm a UFO lawyer. What is that? That's the only way I could be a lawyer.
 
 [03:16:35] Stephen Bassett:  
-If you're going to like a lawyer, you should start with Peter. You might actually get used to it. I
+If you're going to like a lawyer, you should start with Peter. You might actually get used to it.
 
 [03:16:41] Peter Gersten:  
-Agree. I like myself.
+I agree. I like myself.
 
 [03:16:43] Art Bell:  
 Yeah. So fax him at UFO Lawyer One at AOL dot com and tell him your lawyer jokes.

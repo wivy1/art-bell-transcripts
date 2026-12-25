@@ -455,10 +455,10 @@ Yes.
 You would detonate so much megatonnage that large portions of this country would be completely poisoned and unlivable for millennia.
 
 [00:44:35] Joel Skousen:  
-No, that really isn't true. That's one of the myths that's been promulgated by the anti-nuclear crowd. How
+No, that really isn't true. That's one of the myths that's been promulgated by the anti-nuclear crowd.
 
 [00:44:41] Art Bell:  
-Is that a myth?
+How is that a myth?
 
 [00:44:42] Joel Skousen:  
 It's a myth because, in reality, when you look at the survival rates around the Hiroshima and other types of, I mean, they were significant. A lot of people survived just outside the blast area.

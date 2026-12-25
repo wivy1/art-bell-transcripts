@@ -19,10 +19,10 @@ A theory?
 Yeah.
 
 [00:00:07] Art Bell:  
-Okay. It's
+Okay.
 
 [00:00:08] Caller 1:  
-Pertaining to all the kids going around shooting people, and also the animals that are just attacking people for no reason.
+It's pertaining to all the kids going around shooting people, and also the animals that are just attacking people for no reason.
 
 [00:00:14] Art Bell:  
 All kinds of animal attacks. It's really weird.

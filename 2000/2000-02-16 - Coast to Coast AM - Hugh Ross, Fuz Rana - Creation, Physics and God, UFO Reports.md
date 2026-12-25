@@ -158,10 +158,7 @@ We're the largest minority, but we are a minority.
 Largest minority, but nevertheless a minority. So fewer people believe in God as we know Him, or then then we're a minority. So in other words. you know I'm not even knowing how I'm I don't even know how I want to really construct this question to you because to you I guess that's simply a challenge saying that the word has to be spread to the majority. Would would that be about right?
 
 [00:16:47] Hugh Ross:  
-That would be
-
-[00:16:49] Hugh Ross:  
-Correct, but it'd also be correct to say that that word has already gone out to every living human being on the planet. And one thing the Bible says is that God clearly reveals Himself through the record of nature, so that everyone on the planet is without excuse because they've all been exposed to His truth.
+That would be correct, but it'd also be correct to say that that word has already gone out to every living human being on the planet. And one thing the Bible says is that God clearly reveals Himself through the record of nature, so that everyone on the planet is without excuse because they've all been exposed to His truth.
 
 [00:17:07] Art Bell:  
 All right, doctor. With that thought, hold on. We'll try and re-establish phone connections with Dr. Rana during the break, and we'll be right back. Dr. Hugh Ross is my guest. This is Coast to Coast AM.

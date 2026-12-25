@@ -1583,10 +1583,16 @@ What did you think I would look like?
 Well, you know, I don't know, Art. It just, it didn't, it didn't really. When I see the picture, I said, "That is that Art Bell." Sure enough, maybe I pictured a Rush Limbaugh. Oh, don't take that as an insult.
 
 [01:48:45] Art Bell:  
-No, no, no, no, nowhere close to Rush Limbaugh. Okay.
+No, no, no, no, nowhere close to Rush Limbaugh.
 
 [01:48:48] Caller 19 (Lance):  
-Now, in concern, well, okay, can I can I ask you a question about just something off the wall here? Sure. Okay, I got a I got a chance. They had a liquidation on trailers. I just moved back here to Kansas City.
+Okay. Now, in concern, well, okay, can I can I ask you a question about just something off the wall here?
+
+[01:48:55] Art Bell:  
+Sure.
+
+[01:48:56] Caller 19 (Lance):  
+Okay, I got a I got a chance. They had a liquidation on trailers. I just moved back here to Kansas City.
 
 [01:49:03] Art Bell:  
 Right.

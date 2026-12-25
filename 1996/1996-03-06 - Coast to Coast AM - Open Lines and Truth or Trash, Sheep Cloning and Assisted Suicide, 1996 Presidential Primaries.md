@@ -355,7 +355,13 @@ Yeah. Well, you ever see? I I know I really don't want to bring this up, but you
 I've seen them all.
 
 [00:39:17] Caller 6:  
-Did you ever see the episode where they had the cloning episode? Yes. It'd be something like that. It'd be like almost a violation of my. I would think of it as a violation of my own body.
+Did you ever see the episode where they had the cloning episode?
+
+[00:39:21] Art Bell:  
+Yes.
+
+[00:39:22] Caller 6:  
+It'd be something like that. It'd be like almost a violation of my. I would think of it as a violation of my own body.
 
 [00:39:27] Art Bell:  
 Okay, but suppose you had choice. We'll use that word choice.
@@ -1198,7 +1204,13 @@ La Crosse, Wisconsin.
 La Crosse. All right, thank you very much. Wildcard line, you're on the air. What do you think of that story, truth or trash?
 
 [01:29:30] Caller 20:  
-I think it's trash. Really? Yeah. Well, just you know, it's got too much detail, and the sheriff would have known at the time.
+I think it's trash.
+
+[01:29:33] Art Bell:  
+Really?
+
+[01:29:34] Caller 20:  
+Yeah. Well, just you know, it's got too much detail, and the sheriff would have known at the time.
 
 [01:29:40] Art Bell:  
 So you think the guy would make a good novelist?
@@ -1210,7 +1222,13 @@ Yeah, I think he's he's a good storyteller. But does this mean that I can't talk
 Yes, it means.
 
 [01:29:48] Caller 20:  
-Oh, can I call back later? Yes. All right.
+Oh, can I call back later?
+
+[01:29:50] Art Bell:  
+Yes.
+
+[01:29:51] Caller 20:  
+All right.
 
 [01:29:51] Art Bell:  
 All right. Bye. Yeah, when we're playing Truth or Trash, that's all we do. East of the Rockies, you're on the air. Truth or Trash.
@@ -1981,7 +1999,13 @@ Yeah.
 This is such an incredible story. Hang in there. We'll get a judgment about all of this right after the news.
 
 [01:58:50] Art Bell:  
-Hey Pookie, tired of the same old " let's trash the government and the politicians" talk radio? Well, it's not here tonight. We're playing Truth or Trash. Dolores wrote a book called Spiders and Webs. She weaves a tale of Oregon and its dark, darker aspects, chasing her, taking her children. In a moment, we'll find out what you think of that story, truth or trash. Well, well, well, well, well. You've heard about what's going on, I'm sure, in Taiwan, haven't you? The Chinese are going to blockade Taiwan. The Chinese are acting very belligerently toward Taiwan. It's too bad because the best radio that we know of in the whole world, for the money, is made in Taiwan, and I'm increasingly beginning to believe supplies are going to be cut off. I have no way of knowing that for sure, but I'd say it's beginning to get to be a damn good possibility. AM/FM shortwave, a built-in cassette deck. It's built like a tank. It's the best all-around all communications radio inside the body of a portable I've ever seen. Forty-five one-touch memories, like a telephone touchpad to enter frequencies individually. Scanning timers. It is the best all-around radio made, and you soon may not be able to get it. We'll sell it to you now while supplies still exist at $224.95. Now I'll tell you if something happens. If something happens and the supplies of it dry up, we'll find another good radio. I guarantee you, and we'll sell it Because that's what the C. Crane Company does. But right now, this moment, this is the best one for the money. No kidding. A word to the wise: the number to call in the morning at 7:30 a.m. is 1-800-522-8863. I wouldn't blow this one off any longer if I were you. 1-800-522-8863. It is the C. Crane Company. They endeavor to, and in fact, sell nothing but the best. All right. Let us first be sure. Dolores is still. You're still there, right? Yes. All right. Well, here comes Judgment Day, Dolores. Stand by. West of the Rockies, you're on the air. What do you think of the story that Dolores wove for us,
+Hey Pookie, tired of the same old " let's trash the government and the politicians" talk radio? Well, it's not here tonight. We're playing Truth or Trash. Dolores wrote a book called Spiders and Webs. She weaves a tale of Oregon and its dark, darker aspects, chasing her, taking her children. In a moment, we'll find out what you think of that story, truth or trash. Well, well, well, well, well. You've heard about what's going on, I'm sure, in Taiwan, haven't you? The Chinese are going to blockade Taiwan. The Chinese are acting very belligerently toward Taiwan. It's too bad because the best radio that we know of in the whole world, for the money, is made in Taiwan, and I'm increasingly beginning to believe supplies are going to be cut off. I have no way of knowing that for sure, but I'd say it's beginning to get to be a damn good possibility. AM/FM shortwave, a built-in cassette deck. It's built like a tank. It's the best all-around all communications radio inside the body of a portable I've ever seen. Forty-five one-touch memories, like a telephone touchpad to enter frequencies individually. Scanning timers. It is the best all-around radio made, and you soon may not be able to get it. We'll sell it to you now while supplies still exist at $224.95. Now I'll tell you if something happens. If something happens and the supplies of it dry up, we'll find another good radio. I guarantee you, and we'll sell it Because that's what the C. Crane Company does. But right now, this moment, this is the best one for the money. No kidding. A word to the wise: the number to call in the morning at 7:30 a.m. is 1-800-522-8863. I wouldn't blow this one off any longer if I were you. 1-800-522-8863. It is the C. Crane Company. They endeavor to, and in fact, sell nothing but the best. All right. Let us first be sure. Dolores is still. You're still there, right?
+
+[02:01:16] Caller 43 (Dolores):  
+Yes.
+
+[02:01:16] Art Bell:  
+All right. Well, here comes Judgment Day, Dolores. Stand by. West of the Rockies, you're on the air. What do you think of the story that Dolores wove for us,
 
 [02:01:25] Caller 44:  
 I think it's true. There's too much terror in her voice not to be.

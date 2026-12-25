@@ -385,7 +385,13 @@ Oh, it's a stunning puzzle, a major anomaly in physics, both classical and relat
 Right, right.
 
 [00:27:13] Richard C. Hoagland:  
-Spinning, yes, every 24 hours. The Earth is like a bar magnet. You can kind of model the Earth magnetic field as a planet with a bar magnet stuck in the middle of it, so that you got a north pole and a south magnetic pole, right? Sure. If I move a conductor in that magnetic field, says classical physics theory, I should get an electrical current. And so the idea of trailing a 12-mile piece of wire between the shuttle and a satellite above it through the Earth magnetic field at seventeen thousand miles an hour relative speed, all right, was designed to produce a voltage in this wire and generate a current. And there were numbers published by NASA.
+Spinning, yes, every 24 hours. The Earth is like a bar magnet. You can kind of model the Earth magnetic field as a planet with a bar magnet stuck in the middle of it, so that you got a north pole and a south magnetic pole, right?
+
+[00:27:27] Art Bell:  
+Sure.
+
+[00:27:28] Richard C. Hoagland:  
+If I move a conductor in that magnetic field, says classical physics theory, I should get an electrical current. And so the idea of trailing a 12-mile piece of wire between the shuttle and a satellite above it through the Earth magnetic field at seventeen thousand miles an hour relative speed, all right, was designed to produce a voltage in this wire and generate a current. And there were numbers published by NASA.
 
 [00:27:58] Art Bell:  
 What did they expect?

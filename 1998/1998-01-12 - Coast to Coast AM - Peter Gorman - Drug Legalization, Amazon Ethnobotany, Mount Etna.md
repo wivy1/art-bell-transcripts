@@ -662,10 +662,10 @@ I'm in Northern California.
 Okay.
 
 [01:18:28] Caller 1:  
-And my situation is that I'm a registered nurse. Although I am a registered nurse, I've not been working for the last four years. I've been disabled, and I'm still on disability. The problem that I'm facing is that my doctor has prescribed marijuana for me. I'm 48 years old. I'm having to take the crash course on how to smoke my marijuana for the first time at 48. He
+And my situation is that I'm a registered nurse. Although I am a registered nurse, I've not been working for the last four years. I've been disabled, and I'm still on disability. The problem that I'm facing is that my doctor has prescribed marijuana for me. I'm 48 years old. I'm having to take the crash course on how to smoke my marijuana for the first time at 48.
 
 [01:18:56] Art Bell:  
-Prescribed it in connection with what?
+He prescribed it in connection with what?
 
 [01:18:59] Caller 1:  
 I have a very unique set of circumstances that, in the sense that I have a bone infection.

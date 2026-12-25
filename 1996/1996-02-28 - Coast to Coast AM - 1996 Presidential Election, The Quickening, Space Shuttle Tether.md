@@ -459,7 +459,13 @@ Okay, so well, everybody that's in Portland, Southwest Washington, probably not 
 What? You're having 50 mile an hour winds?
 
 [00:48:44] Caller 8 (Todd):  
-Oh yeah, Portland, yeah, East County, Multnomah County, Portland, Oregon. We get the east wind all the time. People say, oh, 30 mile an hour wind is windy. Heck, we get 60 mile an hour winds out here all the time. Really? Yeah. If anybody's brave enough to go out there, I was in underwear looking at it, and sure enough, it was anomalous.
+Oh yeah, Portland, yeah, East County, Multnomah County, Portland, Oregon. We get the east wind all the time. People say, oh, 30 mile an hour wind is windy. Heck, we get 60 mile an hour winds out here all the time.
+
+[00:48:55] Art Bell:  
+Really?
+
+[00:48:56] Caller 8 (Todd):  
+Yeah. If anybody's brave enough to go out there, I was in underwear looking at it, and sure enough, it was anomalous.
 
 [00:49:00] Art Bell:  
 You were in your underwear and 50 mile an hour winds?
@@ -567,7 +573,13 @@ Right. Okay.
 Everything of that nature I get, we send up to affiliate relations, Julian Hudson and Company.
 
 [00:51:28] Caller 9:  
-Is that how it works? Yes. Oh, very good.
+Is that how it works?
+
+[00:51:29] Art Bell:  
+Yes.
+
+[00:51:29] Caller 9:  
+Oh, very good.
 
 [00:51:30] Art Bell:  
 Sure. They are the guys who are talking to the stations, so makes sense they would have it.
@@ -1006,10 +1018,16 @@ Ah,
 That's interesting. I don't know that I do. You're not. You're not really far off, but I, you know, I hesitate to describe myself because.
 
 [01:14:30] Caller 15:  
-Are you handsome? Of course. Well, that's good because I'm going to lose my job for staying up all night listening to you. I'm no,
+Are you handsome?
+
+[01:14:33] Art Bell:  
+Of course.
+
+[01:14:36] Caller 15:  
+Well, that's good because I'm going to lose my job for staying up all night listening to you.
 
 [01:14:38] Art Bell:  
-I'm no Steve Forbes. I'll put it that way.
+I'm no, I'm no Steve Forbes. I'll put it that way.
 
 [01:14:40] Caller 15:  
 Oh no, not Steve Forbes, Allen.
