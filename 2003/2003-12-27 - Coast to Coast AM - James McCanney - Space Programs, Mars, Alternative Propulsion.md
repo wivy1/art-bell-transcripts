@@ -287,7 +287,7 @@ I've got something for all the moon landing naysayers.
 All right, good. Well, one of them's coming on tonight, so.
 
 [00:30:58] Caller 6 (Alan):  
-Okay, please, please go check out `Clavius.org`. After the crater, C-L-A-V-I-U-S. And you know we're talking about America's greatest achievement, and you can go to Johnson or Kennedy Space Center. You can see the Saturn V. You can see the lunar lander mockups. I mean, you know, let's not trivialize this. This was a great thing.
+Okay, please, please go check out `clavius.org`. After the crater, C-L-A-V-I-U-S. And you know we're talking about America's greatest achievement, and you can go to Johnson or Kennedy Space Center. You can see the Saturn V. You can see the lunar lander mockups. I mean, you know, let's not trivialize this. This was a great thing.
 
 [00:31:19] Art Bell:  
 Well, I too believe we went to the moon. I have listened to the best arguments of the naysayers, although I may get some new ones tonight. You never know from James McCanney, but I too think we went to the moon. So there you are.

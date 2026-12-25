@@ -599,13 +599,13 @@ But supposedly these these not only did they send this previously killer virus o
 And if it hadn't been discovered,
 
 [01:02:55] Ronald Klatz:  
-Well, if it, we still don't know what the the you know the long term sequela of this thing is. I mean, because certainly, it's and it's not just two labs that have not returned the samples or have lost their samples. There's only there's still a third of those four thousand labs that have not you know checked in yet. So who knows how many samples it could be, but if it was not discovered and people did not take adequate precautions with this material, it's very possible that it could have escaped the laboratory, created a new outbreak of influenza that would not have been you know recognized initially and could have been quite you know could have spread quite wide and quite far. This is the Asian flu that back in nineteen. something, right? Fifty seven, nineteen fifty seven. The Asian flu was responsible for one to four million deaths worldwide.
+Well, if it, we still don't know what the the you know the long term sequela of this thing is. I mean, because certainly, it's and it's not just two labs that have not returned the samples or have lost their samples. There's only there's still a third of those four thousand labs that have not you know checked in yet. So who knows how many samples it could be, but if it was not discovered and people did not take adequate precautions with this material, it's very possible that it could have escaped the laboratory, created a new outbreak of influenza that would not have been you know recognized initially and could have been quite you know could have spread quite wide and quite far. This is the Asian flu that back in nineteen. something, right? '57, 1957. The Asian flu was responsible for one to four million deaths worldwide.
 
 [01:03:54] Art Bell:  
 Wow!
 
 [01:03:56] Ronald Klatz:  
-Wow! So what this means is that people do not have anyone who was not around in nineteen fifty seven has no immunity to this stuff.
+Wow! So what this means is that people do not have anyone who was not around in 1957 has no immunity to this stuff.
 
 [01:04:07] Art Bell:  
 Well, I remember hearing that on another program, and I wanted to ask those who were born previously to fifty seven. How many of us would likely have immunity?
@@ -1050,19 +1050,19 @@ I have something for your listeners.
 Proceed.
 
 [01:40:55] Ronald Klatz:  
-Also, I've been getting emailed, by the way, from some people who are listening to the show on our website. You're familiar with it, `WorldHealth.net`. Now
+Also, I've been getting emailed, by the way, from some people who are listening to the show on our website. You're familiar with it, `worldhealth.net`. Now
 
 [01:41:03] Art Bell:  
-Everybody is `WorldHealth.net`. Yes,
+Everybody is `worldhealth.net`. Yes,
 
 [01:41:07] Ronald Klatz:  
-`WorldHealth.net`. On our website, you can sign up for our biotech newsletter. It's on the top left-hand corner on the home page, and if anyone signs up for the biotech newsletter this week, I'm going to put out a a special report on how to protect against viral infection, how to improve your immunity with what natural substances we have that are out there. As you may recall, I wrote the book Infection Protection a few years ago,
+`worldhealth.net`. On our website, you can sign up for our biotech newsletter. It's on the top left-hand corner on the home page, and if anyone signs up for the biotech newsletter this week, I'm going to put out a a special report on how to protect against viral infection, how to improve your immunity with what natural substances we have that are out there. As you may recall, I wrote the book Infection Protection a few years ago,
 
 [01:41:38] Art Bell:  
 Yes,
 
 [01:41:38] Ronald Klatz:  
-Which dealt with you know specifically you know how to common sense methods of protecting yourself from infectious diseases. Now, not particularly Ebola and Marburg virus, of course, but influenza and certainly other things like that. There are a lot of practical ways and nutritional ways to build your immunity and protect yourself from Typical infections that are out there, and I'm going to give that out free to any of your listeners who logs onto `WorldHealth.net` and signs up for our biotech newsletter.
+Which dealt with you know specifically you know how to common sense methods of protecting yourself from infectious diseases. Now, not particularly Ebola and Marburg virus, of course, but influenza and certainly other things like that. There are a lot of practical ways and nutritional ways to build your immunity and protect yourself from Typical infections that are out there, and I'm going to give that out free to any of your listeners who logs onto `worldhealth.net` and signs up for our biotech newsletter.
 
 [01:42:09] Art Bell:  
 There'll be plenty of those. Stem cells. How exciting should the audience regard stem cell research? How exciting is it?
@@ -2113,7 +2113,7 @@ World Health Net.
 I say it again.
 
 [02:54:12] Ronald Klatz:  
-`WorldHealth.net`.
+`worldhealth.net`.
 
 [02:54:14] Art Bell:  
 All right. Take care, buddy.

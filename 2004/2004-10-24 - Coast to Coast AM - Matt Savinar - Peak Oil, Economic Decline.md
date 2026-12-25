@@ -560,7 +560,7 @@ Yes, you do.
 Good. Good. Matt, what got you interested. I mean, I see your background here, and I'm wondering how you got from your education to oil.
 
 [00:47:23] Matt Savinar:  
-About a year ago, I was doing research on the drug war, and which is a topic that I'd actually already knew a pretty good deal about. And I came across a site called `FromTheWilderness.com`. You've had the editor, the publisher of that site, Michael Ruppert, on your show before.
+About a year ago, I was doing research on the drug war, and which is a topic that I'd actually already knew a pretty good deal about. And I came across a site called `fromthewilderness.com`. You've had the editor, the publisher of that site, Michael Ruppert, on your show before.
 
 [00:47:38] Art Bell:  
 That's right.
@@ -968,7 +968,7 @@ Yeah, I think it's right around. The thing with wind is it's actually becoming c
 Right.
 
 [01:14:19] Matt Savinar:  
-The problem is you can't really get more than 20 percent. An electrical grid can't. You can't really get more than 20 percent of the energy from wind or solar, which is solar is not quite as good as wind. It can't deliver the consistent level of energy that industrial society needs. If you go into Afghanistan and you hook up a primitive village with solar panels and windmills, their you know level of living you know shoots is going to shoot through the ceiling. But you can't run our modern industrial economy on solar and wind. And if you want to just use as an example, look at an airport. You know you can't run an airport on a source of energy that's intermittent. An airport needs energy, a massive amount of energy, 24/7. Okay, and these are things that solar and wind. You know, can you as an individual get solar panels or windmills hooked up to your home? Yes, absolutely. And we should be investing and putting money and time and energy into these things. But we can't run a world economy that requires 30 billion barrels of oil on these alternatives.
+The problem is you can't really get more than 20%. An electrical grid can't. You can't really get more than 20% of the energy from wind or solar, which is solar is not quite as good as wind. It can't deliver the consistent level of energy that industrial society needs. If you go into Afghanistan and you hook up a primitive village with solar panels and windmills, their you know level of living you know shoots is going to shoot through the ceiling. But you can't run our modern industrial economy on solar and wind. And if you want to just use as an example, look at an airport. You know you can't run an airport on a source of energy that's intermittent. An airport needs energy, a massive amount of energy, 24/7. Okay, and these are things that solar and wind. You know, can you as an individual get solar panels or windmills hooked up to your home? Yes, absolutely. And we should be investing and putting money and time and energy into these things. But we can't run a world economy that requires 30 billion barrels of oil on these alternatives.
 
 [01:15:26] Art Bell:  
 No, but we can certainly put off the Stone Age date if we begin doing that like crazy. And how come we're not?

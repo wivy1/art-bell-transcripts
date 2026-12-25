@@ -566,7 +566,7 @@ These dangerous things are foot and mouth disease, which we haven't seen in the 
 Well, the representative said she never heard of level five, and she had to get back to me. She says, "We'll call you back," and she got in touch with Dr. Kiley. And when she called back, she said, "Oh, he was laughing. There's no level five. We're a level three facility." So then I told her about what I had heard at the meeting, and she said, "Well, you must have misunderstood." And they tried to just put it down.
 
 [01:02:56] William Thomas:  
-This meeting is the United States Animal Health Association Government Relations Committee meeting in Washington D.C., February twenty two to twenty seventh, nineteen ninety eight. There you go for the record.
+This meeting is the United States Animal Health Association Government Relations Committee meeting in Washington D.C., February 22 to 27th, 1998. There you go for the record.
 
 [01:03:09] Art Bell:  
 Anybody have an audio tape or anything else of it?
@@ -1136,7 +1136,7 @@ Yes, he worked at Area 51.
 Right. Okay,
 
 [01:53:00] Caller 6:  
-But he's no longer with us because he didn't protect himself in the right way. If he'll play that broadcast backwards at two different speeds, which I'm not allowed to say, he'll tell you about for a moment. But this is the important thing. Remember this: Mount Seventeen. That's M O U N D Seventeen, Hopart, Nevada, is an old naval munitions depot. Also, in Area 51, four thousand seven hundred eighty-seven people were executed there in nineteen sixty-six.
+But he's no longer with us because he didn't protect himself in the right way. If he'll play that broadcast backwards at two different speeds, which I'm not allowed to say, he'll tell you about for a moment. But this is the important thing. Remember this: Mount Seventeen. That's M O U N D Seventeen, Hopart, Nevada, is an old naval munitions depot. Also, in Area 51, four thousand seven hundred eighty-seven people were executed there in 1966.
 
 [01:53:37] Art Bell:  
 Well, I'm not sure how that relates to what we're talking about. I appreciate your call, but that many people, it seems to me, would be missed. West of the Rockies, you're on the air with William Thomas.

@@ -2275,7 +2275,7 @@ It's a healing issue. It's a healing issue. When someone has MPD, it what they n
 All right, look, buddy, we're out of time. Your book, Lamb, is available. You're saying on `Amazon.com` and other commonly found places, or bookstores, or what?
 
 [02:51:46] Zeph Daniel:  
-It's right now. It's `Amazon.com` and through the website `Zephnet.com`. But I think that links back. I also have another book, a satire about mind control in Hollywood, called Glass Backwards.
+It's right now. It's `Amazon.com` and through the website `zephnet.com`. But I think that links back. I also have another book, a satire about mind control in Hollywood, called Glass Backwards.
 
 [02:51:59] Art Bell:  
 Well, if you can laugh about it, a satire, then it's very funny.

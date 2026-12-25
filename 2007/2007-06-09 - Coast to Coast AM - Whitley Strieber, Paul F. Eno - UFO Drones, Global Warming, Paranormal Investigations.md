@@ -230,7 +230,7 @@ Yeah.
 How would the world handle the loss of eighty million people?
 
 [00:32:32] Whitley Strieber:  
-Well, Art. It's. The horrible thing is that those places, like I wouldn't live in, you know, Central Long Island was completely crossed by a storm surge in nineteen thirty-six. The whole center of the island was. It was a farmland then, with a few towns. There were quite a few people killed, and if a Katrina-sized storm hit there now, it would just be an unimaginable disaster. And five years from now, if we've had 3 or 4% Greenland melt, which we probably will have, and another percentage point, say, of Antarctic melt, and sea levels have risen two and a half to three feet, it would be an unimaginable human catastrophe.
+Well, Art. It's. The horrible thing is that those places, like I wouldn't live in, you know, Central Long Island was completely crossed by a storm surge in 1936. The whole center of the island was. It was a farmland then, with a few towns. There were quite a few people killed, and if a Katrina-sized storm hit there now, it would just be an unimaginable disaster. And five years from now, if we've had 3 or 4% Greenland melt, which we probably will have, and another percentage point, say, of Antarctic melt, and sea levels have risen two and a half to three feet, it would be an unimaginable human catastrophe.
 
 [00:33:21] Art Bell:  
 Sure would. You know, a lot of people have been sitting back. I think, kind of thinking silently, perhaps. Well, you know what? This is centuries away.

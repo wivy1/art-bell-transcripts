@@ -889,7 +889,7 @@ All right. Yeah, that's good. Well, I guess the question's answered in a way. We
 [01:05:08] Mike:  
 Well, where we're at right now with it, Art, as far as our investigation, what the FBI has, I don't know. Where we're at, you know, we're just to the point that we have enough eyewitnesses and people that we've been able to source a few times over to really nail him.
 
-As far as eyewitnesses, you know, we have eyewitnesses that, without a doubt, that we're 100 percent. We back, or they back, and I back.
+As far as eyewitnesses, you know, we have eyewitnesses that, without a doubt, that we're 100%. We back, or they back, and I back.
 
 [01:05:32] Art Bell:  
 So you think you've got the right guy? The question is, would that represent a sort of a deal between the devils? Is that what you're suspecting?

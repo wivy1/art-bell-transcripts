@@ -287,7 +287,7 @@ Well, you know, you're you're absolutely correct in what you're saying because i
 Might I ask why? In other words, in the coverage that I've seen, and it may well be you know just orchestrated coverage, they say that gambling has brought to reservations money, housing, an economy that simply did not exist previous to the gambling. Very positively portrayed. Now it may be by those who want gambling there. I don't know, but you've got the opposite reaction. Why?
 
 [00:28:48] Robert Morning Sky:  
-Yes, because though I agree that for the most part it probably has put money into the economy of the reservation, but as I understand from other elders and from those that I have spoken to, the average reservation take, so to speak, is about ten percent of the money generated. The bulk of the funds seems to be going towards the management companies, are are almost always not a reservation group or a company, it's something that is off reservation.
+Yes, because though I agree that for the most part it probably has put money into the economy of the reservation, but as I understand from other elders and from those that I have spoken to, the average reservation take, so to speak, is about 10% of the money generated. The bulk of the funds seems to be going towards the management companies, are are almost always not a reservation group or a company, it's something that is off reservation.
 
 [00:29:23] Art Bell:  
 No, I understand. The casinos come in and they build.

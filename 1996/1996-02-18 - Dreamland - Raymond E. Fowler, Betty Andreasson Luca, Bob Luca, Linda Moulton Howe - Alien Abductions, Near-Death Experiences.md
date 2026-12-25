@@ -873,7 +873,7 @@ Well, it certainly leaves tracks. There is a colleague of mine in Illinois who h
 I I don't reconcile that, and I wouldn't try. Linda, we are at the end of it again. Tell everybody how to get hold of you, how to get your publications. There are contact numbers, so give them out.
 
 [01:44:46] Linda Moulton Howe:  
-All right. Thanks, Art. It's been a pleasure to be on for an hour with some of this tonight, and I would look forward to hearing from people. I have a new mailing address. It is Post Office Box 300, at Jamison, Pennsylvania, J A M I S O N, zip code one eight nine two nine dash zero three zero zero, and the eight hundred toll free number for information about my work is 800-707-9993. That's 800-707-9993. And for people who like to fax, it's two one five four nine one nine eight four two.
+All right. Thanks, Art. It's been a pleasure to be on for an hour with some of this tonight, and I would look forward to hearing from people. I have a new mailing address. It is Post Office Box 300, at Jamison, Pennsylvania, J A M I S O N, zip code one eight nine two nine dash zero three zero zero, and the eight hundred toll free number for information about my work is 800-707-9993. That's 800-707-9993. And for people who like to fax, it's 215-491-9842.
 
 [01:45:33] Art Bell:  
 All right, Linda, you're a darling, and I guess next week at the regular time.

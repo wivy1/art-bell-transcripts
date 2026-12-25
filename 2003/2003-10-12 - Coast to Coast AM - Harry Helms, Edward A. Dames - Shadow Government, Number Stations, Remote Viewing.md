@@ -292,7 +292,7 @@ They can be heard throughout the world, particularly at night. If someone will t
 Really, that they are that that numerous.
 
 [00:20:14] Harry Helms:  
-Yes, indeed. Yes, indeed. Particularly the five-digit variety coming from Cuba. Most of them will be in Spanish, perhaps eighty percent or more, with the remainder primarily heard in English.
+Yes, indeed. Yes, indeed. Particularly the five-digit variety coming from Cuba. Most of them will be in Spanish, perhaps 80% or more, with the remainder primarily heard in English.
 
 [00:20:27] Art Bell:  
 All right, Harry, hold tough. We're at the bottom of the hour here, and I would imagine that people in Washington, CIA, are rapidly writing down these numbers and trying to crack their code. I bet. I'm Art Bell. This is Coast to Coast AM, coming to you in the dark, as always from the high desert. It's going to be quite a night. I suggest you keep it planted right where you've got it.
@@ -787,7 +787,7 @@ Yeah, you can because your your brain is is capacity constrained. If you think o
 All right. Now, with regard to your percentage of hits, this is to some degree controlled by the level of remote viewing. In other words, is it not? If you have several remote viewers independently assigned the same project and they come up with the same result, numerically at some point the same result from x number of people indicates a hundred percent probability of this being accurate. Is that correct?
 
 [00:55:08] Edward A. Dames:  
-Yeah, correct. A hundred percent likelihood. If two or more remote viewers, especially if you're using controls against blind targets, the way I use them and my teams, then the mutually corroborating data from remote viewers produce as independent, independent from each other. That's a hundred percent. In other words, the narrative descriptions of a target or the sketches of a target. If they if they if they if they're mutually corroborating, that's that's 100. We know that empirically. Are are a really a really good example of of what we what we can do. You know, I I do a lot of missing children work, especially in Japan, and we have a fugitive and a missing child in the mainland U.S. too. I say mainland because I'm in Polynesia right now.
+Yeah, correct. A 100% likelihood. If two or more remote viewers, especially if you're using controls against blind targets, the way I use them and my teams, then the mutually corroborating data from remote viewers produce as independent, independent from each other. That's 100%. In other words, the narrative descriptions of a target or the sketches of a target. If they if they if they if they're mutually corroborating, that's that's 100. We know that empirically. Are are a really a really good example of of what we what we can do. You know, I I do a lot of missing children work, especially in Japan, and we have a fugitive and a missing child in the mainland U.S. too. I say mainland because I'm in Polynesia right now.
 
 [00:55:52] Art Bell:  
 Right.
@@ -1501,7 +1501,7 @@ No question, you've said it right along.
 Yeah, and that was that was about six years ago, and
 
 [01:51:55] Art Bell:  
-That was long before the Koreans, by the way, stepped up the pace by about a thousand percent on their nuclear program. They claim to have X number of bombs now, so and probably do. So, yes, you. Oh
+That was long before the Koreans, by the way, stepped up the pace by about 1,000% on their nuclear program. They claim to have X number of bombs now, so and probably do. So, yes, you. Oh
 
 [01:52:07] Edward A. Dames:  
 Yeah, people were telling me, oh yeah, it's probably going to be in the Indo-Pak standoff with the Kashmir issue, blah blah blah. I know because this this this skill set is true. The kids that learn this will have what we call second sight, like it or not, it's coming, and they'll be a whole lot better at. All right,

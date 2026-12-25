@@ -1197,7 +1197,7 @@ Part of what is on the president's mind is peace for Kosovo. There are peace tal
 I see a pilot. I don't know. I feel sort of like scratching their eyes out.
 
 [01:55:16] Gil Fox:  
-It's estimated that 25 percent of American's pilots called in sick in their pay dispute with the company. For the first time in nearly 200 years, there is no law against sodomy in Louisiana. It was a felony that could have gotten someone five years in jail, but the law was struck down by a state appeals court this week in a three-to-nothing ruling. It said the government has no business in the bedroom of consenting adults. You're listening to ABC News.
+It's estimated that 25% of American's pilots called in sick in their pay dispute with the company. For the first time in nearly 200 years, there is no law against sodomy in Louisiana. It was a felony that could have gotten someone five years in jail, but the law was struck down by a state appeals court this week in a three-to-nothing ruling. It said the government has no business in the bedroom of consenting adults. You're listening to ABC News.
 
 [01:55:38] Unknown Speaker 1 (recording):  
 KOMO. This is Seattle's news, traffic and weather station. KOMO News Talk 1000.

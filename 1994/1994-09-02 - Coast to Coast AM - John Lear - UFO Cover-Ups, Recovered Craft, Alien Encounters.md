@@ -1753,7 +1753,7 @@ There's another body of work known as the Egyptian Book of the Dead, other than 
 [02:06:50] John Lear:  
 Yeah, they. I'd like to say something about the Bible, one of the most important books in the history of mankind. The New Testament, like much of the Old Testament, is in many places a greatly altered version of the original accounts on which it is based.
 
-In addition, probably less than five percent of all that Jesus and his original followers taught is found in the Bible. Many of these changes and deletions to the New Testament were made by special church councils. The editing process began as early as 325 A.D. during the First Council of Nicaea and continued well into the 12th century. For example, the Second Synod Church Council of Constantinople in 553 A.D. deleted from the Bible Jesus's references to reincarnation and the concept.
+In addition, probably less than 5% of all that Jesus and his original followers taught is found in the Bible. Many of these changes and deletions to the New Testament were made by special church councils. The editing process began as early as 325 A.D. during the First Council of Nicaea and continued well into the 12th century. For example, the Second Synod Church Council of Constantinople in 553 A.D. deleted from the Bible Jesus's references to reincarnation and the concept.
 
 [02:07:39] Caller 16:  
 Yeah, I just wanted to be sure that I got that on that about the bright light, not the dark light.

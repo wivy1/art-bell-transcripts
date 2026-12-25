@@ -484,7 +484,7 @@ And those are people who should be taking all the precautions in the world with 
 Yes.
 
 [00:52:23] Ronald Klatz:  
-If the doctor could know that you're going to be at a 70, 80, 90 percent risk of a heart attack in the next ten years. Well, he can focus on you and the other five patients who may look just like you, same color eyes, same weight, the same cholesterol, same blood pressure, but they're never going to have heart disease. He doesn't have to waste his time, his energy, and your dollars worrying about their heart conditions. He can worry about other things. So, early detection is an incredible opportunity. You asked about what's new. I just had a PET scan, a positron emission tomography scan.
+If the doctor could know that you're going to be at a 70, 80, 90% risk of a heart attack in the next ten years. Well, he can focus on you and the other five patients who may look just like you, same color eyes, same weight, the same cholesterol, same blood pressure, but they're never going to have heart disease. He doesn't have to waste his time, his energy, and your dollars worrying about their heart conditions. He can worry about other things. So, early detection is an incredible opportunity. You asked about what's new. I just had a PET scan, a positron emission tomography scan.
 
 [00:53:02] Art Bell:  
 Yes.

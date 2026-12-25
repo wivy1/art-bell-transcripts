@@ -289,7 +289,7 @@ Now back to Oregon and Joy Gilbert. Joy, hi.
 Hi.
 
 [00:16:56] Art Bell:  
-All right. you we were talking a little bit about creation, and somebody faxed me a question. By the way, if you want to fax a question for Joy, it's seven zero two seven two seven eight four nine nine. This one says, "Art, I was wondering if humans and aliens are creation, then who is the creator?” Thanks, Tom in San Francisco.
+All right. you we were talking a little bit about creation, and somebody faxed me a question. By the way, if you want to fax a question for Joy, it's 702-727-8499. This one says, "Art, I was wondering if humans and aliens are creation, then who is the creator?” Thanks, Tom in San Francisco.
 
 [00:17:23] Joy Gilbert:  
 Very good question. Well, I don't think the the creator can be comprehended with a thinking mind. It can be experienced and comprehended on the level of knowledge, the level of knowing, the level of understanding, and that's what happened to me on the ship that night when they told me it's time to remember. It was as if those words went into me, and I experienced the only thing that I can call it is like the zero point, the essence, the source, and I remembered all the aspects of creation and all the worlds and all the universes are that I had ever been, and simultaneously remembered everything that I would be as well. So it was as if for me, time and space literally collapsed, and I remembered that that I was that. I was the essence of creation. I was not joy. I was not what I appeared to be. I was not that. I was much more. I was a vast entity that existed in thousands of different realms simultaneously, while sustaining this body and looking and and living this life.
@@ -1309,7 +1309,7 @@ Living in a suitcase.
 That's right.
 
 [01:13:17] Joy Gilbert:  
-Yeah, and I try and space it so I have two weeks on the road and two weeks off. I can be with my family. But if you want to call 505 eight two zero zero one zero five. There's a young lady named Leslie, and she does all my bookings and engagements and keeps track of where I am. So you you have someone do that for you, I'm sure. Yeah?
+Yeah, and I try and space it so I have two weeks on the road and two weeks off. I can be with my family. But if you want to call 505-820-0105. There's a young lady named Leslie, and she does all my bookings and engagements and keeps track of where I am. So you you have someone do that for you, I'm sure. Yeah?
 
 [01:13:42] Art Bell:  
 Okay, that's area code 505.
@@ -1327,7 +1327,7 @@ Uh huh. 820.
 All right. Is there any way people can communicate with you otherwise, or is that the only way?
 
 [01:13:54] Joy Gilbert:  
-People could call area code five four one nine three five five two five six if they want to leave a message. I try and get back to my calls, but you know how difficult it is on the road a lot. The other thing, people can mail me letters. faithfully on airplanes, faithfully return you know letters to people because they are the most precious thing to me is receiving a letter from someone.
+People could call area code 541-935-5256 if they want to leave a message. I try and get back to my calls, but you know how difficult it is on the road a lot. The other thing, people can mail me letters. faithfully on airplanes, faithfully return you know letters to people because they are the most precious thing to me is receiving a letter from someone.
 
 [01:14:27] Art Bell:  
 All right, well your your phone number up there that gets what to a message machine.
@@ -1339,7 +1339,7 @@ Yeah, yeah.
 Is five four one.
 
 [01:14:33] Joy Gilbert:  
-Is area code five four one nine three five five two five six.
+Is area code 541-935-5256.
 
 [01:14:39] Art Bell:  
 And your address is is

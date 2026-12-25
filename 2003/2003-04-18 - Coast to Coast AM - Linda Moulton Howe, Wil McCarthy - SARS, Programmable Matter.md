@@ -114,7 +114,7 @@ One week,
 Great. They ought to be able to do the math on a computer and figure out when it's going to get here.
 
 [00:30:22] Linda Moulton Howe:  
-Well, I keep doing it every single day, two or three times a day at `Earthfiles.com`, so you can just keep going to Earthfiles and you can keep up with us.
+Well, I keep doing it every single day, two or three times a day at `earthfiles.com`, so you can just keep going to Earthfiles and you can keep up with us.
 
 [00:30:30] Art Bell:  
 Okay.

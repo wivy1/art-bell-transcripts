@@ -120,9 +120,9 @@ Yeah, that's right. And second, when the five little squares were weighed and me
 160 milligrams, okay.
 
 [00:14:44] Linda Moulton Howe:  
-And we reported that on our first report about this, and there was a very sharp listener in Denver, Pennsylvania, who faxed me and said, " If those measurements are correct, six by six by one millimeters, then and it's a ninety-nine percent and above aluminum, then it should weigh ninety-seven milligrams, not a hundred and sixty. And this was based on the fact that the density of aluminum is two point seven grams per cubic centimeter.
+And we reported that on our first report about this, and there was a very sharp listener in Denver, Pennsylvania, who faxed me and said, " If those measurements are correct, six by six by one millimeters, then and it's a 99% and above aluminum, then it should weigh ninety-seven milligrams, not a hundred and sixty. And this was based on the fact that the density of aluminum is two point seven grams per cubic centimeter.
 
-Density relates to how tightly atoms are packed into a specific space, while weight measures the whole mass of something. That's what we put in a scale to weigh. Well, density is relating to how tightly the atoms are packed into a specific space. In the case of the little squares of that specific size, six by six by one millimeters, they should have weighed ninety-seven milligrams, not a hundred and sixty. And the discrepancy in weight means that each little square's density is four point four grams per cubic centimeter, and that is one point six times more dense than one would expect for more than ninety-nine percent aluminum.
+Density relates to how tightly atoms are packed into a specific space, while weight measures the whole mass of something. That's what we put in a scale to weigh. Well, density is relating to how tightly the atoms are packed into a specific space. In the case of the little squares of that specific size, six by six by one millimeters, they should have weighed ninety-seven milligrams, not a hundred and sixty. And the discrepancy in weight means that each little square's density is four point four grams per cubic centimeter, and that is one point six times more dense than one would expect for more than 99% aluminum.
 
 [00:16:13] Art Bell:  
 Is that one point six? In other words, a hundred and sixty percent? No.
@@ -1300,7 +1300,7 @@ Okay.
 My mailing address is Post Office Box 300, Jamison, Pennsylvania, spelled J A M I S O N P A, and the zip code is one eight nine two nine. The toll free eight hundred number for information about my documentaries and books, and to leave short messages is 1-800-707-9993. And I'll repeat that 800-707-9993. We need as much information as we can get from anybody out there listening who may have science knowledge about what we're dealing with, and we will continue to try to do the best science we can with the limitations that we have, with everyone understanding we don't have a 100% committed, full-time lab with scientists to handle this material. We're only able to work with it in between the normal working hours and demands of the very few people who are willing to help at all.
 
 [02:02:06] Art Bell:  
-All right. Again, your fax number. It's an important one. Is area code two one five four nine one nine eight four two.
+All right. Again, your fax number. It's an important one. Is area code 215-491-9842.
 
 [02:02:16] Linda Moulton Howe:  
 Right.

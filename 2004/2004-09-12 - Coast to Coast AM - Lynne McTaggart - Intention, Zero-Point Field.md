@@ -1585,7 +1585,7 @@ Yeah, I know. There's some astronomical percentage attached to that. You don't r
 I don't have it. But I mean, there's many times where they'll say a drug doesn't work because it doesn't work any better than the placebo effect. And I think that's more the point that the placebo effect works. You know.
 
 [02:46:14] Art Bell:  
-Well, I wonder how high a hurdle you have to shoot for to get better than the placebo effect. Is it thirty, forty percent?
+Well, I wonder how high a hurdle you have to shoot for to get better than the placebo effect. Is it 30, 40%?
 
 [02:46:21] Lynne McTaggart:  
 I mean, it's really you know with those kinds of great percentages, why bother working out a drug? Just tell people, give them a sugar pill, and tell them they're going to get better with it, and if that works, well, then that's the purpose of it, isn't it?

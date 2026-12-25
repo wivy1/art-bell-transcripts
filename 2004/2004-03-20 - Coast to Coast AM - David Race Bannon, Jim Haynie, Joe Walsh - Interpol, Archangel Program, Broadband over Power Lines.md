@@ -1384,7 +1384,7 @@ Well, the laws that are in place against child pornography of real children are 
 I know.
 
 [02:29:01] David Race Bannon:  
-I believe that yes, anyone who wants to take an aggressive stance on this should contact their congressman. If you go to my website, `DavidBannon.net`, and it's a link right there on Coast to Coast.
+I believe that yes, anyone who wants to take an aggressive stance on this should contact their congressman. If you go to my website, `davidbannon.net`, and it's a link right there on Coast to Coast.
 
 [02:29:13] Art Bell:  
 You bet.
@@ -1516,7 +1516,7 @@ Yes. Hello.
 Hi, Doctor. This is Charlene from California. I guess you already answered my question right after the break, but when you were talking about children being sold overseas as sex slaves for money, you're saying that some of these children are children from here in the U.S. that have disappeared and have never been found.
 
 [02:41:39] David Race Bannon:  
-Yes, that is correct. And I would point listeners to my website, `DavidBannon.net`. Click on the library section, and you'll see reams of documentation on this. Perhaps the most telling is from the University of Pennsylvania, which, working with the University of Montreal and the U.S. Department of Justice found that about 10% of the missing children in the U.S. are trafficked overseas for about $30,000 each, and within the United States, 268,000 children are bought and sold in the sex trade. And we're talking about very young children, as well as the 12- and 13-year-olds that are recruited and used in states for prostitution.
+Yes, that is correct. And I would point listeners to my website, `davidbannon.net`. Click on the library section, and you'll see reams of documentation on this. Perhaps the most telling is from the University of Pennsylvania, which, working with the University of Montreal and the U.S. Department of Justice found that about 10% of the missing children in the U.S. are trafficked overseas for about $30,000 each, and within the United States, 268,000 children are bought and sold in the sex trade. And we're talking about very young children, as well as the 12- and 13-year-olds that are recruited and used in states for prostitution.
 
 [02:42:28] Art Bell:  
 That's incredible, and I've heard that in South America, Brazil, for example, there is an awful lot of children that disappear. And I suppose disappearances in Brazil are more easily accomplished than in this country.

@@ -216,7 +216,7 @@ Well, well, of course it does have something to do with it. But for the explosio
 Oh, what, what sort of rationale is it that accepts 200 men, women, and children dying so we can rush along an investigation by a matter of a couple of months? That, that's very twisted.
 
 [00:17:44] Douglas Palaschak:  
-Well, what sort of rationale is it that says kill these people because they're embarrassing my administration? And by the way, they have automatic weapons, like about 10 percent of the, of the people in the United- well, a percentage, a substantial portion of the people in the United States have the same sort of automatic weapons that were at Waco. So this was killing these people for no good reason. It's not like they killed somebody; they were holding somebody hostage. They were there minding their own business.
+Well, what sort of rationale is it that says kill these people because they're embarrassing my administration? And by the way, they have automatic weapons, like about 10% of the, of the people in the United- well, a percentage, a substantial portion of the people in the United States have the same sort of automatic weapons that were at Waco. So this was killing these people for no good reason. It's not like they killed somebody; they were holding somebody hostage. They were there minding their own business.
 
 [00:18:10] Art Bell:  
 Well, Douglas, first of all, first of all, Douglas, I don't know they had automatic weapons at all. And, well-
@@ -3042,7 +3042,7 @@ Yeah, but the, the, the thing that scares me and that bothers me is it would tak
 Correct.
 
 [03:08:00] Art Bell:  
-If just one-tenth, one-tenth of 1 percent of that number felt the government was behind the bombing, the government is behind all these evil deeds to create chaos so that they might take over and enslave us, or whatever it is, you know, they think they've- the motive is, and they're ready to pick up guns and start shooting. I'm sorry, sir, but look at the history of revolutions and civil wars, and look how many people it took to get it started.
+If just one-tenth, one-tenth of 1% of that number felt the government was behind the bombing, the government is behind all these evil deeds to create chaos so that they might take over and enslave us, or whatever it is, you know, they think they've- the motive is, and they're ready to pick up guns and start shooting. I'm sorry, sir, but look at the history of revolutions and civil wars, and look how many people it took to get it started.
 
 [03:08:36] Caller 52 (Brian):  
 Well, I think that part of the reason that so many people are in militias at the point that you're talking about in the first place, and excuse my partisanship, but it's the bozo we have in the White House, and I believe that it's true because the policies or the lack of policies and the lack of direction of this administration displays weakness, and it's not just to our foreign neighbors; it's to the people inside as well.

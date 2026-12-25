@@ -1700,7 +1700,7 @@ I bet you would.
 It's not going to happen. She, the Sante Kimes of today, is not the same person that I grew up with. I think she has put herself in a little spot that she believes everything she's saying now. I think she honestly believes that she's a victim of a conspiracy. I think she believes that Irene Silverman is still alive. In a way, it's sad. I really believe she has lost her mind, but she's still intelligent.
 
 [02:02:33] Art Bell:  
-Kent, are you one hundred percent sure in your own mind that Silverman is dead? That your mother did kill Silverman with your brother?
+Kent, are you 100% sure in your own mind that Silverman is dead? That your mother did kill Silverman with your brother?
 
 [02:02:46] Kent Walker:  
 Yes, I'm absolutely sure.

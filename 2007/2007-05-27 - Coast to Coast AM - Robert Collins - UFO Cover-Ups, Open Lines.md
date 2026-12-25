@@ -483,7 +483,7 @@ Well, the some for some reason when you're in a vault, there all the kinds of in
 Can you do it quickly? I mean, can you give us an over overview of what Ernie told you that set you on fire?
 
 [00:42:56] Robert Collins:  
-One incident was the F-106 incident at Misawa, Japan, back in nineteen fifty nine, where they had some specially modified one hundred sixes, specially equipped with new types of air to air radar, and they sent one of these things up to intercept a UFO that would normally come over. Normally, the pattern would be they normally come over the base and sit there and hover. So, on this particular day, they sent up one of these one hundred sixes to intercept it, and the pilot got within firing range, and he asked ground control if he had permission to fire. And ground control told him, "Well, let's call the we'll call the Pentagon and let's see if we can get the okay for you to do that." So, the short story is that he got the okay, and he fired his salvo of missiles at this UFO, and they all detonated, but the UFO was still there.
+One incident was the F-106 incident at Misawa, Japan, back in 1959, where they had some specially modified one hundred sixes, specially equipped with new types of air to air radar, and they sent one of these things up to intercept a UFO that would normally come over. Normally, the pattern would be they normally come over the base and sit there and hover. So, on this particular day, they sent up one of these one hundred sixes to intercept it, and the pilot got within firing range, and he asked ground control if he had permission to fire. And ground control told him, "Well, let's call the we'll call the Pentagon and let's see if we can get the okay for you to do that." So, the short story is that he got the okay, and he fired his salvo of missiles at this UFO, and they all detonated, but the UFO was still there.
 
 [00:43:57] Art Bell:  
 Yikes!
@@ -654,7 +654,7 @@ That's what got all the ball rolling on. Yeah,
 Can you relate some of that? Can you remember the high points?
 
 [00:53:30] Robert Collins:  
-Well, he went into details about Area 51 and the guards, the guards disappearing in Area 51. All they could find was the vehicle, and we talked a little bit about or mentioned the Red Book, and then we talked about the Yellow Book. And the fact is that the aliens believe in one God, and that the Red Book is a compilation of all the ongoing government research since nineteen forty seven.
+Well, he went into details about Area 51 and the guards, the guards disappearing in Area 51. All they could find was the vehicle, and we talked a little bit about or mentioned the Red Book, and then we talked about the Yellow Book. And the fact is that the aliens believe in one God, and that the Red Book is a compilation of all the ongoing government research since 1947.
 
 [00:53:58] Art Bell:  
 Let me slow you down again. The Red Book, you said, and the aliens believe in one God.

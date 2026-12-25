@@ -456,7 +456,7 @@ Oh, sure. But you had a Lee Iacocca there, who was able to come up and create, a
 Right. Well, how much did the shares go when they first came out? Was real cheap. You know, everybody kicks himself in the butt.
 
 [00:44:51] George Noory:  
-I think Chrysler was down to like four bucks a share, maybe something like that. Yeah. I'll tell you what. General Motors, though, I tell you what's what's encouraging is the automobile industry. They've got this. They've got this zero percent financing. General Motors reported quarterly sales up 31 percent from a year ago. That's pretty darn good when you can do that. And I got to tell you one thing. You know, coming from Detroit, which was my hometown when I was a young lad, you've got to sell cars in this country in order to stimulate the economy, and that's got to happen. And I am I'm impressed with the fact that Americans decided to buy American-made products, American-made cars, because that was so important.
+I think Chrysler was down to like four bucks a share, maybe something like that. Yeah. I'll tell you what. General Motors, though, I tell you what's what's encouraging is the automobile industry. They've got this. They've got this 0% financing. General Motors reported quarterly sales up 31% from a year ago. That's pretty darn good when you can do that. And I got to tell you one thing. You know, coming from Detroit, which was my hometown when I was a young lad, you've got to sell cars in this country in order to stimulate the economy, and that's got to happen. And I am I'm impressed with the fact that Americans decided to buy American-made products, American-made cars, because that was so important.
 
 And if General Motors is indicative of the other automobile industries here in this country, then maybe, just maybe, we're going to pull out of it. Let's go to the wild card caller now. It'll be the last caller of the hour. Saskatoon, Jack. Welcome to Coast to Coast. Hi, Jack.
 
@@ -1725,7 +1725,7 @@ Well, that's what I want to talk with you more about that next time. By the way,
 [03:00:32] Eugene Mallove:  
 This ether was an invisible. Sure, it was an invisible essence, as it were-the best way of putting it-substance of some kind that didn't appear to have inertial properties. It wasn't massy, so to speak, and it penetrated everything, and it was in everything. That was the idea, and light could go through it. They had various vague ways of describing things. There was an experiment done in 1887, the Michelson-Morley experiment, and they physicists in the 20th century, following Einstein, believed that experiment by Michelson-Morley disproved the ether. Michelson went to his grave in the 1920s, I believe, still believing in the ether.
 
-But the relativity people said there was no ether, and this was a gigantic mistake that led to our not understanding the ether. We're only beginning to understand it now, thanks to the work of people like Wilhelm Reich in the in the nineteen forties and fifties,
+But the relativity people said there was no ether, and this was a gigantic mistake that led to our not understanding the ether. We're only beginning to understand it now, thanks to the work of people like Wilhelm Reich in the in the 1940s and '50s,
 
 [03:01:31] George Noory:  
 And you're going to teach me about it, and

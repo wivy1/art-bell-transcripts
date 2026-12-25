@@ -1616,13 +1616,13 @@ I think they go to their scientific advisors, and they don't get any further tha
 Cleve, let's say somebody at home right now, and there are a lot of technical types of people who listen to this program. Right. And I'm kind of techie myself. What instruments could we use at home? And I don't mean the average person, but somebody with some test instruments, you know, voltmeters and scopes or whatever they might have lying around. A lot of people have that kind of stuff. Could they do something? If so, what do they do? How do they do it?
 
 [01:53:06] Cleve Backster:  
-Well, one of the things I might mention that people can get quite a bit of information if they tap into our website, that `PrimaryPerception.com`. I think that's listed in your indexing of the shows.
+Well, one of the things I might mention that people can get quite a bit of information if they tap into our website, that `primaryperception.com`. I think that's listed in your indexing of the shows.
 
 [01:53:18] Art Bell:  
 That's right. We have a link to it for now, but that'll be gone. So it's Primary-
 
 [01:53:23] Cleve Backster:  
-`PrimaryPerception.com`.
+`primaryperception.com`.
 
 [01:53:25] Art Bell:  
 `Perception.com`.
@@ -2156,7 +2156,7 @@ You'll see an expansion of Jean Houston and Deepak Chopra, where they talk about
 I see it. Yes, people should pick this up. Where is your book available now?
 
 [02:25:45] Cleve Backster:  
-Well, you can get it from `Amazon.com` and also from the website `PrimaryPerception.com`.
+Well, you can get it from `Amazon.com` and also from the website `primaryperception.com`.
 
 [02:25:51] Art Bell:  
 But the name of the book is Primary Perception, and so a lot of people are going to be hunting for that.
@@ -2495,7 +2495,7 @@ Oh.
 Can be refurbished, and I was wondering if these would lend themselves to people who wanted to do this research, as Art mentioned himself.
 
 [02:45:52] Cleve Backster:  
-Well, let me tell you something. I think it would, and I wish you'd, you know, would, you know, tune into our website, you know, `PrimaryPerception.com`, because we have people that are asking us every day questions of where they can get a hold of some equipment that will do, you know, will make a tracing. And the idea of the accessibility of inexpensive EEG just hasn't been a solution so far.
+Well, let me tell you something. I think it would, and I wish you'd, you know, would, you know, tune into our website, you know, `primaryperception.com`, because we have people that are asking us every day questions of where they can get a hold of some equipment that will do, you know, will make a tracing. And the idea of the accessibility of inexpensive EEG just hasn't been a solution so far.
 
 [02:46:16] Caller 24 (Dan):  
 What I will do is email you if you take mail with the name Dan and so you know that I'm emailing you.

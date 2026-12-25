@@ -1263,7 +1263,7 @@ Well, that's the way most of the scientists that I have interviewed answer. You 
 Well, what I've seen is that those who belong to the National Science Foundation, I would say, probably 95% of them are agnostic, at least. At the least, many of them are atheists, but I think most of them are agnostics.
 
 [01:39:12] Art Bell:  
-Seventy-five percent agnostic, and then a few complete atheists, and not a whole lot of devout believers in anything.
+75% agnostic, and then a few complete atheists, and not a whole lot of devout believers in anything.
 
 [01:39:20] Tess Gerritsen:  
 No, and well, part of it is that they're the kind of people who find explanations for things. They need concrete evidence, and faith, just by its nature, does not it's belief without evidence. Isn't that true?
@@ -1374,7 +1374,7 @@ I think it helps us feel more comfortable in a world that is so uncertain. We ha
 Yeah. So you've thought about this a bit. I've wondered about that for the longest time. Why people like to be scared out of their wits and Gravity's a scared-out-of-your-wits book. Why, why, why? And so I think you're right because they can then return to the safe, real world and say, things are better here.
 
 [01:44:31] Tess Gerritsen:  
-Yeah, but people are scared of different things. Now I know you liked Gravity, and a lot of men really enjoyed Gravity because I noticed that my fan mail switched around quite a bit. It suddenly became 75 percent male for Gravity.
+Yeah, but people are scared of different things. Now I know you liked Gravity, and a lot of men really enjoyed Gravity because I noticed that my fan mail switched around quite a bit. It suddenly became 75% male for Gravity.
 
 [01:44:44] Art Bell:  
 Huh.

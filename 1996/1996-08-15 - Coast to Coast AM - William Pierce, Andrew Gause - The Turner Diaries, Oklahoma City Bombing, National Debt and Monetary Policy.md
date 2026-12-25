@@ -866,7 +866,7 @@ Well, that's right.
 And so it'll put the whole thing off. But at some point, even a layman looking at the numbers knows that it's going to crash and burn.
 
 [01:32:38] Andrew Gause:  
-Well, it's inflationary, is what it is. What the Congress is saying to the people, what the people should understand, is that the Congress is saying we want to raise the debt ceiling to $5.5 trillion. Then we're going to print $500 billion worth of bonds, and then the Federal Reserve, if necessary, will create $500 billion in order to buy those bonds, so see, there's no shortage of money. There's no crowding out effect. There's actually an increase in the supply of money, and proportionately, you know, one man in a hundred can't figure it out. They can't diagnose what's going on. By increasing the money supply ten percent, you're going to decrease the value of the dollar by
+Well, it's inflationary, is what it is. What the Congress is saying to the people, what the people should understand, is that the Congress is saying we want to raise the debt ceiling to $5.5 trillion. Then we're going to print $500 billion worth of bonds, and then the Federal Reserve, if necessary, will create $500 billion in order to buy those bonds, so see, there's no shortage of money. There's no crowding out effect. There's actually an increase in the supply of money, and proportionately, you know, one man in a hundred can't figure it out. They can't diagnose what's going on. By increasing the money supply 10%, you're going to decrease the value of the dollar by
 
 [01:33:18] Art Bell:  
 By that same amount.

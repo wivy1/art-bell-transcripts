@@ -968,7 +968,7 @@ What I've done is I've read four books on oxygen therapy.
 Well, my question is, why were you taking these treatments?
 
 [00:40:20] Caller 9 (Mark):  
-Okay, I have severe allergies. Three and a half years ago, I've had it for almost forty years. It's called seasonal conjunctivitis. I had it back in nineteen fifty-eight, and I've taken a lot of herbs and that sort of thing. Friend of mine gave me a paper called "Oxygen and the Future of Life on Earth" by Waves Forest, Monterey, California.
+Okay, I have severe allergies. Three and a half years ago, I've had it for almost forty years. It's called seasonal conjunctivitis. I had it back in 1958, and I've taken a lot of herbs and that sort of thing. Friend of mine gave me a paper called "Oxygen and the Future of Life on Earth" by Waves Forest, Monterey, California.
 
 [00:40:48] Art Bell:  
 Yes,
@@ -2104,7 +2104,7 @@ Ah, sex and immortality. To be quite blunt about it.
 Oh, that's fine. I like blunt people. Sex, and immortality-in that order.
 
 [01:49:59] J. Gordon Melton:  
-I think so. In that order, I think the main popularity of the vampire has to do with sexuality and the kind of coating of the vampire's bite and its relation to sexuality. And the popularity in our own day, in the last twenty years, of romantic vampires and vampires who are good guys, as opposed to the kind of cardboard villain that the vampire was, say, up till World War II, really up till the nineteen sixties.
+I think so. In that order, I think the main popularity of the vampire has to do with sexuality and the kind of coating of the vampire's bite and its relation to sexuality. And the popularity in our own day, in the last twenty years, of romantic vampires and vampires who are good guys, as opposed to the kind of cardboard villain that the vampire was, say, up till World War II, really up till the 1960s.
 
 [01:50:30] Art Bell:  
 Are there more depictions of males as vampires than females?

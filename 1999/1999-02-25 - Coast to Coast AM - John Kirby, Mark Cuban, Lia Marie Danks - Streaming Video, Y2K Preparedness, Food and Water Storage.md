@@ -2811,7 +2811,7 @@ It's before you guys are worried about the last two or three months of the year.
 Yeah, we're concerned, and we hope that people like you, Art, can help us in that respect.
 
 [02:24:26] Art Bell:  
-It's such a fine line to walk because even you, sir, point out that while there might not be a lot of use for cash, there certainly is going to be use for cash in the last two or three months of the year, even if it's just to go out and buy things with. It is our general understanding that banks can cover about two percent of cash requests.
+It's such a fine line to walk because even you, sir, point out that while there might not be a lot of use for cash, there certainly is going to be use for cash in the last two or three months of the year, even if it's just to go out and buy things with. It is our general understanding that banks can cover about 2% of cash requests.
 
 [02:24:48] Caller 13:  
 Yeah, but if you're going out and buying things, you're recirculating that money. That money comes back to the bank.

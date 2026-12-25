@@ -3396,7 +3396,7 @@ Send as many pages as you want.
 Ah.
 
 [02:39:40] Wayne Green:  
-Five eight eight. Three two zero five.
+588-3205.
 
 [02:39:44] Art Bell:  
 All right. wonderful. Well, you're a pure joy to have on, Wayne.

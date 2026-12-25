@@ -1409,7 +1409,7 @@ What area 51?
 Right. Okay. Right. Okay.
 
 [02:32:23] Caller 3 (Rand):  
-And he had on there, amongst other people, he had Barry Goldwater on there, and Barry Goldwater apparently, and you know, he's not exactly your claiming, you know, New Age or mystic, esoteric type of person. No. He said that he had talked during apparently I think it was the nineteen sixty four campaign. He had talked to Curtis LeMay because there even as far back as sixty four there were rumblings about things that went on in Roswell and that type of thing. And he supposedly asked Curtis LeMay, and Curtis Lemay, who normally he claimed was not very excitable, was very businesslike and professional, got very upset and said something to actually cussed him out and told him, don't you ever?
+And he had on there, amongst other people, he had Barry Goldwater on there, and Barry Goldwater apparently, and you know, he's not exactly your claiming, you know, New Age or mystic, esoteric type of person. No. He said that he had talked during apparently I think it was the 1964 campaign. He had talked to Curtis LeMay because there even as far back as sixty four there were rumblings about things that went on in Roswell and that type of thing. And he supposedly asked Curtis LeMay, and Curtis Lemay, who normally he claimed was not very excitable, was very businesslike and professional, got very upset and said something to actually cussed him out and told him, don't you ever?
 
 [02:33:00] Art Bell:  
 Exactly,

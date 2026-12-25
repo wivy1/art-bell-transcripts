@@ -1049,7 +1049,7 @@ We're pretty close to 090, which is due east, and so the maneuver it did succeed
 Alan Blount is Fossett's director of mission control. Fossett's over the Indian Ocean. He hopes to hit Australia in a couple of days. This is USA Radio News. Union maintenance workers for Conrail struck the railroad, 3,400 walking off the job over the use of outside contractors. Conrail contends that strike is illegal and is now seeking a court order to end the walkout. The producer price index suggests an increase of two tenths of 1%. Cynthia Latta is with Standard & Poor's DRI.
 
 [01:58:25] Cynthia Latta:  
-It was another boring number. 0.2 percent may seem high when you've seen minus point one and zero, but most of that reflected an increase in auto prices, and that's simply an artifact of the fact that incentive programs and buyer loyalty discount coupons all expired at the end of June.
+It was another boring number. 0.2% may seem high when you've seen minus 0.1 and 0, but most of that reflected an increase in auto prices, and that's simply an artifact of the fact that incentive programs and buyer loyalty discount coupons all expired at the end of June.
 
 [01:58:48] Russ Rothman:  
 Turning to Wall Street today, the Dow finished the week on the downside again, off 34 and a half points to close at 8,425. Even decliners again led advancers in heavy trading. Russ Rothman on the USA Radio Network.

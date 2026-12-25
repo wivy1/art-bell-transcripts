@@ -298,7 +298,7 @@ Yeah, well, it's of course one of the big you know false stories put out by debu
 Well, with the multiple cases in mind, Budd, in all your years of study, have you come to an absolute conclusion about, if not the reality of everything we hear, which is ridiculous, but have you come to grasp sufficient proof to be able to say this really is what it appears to be, and that is, of course, abduction by others?
 
 [00:36:07] Budd Hopkins:  
-Absolutely, there's no doubt about that. One thing, Art, I never like to use the word proof. Proof is how much evidence it takes to persuade somebody that something is true. And evidently, for something like 15 percent of the population, they don't believe the Holocaust occurred.
+Absolutely, there's no doubt about that. One thing, Art, I never like to use the word proof. Proof is how much evidence it takes to persuade somebody that something is true. And evidently, for something like 15% of the population, they don't believe the Holocaust occurred.
 
 [00:36:24] Art Bell:  
 I know.

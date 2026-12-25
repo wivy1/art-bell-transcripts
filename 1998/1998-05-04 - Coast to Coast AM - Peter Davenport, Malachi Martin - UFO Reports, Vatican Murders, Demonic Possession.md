@@ -86,7 +86,7 @@ Is evil in America? Evil in the world increasing?
 Well, the only way I can answer that question without sort of sensationalism, Art, is as follows: that since 1972 or three, when the group I am associated with started, as a very quiet, discreet group, but since then, incidences and types of demonic assault have increased. First of all, the increase has been about 750% since that time.
 
 [00:09:31] Art Bell:  
-750 percent?
+750%?
 
 [00:09:33] Malachi Martin:  
 About 750, judging by figures, and this is in the northeast corner of America, the tri-state area essentially, although takes in outlying areas too. But then the types of possession we have now: the two phenomena are very interesting. We have the phenomenon of the twenty-something or thirty-something that comes and says, "Look, Father, I want to such and such a job, or I want to get this particular woman. I want to make this marriage.
@@ -1046,7 +1046,7 @@ Oh, Juneau, Alaska, the wet capital of Alaska. Yes, sir.
 It does rain here quite a bit.
 
 [01:30:28] Malachi Martin:  
-Well, rain, rain. We're all. By the way, we're 79 percent water, and the rest is love. So it all runs down water.
+Well, rain, rain. We're all. By the way, we're 79% water, and the rest is love. So it all runs down water.
 
 [01:30:35] Caller 2 (Zip):  
 Well, I'm not going to call to talk about Bible or beliefs. I know where you stand on that, and I've accepted Christ in my heart. And I know when I die, I know where I'm going. So what I wanted to ask you, sir, was: Have you ever considered that UFOs might be the mythology of the 20th century? Sees how each civilization, when it's reached pinnacle before it fell, it always had created its belief system around its technology. And since our God is our technology, wouldn't it be, you know, just sane to assume that we would create gods and its messengers and the image of technology?

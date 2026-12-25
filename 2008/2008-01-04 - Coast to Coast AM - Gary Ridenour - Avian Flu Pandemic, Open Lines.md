@@ -1316,19 +1316,19 @@ Well, it's going to thin the herd. We know that. That's what it will definitely 
 What differences would you draw between H five N one and well, I don't know if this. How would you designate this new flu, assuming it becomes human to human transmission? How would it be designated differently than H five N one?
 
 [01:53:32] Gary C. Ridenour:  
-Okay, H five N one is our current one. The one in nineteen eighteen was H one N one.
+Okay, H five N one is our current one. The one in 1918 was H one N one.
 
 [01:53:38] Art Bell:  
 Okay,
 
 [01:53:38] Gary C. Ridenour:  
-And the thing about it was is that this one, the nineteen eighteen one went ripping through the world, and suddenly just mutated itself and disappeared.
+And the thing about it was is that this one, the 1918 one went ripping through the world, and suddenly just mutated itself and disappeared.
 
 [01:53:51] Art Bell:  
 And disappeared.
 
 [01:53:52] Gary C. Ridenour:  
-And they think that unfortunately, this one now H five N one is not doesn't have won't mutate out and disappear. That it only has two little point mutations to do to become human to human. So that's the problem: is that it's the structure of the flu virus, and the nineteen eighteen very quickly mutated itself into a non infectious form and disappeared. And they're afraid that this avian flu is not going to do that. It's going to be around.
+And they think that unfortunately, this one now H five N one is not doesn't have won't mutate out and disappear. That it only has two little point mutations to do to become human to human. So that's the problem: is that it's the structure of the flu virus, and the 1918 very quickly mutated itself into a non infectious form and disappeared. And they're afraid that this avian flu is not going to do that. It's going to be around.
 
 [01:54:31] Art Bell:  
 That's amazing. H one n one mutated in some way that simply meant that humans don't get it anymore. What about poultry?
@@ -1388,7 +1388,7 @@ Right on the website. Yep.
 Okay. All right. We're going to take some. Well, one question before we do that, Doctor, I've got. Let's see, Steve in Clemson, South Carolina, wants to know what kind of warning we might expect before the flu actually is imminent. Where we are, I mean, a week to store up stuff. Will we have months, days, hours? What?
 
 [01:58:53] Gary C. Ridenour:  
-It will probably come out of we all. Everyone expects it to come out of somewhere in Asia, quite possibly Indonesia. And once we see it going human-human in Indonesia, and the word gets out that this virus has mutated and become human friendly. Then we can look for you know maybe at the max a couple weeks. Possibility a lot less because there could be somebody on an airplane right now flying from Indonesia with it. I mean it's just we travel so much. Seven hundred and fifty million people travel around the world per year. So we everybody's mobile. It's not like nineteen eighteen. So the possibility is the time limit is very short.
+It will probably come out of we all. Everyone expects it to come out of somewhere in Asia, quite possibly Indonesia. And once we see it going human-human in Indonesia, and the word gets out that this virus has mutated and become human friendly. Then we can look for you know maybe at the max a couple weeks. Possibility a lot less because there could be somebody on an airplane right now flying from Indonesia with it. I mean it's just we travel so much. Seven hundred and fifty million people travel around the world per year. So we everybody's mobile. It's not like 1918. So the possibility is the time limit is very short.
 
 [01:59:44] Art Bell:  
 So you might have a couple of weeks. You might have a couple of days.

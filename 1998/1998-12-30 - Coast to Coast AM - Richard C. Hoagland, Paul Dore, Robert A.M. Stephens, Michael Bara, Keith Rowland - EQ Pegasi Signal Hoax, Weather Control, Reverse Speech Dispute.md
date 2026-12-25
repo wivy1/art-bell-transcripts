@@ -1996,7 +1996,7 @@ I'm responding precisely what you just read on air.
 Okay, what I read on air, so that we can have it in the context that we all understand, is Richard approached this individual for professional help on these weather anomalies that we've been observing, including the Turret Peak business and all the rest of it. The response that I read, in part, it was only
 
 [01:32:57] Robert A.M. Stephens:  
-No. That isn't what you read. You read about as far as an enigmatic thing happening in the having to do with the intruders or so forth, and having to do with something, an element is happening that we're not totally have a handle on. I concur one hundred percent.
+No. That isn't what you read. You read about as far as an enigmatic thing happening in the having to do with the intruders or so forth, and having to do with something, an element is happening that we're not totally have a handle on. I concur 100%.
 
 [01:33:12] Art Bell:  
 So you are again. Let me say this: individual was responding to Richard's request for scientific testimony and backing and cooperation of what he's been posting on his website with respect to weather modification, and that's what this individual was responding to. Basically, saying, "Look, I've had it. I've had a long life, and if I go public on this, I'll be dead within forty-eight hours." That's what it boils down to.

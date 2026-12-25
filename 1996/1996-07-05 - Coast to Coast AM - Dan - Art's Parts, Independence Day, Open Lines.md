@@ -1707,7 +1707,7 @@ You may indeed. It is area code seven zero two.
 Okay.
 
 [01:56:42] Art Bell:  
-Seven two seven eight four nine nine.
+727-8499.
 
 [01:56:46] Caller 21 (Clint):  
 Eight four nine nine.

@@ -1295,7 +1295,7 @@ Well, I've discussed it with another researcher who's not in our group, who has 
 But could anybody do this? I mean, could they put together the same kind of electronics you have? I'll tell you what. Hold on, we're at the top of the hour, so we're going to pause right here with Mark Macy, and we'll be right back. Take a break, Mark. We're talking about talking to the other side. This is Coast to Coast AM.
 
 [01:44:11] Eric Kirschner:  
-The Boeing Company continues to be scrutinized by the Federal Aviation Administration and was put on notice yesterday. The FAA could slap the company with a one hundred thirty thousand dollar fine because of misaligned fuel shutoff valves on some of its seven fifty sevens. The agency says the problem was discovered in seven five sevens built between April ninety two and May nineteen ninety six. No accidents have been linked to the faulty valves. Assault charges could be filed against a fifteen year old Tacoma boy after he accidentally shot a three year old cousin in the chest Wednesday. Police spokesman Jim Mattheis says the incident happened when the girl was being babysat.
+The Boeing Company continues to be scrutinized by the Federal Aviation Administration and was put on notice yesterday. The FAA could slap the company with a one hundred thirty thousand dollar fine because of misaligned fuel shutoff valves on some of its seven fifty sevens. The agency says the problem was discovered in seven five sevens built between April '92 and May 1996. No accidents have been linked to the faulty valves. Assault charges could be filed against a fifteen year old Tacoma boy after he accidentally shot a three year old cousin in the chest Wednesday. Police spokesman Jim Mattheis says the incident happened when the girl was being babysat.
 
 [01:45:10] Jim Mattheis (recording):  
 Some adult members in the house took the clip out of the gun, unloaded the clip, but failed to check the chamber. Gun was set down. It appears that a 15-year-old in the house picked it up, pulled the trigger, and accidentally shot the three-year-old girl.
@@ -1823,7 +1823,7 @@ He pronounces it Raudiva, so the Raudiva on the end is that's kind of the way th
 Raudiva. All right. Hold on, because I've got a story I want to read the audience, and we'll be right back. Okay, somebody just sent this to me from a newspaper, Psychic News. It's the headline is Scientist who taped spirit voices goes to meet his communicators. He pioneered psychic breakthrough. The controversial Dr. Konstantin Raudive, sixty-three, a leading pioneer of electronically recorded supernatural voices, is now himself a spirit voice. He passed on last week in Germany. The phenomenon experienced by many others, came to be known as Raudive Voices. Three years ago, it was reported that this Latvian-born Roman Catholic had recorded an astonishing total of seventy-two thousand messages. They had been examined by scientists, electronics engineers, theologians, and physicists. Isn't that interesting, Mark? What you know, an awful lot of scientists apparently examined these recordings. What did they say?
 
 [02:54:36] Mark Macy:  
-Well, first of all, that newspaper clipping must have been around nineteen seventy-four. Out of Psychic News, isn't that right?
+Well, first of all, that newspaper clipping must have been around 1974. Out of Psychic News, isn't that right?
 
 [02:54:42] Art Bell:  
 That seven. Yes, it says nine twenty-one seventy-four.

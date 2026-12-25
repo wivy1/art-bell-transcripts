@@ -976,7 +976,7 @@ All right, a very obvious next step for those of you who want to pursue more inf
 Yes, that's correct.
 
 [02:33:11] Art Bell:  
-And we, of course, have a link there tonight. But for those who wish to write it down for future reference, it is `MauriceCotterell.com`, is it not?
+And we, of course, have a link there tonight. But for those who wish to write it down for future reference, it is `mauricecotterell.com`, is it not?
 
 [02:33:21] Maurice Cotterell:  
 That's correct.

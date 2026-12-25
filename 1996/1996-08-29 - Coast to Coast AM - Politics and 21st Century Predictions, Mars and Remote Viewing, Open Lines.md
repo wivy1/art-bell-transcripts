@@ -3040,7 +3040,7 @@ I could have looked it up, but I didn't want to use up your valuable time. I had
 It's not that valuable. It's 89041-4755.
 
 [03:07:55] Caller 57:  
-When we were talking last night about what they plan to use for money to finance Clinton's plan, the trial balloon that was run up was the fact that they want to use the pension or the private pension corporate funds. And Jesse Jackson was the man who sent up the trial balloon of using six percent right off the top. And Clinton raided the teachers' fund pension fund of Arkansas before, when he was in there, pumped it into the education department, which Hillary was run into, and the pension fund in Arkansas where the teachers' fund is empty when he left. So that's what he's headed for when he wanted. He's always wanted to raid the pension fund.
+When we were talking last night about what they plan to use for money to finance Clinton's plan, the trial balloon that was run up was the fact that they want to use the pension or the private pension corporate funds. And Jesse Jackson was the man who sent up the trial balloon of using 6% right off the top. And Clinton raided the teachers' fund pension fund of Arkansas before, when he was in there, pumped it into the education department, which Hillary was run into, and the pension fund in Arkansas where the teachers' fund is empty when he left. So that's what he's headed for when he wanted. He's always wanted to raid the pension fund.
 
 [03:08:30] Art Bell:  
 Well, that's that's horrible. Turn your radio back off again.
@@ -3052,7 +3052,7 @@ Cut them off. Yep.
 That-that's horrible. Not played. I thought it was just tax code manipulation. They were going to try to get it done with.
 
 [03:08:41] Caller 57:  
-No, Alicia Munnell is Assistant Secretary of Treasury, appointed by Lloyd Bentsen. She wants to take, initially, and it's in the August issue of the San Francisco Chronicle, Chronicle, 1993, to use 15 percent right off the top as a surtax on all the pension funds. The only unfunded or unmortgaged money in the United States is between $4 trillion and $4.5 trillion, and that's the only only unmortgaged money in the whole country.
+No, Alicia Munnell is Assistant Secretary of Treasury, appointed by Lloyd Bentsen. She wants to take, initially, and it's in the August issue of the San Francisco Chronicle, Chronicle, 1993, to use 15% right off the top as a surtax on all the pension funds. The only unfunded or unmortgaged money in the United States is between $4 trillion and $4.5 trillion, and that's the only only unmortgaged money in the whole country.
 
 [03:09:08] Art Bell:  
 That's incredible. Before you know it, thank you, they're going to be going into little kiddies' piggy banks, be signing some sort of executive order, Going after piggy banks, and if you don't yield them up voluntarily, they bring a little crushing unit into your house, put the piggy bank in, crush it, take the money. First time caller line, you are on the air.

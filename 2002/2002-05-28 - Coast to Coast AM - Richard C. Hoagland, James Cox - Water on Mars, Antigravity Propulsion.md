@@ -1028,7 +1028,7 @@ They would have trouble ticketing me because they would be on the ground.
 So speedy could you could probably get away with speedy. Well, a person almost has to believe if what you're telling us is true. I mean, you said you reduced 150 pound weight by sixty pounds,
 
 [00:50:15] James Cox:  
-Almost fifty percent,
+Almost 50%,
 
 [00:50:17] Art Bell:  
 Almost half. That's right. That's really, really, really serious. That means you're on the right track, and that the rest of your theory could absolutely be true. What has kept you from getting a better engine that wouldn't go up in smoke, kicking the breaker as you put it earlier? Why not get you know go out and really get something that's going to crank for you?

@@ -2571,7 +2571,7 @@ That's not levitating.
 I was just kidding. Oh. I told you that's the only way I know of people levitating.
 
 [02:34:23] Art Bell:  
-In your ear. Goodbye. We're talking floating now. Floating levitation is floating, not jumping. First time caller line, you're on the air. Intestinal problems, obviously. Where's the number for Natren's? Natren's Healthy Trinity, sir. You could use it. It's one eight hundred nine nine two three three two three, and soon those problems will go away. West of the Rockies, you're on the air. Hello there. Wildcard line, you're on the air. Good morning.
+In your ear. Goodbye. We're talking floating now. Floating levitation is floating, not jumping. First time caller line, you're on the air. Intestinal problems, obviously. Where's the number for Natren's? Natren's Healthy Trinity, sir. You could use it. It's 1-800-992-3323, and soon those problems will go away. West of the Rockies, you're on the air. Hello there. Wildcard line, you're on the air. Good morning.
 
 [02:35:02] Caller 38:  
 Good morning, Art.

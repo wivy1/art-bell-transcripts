@@ -175,7 +175,7 @@ This is well known in the state. In Las Cruces, a local talk show host has been 
 Why do you imagine that to be true?
 
 [00:30:53] Caller 3:  
-Maybe because studies have showed that the major media is like seventy to eighty percent liberal, democratic. I had a friend who worked for the LA Times, and he said, as a conservative, he was afraid to admit to anyone he was voting for Bush versus Gore.
+Maybe because studies have showed that the major media is like 70 to 80% liberal, democratic. I had a friend who worked for the LA Times, and he said, as a conservative, he was afraid to admit to anyone he was voting for Bush versus Gore.
 
 [00:31:12] Art Bell:  
 Yeah, I can relate to that. I think that's right. The media is pretty much by a gigantic margin leftist, in my opinion. There's no question about it. But to imagine that they would ignore and not do a story of that magnitude-that's a little hard to believe.

@@ -1148,13 +1148,13 @@ In fact, can I put my website?
 Oh, of course, yes.
 
 [01:33:53] Brian Walker:  
-`RocketGuy.com`. There's pictures of my spacesuit.
+`rocketguy.com`. There's pictures of my spacesuit.
 
 [01:33:56] Art Bell:  
-`RocketGuy.com`.
+`rocketguy.com`.
 
 [01:33:58] Brian Walker:  
-`RocketGuy.com`. And yeah, I got a Russian spacesuit, which is the same ones that they wear when they go up to the when they go up in space. And it's not an EVA. There's basically two different types of spacesuits. You have your emergency spacesuit, and you have an EVA suit.
+`rocketguy.com`. And yeah, I got a Russian spacesuit, which is the same ones that they wear when they go up to the when they go up in space. And it's not an EVA. There's basically two different types of spacesuits. You have your emergency spacesuit, and you have an EVA suit.
 
 [01:34:15] Art Bell:  
 And this is an emergency.
@@ -2459,7 +2459,7 @@ So there's plenty of places. I mean, there's places they can email me right thro
 Yeah, we've got a link to your website, of course.
 
 [02:41:43] Brian Walker:  
-And yeah, there's they can go right through `RocketGuy.com`, and I get the emails. And you know, that's another thing I've discovered. Not only am I dyslexic and attention deficit, but I think I also have an obsessive compulsive disorder because I have answered 99% of my close to 10,000 emails.
+And yeah, there's they can go right through `rocketguy.com`, and I get the emails. And you know, that's another thing I've discovered. Not only am I dyslexic and attention deficit, but I think I also have an obsessive compulsive disorder because I have answered 99% of my close to 10,000 emails.
 
 [02:42:01] Art Bell:  
 Well, that alone will keep you out of space.

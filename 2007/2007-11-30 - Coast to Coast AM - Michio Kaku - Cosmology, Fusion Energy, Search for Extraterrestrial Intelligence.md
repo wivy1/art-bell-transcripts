@@ -311,7 +311,7 @@ Well, you remember the Arecibo message that we sent back out in nineteen oh
 Oh yes oh you're talking about from Arecibo.
 
 [00:35:32] Caller 6 (Kevin):  
-Yeah, Arecibo. Sorry, my pronunciation is not all that great, but the Arecibo message that we sent out back in nineteen seventy four.
+Yeah, Arecibo. Sorry, my pronunciation is not all that great, but the Arecibo message that we sent out back in 1974.
 
 [00:35:39] Art Bell:  
 Sure.

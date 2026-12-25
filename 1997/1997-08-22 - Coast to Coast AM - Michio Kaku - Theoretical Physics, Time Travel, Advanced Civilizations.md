@@ -605,7 +605,7 @@ Well, yes. The unexpected always happens, right?
 Right.
 
 [01:17:33] Michio Kaku:  
-You see, in the year nineteen hundred, going back even farther, okay, atoms were a mystery. We didn't know about what life was all about. We didn't know why airplanes could fly. We didn't know what made the stars shine. By nineteen twenty, we begin to already figure out how atoms formed and what the atom was made out of. By nineteen forty-five, of course, we built atomic bombs and we figured out how stars generate energy.
+You see, in the year 1900, going back even farther, okay, atoms were a mystery. We didn't know about what life was all about. We didn't know why airplanes could fly. We didn't know what made the stars shine. By 1920, we begin to already figure out how atoms formed and what the atom was made out of. By 1945, of course, we built atomic bombs and we figured out how stars generate energy.
 
 [01:17:58] Art Bell:  
 Yes.

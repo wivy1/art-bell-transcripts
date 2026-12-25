@@ -654,7 +654,7 @@ Nabta, yeah, but that's no secret. It's just-it's just hell to get to. It's way 
 Ah, indeed.
 
 [00:48:39] Linda Moulton Howe:  
-But those rocks, and there is one of these big slabs in a photograph at Earthfiles.com that is really eerie. Just looking at a photograph of one of these that are about 7,000 years old, and this is a circle of these stone, a big like nine foot tall, and the scientists underscore that the rock was dragged from miles away
+But those rocks, and there is one of these big slabs in a photograph at earthfiles.com that is really eerie. Just looking at a photograph of one of these that are about 7,000 years old, and this is a circle of these stone, a big like nine foot tall, and the scientists underscore that the rock was dragged from miles away
 
 [00:49:05] John Anthony West:  
 To create that circle. But those are relatively, you know, it's not as though they're Stonehenge-sized blocks, but still somebody had to bring them there. And actually, even that 4,700 BC date is probably accurate as far as it goes. But the archaeoastronomer that we hope to bring with us has done, and this is again a man with impeccable credentials, has done work that suggests that the nature of the alignments may be suggesting, or let's say, calling attention to a still much earlier date. In other words, no argument that the site dates from when it does, but that it contains encoded in its encoded in the way that it is aligned references to a still much earlier date. That's one of the reasons why we're so interested.
@@ -2840,7 +2840,7 @@ May seventh at nine o'clock on the Learning Channel on TLC. Okay, and also on Ju
 In other words, we've kind of gone through both episodes tonight. But if you want to see the visuals and the interviews, it's all going to be on the Learning Channel. How did you hook up? I'm curious with the Learning Channel versus oh, I don't know, a million other shows.
 
 [03:47:14] Peter von Puttkamer:  
-Well, mostly because we produced our show, Sasquatch Odyssey: The Hunt for Bigfoot, which we are actually selling, and you can, you know, people can pick up from us on our Monster Hunter site or SasquatchOdyssey.com. That one we produced in '99 won a lot of awards for it, and we actually sold it to TLC. And on the strength of that, you know, we talked to them about, you know, more monsters and more people that are looking for them, and they were intrigued and backed us on this series.
+Well, mostly because we produced our show, Sasquatch Odyssey: The Hunt for Bigfoot, which we are actually selling, and you can, you know, people can pick up from us on our Monster Hunter site or sasquatchodyssey.com. That one we produced in '99 won a lot of awards for it, and we actually sold it to TLC. And on the strength of that, you know, we talked to them about, you know, more monsters and more people that are looking for them, and they were intrigued and backed us on this series.
 
 [03:47:51] Art Bell:  
 What about you, Jason? Do you have a view on why people like monsters so much?

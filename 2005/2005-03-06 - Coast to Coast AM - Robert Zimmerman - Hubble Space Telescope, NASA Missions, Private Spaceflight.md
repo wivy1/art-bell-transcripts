@@ -245,7 +245,7 @@ I know, I know,
 Has always been about.
 
 [00:25:05] Art Bell:  
-I know, I know, I know. But the minute you say, you know what, those buildings in New York and the Pentagon may actually have been hit by airplanes that were hijacked. My God, I know it seems so far out, sir, but when you say it, they just take you apart. I know, and you know, I'll tell you where it comes from. If you have a computer, go to coasttocoastam dot- I'm holding up an article that came from `Rense.com`, which was a you know one of the sites. In fact, that was in a Popular Mechanics cited in Popular Mechanics, and the headline is "Government Insider Says Bush Authorized 9/11 Attacks."
+I know, I know, I know. But the minute you say, you know what, those buildings in New York and the Pentagon may actually have been hit by airplanes that were hijacked. My God, I know it seems so far out, sir, but when you say it, they just take you apart. I know, and you know, I'll tell you where it comes from. If you have a computer, go to coasttocoastam dot- I'm holding up an article that came from `rense.com`, which was a you know one of the sites. In fact, that was in a Popular Mechanics cited in Popular Mechanics, and the headline is "Government Insider Says Bush Authorized 9/11 Attacks."
 
 [00:25:47] Caller 6:  
 Well, of course.

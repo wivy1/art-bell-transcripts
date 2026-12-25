@@ -850,7 +850,7 @@ Still believe that, John?
 [01:16:23] John Lear:  
 Well, yeah, I think the caller is a prime example of that. He's not ready to listen to anything like that, and you must understand what the government is faced with.
 
-People say, "Well, why don't they tell us?" Well, there's probably one percent of the population that would think it's really neat and understand what's going on, but ninety-nine percent aren't interested and don't want to hear what's going on.
+People say, "Well, why don't they tell us?" Well, there's probably 1% of the population that would think it's really neat and understand what's going on, but 99% aren't interested and don't want to hear what's going on.
 
 So therein is the rub. You know, do we tell them or do we not tell them?
 

@@ -23,7 +23,7 @@ Yes, for a long time, the only time I saw anything about it was on the tabloids 
 Right,
 
 [00:06:24] Jim Berkland:  
-And then about oh, nineteen ninety-two or three, I finally says, "Why am I not hearing from my colleagues in this? This obviously is face-like, and I'm tired of hearing so-called experts saying it doesn't look like a face. It's just a funny-looking hill." And from my experience with geomorphology and aerial photographs, I can say there's nothing approaching it on the face of the earth except at the Sphinx and maybe Mount Rushmore.
+And then about oh, 1992 or three, I finally says, "Why am I not hearing from my colleagues in this? This obviously is face-like, and I'm tired of hearing so-called experts saying it doesn't look like a face. It's just a funny-looking hill." And from my experience with geomorphology and aerial photographs, I can say there's nothing approaching it on the face of the earth except at the Sphinx and maybe Mount Rushmore.
 
 [00:06:52] Art Bell:  
 And by the way, just as a matter of curiosity, Robert Ghost Wolf went into the Rockies and found what to me is a Sphinx. And he originally took some photographs that were just you know sort of so-so in quality in scanning. But I rescan these photographs and I put them up there, and it knocks you right in the eye. Have you seen them?
@@ -1280,7 +1280,7 @@ Yep, the home of Jack London, and where a very nice wine is being produced these
 Number two. Right. And also, earthquake country.
 
 [01:32:40] Jim Berkland:  
-Oh yes, but not too bad up here. I'll be suffered in nineteen oh six, and but.
+Oh yes, but not too bad up here. I'll be suffered in 1906, and but.
 
 [01:32:46] Art Bell:  
 All right, west of the Rockies, you are on the air with Jim Berkland.

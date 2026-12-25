@@ -320,7 +320,7 @@ Well, George Bush has actually confessed that we can't win that war. That was an
 And you mean when he said that the war on terrorism is not winnable?
 
 [00:28:02] Michael Badnarik:  
-That's correct. And I believe he did that in an interview on the Today Show. And the reports are all now showing and concluding that Iraq never had any weapons of mass destruction. They had gotten rid of them back in 1991, and so that the premise we were given for going there in the first place was, you know, basically in error. And I would also point out that staying in Iraq increases our probability of another terrorist attack. Ninety-two percent of the people in Iraq consider us occupiers rather than liberators.
+That's correct. And I believe he did that in an interview on the Today Show. And the reports are all now showing and concluding that Iraq never had any weapons of mass destruction. They had gotten rid of them back in 1991, and so that the premise we were given for going there in the first place was, you know, basically in error. And I would also point out that staying in Iraq increases our probability of another terrorist attack. 92% of the people in Iraq consider us occupiers rather than liberators.
 
 [00:28:39] Art Bell:  
 I wonder why Senator Kerry didn't bring that up.

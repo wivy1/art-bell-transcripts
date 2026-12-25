@@ -2831,7 +2831,7 @@ Really.
 Or for those who want to contribute online, they can go to my website at `pamreynolds.com`. Click on a message from Pam, and that will give you a link that'll take you directly to the contribution page.
 
 [02:36:47] Art Bell (recording):  
-Well, let me see. Do we have `PamReynolds.com` up there? No, we don't. Angio. Well, we do have angiogram image, letter document.
+Well, let me see. Do we have `pamreynolds.com` up there? No, we don't. Angio. Well, we do have angiogram image, letter document.
 
 [02:36:58] Pamela Reynolds (recording):  
 Mm-hmm.
@@ -2846,7 +2846,7 @@ That's an article that was written by an independent NDE.
 Oh my God, Pam!
 
 [02:37:11] Pamela Reynolds (recording):  
-My website is `PamReynolds.com`.
+My website is `pamreynolds.com`.
 
 [02:37:14] Art Bell (recording):  
 Pam, I'm looking at the angiogram. I should have done this. Oh my God, that was it, huh?
@@ -2933,7 +2933,7 @@ Yeah, you want to. You probably want a title that pretty much says what happened
 Mm-hmm.
 
 [02:40:02] Art Bell (recording):  
-Okay, Keith, are you listening? `Pamreynolds.com`. If you'd get that link up, please. Okay, to the phones very quickly. Wildcard line, you're on the air with Pam Reynolds. Hi.
+Okay, Keith, are you listening? `pamreynolds.com`. If you'd get that link up, please. Okay, to the phones very quickly. Wildcard line, you're on the air with Pam Reynolds. Hi.
 
 [02:40:13] Caller 5 (Stephanie) (recording):  
 Hello. Hello. Hi.

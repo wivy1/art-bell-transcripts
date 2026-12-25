@@ -2039,7 +2039,7 @@ You go to my website, click on DVDs. It'll take you. Actually, go to `www.nemose
 All right.
 
 [02:18:33] Stephan A. Schwartz:  
-`Nemoseen.com`, N-E-M-O-S-E-E-N dot com. That's the company that does the distribution, and all the stuff is there. I don't need to say more.
+`nemoseen.com`, N-E-M-O-S-E-E-N dot com. That's the company that does the distribution, and all the stuff is there. I don't need to say more.
 
 [02:18:43] Art Bell:  
 All right, all right. That's wonderful. I wish you luck on all of that. And just one more item before we go to the phones, and that is Lucifer.
@@ -2390,7 +2390,7 @@ Yeah, I was listening to it. Then he was-he was talking about being in Vegas whe
 And so,
 
 [02:40:41] Caller 19:  
-So I sent her up to Alaska, and I wanted her to cover the ground so high above Alaska, and when she spotted something that looked a little strange, to tell me about it. Well, she came up with what I was thinking of, what I was thinking about, and that was HAARP. So I told her to come down to the side of HAARP, you know, outside the fence, describe it, and she described it a hundred percent.
+So I sent her up to Alaska, and I wanted her to cover the ground so high above Alaska, and when she spotted something that looked a little strange, to tell me about it. Well, she came up with what I was thinking of, what I was thinking about, and that was HAARP. So I told her to come down to the side of HAARP, you know, outside the fence, describe it, and she described it 100%.
 
 [02:41:06] Art Bell:  
 So you're saying remote viewing. So you've tested remote viewing. I wonder how many. I guess there are a lot of people who have followed that course, huh, Stephan? I mean, trying to prove it.

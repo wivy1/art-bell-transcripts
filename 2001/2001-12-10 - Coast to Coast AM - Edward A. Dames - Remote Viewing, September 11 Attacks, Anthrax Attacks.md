@@ -452,7 +452,7 @@ Welcome to the program.
 Thank you, but Dr. Doom at your service again.
 
 [01:10:41] Art Bell:  
-Yeah, you didn't stick your neck out on this. It's simply the way it goes when you do a professional remote viewing job, and you really make it a project. You get it. You claim a hundred percent of the time, right?
+Yeah, you didn't stick your neck out on this. It's simply the way it goes when you do a professional remote viewing job, and you really make it a project. You get it. You claim 100% of the time, right?
 
 [01:10:58] Edward A. Dames:  
 That's correct. When it's done as a group, Art, and again, this is a very exotic, cutting edge. It's probably still ahead of its time technology. This animal called remote viewing, but when it's done professionally, it's as professional as any other vocation. Airline pilot driver training teacher, whatever.

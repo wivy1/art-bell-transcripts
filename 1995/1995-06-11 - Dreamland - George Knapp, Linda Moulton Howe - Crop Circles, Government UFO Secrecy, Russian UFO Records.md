@@ -446,7 +446,7 @@ There was a sixty-minute story about the monkey house thing in Reston, Virginia.
 Yeah.
 
 [00:41:17] Art Bell:  
-They had what they thought was airborne, human-killing Ebola virus out in Reston, Virginia. They didn't tell the public one damn word. I mean, this is something that could have conceivably spread across and killed everybody, or 90 percent of the people in this country, had it been real, and it almost was. And they didn't say one word. And and if there is a matter of national security, national health, national concern, I can't think of a bigger one than that. And they didn't tell us until long after the events.
+They had what they thought was airborne, human-killing Ebola virus out in Reston, Virginia. They didn't tell the public one damn word. I mean, this is something that could have conceivably spread across and killed everybody, or 90% of the people in this country, had it been real, and it almost was. And they didn't say one word. And and if there is a matter of national security, national health, national concern, I can't think of a bigger one than that. And they didn't tell us until long after the events.
 
 [00:41:57] George Knapp:  
 Well, it's a military mentality that's, you know, been perpetuated since the beginning of the Cold War, maybe even before that. They regard us as not needing to know, and and it's manifested itself in a lot of different ways over the years.

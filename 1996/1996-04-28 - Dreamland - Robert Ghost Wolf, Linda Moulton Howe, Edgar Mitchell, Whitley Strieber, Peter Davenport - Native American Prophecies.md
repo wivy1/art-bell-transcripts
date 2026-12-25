@@ -221,7 +221,7 @@ That was eight days ago.
 Oh my! Well, it's hot. We'll have you on as a guest in the meantime. give us the phone number for the reporting center, if you would.
 
 [00:22:32] Peter Davenport:  
-It is area code two zero six seven two two three thousand, and people can get our email address by going through your website.
+It is area code 206-722-3000, and people can get our email address by going through your website.
 
 [00:22:40] Art Bell:  
 All right, it's up. It seems like everything's on my website. All right, 206-722-3000, right?
@@ -665,7 +665,7 @@ How do people get hold of you, by the way? And I'd like to give you an opportuni
 Well, we just went up on the net, so they can get us at RyanNet r y a n n e t dot com slash Wolf Lodge. Huh?
 
 [01:11:49] Robert Ghost Wolf:  
-Or they can call us at three six zero three seven six six zero eight one.
+Or they can call us at 360-376-6081.
 
 [01:11:58] Art Bell:  
 I'm sorry, give it again, please.
@@ -677,7 +677,7 @@ I'm sorry, give it again, please.
 Yes
 
 [01:12:00] Robert Ghost Wolf:  
-Three seven six six zero eight one.
+376-6081.
 
 [01:12:04] Art Bell:  
 What will people get at that number?
@@ -743,7 +743,7 @@ There's also an antidote for every poison within 20 feet of whatever that poison
 All right. Well then, Robert, for me that would mean I'm going to have to learn to eat rabbits in quick, because that's what we've got here-lots of them. This is Dreamland. I'm Art Bell. We'll be right back.
 
 [01:15:14] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222, or the wildcard line at area code 702-727-1295. Seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222, or the wildcard line at area code 702-727-1295. 727-1295 in the seven zero two area code. Now again, here's Art Bell.
 
 [01:16:04] Art Bell:  
 Boy, the news from Australia ought to be causing the back of your hair to kind of curl up a little bit on the back of your neck. There, what they're referring to now is a massacre in Australia. Thirty two dead, one gunman who went crazy. I want to remind everybody, as we quicken, that our newsletter is is on deadline. If you would like our newsletter, is it not time that you took the plunge? The Portland book signing, the Roswell artifact, a comprehensive and fascinating article on crop circles with eleven beautiful full-color crop circle photographs, and so much more. The way to get our newsletter is simply to call 1-800-917-4278, and the deadline is literally tonight. By the time the sun is up in the morning, it'll be too late. But if you want this issue, I would begin now. In the following issue, the alleged pieces of Roswell debris will also be depicted. 1-800-917-4278. Right now, if you'd like our newsletter, Also, would like to welcome KLDI in Laramie, Wyoming, 1210 on the dial in Laramie. Welcome to the program. Good to have you on the network as we continue to grow. I would like to be able to tell you that I know where this is. Maybe some of you can help me out. And Robert, I want you to listen to this. Linda Moulton Howe, for a number of weeks now, has been reporting on a creature called the goat sucker, or La Chupacabra, I believe it is. But I just got this fax, and maybe we can work it in. Dear Art, the goat sucker struck West Bexar County, B E X A R County, last night and mutilated nine goats. Three goats are also missing. One goat survived the attack with wounds and scratches. The news team also interviewed an eyewitness from an attack earlier this year. The creature described as having wings and an alien head. Contact Channel Twelve K S A T Television for more information. Well, I would if I knew where they were. But Robert, what do you know about these? We keep getting reports on these creatures. They're there, alien creatures. More and more of them. It began in Puerto Rico and it is spreading. What's going on?
@@ -1251,7 +1251,7 @@ I'm not that familiar to speak as a as an expert on the Omac tribe. I only know 
 All right. What about the time that you will be in St. Louis? I'm
 
 [01:45:44] Robert Ghost Wolf:  
-I'm going to be in St. Louis between May 16th and May 19th. There's a phone number for that, which is six one eight two five eight one six one two. And then I'm going to be in Wichita, Kansas, between the 24th and the 26th, which is three one six four five nine six two three five. And we can go into a lot of detail on that. I even have different artifacts you can look at. That you can, you know, when you come from Missouri, you want to put your hand on it and see it, so that it's not just words.
+I'm going to be in St. Louis between May 16th and May 19th. There's a phone number for that, which is 618-258-1612. And then I'm going to be in Wichita, Kansas, between the 24th and the 26th, which is 316-459-6235. And we can go into a lot of detail on that. I even have different artifacts you can look at. That you can, you know, when you come from Missouri, you want to put your hand on it and see it, so that it's not just words.
 
 [01:46:15] Art Bell:  
 Indeed. West of the Rockies, you're on the air with Robert Ghost Wolf. Hello. Hello. Going once, going. Hello.

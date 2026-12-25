@@ -514,7 +514,7 @@ Yeah, I didn't feel it.
 They get a lot of them there, but I'm telling you, if you look at the number of quakes in these two states, something is really, really, really moving around down there.
 
 [00:40:26] Caller 7 (Olin):  
-Well, I just heard on the radio news today that the moon is in an elliptical orbit, and it's going to be twenty percent brighter. And yeah,
+Well, I just heard on the radio news today that the moon is in an elliptical orbit, and it's going to be 20% brighter. And yeah,
 
 [00:40:35] Art Bell:  
 That's right. That's right. That's what Jim Berkland also said. Another factor that weighs heavily on the probability of an earthquake. And by the way, the moon I think is full tonight and tomorrow. It's a, it's doing a lot of tugging right now.
@@ -579,7 +579,7 @@ From growing up around airports, watching air traffic, and of course we're refer
 No, okay, right.
 
 [00:53:05] William Thomas:  
-At high altitude and super cold temperatures, NASA, NOAA, again tell us, 76 below freezing Fahrenheit, and very high humidity, plus 70 percent or higher humidity. So we're talking 32,000 feet and higher, according to the U.S. Air Force, on average. The very hot, moist engine exhaust coming from aircraft flash freezes, if you like, condenses very quickly in that super cold air into a characteristic pencil-thin trail. Again, that we're all used to that fades very quickly, like the wake behind a boat.
+At high altitude and super cold temperatures, NASA, NOAA, again tell us, 76 below freezing Fahrenheit, and very high humidity, plus 70% or higher humidity. So we're talking 32,000 feet and higher, according to the U.S. Air Force, on average. The very hot, moist engine exhaust coming from aircraft flash freezes, if you like, condenses very quickly in that super cold air into a characteristic pencil-thin trail. Again, that we're all used to that fades very quickly, like the wake behind a boat.
 
 [00:53:46] Art Bell:  
 Now there can be some certain weather conditions that will cause contrail to linger longer than it would normally, right?
@@ -2163,7 +2163,7 @@ Thank you, Art.
 All right, lots of people obviously want to speak to you. Is there a way to contact you, William? Do you have website information, email information, what have you?
 
 [02:30:38] William Thomas:  
-Yes, thank you. The quickest way, of course, people can link to me through your website. They can also go to Lifeboat News, one word, `LifeboatNews.com`, and link to me that way. They will find my email address throughout my website. It is, I'll take a deep breath.
+Yes, thank you. The quickest way, of course, people can link to me through your website. They can also go to Lifeboat News, one word, `lifeboatnews.com`, and link to me that way. They will find my email address throughout my website. It is, I'll take a deep breath.
 
 [02:30:58] Art Bell:  
 Sure.

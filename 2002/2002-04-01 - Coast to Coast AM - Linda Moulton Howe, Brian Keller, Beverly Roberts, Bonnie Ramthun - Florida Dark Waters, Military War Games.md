@@ -98,7 +98,7 @@ That's right, and I would like to share with Coast listeners a historic referenc
 So, in other words, you talked to her. She was actually she was in the lab examining this water as you talked to her?
 
 [00:25:22] Linda Moulton Howe:  
-That's right. And she was writing a report that will be put up at their website by tomorrow morning, and everybody can check out these websites also at `EarthFiles.com`. But right now, you're going to hear exactly as we started, and I said to her, "How many samples would you say that you have in your lab right now that you've analyzed from these dark waters?" Here is Beverly Roberts.
+That's right. And she was writing a report that will be put up at their website by tomorrow morning, and everybody can check out these websites also at `earthfiles.com`. But right now, you're going to hear exactly as we started, and I said to her, "How many samples would you say that you have in your lab right now that you've analyzed from these dark waters?" Here is Beverly Roberts.
 
 [00:25:50] Art Bell:  
 Should be interesting.
@@ -173,7 +173,7 @@ Yes, and Larsen B disintegrated. The scientific world was expecting that there w
 A lot of stories on that I've seen.
 
 [00:34:10] Linda Moulton Howe:  
-Yeah, and I have just done a big report at `EarthFiles.com` in the environment section, and it is so bad now in the on the East Coast that up in the Cannonsville Reservoir of the Delaware River watershed,
+Yeah, and I have just done a big report at `earthfiles.com` in the environment section, and it is so bad now in the on the East Coast that up in the Cannonsville Reservoir of the Delaware River watershed,
 
 [00:34:26] Art Bell:  
 Right.

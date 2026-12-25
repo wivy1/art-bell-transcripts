@@ -283,7 +283,7 @@ I don't know, Art. He hasn't talked about that. I'd like to get through to him t
 That's absolutely correct, and the ozone hole is presently about twice the size of Europe, is the latest report. Now, I don't know whether we did it. I don't say that. I just say it is. It is a fact. Whoever did it, a volcano or whoever, it is real, and even Bill, I'm sure, would not deny that. The the NASA measurements have been very specific.
 
 [00:28:59] Caller 4:  
-Well, I'd like to get him to talk about it. And another thing, just let me say that on the endangered species, you know, we think that this is something that is just occurring in our lifetimes and in the 20th century. But since the Earth began, like 400 million years ago, 99 percent of all of the animals that have ever lived are now extinct. So you know, I mean, we're so egotistical as human beings, we think that this is just something we have to look at the big picture. And I'm kind of tired of all these eco freaks, you know.
+Well, I'd like to get him to talk about it. And another thing, just let me say that on the endangered species, you know, we think that this is something that is just occurring in our lifetimes and in the 20th century. But since the Earth began, like 400 million years ago, 99% of all of the animals that have ever lived are now extinct. So you know, I mean, we're so egotistical as human beings, we think that this is just something we have to look at the big picture. And I'm kind of tired of all these eco freaks, you know.
 
 [00:29:30] Art Bell:  
 Well, there is one one thing to bear in mind.

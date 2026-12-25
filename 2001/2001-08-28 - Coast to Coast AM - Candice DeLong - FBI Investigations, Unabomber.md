@@ -827,7 +827,7 @@ Yes.
 Okay. Why? Let's see. Twenty years. Let's see. You would have been then one of the first women FBI agents, period. Wouldn't you?
 
 [00:45:46] Candice DeLong:  
-Well, the first women came in in 1972. They admitted just one, and she was admitted a few hours after Hoover's soul ascended into heaven, assuming that's where it went. And then they just, it was just a trickle of women. One, and then two, and then three. And when I came in in 1980, there was only about four percent of the workforce was female, and that's where I was.
+Well, the first women came in in 1972. They admitted just one, and she was admitted a few hours after Hoover's soul ascended into heaven, assuming that's where it went. And then they just, it was just a trickle of women. One, and then two, and then three. And when I came in in 1980, there was only about 4% of the workforce was female, and that's where I was.
 
 [00:46:09] Art Bell:  
 Do you think J. Edgar Hoover went to heaven?
@@ -2813,7 +2813,7 @@ What is your position on the drug war, Candice? If you were the drug czar, you'v
 No. And I do have a. I do. I have a very strong statement about that in my book. However, my feelings about. I used to be of the feeling. Come on, let's start locking up the users again. Well, there aren't enough prisons. We'd have to build so many more. And I mean, we have to stop the demand for drugs. And I think probably the only way to do that is in increased education and starting it in kindergarten.
 
 [02:46:12] Art Bell:  
-About 60 percent of the incarcerated now, I understand, which top a million easily, going toward two million, I think.
+About 60% of the incarcerated now, I understand, which top a million easily, going toward two million, I think.
 
 [02:46:20] Candice DeLong:  
 Right. Right.

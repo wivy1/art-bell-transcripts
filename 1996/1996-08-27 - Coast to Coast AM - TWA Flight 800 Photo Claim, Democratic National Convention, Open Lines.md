@@ -430,7 +430,7 @@ Well, I was in Europe in Russia while the Republicans had their convention, so I
 No, indeed. We only get ABC, but there was very little about the Republican convention on the news. Really? Really. And when we tried to watch the convention itself, we got to see Peter Jennings and the whole cast of ABC a whole lot more than we got to see any of the politicians.
 
 [01:00:50] Art Bell:  
-Well, at least at least with the Republicans, there was a little bit of the unknown. I mean, we had just found out who was going to be the vice presidential candidate. It's not like we don't know who the candidates are for the Democrats, right? Right. So there was little, little tension there. We got find out about the fifteen percent tax cut that Bob Dole wanted to give. We're not getting much new from the president, though. Maybe Thursday night will change all of that. So so far, if the Republican convention was boring, this one is.
+Well, at least at least with the Republicans, there was a little bit of the unknown. I mean, we had just found out who was going to be the vice presidential candidate. It's not like we don't know who the candidates are for the Democrats, right? Right. So there was little, little tension there. We got find out about the 15% tax cut that Bob Dole wanted to give. We're not getting much new from the president, though. Maybe Thursday night will change all of that. So so far, if the Republican convention was boring, this one is.
 
 [01:01:22] Caller 13 (Marion):  
 Republican convention was
@@ -853,7 +853,7 @@ Well, no more than Mr. Clinton. I actually see both of them morphing as needed t
 Well, that's true. Both will do or say anything to get elected, and that's about the truth. But Clinton said he's going to put people first back in his election campaign. Now you hear Bob Dole say we're going to put the American people first. He's stealing all his ideas, and as you say, they're morphing.
 
 [01:23:09] Art Bell:  
-Well, yes. On that one point, we can agree, and I do agree. Of course, they're doing that. Bob Dole is doing it. He's picked out certain things that he thinks will resonate with the American people, offering the candy of a fifteen percent tax cut. Has in the process of necessity had to become sort of a supply side philosopher. So I so I agree. He's morphed, and so is Clinton. Politicians morph-that's what they do.
+Well, yes. On that one point, we can agree, and I do agree. Of course, they're doing that. Bob Dole is doing it. He's picked out certain things that he thinks will resonate with the American people, offering the candy of a 15% tax cut. Has in the process of necessity had to become sort of a supply side philosopher. So I so I agree. He's morphed, and so is Clinton. Politicians morph-that's what they do.
 
 [01:24:48] Art Bell:  
 This is so politically incorrect.
@@ -1564,7 +1564,7 @@ Well, I appreciate your theory, and I, you know, this may end up to be one of th
 Yes, sir.
 
 [02:14:03] Art Bell:  
-I appreciate the call. You know, maybe we're never going to know. They've got in excess now of 60 percent of that airplane up, and they don't have the slightest idea what took it down. First, they say they've got PETN traces. Then they say no troop carriers, which this plane did serve as one. That would be the reason for the traces. Then I hear about nitroglycerin. Then I hear about heart medicine, and so they have no real definitive answer yet. That makes a photograph like the one on the web page. I think very important. You cannot. You can argue about what it is, but you can't argue that something is definitely there, and you can't argue about the timing and the location. So that makes it pretty important, and I think the FBI believes that as well. East of the Rockies, you're on the air. Hi.
+I appreciate the call. You know, maybe we're never going to know. They've got in excess now of 60% of that airplane up, and they don't have the slightest idea what took it down. First, they say they've got PETN traces. Then they say no troop carriers, which this plane did serve as one. That would be the reason for the traces. Then I hear about nitroglycerin. Then I hear about heart medicine, and so they have no real definitive answer yet. That makes a photograph like the one on the web page. I think very important. You cannot. You can argue about what it is, but you can't argue that something is definitely there, and you can't argue about the timing and the location. So that makes it pretty important, and I think the FBI believes that as well. East of the Rockies, you're on the air. Hi.
 
 [02:15:01] Caller 33:  
 How you doing?

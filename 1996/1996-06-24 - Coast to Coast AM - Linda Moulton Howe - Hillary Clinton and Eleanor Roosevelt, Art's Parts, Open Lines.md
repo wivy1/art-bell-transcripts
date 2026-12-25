@@ -281,7 +281,7 @@ Well, it's nice talking to you, Art.
 [00:32:16] Art Bell:  
 All right, take care. Thank you.
 
-Art, I have had a chance to listen to your show a few times. Really enjoy it. I'm sure you've heard reports of this. Just wondering what your thoughts are. That about eighty percent of the domesticated honeybees have died, and all, basically all of the wild honeybees have died. This will do terrible destruction to the food here in America, food supply. Why aren't we hearing more about it? Possible government trying to stop panic over the food supply. Also, a quick theory as to why it happened. Maybe the government was attempting to deal with the Africanized honeybee problem, and something went wrong. Could it be?
+Art, I have had a chance to listen to your show a few times. Really enjoy it. I'm sure you've heard reports of this. Just wondering what your thoughts are. That about 80% of the domesticated honeybees have died, and all, basically all of the wild honeybees have died. This will do terrible destruction to the food here in America, food supply. Why aren't we hearing more about it? Possible government trying to stop panic over the food supply. Also, a quick theory as to why it happened. Maybe the government was attempting to deal with the Africanized honeybee problem, and something went wrong. Could it be?
 
 From Dave, I don't know, Dave. I believe those stats, though, are about correct regarding the honeybees.
 
@@ -2482,7 +2482,7 @@ Just say no. Just don't even have the thing.
 [02:06:23] Art Bell:  
 Well, it depends on how you use it. You can abuse it. It's like anything else. We were talking about that earlier. You can abuse TV. You can be a junkie. You can get to the point where you must have it. Now I use television, and there are certain programs that I watch, news, information-type programs. Other than that, and an occasional movie, because I am a movie buff, I leave regular fare alone.
 
-You know what I've been watching? I'll tell you what I've been watching lately. The only TV show that I ever really-well, I can't say it's the only one I liked. In fact, we ought to talk about this sometime. I'm watching Hill Street Blues on a channel called TV Land, and they run Hill Street every day. God, that was a good show. Boy, that was good TV. Hill Street was a superb television show. I would say right up there in the top one percent.
+You know what I've been watching? I'll tell you what I've been watching lately. The only TV show that I ever really-well, I can't say it's the only one I liked. In fact, we ought to talk about this sometime. I'm watching Hill Street Blues on a channel called TV Land, and they run Hill Street every day. God, that was a good show. Boy, that was good TV. Hill Street was a superb television show. I would say right up there in the top 1%.
 
 West of the Rockies, you're on the air.
 

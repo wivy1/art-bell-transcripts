@@ -703,7 +703,7 @@ Yes.
 Oh.
 
 [00:41:42] Richard C. Hoagland:  
-See, this is where the rubber meets the road. This is why Tom is on the show tonight because what Tom's going to talk about is the engineering, literally, of reality, using this hyperdimensional physics and the fact that there's an in crowd and an out crowd, and the in crowd is knowing it and using it, and the out crowd doesn't know it even exists, and the problem is the out crowd is in control of our public policy, like trying to keep our satellites in orbit in November when the Leonid meteor shower is going to smash about 20 percent of them. According to NORAD.
+See, this is where the rubber meets the road. This is why Tom is on the show tonight because what Tom's going to talk about is the engineering, literally, of reality, using this hyperdimensional physics and the fact that there's an in crowd and an out crowd, and the in crowd is knowing it and using it, and the out crowd doesn't know it even exists, and the problem is the out crowd is in control of our public policy, like trying to keep our satellites in orbit in November when the Leonid meteor shower is going to smash about 20% of them. According to NORAD.
 
 [00:42:12] Art Bell:  
 That's really important. Tom, being a nuclear engineer, though it's not exactly your field, if Richard is right about what we've discussed thus far, could they be wrong about this comet missing us by that amount? Would you agree with that?

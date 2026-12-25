@@ -1768,7 +1768,7 @@ Well, anyway, it bolted and it ran like a rabbit, about four feet tall, and it h
 What a world, eh? Okay, that's a Canadian thing. I think sometimes that's how it begins with them. They're born. The first thing they ever hear is " He's alive," eh? They are quite a breed up there. Let's go to. It looks like North Carolina. Hello, on the phone.
 
 [01:54:35] Caller 23:  
-From the high mountains of Madison County, North Carolina, I bid you greetings, Mister Art Bell. I've been listening to you since nineteen ninety-five.
+From the high mountains of Madison County, North Carolina, I bid you greetings, Mister Art Bell. I've been listening to you since 1995.
 
 [01:54:42] Art Bell:  
 Oh, that's a way to do it.

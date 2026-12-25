@@ -2256,7 +2256,7 @@ Okay, good.
 And there's a link to `Amazon.com`, and you can get it there. Barnes and Noble, Borders, it's still nationwide at all the major.
 
 [02:30:37] Art Bell:  
-I know, but boy, when you get it in Amazon, they give you a thirty percent off.
+I know, but boy, when you get it in Amazon, they give you a 30% off.
 
 [02:30:41] Albert Taylor:  
 That's true, and you know, Art. The thing about it, and I really like to add this, is it's not about book sales to me because my book is also in the New York Library, the LA Library. So you don't have to buy my book; you can go check it out for free. I'm really interested about getting this information out there for people to use it.

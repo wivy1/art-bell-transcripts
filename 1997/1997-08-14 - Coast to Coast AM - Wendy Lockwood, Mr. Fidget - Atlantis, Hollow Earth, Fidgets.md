@@ -3000,7 +3000,7 @@ Now, actual time travel, I don't have a clue.
 Okay.
 
 [02:36:17] Mr. Fidget:  
-I've never left and gone back a year or forward a year, but I have had instances. Oh, yeah. Well, this will be fun. I was issued a ticket by some security officers a couple weeks ago. Actually, two months. It was on the 24th of January, and these guys violated my federal civil rights, and I've got some lawsuit stuff going with that. And I'm not going to mention the business or anything, but the long and short of it is, the security guard that wrote me out the ticket was so confused at the time. There were five date locations on the tickets he gave me, and four of them said six two four seven with a line through it zero nineteen seventy. The only date on the whole ticket that had the accurate date was the court date, which was nineteen ninety seven. I showed up Santa Cruz Municipal Court.
+I've never left and gone back a year or forward a year, but I have had instances. Oh, yeah. Well, this will be fun. I was issued a ticket by some security officers a couple weeks ago. Actually, two months. It was on the 24th of January, and these guys violated my federal civil rights, and I've got some lawsuit stuff going with that. And I'm not going to mention the business or anything, but the long and short of it is, the security guard that wrote me out the ticket was so confused at the time. There were five date locations on the tickets he gave me, and four of them said six two four seven with a line through it zero nineteen seventy. The only date on the whole ticket that had the accurate date was the court date, which was 1997. I showed up Santa Cruz Municipal Court.
 
 [02:37:03] Caller 20:  
 Oh, what?

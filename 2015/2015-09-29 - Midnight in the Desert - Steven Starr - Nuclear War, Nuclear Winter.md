@@ -242,7 +242,7 @@ You if you know about World War One, they're still digging up artillery shells t
 Yes. All right. So we have hydrogen bombs now, and these are the ones. Well, for example, like the B eighty-three, right? That would be a hydrogen bomb with yields up to what one point three million tons.
 
 [00:34:12] Steven Starr:  
-Yes. You know the design of nuclear weapons. So the first, the difference between the atomic bomb, then they came up with a hydrogen bomb, and that and the first hydrogen bombs were enormous, and they stayed that way for a long time. And the nineteen eighties and nineties, they actually started making them smaller and explosive power, but this was primarily because they were able to put them on the top of ballistic missiles, and they came up with multiple independently targeted reentry vehicles. So you can put say ten warheads on one missile.
+Yes. You know the design of nuclear weapons. So the first, the difference between the atomic bomb, then they came up with a hydrogen bomb, and that and the first hydrogen bombs were enormous, and they stayed that way for a long time. And the 1980s and '90s, they actually started making them smaller and explosive power, but this was primarily because they were able to put them on the top of ballistic missiles, and they came up with multiple independently targeted reentry vehicles. So you can put say ten warheads on one missile.
 
 [00:34:44] Art Bell:  
 Great,
@@ -1238,7 +1238,7 @@ Very quickly,
 Very informative. By the way, thank you. Yeah, I just wanted to say, with I assume that all of these generals and such, and all of these government aides that are all in charge of this nuclear football and all this nuclear ordinance, I would assume generally that they're part of the old guard from the fifty, sixty, seventies, and so I wanted to ask: with spending over a trillion dollars to redo the nuclear arsenal, is this one of the biggest retirement sort of pension scandals we've ever seen since the F twenty two scandal with Lockheed Martin, professor.
 
 [02:26:27] Steven Starr:  
-Well, I think that's an interesting way to look at it, you know. But the point is that it's a you know Eisenhower warned about the military industrial complex back in the nineteen fifties. He
+Well, I think that's an interesting way to look at it, you know. But the point is that it's a you know Eisenhower warned about the military industrial complex back in the 1950s. He
 
 [02:26:38] Art Bell:  
 Sure did,

@@ -131,7 +131,7 @@ And co-investigators Robert King Herrera, Adamson, Stringer, Yang, as well as Jo
 What were they ostensibly trying to do? I mean, surely they were not trying to create something horrible, even if it ended up that way. the The purpose of their research, stated at least, must have been something positive.
 
 [00:13:12] Leonard G. Horowitz:  
-Yes, indeed. I would say that ninety eight percent of the people, in fact, even Dr. Robert Galer, had an interesting story about him. But what gets him off the hook is that he published. He left a paper trail, and in his wildest nightmares or imagination, he probably wouldn't have published any at all thought that it would have gotten out accidentally or by intent. But what they were doing, they were under four different types of contracts. The first, as I mentioned, was Department of Defense biological weapons development. They believed that the Russians were going to get ahead of us, and for national security reasons, they developed these types of viruses for germ warfare.
+Yes, indeed. I would say that 98% of the people, in fact, even Dr. Robert Galer, had an interesting story about him. But what gets him off the hook is that he published. He left a paper trail, and in his wildest nightmares or imagination, he probably wouldn't have published any at all thought that it would have gotten out accidentally or by intent. But what they were doing, they were under four different types of contracts. The first, as I mentioned, was Department of Defense biological weapons development. They believed that the Russians were going to get ahead of us, and for national security reasons, they developed these types of viruses for germ warfare.
 
 [00:13:47] Art Bell:  
 Can't have an AIDS gap, huh?

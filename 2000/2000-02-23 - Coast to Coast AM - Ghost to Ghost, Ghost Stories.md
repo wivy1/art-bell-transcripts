@@ -475,7 +475,7 @@ Hey, we're listening to KOMO
 KOMO. KOMO, yes, indeed, fifty thousand watts, right in the middle of the AM dial on one thousand.
 
 [00:45:34] Caller 4 (Letty):  
-That's right. Hey, had a story for you. My father was a victim of a homicide back in nineteen seventy-six. I was nine years old.
+That's right. Hey, had a story for you. My father was a victim of a homicide back in 1976. I was nine years old.
 
 [00:45:43] Art Bell:  
 Right.

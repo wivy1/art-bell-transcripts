@@ -727,7 +727,7 @@ Sure.
 So we have to qualify the search term. Our intent must be: what do we mean by major? And major, we mean loss of life and/or destruction of property, heavy destruction of property. Once we qualify those search terms, we write these search terms down on a folder. We simply write the word down, and that's the same thing you would do if you were searching a database. You would go in from the general to the specific.
 
 [01:25:42] Art Bell:  
-Actually, if you go to the internet and say go to Yahoo or one of the big search engines and enter a word, it will give you a listing of responses in confidence levels. In other words, ninety-eight percent says this is your response, and then on down in probability from there. So kind of like that. In
+Actually, if you go to the internet and say go to Yahoo or one of the big search engines and enter a word, it will give you a listing of responses in confidence levels. In other words, 98% says this is your response, and then on down in probability from there. So kind of like that. In
 
 [01:26:03] Edward A. Dames:  
 A similar fashion, and remember the that started the the internet was started by in in the old days when when I was there was a Department of Defense tool. So way that it's set up now very much mirrors its original structure. You search from the general to the specific.
@@ -769,7 +769,7 @@ Oh, so you can really you can refine it. What a fascinating way to do so. All ri
 We just had yes, yes. We know some specific things that the next quake will will not be as large as the last big one. That's good news. Again, epicenter San Gabriel Mountains. Lots of damage in Malibu, and we do have a ballpark of time on the date, but I think I'll wait on that one. Or, I think I'd rather teach our students how to do that on the website.
 
 [01:31:05] Art Bell:  
-All right. All right. This may lead us in a direction that I think you want to go in. Let me read this to you, dear Art. I work for the largest grower, shipper of fresh vegetables, I believe, in the world, Dole Vegetables. Will Mr. Dames and his company be providing companies like mine on how we can make this impending situation any better? It seems that with the resources that companies such as Dole have, that we could help remedy or mitigate the pathogen problems somewhat. That's from Jen in Salinas, California. And it's a good question. All is not doom and gloom. A lot of people are going to die. You said 80 percent. Do you stand 80-85 percent? Do you stand by that?
+All right. All right. This may lead us in a direction that I think you want to go in. Let me read this to you, dear Art. I work for the largest grower, shipper of fresh vegetables, I believe, in the world, Dole Vegetables. Will Mr. Dames and his company be providing companies like mine on how we can make this impending situation any better? It seems that with the resources that companies such as Dole have, that we could help remedy or mitigate the pathogen problems somewhat. That's from Jen in Salinas, California. And it's a good question. All is not doom and gloom. A lot of people are going to die. You said 80%. Do you stand 80-85 percent? Do you stand by that?
 
 [01:31:57] Edward A. Dames:  
 In the in the lesser developed countries, African continent particularly, yes.

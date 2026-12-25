@@ -418,10 +418,10 @@ All right, we'll do that on a break.
 Sure.
 
 [00:53:57] Art Bell:  
-In the meantime, folks, what Doug is saying is that what we have been getting, since when would you estimate? Nineteen ninety,
+In the meantime, folks, what Doug is saying is that what we have been getting, since when would you estimate? 1990,
 
 [00:54:08] Doug Ruby:  
-The crop circle started and emerged in probably nineteen eighty nine. In nineteen ninety, it really busted loose with over a thousand. Around a thousand in nineteen ninety and ninety one. There is a little catch to that in that the English didn't really know how to count these things because every time there was what sort of call an add on. In other words, maybe another circle would appear the next day or in a week, and then maybe something else would appear, and they might add onto these things for four or five days. And so they would count each add on as a new crop circle. So the count is really not a definite one. It might have only been let's say there were 400. Okay. Okay.
+The crop circle started and emerged in probably 1989. In 1990, it really busted loose with over a thousand. Around a thousand in 1990 and '91. There is a little catch to that in that the English didn't really know how to count these things because every time there was what sort of call an add on. In other words, maybe another circle would appear the next day or in a week, and then maybe something else would appear, and they might add onto these things for four or five days. And so they would count each add on as a new crop circle. So the count is really not a definite one. It might have only been let's say there were 400. Okay. Okay.
 
 [00:54:51] Art Bell:  
 That's a lot.

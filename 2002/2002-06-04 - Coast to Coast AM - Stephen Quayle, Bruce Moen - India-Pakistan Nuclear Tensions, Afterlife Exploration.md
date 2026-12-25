@@ -1712,7 +1712,7 @@ And yes, some people some people who are stuck do get stuck in places that they 
 When you do your seminars, I suppose you get a disproportionate number of people who do want to talk to the dead, who do want to communicate with the dead, or they wouldn't come to your seminar. But yes, in the general population and the people listening to you tonight, which would number in the millions, what percentage do you think would say no, thank you?
 
 [02:19:09] Bruce Moen:  
-Oh, the I I I guess I would have to maybe pick the other side and say there are probably ten percent of the people listening, or maybe more, who would want to, and the others are divided amongst that's too dangerous, I can't go there, and
+Oh, the I I I guess I would have to maybe pick the other side and say there are probably 10% of the people listening, or maybe more, who would want to, and the others are divided amongst that's too dangerous, I can't go there, and
 
 [02:19:25] Art Bell:  
 All right,

@@ -97,7 +97,7 @@ They couldn't figure out. You know, they was up on the rooftops, thinking that p
 Well, well, okay. So, what was? When did this happen?
 
 [00:15:48] Caller 1:  
-Nineteen eighty, I think it was eighty one.
+1980, I think it was '81.
 
 [00:15:50] Art Bell:  
 Eighty one. All right. So, what did they finally conclude? There must have been an investigation after it doesn't rain rocks every day, right? So somebody must have investigated all this.

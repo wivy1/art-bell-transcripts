@@ -756,7 +756,7 @@ And so what you have is this structural that you have reinforced concrete, and t
 Right, but a lot of them also survived, and the reason for that is because they were blast windows. For what it's worth, out there, folks. All right, the F-16 pilot. Somebody supposedly, I guess Alex Jones supposedly interviewed a pilot who claimed that he shot down, or that he knew somebody. I'm sorry, he interviewed somebody who said he knew somebody who shot down, Flight 93. Is that correct?
 
 [01:47:06] Ben Chertoff:  
-That is, and you know, to Alex Jones's credit, he had a follow up article on this, and he wasn't sure if this was true, but it got repeated all over the internet. The first time it appeared was on the Alex Jones show with this retired Army colonel who said that he had met the guy who shot down Flight 93. And then eventually it came out on `LetsRoll911.org` that they named the pilot and they named him as Major Rick Gibney. And Rick Gibney is actually Lieutenant Colonel Rick Gibney, and he
+That is, and you know, to Alex Jones's credit, he had a follow up article on this, and he wasn't sure if this was true, but it got repeated all over the internet. The first time it appeared was on the Alex Jones show with this retired Army colonel who said that he had met the guy who shot down Flight 93. And then eventually it came out on `letsroll911.org` that they named the pilot and they named him as Major Rick Gibney. And Rick Gibney is actually Lieutenant Colonel Rick Gibney, and he
 
 [01:47:40] Art Bell:  
 Is not a major at all. Not a major, Colonel. Okay.
@@ -1218,7 +1218,7 @@ Yeah, exactly, and told him to change his story. But of course, he said to us, y
 All right, West of the Rockies, you're on the air with Ben Chertoff. Hi.
 
 [02:27:44] Caller 7:  
-Yeah. Hi, guys. A great show. I'm just wondering how do you get a plane, a full-size airliner, to go through a 16-foot hole in a Pentagon, without clipping a wing or dragging an engine into the surrounding lawns or knocking over lamp standards on the highway? It seems that the plane evaporated, and there were no wing damage or tail segments, or luggage or seating or anything visible, including on that website, `LetsRoll911.org`. It's very, very informative. I'm just wondering what you had to say about that.
+Yeah. Hi, guys. A great show. I'm just wondering how do you get a plane, a full-size airliner, to go through a 16-foot hole in a Pentagon, without clipping a wing or dragging an engine into the surrounding lawns or knocking over lamp standards on the highway? It seems that the plane evaporated, and there were no wing damage or tail segments, or luggage or seating or anything visible, including on that website, `letsroll911.org`. It's very, very informative. I'm just wondering what you had to say about that.
 
 [02:28:17] Ben Chertoff:  
 That the well, first of all, the 16-foot hole that's quoted all over, and it was also quoted in here in this.

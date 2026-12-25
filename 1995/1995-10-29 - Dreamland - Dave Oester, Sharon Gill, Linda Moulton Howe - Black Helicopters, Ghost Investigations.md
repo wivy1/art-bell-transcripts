@@ -418,7 +418,7 @@ Sometimes size like, like a size of a basketball or football.
 Ooh, that's really interesting.
 
 [00:30:01] Dave Oester:  
-And, and they're, they're not shapes like, like, like a human type shape. They're just they're I guess a better description like a basketball or football's in size. But you go all the way around them and you move away 12, 15 inches, it drops right down to essentially zero the background noise. And yet when you go right directly in center, it pops right up to you know 400, 500 percent increase.
+And, and they're, they're not shapes like, like, like a human type shape. They're just they're I guess a better description like a basketball or football's in size. But you go all the way around them and you move away 12, 15 inches, it drops right down to essentially zero the background noise. And yet when you go right directly in center, it pops right up to you know 400, 500% increase.
 
 [00:30:27] Art Bell:  
 Is there anything? I've heard many stories, of course. Of - I'll tell you what, we'll hold this for a break. But what I want to ask when I come back, you two, is about the reported chills or cold, even cold to the degree that somebody can see their breath. That kind of cold that goes along with the presence of whatever it is we're talking about here.

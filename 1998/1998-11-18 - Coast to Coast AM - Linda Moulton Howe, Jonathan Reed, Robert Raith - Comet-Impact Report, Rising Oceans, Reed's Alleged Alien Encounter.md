@@ -3423,7 +3423,7 @@ Yes, that's exactly why we're here. NASA formed the Near-Earth Object Program Of
 Is there anything out there that gives you any concern in terms of projection of orbits into the future, whether it's asteroid or comet?
 
 [04:27:23] Donald Yeomans (recording):  
-Well, we- every- on a daily basis we update all the orbits of the comets and asteroids that can get close to the Earth orbit and run them out for a hundred years. And at least for the objects that we know about, there is no concern whatever in the next hundred years. But of course, we only know 15 percent of the population, so that the discovery teams are working to discover the rest, and as soon as we do that, we'll have most of the population well in hand, and we can keep an eye on them.
+Well, we- every- on a daily basis we update all the orbits of the comets and asteroids that can get close to the Earth orbit and run them out for a hundred years. And at least for the objects that we know about, there is no concern whatever in the next hundred years. But of course, we only know 15% of the population, so that the discovery teams are working to discover the rest, and as soon as we do that, we'll have most of the population well in hand, and we can keep an eye on them.
 
 [04:27:57] Linda Moulton Howe (recording):  
 And that's the population of asteroids as well as comets. I guess the question is, are there or can there be surprises in terms of orbiting comets?
@@ -3513,7 +3513,7 @@ Absolutely nothing.
 One might say at least nothing out there in the solar system at this point. But we on the Earth are certainly causing enough problems, and I'm thinking of the sea level rise, global warming, and everything else.
 
 [04:43:45] Art Bell:  
-But again, it's worth noting, Linda. He did say we only know of 15 percent of the Earth crossers. So-
+But again, it's worth noting, Linda. He did say we only know of 15% of the Earth crossers. So-
 
 [04:43:51] Linda Moulton Howe:  
 That's right. And I, with Dr. Tagliaferri, I have talked with him about that, and he says that one of their plans is to mark, tag all of the possible asteroids that might be in any kind of orbit that could deflect toward the Earth, tag them in some way, and that this will become a time monitoring aspect of our Earth science, and then also they both have made the point that we never know what could be coming from the outer solar system in terms of rogue comets, as we know Hale-Bopp suddenly was upon us.

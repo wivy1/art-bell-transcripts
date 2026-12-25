@@ -624,7 +624,7 @@ Yeah, we are absolutely right. That it seems to me that some people, most of peo
 But will they come back around on their own? We get reports, Luba, that now in Russia, the mafia controls much of what goes on. So much so the police cannot begin to control it.
 
 [01:06:05] Luba Brezhneva:  
-You know, mafia right now, mafia is just only 10 percent of the corrupt people. So it's not big deal. It seems to me that the corruption, Russian corruption, is much more dangerous than mafia. It will be very easy to, you know, to I don't know to make in the order the situation with mafia. But the corrupt people who in who is in charge right right now are much more dangerous than mafia. Mafia was everywhere in the and the and all this time in Italy and even in America,
+You know, mafia right now, mafia is just only 10% of the corrupt people. So it's not big deal. It seems to me that the corruption, Russian corruption, is much more dangerous than mafia. It will be very easy to, you know, to I don't know to make in the order the situation with mafia. But the corrupt people who in who is in charge right right now are much more dangerous than mafia. Mafia was everywhere in the and the and all this time in Italy and even in America,
 
 [01:06:46] Art Bell:  
 That is true. West of the Rockies, you're on the air with Luba Brezhnev. Good evening or morning from the Inland Empire of KGA.

@@ -254,7 +254,7 @@ It was Fort Riley, Kansas.
 And the date?
 
 [00:29:23] Philip J. Corso:  
-Nineteen forty-seven.
+1947.
 
 [00:29:26] Art Bell:  
 How?

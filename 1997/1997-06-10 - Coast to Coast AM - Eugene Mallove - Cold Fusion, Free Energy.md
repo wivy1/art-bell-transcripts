@@ -1235,7 +1235,7 @@ Right.
 So, in some sense, that might not be true. But certainly, we all have to agree: as the population of the Earth expands, we cannot realistically continue to burn fossil fuels. You can just see it in the cities. Numerous tens of thousands of deaths every year occur. We believe due to small particulates in the atmosphere.
 
 [02:12:34] Art Bell:  
-Oh, look, there's no question about. I was in Bangkok a couple of years ago. Yeah. If you think our air pollution is bad, try Bangkok for a day. And about forty percent or more of the traffic cops have fatal lung disease. Wow. So I don't believe it anymore. Well, you can believe it. It's true. Wildcard line, you're on the air with Dr. Eugene Mallove. Hi.
+Oh, look, there's no question about. I was in Bangkok a couple of years ago. Yeah. If you think our air pollution is bad, try Bangkok for a day. And about 40% or more of the traffic cops have fatal lung disease. Wow. So I don't believe it anymore. Well, you can believe it. It's true. Wildcard line, you're on the air with Dr. Eugene Mallove. Hi.
 
 [02:12:58] Caller 8 (Ethan):  
 Yes, Ethan, San Diego. Yeah, I just call about the. I sent a paper about the reverse concept of gravity. No push, but a pull. Basically, gravity be created by every other mass on any two masses, rather than the two masses creating a force that curves around and comes back with a stronger force. So, space wouldn't be just a big vacuum where the universe wouldn't be; it'd be huge masses of forces.

@@ -2252,7 +2252,7 @@ No, no.
 David Jacobs is a UFO investigator.
 
 [02:40:39] Art Bell:  
-Yeah, he's a UFO investigator whose position is that everybody out there probably ought to take a step back and not be damn sure that these visitors have our best interests in mind. You know, he takes the very, I think, reasonable position that it's their best interests, and that their best interests may not coincide with our best interests. In other words, they may not be the warm, friendly folk that a lot of people hope and believe they are. And I give it a 50 percent possibility, at least.
+Yeah, he's a UFO investigator whose position is that everybody out there probably ought to take a step back and not be damn sure that these visitors have our best interests in mind. You know, he takes the very, I think, reasonable position that it's their best interests, and that their best interests may not coincide with our best interests. In other words, they may not be the warm, friendly folk that a lot of people hope and believe they are. And I give it a 50% possibility, at least.
 
 [02:41:17] Whitley Strieber:  
 Well, right.

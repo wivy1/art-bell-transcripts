@@ -341,7 +341,7 @@ Yeah. So there's a way possibly of investigating this that we're looking at righ
 80,000 miles an hour in the atmosphere. Yeah, that would be obviously something that defied our laws of physics. It would simply have to, wouldn't it?
 
 [00:34:38] Colm Kelleher:  
-Well, you would expect that you know the especially at low altitudes that that kind of friction would really destroy most of the technology that we knew know of, and especially in the nineteen early nineteen fifties, we certainly had no capabilities of.
+Well, you would expect that you know the especially at low altitudes that that kind of friction would really destroy most of the technology that we knew know of, and especially in the nineteen early 1950s, we certainly had no capabilities of.
 
 [00:34:57] Art Bell:  
 I don't think we can do that now.

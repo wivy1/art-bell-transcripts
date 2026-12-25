@@ -828,7 +828,7 @@ John, here's another one: Iran's recent agreement with Russia will be the hook p
 [01:24:25] John Hogue:  
 The, the indications for Armageddon are that many of the final steps towards that are there, including the fact that peace will be at hand in the Middle East. That it will appear that the Arab and the Jew have found a way to live in harmony in the Middle East.
 
-Other indications are that this will happen around the time when the Euphrates dries up. There are times in the last few years when the Atatürk Dam project, a big, huge water hydraulic project in Turkey, which is the headwaters to the Euphrates, has cut off the flow of the Euphrates by seventy-five percent at times. The Middle East has a very serious problem with water shortage.
+Other indications are that this will happen around the time when the Euphrates dries up. There are times in the last few years when the Atatürk Dam project, a big, huge water hydraulic project in Turkey, which is the headwaters to the Euphrates, has cut off the flow of the Euphrates by 75% at times. The Middle East has a very serious problem with water shortage.
 
 [01:25:10] Art Bell:  
 Yes.

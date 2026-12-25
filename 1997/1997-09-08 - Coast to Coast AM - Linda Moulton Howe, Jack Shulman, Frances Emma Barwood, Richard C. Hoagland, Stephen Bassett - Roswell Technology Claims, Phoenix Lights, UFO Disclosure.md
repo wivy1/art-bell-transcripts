@@ -908,7 +908,7 @@ Okay, but it says eight one eight nine five two four one three five.
 That was an old number, I think, which they changed.
 
 [02:05:33] Frances Emma Barwood:  
-Okay, good. As long as people can still get you. And one thing my husband said was because he's in electronics, Bell. The thing with Bell Labs, they did the first installation of photovoltaic systems in nineteen fifty six. Yes. And they, it was like nothing, you know, no gradual into this. It was immediately into it. And back in the early '70s, when they were teaching transistors and diodes, and he was in school, they knew what it did, but they didn't know how it did it. And if they invented it, why didn't they know how?
+Okay, good. As long as people can still get you. And one thing my husband said was because he's in electronics, Bell. The thing with Bell Labs, they did the first installation of photovoltaic systems in 1956. Yes. And they, it was like nothing, you know, no gradual into this. It was immediately into it. And back in the early '70s, when they were teaching transistors and diodes, and he was in school, they knew what it did, but they didn't know how it did it. And if they invented it, why didn't they know how?
 
 [02:06:09] Art Bell:  
 Oh, it's all a very good. It's a very good point. Well, anyway, Frances, we all want to wish you luck in the recall election today.

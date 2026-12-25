@@ -140,10 +140,10 @@ Right,
 It was a February twenty ninth. It was
 
 [00:21:05] Art Bell:  
-Like nineteen ninety six was, right? Yes. Okay.
+Like 1996 was, right? Yes. Okay.
 
 [00:21:08] Caller 1:  
-Okay. In nineteen hundred, there was no leap day because even though nineteen hundred is a multiple of four, nineteen hundred is a multiple of a hundred. So there are two exceptions. The first exception is every fourth year that's also a multiple of a hundred.
+Okay. In 1900, there was no leap day because even though 1900 is a multiple of four, 1900 is a multiple of a hundred. So there are two exceptions. The first exception is every fourth year that's also a multiple of a hundred.
 
 [00:21:30] Art Bell:  
 Okay.
@@ -155,7 +155,7 @@ Okay, you're with me so far.
 Yes.
 
 [00:21:33] Caller 1:  
-Because nineteen hundred ended in zero zero because it was a multiple of a hundred, there was no leap day that year.
+Because 1900 ended in zero zero because it was a multiple of a hundred, there was no leap day that year.
 
 [00:21:39] Art Bell:  
 Okay.
@@ -215,7 +215,7 @@ I suspect what occurred on January first will occur on February twenty ninth.
 Not much anything.
 
 [00:22:45] Caller 1:  
-Yes, actually, I was watching a Super Bowl commercial in January nineteen ninety nine. And Apple ran a commercial about Macintosh systems being Y two K compliant while the rest of the world went to hell. The commercial was humorous, not apocalyptic. So I actually found out about this every hundred year business in January nineteen ninety nine.
+Yes, actually, I was watching a Super Bowl commercial in January 1999. And Apple ran a commercial about Macintosh systems being Y two K compliant while the rest of the world went to hell. The commercial was humorous, not apocalyptic. So I actually found out about this every hundred year business in January 1999.
 
 [00:23:15] Art Bell:  
 Huh.
@@ -1235,7 +1235,7 @@ No, because probably for political reasons, it was aimed at a star cluster calle
 Twenty one thousand light-years away.
 
 [01:30:16] Seth Shostak:  
-You know, that's a heck of a distance. That's that's farther away. That's that's more miles than I have on my Honda. Let me put it that way. Twenty one thousand light years. Now that signal, of course, is it was broadcast in nineteen seventy four. So what is that? That's twenty six light years away.
+You know, that's a heck of a distance. That's that's farther away. That's that's more miles than I have on my Honda. Let me put it that way. Twenty one thousand light years. Now that signal, of course, is it was broadcast in 1974. So what is that? That's twenty six light years away.
 
 [01:30:28] Art Bell:  
 Oh no!
@@ -1877,7 +1877,7 @@ Well, it wouldn't worry us, of course, we're privately funded. But I don't think
 Mm-hmm.
 
 [02:10:09] Seth Shostak:  
-Well, I you know maybe maybe ninety percent of them would say, okay, I'll shut up. But the other ten percent won't. They say, look, I can get a job somewhere else. This is too important. This is too exciting. And besides, I've told my brother-in-law. So I perhaps should give you an example of what actually happened because, thanks to the movies, people have the impression that the way a discovery is made is that you know you're sitting here as we're sitting here, and suddenly you know the signal comes in, and ten minutes later we're, you know, calling up the airlines to get our tickets booked to Stockholm so we can,
+Well, I you know maybe maybe 90% of them would say, okay, I'll shut up. But the other 10% won't. They say, look, I can get a job somewhere else. This is too important. This is too exciting. And besides, I've told my brother-in-law. So I perhaps should give you an example of what actually happened because, thanks to the movies, people have the impression that the way a discovery is made is that you know you're sitting here as we're sitting here, and suddenly you know the signal comes in, and ten minutes later we're, you know, calling up the airlines to get our tickets booked to Stockholm so we can,
 
 [02:10:43] Seth Shostak:  
 You know, not not meet ABBA of course, but collect our Nobel Prize. But that's not the way it happens. That's not the way it happens. In 1997, there was a signal that we picked up, not with this telescope in, I guess yeah it was '97. We were using the telescope in a telescope in Green Bank, West Virginia, much smaller one than this one actually. But in any case, there was a signal there that was looking pretty darn good. And part of the reason it was looking so darn good is that part of the the confirmation telescope we normally use was was broken. But that's a technical point. Never mind why it was looking good. It was looking good.

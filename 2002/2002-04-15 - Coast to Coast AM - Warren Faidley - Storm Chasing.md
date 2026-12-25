@@ -2087,7 +2087,7 @@ I have a volunteer chase crew. As a matter of fact, a lot of them live right the
 Ah, you've got a wonderful URL. I mean, it's a wonderful URL, and I understand somebody tried to hijack this from you recently. `stormchaser.com`. That's a hot URL.
 
 [02:48:22] Warren Faidley:  
-Well, they didn't try to hijack that. There was a gentleman that was a fan. I have a service mark on StormChaser, which only applies to service. It has not. It's not a trademark. Not a copyright. It doesn't affect the average person using the term, unless for a very specific business, which you know 99 percent of the people. Well, some guy got the idea he would trademark my name.
+Well, they didn't try to hijack that. There was a gentleman that was a fan. I have a service mark on StormChaser, which only applies to service. It has not. It's not a trademark. Not a copyright. It doesn't affect the average person using the term, unless for a very specific business, which you know 99% of the people. Well, some guy got the idea he would trademark my name.
 
 [02:48:44] Art Bell:  
 Trademark your name?

@@ -1258,7 +1258,7 @@ Well, I mean, you're familiar with Edgar Cayce, right?
 Oh, of course.
 
 [01:41:50] Caller 16 (Jonathan):  
-Okay, well, that's what that's basically what he was saying. I mean, he was just like, I've tapped into something that we can all tap into. It's just it takes a certain amount of clarity of thought. It's like a certain matrix of information that we can all tap into. But it takes clarity of thought, just like Jesus says in the New Testament. Are you familiar with the fig tree blot? And when he tells it, you know, to bear no more fruit, and he tells his disciples that, look, if you only have true faith, if you really believe this a hundred percent, you can make a mountain go into the ocean. As with the-
+Okay, well, that's what that's basically what he was saying. I mean, he was just like, I've tapped into something that we can all tap into. It's just it takes a certain amount of clarity of thought. It's like a certain matrix of information that we can all tap into. But it takes clarity of thought, just like Jesus says in the New Testament. Are you familiar with the fig tree blot? And when he tells it, you know, to bear no more fruit, and he tells his disciples that, look, if you only have true faith, if you really believe this 100%, you can make a mountain go into the ocean. As with the-
 
 [01:42:32] Art Bell:  
 Yes.

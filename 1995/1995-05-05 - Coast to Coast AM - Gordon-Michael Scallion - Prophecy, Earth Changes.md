@@ -1157,7 +1157,7 @@ About 50 percent of of Michigan actually becomes two islands. Upper Michigan and
 
 The southeastern portion of Texas, Houston, is becomes a seaport, and it pushes it all the way back into some 50, 75 miles from San Antonio. So I give you an example down. So even even the southern portion, southeastern portion of Texas becomes.
 
-And then as we look around in the Gulf of Mexico, what we find is that that portions of of Florida, it could be as much as 50 percent of Florida. That's fairly easy see because Florida is a very flat region, but about 50 percent of that becomes underwater. Piece of the south, the eastern portion of South Carolina, everything pretty much maybe 20, 50 miles from Columbia, South Carolina, so the coast gets pushed in, and so we begin to lose part of the East Coast. But the relatively small parts, you know, they're they're less than 50 miles of the East Coast. Unfortunately, in our society today, in the world, most of our population is on the coast.
+And then as we look around in the Gulf of Mexico, what we find is that that portions of of Florida, it could be as much as 50% of Florida. That's fairly easy see because Florida is a very flat region, but about 50% of that becomes underwater. Piece of the south, the eastern portion of South Carolina, everything pretty much maybe 20, 50 miles from Columbia, South Carolina, so the coast gets pushed in, and so we begin to lose part of the East Coast. But the relatively small parts, you know, they're they're less than 50 miles of the East Coast. Unfortunately, in our society today, in the world, most of our population is on the coast.
 
 [01:50:54] Art Bell:  
 That's right.

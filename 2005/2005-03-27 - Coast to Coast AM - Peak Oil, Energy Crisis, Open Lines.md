@@ -2323,7 +2323,7 @@ Okay, and it would just it'll bring things to a halt, I would think, pretty quic
 I know.
 
 [02:26:46] Caller 26 (Ron):  
-Okay, you know, you're just a bit older than I am, and I can barely remember President Eisenhower. But the 1950s, you know, it's like everything happened in the fifties. Some people will say, "Okay, I got to believe that if this same scenario was going on, and if it was the nineteen fifties today, I think that the president would be on television pretty quick, addressing the nation." Of course, television was brand new back then.
+Okay, you know, you're just a bit older than I am, and I can barely remember President Eisenhower. But the 1950s, you know, it's like everything happened in the fifties. Some people will say, "Okay, I got to believe that if this same scenario was going on, and if it was the 1950s today, I think that the president would be on television pretty quick, addressing the nation." Of course, television was brand new back then.
 
 [02:27:18] Art Bell:  
 Maybe so. Do you think that a president today could go on television and say, "I'm here to address the American people and tell them the truth about our immediate energy future," and then just lay out the whole truth? Could he do that? Could the American people take that kind of blunt reality? They,

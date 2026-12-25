@@ -173,7 +173,7 @@ And the dinosaurs were wiped out.
 And that's right. The dinosaurs were wiped out, and it's awful to think that the impact of human beings on the earth is that of an asteroid smashing into the planet.
 
 [00:28:41] Linda Moulton Howe (recording):  
-If you see another 270 percent increase in the destruction of the coral, let's say in '98 to '99, what is the worst case that you can see over the next three, four, five years for the keys in Florida?
+If you see another 270% increase in the destruction of the coral, let's say in '98 to '99, what is the worst case that you can see over the next three, four, five years for the keys in Florida?
 
 [00:28:55] James Porter (recording):  
 I'm very concerned about this. We you know we need to know the other thing we need to know is what has what conditions have created the fact that so many new diseases have become so virulent at this point in time. So in addition to the environmental surveys that we're doing, we've initiated a host of water quality assessments that should help us understand whether it's something about the water column that is promoting this disease increase.

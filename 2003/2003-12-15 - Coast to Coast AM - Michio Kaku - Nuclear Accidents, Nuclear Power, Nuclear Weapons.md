@@ -1508,7 +1508,7 @@ Mm-hmm.
 And suppose the president received information that Russia was secretly planning a first strike against us. No doubt about it. It was going to happen. Would you counsel a president to under that in that situation initiate a first strike yourself before the Russians hit us, knowing full well they absolutely were going to hit us, or would you say, no, Mr. President, something's got to be left of the human race. Don't do it.
 
 [02:01:26] Michio Kaku:  
-Well, I would say that whoever said there's a hundred percent certainty that the Russians are planning a first strike, is probably out of his mind.
+Well, I would say that whoever said there's 100% certainty that the Russians are planning a first strike, is probably out of his mind.
 
 [02:01:34] Art Bell:  
 Well,

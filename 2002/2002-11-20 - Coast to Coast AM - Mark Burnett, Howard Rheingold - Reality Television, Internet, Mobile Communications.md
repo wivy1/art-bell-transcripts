@@ -1056,7 +1056,7 @@ Yeah.
 What if you could say to your phone, "I'm about to drive to my office now. Who along exactly this route is looking for a ride? Exactly where I'm going, and they are guaranteed by someone I trust to be trustworthy." Yeah, sounds a little far-fetched, but Napster's far-fetched, eBay's far-fetched.
 
 [01:34:15] Art Bell:  
-Well, or maybe you're wondering about the Saturday night date that you just talked about, and so you just dial up `www.VenerealDiseaseDirectory.com`, and probably I hope there's no such thing, and you type in the name of this young lady or man that you're about to date and you know you get their record back or something.
+Well, or maybe you're wondering about the Saturday night date that you just talked about, and so you just dial up `www.venerealdiseasedirectory.com`, and probably I hope there's no such thing, and you type in the name of this young lady or man that you're about to date and you know you get their record back or something.
 
 [01:34:35] Howard Rheingold:  
 Exactly. There's all kinds of reputation systems. So it may be reputation is the lubrication of cooperation. Groups of people who don't who aren't related to each other are able to cooperate because there's some kind of trust mechanism, some threshold for trust has been lowered that enables them to deal with each other. Markets spring into being. The fact that you can go into a store and give someone a piece of paper instead of giving them three chickens and they will give you a can of soup, that means that we are using a symbolic communication system that we trust in some way.

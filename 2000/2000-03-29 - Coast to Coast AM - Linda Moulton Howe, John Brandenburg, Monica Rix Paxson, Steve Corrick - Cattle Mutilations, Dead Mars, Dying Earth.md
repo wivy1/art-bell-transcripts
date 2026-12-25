@@ -2030,7 +2030,7 @@ Well, Art, it is predictable that global warming is going to continue to increas
 Well, you know, a lot of people don't move until it actually affects them. Now, a lot of the weather has begun to affect some people. Recently, some islands in the Pacific began to go underwater. In fact, they're evacuating people from the islands now. That's a definite wake up call when they knock on your door and say, "Time to leave, your island's going underwater." We don't have anything that drastic yet here, but surely the storms are increasing in intensity and frequency.
 
 [02:26:19] Monica Rix Paxson:  
-In 1998, five percent of the world's population were forced out of their homes due to climatic problems.
+In 1998, 5% of the world's population were forced out of their homes due to climatic problems.
 
 [02:26:29] Art Bell:  
 5%.

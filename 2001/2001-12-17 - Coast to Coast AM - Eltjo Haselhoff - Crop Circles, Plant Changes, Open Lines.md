@@ -254,7 +254,7 @@ Well, it is not a majority of the people that have it.
 I went inside myself.
 
 [00:31:18] Art Bell:  
-Didn't you hear what I said? It was what was it, forty some percent, or so? Let's see, is it that high? Here they talk about. No, it's even less than that. It's 18 percent. Sixty-two out of 344 in this study reported emotions, visions, or lucid thoughts. But what do you mean you went inside yourself?
+Didn't you hear what I said? It was what was it, forty some percent, or so? Let's see, is it that high? Here they talk about. No, it's even less than that. It's 18%. Sixty-two out of 344 in this study reported emotions, visions, or lucid thoughts. But what do you mean you went inside yourself?
 
 [00:31:44] Caller 3 (Diana):  
 I was inside myself in the womb, and I helped push my son out down through the birth canal from behind him. And when I got to the end where he was no longer in front of me, I went into where it looked like a light. And

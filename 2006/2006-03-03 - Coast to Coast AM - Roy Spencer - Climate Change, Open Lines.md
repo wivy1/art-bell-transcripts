@@ -65,7 +65,7 @@ I had never heard that, so that would be news to me.
 I see. All right, let's define what it is Dr. Hansen believes, and then the difference in what you believe.
 
 [00:07:49] Roy Spencer:  
-Okay, basically, what Jim believes-I mean, I hate to speak for him, but I always try to be able to present the other side as well as I can. I think basically what Jim Hansen believes is that the current warm period we're in, the warming that we've seen in the last hundred years, can largely be explained, especially let's say since the nineteen forties, through both aerosols that have been produced by mankind through pollution,
+Okay, basically, what Jim believes-I mean, I hate to speak for him, but I always try to be able to present the other side as well as I can. I think basically what Jim Hansen believes is that the current warm period we're in, the warming that we've seen in the last hundred years, can largely be explained, especially let's say since the 1940s, through both aerosols that have been produced by mankind through pollution,
 
 [00:08:19] Art Bell:  
 Yes,
@@ -317,7 +317,7 @@ Well, but that's all indirect dating too. I think the only thing we have good da
 Uh huh. Okay. How good are our current satellites in terms of helping us try and decide who's right about this climate thing? How much? I guess they're of large assistance, right?
 
 [00:33:32] Roy Spencer:  
-Well, of course, that's the area that I've worked in for the last fifteen years. John Christy and I did the first global temperature monitoring with the satellites, but that only goes back to nineteen seventy-nine. So it's only like twenty six, twenty seven years, which is pretty short for a climate time scale.
+Well, of course, that's the area that I've worked in for the last fifteen years. John Christy and I did the first global temperature monitoring with the satellites, but that only goes back to 1979. So it's only like twenty six, twenty seven years, which is pretty short for a climate time scale.
 
 [00:33:50] Art Bell:  
 Oh yes,

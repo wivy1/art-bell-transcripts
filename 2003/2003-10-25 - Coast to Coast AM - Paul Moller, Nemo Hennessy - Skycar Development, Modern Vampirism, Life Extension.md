@@ -1121,7 +1121,7 @@ Hey there.
 And I have a couple of points I'd like to make with him. First of all, I wanted to ask what he's going to use for his propulsion-not the engines, but the to move that much airflow is it propellers or is it a squirrel cage type of you know turbine blower or what?
 
 [01:44:22] Paul Moller:  
-Okay, the first question is we use axial fans, carbon fiber axial fans. They are the most efficient way of moving air as a thrusting device. You could you can have other kinds of systems that have some efficiency, but we achieve efficiency close to 93 percent with the fans that we have developed with the help of some very excellent consultants.
+Okay, the first question is we use axial fans, carbon fiber axial fans. They are the most efficient way of moving air as a thrusting device. You could you can have other kinds of systems that have some efficiency, but we achieve efficiency close to 93% with the fans that we have developed with the help of some very excellent consultants.
 
 [01:44:45] Art Bell:  
 Wow,
@@ -1346,7 +1346,7 @@ Yes, sir.
 And I had a question for your guest. I wondered if the Skycar, because I went to the website. It's `moller.com/skycar`.
 
 [01:59:02] Paul Moller:  
-Right. `Moller.com`.
+Right. `moller.com`.
 
 [01:59:02] Caller 13:  
 And it says that our regular page is unavailable at this time. Please go back in a day or two.

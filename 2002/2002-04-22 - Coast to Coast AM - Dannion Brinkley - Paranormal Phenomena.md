@@ -139,7 +139,7 @@ You've been here and heard them.
 Yeah, well, I know.
 
 [00:11:07] Dannion Brinkley:  
-You know, but I can't help that. This is who I was, and what I try to bring to the table is in you know being fifty years old, like so many baby boomers, here's just one story. And I started out with no idea about any of this stuff. I wouldn't, you know, you were interesting, Art Bell, but people talking about near-death experiences down here, and no one had ever spoken about it, and Art and you didn't exist in the world of what you now talk about. And Raymond Moody hadn't written the book and Life After Life, which is now in its twenty-fifth year, nineteen seventy-five. I found out sports, and then I found out ballroom brawling, and then I discovered the Marine Corps, where you could, you know, they even taught you how to shoot people, yeah, and and to get that same release.
+You know, but I can't help that. This is who I was, and what I try to bring to the table is in you know being fifty years old, like so many baby boomers, here's just one story. And I started out with no idea about any of this stuff. I wouldn't, you know, you were interesting, Art Bell, but people talking about near-death experiences down here, and no one had ever spoken about it, and Art and you didn't exist in the world of what you now talk about. And Raymond Moody hadn't written the book and Life After Life, which is now in its twenty-fifth year, 1975. I found out sports, and then I found out ballroom brawling, and then I discovered the Marine Corps, where you could, you know, they even taught you how to shoot people, yeah, and and to get that same release.
 
 [00:11:50] Art Bell:  
 And you did?
@@ -3367,7 +3367,7 @@ Ah, I'm a paper man. I'm out here seven nights a week. I listen to this station 
 Yeah.
 
 [03:47:39] Caller 26 (Ed):  
-I had to do some research on it. I did back in nineteen ninety.
+I had to do some research on it. I did back in 1990.
 
 [03:47:42] Dannion Brinkley:  
 This crap will kill you, son.

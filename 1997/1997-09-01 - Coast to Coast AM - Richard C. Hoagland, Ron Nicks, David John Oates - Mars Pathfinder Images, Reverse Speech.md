@@ -584,7 +584,7 @@ Well, hello, Jack.
 Hi. There's two things about Princess Diana's death that I've heard only one time each on the media. The first was like within hours of the accident or death, some witness to the accident said that they heard tires screeching for five, seven seconds, which got me wondering, you know, why would somebody on a straightaway be suddenly hitting the brakes? And I was
 
 [00:58:56] Art Bell:  
-Well, the driver did. They had 90 foot skid marks, I believe, but they said that would have only slowed the car by about 20 percent of the total speed, which they're now talking about 110, 121 miles an hour somewhere in there. But
+Well, the driver did. They had 90 foot skid marks, I believe, but they said that would have only slowed the car by about 20% of the total speed, which they're now talking about 110, 121 miles an hour somewhere in there. But
 
 [00:59:10] Caller 9 (Jack):  
 Why would you hit the brakes if you're on a straightaway, unless there's somebody in front of you were, you know, thinking you might possibly hit. It's possible. And then what I, another thing I heard one time, the lawyer for, I had whatever the boyfriend. Well,

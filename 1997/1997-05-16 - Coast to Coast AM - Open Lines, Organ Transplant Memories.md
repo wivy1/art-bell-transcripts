@@ -526,7 +526,7 @@ All right. 400 black men who had syphilis were allowed to go to the end stage de
 Right.
 
 [00:40:04] Art Bell:  
-From nineteen thirty's and forty's.
+From 1930s and '40s.
 
 What is it that our president just apologized for? What is the word for it?
 

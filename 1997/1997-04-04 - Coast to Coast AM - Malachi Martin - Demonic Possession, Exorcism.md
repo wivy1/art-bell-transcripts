@@ -464,7 +464,7 @@ The potential for human evil never ceases to amaze me. I know,
 It's fantastic, and the point is that the potential was there, and now that's only one example. I mean, that's that is only one example. For instance, in that year alone, 1968 alone, there were 300 I think it was 48 annulments, marriage annulments. That is, Rome decided that certain people had not been really married. They could consider themselves separate and go off and form a new marriage. There were 340 something, 48. I think I better make a round figure, 340 in 1968.
 
 [00:42:20] Art Bell:  
-The numbers are changing quickly. Father, relax, take care. We'll be back to you after the top of the hour. My guest is Father Malachi Martin. Does it surprise you to know that exorcisms since 1970 are up 800 percent? Now, just what do you suppose that might mean?
+The numbers are changing quickly. Father, relax, take care. We'll be back to you after the top of the hour. My guest is Father Malachi Martin. Does it surprise you to know that exorcisms since 1970 are up 800%? Now, just what do you suppose that might mean?
 
 [00:42:44] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.

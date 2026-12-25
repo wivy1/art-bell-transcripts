@@ -1016,7 +1016,7 @@ With 95% confidence, it'll be plus or minus five years, plus or minus a year, 20
 Yes,
 
 [02:03:47] Bart Kosko:  
-We will almost surely have crossed a lot of barriers from the microprocessor to the nanoprocessor, and a lot of other messy problems associated with that. Really, learning how to do science and do engineering, information processing, at the level of molecules, and it'll be inexpensive and powerful. Somewhere in there, that's a big enough interval that I am 95 percent confident that you'll see powerful implants for that were comparable to what it took nature, really hundreds of millions of years to deliver up by blind chance, evolution.
+We will almost surely have crossed a lot of barriers from the microprocessor to the nanoprocessor, and a lot of other messy problems associated with that. Really, learning how to do science and do engineering, information processing, at the level of molecules, and it'll be inexpensive and powerful. Somewhere in there, that's a big enough interval that I am 95% confident that you'll see powerful implants for that were comparable to what it took nature, really hundreds of millions of years to deliver up by blind chance, evolution.
 
 [02:04:18] Art Bell:  
 Isn't that creation?

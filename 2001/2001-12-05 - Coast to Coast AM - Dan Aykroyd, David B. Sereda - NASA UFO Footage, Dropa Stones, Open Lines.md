@@ -907,7 +907,7 @@ Yeah, and all this means that in the future, we may, if we can reach the stars, 
 Well, if we can live forever virtually, then we will get to the stars.
 
 [01:15:38] David B. Sereda:  
-We will get to the stars. And I think one of the things that's happened in this NASA UFO investigation is we are seeing a clear link from what appears to be a powerful case, and you can never be a hundred percent certain. But what looks like a powerful case and a connection to a particular star system that represents the foundations and the founding of the earliest civilizations on our planet.
+We will get to the stars. And I think one of the things that's happened in this NASA UFO investigation is we are seeing a clear link from what appears to be a powerful case, and you can never be 100% certain. But what looks like a powerful case and a connection to a particular star system that represents the foundations and the founding of the earliest civilizations on our planet.
 
 [01:16:04] Art Bell:  
 And that's what we're about to get into: NASA. Dan, did you see... have you seen a UFO? Have you seen something that you absolutely simply cannot explain?

@@ -1759,7 +1759,7 @@ I wouldn't, but at
 Least all right. Well, there you are then. Now I will ask you your first question, Tony, which was more reasonable, and that is a kind of proof of some sort or another. And your answer to that is in your book, and you can go ahead and answer it again right now. You have proven, haven't you?
 
 [02:32:50] Albert Taylor:  
-Well, yes, definitely. The physical things I've been right one hundred percent of the time. Now regarding the UFO thing, when I get out of body, whatever I do has to be something that I'm very, very interested in, because you don't think it's not like I'm thinking right now. Okay, I'm going to walk through this door and I'm going to go out and do this. When you leave the body, you think very differently than you do now. So only the things that have a very strong impression on your consciousness can you even remember, let alone go to investigate.
+Well, yes, definitely. The physical things I've been right 100% of the time. Now regarding the UFO thing, when I get out of body, whatever I do has to be something that I'm very, very interested in, because you don't think it's not like I'm thinking right now. Okay, I'm going to walk through this door and I'm going to go out and do this. When you leave the body, you think very differently than you do now. So only the things that have a very strong impression on your consciousness can you even remember, let alone go to investigate.
 
 [02:33:20] Art Bell:  
 Ah.

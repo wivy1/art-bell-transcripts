@@ -14,7 +14,7 @@ Well, hi, Art. Our Earth and solar system were in the news this past week in man
 Focus here should not just be on this one face. Okay, the face is surrounded by a collection of objects that are very unusual, and it's because we have this complex of objects, a number of anomalies in a small area. That's what really makes this interesting. This makes it, no doubt, the number one target on Mars. This is a fairly large area. This is about a 20 by 20 kilometer area. So even though you can't point the camera, I mean, let's use Malin's numbers of you know 15 to 17 kilometers. Even though you have that that error, you're still likely to get it within a 20 by 20 kilometer box. And so if you target it repeatedly, every time you have the opportunity, chances are you're going to get a fair number of photos within that area. And someone actually using an orbital simulation program was able to determine, based on the orbital elements of the orbit published by NASA, that there was a possible imaging opportunity on October 18th. And whether or not they took a picture, you know, I don't know. NASA has only released five percent of the images.
 
 [00:08:42] Linda Moulton Howe (recording):  
-Only five percent.
+Only 5%.
 
 [00:08:45] Mark Carlotto (recording):  
 Yeah.

@@ -179,7 +179,7 @@ That's right.
 Yes, it would rise. Oh, it would rise. And again, you're getting into the jet stream of the stratosphere, and wherever jet exhaust goes, obviously it would, in fact, rise, not fall. Now we're talking about ethylene dibromide, and the cause of the problem. I suspect the cause of the problem were ripping some very big holes in the ozone from various types of activities.
 
 [00:20:10] Art Bell:  
-Well, we sure know we've got big holes in the ozone, giant ones, both holes and even now over the U.S., with, I don't know, five, six percent depletion. I don't know what the latest figures are.
+Well, we sure know we've got big holes in the ozone, giant ones, both holes and even now over the U.S., with, I don't know, 5, 6% depletion. I don't know what the latest figures are.
 
 [00:20:21] Mike Castle:  
 Globally.

@@ -1100,7 +1100,7 @@ Right.
 So you can't say that what I did was smart economically or any other way. You just have to sort of imagine that I'm a little bit of a geek and I thought it'd be cool and I had the resources and so I went and did it, but I couldn't recommend anybody that it's a great idea economically because it's not. What do you say? What do you say?
 
 [01:18:09] Mark McLaughlin:  
-It depends. It depends. Like if I want, it depends on where you live. In the Sacramento area, they have the Sacramento Municipal Utility District. They'll fork out fifty percent of the cost of a $10,000 solar array, and really what they're using are shingles that are actually
+It depends. It depends. Like if I want, it depends on where you live. In the Sacramento area, they have the Sacramento Municipal Utility District. They'll fork out 50% of the cost of a $10,000 solar array, and really what they're using are shingles that are actually
 
 [01:18:26] Art Bell:  
 Yeah,

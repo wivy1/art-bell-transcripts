@@ -770,7 +770,7 @@ There is no exorcism for the perfectly possessed. None. None. Whatever. The perf
 Ah, you said that exorcisms in the northeast, at the very least, are up 750 to 800 percent-that's terrifying. And what does it mean to you? What's coming?
 
 [01:16:31] Malachi Martin:  
-Oh, it means, Art, not to put a tooth in it, as they say in the English. It means that the prince has a wider kingdom than he had when we started off in nineteen seventy. Anyway, that means he has a wider clientele, and therefore does. See, Art. Then I don't know if you've noticed this, but there's a certain disturbance, perturbation of mind, equilibrium, at least a certain uncertainty in people today, there wasn't 20 years, 25 years ago, 30 years ago, forty years.
+Oh, it means, Art, not to put a tooth in it, as they say in the English. It means that the prince has a wider kingdom than he had when we started off in 1970. Anyway, that means he has a wider clientele, and therefore does. See, Art. Then I don't know if you've noticed this, but there's a certain disturbance, perturbation of mind, equilibrium, at least a certain uncertainty in people today, there wasn't 20 years, 25 years ago, 30 years ago, forty years.
 
 [01:17:15] Art Bell:  
 I have noticed, believe me.
@@ -1253,7 +1253,7 @@ Almost a billion, and out of court settlements.
 Why? Why is there so much evil that it requires that kind of money to cover it?
 
 [01:46:27] Malachi Martin:  
-Well, Art, you've asked me the $64,000 question. If we knew why this plague has descended upon us in the States, just in the United States of America alone, we'd be very happy because then we could do something about it. We don't quite know. Now, by the way, it doesn't involve more than four to six percent, and it's the official figure of the clergy. But the damage is huge, and the reports we're getting about Europe and Ireland, in particular, are very discouraging. The same plague, which I call it, is afflicting those places, beginning to afflict them, but now that it's due to vampirism, that's something new in my horizon.
+Well, Art, you've asked me the $64,000 question. If we knew why this plague has descended upon us in the States, just in the United States of America alone, we'd be very happy because then we could do something about it. We don't quite know. Now, by the way, it doesn't involve more than 4 to 6%, and it's the official figure of the clergy. But the damage is huge, and the reports we're getting about Europe and Ireland, in particular, are very discouraging. The same plague, which I call it, is afflicting those places, beginning to afflict them, but now that it's due to vampirism, that's something new in my horizon.
 
 [01:47:23] Art Bell:  
 All right, east of the Rockies, you're on the air with Father Malachi Martin. Hello. Hello there. No, I guess I didn't push the button. Sorry about that. West of the Rockies, you're on the air with Father Malachi Martin. Hello.

@@ -3042,7 +3042,7 @@ Halfway in my career? This is ninety one,
 Ninety one,
 
 [03:07:01] Caller 31 (Mark):  
-Early summer of nineteen ninety one.
+Early summer of 1991.
 
 [03:07:03] Art Bell:  
 All right.

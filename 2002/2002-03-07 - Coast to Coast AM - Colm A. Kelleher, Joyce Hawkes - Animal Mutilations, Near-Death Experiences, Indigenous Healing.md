@@ -1403,7 +1403,7 @@ Everything else in life. We sit in this wonderful place of having choice.
 Do you know when you've done something, or when you're above a patient and your hands are moving? Do you know when you failed, or is that only in the telling of the patient and the results? In other words, do you have a sense as you're doing it whether you are succeeding or not?
 
 [01:48:33] Joyce Hawkes:  
-I usually do, and it's not a hundred percent. There have been times when I thought I just didn't do a thing. I just why what didn't what did I miss? And then I find out three or four days later this person's had a really spectacular healing. The healing does not always happen immediately.
+I usually do, and it's not 100%. There have been times when I thought I just didn't do a thing. I just why what didn't what did I miss? And then I find out three or four days later this person's had a really spectacular healing. The healing does not always happen immediately.
 
 [01:48:53] Art Bell:  
 Uh-huh.

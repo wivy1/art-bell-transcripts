@@ -996,7 +996,7 @@ NASA need not apply. Doctor, do you buy the the premise that Richard just put fo
 That's all a lot to take in. If the main evidence for that is the STS video, I'm at a disadvantage of not having seen the latest. But well, it it does seem that it's quite a leap of faith to to adopt all of that as more than just a hypothesis.
 
 [01:29:10] Richard C. Hoagland:  
-Well, I'm only proposing it as a hypothesis. But look what it explains. What you have is a public program, funded to the tune of about fifteen billion a year, which basically is funding a whole bunch of cronies and in crowd, you know, and circulating contracts. And outsiders need not apply. It's a make work program for grad students and aerospace people and aerospace companies. One company, Lockheed Martin, has sixty five percent of the total aerospace budget. One company, sixty five percent. That's astonishing monopoly. All right, and these are public figures. If you read Avly, these numbers are available. The fact is, Tom, that if we had a two tier program, where you had a military group behind the scenes developing stunning technology, which you know flies rings around Newton, and you had a public program based on Newton's first and second and third laws, meaning rockets. Never the twain need meet.
+Well, I'm only proposing it as a hypothesis. But look what it explains. What you have is a public program, funded to the tune of about fifteen billion a year, which basically is funding a whole bunch of cronies and in crowd, you know, and circulating contracts. And outsiders need not apply. It's a make work program for grad students and aerospace people and aerospace companies. One company, Lockheed Martin, has 65% of the total aerospace budget. One company, 65%. That's astonishing monopoly. All right, and these are public figures. If you read Avly, these numbers are available. The fact is, Tom, that if we had a two tier program, where you had a military group behind the scenes developing stunning technology, which you know flies rings around Newton, and you had a public program based on Newton's first and second and third laws, meaning rockets. Never the twain need meet.
 
 [01:30:06] Art Bell:  
 Well, then, then we are risking lives unnecessarily in the rickety old Mir, putting our astronauts in a in a very old space station. For for what reason?
@@ -1251,7 +1251,7 @@ Other words, every piece of data we've got is telling us that Tom could be right
 Well, they would say it wasn't worth the risk. They did say that. That's what they said. Again, I just before leaving Shoemaker Levy Nine. If something the size of Shoemaker Levy Nine plowed into Earth, or whatever pieces we couldn't blow out of their trajectory toward Earth, plowed into Earth, what would have happened, Tom?
 
 [01:48:17] Tom Van Flandern:  
-Well, we would have had a scenario such as the happened supposedly to end the dinosaurs and seventy percent of the species on Earth at the KT boundary. I think that event was an earlier planetary explosion, the probably the parent planet of Mars. In fact, and we were we got hit here on Earth with quite a number of of chunks of debris right around the same time, but whatever the cause, it was pretty catastrophic for the biology on the surface
+Well, we would have had a scenario such as the happened supposedly to end the dinosaurs and 70% of the species on Earth at the KT boundary. I think that event was an earlier planetary explosion, the probably the parent planet of Mars. In fact, and we were we got hit here on Earth with quite a number of of chunks of debris right around the same time, but whatever the cause, it was pretty catastrophic for the biology on the surface
 
 [01:48:57] Art Bell:  
 Of this planet.
@@ -1391,7 +1391,7 @@ Now, let's see if they converge with respect to Cydonia. Last night, my guests f
 Two new mission. Two new missions. Excuse me. We have an opportunity now. I hope to finally resolve the question of the face on Mars and the artifacts in that area of Cydonia. However, they seemed rather unsure last night of whether or not we would resolve it, whether or not we would get images of the Cydonia region.
 
 [01:57:44] Tom Van Flandern:  
-Well, wouldn't bet the farm on it either. It's pretty much of a long shot. That is, the Mars Global Surveyor will map the whole surface at a medium to low resolution, no better than the resolution of the pictures we already have. But the high resolution camera is estimated to only be able to photograph one to three percent of the entire surface of Mars.
+Well, wouldn't bet the farm on it either. It's pretty much of a long shot. That is, the Mars Global Surveyor will map the whole surface at a medium to low resolution, no better than the resolution of the pictures we already have. But the high resolution camera is estimated to only be able to photograph 1 to 3% of the entire surface of Mars.
 
 [01:58:09] Richard C. Hoagland:  
 Which means you've got to want to take the pictures, otherwise you're not going to get them by accident.

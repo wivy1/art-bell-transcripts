@@ -1100,7 +1100,7 @@ But more important, I mean, what it says basically is that our sonar is dependen
 You bet.
 
 [01:57:11] Howard Bloom:  
-Then it goes on to say that its current sonar, passive sonar, is incapable of detecting these things until they're within a few feet of you. They are lobbying for something called active sonar arrays. That those active sonar arrays are apparently not yet online. However, and that's about as much information as you'll find the Navy publishing. But here's what you'll find on a site called `IslamOnline.com`. It says that SURTASS is based in Virginia. SURTASS, remember, that's this advanced sonar system that we've got, SURTASS, and it's not even good enough. Nonetheless, the site says SURTASS is based in Virginia, USA. It regularly operates from ports in Scotland, Spain, Japan, Pearl Harbor, Hawaii, and California. In addition to SURTASS, the Army has remote-controlled underwater vehicles equipped with advanced sensors that were designed for Navy SEALs and that function to explore shallow waters specifically in the Yellow Sea and in Southeast Asia and the Persian Gulf. These are, of course, all areas where the submarines we're talking about are able to, or where they have to, start their missions.
+Then it goes on to say that its current sonar, passive sonar, is incapable of detecting these things until they're within a few feet of you. They are lobbying for something called active sonar arrays. That those active sonar arrays are apparently not yet online. However, and that's about as much information as you'll find the Navy publishing. But here's what you'll find on a site called `islamonline.com`. It says that SURTASS is based in Virginia. SURTASS, remember, that's this advanced sonar system that we've got, SURTASS, and it's not even good enough. Nonetheless, the site says SURTASS is based in Virginia, USA. It regularly operates from ports in Scotland, Spain, Japan, Pearl Harbor, Hawaii, and California. In addition to SURTASS, the Army has remote-controlled underwater vehicles equipped with advanced sensors that were designed for Navy SEALs and that function to explore shallow waters specifically in the Yellow Sea and in Southeast Asia and the Persian Gulf. These are, of course, all areas where the submarines we're talking about are able to, or where they have to, start their missions.
 
 [01:58:18] Art Bell:  
 Yes.
@@ -1700,7 +1700,7 @@ With the kind of democracy that you're talking about, or a Pax Sinica, that is a
 Yes,
 
 [02:43:36] Howard Bloom:  
-Who will take over? China. China's got a population of 1.2 billion and it's got a growth rate of nine percent a year.
+Who will take over? China. China's got a population of 1.2 billion and it's got a growth rate of 9% a year.
 
 [02:43:44] Art Bell:  
 But Howard, that's still a big risk for China to sit back and either aid covertly or just watch it happen. Because once they start flying, the probability of China being included or including themselves at some point is almost inevitable. I mean, as I was saying, every war game that the war gamers play just about ends up the same way. And when they start to fly, they really fly. Well, in other words, ultimately something's going to push it to the brink.

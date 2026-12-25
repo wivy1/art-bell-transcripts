@@ -198,7 +198,7 @@ And when that begins to shake, your whole perspective changes.
 Ah, it it, yeah, it does. That one, you know, I lived in Japan, Okinawa, and so I went through some pretty good earthquakes over there, but never one like this, Jim. Never.
 
 [00:17:17] Jim Berkland:  
-Mm-hmm. Well, imagine this happening a few miles out of town, and you're in an old adobe building or an unreinforced masonry structure, which is what they experienced in Turkey, and that was one of the things I wanted to talk to you tonight about. I think there was dereliction of duty on the part of our seismic experts. Anyone that gets the Science News magazine, August 28th, 1999, can see an article dealing with that earthquake, which clearly showed the North Anatolian Fault, which most agree is the closest in the world to the San Andreas Fault in regard to severity of shakes, the risks to people, the type of movement, and all of that. So they showed the map that in nineteen ninety two, over in eastern Turkey, there was a major quake, and then, well, skip skip that 1902. It started 1939 with a huge one near Erzincan, killed about 40,000 people.
+Mm-hmm. Well, imagine this happening a few miles out of town, and you're in an old adobe building or an unreinforced masonry structure, which is what they experienced in Turkey, and that was one of the things I wanted to talk to you tonight about. I think there was dereliction of duty on the part of our seismic experts. Anyone that gets the Science News magazine, August 28th, 1999, can see an article dealing with that earthquake, which clearly showed the North Anatolian Fault, which most agree is the closest in the world to the San Andreas Fault in regard to severity of shakes, the risks to people, the type of movement, and all of that. So they showed the map that in 1992, over in eastern Turkey, there was a major quake, and then, well, skip skip that 1902. It started 1939 with a huge one near Erzincan, killed about 40,000 people.
 
 [00:18:20] Art Bell:  
 Wow!
@@ -342,7 +342,7 @@ Oh, excuse me, 22nd to the 29th. That’s, that’s, 22nd
 through the 29th.
 
 [00:27:24] Jim Berkland:  
-Yeah, that's right. In fact, that's the very same time frame, October twenty second to twenty ninth, that happened back in nineteen seventy six when I went public for the second time.
+Yeah, that's right. In fact, that's the very same time frame, October 22nd to 29th, that happened back in 1976 when I went public for the second time.
 
 [00:27:36] Art Bell:  
 Day wise, not month wise.

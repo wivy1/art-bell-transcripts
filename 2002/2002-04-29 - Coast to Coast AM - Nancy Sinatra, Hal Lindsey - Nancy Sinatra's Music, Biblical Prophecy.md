@@ -926,7 +926,7 @@ Yeah, it's terrifying. It really is, and I mean, you know, there've been abnorma
 That's correct.
 
 [01:44:22] Hal Lindsey:  
-There are physical abnormalities. We have yet remains to be seen, you know, whether they will live natural lives or what. We've talked a lot about this on my website, `HalLindsey.com`, where we've gone into this at great length. And I think man is playing with fire.
+There are physical abnormalities. We have yet remains to be seen, you know, whether they will live natural lives or what. We've talked a lot about this on my website, `hallindsey.com`, where we've gone into this at great length. And I think man is playing with fire.
 
 [01:44:46] Art Bell:  
 Well, you know, an interesting thing. I mean, just to speculate, the first cloned a child apparently is the clone of a very rich Arab man, and so, it's kind of interesting that it would be a rich Arab man. Yep. With what we may have ahead of us,
@@ -1778,7 +1778,7 @@ I know what you meant about the other guy.
 Right.
 
 [03:37:16] Hal Lindsey:  
-But I have a news website. It's called `HalLindseyOracle.com`. But to get it, all you have to do is just type in `HalLindsey.com`.
+But I have a news website. It's called `hallindseyoracle.com`. But to get it, all you have to do is just type in `hallindsey.com`.
 
 [03:37:25] Art Bell:  
 I might add, we've got a link on our website right now.
@@ -1985,7 +1985,7 @@ And they can order it through the website, by the way.
 As well.
 
 [03:50:41] Hal Lindsey:  
-Yeah, `HalLindsey.com`. Everything is available through the website.
+Yeah, `hallindsey.com`. Everything is available through the website.
 
 [03:50:45] Art Bell:  
 Well, every single program I've ever done with you has been astounding, and this one no exception.

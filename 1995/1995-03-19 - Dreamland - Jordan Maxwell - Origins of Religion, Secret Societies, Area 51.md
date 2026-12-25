@@ -328,7 +328,7 @@ Then the next logical question is: To what end? In other words, what motivation 
 [00:33:22] Jordan Maxwell:  
 Well, I think that they have various motives at different times in history. We know that Adolf Hitler used chaos in the streets and bloodshed to frighten the people. I believe that that's - this is my opinion. I believe that our government has allowed, purposely allowed, according to a plan, allowed violence to go on, allowed terrorism to to go on, and when people are found guilty of terrorist acts, murder, in fact, that they are eventually allowed to go back on the streets, and we know that that is true. That that we do put many criminals back on the streets because we just don't have room for them.
 
-However, if you don't pay your income taxes, they will find why they allow murderers back on the streets is because there is a very small percentage of one percent in the population killers.
+However, if you don't pay your income taxes, they will find why they allow murderers back on the streets is because there is a very small percentage of 1% in the population killers.
 
 [00:34:13] Art Bell:  
 Well, as a matter of fact, I think, Jordan, the statistics show that about 7 percent of the criminals commit some incredible percentage of the the violent crime that goes on. In other words, it's a very small nucleus of very recidivistic criminals.

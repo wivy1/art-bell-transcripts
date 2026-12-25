@@ -1067,7 +1067,7 @@ Wow. People would have staterooms as I've been on many cruises myself, so it'd b
 You would have a cubicle that would have a porthole in it, a window. You would- your door would access itself to a hallway. You probably would have an adjoining cabin or two in your same module. You would be sleeping horizontal instead of a bag hanging from a wall. When you drop your slippers to the floor at night, they will fall to the floor. They won't go to the ceiling, and so you're going to have an environment that's very, very similar, including the food and all that sort of thing that you would have on a cruise ship.
 
 [01:39:22] Art Bell:  
-Except you'd only weigh 40 percent of what you normally weigh, right?
+Except you'd only weigh 40% of what you normally weigh, right?
 
 [01:39:27] Robert Bigelow:  
 That's right.

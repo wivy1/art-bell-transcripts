@@ -757,7 +757,7 @@ The hidden history of the Templars fits right in with the hidden history of plan
 All right. Well, I've been giving you some hard stuff. Here's an easy one from Joanne KSD St. Louis. Does Robert Morning Sky have any books, tapes, or info that we can receive? If so, How about a contact number?
 
 [01:15:03] Robert Morning Sky:  
-I would love to be able to if I can. Yes, certainly. Yes, you can. We have some people in an office who will be taking care of the calls. We do have a new number. A lot of people who have reached us in the past have the old number, but our new number, which is the phone and fax, there's an automatic switch to accept either. It's area code six zero two, four zero four, eight zero five zero.
+I would love to be able to if I can. Yes, certainly. Yes, you can. We have some people in an office who will be taking care of the calls. We do have a new number. A lot of people who have reached us in the past have the old number, but our new number, which is the phone and fax, there's an automatic switch to accept either. It's area code 602-404-8050.
 
 [01:15:26] Art Bell:  
 Give it again.
@@ -1799,7 +1799,7 @@ Well, I touched lightly on it earlier to another question. You know, what are we
 Robert, while I'm thinking about it, the number where people can get some of your materials, please.
 
 [02:30:14] Robert Morning Sky:  
-Thank you. Yeah, it's a new number for some listeners who have known about us in the past. Our new number is area code six zero two four zero four eight zero five zero.
+Thank you. Yeah, it's a new number for some listeners who have known about us in the past. Our new number is area code 602-404-8050.
 
 [02:30:26] Art Bell:  
 Okay.
@@ -1810,7 +1810,7 @@ Is that is that staffed during the day or what?
 It is staffed during the day. There is a message machine during the evening. There is an automatic switch. One can go back and forth from either a phone call to a fax. So it's a combination number. We we got the latest equipment we could.
 
 [02:30:41] Art Bell:  
-All right. Area code six zero two four zero four, eight zero five zero. Right?
+All right. Area code 602-404-8050. Right?
 
 [02:30:49] Robert Morning Sky:  
 Right. That's correct, sir. Thank you.

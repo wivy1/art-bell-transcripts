@@ -2767,7 +2767,7 @@ But Anyway, you mentioned that you know, economic wise, we needed to go ahead an
 Economically and politically, in other words, I'm saying that China's eventual ascension economically will occur with or without the United States. The best we could do is probably affect the timeline a little bit, but not the final result.
 
 [02:18:26] Caller 31:  
-Okay, so let's let's talk about sort of a hypothetical thing here with with some country. I don't know what kind of human violations or what kind of conditions the people who make these goods that we're going to enjoy here in this country. I don't know what they're if they're going through any kinds of torture or not to produce items that we're going to enjoy, but let's talk about Nazi Germany. Is there a limit on what kind of human suffering we will allow a trading partner to inflict upon its people before we can say, " Hey, maybe I can do without this nice little item for 10 percent cheaper than I have to pay if it came from someplace else"?
+Okay, so let's let's talk about sort of a hypothetical thing here with with some country. I don't know what kind of human violations or what kind of conditions the people who make these goods that we're going to enjoy here in this country. I don't know what they're if they're going through any kinds of torture or not to produce items that we're going to enjoy, but let's talk about Nazi Germany. Is there a limit on what kind of human suffering we will allow a trading partner to inflict upon its people before we can say, " Hey, maybe I can do without this nice little item for 10% cheaper than I have to pay if it came from someplace else"?
 
 Is there a limit? Is there some? Is there any point that the people of the United States care about humanity and suffering?
 

@@ -2387,7 +2387,7 @@ Thank you very much.
 You're welcome. And I think we might have time, maybe for. Well, you know what? Let's take a second and plug at least your new book. When your new book is out now.
 
 [02:46:31] Eric Burdon:  
-It's out now. You can order it on Amazon. `Amazon.com`, or directly from Thunder's Mouth Press in New York, and also you can get information from my website, which is `EricBurdon.com`.
+It's out now. You can order it on Amazon. `Amazon.com`, or directly from Thunder's Mouth Press in New York, and also you can get information from my website, which is `ericburdon.com`.
 
 [02:46:47] Art Bell:  
 Yeah, we've got all that. As a matter of fact, linked on my website right now, so that's an easy step for everybody. You, how do you feel about a, you know, after writing a book like that and then it's suddenly out there? And how do you feel about it?

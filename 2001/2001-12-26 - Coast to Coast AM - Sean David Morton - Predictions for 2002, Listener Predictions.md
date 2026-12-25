@@ -1736,13 +1736,13 @@ All right, the Delphi Associates newsletter, the newsletter you have to have tod
 I'm impressed.
 
 [02:20:58] Sean David Morton:  
-The Delphi Associates newsletter is $60 for a one-year subscription. We're going to make a special for you. There's a couple of specials. If you sign up tonight, we'll send you the last two issues of the newsletter free, first class, and we'll start your subscription to the newsletter with the January 2002 All Predictions issue. So that's two free issues of the newsletter. We'll send you out first class. Also, if you subscribe for two years, we'll give it to you for $99, which is of course about $20 off the regular price. You can also, for an extra $12, get the newsletter sent to you first class as well. So we do have operators standing by so the lines won't be jammed up. But it's 888-452-7999, triple eight, four five two, seven triple nine. And also, you might want to check out our website because you can order off the website, the newsletter, and get a lot of links to a lot of other intuitives and a lot of very interesting people. Our website is `www.DelphiAssociates.org`.
+The Delphi Associates newsletter is $60 for a one-year subscription. We're going to make a special for you. There's a couple of specials. If you sign up tonight, we'll send you the last two issues of the newsletter free, first class, and we'll start your subscription to the newsletter with the January 2002 All Predictions issue. So that's two free issues of the newsletter. We'll send you out first class. Also, if you subscribe for two years, we'll give it to you for $99, which is of course about $20 off the regular price. You can also, for an extra $12, get the newsletter sent to you first class as well. So we do have operators standing by so the lines won't be jammed up. But it's 888-452-7999, triple eight, four five two, seven triple nine. And also, you might want to check out our website because you can order off the website, the newsletter, and get a lot of links to a lot of other intuitives and a lot of very interesting people. Our website is `www.delphiassociates.org`.
 
 [02:21:56] Art Bell:  
 And of course, we have a link.
 
 [02:21:58] Sean David Morton:  
-And of course, Art Bell has a link on his website to `DelphiAssociates.org`. 888-452-7999. We'll treat you right if you guys sign up. I know the economy is kind of bad, but we're going to have some great stock predictions coming up. Some fantastic predictions for the year. It's going to be a real reestablishing year. So 888-452-7999. The Delphi Associates newsletter. You have to have it today because it tells you all about tomorrow.
+And of course, Art Bell has a link on his website to `delphiassociates.org`. 888-452-7999. We'll treat you right if you guys sign up. I know the economy is kind of bad, but we're going to have some great stock predictions coming up. Some fantastic predictions for the year. It's going to be a real reestablishing year. So 888-452-7999. The Delphi Associates newsletter. You have to have it today because it tells you all about tomorrow.
 
 [02:22:20] Sean David Morton:  
 There you go.

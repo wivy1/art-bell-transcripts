@@ -80,7 +80,7 @@ Now, what kind of an impact are you going to see next year in terms of these los
 Well, I think that's still somewhat up to conjecture. It's a huge economic loss.
 
 [00:13:06] Linda Moulton Howe:  
-Well, the Associated Press article on May 22 said, quote, "Estimates indicate Kentucky's $1.2 billion thoroughbred industry could see a 30 to 40 percent reduction in the number of horses born in 2002, and losses of hundreds of millions of dollars over the next several years."
+Well, the Associated Press article on May 22 said, quote, "Estimates indicate Kentucky's $1.2 billion thoroughbred industry could see a 30 to 40% reduction in the number of horses born in 2002, and losses of hundreds of millions of dollars over the next several years."
 
 [00:13:27] Stephen Jackson:  
 Yep, and that's not even considering probably the trickle down effect. I know farms that belong to friends of mine that have already laid off half of their staff because mares have left the state and they don't have any work for them to do.

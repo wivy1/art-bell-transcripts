@@ -242,7 +242,7 @@ I couldn't believe them any more than I could actually believe the audacity for 
 Sure, you bet it is. I appreciate the call, thank you. And that's what I guess I would ask all of you. And do you really? Tommy Thompson is saying that's a headline during Larry King. They wrote Thompson says America is safe. Do you believe America is safe? Would you go all the way to safe? I think Thompson is really, really, really overdoing it on the conservative "nothing can happen" side. He's not really saying nothing can happen, you know, but he's saying all is okay. We, the government, can take care of everything, and we have stocks of this and that, and we're ordering this and that. And I just, I don't know, I. I don't think that everything is okay at all. So you make your own determination. We all have to do that. This is Coast to Coast AM. Good morning.
 
 [00:19:56] Art Bell:  
-I like that commercial. `Crucial.com`. You need more memory, my friend. You need more memory. Wouldn't it be nice if you could do that for your brain? Get more memory, my friend. Use twelve percent, two percent better than your neighbor. Unfortunately, someday and probably not very far down the line, that's going to precisely be possible. Then, of course, there will be additional brains for the rich, while the poor remain poor, as well as with their current IQs. First time caller line, you're on the air. Hello.
+I like that commercial. `Crucial.com`. You need more memory, my friend. You need more memory. Wouldn't it be nice if you could do that for your brain? Get more memory, my friend. Use 12%, 2% better than your neighbor. Unfortunately, someday and probably not very far down the line, that's going to precisely be possible. Then, of course, there will be additional brains for the rich, while the poor remain poor, as well as with their current IQs. First time caller line, you're on the air. Hello.
 
 [00:20:48] Caller 6 (Diane):  
 Hi there, that's me. I'm Diane. I'm calling you from Toronto.
@@ -2618,7 +2618,7 @@ Sure.
 If I knew about this last spring, and other people knew about this, don't you think the government knew about it?
 
 [02:16:31] Art Bell:  
-Think the government gets warnings about stuff all the time. Now, does that translate to they absolutely believed it really, for a hundred percent certain, would happen? Could have stopped it and just let it happen for some reason, like the one that man just outlined.
+Think the government gets warnings about stuff all the time. Now, does that translate to they absolutely believed it really, for 100% certain, would happen? Could have stopped it and just let it happen for some reason, like the one that man just outlined.
 
 [02:16:50] Kathleen Keating:  
 Well, I don't know. I mean, they've had some specific information from Rockman, who was in jail. A guy next to him was hearing what was going on, and he reported it to the FBI.

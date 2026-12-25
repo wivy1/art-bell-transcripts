@@ -2972,7 +2972,7 @@ Yeah, yeah. Okay, I actually went down to his lecture in Atlanta last November.
 Oh, there are a lot of people though who really that's why I put the man on the air because people by the gazillions have been asking me to do so. So
 
 [03:05:35] Caller 30 (Jeffrey):  
-Yeah, absolutely, he's a very interesting man. That's for sure. Yes, I actually saw the man when he was being overshadowed by Maitreya, which at the beginning and the end of his lecture he does an overshadowing, and this lasted about 20 minutes. Perfectly silent room, lights dimmed down to about 50 percent, and I swear to you, he was glowing, okay, like a lighthouse. He was glowing. It was the weirdest thing I've ever seen in my life.
+Yeah, absolutely, he's a very interesting man. That's for sure. Yes, I actually saw the man when he was being overshadowed by Maitreya, which at the beginning and the end of his lecture he does an overshadowing, and this lasted about 20 minutes. Perfectly silent room, lights dimmed down to about 50%, and I swear to you, he was glowing, okay, like a lighthouse. He was glowing. It was the weirdest thing I've ever seen in my life.
 
 [03:06:05] Art Bell:  
 Well, I have learned not to mock or not to disbelieve just about anything because I've been caught up too many times, brought up short when something turns out to be true. So, I'm, you know, I just remain open.

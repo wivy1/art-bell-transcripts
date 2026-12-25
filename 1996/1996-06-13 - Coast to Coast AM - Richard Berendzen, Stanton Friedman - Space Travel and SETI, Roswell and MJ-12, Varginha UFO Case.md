@@ -618,7 +618,7 @@ The second number we would love to know is the density of the universe. In other
 Mm-hmm.
 
 [01:07:04] Richard Berendzen:  
-The amount of mass per unit volume on average across the entire cosmos. Now, one of the difficulties we have with that is we add up the masses of everything that we see, all of the stars, all the planets, everything, and we are only getting about five percent of the total mass. The huge amount of mass that's out there we can't detect. It is the famous, or notorious, missing mass or dark matter. It used to be called missing mass and the more modern term is dark matter. Dark matter meaning simply that it's out there, but it's dark, it's nonluminous, it's nonglowing.
+The amount of mass per unit volume on average across the entire cosmos. Now, one of the difficulties we have with that is we add up the masses of everything that we see, all of the stars, all the planets, everything, and we are only getting about 5% of the total mass. The huge amount of mass that's out there we can't detect. It is the famous, or notorious, missing mass or dark matter. It used to be called missing mass and the more modern term is dark matter. Dark matter meaning simply that it's out there, but it's dark, it's nonluminous, it's nonglowing.
 
 Where might it be? My personal guess is that it's in the form of things called brown dwarfs, which are small objects, not massive enough to turn on their nuclear furnace and become stars. They're more massive than Jupiter, but not as massive as even a small star.
 
@@ -701,7 +701,7 @@ And now you want to push it to 60%. You've got to put in an enormous amount of e
 Huh.
 
 [01:12:41] Richard Berendzen:  
-Now, if you get it up to 90 percent of the speed of light, it will require the energy of the sun itself. And what you do is not increase the speed, you just increase the mass of the object. And so it never quite gets there. It gets to 99.9, 99.99, and there's all kinds of logic problems if you could go faster than the speed of light. Just as an example, normally I'd hit a glass, it'd fall to the ground, the glass breaks. If you can go faster than the speed of light, then the glass could break and then jump up on the top of the table.
+Now, if you get it up to 90% of the speed of light, it will require the energy of the sun itself. And what you do is not increase the speed, you just increase the mass of the object. And so it never quite gets there. It gets to 99.9, 99.99, and there's all kinds of logic problems if you could go faster than the speed of light. Just as an example, normally I'd hit a glass, it'd fall to the ground, the glass breaks. If you can go faster than the speed of light, then the glass could break and then jump up on the top of the table.
 
 [01:13:14] Art Bell:  
 Huh. Just one little caveat, and that's what we talked about earlier. You still would not be going faster than the speed of light, but if you could do this black hole horizon event trick, you might come out somewhere else, and the effect would be, not really traveling faster than light, but it would certainly seem so.

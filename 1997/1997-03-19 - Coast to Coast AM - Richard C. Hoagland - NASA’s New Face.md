@@ -296,7 +296,7 @@ No, because the Harp is microwave and low frequency radio waves, and you can't p
 What is going to happen if we do not take the kind of steps you outlined and we continue to lose ozone? What is going to happen?
 
 [00:32:00] Richard C. Hoagland:  
-Well, you'll be darting from building to building wearing thirty five sunblock and three layers of sunglasses, and you'll be you know living off very expensive vegetables grown in hydroponic gardens. But that's only going to be the people in the upper one percent of income because other people won't be able to afford vegetables, etc., etc., etc. In other words, without ozone, the whole damn life support system of the planet collapses, and we're in deep doo doo.
+Well, you'll be darting from building to building wearing thirty five sunblock and three layers of sunglasses, and you'll be you know living off very expensive vegetables grown in hydroponic gardens. But that's only going to be the people in the upper 1% of income because other people won't be able to afford vegetables, etc., etc., etc. In other words, without ozone, the whole damn life support system of the planet collapses, and we're in deep doo doo.
 
 [00:32:24] Art Bell:  
 Well, then I think we are because here, listen to this, Richard. We are, but the U.S. We use an enormous amount of the world's resources, energy resources. Now, the rest of the world. I went to China. I saw it, Richard. I know what's going on, and so many other spots in the world. They want what we've got, and the only way they're going to get there right now is the same way we did. So if you think there's depletion going on now, you just wait till some of these other countries begin to crank up industrially.

@@ -333,7 +333,7 @@ Generally, they ask for volunteers from the audience. Maybe thirty people will g
 
 There are very quick things you can do to determine someone's suggestibility level. You could ask everyone to stand with their hands out in front of them, walk down the row, push on their hands. Those who offer the least resistance would be the most suggestible, and you would eliminate any people in a stage show who were not extremely suggestible. 
 
-They say that about ten percent of the population has the ability to achieve what's known as a somnambulistic level state. That's a very deep level of hypnosis, and it's from that state that suggestions given by a stage hypnotist are acted upon.
+They say that about 10% of the population has the ability to achieve what's known as a somnambulistic level state. That's a very deep level of hypnosis, and it's from that state that suggestions given by a stage hypnotist are acted upon.
 
 [00:34:05] Art Bell:  
 So, in other words, out of thirty, they find several really good,

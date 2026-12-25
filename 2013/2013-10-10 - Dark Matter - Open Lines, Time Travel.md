@@ -313,7 +313,7 @@ It is because now some of those people that I was fond of in that time, particul
 Quick question for you. I have a quick question for you. If you could time travel and you could go any time, where would you go? When would you go? What would you what to? What year would you go?
 
 [00:28:16] Caller 6 (Anne Marie):  
-I would try to go back to nineteen sixty-three and warn the president, John F. Kennedy, not to go to Dallas.
+I would try to go back to 1963 and warn the president, John F. Kennedy, not to go to Dallas.
 
 [00:28:27] Art Bell:  
 You know, thank you very much. That's a good answer. Even, can you imagine trying to do that if you could? If you could go back, and you could warn President Kennedy that he was going to be shot in Dallas, think of how that would go. You'd go back with the sure knowledge that President Kennedy was going to be assassinated, the absolute knowledge that he was going to be assassinated, and you would run. I'm sure you'd tell the Secret Service. You'd try to get to the very president himself and say, "Mr. President, you're going to be shot." You go to Dallas, and you know where you'd end up. You'd end up in a Secret Service holding cell. This is the problem that I see with time travel. Now, perhaps you could go to the book repository and attempt to stop it that way. But if you went back and told the secret service, or tried to tell the president, warn him, whatever, as that lady said, you'd end up in a holding cell for sure. Dark Matter, you're on the air. Hello. Hello.

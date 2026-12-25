@@ -1577,7 +1577,7 @@ Oh, sure.
 That there will be rains that fall from the heavens and balls of fire which fall upon the earth, leaving marks upon the mother's robe. And meteors or debris will fall from space. The rain of fire is told about in the prophecies of the ancients. Will come to be. I'm talking about the many areas will begin to notice changes in land formations. 1998 will be particularly devastating to Japan, England, Central America. Events will transpire that will facilitate the reemergence of the USSR as a country once again, and the prophecy of the bear and the lion shall begin to manifest.
 
 [02:20:01] Art Bell:  
-Why that wouldn't surprise me. Russia right now, the stock market there is down like fifty or sixty percent, some horrible amount. They're talking about Indonesia. What's been going on in Indonesia? Going on in Russia? Are they expected shortly? That was on CNN last night. I'm not making this stuff up, you know. And so, what could come of that? Obviously, would be after chaos, iron rule, and the iron rule that the Russians know is the old communist iron hand. So, for that to come back, wouldn't surprise me.
+Why that wouldn't surprise me. Russia right now, the stock market there is down like 50 or 60%, some horrible amount. They're talking about Indonesia. What's been going on in Indonesia? Going on in Russia? Are they expected shortly? That was on CNN last night. I'm not making this stuff up, you know. And so, what could come of that? Obviously, would be after chaos, iron rule, and the iron rule that the Russians know is the old communist iron hand. So, for that to come back, wouldn't surprise me.
 
 [02:20:39] Robert Ghost Wolf:  
 No, I think it's happening. We can read about it.

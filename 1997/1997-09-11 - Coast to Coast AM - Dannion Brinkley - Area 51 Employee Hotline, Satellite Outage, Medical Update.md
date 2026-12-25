@@ -881,7 +881,7 @@ Yeah, me too, especially in the last fifty years. And in a parallel universe, di
 All right, listen. I have only about a minute left, so quickly sum up or say whatever you would like to say to everybody out there about where you work.
 
 [00:57:35] Caller 1 (Steve):  
-Area 51's main purpose is to basically build weapons, but it was taken over in nineteen eighty six. It was taken over by the people from Lanulos, and when they took it over, that's when I came in there. I was put in there to supervise what was going on in the lower levels.
+Area 51's main purpose is to basically build weapons, but it was taken over in 1986. It was taken over by the people from Lanulos, and when they took it over, that's when I came in there. I was put in there to supervise what was going on in the lower levels.
 
 [00:57:59] Art Bell:  
 All right. Well, I have no way of knowing whether one word of what you have said is true, but you said it well.

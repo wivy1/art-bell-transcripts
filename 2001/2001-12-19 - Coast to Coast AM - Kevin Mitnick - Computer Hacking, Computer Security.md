@@ -452,7 +452,7 @@ Oh, I well, that was the excuse they used among many other myths that you know n
 You didn't laugh, did you?
 
 [00:51:55] Kevin Mitnick:  
-I kind of like, oh, the judge isn't going to believe this. You know, here the credibility is going to go out the door, and yet apparently, when you know a federal prosecutor or federal law enforcement speaks, apparently the judicial system you know believes them a hundred percent for you know, and that's I guess that's how it just that's how it goes.
+I kind of like, oh, the judge isn't going to believe this. You know, here the credibility is going to go out the door, and yet apparently, when you know a federal prosecutor or federal law enforcement speaks, apparently the judicial system you know believes them 100% for you know, and that's I guess that's how it just that's how it goes.
 
 [00:52:16] Art Bell:  
 Well, I mean, if they believe that your time would have not only would they not have let you near a phone, you'd have had to have been gagged full time, so you couldn't whistle. You know.
@@ -722,7 +722,7 @@ Oh, hacking was fun. I mean, that's that was the reason you know that I was invo
 Okay, well here is the problem today. We have the internet going strongly today, and when somebody like yourself discovers something, it is then quickly, of course, published on the internet somewhere, and then a million people who are not really skilled hackers, but script kiddies, just grab on to what you have written and posted, and now you have a gazillion people out there doing serious damage.
 
 [01:16:01] Kevin Mitnick:  
-Well, that's that. We're going to get into the debate. This is called what they call the full disclosure debate. In other words, when there's vulnerability researchers, people that either get paid or they have a hobby of you know figuring out you know certain security vulnerabilities with an operating systems or applications. What has been done in the past is these vulnerability researchers would report it to like there was one organization that is well known called CERT, Computer Emergency Response Team that's run by it's run out of Carnegie Mellon University, and what CERT would normally do is be the liaison between the vulnerability discoverer and the company whose product has the security flaw. And what ended up happening is these the software manufacturers would either bury their head in the sand and not fix the problem, or take forever to fix the problem, or just say, oh, it's theoretical; it really doesn't exist. And what would end up happening is all these computer systems out there would be vulnerable except to the people that knew how to exploit the vulnerabilities. So what ended up happening is you know there became a full disclosure movement that when a vulnerability is discovered, it's immediately posted to like a mailing list such as Bugtraq, which is available on `SecurityFocus.com`, right? And what it does is it kind of forces the manufacturer to the software manufacturer, like one of the biggest ones is Microsoft, of course, to fix the security problems.
+Well, that's that. We're going to get into the debate. This is called what they call the full disclosure debate. In other words, when there's vulnerability researchers, people that either get paid or they have a hobby of you know figuring out you know certain security vulnerabilities with an operating systems or applications. What has been done in the past is these vulnerability researchers would report it to like there was one organization that is well known called CERT, Computer Emergency Response Team that's run by it's run out of Carnegie Mellon University, and what CERT would normally do is be the liaison between the vulnerability discoverer and the company whose product has the security flaw. And what ended up happening is these the software manufacturers would either bury their head in the sand and not fix the problem, or take forever to fix the problem, or just say, oh, it's theoretical; it really doesn't exist. And what would end up happening is all these computer systems out there would be vulnerable except to the people that knew how to exploit the vulnerabilities. So what ended up happening is you know there became a full disclosure movement that when a vulnerability is discovered, it's immediately posted to like a mailing list such as Bugtraq, which is available on `securityfocus.com`, right? And what it does is it kind of forces the manufacturer to the software manufacturer, like one of the biggest ones is Microsoft, of course, to fix the security problems.
 
 [01:17:30] Art Bell:  
 Sure.
@@ -1034,10 +1034,10 @@ Well, a lot of it was a combination. When for those that don't know, social engi
 Getting next to a secretary and get the password, whatever.
 
 [01:43:27] Kevin Mitnick:  
-Right, but it's really not that simple. Just simply calling up a secretary. I mean, there's it gets to be you know a real, it becomes like a real confidence game. But what in my attacks it was largely a combination of both technical and social engineering. But so in the social engineering, I was pretty much you know, I'd use maybe you know 60 to 80 percent in the attacks that I've done. But also you'd have to get to use the technical you'd have to use your technical skills to. Okay. I think I'll elevate your privileges.
+Right, but it's really not that simple. Just simply calling up a secretary. I mean, there's it gets to be you know a real, it becomes like a real confidence game. But what in my attacks it was largely a combination of both technical and social engineering. But so in the social engineering, I was pretty much you know, I'd use maybe you know 60 to 80% in the attacks that I've done. But also you'd have to get to use the technical you'd have to use your technical skills to. Okay. I think I'll elevate your privileges.
 
 [01:44:02] Art Bell:  
-60 to 80 percent was social engineering.
+60 to 80% was social engineering.
 
 [01:44:05] Kevin Mitnick:  
 Well, in a combination.
@@ -1178,7 +1178,7 @@ Inviting me over? It's. I don't think I'm allowed to do that, am I? I can watch 
 You're probably. Are you allowed to watch somebody else on a computer?
 
 [01:56:51] Kevin Mitnick:  
-Yeah, certainly. I could stand behind anyone that's on the internet. I can be right there and even say, "Hey, you know, check out `freekevin.com` or check out `Yahoo.com`." And-
+Yeah, certainly. I could stand behind anyone that's on the internet. I can be right there and even say, "Hey, you know, check out `freekevin.com` or check out `yahoo.com`." And-
 
 [01:57:01] Art Bell:  
 Really?

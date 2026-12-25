@@ -605,7 +605,7 @@ But you see, is the Bible holy? Is it a beautiful word? Of course it is, because
 All right, well, you are right up there at the very elite top of those who are thought to be psychics in the world right now. How did you get there? Why did you get there?
 
 [01:01:46] Sylvia Browne:  
-Well, I think it's like I told you, Art. I think probably it's only you're only as good as your last reading. You know what I mean? If you just keep on keeping on. I mean, you know, I think people have known me long enough, and I've been around long enough to know that I'm not a hundred percent. But my God, I better be pretty close on the mark. Can I be mistaken? You bet I can. But I better be more right than wrong.
+Well, I think it's like I told you, Art. I think probably it's only you're only as good as your last reading. You know what I mean? If you just keep on keeping on. I mean, you know, I think people have known me long enough, and I've been around long enough to know that I'm not 100%. But my God, I better be pretty close on the mark. Can I be mistaken? You bet I can. But I better be more right than wrong.
 
 [01:02:15] Art Bell:  
 Are you?

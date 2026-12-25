@@ -586,7 +586,7 @@ No, no. You you said why did we start the
 War? Well, yeah. Why
 
 [00:35:24] Caller 8 (Robert):  
-We didn't start the war? What was that in nineteen ninety-one, sir?
+We didn't start the war? What was that in 1991, sir?
 
 [00:35:29] Art Bell:  
 No, what this one though?
@@ -1508,7 +1508,7 @@ So if they're that far ahead of us and they don't want to be seen on radar, they
 That's the only thing I can come to.
 
 [01:32:58] Nick Pope:  
-I would agree with you on that, and it's interesting. Again, talking, looking back at some of the things we've spoken about in in the earlier part of the show. Of course, the Belgium UFO from nineteen ninety that was tracked on radar, and of course, the fact that it was tracked on radar is what caused them to launch the two F-16 fighter interceptors. The nineteen ninety three sightings that I spoke about weren't tracked on radar. Although, when I really dug down into it, I did find one or two inconclusive returns. I actually looked at the the radar data myself, together with an air force officer for that.
+I would agree with you on that, and it's interesting. Again, talking, looking back at some of the things we've spoken about in in the earlier part of the show. Of course, the Belgium UFO from 1990 that was tracked on radar, and of course, the fact that it was tracked on radar is what caused them to launch the two F-16 fighter interceptors. The 1993 sightings that I spoke about weren't tracked on radar. Although, when I really dug down into it, I did find one or two inconclusive returns. I actually looked at the the radar data myself, together with an air force officer for that.
 
 [01:33:38] Art Bell:  
 Oh, kidding!

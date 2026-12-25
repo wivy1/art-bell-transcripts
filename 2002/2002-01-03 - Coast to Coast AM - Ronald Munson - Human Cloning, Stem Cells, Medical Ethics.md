@@ -1475,7 +1475,7 @@ Or it makes pigs more human, and it blurs the line between species.
 Right. Right. Right. Exactly.
 
 [02:00:18] Ronald Munson:  
-Now, I don't believe this is a worry myself. Okay. The reason I don't think that's a worry because we already share something like 98 percent of our DNA with other mammals. But the closer we get to the primates, the closer it is. The closer we are to the great apes, the closer we are to the chimps.
+Now, I don't believe this is a worry myself. Okay. The reason I don't think that's a worry because we already share something like 98% of our DNA with other mammals. But the closer we get to the primates, the closer it is. The closer we are to the great apes, the closer we are to the chimps.
 
 [02:00:39] Art Bell:  
 Yeah, but if we decide to suddenly share, say, 99%, oh boy, what a big I mean, 2% makes a lot of difference right now. So 1% seems to me half of that make a lot of difference, and you could end up with a whole new.

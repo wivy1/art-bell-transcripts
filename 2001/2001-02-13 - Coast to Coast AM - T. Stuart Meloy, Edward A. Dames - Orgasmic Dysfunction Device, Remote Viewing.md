@@ -368,7 +368,7 @@ I see. So again, it's reinforced that this is working, and by now, no doubt, you
 I have a good idea. I don't. I'd have to say this has not been studied systematically. So, which is pretty much the next step, as far as I'm concerned. But yeah, I think I have a pretty clear idea where we need to go.
 
 [00:27:36] Art Bell:  
-All right. It is a fact in America, in the world, I suppose, is it not? That about 30 percent of women over 30, about a third of all women-that's a lot of women-never experience orgasm. Is that right?
+All right. It is a fact in America, in the world, I suppose, is it not? That about 30% of women over 30, about a third of all women-that's a lot of women-never experience orgasm. Is that right?
 
 [00:27:51] T. Stuart Meloy:  
 Those are the figures I'm familiar with. I've heard higher figures too. Since all this started, all sorts of figures have been bandied about.

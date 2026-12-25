@@ -1263,7 +1263,7 @@ To talk with Art Bell, call the wildcard line at area code 775-727-1295. The fir
 Back when I was probably some degree recklessly experimenting with this newfound power, if that's what you want to call it,I remember, I remember calling it the law of unintended consequences. But Dean Radin said it very elegantly. Being on an airplane, remember that? Trying to spoon bend and then thinking about the aircraft wing. You know, if the plane had gone down, there simply would have been an intensive FAA investigation, which probably would have ended with a sentence like structural failure or something, but that would have been deemed absurd. So that's a much more elegant way of explaining the whole thing. The law of unintended consequences-that certainly would have been one. I believe we were just about to get something even more fantastic, Dean.
 
 [01:28:59] Dean Radin:  
-Yes. In August of 2000, I launched a website called GotPsi.com, in which we have a suite of psi games, little games that people can take to see if they might be psychic.
+Yes. In August of 2000, I launched a website called gotpsi.com, in which we have a suite of psi games, little games that people can take to see if they might be psychic.
 
 [01:29:17] Art Bell:  
 All right, again, that's GotPsi. That's G O T P S I, right? Right.

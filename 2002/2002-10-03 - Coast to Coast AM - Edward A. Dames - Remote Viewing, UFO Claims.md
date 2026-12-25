@@ -2275,7 +2275,7 @@ It is true. The Sumerians were describing it right. Sometimes it comes in and it
 Yeah, half mile. Well, your Doctor Doom hat has served you well this night. We're about out of program. Ed, if you want one more time, if you want to give a plug for anything, do it fairly quickly.
 
 [02:45:06] Edward A. Dames:  
-All right. If you would like to attend one of my workshops in the West or in L.A., order the Mindazzle kit or our workshop videos, all training tools. I'm a teacher. That's what I do. You can call, and there are live operators 24 hours. 1-800-441-8547, 1-800-441-8547, or you can go to `RemoteViewing2002.com`, and or via directly, or go through Keith Rowland's website at `artbell.com`.
+All right. If you would like to attend one of my workshops in the West or in L.A., order the Mindazzle kit or our workshop videos, all training tools. I'm a teacher. That's what I do. You can call, and there are live operators 24 hours. 1-800-441-8547, 1-800-441-8547, or you can go to `remoteviewing2002.com`, and or via directly, or go through Keith Rowland's website at `artbell.com`.
 
 [02:45:38] Art Bell:  
 Always got the links there, of course. Remember, folks, if you don't see tonight's guest and you go to recent guests or older guests or whatever, and it's always the links remain there for you to follow. Okay, Ed. From one future limbless body to another. You have a great night. Go to work on what you can, and we'll do another program soon. But this one scared the hell out of me.

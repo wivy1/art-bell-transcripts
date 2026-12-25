@@ -467,7 +467,7 @@ And you're on national radio, and you can share them. And then some people may c
 Oh, you're right. I get exactly the same thing. Even people who finally come forward on the radio won't even tell their own family members, but once they hear somebody else say it happened, it's like they can't get on the air quick enough to say, "Yeah, it happened to me too."
 
 [00:55:39] Douglas G. Richards:  
-I'll give you a good example of a kind of experience that's quite common, out-of-body experiences. People might think, "Oh my goodness, that's awfully strange." But there was a survey done, in fact, a couple surveys that have shown that about 14 percent of the people out there in the general population have them. And one survey done at the University of Virginia found that 25 percent of the students had had them, and not while on drugs, just in ordinary states of consciousness.
+I'll give you a good example of a kind of experience that's quite common, out-of-body experiences. People might think, "Oh my goodness, that's awfully strange." But there was a survey done, in fact, a couple surveys that have shown that about 14% of the people out there in the general population have them. And one survey done at the University of Virginia found that 25% of the students had had them, and not while on drugs, just in ordinary states of consciousness.
 
 [00:56:01] Art Bell:  
 Well, I'm not. I don't think in these areas I'm a brave person. I've done a number of shows on OBEs, and I will tell you this: I have come to the stage where I have experienced the paralysis. You know, sleep paralysis, and I am ab and I have consciously tried. I am absolutely unable to allow myself to let go. It scares me so badly that I inevitably jerk myself back, and I won't let it happen. There's maybe I'm too much of a control freak. I don't know, but I come right to the edge of what I think is the beginning of an OBE, and I always pull back. I'm afraid of it.
@@ -713,7 +713,7 @@ Sometimes you'll have the opposite problem too. That what happens is that people
 And then there are also those who do not experience the warm light, the tunnel, the relatives, any of that. It's not very widely reported because people don't like to talk about it. But they had horrid experiences, even hellish experiences. Now, this is one that you really would be unlikely to tell in public.
 
 [01:31:15] Douglas G. Richards:  
-Yeah, I when I did a survey, it was of a couple hundred people, and I think that there weren't a lot of those, but I would say at least ten percent of the near-death experiences were pretty negative. And it's been written about. It's not the sort of thing that sells popular books, and so I find a lot less written about the negative ones than the positive ones. I know. People are less willing to share them, but it does seem to happen now and then.
+Yeah, I when I did a survey, it was of a couple hundred people, and I think that there weren't a lot of those, but I would say at least 10% of the near-death experiences were pretty negative. And it's been written about. It's not the sort of thing that sells popular books, and so I find a lot less written about the negative ones than the positive ones. I know. People are less willing to share them, but it does seem to happen now and then.
 
 [01:31:40] Art Bell:  
 What would that say to you, or would you stay away from trying to analyze that? It, you know, to obviously to a religious person, it would say a lot.

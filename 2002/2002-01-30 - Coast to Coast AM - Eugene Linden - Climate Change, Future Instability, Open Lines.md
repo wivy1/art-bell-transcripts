@@ -1600,7 +1600,7 @@ My name's Vern. I'm from Astoria, Oregon. And Eugene, I must say, I am very impr
 Well, of course, yes. As I mentioned, caller, we have links on my website, and of course,
 
 [02:21:31] Eugene Linden:  
-And I've got a website too, `EugeneLinden.com`, which is brand new, and we'll have some links to some of these sites as I get it going. Right now, it's, but it is up and running.
+And I've got a website too, `eugenelinden.com`, which is brand new, and we'll have some links to some of these sites as I get it going. Right now, it's, but it is up and running.
 
 [02:21:43] Art Bell:  
 Yeah, and we've got a link to that on my website right now.

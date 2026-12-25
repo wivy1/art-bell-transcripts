@@ -82,7 +82,7 @@ You know what I think is going on? What you just said.
 What?
 
 [00:28:12] Caller 2:  
-I think because the time that we're in, I believe that we're being attacked, because we're in the very last days, and I'm going to tell somebody that maybe they need to go see the Passion, and then get a hold of the `AncientManuscript.com` website, get information that Glenn Kimball has, and it'll change their whole life.
+I think because the time that we're in, I believe that we're being attacked, because we're in the very last days, and I'm going to tell somebody that maybe they need to go see the Passion, and then get a hold of the `ancientmanuscript.com` website, get information that Glenn Kimball has, and it'll change their whole life.
 
 [00:28:35] Art Bell:  
 You could be right.

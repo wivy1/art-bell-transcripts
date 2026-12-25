@@ -122,7 +122,7 @@ Faith.
 Faith. That's the word, faith.
 
 [00:28:52] Art Bell:  
-All right, sir. Well, that's what the doctor was talking about. Faith that it didn't seem to matter in what, and I know that's going to bother a lot of people, including me, in a lot of ways. But faith seemed to be the key. That's what he said, and I thought it was a wise comment. He didn't attribute it to God necessarily. He didn't rule it out. He said faith in God is one form of faith. But if you have faith that a little pill that has nothing but sugar in it is going to cure your ill, and then seventy to ninety percent of the time it does. Then I think we're talking about the power of our own brains, which we continue to vastly underestimate, in my opinion. East of the Rockies, you're on the air. Hi.
+All right, sir. Well, that's what the doctor was talking about. Faith that it didn't seem to matter in what, and I know that's going to bother a lot of people, including me, in a lot of ways. But faith seemed to be the key. That's what he said, and I thought it was a wise comment. He didn't attribute it to God necessarily. He didn't rule it out. He said faith in God is one form of faith. But if you have faith that a little pill that has nothing but sugar in it is going to cure your ill, and then 70 to 90% of the time it does. Then I think we're talking about the power of our own brains, which we continue to vastly underestimate, in my opinion. East of the Rockies, you're on the air. Hi.
 
 [00:29:37] Caller 3 (Ann):  
 Good morning, Art. This I'm Ann from Clearwater.
@@ -4010,7 +4010,7 @@ Yeah, well, there's more to do on the west coast, anyway. So you can have that.
 What do you think the odds are on one of these foul little things are has already made it into the country?
 
 [03:22:57] Caller 48 (Chip):  
-I think it's about fifty percent. I would think it would be a great idea for their side to do that. I mean, they could detonate it from a remote area, and they never have to launch a ballistic missile.
+I think it's about 50%. I would think it would be a great idea for their side to do that. I mean, they could detonate it from a remote area, and they never have to launch a ballistic missile.
 
 [03:23:10] Art Bell:  
 That's right. So if you need something to be worried about, worry about that. That's all in my book. Believe me, it's a very substantial portion of the book. So none of this, none of it surprises me. None of it. You will find it shamelessly, he plugs, in The Quickening by Art Bell. And get go to your bookstore wherever your bookstore is and request it. If they don't have it, they can get it very quickly. Now it's distributed nationwide. Check it out! Check it out! Number 22, hardcover nonfiction. Number six, hardcover nonfiction, business, on the New York Times bestseller list. East of the Rockies, you're on the air. Hello.

@@ -1423,7 +1423,7 @@ Nancy.
 Nancy. Nancy. What I'd like to say, I've had people speak to me about the same thing, and what I, first of all, I'll say that I would never choose to convince or persuade anyone of anything because that's not what this is all about. We're simply offering possibilities, and when we go back into those original texts, pre-1,700 years ago, they're very much aligned with everything that we're saying now. It's only after the distortions of seventeen hundred years ago, and then later in the fifteenth century.
 
 [01:47:00] Art Bell:  
-You know, Gregg, I don't think that either Nancy nor myself are arguing with you with regard to your belief in an ancient civilization, or for that matter, a lot of the rest of the stuff that you've said. What we're saying is that we believe that a good twenty percent or less or more, whatever you want to assign percentage-wise, of people would not be able to begin to accept it. Would regard this as from the devil. Absolutely. And there would be violence on a scale that you can't imagine at this time.
+You know, Gregg, I don't think that either Nancy nor myself are arguing with you with regard to your belief in an ancient civilization, or for that matter, a lot of the rest of the stuff that you've said. What we're saying is that we believe that a good 20% or less or more, whatever you want to assign percentage-wise, of people would not be able to begin to accept it. Would regard this as from the devil. Absolutely. And there would be violence on a scale that you can't imagine at this time.
 
 [01:47:35] Gregg Braden:  
 You know where I see that changing, Art, is for people.

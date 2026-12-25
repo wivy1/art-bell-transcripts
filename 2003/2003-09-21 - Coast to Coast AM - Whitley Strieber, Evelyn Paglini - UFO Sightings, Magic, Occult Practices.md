@@ -2123,16 +2123,16 @@ What was your website again?
 Oh, it's `mysticalblend.com`.
 
 [02:22:51] Caller 5 (Tammy):  
-`Mysticalblend.com`. Okay, thank you very much.
+`mysticalblend.com`. Okay, thank you very much.
 
 [02:22:53] Art Bell:  
-`Mysticalblend.com`, right?
+`mysticalblend.com`, right?
 
 [02:22:54] Evelyn Paglini:  
 Yes.
 
 [02:22:54] Art Bell:  
-`Mysticalblend.com`. That shouldn't be too hard for you. All first time caller line. You're on the air with Dr. Evelyn Paglini. Good morning. Hello.
+`mysticalblend.com`. That shouldn't be too hard for you. All first time caller line. You're on the air with Dr. Evelyn Paglini. Good morning. Hello.
 
 [02:23:06] Caller 6 (Mary):  
 Hello, Miss Evelyn.

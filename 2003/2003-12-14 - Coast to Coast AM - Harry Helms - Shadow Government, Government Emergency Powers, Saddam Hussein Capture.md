@@ -1523,7 +1523,7 @@ Yes, indeed. As I note in my book, in the '90s, the U.S. military began conducti
 Boy, that's a sobering statistic. That was how at what percentage again, please?
 
 [01:51:01] Harry Helms:  
-The exact percentage would be that 26.34 percent would be willing to fire upon civilians if so ordered by their superiors, and this was done in a 1994 study by Lieutenant Commander Ernest Cunningham for a degree, a master's degree. He was working on at the Naval-
+The exact percentage would be that 26.34% would be willing to fire upon civilians if so ordered by their superiors, and this was done in a 1994 study by Lieutenant Commander Ernest Cunningham for a degree, a master's degree. He was working on at the Naval-
 
 [01:51:23] Art Bell:  
 Yeah, I remember. I remember the big controversy about all of that. But here I go. I'm going to play devil's advocate again. If twenty some odd percent would shoot fellow Americans, that means seventy some odd percent wouldn't.

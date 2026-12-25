@@ -532,7 +532,7 @@ Step two, the doctor will give you a shot in the arm, not to cure, you know, mea
 And then eventually, we will cure old age, right? As a matter of fact, I have a aging. I have a Dr. Klatz that I've interviewed, and he said, "Look, if you if you can hang on for about another thirty-five or forty years, he thinks there will be an answer that will allow the cessation or even the reversal of the aging process."
 
 [00:41:06] Michio Kaku:  
-That's right. You know, already we can double the lifespan of many animals. We can double their lifespan. Already, just about four months ago, a mouse was genetically bred for the first time in history to live 35 percent longer.
+That's right. You know, already we can double the lifespan of many animals. We can double their lifespan. Already, just about four months ago, a mouse was genetically bred for the first time in history to live 35% longer.
 
 [00:41:23] Art Bell:  
 Wow!

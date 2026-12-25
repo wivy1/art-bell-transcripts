@@ -1408,7 +1408,7 @@ Yes, and you can transmit. I have gotten ill after a flight, in fact, to Paris, 
 That's right.
 
 [02:30:10] Philip M. Tierno:  
-And three days later, into my Paris trip, I developed the symptoms of a cold. Unfortunately, those in closest proximity to individuals are more susceptible. Interestingly enough, a few years ago, the air packs that airplanes used, used to be closed, and about fifty percent of them during a flight to save on fuel. These air packs allow fresh air to come in and to mix with the cabin air, and that helps a great deal in fighting such infections. But it cannot eliminate them totally. So you are subject to the vagaries of life, dependent upon the passenger list.
+And three days later, into my Paris trip, I developed the symptoms of a cold. Unfortunately, those in closest proximity to individuals are more susceptible. Interestingly enough, a few years ago, the air packs that airplanes used, used to be closed, and about 50% of them during a flight to save on fuel. These air packs allow fresh air to come in and to mix with the cabin air, and that helps a great deal in fighting such infections. But it cannot eliminate them totally. So you are subject to the vagaries of life, dependent upon the passenger list.
 
 [02:30:52] Art Bell:  
 Well, it's inevitable.

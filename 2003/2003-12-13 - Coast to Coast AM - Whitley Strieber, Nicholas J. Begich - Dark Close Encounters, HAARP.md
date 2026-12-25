@@ -455,7 +455,7 @@ Of course it's effective. It's like prayer or mass meditation on a on an event o
 Very powerful, but it worked well for me. And what I was going to say is I won't belabor it, but if you press on, listen now on my website on the right side of the homepage, the very bottom thing on the list that comes up, it spawns a Windows Media Player. You have to have that to work. It is a meditation about protection. It is the meditation that I used for years, that it that my experience stopped being negative and became, I wouldn't say positive, but became damned interesting, and not no longer it didn't. It ceased to seem dangerous after about the first year or so, and I think it was effective. And so that's there. That's what I have to offer.
 
 [00:41:52] Art Bell:  
-Okay, that and a whole lot more on your website, which is and I depend on it heavily for interesting information. `Unknowncountry.com`, right?
+Okay, that and a whole lot more on your website, which is and I depend on it heavily for interesting information. `unknowncountry.com`, right?
 
 [00:42:00] Whitley Strieber:  
 That's right. Daily news of the edge every day.

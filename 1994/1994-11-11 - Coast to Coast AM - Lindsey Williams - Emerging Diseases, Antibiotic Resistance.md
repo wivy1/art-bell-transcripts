@@ -197,7 +197,7 @@ Well, in Richard Preston's book, he says five hundred and fifty thousand were ki
 [00:17:13] Art Bell:  
 All right, Lindsey Williams, hold on just a moment. We'll come right back to you. He is my guest. We are discussing new diseases, Lindsey. About four minutes until the bottom of the hour here.
 
-I've got a number of faxes. People knew that you were coming on, and they sent them. And I've got three questions from one fellow down in El Cajon, California. I've heard rumors that HIV or AIDS is affecting over eighty percent of the population in the Central African countries. What is the truth? Is it?
+I've got a number of faxes. People knew that you were coming on, and they sent them. And I've got three questions from one fellow down in El Cajon, California. I've heard rumors that HIV or AIDS is affecting over 80% of the population in the Central African countries. What is the truth? Is it?
 
 [00:17:46] Lindsey Williams:  
 Yes, from what I hear from people like Lorraine Day, that is correct. I had the privilege the other day of being on the platform with her in San Jose, California. Of course, she is a medical doctor, one of the leading physicians in one of the hospitals in Southern California. She says that Southeast Asia and many parts of Africa will be non-existent by the year 2000.
@@ -422,7 +422,7 @@ Well, you and I come in contact with so many things every day. I, especially, tr
 I've got a question for you, Lindsey. There was an earlier time in my life when I used to catch a lot of colds. Now I work from my home, and so I don't come in contact with a lot of people. But I do come in contact with people, and I haven't had a cold in years, and that almost scares me, Lindsey, because I always thought that getting a cold or the flu actually built the immune system because the immune system would be activated and would fight back, producing these various antibodies. And I've been a little worried that I haven't been getting sick.
 
 [00:39:02] Lindsey Williams:  
-I would say that you don't have much to be worried about. Really, be very excited because the doctor's office and the hospital, especially the operating room, can probably become one of the worst places in the world to pick up something. I understand that thirty percent of the people who go to a hospital now come out with something they did not have when they went in.
+I would say that you don't have much to be worried about. Really, be very excited because the doctor's office and the hospital, especially the operating room, can probably become one of the worst places in the world to pick up something. I understand that 30% of the people who go to a hospital now come out with something they did not have when they went in.
 
 [00:39:20] Art Bell:  
 That does not surprise me.

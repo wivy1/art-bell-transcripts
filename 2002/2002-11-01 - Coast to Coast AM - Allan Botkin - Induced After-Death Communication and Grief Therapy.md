@@ -853,7 +853,7 @@ Her grandfather, telling her to go ahead with the surgery. Those kind of experie
 What about people who somehow communicate with the dead in a dream state? How similar is that to what you do?
 
 [01:38:14] Allan Botkin:  
-The Guggenheims in their book "Hello from Heaven" of course discuss spontaneous after-death communications that occur with 20 percent of the population. They're not at all rare. ADCs frequently occur when people are asleep, but as I mentioned before, people generally say that the quality of their ADC during sleep is very different from quality of dreams.
+The Guggenheims in their book "Hello from Heaven" of course discuss spontaneous after-death communications that occur with 20% of the population. They're not at all rare. ADCs frequently occur when people are asleep, but as I mentioned before, people generally say that the quality of their ADC during sleep is very different from quality of dreams.
 
 [01:38:44] George Noory:  
 Let's go to first-time caller in Utah. Welcome to Coast to Coast. You're on the air with us. Go ahead.

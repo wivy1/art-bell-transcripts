@@ -1087,7 +1087,7 @@ A lot of them would say, "Well, we get some water." The correct answer to that q
 Yeah, I think that's a fun project. I I will actually watch the debates in hopes of somebody out there doing the you know the right thing.
 
 [01:55:02] Stephen Bassett:  
-So that's pretty much it for Disclosure Two Thousand. I'll close with this. Just not too long ago, Richard and I were in a position where I was really convinced we were going to get it in nineteen ninety eight. Richard was not so convinced; he thought it was going to be later. Now we have interestingly reversed roles, which now he is thinking that this is the year, certainly for the maybe for the beginning of it, if not a formal action.
+So that's pretty much it for Disclosure Two Thousand. I'll close with this. Just not too long ago, Richard and I were in a position where I was really convinced we were going to get it in 1998. Richard was not so convinced; he thought it was going to be later. Now we have interestingly reversed roles, which now he is thinking that this is the year, certainly for the maybe for the beginning of it, if not a formal action.
 
 [01:55:24] Art Bell:  
 Right.

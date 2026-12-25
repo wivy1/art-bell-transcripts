@@ -2720,7 +2720,7 @@ Absolutely
 That's another thing you put a photograph up on the website of a UFO and a lot of times people take pictures of UFOs that do come out blurry because they're scared they're in shock you know they don't get a good photograph well in your case you got very clear photographs and so what's the complaint what's the bitch they're too clear too clear
 
 [03:10:16] Jonathan Reed:  
-I want to say something in reality though we have had ninety percent positive reinforcing support from thousands I mean thousands of emailers and your listeners, Art. We have dedicated the book to you and your listeners.
+I want to say something in reality though we have had 90% positive reinforcing support from thousands I mean thousands of emailers and your listeners, Art. We have dedicated the book to you and your listeners.
 
 [03:10:36] Art Bell:  
 Oh, I didn't know that.

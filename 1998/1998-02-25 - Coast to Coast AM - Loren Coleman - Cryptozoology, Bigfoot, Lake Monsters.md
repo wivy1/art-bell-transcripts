@@ -302,7 +302,7 @@ Okay, I'll go that. I've got you. All right. What then? Assuming you were just o
 I yeah I would hopefully have some photographic equipment. So I'd want to take pictures. I'd want to notice. I'd want to be very quiet. I wouldn't want to approach it. I'd want to become part of the environment. And I think that what often happens when Bigfoots are encountered is that people run away. They're scared, frightened, and they leave behind lots of evidence. You know where the footprints are, or hair samples, or whatever. And they come back, and all they have is a sighting. And then immediately the ridicule factor gets thrown at them.
 
 [00:26:54] Art Bell:  
-Oh, I would bet you about only ten percent of the people who ever even see a Bigfoot report it to anybody at all, right? I mean, it's more than you know. This ridicule factor.
+Oh, I would bet you about only 10% of the people who ever even see a Bigfoot report it to anybody at all, right? I mean, it's more than you know. This ridicule factor.
 
 [00:27:05] Loren Coleman:  
 Oh yeah, oh yeah. I mean, I work in academia, and I'm very careful about who I talk about my 40 years of interest in Bigfoot, because it's all around us, and that's one of the reasons they haven't been found is because if you can't convince people to look, they won't see.

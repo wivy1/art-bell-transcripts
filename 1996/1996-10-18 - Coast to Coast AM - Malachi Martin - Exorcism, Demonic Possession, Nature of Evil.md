@@ -380,7 +380,7 @@ Yeah.
 I didn't even get to all the facets. Yeah. To me, it's many, many things. But you said there was a huge increase. Yeah. In the number of possessions, and I was going to ask you that. To me, that just adds to the pile. That is true. There's more now.
 
 [00:46:16] Malachi Martin:  
-It's about since 1975, when I really started noticed exorcisms in the United States. It's about it's about 800 percent increase in frequency. Oh my. In frequency, and it's extraordinary. It's extraordinary. And the one part of the phenomenon is this, Art, that now, for the first time, exorcists and psychiatrists are working closely together. And I work with psychiatrists. I do the spiritual side of it, and they do the psychiatric end of it. There's always a psychiatric preparation and follow up on after an exorcism.
+It's about since 1975, when I really started noticed exorcisms in the United States. It's about it's about 800% increase in frequency. Oh my. In frequency, and it's extraordinary. It's extraordinary. And the one part of the phenomenon is this, Art, that now, for the first time, exorcists and psychiatrists are working closely together. And I work with psychiatrists. I do the spiritual side of it, and they do the psychiatric end of it. There's always a psychiatric preparation and follow up on after an exorcism.
 
 [00:46:57] Art Bell:  
 You mentioned that one psychiatrist simply gave up psychiatry.
@@ -1873,7 +1873,7 @@ Pedophilia.
 Yes,
 
 [03:19:05] Malachi Martin:  
-There have. There's no doubt about it. There is a plague of pedophilia. Now, by the way, look out. There are 55,000 something, 55,000 priests in the dioceses of America, and of that, of that amount of 55,000, about approximately two to four percent have been found guilty of pedophilia. Have been pedophiliacs. It's still too much. and there's no Darabul. There's been a plague, and it's been worsened because of the policy of bishops to cover things up. Whereas, if you find a pedophile priest or layman, you go to the nearest precinct and report him. In my book, yes, but they didn't do that. They covered it up, and they transferred the man to another parish with more little boys and little girls to be violated, and therefore they have had a very severe amount of trouble. And by the way, since 1985, the church in America has spent well over 500 or 600 million dollars in out-of-court settlements.
+There have. There's no doubt about it. There is a plague of pedophilia. Now, by the way, look out. There are 55,000 something, 55,000 priests in the dioceses of America, and of that, of that amount of 55,000, about approximately 2 to 4% have been found guilty of pedophilia. Have been pedophiliacs. It's still too much. and there's no Darabul. There's been a plague, and it's been worsened because of the policy of bishops to cover things up. Whereas, if you find a pedophile priest or layman, you go to the nearest precinct and report him. In my book, yes, but they didn't do that. They covered it up, and they transferred the man to another parish with more little boys and little girls to be violated, and therefore they have had a very severe amount of trouble. And by the way, since 1985, the church in America has spent well over 500 or 600 million dollars in out-of-court settlements.
 
 [03:20:03] Art Bell:  
 Oh my!

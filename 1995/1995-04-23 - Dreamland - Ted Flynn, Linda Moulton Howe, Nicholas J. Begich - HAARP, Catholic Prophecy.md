@@ -437,7 +437,7 @@ And this is, in essence, what is being spoken about. We really have a one-world 
 And you know, take what's happening in Southern California, Northern California, with floods and a great deal of the country's produce. I've actually heard it's a very, very high percentage of all of the country's produce. I'd be a little reluctant to say because I'm not sure, but if if you have a serious economic or some sort of geological problem in California, it will affect the world. I remember when I was doing a lot of financial work just about five or six years ago, I saw that California, as a state, had the eighth largest GNP in the world, eighth largest gross national product.
 
 [00:48:05] Art Bell:  
-Believe that it accounts for about twenty percent of the the gross national product of this country. It's about twenty percent, right, Ted?
+Believe that it accounts for about 20% of the the gross national product of this country. It's about 20%, right, Ted?
 
 [00:48:13] Ted Flynn:  
 It's huge. That means you know you get the G7 nations, the largest seven nations in the world that lend money. California is about the eighth largest country in the world.

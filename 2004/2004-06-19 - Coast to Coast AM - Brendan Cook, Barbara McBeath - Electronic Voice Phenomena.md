@@ -822,10 +822,10 @@ So they can go to our website and go to that gallery and in order of how we're p
 There you go, folks. Interactive radio. So you go to the `coasttocoastam.com` site, click on their site, and/or go directly to it, which is
 
 [01:11:25] Barbara McBeath:  
-`Ghostpix.com`.
+`ghostpix.com`.
 
 [01:11:27] Art Bell:  
-`Ghostpix.com`. Spell that out.
+`ghostpix.com`. Spell that out.
 
 [01:11:32] Barbara McBeath:  
 G-H-O-S-T-P-I-X. Dot com.

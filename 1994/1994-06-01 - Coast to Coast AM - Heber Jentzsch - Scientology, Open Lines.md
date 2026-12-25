@@ -305,7 +305,7 @@ Yes. Did you see the recent theatrical version? You probably missed it of The St
 I don't think I
 
 [00:36:09] Art Bell:  
-Stephen King's The Stand. Well, the scenario in The Stand is that some sort of biological something awful gets loose and virtually kills about ninety nine percent of the world's population, and that the story went on from there. It's not important. The question is, what do you think AIDS is?
+Stephen King's The Stand. Well, the scenario in The Stand is that some sort of biological something awful gets loose and virtually kills about 99% of the world's population, and that the story went on from there. It's not important. The question is, what do you think AIDS is?
 
 [00:36:29] Heber Jentzsch:  
 Well, you know, I get that question all along. Let me just say, you know, that is such a devastating question, and it's such a devastating disease.

@@ -361,7 +361,7 @@ I want to hear number ten prediction. Number ten.
 Yeah. A what? Shall I call in? Are you talking about this year or for next year or this what which year?
 
 [00:28:07] Caller 5 (Robert):  
-Nineteen ninety eight.
+1998.
 
 [00:28:09] Art Bell:  
 Ninety eight. Number ten.

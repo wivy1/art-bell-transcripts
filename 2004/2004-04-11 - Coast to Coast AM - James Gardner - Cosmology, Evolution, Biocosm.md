@@ -98,7 +98,7 @@ Well, personally, I think everybody who's there right now should just get their 
 I know, I know, I know, I know, I know. You don't need to preach to me. I know. I wasn't in favor of going in there in the first place, but the fact of the matter is, we're there now, and although it sounds an awful lot like psychology proffered in Vietnam, the fact of the matter is that we can't turn tail and run. Nor am I suggesting we ought to now. What we need to do is find a way to kill those who would have us dead. I mean, we just need to mop up with them, and if not, we're going to face another domestic horror of some sort. We may, anyway. But we are at war. Make no mistake, we're at war, and we are there now. So there is very little choice. No, I don't think we had to turn tail and run. Thank you very much. West of the Rockies, you are on the air. Hello.
 
 [00:16:42] Caller 4:  
-Hi. Hi. I had my socks knocked off the other day. I received a link for Alex Jones `PrisonPlanet.com`. His interview with Colonel Don De Grandpre, U.S. Army retired Colonel, with his symposium that he had on September 16th to the 19th, 2001, with the civilian, military, and general aviation pilots-a 72-hour nonstop symposium-and he submitted his report. And it will totally knock your socks off. The link is after `PrisonPlanet.com`.
+Hi. Hi. I had my socks knocked off the other day. I received a link for Alex Jones `prisonplanet.com`. His interview with Colonel Don De Grandpre, U.S. Army retired Colonel, with his symposium that he had on September 16th to the 19th, 2001, with the civilian, military, and general aviation pilots-a 72-hour nonstop symposium-and he submitted his report. And it will totally knock your socks off. The link is after `prisonplanet.com`.
 
 [00:17:15] Art Bell:  
 No, no, no, not that way.
@@ -2333,7 +2333,7 @@ And I'm totally willing to do that. And, you know, I had a whole lot to digest j
 I'm sure of that. All right, your book, "Biocosm: The New Scientific Theory of Evolution: Intelligent Life Is the Architect of the Universe." Fascinating stuff. Where can they get the book?
 
 [02:49:03] James Gardner:  
-`Amazon.com`, and also you can reach Amazon and Barnes and Noble and other booksellers through my website, which is `BioCosm.org`.
+`Amazon.com`, and also you can reach Amazon and Barnes and Noble and other booksellers through my website, which is `biocosm.org`.
 
 [02:49:14] Art Bell:  
 And we no doubt have a link on the website. You do. How's the? How long has the book been out?

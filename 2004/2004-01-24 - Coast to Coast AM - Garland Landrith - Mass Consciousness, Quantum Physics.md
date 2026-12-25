@@ -1704,7 +1704,7 @@ Well, the what we did, the first study that I did actually was in 1976, and we l
 Yes.
 
 [01:50:38] Garland Landrith:  
-So as soon as the city hit the one percent level of meditators, the crime rates dropped dramatically. Now, when I first started doing this, I thought I would have to do some kind of intricate, you know, statistical analysis to actually make this work. It didn't. It was so clear and simple and dramatic. It blew me away. So we waited a few more years. We looked at these same cities over a 12-year period, because we were afraid it was just an artifact. You know, whenever you look at things, it's always better to look at a longer term than just one.
+So as soon as the city hit the 1% level of meditators, the crime rates dropped dramatically. Now, when I first started doing this, I thought I would have to do some kind of intricate, you know, statistical analysis to actually make this work. It didn't. It was so clear and simple and dramatic. It blew me away. So we waited a few more years. We looked at these same cities over a 12-year period, because we were afraid it was just an artifact. You know, whenever you look at things, it's always better to look at a longer term than just one.
 
 [01:51:07] Art Bell:  
 Of course, yes.
