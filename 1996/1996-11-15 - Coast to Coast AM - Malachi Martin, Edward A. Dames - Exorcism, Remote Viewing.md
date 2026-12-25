@@ -2509,7 +2509,7 @@ We don't know in between, unfortunately. That's the the terrible thing about ora
 Now, can I get a copy of those anywhere, Doctor?
 
 [02:45:12] Malachi Martin:  
-Oh yes, if if if if I had an address, I'll send you a copy. They they've been published in ordinary pamphlet form.
+Oh yes, if if if if I had an address, I'll send you a copy. They've been published in ordinary pamphlet form.
 
 [02:45:19] Art Bell:  
 Okay, both of you. I'm sorry, I've got to interrupt. Think about that one. We'll pick it up after the break. Back now to Doctor Martin. And Doctor, are you there?
