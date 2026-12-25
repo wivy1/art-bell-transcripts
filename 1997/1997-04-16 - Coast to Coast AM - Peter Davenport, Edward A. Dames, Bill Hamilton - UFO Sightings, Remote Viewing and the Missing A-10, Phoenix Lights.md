@@ -730,11 +730,8 @@ Yeah,
 [01:08:08] Art Bell:  
 That is. I I just I don't get this, Peter. One incident after another. It seems west of the Rockies. You're on the air with Peter Davenport. Hi.
 
-[01:08:18] Peter Davenport:  
-Hi, Art.
-
-[01:08:19] Caller 9 (Steve):  
-This is Steve in Riverside, California.
+[01:08:18] Caller 9 (Steve):  
+Hi, Art. This is Steve in Riverside, California.
 
 [01:08:21] Art Bell:  
 Yes, sir.

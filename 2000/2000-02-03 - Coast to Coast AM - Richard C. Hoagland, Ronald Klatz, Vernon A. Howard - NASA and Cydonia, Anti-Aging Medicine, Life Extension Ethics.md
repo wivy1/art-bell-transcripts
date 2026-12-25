@@ -52,14 +52,8 @@ Oh, sure.
 [00:05:44] Richard C. Hoagland:  
 There was Stan McDaniel in his independent assessment of.
 
-[00:05:46] Unknown Speaker 1:  
-Oh,
-
-[00:05:47] Richard C. Hoagland:  
-On
-
-[00:05:47] Art Bell:  
-And on, Richard.
+[00:05:46] Art Bell:  
+Oh, on and on, Richard.
 
 [00:05:48] Richard C. Hoagland:  
 I mean, there's a long list.
@@ -943,7 +937,7 @@ You
 [01:18:47] Art Bell:  
 Do it.
 
-[01:18:48] Unknown Speaker 2:  
+[01:18:48] Unknown Speaker 1:  
 Good.
 
 [01:18:48] Ronald Klatz:  
@@ -1949,7 +1943,7 @@ This is asking me to be a prophet, not not merely a philosopher. Well, I think i
 [02:47:48] Art Bell:  
 Yes.
 
-[02:47:49] Unknown Speaker 3:  
+[02:47:49] Unknown Speaker 2:  
 Yes.
 
 [02:47:50] Vernon A. Howard:  
@@ -2362,7 +2356,13 @@ All right.
 Thank you.
 
 [03:15:51] Ronald Klatz:  
-You know, it's interesting. A lot of callers are interested in these anti-aging drugs. Obviously, on our website at `www.worldhealthnet` with the American Academy of Anti Aging Medicine, our website has literally thousands of pages, several hundred of them devoted to new anti aging drug therapies and nutrients, and really an in depth look at many of these of these new therapies that are out there. And our site is completely non commercial. You need to be very careful on the internet because so many of the sites are selling a product. We don't sell anything, and we're a nonprofit medical society, so we try and walk that very very straight and narrow line of being scientific and accurate. But what we do offer on our website at worldhealthnet is information that addresses almost all aspects of anti aging pharmacology treatment, and with Dr. Howard's help and Tufts University, we're even going to start delving into the philosophical and sociological issues of aging that will be on our website as well.
+You know, it's interesting. A lot of callers are interested in these anti-aging drugs.
+
+[03:15:56] Art Bell:  
+Obviously.
+
+[03:15:57] Ronald Klatz:  
+On our website at `www.worldhealthnet` with the American Academy of Anti Aging Medicine, our website has literally thousands of pages, several hundred of them devoted to new anti aging drug therapies and nutrients, and really an in depth look at many of these of these new therapies that are out there. And our site is completely non commercial. You need to be very careful on the internet because so many of the sites are selling a product. We don't sell anything, and we're a nonprofit medical society, so we try and walk that very very straight and narrow line of being scientific and accurate. But what we do offer on our website at worldhealthnet is information that addresses almost all aspects of anti aging pharmacology treatment, and with Dr. Howard's help and Tufts University, we're even going to start delving into the philosophical and sociological issues of aging that will be on our website as well.
 
 [03:16:55] Art Bell:  
 Oh, it will.

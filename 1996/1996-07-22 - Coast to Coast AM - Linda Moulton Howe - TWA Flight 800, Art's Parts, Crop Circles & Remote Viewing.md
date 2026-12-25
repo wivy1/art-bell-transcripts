@@ -1988,7 +1988,19 @@ Well, you know, paradise ain't cheap.
 True, but I listen to you every night, and I just wanted to say hello and just give my example of what I would do if I went back in time.
 
 [01:48:17] Art Bell:  
-All right, sir. Thank you. Well, it's not really going back in time. It's simply asking if you knew twenty years ago what you know now about life. You'll see, I forgot my own question. Here it is. Let me get it out. I phrased it so well. What is it that you now know about life that you wish you knew twenty years ago? That is the precise question, actually. Somebody asked that of Sam Nunn on Meet the Press, and I thought, oh man, what a cool question! Not that he answered it particularly well, but I thought, what a cool question for the audience. East of the Rockies, you're on the air. Hello. Hello. Yes, hello. Art. Yes.
+All right, sir. Thank you. Well, it's not really going back in time. It's simply asking if you knew twenty years ago what you know now about life. You'll see, I forgot my own question. Here it is. Let me get it out. I phrased it so well. What is it that you now know about life that you wish you knew twenty years ago? That is the precise question, actually. Somebody asked that of Sam Nunn on Meet the Press, and I thought, oh man, what a cool question! Not that he answered it particularly well, but I thought, what a cool question for the audience. East of the Rockies, you're on the air. Hello.
+
+[01:48:56] Caller 27 (Dylan):  
+Hello.
+
+[01:48:56] Art Bell:  
+Yes, hello.
+
+[01:48:57] Caller 27 (Dylan):  
+Art?
+
+[01:48:57] Art Bell:  
+Yes.
 
 [01:48:58] Caller 27 (Dylan):  
 This is Dylan from Illinois.

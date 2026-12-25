@@ -750,7 +750,19 @@ Well, I am not surprised. I'm not surprised on the gold. And I'll tell you somet
 Yeah, I know gold is outperforming and silver, and it's. I don't know. It's since January, since the beginning of January, it's at three three eighty nine eighty or something. That's a huge move.
 
 [00:51:33] Art Bell:  
-Oh, huge! And I'm very pleased personally about it. Actually, I've been telling you know I've been telling people about gold for a long time, and now here it goes, and I mean here it goes. I'll bet you we could get another rise in gold as things get closer to crunch point. That would rival. You remember when gold got up to 800 once? Yep. It could happen again or go beyond.
+Oh, huge! And I'm very pleased personally about it. Actually, I've been telling-
+
+[00:51:41] Caller 7:  
+Me too.
+
+[00:51:41] Art Bell:  
+You know I've been telling people about gold for a long time, and now here it goes, and I mean here it goes. I'll bet you we could get another rise in gold as things get closer to crunch point. That would rival. You remember when gold got up to 800 once?
+
+[00:51:56] Caller 7:  
+Yep. Yep.
+
+[00:51:58] Art Bell:  
+It could happen again or go beyond.
 
 [00:51:59] Caller 7:  
 Yep. Anything. Who knows? It just the monthly charts don't don't look like that, but it's you know they're they're ready for big outbreaks. So. Okay.

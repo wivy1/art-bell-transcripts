@@ -2730,10 +2730,10 @@ That's eleven or excuse me, ten ten on the dial.
 Ten ten.
 
 [02:30:31] Art Bell:  
-Yep,
+Yep.
 
 [02:30:31] Caller 47 (Clint):  
-Sir.
+Thanks, Art.
 
 [02:30:32] Art Bell:  
 You're welcome, sir. Take care. Right there in your own town, and you're straining to hear it from a long ways away, huh?

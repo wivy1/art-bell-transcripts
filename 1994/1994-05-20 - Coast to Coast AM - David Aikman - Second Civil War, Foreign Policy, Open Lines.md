@@ -936,10 +936,16 @@ In fact, it's rather interesting. One of the Washington think tanks that calls i
 I said it earlier on, Art, that I felt the core of Bill Clinton was 1960s touchy-feely, and I didn't say that entirely facetiously. I think he is a man with convictions that he wants to help people, and you know I give him credit for being genuinely sympathetic to the downtrodden. I think some of his solutions don't make a lot of sense, and in fact could produce unintended bad consequences.
 
 [01:10:59] Art Bell:  
-Well, yes, we all know where good intentions pave the way to, and I suppose nationally we may be on our way. I don't know. All right, to the phone again, and on the toll-free line, you're on the air with David Aikman. Hello. Art, turn your radio off, sir.
+Well, yes, we all know where good intentions pave the way to, and I suppose nationally we may be on our way. I don't know. All right, to the phone again, and on the toll-free line, you're on the air with David Aikman. Hello.
+
+[01:11:12] Caller 13 (Gary):  
+Art?
+
+[01:11:13] Art Bell:  
+Turn your radio off, sir.
 
 [01:11:14] Caller 13 (Gary):  
-Art.
+Art?
 
 [01:11:14] Art Bell:  
 Yes.

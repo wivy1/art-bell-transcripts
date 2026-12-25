@@ -1079,10 +1079,10 @@ And there are ripples coming all over the place from it. I've been hearing them 
 Well, you know, having been a Roman Catholic and having reconciled, you know, the apparently irreconcilable a long time ago, you can't have truth arguing with truth. You know, the God that I imagine is a God that you know basically didn't create paradox and contradiction. The paradox and contradiction come from the fallibility of human beings in attempting to impose their interpretations on the reality of the universe itself. And since science is a process of figuring it out, of admitting and understanding human fallibility, that's why when you keep comparing my positions on your show now to what I said four or five weeks ago, and I gently remind you that this is a moving target, this is a scientific process, and what I always say is an approximation because we're not infallible. This is a human activity of uncovering the truth, and it's a never-ending process. You never get to the end of the journey.
 
 [01:24:19] Art Bell:  
-I know, I know, and I'm doing it for a reason, Richard. I'm doing it because if I don't, the audience will sit out there and shred your credibility based on the fact that you have changed seemingly your position, and they don't they don't like that. They're not comfortable with that, and so I need for you to explain to them why that's occurring. That the truth, as it's uncovered, is in fact a moving target, as you've
+I know, I know, and I'm doing it for a reason, Richard. I'm doing it because if I don't, the audience will sit out there and shred your credibility based on the fact that you have changed seemingly your position, and they don't they don't like that. They're not comfortable with that, and so I need for you to explain to them why that's occurring. That the truth, as it's uncovered, is in fact a moving target, as you explain.
 
-[01:24:41] Art Bell:  
-Learned new stuff.
+[01:24:41] Richard C. Hoagland:  
+We've learned new stuff.
 
 [01:24:42] Art Bell:  
 There, there you go. And so they really do need to understand that, or they will, without cause, shred your credibility. You know, and they'll just say, well, if what he said then is not what he says now, then why should we believe anything he says?

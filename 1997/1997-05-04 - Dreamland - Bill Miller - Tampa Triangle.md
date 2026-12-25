@@ -950,10 +950,10 @@ Hello, Tony.
 Hi, Bill. I was curious if you had ever heard about two UFOs that were? I'll try to speak away from my phone a little more. Is that better?
 
 [01:04:34] Art Bell:  
-You're doing fine,
+You're doing fine, sir.
 
 [01:04:35] Caller 6 (Tony):  
-Sir. Okay, that were spotted over Santa Barbara in like 19. It was 48 or something like that.
+Okay, that were spotted over Santa Barbara in like 19. It was 48 or something like that.
 
 [01:04:45] Art Bell:  
 Would that be Santa Barbara in Florida?

@@ -2167,7 +2167,19 @@ Cheyenne.
 That one is a total crock.
 
 [02:06:12] Art Bell:  
-A total crock. All right, thank you, my friend. West of the Rockies, Jeff meets Maggie Thatcher, little grocery store in Utah. Truth or trash? Hello. Hello. Yes, Art. Yes. Truth or trash, sir?
+A total crock. All right, thank you, my friend. West of the Rockies, Jeff meets Maggie Thatcher, little grocery store in Utah. Truth or trash? Hello?
+
+[02:06:23] Caller 52:  
+Hello.
+
+[02:06:24] Art Bell:  
+Yes?
+
+[02:06:24] Caller 52:  
+Art?
+
+[02:06:25] Art Bell:  
+Yes. Truth or trash, sir?
 
 [02:06:27] Caller 52:  
 Trash.

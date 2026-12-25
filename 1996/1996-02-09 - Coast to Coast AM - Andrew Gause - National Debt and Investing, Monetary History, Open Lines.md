@@ -1641,13 +1641,19 @@ Once again, a great show.
 Thank you.
 
 [01:51:13] Caller 17:  
-You get the best one on the airwaves that I've heard. A lot of different guests, but I know you've got this particular guest tonight, and I just wanted to ask your very intelligent guest a
+You get the best one on the airwaves that I've heard. A lot of different guests, but I know you've got this particular guest tonight, and I just wanted to ask your very intelligent guest-
 
 [01:51:25] Art Bell:  
-Question about Howard. I'm sorry. Go ahead,
+A question about Howard?
+
+[01:51:27] Caller 17:  
+I'm sorry?
+
+[01:51:28] Art Bell:  
+Go ahead, sir.
 
 [01:51:29] Caller 17:  
-Sir. I don't know.
+I don't know.
 
 [01:51:32] Art Bell:  
 We'll see. Go ahead, ask your question.

@@ -1868,7 +1868,13 @@ A friend of mine, probably.
 Yeah, and I'd like to be a guest. I think I could tie all this together.
 
 [01:30:27] Art Bell:  
-Could you? Mm-hmm. Well, we just tried real hard.
+Could you?
+
+[01:30:28] Caller 19:  
+Mm-hmm.
+
+[01:30:29] Art Bell:  
+Well, we just tried real hard.
 
 [01:30:30] Caller 19:  
 I'm just pulling your leg.

@@ -107,7 +107,13 @@ Okay.
 And we'll add incidentally at this time that the solar power satellite, once it is deployed in orbit, will also have to be maintained within its own box, with the the thrusters being fired from time to time, all under computer control, to keep it in a fixed orbit on a 24 hour basis, 365 days a year, and up there, the solar cells will be converting this sunlight, which is falling constantly on the gigantic array, directly into DC electricity. Now, these are conventional solar cells that we're talking about that the Energy Department, NASA, and the Defense Department will be installing on the solar cell array for the solar power satellite. The reason the is because they've been tested for many years. They're silicon cells. They're cheap, efficient, reliable, and they will be converting sunlight up there directly to direct current electricity. Now, here's where it gets very interesting. The DC current will then be funneled into the satellite's microwave transmitter. Now, this is a structure that will be approximately the area of a football field, and inside it will be approximately one hundred and fifty-seven thousand klystron tubes. Yes, that's right, klystrons-the same type of tubes that are used in conventional radar-and they will be converting directly this DC electricity into microwave energy.
 
 [00:11:05] Art Bell:  
-May I ask a question at this point? Sure. How much of a loss is there in that process when you convert DC electricity gathered by the sun into microwave energy. How much of a a loss is there?
+May I ask a question at this point?
+
+[00:11:07] David Kagan:  
+Sure.
+
+[00:11:08] Art Bell:  
+How much of a loss is there in that process when you convert DC electricity gathered by the sun into microwave energy. How much of a a loss is there?
 
 [00:11:23] David Kagan:  
 Unfortunately, with the silicon cells that they are will be making use of, they're talking about a 53.7% inefficiency rate. So that will be lost. However, because of the immense size of the array, the output of the satellite will still be tremendous.
@@ -458,7 +464,13 @@ All right. This may be utterly and totally unrelated, but let me try it out on y
 Yes.
 
 [00:36:20] Art Bell:  
-Yes, indeed. Isn't that something? Yes, it is something. And despite the fact that Doug and Dave admitted having a chain and a board and faking some of them in England,
+Yes, indeed.
+
+[00:36:21] David Kagan:  
+Isn't that something?
+
+[00:36:21] Art Bell:  
+Yes, it is something. And despite the fact that Doug and Dave admitted having a chain and a board and faking some of them in England,
 
 [00:36:28] David Kagan:  
 Yes,
@@ -1163,16 +1175,28 @@ Correct.
 Or, you know, for all we know, they have some. Do what do we have up there now? Do you do you have any access to information that says? I mean, I I have firm suspicions, David, that there are satellites in orbit carrying things that we don't even want to know about.
 
 [01:36:30] David Kagan:  
-That's right. We don't want to know about, and we can't know about, except to a certain extent. I do have some contacts in aerospace. I do know what's going on at this time, and yes, there are a number, a number, of blacked out military payloads that have been lofted into orbit over these many years since the space shuttle has been in operation since
+That's right. We don't want to know about, and we can't know about, except to a certain extent. I do have some contacts in aerospace. I do know what's going on at this time, and yes, there are a number, a number, of blacked out military payloads that have been lofted into orbit over these many years since the space shuttle has been in operation since 1981.
 
 [01:36:54] Art Bell:  
-1981\. That absolutely makes sense, David. I don't know how many times I've heard this is a secret mission deploying a secret satellite. Usually they will say, for intelligence gathering purposes. Exactly. But who knows?
+That absolutely makes sense, David. I don't know how many times I've heard this is a secret mission deploying a secret satellite. Usually they will say, for intelligence gathering purposes.
+
+[01:37:06] David Kagan:  
+Exactly.
+
+[01:37:06] Art Bell:  
+But who knows?
 
 [01:37:08] David Kagan:  
 Now, may I make one mention at this time? There is a new kind, you might say, perverted space race that's going on at this very moment. Now, the United States, as you know, Russia, Japan, and France are all racing each other at this time to be the first to deploy a solar power satellite in space for obvious reasons. Now, Japan.
 
 [01:37:33] Art Bell:  
-Now, when you say solar power, let's not confuse things. You mean a satellite designed to collect and transmit power back to Earth, not just a satellite that is solar powered, correct? That's right. And you're saying Japan is going after this, and France?
+Now, when you say solar power, let's not confuse things. You mean a satellite designed to collect and transmit power back to Earth, not just a satellite that is solar powered, correct?
+
+[01:37:45] David Kagan:  
+That's right.
+
+[01:37:45] Art Bell:  
+And you're saying Japan is going after this, and France?
 
 [01:37:48] David Kagan:  
 I know this for a fact. Sir, yes, Japan has been testing point-to-point microwave transmitters in space for several years now, as reported by Professor Hiroshi Matsumoto of the Kyoto University's Radio Atmospheric Science Center near Tokyo, Japan. These tests that they've been conducted will culminate in a very spectacular experiment next year,

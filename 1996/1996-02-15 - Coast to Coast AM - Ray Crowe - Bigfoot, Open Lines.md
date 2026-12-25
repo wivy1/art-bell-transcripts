@@ -683,10 +683,10 @@ Well, we share humanity.
 Yes, and we also share the same makeup.
 
 [01:34:53] Art Bell:  
-I have no idea what you're talking about,
+I have no idea what you're talking about, sir.
 
 [01:34:54] Caller 5 (Steve):  
-Sir. None.
+None.
 
 [01:34:56] Art Bell:  
 None.

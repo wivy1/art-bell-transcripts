@@ -2578,7 +2578,19 @@ Thank you so much.
 We love you. Bye-bye.
 
 [02:28:35] Art Bell:  
-Take care. My mom was a Marine. A Marine, one of the first Marine drill instructors. Now let's ask a little bit about that because people are going to be curious about that. You really were one of the first, weren't you? What made what in the world possessed you? I mean, I I remember my time at Lackland Air Force Base, right? And I remember my drill instructor, meanest sob that I ever ran across in my life. Were you mean like that? Yeah. You know, to the ladies that you were training.
+Take care. My mom was a Marine. A Marine, one of the first Marine drill instructors. Now let's ask a little bit about that because people are going to be curious about that. You really were one of the first, weren't you?
+
+[02:28:50] Jane Bell:  
+Mm-hmm.
+
+[02:28:52] Art Bell:  
+What made what in the world possessed you? I mean, I I remember my time at Lackland Air Force Base, right? And I remember my drill instructor, meanest sob that I ever ran across in my life. Were you mean like that?
+
+[02:29:05] Jane Bell:  
+Yeah.
+
+[02:29:05] Art Bell:  
+You know, to the ladies that you were training.
 
 [02:29:06] Jane Bell:  
 No, not really. I think the reason I became a drill instructor was because I I had had a lot. I taught dancing when I was younger, and I loved the cadence of it and
@@ -3019,7 +3031,13 @@ Let me hear it.
 I can always tell when you're back in town because the lid is up when I sit down.
 
 [02:40:08] Art Bell:  
-You wrote that? Yes. West of the Rockies, you're on the air with Ma Bell. Hello.
+You wrote that?
+
+[02:40:09] Jane Bell:  
+Yes.
+
+[02:40:12] Art Bell:  
+West of the Rockies, you're on the air with Ma Bell. Hello.
 
 [02:40:14] Caller 39 (Steve):  
 Fantastic. It's Steve in Phoenix. Ma Bell, it's a pleasure to hear your native New York voice.
@@ -3469,7 +3487,10 @@ Nice to say hello from one BAM to another. Yes,
 And I thought you would be a one and you know because I feel that I am too.
 
 [02:53:32] Jane Bell:  
-Do you remember what "BAM" meant? Yes.
+Do you remember what "BAM" meant?
+
+[02:53:35] Caller 45 (Sarah):  
+Yes.
 
 [02:53:35] Art Bell:  
 No. No. No. No.

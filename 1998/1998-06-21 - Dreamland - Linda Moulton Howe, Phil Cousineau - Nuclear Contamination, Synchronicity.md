@@ -64,73 +64,73 @@ Well, the scientist who is also very concerned about both that issue and the who
 [00:06:48] Art Bell:  
 Should be interesting.
 
-[00:06:52] Edward Tagliaferri:  
+[00:06:52] Edward Tagliaferri (recording):  
 By Access Hollywood, you know they've been hired to do promos for the movies and Armageddon was one the one that they talked to me about and they said, tell me, is this fact or fiction? Could this really happen? The answer is fact. Not only it could happen, it has happened, and it will happen again. They loved that. They thought that was great. They put that on the air.
 
-[00:07:16] Linda Moulton Howe:  
+[00:07:16] Linda Moulton Howe (recording):  
 Well, and the thing is, is that do people realize that the fine line between fiction that's entertainment and fact that could destroy large portions of coastlines is not anything we should be taking lightly, and how do we prepare for dealing with incoming asteroids that might be on an impact course?
 
-[00:07:36] Edward Tagliaferri:  
+[00:07:36] Edward Tagliaferri (recording):  
 Yeah, and that this is the whole point of the thing. You know, people, a lot of people didn't like the fact that President Reagan came up with what was called Star Wars in those days. But it turns out that in order to detect and track an asteroid, to intercept it, home on it, and deflect it from its course, is exactly the same technologies you need to detect, track, intercept, and destroy an incoming ballistic missile. It's the same problem. It's just bigger. The spaces are bigger, the velocities are higher, and the objects are bigger. Instead of having something that's three feet across, you've got something that's a mile across that you've got to deal with. But all of those technologies in the U.S. and to some extent in the Soviet Union have been worked on and refined over the past 10 or 15 years. So if you had come to me 20 years ago and said, "Ed, what do we do about that?" the answer would have been not much. But today we really do have the technology to cope with something like that.
 
-[00:08:36] Linda Moulton Howe:  
+[00:08:36] Linda Moulton Howe (recording):  
 Well, what could we do? What could we do with something that was a mile wide?
 
-[00:08:41] Edward Tagliaferri:  
+[00:08:41] Edward Tagliaferri (recording):  
 Well, it turned out that a study was done. We've been-I chair the subcommittee on planetary defense to the American Institute of Aeronautics and Astronautics, and we actually spent a year working on that problem, that exact problem. And it turns out that if you catch these things at the right time, need time. It doesn't really matter so much how big it is or what it's made of. You need time. You need warning time. But if you can catch it three or four years before it's going to hit, there is a part of its orbit where the object itself is, let me say, most vulnerable. You come up behind it with a nuclear device, a bomb, and you detonate the thing before it touches the object, and you nudge it in its trajectory. And it really only takes a nudge if you've got three or four years warning. That nudge will be enough to take an object that was going to hit the Earth and move it enough so that it will now miss the Earth. Now, in you know, in impact and Armageddon and what have you, they keep trying to blow the things apart, and that is exactly what you don't want to do. And we spent a lot of time looking at all the different ways you could transfer energy to an object without, like, breaking it into pieces.
 
-[00:09:54] Linda Moulton Howe:  
+[00:09:54] Linda Moulton Howe (recording):  
 Because you don't want a million pieces coming at the Earth.
 
-[00:09:57] Edward Tagliaferri:  
+[00:09:57] Edward Tagliaferri (recording):  
 That's right. Most people don't have a good sense of geometry, but an object that's ten miles across, you could break that up into two thousand one mile across objects. It's the same volume, and the net result will be instead of having just one thing to deal with, you now have two thousand things to deal with, and that is a disaster. And incidentally, in and I've not seen Armageddon, but in Deep Impact, the characteristics of what happens when one of these things impact is very well done.
 
-[00:10:31] Linda Moulton Howe:  
+[00:10:31] Linda Moulton Howe (recording):  
 And that includes the gigantic tsunamis coming in on the coast.
 
-[00:10:36] Edward Tagliaferri:  
+[00:10:36] Edward Tagliaferri (recording):  
 Yeah, they got that a little wrong, but not a lot wrong. They said it was a tsunami, three or four thousand feet high, moving at 1,100 miles an hour. It really can't move at 1,100 miles an hour, but you will have a tidal wave a mile high moving 600 miles an hour, and not much will stop it.
 
-[00:10:54] Linda Moulton Howe:  
+[00:10:54] Linda Moulton Howe (recording):  
 How far inland would something like that go?
 
-[00:10:57] Edward Tagliaferri:  
+[00:10:57] Edward Tagliaferri (recording):  
 It would go all the way to the Appalachians. The entire East Coast would be wiped out, and a good part of Europe. The thing goes both directions.
 
-[00:11:06] Linda Moulton Howe:  
+[00:11:06] Linda Moulton Howe (recording):  
 Now, how many times in let's say the past 20 years have we seen asteroids in that mile to 10 mile diameter, in which we would have three or four year warning.
 
-[00:11:19] Edward Tagliaferri:  
+[00:11:19] Edward Tagliaferri (recording):  
 We haven't, and that's the whole point. And the problem is the following: we know, on the basis of studies done on various sizes of what we have detected already, that there are probably 2,000 objects with diameters of half a mile or greater, and which have orbits around the sun, which cross the Earth's orbit. Now, we only know where about a hundred of them are, and that's the issue. If you don't know where they are, you can't predict when they're going to hit.
 
-[00:11:47] Linda Moulton Howe:  
+[00:11:47] Linda Moulton Howe (recording):  
 And who's tracking?
 
-[00:11:49] Edward Tagliaferri:  
+[00:11:49] Edward Tagliaferri (recording):  
 That's the other issue. It turns out that there's less than a dozen people who are tracking these things. I mean, we're detecting like 10 a year or 15 a year, and if there are really 2,000 of them, you know, that's going to take a couple of hundred years to find them all. And that, to me, that's too long. The dinosaurs didn't have a chance. The dinosaurs were wiped out when an asteroid about six or seven miles across hit the Earth, as well as up to seventy percent of everything else on the planet died. But we have the technology to find these things and predict when they're going to impact. And we also have the technology now that if we find one with our name on it, we can do something about it. We do have the technology. It has to be focused. You know, we have to look directly at some specific object, but we could do it. Do what we call in the military is a shoot, look, shoot. You shoot, you check the orbit, see how it changed. If it still looks like it might hit, you shoot again, until you've changed the orbit enough that it will not miss. That's why warning time is so important. It's important that we find these things very quickly. I'd like to see them all determined within the next ten years. And incidentally, we should do this with the asteroid was called 1997 XF11. We should send a rendezvous satellite spacecraft to 1997 XF11. We should take a look at it. We should find out what its composition is. We should put what's called a transponder on it, so that we can track it very accurately over the next twenty to thirty years, and make sure that it isn't going to hit the Earth. My feeling is that we need to do that with any object that we identify that is potentially a threat. And this requires a little bit of background. If you most of the asteroids that we know about, the debris that's left over from the early formation of the solar system, and most of those things are in orbits between Mars and Jupiter, very benign orbits, no threat at all. But something could perturb them out of that orbit and send them in towards the Earth. Those are the near Earth objects, the things I'm talking about that are dangerous. The 2,000 objects that are dangerous. Whatever it was that perturbed them once could perturb them again. So the fact that you now have determined that 1997 XF isn't going to hit the Earth There's no guarantee that something might still perturb it and change that.
 
-[00:14:19] Linda Moulton Howe:  
+[00:14:19] Linda Moulton Howe (recording):  
 Just like playing billiards, and something else hits it.
 
-[00:14:22] Edward Tagliaferri:  
+[00:14:22] Edward Tagliaferri (recording):  
 That's right. And so, my position is, when first of all, you got to find. We've got to find the other 1,900 of these things, determine their orbits, and if there are any which are potentially threatening, candidates threatening, then you go to them, you look at them, see how big they are, see what they're made of, and you put a transponder on them so that you can track them. I mean, it just makes sense.
 
 [00:14:44] Linda Moulton Howe:  
 In addition to his concern about tracking potentially dangerous asteroids, Dr. Tagliaferri says the Defense Department is working around the clock to change hardware and software in its many computer systems before the year switched to 2000 and those zeros turn off the computers. But this Y2K problem, as it's known, isn't the only shutdown problem. So is the number 99. According to Dr. Tagliaferri, six months from now, as we celebrate New Year's Eve to New Year's Day, other software and hardware could shut down as well.
 
-[00:15:20] Edward Tagliaferri:  
+[00:15:20] Edward Tagliaferri (recording):  
 When banks started discovering software and computers, you know most of their stuff was programmed in COBOL. That was 30 years ago, and whoever thought, well, surely in 30 years we're going to replace this software with something better, newer, faster. But the software worked and it kept working, so why not keep it? A lot of programmers in COBOL, for example, use the numbers 99 to signify the end of a file, meaning work is done, shut down. So it isn't just 2000. There'll be problems with getting over the 1999. Banking, I think, is going to be a real problem. You're going to find accounts disappearing and all kinds of peculiar things happening.
 
-[00:15:57] Linda Moulton Howe:  
+[00:15:57] Linda Moulton Howe (recording):  
 And so, what could people do to protect their own financial arrangements about these sort of things?
 
-[00:16:05] Edward Tagliaferri:  
+[00:16:05] Edward Tagliaferri (recording):  
 I would keep hard copy records of everything. In other words, if I have a bank account, I would keep a hard copy record of the number and how much is in it, and you know, so that the next day you can go back to the bank and say, "Look, this is how much I had in the bank as of the 30th of December."
 
-[00:16:24] Linda Moulton Howe:  
+[00:16:24] Linda Moulton Howe (recording):  
 And that should occur before we switch to 1999.
 
-[00:16:29] Edward Tagliaferri:  
+[00:16:29] Edward Tagliaferri (recording):  
 I would, yes, I would start keeping those records.
 
 [00:16:34] Linda Moulton Howe:  

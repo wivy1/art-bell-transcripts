@@ -17,55 +17,55 @@ Hi, Art. Well, over the past six months, since August 1998, 13 horses and a mule
 [00:06:07] Art Bell:  
 All right, what a mystery.
 
-[00:06:10] Susan Cox:  
+[00:06:10] Susan Cox (recording):  
 So we thought we were out of the hellhole. Meanwhile,
 
-[00:06:15] Linda Moulton Howe:  
+[00:06:15] Linda Moulton Howe (recording):  
 And that’s three horses lost all the same way by then?
 
-[00:06:18] Susan Cox:  
+[00:06:18] Susan Cox (recording):  
 Yeah.
 
-[00:06:19] Linda Moulton Howe:  
+[00:06:19] Linda Moulton Howe (recording):  
 Okay.
 
-[00:06:19] Susan Cox:  
+[00:06:19] Susan Cox (recording):  
 Yeah, in that month of November, they were all similar but different because Muffy walked around with leg tremors for like two weeks, you know, and they kept telling me she's sloughing off the toxin.
 
-[00:06:31] Linda Moulton Howe:  
+[00:06:31] Linda Moulton Howe (recording):  
 Mm-hmm.
 
-[00:06:32] Susan Cox:  
+[00:06:32] Susan Cox (recording):  
 So then December comes around, and it's the Tuesday before Christmas, and my the filly, her, the mare that went down, that was pregnant with the leg tremors, Muffy. This was her 18-month-old foal. Started trembling in the front end, and she was in a pen with a three-year-old mare. So we watched her, and she went down, was paralyzed, couldn't move, and she stayed like that that whole week until Saturday morning when my husband and his friends could get her loaded into the trailer and take her down to the Diagnostics Lab down in Tucson at the university there, where of course they were going to put her to sleep. I have lost between $25,000 and $40,000 worth of animals.
 
-[00:07:22] Linda Moulton Howe:  
+[00:07:22] Linda Moulton Howe (recording):  
 How much?
 
-[00:07:23] Susan Cox:  
+[00:07:23] Susan Cox (recording):  
 About $25,000 to $40,000 worth of animals, horses.
 
-[00:07:27] Linda Moulton Howe:  
+[00:07:27] Linda Moulton Howe (recording):  
 My gosh.
 
-[00:07:28] Susan Cox:  
+[00:07:28] Susan Cox (recording):  
 I have, $2,000 in veterinarian bills, diagnostic lab results, and also I owe $350 to the Gilbert in the equine animal surgical unit there. Not only did I, you know, not only do I owe $2,000 in veterinarian bills or lab tests or whatever you may call it, my loss financially. Plus I had to turn away eight breedings to my stallion, which he's 19 years old. He's foundation blood quarter horse. He is like a fantastic animal, and to turn away eight breedings at $450 a month plus $5 a day mare care is you're looking into thousands again that I'm losing.
 
-[00:08:05] Linda Moulton Howe:  
+[00:08:05] Linda Moulton Howe (recording):  
 Gee.
 
-[00:08:06] Susan Cox:  
+[00:08:06] Susan Cox (recording):  
 Not only the emotional attachment and my daughter's horse that you know we broke and trained and she was roping on it and everything else. I mean, and the horse was only five years old.
 
 [00:08:17] Linda Moulton Howe:  
 The lab could not determine a diagnosis, and tests on the hay feed and water for toxins were also negative. Five horses gone in six months. No insurance, and nothing certain about what was wrong. Then on Christmas morning, neighboring ranchers Heidi and Larky Baker's seventeen-year-old mare could not stand up or eat her food. Two days later, on December 27th, their three-year-old stud colt had the same symptoms: tight jaw muscles, couldn't chew, and went to the ground, unable to get up. The Bakers knew that Sue and Harley Cox had paid for veterinarian and lab analysis on their five dead horses without a clear diagnosis of what was wrong. Bakers also knew that at least four other horses and a mule had suffered paralysis and died. So they decided not to waste money and shot the mare and colt to put them out of their misery. The Bakers prayed their last surviving horse, a four-year-old Mustang mare, would stay well. But after their stud colt died December 27th, Heidi Baker knew her mare was sick too.
 
-[00:09:24] Heidi Baker:  
+[00:09:24] Heidi Baker (recording):  
 On the 27th, I noticed that my mare, her name's D-O-G. I noticed that D-O-G had a sore throat because she was not drinking, she was not eating, and when she did try to drink, she could not swallow. So I gave her a whole bunch of throat lozenges, you know, because they like candy, and to see what would happen. That whole day she was very lethargic. You know, just lipping at food.
 
-[00:09:47] Linda Moulton Howe:  
+[00:09:47] Linda Moulton Howe (recording):  
 Has anybody in the veterinarian community or other said to you, "This is what we think has killed the horses"?
 
-[00:09:55] Heidi Baker:  
+[00:09:55] Heidi Baker (recording):  
 The state vet told me straight up. He said that we cannot- He looked me straight in the face. He said we are not able to rule out botulism, but we really do not believe it to be botulism. We believe it to be a toxin. Those were his words to me.
 
 [00:10:11] Art Bell:  
@@ -74,37 +74,37 @@ Toxin.
 [00:10:11] Linda Moulton Howe:  
 Larky Baker estimated that the region where the horses have been ill in Ash Fork is only about two and a half miles long and a half mile wide. A common denominator are hundreds of crows everywhere, and ranchers haul water in trucks to open cisterns where chlorine tablets are added, humans and horses and crows drink the same water. So far, water analyses have not turned up any suspicious pathogen or poison, but the U.S. Department of Agriculture did find something that could be the source of botulism C. I talked to Lloyd Brown, public information officer for Arizona's Department of Agriculture in Phoenix.
 
-[00:10:54] Lloyd Brown:  
+[00:10:54] Lloyd Brown (recording):  
 We were investigating the dumping of some animals nearby there.
 
-[00:11:00] Linda Moulton Howe:  
+[00:11:00] Linda Moulton Howe (recording):  
 Oh.
 
-[00:11:00] Lloyd Brown:  
+[00:11:00] Lloyd Brown (recording):  
 Okay.
 
-[00:11:01] Linda Moulton Howe:  
+[00:11:01] Linda Moulton Howe (recording):  
 Dead animals.
 
-[00:11:02] Lloyd Brown:  
+[00:11:02] Lloyd Brown (recording):  
 Dead animals. Now remember, from your type C botulism course in college. No, I'm kidding.
 
-[00:11:09] Linda Moulton Howe:  
+[00:11:09] Linda Moulton Howe (recording):  
 I know that it's related with dead animals.
 
-[00:11:11] Lloyd Brown:  
+[00:11:11] Lloyd Brown (recording):  
 It's related to dead animals. There was an animal that was dumped and left in an open grave in June 1998. After that, other animals that died in that area were dumped in the same location. That area was covered the week of January 25th. Okay, so all of those, I think the final count was five for sure, and maybe a sixth animal. And certainly the birds and some of the local coyotes or local wildlife had been feeding on those remains.
 
-[00:11:47] Linda Moulton Howe:  
+[00:11:47] Linda Moulton Howe (recording):  
 Mm-hmm. Wouldn't they have died as well?
 
-[00:11:51] Lloyd Brown:  
+[00:11:51] Lloyd Brown (recording):  
 Birds are known to be carriers of botulism toxins and spores.
 
-[00:11:57] Linda Moulton Howe:  
+[00:11:57] Linda Moulton Howe (recording):  
 Without doubt.
 
-[00:11:58] Lloyd Brown:  
+[00:11:58] Lloyd Brown (recording):  
 So if you have birds feeding on a rotting carcass, and it's a dry year, and those birds are flying over to water buckets and getting a drink, and you know, so there's a little bit more to this investigation that kind of also is being considered.
 
 [00:12:19] Linda Moulton Howe:  
@@ -119,25 +119,25 @@ It's true, and this is so important because if livestock owners are anywhere are
 [00:16:03] Art Bell:  
 All right.
 
-[00:16:07] Robert Whitlock:  
+[00:16:07] Robert Whitlock (recording):  
 Typical clinical signs of botulism in adult horses are a bit variable, but are characterized essentially by muscle weakness. This can be manifested in a variety of ways. Foals, for example, have a decreased responsiveness to nurse the mare, and/or when they try to nurse the mare, milk may fall out of the side of the lips
 
-[00:16:30] Linda Moulton Howe:  
+[00:16:30] Linda Moulton Howe (recording):  
 Because they are not able to control the muscles in their mouth well.
 
-[00:16:33] Robert Whitlock:  
+[00:16:33] Robert Whitlock (recording):  
 Correct. And then they show evidence of lying down more than normal, but otherwise appear okay for the first few hours. Other than just lying down, they look normal, bright and alert and active. And then this progressively, they become more tired until the point that they cannot get up or that they are unable to nurse. And then eventually become recumbent. Some foals, as well as adult horses, may present with initial clinical signs of abdominal pain, although this is not common but does occur. And occasionally the abdominal pain may be so severe as to mimic surgical colic and require surgical intervention, but again, this is very rare and mostly occurs in adult horses.
 
-[00:17:21] Linda Moulton Howe:  
+[00:17:21] Linda Moulton Howe (recording):  
 And from the onset of botulism taking over a horse, what is the typical length of them being sick before they die?
 
-[00:17:31] Robert Whitlock:  
+[00:17:31] Robert Whitlock (recording):  
 The onset of clinical, the progression of clinical signs of botulism in horses ranges enormously, from as short as a few hours to over several days to two or three weeks, and some horses may actually recover from botulism without treatment.
 
-[00:17:51] Linda Moulton Howe:  
+[00:17:51] Linda Moulton Howe (recording):  
 Now, in the Arizona case, I think part of the confusion has been in the ranchers that I talked to there. They were rejecting botulism as an explanation because, in a few of the cases, the horses they said had been alive for some period of time, days or weeks, presenting signs of weakness or trembling of muscles, but not dying within three or four days.
 
-[00:18:18] Robert Whitlock:  
+[00:18:18] Robert Whitlock (recording):  
 The botulism as a disease is toxin dose dependent, and it only makes sense. It's the more toxin that a horse will, or any animal for that matter, can ingest, and the more that they absorb from the GI tract, the more rapid the progression of clinical signs. If it's a massive dose of toxin, horses can ingest it and be dead within 12 hours and never be seen to be abnormal by the owner, but that's extremely unusual. Most horses do progress over a period of three to five days, gradually becoming more weak, recumbent. Most horses show some evidence of inability to eat normally or swallow normally.
 
 [00:19:01] Art Bell:  
@@ -152,67 +152,67 @@ Okay. Before the break, I had asked Dr. Whitlock from the onset of botulism taki
 [00:21:36] Art Bell:  
 All right. We hope he continues. He's been promised to continue.
 
-[00:21:47] Robert Whitlock:  
+[00:21:47] Robert Whitlock (recording):  
 They get down.
 
 [00:21:48] Art Bell:  
 Continues.
 
-[00:21:50] Robert Whitlock:  
+[00:21:50] Robert Whitlock (recording):  
 On occasion will get up and down for a few days, and depends upon continued absorption of toxin from the gut, or how much they absorb to begin with, as to whether or not they will recover or go ahead and die.
 
-[00:22:03] Linda Moulton Howe:  
+[00:22:03] Linda Moulton Howe (recording):  
 Is it true that birds can pick away at dead carcasses, take in the botulism spore into the birds, and then transfer it around the countryside in their droppings, infecting horses without the birds themselves dying?
 
-[00:22:22] Robert Whitlock:  
+[00:22:22] Robert Whitlock (recording):  
 That is suspected to occur and not been proven to occur, but that is a plausible explanation, because this outbreak, there are different types of botulism strains, if you will, type A, B, C, D, E, F, and G, and this is type C. Type C botulism is most often associated, or nearly always associated, with carrion or dead animals, and then the toxin is produced in the dead animal. The horse has access to that, or the animal, or person, or whatever, but it's usually the dead animal. Whereas type A botulism, type B botulism, are both considered to be soil contaminants that get into the forage, and then the forage is not preserved correctly, and then the botulism spores form toxin in the forage, but this is type C, so it's probably from carrion.
 
-[00:23:20] Linda Moulton Howe:  
+[00:23:20] Linda Moulton Howe (recording):  
 And this botulism type C was they found spores in the gut of one horse.
 
-[00:23:26] Robert Whitlock:  
+[00:23:26] Robert Whitlock (recording):  
 Two samples from one horse. There was pretty strong concentration - that's correct.
 
-[00:23:30] Linda Moulton Howe:  
+[00:23:30] Linda Moulton Howe (recording):  
 Did the Department of Agriculture and the state veterinarian in Arizona go over each of these 13 cases with you as they?
 
-[00:23:40] Robert Whitlock:  
+[00:23:40] Robert Whitlock (recording):  
 No, I know I have a very sketchy history by talking to other veterinarians primarily that the last month out there.
 
-[00:23:50] Linda Moulton Howe:  
+[00:23:50] Linda Moulton Howe (recording):  
 So you have talked with some of the veterinarians in Arizona. And in terms of the description of symptoms as they've described to you, what has been your overall impression?
 
-[00:24:01] Robert Whitlock:  
+[00:24:01] Robert Whitlock (recording):  
 Overall impression, it's possible you know some of them seem compatible with botulism, but some of the signs that were described were not. And I guess what I'm wondering is, is it possible that all these 13 horses may not have the same problem? Some of them could have botulism, some of them not. I'm, I have not. I think it needs each horse needs to be evaluated by itself and look at the progression of events and so on like that. For example, one or two of the cases another veterinarian talked about were dog sitting and getting up and down repeatedly. Well, dog sitting position is not typical of botulism. Not saying it doesn't occur, but it's very, very uncommon. And if they were repeated dog sitting and repeatedly getting up and down over a period of five to seven days, I would think believe that that is highly unlikely to be botulism.
 
-[00:24:51] Linda Moulton Howe:  
+[00:24:51] Linda Moulton Howe (recording):  
 Does it remind you of any syndrome that you're aware of?
 
-[00:24:54] Robert Whitlock:  
+[00:24:54] Robert Whitlock (recording):  
 Yeah, herpes myelitis.
 
-[00:24:56] Linda Moulton Howe:  
+[00:24:56] Linda Moulton Howe (recording):  
 Herpes myelitis.
 
-[00:24:57] Robert Whitlock:  
+[00:24:57] Robert Whitlock (recording):  
 Correct.
 
-[00:24:58] Linda Moulton Howe:  
+[00:24:58] Linda Moulton Howe (recording):  
 And how would the horse get that?
 
-[00:25:00] Robert Whitlock:  
+[00:25:00] Robert Whitlock (recording):  
 It's a virus infection that's amongst the horse population. How do people get herpes? You know, they get exposed to other horses that have it and other people.
 
-[00:25:10] Linda Moulton Howe:  
+[00:25:10] Linda Moulton Howe (recording):  
 Have they tested for this?
 
-[00:25:11] Robert Whitlock:  
+[00:25:11] Robert Whitlock (recording):  
 I don't know.
 
-[00:25:13] Linda Moulton Howe:  
+[00:25:13] Linda Moulton Howe (recording):  
 Is it typical of herpes myelitis or botulism C to have, for example, clusters of deaths like?
 
-[00:25:21] Robert Whitlock:  
+[00:25:21] Robert Whitlock (recording):  
 Yes, very much so.
 
 [00:25:24] Linda Moulton Howe:  

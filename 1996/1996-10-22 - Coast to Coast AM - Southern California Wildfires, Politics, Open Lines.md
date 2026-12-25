@@ -2733,10 +2733,10 @@ Well sir man does not live by politics alone at least I don't and talk radio acr
 Well I you know I think you've made a really good point there as well and I've been hoping that you know I've been kind of apathetic about it because it's like you know this it's like she just got through saying it what what do we have to choose from I mean what do we have to choose from? There's, I mean,
 
 [02:04:03] Art Bell:  
-It is not a good choice this year,
+It is not a good choice this year, sir.
 
 [02:04:05] Caller 41:  
-Sir. There's no choice, and I was thinking about Nicaragua, little Nicaragua. I've been all through Latin America. I used to live in Central America, and you know they call the place Banana Republics, but they're really quite advanced, high literacy rates, very politically minded. You had 23 presidential candidates in Nicaragua,
+There's no choice, and I was thinking about Nicaragua, little Nicaragua. I've been all through Latin America. I used to live in Central America, and you know they call the place Banana Republics, but they're really quite advanced, high literacy rates, very politically minded. You had 23 presidential candidates in Nicaragua,
 
 [02:04:25] Art Bell:  
 Right?

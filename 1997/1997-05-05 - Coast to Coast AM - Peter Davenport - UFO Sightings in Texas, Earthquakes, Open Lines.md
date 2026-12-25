@@ -3488,10 +3488,10 @@ All right, sir. Thank you. I don't know when it is designed. When it finally com
 Yes, it's the Italian Stallion from the mighty 1190 KEX.
 
 [03:03:25] Art Bell:  
-KEX, Portland, yes.
+KEX, Portland, yes, sir.
 
 [03:03:26] Caller 63 (Italian Stallion):  
-Sir. Yeah, I wanted to give you the Italian Stallion's analogy on the quickening.
+Yeah, I wanted to give you the Italian Stallion's analogy on the quickening.
 
 [03:03:31] Art Bell:  
 Yes.

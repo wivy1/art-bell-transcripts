@@ -659,10 +659,10 @@ Yes, sir.
 I'd like to say about seven or eight months ago, I went to a spiritual gypsy, and she had told me that in my exit from the visit that when I first came in, she could not read me. She refused to read me. She was too much energy, too much.
 
 [01:38:52] Art Bell:  
-We don't have a lot of time here,
+We don't have a lot of time here, sir.
 
 [01:38:53] Caller 2:  
-Sir. Okay. So anyway, she has brought me back to my my roots, which my father was an Orthodox Catholic Russian, and she's brought me back into my religion again. That day transferred me. So if anything's happened, it's coming from our skies.
+Okay. So anyway, she has brought me back to my my roots, which my father was an Orthodox Catholic Russian, and she's brought me back into my religion again. That day transferred me. So if anything's happened, it's coming from our skies.
 
 [01:39:13] Art Bell:  
 All right. Well, that certainly coincides with what everybody seems to be saying. And Robert, I respect you, but you're one person. But I listen to many people, and it's beginning to really bother me that these many people, you included, are all saying just about the same thing. And if people out there wish to ignore it, then, in my opinion, they are the ones who are liable to end up to be oven scrapings.

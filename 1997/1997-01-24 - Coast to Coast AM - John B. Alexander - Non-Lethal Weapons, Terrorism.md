@@ -1823,10 +1823,10 @@ No, no, no, no, not the AT&T satellite. In 1994, there was a satellite that was 
 You know what? I did hear about that.
 
 [03:05:04] Caller 20 (Bill):  
-Well, check this one out. There was a woman here in T town that was a walking over on Riverside. It's a place where people do their exercises anyway. She was hit in the back by one of the falling debris. But anyway, I what what
+Well, check this one out. There was a woman here in T town that was a walking over on Riverside. It's a place where people do their exercises anyway. She was hit in the back by one of the falling debris. But anyway, I-
 
 [03:05:17] Art Bell:  
-what what happened to her?
+What what what what happened to her?
 
 [03:05:19] Caller 20 (Bill):  
 Oh, she's just trying to find out the origin of this so-called metal.
@@ -1838,7 +1838,13 @@ No, I know, but she okay?
 Oh, absolutely. It was no more than two inches.
 
 [03:05:28] Art Bell:  
-Well, I know, but something falling at at the very least at terminal velocity, metallic, that would hit you, you would think. And she wasn't hurt at all. Well, that's something to brag on.
+Well, I know, but something falling at at the very least at terminal velocity, metallic, that would hit you, you would think.
+
+[03:05:36] Caller 20 (Bill):  
+And she wasn't hurt at all.
+
+[03:05:38] Art Bell:  
+Well, that's something to brag on.
 
 [03:05:39] Caller 20 (Bill):  
 And that's also, you know, you kind of associate it to Roswell, so far as everyone who, to this time, has claimed that the debris was, you know, it looked like metal. You could rumple it up like a tin foil, and it would come
@@ -2015,10 +2021,10 @@ No, that's exactly what Doctor Alexander was saying.
 Well, I'll try. Hey, you know that thing that you were saying about what was that called? Micro radio.
 
 [03:13:58] Art Bell:  
-Micro broadcasting. Own
+Micro broadcasting.
 
 [03:13:59] Caller 22:  
-radio show.
+I could have my own radio show?
 
 [03:14:00] Art Bell:  
 That's right.
@@ -2252,10 +2258,10 @@ And I have a tip for.
 Okay.
 
 [03:18:29] Caller 24 (Robert):  
-Okay. If you put a 120 tape in the Reel-Talk, guess what? It drags. Yeah, they they they do not recommend it, but let me tell you this, Art: If you put it in a conventional tape player and fast wind it, okay, fast forward once, rewind, fast forward, rewind. Guess what? It loosens up
+Okay. If you put a 120 tape in the Reel-Talk, guess what? It drags. Yeah, they they they do not recommend it, but let me tell you this, Art: If you put it in a conventional tape player and fast wind it, okay, fast forward once, rewind, fast forward, rewind. Guess what?
 
 [03:18:53] Art Bell:  
-and then it plays okay.
+It loosens up and then it plays okay?
 
 [03:18:55] Caller 24 (Robert):  
 It plays great.
@@ -2342,10 +2348,10 @@ Hey, Art. What what music do you play on Dreamland when you first start the show
 Dreamland. That’s Ray Lynch, and it’s called “The Oh of Pleasure” by Ray Lynch.
 
 [03:23:06] Caller 27 (Jerry):  
-Okay, thanks, Art. Take it
+Okay, thanks, Art. Take it easy.
 
 [03:23:08] Art Bell:  
-easy. All right, take it easy. Dreamland, by the way, of course, coming up this Sunday, about dreams again. First-time caller line, you're on the air. Hi.
+All right, take it easy. Dreamland, by the way, of course, coming up this Sunday, about dreams again. First-time caller line, you're on the air. Hi.
 
 [03:23:18] Caller 28 (John):  
 Hi. Yes, Art. My name is John, calling from Portland.

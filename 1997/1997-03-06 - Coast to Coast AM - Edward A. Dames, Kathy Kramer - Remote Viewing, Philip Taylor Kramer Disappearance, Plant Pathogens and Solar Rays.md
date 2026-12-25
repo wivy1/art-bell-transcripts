@@ -1363,10 +1363,10 @@ Hi, Bill.
 And I'm here. I got two quick questions. I'm getting an echo here.
 
 [02:16:01] Art Bell:  
-All right,
+All right, go ahead.
 
 [02:16:01] Caller 6 (Bill):  
-Go ahead. I'm wondering if you are in the act of remote viewing, and your body is disturbed, can you be separated or lose your consciousness?
+I'm wondering if you are in the act of remote viewing, and your body is disturbed, can you be separated or lose your consciousness?
 
 [02:16:12] Edward A. Dames:  
 No, you're thinking of altered states. Okay. In remote, in using technical remote viewing, you're extremely alert. It's very much like working a math problem. Think of that. It's it might be a little difficult for someone to get your attention. They may have to call your name twice. But you'd have to do the same thing if you're working a math problem or or engrossed in a book. Very high attention.

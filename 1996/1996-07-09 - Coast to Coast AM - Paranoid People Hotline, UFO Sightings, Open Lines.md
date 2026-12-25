@@ -1687,11 +1687,9 @@ Well, I mean, they may be using it to their own advantage. Listen, you're talkin
 Right.
 
 [01:24:10] Art Bell:  
-You're talking about the defense people who would use it obviously for defense purposes. Weapons,
+You're talking about the defense people who would use it obviously for defense purposes. Weapons, sir!
 
 [01:24:18] Caller 24:  
-Sir.
-
 There you go, weapons. Like they don't have enough right now.
 
 [01:24:22] Art Bell:  

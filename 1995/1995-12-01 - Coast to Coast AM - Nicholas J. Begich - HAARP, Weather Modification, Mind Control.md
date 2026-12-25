@@ -23,10 +23,10 @@ Ah, very well. Thank you. Thank you for being patient through all that. I take i
 Yeah, I think I've read. In fact, I know I've read a number of his articles, so I am a bit familiar with his work.
 
 [00:12:23] Art Bell:  
-Where are you in Alaska, by the way? I'm
+Where are you in Alaska, by the way?
 
 [00:12:25] Nicholas J. Begich:  
-In Anchorage.
+I'm in Anchorage.
 
 [00:12:26] Art Bell:  
 Anchorage, right? We had you on one time, in in the sense that Linda did an interview with you, Linda Moulton Howe.
@@ -689,7 +689,13 @@ Hi, Art. This is Ron in Memphis on WMC.
 Memphis, Tennessee. All right.
 
 [01:33:50] Caller 1 (Ron):  
-You bet. Hi, Doctor. Hi. How are you? I was thinking about all the different scenarios you set up here, and I actually had two questions. it seems possible with this technology that you'd be able to focus an energy beam onto like an aircraft, a ship, or even a submarine, and create the sort of force field. And that force field would be able to conceal a craft. And if that's possible, we can maneuver just about anywhere in the world undetected. Does this hypothesis concur with the HAARP project experiments?
+You bet. Hi, Doctor.
+
+[01:33:51] Nicholas J. Begich:  
+Hi. How are you?
+
+[01:33:52] Caller 1 (Ron):  
+I was thinking about all the different scenarios you set up here, and I actually had two questions. it seems possible with this technology that you'd be able to focus an energy beam onto like an aircraft, a ship, or even a submarine, and create the sort of force field. And that force field would be able to conceal a craft. And if that's possible, we can maneuver just about anywhere in the world undetected. Does this hypothesis concur with the HAARP project experiments?
 
 [01:34:22] Nicholas J. Begich:  
 You know, I never—this is the first time that anyone's ever raised that.

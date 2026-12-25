@@ -2065,10 +2065,10 @@ Yes. And maybe it worked.
 Power of prayer. You never know. It doesn't hurt.
 
 [02:58:53] Art Bell:  
-We're sure glad to get that report. That's a that's a hard wait, boy. I'll tell you, I had one removed, and that was when I was in the Air Force, and I had about a week to wait, and it was the longest week I've ever waited. You
+We're sure glad to get that report. That's a that's a hard wait, boy. I'll tell you, I had one removed, and that was when I was in the Air Force, and I had about a week to wait, and it was the longest week I've ever waited.
 
 [02:59:07] Caller 22:  
-know, that's right. And when you know, when you ask if if we knew that if we only had like a couple weeks left to live,
+You know, that's right. And when you know, when you ask if if we knew that if we only had like a couple weeks left to live,
 
 [02:59:13] Art Bell:  
 that's right.

@@ -629,7 +629,13 @@ We're
 Still here. And you know, there was an argument in the 70s about the uniformists believed that everything happened over a slow period of time. Then there is the catastrophic believers, and they thought, well, things happen quickly. Volcanoes went off, all the earthquakes hit up and down the coast around the Ring of Fire, and I kind of go with the second, the catastrophic. And when Michael is talking about his visions and everything. I can understand that too because I've had dreams, and it's. I think everybody's starting to get a little bit of edge right now.
 
 [01:05:25] Art Bell:  
-I know, I know. Are you getting that edge too? Yeah, I've had it for some time now. Yes, but I don't know. Look, thank you. I don't know that I translate it personally. I'm not a visionary. I'm not an intuitive. I'm not a Gordon Michael Scallion. But I do think, and I think it is reasonable, that we are animals. You know, human beings. We're mammals. We're animals, and animals have instincts. We know they do. Birds, dogs, cats-they all react and feel things that we don't even know are going on, or sense them, or know they're coming, or feel danger that we don't feel. And it is the word is instinctual. It's a good word. I don't know that we can put our finger on what it means, but I, for some time, have had an instinctual feeling that the other shoe is about to drop. I'm not. I am not. I guess I am disquieted by it, but I am not out of sorts with it. In other words, I don't dwell on it. It does not greatly affect my life because I can't put my hand up and stop an eight-point earthquake. If it is going to happen, it's going to happen whether I want it to or not. So I have a little bit of a sort of a dual attitude toward it. One is that I cannot stop it if it's going to occur, and the second is I will be pragmatic. I will watch very carefully. If this particular cycle should continue with eight-point earthquakes, obviously I will begin to take it more seriously. By the moment, I will watch the Indian Ocean. I will watch South America and Mexico. Were I to begin to see the cycle completing, I would. I would. You know, I thought about it all day long today. And if there were several eight pointers, I'm out of here. If it culminated with an eight pointer somewhere on the west coast, then that's it. I'm out of here. I'm not a dummy. You can do all the numbers crunching you want, but should this much of his prophecy come true, then I think it would be practical to imagine the rest of it would. Pragmatic. How do you feel about that? West of the Rockies, you're on the air. Hello.
+I know, I know.
+
+[01:05:26] Caller 11 (Roxanne):  
+Are you getting that edge too?
+
+[01:05:27] Art Bell:  
+Yeah, I've had it for some time now. Yes, but I don't know. Look, thank you. I don't know that I translate it personally. I'm not a visionary. I'm not an intuitive. I'm not a Gordon Michael Scallion. But I do think, and I think it is reasonable, that we are animals. You know, human beings. We're mammals. We're animals, and animals have instincts. We know they do. Birds, dogs, cats-they all react and feel things that we don't even know are going on, or sense them, or know they're coming, or feel danger that we don't feel. And it is the word is instinctual. It's a good word. I don't know that we can put our finger on what it means, but I, for some time, have had an instinctual feeling that the other shoe is about to drop. I'm not. I am not. I guess I am disquieted by it, but I am not out of sorts with it. In other words, I don't dwell on it. It does not greatly affect my life because I can't put my hand up and stop an eight-point earthquake. If it is going to happen, it's going to happen whether I want it to or not. So I have a little bit of a sort of a dual attitude toward it. One is that I cannot stop it if it's going to occur, and the second is I will be pragmatic. I will watch very carefully. If this particular cycle should continue with eight-point earthquakes, obviously I will begin to take it more seriously. By the moment, I will watch the Indian Ocean. I will watch South America and Mexico. Were I to begin to see the cycle completing, I would. I would. You know, I thought about it all day long today. And if there were several eight pointers, I'm out of here. If it culminated with an eight pointer somewhere on the west coast, then that's it. I'm out of here. I'm not a dummy. You can do all the numbers crunching you want, but should this much of his prophecy come true, then I think it would be practical to imagine the rest of it would. Pragmatic. How do you feel about that? West of the Rockies, you're on the air. Hello.
 
 [01:08:18] Caller 12 (Joe):  
 Hey, Art, how you doing? This is Joe from L.A.
@@ -662,7 +668,13 @@ Hey, anyway, what about the Bosnia and Bosnia Herzegovina? It's the Mujahideen a
 Well, the Mujahideen are supposed to be moving on out.
 
 [01:09:11] Caller 12 (Joe):  
-Really? Yeah. Where'd you get that from?
+Really?
+
+[01:09:12] Art Bell:  
+Yeah.
+
+[01:09:12] Caller 12 (Joe):  
+Where'd you get that from?
 
 [01:09:14] Art Bell:  
 That's part of the peace agreement.

@@ -644,13 +644,19 @@ I would only have to guess that there is, because for no other reason can I imag
 All right, first time caller line. You're on the air with Joyce Riley. Where are you, please?
 
 [01:05:47] Caller 2:  
-On the Grand Oregon. Okay, you're
+La Grande, Oregon.
 
 [01:05:49] Art Bell:  
-On the
+Okay, you're on the air.
 
 [01:05:50] Caller 2:  
-Air. Hi. Hi. I'm in the Grand Oregon.
+Hi.
+
+[01:05:51] Art Bell:  
+Hi.
+
+[01:05:52] Caller 2:  
+I'm in La Grande, Oregon.
 
 [01:05:54] Art Bell:  
 Yes.

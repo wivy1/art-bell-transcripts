@@ -2871,10 +2871,10 @@ I'm going to send you an article about a couple cheeseheads that came over here 
 That's brutal.
 
 [02:52:09] Caller 25:  
-And they had to take lie detector tests. Ah
+And they had to take lie detector tests.
 
 [02:52:11] Art Bell:  
-ha!
+Ah ha!
 
 [02:52:13] Caller 25:  
 They caught them. They caught them red-handed.
@@ -3552,10 +3552,10 @@ And Chuck Shramek and Rodney with his little entity.
 Yep.
 
 [03:21:52] Caller 38:  
-I mean, when are people going to learn it's important to get the news out, but get somebody in there to cover your butt and get an intermediate in there to protect
+I mean, when are people going to learn it's important to get the news out, but get somebody in there to cover your butt and get an intermediate in there to protect you?
 
 [03:22:00] Art Bell:  
-you? Well, see, normally I catch these people just like with Mel at the beginning of the story. In other words, the first moment it goes public.
+Well, see, normally I catch these people just like with Mel at the beginning of the story. In other words, the first moment it goes public.
 
 [03:22:08] Caller 38:  
 Exactly.

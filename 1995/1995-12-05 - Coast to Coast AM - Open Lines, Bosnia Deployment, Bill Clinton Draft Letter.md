@@ -1668,10 +1668,16 @@ Well, I'm excited.
 The color ones are hard to get.
 
 [01:53:33] Caller 24:  
-Yes. Uh huh. The other thing I wanted to mention is the. Do you remember the lady that called in that had found a little dead bird? No. Then some time ago, she brought the little bird in and she nursed it and. Oh. Oh,
+Yes. Uh huh. The other thing I wanted to mention is the. Do you remember the lady that called in that had found a little dead bird?
 
-[01:53:48] Art Bell:  
-I do remember that. Yes, yes, yes, yes.
+[01:53:43] Art Bell:  
+No.
+
+[01:53:43] Caller 24:  
+Then some time ago, she brought the little bird in and she nursed it and.
+
+[01:53:46] Art Bell:  
+Oh. Oh, I do remember that. Yes, yes, yes, yes.
 
 [01:53:50] Caller 24:  
 That got more response from the radio audience than this miracle baby. You remember?
@@ -2064,13 +2070,13 @@ No.
 Well, you were talking about the baby,
 
 [02:09:02] Art Bell:  
-Right? Right.
+Right?
 
 [02:09:03] Caller 28:  
-Reno Gazette Journal: It's a miracle baby for Reno area couple. After 20 minutes, a technician arrived for the stillbirth process and saw the baby was moving. Pronounced dead by two doctors. So I just thought you'd like to hear something else is going on this side of the. All right,
+Right. Reno Gazette Journal: It's a miracle baby for Reno area couple. After 20 minutes, a technician arrived for the stillbirth process and saw the baby was moving. Pronounced dead by two doctors. So I just thought you'd like to hear something else is going on this side of the.
 
 [02:09:21] Art Bell:  
-Let me give you yet another one, dear Art. If, as you said, the baby was 16 weeks premature and was stillborn, then we we may have just discovered the precise moment the soul enters the body. Great news for all of the pro-choice crowd. Roy in Loveland, Colorado.
+All right, let me give you yet another one, dear Art. If, as you said, the baby was 16 weeks premature and was stillborn, then we we may have just discovered the precise moment the soul enters the body. Great news for all of the pro-choice crowd. Roy in Loveland, Colorado.
 
 [02:09:38] Caller 28:  
 This baby was two pounds five ounces, and shows it in an incubator. So I didn't get the whole article read here for you. Let's see, ten weeks premature.

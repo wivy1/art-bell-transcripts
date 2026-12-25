@@ -1264,13 +1264,19 @@ Plans. Right. Yeah. And the argon guns interfering with the UFOs.
 All right. What is your exact question, actually?
 
 [01:12:25] Caller 23:  
-Wilhelm Reich and so on? Correct. Well, the thing I'm getting to is that much of what you said in that first hour is verified or confirmed in a book called the Montauk Project by Preston B. Nichols, and I wondered if you're familiar with his work.
+Wilhelm Reich and so on?
+
+[01:12:26] James S. Templar:  
+Correct.
+
+[01:12:26] Caller 23:  
+Well, the thing I'm getting to is that much of what you said in that first hour is verified or confirmed in a book called the Montauk Project by Preston B. Nichols, and I wondered if you're familiar with his work.
 
 [01:12:47] James S. Templar:  
-I'm not familiar with that book.
+I'm not familiar with that book, no.
 
 [01:12:48] Caller 23:  
-No. Well, it's interesting because it says you know covers just about everything you were saying, and in addition, you might want to check it out. It has because you mentioned something really major problem in the universe as a whole right now that it was kind of unstable, and indicates in there that there is a rift in the space-time continuum between 1943 and 1983, which was a result of the Philadelphia Experiment at the '43 end.
+Well, it's interesting because it says you know covers just about everything you were saying, and in addition, you might want to check it out. It has because you mentioned something really major problem in the universe as a whole right now that it was kind of unstable, and indicates in there that there is a rift in the space-time continuum between 1943 and 1983, which was a result of the Philadelphia Experiment at the '43 end.
 
 [01:13:26] Art Bell:  
 All right. Well, he's covering an awful lot of territory there, Mr. Templar. As a rift during those years in the space-time continuum produced by whatever.
