@@ -862,7 +862,7 @@ All right, first-time caller line. You're on the air with George Knapp.
 Hi. Hi. I have a question for George, and I have. I'd like to just tell Art that I did see also when I lived in Tonopah. I lived- sorry.
 
 [01:10:18] Art Bell:  
-I. I live there. All right, turn your radio off, sir.
+I live there. All right, turn your radio off, sir.
 
 [01:10:20] Caller 7:  
 Turn your radio down.

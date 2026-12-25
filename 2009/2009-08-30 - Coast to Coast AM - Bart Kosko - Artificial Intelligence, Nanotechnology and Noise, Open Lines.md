@@ -988,7 +988,7 @@ But if the bitstream was fast enough and there was no aliasing, you couldn't det
 So it's always a viable hypothesis. Maybe not high probability, but you technically can't completely throw it out.
 
 [02:23:21] Art Bell:  
-Do you have any comments on the current state of cell phone technology? The world is switching over almost entirely to cell phones, and I hate them from a you know a talk show host point of view. You may be able to hear a pin drop, but it sounds like a fuzzy plop at the other end of a cell phone.
+Do you have any comments on the current state of cell phone technology? The world is switching over almost entirely to cell phones, and I hate them from, you know, a talk show host point of view. You may be able to hear a pin drop, but it sounds like a fuzzy plop at the other end of a cell phone.
 
 [02:23:42] Bart Kosko:  
 As a professor, it's the noise pollution effect. I think that bothers a lot of us. First thing after the cell phone lecture that I did on Friday, is all cell phones off, and people do that more in public and movie theaters and places like that. Now there's always the ongoing question of whether putting something that energetic so close to your brain for so many years might have some effect, including.
