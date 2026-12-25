@@ -688,7 +688,7 @@ Beautiful
 Example. How do you? How do you? What I want to ask is how you know that that's what it's saying.
 
 [01:28:01] Ed Sherwood:  
-Well, for example, if if people who can look go to page two and look at image number five, this was the first pictogram that I decoded or deciphered back in 1990. This is the formation that very much opened my eyes to the metaphorical language of non-man-made crop circle pictograms, and it was a very beautifully simple formation. It was almost like a mathematical formula, just like E equals MC squared.
+Well, for example, if people who can look go to page two and look at image number five, this was the first pictogram that I decoded or deciphered back in 1990. This is the formation that very much opened my eyes to the metaphorical language of non-man-made crop circle pictograms, and it was a very beautifully simple formation. It was almost like a mathematical formula, just like E equals MC squared.
 
 [01:28:28] Art Bell:  
 I'm looking at it right now.
@@ -742,7 +742,7 @@ Well, all right, Ed. You want to continue with your story, and I want to get a f
 Sure. Very quickly, this gentleman, a physicist, found very interesting numbers from two pictograms, and when he looked at those numbers, or rather looked at the table of elements. The numbers referring to elements on a table of elements, and then looked at the numbers generated from this formation, the two formations. He recognised the numbers of elements there, and because he had means to mix those elements, he made several breakthrough discoveries in his field, which was a major major development in his particular.
 
 [01:38:38] Art Bell:  
-What what was his field?
+What was his field?
 
 [01:38:41] Ed Sherwood:  
 Nuclear physics, and he was involved, as were many other people in different countries, trying to create new types of materials, such as superconducting materials and polymer type materials, and some of this information was Within crop circles, within two pictograms, and these were 1991 formations. And during that summer, we had several pictograms, including these flying saucer, dolphin gram-looking formations. Which you know, I looked at those formations, for example, and you know, if you look at it, you see the cross-section symbolised cross-section of a flying saucer, and it has a ring at each end. And I looked at those rings. If you look at pic number eight on page two, and I thought, what could they represent? And I imagined them three-dimensionally, and I imagined them as spheres rather than rings. And because I've seen craft emitting plasma, and I've seen balls of plasma appear in conjunction with devices, discs included. This, to me, looked like a representation of a spinning flying saucer with ball plasma on the rim of the disc.
@@ -790,7 +790,7 @@ I feel that if you took that number and you put that question into the computer,
 No, but they can fool a lot of people, which they have done.
 
 [01:47:26] Ed Sherwood:  
-And and we feel from the evidence that we have found that most non-man-made crop circle formations that have appeared over the last twenty years were a communication. And as a communication, it had a beginning, a middle, and an end. And if you were, if you if you noticed what the communication was and when it started and where it was going, you could see where it ended up. And we feel like this was a prophesized. prophesised, prophetic phenomenon of our time, which, to a large extent, was not recognised because, partly, largely, to the prodigious amount of human circle making that there has been.
+And we feel from the evidence that we have found that most non-man-made crop circle formations that have appeared over the last twenty years were a communication. And as a communication, it had a beginning, a middle, and an end. And if you were, if you noticed what the communication was and when it started and where it was going, you could see where it ended up. And we feel like this was a prophesized. prophesised, prophetic phenomenon of our time, which, to a large extent, was not recognised because, partly, largely, to the prodigious amount of human circle making that there has been.
 
 [01:48:20] Art Bell:  
 All right, have the non-manmade crop circles ended?
@@ -832,10 +832,10 @@ Yes, I'd like to say one of the reasons too is that this is inherently a profoun
 Completely not what the phenomenon is about.
 
 [01:50:51] Kris Sherwood:  
-Yeah, it it it's like the spiritual part of it kind of shrunk back and just left the human element to...
+Yeah, it's like the spiritual part of it kind of shrunk back and just left the human element to...
 
 [01:50:59] Ed Sherwood:  
-The the phenomenon became overrun by the hoaxes, and very much reduced down to infighting groups and individuals. And we found ourselves increasingly over time more and more alone within this apparent community of researchers, which is not really the case. Obviously, there are different views, different opinions, and but what we've run up against over and over again is a very strong element that does not want to find out the answers to this phenomenon, and would rather pursue pumping the mystery and actually making money and living through the myth of the continuance of this phenomenon.
+The phenomenon became overrun by the hoaxes, and very much reduced down to infighting groups and individuals. And we found ourselves increasingly over time more and more alone within this apparent community of researchers, which is not really the case. Obviously, there are different views, different opinions, and but what we've run up against over and over again is a very strong element that does not want to find out the answers to this phenomenon, and would rather pursue pumping the mystery and actually making money and living through the myth of the continuance of this phenomenon.
 
 [01:51:47] Art Bell:  
 Okay, what about you? Are you Ed and Kris making money at this, or do you?
@@ -844,7 +844,7 @@ Okay, what about you? Are you Ed and Kris making money at this, or do you?
 No, no, absolutely not. We've not made a dime. In fact, we've been
 
 [01:51:56] Kris Sherwood:  
-Totally self-funded and put all of our funds into into this
+Totally self-funded and put all of our funds into this
 
 [01:52:00] Ed Sherwood:  
 Project. But let me just add a positive thing to that, though. I would like to say to the audience that despite us saying that we have not seen a non-manmade formation in England since 2001, and that most and that the phenomenon from what we consider to be the primary source has mostly stopped, if you look back 20 years, look at what has appeared over the last 20 years as non-manmade pictographic formations. We have had several hundred in that time, so the fact that it has not is not continuing, does not take away the fact that we have already had an incredible series of visual communications and other things referenced in them.
@@ -901,7 +901,7 @@ Oh my God! Okay,
 I'm just it starts out where I did security back then with a bunch of people, and we toured this two story old factory that I used to work in, and it got hit by lightning and had some holes in the floor. Well, the company wanted us to do security into this business, and it was very unsafe. So I brought my camera one night, and I took a picture of these holes in the floor, and I got the film developed, and I have a, it's a hazy white streak coming out of the hole, that starts out real thin and ends heavy, and this camera always took perfect pictures. I never had a problem with it. There was nothing in the way of this hole. It was just in the floor and and dark, and it just looks like an apparition coming out of the hole. And I've taken it to photographers and stuff, and they can't explain the misty type apparition. It kind of bows out of the hole too. It's not a straight shot.
 
 [01:59:13] Art Bell:  
-All right, well send send me a copy.
+All right, well send me a copy.
 
 [01:59:16] Caller 10 (John):  
 Okay.
@@ -1030,7 +1030,7 @@ Really?
 Yes, I walked out of my house and the thing jumped on my neck.
 
 [02:06:15] Art Bell:  
-Proving once again that that felines have great taste.
+Proving once again that felines have great taste.
 
 [02:06:18] Caller 13 (J.C.):  
 Well, this this is the cat I've been chasing for weeks and weeks and weeks, and they just attacked me and scratched the heck out of my back of my neck. It's all bleeding, and and this is the cat I've been after for months. And I tell you what, I went down to my basement. I got my Tommy gun, and I'm spraying the bushes for it every time I hear a noise.
@@ -1186,7 +1186,7 @@ Push button stuff? You mean computers?
 Yeah. Sorry to call it just push button. Well, anyway...
 
 [02:11:41] Art Bell:  
-Well, I'd say I, you know, give it a try on Sunday, and I'm sure it'll it'll probably work.
+Well, I'd say I, you know, give it a try on Sunday, and I'm sure it'll probably work.
 
 [02:11:47] Caller 15 (Carolyn):  
 I figured I could always meditate from eight o'clock morning till off and on during the day and may catch the time.
@@ -1405,7 +1405,7 @@ Hey, Art, this is John from Springfield, Illinois.
 Hey there.
 
 [02:25:23] Caller 22 (John):  
-I got a short wave question for you. My mom went to an auction and bought some some radios. One one of these has a short wave band on it. I'm getting some really weird sounds. Can I let you listen to something and see what you think of it? Okay. Think it is.
+I got a short wave question for you. My mom went to an auction and bought some radios. One of these has a short wave band on it. I'm getting some really weird sounds. Can I let you listen to something and see what you think of it? Okay. Think it is.
 
 [02:25:36] Art Bell:  
 Sure.
@@ -1543,7 +1543,7 @@ Right.
 Right.
 
 [02:32:39] Caller 26 (James):  
-And you have to watch very quickly because it's just a red streak behind his head, and it's coming down about like a thirty degree angle. what I did was I was I was watching it and it was a VHS tape, and when I was taping it, I noticed it and I said, "What the heck is that?" You know. So I rewound it and I hit the pause button, pause day button,
+And you have to watch very quickly because it's just a red streak behind his head, and it's coming down about like a thirty degree angle. what I did was I was watching it and it was a VHS tape, and when I was taping it, I noticed it and I said, "What the heck is that?" You know. So I rewound it and I hit the pause button, pause day button,
 
 [02:33:03] Art Bell:  
 Right,

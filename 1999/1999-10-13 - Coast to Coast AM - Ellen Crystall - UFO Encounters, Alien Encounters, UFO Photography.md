@@ -61,7 +61,7 @@ Very aggressive. Now wait a minute. Now you didn't tell me about this. What? You
 I didn't know it all.
 
 [00:21:03] Art Bell:  
-Oh, so, so they sent you religious literature?
+Oh, so they sent you religious literature?
 
 [00:21:08] Caller 1 (Dan):  
 No, they handed it to me.
@@ -947,7 +947,7 @@ Are we in an unprecedented time of change on planet Earth? That's what author an
 Interesting. As I listen to that commercial, I have interviewed every single one of those people. Once again, here is UFO researcher Dr. Ellen Crystall. All right, Dr. So you've got two thousand photographs. Some of them, it took you a long while to figure out, but surely some of them are clear photographs or relatively clear.
 
 [01:28:19] Ellen Crystall:  
-They're well. The thing is, clear is is kind of an adjective that people have different ideas as to what is clear. I mean, all of my pictures are very clear and sharp pictures. You still have to look at them, which is why I provide tracings in the book, because I mean I was coming from ground zero essentially with you know any guide to tell me what the heck was going on these pictures because of these short wave emissions.
+They're well. The thing is, clear is kind of an adjective that people have different ideas as to what is clear. I mean, all of my pictures are very clear and sharp pictures. You still have to look at them, which is why I provide tracings in the book, because I mean I was coming from ground zero essentially with you know any guide to tell me what the heck was going on these pictures because of these short wave emissions.
 
 [01:28:53] Art Bell:  
 Well, to me that makes them rather interpretive.
@@ -2206,7 +2206,7 @@ Conversation, just somebody to talk to who would. And most of people were comple
 Did you? Aha. See that that was a long enough pause. You did leave things out of the book. Did you?
 
 [02:44:37] Ellen Crystall:  
-Well, sure. Yeah, you have to for editing purposes and you know there are just some things that that I didn't put in there.
+Well, sure. Yeah, you have to for editing purposes and you know there are just some things that I didn't put in there.
 
 [02:44:46] Art Bell:  
 Oh, listen. Can you afford one more hour?

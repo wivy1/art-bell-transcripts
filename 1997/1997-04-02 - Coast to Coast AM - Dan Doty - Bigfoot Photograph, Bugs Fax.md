@@ -56,7 +56,7 @@ I've never heard of Bugs.
 Well, maybe you will if he's got the guts to call and give me a number to call him. Anyway, listen, tell us your story. How in heaven's name did you come upon this creature? What's the story?
 
 [00:04:01] Dan Doty:  
-Well, for for a long time, we've heard like little stories, rumors that out in this area near Otto, Missouri, right next to where Ace lives, that these creatures were out there. People had seen them. His mother had called the sheriff's department when one came up right to the house.
+Well, for a long time, we've heard like little stories, rumors that out in this area near Otto, Missouri, right next to where Ace lives, that these creatures were out there. People had seen them. His mother had called the sheriff's department when one came up right to the house.
 
 [00:04:20] Art Bell:  
 Right up to the house.
@@ -80,7 +80,7 @@ Well, a lot of towns in Missouri are kind of spread out. They're usually interco
 Right.
 
 [00:04:49] Dan Doty:  
-And the area where these creatures were-I'm going to use-I'll explain that a little later-was an area about five five miles by about two and a half miles large. It was a very large wilderness area.
+And the area where these creatures were-I'm going to use-I'll explain that a little later-was an area about five miles by about two and a half miles large. It was a very large wilderness area.
 
 [00:05:02] Art Bell:  
 All right.
@@ -128,7 +128,7 @@ But not very far.
 Not very far.
 
 [00:05:54] Dan Doty:  
-Ace went back to his his house to get some sound equipment, something to amplify sound with.
+Ace went back to his house to get some sound equipment, something to amplify sound with.
 
 While he's inside, I'm outside waiting.
 
@@ -358,7 +358,7 @@ Yeah, okay, I hear you. Where's Ace now?
 Ace is home. I called him to say that I was going to be doing this program. He said he couldn't stay up and listen to it because he had to go to work tomorrow.
 
 [00:12:45] Art Bell:  
-Okay, but so the point is, you've got an eyewitness. Now, did you go to the media with that? Was was there a story in the newspaper about you and Ace?
+Okay, but so the point is, you've got an eyewitness. Now, did you go to the media with that? Was there a story in the newspaper about you and Ace?
 
 [00:12:55] Dan Doty:  
 No, everybody ignored it.
@@ -388,7 +388,7 @@ Well, that was a conventional way media used to react to this kind of thing, Dan
 As far as I can tell, they still do that way.
 
 [00:13:29] Art Bell:  
-Well, some do. The smirks are becoming fewer. Anyway, so so you had this encounter, this nighttime encounter, and now how in the world, how in heaven's name, did you get close enough to get a photograph like the one we've got up here?
+Well, some do. The smirks are becoming fewer. Anyway, so you had this encounter, this nighttime encounter, and now how in the world, how in heaven's name, did you get close enough to get a photograph like the one we've got up here?
 
 [00:13:46] Dan Doty:  
 Ace was able to do it. We both took our turns trying to trying to get close enough to this thing to get a picture of. Oh, these creatures! We knew there was more than one.
@@ -466,10 +466,10 @@ Very hairy.
 Very hairy.
 
 [00:15:13] Art Bell:  
-Yeah, that's what it looks like in the in the photograph.
+Yeah, that's what it looks like in the photograph.
 
 [00:15:16] Dan Doty:  
-And the the color of the fur is almost exactly as tree bark would be.
+And the color of the fur is almost exactly as tree bark would be.
 
 [00:15:20] Art Bell:  
 It's a little darker, actually.
@@ -478,7 +478,7 @@ It's a little darker, actually.
 One I can tell from the other pictures when we had them is the creature hides behind trees or stays still so you can't see it.
 
 [00:15:28] Art Bell:  
-Yeah, but this this one has its face out. That's the important part of this photograph.
+Yeah, but this one has its face out. That's the important part of this photograph.
 
 [00:15:34] Dan Doty:  
 They're also extremely quiet, believe it or not.
@@ -550,7 +550,7 @@ That's gutsy because I mean, obviously Ace did meet up with one.
 Right? I got close a few times, but I never could get close enough for it to come out in the open.
 
 [00:17:22] Art Bell:  
-Now it's really interesting because in the first encounter, you're the guy who saw the Bigfoot, but in the second second encounter, on shifts with you guys waiting out in the woods during the day, he's the guy who got the photographs.
+Now it's really interesting because in the first encounter, you're the guy who saw the Bigfoot, but in the second encounter, on shifts with you guys waiting out in the woods during the day, he's the guy who got the photographs.
 
 [00:17:35] Dan Doty:  
 I think it's just because he knew how to do a little better at hunting than I am.

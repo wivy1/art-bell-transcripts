@@ -2623,7 +2623,7 @@ It's called a "Crack in the World", and the the idea basically is that in an exp
 So that could have been the way the moon formed.
 
 [02:21:10] Richard C. Hoagland:  
-Well, that's what the theory was. Okay. But there are there are mathematical means of testing each of these theories, also by comparing their predictions against the data from the moon rocks. And the bottom line was that each of these three theories, everyone thinking that one of which would survive and become the winner after Apollo.
+Well, that's what the theory was. Okay. But there are mathematical means of testing each of these theories, also by comparing their predictions against the data from the moon rocks. And the bottom line was that each of these three theories, everyone thinking that one of which would survive and become the winner after Apollo.
 
 [02:21:27] Art Bell:  
 Yes.
@@ -2691,7 +2691,7 @@ How do you get a hot surface and a cool core? Answer: Collision, major collision
 Ah.
 
 [02:23:39] Richard C. Hoagland:  
-If in fact, and as you read through the Clementine paper, this will become very clear. If in fact, we are really picking up the detritus and the bits and pieces and shards and smashed stuff of bygone ancient alien computers, all right, and buildings and and other debris, then the high temperature composition is wondrously and beautifully and elegantly and simply explained, as are a lot of other things.
+If in fact, and as you read through the Clementine paper, this will become very clear. If in fact, we are really picking up the detritus and the bits and pieces and shards and smashed stuff of bygone ancient alien computers, all right, and buildings and other debris, then the high temperature composition is wondrously and beautifully and elegantly and simply explained, as are a lot of other things.
 
 Now I have had, because we've had NASA people now leaking to us from inside, a chance to examine close up some of the sample photographs of moon rocks, brought back and opened up in the quarantine Lunar Receiving Lab, not generally available to the public.
 
@@ -3291,7 +3291,7 @@ That's right.
 And when you look at these Clementine images in that document, all 36, all 13 color plates that I put in there, think of those words: the most decorated American astronaut, the hero of Apollo, comparing himself and by metonymy all of his other guys to parrots, and saying there are places to go beyond belief.
 
 [02:57:59] Art Bell:  
-Well, as people get older, Richard, they they come up with new ways to handle what they have to handle.
+Well, as people get older, Richard, they come up with new ways to handle what they have to handle.
 
 [02:58:05] Richard C. Hoagland:  
 Remember the Pueblo.
@@ -3387,7 +3387,7 @@ Well, it is interesting, and I know you went and visited the the Hopi.
 Yeah, that's a long and complex answer that I would have to give because when you begin to deal in mythologies, and you know, Sitchin is decoding Sumerian stuff. She's making allusions to the Hopi and and the and the Wormwood reference in, in biblical traditions is, of course, Judeo-Christian. Things get murky. I mean, we're, we're- I am dealing with things that stand still. We can kick the tires. We can see the structures. We can see the geometry. We've got umpteen photographs now to confirm what's there. In terms of meaning, I would prefer to leave that alone for the time being because we don't have time to do it justice.
 
 [03:01:01] Art Bell:  
-All right. Well, I I do want to go this way. Now you've got the Clementine stuff. You've got more proof. It seems to me you've got so much proof. It's beginning to get to be ridiculous for anybody to sit down and look at it all and not believe.
+All right. Well, I do want to go this way. Now you've got the Clementine stuff. You've got more proof. It seems to me you've got so much proof. It's beginning to get to be ridiculous for anybody to sit down and look at it all and not believe.
 
 [03:01:18] Richard C. Hoagland:  
 Let me let me tell you the next step.
@@ -3469,7 +3469,7 @@ All right. Well, I indeed will contact Graham and we'll set something up with hi
 You call 1-800-424-0031, and just ask for operator 12. All right, 1-800-424-0031. Ask for operator 12.
 
 [03:04:04] Art Bell:  
-And when you get operator 12, what what do you want?
+And when you get operator 12, what do you want?
 
 [03:04:07] Richard C. Hoagland:  
 You just ask for, you know, anything related to the investigation of Mars, the Moon, with my name associated with Mars mission, the Ohio State presentation, the UN presentation, the NASA presentations.
@@ -3513,7 +3513,7 @@ Hi there.
 I was fortunate enough to be in L.A. at the time when you originally broke this on KCRW, and during that time, it was said that the Brookings report actually, you know, phrased it as in 20 years we would find this on Mars.
 
 [03:05:14] Richard C. Hoagland:  
-Yeah, that's a very interesting point. They did put a time limit, and they said that definitively in, in the next 20 years, and that kind of intrigued me then, and it intrigues me even more now. It's almost like maybe somebody had a timetable or a game plan or something.
+Yeah, that's a very interesting point. They did put a time limit, and they said that definitively in the next 20 years, and that kind of intrigued me then, and it intrigues me even more now. It's almost like maybe somebody had a timetable or a game plan or something.
 
 [03:05:27] Art Bell:  
 Yeah,
@@ -3598,7 +3598,7 @@ In fact, if the truth were known, I'm beginning to think that a lot of what we'r
 So many believe that.
 
 [03:07:33] Richard C. Hoagland:  
-Well, there is there is evidence beginning to accumulate.
+Well, there is evidence beginning to accumulate.
 
 [03:07:36] Art Bell:  
 There is a growing body.
@@ -3619,7 +3619,7 @@ Richard C. Hoagland, it's always a pleasure.
 The same here, Art.
 
 [03:08:14] Art Bell:  
-Thank you, my friend, and and stay on the line.
+Thank you, my friend, and stay on the line.
 
 [03:08:16] Richard C. Hoagland:  
 I will.

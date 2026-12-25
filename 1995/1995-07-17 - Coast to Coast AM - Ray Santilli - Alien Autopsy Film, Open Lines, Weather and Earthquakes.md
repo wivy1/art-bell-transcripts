@@ -189,7 +189,7 @@ Directive Four.
 Oh, well.
 
 [00:30:32] Art Bell:  
-Listen, I've got to run, but but thank you very much. Underground cities, I mean, come on, why do you call me that kind of stuff? West of the Rockies, you're on the air. Hello.
+Listen, I've got to run, but thank you very much. Underground cities, I mean, come on, why do you call me that kind of stuff? West of the Rockies, you're on the air. Hello.
 
 [00:30:41] Caller 3 (the Shadow):  
 Yeah, this is the Shadow from Citrus Heights.
@@ -334,7 +334,7 @@ yes, when you can't when you mention depends on who it is when you call them som
 What okay? What if we call the FDA chairman David Kessler a fascist tyrant? Does that qualify for a?
 
 [00:39:00] Art Bell:  
-No, that's that's cool.
+No, that's cool.
 
 [00:39:02] Caller 5 (Jerry):  
 Or Woody Allen as a as a disgusting misogynist. That.
@@ -376,7 +376,7 @@ Yes, sir.
 You know, I used to live in Chicago, and it's amazing. I heard on the news today that the mayor wants a official disaster area declared?
 
 [00:43:55] Art Bell:  
-That's, that's correct.
+That's correct.
 
 [00:43:56] Caller 6 (Pete):  
 Now wait a minute. Where's this money going to? Funerals and air conditioners, or what? I thought that was used for maybe
@@ -737,7 +737,7 @@ Well, you should hate the phone company.
 You know, I got cut off. I got cut off twice.
 
 [01:03:19] Caller 12 (Nomad):  
-And I remember about a couple of weeks ago. You, you hit the button. You said the wildcard line, and it cut me right off. I was really mad.
+And I remember about a couple of weeks ago. You hit the button. You said the wildcard line, and it cut me right off. I was really mad.
 
 [01:03:31] Art Bell:  
 Well, you know, I just don't know what to tell you about that. I made my best shot with the phone company. They won't change. My name's Bell. It doesn't matter. They don't care. So, what can I tell you, sir?
