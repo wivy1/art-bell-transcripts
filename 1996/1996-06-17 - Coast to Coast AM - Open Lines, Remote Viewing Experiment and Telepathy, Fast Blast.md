@@ -3349,7 +3349,7 @@ Love you.
 Taste the music and happy birthday to you.
 
 [02:29:18] Art Bell:  
-Thank you, and have a have a good morning. First time caller line, you're on the air. No, east of the Rockies, you're on the air.
+Thank you, and have a good morning. First time caller line, you're on the air. No, east of the Rockies, you're on the air.
 
 [02:29:27] Caller 100 (Robert):  
 Robert, Berdakapla, Oil, New Orleans. Happy fifty one, and may you have fifty one more. God bless America.

@@ -1410,7 +1410,7 @@ All right, Doctor. That's another
 Type of propulsion system. That's two.
 
 [01:20:18] Art Bell:  
-Doctor. All right, we're going to we're going to kind of halt it here, but I want to give you a chance to give out a number. I think you've got a book, don't you?
+Doctor. All right, we're going to kind of halt it here, but I want to give you a chance to give out a number. I think you've got a book, don't you?
 
 [01:20:26] Fred Bell:  
 Yeah, I've got several books, and I've got a toll free number for information.
@@ -1764,7 +1764,7 @@ Talked to some real nice people up in Oregon. Some great people down in Florida.
 Oregon, Sarasota. They're going to start one.
 
 [01:38:04] Caller 9 (Tim):  
-Sarasota, Florida. We'll have the well as soon as we get our web page hooked up, the Art Bell Chat Club web page. We'll have the information on on the meetings that'll be starting down Sarasota way, but I kind of agree with you. Dr. Bell was quite intriguing, and you kind of got filled up real quick, and you need time to digest.
+Sarasota, Florida. We'll have the well as soon as we get our web page hooked up, the Art Bell Chat Club web page. We'll have the information on the meetings that'll be starting down Sarasota way, but I kind of agree with you. Dr. Bell was quite intriguing, and you kind of got filled up real quick, and you need time to digest.
 
 [01:38:26] Art Bell:  
 I do. I need time to think about Dr. Bell. You know, on the one hand, it would be easy to dismiss him as a nutcase, but he really-he-he wasn't quite there. In other words, there was something there, and not every guest is easily discernible, and he's definitely in that category.
