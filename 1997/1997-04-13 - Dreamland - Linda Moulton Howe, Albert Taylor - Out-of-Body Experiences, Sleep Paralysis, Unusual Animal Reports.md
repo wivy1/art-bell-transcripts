@@ -846,7 +846,7 @@ Of course.
 You can call 1-800-220-2289, and they'd be glad to get you a copy. And it's selling like crazy. We're having a tough time keeping it in the stores.
 
 [01:34:04] Art Bell:  
-I I sympathize with that. It's an amazing thing, Albert. As I said, I published my book last week. It began advertising, and half of the entire first print run is gone in one week.
+I sympathize with that. It's an amazing thing, Albert. As I said, I published my book last week. It began advertising, and half of the entire first print run is gone in one week.
 
 [01:34:15] Albert Taylor:  
 Yeah.
@@ -2136,7 +2136,7 @@ All right. Get in anywhere else.
 All right. That number again is 1-800-220-2289. Right. Well, listen, my friend. As always, it has been a great, great pleasure having you on. And with the popularity of what you talk about, we'll have you back.
 
 [02:46:22] Albert Taylor:  
-Great, Art. And and tell Ramona give her give her my love and hug her for me. And I really enjoyed the opportunity that you've let me provide for people. Thank you, thank you very much.
+Great, Art. And tell Ramona give her my love and hug her for me. And I really enjoyed the opportunity that you've let me provide for people. Thank you, thank you very much.
 
 [02:46:32] Albert Taylor:  
 Good night.

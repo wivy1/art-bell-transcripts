@@ -2255,7 +2255,7 @@ I want to give your number out, and it's good until what? Ten o'clock Pacific ti
 All right. Is area code three two three five one two five four two four? That's three two three five one two five four two four. Do you ladies have any plans to get on the internet?
 
 [02:09:44] Unknown Speaker 65:  
-We we've been on and off a couple times. We just we're still getting the website to get back on. When we have the web number, we will give it to you. The web
+We've been on and off a couple times. We just we're still getting the website to get back on. When we have the web number, we will give it to you. The web
 
 [02:09:54] Art Bell:  
 Address.
@@ -2327,7 +2327,7 @@ Well, I am not the twin, sir, So I don't have the slightest idea. All I would te
 Yeah.
 
 [02:18:08] Art Bell:  
-All right. Thank you very much. That's all my my only advice. If you're dedicated, if you really want to do it, then plow ahead. But know that an awful lot of artists end up starving. Wildcard line, you're on the air. Hi.
+All right. Thank you very much. That's all my only advice. If you're dedicated, if you really want to do it, then plow ahead. But know that an awful lot of artists end up starving. Wildcard line, you're on the air. Hi.
 
 [02:18:24] Caller 30:  
 Yeah, that's New Madrid. New Madrid earthquake was, I think, four point three.

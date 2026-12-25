@@ -1766,7 +1766,7 @@ I don't know. My experience with psychics, people who look at future world event
 Thing then that that you think that more negative information comes back than positive.
 
 [01:50:43] Art Bell:  
-Well, I know it does. I I interview the people who do this, so I know, and so you're getting the same kind of negative stuff.
+Well, I know it does. I interview the people who do this, so I know, and so you're getting the same kind of negative stuff.
 
 [01:50:51] Clif High:  
 Well, it may be then that we're limited to that's the tuning on our receivers, our antennas, and we just may have to figure out a new way to tune them.

@@ -857,7 +857,7 @@ So there you are. There's going to be a lot of people who are not going to under
 No, they're not.
 
 [00:49:20] Art Bell:  
-But but that's why we have this program, Joy.
+But that's why we have this program, Joy.
 
 [00:49:23] Joy Gilbert:  
 Yeah, thank you.

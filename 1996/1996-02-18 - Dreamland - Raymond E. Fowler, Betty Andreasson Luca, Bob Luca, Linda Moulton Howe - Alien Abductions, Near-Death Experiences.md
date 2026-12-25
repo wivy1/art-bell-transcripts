@@ -879,7 +879,7 @@ All right. Thanks, Art. It's been a pleasure to be on for an hour with some of t
 All right, Linda, you're a darling, and I guess next week at the regular time.
 
 [01:45:38] Linda Moulton Howe:  
-Yes, at the regular time, and I'll have a very special report from New York City on a new program upcoming about the the mysterious origins of man.
+Yes, at the regular time, and I'll have a very special report from New York City on a new program upcoming about the mysterious origins of man.
 
 [01:45:50] Art Bell:  
 I'm looking forward to it. Thank you, Linda, and good night in Philadelphia. All right, everybody, that's it. Good night. This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see.
