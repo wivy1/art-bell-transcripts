@@ -1022,7 +1022,13 @@ Yes.
 And man, my cousin was just so happened taking a drive. We was talking about Major Dames, and next thing you know, he's on the air, man.
 
 [01:09:27] Art Bell:  
-Really? Yeah. Synchronistic, huh?
+Really?
+
+[01:09:27] Caller 19:  
+Yeah.
+
+[01:09:27] Art Bell:  
+Synchronistic, huh?
 
 [01:09:28] Caller 19:  
 Oh yeah.

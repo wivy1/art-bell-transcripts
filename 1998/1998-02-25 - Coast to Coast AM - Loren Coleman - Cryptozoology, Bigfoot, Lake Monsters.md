@@ -1552,7 +1552,13 @@ Yeah, Wolverines would eat a cat.
 They'd eat a cat. Yeah. Yeah. So do coyotes. That's why mine stay inside. West of the Rockies, you're on the air with Loren Coleman. Hi.
 
 [01:42:32] Caller 15 (Graham):  
-Hello. Hello. How you doing? Okay. Art, Loren. Good morning, gentlemen.
+Hello. Hello. How you doing?
+
+[01:42:34] Art Bell:  
+Okay.
+
+[01:42:34] Caller 15 (Graham):  
+Art, Loren. Good morning, gentlemen.
 
 [01:42:36] Art Bell:  
 Where are you?
