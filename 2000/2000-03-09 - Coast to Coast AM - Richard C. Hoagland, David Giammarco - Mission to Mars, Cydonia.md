@@ -68,7 +68,7 @@ I can indeed. You are in Toronto.
 Yes, I am.
 
 [00:05:08] Art Bell:  
-And David, what what do you write for up there?
+And David, what do you write for up there?
 
 [00:05:11] David Giammarco:  
 I write for the National Post, entertainment reporter. I've been covering the entertainment beat for I guess about 15 years now.
@@ -125,7 +125,7 @@ Exactly, and was one of the you know worst films you know of the early nineties.
 He's Bruce Willis, sorry,
 
 [00:07:44] David Giammarco:  
-And yet he showed up to talk at that junket. So I don't believe that it could be just the fact that some press people, you know, were were were laughing or giggling. It you know he's been in this business a long time.
+And yet he showed up to talk at that junket. So I don't believe that it could be just the fact that some press people, you know, were laughing or giggling. It you know he's been in this business a long time.
 
 [00:07:58] Art Bell:  
 All right, let's look at another aspect of this. Thank God for you, David. We kept hearing, and I kept getting faxes from people who have been saying I saw a trailer where they said, I mean, NASA did consult very heavily in this movie, right?
@@ -143,7 +143,7 @@ A conspiracy exposed.
 No way. And so I asked the audience to send the trailers, and I got all the other trailers, but I didn't get the one that we now finally have. And by God, it says twenty-five years of cover-up ending. Now, how can that be?
 
 [00:08:43] David Giammarco:  
-And and one other note is the face that they showed the images of the face on Mars.
+And one other note is the face that they showed the images of the face on Mars.
 
 [00:08:50] Art Bell:  
 Yes.
@@ -188,7 +188,7 @@ Did they?
 Yeah.
 
 [00:10:37] Art Bell:  
-And when when when when Mr. Hoover spoke, everybody listened.
+And when Mr. Hoover spoke, everybody listened.
 
 [00:10:44] David Giammarco:  
 Oh, exactly, exactly.
@@ -373,7 +373,7 @@ You know what? What I think the critics were having a problem with in the film w
 And it moves somebody to say, " I'm glad you're dead.
 
 [00:21:47] David Giammarco:  
-Yeah, I mean there were certain things like that. I mean, I found the story intriguing. I was intrigued by it, and and by the end, the end of the film, people were I don't want to say on the edge of their seat. That's quite a cliche, but they were wrapped up in the ending.
+Yeah, I mean there were certain things like that. I mean, I found the story intriguing. I was intrigued by it, and by the end, the end of the film, people were I don't want to say on the edge of their seat. That's quite a cliche, but they were wrapped up in the ending.
 
 [00:22:01] Art Bell:  
 Okay.
@@ -436,7 +436,7 @@ That's a
 Whole other evening. Okay, you've not heard the last of John McCain, but that's a whole other evening.
 
 [00:24:00] Art Bell:  
-No, let me ask David, Richard, as you have gone through this, David, what is your, you know, like your final conclusion? I mean, the two trailers, the two possible endings, the the nobody's talking, the the no interviews from the director, NASA won't talk. I mean, what does all this probably mean?
+No, let me ask David, Richard, as you have gone through this, David, what is your, you know, like your final conclusion? I mean, the two trailers, the two possible endings, the nobody's talking, the no interviews from the director, NASA won't talk. I mean, what does all this probably mean?
 
 [00:24:19] David Giammarco:  
 It could mean a number of things. One, you know, it could be that people are trying to distance themselves from the film, that they don't want to speak because there's been an advanced bad buzz from the critics. But you know what? This has happened so many times before, and directors, good or bad, will get out there and defend their film,
@@ -505,7 +505,7 @@ Oh yeah, I mean, do you want me to tell you where it pops up?
 Yeah. Oh, don't don't give away the end of the movie.
 
 [00:28:38] David Giammarco:  
-Okay, well I'll try not to. The end of the film, near the end, one of I'm not giving away the ending, but one of the spaceships, and he's in the capsule, and some of the other astronauts are at the face, and he gives him the liftoff time as 1950. He says we have to take off by 1950, and it gets repeated constantly. You see, you know the digital clock, 1949, kept the countdown to 1950 is liftoff, and you know, knowing what what Richard has has told me and and researched and whatnot, I mean, it seemed very ironic.
+Okay, well I'll try not to. The end of the film, near the end, one of I'm not giving away the ending, but one of the spaceships, and he's in the capsule, and some of the other astronauts are at the face, and he gives him the liftoff time as 1950. He says we have to take off by 1950, and it gets repeated constantly. You see, you know the digital clock, 1949, kept the countdown to 1950 is liftoff, and you know, knowing what Richard has told me and researched and whatnot, I mean, it seemed very ironic.
 
 [00:29:17] Richard C. Hoagland:  
 Last year, when we did the Lost Tomb special, remember I was in Seattle for a week or two working with a group called the Other Side.

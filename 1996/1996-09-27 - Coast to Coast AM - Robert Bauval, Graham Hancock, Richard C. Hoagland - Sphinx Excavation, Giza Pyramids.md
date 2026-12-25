@@ -38,7 +38,7 @@ Yes. We've been all ears here, Richard.
 Well, as as I as I told you when I talked to you after my five hour meeting, what impressed me about Joe Schor is he was a scientist. He had yellow pads. He took copious notes. I shared a lot with him freely. In fact, I opened my conversation with him by saying, I'm not here to get anything. I am here to provide you with information that there has been a high level, how should I use the term, interest on the part of the United States government in what is under the plateau and in the pyramids at Egypt, and I can prove it from our NASA investigation, and I laid out for him with the you know portable laptop computer that I have with me the same kind of evidence that I have shared with you, Graham, when I sent you those FedEx packets in Washington several weeks ago, and a similar packet to you, Robert, in England several weeks ago. And that evidence was so compelling that Joe Schor immediately set in motion certain discussions involving how we can calibrate the accuracy of what is found under these rooms and in these chambers under the plateau.
 
 [00:10:22] Art Bell:  
-Excuse me, Richard. Can you, for the sake of the audience, lay that evidence out? What what you did send?
+Excuse me, Richard. Can you, for the sake of the audience, lay that evidence out? What you did send?
 
 [00:10:28] Richard C. Hoagland:  
 Not without a great deal of background and digression, so for the time being, the audience will just have to believe that we're all in agreement that it's pretty important. In fact, it was so interesting that I believe-and correct me if I'm wrong, gentlemen-that you, Robert and Graham, decided to write the three-section article for the Daily Mail, based in part on the evidence we provided.
@@ -167,7 +167,7 @@ No, don't frame our thoughts for us. You just frame your words, Richard.
 Has anyone here heard of a hair shirt? Do you know what a hair shirt is?
 
 [00:26:47] Art Bell:  
-Just you you you're going to make an opinion. Please state it.
+Just you you're going to make an opinion. Please state it.
 
 [00:26:50] Richard C. Hoagland:  
 Well, John tends to rub people the wrong way. Sometimes he is extremely direct, sometimes to the point of being overly direct, and at times he is extraordinarily undiplomatic. Well, I know from personal knowledge

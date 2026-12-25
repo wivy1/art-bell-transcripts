@@ -131,7 +131,7 @@ St. Paul, excellent. Well, all right. This is one that I'm not very familiar wit
 It's a traditional story, and it is the correct one. Oh, the idea behind the title for my book, Atlantis in Wisconsin, is to show that not the city of Atlantis was located there, but that the Atlanteans in fact came to American shores and specifically used a spot in Wisconsin, which I'll talk about later, as a very important part of the copper trade or the Bronze Age. The actual city of Atlantis itself, all indications show, that it was a very great and splendid and powerful city located about 200 miles due west of the Straits of Gibraltar. It was not a continent; it was a large size island which over time sank. And in its final destruction, was a very violent volcanic eruption which destroyed the island totally and sank the island. That is what I believe Atlantis really was.
 
 [00:22:06] Art Bell:  
-Okay, before we leave the original Atlantis, I I really would like to know something about it. I my I always thought, sorry Frank, that Atlantis was mythology, was not real. What evidence is there to indicate Atlantis even ever really was?
+Okay, before we leave the original Atlantis, I really would like to know something about it. I my I always thought, sorry Frank, that Atlantis was mythology, was not real. What evidence is there to indicate Atlantis even ever really was?
 
 [00:22:25] Frank Joseph:  
 Well, that is a very excellent question. It is like trying to prove a murder case without the body, you've got a lot of circumstantial evidence, but the body is missing.
@@ -447,7 +447,7 @@ Doesn't matter. We'll talk rock here. Okay. Rock, snowball, whatever it is, big.
 Yes.
 
 [00:54:48] Art Bell:  
-And where does does that fit into any of your theories?
+And where does that fit into any of your theories?
 
 [00:54:52] Frank Joseph:  
 Absolutely, and that is the mechanism that actually tripped off this major destruction. There is a tremendous couple of books written by two wonderful astronomers called Clube and Napier, and they have shown conclusively that the Earth passes through a meteor cloud, usually in the November season every year. Now, there's hardly anything left of that meteor cloud now, so you'll see some nice meteor displays. It's dissipated over the course of thousands of years, but the last time there was a chance for a major impact was in the 13th century B.C. Right around there, they say, and that coincides perfectly with the destruction of Atlantis. I might say parenthetically here that the vast majority of these flood traditions that you get from around the world, and even in the Old Testament in Revelations and John, this flood is related to a fire from heaven. It is called that over and over again. Even the myths and the legends associated with the great building of the great pyramid were that it was to be created against as a refuge against a coming flood caused by, as described in the Arab traditions, a planet or a large object falling from space. So I believe that in fact was the mechanism that the Earth passed through a large meteor cloud, and that the Earth was bombarded not by just one meteor but by quite a few actually. The Earth was under a bombardment, and now celestial mechanics are being better understood. Even establishment astronomers are beginning to understand. Yes, the world, our Earth, is subject to bombardments periodically by these meteor clouds, which are sometimes related to the passing of comets, like Encke, is probably the comet that you, one of the comets that you might be talking about there.
@@ -522,13 +522,13 @@ Yeah.
 Now, who knows whether that's going to strengthen it?
 
 [00:59:58] Frank Joseph:  
-I would say the word " heat" is probably maybe a cover word or not the correct word to stimulate the ionosphere because heating it is not going to do much. But stimulating it, yes. And the way you stimulate it, well, it's an avial thing. But I can I can imagine that that's extremely interesting. You bring that up.
+I would say the word " heat" is probably maybe a cover word or not the correct word to stimulate the ionosphere because heating it is not going to do much. But stimulating it, yes. And the way you stimulate it, well, it's an avial thing. But I can imagine that that's extremely interesting. You bring that up.
 
 [01:00:18] Art Bell:  
 Well, the sun itself stimulates the ionosphere.
 
 [01:00:21] Frank Joseph:  
-It does. It does. But it is on the exterior. The ionosphere is extremely thick. It varies across the planet. It can be over 145 miles thick at certain points. But we are undermining it from our side by all of our pollution pollutants and is being stimulated and and helped by the sun. But we're like taking away the good work the sun does.
+It does. It does. But it is on the exterior. The ionosphere is extremely thick. It varies across the planet. It can be over 145 miles thick at certain points. But we are undermining it from our side by all of our pollution pollutants and is being stimulated and helped by the sun. But we're like taking away the good work the sun does.
 
 [01:00:41] Art Bell:  
 Well, a lot of people scoff at the reports of the thinned ozone, and I'm not one of them. The scientific evidence gathered by our own satellites seems to be fairly comprehensive. Hold on a moment, Frank. We'll be right to you. Seems to be fairly comprehensive regarding the thinning of the ozone. And while I'm not a great believer in the warming theory, I have great doubts about that. I have not so many doubts about the thinning of the ozone. The ozone across North America, for example, over the last a decade or so, has thinned about ten percent. I have that wrong. It may be a longer period of time, but it's the last forty or fifty years certainly has thinned about ten percent. That has consequences. We are already feeling. We'll be right back.
@@ -700,7 +700,7 @@ Well, immortality is not the word that springs to mind to describe these people,
 Would you be thinking more along the lines of vampirism, that sort of thing?
 
 [01:12:19] Frank Joseph:  
-Well, no, I don't. I don't subscribe to any of those things. I'm afraid my my open mindedness has certain limitations. I suppose you know in the rational world. You know, I mean there can be psychological disorders. People can go through things like that. Explained in that way, I suppose, in terms of psychology. But I'm afraid I'm not too.
+Well, no, I don't. I don't subscribe to any of those things. I'm afraid my open mindedness has certain limitations. I suppose you know in the rational world. You know, I mean there can be psychological disorders. People can go through things like that. Explained in that way, I suppose, in terms of psychology. But I'm afraid I'm not too.
 
 [01:12:38] Art Bell:  
 Well, the interesting aspect, of course, of anybody who would actually be immortal would be they might be able to give you some insights into Well,
@@ -784,7 +784,7 @@ Oh right, okay.
 80 miles off the coast of Miami, as a matter of fact. And yeah, he reproduced some wonderful photographs in there of the so-called road or wall.
 
 [01:17:33] Caller 6:  
-Yeah, and and it was just these huge monolithic blocks of stone that were were just set so tightly, you know, to the blade of a knife couldn't fit through them.
+Yeah, and it was just these huge monolithic blocks of stone that were just set so tightly, you know, to the blade of a knife couldn't fit through them.
 
 [01:17:45] Frank Joseph:  
 Right. There are new finds being made down there all the time. The last expedition that went down there found pieces of granite. Now that's interesting because granite does not appear in that part of the Caribbean. The nearest granite would be South Carolina. So obviously the thing is made and fitted together. It also terminates in a J form, which fits perfectly into a kind of a refuge for sailing ships. The Bimini Wall is also located in the exact spot where the Canary Island Current, which sweeps across from North Africa and straight across the ocean, turns. So that if you were going to go back, say from Europe, you would ride that current, followed up the east coast, and go back to Europe. And that spot is right where that turn is made. Be your last possible landfall.
@@ -904,7 +904,7 @@ No, I don't believe they had space travel. I don't think there's any indication 
 Well, fortunately, we don't have greed here on Earth now. So no,
 
 [01:32:09] Frank Joseph:  
-Well that's part of the human condition. There's nothing even wrong with being greedy or materialistic. It's just as a matter of balance, how much of it? I mean, there's always going to be elements like there's nothing wrong with materialism or owning things or wanting to be wealthy. That's all fine, but it's just as when those values predominate and and become tyrannical over a civilization, that that society is doomed.
+Well that's part of the human condition. There's nothing even wrong with being greedy or materialistic. It's just as a matter of balance, how much of it? I mean, there's always going to be elements like there's nothing wrong with materialism or owning things or wanting to be wealthy. That's all fine, but it's just as when those values predominate and become tyrannical over a civilization, that that society is doomed.
 
 [01:32:31] Art Bell:  
 Well, so we don't have any of that, so we don't have any. I
@@ -991,7 +991,7 @@ Well, okay, not a lot of time left, Frank. You have been so, so damn good that I
 I'd be honored to be on.
 
 [01:38:40] Art Bell:  
-You would? How? Well, that that means that you have to stay. Where where is it you are again? I'm sorry.
+You would? How? Well, that means that you have to stay. Where is it you are again? I'm sorry.
 
 [01:38:45] Frank Joseph:  
 Okay, I am in St. Paul, Minnesota.
@@ -1045,7 +1045,7 @@ Yes, sir. I am. I've read them all.
 But you're not familiar with Nibiru.
 
 [01:40:29] Frank Joseph:  
-I don't recall that offhand. It's been some time since I've read his books. I have this terrible habit of sort of sorting out those things that I I can't use at the moment, and that's the type of books that I have to go back.
+I don't recall that offhand. It's been some time since I've read his books. I have this terrible habit of sort of sorting out those things that I can't use at the moment, and that's the type of books that I have to go back.
 
 [01:40:43] Art Bell:  
 Well, then let's let him help us both out. I don't know what it is either. Is that the 12th planet?
@@ -1066,13 +1066,13 @@ Yes, sir.
 It is the 12th planet.
 
 [01:40:59] Caller 9 (Mark):  
-Let me considering that the Sumerians were exposing the the cradle of civilization. Could you connect this Atlantean race to the ancient Anunnaki that the Sumerians referred to?
+Let me considering that the Sumerians were exposing the cradle of civilization. Could you connect this Atlantean race to the ancient Anunnaki that the Sumerians referred to?
 
 [01:41:11] Frank Joseph:  
 Yes, I think so. The Sumerians also have the deluge myth. They you can find it in the Gilgamesh epic, where they talk about Utnapishtim, who came from this island that was sinking, and was one of the survivors of this flood. I think the Sumerians were definitely people who grew up through contacts between the Atlanteans as they arrived in Mesopotamia. They either married with the natives and produced the Sumerians. The same thing happened in America. The same thing happened in the Nile Valley. So when we see these civilizations, they are basically similar. They have similar stories, but there are tremendous differences, and I think that's because you have this large-scale intermixing going on.
 
 [01:41:48] Art Bell:  
-All right, Frank. We're out of time. It has been an absolute pleasure. I mean, really, the pleasure of having you on. You're full of information, obviously, much more than we could get to in this relatively short amount of time, and so we're going to invite you on Coast to Coast AM, and I'll I'll be getting back to you on that. In the meantime, I hope I I hope you sell a zillion of your books.
+All right, Frank. We're out of time. It has been an absolute pleasure. I mean, really, the pleasure of having you on. You're full of information, obviously, much more than we could get to in this relatively short amount of time, and so we're going to invite you on Coast to Coast AM, and I'll be getting back to you on that. In the meantime, I hope I hope you sell a zillion of your books.
 
 [01:42:12] Frank Joseph:  
 Well, thank you very much, Art. I am very grateful for the opportunity to get on, and I consider it really an honor to being on a show which has such a wonderful following and very intelligent questions tonight. It was a great pleasure for me.

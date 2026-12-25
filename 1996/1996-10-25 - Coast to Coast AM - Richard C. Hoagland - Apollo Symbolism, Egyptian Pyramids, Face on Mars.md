@@ -524,7 +524,7 @@ No, it's not X-ray. This is ground-penetrating radar. This is microwave waveleng
 All right, radar.
 
 [00:40:45] Richard C. Hoagland:  
-And the way that the instrument measures cavities versus objects in them is by means of reflectivity. You know, the the wavelengths, the radio waves, go through the ground, through the sand,
+And the way that the instrument measures cavities versus objects in them is by means of reflectivity. You know, the wavelengths, the radio waves, go through the ground, through the sand,
 
 [00:40:59] Art Bell:  
 Sure,
@@ -566,7 +566,7 @@ Because they are dependent, critically dependent on on on water, and the Nile is
 You would think that would drop the level, not raise it.
 
 [00:42:16] Richard C. Hoagland:  
-Well, it has to do with water pressure and aquifers, and and the fact is that it is common knowledge among geologists that the water table has been rising over the last fifty to a hundred years under the Giza plateau.
+Well, it has to do with water pressure and aquifers, and the fact is that it is common knowledge among geologists that the water table has been rising over the last fifty to a hundred years under the Giza plateau.
 
 [00:42:27] Art Bell:  
 Right.
@@ -578,13 +578,13 @@ And in fact, there are tunnels and chambers that friends of mine have actually e
 Wow. To
 
 [00:42:38] Richard C. Hoagland:  
-Yep, because they have been flooded by water from the Nile rising. General water table elevation. is not, however, what is responsible for the erosion of the of the of the Sphinx. So we know that there's a lot of stuff under there. You know, to get back to our central theme.
+Yep, because they have been flooded by water from the Nile rising. General water table elevation. is not, however, what is responsible for the erosion of the Sphinx. So we know that there's a lot of stuff under there. You know, to get back to our central theme.
 
 [00:42:56] Art Bell:  
 Yes.
 
 [00:42:56] Richard C. Hoagland:  
-That has not been properly cataloged and and listed in the mainstream Egyptological journals because the Egyptians have been since they threw everybody out very secretive about their monuments, their plateau, their pyramid, their Sphinx, their country.
+That has not been properly cataloged and listed in the mainstream Egyptological journals because the Egyptians have been since they threw everybody out very secretive about their monuments, their plateau, their pyramid, their Sphinx, their country.
 
 [00:43:14] Art Bell:  
 Yes.
@@ -674,7 +674,7 @@ And in fact, since we now know from our own research and investigation that trac
 You are in effect tonight, it seems to me, beginning to agree with Graham Hancock.
 
 [00:47:50] Richard C. Hoagland:  
-Well, I didn't say I didn't agree with Graham. Well, any, no, I have disagreed not with his conclusion, but with what he was doing prior to reaching that conclusion, and our our main disagreement was, you know, until we had this new set of of data, this new evidence, I would have desired to have been there, you know, to be able to do it.
+Well, I didn't say I didn't agree with Graham. Well, any, no, I have disagreed not with his conclusion, but with what he was doing prior to reaching that conclusion, and our main disagreement was, you know, until we had this new set of data, this new evidence, I would have desired to have been there, you know, to be able to do it.
 
 [00:48:11] Art Bell:  
 Under any circumstance. In other words, even if it was going to be some great fake,
@@ -698,7 +698,7 @@ Yes, I do, and I think we can prove it.
 All right.
 
 [00:48:33] Richard C. Hoagland:  
-And and you know, if we don't get on with it, we're not going to get it to. All right. All right. Well, I mean, the
+And you know, if we don't get on with it, we're not going to get it to. All right. All right. Well, I mean, the
 
 [00:48:36] Art Bell:  
 Audience, a lot of audience
@@ -980,7 +980,7 @@ But I will lay this out. All right. That July twentieth date turns out to be imp
 Yes,
 
 [01:16:24] Richard C. Hoagland:  
-The most important star in the in the Egyptian calendar because it marked when it returned after 70 days behind the sun,
+The most important star in the Egyptian calendar because it marked when it returned after 70 days behind the sun,
 
 [01:16:32] Richard C. Hoagland:  
 It marked the flood of the Nile, roughly 3200 BC. That moment of rising in the dawn, the heliacal rising of the duality of Osiris and Isis, was called the heliacal return. That flash of brilliant starlight before the sun overwhelmed it in the dawn skies over ancient Egypt.
@@ -1085,7 +1085,7 @@ I know, I know, and I'm doing it for a reason, Richard. I'm doing it because if 
 Learned new stuff.
 
 [01:24:42] Art Bell:  
-There, there you go. And so they really do need to understand that, or they will, without cause, shred your credibility. You know, and and they'll just say, well, if if what he said then is not what he says now, then why should we believe anything he says?
+There, there you go. And so they really do need to understand that, or they will, without cause, shred your credibility. You know, and they'll just say, well, if what he said then is not what he says now, then why should we believe anything he says?
 
 [01:25:01] Richard C. Hoagland:  
 Well, that's because we're not a politician; we're trying to find out the truth. Now, let's get back to data, speaking
@@ -1181,7 +1181,7 @@ All right. The knowledge that he used, if you know, following this.
 Yeah, let's assume that Dr. El-Baz knows more than he's been talking about.
 
 [01:31:04] Art Bell:  
-Let us assume. Now he came from his own his own knowledge or his father's knowledge. Of materials that came from the the chambers beneath the space.
+Let us assume. Now he came from his own his own knowledge or his father's knowledge. Of materials that came from the chambers beneath the space.
 
 [01:31:15] Richard C. Hoagland:  
 It gets better.
@@ -1214,7 +1214,7 @@ Well, related. There are. There are. Let me just say this: there are rumors. Tha
 Yes.
 
 [01:31:42] Richard C. Hoagland:  
-About that. But remote sensing, in the in the mainstream colloquial use of the term, is basically using radar or sound waves or seismic, you know, to find things you can't get to physically. But there are rumors. I will say there are rumors. We next see Dr. El-Baz in 1987, which is a good what? 20 years after Apollo. It ends in 72. How many years is that? All right.
+About that. But remote sensing, in the mainstream colloquial use of the term, is basically using radar or sound waves or seismic, you know, to find things you can't get to physically. But there are rumors. I will say there are rumors. We next see Dr. El-Baz in 1987, which is a good what? 20 years after Apollo. It ends in 72. How many years is that? All right.
 
 [01:32:08] Art Bell:  
 Right.
@@ -1319,7 +1319,7 @@ Nope. As far as we know, and in fact, I can sit here tonight, and I am almost ce
 Okay. And
 
 [01:36:33] Richard C. Hoagland:  
-I'll and I'll get to why I'm pretty sure that that when they go in, it'll be the first time. All right. Do you have a commercial you can go to? Because I need to go and get a document. I want to read you something verbatim, and it's at the other end of the of the complex here,
+I'll and I'll get to why I'm pretty sure that that when they go in, it'll be the first time. All right. Do you have a commercial you can go to? Because I need to go and get a document. I want to read you something verbatim, and it's at the other end of the complex here,
 
 [01:36:45] Art Bell:  
 Richard. I always have a commercial I can go to. Sure, stay right there. We'll be right back.
@@ -1559,7 +1559,7 @@ And we have proven, and we're going to lay out the proof at Brevard. Three U.S. 
 Mm-hmm. All right. Well, that's the only leap I'm unable to make so far, because I don't. I don't make any leaps.
 
 [01:48:29] Richard C. Hoagland:  
-I'm just saying there's a pattern. Don't ignore. See, where most people go wrong in trying to do this is they they come up against the brick road and oh no, I can buy this and this and this, but I can't buy that.
+I'm just saying there's a pattern. Don't ignore. See, where most people go wrong in trying to do this is they come up against the brick road and oh no, I can buy this and this and this, but I can't buy that.
 
 [01:48:40] Art Bell:  
 That's what I just did.

@@ -1277,7 +1277,7 @@ You, you, I take it you grasp and believe in reincarnation.
 Oh, you bet.
 
 [01:15:15] Art Bell:  
-Uh-huh. So, so then, is it a waiting room that we go to, in essence?
+Uh-huh. So then, is it a waiting room that we go to, in essence?
 
 [01:15:23] James Van Praagh:  
 You know, if you want to put it that way, it could be a waiting room. It could be we can prepare ourselves for the next lifetime. We can analyze where we've just come from and look at our tests and see if we passed those lessons and what we didn't do this time around. We should have done. We could have done. Oh gosh, next time I'll be better at it. If I'm given that situation again, I'll learn from it next time and do better. For instance, when we're little kids and we're taught that the red light means you don't go across because you'll be hit by a car, well, we've been conditioned to know that. We've had the experience. We learn by experience, and it seems that in lifetimes we have experiences to learn from. So we perfect ourselves, perfect our thoughts, our choices in life, our love of ourselves and others, how we behave.
@@ -1325,7 +1325,7 @@ There are others like yourself. Many, I think, perhaps many.
 Yeah.
 
 [01:19:14] Art Bell:  
-But I mean, the big public names that everybody would know is- is there much of a difference between mediums? I mean, if there is something to this, then you would think that the mediums that are
+But I mean, the big public names that everybody would know is there much of a difference between mediums? I mean, if there is something to this, then you would think that the mediums that are
 
 [01:19:25] James Van Praagh:  
 Oh sure
@@ -1883,7 +1883,7 @@ I agree with you.
 And I do believe. See, I go a bit further. I believe that we leave our bodies at night and we go to sleep, and I believe our spirit goes on to another dimension, and we communicate with those loved ones. Now, when we come back into the physical body in the morning, we might not remember it. So maybe, when we do this, we're remembering it. We're programming ourselves to remember our communication with our loved ones when we left the body at night. That's my belief. And because we've all had them, right? We've all had I call them crossovers. We've had dreams of loved ones, and they're more than dreams. They feel so real because they are real. But the conscious mind has to fit them into a certain pattern that we're used to in the mental body.
 
 [01:59:46] Art Bell:  
-But it doesn't matter. In other words, if it if it's our own mind, just
+But it doesn't matter. In other words, if it's our own mind, just
 
 [01:59:50] James Van Praagh:  
 If you know inside your being, and a lot of people will, they'll get this when they do this experiment. They will know that it's true. They will just. It's hard to explain. They know within themselves that inner knowingness. I communicated. That was a message from them. They told me this.
@@ -2291,7 +2291,7 @@ You see how it works. Here you are.
 Yeah, I've been told I'm a medium. I just wish you would comment on this. Six years ago, when I would go to bed at the night, music was played for me. It's continued for six years.
 
 [02:19:42] Art Bell:  
-You mean you mean you hear music in your dreams?
+You mean you hear music in your dreams?
 
 [02:19:44] Caller 4:  
 Yes. Yes. No, no, no. I'm wide awake. I can lay down, and if the music isn't playing, I just say, you know, you want to put the music on tonight, and the music comes.

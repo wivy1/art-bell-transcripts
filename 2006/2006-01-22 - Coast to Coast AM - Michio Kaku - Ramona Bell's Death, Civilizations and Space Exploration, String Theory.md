@@ -1185,7 +1185,7 @@ Well, all right. Would it be justified if somebody came before Congress with a p
 Well, as a scientist, I would. However, politicians, you know, they have the purse strings, and they look at healthcare costs rising.
 
 [02:06:01] Art Bell:  
-Oh, I know, I know, I know. But if you were called, if you were called to testify about the worthiness of such a project, you would support it.
+Oh, I know, I know, I know. But if you were called to testify about the worthiness of such a project, you would support it.
 
 [02:06:11] Michio Kaku:  
 Oh, sure, I would definitely support it because you know, like I said, it's you know, since we left the forest, this could be an event on that magnitude if we were ever to make contact with an extraterrestrial civilization.

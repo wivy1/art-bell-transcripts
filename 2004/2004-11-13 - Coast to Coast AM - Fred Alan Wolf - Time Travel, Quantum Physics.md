@@ -1186,7 +1186,7 @@ Yes.
 That frankly, if you didn't know, if you were set up for it correctly, you would not know that you're talking to a computer. That a computer is giving you answers or responding to you.
 
 [01:45:02] Fred Alan Wolf:  
-Even the search engines have- have kind of artificial intelligence.
+Even the search engines have kind of artificial intelligence.
 
 [01:45:06] Art Bell:  
 Thank you. Exactly.

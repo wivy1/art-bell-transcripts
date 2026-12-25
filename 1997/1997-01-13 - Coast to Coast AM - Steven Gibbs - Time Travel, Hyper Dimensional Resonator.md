@@ -2989,7 +2989,7 @@ Tell us what you know, all your secrets. What did you do at the Skunk Works?
 Well, I worked on some of the airplanes they built.
 
 [02:37:48] Art Bell:  
-What what kind of airplanes?
+What kind of airplanes?
 
 [02:37:50] Caller 22:  
 The stealth fighters.

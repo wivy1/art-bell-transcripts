@@ -359,7 +359,7 @@ Well, certainly. There's a case for saying it looks like something hominid and p
 If indeed, and I would presume that there would be immediate consideration of funding a
 
 [00:37:30] Stanley V. McDaniel:  
-Oh yeah, yeah. I think that would be that would follow very quickly. So, so I'm hoping that's what will happen. That would be wonderful. We need to get to Mars. The sooner, the better.
+Oh yeah, yeah. I think that would follow very quickly. So, so I'm hoping that's what will happen. That would be wonderful. We need to get to Mars. The sooner, the better.
 
 [00:37:41] Art Bell:  
 A bit of just absolutely wild speculation. Assuming that it comes up not natural, would you be inclined to think that this was some extraterrestrial type of race that had put that there, or would you be inclined to think that perhaps there had been a prior civilization on Earth, technologically competent, were beginning to date objects that go way back past where they ought to be, and there might we might have been around before.
@@ -590,7 +590,7 @@ But I would have to reply, hogwash to that in the sense that the people who retu
 And your number is about one out of a hundred people. My experience has been that about one out of a hundred people can just plain do this. And one of the ways, of course, you could screen for talented people is exactly that way: get the ones who did the very best pictures, and then do some more work with them. But roughly, that seems to be what people find is that around one out of a hundred people just right off the bat can really do this.
 
 [01:16:34] Art Bell:  
-All right, now what does that mean about them? Does that mean that they're special? That they have a talent the rest of us don't? That they have developed it? That does it? Do do you think we all equally have it if developed, or are these people special candidates for you know a special mission of some kind?
+All right, now what does that mean about them? Does that mean that they're special? That they have a talent the rest of us don't? That they have developed it? That does it? Do you think we all equally have it if developed, or are these people special candidates for you know a special mission of some kind?
 
 [01:16:56] Douglas G. Richards:  
 Well, I think that it's very much like playing the trombone. Some people can pick one up and do pretty well pretty quickly. Others like me could spend their entire lives and never make a note come out of the instrument. And I think that psychic ability is quite like that. But one of the great dangers in this is to assume that because you're able to do a little remote viewing that you somehow are very spiritually evolved or a special person. It's sort of this massive ego inflation that that I have frequently seen. That people will have one psychic experience, and because they didn't realize how common they are, all of a sudden now they announce that they're a psychic.
@@ -1757,7 +1757,7 @@ Well, no, no, sir, no, no, no, not at all. But I have to tell you that, you know
 I agree
 
 [03:06:46] Caller 8:  
-That I understand that that that I already have a I already have a prejudice to them about lying to us, okay, and that makes me make makes me angry. But when in the past six months listening to your show, I've just you know there's it's just been multiplied, and it's like I don't know what to do about it.
+That I understand that that that I already have a prejudice to them about lying to us, okay, and that makes me angry. But when in the past six months listening to your show, I've just you know there's it's just been multiplied, and it's like I don't know what to do about it.
 
 [03:07:15] Art Bell:  
 Well, what you can do about it is just know that you know the truth.

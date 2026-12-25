@@ -156,10 +156,10 @@ That's why we're going to have to have software programmers develop programs to 
 See, the marketplace is supply and demand. Right now, there is a demand to find out what your buying habits are.
 
 [00:17:16] Art Bell:  
-I mean, how do we know that when all this comes to pass, you don't put your watch down on the on the headboard of the bed and to find yourself on worldwide glass vision the next day?
+I mean, how do we know that when all this comes to pass, you don't put your watch down on the headboard of the bed and to find yourself on worldwide glass vision the next day?
 
 [00:17:29] Michio Kaku:  
-Well, that could happen if you leave your watch your watch unaccidentally forgot to turn it off and someone accesses your watch by remote control. That's why we have to have new software written to protect privacy, so we can turn our turn our gadgets off and we can keep prying eyes away from our credit card transactions. And no, there's not a demand for that yet. But when consumer demand picks up for that, you can be sure there's going to be thousands of software programmers writing programs to block the prying eyes of little brother.
+Well, that could happen if you leave your watch your watch unaccidentally forgot to turn it off and someone accesses your watch by remote control. That's why we have to have new software written to protect privacy, so we can turn our gadgets off and we can keep prying eyes away from our credit card transactions. And no, there's not a demand for that yet. But when consumer demand picks up for that, you can be sure there's going to be thousands of software programmers writing programs to block the prying eyes of little brother.
 
 [00:18:00] Art Bell:  
 So it'll be a war.
@@ -264,7 +264,7 @@ Well, I think the market is way too high. However, what we are creating is the a
 That's true.
 
 [00:25:03] Michio Kaku:  
-Think of the automobile market. The automobile industry in the 1920s had a had a shakeout, and out of that shakeout came Ford and General Motors. By the 1940s, we're still in that early era. The basic players of cyberspace are not in place yet. People don't realize how infant, what kind of infant technology we're facing right now, and so the basic players, the infrastructure, the lay of the land, is not in place yet.
+Think of the automobile market. The automobile industry in the 1920s had a shakeout, and out of that shakeout came Ford and General Motors. By the 1940s, we're still in that early era. The basic players of cyberspace are not in place yet. People don't realize how infant, what kind of infant technology we're facing right now, and so the basic players, the infrastructure, the lay of the land, is not in place yet.
 
 [00:25:29] Art Bell:  
 Boy, it sure yeah, but it sure is. I heard that a stock or stocks on the Nasdaq were worth more than all of our you know GM and Ford and Chrysler and all of that thrown together. The worth that they had collected toward the building of this thing that's ahead of us.
@@ -380,7 +380,7 @@ Mm-hmm.
 I mean, hopelessly out of date. And where is that going? Is that is can that continue, Doctor? Can they really keep doubling every eighteen months, or where are they going to hit a brick wall, aren't they?
 
 [00:30:31] Michio Kaku:  
-That's right. By twenty sixteen, twenty twenty, Silicon Valley could become a rust belt. In my book, Visions, I take I take science out to a hundred years, and by twenty twenty, you may see homeless people and slums in Silicon Valley. In fact, your glasses may recognize a humble person selling pencils on the street with a tin cup, and your glasses will say, "My God, it's Bill Gates." 
+That's right. By twenty sixteen, twenty twenty, Silicon Valley could become a rust belt. In my book, Visions, I take science out to a hundred years, and by twenty twenty, you may see homeless people and slums in Silicon Valley. In fact, your glasses may recognize a humble person selling pencils on the street with a tin cup, and your glasses will say, "My God, it's Bill Gates." 
 
 The point here is that Silicon cannot sustain these fantastic advances beyond about 2015, and the reason is that we'll be etching on molecules by that point. We're going to go to DNA computers, protein computers, molecular computers, quantum computers. A new generation of computers will be up for grabs.
 
@@ -565,7 +565,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 It's more than a brave new world we're talking about, isn't it, Doctor Michio Kaku, Professor Kaku? he is my guest tonight. One of the best minds, really, in the country right now. A man who can break it down so you can understand it. We're talking about longevity. We'll get back to that in a moment. Once again, Professor Kaku and Professor, if this really does occur, if we can, for example, double or triple our lifespan, or even stop it and reverse it, is that a good thing?
 
 [00:44:42] Michio Kaku:  
-Well, I think it's a good thing because I think the human potential can be fully realized. You realize that the population of Europe is collapsing right now. People just aren't having kids in Europe anymore. It takes 2.1 children to be have a constant population, and the birth rate in large parts of Europe are down to about 1.7, 1.5. But I think if people live longer, okay, they can have fewer children, live longer, and still have a have a stable population.
+Well, I think it's a good thing because I think the human potential can be fully realized. You realize that the population of Europe is collapsing right now. People just aren't having kids in Europe anymore. It takes 2.1 children to be have a constant population, and the birth rate in large parts of Europe are down to about 1.7, 1.5. But I think if people live longer, okay, they can have fewer children, live longer, and still have a stable population.
 
 [00:45:13] Art Bell:  
 Well, that brings up what I what I what touched on here at the top of the hour. I was thinking during the break, we have people without partners now. With this cyber revolution, the complete experience, without getting too graphic here, it seems to me could be embraced by a user. And would the need for a man and the need for a woman to have a man more or less fade into the woodwork?
@@ -766,7 +766,7 @@ That's right.
 So the at least possibility would be that we have been or will be visited by one of these type two or type threes because that kind of transportation is available to them.
 
 [00:57:53] Michio Kaku:  
-Precisely, many scientists are skeptical of these visitations by aliens because distances are huge. You know, it takes four light years to go to the nearest star, and that's like what twenty four trillion miles. That's a that's a long distance to hitchhike,
+Precisely, many scientists are skeptical of these visitations by aliens because distances are huge. You know, it takes four light years to go to the nearest star, and that's like what twenty four trillion miles. That's a long distance to hitchhike,
 
 [00:58:08] Art Bell:  
 Right?
@@ -1061,7 +1061,7 @@ Is because of the water, the warm water of the Gulf Stream.
 Thank you. The currents, right? The North
 
 [01:19:20] Michio Kaku:  
-Atlantic current, up up Canada, up to Greenland, and into England. And if that if that ocean current is disrupted, because of the changes in the weather of the Earth, that means you could freeze a large parts of Europe and create a mini ice age.
+Atlantic current, up up Canada, up to Greenland, and into England. And if that ocean current is disrupted, because of the changes in the weather of the Earth, that means you could freeze a large parts of Europe and create a mini ice age.
 
 [01:19:38] Art Bell:  
 Exactly. In other words, if you took, for example, all of the ice at the Arctic and began to add this cold fresh water to the salt water, why there's no telling what might happen.
@@ -1544,7 +1544,7 @@ And it's basically the same thing. It could even be here and we're not even seei
 That's right.
 
 [01:56:36] Caller 4 (Rob):  
-And a thing about black holes. It is funny. When I was growing up as as a kid, when I was in fourth grade, I used to separate myself from from the kids and I'd sit there and I'd look at the sky and one star you'd see and the teachers wonder what I was doing. And I'd tell them I'd tell the stars, you know, we don't really see those that you know light. Somehow I don't know how I knew this when I was a kid about light speed. And I said they're not there. You know, the dinosaurs would have have seen this, and I listen. I go to other side of the courtyard and they play handball, and I actually notice there's a time dilation before my visual. Let's see the ball hit the wall. Say there's a time thing here, and then I'd sit there and I notice the weather in the 70s when it first changed, and when I did that, somebody from my school they flew somebody halfway across the United States to talk to me, ask me about that. When I told the teacher there's something wrong with the weather, that was really strange. 
+And a thing about black holes. It is funny. When I was growing up as as a kid, when I was in fourth grade, I used to separate myself from the kids and I'd sit there and I'd look at the sky and one star you'd see and the teachers wonder what I was doing. And I'd tell them I'd tell the stars, you know, we don't really see those that you know light. Somehow I don't know how I knew this when I was a kid about light speed. And I said they're not there. You know, the dinosaurs would have have seen this, and I listen. I go to other side of the courtyard and they play handball, and I actually notice there's a time dilation before my visual. Let's see the ball hit the wall. Say there's a time thing here, and then I'd sit there and I notice the weather in the 70s when it first changed, and when I did that, somebody from my school they flew somebody halfway across the United States to talk to me, ask me about that. When I told the teacher there's something wrong with the weather, that was really strange. 
 
 What I did is I was out playing. I was in fourth grade, and I went underneath of a tree, and I took the teacher. I said, " Come over here, look at this. I'm under a tree. Last summer, it was warm under the tree, and it was sunny and in the sunlight, and I said, now it's cold. It's like 10 degrees difference underneath the tree. It's actually literally cold in the shade, rather than just warm. I said there's something about the weather, and after that, some lady she said I flew all the way across the U.S. to talk to you.
 

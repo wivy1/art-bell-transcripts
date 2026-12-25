@@ -65,7 +65,7 @@ Well, let me give you a what if, and tell me if this could not be. If the Americ
 Well, you see, I think that's exactly, if you'll pardon the expression, ask backward. My take on this, and that of my colleagues, people who were with us in Washington, the press conference, anthropologists, geologists, sociologists, you know, psychiatrists. I mean, we've consulted over the years with a large number of people, starting with the Mars problem, starting with Cydonia, and looking at, you know, what this would do to the human condition, what this would do to the human psyche. This was even before Brookings, you know, this report.
 
 [00:05:43] Art Bell:  
-The one that I that I believe is accurate, and you don't believe is accurate.
+The one that I believe is accurate, and you don't believe is accurate.
 
 [00:05:46] Richard C. Hoagland:  
 Well, I mean, the accuracy is unquestioned that this document was written.
@@ -292,7 +292,7 @@ And what I've seen, which is on the beneficial side, is a lot of people because 
 Sure.
 
 [00:33:16] Richard C. Hoagland:  
-What these photos, some of them look like, untouched by any computer at all, directly from a negative out of Houston to a large piece of photographic paper to a to a wall, you know, in a gallery in New York City.
+What these photos, some of them look like, untouched by any computer at all, directly from a negative out of Houston to a large piece of photographic paper to a wall, you know, in a gallery in New York City.
 
 [00:33:31] Art Bell:  
 Yes.
@@ -762,7 +762,7 @@ Absolutely, the Clementine. The Clementine pictures was I mean you you saw the p
 All right, my friend.
 
 [01:01:35] Richard C. Hoagland:  
-I believe in giving people what they what they pay for.
+I believe in giving people what they pay for.
 
 [01:01:38] Richard C. Hoagland:  
 Yes.
@@ -1989,7 +1989,7 @@ And in fact, that did not occur. We have photographs of the astronauts puzzling 
 Well, that's why I enjoy you so much, Richard. Listen to this now. See if you can make sense of this, because I don't fully. “Art and Richard, here is a way to understand the energy force that Tesla was able to tap into. Electrical fields are observable only if the potential between two poles is uneven. In other words, a battery. If we lived inside the battery, we would see no voltage potential. If the entire universe had an electrostatic potential of 110 volts, nobody would notice. Surrounded by free power, but we can't see it or use it. Tesla understood this and found out how to tap it. The term in particle physics is a scalar field. These fields exist all around us and only manifest themselves in their interaction with W and Z particles. At the far end of this discussion is the possibility of many alternate universes, each with its own law of physics or laws? When you study this field, it's easy to see how an entire universe might exist in a speck of dust. If these fields are part of the generation of existence, then the energy potential is staggering.” Would you agree?
 
 [02:11:33] Richard C. Hoagland:  
-Yeah, in basic, the guy's the guy's right on. I presume it's a guy, but it may not be. Signed, A. H. We will never know.
+Yeah, in basic, the guy's right on. I presume it's a guy, but it may not be. Signed, A. H. We will never know.
 
 [02:11:40] Art Bell:  
 We'll never know. But but that is pretty much yeah.
@@ -2167,7 +2167,7 @@ Is one other quick quote is that a fool blurts out all he knows all at once, but
 All right, sir. I appreciate the call. There is another kind of tyranny, though, Richard, and another kind of censorship. even in our supposed free society today, there is a censorship of omission, and there is a tyranny of inaccurate information. So while we have personal freedoms as the world may never have known before, I don't know what good they do you without without information, without real good information. You have no direction to go, but in a circle.
 
 [02:25:57] Richard C. Hoagland:  
-Art, it's even more basic. When when Ben Franklin was asked by that nameless woman after the Continental Congress, you know, in Philadelphia, what kind of a government we had, and he said to her, " Madam, a republic." If we can. He also then added, " If you can keep it,
+Art, it's even more basic. When Ben Franklin was asked by that nameless woman after the Continental Congress, you know, in Philadelphia, what kind of a government we had, and he said to her, " Madam, a republic." If we can. He also then added, " If you can keep it,
 
 [02:26:14] Richard C. Hoagland:  
 The keep it part is you got to do your homework. You can't turn this over to experts. And what we've done is turned over our our lives, our reality, to a bunch of experts. What I'm trying to do in this in this investigation, with the help of some very dear friends and colleagues, and more growing every day, and now democratized through this marvelous new tool called the internet, where we launch the enterprise mission this evening to boldly go where someone has gone before. We are trying to democratize a process. It's not so much that we have wisdom, sir. It's that we have a process for ultimately, if we you know live long enough, acquiring a modicum of wisdom. Everybody can do this. This is not, pardon the pun, rocket science. All you got to do is go back to basics and start asking questions of how does the world really work, and don't listen to Ted Koppel, a lot, some, but not a lot.
@@ -2188,13 +2188,13 @@ And I listen to you on KOMO.
 Yes, sir.
 
 [02:27:26] Caller 6:  
-And my question is basically about a comet. I I heard some information previously by both an interview from you know you interviewed Mr. Hoagland previously and he talked about the Hale-Bopp comet.
+And my question is basically about a comet. I heard some information previously by both an interview from you know you interviewed Mr. Hoagland previously and he talked about the Hale-Bopp comet.
 
 [02:27:36] Art Bell:  
 Yes. And
 
 [02:27:37] Caller 6:  
-It it gave off indications that it had been manipulated by an outside force.
+It gave off indications that it had been manipulated by an outside force.
 
 [02:27:42] Richard C. Hoagland:  
 No. No. Well, before we cut this channel off, it depends on what you mean by indication.
@@ -2203,7 +2203,7 @@ No. No. Well, before we cut this channel off, it depends on what you mean by ind
 It had particulation, which said that it had not been to this solar system previously. So, due to the fact that it was not near this sun,
 
 [02:27:58] Richard C. Hoagland:  
-No, not not quite.
+No, not quite.
 
 What I said was that the that the the reports of course corrections, as far as I can determine, are totally erroneous.
 
@@ -2296,7 +2296,7 @@ That's the standard model.
 Sure.
 
 [02:31:46] Richard C. Hoagland:  
-In Tom's view, the comet is actually a a group of twirling objects all orbiting around each other. Think of a bunch of flying rocks or icebergs. All right. Surrounded by large quantities of invisible dust, for which there is some melting and outgassing from the sun, which causes the visible tail and stuff like that.
+In Tom's view, the comet is actually a group of twirling objects all orbiting around each other. Think of a bunch of flying rocks or icebergs. All right. Surrounded by large quantities of invisible dust, for which there is some melting and outgassing from the sun, which causes the visible tail and stuff like that.
 
 [02:32:09] Art Bell:  
 Yes.
@@ -2594,7 +2594,7 @@ Yes.
 Kind of prescient on his part, whether he knew it or not.
 
 [02:44:40] Richard C. Hoagland:  
-Exactly. If this isn't prescient on the on the Bradbury model that we get to Mars and find ourselves, I mean, give me a break. Is this why maybe Ray can't look at this because it's too close to home? He'd have to ask himself where he got the inspiration deep in the middle of the night for that stunning series of novellas to turn into that novel.
+Exactly. If this isn't prescient on the Bradbury model that we get to Mars and find ourselves, I mean, give me a break. Is this why maybe Ray can't look at this because it's too close to home? He'd have to ask himself where he got the inspiration deep in the middle of the night for that stunning series of novellas to turn into that novel.
 
 [02:44:57] Caller 8 (Paul):  
 Good point, Richard. My other question is: Are you going to be putting out a new documentary, which will disseminate all of this new information and photographic material?

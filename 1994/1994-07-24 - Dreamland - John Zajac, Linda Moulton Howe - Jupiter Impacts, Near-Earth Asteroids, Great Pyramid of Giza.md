@@ -310,7 +310,7 @@ Big bang. Of course, of course, it would be concentrated in one location versus 
 [00:26:15] John Zajac:  
 Well, that may or may not be true completely. And as we've just seen, the gravitational pull of Jupiter broke apart the comet that smacked into it. We might see fragmentation or companion parts as well.
 
-It has been - two thoughts come to mind in this regard. It has been pretty much shown by - now that we've seen this, this comet break up - that if we look at the Moon and other places, that many of the impact craters are in straight lines, which pretty much says that it's multi-, multiple impact.
+It has been - two thoughts come to mind in this regard. It has been pretty much shown by - now that we've seen this comet break up - that if we look at the Moon and other places, that many of the impact craters are in straight lines, which pretty much says that it's multi-, multiple impact.
 
 [00:26:47] Art Bell:  
 So it'd be like a shotgun blast.
@@ -681,7 +681,7 @@ I see. You want -
 That was my hanging.
 
 [00:59:42] Art Bell:  
-You want - you want a cliffhanger, huh?
+You want a cliffhanger, huh?
 
 [00:59:43] John Zajac:  
 Well, why not?
@@ -886,7 +886,7 @@ Okay, which he calls the sacred Jewish inch. Okay, one might call it the sacred 
 Or the ancient inch
 
 [01:16:04] John Zajac:  
-Or the ancient inch. And that that inch is the significance for breaking the code of the Great Pyramid, and, and it's very important that we talk about, about that, and, and it's also important to know that it's not John Zajac who [unclear: came over with his code], and it's not Joe Schmidlap at 33rd and Third Avenue in Manhattan. The greatest scientist ever lived is, without real argument, Sir Isaac Newton.
+Or the ancient inch. And that that inch is the significance for breaking the code of the Great Pyramid, and it's very important that we talk about that, and it's also important to know that it's not John Zajac who [unclear: came over with his code], and it's not Joe Schmidlap at 33rd and Third Avenue in Manhattan. The greatest scientist ever lived is, without real argument, Sir Isaac Newton.
 
 [01:16:28] Art Bell:  
 Yes.
@@ -917,7 +917,7 @@ Yes.
 So Sir Isaac Newton, just out of curiosity, divided twice the height of the pyramid into its circumference or periphery, and it comes out to pi to six significant digits. Interesting, because in his day science could not yet predict pi any greater than six significant digits.
 
 [01:19:13] Art Bell:  
-All right. Well, I think you've made a pretty good case that science at the time could not have done what was done. Who, who do you theorize did it? Do you believe, John, that it was a-
+All right. Well, I think you've made a pretty good case that science at the time could not have done what was done. Who do you theorize did it? Do you believe, John, that it was a-
 
 [01:19:27] John Zajac:  
 But you can't, you can't do that to me yet because I'm going to prove that something's not possible, but to do that, you have to know the parts I'm going to use to prove it with.
@@ -956,7 +956,7 @@ Turns out that in the International Geophysical Year, modern science, in its inf
 A lot better than we could do, John. Hold on, just one moment. We'll be right back to you. [unclear: Do you have hearts?] And I want to ask John. John, we've got about a minute now, and you're leading us down a very careful path. So tease us with what's just ahead a little bit in the path.
 
 [01:22:17] John Zajac:  
-Well, what I'm going to tease you with is what's directly ahead. So far, we've talked about - whoever designed the Great Pyramid knew an awful lot about planet Earth and had technology greater than we presently possess. However, one could say, "Could that not have been built by a smart Martian?" Perhaps, but so far, all we've looked at is the evidence on the outside of the Great Pyramid. As soon as we come back, we're going to look at what takes place on the inside of the pyramid, which not only excludes humankind, but excludes those Martians and, and Venetians as well.
+Well, what I'm going to tease you with is what's directly ahead. So far, we've talked about - whoever designed the Great Pyramid knew an awful lot about planet Earth and had technology greater than we presently possess. However, one could say, "Could that not have been built by a smart Martian?" Perhaps, but so far, all we've looked at is the evidence on the outside of the Great Pyramid. As soon as we come back, we're going to look at what takes place on the inside of the pyramid, which not only excludes humankind, but excludes those Martians and Venetians as well.
 
 [01:22:51] Art Bell:  
 All right, well, I'm going to look forward to that, John Zajac. And next we find out what's inside the pyramids that would exclude us and exclude any greys or greens or whatever they might be. Okay, I'm up for that. Once again, I want to mention my picture.
@@ -1053,7 +1053,7 @@ Yes.
 Now, if I ask you to design pi into that, you say, “Wait a minute, I can't do that unless it already happened because you can't change the periphery-height ratio if the periphery and the height are fixed.” Yet it comes out to pi. Mutually exclusive. All the greatest scientists in the world with the entire universe...
 
 [01:33:28] Art Bell:  
-All right, let me stop you here, John. You, you are making the case, are you not, that the Great Pyramid is, without knowing its source, prophecy in numbers?
+All right, let me stop you here, John. You are making the case, are you not, that the Great Pyramid is, without knowing its source, prophecy in numbers?
 
 [01:33:38] John Zajac:  
 Absolutely.
@@ -1166,7 +1166,7 @@ Finally, St. Louis, we get the full three hours of the show. We love it. We love
 Good.
 
 [01:39:05] Caller 4 (Jim):  
-Anyway, great show. I had a couple questions for your guest. He mentioned earlier that the men provided the horsepower. What physical - I mean, actual - means did they have to, to construct this, this themselves? And secondly, is he familiar of the - this, this Hall of Records that might lie beneath the Sphinx?
+Anyway, great show. I had a couple questions for your guest. He mentioned earlier that the men provided the horsepower. What physical - I mean, actual - means did they have to construct this themselves? And secondly, is he familiar of the - this Hall of Records that might lie beneath the Sphinx?
 
 [01:39:30] Art Bell:  
 All right.
@@ -1267,7 +1267,7 @@ Radio Free America.
 Yes.
 
 [01:44:19] Caller 8:  
-Listen, my, my knowledge of the subject is not real big, but I'm wondering if there's any [unclear] to the pyramid of, uh, handing [unclear] the Ten Commandments, or the possibility of, uh, the, uh, refinding of the Ark of the Covenant [unclear] pyramid that correlates.
+Listen, my knowledge of the subject is not real big, but I'm wondering if there's any [unclear] to the pyramid of, uh, handing [unclear] the Ten Commandments, or the possibility of, uh, the, uh, refinding of the Ark of the Covenant [unclear] pyramid that correlates.
 
 [01:44:34] Art Bell:  
 All right. Do you find any math that coincides with those events?
@@ -1504,7 +1504,7 @@ Well, only if that extraterrestrial being had the desire to promote religion and
 Well, my real question would be not regarding necessarily religion, but the truth. I mean, that's [unclear], and that's my religion, but religion [unclear] beliefs, so many of them false.
 
 [01:57:37] John Zajac:  
-Oh, but what I'm saying is that if this, this Martian, if you want - for want of a better term, not only understood the Earth, but could also control future events on planet Earth with good precision. Why is he doing it with such a obviously religious figure? Except to promote religion. I'm not saying religion is bad, and I'm not saying some religions are not equal to other religions. I'm just saying obviously Jesus Christ is a religious figure.
+Oh, but what I'm saying is that if this Martian, if you want - for want of a better term, not only understood the Earth, but could also control future events on planet Earth with good precision. Why is he doing it with such a obviously religious figure? Except to promote religion. I'm not saying religion is bad, and I'm not saying some religions are not equal to other religions. I'm just saying obviously Jesus Christ is a religious figure.
 
 [01:58:00] John Zajac:  
 Message directed at a religious figure?
