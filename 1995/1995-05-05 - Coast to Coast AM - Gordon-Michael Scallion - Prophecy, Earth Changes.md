@@ -31,7 +31,7 @@ We're about less than 100 miles from-
 [00:00:58] Art Bell:  
 About 100 miles from the coast.
 
-By the way, I'm flattered. You're you're a ham radio operator, and so am I. And earlier in the day when we talked, you told me you heard me on 75 on the 85, right?
+By the way, I'm flattered. You're a ham radio operator, and so am I. And earlier in the day when we talked, you told me you heard me on 75 on the 85, right?
 
 [00:01:10] Art Bell:  
 30\. 38.

@@ -726,7 +726,7 @@ All right, on the first time caller line, you're on the air with Ted Flynn. Good
 Hi.
 
 [01:07:26] Art Bell:  
-Hi. Turn your radio off and and then please tell us where you're calling from.
+Hi. Turn your radio off and then please tell us where you're calling from.
 
 [01:07:31] Caller 5:  
 I'm calling from Grants Pass, Oregon.

@@ -236,7 +236,7 @@ Good morning, Art. Mike in Blair, Nebraska.
 Hi, Mike.
 
 [00:33:01] Caller 7 (Mike):  
-Listen, I've I've never looked forward more to your newsletter than this month.
+Listen, I've never looked forward more to your newsletter than this month.
 
 [00:33:07] Art Bell:  
 Oh, it's a good one.

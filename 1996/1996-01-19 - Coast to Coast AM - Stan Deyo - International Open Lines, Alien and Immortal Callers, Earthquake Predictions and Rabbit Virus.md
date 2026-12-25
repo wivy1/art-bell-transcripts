@@ -2841,7 +2841,7 @@ Okay.
 Where are you?
 
 [02:33:55] Caller 23 (Stephen):  
-I I'm calling from Fremont, California. Okay. Name is Stephen.
+I'm calling from Fremont, California. Okay. Name is Stephen.
 
 [02:34:04] Caller 23 (Stephen):  
 Oh. I I hope I'm not one of the Stephens thought to be out coming to get everybody.
@@ -3105,7 +3105,7 @@ Well, I was I was traveling across country one evening about seven eight years a
 A pretty good chance that was Ray Briem, and for a short period of time, I I don't know how long. Ray was syndicated from KABC, and then that ended. So I bet that's what you heard.
 
 [02:44:16] Caller 27 (Tim):  
-Could have been. Well, I I just thought well maybe I had stumbled across you earlier than a year ago, but I had just forgotten, and I remembered that interview.
+Could have been. Well, I just thought well maybe I had stumbled across you earlier than a year ago, but I had just forgotten, and I remembered that interview.
 
 [02:44:24] Art Bell:  
 Well, I've been around for a while. I've been doing this for about almost twelve years. This show, this particular show, but not on all these stations. So, anyway, I think it was Ray Briem, and that'd be my best guess for you. Thank you for the call. West of the Rockies, you're on the air. Hi. Hello.

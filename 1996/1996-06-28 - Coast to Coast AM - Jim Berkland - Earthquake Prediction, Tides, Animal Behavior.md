@@ -17,7 +17,7 @@ Hello, Art. It's from the Greek, zygos, meaning yoked together like a team of ox
 Well, let let me hear you pronounce it. Sizgy. Sizzer. Oh, it sounds like there's an R in there.
 
 [00:06:08] Jim Berkland:  
-Oh, well, it shouldn't. Sizgy. Unless you have a from New York, you might say a little R. But actually, I put it phonetically at the on the header of my newsletter so that people first time through they they often pick it up. Sizgy. And when I went to get that for my license plate, a personalized license plate.
+Oh, well, it shouldn't. Sizgy. Unless you have a from New York, you might say a little R. But actually, I put it phonetically at the on the header of my newsletter so that people first time through they often pick it up. Sizgy. And when I went to get that for my license plate, a personalized license plate.
 
 [00:06:28] Art Bell:  
 Yes.

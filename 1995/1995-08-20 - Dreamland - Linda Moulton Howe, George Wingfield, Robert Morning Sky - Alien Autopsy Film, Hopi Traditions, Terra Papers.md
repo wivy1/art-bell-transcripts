@@ -718,7 +718,7 @@ Oh look, there'll be comet hats, comet T-shirts, I... end-of-the-world T-shirts.
 Okay.
 
 [01:34:31] Art Bell:  
-Thank you very much for the the call.
+Thank you very much for the call.
 
 Maybe we should be in, in comet T-shirts now. What would be a good slogan to put on a comet T-shirt?
 

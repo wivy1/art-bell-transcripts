@@ -2464,7 +2464,7 @@ Right.
 Yes.
 
 [02:24:53] Caller 27:  
-I was just thinking about that, and I was talking. I I'm from Rock Falls, and I call in. I talk about financial situations sometimes.
+I was just thinking about that, and I was talking. I'm from Rock Falls, and I call in. I talk about financial situations sometimes.
 
 [02:24:59] Art Bell:  
 Yes.
@@ -3346,7 +3346,7 @@ Wow.
 It's up to about 60 during the day. So everyone who says that they don't like California should come out here and enjoy the nice weather for a while. I have a question for you, Ma Bell. Do you ever get upset at any of the callers that call in and disagree with Art, or like Charlie Liberal? Does that ever make you mad when he gets on there and is calling your son a moron?
 
 [02:50:04] Jane Bell:  
-Not really, because I think people like that. Those those callers are they-they're like the seasoning on the program. They kind of spice it up, you know. And I think actually Art enjoys them too because it gives him somebody to spar with, you know.
+Not really, because I think people like that. Those callers are they-they're like the seasoning on the program. They kind of spice it up, you know. And I think actually Art enjoys them too because it gives him somebody to spar with, you know.
 
 [02:50:20] Caller 43 (Mad Mike):  
 Yeah, I kind of notice that.

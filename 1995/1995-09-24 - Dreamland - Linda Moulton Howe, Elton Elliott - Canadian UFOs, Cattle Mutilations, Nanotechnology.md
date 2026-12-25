@@ -326,7 +326,7 @@ Yeah. The last time he had him on the air, he was he spent a lot of time discuss
 Well, we'll see what we can do. Whether he can bring it down to it's very difficult to bring it down a very complex subject to the level that a relative layman can understand. East of the Rockies, you're on the air. Hello.
 
 [00:24:44] Caller 2:  
-Yes, sir. I was wondering when Mr. Shell. You said you you're going to get him back on the air to interview him again after he talked to the photographer.
+Yes, sir. I was wondering when Mr. Shell. You said you're going to get him back on the air to interview him again after he talked to the photographer.
 
 [00:24:53] Art Bell:  
 Ah, that is correct. Yes.
