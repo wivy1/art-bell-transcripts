@@ -611,7 +611,7 @@ And again, so the audience understands. Yeah. When you say the top, you're talki
 That's right.
 
 [01:31:12] Art Bell:  
-That must be an entirely. Oh my God! At nine thousand feet, you have a complete new climate.
+That must be an entirely. Oh my God! At 9,000 feet, you have a complete new climate.
 
 [01:31:19] Peter von Puttkamer:  
 Yes.

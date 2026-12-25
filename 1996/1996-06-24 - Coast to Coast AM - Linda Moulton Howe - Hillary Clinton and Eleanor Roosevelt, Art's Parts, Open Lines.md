@@ -3227,7 +3227,7 @@ I've been there two or three times.
 Yes, sir.
 
 [02:32:12] Caller 57:  
-And like, like from Tahiti, Tahiti, where you come into Tahiti. That's an island about eighty miles in circumference.
+And like, like from Tahiti, Tahiti, where you come into Tahiti. That's an island about 80 miles in circumference.
 
 [02:32:19] Art Bell:  
 Yes.

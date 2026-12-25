@@ -2756,7 +2756,7 @@ Yes.
 How's that? Just turn it off.
 
 [02:15:40] Caller 12:  
-Okay. What I'd like to say is, is First off, if I could just have forty-five seconds just to mention a couple of things. First off, is there an element fifteen, and if so, how is it spelled? Oh, sir, I'm
+Okay. What I'd like to say is, is First off, if I could just have 45 seconds just to mention a couple of things. First off, is there an element fifteen, and if so, how is it spelled? Oh, sir, I'm
 
 [02:15:56] Art Bell:  
 I'm going to ask you again to turn your radio off, and it'd be the last time I'm going to ask. Okay.

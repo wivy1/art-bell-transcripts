@@ -1573,7 +1573,7 @@ So I got downtown and I looked at my little timesheet of what time the performan
 Sure.
 
 [01:09:55] Caller 42 (Reverend):  
-Then I started walking. You know, right as it hit three, I started walking, and then as I'm just about getting there, I realize that the call time was supposed to be one hour before the performance. So I'm actually like fifteen minutes late at this point into the performance.
+Then I started walking. You know, right as it hit three, I started walking, and then as I'm just about getting there, I realize that the call time was supposed to be one hour before the performance. So I'm actually like 15 minutes late at this point into the performance.
 
 [01:10:10] Art Bell:  
 Right.
@@ -2438,7 +2438,7 @@ And I says, "Oh my God! Well, that's the end of that, you know."
 Right, of course.
 
 [01:47:24] Caller 71 (Angel Eyes):  
-And and oh, about thirty minutes later, the catfish suddenly had a real funny look, and he just floated. He went to the top after a few minutes.
+And and oh, about 30 minutes later, the catfish suddenly had a real funny look, and he just floated. He went to the top after a few minutes.
 
 [01:47:37] Art Bell:  
 Belly up?
@@ -2632,7 +2632,7 @@ Well, that is a house of ill repute that has a little runway over there.
 Yeah, they have them here.
 
 [01:52:38] Caller 75 (Rich):  
-It's about fifty miles north of my takeoff.
+It's about 50 miles north of my takeoff.
 
 [01:52:41] Art Bell:  
 So you're going to try to glide fifty miles.
@@ -3934,10 +3934,10 @@ Okay, we've got to hurry.
 And underneath there was you know a room where where you can go, and well, we were all staying there. And I was staying up late that night, and I was talking to a girl, and we had a little fire going. And I heard dogs barking way far away, and then all of a sudden, I saw a big flash in the sky. And by the way, that that same summer, we took a plane flight and we crashed. And I can't remember where it was, but our right engine caught on fire, and we crashed. And anyway, I was talking to this girl. It was real late at night, two, three in the morning. Everyone else was asleep.
 
 [02:42:37] Art Bell:  
-Got about thirty seconds, Oliver.
+Got about 30 seconds, Oliver.
 
 [02:42:38] Caller 112 (Oliver):  
-Okay, and I told her a plane just crashed, and there was about a hundred and seventy, somewhat dead, and there was one girl that survived, but she. And then about twenty minutes later, I said she's dead. She's
+Okay, and I told her a plane just crashed, and there was about a hundred and seventy, somewhat dead, and there was one girl that survived, but she. And then about 20 minutes later, I said she's dead. She's
 
 [02:42:54] Art Bell:  
 dead.

@@ -180,7 +180,7 @@ What is that?
 [00:15:35] Lindsey Williams:  
 Well, I have before me the Dallas Morning News, dated October 30. Now this is right now, almost 1994. It's a review of the book called The Hot Zone, written by very reputable individual. I guess he wrote for the Washington Post at one time.
 
-And he says, "Quote is called the Ebola virus, and it is if it should crash into the human race as HIV has done, 90% of the human population could be wiped out. It is airborne. It is extremely contagious. There is no vaccine, no known cure." He says, "AIDS takes ten years to destroy its host. Ebola virus takes ten hours."
+And he says, "Quote is called the Ebola virus, and it is if it should crash into the human race as HIV has done, 90% of the human population could be wiped out. It is airborne. It is extremely contagious. There is no vaccine, no known cure." He says, "AIDS takes ten years to destroy its host. Ebola virus takes 10 hours."
 
 [00:16:14] Art Bell:  
 Yes, yes, really, truly frightening. And I wonder, in Zaire, what stopped it, Lindsey? Just the isolation of the individuals involved, or why did it not travel?
@@ -238,7 +238,7 @@ Okay, here it is, out of the Arizona Republic, July 1, 1994.
 Right.
 
 [00:20:34] Lindsey Williams:  
-It's from Geneva, Switzerland. It's a UN quote. It says the estimated number of full-blown AIDS cases worldwide increased to four million from two point five million in the past twelve months. That's World Health Organization quote. That's drastic.
+It's from Geneva, Switzerland. It's a UN quote. It says the estimated number of full-blown AIDS cases worldwide increased to four million from two point five million in the past 12 months. That's World Health Organization quote. That's drastic.
 
 [00:20:52] Art Bell:  
 That's worldwide, right?
@@ -603,10 +603,7 @@ Well, I don't dismiss what you're talking about, Lindsey. I think it is entirely
 Well, that's my business, and that's the reason I'm asked day after day after day to lecture across America is because I have tried my best to intelligently sort out what is right and what is wrong. I have gone to the hospitals, I have talked with the patients, and I'm an author. I- my only job is to tell the American people what I find, and I think I can be much more honest that way because if I were an MD or a practicing physician, I could not say many of the things that I'm saying on the air tonight.
 
 [00:57:35] Art Bell:  
-Oh,
-
-[00:57:36] Art Bell:  
-I know.
+Oh, I know. Oh, I know.
 
 [00:57:36] Lindsey Williams:  
 Why? Because I have a license, and if they have anything they can pull, then they come after you.
@@ -809,7 +806,7 @@ Ah, that's it. I have this feeling they're lying to us about this stuff. It just
 [01:12:17] Lindsey Williams:  
 Well, yes, and of course, let me read two articles that I just pulled out here, just briefly tell you what they said. The first article that ever came out on that was June the 10th, 1994, and it was oh, let's see, I guess it was a day prior to that. No, the New York Times first article ever came out with it, and they announced it on September the 8th, 1994, and they said that the flesh-eating disease virus. The very following day, or just a few days later, they came out with another report and said it's a bacteria. Then they came out later, after they had time to grow some cultures, and said that it's a bacteria that contains a virus.
 
-Now the truth of the matter is, it's a microbial mutation. It has been around. They're exactly right. It's been around for hundreds of years, known, but when it mutates from one form to another and becomes a literal new disease of which they've never grown a culture before, then they have to think up a new name for it. And in the case of the plague eating disease, they said, "Sure, antibiotics will cure it." And I immediately called a doctor friend of mine in Vero Beach, Florida, and I said, "Well, will antibiotics take care of it?" He said, "Sure." I said, "How long does it take an antibiotic to take effect?" Always said twenty-four to forty-eight hours. He said, "That's where the problem is." He said, "Within twelve hours, you can be dead with a flesh-eating disease because it eats one inch per hour." So, what good does the antibiotic do?
+Now the truth of the matter is, it's a microbial mutation. It has been around. They're exactly right. It's been around for hundreds of years, known, but when it mutates from one form to another and becomes a literal new disease of which they've never grown a culture before, then they have to think up a new name for it. And in the case of the plague eating disease, they said, "Sure, antibiotics will cure it." And I immediately called a doctor friend of mine in Vero Beach, Florida, and I said, "Well, will antibiotics take care of it?" He said, "Sure." I said, "How long does it take an antibiotic to take effect?" Always said twenty-four to forty-eight hours. He said, "That's where the problem is." He said, "Within 12 hours, you can be dead with a flesh-eating disease because it eats one inch per hour." So, what good does the antibiotic do?
 
 [01:13:49] Art Bell:  
 Now, could that, whatever it is, mutate to the degree that an antibiotic would not be affected- effective in twenty-four hours or a hundred?

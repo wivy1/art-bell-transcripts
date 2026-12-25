@@ -2074,7 +2074,7 @@ Art.
 Yes.
 
 [01:34:39] Caller 24 (Nick):  
-This is Nick from Oak Harbor, Washington. Listen to you on KOMO, fifty thousand watts.
+This is Nick from Oak Harbor, Washington. Listen to you on KOMO, 50,000 watts.
 
 [01:34:44] Art Bell:  
 Yes, sir.
@@ -2413,7 +2413,7 @@ Oh.
 Unless you're referring to confessional, the confessional.
 
 [01:49:22] Caller 28 (John):  
-No. Well, I don't know. They get all those chimneys heated up, and the smoke comes out of the Vatican. But here's a case. I tell you a story of a lady who made a mistake forty-two years ago.
+No. Well, I don't know. They get all those chimneys heated up, and the smoke comes out of the Vatican. But here's a case. I tell you a story of a lady who made a mistake 42 years ago.
 
 [01:49:39] Art Bell:  
 Marrying married you.

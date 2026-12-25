@@ -379,7 +379,7 @@ Yakima, Washington. All right.
 My question was, these posse, are they- Is it like a- They have commission cards and they go through like a state certification for this?
 
 [00:20:28] Joe Arpaio:  
-No, they don't go through the typical certification, permanent law enforcement. But they go through my training, fifty-six hours of weapons training, the same that any police officer goes through, and then other training. They're right here now. We're in the same uniforms that we do with the guns, the badges, except they pay for their own. They pay for their own jeeps, their airplanes. I have airplanes. I just picked up two Learjets.
+No, they don't go through the typical certification, permanent law enforcement. But they go through my training, 56 hours of weapons training, the same that any police officer goes through, and then other training. They're right here now. We're in the same uniforms that we do with the guns, the badges, except they pay for their own. They pay for their own jeeps, their airplanes. I have airplanes. I just picked up two Learjets.
 
 [00:20:53] Art Bell:  
 Wow.
@@ -1707,7 +1707,7 @@ That's right. See, he's an inmate during the day. He's got to go down during the
 
 "When I got to jail yesterday," he goes on, "yesterday morning, I passed the word on to all the guards. By the way, 20/20 was at the tent units today and is going to be doing a segment to air soon. Mr. Arpaio also vis-" That'd be Sheriff Arpaio. "-also visited the jail today."
 
-Yes, he made reference to that, and there was quite a fuss with 20/20 and all the media. Glad you got the interview. "Jimbo in Phoenix. Fourteen days of hell to go." And he, by the way, is a big supporter of the sheriff.
+Yes, he made reference to that, and there was quite a fuss with 20/20 and all the media. Glad you got the interview. "Jimbo in Phoenix. 14 days of hell to go." And he, by the way, is a big supporter of the sheriff.
 
 On the toll-free line, you're on the air. Hello.
 
@@ -2098,7 +2098,7 @@ Turn your radio off.
 Ah, just a moment.
 
 [02:03:31] Art Bell:  
-Okay. About ten minutes before the hour.
+Okay. About 10 minutes before the hour.
 
 [02:03:35] Caller 30 (John):  
 Hi, this is John from Phoenix, KFYI.

@@ -2525,19 +2525,19 @@ Believe it is.
 Somewhere around that.
 
 [02:41:44] Caller 22:  
-The bottom of it covers about sixteen acres.
+The bottom of it covers about 16 acres.
 
 [02:41:46] Michael C. Luckman:  
 Right.
 
 [02:41:47] Caller 22:  
-So if you go on the same degrees, it's about forty two degrees. I believe it is.
+So if you go on the same degrees, it's about 42 degrees. I believe it is.
 
 [02:41:51] Michael C. Luckman:  
 Mm.
 
 [02:41:52] Caller 22:  
-The bottom of the pyramid that you're talking about on Mars would be somewhere around eighty acres.
+The bottom of the pyramid that you're talking about on Mars would be somewhere around 80 acres.
 
 [02:41:59] Michael C. Luckman:  
 Right.

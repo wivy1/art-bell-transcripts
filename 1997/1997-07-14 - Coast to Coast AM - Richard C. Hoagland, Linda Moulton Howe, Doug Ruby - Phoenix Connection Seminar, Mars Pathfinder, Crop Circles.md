@@ -335,7 +335,7 @@ Well, it's north of Atlanta, and you're being heard in Atlanta right now. LaGran
 About thirty miles north. Okay.
 
 [00:49:33] Art Bell:  
-Thirty miles north.
+30 miles north.
 
 [00:49:34] Richard C. Hoagland:  
 Yeah. Well, it may take a couple of minutes here to get this program to work properly, but.

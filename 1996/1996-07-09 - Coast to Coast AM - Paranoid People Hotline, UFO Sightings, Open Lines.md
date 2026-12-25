@@ -1180,7 +1180,7 @@ Indeed, from my office window.
 Must be nice.
 
 [01:07:20] Caller 17:  
-It's about 15 miles away, and we're getting terrible weather here. Two feet of new snow in the Alps.
+It's about 15 miles away, and we're getting terrible weather here. 2 feet of new snow in the Alps.
 
 [01:07:25] Art Bell:  
 Yikes! Yikes!

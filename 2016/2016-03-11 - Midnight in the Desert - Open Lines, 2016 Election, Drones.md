@@ -1355,7 +1355,7 @@ No, this was in Arizona.
 Arizona, I'm sorry, that's right.
 
 [01:34:58] Caller 19:  
-About eighty miles from Snowflake, you know where Travis Walton lives?
+About 80 miles from Snowflake, you know where Travis Walton lives?
 
 [01:35:03] Art Bell:  
 Snowflake.

@@ -210,7 +210,7 @@ I'm here.
 All right, very good. Where are you, Stan?
 
 [00:15:53] Stan Johnson:  
-I'm in Oakland, Oregon. That's right, southern central part. I'm about seventy miles from Pacific Coast.
+I'm in Oakland, Oregon. That's right, southern central part. I'm about 70 miles from Pacific Coast.
 
 [00:15:58] Art Bell:  
 Very good.
@@ -464,7 +464,7 @@ They can have these
 Lives are in another dimension.
 
 [00:24:52] Stan Johnson:  
-They go into the fifth dimension. This vortex is three miles from where I live.
+They go into the fifth dimension. This vortex is 3 miles from where I live.
 
 [00:24:57] Art Bell:  
 There's a vortex.

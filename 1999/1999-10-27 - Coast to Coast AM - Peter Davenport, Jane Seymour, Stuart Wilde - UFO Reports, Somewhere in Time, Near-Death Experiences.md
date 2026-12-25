@@ -1145,7 +1145,7 @@ Because they can move quicker than any of our planes, and they can do what they 
 Well, the only thing I'm not sure about is the real estate. Now, they may have one timetable, and we may have another. They may see that if they just hang loose and wait for a while, they'll have the real estate.
 
 [01:55:59] Stuart Wilde:  
-Well, that's probably correct because I mean they may be generating, you know, some kind of like creeping takeover or whatever it might be. And then again, there's this mystery of like how did we all appear? Because as you've mentioned before, you know, Cro-Magnon man just appeared mysteriously thirty thousand years ago, and you know we are not genetically linked to the Neanderthals.
+Well, that's probably correct because I mean they may be generating, you know, some kind of like creeping takeover or whatever it might be. And then again, there's this mystery of like how did we all appear? Because as you've mentioned before, you know, Cro-Magnon man just appeared mysteriously 30,000 years ago, and you know we are not genetically linked to the Neanderthals.
 
 [01:56:21] Art Bell:  
 Yes. What do you think then? I think I know what you think, but I'll make you say it. What do you think?

@@ -191,7 +191,7 @@ How widespread is its use?
 Well, therapy is employed worldwide, and to be honest with you, I couldn't tell you offhand how many you know currently deployed systems there are. But we, in my practice, which is a fairly busy one, we probably implant two to three people a month, if not more.
 
 [00:13:08] Art Bell:  
-Well, then a natural question I guess would be, if it's been used for decades, how is it that you suddenly stumbled into something that somebody probably should have found ten years ago?
+Well, then a natural question I guess would be, if it's been used for decades, how is it that you suddenly stumbled into something that somebody probably should have found 10 years ago?
 
 [00:13:23] T. Stuart Meloy:  
 Well, the effect, the stimulation effect, have noted and commented on, although no one's done any serious work about it before. I think if I made a unique, well, I did make a unique contribution. That was to realize that it could be a therapy for an entirely different class of disease, that of orgasmic dysfunction. I mean, my patients have a lot of problems to be sure, but that's not high on the list of things they tell me about.

@@ -410,7 +410,7 @@ Right. This was done by an independent source that we picked up through the Inte
 Yes, I know you attended that.
 
 [00:22:09] Jonathan Reed:  
-And that was a very interesting situation, to say the least. But out of that came tremendous support, both from the people. We had over seven hundred people in our lecture alone.
+And that was a very interesting situation, to say the least. But out of that came tremendous support, both from the people. We had over 700 people in our lecture alone.
 
 [00:22:23] Art Bell:  
 Wow.

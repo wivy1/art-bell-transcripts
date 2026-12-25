@@ -38,7 +38,7 @@ The factor is very perceptive because when you whenever in science we encounter 
 This just hit me right between the eyes. I sat and thought, yeah, why not? I mean, both are equal mysteries, seeming to cause inexplicable behavior.
 
 [00:03:25] Richard C. Hoagland:  
-Well, by the end of the evening, I hope that we will have put enough data, new information, on the table in terms of this physics model that I and my colleagues at Enterprise have been working on ever since the late '80s, about ten years ago, when Erol Torun at Defense Mapping really showed us this stunning specific geometry coded at Cydonia. We have been working, as you know and the audience knows well, on this alternative model of fundamental physics, and I know you have Michio Kaku on.
+Well, by the end of the evening, I hope that we will have put enough data, new information, on the table in terms of this physics model that I and my colleagues at Enterprise have been working on ever since the late '80s, about 10 years ago, when Erol Torun at Defense Mapping really showed us this stunning specific geometry coded at Cydonia. We have been working, as you know and the audience knows well, on this alternative model of fundamental physics, and I know you have Michio Kaku on.
 
 [00:03:56] Art Bell:  
 Yes.

@@ -2964,7 +2964,7 @@ There was this old church, and we went inside of the elevator. When we stepped i
 Yes.
 
 [02:18:32] Caller 39 (Alexander):  
-We all stepped inside of this elevator, and the ten people that were around us, like the girls screaming, "Ah, ghosts!" You know, they all vanished. Like it's like somebody pulled the head like a headphone jack right out of your.
+We all stepped inside of this elevator, and the 10 people that were around us, like the girls screaming, "Ah, ghosts!" You know, they all vanished. Like it's like somebody pulled the head like a headphone jack right out of your.
 
 [02:18:46] Art Bell:  
 You're kidding.

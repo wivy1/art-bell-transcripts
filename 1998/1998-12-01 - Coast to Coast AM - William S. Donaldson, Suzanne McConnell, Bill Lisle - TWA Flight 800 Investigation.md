@@ -101,10 +101,10 @@ Well we were heading west and I was standing right on the stern of the boat beca
 Could you, is there any way, I know it's difficult to estimate distance but how far would you say this launch was from your?
 
 [00:03:52] Bill Lisle:  
-It had to be maybe six miles
+It had to be maybe 6 miles
 
 [00:03:55] Art Bell:  
-Six miles
+6 miles
 
 [00:03:56] Bill Lisle:  
 Maybe a little farther - it's kinda tough to estimate how far but I'd say something in that area.

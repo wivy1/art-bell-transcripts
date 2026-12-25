@@ -170,7 +170,7 @@ Hi.
 Hi. Oh, where are you, Vicki?
 
 [00:13:26] Vicki Lyons:  
-I'm in Pensacola, Florida, just three miles from Gulf Breeze.
+I'm in Pensacola, Florida, just 3 miles from Gulf Breeze.
 
 [00:13:29] Art Bell:  
 Three miles from Gulf Breeze. All right, Whitley, be my guest.

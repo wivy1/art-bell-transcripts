@@ -1538,7 +1538,7 @@ There really won't be any strict difference between live video and a computer-ge
 Well, how far of a leap is it from PlayStation 3 or 4 to the holodeck on Star Trek?
 
 [01:44:36] Mark Pesce:  
-The holodeck is really just a matter of, how do we project it? Right now, that's been a big problem. We have television sets, we have monitors, we have flat-panel displays, but we don't have an environment we can stand up and walk around in yet. Yes, we had the head-mounted display, which everyone was looking at ten years ago as being the way we'd get into the holodeck. Well, it turns out the head-mounted display is really bad for your eyes, which is why we're not all wearing them now, and so-
+The holodeck is really just a matter of, how do we project it? Right now, that's been a big problem. We have television sets, we have monitors, we have flat-panel displays, but we don't have an environment we can stand up and walk around in yet. Yes, we had the head-mounted display, which everyone was looking at 10 years ago as being the way we'd get into the holodeck. Well, it turns out the head-mounted display is really bad for your eyes, which is why we're not all wearing them now, and so-
 
 [01:45:02] Art Bell:  
 Yeah, I've seen them advertised, and I've been tempted, and I don't know why I haven't gone for one. But it's not so good for your eyes, huh?

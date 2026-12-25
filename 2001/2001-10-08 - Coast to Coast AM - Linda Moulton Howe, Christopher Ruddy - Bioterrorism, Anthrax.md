@@ -794,7 +794,7 @@ It is already being interpreted by the Arab world as a grave attack on them by u
 Right. Just earlier today, we told the UN there could be other countries that we will attack. Now, as we broaden this to other countries, no doubt Islamic countries, it's going to be harder to hold that point of view in the world, isn't it?
 
 [01:41:56] Christopher Ruddy:  
-Oh, absolutely. I mean, that even Saddam Hussein, who we despise, you know, he's a hero now in the Arab world. He wasn't a hero back ten years ago, but he is now a hero. And you would think this evil, diabolical, who we view as sort of like an Adolf Hitler, they sort of admire him. And he is probably there's a story out on the New York Times today that Iraq is going to be the next target, and that we've already decided that.
+Oh, absolutely. I mean, that even Saddam Hussein, who we despise, you know, he's a hero now in the Arab world. He wasn't a hero back 10 years ago, but he is now a hero. And you would think this evil, diabolical, who we view as sort of like an Adolf Hitler, they sort of admire him. And he is probably there's a story out on the New York Times today that Iraq is going to be the next target, and that we've already decided that.
 
 [01:42:25] Art Bell:  
 Now, I had heard several days ago that there was a statement saying we would not attack Iraq. No.

@@ -816,7 +816,7 @@ Of course, it all goes back to around a billion and a half now in terms of the l
 I just noted that you were near that six million year mark.
 
 [00:51:17] Hank Wesselman:  
-Well, the reason it's interesting is that the the biomolecular type people have revealed that in studying human DNA and comparing it to the DNA of chimpanzees, the DNA of monkeys, the DNA of guinea pigs, of zebras and giraffes and so forth and so on, they revealed about thirty years ago that human beings and the African apes are very very closely related. In fact, we share about 98.5% of our DNA, and in in studying things like hemoglobin and so forth and so on, it was possible to determine that humans and apes must have shared a common ancestor.
+Well, the reason it's interesting is that the the biomolecular type people have revealed that in studying human DNA and comparing it to the DNA of chimpanzees, the DNA of monkeys, the DNA of guinea pigs, of zebras and giraffes and so forth and so on, they revealed about 30 years ago that human beings and the African apes are very very closely related. In fact, we share about 98.5% of our DNA, and in in studying things like hemoglobin and so forth and so on, it was possible to determine that humans and apes must have shared a common ancestor.
 
 [00:51:56] Art Bell:  
 Well, here's a question.

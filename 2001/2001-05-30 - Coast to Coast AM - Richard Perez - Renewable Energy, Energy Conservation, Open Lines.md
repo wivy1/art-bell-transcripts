@@ -1538,7 +1538,7 @@ No, not particularly.
 Not particularly. Yeah, he was on, and he said the same thing. And I got threats. I got threats from people. So they're so people are so politically reactive. They think because you have made a comment like you just made, that half of them will throw out half of what you said or all of what you said and get mad and stomp on the radio and write a threatening email or whatever because they're knee-jerk political reactives and they think that means that you hate George Bush. I don't know. It means a lot. They say it means a lot of things. So they.
 
 [01:39:51] Richard Perez:  
-I don't hate George Bush. I don't even know the man. I do know that his energy policy is exactly the same as that which his dad put forth over ten years ago. And look where we are now. Look where it's gotten us. Blackouts.
+I don't hate George Bush. I don't even know the man. I do know that his energy policy is exactly the same as that which his dad put forth over 10 years ago. And look where we are now. Look where it's gotten us. Blackouts.
 
 [01:40:06] Art Bell:  
 Well. I agree. I agree. That, as a matter of fact, I believe the Bush administration. Correct me if I'm wrong. Did cut the research money for alternative energy in half or something like that.

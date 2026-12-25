@@ -239,7 +239,7 @@ With windows.
 Right.
 
 [00:39:33] Richard C. Hoagland:  
-In space, those big doors, sixty-five feet long,
+In space, those big doors, 65 feet long,
 
 [00:39:38] Art Bell:  
 Right,

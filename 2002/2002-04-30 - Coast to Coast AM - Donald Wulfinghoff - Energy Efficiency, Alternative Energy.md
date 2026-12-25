@@ -926,7 +926,7 @@ That's right.
 What else? What else can we do? You said you started to say, if you know, I was going to build a new house.
 
 [01:22:10] Donald Wulfinghoff:  
-Well, I said earlier that you could build a house that would use 10% to 20% of conventional energy consumption. So let's do it, and we'll notice that none of the following involves new technology. As you said, insulation, that's the single most important thing you can do. Now, about twenty years ago, there was a concept out called the super insulated house, and I just hated that term because there was nothing new about it. It's just that instead of having walls that are two-by-fours,
+Well, I said earlier that you could build a house that would use 10% to 20% of conventional energy consumption. So let's do it, and we'll notice that none of the following involves new technology. As you said, insulation, that's the single most important thing you can do. Now, about 20 years ago, there was a concept out called the super insulated house, and I just hated that term because there was nothing new about it. It's just that instead of having walls that are two-by-fours,
 
 [01:22:38] Art Bell:  
 Right?

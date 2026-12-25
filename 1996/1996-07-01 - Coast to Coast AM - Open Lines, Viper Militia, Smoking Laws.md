@@ -816,7 +816,7 @@ Oh, hi. I just felt I had to respond to what everyone will probably be seeing by
 You're talking about the guys that were burying bombs.
 
 [01:10:13] Caller 14 (Chris):  
-Actually, the Macon, as the Macon Telegraph reported in the on their May 7th issue that BATF special agent Stephen Gillis admitted many different things that the BATF planted the bomb-making materials, the alleged illegal materials on the property, and even after ten days, it was not tested to see what it was. And he also admitted that they were legally obtainable. And by the way, I have a videotape. If you're interested, of Nancy Lord, who is representing them, she came through Largo recently. And by the way, this is Chris in Seminole. I called last night also, and she said that they also that they went directly to. This is another admission, according to the Macon Telegraph. They went directly to the bomb-making material buried on Bob Starr's property, and they didn't check anywhere else on his property afterwards. Yeah,
+Actually, the Macon, as the Macon Telegraph reported in the on their May 7th issue that BATF special agent Stephen Gillis admitted many different things that the BATF planted the bomb-making materials, the alleged illegal materials on the property, and even after 10 days, it was not tested to see what it was. And he also admitted that they were legally obtainable. And by the way, I have a videotape. If you're interested, of Nancy Lord, who is representing them, she came through Largo recently. And by the way, this is Chris in Seminole. I called last night also, and she said that they also that they went directly to. This is another admission, according to the Macon Telegraph. They went directly to the bomb-making material buried on Bob Starr's property, and they didn't check anywhere else on his property afterwards. Yeah,
 
 [01:11:11] Art Bell:  
 It was probably a sting operation.
@@ -1217,7 +1217,7 @@ Last thing I've heard, something close to that. It's a creature from the Black L
 Not. I'll look forward to that photograph. See what you can do.
 
 [01:27:54] Art Bell:  
-Yeah, I've got a very special friend in Hollywood. Somebody I protect because he sends me cool stuff. Like he sent me the script from Seven, the script from ID4, and I just got a fax from him. He said, "Art, so in less than twenty-four hours, your mind will be reeling from the special effects that we in the industry love to share. I can't wait for your. I can't wait for your show tomorrow night. Your reactions, your insights." Well, you won't get them because I'm not going to see it. I know that it is to debut tomorrow. I'll get the audience reactions to Independence Day. That's for sure. He says, "The rest of your- the rest of the week, rather. Your show is going to be filled with the wonders that your listeners must share with the rest of the world. The feelings they'll attempt to describe." Then he goes on. "In a week or so, my dear friend, I will reveal to you before anybody else the powers, the mysticism, the frightening yet endearing magical truths to be shared worldwide. In an up and coming definitive answer to your quickening, a film project that we will awaken with which we will awaken the sleepers, centralize the guardians, and gather the magicians."
+Yeah, I've got a very special friend in Hollywood. Somebody I protect because he sends me cool stuff. Like he sent me the script from Seven, the script from ID4, and I just got a fax from him. He said, "Art, so in less than 24 hours, your mind will be reeling from the special effects that we in the industry love to share. I can't wait for your. I can't wait for your show tomorrow night. Your reactions, your insights." Well, you won't get them because I'm not going to see it. I know that it is to debut tomorrow. I'll get the audience reactions to Independence Day. That's for sure. He says, "The rest of your- the rest of the week, rather. Your show is going to be filled with the wonders that your listeners must share with the rest of the world. The feelings they'll attempt to describe." Then he goes on. "In a week or so, my dear friend, I will reveal to you before anybody else the powers, the mysticism, the frightening yet endearing magical truths to be shared worldwide. In an up and coming definitive answer to your quickening, a film project that we will awaken with which we will awaken the sleepers, centralize the guardians, and gather the magicians."
 
 And he gives me the name of this motion picture, and I'm not going to share it at this time. But that's my connection in Hollywood. Really nice guy. Yeah, that's it. ID4 comes out tomorrow, you know. And I am looking forward to it. No doubt about that.
 
@@ -2866,7 +2866,7 @@ One, I get to say one thing, they don't-you don't really mention about the durab
 I know it's built like a tank.
 
 [02:37:36] Caller 49 (Brad):  
-It is beautiful. I dropped it off on my motorcycle only about sixty miles an hour.
+It is beautiful. I dropped it off on my motorcycle only about 60 miles an hour.
 
 [02:37:40] Art Bell:  
 Yeah.
@@ -2995,7 +2995,7 @@ All right, turn the radio down.
 Yes, please. Where are you? Where are you calling from?
 
 [02:42:16] Caller 51:  
-Oh, just about sixty degrees north near the Alberta Northwest Territories border.
+Oh, just about 60 degrees north near the Alberta Northwest Territories border.
 
 [02:42:20] Art Bell:  
 Yes, sir.

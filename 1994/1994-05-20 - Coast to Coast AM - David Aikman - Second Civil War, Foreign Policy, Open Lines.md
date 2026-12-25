@@ -545,7 +545,7 @@ It's 1-800-933-9673. I'll do that again. 1-800-933-9673, and then you have to yo
 All right, very good. I think your book ought to be up at the top of the bestseller list, David. Why do you think it is not yet? I mean, it has every quality that would make it a mainstream big time seller.
 
 [00:47:15] David Aikman:  
-You're very gracious to say that, Art. I think there are various reasons. First of all, a lot of books, no doubt, much better than mine, just don't make it to the bestseller list for a variety of completely whimsical reasons. It doesn't get reviewed in the first ten days by the right publication, or it's handed to a reviewer who is very hostile, and then kind of the avalanche of new materials comes in, and this particular title just somehow doesn't take off.
+You're very gracious to say that, Art. I think there are various reasons. First of all, a lot of books, no doubt, much better than mine, just don't make it to the bestseller list for a variety of completely whimsical reasons. It doesn't get reviewed in the first 10 days by the right publication, or it's handed to a reviewer who is very hostile, and then kind of the avalanche of new materials comes in, and this particular title just somehow doesn't take off.
 
 [00:47:49] Art Bell:  
 Or it's politically unpopular.

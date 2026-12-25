@@ -1711,7 +1711,7 @@ Oh yeah.
 Oh man.
 
 [02:01:31] Caller 18:  
-Oh, not that bizarre actually. We were up up in the mountains, probably twenty miles from the nearest town and ten miles from the nearest person.
+Oh, not that bizarre actually. We were up up in the mountains, probably 20 miles from the nearest town and 10 miles from the nearest person.
 
 [02:01:39] Art Bell:  
 Yes.
@@ -2662,7 +2662,7 @@ Yeah.
 Shouldn't it be getting cold up there now?
 
 [02:41:07] Caller 27:  
-Well, we've only got maybe two inches, three inches of snow. About thirty-six degrees.
+Well, we've only got maybe 2 inches, 3 inches of snow. About thirty-six degrees.
 
 [02:41:12] Art Bell:  
 Real heat wave.

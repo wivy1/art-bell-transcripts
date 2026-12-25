@@ -93,7 +93,7 @@ I have a prototype, and it makes only enough to show on instruments. And I shoul
 You're going to have to listen next hour because that's going to fascinate you when we talk about infinite energy. Let me ask you very quickly about this one. How long did it take you to develop?
 
 [00:16:20] Caller 2 (Charles):  
-I thought about the idea in high school years, thirty years ago.
+I thought about the idea in high school years, 30 years ago.
 
 [00:16:25] George Noory:  
 Nobody's stolen your idea yet.

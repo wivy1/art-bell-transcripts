@@ -74,7 +74,7 @@ No kidding.
 Yeah, I lived in Potter County.
 
 [00:05:09] Art Bell:  
-We actually went about fifty miles radius from the base. Of course, you know Amarillo is very flat.
+We actually went about 50 miles radius from the base. Of course, you know Amarillo is very flat.
 
 [00:05:15] Caller 1 (Dave):  
 Yes, it is.
@@ -906,7 +906,7 @@ It just reminded me of one night last spring. We were out in the mountains, gold
 Oh yes,
 
 [00:44:25] Caller 6 (John):  
-And oh, probably seventy miles from Sacramento, we couldn't pick up you from San Francisco or Sacramento.
+And oh, probably 70 miles from Sacramento, we couldn't pick up you from San Francisco or Sacramento.
 
 [00:44:33] Art Bell:  
 Right,

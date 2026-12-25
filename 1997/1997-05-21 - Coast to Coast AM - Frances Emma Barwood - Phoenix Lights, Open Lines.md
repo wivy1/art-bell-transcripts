@@ -2555,7 +2555,7 @@ Our government is a beautiful thing, and people like you and Tim McVeigh who wan
 Now you're putting me in the same class as Timothy McVeigh. J C. I'm curious. if I were to tell you to walk off a pier, would you do it?
 
 [02:43:17] Caller 25 (J.C.):  
-You have murdered before thirty-nine people out chasing a comet. I'd say that's a pretty high body count.
+You have murdered before 39 people out chasing a comet. I'd say that's a pretty high body count.
 
 [02:43:24] Art Bell:  
 I murdered them?

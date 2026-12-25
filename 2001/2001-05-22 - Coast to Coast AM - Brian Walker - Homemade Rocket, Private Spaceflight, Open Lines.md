@@ -563,7 +563,7 @@ Well, that word gets so overused. I do okay.
 Okay, all right. Well, you've got enough money to be doing this. So, anyway, you made some money, I guess, selling children's toys or creating, inventing them, or what?
 
 [00:50:17] Brian Walker:  
-Yeah, I've always been an inventor, and I spent the earlier years, right out of high school, the first oh, ten years or so, working on some really serious major projects, like a little two-man submarine for recreational use, and those kinds of projects that that were huge undertakings and never got me anywhere. And then about ten years ago, I focused my efforts on the toy industry because for an inventor that's prolific, the toy industry is great because they're constantly looking for new products, and so I started focusing my energies there. And about eight years ago, I sold my first toy, and I've got all about a dozen or so now on the market.
+Yeah, I've always been an inventor, and I spent the earlier years, right out of high school, the first oh, ten years or so, working on some really serious major projects, like a little two-man submarine for recreational use, and those kinds of projects that that were huge undertakings and never got me anywhere. And then about 10 years ago, I focused my efforts on the toy industry because for an inventor that's prolific, the toy industry is great because they're constantly looking for new products, and so I started focusing my energies there. And about eight years ago, I sold my first toy, and I've got all about a dozen or so now on the market.
 
 [00:50:58] Art Bell:  
 So that's how you made your money.
@@ -3581,7 +3581,7 @@ Oh, you haven't seen it on the web on the website or anything.
 No, sorry, I don't have a computer.
 
 [03:30:07] Brian Walker:  
-The capsule physical description of the capsule is it's ten feet long. It's its widest part is fifty-two inches. It's fifty-two inches in diameter at its widest point, and it's a bullet shape. All right, a little bit of a dolphin type of an extended pointed nose, and there's two small viewports that I can look out of, and there's wind screens that fit over the opening so that the airflow over the capsule does not get affected at all by it.
+The capsule physical description of the capsule is it's 10 feet long. It's its widest part is 52 inches. It's 52 inches in diameter at its widest point, and it's a bullet shape. All right, a little bit of a dolphin type of an extended pointed nose, and there's two small viewports that I can look out of, and there's wind screens that fit over the opening so that the airflow over the capsule does not get affected at all by it.
 
 [03:30:38] Caller 22:  
 Are you going to be monitored for your heart rate and all that?

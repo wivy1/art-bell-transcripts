@@ -796,7 +796,7 @@ So we, no, it's only money. It's only money.
 Well, it's only money. How much money do you imagine? Just guess.
 
 [00:43:58] Richard C. Hoagland:  
-Well, given that we have the surpluses we're projecting, and given we have a trillion contingency, the NASA number ten years ago was $500 billion, half a trillion,
+Well, given that we have the surpluses we're projecting, and given we have a trillion contingency, the NASA number 10 years ago was $500 billion, half a trillion,
 
 [00:44:09] Art Bell:  
 Half a trillion,

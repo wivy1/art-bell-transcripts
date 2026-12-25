@@ -499,7 +499,7 @@ Oh yeah, they were. But you're putting thirty years of- I know. I would. I was w
 Yeah. Anyway, I got two stories on why they're grounded. One because of the crash, and two because the winds were so fierce in Colorado, they couldn't fly today. So I don't know. Maybe maybe both are true.
 
 [00:25:55] Caller 2 (Don):  
-Even one of the, I think it was a pilot on TV who said fatigue. Yeah, we took a lot of airplanes out of service, airline service, because of fatigue. It just gets so much the, airplane the airplane can't take it anymore. You know. Yeah. They're taking all. They're you know so you look at some of those planes are DC-4s, DC-6s, all old Navy planes that took off the carriers thirty years ago.
+Even one of the, I think it was a pilot on TV who said fatigue. Yeah, we took a lot of airplanes out of service, airline service, because of fatigue. It just gets so much the, airplane the airplane can't take it anymore. You know. Yeah. They're taking all. They're you know so you look at some of those planes are DC-4s, DC-6s, all old Navy planes that took off the carriers 30 years ago.
 
 [00:26:16] Art Bell:  
 Yeah, but they all have to go through the same. Oh yeah, the same and the same. Sure, sure, sure, sure, sure. They all have to go through the same airworthiness checkups checkups all the time.

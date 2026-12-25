@@ -895,7 +895,7 @@ Yes.
 They're stators. They're really nothing more than motors. Really?
 
 [01:05:09] Harry Braun:  
-Yes, that's exactly right. And we even had a person who was on being interviewed by Peter Jennings on ABC News more than ten years ago, who had never hooked up to the utility, he ran a wind machine on his property all of his life. He was eighty-two years old, had a sixth-grade education, and when you walked into his barn, Art, there was a barrel of water, and he had the two electrodes from the wind machine inside the water making hydrogen. And he, this guy, modified his own pickup truck on his farm to use the hydrogen fuel. All of this with a sixth-grade education.
+Yes, that's exactly right. And we even had a person who was on being interviewed by Peter Jennings on ABC News more than 10 years ago, who had never hooked up to the utility, he ran a wind machine on his property all of his life. He was eighty-two years old, had a sixth-grade education, and when you walked into his barn, Art, there was a barrel of water, and he had the two electrodes from the wind machine inside the water making hydrogen. And he, this guy, modified his own pickup truck on his farm to use the hydrogen fuel. All of this with a sixth-grade education.
 
 [01:05:44] Art Bell:  
 You're kidding. In what manner did he modify? What did he have to do to the car to convert it? Do you know how?

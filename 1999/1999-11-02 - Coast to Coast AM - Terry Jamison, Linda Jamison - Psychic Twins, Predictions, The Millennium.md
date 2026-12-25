@@ -263,7 +263,7 @@ And it's in there. And and what's scary is it was written in 1989,
 And
 
 [00:34:07] Caller 4 (Ron):  
-It said that in fact they would have people going into schoolyards and killing innocent children. That's ten years ago.
+It said that in fact they would have people going into schoolyards and killing innocent children. That's 10 years ago.
 
 [00:34:16] Art Bell:  
 Yeah, that's a good point.
@@ -2444,7 +2444,7 @@ Yeah, it's cold down here. I can't believe it's cold down here.
 What do you call cold?
 
 [02:20:49] Caller 31 (Steve):  
-Well, it's down below sixty degrees.
+Well, it's down below 60 degrees.
 
 [02:20:52] Art Bell:  
 Okay.

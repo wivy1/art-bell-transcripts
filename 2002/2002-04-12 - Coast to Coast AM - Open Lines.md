@@ -290,7 +290,7 @@ I thought you'd be the perfect person to know.
 Oh well, let's see. How big are the rocks?
 
 [00:33:12] Caller 4 (Desiree):  
-One of them's two pounds, one's eleven pounds, and one is twelve pounds.
+One of them's 2 pounds, one's 11 pounds, and one is 12 pounds.
 
 [00:33:16] Art Bell:  
 Pretty good size rocks.
@@ -2705,7 +2705,7 @@ Really was.
 Yeah. Anyway, what do you know about mirrors?
 
 [02:11:47] Caller 24 (Jack):  
-Okay. Well, what I used I've been in metaphysics probably for about fifty six well now fifty six since fifty six I guess. But anyway, what I will discuss with you is the lady of the house and myself, we moved into this house, we purchased this house about ten years ago, 1992.
+Okay. Well, what I used I've been in metaphysics probably for about fifty six well now fifty six since fifty six I guess. But anyway, what I will discuss with you is the lady of the house and myself, we moved into this house, we purchased this house about 10 years ago, 1992.
 
 [02:12:06] Art Bell:  
 Yes.

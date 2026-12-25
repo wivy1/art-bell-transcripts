@@ -203,7 +203,7 @@ Okay. We've got loads of them up here.
 Loads of them?
 
 [00:29:00] Caller 4 (Bobby):  
-Yes. We see them almost regularly, and I have seen at close hand, in other words, thirty feet horizontal to less than thirty feet vertically, one of these tiny craft, just like the size of a cockpit, no wings, no tail, no length, and and and emitting lights, an aircraft, you know, a craft of some kind.
+Yes. We see them almost regularly, and I have seen at close hand, in other words, 30 feet horizontal to less than 30 feet vertically, one of these tiny craft, just like the size of a cockpit, no wings, no tail, no length, and and and emitting lights, an aircraft, you know, a craft of some kind.
 
 [00:29:28] Art Bell:  
 All right, Bobby, do you see them on a regular basis?

@@ -64,7 +64,7 @@ No,
 That's horrible. You mean to say it was pretty sloppy? So, in other words, an enemy agent, if that's what you were, would have at least a 40% chance of breaking in.
 
 [00:09:16] Caller 1:  
-Okay, now you got to remember this was like fifteen years ago.
+Okay, now you got to remember this was like 15 years ago.
 
 [00:09:19] Art Bell:  
 Yes.

@@ -838,7 +838,7 @@ The most startling photograph up here, folks, is number one, and it's got a pict
 Yeah, it's about two hundred miles up in the air.
 
 [00:56:13] Art Bell:  
-About two hundred miles up, which is out of the air on Mars, right?
+About 200 miles up, which is out of the air on Mars, right?
 
 [00:56:17] Richard C. Hoagland:  
 Very much.
@@ -1117,7 +1117,7 @@ Well, processing an image differently and adding more territory to it are two di
 Yeah,
 
 [01:09:50] Richard C. Hoagland:  
-You know when you think of it, the image is about twenty miles wide. All right.
+You know when you think of it, the image is about 20 miles wide. All right.
 
 [01:09:54] Art Bell:  
 Yes.

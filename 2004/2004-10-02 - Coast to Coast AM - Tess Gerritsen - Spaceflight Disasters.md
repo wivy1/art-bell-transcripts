@@ -163,7 +163,7 @@ Well, not necessarily. The way the maps have been drawn for hundreds of years, o
 Yes.
 
 [00:29:30] Caller 2:  
-How can they all of a sudden say that now they own five hundred miles to the north?
+How can they all of a sudden say that now they own 500 miles to the north?
 
 [00:29:34] Art Bell:  
 They would seem to be saying that. Yes.

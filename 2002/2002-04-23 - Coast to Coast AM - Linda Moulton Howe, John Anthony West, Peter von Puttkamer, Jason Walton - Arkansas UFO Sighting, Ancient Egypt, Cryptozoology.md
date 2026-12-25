@@ -1924,7 +1924,7 @@ And then we cooked them up with the natives down there and ate them.
 What? What did you really? You say spiders the size of dinner plates?
 
 [02:45:22] Peter von Puttkamer:  
-Yeah, twelve inches across.
+Yeah, 12 inches across.
 
 [02:45:24] Art Bell:  
 Oh.

@@ -694,7 +694,7 @@ Well, this was the whole body from top to bottom was just resonating like you co
 I'm sure.
 
 [00:58:15] J.W. McGinnis:  
-And then these sensations, they declined very slowly, but, you know, after about fifteen minutes, my my lips were still numb. They were still.
+And then these sensations, they declined very slowly, but, you know, after about 15 minutes, my my lips were still numb. They were still.
 
 [00:58:22] Art Bell:  
 Oh, that's, that's weird. I'm sure you had a few choice words for this.

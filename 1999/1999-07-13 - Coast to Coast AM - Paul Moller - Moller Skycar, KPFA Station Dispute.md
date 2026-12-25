@@ -268,7 +268,7 @@ It surely is, and we somehow lost Dr. Paul Moller, but we'll try and get him bac
 All right, back now to Dr. Moller and the flying car. Doctor, I want one.
 
 [00:18:50] Paul Moller:  
-You can join a group of over a hundred people that have already ordered vehicles with deposits.
+You can join a group of over 100 people that have already ordered vehicles with deposits.
 
 [00:18:59] Art Bell:  
 The initial cars, though, the first ones out are going to be how much?
@@ -1750,7 +1750,7 @@ Hello.
 Hello.
 
 [01:35:57] Caller 14:  
-I've been looking at that car since you published it ten years ago, and I marvel at your will to keep at this for two, three decades.
+I've been looking at that car since you published it 10 years ago, and I marvel at your will to keep at this for two, three decades.
 
 [01:36:06] Paul Moller:  
 Yeah, it's been a - well, of course, you know I'm pretty motivated by small victories along the line. Every time we fly one of these, it's a great reward. But it has been far more difficult to carry it forward. Obviously, dependent upon other technologies, new materials, and also raising money has been a big part of our activity.

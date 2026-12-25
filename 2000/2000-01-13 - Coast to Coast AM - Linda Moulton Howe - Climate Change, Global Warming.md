@@ -134,7 +134,7 @@ Oh my God! Do you realize how annihilated I am? Because I was flying yesterday. 
 Yes.
 
 [00:28:00] Art Bell:  
-Oh, I was flying. Imagine this at I think thirty-three thousand feet yesterday. So I must be totally annihilated.
+Oh, I was flying. Imagine this at I think 33,000 feet yesterday. So I must be totally annihilated.
 
 [00:28:10] Caller 1:  
 Well,

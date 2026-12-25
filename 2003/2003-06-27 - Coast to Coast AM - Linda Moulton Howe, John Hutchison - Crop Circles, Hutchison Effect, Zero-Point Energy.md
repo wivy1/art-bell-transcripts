@@ -1024,7 +1024,7 @@ You really start out big, don't you?
 Well, it did work. I mean, like twenty
 
 [01:21:15] Art Bell:  
-Twenty thousand volts.
+20,000 volts.
 
 [01:21:16] John Hutchison:  
 Well, yeah, direct current.
@@ -1174,7 +1174,7 @@ It's like when I did an experiment with a fifty-foot length of wire that ran rig
 Yes,
 
 [01:30:18] John Hutchison:  
-I got some voltage off of that thing. It was only fifty feet long, but it's an old ham radio trick to use a huge tree for an antenna.
+I got some voltage off of that thing. It was only 50 feet long, but it's an old ham radio trick to use a huge tree for an antenna.
 
 [01:30:27] Art Bell:  
 Oh sure,

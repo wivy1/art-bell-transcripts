@@ -440,7 +440,7 @@ I don't apologize for affluence because what we've done is we've done so much to
 Yes.
 
 [00:53:39] Heber Jentzsch:  
-And he said, "You know, that's the average that I could see for addicts." Well, right or wrong, let's just say we take a thousand people off of drugs, and we've taken hardened addicts off of drugs. That's five thousand crimes a day. That's thirty-five thousand crimes a week.
+And he said, "You know, that's the average that I could see for addicts." Well, right or wrong, let's just say we take 1,000 people off of drugs, and we've taken hardened addicts off of drugs. That's five thousand crimes a day. That's thirty-five thousand crimes a week.
 
 [00:53:56] Art Bell:  
 Sure is.
@@ -1616,7 +1616,7 @@ I need to mention here she has three boys, ages thirteen, eleven, and nine at th
 
 At first, she accused them of unscrewing the bulbs for a prank. Needless to say, they would have had to have would have had to drag a ladder into the house to reach the high ceilings. They swore they weren't doing it. I even talked to them. Said if they were doing it, to stop, since their mother was beginning to get upset about it. Again, they denied having anything to do with the unscrewed light bulbs.
 
-This went on for about a week, with lights being unscrewed at an increasing rate. One night, when the boys were downstairs watching TV, my daughter went into one of the bedrooms upstairs. The light did not work. She checked. It was unscrewed. She tightened it, checked to make sure it worked. Left the room, and about fifteen minutes later, went back into the same bedroom. Light again unscrewed. Needless to say, she called me in hysterics.
+This went on for about a week, with lights being unscrewed at an increasing rate. One night, when the boys were downstairs watching TV, my daughter went into one of the bedrooms upstairs. The light did not work. She checked. It was unscrewed. She tightened it, checked to make sure it worked. Left the room, and about 15 minutes later, went back into the same bedroom. Light again unscrewed. Needless to say, she called me in hysterics.
 
 My son, who was visiting me, went with me to my daughter's house to see what was going on. I found the daughter in tears (she's usually very stable) and on the edge. The boys were confused and I think a little scared themselves. I tried calming my daughter down and telling her they would not harm her, and that they were just being mischievous.
 
@@ -2771,7 +2771,7 @@ Not yet, but well, this program is not yet on shortwave, so you can't get that. 
 Well, when do you come on a short?
 
 [02:53:29] Art Bell:  
-Well, I'll tell you. A lot of times, when I get off my live segment in about fifty-two minutes, I will go on ham radio on shortwave.
+Well, I'll tell you. A lot of times, when I get off my live segment in about 52 minutes, I will go on ham radio on shortwave.
 
 [02:53:38] Caller 36 (Rita):  
 Okay, I ordered one of those radios that I guess is supposed to be one of the best. I guess it's two fifty-nine or

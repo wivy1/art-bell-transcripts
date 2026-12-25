@@ -2141,7 +2141,7 @@ Now, if this doesn't come across from this portable tape player, I will make cop
 All right, let's hear it.
 
 [02:35:51] Caller 32 (John):  
-Here goes. This is just from about ten minutes ago. We'll see how this comes across the network. Here goes.
+Here goes. This is just from about 10 minutes ago. We'll see how this comes across the network. Here goes.
 
 [02:35:56] Caller 34 (recording):  
 Told him, I says, hey, turn on the lights. You know, and he heard the, you know, the way I was saying it, and he turned on the lights, and I had him check the front door and the windows, and there was nobody there. And needless to say, you know, I had like friends stay over.

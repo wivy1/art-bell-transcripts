@@ -989,7 +989,7 @@ In uniform. You're right. And the other thing that was happening is they were si
 Well, I suppose every time that house is sold, now you're going to get a call.
 
 [00:51:19] Caller 4 (Jean):  
-Actually, this happened about the last time was about fifteen years ago.
+Actually, this happened about the last time was about 15 years ago.
 
 [00:51:25] Art Bell:  
 The disturbing thing about that to me, and it's the same thing that disturbed me in the first hour, is we all want to know what happens when we pass. And somehow the prospect of being, of remaining in an area like that, in a house, as an almost non-existent being, is not exactly a pleasant prospect. If it's really the soul, the consciousness of the departed. I mean, I'm sure that's crossed your mind.
@@ -2546,7 +2546,7 @@ And it's. I mean, it's serene down there. Probably the prettiest place I've ever
 A lot of people?
 
 [02:30:00] Caller 20 (India):  
-Yeah, a lot of people, like twenty-five people, walking straight towards us, and that about.
+Yeah, a lot of people, like 25 people, walking straight towards us, and that about.
 
 [02:30:06] Art Bell:  
 Did you originally? Wait a minute, hold it. Did you originally see this thing as a horse or a form or an animal?

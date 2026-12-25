@@ -533,7 +533,7 @@ Their function. Well, let me give you a very simple example. Look, if if I go in
 Yes,
 
 [00:50:09] Malachi Martin:  
-There usually are ten people there, and it's that's me, Malachi. How do you know there are ten people there? I'd point to ten bodies. You know, I count them. But demons have no bodies. So how do you how do you how do you determine how many there are there?
+There usually are 10 people there, and it's that's me, Malachi. How do you know there are 10 people there? I'd point to ten bodies. You know, I count them. But demons have no bodies. So how do you how do you how do you determine how many there are there?
 
 [00:50:22] Art Bell:  
 Precisely.

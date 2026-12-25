@@ -319,7 +319,7 @@ Yes, and we were like twenty-two miles out in the middle of nowhere, and there w
 I would not have done that.
 
 [00:34:37] Caller 5 (Eric):  
-Well, we did. We went walking and walking in the nearest direction, and we got about fifty yards away, away from the fire, and it was pretty flat. There wasn't any trees around. All of a sudden, about ten feet above us, there were these two bright red eyes, about ten inches apart, about as big as eggs. Each one was about as big as an egg.
+Well, we did. We went walking and walking in the nearest direction, and we got about 50 yards away, away from the fire, and it was pretty flat. There wasn't any trees around. All of a sudden, about 10 feet above us, there were these two bright red eyes, about 10 inches apart, about as big as eggs. Each one was about as big as an egg.
 
 [00:35:02] Art Bell:  
 I've never liked red eyes.

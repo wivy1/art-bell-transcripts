@@ -141,7 +141,7 @@ The signal is downshifted from the original detection signal posted by Dore last
 Yes.
 
 [00:14:48] Richard C. Hoagland:  
-Publish a very comprehensive list of everything in orbit, down to nuts and bolts and astronaut gloves that were lost during the space program thirty years ago. Do the ATCA astronomers take the trouble to look up in the computer any satellite that might conform to their quote interfering signal?
+Publish a very comprehensive list of everything in orbit, down to nuts and bolts and astronaut gloves that were lost during the space program 30 years ago. Do the ATCA astronomers take the trouble to look up in the computer any satellite that might conform to their quote interfering signal?
 
 [00:15:08] Art Bell:  
 Well, you would think that would be the first thing they would do.
@@ -906,8 +906,8 @@ Exactly.
 [00:53:45] Art Bell:  
 I'm getting so good at this.
 
-[00:53:46] Art Bell:  
-Well,
+[00:53:46] Richard C. Hoagland:  
+Well-
 
 [00:53:47] Art Bell:  
 It comes from listening to you for a long time now.

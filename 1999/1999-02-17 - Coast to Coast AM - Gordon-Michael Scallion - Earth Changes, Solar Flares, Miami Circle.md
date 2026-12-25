@@ -873,7 +873,7 @@ About 800 years ago.
 Wow.
 
 [01:29:53] Gordon-Michael Scallion:  
-Though I saw other visions that showed that same site, though the water levels were much different, and when I saw it, showed that site dating about three thousand years ago. So my sense is that site's been occupied for over three thousand years, but that the actual construction of this particular ceremonial center, which is what I would call it, is was done about eight hundred years ago. The interesting thing is the dress of the people that I saw really surprised me, because I had read in the paper that they thought that it might be Indians who were native to that area, perhaps five hundred years ago.
+Though I saw other visions that showed that same site, though the water levels were much different, and when I saw it, showed that site dating about 3,000 years ago. So my sense is that site's been occupied for over three thousand years, but that the actual construction of this particular ceremonial center, which is what I would call it, is was done about eight hundred years ago. The interesting thing is the dress of the people that I saw really surprised me, because I had read in the paper that they thought that it might be Indians who were native to that area, perhaps five hundred years ago.
 
 [01:30:33] Art Bell:  
 Right.

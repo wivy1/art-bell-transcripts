@@ -75,8 +75,8 @@ Yeah, that's we've got a little clock in our airplane. When there's a proximity 
 [00:05:47] Art Bell:  
 Gotcha. All right, so you know exactly then when you landed, and exactly or very very nearly just when you saw this object.
 
-[00:05:55] Art Bell:  
-Oh yeah,
+[00:05:55] Caller 1 (David Johnson):  
+Oh yes.
 
 [00:05:56] Art Bell:  
 Or objects. Describe what you saw.

@@ -1807,7 +1807,7 @@ First of all, I said that was a joke.
 Yeah, I know. I heard you laugh.
 
 [02:33:34] Edward A. Dames:  
-Number two, I said hypothetically a pole shift of twelve degrees.
+Number two, I said hypothetically a pole shift of 12 degrees.
 
 [02:33:38] Art Bell:  
 Yes.

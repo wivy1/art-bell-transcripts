@@ -555,7 +555,7 @@ Well, this is the Planetary Society Project BETA, funded, as I said, in part by 
 All right.
 
 [00:54:48] Richard C. Hoagland:  
-I mean, Lou Friedman would not even look at the Cydonia pictures when Carl tried to get him, you know, ten years ago. So I can imagine that he's not going to put on the web live signals from an interstellar probe.
+I mean, Lou Friedman would not even look at the Cydonia pictures when Carl tried to get him, you know, 10 years ago. So I can imagine that he's not going to put on the web live signals from an interstellar probe.
 
 [00:55:00] Art Bell:  
 Okay, Richard. Let's leave it here for now, and let's implore any radio amateurs in North America to train any azimuth-elevation dishes they might have that can look at this frequency at this star, and let's see what we can confirm additionally. I think that's important. Seth Shostak, if you're out there listening, and I bet by now you are, you've got my private number, Seth. Call it. I hesitate to pick up the phone and wake up poor Seth at this time of night, but I might even do that.

@@ -3013,7 +3013,7 @@ No, I just let's say I was part of the assembly team.
 The assembly team. All right.
 
 [02:38:07] Caller 22:  
-And that's about five thousand people. So, but and what I was going to say, you know, the thing that gets me about these. you know, if we ever talk one on one, we could probably share some things with you sometime.
+And that's about 5,000 people. So, but and what I was going to say, you know, the thing that gets me about these. you know, if we ever talk one on one, we could probably share some things with you sometime.
 
 [02:38:21] Art Bell:  
 You could, you could violate.

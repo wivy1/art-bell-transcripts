@@ -38,7 +38,7 @@ Only station I've ever seen in the middle of the park, but
 Yeah.
 
 [00:11:40] Ted Randall:  
-Nonetheless, there's probably, I'm guessing, and I could be way off, I'm going to say if our radio station plots five acres, the entire plots, the park is probably somewhere around maybe fifty acres somewhere, and I may be way off, but it's big. It's a good-size park.
+Nonetheless, there's probably, I'm guessing, and I could be way off, I'm going to say if our radio station plots 5 acres, the entire plots, the park is probably somewhere around maybe 50 acres somewhere, and I may be way off, but it's big. It's a good-size park.
 
 [00:11:55] Art Bell:  
 Sure.
@@ -1350,7 +1350,7 @@ Mr. Bell?
 Yes, sir.
 
 [02:15:53] Caller 2:  
-Yeah, this is C. I am about thirty miles from your Hartsville, Tennessee location.
+Yeah, this is C. I am about 30 miles from your Hartsville, Tennessee location.
 
 [02:16:00] Art Bell:  
 Oh, really?

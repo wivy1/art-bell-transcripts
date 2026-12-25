@@ -1291,7 +1291,7 @@ And I was the anchorman. The man before me on my side was a solicitor who has wo
 You mean they? You mean they didn't get Phil Klass over there?
 
 [02:04:46] Stanton Friedman:  
-No, no. The opposition was a writer, a very clever writer, who also seemed to be ignorant of the facts. I presented slides for twenty minutes. Anyway, what was important is the bottom line. Only members can vote. Anybody can go to the place, but the only members can vote on the topic at hand after the debate. And it was two oh seven to one forty. 60% said, "Yea, verily, Earth is being visited by intelligent."
+No, no. The opposition was a writer, a very clever writer, who also seemed to be ignorant of the facts. I presented slides for 20 minutes. Anyway, what was important is the bottom line. Only members can vote. Anybody can go to the place, but the only members can vote on the topic at hand after the debate. And it was two oh seven to one forty. 60% said, "Yea, verily, Earth is being visited by intelligent."
 
 [02:05:14] Art Bell:  
 Congratulations, you won.

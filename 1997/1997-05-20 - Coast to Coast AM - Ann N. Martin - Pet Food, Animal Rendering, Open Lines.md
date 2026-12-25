@@ -1662,7 +1662,7 @@ Yeah, as a matter of fact, he's coming to my house on Saturday.
 Well, as a matter of fact, then why don't you have him contact me?
 
 [01:51:46] Caller 14 (Don):  
-Yeah, but I have a the the reason that I'm phoning is that I got a serious problem now. CSETI, Doctor Greer contacted him and had David Adair testify in front of Congress. There were twelve people testifying. Strom Thurmond was holding a meeting. He's head of national security.
+Yeah, but I have a the the reason that I'm phoning is that I got a serious problem now. CSETI, Doctor Greer contacted him and had David Adair testify in front of Congress. There were 12 people testifying. Strom Thurmond was holding a meeting. He's head of national security.
 
 [01:52:08] Art Bell:  
 Yes.

@@ -729,7 +729,7 @@ Absolutely not. And there was, there's no other speakers. The speakers were righ
 The voice is coming from where?
 
 [00:57:33] Caller 6 (Tony):  
-The living room, about twenty feet away. We both walked into the living room.
+The living room, about 20 feet away. We both walked into the living room.
 
 [00:57:38] Art Bell:  
 Nobody else was supposed to be at home?
@@ -1301,9 +1301,9 @@ Anyway, we're going along, no one around us. Oh, about eleven forty-five at nigh
 Is walking or driving.
 
 [01:19:50] Caller 10:  
-We're driving. Driving. Going about sixty-five miles an hour. Right. We're in the right-hand lane, and the left-hand lane appears out of nowhere, out of its own mist.
+We're driving. Driving. Going about 65 miles an hour. Right. We're in the right-hand lane, and the left-hand lane appears out of nowhere, out of its own mist.
 
-A green figure about seven feet tall, and you know what it had on? A cape.
+A green figure about 7 feet tall, and you know what it had on? A cape.
 
 [01:20:05] Art Bell:  
 A caped green figure.
@@ -2147,7 +2147,7 @@ We go over.
 Yes,
 
 [01:55:43] Caller 18:  
-We feel the whole room is dropped like fifteen degrees. Needless to say, we kept. Okay, this is weird. So we we end up breaking up for the night.
+We feel the whole room is dropped like 15 degrees. Needless to say, we kept. Okay, this is weird. So we we end up breaking up for the night.
 
 [01:55:54] Art Bell:  
 Yep.

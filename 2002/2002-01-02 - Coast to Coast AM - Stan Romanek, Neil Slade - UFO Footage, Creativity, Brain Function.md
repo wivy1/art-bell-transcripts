@@ -1724,7 +1724,7 @@ Well, but that's one subject. How many report similar, by percentage, in that st
 As compared to,
 
 [01:54:14] Art Bell:  
-I don't know, a sample. In other words, if you monitor a hundred people who reach that state and are then interrupted by the researcher, how many report similar things?
+I don't know, a sample. In other words, if you monitor 100 people who reach that state and are then interrupted by the researcher, how many report similar things?
 
 [01:54:30] Neil Slade:  
 Well, it was incidences of the ESP or telepathy, which was noted by the researchers in connection with the theta state, which they did not see in the beta state,
@@ -1901,7 +1901,7 @@ Oh, am I responsible for creating this thing out there?
 Yeah, yeah, yeah.
 
 [02:11:13] Neil Slade:  
-Well, number one, if I created it, then the other ten people who also saw it also saw my creation.
+Well, number one, if I created it, then the other 10 people who also saw it also saw my creation.
 
 [02:11:19] Art Bell:  
 Right.

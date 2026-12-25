@@ -50,7 +50,7 @@ Okay,
 Or they wandered around to
 
 [00:07:49] Richard C. Hoagland:  
-Join the rest of our folks who were out there doing their demonstrating thing. When we pulled into the demonstration, there were only up to about fifty people. I think at a high, they had diminished. There had been some interesting rainstorms. Florida does this in the winter.
+Join the rest of our folks who were out there doing their demonstrating thing. When we pulled into the demonstration, there were only up to about 50 people. I think at a high, they had diminished. There had been some interesting rainstorms. Florida does this in the winter.
 
 [00:08:04] Art Bell:  
 Yes,

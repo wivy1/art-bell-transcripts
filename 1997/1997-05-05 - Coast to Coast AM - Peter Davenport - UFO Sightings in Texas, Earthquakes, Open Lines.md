@@ -973,7 +973,7 @@ Really,
 I'm not sure.
 
 [01:09:08] Art Bell:  
-You were you should be about five miles from what was the epicenter, right?
+You were you should be about 5 miles from what was the epicenter, right?
 
 [01:09:12] Caller 19 (Carol):  
 So I don't know exactly where that was.

@@ -1430,7 +1430,7 @@ That may be an invention. That's exactly right. If you look at physiological, bi
 Right.
 
 [01:24:27] David Anderson:  
-It's more in line with the notions of time and space that were offered by the Hindus, the Buddhists, and the Taoists two thousand years ago.
+It's more in line with the notions of time and space that were offered by the Hindus, the Buddhists, and the Taoists 2,000 years ago.
 
 [01:24:37] Art Bell:  
 Well, I was going to ask. In other words, you're working on the hardware aspect of time manipulation.

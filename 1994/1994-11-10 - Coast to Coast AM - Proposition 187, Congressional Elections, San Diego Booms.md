@@ -1635,7 +1635,7 @@ Yeah. Listen, I was want to make a comment though, about your suggestion that th
 It wasn't mine. It was a caller's, and the suggestion was that he be asked to do so if he does not begin to modify his agenda after receiving this message. That perhaps, editorially and so forth, people will begin to ask him to resign.
 
 [01:42:34] Caller 28 (Mark):  
-Yeah, but we need to be careful here. We need to really protect this president for the next sixty days, and we don't want him resigning. First of all, Al Gore would become president.
+Yeah, but we need to be careful here. We need to really protect this president for the next 60 days, and we don't want him resigning. First of all, Al Gore would become president.
 
 [01:42:49] Art Bell:  
 That's the best point.

@@ -1085,7 +1085,7 @@ And this particular one is labeled 2001 KX76.
 And what do they tell us about?
 
 [02:17:30] Edward A. Dames:  
-I am saying it is a good. Oh, they're saying that it's a glowing red object. It's a chunk of something orbiting in Pluto's neighborhood, and it's it looks like it might be the ninth plus planet in our solar system. But it was only discovered about ten years ago. It's been being watched. It's moving, but as far as we're concerned, it's a good candidate for this thing that passes Earth in our lifetimes, you and I, and causes this catastrophic event, similar to the one that sank that city. Now we know that the city was, it is indeed, it related to the idea in the collective unconscious of Atlantis, and Atlantis, in our remote viewing research, it was actually centered in what is now Lake Titicaca, and had many outlying cities, and that the Nazca lines in Peru,
+I am saying it is a good. Oh, they're saying that it's a glowing red object. It's a chunk of something orbiting in Pluto's neighborhood, and it's it looks like it might be the ninth plus planet in our solar system. But it was only discovered about 10 years ago. It's been being watched. It's moving, but as far as we're concerned, it's a good candidate for this thing that passes Earth in our lifetimes, you and I, and causes this catastrophic event, similar to the one that sank that city. Now we know that the city was, it is indeed, it related to the idea in the collective unconscious of Atlantis, and Atlantis, in our remote viewing research, it was actually centered in what is now Lake Titicaca, and had many outlying cities, and that the Nazca lines in Peru,
 
 [02:18:32] Art Bell:  
 Yes,

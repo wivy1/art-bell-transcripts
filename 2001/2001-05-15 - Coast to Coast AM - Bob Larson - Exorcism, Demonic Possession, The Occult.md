@@ -800,7 +800,7 @@ All this family is mine. More than one. All of them are mine.
 Oh my God.
 
 [01:15:25] Bob Larson:  
-That, by the way, took place in front of more than a thousand people.
+That, by the way, took place in front of more than 1,000 people.
 
 [01:15:29] Art Bell:  
 And that voice-I mean, I-I actually-it's got a quality to it at one point that is not-it's-I don't even know how to describe it. It-the quality of the voice changed from what even a human could in the worst moments utter. I mean, it was almost mechanical.

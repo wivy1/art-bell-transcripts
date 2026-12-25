@@ -251,7 +251,7 @@ I don't have any reason to disbelieve this except it's so incredible.
 It is incredible. It's back to you said 24.
 
 [00:16:40] Whitley Strieber:  
-Twenty-four people.
+24 people.
 
 [00:16:40] Art Bell:  
 I think I presume they came back. You mean it doesn't mention that part?
@@ -2255,7 +2255,7 @@ And this was years ago, and I was having this dinner in this rather palatial pla
 Yes
 
 [02:35:44] Richard C. Hoagland:  
-Covered up and all that, and he says you know he says it's because of the feline half, and I had my laptop with me, and I turned it around on the table, and I pressed a couple of keys, and bingo, there appeared the image that we had done for my UN presentation ten years ago.
+Covered up and all that, and he says you know he says it's because of the feline half, and I had my laptop with me, and I turned it around on the table, and I pressed a couple of keys, and bingo, there appeared the image that we had done for my UN presentation 10 years ago.
 
 [02:36:02] Art Bell:  
 Right.

@@ -281,7 +281,7 @@ Yes, sir. That's Dwight from Moose Jaw, Saskatchewan.
 Hi, Dwight. How are you?
 
 [00:37:04] Caller 6 (Dwight):  
-Good, good. What they phoned about was something that happened to me. Oh, many, many years ago, twenty-five years ago. I was at the farm visiting my parents and my brothers, and I we all. When my dad decided to sit down and play with the Ouija board. Yeah. Yeah. Well, something really strange happened where on the farm there. There's a big square out on the property used to be part of the old Red River Trail, and it's recessed square in the ground. And then inside that, there's another recessed square outline. And we got playing with the Ouija board anyway, and this Chief Buffalo come through the Ouija board and said that he had been massacred or murdered and buried out between by this Buffalo rubbing stone.
+Good, good. What they phoned about was something that happened to me. Oh, many, many years ago, 25 years ago. I was at the farm visiting my parents and my brothers, and I we all. When my dad decided to sit down and play with the Ouija board. Yeah. Yeah. Well, something really strange happened where on the farm there. There's a big square out on the property used to be part of the old Red River Trail, and it's recessed square in the ground. And then inside that, there's another recessed square outline. And we got playing with the Ouija board anyway, and this Chief Buffalo come through the Ouija board and said that he had been massacred or murdered and buried out between by this Buffalo rubbing stone.
 
 [00:37:58] Art Bell:  
 That's a lot of moving around on that board to explain all of that.

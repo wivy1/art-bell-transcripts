@@ -114,7 +114,7 @@ Well, there's been thousands so far.
 Thousands.
 
 [00:09:00] Charles Watson:  
-Yeah, thousands, and these these range from little magnitudes to magnitudes. The largest aftershock was seven oh seven point two. I don't have a moment magnitude for that one yet, but it it occurred about twelve hours after the initial jolt, and yeah, that's. There hasn't been any six point oh's yet, so it's been about a dozen, maybe a little little more than a dozen fives, about four or five dozen fours. It's when when earthquakes aftershock sequences happen this fast, it's tough to get reliable information.
+Yeah, thousands, and these these range from little magnitudes to magnitudes. The largest aftershock was seven oh seven point two. I don't have a moment magnitude for that one yet, but it it occurred about 12 hours after the initial jolt, and yeah, that's. There hasn't been any six point oh's yet, so it's been about a dozen, maybe a little little more than a dozen fives, about four or five dozen fours. It's when when earthquakes aftershock sequences happen this fast, it's tough to get reliable information.
 
 [00:09:38] Art Bell:  
 Are there any research centers out there? You know, sort of isolated military outposts or anything at all there?
@@ -144,7 +144,7 @@ Right. Oh no, they felt it strongly, but no damage. You know, and you, I imagine
 Yeah. How do we then tie that to when California falls in the ocean?
 
 [00:10:26] Charles Watson:  
-I don't know. But don't know, but but I got to tell you, all right. This this has been real exciting for the month of June. We normally issue about twenty bulletins a month on an average, and for the first ten days, I've issued twenty-two so far in the month of June.
+I don't know. But don't know, but but I got to tell you, all right. This this has been real exciting for the month of June. We normally issue about twenty bulletins a month on an average, and for the first 10 days, I've issued twenty-two so far in the month of June.
 
 [00:10:44] Art Bell:  
 Yes,
@@ -156,7 +156,7 @@ I mean it's really coming unglued. April. Let me give you some numbers real quic
 Sure.
 
 [00:10:51] Charles Watson:  
-Okay. In January, there were ten quakes measuring six point zero or larger. Okay. In February, there were twenty. In March, there were fifteen. In April, there were seven. May there were seven, and already in the month of June there are eight in the first ten days. So what it what it kind of says is that February and March were kind of a high cycle, you know. If you look at earthquake cycles, you don't want to look too closely at them. But you know, just kind of generally, you can kind of arm wave and say, "Well, gosh, February there was twenty, and March there were fifteen. That's that's pretty robust."
+Okay. In January, there were ten quakes measuring six point zero or larger. Okay. In February, there were twenty. In March, there were fifteen. In April, there were seven. May there were seven, and already in the month of June there are eight in the first 10 days. So what it what it kind of says is that February and March were kind of a high cycle, you know. If you look at earthquake cycles, you don't want to look too closely at them. But you know, just kind of generally, you can kind of arm wave and say, "Well, gosh, February there was twenty, and March there were fifteen. That's that's pretty robust."
 
 [00:11:27] Art Bell:  
 But when you track them this way, can you discern any pattern? Is there any pattern as far back as you can look? I don't know how far back you can you can look, but is there a discernible pattern?

@@ -1075,7 +1075,7 @@ The the other thing I want to mention is that is continuing to develop. It inten
 Are you hungry?
 
 [01:53:55] Stephen Bassett:  
-No, no, no, no, no. At least of my problems. Believe me, for this, but you know, my my my hope is is that I will not look like Marlon Brando by the time disclosure gets here. The crimes are going. But you know, if you were to ask a hundred people, what's the first thing you'd do if the barn was on fire?
+No, no, no, no, no. At least of my problems. Believe me, for this, but you know, my my my hope is is that I will not look like Marlon Brando by the time disclosure gets here. The crimes are going. But you know, if you were to ask 100 people, what's the first thing you'd do if the barn was on fire?
 
 [01:54:12] Art Bell:  
 Yes.

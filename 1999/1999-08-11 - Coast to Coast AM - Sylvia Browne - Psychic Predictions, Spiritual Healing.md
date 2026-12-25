@@ -149,7 +149,7 @@ Very short.
 Do you tell them?
 
 [00:13:54] Sylvia Browne:  
-Oh, if they ask me, I don't ever volunteer it. But if the person and you'd be surprised at how many people will ask. So many people, more so than it used to be even ten years ago, which, and I think that's what prompted me to write the book is because more and more people began to ask me. There's always the number one question: Where is Mrs. Right? Where is Mr. Right? You know.
+Oh, if they ask me, I don't ever volunteer it. But if the person and you'd be surprised at how many people will ask. So many people, more so than it used to be even 10 years ago, which, and I think that's what prompted me to write the book is because more and more people began to ask me. There's always the number one question: Where is Mrs. Right? Where is Mr. Right? You know.
 
 [00:14:20] Art Bell:  
 Yes.

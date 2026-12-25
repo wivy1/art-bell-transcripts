@@ -1963,7 +1963,7 @@ Your sister Mary had a baby this morning. I haven't found out whether it is a bo
 
 Your uncle Dick drowned last week in a vat of whiskey in a Dublin brewery. Some of his workmates dived in to save him, but he fought them off bravely. We cremated his body, and it took three days to put out the fire. Your father didn't have much to drink at Christmas. I put a bottle of castor oil in his pint of beer. It kept him going until New Year's Day.
 
-I went to the doctor on Thursday, and your father came with me. The doctor put a small tube in my mouth and told me not to open it for ten minutes. Your father offered to buy it from him.
+I went to the doctor on Thursday, and your father came with me. The doctor put a small tube in my mouth and told me not to open it for 10 minutes. Your father offered to buy it from him.
 
 It only rained twice last week, first for three days and then four days. Monday it was so windy that one of our chickens laid the same egg four times.
 
@@ -2615,7 +2615,7 @@ Take care, sir.
 Keep it up.
 
 [02:17:46] Art Bell:  
-Bye bye. Well, okay. Been on for ten days in Green River. How about that? Two calls from Green River police officers. Two. Hear that? He's rank and file. He doesn't support this thing. Good morning, first time caller line. You're on the air.
+Bye bye. Well, okay. Been on for 10 days in Green River. How about that? Two calls from Green River police officers. Two. Hear that? He's rank and file. He doesn't support this thing. Good morning, first time caller line. You're on the air.
 
 [02:18:04] Caller 34 (James):  
 Hey Art, how you doing? James J. Eugene, Oregon.

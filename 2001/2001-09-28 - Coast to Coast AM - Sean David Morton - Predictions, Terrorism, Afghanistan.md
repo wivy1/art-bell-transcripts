@@ -1082,7 +1082,7 @@ So the tower of Babel was built in bush land, and now guess who's president of t
 Wow.
 
 [01:49:30] Sean David Morton:  
-And guess who went after him ten years ago and became, of course, you know, the enemy of a lot of the Arabic world was his father, George Bush the first.
+And guess who went after him 10 years ago and became, of course, you know, the enemy of a lot of the Arabic world was his father, George Bush the first.
 
 [01:49:37] Art Bell:  
 Of course.

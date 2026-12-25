@@ -818,7 +818,7 @@ I will describe the Seres ambassador. His name is Torellian.
 All right.
 
 [01:12:09] R. Scott Lemriel:  
-He's like twenty feet tall. If he stood before you,
+He's like 20 feet tall. If he stood before you,
 
 [01:12:12] Art Bell:  
 Right?

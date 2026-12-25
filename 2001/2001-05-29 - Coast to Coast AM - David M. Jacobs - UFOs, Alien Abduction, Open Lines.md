@@ -698,7 +698,7 @@ Well, neither would I. That's for sure. And now, obviously, I'm speculating here
 Why do you think that other researchers, in larger numbers, have not come to some of the same conclusions that you've come to? There are so many advocates of warm and fuzzy and all the rest of that. Why do you think that is?
 
 [01:21:19] David M. Jacobs:  
-Well, I think that I've been fortunate in that I've been able to give a tremendous amount of time and energy to this. I've made this sort of my work, and my teaching schedule is such that I can spend several days at home doing work, and I've been able to work with people over long periods of time. I still see people who I saw fifteen years ago, and I've been able to watch what's happened to them over a long course of time, and I've been able to dig very very deeply and very minutely into people's experiences, and I've had that luxury. A lot of people just can't do that.
+Well, I think that I've been fortunate in that I've been able to give a tremendous amount of time and energy to this. I've made this sort of my work, and my teaching schedule is such that I can spend several days at home doing work, and I've been able to work with people over long periods of time. I still see people who I saw 15 years ago, and I've been able to watch what's happened to them over a long course of time, and I've been able to dig very very deeply and very minutely into people's experiences, and I've had that luxury. A lot of people just can't do that.
 
 [01:22:06] Art Bell:  
 Also, here's a question for you, Doctor. Do you think that if your conclusions had been less controversial about the nature of the entire phenomena, that you wouldn't have been challenged as academically as you have been?

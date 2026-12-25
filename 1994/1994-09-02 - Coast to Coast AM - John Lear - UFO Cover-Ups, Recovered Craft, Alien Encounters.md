@@ -313,13 +313,13 @@ All right, by 1956, with more recoveries having having been done, the first huma
 [00:28:47] John Lear:  
 Yeah, well the first one that they knew about, and that was in the Grudge 13 report that Bill English read, and it was Jonathan P. Lovett, who was a tech sergeant out on the Holloman Range, and he and a captain were out there recovering some missile debris about three o'clock in the morning, and as the story goes, Lovett went over this hill to where there was kind of a bright shining light, and the captain called after him and didn't hear any response, and he went up to the to the hill and saw this disc with a with kind of a snake-like arm coming out of it, and it had grabbed Lovett, who was kicking and screaming, and dragged him in this saucer.
 
-The captain, who was petrified, ran, got back in his jeep and went back to the base, and he was in fact charged with murder because there was no body. But about ten days later they recovered the body. It was about ten miles downrange, and I won't go into the details, but it was horribly mutilated. Just use your imagination of how bad it could be, and it was worse than that.
+The captain, who was petrified, ran, got back in his jeep and went back to the base, and he was in fact charged with murder because there was no body. But about 10 days later they recovered the body. It was about ten miles downrange, and I won't go into the details, but it was horribly mutilated. Just use your imagination of how bad it could be, and it was worse than that.
 
 [00:29:59] Art Bell:  
 No. In 1957, John, you say there was the prohibition of the word "space" in the media
 
 [00:30:08] John Lear:  
-For about ten months. The media was not allowed to use the word "space" in any of their stories. Why? And that was they were just where they didn't want the public to be thinking or be aware about anything in space. This was before Sputnik had gone up, and they were- You have to understand at that time the government was just petrified about this whole thing with human mutilations and saucers crashing all over the place, and they didn't want the public thinking about the possibility of anything other than terrestrial stuff,
+For about 10 months. The media was not allowed to use the word "space" in any of their stories. Why? And that was they were just where they didn't want the public to be thinking or be aware about anything in space. This was before Sputnik had gone up, and they were- You have to understand at that time the government was just petrified about this whole thing with human mutilations and saucers crashing all over the place, and they didn't want the public thinking about the possibility of anything other than terrestrial stuff,
 
 [00:30:47] Art Bell:  
 John. While we're on the subject of mutilations, Linda Moulton Howe, who does this show with me on Sunday called Dreamland, concentrates a lot on animal mutilations.
@@ -721,7 +721,7 @@ Oh well, and yet that and the guys who tromped around the field in England and a
 Yeah.
 
 [01:07:19] Art Bell:  
-Fifty people can look up in the sky and see a saucer or see a craft, and one stupid story comes along and it blows away all that good. How come? Why is that?
+50 people can look up in the sky and see a saucer or see a craft, and one stupid story comes along and it blows away all that good. How come? Why is that?
 
 [01:07:30] John Lear:  
 Because the disinformation is so firmly in place after forty-six years that there's just no way. It's- they've done a fantastic job with of disinformation.
@@ -852,7 +852,7 @@ Yeah, I was the senior captain with a very large charter company called American
 You're fired, just like that.
 
 [01:17:37] John Lear:  
-I said, "When I look, I said, if it's, you know, I tried not to involve the company at all. I said, how about if I just not give any more lectures, and we take a look at this maybe ninety days down the line, and you can see that, you know, I've been true to my word." And they said, "No, this is it." And so they gave me three months' pay if I would sign a statement that I would never sue them, which I did because I couldn't afford to go very long without a paycheck.
+I said, "When I look, I said, if it's, you know, I tried not to involve the company at all. I said, how about if I just not give any more lectures, and we take a look at this maybe 90 days down the line, and you can see that, you know, I've been true to my word." And they said, "No, this is it." And so they gave me three months' pay if I would sign a statement that I would never sue them, which I did because I couldn't afford to go very long without a paycheck.
 
 [01:18:03] Art Bell:  
 Sure.
@@ -1830,7 +1830,7 @@ I believe some things you said, but I think you might have your units wrong.
 Okay. What? How did I have wrong?
 
 [02:10:51] Caller 17:  
-One thing I don't think if sixty-six people were killed from Delta.
+One thing I don't think if 66 people were killed from Delta.
 
 [02:10:57] John Lear:  
 How many people?

@@ -1520,7 +1520,7 @@ Still, doesn't it slightly give you the heebie-jeebies?
 It does. To be honest with you, Art.
 
 [01:24:15] Art Bell:  
-To be going out and digging. I mean, bones are one thing, but digging up essentially fresh meat from twenty thousand years ago and sending it to a scientist in Massachusetts.
+To be going out and digging. I mean, bones are one thing, but digging up essentially fresh meat from 20,000 years ago and sending it to a scientist in Massachusetts.
 
 [01:24:26] Caller 2 (Chuck):  
 I don't know. Yeah, I do. I do have some mixed feelings, but I think it's fascinating. And I believe in the creator, and I think that it's not going to go any is further than than he'll he'll put a stop to it. I think if it, I don't know, but yeah, we could talk all night. I had I had a real interesting experience. I'll tell you about here. Two weeks ago, well maybe a little longer now. We have a daughter who we adopted. Who she's seven, and this this really shook me up. But we came home from church. It was at night, and I ran across the road to check the mail. My wife was sitting in the van, and she started running. A car came flying by, and I screamed. And something that we couldn't see grabbed her by the neck and jerked her back.
@@ -2384,7 +2384,7 @@ Yeah. First, I was over at my friend's house about two years ago. I was about 15
 Right.
 
 [02:06:37] Caller 11:  
-Okay. Well, he goes to put the flashlight down to tie his shoe. He something I see something kind of paleish, about three feet tall, scamper in front of light, and down this hill. It's eighty degrees, about fifty feet down.
+Okay. Well, he goes to put the flashlight down to tie his shoe. He something I see something kind of paleish, about 3 feet tall, scamper in front of light, and down this hill. It's 80 degrees, about 50 feet down.
 
 [02:06:51] Art Bell:  
 Uh huh.
@@ -2528,7 +2528,7 @@ You know, they talk about ghosts. I got a belief that they're on a mission to ei
 What what what part of Japan were you in?
 
 [02:16:00] Caller 12 (Dave):  
-About fifty miles north of Tokyo.
+About 50 miles north of Tokyo.
 
 [02:16:03] Art Bell:  
 Okay.

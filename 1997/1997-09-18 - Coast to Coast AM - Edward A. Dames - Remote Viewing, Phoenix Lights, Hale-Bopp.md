@@ -476,7 +476,7 @@ Now, for a moment, stop and instead of a searchlight, think of a laser. Two lase
 Okay.
 
 [00:53:38] Edward A. Dames:  
-And the one that's two feet away on the right starts to traverse the laser beam on the left.
+And the one that's 2 feet away on the right starts to traverse the laser beam on the left.
 
 [00:53:45] Art Bell:  
 In other words, the beams cross.

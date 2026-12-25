@@ -83,7 +83,7 @@ First of all, Tom is correct. If those objects seen on that video had been real 
 Oh?
 
 [03:07:51] Richard C. Hoagland:  
-Looking sideways, looking at ninety degrees over Turkey, at the same time that video was being shot by the NASA cameras from the ground.
+Looking sideways, looking at 90 degrees over Turkey, at the same time that video was being shot by the NASA cameras from the ground.
 
 [03:08:01] Art Bell:  
 And?

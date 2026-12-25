@@ -2125,7 +2125,7 @@ That was the Nephilim, was the product. The Nephilim simply means fallen ones.
 Fallen angels mating with our ladies, earth girls.
 
 [02:17:55] Stewart Best:  
-And that is not only found in the scriptures, found in the Book of Enoch, and it's even found in Josephus, who was an ancient historian about two thousand years ago. He writes about it.
+And that is not only found in the scriptures, found in the Book of Enoch, and it's even found in Josephus, who was an ancient historian about 2,000 years ago. He writes about it.
 
 [02:18:05] Art Bell:  
 Next question.

@@ -572,7 +572,7 @@ Wait a minute. Wait a minute. He had a golden what?
 A golden tinge, a spirit being, with kind of a golden tint.
 
 [00:36:21] Art Bell:  
-Any? Oh, okay. So he was seventy feet tall.
+Any? Oh, okay. So he was 70 feet tall.
 
 [00:36:24] Caller 8:  
 Taller than the trees. I figured fifty. His knees.

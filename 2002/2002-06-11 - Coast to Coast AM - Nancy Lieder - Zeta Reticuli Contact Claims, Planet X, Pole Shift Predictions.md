@@ -1166,10 +1166,10 @@ Well, unless they leave the cities. Yeah.
 So you recommend at least a hundred miles inland.
 
 [01:35:11] Nancy Lieder:  
-And two hundred feet up.
+And 200 feet up.
 
 [01:35:12] Art Bell:  
-And at least two hundred feet up.
+And at least 200 feet up.
 
 [01:35:14] Nancy Lieder:  
 And actually, and

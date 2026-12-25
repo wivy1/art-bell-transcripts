@@ -19,7 +19,7 @@ Good evening. A goodish, a ghoulish good evening to you,
 And to you as well, sir.
 
 [00:04:47] Caller 1 (Rex):  
-Yes. This story takes place. Actually, I'm Rex. I'm from Baton Rouge, Louisiana, and this story takes place about ten years ago when I was working as a photo lab assistant in Yosemite National Park, California.
+Yes. This story takes place. Actually, I'm Rex. I'm from Baton Rouge, Louisiana, and this story takes place about 10 years ago when I was working as a photo lab assistant in Yosemite National Park, California.
 
 [00:05:02] Art Bell:  
 Yes, sir.

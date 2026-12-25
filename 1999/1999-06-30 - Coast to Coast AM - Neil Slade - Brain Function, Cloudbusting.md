@@ -811,7 +811,7 @@ About and what that has to do with is channeling the sexual cosmic Kundalini ene
 Yes.
 
 [00:53:47] Neil Slade:  
-And certain yogic exercises, you can focus that energy and change the pathway in your body, and that will change your body's response. And there's a fellow named Mantak Chia, who maybe about ten years ago wrote a book on channeling this sexual energy, both males and females. In 1983, there was a scientist, a researcher at Stanford University, Alan P. Brauer, who did research in behavior modification, and what he was trying to figure out is how people could improve their sex lives. And what he stumbled on as well was methods by which people could intensify and extend the peak pleasure response during intimacy, during sex, and you know, typically, you know, now we know some women. There's a small percentage of women who are able to achieve multiple and extended.
+And certain yogic exercises, you can focus that energy and change the pathway in your body, and that will change your body's response. And there's a fellow named Mantak Chia, who maybe about 10 years ago wrote a book on channeling this sexual energy, both males and females. In 1983, there was a scientist, a researcher at Stanford University, Alan P. Brauer, who did research in behavior modification, and what he was trying to figure out is how people could improve their sex lives. And what he stumbled on as well was methods by which people could intensify and extend the peak pleasure response during intimacy, during sex, and you know, typically, you know, now we know some women. There's a small percentage of women who are able to achieve multiple and extended.
 
 [00:54:57] Art Bell:  
 I've heard of that.

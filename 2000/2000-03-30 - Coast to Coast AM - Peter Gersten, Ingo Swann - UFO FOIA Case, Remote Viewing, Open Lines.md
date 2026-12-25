@@ -2996,7 +2996,7 @@ Yeah, down here in North Carolina.
 What part?
 
 [03:15:54] Caller 11:  
-Lumberton. We're about seventy-five miles from Wilmington, North Carolina.
+Lumberton. We're about 75 miles from Wilmington, North Carolina.
 
 [03:15:58] Art Bell:  
 Oh yes, the ground zero for every storm coming anywhere near.

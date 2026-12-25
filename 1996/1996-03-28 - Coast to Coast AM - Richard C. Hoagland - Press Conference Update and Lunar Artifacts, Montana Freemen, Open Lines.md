@@ -178,7 +178,7 @@ And we weren't there. They, without prompting, then picked up their telephones a
 Yes.
 
 [00:14:13] Richard C. Hoagland:  
-And they recorded the last forty-five minutes. Well, of course, the big question is when are they going to air it, if they ever air it. So we've had a number of people looking at C-SPAN and making calls, and no one over there seemed to know what was going on. So this morning, in my breakfast meeting, which was supposed to be a brief touch and go to kind of thank her for the invitation last night with Sarah McClendon, which turned into a two and a half hour meeting on strategy in her apartment in downtown Washington.
+And they recorded the last 45 minutes. Well, of course, the big question is when are they going to air it, if they ever air it. So we've had a number of people looking at C-SPAN and making calls, and no one over there seemed to know what was going on. So this morning, in my breakfast meeting, which was supposed to be a brief touch and go to kind of thank her for the invitation last night with Sarah McClendon, which turned into a two and a half hour meeting on strategy in her apartment in downtown Washington.
 
 [00:14:41] Art Bell:  
 Sarah's apartment.
@@ -2404,7 +2404,7 @@ No, you'll find me up around thirty eight eighty five.
 Thirty eight eighty five. How often do you get on?
 
 [02:41:55] Art Bell:  
-Well, how does about ten minutes from now sound?
+Well, how does about 10 minutes from now sound?
 
 [02:41:58] Caller 22:  
 That would sound good, but I'm wondering if I can hear you from Leavenworth to.

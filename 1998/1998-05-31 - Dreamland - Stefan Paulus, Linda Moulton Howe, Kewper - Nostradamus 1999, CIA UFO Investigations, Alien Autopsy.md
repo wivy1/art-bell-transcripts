@@ -278,7 +278,7 @@ What the colonel called him was a "grey". He had the large head and bigger eyes,
 About how tall?
 
 [00:22:39] Kewper:  
-About five feet, something like that.
+About 5 feet, something like that.
 
 [00:22:41] Linda Moulton Howe:  
 What was the surface of the skin like in colour and texture?

@@ -680,7 +680,7 @@ Oh, certainly.
 All right. When did man, in your estimation, and/or with the best scientific evidence you have, first walk on the Earth? How how many years ago?
 
 [01:06:00] Carl Edward Baugh:  
-If we're speaking scientifically, not with a preconceived idea in mind, in the past, as I've been on your program before, you know that I was an evolutionist, believed and taught the theory of evolution, but that is absolute speculation. If we go to actual scientific data, we must include the data regarding the decay of Earth's magnetic field. In my opinion, man appeared full blown on planet Earth approximately six thousand years ago, along with all the other systems.
+If we're speaking scientifically, not with a preconceived idea in mind, in the past, as I've been on your program before, you know that I was an evolutionist, believed and taught the theory of evolution, but that is absolute speculation. If we go to actual scientific data, we must include the data regarding the decay of Earth's magnetic field. In my opinion, man appeared full blown on planet Earth approximately 6,000 years ago, along with all the other systems.
 
 [01:06:35] Art Bell:  
 Ah, yeah,
@@ -928,7 +928,7 @@ I believe you because you have really hit a secret, Art, and I'm very serious. T
 How large?
 
 [01:21:59] Carl Edward Baugh:  
-Well, about ten years ago, on a national broadcast, secular broadcast, I heard of a girl in Mozambique who was thirteen years of age, showed up at a mission station to get her inoculations. She was thirteen years of age and was already ten feet four inches tall.
+Well, about ten years ago, on a national broadcast, secular broadcast, I heard of a girl in Mozambique who was thirteen years of age, showed up at a mission station to get her inoculations. She was thirteen years of age and was already 10 feet 4 inches tall.
 
 [01:22:17] Art Bell:  
 Holy smokes!

@@ -215,7 +215,7 @@ Oh, you know, I wish I knew that. I could say that it's some people believe that
 Timeline problems.
 
 [00:24:57] Sean David Morton:  
-Yeah, so many well, so many interpretations of his prophecy. I think that there's a- that there is an overall plan for the ascension of humanity, and that there's a it's almost like a four-year course in college that you can either do it the easy way and take all your classes at the beginning, you know, your freshman and sophomore year, which of course nobody does, or you know wait till your senior year to get everything out of the way and then cram and study for it. The way that I learned how to do this primarily was just had to do with having a natural ability. It seems that magical sort of superhero stories are much more popular. That you know, police scientist Barry Allen was mixing chemicals and was struck by a bolt of lightning and became the Human Flash. You know, it's that's not the way it happened with me. I just had a I had a natural ability that all my life I've been interested in this and I've sought teachers out and people and individuals out to help me hone this ability. And it's been many many many years of study and training and hard work. You know, I had the good fortune of meeting people like you know Dr. Russell Targ about twenty years ago who introduced me to remote viewing. His daughter Elisabeth and I became very good friends.
+Yeah, so many well, so many interpretations of his prophecy. I think that there's a- that there is an overall plan for the ascension of humanity, and that there's a it's almost like a four-year course in college that you can either do it the easy way and take all your classes at the beginning, you know, your freshman and sophomore year, which of course nobody does, or you know wait till your senior year to get everything out of the way and then cram and study for it. The way that I learned how to do this primarily was just had to do with having a natural ability. It seems that magical sort of superhero stories are much more popular. That you know, police scientist Barry Allen was mixing chemicals and was struck by a bolt of lightning and became the Human Flash. You know, it's that's not the way it happened with me. I just had a I had a natural ability that all my life I've been interested in this and I've sought teachers out and people and individuals out to help me hone this ability. And it's been many many many years of study and training and hard work. You know, I had the good fortune of meeting people like you know Dr. Russell Targ about 20 years ago who introduced me to remote viewing. His daughter Elisabeth and I became very good friends.
 
 [00:26:16] Art Bell:  
 In the Bible Belt, Sean, they would want you to say your power comes from God.
@@ -545,7 +545,7 @@ If people want to call the toll free number, which is 888-452-7999.
 So you have it. Have you opened it up to unlimited operators?
 
 [00:52:39] Sean David Morton:  
-Yes. Well, we've got about twenty people standing by, getting ready to take the calls.
+Yes. Well, we've got about 20 people standing by, getting ready to take the calls.
 
 [00:52:43] Art Bell:  
 All right. 888-452-7999.

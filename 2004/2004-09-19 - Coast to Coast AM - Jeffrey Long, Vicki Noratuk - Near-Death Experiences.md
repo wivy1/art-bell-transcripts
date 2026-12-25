@@ -2222,7 +2222,7 @@ Yes, there was actually a very large study out of the Netherlands in which they 
 Right.
 
 [02:48:19] Jeffrey Long:  
-They identified a population of sixty-three people that had near-death experiences. They took their near-death experience accounts several weeks after it occurred, and then they asked them again about a year later, and then they asked them again about their experience seven years later.
+They identified a population of 63 people that had near-death experiences. They took their near-death experience accounts several weeks after it occurred, and then they asked them again about a year later, and then they asked them again about their experience seven years later.
 
 [02:48:33] Art Bell:  
 Yes.

@@ -794,7 +794,7 @@ Right now, the world view is the living have our world, and the other side has t
 Right.
 
 [00:57:54] Dianne Arcangel:  
-And they don't understand what they are because experiencers don't talk about them. It's that cycle. Someone has to break the cycle. That's what we're trying to do. Ninety people joined me in the book, and some wonderful colleagues, Rupert Sheldrake. I'm sure you probably are familiar with Rupert.
+And they don't understand what they are because experiencers don't talk about them. It's that cycle. Someone has to break the cycle. That's what we're trying to do. 90 people joined me in the book, and some wonderful colleagues, Rupert Sheldrake. I'm sure you probably are familiar with Rupert.
 
 [00:58:12] Art Bell:  
 I've interviewed him.

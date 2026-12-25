@@ -527,7 +527,7 @@ Yeah. Well, that's fine.
 And no apologies there. That's fine.
 
 [00:40:26] Art Bell:  
-You believe, do you not, that the Earth? No, wrong. That man was put on Earth six thousand years ago by the creative hand of God that did His work in six days and rested on number seven. Is that right?
+You believe, do you not, that the Earth? No, wrong. That man was put on Earth 6,000 years ago by the creative hand of God that did His work in six days and rested on number seven. Is that right?
 
 [00:40:43] Steve Grohman:  
 Yeah, yes, sir. It's around six thousand. You know, you can't really get precise, but it's

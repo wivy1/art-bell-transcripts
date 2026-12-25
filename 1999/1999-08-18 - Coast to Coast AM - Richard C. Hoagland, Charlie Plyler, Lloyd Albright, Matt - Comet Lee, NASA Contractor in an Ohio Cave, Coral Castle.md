@@ -2915,7 +2915,7 @@ I agree with you.
 It's almost. I mean, another scenario is this was a deliberate wake up call for those who are going to pay attention, and a deniability for those that don't want to follow this trail.
 
 [02:44:43] Caller 7 (Dave):  
-It seems like nobody wants to pay attention to this stuff anymore. Thirty years ago, it was completely different. I think the political
+It seems like nobody wants to pay attention to this stuff anymore. 30 years ago, it was completely different. I think the political
 
 [02:44:50] Richard C. Hoagland:  
 Well, I disagree there, because Roswell died because people said, "Don't touch it." The government said

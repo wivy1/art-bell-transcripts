@@ -74,7 +74,7 @@ And then I was worried because there were some episodes that we did where they r
 Oh yeah,
 
 [00:05:28] Joe Rogan:  
-And anything can happen when you have a bull involved, as we've seen. I don't know if you've paid attention to the running of the bulls. Is the one of the deadliest years ever? They eleven people were killed in the running of the bulls this year.
+And anything can happen when you have a bull involved, as we've seen. I don't know if you've paid attention to the running of the bulls. Is the one of the deadliest years ever? They 11 people were killed in the running of the bulls this year.
 
 [00:05:39] Art Bell:  
 Yeah, I know, but I think that's sort of the Earth evening things out. These people don't belong running in front of bulls anyway.

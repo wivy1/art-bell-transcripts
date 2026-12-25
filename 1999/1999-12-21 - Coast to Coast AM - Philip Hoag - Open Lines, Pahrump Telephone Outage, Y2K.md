@@ -80,7 +80,7 @@ You walk to Smith's?
 I have to.
 
 [00:09:01] Art Bell:  
-Good Lord, woman! That's five miles. That's ten miles a day.
+Good Lord, woman! That's 5 miles. That's 10 miles a day.
 
 [00:09:05] Caller 1:  
 I know that. Well, I don't walk that every day, but I have to take a cab back when I got groceries. But you know, I've been walking it. I'm losing weight. I'm telling you, I'll walk you. You know what?

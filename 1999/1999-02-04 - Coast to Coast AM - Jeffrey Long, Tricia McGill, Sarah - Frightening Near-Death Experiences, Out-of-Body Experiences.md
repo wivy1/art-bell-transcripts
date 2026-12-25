@@ -253,7 +253,7 @@ Oh my God.
 Yes.
 
 [00:24:56] Art Bell:  
-And you got thrown sixty feet with just about everything internally ruptured.
+And you got thrown 60 feet with just about everything internally ruptured.
 
 [00:25:01] Sarah:  
 Oh, it was bad.
@@ -442,7 +442,7 @@ Yes, I do.
 You do. Have you led a reasonably good life? Do you think?
 
 [00:32:01] Sarah:  
-Well, you know, when this happened, which was now ten years ago, it took me that long. As Jeff was saying for him, it took me about ten years before I was really able to talk about this to anybody else.
+Well, you know, when this happened, which was now 10 years ago, it took me that long. As Jeff was saying for him, it took me about ten years before I was really able to talk about this to anybody else.
 
 [00:32:11] Art Bell:  
 Sure, sure.

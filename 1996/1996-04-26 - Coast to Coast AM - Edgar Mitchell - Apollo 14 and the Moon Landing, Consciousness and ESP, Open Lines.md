@@ -1523,7 +1523,7 @@ So it was statistically a significant test.
 So you had arranged, I guess, with somebody on Earth to be receiving, and you were going to four people, and you were going to send a message. What mid-flight?
 
 [01:44:15] Edgar Mitchell:  
-No, I did it four different times. Planned to do it more than that, but I've had time to do it four different times during my rest period. It took about seven minutes each time to organize the standard Zener symbols, in accordance with random numbers selected from a random number table, and copied onto my knee pad, and I organized the symbols according to random orientation of the numbers one, two, three, four, five, and then simply thought about each symbol in turn for fifteen seconds.
+No, I did it four different times. Planned to do it more than that, but I've had time to do it four different times during my rest period. It took about seven minutes each time to organize the standard Zener symbols, in accordance with random numbers selected from a random number table, and copied onto my knee pad, and I organized the symbols according to random orientation of the numbers one, two, three, four, five, and then simply thought about each symbol in turn for 15 seconds.
 
 [01:44:51] Art Bell:  
 And and the result was that it would have been one in three thousand. It could have been

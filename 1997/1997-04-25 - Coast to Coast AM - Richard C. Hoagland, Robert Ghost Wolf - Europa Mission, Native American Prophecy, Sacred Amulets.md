@@ -116,7 +116,7 @@ And given the hyperdimensional model of the physics we figured out, you and I ha
 Okay, we'll talk about that. But Richard, let me ask you this: your irritation to NASA aside, for a moment. It's
 
 [00:20:12] Richard C. Hoagland:  
-Not NASA. Please let's get this straight. There are twenty-eight thousand people, and they're going down rapidly because they're laying them off. Who are straight and true blue and believe in what I believe. Right at the top, a tiny handful of manipulators.
+Not NASA. Please let's get this straight. There are 28,000 people, and they're going down rapidly because they're laying them off. Who are straight and true blue and believe in what I believe. Right at the top, a tiny handful of manipulators.
 
 [00:20:24] Art Bell:  
 All right,

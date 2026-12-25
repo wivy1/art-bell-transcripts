@@ -654,7 +654,7 @@ Yeah, I had a couple of gusts hit me so far. I'm planning to try and stop and ch
 Are you running full or empty?
 
 [00:36:37] Caller 12:  
-I'm full. I got about thirty-four thousand pounds on the truck.
+I'm full. I got about 34,000 pounds on the truck.
 
 [00:36:42] Art Bell:  
 Okay, and you're headed south.

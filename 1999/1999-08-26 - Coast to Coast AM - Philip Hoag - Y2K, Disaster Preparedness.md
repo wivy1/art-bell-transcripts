@@ -658,7 +658,7 @@ But it houses quite a few people.
 Good Lord, Philip. Seven thousand-
 
 [00:49:24] Philip Hoag:  
-It's got ten feet of earth over the roof.
+It's got 10 feet of earth over the roof.
 
 [00:49:27] Art Bell:  
 You've actually done this.

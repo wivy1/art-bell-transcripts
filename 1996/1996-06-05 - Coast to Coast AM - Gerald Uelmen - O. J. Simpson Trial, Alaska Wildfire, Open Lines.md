@@ -47,7 +47,7 @@ And lots of little things like that, that nuances that you just can't pick up fr
 Were you were you surprised at all at the verdict, the speed of the verdict, and then the verdict itself?
 
 [00:06:47] Gerald Uelmen:  
-Well, I certainly anticipated a longer wait for the verdict, but because it's, it was because I thought the jury would be more divided than it actually was. You know, the criticism of the jury for reaching a verdict so fast really misapprehends the purpose of jury deliberation. The jurors don't go into the jury room as as twelve empty vessels waiting to be filled as they shuffle through the the exhibits. They've been thinking about this all along. They sat through ten days of argument and and instructions. And ordinarily, the first thing a jury does when they go into the jury room is take a vote and see how far apart they are, and the deliberations are for jurors to persuade each other. But this jury quickly discovered they they were not far apart at all, and it wouldn't take a lot of persuading to to achieve unanimity.
+Well, I certainly anticipated a longer wait for the verdict, but because it's, it was because I thought the jury would be more divided than it actually was. You know, the criticism of the jury for reaching a verdict so fast really misapprehends the purpose of jury deliberation. The jurors don't go into the jury room as as twelve empty vessels waiting to be filled as they shuffle through the the exhibits. They've been thinking about this all along. They sat through 10 days of argument and and instructions. And ordinarily, the first thing a jury does when they go into the jury room is take a vote and see how far apart they are, and the deliberations are for jurors to persuade each other. But this jury quickly discovered they they were not far apart at all, and it wouldn't take a lot of persuading to to achieve unanimity.
 
 [00:07:44] Art Bell:  
 How do you answer the charges that some jurors were intentionally targeted and eliminated the famous letter, and so forth, that resulted in Judge Ito dismissing a juror who might have held out for conviction?
@@ -2502,7 +2502,7 @@ I just drove through it an hour and forty five minutes ago. Through it, not past
 What can you tell us?
 
 [02:51:35] Caller 39 (Carl):  
-I was on the Parks Highway, and it was burning within fifty feet of the highway on both sides.
+I was on the Parks Highway, and it was burning within 50 feet of the highway on both sides.
 
 [02:51:42] Art Bell:  
 Oh my God.

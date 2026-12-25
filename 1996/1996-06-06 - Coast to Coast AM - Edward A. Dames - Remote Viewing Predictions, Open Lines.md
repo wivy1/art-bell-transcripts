@@ -20,7 +20,7 @@ And this, Art, I thought you might think this is funny. At a local convenience s
 So, all right, I've got one more item here for you concerning the Antichrist. That's right, the Antichrist in Colombia, South America. There have been thousands and thousands of mothers rushing their children to get their children baptized by today. Have you looked at the date? It is 6-6-96, and they think it is the day of the Antichrist. Even women about to give birth described as absolutely terrorized. Interesting. Priests say no, they're just panicking and not misreading the Bible. But you know, what if they're wrong? And by the way, there's a new worldwide web site called the `www.antichrist.com`. Now I have I just heard about it before show time, so I haven't had a chance to visit it yet. Maybe Keith will take a look, and if it's very interesting, maybe they'll put a jump in. Some of you ought to take a look. Let me know if we ought to put a jump in over to this site. Anyway, it's `www.antichrist.com`. I am `www.artbell.com`. That's my webpage, and in a moment, Coast to Coast AM.
 
 [00:19:32] Art Bell:  
-Because of the fact that I've been inundated with requests for a repeat on this, I am going to repeat the nineteen-minute segment done with Major Dames last week. Was it last week? I believe so. So we'll do that at the top of the hour at midnight, and get your recorders ready or whatever because we're not making this available because of its brevity on tape for you to order. So I'm going to replay it for you. It's a case of doing or listening to what all of you are saying. So you will get that segment repeated. I'll issue a warning. It'll scare the hell out of you. And I'll try and give a little bit of. Major Dames is a very interesting man. He was on Nightline. He was involved in the U.S. government remote viewing project. And so, with that and the fact that he's got a company called Psi Tech now, I spoke with him earlier today, and we will do a full blown interview with him, no doubt, sometime next week. Sometime next week, but in the meantime, people were saying, "Well, even if you do it, well, it's not going to be the same thing." So, this was a very frightening segment. We will repeat it for you in about thirty minutes. East of the Rockies, you're on the air. Good morning.
+Because of the fact that I've been inundated with requests for a repeat on this, I am going to repeat the nineteen-minute segment done with Major Dames last week. Was it last week? I believe so. So we'll do that at the top of the hour at midnight, and get your recorders ready or whatever because we're not making this available because of its brevity on tape for you to order. So I'm going to replay it for you. It's a case of doing or listening to what all of you are saying. So you will get that segment repeated. I'll issue a warning. It'll scare the hell out of you. And I'll try and give a little bit of. Major Dames is a very interesting man. He was on Nightline. He was involved in the U.S. government remote viewing project. And so, with that and the fact that he's got a company called Psi Tech now, I spoke with him earlier today, and we will do a full blown interview with him, no doubt, sometime next week. Sometime next week, but in the meantime, people were saying, "Well, even if you do it, well, it's not going to be the same thing." So, this was a very frightening segment. We will repeat it for you in about 30 minutes. East of the Rockies, you're on the air. Good morning.
 
 [00:20:58] Caller 1 (Glenn):  
 Good morning, Art. This is Glenn [unclear: calling] from Jamestown once again.
@@ -107,7 +107,7 @@ Conservative in California, expert in history and politics. You know, when we're
 The blood on his hands. All right, what blood would that be?
 
 [00:23:34] Caller 2 (Rittmeister Gerhard):  
-Well, we can start with Waco. We've got eighty-two people dead there. Then we can move to Somalia, where Bill Clinton had forty-four American servicemen killed.
+Well, we can start with Waco. We've got 82 people dead there. Then we can move to Somalia, where Bill Clinton had forty-four American servicemen killed.
 
 [00:23:44] Art Bell:  
 Wait a minute, Janet Reno said that the buck stopped there.
@@ -620,7 +620,7 @@ God, this is horrible news, and it is a how many team how many people have with 
 It's thirty now.
 
 [00:57:26] Art Bell (recording):  
-Thirty people?
+30 people?
 
 [00:57:26] Edward A. Dames (recording):  
 Yeah, thirty. And these people are trained at standards as good or better than the technical remote viewing team that I employed for the for military operations.
@@ -893,7 +893,7 @@ Because you know, but you can see this just.
 What is the longest day? The twenty first, I believe it.
 
 [01:12:36] Caller 10 (Jeff):  
-Approximately, it's around nineteen hours of daylight that we have.
+Approximately, it's around 19 hours of daylight that we have.
 
 [01:12:40] Art Bell:  
 Right.

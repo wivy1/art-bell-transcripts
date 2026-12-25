@@ -1853,7 +1853,7 @@ Oh, I'm sorry. My name's Corey. I'm calling from Birmingham, Alabama. I was wond
 Good question.
 
 [02:19:37] Joyce Hawkes:  
-I have worked with them, a lot of men earlier on, you know, ten years ago, and I was able to slow the disease down, not to reverse it, but to almost stop the viruses. So that was one part of it with people who were not full blown AIDS. The other part of the work that I did was helping many people cross over. I am not afraid of death, and I am called from time to be with people who are dying.
+I have worked with them, a lot of men earlier on, you know, 10 years ago, and I was able to slow the disease down, not to reverse it, but to almost stop the viruses. So that was one part of it with people who were not full blown AIDS. The other part of the work that I did was helping many people cross over. I am not afraid of death, and I am called from time to be with people who are dying.
 
 [02:20:17] Art Bell:  
 All right, but let's go back to the T cell counts. If somebody has not yet come down with full blown AIDS, and certainly ten years ago, they would measure. If I recall correctly, they'd measure the amount of virus in the blood, right?

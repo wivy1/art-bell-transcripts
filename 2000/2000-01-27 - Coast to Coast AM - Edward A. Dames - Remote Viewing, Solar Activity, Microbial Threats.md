@@ -898,7 +898,7 @@ In fact, I am I am leaving PSI TECH in the next few months. I'm stepping aside. 
 So in other words, you're going to you're going to leave the company that you have formed, PSI TECH. You're going to form a new company and you're going to begin teaching again at the master's level. That means in person, right?
 
 [01:18:14] Edward A. Dames:  
-Yes, I missed the classroom. I've had I founded PSI TECH ten years ago. It's been it's been great. The the public has now been been made aware of what remote viewing is and and training opportunities available to them. But I I want to get back in the classroom with professionals again, Nobel laureates, Rhodes scholars, Pulitzer Prize winners, and and train people in in in specialty areas.
+Yes, I missed the classroom. I've had I founded PSI TECH 10 years ago. It's been it's been great. The the public has now been been made aware of what remote viewing is and and training opportunities available to them. But I I want to get back in the classroom with professionals again, Nobel laureates, Rhodes scholars, Pulitzer Prize winners, and and train people in in in specialty areas.
 
 [01:18:41] Art Bell:  
 Are you going to do this from Hawaii?

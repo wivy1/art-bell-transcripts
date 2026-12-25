@@ -1194,7 +1194,7 @@ All on tape. I mean, right now we finished a three-hour documentary, so people c
 Your measurements are taken how?
 
 [01:39:41] David B. Sereda:  
-The measurements are taken. Okay, first of all, the tether is twelve miles long.
+The measurements are taken. Okay, first of all, the tether is 12 miles long.
 
 [01:39:45] Art Bell:  
 So you've got a reference.

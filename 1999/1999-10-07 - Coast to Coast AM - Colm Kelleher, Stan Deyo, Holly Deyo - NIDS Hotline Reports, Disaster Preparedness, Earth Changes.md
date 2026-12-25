@@ -140,7 +140,7 @@ That's that, and actually, that's how we use it a lot most of the time.
 I see.
 
 [00:13:47] Colm Kelleher:  
-And so this my partner was scanning the area with the night vision binoculars, when suddenly he reported that there was a large object about sixty feet in diameter, located probably less than fifty yards away in the trees.
+And so this my partner was scanning the area with the night vision binoculars, when suddenly he reported that there was a large object about 60 feet in diameter, located probably less than 50 yards away in the trees.
 
 [00:14:07] Art Bell:  
 Yes.

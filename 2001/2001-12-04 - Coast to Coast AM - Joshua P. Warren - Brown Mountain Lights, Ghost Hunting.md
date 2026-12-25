@@ -584,7 +584,7 @@ Yeah. Well, yes and no. My question is, like, let's say, as morbid as it is, you
 Yeah, I'm with you. Sure.
 
 [00:37:18] Caller 5:  
-Would your consciousness notice any difference? Would there be any change in your surroundings, in your reality, in your environment? Would anything change if a million people crossed at the same time, if a hundred people in a plane crashed at the same time and all crossed at the exact same moment,
+Would your consciousness notice any difference? Would there be any change in your surroundings, in your reality, in your environment? Would anything change if a million people crossed at the same time, if 100 people in a plane crashed at the same time and all crossed at the exact same moment,
 
 [00:37:36] Art Bell:  
 Yeah,

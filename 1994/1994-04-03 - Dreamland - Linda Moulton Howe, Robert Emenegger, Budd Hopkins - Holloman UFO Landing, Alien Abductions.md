@@ -1023,7 +1023,7 @@ And then it tracked the ceiling, went over the ceiling, went down her side of th
 Yeah.
 
 [01:17:02] Caller 8 (Simon):  
-And when it got on her back, it pulsated for thirty minutes on her back as she was sleeping on her stomach.
+And when it got on her back, it pulsated for 30 minutes on her back as she was sleeping on her stomach.
 
 [01:17:07] Caller 8 (Simon):  
 And then proceeded off her back onto my chest. Now once it got on my chest, I couldn't scream out no more.
@@ -1652,7 +1652,7 @@ And this is going to sound crazy, but of course everything you're talking about 
 Thanks, Brian.
 
 [01:54:30] Caller 17 (Brian):  
-Yeah, I haven't been listening for about ten minutes, so I don't know what you've been talking about. But about the abductions and the implants.
+Yeah, I haven't been listening for about 10 minutes, so I don't know what you've been talking about. But about the abductions and the implants.
 
 [01:54:37] Art Bell:  
 Yes.

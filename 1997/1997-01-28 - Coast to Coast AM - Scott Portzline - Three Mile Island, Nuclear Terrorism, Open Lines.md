@@ -1525,10 +1525,7 @@ Yeah, I think this is a very serious, very serious danger, and I think Scott is 
 Hello.
 
 [02:14:28] Art Bell:  
-Yes,
-
-[02:14:29] Art Bell:  
-You're on the air.
+Yes, you're on the air.
 
 [02:14:30] Caller 27 (Dorothy):  
 Oh, I want to ask you. I tell you, I that this is Dorothy from Cal real real cityville, California. Yes. And the what I see in this here three mile three mile island and the nuclear centers, they have to demand the people enforce to any action done, all state by state, or just just a humongous amount of people. If we started with all your listeners, then that would that would be the first step in getting action.
@@ -1825,13 +1822,10 @@ Price. I'll go, sir. I'll go further than that with you. Listen on the air. In a
 Right.
 
 [02:31:46] Art Bell:  
-West of the Rockies,
-
-[02:31:47] Art Bell:  
-You're on the air. Hello. Hi,
+West of the Rockies, you're on the air. Hello.
 
 [02:31:48] Caller 34 (Sam):  
-Art.
+Hi, Art.
 
 Hello. Hi, this is Sam from Hawaii again. Yes. I talked to you yesterday. Yes, Sam.
 

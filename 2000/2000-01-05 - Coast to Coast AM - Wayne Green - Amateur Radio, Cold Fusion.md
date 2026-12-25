@@ -1538,7 +1538,7 @@ Aren't they getting a little oversensitive at the airlines? I mean,
 oh yes.
 
 [01:52:12] Art Bell:  
-I mean it's ridiculous. You, it's so much fun. I'll tell you, at thirty-one thousand feet on two meters, man, you can talk states and states and states away. We had a blast.
+I mean it's ridiculous. You, it's so much fun. I'll tell you, at 31,000 feet on two meters, man, you can talk states and states and states away. We had a blast.
 
 [01:52:24] Wayne Green:  
 I know. I've done it a lot of times.

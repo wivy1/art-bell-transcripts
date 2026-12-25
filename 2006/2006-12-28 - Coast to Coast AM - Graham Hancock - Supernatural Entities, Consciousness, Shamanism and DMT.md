@@ -247,7 +247,7 @@ Hi, Art. It's nice to hear your voice. This is Bruce from warm Jersey City, New 
 Warm.
 
 [00:33:47] Caller 7 (Bruce):  
-Very warm. Sixty degrees today, I think.
+Very warm. 60 degrees today, I think.
 
 [00:33:49] Art Bell:  
 What are you doing with sixty degrees at this time of the year in New Jersey?

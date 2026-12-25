@@ -1968,7 +1968,7 @@ Below zero?
 Below zero.
 
 [01:44:16] Art Bell:  
-Below zero. Forty-five degrees below zero.
+Below zero. 45 degrees below zero.
 
 [01:44:19] Caller 6 (Tina):  
 Yeah.
@@ -2895,7 +2895,7 @@ A waterbed.
 Oh, waterbed.
 
 [02:26:18] Lia Marie Danks:  
-Holds about four hundred gallons.
+Holds about 400 gallons.
 
 [02:26:20] Caller 14 (Cindy):  
 Well, what would you have to put in there to?

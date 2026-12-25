@@ -688,7 +688,7 @@ So as far as you know, the FBI wasn't onto this guy until you put them onto this
 That is correct. As far as I know, that's how we were led to believe.
 
 [00:55:13] Art Bell:  
-And again, when you went to the FBI and you said, "All right, we've got all this stuff, we've got the story," and you were feeding them information and had been, and but you come to them at some point and say, "We want to run the story, or we're going to run the story." You've got a problem with it. They call you back twenty minutes later and say, "No, go ahead and run it."
+And again, when you went to the FBI and you said, "All right, we've got all this stuff, we've got the story," and you were feeding them information and had been, and but you come to them at some point and say, "We want to run the story, or we're going to run the story." You've got a problem with it. They call you back 20 minutes later and say, "No, go ahead and run it."
 
 [00:55:29] Mike:  
 Correct. And they were also asked at that time if - look, are we on the wrong track? Because we don't, you know, we don't want to wrongly accuse or initiate a federal investigation on an individual if we're on the wrong track.
@@ -996,7 +996,7 @@ Absolutely. We have not confirmed rank. We, we do not know. We don't know exactl
 [01:12:34] Art Bell:  
 Well, Mike, there have been a lot of people who have been after me with the same kind of rhetoric that this man just came after you with. That were, you know, fire in a theater. This is a big hoax. You heard Rebecca's fax, and I've been holding onto this story like red meat and pursuing it. And again, I want to thank you for coming on the air and verifying so many aspects of it.
 
-Let me try this question, Mike. What is your opinion of the bomb, of the bomb or bombs theories? In other words, two blasts ten seconds apart, Bob from Roswell, New Mexico. Have you touched on that aspect of it at all?
+Let me try this question, Mike. What is your opinion of the bomb, of the bomb or bombs theories? In other words, two blasts 10 seconds apart, Bob from Roswell, New Mexico. Have you touched on that aspect of it at all?
 
 [01:13:14] Mike:  
 To be honest with you, Art, I I haven't even wanted to go that aspect, for this simple reason: we're we're not doing the investigation to find out you know the the details of it. We're just wanting to you know there is a missing at least you know it was reported the FBI's reported their latest report was they're looking for three to five individuals is what they last reported here in Oklahoma City, and you know one of them being this John Doe No. 2, which you know that's that's the only track we're going on, Art. We're not going anywhere else.

@@ -875,7 +875,7 @@ Right,
 And the today's today's situation.
 
 [01:37:22] Hugh Ross:  
-Yeah, we've written about that in a book called The Genesis Question, has just come out a few months ago and addresses these subjects. our position is that the nephilim were here; they're not here now. I mean, there are some Christians running around making the claim that the nephilim have returned. We're highly skeptical of that claim. There's no evidence. There's certainly no biblical support for that. What you find in the pages of the Bible is that the last of these nephilim disappeared at the hand of David's mighty men. So once you get past David's mighty men three thousand years ago, we no longer see the nephilim on the face of the earth.
+Yeah, we've written about that in a book called The Genesis Question, has just come out a few months ago and addresses these subjects. our position is that the nephilim were here; they're not here now. I mean, there are some Christians running around making the claim that the nephilim have returned. We're highly skeptical of that claim. There's no evidence. There's certainly no biblical support for that. What you find in the pages of the Bible is that the last of these nephilim disappeared at the hand of David's mighty men. So once you get past David's mighty men 3,000 years ago, we no longer see the nephilim on the face of the earth.
 
 [01:38:03] Caller 3:  
 You would say that you wouldn't give any credence to to the the the flood of reports of of abductions, the the sightings, et cetera, to to possibly think that he's using the same old methods, the same ships that he that Gabriel came down with.

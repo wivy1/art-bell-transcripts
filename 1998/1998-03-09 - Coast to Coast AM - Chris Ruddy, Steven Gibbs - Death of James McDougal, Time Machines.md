@@ -593,7 +593,7 @@ Witness well is the or oh, you know, in order to do a broadcast treatment. Let's
 Oh no
 
 [00:43:21] Steven Gibbs:  
-No, no, person that needs to be treated lives, you know, like six miles away.
+No, no, person that needs to be treated lives, you know, like 6 miles away.
 
 [00:43:25] Art Bell:  
 Oh, this is for health reasons.

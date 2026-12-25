@@ -882,7 +882,7 @@ The very largest that you might find, well-known places like Jericho and Çatalh
 Exactly.
 
 [01:32:53] Graham Hancock:  
-And it's difficult to imagine a city or cities of these sizes being established without a solid agricultural base to feed them. However, nine thousand years ago, agriculture is supposed to have been only just beginning, just beginning, not have got to the stage where it could support large cities. Far from that, thousands of years away from that. So there we have another mystery, and I think it's possible that the answers to all of these mysteries are on the 10 million square miles of land that was submerged by rising sea levels around the world at the end of the ice age. That's an area bigger than South America and North America as far as the Canadian border added together.
+And it's difficult to imagine a city or cities of these sizes being established without a solid agricultural base to feed them. However, 9,000 years ago, agriculture is supposed to have been only just beginning, just beginning, not have got to the stage where it could support large cities. Far from that, thousands of years away from that. So there we have another mystery, and I think it's possible that the answers to all of these mysteries are on the 10 million square miles of land that was submerged by rising sea levels around the world at the end of the ice age. That's an area bigger than South America and North America as far as the Canadian border added together.
 
 [01:33:33] Art Bell:  
 Well, there are many people like myself who wonder about the following, Graham. We may not have time for a good answer here, but if there are really all these undersea cities about the world, then the U.S. government with its submarines, the Russian government with its submarines, should know about these things, shouldn't they?
@@ -1583,7 +1583,7 @@ Anyway, for Graham, yeah, you know, we're about what eleven thousand years past 
 Well, it carried on until about seven thousand years ago. But if you were looking for a central focus of it, that would be roughly between fourteen and eleven thousand years ago.
 
 [02:41:46] Caller 20 (Jack):  
-Yeah. Okay. Well, anyway, the thing is, I sit at sixty-five feet above. I'm on the on an inlet bay, is where I'm at. Anyway, I'm sixty-five feet above the bay. Anyway, but I was looking at this. They talk about if Antarctica melted off, that we'd have a rise of three hundred feet. Well, we've already risen what a hundred and fifty feet, have we not?
+Yeah. Okay. Well, anyway, the thing is, I sit at 65 feet above. I'm on the on an inlet bay, is where I'm at. Anyway, I'm 65 feet above the bay. Anyway, but I was looking at this. They talk about if Antarctica melted off, that we'd have a rise of 300 feet. Well, we've already risen what a hundred and fifty feet, have we not?
 
 [02:42:09] Graham Hancock:  
 Since the end of the ice age-

@@ -189,7 +189,7 @@ Absolutely, it reminds me like when the Dahmer thing was going on.
 Yeah,
 
 [00:33:15] Caller 3 (Eric):  
-There was some guy going around saying Dahmer was a racist. I mean, the guy what he ate like seventeen people, and they're worried about that he was a racist.
+There was some guy going around saying Dahmer was a racist. I mean, the guy what he ate like 17 people, and they're worried about that he was a racist.
 
 [00:33:22] Art Bell:  
 Yeah.

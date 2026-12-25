@@ -1846,7 +1846,7 @@ On Sunday morning, about 5 a.m., and this was on the 4th of August, 2002. So we'
 Yes.
 
 [02:18:02] Peter Davenport:  
-It is reported that one of his boots was found tangled in the top of a tree, perhaps sixty feet off the ground or so.
+It is reported that one of his boots was found tangled in the top of a tree, perhaps 60 feet off the ground or so.
 
 [02:18:11] Art Bell:  
 Really?

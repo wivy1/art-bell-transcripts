@@ -2023,7 +2023,7 @@ No, they don't, huh?
 So what's going on up there besides rain?
 
 [01:50:30] Caller 19 (Angela):  
-Not much. It's snowing a little bit. It snowed about three inches last night.
+Not much. It's snowing a little bit. It snowed about 3 inches last night.
 
 [01:50:36] Art Bell:  
 Really?

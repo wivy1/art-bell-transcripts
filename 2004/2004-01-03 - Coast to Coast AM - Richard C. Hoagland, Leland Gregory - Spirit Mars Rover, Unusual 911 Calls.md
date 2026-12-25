@@ -1853,7 +1853,7 @@ And the cops would have said, "Okay, move on." He said, "Sure, go ahead."
 Yeah.
 
 [01:19:47] Leland Gregory:  
-So I gave him the keys. They opened the car, opened the trunk, fifteen pounds of marijuana.
+So I gave him the keys. They opened the car, opened the trunk, 15 pounds of marijuana.
 
 [01:19:52] Art Bell:  
 Fifteen pounds.

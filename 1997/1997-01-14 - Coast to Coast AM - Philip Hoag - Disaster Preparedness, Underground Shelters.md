@@ -1307,7 +1307,7 @@ Oh, hi. Great show as usual.
 Thank you.
 
 [01:47:09] Caller 9 (Kathy):  
-My name is Kathy. I'm calling from Chicago, the western suburbs, about five miles from O'Hare Airport.
+My name is Kathy. I'm calling from Chicago, the western suburbs, about 5 miles from O'Hare Airport.
 
 [01:47:16] Art Bell:  
 All right.

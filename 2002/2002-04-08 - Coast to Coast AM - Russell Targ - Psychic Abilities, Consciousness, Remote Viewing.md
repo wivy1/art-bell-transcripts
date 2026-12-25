@@ -731,7 +731,7 @@ And they called me in astonishment.
 I appreciate the report, but I'm not astonished. That's an incredible report, but I'm not astonished. I've just seen this happen too many times. I know it's real, doctor. It's as real as tangible as this desk in front of me and everything else. I've the threshold for this was passed a long time ago, so I'm really pleased to hear it, but I'm not astonished. It's just it's a fact. This thing we're talking about is real.
 
 [01:13:18] Russell Targ:  
-Jane and I got together when I was diagnosed with cancer ten years ago. They were getting ready to do chemotherapy, and my friendly HMO rolled me out on a gurney cart, delivered me to this healer that I knew slightly, and asked her if she would help me get ready for chemotherapy.
+Jane and I got together when I was diagnosed with cancer 10 years ago. They were getting ready to do chemotherapy, and my friendly HMO rolled me out on a gurney cart, delivered me to this healer that I knew slightly, and asked her if she would help me get ready for chemotherapy.
 
 [01:13:39] Art Bell:  
 And

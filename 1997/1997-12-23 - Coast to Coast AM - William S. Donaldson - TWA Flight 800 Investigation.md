@@ -290,7 +290,7 @@ Normally in flight, and this you see in the data that the airplane that in that 
 Right.
 
 [00:34:39] William S. Donaldson:  
-All of a sudden, when this overpressure wave hits, it goes from three degrees to 106 degrees.
+All of a sudden, when this overpressure wave hits, it goes from 3 degrees to 106 degrees.
 
 [00:34:45] Art Bell:  
 My God.

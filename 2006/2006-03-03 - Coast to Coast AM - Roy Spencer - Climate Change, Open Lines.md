@@ -1405,7 +1405,7 @@ Wilson, I I'm an amateur meteorologist, and I've been studying a lot of theories
 Yes.
 
 [01:49:10] Caller 10 (Jeffrey):  
-Same effect. We are going to go into a next a very cooling cycle. Here in the South, we've had very unusual, very unusual winter. We've had a roller coaster winter effect. The one several days at seventy degrees, then we get dropped down to about twenty degrees,
+Same effect. We are going to go into a next a very cooling cycle. Here in the South, we've had very unusual, very unusual winter. We've had a roller coaster winter effect. The one several days at 70 degrees, then we get dropped down to about 20 degrees,
 
 [01:49:29] Art Bell:  
 Right?

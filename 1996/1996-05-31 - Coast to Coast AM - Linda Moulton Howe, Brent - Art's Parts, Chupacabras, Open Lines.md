@@ -1683,7 +1683,7 @@ I don't know how many people know this, but Bo Gritz was the first negotiator th
 That's right.
 
 [02:32:57] Caller 24:  
-And before I mention this, there's at least eleven people there. Two of them children who are not currently charged with a single crime. Three more people there. Their crime is not having a license tag on a 1984 Ford pickup. What I would like to point out,
+And before I mention this, there's at least 11 people there. Two of them children who are not currently charged with a single crime. Three more people there. Their crime is not having a license tag on a 1984 Ford pickup. What I would like to point out,
 
 [02:33:23] Art Bell:  
 And then there are some people accused of very serious crimes.
@@ -2216,7 +2216,7 @@ Well, I'm not, Artie. Just because I don't think it's based and grounded in good
 People people complain. People people come. No, there's no disagreement. People complained that the science that said there was a depletion was no good science, and now the science is saying that there is a stabilization, and you're saying it's no good science.
 
 [03:00:27] Caller 36 (Mike):  
-Well, it still isn't. I think it's a good thing. Okay, I'm not saying that. I I, other than getting a you know, who wants to get suntan in ten minutes? You know, when you go outside, right? Obviously, it's. shoot. Can I? I'll bring up something else too, if you don't object to this. There's one other thing, and this is the way it was sold to us as air conditioning and refrigeration mechanics. Fellas came around from various companies and said, "Look, this is an opportunity for you guys to make a lot of money here." You know, I don't know if you want to air this, but I mean, it's the truth. You know, you guys shouldn't look at this as a negative thing. We don't like the stuff, Art. Frankly, a lot of us guys just hate this stuff. The the new refrigerants that are out there, there's a lot of problems with them, and that's the truth. The toxicity kind of thing is still up in the air. You know, as far as their effect on us, and the oils that we've got to work with are a nightmare, and we've just got a lot of problems with this stuff.
+Well, it still isn't. I think it's a good thing. Okay, I'm not saying that. I I, other than getting a you know, who wants to get suntan in 10 minutes? You know, when you go outside, right? Obviously, it's. shoot. Can I? I'll bring up something else too, if you don't object to this. There's one other thing, and this is the way it was sold to us as air conditioning and refrigeration mechanics. Fellas came around from various companies and said, "Look, this is an opportunity for you guys to make a lot of money here." You know, I don't know if you want to air this, but I mean, it's the truth. You know, you guys shouldn't look at this as a negative thing. We don't like the stuff, Art. Frankly, a lot of us guys just hate this stuff. The the new refrigerants that are out there, there's a lot of problems with them, and that's the truth. The toxicity kind of thing is still up in the air. You know, as far as their effect on us, and the oils that we've got to work with are a nightmare, and we've just got a lot of problems with this stuff.
 
 [03:01:28] Art Bell:  
 All right, sir. Well, I appreciate the call. I've heard that from others. Somebody on AOL is telling me that Tamlyn Tomita is it. Her credits include the Joy Luck Club. I saw that. That was actually, you know, a chick's movie, but it was good, including Picture Bride and the pilot for Babylon 5. And then she quit. So there's somebody on AOL with information requested a few moments ago. First time caller line, you're on the air.
@@ -2297,7 +2297,10 @@ Well, with the way I mean, the way all of us can come together and talk on this 
 You know, with talk. It sure could, and all they've got to do is come out, and they'll have their opportunity.
 
 [03:05:50] Caller 38:  
-Yeah,
+Yeah.
+
+[03:05:51] Art Bell:  
+Hmm.
 
 [03:05:51] Caller 38:  
 I think they're scared.

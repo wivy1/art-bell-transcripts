@@ -716,10 +716,10 @@ And one thing really got me, the dirt was blowing in, and I got a brand new home
 That's right.
 
 [00:44:03] Caller 13:  
-Ten feet inside the room.
+10 feet inside the room.
 
 [00:44:05] Art Bell:  
-Ten feet inside.
+10 feet inside.
 
 [00:44:06] Caller 13:  
 Mhm.

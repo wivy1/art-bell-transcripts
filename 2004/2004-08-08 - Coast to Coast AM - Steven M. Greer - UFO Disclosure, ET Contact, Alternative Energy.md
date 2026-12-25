@@ -242,7 +242,7 @@ Boy, that's closer than mine. Fifty feet.
 Yeah.
 
 [00:16:10] Art Bell:  
-What exactly were you seeing at fifty feet?
+What exactly were you seeing at 50 feet?
 
 [00:16:13] Caller 3 (Carl):  
 It was a white light, a round orb of light, unlike any light that you've ever seen.
@@ -929,7 +929,7 @@ Yeah,
 All right, that'll do.
 
 [00:39:10] Caller 11 (Randy):  
-The smoking gun. I was up in Missouri last year, and I saw a winged aircraft with no windows and no tail fins, and it was flying about, oh, I'd say about thirty feet off the ground, and doing about seventy miles an hour at the tops.
+The smoking gun. I was up in Missouri last year, and I saw a winged aircraft with no windows and no tail fins, and it was flying about, oh, I'd say about 30 feet off the ground, and doing about 70 miles an hour at the tops.
 
 [00:39:29] Art Bell:  
 When you say winged, that brings to mind more of a bird than a plane.

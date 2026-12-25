@@ -334,7 +334,7 @@ Can I ask you a question?
 Sure.
 
 [00:40:08] Art Bell:  
-It is the second important point. You said the Earth is two degrees of the photograph.
+It is the second important point. You said the Earth is 2 degrees of the photograph.
 
 [00:40:16] Richard C. Hoagland:  
 Yep.

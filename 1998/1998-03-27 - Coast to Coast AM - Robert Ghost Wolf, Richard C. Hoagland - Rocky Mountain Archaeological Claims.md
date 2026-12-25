@@ -691,7 +691,7 @@ Okay, you have to understand that I'm standing on the side of a mountain, or if 
 A hundred feet high.
 
 [01:18:44] Robert Ghost Wolf:  
-It is sixty feet wide.
+It is 60 feet wide.
 
 [01:18:53] Art Bell:  
 God, that's got to be. I don't know what the dimensions of the Sphinx in Egypt are, but it's close.

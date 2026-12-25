@@ -446,7 +446,7 @@ The first thing you have to do is become a mechanical hummingbird, which means y
 Okay, so how did you get that? How did you finally get the breakthrough point where you had enough engine to build it?
 
 [00:56:46] Paul Moller:  
-Well, we developed this engine over many years. We've been in the engine business longer, actually, than I've really been in the aircraft construction business. We started that forty years ago, and we've had a continuous engine development program since then. We've also acquired most of the Wankel engine technology that was ever developed in America, including the production equipment, so we've been fortunate enough to put ourselves in a position to produce these particular very small engines, not much bigger than something you can hold. Certainly, you can hold it with your two hands. 160 horsepower engine.
+Well, we developed this engine over many years. We've been in the engine business longer, actually, than I've really been in the aircraft construction business. We started that 40 years ago, and we've had a continuous engine development program since then. We've also acquired most of the Wankel engine technology that was ever developed in America, including the production equipment, so we've been fortunate enough to put ourselves in a position to produce these particular very small engines, not much bigger than something you can hold. Certainly, you can hold it with your two hands. 160 horsepower engine.
 
 [00:57:17] Art Bell:  
 So then you're saying the Wankel engine was the answer?

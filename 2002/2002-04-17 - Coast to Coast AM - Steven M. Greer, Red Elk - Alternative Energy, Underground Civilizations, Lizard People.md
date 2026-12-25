@@ -2312,7 +2312,7 @@ I'd like to say the mirror. I'd like to ask him about the mirror. I've been usin
 With a mirror.
 
 [03:48:52] Caller 7 (Walter):  
-Yeah, I was studying guitar in the mirror about ten years ago, and I was looking off to the side of the mirror as I was doing it, and I started seeing really weird, evil type things coming in.
+Yeah, I was studying guitar in the mirror about 10 years ago, and I was looking off to the side of the mirror as I was doing it, and I started seeing really weird, evil type things coming in.
 
 [03:49:04] Art Bell:  
 Well, I'll tell you, we're headed for one whale of a show on this subject.

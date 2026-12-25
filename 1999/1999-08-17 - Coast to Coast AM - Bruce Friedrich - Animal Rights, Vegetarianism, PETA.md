@@ -1231,7 +1231,7 @@ I went vegetarian first.
 I think it would kill me.
 
 [01:20:19] Bruce Friedrich:  
-I think you would be surprised. I went vegetarian more than twelve years ago, and I'm still kicking.
+I think you would be surprised. I went vegetarian more than 12 years ago, and I'm still kicking.
 
 [01:20:24] Art Bell:  
 If I wasn't surprised and died, then I wouldn't be here to complain to you, would I?
@@ -3406,7 +3406,7 @@ the belly. Yes.
 I mean,
 
 [03:13:43] Art Bell:  
-surely there's probably twenty pounds worth of burgers down there somewhere. I'm sure.
+surely there's probably 20 pounds worth of burgers down there somewhere. I'm sure.
 
 [03:13:49] Caller 19:  
 You know what I'm sending you for Christmas?

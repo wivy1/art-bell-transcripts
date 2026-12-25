@@ -14,7 +14,7 @@ I'm Art Bell and we're going to have a bit of a change up this evening. Linda Mo
 
 In the meantime, with us this evening is Sean David Morton, a very popular guest on the program, and it's been some time since Sean has been here. Just in a brief bio sketch, he's got a BA in political science, sixteen units shy, I guess, of a degree in organic chemistry as well. A Bachelor of Fine Arts in drama. Attended the London Academy of Music and Dramatic Arts for an advanced degree in drama. The British University of Cairo in Egypt spent a year studying Arabic, Egyptology, and Middle Eastern political science. A postdoctorate degree in theology, lived in a Tibetan monastery at the foot of Mount Everest for seven months, studied Buddhism, and has a fairly extensive television and, of course, here in other locations, radio background.
 
-So that's Sean David Morton, and Sean will comment in areas, for example, things connected to UFOs. Sean has done for some time predictions, of which his record looks pretty good. The Northwood- Northridge quake epicenter magnitude date missed by ten days, the Malibu fires, the flooding in Texas and Georgia, the election of Bill Clinton by the exact percent, the re-entry of Ross Perot into the presidential race, the 1989 San Francisco quake and the 1992 Landers 7.6 quake. So that's not at all a bad record.
+So that's Sean David Morton, and Sean will comment in areas, for example, things connected to UFOs. Sean has done for some time predictions, of which his record looks pretty good. The Northwood- Northridge quake epicenter magnitude date missed by 10 days, the Malibu fires, the flooding in Texas and Georgia, the election of Bill Clinton by the exact percent, the re-entry of Ross Perot into the presidential race, the 1989 San Francisco quake and the 1992 Landers 7.6 quake. So that's not at all a bad record.
 
 And in just a moment, Sean David Morton, psychic collaboration for these predictions or not? But he's talked about a nine-point earthquake in Southern California. He's talked about a nine-point earthquake along the New Madrid fault in the center of the country. And I guess I'd just like to ask: Are you getting any of those vibes?
 
@@ -180,7 +180,7 @@ Yes.
 How are you doing?
 
 [00:20:52] Sean David Morton:  
-Pretty darn good, actually. I mean, let me see, to give you an example, the Northridge quake, the infamous October issue of the newsletter predicted the Malibu fires, the Northridge quake missed it by ten days. I predicted that the quake would happen between the 23rd of December and the 7th of January, and it was actually the 17th.
+Pretty darn good, actually. I mean, let me see, to give you an example, the Northridge quake, the infamous October issue of the newsletter predicted the Malibu fires, the Northridge quake missed it by 10 days. I predicted that the quake would happen between the 23rd of December and the 7th of January, and it was actually the 17th.
 
 To give you an idea of a miss, I had predicted that I thought that there was going to be a 6.6 quake in Lander, specifically on the 19th of November, and instead the quake was only a 4.7, but it was still a substantial quake on the exact date in the exact location. And I've had some spectacular hits. As far as misses go, I try to be very very specific in my predictions. The visions are usually I would say 95% correct. Sometimes my interpretations of the visions, however, leave something to be desired.
 
@@ -196,7 +196,7 @@ All right. What form does it take? You've got to draw. This is radio, so you've 
 [00:22:08] Sean David Morton:  
 Well, I'll be drawn when I'm doing specific geological predictions. I'll be drawn to a particular area of a map where I'll feel energy coming over the map and run my hands over the map to the point of where I feel energy coming out of it. Then I'll meditate on that very specific point of the map, and I will then get feelings in my body, specifically as far as maybe earthquakes or hurricane wind, rains, floods, which is how I predicted the flooding in Texas, and when it comes to political predictions as well, I begin to get names, I begin to get sometimes letters and numbers from the predictions.
 
-Just recently in the newsletter, I was talking about the first ten days of December were going to be a very dark time around Washington D.C., and then I specifically was seeing death at the White House, and my interpretation of that was that someone was going to do something to Bill Clinton, and instead there was a man shot on the sidewalk right in front of the White House. So that gives you an idea of how sometimes the visions themselves are correct. It's my interpretations of them sometimes that are a bit off. So we actually had the death at the White House the first ten days of December. It wasn't the person that I expected it to be. However, it was a person who, of course, was shot down by a security guard who was wielding a knife directly in front of the White House.
+Just recently in the newsletter, I was talking about the first 10 days of December were going to be a very dark time around Washington D.C., and then I specifically was seeing death at the White House, and my interpretation of that was that someone was going to do something to Bill Clinton, and instead there was a man shot on the sidewalk right in front of the White House. So that gives you an idea of how sometimes the visions themselves are correct. It's my interpretations of them sometimes that are a bit off. So we actually had the death at the White House the first 10 days of December. It wasn't the person that I expected it to be. However, it was a person who, of course, was shot down by a security guard who was wielding a knife directly in front of the White House.
 
 [00:23:32] Art Bell:  
 How do you try and perfect the process of interpreting what it is that you see?
@@ -534,7 +534,7 @@ Are you fairly sure of those numbers? One out of five?
 [00:54:17] Sean David Morton:  
 That's I'm quoting this government source, and he said two things. He said, well, he said a number of things. One, the currency exchange will occur where the money will be called in. That there'll be a new form of currency where you will use red. They'll have a laser design on them, and you'll use red $100 bills outside of the United States specifically. That the currency that was being generated by the Iranians was specifically used for the World Trade Center bombing, and that there were a number of terrorist actions planned across the United States, many of which the NSA has in fact stopped, and you've never heard about.
 
-To answer a second question, this is another prediction I have: the Mexican economy in freefall. You will see by June the removal of President Zedillo. You will see massive riots in Mexico. The bailout that we're that Clinton is trying to do right now, I believe, is going to be stopped. He's already been sued for it, which puts it on hold for thirty days. The $20 billion, where he's raiding the Federal Reserve Bank to flush out Mexico.
+To answer a second question, this is another prediction I have: the Mexican economy in freefall. You will see by June the removal of President Zedillo. You will see massive riots in Mexico. The bailout that we're that Clinton is trying to do right now, I believe, is going to be stopped. He's already been sued for it, which puts it on hold for 30 days. The $20 billion, where he's raiding the Federal Reserve Bank to flush out Mexico.
 
 [00:55:14] Art Bell:  
 All right.
@@ -1088,7 +1088,7 @@ Okay, that's what you've done in the real world, but what he asked was, have you
 Oh, the visions of it. I thought he was talking about personal experience. One of the major visions that I've had about these, and this is very very far off in the future because it comes about the year 2034 was, and this is going to be wild. These are projections that I've had, visions that I've had.
 
 [01:34:33] Art Bell:  
-All right, give it to us quickly. About thirty seconds.
+All right, give it to us quickly. About 30 seconds.
 
 [01:34:35] Sean David Morton:  
 Specifically, what happens is that there is a one particular day in which there's chaos on the planet, where the planet has been knocked off its axis specifically by being struck by a meteor, and that all of the various ships and UFOs and motherships and what have you appear for one day, and it's called the day of appearance, and it's the day in which all of the calendars, in fact, start over, and we are finally shown that the lights go up in the audience, and this silly passion play that we've been playing on the stage that we call Earth, finally we see that we have an audience out there watching us, judging our actions and not being very pleased with what's going on.

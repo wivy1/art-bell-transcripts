@@ -236,7 +236,7 @@ That's true. Now, the thing is, with the Maya calendar and its prophecy of a tra
 Okay, galactic alignments.
 
 [00:28:19] John Major Jenkins:  
-Yeah, that's just a way of identifying the fact. It's an astronomical fact that the solstice sun is aligning with the galaxy, and now that's an astronomical fact. And you know, through my research into this question, it seems strange to me that it was overlooked as being in any way important by astronomers. But the interesting thing to consider, and this is an interesting thing to look at, is that the Maya, as you pointed out, had created this calendar two thousand years ago, and they created a mythology to go with it. And in that mythology, they were saying that the time that we currently live in would be a time of great transformation. Well, look around us. Sure enough, it is.
+Yeah, that's just a way of identifying the fact. It's an astronomical fact that the solstice sun is aligning with the galaxy, and now that's an astronomical fact. And you know, through my research into this question, it seems strange to me that it was overlooked as being in any way important by astronomers. But the interesting thing to consider, and this is an interesting thing to look at, is that the Maya, as you pointed out, had created this calendar 2,000 years ago, and they created a mythology to go with it. And in that mythology, they were saying that the time that we currently live in would be a time of great transformation. Well, look around us. Sure enough, it is.
 
 [00:29:08] Art Bell:  
 Yes.

@@ -92,7 +92,7 @@ Ah, a UFO type object. You know, the typical a
 Glowing disc.
 
 [00:04:07] Mike Rogers:  
-Yeah, glowing disc, large glowing disc, about twenty feet off the ground.
+Yeah, glowing disc, large glowing disc, about 20 feet off the ground.
 
 [00:04:10] Art Bell:  
 About twenty feet off the ground. How big would you say it was?

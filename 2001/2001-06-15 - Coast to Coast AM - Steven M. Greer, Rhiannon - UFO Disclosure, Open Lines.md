@@ -842,7 +842,7 @@ I've got the book just about done.
 What are you going to?
 
 [01:37:41] Caller 4 (Roy):  
-Got over thirty people.
+Got over 30 people.
 
 [01:37:42] Art Bell:  
 Okay. What are you going to? What are you going to call it?

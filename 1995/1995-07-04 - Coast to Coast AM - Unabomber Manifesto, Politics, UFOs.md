@@ -1434,7 +1434,7 @@ I think that's true.
 And so, I just I don't feature it as causing the social problems that we have. I really don't think it is.
 
 [02:13:42] Caller 20:  
-I can make the case in thirty seconds for why I think it is involved with that.
+I can make the case in 30 seconds for why I think it is involved with that.
 
 [02:13:46] Art Bell:  
 All right, all right.
@@ -2804,7 +2804,7 @@ No, no, no, thank you.
 Other than Ghost, you know, you know,
 
 [03:49:14] Art Bell:  
-You know, if there were a hundred people in a room, not a one of them would agree on anything. I'm convinced of it. It wouldn't matter what I called my cat. If I let's say that I called it what the the lady said a little while ago, Spirit.
+You know, if there were 100 people in a room, not a one of them would agree on anything. I'm convinced of it. It wouldn't matter what I called my cat. If I let's say that I called it what the the lady said a little while ago, Spirit.
 
 [03:49:29] Caller 37:  
 Yeah.

@@ -748,7 +748,7 @@ I, I really don't actually.
 Okay, this was June the 9th, 1993, International AIDS Conference. It was held in Berlin, Germany, and I took from the minutes a cure for AIDS, and I'll read it. It's only two and a half paragraphs here.
 
 [01:22:01] Art Bell:  
-Well, we only got about thirty seconds. Well, why? I'll tell you what. We're at the top of the hour here, and a newscast. Can you give us another hour?
+Well, we only got about 30 seconds. Well, why? I'll tell you what. We're at the top of the hour here, and a newscast. Can you give us another hour?
 
 [01:22:10] Lindsey Williams:  
 Oh, gladly, Art. I'll stay with you any day.

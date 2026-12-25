@@ -2181,7 +2181,7 @@ I was wondering if you know a religious fundamentalism that can't deal with just
 And I listen, I couldn't be more with you, Richard. This guy's right on the money, Brookings? We all know what, pretty much, I think, in the audience, what the Brookings report said.
 
 [03:06:50] Richard C. Hoagland:  
-Yeah, Brookings is an official report thirty years ago that said if we all found out that things were not quite the way we've been told in history, we'd all freak out, and there'd be cats and dogs living together, and all other terrible things.
+Yeah, Brookings is an official report 30 years ago that said if we all found out that things were not quite the way we've been told in history, we'd all freak out, and there'd be cats and dogs living together, and all other terrible things.
 
 [03:07:00] Art Bell:  
 Yeah. All right. Well, to some degree, Richard, you've got to admit if you're looking at this completely objectively. Although there have been many calls, there's been much bravery and many calls for calm and to keep all of this in perspective, and so forth and so on. Nevertheless, the media has gone totally berserk. It has affected the psyche of the average American person. There is no argument with all of that. I mean, it's simply true. So,

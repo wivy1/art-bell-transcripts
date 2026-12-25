@@ -460,7 +460,7 @@ Oh gosh, thirty or so more, I think.
 About thirty below.
 
 [00:35:09] Caller 5 (James):  
-Yeah. I think it's right now outside, maybe ten degrees.
+Yeah. I think it's right now outside, maybe 10 degrees.
 
 [00:35:15] Art Bell:  
 Sorry.

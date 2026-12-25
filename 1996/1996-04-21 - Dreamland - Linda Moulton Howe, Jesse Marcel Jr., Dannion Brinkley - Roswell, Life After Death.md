@@ -1093,7 +1093,7 @@ I've had the
 Calls. I've had the calls.
 
 [01:42:27] Dannion Brinkley:  
-What is? Do you get them to write me letters and tell them to, you know, tell me letters? Oh, I'm post office box nineteen nineteen Aiken Seventy. Someone wants to write me. You write me good or bad. If you want the book, you give me a little mail order cashier's check, and I'll put you on my mail list. Start putting out my newsletter when I quit this tour, and I'm not afraid of any of that. It's government and religions and institutions who have held us, not us, allowing us to turn the first that we are, that we're powerful spiritual beings, and we're not even without it. But it shakes them; they can't become gods, and can't. When you get all in here in six months of life to extend life nineteen days, and if you can beat up death, you don't like I read them. Doctors are getting a 20% increase in the start fees that they can charge. They're also listing the band on if a doctor has a vested interest in a laboratory.
+What is? Do you get them to write me letters and tell them to, you know, tell me letters? Oh, I'm post office box nineteen nineteen Aiken Seventy. Someone wants to write me. You write me good or bad. If you want the book, you give me a little mail order cashier's check, and I'll put you on my mail list. Start putting out my newsletter when I quit this tour, and I'm not afraid of any of that. It's government and religions and institutions who have held us, not us, allowing us to turn the first that we are, that we're powerful spiritual beings, and we're not even without it. But it shakes them; they can't become gods, and can't. When you get all in here in six months of life to extend life 19 days, and if you can beat up death, you don't like I read them. Doctors are getting a 20% increase in the start fees that they can charge. They're also listing the band on if a doctor has a vested interest in a laboratory.
 
 [01:43:20] Art Bell:  
 Yes, I
@@ -1111,7 +1111,7 @@ You're committing spiritual adultery.
 Dannion, you're.
 
 [01:43:34] Dannion Brinkley:  
-More than eight thousand people have volunteered to do hospice work.
+More than 8,000 people have volunteered to do hospice work.
 
 [01:43:39] Art Bell:  
 Let's see if he's. Let's see. Now he bailed. That's what they do. They call up usually and say you're the Antichrist and hang up.

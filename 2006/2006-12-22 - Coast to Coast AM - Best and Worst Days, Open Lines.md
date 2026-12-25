@@ -31,7 +31,7 @@ Was just over 217 mgs.
 Uh huh.
 
 [00:18:32] Caller 1 (Anthony):  
-So my aunt then called a medical intuitive in Florida. the intuitive said the energy was very smart and very negative, and had been in the wall since 1988. medical intuitive described this entity as being eight feet tall and ten feet wide. They said
+So my aunt then called a medical intuitive in Florida. the intuitive said the energy was very smart and very negative, and had been in the wall since 1988. medical intuitive described this entity as being 8 feet tall and 10 feet wide. They said
 
 [00:18:53] Art Bell:  
 In her wall.

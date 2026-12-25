@@ -175,7 +175,7 @@ I'm sorry to hear about your second moon, but.
 No, no, no, not my second moon. Your second moon too.
 
 [00:21:16] Caller 3:  
-Yeah, I know. I'm. I'm only kidding you. but I wanted to throw something out at you. When you said that, it reminded me of a report I heard on the BBC about fifteen years ago.
+Yeah, I know. I'm. I'm only kidding you. but I wanted to throw something out at you. When you said that, it reminded me of a report I heard on the BBC about 15 years ago.
 
 [00:21:32] Art Bell:  
 About what?

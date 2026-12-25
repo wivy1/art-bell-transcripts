@@ -251,7 +251,7 @@ No. And so we stayed around for another couple of hours, and nothing happened. S
 How close were you allowed to get?
 
 [00:36:26] John Lear:  
-About ten miles.
+About 10 miles.
 
 [00:36:27] Art Bell:  
 Ten miles. So you were how far inside that ten mile point?

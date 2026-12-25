@@ -464,7 +464,7 @@ And where were you located at the time of your sighting, please?
 I was located about three miles south of Kenwanda.
 
 [00:50:55] Peter Davenport (recording):  
-Okay, so about roughly twenty miles north of Seattle.
+Okay, so about roughly 20 miles north of Seattle.
 
 [00:50:57] Peter (recording):  
 Yeah.
@@ -1523,7 +1523,7 @@ And here where I work, it's very open space here, and we see all kinds of stuff 
 Yes.
 
 [01:49:23] Caller 15 (Buddy):  
-And we did see- I did see a green light. Well, Bangor is approximately three miles from where I am.
+And we did see- I did see a green light. Well, Bangor is approximately 3 miles from where I am.
 
 [01:49:32] Art Bell:  
 Oh, here we go again.

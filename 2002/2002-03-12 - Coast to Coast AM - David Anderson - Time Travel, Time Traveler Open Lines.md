@@ -2185,7 +2185,7 @@ Hey, Dr. Anderson, how are you doing?
 I'm doing fine tonight. How about yourself?
 
 [02:13:08] Caller 10:  
-Oh, not bad. Yeah, I wonder if you could explain to me. Physics just fascinates me, and this program is pretty interesting. I just wanted to know if how you could explain how time two thousand years ago is like the time present today, or did I misunderstand that?
+Oh, not bad. Yeah, I wonder if you could explain to me. Physics just fascinates me, and this program is pretty interesting. I just wanted to know if how you could explain how time 2,000 years ago is like the time present today, or did I misunderstand that?
 
 [02:13:37] Art Bell:  
 I'm not sure of what you just said.

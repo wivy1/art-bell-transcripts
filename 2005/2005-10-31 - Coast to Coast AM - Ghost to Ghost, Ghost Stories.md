@@ -271,7 +271,7 @@ God, I hate red eyes.
 I hate red eyes.
 
 [00:18:03] Art Bell:  
-I mean, of all the, so how ten feet?
+I mean, of all the, so how 10 feet?
 
 [00:18:07] Caller 3 (Glenn):  
 Ten or twelve.

@@ -242,10 +242,10 @@ Yep.
 Well, make that guy lie down over there.
 
 [00:10:47] Art Bell:  
-Obviously, they are ten feet.
+Obviously, they are 10 feet.
 
 [00:10:49] Richard C. Hoagland:  
-And you'll see they're about ten feet.
+And you'll see they're about 10 feet.
 
 [00:10:49] Art Bell:  
 Sure, sure.

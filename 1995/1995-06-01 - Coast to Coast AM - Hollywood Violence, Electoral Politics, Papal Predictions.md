@@ -3022,7 +3022,10 @@ Thank you. Thank you. See you later. Let's see. Going here west of the Rockies. 
 Good morning. Hello. I'm calling from KENI up here in Anchorage,
 
 [03:07:47] Art Bell:  
-Anchorage, Alaska,
+Anchorage, Alaska.
+
+[03:07:49] Caller 51:  
+Yes, sir.
 
 [03:07:49] Art Bell:  
 Land of the midnight sun.

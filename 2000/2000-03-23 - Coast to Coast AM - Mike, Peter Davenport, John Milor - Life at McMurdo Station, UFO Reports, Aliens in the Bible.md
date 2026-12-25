@@ -362,7 +362,7 @@ They've actually gone farther. The 300 foot is just the ice shelf. That's the fr
 Three miles thick.
 
 [00:27:49] Mike:  
-Many people aren't aware that the elevation at the surface at the South Pole, where the South Pole Station is, is over ten thousand feet, and that's you know elevation because they're sitting on ten thousand feet worth of ice, basically.
+Many people aren't aware that the elevation at the surface at the South Pole, where the South Pole Station is, is over 10,000 feet, and that's you know elevation because they're sitting on 10,000 feet worth of ice, basically.
 
 [00:28:04] Art Bell:  
 You must be one of the favorite guys. Being the chef there would make you, I think, sort of a favorite guy of everybody, wouldn't it?

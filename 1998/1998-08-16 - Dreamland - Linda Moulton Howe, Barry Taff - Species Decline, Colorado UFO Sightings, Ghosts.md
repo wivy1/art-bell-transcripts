@@ -302,7 +302,7 @@ You know, the obvious." And I said, " Well, no, I just looked at her as she walk
 Is that your first recollection, or now that you think back, past even that?
 
 [00:37:23] Barry Taff:  
-Oh, there was. It precedes that by many years, but that was just a classic situation where I'd be around somebody and I know something about them, or you know whatever. Another situation was someone in the school. This is again an elementary school where she was stealing bicycles, and I just went up to this one person and I said, "Why are you doing it?" And she finally broke down and admitted that her friends were stealing the bikes. So, you know, I just assumed this was normal, that you could just know or sense these things, and you know, who knew? And this is back, you know, long, long. This is like, you know, forty years ago. So it's
+Oh, there was. It precedes that by many years, but that was just a classic situation where I'd be around somebody and I know something about them, or you know whatever. Another situation was someone in the school. This is again an elementary school where she was stealing bicycles, and I just went up to this one person and I said, "Why are you doing it?" And she finally broke down and admitted that her friends were stealing the bikes. So, you know, I just assumed this was normal, that you could just know or sense these things, and you know, who knew? And this is back, you know, long, long. This is like, you know, 40 years ago. So it's
 
 [00:37:58] Art Bell:  
 No. This okay. This leads to an obvious question, and that is, is it your view, your best guess, that you were born with this, or that it developed in some way in your early years? What do you think?

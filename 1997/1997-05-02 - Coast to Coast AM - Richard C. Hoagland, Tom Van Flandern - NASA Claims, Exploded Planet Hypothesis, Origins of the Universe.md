@@ -1443,13 +1443,10 @@ Again, we come back to the politics. Yes, Dan Goldin sat on the Freedom Foundati
 Yeah.
 
 [02:02:46] Richard C. Hoagland:  
-And I have never seen in any other discussion of acquiring data where NASA has made so many caveats for why they can't do something. Yeah. It's incredible. All
+And I have never seen in any other discussion of acquiring data where NASA has made so many caveats for why they can't do something. Yeah. It's incredible.
 
 [02:02:57] Art Bell:  
-Right,
-
-[02:02:58] Art Bell:  
-Richard.
+All right, Richard.
 
 [02:02:58] Richard C. Hoagland:  
 Now what they have said is that target the Viking landers set down in 1976. Now this is just common sense, all right. The Viking landers are little tiny things, right? Smaller than this living room. You know they're almost like three or four coffee tables put end to end.
@@ -1632,13 +1629,10 @@ Well, I think the reason that NASA wrote me the letter is because we are touchin
 The fact
 
 [02:17:12] Art Bell:  
-They are afraid, Richard. Come on, because they're afraid it will degenerate into some sort of name calling. You know, you're hiding, you're hiding this, hiding that. It's a conspiracy, and they don't want to have to respond that way. But if we could have a good scientifically based argument about what should be done, wait,
+They are afraid, Richard. Come on, because they're afraid it will degenerate into some sort of name calling. You know, you're hiding, you're hiding this, hiding that. It's a conspiracy, and they don't want to have to respond that way. But if we could have a good scientifically based argument about what should be done-
 
 [02:17:32] Richard C. Hoagland:  
-Wait,
-
-[02:17:33] Richard C. Hoagland:  
-Wait, wait, let me back up here. NASA is a government agency.
+Wait, wait, wait, wait, let me back up here. NASA is a government agency.
 
 [02:17:37] Art Bell:  
 Understand?

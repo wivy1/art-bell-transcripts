@@ -54,7 +54,7 @@ And because you were mentioning about Pope had done some exorcisms. Yes. And on 
 That she had been exorcised. Yes. Huh?
 
 [00:26:46] Caller 1 (Mary):  
-Right. And the thing is that the holier a person gets, the harder the devil wants to attack them. And this is what my personal experience has been. I had kind of a spiritual awakening about fifteen years ago.
+Right. And the thing is that the holier a person gets, the harder the devil wants to attack them. And this is what my personal experience has been. I had kind of a spiritual awakening about 15 years ago.
 
 [00:27:02] Art Bell:  
 Did somebody perform an exorcism on you?

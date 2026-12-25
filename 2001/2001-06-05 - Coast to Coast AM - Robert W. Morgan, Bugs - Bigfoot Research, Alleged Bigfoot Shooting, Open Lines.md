@@ -613,7 +613,7 @@ Oh, it's closer than that.
 Closer than that. All right.
 
 [00:50:40] Bugs:  
-It's within thirty miles of where I'm at right now.
+It's within 30 miles of where I'm at right now.
 
 [00:50:43] Art Bell:  
 Okay.
@@ -1993,7 +1993,7 @@ Sure, it's textbook, and when they get hunted, that's exactly what they do. So h
 Robert, what do we know about these creatures? What are these creatures? I, you know, over the years I've done so many programs, and I range from thinking they're part of the paranormal, kind of disputed by what we just heard. I mean, if they were paranormal, they'd probably just blink out or some who knows what. And if they're not paranormal and they're real and what we seem to see when we look at photographs of them, then what are they?
 
 [02:05:05] Robert W. Morgan:  
-I think they are. They are an ancestor of humanity, of what of the Homo sapien today. We have this problem. We have this blind spot, Art, and that is it was caused by our religions that told us that six thousand years ago the earth was created and we were put on it, and ever since that point, and it was created for us. We have the arrogance to believe that this entire world and all the animals and bugs and all this was created.
+I think they are. They are an ancestor of humanity, of what of the Homo sapien today. We have this problem. We have this blind spot, Art, and that is it was caused by our religions that told us that 6,000 years ago the earth was created and we were put on it, and ever since that point, and it was created for us. We have the arrogance to believe that this entire world and all the animals and bugs and all this was created.
 
 [02:05:31] Art Bell:  
 Yeah, that all of this was created. That there wasn't. That there is no such thing as evolution.
@@ -2350,7 +2350,7 @@ Oh, the cassette. This is a first. The first half of it on the audio cassette is
 Which has come face to face with a Bigfoot.
 
 [02:33:04] Robert W. Morgan:  
-That's right. If you handle it correctly, now we've had sixteen people so far, and good God, we've sold over five thousand of these cassettes. But it's very difficult. It's not an easy thing. You don't just walk and stroll for five seconds.
+That's right. If you handle it correctly, now we've had 16 people so far, and good God, we've sold over five thousand of these cassettes. But it's very difficult. It's not an easy thing. You don't just walk and stroll for five seconds.
 
 [02:33:17] Art Bell:  
 But you're saying you had sixteen people that have done it.

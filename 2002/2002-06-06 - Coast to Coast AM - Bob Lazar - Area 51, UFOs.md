@@ -122,7 +122,7 @@ Yeah. Well, how many people do you think were out there?
 I would say probably about a thousand.
 
 [00:23:06] Art Bell:  
-A thousand people. Yeah. And how many people do you think started screaming? They saw something.
+1,000 people. Yeah. And how many people do you think started screaming? They saw something.
 
 [00:23:11] Caller 2 (Joel):  
 About eleven or twelve.
@@ -587,7 +587,7 @@ I understand, and I understand that was a motivation for a lot of people. So you
 Oh, it's very dark.
 
 [00:35:27] Art Bell:  
-And so you're telling me at that location there's like a thousand people, huh?
+And so you're telling me at that location there's like 1,000 people, huh?
 
 [00:35:31] Caller 8:  
 Oh yeah, yeah, easily. I mean, they got we're about fifty yards away from where they had all the big lights in the sky.

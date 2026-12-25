@@ -815,10 +815,10 @@ But
 What pound test line is it?
 
 [00:31:23] Mel Waters:  
-I'm using twenty pound.
+I'm using 20 pound.
 
 [00:31:24] Caller 8 (Terry):  
-Twenty pounds. Do you think you have twenty pounds of line on it already?
+20 pounds. Do you think you have 20 pounds of line on it already?
 
 [00:31:28] Mel Waters:  
 Pardon me.
@@ -1043,7 +1043,7 @@ That this is my hole, and this is the truth about it.
 God, it's an amazing story, Mel. Who else besides your wife, the people you've tried to talk to at the university, and yourself? I guess your neighbors know about the hole.
 
 [00:39:25] Mel Waters:  
-Oh yeah, there's probably good. Oh well, you know, in terms, you know, not families, but individuals, probably good twenty people that use the hole regularly
+Oh yeah, there's probably good. Oh well, you know, in terms, you know, not families, but individuals, probably good 20 people that use the hole regularly
 
 [00:39:37] Art Bell:  
 To throw junk into.

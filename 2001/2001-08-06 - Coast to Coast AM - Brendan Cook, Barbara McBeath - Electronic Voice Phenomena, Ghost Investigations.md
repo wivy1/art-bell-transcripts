@@ -332,7 +332,7 @@ And it's quite good.
 No, like what? Tell me.
 
 [00:33:31] Caller 6 (Jenny):  
-Well, one thing I realized that I definitely saw a shadow person about ten years ago.
+Well, one thing I realized that I definitely saw a shadow person about 10 years ago.
 
 [00:33:37] Art Bell:  
 Oh yeah.

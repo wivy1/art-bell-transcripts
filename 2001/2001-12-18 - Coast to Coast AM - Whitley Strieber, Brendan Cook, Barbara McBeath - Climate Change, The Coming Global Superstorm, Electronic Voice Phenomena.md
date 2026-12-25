@@ -135,7 +135,7 @@ Well, whether or not whether atmospheric structures that big can exist on the Ea
 That's right. That's right. But the same end effect. You've got a sudden global climate change, and now they're saying yes, it's going to. It's likely to happen, and look, they can look back, tree rings and all these geologic methods they have, and they can damn well see that it's happened before.
 
 [00:14:20] Whitley Strieber:  
-Well, they exactly it happened about fifteen thousand years ago, and has been painstakingly pointed out by some scientists that this was very violent and a very intense thing, and most of them don't want to face that, and it's why we ran into trouble like when we were out on TV because people just don't want to face it.
+Well, they exactly it happened about 15,000 years ago, and has been painstakingly pointed out by some scientists that this was very violent and a very intense thing, and most of them don't want to face that, and it's why we ran into trouble like when we were out on TV because people just don't want to face it.
 
 [00:14:44] Art Bell:  
 I know,

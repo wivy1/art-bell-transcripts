@@ -3431,7 +3431,7 @@ Drew attention to yourself instead of making yourself invisible.
 Yeah, but I I thought and and most times you wouldn't you think it would be all right to just you know just inch past the cop. Yeah, he's doing this. Come on, I mean, but I mean, you're literally just crawling past him, but and so he's just he's just watching this, toom toom toom toom. Finally, you get past him, and he flips on the lights, and oh man!
 
 [03:33:05] Caller 33:  
-Yeah, as a little boy, you know. But I do have a quick invisibility story for you. Oh. Yeah, about well, I guess it's about ten years ago. My neighbor girl, I'm married. My neighbor girl used to come over. We always went swimming at night, you know, late at night, and she had a really possessive boyfriend that used to, you know, he would like stalk her almost. And on this one particular evening, it was a full moon out, and we were in the pool, you know, swimming around, no lights on other than the moonlight.
+Yeah, as a little boy, you know. But I do have a quick invisibility story for you. Oh. Yeah, about well, I guess it's about 10 years ago. My neighbor girl, I'm married. My neighbor girl used to come over. We always went swimming at night, you know, late at night, and she had a really possessive boyfriend that used to, you know, he would like stalk her almost. And on this one particular evening, it was a full moon out, and we were in the pool, you know, swimming around, no lights on other than the moonlight.
 
 [03:33:31] Art Bell:  
 Yeah.

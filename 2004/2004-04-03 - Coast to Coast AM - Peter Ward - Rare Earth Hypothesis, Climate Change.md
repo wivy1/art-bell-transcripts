@@ -1506,7 +1506,7 @@ Yeah, that's one point of view. But something just happened two weeks ago that m
 Right.
 
 [02:24:21] Peter Ward:  
-Now to see something that is between us and the moon-that's a long distance away. That's only thirty meters across.
+Now to see something that is between us and the moon-that's a long distance away. That's only 30 meters across.
 
 [02:24:27] Art Bell:  
 Yes.

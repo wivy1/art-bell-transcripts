@@ -283,7 +283,7 @@ Yeah, pretty much directly right in front of my car.
 All right, so obviously you hit brakes
 
 [00:35:10] Caller 5 (Dustin):  
-About twenty yards or so.
+About 20 yards or so.
 
 [00:35:11] Art Bell:  
 Yeah, so you hit the brakes obviously.

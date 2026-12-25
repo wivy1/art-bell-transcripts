@@ -119,13 +119,10 @@ Oh, you certainly are.
 All you've rarely been on this early in the program, and I am now going to give you that for which you have always wished, and that is more of a forum to say what you want to say. You always claim I never give you enough time.
 
 [00:03:12] J. C.:  
-That's correct. You always cut me off, and you subvert my words and turn them against me by calling me the devil's mouthpiece, which I am not. All right,
+That's correct. You always cut me off, and you subvert my words and turn them against me by calling me the devil's mouthpiece, which I am not.
 
 [00:03:19] Art Bell:  
-All right,
-
-[00:03:20] Art Bell:  
-That's fair enough. Look, look, do the wild thing. It's 702-727-1295.
+All right, all right, that's fair enough. Look, look, do the wild thing. It's 702-727-1295.
 
 [00:03:26] Art Bell:  
 Wait a minute, wait a minute, wait a minute, no, no, no! I don't want your entire name. We never allow last names on the air. So what? What we're going to have to do is we're going to have to call you by a nickname. How about J. C.?

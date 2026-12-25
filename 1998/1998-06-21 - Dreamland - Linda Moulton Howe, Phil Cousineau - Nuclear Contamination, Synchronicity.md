@@ -344,7 +344,7 @@ And this is the idea that the entire Earth is alive. It's not just human beings 
 Wow!
 
 [00:34:16] Phil Cousineau:  
-Because so many screenwriters, when they're going to write, like we talked about with E.T., a story that is attempted to be universal, it really helps to go back and know the myths, the legends, the fairy tales. As they say, there are only two stories in the world. A stranger comes to town, and a man goes on a quest. So once you begin to know the treasure trove of stories, it helps you in life. Anyway, ten years ago, I'm working on a film about his life called The Hero's Journey, and we're filming at his house out in Honolulu, Hawaii. And I and my partners on the film finally got to the question that's become a bumper sticker in certain parts of America. I asked him the famous "Follow Your Bliss" story. Do you know his phrase about "Follow Your Bliss"?
+Because so many screenwriters, when they're going to write, like we talked about with E.T., a story that is attempted to be universal, it really helps to go back and know the myths, the legends, the fairy tales. As they say, there are only two stories in the world. A stranger comes to town, and a man goes on a quest. So once you begin to know the treasure trove of stories, it helps you in life. Anyway, 10 years ago, I'm working on a film about his life called The Hero's Journey, and we're filming at his house out in Honolulu, Hawaii. And I and my partners on the film finally got to the question that's become a bumper sticker in certain parts of America. I asked him the famous "Follow Your Bliss" story. Do you know his phrase about "Follow Your Bliss"?
 
 [00:35:05] Art Bell:  
 I do not.

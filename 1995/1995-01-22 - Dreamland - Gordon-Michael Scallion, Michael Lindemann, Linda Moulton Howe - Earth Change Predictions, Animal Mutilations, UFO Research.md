@@ -65,7 +65,7 @@ And then something just came over me, and I calmed down for some strange reason.
 Of course.
 
 [00:06:18] Gordon-Michael Scallion:  
-I wrote down what she had said, and about twenty minutes later, a nurse came through the calls, and, and I asked her if, if there was any kind of equipment being used in the hallway or was anything going on. I'm really afraid to even tell her what had happened. So I stayed up a good part of that night. I did not sleep.
+I wrote down what she had said, and about 20 minutes later, a nurse came through the calls, and, and I asked her if, if there was any kind of equipment being used in the hallway or was anything going on. I'm really afraid to even tell her what had happened. So I stayed up a good part of that night. I did not sleep.
 
 The next morning, my, my-the nurse came in, the doctor came in, asked me how I was, and I was able to speak. I responded, and so he ran through some tests and suggested that I might want to see a different kind of a doctor, and that doctor, of course, was, was a psychiatrist. He thought that maybe I was going through some stress. At which time I was living on a thirty-foot sailboat. I didn't think I was.
 
@@ -1053,7 +1053,7 @@ It appears that it is associated with a with a form of intelligence that is not 
 Just curious, sir. Does that comfort you or frighten you?
 
 [01:45:35] Caller 2:  
-Neither. It, it more or less confuses me, basically, because during the, that, that brief - you know, like overnight, it seems, you know, it seems like I lost twelve hours.
+Neither. It, it more or less confuses me, basically, because during the, that, that brief - you know, like overnight, it seems, you know, it seems like I lost 12 hours.
 
 [01:45:50] Art Bell:  
 All right, thank you very much. Lost time. A lot of people reporting lost time too, Michael.

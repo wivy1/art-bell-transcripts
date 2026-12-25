@@ -602,7 +602,7 @@ And I remain a cockeyed optimist. Now I, you know, even metaphysical writers get
 I'm sure not.
 
 [01:15:45] Brad Steiger:  
-And I mean, look how far we've come in that. The people are out there. You get the emails. I get the emails. I get the letters. You get the letters. It is making a difference. But you know, I've really stopped. I said to lecture audiences ten years ago that I have resigned as caretaker of the universe. And you know, I see now that it's where each of us. We each have to make that choice, and it's for us as individuals to have that goal. And maybe the greater society will always turn a deaf ear. Maybe that's the way it's supposed to be. But that doesn't mean we should be discouraged from keeping getting the message out. And of course, I made it very simplistic. I mean, there's all kinds of things in the book. I mean, it's a big fat book, but
+And I mean, look how far we've come in that. The people are out there. You get the emails. I get the emails. I get the letters. You get the letters. It is making a difference. But you know, I've really stopped. I said to lecture audiences 10 years ago that I have resigned as caretaker of the universe. And you know, I see now that it's where each of us. We each have to make that choice, and it's for us as individuals to have that goal. And maybe the greater society will always turn a deaf ear. Maybe that's the way it's supposed to be. But that doesn't mean we should be discouraged from keeping getting the message out. And of course, I made it very simplistic. I mean, there's all kinds of things in the book. I mean, it's a big fat book, but
 
 [01:16:32] Art Bell:  
 Right. But still, that's the central.

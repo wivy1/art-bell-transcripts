@@ -575,7 +575,7 @@ All right. That said, listen, you don't do promos well. There's a toll free numb
 It's a the numbers 1-800. Oh God, I love it so much. 646, 646-7770, and they can order right now.
 
 [00:37:03] Art Bell:  
-They can order right now. We have fourteen people standing in line. All right, 1-800-646-4, or 7770, and then there's the fax line. Oh really?
+They can order right now. We have 14 people standing in line. All right, 1-800-646-4, or 7770, and then there's the fax line. Oh really?
 
 [00:37:14] Robert Ghost Wolf:  
 Which is 1-888-690-3970.
@@ -596,7 +596,7 @@ Yes, intuitively, they are. There's much more to this find than we have here, bu
 What you've got right here is going to blow everything up.
 
 [00:38:32] Dannion Brinkley:  
-What I think about it, Art, I don't know. Atlantis had to go in this last day, at least twenty five thousand years ago. None of the artifacts that I have seen date back that far.
+What I think about it, Art, I don't know. Atlantis had to go in this last day, at least 25,000 years ago. None of the artifacts that I have seen date back that far.
 
 [00:38:41] Art Bell:  
 Well, if we were asking our friend in Egypt, he would say, "Of course not."

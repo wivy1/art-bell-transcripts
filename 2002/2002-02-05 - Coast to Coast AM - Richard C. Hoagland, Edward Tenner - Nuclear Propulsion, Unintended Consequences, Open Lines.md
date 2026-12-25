@@ -134,7 +134,7 @@ A secret manned mission to Mars.
 A secret manned mission to Mars?
 
 [00:13:12] Richard C. Hoagland:  
-Developed in a way that the congressman wouldn't kind of get wind of until maybe an appropriate time. So what happened was when this all came out, this like ten years ago, was when Dick Truly, remember astronaut Dick Truly?
+Developed in a way that the congressman wouldn't kind of get wind of until maybe an appropriate time. So what happened was when this all came out, this like 10 years ago, was when Dick Truly, remember astronaut Dick Truly?
 
 [00:13:26] Art Bell:  
 Yes.

@@ -1108,7 +1108,7 @@ Well, to the B-52s, relatively slow, about six miles a minute.
 That's still fast.
 
 [01:16:48] Dale Brown:  
-To the FB-111s, we got them up to ten miles a minute.
+To the FB-111s, we got them up to 10 miles a minute.
 
 [01:16:52] Art Bell:  
 Ten miles a minute? That's the ground going by real fast at 80 feet.

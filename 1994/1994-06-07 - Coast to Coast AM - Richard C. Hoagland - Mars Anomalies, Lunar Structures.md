@@ -3120,7 +3120,7 @@ It's Mark from Collinsville, Illinois, listening to KSD.
 Yes. Hi, Mark.
 
 [02:33:46] Caller 7 (Mark):  
-Yes, Mr. Hoagland, you mentioned that one structure, seven degrees north of the equator, on Ukert.
+Yes, Mr. Hoagland, you mentioned that one structure, 7 degrees north of the equator, on Ukert.
 
 [02:33:54] Richard C. Hoagland:  
 Yes.

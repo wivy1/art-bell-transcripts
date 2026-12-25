@@ -113,7 +113,7 @@ Not even that much time.
 No, it was just all over right there.
 
 [00:03:42] Art Bell:  
-So you hit this thing doing seventy-five miles an hour.
+So you hit this thing doing 75 miles an hour.
 
 [00:03:44] Caller 1 (Rob):  
 Pretty much, yeah. Maybe seventy.

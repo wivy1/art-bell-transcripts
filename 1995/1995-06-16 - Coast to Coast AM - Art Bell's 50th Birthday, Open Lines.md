@@ -3121,7 +3121,7 @@ Well, you know what I'm going to do. One of these days, I'm going to talk WKXY i
 Good.
 
 [02:48:42] Art Bell:  
-And I'm going to come do the show from there, and I'm going to visit my dad at the same time, ten miles away.
+And I'm going to come do the show from there, and I'm going to visit my dad at the same time, 10 miles away.
 
 [02:48:48] Caller 43 (Lola):  
 In Bradenton.

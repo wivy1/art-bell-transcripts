@@ -329,7 +329,7 @@ I guess you didn't get an opportunity to hear the first hour of tonight's show e
 No, I didn't. I wanted to, but my brother was was busy trying to…
 
 [00:45:25] Art Bell:  
-Okay, okay. Two important stories, David. One, a formerly populated island of about ten thousand people off the coast of India is no longer there.
+Okay, okay. Two important stories, David. One, a formerly populated island of about 10,000 people off the coast of India is no longer there.
 
 [00:45:38] David B. Sereda:  
 What?
@@ -1206,7 +1206,7 @@ Yes. You know how when you can see water evaporate,
 Yeah,
 
 [02:23:45] Caller 16 (April):  
-And kind of looks like a mirage. This ship, it had to be at least ten miles across.
+And kind of looks like a mirage. This ship, it had to be at least 10 miles across.
 
 [02:23:51] David B. Sereda:  
 Where did you see this, and when?

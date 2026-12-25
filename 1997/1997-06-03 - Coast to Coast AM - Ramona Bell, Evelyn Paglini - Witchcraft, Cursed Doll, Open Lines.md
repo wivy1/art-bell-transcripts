@@ -1004,7 +1004,7 @@ I'm still. I'm still. What I'm hearing is Houston. I can't. I can't.
 You've got to be. Where's Fort Walton Beach?
 
 [01:33:44] Caller 9:  
-Well, Walton Beach is probably about thirty miles east of Pensacola.
+Well, Walton Beach is probably about 30 miles east of Pensacola.
 
 [01:33:50] Art Bell:  
 Oh, you're way out there.

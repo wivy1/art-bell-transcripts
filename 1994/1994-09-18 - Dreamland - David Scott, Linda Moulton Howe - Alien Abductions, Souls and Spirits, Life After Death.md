@@ -1712,7 +1712,7 @@ Hi there. I want to share with you my experience of when my mother passed away.
 Please.
 
 [02:02:36] Caller 24 (Diana):  
-And she was ill for about eleven months. She was dying of cancer. She was in the hospital last few months, and she was in a coma.
+And she was ill for about 11 months. She was dying of cancer. She was in the hospital last few months, and she was in a coma.
 
 And the day of her death, all the family was around. I was to the side of her bed, holding her hand. And I started to say a prayer to myself, which I didn't normally do. And as I was, I looked up through the ceiling, and I saw my grandmother that had passed away the year before she had, and a man that I had no idea who he was.
 

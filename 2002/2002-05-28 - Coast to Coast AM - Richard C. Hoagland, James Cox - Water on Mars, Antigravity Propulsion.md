@@ -872,7 +872,7 @@ Well, I do is I build something called a mechanical oscillator, which is just a 
 How big is this physically?
 
 [00:44:17] James Cox:  
-The one that I'm using for my backpack testing is molded lead masses about one and a half pounds each. Oh, they have a ninety degree pie shape arc pie shape about ninety degrees of width and a radius of about three inches.
+The one that I'm using for my backpack testing is molded lead masses about one and a half pounds each. Oh, they have a ninety degree pie shape arc pie shape about 90 degrees of width and a radius of about 3 inches.
 
 [00:44:35] Art Bell:  
 And you turn these with some force, right?
@@ -1295,7 +1295,7 @@ For the engines.
 Yeah, I can be up there for several hours.
 
 [01:05:14] Art Bell:  
-And you think airspeed sixty miles an hour and about a hundred and twenty miles of range?
+And you think airspeed 60 miles an hour and about a hundred and twenty miles of range?
 
 [01:05:20] James Cox:  
 Yes.
@@ -2456,7 +2456,7 @@ Oh, that's incredible!
 It is incredible. The whole thing is incredible.
 
 [02:03:59] James Cox:  
-And no, how much a helicopter produces? It takes ten pounds, about ten pounds per horsepower for a helicopter. So this thing is about 500% increased performance over a helicopter.
+And no, how much a helicopter produces? It takes 10 pounds, about 10 pounds per horsepower for a helicopter. So this thing is about 500% increased performance over a helicopter.
 
 [02:04:14] Art Bell:  
 Over a helicopter, okay. That gives people some idea of what you're inferring now to the backpack if it were working today.
@@ -2627,7 +2627,7 @@ Oh, sixty. Okay, I thought.
 Was it sixty?
 
 [02:10:25] James Cox:  
-It was almost 50%. It weighed one hundred fifty pounds, so it was about seventy pounds.
+It was almost 50%. It weighed one hundred fifty pounds, so it was about 70 pounds.
 
 [02:10:30] Art Bell:  
 Okay,

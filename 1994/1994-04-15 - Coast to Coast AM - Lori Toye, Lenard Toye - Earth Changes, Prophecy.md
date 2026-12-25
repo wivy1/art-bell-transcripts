@@ -1806,7 +1806,7 @@ I don't know whether you've heard that joke or not. And somebody finally keeps a
 See, it works.
 
 [01:50:24] Art Bell:  
-Lori, can you hold on just a moment, please? We'll be right back to you. And here we are at the bottom of the hour. We'll do another thirty minutes with Lori Toye, and talk a little more about prophecy. And see what kind of level of tolerance we come up with in our final thirty minutes. Stay right where you are. This is Coast to Coast AM.
+Lori, can you hold on just a moment, please? We'll be right back to you. And here we are at the bottom of the hour. We'll do another thirty minutes with Lori Toye, and talk a little more about prophecy. And see what kind of level of tolerance we come up with in our final 30 minutes. Stay right where you are. This is Coast to Coast AM.
 
 [01:50:59] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
@@ -1953,7 +1953,7 @@ Yes, Chet Snow is a friend of mine.
 Oh, good.
 
 [01:56:19] Lori Toye:  
-And his work is incredible. He he hypnotized a thousand people, and instead of doing past life regression, he did future life progression.
+And his work is incredible. He he hypnotized 1,000 people, and instead of doing past life regression, he did future life progression.
 
 [01:56:28] Caller 22:  
 Right, that's what I understand.

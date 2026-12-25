@@ -1565,7 +1565,7 @@ Well, Art, the story of the cave. We've never really gotten into it, you and I. 
 But this will just it will upset all of our history.
 
 [01:43:14] Glenn Kimball:  
-Well, you know, to some extent. Oh, you're absolutely right, Art, and I hope I'm there when for the touche. You know, I need a good touche on this. We will demonstrate that there were more than this is not the only time that these people use these trade routes. And Christopher Columbus sailed from Portugal, basically used the currents in the ocean. You would one might have thought that he would have landed somewhere in Nova Scotia or and near Boston or something. Obviously, the currents in the ocean took him to the Caribbean, which is exactly where the Moor sailors landed. They sailed up the backside of Florida. They found that the Mississippi was had a higher water content at that moment in history, some two thousand years ago, and they were able to sail and navigate up the stream up to where the Ohio and the Mississippi meet in southern Illinois. So it was navigable. And by the way, by that time, there had already been merchant traffic from the north, from farther north in Wisconsin and Michigan, and in northern Illinois, down through the Ohio, Mississippi, basically, and they had traffic from west to east. So these Moorish sailors brought these people here, and it wasn't their first time here. And excuse me, you know, it's too bad if there were more than one voyage here. But this particular site appears to have been used over a long period of time because the images that we have seen in the artifacts span about four or five hundred years. So they're centered. I mean, four or five hundred years sounds like a long time, but that's really kind of centered. It's not like a completely random selection.
+Well, you know, to some extent. Oh, you're absolutely right, Art, and I hope I'm there when for the touche. You know, I need a good touche on this. We will demonstrate that there were more than this is not the only time that these people use these trade routes. And Christopher Columbus sailed from Portugal, basically used the currents in the ocean. You would one might have thought that he would have landed somewhere in Nova Scotia or and near Boston or something. Obviously, the currents in the ocean took him to the Caribbean, which is exactly where the Moor sailors landed. They sailed up the backside of Florida. They found that the Mississippi was had a higher water content at that moment in history, some 2,000 years ago, and they were able to sail and navigate up the stream up to where the Ohio and the Mississippi meet in southern Illinois. So it was navigable. And by the way, by that time, there had already been merchant traffic from the north, from farther north in Wisconsin and Michigan, and in northern Illinois, down through the Ohio, Mississippi, basically, and they had traffic from west to east. So these Moorish sailors brought these people here, and it wasn't their first time here. And excuse me, you know, it's too bad if there were more than one voyage here. But this particular site appears to have been used over a long period of time because the images that we have seen in the artifacts span about four or five hundred years. So they're centered. I mean, four or five hundred years sounds like a long time, but that's really kind of centered. It's not like a completely random selection.
 
 [01:45:10] Art Bell:  
 All right, then what kind of writings would you expect to find, or do you imagine?
@@ -1889,10 +1889,10 @@ Hole still there.
 How far?
 
 [01:53:00] Glenn Kimball:  
-Ah, it was about sixty feet.
+Ah, it was about 60 feet.
 
 [01:53:02] Art Bell:  
-Sixty feet, and you hit what?
+60 feet, and you hit what?
 
 [01:53:06] Glenn Kimball:  
 Cavern. Limestone cavern.
@@ -2207,10 +2207,10 @@ This is scary. This is beautiful.
 And this is how far below ground.
 
 [02:03:52] Glenn Kimball:  
-Oh, Art, this is only fifty feet below the ground here.
+Oh, Art, this is only 50 feet below the ground here.
 
 [02:03:54] Art Bell:  
-Fifty feet.
+50 feet.
 
 [02:03:55] Glenn Kimball:  
 Yeah.

@@ -2771,7 +2771,7 @@ Exactly.
 Whereas you show you, it's sort of like you took a picture and now you're able to examine the details of the picture.
 
 [02:13:48] Pamela Reynolds:  
-And it's all as if it's happening right now. It's not a memory of an event that happened ten years ago. It's an event that's ongoing.
+And it's all as if it's happening right now. It's not a memory of an event that happened 10 years ago. It's an event that's ongoing.
 
 [02:13:58] Caller 12 (Adam):  
 That's really really fascinating.

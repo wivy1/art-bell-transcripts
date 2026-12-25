@@ -1964,7 +1964,7 @@ A big hole that he flew into the inner Earth.
 Right.
 
 [03:38:54] Caller 13:  
-And he got all kind of calls and letters. Over a hundred people wanting to know, you know, what the scoop is. Well, he says it is a bunch of bull, but he would still make it interesting.
+And he got all kind of calls and letters. Over 100 people wanting to know, you know, what the scoop is. Well, he says it is a bunch of bull, but he would still make it interesting.
 
 [03:39:06] Art Bell:  
 He would, yeah.

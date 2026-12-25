@@ -987,10 +987,7 @@ How closely would you simulate, for example, sunlight? That's intriguing. Let's 
 You could, yeah, absolutely. You could produce ultraviolet light.
 
 [01:39:09] Art Bell:  
-Oh.
-
-[01:39:10] Unknown Speaker 2:  
-Oh.
+Oh. Oh.
 
 [01:39:11] Wil McCarthy:  
 Just like you can do that right now with a sun lamp. There's nothing magic about reproducing sunlight. You can go down to the hardware store and buy a light bulb right now that will do that, and it will give you a sunburn.
@@ -1148,7 +1145,7 @@ Sort of. Yeah, we can't really make things appear and disappear. You know, if we
 [01:51:04] Art Bell:  
 Do you think we'll make it? And when I ask that, I ask it in the spirit of Dr. Kaku, who was on this program a few nights ago.
 
-[01:51:10] Unknown Speaker 3:  
+[01:51:10] Wil McCarthy:  
 Ah.
 
 [01:51:11] Art Bell:  
@@ -1337,11 +1334,8 @@ You said time space. Manipulate time space, right?
 [02:04:52] Wil McCarthy:  
 Space-time.
 
-[02:04:52] Unknown Speaker 4:  
-Space-time.
-
-[02:04:53] Art Bell:  
-All right, space-time. If you can do that, then why not?
+[02:04:52] Art Bell:  
+Space-time. All right, space-time. If you can do that, then why not?
 
 [02:04:58] Wil McCarthy:  
 It's pretty easy to go forward in time. There are a lot of ways to go forward in time at a faster rate. Going backward.
@@ -1816,7 +1810,7 @@ The Vomit Comet's about as close as you get.
 [02:37:58] Wil McCarthy:  
 Right. In the Vomit Comet, in an aircraft that's following a parabolic trajectory, you can simulate weightlessness simply by falling. You're falling inside the airplane, and the airplane's falling at the same speed. So, with regard to the airplane, you're weightless.
 
-[02:38:12] Unknown Speaker 5:  
+[02:38:12] Art Bell:  
 Sure.
 
 [02:38:12] Wil McCarthy:  

@@ -1536,7 +1536,7 @@ Well, there was a case in my time there where a very very rich Brazilian. wanted
 Ah, one can only wonder.
 
 [02:13:15] Malachi Martin:  
-Yeah, one can only wonder. You wonder really, and there are seven miles of archives beneath the Vatican.
+Yeah, one can only wonder. You wonder really, and there are 7 miles of archives beneath the Vatican.
 
 [02:13:22] Art Bell:  
 Seven miles. Seven miles.

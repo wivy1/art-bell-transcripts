@@ -1317,7 +1317,7 @@ As well as the central object that creates the propulsion. Now, what happens is 
 How large is the model?
 
 [01:37:42] Caller 19 (Scott):  
-It is four inches circular, and it changes shape when it moves.
+It is 4 inches circular, and it changes shape when it moves.
 
 [01:37:47] Art Bell:  
 And it change is a shapeshifter, huh?
@@ -1730,10 +1730,7 @@ Yeah, it's really neat. And like the people that are coming through are like it'
 Maybe, maybe I'm going to jab everybody and I'm going to call it One World Radio.
 
 [02:11:31] Caller 22 (Mike):  
-Well, you know,
-
-[02:11:32] Caller 22 (Mike):  
-You deserve it. I'll tell you that definitely.
+Well, you know, you deserve it. I'll tell you that definitely.
 
 [02:11:35] Art Bell:  
 I don't deserve what would happen if I did that. Anyway, go ahead.
@@ -1799,7 +1796,7 @@ I just wanted to say, yeah, on that ad, you could have. Oh, all right. This is g
 Well, you can get more. I know. It depends on what kind of cassette you use.
 
 [02:15:33] Caller 23:  
-Yeah, ninety minutes - the one that came with it.
+Yeah, 90 minutes - the one that came with it.
 
 [02:15:34] Art Bell:  
 How do you get five hours?

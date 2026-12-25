@@ -1259,7 +1259,7 @@ I have done that out in front of Fermilab for let's see a couple of years ago. W
 And while he bought a lot of your arguments, apparently he didn't buy them well enough, or they didn't buy them well enough because they are moving ahead, pell-mell.
 
 [01:57:59] Paul W. Dixon:  
-Well, they again, I would say that they did buy them. There was again a according to the scientific literature, they held back in terms of the possibilities. When I wrote to them many years ago, about ten years ago, they had 1.8 trillion electron volts, and from that point onward, they did not increase it to the possibility of two trillion electron volts, which they could have.
+Well, they again, I would say that they did buy them. There was again a according to the scientific literature, they held back in terms of the possibilities. When I wrote to them many years ago, about 10 years ago, they had 1.8 trillion electron volts, and from that point onward, they did not increase it to the possibility of two trillion electron volts, which they could have.
 
 [01:58:22] Art Bell:  
 Which they could have and did not because of your urging.
@@ -1622,7 +1622,7 @@ You know, my aunt's backyard. There's this little teeny hole, not very big. She 
 It never a little hole.
 
 [02:19:32] Caller 20 (Rand):  
-Yeah, it's only about maybe six inches in diameter.
+Yeah, it's only about maybe 6 inches in diameter.
 
 [02:19:35] Art Bell:  
 So how long did she try to fill it with water?

@@ -1637,7 +1637,7 @@ To them you would say what?
 Well, I don't recommend mountains whatsoever. In fact, if I could make a suggestion to the owner of the list to take that down, that would be nice.
 
 [01:52:43] Caller 5 (Brandon):  
-And a historical reference, I guess, three thousand years ago. Is there any type of documentation like around, I guess, that eight thousand BC?
+And a historical reference, I guess, 3,000 years ago. Is there any type of documentation like around, I guess, that eight thousand BC?
 
 [01:52:54] Mark Hazlewood:  
 We're talking around between 1600 and 1700 BC. There's quite a bit of evidence. I mean, here's something you cannot argue with: tree rings worldwide were narrowed during that time. That gives rise to volcanoes going off and screwing up the atmosphere for years, and the sea levels worldwide dropped 15 to 20 feet. I think somewhere the bowels of the oceans opened up and poured into the bowels of the earth. Is what I meant.

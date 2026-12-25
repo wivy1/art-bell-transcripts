@@ -259,7 +259,7 @@ Good morning, everybody. I'm Art Bell, back from cat scratch fever. For those of
 [00:41:38] Art Bell:  
 That's closest I can come to the sound it makes. And I'm going to try and make friends with it slowly but surely. And I'll probably get torn up again. But you know, I've got so many so many pills and so many drugs in my body now that what can it do? We're talking.
 
-We're talking about a number of things. Number one, I want you to know once again, with regard to Richard C. Hoagland, two developments, maybe more. He had a four-hour meeting with Sarah McClendon, the Deaness Duchess, I guess, of the the press corps, and he's going back to the press club Wednesday, and there's a big meeting set up, and he will do an entire presentation. Moreover, the photographs promised went up about thirty minutes ago on my web page, including the Russian photograph. People said, " Well, he doesn't have it." Yes, he does, and now we have it, and it's up on the web page. If you want to see it, that is `www.artbell.com`. and we will also endeavor to get these photographs for our newsletter. We'll see what can be done. So there's a very great deal going on about all that. AP stories, Washington Post wrote a story blasting him, and in the same story on a separate subject, blasted Sarah McClendon. She told him he should wear it as a badge of honor. We'll see where all of this goes. At any rate, the promised photographs are up there now. So go get them, and then let me know what you think. Obviously, I have not seen them yet. They went on the web page at about 11:30, and so I would not have seen them yet. Obviously, I'm on the air. 
+We're talking about a number of things. Number one, I want you to know once again, with regard to Richard C. Hoagland, two developments, maybe more. He had a four-hour meeting with Sarah McClendon, the Deaness Duchess, I guess, of the the press corps, and he's going back to the press club Wednesday, and there's a big meeting set up, and he will do an entire presentation. Moreover, the photographs promised went up about 30 minutes ago on my web page, including the Russian photograph. People said, " Well, he doesn't have it." Yes, he does, and now we have it, and it's up on the web page. If you want to see it, that is `www.artbell.com`. and we will also endeavor to get these photographs for our newsletter. We'll see what can be done. So there's a very great deal going on about all that. AP stories, Washington Post wrote a story blasting him, and in the same story on a separate subject, blasted Sarah McClendon. She told him he should wear it as a badge of honor. We'll see where all of this goes. At any rate, the promised photographs are up there now. So go get them, and then let me know what you think. Obviously, I have not seen them yet. They went on the web page at about 11:30, and so I would not have seen them yet. Obviously, I'm on the air. 
 
 We're talking about what's going on in Montana, there have been there's been an arrest of two of the so-called Freemen in Montana. The USA Radio Network reports that indeed there is now a standoff underway at a farmhouse, a Montana farmhouse. And any input anybody's got on what's going on would be appreciated. Whether this is going to turn into some sort of tragic incident or not, at this hour we don't know. But the FBI apparently is surrounding the place. There may be some special forces as well involved. They will neither confirm nor deny that. And we hardly know what's going on. But that's all I know. Two arrested, without incident, and apparently friends and compatriots of these two now holding off the feds, and we'll see what happens. 
 
@@ -360,7 +360,7 @@ Went from three o'clock in the afternoon to three twenty-eight. Not one word abo
 Really,
 
 [00:50:20] Caller 6 (Denise):  
-Five acres. It was taken down a week before the Super Bowl. We had all that lovely eighty degree weather.
+5 acres. It was taken down a week before the Super Bowl. We had all that lovely 80 degree weather.
 
 [00:50:26] Art Bell:  
 Yes.
@@ -638,10 +638,7 @@ Oh no, no, no problem. It's turned down. I can't hear it.
 Okay, well then go ahead.
 
 [01:12:13] Caller 12 (Jim):  
-Oh,
-
-[01:12:14] Caller 12 (Jim):  
-Okay.
+Oh, okay.
 
 [01:12:17] Art Bell:  
 Well, thanks for the call, Jim. Have a good morning. West of the Rockies, you're on the air. Hello.

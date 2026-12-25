@@ -50,7 +50,7 @@ Triangular, possibly just arrowhead shape. We think it may have made a slight de
 Sure.
 
 [00:06:44] Colm Kelleher:  
-Where the fourth police officer picked it up through binoculars at about ten thousand feet.
+Where the fourth police officer picked it up through binoculars at about 10,000 feet.
 
 [00:06:50] Art Bell:  
 Did any witnesses report sound?

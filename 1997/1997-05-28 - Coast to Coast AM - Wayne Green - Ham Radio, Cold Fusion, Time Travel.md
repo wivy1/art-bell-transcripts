@@ -503,7 +503,7 @@ Well, this is very thoroughly documented in this book.
 How did they document the fact that it was curing AIDS?
 
 [00:31:21] Wayne Green:  
-Oh, they had a test of a hundred people, and which was done with a research laboratory.
+Oh, they had a test of 100 people, and which was done with a research laboratory.
 
 [00:31:31] Art Bell:  
 How can the FDA bury something that well documented?

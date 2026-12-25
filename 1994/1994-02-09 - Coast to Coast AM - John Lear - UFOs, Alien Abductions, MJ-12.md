@@ -25,7 +25,7 @@ And I'll tell you, the sky was lit well enough that when I looked up at it, I wa
 
 So I have absolutely no idea what I saw, except that it was large. It was precisely as I described to you. It wasn't a guess. It was not an indistinct light. This was without question a craft. The question is, was it a craft that our military has that we don't know that they have, or was it from someplace else? I don't know. I would suspect the first before the second, but certainly either one is possible.
 
-So that was my experience. I'm 48 years old. I've never seen one of these things before. I didn't think I ever would see one, but I did. My wife was witness as well. I actually put her on the air the other morning for about thirty seconds, just because I didn't want to be out there twisting slowly in the breeze by myself. And I'm still thinking about all this. So there it is. For what it is, for what it's worth, that's my story, and I swear to you, it is true.
+So that was my experience. I'm 48 years old. I've never seen one of these things before. I didn't think I ever would see one, but I did. My wife was witness as well. I actually put her on the air the other morning for about 30 seconds, just because I didn't want to be out there twisting slowly in the breeze by myself. And I'm still thinking about all this. So there it is. For what it is, for what it's worth, that's my story, and I swear to you, it is true.
 
 John Lear, John Lear is an airline captain. John has flown 160 different types of aircraft in over 50 different countries in all types of flying, experimental test flying, production test flying, airline passenger flying, cargo hauling, movie work, stunt flying, aircraft ferrying, air dropping missions, racing, and secret missions of all kinds.
 

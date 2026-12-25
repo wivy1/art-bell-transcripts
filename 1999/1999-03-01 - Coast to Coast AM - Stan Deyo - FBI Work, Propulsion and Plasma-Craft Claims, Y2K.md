@@ -1461,7 +1461,7 @@ Yes, I am. Now that I've been made aware of it.
 Good enough. Well, we'll see what happens. Wildcard line, you're on the air with Stan Deyo in Australia. Hello.
 
 [02:25:30] Caller 15:  
-Good evening. I wanted to present a scenario, and then you know I have a two-part question at the end. First of all, Art, when you had William Thomas on, I tried to get through and let him know that I wanted to mention a book that was written ten years ago that corroborates what he's talking about as far as army testing over populated areas, and the book is called "Clouds of Secrecy: The Army's Germ Warfare Tests Over Populated Areas" by Leonard Cole.
+Good evening. I wanted to present a scenario, and then you know I have a two-part question at the end. First of all, Art, when you had William Thomas on, I tried to get through and let him know that I wanted to mention a book that was written 10 years ago that corroborates what he's talking about as far as army testing over populated areas, and the book is called "Clouds of Secrecy: The Army's Germ Warfare Tests Over Populated Areas" by Leonard Cole.
 
 [02:25:58] Art Bell:  
 Well, we know they do it.

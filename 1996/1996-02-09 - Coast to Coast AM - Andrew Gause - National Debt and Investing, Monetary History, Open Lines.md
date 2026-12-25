@@ -2437,7 +2437,7 @@ Hi, this is Andy. I'm from Oregon.
 Hello, Andy.
 
 [02:38:49] Caller 29 (Andy):  
-I live about seven miles from Portland, where it flooded.
+I live about 7 miles from Portland, where it flooded.
 
 [02:38:52] Art Bell:  
 Right. Well, it didn't flood, though. Portland is safe.

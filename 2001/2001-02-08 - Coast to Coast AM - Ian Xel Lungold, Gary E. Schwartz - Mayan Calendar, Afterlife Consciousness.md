@@ -1649,7 +1649,7 @@ Absolutely changes everything.
 Yeah, I you could write a book on everything that would change. I mean, you would have to sit down and think for a long time about how it truly would change everything.
 
 [02:17:57] Gary E. Schwartz:  
-Right. Well, you know, one of the things you know I mentioned is that some ideas are very simple, and yet they change everything that you think about. And when I just stumbled upon this systemic memory realization, you know, almost twenty years ago, and I told you that I had this fear that one of the things I'd have to do is literally change everything that I thought about the universe.
+Right. Well, you know, one of the things you know I mentioned is that some ideas are very simple, and yet they change everything that you think about. And when I just stumbled upon this systemic memory realization, you know, almost 20 years ago, and I told you that I had this fear that one of the things I'd have to do is literally change everything that I thought about the universe.
 
 [02:18:14] Art Bell:  
 Sure,

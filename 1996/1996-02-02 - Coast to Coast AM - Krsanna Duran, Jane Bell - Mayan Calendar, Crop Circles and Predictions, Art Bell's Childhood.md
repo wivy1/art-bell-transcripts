@@ -1011,7 +1011,7 @@ Hi, Art.
 Yes.
 
 [01:09:45] Caller 1 (Nancy):  
-This is Nancy. I'm calling from a little tiny town called Seiad Valley, fifteen miles south of the Oregon border.
+This is Nancy. I'm calling from a little tiny town called Seiad Valley, 15 miles south of the Oregon border.
 
 [01:09:51] Art Bell:  
 Hi, Nancy.
@@ -2704,10 +2704,7 @@ Well, he got too big for me after a while. I mean, or too, and he was fast on hi
 Yeah, he had his running shoes on, right?
 
 [02:33:24] Jane Bell:  
-Right,
-
-[02:33:25] Jane Bell:  
-Right.
+Right, right.
 
 [02:33:27] Art Bell:  
 There were a few times, sir, to answer your question.

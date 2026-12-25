@@ -1523,7 +1523,7 @@ How are you doing?
 Okay.
 
 [02:25:22] Caller 12 (Eric):  
-I'll tell you. I'm just about bursting with things to say. Literally about the Reverend Howard Storm. And if you permit me, I'd like to just throw out a couple. It's difficult to encapsulate. I went through a physical ordeal, almost as traumatic as his. To be brief, ten years ago, I was dying literally of carbon monoxide poisoning. Can't smell it, can't taste it. I didn't know I was dying. Not being too fond of medicals for reasons he got into a bit. I didn't seek help till the last bell and whistle.
+I'll tell you. I'm just about bursting with things to say. Literally about the Reverend Howard Storm. And if you permit me, I'd like to just throw out a couple. It's difficult to encapsulate. I went through a physical ordeal, almost as traumatic as his. To be brief, 10 years ago, I was dying literally of carbon monoxide poisoning. Can't smell it, can't taste it. I didn't know I was dying. Not being too fond of medicals for reasons he got into a bit. I didn't seek help till the last bell and whistle.
 
 [02:25:55] Art Bell:  
 What was the source of the poisoning?

@@ -1330,9 +1330,9 @@ And so I mean that's part of the problem that the earthquakes are caused in diff
 Well, the big problem, of course, is repeatability. The scientists they want repeatability. They if they see it happen once, they say, " interesting."
 
 [01:45:20] Alan Vaughan:  
-Yeah. Well,
+Yeah. Well-
 
-[01:45:21] Alan Vaughan:  
+[01:45:21] Art Bell:  
 Let's see if we can prove it.
 
 [01:45:22] Alan Vaughan:  

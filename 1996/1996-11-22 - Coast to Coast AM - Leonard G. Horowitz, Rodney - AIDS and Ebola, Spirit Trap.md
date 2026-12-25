@@ -1981,7 +1981,7 @@ So you're sparing them. You're really not telling
 Them. Right, right. I
 
 [02:11:35] Art Bell:  
-Don't blame you. And and you've really got a constant since you put the thermometer in there. It's been eight, what eight degrees colder?
+Don't blame you. And and you've really got a constant since you put the thermometer in there. It's been eight, what 8 degrees colder?
 
 [02:11:43] Rodney:  
 Right, seven

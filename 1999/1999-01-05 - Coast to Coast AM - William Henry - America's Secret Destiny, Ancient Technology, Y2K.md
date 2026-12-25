@@ -684,7 +684,7 @@ Right,
 Where that's derived from, it's derived from streams that originated in Sumeria, in Egypt, and in India. So we have to go back to that prehistory in order to pick up this story, because that's where we find depictions and stories of this device, and we see it being carted around the ancient world and being placed at certain locations at very specific times, for the purpose of channeling through or bringing through this Christ soul.
 
 [00:53:37] Art Bell:  
-What makes you believe that he, who was here two thousand years ago, will be returning this summer?
+What makes you believe that he, who was here 2,000 years ago, will be returning this summer?
 
 [00:53:46] William Henry:  
 Well, Nostradamus left his very specific quatrain in which he said, in July of 1999, the King of Terror will come out of the sky, resurrect the King of the Mongols. The reason that I believe that this is this figure, is because when this device was brought first to America, one of its locations where it was housed was in Mexico, which was then considered part of America. I mean, the whole North American continent was America.

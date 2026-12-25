@@ -1294,7 +1294,7 @@ And they are everything that you said they were. Plus.
 Thank you. Yes, they are. Sure, they are.
 
 [01:17:32] Caller 18:  
-They're still just as beautiful as they were ten days ago.
+They're still just as beautiful as they were 10 days ago.
 
 [01:17:35] Art Bell:  
 I know it's a real deal.
@@ -1504,7 +1504,7 @@ Yes.
 I've been thinking about this for several days. I have a son-in-law that's a police officer, and I have a dear friend that's a police officer. They both thought it was excessive, but they both seem to empathize with the fact that in both cases, the policemen get an adrenaline rush, and I came up with an idea that maybe, and I asked each one of them at separate times, if you were involved in something like that, and you did get the adrenaline rush, if you knew you had the okay to once the people were cuffed, to beat hell out of the car or the vehicle they were in to release that adrenaline, you know? Think of it,
 
 [01:34:06] Art Bell:  
-All right? All right, all right. I appreciate the call. Thank you. In other words, to dissipate one's adrenaline by taking it out on the vehicle, you are authorized to beat the hell out of that vehicle, smash it into little pieces, while the owners lay cuffed on their bellies on the side of the road, and they watch the piece by piece destruction by baton of their vehicles, and the exhaustion of the adrenaline rush the officers otherwise would use to beat up the individuals. Hey, Art, I have two items. I'm dismayed by the lack of coverage of the tensions in the Korean Peninsula. Both the local and national news that I've seen barely mentions it. Well, you're quite correct, and what's going on over there is horrendously dangerous. Now, I have not heard any news in the last, I believe, twelve hours, but the Koreans, North Koreans, are sending hundreds of armed troops into the DMZ. It's kind of a show of-I don't know what it's a show of. It's either the precursor to the resumption of hostilities on the Korean Peninsula, or it's just some sort of political ploy. One of the two, and it's going to be hard to tell until somebody either takes a shot or not. But the South Koreans are sitting on pins and needles, on very high alert, as is the U.S. About two million people are starving to death in North Korea, and it's a crazed regime anyway, dictatorship, and you should imagine that they might do something stupid. Even the Chinese are telling them to cool it, and they're not. So we'll have to see where that one goes. First time caller line, you're on the air. Hello.
+All right? All right, all right. I appreciate the call. Thank you. In other words, to dissipate one's adrenaline by taking it out on the vehicle, you are authorized to beat the hell out of that vehicle, smash it into little pieces, while the owners lay cuffed on their bellies on the side of the road, and they watch the piece by piece destruction by baton of their vehicles, and the exhaustion of the adrenaline rush the officers otherwise would use to beat up the individuals. Hey, Art, I have two items. I'm dismayed by the lack of coverage of the tensions in the Korean Peninsula. Both the local and national news that I've seen barely mentions it. Well, you're quite correct, and what's going on over there is horrendously dangerous. Now, I have not heard any news in the last, I believe, 12 hours, but the Koreans, North Koreans, are sending hundreds of armed troops into the DMZ. It's kind of a show of-I don't know what it's a show of. It's either the precursor to the resumption of hostilities on the Korean Peninsula, or it's just some sort of political ploy. One of the two, and it's going to be hard to tell until somebody either takes a shot or not. But the South Koreans are sitting on pins and needles, on very high alert, as is the U.S. About two million people are starving to death in North Korea, and it's a crazed regime anyway, dictatorship, and you should imagine that they might do something stupid. Even the Chinese are telling them to cool it, and they're not. So we'll have to see where that one goes. First time caller line, you're on the air. Hello.
 
 [01:36:24] Caller 23 (Dave):  
 Hello, Art.
@@ -2529,7 +2529,7 @@ Oh, I agree with you, Art. And there's a lot of people out there that would, you
 Oh yes, sir.
 
 [02:32:45] Caller 42:  
-This this small house. We had been told that the people that had lived there before us, there was two or three families that had lived there, and they had only stayed there for maybe a month or a month and a half, and then moved out. Now I guess you can probably get know what you know what I'm getting to. The house was very haunted, and we had a minister come to the house, and he no longer was in the house. Maybe ten minutes, and he said that there was a oh he got scared himself just being in the house.
+This this small house. We had been told that the people that had lived there before us, there was two or three families that had lived there, and they had only stayed there for maybe a month or a month and a half, and then moved out. Now I guess you can probably get know what you know what I'm getting to. The house was very haunted, and we had a minister come to the house, and he no longer was in the house. Maybe 10 minutes, and he said that there was a oh he got scared himself just being in the house.
 
 [02:33:12] Art Bell:  
 Sure.

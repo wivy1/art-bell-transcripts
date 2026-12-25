@@ -260,13 +260,13 @@ And at the end of the meeting, at the end of my presentation, which was I think 
 
 That afternoon, we had a two and a half hour workshop. There were I don't know twelve or so ten maybe workshop, and every doctor that presented a paper during that morning session had a workshop for two and a half hours.
 
-And I thought, boy, I really, I blew this one. And I figured that nobody would be in the workshop. And I thought, well, I'll go there and I'll just see one or two people. Well, I walked down there about fifteen minutes before I was due to start, and there was a large crowd. And I got down towards the room that I had been assigned, and I could not get in the door.
+And I thought, boy, I really, I blew this one. And I figured that nobody would be in the workshop. And I thought, well, I'll go there and I'll just see one or two people. Well, I walked down there about 15 minutes before I was due to start, and there was a large crowd. And I got down towards the room that I had been assigned, and I could not get in the door.
 
 [00:31:59] Art Bell:  
 Oh boy!
 
 [00:32:00] John Altshuler:  
-Got in the door, and it was just there were people standing there was no seating, and this was fifteen minutes before it began.
+Got in the door, and it was just there were people standing there was no seating, and this was 15 minutes before it began.
 
 And at the end of the workshop, two and a half hours later, I cannot tell you, I can't begin to tell you, the number of physicians that came up to me and told me about their own experience, and it was a revelation for me. I felt more that I was among my colleagues than rather felt like a complete outcast by noontime.
 

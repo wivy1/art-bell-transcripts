@@ -179,7 +179,7 @@ Well, it may be that it was a smaller issue than conspiracists sometimes think a
 Pretty weird, is what I'd say.
 
 [00:23:11] Linda Moulton Howe:  
-Well, and now you know why. Twenty-one years ago, after I had started my first research into what became the documentary film A Strange Harvest, that over the last 21 years, even though I have done a tremendous amount of television production and reporting in science, medicine, and the environment, that the mystery of unusual animal deaths that law enforcement and ranchers have long called mutilations has never let go because the phenomenon never stops, and no one has ever been arrested or arraigned on an animal mutilation charge anywhere in the world, and yet the phenomenon continues unabated.
+Well, and now you know why. 21 years ago, after I had started my first research into what became the documentary film A Strange Harvest, that over the last 21 years, even though I have done a tremendous amount of television production and reporting in science, medicine, and the environment, that the mystery of unusual animal deaths that law enforcement and ranchers have long called mutilations has never let go because the phenomenon never stops, and no one has ever been arrested or arraigned on an animal mutilation charge anywhere in the world, and yet the phenomenon continues unabated.
 
 [00:23:52] Art Bell:  
 Yeah, I think everybody should think a little bit about that. Through all of these, what thousands, I guess, of mutilations that have occurred over the years. Not one person has ever been caught or arrested.

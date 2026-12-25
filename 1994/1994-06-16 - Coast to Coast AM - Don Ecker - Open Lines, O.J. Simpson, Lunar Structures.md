@@ -652,7 +652,7 @@ Well, I've received some stuff, but I don't yet have the video, and I think the 
 Oh. Oh, I see.
 
 [00:49:40] Art Bell:  
-To everybody. There are going to be a hundred people that are going to get it, and I know I'm going to be one of the first.
+To everybody. There are going to be 100 people that are going to get it, and I know I'm going to be one of the first.
 
 [00:49:45] Caller 10:  
 Right. And if I recall, he was saying that you were going to possibly get it this week. And to be honest with you, I don't think I've been able to concentrate on anything but this.

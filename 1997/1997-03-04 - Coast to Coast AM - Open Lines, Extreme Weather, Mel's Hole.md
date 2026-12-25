@@ -4334,7 +4334,7 @@ But a lot of times when I go and I order, they put cheese on. That really makes 
 Why?
 
 [02:58:26] Art Bell:  
-I will drive back eight miles, and and demand to see the manager, and I don't settle for the cheese being scraped off either.
+I will drive back 8 miles, and and demand to see the manager, and I don't settle for the cheese being scraped off either.
 
 [02:58:36] Caller 63 (Chris):  
 Well, why is that?

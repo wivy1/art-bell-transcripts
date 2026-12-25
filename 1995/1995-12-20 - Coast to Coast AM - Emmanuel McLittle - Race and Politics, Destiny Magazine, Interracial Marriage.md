@@ -2004,7 +2004,7 @@ On my ranch?
 Yeah.
 
 [02:25:38] Emmanuel McLittle:  
-Oh, it's not that big. It's only twenty acres.
+Oh, it's not that big. It's only 20 acres.
 
 [02:25:41] Caller 14:  
 I'd love to come work with you for a week or two when you needed help in the spring or something.

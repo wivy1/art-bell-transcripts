@@ -392,7 +392,7 @@ This is supposed to occur because we wanted something quick that we could that w
 Right?
 
 [00:16:32] Vance Davis:  
-And it was supposed to happen within the next thirty days.
+And it was supposed to happen within the next 30 days.
 
 [00:16:35] Art Bell:  
 And it happened.
@@ -925,7 +925,7 @@ It was his boss from the White House.
 I see.
 
 [00:40:20] Vance Davis:  
-Okay. Next thing we know, about ten minutes later, he comes back and says, "Pack it up, we're leaving. They're being released." One guy was very upset about it. NIS guy. You heard of them?
+Okay. Next thing we know, about 10 minutes later, he comes back and says, "Pack it up, we're leaving. They're being released." One guy was very upset about it. NIS guy. You heard of them?
 
 [00:40:32] Art Bell:  
 Oh, sure.

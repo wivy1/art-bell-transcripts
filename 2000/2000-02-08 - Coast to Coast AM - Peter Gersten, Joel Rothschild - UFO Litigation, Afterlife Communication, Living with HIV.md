@@ -56,7 +56,7 @@ That is correct. So, and they had some cases called before they called the CAUS 
 Right.
 
 [00:08:56] Peter Gersten:  
-So there were close to about a hundred people there that came for that particular case. They came for this case from all over, and it was great.
+So there were close to about 100 people there that came for that particular case. They came for this case from all over, and it was great.
 
 [00:09:04] Art Bell:  
 Do you think that the that kind of attendance has any effect on a federal judge? You know, I mean, he can obviously see it's packed. There's tremendous interest in this. Does it? Would it have any subtle effect?
@@ -2450,7 +2450,7 @@ that happened to me.
 We're talking.
 
 [03:07:05] Caller 23 (Don):  
-I was flying through space at two thousand miles an hour.
+I was flying through space at 2,000 miles an hour.
 
 [03:07:07] Art Bell:  
 How do you know it was two thousand miles an hour?

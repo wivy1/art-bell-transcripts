@@ -1769,7 +1769,7 @@ And as far as Limbaugh goes, he'll throw out anything across the radio. He won't
 You don't want to do anything about it?
 
 [02:06:03] Caller 23 (Doctor Democrat):  
-Nothing at all, because Clinton is absolutely right. Now Clinton hasn't said a word about this for eighteen months. He's let those people run their mouths and run their mouths, and now he's getting fed up with it because they're throwing such dirty charges at him. It's the most dirty pool I've ever seen. I mean, it's okay to bash. It's okay to criticize his policies and dissect them and analyze them.
+Nothing at all, because Clinton is absolutely right. Now Clinton hasn't said a word about this for 18 months. He's let those people run their mouths and run their mouths, and now he's getting fed up with it because they're throwing such dirty charges at him. It's the most dirty pool I've ever seen. I mean, it's okay to bash. It's okay to criticize his policies and dissect them and analyze them.
 
 [02:06:24] Art Bell:  
 Well, okay, then I'll deal with it at this level. What do you think the president's criticism of Limbaugh will do? Will it bring Limbaugh to his knees?
@@ -3294,7 +3294,7 @@ Well, let me tell you, Vance was very interesting.
 Was he?
 
 [03:16:18] Caller 44 (Kevin):  
-And I saw him last night. There was a little discussion with about ten people, and I was able to wrangle my way into that, which was great.
+And I saw him last night. There was a little discussion with about 10 people, and I was able to wrangle my way into that, which was great.
 
 And then tonight, Andy had five new predictions, and I thought I might share them with you.
 

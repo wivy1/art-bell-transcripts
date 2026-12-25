@@ -470,7 +470,7 @@ Certainly.
 Can you tell us, Grant? Give us Bible Code 101. What is the Bible Code?
 
 [01:06:12] Grant Jeffrey:  
-Okay. First of all, the Bible Code is something that I heard about ten years ago in Israel during the trip that some Israeli mathematicians at Hebrew University were analyzing the Hebrew text of the Old Testament, and they had discovered a fascinating phenomena of equidistant letter sequence where they would find particular meaningful, in their mind, Hebrew words spelled out by skipping, let's say, every twenty-five letters, every fifty letters, maybe every seven letters,
+Okay. First of all, the Bible Code is something that I heard about 10 years ago in Israel during the trip that some Israeli mathematicians at Hebrew University were analyzing the Hebrew text of the Old Testament, and they had discovered a fascinating phenomena of equidistant letter sequence where they would find particular meaningful, in their mind, Hebrew words spelled out by skipping, let's say, every twenty-five letters, every fifty letters, maybe every seven letters,
 
 [01:06:44] Art Bell:  
 Right?

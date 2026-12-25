@@ -170,7 +170,7 @@ Thirty days.
 Yeah.
 
 [00:14:02] Amarillo Slim:  
-I know an attorney in Austin that bet a big figure that he could, and he didn't do it. I know about twenty people that tried it; no one ever did
+I know an attorney in Austin that bet a big figure that he could, and he didn't do it. I know about 20 people that tried it; no one ever did
 
 [00:14:10] Art Bell:  
 And couldn't do it.

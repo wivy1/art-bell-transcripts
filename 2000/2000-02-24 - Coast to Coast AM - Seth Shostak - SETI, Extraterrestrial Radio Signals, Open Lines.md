@@ -1583,7 +1583,7 @@ But suppose they have an antenna just like the one that's right outside the wind
 Okay.
 
 [01:48:40] Seth Shostak:  
-We would be able to pick up that signal with this system that you're looking at here, if their transmitter power is ten thousand watts. And ten thousand watts is probably less power than most of the stations that are carrying your program.
+We would be able to pick up that signal with this system that you're looking at here, if their transmitter power is 10,000 watts. And 10,000 watts is probably less power than most of the stations that are carrying your program.
 
 [01:48:51] Art Bell:  
 That's right. You're exactly right. So that's that's within reason.
@@ -1937,7 +1937,7 @@ Now it turns out that in the end, what this was was one of a European research s
 Oh sure.
 
 [02:13:11] Seth Shostak:  
-Yeah, it studies the sun and it's a million miles away more or less, and it's got a transmitter on board which is about ten watts.
+Yeah, it studies the sun and it's a million miles away more or less, and it's got a transmitter on board which is about 10 watts.
 
 [02:13:20] Art Bell:  
 Mm
@@ -1949,7 +1949,7 @@ Oh, it's really QRP if you will, but.
 That means low power.
 
 [02:13:23] Seth Shostak:  
-It's low power, but but ten watts for us is a lot of power, of course.
+It's low power, but but 10 watts for us is a lot of power, of course.
 
 [02:13:27] Art Bell:  
 Sure.

@@ -203,7 +203,7 @@ Yeah, it sure did. And I've always felt that the initial UFO wave that started i
 Me too.
 
 [00:21:41] Whitley Strieber:  
-Because the first real UFO events took place in, like in New Mexico. The Roswell crash took place thirty miles from, and one of the reasons it was kept so secret. Thirty miles from the only installation in the world, the 509th Bomb Wing at the Roswell Army Air Force, that had nuclear weapons.
+Because the first real UFO events took place in, like in New Mexico. The Roswell crash took place 30 miles from, and one of the reasons it was kept so secret. 30 miles from the only installation in the world, the 509th Bomb Wing at the Roswell Army Air Force, that had nuclear weapons.
 
 [00:22:08] Art Bell:  
 Right.

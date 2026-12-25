@@ -1051,10 +1051,7 @@ Okay. All right. Thank you very much, Art, and I enjoy your show very much.
 Oh, thank you. What Doc does is, and he's told me, he goes to a line of phone booths, and he just keeps dialing quarter after quarter after quarter. He keeps dialing on many phones until he gets through. All of my lines, every single one of them, is an air line. In other words, it can only go on the air. The numbers I give out are the only lines I've got. I've got no secret line, and I don't want one. These are all public lines. Period. West of the Rockies, you're on the air. Hi.
 
 [01:34:37] Caller 20:  
-Yeah,
-
-[01:34:38] Caller 20:  
-Art.
+Yeah, Art.
 
 [01:34:38] Art Bell:  
 Yeah, sir. Turn your radio off, please. Okay.
@@ -1454,10 +1451,7 @@ Yes, it is.
 So, I just wondered if you had ever heard of it.
 
 [01:50:30] Art Bell:  
-Ah,
-
-[01:50:31] Art Bell:  
-Yes, sir, I have heard of it.
+Ah, yes, sir, I have heard of it.
 
 [01:50:33] Caller 25:  
 Great.
@@ -2572,10 +2566,7 @@ And I'm hoping it'll get here tomorrow.
 Well, maybe it will. You're going to love it.
 
 [02:42:12] Caller 41 (Dan):  
-Well,
-
-[02:42:13] Caller 41 (Dan):  
-I hope so. I'm really getting excited about getting it.
+Well, I hope so. I'm really getting excited about getting it.
 
 [02:42:16] Art Bell:  
 Well, for good reason.

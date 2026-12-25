@@ -260,7 +260,7 @@ Okay.
 And your job is to, in a prescribed amount of time, I can't recall what it is. I think it's two or three minutes, something like that. To cause, you'll immediately see the random generation begin, and you will see, for example, if you have the moon on the left and the white noise on the right, you'll see a little bit of the moon begin to appear in the white noise, and a little bit of white noise begin to appear in the moon, and your job is to sit there and concentrate, and cause one picture to come solidly to the fore, or if the other way around, to cause it to go totally to white noise.
 
 [00:18:59] Charles T. Tart:  
-Oh, Art, this is very exciting because I wanted to do some research like that about twenty years ago, and the technology wasn't quite available.
+Oh, Art, this is very exciting because I wanted to do some research like that about 20 years ago, and the technology wasn't quite available.
 
 [00:19:06] Art Bell:  
 Well, it is now.

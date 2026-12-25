@@ -374,7 +374,7 @@ Okay. Well, just a real quick summary of what's going on. You know, when I was s
 You didn't have all the right stuff.
 
 [00:46:54] Brian Walker:  
-I didn't have all the right stuff. I mean, looking back at those, you know, the original Mercury Seven and what was required. I just some kind of gut instinct told me I was not going to get into space that way. And so I had a basically a childhood dream that I'd someday grow up and build my own rocket. And that kind of was always in the back of my mind. Although I don't, I think for most of my life it never seemed a reality I would approach. About ten years ago, I began to start experiencing success as an inventor, and suddenly this dream kind of reemerged. And since it had never been done yet, I started looking into what the possibilities were and would it really be possible to do this? And I've set a goal of attempting to make a flight straight up. It's not an orbital flight. I'm not going to reach orbital altitude or orbital velocity.
+I didn't have all the right stuff. I mean, looking back at those, you know, the original Mercury Seven and what was required. I just some kind of gut instinct told me I was not going to get into space that way. And so I had a basically a childhood dream that I'd someday grow up and build my own rocket. And that kind of was always in the back of my mind. Although I don't, I think for most of my life it never seemed a reality I would approach. About 10 years ago, I began to start experiencing success as an inventor, and suddenly this dream kind of reemerged. And since it had never been done yet, I started looking into what the possibilities were and would it really be possible to do this? And I've set a goal of attempting to make a flight straight up. It's not an orbital flight. I'm not going to reach orbital altitude or orbital velocity.
 
 [00:47:43] Art Bell:  
 Yeah, but 30 miles. You're going up 30 miles, right?
@@ -665,7 +665,7 @@ Of what kind of fuel?
 Oh yeah, yeah. All right.
 
 [01:06:28] Brian Walker:  
-The way this thing works basically is 90% pure peroxide. When it reacts with silver, is a very violent reaction that produces steam as it expands. The old Bell rocket belt, which you've seen in James Bond and you know a million different places, that is the same type of fuel and the same type of motor, so I've got this fuel tank. It's 30-gallon tank. It's a ten inches diameter, eight feet long, and then surrounding it every ninety degrees, there's a four inch diameter carbon fiber sleeve, which is nine feet long, and those that whole assembly will fit over the pneumatic launcher, which is also seen there on the site. There's a four big blue tubes, and what happens is that at forty pounds of air pressure, that will deliver two thousand pounds of lift. So the moment the engine is initiated, the compressed air will actually it'll actually boost the whole rocket into the air, accelerating it to thirty miles an hour in eight feet, and that gives it its momentum, and it overcomes the fact that it's not sitting still. It doesn't require the engine to overcome the dead weight.
+The way this thing works basically is 90% pure peroxide. When it reacts with silver, is a very violent reaction that produces steam as it expands. The old Bell rocket belt, which you've seen in James Bond and you know a million different places, that is the same type of fuel and the same type of motor, so I've got this fuel tank. It's 30-gallon tank. It's a 10 inches diameter, 8 feet long, and then surrounding it every 90 degrees, there's a four inch diameter carbon fiber sleeve, which is 9 feet long, and those that whole assembly will fit over the pneumatic launcher, which is also seen there on the site. There's a four big blue tubes, and what happens is that at 40 pounds of air pressure, that will deliver 2,000 pounds of lift. So the moment the engine is initiated, the compressed air will actually it'll actually boost the whole rocket into the air, accelerating it to 30 miles an hour in eight feet, and that gives it its momentum, and it overcomes the fact that it's not sitting still. It doesn't require the engine to overcome the dead weight.
 
 [01:07:38] Art Bell:  
 So you're catapulting yourself, really?
@@ -731,7 +731,7 @@ Yes, it'll be very, very much adrenaline. But I'll tell you quite honestly, I lo
 But a clipboard, yeah.
 
 [01:12:02] Brian Walker:  
-You hold a clipboard out, and at sixty miles an hour, you lose control of it if you turn it.
+You hold a clipboard out, and at 60 miles an hour, you lose control of it if you turn it.
 
 [01:12:06] Art Bell:  
 That's right.

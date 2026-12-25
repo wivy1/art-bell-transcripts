@@ -68,7 +68,7 @@ No ears, no nose, no mouth. Slits on it, and the eyes were large, slanted, large
 How big would you say this creature was?
 
 [00:18:15] Philip J. Corso:  
-Well, it wasn't even five feet tall. In fact, I thought it was a small child when I first saw it.
+Well, it wasn't even 5 feet tall. In fact, I thought it was a small child when I first saw it.
 
 [00:18:20] Art Bell:  
 Okay.

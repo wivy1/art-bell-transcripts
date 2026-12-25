@@ -3830,7 +3830,7 @@ And then the star that they ended up looking at was in a place called Cortland.
 Yes.
 
 [02:34:24] Caller 11:  
-Well, you'll be interested to know that from the airport, Brookfield is approximately ten miles east by southeast, whereas Cortland is ten miles north by northwest.
+Well, you'll be interested to know that from the airport, Brookfield is approximately 10 miles east by southeast, whereas Cortland is 10 miles north by northwest.
 
 [02:34:37] Art Bell:  
 Not the track the star would have taken.

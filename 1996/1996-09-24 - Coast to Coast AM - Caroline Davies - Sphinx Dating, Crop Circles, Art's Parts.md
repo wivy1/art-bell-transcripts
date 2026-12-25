@@ -1742,7 +1742,7 @@ Yeah.
 What is that like?
 
 [01:38:22] Caroline Davies:  
-Well, you know, my observation is that it's different for everybody, and I've seen amazing things happen to various people personally. For me, I've gone in there when there have been a group of ten people, and then on numerous occasions when there have been groups of just four people, you know, for very long periods of time, six to eight hours.
+Well, you know, my observation is that it's different for everybody, and I've seen amazing things happen to various people personally. For me, I've gone in there when there have been a group of 10 people, and then on numerous occasions when there have been groups of just four people, you know, for very long periods of time, six to eight hours.
 
 [01:38:47] Art Bell:  
 Right.

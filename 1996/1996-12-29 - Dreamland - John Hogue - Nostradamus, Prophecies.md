@@ -346,7 +346,7 @@ I just wanted to tell them that I'm sitting here in Ohio in the snow belt and it
 60 degrees in Ohio?
 
 [00:47:16] Caller 2 (Steve):  
-Yep, it was sixty degrees yesterday, and it was about fifty-eight today.
+Yep, it was 60 degrees yesterday, and it was about fifty-eight today.
 
 [00:47:20] Art Bell:  
 Well, where John Hogue is in Seattle, it looks like Ohio.

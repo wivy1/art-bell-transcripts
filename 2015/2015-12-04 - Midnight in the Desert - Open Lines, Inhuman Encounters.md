@@ -115,7 +115,7 @@ Looking out through the sunroof, we could see this thing dive bombing towards th
 Well, that's incredible. Its closest point in dive bombing you, how close was it?
 
 [00:19:41] Caller 1 (Tim):  
-Ah, ten feet, five feet.
+Ah, 10 feet, 5 feet.
 
 [00:19:43] Art Bell:  
 That's really close. Could you? Yeah, could you make out details, more details, when it was that close?

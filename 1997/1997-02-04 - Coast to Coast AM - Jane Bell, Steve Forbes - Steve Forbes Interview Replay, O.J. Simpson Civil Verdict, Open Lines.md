@@ -5106,7 +5106,7 @@ With a psych background, I'm sure you're going to stay on top of it.
 Well, I'll certainly see what I can do.
 
 [03:24:39] Caller 80 (Don):  
-And I've been through Pahrump on my way to Death Valley to run a hundred mile marathon back in '88. Back then it was like less than five thousand people. I know it's up to around twenty-eight thousand.
+And I've been through Pahrump on my way to Death Valley to run a hundred mile marathon back in '88. Back then it was like less than 5,000 people. I know it's up to around twenty-eight thousand.
 
 [03:24:53] Art Bell:  
 23,000, according to the newspaper last week.

@@ -260,13 +260,13 @@ About one quarter of the two hundred or so reports that we have.
 That's a bunch.
 
 [00:32:44] Jim Dilettoso:  
-That's a bunch. So if two hundred people of a population of two million have reported, what ratio of the population, if we use Nielsen numbers,
+That's a bunch. So if 200 people of a population of two million have reported, what ratio of the population, if we use Nielsen numbers,
 
 [00:32:55] Art Bell:  
 Sure
 
 [00:32:56] Jim Dilettoso:  
-That four thousand people represents the entire viewing population of America for television. If 200 people have reported to us, what percentage of the population actually saw it? So we believe that 10,000 people saw this.
+That 4,000 people represents the entire viewing population of America for television. If 200 people have reported to us, what percentage of the population actually saw it? So we believe that 10,000 people saw this.
 
 [00:33:13] Art Bell:  
 All right. Well, the Phoenix area is about two million, or plus or minus around two million people. It's a big city, seventh largest in America.

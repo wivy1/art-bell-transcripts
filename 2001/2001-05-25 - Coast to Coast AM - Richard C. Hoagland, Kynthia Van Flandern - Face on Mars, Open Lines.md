@@ -971,7 +971,7 @@ No, no, I do not agree. I emphatically do not agree.
 Okay. Well, we disagree.
 
 [01:09:40] Richard C. Hoagland:  
-This agency should have done this twenty years ago.
+This agency should have done this 20 years ago.
 
 [01:09:43] Art Bell:  
 With that, I agree.

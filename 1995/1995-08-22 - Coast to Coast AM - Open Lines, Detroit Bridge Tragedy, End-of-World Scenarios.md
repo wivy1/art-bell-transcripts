@@ -1711,7 +1711,7 @@ Thirty-three-year-old. You recall Kitty Genovese in New York City?
 I do. Yes.
 
 [02:03:57] Caller 24:  
-There were at least forty people. You know, this occurred, you know, in the middle of the morning too, where a man was beating and raping her in front of a brownstone.
+There were at least 40 people. You know, this occurred, you know, in the middle of the morning too, where a man was beating and raping her in front of a brownstone.
 
 [02:04:08] Art Bell:  
 That's right.

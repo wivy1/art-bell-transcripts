@@ -20,7 +20,7 @@ In the Dauphin Island Parkway cattle farm area of Mobile, the only tissue remove
 Linda, as a matter of interest, which predator is it that removes tongue and teeth?
 
 [00:03:51] Linda Moulton Howe:  
-As far as I know, Art, none of them are capable of doing the kind of surgery I've seen with my own eyes. And when I was in Colorado in January and presented the update on our research about animal mutilations the last twelve months, I showed the sheriffs a whole series of photographs done by Texas A&M and University of Utah wildlife specialists on what predators do do to cattle, to sheep, to goats. None of the photographs resemble any of the high strangeness Butlers cases, and it impressed the sheriffs. As in Alabama, the rancher knows that what he's dealing with is not predator, but for some reason we are still living in a time when it is easier to deny this strange phenomenon than it is to just simply face it, deal with it straightforwardly, and investigate it.
+As far as I know, Art, none of them are capable of doing the kind of surgery I've seen with my own eyes. And when I was in Colorado in January and presented the update on our research about animal mutilations the last 12 months, I showed the sheriffs a whole series of photographs done by Texas A&M and University of Utah wildlife specialists on what predators do do to cattle, to sheep, to goats. None of the photographs resemble any of the high strangeness Butlers cases, and it impressed the sheriffs. As in Alabama, the rancher knows that what he's dealing with is not predator, but for some reason we are still living in a time when it is easier to deny this strange phenomenon than it is to just simply face it, deal with it straightforwardly, and investigate it.
 
 [00:04:47] Art Bell:  
 Of course.
@@ -912,7 +912,7 @@ Mhm.
 A light people regression is actually a very almost like a sensor type of regression. It's very difficult to get, but this is you are not paranoid schizophrenic here or psychologically disturbed because of this. If anything, what you're experiencing is potentially a very therapeutic experience. I don't know how experienced the therapist that you were working with was in dealing with light people. This is not something that everybody has in their armamentarium, but it's got tremendous potential. The problem is, when I used to practice dentistry, this would be like taking out an impacted wisdom tooth. It's a very difficult situation to get data from.
 
 [01:14:28] Art Bell:  
-All right, what, what - I'm sorry, we're very short on time, about twenty seconds. What are the - who are the light people? What are you talking about?
+All right, what, what - I'm sorry, we're very short on time, about 20 seconds. What are the - who are the light people? What are you talking about?
 
 [01:14:35] Bruce Goldberg:  
 The light people basically are extraterrestrials, if you will, who actually came to the Earth, who actually created the karmic cycle. What they did was they inhabited the physical body of of man before there was Homo sapiens, and actually did a lot of nasty things which caused them to be trapped in the physical body, namely their energy, and that's why we have a karmic cycle. Well, that's that's credible. Alpha Centauri, among others is considered to be one of the sources.

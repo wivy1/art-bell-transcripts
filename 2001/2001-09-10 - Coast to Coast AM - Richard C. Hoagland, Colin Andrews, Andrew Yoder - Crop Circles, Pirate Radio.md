@@ -1720,7 +1720,7 @@ Yeah, for example, a station that's been active over the past few years is calle
 Metallica.
 
 [02:09:51] Andrew Yoder:  
-They use ten kilowatts.
+They use 10 kilowatts.
 
 [02:09:52] Art Bell:  
 Oh my gosh!

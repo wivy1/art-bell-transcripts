@@ -112,7 +112,7 @@ Hi. Good evening, Art. How are you?
 Okay, sir. Where are you?
 
 [00:29:43] Caller 2:  
-I'm in Suffern, New York, about forty miles outside the city.
+I'm in Suffern, New York, about 40 miles outside the city.
 
 [00:29:47] Art Bell:  
 Okay.
@@ -1564,7 +1564,7 @@ Yes. And look forward to that. My projection is that there'll be increasing inte
 Do you think that Russia and the U.S. have the power to virtually tell them they will not go to war?
 
 [01:42:02] Caller 23 (Sarah Jane Lee):  
-I don't know if they have the power to prevent, but they certainly have a lot of influence. I have a dream twenty-five years ago about Pakistan and India.
+I don't know if they have the power to prevent, but they certainly have a lot of influence. I have a dream 25 years ago about Pakistan and India.
 
 [01:42:13] Art Bell:  
 And that dream was?

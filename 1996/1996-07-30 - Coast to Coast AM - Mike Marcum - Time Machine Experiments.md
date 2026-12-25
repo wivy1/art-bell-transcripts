@@ -65,10 +65,10 @@ Yeah.
 Right. And then what? Reappeared?
 
 [00:06:39] Mike Marcum:  
-Yeah, about two feet away.
+Yeah, about 2 feet away.
 
 [00:06:42] Art Bell:  
-About two feet away, but it just flat disappeared. I mean, it was gone somewhere.
+About 2 feet away, but it just flat disappeared. I mean, it was gone somewhere.
 
 [00:06:46] Mike Marcum:  
 Yeah.
@@ -116,7 +116,7 @@ Well, we'll get to that moment. But I mean, how big were the electrodes on this 
 I use these three eight three eighth inch thick metal rods that are about about six feet long.
 
 [00:08:11] Art Bell:  
-Six feet long.
+6 feet long.
 
 [00:08:12] Mike Marcum:  
 Yeah.

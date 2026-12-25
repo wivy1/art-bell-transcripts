@@ -1201,7 +1201,7 @@ Working on When Good Pets Go Bad 2, not even one, producing the second episode, 
 Well, you- when you speak about reality TV, you keep referring to it almost as in the past tense. It's really still going on.
 
 [01:20:15] Burt Kearns:  
-Oh no! Reality TV has morphed into quite a different beast than it was ten years ago. Reality TV, the premonitions and the forecasts that were contained in the movie Network back in the '70s, which seemed so far out and so much the product of the imagination of Paddy Chayefsky, have come true in so many different ways.
+Oh no! Reality TV has morphed into quite a different beast than it was 10 years ago. Reality TV, the premonitions and the forecasts that were contained in the movie Network back in the '70s, which seemed so far out and so much the product of the imagination of Paddy Chayefsky, have come true in so many different ways.
 
 [01:20:40] Art Bell:  
 You think we're getting close to seeing the soothsayer on a network show somewhere? Network TV news show?

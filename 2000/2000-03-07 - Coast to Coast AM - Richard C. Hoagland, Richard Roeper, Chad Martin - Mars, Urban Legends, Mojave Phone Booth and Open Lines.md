@@ -2049,7 +2049,7 @@ Yeah, I read an article in the L.A. Times not long ago. It said ‘Mojave Ranger
 Why? Why would they? Why would they not? Well, because they don't want people spoiling the area environmentally?
 
 [02:08:27] Chad Martin:  
-Yeah, it's a natural preserve, and it's a place. It's not a place for tourists. Don't usually go. So if if people start crowding there, that means they have to go out of their way to drive fifteen miles up that road just to make sure things are right. At least fifteen miles. Well, I'm sure. Yeah, it's fifteen miles from the nearest paved road.
+Yeah, it's a natural preserve, and it's a place. It's not a place for tourists. Don't usually go. So if if people start crowding there, that means they have to go out of their way to drive 15 miles up that road just to make sure things are right. At least 15 miles. Well, I'm sure. Yeah, it's 15 miles from the nearest paved road.
 
 [02:08:45] Art Bell:  
 What? That would not be easy to find.

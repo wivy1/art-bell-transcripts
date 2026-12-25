@@ -2173,7 +2173,7 @@ That's correct.
 In Hennepin County.
 
 [02:28:09] Caller 10:  
-That's correct. It was well publicized and well covered that people wanting to dial 911 couldn't get dial tone. This since this happened ten years ago was a small scale. It went away and nothing else about it. So it was kind of a hearing Gary North mention about that in the previous times that he was on, and keeping up with everything on his website, I thought that was very interesting, and brought that memory back.
+That's correct. It was well publicized and well covered that people wanting to dial 911 couldn't get dial tone. This since this happened 10 years ago was a small scale. It went away and nothing else about it. So it was kind of a hearing Gary North mention about that in the previous times that he was on, and keeping up with everything on his website, I thought that was very interesting, and brought that memory back.
 
 [02:28:39] Gary North:  
 There's no doubt in my mind that in a crisis situation, if the phones are still up, there will be so many calls to 911 or to the phone company or to the local power utility that you'll have the same kind of problem developing. And under those circumstances, you've got the added problem that most of the 911 systems are not year 2000 compliant. Very few of them are.

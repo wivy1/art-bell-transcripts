@@ -398,7 +398,7 @@ Which again, some of us have had some through a glass darkly visions. None of us
 Well, how does Brad Steiger know, or does Brad Steiger know, that the guardian angels or spirit guides, whichever you want to call them, are both, come from truly and absolutely an external source, and not from the God spot in Brad's brain?
 
 [00:36:30] Brad Steiger:  
-I've wrestled with that all of my life, and I have been-I don't say I'm special, but I have been blessed by having external physical manifestations that I give thanks in my prayers, and you know, people can say delusion or whatever, but I know, and you know, it's that noetic quality. The strongest, passionate UFO advocates I know are those that ten years ago called me an idiot, and now they've had a personal experience, and no one can convince them that they didn't see the UFO or a ghost or a spirit or whatever.
+I've wrestled with that all of my life, and I have been-I don't say I'm special, but I have been blessed by having external physical manifestations that I give thanks in my prayers, and you know, people can say delusion or whatever, but I know, and you know, it's that noetic quality. The strongest, passionate UFO advocates I know are those that 10 years ago called me an idiot, and now they've had a personal experience, and no one can convince them that they didn't see the UFO or a ghost or a spirit or whatever.
 
 [00:37:12] Art Bell:  
 Yes,

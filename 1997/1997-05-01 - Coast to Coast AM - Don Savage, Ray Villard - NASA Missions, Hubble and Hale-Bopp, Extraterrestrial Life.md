@@ -1670,7 +1670,10 @@ And if you correlate that with Velikovsky's writings, which I'm quite familiar w
 Oh, he's mentioned here all the time.
 
 [02:48:07] Caller 17 (Kevin):  
-Really,
+Really?
+
+[02:48:09] Art Bell:  
+Oh, yeah.
 
 [02:48:09] Caller 17 (Kevin):  
 I'm going to start listening more.

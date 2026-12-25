@@ -656,13 +656,13 @@ Yes, indeed, I saw Stargate.
 Good.
 
 [01:33:12] Graham Hancock:  
-And I saw the first twelve minutes of Stargate, and I which are about the only minutes of the film that are really any good.
+And I saw the first 12 minutes of Stargate, and I which are about the only minutes of the film that are really any good.
 
 [01:33:18] Art Bell:  
 And
 
 [01:33:19] Graham Hancock:  
-In those twelve minutes, the researchers of that film had clearly got into the latest work because they spoke of the connection with the Orion Correlation exactly, exactly, and they spoke of the geological weathering of the Sphinx. So that film, in a way, was up to date, and we find it interesting that they called the film Stargate because not many people know that Rostau, the ancient name for Giza, does literally mean gateway to the stars.
+In those 12 minutes, the researchers of that film had clearly got into the latest work because they spoke of the connection with the Orion Correlation exactly, exactly, and they spoke of the geological weathering of the Sphinx. So that film, in a way, was up to date, and we find it interesting that they called the film Stargate because not many people know that Rostau, the ancient name for Giza, does literally mean gateway to the stars.
 
 [01:33:46] Art Bell:  
 That was going to be my question, Graham, might along with whatever else may be there, might there in effect be a gateway?

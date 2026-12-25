@@ -1042,7 +1042,7 @@ If you jump into that sphere, you would pop out in Alpha Centauri.
 Right.
 
 [01:15:22] J. Richard Gott III:  
-And you would have gone there. It'd only maybe be ten feet through the wormhole instead of four light-years.
+And you would have gone there. It'd only maybe be 10 feet through the wormhole instead of four light-years.
 
 [01:15:28] Art Bell:  
 Gotcha.

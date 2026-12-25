@@ -1347,7 +1347,7 @@ And we're about five miles west of the Everglades.
 Ah,
 
 [01:58:34] Caller 16:  
-Five miles east, excuse me.
+5 miles east, excuse me.
 
 [01:58:36] Art Bell:  
 Well, so then you'd be right. right. You'd probably be right in the area where this sucker'd hang out.

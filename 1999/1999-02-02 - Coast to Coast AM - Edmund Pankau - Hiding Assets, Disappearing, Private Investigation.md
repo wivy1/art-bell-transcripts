@@ -1210,7 +1210,7 @@ Oh yeah.
 Do you have a big staff that works for you, or a small.
 
 [01:09:46] Edmund Pankau:  
-I used to. I used to have a staff of more than sixty people, and a couple years ago I said, "I'm working for them. They're not working for me." And I sold my branches to my staff, and I just do what I want to do now,
+I used to. I used to have a staff of more than 60 people, and a couple years ago I said, "I'm working for them. They're not working for me." And I sold my branches to my staff, and I just do what I want to do now,
 
 [01:10:01] Art Bell:  
 Which is mostly the opposite of what you did do.
@@ -1383,7 +1383,7 @@ All right.
 Ed, now 10 years ago, when I was a little bit younger and stupid, I screwed up on my driver's license, and the wonderful Commonwealth of Pennsylvania decided that I won't be able to get my license back until around 2020, which would make me about 50 years old. Okay, so in the meantime, I drive around because I have to. I have to make a living, but I'm kind of tired of being paranoid. And my question to you, sir, is simple: If I was to move to another state, like maybe out west, how does that work with the driver's license? Is there reciprocity laws where I can't get license in another state. Do you have any information on that?
 
 [01:21:48] Edmund Pankau:  
-Well, yes. Many states have reciprocity, but the problem is it doesn't always make the computer. If you went and applied for a license in another state, they ask you on the form, "Has your license been suspended in another state?" And you have to answer that question. But they don't have the means, unless it's put in the big FBI computer, the NCIC, to know that your license, particularly if it was ten years ago, was suspended in another state.
+Well, yes. Many states have reciprocity, but the problem is it doesn't always make the computer. If you went and applied for a license in another state, they ask you on the form, "Has your license been suspended in another state?" And you have to answer that question. But they don't have the means, unless it's put in the big FBI computer, the NCIC, to know that your license, particularly if it was 10 years ago, was suspended in another state.
 
 [01:22:18] Art Bell:  
 Well, then what does he put down? No.

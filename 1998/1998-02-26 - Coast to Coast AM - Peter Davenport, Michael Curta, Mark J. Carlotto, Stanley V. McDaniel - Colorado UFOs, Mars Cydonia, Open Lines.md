@@ -2354,7 +2354,7 @@ Park Forest. It's just south.
 Just south of, okay.
 
 [02:51:13] Caller 16 (Bill):  
-And they estimated it to be fifty feet long, and the head would be thirty feet high.
+And they estimated it to be 50 feet long, and the head would be 30 feet high.
 
 [02:51:19] Art Bell:  
 Oh my God.

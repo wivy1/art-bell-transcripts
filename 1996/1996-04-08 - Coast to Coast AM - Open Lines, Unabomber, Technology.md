@@ -362,7 +362,7 @@ I've never heard of it before. In the eighties, my husband, ah, suffered a, a ma
 I'm sorry.
 
 [00:52:39] Caller 7:  
-And we were waiting. We knew it was bad, and there wasn't much hope. But fifteen days went by. He lingered, and we were in the lounge. No, he was in the intensive care, and we were in the lounge just across the hall from the intensive care, and just about one door down. Like you get the picture. Yes, sir.
+And we were waiting. We knew it was bad, and there wasn't much hope. But 15 days went by. He lingered, and we were in the lounge. No, he was in the intensive care, and we were in the lounge just across the hall from the intensive care, and just about one door down. Like you get the picture. Yes, sir.
 
 [00:53:09] Caller 7:  
 I do.
@@ -1537,7 +1537,7 @@ By the way, where are you?
 I'm calling from Lincoln, Nebraska.
 
 [01:44:53] Art Bell:  
-All right. I am going to make you go to the kitchen in about ten minutes.
+All right. I am going to make you go to the kitchen in about 10 minutes.
 
 [01:44:59] Caller 18:  
 Okay.

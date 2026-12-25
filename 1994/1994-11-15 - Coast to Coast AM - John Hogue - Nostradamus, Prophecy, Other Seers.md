@@ -598,7 +598,7 @@ Well, basically, I had had a very- It was back in 1981 on Ash Wednesday in March
 
 Then I was at the door, and I couldn't go any farther. I had this immense feeling that something, like you were saying before, big was going to happen, something momentous. It felt like a little ant that was going to be crushed by something I couldn't even see. And I said to my mother, I said, "Why, why can't I get out of here? What is happening?" And then I just just hovered and waited there at the door, and then something kind of just pushed me out. Got in the car.
 
-Twenty minutes later, I was going through an intersection in Long Beach, and someone ran the red light at 55 miles an hour and hit me in the driver's door of my my little two-door Maverick. And I mean, it was quite an amazing experience to see the force of that collision. I was wearing my seat belt, that's why I'm still here. It was almost like steel and metal, plastic started ripping away from me like garments, like sheets being ripped. It was amazing to see the fluidity of things in that one shattering moment. And at that moment, I was propelled into a-
+20 minutes later, I was going through an intersection in Long Beach, and someone ran the red light at 55 miles an hour and hit me in the driver's door of my my little two-door Maverick. And I mean, it was quite an amazing experience to see the force of that collision. I was wearing my seat belt, that's why I'm still here. It was almost like steel and metal, plastic started ripping away from me like garments, like sheets being ripped. It was amazing to see the fluidity of things in that one shattering moment. And at that moment, I was propelled into a-
 
 All I can explain is a golden void. It was vast, like the sky. It was everything and nothing at the same time. Very paradoxical experience.
 
@@ -724,7 +724,7 @@ I mean, one thing I experienced when I was out of my body in that state was that
 Wow!
 
 [01:13:52] John Hogue:  
-And then she stopped and folded her hands thoughtfully. And later, a few weeks afterwards, I asked her what she was feeling at the time, and what she told me. What I recall her saying is, "After you called, I went into the kitchen and started cutting vegetables and cutting carrots. And about twenty minutes into it, I realized you were not coming, and something terrible had happened to you. I just had this feeling that something very bad had happened, and I got the phone call, and from the hospital." So that was some objective verification of what I was experiencing outside of my normal conscious state.
+And then she stopped and folded her hands thoughtfully. And later, a few weeks afterwards, I asked her what she was feeling at the time, and what she told me. What I recall her saying is, "After you called, I went into the kitchen and started cutting vegetables and cutting carrots. And about 20 minutes into it, I realized you were not coming, and something terrible had happened to you. I just had this feeling that something very bad had happened, and I got the phone call, and from the hospital." So that was some objective verification of what I was experiencing outside of my normal conscious state.
 
 [01:14:31] Art Bell:  
 Well, if something like that wouldn't change your life forevermore, I cannot think of anything that would.

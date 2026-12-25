@@ -956,7 +956,7 @@ It was so stunning to me that, and I connected the whole thing back to Sirius, y
 And maybe truly our fathers and mothers. Yeah. What do you think would be? And obviously this is just speculation, but I mean, what do you think their motivation for continually visiting here would be?
 
 [01:34:19] David B. Sereda:  
-Okay, well I've got some scientific data on that, and again, going back to the water balls, one of the first things I said to Doctor Nuth, and remember, the Sirians are known as the water gods, who in Egypt said they ruled the planet ten thousand years ago from the waters. Now, water balls being dropped on our atmosphere seems kind of odd at first, but when you consider-
+Okay, well I've got some scientific data on that, and again, going back to the water balls, one of the first things I said to Doctor Nuth, and remember, the Sirians are known as the water gods, who in Egypt said they ruled the planet 10,000 years ago from the waters. Now, water balls being dropped on our atmosphere seems kind of odd at first, but when you consider-
 
 [01:34:43] Art Bell:  
 No, actually, you know what, David? It doesn't. I mean, I've heard scientists, astronomers, say that they too believe, in fact, that's how Earth was originally seeded. If you believe in evolution, that comets and ice balls crashing into the atmosphere are what seeded Earth with life. That's a fairly mainstream view, and there are a lot of people who think these things come crashing into our atmosphere all the time, not comet size, but about the size you're talking about.

@@ -601,7 +601,7 @@ This is participatory science. It's grassroots. It's a bunch of us with our back
 So folks, if you've got a satellite dish out there, an old C band dish, don't toss it away. We've got a use for it. For you, want to help? Stay right there.
 
 [01:06:53] Art Bell:  
-Incredible piece of music that is. That's Stevie Nicks, of course. And you know, I saw Stevie Nicks the other day, and she's not aging. Has anybody else out there noticed that Stevie Nicks is not aging? All the rest of us are. What is Stevie doing? I swear, she looks the same as she did twenty years ago.
+Incredible piece of music that is. That's Stevie Nicks, of course. And you know, I saw Stevie Nicks the other day, and she's not aging. Has anybody else out there noticed that Stevie Nicks is not aging? All the rest of us are. What is Stevie doing? I swear, she looks the same as she did 20 years ago.
 
 [01:07:48] Art Bell:  
 Back now to the SETI League's Dr. Shuch. Doctor, welcome back.

@@ -798,7 +798,7 @@ Something in that neighborhood.
 And both of them over seven feet.
 
 [00:57:43] Caller 11 (Bugs):  
-At least they were. I can promise you that they were at least seven foot tall. They could even been taller.
+At least they were. I can promise you that they were at least 7 foot tall. They could even been taller.
 
 [00:57:50] Art Bell:  
 No clothing, right?
@@ -1603,7 +1603,7 @@ Well, you're in good company. A lot of people have seen it. We've had a million 
 Yeah. Okay. I don't know. I just called because I believe that that thing that that guy shot was real. Yeah,
 
 [01:39:54] Art Bell:  
-I do too. I don't. I don't. I don't blame him. I understand his reaction now. You know, he went on the air for thirty minutes. He was very. I had to talk to him very hard and talk him into going on the air, and I did, and now he's regretting it. And had he you know sat up and listened to the show, which is logical, he would do. He probably wasn't able to get sleep. I can understand. He's getting cold feet here.
+I do too. I don't. I don't. I don't blame him. I understand his reaction now. You know, he went on the air for 30 minutes. He was very. I had to talk to him very hard and talk him into going on the air, and I did, and now he's regretting it. And had he you know sat up and listened to the show, which is logical, he would do. He probably wasn't able to get sleep. I can understand. He's getting cold feet here.
 
 [01:40:19] Caller 24:  
 Yeah. I've got tempted to shoot that thing a couple times, but I mean, I'd get in trouble up here, you know. Get in trouble for anything for shooting a moose off. You know, you just shoot a moose, you get in a little trouble. So he never hurt me, so I just left it alone.

@@ -590,7 +590,7 @@ Well, then in that context, many things that people believe strongly and could b
 Yeah, I guess they believe it totally in the absence of evidence. Evolution is given the same qualities that the Christians would give to God. Evolution, in their mind, is given the ability to create life. It's given the ability to create matter and time and space and the whole universe that was created by this process, which we never observe.
 
 [00:48:21] Art Bell:  
-If it weren't for the fact that you believe that it was all initiated and created about six thousand years ago, then maybe you wouldn't be in much conflict at all with the evolutionaries, would you?
+If it weren't for the fact that you believe that it was all initiated and created about 6,000 years ago, then maybe you wouldn't be in much conflict at all with the evolutionaries, would you?
 
 [00:48:38] Kent Hovind:  
 Well, I taught science fifteen years, and it's always confusing to me. I guess here we are teaching kids something for which we don't ever see what we're claiming happened, and then, of course, it's obvious that absolutely no fossil could possibly count as evidence for evolution in a court of law, because you couldn't prove that bone had any kids. You certainly couldn't prove it had kids that were different. You know, and why on earth would we think a bone we found in the dirt can do something that animals today cannot do, which is produce something you know, radically different? The Bible says they bring forth after their kind, not after their species. You know, a dog, a wolf, and a coyote are the same kind of creature.

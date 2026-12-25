@@ -264,7 +264,7 @@ And and but eventually, everyone pretty much walked away without any blame or to
 So they really had to find an official way to sort of spread the blame around and not clobber anybody. But the truth was they simply could not explain it.
 
 [00:15:11] Bill Miller:  
-Right. And then three months later, an inbound light freighter, an inbound light freighter is coming up the bay, and it runs into the Sunshine Skyway Bridge and knocks it down. What thirty-five people died?
+Right. And then three months later, an inbound light freighter, an inbound light freighter is coming up the bay, and it runs into the Sunshine Skyway Bridge and knocks it down. What 35 people died?
 
 [00:15:24] Art Bell:  
 What?

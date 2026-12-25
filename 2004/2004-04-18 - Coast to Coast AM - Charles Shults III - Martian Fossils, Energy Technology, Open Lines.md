@@ -1256,7 +1256,7 @@ And wouldn't it be possible to put a much smaller yet effective radio telescope 
 Oh yes.
 
 [01:52:38] Caller 1:  
-Maybe like ten meters across or something.
+Maybe like 10 meters across or something.
 
 [01:52:40] Art Bell:  
 Absolutely.

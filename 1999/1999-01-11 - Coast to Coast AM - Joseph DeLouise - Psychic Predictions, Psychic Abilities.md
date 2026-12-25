@@ -1387,7 +1387,7 @@ Ah, let's see. First thing, I don't feel I'm that famous. And the reason for tha
 Yeah, but you were pretty famous for a while. I mean, not everybody goes on Carson or Susskind or Merv Griffin, whatever.
 
 [01:38:43] Joseph DeLouise:  
-Merv Griffin. Yeah. Well, that's because thirty years ago there weren't too many psychics. There were maybe a half a dozen.
+Merv Griffin. Yeah. Well, that's because 30 years ago there weren't too many psychics. There were maybe a half a dozen.
 
 [01:38:50] Art Bell:  
 But I mean, for a while you had fame. And

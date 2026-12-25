@@ -1706,7 +1706,7 @@ Mhm. How could it possibly have been in Bush's best interest to allow something 
 I agree.
 
 [02:43:01] Candice DeLong:  
-In fact, that only three thousand people were killed was miraculous. It should have been a lot more.
+In fact, that only 3,000 people were killed was miraculous. It should have been a lot more.
 
 [02:43:06] Art Bell:  
 Yeah, I agree with all that. I remember the morning that it occurred; they were saying there could have been as many as fifty thousand people in the buildings. West of the Rockies, you're on the air with Candice DeLong.

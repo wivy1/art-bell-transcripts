@@ -233,7 +233,7 @@ They went through several levels of changes. The time period that of the of its 
 That's a lot of land.
 
 [00:36:05] Gordon-Michael Scallion:  
-Yeah, so it was a very large landmass. In fact, at one time, the lowlands of Atlantis were parts of the Florida Straits, parts of New England, parts of Virginia. So, and then the Mississippi kind of divided the United States. There was a large inland sea there at one time. Then Atlantis went through several destructions. The first two destructions were caused by the technology they were using. This was some thirty thousand years ago, when they literally used the tech. they had developed in such a way as it released or it ignited large gas pockets underneath the plate that supported the whole little continent, and that blew it apart.
+Yeah, so it was a very large landmass. In fact, at one time, the lowlands of Atlantis were parts of the Florida Straits, parts of New England, parts of Virginia. So, and then the Mississippi kind of divided the United States. There was a large inland sea there at one time. Then Atlantis went through several destructions. The first two destructions were caused by the technology they were using. This was some 30,000 years ago, when they literally used the tech. they had developed in such a way as it released or it ignited large gas pockets underneath the plate that supported the whole little continent, and that blew it apart.
 
 [00:36:59] Art Bell:  
 You know, you know, Gordon. There are stories that Tesla himself actually caused earthquakes. It was able to cause earthquakes. Now, you never. It's hard to separate myth from fact when you research Tesla, but it is said, and there were witnesses to the fact that he did that. And that's the same energy you're talking about, isn't it?
@@ -3384,13 +3384,13 @@ Usually, about every fifteen twenty minutes, we've got a mile long freight eithe
 They do that in the middle of the night and wake your butt up, huh?
 
 [04:18:59] Caller 27:  
-It keeps the population constant here. Wellington, I can't understand this. You've got thirty thousand people in Pahrump and one traffic light.
+It keeps the population constant here. Wellington, I can't understand this. You've got 30,000 people in Pahrump and one traffic light.
 
 [04:19:07] Art Bell:  
 Well, yeah, well, I know we've got another coming soon.
 
 [04:19:10] Caller 27:  
-We've got nine thousand people in Wellington and probably six or seven traffic lights.
+We've got 9,000 people in Wellington and probably six or seven traffic lights.
 
 [04:19:14] Art Bell:  
 Do you really?

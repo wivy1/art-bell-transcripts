@@ -1797,7 +1797,7 @@ Where?
 So, in other words, he's. How far are you in in miles, land miles, from this underwater volcano?
 
 [01:55:41] Caller 26:  
-I'd say. Well, just guessing, maybe ten miles.
+I'd say. Well, just guessing, maybe 10 miles.
 
 [01:55:46] Art Bell:  
 Oh my!

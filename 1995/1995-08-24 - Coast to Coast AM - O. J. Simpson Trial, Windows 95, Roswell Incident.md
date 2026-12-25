@@ -680,7 +680,7 @@ If that ends up in a hung jury and they go to retry him, if the if the state ele
 Gil Garcetti has said if it's hung and it's even one juror, he'll retry.
 
 [01:19:00] Caller 9:  
-But let me ask you a question. How on earth will they ever find twelve people to, you know, for jury or alternates? If they sequestered this one for the whole trial, the whole nation is seeing.
+But let me ask you a question. How on earth will they ever find 12 people to, you know, for jury or alternates? If they sequestered this one for the whole trial, the whole nation is seeing.
 
 [01:19:13] Art Bell:  
 It's true.

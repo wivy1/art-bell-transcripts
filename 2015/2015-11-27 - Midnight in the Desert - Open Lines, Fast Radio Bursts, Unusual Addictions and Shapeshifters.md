@@ -958,7 +958,7 @@ You know, personal belief is that Jim Jones and the whole you know Jonestown thi
 Okay, wait, wait, wait! You can't leave it like that. What kind of conspiracy?
 
 [00:51:37] Caller 10 (Brandon):  
-Well, don't you find it odd that a thousand people would just kill themselves like that to start?
+Well, don't you find it odd that 1,000 people would just kill themselves like that to start?
 
 [00:51:44] Art Bell:  
 Well, if you study cults, you're going to find out why.

@@ -458,7 +458,7 @@ And and I remain a cockeyed optimist. Now I you know even even metaphysical writ
 I'm sure not.
 
 [00:46:57] Brad Steiger:  
-See, and I mean, look how far we've come in that. People are out there. You get the emails. I get the emails. I get the letters. You get the letters. It is making a difference. But you know, I've really stopped. I said to lecture audiences ten years ago, that I had resigned as caretaker of the universe,
+See, and I mean, look how far we've come in that. People are out there. You get the emails. I get the emails. I get the letters. You get the letters. It is making a difference. But you know, I've really stopped. I said to lecture audiences 10 years ago, that I had resigned as caretaker of the universe,
 
 [00:47:18] Brad Steiger:  
 And, you know, I see now that it's where each of us-we each have to make that choice-and it's for us as individuals to have that goal.

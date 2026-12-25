@@ -1639,7 +1639,7 @@ Yeah, it is our. But you know this. How much money does a person need? I mean, y
 Yeah, you certainly have taken your remote viewing abilities down a very different road than the rest of the team. And I don't hear the rest of the team criticizing you. They just, you know, there are inevitable questions when I have these other remote viewers on, and you know they'll ask people ask about you, and they they don't criticize you. They they really just sort of suggest that they don't look at those things.
 
 [02:04:14] Edward A. Dames:  
-I think they don't criticize me aren't because I took this public ten years ago, and they know that they would not have the audience that they have had I not broken that ground. That's why they don't criticize.
+I think they don't criticize me aren't because I took this public 10 years ago, and they know that they would not have the audience that they have had I not broken that ground. That's why they don't criticize.
 
 [02:04:26] Art Bell:  
 Okay, first time caller line. You're on the air with Major Ed Dames. Hi.

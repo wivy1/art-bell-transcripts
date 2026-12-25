@@ -1355,7 +1355,7 @@ Incidentally, if I can mention just once again, we're going to run a drawing. We
 Free, that's cool.
 
 [02:30:10] Boris Said:  
-So that will be those will be twenty people who will be official members of our team. We're going to give them windbreakers and t-shirts, and they're going to be witnesses to this.
+So that will be those will be 20 people who will be official members of our team. We're going to give them windbreakers and t-shirts, and they're going to be witnesses to this.
 
 [02:30:19] Art Bell:  
 At least they will have seen the tape, so they'll know what they're doing.

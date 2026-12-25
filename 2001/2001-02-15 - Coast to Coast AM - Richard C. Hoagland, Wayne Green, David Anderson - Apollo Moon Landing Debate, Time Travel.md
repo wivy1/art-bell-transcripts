@@ -1528,7 +1528,7 @@ So.
 All right. So a couple of questions, right?
 
 [01:43:32] Richard C. Hoagland:  
-Yeah, Doctor Anderson, I heard you about a year ago when you were on Art's show the first time, and I tracked down your website through Keith's links, and I couldn't really find any specific information. In tonight's interview, you're providing a lot more details. But the thing that I want to know is, have you ever heard of the work of a Doctor Bruce DePalma, brother of the famous director Brian De Palma, a physicist, who about twenty years ago was duplicating, or actually you were duplicating what he did, replicating very similar phenomenon with purely mechanical rotating systems.
+Yeah, Doctor Anderson, I heard you about a year ago when you were on Art's show the first time, and I tracked down your website through Keith's links, and I couldn't really find any specific information. In tonight's interview, you're providing a lot more details. But the thing that I want to know is, have you ever heard of the work of a Doctor Bruce DePalma, brother of the famous director Brian De Palma, a physicist, who about 20 years ago was duplicating, or actually you were duplicating what he did, replicating very similar phenomenon with purely mechanical rotating systems.
 
 [01:44:14] Art Bell:  
 What did what exactly did he do, Richard? What was involved?

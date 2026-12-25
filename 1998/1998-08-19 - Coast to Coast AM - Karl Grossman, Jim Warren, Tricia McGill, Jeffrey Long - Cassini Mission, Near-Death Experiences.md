@@ -914,7 +914,7 @@ Yes. Now, this lady had said to me that in the beginning she had a lot of vision
 Yes.
 
 [01:13:52] Tricia McGill:  
-But then this has been thirty-five years ago since this event, and she still is, in a way, psychic. But it's not nearly as strong as it used to be.
+But then this has been 35 years ago since this event, and she still is, in a way, psychic. But it's not nearly as strong as it used to be.
 
 [01:14:06] Art Bell:  
 All right. So then, there really does seem to be a kind of typical NDE experience: the tunnel, the light, the relatives, many times a life review. Is that kind of typical of an NDE? Am I missing something here? Obviously, seeing things in the external world that you couldn't possibly see, that sort of thing. Is that typical of an NDE, or am I missing some part?

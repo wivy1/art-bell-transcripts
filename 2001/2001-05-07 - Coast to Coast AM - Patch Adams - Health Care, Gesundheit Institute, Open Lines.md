@@ -2606,7 +2606,7 @@ And I have a little story I thought you might find very interesting.
 Sure.
 
 [02:53:27] Caller 24 (Paul):  
-There was a stigmatic nun who died about two hundred years ago.
+There was a stigmatic nun who died about 200 years ago.
 
 [02:53:32] Art Bell:  
 Yes.

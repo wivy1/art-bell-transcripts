@@ -252,7 +252,7 @@ Wow.
 [00:15:51] Karla Turner:  
 The-the object was hanging above the courthouse, stationary. There was no movement, no sound. It was not glowing with lights, but it was a burnished metallic color, coppery colored. It seemed to be a total sphere, complete sphere. And it was fairly large, given that it was that close, if it was as close as it appeared to be, which was right over the center of town.
 
-And he watched it, trying to figure out what the object might be-a weather balloon or even a movie prop, as I mentioned in the book. We lived in an area near Dallas where movies were often made on location, and it really, that was all he thought he was seeing, but he watched it for what he consciously perceived to be less than ten minutes. And when he turned around to walk back down the hill, because he'd given up on figuring it out, a significant amount of time had apparently passed he hadn't been aware of, and it was almost dark, whereas it had been quite daylight when he had gone up the hill.
+And he watched it, trying to figure out what the object might be-a weather balloon or even a movie prop, as I mentioned in the book. We lived in an area near Dallas where movies were often made on location, and it really, that was all he thought he was seeing, but he watched it for what he consciously perceived to be less than 10 minutes. And when he turned around to walk back down the hill, because he'd given up on figuring it out, a significant amount of time had apparently passed he hadn't been aware of, and it was almost dark, whereas it had been quite daylight when he had gone up the hill.
 
 [00:16:47] Art Bell:  
 Wow. So then, how much time are we talking about?

@@ -589,7 +589,7 @@ It is in the context of what Whitley and I were talking about. We were looking a
 Huh?
 
 [01:00:25] John Hogue:  
-And the thing that's usually happened there is if you look in the past and see what people have done in the past expecting their messiahs, they usually have a lot of expectations, which over sometimes centuries have been garnished and changed and made even stronger. And people are waiting for a certain kind of person to appear, and historically speaking, the person who actually does appear, who later with hindsight seems to be the one that was foreseen, like a Jesus, like a Buddha, ends up. The vast majority of people miss it. Just look back two thousand years ago.
+And the thing that's usually happened there is if you look in the past and see what people have done in the past expecting their messiahs, they usually have a lot of expectations, which over sometimes centuries have been garnished and changed and made even stronger. And people are waiting for a certain kind of person to appear, and historically speaking, the person who actually does appear, who later with hindsight seems to be the one that was foreseen, like a Jesus, like a Buddha, ends up. The vast majority of people miss it. Just look back 2,000 years ago.
 
 [01:01:02] Art Bell:  
 The vast majority of the people of the world miss Jesus.

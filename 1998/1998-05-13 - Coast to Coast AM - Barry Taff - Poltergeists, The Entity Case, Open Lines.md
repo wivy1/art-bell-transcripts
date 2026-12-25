@@ -1370,7 +1370,7 @@ I don't know. It sounds fine on this end.
 Ah, it and it was really loud before, but now it's kind of faded out. I don't know what happened. Weird. Well, I have experienced weird before. Believe me. All right, Wildcard Line, you're on the air with Doctor Barry Taff. Hi.
 
 [02:19:22] Caller 8 (Hal Beard):  
-Hi. This is Hal Beard. I'm in along the California, I mean the Carolina coast, and I've been. Thirty years ago, I started my own investigations and searching for an answer. And a few years later, I came across a book called "God Speaks." It was actually came out in 1956 by Dodd Mead, and it was written by a man called Meher Baba, and it outlined the whole story, everything that you're talking about, and it goes into the evolution and the involution of consciousness and what it means to all of us. And we're going we're at the end of times in the sense of going from the consciousness of intellectual reasoning into intuition, and that's the next step in humanity's journey back to the source.
+Hi. This is Hal Beard. I'm in along the California, I mean the Carolina coast, and I've been. 30 years ago, I started my own investigations and searching for an answer. And a few years later, I came across a book called "God Speaks." It was actually came out in 1956 by Dodd Mead, and it was written by a man called Meher Baba, and it outlined the whole story, everything that you're talking about, and it goes into the evolution and the involution of consciousness and what it means to all of us. And we're going we're at the end of times in the sense of going from the consciousness of intellectual reasoning into intuition, and that's the next step in humanity's journey back to the source.
 
 [02:20:18] Art Bell:  
 And you believe we are at the end of it.

@@ -1078,7 +1078,7 @@ Is that in the state of Illinois?
 Yes, it is.
 
 [01:14:48] Art Bell:  
-Well, that's quite a story, and I'm glad you made it through it all right. I I don't think I could have handled thirteen years of that, or even thirteen days.
+Well, that's quite a story, and I'm glad you made it through it all right. I I don't think I could have handled thirteen years of that, or even 13 days.
 
 [01:14:56] Caller 15:  
 Well, now if I move into a new house, if I have any, like, if I feel any presence, there is no way that I would live there.

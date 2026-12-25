@@ -633,7 +633,7 @@ Awkward.
 Awkward.
 
 [00:44:48] Gregory Paxson:  
-Okay, so she was literally outselling the other ten people in the office all by herself. She was selling more than all of the rest of them put together, and it was the first job she'd ever had. She'd been a housewife. And then she lost her voice. Curious, hmm?
+Okay, so she was literally outselling the other 10 people in the office all by herself. She was selling more than all of the rest of them put together, and it was the first job she'd ever had. She'd been a housewife. And then she lost her voice. Curious, hmm?
 
 [00:45:02] Art Bell:  
 It is curious, and it smacks of psychological, of course.

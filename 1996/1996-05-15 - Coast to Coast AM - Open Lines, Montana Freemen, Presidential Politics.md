@@ -65,7 +65,7 @@ Oh well, okay then, let's let's both to be people that Knew your character and k
 Well, of course, their character would have to be questioned also, and if it was twelve purse snatchers that was on the jury, I don't think you'd have that.
 
 [00:25:28] Art Bell:  
-Okay, well then, shall we go find twelve people who have floated hot checks? Would that be? Oh no,
+Okay, well then, shall we go find 12 people who have floated hot checks? Would that be? Oh no,
 
 [00:25:33] Caller 1:  
 Not at all. Actually, I don't think it was really hot checks they were doing. I think

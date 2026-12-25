@@ -338,7 +338,7 @@ On March 10, the conspiracy will be exposed. Yeah. Oh yes. You know, you think G
 Well, you did. Look, everybody needs to know. You wrote the book on this, and because the film decided not to credit, I'm sure glad Time Magazine did. I mean, this has been virtually your adult life's work.
 
 [00:28:16] Richard C. Hoagland:  
-Oh, for the last twenty years, it has. Yes. Because it's important. Look, if we really are not alone, if we really have lineal ancestral roots to go to a place like Mars, if somehow Mars is intruded in our biosphere and has tinkered and tweaked and made us who and what we are in the environment, what it is today. We need to know. And NASA did a report, as we all know, the Brookings report, thirty years ago, where it basically said, you know, if we find it, we're going to hide it because you can't take it. Brian De Palma, I think, sucker punched NASA.
+Oh, for the last twenty years, it has. Yes. Because it's important. Look, if we really are not alone, if we really have lineal ancestral roots to go to a place like Mars, if somehow Mars is intruded in our biosphere and has tinkered and tweaked and made us who and what we are in the environment, what it is today. We need to know. And NASA did a report, as we all know, the Brookings report, 30 years ago, where it basically said, you know, if we find it, we're going to hide it because you can't take it. Brian De Palma, I think, sucker punched NASA.
 
 [00:28:48] Art Bell:  
 All right, well, that's a good. We're running a little late here. Let's bring David Giammarco on and find out whether Brian De Palma sucker punched somebody or got sucker punched himself or what in the world's going on. David, welcome to the program.

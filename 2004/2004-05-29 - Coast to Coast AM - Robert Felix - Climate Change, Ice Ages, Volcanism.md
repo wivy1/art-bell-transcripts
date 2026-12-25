@@ -731,16 +731,16 @@ Lava?
 Actual lava,
 
 [01:21:51] Art Bell:  
-Thirty miles into the sky?
+30 miles into the sky?
 
 [01:21:52] Robert Felix:  
-Thirty miles into the sky.
+30 miles into the sky.
 
 [01:21:53] Art Bell:  
 Uh huh.
 
 [01:21:53] Robert Felix:  
-They calculate that if Yellowstone should go, everyone within six hundred miles radius would be killed almost instantaneously.
+They calculate that if Yellowstone should go, everyone within 600 miles radius would be killed almost instantaneously.
 
 [01:22:02] Art Bell:  
 My God!
@@ -758,7 +758,7 @@ That is what scientists believe. Yes.
 I suppose you would have if you get lava going thirty. Did you say thirty miles?
 
 [01:22:29] Robert Felix:  
-Thirty miles. The lava, thirty miles into the sky. Yeah, that's not a typo.
+30 miles. The lava, 30 miles into the sky. Yeah, that's not a typo.
 
 [01:22:34] Art Bell:  
 Thirty miles into the sky. That's hard to even contemplate. You would have you'd have falling rocks.

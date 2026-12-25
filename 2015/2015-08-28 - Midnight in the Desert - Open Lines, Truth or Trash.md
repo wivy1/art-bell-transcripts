@@ -3162,7 +3162,7 @@ Well, I know that, but we would we were really afraid that she was gonna hurt he
 And she actually jumped ten feet.
 
 [01:51:44] Caller 44 (Rob):  
-It was ten feet.
+It was 10 feet.
 
 [01:51:47] Caller 21 (Sharon):  
 Ah, I will say, Rob, I'm going to say it's trash.
@@ -3171,7 +3171,7 @@ Ah, I will say, Rob, I'm going to say it's trash.
 Trash. Okay, Sharon, not buying that one. Lewis,
 
 [01:51:56] Caller 23 (Lewis):  
-I'm going to say trash because, I mean, no one can jump ten feet.
+I'm going to say trash because, I mean, no one can jump 10 feet.
 
 [01:52:01] Art Bell:  
 No one. That's right. Terry.

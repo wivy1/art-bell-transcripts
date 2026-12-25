@@ -1351,7 +1351,7 @@ Well, in my newsletter in January, I estimated 400,000 killed and would die with
 Oh my god!
 
 [01:42:23] Jim Berkland:  
-It was up to eighty feet in places.
+It was up to 80 feet in places.
 
 [01:42:25] Art Bell:  
 That's incredible.

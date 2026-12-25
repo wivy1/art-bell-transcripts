@@ -475,7 +475,7 @@ Oh, good morning, Art. This is Ron in Redding, California.
 Yes, sir.
 
 [00:21:44] Caller 7 (Ron):  
-The last time we talked was about fifteen years ago. You had one radio station. How many you got now? 400?
+The last time we talked was about 15 years ago. You had one radio station. How many you got now? 400?
 
 [00:21:49] Art Bell:  
 Almost 500.

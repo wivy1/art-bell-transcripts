@@ -1277,7 +1277,7 @@ On the coast of BC, somewhere. I think I think somewhere near Victoria. You know
 Yes.
 
 [01:34:11] Caller 29 (Ron):  
-And it flew about three kilometers and banged into some somebody's garage. It hit.
+And it flew about 3 kilometers and banged into some somebody's garage. It hit.
 
 [01:34:20] Art Bell:  
 There was no explosion. Wait a minute. It hit somebody's garage.
@@ -1782,7 +1782,7 @@ It's not statistically. It's a very low probability, but it's not a zero probabi
 No, I wouldn't say No, I wouldn't say zero, but I would say zero point something.
 
 [02:11:41] Caller 41 (Lauren):  
-Yeah. But you got a hundred people that say that they saw a shooting star. Not a shooting star, but a missile.
+Yeah. But you got 100 people that say that they saw a shooting star. Not a shooting star, but a missile.
 
 [02:11:49] Art Bell:  
 something going up toward there. Yeah, that's right.
@@ -2812,7 +2812,7 @@ Hi. Hi, Art. This is now. Let me turn that off.
 That's good. Always turn off your radio.
 
 [03:01:50] Caller 55 (Milton):  
-Yeah, I turned the radio off, and then the TV came on. This is Milton Greenwood. I just wondered, you had one stoplight in a town of thirteen thousand people.
+Yeah, I turned the radio off, and then the TV came on. This is Milton Greenwood. I just wondered, you had one stoplight in a town of 13,000 people.
 
 [03:01:59] Art Bell:  
 Yeah.

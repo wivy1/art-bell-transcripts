@@ -524,7 +524,7 @@ The estimated sizes of these stones, they're roughly, they could be roughly abou
 Two by five.
 
 [00:44:28] Paul Weinzweig (recording):  
-Very large stones. And you know, that's about six feet by you know, fifteen feet, sixteen feet, something like that.
+Very large stones. And you know, that's about 6 feet by you know, 15 feet, 16 feet, something like that.
 
 [00:44:38] Linda Moulton Howe (recording):  
 And you mentioned possibly the same kind of look as the perimeter stones at Stonehenge, that kind of looking rectangular stones?

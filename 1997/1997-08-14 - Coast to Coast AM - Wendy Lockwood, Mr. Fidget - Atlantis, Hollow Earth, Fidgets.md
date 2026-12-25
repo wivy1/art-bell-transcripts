@@ -2103,7 +2103,7 @@ Yes, sir.
 All right, here you are once again. Now,
 
 [02:04:34] Mr. Fidget:  
-You wouldn't believe the crowd here. We got two, four, six, eight cars and like twelve people. And the guy from Radio Free Santa Cruz stopped by the pirate radio station, local. He's listening. He's broadcasting on one side and listening on the other.
+You wouldn't believe the crowd here. We got two, four, six, eight cars and like 12 people. And the guy from Radio Free Santa Cruz stopped by the pirate radio station, local. He's listening. He's broadcasting on one side and listening on the other.
 
 [02:04:49] Art Bell:  
 No.
