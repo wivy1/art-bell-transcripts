@@ -187,7 +187,7 @@ Yep.
 [00:22:11] Caller 1:  
 1900 was a multiple of 100, so there was no leap day in 1900.
 
-[00:22:16] Art Bell:  
+[00:22:16] Caller 1:  
 And
 
 [00:22:17] Caller 1:  
@@ -236,10 +236,10 @@ Gravity. Maybe you'll be the guy who will begin anew the study of near Earth orb
 I don't know what can be done to save the world.
 
 [00:24:15] Art Bell:  
-Well, I mean, noticing it enough ahead of time, you know, allows you to get to do whatever you're going to do. You're
+Well, I mean, noticing it enough ahead of time, you know, allows you to get to do whatever you're going to do.
 
 [00:24:23] Caller 1:  
-Right. I suppose you're right.
+You're right. I suppose you're right.
 
 [00:24:26] Art Bell:  
 You're

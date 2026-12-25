@@ -132,7 +132,7 @@ That's right.
 Kind of a surprise for everybody. What would that tend to indicate to you?
 
 [00:10:20] Tom Van Flandern:  
-Well, Richard is laughing because he deserves full credit for this suggestion. in their spectra, and if comets now have sodium, which was a surprise because they're supposed to be primitive bodies left over from debris that formed the solar system in the outer parts, but the next logical thing would be chlorine. And the reason that's logical is because when sodium and chlorine are together, you have salt, and that would imply that the water in the comets was salty, and that would imply that it came from an ocean, just salt water, as for example from a large planet that broke up and ejected these these things into space.
+Well, Richard is laughing because he deserves full credit for this suggestion. But if the comets have water, and we do see that in their spectra, and if comets now have sodium, which was a surprise because they're supposed to be primitive bodies left over from debris that formed the solar system in the outer parts, but the next logical thing would be chlorine. And the reason that's logical is because when sodium and chlorine are together, you have salt, and that would imply that the water in the comets was salty, and that would imply that it came from an ocean, just salt water, as for example from a large planet that broke up and ejected these these things into space.
 
 [00:11:13] Art Bell:  
 So is there any way in the traditional model of sodium would be present? In other words, literally a deposit. I imagine on this comet a deposit of sodium that would be necessary to create a tail, as in a mineral deposit that you would find, say, here on Earth.
