@@ -558,7 +558,7 @@ Major in Success. Yes. All right. It's about
 Success in your career and in your life.
 
 [00:58:49] Art Bell:  
-Did did any part of your book include a stunt like this?
+Did any part of your book include a stunt like this?
 
 [00:58:53] Patrick Combs:  
 You know the there's one part in my book that reminds me. There's two there's there's two parts in my book that remind me of this. Is I put a line in my book, in a chapter called Bold Decisions that does say some of the most exciting, adventurous things in your life will happen because you made a bold and irrational decision. And it was my way of saying to people that we all get inspiration. But if you try and think out every decision as if you're buying a home, sometimes you talk yourself out of a good thing.
