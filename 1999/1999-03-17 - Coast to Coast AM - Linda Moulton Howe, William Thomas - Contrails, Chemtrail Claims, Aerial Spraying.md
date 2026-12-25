@@ -1750,10 +1750,10 @@ Little northeast.
 Little northeast. All right. Okay.
 
 [03:19:28] Caller 12:  
-Maybe this is a good time of any to work on Experiment Number Eight. Maybe God can help destroy these evil people. I
+Maybe this is a good time of any to work on Experiment Number Eight. Maybe God can help destroy these evil people.
 
 [03:19:36] Art Bell:  
-don't even. But I don't even know what the hell we're dealing with. I you know I'm scared to death of that stuff as you know and I don't even know what we're dealing with here.
+I don't even. But I don't even know what the hell we're dealing with. I you know I'm scared to death of that stuff as you know and I don't even know what we're dealing with here.
 
 [03:19:45] Caller 12:  
 I have a few comments. my neighbors and I've noticed a lot of people around here have been getting the sickness, and it just don't go. It comes back, goes away, comes back, and it's bad. I purposely tried to expose myself, and I did. These sick people, and I would wouldn't get it. So I figured a flu I can catch it. Another thing, I seen small fighter jet flying over a school, and he took a sharp left and out the wingtips. I don't know if they do it. I seen the sprays, and be careful, Art. Watch it don't poison your mail on you. That'd be the next thing. But
@@ -1774,10 +1774,16 @@ Compared to this mess,
 yeah,
 
 [03:20:50] Caller 12:  
-this is
+This is pitiful.
 
 [03:20:51] Art Bell:  
-pitiful. Good point. Pitiful scene. And Joe Camel, we're beating him to death too.
+Good point.
+
+[03:20:52] Caller 12:  
+Pitiful scene.
+
+[03:20:53] Art Bell:  
+And Joe Camel, we're beating him to death too.
 
 [03:20:56] Caller 12:  
 Pitiful scene.

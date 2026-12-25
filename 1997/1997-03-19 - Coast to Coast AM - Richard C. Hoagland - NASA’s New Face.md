@@ -1094,7 +1094,7 @@ And I and I advocated the possibility that this was an important messenger, an i
 Yes.
 
 [01:38:01] Richard C. Hoagland:  
-For reasons having nothing to do with Charles Shram making Saturn-like objects.
+For reasons having nothing to do with Charles Shramek and Saturn-like objects.
 
 [01:38:05] Art Bell:  
 Right, right, right, right. But I did. I asked Alan Hale about Van Flandern's ideas, and he doesn't buy it.

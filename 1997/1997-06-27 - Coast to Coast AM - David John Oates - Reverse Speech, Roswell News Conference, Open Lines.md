@@ -880,7 +880,7 @@ Nice one, yes.
 I am constantly amazed by the implications of reverse speech. It In time, when the public and the authorities begin to realize that this is real, and it's more than just the ravings of a fringe group, when they begin to realize it's real, the implications are just staggering. I mean, it's staggering. There's nothing that you can hide anymore, and I believe that with every ounce of my being. This is the truth. Okay, so let's continue. Let's begin.
 
 [01:20:42] John Haynes (recording):  
-I'm sure I'd like to show you this book. Tell you it's eighteen dollars and head for the door. But there's two armed guards right there, and they're not going to let me out of that easily.
+I'm sure I'd like to show you this book. Tell you it's $18 and head for the door. But there's two armed guards right there, and they're not going to let me out of that easily.
 
 [01:20:48] Art Bell:  
 So that's his. I remember that. Yes,

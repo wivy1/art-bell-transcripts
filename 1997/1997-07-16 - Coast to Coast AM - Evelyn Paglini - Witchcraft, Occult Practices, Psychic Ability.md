@@ -1721,7 +1721,7 @@ It is like a conductor, and it is again the vibratory rate. It is a window. It i
 So it really.
 
 [02:44:04] Evelyn Paglini:  
-And that is not an exorbitant amount of money. I have known of crystals, depending on the inch in diameter, that have gone over a thousand dollars.
+And that is not an exorbitant amount of money. I have known of crystals, depending on the inch in diameter, that have gone over $1,000.
 
 [02:44:15] Art Bell:  
 Oh yeah.

@@ -1918,7 +1918,7 @@ Hi, Josh.
 Hello. I was wondering, have you ever heard anything more about that canister that's supposedly coming towards Earth?
 
 [03:01:01] Art Bell:  
-Ah, the one Ed Ames talked about.
+Ah, the one Ed Dames talked about.
 
 [03:01:03] Caller 21 (Josh):  
 Yes.

@@ -206,7 +206,7 @@ Yes, from what I hear from people like Lorraine Day, that is correct. I had the 
 Well, I think that I may believe that myself. 80%, eight out of ten. My God, that's literally going to. I know that in Bangkok, for example, the AIDS rate is frightening.
 
 [00:18:19] Lindsey Williams:  
-Don McElvany was in Bangkok recently, and when he came back, I think he's been on your program.
+Don McAlvany was in Bangkok recently, and when he came back, I think he's been on your program.
 
 [00:18:24] Art Bell:  
 He has.

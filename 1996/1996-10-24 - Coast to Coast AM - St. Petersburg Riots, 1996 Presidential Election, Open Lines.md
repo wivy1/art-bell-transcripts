@@ -976,7 +976,7 @@ I didn't say that.
 Well, I thought a week or so ago.
 
 [00:57:07] Art Bell:  
-Well, Linda Howl interviewed Mr. Hawass, the Egyptian curator official, and he indicated quite strongly that it was cancelled. There, I don't really want to say anything publicly here, but let us, let me just say, there may have been changes at Giza. I real, I can't go beyond that right now. I do know something about that, maybe, and I can't talk about it. So,
+Well, Linda Howe interviewed Mr. Hawass, the Egyptian curator official, and he indicated quite strongly that it was cancelled. There, I don't really want to say anything publicly here, but let us, let me just say, there may have been changes at Giza. I real, I can't go beyond that right now. I do know something about that, maybe, and I can't talk about it. So,
 
 [00:57:42] Caller 15 (Curtis):  
 Yeah, another interesting thing, you know that. studied the Bible somewhat in my life, and my father too, and my family, and it's amazing that they are not mentioned in the Bible anywhere. The pyramids, and them being-I guess they're like five thousand years old or so-so they're even before the Bible was written. But you would think, with Christ and all that around that area, that he would-I mean, they would have to be mentioned at least about-I don't know. But there's also books of the Bible that are missing, or or that weren't thoroughly the original Bible that was found. Whatever, there were pieces of different books that were possibly missing that maybe
@@ -2537,7 +2537,7 @@ Well, good thinking. That's good critical linear thinking, and I appreciate it.
 Thank you. I just wanted to let you know I enjoy your show, and I've been trying forever to get through to you, and I'm glad I finally did.
 
 [02:07:59] Art Bell:  
-I'm glad you did too. Thank you. That's that's good thinking. It's not out of line. It is as good as anybody's theory. If what Joyce Rally said last night is accurate, then there is every reason to believe that it could be the causative agent. With regard to the frog mutations, it certainly could be. West of the Rockies, you're on the air. Hi.
+I'm glad you did too. Thank you. That's that's good thinking. It's not out of line. It is as good as anybody's theory. If what Joyce Riley said last night is accurate, then there is every reason to believe that it could be the causative agent. With regard to the frog mutations, it certainly could be. West of the Rockies, you're on the air. Hi.
 
 [02:08:26] Caller 38:  
 Hi, Art Bell.

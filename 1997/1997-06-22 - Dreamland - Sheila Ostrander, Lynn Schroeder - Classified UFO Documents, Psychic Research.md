@@ -317,7 +317,7 @@ Yep.
 Also, I'm sure you're familiar because I think they've been on your program. A lot of the guys who were in our Stargate program, McMoneagle and Buchanan, and some of those people.
 
 [00:27:59] Art Bell:  
-I have almost interviewed everybody that was in Stargate. Stargate, of course, was the remote viewing program. Our own government spent twenty million dollars on it, and I imagine our program was infinitesimal compared to the Russians.
+I have almost interviewed everybody that was in Stargate. Stargate, of course, was the remote viewing program. Our own government spent $20 million on it, and I imagine our program was infinitesimal compared to the Russians.
 
 [00:28:15] Lynn Schroeder:  
 I think that's true. But when you talked about Hussein, I thought of that because I think it was Ed Dames or one of them that Hussein supposedly thought was trying to influence him and make him sick. Whether that's true, I have no idea.
@@ -752,7 +752,7 @@ Hi, Mike.
 Hi. I wanted to ask the opinion of your guests on something that I've been thinking about for a long time. Art's in a really unique position right now. He's got this new webcam that he's been using, and it's a lot of fun. And I think it would be a neat idea if he would do a psychokinetic experiment on the air with his webcam, where he could have all of his listeners try to bend a fork or something of that nature, and oh, you know I do that. You know I would catch it on film on your webcam.
 
 [00:59:26] Lynn Schroeder:  
-It sounds to be like somebody been looking at Uri Geller's site. I don't know if you have, but he lives in England and he has a site, and you can win a million dollars unless I get there first, where they have a fork or a spoon, one or the other, in a vault, and it's got a cam on it, and you have to register for the fifteen-minute thing, and if you can move it.
+It sounds to be like somebody been looking at Uri Geller's site. I don't know if you have, but he lives in England and he has a site, and you can win $1 million unless I get there first, where they have a fork or a spoon, one or the other, in a vault, and it's got a cam on it, and you have to register for the fifteen-minute thing, and if you can move it.
 
 [00:59:46] Art Bell:  
 Well, that's not Uri Geller, is it? That's what's his name.
@@ -761,7 +761,7 @@ Well, that's not Uri Geller, is it? That's what's his name.
 What's on his site?
 
 [00:59:51] Art Bell:  
-That's got the million-dollar offer out there.
+That's got the $1 million offer out there.
 
 [00:59:55] Lynn Schroeder:  
 No, that's Randi.

@@ -1841,7 +1841,13 @@ Oh my God!
 That he almost he he he would have hit me. He somebody had to hold him back physically and tell him, "She doesn't understand." Thank God, I never understood.
 
 [01:49:49] Art Bell:  
-Well, you know, let's talk about the Unabomber for a second. You remember Ted Kaczynski, the Unabomber? Yeah. His brother, as you know, turned him in.
+Well, you know, let's talk about the Unabomber for a second. You remember Ted Kaczynski, the Unabomber?
+
+[01:49:56] Caller 18:  
+Yeah.
+
+[01:49:58] Art Bell:  
+His brother, as you know, turned him in.
 
 [01:49:58] Caller 18:  
 Yeah, yeah.

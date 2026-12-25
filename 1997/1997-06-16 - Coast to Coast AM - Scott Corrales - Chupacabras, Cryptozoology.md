@@ -1890,7 +1890,7 @@ Hi.
 Yeah, is this still the free calling?
 
 [02:40:26] Art Bell:  
-I beg your pardon. No, it's not free calling anymore. Now it's twenty five cents per minute.
+I beg your pardon. No, it's not free calling anymore. Now it's 25¢ per minute.
 
 [02:40:32] Caller 22:  
 Okay. Well, that's okay. I just had a question for you. A couple months back, I was listening to your show, and you had gotten a fax from the girlfriend of a guy named Billy Bob or something like that, who was flying over Area 51.

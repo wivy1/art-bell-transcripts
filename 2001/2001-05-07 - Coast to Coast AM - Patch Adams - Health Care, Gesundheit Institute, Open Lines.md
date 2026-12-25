@@ -1645,7 +1645,7 @@ Yeah.
 [02:04:09] Art Bell:  
 Yeah. He's really what he says he is. Thank you very much. He's not a pretender. He's exactly what he represented himself to be here. He's very irreverent. He's very direct, and very opinionated, and that's exactly what he is. And he-he's also very real. In-in, you know, he is what he says he is, he doesn't charge anybody to treat him. So he's a rare person. That's why I wanted to interview him. Very rare person. By the way, if you want to donate to his tax-free organization, it's Gesundheit. Spell it any way you want. Post Office Box 98072, Washington, D.C. 90090. Let me give that to you again. All right, Gesundheit doesn't matter how you spell it. Have fun with that, I guess. P.O. Box 98072. Washington, D.C. 90090. I wrote that down, and I certainly hope I got it right. That's what this forum is for, in my opinion, is forwarding radical, stimulating ideas like his. Very different and very similar to the movie at the same time about Patch Adams, wouldn't you think? Wouldn't you say? Very, very similar. In a real life kind of way, and very different from the Hollywood way. I'm Art Bell. Good morning.
 
-[02:07:33] Ross Mitchell:  
+[02:07:33] Ross Mitchell (recording):  
 Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell.
 
 [02:08:08] Art Bell:  
@@ -2947,7 +2947,7 @@ Okay.
 [03:08:21] Art Bell:  
 Thank you. I'm certain of it. My toilet always goes clockwise. Now, obviously, he's going to-he's probably right-and I'm going to get a lot of email. But I've only ever seen it go one way. And all the rest of you are welcome to go now into your bathroom, fill the sink, pull the plug, watch it go down, and tell me which way it goes. To me, it's clockwise here where we are. Now, but who am I? It's what I've seen every time. Now I'm going to be watching for the rest of my life. Thanks a lot. Anyway, this is Coast to Coast AM.
 
-[03:09:48] Ross Mitchell:  
+[03:09:48] Ross Mitchell (recording):  
 Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295 to talk with Art. On the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [03:10:54] Art Bell:  

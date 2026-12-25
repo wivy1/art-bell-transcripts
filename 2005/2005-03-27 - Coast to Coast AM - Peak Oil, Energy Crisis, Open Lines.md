@@ -713,7 +713,7 @@ Well, you know, they said it in the '70s, and again, I was 16, 15, 15, living in
 [00:59:31] Art Bell:  
 Well, it was artificial, though. I mean, we were cut off, and so yeah, it was a crisis. But it was because we were cut off, not because it didn't exist.
 
-[00:59:38] Unknown Speaker 2:  
+[00:59:38] Caller 9 (Scott):  
 Yeah.
 
 [00:59:39] Art Bell:  
@@ -831,7 +831,7 @@ If necessary, and it came down to it, would you steal or even kill to feed your 
 [01:09:48] Caller 11 (Scott):  
 I wouldn't want to, but you know what, Art? The important thing isn't what I would do; it's what the guy next door would probably do. See, see, I might be a peaceful guy, but he's going to kill me, so I'd have to kill him to protect myself.
 
-[01:10:00] Unknown Speaker 3:  
+[01:10:00] Art Bell:  
 Yeah.
 
 [01:10:00] Caller 11 (Scott):  
@@ -1218,7 +1218,7 @@ Holy mackerel!
 [01:32:49] Caller 16 (Stephanie):  
 Well, when you consider how NAFTA and our globalization has brought down barriers for importing food into the United States, if a merchandiser can buy, for example, corn at much cheaper coming out of Mexico, where we do not even have the same regulations in terms of the chemicals that can be applied to it.
 
-[01:33:10] Unknown Speaker 4:  
+[01:33:10] Art Bell:  
 Right.
 
 [01:33:10] Caller 16 (Stephanie):  
@@ -1586,13 +1586,13 @@ I can do that.
 [01:48:13] Art Bell:  
 All right, good. Hold on. Yeah, baby. From the high desert, this is coast to coast AM. Don't you give up, baby?
 
-[01:48:28] Unknown Speaker 5:  
+[01:48:28] Unknown Speaker 2:  
 Don't
 
-[01:48:44] Unknown Speaker 6:  
+[01:48:44] Unknown Speaker 3:  
 True,
 
-[01:49:24] Unknown Speaker 7:  
+[01:49:24] Unknown Speaker 4:  
 Always
 
 [01:49:53] Ross Mitchell (recording):  
@@ -2326,12 +2326,12 @@ I know.
 Okay, you know, you're just a bit older than I am, and I can barely remember President Eisenhower. But the 1950s, you know, it's like everything happened in the fifties. Some people will say, "Okay, I got to believe that if this same scenario was going on, and if it was the 1950s today, I think that the president would be on television pretty quick, addressing the nation." Of course, television was brand new back then.
 
 [02:27:18] Art Bell:  
-Maybe so. Do you think that a president today could go on television and say, "I'm here to address the American people and tell them the truth about our immediate energy future," and then just lay out the whole truth? Could he do that? Could the American people take that kind of blunt reality? They,
+Maybe so. Do you think that a president today could go on television and say, "I'm here to address the American people and tell them the truth about our immediate energy future," and then just lay out the whole truth? Could he do that? Could the American people take that kind of blunt reality?
 
 [02:27:38] Caller 26 (Ron):  
-I think, yes, I think we could take it. But more of the problem is we don't want to take it.
+They, I think, yes, I think we could take it. But more of the problem is we don't want to take it.
 
-[02:27:46] Unknown Speaker 8:  
+[02:27:46] Art Bell:  
 Yeah.
 
 [02:27:47] Caller 26 (Ron):  
@@ -2524,7 +2524,7 @@ It's incredible. I agree with you, but look again. All of this said, we're runni
 [02:38:15] Caller 30:  
 May I interrupt you for one moment? Yes, it's important. If I may, I understand you have a lot of listeners. We and I'm speaking generally in Europe. We have very specific R and D going into number one, minimizing the use of gas in terms of consumption. It hasn't, as you know, the lifestyle in Europe is on par with America, at least. We basically are going into alternative energy research and development. We're doing biodiesel. We're doing a mix of electrical. In fact, I just did a photo shoot this weekend for EDF, which is Electricity of France. It was very interesting. All of their service vehicles are electric. Now, I'm not saying that that's the solution. In fact, we're drawing obviously. Where do we draw our power?
 
-[02:39:10] Unknown Speaker 9:  
+[02:39:10] Art Bell:  
 Energy.
 
 [02:39:10] Caller 30:  
@@ -2536,11 +2536,11 @@ Yes.
 [02:39:14] Caller 30:  
 And as you know that, and of course the nuclear refine. In fact, we're building more and more. But we are looking into, and this is going to cause a major controversy on the air. We are looking at zero point energy possibilities.
 
-[02:39:28] Unknown Speaker 10:  
-Oh
+[02:39:28] Art Bell:  
+Oh, well.
 
 [02:39:28] Caller 30:  
-Well. The Germans at Mercedes, for example, as you know, are developing hybrid cars that may be going into that possibility, and
+The Germans at Mercedes, for example, as you know, are developing hybrid cars that may be going into that possibility, and
 
 [02:39:36] Art Bell:  
 That's another. Well, that's really getting out on a limb. I thank you for the call all the way from Europe. I do appreciate it, but that's zero point maybe. But there's no zero point riding around on our roads right now or yours in France. So that's pretty far out on a limb. As for the rest of it, sure, Europe has adapted to higher prices. But look, the traffic clogs in Paris are pretty bad. I was there and I remember pretty bad indeed. So this is a worldwide problem, and I'm not suggesting we ought not. In fact, I'm sort of pleading with the powers that be to yes, go ahead and let us begin doing all of these things that will mitigate this and may push it a few years further away if we start doing them now. But I'm pointing out that we're not. We're not doing these things, and we have got to start, and we have got to start soon, and it's got to be done. This is one thing that, one place where I think the federal government does have a responsibility for all the things they get their fingers into where they ought not. This is one area where they should be very, very, very much involved because it is a national security issue. Our national security is at stake, so it is an appropriate place for our government to be. And where are they? First-time caller line, you're on the air.

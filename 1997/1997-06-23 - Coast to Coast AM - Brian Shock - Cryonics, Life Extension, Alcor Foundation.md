@@ -1434,7 +1434,7 @@ Wow! And what do they get?
 Well, I'll give them a brochure, an issue of the magazine, and a little bit of information on how to become an Alcor member.
 
 [02:12:52] Art Bell:  
-Really? The magazine shows here it goes for four and a half dollars.
+Really? The magazine shows here it goes for $4.50.
 
 [02:12:57] Brian Shock:  
 Right. Well, you know we always overprint a bit, so I give those out for free.

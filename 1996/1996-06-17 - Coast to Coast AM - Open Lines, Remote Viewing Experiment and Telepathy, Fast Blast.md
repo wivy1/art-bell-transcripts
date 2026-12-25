@@ -935,7 +935,19 @@ Well, I'm a you know the thing to do is send me a piece of email or a fax.
 Uh huh. I've contacted everybody here. You know, I'm already squared away with KSD, which is a local, your local affiliate.
 
 [00:52:50] Art Bell:  
-Really? Yeah. Well, okay. I guess that'd be a great way to begin it. You know, start your advertising on KSD. That's the way to work. And then, as it balloons, why come to come to our network?
+Really?
+
+[00:52:51] Caller 12:  
+Yeah.
+
+[00:52:52] Art Bell:  
+Well, okay. I guess that'd be a great way to begin it. You know, start your advertising on KSD.
+
+[00:52:56] Caller 12:  
+That's the way to work.
+
+[00:52:57] Art Bell:  
+And then, as it balloons, why come to come to our network?
 
 [00:53:01] Caller 12:  
 Hey, we got some good stuff
@@ -1109,7 +1121,13 @@ Yeah.
 No, I'm kidding. I really do remember. I remember lying in my crib, drinking out of a bottle-I can remember that for sure.
 
 [00:58:32] Caller 14 (Matt):  
-I think for me, it's probably when I was about five years old. It's about early as I can remember. But another thing I was going to tell you-you remember a couple weeks ago when the Japanese shot down one of our aircraft by accident? Yes. And you'll-you'll never guess what happened today. It's been on the news over here already, but I don't know if it already made the national news. But one of the Japanese aircraft had an accident today, and it was right, right in front of the control tower here at the naval air station. But the oddity of oddities is the squadron that lost the aircraft to the Japanese-their airplanes were parked right in front of where the aircraft hit the ground. so that was really a strange thing. It was almost like a sacrifice, saying, "Okay, here you can have this." You know, sorry about that. You can have this.
+I think for me, it's probably when I was about five years old. It's about early as I can remember. But another thing I was going to tell you-you remember a couple weeks ago when the Japanese shot down one of our aircraft by accident?
+
+[00:58:44] Art Bell:  
+Yes.
+
+[00:58:45] Caller 14 (Matt):  
+And you'll-you'll never guess what happened today. It's been on the news over here already, but I don't know if it already made the national news. But one of the Japanese aircraft had an accident today, and it was right, right in front of the control tower here at the naval air station. But the oddity of oddities is the squadron that lost the aircraft to the Japanese-their airplanes were parked right in front of where the aircraft hit the ground. so that was really a strange thing. It was almost like a sacrifice, saying, "Okay, here you can have this." You know, sorry about that. You can have this.
 
 [00:59:23] Art Bell:  
 One for one, huh?
@@ -1733,7 +1751,13 @@ Well, look, you're asking me questions that my son asked me, and I can't answer 
 Oh, hi, Art Bell. I’m so happy to talk to you. This is Sundae in Fairbanks, Alaska.
 
 [01:33:36] Art Bell:  
-Sundae? Uh huh. Were you born on Sunday?
+Sundae?
+
+[01:33:38] Caller 26 (Sundae):  
+Uh huh.
+
+[01:33:38] Art Bell:  
+Were you born on Sunday?
 
 [01:33:39] Caller 26 (Sundae):  
 Ah, no, I was born on a Wednesday.
@@ -3655,7 +3679,13 @@ Hi.
 This is Ellen from Arizona City, Arizona, and I think it's a creosote bush.
 
 [02:38:56] Art Bell:  
-You do, huh? Uh huh. All right, wild card line, you're on the air.
+You do, huh?
+
+[02:38:58] Caller 126 (Ellen):  
+Uh huh.
+
+[02:38:59] Art Bell:  
+All right, wild card line, you're on the air.
 
 [02:39:00] Caller 127:  
 Talk to the tree people often.

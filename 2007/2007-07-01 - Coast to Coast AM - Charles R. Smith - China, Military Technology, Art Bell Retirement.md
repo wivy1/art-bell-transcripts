@@ -1270,7 +1270,7 @@ Thank you.
 [02:11:08] Caller 14 (Mark):  
 Hey, I'm a defense and science journalist and a combat aviation air-to-air cameraman. I work for Combat Aircraft Magazine and string for Associated Press and Aviation Week and do do stuff for other people. And just wanted to kind of bring up the data on a couple of the ballistic missile programs that you had asked for. And number one, we never did get a warhead to warhead kill of any of the Scuds in Desert Storm. There wasn't a single one. There were a couple intercepts on fuel tanks and the ends of the fins, but we never did get a warhead to warhead strike.
 
-[02:11:51] Unknown Speaker 1:  
+[02:11:51] Art Bell:  
 Okay.
 
 [02:11:52] Caller 14 (Mark):  

@@ -138,10 +138,10 @@ Hey, yes.
 Like to say, glad to have you back.
 
 [00:27:38] Art Bell:  
-Thank you. Where? Long
+Thank you. Where?
 
 [00:27:40] Caller 3:  
-wait.
+Long wait.
 
 [00:27:40] Art Bell:  
 Yeah, where are you?
@@ -207,7 +207,7 @@ Yeah, well, you're doing a good job.
 All right, my friend. Thank you. Take care. West of the Rockies, you're on the air. Good morning.
 
 [00:28:43] Caller 4:  
-Good morning. I was wondering, when you talk to Ed Ames, will you ask him about the Han Hanford nuclear weapons plant?
+Good morning. I was wondering, when you talk to Ed Dames, will you ask him about the Han Hanford nuclear weapons plant?
 
 [00:28:52] Art Bell:  
 Do you live near Hanford?

@@ -1756,7 +1756,13 @@ You enjoyed.
 Yes, now I'd like to know when he gave his number there at the end of that three thousand. There was that some other some other number. I'd like to have that.
 
 [02:29:25] Art Bell:  
-Yeah, you're right. I'll tell you what. I'll bet you now. Somebody can tell me, but I would say go up to my website. I'll bet you there's a link to his, and you know how to get to mine, right? Yes. All right. So I think that that if I know Keith at all, there's already a link there.
+Yeah, you're right. I'll tell you what. I'll bet you now. Somebody can tell me, but I would say go up to my website. I'll bet you there's a link to his, and you know how to get to mine, right?
+
+[02:29:36] Caller 6 (Dominic):  
+Yes.
+
+[02:29:37] Art Bell:  
+All right. So I think that that if I know Keith at all, there's already a link there.
 
 [02:29:42] Caller 6 (Dominic):  
 Okay, I'll check it out. Anyway, what I'd like to say is one question for you. Who's got control of of Lake Mead? What happens when things get pushed to shove with California?

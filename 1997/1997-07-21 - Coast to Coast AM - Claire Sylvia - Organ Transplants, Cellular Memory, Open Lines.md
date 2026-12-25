@@ -2986,7 +2986,7 @@ The problem is they consider that an experimental procedure, although it's been 
 So no insurance, huh?
 
 [03:05:15] Caller 38 (Deborah):  
-Exactly. They suggested to me that I have about twenty to forty thousand dollars worth of bake sales and yard sales and raise the money on my own. And I was thinking, what you would think about something like that? Since it seemed like it would benefit the medical insurances to go ahead and do the double transplant now, which would save money in the long run, because if I continue to be diabetic, I would just, you know, wear out another kidney. You know, and I'm thinking.
+Exactly. They suggested to me that I have about $20,000 to $40,000 worth of bake sales and yard sales and raise the money on my own. And I was thinking, what you would think about something like that? Since it seemed like it would benefit the medical insurances to go ahead and do the double transplant now, which would save money in the long run, because if I continue to be diabetic, I would just, you know, wear out another kidney. You know, and I'm thinking.
 
 [03:05:43] Art Bell:  
 That's a good point. Doesn't make quite a lot of sense, and you know, the amount of money that diabetes in general eats up in medical bills must be a tremendous amount.

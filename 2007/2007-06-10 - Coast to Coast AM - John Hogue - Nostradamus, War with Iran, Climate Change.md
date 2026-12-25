@@ -910,8 +910,8 @@ Anyway, go ahead.
 [02:03:47] Caller 9 (Treetop):  
 Anyway, I heard a while back on the show-I forget who the guest was. It may have been the guest tonight. He's talking about Iran had these these Soviet missiles that they could annihilate our navy. These missiles could be launched from Iran,
 
-[02:04:03] Unknown Speaker 1:  
-Yes,
+[02:04:03] Art Bell:  
+Yes.
 
 [02:04:04] Caller 9 (Treetop):  
 And they travel erratically, and there's no way we could stop them before they got to our fleet. I just wanted to ask about that.
@@ -1045,7 +1045,7 @@ Yeah, it hit me that in a nutshell, that's what we were talking about. Tom in Ar
 [02:19:19] Caller 13 (Tom):  
 Good morning, Art. Long time no talk, Tom over here in Mesa, Arizona, 550 KFYI. I was wondering if Mr. Hogue and the Nostradamus prophecies or any of his insights has any foresight into the current immigration reform proposals or the security and prosperity pact they want to shove at us? And I listen on my radio.
 
-[02:19:48] Unknown Speaker 2:  
+[02:19:48] Art Bell:  
 Okay.
 
 [02:19:49] John Hogue:  

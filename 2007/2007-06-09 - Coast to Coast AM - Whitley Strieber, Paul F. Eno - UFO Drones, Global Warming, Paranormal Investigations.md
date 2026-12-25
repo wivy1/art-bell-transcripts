@@ -1259,7 +1259,7 @@ No, good question. What is it, Paul? Do you think that they are accessing?
 [02:23:18] Paul F. Eno:  
 Well, I think that what they're accessing is other bubble universes, as we've described. I think that pretty much explains all psychic and mediumistic phenomena. I think the individual person and their individual gifts will determine precisely what they access. One thing that bothers me about Ouija boards and séances and things is that people always assume that what they're told is true. I don't believe half the people I meet on the street, you know. And it's a matter of discernment and common sense. So I think what remote viewers are accessing is where they already are in a different place.
 
-[02:23:51] Unknown Speaker 1:  
+[02:23:51] Art Bell:  
 Okay.
 
 [02:23:52] Paul F. Eno:  

@@ -777,7 +777,7 @@ Yeah. So we dragged him out. We laid him out side by side. The male was probably
 [01:02:56] Art Bell:  
 Okay, Bugs, I want you to hold on. We'll be back to you shortly. We're coming toward a break, and Robert W. Morgan, hold on. Okay, so what do you think Bugs had just shot? Two creatures. We'll get more of a description. We'll get more of a story in a moment. Robert W. Morgan, Bigfoot researcher, and Bugs, whose real name, by the way, I have, along with a map to the location of the bodies of whatever it is you just heard was shot. Oh my! This is Coast to Coast AM.
 
-[01:04:36] Ross Mitchell:  
+[01:04:36] Ross Mitchell (recording):  
 Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:05:23] Art Bell:  

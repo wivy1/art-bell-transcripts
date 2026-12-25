@@ -675,7 +675,7 @@ It is. Now that's panentology. You know, the next thing a bunch of fundamentalis
 Oh, oh, we better get back to that, Dannion. If they want an autograph, that's quite a. That's a real. I autograph books. I know how tough it is. That's quite an offer.
 
 [01:09:00] Dannion Brinkley:  
-I have a chance to take the hardback and offer it like if you send me $13.50, I'll pay the postage and I'll sign whoever you want me to sign to it and have a hardback copy, which they don't exist anymore. I got all the rest of them there were, and it was my way of trying to cut the price and give people a personal way to have the book and in a simple way, just as one guy. And my name's Damien Brinkley. That's Post Office Box nineteen nineteen Aiken, A I K E N, South Carolina.
+I have a chance to take the hardback and offer it like if you send me $13.50, I'll pay the postage and I'll sign whoever you want me to sign to it and have a hardback copy, which they don't exist anymore. I got all the rest of them there were, and it was my way of trying to cut the price and give people a personal way to have the book and in a simple way, just as one guy. And my name's Dannion Brinkley. That's Post Office Box nineteen nineteen Aiken, A I K E N, South Carolina.
 
 [01:09:33] Art Bell:  
 Spell it again, please.

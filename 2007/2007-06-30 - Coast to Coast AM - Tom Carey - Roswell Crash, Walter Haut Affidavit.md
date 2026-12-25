@@ -1525,8 +1525,8 @@ I do not know who she's talking about.
 [02:20:51] Caller 12 (Diane):  
 All righty. Well, let me just tell you very quickly. I just recently, past couple of years, connected with a high school friend of mine, who we were very close, and we're still close today, and he told me he had a neighbor who was the son of a preacher who was asked to come out and pray over the bodies at Roswell.
 
-[02:21:16] Unknown Speaker 1:  
-Huh.
+[02:21:16] Art Bell:  
+Uh-huh!
 
 [02:21:17] Caller 12 (Diane):  
 And he told me that his father-he's a minister now himself-and he's in his sixties. And his father has since passed away. And and really, that's all I know, except that they had told the story about how another rancher or farmer was showing the the preacher. And I'm not sure about the son being there, but this is the story that he told my dear friend was that they he had his rancher neighbor had a piece of the material, and showed it to him, and was willing to give him a piece, except he said he couldn't cut it. But he they demonstrated how they could form it into a cone, put fire underneath it, and water in the cone, and of course the water was never affected. It didn't warm up, heat up, or anything.

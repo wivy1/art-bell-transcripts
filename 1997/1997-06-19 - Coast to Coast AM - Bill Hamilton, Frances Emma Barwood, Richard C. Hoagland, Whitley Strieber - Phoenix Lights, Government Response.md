@@ -500,7 +500,7 @@ And what I did for the reporter was to say it the following way: We have on the 
 Okay.
 
 [00:57:29] Richard C. Hoagland:  
-The only program I know that's available for, you know, under a hundred bucks that can do that.
+The only program I know that's available for, you know, under 100 bucks that can do that.
 
 [00:57:33] Art Bell:  
 By the way, thank you for the present. I have yet to load it into the computer, but I have Redshift too. Thank you.

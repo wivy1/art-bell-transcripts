@@ -1211,7 +1211,7 @@ Oh, that I know. That I fully agree with you. But that there's wholesale officia
 A lot of the I'm not even contesting that. A lot of the scandal that is plaguing the Catholic Church today about children. It isn't a coincidence that this is happening all over the country, and why the church is paying big money to keep it quiet.
 
 [01:45:27] Malachi Martin:  
-I know we're paying an offer, and we've paid since 1985. I think, with the Catholic Church in America, has had to shell out not quite a billion dollars in out-of-court settlements.
+I know we're paying an offer, and we've paid since 1985. I think, with the Catholic Church in America, has had to shell out not quite $1 billion in out-of-court settlements.
 
 [01:45:38] Art Bell:  
 Wow.

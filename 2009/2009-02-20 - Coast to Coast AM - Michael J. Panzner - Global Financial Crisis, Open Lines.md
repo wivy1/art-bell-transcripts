@@ -267,7 +267,7 @@ Thank you for making it, and have a very, very good morning.
 [00:31:32] Art Bell:  
 On the first-time caller line, you're on the air. Turn your radio off, please. Turn your radio off, please. There you go.
 
-[00:31:43] Unknown Speaker 1:  
+[00:31:43] Art Bell:  
 Okay.
 
 [00:31:45] Art Bell:  

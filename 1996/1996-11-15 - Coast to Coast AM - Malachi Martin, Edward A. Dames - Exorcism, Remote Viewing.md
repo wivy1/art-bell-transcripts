@@ -708,11 +708,17 @@ Yes.
 [01:09:33] Edward A. Dames:  
 In terms of the what one might call the shadow demons and their ilk, I happen to be very afraid of them. I am very. They scare the
 
-[01:09:43] Unknown Speaker 4:  
-Thank God you are
+[01:09:43] Malachi Martin:  
+Thank God you are.
 
 [01:09:44] Edward A. Dames:  
-Out of me. God. Yes, but but I I I'm not afraid that they will harm me because of my connection with God and with angels.
+Out of me.
+
+[01:09:45] Malachi Martin:  
+Thank God you are.
+
+[01:09:46] Edward A. Dames:  
+Yes, but but I I I'm not afraid that they will harm me because of my connection with God and with angels.
 
 [01:09:57] Malachi Martin:  
 Yes,
@@ -1113,8 +1119,8 @@ It
 [01:43:27] Art Bell:  
 Is. Yes. All right. Let us see if you are also traditional in the area of marriage for priests.
 
-[01:43:34] Unknown Speaker 5:  
-Yeah.
+[01:43:34] Malachi Martin:  
+Yes.
 
 [01:43:34] Art Bell:  
 Now you've been a priest a very long time, Father.
@@ -1329,10 +1335,7 @@ Please do. Please do.
 I want to hear it. And I, I bet it applies to your situation as well as mine. And it is that I watch the change. I'm only 51.
 
 [02:04:52] Malachi Martin:  
-Huh.
-
-[02:04:53] Unknown Speaker 6:  
-Good.
+Huh. Good heavens.
 
 [02:04:53] Art Bell:  
 You're 76.
@@ -1415,12 +1418,16 @@ Yes, first of all, wanted to say that it's fascinating. To I'm a little nervous 
 [02:07:01] Caller 1:  
 Dr. Malachi Martin. Reminds me of some detective story that he's in New York in the middle of the night, and he's mysterious and very fascinating. And I mean that as a compliment, though.
 
-[02:07:18] Unknown Speaker 7:  
+[02:07:18] Malachi Martin:  
 Yeah.
 
 [02:07:20] Caller 1:  
-So it just reminds me out of something out of an old detective novel or something. But Well, interesting.
+So it just reminds me out of something out of an old detective novel or something. But-
 
+[02:07:26] Malachi Martin:  
+Well, interesting.
+
+[02:07:28] Caller 1:  
 But what I wanted to ask was
 
 [02:07:31] Caller 1:  
@@ -1579,11 +1586,8 @@ Yes,
 [02:16:00] Caller 2 (Eliza):  
 Like this plane that just went down. Now they're saying it was a laser. I've always, I always had the, the assumption. I would say, you know, that it was. Am I going into a middle plateau without checks and balances there? Well, how do I respond?
 
-[02:16:19] Unknown Speaker 8:  
-I know.
-
 [02:16:19] Malachi Martin:  
-I'll tell you. My advice to you is this. My advice to you is this. If you have that ability and it comes up unbidden, do you understand me?
+I know. I'll tell you. My advice to you is this. My advice to you is this. If you have that ability and it comes up unbidden, do you understand me?
 
 [02:16:28] Caller 2 (Eliza):  
 Yeah.
@@ -1741,8 +1745,8 @@ Well, thank you very much. It's a it's a compliment, really.
 [02:21:13] Caller 4 (Tim):  
 Well, so that's why I'd like to ask you a question about you know choosing a religion to put your faith in.
 
-[02:21:20] Unknown Speaker 9:  
-Yeah,
+[02:21:20] Malachi Martin:  
+Yes.
 
 [02:21:21] Caller 4 (Tim):  
 Someone like me, I've never really been able to to do that because there's so many different religions that that claim to be the one way.
@@ -2227,7 +2231,7 @@ Good morning, Dr. Martin.
 [02:37:01] Malachi Martin:  
 Good morning, sir.
 
-[02:37:02] Unknown Speaker 10:  
+[02:37:02] Caller 10:  
 Hello.
 
 [02:37:03] Art Bell:  
@@ -2375,16 +2379,19 @@ Don't get familiar with what?
 Are you familiar with with First Timothy?
 
 [02:41:31] Malachi Martin:  
-First Timothy, yes, yes. Yeah,
+First Timothy, yes, yes.
 
-[02:41:34] Unknown Speaker 4:  
-Yeah,
-
-[02:41:34] Unknown Speaker 11:  
-Okay.
+[02:41:34] Caller 12:  
+Yeah, yeah, okay.
 
 [02:41:34] Malachi Martin:  
-What about it? What it says that they forbidding the the priests to get married. Yes, that that is there, all right. But the the the we're not talking about marriage prohibitions. We're talking about marriage for priests when we speak about priestly marriage.
+What about it?
+
+[02:41:36] Caller 12:  
+What it says that they forbidding the the priests to get married?
+
+[02:41:45] Malachi Martin:  
+Yes, that that is there, all right. But the the the we're not talking about marriage for bishops. We're talking about marriage for priests when we speak about priestly marriage.
 
 [02:41:56] Art Bell:  
 Ah, West of the Rockies. You're on the air with Dr. Martin. Hi.

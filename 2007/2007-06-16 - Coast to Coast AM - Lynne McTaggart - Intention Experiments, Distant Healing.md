@@ -1248,8 +1248,8 @@ Thank you.
 [02:02:07] Caller 9 (James):  
 I had a question about intent with your guest. I know that there's a big group growing right now to try and do some healing here on July seventeenth at eleven eleven Greenwich Mean Time.
 
-[02:02:20] Unknown Speaker 1:  
-Yeah,
+[02:02:20] Lynne McTaggart:  
+Yeah.
 
 [02:02:20] Caller 9 (James):  
 And I wanted to get her her take on that. It's becoming quite a global effort, I believe, right now, and I just wanted to get her her beliefs on that and to find out if there's any way that we could track some global statistics on. Oh, I don't know, deaths around that time, maybe within three days before and three days after.

@@ -92,7 +92,7 @@ Yeah, this hit a lot closer to home than I imagined, but I guess you should expe
 [00:19:30] Art Bell:  
 Well, all right. We did. We talked about it, and then all of a sudden, it really happened. So there you are. I wonder what we're going to do next. I'm like the last caller. I kind of wonder what's going to happen. I don't really know. I'm just speculating. Certainly, we're going to hit those terrorist camps, whether there's anybody there or not. They're not going to be used again for some time. I'm sure of it. Other than that, I don't know. You know, if you hit the infrastructure of that country, you're kind of bouncing the rubble around because it's already a disaster. You go hunt and Bin Laden, that's for sure. And I guess you fight Taliban troops. Beyond that, I'm not sure. But that's why I'm a talk host. I'm Art Bell. This is Coast to Coast AM.
 
-[00:21:24] Ross Mitchell:  
+[00:21:24] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:08] Art Bell:  
@@ -508,7 +508,7 @@ Yes, the ones that are actually suitable for anthrax are unavailable.
 [00:40:37] Art Bell:  
 I see. Wonderful news. All right, George. Thank you. I got to scoot. Here's another one on the banned list. The alleged banned list. I'm Art Bell.
 
-[00:42:00] Ross Mitchell:  
+[00:42:00] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:42:30] Art Bell:  
@@ -712,7 +712,7 @@ Again, Art, it would depend on the amount of dispersal, whether it's 100 grams o
 [01:00:36] Art Bell:  
 Lots of duct tape. Okay, I think I've got it. Hold it right there. We'll be right back. Craig O. Thompson is my guest. I'm Art Bell.
 
-[01:02:25] Ross Mitchell:  
+[01:02:25] Ross Mitchell (recording):  
 Well, call Art Bell from West of the Rockies at 1-800-618-8255, East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:02:59] Art Bell:  
@@ -922,7 +922,7 @@ Absolutely.
 [01:21:58] Art Bell:  
 Hold on, Craig. The question becomes, where is the top of the aerosol? Oh, sure. Hold on a second. We'll be right back. This is Coast to Coast AM. I'm Art Bell.
 
-[01:23:52] Ross Mitchell:  
+[01:23:52] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:24:27] Art Bell:  
@@ -1048,7 +1048,7 @@ This is not an easy question to answer, mainly because this comes from a man who
 [01:42:56] Art Bell:  
 All right, hold it right there, kind of like a spurned woman scenario, huh? I'm Art Bell, and this is Coast to Coast AM. We'll be right back.
 
-[01:44:10] Ross Mitchell:  
+[01:44:10] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:44:56] Art Bell:  
@@ -1234,7 +1234,7 @@ Sure.
 [02:04:11] Art Bell:  
 All right, stay right there. Craig O. Thompson is my guest. I'm Art Bell. This is Coast to Coast AM.
 
-[02:06:07] Ross Mitchell:  
+[02:06:07] Ross Mitchell (recording):  
 Take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:06:42] Art Bell:  
@@ -1432,7 +1432,7 @@ With a biological event, you would probably be contained within a region, within
 [02:24:40] Art Bell:  
 All right, hold it right there. We're at the half hour mark. Craig O. Thompson is my guest. I'm Art Bell.
 
-[02:26:14] Ross Mitchell:  
+[02:26:14] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:26:52] Art Bell:  

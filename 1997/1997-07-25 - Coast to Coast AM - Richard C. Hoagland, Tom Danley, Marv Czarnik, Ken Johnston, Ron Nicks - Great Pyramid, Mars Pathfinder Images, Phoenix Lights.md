@@ -605,7 +605,7 @@ Well, I started with a handheld scanner, and the handheld scanner was nice, exce
 Which is exactly what NASA is doing with these 360 degree panoramas. You can tell they're stitched, and you can.
 
 [01:00:13] Richard C. Hoagland:  
-Except they're not. They are the most atrocious stitching I've ever seen. If that's what our 150 million dollars has bought for this program, then we ought to go back to square one.
+Except they're not. They are the most atrocious stitching I've ever seen. If that's what our $150 million has bought for this program, then we ought to go back to square one.
 
 [01:00:23] Art Bell:  
 Okay, what I have noticed, Richard, is from a layman's point of view that there are lighter and darker exposures, and that's how I'm able to tell where the stitching occurs. And I think what you're probably saying is that the stitching is not accurate.
@@ -632,7 +632,7 @@ Well, the thing I was talking about is the imaging. We have come now twenty year
 Sure.
 
 [01:02:35] Richard C. Hoagland:  
-In 1976, the technology that we had to prosecute Viking, this billion dollar mission, with much more primitive cameras and much more primitive DSN, Deep Space Network operation, etc., etc., was amazing. It was seamless. It was flawless. When you look at the panoramas produced from those scans, they're cruder, their lower resolution, because the Itek scanning system was not CCD technology. It wasn't what's in the camera on Pathfinder now. Right. But the whole technology around it was working coherently so much better. Now we have modern digital computers. We have laptops. We have the internet. We have you know micro encoders. They know where this camera is pointed to within fractions of a fraction of a degree. And there are programs that exist which you can download from the internet yourself that would allow one to seamlessly stitch together with no flaws from the lander right out to the horizon within you know an hour or so, all these pictures. And yet, when you look at the web, when you look at what NASA is putting out there, it's amateur night. And gentlemen, Ken, Marvin.
+In 1976, the technology that we had to prosecute Viking, this $1 billion mission, with much more primitive cameras and much more primitive DSN, Deep Space Network operation, etc., etc., was amazing. It was seamless. It was flawless. When you look at the panoramas produced from those scans, they're cruder, their lower resolution, because the Itek scanning system was not CCD technology. It wasn't what's in the camera on Pathfinder now. Right. But the whole technology around it was working coherently so much better. Now we have modern digital computers. We have laptops. We have the internet. We have you know micro encoders. They know where this camera is pointed to within fractions of a fraction of a degree. And there are programs that exist which you can download from the internet yourself that would allow one to seamlessly stitch together with no flaws from the lander right out to the horizon within you know an hour or so, all these pictures. And yet, when you look at the web, when you look at what NASA is putting out there, it's amateur night. And gentlemen, Ken, Marvin.
 
 [01:03:55] Art Bell:  
 Well, Ken, I know is an expert in this area. Is that an accurate statement, Ken? Amateur night.

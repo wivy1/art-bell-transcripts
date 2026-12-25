@@ -1366,11 +1366,8 @@ Boy, well, you know as well as I do that when you have thousands of feet of ice 
 [02:01:27] Art Bell:  
 Well, he says if Antarctica was completely melted, most of the ice would go nowhere.
 
-[02:01:31] Unknown Speaker 1:  
-Yeah,
-
 [02:01:31] Peter Ward:  
-Well, that's nonsense. Well, ice would be gone if it's melted. The ice can't go anywhere because it isn't there anymore. It's water, and the water is going to go to the ocean, which is all connected, and cause a global rise.
+Yeah, well, that's nonsense. Well, ice would be gone if it's melted. The ice can't go anywhere because it isn't there anymore. It's water, and the water is going to go to the ocean, which is all connected, and cause a global rise.
 
 [02:01:43] Art Bell:  
 All right, he says. Let's see. Fully 90%, 95% of the greenhouse gas is water vapor, which global warmer apocalyptic computer models ignore. While there is less water vapor in drier climates like the Arctic and more in the tropics, average for all locations, water vapor is between 2% and 3% of the atmosphere, while carbon dioxide levels are 0.04%.

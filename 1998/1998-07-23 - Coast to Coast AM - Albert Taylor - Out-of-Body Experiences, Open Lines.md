@@ -71,7 +71,7 @@ You know, that's kind of like a human being ending up with one little extra piec
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:19:44] Art Bell:  
-Computer microprocessors modifying themselves. That's all I had to say about that. Mel Water's gun. Good Lord, this is already beginning to be a very interesting evening, isn't it? All right, back to the lines. West of the Rockies, you're on the air. Hi.
+Computer microprocessors modifying themselves. That's all I had to say about that. Mel Waters' gun. Good Lord, this is already beginning to be a very interesting evening, isn't it? All right, back to the lines. West of the Rockies, you're on the air. Hi.
 
 [00:20:12] Caller 3:  
 Hello.

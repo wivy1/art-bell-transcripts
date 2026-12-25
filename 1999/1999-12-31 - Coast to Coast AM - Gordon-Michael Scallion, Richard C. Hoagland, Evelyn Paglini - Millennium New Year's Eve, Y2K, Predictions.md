@@ -840,13 +840,13 @@ A lot of the technology that's that's in the in the military right now, the blac
 The kind of fuel cells that we hear NASA talk about in the in the shuttles.
 
 [01:50:49] Gordon-Michael Scallion:  
-Right, and now they're delivering. I'm on the list for one myself. I expect have have it here shortly. What
+Right, and now they're delivering. I'm on the list for one myself. I expect have have it here shortly.
 
 [01:50:56] Art Bell:  
-Are the claims? What does it? What will
+What are the claims? What does it? What will it do?
 
 [01:50:58] Gordon-Michael Scallion:  
-It do? It's there's several companies. PowerPlug is one of the largest ones. They're in there, and basically, it's large. It's the size of perhaps twice the size of a refrigerator. Currently, and basically, what it will do is it will produce up to 10 kilowatt of power using it's a hydrogen based system. So you know they they put it they they have a container that they load you up with, and you have your own little power plant. Now the the next evolution of this is it will have a heat reclaimer. So not only will it give you power, but it'll also give you heating and cooling.
+It's there's several companies. PowerPlug is one of the largest ones. They're in there, and basically, it's large. It's the size of perhaps twice the size of a refrigerator. Currently, and basically, what it will do is it will produce up to 10 kilowatt of power using it's a hydrogen based system. So you know they they put it they they have a container that they load you up with, and you have your own little power plant. Now the the next evolution of this is it will have a heat reclaimer. So not only will it give you power, but it'll also give you heating and cooling.
 
 [01:51:46] Art Bell:  
 Why not? Otherwise, it goes to waste. So
@@ -1322,13 +1322,25 @@ I'm calling from a place called Beersheva, or on the maps you'll find it as Beer
 Okay,
 
 [02:43:30] Caller 4:  
-And the Negev Desert, the southern half of the country. All right, my my climate here is like yours in Peru. We're both in the desert. Yeah, yeah, and we
+And the Negev Desert, the southern half of the country.
+
+[02:43:34] Art Bell:  
+All right.
+
+[02:43:35] Caller 4:  
+My my climate here is like yours in Peru.
+
+[02:43:38] Art Bell:  
+We're both in the desert.
+
+[02:43:40] Caller 4:  
+Yeah.
 
 [02:43:40] Art Bell:  
-Both have and we both have things buried in the desert
+Yeah, and we both have and we both have things buried in the desert too.
 
 [02:43:44] Caller 4:  
-Too. Yeah.
+Yeah.
 
 [02:43:45] Art Bell:  
 Yes, in the sense, right? Yes, I know. Well, it's great. You know, it's great to hear from Israel on this night, and I watched the the Middle East celebrations, and thank God, or Allah, or whoever you want to thank, it all seemed to go peacefully well.
@@ -1628,13 +1640,13 @@ Absolutely astounding. Yes,
 Amazing. When you consider that that thing was supposed to come to the United States originally.
 
 [03:01:52] Art Bell:  
-Oh, that's true, isn't it? Yes,
+Oh, that's true, isn't it?
 
 [03:01:54] Richard C. Hoagland:  
-It
+Yes, it is.
 
 [03:01:54] Art Bell:  
-Is. And and then and then I really loved the New York ball going down and hitting the the Discover Card sign.
+And and then and then I really loved the New York ball going down and hitting the the Discover Card sign.
 
 [03:02:00] Richard C. Hoagland:  
 Oh, don't get me started on the New York ball.
@@ -1649,13 +1661,13 @@ It was really awesome.
 I mean, I've got video. They've been doing kind of tests the last couple of days, and the Fox had some really good close-ups. And these things are spinning their little hearts out. And of course, the whole thing is called the Seven Rays Star of Hope. Well, as we say in the web piece, which if you go to it, it's the you know official hyperdimensional New Year New Post we have up there at the top. There's no doubt in anybody's mind. There can be no doubt that whoever planned these ceremonies is totally plugged in to this whole idea of the hyperdimensional tetrahedral, you know, Sirius celebration. Because the star was meant to represent the star Sirius. And if you look at the tarot, you know anybody who's a tarot expert out there in the audience, go to a go to a pack of tarot cards, and you will see that there is a tarot deck, which has the star as a seven-rayed star of hope, and it's called Thoth, T H O T H, which was the you know Egyptian god of wisdom and writing and academics and knowledge and all that, supposed to have built and constructed the Great Pyramid as part of the Egyptian mythos. So, even though we didn't have the the crowning of the Great Pyramid with the the capstone, you know, of Zahi's skull capstone.
 
 [03:03:57] Art Bell:  
-You know, earlier tonight, Richard, I heard an explanation about why they wouldn't let him do that, and they said, and I don't believe that they were afraid they would damage the pyramid. Oh
+You know, earlier tonight, Richard, I heard an explanation about why they wouldn't let him do that, and they said, and I don't believe that they were afraid they would damage the pyramid.
 
 [03:04:07] Richard C. Hoagland:  
-Come
+Oh, come on!
 
 [03:04:08] Art Bell:  
-On! Oh, what a bunch of crap! Now, I I was at the pyramid. They weren't going to damage the pyramid, and if they did, they would have fixed it.
+Oh, what a bunch of crap! Now, I I was at the pyramid. They weren't going to damage the pyramid, and if they did, they would have fixed it.
 
 [03:04:14] Richard C. Hoagland:  
 Well, but you can't really damage it because there is, as you know, this big iron spike sticks, you know, tripod up in the center, yeah, which goes to the presumed height. It kind of is a lightning rod that sticks up to where the the the four hundred and eighty seat pyramid would come to an apex to a point.
@@ -1715,10 +1727,10 @@ This is a Hoagland prediction, all right. And
 G.V. Nosyevsky.
 
 [03:07:21] Art Bell:  
-Nosyevsky. Oh, by the way, continue, Richard. Well, they
+Nosyevsky. Oh, by the way, continue, Richard.
 
 [03:07:26] Richard C. Hoagland:  
-Believe that there's about 400 years made-up history that they have discovered that's been kind of cloned in terms of modern history books, looking back at history of Europe, particularly the history of England.
+Well, they believe that there's about 400 years made-up history that they have discovered that's been kind of cloned in terms of modern history books, looking back at history of Europe, particularly the history of England.
 
 [03:07:39] Art Bell:  
 Figures.

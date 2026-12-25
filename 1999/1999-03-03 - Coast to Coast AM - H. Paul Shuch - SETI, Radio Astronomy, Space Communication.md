@@ -2053,10 +2053,10 @@ Yeah, I was just wondering, is with the ham radios, would be would there be any 
 Okay. That this question is unrelated to my guest, sir.
 
 [02:48:23] Caller 10:  
-Oh, it
+Oh, it is?
 
 [02:48:24] Art Bell:  
-is. Yes, it is. Okay.
+Yes, it is. Okay.
 
 [02:48:25] Caller 10:  
 Well, had one more.
