@@ -1149,7 +1149,7 @@ How are you, Art Bell?
 Yes,
 
 [01:15:21] Caller 10:  
-I can't believe it. My fingers are numb and not through.
+I can't believe it. My fingers are numb and I'm through.
 
 [01:15:23] Art Bell:  
 Where are you?

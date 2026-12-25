@@ -2331,10 +2331,10 @@ Yes, he did.
 No, he didn't.
 
 [02:40:55] Caller 49:  
-Well, you said he was on the first-time caller line. Wildcard
+Well, you said he was on the first-time caller line.
 
 [02:40:57] Art Bell:  
-Line.
+Wildcard line.
 
 [02:40:58] Caller 49:  
 Okay. Well, I thought you said first-time
