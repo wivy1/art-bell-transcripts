@@ -5,7 +5,7 @@
 **Topic:** UFOs and Nuclear Weapons  
 
 [00:00:00] Linda Moulton Howe:  
-Which might help explain the government's policy of silence about UFOs, and that is the intrusion of bases along the United States and Canadian borders in October 1975. Now I have learned there were other similar UFO intrusions at missile sites as early as 1967, eight years earlier. This weekend I interviewed former Air Force First Lieutenant Robert Salas, who was about 80 feet underground inside the capsule of a missile launch control center on March 16, 1967 at Malmstrom Air Force Base. It was early morning when a security guard above ground called to report a large, unidentified light. This first lieutenant, former first lieutenant Robert Salas.
+Which might help explain the government's policy of silence about UFOs, and that is the intrusion of bases along the United States and Canadian borders in October 1975. Now I have learned there were other similar UFO intrusions at missile sites as early as 1967, 8 years earlier. This weekend I interviewed former Air Force First Lieutenant Robert Salas, who was about 80 feet underground inside the capsule of a missile launch control center on March 16, 1967 at Malmstrom Air Force Base. It was early morning when a security guard above ground called to report a large, unidentified light. This first lieutenant, former first lieutenant Robert Salas.
 
 [00:01:01] Art Bell:  
 Good morning.

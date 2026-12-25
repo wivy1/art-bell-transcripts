@@ -761,7 +761,7 @@ Well, I'm waiting for other people to come forward and sort of verify and valida
 You're really interesting to listen to. I mean, on the one hand, very self-deprecating all the time. Here, I'm crazy. Not I'm crazy. It's crazy. It's crazier to say this, but you obviously firmly believe it.
 
 [01:31:07] David M. Jacobs:  
-Well, I do, and I think that that I let's put it this way: I'm persuaded by the evidence. I think that the evidence is is fairly strong, and for what I found, and I haven't found anything to go back on. In other words, in Secret Life, which came out in 1992, it's been nine years since that book came out. We've learned an awful lot since that book came out, and I look at that book and I say, you know, that's a pretty good book. There's a few things I changed in that book, but not much else. In other words, my own research and the research of others has not found much of anything that would take that book in a very different direction.
+Well, I do, and I think that that I let's put it this way: I'm persuaded by the evidence. I think that the evidence is is fairly strong, and for what I found, and I haven't found anything to go back on. In other words, in Secret Life, which came out in 1992, it's been 9 years since that book came out. We've learned an awful lot since that book came out, and I look at that book and I say, you know, that's a pretty good book. There's a few things I changed in that book, but not much else. In other words, my own research and the research of others has not found much of anything that would take that book in a very different direction.
 
 [01:31:47] Art Bell:  
 In other words, it's held up what you thought and wrote about then holds up today.

@@ -177,7 +177,7 @@ It is possible. It is possible that there is life in outer space. It is possible
 Well, you want to talk about giggle factors? Yes, it's possible we're not alone. It's even possible, for example, that we're being observed. It's even possible that the people who see these craft that are not simply not possible with the technology we know we have or anywhere close. That I mean, it's conceivable, Professor, that we are being visited.
 
 [00:56:49] Michio Kaku:  
-Right, and I think a correct scientific attitude is to try to you know test some of these theories. And I should point out that in 2008, in just two years' time, we may be able to settle many of these questions when the Kepler probe goes into outer space. It's scheduled for launch in June of 2008.
+Right, and I think a correct scientific attitude is to try to you know test some of these theories. And I should point out that in 2008, in just 2 years' time, we may be able to settle many of these questions when the Kepler probe goes into outer space. It's scheduled for launch in June of 2008.
 
 [00:57:11] Art Bell:  
 And its mission?

@@ -1057,7 +1057,7 @@ Well, it's hard to say. In my latest book, Visions, I tried to paint the world o
 The Antarctic giant hunks falling off?
 
 [01:53:29] Michio Kaku:  
-Yeah. In 1998, two years ago, went down as the warmest year ever recorded in the history of science.
+Yeah. In 1998, 2 years ago, went down as the warmest year ever recorded in the history of science.
 
 [01:53:35] Art Bell:  
 I know.

@@ -776,7 +776,7 @@ Our sun is a hydrogen-based sun. As the hydrogen atoms fuse, they produce an ato
 I reported that extensively on this program.
 
 [01:21:23] Donna Good Higbee:  
-Yeah. Then during July and August of '96, two years later now, the South Pole was actually moving around, sometimes as much as a thousand miles off its normal position, and pilots are having serious problems from time to time in this regard. End quote of his letter. But then I did some more work, and it said in the summer of '98, the Russian computer model showed that we passed the point where the geomagnetics could be reversed, meaning that whenever a system gets to that stage, it's going to go to zero.
+Yeah. Then during July and August of '96, 2 years later now, the South Pole was actually moving around, sometimes as much as a thousand miles off its normal position, and pilots are having serious problems from time to time in this regard. End quote of his letter. But then I did some more work, and it said in the summer of '98, the Russian computer model showed that we passed the point where the geomagnetics could be reversed, meaning that whenever a system gets to that stage, it's going to go to zero.
 
 [01:21:53] Art Bell:  
 Right.

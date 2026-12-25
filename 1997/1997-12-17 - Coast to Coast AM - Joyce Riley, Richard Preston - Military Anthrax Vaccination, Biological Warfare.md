@@ -646,7 +646,7 @@ Man, you are right on target because that is actually what happened. Do you reme
 Of course.
 
 [01:10:06] Richard Preston:  
-Well, they did exactly what you've just suggested. They sent teams to Zaire. They collected human blood. They got Ebola virus samples and they brought them back to their laboratory, their bio laboratory, which is Building Six at that compound at the foot of Mount Fuji. That compound, that bio compound, has never been entered by the Tokyo police. Here it is, 1998. Now it's three years after that attack on the Tokyo subway. Tokyo police have not yet dared to enter the biological lab that the sect had.
+Well, they did exactly what you've just suggested. They sent teams to Zaire. They collected human blood. They got Ebola virus samples and they brought them back to their laboratory, their bio laboratory, which is Building Six at that compound at the foot of Mount Fuji. That compound, that bio compound, has never been entered by the Tokyo police. Here it is, 1998. Now it's 3 years after that attack on the Tokyo subway. Tokyo police have not yet dared to enter the biological lab that the sect had.
 
 [01:10:40] Art Bell:  
 Why not?

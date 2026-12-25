@@ -143,7 +143,7 @@ Yes.
 So that's six on the sixth day of the month.
 
 [00:13:02] Norio Hayakawa:  
-That is correct, Art. Six, six, six. Exactly, and the reason for the symbolism is that I really take symbology as pretty important, and looking in the past history, there's a lot of symbology used, even biblical symbology. For example, about exactly 222 years ago, the so-called Illuminati network was said to have started in Europe in actually on May 1st of 1776. And strangely enough, again, it may be a coincidence, numerical coincidence, but we will be celebrating the 222nd anniversary of both the May Day, the alleged beginning of the Illuminati movement, and also the July 4th this year will be the 222nd anniversary. So again, this may be just a coincidence, but the interesting thing, Art, is that beginning this year, 1998, 1999, and the year 2000, these three years all have the 666 symbology in it.
+That is correct, Art. Six, six, six. Exactly, and the reason for the symbolism is that I really take symbology as pretty important, and looking in the past history, there's a lot of symbology used, even biblical symbology. For example, about exactly 222 years ago, the so-called Illuminati network was said to have started in Europe in actually on May 1st of 1776. And strangely enough, again, it may be a coincidence, numerical coincidence, but we will be celebrating the 222nd anniversary of both the May Day, the alleged beginning of the Illuminati movement, and also the July 4th this year will be the 222nd anniversary. So again, this may be just a coincidence, but the interesting thing, Art, is that beginning this year, 1998, 1999, and the year 2000, these 3 years all have the 666 symbology in it.
 
 [00:14:30] Art Bell:  
 And so you intentionally did this thing.

@@ -413,7 +413,7 @@ The question in the sports pages is, should Barry Bonds go around with an asteri
 I would like, yes.
 
 [00:53:43] Joel Garreau:  
-Okay, genetics, of course, you know the what has what's really driving all four of these technologies is something called Moore's law. There's a guy named Gordon Moore who, back in 1965, six years after the first computer chip, he noticed that the number of transistors that you could get on a piece of silicon for a dollar was regularly doubling, and he boldly proclaimed that this doubling was going to continue for the next 10 years. Well, little did he know. I mean, Gordon Moore at the time was just a lowly electrical engineer, but he ended up becoming one of the three founders of Intel. You know, Intel inside the computer guys.
+Okay, genetics, of course, you know the what has what's really driving all four of these technologies is something called Moore's law. There's a guy named Gordon Moore who, back in 1965, 6 years after the first computer chip, he noticed that the number of transistors that you could get on a piece of silicon for a dollar was regularly doubling, and he boldly proclaimed that this doubling was going to continue for the next 10 years. Well, little did he know. I mean, Gordon Moore at the time was just a lowly electrical engineer, but he ended up becoming one of the three founders of Intel. You know, Intel inside the computer guys.
 
 [00:54:29] Art Bell:  
 Of course, and did you just a little asterisk here- Did you know that Gordon Moore recently said that he believes his own law is going to hit a brick wall?

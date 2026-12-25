@@ -1439,7 +1439,7 @@ He was well. Let's see. In '52, he was commander of the 509th Bomb Wing. Now, wi
 Yeah, it sure is. This is no lightweight.
 
 [01:50:54] Stanton T. Friedman:  
-And then he was commander, Seventh Air Division, High Wycombe in England. Then he was director of operations for SAC at Offutt Air Force Base, January 1960 to 1961. Then for two years he was the inspector general of the United States Air Force. Then he was deputy chief of staff for programs and requirements of the Air Force, and then deputy chief of staff for plans and operations, and then became vice chief of staff, which is what he was. Died of a massive heart attack.
+And then he was commander, Seventh Air Division, High Wycombe in England. Then he was director of operations for SAC at Offutt Air Force Base, January 1960 to 1961. Then for 2 years he was the inspector general of the United States Air Force. Then he was deputy chief of staff for programs and requirements of the Air Force, and then deputy chief of staff for plans and operations, and then became vice chief of staff, which is what he was. Died of a massive heart attack.
 
 [01:51:27] Art Bell:  
 Quite a career.

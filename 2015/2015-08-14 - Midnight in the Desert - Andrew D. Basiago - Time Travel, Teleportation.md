@@ -66,7 +66,7 @@ Right, and what they were also seen doing was disappearing in one location in th
 And at this point, how old were you?
 
 [00:14:11] Andrew D. Basiago:  
-Well, in the '50s, I had not yet been born. I was born on September 18, 1961 as the youngest of five children. So my father, married in 1955 after three years at Curtiss-Wright, and then he entered a very creative period of his career that's essential to understanding how Project Pegasus fell together.
+Well, in the '50s, I had not yet been born. I was born on September 18, 1961 as the youngest of five children. So my father, married in 1955 after 3 years at Curtiss-Wright, and then he entered a very creative period of his career that's essential to understanding how Project Pegasus fell together.
 
 [00:14:31] Art Bell:  
 Okay.
@@ -420,7 +420,7 @@ And let me say, I was publicly lecturing about that fact until John Gannon and W
 That's correct. I can. I also see something that looks like moisture.
 
 [01:00:55] Andrew D. Basiago:  
-Well, it was actually my protoplasm disappearing, and you can see actually through my right eye socket. That's my skull. But let's ignore the part that I claim is my skull. My teeth are much more clear. Now, wait a minute. The discoverer of radium, the Polish chemist Marie Curie and her husband Pierre, the Frenchman Pierre Curie, would discover. She wouldn't be born until 1867, four years after that photograph was taken.
+Well, it was actually my protoplasm disappearing, and you can see actually through my right eye socket. That's my skull. But let's ignore the part that I claim is my skull. My teeth are much more clear. Now, wait a minute. The discoverer of radium, the Polish chemist Marie Curie and her husband Pierre, the Frenchman Pierre Curie, would discover. She wouldn't be born until 1867, 4 years after that photograph was taken.
 
 [01:01:21] Art Bell:  
 I've got to admit, it's fascinating.
@@ -453,7 +453,7 @@ The effect would just wear off. Now, the effect was wearing off, and that camera
 It does.
 
 [01:03:42] Andrew D. Basiago:  
-That's why the X-ray effect happened in 1863, four years before Marie Curie was born.
+That's why the X-ray effect happened in 1863, 4 years before Marie Curie was born.
 
 [01:03:48] Art Bell:  
 Right. Okay. All right. A couple of questions for you, please. One: Why did they send you back to the moment of the Gettysburg Address, why? In other words, I'm trying to figure out why they picked the targets they picked.

@@ -661,7 +661,7 @@ The clues that I had was that between '98 and 2002, it's a four-year time period
 Oh yeah, we've got that now. No argument.
 
 [01:28:18] Gordon-Michael Scallion:  
-We're halfway through that cycle. Then in 2000 and 2001, those two years were the times where I saw the sun flaring up Unbelievably, and so that's like the first phase of it, but I see it continuing on, in in a lesser or even a more advanced level, all the way to the year 2012. But the next four, the next two years are the crucial years. This year, 2000 and 2001, and since the sunspot cycle is peaked in 2000, since we have these alignments in 2000, you know, there's enough logical things that we can look at, scientific things we know are going on that say these could be the trigger. Sometimes triggers for events delay things, like we have the in August, and I had said that wherever the eclipse passes through the Balkans, through Turkey, through Syria,
+We're halfway through that cycle. Then in 2000 and 2001, those 2 years were the times where I saw the sun flaring up Unbelievably, and so that's like the first phase of it, but I see it continuing on, in in a lesser or even a more advanced level, all the way to the year 2012. But the next four, the next two years are the crucial years. This year, 2000 and 2001, and since the sunspot cycle is peaked in 2000, since we have these alignments in 2000, you know, there's enough logical things that we can look at, scientific things we know are going on that say these could be the trigger. Sometimes triggers for events delay things, like we have the in August, and I had said that wherever the eclipse passes through the Balkans, through Turkey, through Syria,
 
 [01:29:24] Art Bell:  
 Yes,

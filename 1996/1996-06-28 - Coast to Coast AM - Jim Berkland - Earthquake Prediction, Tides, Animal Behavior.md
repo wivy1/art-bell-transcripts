@@ -1062,7 +1062,7 @@ It's they have a different agenda, and and so often they will say we can't lend 
 Yes.
 
 [01:13:04] Jim Berkland:  
-And in 1983 in July in that issue, they projected ahead to November of '87, four years later, when would be the next nodal point. And they said we expect there will be a sixth on the San Andreas system in Southern California around November of '87. Well, on October 1st of '87, not quite November, the strongest quake since 1982 hit, and that was at Whittier. First given a 6.1, and later lowered to about a 5.9. So they'd say, well, it didn't make a six. Besides, it wasn't on the San Andreas proper. Well, then on November 23rd of 1987, I was working in my office on the seventh floor of the Santa Clara County Building.
+And in 1983 in July in that issue, they projected ahead to November of '87, 4 years later, when would be the next nodal point. And they said we expect there will be a sixth on the San Andreas system in Southern California around November of '87. Well, on October 1st of '87, not quite November, the strongest quake since 1982 hit, and that was at Whittier. First given a 6.1, and later lowered to about a 5.9. So they'd say, well, it didn't make a six. Besides, it wasn't on the San Andreas proper. Well, then on November 23rd of 1987, I was working in my office on the seventh floor of the Santa Clara County Building.
 
 [01:13:44] Art Bell:  
 Right.

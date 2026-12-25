@@ -1347,7 +1347,7 @@ Yeah, it does
 Out on the edge.
 
 [01:59:36] Colm Kelleher:  
-It's the explanation that the so-called military or government explanation gets more tenuous all the time because if you're trying to calibrate an instrument, it's gone way beyond the stage of calibration now because this kind of circle or formation was being made in 1996, five years ago. This is a more complex version of those formations that were made in 1996. So five years in the interim, you really don't need to calibrate the instrument anymore, is what I'm saying.
+It's the explanation that the so-called military or government explanation gets more tenuous all the time because if you're trying to calibrate an instrument, it's gone way beyond the stage of calibration now because this kind of circle or formation was being made in 1996, 5 years ago. This is a more complex version of those formations that were made in 1996. So 5 years in the interim, you really don't need to calibrate the instrument anymore, is what I'm saying.
 
 [02:00:14] Art Bell:  
 Yeah, wouldn't you wonder why your government would be doing that, sir?

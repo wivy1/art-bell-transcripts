@@ -3709,7 +3709,7 @@ Okay. Now, you can talk to a lot of people that I have done readings for, and I 
 Yeah.
 
 [02:21:23] Caller 45 (Tony):  
-I know Scallion and a lot of other people have said '94, '95, and they've caused a lot of not intentionally, of course, but they've caused a lot of skepticism because things have not happened. But I have always seen '97. '97 and '98 are the two years that is going to really demolish California.
+I know Scallion and a lot of other people have said '94, '95, and they've caused a lot of not intentionally, of course, but they've caused a lot of skepticism because things have not happened. But I have always seen '97. '97 and '98 are the 2 years that is going to really demolish California.
 
 [02:21:46] Art Bell:  
 Demolish it?

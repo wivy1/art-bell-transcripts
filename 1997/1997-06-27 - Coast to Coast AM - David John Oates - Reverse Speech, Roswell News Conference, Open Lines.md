@@ -769,7 +769,7 @@ We live in a deceptive world, David. We live in a deceptive world.
 And that's sad. That's all I can say. That's not how I was raised, and I don't know why it's necessary. The way I approach life is honesty and openness is the best way. The deception and lies and deceits creates paranoia and anger and violence, and that's what we see in society now.
 
 [01:16:04] Art Bell:  
-All right. Now there was this most amazing news conference. Colonel John Haynes came out just ahead of the 50th anniversary of Roswell and gave us the third explanation of how we all got mixed up and thought a spacecraft might have crashed in 1947. The only problem with what he was saying. Well, of course, was that all of the film clips and all of the incidents he referred to regarding dummies, that was the new one, came six years after the event in 1947. That there was so much evidence to support.
+All right. Now there was this most amazing news conference. Colonel John Haynes came out just ahead of the 50th anniversary of Roswell and gave us the third explanation of how we all got mixed up and thought a spacecraft might have crashed in 1947. The only problem with what he was saying. Well, of course, was that all of the film clips and all of the incidents he referred to regarding dummies, that was the new one, came 6 years after the event in 1947. That there was so much evidence to support.
 
 [01:16:46] David John Oates:  
 Right.

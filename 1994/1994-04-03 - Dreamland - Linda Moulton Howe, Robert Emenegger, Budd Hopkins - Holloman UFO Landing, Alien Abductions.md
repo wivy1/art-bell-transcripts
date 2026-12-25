@@ -138,7 +138,7 @@ This was May 1971 in a portion of Holloman Air Force Base. Three discs. This is 
 
 They and their craft was transported for reasons that he said had something to do with a repair, but he was not sure if that was a cover story and there was some other reason. But that this was put on some kind of a truck covered with a tent and transported to a building at the end of a street that was called Mars Avenue. This happened in May of 1971, according to Emenegger.
 
-They were filming at Holloman and filming the documentary in which they described this event then as a hypothetical sequence because that's what the Department of Defense told them to do. And that film was first broadcast in the United States in 1974, about three years after the event. For those who have seen that documentary at conferences or maybe on television in late night, it was one of the last projects that Rod Serling did as a narrator. And in it, it is this sequence at Holloman that he is now describing in detail for the first time.
+They were filming at Holloman and filming the documentary in which they described this event then as a hypothetical sequence because that's what the Department of Defense told them to do. And that film was first broadcast in the United States in 1974, about 3 years after the event. For those who have seen that documentary at conferences or maybe on television in late night, it was one of the last projects that Rod Serling did as a narrator. And in it, it is this sequence at Holloman that he is now describing in detail for the first time.
 
 [00:11:55] Art Bell:  
 All right, what I'm curious, yeah, Linda, what Linda?

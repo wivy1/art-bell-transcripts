@@ -638,7 +638,7 @@ Well, he got the government around the table, and I explained the benefit to the
 Yes,
 
 [00:42:29] Wayne Green:  
-And tried to take over the country. So in the midst of all that, he was busy setting up amateur radio stations in all of the schools in Jordan. So in 1973, three years later, I was operating slow-scan television and talking to a chap in Athens on slow scan, and we were swapping pictures of each other and our family and our hand stations and so forth.
+And tried to take over the country. So in the midst of all that, he was busy setting up amateur radio stations in all of the schools in Jordan. So in 1973, 3 years later, I was operating slow-scan television and talking to a chap in Athens on slow scan, and we were swapping pictures of each other and our family and our hand stations and so forth.
 
 [00:42:53] Art Bell:  
 Audience needs to understand slow scan means you can send actually by radio a still photograph these days in color from right here in my house. I could transmit one to a guy in Japan, and he'd see a picture of me in a good detailed color printout on his screen. That's called slow scan.

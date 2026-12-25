@@ -1496,7 +1496,7 @@ And then I see us you know supporting them in different ways, mostly through arm
 And you see this nuclear exchange, we'll call it, in the Middle East in the next couple of years.
 
 [02:49:39] Gordon-Michael Scallion:  
-It's probable it's going to happen next year is a window, and the '03 and '04 are two years that are very dark in my visions. I mean, really dark. So you know, there's a lot of things that are going to be going on, not just singular things, but lots of different things. You know, politically, environmentally, economically, and socially, they're all going to go on at the same time.
+It's probable it's going to happen next year is a window, and the '03 and '04 are 2 years that are very dark in my visions. I mean, really dark. So you know, there's a lot of things that are going to be going on, not just singular things, but lots of different things. You know, politically, environmentally, economically, and socially, they're all going to go on at the same time.
 
 [02:50:03] Art Bell:  
 Boy, they're all underway right now, Gordon. Thank you, as always. Our program is over. We just whizzed right through it. Thank you, my friend, and it's going to be interesting next couple of years. I think you're right on target. Thank you, Gordon.

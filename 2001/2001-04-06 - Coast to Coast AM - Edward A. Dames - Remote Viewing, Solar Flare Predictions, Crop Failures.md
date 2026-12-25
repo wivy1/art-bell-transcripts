@@ -806,7 +806,7 @@ The problem that we're seeing now is that there is that really is in short order
 Boy, has it been that long, Ed? 14 years.
 
 [00:54:48] Edward A. Dames:  
-It's been 14 years since the military. I've been teaching this for 18, but four years into my tenure as an operations and training officer for the military psychic intelligence collection unit, we began to pick these ideas up.
+It's been 14 years since the military. I've been teaching this for 18, but 4 years into my tenure as an operations and training officer for the military psychic intelligence collection unit, we began to pick these ideas up.
 
 [00:55:02] Art Bell:  
 Well,

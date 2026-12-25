@@ -2246,7 +2246,7 @@ Oh, I do, and let me tell you about Roswell because this is a view. You know, on
 Yes.
 
 [02:23:59] David B. Sereda:  
-Now, let's look at Roswell. This is really interesting. Check this theory out. Okay, July 5, 1945, or it was between the 5th and the 17th. The dates fluctuate. We detonated the first atomic bomb in near White Sands, New Mexico. Now, July 7, 1947, two years later, same dates of the year, on either side of the nuclear test site in New Mexico.
+Now, let's look at Roswell. This is really interesting. Check this theory out. Okay, July 5, 1945, or it was between the 5th and the 17th. The dates fluctuate. We detonated the first atomic bomb in near White Sands, New Mexico. Now, July 7, 1947, 2 years later, same dates of the year, on either side of the nuclear test site in New Mexico.
 
 [02:24:28] Art Bell:  
 Yes.
