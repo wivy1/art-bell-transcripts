@@ -926,7 +926,13 @@ If you look at our website and you look at the composite photographs taken from 
 All right.
 
 [01:30:06] Richard C. Hoagland:  
-Can you imagine what we can do with this technology at Cydonia if we can apply it to the existing data? Sure. We have several frames of Cydonia. We could get much better detail if we apply this technology. That's kind of a subset of this morning's conversation.
+Can you imagine what we can do with this technology at Cydonia if we can apply it to the existing data?
+
+[01:30:12] Art Bell:  
+Sure.
+
+[01:30:13] Richard C. Hoagland:  
+We have several frames of Cydonia. We could get much better detail if we apply this technology. That's kind of a subset of this morning's conversation.
 
 [01:30:22] Art Bell:  
 Yeah, it is. I mean, that's an if, if, if. We're not there, so we can't do it. But

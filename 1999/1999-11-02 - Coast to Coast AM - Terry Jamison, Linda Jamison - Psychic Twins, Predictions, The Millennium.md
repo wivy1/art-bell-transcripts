@@ -176,10 +176,10 @@ Yes.
 I was looking into western skies.
 
 [00:31:20] Art Bell:  
-Yes. And
+Yes.
 
 [00:31:22] Caller 3 (Bobby):  
-I saw something that looked like a like comet, but it was going probably maybe half the speed of it.
+And I saw something that looked like a like comet, but it was going probably maybe half the speed of it.
 
 [00:31:31] Art Bell:  
 Well, now you don't see a comet move exactly. You barely perceive a comet move in the sky. It it you can see a kind of a blur behind it, but a comet. You probably don't mean a comet.

@@ -1431,7 +1431,7 @@ Well, my feeling is that the real problem is not from computer malfunction, but 
 [01:53:55] Art Bell:  
 Oh, listen.
 
-[01:53:57] Alan Vaughan:  
+[01:53:57] Art Bell:  
 And
 
 [01:53:58] Art Bell:  

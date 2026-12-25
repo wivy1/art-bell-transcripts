@@ -2279,10 +2279,10 @@ Okay. Can't hear her.
 There are many who would say that's where you belong anyway.
 
 [02:15:38] Caller 12:  
-In the kitchen. I
+In the kitchen.
 
 [02:15:42] Art Bell:  
-Wouldn't be one of those.
+I wouldn't be one of those.
 
 [02:15:44] Caller 12:  
 Is this Art?

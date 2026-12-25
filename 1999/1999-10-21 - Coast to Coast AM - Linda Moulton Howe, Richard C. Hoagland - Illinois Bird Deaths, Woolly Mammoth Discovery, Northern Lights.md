@@ -425,7 +425,13 @@ Well, I agree. He would win. He would win
 Tonight. He did it again, and there are stories now detailing all of what we're talking about on your website. If you connect through my name, or through Enterprise, or go to Enterprise directly, you will see we've set up a whole page, which is devoted to this Clinton bizarreness. The most bizarre of which is the story that you referred to a moment ago about him going out Sunday night, playing golf all by himself in the rain, in the dead of night.
 
 [00:26:38] Art Bell:  
-Playing golf, 18 holes, right? Yep. By himself in the dark in the rain.
+Playing golf, 18 holes, right?
+
+[00:26:40] Richard C. Hoagland:  
+Yep.
+
+[00:26:41] Art Bell:  
+By himself in the dark in the rain.
 
 [00:26:43] Richard C. Hoagland:  
 This is the Drudge Report

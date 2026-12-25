@@ -906,7 +906,7 @@ Exactly.
 [00:53:45] Art Bell:  
 I'm getting so good at this.
 
-[00:53:46] Richard C. Hoagland:  
+[00:53:46] Art Bell:  
 Well,
 
 [00:53:47] Art Bell:  

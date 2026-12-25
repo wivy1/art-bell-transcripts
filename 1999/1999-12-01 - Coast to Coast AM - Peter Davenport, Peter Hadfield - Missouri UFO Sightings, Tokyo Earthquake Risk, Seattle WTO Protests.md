@@ -155,7 +155,13 @@ Were you in shock for a while?
 I I just couldn't describe it. I just certainly was.
 
 [00:26:24] Art Bell:  
-Well, fortunately, you're not the only one there who saw it. We have others, don't we? We have. Other people. Who would you like to put on next?
+Well, fortunately, you're not the only one there who saw it. We have others, don't we?
+
+[00:26:29] Martha George:  
+We have. Other people.
+
+[00:26:32] Art Bell:  
+Who would you like to put on next?
 
 [00:26:34] Martha George:  
 I will put my daughter on.
@@ -1522,10 +1528,10 @@ Well, what it makes you do, Deb, is to understand. When I talk about the way med
 Absolutely, and it's been the same two or three hundred people all along. In fact, when you broke for the news, they just came on the news and they said that protesters were by the East Precinct and were told to disperse and were tear gassed. And once again, it's two to three hundred, and that's been the same number all along.
 
 [02:39:47] Art Bell:  
-Sure, sure. And
+Sure, sure.
 
 [02:39:50] Caller 10 (Debbie):  
-I want people to know that this is a great city. I'm proud of what they've done here. I am not really pleased with the WTO, but I'm proud that the city has been here to host it to let people see our city.
+And I want people to know that this is a great city. I'm proud of what they've done here. I am not really pleased with the WTO, but I'm proud that the city has been here to host it to let people see our city.
 
 [02:40:02] Art Bell:  
 Well, listen, Seattle is one of the most beautiful cities in the world.

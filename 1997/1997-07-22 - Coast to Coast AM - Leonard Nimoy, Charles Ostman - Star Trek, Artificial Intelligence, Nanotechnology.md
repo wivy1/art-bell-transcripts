@@ -254,10 +254,10 @@ Fine.
 Good. My name's Ron, and I'm calling from Apple Valley.
 
 [00:29:49] Art Bell:  
-Hi, Ron. And
+Hi, Ron.
 
 [00:29:49] Caller 1 (Ron):  
-I've faxed you a few times, but my a couple questions that I have for you. One, I find it kind of ironic that Pathfinder was lost over the weekend.
+And I've faxed you a few times, but my a couple questions that I have for you. One, I find it kind of ironic that Pathfinder was lost over the weekend.
 
 [00:30:00] Art Bell:  
 So do I.

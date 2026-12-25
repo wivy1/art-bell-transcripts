@@ -1108,7 +1108,13 @@ And every time, the three times you've done it, the picture seemed to get cleare
 Okay.
 
 [01:32:29] Art Bell:  
-All right, sir. Thank you. Tell me, Uri. Many times, what happens later? Do the watches again stop? No, no, no. Is it a temporary?
+All right, sir. Thank you. Tell me, Uri. Many times, what happens later? Do the watches again stop?
+
+[01:32:37] Uri Geller:  
+No, no, no.
+
+[01:32:37] Art Bell:  
+Is it a temporary?
 
 [01:32:38] Uri Geller:  
 Most watches that are fixed, or through the airwaves, or television, or radio, are fixed for good. Yes, you will find those ones that will suddenly just tick for half an hour and then stop. By the way, you know that I stopped the Big Ben twice, and you know the Big Ben is that's a huge clock.
