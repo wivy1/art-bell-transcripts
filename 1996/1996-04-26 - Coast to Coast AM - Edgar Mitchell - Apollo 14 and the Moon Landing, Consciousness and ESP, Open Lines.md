@@ -32,7 +32,7 @@ Well, it was. I guess what I'm trying to say is—
 I mean, isn't that a good question?
 
 [00:18:57] Caller 1:  
-Oh yes, that is a good question. But it just-I wonder how much your curiosity would be piqued to actually find find out the secrets that are out there.
+Oh yes, that is a good question. But it just-I wonder how much your curiosity would be piqued to actually find out the secrets that are out there.
 
 [00:19:07] Art Bell:  
 Well, it's a hard choice.
@@ -71,7 +71,7 @@ Yeah. Well, I mean, I'm sure he was briefed all over the place whether things we
 sure.
 
 [00:22:59] Caller 2:  
-The oddest thing, and while while he was on the moon, did he ever have a sense that he was not alone, besides other astronauts, if you know what I mean?
+The oddest thing, and while he was on the moon, did he ever have a sense that he was not alone, besides other astronauts, if you know what I mean?
 
 [00:23:11] Art Bell:  
 I know exactly what you mean. Somebody else just faxed me. I remember one night we had a talk about sex in space.
@@ -311,7 +311,7 @@ yes, and then scissors, and the brains are sucked out. It's horrible. Yeah.
 It really is. What that's not bad enough. You know, the ban it passes through the both houses, goes to the president, and he vetoes it, saying that it did not allow for the health of the mother.
 
 [00:32:42] Art Bell:  
-That's that's right.
+That's right.
 
 [00:32:43] Caller 7:  
 Granted, the ban already allowed for the life of the mother to be endangered. That the procedure could still be performed.
@@ -389,7 +389,7 @@ Good morning.
 First of all, congratulations on getting Dr. Mitchell on the show tonight.
 
 [00:37:00] Art Bell:  
-Well, I don't have him yet, so don't don't put me in the position of the Chinese who launched that satellite, congratulating each other before it was launched.
+Well, I don't have him yet, so don't put me in the position of the Chinese who launched that satellite, congratulating each other before it was launched.
 
 [00:37:08] Caller 9:  
 You're you're under the gun. You're under pressure here. Well, anyway, it's it's very exciting. Looking forward to it.
@@ -467,7 +467,7 @@ All right, sir, I've got to leave it there. I think it's the Guf, wasn't it call
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:41:29] Art Bell:  
-Exactly what it is. Good morning, everybody. I'm Art Bell. We're just gonna be here rocking through the night, about 1 a.m. Pacific, an hour from now. Doctor Doctor Edgar Mitchell will get it out. Apollo 14 astronaut Edgar Mitchell will be here. That should be interesting. Otherwise, we're talking of the news, and it's not good news.
+Exactly what it is. Good morning, everybody. I'm Art Bell. We're just gonna be here rocking through the night, about 1 a.m. Pacific, an hour from now. Doctor Edgar Mitchell will get it out. Apollo 14 astronaut Edgar Mitchell will be here. That should be interesting. Otherwise, we're talking of the news, and it's not good news.
 
 Things in this country surely are changing. That six-year-old may be charged with attempted murder, premeditated murder. There are now signs that this child actually premeditated trying to beat this baby to death. Nobody knows what to do about it. It really is a problem. Crimes of this sort on the increase, 300 percent the last decade. You want to shake your head? Go ahead. That's all I've been able to do with it. What do you do with a six-year-old child who? Well, actually, it's said now that this child thought that he had to kill the infant, the 30-day-old infant, because his family was being harassed. His the six-year-old family's family was being harassed in Georgia. There have been there's been the arrest of two men. they say militia connected, or claim to be in the militia. One of the men, commander of a militia, who was making bombs, pipe bombs, and burying them against the day when they'd have to be used against the government. It's a strange world. May you live in interesting times. The cursor went with more. Artie, did you go to Sheppard Air Force Base after Lackland? If so, what squadron were you in, and what was your FSC? No, not Sheppard. I went to Amarillo after tech school. Then he asks, where was I when President Kennedy was assassinated? Everybody remembers that, of course, and I was in the hospital as a worker at Lackland at the moment of the assassination, and of course I'll never forget that. I was, for your edification, my FSC was a 90250. I was a medic in the Air Force. All right, back to the lines east of the Rockies. You're on the air. Good morning.
 
@@ -505,7 +505,7 @@ Yes, ma'am.
 About 50 miles north of the Bay. I'm calling because I've pretty well followed the the tragedy of the six year old for some time. And you know, there's one thing that a question that I have never been answered. Maybe somebody knows it. Where were the parents and or the caretakers of these children when this happened? It it seems strange that a one month old child would not would be left unattended and no one heard it cry. No one heard it fall. No one heard of the assault on its little body. I find that.
 
 [00:46:04] Art Bell:  
-Well, you said you've been. You said you said you've been following this very closely, so you should have those answers for us.
+Well, you said you've been. You said you've been following this very closely, so you should have those answers for us.
 
 [00:46:11] Caller 12:  
 I have never read a thing about that. Never heard a thing about that.
@@ -550,7 +550,7 @@ Sure.
 Sure.
 
 [00:47:00] Caller 12:  
-And and regarding Doctor Mitchell.
+And regarding Doctor Mitchell.
 
 [00:47:02] Art Bell:  
 Yes.
@@ -642,7 +642,7 @@ Okay.
 Okay. Thanks a lot.
 
 [00:50:08] Art Bell:  
-Thank you. Bye. I'll try to get all these now. Obviously, I'm beginning to compile quite a list of questions here. So I'll do what I can, and I have no idea for how long we have him. So we'll try and get as much of this in as as we're able. First time caller line, you're on the air. Hi.
+Thank you. Bye. I'll try to get all these now. Obviously, I'm beginning to compile quite a list of questions here. So I'll do what I can, and I have no idea for how long we have him. So we'll try and get as much of this in as we're able. First time caller line, you're on the air. Hi.
 
 [00:50:27] Caller 14 (Janine):  
 Hello. This is Janine from Bellingham.
@@ -681,7 +681,7 @@ Yes, Mr. Bell.
 Yes, that's true.
 
 [00:53:34] Caller 15:  
-Hey, I was trying to get get through last night to speak to Mr. Hoagland.
+Hey, I was trying to get through last night to speak to Mr. Hoagland.
 
 [00:53:40] Art Bell:  
 Would you turn your radio off for us, please?
@@ -738,7 +738,7 @@ And so he's on a break right now.
 Okay.
 
 [00:55:10] Art Bell:  
-He did predict, made made a prediction on Paranormal Borderline regarding Phobos, and his assistant Harold said, " I'd prefer not to comment until we get an actual script of what Gordon Michael said on Paranormal Borderline. So otherwise, we'll be commenting in the blind. So that's where we are with that.
+He did predict, made a prediction on Paranormal Borderline regarding Phobos, and his assistant Harold said, " I'd prefer not to comment until we get an actual script of what Gordon Michael said on Paranormal Borderline. So otherwise, we'll be commenting in the blind. So that's where we are with that.
 
 [00:55:35] Caller 16 (Phil):  
 One more thing, if you don't mind, on his set of earthquakes that he predicted. It's three sets of four.
@@ -792,10 +792,10 @@ You mean? You mean where they tell you what you can say and what you can't?
 Yeah, exactly. I mean, because it was always mysterious, you know. They'd pick them up out of the ocean, and then they'd be gone for a while.
 
 [00:56:32] Art Bell:  
-Well, yes, I believe in the beginning they were doing quite a isolation period after after they came back.
+Well, yes, I believe in the beginning they were doing quite a isolation period after they came back.
 
 [00:56:41] Caller 17 (Steve):  
-And then the other thing would be: was he anticipating finding any like great discovery on the moon? You know, as as he was going there, and then could he have told us about it if he had?
+And then the other thing would be: was he anticipating finding any like great discovery on the moon? You know, as he was going there, and then could he have told us about it if he had?
 
 [00:56:56] Art Bell:  
 All right, those are all fair questions. Thank you. I'll consider those. Or maybe more to the point, what did you see that you haven't told anybody about? You know what kind of answer you're going to get to that question, though, don't you? Actually, I guess I can't say that. I have no idea what kind of answer we're going to get to these questions, so I will not presume. With a little bit of luck, Doctor Edgar Mitchell, Apollo 14's Edgar Mitchell, coming up in about 37 minutes or so. You hear this music on my show just about every night. Sometimes, several times in one night. It's the awesome music of my favorite group, Cusco.  All right, just a little promo here. We did a full five hours with Richard Hoagland last night. It was an amazing five hours, actually. And if you would like a copy of that program with Richard Hoagland, or you would like to order our newsletter, and let me tell you right now, we have got an issue coming up. The cutoff date of which is Sunday night, right after Dreamland. It has got some of the most definitively beautiful crop circle photographs in it that you're ever going to see in your life. The next issue is going to have Art's Parts or the Roswell stuff, those photos in it. But this one you don't want to miss. So whether you want to order our newsletter, get a copy of the show last night, whatever, here is the number. It's 1-800-917-4278. That's 1-800-917-4278. Didn't hear the whole thing. Also coming this week on Dreamland, Robert Ghost Wolf this Sunday, a Lakota-Iroquois shaman on Native American prophecy, and so that should be most interesting if you don't have Dreamland as of yet, contact your radio station, whoever that is, and ask politely that they try to find room to carry it. And they can do that by carrying it live or offsetting the hours. They can do it any way they like. Let's see, there's something else I'm supposed to do here too. east of the Rockies. You're on the air. Hi.
@@ -819,7 +819,7 @@ Just one little question. Well, the guy he took my question about the deep, the 
 Right.
 
 [01:02:20] Caller 18 (Charles):  
-But one other little question was about the gravity. I would like to know how how did the gravity feel? Could he jump as high as he could on Earth? Or
+But one other little question was about the gravity. I would like to know how did the gravity feel? Could he jump as high as he could on Earth? Or
 
 [01:02:30] Art Bell:  
 Yeah, that that my question went the same way. In other words, I want to know if the whole thing was fun, and that to me, getting up in zero or near zero gravity, particularly near zero gravity, that would be fun.
@@ -843,7 +843,7 @@ Yeah.
 Oh yeah.
 
 [01:02:53] Caller 18 (Charles):  
-Yeah. Yeah, that that is basically all.
+Yeah. Yeah, that is basically all.
 
 [01:02:55] Art Bell:  
 You know what I want to know too?
@@ -927,7 +927,7 @@ Yes. I'd like to ask you two questions for tonight. Now, what was this thing abo
 Oh, you had to hear the call.
 
 [01:08:16] Caller 20:  
-Can you tell me about about it briefly? About what the basic of the conversation was?
+Can you tell me about it briefly? About what the basic of the conversation was?
 
 [01:08:24] Art Bell:  
 You already covered it.
@@ -1085,7 +1085,7 @@ But you know, so I understand that oath of silence thing, and I think that they'
 I don't expect Doctor Mitchell to come on this morning and say, you know, Richard C. Hoagland's right. We didn't tell you about the twenty mile high structures. You know, we just sort of left it out at the time, and I don't expect to hear that.
 
 [01:13:55] Caller 22 (CJ):  
-Oh, right. I understand that, and and that that comes along with my what if. I want people to imagine this now. Tomorrow, a UFO, a nice large one, lands at the UN, and they walk inside and they talk for two hours, and the whole time, all the world's got TV cameras. You know, CNN and everybody else has got their TV cameras there. What do you imagine the percentage of people that would just go absolutely bonkers and think their life is over, and you know, the world would just be in a total uproar? Yeah. So I think you know you're right when you say you don't think that they're ready. The Brookings report is probably right.
+Oh, right. I understand that, and that that comes along with my what if. I want people to imagine this now. Tomorrow, a UFO, a nice large one, lands at the UN, and they walk inside and they talk for two hours, and the whole time, all the world's got TV cameras. You know, CNN and everybody else has got their TV cameras there. What do you imagine the percentage of people that would just go absolutely bonkers and think their life is over, and you know, the world would just be in a total uproar? Yeah. So I think you know you're right when you say you don't think that they're ready. The Brookings report is probably right.
 
 [01:14:29] Art Bell:  
 Sure it is.

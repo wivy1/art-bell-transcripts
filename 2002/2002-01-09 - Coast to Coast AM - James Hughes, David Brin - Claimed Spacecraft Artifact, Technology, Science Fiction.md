@@ -17,13 +17,13 @@ Now, this is pretty interesting stuff. What's coming up? It seems there's a man 
 Yes, it is.
 
 [00:07:02] Art Bell:  
-Cocoa, Florida. Cocoa. That's that's near the launch place, right?
+Cocoa, Florida. Cocoa. That's near the launch place, right?
 
 [00:07:06] James Hughes:  
 Oh yes, it's just across the water there from Cape Canaveral launching.
 
 [00:07:11] Art Bell:  
-Do you do you get to watch them go up all the time?
+Do you get to watch them go up all the time?
 
 [00:07:15] James Hughes:  
 We watch from a distance of probably two miles.
@@ -56,13 +56,13 @@ No.
 No.
 
 [00:07:49] Art Bell:  
-I I think it'd be kind of cool. I guess the first few times it is, and then after that it kind of wears on you.
+I think it'd be kind of cool. I guess the first few times it is, and then after that it kind of wears on you.
 
 [00:07:55] James Hughes:  
 Yeah. Well, when I say near it, and how much disturbance it is, it's not it's not much disturbance at my distance. But if you were over there, next to it, then you'd probably be breaking your windows.
 
 [00:08:10] Art Bell:  
-Uh huh. Okay. Well, listen. Anyway, the reason I've got you here is because you you placed this ad in Florida today, right?
+Uh huh. Okay. Well, listen. Anyway, the reason I've got you here is because you placed this ad in Florida today, right?
 
 [00:08:22] James Hughes:  
 Yes.
@@ -352,7 +352,7 @@ Three weeks. Will there come a time when when it'll have to be reduced more yet 
 No, well, not according to them. There will come a time when the the offer stops. But they said that they said like yesterday or day before that they had no intention of dropping the offer at that present time.
 
 [00:23:05] Art Bell:  
-Yeah. Okay. Good. And now I heard. I'm sure. I'm Darn. I'm sure I heard earlier on USA Radio News that that you had this for sale. They talked about your ad, and then they said... I'm sure they said. I thought they said something about you're already being offered seven million and change.
+Yeah. Okay. Good. And now I heard. I'm sure. I'm Darn. I'm sure I heard earlier on USA Radio News that you had this for sale. They talked about your ad, and then they said... I'm sure they said. I thought they said something about you're already being offered seven million and change.
 
 [00:23:24] James Hughes:  
 Yes, seven point five million.
@@ -376,7 +376,7 @@ Yeah. Oh jeez. So we'll see. Sometimes when you're selling something like this, 
 Yes.
 
 [00:23:51] Art Bell:  
-And so I guess you're probably regretting not having done it right on the spot, or or were you insulted?
+And so I guess you're probably regretting not having done it right on the spot, or were you insulted?
 
 [00:23:55] James Hughes:  
 No, I wanted a certified check, and he he went to the bank to get a certified check. In fact, from the bank, he accidentally dialed my house, and I heard him talking to to the bank. You know, right. And the the deal should have gone through then.
@@ -388,7 +388,7 @@ But boy, I tell you, life will give you ups and downs, huh?
 Yes.
 
 [00:24:19] Art Bell:  
-Well, so you obviously then would have cut the deal for that seven and a half million. Right. Sure. Can I ask you? Can I ask you what is your real rock bottom price? I mean, if you if you were like one of those car dealerships that you go in where you don't they don't have any bargaining and it's just like you get the lowest price and they don't even there's no bargaining that goes on. They they started doing that with car dealerships. I mean, you do you have a price like that?
+Well, so you obviously then would have cut the deal for that seven and a half million. Right. Sure. Can I ask you? Can I ask you what is your real rock bottom price? I mean, if you were like one of those car dealerships that you go in where you don't they don't have any bargaining and it's just like you get the lowest price and they don't even there's no bargaining that goes on. They started doing that with car dealerships. I mean, you do you have a price like that?
 
 [00:24:47] James Hughes:  
 Yes, I would say a million dollars.

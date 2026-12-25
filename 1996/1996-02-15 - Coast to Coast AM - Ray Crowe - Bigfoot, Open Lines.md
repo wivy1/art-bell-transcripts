@@ -740,7 +740,7 @@ Okay.
 Or time. It's one fourteen and twenty five seconds.
 
 [01:35:45] Caller 5 (Steve):  
-But it all it all relates to each other, correct?
+But it all relates to each other, correct?
 
 [01:35:49] Art Bell:  
 No.
@@ -749,7 +749,7 @@ No.
 No. Okay, maybe I'm misunderstanding it then.
 
 [01:35:53] Art Bell:  
-All right. Thanks very much for the call. Maybe you're just not expressing it properly. I don't know, but I I'm unable to understand what you mean. There are all kinds of numbers that are used to measure things like time or dates or times that we revolve around the sun. But I don't see it all connected with some unexplainable circles that touch each other, which is what you were trying to talk about. It is just a fog to me. I'm sorry. First time caller line, you're on the air.
+All right. Thanks very much for the call. Maybe you're just not expressing it properly. I don't know, but I'm unable to understand what you mean. There are all kinds of numbers that are used to measure things like time or dates or times that we revolve around the sun. But I don't see it all connected with some unexplainable circles that touch each other, which is what you were trying to talk about. It is just a fog to me. I'm sorry. First time caller line, you're on the air.
 
 [01:36:24] Art Bell:  
 Hi. Hello.
@@ -984,7 +984,7 @@ Huh.
 Well, I mean, it sounds a little strange, I know, and I would never work.
 
 [01:53:40] Art Bell:  
-You know, I need something like it for radio. I need I need something like that for radio. I don't know what it would be, but I need something like it.
+You know, I need something like it for radio. I need something like that for radio. I don't know what it would be, but I need something like it.
 
 [01:53:47] Caller 10 (Tim):  
 As far as the footage in New Mexico of the little laser shot that hit the missile.
@@ -1065,7 +1065,7 @@ They are recognized. They're recognized by the UKC, the Kennel Club, the United 
 Right.
 
 [01:58:25] Caller 11 (Tony):  
-And and also American Staffordshire Terriers are Similar to pit bulls, but a true pit bull man would say they're nothing alike. They can look exactly alike, but technically they have different lines. They can look identical. Well,
+And also American Staffordshire Terriers are Similar to pit bulls, but a true pit bull man would say they're nothing alike. They can look exactly alike, but technically they have different lines. They can look identical. Well,
 
 [01:58:42] Art Bell:  
 Maybe maybe that's not good. I mean, the talk, of course, is of banning pit bulls, right?
@@ -1077,7 +1077,7 @@ Yeah. Well, there's.
 And if there is not an official pit bull breed, they can't. They it's like trying to put your hand on Quicksilver. How can you ban something that is not an official breed? Maybe you'd be better off if they weren't.
 
 [01:58:57] Caller 11 (Tony):  
-That's true. Also, well, there's a little town. It's a mountain town up in the in the crest over in the Sandia Mountains that they actually they have banned pit bulls.
+That's true. Also, well, there's a little town. It's a mountain town up in the crest over in the Sandia Mountains that they actually they have banned pit bulls.
 
 [01:59:06] Art Bell:  
 Yeah.
@@ -1104,7 +1104,7 @@ Hard to believe.
 Yeah, it's going on though, and and England right now pit bulls are being eradicated from England. Right. Under the Dangerous Dog Act, pit bulls and Rottweilers actually.
 
 [01:59:33] Art Bell:  
-Do you hold with the the view, and we've discussed this over the last couple of nights? Do you hold with the view that there are no mean dogs born?
+Do you hold with the view, and we've discussed this over the last couple of nights? Do you hold with the view that there are no mean dogs born?
 
 [01:59:43] Caller 11 (Tony):  
 It's possible for a mean dog to be born due to the fact of too much inbreeding.
@@ -1113,7 +1113,7 @@ It's possible for a mean dog to be born due to the fact of too much inbreeding.
 Sure it is.
 
 [01:59:50] Caller 11 (Tony):  
-Because I I actually I raise pit bulls myself.
+Because I actually I raise pit bulls myself.
 
 [01:59:53] Art Bell:  
 I see.
@@ -1499,7 +1499,7 @@ Yes.
 Yeah, he was from Sacramento too. Listen, talk 650 here is pulling some kind of a.
 
 [02:23:09] Art Bell:  
-All right. Listen, you got you got you got your radio on. No. No. Okay. Good. Or else I'm hearing somebody else talk or something.
+All right. Listen, you got your radio on. No. No. Okay. Good. Or else I'm hearing somebody else talk or something.
 
 [02:23:16] Caller 18 (Dave):  
 No, we were listening to the radio. Yeah, I got it turned down though. Anyway, anyhow, Talk Six Fifty over here in Sacramento is pulling some kind of a infomercial after your break at three o'clock.

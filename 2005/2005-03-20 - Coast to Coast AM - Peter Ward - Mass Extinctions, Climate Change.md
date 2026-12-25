@@ -2237,7 +2237,7 @@ And we've just come through the 10,000. Well, actually, I'm sorry, wrong. 90,000
 That's not going to happen. I mean, the CO2 we're pumping in now is going to make sure we don't go into a new glaciation. So, in some respect, actually, this we are saving ourselves from glaciation, but it's not a 50,000-year cycle. Actually,
 
 [02:29:16] Art Bell:  
-Is it as he suggested, sinusoidal? So, so it's - I mean, can we see -
+Is it as he suggested, sinusoidal? So, it's - I mean, can we see -
 
 [02:29:20] Peter Ward:  
 Sinusoidal is a regular curve, and this is very asymmetrical. It's a short warm, a long cold, a short warm, a long cold.
@@ -2390,7 +2390,7 @@ I can't say it for an actual fact, but I had a number of people send me graphs s
 Well, there you go then.
 
 [02:44:57] Art Bell:  
-And so even if it's an even bet on the emission side, or it's a little bit better bet considering the source, and what we'd be offsetting. It seems worth doing no matter what. So, so there you are.
+And so even if it's an even bet on the emission side, or it's a little bit better bet considering the source, and what we'd be offsetting. It seems worth doing no matter what. So, there you are.
 
 [02:45:10] Peter Ward:  
 There you go.

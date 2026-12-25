@@ -788,7 +788,7 @@ That's yes. Well, no, they did. I mean, they had their own word for that.
 But it amounted to demons.
 
 [00:51:37] Rob Riggs:  
-Yes. And traditionally, there are places around the country where this is the case, where the howling, hairy creatures appear, where the weird lights appear, and so the point is that there there's a correlation between the appearance of these lights, Art, and the appearance of the wild man. I really was not fully conscious of that association until I started writing stories about the ghost lights.
+Yes. And traditionally, there are places around the country where this is the case, where the howling, hairy creatures appear, where the weird lights appear, and so the point is that there's a correlation between the appearance of these lights, Art, and the appearance of the wild man. I really was not fully conscious of that association until I started writing stories about the ghost lights.
 
 [00:52:09] Art Bell:  
 Have you ever heard or seen one of these creatures?
@@ -1010,7 +1010,7 @@ Yeah, this is seriously weird stuff.
 Now, well, listen, let me tell you a little story. Are you a listener to the show?
 
 [01:07:08] Rob Riggs:  
-I am when I when I'm up that late.
+I am when I'm up that late.
 
 [01:07:10] Art Bell:  
 Dark. There's a fella over the hill from me in Las Vegas who's a friend of mine. Yeah. And he is, he's a billionaire, you know, he's big time rich. His name is Bob Bigelow, and he runs NIDS, which is really a very serious scientific investigatory group that's funded, you know, with his money, and oh, they do some incredible, incredible work. He had this has this farm where they set up some infrared observation, you know, through night vision.
@@ -1535,7 +1535,7 @@ Really?
 Yeah.
 
 [01:35:36] Art Bell:  
-Want in? A lot of dog lovers aren't going to want to hear that, but they- they don't. Yeah. Well, anything else, sir?
+Want in? A lot of dog lovers aren't going to want to hear that, but they don't. Yeah. Well, anything else, sir?
 
 [01:35:46] Caller 2:  
 Well, the- the thing that really disturbed me about it. I've only talked to this talked about this to about two, three other people since this happened. My roommate at the time, he and I went out to the same area because it was only about two miles from where we lived, and we followed the tracks from where I was when it happened, about three, four hundred yards back in the wood line, and they stopped. That was it. No more.
@@ -1694,7 +1694,7 @@ I hear those stories over and over again.
 Well, a guide spent three months. He's seen it several times, and he spent three months back in this area trying to find it, and he never could.
 
 [01:43:10] Rob Riggs:  
-Yeah. But you know, you're talking about communicating. I don't- I don't know if they speak our language, but I do think they may have kind of telepathic powers. Mm-hmm. Yeah.
+Yeah. But you know, you're talking about communicating. I don't know if they speak our language, but I do think they may have kind of telepathic powers. Mm-hmm. Yeah.
 
 [01:43:22] Art Bell:  
 And actually, if you were receiving a telepathic message, it might be very difficult to tell the difference between that and speech.

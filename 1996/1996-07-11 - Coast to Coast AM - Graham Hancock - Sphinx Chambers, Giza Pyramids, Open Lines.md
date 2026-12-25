@@ -44,7 +44,7 @@ How are your rhythms? Are you well?
 I'm not quite sure when I am or where I am, but I feel pretty good.
 
 [00:05:13] Art Bell:  
-Well, you're your your U.S. book tour was a smashing success, wasn't it?
+Well, you're your U.S. book tour was a smashing success, wasn't it?
 
 [00:05:18] Graham Hancock:  
 Yeah, it went very very well, and in fact, I was in Japan for the same reason because *Fingerprints of the Gods* was published in Japan three months ago, and it has just it's just been an extraordinary success there. In fact, they've they when I arrived, they announced that they'd sold seven hundred and fifty thousand copies, three quarters of a million copies in three months.

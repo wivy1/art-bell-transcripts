@@ -77,7 +77,7 @@ Yes.
 And said people checking compliance for January 1st should also check for February 29th compliance. And I suppose
 
 [00:16:11] Art Bell:  
-Most of most of the software actually that checks checks for Y2K, if you used it, also checked for leap year compliance.
+Most of the software actually that checks for Y2K, if you used it, also checked for leap year compliance.
 
 [00:16:18] Caller 1:  
 I was afraid of Y2Ks, but since there's been no Y2Ks, I don't think there'll be any February 29th problems.
@@ -404,7 +404,7 @@ Yeah.
 Turned on their side, that make up the face of a demon, which has to lend itself to some thought about What's really going on here?
 
 [00:30:46] Art Bell:  
-Yeah, it's one of those things. Thank you. It's one of those things where you can believe what you wish to believe and what what you are comfortable believing. But explain as you will about the stars and the lighting in the background and all the reasons that you think that image is apparent to people who see it. You've still got to sort of sit back and say, "Yeah, but that happened. I mean, there it is. There's the picture. It's startling. It's demonic." And then you can get down into being a pixel person and arranging the stars and all the rest of it. Well, sure, true, absolutely true, but awfully coincidental. I mean, really coincidental. West of the Rockies, you're on the air. Hello.
+Yeah, it's one of those things. Thank you. It's one of those things where you can believe what you wish to believe and what you are comfortable believing. But explain as you will about the stars and the lighting in the background and all the reasons that you think that image is apparent to people who see it. You've still got to sort of sit back and say, "Yeah, but that happened. I mean, there it is. There's the picture. It's startling. It's demonic." And then you can get down into being a pixel person and arranging the stars and all the rest of it. Well, sure, true, absolutely true, but awfully coincidental. I mean, really coincidental. West of the Rockies, you're on the air. Hello.
 
 [00:31:34] Caller 4 (Kawasi):  
 Hello, Art Bell. This is Kawasi calling from West of the Rockies, and I'm fumbling for my radio.
@@ -506,7 +506,7 @@ Oh sure nobody understands it a lot. That's the point I was trying to make. Mode
 Well. We are about to try something really new. My guest coming up shortly is Dr. Seth Shostak. He is the fellow who runs the SETI program. We'll sort of do an in-depth request for a short biographical biographical sketch here in a moment. And you know what SETI is, right? And you know what Arecibo is, don't you? That great big dish that you saw in the movie Contact, built into the side of a, well, between, I don't know, between two hills and a giant valley. It's the doggoneest thing and you've ever seen, the largest radio telescope in the world. And you know what they're looking for, and you know what they're listening for, and we have made connection with Puerto Rico. It was quite a job. It's like I got it done in the last three seconds before I had to come back on the air. So we'll see how the audio is here in a moment. But we have webcams up, or I should say, Arecibo has twin webcams up right now, so that during the course of the interview, if you go to my website at `www.artbell.com` and scroll down to the guest area, you'll see Seth Shostak's name and SETI, and you'll see the webcam there. You click on that, and I think. Now I say, I think we've got Seth seated in front of one of the webcams, or in front of one of the webcams. I'm not sure. I'm seeing a little boy there, and I'm seeing a fellow in a green shirt and pair of Levi's, and a whole bunch of computers. And now the photograph is changing a little bit. Ooh, that must be Seth, because now he's on the telephone. So in other words, we're going to have live webcam available for you on the website, not just from Seth, but from myself as well. You'll be able to see both sides of the interview underway, and we can even arrange it perhaps so it's done at the same time. I don't know. We're going to try. So, that's the plan, and we will we'll see how the plan goes in a minute. All right. I can now see. I'm looking at the SETI Cam from Puerto Rico, and I think I'm seeing Seth. Seth, welcome to the program.
 
 [00:43:11] Seth Shostak:  
-It's good to be here. All right. I'm sort of curious, actually, which which of the SETI cams you're looking at because there's one sort of a frontal view and there's one sort of a back view.
+It's good to be here. All right. I'm sort of curious, actually, which of the SETI cams you're looking at because there's one sort of a frontal view and there's one sort of a back view.
 
 [00:43:20] Art Bell:  
 All right. I'm going to tell you what I see. I see you. I believe. Do you have a green shirt on and jeans?
@@ -524,7 +524,7 @@ Exactly right.
 A blue, or even almost purple, I would say.
 
 [00:43:57] Seth Shostak:  
-Exactly. Okay. Well, you you've got both views, so there's there's nothing more to be seen. And
+Exactly. Okay. Well, you you've got both views, so there's nothing more to be seen. And
 
 [00:44:01] Art Bell:  
 So, in other words, this is amazing. It's amazing for me. I guess my audience has done it a lot because you know they've been watching me on the webcam for years, but I have never been able to sit and watch the person I'm interviewing. This is really cool.
@@ -566,7 +566,7 @@ And all she had to do was wait about 30 seconds, and the aliens checked in with 
 Well, let's be fair. I mean that that was a scene, right? She'd been at it for a long time, after all.
 
 [00:45:50] Seth Shostak:  
-Well, okay, you're right. We we ought to give her credit for perseverance there. But in fact, of course, this system that you're looking at here is monitoring not one pair of channels, right? As Jody Jody was doing, but 28 million pairs of channels simultaneously. So, of course, we told Warner Brothers that they really ought to have put 28 million pairs of earphones on Jody, but they refused to do that, saying that it would mess up her quaffure.
+Well, okay, you're right. We ought to give her credit for perseverance there. But in fact, of course, this system that you're looking at here is monitoring not one pair of channels, right? As Jody Jody was doing, but 28 million pairs of channels simultaneously. So, of course, we told Warner Brothers that they really ought to have put 28 million pairs of earphones on Jody, but they refused to do that, saying that it would mess up her quaffure.
 
 [00:46:15] Art Bell:  
 Well, listen here now. You know, I understand how that makes it sound, but remember that people come here close to where I am in Las Vegas, and they hit megabucks and they walk away. It does happen with millions and millions and millions of dollars, maybe $50 million. Who knows? Tremendous amounts of money. It doesn't happen very often, but it does happen.
@@ -791,7 +791,7 @@ Well, that's true, Art, because what I was trying to remember was the name of th
 Right.
 
 [01:00:57] Seth Shostak:  
-And see, I can't remember it now. But that had been an issue earlier this year, when we started getting all sorts of emails from people saying, "Hey, what about a hit on this particular star system?" And it took me a while to recall what the story on that thing was. It's unfortunately a fairly prosaic story. There was a reporter here when we were observing last March, and he he was writing stories for the Florida Florida Today newspaper, but it doesn't matter.
+And see, I can't remember it now. But that had been an issue earlier this year, when we started getting all sorts of emails from people saying, "Hey, what about a hit on this particular star system?" And it took me a while to recall what the story on that thing was. It's unfortunately a fairly prosaic story. There was a reporter here when we were observing last March, and he was writing stories for the Florida Today newspaper, but it doesn't matter.
 
 [01:01:28] Art Bell:  
 Right.
@@ -848,22 +848,22 @@ I see. Well, maybe he just hasn't gotten around to that part yet.
 That could be.
 
 [01:03:57] Art Bell:  
-I I surely do hope that that they fund you instead of continually defunding you. If there's anything we're doing that's important, this is sure it. Anyway, here's a big one for you. I'm sure you're going to know what I'm referring to, but there was a report about a week ago, Seth, from a group of scientists who made the case that in all probability, we are the only complex life form there is. They suggested, well, there may be molecular level stuff and very low level stuff on some planets around some suns, but they sort of tried to make the case that we might be it. We might be the only life in all that we can see and all there is. Seth, you heard about that?
+I surely do hope that they fund you instead of continually defunding you. If there's anything we're doing that's important, this is sure it. Anyway, here's a big one for you. I'm sure you're going to know what I'm referring to, but there was a report about a week ago, Seth, from a group of scientists who made the case that in all probability, we are the only complex life form there is. They suggested, well, there may be molecular level stuff and very low level stuff on some planets around some suns, but they sort of tried to make the case that we might be it. We might be the only life in all that we can see and all there is. Seth, you heard about that?
 
 [01:04:49] Seth Shostak:  
-I did. In fact, I I know what you're referring to. This is a book written by two fellows at the University of Washington. As a matter of fact, Peter Ward and Don Brownlee, I believe.
+I did. In fact, I know what you're referring to. This is a book written by two fellows at the University of Washington. As a matter of fact, Peter Ward and Don Brownlee, I believe.
 
 [01:04:59] Art Bell:  
 Right.
 
 [01:05:00] Seth Shostak:  
-And they've written this book. I think it's called Rare Earth. Not to plug their book, but in any case, in which they do exactly what you've said. They they say, look, if you examine carefully the properties of Earth in our solar system and so forth, you might come to the conclusion that it's pretty darn special, and consequently maybe we're pretty darn special. And if that's the case, then you know we can sit here till the cows return home, and not pick up a signal. That was their argument. But needless to say, I don't really agree with that.
+And they've written this book. I think it's called Rare Earth. Not to plug their book, but in any case, in which they do exactly what you've said. They say, look, if you examine carefully the properties of Earth in our solar system and so forth, you might come to the conclusion that it's pretty darn special, and consequently maybe we're pretty darn special. And if that's the case, then you know we can sit here till the cows return home, and not pick up a signal. That was their argument. But needless to say, I don't really agree with that.
 
 [01:05:33] Art Bell:  
 Based on what?
 
 [01:05:35] Seth Shostak:  
-Well, if you you know what they did was they they sort of made a laundry list of things that are special about Earth. For example, I'll give you a couple of examples. They they point out that Earth has a big moon, something you've no doubt noticed.
+Well, if you you know what they did was they sort of made a laundry list of things that are special about Earth. For example, I'll give you a couple of examples. They point out that Earth has a big moon, something you've no doubt noticed.
 
 [01:05:49] Art Bell:  
 I've seen it. Yes.
@@ -887,7 +887,7 @@ Only Earth has this, you know, pretty hefty moon. Now, it turns out that that bi
 Yes.
 
 [01:06:17] Seth Shostak:  
-It it stabilizes the spin of the Earth. In other words, the Earth's north and south pole don't change very quickly thanks to the presence of that big moon. If it weren't there, they point out, the Earth's spin axis would, you know, constantly be be flopping back and forth, ruining the weather and you know, kind of making Earth somewhat uninhabitable.
+It stabilizes the spin of the Earth. In other words, the Earth's north and south pole don't change very quickly thanks to the presence of that big moon. If it weren't there, they point out, the Earth's spin axis would, you know, constantly be flopping back and forth, ruining the weather and you know, kind of making Earth somewhat uninhabitable.
 
 [01:06:39] Art Bell:  
 For for for life as for our life, human human human life.
@@ -896,7 +896,7 @@ For for for life as for our life, human human human life.
 Yeah, yeah.
 
 [01:06:45] Art Bell:  
-I mean, I I'm accepting so far. I I understand that it it would be not acceptable for human life, but what if the argument is that life is eternally adaptable, and that there might be life on a planet that would be disagreeably rotating, and some life form could evolve in a complex way, even under such conditions. Who knows what it would look like, but it would be complex.
+I mean, I I'm accepting so far. I understand that it would be not acceptable for human life, but what if the argument is that life is eternally adaptable, and that there might be life on a planet that would be disagreeably rotating, and some life form could evolve in a complex way, even under such conditions. Who knows what it would look like, but it would be complex.
 
 [01:07:17] Seth Shostak:  
 Well, I happen to agree with that. Actually, there are two points here. The first point, of course, to finish their argument is is to note that the moon is probably the result of a big accident that that happened here on Earth, you know, on the order of four billion years ago, and I doubt that many of the listeners remember this.

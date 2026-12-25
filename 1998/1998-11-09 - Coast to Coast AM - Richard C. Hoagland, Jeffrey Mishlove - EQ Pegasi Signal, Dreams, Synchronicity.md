@@ -648,7 +648,7 @@ That's one of the possibilities that we ourselves, the so-called secret black te
 Sure.
 
 [00:33:14] Richard C. Hoagland:  
-And that, that's what's going on in terms of what happened in England. Part of the decoding of the message is trending in that direction. I don't want to say too much because I haven't finished it, and I don't want to get ahead of myself. But it will be a pretty interesting discussion when we finally get it done and up on the web.
+And that's what's going on in terms of what happened in England. Part of the decoding of the message is trending in that direction. I don't want to say too much because I haven't finished it, and I don't want to get ahead of myself. But it will be a pretty interesting discussion when we finally get it done and up on the web.
 
 [00:33:32] Art Bell:  
 Well, look, my attitude about this now is that I'm going to follow it until I find out who's behind it and why they did it. And in other words, I don't think this was some Orson Welles after 60 years.

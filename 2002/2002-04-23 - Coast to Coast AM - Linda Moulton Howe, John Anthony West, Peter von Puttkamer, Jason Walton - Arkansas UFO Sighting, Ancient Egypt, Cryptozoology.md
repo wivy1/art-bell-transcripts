@@ -1568,7 +1568,7 @@ But reports of sea serpents have been around as long as men have been plying the
 Absolutely.
 
 [02:20:15] Art Bell:  
-Very very serious stories. I mean, seen again and again and again and again. So, and now in modern times, we're even seeing more of them, of these monster like things in the in the very deep.
+Very very serious stories. I mean, seen again and again and again and again. So, and now in modern times, we're even seeing more of them, of these monster like things in the very deep.
 
 [02:20:29] Peter von Puttkamer:  
 Well, let me just tell you another thing about this creature that it was. There was a series of coincidental things that happened on this that were quite remarkable for me. Now we interviewed this lady that Terry Osland, who you heard first, her encounter with this creature. It was she was walking her dog and she came down to the beach and this animal was on the beach, thirty to forty feet long. The neck was up fifteen feet in the air, staring at her.
@@ -1845,7 +1845,7 @@ All right, now, now we've got a school teacher who actually saw what he's just t
 It stood up directly in front of me. It was about six foot. It was standing outside. It reached across through the bush at me and roared in my face. It then took off through the bush at rather high speed, pushing everything out of its road like a mechanical backhoe. I suppose the best way to describe it. It pushed everything out of the road and roared as it went.
 
 [02:38:35] Art Bell:  
-All right. Now, there you have it, Peter. I, I too have it. I have a what is said to be a legitimate recording of a Bigfoot sound. I don't know whether you've ever heard this, but take a second and listen to this. That Peter was recorded in this country by some researchers said to be a Bigfoot scream, and the way he described that. Of course, we didn't hear it, but the way he described it, it sounded sort of the same.
+All right. Now, there you have it, Peter. I too have it. I have a what is said to be a legitimate recording of a Bigfoot sound. I don't know whether you've ever heard this, but take a second and listen to this. That Peter was recorded in this country by some researchers said to be a Bigfoot scream, and the way he described that. Of course, we didn't hear it, but the way he described it, it sounded sort of the same.
 
 [02:39:36] Peter von Puttkamer:  
 Well, I'll tell you, having done the show on Bigfoot and then coming to this Yowie phenomenon, I was impressed. Number of people that come forward on this. There was one neighborhood where apparently sixty people, sixty people have seen this in one area. It's so common that they actually, I mean, they basically went on a chase with it every night. They go chase it through the bush, and they'd hear it stomping like a freight train moving in front of them.
@@ -2023,7 +2023,7 @@ Regarding the sightings of Bigfoot, that really would account for a lot. Yep. We
 I personally do not believe or disbelieve on the chupacabra.
 
 [02:50:48] Art Bell:  
-We'll we'll be back here in a moment. What we're going to do is that was actually more on the chupacabra. What we're going to do here is to take a break, and when we do get back, what I want to do is have you answer some phone calls? I mean, a lot of people are kind of into monsters. So if you wouldn't mind answering some questions about monsters,
+We'll be back here in a moment. What we're going to do is that was actually more on the chupacabra. What we're going to do here is to take a break, and when we do get back, what I want to do is have you answer some phone calls? I mean, a lot of people are kind of into monsters. So if you wouldn't mind answering some questions about monsters,
 
 [02:51:09] Peter von Puttkamer:  
 Sure.
@@ -2204,7 +2204,7 @@ Yeah, the woolly mammoth, and based on the frozen, you know, carcass that they f
 How good of an idea do you think this is? I'm serious. How good an idea do you personally believe this is?
 
 [03:11:47] Peter von Puttkamer:  
-Well, I, I, I, I just, I mean, personally, I, I don't think it's a good idea to be tinkering around with something in nature like this. I mean, we have no idea. Okay, so maybe the first one will be okay, but you know what? What is going to be the impact down the road, and what you know when you bring something like this into the world?
+Well, I just, I mean, personally, I don't think it's a good idea to be tinkering around with something in nature like this. I mean, we have no idea. Okay, so maybe the first one will be okay, but you know what? What is going to be the impact down the road, and what you know when you bring something like this into the world?
 
 [03:12:12] Art Bell:  
 Well, could it not be true that the... Here'd be my thinking: the natural course of events as evolution plods on and time plods on is that some animals become extinct for some specific reason, either what they eat is gone, or you know climate change has or something or another has changed so that they're extinct. Whatever it is that causes an animal to go extinct, but if you bring them back into the modern world that's not ready for them, Inevitably, as they said in Jurassic Park, there's some mathematical formula that covers this, but it's going to go all wrong.
@@ -2897,7 +2897,7 @@ Those things are huge. They're like ten feet high. They have fangs about five in
 Oh, there's a gigantic interest in this.
 
 [03:50:09] Peter von Puttkamer:  
-Yeah, and you know, we all kind of grew up watching, you know, the In Search of shows and the Arthur C. shows, and there really hasn't been a lot in my mind that's been provocative and interesting. And I, I wanted to do something different that looked at the monster hunters and used the latest technology and night vision and all the hardware we've got now to make a really fascinating and entertaining show. And that's what we set out to do.
+Yeah, and you know, we all kind of grew up watching, you know, the In Search of shows and the Arthur C. shows, and there really hasn't been a lot in my mind that's been provocative and interesting. And I wanted to do something different that looked at the monster hunters and used the latest technology and night vision and all the hardware we've got now to make a really fascinating and entertaining show. And that's what we set out to do.
 
 [03:50:34] Art Bell:  
 Well, you certainly set out to do it tonight and achieved it, Jason. I want to thank Jason, and I want to thank you, certainly Peter, for everything tonight and providing all those cuts. And kind of as a, you know, a teaser for the show coming up on TLC, I'll be there on May 7th on TLC, as I hope my audience will. Thank you so much.
