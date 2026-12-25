@@ -2111,10 +2111,10 @@ Well, you know that the leaders, sure, the people, the leaders are going to be t
 That makes my paranoia much worse. I mean that that conversation did nothing for for the way I look at things. And when you say that, I didn't catch that from what he said.
 
 [03:07:25] Art Bell:  
-Well, what I gathered from the questions I asked him, and I gave him plenty of leading questions where he could have, if he was nothing but sort of a propaganda arm of the right wing in this country, or the military-industrial complex. I didn't
+Well, what I gathered from the questions I asked him, and I gave him plenty of leading questions where he could have, if he was nothing but sort of a propaganda arm of the right wing in this country, or the military-industrial complex.
 
 [03:07:38] Caller 16:  
-believe that at all.
+I didn't believe that at all.
 
 [03:07:39] Art Bell:  
 You know, he could have said, he could have answered my question in the expected manner, and he did not.

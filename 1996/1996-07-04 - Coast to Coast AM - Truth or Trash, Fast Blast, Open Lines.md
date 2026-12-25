@@ -4356,7 +4356,13 @@ Revolutionary.
 All right, thank you. First time caller line, you're on the air.
 
 [02:56:45] Caller 160:  
-Hi, Art. Hello. Hi. Yeah, my husband's a great fan of yours, and he loves your voice diffuser. And he's wondering where he could get one.
+Hi, Art.
+
+[02:56:46] Art Bell:  
+Hello.
+
+[02:56:47] Caller 160:  
+Hi. Yeah, my husband's a great fan of yours, and he loves your voice diffuser. And he's wondering where he could get one.
 
 [02:56:54] Art Bell:  
 You mean, you mean my special, my special weird voice effect machine?

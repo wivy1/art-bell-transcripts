@@ -3301,10 +3301,10 @@ Yeah, again, it's a computer board, full-size computer board. You put in your co
 On the first-time caller line. You're on the air.
 
 [03:00:47] Caller 55:  
-Hello, Art.
+Hello, Art. How are you?
 
 [03:00:48] Art Bell:  
-How are you? Okay.
+Okay.
 
 [03:00:49] Caller 55:  
 Very good. We're all happy, aren't we?
@@ -3436,7 +3436,13 @@ No, no, I'm sorry, I don't.
 The do-do-do-do-do-do-do-do-do-do-do. You don't know?
 
 [03:02:48] Art Bell:  
-Well, that was fairly good, and I sort of recognize it. I can't put it an immediate… Most of it is Cusco. Most of what I use is a group called Cusco. Cusco? Yeah, C-U-S-C-O, and they're a German group.
+Well, that was fairly good, and I sort of recognize it. I can't put it an immediate… Most of it is Cusco. Most of what I use is a group called Cusco.
+
+[03:02:57] Caller 56 (Michael):  
+Cusco?
+
+[03:02:58] Art Bell:  
+Yeah, C-U-S-C-O, and they're a German group.
 
 [03:03:01] Caller 56 (Michael):  
 Oh, really?

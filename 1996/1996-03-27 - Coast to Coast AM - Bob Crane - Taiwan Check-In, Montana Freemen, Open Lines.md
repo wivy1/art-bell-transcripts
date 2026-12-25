@@ -3167,7 +3167,13 @@ If I can find you a copy, then we'll trade for the Without Warning. Without Warn
 All right, sir. Take care. Thank you, sir. Thank you for the call. First-time caller line. You're on the air. Hello. Going once. Going twice. Gone with the wind. West of the Rockies. You're on the air. Hi.
 
 [03:26:35] Caller 38:  
-Hi, Art. Hello. Ah, yeah. I was just wishing you'd be a little more open-minded on this legal issue.
+Hi, Art.
+
+[03:26:39] Art Bell:  
+Hello.
+
+[03:26:40] Caller 38:  
+Ah, yeah. I was just wishing you'd be a little more open-minded on this legal issue.
 
 [03:26:48] Art Bell:  
 This is as open as talk radio gets. Don't worry about my mind. You say what you want to say.

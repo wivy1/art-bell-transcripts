@@ -3555,13 +3555,13 @@ Yeah, he was waving that around. Well,
 it's really going to be hard to imagine that the book could outdo the presentation by the Colonel.
 
 [03:27:09] Caller 55 (Bob):  
-Well, that's true. Maybe somebody has some videotapes too. But I just thought, do he kept plugging that book a lot every time somebody asked a question? Well, it's in the book, you
+Well, that's true. Maybe somebody has some videotapes too. But I just thought, do he kept plugging that book a lot every time somebody asked a question? Well, it's in the book, you know.
 
 [03:27:16] Art Bell:  
-know. Yep, it's in the book. He'd open
+Yep, it's in the book. Right.
 
 [03:27:18] Caller 55 (Bob):  
-it up and point to different pictures and so on.
+He'd open it up and point to different pictures and so on.
 
 [03:27:20] Art Bell:  
 Sure.
@@ -3618,19 +3618,19 @@ Eat the dummies?
 No, the parachutes themselves.
 
 [03:28:27] Art Bell:  
-Oh, that the cows would eat the parachutes? Yeah,
+Oh, that the cows would eat the parachutes?
 
 [03:28:29] Caller 56 (Brian):  
-he said that there was. He said that the briefing that they you know when they went out to get the aliens, the reason why they went out so quick was. Because of you know that they would chew on the.
+Yeah, he said that there was. He said that the briefing that they you know when they went out to get the aliens, the reason why they went out so quick was. Because of you know that they would chew on the.
 
 [03:28:42] Art Bell:  
-Oh, I didn't know the Air Force was so sensitive to the. Yeah,
+Oh, I didn't know the Air Force was so sensitive to the-
 
 [03:28:47] Caller 56 (Brian):  
-that's what this was in you
+Yeah, that's what this was in, you know.
 
 [03:28:48] Art Bell:  
-know the plight of cows that might eat a parachute. That's a new one.
+The plight of cows that might eat a parachute. That's a new one.
 
 [03:28:52] Caller 56 (Brian):  
 His name was Kittinger, and he was an ex Air Force colonel. And this was something he stated in an interview. He lives in Florida now, but yeah, he said that the reason why-that's what explains why they rushed out there and they closed everything off to top secret-

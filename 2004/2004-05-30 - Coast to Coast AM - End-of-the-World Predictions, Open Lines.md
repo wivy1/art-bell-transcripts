@@ -3495,14 +3495,14 @@ All right, thanks, Art.
 [02:47:40] Art Bell:  
 Take care. West of the Rockies, you're on the air.
 
-[02:47:42] Unknown Speaker 1:  
+[02:47:42] Art Bell:  
 Hello.
 
 [02:47:44] Art Bell:  
-Hello. Going once, going twice, gone. East of the Rockies, you're on the air.
+Hello. Going once, going twice, gone. East of the Rockies, you're on the air. Hi.
 
 [02:47:50] Caller 50 (Joe):  
-Hi. Hello, Art.
+Hello, Art.
 
 [02:47:51] Art Bell:  
 Hello.

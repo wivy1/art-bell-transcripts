@@ -2592,7 +2592,13 @@ All right, sir. Well, listen, I've got to run. I appreciate your call and your s
 Okay, what a surprise! Back to the phones, east of the Rockies. You're on the air. Good morning.
 
 [02:36:22] Caller 43:  
-Good morning, Art. Hi. I'm sorry I got on late because it'll upset everybody probably or most people. I used to make short trips out of town on weekends, and I noticed coming back on Sunday evenings that there would be animals, dogs, you know, run over in the road, and it just seemed like it was terrible. There was so many. I couldn't figure it out. I finally was told by someone that these were dogs that they'd had in dog fights, and they'd have back end pickups.
+Good morning, Art.
+
+[02:36:23] Art Bell:  
+Hi.
+
+[02:36:24] Caller 43:  
+I'm sorry I got on late because it'll upset everybody probably or most people. I used to make short trips out of town on weekends, and I noticed coming back on Sunday evenings that there would be animals, dogs, you know, run over in the road, and it just seemed like it was terrible. There was so many. I couldn't figure it out. I finally was told by someone that these were dogs that they'd had in dog fights, and they'd have back end pickups.
 
 [02:36:53] Art Bell:  
 Oh, that's awful.

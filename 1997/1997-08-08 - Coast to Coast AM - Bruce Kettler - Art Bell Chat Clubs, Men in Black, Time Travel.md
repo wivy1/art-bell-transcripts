@@ -59,10 +59,16 @@ Okay, very good. And they would call that same number in the U.S.
 Yes, that's correct.
 
 [00:04:15] Art Bell:  
-Okay, well, excellent. All right. Anything else? No. Number again, folks: 303-571-9301. That number will yield you something twenty-four hours a day. Correct, Bruce? That's
+Okay, well, excellent. The number again, folks: 303-571-9301. That number will yield you something twenty-four hours a day. Correct, Bruce?
 
 [00:04:27] Bruce Kettler:  
-correct. Twenty-four hours a day. Thank you.
+That's correct. Twenty-four hours a day.
+
+[00:04:29] Art Bell:  
+All right. Anything else?
+
+[00:04:30] Bruce Kettler:  
+No. Thank you.
 
 [00:04:31] Art Bell:  
 Sounds good.
@@ -71,7 +77,13 @@ Sounds good.
 All right.
 
 [00:04:32] Art Bell:  
-Thank you, Bruce. Take care. That's Bruce Kettler, and picking up for Tim Cannon in the interim. He's got he really did something to his jaw. Well, anyway, a very good evening to you. The news is pretty sparse. UPS, as you know, is continuing its five-day walkout. 200,000 Teamsters choked off delivery of nearly 12 million packages every day across the U.S. Meanwhile, a Miami judge has granted UPS an injunction limiting picket lines to more than five people and barring the Teamsters from blocking entrances and exits. Now the UPS strike is certainly beginning to take its toll on the economy. And most of you are out on the road. I know you UPS drivers, the route drivers. When I'm on the air, and so you're home tonight. What are you doing? What are you doing with your time? Are you happy about the strike? Do you expect good things? Are you unhappy about not being at work? Do you think the strike is going to be worth it in the end? How long do you think it's going to go on? I know I've got a lot of UPS drivers that listen. It would be interesting to hear your point of view. The NIH or National Institutes of Health is saying that smoking marijuana can have healthy effects, and that we need more studies. Interesting. The rover is to hike a Martian hill. It has already yielded much more information than they thought would. Although there has been nothing, there has been no great. Now maybe I've missed something, but thus far the rover has not yielded any great scientific revelation about Mars, has it? There, they've got rocks. There's definitely rocks on Mars. So far, that would seem to be it. Though, here is a very, very interesting story.
+Thank you, Bruce.
+
+[00:04:33] Bruce Kettler:  
+All right. Bye-bye.
+
+[00:04:34] Art Bell:  
+Take care. That's Bruce Kettler, and picking up for Tim Cannon in the interim. He's got he really did something to his jaw. Well, anyway, a very good evening to you. The news is pretty sparse. UPS, as you know, is continuing its five-day walkout. 200,000 Teamsters choked off delivery of nearly 12 million packages every day across the U.S. Meanwhile, a Miami judge has granted UPS an injunction limiting picket lines to more than five people and barring the Teamsters from blocking entrances and exits. Now the UPS strike is certainly beginning to take its toll on the economy. And most of you are out on the road. I know you UPS drivers, the route drivers. When I'm on the air, and so you're home tonight. What are you doing? What are you doing with your time? Are you happy about the strike? Do you expect good things? Are you unhappy about not being at work? Do you think the strike is going to be worth it in the end? How long do you think it's going to go on? I know I've got a lot of UPS drivers that listen. It would be interesting to hear your point of view. The NIH or National Institutes of Health is saying that smoking marijuana can have healthy effects, and that we need more studies. Interesting. The rover is to hike a Martian hill. It has already yielded much more information than they thought would. Although there has been nothing, there has been no great. Now maybe I've missed something, but thus far the rover has not yielded any great scientific revelation about Mars, has it? There, they've got rocks. There's definitely rocks on Mars. So far, that would seem to be it. Though, here is a very, very interesting story.
 
 Now, in an attempt to get a realistic reply from the alleged theoretical circle makers, who may be theoretical aliens visiting us, who leave complicated patterns in wheat that exceed human ability to make due to size and complexity. Get this. A possible reply has been received in the very same wheat field, in a large, complicated formation, which is pressed down wheat that is in an elaboration on an existing formation located near Britain's famed Silbury Hill, an ancient earthen monument. The existing formation, three weeks old, is a large 250 feet star of David in fractal geometric style, with 208 smaller circles pressed in at appropriate points around the star. The star has an incredible pattern of laying down of what precludes human means in our subjective opinion, the new reply is a similar star, but with another star in it. In other words, a star inside a star. The possible answer, obviously, the makers come from the stars. A simple reply, but perhaps the beginning of a dialogue with alien beings, without using billions of dollars in radio telescope time. So, in other words, there they sent a message with a crop circle, and they believe they have received a reply. Now. Peter Sorensen, Dr. Bruce Maccabee, and a lot of other important people are involved in this. Really interesting. I'm just getting news of this as we're going on the air, and apparently they sent a message to those who would create this, and the message was returned. Now, what do you make of that? Peter Sorensen and Dr. Bruce Maccabee are both very well respected in the field, and we have sent a message and apparently Received an answer. Very interesting. Very, very interesting. All right. As I said, it's going to be just an open line night. I've got a bunch of other stuff here that I might drop in. Do you think I could get a Man in Black? Wouldn't that be interesting? Would a Man in Black talk? I'll try it. I'll try it.
 
@@ -2762,10 +2774,10 @@ Well, this was obviously free.
 Yeah, obviously. Not calibrated, whatever. So you were in fourth century England?
 
 [02:09:50] Caller 20 (Christopher):  
-Correct. Oh man! They don't speak English in fourth century England. It was a litany of different languages. I was treated like I was a foreigner. Well,
+Correct. Oh man! They don't speak English in fourth century England. It was a litany of different languages. I was treated like I was a foreigner.
 
 [02:10:03] Art Bell:  
-sure.
+Well, sure.
 
 [02:10:04] Caller 20 (Christopher):  
 I'm only five nine, but I was still towering over almost all of the women and the men.
@@ -3062,10 +3074,16 @@ Is there anything unusual in all that time, other than listening to my show and 
 There have been quite a few things, actually. There have been times we—now, what happens when somebody passes on is, with some religions and some things, we have specific ways of preparing the body for, you know, cremation or to be buried or.
 
 [02:24:16] Art Bell:  
-You're going to have to get good and close to your phone. Okay,
+You're going to have to get good and close to your phone there.
 
 [02:24:18] Caller 22 (Dave):  
-there are certain ways for different religions and different families. They want things done. Like one of the first things that happened just in about my first week is I was helping my boss embalm his body, and he had died of lung cancer. And his wife was I wouldn't want to say into voodoo or anything like that, but she was not Christian and she was not Jewish and she was not a normal religion that you find in the States, especially in the South where this job I was working was. She didn't want him buried with the cancer, so we had to remove his lungs. And I'm not sure if there's anybody else that knows about this. This also goes into something else I wanted to talk about that I left in the email. But they cracked his sternum to remove his lungs, and gas builds up in the lungs and the esophagus. And I'm not a doctor, so I don't really know all all the terms. But your throat swells up after you die, of course. Well, all the gas leaves, and the body groaned.
+Okay, there are certain ways for different religions and-
+
+[02:24:20] Art Bell:  
+Sure.
+
+[02:24:21] Caller 22 (Dave):  
+Different families. They want things done. Like one of the first things that happened just in about my first week is I was helping my boss embalm his body, and he had died of lung cancer. And his wife was I wouldn't want to say into voodoo or anything like that, but she was not Christian and she was not Jewish and she was not a normal religion that you find in the States, especially in the South where this job I was working was. She didn't want him buried with the cancer, so we had to remove his lungs. And I'm not sure if there's anybody else that knows about this. This also goes into something else I wanted to talk about that I left in the email. But they cracked his sternum to remove his lungs, and gas builds up in the lungs and the esophagus. And I'm not a doctor, so I don't really know all all the terms. But your throat swells up after you die, of course. Well, all the gas leaves, and the body groaned.
 
 [02:25:16] Art Bell:  
 Ah!
@@ -3092,16 +3110,16 @@ you know
 the way things are handled-it's a very, it's a very touchy field. I mean, when you're preparing somebody for their final resting place, it's-you really. Some people kind of joked with me and said, " You know, how his work was kind of boring. You know, was everybody in the office a real stiff?" And
 
 [02:26:12] Art Bell:  
-I'm sure he took a lot of that sort of thing. Yeah, yeah,
+I'm sure he took a lot of that sort of thing. Yeah.
 
 [02:26:14] Caller 22 (Dave):  
-but I mean, you're you're working with a loved one. You're working with somebody who people loved. With somebody's son.
+Yeah, but I mean, you're you're working with a loved one. You're working with somebody who people loved. With somebody's son.
 
 [02:26:22] Art Bell:  
-I always kind of thought I always kind of thought that morticians and those who worked around them put on one face, one obvious face for the relatives who are grieving, and had a very very different attitude when they were doing their everyday work. I mean, you literally cannot go through every day depressed and sad and grieving. So there's got to be a different kind of atmosphere. No,
+I always kind of thought I always kind of thought that morticians and those who worked around them put on one face, one obvious face for the relatives who are grieving, and had a very very different attitude when they were doing their everyday work. I mean, you literally cannot go through every day depressed and sad and grieving. So there's got to be a different kind of atmosphere.
 
 [02:26:49] Caller 22 (Dave):  
-all right. I have to disagree because it's never that we're depressed. It's just that it's very serious, and you can never. The man I work for has been doing this for over fifty years.
+Well, no, Art, I have to disagree because it's never that we're depressed. It's just that it's very serious, and you can never. The man I work for has been doing this for over fifty years.
 
 [02:27:00] Art Bell:  
 Yes,
@@ -3224,10 +3242,10 @@ Yes.
 It just kept on seeming that the top people kept on kept on having problems on fishing trips. One of them would have a heart attack, and something would. It was just clearly noted: heart attack in the boat. They tried getting them to help. Nothing happened. Another one would drown. Another one was wounded in a hunting accident, and this one person was at each one of these accidents, and nobody ever questioned them.
 
 [02:32:14] Art Bell:  
-And this this
+And the-
 
 [02:32:15] Caller 22 (Dave):  
-is not now. This is not knowledge I came to directly. This is something that was pointed out to me. I believe the person who pointed this out to me. This is a long time life friend who kept on pointing these things out to me. And when we came about this, he, I basically gave him some information that I shouldn't have, and he told me some things he shouldn't have. But we did find some things out, and we put two and two together, and we definitely came up with four.
+This this is not- Now, Art, this is not knowledge I came to directly. This is something that was pointed out to me. I believe the person who pointed this out to me. This is a long time life friend who kept on pointing these things out to me. And when we came about this, he, I basically gave him some information that I shouldn't have, and he told me some things he shouldn't have. But we did find some things out, and we put two and two together, and we definitely came up with four.
 
 [02:32:42] Art Bell:  
 And the final person left the country.
@@ -3248,10 +3266,10 @@ you ever go to anybody about it?
 I'm alive. I don't see why I really want to. I'm on a national radio, and my first name has been given. And as far as I'm concerned, I'm pretty happy to live today. I'm not going to worry about this person.
 
 [02:33:10] Art Bell:  
-I understand that what's done is done. I
+I understand that. What's done is done, I guess.
 
 [02:33:13] Caller 22 (Dave):  
-guess. Really boil it down. I'm not sure if you've ever seen the movie Usual Suspects, but this is it. Kind of burned down that same way. It just kind of came down, and we thought about it, and we just said, you know, my friend has wife and kids, and I have some very close family, and we just decided why risk it?
+If you really boil it down. I'm not sure if you've ever seen the movie Usual Suspects, but this is it. Kind of burned down that same way. It just kind of came down, and we thought about it, and we just said, you know, my friend has wife and kids, and I have some very close family, and we just decided why risk it?
 
 [02:33:32] Art Bell:  
 Leave it alone.

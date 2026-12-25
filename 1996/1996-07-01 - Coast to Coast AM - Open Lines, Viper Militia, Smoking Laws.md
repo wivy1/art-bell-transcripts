@@ -2750,7 +2750,13 @@ Man, that's awful. I mean, that really sucks. The way I understand it, going dow
 West of the Rockies, you're on the air.
 
 [02:34:38] Caller 48:  
-Hi, Art. Hello. Hey, I was just calling about the smoking laws.
+Hi, Art.
+
+[02:34:39] Art Bell:  
+Hello.
+
+[02:34:40] Caller 48:  
+Hey, I was just calling about the smoking laws.
 
 [02:34:42] Art Bell:  
 Yes, sir.

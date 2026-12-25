@@ -1271,7 +1271,19 @@ All of this is detailed in your book, right?
 [01:37:14] Katharina Wilson:  
 Right, right. I have over the 32-year time frame that the book covers, there's 119 experiences, and out of those, there are 14 that involve military government aspects.
 
-And how do I feel about it? Yes. Well, gee, I am asking myself, did the radiation experiments ever end? Did that aspect of our government ever stop doing what it was doing to people? I mean, we, the the Tuskegee Institute, experimented on on black men. That's right. They let them die so they could study syphilis. We gave, you know, radiation tablets to infants. I mean, to me, if you can experiment on an infant, anything goes. So, I mean, I'm certainly fair game.
+And how do I feel about it?
+
+[01:37:30] Art Bell:  
+Yes.
+
+[01:37:31] Katharina Wilson:  
+Well, gee, I am asking myself, did the radiation experiments ever end? Did that aspect of our government ever stop doing what it was doing to people? I mean, we, the the Tuskegee Institute, experimented on on black men.
+
+[01:37:49] Art Bell:  
+That's right.
+
+[01:37:49] Katharina Wilson:  
+They let them die so they could study syphilis. We gave, you know, radiation tablets to infants. I mean, to me, if you can experiment on an infant, anything goes. So, I mean, I'm certainly fair game.
 
 And I ask myself, did these experiments stop? Is this part of a continuation of what Marchetti and Marks talk about the Manchurian Candidate or the cult of the CIA, you know, cult of intelligence. The book about the CIA, the CIA and the Cult of Intelligence. I mean, we we experiment on humans just like everybody else.
 

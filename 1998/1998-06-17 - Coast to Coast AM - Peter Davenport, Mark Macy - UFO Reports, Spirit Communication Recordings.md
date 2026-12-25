@@ -1481,13 +1481,34 @@ Yes, and that they've told us that's the main reason for this ITC project underw
 Okay,
 
 [02:05:44] Mark Macy:  
-For the benefit of the planet. So I'm all queued up now. If you want me to fire away, okay. This is a conversation between myself and Konstantin Raudive about a year ago on the telephone.
+For the benefit of the planet. So I'm all queued up now. If you want me to—
+
+[02:05:47] Art Bell:  
+Fire away.
+
+[02:05:48] Mark Macy:  
+Okay, here it goes. This is a conversation between myself and Konstantin Raudive about a year ago on the telephone.
 
 [02:06:00] Unknown Speaker 6 (recording):  
-The Progress here in Colorado is my group. How soon will people be able to expand into television contacts and computer contacts while we've been stuck with voice for quite a while? I'm thinking of incorporating several energy technologies into the system on my system. See you next time. Thank you, Bob. I got 40 years, and you both have to wait for the uh, thought you, um, you will have to wait for the, uh, thank you that, uh, you can tell me. Okay. Um, can you tell me about the equipment that you use to produce such a perfect, almost perfect, voice. I must take a lot of work on your side. Well, it depends on your... perception. Or, mainly, on your psyche perception. We intend to give plants power systems And to that, too, we also wanted to give a word from that as our work several important things were.
+The Progress here in Colorado is my group. How soon will people be able to expand into television contacts and computer contacts while we've been stuck with voice for quite a while? I'm thinking of incorporating several energy technologies into the system on my system. See you next time. Thank you, Bob. I got 40 years, and you both have to wait for the uh, thought you, um, you will have to wait for the, uh, thank you that, uh, you can tell me.
 
-[02:07:48] Mark Macy:  
-He told me. He said, I asked him about the equipment they use on their side to create such perfect voices for us to hear. He said it depends not so much on the equipment on either side, but it's on mainly depends on your psychic reception. So that's something we found that experimenters have that the more successful experimenters are psychically gifted to some degree. They are able to.
+[02:06:56] Mark Macy (recording):  
+Okay. Um, can you tell me about the equipment that you use to produce such a perfect, almost perfect, voice? That must take a lot of work on your side.
+
+[02:07:11] Unknown Speaker 6 (recording):  
+Well, it depends on your... reception. Or, mainly, on your psychic reception. We intend to give plants power systems And to that, too, we also wanted to give a word from that as our work
+
+[02:07:42] Mark Macy (recording):  
+That's tremendous. That's wonderful.
+
+[02:07:46] Mark Macy:  
+So several important things were, he told me. He said, I asked him about the equipment they use on their side to create such perfect voices for us
+
+[02:07:55] Art Bell:  
+Yes.
+
+[02:07:56] Mark Macy:  
+to hear. He said it depends not so much on the equipment on either side, but it's on mainly depends on your psychic reception. So that's something we found that experimenters have that the more successful experimenters are psychically gifted to some degree. They are able to.
 
 [02:08:16] Art Bell:  
 You were talking about implementing subtle energy technologies. What do you mean?

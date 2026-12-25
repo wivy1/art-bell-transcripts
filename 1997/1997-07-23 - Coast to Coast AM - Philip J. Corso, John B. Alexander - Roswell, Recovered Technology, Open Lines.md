@@ -2533,10 +2533,10 @@ Well, here you are.
 I believe. I wish I could have gotten through earlier, but I believe I have a cooperation on the colonel's information.
 
 [03:06:38] Art Bell:  
-All right. It's
+All right.
 
 [03:06:39] Caller 17:  
-rather a strange story, but my stepfather was an aircraft worker. Nothing special. He was a machinist.
+It's rather a strange story, but my stepfather was an aircraft worker. Nothing special. He was a machinist.
 
 [03:06:47] Art Bell:  
 Right.
@@ -2626,10 +2626,10 @@ Ed Dames, I believe the remote view that is crashing somewhere quite far away fr
 About two days ago.
 
 [03:11:44] Caller 18 (Rob):  
-Well, I missed that one too. I guess you
+Well, I missed that one too. I guess-
 
 [03:11:46] Art Bell:  
-sure did. He said two things about the A10. He said the pilot was dead, and he said that he believed that it crashed in Arizona.
+You sure did. He said two things about the A10. He said the pilot was dead, and he said that he believed that it crashed in Arizona.
 
 [03:11:54] Caller 18 (Rob):  
 Yeah.
@@ -2680,10 +2680,10 @@ right, right. But why? You know, these things are are only readily visible from 
 What what's readily visible from the air?
 
 [03:13:30] Caller 19:  
-Well, the petroglyphs down there. Oh,
+Well, the petroglyphs down there.
 
 [03:13:32] Art Bell:  
-oh, I see, I see, I see, I see.
+Oh, oh, I see, I see, I see, I see.
 
 [03:13:33] Caller 19:  
 So there would be kind of a correlation. You know, they've they've tried to relate that to a spaceport and numerous other things.
@@ -2785,10 +2785,10 @@ I guess.
 Okay, and the technology it requires to fuse that to smelt that stuff is extreme pressure and extreme temperature, and certain gases you need to infuse into it so that it can it'll do what you want it to do as a metal.
 
 [03:16:57] Art Bell:  
-But today, sir, we today we
+But today, sir, we today we don't-
 
 [03:16:59] Caller 20:  
-don't. Yet we've had, but we had titanium technology.
+Yet we've had, but we had titanium technology.
 
 [03:17:01] Art Bell:  
 Wait, wait, wait! Stop, stop, slow. Forget titanium. We don't. We didn't have, and don't have now, the ability, as far as I know, to engineer biological entities.
@@ -2824,10 +2824,10 @@ Hello. I've noticed you were talking, or he was talking about that they were goi
 Got the plan on paper. They've got that. Yes.
 
 [03:18:42] Caller 22:  
-So I was wondering if he thought and the other man thought that in ’69 we actually went to the moon because there was a debate about whether we went
+So I was wondering if he thought and the other man thought that in ’69 we actually went to the moon because there was a debate about whether we went to the moon.
 
 [03:18:52] Art Bell:  
-to the moon. Yeah, NASA Moon, Moon America, that sort of thing. I don't know. He did not say that plan was executed. He said that there was a plan on paper to put a base on the moon. And in fact, John Dr. Alexander confirms that they've got that. That's not up for dispute. First time caller line, you're on the air. Hi. Hello there. Wildcard line, you're on the air. Good morning.
+Yeah, NASA Moon, Moon America, that sort of thing. I don't know. He did not say that plan was executed. He said that there was a plan on paper to put a base on the moon. And in fact, John Dr. Alexander confirms that they've got that. That's not up for dispute. First time caller line, you're on the air. Hi. Hello there. Wildcard line, you're on the air. Good morning.
 
 [03:19:23] Caller 23:  
 Good morning, Art. I just wanted to give you one movie. You talked yesterday about the computer that came to life. If you should see the movie Colossus.
@@ -2845,10 +2845,10 @@ Exactly. It was a precise correlation, actually.
 Because I only cut the tail end of the show and didn't get to hear the repeats. I didn't know if you had talked in that part or not.
 
 [03:19:46] Art Bell:  
-It's going to be really hard to pick what shows to repeat this weekend. Very difficult indeed. I
+It's going to be really hard to pick what shows to repeat this weekend. Very difficult indeed.
 
 [03:19:51] Caller 23:  
-bet it will be.
+I bet it will be.
 
 [03:19:52] Art Bell:  
 All right. Thank you.

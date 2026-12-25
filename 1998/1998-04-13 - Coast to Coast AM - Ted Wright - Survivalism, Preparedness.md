@@ -2876,10 +2876,10 @@ Well, I'm in SF, so I can pick up from Washington all the way down to LA.
 Absolutely.
 
 [02:44:26] Caller 28:  
-Well, I was calling you on two things. First of all, are you ever going to play that 911 operator call that was on Dream
+Well, I was calling you on two things. First of all, are you ever going to play that 911 operator call that was on Dreamland?
 
 [02:44:32] Art Bell:  
-World? There's no way I could play that.
+There's no way I could play that.
 
 [02:44:34] Caller 28:  
 Why not?
@@ -3944,7 +3944,13 @@ Yeah, Mister Artobello. How are you? How you doing?
 I'm all right.
 
 [03:22:07] Caller 44:  
-I just had a reversal in my head while you were talking, and it came up, Mister Art Motobello. That means Art. Very good. Thank you. Anyway, I was trying to ask you. I was trying to get through and ask you about Richard and see what happened to the Mustang. And actually, a caller earlier, caller was talking about, and he said you're going to have him on tomorrow, right?
+I just had a reversal in my head while you were talking, and it came up, Mister Art Motobello. That means Art. Very good.
+
+[03:22:16] Art Bell:  
+Thank you.
+
+[03:22:17] Caller 44:  
+Anyway, I was trying to ask you. I was trying to get through and ask you about Richard and see what happened to the Mars thing. And actually, a caller earlier, caller was talking about, and he said you're going to have him on tomorrow, right?
 
 [03:22:30] Art Bell:  
 That's right.
@@ -3962,7 +3968,7 @@ I mean, did anything happen with those pictures? And they were supposed to be fa
 My God, we spent two or three days talking last weekend.
 
 [03:22:46] Caller 44:  
-I was looking to you, but obviously, did you follow up on it? Did you guys follow up?
+No, no, I was listening to you, but obviously, did you follow up on it? Did you guys follow up?
 
 [03:22:50] Art Bell:  
 We always follow up. Yes, I mean, listen tomorrow night, you'll get the whole story.
@@ -3998,7 +4004,7 @@ I was just dreaming to close up your show with the Italian Coast to Coast and st
 Well, I—
 
 [03:23:18] Caller 44:  
-I'll try. I'll try one of these days. You know, to get hold of you and do the coster. I think it sounds beautiful. You know.
+I'll try. I'll try one of these days. You know, to get hold of you and do the closing. I think it sounds beautiful. You know.
 
 [03:23:24] Art Bell:  
 All right. It's all a matter of timing.

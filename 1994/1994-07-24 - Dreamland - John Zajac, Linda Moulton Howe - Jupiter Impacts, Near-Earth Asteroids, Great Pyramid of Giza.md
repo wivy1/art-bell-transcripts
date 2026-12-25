@@ -848,10 +848,10 @@ Oh, but let's go. This gets spicy.
 All right.
 
 [01:14:24] John Zajac:  
-To do this, I need to mention something about measurement.
+To do this, I need to mention something about measurement. Okay?
 
 [01:14:28] Art Bell:  
-Okay? Okay.
+Okay.
 
 [01:14:28] John Zajac:  
 For instance, did you know? Because- and the reason why is that, you know, we were talking about the universal language of numbers.

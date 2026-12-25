@@ -2134,7 +2134,19 @@ Oh, Art, how are you?
 Ah, quite well, thank you.
 
 [02:26:52] Caller 36 (Big Al):  
-This is Big Al calling from your alma mater, KDWN in Las Vegas. KDWN, yes. Yeah. You know this thing about Newt Gingrich? Yes. I disagree with. I don't think that he is prepared to be president. He's a brilliant man, and he's a good leader. But leading five hundred and some people in Congress and leading a whole nation are two different things.
+This is Big Al calling from your alma mater, KDWN in Las Vegas.
+
+[02:26:56] Art Bell:  
+KDWN, yes.
+
+[02:26:57] Caller 36 (Big Al):  
+Yeah. You know this thing about Newt Gingrich?
+
+[02:27:01] Art Bell:  
+Yes.
+
+[02:27:01] Caller 36 (Big Al):  
+I disagree with. I don't think that he is prepared to be president. He's a brilliant man, and he's a good leader. But leading five hundred and some people in Congress and leading a whole nation are two different things.
 
 [02:27:17] Art Bell:  
 Actually, a hundred less than that in Congress. You know, he can't lead anybody in the Senate. Well, who do you think is prepared to be president?

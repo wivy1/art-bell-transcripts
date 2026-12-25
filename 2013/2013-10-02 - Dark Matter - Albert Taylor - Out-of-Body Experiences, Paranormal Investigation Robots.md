@@ -1030,7 +1030,7 @@ Okay. My question is: Is it possible for Iron say a ghost or demonic energy ente
 [02:43:41] Albert Taylor:  
 I got it. Yeah, I got it. He said, "Is it possible for something demonic to occupy your or affect your astral body or your body while you're out of body?"
 
-[02:43:52] Unknown Speaker 1:  
+[02:43:52] Art Bell:  
 Okay.
 
 [02:43:52] Albert Taylor:  
@@ -1259,10 +1259,7 @@ Yes, sir. You guys have almost covered both of the questions, and the caller jus
 Okay, then goodbye. I'm just kidding. Go ahead.
 
 [03:03:46] Caller 12:  
-My first question was the age deal. We won't even go there. The second one, there's a scripture in Corinthians about when you're absent from the body, you're present with the Lord, with God, and he was touching on that. And I wanted to get Doctor Taylor's thoughts on that as well.
-
-[03:04:08] Unknown Speaker 2:  
-And
+My first question was the age deal. We won't even go there. The second one, there's a scripture in Corinthians about when you're absent from the body, you're present with the Lord, with God, and he was touching on that. And I wanted to get Doctor Taylor's thoughts on that as well. And-
 
 [03:04:09] Art Bell:  
 Okay,
@@ -1276,7 +1273,10 @@ All right, you're on the air with Doctor Taylor. Hello.
 [03:04:57] Caller 13 (Rusty):  
 Hello, Art and Doctor Taylor. This is Rusty from Michigan.
 
-[03:05:00] Unknown Speaker 3:  
+[03:05:00] Art Bell:  
+Yes, sir.
+
+[03:05:00] Albert Taylor:  
 Hello.
 
 [03:05:01] Caller 13 (Rusty):  
@@ -1361,12 +1361,18 @@ But I whatever works.
 Yeah, you caught me off guard. Like I said, I want to say Mega Roswells, and it's a pleasure talking to you both.
 
 [03:11:35] Art Bell:  
-Thank you very much, and take care. Let's go here and say hello. You're on with Doctor Taylor. Hello.
+Thank you very much, and take care. Let's go here and say hello. You're on with Doctor Taylor.
+
+[03:11:42] Caller 15:  
+Hello.
+
+[03:11:43] Art Bell:  
+Hello.
 
 [03:11:44] Caller 15:  
-Hello. Hi, Art. Doctor Taylor and your Roswells.
+Hi, Art. Doctor Taylor and your Roswells.
 
-[03:11:46] Unknown Speaker 4:  
+[03:11:46] Albert Taylor:  
 Hello.
 
 [03:11:47] Art Bell:  

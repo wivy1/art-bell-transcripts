@@ -314,10 +314,10 @@ we know now, or we're beginning to know, and I don't know if a lot of my audienc
 Yes, there there are a lot of pyramids. Lemuria also created pyramids after the style of Atlantis. Atlantis was the leader, was was the chief nation in the world, and Lemuria followed, and then then we find, of course, we find lesser pyramids all all around the world, but the great ones, like the Pyramid of the Sun, the Great Pyramid in Egypt, the Great Pyramid on Unal, those are the ones that cover the great under subterranean worlds where the great Atlanteans live. The Halls of Amenti are beneath the Egyptian pyramid. It's the gateways to the Halls of Amenti, and my guru went there. Both of my gurus went there, and they went into the secret chambers of the pyramid. They saw the machines that built the pyramid. They saw the archives. They saw both of them were instrumental in returning the emerald tablets of Thoth the Atlantean to the Great Pyramid, which was beneath the pyramid in the Halls of Amenti, and it sends rays up through the apex of the pyramid, through the great diamond that's in the apex, and around the world to help purify man and help help us to evolve. And that's what that process is for. And I have a copy of the emerald tablets of Thoth the Atlantean, and it gives the history of the Great Pyramid, how he went there originally. Egypt was called the land of Khem, K-H-E-M, and they were barbarians. And he, when he fled sinking Atlantis, he and some of his followers went there on a cigar spaceship. They landed, and of course they frightened the barbarians terribly. But the barbarians were very threatening to them. He raised them up to a very high civilization. He buried the great spaceship beneath the Sphinx. It's there. I've been in astral projection and seen it.
 
 [00:25:40] Art Bell:  
-There is a great spaceship beneath the Sphinx. A great
+There is a great spaceship beneath the Sphinx.
 
 [00:25:43] Wendy Lockwood:  
-cigar ship beneath the Sphinx. The face on the Sphinx is Thoth.
+A great cigar ship beneath the Sphinx. The face on the Sphinx is Thoth.
 
 [00:25:49] Art Bell:  
 I'm sorry.
@@ -488,10 +488,10 @@ It is. And my guest is Dr. Wendy Lockwood. She earned her PhD and minister's deg
 Not a bit.
 
 [00:42:53] Art Bell:  
-Not a bit. No
+Not a bit.
 
 [00:42:54] Wendy Lockwood:  
-anger is just frustration.
+No, anger is just frustration.
 
 [00:42:57] Art Bell:  
 Huh. All right. First time caller line. You're on the air with Doctor Lockwood. Good morning.

@@ -2546,10 +2546,10 @@ Still, the bigger picture: how isn't the internet going to crush the phone compa
 Well, the phone companies might get in on the action, and and you know I think you know don't forget a lot of the networks, you know T1s, and a lot of the network connectivity is still going through the Bell system, right?
 
 [02:49:14] Art Bell:  
-Is is is broadband is is is this is going to get more expensive? In other words, I
+Is is is broadband is is is this is going to get more expensive? In other words-
 
 [02:49:24] Kevin Mitnick:  
-Think we're going to get more bandwidth for less money.
+I think we're going to get more bandwidth for less money.
 
 [02:49:26] Art Bell:  
 That oh, you really think so? Band isn't bandwidth going to become more and more valuable?
@@ -2573,19 +2573,25 @@ Right over fiber,
 And so over the net. All of these broadcast networks, all of these telephone companies, all of these cable companies, television stations-they're all threatened, aren't they? Ultimately, by the net,
 
 [02:50:32] Kevin Mitnick:  
-I think so. Unless they can jump on the bandwagon, bandwagon, bandwagon. God, it's two in
+I think so. Unless they can jump on the bandwagon, bandwagon, bandwagon. God, it's two in the morning.
 
 [02:50:38] Art Bell:  
-The morning.
+It's late.
 
 [02:50:41] Kevin Mitnick:  
-It's late. Understand, but anyway, they jump on the bandwagon and and and maybe change their business model, and maybe they could exploit the situation and create a you know a service that works you know in conjunction with the internet.
+Understand, but anyway, they jump on the bandwagon and and and maybe change their business model, and maybe they could exploit the situation and create a you know a service that works you know in conjunction with the internet.
 
 [02:50:56] Art Bell:  
-Maybe first-time caller line, you're on the air with Kevin Mitnick. hi,
+Maybe first-time caller line, you're on the air with Kevin Mitnick. Hi.
 
 [02:51:00] Caller 17:  
-Hi, Kevin. This is USO in San Diego. Hey, how are you? Hey, good. Hey, Kevin. I work in computers and go to people's homes. And the biggest problem I find is that people have Morpheus and Kazaa and LimeWire.
+Hi, Kevin. This is USO in San Diego.
+
+[02:51:02] Kevin Mitnick:  
+Hey, how are you?
+
+[02:51:03] Caller 17:  
+Hey, good. Hey, Kevin. I work in computers and go to people's homes. And the biggest problem I find is that people have Morpheus and Kazaa and LimeWire.
 
 [02:51:15] Kevin Mitnick:  
 Oh yeah.
@@ -2609,10 +2615,10 @@ Happens.
 I I know exactly what you're talking about, and you're absolutely right. I have a colleague I had an office here in Los- in Los Angeles, and and it's an office space, you know, for for tech for tech companies, and they share the same network. And when one of those companies gets hit, it it drags down the network for everyone, and usually it's because of the same thing, you know, of the peer to peer networks. In businesses, you basically just restrict it by blocking out the firewall, but at the consumer level, like you know, it's running products, I guess, like PestPatrol, hopefully, and you know, and running AV software. But the problem is, is when if if a a user of a peer-to-peer network, you know, runs executable code, you know, a lot of these peer-to-peer networks are not only sharing movies and music, but they're sharing software.
 
 [02:52:41] Art Bell:  
-You
+Mm-hmm.
 
 [02:52:42] Kevin Mitnick:  
-Know, and once you download software, it could have malicious code embedded, what we call a trojan. And unless that trojan has been identified and the consumer's using a tool to detect it and eradicate it, they might not know it exists and it sits on their machine.
+You know, and once you download software, it could have malicious code embedded, what we call a trojan. And unless that trojan has been identified and the consumer's using a tool to detect it and eradicate it, they might not know it exists and it sits on their machine.
 
 [02:52:59] Art Bell:  
 Well, if you go playing with the the bad guys, then you're well,
@@ -2639,16 +2645,22 @@ So, I don't know.
 Well, they they also share, music that has been a bit you know that is allowed to be distributed. They share freeware. You know, it's not just illegal stuff.
 
 [02:53:40] Art Bell:  
-And it's not just it's just not music either. It's now you know I've I know and you know there are sites where you can go and get motion pictures that hell haven't even been released yet. Oh, absolutely! Such an incredible danger to the motion picture industry.
+And it's not just it's just not music either. It's now you know I've I know and you know there are sites where you can go and get motion pictures that hell haven't even been released yet.
+
+[02:53:51] Kevin Mitnick:  
+Oh, absolutely!
+
+[02:53:51] Art Bell:  
+This is such an incredible danger to the motion picture industry.
 
 [02:53:55] Kevin Mitnick:  
 Oh, absolutely. I mean, it's a huge problem, and of course there that's why they've been
 
 [02:54:01] Art Bell:  
-It's
+It's so huge-
 
 [02:54:01] Kevin Mitnick:  
-So huge at passing laws like the DMCA.
+So successful at passing laws like the DMCA.
 
 [02:54:04] Art Bell:  
 It's so huge that it would take another whole show to do it, and we will do that. Kevin, we're out of time, man. Show's over.

@@ -1523,16 +1523,28 @@ Oh my God!
 An accidental handshake, and we caught some of their source code.
 
 [01:33:33] Art Bell:  
-Oh, oh, oh my! Really? You caught their you caught their source code or some of it? They
+Oh, oh, oh my! Really? You caught their you caught their source code or some of it?
 
 [01:33:39] Clif High:  
-Were using a type of spider that ran on a Unix box that loads itself. It goes and reads the robot.txt file at the head of each Unix server, and then loads itself and runs on that server. I don't run that way. I don't take the processing resources from the servers I'm accessing. Oh. But they were stealing processing time, if you will, and I caught some of their source code. Oh, gee. Which was resident on a server I was sweeping.
+They were using a type of spider that ran on a Unix box that loads itself. It goes and reads the robot.txt file at the head of each Unix server, and then loads itself and runs on that server. I don't run that way. I don't take the processing resources from the servers I'm accessing.
+
+[01:33:56] Art Bell:  
+Oh.
+
+[01:33:56] Clif High:  
+But they were stealing processing time, if you will, and I caught some of their source code.
+
+[01:34:01] Art Bell:  
+Oh, gee.
+
+[01:34:01] Clif High:  
+Which was resident on a server I was sweeping.
 
 [01:34:04] Art Bell:  
-Ooh, nasty!
+Ooh, nasty! Nasty! Nasty!
 
 [01:34:05] Clif High:  
-Nasty! Nasty! That's what they thought.
+That's what they thought.
 
 [01:34:10] Art Bell:  
 Well, what do you mean? Did you?
@@ -1559,10 +1571,10 @@ And once they found out you existed, there was hell to pay. In other words,
 Let me say that even today, this was... George, when was that we first encountered the Chinese?
 
 [01:34:54] George Ure:  
-Let's see. That I think that was when we were right after we did Attack on House or Assembly. That
+Let's see. That I think that was when we were right after we did Attack on House or Assembly.
 
 [01:35:00] Clif High:  
-Would have been November ish of two thousand and one, perhaps.
+That would have been November ish of two thousand and one, perhaps.
 
 [01:35:03] George Ure:  
 Yeah, yeah, right around the time of the anthrax attack, which we unfortunately, because I'm on a different computer than I was on the boat, and yada yada, we we had numerous other hits along the way when we ran the bots, we picked up some aspects of attack on house or assembly. We got some some aspects of the American 587 crash, and interestingly, in February of 2003, we were we were picking up all kinds of things having to do with maritime disaster, great maritime disaster,
@@ -1760,10 +1772,10 @@ They're the strong ones that we seem to have.
 Yeah, and in the in the world, you know, in the in the psychic world, the individual psychics might be able to tune into something more positive.
 
 [01:50:04] Art Bell:  
-I don't know. My experience with psychics, people who look at future world events, some of the very best in the world, I get to interview them, as well as people who work in the realm of remote viewing. I mean, all of this I sort of lump together, and when I look at it, frankly, it's exactly it's exactly the same realm that you all are working in, whether you know it or not. It really is the same realm. I'm convinced. The
+I don't know. My experience with psychics, people who look at future world events, some of the very best in the world, I get to interview them, as well as people who work in the realm of remote viewing. I mean, all of this I sort of lump together, and when I look at it, frankly, it's exactly it's exactly the same realm that you all are working in, whether you know it or not. It really is the same realm. I'm convinced. And-
 
 [01:50:37] Clif High:  
-Thing then that that you think that more negative information comes back than positive.
+You're saying then that that you think that more negative information comes back than positive.
 
 [01:50:43] Art Bell:  
 Well, I know it does. I interview the people who do this, so I know, and so you're getting the same kind of negative stuff.

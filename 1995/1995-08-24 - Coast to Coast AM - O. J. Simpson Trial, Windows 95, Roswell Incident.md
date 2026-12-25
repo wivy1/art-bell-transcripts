@@ -1795,10 +1795,16 @@ Really? No, no, no, no.
 Yeah, I heard that. I just heard it in the news at four Eastern.
 
 [02:08:35] Art Bell:  
-Four Eastern. Okay, that'd been last hour then. Right. No, I'd not heard that. They believe it was a an asteroid or a meteor. Right.
+Four Eastern. Okay, that'd been last hour then.
+
+[02:08:38] Caller 25:  
+Right.
+
+[02:08:40] Art Bell:  
+No, I'd not heard that. They believe it was a an asteroid or a meteor.
 
 [02:08:45] Caller 25:  
-That's what the newscaster said. You know, they said perhaps they thought it was a meteor, but you know, didn't know at this point.
+Right. That's what the newscaster said. You know, they said perhaps they thought it was a meteor, but you know, didn't know at this point.
 
 [02:08:50] Art Bell:  
 Well, we all know better than that. They're pods, sir.

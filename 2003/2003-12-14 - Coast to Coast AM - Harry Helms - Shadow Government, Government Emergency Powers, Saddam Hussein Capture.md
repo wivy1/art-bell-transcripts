@@ -1510,7 +1510,7 @@ That is what that would in national emergency. Yes, that's what it would be. Tha
 [01:46:22] Art Bell:  
 All right, hold it right there. You know, for most Americans, it's impossible to almost even contemplate that such an un-American, anti-constitutional thing could ever be done by anybody, president or otherwise. Most of us just can't believe it can occur. But, hey, you know, look around the world at what has happened elsewhere, and ask yourself.
 
-[01:48:07] Ross Mitchell:  
+[01:48:07] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 1-800-825-5033. From West of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:48:49] Art Bell:  

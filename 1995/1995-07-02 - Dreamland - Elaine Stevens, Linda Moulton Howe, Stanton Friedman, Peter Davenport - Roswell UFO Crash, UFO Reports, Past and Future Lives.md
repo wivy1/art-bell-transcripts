@@ -975,7 +975,13 @@ Honolulu, Hawaii.
 Welcome to the show.
 
 [01:12:35] Caller 2:  
-Hey, how's it going, Art? Okay, Elaine, I got a question for you. Okay. Okay, is it possible through hypnotherapy to revive latent psychic powers such as levitation or some things along those lines?
+Hey, how's it going, Art? Okay, Elaine, I got a question for you.
+
+[01:12:39] Elaine Stevens:  
+Okay.
+
+[01:12:40] Caller 2:  
+Okay, is it possible through hypnotherapy to revive latent psychic powers such as levitation or some things along those lines?
 
 [01:12:46] Art Bell:  
 Ooh, that's a good one.

@@ -2597,28 +2597,28 @@ That'll be great. Listen, just to change gears a little bit from that, I know pr
 Sure.
 
 [03:28:10] Caller 20 (Steve):  
-A few weeks ago, I guess it was up here. There's a sergeant, Mike Kipling, and he's at the 420F, or sorry, the 435th Squadron for the Canadian Forces, and they were in Kuwait, and he was charged, or he was sent home from Kuwait for disobeying an order. He believed that the vaccinations that he was supposed to be injected with were
+A few weeks ago, I guess it was up here. There's a sergeant, Mike Kipling, and he's at the 420F, or sorry, the 435th Squadron for the Canadian Forces, and they were in Kuwait, and he was charged, or he was sent home from Kuwait for disobeying an order. He believed that the vaccinations that he was supposed to be injected with-
 
 [03:28:35] Art Bell:  
-going to
+Ah, yes.
 
 [03:28:37] Caller 20 (Steve):  
-make him sick, and he refused to be vaccinated.
+Were going to make him sick, and he refused to be vaccinated.
 
 [03:28:40] Art Bell:  
 Did they discharge him?
 
 [03:28:42] Caller 20 (Steve):  
-Well, I don't know. That's. I was wondering if there's an. He's from Van. Or sorry, from Winnipeg, Canada, and I was wondering if anyone out that way. I know they listen in too. I hear some
+Well, I don't know. That's. I was wondering if there's an. He's from Van. Or sorry, from Winnipeg, Canada, and I was wondering if anyone out that way. I know they listen in too. I hear some-
 
 [03:28:50] Art Bell:  
-people calling in.
+They do. Uh-huh.
 
-[03:28:52] Caller 20 (Steve):  
-I wonder if anyone knows anything about that. I
+[03:28:51] Caller 20 (Steve):  
+People calling in. I wonder if anyone knows anything about that. I know-
 
 [03:28:53] Art Bell:  
-know. All right. Well, look, we'll throw that one out, and let me add to it. There is presently a mini rebellion going on in the U.S. armed forces as well. The armed forces across the board are being inoculated or are to be against anthrax, and there are quite a number of U.S. armed forces members who have refused to take the shot, the inoculation series, and they are being discharged. Now, based on what has occurred with the Gulf War syndrome, I don't think it's necessarily an irrational fear. To presume that there could be some sort of side effect. Now they say, of course, they say there are no side effects to this. We've been giving it for some time. But it may come under the category of " do not believe everything that you hear." So, on both sides of the border, Canadian and U.S. There apparently is a mini rebellion going on over all of this. I don't know where it's going to go. East of the Rockies, you're on the air. Hi.
+All right. Well, look, we'll throw that one out, and let me add to it. There is presently a mini rebellion going on in the U.S. armed forces as well. The armed forces across the board are being inoculated or are to be against anthrax, and there are quite a number of U.S. armed forces members who have refused to take the shot, the inoculation series, and they are being discharged. Now, based on what has occurred with the Gulf War syndrome, I don't think it's necessarily an irrational fear. To presume that there could be some sort of side effect. Now they say, of course, they say there are no side effects to this. We've been giving it for some time. But it may come under the category of " do not believe everything that you hear." So, on both sides of the border, Canadian and U.S. There apparently is a mini rebellion going on over all of this. I don't know where it's going to go. East of the Rockies, you're on the air. Hi.
 
 [03:30:13] Caller 21 (Andrew):  
 Good morning, Sir Art.

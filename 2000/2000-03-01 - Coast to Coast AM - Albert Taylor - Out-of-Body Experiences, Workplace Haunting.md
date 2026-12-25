@@ -1165,13 +1165,13 @@ Let me. Oh, yeah, I hear you. All right. Well, I'll tell you something. I did ge
 thousand. I, you know, I would look like look almost looking down at a marble. I would say you can definitely see the curvature of the earth. And and you know at the speed that the SR-71 travels, you think about this. It made it to, I, I, and quote me if I'm wrong on the speed record. I think from the west coast to the east coast in something like an hour and forty five minutes.
 
 [01:12:50] Art Bell:  
-I think, yeah, I think I heard that. And
+I think, yeah, I think I heard that.
 
 [01:12:52] Albert Taylor:  
-yet this airplane was forty years old. I mean, think about that. It set a record
+And yet this airplane was forty years old. I mean, think about that. It set a record and it's forty years old.
 
 [01:12:57] Art Bell:  
-and it's forty years old. I am thinking about it. So
+I am thinking about it. So
 
 [01:13:00] Albert Taylor:  
 Kelly Johnson helped design that aircraft along with a lot of other stealth or Skunk Works vehicles.
@@ -1201,10 +1201,10 @@ Definitely. Without with something developed,
 maybe a one or two man vehicle
 
 [01:14:40] Art Bell:  
-better than the old tile technology on the shuttle. Oh
+better than the old tile technology on the shuttle.
 
 [01:14:43] Albert Taylor:  
-yeah, even on the shuttle, they've they've improved that technology to blankets, and that was quite a while ago. That was still back in the with the late early '90s and late '80s. So, and I mean the wonders, the things that we have now with the vehicles that they're producing now are just so incredible. But you know you got that big label that everything is under, and it's called national security. So no matter how wondrous it is, you know a lot of us aren't going to hear about this until the technology is fairly old, unfortunately. But we are definitely in the front of our game. Let's say we're out there, and I and I there was never one day that I didn't go into these programs and be amazed at what we had.
+Oh yeah, even on the shuttle, they've they've improved that technology to blankets, and that was quite a while ago. That was still back in the with the late early '90s and late '80s. So, and I mean the wonders, the things that we have now with the vehicles that they're producing now are just so incredible. But you know you got that big label that everything is under, and it's called national security. So no matter how wondrous it is, you know a lot of us aren't going to hear about this until the technology is fairly old, unfortunately. But we are definitely in the front of our game. Let's say we're out there, and I and I there was never one day that I didn't go into these programs and be amazed at what we had.
 
 [01:15:29] Art Bell:  
 Well, the other okay. The other half of the contrail question is chemtrail. Do you think it possible that they are doing something of that sort? That in other words, that have you observed that the nature of contrails has changed? Of some of them.
@@ -1246,13 +1246,13 @@ And at that level, you're talking about hardly any oxygen at all. Then there wou
 Huh.
 
 [01:16:48] Albert Taylor:  
-But yes, you know, it doesn't surprise me. I mean, we have vehicles that are probably that would just just make us think that we are the aliens. We
+But yes, you know, it doesn't surprise me. I mean, we have vehicles that are probably that would just just make us think that we are the aliens.
 
 [01:16:59] Art Bell:  
-are the aliens. We
+We are the aliens.
 
 [01:17:01] Albert Taylor:  
-are the aliens.
+We are the aliens.
 
 [01:17:02] Art Bell:  
 Well, maybe we are the aliens. I mean, I've always held that out as certainly possible.
@@ -1291,10 +1291,10 @@ From where?
 Well, we can jump ahead, but we, you know, one of the things that startled me when I was five years old, and startled me when I was thirty-five years old, is that when I would find myself, when I would wake wake up in the middle of the night, finding myself paralyzed, I would hear someone call my name. Either I would hear them call my name, or sometimes I would feel them touch me, and I tell you, it terrified me, especially at thirty-five years old, because I thought I was going nuts. I was here. I was flying out to Johnson Space Center because I was on the space station program at that time, and I was training astronauts on how to build the space station like Unity up there. I was one of the design engineers on that. How to repair the vehicle in orbit, and then coming home and having these experiences where I literally thought I was going nuts because I was hearing voices calling me and touching me. So after a long period of time, and that's what my book is about. I finally went through a myriad of tests, physical and emotional, and medical testing, and I began to have dig up enough courage to explore this area. And I found out truly that there is something there, and we definitely are never, never alone.
 
 [01:19:53] Art Bell:  
-There was nothing wrong with you psychologically or medically, or
+There was nothing wrong with you psychologically or medically?
 
 [01:19:57] Albert Taylor:  
-medically, not nothing at all. And believe me, that's what I thought. But then I had to think this: I wasn't the only person in my family that was having these experiences. I was just the only one that didn't embrace the superstition that the rest of my family did. So I thought, well, if maybe it's a genetic problem, I thought, because I was trying to
+Or medically, not nothing at all. And believe me, that's what I thought. But then I had to think this: I wasn't the only person in my family that was having these experiences. I was just the only one that didn't embrace the superstition that the rest of my family did. So I thought, well, if maybe it's a genetic problem, I thought, because I was trying to
 
 [01:20:16] Art Bell:  
 Well, if you were to go to the bosses that you had at the time and start telling them about this, you'd have been out on your fanny.
@@ -1303,10 +1303,10 @@ Well, if you were to go to the bosses that you had at the time and start telling
 Now, yeah, definitely, I would have been in a whole different career.
 
 [01:20:28] Art Bell:  
-Medical leave right away. There was
+Medical leave right away.
 
 [01:20:29] Albert Taylor:  
-no way I would have told them that, and I would have because I was also doing presentations to NASA. I was doing presentations to the Air Force. There was no way I would have, even if I believed it at that time, would have jeopardized my credibility with aerospace. I've been in there too long. I've been in aerospace for 20 years. Before I left, so I was very well established.
+There was no way I would have told them that, and I would have because I was also doing presentations to NASA. I was doing presentations to the Air Force. There was no way I would have, even if I believed it at that time, would have jeopardized my credibility with aerospace. I've been in there too long. I've been in aerospace for 20 years. Before I left, so I was very well established.
 
 [01:20:53] Art Bell:  
 I want to ask you something. While I've got you here, we're coming to the top of the hour, but you know, there's this big new movie come out coming out. I'm sure you've seen it, Mission Mars.

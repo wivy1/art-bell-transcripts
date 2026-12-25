@@ -1532,10 +1532,10 @@ My name is Chris. I'm calling from Minneapolis.
 Right.
 
 [02:30:43] Caller 10 (Chris):  
-And I would like to address this to Evelyn. I had an experience about six, seven years ago with a girlfriend of mine, where she and I both in a movie theater observed a dark figure who showed up, appeared out of nowhere, and then in the preceding events, this figure disappeared in front of our eyes, and I've never had this experience again in my life, and we left and we talked about all night, and
+And I would like to address this to Evelyn. I had an experience about six, seven years ago with a girlfriend of mine, where she and I both in a movie theater observed a dark figure who showed up, appeared out of nowhere, and then in the preceding events, this figure disappeared in front of our eyes, and I've never had this experience again in my life, and we left and we talked about all night, and-
 
 [02:31:23] Art Bell:  
-wouldn't care to have the experience again. I'm sure
+And wouldn't care to have the experience again, I'm sure.
 
 [02:31:25] Caller 10 (Chris):  
 no,

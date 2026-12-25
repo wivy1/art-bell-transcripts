@@ -516,10 +516,10 @@ You take the butter and rub it on the paws of the the front paws.
 Oh yeah.
 
 [00:49:28] Caller 9:  
-Any time you move a cat from one strange location to another,
+Any time you move a cat from one strange location.
 
-[00:49:33] Unknown Speaker 1:  
-Huh?
+[00:49:33] Art Bell:  
+To another, huh?
 
 [00:49:36] Caller 9:  
 Uh huh. When you get to the new location,
@@ -906,22 +906,19 @@ And I've come to the conclusion that it all comes down to is free will, because 
 All baloney.
 
 [01:10:24] Caller 15 (Todd):  
-Well, no. I
+Well, no. I mean.
 
 [01:10:25] Art Bell:  
-Mean. All baloney.
+All baloney.
 
-[01:10:26] Unknown Speaker 2:  
-Well,
+[01:10:26] Caller 15 (Todd):  
+Well, wait a minute.
 
 [01:10:26] Art Bell:  
-Wait a minute. You've got free will. Come on. Oh no,
-
-[01:10:29] Unknown Speaker 3:  
-No,
+You've got free will. Come on.
 
 [01:10:29] Caller 15 (Todd):  
-I got it.
+Oh no, no, I got it.
 
 [01:10:30] Art Bell:  
 So, so who's controlling you?
@@ -1072,11 +1069,8 @@ How you doing?
 [01:17:20] Art Bell:  
 I'm doing.
 
-[01:17:21] Unknown Speaker 4:  
-Oh,
-
 [01:17:21] Caller 19 (Ann):  
-I'm glad to hear your hands getting better.
+Oh, I'm glad to hear your hand's getting better.
 
 [01:17:23] Art Bell:  
 Oh, it is, yes.
@@ -1284,11 +1278,8 @@ Yeah, but it still doesn't make it right. No, he was under investigation for a l
 [01:32:50] Art Bell:  
 No, it's true. I know,
 
-[01:32:51] Unknown Speaker 5:  
-So
-
-[01:32:52] Caller 22 (Russ):  
-He was definitely no angel. And now that now I heard that the Bosnian, a witness to the crash, saw a couple of bolts of lightning hit the plane.
+[01:32:51] Caller 22 (Russ):  
+So he was definitely no angel. And now that now I heard that the Bosnian, a witness to the crash, saw a couple of bolts of lightning hit the plane.
 
 [01:33:02] Art Bell:  
 Could be.
@@ -1473,34 +1464,31 @@ And it's scary, and everybody walked around like drones.
 [01:49:39] Art Bell:  
 That's right. Well, I'm sure that's the way it would be. Thank you very much for the call. Wasn't this just too cute? Somebody's on Vidian right now and typed, "I thought you were the Unabomber." Me, the Unabomber? Me, Mister? I love technology. I love toys, techno toys. Me, the Unabomber? Please. The Antichrist, maybe, but the Unabomber? Shh. No respect. West of the Rockies, you're on the air. Hello.
 
-[01:50:14] Caller 27 (Tim):  
-Hi, Art. Tim from Ewa Beach.
+[01:50:14] Caller 27 (Jim):  
+Hi, Art. Jim from Ewa Beach.
 
 [01:50:16] Art Bell:  
 Hi, Jim Ewa Beach, Hawaii. Yes, sir.
 
-[01:50:19] Unknown Speaker 6:  
-Yeah,
-
-[01:50:19] Caller 27 (Tim):  
-How you doing?
+[01:50:19] Caller 27 (Jim):  
+Yeah, how you doing?
 
 [01:50:19] Art Bell:  
 I'm fine.
 
-[01:50:20] Caller 27 (Tim):  
+[01:50:20] Caller 27 (Jim):  
 Oh, good here. Hey, you were talking about how you were getting scared that you and Charlie were starting to agree on more more things.
 
 [01:50:28] Art Bell:  
 Yeah,
 
-[01:50:28] Caller 27 (Tim):  
+[01:50:28] Caller 27 (Jim):  
 Yeah, it it is. Well, it makes sense, though. I don't know if anybody's thought about this, but you know, it's getting closer to election time, and everybody knows how liberals start turning more conservative when it gets closer to election.
 
 [01:50:40] Art Bell:  
 Well, I certainly would rather believe Charlie's coming to the right than I would believe that I'm going left.
 
-[01:50:45] Caller 27 (Tim):  
+[01:50:45] Caller 27 (Jim):  
 Well, I don't think there's much chance of that, though.
 
 [01:50:49] Art Bell:  
@@ -1508,13 +1496,13 @@ But you know, does one know when it's happening to one? In other words, when you
 
 Maybe it sneaks up on you.
 
-[01:51:07] Caller 27 (Tim):  
+[01:51:07] Caller 27 (Jim):  
 It could be. I don't know,
 
 [01:51:09] Art Bell:  
 But and equally, I can imagine it snuck up on Charlie.
 
-[01:51:13] Caller 27 (Tim):  
+[01:51:13] Caller 27 (Jim):  
 It could be. Let's hope so, huh?
 
 [01:51:15] Art Bell:  
@@ -1688,11 +1676,8 @@ Oh yeah.
 [01:55:20] Art Bell:  
 However, maybe a month from now we will all begin smiling at each other and wearing flowers in our hair. Then we'll know.
 
-[01:55:28] Unknown Speaker 7:  
-Okay. Oh,
-
-[01:55:29] Caller 29 (Mario):  
-I have a the comment I want to make. Do you? I don't know if you saw the news today or anything about the cat in New York.
+[01:55:28] Caller 29 (Mario):  
+Okay. Oh, I have a the comment I want to make. Do you? I don't know if you saw the news today or anything about the cat in New York.
 
 [01:55:38] Art Bell:  
 The one that rescued the kittens?
@@ -1763,11 +1748,8 @@ I see. All right. Well, in that case, he does have a real job. Okay.
 [01:58:24] Caller 30:  
 And I wanted to say one more thing to my friends in the background listening. Why don't you say hello to Phil and Phil and? Hello.
 
-[01:58:36] Unknown Speaker 8:  
-That's
-
-[01:58:37] Art Bell:  
-That's his name. Phil and Phil and Phil Oh, Phil and Tony. Yeah,
+[01:58:36] Art Bell:  
+That's, that's his name? Phil and Phil and Phil Oh, Phil and Tony. Yeah,
 
 [01:58:40] Caller 30:  
 They're in the background listening.
@@ -2627,11 +2609,8 @@ Yes.
 [02:42:57] Caller 45:  
 Now I was going to say, if if you could specifically isolate the gene for violence, I mean, what would be so wrong with that? I mean, human society not having violence-what would be so bad about that? I mean, what's so wrong with?
 
-[02:43:09] Unknown Speaker 10:  
-Well,
-
-[02:43:10] Art Bell:  
-What what's so wrong about it is that with violence would go so many other things, drive competitiveness, yes, anger, the stronger emotions would all be siphoned away.
+[02:43:09] Art Bell:  
+Well, what what's so wrong about it is that with violence would go so many other things, drive competitiveness, yes, anger, the stronger emotions would all be siphoned away.
 
 [02:43:28] Caller 45:  
 No, but I'm saying you'd still have motivation though, and people would still be motivated. And I'm just just the gene for violence. If you could just get rid of that.
@@ -3023,11 +3002,8 @@ Really?
 [03:03:55] Art Bell:  
 Oh yeah, I have a linear amplifier here with a pair of three five. What is it? Three five hundred s. I think.
 
-[03:04:04] Unknown Speaker 11:  
-Right,
-
 [03:04:04] Caller 53 (Brian):  
-But on the
+Right, but on the
 
 [03:04:05] Art Bell:  
 Big Eimac, old Eimac tubes.
@@ -3147,10 +3123,7 @@ The time.
 I do. Yes.
 
 [03:09:02] Caller 54:  
-Yes, you have invited to your show an enemy of the white people, Louis Farrakhan. You are willing to invite a communist, an anti-white scum, Morris Dees. You espouse the philosophy of racial egalitarianism. You are for race mixing
-
-[03:09:17] Unknown Speaker 12:  
-And.
+Yes, you have invited to your show an enemy of the white people, Louis Farrakhan. You are willing to invite a communist, an anti-white scum, Morris Dees. You espouse the philosophy of racial egalitarianism. You are for race mixing and-
 
 [03:09:17] Art Bell:  
 Well, yeah, but you know what, though? You know what? I would even have on a white Aryan.
@@ -3240,16 +3213,19 @@ I am against that, but if you want to do that, why?
 That way you'd hear both points of view. David Duke and Louis Farrakhan. Now, would that make a program or what? First-time caller line, you're on the air. Hello.
 
 [03:11:14] Caller 55 (Marilyn):  
-Well, hello. Hi. This must be Art.
+Well, hello.
+
+[03:11:16] Art Bell:  
+Hi.
+
+[03:11:17] Caller 55 (Marilyn):  
+This must be Art.
 
 [03:11:17] Art Bell:  
 It must be.
 
-[03:11:19] Unknown Speaker 13:  
-Ah,
-
-[03:11:20] Caller 55 (Marilyn):  
-My name's Marilyn. I'm from Algonac, Washington.
+[03:11:19] Caller 55 (Marilyn):  
+Ah, my name's Marilyn. I'm from Algona, Washington.
 
 [03:11:23] Art Bell:  
 Hi there.
@@ -3278,11 +3254,14 @@ We already have that ability.
 [03:11:39] Art Bell:  
 Pulling them like a bad tooth.
 
-[03:11:41] Unknown Speaker 14:  
-Well,
+[03:11:41] Caller 55 (Marilyn):  
+Well, it's actually it's kind of a temporary thing, and it's a voluntary type situation. But I do a lot of reading, and I was reading when in one place where that if you take the meat out of your diet,
 
-[03:11:43] Caller 55 (Marilyn):  
-It's actually it's kind of a temporary thing, and it's a voluntary type situation. But I do a lot of reading, and I was reading when in one place where that if you take the meat out of your diet, yes, it makes you less aggressive.
+[03:11:59] Art Bell:  
+Yes.
+
+[03:11:59] Caller 55 (Marilyn):  
+it makes you less aggressive.
 
 [03:11:59] Art Bell:  
 You know what I think's happened to us all.

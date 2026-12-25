@@ -2098,7 +2098,7 @@ I do. I fight the National- before we get away from it, I fight the Veterans Adm
 [02:32:07] Art Bell:  
 I know you do. I know you do. Mike said, "P.S. Tell Dannion he was right with his prediction. I'm getting married on May 19th."
 
-[02:32:15] Unknown Speaker (recording):  
+[02:32:15] Unknown Speaker 1 (recording):  
 East of the Rockies, call toll-free, 1-800-825-5033.
 
 [02:32:21] Dannion Brinkley:  

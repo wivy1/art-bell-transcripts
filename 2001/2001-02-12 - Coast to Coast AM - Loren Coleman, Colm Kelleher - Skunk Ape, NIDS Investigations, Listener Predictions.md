@@ -1382,10 +1382,10 @@ And my name is Alan. Basically, I don't know if this is an observation or a pred
 Yes. Yes.
 
 [03:01:05] Caller 1 (Alan):  
-And you know how people have said how we are gradually being prepared for UFO contact
+And you know how people have said how we are gradually being prepared for UFO contact by the UFO program.
 
 [03:01:11] Art Bell:  
-by the UFO program. Well, if that's true, if that's true, then the History Channel is doing a lot of prep work, huh?
+Well, if that's true, if that's true, then the History Channel is doing a lot of prep work, huh?
 
 [03:01:16] Caller 1 (Alan):  
 Right. But I also notice another tendency that towards glorification of prison system.
@@ -1649,10 +1649,10 @@ The Quebecs and the Ontarian. Quebecers and Ontario people.
 Yeah, but the majority of the people voting, right?
 
 [03:08:14] Caller 5:  
-Yeah, yeah. I was on. I think it was you hosting the other night. We were talking about the Western separatism and all
+Yeah, yeah. I was on. I think it was you hosting the other night. We were talking about the Western separatism and all that.
 
 [03:08:20] Art Bell:  
-that-that was me.
+That was me.
 
 [03:08:21] Caller 5:  
 Yeah, yeah, I'm for that. And the one caller you had from Ontario said it's just a small group of people who want this.
@@ -1763,10 +1763,10 @@ Oh, oh yes, oh yes.
 Well, I'm sure all the people listening in Seattle are real happy to hear this.
 
 [03:11:50] Caller 6 (Reba):  
-Well, I think to be forewarned is to be forearmed. It
+Well, I think to be forewarned is to be forearmed.
 
 [03:11:55] Art Bell:  
-is, it is. But I mean, if you have, you know, a house you've paid a lot of money for it and have a big mortgage on, and a job, and the kids are in school, and you're really involved in your community. It's not necessarily something you want to hear, but fair enough.
+It is, it is. But I mean, if you have, you know, a house you've paid a lot of money for it and have a big mortgage on, and a job, and the kids are in school, and you're really involved in your community. It's not necessarily something you want to hear, but fair enough.
 
 [03:12:10] Caller 6 (Reba):  
 Oh, I believe that the kids will be out of school by the time this happens, or at least I hope so. I do hope so, and I hope people take it serious.
@@ -1931,10 +1931,10 @@ All right, I'm Art, and I live up in Idaho. I used to live in Vegas, moved up he
 Oh yes.
 
 [03:16:20] Caller 9 (Art):  
-To you and taping your programs on the from the VCR. All
+To you and taping your programs on the from the VCR.
 
 [03:16:23] Art Bell:  
-right.
+All right.
 
 [03:16:24] Caller 9 (Art):  
 I get the whole program that way.
@@ -2309,10 +2309,10 @@ yes.
 Anyway, one of those republics, I feel, is going to be so hurt by this that they're going to have to declare bankruptcy, and there's going to be a certain amount of chaos that will follow in the wake of that.
 
 [03:30:05] Art Bell:  
-An entire republic, Russian republic, declaring bankruptcy-kind
+An entire republic, Russian republic, declaring bankruptcy?
 
 [03:30:08] Caller 13 (Jim):  
-of like what Mexico did several years ago when they were just hours away from defaulting on all their loans.
+Kind of like what Mexico did several years ago when they were just hours away from defaulting on all their loans.
 
 [03:30:13] Art Bell:  
 Oh yes, and we helped them out at the last moment. Do you think we would do the same thing for a Russian republic? Probably not, huh?

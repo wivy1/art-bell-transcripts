@@ -1335,10 +1335,10 @@ Okay.
 And so this is an ordeal. It is protracted event. It's not something that's over quickly. You read the myths, legends, and you see the suffering that people were going through because it was something people were growing up and dying and never saw the sun as we see it. It was going on for thousands of years, and you know there are ways to, I believe, to prevent this from happening. Some defenses that we could do if
 
 [02:26:39] Caller 3 (Bob):  
-this presented itself. I had a guest on a while back that was delving into the Book of Revelations, and he mentioned that that he thought we had reached the point where they were opening the sixth seal. Sixth seal is the way they described it, and was looking at the Bible tonight, and it described a black sun. Could something like that happen? Will we have a black sun if say all this dust? That would
+this presented itself. I had a guest on a while back that was delving into the Book of Revelations, and he mentioned that that he thought we had reached the point where they were opening the sixth seal. Sixth seal is the way they described it, and was looking at the Bible tonight, and it described a black sun. Could something like that happen? Will we have a black sun if say all this dust?
 
 [02:27:10] Paul LaViolette:  
-be due to the incursion of cosmic dust.
+That would be due to the incursion of cosmic dust.
 
 [02:27:13] Caller 3 (Bob):  
 Yeah, the cosmic dust.
@@ -1530,10 +1530,10 @@ let's see. I've been studying relativity lately, the last no couple months or so
 well, it's full of paradoxes for one thing.
 
 [02:41:53] Caller 7 (Dennis):  
-There's a good
+Really?
 
 [02:41:53] Paul LaViolette:  
-book. It's called the Einstein Myth. I don't know if it's still in print, but they analyze a lot of the paradoxes, paradox and various things. Like for example, if you were, let's see, if there were a hundred different people moving at different velocities relative to a spaceship, according to relativity, they'd be in different frames.
+There's a good book. It's called the Einstein Myth. I don't know if it's still in print, but they analyze a lot of the paradoxes, paradox and various things. Like for example, if you were, let's see, if there were a hundred different people moving at different velocities relative to a spaceship, according to relativity, they'd be in different frames.
 
 [02:42:16] Caller 7 (Dennis):  
 Yeah,

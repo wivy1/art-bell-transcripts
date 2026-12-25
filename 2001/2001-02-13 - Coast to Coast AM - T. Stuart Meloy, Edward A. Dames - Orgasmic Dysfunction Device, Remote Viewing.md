@@ -1612,7 +1612,7 @@ Yeah, it's not like 50 or 500 years out there where we're going to get hit by a 
 [02:09:19] Art Bell:  
 But you know, Ed, whatever it is, it would be. It's got to be something really awful. I mean, something that would put mankind underground. That's a rough one. Ed, we're at the top of the hour. Hold on, we'll be right back. Well, I told you it was going to be rough, and I warned you. So if you're still here and you're scared to death, that's your problem. There's a couple more hours to go. Stay right where you are.
 
-[02:11:04] Ross Mitchell:  
+[02:11:04] Ross Mitchell (recording):  
 Want to take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:11:35] Art Bell:  

@@ -2241,7 +2241,13 @@ Hi. Hi, Art Bell. This is Charles. I'm in Honolulu.
 Hello, Charles.
 
 [02:37:29] Caller 25 (Charles):  
-How you doing? Fine. Art, I have a question. You know, we were talking about the, the guy from Iraq. I suppose- Doesn't he have a- Does- How did he get a visa? Get from Iraq to America?
+How you doing?
+
+[02:37:30] Art Bell:  
+Fine.
+
+[02:37:30] Caller 25 (Charles):  
+Art, I have a question. You know, we were talking about the, the guy from Iraq. I suppose- Doesn't he have a- Does- How did he get a visa? Get from Iraq to America?
 
 [02:37:47] Art Bell:  
 Sir. Sir, you're asking me a question I, I don't have the answer to. I, I will tell you this. I believe that at the very beginning of the Desert Storm War, we dropped a lot of leaflets behind the lines of the Iraqi soldiers, telling them-

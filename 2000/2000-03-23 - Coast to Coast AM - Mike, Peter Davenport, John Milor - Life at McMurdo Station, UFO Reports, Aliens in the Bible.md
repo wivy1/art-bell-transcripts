@@ -1985,10 +1985,10 @@ all right. And that it may have well come from the Lord, too, if you think about
 Well, again, see, this is the part I don't get. This is what he his problem was a microcosm compared, say, to what Hitler did at Auschwitz and elsewhere. So minor. Why would God intervene in such a minor manner, while others were going to the ovens by the millions?
 
 [02:32:47] John Milor:  
-Well, God
+Well, God is-
 
 [02:32:48] Art Bell:  
-is-that's hard one, huh?
+That's hard one, huh?
 
 [02:32:49] John Milor:  
 He-he deals with people and he deals with nations, and his reasons for letting evil exist in the world, on the very fundamental level, is because of love. That there needs to be a free choice, and they had the choice in Germany to listen to Hitler or to not listen to Hitler. There were meetings that I heard about where pastors had gathered and Hitler had gathered with them, and Hitler purposely had to make sure the church was staying out of the way in order for him to gain his rise in power. And the way he used that was economic security. He promised them all that,

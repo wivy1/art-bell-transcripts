@@ -59,7 +59,13 @@ No, but this story appears in several books on past investigations.
 If you check into it carefully, you'll probably find, sir, thank you, that he's an oil company executive somewhere. Yeah, I know how it goes. All these secret carburetors that get 5,000 miles per gallon, they're all on the shelf. All the people like this fellow in India, high school dropouts, discovered how to run motorcycles and motor cars on a combination of leaves and catalyst. Why? He'll probably be deep beneath the Indian dirt shortly. West of the Rockies, you're on the air. Hello.
 
 [00:24:06] Caller 2:  
-Hi, Art. Hello. I'm calling about the noises on the Whitley Strieber interview.
+Hi, Art.
+
+[00:24:07] Art Bell:  
+Hello.
+
+[00:24:08] Caller 2:  
+I'm calling about the noises on the Whitley Strieber interview.
 
 [00:24:11] Art Bell:  
 Yes.

@@ -1850,10 +1850,10 @@ I'm Chris from Fountain Valley.
 Yes, sir.
 
 [03:15:08] Caller 17 (Chris):  
-Yeah, I think Richard Hoagland is right on. Actually, I haven't heard anything at all that makes me think that. I mean, you remember the reverse speech guys that were saying that they were involved with Cydonia? I mean, these guys, you know, they know a lot more about Mars than probably what we've seen on July 4th. Okay, but
+Yeah, I think Richard Hoagland is right on. Actually, I haven't heard anything at all that makes me think that. I mean, you remember the reverse speech guys that were saying that they were involved with Cydonia? I mean, these guys, you know, they know a lot more about Mars than probably what we've seen on July 4th.
 
 [03:15:28] Art Bell:  
-that doesn't mean that we haven't landed, and we've been getting photographs and evidence ever since.
+Okay, but that doesn't mean that we haven't landed, and we've been getting photographs and evidence ever since.
 
 [03:15:33] Caller 17 (Chris):  
 True, but you know, maybe the pattern's being broken simply because Richard has stumbled onto this thing.

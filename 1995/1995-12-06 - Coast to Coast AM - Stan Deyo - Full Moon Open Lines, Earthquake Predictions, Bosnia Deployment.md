@@ -2047,10 +2047,10 @@ Hi.
 I was wondering on the militias. If we had any more information on that.
 
 [02:21:38] Art Bell:  
-On what
+On what specific?
 
 [02:21:39] Caller 31:  
-Specific? The militias on in Mexico.
+The militias on in Mexico.
 
 [02:21:42] Art Bell:  
 Well, Supreme Commander Compton, I think, still plans to go down. I don't know how many plan to follow. I doubt a quarter million.

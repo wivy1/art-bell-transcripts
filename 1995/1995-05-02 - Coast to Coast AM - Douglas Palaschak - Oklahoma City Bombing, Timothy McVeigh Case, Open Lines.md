@@ -229,7 +229,7 @@ Well, they, they had weapons, but, but, but I've not seen any evidence of automa
 
 So, hang on. We'll come back and open the phone lines in just a moment. Here he is, an attorney in California, Douglas Palaschak, who wants to defend Timothy McVeigh. If you would like a word with him, that's what you're going to have a chance to have next.
 
-[00:19:43] Ross Mitchell:  
+[00:19:43] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:20:07] Art Bell:  
@@ -609,7 +609,13 @@ Hi.
 I'm 15 years old. Okay, and so maybe people will think that I'm crazy for calling, but I want to. I just I don't understand this. This makes me so mad. How he could possibly justify this with Waco? There were nine floors of that building. I had friends in my school whose parents were killed in this bomb. Okay, you cannot justify this because in Waco they had 51 days to get out. My friend's father worked in the Social Security office. He had nothing to do with that. He had nothing to do with the ATF agents. How could you possibly compare the two? I mean, I'm sorry, sir, but it just it doesn't compare. In my opinion, it really doesn't because there are- there were innocent-
 
 [00:39:01] Art Bell:  
-It's a fair question, Douglas. How can I compare the two? Yes.
+It's a fair question, Douglas.
+
+[00:39:03] Douglas Palaschak:  
+How can I compare the two?
+
+[00:39:05] Art Bell:  
+Yes.
 
 [00:39:06] Douglas Palaschak:  
 Well, how would- How can you justify your friends' friends in that building killing innocent women and children at Waco?
@@ -650,7 +656,7 @@ I'll go. Sure. I think somebody needs to tell to tell people what they really kn
 [00:40:13] Art Bell:  
 All right, we'll be back.
 
-[00:40:44] Ross Mitchell:  
+[00:40:44] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:41:06] Art Bell:  
@@ -1042,7 +1048,7 @@ But I'm a, I'm a military former military man myself from the Marines, and I was
 [00:59:28] Art Bell:  
 You know, that's an awfully good point, caller. Thank you. Douglas, we're at the bottom of the hour. I want you to think about your answer to that particular question, and we'll come back and deal with it after the bottom of the hour. Douglas Palaschak is my guest, attorney at law in California, a man who wants to represent Timothy McVeigh.
 
-[01:00:21] Ross Mitchell:  
+[01:00:21] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:00:45] Art Bell:  
@@ -1451,7 +1457,7 @@ I I would love it. I enjoy this, Art. I think this is really interesting.
 [01:19:12] Art Bell:  
 Interesting, I would agree with that. All right, Douglas, stand by. My my guest is Douglas Palaschak, and he is an attorney at law in California, and he would like to defend Timothy McVeigh, accused of the Oklahoma City bombing. We will continue. We will do one more hour of some pretty serious talk radio. But I am convinced, until they stop us, this is what we are here to do. We'll be back.
 
-[01:20:23] Ross Mitchell:  
+[01:20:23] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:20:45] Art Bell:  
@@ -1806,7 +1812,7 @@ Hang on. Hang on. I didn't realize I was on.
 [01:39:54] Art Bell:  
 Well, yeah, that's a problem. We put people on the air without warning, so what you're going to have to do now is to hold on because I've got a break at the bottom of the hour, caller. So turn off your radio. Leave it off. All right. You, Douglas, stay right there. We'll be back to both of you. It's about the Oklahoma City bombing. My guest is Douglas, an attorney. We'll be right back.
 
-[01:40:46] Ross Mitchell:  
+[01:40:46] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:41:11] Art Bell:  
@@ -2160,7 +2166,7 @@ However, this attorney does apparently share many of the same views that Mr. McV
 
 That doesn't mean I think Douglas has presented what would be any sort of decent defense at all. It just means that I think under some circumstances he might indeed be a better lawyer for Mr. McVeigh. As an incredible three hours, incredible. We'll be back.
 
-[02:01:35] Ross Mitchell:  
+[02:01:35] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:01:57] Art Bell:  
@@ -2294,7 +2300,7 @@ It'd be difficult. I think that it's my feeling that this bombing in Oklahoma wa
 [02:18:09] Art Bell:  
 Yeah, that's, that's called escalation, and that's common thing that occurs in war. And thank you, ma'am. And it can occur very quickly. God, don't let it be true. We'll be back.
 
-[02:18:53] Ross Mitchell:  
+[02:18:53] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:19:17] Art Bell:  
@@ -2600,7 +2606,7 @@ Bob Dole is not my favorite candidate of all of them running out there right now
 
 So who have we got out there, huh? Do you want to go cruising along like we are now? Well, I'm sorry, but I look at a Bob Dole administration, yes, differently than I look at a Bill Clinton administration. But I've got to be honest with you, ladies and gentlemen. It's not that much different, and I want real different. And I think America needs it needs a good shot, is what it needs, because we are traveling down a bad road. Who knows whether it's the people of this country, a misbehaving, becoming immoral, becoming unlawful, becoming unmanageable, becoming uncivilized, or it's the government, beginning to take over and just wanting to repress the people. The government response right now seems reasonable to the lawlessness that is going on. I'm sorry, but that's the way I look at
 
-[02:39:00] Ross Mitchell:  
+[02:39:00] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:39:22] Art Bell:  
@@ -2870,7 +2876,7 @@ Ask any schoolboy, and he'll tell you: when Adolf Hitler invaded Poland, that wa
 [02:57:13] Art Bell:  
 All right. Well, on that note, with that many wars, we don't have any more war time here. We'll be right-
 
-[02:57:53] Ross Mitchell:  
+[02:57:53] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:58:17] Art Bell:  

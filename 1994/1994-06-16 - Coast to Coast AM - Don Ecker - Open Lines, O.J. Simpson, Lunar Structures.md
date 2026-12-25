@@ -3304,7 +3304,13 @@ And so-
 If she's been cooperative up there in the governor's suite-
 
 [02:40:49] Art Bell:  
-Sir, can you hold on? Can you hold on? Can you hold on? Yeah. All right, then hold on. We'll come back to you, all of you.
+Sir, can you hold on? Can you hold on? Can you hold on?
+
+[02:40:52] Caller 37:  
+Yeah.
+
+[02:40:52] Art Bell:  
+All right, then hold on. We'll come back to you, all of you.
 
 [02:41:20] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.

@@ -2036,7 +2036,13 @@ That's me.
 Art Bell. This is your loyal listener, Gilbert, down in San Antonio.
 
 [02:03:16] Art Bell:  
-Gilbert in San Antonio, Texas. How are you doing, sir? Okay. San Antonio, Texas, the home of many weeks of absolute unadulterated hell on earth for me when I joined the Air Force.
+Gilbert in San Antonio, Texas.
+
+[02:03:18] Caller 27 (Gilbert):  
+How are you doing, sir? Okay?
+
+[02:03:20] Art Bell:  
+San Antonio, Texas, the home of many weeks of absolute unadulterated hell on earth for me when I joined the Air Force.
 
 [02:03:30] Caller 27 (Gilbert):  
 Oh, I was calling to wish you a happy birthday.

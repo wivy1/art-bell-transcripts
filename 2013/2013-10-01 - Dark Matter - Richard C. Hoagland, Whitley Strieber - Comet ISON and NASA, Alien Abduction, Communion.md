@@ -1610,9 +1610,6 @@ Also very disturbing from my point of view. You're on the air with Whitley Strie
 [02:48:47] Caller 5:  
 Hello.
 
-[02:48:47] Unknown Speaker 1:  
-Hello.
-
 [02:48:48] Art Bell:  
 Hello.
 

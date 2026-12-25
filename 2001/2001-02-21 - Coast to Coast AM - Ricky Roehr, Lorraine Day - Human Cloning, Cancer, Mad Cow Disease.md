@@ -2150,7 +2150,7 @@ Well, there were several other things. There was first of all, the atmosphere wa
 [02:26:57] Art Bell:  
 All right. Well, there you are, doctor. Hold on. We're at the bottom of the final hour. Doctor Lorraine Day is my guest. Food, and I'll bet even sex is a problem. Oh, it is. We covered that actually in prior shows.
 
-[02:27:44] Ross Mitchell:  
+[02:27:44] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:28:59] Art Bell:  

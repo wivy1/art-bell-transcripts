@@ -551,13 +551,25 @@ The only catch in this is that I'm not sure it's legal, so I would like to get a
 East of the Rockies, you're on the air.
 
 [01:12:37] Caller 9 (Paul):  
-Hi, how you doing, Art? Okay, I just turned my radio down there. Don't want to like let that interfere. My name is Paul. I'm in the New Haven area listening to you on 1300. New
+Hi, how you doing, Art?
+
+[01:12:38] Art Bell:  
+Okay.
+
+[01:12:39] Caller 9 (Paul):  
+I just turned my radio down there. Don't want to like let that interfere. My name is Paul. I'm in the New Haven area listening to you on 1300.
 
 [01:12:47] Art Bell:  
-Haven, Connecticut.
+New Haven, Connecticut.
 
 [01:12:48] Caller 9 (Paul):  
-That's us. Yes, excellent. Congratulations on your cat. I sent you a fax a few nights back. I'm not sure if you got that. It mentioned little television show that I run. I'm not going to say that on the air, though.
+That's us.
+
+[01:12:49] Art Bell:  
+Yes, excellent.
+
+[01:12:50] Caller 9 (Paul):  
+Congratulations on your cat. I sent you a fax a few nights back. I'm not sure if you got that. It mentioned little television show that I run. I'm not going to say that on the air, though.
 
 [01:12:58] Art Bell:  
 Oh, I did get it.
@@ -569,7 +581,13 @@ Yes. Okay, just making sure. Enjoy your show. Quite a bit. We listen to it here 
 By the way, your photograph comes through quite well on fax.
 
 [01:13:08] Caller 9 (Paul):  
-Did that look good? Yeah. Yeah. Did you say that y'all have a bulletin board system that you run yourself?
+Did that look good?
+
+[01:13:09] Art Bell:  
+Yeah. Yeah.
+
+[01:13:10] Caller 9 (Paul):  
+Did you say that y'all have a bulletin board system that you run yourself?
 
 [01:13:13] Art Bell:  
 Oh no.

@@ -691,7 +691,7 @@ Yeah, this is Idaho Falls, Idaho, January 1961. Three workers were blown apart w
 [01:02:46] Art Bell:  
 God, I haven't heard any of this, Professor. Hold on, we're at the bottom of the hour. I haven't heard any of this. Have you all? Have you ever? Have you heard these stories before? I certainly haven't. I, I, I. What a beginning. I'm Art Bell.
 
-[01:04:47] Ross Mitchell:  
+[01:04:47] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 1-800-825-5033. From West of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:05:28] Art Bell:  
@@ -1303,7 +1303,7 @@ And if you look at them, they're very frightening. They're first strike war plan
 [01:45:30] Art Bell:  
 Let's actually talk about that. I'd like to talk about first strike when we get back. What a program, Professor Michio Kaku is my guest, and if it gets any better than this with talk radio, I certainly don't know how. From the high desert in the middle of the night, this is Coast to Coast AM. I'm Art Bell. Good morning.
 
-[01:47:19] Ross Mitchell:  
+[01:47:19] Ross Mitchell (recording):  
 With Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:48:00] Art Bell:  

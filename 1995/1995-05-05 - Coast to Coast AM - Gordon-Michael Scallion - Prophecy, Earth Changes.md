@@ -605,7 +605,13 @@ Has that ever happened? By the way, in other words, in in your visions, have you
 No, I have never seen that. I haven't seen that in individuals, nor have I seen it in any of the maps that I've done or any of the geophysical changes that I've seen. I have not seen that. I do believe it is possible, though.
 
 [00:55:24] Art Bell:  
-Well, I guess ever hopeful, huh? Right. All right. What are you seeing on the one screen, Gordon?
+Well, I guess ever hopeful, huh?
+
+[00:55:27] Gordon-Michael Scallion:  
+Right.
+
+[00:55:27] Art Bell:  
+All right. What are you seeing on the one screen, Gordon?
 
 [00:55:31] Gordon-Michael Scallion:  
 The screen shows a series of changes to the United States that begin with the West Coast. In our original map that we published, we we stated that the first phase is three quakes that would occur northeast of Los Angeles, and we forecasted that those things would occur in April of '92, and then again in June of '92.

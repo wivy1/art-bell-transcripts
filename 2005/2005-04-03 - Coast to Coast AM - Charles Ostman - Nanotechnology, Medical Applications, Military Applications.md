@@ -1541,11 +1541,8 @@ A really big blast. I mean, this would this would make a hydrogen bomb look smal
 [01:55:14] Art Bell:  
 Without making it unusable for countless years.
 
-[01:55:18] Unknown Speaker 1:  
-Correct. That's right.
-
 [01:55:18] Charles Ostman:  
-Exactly. Yeah.
+Correct. That's right. Exactly. Yeah.
 
 [01:55:19] Art Bell:  
 We're having a big, big controversy right now. You may have seen some of the recent headlines with regard to Yucca Mountain.
@@ -1680,10 +1677,7 @@ Exactly a mess, but it's a very strange new area of science. And I'll give you a
 Chemomechanical-that's a good, good way to put it, I suppose. But so in countries where it's not quite so restricted, again, like China
 
 [02:03:17] Charles Ostman:  
-And Taiwan is a good example as
-
-[02:03:18] Unknown Speaker 2:  
-Well.
+And Taiwan is a good example as well.
 
 [02:03:18] Art Bell:  
 And Taiwan-who knows what might come? The problem is that allowing them to have this sort of free rein-not that we can stop them-could be to our distinct disadvantage, couldn't it?
@@ -1718,17 +1712,20 @@ Good morning, Art. Good morning to your guest and good morning to the to the lis
 [02:04:26] Art Bell:  
 I'm not going to allow you to put it on the air, but okay.
 
-[02:04:29] Unknown Speaker 3:  
-Okay,
-
 [02:04:29] Caller 15:  
-I won't do that. I won't put it on there.
+Okay, I won't do that.
 
 [02:04:30] Art Bell:  
-But
+Thank you.
+
+[02:04:30] Caller 15:  
+I won't put it on there.
+
+[02:04:30] Art Bell:  
+Thank you.
 
 [02:04:31] Caller 15:  
-I will say this: seems like seems like there there seems to be a heavy proclivity for the AIDS virus to affect black people other than other races because we're no more promiscuous than anybody else, and it seems to have been, according to this to this website, seems to have been manufactured to to to affect a particular race. Look at how it's devastating Africa. Would your guest speak to that?
+But I will say this: seems like seems like there there seems to be a heavy proclivity for the AIDS virus to affect black people other than other races because we're no more promiscuous than anybody else, and it seems to have been, according to this to this website, seems to have been manufactured to to to affect a particular race. Look at how it's devastating Africa. Would your guest speak to that?
 
 [02:04:57] Charles Ostman:  
 Well,
@@ -1763,7 +1760,7 @@ Where? essentially, to be honest with you, AIDS was discussed. They didn't call 
 [02:06:10] Charles Ostman:  
 Yes, they wanted to be able to, in a control way, suppress the immune system. Yeah. And should they have found the virus available in a monkey with a little bit of modification to see if it could be spread to the human population, it's certainly a possibility. I won't deny that's not possible. I don't have any specific evidence, but I wouldn't rule it out. I couldn't, in good conscience, rule it out.
 
-[02:06:30] Unknown Speaker 4:  
+[02:06:30] Art Bell:  
 God.
 
 [02:06:31] Charles Ostman:  
@@ -1942,11 +1939,8 @@ Either that, or you don't put a pilot in there at all.
 [02:19:41] Charles Ostman:  
 Thank you. Well, that's where. Thank you. That's kind of where we're going with this.
 
-[02:19:43] Unknown Speaker 5:  
-Yeah,
-
 [02:19:43] Art Bell:  
-You have somebody on the ground connected to a computer, part of a computer, operating this machine.
+Yeah, you have somebody on the ground connected to a computer, part of a computer, operating this machine.
 
 [02:19:49] Charles Ostman:  
 Well, actually, you you've read my mind. Thank you. That's kind of where things are going. So the basic idea is this, and if you saw the film Brainstorm, there were some technical weaknesses, but the concept was kind of there. Imagine nanotechnology now creating a new kind of superconductive material that does not require cryogenic cooling, and that's exactly where this is going.
@@ -2099,16 +2093,34 @@ Of course.
 The point being that a lot of folks are now beginning to unravel the connection between what I might call biophysical processes and perhaps quantum physical processes. You know, do we have the ability to focus our intentionality as a healing instrument? And the answer is maybe. There's a lot of evidence to support this concept. So I'm not sure I want to go as far as saying do we need to not use heat because we can change our own body temperature? I'm not sure I want to go there.
 
 [02:28:48] Art Bell:  
-Well, one of her questions, if I heard it correctly, was could we use, for example, we know that there are very tiny electrical impulses in the body, absolutely generated and passed on in various ways, nerves and the rest of it to the brain. Absolutely. Could some of that energy be used to to power nanotechnological machines?
+Well, one of her questions, if I heard it correctly,
+
+[02:28:50] Charles Ostman:  
+Okay, sure.
+
+[02:28:50] Art Bell:  
+Was could we use, for example, we know that there are very tiny electrical impulses in the body,
+
+[02:28:57] Charles Ostman:  
+Absolutely.
+
+[02:28:57] Art Bell:  
+Generated and passed on in various ways, nerves and the rest of it to the brain.
+
+[02:29:02] Charles Ostman:  
+Absolutely.
+
+[02:29:02] Art Bell:  
+Could some of that energy be used to to power nanotechnological machines?
 
 [02:29:12] Charles Ostman:  
 Well, in a sense, yes, because even though the amount of current involved is very tiny, if you're working at the nano scale, the amount of current required is also very tiny.
 
-[02:29:19] Unknown Speaker 6:  
-Very tiny.
+[02:29:19] Art Bell:  
+Very tiny. Yes.
 
 [02:29:20] Charles Ostman:  
-Yes, and that's in fact the motivation to go in this direction in the first place.
+And that's in fact the motivation to go in this direction in the first place.
 
 [02:29:22] Art Bell:  
 I think that was the essence of the question.
@@ -2131,11 +2143,8 @@ Good morning.
 [02:29:33] Art Bell:  
 Hi.
 
-[02:29:34] Unknown Speaker 7:  
-Oh,
-
 [02:29:34] Caller 21:  
-Hi. How you doing?
+Oh, hi. How you doing?
 
 [02:29:35] Art Bell:  
 Okay, sir. You're on the air.
@@ -2200,7 +2209,7 @@ We'll be back in a moment.
 [02:32:13] Art Bell:  
 In the middle of the night, in the darkness. This is Coast to Coast AM. Charles Ostman is here, and we're talking about nanotechnology.
 
-[02:33:13] Unknown Speaker 4:  
+[02:33:13] Unknown Speaker 1:  
 Talk
 
 [02:34:15] Ross Mitchell (recording):  
@@ -2472,8 +2481,8 @@ I'm talking to you.
 [02:46:27] Caller 17:  
 Okay. I was the one. I didn't know I wasn't allowed to put my brother's name out there. I brought up the Nikola Tesla thing.
 
-[02:46:37] Unknown Speaker 8:  
-Huh.
+[02:46:37] Art Bell:  
+Uh-huh.
 
 [02:46:37] Caller 17:  
 I apologize.

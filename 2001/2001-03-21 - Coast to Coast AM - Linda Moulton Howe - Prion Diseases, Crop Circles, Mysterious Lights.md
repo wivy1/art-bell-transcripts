@@ -439,7 +439,7 @@ Take care. All right. All right, mom. We actually did it. All right. Well, then 
 [00:41:41] Maggie (recording):  
 Wanna take a ride?
 
-[00:41:45] Ross Mitchell:  
+[00:41:45] Ross Mitchell (recording):  
 Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:42:19] Art Bell:  
@@ -613,7 +613,7 @@ Nobody knows really. It is a strange question. I've seen those issues on the int
 [01:01:28] Art Bell:  
 All right, hold on, Linda. Wonderful. Absolutely wonderful. I'm Art Bell. We'll be right back.
 
-[01:02:42] Ross Mitchell:  
+[01:02:42] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach us on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:03:16] Art Bell:  
@@ -1027,7 +1027,7 @@ That's what I'll tell you after the break.
 [02:04:58] Art Bell:  
 You're learning how to. You're learning how to do this, Linda. All right, with her own eyes, she is an objective, very, very, very careful reporter, skeptic all the way. So if Linda says she saw this, you can place money on that one. She saw it. I'm Art Bell and this is Coast to Coast AM. Tell you about that book one more time when we get back. Don't touch that dial.
 
-[02:06:31] Ross Mitchell:  
+[02:06:31] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach us on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:07:07] Art Bell:  
