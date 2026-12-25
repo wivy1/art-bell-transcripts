@@ -430,7 +430,7 @@ You sound, Mr. Bell, you sound as if you were next door.
 Yeah, coming all the way from Wales, that's pretty cool. So that means that pretty much everything is working. That's what I'm going to be asking people. And another thing is we're in stereo, so I'm encouraging people to use earbuds and they'll actually hear the stereo. It's kind of nice.
 
 [00:41:35] Caller 4 (Mark):  
-Sir, I have, sir. Well, what I'm using to talk to you is is actually a webcam mic.
+Sir, I have, sir. Well, what I'm using to talk to you is actually a webcam mic.
 
 [00:41:43] Art Bell:  
 Okay, well you know you can actually use a webcam mic well, and when I say well, that means grab the silly thing off the monitor and get it near your lip so it's like you're talking into a microphone. If you do that, it's going to work pretty well.

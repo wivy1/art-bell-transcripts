@@ -1633,7 +1633,7 @@ Alberta, Canada. All right.
 Hi there, Alberta. I was up in Edmonton recently. Wonderful area up there.
 
 [01:38:08] Art Bell:  
-Turn your sir, turn your turn your radio off.
+Turn your sir, turn your radio off.
 
 [01:38:11] Caller 9:  
 Okay.
